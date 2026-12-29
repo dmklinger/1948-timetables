@@ -1,0 +1,171 @@
+format: 2
+page: rail_0134
+printed: 124
+kind: timetable
+company: The New York, New Haven and Hartford Railroad Co.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+a = Stops only to receive passengers.
+d = Daily, except Saturday and Sunday.
+f = Stops on signal or on notice to conductor.
+k = Saturday only.
+u = Change trains at Braintree.
+y = Stops only to leave passengers on notice to conductor.
+z = Stops Saturday and April 19 only.
+◗ (half moon) = No baggage service on this train.
+♦ = Will not run February 23.
+♯ = Also runs February 23.
+○ = Will not run April 19.
+♮ = Saturday and Sunday only.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD—Eastern time.
+[note] Table 40 has a second mileage column beside the bus part, from Yarmouth (Station); it is given here as (Mls. ...) after the station.
+
+[table 40] Boston, Hyannis and Provincetown
+at: 0.09 0.17 0.69 0.41
+date: 1948-02
+clock: Eastern
+reads: down
+cols: | 763 765 Bus Bus@2 773 Bus@3 777 Bus@4 779 Bus@5
+text: Railroad tickets not accepted on buses.
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5 = Bus
+| ^ LEAVE | AM AM . . PM . PM . PM .
+| 0 Boston (South Sta.) {+ rail-auto} | †800 §810 . . †200p . †453p . §700p .
+| 20.0 Brockton {+ rail-auto} | 834 845 . . 235p . 531p . 731p .
+| 26.9 Bridgewater | 845 857 . . 247p . 542p . 742p .
+| 34.6 Middleboro {+} | 905 910 . . 307p . 556p . 757p .
+| 49.3 Wareham | 924 929 . . 327p . 618p . 818p .
+| 51.3 Onset | 932 934 . . 332p . 623p . 823p .
+| 54.6 arr Buzzards Bay | 938 940 . . 338p . 630p . 829p .
+---
+| 54.6 lve Buzzards Bay | 944 945 . . 344p . 637p . 834p .
+| 62.0 Sandwich | 957 959 . . 357p . 650p . 848p .
+| 69.7 West Barnstable {+} | 1008 1009 . . 408p . 701p . 859p .
+| ^ | . . AM AM . PM . PM . PM
+| 73.3 Barnstable | 1014 1015 . . 414p . 707p . 905p .
+| 75.8 Yarmouth (Station) (Mls. 0) | 1020 1021 ♮1023 d1028 420p †421p 713p †713p 911p §914p
+| 79.2 arr Hyannis {+ rail-auto} | 1027 1030 . . 427p . 720p . 920p .
+---
+| ^ | AM AM . . PM . PM . PM .
+| lve Yarmouth (P.O.) (Mls. 2.0) | . . 1029 1034 . 427p . 719p . 920p
+| Dennis (Mls. 5.4) | . . 1034 1039 . 432p . 724p . 925p
+| East Dennis (Mls. 7.6) | . . 1039 1044 . 437p . 729p . 930p
+| Brewster, Mass. (Mls. 12.0) | . . 1048 1053 . 446p . 738p . 939p
+| East Brewster (Mls. 14.8) | . . 1053 1058 . 451p . 743p . 944p
+| Orleans (Mls. 17.5) | . . 1102 1107 . 500p . 752p . 953p
+| Eastham (Mls. 20.7) | . . 1110 1115 . 508p . 800p . 1001p
+| North Eastham (P.O.) (Mls. 23.8) | . . 1115 1120 . 513p . 805p . 1006p
+| Wellfleet (Mls. 30.5) | . . 1130 1135 . 528p . 820p . 1021p
+| Truro (Mls. 35.2) | . . 1140 1145 . 538p . 830p . 1031p
+| North Truro (P.O.) (Mls. 38.8) | . . 1148 1153 . 546p . 838p . 1039p
+| Provincetown (Mls. 40.0) | . . 1202p 1207p . 600p . 852p . 1053p
+| ^ ARRIVE | . . PM PM . PM . PM . PM
+
+[table 40] Provincetown, Hyannis and Boston
+at: 0.09 0.41 0.61 0.645
+date: 1948-02
+clock: Eastern
+reads: down
+cols: | 760 Bus 762 Bus@2 770 Bus@3 764 Bus@4 766 Bus@5 784 796
+text: Railroad tickets not accepted on buses.
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5 = Bus
+note 796 = From Woods Hole. (printed down the column)
+| ^ LEAVE | . AM . AM . AM . PM . PM . .
+| Provincetown | . †531 . §633 . †915 . †316p . §336p . .
+| North Truro (P.O.) | . 545 . 647 . 929 . 330p . 350p . .
+| Truro | . 553 . 655 . 937 . 338p . 358p . .
+| Wellfleet | . 603 . 705 . 947 . 348p . 408p . .
+| North Eastham (P.O.) | . 618 . 720 . 1002 . 403p . 423p . .
+| Eastham | . 623 . 725 . 1007 . 408p . 428p . .
+| Orleans | . 631 . 733 . 1015 . 416p . 436p . .
+| East Brewster | . 640 . 742 . 1024 . 425p . 445p . .
+| Brewster | . 645 . 747 . 1029 . 430p . 450p . .
+| East Dennis | . 654 . 756 . 1038 . 439p . 459p . .
+| Dennis | . 659 . 801 . 1043 . 444p . 504p . .
+| arr Yarmouth | AM 704 AM 806 AM 1048 AM 449p PM 509p PM .
+---
+| lve Hyannis | †632 . †710 . §815 . †1055 . †452p . §519p .
+| Yarmouth (Station) | 639 710 717 812 822 1054 1102 455p 500p 515p 525p .
+| ^ | . AM . AM . AM . PM . PM . .
+| Barnstable | 645 . 723 . 828 . 1107 . 506p . 530p .
+| West Barnstable | 651 . 729 . 834 . 1112 . 512p . 535p .
+| Sandwich | 701 . 739 . 845 . 1122 . 523p . 545p .
+| arr Buzzards Bay | 714 . 752 . 858 . 1135 . 536p . 559p PM
+---
+| lve Buzzards Bay | 717 . 800 . 905 . 1144 . 544p . 603p §642p
+| Onset | 722 . 805 . 914 . 1150 . 550p . 609p 648p
+| Wareham | 727 . 810 . 919 . 1155 . 604p . 614p 654p
+| arr Middleboro | 746 . 828 . 938 . 1214p . 626p . 633p 713p
+| Bridgewater | 800 . 841 . 951 . 1227p . 643p . 645p 729p
+| Brockton | 815 . 852 . 1001 . 1238p . 655p . 656p 740p
+| Boston (South Sta.) | 851 . 925 . 1030 . 110p . 732p . 730p 810p
+| ^ ARRIVE | AM . AM . AM . PM . PM . PM PM
+
+[table 41] Boston and Middleboro
+at: 0.09 0.645 0.96 0.77
+date: 1947-12-15
+clock: Eastern
+cols: 779 745 743 777 773 781 765 763 741 | 740 742 760 762 770 764 766 784 744 796
+. ◗ ◗ . . . . . . | ^ LEAVE] [ARRIVE | ◗ ◗ . . . . . . . .
+PM †PM PM PM PM PM AM AM AM | (South Station) | AM AM AM AM AM PM PM PM PM PM
+§700p u550p d533p †453p †200p k130p §810 †800 †548 | 0 Boston {+ rail-auto} | 745 814 851 925 1030 110p 732p 730p 810p 810p
+- †615p - - - 157p a828 a818 612 | 10.1 Braintree | 720 753 - - - - y714p - 740p -
+- - 559p - - 200p - - 615 | 11.4 So. Braintree | 717 748 - - - - - - 736p -
+- 621p 604p - - 205p - - 619 | 12.9 Braintree Highlands | 713 744 - - - - - - - -
+- 625p 608p 519p - 209p - - 623 | 15.0 Holbrook | 708 739 825 - - - - - 727p -
+- 629p 612p - - 213p - - 632 | 16.8 Avon, Mass. | 704 735 - - - - - - 722p -
+- 633p 616p - - 216p - - 639 | 18.5 Montello | 700 731 819 - - - - - - -
+731p 637p 620p 528p 230p 221p 842 832 649 | 20.0 Brockton {+ rail-auto} | 656 727 815 852 1001 1238p 700p 656p †715p 740p
+- 641p 623p - - 225p - - 655 | 21.6 Campello | 651 †722 809 - - - - - PM -
+742p 651p PM 542p 247p PM 857 845 AM | 26.9 Bridgewater | 641 AM 800 841 951 1227p 643p 645p . 729p
+- 657p . - 254p . - y852 . | 30.5 South Bridgewater | 634 . 754 - - - - - . -
+752p 706p . 552p 302p . 907 900 . | 34.6 Middleboro {+} | †627 . †748 †831 §941 †1216p †632p §636p . §718p
+PM PM . PM PM . AM AM . | ^ ARRIVE] [LEAVE | AM . AM AM AM PM PM PM . PM
+
+[table 42] Boston and Braintree. Local Trains.
+at: 0.09 0.80 0.96 0.885
+date: 1947-12-15
+clock: Eastern
+reads: down
+cols: | 601 651 607 609 611 605 615 617 619 621 625 781 627 629 631 689 633 693 637 639 697 643 663 647 649
+text: These trains stop at Atlantic, Norfolk Downs, Wollaston and Quincy Adams.
+text: For express trains between Boston and Braintree, see Tables 35, 37 and 41.
+| ^ LEAVE | ◗ ◗ ◗ ○ . ◗ . . . . . . . . . ○ ◗ ◗ ◗ ◗ . . . . .
+| Boston— {rail-auto} | AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM Night
+| 0 South Station {+} | †525 †625 d705 †730 †806 d835 †912 *1015 †1115 *1215p d115p k130p †215p †315p *415p d438p †456p †523p †538p †615p *715p †820p †940p †1042p *1200p
+| 8.0 Quincy {rail-auto} | 544 644 726 756 825 854 933 1034 1133 1234p 133p 150p 235p 333p 436p 458p 519p z540p 600p 633p 733p 839p 1000p 1100p 1220
+| 10.1 Braintree | 550 650 732 800 834 900 942 1040 1145 1240p 145p 157p 245p 343p 443p 505p 526p 546p 608p 647p 746p 845p 1006p 1115p 1226
+| ^ ARRIVE | AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM
+[note] Train 649 leaves at "12 00" printed bold under "Night"; it is midnight.
+[note] Additional Trains—Leave Boston for Braintree ◗d6 05 a.m., k12 50, §2 15, d◗○5 26, §5 45, §9 00, §10 30 p.m.
+
+[table said] Boston-Braintree, additional trains
+from: note
+cols: - - - - - - -
+◗d605 k1250p §215p d◗○526p §545p §900p §1030p | lv Boston
+
+[table 42] Braintree and Boston. Local Trains.
+at: 0.09 0.885 0.96 0.96
+date: 1947-12-15
+clock: Eastern
+reads: down
+cols: | 602 604 702 606 608 636 612 614 610 616 618 620 622 624 628 630 632 634 638 744 642 644 654 698 656 648
+text: These trains stop at Atlantic, Norfolk Downs, Wollaston and Quincy Adams.
+| ^ LEAVE | ◗ ◗ AM ◗ ◗ AM ○ AM ◗ AM AM Noon PM PM PM PM PM ◗PM ◗PM PM PM PM PM PM PM PM
+| Braintree | †605 d640 †703 d735 d807 k810 d813 †848 d920 †1000 *1100 †1200p †100p †200p *300p †355p *500p †555p †655p †740p *800p †905p §940p †955p §1110p †1130p
+| Quincy | 612 647 710 743 813 817 821 855 927 1007 1107 1207p 107p 207p 308p 402p 511p 604p 702p 749p 812p 912p 947p 1002p 1117p 1137p
+| South Station | 630 705 730 805 832 837 842 913 945 1025 1125 1225p 125p 225p 325p 420p 530p 625p 720p 810p 830p 930p 1005p 1020p 1135p 1155p
+| ^ Boston. ARRIVE | AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+[note] Additional Trains—Leave Braintree for Boston k7 40, §9 20, ◗k9 30 a.m., §12 55, §6 25 p.m.
+
+[table said] Braintree-Boston, additional trains
+from: note
+cols: - - - - -
+k740 §920 ◗k930 §1255p §625p | lv Braintree

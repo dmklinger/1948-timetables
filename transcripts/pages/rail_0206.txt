@@ -1,0 +1,148 @@
+format: 2
+page: rail_0206
+printed: 196
+kind: timetable, equipment
+company: New York Central System
+text: The Water Level Route - You Can Sleep
+text: Florida Service
+
+[table 23] Royal Palm - Ponce De Leon
+at: 0.11 0.21 0.60 0.775
+clock: Central and Eastern as marked beside the stations (C.T. = Central time, E.T. = Eastern time)
+text: Daily Service.
+f = Stops on signal to discharge or receive passengers.
+cols: Royal_Palm Ponce_De_Leon | Ponce_De_Leon@2 Royal_Palm@2
+name Royal_Palm,Royal_Palm@2 = Royal Palm
+name Ponce_De_Leon,Ponce_De_Leon@2 = Ponce De Leon
+== New York Central System
+1145p 100p | lve Chicago (Cent. Sta.) (C.T.) arr | 240p 735
+1156p 111p | lve 63d Street arr | 224p 720
+105 210p | lve Kankakee arr | 115p 610
+240 340p | lve Lafayette arr | 1140 346
+420 520p | lve Indianapolis (C.T.) arr | 1010 145
+750 905p | arr Cincinnati (E.T.) lve | 900 1155p
+---
+1120p 1100 | lve Detroit (E.T.) arr | 405p 700
+108 1233p | lve Toledo arr | 220p 500
+345 305p | lve Bellefontaine arr | 1140 215
+435 355p | lve Springfield arr | 1055 120
+520 430p | lve Dayton arr | 1015 1248
+552 458p | lve Middletown arr | 945 1215
+650 545p | arr Cincinnati lve | 900 1130p
+---
+827p 810 | lve Buffalo (E.T.) arr | 925p 1205p
+1022p 956 | lve Erie arr | 700p 1015
+1230 1210p | arr Cleveland lve | 410p 755
+---
+1250 250p | lve Cleveland (E.T.) arr | 330p 655
+100 300p | lve Linndale arr | 312p 637
+222 419p | lve Crestline arr | 150p -
+240 430p | lve Galion arr | 140p 450
+400 550p | lve Columbus arr | 1205p 315
+455 700p | lve Springfield arr | 1110 158
+535 735p | lve Dayton arr | 1030 120
+605 803p | lve Middletown arr | 1000 1238
+705 855p | arr Cincinnati lve | 915 1150p
+== Southern Railway System
+910 915p | lve Cincinnati (E.T.) arr | 755 955p
+1000 1010p | lve Lexington (C.T.) arr | 457 655p
+420p 520 | arr Chattanooga (C.T.) lve | 1015p 1201p
+935p 1040 | arr Atlanta (E.T.) lve | 655p 840
+1205 110p | arr Macon (E.T.) lve | 425p 550
+430 501p | arr Valdosta (E.T.) lve | 1155 1255
+730 755p | arr Jacksonville (E.T.) lve | 900 1000p
+== Seaboard Air Line Railroad
+840 1000p | lve Jacksonville (E.T.) arr | 715 725p
+1034 1201 | arr Ocala lve | 430 523p
+237p 335 | arr Sebring lve | 108 125p
+445p 540 | arr West Palm Beach lve | 1100p 1115
+601p 658 | arr Fort Lauderdale lve | 950p 959
+f620p 715 | arr Hollywood lve | 928p f940
+710p 800 | arr Miami lve | 900p 900
+---
+840 1030p | lve Jacksonville (E.T.) arr | 630 725p
+140p 510 | arr Tampa lve | 1125p 200p
+. 700 | arr Clearwater lve | 935p .
+. 800 | arr St. Petersburg lve | 845p .
+== Florida East Coast Railway
+910 1100p | lve Jacksonville (E.T.) arr | 635 750p
+943 1139p | arr St. Augustine lve | 546 703p
+1040 1257 | arr Daytona Beach lve | 438 606p
+212p 547 | arr West Palm Beach lve | 1152p 204p
+307p 705 | arr Fort Lauderdale lve | 1041p 104p
+319p 725 | arr Hollywood lve | 1026p 1252p
+345p 800 | arr Miami lve | 1000p 1230p
+
+[table 23] Florida Sunbeam
+at: 0.61 0.21 0.97 0.61
+clock: Central and Eastern as marked beside the stations (C.T. = Central time, E.T. = Eastern time)
+text: SCHEDULE - DAILY. Read Down (No. 5), Read Up (No. 6).
+text: LAST TRIP FROM CHICAGO AND DETROIT APRIL 8, FROM CLEVELAND AND TOLEDO A.M. OF APRIL 9. LAST TRIP FROM MIAMI APRIL 10.
+a = Stops to receive or let off pay passengers for or from Florida points.
+cols: 5 | 6
+name 5,6 = Florida Sunbeam
+920p | lv Chicago (Cent. Sta.) (C.T.) (N. Y. Cent. Sys.) ar | 735
+230 | lv Indianapolis {N. Y. Cent. Sys., ditto} ar | 145
+630 | ar Cincinnati (E.T.) lv | 1155p
+---
+1100p | lv Detroit (E.T.) (N.Y. Cent. Sys.) ar | 620
+1240 | lv Toledo ar | 430
+405 | lv Springfield ar | 101
+449 | lv Dayton ar | 1220
+625 | ar Cincinnati lv | 1110p
+---
+827p | lv Buffalo (E.T.) (N.Y. Cent. Sys.) ar | 1205p
+1230 | ar Cleveland lv | 755
+---
+1250 | lv Cleveland (E.T.) (N.Y. Cent. Sys.) ar | 655
+400 | lv Columbus ar | 315
+705 | ar Cincinnati lv | 1150p
+---
+745 | lv Cincinnati (E.T.) (Southern Ry. Sys.) ar | 1035p
+645 | lv Cincinnati (C.T.) ar | 935p
+a825 | lv Lexington ar | a800p
+215p | ar Chattanooga lv | 205p
+225p | lv Chattanooga ar | 155p
+555p | ar Atlanta (C.T.) lv | 1025
+705p | lv Atlanta (E.T.) ar | 1115
+905p | ar Macon lv | 915
+325 | ar Hampton lv | 255
+330 | lv Hampton (Seaboard) ar | 245
+430 | ar Ocala (Silver Springs) lv | 122
+505 | ar Wildwood lv | 1250
+630 | ar Winter Haven lv | 1113p
+645 | ar W. Lake Wales (Lake Wales) lv | 1103p
+710 | ar Avon Park lv | 1028p
+722 | ar Sebring lv | 1015p
+910 | ar West Palm Beach-Palm Beach lv | 820p
+948 | ar Delray Beach lv | 748p
+1024 | ar Fort Lauderdale lv | 715p
+1039 | ar Hollywood lv | 658p
+1120 | ar Miami lv | 630p
+[note] The two Cincinnati lines on the Southern Ry. give the same departure and arrival in Eastern and in Central time.
+
+[equipment] Royal Palm and Ponce De Leon
+[note] Regularly assigned cars AIR-CONDITIONED.
+[equipment] Ponce De Leon
+Sleeping Car | Cleveland-Jacksonville | 10-Section, 2-Drawing-room
+Sleeping Car | Cincinnati-Jacksonville | 10-Section
+[note] Ponce De Leon: Dining Service and Coaches.
+[equipment] Royal Palm
+Sleeping Car | Chicago-Jacksonville | 10-Section, 2-Drawing-room | Open 9 45 p.m.
+Sleeping Car | Detroit-Jacksonville | 10-Section, 2-Drawing-room | Open 10 00 p.m.
+Sleeping Car | Cincinnati-Jacksonville | 10-Section
+[note] Royal Palm: Dining Service and Coaches.
+[equipment] Florida Sunbeam
+[note] LAST TRIP FROM CHICAGO AND DETROIT APRIL 8, FROM CLEVELAND AND TOLEDO A.M. OF APRIL 9. LAST TRIP FROM MIAMI APRIL 10.
+Lounge Sleeping Car | Detroit-Miami | 6 Double Bedroom, Buffet | Open 10 00 p.m.
+Sleeping Car | Chicago-Miami | 10-Section, 1 Drawing-room, 2 Compartment | Open 8 50 p.m.
+Sleeping Car | Chicago-Miami | 12-Sec., 1 Drawing-room | Open 8 50 p.m.
+Sleeping Car | Detroit-Miami | 12-Sec., 1 Drawing-room | Open 10 00 p.m.
+Sleeping Car | Detroit-Miami | 14-Section | Open 10 00 p.m.
+Sleeping Car | Detroit-Miami | 6 Compartment, 3 Drawing-room | Open 10 00 p.m.
+Sleeping Car | Detroit-Miami | 10-Section, 1 Drawing-room, 2 Compartment | Open 10 00 p.m. Southbound leaves Detroit Sunday only. Northbound leaves Miami Friday only.
+Sleeping Car | Cleveland-Miami | 8-Section, 1-Drawing-room, 3 Double Bedroom | Open 9 30 p.m.
+Sleeping Car | Cleveland-Miami | 10-Sec., 1 Drawing-room, 2 Compartment | Southbound leaves Cleveland Tues., Thurs. and Sat. Northbound leaves Miami Mon., Wed. and Sat.
+Sleeping Car | Toledo-Miami | 10-Section, 1 Drawing-room, 2 Compartment | Open 10 00 p.m. Southbound leaves Toledo Wed., Fri. and Sun. Northbound leaves Miami Sun., Tues. and Thurs.
+Dining cars | - | serving all meals
+Reclining Seat Coach | Detroit-Miami

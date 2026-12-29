@@ -1,0 +1,155 @@
+format: 2
+page: rail_0199
+printed: 189
+kind: timetable
+company: New York Central System
+text: The Water Level Route—You Can Sleep
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+¶ = daily, except Monday
+§ = Sunday only
+b = stops on signal to leave passengers from Buffalo and beyond
+f = stops on signal to receive or discharge passengers
+i = stops only to discharge passengers
+n = stops on signal to receive passengers for Hamilton and Toronto
+q = stops on signal to leave passengers from points beyond Detroit
+s = stops Sunday
+t = stops on signal to leave passengers from Detroit and beyond
+v = stops on signal to discharge passengers from Kalamazoo and beyond and on signal to receive passengers for Chicago
+x = stops on signal to leave passengers from Kalamazoo and beyond
+y = stops on signal to take passengers for Chicago
+z = stops regularly, but only to receive passengers
+QQ = makes regular stop only when schools are open.
+♮ = By connecting train.
+# = Stops on signal daily to discharge passengers from east of St. Thomas and on signal Sunday only to receive passengers for Windsor and beyond.
+□ = Motor bus between Niagara Falls and Welland; baggage checked to or from Suspension Bridge and Niagara Falls, N.Y., will be handled via Buffalo.
++ = Coupon stations.
+
+[note] For Pullman, Coach and Dining Car Service, see pages 164-172.
+
+[table 11] Buffalo, Niagara Falls and Detroit to (Central Station) Chicago
+at: 0.11 0.14 0.86 0.95
+date: 1948-02-29
+clock: Eastern to New Buffalo; Central from Michigan City
+reads: down
+cols: 17 33 341 47 361 371 365 75 35 - 375 323 31 - 379 51 345 315 383 39
+name 17 = The Wolverine.
+name 33 = New England Wolverine.
+name 47 = The Detroiter.
+name 75 = The Mercury.
+name 31 = The Twilight Limited.
+name #14 rows Charing Cross to Kalamazoo = The Michigan.
+name 51 = Empire State Express.
+name 315 = Motor City Special.
+name 39 = North Shore Limited.
+kind #10 = Motor Bus
+kind #14 rows Niagara Falls, N.Y. to Welland = Motor Bus
+kind 361 = mixed
+kind 365 = Motor Train
+note 47 = Pullman Cars only.
+note 315 = Pullman Cars Only.
+note 17,47,365 rows Niagara Falls, N.Y. to Welland = Via Fort Erie.
+note 39 rows Niagara Falls, N.Y. to Welland = Via Ft. Erie.
+note 39 = Will handle baggage only from Buffalo for Chicago and points beyond.
+note 51 = All seats in Coaches and Parlor Cars are assigned only upon purchase of tickets.
+
+AM AM . AM . AM AM . AM . AM . . . PM PM . . PM PM | ^ (Eastern time.) [LEAVE
+*210 *245 . *- . *455 †535 . *820 . *840 . . . *300p *517p . . *550p *955p | Buffalo (Cent. Term.) {+}
+- - . - . - 545 . - . 851 . . . 311p 528p . . 601p - | Buffalo (Terrace Sta.) {+}
+232 307 . - . 517 559 . 842 . 904 . . . 324p 542p . . 615p 1017p | Black Rock {+}
+- 317 . - . 528 615 . 859 . 926 . . . 337p 554p . . 630p - | Fort Erie {+}
+- - . - . - 629 . - . bn . . . - - . . n- - | Stevensville
+- - . - . 555 645 . 921 . 950 . . *PM 400p 616p . . 700p - | ar Welland
+---
+. . . . . AM . . □800 . AM . . □220 PM □505p . . PM ♮817p | Niagara Falls, N.Y. {+}
+. . . . . . . . □805 AM . . . □225 . □510p . . . . | Suspension Bridge {+}
+. . . . . . . . □820 *1135 . . . □240 . □525p . . . . | Niagara Falls, Ont. {+}
+. . . . . . . . . . . . . . . . . . . . | Victoria Park {+}
+. . . . . . . . . . . . . . . . . . . . | Falls View
+. . . . . . . . □900 1215p . . . □320 . □605p . . . . | ar Welland
+---
+- - . - . . 653 . 921 PM . . . PM . 616p . . . - | lv Welland {+}
+- - . - . . f705 . - . . . . . . - . . . - | Perry {+}
+- - . - . . f728 . - . . . . . . - . . . - | Canfield Junction {+}
+- - . - . . f733 . - . . . . . . - . . . - | Edward
+- - . - . . 735 . - . . . . . . - . . . - | Cayuga
+- - . - . . f738 . - . . . . . . - . . . - | Lythmore
+- - . - . . 756 . - . . . . . . - . . . - | Hagersville {+}
+- - . - . . 827 . - . . . . . . f712p . . . - | Waterford {+}
+- - . - . . 843 . - . . . . . . - . . . - | La Salette
+- - . - . . f845 . - . . . . . . - . . . - | Hawtrey
+- - . - . . 901 . - . . . . . . f738p . . . - | Tillsonburg {+}
+- - . - . . 919 . - . . . . . . - . . . - | Springfield {+}
+- - . - . . 924 . - . . . . . . - . . . - | Aylmer
+i436 *513 . - . . 950 . 1101 . . . . . . 805p . . . 1223 | ar St. Thomas {+}
+---
+†725 †725 . . AM . 1142 . 1142 . . . . . . 931p . . . 228 | ar London {+} (L. & P. S. Ry.)
+---
+. . . . †605 . †410p . *920 . . . . . . *730p . . . *1100p | lv London (L. & P. S. Ry.)
+---
+*- *518 . - †700 . 505p . 1106 . . . . . . 810p . . . 1228 | lv St. Thomas {+}
+- - . - 722 . 521p . - . . . . . . - . . . - | Shedden {+}
+- - . - 731 . 526p . - . . . . . . - . . . - | Iona
+- - . - 745 . 535p . - . . . . . . - . . . - | Dutton
+- - . - 806 . 545p . - . . . . . . - . . . - | West Lorne {+}
+- - . - 830 . 552p . - . . . . . . - . . . - | Rodney {+}
+- - . - - . QQ . - . . . . . . - . . . - | Taylor
+- - . - 846 . 603p . - . . . . . . - . . . - | Muirkirk {+}
+- - . - 858 . 607p . - . . . . . . - . . . - | Highgate {+}
+- - . - 916 . 617p . - . . . . . . #856p . . . - | Ridgetown {+}
+- - . - 931 . 627p . - . . . . . . - . . . - | Mull {+}
+- - . - 950 . 635p . - . . . . . . - . . . - | Fargo {+}
+- - . - 958 . 640p . - . . . . [321] . - . . . - | Charing Cross
+- - . - 1013 . f648p . - . . . . . . - . . . - | Buxton
+- - . - 1021 . 656p . - . . . . . . - . . . - | Fletcher {+}
+- - . - 1045 . 708p . - . . . . . . - . . . - | Tilbury {+}
+- - . - 1100 . 718p . - . . . . . . - . . . - | Comber {+}
+- - . - 1110 . 726p . - . . . . . . - . . . - | Ruscomb
+- - . - 1119 . f732p . - . . . . . . - . . . - | Woodslee {+}
+- - . - 1145 . 740p . - . . . . . . - . . . - | Essex
+- - . - 1155 . f747p . - . . . . . . - . . . - | Maidstone
+i642 715 . - 1215p . 807p . 106p . . . . . . 1000p . . . 224 | Windsor {+}
+700 730 AM 825 PM . 830p PM 125p . . PM PM PM . 1015p PM PM . 240 | ar Detroit {+}
+715 800 †845 AM . . PM *1250p PM . . *240p *445p †535p . PM *1115p *1159p . 315 | lv Detroit
+- - 903 . . . . - . . . - - - . . - - . - | Dearborn
+- - 920 . . . . - . . . - - - . . - - . - | Wayne
+- 834 936 . . . . - . . . 314p - 607p . . 1155p - . - | Ypsilanti {+}
+755 846 952 . . . . 130p . . . 327p 526p 616p . . 1210 z1257 . - | Ann Arbor {+}
+- - 1008 . . . . - . . . - - t626p . . t1223 - . - | Dexter
+- - 1022 . . . . - . . . - - t635p . . t1232 - . - | Chelsea {+}
+- - 1037 . . . . - . . . - - - . . - - . - | Grass Lake {+}
+834 925 1103 . . . . 207p . . . 410p 605p 703p . . 120 - . 439 | Jackson {+}
+- - 1119 . . . . - . . . - - - . . - - . - | Parma
+- ty 1137 . . . . - . . . 432p - 726p . . 145 - . - | Albion {+}
+- ty 1155 . . . . - . . . 447p - 740p . . 201 - . - | Marshall {+}
+- - 1159 . . . . - . . . - - - . . - - . - | Ceresco
+920 1025 1218p . . . . 252p . . . 504p 651p 757p . . 221 - . 537 | Battle Creek {+}
+- - 1234p . . . . - . . . - - - . . - - . - | Augusta
+- - 1244p . . . . - . . . - - - . . - - . - | Galesburg
+- - - . . . . - . . . - - - . . - - . - | Comstock
+944 1052 102p . . . . 316p . . . 534p 716p 820p . . 256 - . 612 | Kalamazoo {+}
+- - 115p . . . . - . . . - - PM . . - - . - | Mattawan {+}
+- - 130p . . . . - . . . 559p - . . . 325 - . - | Lawton {+}
+- - 146p . . . . - . . . f609p - . . . - - . - | Decatur {+}
+- 1130 213p . . . . - . . . 631p - . . . 350 - . qy | Dowagiac {+}
+1030 1146 236p . . . . 404p . . . 647p 805p . . . 414 - . 719 | Niles {+}
+- - 253p . . . . - . . . 702p - . . . 426 - . - | Buchanan {+}
+- - 305p . . . . - . . . - - . . . x436 - . - | Galien {+}
+- - 315p . . . . - . . . f719p - . . . v445 - . - | Three Oaks {+}
+- - 325p . . . . - . . . i729p - . . . x455 - . - | New Buffalo (East. time.) {+}
+= (Central time.)
+- f1127 250p . . . . - . . . 645p - . . . 410 - . q705 | Michigan City {+}
+---
+. . . . . . . . . . . . i830p . . . . . . . | Englewood
+. . . . . . . . . . . . 845p . . . . . . . | ar Chicago (La Salle St. Sta.) {+}
+---
+- - 307p . . . . - . . . - PM . . . - - . - | Porter {+}
+- - 319p . . . . - . . . - . . . . - - . - | East Gary
+- f1158 328p . . . . - . . . 715p . . . . 451 - . q738 | Gary {+}
+- f1211p 353p . . . . - . . . 734p . . . . 510 - . q755 | Hammond {+}
+- - i405p . . . . - . . . - . . . . - - . - | Kensington {+}
+1105 1235p 415p . . . . 440p . . . 755p . . . . 538 702 . 815 | Woodlawn (63d Street)
+1115 1245p 430p . . . . 450p . . . 810p . . . . 555 720 . 830 | Chicago (Cent. Sta.) {+} (Mich. Ave. and Roosevelt Rd.)
+AM PM PM . . . . PM . . . PM . . . . AM AM . AM | ^ (Central time.) [ARR.

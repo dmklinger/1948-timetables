@@ -1,0 +1,201 @@
+format: 2
+page: rail_0208
+printed: 198
+kind: timetable
+company: New York Central System
+text: The Water Level Route - You Can Sleep
+
+[signs]
+* = Daily
+† = daily, except Sun.
+‡ = daily, except Sat.
+d = Stops to leave revenue passengers from Belleville and beyond.
+f = Stops on signal to receive or discharge passengers.
+h = Stops on signal to receive passengers only.
+n = Stops to leave from Kingston and beyond.
+r = Carries passengers in Pullman cars only.
+s = Stops Sunday only.
+u = Stops to leave from east of Smiths Falls only; also on Sunday to take for Toronto and beyond.
+x = Stops on signal to take revenue passengers for Toronto and beyond.
+z = Stops to take for Cornwall and west.
+⊡ = Passengers to or from Hot Springs holding tickets to or from Thurmond, W.Va., and beyond, upon application to conductor will be provided without charge with ticket for limousine service from Covington, Va., to Hot Springs, and upon application at Hot Springs will be provided with limousine service to Covington, Va.
+# = Stops on signal to take for Montreal or beyond.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Pullman, Coach and Dining Car Service, see pages 164-172.
+
+[table 27] Chicago-Toronto-Montreal-Quebec (Via Detroit and Canadian Pacific Railway.)
+at: 0.11 0.17 0.965 0.255
+clock: Central from Chicago; Detroit and Grand Rapids Eastern
+text: (Central time.)
+cols: 342 316 358 76 | 39 17 323 315
+*1130p r*1159p *750p *930 | lve Chicago (Cent. Sta.) arr | 830 1115 810p r720
+1142p r1214 800p 940 | lve (Woodlawn) 63d St. arr | 815 1105 755p r702
+---
+1150p . . . | lv Grand Rapids (E.T.) ar | . 1145 . .
+---
+318 . . . | lve Bay City arr | . 1215p . .
+348 . . . | lve Saginaw arr | . 1146 . .
+---
+740 r755 235 330p | arr Detroit lve | *315 †715 *240p r*1159p
+
+[table 27] Chicago-Toronto-Montreal-Quebec (Via Detroit and Canadian Pacific Railway.)
+at: 0.11 0.255 0.965 0.375
+company: Canadian Pacific Ry.
+clock: as printed (no zone named for this block)
+cols: 38 20 22 | 19 635 21 37
+*900 *255 *415p | lve Detroit arr | 300 700 230p 1125p
+910 305 425p | arr Windsor lve | 250 650 220p 1115p
+920 315 440p | lve Windsor arr | 240 635 210p 1105p
+1033 413 555p | arr Chatham lve | 142 525 108p 1000p
+1205p 520 710p | arr London lve | 1235 345 1205p 850p
+100p 613 757p | arr Woodstock lve | 1159p 245 1110 805p
+147p 656 845p | arr Galt lve | 1123p 155 1017 714p
+*212p *719 *913p | arr Guelph Junction lve | . †110 *947 *648p
+---
+†250p †755 †950p | arr Guelph lve | . †830p †900 †610p
+---
+*300p *812 *1002p | arr West Toronto lve | 1018p 1206 *848 *558p
+307p 820 1010p | arr Parkdale lve | 1008p 1152p 838 548p
+315p 830 1020p | arr Toronto lve | 1000p ‡1145p *830 *540p
+
+[table 27] Chicago-Toronto-Montreal-Quebec (Via Detroit and Canadian Pacific Railway.) C. P.-C. N. Pool Trains
+at: 0.11 0.375 0.965 0.655
+company: C. P.-C. N. Pool Trains
+clock: as printed (no zone named for this block)
+cols: 6 14 22 | 15 21 5
+*400p *915 *1110p | lve Toronto arr | 945p 730 525p
+- - - | arr Don lve | - - -
+- 1002 - | arr Whitby lve | - - 444p
+443p 1013 1215 | arr Oshawa lve | 905p 620 436p
+- 1029 1233 | arr Bowmanville lve | - u605 421p
+f513p 1100 #102 | arr Port Hope lve | f831p f535 355p
+- 1111 113 | arr Cobourg lve | - 525 342p
+- 1159 155 | arr Trenton lve | - 445 300p
+558p 1215p 225 | arr Belleville lve | 748p 415 240p
+. . 342 | arr Tichborne lve | . 256 .
+. . 430 | arr Perth lve | . 210 .
+. . 455 | arr Smiths Falls lve | . *150 .
+---
+. . . | lve Smiths Falls arr | . . .
+659p 132p . | lve Kingston lve | 647p . 125p
+750p *240p . | ar Brockville (Union) lv | *555p . *1215p
+---
+*810p †255p . | lv Brockville (Union) ar | 530p . †1145
+853p †340p . | arr Smiths Falls lve | 455p . †1055
+856p †355p 600 | lve Smiths Falls arr | 450p 1220 †1050
+916p †430p - | arr Carleton Place lve | 425p - †1025
+1000p †535p 720 | arr Ottawa (Union) lve | *330p *1100p †920
+---
+*755p *250p . | lv Brockville (Union) ar | 545p . *1205p
+854p *406p . | arr Cornwall lve | *447p . *1052
+---
+. . 505 | lve Smiths Falls arr | . 140 .
+. . - | arr Winchester lve | . - .
+. n459p d707 | arr Ste. Annes lve | . x1132p z959
+1000p . 730 | arr Montreal West lve | h342p h1112p .
+1007p . 737 | arr Westmount lve | 336p 1106p .
+. *545p . | arr Montreal (Cent. Sta.) lve | . . *915
+1015p . 745 | arr Montreal (Win. Sta.) lve | *330p *1100p .
+---
+*1155p ‡700p *945 | lve Montreal (Win. Sta.) arr | . 1005p 715
+. . . | lve Montreal (Pl. Viger) arr | *1215p . .
+625 ‡1100p *145p | arr Quebec lve | *700 *600p *1155p
+
+[note] Table 27: the sign before 11 00 p.m. at Quebec under train 14 is faintly printed; read as ‡.
+
+[table 28] Chicago-Lansing-Saginaw-Bay City (Via Jackson.)
+at: 0.11 0.655 0.355 0.715
+date: 1948-02-29
+clock: Chicago Central; Jackson Eastern
+cols: 360 | 345
+PM | ^ LEAVE] (C.T.) [ARRIVE | AM
+*805p | 0 Chicago (Cent. Sta.) {+ rail-auto} | 555
+130 | 209.4 ar Jackson (E.T.) lv | 120
+
+[table 28] Jackson-Lansing-Saginaw-Bay City
+at: 0.11 0.715 0.355 0.93
+date: 1948-02-29
+clock: Eastern
+cols: 351 | 352
+AM | ^ LEAVE] [ARRIVE (Eastern time.) | AM
+*200 | 0 Jackson {+ rail-auto} | 1255
+- | 10.4 Rives Junc. | -
+- | 15.5 Leslie | -
+- | 20.6 Eden | -
+- | 25.0 Mason {+} | -
+- | 30.3 Holt | -
+310 | 36.9 Lansing {+ rail-auto} | 1159p
+- | 45.0 Bath | -
+- | 52.1 Laingsburg | -
+- | 58.5 Bennington | -
+405 | 63.6 Owosso {+} | 1110p
+- | 70.2 Henderson | -
+- | 74.2 Oakley | -
+f430 | 78.1 Chesaning {+} | f1048p
+- | 82.9 Fergus | -
+f445 | 85.7 St. Charles {+} | f1038p
+- | 89.7 Garfield | -
+- | 95.0 Paines | -
+530 | 101.5 Saginaw (Gen. Av.) {+} | 1010p
+- | 105.1 Zilwaukee | -
+- | 112.6 Salzburg | -
+600 | 115.3 Bay City {+} | *930p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 30] Cleveland-Norfolk (Via Columbus and Norfolk & Western Railway.)
+at: 0.365 0.655 0.66 0.845
+clock: Eastern
+cols: 445 | 444
+*550p | lv Cleveland (Union Term.) ar | 1130
+740p | lve Galion arr | 935
+900p | arr Columbus lve | *810
+
+[table 30] Columbus-Norfolk
+at: 0.365 0.735 0.66 0.845
+company: Norfolk & Western Ry.
+clock: Eastern
+cols: 34-4 | 3-33
+*1030p | lve Columbus arr | 750
+100 | arr Portsmouth lve | 535
+400 | arr Williamson lve | 235
+550 | arr Welch lve | 1247
+710 | arr Bluefield lve | 1140p
+1000 | arr Roanoke lve | 845p
+---
+*200p | arr Winston-Salem lve | *245p
+---
+*1130 | arr Lynchburg lve | *705p
+---
+405p | arr Durham lve | *300p
+---
+220p | arr Petersburg lve | 420p
+405p | arr Norfolk lve | *240p
+
+[table 31] Cleveland-Charlottesville-Norfolk (Via Columbus and Chesapeake & Ohio Railway.)
+at: 0.66 0.655 0.965 0.705
+clock: Eastern
+cols: 445 | 442
+*550p | lv Cleveland (Union Term.) ar | 655
+740p | lve Galion arr | 450
+900p | arr Columbus lve | *330
+
+[table 31] Columbus-Charlottesville-Norfolk
+at: 0.66 0.71 0.965 0.845
+company: Chesapeake & Ohio Ry.
+clock: Eastern
+cols: 46 | 47
+*1125p | lve Columbus arr | 120
+242 | arr Huntington lve | 1010p
+352 | arr Charleston lve | 855p
+730 | ar White Sulphur Springs lv | 520p
+⊡ | arr Hot Springs lve | ⊡
+825 | arr Clifton Forge, Va. lve | 430p
+---
+1130 | arr Lynchburg lve | 1230p
+---
+1055 | arr Charlottesville (Main St. Sta.) lve | 210p
+115p | arr Richmond lve | 1201p
+410p | arr Norfolk lve | *915
+

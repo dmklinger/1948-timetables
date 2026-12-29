@@ -51,6 +51,36 @@ def beside(P,said):
     return [json.loads(f.read_text(encoding='utf8'))] if d and f.exists() else []
 def headed(P,k): return [h['text'] for h in P['head'] if h['key']==k]
 
+TWELVE=Counter()
+def twelve(L):
+    """Noon in light figures and midnight in bold ones: the guides are not of one mind about 12 00. The transcript keeps what is printed; here the times before and after it in the column decide, where one of the two would take the train twelve hours longer."""
+    at=[i for i,(r,x) in enumerate(L) if x and x['t']=='time' and r['type']=='stop']; out=list(L)
+    for j,i in enumerate(at):
+        x=L[i][1]
+        if x['min'] not in(0,720): continue
+        way=lambda v:sum((b-a)%1440 for a,b in ([(out[at[j-1]][1]['min'],v)] if j else [])+([(v,L[at[j+1]][1]['min'])] if j+1<len(at) else []))
+        if way((x['min']+720)%1440)<=way(x['min'])-720: out[i]=(L[i][0],dict(x,min=(x['min']+720)%1440,twelve=True)); TWELVE[x['raw']]+=1
+    return out
+EVERY=re.compile(r'(?i)\bevery (?:(half) hour|(other) hour|(\w+) (minutes|hours)|hour)\b.*\buntil'); COUNT=dict(two=2,three=3,four=4,ten=10,fifteen=15,twenty=20,thirty=30,forty=40)
+def between(trips,of):
+    """'Then every half hour until', printed between two columns: the buses that are not printed one by one. Each is the one before the words, moved on by so many minutes, till the one behind them. Marked 'every', for its times stand nowhere on the page."""
+    at=lambda q:int(q['time'][:2])*60+int(q['time'][3:]); first={}; new=[]
+    for x in trips:
+        if not x.get('change'): first.setdefault(x['column'],x)
+    for c,x in first.items():
+        m=next((m for a in of(c,'note') if (m:=EVERY.search(a['text']))),None); y=first.get(c+1)
+        if not m or not y: continue
+        n=m[3] and (int(m[3]) if m[3].isdigit() else COUNT.get(m[3].lower())); step=30 if m[1] else 120 if m[2] else (n*(60 if m[4].lower()=='hours' else 1) if n else None) if m[3] else 60
+        X={q['stop']:at(q) for s in x['segments'] for q in s}; gap=next(((at(q)-X[q['stop']])%1440 for s in y['segments'] for q in s if q['stop'] in X),None)
+        if not step or not gap: continue
+        for k in range(1,(gap-1)//step+1):
+            z=dict(x,number=None,every=m[0],segments=[]); prev=None; off=0
+            for s in x['segments']:
+                z['segments'].append([])
+                for q in s:
+                    v=(at(q)+k*step)%1440; off+=prev is not None and v<prev; prev=v; z['segments'][-1].append({**{a:b for a,b in q.items() if a!='day_offset'},'time':f'{v//60:02}:{v%60:02}',**({'day_offset':off} if off else {})})
+            new.append(z)
+    return new
 def apart(rows,means,right=()):
     """The printed lines that stand between two trains: "lve Toronto *9:15 | lve Ottawa *4:30 | lve Montreal *8:40". Where the town changes at the line, both are leaving times, so that nobody is said to arrive from the one in the other, and the second is given its days anew, three hours later or more,
     another train begins there, in every column of the table. A bus between the two does not count: Boston is reached from Lowell, whatever is printed between them."""
@@ -93,7 +123,7 @@ def table(P,t,i,far):
         if t['layout']!='departures' and len(v:=[x['min'] for r in rows if r['type']=='stop' for x in r.get('cells',[]) if x['c']==c and x['t']=='time'])>5:      # which way it is read shows in its own times: hardly one of them may go back
             down_=sum((b-a)%1440>720 for a,b in zip(v,v[1:])); up_=sum((a-b)%1440>720 for a,b in zip(v,v[1:]))
             if (up_ if up else down_)>.6*len(v) and (down_ if up else up_)<.25*len(v): up=not up; turned.append(c)
-        L=[(r,next((x for x in r['cells'] if x['c']==c),None)) if 'cells' in r else (r,None) for r in rows]; L=L[::-1] if up else L
+        L=[(r,next((x for x in r['cells'] if x['c']==c),None)) if 'cells' in r else (r,None) for r in rows]; L=L[::-1] if up else L; L=twelve(L) if t['layout']!='departures' else L
         kinds=' '.join(a['text'] for a in of(c,'kind')); said=meaning(kinds); kind=next((v for k,v in KIND.items() if k in kinds.lower()),None); col_by='bus' if re.search(r'(?i)\b(bus|motor coach)\b',kinds+' '+col['head']) else 'ship' if re.search(r'(?i)\b(ship|steamer|steamship)\b',kinds) else None
         pieces=[]; cur=None; over=None; number=None if col['head']=='-' else col['head']; num=number; gap=True; last=prior=None; lasts={}; fresh=ruled=False; flags=[]; spare=[]
         # upwards the number of a lower train stands above its times: it is met after them
@@ -191,6 +221,7 @@ def table(P,t,i,far):
     if (said:=in_title(t['title'])):      # 'Week-days, except Holidays. Bus Service.' stands over the whole table
         for x in trips:
             if x['days'] is None: x['days']=said; x['days_from']='title'
+    trips+=between(trips,of)
     return base|dict(stops=list(dict.fromkeys(r['stop']['name'] for r in rows if r['type']=='stop')),trips=trips)
 def across(t,means,of):
     """one trip per line, the towns on top"""
@@ -216,7 +247,7 @@ class Far:
 def page(name,far=Far()):
     P=json.loads((IN/f'{name}.json').read_text(encoding='utf8')); book=name.split('_')[0]; T=[table(P,t,i,far) for i,t in enumerate(P['tables'])]
     doc=dict(mode='train' if book=='rail' else 'bus',guide='Official Guide of the Railways' if book=='rail' else 'Official Motor Coach Guide',issue='1948-04' if book=='rail' else '1948-07',pdf_page=int(name.split('_')[1]),sideways=False,masthead=' / '.join(headed(P,'company')),source='baseline',kinds=headed(P,'kind'),tables=[t for t in T if t['trips']])
-    have=Counter((t['line'],r['line'],c['raw']) for t in P['tables'] for r in t['rows'] if r['type'] in('stop','trip') for j,c in enumerate(r.get('cells',[])) if c['t']=='time' and not(r['type']=='trip' and j==0)); got=Counter((P['tables'][int(t['id'].rsplit('_',1)[1])]['line'],q['line'],q['printed']) for t in T for x in t['trips'] for s in x['segments'] for q in s if not q.get('also'))
+    have=Counter((t['line'],r['line'],c['raw']) for t in P['tables'] for r in t['rows'] if r['type'] in('stop','trip') for j,c in enumerate(r.get('cells',[])) if c['t']=='time' and not(r['type']=='trip' and j==0)); got=Counter((P['tables'][int(t['id'].rsplit('_',1)[1])]['line'],q['line'],q['printed']) for t in T for x in t['trips'] if not x.get('every') for s in x['segments'] for q in s if not q.get('also'))
     return doc,have-got,got-have
 if __name__=='__main__':
     sys.stdout.reconfigure(encoding='utf8'); N=sys.argv[1:] or sorted(p.stem for p in IN.glob('*.json')); OUT.mkdir(parents=True,exist_ok=True); C=Counter()

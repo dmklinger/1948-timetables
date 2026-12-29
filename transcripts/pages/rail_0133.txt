@@ -1,0 +1,164 @@
+format: 2
+page: rail_0133
+printed: 123
+kind: timetable
+company: The New York, New Haven and Hartford Railroad Co.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+d = daily, except Saturday and Sunday
+f = stops on signal or on notice to conductor
+k = Saturday only
+x = change trains at Braintree
+y = stops on February 23 only
+● = Change trains at North Abington; no baggage service.
+◗ (half moon) = No baggage service on this train.
+♯ = Also runs February 23.
+♮ = Change trains at North Abington, no baggage service, will not run February 23.
+♦ = Will not run February 23.
+■ = Will not run February 23 or April 19.
+⊙ = Runs April 19 only.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 35] Boston-Greenbush
+at: 0.09 0.17 0.74 0.305
+date: 1947-12-15
+clock: Eastern
+reads: down
+cols: | 645 665 667 681 641 669 683 671 673 675 691 677 695 697 663 699
+| ^ LEAVE | . ◗ ◗ . . ◗ . ◗ . ■◗ ◗ ◗ . . ◗ .
+| Boston— {rail-auto} | AM †AM †AM PM PM dPM PM †PM PM PM PM PM PM PM PM PM
+| 0 South Station {+} | §915 x930 x1115 k1230p §100p x115p k128p x315p †432p d513p †520p †550p §600p †715p †940p §1000p
+| 10.1 Braintree | 937 †953 †1153 - 122p d148p - †346p - - 541p 612p 620p 746p 1012p 1022p
+| 11.3 East Braintree | - 956 1156 1253p - 150p 148p 349p 454p - 545p 615p - 749p 1014p -
+| 11.9 Weymouth | 942 958 1158 1257p 127p 153p 151p 351p 457p - 548p 619p 626p 753p 1017p 1026p
+| 13.3 Weymouth Heights | - 1001 1201p 100p - 156p 154p 354p 500p - 552p 622p - 757p 1020p -
+| 14.3 East Weymouth | 947 1004 1204p 103p 132p 159p 157p 357p 505p - 557p 626p 633p 800p 1023p 1033p
+| 17.2 Hingham | 953 1009 1209p 108p 138p 204p 202p 402p 511p 546p 602p 633p 639p 806p 1029p 1039p
+| 21.7 Cohasset | 1001 1017 1217p 116p 146p 212p 210p 410p 519p 555p 614p 641p 647p 815p 1036p 1045p
+| 23.5 North Scituate | 1005 AM PM 120p 150p PM 214p PM 523p 559p 618p 645p 650p 819p 1041p 1049p
+| 24.8 Egypt | 1008 . . 123p 153p . 218p . 527p 602p 621p 648p 653p 823p 1045p 1052p
+| 26.6 Scituate | 1012 . . 127p 157p . 222p . 531p 607p 626p 652p 657p 827p 1049p 1056p
+| 27.8 Greenbush | 1015 . . 130p 200p . 225p . 534p 610p 629p 655p 700p 830p 1052p 1100p
+| ^ ARRIVE | AM . . PM PM . PM . PM PM PM PM PM PM PM PM
+
+[table 35] Greenbush-Boston
+at: 0.09 0.305 0.76 0.44
+date: 1947-12-15
+clock: Eastern
+reads: down
+cols: | 660 682 662 696 Hol. 678 690 664 626 666 668 684 670 672 680 686 674 688 698
+| ^ | ◗ . ■◗ . ⊙◗ . . ■◗ ◗ ◗ . . . . . . . . .
+| ^ LEAVE | AM . AM AM AM AM AM AM AM AM . AM . . PM PM . PM PM
+| Greenbush | †635 . d718 k720 720 †740 §745 d800 k850 d855 . §1045 . . k230p §345p . §745p †900p
+| Scituate | 638 . 721 723 723 744 748 803 853 858 . 1048 . . 233p 348p . 748p 903p
+| Egypt | 642 . 725 727 727 748 752 807 857 902 ◗. 1052 ◗. ♦. 237p 352p ◗. 752p 907p
+| North Scituate | 645 ■◗. 729 730 730 751 755 810 900 905 AM 1055 PM PM 241p 356p PM 755p 910p
+| Cohasset | 651 AM 735 735 735 756 759 815 905 910 †1025 1059 †1225p d219p 245p 400p †417p 759p 914p
+| Hingham | 659 d724 745 743 743 804 806 823 913 918 1034 1105 1233p 227p 253p 406p 425p 806p 937p
+| East Weymouth | 704 730 - 748 748 809 811 - 918 923 1039 1112 1238p 233p 258p 412p 430p 812p 942p
+| Weymouth Heights | 707 734 - 751 751 813 - - 921 926 1042 - 1241p 236p 301p - 433p - 945p
+| Weymouth | 710 738 757 754 754 816 819 833 924 929 1045 1119 1244p 239p 304p 419p 436p 819p 948p
+| East Braintree | 713 742 - 758 758 820 - - 927 932 1048 - 1247p 242p 307p - 439p - 951p
+| Braintree | 716 745 - 802 802 825 823 - 930 935 1050 1125 1249p 244p 310p 423p 441p 825p 955p
+| South Station | 735 810 820 820 825 845 845 855 955 955 x1125 1145 x125p x325p 330p 445p x530p 845p 1020p
+| ^ Boston. ARRIVE | AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM
+
+[table 36] Providence-Newport. Via Short Line Motor Coach.
+at: 0.09 0.445 0.96 0.53
+date: 1947-12-15
+clock: Eastern
+[note] Tickets routed via New Haven R.R., not accepted. Running time one hour and ten minutes.
+[note] Leave Providence Bus Terminal (one block from R.R. station) *5 45, *6 45, †7 25, *8 05 a.m., then hourly until *1 05 p.m. (Saturdays half-hourly from 8 35 a.m., Sundays half-hourly from 11 35 a.m.) then half-hourly *1 05 p.m. until *8 05, §8 45, *9 15 p.m., then hourly until *2 15 a.m. (Sunday nights and Monday mornings half-hourly from 9 45 p.m.).
+[note] Leave Newport (Short Line Bus Terminal) daily at 4 30, 5 30 a.m., then week-days every 30 minutes, Sunday hourly until 8 30 a.m., then hourly until *1 30 p.m. (Saturdays half-hourly from 9 00 a.m., Sundays half-hourly from 10 00 a.m.) then every 30 minutes from *1 30 p.m. until 6 30 p.m., then hourly until 12 30 a.m. (Sundays half-hourly from 7 00 p.m.).
+
+[table said] Providence-Newport, buses
+from: note
+text: Arrivals are reckoned with the running time that is printed.
+cols: - - - - - - - - - - - - - - -
+days: Dly Dly ExS Dly Dly Dly SO Dly Dly Sat Sat SO SO SO SO
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15 = Bus
+note #4 = Then every hour until
+note #5 = Then every half hour until
+note #8 = Then every hour until
+note #10 = Then every hour until
+note #12 = Then every hour until
+note #14 = Then every hour until
+545 645 725 805 105p 805p 845p 915p 215 835 1235p 1135 1235p 945p 145 | lv Providence Bus Terminal
+655 755 835 915 215p 915p 955p 1025p 325 945 145p 1245p 145p 1055p 255 | ar Newport (Short Line Bus Terminal)
+
+[table said] Newport-Providence, buses
+from: note
+text: Arrivals are reckoned with the running time that is printed.
+cols: - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly ExS ExS Sat Sat SO SO SO SO
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14 = Bus
+note #2 = Then every hour until
+note #3 = Then every hour until
+note #4 = Then every half hour until
+note #5 = Then every hour until
+note #7 = Then every hour until
+note #9 = Then every hour until
+note #11 = Then every hour until
+note #13 = Then every hour until
+430 530 830 130p 630p 1230 600 800 900 100p 1000 100p 700p 1200 | lv Newport (Short Line Bus Terminal)
+540 640 940 240p 740p 140 710 910 1010 210p 1110 210p 810p 110 | ar Providence Bus Terminal
+
+[table 37] Boston-West Hanover-Plymouth
+at: 0.09 0.55 0.96 0.75
+date: 1947-12-15
+clock: Eastern
+reads: down
+cols: | 701 741 B3 721 705 707 733 727 737 781 709 751 711 713 715 743 717 729 723 753
+text: For additional trains between Boston and Braintree, see Table 42.
+| ^ LEAVE | . . . . ◗ ◗ . . . . ◗ ◗ ◗ . . ◗ . . ◗ ◗
+| Boston— {rail-auto} | AM AM . AM †AM dPM PM PM PM PM dPM kPM dPM PM PM PM PM PM †PM †PM
+| 0 South Station {+} | †545 †548 . *930 x1015 x1215p k1235p §115p k122p k130p x215p x415p x415p d435p †517p d533p †600p §615p x715p x940p
+| 10.1 Braintree | 602 612 . 950 †1054 d1252p 1253p 135p - 157p d250p k445p d446p - - - - 635p †750p †1010p
+| 11.4 South Braintree | - 615 . 955 1057 1255p 1258p - 143p 200p 253p 448p 449p 457p 541p 559p 628p - 754p 1013p
+| 14.9 South Weymouth | 611 AM ◗. 1002 1104 102p 104p 144p 150p PM 300p 454p 456p 505p 551p PM 637p 644p 801p 1018p
+| 17.8 arr North Abington | 617 . AM 1008 1109 107p 109p 149p 155p . 305p 459p 500p 510p 558p . 643p 649p 806p 1025p
+---
+| 17.8 lve North Abington | . . †703 . . . . . ●156p . . . PM ●513p ●602p . ●646p . . .
+| 19.3 Rockland, Mass | . . 708 . . . . . ●201p . . . . ●518p ●607p . ●651p . . .
+| 21.0 arr West Hanover | . . 713 . . . . . ●205p . . . . ●522p ●611p . ●655p . . .
+---
+| 19.2 Abington, Mass | 623 . AM 1011 1112 110p 113p 152p 158p . 308p 503p . 514p 603p . 646p 652p 810p 1028p
+| 21.1 Whitman | 628 . . 1017 1116 114p 120p 156p 202p . 312p 507p . 520p 611p . 652p 656p 815p 1032p
+| 24.6 South Hanson | 635 . . 1023 AM PM PM 202p 210p . PM PM . 528p 618p . PM 702p PM PM
+| 27.1 Monponsett | 641 . . 1028 . . . 207p 216p . . . . 534p 624p . . 707p . .
+| 33.3 Kingston | 652 . . 1037 . . . 217p 226p . . . . 544p 636p . . 717p . .
+| 35.4 Cordage | 656 . . 1041 . . . 221p 230p . . . . 549p 641p . . 721p . .
+| 37.4 Plymouth {+} | 700 . . 1045 . . . 225p 234p . . . . 554p 646p . . 725p . .
+| ^ ARRIVE | AM . . AM . . . PM PM . . . . PM PM . . PM . .
+
+[table 37] Plymouth-West Hanover-Boston
+at: 0.09 0.75 0.96 0.905
+date: 1947-12-15
+clock: Eastern
+reads: down
+cols: | 702 740 742 704 706 730 708 710 724 712 734 714 720 728 716 744 718 726 722
+| ^ | . . . ◗ . . . . . . . . . . . . . . .
+| ^ LEAVE | . . . AM AM AM . . AM . . . PM PM . . PM PM .
+| Plymouth | . . . †702 †735 §830 . . §1115 . . . †332p §400p . . †730p §800p .
+| Cordage | . . . 707 740 834 . . 1119 . . . 337p 404p . . 745p 805p .
+| Kingston | . . . 711 744 838 . . 1123 . . . 341p 408p . . 750p 809p .
+| Monponsett | . . . 720 753 848 ◗. ◗. 1133 ◗. . ◗. 350p 418p . . 800p 818p ◗.
+| South Hanson | AM . . 725 758 853 AM AM 1138 PM PM PM 355p 423p . . 807p 823p PM
+| Whitman | †637 . . 733 806 859 †925 †1125 1144 d119p k310p d316p 401p 429p ◗. . 817p 829p †910p
+| Abington, Mass | 642 . . 738 810 903 928 1128 1148 122p 314p 319p 405p 433p PM . 822p 833p 915p
+---
+| lve West Hanover | . . . ●728 ●801 . . . . . . . . . †657p . . . .
+| Rockland, Mass | . . . ●732 ●805 . . . . . . . . . 701p . . . .
+| arr North Abington | . . . ●737 ●810 . . . . . . . . . 706p . . . .
+---
+| North Abington | 647 ◗. ◗. 742 814 906 932 1132 1151 126p 317p 323p 408p 436p 710p . 836p 836p 919p
+| South Weymouth | 652 AM AM 748 820 911 937 1137 1156 131p 322p 328p 414p 441p 715p PM 841p 841p 924p
+| South Braintree | 659 †717 †748 755 826 - 944 1144 - 138p 329p 335p 421p - 721p †736p - - 931p
+| Braintree | 703 720 753 - - 920 947 1147 1205p 141p 332p 338p 425p 450p 724p 740p 853p 849p 935p
+| South Station | 730 745 814 817 848 945 x1025 x1225p 1225p x225p 350p x420p 445p 510p x810p 810p 923p 910p x1020p
+| ^ Boston. ARRIVE | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM

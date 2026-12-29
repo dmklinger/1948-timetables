@@ -1,0 +1,161 @@
+format: 2
+page: rail_0191
+printed: 181
+kind: timetable
+company: New York Central System
+text: The Water Level Route-You Can Sleep
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+‡ = daily, except Saturday.
+¶ = daily, except Monday.
+§ = Sunday only.
+b = stops regularly, but only to receive passengers.
+e = stops on signal to take passengers for Buffalo and beyond.
+f = stops on signal to receive or discharge passengers.
+h = stops on signal to receive passengers for Detroit and beyond.
+i = stops only to discharge passengers.
+k = Saturday only.
+p = stops on signal to leave passengers from St. Thomas and west.
+r = stops on signal to discharge passengers from Chicago.
+v = stops on signal to discharge passengers from Windsor and west and on signal to receive passengers for St. Thomas and beyond.
+x = stops on signal to leave passengers from Windsor and west.
+y = stops on signal to receive passengers for Kalamazoo and beyond.
+z = stops on signal to receive passengers for points beyond Detroit.
+QQ = makes regular stop when schools are open.
+♮ = Stops on signal to discharge passengers from Welland and beyond.
+■ = Motor bus between Welland and Niagra Falls, baggage checked to or from Suspension Bridge and Niagara Falls, N.Y., will be handled via Buffalo.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Pullman, Coach and Dining Car Service, see pages 164-172.
+[note] MISPRINT? column 308 Hammond h1 20 p.m. is the same as Woodlawn 1 20 p.m.
+
+[table 6] Chicago (Central Station) and Detroit to Niagara Falls and Buffalo
+at: 0.08 0.14 0.82 0.96
+date: 1948-02-29
+clock: Central to Michigan City; Eastern east of Michigan City
+reads: down
+cols: | 366 346 362 44 76 48 308 8 364 30 358 360 40 342 322 316 50 374 -
+kind 366 = Motor Train
+name 366 = Motor Train.
+kind 362 = Mixed Train
+name 76 = The Mercury.
+name 30 = The Twilight Ltd.
+name 48 = The Detroiter.
+note 48 = Pullman Cars only.
+name 308 = Advance Wolverine.
+name 8 = The Wolverine.
+name 358 = The Canadian-The Niagara.
+name 40 = North Shore Limited.
+name 322 = The Michigan.
+name 316 = Motor City Special.
+note 316 = Pullman Cars only.
+name 50 = Empire State Express.
+note 50 = All seats in Coaches and Parlor Cars are assigned only upon purchase of tickets.
+note 366,48,8,364,40 rows lv Welland to ar Niagara Falls, N.Y. = Via Ft. Erie.
+kind 322 rows lv Welland to ar Niagara Falls, N.Y. = Motor Bus
+kind #19 rows lv Welland to ar Niagara Falls, N.Y. = Motor Bus
+note 362 rows Suspension Bridge = Train number 380 begins partway down the column, leaving Welland.
+note 76 rows Suspension Bridge = Train number 382 begins partway down the column, leaving Welland.
+note 342 rows Suspension Bridge = Train number 372 begins partway down the column, leaving Welland.
+| ^ (Cent. time.) LEAVE | . . . . . . . . . . . . . . . . . . .
+| Chicago (Cent. Sta.) {+ rail-auto} | . AM . AM AM . PM PM . . PM PM PM PM . PM . . .
+| 0 (Mich. Ave. and Roosevelt Rd.) | . *110 . *845 *930 . *110p *215p . . *750p *805p *1020p *1130p . *1159p . . .
+| 6.5 Woodlawn (63d Street) {+} | . - . 857 940 . 120p 225p . . 800p 815p 1030p 1142p . 1214 . . .
+| 13.1 Kensington {+} | . - . - - . - - . . - - - - . - . . .
+| 20.1 Hammond {+} | . 141 . y918 - . h120p - . . z820p y836p - 1202 . - . . .
+| 29.8 Gary {+} | . - . 929 - . h153p - . . h833p y850p - f1214 . - . . .
+| 35.0 East Gary | . - . - - . - - . . - - - - . - . . .
+| 44.2 Porter {+} | . - . - - . - - . PM - - - - . - . . .
+---
+| Chicago (La Salle St. Sta.) lve. {+} | . . . . . . . . . *430p . . . . . . . . .
+| Englewood | . . . . . . . . . b444p . . . . . . . . .
+---
+| 56.0 Michigan City (C.T.) {+} | . 229 . 957 - . h221p - . - z901p f919p - 1246 . - . . .
+= (Eastern time.)
+| 65.9 New Buffalo {+} | . 350 . - - . - - . - - - - - - - . . .
+| 73.1 Three Oaks {+} | . 401 . - - . - - . - - - - - - - . . .
+| 78.8 Galien {+} | . 413 . - - . - - . - - - - - - - . . .
+| 86.3 Buchanan {+} | . 429 . - - . - - . - - - - - - - . . .
+| 92.9 Niles {+} | . 449 . 1137 1207p . 404p 451p . 702p 1044p 1101p 103 229 - - . . .
+| 105.3 Dowagiac {+} | . 513 . 1157 - . 421p - . - z1101p f1121p - r250 - - . . .
+| 116.5 Decatur {+} | . 526 . ry - . - - . - - r1133p - - - - . . .
+| 124.2 Lawton {+} | . 538 . ry - . - - . - - hr - - - - . . .
+| 128.4 Mattawan {+} | . 544 . - - . - - . - - - - - AM - . . .
+| 141.5 Kalamazoo {+} | . 607 . 1244p 1258p . 501p 538p . 753p 1141p 1204 156 336 †715 - . . .
+| 145.3 Comstock | . - . - - . - - . - - - - - - - . . .
+| 150.3 Galesburg {+} | . 627 . - - . - - . - - - - - - - . . .
+| 154.7 Augusta | . 636 . - - . - - . - - - - - - - . . .
+| 164.3 Battle Creek {+} | . 702 . 130p 123p . 531p 603p . 818p 1211 1239 - 423 740 - . . .
+| 172.1 Ceresco | . - . - - . - - . - - - - - - - . . .
+| 177.4 Marshall {+} | . 722 . 148p - . hr - . - - 1251 - f441 757 - . . .
+| 189.1 Albion {+} | . 742 . 214p - . hr - . - - 107 - f459 810 - . . .
+| 198.6 Parma | . 759 . - - . - - . - - - - - - - . . .
+| 209.4 Jackson {+ rail-auto} | . 834 . 251p 209p . 626p 648p . 905p 100 320 310 545 830 - . . .
+| 219.7 Grass Lake {+} | . 849 . - - . - - . - - - - - - - . . .
+| 230.8 Chelsea {+} | . 906 - - - . - - . - - - - h613 - - . . .
+| 238.1 Dexter | . 919 - - - . - - . - - - - h623 - - . . .
+| 247.6 Ann Arbor {+ rail-auto} | . 935 - 331p 247p . 709p 726p . 943p 149 417 - 641 912 i701 . . .
+| 255.5 Ypsilanti {+} | . 948 - 344p - . 720p - . - - 430 - 658 922 - . . .
+| 267.4 Wayne | . 955 - - - . - - . - - - - - - - . . .
+| 274.4 Dearborn {+} | . 1019 - - - . - - . - - - - - - - . . .
+| 283.5 ar Detroit {+ rail-auto} | AM 1035 - 425p 330p PM 755p 815p PM 1030p 235 515 435 740 955 755 AM . .
+| 283.5 lv Detroit | †525 AM PM 445p PM *700p PM 825p *845p PM 245 AM 455 AM AM AM *820 . .
+| 286.3 Windsor {+ rail-auto} | 540 . †430p 504p . - . 840p 900p . 304 . - . . . 837 . .
+| 296.2 Maidstone | f552 . 446p - . - . - - . - . - . . . - . .
+| 300.7 Essex | 559 . 505p - . - . - f917p . - . - . . . - . .
+| 306.2 Woodslee {+} | f606 . 510p - . - . - - . - . - . . . - . .
+| 310.2 Ruscomb | 613 . 520p - . - . - - . - . - . . . - . .
+| 315.2 Comber {+} | 621 . 540p - . - . - x930p . - . - . . . - . .
+| 321.6 Tilbury {+} | 631 . 635p - . - . - v938p . - . - . . . - . .
+| 328.7 Fletcher {+} | 642 . 647p - . - . - - . - . - . . . - . .
+| 332.7 Buxton | f648 . 652p - . - . - - . - . - . . . - . .
+| 339.1 Charing Cross | 659 . 658p - . - . - - . - . - . . . - . .
+| 341.4 Fargo {+} | 703 . 725p - . - . - - . - . - . . . - . .
+| 346.4 Mull {+} | 711 . 732p - . - . - - . - . - . . . - . .
+| 352.2 Ridgetown {+} | 721 . 750p - . - . - f1009p . - . - . . . e939 . .
+| 357.9 Highgate {+} | 731 . 803p - . - . - - . - . - . . . - . .
+| 360.0 Muirkirk {+} | 735 . 807p - . - . - - . - . - . . . - . .
+| 362.5 Taylor | QQ . - - . - . - - . - . - . . . - . .
+| 366.0 Rodney {+} | 745 . 830p - . - . - ex . - . - . . . - . .
+| 370.4 West Lorne {+} | 754 . 845p - . - . - ex . - . - . . . - . .
+| 376.9 Dutton | 807 . 915p - . - . - ex . - . - . . . - . .
+| 382.9 Iona | 818 . 945p - . - . - - . - . - . . . - . .
+| 386.8 Shedden {+} | 826 . 950p - . - . - - . - . - . . . - . .
+| 395.9 ar St. Thomas {+} | 850 . 1045p 650p . - . 1022p 1108p . *450 . - . . . 1023 . .
+---
+| 411.5 ar London (L. & P.S. Ry.) | 946 . PM 826p . . . . 102 . †725 . . . . . 1142 . .
+---
+| lv London (L. & P.S. Ry.) {+} | †1220p . . *515p . . . *936p *936p . †110 . . . . . *920 . .
+---
+| 395.9 lv St. Thomas {+} | 230p . . 654p . - . 1026p 1113p . *455 . - . . . 1027 . .
+| 406.6 Aylmer | 245p . . - . - . - p1118p . - . - . . . - . .
+| 409.1 Springfield {+} | 249p . . - . - . - p1132p . - . - . . . - . .
+| 420.3 Tillsonburg {+} | 308p . . - . - . - f1146p . - . - . . . - . .
+| 430.8 Hawtrey | f320p . . - . - . - - . - . - . . . - . .
+| 432.1 La Salette | 324p . . - . - . - - . - . - . . . - . .
+| 442.8 Waterford {+} | 350p . . - . - . - ep . f544 . - . . . ei . .
+| 455.5 Hagersville {+} | 415p . . - . - . - f1228 . - . - . . . - . .
+| 462.6 Lythmore | f423p . . - . - . - - . - . - . . . - . .
+| 465.4 Cayuga | 425p . . - . - . - - . - . - . . . - . .
+| 467.1 Edward | f434p . . - . - . - - . - . - . . . - . .
+| 471.9 Canfield Junction {+} | f441p . . - . - . - - . - . - . . . - . .
+| 487.4 Perry {+} | 505p . . - . - . - - . - . - . . . - . .
+| 496.8 ar Welland {+} | 524p . . z831p . - . - 112 . 639 . - . AM . 1205p . PM
+---
+| 496.8 lv Welland | . . . ■840p . . . . . . 639 . . . *1025 . ■1220p . *330p
+| 508.2 Falls View | . . . . . . . . . . . . . . . . . . .
+| 509.3 Victoria Park, Ont. {+} | . . . . . . . . . . . . . . . . . . .
+| 510.5 Niagara Falls, Ont. {+} | . . . ■915p . . . . . . 711 . . . 1105 . ■100p . 410p
+| 511.2 Suspension Bridge {+} | . . [380] ■930p [382] . . . . . 720 . . [372] ■1120 . ■115p . ■425p
+| 512.9 ar Niagara Falls, N.Y. {+} | . . PM ■935p PM . . . . . ♮735 . . AM ■1125 . ■120p PM ■430p
+---
+| 496.8 lv Welland | 524p . *812p - *1132p - . - 112 . . . - *1020 AM . 1205p *320p PM
+| 506.8 Stevensville | 541p . - - - - . - - . . . - - . . - f337p .
+| 514.1 Fort Erie {+} | 555p . 837p 856p 1158p - . - 150 . . . - 1052 . . 1230p 352p .
+| 530.7 Black Rock {+} | 615p . 850p 915p 1215 - . 1243 213 . - . - 1110 . . 1240p 410p .
+| Buffalo (Terrace Sta.) {+} | 627p . i903p i928p 1229 - . - - . ♮816 . - 1123 . . 1253p 423p .
+| 535.2 Buffalo (Cent. Term.) {+} | 640p . 915p 940p 1240 - . 105 235 . 830 . 934 1135 . . 106p 435p .
+| ^ (East. time.) ARR. {rail-auto} | PM . PM PM AM PM . AM AM . AM . AM AM . . PM PM .

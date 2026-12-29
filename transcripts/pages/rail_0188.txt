@@ -1,0 +1,167 @@
+format: 2
+page: rail_0188
+printed: 178
+kind: timetable, equipment
+company: New York Central System
+text: The Water Level Route—You Can Sleep
+text: Condensed Time-Tables
+
+[signs]
+* = Daily
+† = daily, except Sunday
+f = stops on signal to receive or discharge passengers
+h = stops regularly, but only to receive passengers
+i = stops only to discharge passengers
+l = does not handle baggage between Cleveland and Buffalo
+n = stops on signal to receive passengers for Toledo and beyond
+r = carries passengers in Pullman cars only
+y = stops on signal to discharge passengers from Albany and beyond
+z = stops on signal to discharge passengers from points beyond Buffalo—carries passengers in Pullman cars only
+■ = Stops on signal to discharge revenue passengers from St. Louis and beyond and to receive revenue passengers for Indianapolis and beyond
+● = Stops on signal to discharge passengers from beyond St. Louis
+♯ = Stops on signal to discharge revenue passengers from St. Louis and beyond
+
+[table 2] St. Louis, Indianapolis, Cincinnati and Columbus to Buffalo, New York and Boston
+at: 0.11 0.15 0.87 0.75
+clock: Central at St. Louis to Union City; Eastern from Sidney and Cincinnati
+reads: down
+cols: | 426 404 12 28 98 16 98@2 212 24 64 424 10 218 38 446
+name 426 = Cleveland Special
+name 404 = New York Special
+name 12 = Southwestern Limited
+name 16 = Ohio State Limited
+name 212 = Southwestern Limited
+name 24 = The Knickerbocker
+name 424 = The Water Level
+name 38 = The Missourian
+name 446 = Cleveland Special
+note 38 = Does not stop at Cleveland. Through St. Louis-Cleveland cars handled in No. 420 from Indianapolis. (printed sideways beside the column)
+note 12 = New York-Boston Section. (printed sideways in the column beside the Cincinnati rows)
+note 212 rows Lve Cincinnati (Union Term.) to Arr Cleveland (Union Term.) = Mexico-Texas-Oklahoma Section. (printed sideways in the column)
+note 212 rows Lve Albany to (South Station) = This train does not carry baggage. (printed sideways in the column)
+| (Union Station.) | . . . . . . . . . . . . . . .
+| Lve St. Louis (Central time) | . . *910 . . . . *945 *100p . . . . *600p *1132p
+| Lve Mattoon | . . 1120 . . . . ●1201p 303p . . . . 817p 155
+| Lve Paris | . . ■1153 . . . . - - . . . . 852p -
+| Lve Terre Haute | . . 1217p . . . . ●100p 356p . . . . 917p 255
+| Lve Greencastle | . . ■1245p . . . . - - . . . . - -
+---
+| Lve Peoria | . . †705 . . . . . . . . . . . .
+---
+| Lve Indianapolis (Union Sta.) | . . *145p . . . . 230p 513p . . . . 1040p 435
+| Lve Anderson | . . 227p . . . . ●315p 554p . . . . 1135p 525
+| Lve Muncie | . . 249p . . . . ●342p 615p . . . . 1159p 555
+| Lve Union City (C.T.) | . . - . . . . - - . . . . - 628
+| Lve Sidney (E.T.) | . . 447p . . . . - - . . . . - 810
+| Lve Bellefontaine | . . 510p . . . . ●615p 835p . . . . 220 845
+| Lve Marion | . . 605p . . . . ●713p - . . . . - 930
+| Lve Galion | . . ♯630p . . . . ●745p - . . . . - 1005
+| Arr Cleveland (Union Term.) | . . 802p . . . . 920p 1107p . . . . - 1145
+---
+| {numbers} | . . . . . . . . . . . . . . [444]
+---
+| {numbers} | AM PM . . . . . . . . . . . . .
+| Lve Cincinnati (Union Term.) | *915 *1230p . . . *400p . . . . *520p . . . .
+| Lve Middletown | 1000 110p . . . 440p . . . . 605p . . . .
+| Lve Dayton | 1030 140p . . . 505p . . . . 635p . . . .
+| Lve Springfield | 1110 215p . . . 540p . . . . 715p . . . .
+| Lve Columbus | 1215p 315p . . . 635p . . . . 815p . . . *810
+| Lve Galion | 140p 420p . . . 740p . . . . 946p . . . 935
+| Arr Cleveland (Union Term.) | 330p 605p . . . 910p . . . . 1122p . . . 1130
+---
+| {numbers} | [244] [6] [12] . [98] [16] [98] [212] [24] [64] [64] [10] [218] [38] [52]
+---
+| Lve Cleveland (Union Term.) | *410p *655p *820p . *935p *920p *935p *930p *1120p *1155p *1155p *210 l*225 *- *1230p
+| Arr Erie | 700p 905p - . 1118p - 1118p - - 136 136 354 l510 630 250p
+| Arr Westfield | 746p 933p - . - - - - - - - - l543 - 330p
+| Arr Buffalo (Central Term.) | 925p 1045p 1115p . 1245 1220 1245 ●1225 215 305 305 520 l715 805 520p
+---
+| Arr Niagara Falls | PM . . . . . . . . . 811 811 956 956 628p
+---
+| Arr Hamilton (T. H. & B.) | . . . . . . . . . . 652 . 1055 1055 805p
+| Arr Toronto (C. P. Ry.) | . . . . . . . . . . 800 . 1155 1155 910p
+---
+| {numbers} | . [6] [12] [28] [98] [16] [98] [212] [24] [64] [64] [10] AM [38] [52]
+---
+| Lve Buffalo (Central Term.) | . *1100p - - *130 - *130 *1225 *215 *320 *320 *535 . *820 *540p
+| Arr Rochester | . 1205 - - - - - - - 432 432 653 . 926 657p
+| Arr Syracuse | . 126 i159 - 400 i245 400 ●300 447 602 602 843 . 1047 840p
+| Arr Utica | . 225 - - - - - - - 704 704 955 . 1147 956p
+| Arr Schenectady | . - - - 604 - 604 - 645 828 828 1119 . 103p 1148p
+| Arr Albany | . 400 - z500 628 - 628 ●535 715 905 905 1155 . 130p 1215
+---
+| {numbers} | . . . [28] [98] . [98] . AM [64] [64] AM . . [42]
+---
+| Lve Albany | . . . r510 *635 . *635 . . *927 *927 . . . *120
+| Arr Pittsfield | . . . r618 y743 . y743 . . 1037 1037 . . . 238
+| Arr Springfield | . . . r735 y900 . y900 . . 1156 1156 . . . 400
+| Arr Worcester | . . . r847 y1012 . y1012 . . 113p 113p . . . 553
+| Arr Framingham | . . . - y1041 . y1041 . . 143p 143p . . . 636
+| Arr Newtonville | . . . ir935 y1101 . y1101 . . 202p 202p . . . i657
+| Arr Huntington Ave. | . . . r950 1115 . 1115 . . 215p 215p . . . 715
+| Arr Boston | . . . r955 1120 . 1120 . . 220p 220p . . . 720
+| (South Station) | . . . AM AM . AM . . PM PM . . . .
+---
+| {numbers} | . [6] [12] . . [16] . [212] [24] . [64] [10] . [38] [52]
+---
+| Lve Albany | . 408 - . . - . - 720 . 920 1210p . 140p 105
+| Arr Poughkeepsie | . - - . . - . - 830 . 1026 126p . - 228
+| Arr Harmon | . i602 i638 . . i719 . ●748 i922 . i1118 i217p . i334p 345
+| 125th Street | . - - . . - . - - . - - . - i448
+| Grand Central Terminal | . 700 740 . . 820 . 845 1020 . 1215p 315p . 430p 500
+| Arr New York (Eastern time) | . AM . . . AM . . AM . PM PM . . .
+
+[note] Note—Passengers to or from Hot Springs holding tickets to or from Thurmond, W.Va., and beyond, upon application to conductor will be provided without charge with ticket for limousine service from Covington, Va., to Hot Springs, and upon application at Hot Springs will be provided with limousine service to Covington, Va.
+[note] For Pullman, Coach and Dining Car Service, see pages 164-172.
+
+[table 3] St. Louis, Chicago, Indianapolis—Washington and Norfolk. (Via Cincinnati and Chesapeake and Ohio Ry.)
+at: 0.11 0.75 0.60 0.95
+clock: Central; Eastern from Cincinnati
+cols: 24 24@2 12 12@2 | 111 111@2 111@3 407 427
+PM PM AM AM | ^ STATIONS. (Central time.) | PM PM PM PM AM
+*100p *100p *910 *910 | lve St. Louis (Union Station) arr | 355p 355p 355p 1045p 725
+356p 356p 1217p 1217p | lve Terre Haute arr | 1155 1155 1155 650p 340
+---
+[406] [406] [416] [416] | {numbers} | [415] [415] [415] [405] [437]
+---
+*100p *100p *935 *935 | lve Chicago (Central Sta.) arr | 240p 240p 240p 835p 735
+340p 340p 1220p 1220p | lve Lafayette arr | 1140 1140 1140 553p 346
+520p 520p 145p 145p | lve Indianapolis arr | 1010 1010 1010 430p 145
+905p 905p 510p 510p | arr Cincinnati (E.T.) lve | *900 *900 *900 *320p *1155p
+---
+[46] [4] [42] [2] | {numbers} (Chesapeake and Ohio Ry.) | [5] [41] [1] [43] [3]
+---
+*1055p *1010p *730p *630p | lve Cincinnati arr | 700 755 825 200p 245p
+730 630 255 155 | arr White Sulphur Springs lve | 520p 1210 1235 546 620
+Note 810 . . | arr Hot Springs lve | Note Note Note Note Note
+. 1240p . 815 | arr Washington lve | *1145 . *630p . *1125p
+---
+115p PM 830 AM | arr Richmond lve | 1201p 635p PM 1100p PM
+350p . 1115 . | arr Phoebus (Ft. Monroe) lve | 935 410p . 710p .
+410p . 1140 . | arr Norfolk lve | *915 *345p . *645p .
+PM . AM . | ^ | AM PM . PM .
+
+[table 3a] Chicago-Huntington-Charleston, W.Va.-Hinton, W.Va.-Phoebus, Va. (Via Toledo and Chesapeake and Ohio Ry.)
+at: 0.60 0.75 0.89 0.95
+clock: Central; Eastern from Toledo
+cols: 98 | 65
+*230p | lve Chicago (La Salle St. Sta.) arr | 825
+h245p | lve Englewood arr | i810
+n305p | lve Gary arr | -
+353p | lve South Bend arr | -
+418p | lve Elkhart arr | 607
+715p | arr Toledo (E.T.) lve | *507
+---
+[46-14] | {numbers} (Chesapeake and Ohio Ry.) | [47]
+---
+*805p | lve Toledo (E.T.) arr | 445
+1100p | arr Columbus lve | 145
+242 | arr Huntington lve | 1010p
+830 | arr Charleston lve | 855p
+1134 | arr Thurmond lve | 721p
+105p | arr Hinton lve | 635p
+. | arr Phoebus lve | *935
+
+[equipment] Table 3a
+Sleeping car | Chicago to Hinton, W.Va. | 12 Sec., D.R. | In C. & O. No. 46 from Toledo. (Occupied at Huntington until 6 55 a.m. and handled in C. & O. No. 14 beyond.)
+Sleeping car | Phoebus, Va., to Chicago | 12 Sec., D.R. | From C. & O. No. 47 at Toledo.

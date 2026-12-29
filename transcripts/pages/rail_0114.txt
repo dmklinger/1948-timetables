@@ -1,0 +1,36 @@
+format: 2
+page: rail_0114
+printed: 104
+kind: timetable, map
+company: The New York, New Haven and Hartford R.R. Co.
+text: Daily Train Boston and Washington
+text: Electrified service between Washington and New Haven
+
+[train] The Senator | Daily | Boston and Washington
+at: 0.13 0.15 0.50 0.22
+cols: -
+1200p | lv Boston (N. Y. N. H. & H. R.R.)
+100p | lv Providence (N. Y. N. H. & H. R.R.) {ditto}
+328p | lv New Haven (N. Y. N. H. & H. R.R.) {ditto}
+701p | arr North Philadelphia (Penna. R.R.)
+740p | arr Wilmington (Penna. R.R.) {ditto}
+842p | arr Baltimore (Penna. R.R.) {ditto}
+925p | arr Washington (Penna. R.R.) {ditto}
+
+[train] The Senator | Daily | Washington and Boston
+at: 0.64 0.15 0.97 0.22
+cols: -
+100p | lv Washington (Penna. R.R.)
+142p | lv Baltimore (Penna. R.R.) {ditto}
+244p | lv Wilmington (Penna. R.R.) {ditto}
+322p | lv North Philadelphia (Penna. R.R.) {ditto}
+645p | arr New Haven (N. Y. N. H. & H. R.R.)
+908p | arr Providence (N. Y. N. H. & H. R.R.) {ditto}
+1010p | arr Boston (N. Y. N. H. & H. R.R.) {ditto}
+
+[equipment] The Senator, Daily
+Coaches
+Parlor cars
+Dining car
+
+[skipped] map of the New York, New Haven and Hartford system

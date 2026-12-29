@@ -1,0 +1,138 @@
+format: 2
+page: rail_0200
+printed: 190
+kind: timetable
+company: New York Central System
+text: The Water Level Route—You Can Sleep
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+h = Stops regularly, but only to receive passengers.
+k = Saturday only.
+n = Stops Friday only to receive passengers.
+p = Daily, except Saturday and Sunday.
+q = Stops daily, except Saturday, Sunday and holidays.
+s = Stops Sunday only.
+v = Stops daily, except Sunday.
+x = Stops Saturday only.
+z = Stops Friday and Saturday only to receive passengers.
+♮ = This train does not carry baggage.
+○ = Does not run on April 19.
++ = Coupon stations.
+
+[note] For Explanation of Signs, see following page (the wording above is from that page, "Explanation of Signs—Pages 190-191").
+[note] For Pullman, Coach and Dining Car Service, see pages 164-172.
+
+[table 12] Boston, Worcester, Springfield and Pittsfield to Albany
+at: 0.10 0.16 0.93 0.78
+date: 1948-02-29
+clock: Eastern
+reads: down
+cols: 9 1409 3807 3 61 65 575 67 71 75 551 49 553 79 2211 81 77 31 83 5417 23
+name 49 = The Knickerbocker.
+note 3807 = Runs Sunday only.
+note 67 = Will not run April 19.
+note 71 = Runs Sunday only.
+note 79 = Runs Sunday only.
+note 81 = Will not run Saturday or Sunday nor April 19.
+note 77,31,83 = Runs Saturday only.
+note 5417 = Runs Sunday only, except will not run May 30.
+note 23 = Does not run Saturday or Sunday.
+
+. . . . . ♮ . . . . . . . . . . ♮ . . . . | ^ (Eastern time.) [LEAVE
+. . . AM AM AM AM AM AM AM AM AM PM PM . PM PM PM PM . PM | ^ (South Station.)
+. . . †340 †637 †725 *800 †823 §910 †1010 *1015 *1100 *1215p §1225p . p1235p k1238p k100p k120p . p200p | 0 Boston {+}
+. . . 344 641 729 804 827 914 1014 1019 1102 1219p 1229p . 1239p 1242p 104p 124p . 204p | Trinity Place {+}
+. . . 350 647 737 - 835 920 1020 - - - 1235p . 1246p - - - . - | 4.3 Allston
+. . . - 650 740 - - - - - - - - . - - - - . - | 5.1 Brighton
+. . . - 653 743 - 838 925 1024 - - - 1238p . 1250p - - - . - | 5.8 Faneuil
+. . . - 659 747 - 841 931 1032 - - - 1242p . 1253p - - - . 216p | 7.1 Newton
+. . . - 702 750 816 844 935 1035 1031 h1118 1231p 1245p . 1256p - 115p - . 220p | 8.1 Newtonville {+}
+. . . 400 705 754 - 847 938 1039 - - - 1248p . 1259p - - - . 224p | 9.2 West Newton
+. . . - 708 758 - 850 942 1042 - - - 1251p . 102p - - - . 228p | 10.3 Auburndale
+. . . 404 711 800 - 853 944 1045 - - - 1253p . 105p 1258p - 141p . 231p | 10.9 Riverside
+. . . - 715 804 - 858 948 1050 - - - 1257p . 109p 102p - 145p . 235p | 12.6 Wellesley Farms
+. . . - 718 807 - 901 952 1054 - - - 1259p . 112p 105p - 149p . 239p | 13.5 Wellesley Hills
+. . . 409 730 810 - 904 956 1102 - - z1239p 103p . 115p 108p - 152p . 243p | 14.7 Wellesley {+}
+. . . 414 735 815 - 910 1002 1108 - - - 108p . 121p 114p - 157p . 251p | 17.6 Natick
+. . . 422 743 823 835 917 1009 1115 1048 1136 1248p 115p . 130p 122p 135p 205p . 259p | ar 21.4 Framingham {+}
+. . . 425 746 AM 836 AM 1010 AM 1049 1136 1249p 116p . PM 123p 136p PM . 304p | lv 21.4 Framingham
+. . . 431 752 . - . 1015 . - - - 121p . . 128p - . . 310p | 24.2 Ashland
+. . . 436 758 . - . 1020 . - - - 126p . . 133p - . . 316p | 27.5 Cordaville
+. . . - 801 . - . 1022 . - - - 128p . . 135p - . . 318p | 28.1 Southville
+. . . 445 811 . - . 1029 . - - - 134p . . 140p 149p . . 324p | 31.9 Westboro
+. . . 457 822 . - . 1038 . - - - 143p . . 150p - . . 338p | 37.9 North Grafton
+. . . 511 835 . 904 . 1050 . 1117 1206p 117p 154p . . 202p 207p . . 350p | ar 44.3 Worcester {+}
+. . . 522 AM . 908 . AM . 1122 1206p 121p PM . . PM 210p . . 407p | lv 44.3 Worcester
+. . . - . . - . . . - - - . . . . - . . - | 47.9 Jamesville
+. . . 538 . . - . . . - - - . . . . - . . 418p | 53.1 Rochdale
+. . . 547 . . - . . . - - - . . . . - . . 426p | 57.5 Charlton
+. . . 554 . . - . . . - - - . . . . - . . 432p | 61.9 South Spencer
+. . . 559 . . - . . . - - - . . . . - . . 437p | 63.8 East Brookfield
+. . . 605 . . - . . . - - - . . . . - . . 446p | 67.0 Brookfield
+. . . 610 . . - . . . 1155 - - . . . . 243p . . 450p | 69.6 West Brookfield
+. . . 616 . . 943 . . . 1201p - - . . . . - . . 454p | 72.6 Warren
+. . . 621 . . - . . . 1209p - - . . . . - . . 501p | 74.9 West Warren
+. . . - . . - . . . - - - . . . . - . . - | 78.4 West Brimfield
+. . . 631 . . 957 . . . 1221p - - . . . . 300p . . 512p | ar 83.6 Palmer {+}
+. . . 635 . . 958 . . . 1222p - - . . . . 301p . . 516p | lv 83.6 Palmer
+. . . 644 . . - . . . - - - . . . . - . . 524p | 88.7 North Wilbraham
+. . . 658 . . 1020 . . . 1245p 115p 225p . . . . 321p . . 539p | ar 98.3 Springfield {+}
+. . . 714 . . 1030 . . . PM 115p PM . . . . PM . . PM | lv 98.3 Springfield
+. . . 720 . . - . . . . - . . . . . . . . . | 100.9 West Springfield
+. . . 733 . . 1046 . . . . 146p . . . . . . . . . | ar 107.9 Westfield {+}
+. . . 737 . . 1047 . . . . 148p . . . . . . . . . | lv 107.9 Westfield
+. . . 748 . . - . . . . - . . . . . . . . . | 112.9 Woronoco
+. . . 753 . . - . . . . - . . . . . . . . . | 115.4 Russell
+. . . 800 . . 1104 . . . . - . . . . . . . . . | 119.3 Huntington
+. . . 809 . . 1113 . . . . 214p . . . . . . . . . | 125.8 Chester
+. . . 819 . . - . . . . - . . . . . . . . . | 130.6 Middlefield
+. . . 830 . . - . . . . - . . . . . . . . . | 134.1 Becket
+. . . 839 . . - . . . . - . . . . . . . . . | 137.7 Washington
+. . . 850 . . s1144 . . . . - . . . . . . . . . | 141.9 Hinsdale
+♮ . ♮ 859 . . x1149 . . . . q254p . . . . . . . . . | 145.3 Dalton
+AM AM AM 908 . . 1157 . . . . 303p . . PM . . . . PM . | ar 150.6 Pittsfield {+}
+*640 †700 §710 916 . . 1202p . . . . 303p . . †413p . . . . §510p . | lv 150.6 Pittsfield
+- - - - . . - . . . . - . . - . . . . - . | 156.7 Richmond Summit
+- 713 - 929 . . - . . . . - . . 426p . . . . - . | 158.8 Richmond
+- - - - . . - . . . . - . . - . . . . - . | 159.8 Richmond Furnace
+- - - 934 . . - . . . . - . . 432p . . . . 529p . | 161.8 State Line
+658 - - - . . - . . . . - . . - . . . . - . | 163.6 Edwards Park
+704 725 737 943 . . x1225p . . . . - . . 439p . . . . 537p . | 167.0 Canaan
+713 732 745 952 . . - . . . . - . . 446p . . . . 544p . | 171.4 East Chatham
+722 741 755 1003 . . 1238p . . . . 346p . . 455p . . . . 555p . | ar 177.2 Chatham {+}
+728 AM AM 1006 . . 1239p . . . . 346p . . PM . . . . PM . | lv 177.2 Chatham
+737 . . 1015 . . - . . . . - . . . . . . . . . | 182.1 Chatham Center
+743 . . 1020 . . 1251p . . . . - . . . . . . . . . | 184.7 Niverville
+750 . . - . . - . . . . - . . . . . . . . . | 187.4 Post Road Crossing
+756 . . 1028 . . - . . . . - . . . . . . . . . | 190.1 Van Hoesen
+801 . . 1033 . . - . . . . - . . . . . . . . . | 192.4 Brookview
+806 . . - . . - . . . . - . . . . . . . . . | 195.4 East Greenbush
+820 . . 1050 . . 115p . . . . 420p . . . . . . . . . | 200.4 Albany {+}
+AM . . AM . . PM . . . . PM . . . . . . . . . | ^ (Eastern time.) [ARRIVE
+
+[note] Continued on following page.
+
+[table 12a] Additional Trains—Boston to Riverside—Via Main Line
+at: 0.10 0.80 0.66 0.93
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: 153 341 339 179 183 187 189 191 193 195 113
+♮○ ♮○ ♮○ ♮○ PM ♮○ ♮PM ♮○ ♮○ ♮○ PM | ^ (Eastern time.) [LEAVE
+†708 k1223p k105p †230p †426p p445p †500p p525p †528p p545p †612p | 0 Boston (South Station) {+}
+712 1227p 109p 234p 430p 449p 504p 529p 532p 549p 616p | Trinity Place {+}
+- - 114p - 435p - 510p - 538p - 621p | 3.1 University
+719 1233p 117p 242p 438p 455p 513p - 541p - 624p | 4.3 Allston
+- 1235p 119p - 440p 457p - - 544p - 627p | 5.1 Brighton
+723 1238p 122p 246p 443p 500p 517p 539p 547p 559p 630p | 5.8 Faneuil
+728 1241p 125p 249p 447p 503p 521p 543p 550p 603p 633p | 7.1 Newton
+732 1244p 128p 252p 451p 506p 524p 546p 553p 606p 636p | 8.1 Newtonville {+}
+736 1247p 131p 255p 454p 509p 527p 549p 557p 609p 639p | 9.2 West Newton
+739 1250p 134p 258p 457p 513p 530p 552p 600p 612p 642p | 10.3 Auburndale
+742 1252p 137p 300p 500p 515p 533p 555p 602p 615p 645p | 10.9 Riverside
+AM PM PM PM PM PM PM PM PM PM PM | ^ [ARRIVE
+
+[note] For trains Boston to Riverside, via Highland Branch, see Table 92.

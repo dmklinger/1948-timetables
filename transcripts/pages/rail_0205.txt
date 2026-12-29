@@ -1,0 +1,212 @@
+format: 2
+page: rail_0205
+printed: 195
+kind: timetable
+company: New York Central System
+text: The Water Level Route - You Can Sleep
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday.
+b = Stops on signal to receive revenue passengers.
+f = Stops on signal to receive or discharge passengers.
+h = Stops to leave revenue passengers from points south of Kankakee.
+i = Stops only to discharge passengers.
+j = Stops on signal to leave revenue passengers from Indianapolis and beyond.
+n = Stops on signal week-days to leave revenue passengers from Indianapolis and beyond; and receive revenue passengers for Cincinnati and beyond; on Sunday stops regularly.
+r = Stops on signal Sunday only to discharge revenue passengers.
+s = Stops Sunday only.
+t = Stops to receive revenue passengers for Kankakee or Chicago and beyond.
+u = Stops on signal to discharge revenue passengers from Cincinnati and receive revenue passengers for Chicago.
+x = Stops on signal daily, except Sunday, to receive or discharge revenue passengers; regular stop Sunday.
+y = Stops on signal daily, except Sunday, to receive or discharge revenue passengers.
+z = Stops regularly on week-days; on Sunday stops on signal.
+# = Stops on signal to leave revenue passengers from points south of Cincinnati.
+♮ = Stops on signal to receive revenue passengers for Indianapolis and beyond.
+● = Stops on signal to take revenue passengers for points south of Kankakee.
+■ = Stops regularly, but only to receive passengers.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Pullman, Coach and Dining Car Service, see pages 164-172.
+
+[table 21] Cincinnati to Indianapolis and Chicago
+at: 0.085 0.14 0.51 0.70
+date: 1948-02-29
+clock: Eastern to Elizabethtown; from Lawrenceburg Junction Central
+cols: 3 415 419 405 443 437
+name 3 = The James Whitcomb Riley.
+note 3 rows Templeton to Aroma Park = All Seats Reserved. No Extra Charge.
+name 415 = Chicago Special.
+name 419 = White City Special.
+name 405 = The Sycamore.
+name 443 = Chicago Night Express.
+name 437 = Royal Palm.
+AM AM Noon PM PM PM | ^ (Eastern time.)
+*830 *900 *1200p *320p *1010p *1155p | 0 lve Cincinnati (Un. Term.) {+ rail-auto}
+- - - - - - | 9.9 Delhi
+- - - - - - | 11.3 Fern Bank
+- - - - - - | 12.4 Addyston
+- - - - - - | 12.9 Sekitan
+- - - - - - | 13.6 Griffith
+- - - - - - | 14.6 North Bend
+- - - - - - | 15.4 Cleves
+- - - - - - | 17.0 Valley Junction
+- - - - - - | 18.8 Elizabethtown (E.T.)
+= (Central time.)
+- - ♮1125 - b941p - | 21.6 Lawrenceburg Junction
+- - - - - - | 27.2 Guilford
+- - - - - - | 30.7 Bonnell
+- - - - - - | 36.1 Weisburg
+- - 1145 - - - | 39.2 Sunman
+- - - - - - | 41.1 Spades
+- - - - - - | 44.5 Morris
+- s854 1158 313p 1020p - | 47.1 Batesville {+}
+- - - - - - | 53.3 New Point
+- - - - - - | 57.9 McCoy
+- 913 1218p 332p 1048p 1230 | 62.1 Greensburg {+}
+- - - - - - | 67.1 Adams
+- - - - - - | 72.0 St. Paul
+- - - - - - | 74.6 Waldron
+- 933 1238p 352p 1114p #101 | 82.1 Shelbyville {+}
+- - - - - - | 88.6 Fairland
+- - - - - - | 95.9 Acton
+- - - - - - | 103.0 Beech Grove
+915 1010 120p 430p 1205 145 | 108.9 arr Indianapolis {+ rail-auto}
+925 1020 130p 440p 1220 155 | 108.9 lve Indianapolis
+- - - - - - | 119.7 Augusta
+- - - - - - | 124.5 Zionsville
+- - - - - - | 129.9 Whitestown
+- u1052 201p - 100 - | 137.6 Lebanon {+}
+- - - - - - | 142.7 Hazelrigg
+- - y212p - 114 - | 146.8 Thorntown {+}
+- - z220p - - - | 152.6 Colfax {+}
+- - z227p - - - | 157.5 Clark's Hill {+}
+- - - - - - | 161.0 Stockwell
+- - - - - - | 165.2 North Crane
+1027 1140 255p 553p 205 346 | 173.3 Lafayette {+}
+- - - - - - | 191.9 Templeton
+- - - - - - | 196.0 Atkinson
+- - - - - - | 198.2 Swanington
+- - 333p - 250 - | 201.5 Fowler {+}
+- - 341p - 303 - | 208.2 Earl Park
+- - - - - - | 210.5 Sheff
+- - - - - - | 213.2 Raub
+- - 354p - 320 t505 | 218.3 Sheldon {+}
+- - 358p - - - | 222.4 Iroquois
+- - f403p - - - | 226.6 Donovan
+- - x409p - - - | 231.9 Beaverville
+- - - - - - | 237.6 St. Anne
+- - - - - - | 243.8 Aroma Park
+i1145 115p 440p 725p 415 610 | 248.1 Kankakee {+}
+- - - - h457 - | 283.9 Harvey {+}
+- - - - h503 - | 289.4 Kensington {+}
+i1245p 224p 546p 821p 513 720 | 296.0 Woodlawn (63d Street) {+}
+1255p 240p 600p 835p 530 735 | 302.5 arr Chicago (Central Station, Michigan Ave. & Roosevelt Road) (Central time.) {+ rail-auto}
+PM PM PM PM AM AM | ^
+
+[table 21] Chicago to Indianapolis and Cincinnati
+at: 0.51 0.14 0.93 0.70
+date: 1948-02-29
+clock: Central to Lawrenceburg Junction; from Elizabethtown Eastern
+cols: 414 416 406 4 438 410 436
+name 414 = Indianapolis Mail.
+name 416 = Cincinnati Special.
+name 406 = Carolina Special.
+note 4 rows Aroma Park to Swanington = All Seats Reserved. No Extra Charge.
+name 4 = The James Whitcomb Riley.
+name 438 = Cincinnati Night Express.
+name 410 = Royal Palm.
+AM AM PM PM PM PM . | ^ (Central time.) (Central Station, Michigan Ave. & Roosevelt Road.)
+†715 *935 *100p *440p *920p *1145p . | lve Chicago
+726 945 111p ■451p 930p 1156p . | Woodlawn (63d Street)
+●734 - - - ●939p - . | Kensington
+- - - - ●947p - . | Harvey
+830 1042 210p ■545p 1040p 105 . | Kankakee
+838 - - - - - . | Aroma Park
+846 - - - - - . | St. Anne
+853 r1101 - - - - . | Beaverville
+901 - - - - - . | Donovan
+908 - - - - - . | Iroquois
+920 - - - 1115p - . | Sheldon
+927 - - - - - . | Raub
+f930 - - - - - . | Sheff
+935 - - - - - . | Earl Park
+945 - - - 1137p - . | Fowler
+951 - - - - - . | Swanington
+- - - - - - . | Atkinson
+1001 - - - - - . | Templeton
+1046 1220p 340p 700p 1220 240 . | Lafayette
+- - - - - - . | North Crane
+1102 - - - - - . | Stockwell
+1108 - - - - - . | Clark's Hill
+1118 - - - - - . | Colfax
+1128 - - - 101 - . | Thorntown
+f1136 - - - - - . | Hazelrigg
+1148 - 422p - 119 - . | Lebanon
+1158 - - - - - . | Whitestown
+1207p - - - - - . | Zionsville
+1217p - - - - - . | Augusta
+1240p 135p 505p 810p 215 410 . | arr Indianapolis
+PM . . . . . AM | ^
+. 145p 520p 820p 230 420 *710 | lve Indianapolis
+. - - - - - - | Beech Grove
+. - - - - - f730 | Acton
+. - - - - - 739 | Fairland
+. 220p 558p - 313 - 750 | Shelbyville
+. - - - - - f801 | Waldron
+. - - - - - f805 | St. Paul
+. - - - - - f810 | Adams
+. 248p 626p - 351 526 825 | Greensburg
+. - - - - - - | McCoy
+. - - - - - 838 | New Point
+. 308p n645p - 416 - 850 | Batesville
+. - - - - - 857 | Morris
+. - - - - - - | Spades
+. - - - - - 910 | Sunman
+. - - - - - - | Weisburg
+. - - - - - - | Bonnell
+. - - - - - 928 | Guilford
+. 337p j715p - j450 j615 940 | Lawrenceburg Junction (C.T.)
+= (Eastern time.)
+. - - - - - - | Elizabethtown
+. - - - - - - | Valley Junction
+. - - - - - 1048 | Cleves
+. - - - - - - | North Bend
+. - - - - - - | Griffith
+. - - - - - - | Sekitan
+. - - - - - - | Addyston
+. - - - - - - | Fern Bank
+. - - - - - - | Delhi
+. 510p 905p 1110p 630 750 1125 | arr Cincinnati (Un. Term.) (Eastern time.)
+. PM PM PM AM AM AM | ^
+
+[table 22] Indianapolis-Anderson-Wabash and Elkhart
+at: 0.085 0.715 0.51 0.945
+date: 1948-02-29
+clock: Central
+cols: 418-140 | 139-423
+PM | ^ LEAVE] [ARRIVE (Central time.) | AM
+†530p | Indianapolis {+ rail-auto} | 1010
+617p | arr Anderson lve | 910
+---
+†630p | 0 lve Anderson {+} arr | 905
+655p | 11.9 Alexandria {+} | 839
+703p | 17.3 Summitville | 824
+711p | 22.6 Fairmount {+} | 817
+717p | 27.0 Jonesboro | 811
+735p | 32.7 Marion {+} | 759
+748p | 41.8 La Fontaine | 743
+804p | 52.0 Wabash {+} | 730
+815p | 59.3 Urbana {+} | 719
+829p | 66.3 North Manchester {+} | 702
+843p | 74.0 Silver Lake | 644
+851p | 77.9 Claypool | 633
+912p | 85.7 Warsaw (Winona Lake) {+} | 622
+923p | 92.4 Leesburg | 611
+930p | 97.9 Milford (Wawasee) | 602
+940p | 104.0 New Paris | 553
+1002p | 110.3 Goshen {+} | 538
+1020p | 120.2 Elkhart {+} | †525
+PM | ^ ARRIVE] [LEAVE | AM

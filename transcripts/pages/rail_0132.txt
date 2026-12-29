@@ -110,17 +110,29 @@ clock: Eastern
 [note] Leave Fall River (Union Coach Terminal) daily 6 00 and 6 45 a.m., except Sat. and Sun., daily at 7 00, 7 50 and 9 00 a.m., then every hour until 2 00 p.m., then every 30 minutes until 8 00 p.m., then every hour until 2 00 a.m.
 [note] Leave Newport (Short Line Terminal) daily 6 00 a.m., then every hour until 1 00 p.m., then every 30 minutes until 7 00 p.m., then every hour until 1 00 a.m.
 
-[table said] Fall River-Newport, bus departures
+[table said] Fall River-Newport, buses
 from: note
+text: Arrivals are reckoned with the running time that is printed.
 cols: - - - - - - - -
+days: mon_to_fri mon_to_fri Dly Dly Dly Dly Dly Dly
 kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+note #5 = Then every hour until
+note #6 = Then every half hour until
+note #7 = Then every hour until
 600 645 700 750 900 200p 800p 200 | lv Fall River (Union Coach Terminal)
+645 730 745 835 945 245p 845p 245 | ar Newport (Short Line Terminal)
 
-[table said] Newport-Fall River, bus departures
+[table said] Newport-Fall River, buses
 from: note
+text: Arrivals are reckoned with the running time that is printed.
 cols: - - - -
+days: Dly Dly Dly Dly
 kind #1,#2,#3,#4 = Bus
+note #1 = Then every hour until
+note #2 = Then every half hour until
+note #3 = Then every hour until
 600 100p 700p 100 | lv Newport (Short Line Terminal)
+645 145p 745p 145 | ar Fall River (Union Coach Terminal)
 
 [table 31] Boston and Hartford
 at: 0.10 0.70 0.65 0.90
