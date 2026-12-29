@@ -4,6 +4,14 @@ The step before these, reading the scans (run_all, hlines, bold, marks, centre, 
 import os,subprocess,sys,time
 from pathlib import Path
 R=Path(__file__).resolve().parent.parent; PY=sys.executable
+LIMIT=dict(join=30,build=30,trips=8,check=8)      # minutes; the usual times are 7, 4, 1 and 1. A step that takes longer than this is caught in a loop
+def limited(c,most,**kw):
+    p=subprocess.Popen(c,**kw)
+    try: out,_=p.communicate(timeout=most)
+    except subprocess.TimeoutExpired:
+        subprocess.run(['taskkill','/T','/F','/PID',str(p.pid)],capture_output=True) if os.name=='nt' else p.kill()      # with what it has started itself
+        out,_=p.communicate(); out+=f'\nSTOPPED after {most//60} minutes: it seems to be caught in a loop (node work/where.mjs PID tells where, while it runs)\n'.encode()
+    return subprocess.CompletedProcess(c,p.returncode,out)
 STEPS=[('finalize',[PY,'tools/finalize.py']),('baseline',[PY,'tools/baseline.py']),('parse',[PY,'tools/parse.py']),('publish',[PY,'tools/publish.py']),('build',[PY,'tools/build_site.py']),('cars',[PY,'tools/cars.py']),('join',['node','--max-semi-space-size=128','tools/join_runs.mjs']),('trips',['node','--max-semi-space-size=128','tools/share_runs.mjs']),('sections',['node','tools/sections.mjs']),('stamp',['node','tools/stamp.mjs']),('check',['node','tools/check.mjs'])]
 if __name__=='__main__':
     names=[n for n,_ in STEPS]
@@ -12,7 +20,7 @@ if __name__=='__main__':
     if first not in names: sys.exit('steps: '+', '.join(names))
     (R/'work/log').mkdir(parents=True,exist_ok=True)
     for n,c in STEPS[names.index(first):]:
-        t=time.time(); p=subprocess.run(c,cwd=R,env={**os.environ,'PYTHONUTF8':'1','PYTHON':PY,'W':os.environ.get('W',str(max(2,(os.cpu_count() or 4)-2)))},stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+        t=time.time(); p=limited(c,LIMIT.get(n,20)*60,cwd=R,env={**os.environ,'PYTHONUTF8':'1','PYTHON':PY,'W':os.environ.get('W',str(max(2,(os.cpu_count() or 4)-2)))},stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
         (R/f'work/log/{n}.txt').write_bytes(p.stdout); print(f'{n:9}{time.time()-t:5.0f} s'+('' if not p.returncode else '  FAILED'),flush=True)
         if n=='check' or p.returncode: print(p.stdout.decode('utf8','replace')[-6000:])
         if p.returncode: sys.exit(1)      # a step that fails leaves the later ones undone
