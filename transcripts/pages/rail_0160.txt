@@ -1,0 +1,184 @@
+format: 2
+page: rail_0160
+printed: 150
+kind: timetable
+company: The Delaware and Hudson Railroad Corporation
+
+[signs]
+* = Daily
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+a = Connection for Ottawa made at Montreal west.
+b = Stops on signal to discharge passengers from Albany, Troy or points beyond, and to receive for Montreal or points beyond.
+c = Stops on signal Monday to Friday, inclusive; regular stop Saturday and Sunday
+d = Stops only to receive passengers.
+e = Passenger must hold reserved seat.
+f = Stops on signal.
+k = Saturday only.
+t = Stops only to discharge passengers.
+x = Stops on signal to receive passengers for Plattsburg and points north and to discharge passengers from Troy, Albany and points south.
+z = Stops to discharge passengers from Troy and points south.
+⊡ = Non-agency station, no baggage handled.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[note] Standard: Eastern time.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[note] For Equipment, see page 149.
+
+[table 1] Saratoga and Champlain Divisions
+at: 0.13 0.11 0.96 0.595
+date: 1947-12-07
+clock: Eastern
+reads: down
+cols: | 9 1 3 35 17 5 41 7
+name 9 = Montreal Limited.
+note 9 rows Mechanicville to Plattsburg = Montreal Limited. AIR-CONDITIONED. (printed sideways in the column)
+name 35 = The Laurentian.
+note 35 rows Fort Edward to Dresden = The Laurentian. (printed sideways beside the column)
+note 41 = No baggage carried. (printed sideways in the column)
+| ^ (N.Y.C.) [LEAVE | PM AM AM AM . PM PM PM
+| New York (Grand Cent. Term.) | *1115p †1205 *810 *915 . †115p †420p *730p
+| New York (125th Street) | d1125p d1215 d820 d925 . d125p - -
+---
+| ^ [LEAVE | . AM PM PM . PM PM PM
+| 0 lv Albany {+ ♁} | . †700 *1215p *1250p . †515p †730p *1155p
+| 3.3 Menands {⊡} | . f707 - - . 522p - -
+| 3.9 Cemetery {⊡} | . - - - . - - -
+| 4.7 Colonie {⊡} | . 711 - - . 526p - -
+| 6.0 Watervliet {+ ♁} | . 715 1228p - . 532p 743p 1208
+---
+| ^ [LEAVE | AM . . . . . . .
+| 7.8 Troy {+ ♁} | *221 . . . . . . .
+---
+| 8.8 Cohoes {+ ♁} | - 723 1234p - . 540p 750p 1216
+| 10.7 West Waterford {+ ♁} | - 728 c1238p - . 546p 754p -
+| 18.9 Mechanicville {+ ♁} | - 743 1250p - . 558p 806p 1234
+| 25.4 Round Lake {+ ♁} | - 753 c1259p - . 608p 815p f1243
+| 31.6 Ballston Spa {+ ♁} | - 808 112p - . 620p 828p 1256
+| 38.3 ar Saratoga Springs {+ ♁} | - 820 125p 148p . 632p 840p 108
+| 38.3 lv Saratoga Springs | - 828 130p 150p . 637p . 115
+| ^ | . . . . . . PM .
+| 55.4 ar Fort Edward {+ ♁} | - 853 153p 212p . 700p . 140
+---
+| 55.4 lv Fort Edward | - 903 158p 214p . 702p . 150
+| 62.9 Smith's Basin {⊡} | - 915 - - . - . -
+| 66.8 Fort Ann {+ ♁} | - 921 f213p - . f717p . -
+| 70.8 Comstock {+ ♁} | - 927 f218p - . f723p . f209
+| 77.4 ar Whitehall {+ ♁} | - 940 230p 240p . 735p . 222
+| ^ | . . . . PM . . .
+| 77.4 lv Whitehall | - 950 . 248p §300p 745p . 230
+| ^ | . . PM . . . . .
+| 87.2 Dresden {+ ♁} | - 1010 . - f317p f801p . f246
+| 92.2 Putnam {⊡} | - 1018 . - f325p f808p . -
+| 99.5 Fort Ticonderoga {+ ♁} (Ticonderoga) | - 1038 . 320p 337p 821p . 307
+| 108.9 Crown Point {+ ♁} | - 1055 . - f352p f836p . f321
+| 116.6 Port Henry {+ ♁} | - 1113 . 343p 403p 848p . 334
+| 127.6 Westport {+ ♁} | - 1140 . 402p 424p 909p . 356
+| 137.1 Essex {+ ♁} | - 1158 . - f444p f926p . f411
+| 141.8 Willsboro {+ ♁} | - 1215p . b423p f453p f935p . f420
+| 149.8 Douglass {⊡} | - f1231p . - - f951p . x436
+| 154.3 Port Kent {+ ♁} | - 1240p . - f517p f1000p . f445
+| 167.4 ar Plattsburg {+ ♁} | - 110p . 511p 545p 1022p . 518
+| 167.4 lv Plattsburg | - 123p . 517p 555p . . 530
+| ^ | . . . . . PM . .
+| 176.7 West Chazy {+ ♁} | - 140p . - f615p . . f547
+| 183.0 Chazy {+ ♁} | - 150p . - f624p . . 556
+| 190.7 ar Rouses Point {+ ♁} (D.&H.) | z700 205p . 548p 640p . . 609
+---
+| ^ [LEAVE | AM PM . PM PM . . AM
+| Rouses Point (D. & H.) | 705 . . 556p . . . 620
+| Montreal West {♁} (N.J.Ry.) | 810 . . 700p . . . 745
+| Westmount {+ ♁} | 817 . . 707p . . . 752
+| ar Montreal {+ ♁} (N.J.Ry.) (Windsor Station) | 825 . . 715p . . . 800
+| ^ | AM . . PM . . . AM
+---
+| Quebec (Palais Station) (Can. Pac. Ry.) [ARRIVE | 145p . . 625 . . . .
+| ^ | PM . . AM . . . .
+---
+| Ottawa (Can. Pac. Ry.) [ARRIVE | a1135 . . 1010p . . . .
+| ^ | AM . . PM . . . .
+
+[table 2] Fort Edward-Lake George (New York to Albany and Troy)
+at: 0.13 0.60 0.61 0.69
+date: 1947-12-07
+clock: Eastern
+cols: 163 | 146 50 196
+. | ^ LEAVE] (N.Y.C.) [ARRIVE | . PM PM
+*1205 | 0 New York (Gd. Cent. Term.) | *437p *945p *1005p
+d1215 | 4.2 New York (125th Street) | t425p t931p t951p
+- | 14.5 Yonkers | - - -
+d1254 | 32.7 Harmon | t340p t848p t909p
+*330 | 142.2 arr Albany lv | *100p e650p *700p
+. | 148.4 arr Troy | . . .
+. | ^ | . *PM PM
+
+[table 2] Fort Edward-Lake George (Albany to Fort Edward)
+at: 0.13 0.69 0.61 0.715
+date: 1947-12-07
+clock: Eastern
+cols: 1 | 2 4
+†700 | 0 lv Albany (D.&H.) arr | †1245p *605p
+. | Troy | . .
+†853 | 55.4 arr Fort Edward lv | †1102 *413p
+
+[table 2] Fort Edward-Lake George
+at: 0.13 0.715 0.61 0.775
+date: 1947-12-07
+clock: Eastern
+cols: 161 | 162 150
+†910 | 0 Fort Edward {+ ♁} | †1050 †405p
+f918 | 2.4 Hudson Falls {⊡} | f1042 f357p
+928 | 5.5 Glens Falls {+ ♁} | 1035 †350p
+†950 | 14.5 Lake George {+ ♁} | †1010 .
+. | ^ ARRIVE] [LEAVE | . .
+
+[table 5] Saratoga Springs-North Creek (New York to Albany and Troy)
+at: 0.13 0.775 0.61 0.85
+date: 1947-12-07
+clock: Eastern
+cols: 163 | 50 196
+. | ^ LEAVE] (N.Y.C.) [ARRIVE | PM PM
+*1205 | 0 New York (Gd. Cent. Term.) (E.T.) | *945p *1005p
+d1215 | 4.2 New York (125th Street) | t931p t951p
+d1254 | 32.7 Harmon | t848p t909p
+*330 | 142.2 arr Albany lv | e650p *700p
+. | 148.4 arr Troy lv | . .
+. | ^ | *PM PM
+
+[table 5] Saratoga Springs-North Creek (Albany to Saratoga Springs)
+at: 0.13 0.85 0.61 0.88
+date: 1947-12-07
+clock: Eastern
+cols: 1 | 4
+†700 | 0 lv Albany (D. & H.) arr | *605p
+. | Troy | .
+†820 | 38.3 arr Saratoga Springs lv | *448p
+
+[table 5] Saratoga Springs-North Creek
+at: 0.13 0.88 0.61 0.955
+date: 1947-12-07
+clock: Eastern
+cols: 181 | 182
+†845 | 0 Saratoga Springs {+ ♁} | †425p
+925 | 16.9 Corinth {+ ♁} | 348p
+940 | 21.9 Hadley (Lake Luzerne) {+ ♁} | 338p
+958 | 29.5 Stony Creek {⊡} | 321p
+1010 | 35.2 Thurman {⊡} | 310p
+1030 | 43.6 The Glen (Friends Lake) {⊡ ♁} | 250p
+1048 | 49.5 Riverside {+ ♁} | 240p
+†1105 | 57.1 North Creek {+ ♁} | †220p
+. | ^ ARRIVE] [LEAVE | .
+
+[table 3] Plattsburg and Lyon Mountain
+at: 0.62 0.60 0.96 0.68
+date: 1947-12-07
+clock: Eastern
+cols: 82 | 81
+. | ^ LEAVE] [ARRIVE | .
+†720 | 0 Plattsburg {+ ♁} | 210p
+757 | 14.0 Cadyville {♁} | 115p
+820 | 19.6 Dannemora {+ ♁} | 1255p
+910 | 36.3 Lyon Mountain {+ ♁} | †1215p
+. | ^ ARRIVE] [LEAVE | .

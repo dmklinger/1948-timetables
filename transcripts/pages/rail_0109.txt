@@ -1,0 +1,140 @@
+format: 2
+page: rail_0109
+printed: 99
+kind: timetable
+company: Boston and Maine Railroad
+text: Line of the Minute Man
+text: Minute Man Service
+text: Eastern Standard time.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+§ = Sunday only
+a = stops to leave passengers
+c = change trains at Salem
+e = stops on signal daily, except Saturday and Sunday
+f = stops on signal
+k = Saturday only
+o = stops to receive passengers
+p = stops Saturday only
+r = will stop only on October 13, November 11, 27, December 25, January 1, February 23 and April 19
+s = stops Sunday only
+x = stops Saturday and October 13, November 11, 27, December 25, January 1, February 23 and April 19
+y = stops to discharge passengers from Boston
+■ = No checked baggage handled on this train.
+√ = Change trains at Lynn.
+Ψ = Will not run November 27, December 25 or January 1.
+⁝ = Stops daily, except Saturday and Sunday.
+◗ (half moon) = Change at North Berwick.
+♮ (looks like a natural sign) = Daily, except Saturday and Sunday.
+▲ = Will not run October 13, November 11, 27, December 25, January 1, February 23 or April 19.
+△ = Bus between Portsmouth and Dover.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 11] Portland Division.—Boston and Portland, via Portsmouth.
+at: 0.07 0.08 0.92 0.37
+date: 1947-12-01
+clock: Eastern Standard
+text: For additional trains between Boston and Portland, see Table 8.
+cols: 2025 2027 2013 2003-1005 265 269 259 21 251 247 241 235-147 225 217-123 209 207-107 | 206 22 208 214 218 224 226 10-236 238 246 250 256 2000 2006 2010 2018 1044-2024 2024
+name 22 = Penobscot.
+PM PM PM AM PM PM PM PM PM ΨPM PM PM ■PM PM AM AM | ^ LEAVE] [ARRIVE | AM AM Ψ■ AM AM AM AM PM PM PM PM PM AM PM PM PM PM PM
+§945p §645p §145p §820 *1145p *1045p †845p *700p †601p ♮536p †455p †330p k100p †1230p †900 †720 | 0 Boston {+ rail-auto} | 621 655 741 811 900 957 1149 255p 439p 656p 855p 1140p 934 1236p 423p 635p 1030p 1030p
+1003p 703p 203p 841 - 1103p 907p 720p 619p 559p r512p 348p 118p 1248p 920 749 | 11.6 Lynn {+} | 603 631 715 753 r842 940 1132 236p 420p 637p 836p - 917 1219p 406p 617p 1012p 1012p
+- 706p 206p - - 1106p 910p - - 604p - - 121p ⁝1251p - - | 12.8 Swampscott {+} | 558 - 710 r750 r840 - p1127 - - 632p - - 913 - 401p 612p 1007p 1007p
+1013p 713p 213p 850 o1208 1113p 920p 729p 627p 610p r517p 357p 127p 1258p 930 759 | 16.3 Salem {+} | 551 617 703 743 835 931 1121 226p 410p 626p 824p - 907 1210p 355p 606p 1002p 1002p
+1020p 719p 218p 856 - 1118p 925p 734p 632p 616p r521p 402p 132p 104p 937 808 | 18.3 Beverly {+} | 545 - 656 735 r830 926 1114 221p 405p 620p 817p - 902 1204p 350p 600p 956p 956p
+1029p - 227p 903 - 1128p 933p 741p 641p 626p 527p 410p 142p 115p 944 817 | 22.7 Hamilton & Wenham {+} | 535 - 643 723 823 918 1106 212p 355p 610p 809p - 853 1154 341p 549p 946p 946p
+1036p 733p 235p 913 1223 1135p 940p 747p 649p 635p 534p 418p 151p 127p 954 828 | 27.8 Ipswich {+} | 526 - 634 715 816 910 1058 205p 347p 602p 801p - 846 1146 334p 542p 939p 939p
+1052p 745p 250p 931 1234 1200p 955p 801p 706p 652p 550p 434p 208p 147p 1011 851 | 37.3 Newburyport {+} | 510 546 618 659 802 855 1043 150p 333p 546p 745p - 830 1131 320p 526p 928p 928p
+1105p - 304p 946 y1245 1213 1013p 814p 718p 706p 603p 451p a222p 201p 1024 911 | 46.5 Hampton {+} | o455 - 602 639 747 836 1027 132p 319p 532p 725p - 817 1115 307p 511p 912p 912p
+f1108p - f310p - - - - - f728p - 607p f455p - 206p f1031 917 | 48.7 North Hampton {+} | - - - 633 742 831 f1022 f126p - 526p - - f812 - - f502p o907p o907p
+1119p 815p 322p 1003 102 1228 1030p 833p 803p 734p 618p 508p 237p 217p 1043 928 | 56.9 Portsmouth {+} | *440 513 †547 †621 730 †820 1010 115p †305p 515p 709p 1002p 800 1100 §250p 450p 855p 855p
+PM PM 345p △ △ 129 1130p △ 830p PM PM △ PM △ 1130 △ | arr Dover lve {+} | AM - AM AM †650 AM †815 △ PM †430p . 915p §630 §1015 PM §400p . §800p
+. . PM 1043 . AM PM . PM . . 650p . 255p AM 1013 | lve Dover arr | . - . . AM . AM 1235p . PM . △ AM AM . PM ◗ PM
+. . △ 1102 a125 △ △ a857p △ . . 707p . 309p △ 1028 | 74.2 North Berwick {+} | . - . . △ . △ 1222p . △ 640p - △ △ . △ 750p △
+. . . f1111 - . . - . . . 717p . f319p . f1038 | 82.0 Wells Beach {+} | . - . . . . . f1209p . . f622p - . . . . - .
+. . . 1118 - . . - . . . 725p . 326p . 1046 | 87.1 Kennebunk {+} | . - . . . . . 1202p . . 615p - . . . . 721p .
+. . . 1129 150 . . 921p . . . 740p . 341p . 1102 | 96.2 Biddeford {+} | . 415 . . . . . 1149 . . 603p - . . . . 705p .
+. . . 1137 f157 . . f930p . . . 750p . 350p . 1112 | 100.8 Old Orchard Beach {+} | . - . . . . . 1138 . . 552p - . . . . 655p .
+. . . 1155 215 . . 950p . . . 810p . 410p . 1130 | 111.8 ar Portland (Union Station) lv {+ rail-auto} | . *350 . . . . . †1120 . . †530p †845p . . . . §635p .
+. . . AM AM . . PM . . . PM . PM . AM | ^ | . AM . . . . . AM . . PM PM . . . . PM .
+[note] MISPRINT? Column 269 at Newburyport is printed 12 00 in bold (PM) between 11 35 p.m. and 12 13 a.m.
+[note] Portland is Union Station.
+
+[table 12] Boston-Hamilton and Wenham. Local Trains.
+at: 0.07 0.38 0.92 0.51
+date: 1947-11
+clock: Eastern Standard
+reads: down
+cols: | 2501 2509 2203 2515 213 2205 2517 2407 2519 2521 2525 2527 2529 2217 2413 2531 239 2219 2537 245 2415 2221 2539 2223 2541 2545 2547 2549 2555 2557 2559 2561 2563 2565 2567 2569 2023
+| ^ LEAVE | AM AM ▲ AM AM AM AM PM PM PM PM PM PM PM ▲ PM ▲ ▲■ ▲ ▲■ ▲ PM ■PM ▲ PM PM PM PM AM AM PM PM PM PM PM PM PM
+| 0 Boston {+} | †535 †819 ♮915 †945 †1045 †1120 ♮1145 k1206p k1225p k115p †145p †245p k345p †400p †418p ♮430p †432p ♮500p †503p ♮505p †519p ♮522p †533p †554p †625p †755p †945p *1155p §800 §1025 §1230p §245p §345p §445p §545p §810p §900p
+| 4.6 Chelsea {+} | 547 832 - - - - 1155 1219p - - - - - - 427p - - - - 518p - - - - - - - - 809 - 1239p - - - - - -
+| 11.6 Lynn {+} | 614 849 935 1008 1103 1140 1207p 1229p 1243p - 211p 305p 405p 418p 438p - 451p 520p 525p 533p 537p 542p x550p 612p 644p 814p 1007p 1213 827 1045 1251p 303p 403p 507p 606p 833p 918p
+| 12.8 Swampscott {+} | 617 852 938 1012 1106 1144 1211p 1233p - - 214p 308p 408p 423p 440p - 454p 524p - PM - 546p x552p 617p 647p 817p 1010p 1216 831 - 1253p 306p 406p - 609p 835p 921p
+| 16.3 Salem {+} | 632 901 AM 1021 1113 AM 1221p 1242p 1252p - 226p 317p 416p PM 448p 454p 501p PM 537p . 549p PM 558p PM 655p 826p 1020p 1224 843 1056 101p 312p 413p 516p 617p 846p 928p
+| 18.3 Beverly {+} | 641 908 . 1030 1118 . 1228p PM 1257p 143p 231p 323p 422p . PM 459p 507p . 543p . PM . 604p . 701p 832p 1025p 1229 849 1102 107p 318p 418p 522p 622p 851p 933p
+| 22.7 ar Hamilton and Wenham {+} | AM AM . AM AM . PM . PM PM PM PM PM . . PM 518p . PM . . . PM . PM PM PM AM AM AM PM PM PM PM PM PM PM
+
+[note] Additional Trains—Leaves Boston for Swampscott ■k12 35 p.m. Leaves Boston for Salem §9 45 a.m. Leaves Boston for Beverly ▲♮7 00 a.m.
+
+[table said] Boston-Swampscott
+from: note
+cols: -
+■k1235p | lv Boston
+
+[table said] Boston-Salem
+from: note
+cols: -
+§945 | lv Boston
+
+[table said] Boston-Beverly
+from: note
+cols: -
+▲♮700 | lv Boston
+
+[table 12] Hamilton and Wenham-Boston.
+at: 0.07 0.52 0.92 0.66
+date: 1947-11
+clock: Eastern Standard
+reads: down
+cols: | 2500 2404 2204 2504 2406 2206 2506 216 2208 2510 2514 2210 2516 228 2214 2520 2526 2528 2534 2220 2536 2538 2420 2544 2546 2550 2556 2004 2558 2560 2564 2562 2566 2568 2570
+| ^ LEAVE | . . . ■ . . ▲■ ▲■ . . ▲ . . . . . . . . . . . . . . . . . . . . . . . .
+| Hamilton and Wenham | AM ▲ . AM ▲■ . AM †805 . AM AM . AM PM . PM PM PM PM . PM PM ▲ PM PM AM AM AM PM PM PM PM PM PM PM
+| Beverly | †627 AM ▲■ †744 AM . †811 815 . †848 †935 . †1044 †1214p . †100p †159p *312p †430p ▲■ †540p †703p PM †911p †1051p §717 §1035 §1106 §1236p §130p §448p §552p §700p §815p §1026p
+| Salem | 632 †722 AM 750 †753 AM 817 822 ▲■ 854 940 AM 1050 1219p PM 106p 205p 318p 435p PM 550p 709p †729p 917p 1056p 722 1040 1111 1242p 137p 454p 557p 706p 822p 1032p
+| Swampscott | 638 728 †745 - 800 †815 - 829 AM 900 - ♮1024 1056 1226p †1253p 112p 211p 323p 441p †507p 558p 715p 736p 923p 1101p 729 - 1117 - 142p - 603p 712p - 1038p
+| Lynn | 643 733 749 802 805 820 - 834 ♮847 905 949 1029 1100 1230p 1257p 118p 218p 327p 446p 511p 605p 721p 750p 929p 1105p 734 1048 1120 1252p 147p 504p 606p 718p 833p 1043p
+| Chelsea | 655 746 - - 818 - - - - - - 1040 - p1238p - - - - 456p 524p e615p - 759p - 1114p 744 - 1130 - - - - - a842p a1051p
+| Boston | 709 800 808 819 833 838 843 852 904 923 1006 1049 1118 1247p 114p 136p 235p 345p 507p 536p 627p 740p 817p 946p 1124p 755 1105 1140 109p 205p 521p 623p 736p 852p 1102p
+| ^ ARRIVE | AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM PM PM PM PM PM PM PM
+
+[table 13] Swampscott Branch.
+at: 0.07 0.67 0.92 0.77
+date: 1947-09-28
+clock: Eastern Standard
+cols: 2229 2227 2225 2223 2221 2219 2217 2207 2205 2203 2201 | 2200 2204 2206 2208 2210 2214 2220 2222 2226 2228
+√PM √PM √PM ▲ PM ▲■ PM ■PM AM ▲ √▲ | ^ LEAVE] [ARRIVE | √Ψ ▲■ AM ▲■ AM PM ▲ √PM √PM √PM
+†1155p †945p †755p †554p ♮522p ♮500p †400p k1235p †1120 ♮915 †535 | 0 Boston {+} | 741 808 838 904 1049 114p 536p 740p 946p 1124p
+1219 1013p 819p 617p 546p 524p 423p 1259p 1144 938 614 | 12.8 lv Swampscott ar {+} | 704 745 815 - 1024 1253p 507p 708p 915p 1057p
+1234 1027p 833p 632p 603p 541p 437p 113p 1158 952 628 | 17.2 Marblehead {+} | †650 †727 †757 ♮828 ♮1010 †1239p †453p †654p †901p †1043p
+AM PM PM PM PM PM PM PM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM AM AM PM PM PM PM PM
+
+[table 14] Boston, Salem and Danvers.
+at: 0.07 0.77 0.53 0.91
+date: 1947-09-28
+clock: Eastern Standard
+cols: 2415 2413 2407 2403 2401 | 2400 2404 2406 2418 2420
+▲ ▲ PM †▲ ▲ | ^ LEAVE] [ARRIVE | ▲ ▲ ▲■ ▲ ▲
+†519p †418p k1206p c535 AM | 0 Boston {+} | c709 800 833 c656p 817p
+549p 448p 1242p †645 †530 | 16.3 lve Salem arr {+} | 621 722 753 600p 729p
+559p 456p 1251p 652 537 | 18.3 Peabody {+} | 612 713 745 553p 641p
+605p 502p 1256p 658 - | 20.2 Danversport | 605 706 736 o541p f633p
+611p 506p 101p 702 548 | 21.4 Danvers {+} | †602 †703 †733 †538p †630p
+PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.

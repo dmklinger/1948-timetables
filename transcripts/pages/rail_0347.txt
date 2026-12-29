@@ -1,0 +1,164 @@
+format: 2
+page: rail_0347
+printed: 337
+kind: timetable, equipment
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = stops only on signal or notice to agent to receive passengers
+b = stops only on notice to conductor to discharge passengers
+c = stops only to receive passengers
+d = stops only to discharge passengers
+f = stops only on signal or notice to agent or conductor to receive or discharge passengers
+k = Saturday only
+n = stops on signal Sunday only
+s = stops Sunday only
+♯ = Daily, except Saturday and Sunday
+♮ = Runs to or from Alliance via Youngstown.
+Ψ = No checked baggage handled at this station.
+▲ = Will not run on New Year's, Memorial, Independence, Labor Thanksgiving and Christmas Days, or on Monday following when any of these days falls on Sunday.
+● = Stops Saturday only.
+■ = Bus service between New Castle Junction and New Castle; hand baggage only carried; for complete service, see Table 184a.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For bus service between New Castle Junction and New Castle, see following page. (printed sideways beside Table 178)
+[note] Sleeping, Parlor and Dining Cars. Tables 178 and 179.
+[note] No. 9—Sleeping, Buffet Lounge and Dining Cars.
+[note] No. 10—Sleeping, Buffet Lounge and Dining Cars.
+[note] No. 34—Sleeping Car.
+[note] No. 38—Sleeping, Buffet Lounge and Cafe Lounge Parlor Cars.
+[note] No. 39—Sleeping, Buffet Lounge and Dining Cars.
+[note] No. 45—Sleeping Car.
+[note] No. 308—Parlor and Dining Cars.
+[note] No. 309—Cafe Lounge Parlor Car.
+[note] Nos. 318 and 319—Cafe Lounge Parlor Car.
+[note] No. 328—Parlor and Dining Cars.
+[note] Nos. 329 and 362—Cafe Lounge Parlor Car.
+[note] No. 363—Parlor and Dining Cars.
+
+[table 178] Pittsburgh, Akron and Cleveland (Via Salem)
+at: 0.09 0.13 0.96 0.435
+date: 1948-02-29
+clock: Eastern
+cols: 329 45 363 319 309 39 9 353 | 362 34 308 352 318 328 354 38 10
+name 39 = The Clevelander. (printed sideways in the column)
+name 38 = The Clevelander. (printed sideways beside the column)
+name 9 = The Akronite. (printed sideways in the column)
+name 10 = The Akronite. (printed sideways in the column)
+note 9 rows Sewickley to Rootstown = Runs via Youngstown.
+note 329 rows East Palestine to Rootstown = Runs via Youngstown.
+note 319 rows East Palestine to Rootstown = Runs via Youngstown.
+note 309 rows East Palestine to Rootstown = Runs via Youngstown.
+note 45 rows Atwater to Hudson = Runs via Youngstown.
+note 34 rows Atwater to Hudson = Runs via Youngstown.
+note 308 rows East Palestine to Rootstown = Runs via Youngstown.
+note 318 rows East Palestine to Rootstown = Runs via Youngstown.
+note 328 rows East Palestine to Rootstown = Runs via Youngstown.
+note 10 rows Beaver Falls to Rootstown = Runs via Youngstown.
+PM PM PM PM AM AM AM . | ^ LVE.] (East. time.) [ARR. | AM AM PM . PM PM . PM PM
+*840p *700p *515p *300p *850 *520 *500 . | 0 Pittsburgh {+ rail-auto} | 1115 1125 140p . 540p 835p . 1055p 1135p
+844p 704p 519p 304p 854 - - . | 1.0 Federal Street {+} | d1109 d1119 d136p . d535p - . - -
+859p 720p 534p 318p 910 - . . | 12.5 Sewickley {+} | 1051 1102 121p . 518p 809p . 1036p -
+- 729p - - 917 - . . | 16.5 Ambridge {+} | - 1054 - . f511p - . - -
+914p 743p 550p 333p 929 - . . | 25.8 Rochester {+} | 1034 1042 106p . 500p 753p . - 1101p
+- - - - - - . . | 29.0 New Brighton | - - 100p . - - . - -
+921p 754p 557p 339p 937 - . . | 30.3 Beaver Falls {+} | 1027 - 1256p . 452p 744p . - .
+. . 622p . . - . . | 49.6 East Palestine {+} | 1001 . . . . . . - .
+. . 648p . . f640 . ▲ | 69.3 lve Salem {+} lve | 939 . . . . . ▲ 928p .
+. ♮1001p 708p . . 704 . AM | 82.7 arr Alliance {+} lve | 921 ♮830 . PM . . PM 912p .
+. PM 712p . . 704 . †610 | 82.7 lve Alliance arr | 917 *AM . 250p . . 700p 910p .
+. . - . . - . 625 | 90.9 Atwater | - . . 235p . . 648p - .
+. . - . . - . 637 | 97.1 Rootstown | - . . 228p . . 640p - .
+1114p . 732p 523p 1130 f727 f730 647 | 100.8 Ravenna {+} | 856 . 1105 223p 304p 558p 635p - 912p
+- . - - - - - f651 | 104.1 Brady's Lake | - . - f216p - - f628p - -
+- . - - - - - f654 | 106.3 Earlville | - . - f212p - - f624p - -
+1130p . 747p 538p 1146 741 - 705 | 112.7 arr Hudson {+} lve | 841 . 1050 203p 249p 543p 615p 838p -
+---
+1135p . 755p 553p 1152 848 - 722 | 112.7 lve Hudson arr | 827 . 1042 . 242p 525p 525p . -
+1146p . 807p 605p 1205p 900 b801 738 | 120.5 ar Cuyahoga Falls {+} lv | 814 . 1029 . 229p 512p 512p . a845p
+1155p . 817p 615p 1215p 910 815 745 | 125.5 arr Akron {+ rail-auto} lve | *807 . *1020 . *220p *503p ♯503p . *835p
+---
+*1045p . *715p *503p *1020 . AM †630 | lve Akron {+} arr | 910 . 1215p 325p 325p 615p 817p . PM
+1053p . 724p 512p 1029 . . 639 | lv Cuyahoga Falls {+} ar | 900 . 1205p 314p 314p 605p 807p . .
+1108p . 737p 525p 1042 . . 652 | arr Hudson lve | 848 . 1152 300p 300p 553p 755p . .
+---
+1130p . 747p 538p 1146 741 . 705 | 112.7 lve Hudson {+} arr | 841 . 1050 203p 249p 543p 615p 838p .
+- . - - - - . f707 | 114.5 Highland Springs | - . - f156p - - f608p - .
+- . - - - - . 713 | 118.8 Macedonia | - . - 151p - ●531p 603p - .
+- . - f548p - - . 721 | 124.3 Bedford {+} | - . - 142p f233p - 554p - .
+1150p . 806p 557p 1206p 805 . 730 | 130.6 Harvard Avenue {+} | 815 . 1025 132p 225p 515p 542p - .
+- . - - - - . 735 | 133.5 Woodland Avenue | - . - 125p - - 535p - .
+1200p . 815p 606p 1215p 815 . 740 | 134.9 Euclid Avenue {+} | 808 . 1018 122p 218p 508p 532p 810p .
+1210 . 825p 615p 1225p 825 . 750 | 138.1 Cleveland {+ rail-auto} | *800 . *1010 k115p *210p *500p ♯525p *800p .
+AM . PM PM PM AM . AM | ^ AR.] (Penna. Sta.) [LV. | AM . AM PM PM PM PM PM .
+[note] MISPRINT? No. 329 Euclid Avenue 12 00 is printed bold (PM) between 11 50 p.m. and 12 10 a.m.
+
+[table 179] Pittsburgh-Akron and Cleveland (Via Youngstown)
+at: 0.09 0.44 0.59 0.62
+date: 1948-02-29
+clock: Eastern
+cols: 329 45 319 309 9 | 34 308 318 328 10
+name 9 = The Akronite.
+name 10 = The Akronite.
+PM PM PM AM AM | ^ LVE.] (Eastern time.) [ARR. | AM PM PM PM PM
+*840p *700p *300p *850 *500 | 0 Pittsburgh {+ rail-auto} | 1125 140p 540p 835p 1135p
+---
+*953p *826p *406p *1009 *604 | 47.6 lve New Castle Jn. {+ Ψ} lve | 1009 1228p 425p 716p 1030p
+- - - - - | 57.1 Lowellville | 953 - - - -
+1021p 900p 433p 1039 635 | 65.2 Youngstown {+ rail-auto} | 935 1201p 358p 650p 1003p
+1040p 919p 451p 1058 656 | 74.7 Niles {+} | *911 1140 338p 631p 944p
+- PM 507p 1114 - | 85.9 Newton Falls | AM 1122 320p - -
+1114p . 523p 1130 f730 | 100.8 Ravenna {+} | . 1105 304p 558p 912p
+1130p . 538p 1146 - | 112.7 arr Hudson {+} lve | . 1050 249p 543p -
+---
+1155p . 615p 1215p 815 | arr Akron {+ rail-auto} lve | . *1020 *220p *503p *835p
+---
+1150p . 557p 1206p AM | 130.6 Harvard Avenue {+} | . 1025 225p 515p PM
+1200p . 606p 1215p . | 134.9 Euclid Avenue {+} | . 1018 218p 508p .
+1210 . 615p 1225p . | 138.1 Cleveland {+ rail-auto} | . *1010 *210p *500p .
+AM . PM PM . | ^ ARR.] (Penna. Sta.) [LVE. | . AM PM PM .
+
+[table 180] Pittsburgh-Erie
+at: 0.09 0.63 0.72 0.94
+date: 1948-02-29
+clock: Eastern
+cols: 329 45 405 319 309 415 9 | 404 34 308 318 328 414 10
+note 45 rows Pulaski to Center Road = Sleeping Car Pittsburgh to Chicago. (printed sideways)
+note 34 rows Pulaski to Center Road = Sleeping Car Chicago to Pittsburgh. (printed sideways)
+PM PM PM PM AM AM AM | ^ (Eastern time.) LEAVE] [ARRIVE | AM AM PM PM PM PM PM
+*840p *700p †535p *300p *850 *735 *500 | 0 Pittsburgh {+ rail-auto} | 850 1125 140p 540p 835p 855p 1135p
+844p 704p 539p 304p 854 739 - | 1.0 Federal Street {+} | d845 d1119 d136p d535p - d850p -
+859p 720p 603p 318p 910 755 - | 12.5 Sewickley {+} | 827 1102 122p 518p 809p 833p -
+- 729p 612p - 917 803 - | 16.5 Ambridge {+} | 818 1054 - f511p - 826p -
+914p 743p 632p 333p 929 820 - | 25.8 Rochester {+} | 803 1042 108p 500p 753p 813p 1101p
+- - 636p - - 825 - | 29.0 New Brighton {+} | 757 - 103p - - - -
+921p 754p 641p 339p 937 830 - | 30.3 Beaver Falls {+} | 754 - 1259p 452p 744p - -
+- - f653p - - - - | 34.8 Homewood Junction | f746 - - - - - -
+- - 655p - - f842 - | 36.3 Koppel | 740 - - - - n755p -
+953p 826p - 406p 1009 - 604 | New Castle Junction {Ψ} | - 1009 1233p 425p 716p - 1030p
+- - 713p - - - - | 47.5 Cherry St. (New Castle) {+} | 722 - - - - - -
+■1005p ■838p 724p ■418p ■1021 910 ■616 | 49.7 New Castle {+} | 717 ■949 ■1213p ■405p ■656p 733p ■1010p
+PM PM f738p PM AM - AM | 60.0 Pulaski | f659 *AM *PM *PM *PM - *PM
+. . f744p . . - . | 64.6 West Middlesex | f652 . . . . f702p .
+. . 755p . . 941 . | 68.5 Farrell {+} | 644 . . . . 653p .
+. . 800p . . 950 . | 69.8 Sharon {+} | †640 . . . . 647p .
+. . PM . . 959 . | 73.0 Sharpsville {+} | AM . . . . 637p .
+. . . . . 1009 . | 78.7 Transfer | . . . . . 627p .
+. . . . . f1014 . | 81.4 Victory | . . . . . f622p .
+. . . . . 1022 . | 84.5 Greenville {+} | . . . . . 615p .
+. . . . . 1031 . | 90.6 Jamestown {+} | . . . . . 604p .
+. . . . . 1040 . | 96.2 Westford | . . . . . 554p .
+. . . . . 1046 . | 99.6 Espyville | . . . . . 547p .
+. . . . . 1057 . | 103.6 Linesville {+} | . . . . . 540p .
+. . . . . f1103 . | 107.7 Center Road | . . . . . f530p .
+. . . . . 1112 . | 111.3 Conneautville | . . . . . 524p .
+. . . . . 1117 . | 114.1 Springboro | . . . . . 518p .
+. . . . . 1129 . | 120.4 Albion | . . . . . 509p .
+. . . . . 1149 . | 130.6 North Girard | . . . . . 453p .
+. . . . . 1210p . | 146.0 Erie {+ rail-auto} | . . . . . *430p .
+. . . . . PM . | ^ ARRIVE] [LEAVE | . . . . . PM .

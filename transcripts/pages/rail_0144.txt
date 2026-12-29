@@ -1,0 +1,240 @@
+format: 2
+page: rail_0144
+printed: 134
+kind: timetable, through, equipment
+company: Lehigh Valley Railroad
+text: Through Service New York-Philadelphia-Buffalo-Niagara Falls-Toronto in connection with Canadian National Railways
+text: Connections at Buffalo
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+§ = Sunday only
+a = Passengers for points on Lehigh Valley Railroad change at Hamilton.
+b = Daily; Sunday leaves 4 40 p.m.
+c = By connecting train.
+d = Sleeping car open for occupancy 10 00 p.m.
+h = Stops regularly, but only to leave passengers.
+n = Stops regularly, but only to take on passengers.
+o = Sleeping cars open for occupancy 10 45 p.m.
+t = Sleeping cars open for occupancy 9 00 p.m.
+u = Passengers may occupy sleeping cars until 8 00 a.m.
+x = Monday only.
+z = All coach seats reserved.
+■ = Hudson & Manhattan R.R. Station.
+♮ = Passengers for points on Canadian National Railways, between Hamilton and Chicago, change at Hamilton.
+▲ = Does not run via Ithaca.
+⊙ = Runs via Depew.
+★ = Indicates Air-Conditioned Cars.
+
+[table through] Through Service New York-Philadelphia-Buffalo-Niagara Falls-Toronto
+at: 0.11 0.15 0.53 0.54
+clock: Eastern
+text: In connection with Canadian National Railways. Westbound | Eastbound
+cols: 7 | 8
+days: Daily | Daily
+name 7 = The Maple Leaf
+name 8 = The Maple Leaf
+= NEW YORK
+705p | lv Pennsylvania Station ar | 905
+650p | lv Hudson Terminal ar | 910
+■653p | lv Jersey City (Pa. Sta.—Exch. Pl.) ar | ■907
+n721p | lv Newark (Penna. Sta.) ar | h849
+854p | lv Easton ar | 718
+---
+720p | lv Philadelphia (Rdg. Term.) ar | 917
+---
+924p | lv Bethlehem ar | 648
+936p | lv Allentown ar | 636
+1021p | lv Mauch Chunk ar | 550
+1203 | lv Wilkes-Barre ar | 412
+210 | lv Sayre ar | 215
+▲ | lv Ithaca ar | ▲
+341 | lv Geneva (Sampson) ar | 1241
+518 | ar Depew lv | 1103p
+u540 | ar Buffalo lv | t1040p
+c450 | lv Buffalo ar | c1125p
+611 | ar Niagara Falls lv | 1010p
+618 | ar Suspension Bridge lv | 1000p
+♮755 | ar Hamilton (G.T.-C.N.Rys.) lv | 835p
+---
+855 | ar Toronto (G.T.-C.N.Rys.) lv | 730p
+= CONNECTING SERVICE to and from Points on CAN. NAT. RYS.
+♮932 | lv Hamilton ar | a649p
+1142 | ar London lv | b425p
+132p | ar Port Huron lv | .
+306p | ar Flint lv | .
+---
+600p | ar Grand Rapids lv | .
+---
+420p | ar Lansing lv | .
+515p | ar Battle Creek (East. time) lv | .
+605p | ar South Bend (Cent. time) lv | .
+810p | ar Chicago (Central time) (Dearborn Station) lv | .
+
+[table buffalo-west-lv] Connections at Buffalo, Westbound, Lehigh Valley Railroad
+at: 0.53 0.19 0.97 0.40
+clock: Eastern
+reads: down
+cols: | - - - -
+name #1 = The Black Diamond
+name #2 = Maple Leaf
+name #3,#4 = The Star
+| ^ | . PM PM †PM
+| lv New York (Pennsylvania Station) (E.T.) | *1055 *705p §1025p o1150p
+| lv Newark (Pennsylvania Station) | n1110 n721p n1040p n1205
+---
+| lv Philadelphia (Reading Terminal) | 1105 720p d1012p d1100p
+---
+| lv Wilkes-Barre | 334p 1203 x319 ¶441
+| lv Ithaca | 630p ▲ 625 738
+| lv Geneva (Sampson) | 726p 341 723 830
+| lv Rochester | . . 730 840
+| ar Buffalo (Lehigh Valley Terminal) | 925p u540 x935 ¶1030
+| ^ | . AM AM AM
+
+[table buffalo-west-nyc1] Connections at Buffalo, Westbound, New York Central System
+at: 0.53 0.42 0.97 0.54
+clock: Eastern; Chicago Central
+company: New York Central System
+reads: down
+cols: | - - - - -
+| ^ | PM AM . AM *PM
+| lv Buffalo (Central Terminal) (E.T.) | *955p *210 *245 *820 z517p
+| lv (Terrace Station) | - - - - -
+| ar St. Thomas | 1223 - 513 1101 z805p
+| ar Detroit | 240 700 730 125p z1015p
+| ar Jackson | 439 834 925 PM PM
+| ar Battle Creek | 537 920 1025 . .
+| ar Kalamazoo (E.T.) | 612 944 1052 . .
+| ar Chicago (Central Station) (C.T.) | 830 1115 1245p . .
+
+[table buffalo-west-nyc2] Connections at Buffalo, Westbound, New York Central System (by Cleveland)
+at: 0.53 0.54 0.97 0.60
+clock: Eastern; Chicago Central
+company: New York Central System
+reads: down
+cols: | - - - - - -
+| ^ | PM AM *AM AM PM PM
+| lv Buffalo (Central Terminal) (E.T.) | *1055p *1220 1205 *805 *114p *520p
+| ar Cleveland (Union Terminal) | 205 - . 1120 520p 935p
+| ar Toledo (E.T.) | AM 507 455 125p 757p PM
+| ar Chicago (La Salle Street) (C.T.) | . 825 800 500p 1230 .
+| ^ | . AM AM PM AM .
+
+[table buffalo-west-nkp] Connections at Buffalo, Westbound, Nickel Plate Road
+at: 0.53 0.62 0.97 0.66
+clock: Eastern; Chicago Central
+company: Nickel Plate Road
+reads: down
+cols: | - -
+| lv Buffalo (E.T.) | *450 *725p
+| ar Ashtabula (E.T.) | 730 1019p
+| ar Cleveland (Union Terminal) (E.T.) | 845 1145p
+| ar Chicago (C.T.) | 400p 740
+
+[table buffalo-east-nyc1] Connections at Buffalo, Eastbound, New York Central System
+at: 0.53 0.68 0.97 0.77
+clock: Eastern; Chicago Central
+company: New York Central System
+reads: down
+cols: | - - - -
+| ^ | . PM . .
+| lv Chicago (Central Station) (C.T.) | *750p *1020p . *845
+| lv Kalamazoo (E.T.) | 1141p 156 . 1244p
+| lv Battle Creek | 1211 - . 130p
+| lv Jackson | 100 310 AM 251p
+| lv Detroit | 245 455 z*820 445p
+| lv St. Thomas | 455 - z1027 654p
+| ar Buffalo (Terrace Station) | 816 - z1253p 928p
+| ar Buffalo (Central Terminal) (E.T.) | 830 934 z105p 940p
+
+[table buffalo-east-nyc2] Connections at Buffalo, Eastbound, New York Central System (by Cleveland)
+at: 0.53 0.77 0.97 0.80
+clock: Eastern; Chicago Central
+company: New York Central System
+reads: down
+cols: | - - - -
+| lv Chicago (La Salle Street) (C.T.) | *540p *630p *1100p *100
+| lv Toledo (E.T.) | 1159p 1115p 400 945
+| lv Cleveland (Union Terminal) | 210 . 620 1230p
+| ar Buffalo (Central Terminal) (E.T.) | u520 600 945 520p
+
+[table buffalo-east-nkp] Connections at Buffalo, Eastbound, Nickel Plate Road
+at: 0.53 0.81 0.97 0.84
+clock: Eastern; Chicago Central
+company: Nickel Plate Road
+reads: down
+cols: | - -
+| lv Chicago (C.T.) | *1120p *1000
+| lv Cleveland (E.T.) | 850 635p
+| lv Ashtabula (E.T.) | 1034 747p
+| ar Buffalo (E.T.) | 155p 1035p
+
+[table buffalo-east-lv] Connections at Buffalo, Eastbound, Lehigh Valley Railroad
+at: 0.53 0.70 0.97 0.80
+clock: Eastern
+text: DAILY
+reads: down
+cols: | - 4 -
+name #1 = The Black Diamond
+name #3 = Maple Leaf
+| lv Buffalo (Lehigh Valley Terminal) (E.T.) | *1010 *830p t*1040p
+| ar Rochester | 1211p 1026p .
+| ar Geneva (Sampson) | 1210p 1043p 1241
+| ar Ithaca | 101p 1137p ▲
+| ar Wilkes-Barre | 400p 245 412
+---
+| ar Philadelphia (Reading Terminal) | 830p 745 917
+---
+| ar Newark (Pennsylvania Station) | h834p h749 h849
+| ar New York (Pennsylvania Station) | 850p 805 905
+[note] MISPRINT? Black Diamond eastbound arrives Rochester 12 11 p.m. and Geneva 12 10 p.m.
+
+[equipment] Equipment—Westward. No. 7—The Maple Leaf, Daily (Does not run via Ithaca)
+Sleeping Car | ★New York to Buffalo | Incl. Compts. and D.R. | Car 23
+Sleeping Car | ★N.Y. to Toronto | Incl. Dble. Bdrms. | Car 20, via C.N. ⊙
+Sleeping Car | ★Phila. to Toronto | Incl. Compts., D.R. | Car 49, via C.N. ⊙
+Cafe Lounge Car | ★New York to Buffalo | Car C-D7
+Dining Car | ★New York to Lehighton
+Buffet-Parlor Car | ★Niagara Falls, Ont., to Toronto | serving breakfast | Car 137
+Coaches | ★New York to Lehighton (1)
+Coaches | ★New York to Buffalo (1) | Coach passengers for Niagara Falls and points on Can. Nat. Rys. change at Depew.
+Coaches | Philadelphia to Bethlehem
+Coaches | ★Buffalo to Toronto
+[equipment] No. 9—The Black Diamond, Daily
+Parlor Car (L.V.) (Car 7) and Dining Car | ★New York to Buffalo
+Coaches | ★New York to Buffalo (2) | ★Philadelphia to Buffalo
+[equipment] No. 11—The Star, Daily, except Sunday, from New York and Philadelphia; No. 15—The Star, Sun. only from N.Y., Newark and Phila.
+Sleeping Car | ★N.Y. to Ithaca | Incl. Dble. Bdrms., D.R. | Car 55
+Sleeping Car | ★New York to Buffalo | Incl. Dble. Bdrms., D.R. | Car 17
+Sleeping Car | ★Phila. to Rochester | Incl. D.R. | Car R-26, open 10 00 p.m.
+Sleeping Car | ★Phila. to Buf. | Incl. D.B.Rs., D.R. | Car R-19, open 10 00 p.m.
+[note] Sleeping Cars open New York 10 45 p.m., on week-days.
+Cafe Lounge Car | ★N.Y. to Buffalo | Car C-D11 week-days; C-D15 Sun.
+Coaches | ★New York to Buffalo (1) | Philadelphia to Bethlehem
+[equipment] No. 19—Sunday only (No Baggage Carried)
+Cafe Lounge Car | ★New York to Lehighton | Car C-D 19
+Coaches | ★New York to Lehighton (1)
+[equipment] No. 23—Daily, except Sat., Sun. and Holidays (No Baggage)
+Cafe Lounge Car (Car C-D23) and Coaches (1) | ★New York to Lehighton
+[equipment] No. 25—The Asa Packer, Daily, except Sunday; No. 21—The Asa Packer, Sunday (No Baggage Sunday)
+Parlor Car (L.V.) | ★New York to Wilkes-Barre | Incl. D.R. | Car 5
+Cafe Lounge Car | ★New York to Wilkes-Barre | Car C-D25 week-days; C-D21 Sundays
+Coaches | ★New York to Wilkes-Barre (2)
+Coaches | New York to Pittston
+Coaches | ★New York to Hazleton (except Sunday)
+Coaches | ★Philadelphia to Wilkes-Barre
+[equipment] No. 29—The John Wilkes, Daily, except Sunday; No. 39—The John Wilkes, Sunday only (No Baggage Sunday)
+Parlor Car (L.V.) | ★New York to Wilkes-Barre-Pittston | Incl. D.R. | Car 15
+Cafe Lounge Car | ★New York to Wilkes-Barre-Pittston | Car C-D29 week-days; C-D39 Sundays
+Dining Car | ★New York to Lehighton
+Dining-Club Car | Philadelphia to Bethlehem (except Sundays)
+Coaches | ★N.Y. to Wilkes-Barre-Pittston (2)
+Coaches | ★N.Y. to Hazleton
+Coaches | ★Philadelphia to Bethlehem (except Sundays)
+[equipment] No. 31—Saturday only (No Baggage Carried)
+Cafe Lounge Car | ★New York to Lehighton | Car C-D 31
+Coaches | ★New York to Hazleton (1) | Philadelphia to Bethlehem
+[note] Equipment continued on following page.

@@ -1,0 +1,38 @@
+# the scanned guides, 1.7 GB: kept outside git
+*.pdf
+
+# made from the scans and by the build: page images, models, caches, logs
+/work/*
+# ... but not the scripts, the brief for transcribing and the small tables the build reads from there
+!/work/*.py
+!/work/*.mjs
+!/work/brief.md
+!/work/coach_lines.txt
+!/work/names.json
+!/work/operators.json
+!/work/trains.json
+!/work/gazetteer.json
+!/work/headnums.json
+!/work/hlines.json
+!/work/colnames.json
+!/work/colkinds.json
+!/work/coldays.json
+!/work/connections.json
+# copies made before there was a history
+/work/*.before*
+/work/*.debug.*
+/work/*.with_variants.*
+
+# made anew by every build (tools/publish.py)
+/site-data/t/
+/site-data/*.json
+
+# claims of pages being transcribed just now
+/transcripts/claims/
+
+__pycache__/
+*.pyc
+*.tmp
+node_modules/
+.env
+.claude/settings.local.json

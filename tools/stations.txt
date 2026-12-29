@@ -1,0 +1,192 @@
+# The stations of the towns that have more than one: town | station | railroads whose trains begin and end there | railroads whose other trains call there.
+# Labelled by hand, from general railroad history and the station lists of the Guide. The railroads have their short names (companies.txt); * is every other one. "main station" stands where only the stops beside it have a name of their own.
+# build_site.py gives a train line without a station the one that its railroad has here: at the first or last stop of a train the first station that has the railroad in the third place, on the way the first that has it in the fourth, else the other. The site marks it as not printed (*).
+# network.js lets a train begin and end only at a station that has its railroad in the third place, where the table prints that one too; check.mjs counts those that begin or end anywhere else: a line of the table is lost there, or it is only the stop of a coach.
+# A line with = is a town where no cars go over from one station to another, or not from those that stand behind it: a column that shows two trains one after the other there shows what one can change to by crossing the town. With == the stations tell trains apart, too: the Silver Star leaves Main Street in Richmond at 10:55, and the Vacationer Broad Street at 11:00, for the same places.
+# A line with ! is an exception that was looked up in the scan; the reason stands at the end.
+New York, NY | Grand Central Terminal | NYC NH D&H | CP B&M CV Rutland
+New York, NY | Pennsylvania Station | PRR LIRR NH LV MEC | B&M CN BAR ACL Seaboard Southern L&N C&O N&W RF&P FEC CofG *
+New York, NY | Liberty & Cortlandt Street ferries | CNJ Reading B&O NYC O&W |
+New York, NY | West 42nd Street ferry | NYC O&W |
+New York, NY | Chambers Street ferry | Erie Susie-Q |
+New York, NY | Barclay Street ferry | Lacka NKP |
+New York, NY | Christopher Street ferry | Lacka |
+New York, NY | Hudson Terminal | HudTubes |
+New York, NY | Hudson Tubes, 33rd Street & 6th Avenue | HudTubes |
+Jersey City, NJ | Exchange Place | PRR HudTubes |
+Jersey City, NJ | Central Railroad Terminal | CNJ Reading B&O | *
+Jersey City, NJ | Erie Terminal | Erie Susie-Q |
+Jersey City, NJ | Journal Square | HudTubes |
+Newark, NJ | Pennsylvania Station | PRR HudTubes LV | NH Seaboard Southern ACL L&N C&O FEC N&W CN CV *
+Newark, NJ | Broad Street (Jersey Central) | CNJ | Reading
+Newark, NJ | Broad Street (Lackawanna) | Lacka |
+Newark, NJ | Erie Station | Erie |
+Elizabeth, NJ | main station | * |
+Chicago, IL | Union Station | Milw PRR Burl GM&O NP GN | RioGrande WP *
+Chicago, IL | LaSalle Street Station | NYC Rock NKP | Lacka SP
+Chicago, IL | Dearborn Station | SantaFe Erie Wabash C&EI Monon CN GT | L&N
+Chicago, IL | Central Station | IC NYC CP |
+Chicago, IL | Grand Central Station | B&O C&O Soo CGW |
+Chicago, IL | North Western Station | C&NW UP |
+Chicago, IL | Randolph Street Station | SouthShore IC |
+Chicago, IL | Wells Street Terminal | CA&E |
+Chicago, IL | 223 South Wabash Avenue | NorthShore |
+Boston, MA | South Station | NH NYC | TH&B PRR *
+Boston, MA | North Station | B&M MEC CN CV BAR CP Rutland |
+Philadelphia, PA | Broad Street / Suburban Station | PRR PRSL |
+Philadelphia, PA | 30th Street Station | PRR | PRR NH ACL Seaboard Southern L&N C&O N&W RF&P FEC *
+Philadelphia, PA | Reading Terminal | Reading CNJ LV | Lacka
+Philadelphia, PA | 24th & Chestnut Streets | B&O |
+Philadelphia, PA | Market Street Wharf | PRSL |
+Camden, NJ | Federal Street | PRSL PRR | *
+Wilmington, DE | Pennsylvania Station | PRR | NH ACL Seaboard Southern L&N C&O N&W RF&P FEC CN CV *
+Wilmington, DE | Delaware Avenue | B&O | LV Reading
+Baltimore, MD | Pennsylvania Station | PRR Ma&Pa WM | NH ACL Seaboard Southern L&N C&O N&W RF&P FEC *
+Baltimore, MD | Camden Station | B&O | LV Reading
+Baltimore, MD | Mount Royal Station | B&O |
+Baltimore, MD | Hillen Station | WM |
+Cleveland, OH | Union Terminal | NYC NKP B&O Erie | *
+Cleveland, OH | Erie Station | Erie |
+Cleveland, OH | Pennsylvania Station | PRR |
+Pittsburgh, PA | Pennsylvania Station | PRR | Ligonier *
+Pittsburgh, PA | P&LE Station | NYC B&O | Erie
+Pittsburgh, PA | B&O Station | B&O | B&O
+Detroit, MI | Michigan Central Station | NYC CP B&O | *
+Detroit, MI | Fort Street Station | Wabash PRR C&O |
+Detroit, MI | Brush Street Station | CN GT |
+Buffalo, NY | Central Terminal | NYC PRR TH&B CP | *
+Buffalo, NY | Lackawanna Terminal | Lacka NKP Erie |
+Buffalo, NY | Lehigh Valley Terminal | LV CN |
+St. Louis, MO | Union Station | * |
+St. Louis, MO | Delmar Boulevard | |
+St. Louis, MO | Illinois Terminal Station | ITC |
+Cincinnati, OH | Union Terminal | * |
+Louisville, KY | Union Station | L&N PRR Monon | *
+Louisville, KY | Central Station | IC C&O B&O Southern |
+Lexington, KY | Union Station | * |
+Montreal, QC | Central Station | CN CV |
+Montreal, QC | Bonaventure Station | CN |
+Montreal, QC | Windsor Station | CP D&H NYC MEC B&M | *
+Montreal, QC | Place Viger | CP |
+Montreal, QC | McGill Street Station | M&SC |
+Toronto, ON | Union Station | * |
+Ottawa, ON | Union Station | * |
+Winnipeg, MB | Union Station | CN GT GN NP |
+Winnipeg, MB | Canadian Pacific Station | CP Soo | *
+St. Thomas, ON | New York Central Station | NYC |
+St. Thomas, ON | main station | * |
+Atlanta, GA | Terminal Station | Southern Seaboard CofG A&WP | *
+Atlanta, GA | Union Station | ACL L&N NC&StL GaRR | CofG
+Birmingham, AL | Terminal Station | Southern Frisco CofG Seaboard IC ACL | *
+Birmingham, AL | L&N Station | L&N |
+Houston, TX | Grand Central Station | SP | *
+Houston, TX | Union Station | MoPac SantaFe Rock Burl |
+Houston, TX | Katy Station | Katy |
+Dallas, TX | Union Terminal | * |
+Tulsa, OK | Union Station | * |
+Shreveport, LA | Union Station | * |
+Memphis, TN | Union Station | MoPac L&N NC&StL Southern Cotton |
+Memphis, TN | Central Station | IC Frisco Rock | *
+Minneapolis, MN | Great Northern Station | GN NP Burl C&NW M&StL CGW | *
+Minneapolis, MN | Milwaukee Road Station | Milw Rock Soo CP |
+New Orleans, LA | Union Station | IC SP | *
+New Orleans, LA | Canal Street (L&N) Station | L&N | Seaboard
+New Orleans, LA | Terminal Station | Southern GM&O KCS LaSouth |
+New Orleans, LA | Texas Pacific–Missouri Pacific Station | T&P MoPac |
+! New Orleans, LA | Canal Street (L&N) Station | Southern | the Crescent and the Piedmont Limited come over the line of the L&N, p. 868
+Columbia, SC | Seaboard Station | Seaboard | RF&P
+Columbia, SC | Union Station | * |
+Richmond, VA | Broad Street Station | RF&P ACL N&W PRR | *
+Richmond, VA | Main Street Station | C&O Seaboard RF&P |
+Richmond, VA | Hull Street Station | Southern |
+San Francisco, CA | Market Street ferry | SP WP NWP | *
+San Francisco, CA | Third & Townsend Streets | SP |
+San Francisco, CA | Bus Station | SantaFe |
+Oakland, CA | 16th Street Station | SP | *
+Oakland, CA | Santa Fe Station | SantaFe |
+Oakland, CA | Third & Washington Streets | WP |
+Fresno, CA | Southern Pacific Station | SP | *
+Fresno, CA | Santa Fe Station | SantaFe |
+Seattle, WA | King Street Station | GN NP | *
+Seattle, WA | Union Station | UP Milw |
+Madison, WI | Milwaukee Road Station | Milw | *
+Madison, WI | North Western Station | C&NW |
+Madison, WI | Soo Line Station | Soo |
+Norristown, PA | Elm Street | Reading |
+Norristown, PA | DeKalb Street | Reading | Reading *
+Norristown, PA | Haws Avenue | PRR |
+Norristown, PA | Pennsylvania Station | PRR | PRR
+Reading, PA | Outer Station | Reading CNJ | *
+Reading, PA | Franklin Street | Reading |
+Wilkes-Barre, PA | Laurel Line Station | Laurel |
+Wilkes-Barre, PA | main station | * |
+Washington, PA | B&O Station | B&O |
+Washington, PA | Main Street | PRR | *
+Chester, PA | B&O Station | B&O | LV Reading
+Chester, PA | main station | * |
+Nashua, NH | Union Station | * |
+Troy, NY | Union Station | * |
+Paterson, NJ | Erie Station | Erie | *
+Paterson, NJ | Lackawanna Station | Lacka |
+Paterson, NJ | Broadway | Susie-Q |
+Paterson, NJ | Straight Street | Susie-Q |
+Passaic, NJ | Erie Station | Erie | *
+Passaic, NJ | Lackawanna Station | Lacka |
+Bloomfield, NJ | Walnut Street | Erie |
+Bloomfield, NJ | Lackawanna Station | Lacka | *
+East Orange, NJ | Erie Station | Erie |
+East Orange, NJ | Lackawanna Station | Lacka | *
+Orange, NJ | Erie Station | Erie |
+Orange, NJ | Lackawanna Station | Lacka | *
+Mt. Vernon, NY | New York Central Station | NYC |
+Mt. Vernon, NY | New Haven Station | NH | *
+Pawtucket, RI | Pawtucket/Central Falls | * |
+St. Joseph, MO | Union Depot | * |
+Oak Park, IL | main station | * |
+Plainfield, NJ | main station | * |
+Des Moines, IA | main station | * |
+Gary, IN | main station | * |
+York, PA | main station | * |
+Garden City, NY | main station | * |
+Hackensack, NJ | main station | * |
+Superior, WI | main station | * |
+Ottumwa, IA | main station | * |
+Farmingdale, NY | main station | * |
+Fond du Lac, WI | main station | * |
+Burlingame, CA | main station | * |
+Charleston, WV | main station | * |
+South Orange, NJ | main station | * |
+Lansdowne, PA | main station | * |
+Darien, CT | main station | * |
+Mountain View, CA | main station | * |
+Santa Clara, CA | main station | * |
+North Bergen, NJ | main station | * |
+Bayonne, NJ | main station | * |
+Hagerstown, MD | main station | * |
+Belleville, NJ | main station | * |
+Norfolk, NE | main station | * |
+Garfield, NJ | main station | * |
+Mexicali, MX | main station | * |
+Cupertino, CA | main station | * |
+Englewood, NJ | main station | * |
+Webster Groves, MO | main station | * |
+Bridgeton, NJ | main station | * |
+Cambridge, MD | main station | * |
+Cudahy, WI | main station | * |
+Galeton, PA | main station | * |
+Pasadena, FL | main station | * |
+Sand Springs, OK | main station | * |
+Suamico, WI | main station | * |
+! New York, NY | Times Square Bus Terminal | Susie-Q | its own bus through the Lincoln Tunnel, which meets the trains to Paterson at Susquehanna Transfer, p. 138
+= New York, NY
+= Montreal, QC
+== Richmond, VA
+= Philadelphia, PA | Market Street Wharf
+= Chicago, IL | 223 South Wabash Avenue | Wells Street Terminal | Randolph Street Station
+! Louisville, KY | Baxter Avenue | L&N | the locals from Shelbyville and Bloomfield, pp. 555 and 556
+! Ottawa, ON | Bank Street | CN | the mixed trains 445 and 446, p. 1134
+! Columbia, SC | Gervais Street | CN&L | its only trains, p. 604
+! Fond du Lac, WI | West Cotton Street | C&NW | Nos. 46 and 47 to and from Sheboygan, p. 827
+! North Bergen, NJ | Susquehanna Transfer | Susie-Q | its streamliners, which a bus meets there for New York, pp. 138 and 139
+! Newark, NJ | Roseville Avenue | Lacka | the shuttles to and from Montclair, pp. 154 and 155
+! Webster Groves, MO | Ballas Road | MoPac | the shuttle from Brentwood, p. 746

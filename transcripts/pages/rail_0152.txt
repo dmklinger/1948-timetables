@@ -1,0 +1,167 @@
+page: rail_0152
+printed: 142
+kind: timetable
+company: Delaware, Lackawanna & Western Railroad
+text: Shortest Route between New York and Buffalo
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Stops on notice to agent to receive passengers for Blairstown and west.
+c = Stops on notice to conductor to let off passengers from Corning and east and to receive passengers for Buffalo and west.
+d = Stops Sunday and holidays only. (See holiday note.)
+e = Daily, except Saturday, Sunday and holidays.
+f = Stops on notice to agent or conductor.
+h = Stops January 1, May 30, July 4, September 6, November 25 and December 25 only.
+k = Saturday only.
+l = Stops on notice to conductor to let off passengers from Binghamton and east and on notice to agent to receive passengers for Buffalo and west.
+n = Stops Friday only on notice to conductor to discharge passengers from Dover and east and on notice to agent to receive passengers for Buffalo and west; Sunday and holidays a regular stop. (See holiday note.)
+s = Stops Sunday only.
+t = Stops on notice to conductor to let off passengers from Dover and east, and on notice to agent to pick up passengers for Buffalo and west, week-days; Sundays a regular stop.
+v = Stops regularly to take on passengers.
+x = Stops on notice to conductor to discharge passengers from Dover and east and on notice to agent to receive passengers for Buffalo and west.
+z = Stops Fri. and Sat. on notice to conductor to discharge passengers from Dover and east and on notice to agent to pick up passengers for Buffalo and west.
+Ψ = Time shown is for East Orange.
+● = Sunday and holidays only.
+♮ = Daily, except Sunday and holidays.
+: = Stops on notice to conductor to discharge passengers from Dover and east, also from points on the Pennsylvania R.R., and on notice to agent to receive passengers for Binghamton and west.
+■ = Stops on notice to agent to take passengers for New Milford and west week-days; Sunday and holidays (see holiday note) stops on notice to agent to receive passengers for Blairstown and west.
+√ = Time shown is for Roseville Avenue.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 1] Main Line, New York to Buffalo
+date: 1948-01-11
+clock: Eastern Standard
+reads: down
+cols: | 15 1301 47 1107 1019 909-611 585 3 11 1115 1041 921 635 5 929-649 7 9
+name 15 = The Owl
+name 1301 = Interstate Express
+name 3 = Lackawanna Limited
+name 11 = The Scrantonian
+name 5 = The Chicagoan
+name 7 = The Westerner
+kind 15 = Diesel-Powered
+kind 3 = Diesel-Powered
+kind 5 = Diesel-Powered
+kind 7 = Diesel-Powered
+kind 47 = Mixed
+note 1107 = Connecting at Dover Sunday and following holidays, January 1, February 22, May 30, July 4, September 6, November 25 and December 25 with Lackawanna Limited No. 3.
+note 1019 = Connecting at Dover daily, except Sunday and holidays, with Lackawanna Limited No. 3.
+note 909-611 = Connecting at Dover daily with Lackawanna Limited No. 3.
+note 1115 = Connecting at Dover Sunday and following holidays, January 1, February 22, May 30, July 4, September 6, November 25 and December 25 with The Chicagoan No. 5.
+note 1041 = Connecting at Dover daily, except Saturday, Sunday and holidays, with The Chicagoan No. 5.
+note 921 = Connecting at Dover Sunday and following holidays, January 1, February 22, May 30, July 4, September 6, November 25 and December 25 with The Chicagoan No. 5.
+note 635 = Connecting at Dover daily except Saturday, Sunday and holidays, with The Chicagoan No. 5.
+note 929-649 = Connecting at Dover daily with The Westerner No. 7.
+note 1301 = See Table 9.
+note 11 = Will not run major holidays. (See holiday note).
+<< Hudson Tubes
+| lv New York (33d St. & 6th Ave.) {+ rail-auto} | *1240 - - - - - - *1000 ♮312p - - - - *412p - *748p k1004p
+| lv New York (Cortlandt St.) | 1247 - - - - - - 1007 320p - - - - 420p - 752p 1007p
+>>
+<< D.L.&W. Ferries
+| lv New York (Barclay Street) | 1215 - - - - - - 1000 315p - - - - 415p - 743p 943p
+| lv New York (Christopher St.) | 1230 - - - - - - 1010 315p - - - - 412p - 748p 948p
+>>
+| 1.0 Hoboken {+ ♁} | 105 - - - - - - 1030 335p - - - - 440p - 815p 1025p
+| 8.8 Newark {+ rail-auto} | - - - - - √1016 - v1044 v349p - - √416p - v454p Ψ817p v829p -
+| 11.6 Brick Church {+ ♁} | - - - - - 1021 - v1051 v356p - - 421p - v501p 819p v836p -
+| 21.1 Summit {+ ♁} | - - - - - 1040 - v1105 a410p - - 440p e505p ■515p 838p v850p -
+| 30.8 Morristown {+ ♁} | - - - - - 1057 - - - - - 457p 521p - 854p - -
+---
+| 8.5 Kingsland {♁} | - - - ●905 ♮1009 - - - - ●400p e419p - - - - *800p -
+| 11.6 Passaic {+ rail-auto} | - - - 915 1018 - - - - 409p 428p - - k425p - *808p -
+| 16.1 Paterson {+ ♁} | - - - 923 1028 - - - - 417p 439p - - k434p - *817p -
+| 30.2 Boonton {+ ♁} | - - - 952 1058 - - - - 443p 510p - - k503p - *844p -
+| 36.6 Rockaway {+ ♁} | - - - 1011 - - - - - - 529p - - k523p - - -
+---
+| 39.1 Dover {+ ♁} | - - *641 1017 1117 1115 - v1132 v437p 501p 541p 515p 540p v543p 911p v917p -
+---
+| 49.0 Netcong {+ ♁} | - - - - - - - - - - - - - - - - -
+| 57.8 Hackettstown {+ ♁} | - - f722 - - - - - - - - - - - - - -
+| 67.6 Washington {+ ♁} | - - f742 - - - - - - - - - - - - - -
+| 72.0 Oxford Furnace {♁} | - - f753 - - - § - - - - - - - - - -
+| 80.2 Delaware | - - f811 - - - f1144 - - - - - - - - - -
+| 83.6 Portland {+ ♁} | - - f830 - - - 1148 - - - - - - - - - -
+---
+| 58.6 Greendell | - - - - - - - - - - - - - - - - -
+| 61.7 Johnsonburg | - - - - - - - - - - - - - - - - -
+| 65.8 Blairstown {+} | - - - - - - - f1201p 509p - - - - t611p - x946p -
+| 78.2 Delaware Water Gap {+ ♁} | - - f839 - - - 1156 - 525p - - - - h624p - - -
+---
+| lv Philadelphia (Broad St.) | - - - - - - §905 §905 - - - - - - - - -
+| lv Philadelphia (Pennsylvania Station, 30th St.) | - - - - - - 909 §909 - - - - - - - - -
+| lv Philadelphia (Reading Terminal) | - *1145p - - - - - - - - - - - - - - -
+| lv Trenton | - - - - - - 946 §946 - - - - - - - - -
+---
+| 82.6 Stroudsburg and East Stroudsburg {+} | 307 - 902 - - - 1205p *1226p 543p - - - - 632p - 1011p 1220
+| 90.2 Henryville {♁} | - - - - - - - - f555p - - - - h642p - - -
+| 95.6 Cresco {+ ♁} | - - f929 - - - - 1249p 608p - - - - n655p - x1033p -
+| 101.3 Mount Pocono {+ ♁} | - - f944 - - - - - 621p - - - - h709p - - -
+| 103.6 Pocono Summit {+ ♁} | - - f951 - - - - :108p 628p - - - - n714p - z1050p -
+| 108.6 Tobyhanna {+ ♁} | - - f1000 - - - - - 637p - - - - d721p - - -
+| 113.9 Gouldsboro {♁} | - - f1010 - - - - - 645p - - - - d727p - - -
+| 121.5 Moscow {♁} | - - f1022 - - - - - 657p - - - - d735p - - -
+| 134.1 ar Scranton {+ rail-auto} | 440 - 1047 - - - - 147p 715p - - - - 753p - 1130p 142
+| 134.1 lv Scranton | 452 - 1102 - - - - 154p - - - - - 808p - 1140p -
+| 141.5 Clark's Summit {♁} | - - f1127 - - - - - - - - - - - - - -
+| 145.0 Dalton {♁} | - - f1134 - - - - - - - - - - - - - -
+| 153.1 Nicholson {♁} | - - f1152 - - - - - - - - - - - - - -
+| 158.6 Foster {♁} | - - f1201p - - - - - - - - - - - - - -
+| 162.9 Kingsley {♁} | - - f1209p - - - - - - - - - - - - - -
+| 166.4 Alford {♁} | - - - - - - - - - - - - - - - - -
+| 172.6 New Milford {+ ♁} | 553 - f1232p - - - - - - - - - - 851p - - -
+| 178.5 Hallstead {+ ♁} | 602 - f1242p - - - - - - - - - - - - - -
+| 192.7 ar Binghamton {+} | 625 642 127p - - - - 256p - - - - - 913p - 1242 -
+---
+| 272.1 ar Syracuse {+ rail-auto} | 1015 1015 - - - - - 535p - - - - - - - - -
+| 287.8 ar Utica {+} | 150p 150p - - - - - 600p - - - - - - - - -
+---
+| 192.7 lv Binghamton {♁} | 705 - - - - - - 305p - - - - - 925p - 1251 -
+| 195.4 Johnson City {+ ♁} | 711 - - - - - - - - - - - - - - - -
+| 200.7 Vestal (Endicott) {+} | 724 - - - - - - 315p - - - - - 937p - - -
+| 206.6 Apalachin {+ ♁} | f730 - - - - - - - - - - - - - - - -
+| 213.4 Owego {+ ♁} | 748 - - - - - - 333p - - - - - 1003p - 115 -
+---
+| 247.4 ar Ithaca (Via Bus) {+} | 940 940 - - - - - 445p - - - - - - - - -
+---
+| 221.7 Nichols {+ ♁} | 802 - - - - - - - - - - - - - - - -
+| 232.0 Waverly {+ ♁} | 820 - - - - - - 353p - - - - - 1031p - 136 -
+| 249.7 Elmira {+ ♁ rail-auto} | 855 - - - - - - 416p - - - - - 1102p - 159 -
+| 267.7 Corning {+ ♁} | 932 - - - - - - 437p - - - - - 1128p - 218 -
+| 276.7 Campbell {♁} | l944 - - - - - - - - - - - - - - - -
+| 281.2 Savona {♁} | - - - - - - - - - - - - - - - - -
+| 286.6 Bath {+ ♁} | 1003 - - - - - - 458p - - - - - 1155p - - -
+| 294.2 Avoca {+ ♁} | 1015 - - - - - - - - - - - - - - - -
+| 302.0 Cohocton {+ ♁} | 1031 - - - - - - - - - - - - - - - -
+| 306.4 Atlanta {+ ♁} | 1039 - - - - - - - - - - - - - - - -
+| 312.3 Wayland {+ ♁} | 1050 - - - - - - - - - - - - - - - -
+| 319.5 Dansville {+ ♁} | 1104 - - - - - - 532p - - - - - 1228 - - -
+| 326.8 Groveland | - - - - - - - - - - - - - - - - -
+| 333.7 Mount Morris {+ ♁} | 1130 - - - - - - 551p - - - - - 1247 - 321 -
+| 336.8 Leicester {♁} | - - - - - - - - - - - - - - - - -
+| 340.3 Greigsville {♁} | 1142 - - - - - - - - - - - - - - - -
+| 351.1 B. & O. Junction {♁} | c1159 - - - - - - - - - - - - - - - -
+| 355.0 East Bethany {♁} | f1206p - - - - - - - - - - - - - - - -
+| 384.2 Lancaster {♁} | - - - - - - - - - - - - - - - - -
+| 390.7 ar East Buffalo {♁} | - - - - - - - - - - - - - - - - -
+| 396.2 ar Buffalo {+ rail-auto} | 105p - - - - - - *700p - - - - - 200 - 430 -
+= Eastern time
+---
+== Nickel Plate
+| 396.2 lv Buffalo (Eastern time) | - - - - - - - *725p - - - - - - - *450 -
+| 580.3 ar Cleveland (Eastern time) | - - - - - - - 1145p - - - - - - - 845 -
+| 920.0 ar Chicago (Central time) | - - - - - - - 740 - - - - - - - 400p -
+---
+== N. Y. Central
+| 396.2 lv Buffalo | - - - - - - - *955p - - - - - *245 - *820 -
+| 647.9 ar Detroit (Eastern time) | - - - - - - - 240 - - - - - 730 - 125p -
+| 931.4 ar Chicago (Central Station) (Central time) | - - - - - - - 830 - - - - - 1245p - 810p -
+
+[note] Holidays. The term holidays applies to New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas Days.
+[note] Column 47 prints "Mix. A M" above Dover.
+[note] The sign before 9 05 at Kingsland, column 1107, is a small filled mark; it is read as ● (Sunday and holidays only), which agrees with the note of the column.
+[skipped] Lackawanna emblem

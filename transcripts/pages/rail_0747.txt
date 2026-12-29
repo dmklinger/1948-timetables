@@ -1,0 +1,227 @@
+format: 2
+page: rail_0747
+printed: 737
+kind: timetable
+company: Missouri Pacific Lines
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+d = Flag stop at Wilsey Road.
+f = Stops on signal.
+x = Trains 12 and 15 do not carry passengers between Kansas City and Paola—stop is made at Frisco Station, Paola, on No. 15 to receive revenue passengers and on No. 12 to discharge revenue passengers.
+z = Stops on signal to receive or discharge revenue passengers.
+⊡ = Local freight.
+Ψ = Via Moffat Tunnel.
+▲ = At Colorado Springs all northbound trains arrive and depart from the A. T. & S. F. depot and all southbound trains arrive and depart from the D. & R. G. W. depot.
+♯ = Leaves from Trailways Bus Depot, 706 North Broadway.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+a = ? not explained
+
+[note] For Through Sleeping Car Service, see pages 731-735.
+[note] Table 9—Great Bend Branch. Freight Service only (printed on both sides). Mls. STATIONS. Hoisington 0; Great Bend 10.1. No times.
+[note] Table 5 is printed in two halves side by side: St. Louis to Hoisington (left, Central time) and Hoisington to San Francisco (right, Mountain time).
+[note] Where a sign stands in a cell without a time the page prints it with one dash beside it (as x -, d -, f -).
+[note] In the Osawatomie lve. row columns 9-125 and 11-117 and the right columns 124-16 and 116-20 print the marks A M and P M in the cells, above the sideways text.
+[note] MISPRINT? Boone, bus column of the right half: 1200 is printed light between 1126 and 1209 PM.
+
+[table 5] St. Louis, Kansas City, Wichita, Pueblo, Colorado Springs, Denver, Salt Lake City and San Francisco. St. Louis to Hoisington.
+at: 0.09 0.11 0.57 0.70
+date: 1948-02-02
+clock: Central
+cols: Bus 9-125 11-117 11 15 | 16 12 124-16 116-20 Bus@2
+name 11 = Colorado Eagle. (printed sideways in the column)
+name 15 = The Royal Gorge. (printed sideways in the column)
+name 16 = The Royal Gorge. (printed sideways in the column)
+name 12 = Colorado Eagle. (printed sideways in the column)
+note 11 rows Gypsum to Marquette = Streamlined Train. (printed sideways in the column)
+note 12 rows Gypsum to Marquette = Streamlined Train. (printed sideways in the column)
+note 9-125 rows Osawatomie to Herington = For Service beyond Osawatomie, see Table 33. (printed sideways)
+note 11-117 rows Osawatomie to Herington = For Service beyond Osawatomie, see Table 33. (printed sideways)
+note 124-16 rows Osawatomie to Herington = For Service beyond Osawatomie, see Table 33. (printed sideways)
+note 116-20 rows Osawatomie to Herington = For Service beyond Osawatomie, see Table 33. (printed sideways)
+= (Central time.)
+*PM PM PM PM PM | ^ LEAVE ARRIVE | PM PM PM AM .
+♯1000p *1150p *400p *400p *150p | 0 St. Louis {+ ♁ rail-auto} | 400p 1201p 400p 805 .
+545 730 900p 900p 730p | 279.2 Kansas City {+ rail-auto} | 900 701 900 120 .
+AM AM PM PM PM | ^ ARRIVE LEAVE | AM AM AM AM .
+---
+AM AM PM PM PM | ^ LEAVE ARRIVE | AM AM AM PM PM
+*805 *800 *930p *910p *800p | 279.2 Kansas City {♁ rail-auto} | 810 640 730 1150p 755p
+. f814 - . . | 285.2 Centropolis | - . f713 - .
+. f819 - - - | 288.2 Leeds {♁} | - - f708 - .
+. 829 - - - | 295.0 Dodson {♁} | - - 656 - .
+. f840 - - - | 302.5 Martin City {♁} | - - f642 - .
+. f854 - - - | 311.6 Stilwell {♁} | - - f627 - .
+. f905 - - - | 316.6 Bucyrus {♁} | - - f618 - .
+. f910 - - - | 320.7 Chiles | - - f612 - .
+. f913 - . . | 323.0 Wagstaff {♁} | - . f607 - .
+945 927 1052p . x | 331.2 Paola {+ ♁} | 640 x 555 1020p 615p
+. 940 1105p 1013p 905p | 338.1 arr Osawatomie {♁} lve | 632 522 *540 *1005p .
+. AM PM 1013p 910p | 338.1 lve Osawatomie {+} arr | 627 522 AM PM .
+. . . - - | 348.3 Rantoul {♁} | - - . . .
+1045 . . z1038p 934p | 359.1 Ottawa {+ ♁} | 559 453 . . 530p
+1105 . . - - | 369.4 Pomona | - - . . 453p
+. . . - - | 373.2 Lomax {♁} | - - . . .
+1135 . . - - | 383.5 Lyndon | - - . . 420p
+1210p . . - 1023p | 391.4 Osage City {+ ♁} | 514 a415 . . 400p
+1240p . . - - | 406.8 Admire {♁} | - - . . 329p
+1249p . . - z1047p | 410.8 Allen {♁} | - - . . 320p
+. . . - - | 415.8 Bushong {♁} | - - . . .
+120p . . 1148p 1115p | 429.3 Council Grove {+ ♁} | 417 338 . . 250p
+d . . - z1131p | 441.2 Wilsey {♁} | z355 - . . d
+143p . . - - | 448.6 Delavan {♁} | - - . . 207p
+155p . . 1214 1149p | 455.9 arr Herington {+ ♁} lve | 334 307 . . 155p
+155p . . 1214 1149p | 455.9 lve Herington arr | 334 307 . . 155p
+215p . . - z1204 | 464.0 Hope {♁} | z320 - . . 135p
+. . . - - | 468.3 Dillon | - - . . .
+. . . - - | 472.6 Elmo {♁} | - - . . .
+. . . - z1220 | 476.3 Carlton | z259 - . . .
+250p . . - 1230 | 483.4 arr Gypsum {♁} lve | 245 - . . 100p
+---
+250p . . - 1230 | 483.4 lve Gypsum {+} arr | 245 - . . 100p
+. . . - - | 489.3 Kipp | - - . . .
+325p . . - 120 | 500.0 arr Salina {+ ♁} lve | 218 - . . 1225p
+340p . . - 120 | 500.0 lve (Union Depot) arr | 218 - . . 1205p
+. . . - f135 | 509.2 Smolan {+} | f142 - . . .
+. . . - f148 | 516.0 Falun | f130 - . . .
+. . . - 211 | 525.3 arr Marquette {+ ♁} lve | 117 - . . .
+---
+412p . . 1257 . | 501.0 Lindsborg {+ ♁} | . 221 . . 1130
+430p . . - . | 510.3 arr Marquette {+ ♁} lve | . - . . 1112
+---
+430p . . - 211 | 510.3 lve Marquette arr | 117 - . . 1112
+. . . - - | 517.9 Langley | - - . . .
+. . . - - | 522.6 Crawford {♁} | - - . . .
+510p . . 132 258 | 529.2 arr Geneseo {+} lve | 1250 151 . . 1032
+---
+. . . PM PM | ^ | AM AM . . .
+. . . *930p *930p | lve Wichita {+ ♁} arr | 615 615 . . .
+---
+510p . . 132 258 | 529.2 lve Geneseo {♁} arr | 1250 151 . . 1032
+. . . - - | 535.1 Frederick | - - . . .
+532p . . - z328 | 542.2 Bushton {♁} | z1227 - . . 1010
+550p . . - 341 | 549.9 Claflin {♁} | 1218 - . . 950
+. . . - - | 557.4 Red Wing | - - . . .
+610p . . 207 400 | 563.2 arr Hoisington {+ ♁} lve | *1201 *112 . . *930
+PM . . AM AM | ^ (Central time.) | AM AM . . AM
+
+[table 5B] St. Louis, Kansas City, Wichita, Pueblo, Colorado Springs, Denver, Salt Lake City and San Francisco. Hoisington to San Francisco (right half of Table 5).
+at: 0.56 0.11 0.95 0.70
+date: 1948-02-02
+clock: Mountain; San Francisco Pacific
+cols: Bus 11 15 | 16 12 Bus@2
+name 11 = Colorado Eagle. Streamlined Train. (printed sideways in the column)
+name 15 = The Royal Gorge. (printed sideways in the column)
+name 16 = The Royal Gorge. (printed sideways in the column)
+name 12 = Colorado Eagle. Streamlined Train. (printed sideways in the column)
+= (Mountain time.)
+PM AM AM | ^ | PM AM AM
+*525p *115 *322 | 563.2 lve Hoisington arr | 1046p 1202 815
+. - - | 567.2 Boyd | - - .
+. - - | 573.5 Olmitz {♁} | - - .
+550p - - | 580.3 Otis {♁} | - - 750
+. - - | 588.9 Bison {♁} | - - .
+615p - 412 | 595.1 LaCrosse {+ ♁} | 1001p z1130p 725
+. - - | 602.6 Hargrave | - - .
+. - 435 | 609.9 McCracken {+ ♁} | 942p - .
+. - f451 | 620.8 Brownell {♁} | f932p - .
+. - 514 | 632.0 Ransom {♁} | 918p - .
+. - - | 638.5 Arnold | - - .
+. - 536 | 645.0 Utica {♁} | 901p - .
+. - - | 654.1 Pendennis | - - .
+. - 558 | 660.3 Shields {♁} | 843p - .
+. - 610 | 667.7 Healy {♁} | 831p - .
+830p 307 628 | 687.2 arr Scott City {+ ♁} lve | 813p 1011p 500
+630 307 628 | 687.2 lve Scott City arr | 813p 1011p 800p
+. - - | 696.8 Modoc {♁} | - - .
+. - - | 703.8 Marienthal | - - .
+. - - | 708.8 Coronado | - - .
+710 - 711 | 711.8 Leoti {+ ♁} | 740p z946p 720p
+. - - | 721.8 Selkirk | - - .
+740 - 743 | 733.7 Tribune | 705p - 650p
+800 352 750 | 735.5 arr Horace {♁} lve | 700p 925p 640p
+800 357 800 | 735.5 lve Horace arr | 655p 920p 640p
+825 - - | 751.3 Towner {♁} | - - 613p
+843 - - | 762.8 Sheridan Lake {♁} | - - 555p
+855 - - | 770.8 Brandon {♁} | - - 540p
+905 - - | 776.5 Chivington | - - 530p
+930 z446 907 | 790.5 arr Eads {+ ♁} lve | 600p 831p 500p
+930 z446 907 | 790.5 lve Eads arr | 600p 831p 500p
+950 - - | 803.8 Galatea | - - 431p
+1001 - - | 811.0 Haswell {♁} | - - 420p
+1021 - - | 826.1 Arlington {♁} | - - 400p
+1050 z535 1011 | 846.1 Sugar City {+ ♁} | - z741p 330p
+1100 543 1022 | 851.2 Ordway {+ ♁} | 445p 735p 320p
+1115 - - | 856.8 Crowley {♁} | - - 305p
+1126 - - | 862.0 Olney Springs {♁} | - - 254p
+. - - | 875.0 Nepesta | - - .
+1200 - - | 880.8 Boone {♁} | - - 219p
+1209p - - | 885.9 Avondale {♁} | - - 210p
+f - - | 894.6 Baxter {♁} | - - f
+1255p 645 1135 | 901.7 Pueblo {+ ♁ rail-auto} | *350p *650p *125p
+PM AM AM | ^ ARRIVE LEAVE | PM PM PM
+---
+. 655 330p | 901.7 lve Pueblo {+} arr | 1145 640p .
+. 745 430p | 946.2 arr Colorado Springs {▲} lve | 1047 550p .
+. 925 630p | 1021.1 arr Denver lve | *850 *410p .
+. AM PM | ^ (D. & R. G. W. R.R.) | AM PM .
+---
+. 200p PM | 1021.1 lve Denver arr | PM 1150 .
+. Ψ 1205p | 901.7 lve Pueblo arr | 310p Ψ .
+. 830p 805p | 1142.7 arr Glenwood Springs lve | 730 535 .
+. 1050p 1005p | 1232.2 arr Grand Junc lve | 525 335 .
+. 725 705 | 1527.7 arr Salt Lake City lve | 850p *800p .
+. 850 850 | arr Ogden lve | *710p PM .
+. AM AM | ^ (D. & R. G. W. R.R.) | PM . .
+---
+== (West. Pacific R.R.)
+. AM AM | ^ | PM PM .
+. *830 *830 | 1527.7 lv Salt Lake City (M.T.) ar | 730p 730p .
+. 850 850 | 2455.3 San Francisco (P.T.) | *600p *600p .
+. AM AM | ^ ARRIVE LEAVE | PM PM .
+---
+. 1015 1015 | 1564.6 lve Ogden (M.T.) arr | 600p . .
+. 850 850 | 2455.3 arr San Francisco lve | *700p . .
+. AM AM | ^ (Southern Pacific.) | PM . .
+
+[table 6] Springfield and Crane.
+at: 0.09 0.70 0.34 0.90
+date: 1948-01-04
+clock: Central
+cols: 780 760 | 781
+⊡ ⊡ | ^ (Central time.) | ⊡
+PM AM | ^ LEAVE ARRIVE | PM
+†240p *1000 | 0 Springfield {+ ♁} | 230p
+f302p f1022 | 9.4 Battlefield | f208p
+f f1034 | 11.8 Terrell | f
+323p 1047 | 18.3 Clever {♁} | 145p
+f341p f1107 | 27.2 Hurley | f125p
+355p 1130 | 34.1 Crane {+ ♁} | †110p
+PM AM | ^ ARRIVE LEAVE | PM
+
+[table 8] Sedalia and Myrick.
+at: 0.34 0.70 0.67 0.90
+date: 1948-01-04
+clock: Central
+cols: 695 | 696
+note 695 = Freight. A M is printed beside the first and last figure, ditto marks (») beside the others.
+note 696 = Freight. A M is printed beside the first and last figure, ditto marks (») beside the others.
+= (Central time.)
+†600 | 0 lve Sedalia {+ ♁} arr | 1045
+f610 | 4.0 Georgetown | f1010
+630 | 10.6 Hughesville {♁} | f955
+655 | 16.2 Houstonia {♁} | f940
+720 | 22.7 Sweet Springs {+ ♁} | f920
+740 | 27.0 Emma | 905
+805 | 31.0 Concordia {+ ♁} | 850
+830 | 38.2 Aullville {♁} | f830
+850 | 43.0 Higginsville {♁} | 800
+f915 | 51.7 Argonne | f710
+930 | 55.5 Lexington {+ ♁} | f650
+945 | 57.7 arr Myrick {♁} lve | †630
+. | 98.5 ar Kansas City {+ ♁} lv | .

@@ -1,0 +1,136 @@
+format: 2
+page: rail_0314
+printed: 304
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+b = stops only on notice to conductor to discharge passengers
+c = stops only to receive passengers
+d = stops only to discharge passengers
+e = passengers from or for Pennsylvania Station change at Newark
+f = stops only on signal or notice to agent or conductor to receive or discharge passengers
+k = Saturday only
+l = passengers change at Haddonfield
+p = C. R.R. of N. J. train between Sea Girt and Bay Head Junction—P. R.R. tickets honored on this train
+r = no checked baggage between Washington and Trenton
+t = will not run on February 23
+u = Hudson & Manhattan R.R. Station
+z = arrives Broad Street Suburban Station.
+Ψ = No checked baggage New York to Monmouth Junction.
+■ = Daily, except Saturday and Sunday.
+♮ = No checked baggage Philadelphia and Trenton.
+: (two dots) = Daily, except Saturday and holidays.
+□ = Bus on public highway between Ocean City (51st Street) and Sea Isle City.
+△ = Bus on public highway between Cape May Court House and Stone Harbor.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Eastern Standard time.
+[note] For service via Toms River, see Table 32.
+
+[note] MISPRINT? Table 46: the first column 219 (Sundays and February 23) has AM over its bold (PM) figures and PM under them.
+
+[table 39] Trains between Philadelphia and Long Branch, via Trenton
+at: 0.11 0.15 0.94 0.595
+date: 1947-11-17
+clock: Eastern
+cols: 812 822 832 2500 | 805 2507 845 2509
+e■Ψ . . . | ^ | . . . .
+. PM . . | lve. + New York {rail-auto} arr. | AM . . .
+t330p k1218p . . | 0 Pennsylvania Station | 1015 . . .
+t338p 1210p . . | Hudson Term. (H.&M.R.R.) | 1021 . . .
+t352p u1213p . . | Jersey City (Exchange Pl.) {+} | u1018 . . .
+t406p 1234p . . | 10.0 Newark {+ rail-auto} | 1000 . . .
+t415p 1243p . . | 15.5 Elizabeth {+} | 952 . . .
+t429p 1256p . . | 20.8 Rahway {+ rail-auto} | 944 . . .
+t448p 116p . . | 32.7 New Brunswick {+} arr. | 927 . . .
+t459p f128p . . | 42.4 arr. Monmouth Junction lve. | 917 . . .
+---
+r r . . | ^ | . . . .
+PM AM . AM | ^ LEAVE] [ARRIVE | PM PM PM PM
+■200p k900 . †100 | 0 Washington {+ rail-auto} | 1230p 640p 1025p 1120p
+243p 942 . 155 | 40.1 lv. Baltimore (Pa. Sta.) {+ rail-auto} ar. | 1148 551p 942p 1040p
+344p 1046 . 304 | 108.5 lve. Wilmington, Del. {+} arr. | 1041 445p 839p 939p
+453p 1153 . 431 | 168.5 arr. Trenton {+ rail-auto} lve. | r930 332p r733p r829p
+---
+. ♮ ♮ . | ^ | . . . .
+. PM AM . | lve. Philadelphia {rail-auto} arr. | AM PM . PM
+♮ . . . | ^ | . . . .
+PM k100p §805 AM | 0 Broad Street Station {+} | 941 342p PM 848p
+■417p 104p 809 †346 | Penna. Station (30th St.) {+} | d937 d338p 810p d844p
+426p 112p 817 401 | 5.5 North Philadelphia | d929 d329p 800p d834p
+453p 138p 843 431 | 33.3 arr. Trenton {+ rail-auto} lve. | ♮859 ♮300p ♮733p ♮805p
+---
+■518p k148p §859 †522 | 33.3 lve. Trenton arr. | 846 242p 723p 738p
+529p 159p 910 - | 43.0 lv. Princeton Junction {+} ar. | 835 - 713p -
+537p 206p - - | 49.0 arr. Monmouth Junc. {+} lve. | 826 - - -
+537p 206p - - | 49.0 lve. Monmouth Junc. arr. | 826 - - -
+546p 215p 924 547 | 54.6 Jamesburg | 816 k215p 655p ■710p
+556p 225p - AM | 61.4 Englishtown {+} | 805 PM - PM
+- - - . | 62.7 Tennent {+} | - . - .
+605p 231p 939 . | 66.1 Freehold {+} | 758 . 640p .
+f614p f240p f950 . | 73.6 Farmingdale {+} | 743 . f631p .
+f620p f246p - . | 78.6 Allenwood | f736 . - .
+625p 250p f959 . | 81.5 Manasquan (P.R.R. Sta.) {+} | 732 . f622p .
+627p 252p 1002 . | 82.1 Sea Girt {+} | 730 . 620p .
+630p 255p 1005 . | 83.5 Spring Lake (Spring Lake Heights) | 727 . 617p .
+634p 300p 1009 . | 85.6 Belmar | 723 . 613p .
+- - 1011 . | 86.4 Avon-by-the-Sea (Neptune City) | 720 . - .
+639p 304p 1014 . | 87.3 Bradley Beach | 718 . 609p .
+642p 308p 1017 . | 88.2 Asbury Park (Ocean Grove) | 715 . 606p .
+645p 310p - . | 88.9 North Asbury Park | 712 . - .
+648p 314p - . | 89.7 Allenhurst | 709 . 600p .
+- - - . | 90.2 Deal | - . - .
+- - - . | 91.7 Elberon | - . 556p .
+- - - . | 93.1 West End-West Long Branch | - . - .
+656p 321p 1026 . | 93.9 Long Branch {+} | 703 . §552p .
+705p PM AM . | 99.9 arr. Red Bank lve. | †650 . PM .
+---
+p631p p342p §1035 . | 0 lve. Sea Girt arr. | :725 . 459p .
+p638p p349p §1042 . | 2.7 Point Pleasant | :718 . 452p .
+p641p p352p §1045 . | 3.8 Bay Head Junction | :715 . §449p .
+PM PM AM . | ^ ARRIVE] [LEAVE | AM . PM .
+
+[table 46] New York and Ocean City, Sea Isle City, Stone Harbor, Wildwood and Cape May
+at: 0.11 0.60 0.94 0.865
+date: 1947-11-15
+clock: Eastern
+cols: 219 205 283 219 209 203 | 206 224 206 224 230
+note 219,205,283 = Sundays and February 23 (except as noted).
+note 219@2,209,203 = Week-days, except February 23 (except as noted).
+note 206,224 = Week-days, except February 23.
+note 206@2,224@2,230 = Sundays and February 23 (except as noted.)
+note 219 = Runs February 23 only. (printed sideways beside the column)
+note 209 = Runs Saturdays only. (printed sideways beside the column)
+note 206@2 = Runs February 23 only. (printed sideways beside the column)
+note 219,205,219@2,203,206,224,206@2,224@2 = Via No. Phila.
+note 283,209,230 = Via Mkt. St. Whf.
+AM AM AM PM AM AM | ^ LEAVE] [ARRIVE | AM PM AM PM PM
+300p 800 525 300p 1000 700 | New York (Pennsylvania Station) | 1035 749p 1035 749p 1045p
+---
+250p 745 500 250p 950 650 | lve. New York (Hudson Terminal) arr. | 1041 801p 1041 801p 1051p
+253p 748 503 253p 953 653 | lve. Jersey City (Exchange Place) {u} arr. | 1038 758p 1038 758p 1048p
+310p 805 520 310p 1010 710 | arr. Newark lve. | 1021 741p 1021 741p 1031p
+---
+315p 814 540 315p 1014 714 | lve. Newark arr. | 1019 734p 1019 734p 1029p
+- - 611 - - - | lve. New Brunswick arr. | - 712p - 712p -
+- - - - - 750 | lve. Princeton Junction arr. | - 657p - 657p -
+358p 859 637 358p 1057 801 | lve. Trenton arr. | - 647p - 647p 945p
+426p 929 - 426p - 828 | arr. North Philadelphia lve. | 912 616p 912 616p .
+. . z722 . 1138 . | arr. Philadelphia (Broad Street Station) lve. | . . . . 900p
+---
+l439p l944 . l439p . l840 | lve. North Philadelphia arr. | l846 l558p l846 l558p .
+. . 750 . 1245p . | lve. Philadelphia (Market Street Wharf) arr. | . . . . 800p
+f607p f1105 f906 f607p b200p f1008 | arr. Woodbine Junction lve. | f717 f424p f717 f424p f637p
+634p 1132 931 634p 227p 1033 | arr. Ocean City (10th Street) lve. | 653 403p 653 403p 616p
+637p 1135 934 637p 230p 1036 | arr. Sea Isle City {□} lve. | 646 356p 646 356p 609p
+634p 1132 933 634p 227p 1035 | arr. Stone Harbor (96th St. between 2d and 3d Aves.) {△} lve. | 647 354p 647 354p 607p
+640p 1139 940 640p 234p 1042 | arr. Wildwood lve. | 645 350p 645 350p 602p
+649p 1146 947 649p 241p 1049 | Cape May | 638 343p 638 343p 555p
+PM AM AM PM PM AM | ^ ARRIVE] [LEAVE | AM PM AM PM PM

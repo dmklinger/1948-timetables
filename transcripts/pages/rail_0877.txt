@@ -1,0 +1,251 @@
+format: 2
+page: rail_0877
+printed: 867
+kind: timetable
+company: Southern Pacific
+text: SUNSET AND GOLDEN STATE ROUTES. Table 9—EASTBOUND—San Francisco to Los Angeles, Yuma, Phoenix, Tucson, Douglas, Bowie, El Paso.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+a = stops on signal to receive revenue passengers for Wellton or beyond
+c = stops on signal to receive revenue passengers for Tucumcari and beyond
+f = flag stop
+n = stops on signal to receive revenue passengers for Yuma and beyond
+o = stops on signal to receive revenue passengers for El Paso and beyond
+r = stops on signal to receive revenue passengers for east of Wellton
+t = stops on signal to take passengers for Tucson and beyond
+y = bus
+z = time shown is for Eighth Street.
+♮ = Does not stop, for information only.
+√ = Stops to discharge passengers from Yuma or beyond
+▲ = Gateway to Hollywood, Beverly Hills, Santa Monica and Pasadena; taxi service available.
+♯ = Stops on flag to receive revenue passengers destined Brawley, El Centro or Calexico.
+Ψ = Stops on signal to discharge revenue passengers from Alhambra and beyond.
+⊡ = Stops on signal to discharge revenue passengers from Los Angeles or beyond.
+
+[note] TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+[note] For number of table upon which each station is located, see General Index of Stations in back of Guide. (Corner of this box is torn in the scan.)
+[note] Tables 9c and 9d carry no printed title of their own; their headings here name the stations. They are parts of Table 9.
+
+[table 9] San Francisco to Los Angeles. (Via Coast Line.)
+at: 0.11 0.17 0.555 0.395
+date: 1948-03
+clock: California Daylight Saving
+reads: down
+cols: | 98 72 96 70 76
+| ^ (Cal. "Daylight Sav." time) [LVE. | AM AM PM PM PM
+| 0 San Francisco (3d Street) | *815 *820 *1215p *700p *900p
+| 16 Burlingame lve. | - 845 - 721p 923p
+| 30 Palo Alto lve. | - 905 - 739p 942p
+| 47 San Jose lve. | 912 945 108p 815p 1012p
+| 97 Watsonville Junc arr. | - 1100 204p 928p 1117p
+---
+| ^ | *AM . *PM *PM *PM
+| 0 Santa Cruz lve. | y830 . y1255p y745p y745p
+| 19 Watsonville lve. | y930 . y150p y837p y837p
+| 20 Watsonville Junc arr. | y940 . y200p y845p y845p
+---
+| 97 Watsonville Junc lve. | y940 1115 205p 935p 1125p
+| 114 Salinas arr. | y1017 1159 230p 1005p 1155p
+---
+| ^ | *AM . *PM *PM *PM
+| 0 Pacific Grove lve. | y910 . y115p y855p y1025p
+| 3 Monterey lve. | y930 . y133p y915p y1043p
+| 4 Del Monte lve. | y941 . y140p y925p y1050p
+| 18 Salinas arr. | y1016 . y220p y1000p y1125p
+---
+| 114 Salinas lve. | 1035 1159 230p 1005p 1155p
+| 248 San Luis Obispo lve. | 120p 410p 514p 130 311
+| 367 Santa Barbara lve. | 342p 825p 733p 510 610
+| 464 Glendale {▲} lve. | 540p 1138p 935p 738 839
+| 470 Los Angeles | 600p 1201 955p 800 900
+| ^ ARRIVE | PM AM PM AM AM
+
+[table 9b] San Francisco to Los Angeles. (Via San Joaquin Valley Line.)
+at: 0.11 0.395 0.555 0.47
+date: 1948-03
+clock: California Daylight Saving
+reads: down
+cols: | 52 56 58
+| ^ [LEAVE | AM AM PM
+| 0 San Francisco (Market St.) | *800 *1000 *630p
+| 206 Fresno lve. | 108p 610p 1255
+| 313 Bakersfield lve. | 308p 1005p 320
+| 483 Los Angeles | 750p 600 910
+| ^ [ARRIVE | PM AM AM
+
+[table 9c] Los Angeles to Yuma, El Centro, Calexico and Yuma (via Int.-Cal.); San Diego to El Centro
+at: 0.11 0.47 0.555 0.885
+date: 1948-03
+clock: California Daylight Saving
+reads: down
+cols: | 4 2 40 362 48 44 6 358 452
+name 4 = Streamliner Golden State. Extra Fare.
+name 2 = Sunset Limited.
+name 40 = Imperial.
+name 6 = Argonaut.
+note 362 = Connects Train 40 at Yuma.
+kind 358 rows Ogilby, Cal to Yuma, Ariz = Mix
+| ^ (Cal. "Day. Saving" time.) [LEAVE | PM PM PM . PM PM PM . .
+| 470 Los Angeles | *130p *145p *345p . *700p *910p *930p . .
+| 476 Alhambra (Pasadena) | 148p 205p 402p . 720p 931p 950p . .
+| 479 San Gabriel | - - - . - - - . .
+| 483 El Monte | - - - . - r941p n1000p . .
+| 485 Bassett | - - - . - - - . .
+| 489 Puente | - - - . - - - . .
+| 502 Pomona | o222p a244p o436p . 803p f1013p 1034p . .
+| 509 Ontario (To Upland) | - - - . 815p r1025p f1045p . .
+| 512 Guasti | - - - . - - - . .
+| 523 Bloomington | - - - . - - - . .
+| 527 Colton | o251p 322p 520p . 850p 1100p 1118p . .
+| 531 Loma Linda | - - - . - - - . .
+| 534 Redlands | - - - . f905p r1115p f1133p . .
+| 550 Beaumont | - 406p o602p . 943p r⊡ f1208 . .
+| 556 Banning | - - - . 955p r⊡ f1219 . .
+| 562 Cabazon | - - - . 1005p - - . .
+| 571 Palm Springs | o400p f439p o♯⊡ . 1025p 1225 f1243 . .
+| 599 Indio | c429p 520p 713p . 1125p 110 125 . .
+| 603 Coachella | - - - . f1140p f117 a133 . .
+| 606 Thermal | - - - . f1155p a122 a138 . .
+| 612 Mecca | - - - . f1205 a129 a146 . .
+| 626 Salton | - - - . - - - . .
+| 656 Niland arr. | 522p - 816p . 105 223 245 . .
+---
+| 656 Niland lve. | 522p o626p . . 105 223 245 . .
+| 705 Ogilby, Cal | - - . . f216 - - . .
+| 721 Yuma, Ariz. arr. | 634p 745p . . 250 345 410 . .
+---
+| ^ | PM PM . . AM AM AM AM .
+| 656 Niland lve. | . . 818p . . . . *430 .
+| 664 Calipatria | . . - . . . . 445 .
+| 669 Rockwood | . . - . . . . - .
+| 674 Brawley | . . 843p . . . . 520 .
+| 684 Imperial | . . - . . . . 535 .
+| 688 El Centro arr. | . . 904p . . . . 605 .
+---
+| ^ | . . . PM . . . . *AM
+| 0 San Diego (S.D.&A.E.) lve. | . . . *300p . . . . z730
+| 1 National City (12th St.) | . . . - . . . . -
+| 16 San Ysidro | . . . 330p . . . . 804
+| 19 Agua Caliente | . . . - . . . . -
+| 93 Jacumba | . . . 612p . . . . 111p
+| 148 El Centro arr. | . . . 809p . . . . 430p
+---
+| 148 El Centro (So. Pac.) lve. | . . 904p 810p . . . 605 445p
+| 153 Heber | . . - - . . . 615 f452p
+| 157 Calexico arr. | . . 920p 828p . . . 630 500p
+| ^ | . . . . . . . AM PM
+| 157 Calexico (Int.-Cal.) lve. | . . 922p 835p . . . . .
+| 158 Mexicali | . . f926p 845p . . . . .
+| 208 Algodones | . . f1033p 1010p . . . . .
+| 209 Cantu | . . 1034p 1011p . . . . .
+| 218 Yuma (So. Pac.) | . . 1055p 1035p . . . . .
+| ^ (Cal. "Daylight Sav." time) [ARR. | . . PM PM . . . . .
+
+[table 9d] Yuma to Phoenix, Tucson, Douglas, Bowie and El Paso
+at: 0.575 0.17 0.95 0.85
+date: 1948-03
+clock: Mountain
+reads: down
+cols: | 4 2 40 48 44 6
+name 4 = Streamliner Golden State. Extra Fare.
+name 2 = Sunset Limited.
+name 40 = Imperial.
+name 6 = Argonaut.
+note 2 rows Fairbank to Mastodon = Via Bowie and Lordsburg.
+note 6 rows Fairbank to Mastodon = Via Bowie and Lordsburg.
+note 4 rows Benson to Afton = Via Douglas and Columbus.
+note 40 rows Benson to Afton = Via Douglas and Columbus.
+note 48 rows Benson to Afton = Via Douglas and Columbus.
+note 44 rows Benson to Afton = Via Douglas and Columbus.
+| ^ (Mountain time) [LEAVE | PM PM PM AM AM AM
+| 721 Yuma, Ariz. | *644p *800p *1115p *310 *405 *430
+| 735 Blaisdell | - - - - - -
+| 758 Wellton | - - - f405 - f520
+| 764 Tacna | . . . . . -
+| 772 Colfred | . . . . . -
+| 781 Mohawk | . . . . . f555
+| 794 Dateland | . . . . . f620
+| 800 Aztec | . . . . . f628
+| 814 Sentinel | . . . . . 650
+| 844 Gila | . . . . . 740
+| 886 Maricopa | . . . . . 850
+| 907 Casa Grande | . . . . . 930
+| 917 Toltec | . . . . . t√
+| 921 Eloy | . . . . . 1000
+| 926 Picacho arr. | . . . . . -
+---
+| 758 Wellton lve. | - - - f405 - .
+| 764 Ming | - - - - - .
+| 810 Hyder (Agua Caliente Springs) | - - - 529 t√ .
+| 856 Hassayampa | - - - - - .
+| 864 Buckeye | - - oΨ 639 t√ .
+| 878 Litchfield | - - - 700 t√ .
+| 894 Phoenix (To Apache Trail) arr. | 953p 1140p 255 730 755 .
+| 894 Phoenix lve. | 1003p 1201 310 750 815 .
+| 903 Tempe | - - - 810 835 .
+| 910 Mesa | - f1234 oΨ 830 857 .
+| 912 McQueen | - - - - - .
+| 918 Chandler | c⊡ o1244 - 847 913 .
+| 950 Coolidge | - - oΨ 937 955 .
+| 969 Picacho arr. | - - - f- - .
+---
+| 926 Picacho lve. | - - - f- - -
+| 940 Red Rock | - - - - - -
+| 947 Naviska | - - - - - -
+| 951 Marana | - - - - - -
+| 955 Rillito | - - - - - -
+| 961 Cortaro | - - - - - -
+| 972 Tucson arr. | 1218 240 530 1050 1110 1100
+| 972 Tucson lve. | 1228 255 540 1110 1130 1120
+| 987 Esmond | - - - - - -
+| 991 Vail | - - - - - f1146
+| 1001 Pantano | - - - - - f1204p
+| 1012 Mescal | - - - f1215p - -
+---
+| 1036 Fairbank | - . - 1249p 110p .
+| 1046 Lewis Springs | - . - f107p - .
+| 1057 Hereford | - . - 125p 140p .
+| 1069 Naco | - . - 144p f200p .
+| 1073 Bisbee Junction arr. | f237 . f753 155p 212p .
+---
+| 1073 Bisbee Junc. (Bus) lve. | 242 . 758 217p 217p .
+| 1081 Bisbee (Bus) arr. | 302 . 818 237p 237p .
+---
+| 0 Bisbee (Bus) lve. | *212 . *728 . *140p .
+| 8 Bisbee Junc. (Bus) arr. | 232 . 748 . 207p .
+---
+| 1073 Bisbee Junction lve. | f237 . f753 155p 212p .
+| 1095 Douglas arr. | 300 . 820 225p 248p .
+| 1095 Douglas lve. | 305 . 828 235p 300p .
+| 1109 Cazador | - . - - - .
+| 1147 Rodeo, N.M | - . - 348p 413p .
+| 1194 Hachita | - . - 457p f522p .
+| 1238 Columbus | - . - 550p 615p .
+| 1297 Mastodon | - . - - - .
+---
+| 1021 Benson | . 415 . . . 1245p
+| 1042 Dragoon | . - . . . 130p
+| 1052 Cochise | . - . . . f144p
+| 1063 Willcox | . o520 . . . 200p
+| 1087 Bowie arr. | . 555 . . . 247p
+---
+| 1087 Bowie lve. | . . . . . 300p
+| 1210 Globe arr. | . . . . . 710p
+---
+| 0 Globe lve. | . . . . . *845
+| 124 Bowie arr. | . . . . . 100p
+---
+| 1087 Bowie lve. | . 555 . . . 247p
+| 1102 San Simon, Ariz. | . - . . . 308p
+| 1117 Steins, N.M | . - . . . f335p
+| 1136 Lordsburg | . 720 . . . 425p
+| 1156 Separ | . - . . . f449p
+| 1177 Gage | . - . . . f519p
+| 1196 Deming | . 833 . . . 545p
+| 1222 Cambray | . - . . . f615p
+| 1248 Afton | . - . . . f645p
+| 1284 El Paso (Union Station) | 650 1015 100p 720p 745p 735p
+| ^ (Mountain time) [ARRIVE | AM AM PM PM PM PM

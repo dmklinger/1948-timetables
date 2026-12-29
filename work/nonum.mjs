@@ -1,0 +1,5 @@
+// printed train columns of baseline pages without a number.   node work/nonum.mjs
+import fs from 'fs'; const J = f => JSON.parse(fs.readFileSync(new URL('../docs/data/' + f + '.json', import.meta.url))); const { Network } = await import('../docs/network.js'); const n = new Network(J('places'), J('network'), J('runs'));
+const base = new Set(fs.readdirSync(new URL('../baseline/pages/', import.meta.url)).filter(f => /^rail/.test(f)).map(f => +f.slice(5, 9))), per = new Map(); let all = 0;
+for (let x = 0; x < n.printed; x++) { const s = n.source(x); if (!n.isTrain(x) || !base.has(s.page)) continue; all++; if (!+String(n.no[x]).match(/\d+/)?.[0]) { const l = per.get(s.page) || per.set(s.page, []).get(s.page); const a = n.start[x], b = n.start[x + 1] - 1; l.push(`${n.places[n.P[a]]?.name}>${n.places[n.P[b]]?.name} (${b - a + 1}) no=${JSON.stringify(n.no[x])}`); } }
+let k = 0; for (const [p, l] of [...per].sort((a, b) => a[0] - b[0])) { k += l.length; console.log(p, l.length, l.slice(0, 3).join('; ')); } console.log(k, 'of', all);

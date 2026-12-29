@@ -1,0 +1,76 @@
+# p = bold/PM. Leading symbols are the printed reference marks.
+book: rail
+pdf_page: 100
+printed_page: 90
+operator: Maine Central Railroad
+table: 5
+title: Portland-Brunswick-Bath and Rockland
+effective: 1947-09-28
+timezone: Eastern
+timezone_basis: page legend "Eastern Standard time"
+note: * Daily; † Daily except Sunday; ‡ Daily except Saturday; ¶ Daily except Monday; § Sunday only; h Saturday only; ♮ Monday only
+note: f = Stops on signal; e = Stops to leave passengers
+== down
+trains: 701-775 59 57 1-55
+-- connection | New York-Portland via Worcester | connecting service; operator not printed in table
+lv | New York | | h1000p - - ‡900p
+ar | Portland | | §745 - - †650
+-- connection | Boston-Portland | Boston & Maine
+lv | Boston | 0 | - †430p †945 †230
+ar | Portland | 114.7 | - 632p 1145 632
+-- main
+lv | Portland | 0 | §815 †647p †1204p †720
+   | Woodfords | 1.6 | - - 1208p 724
+   | Deering Junction | 2.6 | - - - -
+   | Cumberland Center | 9.5 | - - - 740
+   | Yarmouth Junction | 13.5 | f835 708p 1226p 749
+   | Freeport | 19.1 | 843 718p 1235p 801
+ar | Brunswick | 27.6 | 855 730p 1247p 813
+lv | Brunswick | 27.6 | 907 735p 1252p 825
+   | Bath | 36.3 | 924 751p 110p 858
+   | Woolwich | 37.1 | - - - 902
+   | Wiscasset | 47.8 | 947 811p 130p 935
+   | Newcastle | 54.8 | 1000 824p 143p 951
+   | Damariscotta Mills | 56.7 | f1004 f828p - 956
+   | Nobleboro | 59.4 | f1009 - - f1001
+   | Winslows Mills | 64.6 | f1018 - f158p 1010
+   | Waldoboro | 66.2 | 1022 f843p 203p 1017
+   | Warren | 73.0 | f1034 e855p f213p 1030
+   | Thomaston | 80.1 | 1048 e908p 229p 1045
+ar | Rockland | 84.3 | 1058 917p 239p 1055
+-- connection | Brunswick-Lewiston bus | Bus; operator not printed in table
+ar | Lewiston | | 1220p 840p 230p 915
+-- connection | Lewiston-Brunswick bus | Bus; operator not printed in table
+lv | Lewiston | | §630 †545p †1130 †630
+== up
+trains: 52 54 56-48 776-1046
+-- connection | Portland-New York via Worcester | connecting service; operator not printed in table
+ar | New York | | - ¶730 ¶730 ♮730
+lv | Portland | | - †930p †930p §930p
+-- connection | Portland-Boston | Boston & Maine
+ar | Boston | 0 | 110p 720p 1015p 1025p
+lv | Portland | 114.7 | 1110 520p 815p 825p
+-- main
+ar | Portland | 0 | 1050 513p 725p 805p
+   | Woodfords | 1.6 | - e508p e718p -
+   | Deering Junction | 2.6 | - - - -
+   | Cumberland Center | 9.5 | - - - -
+   | Yarmouth Junction | 13.5 | 1026 453p f658p -
+   | Freeport | 19.1 | 1016 443p 650p -
+lv | Brunswick | 27.6 | 1000 427p 625p 723p
+ar | Brunswick | 27.6 | 955 417p 605p 710p
+   | Bath | 36.3 | 938 401p 547p 654p
+   | Woolwich | 37.1 | f931 - - -
+   | Wiscasset | 47.8 | 913 339p 523p 631p
+   | Newcastle | 54.8 | 858 323p 509p 618p
+   | Damariscotta Mills | 56.7 | 851 - f503p f613p
+   | Nobleboro | 59.4 | f845 - - f607p
+   | Winslows Mills | 64.6 | 836 - f448p f558p
+   | Waldoboro | 66.2 | 832 303p 445p 555p
+   | Warren | 73.0 | 819 - 433p f543p
+   | Thomaston | 80.1 | 805 235p 420p 530p
+lv | Rockland | 84.3 | †755 †220p †410p §520p
+-- connection | Lewiston-Brunswick bus | Bus; operator not printed in table
+lv | Lewiston | | †630 †100p †400p §545p
+-- connection | Brunswick-Lewiston bus | Bus; operator not printed in table
+ar | Lewiston | | 1220p 655p 840p 840p

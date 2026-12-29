@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1948 Timetables</title>
+<meta name="description" content="Train and bus departures across North America in 1948.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=54dc5309">
+<link rel="preload" href="data/network.json?v=54dc5309" as="fetch" crossorigin>
+<link rel="preload" href="data/sections.json?v=54dc5309" as="fetch" crossorigin>
+<link rel="preload" href="data/runs.json?v=54dc5309" as="fetch" crossorigin>
+</head>
+<body>
+<header><a href="./" id="home">1948 Timetables</a>
+<p class="from">Digitized from the Official Guide of the Railways &amp; the Official Motor Coach Guide</p></header>
+<main>
+<form id="search" autocomplete="off">
+  <div class="field">
+    <label for="from">Search</label>
+    <input id="from" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="from-list" placeholder="Enter a town, train or bus, timetable, or operator" spellcheck="false">
+    <ul id="from-list" role="listbox" aria-label="Matching places" hidden></ul>
+  </div>
+  <button type="button" id="swap" title="Swap place and destination" aria-label="Swap place and destination"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg></button>
+  <div class="field">
+    <label for="to">Destination <span class="opt">(optional)</span></label>
+    <input id="to" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="to-list" placeholder="Enter a destination" spellcheck="false">
+    <ul id="to-list" role="listbox" aria-label="Matching destinations" hidden></ul>
+  </div>
+  <button type="submit">Search</button>
+  <p id="form-error" role="alert"></p>
+</form>
+<p class="browse">Browse <a href="?operator=all">operators</a>, <a href="?timetables=all">timetables</a> and <a href="?trains=all">trains that join and split</a></p>
+<section id="results" aria-live="polite"></section>
+</main>
+<footer><a href="?about=1948">About this site</a></footer>
+<noscript>This site needs JavaScript.</noscript>
+<script src="app.js?v=54dc5309" type="module"></script>
+</body>
+</html>

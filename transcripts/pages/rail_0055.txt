@@ -1,0 +1,89 @@
+format: 2
+page: rail_0055
+printed: 45
+kind: timetable, equipment
+company: Northwest Airlines, Inc.
+text: Saint Paul, Minnesota
+text: Northwest Airlines Complete Coast to Coast Schedules
+
+[signs]
+◊ (diamond with a dot) = DC-3, 21 passengers
+⊡ = DC-4, 44 passengers
+⊙ = 202, 40 passengers
+◗ (half moon) = DC-3, 21 passengers, between Winnipeg and Minneapolis-St. Paul and 202, 40 passengers, between Minneapolis-St. Paul and Chicago.
+△ = DC 3, 21 passengers, between Duluth-Superior and Minneapolis-St. Paul and 202, 40 passengers, between Minneapolis-St. Paul and Chicago.
+▲ = Local passengers can not be carried between Great Falls and Billings.
+○ = Wold-Chamberlain Field.
+♮ = Newark, New Jersey, served through La Guardia Airport, New York.
+★ = Full meal.
+● = Snack.
+
+[note] (C.T.) Central time. (E.T.) Eastern time. (M.T.) Mountain time. (P.T.) Pacific time.
+[note] ALL FLIGHTS DAILY. April 1, 1948.
+[note] Northwest Airlines may cancel any reservation if the person holding the reservation has not presented himself at the airport office of Northwest Airlines for the purpose of checking in at least ten minutes prior to the scheduled departure time of the flight for which the reservation was made.
+[note] Subject to change without notice. (printed sideways in an empty column)
+[note] For International schedules, see following page. (printed sideways)
+[skipped] map of Northwest Orient Airlines routes; empty columns
+
+[table Eastbound] Eastbound—Read Down. Northwest Airlines Complete Coast to Coast Schedules
+at: 0.05 0.09 0.87 0.69
+date: 1948-04-01
+reads: down
+clock: Pacific, Mountain, Central, Eastern, as marked at the stations
+cols: | 600 102 602 100 214 422 428 604 614 626 108 608 8 400 402 302 10 404 304 208 408 406 410 210 420 416 314
+kind 600,102,602,422,604,614,626,108,608,400,408,406,420 = DC-3, 21 passengers
+kind 100,214,8,10,404,304,210,314 = DC-4, 44 passengers
+kind 402,302,208,416 = 202, 40 passengers
+kind 428 = DC-3 Winnipeg to Minneapolis-St. Paul; 202 Minneapolis-St. Paul to Chicago
+kind 410 = DC 3 Duluth-Superior to Minneapolis-St. Paul; 202 Minneapolis-St. Paul to Chicago
+| ^ | ◊ ◊ ◊ ⊡ ⊡ ◊ ◗ ◊ ◊ ◊ ◊ ◊ ⊡ ◊ ⊙ ⊙ ⊡ ⊡ ⊡ ⊙ ◊ ◊ △ ⊡ ◊ ⊙ ⊡
+| ^ LEAVE] | . AM . AM . . . PM PM . PM PM . . . . PM . . . . . . . . . .
+| Seattle (P.T.) | AM ★715 AM ●830 . . . 100p 325p PM ★600p 700p PM . . . ★1035p . . . . . . . . . .
+| Portland lv | ★650 . ★750 ↓ . . . . . 340p . . ★650p . . . ↓ . . . . . . . . . .
+| Yakima ar | 755 815 . ↓ . . . . 425p 445p . . ↓ . . . ↓ . . . . . . . . . .
+| Yakima lv | AM 825 . ↓ . . . . PM 455p . . ↓ . . . ↓ . . . . . . . . . .
+| Wenatchee ar | . 900 . ↓ . . . . . 530p . . ↓ . . . ↓ . . . . . . . . . .
+| Wenatchee lv | . 905 . ↓ . . . . . 535p . . ↓ . . . ↓ . . . . . . . . . .
+| Spokane ar | . 1000 950 955 . . . 240p . 630p 740p 840p 835p . . . ↓ . . . . . . . . . .
+---
+| Spokane (P.T.) lv | . 1030 AM ★1025 . . . PM . PM 755p PM 905p . . . ↓ . . . . . . . . . .
+| Missoula (M.T.) ar | . 1240p . ↓ . . . . . . 1005p . ↓ . . . ↓ . . . . . . . . . .
+| Missoula lv | . ★1250p . ↓ . . . . . . 1015p . ↓ . . . ↓ . . . . . . . . . .
+| Helena lv | . 150p . ↓ . . . . . . 1115p . ↓ . . . ↓ . . . . . . . . . .
+| Butte lv | . 240p . ↓ . . . . . . 1205 . ↓ . . . ↓ . . . . . . . . . .
+| Bozeman lv | . 325p . ↓ . . . . . . . . ↓ . . . ↓ . . . . . . . . . .
+| Great Falls {▲} lv | . . . ↓ . . . . . . . . 1210 . . . ↓ . . . . . . . . . .
+| Billings {▲} ar | . 420p . ↓ . . . . . . 120 . 115 . . . ↓ . . . . . . . . . .
+---
+| Billings lv | . ★435p . ↓ . . . . . . 150 . 145 . . . ↓ . . . . . . . . . .
+| Miles City (M.T.) lv | . . . ↓ . . . . . . 255 . ↓ . . . ↓ . . . . . . . . . .
+| Bismarck-Mandan (C.T.) ar | . 750p . ↓ . . . . . . 530 . ↓ . . . ↓ . . . . . . . . . .
+| Bismarck-Mandan lv | . 800p . ↓ . . . . . . 540 . ↓ . . . ↓ . . . . . . . . . .
+| Aberdeen lv | . . . ↓ . . . . . . ★655 . ↓ . . . ↓ . . . . . . . . . .
+| Jamestown lv | . 855p . ↓ . . PM . . . . . ↓ . . . ↓ . . . . AM . . . . .
+---
+| Winnipeg lv | . . . ↓ . . 400p . . . . . ↓ . . . ↓ . . . . ●820 . . . . .
+| Grand Forks lv | . . . ↓ . . 520p . . . . . ↓ . . . ↓ . . . . 940 . . . . .
+| Fargo ar | . 935p . ↓ . . 555p . . . . . ↓ . . . ↓ . . . . 1015 . . . . .
+| Fargo lv | . 945p . ↓ . PM ★605p . . . . . ↓ . . . ↓ . . . . 1025 AM . . . .
+| Duluth-Superior lv | . . . ↓ . 505p . . . . . . ↓ . . . ↓ . . . . . 1130 . . . .
+| Minneapolis-St. Paul {○} ar | . 1115p . 605p PM 610p 735p . . . 840 . 630 AM AM AM 730 AM AM AM PM 1155 1235p PM PM PM PM
+---
+| Minneapolis-St. Paul {○} lv | . 1130p . ★635p 730p ●650p 800p . . . 855 . ●700 ●710 ●720 ★735 ★800 810 825 900 ●1225p AM ●100p 200p 230p 300p ★430p
+| Rochester ar | . . . ↓ . 725p . . . . . . ↓ 745 . . ↓ . . . . . . . 305p . .
+| Rochester lv | . . . ↓ . 735p . . . . . . ↓ 755 . . ↓ . . . . . . . 315p . .
+| Eau Claire lv | . . . ↓ . . . . . . . . ↓ . . . ↓ . . . 115p . . . . . .
+| La Crosse lv | . . . ↓ . 815p . . . . . . ↓ 835 . . ↓ . . . 155p . . . . . .
+| Madison lv | . . . ↓ . 915p . . . . . . ↓ 935 . . ↓ . . . 255p . . . . . .
+| Milwaukee ar | . . . ↓ 910p 950p . . . . . . 840 1010 . 910 ↓ . 1005 1035 330p . . 340p . . .
+| Milwaukee lv | . . . ↓ 930p 1000p . . . . . . ★910 1020 . 925 ↓ . ★1035 ★1050 340p . . 400p . . .
+| Chicago (C.T.) ar | . 145 . 830p . 1040p 945p . . . 1110 . ↓ 1100 905 . ↓ 1005 . . 420p . 245p . 510p 445p .
+---
+| Detroit (E.T.) ar | . AM . PM 1155p PM PM . . . AM . ↓ AM AM 1140 ↓ AM . 105p PM . PM 625p PM PM 815p
+| Detroit lv | . . . . 1225 . . . . . . . ↓ . . 1155 ↓ . . 120p . . . ★655p . . 845p
+| Cleveland lv | . . . . . . . . . . . . ↓ . . ★1255p ↓ . 150p . . . . . . . .
+| Pittsburgh lv | . . . . . . . . . . . . ↓ . . 155p ↓ . . . . . . . . . 1025p
+| Washington ar | . . . . . . . . . . . . ↓ . . 255p ↓ . 330p . . . . . . . 1135p
+| Newark ar | . . . . ♮- . . . . . . . ♮- . . PM ♮- . PM ♮- . . . ♮- . . PM
+| New York (E.T.) | . . . . 305 . . . . . . . 145p . . . 155p . . 345p . . . 935p . . .
+| ^ [ARRIVE | . . . . AM . . . . . . . PM . . . PM . . PM . . . PM . . .

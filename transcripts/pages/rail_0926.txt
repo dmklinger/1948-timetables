@@ -1,0 +1,202 @@
+format: 2
+page: rail_0926
+printed: 916
+kind: timetable
+company: Rock Island Lines
+text: Route of the Rockets
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = stops to leave pay passengers from Atlantic and west
+b = stops to take pay passengers for Englewood and Chicago
+c = stops to receive pay passengers for stations where scheduled to stop
+d = stops to discharge pay Pullman passengers from El Paso or beyond
+e = stops to receive revenue passengers for Omaha and beyond
+f = stops on signal or notice to conductor
+g = stops to receive pay coach passengers for California points, also to receive pay Pullman passengers for El Paso or beyond
+h = stops to discharge pay coach passengers from California points, also to discharge pay Pullman passengers from El Paso or beyond
+p = stops to receive revenue passengers for Atlantic and points west
+w = stops to discharge pay passengers from Twin Cities and receive for Omaha and beyond
+y = stops to receive pay passengers arriving West Liberty on No. 61 for Tri-Cities and east
+z = connecting bus service, Rock Island Motor Transit Company
+■ (small raised square) = Stops to discharge pay passengers from Tri-Cities or beyond
+○ = Stops to discharge pay passengers from Omaha or beyond and receive for Twin Cities
+△ = Stops to take pay passengers for Iowa City or beyond where scheduled to stop
+◗ = Stops to receive pay passengers for Peoria
+◆ = Stops to discharge pay passengers from Peoria
+□ = Stops to discharge revenue passengers from beyond Des Moines
+♯ = Stops to leave revenue passengers from Muscatine and beyond
+Ψ = Stops to receive pay passengers for west of Des Moines
+● = Stops to discharge revenue passengers for No. 7
+⊙ = Stops to receive pay Pullman passengers for Englewood or Chicago
+♮ = Stops to receive pay Pullman passengers for El Paso or beyond
+▲ = Rock Island Motor Transit Co. bus service
+þ = Stops to discharge pay passengers from Des Moines or beyond
+◈ (diamond with a dot) = Stops to receive pay passengers for Kansas City or beyond
+⊡ = Stops to discharge pay passengers from Kansas City or beyond
+ѫ (small tree-like mark) = Stops to leave pay passengers from Omaha and beyond
+: = Stops to receive or discharge pay passengers
+☾ = Stops to receive pay passengers for Twin Cities when advance arrangements are made
+
+[note] Where a sign stands in a cell without a time the page prints it with one dash beside it (as g -).
+[note] The signs ѫ, : and ☾ are explained sideways beside Table E.
+[note] For additional service between Chicago, Bureau and Peoria, see Table D.
+[note] For equipment, see pages 911-912. (printed sideways beside Table D)
+
+[table C] Chicago, Peoria, Rock Island, Davenport, Des Moines, Omaha and Colorado
+at: 0.11 0.14 0.96 0.40
+clock: Central; Phillipsburg (M. T.) and west Mountain
+cols: 5 3 23 503 43 505 19-213 7 39 21 9 | 6 20-6 14 212 8 502 44 4 506 40 10 12
+note 7 = R. Rocky Mountain Rocket
+note 8 = R. Rocky Mountain Rocket
+name 503 = Rocket. (printed sideways below the times)
+name 23 = Corn Belt Rocket. (printed sideways below the times)
+name 505 = Rocket. (printed sideways below the times)
+name 502 = Rocket. (printed sideways below the times)
+name 506 = Rocket. (printed sideways below the times)
+name 10 = Corn Belt Rocket. (printed sideways below the times)
+PM PM PM PM PM PM PM PM AM AM AM | ^ (La Salle Street Station.) | AM AM AM AM AM AM AM AM PM PM PM PM
+*1045p *1015p *805p *700p *620p *500p *345p *155p *1100 *930 *100 | 0 lv Chicago ar | 615 615 735 820 850 940 1030 1130 100p 745p 830p 1015p
+1057p 1025p 818p 709p 633p 509p 358p 204p 1112 942 112 | 6 lv Englewood ar | 601 601 721 808 836 928 1016 1115 1248p 733p 818p 1003p
+1135p g Ψ ◗ ◈ △ 443p e237p ◈ 1025 c155 | 40 lv Joliet ar | 515 515 þ 720 ѫ800 ◆ ♯ h ■ ⊡ - 920p
+114 g 1015p - 842p 647p 700p - 113p 1220p 425 | 114 ar Bureau lv | 300 300 459 *507 a649 b742 ♯749 h923 1101 ⊡ 629p 713p
+---
+. . . - . *720p *720p . . z1225p *430 | 0 lv Bureau ar | 140 140 . AM . b742 . . z1050 . 615p 615p
+. . . 935p . 825p 825p . . z215p 545 | 47 ar Peoria lv | *1230 *1230 . . . *700 . . z905 . *515p *515p
+---
+. z815p z815p PM . *515p *515p *300p . PM *1230 | 0 lv Peoria ar | 545 545 z900 . z900 AM . z215p z215p . 825p 825p
+. z1000p z1000p . . 615p 615p ●342p . rule 140 | 47 ar Bureau lv | *430 *430 z710 . z710 . . z1225p z1225p . *720p *720p
+---
+114 g1213 1015p . 842p 647p 720p p343p 113p . 425 | 114 lv Bureau ar | 300 300 459 . a649 . ♯749 h923 1101 ⊡ 629p 713p
+245 135 1135p . 1020p 753p 910p 453p 235p . 625 | 181 ar Rock Island lv | 1255 1255 335 . 546 . 625 810 1000 410p 525p *530p
+255 140 1145p . 1030p 753p 925p 453p 245p . 640 | 181 lv Rock Island ar | 1230 1245 325 . 546 . 615 800 1000 400p 515p PM
+312 ♮147 1157p . 1040p 759p 942p 459p 253p . 659 | 183 ar Davenport lv | 1215 1232 310 . 534 . *555 d750 951 *340p 506p .
+312 AM 1157p . PM 759p 942p 459p PM . 659 | 183 lv Davenport ar | 1215 1232 310 . 534 . AM *AM 951 PM 506p .
+402 . 1245 . . - 1040p - . . 800 | 221 ar West Liberty lv | 1115p *1145p y . - . . . - rule - .
+428 . 107 . . 854p PM 550p . . 845 | 237 ar Iowa City lv | 1045p PM ⊙□ . 442 . . . 900 . 415p .
+745 . 335 . . 1100p . 750p . . 1201p | 358 ar Des Moines lv | *635p . 1130p . 246 . . . *700 . 215p .
+815 . 350 . . PM . 755p . . PM | 358 lv Des Moines ar | PM . 1110p . 241 . . . AM . 210p .
+1215p . 655 . . . . 1020p . [25] . | 499 ar Council Bluffs lv | . . 652p . 1216 . . . . [26] 1147 .
+1245p . 725 . . . . 1051p . PM . | 503 ar Omaha lv | . . *630p . 1159p . . . . AM *1130 .
+PM . AM . . . . 1106p . *745p . | 503 lv Omaha ar | . . PM . 1152p . . . . 900 AM .
+. . . . . . . 1220 . 935p . | 561 ar Lincoln lv | . . . . 1042p . . . . 700 . .
+. . . . . . . 333 . 615 . | 747 ar Phillipsburg (C. T.) lv | . . . . 722p . . . . 1045p . .
+. . . . . . . 235 . 535 . | 747 lv Phillipsburg (M. T.) ar | . . . . 620p . . . . 935p . .
+. . . . . . . 631 . 1235p . | 994 ar Limon lv | . . . . 240p . . . . 300p . .
+. . . . . . . 825 . 310p . | 1084 ar Denver lv | . . . . 100p . . . . *105p . .
+. . . . . . . 835 . 500p . | 1072 ar Colorado Spgs. (R.I.Sta.) lv | . . . . *1245p . . . . PM . .
+. . . . . . . AM . PM . | ^ | . . . . PM . . . . . . .
+
+[table D] Chicago, Bureau and Peoria
+at: 0.11 0.40 0.96 0.525
+clock: Central
+cols: Bus Bus 503 19-213 501 21 9-209 | 230-6 502 506 504 210-10 210-12 Bus Bus
+name 503 = Rocket. (printed sideways beside the column)
+name 501 = Rocket. (printed sideways beside the column)
+name 502 = Rocket. (printed sideways beside the column)
+name 506 = Rocket. (printed sideways beside the column)
+name 504 = Rocket. (printed sideways beside the column)
+. . PM PM AM AM AM | ^ (La Salle Street Sta.) | AM AM PM PM PM PM . .
+. . *700p *345p *1035 *930 *100 | 0 lve Chicago arr | 615 940 100p 545p 830p 1015p . .
+. . 709p 358p 1044 942 112 | 6 lve Englewood arr | 601 928 1248p 533p 818p 1003p . .
+. . ◗ 443p ◗ 1025 c155 | 40 lve Joliet arr | 515 ◆ ■ ◆ - 920p . .
+. . 818p 559p 1155 1123 310 | 85 lve Ottawa arr | 400 811 1133 414p - 815p . .
+▲ ▲ 832p 639p 1209p 1145 338 | 99 lve La Salle arr | 335 756 1117 358p - 747p ▲ ▲
+PM AM - 700p - 1220p 425 | 114 arr Bureau lve | 300 b742 *1101 ●342p 629p 713p AM PM
+---
+*1225p *710 - *720p - z1225p 430 | 114 lve Bureau arr | 140 b742 z1050 ●342p 615p 615p 1050 1000p
+215p 900 935p 825p 110p z215p 545 | 161 arr Peoria lve | *1230 *700 z905 *300p *515p *515p *905 *815p
+PM AM PM PM PM PM AM | ^ (C. R. I. & P. Depot.) | AM AM *AM PM PM PM AM PM
+
+[note] Columns 19-61-562 and 561-62-20-6 print A M or P M beside every figure; p here follows that.
+[table E] Chicago, St. Paul, Minneapolis and Sioux Falls
+at: 0.11 0.525 0.49 0.66
+clock: Central
+cols: 508 9-63 19-61-562 | 561-62-20-6
+name 508 = Rocket. (printed sideways in the upper part of the column)
+name 19-61-562 rows Cedar Rapids to Minneapolis = Rocket. (printed sideways beside a brace)
+name 561-62-20-6 rows Cedar Rapids to Minneapolis = Rocket. (printed sideways beside a brace)
+= (La Salle Street Sta.)
+. *100 *345p | 0 lve Chicago arr | 615
+. 112 358p | 6 lve Englewood arr | 601
+---
+. *1230 *515p | 0 lve Peoria arr | 545
+. 140 615p | 47 arr Bureau lve | 430
+---
+. 425 720p | 114 lve Bureau arr | 300
+. 625 910p | 181 arr Rock Island lve | 1255
+. 640 925p | 181 lve Rock Island arr | 1245
+. 659 942p | 183 lve Davenport arr | 1232
+. 800 1040p | 221 arr West Liberty lve | 1145p
+. 815 1055p | 221 lve West Liberty arr | 1140p
+. 920 1205 | 257 arr Cedar Rapids lve | 1055p
+. 940 105 | 257 lve Cedar Rapids arr | 1040p
+PM 1135 215 | 310 arr Waterloo lve | 935p
+*315p 200p 353 | 385 arr Manly lve | 805p
+346p PM 436 | 413 arr Albert Lea lve | 733p
+þ☾ . 534 | 460 arr Faribault lve | 638p
+□ . :552 | 473 arr Northfield lve | :621p
+545p . 655 | 513 arr St. Paul lve | 530p
+615p . 730 | 525 arr Minneapolis lve | *500p
+PM . . | ^ | .
+
+[note] This block stands under Table E, headed No. 19 and No. 20; A M or P M printed beside every figure.
+[table E] Cedar Rapids and Sioux Falls
+at: 0.11 0.63 0.49 0.68
+clock: Central
+cols: 19 | 20
+*110 | 257 lve Cedar Rapids arr | 1030p
+740 | 465 arr Estherville lve | 400p
+823 | 482 arr Spirit Lake lve | 314p
+1110 | 575 arr Sioux Falls lve | *1230p
+
+[note] A M or P M printed beside every figure.
+[table F] Chicago, Memphis, Little Rock and Hot Springs
+at: 0.11 0.68 0.53 0.775
+clock: Central
+cols: 3-45 | 50-4
+*705p | 0 lve Chicago (I. C. R. R.) arr | 850
+800 | 534 arr Memphis (I. C. R. R.) {ditto} lve | 800p
+820 | 534 lve Memphis (C.R.I.&P.R.R.) arr | 715p
+1105 | 667 arr Little Rock (C.R.I.&P.R.R.) {ditto} lve | 420p
+1120 | 667 lve Little Rock (C.R.I.&P.R.R.) {ditto} arr | 405p
+100p | 728 arr Hot Spgs. Nat. Park (C.R.I.&P.R.R.) {ditto} lve | *230p
+
+[table G] Minneapolis, St. Paul, Cedar Rapids and St. Louis
+at: 0.53 0.525 0.96 0.66
+clock: Central
+cols: 507-64 561-62-8 | 15-61-562 63-508
+name 507-64,561-62-8 = Zephyr Rocket. (printed sideways between the two columns)
+name 15-61-562,63-508 = Zephyr Rocket. (printed sideways between the two columns)
+PM PM | ^ | AM PM
+*1201p *500p | 0 lv Minneapolis ar | 730 615p
+1225p 530p | 11 lv St. Paul ar | 655 545p
+243p 803p | 140 ar Manly lv | 358 315p
+320p 805p | 140 lv Manly ar | 353 200p
+527p 935p | 214 lv Waterloo ar | 215 1135
+715p 1050p | 266 lv Cedar Rapids ar | 1255 920
+1035p 110 | 364 ar Burlington lv | 1040p 630
+PM 245 | 407 ar Keokuk (C. B. & Q.) lv | 906p 440
+. 745 | 585 ar St. Louis (C. B. & Q.) {ditto} lv | *500p *1130p
+. AM | ^ | PM PM
+
+[table H] Minneapolis, St. Paul, Des Moines, Omaha and Colorado
+at: 0.53 0.66 0.96 0.81
+clock: Central; Denver and Colorado Springs Mountain
+cols: 17-5-25 15-23 507-7 | 8-16 508 14-18
+name 507-7 = Rocket. (printed sideways beside the column)
+PM PM PM | ^ (Central time.) | PM PM AM
+*1035p *730p *1201p | 0 lve Minneapolis arr | 230p 615p 825
+1125p 815p 1225p | 11 lve St. Paul arr | 140p 545p 745
+234 1023p 215p | 111 lve Albert Lea arr | 1117 346p 515
+345 1135p 258p | 149 lve Mason City arr | 1002 258p 402
+500 1239 w | 194 lve Iowa Falls arr | 852 ○ 300
+655 220 458p | 270 arr Des Moines lve | 650 *105p 125
+815 350 755p | 270 lve Des Moines arr | 241 PM 1110p
+1245p 725 1051p | 415 arr Omaha lve | 1159p . *630p
+745p AM 1106p | 415 lve Omaha (C. T.) arr | 1152p . PM
+310p . 825 | 995 arr Denver (M. T.) lve | 100p . .
+500p . 835 | 984 Colorado Springs (R.I.Sta.) | *1245p . .
+PM . AM | ^ ARRIVE] [LEAVE | PM . .

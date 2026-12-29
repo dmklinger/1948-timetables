@@ -1,0 +1,122 @@
+format: 2
+page: rail_0072
+printed: 82
+kind: air, timetable
+company: United Air Lines, Inc.
+text: San Diego - Los Angeles - San Francisco - Portland - Seattle - Tacoma - Vancouver
+text: Passengers, Mail, Express, Freight
+
+[signs]
+◗ (half moon) = explained on page 61
+Ψ = explained on page 61
+■ = explained on page 61
+♮ = explained on page 61
+□ = explained on page 61
+◆ = explained on page 61
+x = explained on page 61
+
+[note] ALL SCHEDULES ARE DAILY UNLESS MARKED OTHERWISE.
+[note] For explanation of signs, see page 61.
+
+[table 2] San Diego-Los Angeles-San Francisco-Portland-Seattle-Tacoma-Vancouver (northbound)
+at: 0.06 0.12 0.82 0.54
+clock: Pacific
+cols: ◗605 Ψ531 273 Ψ533 155 157 Ψ551 ◗671 159 163 169 193 195 175 Ψ555 189 183 187 185 291 199 197 251 Ψ565 Ψ557 165 253 259 295 265 271 Ψ561
+days: - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+note ◗605 rows San Francisco to Salem = Effective April 17. (printed sideways in the column)
+note 273 rows Bakersfield to Salem = Daily, except Sunday, between Portland and Seattle. (printed sideways in the column)
+note Ψ533 rows Monterey-Del Monte to Salem = Discontinued after April 16. (printed sideways in the column)
+. . . . . . . . . AM . . . . . . AM . . . . . PM . PM . PM PM . . PM . | ^
+. . . . . . . . . 645 . . . . . . 1130 . . . . . 230p . x320p . x500p x600p . . 945p . | lv San Diego
+. . . . . . . . . . . . . . . . 1215p . . . . . . . x410p . . x650p . . . . | lv Long Beach
+. . . . AM . AM AM . 735 . AM AM . . . 1230p . . PM . PM 320p PM x430p . x550p x735p PM PM 1035p AM | ar Los Angeles
+---
+. . . . 330 . 700 800 AM 815 . 900 1000 AM . Noon 100p . . 200p PM 300p PM 400p 500p PM 700p 800p 900p 1000p 1100p 1230 | lv Los Angeles
+. . . . . . . . 800 . . . . 1100 . 1200p . . . . 245p . . . . 600p . . . . . . | lv Burbank
+. . . . . . . . . . . . 1050 . . . . . . 250p . . . . . . . . . . . . | lv Santa Barbara
+. . . . . . . . . . . 955 . . . . . . . . 330p . . . . . . . 955p . . . | lv Bakersfield
+. . . . . . . . . . . 1045 . . . . . . . . 420p . . . . . . . 1045p . . . | lv Fresno
+. . . . . . . . . . . . 1215p . . . . . . . . . . . . . . . . . . . | lv Monterey-Del Monte
+. . . . . . . . . . . . . . . . . . . 410p . . . . . . . . . . . . | lv Salinas
+. . . . . . . . . . . . . . . . . . . . . 500p . . . . . . . . . . | lv Merced
+. . . . . . . . . . . . . . . . . . . . . 545p . . . . . . . . . . | lv Stockton
+. . . . . . . . . 1030 . . . . . . . . . . . . . . . . 915p . . . . . | ar Sacramento
+. . . . ■610 AM 905 940 1010 AM . ■1210p 100p 110p PM 210p ■340p PM PM 455p 520p 620p . 605p 705p ■835p 1005p 1015p ■1210 ■1240 115 235 | ar San Francisco
+---
+. . . . ■645 815 930 1015 1030 . . ■1230p PM 130p 145p 230p . 415p 420p 515p PM PM . PM 730p . PM PM . . 135 AM | lv San Francisco {□}
+. . . . 555 . . . 1055 . . 1155 . . . 255p 325p . 445p 540p . . . . . 820p . . 1155p 1225 . . | lv Oakland {□}
+. . . . . 905 . . . . . . . . . . PM 505p . . . . . . . PM . . PM AM . . | lv Sacramento
+. . . . . 1010 . . . . . . . . . . . . . . . . . . . . . . . . . . | lv Red Bluff
+. . . . . . . . . . . . . 325p . . . . . . . . . . . . . . . . . . | lv Eureka
+. . . . 910 . . . . . . . . . . . . . . 755p . . . . . . . . . . . . | lv Medford
+. . . . . 1120 . . . . . . . . . . . 700p . . . . . . . . . . . . . . | lv Klamath Falls
+. . . . 1015 . . . . . . . . 520p . . . . . 900p . . . . . . . . . . . . | lv Eugene
+. . . . . 1235p . . . . . . . . . . . . . . . . . . . . . . . . . . | lv Bend-Redmond
+. . . . 1050 . . . . 139p . . . . . . . 850p . . . . . . . 105p . . . . . . | lv Salem
+AM AM AM AM 1120 145p 1235p . 215p PM PM 355p . 610p . 615p . 920p 805p 950p . . . . 1035p PM . . . . 500 . | ar Portland
+---
+715 720 800 955 1135 PM 1255p . 230p 150p 430p PM . 625p . 630p . 935p PM PM . . . . 1055p 1100p . . . . 515 . | lv Portland
+805 820 900 1055 1235p . 155p 105p 330p 250p 530p . . 725p 525p 730p . 1035p . . . . . . 1155p 1200 . . . . 615 . | ar Seattle-Tacoma {◆}
+---
+AM AM 915 AM PM . PM PM PM PM 545p . . PM PM 815p . PM . . . . . . PM Night . . . . AM . | lv Seattle-Tacoma {◆}
+. . 1000 . . . . . . . . . . . . 900p . . . . . . . . . . . . . . . . | ar Bellingham
+. . 1035 . . . . . . . 645p . . . . 935p . . . . . . . . . . . . . . . . | ar Vancouver
+. . AM . . . . . . . PM . . . . PM . . . . . . . . . . . . . . . . | ^
+
+[table 2@2] Vancouver-Tacoma-Seattle-Portland-San Francisco-Los Angeles-San Diego (southbound)
+at: 0.06 0.54 0.82 0.93
+clock: Pacific
+cols: 150 152 158 190 194 168 164 Ψ560 170 174 Ψ552 196 198 292 178 186 Ψ564 180 188 Ψ562 ◗672 Ψ556 264 130 Ψ514 250 ◗604 294 262 270 Ψ518 268 266
+days: - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Daily_ex_Sat
+note Ψ562 rows Sacramento to Burbank = Discontinued after April 15. (printed sideways in the column)
+note ◗672 rows Stockton to Santa Barbara = Effective April 16. (printed sideways in the column)
+note Ψ514 rows Salem to Bakersfield = Discontinued after April 15. (printed sideways in the column)
+note ◗604 rows Salem to San Francisco = Effective April 16. (printed sideways in the column)
+. . . . . . . . . . . AM . . . PM . . . . . . . . . . . . . PM . . . | ^
+. . . . . . . . . . . 730 . . . 1230p . . . . . . . . . . . . . 745p . . . | lv Vancouver
+. . . . . . . . . . . 805 . . . . . . . . . . . . . . . . . 820p . . . | lv Bellingham
+. . . . . . . . AM AM AM 850 . . AM 130p PM PM . . PM PM . PM PM PM PM . . 905p PM PM PM | ar Seattle-Tacoma {◆}
+---
+. . . . . . . . 700 720 800 930 . . 1045 200p 1230p 1245p . . 430p 400p . 500p 530p 600p 720p . . PM 930p 945p 1100p | lv Seattle-Tacoma {◆}
+. . . . . . . . 800 820 900 1030 . . 1145 300p . 145p . . . 500p PM 600p 630p 700p 810p PM PM . 1030p 1045p 1200 | ar Portland
+---
+. . . . . . . . 815 835 920 1045 . . 1200p PM . 200p . . . 520p 545p PM PM 715p PM 755p 815p . PM 1100p Night | lv Portland
+. . . . . . . . . 915 . . . . . . . . . . . . 625p . . . . . . . . . . | lv Salem
+. . . . . . . . 935 . . . . . . . . . . . . . . . . . . . . . . . . | lv Bend-Redmond
+. . . . . . . . . 955 . . . . 100p . . . . . . . . . . . . 855p . . . . . | lv Eugene
+. . . . . . . . 1050 . . . . . . . . . . . . . 820p . . . . . . . . . . | lv Klamath Falls
+. . . . . . . . . 1100 . . . . . . . . . . . . . . . . . 1000p . . . . . | lv Medford
+. . . . . . . . . . . . . . 255p . . . . . . . . . . . . . . . . . . | lv Eureka
+. . . . . . . . 1200p . . . . . . . . . . . . . . . . . . . . . . . . | lv Red Bluff
+AM . . AM . . AM . 1255p . . . . . . . . . . . . . 1005p . . . . . . . . . . | ar Sacramento
+700 . . 925 . . 1125 . . 115p . 215p . . . . . ♮625p . . . . 1055p . . 1045p . ♮1255 ♮1240 . . . . | lv Oakland {□}
+. AM AM . AM . . Noon 145p 130p 1225p 230p PM PM 440p . 410p 525p PM PM 725p 825p 1110p . . 1100p . 1215 1140p . . 225 . | ar San Francisco {□}
+---
+■630 700 800 ■900 1000 AM ■1100 1200p 200p PM 100p 300p 330p 400p 500p . PM 600p 700p 800p 800p 900p PM . . PM . 1230 1215 . . 250 . | lv San Francisco
+. . . . . 1105 . . . . . . . . . . . . 750p - . . . . . . . . . . . . . | lv Sacramento
+. . . . . . . . . . . 340p . . . . . . . - - . . . . . . . . . . . . | lv Stockton
+. . . . . . . . . . . 425p . . . . . . . - - . . . . . . . . . . . . | lv Merced
+. . . . . . . . . . . . 420p . . . . . . - - . . . . . . . . . . . . | lv Salinas
+. . . . 1050 . . . . . . . . . . . . . . - - . . . . . . . . . . . . | lv Monterey-Del Monte
+. . . 1030 . . . . . . . . . 505p . . . . . - - . . . . . . 200 . . . . . | lv Fresno
+. . . 1120 . . . . . . . . . 555p . . . . . - - . . . . . . 250 . . . . . | lv Bakersfield
+. . . . 1215p . . . . . . . 540p . . . . . . - - . . . . . . . . . . . . | lv Santa Barbara
+905 . 1005 1200p . . 130p . 405p . . . . . . . . 830p . - . . . . . . . . . . . . . | ar Burbank
+AM 910 AM . 100p 115p PM 205p PM . 305p 620p 625p 645p 710p . . PM 1000p 1005p 940p 1105p . . . . . 340 250 . . 500 . | ar Los Angeles
+---
+. 930 . . PM PM . PM . . x420p PM PM PM 730p . . . PM PM PM PM . . . . . AM AM . . 530 . | lv Los Angeles
+. 950 . . . . . . . . x445p . . . 750p . . . . . . . . . . . . . . . . . . | lv Long Beach
+. 1030 . 125p . . . . . . x530p . . . 830p . . . . . . . . . . . . . . . . 620 . | ar San Diego
+. AM . PM . . . . . . PM . . . PM . . . . . . . . . . . . . . . . AM . | ^
+
+[table 3] Los Angeles-Catalina
+at: 0.82 0.12 0.89 0.93
+clock: Pacific
+cols: 96 98 | 99 97
+note 96,98,99,97 = All Flights Daily.
+PM AM | ^ LEAVE] (Pacific time.) [ARRIVE | AM PM
+350p 810 | Los Angeles (L. A. Airport) | 930 510p
+. 825 | ar Long Beach lv | . 455p
+. 830 | lv Long Beach ar | . 450p
+415p 850 | Catalina | 905 430p
+PM AM | ^ ARRIVE] [LEAVE | AM PM

@@ -1,0 +1,167 @@
+format: 2
+page: rail_0154
+printed: 144
+kind: timetable
+company: Delaware, Lackawanna & Western Railroad
+text: Lackawanna Railroad
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+§ = Sunday only
+f = stops on notice to agent or conductor
+k = Saturday only
+s = stops Sunday only
+t = stops Saturday only
+y = Monday only
+♮ = Daily, except Saturday and Sunday
+◇ = Freight service only
+◆ = Station for Mt. Arlington
++ = Coupon stations
+{rail-auto} = Rail-Auto Service available at this point
+▲ = explained on page 147
+⊡ = explained on page 147
+
+[note] Table 3: Additional Trains - Leave New York for Dover k12.15, k1.15, ♮1.43, §3.30, §7.30, §9.15 p.m.; for Paterson †4.00 a.m. Leave Hoboken for Paterson ▲♮5.34, ▲♮6.03 p.m.; for Passaic ▲♮5.48 p.m. Leaves Paterson for New York ♮5.51 a.m. Leave Passaic for New York ♮8.09 a.m., ♮6.38 p.m.
+[note] Table 4: Additional Trains - Lve. N.Y. (Barclay St.) for Montclair §7.00, §8.00, §9.15, §10.15, §11.15 a.m., §12.15, §3.15, §4.15, §5.15, §6.15, §6.45 p.m.
+[note] Table 4: Additional Trains - Lve. Montclair for New York y12.15, §7.15, §8.15, §9.15, §10.15, †11.00, §11.15 a.m., §12.15, †12.30, §1.15, †1.30, §2.15, §3.15, §4.15, §5.15, ♮5.40, §6.15, §7.15, †7.35, §7.45, §8.15, §8.45, §9.15, †9.30, §9.45, †10.00, §10.15, §11.15 p.m.
+
+[table 3] Boonton Line and Main Line - Local Trains New York and Washington (New York to Phillipsburg). See Note ⊡
+at: 0.10 0.11 0.92 0.38
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+text: For Morris and Essex Division, Main Line, see next page.
+note 1047,1049,1053,1055,1063,1067 = See Note ▲
+cols: | 1005 1011 1019 1029-1033 1025 1037 1045 1041 1047 1049 1053 1055 1063 1067 1071 1073 1075 1077 1001-1103 1107 1111 1113 1117
+| ^ lv New York {+ rail-auto} | AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM PM PM
+| Barclay St. | †628 †743 †928 †1143 k1245p k215p k343p ♮343p . . . . . . †628p †728p †913p †1043p *1143p §830 §1030 §1245p §545p
+| Christopher St. | 630 742 930 1147 1248p 212p 336p 347p . . . . . . 624p 724p 912p 1035p 1205 836 1012 1236p 545p
+| 1.0 Hoboken {+} | 645 800 950 1200p 100p 230p 400p 400p ♮500p †503p ♮530p ♮533p k530p ♮600p 645p 745p 930p 1100p 1220 850 1045 100p 600p
+| 8.5 Kingsland | 704 - 1009 1214p - 245p - 419p - 520p - - 547p - 700p 800p 945p 1115p 1235 905 1100 115p 615p
+| 9.2 Lyndhurst {+} | 707 819 1012 1216p 115p 248p 420p 422p - 522p - - 550p - 702p 802p 947p 1117p 1237 908 1102 118p 618p
+| 11.6 Passaic {+ rail-auto} | 715 826 1018 1222p 120p 255p 425p 428p - 528p - 553p 559p - 708p 808p 953p 1123p 1243 915 1108 125p 624p
+| 16.1 Paterson {+} | 725 837 1028 1233p 127p 304p 434p 439p - 537p - 601p 610p - 717p 817p 1002p 1132p 1252 923 1117 134p 632p
+| 30.2 Boonton {+} | 758 904 1058 100p 150p 333p 503p 510p 548p 604p 614p - 639p 649p 744p 844p 1029p 1159p 119 952 1144 158p 658p
+| 32.2 Mountain Lakes {+} | 803 f908 1103 105p 154p 337p 508p 514p 553p 608p 619p - 644p 653p 748p 848p 1033p 1203 f123 956 1148 202p 702p
+| 34.9 Denville {+} | 811 - 1110 112p - 344p 515p 521p - 614p - - 650p 700p 755p 855p 1040p 1210 f130 1001 1155 209p 710p
+| 36.6 Rockaway {+} | - 919 - 120p - - 523p 529p - - - 637p - 708p 803p - - 1218 - 1011 - 217p 718p
+| 39.1 Dover {+} arr. | 819 931 1117 129p 205p 351p 530p 541p 606p 620p 633p 643p 657p 714p 811p 902p 1046p 1225 136 1017 1202p 224p 726p
+| 46.4 Lake Hopatcong {◆ +} | . 947 1131 145p . 403p 543p 554p 618p . 645p . 710p . . 915p . . . 1032 . 239p 739p
+| 49.0 Netcong {+} | . 957 . 210p . 410p 549p 600p 626p . 652p . 720p . . 922p . . . 1037 . 247p 746p
+| 57.8 Hackettstown {+} | . 1012 . 226p . . 604p 614p . . 707p . . . . 936p . . . 1055 . . 759p
+| 67.6 Washington {+} | . 1030 . 242p . . 622p . . . 724p . . . . 951p . . . 1113 . . 812p
+| 81.2 ar Phillipsburg {◇} | . . . . . . . . . . . . . . . . . . . . . . .
+| ^ (closing marks) | AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM PM PM PM
+
+[table 3] Boonton Line and Main Line (Phillipsburg to New York)
+at: 0.10 0.38 0.92 0.45
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 1006 1008 1010 1012 1014 1016 1018 1024 1026 1028 1030 1036 1044 1054 1056 1062 1104 1106 1112 1116 1118 1124 1126 1128
+| ^ (leaving marks) | AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM AM AM AM PM PM PM PM PM
+| Phillipsburg {◇} | . . . . . . . . . . . . . . . . . . . . . . . .
+| Washington lve. | . . . . . ♮625 k625 . . . †1100 . . †425p . †1025p . §750 . . . §440p . .
+| Hackettstown | . . . . . 644 644 . . . 1117 . . 444p . 1039p . 807 . . . 456p . .
+| Netcong | . . . . . 700 700 †721 . †928 1133 . . 502p . 1053p . 824 . . . 514p . §814p
+| Lake Hopatcong {◆} | . . . . . 709 709 731 . 940 1140 . . 508p . 1058p . 830 . . . 520p . 828p
+| Dover lve. | †535 . †630 †647 ♮655 722 722 743 †900 953 1153 †135p †350p 522p †710p 1110p §647 845 §1153 §130p §340p 535p §710p 845p
+| Rockaway | 541 . 638 653 703 - - - - 1000 - 141p 357p - - - 653 851 1159 - 346p 542p - -
+| Denville | 551 . 649 703 716 - - - 907 1010 - 151p 407p 529p 717p 1117p 703 901 1209p 136p 356p 551p 717p 906p
+| Mountain Lakes | 556 . 654 708 721 733 733 755 912 1015 1203p 156p 411p 533p 722p f1121p 708 906 1213p 141p 401p 556p 723p 911p
+| Boonton | 600 . 657 712 725 737 737 801 916 1020 1207p 203p 421p 539p 726p 1125p 712 910 1217p 145p 405p 601p 728p 916p
+| Paterson | 627 †706 722 739 - 756 801 822 939 1044 1229p 228p 447p 603p 748p 1149p 739 933 1239p 209p 430p 629p 753p 941p
+| Passaic | 637 716 731 t747 758 - 808 830 947 1052 1236p 237p 458p 611p 756p 1157p 747 941 1248p 217p 438p 636p 801p 951p
+| Lyndhurst | 643 722 737 753 - - 812 834 953 1058 1241p 244p 505p 618p 802p 1202 753 947 1254p 223p 444p 642p 807p 957p
+| Kingsland | 646 725 740 755 - - 814 - 955 1100 - 247p 509p 622p 805p 1204 755 949 1257p 226p 447p 644p 810p 1000p
+| Hoboken | 704 741 756 811 819 822 830 852 1012 1118 1257p 310p 527p 642p 822p 1223 811 1005 111p 241p 503p 703p 825p 1017p
+| Christopher St. | 728 802 810 825 832 840 845 905 1025 1135 110p 330p 540p 658p 846p 1255 834 1034 128p 255p 516p 716p 842p 1055p
+| Barclay St. | 727 757 812 827 834 842 845 907 1027 1142 112p 327p 542p 657p 842p . 825 1025 125p 255p 525p 725p 840p 1040p
+| ^ ar New York | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM . AM AM PM PM PM PM PM PM
+
+[table 4] Montclair Branch - Electrified Service. See Note ⊡
+at: 0.10 0.455 0.92 0.585
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+kind: electric
+cols: | 195 105 107 109 111 113 115 117 119 121 123 125 127 129 131 133 135 139 143 145 147 149 151 153 155 157
+| ^ lv New York {+ rail-auto} | AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM 
+| Barclay St. | *1215 . ♮600 †628 †658 †728 †743 †818 †900 †928 †1000 †1028 †1058 †1128 †1158 †1228p †1258p †128p †158p †228p †300p †343p †415p ▲ ▲ .
+| Christopher St. | 1230 ¶130 600 630 654 728 752 815 855 930 1000 1024 1100 1130 1200p 1224p 100p 134p 200p 224p 257p 347p 422p . . .
+| 1.0 Hoboken {+} | 1245 150 617 650 715 748 810 835 915 945 1015 1045 1115 1145 1215p 1245p 115p 145p 215p 245p 315p 403p 437p ♮503p †515p ♮530p
+| 8.1 Harrison | - - 627 701 727 800 821 846 f926 - - - - 1156 - f1256p - 156p - f256p f326p 415p 448p 515p 526p -
+| 8.8 Newark {+ rail-auto} | 1258 203 637 705 729 805 823 848 928 958 1028 1058 1128 1158 1228p 1258p 128p 158p 228p 258p 328p 417p 450p 517p 528p -
+| 10.0 Roseville Ave. {+} | 101 206 641 708 732 808 826 851 931 1001 1031 1101 1131 1201p 1231p 101p 131p 201p 231p 301p 331p 420p - 520p 531p -
+| 10.7 Ampere {+} | 103 208 643 710 734 810 828 853 933 1003 1033 1103 1133 1203p 1233p 103p 133p 203p 233p 303p 333p 422p 454p 522p 534p -
+| 11.9 Watsessing Ave. {+} | 105 210 645 712 736 812 830 855 935 1005 1035 1105 1135 1205p 1235p 105p 135p 205p 235p 305p 335p 424p 456p 524p 537p -
+| 12.6 Bloomfield {+} | 107 212 653 715 738 814 832 857 937 1007 1037 1107 1137 1207p 1237p 107p 137p 207p 237p 307p 337p 426p 458p 526p 539p -
+| 13.2 Glen Ridge {+} | 109 214 f656 718 740 816 f834 859 939 1009 1039 1109 1139 1209p 1239p 109p 139p 209p 239p 309p 339p 428p 500p 528p 541p 549p
+| 14.1 Montclair {+} | 112 217 700 721 743 819 837 902 942 1012 1042 1112 1142 1212p 1242p 112p 142p 212p 242p 312p 342p 431p 503p 531p 544p 552p
+| ^ ARRIVE | AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM 
+
+[table 4] Montclair Branch, continued
+at: 0.10 0.585 0.92 0.705
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+kind: electric
+note 159,163,165,167,169 = See Note ▲
+cols: | 159 163 165 167 169 171 173 175 177 179 181 183 185 187 189 191 193 715 717 729 731 733 735 737 739 741
+| ^ LEAVE New York | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM 
+| Barclay St. | . . . . . †628p †700p †728p †800p †828p †858p †928p †943p †1013p †1043p †1113p †1143p §115p §215p §715p §745p §815p §845p §915p §1015p §1115p
+| Christopher St. | . . . . . 624p 700p 724p 800p 824p 900p 925p 948p 1012p 1058p 1118p 1142p 100p 218p 718p 745p 818p 845p 918p 1006p 1118p
+| Hoboken | ♮537p †545p ♮600p †605p ♮623p 645p 717p 745p 820p 845p 915p 945p 1015p 1045p 1115p 1145p 1215 130p 230p 730p 800p 830p 900p 930p 1030p 1130p
+| Harrison | - 557p - - - 657p - - f831p - f927p - f1026p - - - 1226 f141p - - - - - 942p - -
+| Newark | - 559p - 618p - 659p 730p 758p 833p 858p 929p 958p 1028p 1058p 1132p 1158p 1228 143p 243p 743p 814p 844p 914p 944p 1043p 1143p
+| Roseville Avenue | 552p 602p - 621p - 702p 733p 801p 836p 901p 932p 1001p 1031p 1101p 1135p 1201 1231 146p 246p 746p 817p 847p 917p 947p 1046p 1146p
+| Ampere | 555p 604p - 623p 640p 704p 735p 803p 838p 903p 935p 1003p 1033p 1103p 1137p 1203 1233 148p 248p 748p 819p 849p 919p 949p 1048p 1148p
+| Watsessing Ave. | 558p 606p - 625p 642p 706p 737p 805p 840p 905p 937p 1005p 1035p 1105p 1139p 1205 1235 150p 250p 750p 821p 851p 921p 951p 1050p 1150p
+| Bloomfield | 600p 609p - 628p 644p 708p 739p 807p 842p 907p 939p 1007p 1037p 1107p 1143p 1207 1237 152p 252p 752p 823p 853p 923p 953p 1052p 1152p
+| Glen Ridge | 602p 611p 619p 630p 646p 710p 741p 809p 844p 909p 941p 1009p 1039p 1109p 1145p 1209 1239 154p 254p 754p 825p 855p 925p 955p 1054p 1154p
+| Montclair | 605p 614p 622p 633p 649p 713p 743p 812p 847p 912p 944p 1012p 1042p 1112p 1148p 1212 1242 157p 257p 757p 827p 857p 927p 957p 1057p 1157p
+| ^ ARRIVE | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM PM PM PM PM PM PM PM PM PM 
+
+[table 4] Montclair Branch (Montclair to New York)
+at: 0.10 0.705 0.92 0.835
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+kind: electric
+cols: | 192 194 102 104 106 108 110 112 114 116 120 122 124 126 128 130 132 134 136 138 142 144 150 154 156 158
+| ^ LEAVE | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM Noon PM PM PM PM 
+| Montclair | ¶1204 ¶1230 ¶101 *130 ¶240 †557 †645 †720 ♮735 †746 †753 ♮805 †807 ♮817 †832 †846 †914 ♮930 †1000 †1030 †1130 †1200p †100p †200p †230p †300p
+| Glen Ridge | 1206 1232 103 132 242 559 647 722 737 748 755 807 809 819 834 848 916 932 1002 1032 1132 1202p 102p 202p 232p 302p
+| Bloomfield | 1208 1234 105 134 244 601 649 724 740 t749 757 - 811 821 t835 850 918 934 1004 1034 1134 1204p 104p 204p 234p 304p
+| Watsessing Ave. | 1210 1236 107 136 246 603 651 726 742 t750 759 - 813 823 t836 852 920 936 1006 1036 1136 1206p 106p 206p 236p 306p
+| Ampere | 1212 1238 109 138 248 605 653 729 744 752 801 - 816 825 t837 854 922 938 1008 1038 1138 1208p 108p 208p 238p 308p
+| Roseville Ave. | 1214 1240 111 140 250 607 655 731 746 754 803 - 818 - 838 856 924 940 1010 1040 1140 1210p 110p 210p 240p 310p
+| Newark | 1217 1243 114 143 253 610 658 734 748 t756 - - 821 - t840 859 927 943 1013 1043 1143 1213p 113p 213p 243p 313p
+| Harrison | f1219 - - - - 612 700 736 - - 808 - 823 - - - - - - f1045 - f1215p f115p 215p 245p 315p
+| Hoboken | 1230 1256 127 156 306 624 712 749 802 809 819 825 835 842 853 911 940 956 1026 1056 1156 1226p 126p 226p 256p 326p
+| Christopher St. | 1255 125 155 225 325 640 728 802 817 825 832 840 855 855 910 927 1000 1010 1045 1110 1210p 1245p 140p 240p 312p 345p
+| Barclay St. | . . . . . 642 727 804 819 827 834 842 857 857 907 927 957 1010 1042 1112 1212p 1242p 142p 242p 312p 342p
+| ^ ar New York | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM 
+
+[table 4] Montclair Branch (Montclair to New York), continued
+at: 0.10 0.835 0.62 0.965
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+kind: electric
+cols: | 160 162 164 166 170 172 174 178 180 186 188 190
+| ^ LEAVE | PM PM PM PM PM PM PM PM PM PM PM PM 
+| Montclair | †330p †400p †452p †513p †607p †628p ♮700p †812p †900p †1030p †1100p †1130p
+| Glen Ridge | 332p 402p 454p 515p 609p 630p 702p 814p 902p 1032p 1102p 1132p
+| Bloomfield | 334p 404p 456p 517p 611p 632p 704p 816p 904p 1034p 1104p 1134p
+| Watsessing Ave. | 336p 406p 458p 520p 613p 634p 706p 818p 906p 1036p 1106p 1136p
+| Ampere | 338p 408p 500p 523p 616p 637p 708p 820p 908p 1038p 1108p 1138p
+| Roseville Ave. | 340p 410p 502p 525p 618p 639p 710p 822p 910p 1040p 1110p 1140p
+| Newark | 343p 413p 505p 528p 621p 642p 713p 825p 913p 1043p 1113p 1143p
+| Harrison | 345p 415p 507p 530p 623p - 715p - - f1045p - -
+| Hoboken | 356p 426p 518p 546p 634p 656p 726p 839p 926p 1056p 1126p 1156p
+| Christopher St. | 416p 440p 532p 602p 658p 710p 746p 858p 945p 1118p 1140p 1225
+| Barclay St. | 412p 442p 532p 612p 657p 712p 742p 857p 942p 1112p 1142p 1212
+| ^ ar New York | PM PM PM PM PM PM PM PM PM PM PM AM

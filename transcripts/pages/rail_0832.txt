@@ -1,0 +1,135 @@
+format: 2
+page: rail_0832
+printed: 822
+kind: through
+company: Union Pacific Railroad
+text: Fine fast trains daily to California
+text: Condensed schedule of through trains
+
+[signs]
+a = Stops to take paying passengers for Los Angeles
+b = stops to take paying passengers from Cedar City destined to Omaha and beyond
+f = stops on signal
+n = motor bus connections with main line trains at East Los Angeles
+y = stops to take paying passengers for Omaha and beyond.
+● = Daily bus service between Lund and Cedar City.
+Ψ = Stops only to let off paying passengers from Omaha and beyond.
+♮ = Stops to let off or take on paying passengers for the Utah Parks.
+⊡ = Train does not operate into Ogden Union Station.
+
+[note] See Table H for Through Service Minneapolis-St. Paul and Los Angeles.
+[note] The column "Example." beside each train gives the day of the week of each time for a departure on Sunday; written after the time in braces (ditto marks resolved).
+
+[table A] Chicago, Omaha and California—Westbound Service (For Through Car arrangement, see pages 825-829.)
+at: 0.11 0.155 0.95 0.53
+clock: Central; Mountain from North Platte; Pacific as marked (P.T.)
+reads: down
+cols: | 103 101 27 21 21-37 23 1 13-3
+name 103 = Streamliner, City of Los Angeles. No. 103. Extra Fare. Daily. For Los Angeles.
+name 101 = Streamliner, City of San Fran. 101. Extra Fare. Daily. For San Francisco.
+name 27 = San Francisco Overland. No. 27. Daily. For San Francisco
+name 21 = Pacific. No. 21. Daily. For Ogden.
+name 21-37 = Pacific. Pony Express. 21-37. Daily. For Los Angeles.
+name 23 = Gold Coast. For San Francisco. No. 23 Daily.
+name 1 = Los Angeles Limited. No. 1. Daily. For Los Angeles.
+name 13-3 = Utahn. 13-3. Daily. For Los Angeles.
+kind 103 = streamliner
+kind 101 = streamliner
+| lv Chicago (Chic. & No. West.) | 715p{Sun} 730p{Sun} 800p{Sun} 810p{Sun} 810p{Sun} 830p{Sun} 1201p{Sun} 915{Sun}
+| ar Omaha | 300{Mon} 315{Mon} 530{Mon} 800{Mon} 800{Mon} 840{Mon} 900p{Sun} 945p{Sun}
+---
+| lv Omaha (Un. Pac.) | 310{Mon} 325{Mon} 545{Mon} 830{Mon} 830{Mon} 910{Mon} 925p{Sun} 1100p{Sun}
+| lv North Platte (Mt. time) | 602{Mon} 617{Mon} 950{Mon} 110p{Mon} 110p{Mon} 235p{Mon} 135{Mon} 350{Mon}
+| lv Cheyenne | 940{Mon} 958{Mon} 230p{Mon} 625p{Mon} 625p{Mon} 810p{Mon} 615{Mon} 1045{Mon}
+| lv Laramie | 1102{Mon} 1118{Mon} 400p{Mon} 810p{Mon} 810p{Mon} 1005p{Mon} 743{Mon} 1225p{Mon}
+| lv Rawlins | 1249p{Mon} 105p{Mon} 617p{Mon} 1050p{Mon} 1050p{Mon} 110{Tue} 1000{Mon} 245p{Mon}
+| lv Green River | 310p{Mon} 320p{Mon} 910p{Mon} 210{Tue} 210{Tue} 500{Tue} 1245p{Mon} 555p{Mon}
+| ar Ogden (Mount. time) | ⊡ 635p{Mon} 103{Tue} 615{Tue} 615{Tue} 930{Tue} ⊡ 945p{Mon}
+---
+| lv Salt Lake City | . . 1155p{Mon} . . . . .
+| ar Ogden (Mount. time) | . . 1255{Tue} . . . . .
+---
+| lv Ogden (So. Pac.) (M.T.) | . 645p{Mon} 118{Tue} . . 1015{Tue} . .
+| ar Sacramento (P.T.) | . 655{Tue} 410p{Tue} . . 505{Wed} . .
+| ar San Francisco (P.T.) | . 915{Tue} 650p{Tue} . . 850{Wed} . .
+---
+| lv Ogden (Un. Pac.) (M.T.) | ⊡ . . . 715{Tue} . ⊡ 1010p{Mon}
+| ar Salt Lake City | 705p{Mon} . . . 810{Tue} . 525p{Mon} 1100p{Mon}
+---
+| lv Salt Lake (Un. Pac.) (M.T.) | 720p{Mon} . . . 910{Tue} . 550p{Mon} 1120p{Mon}
+| lv Milford | - . . . 240p{Tue} . 930p{Mon} 315{Tue}
+| ar Lund | ♮1054p{Mon} . . . 330p{Tue} . a1000p{Mon} 358{Tue}
+---
+| ar Cedar City (Un. Pac.) | ●510{Tue} . . . ●445p{Tue} . ●510{Tue} ●510{Tue}
+---
+| lv Cedar City (Mt. time) | ●845p{Mon} . . . ●215p{Tue} . ●845p{Mon} ●845p{Mon}
+---
+| ar Caliente (Mt. time) | 1235{Tue} . . . 550p{Tue} . 1210{Tue} 600{Tue}
+| lv Las Vegas (Pac. time) | 225{Tue} . . . 845p{Tue} . 215{Tue} 810{Tue}
+| ar San Bernardino | 720{Tue} . . . 425{Wed} . 830{Tue} 205p{Tue}
+| ar Riverside | Ψ745{Tue} . . . 505{Wed} . 859{Tue} 235p{Tue}
+| ar East Los Angeles | 840{Tue} . . . 640{Wed} . 1015{Tue} 340p{Tue}
+| ar Los Angeles | 900{Tue} . . . 715{Wed} . 1040{Tue} 400p{Tue}
+---
+| ar Pasadena | n920{Tue} . . . n725{Wed} . n1100{Tue} n420p{Tue}
+| ar Glendale | n955{Tue} . . . n800{Wed} . n1135{Tue} n455p{Tue}
+| ar Anaheim | n950{Tue} . . . n755{Wed} . n1130{Tue} n450p{Tue}
+| ar Long Beach | n935{Tue} . . . n740{Wed} . n1115{Tue} n435p{Tue}
+| ar San Pedro (Pac. time) | n1005{Tue} . . . n815{Wed} . n1150{Tue} n505p{Tue}
+
+[table B] California and Omaha, Chicago—Eastbound Service
+at: 0.11 0.535 0.95 0.91
+clock: Pacific; Mountain from Caliente; Central from North Platte
+reads: down
+cols: | 4-14 28 2 104 102 24 22 38-22
+name 4-14 = Utahn. 4-14. Daily. From Los Angeles.
+name 28 = San Francisco Overland. No. 28. Daily. From San Francisco
+name 2 = Los Angeles Limited. No. 2. Daily. From Los Angeles.
+name 104 = Streamliner. City of Los Angeles. No. 104. Extra Fare. Daily. From Los Angeles.
+name 102 = Streamliner, City of San Francisco No. 102. Extra Fare. Daily. From San Francisco
+name 24 = Gold Coast. From San Francisco. No. 24 Daily.
+name 22 = Pacific. No. 22. Daily. From Ogden.
+name 38-22 = Pony Express. Pacific. 38-22. Daily. From Los Angeles.
+kind 104 = streamliner
+kind 102 = streamliner
+| lv San Pedro (Un. Pac.) | n800{Sun} . n1030{Sun} n320p{Sun} . . . n425p{Sun}
+| lv Long Beach | n835{Sun} . n1100{Sun} n350p{Sun} . . . n500p{Sun}
+| lv Anaheim | n825{Sun} . n1055{Sun} n345p{Sun} . . . n455p{Sun}
+| lv Glendale | n820{Sun} . n1050{Sun} n330p{Sun} . . . n445p{Sun}
+| lv Pasadena | n855{Sun} . n1125{Sun} n410p{Sun} . . . n525p{Sun}
+---
+| lv Los Angeles | 930{Sun} . 1201p{Sun} 500p{Sun} . . . 600p{Sun}
+| lv East Los Angeles | 955{Sun} . 1225p{Sun} 520p{Sun} . . . 625p{Sun}
+| lv Riverside | 1100{Sun} . 130p{Sun} y612p{Sun} . . . 740p{Sun}
+| lv San Bernardino | 1125{Sun} . 155p{Sun} 638p{Sun} . . . 815p{Sun}
+| lv Las Vegas (Pac. time) | 545p{Sun} . 805p{Sun} 1155p{Sun} . . . 405{Mon}
+| lv Caliente (Mt. time) | 945p{Sun} . 1210{Mon} 335{Mon} . . . 840{Mon}
+---
+| ar Cedar City (Mt. time) | ●510{Mon} . ●510{Mon} ●1200p{Mon} . . . ●1200p{Mon}
+---
+| lv Cedar City (Un. Pac.) | ●845p{Sun} . ●845p{Sun} ●845p{Sun} . . . ●940{Mon}
+---
+| lv Lund (Mount. time) | 1150p{Sun} . b203{Mon} ♮512{Mon} . . . 1055{Mon}
+| lv Milford | 1235{Mon} . 245{Mon} - . . . 1145{Mon}
+| ar Salt Lake | 430{Mon} . 640{Mon} 845{Mon} . . . 445p{Mon}
+---
+| lv Salt Lake (Un. Pac.) | 450{Mon} . 710{Mon} 900{Mon} . . . 520p{Mon}
+| ar Ogden (Mount. time) | 540{Mon} . ⊡ ⊡ . . . 615p{Mon}
+---
+| lv San Francisco (So. Pac.) (P.T.) | . 1100{Sun} . . 500p{Sun} 700p{Sun} . .
+| lv Sacramento (P.T.) | . 140p{Sun} . . 718p{Sun} 1040p{Sun} . .
+| ar Ogden (Mt. time) | . 625{Mon} . . 940{Mon} 600p{Mon} . .
+---
+| lv Ogden (Un. Pac.) (M.T.) | . 700{Mon} . . . . . .
+| ar Salt Lake City | . 800{Mon} . . . . . .
+---
+| lv Ogden (Un. Pac.) (M.T.) | 605{Mon} 645{Mon} ⊡ ⊡ 955{Mon} 700p{Mon} 715p{Mon} 715p{Mon}
+| lv Green River | 1020{Mon} 1040{Mon} 1153{Mon} 100p{Mon} 110p{Mon} 1110p{Mon} 1225{Tue} 1225{Tue}
+| lv Rawlins | 103p{Mon} 125p{Mon} 233p{Mon} 314p{Mon} 324p{Mon} 223{Tue} 320{Tue} 320{Tue}
+| lv Laramie | 325p{Mon} 345p{Mon} 452p{Mon} 508p{Mon} 518p{Mon} 520{Tue} 600{Tue} 600{Tue}
+| lv Cheyenne (M.T.) | 535p{Mon} 525p{Mon} 645p{Mon} 630p{Mon} 640p{Mon} 730{Tue} 755{Tue} 755{Tue}
+| lv North Platte (C.T.) | 1230{Tue} 1012p{Mon} 1140p{Mon} 1040p{Mon} 1048p{Mon} 110p{Tue} 125p{Tue} 125p{Tue}
+| ar Omaha | 630{Tue} 305{Tue} 435{Tue} 240{Tue} 250{Tue} 730p{Tue} 750p{Tue} 750p{Tue}
+---
+| lv Omaha (Chic. & No. West.) | 830{Tue} 340{Tue} 455{Tue} 250{Tue} 300{Tue} 750p{Tue} 845p{Tue} 845p{Tue}
+| ar Chicago (Cent. time.) | 730p{Tue} 100p{Tue} 235p{Tue} 1045{Tue} 1045{Tue} 730{Wed} 815{Wed} 815{Wed}

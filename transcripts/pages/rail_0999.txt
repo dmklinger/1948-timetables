@@ -1,0 +1,238 @@
+format: 2
+page: rail_0999
+printed: 989
+kind: timetable
+company: The Milwaukee Road
+text: The Chippewa—Between Chicago and Eastern Wisconsin and Upper Michigan.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+b = stops to leave from or take passengers for Milwaukee and beyond
+c = stops to leave passengers from Milwaukee or beyond or take for Green Bay or beyond
+d = stops to take passengers for points beyond New Lisbon
+e = stops to leave passengers from Green Bay or beyond or take for Milwaukee and beyond
+f = stops on signal to take or leave passengers
+h = stops to take or leave passengers for or from Chicago, Milwaukee or beyond
+t = stops to leave revenue passengers from New Lisbon or beyond
+u = stops to leave revenue passengers from Wausau or beyond
+v = will wait 30 minutes for passengers from No. 9, The Copper Country Limited
+x = will wait until 10 00 p.m. for passengers from D. S. S. & A. Ry. train No. 7
+y = stops to leave revenue passengers from beyond New Lisbon or take revenue passengers for Milwaukee or beyond
+z = Milwaukee Road bus service between Sagola and Iron River.
+♮ = Stops to leave revenue passengers from Milwaukee or beyond.
+♯ = Milwaukee Road bus service between Channing and Iron River.
+Ψ = Connection by bus to and from Coleman; see Table 105.
+□ = Via connecting bus.
+◗ = Mixed train.
+▲ = Connection made by bus from Portage.
+⊡ = Connecting bus service between Gladstone and Escanaba.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Standard—Central time.
+[note] For equipment of trains, see pages 976-980.
+
+[note] The AM mark over column 10 is printed A*M (daily).
+[table 20] Chicago-Milwaukee-Green Bay-Iron Mountain-Ontonagon-Houghton-Calumet
+at: 0.09 0.14 0.49 0.555
+date: 1948-03-17
+clock: Central
+cols: 9 19 21 | 2 10 12-10 14
+name 21 = The Chippewa. (printed sideways in the column)
+name 14 = The Chippewa. (printed sideways in the column)
+name 9 = The Copper Country Limited. (printed sideways in the column)
+name 2 = The Copper Country Limited. (printed sideways in the column)
+= (Central time.) (Union Station.)
+PM PM PM | ^ | AM *AM AM PM
+*740p *505p *1230p | 0 lv Chicago {+ ♁ rail-auto} ar | 650 1130 1130 940p
+905p 630p 150p | 85 ar Milwaukee lv | 505 1010 1010 805p
+---
+PM PM PM | ^ LEAVE] [ARRIVE | AM AM AM PM
+*915p *645p *200p | 85 Milwaukee {+ ♁ rail-auto} | 455 1000 1000 755p
+- - - | 93 North Milwaukee {♁} | - - - -
+- 713p - | 102 Thiensville | - 931 f934 -
+- 723p - | 107 Cedarburg {♁} | - 921 f928 -
+- f730p - | 109 Grafton | - 914 f925 -
+- f737p - | 113 Saukville {♁} | - 908 f920 -
+- 745p - | 120 Fredonia | - 900 f912 -
+- 755p - | 125 Random Lake {♁} | - 851 905 -
+- f801p - | 130 Adell | - 842 f858 -
+- f807p - | 134 Waldo {+ ♁} | - 838 f854 -
+1026p 815p 303p | 139 Plymouth {+ ♁} | 327 830 f847 648p
+- 827p c315p | 146 Elkhart Lake {+ ♁} | - 817 f835 e634p
+b1048p 837p - | 152 Kiel {+ ♁} | - 807 825 e627p
+- 844p - | 156 New Holstein | b257 800 820 e622p
+1103p 855p 333p | 163 Chilton {+ ♁} | 247 750 811 613p
+- 907p 344p | 170 Hilbert {+ ♁} | 234 738 f800 602p
+- f918p - | 175 Forest Junction | - 729 f753 -
+- f928p - | 183 Greenleaf {♁} | - 720 f744 -
+b1148p 941p - | 192 De Pere {+ ♁} | 200 708 733 -
+<< Green Bay
+1159p 955p 423p | 196 ar Green Bay {rail-auto} lv | 150 †700 §725 525p
+1212 PM 428p | 196 lv Washington St. ar | 140 AM AM 519p
+>>
+<< Green Bay
+1220 . 435p | 198 ar Green Bay {+} lv | 130 . . 510p
+1235 . 442p | 198 lv Oakland Ave. ar | 110 . . 500p
+>>
+f100 . - | 213 Sobieski | f1240 . . -
+f110 . - | 217 Abrams {♁} | f1233 . . -
+f120 . f522p | 224 Stiles Junction | f1222 . . f426p
+130 . - | 229 Lena {♁} | 1215 . . -
+143 . 540p | 237 Coleman {+ ♁} | 1201 . . 411p
+---
+. . □625p | ar Marinette {+} lv | . . . □320p
+. . □630p | ar Menominee {+} lv | . . . □255p
+---
+. . □255p | lv Menominee ar | . . . □630p
+. . □320p | lv Marinette ar | . . . □625p
+---
+f148 . Ψ | 239 Pound | f1155p . . Ψ
+f153 . - | 242 Beaver | f1150p . . -
+210 . 604p | 248 Crivitz {+ ♁} | 1140p . . 355p
+f219 . - | 253 Middle Inlet | f1124p . . -
+230 . 618p | 259 Wausaukee {+ ♁} | 1115p . . 332p
+- . f633p | 268 Amberg {+ ♁} | f1100p . . -
+325 . 650p | 278 ar Pembine {+ ♁} lv | 1045p . . 305p
+325 . 650p | 278 lv Pembine ar | 1020p . . 305p
+355 . 710p | 291 Iron Mt., Mich. {+ ♁ rail-auto} | 1000p . . 245p
+f419 . - | 305 Randville | f931p . . -
+f430 . 745p | 312 Sagola {+ ♁} | 921p . . 208p
+440 . 755p | 315 ar Channing {+ ♁} lv | 915p . . *200p
+---
+. . 802p | 315 lv Channing {+ ♁} ar | . . . 150p
+. . - | 323 Kelso Junction | . . . -
+. . 839p | 335 Amasa {+ ♁} | . . . 113p
+. . f859p | 348 Parks Siding | . . . f1253p
+. . x923p | 362 Sidnaw {+ ♁} | . . . 1228p
+. . f956p | 381 Pori | . . . f1201p
+. . - | 388 McKeever {♁} | . . . -
+. . 1010p | 389 Mass {+ ♁} | . . . 1148
+. . 1025p | 396 Rockland | . . . f1133
+. . 1050p | 408 ar Ontonagon {+ ♁} lv | . . . *1110
+---
+500 . PM | 315 lv Channing {♁} ar | 855p . . AM
+f523 . . | 327 Witch Lake | f834p . . .
+f527 . . | 330 Witbeck | f829p . . .
+540 . . | 337 Republic {+ ♁} | 816p . . .
+605 . . | 347 ar Champion {+ ♁} lv | *755p . . .
+---
+AM . . | ^ (D. S. S. & Atl. & M. R.) | PM . . .
+v620 . . | 347 lv Champion ar | 742p . . .
+f634 . . | 353 Michigamme | 728p . . .
+655 . . | 358 Nestoria | 710p . . .
+727 . . | 378 L'Anse | 623p . . .
+830 . . | 410 Houghton | 527p . . .
+840 . . | 411 Hancock | 510p . . .
+915 . . | 424 ar Calumet lv | *445p . . .
+AM . . | ^ (Mineral Range Sta.) | PM . . .
+
+[note] For complete service between Chicago-Milwaukee and New Lisbon, see Table 1. (printed sideways beside Table 21)
+[note] Table 21a—Bus service Minocqua-Star Lake connection with main line trains. (During Summer season only.) Railroad tickets not honored—bus fare extra. No times are printed; stations in order: Minocqua, Arbor Vitae, Sayner, Plum Lake Junction, Star Lake.
+[table 21] Chicago-Wisconsin Rapids-Wausau-Merrill-Tomahawk-Minocqua-Woodruff
+at: 0.50 0.14 0.97 0.52
+date: 1948-02-22
+clock: Central
+cols: 17-217 101-201 | 200-100 256-56
+name 17-217 = The Tomahawk. (printed sideways beside the column)
+name 101-201 = The Hiawatha-North Woods Service. (printed sideways beside the column)
+name 200-100 = The Hiawatha-North Woods Service. (printed sideways beside the column)
+name 256-56 = The Tomahawk. (printed sideways beside the column)
+PM PM | ^ LV.] (Union Sta.) [AR. | PM AM
+*1115p *100p | 0 Chicago {+ ♁ rail-auto} | 715p 630
+- - | 3 Western Ave. {♁} | - 620
+d1145p - | 24 Deerfield {+} | - ♮547
+1245 215p | 85 ar Milwaukee {rail-auto} lv | 600p 445
+1255 215p | 85 lv Milwaukee {+ ♁} ar | 555p 432
+- - | 131 Watertown {+ ♁} | 510p 338
+252 334p | 178 Portage {+ ♁} | 432p 248
+- ▲ | 195 Wisconsin Dells {+ ♁} | - y220
+343 411p | 221 ar New Lisbon {+ ♁} lv | 357p 153
+415 415p | 221 lv New Lisbon ar | 335p 1220
+433 f430p | 233 Necedah {♁} | 310p 1201
+- - | 247 Finley | - -
+507 f500p | 254 Babcock {♁} | 240p 1127p
+531 - | 267 Nekoosa {♁} | - 1100p
+543 518p | 270 Port Edwards {♁} | 223p 1048p
+610 530p | 274 Wisconsin Rapids {+ ♁} | 215p 1040p
+624 - | 281 Rudolph {♁} | - 1021p
+638 555p | 287 Junction City {♁} | 148p 1007p
+650 - | 296 Dancy {♁} | - 957p
+655 - | 298 Knowlton {♁} | - 951p
+710 620p | 304 Mosinee {+ ♁} | 125p 942p
+725 t630p | 311 Rothschild {♁} | 114p 929p
+730 - | 313 Schofield {♁} | - 924p
+750 645p | 317 ar Wausau {+} lv | 101p 915p
+800 650p | 317 lv Wausau {♁} ar | 1256p 900p
+813 - | 322 Brokaw {♁} | f1242p 840p
+843 725p | 336 Merrill {+ ♁} | 1215p 810p
+f910 - | 349 Irma {♁} | 1158 f746p
+929 802p | 358 Tomahawk {+ ♁} | 1144 729p
+943 810p | 364 Heafford Junc. {+ ♁} | f1133 715p
+- - | 368 Deer Trail | - f708p
+1000 u824p | 373 Harshaw | f1119 700p
+f1009 - | 375 Goodnow | - f652p
+1025 f847p | 384 Hazelhurst | 1059 639p
+f1030 - | 386 Rantz | - f636p
+- - | 388 Kawaga | - f633p
+1040 900p | 389 ar Minocqua {+ ♁} lv | 1050 *630p
+1045 PM | 389 lv Minocqua ar | 1045 PM
+1050 . | 391 Woodruff {+} | *1040 .
+AM . | ^ ARRIVE] [LEAVE | AM .
+
+
+[note] The head 9-◗709 carries the mixed-train sign before 709. Column 9-◗709 prints A M or P M beside its figures (» for ditto). Column 714 prints Mix. among its rows.
+[table 22] Chicago-Channing-Crystal Falls-Iron River
+at: 0.50 0.62 0.97 0.775
+date: 1948-02-22
+clock: Central
+cols: 21 Bus 9-◗709 | 714 14 2
+kind 714 = mixed (Mix.)
+PM . . | ^ (Union Station.) | . PM AM
+*1230p . *740p | 0 lv Chicago {+ rail-auto} (C. T.) ar | . 940p 650
+200p . 915p | 85 lv Milwaukee {+ rail-auto} ar | . 755p 455
+428p . 1212 | 197 lv Green Bay (Wash. St.) {rail-auto} ar | . 519p 140
+710p . 355 | 291 lv Iron Mountain {+ rail-auto} lv | . 245p 1000p
+745p . f430 | 312 ar Sagola {+ ♁} lv | Mix. 208p 921p
+755p . 440 | 315 ar Channing lv | AM *200p 915p
+♯805p *PM *520 | 315 lv Channing {+} ar | 1000 . ♯800p
+f810p z210p . | lv Sagola {+ ♁} ar | . z200p f748p
+. . 540 | 323 Kelso Junction | 930 . .
+828p 230p 605 | 330 Crystal Falls {+} | 905 130p 718p
+f830p f235p f625 | 333 Fortune Lake | f840 f115p f708p
+855p 257p 700 | 349 Stambaugh {+} | 805 1250p 652p
+♯900p 300p 710 | 350 Iron River {+} | *800 z1245p ♯645p
+PM PM . | ^ ARRIVE] [LEAVE | AM *PM *PM
+
+[table 23] Chicago-Milwaukee-Sault Ste. Marie
+at: 0.50 0.775 0.79 0.955
+date: 1948-02-22
+clock: Central
+cols: 9-8 | 7-2
+PM | ^ LVE.] (Union Station.) [ARR. | AM
+*740p | 0 Chicago {+ rail-auto} (Cent. time.) | 650
+915p | 85 lv Milwaukee {+ rail-auto} ar | 455
+1212 | 197 lv Green Bay {+ rail-auto} (Wash. St.) ar | 140
+325 | 278 ar Pembine {+} lv | 1045p
+522 | 278 lv Pembine (Soo Line) ar | 1010p
+f543 | 291 Faithorn | 947p
+558 | 299 Hermansville | 934p
+645 | 331 ar Gladstone lv | 845p
+---
+⊡ | ar Escanaba lv | ⊡
+⊡ | lv Escanaba ar | ⊡
+---
+700 | 331 lv Gladstone ar | 830p
+h733 | 350 Nahma Junction | h757p
+815 | 375 Manistique | 720p
+917 | 410 Engadine | 611p
+1025 | 438 Trout Lake | 518p
+1105 | 458 Rudyard | 431p
+1145 | 482 Sault Ste. Marie (Soo Line Sta.) | *350p
+AM | ^ ARRIVE] [LEAVE | PM

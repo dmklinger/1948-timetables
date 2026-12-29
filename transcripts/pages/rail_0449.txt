@@ -1,0 +1,180 @@
+page: rail_0449
+printed: 439
+kind: timetable
+company: Erie Railroad
+
+[signs]
+* = Daily
+† = Daily, except Sunday
+‡ = Daily, except Saturday
+§ = Sunday only
+f = Stops on signal to receive or discharge revenue passengers
+k = Saturday only
+q = No agent on duty; no baggage handled on Trains 5 and 6 to or from Castile
+v = Daily, except Saturday and Sunday
+x = Stops to discharge passengers from Buffalo
+y = Stops to leave passengers from Hornell and east and to receive passengers
+z = Stops to discharge passengers
+● = No baggage carried
+♯ = Will not run holidays
+♮ = Runs Saturday and holidays, but will not run Nov. 27, Dec. 25, Jan. 1 or Feb. 23
+Ψ = Will not run Oct. 13, Nov. 4 or Feb. 12
++ = Coupon stations
+♁ (circle with a cross on top) = Telegraph stations
+rail-auto (picture of an automobile) = Rail-Auto Service available at this point
+
+[table 18] New York-Buffalo
+date: 1948-03-14
+clock: Eastern Standard
+cols: 1 7-477 5 | 2 10 6
+name 1 = The Erie Limited
+name 5 = The Lake Cities
+name 2 = The Erie Limited
+= lve New York {rail-auto} arr.
+<< Motor Coach (see Note ◆)
+*830 ‡1130p *750p | 0 (Rockefeller Center Terminal, 11 Rockefeller Plaza) | 730p 755 830
+>>
+---
+= New York {rail-auto}
+*850 ‡1155p *815p | 0 lv. Chambers St. Ferry ar. {+} | 714p 554 811
+915 †1230 830p | Jersey City {+ ♁} | 700p 530 755
+1116 220 1033p | 88.2 arr Port Jervis lve | 458p 320 557
+---
+*1126 †230 *1043p | 88.2 leave Port Jervis arrive {+ ♁} | 448p 315 547
+238p 556 148 | 215.1 Binghamton {+} | 127p 1135p 241
+250p 608 158 | 223.7 Endicott {+} | 118p 1123p x233
+330p 651 - | 256.2 Waverly {+} | 1239p 1041p -
+358p 733 258 | 273.8 Elmira {+ rail-auto} | 1217p 1017p 141
+426p 805 322 | 291.2 Corning arr. {+} | 1153 944p 117
+521p 903 410 | 332.3 arr Hornell lve {+} | 1104 845p 1232
+545p 935 500 | 332.3 lve Hornell arr. | 1040 835p 1150p
+- 944 509 | 338.0 Arkport {+} | 1013 f821p -
+601p 957 521 | 344.9 Canaseraga | 1002 802p -
+- - - | 347.2 Garwoods | - - -
+- f1004 - | 349.2 Swains | - f754p -
+- 1014 y537 | 356.3 Dalton {+} | - 745p -
+- 1019 - | 358.5 Washington Hunt | - - -
+- 1027 - | 362.5 Portage (Letchworth Park) | - f734p -
+633p 1036 q558 | 366.4 Castile {+} | 933 727p q1054p
+639p 1043 605 | 369.1 Silver Springs {+} | 927 721p 1047p
+- 1048 - | 372.2 Rock Glen | - - -
+650p 1057 619 | 376.4 Warsaw {+} | 913 709p 1034p
+- f1105 - | 382.2 Dale | - f659p -
+715p 1126 650 | 393.6 Attica {+} | 846 642p 1006p
+- - f657 | 397.5 Griswolds | - 634p -
+- 1136 702 | 399.7 Darien Center | - 629p -
+733p 1145 711 | 405.3 Alden {+} | 817 618p 944p
+- - 717 | 408.2 Marilla | - 611p -
+- - 721 | 409.5 Town Line | - 607p -
+- 1157 729 | 414.2 Lancaster | 805 559p -
+- 1201p 733 | 415.5 Depew | - 555p -
+- - 743 | 422.1 East Buffalo | - 545p -
+805p 1220p 755 | 425.2 arr Buffalo (Lehigh Valley Term., Main and Scott Streets) lve {+ rail-auto} | *745 †535p *915p
+
+[note] ◆ See Tables 2 and 3 for stops of Motor Coach in New York City.
+
+[table 17] Carbondale Line
+= Freight Service only.
+| 0 Susquehanna
+| 1.7 Lanesboro
+| 5.3 Stevens Point
+| 10.4 Starrucca
+| 14.2 Thompson
+| 22.4 Burnwood
+| 25.7 Herrick Centre
+| 27.5 Uniondale
+| 32.7 Forest City
+| 39.0 Carbondale
+
+[table 20] Buffalo-Jamestown
+date: 1948-03-14
+clock: Eastern Standard
+cols: 519 | 516
+*510p | 0 lve Buffalo (Lehigh Valley Terminal) arr {+} | 1115
+530p | 7.4 Blasdell | 1056
+544p | 13.3 Hamburg | 1046
+z | 14.4 Water Valley | -
+z | 16.8 Eden Valley | f1036
+556p | 19.1 Eden Center | 1033
+604p | 23.4 North Collins | 1023
+611p | 27.3 Lawtons | 1015
+618p | 30.4 Collins | 1008
+628p | 33.4 Gowanda | 1004
+643p | 38.0 Dayton | 949
+654p | 43.3 South Dayton | 940
+703p | 48.3 Cherry Creek | 931
+711p | 52.6 Conewango | 925
+z | 60.6 Kennedy | 914
+730p | 66.4 Falconer | 906
+737p | 69.5 arrive Jamestown leave {+} | *900
+
+[table 19] Rochester-Avon
+= Freight Service only.
+| 0 Rochester
+| 4.6 Mortimer
+| 8.8 West Henrietta
+| 12.0 Industry
+| 14.4 Golah
+| 18.6 Avon
+
+[table 21] Newark Branch - New York and Waldwick
+date: 1947-09-28
+clock: Eastern Standard
+cols: 321 319 317 315 313 311 307 | 300 302 304 306 310 308
+days: ●♯ ♯● ♯ ♯● ♯● - ● | ♯● ♯● ♯● ♯● - ♯
+note 321 = Will run November 4 and February 12.
+note 304 = Will run November 4 and February 12.
+= New York
+v610p v528p v508p v450p v420p k320p k1210p | 0 Chambers St. Ferry {+ ♁} | 639 744 817 847 917 911
+622p 545p 527p 505p 440p 333p 1230p | Jersey City {+ ♁} | 627 725 803 830 855 855
+634p 559p 539p 517p 452p 346p f1243p | 8.3 Harrison | 614 712 750 817 840 841
+635p 601p f540p 519p f454p 348p f1245p | 8.7 Kearny | 613 f710 748 815 838 839
+637p 604p 542p 521p 457p 351p 1248p | 9.3 Newark {+ ♁} | 611 708 746 813 836 837
+639p 606p - - f459p f353p - | 10.1 Riverside | - 706 743 - 834 835
+641p 608p - 524p 501p 355p 1252p | 10.6 Woodside | - - 741 - f832 f833
+643p 610p 546p 526p 503p 357p 1254p | 11.2 Belleville (Cleveland St.) | - 703 739 - 830 831
+645p 613p 548p 528p 505p 359p 1256p | 12.0 Belleville | 607 701 737 808 828 829
+647p 616p 551p 531p 508p 402p 1259p | 13.3 Nutley (Walnut St.) | f605 658 734 805 825 826
+650p 618p 553p 533p 510p 404p 101p | 13.9 Nutley | 603 656 731 802 822 823
+652p 620p 555p 535p 513p 406p 103p | 14.4 Nutley (Franklin Ave.) | 601 654 729 800 820 821
+655p 624p 559p 538p f516p f409p 107p | 15.8 Allwood | 559 651 726 757 817 818
+658p 628p 603p 541p 519p 412p 110p | 17.2 Athenia | 557 648 723 754 814 815
+702p 632p 607p 545p 524p 416p 114p | 19.6 South Paterson | 553 643 719 749 809 810
+707p 636p 610p 550p 527p 419p 117p | 20.7 arr. Paterson lve. {+} | 550 639 716 746 806 807
+711p 636p 620p 550p 532p 439p 126p | 20.7 lve. Paterson arr. | 548 633 712 746 806 807
+- 638p 622p 552p 535p 441p 128p | 21.7 River Street | 545 631 709 - 803 -
+714p 641p 625p 555p 538p 444p 131p | 22.7 Hawthorne | 542 628 706 741 800 804
+718p 645p 629p 559p 542p 448p 135p | 24.5 Glen Rock | 539 625 703 738 757 801
+722p 649p 633p 603p 547p 453p 142p | 25.8 Ridgewood {+} | 536 621 700 †734 753 757
+725p 652p 636p 606p 550p 457p 145p | 27.2 Hohokus | 533 618 657 - 750 754
+729p 655p 640p 610p 554p 500p 149p | 28.3 Waldwick | v530 †615 v654 - ♮747 v751
+= arrive (left side) leave (right side)
+
+[note] Holidays: The term "holidays" in Table No. 21 refers to New Year's Day, Lincoln's Birthday, Washington's Birthday, Memorial Day, Independence Day, Labor Day, Columbus Day, Election Day, Thanksgiving Day and Christmas Day.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 22] Goshen-Pine Island
+= Freight Service only.
+| 0 Goshen
+| 5.9 Florida
+| 12.0 Pine Island
+
+[table 23] Middletown-Pine Bush
+= Freight Service only.
+| 0 Middletown
+| 5.3 Circleville
+| 7.7 Bullville
+| 10.2 Thompson Ridge
+| 13.5 Pine Bush
+
+[table 24] Goshen-Montgomery
+= Freight Service only.
+| 0 Goshen
+| 3.0 Kipp's
+| 5.7 Campbell Hall
+| 6.0 Campbell Hall Junction
+| 7.1 Neely Town
+| 9.4 Beaver Dam
+| 10.8 Montgomery
+
+[skipped] Erie emblem; empty columns

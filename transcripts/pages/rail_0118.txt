@@ -1,0 +1,217 @@
+format: 2
+page: rail_0118
+printed: 108
+kind: timetable
+company: The New York, New Haven and Hartford Railroad Co.
+
+[signs]
+* = Daily
+† = daily, except Sun.
+‡ = daily, except Sat.
+¶ = daily, except Mon.
+§ = Sun. only
+a = except Sun., Nov. 27, Dec. 25, Jan. 1 and Feb. 23, a local train leaves New London 6 35 a.m., and arrives Westerly 7 12 a.m., Kingston 8 04 a.m.—change trains at New London
+d = daily, except Sat. and Sun.
+e = on Sun. runs 5 minutes later
+f = stops on signal or on notice to conductor
+g = stops to leave
+h = stops to take
+k = Sat. only
+n = on Sun. runs 6 minutes later
+o = stops only to receive on week-days—Sunday regular stop, runs 5 minutes later
+s = stops Sun. only
+u = Mon. only
+v = stops Sun. to receive—week-days regular stop
+x = stops week-days to receive—Sun. regular stop
+y = change trains at New Haven
+z = Fri. and Sun. only.
+Ψ = No checked baggage service on this train.
+◗ (half moon) = No checked baggage service on this train between New Haven and New York.
+● = Stops week-days, except Nov. 27, Dec. 25, Jan. 1 and Feb. 23 to receive; Sundays and Nov. 27, Dec. 25, Jan. 1 and Feb. 23 makes a regular stop.
+♯ = Will run Mon., Feb. 23, instead of Sun., Feb. 22.
+□ = Will not run Feb. 23.
+♮ = Mon. mornings only, the Providence-Washington sleeper arrives Washington at 8 00 a.m. on P.R.R. No. 119.
+▲ = Note ▲: Stops of out-bound trains at 125th St. Station, New York, are to take passengers only; of inbound trains to leave only.
+■ = Will also run February 23.
+√ = Stops November 27, December 25, January 1 and February 23 only.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Through Car Service, see pages 110, 111, 112 and 113.
+
+[table 1] New York to Boston, via Shore Line
+at: 0.11 0.135 0.96 0.28
+date: 1947-10
+clock: Eastern Standard
+reads: down
+cols: | 2 2 4 32 178 186 172 6 8 10 12 182 188 14 400 22
+name 2 = The Owl. Sleeping Cars only.
+name 2@2 = The Owl.
+name 4 = The Narragansett.
+name 178 = Hell Gate Express.
+name 186 = The Quaker.
+name 172 = The Federal.
+name 6 = The Roger Williams.
+name 8 = The Murray Hill.
+name 10 = The Mayflower.
+name 12 = The Bay State.
+name 182 = The William Penn.
+name 188 = The Pilgrim.
+name 14 = The Bostonian.
+name 22 = Yankee Clipper.
+| ^ Eastward. | AM AM AM AM . . . ΨAM AM AM AM . . Noon kN'n PM
+| lv New York, Grand Cent. {rail-auto} | †1230 §1230 †1245 §110 . . . *700 *800 *900 *1000 . . *1200p y1200p *100p
+| New York, 125th St. {▲} | - - - - AM AM AM 710 810 910 1010 AM AM 1210p y1210p -
+| New York, Penna. Station | . . . . *130 *230 *310 . . . . *1000 *1100 . - .
+| lv Stamford | - - - - - - - 749 849 - - 1047 1148 - - -
+| lv Bridgeport {rail-auto} | - - 222 228 259 341 - 816 916 - 1110 1120 1214p - - -
+| lv New Haven {rail-auto} | - 225 300 307 320 408 450 840 940 1030 1135 1145 1240p 130p 145p 230p
+| ar Saybrook | - - - 344 AM - - - 1018 1111 - - 117p 207p 241p -
+| ar New London {rail-auto} | - 336 400 408 . 505 549 938 1040 1134 1232p 1242p 139p 229p 308p 326p
+| ar Westerly | - - - 448 . 538 a- - 1108 1205p 100p 109p 207p 257p PM -
+| ar Kingston | - - - - . 557 a- 1017 - 1227p - - 225p 316p . -
+| ar Providence {rail-auto} | - 503 535 555 . 627 705 1045 1153 1258p 147p 157p 257p 347p . 432p
+| ar Boston, Back Bay | 610 610 645 722 . 740 805 1135 1245p 155p 240p 250p 350p 440p . 525p
+| ar Boston, South Station | 615 615 650 727 . 745 810 1140 1250p 200p 245p 255p 355p 445p . 530p
+| ^ Arr. Boston. {rail-auto} | AM AM AM AM . AM AM AM PM PM PM PM PM PM . PM
+
+[table 1] New York to Boston, via Shore Line (continued)
+at: 0.11 0.28 0.96 0.42
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | 174 20 24 42 402 26 176 36 30 28 170 46 124 126
+name 174 = The Colonial.
+name 20 = The Puritan.
+name 24 = The Shoreliner.
+name 42 = The Shoreliner.
+name 26 = Merchants Limited.
+note 26 = Extra Fare Train. No Coaches.
+name 176 = The Senator.
+name 36 = The Hub.
+name 30 = Advance Gilt Edge.
+name 28 = The Gilt Edge.
+name 170 = The Patriot.
+name 46 = The Commander.
+name 124 = State of Maine.
+name 126 = State of Maine.
+| ^ Eastward. | . PM PM PM dPM PM . PM ΨPM PM . ΨPM PM PM
+| lv New York, Grand Cent. | . *300p †400p §400p y410p d500p . §505p z555p *600p . *800p ‡900p k1000p
+| New York, 125th St. {▲} | PM 310p 410p 410p y420p - PM 514p - 610p PM 810p 910p 1010p
+| New York, Penna. Station | *200p . . . . . *500p . . . *700p . . .
+| lv Stamford | 249p - - h447p - - 548p - - x647p - h848p 953p 1048p
+| lv Bridgeport | 315p 410p - 515p y520p - 620p - 709p 714p 815p v916p 1025p 1119p
+| lv New Haven | 340p 435p 530p 540p d555p 628p 645p 635p 735p 740p 840p 940p 1055p 1150p
+| ar Saybrook | 417p - 610p 617p 640p - 724p - - 817p - - 1135p 1229
+| ar New London | 438p 531p 633p 638p 727p - 746p 734p 832p 839p 938p 1037p 1159p 1252
+| ar Westerly | 508p 559p 705p 708p PM - 816p - - 908p - - - -
+| ar Kingston | 529p - 725p 729p . - - - - 926p - - - -
+| ar Providence | 602p 648p 756p 801p . 823p 908p 844p 947p 956p 1052p 1147p 120 210
+| ar Boston, Back Bay | 655p 740p 850p 855p . g915p 1005p 940p 1040p 1100p 1145p 1240 AM AM
+| ar Boston, South Station | 700p 745p 855p 900p . 920p 1010p 945p 1045p 1105p 1150p 1245 . .
+| ^ Arr. Boston. | PM PM PM PM . PM PM PM PM PM PM AM . .
+
+[note] a at Westerly and Kingston, train 172: except Sun., Nov. 27, Dec. 25, Jan. 1 and Feb. 23, a local train leaves New London 6 35 a.m., and arrives Westerly 7 12 a.m., Kingston 8 04 a.m.—change trains at New London.
+
+[table said] New London-Kingston local
+from: note
+clock: Eastern
+cols: -
+a635 | lv New London
+712 | ar Westerly
+804 | ar Kingston
+
+[table 1] Boston to New York, via Shore Line
+at: 0.11 0.42 0.96 0.564
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | 187 3 1 5 125 401-67 7 9 175 11 13 177 23 15 171 183
+name 187 = The Quaker.
+name 3 = The Owl. Sleeping Cars only.
+name 1 = The Owl.
+name 5 = The Narragansett.
+name 125 = State of Maine.
+name 7 = The Roger Williams.
+name 9 = The Murray Hill.
+name 175 = The Colonial.
+name 11 = The Bay State.
+name 13 = Forty-Second Street Express.
+name 177 = The Senator.
+name 23 = Yankee Clipper.
+name 15 = The New Yorker.
+name 171 = The Patriot.
+name 183 = The Pilgrim.
+| ^ Westward. | AM ΨAM AM AM . . ΨAM AM AM AM AM Noon PM PM PM PM
+| lv Boston, South Station | *1205 †1230 §1230 †1245 . . *700 *800 *900 *1000 *1100 *1200p *100p *200p *300p *400p
+| lv Boston, Back Bay | 1210 1235 1235 1250 AM . 705 805 905 1005 1105 1205p 105p 205p 305p 405p
+| lv Providence | 110 - 150 210 *315 . 755 855 1000 1055 1155 100p 155p 300p 356p 500p
+| lv Kingston | - - - - - . 823 - 1032 - 1225p 129p - 330p 425p 531p
+| lv Westerly | - - - - - AM - 940 1053 - 1243p 151p - 352p 446p 550p
+| lv New London | 225 - 320 350 437 †615 903 1007 1123 1203p 109p 220p 301p 422p 511p 619p
+| lv Saybrook | - - - - - 640 926 1030 1146 - 132p 243p - 445p - 642p
+| ar New Haven | 325 - 425 500 540 745 1002 1108 1224p 102p 210p 323p 357p 525p 607p 720p
+| ar Bridgeport | 400 - - 542 614 - - 1133 1252p 126p - 350p - 552p 632p 750p
+| ar Stamford | 435 - - 610 641 - - 1158 121p - - 420p - 621p - 817p
+| New York, Penna. Station | 530 . . . . . . . 210p . . 512p . . 743p 905p
+| New York, 125th St. {▲} | AM - 558 649 718 - 1123 1234p PM 225p 330p PM 519p 700p PM PM
+| ar New York, Grand Cent. | . 610 610 700 730 925 1133 1245p . 235p 340p . 530p 710p . .
+| | . AM AM AM AM AM AM PM . PM PM . PM PM . .
+
+[table 1] Boston to New York, via Shore Line (continued)
+at: 0.11 0.555 0.89 0.70
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | 27 29 31 189 165 33 43 45 197 179 173
+name 27 = Merchants Limited.
+note 27 = Extra Fare Train. No Coaches.
+name 29 = The Gilt Edge.
+name 31 = The Sundown.
+name 189 = The William Penn.
+name 165 = The William Penn.
+name 33 = The Pershing Square.
+name 43 = The Pershing Square.
+name 45 = The Commander.
+name 197 = Hell Gate Express.
+name 179 = Hell Gate Express.
+name 173 = The Federal.
+| ^ Westward. | PM PM PM PM PM PM PM ΨPM PM PM PM
+| lv Boston, South Station | d500p *505p §555p †600p §600p †700p §700p *800p §900p †900p *1100p
+| lv Boston, Back Bay | h505p 510p 600p 605p 605p 705p 705p 805p 905p 905p 1105p
+| lv Providence | 555p 602p 650p 659p 655p 800p 800p 855p ♮1010p 1005p 1205
+| lv Kingston | - - - 730p 725p - 830p - ♮1040p 1034p s1233
+| lv Westerly | - - - 750p 745p - 850p - ♮1100p 1052p -
+| lv New London | - 711p 803p 818p 815p 919p 919p 1001p ♮1131p 1129p -
+| lv Saybrook | - - - - 839p 943p 944p - ♮1154p 1151p -
+| ar New Haven | 751p 810p 905p 915p 920p 1022p 1028p 1058p ♮1232 †1229 210
+| ar Bridgeport | - 835p - 943p 945p 1051p 1055p 1125p u105 ¶103 -
+| ar Stamford | - - - 1008p 1012p 1121p 1122p 1152p u138 ¶142 -
+| New York, Penna. Station | . . . 1100p 1100p . . . u230 ¶240 353
+| New York, 125th St. {▲} | 910p 935p 1025p PM PM 1159p 1159p 1229 AM AM AM
+| ar New York, Grand Cent. | 920p 945p 1035p . . 1210 1210 1240 . . .
+| | PM PM PM . . AM AM AM . . .
+
+[table 2] New York-New Haven-Hartford-Worcester-Boston, via Springfield and via Willimantic
+at: 0.09 0.698 0.96 0.865
+date: 1947-09-28
+clock: Eastern
+cols: 80-514 82-514 48-134 58-558 78-136 54-10 50-550 52-62-132 412-130 56-42 | 3-Ψ69 575-75 131-Ψ77 133-Ψ47 551-51 553-53 31-79 559-59 137-97-45 135-Ψ49 35-Ψ101 35-Ψ99 43-55
+note 48-134,78-136,52-62-132,412-130,131-Ψ77,133-Ψ47,137-97-45,135-Ψ49 rows Springfield to Boston, Huntington Ave. = Via Willimantic.
+PM PM PM PM PM PM AM . . AM | ^ LEAVE] (East. time.) [ARRIVE | AM PM PM PM PM PM PM PM ◗AM AM AM AM AM
+†525p §510p §410p *410p †330p *1230p *820 §610p . *1210 | New York (G. C. T.) | 1025 200p 318p 300p 410p 556p 642p 1005p 1240 1252 u355 ¶435 655
+535p 520p 420p 420p 340p 1240p 830 620p . 1220 | 125th Street {▲} | 1015 149p 307p 250p 400p 545p 632p 954p 1229 1242 343 425 644
+- 557p 457p s457p ●417p - 911 708p . 102 | Stamford | - 111p 227p 213p 322p 508p 555p 916p 1152p 1205 252 337 559
+635p 631p 525p o520p 445p 141p 952 737p AM 144 | Bridgeport | - 1233p 151p 141p 250p 438p 526p 846p 1125p 1133p 210 244 508
+700p 700p 550p e545p 510p 205p 1020 805p †655 220 | New Haven | 855 1205p 121p 115p 225p 410p 502p 820p 1055p 1100p 140 210 420
+726p 730p 619p e614p 541p 234p 1050 838p 731 253 | Meriden | - 1139 1253p 1247p 157p 341p 436p 754p 1018p 1031p 112 118 339
+736p 741p 630p n624p 552p 245p 1100 848p 741 309 | Berlin | - 1127 1240p 1236p 145p 329p 426p 739p 1006p 1021p 1258 107 328
+749p 753p 643p e638p 605p 258p 1114 903p 755 325 | ar Hartford lv | 812 1113 1225p 1222p 130p 315p 412p 722p 950p 1007p 1243 1251 312
+754p 757p 650p e642p 615p 308p 1119 915p 815 345 | lv Hartford ar | 812 1109 1215p 1212p 127p 312p 412p 717p 929p 950p u1234 ¶1231 247
+826p 830p . e715p . 343p 1155 . . 423 | ar Springfield lv | 740 1030 . . 1255p 240p 340p 645p . . §1200p †1159p 215
+905p 905p . 730p . 355p 1210p . . 445 | lv Springfield (N.Y.C.) ar | 658 1020 . . 1245p 225p 321p 632p . . §1012p 1012p 139
+1020p 1020p . 838p . 503p 119p . . 553 | Worcester (N.Y.C.) {ditto} | 522 908 . . 1122 121p 210p 526p . . 856p 856p 1226
+1135p 1135p . 940p . 610p 225p . . 715 | Boston, Huntington Ave. (N.Y.C.) {ditto} | 344 804 . . 1019 1219p 104p 424p . . 752p 752p 1105p
+1140p 1140p 953p 945p 925p 615p 230p 1209p 1127 720 | Boston, South Station (N.Y.C.) {ditto} | †340 *800 †842 §915 *1015 *1215p k100p *420p †605p §645p §750p †750p *1100p
+PM PM PM PM PM PM PM PM AM AM | ^ arr. Boston lve. | AM AM AM AM AM PM PM PM PM PM PM PM PM
+
+[note] MISPRINT? Table 2: No. 52-62-132 South Station 12 09 is printed as PM (bold) although it follows 9 15 p.m. at Hartford; No. 35-Ψ101 Springfield 12 00 is printed bold, though it is midnight.

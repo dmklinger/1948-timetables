@@ -1,0 +1,149 @@
+format: 2
+page: rail_0056
+printed: 46
+kind: timetable, fares, air
+company: Northwest Airlines, Inc.
+text: Saint Paul, Minnesota
+text: International Schedules
+text: EFFECTIVE FEBRUARY 15
+
+[table SEA-ORIENT-W] SEATTLE-TACOMA—ORIENT, Westbound
+at: 0.12 0.23 0.53 0.43
+date: 1948-02-15
+clock: not stated
+reads: down
+cols: | 821-801 821-803
+days: | (Thursday) (Tues.,_Sat.)
+| Lv. SEATTLE-TACOMA | 700 700
+| Ar. ANCHORAGE | 1250p 1250p
+| Lv. ANCHORAGE | 200p 200p
+= (International Date Line): 821-801 (Saturday); 821-803 (Thurs., Mon.)
+| Ar. TOKYO | 520 520
+| Lv. TOKYO | 720 720
+| Ar. SHANGHAI | 1210p 1210p
+| Lv. SHANGHAI | 110p 110p
+| Ar. OKINAWA | . 455p
+| Lv. OKINAWA | . 555p
+| Ar. MANILA | 715p 945p
+[note] Direct Connections Tokyo-Seoul, Korea.
+
+[table MSP-ORIENT-W] MINNEAPOLIS-ST. PAUL—ORIENT, Westbound
+at: 0.55 0.23 0.95 0.43
+date: 1948-02-15
+clock: not stated
+reads: down
+cols: | 801 803
+days: | (Thursday) (Tues.,_Sat.)
+| Lv. MINNEAPOLIS-ST. PAUL | 130 130
+| Ar. ANCHORAGE | 1155 1155
+| Lv. ANCHORAGE | 200p 200p
+= (International Date Line): 801 (Saturday); 803 (Thurs., Mon.)
+| Ar. TOKYO | 520 520
+| Lv. TOKYO | 720 720
+| Ar. SHANGHAI | 1210p 1210p
+| Lv. SHANGHAI | 110p 110p
+| Ar. OKINAWA | . 455p
+| Lv. OKINAWA | . 555p
+| Ar. MANILA | 715p 945p
+[note] Direct Connections Tokyo-Seoul, Korea.
+
+[table SEA-ORIENT-E] SEATTLE-TACOMA—ORIENT, Eastbound
+at: 0.12 0.44 0.53 0.65
+date: 1948-02-15
+clock: not stated
+reads: down
+cols: | 800-822 802-822
+days: | (Monday) (Tues.,_Fri.)
+| Lv. MANILA | 200 1120p
+= day of the next times: 802-822 (Wed., Sat.)
+| Ar. OKINAWA | . 520
+| Lv. OKINAWA | . 620
+| Ar. SHANGHAI | 800 800
+| Lv. SHANGHAI | 900 900
+| Ar. TOKYO | 335p 335p
+| Lv. TOKYO | 435p 435p
+= (International Date Line): 800-822 (Monday); 802-822 (Wed., Sat.)
+| Ar. ANCHORAGE | 430p 430p
+| Lv. ANCHORAGE | 600p 600p
+= day of the next times: 800-822 (Tuesday); 802-822 (Thurs., Sun.)
+| Ar. SEATTLE-TACOMA | 330 330
+[note] Direct Connections Coast to Coast.
+
+[table MSP-ORIENT-E] MINNEAPOLIS-ST. PAUL—ORIENT, Eastbound
+at: 0.55 0.44 0.95 0.65
+date: 1948-02-15
+clock: not stated
+reads: down
+cols: | 800 802
+days: | (Monday) (Tues.,_Fri.)
+| Lv. MANILA | 200 1120p
+= day of the next times: 802 (Wed., Sat.)
+| Ar. OKINAWA | . 520
+| Lv. OKINAWA | . 620
+| Ar. SHANGHAI | 800 800
+| Lv. SHANGHAI | 900 900
+| Ar. TOKYO | 335p 335p
+| Lv. TOKYO | 435p 435p
+= (International Date Line): 800 (Monday); 802 (Wed., Sat.)
+| Ar. ANCHORAGE | 430p 430p
+| Lv. ANCHORAGE | 630p 630p
+= day of the next times: 800 (Tuesday); 802 (Thurs., Sun.)
+| Ar. MINNEAPOLIS-ST. PAUL | 1110 1110
+[note] Direct Connections Chicago, Milwaukee, Detroit, New York.
+
+[table SEA-ANC-W] SEATTLE-TACOMA—ANCHORAGE, Westbound
+at: 0.12 0.66 0.53 0.72
+date: 1948-02-15
+clock: not stated
+reads: down
+cols: | 821
+days: | (Daily)
+| Lv. SEATTLE-TACOMA | 700
+| Ar. ANCHORAGE | 1250p
+
+[table SEA-ANC-E] SEATTLE-TACOMA—ANCHORAGE, Eastbound
+at: 0.12 0.72 0.53 0.79
+date: 1948-02-15
+clock: not stated
+reads: down
+cols: | 820 822
+days: | (Tues.,_Thurs.,_Fri.,_Sun.) (Mon.,_Wed.,_Sat.)
+| Lv. ANCHORAGE | 225p 600p
+= day of the next times: 822 (Tues., Thurs., Sun.)
+| Ar. SEATTLE-TACOMA | 1155p 330
+
+[table MSP-ANC-W] MINNEAPOLIS-ST. PAUL—ANCHORAGE, Westbound
+at: 0.55 0.66 0.95 0.72
+date: 1948-02-15
+clock: not stated
+reads: down
+cols: | 801 803
+days: | (Thursday) (Tues.,_Sat.)
+| Lv. MINNEAPOLIS-ST. PAUL | 130 130
+| Ar. ANCHORAGE | 1155 1155
+
+[table MSP-ANC-E] MINNEAPOLIS-ST. PAUL—ANCHORAGE, Eastbound
+at: 0.55 0.72 0.95 0.79
+date: 1948-02-15
+clock: not stated
+reads: down
+cols: | 800 802
+days: | (Monday) (Wed.,_Sat.)
+| Lv. ANCHORAGE | 630p 630p
+= day of the next times: 800 (Tuesday); 802 (Thurs., Sun.)
+| Ar. MINNEAPOLIS-ST. PAUL | 1110 1110
+
+[fares] One Way and Round Trip Fares
+From | ANCHORAGE One Way | ANCHORAGE Round Trip | TOKYO One Way | TOKYO Round Trip | SHANGHAI One Way | SHANGHAI Round Trip | MANILA One Way | MANILA Round Trip | OKINAWA One Way | OKINAWA Round Trip | SEOUL One Way | SEOUL Round Trip
+ANCHORAGE | . | . | 550.00 | 990.00 | 600.00 | 1080.00 | 626.00 | 1126.80 | 600.00 | 1080.00 | 575.00 | 1035.00
+TWIN CITIES | 200.40 | 376.80 | 730.40 | 1330.80 | 780.40 | 1420.80 | 806.40 | 1467.60 | 780.35 | 1420.70 | 755.40 | 1375.80
+SEATTLE-TACOMA | 120.00 | 216.00 | 650.00 | 1170.00 | 700.00 | 1260.00 | 726.00 | 1306.80 | 700.00 | 1260.00 | 675.00 | 1215.00
+CHICAGO | 214.00 | 404.00 | 744.00 | 1358.00 | 794.00 | 1448.00 | 820.00 | 1494.80 | 794.00 | 1448.00 | 769.00 | 1403.00
+DETROIT | 226.60 | 429.20 | 756.60 | 1383.20 | 806.60 | 1473.20 | 832.60 | 1520.00 | 809.20 | 1472.65 | 781.60 | 1428.20
+NEW YORK | 250.15 | 476.30 | 780.15 | 1430.30 | 830.15 | 1520.30 | 856.15 | 1567.10 | 830.15 | 1520.00 | 805.15 | 1475.30
+TOKYO | 550.00 | 990.00 | . | . | 162.00 | 291.60 | 336.00 | 604.80 | 162.00 | 291.60 | 108.00 | 194.40
+SEOUL | 575.00 | 1035.00 | 108.00 | 194.40 | 78.00 | 140.40 | 252.00 | 453.60 | . | . | . | .
+SHANGHAI | 600.00 | 1080.00 | 162.00 | 291.60 | . | . | 190.00 | 342.00 | 55.00 | 99.00 | 78.00 | 140.40
+MANILA | 626.00 | 1126.80 | 336.00 | 604.80 | 190.00 | 342.00 | . | . | 190.00 | 342.00 | 252.00 | 453.60
+OKINAWA | 600.00 | 1080.00 | 162.00 | 291.60 | 55.00 | 99.00 | 190.00 | 342.00 | . | . | . | .
+[note] Fares Do Not Include U.S. Tax

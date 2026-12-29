@@ -1,0 +1,221 @@
+format: 2
+page: rail_0204
+printed: 194
+kind: timetable
+company: New York Central System
+text: The Water Level Route - You Can Sleep
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+b = Stops on signal to discharge revenue passengers from Cleveland and to receive revenue passengers for Cincinnati.
+c = Stops on signal to receive or discharge revenue passengers only.
+d = Stops on signal to discharge revenue passengers from Bellefontaine and beyond and receive revenue passengers for Toledo and beyond.
+f = Stops on signal to receive or discharge passengers.
+g = Stops on signal to receive revenue passengers for Urbana and beyond.
+h = Stops on signal to receive revenue passengers for Cincinnati or Indianapolis and beyond.
+i = Stops to discharge revenue passengers from Springfield and beyond.
+j = Stops on signal to discharge passengers from Columbus and beyond and to receive passengers for Cleveland.
+k = Saturday only.
+n = Stops on signal to discharge revenue passengers from Cleveland and beyond.
+r = Stops on Sunday to receive or discharge revenue passengers.
+t = Stops on signal to discharge passengers from Dayton and beyond and from DeGraff and beyond, and to receive passengers for Fostoria and beyond.
+z = Stops on signal to discharge revenue passengers from points south of Galion.
+● = Stops on signal to discharge revenue passengers from Toledo and beyond and to receive revenue passengers for Winton Place and beyond.
+◆ = This train does not carry baggage.
+♮ = Stops on signal to receive passengers for Cleveland and beyond.
+# = Stops on signal to discharge revenue passengers from Cincinnati and to receive revenue passengers for Columbus or beyond.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Pullman, Coach and Dining Car Service, see pages 164-172.
+
+[table 18] Cincinnati to Columbus and Cleveland
+at: 0.11 0.14 0.555 0.595
+date: 1948-02-29
+clock: Eastern
+cols: 444 312 426 448 404 16 424 428 302 442
+note 428 = ◆
+name 444 = Cleveland Express.
+name 312 = Ponce De Leon.
+name 426 = Cleveland Special.
+name 404 = New York Special.
+name 16 = Ohio State Limited.
+name 302 = Michigan Special.
+name 442 = Midnight Special.
+. AM AM Noon PM PM PM PM PM PM | ^ (Union Term.) (E.T.)
+. *900 *915 †1200p *1230p *400p *520p *905p *1130p *1150p | 0 lv Cincinnati {+ rail-auto}
+. 911 926 1211p 1240p 410p 530p 916p 1141p 1201 | 4.7 Winton Place {+}
+. - - c- - - - - - - | 7.0 Elmwood Place
+. - - 1220p - - - - - - | 10.1 Lockland {+}
+. - - 1226p - - - - - - | 14.4 Sharonville
+. - - c1236p - - - - - - | 20.4 Mauds
+. - - c- - - - - - - | 22.7 Hughes
+. - - c- - - - - - - | 24.7 Kyles
+. 945 1000 1256p 110p 440p 605p 1000p 1215 1238 | 31.5 Middletown {+}
+. - - 105p ♮117p - - f1005p - - | 36.9 Franklin {+}
+. - - 116p - - - - g- - | 42.3 Miamisburg {+}
+. - - 121p - - - - - - | 44.9 West Carrollton
+. 1015 1030 150p 140p 505p 635p 1040p 1248 120 | 52.3 Dayton {+ rail-auto}
+. - #1044 212p - - - - - - | 63.6 Osborn
+. 1055 1110 230p 210p 535p 715p 1130p 120 158 | 77.4 arr Springfield {+}
+. AM . . . . . . AM . | ^
+. . 1110 255p 215p 540p 715p 1135p . 205 | 77.4 lve Springfield {rail-auto}
+. . - 312p - - - - . - | 88.1 Plattsburg
+. . c1134 326p - - - 1204 . - | 96.9 London {+}
+. . - 338p - - - - . - | 105.6 Lilly Chapel
+. . - c- - - - - . - | 108.9 Georgesville
+. . - 348p - - - - . - | 112.4 Galloway
+. . 1205p 415p 305p 630p 805p 1235 . 315 | 122.4 arr Columbus {+ rail-auto}
+AM . . . . . . . . . | ^
+*810 . 1215p 435p 315p 635p 815p 110 . 330 | 122.4 lve Columbus
+- . - 448p - - - - . - | 130.5 Worthington
+- . - c- - - - - . - | 133.2 Flint
+- . - f458p - - - - . - | 138.3 Lewis Center
+- . - c- - - - - . - | 142.3 Pershing
+844 . 1255p 525p - - 855p 145 . - | 146.5 Delaware {+}
+- . - - - - - - . - | 152.1 Leonardsburg
+900 . - 540p - - - - . - | 156.0 Ashley
+910 . - 550p - - - - . - | 163.1 Cardington {+}
+♮917 . 120p 600p - - - 213 . - | 167.7 Edison (Mt. Gilead) {+}
+- . - 610p - - - - . - | 174.8 St. James
+- . 140p 620p - - - 250 . - | 180.6 arr Galion {+}
+935 . 140p 736p 420p 740p 946p 255 . 450 | 180.6 lve Galion
+945 . 150p 745p 431p - - 325 . - | 184.8 Crestline {+}
+- . - f753p - - - - . - | 190.1 Vernon
+1000 . 200p 803p 445p - - 345 . z516 | 193.3 Shelby {+}
+- . - 813p - - - - . - | 199.3 Shiloh
+1014 . - f825p - - - - . - | 205.5 Greenwich {+}
+1024 . j222p 838p - - - - . - | 213.0 New London {+}
+- . - f847p - - - - . - | 218.4 Rochester
+1036 . 237p 859p 513p - - z425 . 553 | 224.0 Wellington {+}
+- . - f907p - - - - . - | 230.9 LaGrange
+1050 . - f915p - - - - . - | 235.1 Grafton {+}
+- . - - - - - - . - | 239.8 North Eaton
+- . - - - - - - . - | 242.4 Columbia
+- . - - - - - - . - | 244.7 West View
+- . - f931p - - - - . - | 247.5 Berea {+}
+1112 . 312p 937p 547p 852p 1104p 502 . 637 | 253.8 Linndale {+}
+1130 . 330p 955p 605p 910p 1122p 520 . 655 | 260.0 arr Cleveland (Union Terminal) {+ rail-auto}
+AM . PM PM PM PM PM AM . AM | ^
+
+[table 18] Cleveland to Columbus and Cincinnati
+at: 0.555 0.14 0.97 0.595
+date: 1948-02-29
+clock: Eastern
+cols: 309 417 15 447 421 303 433 435 445 425
+note 425 = ◆
+name 309 = Ohio Special.
+name 417 = Midnight Special.
+name 15 = Ohio State Limited.
+name 421 = Cincinnati Special.
+name 303 = Ponce De Leon.
+name 433 = Cleveland-Cincinnati Special.
+name 435 = Columbus-Cincinnati Special.
+name 445 = Capital City Special.
+. AM *AM AM AM . PM PM PM PM | ^ (Union Term.) (E.T.)
+. *1250 . †600 *805 . *1220p *250p *550p *815p | lve Cleveland
+. 100 - 610 815 . 1230p 300p 600p 825p | Linndale
+. - - 625 - . - - - - | Berea
+. - - f631 - . - - - - | West View
+. - - f636 - . - - - - | Columbia
+. - - f641 - . - - - - | North Eaton
+. - - 649 - . - - - - | Grafton
+. - - f659 - . - - - - | LaGrange
+. - - 711 858 . 114p 340p 644p 908p | Wellington
+. - - c721 - . - - - - | Rochester
+. - - 733 - . - - - 928p | New London
+. - - 750 - . - - - - | Greenwich
+. - - 802 - . - - - - | Shiloh
+. b210 - 820 931 . 146p 409p 717p 958p | Shelby
+. - - f826 - . - - - - | Vernon
+. 222 - 845 945 . 157p 419p 730p 1028p | Crestline
+. 240 444 935 954 . 205p 425p 735p 1045p | arr Galion
+. 240 - 935 959 . 210p 430p 740p 1055p | lve Galion
+. - - 948 - . - - - - | St. James
+. - - 1000 - . - - 755p - | Edison (Mt. Gilead)
+. - - 1010 - . - - f801p - | Cardington
+. - - 1020 - . - - f809p - | Ashley
+. - - c1042 - . - - - - | Leonardsburg
+. - - 1050 1039 . - 510p 822p 1145p | Delaware
+. - - c1100 - . - - - - | Pershing
+. - - 1108 - . - - - - | Lewis Center
+. - - c1114 - . - - - - | Flint
+. - - 1118 - . - - - - | Worthington
+. 345 553 1130 1110 . 320p 540p 900p 1215 | arr Columbus
+. . . . . . . . PM . | ^
+. 400 558 1215p 1120 . 330p 550p . 1245 | lve Columbus
+. - - f1235p - . - - . - | Galloway
+. - - c- - . - - . - | Georgesville
+. - - f1245p - . - - . - | Lilly Chapel
+. - - 100p - . - - . 123 | London
+. - - f111p - . - - . - | Plattsburg
+AM . . . . PM . . . . | ^
+. 455 650 200p 1220p . 427p 655p . 147 | arr Springfield
+*435 455 655 200p 1225p *355p 430p 700p . 220 | lve Springfield
+- - - 225p n1244p - - - . - | Osborn
+520 535 730 315p 100p 430p 505p 735p . 320 | Dayton
+- - - 330p - - - - . - | West Carrollton
+●536 - - 337p - - - - . - | Miamisburg
+- - - 347p - - - - . - | Franklin
+552 605 756 415p 130p 458p 530p 803p . 405 | Middletown
+- - - c- - - - - . - | Kyles
+- - - c- - - - - . - | Hughes
+- - - 432p - - - - . - | Mauds
+- - - 438p - - - - . - | Sharonville
+- - - 455p - - - - . - | Lockland
+- - - c- - - - - . - | Elmwood Place
+634 647 835 510p 212p 535p 608p 843p . f457 | Winton Place
+650 705 845 520p 225p 545p 620p 855p . 515 | arr Cincinnati (Union Terminal)
+AM AM AM PM PM PM PM PM . AM | ^
+
+[table 19] Cincinnati and Toledo-Detroit
+at: 0.11 0.605 0.535 0.915
+date: 1948-02-29
+clock: Eastern
+cols: 302 312 | 303 309
+name 302 = Michigan Special.
+name 312 = Ponce De Leon.
+name 303 = Ponce De Leon.
+name 309 = Ohio Special.
+PM AM | ^ (Eastern time.) | PM AM
+*1130p *900 | 0 lve Cincinnati (Un. Term.) {rail-auto} arr | 545p 650
+1141p 911 | 4.7 Winton Place {+} | 535p 634
+- - | 10.1 Lockland {+} | - -
+1215 945 | 31.5 Middletown {+} | 458p 552
+- - | 36.9 Franklin | - -
+g1227 - | 42.3 Miamisburg {+} | - ●536
+- - | 44.9 West Carrollton | - -
+1248 1015 | 52.3 Dayton {+ rail-auto} | 430p 520
+- - | 63.6 Osborn | - -
+120 1055 | 77.4 arr Springfield {+ rail-auto} lve | 355p 435
+130 1055 | 77.4 lve Springfield arr | 350p 430
+- - | 84.4 Glen Echo | - -
+- - | 86.0 Bowlusville | - -
+151 1113 | 92.1 Urbana {+} | 327p 408
+- - | 98.2 Lippincotts | - -
+- - | 102.3 West Liberty | - -
+215 1140 | 110.0 arr Bellefontaine {+} lve | 305p 345
+225 1150 | 110.0 lve Bellefontaine arr | 300p 335
+- - | 116.5 Huntsville | - -
+- rt | 121.8 Belle Centre {+} | - -
+- - | 125.4 Yelverton | - -
+- - | 127.3 Silver Creek | - -
+- 1217p | 134.1 Kenton {+} | 230p c302
+- - | 139.1 Grants | - -
+- d1229p | 146.1 Forest {+} | h215p -
+- - | 150.9 Wharton | - -
+338 1248p | 158.5 Carey {+} | 158p 230
+- - | 162.9 Adrian | - -
+- - | 165.5 Berwick | - -
+i405 118p | 177.2 Fostoria | 123p c200
+500 220p | 212.7 arr Toledo {+} lve | 1233p 108
+520 230p | 212.7 lve Toledo arr | 1225p 1250
+600 312p | 236.3 Monroe {+} | 1149 1208
+f635 343p | 260.0 Wyandotte {+} | 1121 1141p
+700 405p | 270.3 arr Detroit {+ rail-auto} lve | *1100 *1120p
+AM PM | ^ (Eastern time.) | AM PM
+[note] Miamisburg, train 302: table 19 prints g1227, table 18 prints only g with dashes.

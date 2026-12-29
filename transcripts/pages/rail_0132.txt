@@ -1,0 +1,184 @@
+format: 2
+page: rail_0132
+printed: 122
+kind: timetable
+company: The New York, New Haven and Hartford Railroad Co.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+d = daily, except Saturday and Sunday
+f = stops on signal or on notice to conductor
+k = Saturday only
+■ = By New England Transportation Co. bus from Hartford Railroad station; tickets routed via the New Haven Railroad not accepted.
+● = Daily, except Sunday, by connecting train.
+▲ = 2.1 miles by highway.
+◗ (half moon) = No baggage service on this train.
+Ψ = No baggage service between Boston and Canton Junction.
+♯ = Will not run Oct. 13, Nov. 11, 27, Dec. 25, Jan. 1, Feb. 23, April 19.
+♦ = Will not run Nov. 27, Dec. 25, Jan. 1, Feb. 23.
+♮ = Stops Nov. 27, Dec. 25, Jan. 1, Feb. 23 only.
+⊙ = Will not run Oct. 13, Nov. 11, April 19.
+⁑ (two dots) = Saturday and Nov. 27, Dec. 25, Jan. 1 and Feb. 23.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Eastern Standard time.
+
+[table 27] Boston and North Easton. Change Trains at Canton Junction.
+at: 0.10 0.165 0.96 0.275
+date: 1947-09-28
+clock: Eastern
+cols: 867 865 Ψ883 863 861 859 879 857 855 Ψ853 851 | 850 852 Ψ854 870 856 858 872 860 862 Ψ866 868
+. . . . ♯ . . . . . . | ^ LEAVE] [ARRIVE | . ♯ . . . . . . . . .
+PM PM PM PM PM PM PM PM AM AM AM | Boston {rail-auto} | AM AM AM AM AM PM PM PM PM PM .
+d620p †540p k518p d508p d428p †325p k130p †1230p †1130 †930 †610 | 0 South Station {+} | 717 806 847 935 1105 110p 125p 335p 500p 642p .
+624p 545p 523p 513p 432p 329p 134p 1235p 1134 934 615 | Back Bay {+} | 712 801 842 930 1100 105p 120p 330p 455p 637p .
+642p 606p 541p 532p 455p 346p 152p 1251p 1151 952 633 | 14.9 ar Canton Junction lv | 653 739 825 913 1043 1248p 103p 313p 438p 620p PM
+---
+d654p †618p k545p d535p d458p †349p k155p †1255p †1155 †957 †656 | 14.9 lv Canton Junction ar | 645 736 822 910 1040 1245p 1250p 310p 435p 616p 652p
+656p 621p 547p 538p 500p 351p 157p 1257p 1157 959 659 | 15.5 Canton | 643 733 819 908 1038 1243p 1248p 308p 433p - 650p
+702p 626p 553p 543p 506p 357p 203p 103p 1203p 1005 706 | 18.9 Stoughton | 637 726 812 902 1032 1237p 1242p 302p 427p 609p 644p
+709p 634p 600p 550p 513p 404p 210p 110p 1210p 1012 713 | 22.7 North Easton | †630 †718 †804 †855 †1025 d1230p k1235p †255p †420p †602p d637p
+PM PM PM PM PM PM PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM AM AM AM PM PM PM PM PM PM
+
+[table 28] Boston to Needham and West Medway
+at: 0.10 0.28 0.96 0.48
+date: 1947-11
+clock: Eastern
+reads: down
+cols: | 983 929 923 949 957 987 927 937 989 931 951 939 993 941 955 959
+| ^ LEAVE | . ♯ . ♯ . . ♯ ♯ . ◗ ⊙◗ ♯◗ . ◗ ◗ ◗
+| Boston— {rail-auto} | . AM PM PM PM . PM PM . PM PM PM . PM PM PM
+| 0 South Station {+} | . †839 k1220p d1235p k120p . d320p d420p . d445p d511p †527p . †555p d940p †1158p
+| Back Bay {+} | . 843 1224p 1239p 124p . 325p 424p . 449p 515p 531p . 559p 944p 1202
+| 6.4 Roslindale | . 852 1235p 1249p 136p . 334p 435p . 500p 527p 545p . 610p 955p 1212
+| 7.2 Bellevue | . 855 1237p 1251p 140p . 336p 437p . 503p 531p 549p . 613p 957p 1214
+| 7.7 Highland | . 857 1239p 1253p 143p . 338p 439p . 505p 534p 552p . 616p 959p 1216
+| 8.1 West Roxbury | ♯ 859 1241p 1255p 147p . 340p 441p ♯ 507p 537p 556p ♯ 618p 1001p 1218
+| ^ | AM . . . . PM . . PM . . . PM . . .
+| 10.9 Bird's Hill | . 905 1247p 101p 154p . 346p 447p . 513p 544p 603p . 624p 1007p 1224
+| 12.0 Needham Junction | †800 909 1250p 104p 158p k201p 349p 450p d453p 516p 547p 607p d609p 627p 1010p 1227
+| 12.7 Needham | . 912 1253p 112p 203p . 352p 453p . 519p 550p 610p . 630p 1016p 1233
+| 13.6 Needham Heights | . 915 1256p 115p 206p . 355p 456p . 522p 553p 613p . 633p 1020p 1237
+| ^ | . AM PM PM PM . PM PM . PM PM PM . PM PM AM
+| 13.8 Charles River | f804 . . . . 205p . . 457p . . . 613p . . .
+| 15.2 Dover, Mass | f808 . . . . 209p . . 501p . . . 617p . . .
+| 18.1 Farm Street | f814 . . . . 215p . . 507p . . . 623p . . .
+| 19.3 Medfield Junc | f818 . . . . 219p . . 511p . . . 627p . . .
+| 21.5 Clicquot | f823 . . . . 224p . . 516p . . . 632p . . .
+| 22.0 Millis | f826 . . . . 227p . . 519p . . . 635p . . .
+| 24.6 Medway | f831 . . . . 232p . . 524p . . . 640p . . .
+| 26.0 West Medway | 834 . . . . 235p . . 527p . . . 643p . . .
+| ^ ARRIVE | AM . . . . PM . . PM . . . PM . . .
+
+[table 28] West Medway and Needham to Boston
+at: 0.10 0.49 0.79 0.70
+date: 1947-11
+clock: Eastern
+reads: down
+cols: | 926 914 980 928 938 982 940 930 934 944 932 960
+| ^ | . . ♯ . . ♯ . . . . . .
+| ^ LEAVE | . . AM . . AM . . . . . .
+| 0 West Medway | . . †724 . . †853 . . . . . .
+| 1.4 Medway | . . 727 . . 856 . . . . . .
+| 4.0 Millis | . . 732 . . 901 . . . . . .
+| 4.5 Clicquot | . . 735 . . 904 . . . . . .
+| 6.7 Medfield Junc | . . 740 . . 909 . . . . . .
+| 7.9 Farm Street | . . 744 . . 913 . . . . . .
+| 10.8 Dover, Mass | ♯. ⊙◗. 750 ◗. ♯◗. 919 . ♯. . . . ♯◗.
+| 12.2 Charles River | AM AM 754 AM AM 923 AM AM PM PM . PM
+| Needham Heights | †656 d733 . †754 d810 . †920 d1021 k105p d120p ♯◗. d1026p
+| Needham | 659 736 . 757 813 . 923 1024 108p 123p PM 1029p
+| 14.0 Needham Junction | 702 739 758 800 816 927 930 1027 115p 126p d640p 1036p
+| 15.1 Bird's Hill | 705 742 AM 803 819 AM 933 1030 118p 129p 643p 1039p
+| 17.9 West Roxbury | 711 748 . 809 825 . 938 1036 124p 135p 649p 1045p
+| 18.3 Highland | 713 750 . 811 827 . 940 1038 126p 137p 651p 1047p
+| 18.8 Bellevue | 715 752 . 813 829 . 942 1040 128p 139p 653p 1049p
+| 19.6 Roslindale | 717 756 . 815 832 . 944 1042 130p 141p 655p 1051p
+| Back Bay | 730 808 . 828 845 . 955 1055 145p 157p 707p 1103p
+| 26.0 South Station | 735 813 . 833 850 . 1000 1100 150p 203p 712p 1108p
+| ^ Boston. ARRIVE | AM AM . AM AM . AM AM PM PM PM PM
+
+[table 29] Newport-Fall River. Via Short Line Motor Coach.
+at: 0.79 0.485 0.96 0.695
+date: 1947-09-28
+clock: Eastern
+[note] Daily. (Tickets routed via N.Y.N.H. & H.R.R. not accepted.) Running time forty-five minutes.
+[note] Leave Fall River (Union Coach Terminal) daily 6 00 and 6 45 a.m., except Sat. and Sun., daily at 7 00, 7 50 and 9 00 a.m., then every hour until 2 00 p.m., then every 30 minutes until 8 00 p.m., then every hour until 2 00 a.m.
+[note] Leave Newport (Short Line Terminal) daily 6 00 a.m., then every hour until 1 00 p.m., then every 30 minutes until 7 00 p.m., then every hour until 1 00 a.m.
+
+[table said] Fall River-Newport, bus departures
+from: note
+cols: - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+600 645 700 750 900 200p 800p 200 | lv Fall River (Union Coach Terminal)
+
+[table said] Newport-Fall River, bus departures
+from: note
+cols: - - - -
+kind #1,#2,#3,#4 = Bus
+600 100p 700p 100 | lv Newport (Short Line Terminal)
+
+[table 31] Boston and Hartford
+at: 0.10 0.70 0.65 0.90
+date: 1947-09-28
+clock: Eastern
+cols: 135 137 925 921 917 133 131 | 916 920 130 132 136 134
+. . ◗ . ◗ . . | ^ LEAVE] [ARRIVE | . ◗ . . . .
+PM PM PM PM PM AM AM | {+} Boston {rail-auto} | AM AM AM PM PM PM
+§645p †605p d535p †410p k124p §915 †842 | 0 South Station | 740 830 1127 1209p 925p 953p
+649p 610p 539p 414p 128p 919 846 | Back Bay | 735 825 1122 1204p 920p 948p
+- - - 430p 142p - - | 9.6 Readville | 719 ♮813 - - - -
+- 624p 557p 434p 146p - - | 11.0 Endicott | 715 809 - - - -
+- 627p 601p 437p 150p - - | 12.7 Islington | 712 806 - - - -
+- - 606p 441p 154p - - | 14.4 Norwood, Mass | 708 802 - - - -
+709p 631p 608p 443p 156p 938 904 | 15.0 Norwood Central | 706 759 1103 1147 859p 929p
+- - 614p - 203p - - | 17.8 Plimptonville | - 753 - - - -
+f717p 646p 618p 451p 207p f944 916 | 19.3 Walpole | 659 750 1056 f1140 850p f922p
+- 652p 624p 457p 213p f950 926 | 23.1 Norfolk, Mass | 653 744 1050 - - f915p
+729p 659p 631p 504p 220p 957 932 | 27.6 Franklin | 647 738 1043 1129 838p 908p
+741p 711p 642p 520p 233p 1009 948 | 36.6 Blackstone {+} | †635 †725 1030 1117 826p 856p
+. . PM PM PM . . | (▲ Woonsocket) | AM AM . . . .
+f754p 725p . . . f1022 1013 | 46.3 East Douglas | . . 1016 f1105 812p f842p
+- f739p . . . - - | 56.2 Thompson | . . f959 - - -
+815p 746p . . . 1042 1040 | 61.4 Putnam {+} | . . 952 1046 751p 823p
+829p 802p . . . 1053 1054 | 66.1 Pomfret | . . 940 1034 736p 809p
+858p 830p . . . 1121 1123 | 85.9 Willimantic {+} | . . 910 1007 709p 742p
+- - . . . - 1137 | 94.9 Andover, Conn | . . 853 - 653p -
+934p 908p . . . 1156 1159 | 108.7 Manchester, Conn. {+} | . . 830 930 630p 705p
+950p 929p . . . 1212p 1215p | 117.5 arr. Hartford {+ rail-auto} lve. | . . †815 §915 615p §650p
+. . . . . PM . | ^ | . . . AM . PM
+■1108p ■1048p . . . . 130p | 148.5 Waterbury, Conn. {+ rail-auto} | . . ●650 . †455p .
+PM PM . . . . PM | ^ ARRIVE [LEAVE | . . AM . PM .
+
+[table 32] Providence and Worcester. State of Maine Route.
+at: 0.66 0.70 0.96 0.90
+date: 1947-09-28
+clock: Eastern
+text: For complete schedules, see Table 7.
+cols: 576 126 124 | 125 575
+name 126,124,125 = State of Maine.
+PM AM AM | ^ LEAVE] [ARRIVE | AM AM
+†440p §220 †125 | 0 Providence {+ rail-auto} | 310 815
+449p - - | 4.5 Pawtucket & Central Falls {+} | - 805
+453p - - | 5.9 Valley Falls | - 758
+f458p - - | 8.6 Berkeley | - f754
+501p - - | 9.2 Ashton | - 752
+504p - - | 10.7 Albion | - 748
+507p - - | 12.2 Manville | - 744
+512p - - | 15.8 ar Woonsocket lv {+} | - 738
+532p - - | 15.8 lv Woonsocket ar | - 726
+536p - - | 17.5 lve Blackstone arr | - 722
+541p - - | 19.7 Millville | - 717
+550p - - | 24.3 Uxbridge | - 710
+604p - - | 26.3 Whitins | - 705
+f613p - - | 30.6 Northbridge | - 652
+f618p - - | 32.6 Farnumsville | - f648
+621p - - | 34.0 Saundersville | - 645
+623p - - | 34.7 Wilkinsonville | - 643
+630p - - | 37.3 Millbury | - 638
+642p 330 235 | 43.2 Worcester {+ rail-auto} | *200 †627
+PM AM AM | ^ ARRIVE] [LEAVE | AM AM

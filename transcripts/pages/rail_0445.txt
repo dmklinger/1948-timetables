@@ -1,0 +1,151 @@
+page: rail_0445
+printed: 435
+kind: timetable
+company: Erie Railroad
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = stops to discharge passengers from Binghamton and west
+b = stops to discharge passengers from Hornell and west
+c = connecting train to Ridgewood daily, except Sunday
+e = stops to receive passengers
+f = stops on signal to receive and discharge revenue passengers
+g = stops Sunday and Monday mornings only to discharge passengers
+h = runs holidays only
+i = via connecting train leaving Ridgewood 7 38 a.m. daily
+k = Saturday only
+m = stops Wednesday only to discharge passengers
+p = stops to leave passengers
+t = stops to receive passengers for Binghamton and west
+v = stops Sunday and holidays only
+y = stops to leave passengers from Port Jervis and west
+z = stops Friday and Saturday only
+Ψ = Stops Tuesday to receive passengers for New York
+◈ (diamond within a diamond) = Stops on Wednesday to discharge passengers from New York
+▲ = Will not run on holidays
+♮ = Daily, except Saturday and Sunday
+⊡ = Via Bergen Short Cut
+♯ = Runs Saturday and holidays only
+□ = Will not carry baggage west of Suffern
+√ = Stops to receive passengers for Hornell and west
+⊙ = Stops Friday, Saturday, Sunday and holidays only to discharge passengers from New York
+◗ (half moon) = No baggage carried on this train
+△ = Also runs holidays
+● = Stops daily, except Sunday morning, to discharge passengers from New York
++ = Coupon stations
+rail-auto (picture of an automobile) = Rail-Auto Service available at this point
+◆ = Note: Westbound motor coaches leave from Rockefeller Center Terminal, 11 Rockefeller Plaza; 8th Avenue and West 41st Street, northwest corner; and 8th Avenue and West 34th Street, Hotel New Yorker; eastbound motor coaches arrive at 8th Avenue at West 32d Street, 8th Avenue at West 42d Street, and Rockefeller Center Terminal, 11 Rockefeller Plaza.
+
+[table 2] New York-Goshen-Middletown-Port Jervis
+date: 1948-03-14
+clock: Eastern Standard
+cols: 51 55 57 59 1 701 703 205 9 61 63 27 207 67 69 71 5 705 7
+days: - - - - - - ◗ ◗ - - ▲□ - ◗ ▲◗ □ □▲ - ◗ -
+name 1 = The Erie Limited
+kind 1 = Diesel Powered
+note 701 = Also runs holidays.
+name 63 = The Tuxedo
+name 27 = The Mountain Express
+note 27 = Via Bergen Short Cut.
+name 5 = The Lake Cities
+kind 5 = Diesel Powered
+name 7 = Pacific Express
+kind 7 = Diesel Powered
+note 7 = Via Bergen Short Cut.
+= New York {+ rail-auto} lve.
+<< Motor Coach (see Note ◆)
+- - - - *830 - - - - - - *350p - - - - *750p - *1130p | Rockefeller Center Terminal
+- - - - 835 - - - - - - 358p - - - - 755p - 1138p | 8th Ave. & W. 41st St.
+- - - - 837 - - - - - - 402p - - - - 757p - 1141p | 8th Ave. & W. 34th St.
+>>
+---
+†1230 †400 §430 §810 *850 §910 §1200p k1240p *1250p *150p †400p *420p ♯508p ♮528p h600p *620p *815p §830p *1155p | 0 New York (Chambers St. Ferry)
+1250 430 455 825 915 935 1215p 1252p 110p 210p 414p 435p 530p 540p 613p 638p 830p 845p 1230 | Jersey City {+}
+105 450 510 840 - 950 1230p - - 225p - - 545p - 628p - - 900p - | 9.5 Rutherford-East Rutherford {+}
+115 505 518 849 t934 957 - - 133p 233p - c349p 556p - 639p - √851p 910p - | 12.5 Passaic {+}
+127 527 531 900 e942 1005 ⊡ ⊡ 143p 242p ⊡ c400p 612p ⊡ 650p ⊡ e858p 921p - | 16.7 Paterson {+}
+139 545 542 912 e951 1015 1252p - 155p 254p 442p e504p 626p - 702p 714p e907p 933p - | 21.8 Ridgewood {+}
+142 549 f546 - - - 1255p - - 257p - - 629p 611p 704p - - p - | 23.2 Hohokus
+146 553 549 916 - 1020 1258p - - 300p - - 634p - 706p - - 938p - | 24.3 Waldwick
+150 558 553 919 - 1025 100p 123p - 304p - - 638p - 711p 722p - 942p - | 25.7 Allendale
+155 603 558 924 - 1030 105p 128p - 309p - - 643p - 714p 725p - 947p - | 27.6 Ramsey
+200 610 604 929 - - 111p 133p - 314p - - 648p 625p 718p 730p - - - | 30.2 Mahwah
+203 618 609 933 t1004 1038 114p 136p 215p 319p 455p - 651p 630p 721p 733p - 953p - | 31.9 Suffern
+- 627 612 - - - - - - 321p - - 653p 633p - - - - - | 32.6 Hillburn
+- 630 - - - - - - - - - - - - - - - - - | 33.7 Ramapo
+- 635 617 940 - 1044 - 142p - 329p 500p - 701p 641p 726p 738p - 959p - | 35.6 Sloatsburg
+- 645 622 945 - 1049 - 147p - 334p 504p - 707p 647p 731p 743p - - - | 38.2 Tuxedo {+}
+- 650 628 p - f1056 - 154p - f341p 511p - 714p 654p p p - - - | 42.0 Southfields
+- 655 f633 p - f1101 - f158p - - 515p - p p p p - - - | 44.4 Arden
+- 702 639 - - 1105 - 203p - 348p 520p - 724p 704p 748p 800p - 1015p - | 47.0 Harriman
+227 712 644 - - 1110 - 208p 244p 353p 525p - 729p 708p 753p 805p - 1020p - | 49.5 Monroe {+}
+- - - - - - - - - f358p - - p p - - - - - | 52.3 Oxford
+●237 725 654 - - - 151p 218p z254p 405p 534p - 738p 720p 802p 815p - 1029p - | 55.3 Chester
+244 732 702 - 1035 - 200p 226p 303p 414p 542p 556p 745p 728p 811p 824p 950p 1037p - | 59.7 Goshen {+}
+- 740 f707 - - - - - ◈ 419p 547p - - - - - - - - | 63.7 New Hampton
+305 805 725 - 1046 - 215p 240p 318p 429p 555p 609p 756p 739p 825p 838p 1001p 1050p g149 | 67.1 Middletown {+}
+- 815 f733 - - - - - - 436p 604p - 806p 746p - - - - - | 71.0 Howells
+- 830 745 - - - - - ⊙ 445p 611p - 813p 754p - - - 1103p - | 75.7 Otisville
+- f838 f753 - - - - - - - - - - - - - - - - | 80.7 Graham
+350 850 805 - 1116 - - - 354p 505p 630p 645p 833p 815p - - 1033p 1123p 220 | 88.2 arrive Port Jervis {+}
+
+[note] For additional trains between New York and Suffern, see Tables 27, 29 and 33.
+[note] For Through New York-Chicago Schedules, see Table 1.
+[note] MISPRINT? Train 9 is headed "A M" and its figures (12 50 to 3 54) are in the bold PM type, with "P M" at the foot; PM is taken.
+
+[table 3] Port Jervis-Middletown-Goshen-New York
+date: 1948-03-14
+clock: Eastern Standard
+cols: 10 50 52 204 6 700 56 58 58 30 62 62 70 28 2 708 708 64 8 68
+days: - ◗▲ ◗▲ ◗ - ◗ ▲ - - - ▲ - △◗ - - - - ▲ ◗ -
+name 10 = Southern Tier Express
+name 6 = The Lake Cities
+kind 6 = Diesel Powered
+note 6 = Via Bergen Short Cut.
+name 56 = The Tuxedo
+name 2 = The Erie Limited
+kind 2 = Diesel Powered
+name 8 = Atlantic Express
+kind 8 = Diesel Powered
+note 8 = Via Bergen Short Cut.
+*320 - ♮515 ♯515 *557 §610 †700 h757 §757 *1020 ♮225p - - *430p *458p §635p h635p †653p *908p - | leave Port Jervis
+- - - - - - - - - - - - - - - - - - - - | Graham
+- - 533 533 - - 720 816 816 1040 245p - - v452p - 656p 656p 712p - - | Otisville
+- - - - - - 726 822 822 f1047 f253p - - - - 703p 703p - - - | Howells
+402 - 629 629 b626 650 733 831 831 1058 310p k310p §425p 506p 527p 714p 714p 728p 940p *1040p | Middletown
+- - 634 634 - - 738 836 836 Ψ m - - - - - - - - p | New Hampton
+- - 641 641 - 700 744 842 842 1109 322p 322p 436p 517p 537p 726p 726p 739p - 1050p | Goshen
+- - 648 648 - 707 751 849 849 1117 330p 330p 444p 524p - 734p 734p 747p - 1057p | Chester
+- - 652 f652 - - - - - - - - - - - - - - - - | Oxford
+- ♮626 700 700 - 716 800 858 858 1127 340p 340p 455p 534p - 744p 744p 756p - 1107p | Monroe
+- 630 708 708 - 721 805 905 905 1132 348p 348p 500p - - 752p 752p 802p - 1112p | Harriman
+- f634 - f712 - - 810 - - - - - 506p - - 756p 756p - - - | Arden
+- 638 716 716 - - 814 - - - f355p f355p 512p - - 800p 800p - - 1120p | Southfields
+- 644 722 722 - - 820 916 916 1144 401p 401p 519p - - 806p 806p 813p - 1127p | Tuxedo
+- 648 727 727 - - 825 921 921 - 406p 406p 524p - - 811p 811p - - 1132p | Sloatsburg
+- - - - - - - - - - - - - - - - - - - - | Ramapo
+- 652 732 732 - - - - - - - - - - - - - - - - | Hillburn
+- 704 735 735 - 741 831 927 927 1153 413p 413p - - a611p 818p 818p 826p - 1140p | Suffern
+- 707 738 738 - - 834 - 928 - - - - - - - 820p - - - | Mahwah
+- 714 - 744 - 748 839 - 932 1200p 420p 420p - - - 826p 826p 833p - 1147p | Ramsey
+- 717 - 747 - 751 - - 934 1203p - - - - - - 829p 836p - 1150p | Allendale
+- 720 - - - - - 942 942 - 425p 425p 545p - - - 832p 840p - 1153p | Waldwick
+- 723 751 753 - - - - 944 - 428p 428p - - - - - - - - | Hohokus
+- 726 - 756 y723 758 847 946 946 1210p 431p 431p 550p p p624p 837p 837p 845p a1040p 1157p | Ridgewood
+⊡ ⊡ ⊡ ⊡ i750 ⊡ ⊡ 955 955 1220p 441p 441p ⊡ p p632p 847p 847p 855p - 1209 | Paterson
+- - - - i801 - - 1003 1003 1228p 452p 452p - p a640p 855p 855p 903p - 1220 | Passaic
+- - - - i810 - - 1011 1011 1235p 500p 500p 610p - - 902p 902p 910p - 1227 | Rutherford-East Rutherford
+530 758 822 828 755 830 914 1025 1035 1250p 515p 515p 625p 652p 700p 917p 930p 925p 1110p 1242 | Jersey City
+554 811 834 840 811 844 927 1044 1054 104p 533p 533p 639p 714p 714p 939p 944p 939p 1124p 1254 | New York (Chambers St. Ferry)
+---
+<< Motor Coach (see Note ◆)
+746 - - - 821 - - - - - - - - - 721p - - - 1131p - | 8th Ave. at W. 32d St.
+748 - - - 823 - - - - - - - - - 723p - - - 1133p - | 8th Ave. at W. 42d St.
+755 - - - 830 - - - - - - - - - 730p - - - 1140p - | Rockefeller Center Term.
+>>
+= New York. arrive
+
+[note] Holidays: The term "holidays" in this time-table refers to the observance of New Year's Day, Lincoln's Birthday, Washington's Birthday, Memorial Day, Independence Day, Labor Day, Columbus Day, Election Day (November 2), Thanksgiving Day and Christmas Day.
+[skipped] Erie emblem; empty columns

@@ -1,0 +1,186 @@
+format: 2
+page: rail_0129
+printed: 119
+kind: timetable
+company: The New York, New Haven and Hartford Railroad Co.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+a = Stops Saturday only
+b = Runs February 22 only.
+c = By connecting train.
+d = Leaves from or arrives at Green.
+e = Runs February 23 only.
+f = Stops on signal or on notice to conductor.
+i = Daily, except Saturday and Sunday.
+j = By connecting train to or from Bridgeport.
+k = Saturday only.
+n = Leaves from or arrives at Center Square.
+s = Stops Sunday only.
+t = Daily, except Sunday; will wait 15 minutes for train from Bridgeport.
+u = Stops only to take passengers; no checked baggage service on this train.
+v = Saturday only; will wait 10 minutes for train from Bridgeport.
+z = By connecting train; no checked baggage service on this train.
+■ = No checked baggage service on this train.
+◆ = Through coach from New York to Waterbury on Friday only.
+♯ = Will not run November 27, December 25, January 1 or February 23.
+) (crescent) = Also runs November 27, December 25, January 1 and February 23.
+♮ = Also runs February 23.
+□ = Will not run February 23.
+Ψ = Will not run February 22.
+√ = Also runs February 23.
+: (two dots) = Runs November 27, December 25 and January 1 only.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Eastern Standard time.
+[note] NOTE ▲—Stops of outbound trains at 125th Street Station, New York, are to take passengers only; of inbound trains to leave only.
+
+[table 15] New York-Bridgeport-Waterbury-New Britain-Hartford
+at: 0.09 0.17 0.50 0.395
+date: 1948-02
+clock: Eastern
+reads: down
+cols: | 444 446 152 72-458-136 386-472 396-474 154
+| ^ | . . ■ ■ ■ ■ ■
+| ^ | . . . . ◆ . .
+| ^ (Eastern time.) LEAVE | . . AM †PM iPM kPM PM
+| New York {rail-auto} | . . . . . . .
+| 0 Grand Cent. Term. {+} | . . §810 c130p c602p c602p §735p
+| 125th St. (See Note ▲) {+} | . . 820 c140p c612p c612p 744p
+| 33.1 Stamford {+} | . . - c218p c650p c655p -
+| 55.6 Bridgeport {+ rail-auto} arr. | . . 921 c254p c730p c740p 844p
+| 55.6 Bridgeport lve. | . . §928 c305p 735p 745p §851p
+| 69.5 Derby-Shelton {+} | . . 949 c326p 756p 806p 912p
+| 71.1 Ansonia {+} | . . 953 c330p 800p 810p 916p
+| 75.0 Seymour | . . 1001 c337p 807p 817p 924p
+| 82.5 Naugatuck | . . 1015 c350p 820p 830p 938p
+| 87.5 Waterbury {+ rail-auto} arr. | AM AM 1025 c400p 830p 840p 948p
+| 87.5 Waterbury lve. | †650 †755 1035 †455p i840p k850p 955p
+| 96.3 Terryville | 705 810 - 508p 854p 904p -
+| 100.7 Bristol | 712 817 1054 514p 903p 913p 1014p
+| 103.1 Forestville | 718 821 1058 523p 909p 919p 1018p
+| 104.8 Plainville {+} | 723 826 1102 529p 915p 925p 1023p
+| 109.5 New Britain {+} | 732 835 1112 540p 930p 940p 1031p
+| 113.7 Newington | 740 842 - f549p - - -
+| 114.9 Elmwood | 743 - - 553p - - -
+| 118.5 Hartford {+ rail-auto} | 750 850 1127 558p 945p 955p 1047p
+| ^ ARRIVE | AM AM AM PM PM PM PM
+
+[table 15] Hartford-New Britain-Waterbury-Bridgeport-New York
+at: 0.52 0.19 0.95 0.395
+date: 1948-02
+clock: Eastern
+reads: down
+cols: | 421-153 151 131-445-51 157-15 463-469-81 155
+| ^ | ■ ■ . . ■ ■
+| ^ STATIONS. LEAVE | AM AM PM PM PM PM
+| Hartford | †610 §655 †1225p †332p †520p §802p
+| Elmwood | f617 - - - 527p -
+| Newington | f621 - a1233p - 532p -
+| New Britain | 632 712 1243p 347p 543p 817p
+| Plainville | 644 720 1254p 357p 552p 825p
+| Forestville | 649 724 1259p 402p 558p 830p
+| Bristol | 712 730 109p 412p 607p 834p
+| Terryville | 722 - 116p - 616p -
+| Waterbury arr. | 736 752 130p 434p 630p 855p
+| Waterbury lve. | c800 802 c145p 449p c640p 905p
+| Naugatuck | c809 811 c154p 503p c649p 915p
+| Seymour | c820 822 c205p 515p c700p 927p
+| Ansonia | c827 829 c212p 521p c710p 935p
+| Derby-Shelton | c831 833 c216p 524p c714p 940p
+| Bridgeport arr. | c850 852 c235p 545p c735p 959p
+| Bridgeport lve. | c855 900 c250p c552p c745p 1008p
+| Stamford | - - c322p c621p c812p -
+| 125th St. (See Note ▲) | c951 1000 c400p c700p c849p 1112p
+| Grand Central Term. | c1000 1010 c410p c710p c900p 1122p
+| New York arr. | AM AM PM PM PM PM
+
+[note] (Railroad tickets not accepted on buses between Waterbury and points to Winsted.) (Table 16.)
+[note] MISPRINT? Table 16: the figures 12 00 (d1200, Thomaston) in the first bus column are light although they are noon. At Derby-Shelton the second bus column is smudged (c1221?).
+
+[table 16] New York-Bridgeport-Waterbury-Winsted
+at: 0.09 0.41 0.72 0.63
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | 32-440 186-442 8-450 152-452 Bus Bus Bus 48-448 158 Bus Bus 154-454 Bus
+name 158 = The Naugatuck. (printed sideways beside the column)
+| ^ | . . . ■ . . . . ■ . . ■ .
+| ^ | . . . . . . . . . ◆ . . .
+| ^ (Eastern time.) LEAVE | §AM . †AM AM †AM †AM †PM PM PM iPM kPM PM †PM
+| New York {rail-auto} | . . . . . . . . . . . . .
+| 0 Grand Cent. Term. {+} | c110 . c800 §810 c910 c1030 z130p §410p †423p z602p z602p §735p z800p
+| 125th St. (See Note ▲) | - †AM c810 820 c920 c1040 z140p 420p 434p z612p z612p 745p z810p
+| Pennsylvania Sta. {+} | . c230 . . . j1000 . . . . . j700p .
+| 33.1 Stamford {+} | - - c849 - c958 c1118 z218p 457p - z650p z655p - u848p
+| 41.0 Norwalk and So. Norwalk {rail-auto} | c207 - - - c1008 c1130 z230p 506p - z703p z713p - -
+| 55.6 Bridgeport {rail-auto} arr. | c228 c341 c916 921 c1026 c1155 z254p 525p 534p z730p z740p 844p z916p
+| 55.6 Bridgeport lve. | §245 †355 †920 928 c1033 c1200p c305p §533p 541p c735p c745p §851p c921p
+| 59.0 Stratford | - - 926 - - - - - - c739p c749p - -
+| 69.5 Derby-Shelton | 307 416 943 949 c1053 c1221p? c326p 554p 603p c756p c806p 912p c942p
+| 71.1 Ansonia {+} | 317 422 947 953 c1059 c1225p c330p 558p 607p c800p c810p 916p c946p
+| 75.0 Seymour | 325 435 954 1001 c1107 c1232p c337p 605p 614p c807p c817p 924p c953p
+| 78.5 Beacon Falls | - 441 - - - - - - - - - - -
+| 82.5 Naugatuck | 337 447 1007 1015 c1118 c1245p c350p 618p 627p c820p c830p 938p c1006p
+| 87.5 Waterbury {+ rail-auto} arr. | 346 501 1017 1025 c1133 c1255p c400p 628p 637p c830p c840p 948p c1016p
+| 87.5 Waterbury lve. | 403 517 AM 1035 †1138 †125p †420p 633p 642p t840p v840p 1000p †1155p
+| 95.4 Thomaston {+} | 420 534 . 1050 d1200p d147p d442p 648p 657p d902p d902p 1015p d1217
+| 107.1 Torrington {+} | 440 601 . 1110 n1223p n210p n505p 708p 717p n925p n925p 1035p n1240
+| 116.4 Winsted {+} | 503 618 . 1135 1248p 235p 530p 724p 733p 950p 950p 1050p 105
+| ^ ARRIVE | AM AM . AM PM PM PM PM PM PM PM PM AM
+
+[table 16] Winsted-Waterbury-Bridgeport-New York
+at: 0.09 0.63 0.71 0.81
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | Bus 153 451-151 Bus Bus Bus Bus Bus 159-93 Bus 455-155 467-33 465-45
+name 153 = The Naugatuck. (printed sideways beside the column)
+| ^ | . ■ ■ . . . . . ■ . ■ . ■
+| ^ STATIONS. LEAVE | AM AM AM . AM AM Noon PM PM PM PM PM PM
+| Winsted | †533 †700 §700 . †910 §1021 †1200p †315p §525p †520p §805p k827p i842p
+| Torrington | n558 718 715 †AM 935 n1046 n1225p 340p 541p n545p 820p 846p 907p
+| Thomaston | d621 738 735 d750 d1001 d1109 d1248p d406p 601p d608p 840p 906p 933p
+| Waterbury arr. | 643 753 750 812 1023 1131 110p 428p 616p 630p 855p 921p 948p
+| Waterbury lve. | c647 800 802 c931 c1035 c1135 c145p c449p 619p c640p 905p 932p 959p
+| Naugatuck | c656 809 811 c940 c1044 c1144 c154p c503p 628p c649p 915p 946p 1014p
+| Beacon Falls | f703 - - - - - - - - - - 953p 1024p
+| Seymour | c709 820 822 c951 c1055 c1155 c205p c515p 640p c700p 927p 959p 1033p
+| Ansonia | c717 827 829 c958 c1102 c1202p c212p c521p 649p c710p 935p 1006p 1045p
+| Derby-Shelton | c721 831 833 c1002 c1106 c1206p c216p c524p 654p c714p 940p 1014p 1100p
+| Stratford | c738 - - - - - - c540p - c729p - - -
+| Bridgeport arr. | c745 850 852 c1021 c1125 c1225p c235p c545p 714p c735p 959p 1035p 1120p
+| Bridgeport lve. | ♯750 855 900 c1026 c1133 c1233p c250p c552p c725p z745p 1008p c1051p c1125p
+| Norwalk and South Norwalk | ♯817 - - c1047 - c1258p c312p c611p - z802p - c1111p -
+| Stamford | a827 - - c1057 c1158 c111p c322p c621p - z812p - c1121p c1152p
+| Pennsylvania Station | . . . . . j210p . . j905p j905p . . .
+| 125th St. (See Note ▲) | ♯903 951 1000 c1134 c1234p c149p c400p c700p 825p z849p 1112p c1159p c1229
+| Grand Central Term. | ♯914 1000 1010 c1145 c1245p c200p c410p c710p 835p z900p 1122p c1210 c1240
+| New York arr. | AM AM AM AM PM PM PM PM PM PM PM AM AM
+
+[table 17] Berlin to New Britain
+at: 0.09 0.82 0.95 0.89
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus
+= (Highway Motor Coach; railroad tickets accepted.)
+| ^ LEAVE | AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| Berlin (E.T.) | †742 *849 *955 *1101 *1131 *101p §201p †206p *246p *401p §456p †502p *553p †625p §631p †740p §742p †823p §834p †940p b940p e949p §949p †1027p §1030p †1056p
+| New Britain | 752 859 1005 1111 1141 111p 211p 216p 256p 411p 506p 512p 603p 635p 641p 750p 752p 833p 844p 950p 950p 959p 959p 1037p 1040p 1106p
+| ^ ARRIVE | AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+
+[table 17] New Britain to Berlin
+at: 0.09 0.91 0.95 0.975
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus
+| ^ LEAVE | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM §PM
+| New Britain | †704 †800 §802 †902 §916 *1001 *1114 §1223p †1227p *132p *225p *316p *413p †451p *514p §606p †611p *724p †810p §816p †952p 1008p
+| Berlin | 714 810 812 912 926 1011 1124 1233p 1237p 142p 235p 326p 423p 501p 524p 616p 621p 734p 820p 826p 1002p 1018p
+| ^ ARRIVE | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM

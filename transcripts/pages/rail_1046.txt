@@ -1,0 +1,293 @@
+format: 2
+page: rail_1046
+printed: 1036
+kind: timetable
+company: Burlington Lines
+text: The Pioneer Zephyr-America's First Diesel-Powered Streamline Train
+text: Chicago, Burlington & Quincy Railroad Company
+text: Burlington Route. Everywhere West
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = This train makes regular stop
+b = Burlington bus leaves from and arrives at Union Bus Depot
+c = Revenue passengers handled by taxicab between Sterling depot and Rock Falls
+f = Flag stop
+h = Monday, Wednesday and Friday
+v = Tuesday, Thursday and Saturday
+● = Motor car
+♮ = Mixed train
+Ψ (trident) = Will not run holidays
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+◆ = Note ◆: Consult agent for time
+
+[note] Standard - Central time.
+
+[table 37] ALBIA AND DES MOINES
+at: 0.11 0.175 0.57 0.39
+date: 1947-12-07
+clock: Central
+cols: 179 27 | 178 28
+*1245p{PM} *1000p{PM} | lv Chicago (C. T.) {+ rail-auto} ar | *815p{PM} *700{AM}
+---
+*845{AM} *1130p{PM} | lv St. Louis (C. T.) {+ rail-auto} ar | *1010p{PM} *143p{PM}
+---
+b1020{AM} *745p{PM} | lve Peoria {+} arr | b945p{PM} *715{AM}
+---
+*530p{PM} *845{AM} | lve Ottumwa {+} arr | *1125{AM} *905p{PM}
+---
+*620p{PM} *940{AM} | 0 lve Albia {+ ♁} arr | 1038{AM} 815p{PM}
+634p{»} 956{»} | 10 Lovilia {♁} | 1020{»} 756p{»}
+639p{»} 1001{»} | 12 Hamilton {♁} | 1015{»} f751p{»}
+644p{»} 1008{»} | 14 Bussey {+ ♁} | 1008{»} 746p{»}
+658p{»} 1020{»} | 19 Tracy {♁} | 958{»} 737p{»}
+705p{»} 1027{»} | 23 Harvey {♁} | 948{»} 729p{»}
+f718p{»} f1038{»} | 29 Flagler | f938{»} f718p{»}
+728p{»} 1053{»} | 33 Knoxville {+ ♁} | 930{»} 710p{»}
+f736p{»} f1103{»} | 37 Donnelley | f918{»} f700p{»}
+748p{»} 1116{»} | 43 Pleasantville {+ ♁} | 907{»} 650p{»}
+758p{»} 1129{»} | 49 Swan {♁} | 856{»} 639p{»}
+f806p{»} f1138{»} | 54 Ford {♁} | f848{»} f632p{»}
+f813p{»} f1145{AM} | 57 Clarkson {♁} | f842{»} f626p{»}
+835p{»} 1210p{PM} | 68 East Des Moines | 820{»} 605p{»}
+840p{PM} 1215p{PM} | 68 Des Moines {+ ♁ rail-auto} | *815{AM} *600p{PM}
+. . | ^ ARRIVE] (C. T.) [LEAVE | . .
+
+[table 38] DES MOINES AND OSCEOLA
+at: 0.11 0.39 0.57 0.555
+date: 1947-12
+clock: Central
+cols: Bus 37 Bus@2 Bus@3 35 | 36 Bus@4 Bus@5 38 Bus@6
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6 = bus
+note 37,35,36,38 = Line out of service.
+note Bus,Bus@2,Bus@3,Bus@4,Bus@5 rows Norwalk to Truro = Operates via Indianola.
+PM . PM *AM . | ^ LEAVE] [ARRIVE | . Noon PM . PM
+*440p . *100p 1030 . | 0 Des Moines {+ ♁ rail-auto} | . 1200p 429p . 1030p
+. . . . . | 4 Burch | . . . . .
+- . - - . | 11 Norwalk {♁} | . - - . .
+- . - - . | 17 Prole | . - - . .
+- . - - . | 20 Martensdale | . - - . .
+- . - - . | 22 Wick | . - - . .
+- . - - . | 25 St. Marys | . - - . .
+- . - - . | 29 St. Charles {♁} | . - - . .
+- . - - . | 36 Truro {♁} | . - - . .
+. . . . . | 46 New Virginia {♁} | . . . . .
+. . . . . | 50 Jamison {♁} | . . . . .
+550p . 220p 1144 . | 57 Osceola {+ ♁} | . *1050 *315p . *915p
+PM . PM AM . | ^ ARRIVE] [LEAVE | . AM PM . PM
+[note] Table 38: the Bus columns have dots at Burch, New Virginia and Jamison above and below the words Operates via Indianola; the last right-hand Bus column has dots at every station between Des Moines and Osceola.
+
+[table 39] BURLINGTON AND WASHINGTON
+at: 0.11 0.555 0.45 0.715
+date: 1947-12-07
+clock: Central
+cols: Ψ23 | Ψ22
+kind Ψ23,Ψ22 = mixed
+‡1130p{PM} | lve St. Louis {+} arr | 1010p{PM}
+---
+‡1000p{PM} | lve Chicago (C. T.) {+} arr | 815p{PM}
+---
+†720{AM} | 0 lve Burlington {+ ♁} arr | 255p{PM}
+f755{»} | 9 Latty | f225p{»}
+f802{»} | 12 Sperry | f220p{»}
+825{»} | 15 Mediapolis {+ ♁} | 210p{»}
+840{»} | 21 Roscoe | 130p{»}
+850{»} | 24 Yarmouth {♁} | 115p{»}
+905{»} | 28 Mt. Union {♁} | 100p{»}
+945{»} | 34 Winfield {+ ♁} | 1235p{»}
+1000{»} | 40 Wyman {♁} | 1215p{»}
+1015{»} | 44 Crawfordsville {♁} | 1201p{PM}
+1025{»} | 47 Havre | 1145{AM}
+1045{AM} | 50 arr Washington {+ ♁} lve | †1130{AM}
+
+[table 40] HASTINGS AND CARSON
+at: 0.11 0.715 0.45 0.775
+date: 1947-12-07
+clock: Central
+cols: Ψ♮85 | Ψ♮86
+kind Ψ♮85,Ψ♮86 = mixed
+v1130{AM} | 0 lve Hastings (C. T.) {+ ♁} arr | 200p{PM}
+1205p{PM} | 9 Henderson {♁} | 135p{»}
+1225p{»} | 13 Macedonia {♁} | 120p{»}
+1245p{PM} | 16 arr Carson {+ ♁} lve | v105p{PM}
+
+[table 41] HASTINGS AND SIDNEY
+at: 0.11 0.775 0.45 0.83
+date: 1947-12-07
+clock: Central
+cols: Ψ♮82 | Ψ♮83
+kind Ψ♮82,Ψ♮83 = mixed
+h950{AM} | 0 lve Hastings {+ ♁} arr | 1220p{PM}
+1025{»} | 11 Randolph {♁} | 1155{AM}
+f1045{»} | 17 Anderson {♁} | f1135{»}
+1100{AM} | 21 arr Sidney {+ ♁} lve | h1120{AM}
+
+[table 42] CHARITON AND INDIANOLA
+at: 0.11 0.83 0.45 0.915
+date: 1947-12-07
+clock: Central
+cols: Ψ65 | Ψ66
+kind Ψ65,Ψ66 = mixed
+†730{AM} | 0 lve Chariton {+ ♁} arr | 1110{AM}
+f750{»} | 7 Oakley | f1050{»}
+810{»} | 14 Lacona {♁} | 1025{»}
+840{»} | 22 Milo {♁} | 1000{»}
+f | 28 Ackworth {♁} | f
+910{AM} | 33 arr Indianola {+ ♁} lve | †930{AM}
+
+[table 43] RED OAK AND GRISWOLD
+at: 0.11 0.915 0.45 0.96
+date: 1947-12-07
+clock: Central
+cols: Ψ♮93 | Ψ♮94
+kind Ψ♮93,Ψ♮94 = mixed
+†1215p{PM} | 0 lve Red Oak {+ ♁} arr | 315p{PM}
+120p{»} | 13 Elliott {♁} | 230p{»}
+145p{PM} | 19 arr Griswold {+ ♁} lve | †205p{PM}
+
+[table 44] FORT MADISON AND BIRMINGHAM
+at: 0.57 0.17 0.96 0.32
+date: 1947-12-07
+clock: Central
+cols: Ψ97 | Ψ98
+kind Ψ97,Ψ98 = mixed
+. | ^ LEAVE] [ARRIVE | .
+†815{AM} | 0 Fort Madison {+ ♁} | 305p{PM}
+845{»} | 6 Sawyer | 235p{»}
+910{»} | 11 West Point {♁} | 215p{»}
+930{AM} | 17 Pilot Grove {♁} | 145p{PM}
+---
+. | 23 Salem {♁} | 1250p{PM}
+. | 25 Houghton | 1230p{»}
+. | 30 Hamill {♁} | †1220p{PM}
+---
+f | 39 Cottonwood | f
+1000{AM} | 44 Hillsboro {♁} | 1205p{PM}
+1025{»} | 53 Stockport {♁} | 1125{AM}
+1050{AM} | 57 Birmingham {♁} | †1100{AM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table 46] RED OAK-SHENANDOAH-HAMBURG
+at: 0.57 0.32 0.96 0.435
+date: 1947-12-07
+clock: Central
+cols: 103 101 | 104 102
+kind 103,101,104,102 = mixed
+note 104 rows Red Oak to Essex = See Note ◆
+PM AM | ^ LEAVE] [ARRIVE | . PM
+†130p †645 | 0 Red Oak {+ ♁} | - 655p
+146p 658 | 7 Coburg {♁} | - 640p
+200p 710 | 13 Essex {+ ♁} | - 630p
+220p 725 | 19 Shenandoah {+ ♁} | 1030 615p
+235p 738 | 25 Farragut {♁} | 945 535p
+250p 748 | 30 Riverton {♁} | 930 520p
+315p 805 | 39 Hamburg {+ ♁} | †915 †500p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 47] NEBRASKA CITY AND LINCOLN
+at: 0.57 0.435 0.96 0.555
+date: 1947-12
+clock: Central
+cols: Bus Bus@2 | Bus@3 Bus@4
+kind Bus,Bus@2,Bus@3,Bus@4 = bus
+PM AM | ^ LVE.] (Cent. time.) [ARR. | PM PM
+*654p *805 | 0 Nebraska City {+ ♁} | 149p 709p
+709p f | 10 Dunbar {♁} | 134p 654p
+722p 825 | 22 Syracuse {+ ♁} | 121p 642p
+f f | 27 Unadilla {♁} | f f
+745p 845 | 33 Palmyra {♁} | 1259p 619p
+757p 900 | 40 Bennet {♁} | 1247p 607p
+f f | 47 Cheneys {♁} | f f
+. . | 54 Lancaster | . .
+823p 940 | 57 Lincoln {+ ♁} | *1220p *540p
+PM AM | ^ ARRIVE] [LEAVE | PM PM
+
+[table 48] OMAHA AND PRAGUE, VIA OREAPOLIS
+at: 0.45 0.555 0.66 0.80
+date: 1947-12-07
+clock: Central
+cols: - | -
+note #1,#2 rows Omaha to Ashland = Local Freight Trains will carry passengers. Consult agent for time.
+. | ^ LEAVE] [ARRIVE | .
+. | 0 Omaha {+ ♁} | .
+. | 2 Gibson {♁} | .
+. | 9 Bellevue {♁} | .
+. | 15 La Platte {♁} | .
+. | 17 Oreapolis {♁} | .
+. | 22 Cullom | .
+. | 27 Cedar Creek {♁} | .
+. | 31 Louisville {+ ♁} | .
+. | 36 South Bend {♁} | .
+. | 43 Ashland {+} | .
+---
+. | 49 Memphis {♁} | .
+. | 56 Ithaca {♁} | .
+. | 62 Wahoo {+ ♁} | .
+. | 69 Malmo {♁} | .
+. | 74 Prague {♁} | .
+. | ^ ARRIVE] [LEAVE | .
+
+[table 50] LINCOLN AND COLUMBUS
+at: 0.45 0.80 0.66 0.92
+date: 1947-12-07
+clock: Central
+cols: ●121 | ●120
+kind ●121,●120 = motor car
+PM | ^ (Central time.) | AM
+†330p | 0 lve Lincoln {+ ♁} arr | 1025
+f341p | 6 Woodlawn | f1012
+351p | 11 Malcolm {♁} | 1001
+407p | 18 Garland {♁} | 947
+422p | 26 Seward {+ ♁} | 932
+434p | 32 Staplehurst {♁} | 917
+448p | 39 Ulysses {♁} | 903
+503p | 47 Garrison {♁} | 847
+515p | 53 David City {+ ♁} | 834
+533p | 61 Bellwood {♁} | 814
+555p | 71 Columbus {+ ♁} | †755
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 49] EARLVILLE-SHABBONA-STERLING-BARSTOW
+at: 0.66 0.56 0.96 0.80
+date: 1947-12-07
+clock: Central
+cols: 92 93 | 94 93@2
+kind 92,93,94,93@2 = mixed
+note 92 = Mixed.
+note 93@2 = Mixed.
+note 93 rows Lyndon to Denrock = 80 Mix (the train from Denrock to Barstow in this column is No. 80)
+note 94 rows Lyndon to Denrock = 81 Mix (the train from Barstow to Denrock in this column is No. 81)
+. AM | ^ LEAVE] (C. T.) [ARRIVE | . .
+. h930 | Chicago {+} | . .
+. 1021 | lve Aurora {+ ♁} lve | Mix. .
+. 1109 | arr Earlville lve | AM .
+---
+. h1250p | 0 lve Earlville {+ ♁} arr | 1020 .
+. 115p | 8 Paw Paw {♁} | 945 .
+. 140p | 14 Compton | 930 .
+. 200p | 17 West Brooklyn {♁} | 916 .
+. 215p | 22 Shaws | 855 .
+. 250p | 27 Amboy {♁} | 840 .
+. 340p | 39 Harmon {♁} | 755 .
+. 400p | 47 Rock Falls | 730 .
+PM c415p | 48 arr Sterling {+ ♁} lve | c715 AM
+†630p PM | 48 lve Sterling arr | vAM 300
+645p . | 53 Agnew | . 245
+710p [80] | 61 Lyndon | [81] 215
+730p Mix | 64 arr Denrock {♁} lve | Mix ¶200
+PM *845p | 64 lve Denrock arr | 130 AM
+. f901p | 70 Erie {+ ♁} | f1250 .
+. f913p | 76 Hillsdale {♁} | f1235 .
+. f925p | 81 Joslin {♁} | f1222 .
+. 1010p | 89 Barstow {♁} | *1205 .
+. PM | ^ ARRIVE] [LEAVE | AM .
+[note] Table 49: a double rule crosses columns 93 and 94 between the Sterling and Agnew rows, above the numbers 80 and 81.
+
+[skipped] emblems of the heading

@@ -1,0 +1,142 @@
+page: rail_0157
+printed: 147
+kind: timetable
+company: Delaware, Lackawanna & Western Railroad
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Saturday arrives Hoboken 8 30 a.m., Christopher St. 8 45 a.m., Barclay St. 8 45 a.m.
+b = On Saturday arrives 2 minutes earlier.
+c = Stops regularly to receive passengers.
+e = On Saturday arrives 21 minutes later.
+f = Flag stop on signal or notice to conductor.
+k = Saturday only.
+o = Stops to discharge passengers.
+t = Daily, except Saturday and Sunday.
+z = Stops Saturday only.
+♮ = No ferry service.
+☽ = Sundays and major holidays. (See Note ⊡)
++ = Coupon stations.
+♁ = Telegraph stations.
+▲ = See Ferry Notice, Note ▲.
+⊡ = See Note ⊡ (holidays).
+
+[table 12] Ithaca Branch
+date: 1948-01-11
+clock: Eastern Standard
+cols: 3 15 | 6
+kind 3 rows Owego bus to Ithaca = bus
+note 3 rows Owego to Ithaca = Bus.
+note 15 rows Owego to Ithaca = Bus.
+note 6 rows Ithaca to Owego = Bus.
+== lv down, ar up: New York
+<< Hudson Tubes
+*1000 *1240 | New York (33d St. & 6th Ave.) | 635p
+1007 1247 | New York (Cortlandt St.) | 632p
+>>
+1000 1215 | New York (Barclay Street) | 640p
+1010 1230 | New York (Christopher Street) | 634p
+1030 105 | 1.0 Hoboken {+} | 615p
+c1044 - | 8.8 Newark {+} | o601p
+c1051 - | 11.6 Brick Church {+ ♁} | o552p
+c1132 - | 39.1 Dover {+ ♁} | o514p
+---
+- *1145p | lv Philadelphia (Reading Co.) Reading Terminal | -
+---
+*154p 452 | 134.1 lv Scranton {+} | 250p
+305p 705 | 192.7 Binghamton {+} | 136p
+333p 748 | 213.4 ar Owego {+} | *110p
+= Bus. (Eastern time.)
+---
+*345p *840 | 213.4 lv Owego {+ ♁} | 1245p
+355p 850 | 218.8 Catatonk | 1235p
+405p 900 | 224.1 Candor {+ ♁} | 1225p
+415p 910 | 229.4 Willseyville {♁} | 1215p
+435p 930 | 246.3 Ithaca (Bus Terminal) | 1145
+445p 940 | 247.4 ar Ithaca (D.L.&W. Station) {+ ♁} | *1125
+[note] Table 12: columns 3 and 15 are read down, column 6 up.
+[note] All forms of railroad tickets reading via the D. L. & W. R.R. Co. will be honored via the L. D. Dickinson Motor Coach Line between Owego and Ithaca or intermediate stations on the connecting bus schedules shown herein.
+
+[note] Table 13, Richfield Springs Branch (Richfield Junction, Bridgewater, West Winfield, Cedarville, Millers Mills, Young's Crossing, South Columbia, Richfield Springs; 21.8 miles): Freight Service only.
+[note] Table 14, Cincinnatus Branch (Cortland, McGraw, Solon, East Freetown, Cincinnatus; 18.7 miles): Freight Service only.
+
+[note] FERRY NOTICE. Note ▲: All SUBURBAN trains scheduled to leave Hoboken week-days, between the hours of 5 00 p.m. and 6 30 p.m., E.S.T., inclusive, will leave Hoboken Terminal at scheduled time and will not be held for the ferry boats from New York. Boats will run 4 30 p.m. to 6 30 p.m., week-days, on the following schedule:
+[note] FROM NEW YORK. Barclay Street Route, Mondays to Fridays: 4 28, 4 37, 4 45, 4 52, 5 00, 5 07, 5 15, 5 22, 5 30, 5 37, 5 45, 5 50, 6 00, 6 15, 6 28 p.m. Saturdays and Holidays (See Note ⊡): 4 28, 4 45, 5 00, 5 15, 5 30, 5 45, 6 00, 6 15, 6 28 p.m.
+[note] FROM NEW YORK. Christopher Street Route, Mondays to Fridays: 4 32, 4 40, 4 48, 4 57, 5 05, 5 12, 5 20, 5 28, 5 35, 5 42, 5 50, 6 04, 6 12, 6 24 p.m. Saturdays: 4 36, 5 00, 5 24, 5 48, 6 12 p.m. Holidays (See Note ⊡): 4 32, 4 45, 4 56, 5 06, 5 18, 5 32, 5 45, 5 56, 6 06, 6 18 p.m.
+[note] Note ⊡: On the following holidays Sunday train schedules will be operated: New Year's Day, Washington's Birthday, Memorial Day, Independence Day, Labor Day, Thanksgiving Day and Christmas Day. On all other holidays the regular week-day schedules will be in effect.
+
+[table 16] Sussex Branch (See Note ⊡)
+date: 1947-09-28
+clock: Eastern Standard
+cols: 1125 1113 1113@2 1105 1063 1061 1047 1037 1029 1009 | 1022 1024 1028 1050 1108 1120 1128
+§545p - §1245p ♮ ▲ ▲ ▲ k215p †1143 ♮ | lv down, ar up New York (Barclay Street) | a842 907 1142 657p 1125 725p 1040p
+545p - 1236p §400 - - - 212p 1147 †330 | New York (Christopher Street) | a840 910 1135 658p 1146 716p 1055p
+600p - 100p 430 k530p t530p t500p 230p 1200p 405 | 1.0 Hoboken {+} | a822 852 1118 642p 1111 703p 1017p
+753p - 247p 626 720p 653p 626p 410p 155p 651 | 49.0 lv down, ar up Netcong {+} | 651 721 928 500p 926 512p 814p
+810p - 306p 639 735p 706p 640p 423p 210p 717 | 56.2 Andover {+} | 635 704 914 443p 913 453p 759p
+820p §500p 319p 651 746p 717p 650p 433p 226p 739 | 61.1 Newton {+} | †626 †655 904 433p 902 441p 748p
+- f511p - f700 - - - - 235p f748 | 65.7 Lafayette | - - 855 417p 849 429p 737p
+- 522p - 734 - - - - 305p 813 | 70.5 Branchville {+} | - - †843 †405p §835 §405p §725p
+note 1063 rows New York to Christopher Street = See ▲.
+note 1061 rows New York to Christopher Street = See ▲.
+note 1047 rows New York to Christopher Street = See ▲.
+[note] Table 16: the columns left of the names are read down, those right of them up.
+
+[table 17] Gladstone Branch, Electrified Service (See Note ⊡): New York to Gladstone
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 403 405 407 409 411 413 417 419 421 423 425 427 429 431 433 435 437 439 441 805 809 811 813 815
+note 429 rows New York to Barclay Street = See Note ▲ (one line across columns 429 to 437).
+note 431 rows New York to Barclay Street = See Note ▲.
+note 433 rows New York to Barclay Street = See Note ▲.
+note 435 rows New York to Barclay Street = See Note ▲.
+note 437 rows New York to Barclay Street = See Note ▲.
+| New York (Barclay Street) | ♮ †643 †758 †948 †1113 k1230p t1243p k122p †213p †358p k358p t415p ▲ ▲ ▲ ▲ ▲ †743p †943p §1215 §1045 §1245p §545p §845p
+| New York (Christopher Street) | †330 642 752 942 1112 1236p 1246p 124p 212p 348p 348p 422p - - - - - 748p 948p 1205 1036 1236p 545p 845p
+| 1.0 Hoboken {+} | 405 700 815 1005 1130 1247p 100p 139p 230p 415p 415p 435p t517p t517p †553p t617p k617p 800p 1000p 1230 1100 100p 600p 900p
+| 8.8 Newark {+} | 429 713 828 1018 1144 100p 114p 152p 243p 428p 428p 448p 530p 530p 605p 630p 630p 813p 1013p 1243 1113 113p 613p 913p
+| 21.1 Summit {+} | 545 746 900 1050 1220p 118p 150p 215p 313p 448p 452p 509p 547p 550p z624p 650p 655p 841p 1045p 113 1143 143p 643p 943p
+| 22.8 New Providence | f548 749 903 1057 1227p 121p 157p 218p 316p - 455p 512p - 552p 627p 653p 658p 844p 1048p 116 1146 146p 646p 946p
+| 24.4 Murray Hill | 551 752 906 1100 1230p 124p 200p 222p 322p - 458p 515p - 556p 630p 656p 701p 847p 1051p 119 1149 149p 649p 949p
+| 26.8 Berkeley Heights | f555 800 913 1104 1234p 127p 204p 226p 326p - 501p 519p - 600p 634p 700p 705p 851p 1055p 123 1153 153p 653p 953p
+| 28.1 Gillette | f558 f802 915 1107 1237p 130p 207p 228p 328p - 504p 522p - 603p 637p 703p 708p 854p 1058p 126 1156 156p 656p 956p
+| 29.5 Stirling | f600 805 918 1110 1239p 132p 210p 231p 330p - 507p 526p - 605p 639p 705p 710p 856p 1100p 128 1158 158p 658p 958p
+| 31.1 Millington | f603 808 922 1113 1242p 135p 213p 234p 333p - 510p 529p - 608p 642p 708p 713p 859p 1103p 131 1201p 201p 701p 1001p
+| 32.8 Lyons | f606 818 925 1117 1245p 141p 217p 237p 335p - 515p 532p - 611p 645p 711p 716p 902p 1106p 134 1204p 204p 704p 1004p
+| 34.6 Basking Ridge | f609 822 928 1120 1250p 144p 220p 240p 338p 507p 518p 535p 605p 613p 648p 714p 719p 905p 1109p 137 1207p 207p 707p 1007p
+| 35.8 Bernardsville {+} | 613 825 931 1123 1253p 147p 223p 243p 340p 510p 521p 539p 608p 617p 651p 717p 722p 908p 1112p 140 1210p 210p 710p 1010p
+| 38.5 Mine Brook | f617 f829 f935 f1127 f1257p f151p f227p f247p f344p 514p f525p f543p 612p f620p f655p f721p f726p f912p f1116p f144 f1214p f214p f714p f1014p
+| 40.0 Far Hills-Bedminster {+} | 622 832 938 1130 100p 154p 230p 254p 347p 517p 528p 546p 615p f624p 658p 726p 729p 915p 1119p 147 1217p 217p 717p 1017p
+| 42.3 Peapack | f626 836 942 1134 104p 158p 234p 258p 351p 521p 532p 551p 619p f628p 702p 730p 733p 919p 1123p 151 1221p 221p 721p 1021p
+| 43.3 ar Gladstone {+} | 628 838 944 1136 106p 200p 236p 300p 353p 523p 534p 553p 621p 630p 704p 732p 735p 921p 1125p 153 1223p 223p 723p 1023p
+[note] Additional Sunday Trains: Leave New York (Barclay Street ☽) 7 30 a.m., 11 15 p.m., arrive Gladstone 9 23, 1 10 a.m.
+
+[table 17] Gladstone Branch, Electrified Service: Gladstone to New York
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 400 402 404 406 408 410 412 414 416 420 422 424 426 428 430 432 804 806 808 810 812
+| lv Gladstone | †457 †616 †648 t704 †727 †755 †843 †1018 †1148 †118p †248p †357p †448p †748p †948p k1148p §748 §1048 §1248p §443p §844p
+| Peapack | f459 618 650 706 729 757 845 1020 1150 120p 250p 359p 450p 750p 950p f1150p 750 1050 1250p 445p 846p
+| Far Hills-Bedminster | 502 622 654 710 733 802 849 1024 1154 123p 254p 403p 454p 754p 954p 1154p 754 1054 1254p 449p 850p
+| Mine Brook | f505 f625 f657 f713 f737 - f852 f1027 f1157 f126p f257p f405p f457p f757p f957p f1157p f757 f1057 f1257p f452p f853p
+| Bernardsville | 510 629 701 718 741 811 856 1031 1201p 130p 301p 409p 503p 801p 1001p 1201 801 1101 101p 456p 857p
+| Basking Ridge | 512 631 703 720 744 813 858 1033 1203p 134p 303p 411p 507p 803p 1003p f1203 803 1103 103p 458p 859p
+| Lyons | f515 634 706 723 747 - 901 1036 1206p 137p 306p 414p 513p 806p 1006p f1206 806 1106 106p 501p 902p
+| Millington | f518 637 709 726 751 819 904 1039 1209p 139p 309p 416p 518p 809p 1009p f1209 809 1109 109p 504p 905p
+| Stirling | f521 640 712 729 754 - 907 1042 1212p 142p 312p 419p 526p 812p 1012p 1212 812 1112 112p 507p 908p
+| Gillette | f523 642 714 731 756 - 910 1045 1215p 145p 315p 421p 529p 815p 1015p f1215 815 1115 115p 510p 911p
+| Berkeley Heights | f526 645 717 734 800 - 913 1048 1218p 148p 318p 424p 532p 818p 1018p 1218 818 1118 118p 513p 914p
+| Murray Hill | f529 649 721 738 804 - 917 1052 1222p 152p 322p 428p 536p 822p 1022p f1222 822 1122 122p 517p 918p
+| New Providence | f532 652 724 741 807 - 920 1055 1225p 155p 325p 431p 539p 825p 1025p f1225 825 1125 125p 520p 921p
+| Summit | 540 658 728 746 812 z834 930 1100 1230p 200p 336p 436p 542p 831p 1031p 1231 830 1130 140p 523p 931p
+| Newark | 608 724 746 803 828 850 947 1128 1258p 228p 406p 500p 612p 859p 1059p 1259 858 1158 208p 547p 1000p
+| Hoboken | 621 737 800 817 841 902 1001 1141 111p 241p 420p 512p 626p 911p 1111p 111 911 1211p 221p 559p 1012p
+| ar New York (Christopher Street) | 640 752 b817 832 855 920 1017 1200p 132p 255p 440p e525p 646p 934p 1140p 125 946 1234p 242p 616p 1028p
+| ar New York (Barclay Street) | 642 757 819 834 857 917 1017 1157 127p 257p 434p 532p 642p 927p 1142p ♮ 925 1225p 240p 625p 1040p
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[skipped] Lackawanna emblem

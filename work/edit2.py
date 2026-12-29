@@ -1,0 +1,13 @@
+p='tools/transcript.py'; s=open(p,encoding='utf8').read()
+def sub(a,b,k=1):
+    global s; assert s.count(a)==k,(s.count(a),a[:70]); s=s.replace(a,b)
+sub("    G=[[(''.join(d)) for _,d,_ in L] for _,L in S]\n","    G=[[(''.join(d)) for _,d,_ in L] for _,L in S]; loose|={d for g in G for d in g}      # what stands anywhere on the page: the software often puts a figure into the wrong column\n")
+sub("if op=='replace' and z-i<len(got): diff","if op=='replace' and z-i<len(got) and d not in loose: diff")
+sub("if q>.9 and re.fullmatch","if q>.9 and d not in seen_ and re.fullmatch")
+sub("across=h[2].strip().endswith('across')","across=h[2].strip().endswith('across'),each=h[2].strip().endswith('departures')")
+sub("        for h,side,C in columns(t):\n            up=","        for h,side,C in columns(t):\n            if t['each']: continue      # every figure is a trip of its own\n            up=")
+sub("def against(n,P):","def against(n,P):")
+open(p,'w',encoding='utf8',newline='\n').write(s)
+p='transcripts/FORMAT.md'; s=open(p,encoding='utf8').read()
+sub("- **A single train printed as a list**","- **Lists of departures** (figures under a town or a direction, each one a bus or train of its own, none belonging to the figure below it): head the table `[table 2420 departures] ...`. The columns and rows as printed; only the clock of a column says nothing about one trip.\n- **A single train printed as a list**")
+open(p,'w',encoding='utf8',newline='\n').write(s)

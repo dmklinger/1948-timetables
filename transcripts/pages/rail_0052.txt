@@ -1,0 +1,158 @@
+format: 2
+page: rail_0052
+printed: 42
+kind: air
+company: Northeast Airlines
+text: General Offices - Logan International Airport, Boston 28, Mass.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+f = Flag stop.
+Ψ = Daily, except Saturday and Sunday.
+♮ = Arriving time.
+□ = 4-Engine Douglas Skymasters between Boston and New York.
+
+[note] A.T. - Atlantic time. E.T. - Eastern time.
+[note] EQUIPMENT. DC-3's operated on all flights, except as indicated. □ 4-Engine Douglas Skymasters between Boston and New York. Stewardess Service - All flights.
+
+[table NE-1] BOSTON-NEW BEDFORD-PROVIDENCE-WORCESTER-NEW YORK-NEWARK
+at: 0.11 0.14 0.70 0.25
+date: 1948-03-01
+clock: Eastern
+cols: 49 39 801 803 805 51 73 807 809 43 811 53 815 15
+days: Dly_ExSu Dly_ExSu Daily Daily Daily Daily Daily Daily Daily Daily Daily Daily Daily Daily
+note 801,803,805,807,809,811,815 = □ printed before the flight number: 4-Engine Douglas Skymasters between Boston and New York
+AM AM AM AM PM . PM PM PM . PM . PM PM | ^ [LVE.
+700 710 830 1030 1230p . 115p 230p 430p PM 630p . 830p 1030p | Boston
+. 750 . . . . 305p . . 550p . . . . | lv New Bedford-Fall River
+. 815 . . . PM 327p . . 612p . PM . . | lv Providence
+745 . . . . 135p . . . . . 735p . . | lv Worcester
+845 924 945 1145 145p 235p 436p 345p 545p 721p 745p 835p 945p 1150p | ar New York La Guardia; Newark {one line of times}
+AM AM AM AM PM PM PM PM PM PM PM PM PM PM | ^
+
+[table NE-2] NEWARK-NEW YORK-WORCESTER-PROVIDENCE-NEW BEDFORD-BOSTON
+at: 0.11 0.255 0.70 0.36
+date: 1948-03-01
+clock: Eastern
+cols: 52 802 72 806 54 808 810 42 812 56 814 44 816 128
+days: Dly_ExSu Daily Daily Daily Daily Daily Daily Daily Daily Daily Daily Dly_ExSat Daily Daily
+note 802,806,808,810,812,814,816 = □ printed before the flight number: 4-Engine Douglas Skymasters between Boston and New York
+AM AM AM AM Noon PM PM PM PM PM PM PM PM PM | ^
+800 830 920 1030 1200p 1230p 230p 400p 430p 600p 630p 805p 830p 1030p | lv New York Newark; La Guardia {one line of times}
+907 . . . ♮100p . . . . ♮700p . . . . | lv Worcester
+. . 1031 . PM . . 511p . PM . 916p . . | lv Providence
+. . 1053 . . . . ♮526p . . . 941p . . | lv New Bedford-Fall River
+927 945 1236p 1145 . 145p 345p PM 545p . 745p 1016p 945p 1145p | Boston
+AM AM PM AM . PM PM . PM . PM PM PM PM | ^ [ARRIVE
+
+[table NE-3] BOSTON-PORTLAND-BANGOR-PRESQUE ISLE-MONCTON
+at: 0.11 0.365 0.64 0.56
+date: 1948-03-01
+clock: Eastern; Moncton Atlantic
+cols: 6 2 20 16 4
+days: Daily - Daily Dly_ExSat Daily
+note 2 = No days printed over this column
+*1000 1200p 200p 600p 800p | lv Boston (E.T.)
+. . 215p . . | ar Lawrence
+. . 220p . . | lv Lawrence
+. . 235p . . | ar Portsmouth
+. . 240p . . | lv Portsmouth
+1043 1243p 302p 643p 843p | ar Portland
+1053 1253p 309p 653p 853p | lv Portland
+1109 . 325p . 909p | ar Auburn-Lewiston {one line of times}
+1116 . 332p . 916p | lv Auburn-Lewiston {one line of times}
+1132 . 348p 719p . | ar Augusta
+1139 . . 726p . | lv Augusta
+. . . 740p . | ar Waterville
+. . . 747p . | lv Waterville
+*1207p 142p . 809p 958p | ar Bangor
+Ψ1230p . . . 1015p | lv Bangor
+. . . . 1102p | ar Houlton
+. . . . 1109p | lv Houlton
+. . . . 1130p | ar Presque Isle
+Ψ255p . . . . | ar Moncton (A.T.)
+
+[table NE-4] MONCTON-PRESQUE ISLE-BANGOR-PORTLAND-BOSTON
+at: 0.11 0.565 0.64 0.755
+date: 1948-03-01
+clock: Eastern; Moncton Atlantic
+cols: 29 3 1 25 5
+days: Dly_ExSun Daily Daily Daily -
+note 5 = No days printed over this column
+. . . . Ψ505p | lv Moncton (A.T.)
+. 845 . . . | lv Presque Isle (E.T.)
+. 906 . . . | ar Houlton
+. 913 . . . | lv Houlton
+. 1000 . . Ψ535p | ar Bangor
+750 1015 230p . *605p | lv Bangor
+812 . . . . | ar Waterville
+819 . . . . | lv Waterville
+. 1043 . . 633p | ar Augusta
+. 1050 . 415p 640p | lv Augusta
+851 . . 431p 656p | ar Auburn-Lewiston {one line of times}
+858 . . 438p 703p | lv Auburn-Lewiston {one line of times}
+914 1116 319p 454p 719p | ar Portland
+924 1126 326p 504p 729p | lv Portland
+. . . 526p . | ar Portsmouth
+. . . 533p . | lv Portsmouth
+. . . 548p . | ar Lawrence
+. . . 555p . | lv Lawrence
+1007 1209p 409p 610p *812p | ar Boston
+
+[table NE-5] BOSTON-CONCORD-BURLINGTON-MONTREAL
+at: 0.64 0.365 0.95 0.50
+date: 1948-03-01
+clock: Eastern
+cols: 10 14
+days: Daily Daily
+. . | ^ (E.T.) [LEAVE
+800 400p | Boston
+830 430p | ar Concord
+837 437p | lv Concord
+917 517p | ar Barre-Montpelier
+924 524p | lv Barre-Montpelier
+944 544p | ar Burlington
+1000 600p | lv Burlington
+1035 635p | Montreal
+. . | ^ [ARRIVE
+
+[table NE-6] MONTREAL-BURLINGTON-CONCORD-BOSTON
+at: 0.64 0.505 0.95 0.645
+date: 1948-03-01
+clock: Eastern
+cols: 9 15
+days: Daily Daily
+. . | ^ (E.T.) [LEAVE
+1130 715p | Montreal
+1205p 750p | ar Burlington
+1235p 820p | lv Burlington
+1255p 840p | ar Barre-Montpelier
+1258p 843p | lv Barre-Montpelier
+138p 923p | ar Concord
+141p 926p | lv Concord
+211p 956p | Boston
+. . | ^ [ARRIVE
+
+[table NE-7] BOSTON-HYANNIS-NANTUCKET-OAK BLUFFS-NEW BEDFORD-PROVIDENCE-NEW YORK
+at: 0.11 0.76 0.95 0.92
+date: 1948-03-01
+clock: Eastern
+cols: 73 | 72
+days: Daily | Daily
+. | ^ LEAVE] (E.T.) [ARRIVE | .
+115p | Boston | 1236p
+145p | ar Hyannis lv | 1206p
+152p | lv Hyannis ar | 1159
+210p | ar Nantucket lv | 1141
+217p | lv Nantucket ar | 1134
+235p | ar Oak Bluffs lv | 1116
+242p | lv Oak Bluffs ar | 1109
+258p | ar New Bedford-Fall River lv | 1053
+305p | lv New Bedford-Fall River ar | 1046
+320p | ar Providence lv | 1031
+327p | lv Providence ar | 1024
+436p | New York | 920
+. | ^ ARRIVE] [LEAVE | .

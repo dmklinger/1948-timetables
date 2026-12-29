@@ -1,0 +1,316 @@
+# The stations inside a town that the scan spells badly, or that stood beside the wrong town: town | as it was read | as it is, or - for none | the town it is in, where that is another.
+# build_site.py first writes out St., Ave., Jct. and the like (located.infull), and then looks here. Most are told from their letters and from the other tables of the same company; Jackson Avenue and Frederick Road were looked up in the scan.
+New York, NY | City Fackson Avenue | Jackson Avenue | Jersey City, NJ
+New York, NY | Frederick Road | Frederick Road | Baltimore, MD
+New York, NY | Hudson | Hudson Terminal
+New York, NY | Hudaon 33rd Street & 6th Avenue | Hudson Tubes, 33rd Street & 6th Avenue
+New York, NY | Penn Station | Pennsylvania Station
+New York, NY | Ponnsylvanla Hotel | Pennsylvania Hotel
+New York, NY | Dizie Bus Cen | Dixie Bus Center
+New York, NY | Consolidated Bus Terminal, 203 West 41st Star | Consolidated Bus Terminal, 203 West 41st Street
+New York, NY | 187th & Gr'd. Con | 187th Street & Grand Concourse
+New York, NY | 181st & Amsterdam | 181st Street & Amsterdam Avenue
+New York, NY | 170th Street & Jerome | 170th Street & Jerome Avenue
+New Rochelle, NY | 187th & Grand Concourse | 187th Street & Grand Concourse | New York, NY
+New Rochelle, NY | 187th & G'rd Concourse | 187th Street & Grand Concourse | New York, NY
+New Rochelle, NY | 187th & Gr'd. Con | 187th Street & Grand Concourse | New York, NY
+New Rochelle, NY | Fordham Road & Webster | Fordham Road & Webster Avenue | New York, NY
+Newark, NJ | Journal Square | Journal Square | Jersey City, NJ
+Newark, NJ | Exchange Pl | Exchange Place | Jersey City, NJ
+Newark, NJ | East Ferry Street | Ferry Street
+Newark, NJ | Dixie Bus Depot, 241 West 42 Street | Dixie Bus Center, 241 West 42nd Street | New York, NY
+Bayonne, NJ | Jackson Avenue | Jackson Avenue | Jersey City, NJ
+Bayonne, NJ | East33rd Street | East 33rd Street
+Bayonne, NJ | West8th Street | West 8th Street
+Jersey City, NJ | Pennsylvania Greyhound Terminal | Pennsylvania Greyhound Terminal | New York, NY
+Jersey City, NJ | Capitol Greyhound Terminal | Capitol Greyhound Terminal | New York, NY
+Camden, NJ | Haddon Hts.(sta. ave.) | Haddon Heights, Station Avenue
+Camden, NJ | Us Terminal | Union Bus Terminal
+Somerville, NJ | 1st Avenue Raritan | 1st Avenue, Raritan
+Atlantic City, NJ | Tennessee Avenue | Tennessee Avenue
+Absecon, NJ | Tenn. & Atlantic Avenue | Tennessee & Atlantic Avenues | Atlantic City, NJ
+Norristown, PA | Nist Da Kalh Street | DeKalb Street
+Norristown, PA | Marshall street | Marshall Street
+Reading, PA | Read (Depot) | -
+Reading, PA | R (Depot) | -
+Reading, PA | Franklin Street Staar | Franklin Street
+Philadelphia, PA | 24th and Ohestnut Streets | 24th & Chestnut Streets
+Philadelphia, PA | 2ath&Chestnut Streets | 24th & Chestnut Streets
+Philadelphia, PA | Broad'st. sta., P.r.r | Broad Street Station
+Philadelphia, PA | P.R.r. Road Street | Broad Street Station
+Philadelphia, PA | Greyhound Depot (Bd. & Erie) | Greyhound Depot, Broad & Erie Avenue
+Philadelphia, PA | Broad & Erie | Greyhound Depot, Broad & Erie Avenue
+Philadelphia, PA | Broad & Erie Avenue | Greyhound Depot, Broad & Erie Avenue
+Philadelphia, PA | Read. Terminal, 12th & Mkt | Reading Terminal
+Philadelphia, PA | Reading Terminal, 12th & Mkt | Reading Terminal
+Philadelphia, PA | Reading No. Broad Street | North Broad Street
+Philadelphia, PA | Th Street Terminal | 69th Street Terminal
+Philadelphia, PA | Twenty-second Street | 22nd Street
+Philadelphia, PA | Broad Street | Broad Street / Suburban Station
+Jenkintown, PA | Broad & Olney Avenue | Broad & Olney Avenue | Philadelphia, PA
+Claymont, DE | 2sth & Chestnut Streets | 24th & Chestnut Streets | Philadelphia, PA
+Springfield, PA | 2sth & Chestnut Streets | 24th & Chestnut Streets | Philadelphia, PA
+Baltimore, MD | Penna. Station | Pennsylvania Station
+Pittsburgh, PA | Greyhound Terminal, Lib. at Grant | Greyhound Terminal
+Pittsburgh, PA | Liberty Avenue-Grant Street | Greyhound Terminal
+Pittsburgh, PA | Lib. Avenue at Grant | Greyhound Terminal
+Pittsburgh, PA | Lib. at Grant Streets | Greyhound Terminal
+Pittsburgh, PA | East Liberty P.R.r. Station | East Liberty
+Pittsburgh, PA | East Lib. P. R.R. Depot | East Liberty
+Pittsburgh, PA | Ap.r. R.depot | Pennsylvania Station
+Wilkinsburg, PA | East Liberty, P.r.r.depot | East Liberty | Pittsburgh, PA
+Millvale, PA | Greyhound Terminal | Greyhound Terminal | Pittsburgh, PA
+Etna, PA | Greyhound Terminal | Greyhound Terminal | Pittsburgh, PA
+East Liberty, PA | Greyhound Terminal | Greyhound Terminal | Pittsburgh, PA
+Kearsarge, PA | Erie, Pa. Union Bus Terminal | Union Bus Terminal | Erie, PA
+Bedford, PA | Bedford (Greyhound Post House) | Greyhound Post House
+Schellsburg, PA | Greyhound, Post House | Greyhound Post House
+Refton, PA | Union Bus Depot | -
+Refton, PA | Union Bus Terminal | -
+Edison, NJ | Central Bus Terminal | -
+Holden, ME | Bangor Bus Terminal | Bangor Bus Terminal | Bangor, ME
+East Dover, ME | Union Station | -
+Lowell, MA | Rashua (Union Station) | Union Station | Nashua, NH
+Worcester, MA | R.R.Station | Union Station
+Boston, MA | 60 Park Square | 60 Park Square
+Manchester, NH | Lvb. & M. Terminal | B. & M. Terminal
+Middletown, CT | Midd Ietown(724 Main Street) | 724 Main Street
+Westport, CT | Green's Farms | Greens Farms
+Port Ewen, NY | Trailways Depot | Trailways Depot | Kingston, NY
+Pindar's Corners, NY | Oneonta Bus Depot | Oneonta Bus Depot | Oneonta, NY
+Davenport Center, NY | (Greyhound Terminal).ly | -
+Buffalo, NY | Millersport Highway & Sheridan | Millersport Highway & Sheridan Drive
+Welland, ON | Buffalo Central Terminal | Central Terminal | Buffalo, NY
+Montreal, QC | Bridge.Street | Bridge Street
+Montreal, QC | Central Station. | Central Station
+Montreal, QC | P.T.c. Central Terminal | Central Terminal
+Montreal, QC | P.t.c. Central Terminal | Central Terminal
+Montreal, QC | p.t.c. Central Terminal | Central Terminal
+Montreal, QC | St, Johns | -
+Ste.-Adele, QC | Hotel De La Pointe Bleue | Hotel de la Pointe Bleue
+Allenford, ON | Junction6 & 21 | Junction 6 & 21
+Guelph, ON | Junction High No.6 & 7 | Junction Highways 6 & 7
+Guelph, ON | Junction High. 6 & 7 | Junction Highways 6 & 7
+Guelph, ON | Junction Highways6 & 7 | Junction Highways 6 & 7
+Guelph, ON | Salem & Elora | -
+London, ON | Junction High. 4 & 22 | Junction Highways 4 & 22
+London, ON | Junction 4 & 22 | Junction Highways 4 & 22
+Mississauga, ON | Pt. Credit Road | Port Credit Road
+St. Thomas, ON | N.v.c. Depot | N.Y.C. Depot
+St. Thomas, ON | N.y.c. Depot | N.Y.C. Depot
+Westbourne, MB | Junction 4 & Longruth Road | Junction 4 & Langruth Road
+Winnipeg, MB | St.Boniface | St. Boniface
+Perry, ME | 945 & Eastport (Quoddy) | Quoddy
+Washington, DC | Union R.r.station | Union Station
+Washington, DC | Dist. Line C Avenue | -
+Newport News, VA | Junction 17 & 60 (James River Br.) | Junction 17 & 60, James River Bridge
+Little Creek, VA | Iittle Creek | -
+Bluefield, WV | Atlantic Greyhound Term | Atlantic Greyhound Terminal
+Bluefield, WV | Atlantic Greyhound | Atlantic Greyhound Terminal
+Wellsburg, WV | Junction Rts. 28 & 231 | Junction Routes 28 & 231
+Charlotte, NC | Junction Wilmont & Big Steel Cr. Road | -
+Charlotte, NC | Sharon L. Amity Road | Sharon Amity Road
+North Wilkesboro, NC | Queens Terminal | -
+Marshall, NC | S & G Berviaesta | -
+Reidsville, NC | Junction Park, Spr. Road & U.S. 158 | Junction Park Springs Road & U.S. 158
+Louisville, TN | Union Station | -
+Harriman, TN | Central Terminal | -
+Oliver Springs, TN | Central Terminal | -
+Shelbyville, TN | Raus & Singleton | -
+Waverly, TN | Waverly post House | Post House
+St. Matthews, KY | Baxter Avenue | Baxter Avenue | Louisville, KY
+Irmo, SC | Gervais Street | Gervais Street | Columbia, SC
+Sarasota, FL | Lakeland, Flatv | -
+Tampa, FL | Ora | -
+Tampa, FL | Flower | -
+Tampa, FL | Nance Depot | -
+Shreveport, LA | A (Union Station)v | Union Station
+Little Rock, AR | Union Station | Union Station
+Levy, AR | Bus Terminal | Bus Terminal | Little Rock, AR
+Levy, AR | Union Station | Union Station | Little Rock, AR
+Rose City, AR | Bus Terminal | Bus Terminal | Little Rock, AR
+Rose City, AR | Union Station | Union Station | Little Rock, AR
+Thornburg, AR | Greyhound Bus Depot | Greyhound Bus Depot | Little Rock, AR
+Thornburg, AR | Arkansas Motor Coach Depot | Arkansas Motor Coach Depot | Little Rock, AR
+Texarkana, AR | 4ark. Mtr. Coach Depot | Arkansas Motor Coach Depot
+Texarkana, AR | Ark. Mtr. Coach Depot | Arkansas Motor Coach Depot
+Texarkana, TX | Ark. Mtr. Coach Depot | Arkansas Motor Coach Depot
+Monticello, AR | A. & M.college | A. & M. College
+Panama, OK | Spiro Bus Station | -
+Dallas, TX | Jim Town | -
+Dallas, TX | Trailways Bus Depot, 5g | Trailways Bus Depot
+Houston, TX | Trailways Bus Depot, 5g | Trailways Bus Depot
+Timber Lane, TX | Trailways Bus Depot, 5g | -
+Pleasant Grove, TX | Trailways Bus Depot | Trailways Bus Depot | Dallas, TX
+Fort Worth, TX | Cont. Depot | Continental Depot
+Corpus Christi, TX | Mo. Pac. Bus Station | Missouri Pacific Bus Station
+Salt Flat, TX | Salt Flats | -
+Ann Arbor, MI | Wyoming. Avenue | Wyoming Avenue
+Ann Arbor, MI | Spencer & Michigan | Spencer & Michigan Avenue
+Detroit, MI | Greyhound Depot, Wash. & Gr | Greyhound Depot
+Detroit, MI | Wash. Boulevard & Grand River Avenue | Greyhound Depot
+Detroit, MI | Boulevard at Grand River Avenue | Greyhound Depot
+Detroit, MI | Fort Wayne | -
+Detroit, MI | Masonic Boulevard | -
+Melvindale, MI | Wash. Boulevard & Grand River Avenue | Greyhound Depot | Detroit, MI
+Lakewood, MI | Muskegon Greyhound Depot | Greyhound Depot | Muskegon, MI
+Au Gres, MI | Junction m65 & U.S. 23 | Junction M-65 & U.S. 23
+Buchanan, MI | Junction M-60 & M-174 | Junction M-60 & M-174
+Roscommon, MI | H.Lake Junction & 27 | Higgins Lake Junction & 27
+Lapeer, MI | Fostoria & Otter Lake Junction On M-24 | Fostoria & Otter Lake Junction on M-24
+Mayville, MI | Fostoria & Otter Lake Junction On M-24 | Fostoria & Otter Lake Junction on M-24
+Monroe, MI | Monroe. Lv Brest | Brest
+Kalamazoo, MI | Oakland Dr. & Milham Road | Oakland Drive & Milham Road
+Ironwood, MI | U. S.-2 & Douglas Boulevard | U.S. 2 & Douglas Boulevard
+Ironwood, MI | Suffolk & Aurora | Suffolk & Aurora Streets
+Ironwood, MI | Suffolk and Ayer Street | Suffolk & Ayer Streets
+Ironwood, MI | Marquette & Ayer Street | Marquette & Ayer Streets
+Ypsilanti, MI | Ecorse & Michigan | Ecorse Road & Michigan Avenue
+Ypsilanti, MI | Ecorse & Mich. Avenue | Ecorse Road & Michigan Avenue
+Black River, MI | Junction U.S. 13 & M171 | Junction U.S. 23 & M-171
+Lost Lake Woods, MI | Junction U.S. 13 & M171 | Junction U.S. 23 & M-171
+Harrisville, MI | Junction M72 & M171 | Junction M-72 & M-171
+La Salle, MI | Junction U.S. 25 & 25a | Junction U.S. 25 & 25A
+Ashland, OH | Junction U.S. 42 & S.r.89 | Junction U.S. 42 & S.R. 89
+Canton, OH | Junction S.r.44 & U.S. 62 | Junction S.R. 44 & U.S. 62
+Cheviot, OH | Union Terminal. | Union Terminal | Cincinnati, OH
+Cincinnati, OH | 5th and Ycamore | 5th & Sycamore Streets
+Cleveland, OH | Greyhound Depot, 1465 Chester | Greyhound Depot, 1465 Chester Avenue
+Cleveland, OH | Greyhound Bus Depot, 1465 Chester | Greyhound Depot, 1465 Chester Avenue
+Cleveland, OH | Greyhound Bus Depot | Greyhound Depot, 1465 Chester Avenue
+Cleveland, OH | Chester Avenue | Greyhound Depot, 1465 Chester Avenue
+Cleveland, OH | Chester | Greyhound Depot, 1465 Chester Avenue
+Cleveland, OH | East 107th & Euclid | East 107th Street & Euclid Avenue
+Cleveland, OH | 9th & Superior | East 9th Street & Superior Avenue
+Cleveland, OH | West 3rd & Superior | West 3rd Street & Superior Avenue
+Cleveland, OH | Columbus, 3rd & Tn | -
+Chagrin Falls, OH | 107th & Euclid | East 107th Street & Euclid Avenue | Cleveland, OH
+Warrensville, OH | AE.107th & Euclid | East 107th Street & Euclid Avenue | Cleveland, OH
+New Chicago, OH | Dayton Greyhound Station | Greyhound Station | Dayton, OH
+Patterson Field, OH | Air Serv. Com | Air Service Command
+Patterson Field, OH | Air Serv. Command | Air Service Command
+Toledo, OH | Byrne & Wayne | Byrne Road & Wayne Street
+Carmel, IN | Junction 106 Street & Rd.431 | Junction 106th Street & Road 431
+Indianapolis, IN | Wheelers 38th Street | Wheelers, 38th Street
+Indianapolis, IN | 38th & Orchard Street | 38th Street & Orchard Avenue
+Indianapolis, IN | City Limits(65th Street) | City Limits, 65th Street
+Westfield, IN | Junction Roads431 & 31 | Junction Roads 431 & 31
+Westfield, IN | Junction Rds. 431 & 31 | Junction Roads 431 & 31
+Westfield, IN | Junction Rds. 234 & 31 | Junction Roads 234 & 31
+Scottsburg, IN | Wash. & Scott Co. Line | Washington & Scott County Line
+Mackey, IN | Junction SR 68 & SR 57 | Junction S.R. 68 & S.R. 57
+Petersburg, IN | Junction SR 64 & SR 57 | Junction S.R. 64 & S.R. 57
+Veedersburg, IN | Junction 34 & 41 Sunny Inn | Junction 34 & 41, Sunny Inn
+Chicago, IL | Sixty-third Street | 63rd Street
+Chicago, IL | Forty-seventh Street | 47th Street
+Chicago, IL | Woodlawn | 63rd Street – Woodlawn
+Chicago, IL | Mich. Avenue and Roosevelt Road | Central Station
+Chicago, IL | North State | North State Street
+Chicago, IL | Madison | West Madison Street
+Chicago, IL | West Madison | West Madison Street
+Chicago, IL | 4354 West Madison | 4354 West Madison Street
+Chicago, IL | 92nd & South Chicago Avenue | 92nd Street & South Chicago Avenue
+Chicago, IL | 492nd & South Chicago Avenue | 92nd Street & South Chicago Avenue
+Chicago, IL | Ag2nd & South Chicago. ave | 92nd Street & South Chicago Avenue
+Chicago, IL | 47834 Stony Island Avenue | 7834 Stony Island Avenue
+Chicago, IL | Stony Island Avenue | Greyhound Depot, 6302 Stony Island Avenue
+Chicago, IL | 6302 Stony Island Avenue | Greyhound Depot, 6302 Stony Island Avenue
+Chicago, IL | Greyhound Depot, 6302 Stony Island | Greyhound Depot, 6302 Stony Island Avenue
+Chicago, IL | Greyhound Depot, 6302 Stony Isl | Greyhound Depot, 6302 Stony Island Avenue
+Chicago, IL | Greyhound Depot, 6302 stony Isl | Greyhound Depot, 6302 Stony Island Avenue
+Stony Island, IL | Greyhound Depot, 6302 Stony Island | Greyhound Depot, 6302 Stony Island Avenue | Chicago, IL
+Chicago, IL | Greyhound Depot, 170 North State | Greyhound Depot, 170 North State Street
+Chicago, IL | 170N. state Street | Greyhound Depot, 170 North State Street
+Joliet, IL | Greyhound Depot, 170 No. State Street | Greyhound Depot, 170 North State Street | Chicago, IL
+Chicago, IL | Union Bus Depot | Union Bus Depot, 1157 South Wabash Avenue
+Chicago, IL | Union Bus Depot, 1157 South Wab. Avenue | Union Bus Depot, 1157 South Wabash Avenue
+Chicago, IL | Union Bus Depot, 12th & Wabash | Union Bus Depot, 1157 South Wabash Avenue
+Chicago, IL | Union Depot, 1157 South Wab | Union Bus Depot, 1157 South Wabash Avenue
+Chicago, IL | Union Terminal, 12th & Wabash | Union Bus Depot, 1157 South Wabash Avenue
+Chicago, IL | 12th & Wabash, U.B.T | Union Bus Depot, 1157 South Wabash Avenue
+Chicago, IL | 1157 South Wabash Avenue | Union Bus Depot, 1157 South Wabash Avenue
+Chicago, IL | 1157 South Wabash Street | Union Bus Depot, 1157 South Wabash Avenue
+Chicago, IL | N.T.b.d., 20 East Randolph | National Trailways Bus Depot, 20 East Randolph Street
+Chicago, IL | East Randolph Street | National Trailways Bus Depot, 20 East Randolph Street
+Chicago, IL | Randolph Street Station | Randolph Street Station
+Chicago, IL | Oak Park, 266 West Lake Street | 266 West Lake Street, Oak Park
+Chicago, IL | North Western Avenue | North Western Avenue
+Oak Park, IL | 44354 West Madison Street | 4354 West Madison Street | Chicago, IL
+Oak Park, IL | 3800 South Harlem Avenue | 3800 South Harlem Avenue, Berwyn
+Joliet, IL | 3800 South Harlem Avenue | 3800 South Harlem Avenue, Berwyn | Berwyn, IL
+Aurora, IL | South Harlem Avenue | -
+Champaign, IL | Union Bus Term9 | Union Bus Terminal
+Urbana, IL | Campus Bus Sta.(u. of Ill.) | Campus Bus Station
+Chester, IL | G.V.Hotel | G.V. Hotel
+Chenoa, IL | Post House | Greyhound Post House
+East Peoria, IL | Highway village No.2 & 3 | Highway Village
+East St. Louis, IL | Lra Bus Depot | Bus Depot
+East St. Louis, IL | Washington Avenue | Washington Avenue | St. Louis, MO
+Granite City, IL | Washington Avenue | Washington Avenue | St. Louis, MO
+Granite City, IL | Delmar Boulevard | Delmar Boulevard | St. Louis, MO
+Hopedale, IL | Tremont Junction Rt.9 & 121 | Tremont Junction, Routes 9 & 121
+Havana, IL | Lewistown Junction 78 & 100 | Lewistown Junction, 78 & 100
+Bondville, IL | Union Bus Terminal | -
+Superior, WI | Cent.Avenue | Central Avenue
+Wisconsin Rapids, WI | Hotel Dixon | Dixon Hotel
+Fond du Lac, WI | West Cotton Street | West Cotton Street
+Minneapolis, MN | Henn. & Lake | Hennepin & Lake
+Des Moines, IA | Unien Bus Depot) | Union Bus Depot
+Des Moines, IA | E (Amer & Burl. Bus Depot) | American & Burlington Bus Depot
+Hartford, IA | E (Amer & Burl. Bus Depot) | -
+Hartford, IA | Union Bus Depot | -
+Barnum, IA | Union Bus Depot | -
+Cedar Rapids, IA | C.R. & I.C. Bus Terminal | CRANDIC Bus Terminal
+La Porte City, IA | Junction u.S. 218 & Ia.8f | -
+Martinsburg, IA | M. & St. L.Tracks | M. & St. L. tracks
+Ollie, IA | M. & St. L.Tracks | M. & St. L. tracks
+Ottumwa, IA | Arottumwa (Union Bus Depot) | Union Bus Depot
+Ottumwa, IA | Junction 149 & 53 | Junction Highways 149 & 63
+St. Joseph, MO | V Union Depot | Union Depot
+St. Louis, MO | 5th and Mo | -
+St. Louis, MO | Grand & Market | Grand & Market Streets
+Kansas City, MO | 411th & McGee Street | 917 McGee Street
+Kansas City, MO | 11th & McGee | 917 McGee Street
+Kansas City, MO | 11th McGee | 917 McGee Street
+Kansas City, MO | 11th & McGee Street | 917 McGee Street
+Kansas City, MO | McGee Street | 917 McGee Street
+Kansas City, MO | McGee | 917 McGee Street
+Kansas City, MO | C.c.plaza, Mo | Country Club Plaza
+Kansas City, MO | Nance Depot | -
+Kansas City, MO | 50 & Bannister | Highway 50 & Bannister Road
+Kansas City, MO | Bannister & Raytown | Bannister & Raytown Roads
+Kansas City, MO | Bannister & Noland Road | Bannister & Noland Roads
+Raytown, MO | 50 & Raytown Road | Highway 50 & Raytown Road
+Galloway, MO | Greyhound Depot | Greyhound Depot | Springfield, MO
+Granby, MO | Neosho Bus Depot | Neosho Bus Depot | Neosho, MO
+Farmington, MO | Flat River Post House | -
+Garwood, MO | Wayne & Reynolds Line | Wayne & Reynolds County Line
+Leeper, MO | Wayne & Reynolds Line | Wayne & Reynolds County Line
+Clarkton, MO | Junction hy. 25 & M | Junction Highways 25 & M
+King City, MO | Union Star | -
+Victory Junction, KS | Junction Highway 107 & 40 | Junction Highways 107 & 40
+Indianola, NE | Krmccook C.b. & Q | C.B. & Q. Station | McCook, NE
+Culbertson, NE | Mccook Depot | Depot | McCook, NE
+Minden, NE | Mccook Depot | -
+Osmond, NE | Highway Junction 81 & 20.f | Junction Highways 81 & 20
+Denver, CO | Oil Can College Hill(8100 Fed. Boulevard) | Oil Can, College Hill, 8100 Federal Boulevard
+Denver, CO | Kentucky Avenue (770i Fed. Boulevard) | Kentucky Avenue, 770 South Federal Boulevard
+Denver, CO | Kentucky Avenue | Kentucky Avenue, 770 South Federal Boulevard
+Denver, CO | Wash. st. City Limits | Washington Street, City Limits
+Broomfield, CO | Clayton & Morrison Mine | Clayton & Morrison Mine
+Swink, CO | 3 & 25 Ar La Junta | -
+Coeur D'Alene, ID | Junction Terminal | -
+Huffaker, NV | Reno, Ney. (P.G.L.) Depot | Pacific Greyhound Depot | Reno, NV
+Verdi, NV | Reno | - | Reno, NV
+Las Vegas Depot, NV | Las Vegas Bus Depot | Bus Depot | Las Vegas, NV
+Salt Lake City, UT | 4th So. & 2nd West | 4th South & 2nd West
+Salt Lake City, UT | 8th So. & 2nd West | 8th South & 2nd West
+Salt Lake City, UT | 8th So. & 8th West | 8th South & 8th West
+Ontario, CA | Lya Pomona Depot | Depot | Pomona, CA
+San Francisco, CA | Oakland Depot | Depot | Oakland, CA
+San Francisco, CA | 38th & Broadway | 38th & Broadway | Oakland, CA
+San Francisco, CA | 20th & Broadway | 20th & Broadway | Oakland, CA
+San Francisco, CA | Prospect Avenue | -
+Seaside, CA | Ord rd | Fort Ord
+Tulare, CA | Plaza (Visalia Aport) | Plaza, Visalia Airport
+St. Thomas, ON | N.Y.C. Depot | New York Central Station

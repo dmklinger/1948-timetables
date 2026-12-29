@@ -1,0 +1,18 @@
+"""From the read pages to the finished site, and then every check:  python tools/rebuild.py            (about twelve minutes)
+Only the later steps:  python tools/rebuild.py --from build      steps: finalize, baseline (transcripts/pages to tokens), parse (tokens to trips), publish, build, cars, join, trips, sections, stamp, check
+The step before these, reading the scans (run_all, hlines, bold, marks, centre, readcells, names, headnums), takes hours and is needed only for new scans."""
+import os,subprocess,sys,time
+from pathlib import Path
+R=Path(__file__).resolve().parent.parent; PY=sys.executable
+STEPS=[('finalize',[PY,'tools/finalize.py']),('baseline',[PY,'tools/baseline.py']),('parse',[PY,'tools/parse.py']),('publish',[PY,'tools/publish.py']),('build',[PY,'tools/build_site.py']),('cars',[PY,'tools/cars.py']),('join',['node','--max-semi-space-size=128','tools/join_runs.mjs']),('trips',['node','--max-semi-space-size=128','tools/share_runs.mjs']),('sections',['node','tools/sections.mjs']),('stamp',['node','tools/stamp.mjs']),('check',['node','tools/check.mjs'])]
+if __name__=='__main__':
+    names=[n for n,_ in STEPS]
+    if len(sys.argv)>1 and '--from' not in sys.argv: sys.exit('usage: python tools/rebuild.py [--from '+'|'.join(names)+']')      # anything else must not start a rebuild
+    first=sys.argv[sys.argv.index('--from')+1] if '--from' in sys.argv else names[0]
+    if first not in names: sys.exit('steps: '+', '.join(names))
+    (R/'work/log').mkdir(parents=True,exist_ok=True)
+    for n,c in STEPS[names.index(first):]:
+        t=time.time(); p=subprocess.run(c,cwd=R,env={**os.environ,'PYTHONUTF8':'1','PYTHON':PY,'W':os.environ.get('W',str(max(2,(os.cpu_count() or 4)-2)))},stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+        (R/f'work/log/{n}.txt').write_bytes(p.stdout); print(f'{n:9}{time.time()-t:5.0f} s'+('' if not p.returncode else '  FAILED'),flush=True)
+        if n=='check' or p.returncode: print(p.stdout.decode('utf8','replace')[-6000:])
+        if p.returncode: sys.exit(1)      # a step that fails leaves the later ones undone

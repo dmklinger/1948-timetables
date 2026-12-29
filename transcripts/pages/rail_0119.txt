@@ -1,0 +1,205 @@
+format: 2
+page: rail_0119
+printed: 109
+kind: timetable
+company: The New York, New Haven and Hartford Railroad Co.
+text: Hell Gate Bridge Route Service
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+c = On Sunday leaves New Haven 9 25 p.m., Bridgeport 9 45 p.m., Stamford 10 12 p.m.
+d = Except Sundays and November 27, December 25, January 1 and February 23, a local train leaves New London 6 35 a.m. and is due Westerly 7 12 a.m., Kingston 8 04 a.m.; change trains at New London.
+e = Change trains at Pittsburgh.
+g = Stops only to leave passengers.
+s = Stops Sunday only.
+y = By connecting motorcoach.
+: = No baggage checked to (or from) this station on this train.
+⊡ = All coach train with all seats reserved between Chicago and New York.
+◗ (half moon) = No coaches between New York and Chicago.
+◆ = Will not run February 23.
+○ = Also runs February 23.
+● = On Monday mornings only, the Providence-Washington sleeper arrives Washington at 8 00 a.m.
+
+[table 4] Boston, New York, Philadelphia, Washington
+at: 0.09 0.165 0.57 0.405
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | 169 175 177 171 183 189 165 179-197 173 187
+= (For Springfield and Hartford connections, see Table 9.)
+note 179-197,173 rows New Haven to Washington = one figure is printed once across columns 179-197 and 173
+| ^ [LEAVE | . . . . . . . . . .
+| Boston | . AM Noon PM PM PM PM AM PM AM
+| Boston, South Station | . *900 *1200p *300p *400p †600p §600p *900p *1100p *1205
+| Boston, Back Bay | . 905 1205p 305p 405p 605p 605p 905p 1105p 1210
+| Providence | . 1000 100p 356p 500p 659p 655p ●1005p 1205 110
+| Kingston | . 1032 129p 425p 531p 730p 725p ●1034p s1233 -
+| Westerly | . 1053 151p 446p 550p 750p 745p ●1052p - -
+| New London | . 1123 220p 511p 619p 818p 815p ●1129p - 225
+| Saybrook | AM 1146 243p - 642p - 839p ●1151p - -
+| New Haven lv | *635 1230p 328p 612p 728p 923p 925p 220 220 340
+| Bridgeport | 657 1252p 350p 632p 750p 943p 945p - - 400
+| Stamford | - 121p 420p - 817p 1008p 1012p - - 435
+| ar New York (Pa. Sta.) | 810 210p 512p 743p 905p 1100p 1100p g353 g353 530
+---
+| lv New York (Pa. Sta.) | *835 *230p *530p *755p *920p †1130p §1130p - - *600
+| ar Newark | 850 245p 544p 810p :935p :1145p :1145p - - 615
+| Trenton | 940 332p - - :1026p :1237 :1237 - - 706
+| North Philadelphia | 1011 401p 701p 924p :1053p :103 :103 - - 735
+| Philadelphia (30th St.) | 1020 412p 711p 934p :1101p :112 :112 g543 g543 745
+| ar Phila. (Broad St.) | . . . . 1105p 116 116 . . 750
+| Wilmington | 1059 445p 740p 1003p PM AM AM g612 g612 AM
+| Baltimore | 1220p 551p 842p 1105p . . . g725 g725 .
+| Washington | 110p 640p 925p 1145p . . . 815 815 .
+| ^ [ARRIVE | PM PM PM PM . . . AM AM .
+[note] MISPRINT? Table 4 column 179-197 has the mark A M above figures printed bold (PM): 9 00, ●10 05 to ●11 51.
+
+[table 4] Washington, Philadelphia, New York, Boston
+at: 0.09 0.41 0.57 0.625
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | 186 172 182 188 174 176 170 168
+| ^ [LEAVE | . PM . . AM PM PM PM
+| Washington | . *1100p . . *1000 *100p *300p *410p
+| Baltimore | . 1143p . . 1041 142p 342p 457p
+| Wilmington | AM 1246 AM AM 1143 244p 444p 604p
+| Phila. (Broad St.) | *1225 . *805 *905 . . . .
+| Phila. Pa. Sta. (30th St.) lv | 1233 118 :809 :909 1212p 313p 513p 638p
+| North Philadelphia | 1244 127 :817 :917 1221p 322p 522p 648p
+| Trenton | 112 155 :843 :943 - - - 716p
+| Newark | 158 241 :930 :1029 128p 429p 629p 803p
+| ar New York (Pa. Sta.) | 215 258 945 1045 145p 445p 645p 820p
+---
+| lv New York (Pa. Sta.) | *230 *310 *1000 *1100 *200p *500p *700p *845p
+| Stamford | - - 1047 1148 249p 548p - 936p
+| Bridgeport | 341 - 1120 1214p 315p 620p 815p 1007p
+| New Haven arr. | 400 440 1140 1234p 335p 640p 835p 1027p
+| Saybrook | - - - 117p 417p 724p - PM
+| New London | 513 553 1245p 142p 438p 751p 943p .
+| Westerly | 538 d- 109p 207p 508p 816p - .
+| Kingston | 557 d- - 225p 529p - - .
+| Providence | 643 710 202p 302p 607p 913p 1057p .
+| Boston, Back Bay | 740 805 250p 350p 655p 1005p 1145p .
+| Boston, South Station | 745 810 255p 355p 700p 1010p 1150p .
+| ar Boston | AM AM PM PM PM PM PM .
+
+[table 5] Boston to Chicago
+at: 0.57 0.165 0.93 0.41
+date: 1947-09-28
+clock: Eastern; Chicago Central
+reads: down
+cols: | 175-5 175-77 177-29 177-71 171-23 189-79 165-79 187-25
+= For Springfield and Hartford connections, see Table 9.
+note 189-79,165-79 rows New York, Penna. Sta. lv to Chicago = one figure is printed once across columns 189-79 and 165-79
+| lv Boston (E.T.) | AM AM Noon Noon PM PM PM AM
+| Boston, South Station | *900 *900 *1200p *1200p *300p †600p §600p *1205
+| Boston, Back Bay | 905 905 1205p 1205p 305p 605p 605p 1210
+| Providence | 1000 1000 100p 100p 356p 659p 655p 110
+| Kingston | 1032 1032 129p 129p 425p 730p 725p -
+| Westerly | 1053 1053 151p 151p 446p 750p 745p -
+| New London | 1123 1123 220p 220p 511p 818p 815p 225
+| Saybrook | 1146 1146 243p 243p - - 839p -
+| New Haven | 1230p 1230p 328p 328p 612p 923p 925p 340
+| Bridgeport | 1252p 1252p 350p 350p 632p 943p 945p 400
+| Stamford | 121p 121p 420p 420p - 1008p 1012p 435
+| New York (Pa. Sta.) | 210p 210p 512p 512p 743p †1100p §1100p 530
+| ^ [ARRIVE | PM PM PM PM PM PM PM AM
+---
+| ^ [LEAVE | PM ⊡ ◗ PM PM PM PM AM
+| New York (Pa. Sta.) {lv} | *325p *405p *600p *645p *800p *1125p *1125p *800
+| Harrisburg | 645p - - 1015p 1128p 240 240 1135
+| Altoona | 918p 952p - 1237 211 512 512 217p
+| Johnstown | - - - - s313 - - 319p
+| Greensburg | - - - - - - - 410p
+| Pittsburgh (E. T.) | 1157p 1226 - 310 455 755 755 500p
+| Chicago (C. T.) | 740 805 900 1045 135p 340p 340p e600
+| ^ [ARRIVE | AM AM AM AM PM PM PM AM
+
+[table 5] Chicago to Boston
+at: 0.57 0.41 0.93 0.625
+date: 1947-09-28
+clock: Eastern; Chicago Central
+reads: down
+cols: | 70-182 76-182 48-182 28-182 2-174 54-170
+note 76-182 = See Note ⊡
+note 48-182 = See Note ◗
+note 28-182 = See Note ◗
+| ^ [LEAVE | . . . . . .
+| Chicago (C. T.) | *230p *310p *330p *430p *630p *1120p
+| Pittsburgh (E. T.) | 1149p 1232 1242 126 352 915
+| Greensburg | - - - - - -
+| Johnstown | - - - - - 1043
+| Altoona | 225 - 316 - 627 1147
+| Harrisburg | 449 - 550 - 910 214p
+| New York (Pa. Sta.) | 820 855 925 930 1230p 535p
+| ^ [ARRIVE | AM AM AM AM PM PM
+---
+| ^ [LEAVE | AM AM AM AM PM PM
+| New York (Pa. Sta.) {lv} | *1000 *1000 *1000 *1000 *200p *700p
+| Stamford | 1047 1047 1047 1047 249p -
+| Bridgeport | 1120 1120 1120 1120 315p 815p
+| New Haven arr. | 1140 1140 1140 1140 335p 835p
+| Saybrook | - - - - 417p -
+| New London | 1242p 1242p 1242p 1242p 438p 943p
+| Westerly | 109p 109p 109p 109p 508p -
+| Kingston | - - - - 529p -
+| Providence | 157p 157p 157p 157p 602p 1052p
+| Boston, Back Bay | 250p 250p 250p 250p 655p 1145p
+| Boston, South Station | 255p 255p 255p 255p 700p 1150p
+| ar Boston | PM PM PM AM PM PM
+[note] MISPRINT? Table 5: column 28-182 has A M at the arrival in Boston under figures printed as PM (2 55).
+
+[table 6] Washington-New York and Canadian points (via Hell Gate Bridge Route)
+at: 0.09 0.64 0.71 0.945
+date: 1947-09-28
+clock: Eastern
+cols: 303 168-21 66-307 | 304 404 20-169 332-59 189-165
+= N.Y.N.H. & H. - C.V.-C.N. (left columns) | C.N.-C.V. - N.Y.N.H. & H. (right columns)
+name 303 = The Vermonter.
+name 168-21 = The Montrealer.
+name 304 = The Vermonter.
+name 404 = The Vermonter.
+name 20-169 = The Washingtonian.
+name 189-165 = The William Penn.
+. *410p{PM} . | lv Washington (East. time.) (Penna. R.R.) ar | . . 110p{PM} . .
+. 457p{PM} . | lv Baltimore (Penna. R.R.) {ditto} ar | . . 1220p{PM} . .
+. 604p{PM} . | lv Wilmington (Penna. R.R.) {ditto} ar | . . 1059{AM} . AM
+. 638p{PM} . | lv Philadelphia Penna. Sta. (30th St.) (Penna. R.R.) {ditto} ar | . . 1020{AM} . :112
+. 648p{PM} . | lv North Philadelphia (Penna. R.R.) {ditto} ar | . . 1011{AM} . :103
+. 716p . | lv Trenton (Penna. R.R.) {ditto} ar | . . 940 . :1237
+. 803p . | lv Newark (Penna. R.R.) {ditto} ar | . . 850 . :1145p
+. 845p AM | lv New York (Penna. Sta.) (N.Y.N.H.&H.) ar | . . 810 PM 1100p
+. . *910 | lv New York (Grand Central Term.) (N.Y.N.H.&H.) {ditto} ar | . . . 1005p .
+. 936p 958 | lv Stamford (N.Y.N.H.&H.) {ditto} ar | . . . 916p c1012p
+. 1007p 1026 | lv Bridgeport (N.Y.N.H.&H.) {ditto} ar | . . 657 846p c943p
+. 1037p 1050 | lv New Haven (N.Y.N.H.&H.) {ditto} ar | . . 623 820p c923p
+. 1108p 1119 | lv Meriden (N.Y.N.H.&H.) {ditto} lv | . . 558 754p *PM
+. 1138p{PM} 1147 | lv Hartford (N.Y.N.H.&H.) {ditto} ar | . . 531 717p .
+. 1223{AM} 1220p | ar Springfield (N.Y.N.H.&H.) {ditto} lv | . . 459 645p .
+. 1240{AM} 1232p | lv Springfield (B. & M.) ar | . . 445{AM} 623p .
+. - 328p | ar Windsor (C.V.Ry.) lv | . . - 312p .
+AM 353{AM} 350p | ar White River Junction (C.V.Ry.) {ditto} lv | AM AM 145{AM} 250p .
+*430 403{AM} 420p | lv White River Junction (C.V.Ry.) {ditto} ar | 1230 1230 130{AM} 240p .
+523 - 457p | lv Bethel (C.V.Ry.) {ditto} lv | 1138p 1141p - 159p .
+533 - 508p | lv Randolph (C.V.Ry.) {ditto} lv | 1125p 1130p - 148p .
+621 - 537p | lv Northfield (C.V.Ry.) {ditto} lv | 1048p 1055p - 116p .
+---
+y650 y535{AM} y600p | ar Montpelier (C.V.Ry.) lv | y1005p y1020p y1145p{PM} y1240p .
+y710 y555{AM} y620p | ar Barre (C.V.Ry.) {ditto} lv | y†940p y§955p y*1120p{PM} y*1215p .
+---
+708 - 613p | lv Waterbury (Stowe) (C.V.Ry.) ar | 959p 1016p - 1240p .
+743 608{AM} 644p | ar Essex Junction (C.V.Ry.) {ditto} lv | †922p §940p *1118p{PM} *1206p .
+---
+y800 y625{AM} y705p | ar Winooski (C.V.Ry.) lv | y850p y915p y1100p{PM} y1140 .
+y810 y635{AM} y715p | ar Burlington (St. Paul St.) (C.V.Ry.) {ditto} lv | y†840p y§905p y*1050p{PM} y*1130 .
+---
+835 642{AM} 724p | ar St. Albans (C.V.Ry.) lv | †830p §900p *1045p{PM} *1128 .
+AM 900{AM} 930p | ar Montreal (Central Station) (C.N.Rys.) lv | PM PM *840p{PM} *920 .
+. . PM | | . . . AM .
+
+[note] For connections at Montreal, see Canadian Pacific and Canadian National Rys. pages.

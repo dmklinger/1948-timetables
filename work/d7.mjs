@@ -1,0 +1,10 @@
+// lost rail columns: what kind of table, how much is lost in a row, and is that caught by the rule of unseen()
+import fs from 'fs'; const J=f=>JSON.parse(fs.readFileSync('docs/data/'+f+'.json')); const {Network}=await import('../docs/network.js'); const n=new Network(J('places'),J('network'),J('runs'));
+const mod=t=>((t%1440)+1440)%1440, cl=t=>`${Math.floor(mod(t)/60)}:${String(mod(t)%60).padStart(2,'0')}`;
+const on=new Map(); for(const v of n.services)for(const x of v.runs){const m=n.dayList[n.days[x]][1];for(let c=n.start[x];c<n.start[x+1];c++)if(n.P[c]>=0)for(let d=-3;d<=3;d++){const k=n.P[c]*1440+mod(n.T[c]+d);on.set(k,(on.get(k)||0)|m);}}
+const W=[2,4,8],pc=m=>{let k=0;for(;m;m>>=1)k+=m&1;return k}; const T={},ex={},days={};
+for(let x=0;x<n.printed;x++){ if(n.conf[x]===2)continue; const l=[];for(let c=n.start[x];c<n.start[x+1];c++)if(n.P[c]>=0&&n.places[n.P[c]].lat!==undefined)l.push(c); if(l.length<2)continue; const mine=n.dayList[n.days[x]][1],given=n.dayName(x)!=='Not given';
+ const off=l.map(c=>{const m=on.get(n.P[c]*1440+mod(n.T[c]));return m===undefined?2:given&&(mine&~m)?1:0;}); const kind=n.isTrain(x)?'rail':'bus',tab=n.tables[n.tableOf[x]][5]&3,ap=n.apart_.has(x);
+ for(const [lv,name] of [[2,'time'],[1,'day']]){ let best=0,run=0,towns=new Set(),all=new Set(); for(let i=0;i<l.length;i++){ if(off[i]===lv){towns.add(n.P[l[i]]);all.add(n.P[l[i]]);best=Math.max(best,towns.size);}else towns=new Set(); } if(!best)continue;
+  const k=`${kind} ${name} ${tab?'overview/other firm':ap?'hung':'full table'} ${best>2?'3+ in a row':all.size===new Set(l.map(c=>n.P[c])).size?'whole short column':best}`; (T[k]??=[0,0]);T[k][0]++;T[k][1]+=all.size; (ex[k]??=[]).push(x);} }
+for(const k of Object.keys(T).sort()){console.log(k,T[k].join(' columns, towns ')); const l=ex[k]; if(/full table (3|whole)/.test(k))for(const x of [0,.3,.6,.9].map(f=>l[Math.floor(f*l.length)]))console.log('    p',n.source(x).page,n.source(x).table,n.no[x],`[${n.dayName(x)}]`,[...Array(n.start[x+1]-n.start[x])].map((_,i)=>n.start[x]+i).slice(0,7).map(c=>n.stopName(c)+' '+cl(n.T[c])+(n.P[c]>=0&&on.has(n.P[c]*1440+mod(n.T[c]))?'':'*')).join('; '));}

@@ -1,0 +1,173 @@
+format: 2
+page: rail_0413
+printed: 408
+kind: timetable
+company: Baltimore & Ohio Railroad
+text: Linking 13 Great States with the Nation
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = daily, except Saturday, Sunday and holidays
+f = stops on signal to receive or discharge passengers
+h = daily, except Saturday and Sunday
+k = Saturday only
+n = stops to discharge passengers from Washington
+s = stops Sunday only
+x = stops on signal Sunday only
+z = stops on notice to ticket agent to receive revenue passengers for South Chicago, 63d Street and Chicago.
+♯ = Stops daily to leave passengers from west of Parkersburg and on Sunday to receive passengers for Washington and east.
+♮ = Stops on signal to discharge passengers from Chicago, 63d Street or South Chicago.
+☽ (half moon) = Will not run New Year's Day, Washington's Birthday, Memorial Day, Fourth of July, Labor Day, Thanksgiving Day or Christmas.
+● = Stops to discharge passengers from east of Baltimore and receive for Pittsburgh and west.
+Ψ = Stops to receive passengers.
+■ = Flag stop Saturday only.
++ = Coupon stations
+♁ = Telegraph stations
+◈ (diamond in a diamond) = See Explanation on following page.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 3] Baltimore, Washington, Cumberland and local stations (westward)
+at: 0.10 0.14 0.96 0.52
+date: March, 1948
+clock: Eastern Standard
+reads: down
+cols: | 511 107 139 11 143 145 75 21 35 509 149 27 27-9 151 651 153 45-77 5 5-25 19 37 157
+name 75 = The Cincinnatian
+name 21 = The Washingtonian
+name 27 = The Royal Blue
+name 5 = The Capitol Limited. All-Pullman Train.
+name 5-25 = The Columbian
+name 19 = The Ambassador
+note 143 rows Gaithersburg to Shenandoah Junction = [55] begins here (train number standing in the column)
+note 145 rows Rockville to Shenandoah Junction = [73] Motor, begins here (number standing in the column)
+note 145 rows Martinsburg to Magnolia = To Hagerstown.
+note 153 rows Rockville to Brunswick = [71] begins here (number standing in the column)
+note 153 rows Harper's Ferry to Martinsburg = Motor.
+kind 145 = Motor
+kind 153 = Motor
+note 75 rows Lansdowne to Riverdale = name printed sideways in place of the dashes
+note 21 rows Lansdowne to Riverdale = name printed sideways in place of the dashes
+note 27 rows Dorsey to Riverdale = name printed sideways in place of the dashes
+note 5,5-25,19 rows Lansdowne to Riverdale = name printed sideways in place of the dashes
+| ^ Baltimore— {rail-auto} LEAVE | AM . . AM AM AM AM AM AM AM . PM PM . . . PM PM PM . . .
+| 0 lv Mt. Royal {= Baltimore (Mt. Royal)} {+} | *550 AM AM *640 a710 a738 *800 *900 *947 *1058 Noon *1238p *1238p PM PM PM *354p *418p *418p PM . PM
+| 1.5 Camden {= Baltimore (Camden)} {+} | 610 †620 †625 645 715 745 805 905 955 1105 *1200p 1245p 1245p *145p k150p †240p 400p 425p 425p *445p . *505p
+| 3.6 Mt. Winans | - - - - - - - - - - - - - - f154p - - - - - . -
+| 5.6 Lansdowne | - - f632 - - - - - - - - - - - f159p - - - - - . -
+| 8.7 Relay {♁} | - 630 f639 655 725 755 - - - - - - - 155p 207p 250p - - - - . -
+| 13.0 Dorsey | - f636 f649 - - - - - - - - - - - f218p 256p - - - - . 523p
+| 15.4 Jessup (Fort Meade Bus) | - 641 653 - 734 - - - - - 1217p - - - 223p 300p - - - - . 527p
+---
+<< See Note ◈
+| ar FORT MEADE {+} | . 745 . 745 800 . . . . . 100p . . . . 355p . . . . . PM
+| lv FORT MEADE | . †630 . *630 a700 . . . . . *1135 . . . . †230p . . . . . *425p
+>>
+---
+| 16.0 Bridewell | - - f655 - - - - - - - - - - - - - - - - - . -
+| 17.5 Ft. George G. Meade Junc. {= Junction} {♁} | - - 658 - 737 - - - - - - - - - f227p f304p - - - - . -
+| 20.9 Laurel (Ft. Meade Bus) {+ ♁} | - 649 710 707 742 807 - - - - 1226p - - 207p 234p 310p - - - - . 535p
+| 24.6 Muirkirk | - - f718 - - - - - - - - - - - - - - - - - . -
+| 26.8 Beltsville | - - f724 - - - - - - - - - - - - - - - - - . -
+| 29.9 Berwyn | - - f732 - - - - - - - - - - - - - - - - - . -
+| 32.1 Riverdale | - - f738 - - - - - - - - - - - f243p - - - - - . 549p
+| 33.1 Hyattsville | - 703 744 - - - - - - - - - - - - - - - - - ☽ -
+| 38.3 arr Washington (Un. Sta.) {= Washington (Union Station)} {+} | 700 715 805 735 810 830 850 950 1035 1150 1250p 130p 130p 230p 300p 335p *440p 510p 510p 535p PM 605p
+| 38.3 lv Washington (Un. Sta.) {= Washington (Union Station)} {♁ rail-auto} | AM AM AM 800 AM AM 900 1005 AM AM PM PM 200p PM PM PM †450p 530p 540p 550p †555p PM
+| 45.2 Silver Spring {+} | . . . 814 . . 913 1018 . . . . 214p . . . 503p 544p ●554p 604p 610p .
+| 54.3 Rockville {♁} | . . . - . [73] - - . . . . - . . [71] 522p - - - 626p .
+| 59.4 Gaithersburg {♁} | . . . - [55] Motor - - . . . . - . . PM 530p - - - 635p .
+| 80.4 Point of Rocks {+ ♁} | . . . 851 AM AM - - . . . . - . . †531p 604p - - - 705p .
+| 87.3 Brunswick {+ ♁} | . . . 911 †935 †1010 - - . . . . 300p . . 545p †620p - - - 718p .
+| 90.5 Weverton {♁} | . . . - Ψ940 f1016 - - . . . . - . . PM PM - - - PM .
+| 93.4 Harper's Ferry {+ ♁} | . . . 922 945 AM - 1111 . . . . 311p . . . . - - f658p . .
+| 100.7 Shenandoah Junc {= Junction} {+ ♁} | . . . 940 AM . - - . . . . 322p . . . . - - - . .
+| 111.6 Martinsburg {+ ♁} | . . . 1002 . . 1023 1136 . . . . 343p . . . . z700p z710p 724p . .
+| 119.2 North Mountain | . . . - . . - - . . . . - . . . . - - - . .
+| 125.3 Cherry Run | . . . - . . - - . . . . - . . . . - - - . .
+| 134.7 Hancock {+ ♁} | . . . 1037 . . - - . . . . 413p . . . . - - - . .
+| 140.3 Sir John's Run {♁} | . . . - . . - - . . . . - . . . . - - - . .
+| 144.4 Great Cacapon | . . . - . . - - . . . . - . . . . - - - . .
+| 157.2 Green Ridge {♁} | . . . - . . - - . . . . - . . . . - - - . .
+| 160.8 Magnolia {♁} | . . . - . . - - . . . . - . . . . - - - . .
+| 162.9 Paw Paw {♁} | . . . 1117 . . - - . . . . 450p . . . . - - - . .
+| 164.9 Okonoko {♁} | . . . - . . - - . . . . - . . . . - - - . .
+| 170.1 Green Spring {+ ♁} | . . . ■1132 . . - - . . . . - . . . . - - - . .
+| 184.2 Cumberland {+ ♁} | . . . 1153 . . AM 110p . . . . 526p . . . . - - 858p . .
+| ^ [ARRIVE | . . . AM . . . PM . . . . PM . . . . PM PM PM . .
+
+[table 3] Cumberland, Washington, Baltimore and local stations (eastward)
+at: 0.10 0.52 0.96 0.89
+date: March, 1948
+clock: Eastern
+reads: down
+cols: | 528 140 10-510 38 144 146 80 18 2 78 20 26-6 6 44 34 734 4 656 504 658 150 28 152
+name 10-510 = Washington Express
+name 18 = Cleveland Night Express
+name 2 = The National Limited
+name 20 = The Ambassador
+name 26-6 = The Columbian
+name 6 = The Capitol Limited. All-Pullman Train.
+name 4 = The Diplomat
+name 504 = The Marylander
+name 28 = The Royal Blue
+note 38 rows Dorsey to Mt. Winans = [48] the column below Fort Meade is headed 48 (a new train number standing in the column)
+note 10-510,18,20,26-6,6,4 rows Okonoko to Cherry Run = name printed sideways in place of the dashes
+note 2 rows Berwyn to Mt. Winans = name printed sideways in place of the dashes (the Fort Meade lines blank)
+note 504 rows Cherry Run to Rockville = name printed sideways in a column without times
+note 28 rows Berwyn to Mt. Winans = name printed sideways in place of the dashes (the Fort Meade lines blank)
+| ^ [LEAVE | . . AM . . . AM AM . . AM AM AM . AM AM . . . . . . .
+| Cumberland | . . *312 . . . *355 *408 AM . *505 *536 *549 . †600 §700 AM . . . . . .
+| Green Spring | . . - . . . - - - . - - - . 623 - - . . . . . .
+| Okonoko | . . - . . . - - - . - - - . 634 - - . . . . . .
+| Paw Paw | . . - . . . - - - . - - - . 644 - - . . . . . .
+| Magnolia | . . - . . . - - - . - - - . f651 - - . . . . . .
+| Green Ridge | . . - . . . - - - . - - - . - - - . . . . . .
+| Great Cacapon | . . - . . . - - - . - - - . f716 - - . . . . . .
+| Sir John's Run | . . - . . . - - - . - - - . f723 - - . . . . . .
+| Hancock | . . - . . . - - - . - - - . 735 810 - . . . . . .
+| Cherry Run | . . - . . . - - - . - - - . f750 - - . . . . . .
+| North Mountain | . . - . . . - - - . - - - . 801 - - . . . . . .
+| Martinsburg | . . 446 . . . 538 550 600 . 645 706 ♮720 . 819 842 940 . . . . . .
+| Shenandoah Junction | . . 504 . . . - - - . - - - . 842 859 - . . . . . .
+| Harper's Ferry | . . 516 ☽ . . - - - . f710 - - . 859 912 ♯1006 . . . . . .
+| Weverton | . . - AM . . - - - AM - - - . 905 - - . . . . . .
+| Brunswick | . . 527 †535 . . - - - †640 - - - . 914 923 - . . . . . .
+| Point of Rocks | . . - 544 . . - - - 650 - - - . 929 - - . . . . . .
+| Gaithersburg | . . - 617 . . - - - 725 - - - . 1007 - - . . . . . .
+| Rockville | . . - 627 . . - - - 736 - - - . 1017 - - . . . . . .
+| Silver Spring | . . 612 647 . . 700 710 720 755 805 821 835 . 1040 1011 1100 . . . . . .
+| arr Washington (Union Station) | AM AM 630 705 AM AM 720 730 740 810 825 840 855 AM †1105 1025 1120 PM PM PM PM PM PM
+| lve Washington (Union Station) | *100 †600 700 AM †705 †725 AM 745 800 AM 840 915 915 *1030 h1210p AM 1140 h100p *125p k145p *300p *345p h435p
+| Hyattsville | - f614 - . - - . - - . - - - - f1225p . - - - 159p - - -
+| Riverdale | - f617 - . - 735 . - - . - - - - f1230p . - - - 203p - - -
+| Berwyn | - f624 - . - - . - - . - - - - f1237p . - - - 208p - - -
+| Beltsville | - f629 - . - - . - - . - - - - f1243p . - - - 214p - - -
+| Muirkirk | - f634 - . - - . - - . - - - - f1248p . - - - f219p - - -
+| Laurel (Fort Meade Bus) | - 643 - . 725 746 . - - . - - - 1050 1255p . - 122p - 228p 321p - 454p
+| Ft. George G. Meade Jn. {= Junction} | - f653 - . - - . - - . - - - - 103p . - - - f237p - - -
+| Bridewell | - f656 - . - - . - - . - - - - - . - - - f240p - - -
+| Jessup (Fort Meade Bus) | - 658 - . 732 - . - - . - - - 1057 107p . - 130p - 242p 329p - 500p
+---
+<< See Note ◈
+| ar FORT MEADE | . . . . †800 . . . . . . . . 1125 . . . . . . 355p . 535p
+| lv FORT MEADE | . . . [48] a700 . . . . . . . . *1005 . . . . . . *250p . .
+>>
+---
+| Dorsey | - f703 - AM f736 - . - - . - - - - f114p . - - - 248p x332p - -
+| Relay | - 715 - †752 747 - . - - . - - - f1106 125p . - n140p - 300p 339p - -
+| Lansdowne | - - - 807 755 - . - - . - - - - 135p . - - - f310p - - -
+| Mt. Winans | - - - - - - . - - . - - - - - . - - - - - - -
+| Baltimore (Camden) | 145 730 738 820 †805 810 . 825 838 . 925 953 953 1118 h145p . 1218p 150p 201p 320p 353p 421p 520p
+| Baltimore (Mt. Royal) | 203 AM 746 AM AM AM . AM 846 . AM 1001 1001 1126 PM . 1226p PM 209p PM PM 429p 527p
+| ^ [ARRIVE | AM . AM . . . . . AM . . AM AM AM . . PM . PM . . PM PM
+
+[note] See Note on following page. (printed sideways between the mileage column and column 511)
+[note] Continued on following page. (printed sideways in the last column of the upper table)
+[note] {rail-auto} Rail-Auto Service available at this point. (printed sideways in the last column of the lower table)
+[note] Train 149 at Baltimore is printed "Noon" above *1200.
+[note] In column 37 a half moon stands above the PM heading at Hyattsville; in column 38 above the AM heading at Harper's Ferry and Weverton.
+[note] In the lower table column 2 prints "*" beside the dashes at Green Spring, column 4 likewise; neither has a time at Cumberland. These are the daily signs of those trains.
+[note] Fort Meade rows: the arrival line is printed above the departure line; the departure is from Fort Meade to the railroad station, the arrival is at Fort Meade from the station.
+[skipped] B&O emblems

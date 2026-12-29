@@ -1,0 +1,130 @@
+format: 2
+page: rail_0139
+printed: 129
+kind: timetable
+company: New York, Susquehanna and Western Railroad Company
+
+[signs]
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Daily, except Saturday, Sunday and holidays.
+d = Daily, except Sunday and holidays.
+e = Saturday and holidays only.
+f = Denotes train stops only on signal.
+g = Stops on holidays only.
+h = Holidays only.
+k = Saturday only.
+x = Saturday, Sunday and holidays only.
+y = Stops to discharge passengers.
+z = Stops Saturday and holidays only.
+♦ = Motor coach connection between Susquehanna Transfer and New York (Times Square Bus Terminal).
+Ψ (trident) = No passengers east of Hackensack.
+● = Does not carry baggage.
+
+[note] Holidays—The term "holidays" in this time-table applies to Thanksgiving Day, November 27, Christmas Day, December 25, New Year's Day, January 1, Washington's Birthday, February 23.
+
+[table BNY] Butler to New York. For additional service North Hawthorne, Paterson and New York, see below.
+at: 0.09 0.15 0.96 0.49
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 904 906 908 910 960 912 916 920 950 924 914 934
+days: | Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Sunday Sunday
+note 960 = Train 960's Motor Coach connection on holidays will arrive at Times Square at 8 40 a.m.
+note 920 = Train 920 will make connection with Train 818 (see table below) at Paterson (Broadway) for Times Square, New York, N.Y.
+kind 904,906,908,910,960,912,916,920,950,924,914,934 rows Times Sq. Bus Term., 260 W. 42d St., bet. 7th and 8th Ave., New York to Times Sq. Bus Term., 260 W. 42d St., bet. 7th and 8th Ave., New York = Bus
+| ^ | ● ● ● ● . . ● . . . ● ●
+| ^ [LEAVE | AM AM AM AM AM . AM AM PM PM AM PM
+| Butler | †459 †606 a634 a656 e704 . d727 d915 k259p a312p §616 §820p
+| Bloomingdale | - - - - f706 . - - - - - -
+| Pompton Junction | - f- - - f708 . - - - - - -
+| Pompton Lakes | 504 612 639 701 710 . 732 924 304p 320p 621 825p
+| West Oakland | f509 f617 f645 f705 f715 . f736 f929 - f- f625 f830p
+| Oakland | 510 619 647 708 716 . 739 932 310p 325p 626 833p
+| Crystal Lake | - f621 f650 712 719 . f742 f934 - - f629 837p
+| Campgaw | 514 624 653 716 722 . 746 938 314p 329p 632 841p
+| Wyckoff | 517 627 656 720 725 . 749 942 317p 333p 635 844p
+| Wortendyke | 520 630 659 723 728 ● 752 946 320p 336p 638 847p
+| Midland Park | 523 633 702 726 731 AM 755 949 323p 339p 641 850p
+| North Hawthorne | 527 637 706 730 735 a735 759 953 327p 343p 645 853p
+| Hawthorne | 529 639 708 733 737 - 802 957 330p 347p 647 856p
+| Riverside | 531 642 710 - 739 738 - f959 - f349p 649 858p
+| Paterson (Broadway) | 534 647 713 739 743 742 807 1006 336p 403p 703 903p
+| Vreeland Avenue | 537 650 716 742 746 745 810 1009 f339p 406p 706 906p
+| East Paterson | 539 652 718 - 748 747 813 1011 341p 408p 708 908p
+| Passaic Junction | f541 655 721 - 750 750 - f1013 - f409p f711 -
+| Rochelle Park | 543 658 724 - 753 753 818 1016 344p 413p 714 -
+| Maywood | 545 700 726 - 755 755 820 1018 346p 416p 716 912p
+| Prospect Avenue | - 702 728 - 757 757 822 1020 - - f718 -
+| Hackensack | 548 704 730 - 759 800 825 1023 359p 422p 720 915p
+| Bogota | 550 707 732 - 801 802 - f1025 - - f722 -
+| Ridgefield Park | 554 710 735 - 804 805 - f1028 f402p f425p f724 -
+| Little Ferry | 557 712 737 - 806 807 - 1030 f404p 427p 726 -
+| Babbitt | f- z- 742 - 810 813 - - f408p f431p f729 f-
+| North Bergen | y- - 746 - - - - - - - - -
+---
+| Susquehanna Transfer {♦} | . 720 747 801 815 817 838 . . 435p 733 925p
+---
+| Jersey City | 615 730 757 812 825 827 847 1047 422p 444p 743 935p
+| Chambers Street {New York} | 639 744 811 826 840 840 903 1104 434p 502p 754 954p
+| ^ New York, [ARRIVE | AM AM AM AM AM AM AM AM PM PM AM PM
+---
+| Times Sq. Bus Term., 260 W. 42d St., bet. 7th and 8th Ave., New York {♦} | . 740 805 816 830 832 853 . . 450p 748 940p
+| ^ New York. [ARRIVE | . AM AM AM AM AM AM . . PM AM PM
+
+[table ADD] Additional Service—North Hawthorne and Paterson to New York. Week-days.
+at: 0.09 0.49 0.96 0.68
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 850 804 806 808 810 810 812 814 816 818 820 822 824 826 828 924 830 832 834 836 838 840 842 844 846
+kind 850,804,806,808,810,810@2,812,814,816,818,820,822,824,826,828,924,830,832,834,836,838,840,842,844,846 rows Times Sq. Bus Term., 260 W. 42d St., bet. 7th and 8th Ave., New York to Times Sq. Bus Term., 260 W. 42d St., bet. 7th and 8th Ave., New York = Bus
+| ^ | . ● . . . . . . . . . . . . . . . . ● . . . . . .
+| LEAVE | . . . . . . . . . . . . . . . PM . . PM . . . . . .
+| North Hawthorne | . . . . . . . . . . . . . . . a343p . . a515p . . . . . .
+| Hawthorne | ●Ψ . ● ● ● ● ● ● ● ● ● ● ● ● ● 347p ● ● 517p ● ● ● ● ● ●
+| Riverside | AM AM AM AM AM AM AM AM AM AM AM Noon PM PM PM f349p PM PM 518p PM PM PM PM PM PM
+---
+| Paterson City (Straight St.) {lv} | †1215 d630 †700 d730 d800 h800 d830 †900 d930 †1000 †1100 †1200p †100p †200p †300p a400p x400p †500p 530p †600p a630p †700p †800p †900p †1000p
+---
+| Paterson (Broadway) | 1218 633 703 733 803 803 833 903 933 1003 1103 1203p 103p 203p 303p 403p 403p 503p 533p 603p 633p 703p 803p 903p 1003p
+| Vreeland Avenue | 1221 636 706 736 - 806 836 906 936 1006 1106 1206p 106p 206p 306p 406p 406p 506p 536p 606p 636p 706p 806p 906p 1006p
+| East Paterson | 1223 - - - - - 838 - - 1008 1108 - 108p - 308p 408p 408p 508p 538p - - 708p - 908p -
+| Passaic Junction | - - - - - - - - - - - - - - - f409p - - - - - - - - -
+| Rochelle Park | - 640 710 - - - 841 - 940 f1011 f1111 - f111p f210p f311p 413p - f511p - f610p - f711p 810p - 1010p
+| Maywood | - 642 712 - - 812 - 912 - f1013 - f1212p - f212p - 416p f412p - f542p g- f642p f713p - 912p -
+| Hackensack | 1230 645 715 - - 815 845 915 945 1015 1115 1215p 115p 215p 315p 422p 415p 515p 545p 615p 645p 715p 815p 915p 1015p
+---
+| Susquehanna Transfer {♦} | AM 655 725 750 820 825 855 925 955 1025 1125 1225p 125p 225p 325p 435p 425p 525p 555p 625p 655p 725p 825p 925p 1025p
+---
+| Times Sq. Bus Term., 260 W. 42d St., bet. 7th and 8th Ave., New York {♦} | . 710 740 805 835 840 910 940 1010 1040 1140 1240p 140p 240p 340p 450p 440p 540p 610p 640p 710p 740p 840p 940p 1040p
+| ^ New York. [ARRIVE | . AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+
+[table SUN] North Hawthorne and Paterson to New York. Week-days (848) and Sunday.
+at: 0.09 0.68 0.96 0.87
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 848 850 914 810 814 818 820 822 824 826 828 830 832 836 840 842 934 846 848
+days: | Week-days Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday Sunday
+kind 848,850,914,810,814,818,820,822,824,826,828,830,832,836,840,842,934,846,848@2 rows Times Sq. Bus Term., 260 W. 42d St., bet. 7th and 8th Ave., New York to Times Sq. Bus Term., 260 W. 42d St., bet. 7th and 8th Ave., New York = Bus
+| ^ | . . ● . . . . . . . . . . . . . ● . .
+| LEAVE | . . AM . . . . . . . . . . . . . PM . .
+| North Hawthorne | . . §645 . . . . . . . . . . . . . §853p . .
+| Hawthorne | ● ●Ψ 647 ● ● ● ● ● ● ● ● ● ● ● ● ● 856p ● ●
+| Riverside | PM AM 649 AM AM AM AM Noon PM PM PM PM PM PM PM PM 858p PM PM
+---
+| Paterson City (Straight St.) {lv} | †1115p §1215 §700 §800 §900 §1000 §1100 §1200p §100p §200p §300p §400p §500p §600p §700p §800p §900p §1000p §1115p
+---
+| Paterson (Broadway) | 1118p 1218 703 803 903 1003 1103 1203p 103p 203p 303p 403p 503p 603p 703p 803p 903p 1003p 1118p
+| Vreeland Avenue | 1121p 1221 706 806 906 1006 1106 1206p 106p 206p 306p 406p 506p 606p 706p 806p 906p 1006p 1121p
+| East Paterson | 1123p 1223 708 - - 1008 1108 - 108p - 308p 408p 508p - 708p - 908p - 1123p
+| Passaic Junction | - - f711 - - - - - - - - - - - - - - - -
+| Rochelle Park | - - 714 - - f1011 f1111 - f111p f210p f311p - f511p - f711p 810p - 1010p -
+| Maywood | 1127p - 716 812 912 f1013 - f1212p - f212p - f412p - f612p f713p - 912p - 1127p
+| Hackensack | 1130p 1230 720 815 915 1015 1115 1215p 115p 215p 315p 415p 515p 615p 715p 815p 915p 1015p 1130p
+---
+| Susquehanna Transfer {♦} | 1140p AM 733 825 925 1025 1125 1225p 125p 225p 325p 425p 525p 625p 725p 825p 925p 1025p 1140p
+---
+| Times Sq. Bus Term., 260 W. 42d St., bet. 7th and 8th Ave., New York {♦} | 1155p . 748 840 940 1040 1140 1240p 140p 240p 340p 440p 540p 640p 740p 840p 940p 1040p 1155p
+| ^ New York. [ARRIVE | PM . AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM

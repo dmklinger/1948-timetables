@@ -1,0 +1,6 @@
+# Pool trains: several railroads print them in tables of their own and honour each other's tickets, but each train is run by one of them, from end to end.
+# company = numbers | the others that print them
+# Portland and Seattle: 457 and 458 use the Union Station in Seattle, that of the Union Pacific, the others that in King Street (pp. 848, 1084 and 1101)
+Union Pacific Railroad = 457 458 | Great Northern Railway, Northern Pacific Railway
+Great Northern Railway = 459 460 | Union Pacific Railroad, Northern Pacific Railway
+Northern Pacific Railway = 401 402 407 408 | Union Pacific Railroad, Great Northern Railway

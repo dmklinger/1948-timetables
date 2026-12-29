@@ -1,0 +1,6 @@
+# Trains that the Guide does not print, though it says that they run. The site shows them, marked as a guess, with this sentence.
+# One line for each page: "rail 1199 = towns: the sentence". For every train that this page prints to one of these towns, one comes back: it leaves there at the hour at which the printed one leaves its first station, on the same days, and takes
+# the same time from station to station (guessed in mend.py). With "at once" after the page it leaves as
+# soon as the printed one has come: "Buses return immediately upon arrival". Trains that another page prints both ways are not on that page any more when this is done, and get none.
+rail 1199 = Waukegan, IL | Great Lakes, IL | Mundelein, IL: The Guide prints only the northbound local trains of the North Shore Line and says that southbound service is of equal frequency. The southbound locals are our guess: as many trains, at the same hours and with the same running times.
+bus 469 at once = Little Falls, NY: The Guide prints only the buses to Little Falls and says that they return to Utica immediately upon arrival. That they take an hour on the way back as well is our guess.

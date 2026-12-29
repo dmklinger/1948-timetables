@@ -1,0 +1,166 @@
+page: rail_0391
+printed: 381
+kind: timetable
+company: Jersey Central Lines
+text: Eastern Standard time
+
+[signs]
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Daily, except Saturday and Sunday.
+b = Leave Elizabethport 6 30 a.m.
+c = Change at Elizabethport; on Saturdays arrive 10 minutes later.
+d = Change at East Ferry Street.
+e = Change at Elizabethport; will not stop Saturdays.
+f = Stops on notice to take or leave passengers.
+g = Stops on notice to take passengers.
+h = Change at Newark Airport and Elizabethport; will not stop Saturdays or November 27, December 25, January 1 or February 23.
+i = Stops only November 4; change at Elizabethport and East Ferry Street.
+k = Saturday only.
+l = Runs holidays only.
+n = Change at Elizabethport and Newark Airport.
+o = Change at Jersey City; connecting train stops at all stations, Jersey City to West Side Ave.
+p = Change at Newark Airport.
+q = Change at Elizabethport; will not stop on holidays.
+t = Change at Elizabethport; will not stop on Saturdays or holidays.
+u = Change at East Ferry St., and Elizabethport; daily, except Saturday and Sunday and November 27, December 25, January 1 and February 23.
+x = Change at East Ferry Street and Elizabethport.
+y = Stops on notice to conductor to leave passengers.
+z = Stops holidays only.
+♮ = Stops Saturday only.
+Ψ (trident) = Change at Elizabethport; on Saturdays and holidays leaves 7 35 a.m.
+♯ = Change at Elizabethport and Newark Airport; will not stop Saturdays.
+: = Change at Elizabethport; on Saturdays and holidays arrives 5 27 p.m.
+■ = Change at Elizabethport; on Saturday arrives 4 minutes later.
+● = Change at Elizabeth.
++ = Coupon stations.
+
+[note] The signs are explained on page 382 (scan rail_0392), "Explanation of Signs, Pages 381 and 382".
+
+[table 13] New York, Asbury Park, Point Pleasant and New Jersey Coast Resorts
+date: 1948-03-01
+clock: Eastern
+reads: down
+cols: | 3303 3201 3305 3103 3307 3309 4005 3315 4017 3319 3203 3503 4009 4309 3323 4011 4927 3325 4313 3327
+note 3309 = Dining Car.
+note 3319 = Will not run holidays.
+note 3203 = Will not run holidays.
+name 3503 = The Newarker
+note 3503 = Through Train from Newark. Will not run holidays.
+note 4009 = Will not run holidays.
+note 4309 = Through Train from Newark. Will not run holidays. Stops at Newark Airport 454 p.m.
+note 4011 = Will not run holidays.
+note 3325 = Will not run holidays.
+name 4313 = Bay Shore Special
+note 4313 = Through train from Newark. Will not run holidays.
+| 0 lv New York (Liberty-Cortlandt St.) {+} | †300 †708 †825 †1035 †1200p k1230p k120p k140p k310p a340p †345p †●400p a420p - †440p a445p †500p a510p - a530p
+| 1.0 lv Jersey City {+} | 332 720 838 1048 1212p 1242p 133p 152p 322p 352p 358p ●413p 433p - 452p 457p 512p 522p - 542p
+---
+| lv Jackson Avenue | - o654 o821 - o1156 - o114p o114p o300p - - - o415p - o415p o415p - o507p - o507p
+---
+| lv Newark (Broad St.) {+} | - ●713 ●838 - ●1210p - ●120p ●150p ●312p ●347p ●347p 430p - a444p ●444p ●444p ●509p ●509p a537p ●542p
+| lv Newark (Ferry St.) {+} | - ●715 ●840 - ●1212p - ●122p ●152p ●314p ●349p ●349p - - 446p ●446p ●446p ●511p ●511p - ●544p
+---
+| lv Kearny | - - - - - - - - - - e400p e400p - p444p h444p n444p u450p x450p d527p u527p
+---
+| lv Elizabeth {+} | ●342 Ψ729 ●833 ●1105 ●1217p ●1251p - ●147p - ●335p ●404p ●404p ●436p ●436p ●458p ●458p q521p ●521p - ●549p
+---
+| 10.6 lv Elizabethport {+} | 353 744 858 1113 1230p g1258p 150p 209p 339p g406p 416p 443p g451p 500p g509p g513p 542p 539p 552p 558p
+| 11.5 arr Elizabeth Avenue | - 747 - 1117 - - - - - - 419p - - - - - 545p - - -
+| 12.4 Bayway | - 749 - - - - - - - - - - - - - - - - - -
+| 14.5 Tremley | - 753 - f1121 - - - - - - - - - - - - - - - -
+| 15.9 West Carteret | - 756 - 1124 - - - - - - - - - - - - 551p - - -
+| 17.9 Port Reading | 405 800 - 1128 - - - - - - 428p - - 510p - - 554p - - -
+| 19.0 Sewaren | - 803 - 1132 - - - - - - 431p - - - - 524p 556p - - -
+| 20.2 Barber | - 806 - 1135 - - - - - - 434p - - - - - - - - -
+| 22.1 Perth Amboy {+} | 434 815 915 1145 1246p - - 225p 355p - 440p 500p - 518p - 532p 602p - - 614p
+| 24.1 South Amboy | 448 830 920 1151 - - - - - - 445p - - - - 537p 606p - - -
+| 25.8 Morgan (Laurence Harbor) | - f834 - f1154 - - - 232p - - 448p - - - - - 609p - - -
+| 28.1 Cliffwood | - 838 - f1158 - - - - - - 451p - - - - - 612p - - -
+| 29.3 Matawan {+} | 503 842 931 1203p 100p - 216p 240p 407p - 455p 511p 516p 530p z534p 546p 616p - 619p 625p
+| 31.1 Hazlet | 507 - - - - - - - - - 459p - - - - - - - - 629p
+| 35.3 Middletown | 514 - - - - - - 247p - - 505p - - - - - - 609p - 634p
+| 39.1 Red Bank {+} | 537 - 947 - 114p 133p - 255p - 442p 512p 524p - - 548p - - 615p - 641p
+| 41.5 Little Silver-Oceanport | 542 - - - - - - 259p - - - 528p - - 552p - - - - 645p
+| 44.0 Branchport (Long Branch) | - - - - - - - - - - - 532p - - 556p - - - - 649p
+| 45.1 Long Branch {+} | 605 - 1001 - 126p 143p - 308p - 452p - 537p - - 600p - - 624p - 653p
+| 45.9 W. End-W. Long Branch | - - - - - - - - - - - - - - - - - 627p - 656p
+| 47.3 Elberon-Oakhurst (Long Branch) | 609 - 1005 - 130p 147p - 313p - 456p - 541p - - 605p - - 630p - 659p
+| 48.8 Deal | - - - - - - - - - - - - - - - - - 633p - -
+| 49.3 Allenhurst | 615 - 1009 - 134p 151p - 317p - - - 545p - - 609p - - 635p - 703p
+| 50.1 North Asbury Park {+} | 617 - - - - 154p - - - - - 548p - - 612p - - 637p - -
+| 50.8 Asbury Park-Ocean Grove | 637 - 1016 - 139p 157p - 324p - 503p - 551p - - 617p - - 640p - 707p
+| 51.7 Bradley Beach | 640 - 1019 - 142p 200p - 327p - - - 554p - - 620p - - 643p - -
+| 52.6 Avon-by-the-Sea (Neptune City) | 644 - 1022 - 145p - - 330p - - - 557p - - - - - 645p - 711p
+| 53.4 Belmar | 649 - 1025 - 148p 204p - 334p - 509p - 600p - - 624p - - 648p - 714p
+| 55.5 Spring Lake-Spring Lake Heights {+} | 654 - 1030 - 152p 208p - 339p - 513p - 604p - - 628p - - 652p - 718p
+| 56.9 Sea Girt | 657 - - - 155p 211p - 342p - 516p - 607p - - 631p - - 655p - 721p
+| 57.6 Manasquan | 704 - 1035 - 158p 214p - 345p - 519p - 610p - - 634p - - 658p - 723p
+| 59.6 Point Pleasant {+} | 721 - 1040 - 202p 218p - 349p - 523p - 614p - - 638p - - 702p - 727p
+| 60.7 ar Bay Head Junction | 724 - 1043 - 205p 221p - 352p - 526p - 617p - - 641p - - 705p - 730p
+
+[table 13] New York, Asbury Park, Point Pleasant and New Jersey Coast Resorts (towards New York)
+date: 1948-03-01
+clock: Eastern
+reads: down
+cols: | 4012 4000 3302 3352 4300 3200 4002 3304 4902 4950 3306 4004 3308 4008 3314 3316 3106 3322 3324 3204 3326
+note 4012 = Through Train to Kearny. Will not run February 23.
+note 4000 = Will not run holidays.
+note 3302 = Will not run holidays.
+note 4300 = Through Train to Newark.
+note 3200 = Will not run holidays.
+note 4002 = Will not run holidays.
+note 3304 = Will not run holidays.
+note 4902 = Will not run holidays.
+note 4950 = Runs holidays only.
+note 3306 = Will not run holidays.
+note 4004 = Will not run holidays.
+note 4008 = Will not run holidays.
+| lv Bay Head Junction | - - †519 l511 - - - a618 - - †653 - †727 - †815 †1121 - †356p †638p - -
+| Point Pleasant | - - 522 514 - - - 621 - - 656 - 730 - 818 1124 - 400p 641p - -
+| Manasquan | - - 526 518 - - - 625 - - 702 - 734 - 822 1128 - 404p 645p - -
+| Sea Girt | - - - 521 - - - - - - 704 - - - 825 1131 - 407p - - -
+| Spring Lake-Spring Lake Heights | - - 530 524 - - - 630 - - 707 - 739 - 828 1134 - 410p 650p - -
+| Belmar | - - 533 528 - - - 634 - - 711 - 743 - 832 1138 - 414p 654p - -
+| Avon-by-the-Sea (Neptune City) | - - 535 530 - - - 637 - - 713 - 745 - - - - - - - -
+| Bradley Beach | - - 538 533 - - - 640 - - 716 - - - 836 1142 - 418p 658p - -
+| Asbury Park-Ocean Grove | - - 541 536 - - - 643 - - 719 - 750 - 839 1147 - 423p 701p - -
+| North Asbury Park | - - 543 538 - - - 645 - - 721 - 752 - 842 - - - - - -
+| Allenhurst | - - 546 541 - - - 648 - - 724 - 755 - 845 1151 - 428p 705p - -
+| Deal | - - - - - - - - - - 726 - - - - - - - - - -
+| Elberon-Oakhurst (Long Branch) | - - 550 545 - - - 652 - - 729 - 759 - 850 1155 - 432p 709p - -
+| W. End-W. Long Branch | - - - 548 - - - 655 - - 732 - - - 853 - - - - - -
+| Long Branch | - - 554 551 - - - 658 - - 735 - 803 - 857 1201p - 438p 713p - -
+| Branchport (Long Branch) | - - 557 554 - - - 701 - - - - - - 900 - - - - - -
+| Little Silver-Oceanport | - - 601 558 - - - 706 - - - - 809 - 905 1207p - 445p 719p - -
+| Red Bank | - - 606 602 - †649 - 711 - - 745 - 813 - 911 1213p - 452p 723p †735p †831p
+| Middletown | - - 613 608 - 655 - 717 - - 751 - - - - - - - - f741p 839p
+| Hazlet | - - 619 613 - - - 723 - - - - - - - - - - - f747p 846p
+| Matawan | †540 †611 623 618 †633 705 a719 728 †734 l734 - †801 825 a830 924 1225p †418p 507p 735p 751p 853p
+| Cliffwood | 543 f614 - f621 - - - - 737 737 - - - - - - - - - f755p -
+| Morgan (Laurence Harbor) | 546 618 - 624 639 711 - - 740 740 - - - - - - - - - f759p -
+| South Amboy | 550 621 - 627 - 714 - - 743 743 - 810 - - 933 1234p 431p 518p - 803p 902p
+| Perth Amboy | 555 626 - 632 - 719 - - 748 748 - - ♮836 843 938 1239p 438p 523p - 808p 916p
+| Barber | 600 - - - - - - - 753 753 - - - - - - 443p 529p - - -
+| Sewaren | 603 632 - 638 - 726 - - 756 756 - - ♮839 849 - - 446p - - 815p f922p
+| Port Reading | 606 635 - 641 - 728 - - 759 759 - - - - - - 449p - - 819p -
+| West Carteret | - - - - - - - - f803 f803 - - - - - - f452p - - - -
+| Tremley | - - - - - f733 - - f806 f806 - - - - - - f455p - - - -
+| Bayway | - - - - - - - - 809 - - - - - - - 500p - - - -
+| Elizabeth Avenue | 615 644 - 648 - 738 - - 813 813 - - - - - - 503p - - 827p -
+| arr Elizabethport | b619 648 651 651 705 742 748 - 817 817 y822 828 y850 901 954 1254p 506p 544p 801p 830p 934p
+---
+| arr Elizabeth | ●645 ●711 ●711 - ●741 ●826 ●826 - ●826 ●826 ●849 ●849 - ●940 ●1037 ●107p :514p ●603p ●809p - ●1002p
+---
+| arr Kearny | 641 e726 e726 i739 t726 ♯808 n808 - - - - - - - - - - - - - -
+---
+| arr Newark (Ferry Street) | - ●718 ●718 ●718 718 ■805 ●805 - - ●838 - - ●921 ●921 ●1010 ●113p ●526p ●558p ●827p - -
+| arr Newark (Broad Street) | - ●721 ●721 ●721 721 ■808 ●808 - ●845 ●841 ●845 ●845 ●924 ●924 ●1013 ●117p ●529p ●601p ●830p - -
+---
+| arr Jackson Avenue | - o725 o725 - - o812 - - o850 - o850 - - - o1025 o136p - o611p - o905p o1005p
+---
+| arr Jersey City | c643 704 709 716 q735 759 806 809 837 844 837 844 908 918 1012 111p 535p 559p 817p 849p 953p
+| arr New York (Liberty-Cortlandt St.) | c655 716 721 730 q747 815 822 822 850 856 850 856 920 931 1024 124p 548p 611p 830p 901p 1008p
+
+[note] For Explanation of Signs, see following page. Continued on following page.
+[skipped] Jersey Central emblem

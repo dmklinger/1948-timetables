@@ -1,0 +1,106 @@
+format: 2
+page: rail_0164
+printed: 154
+kind: timetable, notes
+company: Jamestown, Westfield & Northwestern R.R. Co.
+text: Bus service between Jamestown and Westfield.
+text: Has track connection with the New York Central R.R. at Westfield, Pennsylvania R.R. at Mayville, Erie R.R. at Jamestown. Handles all foreign equipment.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
++ = Coupon stations.
+
+[note] General Office—Jamestown, N. Y.
+[skipped] lists of officers of the companies on the page
+
+[table JWNW] Bus service between Jamestown and Westfield.
+at: 0.11 0.135 0.81 0.26
+date: 1948-03
+clock: Eastern
+kind 14,12,10,8,6,4,2,1,3,5,7,9,11,13 = bus
+cols: 14 12 10 8 6 4 2 | 1 3 5 7 9 11 13
+PM PM PM PM AM AM AM | ^ (Eastern time.) | AM AM PM PM PM PM PM
+*805p *700p *455p *100p *1045 *720 *500 | 0 lve. Jamestown arr. {+} | 740 1035 130p 450p 755p 945p 1115p
+822p 717p 512p 117p 1102 737 517 | 5.0 Greenhurst | 723 1018 113p 433p 738p 928p 1058p
+833p 728p 523p 128p 1113 748 528 | 11.1 Bemus Point {+} | 712 1007 102p 422p 727p 917p 1047p
+842p 737p 532p 137p 1122 757 537 | 13.4 Warners | 705 1000 1255p 415p 720p 910p 1040p
+845p 740p 535p 140p 1125 800 540 | 14.6 Maple Springs | 702 957 1252p 412p 717p 907p 1037p
+854p 749p 544p 149p 1134 809 549 | 18.1 Dewittville {+} | 654 949 1244p 404p 709p 859p 1029p
+856p 751p 546p 151p 1136 811 551 | 18.8 Point Chautauqua | 653 948 1243p 403p 708p 858p 1028p
+903p 758p 553p 158p 1143 818 558 | 22.4 Mayville (Chaut. Street) | 647 942 1237p 357p 702p 852p 1022p
+919p 814p 609p 214p 1159 834 614 | 29.2 Westfield (Main Street) | 628 923 1218p 338p 643p 833p 1003p
+920p 815p 610p 215p 1200p 835 613 | 29.7 Westfield (N.Y.C.Station) | *625 *920 *1215p *335p *640p *830p *1000p
+PM PM PM PM Noon AM AM | ^ ARRIVE LEAVE | AM AM PM PM PM PM PM
+
+[note] MISPRINT? column 2: Westfield (Main Street) 6 14, Westfield (N.Y.C.Station) 6 13.
+
+[table NYC-East] N. Y. C. East
+at: 0.11 0.26 0.81 0.37
+date: 1948-03
+clock: Eastern
+company: New York Central
+cols: 14 12 10 8 6 4 2 | 1 3 5 7 9 11 13
+name 6 rows Springfield to Boston = Empire State Express. All seats reserved. (printed sideways, running down into the table below)
+PM PM PM PM PM AM . | ^ LVE.] N. Y. C. East [ARR. | AM AM . PM PM . PM
+933p 825p 746p 330p 1208p 840 . | Westfield | 613 917 . 225p 617p . 940p
+1045p 940p 925p 520p 110p 945 . | arr Buffalo lve | 510 810 . 114p 515p . 827p
+. . PM 628p 341p . . | Niagara Falls | . . . 1201p 330p . 550p
+1205 1107p . 657p 237p 1118 . | Rochester | - 620 . 1123 352p . 656p
+126 1236 . 840p 400p 1256p . | Syracuse | 205 440 . 935 228p . 500p
+225 135 . 956p 453p 157p . | Utica | 104 333 . 800 132p . 329p
+400 327 . 1215 642p 355p . | Albany | 1110p 140 . 520 1142 . 1240p
+700 . . 500 945p 720p . | New York | 805p 1135p . 135 *900 . 915
+735 635 . 400 PM 647p . | Springfield | 705p 915p . 159 †714 . AM
+847 802 . 553 . 811p . | Worcester | 555p 805p . 1226 †522 . .
+955 910 . 720 . 925p . | Boston | 450p 700p . 1100p †340 . .
+AM AM . AM . PM . | ^ ARRIVE] [LEAVE | PM PM . PM AM . .
+
+[table NYC-West] N. Y. C. West
+at: 0.11 0.37 0.81 0.495
+date: 1948-03
+clock: Eastern; Chicago, Indianapolis and St. Louis Central, as marked beside the names
+company: New York Central
+cols: 14 12 10 8 6 4 2 | 1 3 5 7 9 11 13
+name 6 rows Westfield to Toledo = Empire State Express. All seats reserved. (printed sideways)
+name 9 rows Westfield to Columbus = Empire State Express. All seats reserved. (printed sideways)
+PM . PM PM - AM AM | ^ LVE.] N. Y. C. West [ARR. | AM AM PM PM - PM PM
+940p . 617p 225p - 917 613 | Westfield | 543 840 1208p 330p - 825p 933p
+1022p . 648p 300p - 956 645 | arr Erie lve | 510 810 1140 250p - 748p 905p
+1230 . 840p 520p - 1210p 855 | Cleveland | 225 620 955 1230p - 540p 655p
+. . 940p . - 1240p . | Youngstown | 120 . AM 1205p - . 628p
+. . 1115p . - 215p . | Pittsburgh | 1130p . . 1030 - . 500p
+315 . 115 757p - 258p 125p | Toledo | 1159p 400 . 945 - 305p 430p
+510 . 510 950p . . 405p | Detroit | . 1125p . 800 - 120p .
+1145 . 1145 530 . . . | Grand Rapids | . . . 1150p - . .
+710 . 555 1230 . 730p 500p | Chicago (Cent. time) | 540p 1100p . 100 - 935 1130
+345 . . 900p . 320p . | Columbus | 815p 110 . 810 - 1215p 315p
+705 . . 515 . 620p . | Cincinnati | 520p 905p . . . 915 1230p
+640 . 220 1205 . PM 515p | Indianapolis (Cent. time.) | 530p 1040p . 435 . AM PM
+1130 . 725 710 . . 1045p | St. Louis (Cent. time.) | 1140 600p . 1132p . . .
+AM . AM AM . . PM | ^ ARRIVE] [LEAVE | AM PM . PM . . .
+
+[table HTW] HOOSAC TUNNEL & WILMINGTON R.R. Bus Service on Highway.
+at: 0.11 0.60 0.53 0.67
+date: 1948-03
+clock: Eastern
+company: Hoosac Tunnel & Wilmington R.R.
+¹ = Connection— With Boston & Maine R. R.
+† = Daily, except Sunday.
+kind 4,2,1,3 = bus
+cols: 4 2 | 1 3
+†425p{PM} †1000{AM} | 0 lve. Hoosac Tunnel, Mass. arr. {¹} | 920{AM} 350p{PM}
+445p{»} 1020{»} | 6 Monroe Bridge P.O., Mass. | 855{»} 322p{»}
+515p{»} 1050{»} | 10 Readsboro P.O., Vt. | 835{»} 305p{»}
+530p{»} 1105{»} | 15 Whitingham P.O., Vt. | 815{»} 245p{»}
+545p{»} 1120{»} | 20 Jacksonville P.O., Vt. | 800{»} 230p{»}
+605p{PM} 1140{AM} | 25 ar Wilmington P.O., Vt. lv | †740{AM} †210p{PM}
+
+[note] Hoosac Tunnel & Wilmington R.R., General Offices—Readsboro, Vt. Bus Service on Highway. Freight Service on Rails between Hoosac Tunnel and Readsboro, between Readsboro and Wilmington by truck.
+[note] Connecting at Hoosac Tunnel with No. 51—West B. & M. Train 6 50 a m; No. 54—East B. & M. Train 9 50 a m; No. 57—West B. & M. Train 3 52 p m; No. 60—East B. & M. Train 4 22 p m.
+[note] Connection— ¹ With Boston & Maine R. R.
+[note] Saratoga & Schuylerville Railroad Corporation, General Offices: Saratoga Springs, N.Y. Daily Freight Service only. March, 1948.
+[note] Stations (miles): Saratoga Branch: 0 Saratoga Springs, 4.29 Schuyler Junction. Schuylerville Branch: 0 Schuylerville, 1.30 Victory Mills, 7.92 Schuyler Junction. 0 Schuyler Junction, 5.98 Wayville, 12.80 Stillwater Junction, 14.10 Mechanicville (B. & M.).
+[note] Connection. At Stillwater Junction, N.Y.—With Boston and Maine R.R.
+[note] Grafton & Upton Railroad Co., General Offices—Hopedale, Mass. Freight service between Milford and North Grafton through Hopedale, Upton, West Upton and Grafton, by Diesel Electric Locomotives. U. S. Mail and Railway Express service at all stations, except Milford. No passenger service. Connects with N. Y. N. H. & H. R.R. at Milford and B. & A. R.R. at North Grafton. March, 1948.
+[note] Niagara Junction Railway (Electric). 38 Miles. 8 Locomotives (Electric). Connections with New York Central, Erie and Lehigh Valley Railroads at Niagara Falls, N.Y. Freight Traffic only. March, 1948.

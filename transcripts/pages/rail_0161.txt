@@ -1,0 +1,158 @@
+format: 2
+page: rail_0161
+printed: 151
+kind: timetable
+company: The Delaware and Hudson Railroad Corporation
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only.
+a = Stops only to discharge passengers.
+e = Passenger must hold reserved seat.
+f = Stops on signal.
+k = Saturday only.
+n = Stops to pick up passengers for Delanson and beyond.
+o = Stops to pick up passengers for Binghamton and beyond.
+p = Stops only to discharge revenue passengers from points south of Delanson.
+t = Stops only to discharge passengers from Albany and Delanson.
+u = Stops to receive passengers for Troy and points south.
+x = Stops on signal Sunday only.
+z = Stops on signal to receive or discharge revenue passengers.
+♮ = Passengers on C.P. Ry. train leaving Quebec 600 p.m., en route New York, should transfer at Montreal West to D. & H. train No. 10, leaving 1014 p.m.
+♯ = Stops to discharge passengers from Albany and Delanson, and to pick up passengers for Binghamton.
+■ = Stops on signal to discharge passengers from Montreal or points beyond and receive passengers for Albany, Troy or points beyond.
+● = United Traction Co. bus leaves Troy station 400 p.m. for Albany.
+⊡ = Non-agency station; no baggage handled.
++ = Coupon stations
+♁ = Telegraph stations.
+
+[note] Standard: Eastern time.
+[note] For Equipment, see page 149.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 1] Champlain and Saratoga Divisions
+at: 0.08 0.11 0.93 0.59
+date: 1947-12-07
+clock: Eastern
+reads: down
+cols: | 40 2 18 34 4 8 10
+note 34 rows Willsboro to Dresden = The Laurentian. (printed sideways beside the column)
+name 34 = The Laurentian
+note 40 rows Fort Ticonderoga to Fort Edward = No baggage carried. (printed sideways in the column above where the train begins)
+name 10 = Montreal Limited.
+note 10 rows Plattsburg to Mechanicville = Montreal Limited. AIR-CONDITIONED. (printed sideways in the column)
+| ^ [LEAVE | . . . AM . . PM/PM
+| Ottawa (Can. Pac. Ry.) | . . . *415 . . *420p/*540p
+---
+| ^ (Can. Pac. Ry.) | . . . PM . . PM
+| lv Quebec (Palais Sta.) | . . . *1155p . . ♮*600p
+---
+| ^ (Windsor Station.) | . . . AM . PM PM
+| lv Montreal (N.J.Ry.) | . . . *930 . *825p *1000p
+| Westmount | . . . 936 . 831p 1007p
+| Montreal West (N.J.Ry.) | . . . 942 . 837p 1014p
+| ar Rouses Point (D.&H.) | . . . 1040 . 945p u1110p
+---
+| ^ | . . AM AM . PM PM
+| 0 lv Rouses Point (D.&H.) | . . *845 *1049 . *955p *1115p
+| 7.7 Chazy | . . 857 - . 1009p -
+| 14.0 West Chazy | . . 920 - . f1019p -
+| ^ | . AM . . . . .
+| 23.3 ar Plattsburg | . . 940 1119 . 1034p -
+| 23.3 lv Plattsburg | . †705 950 1123 . 1045p -
+| 36.4 Port Kent | . 730 1020 - . 1113p -
+| 40.9 Douglass {⊡} | . f738 f1029 - . f1122p -
+| 48.9 Willsboro | . 754 1045 ■1215p . 1138p -
+| 53.6 Essex | . 803 1107 - . f1147p -
+| 63.1 Westport | . 825 1140 1239p . 1206 -
+| 74.1 Port Henry | . 847 1202p 100p . 1227 -
+| 81.8 Crown Point | . 902 1230p - . 1241 -
+| 91.2 Fort Ticonderoga (Ticonderoga) | . 927 100p 127p . 1259 -
+| 98.5 Putnam {⊡} | . 940 f113p - . 1111 -
+| 103.5 Dresden | . 948 f123p - . 1120 -
+[note] MISPRINT? column 8 prints 11 11 and 11 20 at Putnam and Dresden (between 12 59 and 1 40); 1 11 and 1 20 would be expected.
+| ^ | . . . . PM . .
+| 113.3 ar Whitehall | . 1015 150p 202p . 140 -
+| 113.3 lv Whitehall | . 1025 . 210p *330p 145 -
+| ^ | . . PM . . . .
+| 119.9 Comstock | . 1036 . - 340p f154 -
+| 123.9 Fort Ann | . 1042 . - 347p - -
+| 127.8 Smith's Basin {⊡} | . - . - 353p - -
+| 135.3 ar Fort Edward | . 1057 . 236p 405p 211 -
+| 135.3 lv Fort Edward | . 1102 . 238p 413p 216 -
+| ^ | AM . . . . . .
+| 152.4 ar Saratoga Springs | . 1127 . 302p 438p 240 -
+| 152.4 lv Saratoga Springs | †650 1130 . 304p 448p 245 -
+| 159.1 Ballston Spa | 703 1143 . - 502p 258 -
+| 165.3 Round Lake | 713 1154 . - 513p - -
+| 171.8 Mechanicville | 723 1206p . - 525p 320 -
+| 180.0 West Waterford | 734 1218p . - 537p - -
+| 181.9 Cohoes | 740 1225p . - 545p 335 -
+---
+| 184.6 Troy | . . . ●355p . 345 405
+| ^ [ARRIVE | . . . PM . AM AM
+---
+| 184.7 Watervliet | 746 1233p . . 552p - .
+| 186.0 Colonie {⊡} | 751 - . . - - .
+| 186.8 Cemetery {⊡} | f753 - . . - - .
+| 187.4 Menands {⊡} | 756 - . . - - .
+| 190.7 Albany | 805 1245p . . 605p 440 .
+| ^ [ARRIVE | AM PM . . PM AM .
+---
+| New York (125th Street) | - a425p . a723p a931p/a951p - -
+| New York (Grand Cent. Term.) (N.Y.C.) [ARRIVE | 1215p 437p . 735p e945p/1005p 720 720
+| ^ | PM PM . PM PM/PM AM AM
+
+[table 7] Susquehanna Division. Albany and Binghamton
+at: 0.08 0.59 0.50 0.87
+date: 1947-12-07
+clock: Eastern
+cols: 208 202 | 205 209 213
+PM AM | ^ LVE.] (Eastern time.) [ARR. | AM PM PM
+*415p †705 | 0 Albany {+ ♁} | 1130 630p 630p
+n427p f718 | 5.5 Delmar {♁} | f1118 p617p f617p
+o434p 728 | 10.8 Voorheesville {+ ♁} | 1110 p610p f610p
+445p 739 | 17.2 Altamont {+ ♁} | 1059 p602p f602p
+502p 758 | 26.8 Delanson {+ ♁} | 1043 548p 548p
+519p 817 | 36.2 Central Bridge {+ ♁} | 1027 533p 533p
+♯526p 825 | 39.2 Howe's Cave {+ ♁} | 1021 527p 527p
+539p 844 | 44.7 Cobleskill {+ ♁} | 1012 518p 518p
+f549p 855 | 49.9 Richmondville {+ ♁} | 1002 507p 507p
+♯603p 910 | 56.9 East Worcester {+ ♁} | 949 f456p f456p
+610p 918 | 61.5 Worcester {+ ♁} | 941 450p 450p
+618p 927 | 66.5 Schenevus {+ ♁} | 933 441p 441p
+♯633p f942 | 76.3 Collier's {⊡} | f917 f426p f426p
+641p 950 | 81.7 arr Oneonta lve {+} | 910 420p 420p
+648p 1000 | 81.7 lv Oneonta arr {♁} | 858 410p 414p
+♯701p 1014 | 89.6 Otego {+ ♁} | 845 356p f400p
+♯707p 1020 | 94.0 Well's Bridge {+ ♁} | 837 f349p f353p
+714p 1028 | 98.8 Unadilla {+ ♁} | 829 342p 345p
+728p 1040 | 103.3 Sidney {+ ♁} | 819 333p 335p
+739p 1051 | 108.4 Bainbridge {+ ♁} | 805 320p 324p
+f747p 1101 | 114.3 Afton {+ ♁} | 754 308p 316p
+755p 1111 | 118.8 Nineveh {⊡} | 746 301p 308p
+t758p 1116 | 120.3 Harpursville {+ ♁} | 743 z258p f305p
+t812p 1131 | 127.0 Tunnel {♁} | 730 z246p f253p
+t821p 1141 | 132.5 Sanitaria Springs {♁} | 719 z234p f243p
+840p 1200p | 142.5 Binghamton {+ ♁} | †700 †215p §225p
+PM Noon | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 9] Pennsylvania Division. Scranton and Carbondale
+at: 0.50 0.59 0.93 0.77
+date: 1947-12-07
+clock: Eastern
+cols: 509 507 505 501 | 504 508 510 512
+PM PM PM AM | ^ LEAVE] [ARRIVE | AM AM PM PM
+†630p †520p †350p †820 | 0 Scranton {+ ♁} | 740 840 140p 550p
+f634p f524p f354p - | 1.6 Green Ridge {⊡} | 736 836 - -
+636p 526p 356p 826 | 2.2 Providence {⊡} | 733 834 134p 544p
+641p 531p 401p 831 | 4.4 Dickson City {+} | 728 829 129p 539p
+645p 535p 405p 835 | 5.9 Olyphant {+ ♁} | 724 825 125p 534p
+649p 539p 409p 839 | 7.4 Jessup-Peckville {+ ♁} | 720 821 121p 530p
+f652p f542p 412p 842 | 8.7 Winton {⊡} | f717 818 f118p f527p
+655p 545p 415p 845 | 9.8 Archbald {+ ♁} | 714 815 115p 524p
+700p 550p 420p 850 | 12.1 Jermyn {+ ♁} | 709 810 110p 519p
+704p 554p 424p 854 | 13.4 Mayfield {+ ♁} | 706 806 106p 516p
+710p 600p 430p 900 | 16.0 Carbondale {+ ♁} | †700 †800 †100p †510p
+PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM PM

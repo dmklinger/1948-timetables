@@ -1,0 +1,170 @@
+format: 2
+page: rail_0099
+printed: 89
+kind: timetable
+company: Maine Central Railroad
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+b = stops to take passengers
+c = stops to leave passengers
+f = stops on signal
+g = daily, except Monday, connecting train from New Haven
+h = Monday only, connecting train from New Haven
+j = stops to receive revenue passengers for points east of Brunswick
+k = Saturday only
+p = stops on signal Monday only to receive or discharge passengers
+q = daily, except Saturday, connection made at New Haven
+r = stops to take passengers holding tickets for Bangor and points west
+s = Stops Sunday only
+t = Saturday only, connection made at New Haven
+u = Monday only
+v = stops to leave passengers holding tickets from Lincoln and east or to take passengers holding tickets for Portland or west
+y = stops to leave passengers from Bangor and east or Bangor & Aroostook R.R.
+z = no checked baggage handled between Boston and Portland
+□ = Stops to discharge passengers holding tickets from Richmond and points east
+⁑ (printed like two dots, one above the other) = Bangor and Aroostook bus
+√ = Stops to leave passengers holding tickets from Portland or points west, or receive passengers holding tickets for Lincoln or points east
+■ = Stops on signal for revenue passengers only
+● = Stops to leave passengers holding tickets from Bangor or points west
+▲ = Connection is made with Bangor & Aroostook R.R. at Northern Maine Junction
+Ψ = Stops on Friday only to discharge or receive passengers
+‖ = Meals
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[table 2] Portland, Bangor and Bar Harbor and Vanceboro
+at: 0.09 0.12 0.86 0.93
+date: 1947-12
+clock: Eastern; Atlantic from Fredericton
+cols: 711 701 721 21 19 15 11-93 1 23 | 14 92-12 48 16 22 8 14@2 702 1046
+= Eastern Standard time. For Through Car Service, see pages 90-91.
+name 15 rows Cumberland Center to Augusta = Flying Yankee. Runs via Lewiston.
+name 16 rows Cumberland Center to Augusta = Flying Yankee. Runs via Lewiston.
+name 23 rows Cumberland Center to Augusta = Gull. Runs via Lewiston.
+name 8 rows Detroit to East Newport = Gull.
+name 8 rows Milford to Enfield = Gull.
+name 11-93 rows East Newport to Northern Maine Jn. = Kennebec.
+name 92-12 rows East Newport to Northern Maine Jn. = Kennebec.
+name 22 rows East Newport to Northern Maine Jn. = Penobscot.
+name 14 = Pine Tree. (printed below the main part of the column, beside the Bangor and Aroostook rows)
+. PM . . . . . PM . | ^ LEAVE] [ARRIVE | . PM PM PM . . . PM PM
+. t410p . . . . . q410p . | Washington (Penna.) | . g110p g110p g110p . . . h110p h110p
+. t638p . . . . . q638p . | Phila. (30th St.) (Penna.) {ditto} | . g1020 g1020 g1020 . . . h1020 h1020
+. k1000p . . . . . ‡900p . | lve New York arr | . ¶730 ¶730 ¶730 . . . u730 u730
+. §745 . . . . . †650 . | Portland (B. & M.) | . †930p †930p †930p . . . §930p §930p
+. AM . . . . . AM . | ^ ARRIVE] [LEAVE | . PM PM PM . . . PM PM
+---
+AM . §AM PM PM Noon AM AM PM | ^ (B. & M.) | PM PM PM PM AM AM PM PM PM
+§910 . z105 *730p †430p †1200p †945 †230 ‡930p | 0 lv Boston (E.T.) ar {rail-auto} | 110p 720p 1015p 1015p 655 ¶845 215p 830p 1025p
+1155 . z330 955p †632p 200p †1145 †632 ‡1150p | 114.7 Portland | 1110 520p 815p 815p 350 ¶615 1120 630p 825p
+AM . AM PM PM PM AM AM PM | ^ ARRIVE] [LEAVE | AM PM PM PM AM AM AM PM PM
+---
+PM AM AM PM PM PM Noon AM AM | ^ LEAVE] [ARRIVE | AM PM PM PM AM AM AM PM PM
+§1210p §815 §345 *1010p †642p †205p †1200p †720 †1205 | 0 Portland {+ ‖ ♁ rail-auto} | 1055 505p 725p 805p 330 ¶550 1055 615p 805p
+- - - - - - - 724 - | 1.6 Woodfords | - - c718p - - - - c609p -
+- - - - - - - - - | 2.6 Deering Junc. {♁} | - - - - - - - - -
+- - - - - . - 740 . | 9.5 Cumberland Center {♁} | - - - . - - - - -
+- f835 - - - . - 749 . | 13.5 Yarmouth Junc. {+ ♁} | □1032 - f658p . - - □1032 f551p -
+1237p 843 - 1037p j707p . j1225p 801 . | 19.1 Freeport {♁} | □1025 - 650p . - - 1025 f543p -
+1253p 905 436 1059p 722p . 1240p 823 . | 27.6 Brunswick {+ ♁} | 1012 424p 625p . 244 f507 1012 530p 723p
+f103p f915 - - - . - 835 . | 35.3 Bowdoinham {♁} | - - 558p . - - - f512p -
+114p 926 505 1119p 743p . - 848 . | 43.1 Richmond {♁} | 947 - 548p . p215 - 947 500p -
+- - - - - . - 858 . | 50.3 South Gardiner {♁} | - - f535p . - - - f447p -
+131p 950 524 1136p 758p . 114p 911 . | 54.5 Gardiner {+ ♁} | 933 347p 527p . 200 - 933 440p 640p
+f138p 957 f531 - - . - 920 . | 58.8 Hallowell {+ ♁} | - - 515p . - - f924 - -
+145p 1007 548 1159p 811p . 128p 936 . | 60.9 Augusta {+ ♁} | 920 337p 510p . 145 by 920 426p 628p
+f200p f1022 - - - . Ψ143p f952 . | 72.3 Vassalboro {♁} | - Ψ320p f441p . - - - f406p -
+210p 1032 616 1224 836p 358p 153p 1002 205 | 80.2 arr Waterville lve {+ ♁} | 850 310p 430p 604p 112 345 850 355p 600p
+215p 1037 627 1239 841p 402p 158p 1014 215 | 80.2 lve Waterville arr {♁} | 845 305p 415p 600p 102 335 845 348p 555p
+f220p - f632 - - - - 1020 - | 82.8 Fairfield {+ ♁} | - - 410p - - - f841 - -
+f228p f1050 - - - - - 1029 - | 88.5 Clinton {♁} | - - 353p - - - f832 f335p -
+235p f1057 - - - - 219p 1042 - | 93.8 Burnham Junc. {♁} | 822 247p 343p - - - - 325p -
+247p 1109 656 113 909p 430p 230p 1057 - | 100.9 Pittsfield {+ ♁} | 810 236p 320p 533p 1232 - 810 305p 529p
+- - - - - - - f1103 - | 105.1 Detroit {△} | - - - - - - - - -
+259p 1121 710 128 920p 441p 245p 1114 - | 107.9 Newport Junc. {+ ♁} | 757 224p 305p 522p 1217 - 757 252p 518p
+f304p - - - - - - f1120 - | 110.6 East Newport {♁} | - - f244p - - - - - -
+- f1132 - - - - - f1128 - | 116.3 Etna {♁} | - - f236p - - - - - -
+f315p - - - - - - f1134 - | 120.3 Carmel {♁} | - - - - - - - - -
+- f1143 - - - - - f1141 - | 124.7 Hermon Pond {♁} | - - f223p - - - - - -
+- - - - - 515p - - - | 129.7 Northern Maine Jn. {+ ♁} | - 155p - - - - - - -
+340p 1201p 750 *210 1000p 525p 325p 1159 335 | 135.4 Bangor {+ ♁ rail-auto} | †715 †140p †205p †445p *1130p ¶220 §715 §205p §440p
+PM AM AM AM PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM PM PM PM PM AM AM PM PM
+---
+. . . AM . †PM PM . AM | ^ (Bang. & Aroos. R.R.) | . AM . . PM . . . .
+. . . †400 . ▲ †455p . †400 | lve Bangor arr | . ▲ . . †1100p . . . .
+. . . 800 . . . . 800 | arr Greenville lve | . 845 . . . . . . .
+. . . 853 . 908p 908p . 853 | arr Houlton lve | . 946 . . 622p . . . .
+. . . 1041 . 1034p 1034p . 1041 | arr Presque Isle lve | . 821 . . 449p . . . .
+. . . 1115 . ⁑1145p ⁑1145p . 1115 | arr Fort Fairfield lve | . 755 . . ⁑300p . . . .
+. . . 1115 . 1108p 1108p . 1115 | arr Caribou lve | . 754 . . 422p . . . .
+. . . †1226p . 1210 1210 . 1226p | Van Buren | . †655 . . †320p . . . .
+. . . PM . AM AM . PM | ^ ARRIVE] [LEAVE | . AM . . PM . . . .
+---
+. . . . . . †420p . †500 | 135.4 lve Bangor arr {rail-auto} | . 1250p . . †1025p . . . .
+. . . . . . 448p . - | 146.1 Holden {♁} | . 1223p . . - . . . .
+. . . . . . f454p . f531 | 149.3 Lucerne in Maine {△} | . f1216p . . f951p . . . .
+. . . . . . f502p . - | 152.8 Green Lake {△} | . f1208p . . - . . . .
+. . . . . . 524p . 600 | 164.6 arr Ellsworth lve {+ ♁} | . †1145 . . †921p . . . .
+---
+. . . . . . 610p . 655 | Bar Harbor (Bus) | . †1045 . . †735p . . . .
+. . . . . . PM . AM | ^ ARRIVE] [LEAVE | . AM . . PM . . . .
+---
+. . . . . . PM . AM | ^ LEAVE] [ARRIVE | . PM . . . AM . . .
+. . . . . . †410p . †435 | 135.4 Bangor {+ ♁ rail-auto} | . 1205p . . . ¶200 . . .
+. . . . . . - . - | 139.3 Veazie | . - . . . - . . .
+. . . . . . 429p . - | 143.4 Orono {+ ♁} | . 1148 . . . - . . .
+. . . . . . 436p . - | 146.5 Great Works {♁} | . 1139 . . . - . . .
+. . . . . . 440p . √459 | 147.6 Oldtown {+ ♁} | . 1135 . . . v140 . . .
+. . . . . . 444p . - | 148.4 Milford {△} | . 1128 . . . - . . .
+. . . . . . 452p . - | 153.4 Costigan {△} | . 1119 . . . - . . .
+. . . . . . 506p . - | 161.7 Olamon {♁} | . 1106 . . . - . . .
+. . . . . . 514p . - | 165.9 Passadumkeag {△} | . 1059 . . . - . . .
+. . . . . . 522p . - | 170.5 Enfield {♁} | . 1052 . . . - . . .
+. . . . . . 539p . 555 | 179.8 Lincoln {+ ♁} | . 1037 . . . 1252 . . .
+. . . . . . 544p . - | 181.5 Lincoln Centre {△} | . 1030 . . . - . . .
+. . . [42] [104] [40] - . - | 184.6 North Lincoln {△} | . f1024 [41] [103] [39] - . . .
+. . . AM AM AM 602p . - | 190.6 Winn {+ ♁} | . 1014 PM PM PM - . . .
+. . . †610 §600 †144 612p . 618 | 193.0 Mattawamkeag {+ ♁} | . 1009 845p 850p 1135p 1231 . . .
+. . . - - - 628p . - | 201.3 Kingman {+ ♁} | . 953 - - - - . . .
+. . . - - - 644p . - | 210.6 Wytopitlock {♁} | . 937 - - - - . . .
+. . . ■654 ■642 - 709p . 704 | 223.0 Danforth {+ ♁} | . 916 ■800p ■810p - 1144p . . .
+. . . - - - 726p . ●720 | 232.6 Forest {♁} | . 859 - - - r1127p . . .
+. . . - - - 752p . - | 244.1 Lambert Lake {△} | . 840 - - - - . . .
+. . . 735 715 255 800p . 745 | 249.1 Vanceboro {+ ‖ ♁} | . †830 †720p §730p †1010p †1100p . . .
+. . . AM AM AM PM . AM | ^ ARRIVE] [LEAVE | . AM PM PM PM PM . . .
+---
+. . . . . . . . AM | ^ (Canadian Pac. Ry.) | . . . . . PM . . .
+. . . . . . . . †1155 | ar Fredericton lv | . . . . . †745p . . .
+. . . . . . . . 1220p | ar St. John, N.B. lv | . . . . . †830p . . .
+. . . . . . . . PM | ^ (Atlantic time.) | . . . . . PM . . .
+---
+. . . . . . . . PM | ^ (Can. Nat. Rys.) | . . . . . PM . . .
+. . . . . . . . †335p | Moncton (Atl. time) | . . . . . †245p . . .
+---
+. . . . . . . . †610p | ar Charlottetown lv | . . . . . †700 . . .
+---
+. . . . . . . . †1030p | Halifax | . . . . . †815 . . .
+. . . . . . . . ¶900 | Sydney | . . . . . ‡930p . . .
+. . . . . . . . AM | ^ ARRIVE] [LEAVE | . . . . . PM . . .
+
+[table 3] Lewiston, Brunswick and Bath
+at: 0.09 0.47 0.23 0.93
+date: 1947-09-28
+clock: Eastern
+cols: - - - - - - - - | - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15,#16 = Bus
+AM AM AM PM PM PM PM PM | ^ LEAVE] [ARRIVE | AM PM PM PM PM PM PM AM
+*630 *930 *1130 *100p *400p *545p *700p *1000p | 0 Lewiston {+} | 915 1220p 230p 355p 655p 840p 950p 1245
+645 950 1150 120p 420p 605p 720p 1020p | 7.9 Lisbon | 855 1201p 210p 331p 635p 816p 930p 1225
+655 1000 1200p 130p 430p 615p 730p 1030p | 11.4 Lisbon Falls | 845 1151 200p 321p 625p 806p 920p 1215
+703 1008 1208p 138p 438p 623p 738p 1038p | 15.0 Pejepscot | 835 1145 145p 315p 619p 800p 914p 1209
+720 1021 1220p 150p 450p 640p 750p 1110p | 19.6 Brunswick {+} | 820 1130 130p 300p 605p 745p 900p 1155p
+740 1055 1255p 225p 525p 710p 825p 1130p | 28.4 Bath | *745 *1100 *100p *230p *530p *715p *830p *1130p
+AM AM PM PM PM PM PM PM | ^ ARRIVE] [LEAVE | AM AM PM PM PM PM PM PM

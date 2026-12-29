@@ -1,0 +1,180 @@
+format: 2
+page: rail_0128
+printed: 118
+kind: timetable
+company: The New York, New Haven and Hartford Railroad Co.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = by connecting train from Norwalk and South Norwalk stops Oct. 13, Nov. 4, 11 and Feb. 12 only—on Saturday only stops 8 00 a.m.
+b = by connecting train from Norwalk and South Norwalk—no checked baggage service—on Saturday only arrives 125th Street 8 39 a.m., Grand Central Terminal 8 49 a.m.
+c = via connecting train to or from Norwalk and South Norwalk
+d = on Sunday, Nov. 27, Dec. 25, Jan. 1 and Feb. 23 leaves New York 3 30 p.m.—no baggage service New York to Stamford
+f = stops on signal or on notice to conductor
+g = stops only to leave passengers
+h = stops only to receive passengers
+i = on week-days, except Feb. 23 arrives 12 10 a.m.
+k = Saturday only
+o = daily—on Sunday and Nov. 27, Dec. 25, Jan. 1 and Feb. 23 runs 6 minutes later New Canaan to Stamford
+p = by connecting train—stops week-days to receive passengers only—makes regular stop on Nov. 27, Dec. 25, Jan. 1 and Feb. 23
+r = daily, except Sat. and Sun.
+t = Sat. and Sun. only
+u = stops on signal Feb. 22 only
+v = on Nov. 27, Dec. 25, Jan. 1 and Feb. 23 leaves New York 5 31 p.m.
+x = stops Friday only
+y = daily, except Sunday—no baggage service Saturday
+z = daily, except Sunday—will wait 10 minutes for train
+✓ = Will not run November 27, December 25, January 1 or February 23.
+♮ = By connecting train to or from Norwalk and South Norwalk; no checked baggage service.
+● = No checked baggage service on this train.
+■ = Stops only on notice to conductor to leave passengers.
+♯ = No checked baggage service between New York and Stamford.
+⁑ (two dots) = Runs Nov. 27, Dec. 25, Jan. 1 and Feb. 23 only.
+◗ (half moon) = Will also run Nov. 27, Dec. 25, Jan. 1 and Feb. 23.
+△ = Will not run Oct. 13, Nov. 4, 11, 27, Dec. 25, Jan. 1, Feb. 12 or 23.
+Ψ = Also runs Nov. 4, 11 and Feb. 12.
++ = Coupon stations.
+▲ = see Note ▲
+
+[note] NOTE ▲—Stops of outbound trains at 125th Street Station, New York, are to take passengers only; of inbound trains to leave only.
+[note] Eastern Standard time.
+[note] Railroad tickets not accepted on buses.
+
+[table 12] New York and South Norwalk to Danbury and Pittsfield
+at: 0.10 0.145 0.97 0.455
+date: 1947-10
+clock: Eastern
+text: Railroad tickets not accepted on buses.
+reads: down
+cols: | Bus Bus@2 140 138 Bus@3 Bus@4 142 Bus@5 Bus@6 Bus@7 144 356 344 348 358 Bus@8 Bus@9 148
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9 = Bus
+note 142 = Parlor Car. Dining Car. (printed sideways beside the column)
+name 144 = The Berkshire.
+| ^ LEAVE (Eastern time.) | . . . . . . . . . . . ● . ● . . . ●
+| New York | rAM kAM AM AM §AM †AM PM †PM §PM †PM PM PM kPM rPM rPM §PM †PM PM
+| 0 Grand Central Terminal {+} | ♮545 c610 †808 §815 c1030 c1120 k1245p ♮1250p c230p c330p †345p r447p c505p ♮531p ♮602p ♮610p c805p §825p
+| 125th Street (See Note ▲) {+} | ♮555 c620 818 825 c1040 c1130 1255p ♮100p c240p c340p 355p 457p c515p ♮541p ♮612p ♮620p c815p 835p
+| 33.0 Stamford {+} | ♮651 c708 901 903 c1118 c1208p h134p ♮138p c318p p417p - 542p c556p - ♮650p - c853p -
+| 41.0 lve Norwalk and So. Norwalk {+} | r710 k719 †919 §916 §1132 †1236p h145p †152p §331p †430p h442p 555p k615p r638p r708p §708p z907p 922p
+| 42.8 Wall Street | 718 727 - - 1140 1244p - 200p 339p 438p - 601p - - - 716p 915p -
+| 46.2 South Wilton | 728 737 - - 1150 1254p - 210p 349p 448p - - - - - 726p 925p -
+| 48.6 Wilton | 733 742 933 932 1155 1259p 201p 215p 354p 453p 457p 612p 630p 655p 723p 731p 930p -
+| 50.1 Cannondale | 738 747 - - 1200 104p - 220p 359p 458p - f616p 635p 700p ■728p 736p 935p -
+| 53.1 Georgetown | 745 754 x941 - 1207p 111p - 227p 406p 505p - 621p 640p 705p 733p 743p 942p -
+| 54.0 Branchville | 749 758 943 941 1211p 115p 211p 231p 410p 509p 508p 623p 643p 707p 735p 747p 946p -
+---
+| Ridgefield (P.O.) | 800 809 . . 1222p 126p . †242p . 520p . . . . . 758p 957p .
+---
+| 58.6 Redding | . . - - . . - . . . - 631p 650p 716p ■743p . . -
+| 61.9 Bethel {+} | . . 958 956 . . 225p . . . 523p 637p 656p 722p 749p . . 1004p
+| 64.8 Danbury {+} | 826 835 1011 1007 1248p 152p 237p †308p 436p 546p 535p 643p 703p 729p 755p 824p 1023p 1017p
+| ^ | AM AM . . PM PM . . PM PM . PM PM PM PM PM PM .
+| 72.3 Brookfield | . . f1023 1019 . . - r325p . . f546p . . . . . . -
+| 79.0 New Milford {+} | . . 1034 1031 . . 258p r340p . . 556p . . . . . . 1038p
+| ^ | . . . . . . . PM . . . . . . . . . .
+| 85.9 Gaylordsville | . . 1044 - . . - . . . 606p . . . . . . -
+| 88.2 Woodrow (South Kent) | . . f1048 1043 . . - . . . f610p . . . . . . 1051p
+| 91.8 Kent | . . 1055 1050 . . 317p . . . 618p . . . . . . 1058p
+| 100.4 Cornwall Bridge {+} | . . f1108 1103 . . f330p . . . f631p . . . . . . -
+| 104.5 West Cornwall {+} | . . 1116 1110 . . 337p . . . 639p . . . . . . -
+| 110.6 Falls Village | . . f1127 1122 . . - . . . 651p . . . . . . -
+| 116.3 Canaan | . . 1144 1134 . . 401p . . . 705p . . . . . . 1131p
+| 118.8 Ashley Falls | . . f1150 - . . - . . . - . . . . . . -
+| 122.5 Sheffield {+} | . . 1156 1145 . . 411p . . . 716p . . . . . . 1142p
+| 128.4 Great Barrington {+} | . . 1206p 1155 . . 421p . . . 725p . . . . . . 1152p
+| 133.1 Housatonic {+} | . . 1214p 1204p . . - . . . 733p . . . . . . 1200p
+| 137.3 Stockbridge {+} | . . 1222p 1212p . . 437p . . . 741p . . . . . . 1208
+| 143.2 Lee {+} | . . 1231p 1221p . . 446p . . . 750p . . . . . . 1217
+| 146.5 Lenox {+} | . . 1240p 1228p . . 453p . . . 801p . . . . . . 1224
+| 154.0 Pittsfield {+} | . . 1252p 1240p . . 505p . . . 813p . . . . . . 1235
+| ^ ARRIVE | . . PM PM . . PM . . . PM . . . . . . AM
+[note] MISPRINT? Housatonic, train 148: "12 00" is printed bold (p.m.) between 11 52 p.m. and 12 08 a.m.; it is midnight.
+[note] MISPRINT? Cannondale, bus "§AM" (fifth column): "12 00" is printed light between 11 55 a.m. and 12 07 p.m.; it is noon.
+
+[table 12] Pittsfield and Danbury to South Norwalk and New York
+at: 0.10 0.455 0.97 0.752
+date: 1947-10
+clock: Eastern
+text: Railroad tickets not accepted on buses.
+reads: down
+cols: | 349 351 353 Bus Bus@2 Bus@3 139 141 Bus@4 Bus@5 143 Bus@6 Bus@7 145 Bus@8 147
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8 = Bus
+name 141 = The Berkshire.
+note 147 = Parlor Car and Dining Car. (printed sideways beside the column)
+| ^ LEAVE | . . . . . . ●AM AM . . PM . . PM . PM
+| Pittsfield {+} | . . . . . . §655 †705 . . †145p . . §330p . §600p
+| Lenox {+} | . . . . . . 706 716 . . 158p . . 341p . 611p
+| Lee {+} | . . . . . . 713 724 . . 206p . . 348p . 618p
+| Stockbridge {+} | . . . . . . 723 736 . . 216p . . 358p . 628p
+| Housatonic {+} | . . . . . . 732 744 . . 224p . . 407p . -
+| Great Barrington {+} | . . . . . . 740 754 . . 234p . . 416p . 644p
+| Sheffield {+} | . . . . . . 749 803 . . 243p . . 425p . 652p
+| Ashley Falls | . . . . . . - - . . f249p . . - . -
+| Canaan | . . . . . . 759 817 . . 257p . . 437p . 704p
+| Falls Village | . . . . . . - 827 . . 307p . . f445p . -
+| West Cornwall {+} | . . . . . . - 838 . . 318p . . 456p . 722p
+| Cornwall Bridge {+} | . . . . . . - f845 . . 325p . . f503p . -
+| Kent | . . . . . . 833 857 . . 338p . . 516p . 741p
+| Woodrow (South Kent) | . . . . . . 840 f903 . . f343p . . 523p . -
+| Gaylordsville | . . . . . . - 909 . . 348p . . 530p . -
+| New Milford {+} | . . . . . . 854 920 . . 359p . . 541p . 800p
+| ^ | ●AM AM ●AM AM AM AM . . AM PM . PM PM . PM .
+| Brookfield | . . . . . . - 930 . . f409p . . 551p . -
+| Danbury {+} | r625 †650 r714 §722 r750 k825 921 948 †1135 *200p 426p §500p †529p 609p †750p 827p
+| Bethel {+} | 631 656 720 . . . 927 954 . . 432p . . 615p . 833p
+| Redding | 637 702 726 . . . - - . . - . . - . -
+---
+| Ridgefield (P.O.) | . . . 747 815 850 . . 1200 . . . 554p . . .
+---
+| Branchville | 645 710 734 758 826 901 - 1009 1211p 224p 446p 524p 605p 629p 814p 846p
+| Georgetown | 647 712 736 802 830 905 - - 1215p 228p - 528p 609p - 818p -
+| Cannondale | 652 717 f740 809 837 912 - - 1222p 235p - 535p 616p - 825p -
+| Wilton | 657 722 744 814 842 917 - 1018 1227p 240p 457p 540p 621p 638p 830p 855p
+| South Wilton | - - - 819 847 922 - - 1232p 245p - 545p 626p - 835p -
+| Wall Street | - - 755 . . . - - . . - . . - . -
+| arr Norwalk and South Norwalk | 711 739 801 839 907 942 1006 1035 1252p 305p 512p 605p 646p 653p 855p g910p
+| Stamford {+} | - a757 818 c857 ♮931 ♮1001 1017 1049 c111p c322p 524p c621p c707p 704p c916p g921p
+| 125th Street (See Note ▲) {+} | ♮809 b835 900 c934 ♮1009 ♮1042 1054 1127 c149p c400p 601p c700p c744p 742p c954p 959p
+| Grand Central Terminal | ♮820 b846 912 c945 ♮1020 ♮1053 1105 1138 c200p c410p 612p c710p c755p 753p c1005p 1010p
+| arr New York | AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM
+[note] MISPRINT? Ridgefield, bus after train 141: "12 00" is printed light; it is noon (leaves Ridgefield between 11 35 a.m. and 12 11 p.m.).
+
+[table 14] Stamford and New Canaan
+at: 0.09 0.755 0.97 0.81
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | N4 N10 N12 N14 N16 N18 N20 N22 N24 N26 N28 N30 N32 332 332@2 N34 N36 N38 N40 N42 N44 N46 N48 N50 N52
+| ^ (Grand Cent. Term.) | ♯AM AM ♯AM ♯AM AM AM AM AM ♯PM ♯PM PM *PM ♯PM ●PM ●PM PM ●PM ♯PM ♯PM PM ●PM ●PM ●PM ●PM PM
+| lve New York {+} | †445 t610 r700 k700 †820 *910 *1030 †1120 †1250p *130p †220p d332p r430p k505p r508p §510p r534p r602p k602p *700p †805p *900p *1000p §1100p †1135p
+---
+| 0 lve Stamford {+} | †605 t711 r757 k805 †914 *1002 *1120 †1215p y141p *223p †314p *426p r520p k559p r559p §601p r626p r653p k657p *756p †855p *952p *1055p §1154p ¶1230
+| 3.6 Springdale | 613 717 804 811 920 1008 1126 1221p y147p 229p 320p 432p 526p 606p 606p 607p 632p 659p 703p 802p 901p 958p 1101p 1200p 1236
+| 7.9 arr New Canaan | 625 727 816 822 930 1018 1136 1231p y157p 239p 330p 442p 536p 618p 618p 617p 642p 709p 713p 812p 911p 1008p 1111p 1210 1246
+[note] MISPRINT? Springdale, train N50: "12 00" is printed bold (p.m.) between 11 54 p.m. and 12 10 a.m.; it is midnight.
+
+[table 14] New Canaan and Stamford
+at: 0.09 0.81 0.97 0.86
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | N5 331 N7 N9 N13 N15 N17 N19 N21 N23 N25 N27 N29 N31/N33 N35 N37 N39 N41 N43 N45 N47 N53 N55 N57 N59 N61
+| ^ LEAVE | AM ●AM AM ●AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM ●PM ●PM PM ●PM ●PM ●PM
+| New Canaan | †648 r733 k740 r800 r824 §830 k850 †939 †1030 §1049 †1139 *1253p †200p o252p †344p †458p §534p r540p k628p §641p r712p †830p §857p †932p *1034p *1134p
+| Springdale | 657 742 749 809 833 839 859 948 1039 1058 1148 102p 209p 301p 353p 507p 543p 549p 637p 650p 721p 839p 906p 941p 1043p 1143p
+| ar Stamford | 704 750 756 816 840 846 906 955 1046 1105 1155 109p 216p 308p 400p 514p 550p 556p 644p 657p 728p 846p 913p 948p 1050p 1150p
+---
+| ar New York (G.C.) | 755 849 ♯849 912 938 945 1004 ♯1053 1138 1155 1245p 200p ♯318p 410p 455p 612p 642p 710p ♯750p ♯750p 840p 1005p 1005p 1055p i1148p 1240
+
+[note] Additional Train—Leaves New Canaan ♯k7 34 p.m., arrives Stamford 7 50 p.m., arrives New York 9 00 p.m.
+
+[table said] New Canaan-New York, additional train
+from: note
+cols: -
+♯k734p | lv New Canaan
+750p | ar Stamford
+900p | ar New York

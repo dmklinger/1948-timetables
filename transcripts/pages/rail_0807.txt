@@ -1,0 +1,132 @@
+format: 2
+page: rail_0807
+printed: 797
+kind: timetable
+company: Chicago and North Western System
+text: 1848 - A Century of Transportation Service - 1948
+
+[signs]
+a = Stops to take revenue passengers for Omaha
+b = Passengers not carried locally from Oak Park to Chicago
+c = Stops on signal to receive revenue passengers for Salt Lake City and beyond
+d = Stops to let off revenue passengers from Salt Lake City and beyond or to pick up revenue passengers for east of Council Bluffs
+e = Connecting service via bus
+f = Stops on signal to receive or discharge passengers
+g = Stops to receive revenue passengers for Mount Vernon, Ia., Sioux City, Omaha, or Granger, Wyo., and beyond
+i = Regular stop, but passengers not carried locally from Chicago to Oak Park
+n = Stops to leave paying passengers from Salt Lake City and beyond
+o = Stops to discharge passengers from Omaha or beyond
+p = Motor coach connection via East Los Angeles; rail tickets honored
+r = Stops to leave paying passengers from east of Council Bluffs
+s = Stops Sunday only
+t = Stops to take or leave passengers for or from Utah-Arizona Parks
+u = Stops to take revenue passengers for Los Angeles
+v = Stops to let off revenue passengers from east of Council Bluffs or to pick up revenue passengers for Denver, Ogden or beyond
+x = Stops on signal to take revenue passengers for Granger Wyo., and beyond
+y = Stops week-days to discharge revenue passengers from Granger, Wyo., and beyond; Sunday makes regular stop
+⊡ = Stops to discharge revenue passengers from Ames, Des Moines, Boone, Jefferson, Carroll, Denison, Sioux City, Omaha and Granger and beyond; Sunday makes regular stop
+□ = Stops to receive revenue passengers for Salt Lake City and beyond
+⁚ (two small dots) = Connection is for passengers for Salt Lake City and beyond
+√ = Stops to discharge revenue passengers from Salt Lake City and beyond
+# = Stops to discharge revenue passengers from west of Omaha; also from Onawa and beyond
+■ = Motor bus between Lund and Cedar City
+◗ = Stops to discharge sleeping car passengers from Omaha and east
+◆ = Stops to take revenue passengers for north of Granger or south of Ogden and to take Pullman sleeping car passengers for Ogden and beyond
+◈ = Stops to take revenue passengers for Salt Lake City and beyond
+⊙ = Stops to take or leave revenue passengers
+▲ = Train does not operate into Ogden, Union Station
+Su = Sunday (in the columns headed Example: the day on which the example train is at this station)
+Mo = Monday (Example columns)
+Tu = Tuesday (Example columns)
+We = Wednesday (Example columns)
+» = ditto (the day or mark above)
+
+[note] For Equipment, see pages 791-795.
+
+[table 3] CHICAGO-LOS ANGELES-PASADENA-LONG BEACH
+at: 0.10 0.14 0.93 0.69
+clock: Central Standard time (printed at the head of the table; Caliente is marked M. T. and P. T.)
+cols: 21-37 Ex 103 Ex@2 1 Ex@3 13-3 Ex@4 | 4-14 Ex@5 2 Ex@6 104 Ex@7 38-22 Ex@8
+days: Daily - Daily - Daily - Daily - | Daily - Daily - Daily - Daily -
+name 21-37,38-22 = The Pacific
+name 103,104 = City of Los Angeles
+kind 103,104 = streamliner
+name 1,2 = Los Angeles Limited
+name 4-14 = Utahn
+note Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7,Ex@8 = Example. (day of the week on which a sample trip is at the station; not a train)
+note 1,2 rows Oak Park to Dixon = Coach Seats Reserved.
+note 103,104 rows Fremont to Evanston = Extra fare train. Coach seats are reserved.
+810p{PM} Su 715p{PM} Su 1201p{PM} Su 915{AM} Su | 0 lv CHICAGO (C. & N. W.) ar | 730p{PM} Tu 235p{PM} Tu 1045{AM} Tu 815{AM} We
+i823p{PM} » - . - . i931{AM} » | 9 lv Oak Park (Marion St.) ar | 705p{PM} » - . - . b752{AM} »
+g . - . - . 1003{AM} » | 35 lv Geneva ar | 625p{PM} » - . - . ⊡ .
+x . - . - . 1035{AM} » | 58 lv De Kalb ar | 603p{PM} » - . - . 620{AM} »
+x . - . - . 1055{AM} » | 75 lv Rochelle ar | 543p{PM} » - . - . y .
+x . - . - . 1125{AM} » | 98 lv Dixon ar | 517p{PM} » - . - . y .
+1050p{PM} » 927p{PM} » 225p{PM} » 1245p{PM} » | 138 lv Clinton, Ia. ar | 420p{PM} » 1135{AM} » 815{AM} » 435{AM} »
+1230{AM} Mo 1040p{PM} » 345p{PM} » 235p{PM} » | 219 lv Cedar Rapids ar | 220p{PM} » 955{AM} » 655{AM} » 240{AM} »
+210{AM} » - . - . 410p{PM} » | 289 lv Marshalltown ar | 1255p{PM} » - . - . # .
+---
+140{AM} Mo ⁚930p{PM} Su . . . . | 0 lv Des Moines (C. & N. W.) ar | e135p{PM} Tu . . . . 650{AM} We
+240{AM} Mo ⁚1025p{PM} Su . . . . | 34 ar Ames lv | e1230p{PM} Tu . . . . 540{AM} We
+---
+305{AM} Mo c1216{AM} Mo - . 500p{PM} Su | 327 lv Ames (C. & N. W.) ar | 1210p{PM} Tu - . √ . 1220{AM} We
+345{AM} » 1235{AM} » 605p{PM} Su 540p{PM} » | 340 lv Boone ar | 1140{AM} » c730{AM} Tu 505{AM} Tu 1150p{PM} Tu
+450{AM} » - . - . 645p{PM} » | 393 lv Carroll ar | 1044{AM} » - . - . 1050p{PM} »
+□530{AM} » - . - . 720p{PM} » | 420 lv Denison ar | 1011{AM} » - . - . 1019p{PM} »
+730{AM} » - . 845p{PM} » 910p{PM} » | 485 lv Council Bluffs, Ia. ar | 855{AM} » 505{AM} » - . 900p{PM} »
+800{AM} » 300{AM} » 900p{PM} » 945p{PM} » | 488 ar OMAHA, NEB. lv | 830{AM} » 455{AM} » 250{AM} » 845p{PM} »
+830{AM} » 310{AM} » 925p{PM} » 1100p{PM} » | 488 lv OMAHA, NEB. (Un. Pac.) ar | 630{AM} » 435{AM} » 240{AM} » 750p{PM} »
+◗◆ . - . v . 1147p{PM} » | 524 ar Fremont lv | 532{AM} » d . - . f643p{PM} »
+◗◆ . - . v . 1238{AM} Mo | 570 ar Columbus lv | 437{AM} » d . - . f541p{PM} »
+1115{AM} » 510 » 1158p{PM} » 145{AM} » | 632 ar Grand Island lv | 325{AM} » 203{AM} » 1233 » 432p{PM} »
+1211p{PM} » - . v . 244{AM} » | 674 ar Kearney lv | 225{AM} » d . - . 322p{PM} »
+200p{PM} » 701 » 220{AM} Mo 425{AM} » | 769 ar North Platte (C. T.) lv | 1230{AM} » 1140p{PM} Mo 1040p{PM} Mo 125p{PM} »
+110p{PM} » 602 » 135{AM} » 350{AM} » | 769 lv North Platte (M. T.) ar | 1115p{PM} Mo 1025p{PM} » 937p{PM} » 1215p{PM} »
+r◆ . - . - . 540{AM} » | 851 ar Julesburg, Colo. lv | f925p{PM} » - . - . f1041{AM} »
+615p{PM} » 930 » 605{AM} » 1010{AM} » | 995 ar Cheyenne, Wyo. lv | 535p{PM} » 645p{PM} » 630p{PM} » 755{AM} »
+625p{PM} » 940 » 615{AM} » 1045{AM} » | 995 lv Cheyenne, Wyo. ar | 450p{PM} » 615p{PM} » 620p{PM} » 730{AM} »
+800p{PM} » 1101 » 735{AM} » 1215p{PM} » | 1051 ar Laramie, Wyo. lv | 325p{PM} » 452p{PM} » 508p{PM} » 600{AM} »
+1040p{PM} » 1248p{PM} » 950{AM} » 235p{PM} » | 1168 ar Rawlins lv | 103p{PM} » 233p{PM} » 314p{PM} » 320{AM} »
+150{AM} Tu 300p{PM} » 1235p{PM} » 525p{PM} » | 1302 ar Green River lv | 1020{AM} » 1153{AM} » 100p{PM} » 1225{AM} »
+415{AM} » 454p{PM} » 243p{PM} » 745p{PM} » | 1402 ar Evanston lv | 805{AM} » 950{AM} » 1112 » 925p{PM} Mo
+615{AM} » ▲ . ▲ . 945p{PM} » | 1478 ar OGDEN lv | 605{AM} » ▲ . ▲ . 715p{PM} »
+715{AM} » ▲ . ▲ . 1010p{PM} » | 1478 lv OGDEN ar | 540{AM} » ▲ . ▲ . 615p{PM} »
+810{AM} » 705p{PM} » 525p{PM} » 1100p{PM} » | 1515 ar SALT LAKE CITY lv | 450{AM} » 710{AM} » 900{AM} » 520p{PM} »
+910{AM} » 720p{PM} » 550p{PM} » 1120p{PM} » | 1515 lv SALT LAKE CITY ar | 430{AM} » 640{AM} » 845{AM} » 445p{PM} »
+230p{PM} » - . 925p{PM} » 305{AM} Tu | 1722 ar Milford lv | 1235{AM} » 245{AM} » - . 1145{AM} »
+330p{PM} » t1054p{PM} » u1000p{PM} » 358{AM} » | 1757 ar Lund lv | 1150p{PM} Su a203{AM} » t512{AM} » 1055{AM} »
+---
+■445p{PM} Tu ■510{AM} Tu ■510{AM} Tu ■510{AM} Tu | ar Cedar City (Un. Pac.) lv | ■845p{PM} Su ■845p{PM} Su ■845p{PM} Su ■940{AM} Mo
+■215p{PM} » ■845p{PM} Mo ■845p{PM} Mo ■845p{PM} Mo | lv Cedar City ar | ■510{AM} Mo ■510{AM} Mo ■1200p{Noon} Mo ■1200p{Noon} »
+---
+550p{PM} Tu 1235{AM} Tu 1210{AM} Tu 600{AM} Tu | 1839 ar Caliente (M. T.) (Un. Pac.) lv | 945p{PM} Su 1210{AM} Mo 335{AM} Mo 840{AM} Mo
+505p{PM} » 1140p{PM} Mo 1120p{PM} Mo 510{AM} » | 1839 lv Caliente (P. T.) ar | 835p{PM} » 1055p{PM} Su 230{AM} » 725{AM} »
+825p{PM} » 215{AM} Tu 205{AM} Tu 755{AM} » | 1965 ar Las Vegas lv | 545p{PM} » 805p{PM} » 1155p{PM} Su 405{AM} »
+205{AM} We - . 625{AM} » 1159{AM} » | 2150 ar Barstow lv | 133p{PM} » 358p{PM} » - . 1035p{PM} Su
+425{AM} » 720{AM} » 830{AM} » 205p{PM} » | 2231 ar San Bernardino lv | 1125{AM} » 155p{PM} » 638p{PM} » 815p{PM} »
+445{AM} » - . - . - . | 2234 ar Colton lv | - . - . - . 755p{PM} »
+505{AM} » o745{AM} » 859{AM} » 235p{PM} » | 2241 ar Riverside lv | 1100{AM} » 130p{PM} » a612p{PM} » 740p{PM} »
+555{AM} » - . n . 305p{PM} . | 2267 ar Pomona lv | ◈ . ◈ . - . 705p{PM} »
+640{AM} » 840{AM} » 1015{AM} » 340p{PM} » | 2294 ar East Los Angeles lv | 955{AM} » 1225p{PM} » 520p{PM} » 625p{PM} »
+715{AM} » 900{AM} » 1040{AM} » 400p{PM} » | 2299 ar LOS ANGELES lv | 930{AM} » 1201p{PM} » 500p{PM} » 600p{PM} »
+---
+p725{AM} We p920{AM} Tu p1100{AM} Tu p420p{PM} Tu | 2304 ar Pasadena (Union Pac.) lv | p855{AM} Su p1125{AM} Su p410p{PM} Su p525p{PM} Su
+---
+p740{AM} We p935{AM} Tu p1115{AM} Tu p435p{PM} Tu | 2315 ar Long Beach (Union Pac.) lv | p835{AM} Su p1100{AM} Su p350p{PM} Su p500p{PM} Su
+
+[table 3a] MINNEAPOLIS-ST. PAUL AND LOS ANGELES SERVICE.
+at: 0.10 0.70 0.92 0.77
+cols: 201-2-201-21-37 Ex 203-10-203-1 Ex@2 | 2-204-9-204 Ex@3 38-22-202-1-202 Ex@4
+days: Daily - Daily - | Daily - Daily -
+company: Chic. & No. West.-Un. Pac.
+note Ex,Ex@2,Ex@3,Ex@4 = Ex'ple. (example day of the week; not a train)
+= Daily Service.
+915p{PM} Sun. 930{AM} Sun. | lve Minneapolis arr | 815p{PM} Tue. 820{AM} Wed
+955p{PM} Sun. 1010{AM} Sun. | lve St. Paul arr | 740p{PM} Tue. 745{AM} Wed.
+745{AM} Mon. 835p{PM} Sun. | arr Omaha lve | 900{AM} Tue. 1025p{PM} Tue.
+830{AM} Mon. 925p{PM} Sun. | lve Omaha arr | 435{AM} Tue. 750p{PM} Tue.
+810{AM} Tue. 525p{PM} Mon. | arr Salt Lake City lve | 710{AM} Mon. 520p{PM} Mon.
+715{AM} Wed. 1040{AM} Tue. | arr Los Angeles lve | 1201p{PM} Sun. 600p{PM} Sun.
+740{AM} Wed. 1115{AM} Tue. | arr Long Beach (Bus) lve | 1100{AM} Sun. 500p{PM} Sun.
+
+[skipped] emblem of the heading

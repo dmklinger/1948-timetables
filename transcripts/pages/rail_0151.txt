@@ -1,0 +1,299 @@
+format: 2
+page: rail_0151
+printed: 141
+kind: timetable, equipment
+company: Delaware, Lackawanna & Western Railroad
+text: Lackawanna Railroad. Condensed Through Time and Equipment of Trains. Parlor and Sleeping Car Lines - Dining Car Service
+
+[signs]
+* = Daily.
+♮ = Daily, except Sunday and holidays.
+□ = Daily, but on Sunday leaves 4.00 a.m.
+★ = Regularly assigned cars are Air-Conditioned.
+
+[note] WESTWARD (left half of the page): Nos. 3, 5, 7, 11, 15, 1705. EASTWARD (right half): Nos. 2, 6, 8, 10, 26, 1702.
+[note] For trains Nos. 1301 and 1306, Interstate Express, see page 146.
+
+[train] Lackawanna Limited | No. 3 | Daily | Via Nickel Plate No. 5 | Diesel-Powered
+at: 0.10 0.16 0.52 0.34
+clock: Eastern; Ft. Wayne and Chicago Central
+= (Eastern time.)
+*1000 | lv New York
+1030 | lv Hoboken
+1044 | lv Newark
+154p | lv Scranton
+305p | lv Binghamton
+416p | lv Elmira
+535p | ar Syracuse
+445p | ar Ithaca (Via Bus)
+600p | ar Utica
+710p | ar Oswego
+700p | ar Buffalo
+= (Via Nickel Plate.)
+*725p | lv Buffalo
+916p | ar Erie
+1145p | ar Cleveland
+1205 | lv Cleveland (E.T.)
+345 | ar Ft. Wayne (C.T.)
+740 | ar Chicago
+= (Central time.)
+
+[train] The Chicagoan | No. 5 | Daily | Via New York Central No. 33 | Diesel-Powered
+at: 0.10 0.345 0.52 0.455
+clock: Eastern; Chicago Central
+= (Eastern time.)
+*415p | lv New York
+440p | lv Hoboken
+454p | lv Newark
+808p | lv Scranton
+925p | lv Binghamton
+1102p | lv Elmira
+200 | ar Buffalo
+= (Via New York Central.)
+730 | ar Detroit (E.T.)
+925 | ar Jackson (E.T.)
+1052 | ar Kalamazoo (E.T.)
+1245p | ar Chicago (C.T.)
+
+[train] The Westerner | No. 7 | Daily | Via Nickel Plate No. 7 | Diesel-Powered
+at: 0.10 0.46 0.52 0.60
+clock: Eastern; Ft. Wayne and Chicago Central
+= (Eastern time.)
+*743p | lv New York
+815p | lv Hoboken
+829p | lv Newark
+1140p | lv Scranton
+1251 | lv Binghamton
+430 | ar Buffalo
+= (Via Nickel Plate.)
+*630 | ar Erie
+845 | ar Cleveland
+855 | lv Cleveland (E.T.)
+1208p | ar Ft. Wayne (C.T.)
+400p | ar Chicago (C.T.)
+
+[train] The Scrantonian | No. 11 | Daily, except Sunday and major holidays
+at: 0.10 0.605 0.52 0.67
+clock: Eastern
+= (Eastern time.)
+♮315p | lv New York
+335p | lv Hoboken
+543p | lv Stroudsburg
+608p | lv Cresco
+621p | lv Mt. Pocono
+628p | lv Pocono Summit
+715p | ar Scranton
+
+[train] The Owl | No. 15 | Daily | Diesel-Powered
+at: 0.10 0.675 0.52 0.82
+clock: Eastern
+= (Eastern time.)
+*1215 | lv New York
+105 | lv Hoboken
+452 | lv Scranton
+705 | lv Binghamton
+1015 | ar Syracuse
+855 | lv Elmira
+150p | ar Utica
+105p | ar Buffalo
+
+[train] Pittsburgh Express | No. 1705 | Daily | Runs via Sunbury and Harrisburg
+at: 0.10 0.825 0.52 0.895
+clock: Eastern
+= (Eastern time.)
+*540p | lv Scranton
+859p | lv Northumberland
+910p | ar Sunbury
+= (Via Penna. R.R.)
+1050p | ar Harrisburg
+730 | ar Pittsburgh
+
+[train] Pocono Express | No. 2 | Daily | Diesel-Powered
+at: 0.52 0.16 0.96 0.30
+clock: Eastern
+= (Via New York Central.)
+= (Eastern time.)
+*445p | lv Detroit
+---
+*420 | lv Buffalo
+730 | lv Elmira
+856 | ar Binghamton
+1018 | ar Scranton
+146p | ar Newark
+200p | ar Hoboken
+225p | ar New York
+
+[train] Lackawanna Limited | No. 6 | Daily | Diesel-Powered
+at: 0.52 0.30 0.96 0.43
+clock: Eastern
+= (Eastern time.)
+*945 | lv Buffalo
+1229p | lv Elmira
+1125 | lv Ithaca (Via Bus)
+1025 | lv Utica
+955 | lv Oswego
+1120 | lv Syracuse
+136p | ar Binghamton
+250p | ar Scranton
+601p | ar Newark
+615p | ar Hoboken
+640p | ar New York
+
+[train] The New Yorker | No. 8 | Daily | Via Nickel Plate No. 8 | Diesel-Powered
+at: 0.52 0.44 0.96 0.595
+clock: Central at Chicago and Ft. Wayne; Eastern from Cleveland
+= (Via Nickel Plate.)
+= (Central time.)
+*1000 | lv Chicago
+115p | lv Ft. Wayne (C.T.)
+635p | lv Cleveland (E.T.)
+848p | lv Erie
+1035p | ar Buffalo
+---
+*1100p | lv Buffalo
+138 | lv Elmira
+238 | ar Binghamton
+352 | ar Scranton
+619 | ar Dover
+716 | ar Newark
+730 | ar Hoboken
+755 | ar New York
+= (Eastern time.)
+
+[train] New York Mail | No. 10 | Daily | Via Nickel Plate No. 6 | Diesel-Powered
+at: 0.52 0.60 0.96 0.73
+clock: Central at Chicago; Eastern from Cleveland
+= (Via Nickel Plate.)
+= (Central time.)
+*1120p | lv Chicago
+850 | lv Cleveland (E.T.)
+155p | ar Buffalo
+---
+*540p | lv Buffalo
+950p | lv Elmira
+920p | lv Syracuse
+1118p | ar Binghamton
+115 | ar Scranton
+503 | ar Paterson
+535 | ar Hoboken
+555 | ar New York
+= (Eastern time.)
+
+[train] Merchants Express | No. 26 | Daily, except Sunday and major holidays
+at: 0.52 0.79 0.96 0.855
+clock: Eastern
+= (Eastern time.)
+♮715 | lv Scranton
+805 | lv Pocono Summit
+810 | lv Mt. Pocono
+821 | lv Cresco
+842 | lv Stroudsburg
+1035 | ar Hoboken
+1055 | ar New York
+
+[train] Keystone Express | No. 1702 | Daily | Runs via Harrisburg and Sunbury
+at: 0.52 0.86 0.96 0.93
+clock: Eastern
+= (Via Penna. R.R.)
+= (Eastern time.)
+*1005p | lv Pittsburgh
+□405 | lv Harrisburg
+*655 | lv Sunbury
+705 | lv Northumberland
+1045 | ar Scranton
+
+[equipment] Lackawanna Limited, No. 3, Daily
+Sleeping Car | ★New York to Chicago | 12 Sec., Drawing-room. (Car L-10.)
+Parlor Lounge Car (D. L. & W.) | ★New York to Buffalo | (Drawing-room). (Car 8.)
+Dining Car | ★New York to Buffalo
+Buffet Lounge Car | ★Binghamton to Syracuse | | In No. 1903 from Binghamton
+Diner Lounge Car | ★Buffalo to Chicago
+Coaches | ★New York to Buffalo
+Coaches | ★New York to Oswego | | In No. 1903 from Binghamton
+Coaches | Binghamton to Oswego | | In No. 1903 from Binghamton
+Coaches | ★New York to Chicago
+Coaches | Binghamton to Utica | | In No. 1803 from Binghamton
+
+[equipment] The Chicagoan, No. 5, Daily
+Sleeping Car | ★New York to Detroit | 12 Sec. Drawing-room (Car L-15.)
+Buffet Lounge Car | ★New York to Elmira
+Parlor Car (D. L. & W.) | ★New York to Elmira | (Drawing-room). (Car 14.)
+Dining Car | ★New York to Scranton
+Dining Car | ★Detroit to Chicago
+Coaches | ★New York to Buffalo
+Coaches | ★Buffalo to Chicago
+
+[equipment] The Westerner, No. 7, Daily
+Sleeping Car | ★New York to Chicago | 10 Section, Drawing-room, 2 Compartment. (Car L-22.)
+Sleeping Car | ★New York to Buffalo | 10-Section, Drawing-room, 2 Double Bedrooms. (Car 25.) (May be occupied until 8.00 a.m.)
+Buffet Lounge Car | ★New York to Scranton
+Dining Car | ★Buffalo to Chicago
+Coaches | ★New York to Chicago
+Coaches | ★Buffalo to Chicago
+Coaches | ★New York to Buffalo
+
+[equipment] The Scrantonian, No. 11, Daily, except Sunday and major holidays
+Buffet Diner | ★New York to Scranton
+Coaches | New York to Scranton
+
+[equipment] The Owl, No. 15, Daily
+Sleeping Car | ★New York to Elmira | 12 Section, Drawing-room. (Car 1.)
+Sleeping Car | ★New York to Syracuse | 12 Sec., D.R. (Car 3.) Daily, except Saturday night | In No. 1915 from Binghamton
+Sleeping Car | ★New York to Binghamton | 10 Section, Drawing-room, 2 Double Bedrooms. (Car 2.) (May be occupied until 8.00 a.m.)
+Sleeping Car | ★New York to Scranton | 12 Section, D.R. (Car 4.) (Daily, except Saturday night.) (May be occupied until 8.00 a.m.)
+Buffet Lounge Car | ★Binghamton to Buffalo
+Buffet Lounge Car | ★Binghamton to Syracuse | | In No. 1915 from Binghamton
+Coaches | ★New York to Buffalo
+Coaches | Binghamton to Syracuse and Utica
+[note] No. 15: Sleeping cars open at Hoboken for occupancy at 9.30 p.m.
+
+[equipment] Pittsburgh Express, No. 1705, Daily
+Sleeping Car | ★Scranton to Pittsburgh | 12-Sec., Drawing-room. (Car P-377.)
+Coach Service
+
+[equipment] Pocono Express, No. 2, Daily
+Sleeping Car | ★Detroit to New York | 12 Section, Drawing-room. (Car 440.) (Car may be occupied at Buffalo at 11.00 p.m.) | Via New York Central No. 44
+Sleeping Car | ★Buffalo to New York | 12 Section, Drawing-room. (Car 440.) (Car may be occupied at Buffalo at 11.00 p.m.) | From N.Y.C. No. 44
+Parlor Car (D. L. & W.) | ★Elmira to New York | (Drawing-room). (Car 200.)
+Buffet Lounge Car | ★Elmira to Binghamton
+Dining Car | ★Scranton to New York
+Coaches | ★Buffalo to New York
+
+[equipment] Lackawanna Limited, No. 6, Daily
+Parlor Lounge Car (D. L. & W.) | ★Buffalo to New York | D.R. (Car 100.)
+Buffet Lounge Car | ★Binghamton to New York
+Dining Car | ★Buffalo to New York
+Buffet Lounge Car | ★Syracuse to Binghamton | | In No. 1906 from Syracuse
+Coaches | ★Buffalo to New York
+Coaches | ★Oswego to New York | | In No. 1906 from Syracuse
+Coaches | Oswego to Binghamton | | In No. 1906 from Oswego
+Coaches | Utica to Binghamton | | In No. 1806 from Utica
+
+[equipment] The New Yorker, No. 8, Daily
+Sleeping Cars | ★Chicago to New York | 10 Section, Drawing-room, 2 Compartment. (Car C-80.) | Via Nickel Plate No. 8
+Sleeping Cars | ★Buffalo to New York | 10 Section, Drawing-room, 2 Double Bedrooms. (Car 105.) (Open for occupancy at 9.00 p.m.)
+Sleeping Cars | ★Elmira to New York | 12 Section, Drawing-room. (Car 202.) (Open for occupancy at 9.30 p.m.)
+Dining Car | ★Chicago to Buffalo
+Dining Car | ★Scranton to New York
+Coaches | ★Chicago to New York
+Coaches | ★Buffalo to New York
+
+[equipment] New York Mail, No. 10, Daily
+Sleeping Cars | ★Chicago to New York | 12 Section, D.R. (Car C-60.)
+Sleeping Cars | ★Syracuse to New York | 12 Section, Drawing-room. (Car 401.) Daily, except Saturday night | In No. 1910 to Binghamton
+Sleeping Cars | ★Scranton to New York | 12 Section, Drawing-room. (Car 300.) (Daily, except Saturday night.)
+Sleeping Cars | ★Binghamton to New York | 10 Section, Drawing-room, 2 Double Bedrooms. (Car 252.)
+Diner Lounge Car | ★Chicago to Buffalo
+Buffet Lounge Car | ★Buffalo to Binghamton
+Buffet Lounge Car | ★Syracuse to Binghamton | (Open for service 9.00 p.m.) | In No. 1910 from Syracuse
+Coaches | ★Chicago to New York | | In N.K.P. No. 6
+Coaches | ★Buffalo to New York
+[note] No. 10: Binghamton and Scranton Sleepers are open for occupancy at 9.30 p.m. (Sleepers may be occupied at Hoboken until 8.00 a.m.)
+
+[equipment] Merchants Express, No. 26, Daily, except Sunday and major holidays
+Buffet Lounge Car | ★Scranton to New York
+Coaches | ★Scranton to New York
+
+[equipment] Keystone Express, No. 1702, Daily
+Sleeping Car | ★Pittsburgh to Scranton | 12-Section, Drawing-room. (Car 160.)
+Coach Service

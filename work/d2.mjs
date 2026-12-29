@@ -1,0 +1,7 @@
+import fs from 'fs'; const J=f=>JSON.parse(fs.readFileSync('docs/data/'+f+'.json')); const {Network}=await import('../docs/network.js'); const n=new Network(J('places'),J('network'),J('runs'));
+const mod=t=>((t%1440)+1440)%1440, cl=t=>`${Math.floor(mod(t)/60)}:${String(mod(t)%60).padStart(2,'0')}`;
+const on=new Set();for(const v of n.services)for(const x of v.runs)for(let c=n.start[x];c<n.start[x+1];c++)on.add(n.P[c]+'@'+mod(n.T[c]));
+const by={}; for(let x=0;x<n.printed;x++) if(n.isTrain(x)){const l=[];let m=0;for(let c=n.start[x];c<n.start[x+1];c++){const ok=on.has(n.P[c]+'@'+mod(n.T[c]));if(!ok)m++;l.push((ok?'':'!')+n.stopName(c)+' '+cl(n.T[c]));} if(m) (by[m===l.length?'whole':m>=l.length/2?'most':'few']??=[]).push([m,n.source(x).page,n.no[x],n.conf[x],n.operator(x),l]);}
+for(const k in by){console.log('\n==',k,by[k].length,'trains',by[k].reduce((s,e)=>s+e[0],0),'calls'); const pg={}; for(const e of by[k]) pg[e[1]]=(pg[e[1]]||0)+e[0]; console.log(Object.entries(pg).sort((a,b)=>b[1]-a[1]).slice(0,25).map(e=>e.join(':')).join(' ')); by[k].sort((a,b)=>b[0]-a[0]).filter((e,i)=>i%Math.ceil(by[k].length/7)===0).forEach(e=>console.log('  p',e[1],'No.',e[2],'conf',e[3],e[4],'|',e[5].join('; ').slice(0,420)));}
+// where 709 went
+for(const v of n.services) if(v.runs.some(x=>/^709$/.test(n.no[x])&&/Long Island/.test(n.operator(x)))) console.log('709 on site:',v.runs.map(x=>{const l=[];for(let c=n.start[x];c<n.start[x+1];c++)l.push(n.stopName(c)+' '+cl(n.T[c]));return l.join('; ');}).join(' || ').slice(0,900));

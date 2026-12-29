@@ -1,0 +1,118 @@
+format: 2
+page: rail_0059
+printed: 49
+kind: timetable, air
+company: Trans-Canada Air Lines
+text: International and Inter-City Services
+
+[signs]
+♮ = Will stop for passengers and cargo subject to availability of space and providing 24 hours advance notice is received by the company.
+# = Sunday, Wednesday and Friday.
+■ = Monday, Thursday and Saturday.
+● = Tuesday only.
+Ψ = Tuesday, Friday and Sunday.
+□ = Wednesday only.
+√ = Stops on Saturday for passengers and cargo subject to availability of space and providing 24 hours advance notice is received by the company.
+‡ (printed like two dots over each other) = Stops on Sunday for passengers and cargo subject to availability of space and providing 24 hours advance notice is received by the company.
+
+[note] (A.T.) Atlantic time. (C.T.) Central time. (E.T.) Eastern time. (G.M.T.) Greenwich mean time. (M.T.) Mountain time. (N.T.) Newfoundland time is half hour (½) ahead of (A.T.) Atlantic time. (P.T.) Pacific time.
+[note] BAGGAGE—Domestic—Forty (40) pounds of baggage carried free on any ticket. Excess baggage ½ of 1 per cent. of the published one-way fare per pound. Trans-Atlantic free allowance sixty-six (66) pounds.
+[note] DC 3's except between Lethbridge, Calgary, Vancouver (Lodestars). Captain and First Officer. North Stars-Atlantic.
+[note] For Passenger Fares between Principal Cities on T.C.A., see following page.
+[skipped] emblem; empty columns
+
+[table Victoria] VANCOUVER-VICTORIA-SEATTLE
+at: 0.10 0.17 0.95 0.26
+date: 1948-03
+clock: Pacific
+note 121,119,368,115,111,109,107,362,105,103,102,104,363,106,108,112,114,116,369,120 = ALL FLIGHTS DAILY
+cols: 121 119 368 115 111 109 107 362 105 103 | 102 104 363 106 108 112 114 116 369 120
+PM PM . PM PM AM AM . AM AM | ^ LEAVE] [ARRIVE | AM AM . PM PM PM PM PM . PM
+900p 600p . 400p 145p 1130 1000 . 900 830 | Vancouver (P.T.) | 945 1115 . 130p 300p 545p 715p 815p . 1030p
+930p 630p . 430p 215p 1200p 1030 . 930 900 | ar Victoria (P.T.) lv | 915 1045 . 100p 230p 515p 645p 745p . 1000p
+PM PM PM PM PM Noon AM AM AM AM | ^ | AM AM PM PM PM PM PM PM PM PM
+. . 445p . . . . 945 . . | lv Victoria (P.T.) ar | . . 1225p . . . . . 725p .
+. . 540p . . . . 1040 . . | Seattle (P.T.) | . . 1130 . . . . . 630p .
+. . PM . . . . AM . . | ^ ARRIVE] [LEAVE | . . AM . . . . . PM .
+
+[table Eastbound] INTERNATIONAL and INTER-CITY SERVICES, EASTBOUND—Read Down.
+at: 0.10 0.31 0.95 0.45
+date: 1948-01
+clock: Eastern; Chicago Central
+= ALL FLIGHTS DAILY. (Exception: Port Arthur-Duluth, daily, except Sunday.)
+reads: down
+cols: | 40 320 42 300 322 324 8 342 326 302
+| ^ January, 1948. | . . . AM . . . . . PM
+| lv Chicago (C.T.) | . . . 800 . . . . . 500p
+---
+| lv Windsor (E.T.) | . . . 1050 . . . PM . 750p
+---
+| lv Cleveland (E.T.) | . . . . . . . 500p . .
+| ar London (E.T.) {ditto} | . . . 1140 . . . 600p . .
+| lv London (E.T.) {ditto} | . . . 1150 . . . 620p . .
+| ar Toronto (E.T.) {ditto} | . AM . 1235p PM PM . 705p PM 910p
+---
+| lv Toronto (E.T.) | . 900 . . 100p 450p . . 730p .
+| ar New York (E.T.) {ditto} | AM 1110 AM . 310p 700p PM . 940p .
+---
+| lv Toronto (E.T.) | 830 AM 1100 1250p PM PM 515p 720p PM 925p
+| ar Ottawa (E.T.) {ditto} | 1000 . 1230p 220p . . 645p 850p . 1055p
+| lv Ottawa (E.T.) {ditto} | 1010 . 1240p 230p . . 655p 900p . 1105p
+| ar Montreal (E.T.) {ditto} | 1055 . 125p 315p . . 740p 945p . 1150p
+| ^ | AM . PM PM . . PM PM . PM
+
+[table Westbound] INTER-CITY and INTERNATIONAL SERVICES, WESTBOUND—Read Down.
+at: 0.10 0.47 0.95 0.63
+date: 1948-01
+clock: Eastern; Chicago Central
+reads: down
+cols: | 301 321 341 323 5 325 303 41 327 43
+| ^ January, 1948. | AM . AM . PM . PM PM . PM
+| lv Montreal (E.T.) | 730 . 930 . 115p . 345p 700p . 930p
+| ar Ottawa (E.T.) {ditto} | 820 . 1020 . 205p . 435p 750p . 1020p
+| lv Ottawa (E.T.) {ditto} | 830 . 1030 . 215p . 445p 800p . 1030p
+| ar Toronto (E.T.) {ditto} | 1015 AM 1215p PM 400p PM 630p 945p PM 1215
+---
+| lv New York (E.T.) | . 900 . 100p PM 400p . PM 800p AM
+| ar Toronto (E.T.) {ditto} | . 1140 . 340p . 640p . . 1040p .
+---
+| lv Toronto (E.T.) | 1030 AM 1230p PM . PM 700p . PM .
+| ar London (E.T.) {ditto} | . . 120p . . . 750p . . .
+| lv London (E.T.) {ditto} | . . 135p . . . 800p . . .
+| ar Cleveland (E.T.) {ditto} | . . 235p . . . . . . .
+---
+| ar Windsor (E.T.) | 1200p . PM . . . 850p . . .
+---
+| ar Chicago (C.T.) | 115p . . . . . 1005p . . .
+| ^ | PM . . . . . PM . . .
+
+[table Lakehead] THE LAKEHEAD ROUTE. Daily, except Sunday.
+at: 0.10 0.64 0.51 0.74
+date: 1948-03
+clock: Central at Duluth-Superior; Eastern at Fort William-Port Arthur
+kind 401,400 = Lockheed Lodestars
+cols: 401 | 400
+PM | ^ LEAVE] [ARRIVE | PM
+500p | Duluth-Superior (C.T.) | 400p
+710p | Fort William-Port Arthur (E.T.) | 345p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table Atlantic] TRANS-ATLANTIC SCHEDULE.
+at: 0.52 0.64 0.95 0.75
+date: 1948-01
+clock: Eastern at Montreal; Atlantic at Sydney; Greenwich mean time at Shannon, Glasgow, London
+kind 200,210,211,201,200@2,201@2 = North Stars
+cols: 200 200@2 210 | 211 201 201@2
+PM PM PM | ^ LEAVE] [ARRIVE | PM PM PM
+●630p #630p ■630p | Montreal (E.T.) | 930p 1145p 1145p
+♮1050p 1050p √1050p | ar Sydney (A.T.) lv | ‡655p 910p ♮910p
+♮1150p 1150p √1150p | lv Sydney (A.T.) {ditto} ar | ‡555p 810p ♮810p
+110p . . | ar Shannon (G.M.T.) lv | . . 1230p
+210p . . | lv Shannon (G.M.T.) {ditto} ar | . . 1130
+. . 200p | ar Glasgow {ditto} lv | Ψ930 . .
+410p 300p PM | London {ditto} | AM ■930 □930
+PM PM . | ^ ARRIVE] [LEAVE | . AM AM
+
+[equipment] The Lakehead Route
+Lockheed Lodestars
+[note] Flight 301 ar Windsor and flight 109 ar Victoria print 12 00 light: noon (marked Noon at 109).

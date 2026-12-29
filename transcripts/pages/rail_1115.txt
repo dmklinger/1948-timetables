@@ -1,0 +1,174 @@
+format: 2
+page: rail_1115
+printed: 1105
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+b = Pool trains operating to and from Windsor Station, Montreal.
+f = Flag stop.
+k = Saturday only.
+o = Sunday arrives 745 a.m.
+p = Time shown is for Pennsylvania Station.
+q = Monday only.
+r = Daily, via bus.
+t = Daily, via bus; on Sunday leaves Lowell 640 p.m., arrives Worcester 828 p.m.
+u = Frequent bus service between Troy and Albany.
+v = Stops for passengers to or from St. Albans and beyond.
+x = Sunday leaves Springfield 455 a.m.
+y = Monday only.
+z = Sunday arrives 655 p.m.
+● = Daily, on Sunday leaves Boston 805 p.m., Springfield 845 p.m.
+♮ = Stops to leave passengers from beyond Sunnyside, St. Clair Avenue and West Toronto
+⊡ = Bus service provided Dundas to Hamilton for passengers and ordinary hand baggage arriving Dundas on train No. 20, 909 p.m., holding tickets reading to Hamilton and beyond.
+A.T. = Atlantic time.
+E.T. = Eastern time.
+C.T. = Central time.
+M.T. = Mountain time.
+P.T. = Pacific time.
+[note] See page 1103 for particulars of coupons required in tickets.
+[note] For Through Car Service, see pages 1107-1110.
+[skipped] emblems of the heading
+
+[table B] MONTREAL-OTTAWA-TORONTO-HAMILTON-LONDON-DETROIT-CHICAGO.
+at: 0.11 0.13 0.96 0.52
+clock: as the Time column says at each station
+cols: 9 17 19 15 5 | 16 20 10 14 6 18-118
+name 17 = The Inter-City Ltd.
+name 15 = The International Ltd.
+name 5 = The La Salle
+name 16 = Ontario Ltd.
+name 20 = Maple Leaf.
+name 14 = The International Ltd.
+name 6 = The Inter-City Ltd.
+note 17 = No. 17 is a Pool Train between Montreal and Toronto only. (printed sideways beside the column)
+note 15 = No. 15 is a Pool Train between Montreal and Toronto only. (printed sideways)
+note 5 = No. 5 is a Pool Train between Montreal and Toronto only. (printed sideways)
+note 16 = The Maple Leaf. No. 16 is a Pool Train between Toronto and Montreal only. (printed sideways between columns 16 and 20)
+note 14 = No. 14 is a Pool Train between Toronto and Montreal only. (printed sideways)
+note 6 = No. 6 is a Pool Train between Toronto and Montreal only. (printed sideways)
+note 19 = Below the Ottawa line the column is headed No. 77.
+note 10 rows Toronto to London = Via Stratford. (No. 10 stands in the left half of the column of No. 14; the words are printed sideways from Hamilton to Woodstock.)
+. †310p †310p . *800 | lv Halifax, N.S. ar {A.T.} | †600p . . *750p . †600p
+---
+. †845 †845 . . | lv Portland, Me. (Grand Trunk Sta.) ar {E.T.} | †615p . . . . †615p
+---
+. *1230p . . *845p | lv Boston, Mass. (North Sta.) ar {E.T.} | *650p . . *805 . *650p
+---
+. . . . *845p | lv New York (Penna. Sta.) ar {E.T.} | . . . *810 . .
+---
+. *910 *810 . *945p | lv New York (Grand Central Sta.) ar {E.T.} | *1005p/*735p . . *720 . *1005p/*735p
+---
+. . . . . | lv Montreal, Que. (C.N.Rys.) ar | AM . . . . .
+. *1100p *855p . *915 | 0 Central Station {Montreal} {E.T.} | 730 . . *545p . *630
+. . . *330p . | 0 Windsor Station {Montreal} {E.T.} | . . . . *1015p .
+. 1236 1042p 447p 1052 | 69.2 lv Cornwall, Ont. (C.N.Rys.) ar {E.T.} | 536 . . 406p 854p 437
+. - 1142p - *1147 | 115.4 lv Prescott (C.N.Rys.) {ditto} ar {E.T.} | ♮444 . . *307p - *339
+---
+. . . *330p †920 | lv Ottawa (Un.Sta.) (C.N.Rys.) ar {E.T.} | . . . †535p *1000p .
+---
+. 155 1220 *555p *1215p | 127.1 lv Brockville (C. N. Rys.) ar {E.T.} | 415 . . *240p 750p ¶305/y305
+. 305 140 647p 125p | 174.5 lv Kingston (C. N. Rys.) {ditto} ar {E.T.} | 316 . . 132p 659p 133/149
+. - 218 - 157p | 200.4 lv Napanee (C. N. Rys.) {ditto} ar {E.T.} | ♮238 . . 1256p - ¶1255/110
+. 422 310 748p 240p | 222.2 lv Belleville (C. N. Rys.) {ditto} ar {E.T.} | 155 . . 1215p 558p †1155p/y1225
+. f520 428 - 342p | 265.5 lv Cobourg (C. N. Rys.) {ditto} ar {E.T.} | f109 . . 1111 - 1045p/§1123p
+. f531 442 f831p 355p | 272.3 ar Port Hope (C. N. Rys.) {ditto} lv {E.T.} | f1258 . . 1100 f513p 1030p/1110p
+. 614 532 905p 436p | 302.0 lv Oshawa (C. N. Rys.) {ditto} ar {E.T.} | 1225 . . 1013 443p 945p/1027p
+. 715 *630 945p 525p | 335.4 ar Toronto (C. N. Rys.) {ditto} lv {E.T.} | *1130p . . *915 *400p †845p/§930p
+---
+PM *1100p [77] . . | lv Ottawa (Un.Sta.) (C.N.Rys.) ar {E.T.} | *720 PM [10] . . .
+---
+*1159p *830 †710 *1000p *600p | 335.4 lv Toronto (C. N. Rys.) ar {E.T.} | 1040p 1005p †800 *850 325p 810p/810p
+101 925 830 1055p 655p | 374.7 ar Hamilton (C. N. Rys.) {ditto} lv {E.T.} | 945p - - 752 227p 702p/702p
+113 932 850 1058p 705p | 374.7 lv Hamilton (C. N. Rys.) {ditto} ar {E.T.} | 940p ⊡ - 745 212p 649p/648p
+158 1015 934 1143p 748p | 400.1 ar Brantford (C. N. Rys.) {ditto} lv {E.T.} | 900p 846p - 705 132p 603p/605p
+250 1104 1022 1217 834p | 426.6 ar Woodstock (C. N. Rys.) {ditto} lv {E.T.} | 821p 812p - 627 1252p 515p/522p
+330 1142 †1100 1247 914p | 455.3 ar London, Ont. (C. N. Rys.) {ditto} lv {E.T.} | 740p 735p †420 *547 1210p †425p/§440p
+---
+805 310p . . 1210 | 566.7 ar Detroit, Mich. (C. N. Rys.) lv {E.T.} | *400p . . *1030p *855 †1220p/§105p
+---
+AM 1205p . 1252 930p | 455.3 lv London, Ont. (C. N. Rys.) ar {E.T.} | PM 725p . *537 1150 PM
+. 110p . 154 1040p | 514.2 ar Sarnia, Ont. (C. N. Rys.) {ditto} lv {E.T.} | . 625p . 440 1020 .
+. 150p . 230 1120p | 517.3 lv Port Huron (C. N. Rys.) {ditto} lv {E.T.} | . 605p . 420 935 .
+. 306p . 337 1238 | 580.6 ar Flint (G. T. Ry.) lv {E.T.} | . 430p . 240 715 .
+. 332p . - 110 | 597.4 ar Durand (G. T. Ry.) {ditto} lv {E.T.} | . 405p . 215 635 .
+. 420p . 435 220 | 629.8 ar Lansing (G. T. Ry.) {ditto} lv {E.T.} | . 318p . 130 520 .
+. 515p . 520 330 | 674.1 ar Battle Creek (G. T. Ry.) {ditto} lv {E.T.} | . 218p . 1235 405 .
+. 605p . 555 435 | 750.8 ar South Bend, Ind. (G. T. Ry.) {ditto} lv {C.T.} | . 1140 . 1000p 115 .
+. 745p . 734 632 | 840.7 ar Chicago Lawn, Ill. (G. T. Ry.) {ditto} lv {C.T.} | . 959 . 819p - .
+. 810p . 800 700 | 851.0 Chicago, Ill. (Dearborn Sta.) {C.T.} | . *940 . *800p *1100p .
+. . . . . | ^ ARRIVE] (Dearborn Sta.) [LEAVE | . AM . . . .
+
+[table C] MONTREAL-BOSTON-SPRINGFIELD-NEW YORK—Via C. N. Rys. to East Alburgh; C. V. Ry. to White River Junction; B. & M. R.R. to Boston. Via C. N. Rys. to East Alburgh; C. V. Ry. to Windsor; B. & M. R.R. to Springfield; N.Y. N. H. & H. to New York.
+at: 0.11 0.51 0.74 0.79
+clock: Eastern
+cols: 20-302 332 | 307 325-21
+name 20-302,325-21 rows Essex Junction to Lowell = The New Englander. (printed sideways)
+name 332,307 rows Essex Junction to Lowell = The Ambassador. (printed sideways)
+note 325-21 = The sign before 145 in the Quebec line is broken on the scan: read as b*, it could be b‡.
+b*200p b*1155p | lve Quebec, Que. (Palais Sta.) (C.N.Rys.) arr | b*625 b*145p
+---
+*915 *1130p | lve Toronto, Ont. (C.N.Rys.) arr | *715 525p
+---
+*430p . | lve Ottawa, Ont. (C. N. Rys.) arr | q1230 1245p
+---
+*840p *920 | 0 lve Montreal (Central Sta.) (C. N. Rys.) arr | *930p 900
+v925p 1006 | 23.2 arr St. Johns-St. Jean, Que. (C. N. Rys.) {ditto} arr | 846p 810
+950p 1031 | 40.3 arr Cantic, Que. (C. N. Rys.) {ditto} lve | 819p 744
+1045p 1128 | 65.7 lve St. Albans, Vt. (C. V. Ry.) arr | 724p 642
+1115p 1201p | 89.5 arr Essex Junction, Vt. (C. V. Ry.) {ditto} lve | 652p 612
+---
+1140p 1225p | 98.4 arr Burlington {Bus} (C.V. Ry.) lve | *620p *540
+*1050p *1130 | lve Burlington {Bus} (C.V. Ry.) {ditto} arr | 715p 635
+---
+1210 105p | 122.8 arr Montpelier {Bus} (C.V.Ry.) lve | *535p *510
+*1145p *1240p | 122.8 lve Montpelier {Bus} (C.V.Ry.) {ditto} arr | 600p 535
+---
+130 240p | 182.9 arr White River Jn., Vt. (C.V. Ry.) lve | 420p 403
+400 250p | 182.9 lve White River Jn., Vt. (B. & M.R.R.) arr | 405p 1235
+600 453p | 252.5 arr Concord, N.H. (B. & M.R.R.) {ditto} lve | 220p 1040p
+725 611p | 300.2 arr Lowell (B. & M.R.R.) {ditto} lve | *104p *920p
+---
+r810 t840p | 300.2 lve Lowell (B. & M. R.R.) arr | r1120 r920p
+r1002 t1024p | 344.4 arr Worcester (B. & M. R.R.) {ditto} lve | r938 r738p
+---
+805 650p | 325.8 arr Boston (North Sta.) (B. & M.R.R.) lve | *1230p *845p
+---
+[732-169] [74-59] | . | [66-77] [168-73]
+---
+*145 *250p | 182.9 lve White River Jn., Vt. (C. V. Ry.) arr | 350p 353
+- 312p | 197.0 arr Windsor (C. V. Ry.) {ditto} lve | 328p{»} -
+- 312p | 197.0 lve Windsor (B. & M. R.R.) arr | 328p{»} -
+242 357p | 222.1 arr Bellows Falls, Vt. (B. & M. R.R.) {ditto} lve | 248p{»} 250
+459 645p | 306.1 arr Springfield, Mass. (B. & M. R.R.) {ditto} lve | 1232p 1240
+p810 1005p | 440.4 ar New York, N.Y. (Gd. Cent. Term.) (N. Y. N.H. & H.) lv | *910 p*845p
+
+[table D] MONTREAL-NEW YORK-BOSTON—Via C. N. Rys. to Rouses Point, Rutland R.R. to White Creek, B. & M. R.R. to Troy, New York Central R.R. to New York. Via C. N. Rys. to Rouses Point, Rutland R.R. to Bellows Falls, B. & M. R.R. to Boston.
+at: 0.11 0.80 0.74 0.945
+clock: Eastern
+cols: 52 64 | 65 51
+name 52,51 = The Mount Royal. (printed sideways)
+name 64,65 = The Green Mountain Flyer. (printed sideways)
+note 52,64,51 rows Albany = Printed as the sign u followed by a dash.
+*930p *900 | 0 lve Montreal (Central Sta.) (C.N. Rys.) arr | 710p 805
+1016p 946 | 23.2 arr St. Johns-St. Jean, Que. (C.N. Rys.) {ditto} arr | 618p 715
+1056p 1026 | 45.5 lve Rouses Point, N.Y. (Rut. R.R.) arr | 535p 633
+1155p 1140 | 86.3 arr Burlington, Vt. (Rut. R.R.) {ditto} lve | 410p 515
+130 145p | 153.6 arr Rutland, Vt. (Rut. R.R.) {ditto} lve | 215p 335
+---
+355 405p | 238.5 arr Troy, N.Y. (B. & M. R.R.) lve | 1150 105
+u u | 245.8 arr Albany (N. Y. C.) lve | 1120 u
+720 730p | 386.8 arr New York (Grand Cent. Term.) (N. Y. C.) {ditto} lve | *810 *945p
+---
+[146] [164] | . | [165] [143]
+---
+*245 *215p | 153.6 lve Rutland, Vt. (Rut. R.R.) arr | 210p 120
+430 345p | 205.8 arr Bellows Falls, Vt. (Rut. R.R.) {ditto} lve | 1240p 1140p
+o800 623p | 289.8 arr Springfield, Mass. (B.&M.R.R.) lve | x930 ●840p
+845 z715p | 319.7 arr Boston, Mass. (B.&M.R.R.) {ditto} lve | *900 ●745p

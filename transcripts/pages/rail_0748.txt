@@ -1,0 +1,229 @@
+format: 2
+page: rail_0748
+printed: 738
+kind: timetable
+company: Missouri Pacific Lines
+
+[signs]
+* = Daily
+† = daily, except Sun.
+‡ = daily, except Sat.
+¶ = daily, except Mon.
+a = At Colorado Springs all northbound trains arrive and depart from the A. T. & S. F. depot and all southbound trains arrive and depart from the D. & R. G. W. depot.
+f = Stops on signal.
+z = Stops on signal to receive or discharge revenue passengers.
+■ = Via bus—rail tickets honored. Mail and express handled by truck.
+⊡ = Local freight.
+♮ = Passengers for Colorado points change at Pleasant Hill.
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD—Central time.
+
+[table 11] Memphis-Little Rock-Branson-Hollister-Kansas City-Colorado-Utah-California
+at: 0.09 0.12 0.55 0.75
+date: 1948-01-04
+clock: Central; Pueblo and west as marked (M.T.), San Francisco (P.T.)
+cols: 243 Bus 12-231-232 | 231-232-11 Bus 244
+kind Bus = bus
+name 12-231-232 rows Stotts City to Flippin = Southern Scenic (printed sideways in the column)
+name 231-232-11 rows Stotts City to Flippin = Southern Scenic (printed sideways in the column)
+[note] In the rows from lv Newport to Memphis the column 231-232-11 is split in two; written left/right.
+== Western Pacific R.R.
+. . *600p | lv San Francisco (P.T.) ar | 850 . .
+== D. & R. G. W. R.R.
+. . . | lve Ogden (M.T.) arr | 850 . .
+. . 800p | lv Salt Lake City (M.T.) ar | 725 . .
+---
+== D. & R. G. W. R.R.
+. . *410p | lve Denver (M.T.) arr | 925 . .
+. . a550p | lv Colorado Springs (M.T.) ar | a745 . .
+---
+. . *650p | lv Pueblo (M.T.) {+ ♁ rail-auto} ar | 645 . .
+. . 640 | arr Kansas City (C.T.) lve | 910p . .
+---
+. . *800 | 0 lve Kansas City {+ ♁ rail-auto} arr | ♮920p . .
+. . 900 | 33.8 arr Pleasant Hill lve | 818p . .
+---
+. . *1150p | lve St. Louis {+ ♁} arr | 805 . .
+---
+. . *905 | 33.8 lv Pleasant Hill {+ ♁} ar | 805p . .
+. . 1134 | 149.3 arr Carthage {+ ♁} lve | 514p . .
+---
+. . ■1220p | arr Joplin {+ ♁ rail-auto} lve | ■440p . .
+---
+. . ■1050 | 0 lve Joplin {+ ♁} arr | ■610p . .
+. . ■1105 | 6.8 lve Webb City {+ ♁} lve | ■550p . .
+. . ■1130 | 17.6 arr Carthage {+ ♁} lve | ■530p . .
+---
+. . *1145 | 0 lve Carthage {+ ♁} arr | 514p . .
+. . f1205p | 14.7 La Russell {+ ♁} | z455p . .
+. . f1213p | 21.0 Stotts City {♁} | - . .
+. . f1223p | 28.8 Hoberg {+ ♁} | f436p . .
+. . 1241p | 38.8 Aurora {+ ♁} | 418p . .
+. . 107p | 50.0 Crane {+ ♁} | 358p . .
+. . f113p | 53.9 Elsey | - . .
+. . 121p | 59.8 Galena {+ ♁} | 341p . .
+. . 133p | 67.1 Reeds Springs {+ ♁} | 330p . .
+. . - | 70.9 Roark (Marvel Cave) | - . .
+. . 156p | 80.5 Branson {+ ♁} | 310p . .
+. . 201p | 82.2 Hollister {+ ♁} | 301p . .
+. . 223p | 95.2 Cricket {+ ♁} | 240p . .
+. . f242p | 104.7 Myrtle | f224p . .
+. . 255p | 112.3 Bergman {+ ♁} | 213p . .
+. . f305p | 119.3 Zinc | f203p . .
+. . 314p | 124.9 Pyatt {♁} | 155p . .
+. . 332p | 135.5 Yellville {+ ♁} | 139p . .
+. . 343p | 141.4 Flippin {♁} | 128p . .
+. . 353?p | 146.3 arr Cotter {+ ♁} lve | 118p . .
+. . 410p | 146.3 lve Cotter arr | 108p . .
+. . f428p | 157.8 Buffalo {♁} | f1252p . .
+. . f435p | 161.9 Cartney | f1247p . .
+. . 445p | 170.4 Norfork {♁} | 1236p . .
+. . - | 179.4 Berry | - . .
+. . 505p | 186.3 Calico Rock {+ ♁} | 1216p . .
+. . f526p | 198.1 Mount Olive | f1158 . .
+. . 534p | 202.8 Sylamore {+ ♁} | 1152 . .
+. . 554p | 215.3 Guion {♁} | 1136 . .
+. . f612p | 228.8 O'Neal | - . .
+---
+. . . | Cushman {♁} | . . .
+---
+. . - | 239.6 lve Cushman Jct. arr | - . .
+PM AM 640p | 241.9 arr Batesville {+ ♁} lve | 1057 PM AM
+*220p *750 640p | 241.9 lve Batesville arr | 1057 945p 745
+f234p . - | 247.0 Moorefield {♁} | - . f721
+f244p . - | 251.3 Sulphur Rock {+ ♁} | - . f712
+258p . z710p | 257.3 Newark {+ ♁} | - . 656
+f307p . - | 262.3 Paroquet | - . f648
+f320p . - | 268.7 Diaz {♁} | - . f635
+325p . 730p | 271.2 arr Newport {+ ♁} lve | *1010 . *630
+---
+PM . 730p | 271.2 lve Newport arr | 1002/1005 . AM
+. 855 808p | 297.7 arr Bald Knob {+ ♁} lve | -/*927 *840p .
+---
+. 900 835p | 297.7 lve Bald Knob arr | ./927 836p .
+. 1105 945p | 355.2 arr Little Rock {+ ♁ rail-auto} lve | ./*815 *630p .
+---
+. AM 1115p | 389.2 Memphis {+ ♁ rail-auto} | *730/AM PM .
+. . . | ^ ARRIVE] [LEAVE | AM . .
+
+[table 12] Wichita-Colorado-Utah California
+at: 0.55 0.12 0.96 0.37
+date: 1948-01-04
+clock: Central from Geneseo; Pueblo and west as marked (M.T.), San Francisco (P.T.)
+cols: 12-412 | 411-11
+== Western Pacific R.R.
+*600p | lv San Francisco (P.T.) ar | 850
+== D & R. G. W. R.R.
+. | lve Ogden (M.T.) arr | 850
+800p | lv Salt Lake City (M.T.) ar | 725
+---
+== D. & R. G. W. R.R.
+*410p | lve Denver (M.T.) arr | 925
+a550p | lv Colorado Springs (M.T.) ar | a745
+---
+*650p | 0 lv Pueblo {+ ♁ rail-auto} (M.T.) ar | 645
+151 | 372.5 ar Geneseo {+ ♁} (C.T.) lv | 132
+---
+*315 | 372.5 lve Geneseo (C.T.) arr | 1215
+342 | 385.2 Lyons {+ ♁} | 1146p
+357 | 394.5 Sterling | 1132p
+410 | 402.4 Nickerson {♁} | f1121p
+440 | 413.0 Hutchinson {+ ♁} | 1105p
+- | 418.5 Elmer | -
+455 | 423.4 Yoder | 1030p
+507 | 428.6 Haven {+ ♁} | 1021p
+519 | 435.6 Mt. Hope {+ ♁} | 1011p
+530 | 441.3 Andale {♁} | 1001p
+540 | 446.4 Colwich {♁} | f953p
+550 | 450.5 Maize | f948p
+615 | 460.6 arr Wichita {+ ♁} lve | *930p
+
+[table 13] Wichita, Conway Springs and Hardtner
+at: 0.09 0.75 0.55 0.91
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Wichita | .
+. | 6.2 Oatville | .
+. | 11.7 Bayneville | .
+. | 16.5 Clearwater | .
+. | 22.0 Millerton | .
+. | 27.9 Conway Springs | .
+. | 32.6 Ewell | .
+. | 39.3 Argonia | .
+. | 45.9 Freeport | .
+. | 56.5 Anthony | .
+. | 63.6 Shook | .
+. | 66.8 Ruella | .
+. | 73.7 Corwin | .
+. | 78.9 Hazelton | .
+. | 85.9 Kiowa | .
+. | 96.2 Hardtner | .
+
+[table 14] Kansas City and Wichita
+at: 0.55 0.37 0.96 0.61
+date: 1948-03
+clock: Central
+cols: 117-419 | 420-124
+. | ^ LV.] (Cent. time.) [AR. | .
+*930p | 0 Kansas City {+ ♁ rail-auto} | 730
+1052p | 52.0 Paola {+ ♁} | 555
+1105p | 58.9 ar Osawatomie {+ ♁} lv | 540
+1115p | 58.9 lv Osawatomie ar | 530
+1148p | 83.4 Garnett {+ ♁} | 450
+z1220 | 109.7 Le Roy {+ ♁} | z411
+1253 | 124.4 arr Durand lve | 353
+401 | 124.4 lve Durand {♁} arr | 1025p
+410 | 126.8 Yates Center {+ ♁} | 1002p
+f420 | 134.9 Batesville {♁} | -
+429 | 140.4 Toronto {+ ♁} | f945p
+440 | 148.2 Neal {♁} | f934p
+503 | 161.1 Eureka {+ ♁} | 917p
+516 | 171.0 Reece {♁} | f902p
+f526 | 175.5 Sallyards | f854p
+538 | 181.8 Rosalia {+ ♁} | f845p
+f545 | 187.1 Pontiac {♁} | -
+608 | 194.2 Eldorado {+ ♁} | 831p
+f619 | 200.0 Midian | f821p
+626 | 203.2 Towanda {+ ♁} | f817p
+636 | 209.1 Benton {♁} | f810p
+646 | 214.3 Greenwich {♁} | f804p
+715 | 225.2 Wichita {+ ♁} | *745p
+. | ^ ARRIVE] [LEAVE | .
+
+[table 15] Butler and Mound City
+at: 0.55 0.61 0.96 0.70
+date: 1948-01-04
+clock: Central
+cols: 797 | 796
+⊡ | ^ (Central time.) | ⊡
+¶400 | 0 lve Butler {+ ♁} arr | 225
+f425 | 7.4 Nyhart | f146
+445 | 12.8 Foster {♁} | 126
+540 | 24.6 Pleasanton {+ ♁} | 1226
+600 | 31.1 Mound City {♁} | ¶1201
+. | ^ ARRIVE] [LEAVE | .
+
+[table 16] Nevada-Coffeyville
+at: 0.55 0.70 0.96 0.89
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Nevada | .
+. | 10.6 Moundville | .
+. | 15.9 Bronaugh | .
+. | 20.8 Hannon | .
+. | 25.9 Liberal | .
+. | 35.4 Cornell Junc. | .
+. | 40.8 Pittsburg | .
+. | 48.4 Cherokee | .
+. | 54.5 Carona | .
+. | 62.2 Sherwin | .
+. | 68.7 Faulkner | .
+. | 75.6 Chetopa | .
+. | 82.6 Bartlett | .
+. | 90.7 Edna | .
+. | 95.8 Valeda | .
+. | 105.9 Coffeyville | .

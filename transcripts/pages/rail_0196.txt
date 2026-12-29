@@ -1,0 +1,150 @@
+format: 2
+page: rail_0196
+printed: 186
+kind: timetable
+company: New York Central System
+text: The Water Level Route—You Can Sleep
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+§ = Sunday only
+c = stops regularly to receive passengers, also to discharge passengers from Harmon and New York
+f = stops on signal to discharge or receive passengers
+h = stops regularly, but only to receive passengers
+i = stops only to discharge passengers
+k = Saturday only
+n = stops to receive passengers for Syracuse and beyond
+s = stops Sunday only
+x = stops on signal to discharge passengers from New York
+CC = stops on signal to receive passengers
+G = stops on signal to receive passengers for Utica and beyond.
+T = Stops on signal to receive passengers for points beyond Buffalo.
+♮ = Stops to discharge passengers from Harmon and New York and to receive passengers for beyond Buffalo.
+■ = This train does not carry baggage.
+# = Daily, except Saturday and Sunday.
+Ψ = In addition to the train service shown, buses of the United Traction Co. run at frequent intervals between Albany and Troy.
++ = Coupon stations.
+⊡ = Ferry service is operated between Beacon and Newburgh throughout the year. Bus service is operated between Hudson and Catskill, connecting at Catskill for certain Catskill Mountain points, throughout the year.
+
+[table 9] New York, Albany, Utica, Syracuse and Rochester to Buffalo and Niagara Falls
+at: 0.10 0.13 0.95 0.91
+date: 1948-03
+clock: Eastern
+reads: down
+cols: 199 9 175 107 55 51 5 193 125 39 165 49 173 41 1 161 15 157 65 167 67 63
+name 51 = Empire State Express. Seats in Coaches and Parlor Cars are assigned only upon purchase of tickets.
+name 55 = Advance Empire State Express.
+name 5 = The Mohawk.
+name 39 = North Shore Limited.
+name 41 = The Knickerbocker.
+name 1 = The Pacemaker. All Coach Train.
+name 15 = Ohio State Limited.
+name 157 = New England States.
+name 65 = Advance Commodore Vanderbilt.
+name 167 = Upstate Special.
+name 67 = The Commodore Vanderbilt.
+name 63 = The Water Level.
+note 1 = All seats reserved and assigned in advance. No extra charge.
+note 193 = Runs Sunday only.
+note 165 = Runs Saturday only.
+note 199 = For Pullman, Coach and Dining Car Service, see pages 164-172
+note 157 = Pullman Cars only.
+note 67 = Pullman Cars only.
+note 63 = Handles coach passengers New York to Albany only; Pullman cars only west thereof.
+
+■AM ■AM AM AM AM AM AM ■AM AM Noon ■PM ■PM PM PM PM PM PM PM ■PM PM PM ■PM | ^ New York— [LEAVE
+†230 *440 †615 *710 *810 *900 *915 §940 †1025 *1200p k1240p *115p †146p *230p *330p *337p *400p #449p *415p *420p *445p *500p | 0 Gd.Cent.Term {+} {New York}
+h240 h450 625 h720 h820 h910 h925 h950 h1035 h1210p h1250p h125p h156p - - h347p - h459p - - - - | 4.2 125th Street {+} {New York}
+- - 627 - - - - - h1037 - - - - - - - - - - - - - | 5.0 The Bronx (138th St.) {New York}
+310 508 646 736 h835 - h939 1008 1053 h1226p - - 212p - - 403p - 515p - - - - | 14.5 Yonkers {+}
+338 523 705 - - - - - 1112 - 118p - 227p - - - - - - - - - | 24.5 Tarrytown {+}
+400 531 716 - - - - - 1124 - 128p - 241p - - - - - - - - - | 30.2 Ossining {+}
+405 536 722 801 h859 h949 h1004 1031 1128 h1250p 132p h203p 245p h317p h416p 426p h446p 537p h501p h507p h531p h546p | 32.7 Harmon {+}
+440 601 755 822 - - 1024 1059 1159 111p 150p 222p 313p - - 453p - 556p - - - - | 40.6 Peekskill {+}
+- - 804 - - - - 1107 1207p - 158p - 321p - - i500p - - - - - - | 45.4 Manitou
+453 x614 812 i833 - - - 1114 1215p - 206p - 329p - - 507p - 609p - - - - | 49.1 Garrison {+}
+459 620 818 - - - - 1119 1221p - 212p - 335p - - 513p - 614p - - - - | 51.8 Cold Spring {+}
+- - 827 - - - - - - - - - - - - - - - - - - - | 56.5 Dutchess
+512 631 840 844 937 - 1048 1130 1232p 133p 222p 244p 350p - - 523p - 624p - 541p - - | 58.3 Beacon (Newburgh ⊡) {+}
+- - 846 - - - - 1137 1239p - 228p - 357p - - 529p - 630p - - - - | 61.8 Chelsea
+522 - 854 - - - - 1143 1245p - 234p - 403p - - 534p - 636p - - - - | 64.4 New Hamburg
+- - 859 - - - - 1149 - - - - 413p - - 539p - - - - - - | 67.5 Camelot
+534 654 910 901 955 - 1109 1157 1257p 152p 247p 301p 423p - - 545p - 647p - 557p - 632p | ar 72.8 Poughkeepsie {+}
+605 654 AM 901 955 - 1109 AM PM 152p 247p 301p PM n406p T- 610p - PM - 557p T- 632p | lv 72.8 Poughkeepsie
+613 - . 909 - - - . . - 255p - . - - 622p - . - - - - | 78.5 Hyde Park
+620 - . - - - - . . - 302p - . - - 629p - . - - - - | 82.9 Staatsburg
+630 712 . 924 - - 1128 . . 211p 310p 320p . - - 638p - . - 616p - - | 88.4 Rhinecliff {+}
+641 - . 932 - - 1136 . . - 330p - . - - 654p - . - - - - | 94.0 Barrytown
+649 CC . 939 - - - . . - 337p - . - - 702p - . - - - - | 98.3 Tivoli
+658 730 . 947 - - - . . - 345p - . - - 710p - . - - - - | 103.7 Germantown
+702 - . - - - - . . - - - . - - - - . - - - - | 105.4 North Germantown
+720 750 . 1006 1034 - 1157 . . 239p 401p 350p . - - 730p - . - 642p - - | 113.7 Hudson (Catskill ⊡) {+}
+726 - . - - - - . . - 409p - . - - 736p - . - - - - | 118.0 Stockport
+732 - . - - - - . . - 415p - . - - - - . - - - - | 121.2 Newton Hook
+737 - . 1017 - - - . . - 420p - . - - 745p - . - - - - | 123.6 Stuyvesant
+746 - . - - - - . . - 429p - . - - 753p - . - - - - | 129.6 Schodack Landing
+754 - . 1030 - - - . . - 437p - . - - 800p - . - - - - | 133.6 Castleton-on-Hudson
+805 - . - - - - . . - - - . - - - - . - - - - | 141.6 Rensselaer
+815 828 [133] 1046 1105 1142 1230p . [141] 315p 452p 425p . 510p - 818p 640p [27] - 713p - 743p | ar 142.2 Albany {+}
+---
+Ψ Ψ AM Ψ 1140 Ψ Ψ . PM Ψ Ψ Ψ . Ψ . Ψ Ψ PM . Ψ . Ψ | ar 148.4 Troy {+}
+---
+AM 900 †615 AM 1110 1142 1240p . *340p 325p PM 435p . 510p T- PM 640p *650p G- 719p - 750p | lv 142.2 Albany {+}
+. 932 650 . 1140 c1213p 118p . 410p 354p . 505p . 540p - . 707p 717p G- 746p - 817p | 159.1 Schenectady {+}
+. 954 722 . - - 139p . 435p 413p . - . - - . - - - 803p - - | 175.0 Amsterdam {+}
+. - 734 . - - - . 445p - . - . - - . - - - - - - | 180.6 Tribes Hill
+. 1010 810 . - - 157p . 457p 429p . - . - - . - - - 817p - - | 185.5 Fonda (Fultonville) {+}
+. - - . - - - . 503p - . - . - - . - - - - - - | 190.8 Yosts
+. 1023 828 . - - 218p . 516p - . - . - - . - - - 900p - - | 197.0 Palatine Br. (Canajoharie) {+}
+. f1030 836 . - - 226p . 523p - . - . - - . - - - 906p - - | 200.1 Fort Plain {+}
+. - 848 . - - - . 532p - . - . - - . - - - 914p - - | 206.0 St. Johnsville
+. - 906 . - - 247p . 550p 501p . - . - - . - - - 923p - - | 215.7 Little Falls {+}
+. - 921 . - - 258p . 612p 512p . - . - - . - - - 935p - - | 222.8 Herkimer (Mohawk-Ilion) {+}
+. - 930 . - - - . 620p - . - . - - . - - - - - - | 225.2 North Ilion (Ilion)
+. 1114 945 . 1256p 130p 316p . 635p 529p . 620p . 658p ♮751p . - 835p 842p 1000p - 935p | ar 236.8 Utica {+}
+. 1135 1000 . 1259p 132p 329p . 703p 533p . 624p . 701p ♮751p . - 835p 842p PM - 935p | lv 236.8 Utica
+. - - . - - - . - - . - . - - . - - - . - - | 243.7 Oriskany
+. 1153 1023 . 117p - 349p . 728p 550p . 642p . - - . - - 859p . - - | 250.6 Rome {+}
+. - - . - - - . - - . - . - - . - - - . - - | 259.2 Verona
+. - 1042 . 132p - 412p . 747p 604p . - . - - . - - - . - 1004p | 263.7 Oneida {+}
+. - - . - - - . - - . - . - - . - - - . - - | 266.5 Wampsville
+. - 1054 . 144p - 424p . 757p - . - . - - . - - - . - - | 268.8 Canastota {+}
+. - 1108 . - - - . - - . - . - - . - - - . - - | 279.2 Kirkville
+. - 1112 . - - - . - - . - . - - . - - - . - - | 281.6 Minoa
+. - 1118 . - - - . - - . - . - - . - - - [169] - - | 284.9 East Syracuse
+. *1245p 1130 . 210p 222p 450p . 818p 635p . 730p . 755p ♮855p . 915p 920p 940p PM - 1030p | ar 289.6 Syracuse {+}
+. †120p/§1250p AM . 215p 228p 500p . PM 640p . 735p . 800p ♮855p . 915p 920p 940p †1015p - 1030p | lv 289.6 Syracuse
+. - . . - - - . . - . - . - - . - - - - - - | 301.5 Memphis
+. - . . - - - . . - . - . - - . - - - - - - | 306.6 Jordan {+}
+. - . . - - - . . - . - . - - . - - - - - - | 311.0 North Weedsport {+}
+. - . . - - - . . - . - . - - . - - - - - - | 314.4 North Port Byron
+. - . . - - - . . - . - . - - . - - - - - - | 317.8 Fox Ridge
+. - . . - - - . . - . - . - - . - - - - - - | 321.4 Savannah
+. 202p/- . . - - 539p . . - . - . - - . - - - - - - | 327.5 Clyde {+}
+. 214p/137p . . - - 550p . . 726p . - . - - . - - - 1101p - - | 334.6 Lyons {+}
+. 235p/150p . . - - 601p . . 738p . 828p . - - . - - - 1112p - - | 340.1 Newark {+}
+. - . . - - - . . - . - . - - . - - - - - - | 343.7 East Palmyra
+. 256p/202p . . - - 618p . . - . - . - - . - - - - - - | 347.5 Palmyra
+. - . . - - - . . - . - . - - . - - - - - - | 350.8 Walworth
+. - . . - - - . . - . - . - - . - - - - - - | 352.6 North Macedon
+. - . . - - - . . - . - . - - . - - - - - - | 355.6 Wayneport
+. - . . - - - . . - . - . - - . - - - - - - | 360.1 Fairport
+. - . . - - - . . - . - . - - . - - - - - - | 362.5 East Rochester
+. 333p/234p . . 336p 349p 650p . . 817p . 908p . 923p ♮1028p . 1041p 1051p 1106p 1150p - 1156p | ar 369.9 Rochester {+}
+. 355p/250p . . 339p 352p 656p . . 821p . 912p . 926p ♮1028p . 1041p 1051p 1106p 1230 - 1156p | lv 369.9 Rochester
+. - . . - - - . . - . - . - - . - - - - - - | 376.9 Cold Water
+. - . . - - - . . - . - . - - . - - - - - - | 380.6 Chili
+. - . . - - - . . - . - . - - . - - - - - - | 384.9 Churchville
+. - . . - - - . . - . - . - - . - - - - - - | 388.0 Bergen
+. - . . - - - . . - . - . - - . - - - - - - | 394.8 South Byron
+. 435p/329p . . - - 731p . . 858p . - . - - . - - - 105 - - | 402.4 Batavia {+}
+. - . . - - - . . - . - . - - . - - - - - - | 413.8 Corfu
+. - . . - - - . . - . - . - - . - - - - - - | 418.1 Crittenden
+. - . . - - - . . - . - . - - . - - - - - - | 421.1 Wende
+. †510p/§405p . . 447p 500p 808p . . 935p . 1025p . 1040p - . 1150p 1205 1215 141 - 105 | ar 435.9 Buffalo (Ct. Term.) {+}
+. †628p/§628p . . 628p 628p 923p . . PM . PM . PM PM . PM AM AM AM PM AM | 461.0 Niagara Falls {+}
+. PM . . PM PM PM . . . . . . . . . . . . . . . | ^ ARRIVE]
+
+[note] Eastern time.
+[note] Continued on following page.

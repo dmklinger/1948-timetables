@@ -1,0 +1,267 @@
+format: 2
+page: rail_0101
+printed: 91
+kind: timetable, equipment
+company: Maine Central Railroad
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+f = stops on signal
+z = stops only to receive passengers
+■ = Except Sunday, passengers for Bangor travel via Stockton Springs and Winterport.
+● = Stops to discharge passengers.
+‖ = Meals.
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+k = Saturday only
+♯ = Will not run Oct. 13, Nov. 11, 27 or Dec. 25.
+
+[table 7] Portland, Bangor, Calais and Woodland
+at: 0.09 0.09 0.38 0.49
+date: 1947-09-28
+clock: Eastern
+cols: 123 129 | 122 116
+= Standard—Eastern time.
+. PM | ^ (Via Worcester) | AM .
+. ‡900p | lve New York arr | ¶730 .
+. †650 | arr Portland (B.&M.) lve | †930p .
+---
+PM AM | ^ (B. & M.) | PM AM
+‡930p †945 | 0 lve Boston arr {rail-auto} | †720p ¶655
+‡1150p 1145 | 114.7 arr Portland lve {rail-auto} | †520p ¶350
+---
+AM Noon | ^ LEAVE] [ARRIVE | PM AM
+†1205 †1200p | 0 Portland {+ ‖ rail-auto} | 505p 330
+500 420p | 135.4 lve Bangor arr {+ rail-auto} | 1250p 1025
+600 524p | 164.6 arr Ellsworth lve {+} | 1145 921
+620 534p | 164.6 lve Ellsworth arr {♁} | 1128 907
+626 540p | 167.0 Washington Jn. {△} | 1123 902
+644 558p | 176.3 Franklin {♁} | 1105 844
+- f612p | 183.7 Tunk Lake {△} | f1050 -
+f712 f626p | 191.3 Unionville {♁} | f1036 -
+724 639p | 195.7 Cherryfield {+ ♁} | 1027 805
+736 652p | 201.5 Harrington {♁} | 1012 749
+753 710p | 208.4 Columbia Falls {♁} | 959 735
+- 725p | 212.6 Jonesboro {♁} | 950 725
+- 739p | 220.2 Whitneyville {△} | 937 711
+829 751p | 224.1 Machias {+ ♁} | 928 702
+f835 757p | 226.5 Machiasport | 921 f655
+843 805p | 228.5 East Machias {+ ♁} | 915 649
+f847 f809p | 229.9 Jacksonville {△} | f910 f645
+f916 - | 241.7 Marion | - f625
+925 839p | 246.0 arr Dennysville lve | †840 †616
+---
+<< Bus
+†930 †840p | lv Dennysville ar | 830 600p
+945 855p | Pembroke | 805 532p
+1005 902p | Perry | 748 515p
+1030 930p | ar Eastport {+ ♁} lv | †730 †455p
+>>
+---
+<< Bus
+†730 †455p | lv Eastport ar | 1030 930p
+748 515p | Perry | 1005 902p
+805 532p | Pembroke | 945 855p
+830 600p | ar Dennysville lv | †930 †840p
+>>
+---
+†928 †842p | 246.0 lve Dennysville arr {♁} | 838 613p
+952 857p | 252.8 Ayers Junction {♁} | 825 600p
+f959 - | 255.8 Charlotte | - f546p
+1018 923p | 266.8 Milltown {♁} | 757 527p
+1025 930p | 268.9 Calais {+ ♁} | †750 †520p
+AM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 9] Waterville-Skowhegan and Bingham
+at: 0.38 0.09 0.69 0.40
+date: 1947-12
+clock: Eastern
+cols: - - - - | - - -
+kind #1,#2,#3,#4,#5,#6,#7 = Bus
+PM PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM
+*600p †310p †200p †1030 | 0 Waterville {+ ‖ ♁} | 825 135p 730p
+607p . 207p 1037 | 2.6 Fairfield {+ ♁} | 811 123p 718p
+619p . 219p 1049 | 8.9 Good Will Farm | 800 111p 706p
+622p . 222p 1052 | 10.3 Hinckley {♁} | 757 107p 702p
+645p z355p 245p 1115 | 18.2 Skowhegan {♁} | 745 1250p *650p
+PM . PM . | ^ | . . PM
+. 410p . 1127 | Norridgewock {+ ♁} | 720 1232p .
+. 433p . 1145 | Madison {♁} | 652 †1215p .
+. . . AM | ^ | . PM .
+. 438p . . | Anson | 645 . .
+. 453p . . | North Anson {♁} | 634 . .
+. 504p . . | Embden {△} | 619 . .
+. 509p . . | Solon {♁} | 616 . .
+. 525p . . | Bingham | †600 . .
+. PM . . | ^ ARRIVE] [LEAVE | AM . .
+[note] Add'l Bus—Lvs. Waterville for Skowhegan §2 20 p.m. Returning, lvs. Skowhegan for Waterville *3 05 p.m.
+
+[table said] Waterville-Skowhegan additional bus
+from: note
+cols: - -
+kind #1,#2 = Bus
+§220p . | lv Waterville
+. *305p | lv Skowhegan
+
+[table 12] Bangor-Bucksport
+at: 0.38 0.40 0.69 0.55
+date: 1947-09-28
+clock: Eastern
+cols: - - | - -
+kind #1,#2,#3,#4 = Bus
+note #4 = Via Winterport. (printed beside the column)
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+†530p †845 | 0 Bangor {+ ♁} | 1045 745p
+540p 855 | 3.2 South Brewer {♁} | 1033 .
+549p 905 | 6.8 Orrington {△} | 1022 .
+556p 912 | 7.4 South Orrington {△} | 1015 .
+606p 926 | 14.2 Bucksport Center {△} | 958 .
+615p 940 | 19.3 Bucksport {♁} | †945 ■627p
+. AM | ^ | AM .
+627p . | Sandy Point | . ■615p
+630p . | Stockton Springs | . *705p
+PM . | ^ ARRIVE] [LEAVE | . PM
+
+[table 14] Newport-Dover (Foxcroft)
+at: 0.38 0.55 0.69 0.68
+date: 1947-09-28
+clock: Eastern
+cols: - - - | - - -
+kind #1,#2,#3,#4,#5,#6 = Bus
+PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM
+†445p †250p †1120 | Newport Junction | 735 205p 440p
+500p 305p 1135 | Corinna {+ ♁} | 715 145p 420p
+520p 325p 1155 | Dexter {♁} | 655 125p †400p
+. PM . | ^ | . . PM
+541p . 1216p | Starbirds {♁} | 632 102p .
+555p . 1230p | Dover (Foxcroft) {+ ♁} | †625 †1255p .
+PM . PM | ^ ARRIVE] [LEAVE | AM PM .
+
+[table 10] Portland, Fabyan and St. Johnsbury
+at: 0.69 0.09 0.94 0.49
+date: 1947-09-28
+clock: Eastern
+cols: 162 | 163
+PM | ^ (Via Worcester.) | AM
+‡900p | lve New York arr | ¶730
+†650 | arr Portland (B. & M.) lve | †930p
+---
+AM | ^ (B. & M.) | PM
+†230 | 0 lve Boston arr {rail-auto} | 1015p
+†632 | 114.7 arr Portland lve {rail-auto} | 815p
+---
+AM | ^ LEAVE] [ARRIVE | PM
+†800 | 0 Portland {+ ‖ ♁ rail-auto} | 710p
+816 | 5.4 Cumberland Mills {+ ♁} | 655p
+826 | 10.9 South Windham {♁} | 644p
+839 | 16.7 Sebago Lake {♁} | 632p
+853 | 24.6 Steep Falls {♁} | 619p
+858 | 26.4 Mattocks {♁} | 615p
+910 | 31.7 Cornish {+ ♁} | 606p
+f914 | 33.4 West Baldwin {△} | f600p
+923 | 36.8 Hiram {♁} | 554p
+935 | 43.3 Brownfield {♁} | 542p
+948 | 49.8 Fryeburg {+ ♁} | 532p
+956 | 54.3 Conway Centre {♁} | 522p
+f1001 | 56.8 Redstone {♁} | 518p
+1007 | 59.3 North Conway {+ ♁} | 514p
+1012 | 61.4 Intervale {+ ♁} | 509p
+1019 | 64.7 Glen (Jackson) {+ ♁} | 503p
+1035 | 70.5 Bartlett {+ ♁} | 453p
+f1043 | 74.8 Sawyers River | f437p
+f1047 | 76.5 Notchland {△} | f433p
+1108 | 85.0 Crawford Notch {+ ♁} | 413p
+1118 | 89.1 Fabyan-Bretton Woods {+ ♁} | 400p
+1127 | 93.5 Twin Mountain {△} | 351p
+1142 | 99.5 Quebec Junction | 340p
+1152 | 103.6 Whitefield {+ ♁} | 325p
+f1203p | 106.8 Scott {♁} | f313p
+1208p | 109.3 Lunenburg {♁} | 308p
+1215p | 111.5 Gilman {♁} | 303p
+1220p | 113.5 East Concord | 258p
+f1225p | 116.2 Miles Pond {△} | f252p
+1231p | 119.7 North Concord {♁} | 245p
+1241p | 123.2 Concord {♁} | 238p
+1249p | 127.0 East St. Johnsbury | 229p
+100p | 131.3 arr St. Johnsbury lve {+ ♁} | 220p
+755p | 282.8 Montreal (C.P.) | †920
+PM | ^ ARRIVE] [LEAVE | AM
+
+[note] THROUGH CAR SERVICE—Continued from preceding page.
+[equipment] No. 702, Sunday only
+Parlor Car | Portland to Boston | Car 420 | in B. & M. No. 1042
+Restaurant Lounge | Portland to Boston | in B. & M. No. 1042
+Coaches | Bangor to Boston
+[equipment] No. 711, Sunday only
+Parlor Car | Boston to Bangor | D. R. | Car 105
+Coaches | Boston to Bangor
+[equipment] No. 721, Sunday only
+Sleeping Car | Boston to Bangor | 12-Sec. D.R. | Car 101
+Coaches | Boston to Portland
+Coaches | Portland to Bangor
+[equipment] No. 722, Sunday only
+Coaches | Farmington to Portland
+De luxe Streamline Coaches | Portland to Boston
+[equipment] No. 776, Sunday only
+Parlor Car | Brunswick to Boston | D.R. | Car 460 | in No. 1046
+Coaches | Rockland to Boston
+De luxe Streamline Coaches | Brunswick to Boston
+[equipment] No. 1046, Sunday only
+Parlor Car | Bangor to Boston | D.R. | Car 460
+De luxe Streamline Coaches | Bangor to Boston
+Coaches | Rockland to Boston
+
+[table NPR] Narragansett Pier Railroad: Kingston to Narragansett Pier
+at: 0.09 0.65 0.52 0.73
+date: 1948-03
+clock: Eastern
+company: Narragansett Pier Railroad
+cols: | - - - - - - -
+reads: down
+| ^ | ♯ ♯ . . . . .
+| ^ [LEAVE | AM AM PM PM PM PM PM
+| 0 Kingston¹ | †823 †1032 †1227p k129p †330p *531p *730p
+| 3.39 Gould's | 832 1041 1236p 138p 339p 540p 739p
+| 4.78 Peace Dale | 836 1045 1240p 142p 343p 544p 743p
+| 5.58 Wakefield | 839 1048 1243p 145p 346p 547p 746p
+| 8.03 Narragansett Pier | 846 1055 1250p 152p 353p 554p 753p
+| ^ [ARRIVE | AM AM PM PM PM PM PM
+
+[table NPR2] Narragansett Pier Railroad: Narragansett Pier to Kingston
+at: 0.09 0.73 0.52 0.81
+date: 1948-03
+clock: Eastern
+company: Narragansett Pier Railroad
+cols: | - - - - - - -
+reads: down
+| ^ | ♯ ♯ . . . . .
+| ^ [LEAVE | AM AM AM PM PM PM PM
+| Narragansett Pier | †725 †945 †1155 k100p †245p *455p *645p
+| Wakefield | 732 952 1202p 107p 252p 502p 652p
+| Peace Dale | 735 955 1205p 110p 255p 505p 655p
+| Gould's | 739 959 1209p 114p 259p 509p 659p
+| Kingston | 748 1008 1218p 123p 308p 518p 708p
+| ^ [ARRIVE | AM AM PM PM PM PM PM
+[note] Connection.—1 With New York, New Haven & Hartford R.R.
+
+[note] Portland Terminal Company: Terminal road, connecting tracks of Boston and Maine R.R., Maine Central R.R. and Canadian National Rys. at Portland, Me. Total mileage, 28.00. March, 1948.
+[note] Suncook Valley Railroad: Leave Concord †8 50 a.m., †3 30 p.m. for Suncook, Blodgett, Allenstown, Short Falls, Epsom and Chichester, arriving Pittsfield (24.9 miles) 10 42 a.m., 4 52 p.m. Leave Pittsfield †7 00 a.m., †1 21 p.m., arriving Concord 8 22 a.m., 3 20 p.m. Train service between Concord and Pittsfield. Bus service between Pittsfield, Barnstead and Center Barnstead (4.4 miles). † Daily, except Sunday. March, 1948. Connection.—1 With Boston and Maine R.R. Eastern time.
+
+[table said] Suncook Valley Railroad, Concord-Pittsfield
+from: note
+cols: - - - -
+†850 †330p . . | lv Concord
+1042 452p . . | ar Pittsfield
+. . †700 †121p | lv Pittsfield
+. . 822 320p | ar Concord
+
+[note] Springfield Terminal Railway Company, Springfield, Vt.: An electrically operated "Short Line" railroad of 6.51 miles providing daily freight service between Springfield, Vt., and the Boston & Maine R.R. at Charlestown, N.H., crossing the Connecticut River via the Cheshire Bridge. March, 1948.
+[note] Moshassuck Valley Railroad Co.: From Saylesville to Woodlawn¹ (2 miles). Operated for freight service only. Connection.—1 With N.Y.N.H. & H. R.R. March, 1948.
+[note] Clarendon & Pittsford Railroad: From Hollister, Vt., to Proctor² and West Rutland³, Vt. (14 miles). Branches.—Florence Junction³, Vt., to Florentine Quarry, Vt. (2 miles). Center Rutland¹, Vt., to Rutland, Vt. (1 mile). Operated for freight only. March, 1948. Connections.—1 With Delaware and Hudson R.R. and Rutland R.R. 2 With Rutland R.R. 3 With Delaware and Hudson R.R.
+[skipped] lists of officers

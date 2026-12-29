@@ -1,0 +1,153 @@
+format: 2
+page: rail_0107
+printed: 97
+kind: timetable
+company: Boston and Maine Railroad
+text: Line of the Minute Man
+text: "Minute Man Service"
+
+[signs]
+† = Daily, except Sunday
+§ = Sunday only
+a = daily, except Saturday and Sunday—via connecting motor coach
+b = stops to take passengers for Boston
+c = stops on signal to discharge or receive passengers Monday only
+d = daily, except Saturday and Sunday
+e = stops Saturday only
+f = stops on signal
+g = stops October 13, November 11, 27, December 25, January 1, February 23 and April 19 only
+k = Saturday only
+x = stops to receive passengers Friday only
+y = stops Saturday and October 13, November 11, 27, December 25, January 1, February 23 and April 19 only
+z = stops to leave passengers.
+▲ = No checked baggage handled on this train.
+■ = Will not run October 13, November 11, 27, December 25, January 1, February 23 or April 19.
+◗ (half moon) = Will not run November 27, December 25 or January 1.
+◆ = Also runs October 13, November 11, 27, December 25, January 1, February 23 and April 19.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Many columns print "A M" or "P M" again in the cell just above their first or below their last figure; these marks are written here only at the head and foot of the tables. In the tables toward Boston the signs ▲ ■ ◗ of a column stand in the column above its first figure; they are written at the head.
+
+[table 7] Boston to Concord, N.H.—Week-day Schedules.
+at: 0.06 0.08 0.92 0.34
+date: 1948-01-25
+clock: Eastern Standard
+cols: 1 303 3303 305 3307 5 3309 3311 311 307 3315 3317 3403 3319 309 3321 3323 3325 3327 313 3329 315 3333 319 321 3335 3337 323 3339 3341 325 3351 3343 3345 329 3347
+. . ▲■ . ■ . . . . . ■ ▲ ▲ . . ■ . ■ . . ◗ ▲■ ▲◗ ■ ▲◆ ▲ ■ . . . . . ▲ . . . | ^
+AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM | ^ Eastern time.) [LEAVE
+†250 †600 d640 †733 d811 †900 †1000 †1100 k1225p †1230p †1240p k105p k115p †140p †200p d231p †305p †350p †418p †430p †445p d514p d517p d540p k540p †550p †615p †635p †700p †750p †845p †850p †950p †1050p †1130p †1150p | 0 Boston {+ {rail-auto}}
+- 613 654 745 823 - 1011 1111 - - 1252p - 132p 151p - 242p 316p 403p 430p - 457p - 531p - - 601p 626p - 714p 801p - 901p 1001p 1102p - 1202 | 5.5 West Medford {+}
+- - - - - - 1015 - - - 1256p - 136p 155p - 247p - 406p 434p - 501p - 536p - - 605p 630p - 718p - - 905p 1005p 1106p - 1206 | 7.3 Wedgemere {+}
+- 621 659 752 829 - 1017 1116 - - 1258p 119p 138p 157p 213p 249p 320p 409p 437p - 504p - 539p 557p 557p 607p 632p 648p 720p 806p - 908p 1008p 1108p - 1208 | 7.8 Winchester {+}
+---
+. - 704 - 833 . - - . . 103p 124p . 202p . 254p - 414p 442p . 510p . 546p . . 613p 638p . 726p - . 913p 1013p 1113p . 1213 | 9.5 Woburn Highlands
+. g626 708 801 835 . 1022 1122 . . 106p 126p . 204p . 257p 326p 417p 444p . 513p . 550p . . 617p 641p . 729p 811p . 916p 1016p 1115p . 1215 | 10.0 Woburn {+}
+. - 712 - . . - 1127 . . 111p - . 210p . 302p - 424p 450p . 519p . 557p . . 624p 648p . 735p - . 922p 1022p 1121p . 1221 | 12.2 North Woburn
+---
+- - - - . - - - - - - - 140p - z215p - - - - - - - - - - - - 651p - - - - - - - - | 9.0 Winchester Highlands
+- 635 718 814 . - 1031 1133 - - 117p 137p . 216p 227p 309p 335p 430p 457p - 525p - 604p 611p 611p 630p 654p 702p 742p 822p - 928p 1028p 1126p - 1226 | 15.2 Wilmington
+- - . - . - - - - - . f141p . . 230p . - . 501p - . - . 615p 615p . . 706p . - - . z1031p - - - | 16.6 Silver Lake
+- 649 . 826 . - - 1143 - - . 150p . . 240p . - . 510p - . - . 623p 623p . . 714p . 832p - . 1039p - - z1234 | 21.8 North Billerica
+345 707 . 838 . 933 1045 1150 1257p 104p . 157p . . 247p . 350p . 520p 503p . 547p . 632p 633p . . 722p . 839p 920p . 1046p 1141p 1203 1242 | 25.6 Lowell {+ {rail-auto}}
+- 721 . - . - . . . - . . . . . . . . . - . 558p . . f644p . . . . . - . . . - . | 32.1 Tyngsboro
+415 744 . 902 . 952 . . . 124p . . . . . . . . . 523p . 607p . . 654p . . . . . 940p . . . 1222 . | 39.0 Nashua (UnSta) {+ {rail-auto}}
+445 814 . 930 . 1015 . . . 147p . . . . . . . . . 545p . a654p . . . . . . . . 1005p . . . 1245 . | 55.7 Manchester {+ {rail-auto}}
+510 840 . 955 . 1040 . . . 210p . . . . . . . . . 610p . a755p . . . . . . . . 1030p . . . 110 . | 73.3 Concord {+ {rail-auto}} [ARR.
+[note] Additional Trains—Leave Boston for Winchester Highlands ▲■†5 30, ■d6 00 p.m. Leaves Boston for Woburn ▲■†5 05 p.m.
+
+[table said] Table 7, additional trains from Boston
+from: note
+cols: - - -
+▲■ ■ ▲■ | ^
+†530p d600p †505p | lv Boston
+
+[table 7] Concord, N.H., to Boston—Week-day Schedules.
+at: 0.06 0.36 0.92 0.60
+date: 1948-01-25
+clock: Eastern Standard
+cols: 3302 3306 3308 3404 3310 312 302 304 3408 3312 306 3314 3316 308 3318 310 3320 3322 3324 316 3326 3412 3330 318 3332 320 3334 3336 322 326 332 3342 20 3350 3344 24 3346
+. ▲ ▲■ ▲■ . ■ . ■ ■ ▲◗ ▲ . ■ . . . . . . . ▲■ ▲ . ▲ ▲ . ▲■ . ■ . . ◗ . . ▲ . . | ^
+AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM kPM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM | ^ [LEAVE
+. . . . . . †610 . . . . . . †750 . †930 . . . †1145 . . . . . †220p . . . . †500p . †600p . . †820p . | Concord
+. . . . . . 641 . . . . . . 813 . 956 . . . 1210p . . . . . 247p . . . . 527p . 626p . . 853p . | Manchester
+. . . . . . 705 . . . †736 . . 834 . 1019 . . . 1233p . . . . . 310p . . . . 553p . 648p . . 918p . | Nashua (Un. Sta.)
+. . . . . . - . . . 746 . . - . - . . . - . . . . . x319p . . . . - . - . . - . | Tyngsboro
+†524 †630 . . †700 †723 728 . . . 759 . . 854 †915 1040 . †1130 †1225p 1255p . . †205p k250p . 330p . †425p . †515p 615p . 710p . . 952p . | Lowell
+532 638 . . 708 730 - . . . - . . - 923 - . 1137 - - . . 212p - . - . 434p . 524p - . - . . - . | North Billerica
+542 647 . . 717 - - . . . 811 . . - 932 - . c1143 - - . . - - . - . - . f533p - . - . . - . | Silver Lake
+545 651 d704 . y720 - - †746 . †749 - †805 . - 936 - . 1146 1239p - †157p . 221p - †307p - d408p 444p †501p 537p - d650p - †715p †827p - †1011p | Wilmington
+- - - †730 - - - e756 d800 - - - . - - - . - - - - f228p - - - - - - - - - - - - - - - | Winchester Highlands
+---
+551 657 710 . 727 . . . . 756 . 818 . . 942 . . 1151 1244p . 202p . 226p . 312p . 413p 449p . - . 656p . f721p f833p . 1017p | North Woburn
+557 704 716 . 734 . . . . 804 . 825 d853 . 950 . d1100 1156 1250p . 209p . 232p . 318p . 420p 458p . g547p . 703p . 727p 839p . 1023p | Woburn
+559 - 718 . 736 . . . . 806 . 827 855 . - . 1102 - 1252p . 211p . f234p ? f320p . 422p - . - . 705p . - f841p . 1025p | Woburn Highlands
+---
+604 709 723 733 742 - - 759 804 812 - 832 900 - 955 - 1108 1201p 1257p - 216p 231p 239p ? 325p? - 427p 504p 514p 548p - 710p - 735p 845p 1015p 1029p | Winchester
+- - 725 735 - - - 801 - 814 - 834 902 - 957 - 1110 - 1259p - 218p - - ? ? - 429p - - - - 712p - 737p - - - | Wedgemere
+610 - 729 739 747 - - 805 809 820 - 838 906 - 1001 - 1114 1206p 103p - 222p - 244p ? ? ? 433p 509p 519p 553p - 716p - 741p 851p - 1035p | West Medford
+626 723 744 753 758 801 805 815 825 831 835 851 917 925 1012 1115 1125 1217p 116p 130p 233p 245p 256p 328p 341p? 405p 446p 519p 531p 605p 650p 727p 745p 753p 902p 1030p 1047p | Boston
+AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM | ^ [ARRIVE
+[note] A torn and pasted place in the scan hides figures of Nos. 318, 3332 and 320 from Winchester to West Medford (written ?, or with ? where only part can be seen).
+[note] No. 3412 prints "k PM" above its first figure: k = Saturday only, for the whole column.
+[note] Additional Train—Leaves Woburn for Boston ▲■†6 00 p.m.
+
+[table said] Table 7, additional train from Woburn
+from: note
+cols: -
+▲■ | ^
+†600p | lv Woburn
+
+[table 7] Boston to Concord, N.H.—Sunday Schedules.
+at: 0.06 0.62 0.49 0.86
+date: 1948-01-25
+clock: Eastern Standard
+cols: 5 3361 307 3363 3365 3367 3009 3371 325 3343 Pas. 329 3377
+. . . ▲ . . . . . ▲ ▲ . . | ^
+AM AM PM . PM PM PM PM PM . . PM PM | ^ [LEAVE
+§900 §1000 §1230p §200p §330p §500p §600p §715p §845p §950p §1050p §1130p §1150p | Boston
+- 1011 - 212p 341p 511p - 726p - 1001p 1101p - 1202 | West Medford
+- 1015 - - 345p - - 730p - 1005p - - 1206 | Wedgemere
+- 1017 - 216p 347p 517p 613p 732p - 1008p 1106p - 1208 | Winchester
+---
+. 1022 . - 352p 522p . 736p . 1013p - . 1213 | Woburn Highlands
+. 1025 . 221p 354p 524p . 738p . 1016p 1112p . 1215 | Woburn
+. 1031 . - 400p 530p . 743p . 1022p 1117p . 1221 | North Woburn
+---
+- - - - - - - - - - - - - | Winchester Highlands
+- 1037 - 230p 406p 536p - 749p - 1028p 1122p - 1226 | Wilmington
+- - - 233p - . - - - z1031p - - - | Silver Lake
+- 1045 - - - . - - - 1039p - - z1234 | North Billerica
+933 1052 104p 248p 421p . 635p 805p 920p 1046p 1137p 1203 1242 | Lowell
+- . - - . . z645p . - . . - . | Tyngsboro
+952 . 124p 308p . . 657p . 940p . . 1222 . | Nashua (Union Sta.)
+1015 . 147p . . . 720p . 1005p . . 1245 . | Manchester
+1040 . 210p . . . 745p . 1030p . . 110 . | Concord
+AM . PM . . . PM . PM . . AM . | ^ [ARRIVE
+
+[table 7] Concord, N.H., to Boston.—Sunday Schedules.
+at: 0.49 0.62 0.89 0.86
+date: 1948-01-25
+clock: Eastern Standard
+cols: 302 3358 3360 3006 3322 3364 3366 3368 3372 332 Pas. 20 3376 26
+. . ▲ . . . . . . . ▲ . . . | ^
+AM AM AM AM AM PM PM PM PM PM PM PM PM PM | ^ [LEAVE
+§610 . . §945 . . §140p . . §500p . §600p . §835p | Concord
+641 . . 1008 . . 203p . . 527p . 626p . 901p | Manchester
+705 . §855 1029 . . 225p . . 553p . 648p . 925p | Nashua (Union Sta.)
+- . - - . . b233p . . - . - . - | Tyngsboro
+728 §800 915 1049 §1130 §100p 244p §447p . 615p §645p 710p §835p 947p | Lowell
+- - 921 - 1137 - 251p - . - - - 841p - | North Billerica
+- - f927 - - - - - . - - - 848p - | Silver Lake
+- 814 930 - 1146 114p 300p 501p §603p - 659p - 851p - | Wilmington
+- - - - - - - - - - - - - - | Winchester Highlands
+---
+. 819 935 . 1151 119p - 506p 609p . 704p . 856p - | North Woburn
+. 825 941 . 1156 125p 310p 512p 613p . 708p . 902p 1012p | Woburn
+. - - . - 127p - - 615p . - . - - | Woburn Highlands
+---
+- 831 946 1110 1201p 132p 316p 519p 620p - 714p - 909p 1020p | Winchester
+- 833 - - - 134p - 521p - - - - 911p - | Wedgemere
+- 837 951 - 1206p 138p - 525p 626p - 719p - 915p - | West Medford
+805 847 1002 1125 1217p 149p 330p 536p 638p 650p 730p 745p 926p 1035p | Boston
+AM AM AM AM PM PM PM PM PM PM PM PM PM PM | ^ [ARRIVE

@@ -1,0 +1,190 @@
+format: 2
+page: rail_0111
+printed: 101
+kind: timetable
+company: Boston and Maine Railroad
+text: Eastern Standard time.
+text: Minute Man Service
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = bus service Sunday only
+c = train connection
+d = stops to leave from or take for Concord and south
+e = stops to take passengers
+f = stops on signal
+i = stops on signal Monday only
+j = arrives and leaves from Taylor's
+k = Saturday only
+l = arrives at and leaves from Rafferty's, Claremont
+n = stops to leave from Springfield and south or from St. Albans or Newport and north and to take for Concord and south
+o = arrives at and leaves from Wheeler's
+p = connecting train daily, except Sunday
+q = stops to leave from Concord and south or to take for Springfield and south or for St. Albans or Newport and north
+r = time shown is for Post Office
+s = stops Sunday only
+t = arrives at and leaves from Corner Pharmacy
+u = arrives at and leaves from Green Gables
+v = stops to discharge passengers from Boston and New York
+w = stops Sunday only to leave
+x = stops to discharge passengers from Boston
+y = stops to leave passengers
+⁝ = Arrives at Park Square, not at North Station.
+◆ (diamond) = No local bus passengers carried between Claremont and Newport.
+♮ (looks like a natural sign) = Stops at Wells River and not at Woodsville.
+■ = Bus service, daily, except Sunday.
+♯ = Stops to receive passengers Friday only; regular stop Saturday.
+● = Stops to leave passengers from Woodsville and south.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 19] Boston, Concord, Whitefield, Berlin and Groveton.
+at: 0.08 0.12 0.93 0.53
+date: 1947-11
+clock: Eastern Standard
+text: For service Boston and White Mountain Points via Intervale, see Table 33.
+cols: 5-7051 4001 325 49 413 9-77 5 1-703 | 302 402 404 72-320 20 728-24 7060-26
+note 325 rows Tilton to Pike = Connection via White River Junction and Wells River.
+note 49 = No checked baggage handled on this train. Change cars at Concord.
+note 302 rows Tilton to Pike = Connection via Wells River and White River Junction.
+note 72-320 rows Concord to Woodsville = Arrives White River Junc. 11 50 a.m., leaves 12 05 p.m.
+note 72-320 rows Woodsville to Groveton = Boston connection via White River Junc.
+AM . PM PM PM PM AM AM | ^ (Eastern time.) | AM AM PM PM PM PM PM
+§900 . *845p *845p †430p †1230p †900 †250 | 0 lve Boston arr {+ rail-auto} | 805 1115 405p 405p *745p 1030p 1035p
+---
+AM AM PM PM PM PM AM AM | ^ LEAVE] ARRIVE | AM AM PM PM PM PM PM
+§1055 §430 *1040p *1045p †625p †230p †1055 †520 | 73.3 Concord {+ rail-auto} | 600 920 200p 205p *550p 810p 825p
+1122 500 . 1117p 653p 256p 1122 549 | 91.7 Tilton {+} | . 849 129p . 524p 741p 757p
+1141 519 . 1136p 711p 312p 1141 614 | 100.9 Laconia {+} | . 830 112p . 510p 726p 743p
+- 524 . - 714p 315p - 617 | 102.3 Lakeport {+} | . 825 108p . - - -
+f1151 531 . - f730p 322p - 625 | 107.1 Weirs | . 817 101p . s459p f713p 732p
+1200p 540 . y1155p 738p 330p 1200p 635 | 111.0 Meredith {+} | . 809 1254p . 452p 705p 725p
+1212p 556 . y1212 750p 342p 1212p 649 | 119.1 Ashland {+} | . 755 1240p . 439p 650p 710p
+1220p 603 . 1220 800p 350p 1220p 657 | 124.6 arr Plymouth lve {+} | . 745 †1230p . 430p 640p 700p
+1225p 608 . 1225 PM 355p 1225p 710 | 124.6 lve Plymouth arr | . 740 PM . 425p 635p 649p
+- 623 . - . 409p - 725 | 132.3 Rumney {+} | . 720 . . - 622p 636p
+- 637 . - . 431p - 739 | 140.2 Wentworth {+} | . 706 . . - f605p e623p
+d1256p 645 . - . 439p d1256p 747 | 143.9 Warren {+} | . 658 . . d355p 558p e617p
+- f655 . - . 451p - 758 | 148.7 Glencliff | . 648 . . - 548p f608p
+- f708 - - . 502p - 812 | 155.6 Pike | - 633 . . - 533p -
+135p 730 ♮240 150 . 535p 135p 835 | 166.9 Woodsville {+} | ♮220 †610 . †1030 *315p †510p §535p
+PM AM AM AM . PM PM AM | ^ ARRIVE] [LEAVE | *AM AM . AM PM PM PM
+---
+237p . 323 . . . 237p . | 187.4 St. Johnsbury (C.P.Ry.) | 130 . . . 215p . .
+415p . 510 . . . 415p . | 230.9 Newport (C.P.Ry.) {+ ditto} | 1150p . . . 1245p . .
+755p . 830 . . . 755p . | 338.7 Montreal (C.P.Ry.) {ditto} | *840p . . . *920 . .
+PM . AM . . . PM . | ^ ARRIVE] [LEAVE | PM . . . AM . .
+---
+a420p . 545 . . . ■420p . | 230.9 lve Newport arr (Q.C.Ry.) | 1115p . . . ■1125/a1125 . .
+a635p . 715 . . . ■835p . | 270.9 arr Sherbrooke lve (Q.C.Ry.) {ditto} | 945p . . . ■900/a915 . .
+PM . 100p . . PM PM AM | 417.9 arr Quebec lve (Q.C.Ry.) {ditto} | *410p . . AM AM PM PM
+---
+§140p . PM . . †550p . †1020 | 166.9 lve Woodsville arr {+} | PM . . 1020 . 450p 530p
+- . . . . 600p . 1030 | 171.4 Bath | . . . 1010 . 440p e520p
+200p . . . . 611p . 1041 | 176.9 Lisbon {+} | . . . 1000 . 430p 510p
+- . . . . - . - | 178.9 Sugar Hill {+} | . . . - . - -
+218p . . . . 635p . 1110 | 187.4 Littleton-Bethlehem {+} | . . . 940 . 410p 452p
+240p . . . . 655p . 1130 | 198.7 arr Whitefield lve {+} | . . . 915 . 345p §430p
+. . . . . 700p . 1145 | 198.7 lve Whitefield arr | . . . 908 . 338p .
+. . . . . . . . | Bretton Woods; Fabyan {one line of times} | . . . . . . .
+. . . . . ●719p . 1204p | 206.3 Jefferson | . . . 852 . 322p .
+. . . . . - . f1225p | 217.2 Randolph | . . . - . f301p .
+. . . . . 752p . 1238p | 221.7 Gorham {+} | . . . 820 . 250p .
+. . . . . 805p . 1250p | 227.3 Berlin {+} | . . . †810 . †240p .
+. . . . . PM . PM | ^ ARRIVE] [LEAVE | . . . AM . PM .
+---
+§240p . . . . ■700p . ■1135 | 198.7 lve Whitefield arr {+} | . . . ■900 . ■320p 430p
+315p . . . . ■723p . ■1159 | 213.3 Lancaster {+} | . . . ■835 . ■255p §355p
+PM . . . . ■742p . ■1217p | 219.4 Northumberland | . . . ■815 . ■235p PM
+. . . . . ■755p . ■1230p | 223.1 Groveton {+} | . . . ■800 . ■220p .
+. . . . . PM . PM | ^ ARRIVE] [LEAVE | . . . AM . PM .
+[note] 12 00 noon at Meredith (columns 5-7051 and 5) is printed in light figures.
+
+[note] Arrives White River Junc. 11 50 a.m., leaves 12 05 p.m.
+
+[table said] White River Junction (train 72-320)
+from: note
+cols: -
+1150 | ar White River Junc.
+1205p | lv White River Junc.
+
+[table 20] Ashuelot Branch.
+at: 0.08 0.53 0.48 0.63
+date: 1947-09-28
+clock: Eastern Standard
+cols: 7305 7351 7305@2 7301 | 7300 7302 7350 7302@2
+PM AM PM AM | ^ LEAVE] [ARRIVE | AM PM AM PM
+§537p §945 †552p †1149 | 0 East Northfield {+} | 1034 444p 934 444p
+f548p f956 604p 1200p | 4.8 Hinsdale {+} | 1020 430p f920 f430p
+f556p f1004 612p 1208p | 8.3 Ashuelot | 1012 422p f912 f422p
+f602p f1010 618p 1214p | 10.5 Winchester {+} | 1007 416p 907 f416p
+f612p f1020 f628p f1225p | 15.9 Westport | f957 f405p f857 f405p
+f618p f1026 634p 1231p | 18.5 West Swanzey {+} | 952 359p f852 f359p
+630p 1040 646p 1245p | 24.0 Keene {+} | †940 †345p §840 §345p
+PM AM PM PM | ^ ARRIVE] [LEAVE | AM PM AM PM
+
+[table 21] Pemigewasset Valley Branch.
+at: 0.49 0.53 0.93 0.63
+date: 1947-09-28
+clock: Eastern Standard
+cols: 307 1 | 404 24
+kind 307,1,404,24 rows Plymouth to Lincoln = Bus
+PM AM | ^ LEAVE] [ARRIVE | PM PM
+†1230p †250 | 0 Boston (via Train) {+} | 405p 1030p
+---
+[Bus] [Bus] | ^ | [Bus] [Bus]
+†355p †750 | 124.6 lv Plymouth (R.R Sta.) ar {+} | 1210p 612p
+417p 812 | 131.6 West Campton (P. O.) | 1145 550p
+430p 825 | 138.1 West Thornton (P. O.) | 1132 537p
+450p 845 | 145.0 North Woodstock (P.O.) | 1112 517p
+455p 852 | 146.3 Lincoln (R.R. Sta.) {+} | †1105 †510p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 22] Boston and White River Junction.
+at: 0.08 0.64 0.65 0.77
+date: 1947-09-28
+clock: Eastern Standard
+cols: 3001 325 313 307 Bus 327 Bus@2 | 302 310 320 332 Bus@3 Bus@4 3008
+name 325,310 = New Englander.
+name 307,332 = Ambassador.
+kind Bus,Bus@2,Bus@3,Bus@4 = Bus
+. PM PM PM *PM AM †AM | ^ LEAVE] [ARRIVE | AM AM PM PM PM PM PM
+AM *845p †430p *1230p c1230p †900 c250 | 0 Boston {+ rail-auto} | 805 1115 405p 650p c745p ⁝1159p 1035p
+---
+§415 *1040p †617p *220p *215p †1100 †645 | 73.3 lv Concord ar {+ rail-auto} | 600 915 205p 453p 538p 903p 820p
+424 - 626p - j230p v1109 j700 | 79.9 Penacook {+} | - 904 - - j522p j848p -
+448 1108p 647p 245p r254p 1134 r727 | 92.0 Franklin {+} | 535 846 140p 430p r448p r813p 755p
+505 - y704p - r315p f1152 r750 | 102.5 Andover {+} | - 828 ♯121p - r427p r752p -
+530 - 709p w304p r320p 1201p r800 | 104.3 Potter Place | i516 823 117p 410p r422p r747p 735p
+549 - y722p - 333p f1214p 820 | 111.7 Danbury | - 808 f103p - 406p 731p 722p
+612 q1158p 743p - 400p 1237p 851 | 124.9 Canaan {+} | n447 747 1244p 342p 337p 702p 700p
+624 - 755p - 417p 1256p 912 | 131.7 Enfield {+} | - 734 1232p 319p 318p 643p 648p
+643 1218 807p x349p 434p 110p 930 | 138.3 Lebanon {+} | 420 721 1220p 305p 259p 624p 637p
+715 1235 820p 405p 448p 125p 945 | 142.9 White River Jn {+ rail-auto} | *400 †705 †1205p *250p †245p *610p §625p
+AM AM PM PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM PM PM
+
+[table 23] Claremont Branch.
+at: 0.08 0.77 0.65 0.91
+date: 1947-11
+clock: Eastern Standard
+cols: 3859 3807 Bus 3803 Bus@2 | 3802 Bus@3 3808 Bus@4 Bus@5
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5 = Bus
+PM PM *PM AM *AM | ^ LEAVE] [ARRIVE | AM PM PM PM PM
+§600p †430p c1230p †733 p600 | 0 Boston {+ rail-auto} | 1115 c405p 745p ⁝1159p c330p
+§750p †620p *230p †1015 *900 | 73.3 lv Concord ar {+ rail-auto} | 905 145p 525p 850p 120p
+812p 645p r300p 1040 r930 | 85.3 Contoocook {+} | 842 r118p 502p r828p r1253p
+825p 658p o315p 1053 o945 | 92.1 Warner {+} | 828 o1257p 448p o812p o1232p
+842p 715p u330p 1112 u1000 | 100.7 Bradford {+} | 810 u1238p 430p u753p u1213p
+857p 731p 345p 1126 1015 | 107.1 Newbury (Lake Sunapee) | 757 1225p 417p 740p 1200p
+e902p f736p 353p f1131 1023 | 109.7 Edgemont | f751 1218p f410p 733p 1153
+f910p 745p 402p 1140 1032 | 113.4 Sunapee {+} | 743 1210p 403p 725p 1145
+920p 755p t412p 1151 t1042 | 116.4 Newport {+ ◆} | 733 t1200p 353p t715p t1135
+944p 825p l430p 1217p l1100 | 128.1 Claremont {+ ◆} | 706 l1140 326p l655p l1116
+950p 833p PM 1222p AM | 130.0 Claremont Junc. {+} | †700 †AM *320p *PM §AM
+PM PM . PM . | ^ ARRIVE] [LEAVE | AM . PM . .
+[note] 12 00 noon (Newbury, Newport, last bus columns) is printed in light figures.
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[note] Standard—Eastern time.

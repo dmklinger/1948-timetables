@@ -1,0 +1,258 @@
+format: 2
+page: rail_0751
+printed: 741
+kind: timetable
+company: Missouri Pacific Lines
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = in Colorado Springs all northbound trains arrive and depart from the A. T. & S. F. depot and all southbound trains arrive and depart from the D. & R. G. W. depot
+f = stops on signal
+k = Saturday only
+p = time shown is for Pottsville Junction
+t = connection made at Osawatomie
+v = connection made at Kinder-see Table 58
+z = stops on signal to receive or discharge revenue passengers
+♭ = Motor
+# = Local freight
+■ = Via Missouri Pacific Trailways bus-rail tickets honored-corpse cannot be handled
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] Standard - Central time.
+
+[table 33] CALIFORNIA, COLORADO, WICHITA, KANSAS CITY, LITTLE ROCK, HOT SPRINGS, ALEXANDRIA, NEW ORLEANS, LAKE CHARLES AND HOUSTON
+at: 0.11 0.17 0.39 0.74
+date: 1947-09-14
+clock: Pacific at San Francisco; Mountain at Ogden to Pueblo; Central from Wichita
+cols: 12-125 420-110-117 | 116-119-11 124-419
+= (Western Pacific.)
+PM . | ^ LEAVE] [ARRIVE | AM .
+*600p . | San Francisco (P. T.) | 850 .
+= (D. & R. G. W.)
+PM . | lve Ogden (M. T.) arr | 850 .
+*800p . | lve Salt Lake City arr | 725 .
+= (D. & R. G. W.)
+PM . | ^ | AM .
+*410p . | lve Denver (M. T.) arr | 925 .
+a550p . | lv Colorado Springs ar | a745 .
+= (Mountain time.)
+PM . | ^ | AM .
+650p PM | 0 lve Pueblo {+ rail-auto} arr | t645 AM
+. *745p | 460.6 lve Wichita (C. T.) arr | . 715
+. 1025p | 561.4 arr Durand lve | . 401
+---
+. *410p | 0 lve Omaha {+} arr | 730 .
+---
+. *330p | lve Lincoln {+ rail-auto} arr | 1030 .
+---
+640 920p | 199.0 arr Kansas City lve | 1225 .
+---
+*800 *930p | 0 Kansas City {+ ♁ rail-auto} | 1150p 730
+927 1052p | 52.0 lve Paola {+ ♁} arr | 1020p 555
+940 1105p | 58.9 ar Osawatomie {+} lv | 1005p 540
+950 1115p | 58.9 lv Osawatomie {♁} ar | 955p 530
+- z1128p | 67.8 Lane {♁} | - z511
+- z1134p | 73.9 Greeley {♁} | - z503
+1022 1148p | 83.4 Garnett {+ ♁} | 919p 450
+- - | 92.1 Mont Ida {♁} | - -
+- z1206 | 99.5 Westphalia {+ ♁} | - z427
+f1052 z1220 | 109.7 Le Roy {+ ♁} | - z411
+- - | 117.7 Vernon {♁} | - -
+1114 1253 | 124.4 arr Durand lve | 827p 353
+1114 1253 | 124.4 lve Durand {♁} arr | 827p 353
+- z111 | 140.3 Buffalo {♁} | - z327
+- - | 144.2 Roper {♁} | - -
+- - | 146.7 Benedict | - -
+z1148 z132 | 156.3 Altoona {+ ♁} | z749p z309
+1156 141 | 163.8 Neodesha {+ ♁} | 740p 300
+- - | 170.5 Sycamore {♁} | - -
+1218p 205 | 178.1 Independence {+ ♁} | 721p 235
+- - | 191.5 Dearing {♁} | - -
+1240p 240 | 196.9 ar Coffeyville {+ ♁} lv | 700p 200
+1250p 255 | 196.9 lve Coffeyville arr | 650p 150
+- - | 199.6 So. Coffeyville, Okla. {♁} | - -
+110p - | 209.5 Lenapah {♁} | - f125
+119p - | 214.8 Delaware {+ ♁} | - f117
+130p 330 | 219.9 Nowata {+ ♁} | 612p 111
+146p - | 232.2 Talala {♁} | - f1250
+153p - | 238.0 Oologah {♁} | - f1242
+215p 405 | 250.3 Claremore {+ ♁} | 540p 1225
+230p - | 263.1 Inola {+ ♁} | - 1204
+- - | 271.3 Neodesha | - f1154p
+252p 445 | 278.2 arr Wagoner {+ ♁} lve | 505p 1145p
+301p - | 286.7 Okay | - f1126p
+308p z502 | 292.2 Fort Gibson {+ ♁} | z445p 1114p
+322p z514 | 302.5 Braggs | - 1100p
+334p - | 313.6 Gore {+ ♁} | - 1043p
+345p - | 322.6 Vian {+ ♁} | - 1030p
+400p z551 | 334.2 Sallisaw {+ ♁} | z400p 1012p
+- - | 340.3 Hanson | - f1000p
+424p - | 346.9 Muldrow {+ ♁} | - 952p
+- - | 351.7 Roland | - z945p
+- - | 356.3 ar Greenwood Jn. lv | - f940p
+453p 635 | 360.7 ar Fort Smith {+ ♁} lv | 326p 930p
+503p 645 | 360.7 lve Fort Smith arr | 317p 916p
+f512p - | 356.3 Greenwood Junction | - f905p
+522p 705 | 366.3 Van Buren {+ ♁} | *256p *855p
+PM AM | ^ ARRIVE [LEAVE | PM PM
+
+[table 33] CALIFORNIA, COLORADO, WICHITA, KANSAS CITY, LITTLE ROCK, HOT SPRINGS, ALEXANDRIA, NEW ORLEANS, LAKE CHARLES AND HOUSTON (right half)
+at: 0.385 0.17 0.95 0.71
+date: 1947-12-15
+clock: Central
+cols: Bus Bus@2 Bus@3 Bus@4 Bus@5 125 117 | 116 124 Bus@6 Bus@7 Bus@8 Bus@9 Bus@10
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9,Bus@10 = bus
+name 117 rows Alma to Mulberry = Rainbow Special
+name 124 rows Mayflower to North Little Rock = Rainbow Special
+PM PM PM AM AM PM AM | ^ LEAVE] [ARRIVE | PM PM AM PM PM PM AM
+*715p *500p *130p *700 *100 *503p *645 | 360.7 Fort Smith {+ ♁} | 317p 916p 550 1220p 425p 620p 1235
+. . . . . f512p - | 356.3 Greenwood Junction | - f905p . . . . .
+728p 513p 143p 713 113 522p 705 | 366.3 arr Van Buren {+} lve | 256p 855p 537 1207p . 607p 1222
+728p 513p 143p 713 113 522p 705 | 366.3 lve Van Buren {♁} arr | 256p 855p 537 1207p . 607p 1222
+741p 526p 156p 726 126 549p - | 374.8 Alma {♁} | - f820p 524 1154 400p 554p 1209
+749p 534p 204p 734 134 - - | 379.6 Dyer | - - 516 1146 . 546p 1201
+757p 542p 212p 742 142 - - | 384.5 Mulberry {+ ♁} | - f808p 508 1138 . 538p 1153p
+---
+819p 604p 234p 804 204 . . | 399.5 Ozark | . . 446 1116 324p 516p 1131p
+f f f f f . . | 413.1 Hartman | . . f f . f f
+---
+. . . . . 625p 804 | 399.5 Ozark {+ ♁} | 208p 750p . . . . .
+. . . . . - z815 | 407.8 Alix | - z738p . . . . .
+. . . . . - f824 | 412.7 Hartman | - - . . . . .
+---
+. . . . . - - | 418.1 Montana | - - . . . . .
+857p 642p 312p 842 242 715p 840 | 423.4 Clarksville {+ ♁} | 137p 715p 408 1038 248p 438p 1053p
+906p 651p 321p 851 251 - - | 428.8 Lamar {♁} | - f659p 359 1029 . 429p 1044p
+915p 700p 330p 900 300 - - | 433.6 Knoxville {♁} | - - 350 1020 . 420p 1035p
+927p 712p 342p 912 312 - - | 441.8 London | - - 338 1008 . 408p 1023p
+940p 725p 355p 925 325 805p 923 | 449.4 ar Russellville {+} lv | 102p 630p 325 955 210p 355p 1010p
+951p 736p 406p 936 340 805p 923 | 449.4 lv Russellville {♁} ar | 102p 630p 314 944 159p 344p 959p
+p1003p p748p . p948 p352 - - | 455.1 Pottsville | - f614p p302 p932 . p332p p947p
+1014p 759p 424p 959 403 821p z939 | 461.4 Atkins {+ ♁} | - 606p 251 921 140p 321p 936p
+1025p 810p . 1010 414 - - | 467.2 Blackville | - - 240 910 . 310p 925p
+1037p 822p 443p 1022 426 840p 957 | 474.7 Morrilton {+} | 1224p 541p 228 858 121p 258p 913p
+1047p 832p . 1032 436 - - | 480.4 Plumerville {+ ♁} | - f534p 218 848 . 248p 903p
+1056p 841p . 1041 445 - - | 485.8 Menifee | - - 209 839 . 239p 854p
+1110p . . . . - - | 488.3 Gleason | - - . . . . .
+1127p 855p 520p 1055 500 905p 1025 | 494.1 Conway {+ ♁} | 1201p 515p 155 825 1251p 225p 840p
+. 912p . 1112 517 - - | 503.6 Mayflower | - - 138 808 . 208p 823p
+f f . f f - - | 507.4 Palarm {♁} | - - f f . f f
+f f . f f - - | 513.9 Marche | - - f f . f f
+1157p 942p . 1142 547 - - | 521.4 Levy | - - 108 738 . 138p 753p
+f f . f f - - | 522.9 North Little Rock {♁} | - - f f . f f
+1205 950p 615p 1150 555 950p 1115 | 524.5 Little Rock {+ ♁} | *1120 *430p *100 *730 *1201p *130p *745p
+AM PM PM AM AM PM AM | ^ ARRIVE] [LEAVE | AM PM AM AM PM PM PM
+---
+. 1030p 745p 130p 730 ■1030p *1120 | 524.5 lv Little Rock {+ ♁ rail-auto} ar | ■900 320p 1130p . 900 1210p 635p
+. 1220 935p 320p 920 ■1220 1245p | 578.2 Hot Springs {+ ♁ rail-auto} | ■710 *200p *945p . *710 *1020 *445p
+. AM PM PM AM AM PM | ^ ARRIVE] [LEAVE | *AM PM PM . AM AM PM
+---
+AM . PM PM AM AM PM | ^ LEAVE] [ARRIVE | AM PM PM . AM PM PM
+1230 . 700p 1230p 715 245 350p | 524.5 Little Rock {+ ♁ rail-auto} | 1105 ■350p 1145p . 1140 1255p 700p
+445 . 1115p 400p 1130 650 710p | 672.7 Memphis {+ ♁ rail-auto} | *810 ■1130 *730p . *730 *840 *300p
+AM . PM PM AM AM PM | ^ ARRIVE] [LEAVE | AM *AM PM . AM AM PM
+---
+. . . . . AM PM | ^ LEAVE] [ARRIVE | AM . . . . . .
+. . . . . 215 615p | 524.5 Little Rock {+ ♁ rail-auto} | 940 . . . . . .
+. . . . . 325 725p | 567.8 Pine Bluff {+ ♁} | 830 . . . . . .
+. . . . . 440 855p | 626.5 arr McGehee {+ ♁} lve | 710 . . . . . .
+. . . . . 510 925p | 634.0 Dermott {+ ♁} | 640 . . . . . .
+. . . . . 535 950p | 650.2 Montrose {+ ♁} | 610 . . . . . .
+. . . . . 650 1110p | 699.4 Collinston {+ ♁} | 500 . . . . . .
+. . . . . 735 1150p | 719.7 arr Monroe {+ ♁} lve | 425 . . . . . .
+. . . . . 902 121 | 779.8 Georgetown {+ ♁} | 249 . . . . . .
+. . . . . 1000 235 | 817.2 ar Alexandria {+ ♁} lv | *155 . . . . . .
+---
+. . . . . . 255 | 817.2 lve Alexandria arr | 135 . . . . . .
+. . . . . v705p 759 | 1011.7 New Orleans {+ ♁ rail-auto} | *830p . . . . . .
+. . . . . PM AM | ^ ARRIVE] [LEAVE | PM . . . . . .
+---
+. . . . . 1015 . | 817.2 lv Alexandria {+ ♁} ar | . . . . . . .
+. . . . . 1205p . | 879.3 arr Kinder {+ ♁} lve | . . . . . . .
+---
+. . . . . 115p . | 915.1 ar Lake Charles {+ ♁} lv | . . . . . . .
+---
+. . . . . 415p . | 962.6 arr Beaumont {+} lve | . . . . . . .
+. . . . . 645p . | 1052.1 Houston {+ ♁} | . . . . . . .
+. . . . . PM . | ^ ARRIVE] [LEAVE | . . . . . . .
+[note] Additional Busses-Leave Russellville *7 15 a.m., *12 31, *4 06 p.m., arrive Little Rock 9 30 a.m., 2 45, 6 20 p.m. Leave Little Rock *4 00, *5 30 p.m., arrive Russellville 6 14, 7 45 p.m. Leaves Russellville *7 00 a.m., arrives Fort Smith 9 25 a.m.
+[note] For complete schedules between Little Rock and New Orleans, see Table 39.
+
+[table 34] ROPER AND FREDONIA
+at: 0.11 0.745 0.39 0.82
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Roper | .
+. | 5.8 Sexton | .
+. | 11.5 Fredonia | .
+
+[table 35] HOPE AND NASHVILLE
+at: 0.39 0.75 0.84 0.82
+date: 1948-01-04
+clock: Central
+cols: Bus Bus@2 883 | 882 Bus@3 Bus@4
+kind 883,882 = local freight
+note 883,882 = # (Local freight) is printed beside the PM mark at the head of the column.
+kind Bus,Bus@2,Bus@3,Bus@4 = bus
+PM AM PM | ^ LEAVE] [ARRIVE | PM AM PM
+*230p *800 †230p | 0 Hope {+ ♁} | 645p 1025 610p
+255p 825 f300p | 9.3 Washington {♁} | f610p 1000 545p
+310p 840 f315p | 14.7 Ozan {♁} | f556p 945 530p
+340p 910 345p | 25.4 Nashville {+ ♁} | †530p *915 *500p
+PM AM PM | ^ ARRIVE] [LEAVE | PM AM PM
+
+[table 36] DOWNS AND STOCKTON
+at: 0.11 0.825 0.36 0.915
+date: 1947-09-14
+clock: Central
+cols: 519 | 512
+kind 519,512 = motor
+note 519,512 = ♭ (Motor) is printed beside the AM or PM mark at the head of the column.
+AM | ^ LV.] (Cent. time.) [AR. | PM
+*1015 | 0 Downs {+ ♁} | 725p
+1040 | 9.9 Osborne {+ ♁} | 702p
+1052 | 15.1 Bloomington | 647p
+1114 | 23.4 Alton {♁} | 627p
+1134 | 31.7 Woodston {♁} | 607p
+1159 | 36.7 Stockton {♁} | *545p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 37] EUDORA AND DELHI
+at: 0.36 0.825 0.58 0.915
+date: 1947-09-14
+clock: Central
+cols: 899 | 898
+kind 899,898 = local freight
+note 899,898 = # (Local freight) is printed beside the AM or PM mark at the head of the column.
+PM | ^ LEAVE] [ARRIVE | AM
+†1201p | 0 Eudora {+ ♁} | 1000
+f1225p | 8.3 Kilbourne, La. {♁} | f925
+115p | 18.6 Oak Grove {+ ♁} | 855
+130p | 23.7 Forest | 820
+f145p | 27.4 Pioneer {♁} | f755
+f200p | 31.9 Darnell | f742
+215p | 37.2 Epps {♁} | 727
+300p | 47.4 Delhi | †700
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 38] NEELYVILLE AND DONIPHAN
+at: 0.58 0.825 0.84 0.895
+date: 1948-01-04
+clock: Central
+cols: 897 | 898
+kind 897,898 = local freight
+note 897,898 = # (Local freight) is printed beside the AM or PM mark at the head of the column.
+PM | ^ LEAVE] [ARRIVE | AM
+†130p | 0 Neelyville {+ ♁} | 1130
+145p | 5.9 Naylor | 1030
+200p | 10.9 Oxly | 1010
+300p | 20.0 Doniphan {+ ♁} | †940
+PM | ^ ARRIVE] [LEAVE | AM
+
+[skipped] emblems of the heading

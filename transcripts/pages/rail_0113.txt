@@ -1,0 +1,164 @@
+format: 2
+page: rail_0113
+printed: 103
+kind: timetable
+company: Boston and Maine Railroad
+text: Line of the Minute Man
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = daily, except Saturday and Sunday
+b = Friday only
+d = train between Lawrence and Boston—Sunday arrives 11 28 p.m.
+f = stops on signal
+i = train between Boston and Lawrence—Sunday leaves 7 35 p.m.
+j = train between Boston and Lawrence daily, on Sunday leaves 6 10 p.m.
+k = Saturday only
+n = train between Lawrence and Boston—Sunday arrives 10 00 a.m.
+p = train between Boston and Lawrence
+r = train between Lawrence and Boston—Sunday arrives 4 41 p.m.
+s = stops Sunday only
+t = bus stops at Methuen and Salem Squares and not at railroad station
+u = train between Boston and Lawrence—Sunday leaves 3 30 p.m.
+v = train between Boston and Lawrence—Sunday leaves 9 10 a.m.
+x = train between Lawrence and Boston—Sunday arrives 11 35 a.m.
+y = train between Lawrence and Boston—Sunday arrives 2 15 p.m.
+z = train between Lawrence and Boston—Sunday arrives 6 08 p.m.
+● = Train between Boston and Lawrence; Sunday leaves 8 45 p.m.
+■ = Bus stops at Family Drug store.
+◗ (half moon) = No checked baggage handled on this train.
+♮ (looks like a natural sign) = Time shown is for Post Office and not railroad station.
+√ = Train between Boston and Lawrence daily, but on Saturday leaves Boston 10 15 a.m., on Sunday leaves 10 30 a.m.
+□ = Change trains at Lawrence.
+Ψ = Will not run November 11, 27, December 25, January 1, February 23 or April 19.
+♯ = Train between Lawrence and Boston; Sunday arrives 9 35 p.m.
+⁝ = Stops to receive passengers for Sanbornville and north.
+▲ (looks like a crossed A) = Stops to discharge passengers from Sanbornville and north.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 33] Boston and Wolfeboro-Intervale-Whitefield-Littleton and Bethlehem.
+at: 0.07 0.11 0.93 0.42
+date: 1947-09-28
+clock: Eastern Standard
+cols: 2919 147 123 2903 107 Mix | 134 2914 Mix@2 168 2928 1044
+kind Mix,Mix@2 = mixed
+note 2919 = Runs Fridays only, January 9 to February 20, inclusive.
+name 2919 = Skier.
+note 2903 = Runs Saturdays only, January 10 to March 6, inclusive.
+name 2903 = Eastern Slope.
+note 2928 = Runs Saturdays only, January 10 to March 6, inclusive.
+name 2928 = Eastern Slope
+PM PM PM AM AM . | ^ LEAVE] [ARRIVE | AM AM . PM PM PM
+b550p †455p k115p k900 †830 . | 0 Boston {+ rail-auto} | 1025 1051 . 626p 920p 935p
+⁝628p 533p 153p ⁝929 907 . | 26.0 Lawrence {+ rail-auto} | - 1014 . 552p ▲847p 905p
+⁝636p 547p 206p ⁝937 922 . | 32.9 Haverhill {+ rail-auto} | - 1002 . 541p ▲838p 853p
+- 613p 228p - 942 . | 50.4 Exeter {+} | - - . 520p - 831p
+⁝707p 636p 245p ⁝1007 1005 . | 67.1 arr Dover lve | 910 915 . 456p ▲800p 808p
+---
+. [2917] [2915] . [2907] [Mix.] | ^ | . [2914] [Mix.] [2918] . [2956]
+⁝710p †645p k305p ⁝1010 †1020 . | 67.1 lve Dover arr {+} | . 900 . 434p ▲800p 753p
+- 657p 316p - 1032 . | 72.5 Somersworth {+} | . 848 . 423p - 741p
+- 712p 331p - 1048 AM | 79.1 arr Rochester lve {+} | . 838 . 410p - 726p
+---
+- 712p 331p - 1048 †700 | 79.1 lve Rochester arr | . 838 . 410p - 726p
+- 720p f339p - 1056 715 | 84.1 Hayes | . 827 . 357p - -
+- 725p 347p - 1101 730 | 87.0 Milton | . 822 . 350p - 711p
+- 737p 402p - 1110 750 | 92.6 Union | . 813 . 341p - 703p
+755p 745p 411p 1055 1121 805 | 97.0 ar Sanbornville lv | . 805 AM 332p 711p 655p
+---
+. . . . . 840 | 97.0 lv Sanbornville ar | . . 1020 . . .
+. . . . . 915 | 109.0 arr Wolfeboro lve | . . †930 . . .
+---
+755p 745p 411p 1055 1121 AM | 97.0 lv Sanbornville ar {+} | . 805 AM 332p 711p 655p
+- 809p 433p - 1144 . | 110.4 Ossipee {+} | . 741 . 308p - 632p
+- 822p 441p - 1152 . | 115.3 Mountainview | . 733 . 300p - 624p
+834p 834p 452p 1135 1204p . | 120.9 Mt. Whittier {+} | . 723 . 246p 630p 614p
+- 843p 500p - 1213p . | 125.7 Madison {+} | . 714 . 236p - 606p
+853p 854p 511p 1153 1225p . | 132.7 Conway {+} | . 705 . 226p 610p 555p
+905p 904p 521p 1205p 1235p . | 138.0 North Conway {+} | . 655 . 212p k600p 546p
+910p 909p 525p 1210p 1239p . | 139.6 Intervale {+} | . †650 . †205p PM §535p
+---
+PM PM PM PM PM . | ^ (Maine Central R.R.) | . AM . PM . PM
+~ | 142.9 Glen & Jackson | ~
+~ | 148.7 Bartlett | ~
+~ | 163.2 Crawford Notch | ~
+~ | 167.3 Bretton Woods; Fabyan {one line of times} | ~
+~ | 181.8 Whitefield {+} | ~
+~ | 193.1 Littleton-Bethlehem (B.&M.) | ~
+~ | ^ ARRIVE] [LEAVE | ~
+
+[table 36] Gloucester Branch.
+at: 0.07 0.43 0.93 0.54
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 2501 2505 2509 2515 2517 2519 2521 2525 2527 2529 2531 2535 2537 2539 2541 2545 2547 2549 2555 2557 2559 2561 2563 2565 2567 2569
+| ^ LEAVE | AM ΨAM AM AM AM PM PM PM PM PM PM Ψ◗ ΨPM ◗ PM PM PM PM AM AM AM PM PM PM PM PM
+| 0 Boston {+ rail-auto} | †535 a700 †819 †945 a1145 k1225p k115p †145p †245p k345p a430p a458p †503p †533p †625p †755p †945p *1155p §800 §1025 §1230p §245p §345p §445p §545p §810p
+---
+| 18.3 Beverly {+} | 641 749 908 1030 1228p 1257p 143p 231p 323p 422p 459p - 543p 604p 701p 832p 1025p 1229 849 1102 107p 318p 418p 522p 622p 851p
+| 22.9 Beverly Farms {+} | 652 801 918 1039 1237p 109p 151p 242p 331p 430p 510p 533p f554p 615p 712p 843p 1035p 1240 900 1111 117p 326p 428p 530p f632p 901p
+| 25.3 Manchester {+} | 658 809 927 1044 1244p 117p 157p 248p 335p 434p 515p 539p 559p 621p 717p 848p 1040p 1245 905 1115 122p 331p 432p 535p 637p 906p
+| 31.6 Gloucester {+} | 721 825 940 1059 1257p 131p 210p 301p 347p 445p 530p 551p 610p 634p 729p 859p 1054p 1257 922 1128 135p 341p 442p 547p 648p 917p
+| 35.3 Rockport {+} | 729 833 948 1107 105p 139p 218p 309p 355p 453p 538p 559p 618p 642p 737p 907p 1103p 105 930 1136 143p 349p 450p 555p 654p 924p
+| ^ [ARRIVE | AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM PM PM PM PM PM PM
+[note] MISPRINT? Column 2559 has the mark A M above its departure §12 30, which is printed in bold (PM).
+
+[table 36] Gloucester Branch (to Boston).
+at: 0.07 0.54 0.93 0.64
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 2500 2504 2506 2508 2510 2514 2516 2520 2526 2528 2534 2536 2538 2544 2546 2550 2556 2558 2560 2528@2 2564 2562 2566 2568 2570
+| ^ [LEAVE | AM ◗ Ψ◗ Ψ◗ AM ΨAM AM PM PM PM PM PM PM PM PM AM AM PM PM PM PM PM PM PM PM
+| Rockport | †551 †704 †731 a754 †811 †903 †1006 †1226p †118p †238p †356p †453p †624p †833p †1018p §642 §1000 §1205p §1255p §238p §413p §520p §620p §742p §950p
+| Gloucester | 559 713 739 801 819 911 1015 1234p 129p 246p 404p 506p 632p 845p 1026p 651 1008 1213p 103p 246p 421p 528p 629p 750p 958p
+| Manchester | 610 725 750 811 830 921 1026 1246p 143p 257p 413p 519p 645p 857p 1036p 702 1019 1222p 115p 257p 431p 538p 642p 801p 1009p
+| Beverly Farms | 615 731 756 817 836 926 1031 1250p 148p 302p 418p 524p 651p 902p 1041p 707 1023 1226p 120p 302p 436p 543p f648p 807p f1014p
+| Beverly | 627 744 811 - 848 935 1044 100p 159p 312p 430p 540p 703p 911p 1051p 717 1035 1236p 130p 312p 448p 552p 700p 815p 1026p
+---
+| Boston | 709 819 843 856 923 1006 1118 136p 235p 345p 507p 627p 740p 946p 1124p 755 1105 109p 205p 345p 521p 623p 736p 852p 1102p
+| ^ [ARRIVE | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM AM AM PM PM PM PM PM PM PM PM
+
+[table 37] Manchester and Lawrence Branch.
+at: 0.07 0.64 0.93 0.76
+date: 1947-09-28
+clock: Eastern Standard
+cols: 1557 Bus Bus@2 Bus@3 Bus@4 1511 Bus@5 Bus@6 Bus@7 Bus@8 Bus@9 | 1500 1502 Bus@10 Bus@11 Bus@12 Bus@13 Bus@14 Bus@15 Bus@16 Bus@17 1556
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9,Bus@10,Bus@11,Bus@12,Bus@13,Bus@14,Bus@15,Bus@16,Bus@17 = Bus
+§PM §AM *PM *PM *PM †PM *PM *PM *AM *AM †AM | ^ LEAVE] [ARRIVE | ΨAM AM AM AM PM PM PM PM PM PM PM
+□510p p755 ●1055p i750p j555p □514p u355p p115p √1055 v830 p745 | 0 Boston {+ rail-auto} | □759 □840 n931 x1051 y132p 215p r414p z623p ♯918p d1122p □935p
+600p 852 1151p 845p 645p 602p 440p 240p 1240p 1040 851 | 26.0 lv Lawrence ar {+ rail-auto} | 713 745 820 1000 1220p 120p 320p 520p 720p 920p 855p
+609p t904 t1204 t857p t657p 612p t454p t254p t1254p t1054 t904 | 28.5 Methuen | †705 737 t805 t945 t1205p t105p t305p t505p t705p t905p 847p
+618p t912 t1212 t904p t704p 618p t502p t302p t102p t1102 t912 | 33.0 Salem {+} | AM 729 t756 t936 t1156 t1256p t256p t456p t656p t856p 837p
+623p ♮915 ♮1215 ♮907p ♮707p 623p ♮505p ♮305p ♮105p ♮1105 ♮915 | 34.8 Canobie Lake | . 724 ♮753 ♮933 ♮1153 ♮1253p ♮253p ♮453p ♮653p ♮853p 832p
+639p 929 ■1230 ■920p ■720p 640p ■520p 319p ■120p ■1120 929 | 42.0 Derry {+} | . 710 ■740 ■920 1139 ■1240p ■240p 439p ■640p ■840p 817p
+700p 1010 . . . 700p . 400p . . 1010 | 53.2 Manchester {+ rail-auto} | . †640 708 848 1108 1208p 208p 408p 608p 808p §755p
+PM 1000 100 950p 750p PM 550p 350p 150p 1150 1000 | Hotel Carpenter | . AM *705 *845 *1105 *1205p *205p *405p *605p *805p PM
+. AM AM PM PM . PM PM PM AM AM | ^ ARRIVE] [LEAVE | . . AM AM AM PM PM PM PM PM .
+[note] No intrastate bus passengers carried between Boston and Methuen, Mass.
+
+[table 38] Portsmouth Branch.
+at: 0.07 0.77 0.36 0.90
+date: 1947-09-28
+clock: Eastern Standard
+cols: 3604 3600 | 3601 3605
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+†355p †610 | Concord {+ rail-auto} | 1050 1030p
+---
+†428p †732 | 0 lv Manchester ar {+ rail-auto} | 1019 702p
+455p 800 | 11.3 Candia {♁} | 954 f638p
+509p 814 | 17.5 Raymond {♁} | 940 626p
+522p 827 | 23.2 Epping {+ ♁} | 928 615p
+536p 842 | 30.5 ar Rockingham lv {♁} | 915 601p
+602p 913 | 30.5 lv Rockingham ar | 838 531p
+617p 928 | 36.5 Greenland {♁} | 822 519p
+630p 940 | 40.4 Portsmouth {+ ♁} | †812 †510p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[note] Table 39—Boston to Medford (5.1 miles). Table 40—Boston to Maynard (27.3 miles). Table 41—Boston to Bedford (14.8 miles). Table 42—Nashua to Milford (11.8 miles), Peterboro (39.5 miles) to Keene (56.8 miles). Table 43—Boston to Gleasondale (25.4 miles), Hudson (27.7 miles), (Marlboro 31.1 miles, freight service only) to Lancaster (39.4 miles). Table 44—Boston to Stoneham (12.1 miles).
+[note] Table 45—Boston to Danvers (18.5 miles) and Topsfield (24.1 miles). Table 46—Boston to Salem (16.3 miles) and Marblehead (19.8 miles). Table 47—Boston to Saugus (9.6 miles) and Lynn (13.5 miles). Table 48—Portsmouth to Dover (11.0 miles). Table 49—Newburyport to Amesbury (5.8 miles). Table 50—Portsmouth to York Harbor and York Beach (11.0 miles). Table 51—Rochester to Laconia (37.7 miles).

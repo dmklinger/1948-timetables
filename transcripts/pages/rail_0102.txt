@@ -1,0 +1,61 @@
+format: 2
+page: rail_0102
+printed: 92
+kind: timetable, map, ad
+company: Boston and Maine Railroad
+text: One coupon only reading "Boston and Maine Railroad" is required
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+¶ = Daily, except Monday.
+ø (p with a stroke) = Stops only to take passengers for St. Albans.
+● = Time shown is for Woodsville.
+▲ = Motor Coach between Essex Junction and Burlington.
+□ = Port of entry.
+
+[table 1] Boston and Montreal via Central Vermont and Canadian National Rys.
+at: 0.11 0.09 0.60 0.25
+cols: 325 307 | 302 332
+name 325,302 = New Englander. (printed sideways beside these columns)
+name 307,332 = Ambassador. (printed sideways)
+note 325 rows White River Jn (Cent. Vt) to Montreal = Thru Montreal Sleeper. (printed sideways beside the column; the column is split in two from here down, the words stand beside the first half)
+note 302 rows White River Jn (Cent. Vt) to Montreal = The column is split in two for these rows.
+[note] Table 1, St. Johns row: the second half of the split columns prints the marks "A M" (column 325) and "P M" (column 302) where the column ends.
+PM PM | ^ Table 1. | AM PM
+*845p *1230p | lv Boston (B. & M.) ar | *805 650p
+920p 104p | lv Lowell {ditto} ar | 725 611p
+940p 124p | lv Nashua (Un. Sta.) {ditto} ar | 702 547p
+1005p 147p | lv Manchester {ditto} ar | 634 522p
+1040p 220p | lv Concord {ditto} ar | 600 453p
+1235 405p | ar White River Jn. {ditto} lv | *400 250p
+*403/*430 420p | lv White River Jn (Cent. Vt) ar | *130/¶1230 240p
+608/743 644p | ar Essex Junction. {ditto} lv | 1118p/922p 1206p
+640/815 720p | ar Burlington {▲ ditto} lv | 1045p/835p 1125
+642/835 724p | ar St. Albans {□ ditto} lv | 1045p/†830p 1128
+810/. 846p | ar St. Johns (Can. Nat.) lv | ø925p/. 1006
+900/. 930p | ar Montreal {ditto} lv | *840p/. *920
+AM PM | ^ | PM AM
+
+[table 2] Boston and Montreal via Canadian Pacific Railway.
+at: 0.62 0.09 0.96 0.25
+cols: 325 5 | 302 20
+name 325,302 = Red Wing. (printed sideways)
+name 5,20 = Alouette. (printed sideways)
+PM AM | ^ Table 2. | AM PM
+*845p *900 | lv Boston (B. & M.) ar | 805 745p
+920p 933 | lv Lowell {ditto} ar | 725 706p
+940p 952 | lv Nashua (Un. Sta.) {ditto} ar | 702 645p
+1005p 1015 | lv Manchester {ditto} ar | 634 622p
+1040p 1055 | lv Concord {ditto} ar | 600 550p
+130 . | lv White River Jn. {ditto} ar | 320 .
+250 ●200p | lv Wells River. (Can. Pac.) ar | 210 ●258p
+323 237p | ar St. Johnsbury {ditto} lv | 130 215p
+510 415p | ar Newport {ditto} lv | 1150p 1245p
+---
+100p . | ar Quebec (Que. Cent.) lv | *410p .
+---
+830 755p | ar Montreal (Can. Pac.) lv | *840p *920
+AM PM | ^ | PM AM
+
+[skipped] map of the Boston and Maine Railroad and connecting lines; advertisement line "One coupon only"

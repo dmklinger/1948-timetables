@@ -1,0 +1,241 @@
+format: 2
+page: rail_0100
+printed: 90
+kind: timetable, equipment
+company: Maine Central Railroad
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+b = Stops to take passengers.
+c = Stops to leave passengers.
+f = Stops on signal.
+k = Saturday only.
+o = Time shown is for Cumberland.
+p = Time shown is for Upper Gloucester.
+x = Stops only to leave passengers from Boston.
+y = Daily, but on Sunday leaves Portland 8 55 a.m., arrives Boston 11 35 a.m.
+z = Time shown is for Danville.
+■ = Stops only to take passengers for Boston or New York.
+♮ = Monday only.
+♯ = By connecting train.
+‖ = Meals.
+△ = Non-agency stations.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 4] Portland, Waterville and Bangor, via Lewiston
+at: 0.10 0.09 0.98 0.385
+date: 1947-12
+clock: Eastern
+cols: 707 - - - 15 213 7 5 23 | - 214 20 24 16 722
+kind #2,#3,#4,#10 = Bus
+name 15 = Flying Yankee. (printed beside the column)
+name 23 rows Gray to Danville Junction = Gull.
+note 707 rows Monmouth to Bangor = To Farmington.
+note 213 rows Monmouth to Bangor = To Rumford.
+note 7 rows Monmouth to Bangor = To Farmington.
+note 214 rows Monmouth to Bangor = From Rumford.
+note 24 rows Monmouth to Bangor = From Farmington.
+note 722 rows Monmouth to Bangor = From Farmington.
+= Eastern Standard time.
+PM . . . . . PM PM . | ^ (Via Worcester.) | . . AM AM AM AM
+k1000p . . . . . ‡900p ‡900p . | lve New York arr | . . ¶730 ¶730 ¶730 ♮730
+§745 . . . . . †650 †650 . | Portland (B. & M.) {rail-auto} | . . †930p †930p †930p §930p
+AM . . . . . AM AM . | ^ ARRIVE] [LEAVE | . . PM PM PM PM
+---
+. PM PM PM Noon AM AM AM PM | ^ (Boston & Maine.) | AM PM PM PM PM PM
+. *730p †430p *115p †1200p †945 †230 †230 ‡930p | 0 lve Boston arr {rail-auto} | y1025 110p 720p 1015p 1015p 1025p
+. 955p 632p 410p 200p 1145 632 632 ‡1150p | 114.7 Portland {rail-auto} | y820 1110 520p 815p 815p 825p
+. PM PM PM PM AM AM AM PM | ^ ARRIVE] LEAVE | AM AM PM PM PM PM
+---
+AM PM PM PM PM PM AM AM AM | ^ LEAVE] [ARRIVE | AM AM PM PM PM PM
+§805 *1100p †645p *415p †205p †1209p †740 †705 †1205 | 0 Portland {+ ‖ ♁ rail-auto} | 755 1045 500p 750p 805p 800p
+- . . . - - - b711 - | 2.6 Deering Junction {♁} | . 1038 - - - -
+b820 o1125p o713p o443p - - - - - | 9.5 Cumberland Center {♁} | o722 - 439p - - -
+f832 1136p 725p 455p - f1236p - f735 - | 19.7 Gray {♁} | 710 f1013 424p - - f729p
+- p1147p p737p p507p - f1244p - 743 - | 24.3 New Gloucester {♁} | p655 f1005 416p - - -
+849 z1150p z741p z511p x243p 1254p - 753 - | 29.2 Danville Junction {+ ♁} | z650 956 407p - ■725p 715p
+- . . . - - 830 - - | 31.4 Rumford Junction {♁} | . - 358p - - -
+901 1158p 750p 520p - 108p - 808 - | 34.7 Auburn {+ ♁} | 640 945 341p - - 704p
+903 1205 755p 530p 253p 110p 837 810 1253 | 35.5 arr Lewiston lve {+ ♁} | *625 938 333p 655p 715p 700p
+. AM PM PM . . . . . | ^ | AM . . . . .
+918 . . . 255p 115p 850 825 105 | 35.5 lve Lewiston arr | . 931 320p 642p 713p 656p
+- . . . - f126p 903 - - | 43.0 Greene {♁} | . f919 - - - -
+934 . . . - 131p 910 - - | 46.1 Leeds Junction {+ ♁} | . †913 - †625p - §640p
+AM . . . . PM AM . . | ^ | . AM . PM . PM
+. . . . - . . 849 - | 49.6 Monmouth {♁} | . . 246p . - .
+. . . . 324p . . 902 - | 55.1 Winthrop {+ ♁} | . . 234p . 647p .
+. . . . - . . f907 - | 58.3 Maranacook {△} | . . f222p . - .
+. . . . - . . 916 - | 60.8 Readfield {♁} | . . 218p . - .
+. . . . 341p . . 929 - | 68.7 Belgrade {+ ♁} | . . 206p . - .
+. . . . - . . f936 - | 73.5 North Belgrade {♁} | . . f159p . - .
+. . . . - . . 948 - | 77.7 Oakland {+ ♁} | . . 153p . - .
+. . . . 402p . . ♯1014 215 | 83.7 Waterville {+ ‖ ♁} | . . †140p . 604p .
+. . . . 525p . . 1159 335 | 138.9 Bangor {+ ♁ rail-auto} | . . . . †445p .
+. . . . PM . . AM AM | ^ ARRIVE] [LEAVE | . . PM . PM .
+
+[table 5] Portland-Brunswick-Bath and Rockland
+at: 0.10 0.39 0.53 0.67
+date: 1947-09-28
+clock: Eastern
+cols: 701-775 59 57 1-55 | 52 54 56-48 776-1046
+PM . . PM | ^ (Via Worcester.) | . AM AM AM
+k1000p . . ‡900p | lve New York arr | . ¶730 ¶730 ♮730
+§745 . . †650 | arr Portland (B. & M.) lve | . †930p †930p §930p
+. PM AM AM | ^ (Boston & Maine.) | PM PM PM PM
+. †430p †945 †230 | 0 lve Boston arr {rail-auto} | 110p 720p 1015p 1025p
+. 632p 1145 632 | 114.7 arr Portland lve {rail-auto} | 1110 520p 815p 825p
+---
+AM PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM PM
+§815 †647p †1204p †720 | 0 Portland {+ ‖ ♁ rail-auto} | 1050 513p 725p 805p
+- - 1208p 724 | 1.6 Woodfords | - c508p c718p -
+- - - - | 2.6 Deering Junction {♁} | - - - -
+- - - 740 | 9.5 Cumberland Center {♁} | - - - -
+f835 708p 1226p 749 | 13.5 Yarmouth Junc. {+ ♁} | 1026 453p f658p -
+843 718p 1235p 801 | 19.1 Freeport {♁} | 1016 443p 650p -
+855 730p 1247p 813 | 27.6 arr Brunswick lve {+ ♁} | 1000 427p 625p 723p
+---
+1220p 840p 230p 915 | arr Lewiston (Bus) lve | †630 †100p †400p §545p
+---
+§630 †545p †1130 †630 | lve Lewiston (Bus) arr | 1220p 655p 840p 840p
+---
+907 735p 1252p 825 | 27.6 lve Brunswick arr {+ ♁} | 955 417p 605p 710p
+924 751p 110p 858 | 36.3 Bath {+ ♁} | 938 401p 547p 654p
+- - - 902 | 37.1 Woolwich | f931 - - -
+947 811p 130p 935 | 47.8 Wiscasset {+ ♁} | 913 339p 523p 631p
+1000 824p 143p 951 | 54.8 Newcastle {+ ♁} | 858 323p 509p 618p
+f1004 f828p - 956 | 56.7 Damariscotta Mills {♁} | 851 - f503p f613p
+f1009 - - f1001 | 59.4 Nobleboro {△} | f845 - - f607p
+f1018 - f158p 1010 | 64.6 Winslows Mills | 836 - f448p f558p
+1022 f843p 203p 1017 | 66.2 Waldoboro {+ ♁} | 832 303p 445p 555p
+f1034 c855p f213p 1030 | 73.0 Warren {+ ♁} | 819 - 433p f543p
+1048 c908p 229p 1045 | 80.1 Thomaston {+ ♁} | 805 235p 420p 530p
+1058 917p 239p 1055 | 84.3 Rockland {+ ♁} | †755 †220p †410p §520p
+AM PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM PM
+
+[table 6] Portland-Rumford
+at: 0.10 0.67 0.53 0.955
+date: 1947-09-28
+clock: Eastern
+cols: 213-215 7-205 | 212-214 226-20
+note 213-215 rows Rumford Jn to Hartford = Via Leeds Junction.
+note 212-214 rows Rumford Jn to Hartford = Via Leeds Junction.
+. PM | ^ (Via Worcester.) | . AM
+. ‡900p | lve New York arr | . ¶730
+. †650 | arr Portland (B. & M.) lve | . †930p
+---
+AM AM | ^ (B. & M.) | PM PM
+†945 †230 | 0 lve Boston arr {rail-auto} | †110p †720p
+1145 632 | 114.7 arr Portland lve {rail-auto} | †1110 †520p
+---
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+†1209p †740 | Portland {+ ‖ rail-auto} | 1045 500p
+---
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+†115p †810 | 0 Lewiston {+} | 931 414p
+108p 813 | 0.8 lve Auburn arr | 940 411p
+---
+. †830 | 0 lve Rumford Jn arr {♁} | . 348p
+. 842 | 8.0 Poland {♁} | . 334p
+. 850 | 11.6 Mechanic Falls {+ ♁} | . 326p
+. 900 | 16.1 West Minot {♁} | . 315p
+. f907 | 20.2 East Hebron {♁} | . f306p
+. 915 | 24.8 Buckfield {♁} | . 259p
+. 923 | 29.5 East Sumner {♁} | . 248p
+. f927 | 31.5 Hartford | . f243p
+249p 936 | 36.6 Canton {+ ♁} | 800 235p
+---
+PM . | ^ LEAVE] [ARRIVE | AM .
+†218p . | 0 Livermore Falls {+ ♁} | 828 .
+f228p . | 4.0 Rileys {△} | f819 .
+f254p . | 10.3 ar Gilbertville lv {♁} | f753 .
+---
+f254p - | 38.3 Gilbertville {♁} | f753 f228p
+- - | 44.8 Peru {△} | f742 f217p
+315p 1000 | 48.2 Dixfield {+ ♁} | 735 210p
+324p 1010 | 52.7 Rumford {+ ♁} | †725 †200p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[note] THROUGH CAR SERVICE. Air-Conditioned Coaches are limited and are assigned to principal trains; also to Branch Lines as available.
+[equipment] No. 8, Gull, Daily, except Sunday
+Sleeping car | Halifax to Boston | 10 Sec. D.R. 2 Compt. | Car 429
+Sleeping car | St. John to Boston | 10 Sec. D.R. 2 Compt. | Car 435
+Coaches | St. John to Boston
+Coaches | Halifax to St. John
+[equipment] No. 11, Kennebec, Daily, except Sunday
+Parlor Car | Boston to Bangor | D.R. | Car 110
+Restaurant Lounge Car and de luxe Streamline Coaches | Boston to Bangor
+[equipment] No. 12, Kennebec, Daily, except Sunday
+Parlor Car | Bangor to Boston | D.R. | Car 120
+Dining Car | Van Buren to Northern Maine Junction
+Restaurant Lounge Car and de luxe Streamline Coaches | Bangor to Boston
+[equipment] No. 14, Pine Tree, Daily
+Parlor Car | Bangor to Boston | D.R. | Car 140 | except Sunday
+Parlor Car | Bangor to Boston | D.R. | Car 141 | Sunday only
+Restaurant Lounge Car (except Sunday) and de luxe Streamline Coaches | Bangor to Boston
+[equipment] Nos. 15 and 16, Flying Yankee, Daily, except Sunday
+Parlor Car | D.R. | Cars 150 and 160
+Restaurant Lounge and de luxe Streamline Coaches | Boston and Bangor
+Dining Car | Northern Maine Junction to Van Buren
+[equipment] No. 19, Pine Tree, Daily, except Sunday
+Parlor Car | D.R. | Car 190
+Restaurant Lounge Car and de luxe Streamline Coaches | Boston to Bangor
+[equipment] No. 20, Daily, except Sunday
+Parlor Car | D.R. | Car 121 | in train No. 12
+Restaurant Lounge Car | Portland to Boston
+Coaches | Waterville to Portland
+De luxe Streamline Coaches | Portland to Boston
+[equipment] No. 21, Daily
+Parlor Car | Boston to Bangor | D.R. | Car 250 (Sunday) | from B. & M. train No. 25
+De luxe Streamline Coaches | Boston to Bangor
+[equipment] No. 22, Penobscot, Daily
+[note] No. 22 sleeping cars may be occupied at Boston until 8 30 a.m.
+Sleeping car | Bangor to Boston | 12 Sec., D.R. | Car 220
+Sleeping car | Calais to Boston | 12 Sec. D.R. | Car 221 | except Sunday
+Sleeping car | Van Buren to Boston | 10 Sec. D.R. 2 Comp. | Car 70 | except Sunday
+Dining Car | Van Buren to Bangor | except Sunday
+De luxe Streamline Coaches | Bangor to Boston
+[equipment] No. 23, Gull, Daily, except Saturday from Boston
+[note] No. 23 sleeping cars ready for occupancy at Boston 8 30 p.m.
+Sleeping car | Boston to St. John | 10 Sec. D.R. 2 Compt. | Car 232
+Sleeping car | Boston to Halifax | 10 Sec. D.R. 2 Compt. | Car 234
+Sleeping car | Boston to Van Buren | 10 Sec. D.R. 2 Compt. | Car 235
+Sleeping car | Boston to Bangor | 12 Sec. D.R. | Car 230 | May be occupied at Bangor until 8 00 a.m.
+Sleeping car | Boston to Calais | 12 Sec. D.R. | Car 231
+Dining Car | Bangor to Van Buren
+Coaches | Boston to St. John and Halifax
+[equipment] No. 24, Daily, except Sunday
+Coaches | Farmington to Portland
+De luxe Streamline Coaches | Portland to Boston
+[equipment] No. 52, Daily, except Sunday
+Parlor Car | Brunswick to Boston | D.R. | Car 140 | in No. 14
+De luxe Streamline Coaches | Portland to Boston
+Coaches | Rockland to Portland
+Restaurant Lounge Car | Brunswick to Boston | in No. 14
+[equipment] No. 54, Daily, except Sunday
+Parlor Car | Brunswick to Boston | D.R. | Car 120 | in train No. 12
+Restaurant Lounge Car | Brunswick to Boston | in No. 12
+De luxe Streamline Coaches | Portland to Boston
+Coaches | Rockland to Portland
+[equipment] No. 57, Daily, except Sunday
+Parlor Car | Boston to Brunswick | D.R. | Car 110 | in No. 11
+Restaurant Lounge Car | Boston to Brunswick | in No. 11
+De luxe Streamline Coaches | Boston to Portland
+Coaches | Portland to Rockland
+[equipment] No. 59, Daily, except Sunday
+Parlor Car | Boston to Brunswick | D.R. | Car 190 | in No. 19
+Restaurant Lounge Car | Boston to Brunswick | in No. 19
+De luxe Streamline Coaches | Boston to Portland
+Coaches | Portland to Rockland
+[equipment] No. 116, Daily, except Sunday
+Sleeping Car | Calais to Boston | 12 Sec. D.R. | Car 221 | open to 8 30 a.m.
+Coaches | Calais to Bangor
+[equipment] No. 123, Daily, except Saturday, from Boston
+Sleeping Car | Boston to Calais | 12 Sec. D.R. | Car 231
+Coaches | Bangor to Calais
+[note] Through car service continued on following page.

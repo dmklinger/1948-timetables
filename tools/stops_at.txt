@@ -1,0 +1,5 @@
+# Towns at which the trains of a table call though it has no line for them: "These trains stop at Atlantic, Norfolk Downs, Wollaston and Quincy Adams." Copied from the scans by eye.
+# rail PAGE train|bus = TOWN > +TOWN > +TOWN > TOWN      + before the towns that the table leaves out. The trains of that page that call at the others one after the other, in this order or back, call at these on the way.
+# * for whatever town comes next. (LAT LON MINUTES) is a spot on the way of which the Guide gives the running time from the first town. All other times are our estimate, by the distance.
+rail 134 train = Boston, MA > +Atlantic, MA > +Norfolk Downs, MA > +Wollaston, MA > Quincy, MA > +Quincy Adams, MA > Braintree, MA
+rail 1197 train = Chicago, IL > (41.871 -87.756 15) > +Oak Park, IL > +Forest Park, IL > +Maywood, IL > +Bellwood, IL > *

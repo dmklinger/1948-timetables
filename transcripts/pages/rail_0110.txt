@@ -1,0 +1,170 @@
+format: 2
+page: rail_0110
+printed: 100
+kind: timetable
+company: Boston and Maine Railroad
+text: Minute Man Service
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = daily, except Saturday and Sunday
+b = change at New Haven
+c = Monday only
+d = stops to take for Greenfield or beyond
+f = stops on signal
+g = stops to discharge passengers from Woodsville and south
+h = stops to receive passengers
+i = also leaves White River Junc. 4 30 a.m., Montpelier 6 50 a.m., Burlington 8 15 a.m., arrives St. Albans 8 35 a.m.
+k = Saturday only
+o = Sunday only—also runs Monday, February 23—on February 23 arrives New York b3 53 a.m., Philadelphia, 30th St., ♯5 43 a.m., Baltimore ♯7 25 a.m., Washington b8 15 a.m.
+r = regular stop week-days—Sunday stops on signal
+t = coach passengers change on arrival at New Haven and Springfield
+v = via motor coach
+x = stops to leave from south of White River Junction or to take for north of Woodsville.
+y = Stops to take for south of White River Junction
+z = stops daily, except Sunday.
+□ = Also leaves St. Albans 8 30 p.m., Burlington 8 35 p.m., Montpelier 10 05 p.m., arriving White River Junction 12 30 a.m.
+♯ = Stops to leave passengers.
+■ = Time shown is for Wells River.
+♭ (flat sign) = Daily, Sunday leaves Springfield 8 37 a.m., arrives Hartford 9 15 a.m., New Haven 10 08 a.m., New York 11 55 a.m.
+◆ = Bus between Essex Junction and Burlington and between Montpelier Junction and Montpelier.
+♮ = Coaches only; New York sleeper leaves Springfield ¶2 15 a.m., arrives Hartford ¶2 47 a.m., arrives New Haven ¶4 20 a.m., arrives New York ¶6 55 a.m.
+⊙ = No checked baggage on this train.
++ = Coupon stations.
+√ = Stops week-days on signal; Sunday stops only to leave passengers.
+Ψ = Daily; Sunday leaves East Northfield f6 12 a.m., Northampton 7 12 a.m., Holyoke 7 29 a.m., arriving Springfield 7 45 a.m.
+◈ (diamond in a diamond) = Limited equipment, all reserved; buffet service.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Eastern Standard time.
+[note] FOR THROUGH CAR SERVICE, SEE PAGE 95.
+[note] MISPRINT? Table 16, column 7060 at Springfield (New York section): §1200 is printed in bold (PM) although it is midnight.
+[note] Table 16: train 74 has three columns from Washington to Springfield (New York); from Springfield north it is one column, written here in the first of the three with dots in the other two.
+
+[table 16] Connecticut River Line. Washington, New York, White Mountains, Montreal and Quebec
+at: 0.12 0.13 0.92 0.665
+date: 1947-11
+clock: Eastern
+cols: 5555 5505 7059 7055 7051 79 717 77 73 703 733 | 732 78-7052 5506 712 72 74 74 74 728 702 7060
+name 5555 = Streamline train from Boston. All seats reserved. (printed sideways in the column)
+name 5505 = Streamline train from Boston. All seats reserved. (printed sideways in the column)
+name 733 = Montrealer. (printed sideways in the column)
+name 732 = Washingtonian. (printed sideways in the column)
+name 5506 = Streamline train to Boston. All seats reserved. (printed sideways in the column)
+◈ ◈ . . . . . . . . . | ^ | . . ◈ . . . . . . . .
+. . §PM . . †PM . . ‡PM . PM | ^ (Penna. R.R.) | PM . . PM PM . AM AM AM . AM
+. . b100p . . b100p . . b1100p . *410p | lve. Washington arr. | *110p . . b925p b1145p . ¶815 c800 b815 . b815
+. . b142p §AM . b142p †AM . b1143p . 457p | Baltimore | 1220p . . b842p b1105p AM ♯725 c705 ♯725 . ♯725
+. . b313p b909 . b313p b909 . b118 . 638p | Philadelphia (30th St.) | 1020 . . b711p b934p 107 ♯543 c508 ♯543 . ♯543
+. . b500p b1100 . b500p b1100 . b310 . 845p | lv. New York (Pa. Sta.) ar. | *810 . . b512p b743p 1100p ¶353 c230 b353 . b353
+---
+. . PM PM AM PM PM AM AM AM . | ^ (N.Y. N.H.&H.R.R.) | . AM . PM PM PM . . AM PM AM
+. . §510p §1230p §1210 †525p †1230p *910 †445 †1210 PM | lve. New York arr. | AM ♭1145 . 410p 755p 1005p PM PM ♮435 642p c355
+. . 700p 205p 220 700p 205p 1050 t655 220 *1037p | New Haven | 623 ♭1000 . 225p 607p 820p †1055p o1100p ♮210 502p c140
+. . 757p 308p 345 754p 308p 1147 800 345 1138p | Hartford arr. | 531 ♭852 . 127p 508p 717p 935p 1007p ♮1231 412p c1234
+. . 830p 343p §423 826p 343p 1220p t842 †423 1223 | arr. Springfield lve. | 459 ♭*812 . 1255p 432p 645p †855p o925p ♮1159p 340p §1200p
+---
+. . §845p §400p §455 †840p †400p *1232p †930 †455 *1240 | 0 lve. Springfield {+} arr. | 445 Ψ800 . 1230p 412p 623p . . 1140p 325p 1115p
+. . 900p 417p - 855p 417p 1251p 950 - - | 7.9 Holyoke {+} | - Ψ739 . 1212p 350p 605p . . 1124p 307p 1055p
+. . 915p 434p - 911p 434p 106p 1012 - - | 17.1 Northampton {+} | - Ψ723 . 1158 333p 550p . . 1109p 254p 1040p
+. . ♯930p 449p - - 449p - 1027 - - | 28.4 South Deerfield {+} | - z658 . 1142 - - . . - - 1022p
+. . 958p 513p 547 948p 515p 132p 1115 550 - | 36.1 Greenfield {+} | - 645 . 1130 305p 522p . . 1040p 230p 1010p
+. . 1020p 534p 607 ♯1022p 539p 154p 1137 609 - | 49.7 East Northfield {+} | - Ψf614 . 1050 228p 457p . . 959p 209p 947p
+. . 1034p 548p 620 1036p 602p 208p 1152 625 206 | 60.3 ar. Brattleboro {+} lv. | 320 558 . 1023 210p 440p . . 940p 154p 932p
+. . 1039p 553p 625 1041p 607p 213p 1157 631 211 | 60.3 lv. Brattleboro ar. | 315 552 . 1016 205p 435p . . 933p 149p 927p
+⊙ ⊙ f1054p - f637 - 622p - f1211p - - | 69.3 Putney {+} | - - ⊙ 1002 152p d421p . . f919p - -
+PM PM 1115p 627p 655 1114p 645p 248p 1232p 701 250 | 84.0 ar. Bellows Falls {+ rail-auto} lv. | 242 518 AM 935 130p 402p . . 900p 116p 853p
+§840p a637p 1133p 627p 700 1132p 700p 248p 1248p 708 250 | 84.0 lve. Bellows Falls arr. | 242 506 800 929 122p 357p . . 842p 116p 848p
+854p 651p 1144p 638p 712 1144p 714p 301p 101p 720 - | 91.1 Ch'town, N.H. (Sp'field, Vt.) {+} | - √454 745 918 111p 346p . . 831p 103p 838p
+908p 703p §1159p 652p 725 1159p 729p 316p 116p 733 - | 101.2 ar. Claremont Jn {+} lv. | - 440 732 900 1255p 333p . . 817p 1250p 823p
+918p 713p c1216 704p 737 1215 746p 328p 134p 748 - | 109.1 arr. Windsor {+} | - 423 722 845 1241p 312p . . 803p 1238p 810p
+940p 735p c1245 728p 800 ¶1245 825p 350p 205p 810 353 | 123.2 ar. White River Jn. {+ rail-auto} lv. | *145 *400 †700 †820 †1215p *250p . . †735p §1215p §745p
+---
+PM PM c403 PM . ¶403 PM *420p PM . i403 | lv. White River Jn. (C.V.) ar. | □130 □130 AM AM . 240p . . . PM .
+. . 535 . . 535 . 600p . . i535 | Montpelier (City Sta.) {◆} | □1145p □1145p . . . 1240p . . . . .
+. . 640 . . 640 . 720p . . i640 | Burlington {◆} | □1045p □1045p . . . 1125 . . . . .
+. . 642 . . 642 . 724p . . i642 | St. Albans | □1045p □1045p . . . 1128 . . . . .
+. . c900 . . ¶900 . *930p . . 900 | arr. Montreal lve. | *840p *840p . . . *920 . . . . .
+. . AM . . AM . PM . . AM | ^ (Canadian Nat. Rys.) | PM PM . . . AM . . . . .
+---
+. . c130 . §815 ¶130 . †420p . †830 . | 123.2 lv. White River Jn. {+ rail-auto} ar. | . *320 . . 1150 . . . 710p . 730p
+. . - . f824 - . 429p . 840 . | 127.3 Norwich-Hanover {+} | . - . . 1139 . . . 659p . 719p
+. . - . - - . - . f847 . | 132.7 Kendall (Pompanoosuc) | . - . . f1129 . . . h649p . -
+. . - . f838 - . 443p . 854 . | 137.3 Thetford {+} | . - . . 1121 . . . 641p . f701p
+. . - . f843 - . f448p . 859 . | 139.5 Northboro | . - . . f1115 . . . 636p . f656p
+. . - . - - . f453p . 904 . | 141.8 Ely {+} | . - . . f1111 . . . 631p . -
+. . - . f855 - . 500p . 913 . | 144.6 Fairlee {+} | . - . . 1105 . . . 625p . 645p
+. . f212 . 907 f212 . 517p . 931 . | 151.5 Bradford {+} | . f237 . . 1053 . . . 608p . 632p
+. . - . - - . f523p . f937 . | 155.4 Conicut | . - . . - . . . 600p . -
+. . - . f919 - . x529p . 944 . | 158.4 Newbury | . - . . y1040 . . . 555p . f620p
+. . 240 . - 240 . - . - . | 163.6 ar. Wells River {+} lv. | . *220 . . - . . . - . -
+. . . . 930 . . 540p . 955 . | 163.9 ar. Woodsville {+} lv. | . AM . . 1030 . . . †545p . 610p
+---
+. . . . 140p . . 550p . 1020 . | 163.9 lv. Woodsville {+} ar. | . . . . 1020 . . . 450p . 530p
+. . . . 200p . . 611p . 1041 . | 173.9 Lisbon {+} | . . . . 1000 . . . 430p . 510p
+. . . . - . . - . - . | 175.9 Sugar Hill {+} | . . . . - . . . - . -
+. . . . 218p . . 631p . 1101 . | 184.4 Littleton-Bethlehem {+} | . . . . 940 . . . 410p . 452p
+. . . . 240p . . 655p . 1130 . | 195.7 ar. Whitefield {+} lv. | . . . . †915 . . . †345p . §430p
+---
+. . . . . . . g719p . 1204p . | 203.3 arr. Jefferson lve. | . . . . 852 . . . 322p . .
+. . . . . . . 752p . 1238p . | 218.7 Gorham {+} | . . . . 820 . . . 250p . .
+. . . . . . . †805p . 1250p . | 224.3 arr. Berlin {+} lve. | . . . . †810 . . . †240p . .
+---
+. . . . 315p . . v723p . v1159 . | 210.3 arr. Lancaster {+} lve. | . . . . v835 . . . v255p . §355p
+. . . . PM . . v755p . v1230p . | 220.1 arr. Groveton {+} lve. | . . . . v800 . . . v220p . PM
+---
+. . ■250 . 200p ■250 . PM . 200p . | 163.9 lv. Woodsville (C.P.) ar. | . ■210 . . †AM . . . 258p . 258p
+. . c323 . 237p ¶323 . . . 237p . | 183.8 ar. St. Johnsbury lv. | . 130 . . . . . . 215p . 215p
+. . 510 . 415p 510 . . . 415p . | 227.3 ar. Newport lv. | . 1150p . . . . . . 1245p . 1245p
+. . c830 . 755p ¶830 . . . 755p . | 335.3 ar. Montreal lv. | . *840p . . . . . . †920 . §920
+---
+. . c545 . v420p ¶545 . . . v420p . | 227.3 lve. Newport (Q.C.) arr. | . 1115p . . . . . . v1125 . v1125
+. . 715 . v635p 715 . . . v835p . | 267.3 arr. Sherbrooke lve. | . 945p . . . . . . v900 . v915
+. . c100p . PM ¶100p . . . PM . | 414.3 arr. Quebec lve. | . *410p . . . . . . †AM . §AM
+. . PM . . PM . . . . . | ^ | . PM . . . . . . . . .
+
+[table 17] Additional Service between Springfield, Northampton and Greenfield
+at: 0.12 0.67 0.81 0.79
+date: 1947-12-01
+clock: Eastern
+reads: down
+cols: | 705 707 709 711 715 719 721 723 725 729 7053 7057 7065 7067 7063 7061
+| ^ LEAVE | AM AM AM PM PM PM PM PM PM PM AM AM PM PM PM PM
+| 0 Springfield {+} | †700 †800 †1021 k1220p †155p †510p †545p *635p †925p *1145p §845 §1100 §155p §553p §730p §1045p
+| 2.0 Brightwood | 704 804 - 1224p f159p 514p - r639p - - - - - - - -
+| 3.4 Chicopee | 708 809 - 1228p f202p 518p - r643p - - - - - - - -
+| 6.9 Willimansett | 715 815 - 1233p f207p 523p - r649p - ♯1156p - - - - - -
+| 7.9 Holyoke {+} | 723 821 1034 1238p 210p 529p 600p 653p 938p 1201 906 1113 213p 610p 745p 1058p
+| 14.7 Mount Tom | f734 - - - - ♯540p - r704p - - - - - - - -
+| 17.1 arr. Northampton | 738 834 1046 1255p 225p 547p 615p 708p 953p 1217 920 1125 228p 625p 800p 1112p
+| 17.1 lve. Northampton {+} | 741 AM AM PM 225p 547p PM PM PM AM 930 AM 228p PM 800p 1112p
+| 23.8 North Hatfield {+} | - . . . f236p f557p . . . . - . - . - -
+| 26.2 Whately | - . . . f239p ♯601p . . . . - . - . - -
+| 28.4 South Deerfield {+} | 757 . . . 243p 605p . . . . 946 . f243p . 815p 1127p
+| 36.1 Greenfield {+} | 810 . . . 255p 618p . . . . 958 . 255p . 835p 1138p
+| ^ ARRIVE | AM . . . PM PM . . . . AM . PM . PM PM
+
+[table 17] Additional Service between Greenfield, Northampton and Springfield
+at: 0.12 0.79 0.81 0.905
+date: 1947-12-01
+clock: Eastern
+reads: down
+cols: | 704 706 78 710 720 714 716 718 724 726 730 708 7064 7050 7066 7068 7054 7058 7056
+| ^ STATIONS. LEAVE | . . AM AM AM . . . PM . . . . AM . PM PM . PM
+| Greenfield | . . †645 †745 †900 . . . †410p . . . . §1135 . §415p §515p . §925p
+| South Deerfield | . . 658 756 923 . . . 432p . . . . 1157 . f437p - . 937p
+| Whately | . . f702 - f926 . . . - . . . . - . - - . -
+| North Hatfield | . . 706 - - . . . f439p . . . . - . - - . -
+| arr. Northampton | AM AM 717 810 942 AM PM PM 450p PM PM AM AM 1213p PM 452p 543p PM 952p
+| lve. Northampton | †550 †655 723 810 942 †1105 †100p k150p 450p †640p †1015p §640 §955 1213p §110p 452p 543p §755p 952p
+| Mount Tom | f553 - 727 - - - f104p - 454p - - - - - - - - - -
+| Holyoke | 606 711 739 825 955 1117 115p 205p 506p 657p 1035p 654 1007 1226p 123p 507p 558p 809p 1006p
+| Willimansett | f609 714 741 - - - f118p - 509p - - 657 - - - - - f811p -
+| Chicopee | 614 719 748 - - - 125p - 514p - - ♯701 - - - - - f817p -
+| Brightwood | 619 722 753 ♯834 - - f129p - 518p - - ♯704 - - - - - f820p -
+| Springfield | 627 730 800 840 1008 1130 135p 220p 525p 718p 1050p 710 1024 1240p 140p 522p 615p 825p 1025p
+| ^ ARRIVE | AM AM AM AM AM AM PM PM PM PM PM AM AM PM PM PM PM PM PM

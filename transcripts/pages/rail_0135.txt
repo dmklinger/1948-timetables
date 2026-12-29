@@ -1,0 +1,138 @@
+format: 2
+page: rail_0135
+printed: 125
+kind: timetable, ship
+company: The New York, New Haven and Hartford Railroad Co.
+text: Massachusetts Steamship Lines, Incorporated. New Bedford, Martha's Vineyard & Nantucket Line. Passenger, Express and Freight Service All-Year-'Round
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+a = By bus connecting with boat.
+b = Will wait twenty minutes for New York train.
+c = By connecting train to or from Boston.
+k = Saturday only.
+r = Will wait ten minutes for New York train.
+y = Stops to leave passengers only.
+z = Time shown is for Pennsylvania Station.
+⊡ = Sleeping cars for Philadelphia, Baltimore and Washington. On Monday mornings only, the Providence-Washington sleeper arrives Washington at 8 00 a.m.
+♯ = Monday only.
+● = Daily, by connecting train from Boston; on Sunday leaves Boston 8 10 a.m., arrives Hyannis 10 30 a.m.
+♦ = No baggage service on this train.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] Standard—Eastern time.
+[skipped] officers of Massachusetts Steamship Lines
+
+[table 44] Bus Service—Providence-Buzzards Bay-Hyannis-Provincetown-Chatham. Train Connections between New York and Providence. (New England Transportation Co. Bus. Railroad tickets not accepted.)
+at: 0.10 0.14 0.95 0.39
+date: 1947-12-30
+clock: Eastern
+cols: 24 20 22 22 8 172 4 2 | 11 11 15 33 179-173 43 197 ♦45 173 5
+kind 24,20,22,22@2,8,172,4,2,11,11@2,15,33,179-173,43,197,♦45,173,5 rows Providence (Bus Terminal) to Chatham = Bus
+note 172,4,2 rows Providence (Bus Terminal) to Chatham = One bus column is printed across columns 172, 4 and 2.
+note 33,179-173 rows Providence (Bus Terminal) to Chatham = One bus column is printed across columns 33 and 179-173.
+note 43,197 rows Providence (Bus Terminal) to Chatham = One bus column is printed across columns 43 and 197.
+note 173,5 rows Providence (Bus Terminal) to Chatham = One bus column is printed across columns 173 and 5.
+PM PM PM PM AM *AM AM AM | ^ (Grand Central Term.) | PM PM PM AM AM AM ⊡ AM AM AM
+†400p §300p §100p †100p *800 z310 †1245 §1230 | lv New York {rail-auto} arr | 235p 235p 710p 1210 z353 1210 z230 1240 z353 700
+530p 435p 230p 230p 940 450 300 225 | New Haven {rail-auto} | 102p 102p 525p 1022p 1229 1028p 1232 1058p 210 500
+638p 534p 328p 328p 1043 553 415 336 | New London {rail-auto} | 1201p 1201p 417p 911p 1116p 914p 1124p 959p - 340
+756p 648p 432p 432p 1153 *705 †535 §503 | arr Providence {rail-auto} lv | †1055 §1055 *300p †800p †1005p §800p §1010p †855p ♯1205 ♯210
+---
+Bus Bus Bus Bus Bus Bus Bus Bus | ^ LEAVE] [ARRIVE | Bus Bus Bus Bus Bus Bus Bus Bus Bus Bus
+PM PM rPM rPM bPM AM AM AM | ^ (Bus Terminal.) | AM AM PM PM PM PM PM PM PM PM
+†910p §705p §450p †450p *1210p *815 *815 *815 | Providence (Bus Terminal) | 1036 1036 247p 747p 747p 747p 747p 810p 1143p 1143p
+y1025p y820p y605p y605p y125p y930 y930 y930 | Wareham | 920 920 131p 631p 631p 631p 631p 654p 1027p 1027p
+1035p 830p 615p 615p 135p 940 940 940 | Buzzards Bay | 911 911 122p 622p 622p 622p 622p 645p 1018p 1018p
+1052p 847p 633p 633p 152p 956 956 956 | Sandwich | 855 855 105p 605p 605p 605p 605p 626p 1001p 1001p
+1104p 859p 645p 645p 204p 1008 1008 1008 | West Barnstable | 843 843 1253p 553p 553p 553p 553p 614p 949p 949p
+1112p 907p . 653p . 1016 1016 1016 | Barnstable | 835 . 1245p 545p 545p 545p 545p . . .
+1119p 914p . 700p . 1023 1023 1023 | Yarmouth | 827 . 1237p 537p 537p 537p 537p . . .
+1126p 922p 659p 710p *218p 1031 1031 1031 | arr Hyannis {rail-auto} lv | †820 §828 *1230p †530p †530p §530p §530p †600p §935p §935p
+---
+PM 953p PM 752p †500p 1102 1102 1102 | Orleans | 631 733 †1015 416p 416p 436p 436p PM PM PM
+. 1021p . 820p †528p 1130 1130 1130 | Wellfleet | 603 705 947 348p 348p 408p 408p . . .
+. 1053p . 852p †600p 1202p 1202p 1202p | arr Provincetown lv | †531 §633 †915 †316p †316p §336p §336p . . .
+---
+. 925p . 725p †230p 1035 1035 1035 | lv Hyannis arr | 700 805 *1230p 445p 445p 510p 510p . . .
+. 954p . 754p †259p 1104 1104 1104 | Harwichport | 631 736 1201p 416p 416p 441p 441p . . .
+. 1010p . 810p †315p *1120 *1120 *1120 | Chatham | †615 §720 *1145 †400p †400p §425p §425p . . .
+. PM . PM PM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM PM PM . . .
+
+[table 45] Boston and Woods Hole. (Steamer connections to and from Martha's Vineyard and Nantucket Islands.)
+at: 0.10 0.39 0.78 0.57
+date: 1947-12-30
+clock: Eastern
+cols: 789 797 795 793 793 | 790 780 794 786 796
+kind 789,797,795,793,793@2,790,780,794,786,796 rows Woods Hole (Steamer) to Nantucket = Steamer
+PM PM PM AM AM | ^ (South Station.) | AM AM PM PM PM
+§700p †453p †200p §810 †800 | 0 lv Boston {+ rail-auto, South Station} arr | 925 1030 110p 732p 810p
+---
+§838p †641p †349p §948 †948 | 54.6 lv Buzzards Bay arr | 755 855 1138 533p 637p
+841p 645p 352p 952 952 | 56.4 Monument Beach | 752 852 1133 528p 633p
+844p 650p 355p 955 955 | 53.2 Pocasset | 748 848 1129 524p 629p
+849p 654p 358p 959 959 | 60.1 Cataumet | 745 845 1126 520p 625p
+852p 657p 401p 1002 1002 | 61.3 North Falmouth | 742 842 1123 517p 622p
+858p 704p 408p 1009 1009 | 64.6 West Falmouth | 735 835 1116 510p 615p
+906p 711p 416p 1016 1016 | 68.4 Falmouth | 728 828 1108 503p 608p
+915p 718p 424p 1025 1025 | 72.0 arr Woods Hole {+} lv | †720 §820 †1100 †455p §600p
+---
+PM 725p PM 1030 1045 | lv Woods Hole (Steamer) arr | 635 820 AM PM 545p
+. a- . 1115 1130 | Oak Bluffs | a- a- . . 445p
+. 810p . a- a- | Vineyard Haven | 550 735 . . a-
+. a- . a- a- | Edgartown | a- a- . . a-
+. PM . 130p 200p | Nantucket | †AM §AM . . §230p
+. . . PM PM | ^ ARRIVE] [LEAVE | . . . . PM
+
+[table 46] Boston and Chatham. (Railroad tickets not accepted on buses.)
+at: 0.10 0.57 0.78 0.73
+date: 1948-02
+clock: Eastern
+cols: - - - - | - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9 rows Hyannis (R.R.Sta.) to Chatham (Mayflower) = Bus
+note #1,#2,#3,#4,#5,#6,#7,#8,#9 = Every column is headed Bus.
+Bus Bus Bus Bus | ^ | Bus Bus Bus Bus Bus
+§PM †PM †PM AM | ^ LEAVE] [ARRIVE | AM AM PM PM PM
+c700p c453p c200p ●800 | Boston (South Sta.) {rail-auto} | c925 c1030 c110p c732p c730p
+c920p c720p c427p ●1027 | arr Hyannis {rail-auto} lv | c710 c815 c1055 c452p c519p
+---
+§925p †725p †430p *1038 | lv Hyannis (R.R.Sta.) arr | 700 805 1035 445p 510p
+930p 730p 435p 1043 | West Yarmouth (P.O.) | 655 800 1030 440p 505p
+935p 735p 440p 1048 | Bass River | 650 755 1025 435p 500p
+939p 739p 444p 1052 | South Yarmouth (Esso) | 646 751 1021 431p 456p
+942p 742p 447p 1055 | West Dennis (Heptonstalls) | 643 748 1018 428p 453p
+947p 747p 452p 1100 | Dennisport (Estey's) | 638 743 1013 423p 448p
+949p 749p 454p 1102 | West Harwich (Perkins) | 636 741 1011 421p 446p
+954p 754p 459p 1107 | Harwichport (Eldredge's) | 631 736 1006 416p 441p
+958p 758p 503p 1111 | South Harwich (P.O.) | 627 732 1002 412p 437p
+1000p 800p 505p 1113 | South Chatham (Crowell) | 625 730 1000 410p 435p
+1010p 810p 515p 1123 | Chatham (Mayflower) | †615 §720 †950 †400p §425p
+PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM
+
+[table MSL] New Bedford, Martha's Vineyard & Nantucket Line. Boats From Islands.
+at: 0.10 0.81 0.95 0.93
+date: 1947-12-01
+clock: Eastern
+company: Massachusetts Steamship Lines, Incorporated
+cols: 10 8 4 2 | 1 3 7 9
+days: Sunday_only Sunday_only Daily_ex._Sun. Daily_ex._Sun. | Daily_ex._Sun. Daily_ex._Sun. Sunday_only Sunday_only
+kind 10,8,4,2,1,3,7,9 = Boat
+■ = Connecting bus to and from Oak Bluffs and Edgartown.
+note 10,8,4,2 = Nantucket-Martha's Vineyard-Woods Hole-New Bedford
+note 1,3,7,9 = New Bedford-Woods Hole-Martha's Vineyard-Nantucket
+PM AM PM AM | ^ LEAVE] [DUE | PM PM PM PM
+230p . 230p . | Nantucket | 200p . 130p .
+■ ■ ■ ■ | Edgartown | ■ ■ ■ ■
+445p . 445p . | due Oak Bluffs due | 1130 . 1115 .
+. 735 . 550 | lv Vineyard Haven due | . 810p . 645p
+545p 820 600p 635 | due Woods Hold due | 1030 725p 1030 600p
+. . . 805 | New Bedford | 915 . . .
+PM AM PM AM | ^ DUE] [LEAVE | AM PM AM PM
+
+[note] MISPRINT? "Woods Hold" in the steamship table is printed so, for Woods Hole.
+[note] MISPRINT? Table 45 prints mile 53.2 for Pocasset, between 56.4 and 60.1.
+[note] Rail connections, see New York, New Haven and Hartford Railroad, Woods Hole or New Bedford.

@@ -1,0 +1,217 @@
+format: 2
+page: rail_0112
+printed: 102
+kind: timetable
+company: Boston and Maine Railroad
+text: Eastern Standard time.
+text: Minute Man Service
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+a = Change at Rutland.
+b = Bus stop, Post Office.
+c = Stops to leave passengers.
+d = Connection made at Portland.
+e = ? not explained
+f = Stops on signal
+g = Connection made by bus leaving Portland 3 00 p.m.
+i = Connection made by bus leaving Portland 4 30 a.m.
+k = Saturday only.
+l = Time shown is for Ashburnham.
+n = Runs Friday, Saturday and Sunday only.
+o = Connection made by bus leaving Portland 6 45 p.m.
+p = On Sunday leaves Bellows Falls 2 48 p.m., arrives White River Junction 3 50 p.m.
+q = Bus stop Highway.
+r = Monday thru Friday, inclusive.
+t = Bus stop Park Square.
+u = Bus stop Square.
+v = Stops to take.
+x = Lewiston connection leaves Portland 12 09 p.m.
+y = No checked baggage handled between Boston and Portland.
+z = Sunday leaves Portland 8 55 a.m., arrive Boston 11 35 a.m.
+▲ = Frequent bus service between Troy and Albany
+■ = Connection made via bus leaving Portland 11 00 p.m.
+Ψ = Stops Saturday a.m. only to leave passengers from New York.
+◗ (half moon) = No checked baggage handled on this train.
+● = Motor coach.
+□ = Buses stop at Chelmsford Center.
+♮ (looks like a natural sign) = Flag stop Sunday only.
+♯ = Will not run November 27, December 25 or January 1.
+◆ = Will also run November 27, December 25 and January 1.
+⊡ = "The Cheshire"; streamlined train; seats reserved; buffet service.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 25] Boston and Points East and Maritime Province Points, via Maine Central R.R.
+at: 0.15 0.11 0.97 0.36
+date: 1947-09-28
+clock: Eastern; east of Vanceboro Atlantic
+cols: 1005 1001 23 25 19 123 15 11 101 101@2 101@3 | 22 8 134 14 12 12@2 16 16@2 10 1042 1046
+name 23 = Gull.
+name 8 = Gull.
+name 15 = Flying Yankee.
+name 16@2 = Flying Yankee.
+name 14 = Pine Tree.
+name 22 = Penobscot.
+AM §AM PM PM PM PM Noon AM AM AM AM | ^ LEAVE] (E.T.) [ARRIVE | AM AM AM PM PM PM PM PM PM PM PM
+§910 y105 ‡930p *730p †430p *115p †1200p †945 †230 †230 †230 | Boston {+ rail-auto} | *655 ¶845 z1025 110p 720p 720p 1015p 1015p e215p 830p 1025p
+1155 y330 ‡1150p 955p 632p 410p 200p 1145 632 632 632 | ar Portland lv {rail-auto} | *350 ¶615 z820 1110 520p 520p 815p 815p e1120 630p 825p
+---
+PM AM AM PM PM *PM PM Noon AM AM AM | ^ (Maine Central.) | AM AM AM AM PM PM PM PM AM PM PM
+§1210p §345 †1205 *1010p †642p ●415p †205p †1200p †740 †720 †705 | lv Portland ar {rail-auto} | *330 ¶550 ●755 1055 500p 505p 725p 805p 1055 615p 805p
+1249p 421 . 1049p 718p . . 1236p . 813 . | ar Brunswick lv | 244 f507 . 1012 . 424p 625p . 1012 530p 723p
+---
+. . 1253 ■1205 o755p ●530p 254p x110p 837 . 810 | ar Lewiston lv | . . ●625 d938 333p . d655p 715p . . d700p
+---
+. i535 . . 751p PM g420p 110p AM 858 . | ar Bath lv | . - *AM 938 . 401p 547p . . . 654p
+. 700 - . 917p . 600p 239p . 1055 . | ar Rockland lv | . - . †755 . †220p †410p . . . §520p
+---
+129p 520 - 1134p 758p . PM 114p . 904 . | ar Gardiner lv | 200 - . 933 . 347p 527p . 933 440p 640p
+145p 535 - 1146p 811p . . 128p . 924 . | ar Augusta lv | 145 v415 . 920 . 337p 510p . 920 426p 628p
+210p 616 205 1224 836p . 358p 153p . 1002 958 | ar Waterville lv | 112 345 . 850 †140p 310p 430p 604p 850 355p 600p
+340p 750 335 210 1000p . 525p 325p . 1159 AM | ar Bangor lv | *1130p ¶220 . †715 PM †140p †205p †445p §715 §205p §440p
+---
+PM AM †500 AM PM . PM †420p . AM . | lv Bangor ar | †1025p . . AM . 1250p PM PM AM PM PM
+. . 600 . . . . 524p . . . | ar Ellsworth lv | 921p . . . . 1145 . . . . .
+. . 655 . . . . 610p . . . | ar Bar Harbor (Bus) lv | †715p . . . . †1045 . . . . .
+---
+. . 1025 . . . . 930p . . . | ar Calais lv | †520p . . . . †750 . . . . .
+---
+. . †435 . . . . †410p . . . | lv Bangor ar | PM ¶200 . . . 1205p . . . . .
+. . 745 . . . . 800p . . . | ar Vanceboro (E.T.) lv | . †1100p . . . †830 . . . . .
+. . 930 . . . . PM . . . | ar McAdam (A.T.) (C.P.) lv | . 1125p . . . AM . . . . .
+. . 1220p . . . . . . . . | ar Saint John (A.T.) (C.P.) lv {ditto} | . 830p . . . . . . . . .
+. . †1030p . . . . . . . . | ar Halifax (A.T.) (C.N.) lv | . †815 . . . . . . . . .
+---
+. . ¶900 . . . . . . . . | Sydney (A.T.) (C.N.) | . ‡930p . . . . . . . . .
+. . AM . . . . . . . . | ^ ARRIVE] [LEAVE | . PM . . . . . . . . .
+
+[table 26] Bennington Branch.
+at: 0.15 0.36 0.56 0.50
+date: 1947-09-28
+clock: Eastern Standard
+cols: 5606 5604 5600 | 5603 5609 5611
+AM AM PM | ^ LEAVE] [ARRIVE | AM PM AM
+*810 *1205 *945p | 0 New York (G. C. T.) (N. Y. C.) | 720 735p 500
+*1120 ▲ ▲ | 142.2 lve Albany (N.Y.C.) arr | ▲ 620p 910p
+*1150 *800 *105 | 148.4 lve Troy arr {+} | 355 405p 805p
+1225p 842 Ψ138 | 171.2 lve Eagle Bridge arr {+} | - 333p -
+- - - | 173.8 Hoosick Junction | - - -
+f1231p f848 - | 174.7 North Hoosick | - f328p ♮720p
+- - - | 178.8 arr White Creek lve | - - -
+1243p 900 155 | 180.7 North Bennington (Rut. R.R.) | 308 318p 710p
+●110p ●925 ●220 | 185.2 Bennington (Rut. R.R.) {ditto} | ●240 ●250p ●635p
+157p 1040 320 | 233.3 ar Rutland lv (Rut. R.R.) {ditto} | 145 200p 520p
+400p 125p 505 | 300.6 ar Burlington lv (Rut. R.R.) {ditto} | 1205 1150 a215p
+710p PM 805 | 386.8 Montreal (C. N. Ry.) | *930p *900 *PM
+PM . AM | ^ ARRIVE] [LEAVE | PM AM .
+
+[table 27] Worcester and Peterboro, via Winchendon.
+at: 0.56 0.36 0.86 0.50
+date: 1947-09-28
+clock: Eastern Standard
+cols: 8159 8111 | 8118 8164
+AM AM | ^ LEAVE] [ARRIVE | PM PM
+§920 †900 | 0 Worcester {+ rail-auto} | 440p 650p
+f956 938 | 15.9 Princeton {+} | 400p f615p
+1005 948 | 20.0 Hubbardston {+} | 352p f607p
+1017 1000 | 26.2 arr Gardner lve {+} | 340p 555p
+1021 1015 | 26.2 lve Gardner arr | 330p 555p
+1024 1018 | 27.2 Heywood {+} | 326p 550p
+1045 1039 | 36.0 ar Winchendon lv {+} | 305p 530p
+1053 1053 | 36.0 lv Winchendon ar | 252p 517p
+1118 1120 | 45.4 East Jaffrey {+} | 229p 454p
+1135 1138 | 51.9 Peterboro {+} | †205p §435p
+AM AM | ^ ARRIVE] [LEAVE | PM PM
+
+[table 28] Cheshire Branch—Boston-Bellows Falls-White River Junction.
+at: 0.15 0.50 0.86 0.65
+date: 1947-12
+clock: Eastern Standard
+cols: 5557 5511 5555 5509 5505 5507 5503 Bus 5551 5501 | 5502 5504 5506 5550 Bus@2 5508 5512 5510
+kind Bus,Bus@2 = Bus
+note 5555,5505,5506 = ◗ ⊡ printed at the head of the column.
+PM PM PM PM PM PM AM nAM . AM | ^ LEAVE] [ARRIVE | AM AM AM PM PM PM PM PM
+§805p †745p §615p *510p r410p †300p *900 t800 AM †215 | 0 Boston {+ rail-auto} | 845 1015 1025 1255p t450p 515p 655p 715p
+920p 905p v711p 620p v506p 425p 1017 950 §505 425 | 49.6 lv Fitchburg ar {+ rail-auto} | 642 848 c927 1128 255p 326p 551p 555p
+- - - - - 444p f1036 l1010 523 444 | 59.9 So. Ashburnham {+} | f627 835 - 1115 l240p 313p - -
+955p 940p 735p c652p 534p 458p 1050 1030 545 510 | 67.9 Winchendon {+} | 614 823 903 1105 220p 300p 525p 531p
+c1007p c952p - f705p - 511p 1103 q1046 557 524 | 76.3 Fitzwilliam {+} | 600 805 - 1044 q201p 244p f511p 515p
+f1016p 1001p - f714p - 528p 1112 u1055 611 533 | 81.6 Troy {+} | v550 755 - f1035 u151p 234p f501p 505p
+1040p 1025p 808p 733p 606p 550p 1132 1120 635 603 | 91.3 Keene {+} | 531 738 831 1018 134p 215p 444p 446p
+- c1057p - c803p - 636p 1202p b1155 708 636 | 109.8 Walpole {+} | - v702 - 947 b1258p f142p - 412p
+1120p 1105p 840p 810p 637p 645p *1210p 1205p 717 645 | 113.8 ar Bellows Falls lv {+} | *450 †655 †800 §940 n1245p †135p §405p †405p
+---
+§1133p †1132p §840p PM r637p †700p p1248p PM AM †708 | 113.8 lv Bellows Falls ar | AM 506 800 AM PM 122p 357p 357p
+1245 1245 940p . 735p 825p p205p . . 810 | 153.0 White River Jn. {+ rail-auto} | . †400 †700 . . †1215p §250p †250p
+AM AM PM . PM PM PM . . AM | ^ ARRIVE] [LEAVE | . AM AM . . PM PM PM
+[note] Note ⊡—"The Cheshire"; streamlined train; seats reserved; buffet service.
+
+[table 30] Worcester to Nashua—Stony Brook Branch.—Rail and Motor service.
+at: 0.15 0.65 0.85 0.78
+date: 1947-11
+clock: Eastern Standard
+reads: down
+cols: | 81 83 Bus 3318 Bus@2 Bus@3 Bus@4 Bus@5 Bus@6 Bus@7 Bus@8 Bus@9 Bus@10 Bus@11 Bus@12 Bus@13 Bus@14 Bus@15
+name 81,83 = State of Maine.
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9,Bus@10,Bus@11,Bus@12,Bus@13,Bus@14,Bus@15 = Bus
+| ^ Worcester {rail-auto} [LVE. | AM AM . AM . AM . AM PM . PM PM . . PM ◆ PM .
+| 0 Worcester (Union Sta.) {+} | †255 §350 . †625 . *938 . *1138 *138p . *338p *508p . . *738p §853p *1053p .
+| 16.8 Clinton {+} | - - . 709 . 1010 . 1210p 210p . 410p 542p . ◆ 810p 921p 1121p .
+| 19.2 Lancaster {+} | - - ♯ 716 AM 1017 AM 1217p 217p PM 417p 549p PM PM 817p 927p 1127p PM
+| 28.0 Ayer {+} | 341 438 AM 746 †750 1042 *1140 1242p 242p *340p 442p 620p *640p §835p 842p 951p 1151p *1150p
+---
+| 41.2 North Chelmsford | - - †740 814 □ □ □ □ □ □ □ □ □ . □ □ □ □
+| 44.2 Lowell arr {+ rail-auto} | 407 504 750 830 850 1120 1230p 120p 320p 430p 520p *700p 730p . 920p 1025p 1225 1240
+---
+| Groton {+} | AM AM AM AM 800 AM PM *110p PM PM PM †630p PM 845p PM PM AM AM
+| E. Pepperell | . . . . 812 . . 122p . . . 642p . 857p . . . .
+| Nashua City | . . . . 847 . . 155p . . . 712p . 930p . . . .
+| Nashua (Union Sta.) {+ rail-auto} | . . . . 853 . . PM . . . †718p . 935p . . . .
+| ^ [ARR. | . . . . AM . . . . . . PM . PM . . . .
+
+[note] Additional Buses—Leave Ayer *1 40, *4 40, ♯†7 40 p.m., arrive Lowell 2 30, 5 30, 8 40 p.m.
+
+[table said] Ayer-Lowell
+from: note
+cols: - - -
+kind #1,#2,#3 = Bus
+*140p *440p ♯†740p | lv Ayer
+230p 530p 840p | ar Lowell
+
+[table 30] Nashua to Worcester.
+at: 0.15 0.78 0.85 0.92
+date: 1947-11
+clock: Eastern Standard
+reads: down
+cols: | Bus Bus@2 Bus@3 Bus@4 Bus@5 Bus@6 Bus@7 Bus@8 Bus@9 3327 Bus@10 Bus@11 Bus@12 Bus@13 521 Bus@14 Bus@15 82
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9,Bus@10,Bus@11,Bus@12,Bus@13,Bus@14,Bus@15 = Bus
+name 82 = State of Maine.
+note 521 rows Nashua (Union Station) to Lowell = Lve. Boston †9 45 p.m.
+| ^ [LEAVE | . . . . . . . . . . . . ◆ . . . . .
+| Nashua (Union Station) | AM . . AM . AM . . . . PM . PM . - . PM .
+| Nashua City | †625 . . §1025 . †1150 . . . . †515p . §740p . - . k1045p .
+| E. Pepperell | 658 . . §1057 . †1222p . . . . 547p ◆ 812p . - . 1115p .
+| Groton | 713 AM AM §1110 AM †1236p PM PM PM PM 604p PM 825p PM - PM PM AM
+---
+| Lowell lve | . *700 *810 *1040 *1050 *1240p *240p *440p *520p †550p . §640p . *840p - *1040p . *1220
+| North Chelmsford | . □ □ □ □ □ □ □ □ 557p . □ . □ PM □ . -
+---
+| Ayer | 725 742 900 1122 1138 122p 322p 522p 608p 632p 617p 725p 835p 922p †1115p 1138p . 1250
+| Lancaster | AM 805 923 1145 AM 145p 345p 545p PM 648p PM 749p PM 945p - PM . -
+| Clinton | . 812 930 1152 . 152p 352p 552p . 705p . 756p . 952p - . . -
+| Worcester (Union Station) | . 844 1002 *1224p . *224p 424p 624p . 735p . 828p . 1024p 1200 . . 135
+| ^ [ARRIVE | . AM AM PM . PM PM PM . PM . PM . PM Night . . AM
+
+[note] Additional Buses—Leave Lowell ♯†7 00, *11 40 a.m., *1 40, *3 40, ♯†6 40 p.m., arrive Ayer 7 45 a.m., 12 28, 2 28, 4 28, 7 38 p.m.
+
+[table said] Lowell-Ayer
+from: note
+cols: - - - - -
+kind #1,#2,#3,#4,#5 = Bus
+♯†700 *1140 *140p *340p ♯†640p | lv Lowell
+745 1228p 228p 428p 738p | ar Ayer

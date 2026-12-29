@@ -1,0 +1,166 @@
+format: 2
+page: rail_0190
+printed: 180
+kind: timetable
+company: New York Central System
+text: The Water Level Route-You Can Sleep
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+¶ = daily, except Monday.
+§ = Sunday only.
+a = stops on signal to receive passengers for points beyond Albany.
+c = does not stop Sunday.
+f = stops on signal to discharge or receive passengers.
+h = stops regularly, but only to receive passengers.
+i = stops only to discharge passengers.
+n = stops on signal to receive passengers for Toledo and beyond.
+s = stops Sunday only.
+y = stops to discharge passengers from Chicago and Englewood and to receive passengers for beyond Albany.
+z = stops on signal to discharge passengers from beyond St. Louis.
+GG = stops on signal at 12 26 a.m. to receive passengers for Columbus, also for points beyond Buffalo.
+MM = stops daily, except Sunday and holidays.
+T = stops on signal at 6 59 p.m. receive to passengers for points beyond Buffalo.
+UU = stops on signal to discharge passengers from beyond Youngstown.
+Y = stops on signal to receive passengers for Albany and beyond.
+■ = Through cars for Pittsburgh arrive at Erie R.R. station at 5 45 p.m.
+♮ = Arrives at Erie R.R. station.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 5] Chicago (La Salle St. Station), Elkhart, Toledo and Cleveland to Buffalo
+at: 0.11 0.14 0.97 0.87
+date: 1948-02-29
+clock: Central to Butler; Eastern from Edgerton east
+reads: down
+cols: | 52 32 608 46 6 76 232 58 16 212 28 98 66 2 68 24 64 26 10 22 218 280 626 90 290 50
+note 52 rows Kendallville to Pettisville = Runs via Old Road. See table No. 39.
+name 46 = Interstate Express.
+name 6 = Fifth Avenue Special.
+name 76 = The Mercury.
+note 76 = All seats in Coaches and Parlor Cars reserved and assigned in advance. Leaves Detroit *5 30 p.m.
+name 12 = Southwestern Limited. New York-Boston Section. (printed sideways in column 608, train 12, Painesville to Dunkirk)
+name 58 = Cleveland Limited.
+note 58 = Pullman Cars only. Does not carry baggage.
+name 16 = Ohio State Limited.
+name 212 = Southwestern Limited. Mexico-Texas-Oklahoma Section.
+note 212 = Does not carry baggage. (printed sideways in column 212 above Cleveland)
+name 28 = New England States.
+note 28 = Pullman Cars only.
+name 98 = The Paul Revere.
+name 66 = Advance Commodore Vanderbilt.
+note 66 = Pullman Cars only.
+name 2 = The Pacemaker.
+note 2 = All-Coach Train. All seats reserved and assigned in advance. No extra charge.
+name 68 = The Commodore Vanderbilt.
+note 68 = Pullman Cars only.
+name 24 = The Knickerbocker.
+name 64 = The Water Level.
+name 26 = Twentieth Century Limited.
+note 26 = Pullman Cars only. Special Service Charge.
+name 10 = The Mohawk.
+name 22 = Lake Shore Limited.
+note 218 = Does not carry baggage.
+note 626 rows Indiana Harbor to ar Toledo = Will not run May 31, July 5, September 6, November 25, December 25 or January 1.
+note 626 rows Graytown to Venice = Runs via Norwalk. See Table 40.
+name 38 = The Missourian. (printed sideways in column 626, train 38, above its departure from Erie)
+name 90 = The Chicagoan.
+name 290 = The Forest City.
+name 50 = Empire State Express.
+note 50 = All seats in Coaches and Parlor Cars are assigned only upon purchase of tickets.
+| ^ (LaSalle St. Sta.) (C.T.) LV. | AM . AM AM AM . AM . . . PM PM PM PM PM . PM PM PM PM . PM . PM PM .
+| Chicago {+ rail-auto} | *100 . *850 *935 *1130 . *1135 . . . *230p *230p *235p *330p *400p . *410p *500p *540p *630p . *800p . *1100p *1110p .
+| Englewood | - . 904 h949 h1144 . 1149 . . . h244p h245p h249p h344p h414p . h424p h514p 554p h644p . 814p . h1114p h1124p .
+| South Chicago | - . - - - . f1155 . . . - - - - - . - - - - . - . - - .
+| Whiting | - . - - - . 1159 . . . - - - - - . - - - - . - . - - .
+| Indiana Harbor {+} | - . 920 - - . 1205p . . . - - - - - . - - - - . 830p . - - .
+| Gary {+} | 138 . 930 1009 1203p . 1215p . . . Y- n305p a308p a403p - . n443p - 620p - . 840p . - - .
+| Chesterton | - . 945 - - . 1233p . . . - - - - - . - - - - . - . - - .
+| Burdick | - . - - - . - . . . - - - - - . - - - - . - . - - .
+| Otis | - . f952 - - . - . . . - - - - - . - - - - . - . - - .
+| La Porte {+} | 215 . 1010 - - . 1255p . . . - n331p a339p - - . 514p - 652p - . 920p . - 1210 .
+| Rolling Prairie | - . f1015 - - . - . . . - - - - - . - - - - . - . - - .
+| New Carlisle {+} | - . f1020 - - . - . . . - - - - - . - - - - . - . - - .
+| South Bend {+} | 255 . 1040 1057 1256p . 135p . . . Y- 353p a359p y451p - . 535p - 722p 750p . 945p . GG 1235 .
+| Mishawaka {+} | 305 . 1050 - - . 145p . . . - - - - - . - - 732p - . 955p . - - .
+| Osceola | - . c1055 - - . - . . . - - - - - . - - - - . - . - - .
+| ar Elkhart {+} | 330 AM 1115 1120 120p . 210p . . . - 418p - y518p - . 605p - 800p 815p . 1028p . 1245 105 .
+| lv Elkhart | 345 *435 AM 1125 125p . 220p . . . h413p 418p h423p y518p h540p . 610p - 805p 815p . 1033p . 1250 110 .
+| Goshen {+} | . 500 . 1140 - . 237p . . . - - - - - . - - 824p - . - . - - .
+| Millersburg {+} | . - . - - . 248p . . . - - - - - . - - - - . - . - - .
+| Ligonier (Wawasee) {+} | . 525 . n1156 - . 259p . . . - - - - - . - - 843p - . - . - - .
+| Wawaka | . - . - - . z307p . . . - - - - - . - - - - . - . - - .
+| Brimfield | . - . - - . - . . . - - - - - . - - - - . - . - - .
+| Kendallville {+} | . 600 . 1213p - . 320p . . . - - - - - . - - 903p - . - . - - .
+| Corunna | . - . - - . - . . . - - - - - . - - - - . - . - - .
+| Waterloo {+} | . 625 . 1228p - . 339p . . . - - - - - . T- - 922p - . f1123p . - - .
+| Butler {+} | . c640 . - - . 350p . . . - - - - - . - - - - . - . - - .
+= (Eastern time.)
+| Edgerton {+} | . 753 . - - . 500p . . . - - - - - . - - - - . - . - - .
+| Melbern | . - . - - . - . . . - - - - - . - - - - . - . - - .
+| Bryan {+} | . 815 . 155p a335p . 520p . . . - - - - - . - - 1050p - . - . - - .
+| Stryker | . - . - - . 532p . . . - - - - - . - - - - . - . - - .
+| Archbold {+} | . - . - - . 544p . . . - - - - - . - - - - . - . - - .
+| Pettisville | . - . - - . - . . . - - - - - . - - - - . - . - - .
+| Wauseon | . 845 . - - . 558p . . . - - - - - . - - - - . - . - - .
+| Delta | . - . - - . 613p . . . - - - - - . - - - - . - . - - .
+| Swanton | . - . - - . 630p . . . - - - - - . - - - - . - . - - .
+| Holland | . - . - - . - . . . - - - - - . - - - - . - . - - .
+| ar Toledo {+} | 930 920 . 255p 425p PM 655p . . . - 715p - y815p - . 910p - 1150p 1115p . 135 AM 350 410 .
+| lv Toledo | 945 AM . 305p 430p *640p 755p . . . h710p 715p h725p y815p h838p . 925p - 1159p 1115p . 230 †300 400 420 .
+| Millbury Junction | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Martin | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Graytown | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Rocky Ridge | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Oak Harbor | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| La Carne | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Port Clinton {+} | 1027 . . 345p - - 835p . . . - - - - - . - - - - . - . - 503 .
+| Gypsum | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Danbury | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Bay Bridge | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Venice | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Sandusky {+} | 1048 . . 403p 520p - 859p . . . - - - - - . 1015p - - - . 350 . - 531 .
+| Huron | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Vermilion | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Amherst | - . . - - - - . . . - - - - - . - - - - . - . - - .
+| Elyria {+} | 1130 . . 444p 555p - 947p . . . - - - - - . 1048p - - - . 450 634 - 620 .
+| Shawville | - . . - - - - . . . - - - - - . - - - - . - 647 - - .
+| Olmsted Falls | - . . - - - - . . . - - - - - . - - - - . - 657 - - .
+| Berea {+} | - . . - - - - . . . - - - - - . - - - - . - 709 - - .
+| Linndale | 1159 [244] [12] 512p 627p 807p 1017p . . . - 857p - - - . 1112p - 132 - . 522 720 542 707 .
+| ar Cleveland (Un. Term.) {+ rail-auto; one brace with the next line} | 1218p PM PM ■530p 645p 825p 1035p PM PM PM - 915p - - - PM 1130p - 150 - AM 540 740 600 730 AM
+| lv Cleveland (Un. Term.) | 1230p *410p *820p 540p 655p PM PM *830p *920p *930p - 935p - - - *1120p 1155p - 210 - *225 AM AM 620 755 *955
+| East Cleveland | 1239p 419p - 549p 704p . . 839p 929p - - 944p - - - - - - 219 - 234 . . 629 804 h1004
+| Willoughby | - c448p - - - . . - - - - - - - - - - - - - - [272] . - - -
+| Mentor | - c453p - - - . . - - - - - - - - - - - - - - AM . - - -
+| Painesville {+} | 119p 503p - 630p 747p . . - - - - - - - - - - - - - 316 *205 . - 844 -
+| Perry | - MM - - - . . - - - - - - - - - - - - - - - . - - -
+| Madison | - MM - - - . [284] - - - - - - - - - - - - - - - . - - -
+| Geneva {+} | - 525p - 648p - . PM - - - - - - - - - - - - - - - . - 900 -
+| Ashtabula {+} | 150p 547p - 700p 818p . *810p - - - - - - - - - - - - - 357 300 . - 918 -
+| Conneaut | 207p 605p - - - . 826p - - - - - - - - - - - - - 414 - . - 936 -
+| Springfield | - - - - - . - - - - - - - - - - - - - - - - . - - -
+| North Girard | UU 624p - - - . - - - - - - - - - - - - - - - - [38] - 955 -
+| Fairview | - - - - - . - - - - - - - - - - - - - - - - AM - - -
+| Erie {+ rail-auto} | 250p 700p - 748p 905p . 858p - - - - 1118p - - - - 136 - 354 - 510 350 *630 810 1015 1140
+| North East | 305p 720p - - - . - - - - - - - - - - - - - - - - - - 1030 -
+| Ripley | - c733p - - - . - - - - - - - - - - - - - - - - - - - -
+| Westfield {+} | 330p 746p - 825p 933p . 926p - - - - - - - - - - - - - 543 425 - 840 1050 1208p
+| Brocton | - - - - - . - - - - - - - - - - - - - - - - - - - -
+| Dunkirk {+} | 401p 815p - 850p 955p . 950p - - - - - - - - - - - - - 608 450 712 - 1108 -
+| Silver Creek | MM - - - - . - - - - - - - - - - - - - - - - - - MM -
+| Angola {+} | MM - - - - . - - - - - - - - - - - - - - - - - - - -
+| Derby | - - - - - . - - - - - - - - - - - - - - - - - - - -
+| Bay View | - - - - - . - - - - - - - - - - - - - - - - - - - -
+| Buffalo (E.T.) (Cent. Term.) {+ rail-auto} | 520p 925p 1115p 940p 1045p . 1040p - 1220 z1225 - 1245 - - - 215 305 - 520 415 715 600 805 945 1205p 110p
+| ^ ARR. | PM PM PM PM PM . PM PM AM AM PM AM PM PM PM AM AM PM AM AM AM AM AM AM PM PM
+
+[note] Additional Train-Leaves Toledo *2 00 a.m., arrives Cleveland ♮4 05 a.m.
+[table said] Toledo-Cleveland
+from: note
+cols: -
+*200 | lv Toledo
+♮405 | ar Cleveland
+[note] Column 608 ends at Elkhart (double rule under it). Columns 32 (at Toledo), 232 (at Cleveland), 280 and 626 (at Cleveland) end with a double rule.
+[note] Trains 244, 12, 284, 272 and 38 begin partway down the columns of 32, 608, 232, 280 and 626; their numbers stand in the column as [244] etc.

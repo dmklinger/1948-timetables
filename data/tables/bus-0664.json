@@ -1,0 +1,1983 @@
+{
+ "id": "bus-0664",
+ "mode": "bus",
+ "operator": "Overland Greyhound Lines",
+ "operator_detail": "Union Pacific Stages; Interstate Transit Lines; Chicago and North Western Stages",
+ "table": "664",
+ "title": "Boise-Nampa-Caldwell",
+ "effective": "1948-06-15",
+ "timezone": "Pacific",
+ "timezone_basis": "page heading \"Pacific Time\" on table 663; not printed on 664",
+ "source": {
+  "guide": "Official Motor Coach Guide",
+  "issue": "1948-07",
+  "file": "USA - Official Motor Coach Guide - 1948 July.pdf",
+  "pdf_page": 301,
+  "printed_page": "297"
+ },
+ "notes": [
+  "ExS = Daily except Sunday",
+  "□ = Daily except Saturdays, Sundays and Holidays",
+  "f = Flag stop"
+ ],
+ "warnings": [
+  "909: Meridian 120p is earlier than the previous stop; kept as printed",
+  "911: Meridian 240p is earlier than the previous stop; kept as printed",
+  "902: Cloverdale 825 is earlier than the previous stop; kept as printed"
+ ],
+ "trips": [
+  {
+   "number": "325",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "515",
+     "type": "depart",
+     "time": "05:15"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Meridian",
+     "printed": "535",
+     "time": "05:35"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "554",
+     "time": "05:54"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "613",
+     "type": "arrive",
+     "time": "06:13"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "901",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "640",
+     "type": "depart",
+     "time": "06:40"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "650",
+     "time": "06:50"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "655",
+     "time": "06:55"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "700",
+     "time": "07:00"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "715",
+     "time": "07:15"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "735",
+     "type": "arrive",
+     "time": "07:35"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "903",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "750",
+     "type": "depart",
+     "time": "07:50"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "800",
+     "time": "08:00"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "805",
+     "time": "08:05"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "810",
+     "time": "08:10"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "830",
+     "time": "08:30"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "850",
+     "type": "arrive",
+     "time": "08:50"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "303",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "855",
+     "type": "depart",
+     "time": "08:55"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Meridian",
+     "printed": "915",
+     "time": "09:15"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "934",
+     "time": "09:34"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "953",
+     "type": "arrive",
+     "time": "09:53"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "905",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "1000",
+     "type": "depart",
+     "time": "10:00"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "1010",
+     "time": "10:10"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "1015",
+     "time": "10:15"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "1020",
+     "time": "10:20"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "1040",
+     "time": "10:40"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "1100",
+     "type": "arrive",
+     "time": "11:00"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "907",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "1100",
+     "type": "depart",
+     "time": "11:00"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "1110",
+     "time": "11:10"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "1115",
+     "time": "11:15"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "1120",
+     "time": "11:20"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "1135",
+     "time": "11:35"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "1159",
+     "type": "arrive",
+     "time": "11:59"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "921",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "1205p",
+     "type": "depart",
+     "time": "12:05"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "1215p",
+     "time": "12:15"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "1220p",
+     "time": "12:20"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "1225p",
+     "time": "12:25"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "1245p",
+     "time": "12:45"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "105p",
+     "type": "arrive",
+     "time": "13:05"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "909",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "100p",
+     "type": "depart",
+     "time": "13:00"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "110p",
+     "time": "13:10"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "125p",
+     "time": "13:25"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "120p",
+     "time": "13:20"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "140p",
+     "time": "13:40"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "200p",
+     "type": "arrive",
+     "time": "14:00"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "911",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "230p",
+     "type": "depart",
+     "time": "14:30"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "240p",
+     "time": "14:40"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "245p",
+     "time": "14:45"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "240p",
+     "time": "14:40"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "310p",
+     "time": "15:10"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "330p",
+     "type": "arrive",
+     "time": "15:30"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "307",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "240p",
+     "type": "depart",
+     "time": "14:40"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Meridian",
+     "printed": "300p",
+     "time": "15:00"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "319p",
+     "time": "15:19"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "338p",
+     "type": "arrive",
+     "time": "15:38"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "923",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "330p",
+     "type": "depart",
+     "time": "15:30"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "340p",
+     "time": "15:40"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "345p",
+     "time": "15:45"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "350p",
+     "time": "15:50"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "410p",
+     "time": "16:10"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "430p",
+     "type": "arrive",
+     "time": "16:30"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "913",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "400p",
+     "type": "depart",
+     "time": "16:00"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "410p",
+     "time": "16:10"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "415p",
+     "time": "16:15"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "420p",
+     "time": "16:20"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "440p",
+     "time": "16:40"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "500p",
+     "type": "arrive",
+     "time": "17:00"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "941",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "505p",
+     "type": "depart",
+     "time": "17:05"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Meridian",
+     "printed": "525p",
+     "time": "17:25"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "545p",
+     "time": "17:45"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "605p",
+     "type": "arrive",
+     "time": "18:05"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "925",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "days_printed": "□",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "515p",
+     "type": "depart",
+     "time": "17:15"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "525p",
+     "time": "17:25"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "530p",
+     "time": "17:30"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "535p",
+     "time": "17:35"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "555p",
+     "time": "17:55"
+    }
+   ],
+   "connections": [],
+   "except_holidays": true
+  },
+  {
+   "number": "915",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "530p",
+     "type": "depart",
+     "time": "17:30"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "540p",
+     "time": "17:40"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "545p",
+     "time": "17:45"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "550p",
+     "time": "17:50"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "610p",
+     "time": "18:10"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "630p",
+     "type": "arrive",
+     "time": "18:30"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "917",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "605p",
+     "type": "depart",
+     "time": "18:05"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "615p",
+     "time": "18:15"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "620p",
+     "time": "18:20"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "625p",
+     "time": "18:25"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "645p",
+     "time": "18:45"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "705p",
+     "type": "arrive",
+     "time": "19:05"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "927",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "630p",
+     "type": "depart",
+     "time": "18:30"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "640p",
+     "time": "18:40"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "645p",
+     "time": "18:45"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "650p",
+     "time": "18:50"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "710p",
+     "time": "19:10"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "730p",
+     "type": "arrive",
+     "time": "19:30"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "919",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "845p",
+     "type": "depart",
+     "time": "20:45"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "855p",
+     "time": "20:55"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "900p",
+     "time": "21:00"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "905p",
+     "time": "21:05"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "925p",
+     "time": "21:25"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "945p",
+     "type": "arrive",
+     "time": "21:45"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "311",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "854p",
+     "type": "depart",
+     "time": "20:54"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Meridian",
+     "printed": "914p",
+     "time": "21:14"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "925p",
+     "time": "21:25"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "944p",
+     "type": "arrive",
+     "time": "21:44"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "321",
+   "title": "Boise-Nampa-Caldwell",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Boise, Idaho",
+     "printed": "135",
+     "type": "depart",
+     "time": "01:35"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Meridian",
+     "printed": "155",
+     "time": "01:55"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "214",
+     "time": "02:14"
+    },
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "233",
+     "type": "arrive",
+     "time": "02:33"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "314",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "532",
+     "type": "depart",
+     "time": "05:32"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "551",
+     "time": "05:51"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "610",
+     "time": "06:10"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "630",
+     "type": "arrive",
+     "time": "06:30"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "900",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "645",
+     "type": "depart",
+     "time": "06:45"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "700",
+     "time": "07:00"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "720",
+     "time": "07:20"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "725",
+     "time": "07:25"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "730",
+     "time": "07:30"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "745",
+     "type": "arrive",
+     "time": "07:45"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "902",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "745",
+     "type": "depart",
+     "time": "07:45"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "800",
+     "time": "08:00"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "920",
+     "time": "09:20"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "825",
+     "time": "08:25"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "830",
+     "time": "08:30"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "845",
+     "type": "arrive",
+     "time": "08:45"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "904",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "825",
+     "type": "depart",
+     "time": "08:25"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "840",
+     "time": "08:40"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "900",
+     "time": "09:00"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "905",
+     "time": "09:05"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "910",
+     "time": "09:10"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "925",
+     "type": "arrive",
+     "time": "09:25"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "920",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "1000",
+     "type": "depart",
+     "time": "10:00"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "1015",
+     "time": "10:15"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "1035",
+     "time": "10:35"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "1040",
+     "time": "10:40"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "1045",
+     "time": "10:45"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "1100",
+     "type": "arrive",
+     "time": "11:00"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "940",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "1015",
+     "type": "depart",
+     "time": "10:15"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "1033",
+     "time": "10:33"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "1052",
+     "time": "10:52"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "1115",
+     "type": "arrive",
+     "time": "11:15"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "320",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "1027",
+     "type": "depart",
+     "time": "10:27"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "1046",
+     "time": "10:46"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "1105",
+     "time": "11:05"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "1125",
+     "type": "arrive",
+     "time": "11:25"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "906",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "1130",
+     "type": "depart",
+     "time": "11:30"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "1145",
+     "time": "11:45"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "1205p",
+     "time": "12:05"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "1210p",
+     "time": "12:10"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "1215p",
+     "time": "12:15"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "1230p",
+     "type": "arrive",
+     "time": "12:30"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "922",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "1235p",
+     "type": "depart",
+     "time": "12:35"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "1250p",
+     "time": "12:50"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "110p",
+     "time": "13:10"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "115p",
+     "time": "13:15"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "120p",
+     "time": "13:20"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "135p",
+     "type": "arrive",
+     "time": "13:35"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "908",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "145p",
+     "type": "depart",
+     "time": "13:45"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "200p",
+     "time": "14:00"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "220p",
+     "time": "14:20"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "225p",
+     "time": "14:25"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "230p",
+     "time": "14:30"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "245p",
+     "type": "arrive",
+     "time": "14:45"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "910",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "245p",
+     "type": "depart",
+     "time": "14:45"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "300p",
+     "time": "15:00"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "320p",
+     "time": "15:20"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "325p",
+     "time": "15:25"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "330p",
+     "time": "15:30"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "345p",
+     "type": "arrive",
+     "time": "15:45"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "324",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "342p",
+     "type": "depart",
+     "time": "15:42"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "401p",
+     "time": "16:01"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "420p",
+     "time": "16:20"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "440p",
+     "type": "arrive",
+     "time": "16:40"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "912",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "355p",
+     "type": "depart",
+     "time": "15:55"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "410p",
+     "time": "16:10"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "430p",
+     "time": "16:30"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "435p",
+     "time": "16:35"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "440p",
+     "time": "16:40"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "455p",
+     "type": "arrive",
+     "time": "16:55"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "924",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "445p",
+     "type": "depart",
+     "time": "16:45"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "500p",
+     "time": "17:00"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "520p",
+     "time": "17:20"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "525p",
+     "time": "17:25"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "530p",
+     "time": "17:30"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "545p",
+     "type": "arrive",
+     "time": "17:45"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "914",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "515p",
+     "type": "depart",
+     "time": "17:15"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "530p",
+     "time": "17:30"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "550p",
+     "time": "17:50"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "555p",
+     "time": "17:55"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "600p",
+     "time": "18:00"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "615p",
+     "type": "arrive",
+     "time": "18:15"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "926",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "days_printed": "□",
+   "calls": [
+    {
+     "stop": "Nampa",
+     "printed": "600p",
+     "time": "18:00"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "620p",
+     "time": "18:20"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "625p",
+     "time": "18:25"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "630p",
+     "time": "18:30"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "645p",
+     "type": "arrive",
+     "time": "18:45"
+    }
+   ],
+   "connections": [],
+   "except_holidays": true
+  },
+  {
+   "number": "304",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "705p",
+     "type": "depart",
+     "time": "19:05"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "726p",
+     "time": "19:26"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "745p",
+     "time": "19:45"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "805p",
+     "type": "arrive",
+     "time": "20:05"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "916",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "730p",
+     "type": "depart",
+     "time": "19:30"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "745p",
+     "time": "19:45"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "805p",
+     "time": "20:05"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "810p",
+     "time": "20:10"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "815p",
+     "time": "20:15"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "830p",
+     "type": "arrive",
+     "time": "20:30"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "918",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "ExS",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "1000p",
+     "type": "depart",
+     "time": "22:00"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "1015p",
+     "time": "22:15"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "1035p",
+     "time": "22:35"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "1040p",
+     "time": "22:40"
+    },
+    {
+     "stop": "Cole School",
+     "printed": "1045p",
+     "time": "22:45"
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "1100p",
+     "type": "arrive",
+     "time": "23:00"
+    }
+   ],
+   "connections": []
+  },
+  {
+   "number": "306",
+   "title": "Caldwell-Nampa-Boise",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "days_printed": "Dly",
+   "calls": [
+    {
+     "stop": "Caldwell, Idaho",
+     "printed": "1102p",
+     "type": "depart",
+     "time": "23:02"
+    },
+    {
+     "stop": "Nampa",
+     "printed": "1121p",
+     "time": "23:21"
+    },
+    {
+     "stop": "Meridian",
+     "printed": "1140p",
+     "time": "23:40"
+    },
+    {
+     "stop": "Cloverdale",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Cole School",
+     "printed": "f",
+     "stop_type": "flag",
+     "time": null
+    },
+    {
+     "stop": "Boise, Idaho",
+     "printed": "1201",
+     "type": "arrive",
+     "time": "00:01",
+     "day_offset": 1
+    }
+   ],
+   "connections": []
+  }
+ ]
+}

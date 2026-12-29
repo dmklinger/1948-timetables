@@ -1,0 +1,169 @@
+# Trains that were read wrongly once, or went lost, and what the scan says. check.mjs (reported) looks each of them up.
+# page | number | first stop and time > last stop and time | mixed, motor, train or bus | what was wrong
+969 | 1 | Chicago, IL 21:00 > Williams, AZ 16:50 | train | The 9:00 PM from Chicago is No. 1
+966 | 14-4 | Ottawa, KS 17:52 > Chicago, IL 7:30 | motor | The train of the Santa Fe is No. 14
+893 | 98 | San Francisco, CA 8:15 > Los Angeles, CA 18:00 | train | The Morning Daylight, two of its columns
+893 | 98 | San Francisco, CA 7:00 > Los Angeles, CA 18:00 | train | The Morning Daylight, two of its columns
+893 | 0 | Salinas, CA 10:40 > Pacific Grove, CA 11:45 | bus | The column headed 98-Bus is a train as far as Salinas and a bus from there
+893 | 99 | Los Angeles, CA 8:15 > San Francisco, CA 18:50 | train | And back
+893 | 99 | San Jose, CA 17:03 > San Francisco, CA 18:00 | train | And back
+893 | 0 | Pacific Grove, CA 14:20 > Salinas, CA 15:20 | bus | And back
+971 | 118-181 | San Francisco, CA 10:30 > Phoenix, AZ 9:10 | train | One train with two numbers
+1002 | 303 | Marquette, IA 6:15 > Waukon, IA 8:15 | train | The mixed train to Waukon
+1082 | 139 | Grand Forks, ND 9:20 > Walhalla, ND 14:05 | train | The train to Walhalla
+1082 | 140 | Walhalla, ND 14:25 > Grand Forks, ND 19:05 | train | And back
+1211 | 1 | Russellville, AR 13:10 > Dardanelle, AR 13:39 | train | The train to Dardanelle
+1211 | 2 | Dardanelle, AR 12:15 > Russellville, AR 12:35 | train | And back
+936 | 1029 | Avoca, IA 11:05 > Carson, IA 12:35 | mixed | The mixed train to Carson
+936 | 1028 | Carson, IA 13:00 > Avoca, IA 14:35 | mixed | And back
+935 | 19 | Cedar Rapids, IA 1:10 > Sioux Falls, SD 11:10 | train | No. 19 whole from Chicago to Sioux Falls
+935 | 20-6 | Sioux Falls, SD 12:30 > Chicago, IL 6:15 | train | No. 20-6 from Spirit Lake
+935 | 20-6 | Spirit Lake, IA 15:14 > Estherville, IA 15:50 | train | No. 20-6 from Spirit Lake
+1023 | 1 | Chicago, IL 18:45 > Oelwein, IA 1:45 | train | No. 1 in the column of No. 26
+1023 | 1-23 | Chicago, IL 18:45 > Minneapolis, MN 8:35 | train | No. 1 in the column of No. 26
+1023 | 4 | Oelwein, IA 11:45 > Chicago, IL 19:45 | motor | Motor train of the Great Western
+1023 | 4 | Dubuque, IA 14:10 > Chicago, IL 19:45 | motor | Motor train of the Great Western
+1023 | 4 | Oelwein, IA 11:45 > Dubuque, IA 14:10 | motor | Motor train of the Great Western
+1102 | 3-139 | St. Paul, MN 21:10 > Minneapolis, MN 21:55 | train | From St. Paul
+1087 | 103 | Bend, OR 20:00 > Wishram, WA 3:00 | train | The Oregon Trunk
+1004 | 465 | Marion, SD 21:30 > Menno, SD 22:40 | mixed | The line of the Milwaukee Road
+1004 | 498 | Springfield, SD 9:00 > Tyndall, SD 9:50 | mixed | And back
+814 | 616 | Stillwater, MN 14:30 > Hudson, WI 15:00 | mixed | Hudson and Stillwater
+814 | 617 | Hudson, WI 13:40 > Stillwater, MN 14:10 | mixed | And back
+109 | 2220 | Marblehead, MA 16:53 > Boston, MA 17:36 | train | The branch to Marblehead
+389 | 816 | Aldene, NJ 7:53 > New York, NY 8:35 | train | A train of the week-days and not of Sunday
+376 | 571 | West Trenton, NJ 22:43 > Philadelphia, PA 23:40 | train | A Reading train
+323 | 479 | New York, NY 14:00 > Easton, MD 18:49 | train | The Oxford Branch, a column at the edge
+323 | 483 | New York, NY 5:25 > Oxford, MD 11:15 | train | And
+233 | 19 | Dresden, NY 10:00 > Penn Yan, NY 10:30 | mixed | The mixed train to Penn Yan
+233 | 20 | Penn Yan, NY 15:20 > Dresden, NY 15:45 | mixed | And back
+167 | 458 | Larrabee's Point, VT 9:25 > Leicester Junction, VT 10:25 | train | A train that had no number
+593 | 482 | Wilcox, FL 11:00 > Perry, FL 15:00 | mixed | The Seaboard
+819 | 22 | Norfolk, NE 14:30 > South Omaha, NE 18:16 | motor | The motor train to Omaha
+819 | 22 | Winner, SD 7:00 > Omaha, NE 18:30 | train | The motor train to Omaha
+778 | 39-5-39 | Chicago, IL 13:30 > Denver, CO 8:20 | train | The Exposition Flyer
+778 | 39-5-39 | Denver, CO 14:00 > San Francisco, CA 9:50 | train | The Exposition Flyer
+807 | 21-37 | Chicago, IL 20:10 > Marshalltown, IA 2:10 | train | A train with two numbers
+807 | 21-37 | Des Moines, IA 1:40 > Los Angeles, CA 8:15 | train | A train with two numbers
+190 | 22 | Chicago, IL 18:30 > Buffalo, NY 4:15 | train | Two of the New York Central
+212 | 282 | Youngstown, OH 12:05 > Ashtabula, OH 13:30 | train | The train that begins at Youngstown
+313 | 737 | New York, NY 17:50 > Bay Head Junction, NJ 19:41 | train | The Pennsylvania
+124 | 71-7 | Greenfield, MA 6:45 > New York, NY 11:33 | train | Beside No. 71
+196 | 9 | New York, NY 4:40 > Niagara Falls, NY 18:28 | train | No. 9 from New York
+927 | 507 | Minneapolis, MN 12:01 > Kansas City, MO 21:15 | train | The Twin Star Rocket
+927 | 507 | Kansas City, MO 21:40 > Houston, TX 13:15 | train | The Twin Star Rocket
+927 | 508 | Houston, TX 17:00 > Kansas City, MO 8:30 | train | And back
+927 | 508 | Kansas City, MO 9:00 > Minneapolis, MN 18:15 | train | And back
+1041 | 91 | Quincy, IL 9:00 > Rockport, IL 11:05 | mixed | The mixed train to Rockport
+1041 | 92 | Rockport, IL 11:30 > Quincy, IL 14:15 | mixed | And back
+1047 | 133 | Helvey, NE 13:25 > Fairmont, NE 15:20 | mixed | The mixed train from Helvey
+1101 | 736 | Rush City, MN 5:00 > Grantsburg, WI 5:40 | mixed | The mixed train to Grantsburg
+1133 | 351-352 | Belleville, ON 8:00 > Picton, ON 11:50 | mixed | The mixed train to Picton
+1143 | 195 | Jasper, AB 16:00 > Prince Rupert, BC 22:45 | train | The train to Prince Rupert
+1143 | 196 | Prince Rupert, BC 20:00 > Jasper, AB 6:00 | train | And back
+1173 | 403 | Simmie, SK 12:25 > Swift Current, SK 14:45 | mixed | The mixed train from Simmie
+1173 | 404 | Swift Current, SK 9:30 > Simmie, SK 11:40 | mixed | And out
+1176 | 435 | Wilkie, SK 9:40 > Lloydminster, SK 17:05 | mixed | The mixed train to Lloydminster
+1176 | 436 | Lloydminster, SK 8:00 > Wilkie, SK 16:15 | mixed | And back
+241 | 41 | Alpena, MI 10:30 > Cheboygan, MI 14:45 | mixed | The mixed train to Cheboygan
+241 | 51 | Posen, MI 12:30 > Rogers City, MI 13:15 | mixed | The branch to Rogers City
+241 | 52 | Rogers City, MI 14:00 > Posen, MI 14:50 | mixed | And back
+218 | 528 | Oneonta, NY 11:00 > New York, NY 19:30 | train | The train from Oneonta
+217 | 581 | Watertown, NY 6:45 > Carthage, NY 7:20 | train | The train to Carthage
+217 | 672 | Carthage, NY 11:23 > Watertown, NY 12:05 | train | And back
+447 | 560 | Bradford, PA 21:25 > Salamanca, NY 22:05 | train | The train to Salamanca
+892 | 940 | Fairbank, AZ 13:10 > Tombstone, AZ 13:40 | mixed | The mixed train to Tombstone
+682 | 9 | Albany, GA 4:10 > Americus, GA 5:05 | train | The Seminole northbound
+682 | 3-9 | Savannah, GA 22:30 > Birmingham, AL 11:25 | train | The Seminole northbound
+682 | 9 | Albany, GA 4:10 > Columbus, GA 7:50 | train | The Seminole northbound
+682 | 9 | Phenix City, AL 6:59 > Birmingham, AL 11:25 | train | The Seminole northbound
+682 | 10 | Americus, GA 23:59 > Albany, GA 0:55 | train | And southbound
+682 | 10-4 | Birmingham, AL 16:30 > Opelika, AL 19:58 | train | And southbound
+682 | 10-4 | Upatoi, GA 23:28 > Savannah, GA 8:15 | train | And southbound
+682 | 10 | Birmingham, AL 16:30 > Phenix City, AL 20:36 | train | And southbound
+682 | 10 | Columbus, GA 21:55 > Albany, GA 0:55 | train | And southbound
+1172 | 37 | Toronto, ON 17:40 > Chicago, IL 7:20 | train | And the part that is Canadian Pacific
+189 | 41 | Cleveland, OH 2:20 > St. Louis, MO 11:30 | train | The cars of No. 49
+189 | 41 | Buffalo, NY 22:55 > St. Louis, MO 11:30 | train | The cars of No. 49
+189 | 41 | New York, NY 14:30 > Albany, NY 17:10 | train | The cars of No. 49
+189 | 41 | Albany, NY 17:10 > Buffalo, NY 22:40 | train | The cars of No. 49
+635 | 3 | Jacksonville, FL 9:10 > Miami, FL 15:45 | train | The Havana Special
+635 | 5 | Jacksonville, FL 9:10 > Miami, FL 15:45 | train | Beside it
+282 | 33 | Indianapolis, IN 4:10 > St. Louis, MO 8:35 | train | 25-155-33, three trains one after the other
+154 | 1008 | Paterson, NJ 7:06 > New York, NY 7:57 | train | In the second block of the page
+893 | 75 | Los Angeles, CA 21:00 > Oakland, CA 9:40 | train | The train in the column headed 75-Bus
+893 | 75 | San Jose, CA 7:45 > San Francisco, CA 9:00 | train | The train in the column headed 75-Bus
+893 | 75-73 | Los Angeles, CA 21:00 > San Francisco, CA 9:50 | train | The train in the column headed 75-Bus
+876 | 0 | Salinas, CA 5:50 > Pacific Grove, CA 6:50 | bus | The column headed 75-Bus is a train as far as Salinas and a bus from there
+262 | 11 | St. Louis, MO 19:50 > Des Moines, IA 6:00 | train | The St. Louis train to Des Moines, whole
+265 | 51 | Toledo, OH 7:55 > Boat Landing 18:35 | train | A train of the Wabash cut at noon
+689 | 51 | Columbus, MS 15:00 > Greenville, MS 23:00 | train | A train of the Frisco cut in two
+1081 | 31 | Sandstone, MN 5:45 > Willmar, MN 10:45 | train | A train of the Great Northern cut in two
+1140 | 168 | London, ON 6:10 > Owen Sound, ON 13:45 | train | The number at the head of the column
+1143 | 9 | Winnipeg, MB 21:00 > Calgary, AB 8:20 | train | No. 9 of the Canadian National, whole
+1143 | 9 | Winnipeg, MB 21:00 > Canora, SK 9:24 | train | No. 9 of the Canadian National, whole
+198 | 57 | Toledo, OH 7:05 > Elkhart, IN 10:05 | train | A train of the New York Central cut in two
+187 | 47 | New York, NY 19:00 > Bay City, MI 12:15 | train | The Detroiter, not cut where its name crosses the line of numbers
+1164 | 7 | Calgary, AB 9:35 > Vancouver, BC 9:20 | train | From Montreal to Vancouver, not cut by a number of its neighbour
+553 | 55-53 | St. Louis, MO 22:40 > Montgomery, AL 19:35 | train | A train of the Louisville and Nashville, whole
+553 | 53 | St. Louis, MO 21:20 > Montgomery, AL 19:35 | train | A train of the Louisville and Nashville, whole
+620 | 9 | New York, NY 20:30 > Columbia, SC 13:10 | train | A train of the Seaboard, whole
+620 | 9 | New York, NY 20:30 > Columbia, SC 13:10 | train | A train of the Seaboard, whole
+620 | 45 | New York, NY 13:30 > Columbia, SC 3:35 | train | A train whose name crosses the line of numbers
+968 | 17 | Chicago, IL 19:00 > Los Angeles, CA 9:45 | train | The Super Chief, not cut at the 12:20 of Seligman
+195 | 100 | Framingham, MA 16:45 > Boston, MA 17:42 | train | A train whose number was given to its neighbour
+194 | 120 | Framingham, MA 8:05 > Boston, MA 9:00 | train | And one more
+201 | 921 | Pittsfield, MA 19:10 > Chatham, NY 19:55 | train | A train of Ohio with its own number
+807 | 4-14 | Los Angeles, CA 10:30 > Chicago, IL 19:30 | train | Two numbers with a hyphen
+153 | 1036 | Dover, NJ 13:35 > Kingsland, NJ 14:47 | train | The number stood far below the head
+190 | 626 | Toledo, OH 3:00 > Cleveland, OH 7:40 | train | The number stood far below the head
+108 | 106 | Haverhill, MA 5:15 > Boston, MA 6:34 | train | The number stood far below the head
+334 | 631 | Derry, PA 5:45 > Pittsburgh, PA 7:40 | train | The number stood far below the head
+334 | 639 | Derry, PA 13:42 > Pittsburgh, PA 15:25 | train | And one more
+412 | 27 | New York, NY 9:15 > Washington, DC 13:30 | train | The numbers had come from the neighbours
+412 | 1 | New York, NY 13:45 > Washington, DC 18:10 | train | And one more
+412 | 7 | New York, NY 18:50 > Washington, DC 23:15 | train | And the last
+412 | 28 | Washington, DC 15:45 > New York, NY 19:54 | train | And the other way
+378 | 409 | Philadelphia, PA 9:25 > Lansdale, PA 10:09 | train | Ends at Lansdale, the bus below it is no part of it
+156 | 36 | Washington, DC 18:30 > Philadelphia, PA 21:10 | train | Is not No. 301, which stands below it
+947 | 17 | Chicago, IL 19:00 > Kansas City, MO 2:15 | train | The numbers of the Santa Fe were one column off
+947 | 17 | La Junta, CO 9:02 > Pasadena, CA 9:12 | train | The numbers of the Santa Fe were one column off
+947 | 22 | Los Angeles, CA 14:30 > Williams, AZ 1:11 | train | And the other way
+947 | 22 | Williams, AZ 1:11 > La Junta, CO 14:40 | train | And the other way
+947 | 22 | La Junta, CO 14:45 > Chicago, IL 7:15 | train | And the other way
+927 | 15 | Minneapolis, MN 19:30 > Kansas City, MO 7:50 | train | Had lost its stops to an old correction
+927 | 43 | Chicago, IL 18:20 > Kansas City, MO 6:50 | train | And one more
+927 | 43 | Tucumcari, NM 23:50 > Los Angeles, CA 8:10 | train | And one more
+927 | 43-243 | Centralia, MO 2:43 > Belleville, KS 13:05 | train | And one more
+932 | 3 | Chicago, IL 22:15 > Hutchinson, KS 12:50 | train | The Golden State, on a page printed sideways that was read upside down
+932 | 40 | Hutchinson, KS 3:44 > Chicago, IL 19:45 | train | The Imperial there
+932 | 510 | Herington, KS 16:50 > Kansas City, MO 19:20 | train | The Texas Rocket there
+696 | 1 | St. Louis, MO 17:30 > San Antonio, TX 17:35 | train | The Texas Special in the short tables of the Frisco
+696 | 2 | San Antonio, TX 8:45 > St. Louis, MO 8:30 | train | And back
+747 | 11 | St. Louis, MO 16:00 > Hoisington, KS 2:07 | train | The Colorado Eagle
+747 | 11 | Hoisington, KS 1:15 > Denver, CO 9:25 | train | The Colorado Eagle
+752 | 612-512 | Lenora, KS 16:00 > St. Louis, MO 12:01 | train | A hyphen that had been lost
+1060 | 31 | Gladstone, MI 7:20 > Rhinelander, WI 15:00 | train | Ends at Rhinelander, rows of dots are no times
+1037 | 4 | Burlington, IA 5:05 > Chicago, IL 11:00 | train | Not cut by rows of dots
+781 | 15 | Denver, CO 19:30 > Pueblo, CO 22:50 | train | The train in the column headed 15-Bus
+781 | 0 | Salida, CO 4:05 > Delta, CO 9:25 | bus | The bus over Marshall Pass in the column headed 15-Bus: a black dot at every time
+781 | 0 | Delta, CO 9:25 > Somerset, CO 11:47 | bus | The bus over Marshall Pass in the column headed 15-Bus: a black dot at every time
+781 | 15 | Salt Lake City, UT 7:05 > Ogden, UT 8:50 | train | The train in the column headed 15-Bus
+138 | 907 | New York, NY 6:15 > Butler, NJ 8:48 | train | The Susquehanna from New York to Butler, cut in two at Rochelle Park
+138 | 929 | New York, NY 17:48 > Butler, NJ 19:35 | train | The same in the evening
+138 | 937 | New York, NY 22:15 > Butler, NJ 23:48 | train | And on Sundays
+223 | 222 | Croton-on-Hudson, NY 13:12 > New York, NY 14:31 | train | Cut in two at High Bridge
+223 | 160 | Peekskill, NY 18:25 > New York, NY 20:08 | train | The same
+1115 | 307 | Boston, MA 12:30 > Montreal, QC 21:30 | train | The Ambassador north
+1115 | 325-21 | Boston, MA 20:45 > Montreal, QC 9:00 | train | The New Englander north
+1115 | 65 | New York, NY 8:10 > Montreal, QC 19:10 | train | The Green Mountain Flyer north
+1115 | 51 | New York, NY 21:45 > Montreal, QC 8:05 | train | The Mount Royal north
+684 | 5 | Wadley, GA 14:10 > Louisville, GA 14:45 | train | Louisville is in Georgia here
+782 | 12 | Manitou Springs, CO 9:00 > Pikes Peak, CO 10:20 | train | The cog railway up Pikes Peak
+1175 | 13 | North Portal, SK 14:20 > Moose Jaw, SK 19:30 | train | The Canadian Pacific's part of the Soo-Dominion
+1175 | 14 | Moose Jaw, SK 8:20 > North Portal, SK 13:30 | train | And back
+1184 | 1 | St. John's, NL 17:00 > Port-aux-Basques, NL 19:30 | train | More than a day across Newfoundland is no mistake
+1184 | 2 | Port-aux-Basques, NL 19:00 > St. John's, NL 22:00 | train | And back
+780 | 15-115-215 | Denver, CO 19:30 > Durango, CO 16:05 | train | A slow train through the mountains is one train
+779 | 5-1 | Denver, CO 14:00 > Ogden, UT 8:50 | train | The Exposition Flyer by the Moffat Tunnel
+779 | 20 | Montrose, CO 18:00 > Denver, CO 7:20 | train | The night train from Montrose through the Moffat Tunnel

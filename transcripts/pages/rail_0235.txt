@@ -1,0 +1,131 @@
+format: 2
+page: rail_0235
+printed: 225
+kind: timetable
+company: New York Central System
+text: Pittsburgh & Lake Erie Railroad
+
+[signs]
+* = explained on following page
+† = explained on following page
+§ = explained on following page
+♯ = explained on following page
+■ = explained on following page
+▲ = explained on following page
++ = explained on following page
+c = explained on following page
+f = explained on following page
+h = explained on following page
+j = explained on following page
+k = explained on following page
+t = explained on following page
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For explanation of reference marks, see following page.
+
+[note] MISPRINT? Column 41 prints Kendall as f1200 in bold (PM) between 1158 p.m. and 1205 a.m.
+
+[table 172] Pittsburgh to Youngstown
+at: 0.09 0.16 0.96 0.53
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | 87 27 29 17 5 85 39 43 19 15 33 47 35 23 79 7 41
+note 39 = ■ (printed before the train number)
+note 19 = ■ (printed before the train number)
+note 47 = ■ (printed before the train number)
+note 35 = ■ (printed before the train number)
+| ^ (Eastern time.) | AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM
+| 0 Pittsburgh {+ rail-auto} lve | *1240 †645 §735 *815 *1030 *1215p k1220p †350p §355p †425p *500p ♯525p †530p *600p *900p *1130p *1135p
+| 3.5 McKee's Rocks | - 655 741 - - - 1226p 357p 401p 431p - - 535p - - - 1142p
+| 8.9 Groveton | - 704 748 - - - - - - 439p - - f543p - - - f1150p
+| 10.0 Montour Junction | - 706 750 - - - - - - 441p - - 545p - - - 1153p
+| 10.6 Coraopolis {+} | - 712 754 830 1044 1229p 1235p 407p 409p 444p h513p - 548p 615p 914p 1144p 1158p
+| 11.7 Kendall | - f715 f757 - - - - - - f447p - - - - - - f1200p
+| 12.7 Stoop's Ferry | - f717 f759 - - - - - - - - - f551p - - - -
+| 14.7 Glenwillard | - 721 802 - - - - - - 452p - - 554p - - - 1205
+| 15.3 Anderson Road | - f724 f804 - - - - - - f454p - - f555p - - - -
+| 16.2 South Heights | - 727 806 - - - - - - 456p - - f557p - - - -
+| 18.1 West Economy | - 732 808 - - - - 418p 418p f458p - - - - - - 1211
+| 19.1 Aliquippa {+} | - 740 813 841 1055 1239p 1245p 425p 424p 504p - 548p 603p 625p 923p 1153p 1217
+| 20.3 West Aliquippa | - 745 816 - - - - 428p 427p 507p - - 606p - - - 1221
+| 23.4 Colona | - f749 f818 - - - - 433p 432p f512p - - - - - - f1225
+| 24.5 Monaca {+} | - 802 821 - - - 1251p 439p 435p 515p - 554p 612p - - - 1228
+| 25.8 Beaver (Rochester) {+} | - 808 825 849 1103 1248p 1254p 443p 438p 518p h530p 557p 615p 635p 931p 1202 1232
+| 27.9 Fallston | - 813 830 - - - 1259p 448p 443p 523p - 603p f619p - - - 1237
+| 29.2 B. Falls (New Brighton) {+} | - 817 834 855 1109 1254p 102p 452p 447p 527p t535p 607p 623p 642p 936p 1207 1241
+| 29.9 Beaver Falls (11th St.) {+} | - 824 837 - - - 105p 455p 450p 530p - 610p 626p - - - 1244
+| 31.2 College | - 830 845 - - - 110p 459p 455p 535p - 615p 630p - - - 1250
+| 40.8 Wampum {+} arr | - AM AM 910 1123 108p PM 513p PM PM - PM PM 656p 950p 1221 AM
+---
+| 45.7 arr Ellwood City (Bus) {+} | . . . 926 1139 134p . 529p . . . . . 712p 1004p 1237 .
+| lve Ellwood City (Bus) {+} | . . . *854 *1107 *1252p . †457p . . . . . *640p *934p *1205 .
+---
+| 40.8 lve Wampum {+} | - . . 910 1123 108p . 513p . . - . . 656p 950p 1221 .
+| 42.2 Newport | - . . - - - . - . . - . . - - - .
+| 44.6 West Pittsburgh | - . . - - - . - . . - . . - - - .
+| 47.3 New Castle {+} arr | - . . 921 1136 118p . 525p . . 559p . . 706p 959p 1239 .
+---
+| 50.2 arr New Castle (Wash. Street.) (Bus) {▲} | . . . 936 1151 133p . 540p . . 614p . . 721p 1014p 1254 .
+| lve New Castle (Wash. Street.) (Bus) {▲} | . . . *906 *1121 *1255p . †510p . . *544p . . *651p *944p *1224 .
+---
+| 47.3 lve New Castle {+} | - . . 921 1136 118p . 525p . . 559p . . 706p 959p 1239 .
+| 51.9 Edenburg | - . . - - - . - . . - . . - - - .
+| 57.2 Lowellville | - . . - - - . - . . - . . - - - .
+| 60.3 Struthers | - . . - - - . - . . - . . - - - .
+| 64.2 New York Central Sta. {+} | - . . - 1159 - . - . . 625p . . - - 115 .
+| 64.9 Youngstown {+ rail-auto} | 155 . . 951 AM 150p . 600p . . PM . . 740p 1030p AM .
+| ^ [ARRIVE | AM . . AM . PM . PM . . . . . PM PM . .
+
+[table 172] Youngstown to Pittsburgh
+at: 0.09 0.55 0.96 0.93
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | 4 8 88 46 38 36 16 24 10 12 26 30 86 34
+note 4 = ■ (printed before the train number)
+note 8 = ■ (printed before the train number)
+note 46 = ■ (printed before the train number)
+note 36 = ■ (printed before the train number)
+note 12 = ■ (printed before the train number)
+| ^ (Eastern time.) STATIONS. | . . AM . . . AM AM . . PM PM PM .
+| 0 Youngstown lve | . . *615 . AM . *800 *940 PM . *240p †400p *735p PM
+| 0.7 New York Central Sta. | . . - . *637 . - - *1245p . - - - *945p
+| 4.6 Struthers | . . - . - . - - - . - - - -
+| 7.7 Lowellville | . . - . - . - - - . - - - -
+| 13.0 Edenburg | . . - . - . - - - . - - - -
+| 17.6 New Castle arr | . . 645 . 706 . 826 1006 110p . 306p 425p 800p 1012p
+---
+| 20.7 arr New Castle (Wash. Street.) (Bus) {▲} | . . 721 . 721 . 841 1021 133p . 321p 440p 815p 1042p
+| lve New Castle (Wash. Street.) (Bus) {▲} | . . *630 . *630 . *811 *951 *1255p . *251p †410p *745p *944p
+---
+| 17.6 New Castle lve | . . 645 . 706 . 826 1006 110p . 306p 425p 800p 1012p
+| 20.3 West Pittsburgh lve | . . - . - . j - - . - f429p - -
+| 22.7 Newport | . . - . - . - - - . - - - -
+| 24.1 Wampum arr | . . 653 . 714 . 836 1013 118p . 313p 433p 807p 1019p
+---
+| 29.0 arr Ellwood City (Bus) | . . 730 . 730 . 852 1029 134p . 329p 449p 823p 1053p
+| lve Ellwood City (Bus) | . . *637 . *637 . *820 *957 *1252p . *257p †417p *751p *1005p
+---
+| 24.1 Wampum lve | AM AM 653 AM 714 AM 836 1013 118p PM 313p 433p 807p 1019p
+| 33.7 College lve | †545 *635 - †720 - †732 - - - *250p - 445p - -
+| 35.0 Beaver Falls (11th St.) | 548 638 - 723 - 735 - - - 253p - 453p - -
+| 35.7 B. Falls (New Brighton) | 551 641 c707 726 c730 738 849 1028 132p 256p 328p 456p 823p 1033p
+| 37.0 Fallston | f554 644 - 729 - 741 - - - 259p - 459p - -
+| 39.1 Beaver (Rochester) | 559 650 c713 734 c737 746 854 1035 138p 304p 334p 504p 829p 1039p
+| 40.4 Monaca | 603 654 - 737 - 749 857 - - 308p - 510p - -
+| 41.5 Colona | f605 f656 - - - 752 - - - 310p - - - -
+| 44.6 West Aliquippa | 610 701 - - - 756 902 - - 315p - f517p - -
+| 45.8 Aliquippa | 613 704 c723 743 c747 759 905 1045 147p 318p 343p 523p 838p 1048p
+| 46.8 West Economy | f616 707 - - - - - - - 321p - - - -
+| 48.7 South Heights | f618 f709 - - - - - - - - - - - -
+| 49.6 Anderson Road | - f711 - - - - - - - - - - - -
+| 50.2 Glenwillard | 621 f713 - - - - - - - - - - - -
+| 52.2 Stoop's Ferry | - f716 - - - - - - - - - - - -
+| 53.2 Kendall | f625 f718 - - - - - - - - - - - -
+| 54.3 Coraopolis | 628 722 c735 754 c759 810 916 1057 158p 331p 353p 538p 849p 1059p
+| 54.9 Montour Junction | 631 725 - - - 813 919 - - - - - - -
+| 56.0 Groveton | f634 f728 - - - 816 f922 - - - - 541p - -
+| 61.4 McKee's Rocks | 643 736 - - - 823 930 - - 341p - 552p - -
+| 64.9 Pittsburgh | 650 745 750 810 815 830 940 1115 215p 350p 410p 605p 905p 1115p
+| ^ [ARRIVE | AM AM AM AM AM AM AM AM PM PM PM PM PM PM

@@ -1,0 +1,1477 @@
+{
+ "id": "rail-mec-005",
+ "mode": "train",
+ "operator": "Maine Central Railroad",
+ "operator_detail": null,
+ "table": "5",
+ "title": "Portland-Brunswick-Bath and Rockland",
+ "effective": "1947-09-28",
+ "timezone": "Eastern",
+ "timezone_basis": "page legend \"Eastern Standard time\"",
+ "source": {
+  "guide": "Official Guide of the Railways",
+  "issue": "1948-04",
+  "file": "USA - Official Guide to the Railways - 1948 April.pdf",
+  "pdf_page": 100,
+  "printed_page": "90"
+ },
+ "notes": [
+  "* Daily; † Daily except Sunday; ‡ Daily except Saturday; ¶ Daily except Monday; § Sunday only; h Saturday only; ♮ Monday only",
+  "f = Stops on signal; e = Stops to leave passengers"
+ ],
+ "warnings": [],
+ "trips": [
+  {
+   "number": "701-775",
+   "title": "Portland-Brunswick-Bath and Rockland",
+   "days": [
+    "sun"
+   ],
+   "days_printed": "§",
+   "calls": [
+    {
+     "stop": "Portland",
+     "printed": "§815",
+     "type": "depart",
+     "miles": 0.0,
+     "time": "08:15"
+    },
+    {
+     "stop": "Yarmouth Junction",
+     "printed": "f835",
+     "miles": 13.5,
+     "stop_type": "flag",
+     "time": "08:35"
+    },
+    {
+     "stop": "Freeport",
+     "printed": "843",
+     "miles": 19.1,
+     "time": "08:43"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "855",
+     "type": "arrive",
+     "miles": 27.6,
+     "time": "08:55"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "907",
+     "type": "depart",
+     "miles": 27.6,
+     "time": "09:07"
+    },
+    {
+     "stop": "Bath",
+     "printed": "924",
+     "miles": 36.3,
+     "time": "09:24"
+    },
+    {
+     "stop": "Wiscasset",
+     "printed": "947",
+     "miles": 47.8,
+     "time": "09:47"
+    },
+    {
+     "stop": "Newcastle",
+     "printed": "1000",
+     "miles": 54.8,
+     "time": "10:00"
+    },
+    {
+     "stop": "Damariscotta Mills",
+     "printed": "f1004",
+     "miles": 56.7,
+     "stop_type": "flag",
+     "time": "10:04"
+    },
+    {
+     "stop": "Nobleboro",
+     "printed": "f1009",
+     "miles": 59.4,
+     "stop_type": "flag",
+     "time": "10:09"
+    },
+    {
+     "stop": "Winslows Mills",
+     "printed": "f1018",
+     "miles": 64.6,
+     "stop_type": "flag",
+     "time": "10:18"
+    },
+    {
+     "stop": "Waldoboro",
+     "printed": "1022",
+     "miles": 66.2,
+     "time": "10:22"
+    },
+    {
+     "stop": "Warren",
+     "printed": "f1034",
+     "miles": 73.0,
+     "stop_type": "flag",
+     "time": "10:34"
+    },
+    {
+     "stop": "Thomaston",
+     "printed": "1048",
+     "miles": 80.1,
+     "time": "10:48"
+    },
+    {
+     "stop": "Rockland",
+     "printed": "1058",
+     "type": "arrive",
+     "miles": 84.3,
+     "time": "10:58"
+    }
+   ],
+   "connections": [
+    {
+     "name": "New York-Portland via Worcester",
+     "operator": "connecting service; operator not printed in table",
+     "days_printed": "h",
+     "days": [
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "New York",
+       "printed": "h1000p",
+       "type": "depart",
+       "time": "22:00"
+      },
+      {
+       "stop": "Portland",
+       "printed": "§745",
+       "type": "arrive",
+       "time": "07:45",
+       "day_offset": 1
+      }
+     ]
+    },
+    {
+     "name": "Brunswick-Lewiston bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "1220p",
+       "type": "arrive",
+       "time": "12:20"
+      }
+     ]
+    },
+    {
+     "name": "Lewiston-Brunswick bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": "§",
+     "days": [
+      "sun"
+     ],
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "§630",
+       "type": "depart",
+       "time": "06:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "59",
+   "title": "Portland-Brunswick-Bath and Rockland",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "†",
+   "calls": [
+    {
+     "stop": "Portland",
+     "printed": "†647p",
+     "type": "depart",
+     "miles": 0.0,
+     "time": "18:47"
+    },
+    {
+     "stop": "Yarmouth Junction",
+     "printed": "708p",
+     "miles": 13.5,
+     "time": "19:08"
+    },
+    {
+     "stop": "Freeport",
+     "printed": "718p",
+     "miles": 19.1,
+     "time": "19:18"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "730p",
+     "type": "arrive",
+     "miles": 27.6,
+     "time": "19:30"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "735p",
+     "type": "depart",
+     "miles": 27.6,
+     "time": "19:35"
+    },
+    {
+     "stop": "Bath",
+     "printed": "751p",
+     "miles": 36.3,
+     "time": "19:51"
+    },
+    {
+     "stop": "Wiscasset",
+     "printed": "811p",
+     "miles": 47.8,
+     "time": "20:11"
+    },
+    {
+     "stop": "Newcastle",
+     "printed": "824p",
+     "miles": 54.8,
+     "time": "20:24"
+    },
+    {
+     "stop": "Damariscotta Mills",
+     "printed": "f828p",
+     "miles": 56.7,
+     "stop_type": "flag",
+     "time": "20:28"
+    },
+    {
+     "stop": "Waldoboro",
+     "printed": "f843p",
+     "miles": 66.2,
+     "stop_type": "flag",
+     "time": "20:43"
+    },
+    {
+     "stop": "Warren",
+     "printed": "e855p",
+     "miles": 73.0,
+     "stop_type": "discharge_only",
+     "time": "20:55"
+    },
+    {
+     "stop": "Thomaston",
+     "printed": "e908p",
+     "miles": 80.1,
+     "stop_type": "discharge_only",
+     "time": "21:08"
+    },
+    {
+     "stop": "Rockland",
+     "printed": "917p",
+     "type": "arrive",
+     "miles": 84.3,
+     "time": "21:17"
+    }
+   ],
+   "connections": [
+    {
+     "name": "Boston-Portland",
+     "operator": "Boston & Maine",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Boston",
+       "printed": "†430p",
+       "type": "depart",
+       "miles": 0.0,
+       "time": "16:30"
+      },
+      {
+       "stop": "Portland",
+       "printed": "632p",
+       "type": "arrive",
+       "miles": 114.7,
+       "time": "18:32"
+      }
+     ]
+    },
+    {
+     "name": "Brunswick-Lewiston bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "840p",
+       "type": "arrive",
+       "time": "20:40"
+      }
+     ]
+    },
+    {
+     "name": "Lewiston-Brunswick bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "†545p",
+       "type": "depart",
+       "time": "17:45"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "57",
+   "title": "Portland-Brunswick-Bath and Rockland",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "†",
+   "calls": [
+    {
+     "stop": "Portland",
+     "printed": "†1204p",
+     "type": "depart",
+     "miles": 0.0,
+     "time": "12:04"
+    },
+    {
+     "stop": "Woodfords",
+     "printed": "1208p",
+     "miles": 1.6,
+     "time": "12:08"
+    },
+    {
+     "stop": "Yarmouth Junction",
+     "printed": "1226p",
+     "miles": 13.5,
+     "time": "12:26"
+    },
+    {
+     "stop": "Freeport",
+     "printed": "1235p",
+     "miles": 19.1,
+     "time": "12:35"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "1247p",
+     "type": "arrive",
+     "miles": 27.6,
+     "time": "12:47"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "1252p",
+     "type": "depart",
+     "miles": 27.6,
+     "time": "12:52"
+    },
+    {
+     "stop": "Bath",
+     "printed": "110p",
+     "miles": 36.3,
+     "time": "13:10"
+    },
+    {
+     "stop": "Wiscasset",
+     "printed": "130p",
+     "miles": 47.8,
+     "time": "13:30"
+    },
+    {
+     "stop": "Newcastle",
+     "printed": "143p",
+     "miles": 54.8,
+     "time": "13:43"
+    },
+    {
+     "stop": "Winslows Mills",
+     "printed": "f158p",
+     "miles": 64.6,
+     "stop_type": "flag",
+     "time": "13:58"
+    },
+    {
+     "stop": "Waldoboro",
+     "printed": "203p",
+     "miles": 66.2,
+     "time": "14:03"
+    },
+    {
+     "stop": "Warren",
+     "printed": "f213p",
+     "miles": 73.0,
+     "stop_type": "flag",
+     "time": "14:13"
+    },
+    {
+     "stop": "Thomaston",
+     "printed": "229p",
+     "miles": 80.1,
+     "time": "14:29"
+    },
+    {
+     "stop": "Rockland",
+     "printed": "239p",
+     "type": "arrive",
+     "miles": 84.3,
+     "time": "14:39"
+    }
+   ],
+   "connections": [
+    {
+     "name": "Boston-Portland",
+     "operator": "Boston & Maine",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Boston",
+       "printed": "†945",
+       "type": "depart",
+       "miles": 0.0,
+       "time": "09:45"
+      },
+      {
+       "stop": "Portland",
+       "printed": "1145",
+       "type": "arrive",
+       "miles": 114.7,
+       "time": "11:45"
+      }
+     ]
+    },
+    {
+     "name": "Brunswick-Lewiston bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "230p",
+       "type": "arrive",
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "name": "Lewiston-Brunswick bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "†1130",
+       "type": "depart",
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "1-55",
+   "title": "Portland-Brunswick-Bath and Rockland",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "†",
+   "calls": [
+    {
+     "stop": "Portland",
+     "printed": "†720",
+     "type": "depart",
+     "miles": 0.0,
+     "time": "07:20"
+    },
+    {
+     "stop": "Woodfords",
+     "printed": "724",
+     "miles": 1.6,
+     "time": "07:24"
+    },
+    {
+     "stop": "Cumberland Center",
+     "printed": "740",
+     "miles": 9.5,
+     "time": "07:40"
+    },
+    {
+     "stop": "Yarmouth Junction",
+     "printed": "749",
+     "miles": 13.5,
+     "time": "07:49"
+    },
+    {
+     "stop": "Freeport",
+     "printed": "801",
+     "miles": 19.1,
+     "time": "08:01"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "813",
+     "type": "arrive",
+     "miles": 27.6,
+     "time": "08:13"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "825",
+     "type": "depart",
+     "miles": 27.6,
+     "time": "08:25"
+    },
+    {
+     "stop": "Bath",
+     "printed": "858",
+     "miles": 36.3,
+     "time": "08:58"
+    },
+    {
+     "stop": "Woolwich",
+     "printed": "902",
+     "miles": 37.1,
+     "time": "09:02"
+    },
+    {
+     "stop": "Wiscasset",
+     "printed": "935",
+     "miles": 47.8,
+     "time": "09:35"
+    },
+    {
+     "stop": "Newcastle",
+     "printed": "951",
+     "miles": 54.8,
+     "time": "09:51"
+    },
+    {
+     "stop": "Damariscotta Mills",
+     "printed": "956",
+     "miles": 56.7,
+     "time": "09:56"
+    },
+    {
+     "stop": "Nobleboro",
+     "printed": "f1001",
+     "miles": 59.4,
+     "stop_type": "flag",
+     "time": "10:01"
+    },
+    {
+     "stop": "Winslows Mills",
+     "printed": "1010",
+     "miles": 64.6,
+     "time": "10:10"
+    },
+    {
+     "stop": "Waldoboro",
+     "printed": "1017",
+     "miles": 66.2,
+     "time": "10:17"
+    },
+    {
+     "stop": "Warren",
+     "printed": "1030",
+     "miles": 73.0,
+     "time": "10:30"
+    },
+    {
+     "stop": "Thomaston",
+     "printed": "1045",
+     "miles": 80.1,
+     "time": "10:45"
+    },
+    {
+     "stop": "Rockland",
+     "printed": "1055",
+     "type": "arrive",
+     "miles": 84.3,
+     "time": "10:55"
+    }
+   ],
+   "connections": [
+    {
+     "name": "New York-Portland via Worcester",
+     "operator": "connecting service; operator not printed in table",
+     "days_printed": "‡",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sun"
+     ],
+     "calls": [
+      {
+       "stop": "New York",
+       "printed": "‡900p",
+       "type": "depart",
+       "time": "21:00"
+      },
+      {
+       "stop": "Portland",
+       "printed": "†650",
+       "type": "arrive",
+       "time": "06:50",
+       "day_offset": 1
+      }
+     ]
+    },
+    {
+     "name": "Boston-Portland",
+     "operator": "Boston & Maine",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Boston",
+       "printed": "†230",
+       "type": "depart",
+       "miles": 0.0,
+       "time": "02:30"
+      },
+      {
+       "stop": "Portland",
+       "printed": "632",
+       "type": "arrive",
+       "miles": 114.7,
+       "time": "06:32"
+      }
+     ]
+    },
+    {
+     "name": "Brunswick-Lewiston bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "915",
+       "type": "arrive",
+       "time": "09:15"
+      }
+     ]
+    },
+    {
+     "name": "Lewiston-Brunswick bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "†630",
+       "type": "depart",
+       "time": "06:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "52",
+   "title": "Portland-Brunswick-Bath and Rockland",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "†",
+   "calls": [
+    {
+     "stop": "Rockland",
+     "printed": "†755",
+     "type": "depart",
+     "miles": 84.3,
+     "time": "07:55"
+    },
+    {
+     "stop": "Thomaston",
+     "printed": "805",
+     "miles": 80.1,
+     "time": "08:05"
+    },
+    {
+     "stop": "Warren",
+     "printed": "819",
+     "miles": 73.0,
+     "time": "08:19"
+    },
+    {
+     "stop": "Waldoboro",
+     "printed": "832",
+     "miles": 66.2,
+     "time": "08:32"
+    },
+    {
+     "stop": "Winslows Mills",
+     "printed": "836",
+     "miles": 64.6,
+     "time": "08:36"
+    },
+    {
+     "stop": "Nobleboro",
+     "printed": "f845",
+     "miles": 59.4,
+     "stop_type": "flag",
+     "time": "08:45"
+    },
+    {
+     "stop": "Damariscotta Mills",
+     "printed": "851",
+     "miles": 56.7,
+     "time": "08:51"
+    },
+    {
+     "stop": "Newcastle",
+     "printed": "858",
+     "miles": 54.8,
+     "time": "08:58"
+    },
+    {
+     "stop": "Wiscasset",
+     "printed": "913",
+     "miles": 47.8,
+     "time": "09:13"
+    },
+    {
+     "stop": "Woolwich",
+     "printed": "f931",
+     "miles": 37.1,
+     "stop_type": "flag",
+     "time": "09:31"
+    },
+    {
+     "stop": "Bath",
+     "printed": "938",
+     "miles": 36.3,
+     "time": "09:38"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "955",
+     "type": "arrive",
+     "miles": 27.6,
+     "time": "09:55"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "1000",
+     "type": "depart",
+     "miles": 27.6,
+     "time": "10:00"
+    },
+    {
+     "stop": "Freeport",
+     "printed": "1016",
+     "miles": 19.1,
+     "time": "10:16"
+    },
+    {
+     "stop": "Yarmouth Junction",
+     "printed": "1026",
+     "miles": 13.5,
+     "time": "10:26"
+    },
+    {
+     "stop": "Portland",
+     "printed": "1050",
+     "type": "arrive",
+     "miles": 0.0,
+     "time": "10:50"
+    }
+   ],
+   "connections": [
+    {
+     "name": "Portland-Boston",
+     "operator": "Boston & Maine",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Portland",
+       "printed": "1110",
+       "type": "depart",
+       "miles": 114.7,
+       "time": "11:10"
+      },
+      {
+       "stop": "Boston",
+       "printed": "110p",
+       "type": "arrive",
+       "miles": 0.0,
+       "time": "13:10"
+      }
+     ]
+    },
+    {
+     "name": "Lewiston-Brunswick bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "†630",
+       "type": "depart",
+       "time": "06:30"
+      }
+     ]
+    },
+    {
+     "name": "Brunswick-Lewiston bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "1220p",
+       "type": "arrive",
+       "time": "12:20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "54",
+   "title": "Portland-Brunswick-Bath and Rockland",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "†",
+   "calls": [
+    {
+     "stop": "Rockland",
+     "printed": "†220p",
+     "type": "depart",
+     "miles": 84.3,
+     "time": "14:20"
+    },
+    {
+     "stop": "Thomaston",
+     "printed": "235p",
+     "miles": 80.1,
+     "time": "14:35"
+    },
+    {
+     "stop": "Waldoboro",
+     "printed": "303p",
+     "miles": 66.2,
+     "time": "15:03"
+    },
+    {
+     "stop": "Newcastle",
+     "printed": "323p",
+     "miles": 54.8,
+     "time": "15:23"
+    },
+    {
+     "stop": "Wiscasset",
+     "printed": "339p",
+     "miles": 47.8,
+     "time": "15:39"
+    },
+    {
+     "stop": "Bath",
+     "printed": "401p",
+     "miles": 36.3,
+     "time": "16:01"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "417p",
+     "type": "arrive",
+     "miles": 27.6,
+     "time": "16:17"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "427p",
+     "type": "depart",
+     "miles": 27.6,
+     "time": "16:27"
+    },
+    {
+     "stop": "Freeport",
+     "printed": "443p",
+     "miles": 19.1,
+     "time": "16:43"
+    },
+    {
+     "stop": "Yarmouth Junction",
+     "printed": "453p",
+     "miles": 13.5,
+     "time": "16:53"
+    },
+    {
+     "stop": "Woodfords",
+     "printed": "e508p",
+     "miles": 1.6,
+     "stop_type": "discharge_only",
+     "time": "17:08"
+    },
+    {
+     "stop": "Portland",
+     "printed": "513p",
+     "type": "arrive",
+     "miles": 0.0,
+     "time": "17:13"
+    }
+   ],
+   "connections": [
+    {
+     "name": "Portland-New York via Worcester",
+     "operator": "connecting service; operator not printed in table",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Portland",
+       "printed": "†930p",
+       "type": "depart",
+       "time": "21:30"
+      },
+      {
+       "stop": "New York",
+       "printed": "¶730",
+       "type": "arrive",
+       "time": "07:30",
+       "day_offset": 1
+      }
+     ]
+    },
+    {
+     "name": "Portland-Boston",
+     "operator": "Boston & Maine",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Portland",
+       "printed": "520p",
+       "type": "depart",
+       "miles": 114.7,
+       "time": "17:20"
+      },
+      {
+       "stop": "Boston",
+       "printed": "720p",
+       "type": "arrive",
+       "miles": 0.0,
+       "time": "19:20"
+      }
+     ]
+    },
+    {
+     "name": "Lewiston-Brunswick bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "†100p",
+       "type": "depart",
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "name": "Brunswick-Lewiston bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "655p",
+       "type": "arrive",
+       "time": "18:55"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "56-48",
+   "title": "Portland-Brunswick-Bath and Rockland",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "days_printed": "†",
+   "calls": [
+    {
+     "stop": "Rockland",
+     "printed": "†410p",
+     "type": "depart",
+     "miles": 84.3,
+     "time": "16:10"
+    },
+    {
+     "stop": "Thomaston",
+     "printed": "420p",
+     "miles": 80.1,
+     "time": "16:20"
+    },
+    {
+     "stop": "Warren",
+     "printed": "433p",
+     "miles": 73.0,
+     "time": "16:33"
+    },
+    {
+     "stop": "Waldoboro",
+     "printed": "445p",
+     "miles": 66.2,
+     "time": "16:45"
+    },
+    {
+     "stop": "Winslows Mills",
+     "printed": "f448p",
+     "miles": 64.6,
+     "stop_type": "flag",
+     "time": "16:48"
+    },
+    {
+     "stop": "Damariscotta Mills",
+     "printed": "f503p",
+     "miles": 56.7,
+     "stop_type": "flag",
+     "time": "17:03"
+    },
+    {
+     "stop": "Newcastle",
+     "printed": "509p",
+     "miles": 54.8,
+     "time": "17:09"
+    },
+    {
+     "stop": "Wiscasset",
+     "printed": "523p",
+     "miles": 47.8,
+     "time": "17:23"
+    },
+    {
+     "stop": "Bath",
+     "printed": "547p",
+     "miles": 36.3,
+     "time": "17:47"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "605p",
+     "type": "arrive",
+     "miles": 27.6,
+     "time": "18:05"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "625p",
+     "type": "depart",
+     "miles": 27.6,
+     "time": "18:25"
+    },
+    {
+     "stop": "Freeport",
+     "printed": "650p",
+     "miles": 19.1,
+     "time": "18:50"
+    },
+    {
+     "stop": "Yarmouth Junction",
+     "printed": "f658p",
+     "miles": 13.5,
+     "stop_type": "flag",
+     "time": "18:58"
+    },
+    {
+     "stop": "Woodfords",
+     "printed": "e718p",
+     "miles": 1.6,
+     "stop_type": "discharge_only",
+     "time": "19:18"
+    },
+    {
+     "stop": "Portland",
+     "printed": "725p",
+     "type": "arrive",
+     "miles": 0.0,
+     "time": "19:25"
+    }
+   ],
+   "connections": [
+    {
+     "name": "Portland-New York via Worcester",
+     "operator": "connecting service; operator not printed in table",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Portland",
+       "printed": "†930p",
+       "type": "depart",
+       "time": "21:30"
+      },
+      {
+       "stop": "New York",
+       "printed": "¶730",
+       "type": "arrive",
+       "time": "07:30",
+       "day_offset": 1
+      }
+     ]
+    },
+    {
+     "name": "Portland-Boston",
+     "operator": "Boston & Maine",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Portland",
+       "printed": "815p",
+       "type": "depart",
+       "miles": 114.7,
+       "time": "20:15"
+      },
+      {
+       "stop": "Boston",
+       "printed": "1015p",
+       "type": "arrive",
+       "miles": 0.0,
+       "time": "22:15"
+      }
+     ]
+    },
+    {
+     "name": "Lewiston-Brunswick bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": "†",
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "†400p",
+       "type": "depart",
+       "time": "16:00"
+      }
+     ]
+    },
+    {
+     "name": "Brunswick-Lewiston bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "840p",
+       "type": "arrive",
+       "time": "20:40"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "776-1046",
+   "title": "Portland-Brunswick-Bath and Rockland",
+   "days": [
+    "sun"
+   ],
+   "days_printed": "§",
+   "calls": [
+    {
+     "stop": "Rockland",
+     "printed": "§520p",
+     "type": "depart",
+     "miles": 84.3,
+     "time": "17:20"
+    },
+    {
+     "stop": "Thomaston",
+     "printed": "530p",
+     "miles": 80.1,
+     "time": "17:30"
+    },
+    {
+     "stop": "Warren",
+     "printed": "f543p",
+     "miles": 73.0,
+     "stop_type": "flag",
+     "time": "17:43"
+    },
+    {
+     "stop": "Waldoboro",
+     "printed": "555p",
+     "miles": 66.2,
+     "time": "17:55"
+    },
+    {
+     "stop": "Winslows Mills",
+     "printed": "f558p",
+     "miles": 64.6,
+     "stop_type": "flag",
+     "time": "17:58"
+    },
+    {
+     "stop": "Nobleboro",
+     "printed": "f607p",
+     "miles": 59.4,
+     "stop_type": "flag",
+     "time": "18:07"
+    },
+    {
+     "stop": "Damariscotta Mills",
+     "printed": "f613p",
+     "miles": 56.7,
+     "stop_type": "flag",
+     "time": "18:13"
+    },
+    {
+     "stop": "Newcastle",
+     "printed": "618p",
+     "miles": 54.8,
+     "time": "18:18"
+    },
+    {
+     "stop": "Wiscasset",
+     "printed": "631p",
+     "miles": 47.8,
+     "time": "18:31"
+    },
+    {
+     "stop": "Bath",
+     "printed": "654p",
+     "miles": 36.3,
+     "time": "18:54"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "710p",
+     "type": "arrive",
+     "miles": 27.6,
+     "time": "19:10"
+    },
+    {
+     "stop": "Brunswick",
+     "printed": "723p",
+     "type": "depart",
+     "miles": 27.6,
+     "time": "19:23"
+    },
+    {
+     "stop": "Portland",
+     "printed": "805p",
+     "type": "arrive",
+     "miles": 0.0,
+     "time": "20:05"
+    }
+   ],
+   "connections": [
+    {
+     "name": "Portland-New York via Worcester",
+     "operator": "connecting service; operator not printed in table",
+     "days_printed": "§",
+     "days": [
+      "sun"
+     ],
+     "calls": [
+      {
+       "stop": "Portland",
+       "printed": "§930p",
+       "type": "depart",
+       "time": "21:30"
+      },
+      {
+       "stop": "New York",
+       "printed": "♮730",
+       "type": "arrive",
+       "time": "07:30",
+       "day_offset": 1
+      }
+     ]
+    },
+    {
+     "name": "Portland-Boston",
+     "operator": "Boston & Maine",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Portland",
+       "printed": "825p",
+       "type": "depart",
+       "miles": 114.7,
+       "time": "20:25"
+      },
+      {
+       "stop": "Boston",
+       "printed": "1025p",
+       "type": "arrive",
+       "miles": 0.0,
+       "time": "22:25"
+      }
+     ]
+    },
+    {
+     "name": "Lewiston-Brunswick bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": "§",
+     "days": [
+      "sun"
+     ],
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "§545p",
+       "type": "depart",
+       "time": "17:45"
+      }
+     ]
+    },
+    {
+     "name": "Brunswick-Lewiston bus",
+     "operator": "Bus; operator not printed in table",
+     "days_printed": null,
+     "days": null,
+     "calls": [
+      {
+       "stop": "Lewiston",
+       "printed": "840p",
+       "type": "arrive",
+       "time": "20:40"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

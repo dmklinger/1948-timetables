@@ -1,0 +1,60 @@
+{"schema":1,"page":"rail_0092","scan":"work/pages/rail_0092.jpeg","book":"Official Guide of the Railways, April 1948","head":[
+{"line":1,"key":"format","text":"2"},
+{"line":2,"key":"page","text":"rail_0092"},
+{"line":3,"key":"printed","text":"82"},
+{"line":4,"key":"kind","text":"timetable, officers"},
+{"line":5,"key":"company","text":"Wichita Falls & Southern Railroad Company; Tucson, Cornelia & Gila Bend Railroad; Omaha, Lincoln and Beatrice Railway Company; Graysonia, Nashville & Ashdown Railroad Co.; Yakutat & Southern Railway"}],"signs":[],"tables":[
+{"line":9,"type":"table","id":"WFS","layout":"columns","title":"Wichita Falls & Southern Railroad","head":[
+{"line":10,"key":"at","text":"0.11 0.18 0.74 0.49"},
+{"line":11,"key":"date","text":"March, 1948"},
+{"line":12,"key":"company","text":"Wichita Falls & Southern Railroad Company"},
+{"line":13,"key":"clock","text":"Central"}],"signs":[
+{"line":16,"sign":"a","text":"Tuesday, Thursday and Saturday."},
+{"line":17,"sign":"b","text":"Monday, Wednesday and Friday."},
+{"line":18,"sign":"f","text":"Stops on signal to pick up or discharge revenue passengers or pick up or set out freight."},
+{"line":19,"sign":"♁","text":"Telegraph stations."}],"columns":[{"head":"43","side":"left"},{"head":"41","side":"left"},{"head":"42","side":"right"},{"head":"44","side":"right"}],"about":[
+{"line":15,"what":"kind","columns":["43","41","42","44"],"text":"mixed"}],"rows":[
+{"line":20,"type":"marks","text":"LEAVE] [ARRIVE","middle":"LEAVE] [ARRIVE","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"},{"c":2,"raw":".","t":"dots"},{"c":3,"raw":".","t":"dots"}]}],"sides":2,"cols_line":14,"uses":{}},
+{"line":57,"type":"table","id":"TCG","layout":"columns","title":"Tucson, Cornelia & Gila Bend Railroad","head":[
+{"line":58,"key":"at","text":"0.11 0.65 0.53 0.72"},
+{"line":59,"key":"date","text":"March, 1948"},
+{"line":60,"key":"company","text":"Tucson, Cornelia & Gila Bend Railroad"},
+{"line":61,"key":"clock","text":"Mountain"}],"signs":[
+{"line":64,"sign":"#","text":"Daily, except Sunday—mixed train."}],"columns":[{"head":"2","side":"left"},{"head":"1","side":"right"}],"about":[
+{"line":63,"what":"kind","columns":["2","1"],"text":"mixed"}],"rows":[
+{"line":65,"type":"stop","stop":{"miles":"0","at":"lv","name":"Ajo","at_right":"ar"},"middle":"0 lv Ajo arr","bars":2,"cells":[{"c":0,"raw":"#450","t":"time","h":4,"m":50,"pm":false,"min":290,"signs":["#"]},{"c":1,"raw":"1000","t":"time","h":10,"m":0,"pm":false,"min":600}]},
+{"line":66,"type":"stop","stop":{"miles":"5.8","name":"Childs"},"middle":"5.8 Childs","bars":2,"cells":[{"c":0,"raw":"518","t":"time","h":5,"m":18,"pm":false,"min":318},{"c":1,"raw":"939","t":"time","h":9,"m":39,"pm":false,"min":579}]},
+{"line":67,"type":"stop","stop":{"miles":"12.8","name":"Rocky Point"},"middle":"12.8 Rocky Point","bars":2,"cells":[{"c":0,"raw":"535","t":"time","h":5,"m":35,"pm":false,"min":335},{"c":1,"raw":"913","t":"time","h":9,"m":13,"pm":false,"min":553}]},
+{"line":68,"type":"stop","stop":{"miles":"19.8","name":"Midway"},"middle":"19.8 Midway","bars":2,"cells":[{"c":0,"raw":"552","t":"time","h":5,"m":52,"pm":false,"min":352},{"c":1,"raw":"856","t":"time","h":8,"m":56,"pm":false,"min":536}]},
+{"line":69,"type":"stop","stop":{"miles":"31.7","name":"Black Gap"},"middle":"31.7 Black Gap","bars":2,"cells":[{"c":0,"raw":"619","t":"time","h":6,"m":19,"pm":false,"min":379},{"c":1,"raw":"824","t":"time","h":8,"m":24,"pm":false,"min":504}]},
+{"line":70,"type":"stop","stop":{"miles":"43.3","at":"ar","name":"Gila","at_right":"lv"},"middle":"43.3 arr Gila lve","bars":2,"cells":[{"c":0,"raw":"648","t":"time","h":6,"m":48,"pm":false,"min":408},{"c":1,"raw":"#750","t":"time","h":7,"m":50,"pm":false,"min":470,"signs":["#"]}]}],"sides":2,"cols_line":62,"uses":{"#":"Daily, except Sunday—mixed train."}},
+{"line":75,"type":"table","id":"GNA","layout":"columns","title":"Graysonia, Nashville & Ashdown Railroad","head":[
+{"line":76,"key":"at","text":"0.54 0.70 0.95 0.81"},
+{"line":77,"key":"date","text":"March, 1948"},
+{"line":78,"key":"company","text":"Graysonia, Nashville & Ashdown Railroad Co."},
+{"line":79,"key":"clock","text":"Central"}],"signs":[
+{"line":82,"sign":"†","text":"Daily, except Sunday."},
+{"line":83,"sign":"f","text":"Flag stop."},
+{"line":84,"sign":"+","text":"Coupon stations."},
+{"line":85,"sign":"♁","text":"Telegraph stations."}],"columns":[{"head":"1","side":"left"},{"head":"2","side":"right"}],"about":[
+{"line":81,"what":"kind","columns":["1","2"],"text":"mixed"}],"rows":[
+{"line":86,"type":"marks","text":"LEAVE] [ARRIVE","middle":"LEAVE] [ARRIVE","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":87,"type":"stop","stop":{"miles":"0","name":"Nashville, Ark.¹","marks":["+","♁"]},"middle":"0 Nashville, Ark.¹ {+ ♁}","bars":2,"cells":[{"c":0,"raw":"†900","t":"time","h":9,"m":0,"pm":false,"min":540,"signs":["†"]},{"c":1,"raw":"530p","t":"time","h":5,"m":30,"pm":true,"min":1050}]},
+{"line":88,"type":"stop","stop":{"miles":"1","name":"Elberta"},"middle":"1 Elberta","bars":2,"cells":[{"c":0,"raw":"f","t":"sign","signs":["f"]},{"c":1,"raw":"f","t":"sign","signs":["f"]}]},
+{"line":89,"type":"stop","stop":{"miles":"7","name":"Mineral Springs","marks":["+","♁"]},"middle":"7 Mineral Springs {+ ♁}","bars":2,"cells":[{"c":0,"raw":"930","t":"time","h":9,"m":30,"pm":false,"min":570},{"c":1,"raw":"445p","t":"time","h":4,"m":45,"pm":true,"min":1005}]},
+{"line":90,"type":"stop","stop":{"miles":"11","at":"ar","name":"Okay Junction","at_right":"lv"},"middle":"11 arr Okay Junction lve","bars":2,"cells":[{"c":0,"raw":"945","t":"time","h":9,"m":45,"pm":false,"min":585},{"c":1,"raw":"430p","t":"time","h":4,"m":30,"pm":true,"min":990}]},
+{"line":91,"type":"stop","stop":{"miles":"11","at":"lv","name":"Okay Junction","at_right":"ar"},"middle":"11 lv Okay Junction arr","bars":2,"cells":[{"c":0,"raw":"945","t":"time","h":9,"m":45,"pm":false,"min":585},{"c":1,"raw":"200p","t":"time","h":2,"m":0,"pm":true,"min":840}]},
+{"line":92,"type":"stop","stop":{"miles":"11","name":"Schaal"},"middle":"11 Schaal","bars":2,"cells":[{"c":0,"raw":"f","t":"sign","signs":["f"]},{"c":1,"raw":"f","t":"sign","signs":["f"]}]},
+{"line":93,"type":"stop","stop":{"miles":"15","name":"Paraloma"},"middle":"15 Paraloma","bars":2,"cells":[{"c":0,"raw":"1000","t":"time","h":10,"m":0,"pm":false,"min":600},{"c":1,"raw":"115p","t":"time","h":1,"m":15,"pm":true,"min":795}]},
+{"line":94,"type":"stop","stop":{"miles":"19","name":"White Cliffs"},"middle":"19 White Cliffs","bars":2,"cells":[{"c":0,"raw":"f","t":"sign","signs":["f"]},{"c":1,"raw":"f","t":"sign","signs":["f"]}]},
+{"line":95,"type":"stop","stop":{"miles":"27","name":"Ashdown, Ark.²","marks":["+","♁"]},"middle":"27 Ashdown, Ark.² {+ ♁}","bars":2,"cells":[{"c":0,"raw":"1100","t":"time","h":11,"m":0,"pm":false,"min":660},{"c":1,"raw":"†1215p","t":"time","h":12,"m":15,"pm":true,"min":735,"signs":["†"]}]},
+{"line":96,"type":"marks","text":"ARRIVE] [LEAVE","middle":"ARRIVE] [LEAVE","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]}],"sides":2,"cols_line":80,"uses":{"+":"Coupon stations.","f":"Flag stop.","†":"Daily, except Sunday.","♁":"Telegraph stations."}}],"notes":[
+{"line":21,"text":["\"Mixed.\" stands above the first times of each of the four columns.",". b1000 | 0 Wichita Falls {♁} | 530p .",". f | 4.2 Maples | f .",". f | 5.0 Call Field | f .",". f | 7.2 Lake Wichita | f .",". f | 12.9 Huff | f .",". f | 16.0 Luke Wilson | f .",". 1200p | 25.8 Archer City {♁} | 400p .",". f | 33.8 Anarene | f .",". 200p | 43.7 Olney {♁} | 230p .",". f | 49.0 Orth | f .",". 300p | 55.9 New Castle {♁} | 1230p .",". f | 61.9 Bullock | f .",". 330p | 67.8 Graham {♁} | 1130 .",". f | 76.7 South Bend | f .",". f | 84.5 Eliasville {♁} | f .",". f | 94.2 Jimkurn | f .",". f | 99.5 Gudger | f .","a1030 630p | 103.4 Breckenridge {♁} | a930 400p","f . | 110.4 Breckwalker | . f","f . | 111.7 Ringling Junction | . f","f . | 119.6 Frankell | . f","f . | 123.2 Gilking | . f","f . | 126.0 Carter | . f","130p . | 131.5 Ranger {♁} | . 1201p","f . | 136.5 McLennan | . f","f . | 142.5 Edhobby | . f","f . | 148.0 Desdemona | . f","f . | 150.2 Jakehamon | . f","f . | 155.0 Tobin | . f","f . | 159.3 Neff | . f","f . | 165.0 Johntucker | . f","430p . | 169.0 arr Dublin {♁} lve | . b930"],"table":0},
+{"line":54,"text":["Wichita Falls & Southern does not participate in Interline Passenger Traffic. Tickets to, from or via this line should not be sold."],"table":0},
+{"line":55,"text":["CONNECTIONS. At Wichita Falls—With Fort Worth & Denver City Ry., Wichita Valley Ry. and Missouri - Kansas - Texas R.R. At Graham—With Chicago, Rock Island and Pacific Ry. At Ranger—With Texas & Pacific Ry. At Dublin—With Gulf, Colorado & Santa Fe Ry. and Missouri-Kansas-Texas R.R. of Texas."],"table":0},
+{"line":71,"text":["EXECUTIVE AND ACCOUNTING OFFICES—DOUGLAS, ARIZ. Connection.—At Gila, Ariz.—With Southern Pacific Lines."],"table":1},
+{"line":73,"text":["Omaha, Lincoln and Beatrice Railway Company (ELECTRIC): General Offices—Lincoln, Neb. LINCOLN, BETHANY AND UNIVERSITY PLACE, NEB. SWITCHING SERVICE On carload business for all railroads entering Lincoln, Neb. November, 1947."],"table":1},
+{"line":97,"text":["CONNECTIONS. ¹With Missouri Pacific R.R. and Murfreesboro-Nashville Ry. ²With Kansas City Southern Ry. and St. Louis-San Francisco Ry."],"table":2},
+{"line":98,"text":["Address operating, traffic and accounting correspondence to officials at Nashville, Ark."],"table":2},
+{"line":100,"text":["Yakutat & Southern Railway: Switching line for freight service between Situk and Lost River, Alaska, and Yakutat, Alaska. Mileage, 15 miles. March, 1948."],"table":2}],"equipment":[],"fares":[],"skipped":[
+{"line":7,"text":["lists of officers and agents"]}],"format":2}

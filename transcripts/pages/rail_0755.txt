@@ -1,0 +1,237 @@
+format: 2
+page: rail_0755
+printed: 745
+kind: timetable
+company: Missouri Pacific Lines
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+f = Stops on signal.
+y = Stops on signal to take revenue passengers for Huntsville.
+z = Stops on signal to receive or discharge revenue passengers.
+Ψ (trident) = Stops to discharge passengers holding tickets from connecting lines.
+⊡ = Freight service only.
+♮ = Stops on signal at the Road.
+♯ = Stops on signal at junction.
+▲ = Local freight.
+■ = Leaves from and arrives at Trailways Bus Depot, 706 North Broadway.
+: (two dots like a colon) = Passengers handled by East Texas Motor Coaches; hand baggage will be handled on bus with passenger, other baggage, including corpse handled by truck.
+● = Via Missouri Pacific Trailways bus-rail tickets honored-corpse cannot be handled.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD-Central time.
+[skipped] emblems of the heading
+
+[table 51] PALESTINE-HOUSTON-GALVESTON.
+at: 0.11 0.14 0.51 0.69
+date: 1948-03-08
+clock: Central
+cols: Bus 7-27 25 31 | 32 26 28-8 Bus
+kind #1,#8 = Bus
+note 25,26 rows Phelps to Phelps = The Texan. (printed sideways)
+note #1,25 rows Harrisburg to Texas City Junc. = Via Texas Bus Lines, Inc. (printed sideways)
+note 7-27,28-8 rows Harrisburg to Texas City Junc. = Via Santa Fe. (printed sideways)
+note 26,#8 rows Harrisburg to Texas City Junc. = Via Texas Bus Lines, Inc. (printed sideways)
+*PM AM PM PM | ^ (Central time.) | AM AM PM PM
+■1230 *130 *210 *530p | lv St. Louis {+ rail-auto} ar. | 830 1130 1115p ■725p
+PM AM PM PM | ^ | AM AM PM AM
+*730p *810 *635p *915p | lv Memphis {+ rail-auto} ar. | 650 650 710p 1130
+AM PM AM AM | ^ | PM PM AM AM
+615 *400p *200 *530 | lv Texarkana (T.&P.) ar. | 800p 1115p 1105 110
+830 601p 335 700 | lv Marshall (T.&P.) ar. {ditto} | 630p 950p 845 1040p
+---
+. PM AM AM | ^ LEAVE [ARRIVE | PM PM AM .
+. *710p *440 *745 | 0 Longview {+ ♁} | 545p 830p 745 .
+---
+AM PM AM AM | ^ LEAVE] ARRIVE | PM PM AM PM
+*1130 *1159p *700 *1015 | 81 Palestine {+ ♁} | 325p 600p 410 725p
+1146 1224 Ψ Ψ | 93 Elkhart {♁} | Ψ z534p 342 708p
+1205p 1248 z735 Ψ | 106 Grapeland {♁} | Ψ f516p 321 650p
+1215p f101 Ψ Ψ | 112 Latexo | Ψ Ψ f311 637p
+1230p 115 z756 1107 | 119 Crockett {+ ♁} | 215p 455p 258 625p
+1250p 147 Ψ Ψ | 132 Lovelady {♁} | Ψ z440p 239 605p
+. f157 Ψ Ψ | 137 Red Branch | Ψ Ψ f228 .
+115p 215 z833 1145 | 147 Trinity {+ ♁} | 139p 424p 215 545p
+125p 237 Ψ Ψ | 153 Riverside {♁} | Ψ Ψ 159 535p
+. 253 Ψ Ψ | 161 Dodge {♁} | Ψ Ψ 148 .
+. 315 Ψ 1214p | 165 arr Phelps lve. {♁} | 114p 400p 139 .
+---
+. . - :1220p | 165 lve Phelps arr. | :105p - . .
+145p . - :1240p | 172 arr Huntsville lve. {+ ♁} | :1245p - . 515p
+---
+155p . - :1135 | lve Huntsville arr. {+ ♁} | :145p - . 505p
+. . - :1159 | arr Phelps lve. | :130p - . .
+---
+. 315 Ψ 1214p | 165 lve Phelps arr. | 114p 400p 139 .
+215p 336 Ψ Ψ | 177 New Waverly {♁} | Ψ z343p 117 445p
+227p 353 Ψ Ψ | 186 Willis | Ψ Ψ 107 430p
+240p 403 z934 100p | 193 Conroe {+ ♁} | 1237p 323p 1255 415p
+. f420 Ψ Ψ | 196 Grand Lake | Ψ Ψ f1247 .
+. f435 Ψ Ψ | 201 Tamina | Ψ Ψ f1240 .
+. 450 Ψ Ψ | 209 Spring {♁} | Ψ Ψ 1231 .
+. f500 Ψ Ψ | 213 Westfield | Ψ Ψ f1224 .
+. f510 Ψ Ψ | 220 Aldine | Ψ Ψ f1215 .
+340p 545 1045 200p | 232 arr Houston lve. {+} | 1145 *230p *1150p 315p
+415p 735 1100 225p | 232 lve Houston arr. {♁} | 1115 155p 855p 255p
+- - - - | 238 Harrisburg {♁} | f1054 - - -
+- - - 251p | 243 Dumont | 1046 - - -
+- - - 259p | 247 Genoa | 1040 - - -
+- - - 313p | 254 Webster {♁} | 1027 - - -
+- - - 318p | 257 League City | 1022 - - -
+- - - 326p | 261 Dickinson {♁} | 1016 - - -
+- - - f338p | 269 La Marque | 1005 - - -
+- . - f345p | 271 Texas City Junc. | f1001 - . -
+---
+. . . ⊡ | 283 Texas City | ⊡ . . .
+---
+605p *855 1245p 410p | 282 ar Galveston lv. (Fort Crockett) {+ ♁} | *940 *1201p *730p *100p
+PM AM PM PM | ^ | AM PM PM PM
+
+[table 52] HOUSTON-WACO-FORT WORTH. CORPUS CHRISTI-SAN ANTONIO-FORT WORTH.
+at: 0.11 0.65 0.49 0.95
+date: 1948-01-04
+clock: Central
+cols: 18 | 17
+*925{AM} | 0 lve Houston arr. {+ ♁} | 430p{PM}
+f950{»} | 13 Aldine, | f357p{»}
+1008{»} | 23 Spring {♁} | 340p{»}
+f1027{»} | 30 Hufsmith | f321p{»}
+f1045{»} | 45 Magnolia | f303p{»}
+f1108{»} | 55 Stoneham | 240p{»}
+1127{AM} | 72 Navasota {+ ♁} | 221p{»}
+1216p{PM} | 97 College Station {+ ♁} | 138p{»}
+1223p{»} | 101 Bryan {+ ♁} | 127p{»}
+f1249p{»} | 115 Mumford | f102p{»}
+110p{PM} | 124 arr Valley Junc. lve. {♁} | 1245p{PM}
+---
+*1145p{PM} | 0 lv Corpus Christi ar. {rail-auto} | 500{AM}
+645{AM} | 150 arr San Antonio lve. | *1040p{PM}
+---
+*840{AM} | 0 lve San Antonio arr. | 535p{PM}
+1050{AM} | 79 Austin | 320p{»}
+110p{PM} | 165 arr Valley Junction lve. | 1245p{PM}
+---
+110p{PM} | 124 lve Valley Junction arr. | 1245p{PM}
+z117p{»} | 127 Goodland | z1230p{PM}
+z158p{»} | 146 Highbank | z1154{AM}
+213p{»} | 162 Marlin {+ ♁} | 1138{»}
+300p{»} | 182 Mart {+ ♁} | 1105{»}
+325p{»} | 197 Waco {+ ♁} | 1035{»}
+z406p{»} | 225 Malone {♁} | z953{»}
+z416p{»} | 230 Irene {♁} | z944{»}
+z424p{»} | 236 Mertens | z937{»}
+436p{»} | 244 Italy {+ ♁} | 925{»}
+z458p{»} | 257 Maypearl {♁} | z905{»}
+z513p{»} | 268 Venus | z849{»}
+f523p{»} | 275 Lillian | f837{»}
+610p{PM} | 295 ar Fort Worth lv. {+ ♁ rail-auto} | *800{AM}
+
+[table 54] MEMPHIS, HELENA, McGEHEE AND NATCHEZ.
+at: 0.51 0.13 0.96 0.65
+date: 1948-01-05
+clock: Central
+cols: Bus Bus Bus 335 331 | 334 Bus 330 Bus Bus
+kind #1,#2,#3,#7,#9,#10 = Bus
+name 335,334 = Delta Eagle. (printed sideways below Tallulah)
+kind 331,330 = motor
+note 331,330 rows Oneida to Mellwood = Motor. (printed sideways; a double rule under it)
+note #1,#2,#9,#10 rows Helena to Oneida = double rule across the column below the PM/AM mark.
+note 335 rows Laclede to Clayton Junction = Delta Eagle. (printed sideways; no times below Tallulah)
+note 334 rows Laclede to Clayton Junction = Delta Eagle. (printed sideways; no times below Tallulah)
+PM AM . PM AM | ^ LEAVE] [ARRIVE | AM . PM AM PM
+*230p *1030 . *400p *900 | 0 Memphis {+ ♁ rail-auto} | 1159 . 600p 930 630p
+. . . 415p 923 | 7.8 Wimef | 1134 . 524p . .
+340p 1140 . 442p 1005 | 28.9 Hughes {♁} | 1107 . 415p 820 515p
+400p 1159 . f453p 1027 | 38.1 Brickeys {♁} | f1051 . 355p 800 455p
+430p 1230p . 510p 1105 | 50.8 Marianna {+ ♁} | 1033 . 332p 735 430p
+. . . 529p 1130 | 63.2 Lexa | 1015 . 310p . .
+530p 130p . 554p 1159 | 76.3 arr Helena lve. {+ ♁} | 953 . *245p *630 *330p
+PM PM . 600p AM | 76.3 lve Helena arr. | 949 . PM AM PM
+. . . 638p . | 94.1 Oneida | 910 . . . .
+. . . f . | 98.7 Lake View {♁} | f . . . .
+. . . 659p . | 105.9 Elaine {♁} | 851 . . . .
+. . . 713p . | 115.4 Mellwood {♁} | 837 . . . .
+. . . 737p . | 128.7 Snow Lake {♁} | 814 . . . .
+. . . f749p . | 134.8 Mozart {♁} | f804 . . . .
+. . . 813p . | 146.9 Watson {♁} | 743 . . . .
+. . . 826p . | 156.2 Rohwer {+} | 730 . . . .
+Bus Bus . f835p . | 162.3 McArthur | f722 . Bus Bus .
+PM AM AM 845p . | 167.9 arr McGehee lve. {+ ♁} | 715 AM PM PM .
+*440p *1130 *615 910p . | 167.9 lve McGehee arr. | 705 1040 145p 755p .
+f . . - . | 172.6 Trippe Junction | - . . . .
+500p . . - . | 177.0 Halley {♁} | - . . . .
+. . . - . | 184.4 Macon Lake | - . . . .
+535p 1215p 655 945p . | 191.5 ar Lake Village lv. {+ ♁} | *631 945 105p 715p .
+---
+. *150p *655 . . | lv Lake Village (Bus) ar. | . 940 . 505p .
+. 230p 740 . . | arr Greenville lve. | . *900 . *415p .
+---
+*415p *1100 . . . | lv Greenville (Bus) ar. | ●740 1030 230p . .
+505p 1140 . . . | arr Lake Village lve. | ●655 *950 *150p . .
+---
+535p 1215p 655 945p . | 191.5 lve Lake Village arr. | 631 945 105p 715p .
+f f f - . | 196.6 Jennie | - f f f .
+♯ ♯ ♯ f957p . | 200.3 Chicot | f618 ♯ ♯ ♯ .
+610p 1245p 725 1006p . | 207.0 Eudora {+ ♁} | 610 910 1230p 640p .
+f f f - . | 210.9 Readland | - f f f .
+640p 115p 755 - . | 213.8 Arkla, Ark | - 840 1200 610p .
+f f f - Bus | 218.1 Millikin, La. {♁} | - f f f Bus
+700p 130p 810 - AM | 223.5 Shelburn | - 825 1145 555p PM
+720p 200p 830 1037p *630 | 230.5 Lake Providence {+ ♁} | 539 810 1130 540p 905p
+736p 216p 846 f1048p 644 | 239.0 Transylvania {♁} | f528 749 1104 519p 853p
+743p 223p 853 - 651 | 243.1 Alsatia | - 742 1057 512p 845p
+f f f - f | 246.0 Roosevelt | - f f f f
+752p 232p 902 1100p 658 | 247.9 Sondheimer {♁} | 516 733 1048 503p 837p
+f f f - f | 249.3 Enoka | - f f f f
+f f f - f | 253.8 Mansford | - f f f f
+810p 250p 920 1120p 715 | 258.9 arr Tallulah lve. {+ ♁} | *500 *715 1030 445p 820p
+PM 300p 930 PM 720 | 258.9 lve Tallulah arr. | AM AM 1015 435p 800p
+. f f . f | 262.7 Laclede | . . f f f
+. 320p 950 . 740 | 267.9 Alligator Bayou | . . 955 415p 740p
+. 400p 1030 . 820 | 283.8 Newellton {♁} | . . 915 335p 700p
+. 415p 1045 . 835 | 289.1 Lake Bruin | . . 900 320p 645p
+. 425p 1055 . 845 | 294.2 St. Joseph {♁} | . . 850 310p 635p
+. f f . f | 300.9 Locust Ridge | . . f f f
+. 500p 1130 . 920 | 306.6 Waterproof {+ ♁} | . . 815 235p 600p
+. ♮ ♮ . ♮ | 317.7 Clayton Junction | . . ♮ ♮ ♮
+. 547p 1217p . 1007 | 323.2 arr Ferriday lve. {+ ♁} | . . 728 148p 513p
+. 607p 1237p . 1027 | 332.6 arr Vidalia lve. {♁} | . . 708 128p 453p
+. 615p 1245p . 1035 | 336.5 Natchez | . . *700 *120p *445p
+. PM PM . AM | ^ ARRIVE] [LEAVE | . . AM PM PM
+[note] MISPRINT? Table 54, No. 330 bus column at Arkla: 12 00 is printed light (noon between 11 45 and 12 30).
+
+[table 55] CONCORDIA AND HASTINGS.
+at: 0.51 0.66 0.79 0.83
+date: 1947-09-14
+clock: Central
+cols: 699 | 692
+▲ | ^ LVE.] (Cent. time.) [ARR. | ▲
+‡940{AM} | 0 Concordia {+ ♁} | 210p{PM}
+950{»} | 4.9 Yuma | 200p{»}
+1025{»} | 12.2 Norway | 135p{»}
+1050{»} | 19.4 Scandia {♁} | 100p{»}
+f1105{»} | 23.7 Sherdahl | f1235p{»}
+1125{»} | 28.2 Republic {♁} | 1220p{PM}
+1150{AM} | 35.5 Warwick | 1150{AM}
+1230p{PM} | 44.2 Superior {♁} | 1115{»}
+f105p{»} | 52.9 Abdal | f935{»}
+145p{»} | 61.0 Mt. Clare {♁} | 855{»}
+210p{»} | 70.1 Lawrence {♁} | 820{»}
+240p{»} | 81.7 Pauline | 750{»}
+f | 88.2 Muriel | f
+330p{PM} | 94.1 ar Hastings lv. {+ ♁} | †700{AM}
+
+[table 56] MINERAL POINT AND POTOSI.
+at: 0.51 0.83 0.79 0.91
+date: 1948-01-04
+clock: Central
+cols: - | -
+note #1,#2 = The columns hold only dots; no times are printed.
+. | 0 lv Mineral Point ar. {♁} | .
+. | 3.5 arr Potosi lve. {+ ♁} | .

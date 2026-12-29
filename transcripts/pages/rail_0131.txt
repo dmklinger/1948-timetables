@@ -1,0 +1,233 @@
+format: 2
+page: rail_0131
+printed: 121
+kind: timetable
+company: The New York, New Haven and Hartford Railroad Co.
+
+[signs]
+* = Daily
+† = daily, except Sun.
+‡ = daily, except Sat.
+¶ = daily, except Mon.
+§ = Sun. only
+b = stops Sat. and Nov. 27, Dec. 25, Jan. 1 and Feb. 23
+c = by connecting train
+d = daily, except Sat. and Sun.
+e = stops only to leave passengers
+f = stops on signal or on notice to conductor
+k = Sat. only
+n = Fri. and Sun. only
+p = stops only on notice to conductor to leave passengers
+u = will not stop on Sat.
+x = by connecting train—will not run Nov. 27, Dec. 25, Jan. 1 or Feb. 23
+y = stops only to take passengers
+z = runs Sat. only—change trains at Taunton
+♮ = No checked baggage service on this train.
+◊ = Connection with Massachusetts Steamship Lines, Incorporated. (Schedules on page 125.)
+○ = Extra Fare Train. No coaches.
+◗ (half moon) = Will not run Nov. 27, Dec. 25, Jan. 1 or Feb. 23.
+⊙ = Will run Mon., Feb. 23, instead of Sun., Feb. 22.
+▲ = Will not run Oct. 13, Nov. 11, 27, Dec. 25, Jan. 1, Feb. 23 or April 19.
+✓ = Will not run Fri., Nov. 28, Dec. 26, Jan. 2 or Sun., Feb. 22; but will run instead on Wed., Nov. 26, Dec. 24, 31 and Mon., Feb. 23.
+△ = Also runs Nov. 27, Dec. 25, Jan. 1 and Feb. 23.
+● = Also runs Oct. 13, Nov. 11, 27, Dec. 25, Jan. 1, Feb. 23 and April 19.
+■ = Runs Nov. 27, Dec. 25, Jan. 1 and Feb. 23 only.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Eastern Standard time.
+
+[table 23] Boston to Providence
+at: 0.09 0.16 0.96 0.275
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | 187 1 5 803 7 551 9 507 805 175 807 553 11 563 13 515 177 565 809 23 555 517 15 811
+name 187 = The Quaker.
+name 1 = The Owl.
+name 5 = The Narragansett.
+name 7 = The Roger Williams.
+name 9 = The Murray Hill.
+name 175 = The Colonial.
+name 11 = The Bay State.
+name 13 = Forty-Second Street Express.
+name 177 = The Senator.
+name 23 = Yankee Clipper.
+name 15 = The New Yorker.
+| ^ LEAVE (East. time.) | . . . . ♮ ♮ . . . . . ♮ . ♮ . . . ♮ . . ♮ . . .
+| Boston— {rail-auto} | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM Noon PM PM PM PM PM PM PM
+| 0 South Station {+} | *1205 §1230 †1245 †610 *700 †705 *800 §830 †845 *900 §930 †930 *1000 §1040 *1100 †1130 *1200p k1225p †1230p *100p ‡130p k130p *200p k240p
+| Back Bay {+} | 1210 1235 1250 615 705 709 805 834 850 905 934 934 1005 1044 1105 1134 1205p 1229p 1235p 105p 134p 134p 205p 245p
+| 14.9 Canton Junc | - - - 633 - 727 - 852 909 - 952 952 - 1102 - 1151 - - 1251p - 152p 152p - 303p
+| 18.1 Sharon | - - - 646 - 732 - 857 915 - 958 958 - 1108 - 1157 - - 1257p - 158p 157p - 308p
+| 22.6 East Foxboro | - - - - - - - - - - - - - - - - - - - - - 205p - -
+| 24.9 Mansfield {+} | - - - 655 - 741 - 907 924 - 1007 1008 - 1118 - 1209p - - 107p - 208p 209p - 318p
+| 31.9 Attleboro {+} | - - - AM - 751 - 917 AM - AM 1018 - 1128 - 1220p - 104p PM - 218p 220p - PM
+| 39.3 Pawtucket and Central Falls {+} {one line of times} | - - - . - 802 - 927 . - . 1028 - 1138 - 1236p - 114p . - 228p 230p - .
+| 43.7 Providence {+ rail-auto} | 100 135 145 . 752 812 852 935 . 955 . 1037 1052 1147 1152 1245p 1255p 123p . 152p 237p 240p 255p .
+| ^ ARRIVE | AM AM AM . AM AM AM AM . AM . AM AM AM AM PM PM PM . PM PM PM PM .
+
+[table 23] Boston to Providence (continued)
+at: 0.09 0.275 0.96 0.40
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | 171 523 183 557 527 567 27 29 813 529 815 31 189-165 821 533 33-43 559 45 179 197 537 543 535 173 539
+name 171 = The Patriot.
+name 183 = The Pilgrim.
+name 27 = Merchants Limited.
+name 29 = The Gilt Edge.
+name 31 = The Sundown.
+name 189-165 = The William Penn.
+name 33-43 = The Pershing Square.
+name 45 = The Commander.
+name 179,197 = Hell Gate Express.
+name 173 = The Federal.
+| ^ LEAVE (Eastern time.) | . . . ♮▲ ▲ ♮ ○ . . ♮ . . . . . . ♮ ♮ . . . . . . .
+| Boston— | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| South Station {+} | *300p †325p *400p d425p d428p §445p d500p *505p d508p †518p †540p §555p *600p §615p d620p *700p *730p *800p †900p §900p d925p k935p §1000p *1100p †1140p
+| Back Bay {+} | 305p 329p 405p 429p 432p 449p y505p 510p 513p 523p 545p 600p 605p 620p 624p 705p 734p 805p 905p 905p 930p 940p 1004p 1105p 1144p
+| Canton Junc. | - 346p - - 455p 507p - - 532p b541p 606p - - 637p 642p - 752p - - - 952p 1002p 1021p - 1202
+| Sharon | - 352p - - 501p 513p - - PM 546p 614p - - 643p 648p - 757p - - - 1001p 1008p 1027p - 1207
+| East Foxboro | - - - - 509p - - - . - 622p - - - - - - - - - - - - - f1214
+| Mansfield {+} | - 403p - - 514p 523p - - . 556p 627p - - 652p 658p - 806p - - - 1027p 1019p 1037p - 1217
+| Attleboro {+} | - 414p - 504p 525p 533p - - . 606p PM - - PM 722p - 816p - - - 1049p 1044p 1048p - 1227
+| Pawtucket and Central Falls {+} {one line of times} | - 424p - 514p 535p 543p - - . 616p . - - . 741p - 826p - - - 1114p 1104p 1057p - 1237
+| Providence {+} | 352p 437p 455p 523p 547p 552p 552p 559p . 625p . 647p 652p . 750p 752p 835p 852p 955p 958p 1123p 1113p 1106p 1200p 1245
+| ^ ARRIVE | PM PM PM PM PM PM PM PM . PM . PM PM . PM PM PM PM PM PM PM PM PM Night AM
+[note] Additional Train—Saturday only, leaves Boston (South Station) ●♮4 25 p.m., arrives Providence 5 30 p.m.
+
+[table said] Boston-Providence, additional train
+from: note
+cols: -
+●♮425p | lv Boston (South Station)
+530p | ar Providence
+
+[table 23] Providence to Boston
+at: 0.09 0.41 0.96 0.54
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | 2 4 500 32 186 504 172 804 506 550 806 508 512 510 6 552 8 812 562 822 10 520 12 182
+name 2 = The Owl.
+name 4 = The Narragansett.
+name 186 = The Quaker.
+name 172 = The Federal.
+name 6 = The Roger Williams.
+name 8 = The Murray Hill.
+name 10 = The Mayflower.
+name 12 = The Bay State.
+name 182 = The William Penn.
+| ^ LEAVE (Eastern time.) | AM AM AM AM AM ▲ AM . ♮AM ♮ . AM AM AM ♮AM ♮AM AM . ♮PM . PM PM PM PM
+| 0 Providence | §508 †548 †550 §605 *643 †645 *710 . †740 †820 . †850 §925 †1000 *1047 †1100 *1157 . §1210p . *103p †115p *152p *202p
+| 4.5 Pawtucket and Central Falls {one line of times} | - - 608 617 - 655 - . 748 828 . 858 934 1008 - 1109 - . 1219p . - 124p - -
+| ^ | . . . . . . . AM . . AM . . . . . . PM . PM . . . .
+| 11.9 Attleboro | - - 623 632 - 709 - . 758 838 . 907 944 1018 - 1120 - . 1230p . - 141p - -
+| 18.9 Mansfield | - - 633 643 - 719 - †740 808 - *857 916 953 1028 - 1130 - d1234p 1240p k1249p - 153p - -
+| 21.2 East Foxboro | - - 638 - - 725 - - - - - 920 - - - - - - - - - - - -
+| 25.6 Sharon | - - 647 655 - 733 - 751 819 - 907 929 1003 1038 - 1140 - 1243p 1250p 1258p - 206p - -
+| 28.8 Canton Junction | - - 653 700 - 739 - 757 825 - 913 935 1008 1043 - - - 1248p 1255p 103p - 213p - -
+| Back Bay | 610 645 712 722 740 801 805 815 842 913 930 952 1025 1100 1135 1200 1245p 105p 112p 120p 155p 230p 240p 250p
+| 43.7 South Station | 615 650 717 727 745 806 810 820 847 918 935 957 1030 1105 1140 1205p 1250p 110p 117p 125p 200p 235p 245p 255p
+| ^ Boston. ARRIVE | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM
+[note] MISPRINT? Back Bay, train 552: "12 00" is printed light between 11 40 a.m. and 12 05 p.m.; it is noon.
+[note] Night: train 173 reaches Providence at "12 00" printed bold over the mark "Night"; it is midnight.
+
+[table 23] Providence to Boston (continued)
+at: 0.09 0.54 0.96 0.645
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | 516 188 554 14 814 22 518 556 174 564 20 24 42 26 816 818 36 176 558 30 28 820 170 46 524
+name 188 = The Pilgrim.
+name 14 = The Bostonian.
+name 22 = Yankee Clipper.
+name 174 = The Colonial.
+name 20 = The Puritan.
+name 24,42 = The Shoreliner.
+name 26 = Merchants Limited.
+name 36 = The Hub.
+name 176 = The Senator.
+name 30 = Advance Gilt Edge.
+name 28 = The Gilt Edge.
+name 170 = The Patriot.
+name 46 = The Commander.
+| ^ LEAVE (Eastern time.) | PM PM ♮PM PM . PM PM ♮PM PM ♮PM PM PM PM ○ . . PM PM ♮PM ♮PM PM . PM ♮PM PM
+| Providence | †220p *302p ‡308p *352p . *437p §450p †535p *607p §610p *652p †801p §806p d827p . . §849p *913p *925p n952p *1008p . *1057p *1152p *1155p
+| Pawtucket and Central Falls {one line of times} | 229p - 317p - . - 458p 544p - 619p - - - - △. ◗. - - 934p - - . - - 1210
+| ^ | . . . . PM . . . . . . . . . PM PM . . . . . PM . . .
+| Attleboro | 243p - 328p - . - 508p 555p - 630p - - - - . . - - 945p - - . - - 1224
+| Mansfield | 256p - 338p - †420p - 517p 605p - 640p - - - - §853p †905p - - 955p - - §1044p - - 1234
+| East Foxboro | - - - - - - - - - - - - - - - - - - - - - - - - -
+| Sharon | 308p - 348p - 430p - 527p 615p - 650p - - - - 901p 918p - - 1005p - - 1053p - - 1242
+| Canton Junction | 313p - 354p - 438p - 532p 620p - 655p - - - - 906p 928p - - 1010p - - 1058p - - 1248
+| Back Bay | 330p 350p 410p 440p 455p 525p 550p 637p 655p 712p 740p 850p 855p e915p 925p 950p 940p 1005p 1027p 1040p 1100p 1115p 1145p 1240 105
+| South Station | 335p 355p 415p 445p 500p 530p 555p 642p 700p 717p 745p 855p 900p 920p 930p 955p 945p 1010p 1032p 1045p 1105p 1120p 1150p 1245 110
+| ^ Boston ARRIVE | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM
+
+[table 24] Boston to New Bedford and Fall River
+at: 0.09 0.655 0.51 0.785
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | 803-889 805 807 809-897 811 813-895 815 821
+| ^ LEAVE | . . . . . . . .
+| Boston— {rail-auto} | AM AM AM PM PM PM PM PM
+| 0 South Station {+} | †610 †845 §930 †1230p k240p d508p †540p §615p
+| Back Bay {+} | 615 850 934 1235p 245p 513p 545p 620p
+| 15.0 Canton Junction | 639 909 952 1251p 303p 532p 606p 637p
+| 18.1 Sharon | 646 915 958 1257p 308p - 614p 643p
+| 24.9 Mansfield {+} | 657 927 1007 108p 318p y545p 627p 652p
+| 35.8 arr Taunton {+ rail-auto} | 715 944 1023 125p 335p 602p 643p 708p
+---
+| 35.8 lve Taunton | 719 947 1023 128p 335p 605p 643p 708p
+| 56.0 arr New Bedford {+ rail-auto} | 750 1015 1050 155p 403p 632p 710p 735p
+| 56.8 arr New Bedford Wharf {◊} | 810 . . . . . . .
+| ^ | . AM AM PM PM PM PM PM
+---
+| 35.8 lve Taunton | x740 . . z135p . c613p . .
+| 52.7 Fall River {+} | x808 . . z202p . c640p . .
+| ^ ARRIVE | AM . . PM . PM . .
+
+[table 24] Fall River and New Bedford to Boston
+at: 0.51 0.655 0.96 0.785
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | 804-892 806 812 822 814 818-894 816 820
+| ^ LEAVE | †AM . . . . †PM . .
+| 0 Fall River | c644 . . . . c743p . .
+| 16.9 arr Taunton | c712 . . . . c813p . .
+---
+| ^ | AM AM AM PM PM . PM PM
+| 0 lv New Bedford Wharf {◊} | . . . . . . . .
+| 0.8 lve New Bedford | †650 *815 d1150 k1205p †330p †755p §810p §1000p
+| 21.0 arr Taunton | 720 841 1218p 1233p 359p 822p 837p 1027p
+---
+| 21.0 lve Taunton | 723 841 1218p 1233p 402p 834p 837p 1027p
+| 31.9 Mansfield | 740 857 1234p 1249p 419p 850p 853p 1044p
+| 38.7 Sharon | 751 907 1243p 1258p 430p 918p 901p 1053p
+| 41.8 arr Canton Junc. | 757 913 1248p 103p 438p 923p 906p 1058p
+| Back Bay | 815 930 105p 120p 455p 950p 925p 1115p
+| 56.8 South Station (52.7 from Fall River) | 820 935 110p 125p 500p 955p 930p 1120p
+| ^ Boston. ARRIVE | AM AM PM PM PM PM PM PM
+
+[table 25] Boston-Dedham. Via Readville.
+at: 0.09 0.79 0.96 0.93
+date: 1947-09-28
+clock: Eastern
+cols: 537 995 815 925 977 529 527 921 973 523 969 917 805 | 500 916 954 504 970
+[note] Table 25: the columns left of the stations are read down (leave Boston), those on the right up (arrive Boston).
+. ▲ . ♮ . ♮ ▲ . . . . ♮ . | ^ LEAVE] [ARRIVE | . . ▲ ▲ .
+PM dPM PM PM PM PM PM PM PM PM PM PM AM | Boston {rail-auto} | AM AM AM AM AM
+d925p c540p d540p d535p d521p k518p d428p †410p d335p k325p k140p k124p †845 | 0 South Station | 717 740 c806 806 842
+930p c545p 545p 539p 526p 523p 432p 414p 339p 329p 144p 128p 850 | Back Bay | 712 735 c801 801 837
+- - - - u535p - - - - - - - - | 6.3 Mount Hope | - - - - 829
+940p - - 550p 539p - 443p 424p 351p - 156p - - | 8.4 Hyde Park | - 724 - 751 825
+PM . . PM . . . . . . . . . | ^ | . . . . .
+. 605p 559p . 543p 535p 447p 430p 355p 340p 200p 142p p902 | 9.6 Readville | †700 †719 742 †746 822
+. . PM . . PM PM PM . PM . PM AM | ^ | AM AM . AM .
+. 608p . . 546p . . . 358p . 203p . . | 10.9 East Dedham | . . 739 . 818
+. 611p . . 548p . . . 400p . 205p . . | 11.3 Stone Haven | . . 736 . 815
+. 614p . . 551p . . . 403p . 208p . . | 11.7 Dedham | . . †734 . †813
+. PM . . PM . . . PM . PM . . | ^ ARRIVE] [LEAVE | . . AM . AM

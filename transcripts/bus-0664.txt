@@ -1,0 +1,35 @@
+# p = bold/PM. "f" alone = flag stop, no time printed. "-" = no service.
+book: bus
+pdf_page: 301
+printed_page: 297
+operator: Overland Greyhound Lines
+operator_detail: Union Pacific Stages; Interstate Transit Lines; Chicago and North Western Stages
+table: 664
+title: Boise-Nampa-Caldwell
+effective: 1948-06-15
+timezone: Pacific
+timezone_basis: page heading "Pacific Time" on table 663; not printed on 664
+note: ExS = Daily except Sunday
+note: □ = Daily except Saturdays, Sundays and Holidays
+note: f = Flag stop
+== down
+trains: 325 901 903 303 905 907 921 909 911 307 923 913 941 925 915 917 927 919 311 321
+days: Dly ExS ExS Dly Dly ExS ExS ExS ExS Dly Dly ExS Dly □ ExS ExS Dly Dly Dly Dly
+-- main
+lv | Boise, Idaho | | 515 640 750 855 1000 1100 1205p 100p 230p 240p 330p 400p 505p 515p 530p 605p 630p 845p 854p 135
+   | Cole School | | f 650 800 f 1010 1110 1215p 110p 240p f 340p 410p f 525p 540p 615p 640p 855p f f
+   | Cloverdale | | f 655 805 f 1015 1115 1220p 125p 245p f 345p 415p f 530p 545p 620p 645p 900p f f
+   | Meridian | | 535 700 810 915 1020 1120 1225p 120p 240p 300p 350p 420p 525p 535p 550p 625p 650p 905p 914p 155
+   | Nampa | | 554 715 830 934 1040 1135 1245p 140p 310p 319p 410p 440p 545p 555p 610p 645p 710p 925p 925p 214
+ar | Caldwell, Idaho | | 613 735 850 953 1100 1159 105p 200p 330p 338p 430p 500p 605p - 630p 705p 730p 945p 944p 233
+== down
+title: Caldwell-Nampa-Boise
+trains: 314 900 902 904 920 940 320 906 922 908 910 324 912 924 914 926 304 916 918 306
+days: Dly Dly ExS ExS ExS Dly Dly ExS Dly ExS ExS Dly ExS Dly ExS □ Dly Dly ExS Dly
+-- main
+lv | Caldwell, Idaho | | 532 645 745 825 1000 1015 1027 1130 1235p 145p 245p 342p 355p 445p 515p - 705p 730p 1000p 1102p
+   | Nampa | | 551 700 800 840 1015 1033 1046 1145 1250p 200p 300p 401p 410p 500p 530p 600p 726p 745p 1015p 1121p
+   | Meridian | | 610 720 920 900 1035 1052 1105 1205p 110p 220p 320p 420p 430p 520p 550p 620p 745p 805p 1035p 1140p
+   | Cloverdale | | f 725 825 905 1040 f f 1210p 115p 225p 325p f 435p 525p 555p 625p f 810p 1040p f
+   | Cole School | | f 730 830 910 1045 f f 1215p 120p 230p 330p f 440p 530p 600p 630p f 815p 1045p f
+ar | Boise, Idaho | | 630 745 845 925 1100 1115 1125 1230p 135p 245p 345p 440p 455p 545p 615p 645p 805p 830p 1100p 1201

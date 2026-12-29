@@ -1,0 +1,73 @@
+format: 2
+page: rail_0074
+printed: 84
+kind: air, timetable, fares, ad
+company: British Overseas Airways Corporation (B.O.A.C.)
+text: Over the Atlantic... and across the world
+text: Speedbird Service-Transatlantic by Constellation Speedbird
+
+[signs]
+▲ = LOCAL STANDARD TIME—For New York, is Eastern Standard time; for Montreal, is same as Eastern Standard time; for Gander, is Newfoundland Standard time; for London, Glasgow and Shannon, is Standard time—which is Greenwich Mean time.
+◗ (half moon) = GANDER. Should a stop be made at Gander on eastbound flights, arrival and departure times at subsequent ports of call will be 2 hours later than those shown here.
+⊡ = LOCAL STANDARD TIME—New York and Baltimore time is Eastern Standard time. Bermuda Standard time is Eastern Standard time plus 1 hour.
+
+[note] PUNCTUALITY. Owing to varying wind velocities on this North Atlantic route, slight deviations from the times shown above are sometimes inevitable.
+[note] The three tables print 24-hour figures (1900, 0715, 2245); they are written here in the 12-hour form of this file (700p, 715, 1045p). Nothing else is changed.
+[skipped] advertisement picture of a Constellation and map
+
+[table NY] Transatlantic, New York-London. 5 Services Each Week
+at: 0.14 0.46 0.91 0.57
+clock: ▲ local standard times; printed as 24-hour figures
+cols: Ex - Ex@2 - | Ex@3 - Ex@4 -
+kind Ex = days of the week
+kind Ex@2 = days of the week
+kind Ex@3 = days of the week
+kind Ex@4 = days of the week
+= EASTBOUND (left, reads down), WESTBOUND (right, reads up). Constellation Speedbird. ▲ ALL TIMES ARE LOCAL STANDARD TIMES
+Thu,Sa,Su 700p Tue,Fr 700p | lv New York ar | . 1100 . 1045
+. . . . | ar Gander {◗} lv | . 715 . 700
+. . . . | lv Gander {◗} ar | Thu,Su 545 Tu,Sa,Mo 530
+Fr,Su,Mo 1100 . . | ar Shannon lv | . . . 1115p
+. 1230p . . | lv Shannon ar | . . . 915p
+. . We,Sa 1115 | ar Glasgow lv | . 1045p . .
+. . . 1245p | lv Glasgow ar | . 845p . .
+. 230p . 230p | ar London lv | We,Sa 700p Mo,Fr,Su 700p
+
+[table MTL] Transatlantic, Montreal-London. 2 Services Each Week
+at: 0.14 0.58 0.91 0.66
+clock: ▲ local standard times; printed as 24-hour figures
+cols: Ex - | Ex@2 -
+kind Ex = days of the week
+kind Ex@2 = days of the week
+= EASTBOUND (left, reads down), WESTBOUND (right, reads up). ▲ LOCAL STANDARD TIMES
+Monday,Wednesday 1045p | lv Montreal ar | . 1245p
+. . | ar Gander {◗} lv | . 1015
+. . | lv Gander {◗} ar | . 845
+Tuesday,Thursday 215p | ar Glasgow lv | Wednesday,Friday 145
+. 345p | lv Glasgow ar | . 1145p
+. 530p | ar London lv | Tuesday,Thursday 1000p
+
+[table BDA] Speedbird Service-Bermuda by Constellation Speedbird. 6 Services Each Week
+at: 0.14 0.87 0.91 0.935
+clock: ⊡ local standard times; printed as 24-hour figures
+cols: Ex - Ex@2 - | Ex@3 - Ex@4 -
+kind Ex = days of the week
+kind Ex@2 = days of the week
+kind Ex@3 = days of the week
+kind Ex@4 = days of the week
+= EASTBOUND (left, reads down), WESTBOUND (right, reads up). ⊡ ALL TIMES LOCAL STANDARD
+Mo,We,Sa 1000 . . | lv New York ar | . . . 1250p
+. . Mo,We,Sa 730p | lv Baltimore ar | . 545p . .
+. 140p . 1115p | ar Bermuda lv | Mo,We,Sa 315p Tu,Th,Su 1030
+
+[fares] SPEEDBIRD FARES # AND EXCESS BAGGAGE RATES PER KG. (2.2 LBS.)
+From | To | Adult one way | Adult round trip | Under age 2 one way | Under age 2 round trip | 2 to 11 one way | 2 to 11 round trip | Excess baggage per kilo | Express rate ■ per pound
+NEW YORK | Ψ GANDER | $86.00 | $156.10 | $8.60 | $15.61 | $43.00 | $78.05 | $.86 | $.38
+NEW YORK | SHANNON | 292.00 | 525.60 | 29.20 | 52.56 | 146.00 | 267.80 | 2.92 | 1.06
+NEW YORK | GLASGOW | 305.00 | 549.00 | 30.50 | 54.90 | 152.50 | 274.50 | 3.05 | 1.11
+NEW YORK | ⊙ LONDON | 325.00 | 585.00 | 32.50 | 58.50 | 162.50 | 292.50 | 3.25 | 1.17
+NEW YORK | Ψ BERMUDA | 70.00 | 126.00 | 7.00 | 12.60 | 35.00 | 63.00 | .70 ♮ | .25
+MONTREAL | GLASGOW | 289.00 | 520.20 | 28.90 | 52.02 | 144.50 | 260.10 | 2.89 | 1.05
+MONTREAL | ⊙ LONDON | 312.00 | 561.60 | 31.20 | 56.16 | 156.00 | 280.80 | 3.12 | 1.13
+BALTIMORE | Ψ BERMUDA | 70.00 | 126.00 | 7.00 | 12.60 | 35.00 | 63.00 | .70 ♮ | .25
+[note] ■ Cheaper rates for bulk shipments. ⊙ Also "3-point" fare, New York-London with return to Montreal (or vice versa), $573.30. Ψ Plus 15% Federal Tax on Gander and Bermuda fares. ♮ To and from Bermuda first 15 kilos (33 lbs.) of excess baggage will be charged at half the above rate. # Fares subject to change without notice.

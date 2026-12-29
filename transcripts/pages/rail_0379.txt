@@ -1,0 +1,191 @@
+format: 2
+page: rail_0379
+printed: 369
+kind: timetable
+company: Reading Railway System
+text: Reading Lines
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = daily, except Sunday and holidays
+b = Sunday and holidays
+d = stops Saturday only
+e = stops on notice to conductor to leave passengers from Bethlehem and beyond
+f = stops only on signal or notice to conductor
+k = Saturday only
+s = stops Sunday only
+v = stops on notice to conductor to let off passengers
+y = stops Sunday and holidays only
+z = stops holidays only
+● = Change at North Broad Street.
+♮ = Stops only to take passengers; no passengers carried locally between Reading Terminal, and North Broad Street and Wayne Junction.
+■ = Daily, except Saturday and Sunday and holidays.
+♯ = Stop Monday morning and morning following holidays only.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] EASTERN STANDARD TIME
+[note] Holidays—The term "holidays" refers to New Year's Day, Memorial, Independence, Labor, Thanksgiving and Christmas Days or days celebrated as such.
+[note] For additional trains between Philadelphia and Lansdale, see Table 6.
+[note] For additional trains between Philadelphia and Jenkintown, see Table 1.
+[note] Additional Trains—Leave Reading Terminal for Lansdale b4 25, b6 25, b10 30 p.m. Leave Lansdale for Reading Terminal b7 45, b10 45 a.m., b2 44, b8 45, b10 45 p.m.
+[note] For Train Schedules between Philadelphia and Phoenixville, Royersford-Spring City, Pottstown, Reading and Pottsville, see joint service operated by Reading Railway System and Pennsylvania Railroad, pages 358-361.
+
+[table 7] Philadelphia and Bethlehem
+at: 0.11 0.10 0.66 0.355
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | 357 313 317 1319 1321 373 325 327 329 331 301 2313 2331
+note 301 = Through train Philadelphia to Binghamton via D. L. & W. R.R. (printed sideways)
+| lv Philadelphia {rail-auto} | AM AM AM PM PM PM PM PM PM PM PM AM PM
+| 0 Reading Terminal {+} | a535 †805 *1105 k1225p k120p ■425p a500p *540p *720p †1100p *1145p §900 §1012p
+| 2.9 North Broad Street {+} | 543 811 1111 1231p 126p 431p ♮508p ♮547p 726p 1106p 1152p 906 1018p
+| 5.1 Wayne Junc. {+} | 549 816 1116 1236p 132p 437p ♮513p ♮553p 731p 1112p 1158p 911 1024p
+| 10.8 Jenkintown (Wyncote) {+} | 606 825 1126 1244p 140p 447p d523p 602p 741p 1123p - 921 1035p
+| 24.4 Lansdale {+} | 644 845 1145 117p 202p 525p 546p 622p 800p 1154p 1226 940 1107p
+| 26.1 Orvilla | f654 - - - f204p 529p - 625p - - - - -
+| 27.1 Hatfield {+} | 658 849 1150 122p 207p 532p 550p 628p 805p 1159p - 945 1112p
+| 29.6 Souderton {+} | 705 853 1155 127p 212p 537p 554p 633p 810p 1204 - 950 1118p
+| 30.9 Telford {+} | 711 856 1158 130p 215p 540p 557p 636p 813p 1207 - 953 1122p
+| 33.6 Sellersville {+} | 717 901 1203p 135p 220p 545p 602p 641p 818p 1212 - 958 1127p
+| 35.0 Perkasie {+} | 724 905 1207p 139p 224p 549p 606p 645p 822p 1217 ♯1239 1002 1134p
+| 37.1 Rockhill | f731 - - - f229p f554p - - - - - - -
+| 40.2 Quakertown {+} | 740 915 1217p 149p 234p 600p 616p 655p 832p 1227 ♯1248 1012 1146p
+| 43.7 Shelly | 746 - - - 239p 606p - - - - - - -
+| 45.8 Coopersburg {+} | 753 - - v157p 243p 611p 623p z703p y840p v1235 - - v1153p
+| 47.6 Centre Valley | 756 - - v200p 246p 615p - v706p - - - - -
+| 50.5 Bingen | 801 - - - 251p v620p d629p z710p - - - - -
+| 52.6 Hellertown {+} | 806 - - v208p 255p 625p d634p z715p y848p - - - -
+| 56.6 Bethlehem {+} | 822 943 1245p 218p 305p 633p 644p 725p 900p 1259 113 1040 1215
+| ^ [ARRIVE | AM AM PM PM PM PM PM PM PM AM AM AM AM
+
+[table 7] Philadelphia and Bethlehem (to Philadelphia)
+at: 0.11 0.355 0.66 0.565
+date: 1947-09-28
+clock: Eastern
+reads: down
+cols: | 352 356 306 358 312 316 1370 322 376 328 2316 2370 2384
+note 306 = Through train Binghamton to Philadelphia via D. L. & W. R.R. (printed sideways)
+| ^ [LEAVE | AM AM AM AM AM AM PM PM PM PM AM PM PM
+| Bethlehem | a500 a540 *603 a620 *737 a1035 k245p a425p a530p *650p b1035 b145p b840p
+| Hellertown | 509 - - 629 - - 253p 433p 539p - - 153p 848p
+| Bingen | 514 - - 634 - - 257p 437p 543p - - 157p 852p
+| Centre Valley | f519 - - 640 - - 301p - 548p - - 201p 856p
+| Coopersburg | 524 - - 644 - - 305p 445p 553p - - 205p 900p
+| Shelly | 529 - - 649 - - - - 558p - - 210p 904p
+| Quakertown | 535 606 - 655 803 1102 314p 454p 604p 717p 1101 215p 909p
+| Rockhill | f540 - - - - - - - f609p - - f219p -
+| Perkasie | 545 615 - 705 813 1112 324p 503p 614p 727p 1110 225p 919p
+| Sellersville | 548 618 - 709 816 1116 327p 507p 619p 730p 1113 228p 922p
+| Telford | 553 623 - 714 821 1121 332p 511p 624p 735p 1117 232p 927p
+| Souderton | 557 627 - 718 825 1125 335p 515p 630p 739p 1121 235p 931p
+| Hatfield | 602 632 - 723 830 1130 339p 519p 635p 744p 1126 238p 936p
+| Orvilla | f606 - - 725 - - - - v637p - - f240p f939p
+| Lansdale | 610 637 e656 731 836 1136 345p 525p 645p 750p 1131 244p 942p
+| Jenkintown (Wyncote) | 644 711 e721 753 856 1155 415p 547p 725p 808p 1150 317p 1010p
+| Wayne Junc. | 656 721 731 802 905 1204p 424p 557p 735p 817p 1200 327p 1021p
+| North Broad Street | 703 725 735 806 909 1209p 428p 603p 741p 823p 1205p 332p 1026p
+| Reading Terminal | 714 733 745 813 917 1217p 436p 610p 750p 830p 1212p 340p 1033p
+| ^ ar Philadelphia | AM AM AM AM AM PM PM PM PM PM PM PM PM
+[note] MISPRINT? No. 2316 Wayne Junc. 12 00 (noon) is printed light.
+
+[table 8] Philadelphia and Pottsville
+at: 0.66 0.10 0.81 0.565
+date: 1947-09-28
+cols: | -
+= + Philadelphia {rail-auto}
+| 0 Reading Term. | .
+| 0.8 Spring Garden St. | .
+| 1.8 Columbia Avenue | .
+| 2.9 North Broad St. | .
+| 3.9 22d Street | .
+| 5.5 East Falls {+} | .
+| 6.4 Wissahickon {+} | .
+| 7.6 Manayunk {+} | .
+| 13.5 Conshohocken {+} | .
+| 17.2 Norristown (DeKalb St.) {rail-auto} | .
+| 19.1 Abrams | .
+| 21.5 Port Kennedy (Betzwood) {+} | .
+| 23.7 Valley Forge | .
+| 24.9 Perkiomen Jn. | .
+| 27.7 Phœnixville {+} | .
+| 32.0 Royersford (Spring City) {+} | .
+| 34.4 Linfield (Parker Ford) {+} | .
+| 37.3 Sanatoga | .
+| 40.5 Pottstown {+} | .
+| 42.2 Stowe | .
+| 44.7 Douglassville | .
+| 47.1 Monocacy | .
+| 49.5 Birdsboro {+} | .
+| 52.3 Lorane | .
+| 54.4 Neversink | .
+| 58.1 Franklin St. | .
+| 58.8 Reading {+ rail-auto} | .
+| 63.2 Tuckerton | .
+| 64.9 Rickenbach | .
+| 66.3 Leesport {+} | .
+| 67.4 Dauberville | .
+| 68.6 Mohrsville | .
+| 70.2 Shoemakersville | .
+| 72.8 Berne | .
+| 75.3 Hamburg {+} | .
+| 78.3 Port Clinton {+} | .
+| 80.9 Stony Creek | .
+| 83.5 Auburn | .
+| 86.4 Landingville | .
+| 89.1 Schuylkill Haven {+} | .
+| 90.0 Cressona | .
+| 93.6 Pottsville {+} | .
+[note] Table 8 prints only miles and stations on this page; for times see pages 358-361.
+
+[table 6] Philadelphia, Lansdale and Doylestown—Additional Sunday and Holiday Trains
+at: 0.11 0.565 0.96 0.80
+date: 1947-09-28
+clock: Eastern
+cols: 2485 2445 2443 2439 2433 2475 2425 2421 2417 2413 2471 2405 | 2470 2478 2410 2418 2482 2426 2434 2438 2442 2446 2450 2456
+PM PM PM PM PM PM PM PM AM AM AM AM | lve Philadelphia arr | AM AM AM PM PM PM PM PM PM PM PM PM
+b925p b825p b725p b525p b325p b225p b125p b1225p b1125 b1025 b925 b825 | Reading Terminal | 736 935 1035 1235p 133p 238p 436p 535p 636p 735p 853p 1136p
+- - - - - ●222p ●122p ●1222p ●1122 - - 827 | Spring Garden Street | - - - - - - - - - - - -
+●924p - - - - ●224p ●124p - - - - - | Columbia Avenue | - - - - - - - 531p - - - -
+930p 830p 731p 530p 330p 230p 130p 1230p 1130 1030 930 831 | North Broad Street | 730 929 1029 1229p 127p 232p 430p 529p 630p 729p 847p 1130p
+- - - - - - - - - - - - | Tioga | - - - - - - - - - - - 1127p
+935p 835p 735p 535p 335p 235p 135p 1235p 1135 1035 935 835 | Wayne Junction | 725 925 1025 1225p 123p 227p 425p 525p 625p 725p 843p 1125p
+937p 837p 737p 537p 337p 237p 137p 1237p 1137 1037 937 837 | Logan | 723 923 1023 1223p 121p 225p 423p 523p 623p 723p 841p 1123p
+939p 839p 739p 539p 339p 239p 139p 1239p 1139 1039 939 839 | Tabor | 721 921 1021 1221p 119p 223p 421p 521p 621p 721p 839p 1121p
+941p 841p 741p 541p 341p 241p 141p 1241p 1141 1041 941 841 | Fern Rock | 719 919 1019 1219p 117p 221p 419p 519p 619p 719p 837p 1119p
+943p 843p 743p 543p 343p 243p 143p 1243p 1143 1043 943 843 | Oak Lane | 717 917 1017 1217p 115p 219p 417p 517p 617p 717p 835p 1117p
+945p 845p 745p 545p 345p 245p 145p 1245p 1145 1045 945 845 | Elkins Park | 715 915 1015 1215p 113p 217p 415p 515p 615p 715p 833p 1115p
+948p 848p 748p 548p 348p 248p 148p 1248p 1148 1048 948 847 | Jenkintown (Wyncote) | 712 912 1012 1212p 110p 214p 412p 512p 612p 712p 830p 1112p
+950p 850p 750p 550p 350p 250p 150p 1250p 1150 1050 950 849 | Glenside | 709 909 1009 1209p 107p 212p 409p 509p 609p 709p 828p 1109p
+952p 852p 752p 552p 352p 252p 152p 1252p 1152 1052 952 851 | North Hills | 707 907 1007 1207p 105p 210p 407p 507p 607p 707p 826p 1107p
+954p 854p 754p 554p 354p 254p 154p 1254p 1154 1054 954 853 | Oreland | 705 905 1005 1205p 103p 208p 405p 505p 605p 705p 824p 1105p
+f956p f856p f756p f556p f356p f256p f156p f1256p f1156 f1056 f956 f855 | Fellwick | f703 f903 f1003 f1203p f101p f206p f403p f503p f603p f703p f822p f1103p
+958p 858p 758p 558p 358p 258p 158p 1258p 1158 1058 958 857 | Fort Washington | 701 901 1001 1201p 1259p 204p 401p 501p 601p 701p 820p 1101p
+1000p 900p 800p 600p 400p 300p 200p 100p 1200 1100 1000 859 | Ambler | 658 858 958 1158 1256p 201p 358p 458p 558p 658p 817p 1058p
+1003p 903p 803p 603p 403p 303p 203p 103p 1203p 1103 1003 901 | Penllyn | 656 856 956 1156 1254p 159p 356p 456p 556p 656p 815p 1056p
+1005p 905p 805p 605p 405p 305p 205p 105p 1205p 1105 1005 903 | Gwynedd Valley | 654 854 954 1154 1252p 157p 354p 454p 554p 654p 813p 1054p
+1009p 909p 809p 609p 409p 309p 209p 109p 1209p 1109 1009 907 | North Wales | 650 850 950 1150 1248p 153p 350p 450p 550p 650p 809p 1050p
+- - - - - - - - - - - - | Pennbrook | f648 f848 f948 f1148 f1246p f151p f348p f448p f548p - f807p f1048p
+1013p 913p 813p 613p 413p 313p 213p 113p 1213p 1113 1013 911 | arr Lansdale lve | b645 b845 b945 b1145 b1243p b148p b345p b445p b545p b645p b804p b1045p
+. . . . PM . PM PM . AM . AM | ^ | . . AM . . PM PM PM . PM . .
+[note] MISPRINT? No. 2417 Ambler 12 00 (noon) is printed light.
+
+[table 6] Philadelphia, Lansdale and Doylestown (Lansdale-Doylestown part, with its own line of train numbers)
+at: 0.11 0.78 0.96 0.865
+date: 1947-09-28
+clock: Eastern
+cols: 2485 2499 2497 2495 - 2475 - - 2493 - 2471 - | 2470 2478 - 2492 2482 - - - 2494 - 2496 2498
+1013p 945p 818p 625p . 313p . . 1218p . 1013 . | lve Lansdale arr | 645 845 . 1140 1243p . . . 540p . 800p 940p
+f1016p 948p 821p 628p . f316p . . 1221p . f1016 . | Fortuna | f641 f841 . 1135 f1239p . . . 535p . 755p 935p
+1018p 951p 824p 631p . 318p . . 1224p . 1018 . | Colmar | 639 839 . 1133 1237p . . . 533p . 753p 933p
+1022p 955p 828p 635p . 322p . . 1228p . 1022 . | Chalfont | 635 835 . 1129 1233p . . . 529p . 749p 929p
+1025p 959p 832p 639p . 325p . . 1234p . 1025 . | New Britain | 632 832 . 1125 1230p . . . 525p . 745p 925p
+f1027p 1002p 835p 642p . f327p . . 1237p . f1027 . | Farm School | f630 f830 . 1123 f1228p . . . 523p . 743p 923p
+1030p 1005p 838p 645p . 330p . . 1240p . 1030 . | Doylestown | b627 b827 . b1120 b1225p . . . b520p . b740p b920p
+PM PM PM PM . PM . . PM . AM . | ^ ARRIVE] [LEAVE | AM AM . AM PM . . . PM . PM PM

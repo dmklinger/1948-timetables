@@ -1,0 +1,199 @@
+format: 2
+page: rail_0130
+printed: 120
+kind: timetable
+company: The New York, New Haven and Hartford Railroad Co.
+
+[signs]
+* = Daily
+† = daily, except Sun.
+‡ = daily, except Sat.
+§ = Sun. only
+a = stops Fri. only on notice to conductor
+b = arrives 7 12 a.m.
+c = change trains at New Haven
+d = stops Feb. 23 only
+e = stops Mon. only on notice to conductor to leave passengers from New Haven and beyond—stops Tues. through Sat. to leave passengers from New York, does not stop on Sun.
+f = stops only on signal or on notice to conductor
+k = Sat. only
+n = Fri. and Sun. only
+o = stops Feb. 22 only
+s = stops Sun. only
+◗ (half moon) = Also runs Feb. 23.
+△ = Will not run Feb. 23.
+□ = Will not run Sun., Feb. 22.
+■ = By motor coach connecting with train at New London; railroad tickets will be honored.
+♮ = Daily, except Saturday and Sunday.
+● = No baggage service on this train.
+⊙ = Via Submarine Base.
+✓ = Will not run holidays.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+⊡ = For complete schedule of express trains at this station, see Table I.
+▲ = see Note ▲
+
+[note] NOTE ▲—Stops of outbound trains at 125th St. Station are to take passengers only; of inbound trains to leave only.
+[note] NOTE ⊡—For complete schedule of express trains at this station, see Table I.
+[note] Eastern Standard time.
+
+[table 19] New Haven to New London and Providence
+at: 0.09 0.145 0.97 0.475
+date: 1947-09-28
+clock: Eastern
+text: For schedules additional express trains between New Haven, New London and Providence, see Table I.
+reads: down
+cols: | 4 32 186 508 6 8 10 12 182 188 14 14-400 22 174 20 24 42 58-402 176 30 28 170 124 126
+name 4 = The Narragansett.
+name 186 = The Quaker.
+name 6 = The Roger Williams.
+name 8 = The Murray Hill.
+name 10 = The Mayflower.
+name 12 = The Bay State.
+name 182 = The William Penn.
+name 188 = The Pilgrim.
+name 14 = The Bostonian.
+name 22 = Yankee Clipper.
+name 174 = The Colonial.
+name 20 = The Puritan.
+name 24 = The Shoreliner
+name 42 = The Shoreliner.
+name 176 = The Senator.
+name 30 = Advance Gilt Edge.
+name 28 = The Gilt Edge.
+name 170 = The Patriot.
+name 124,126 = State of Maine.
+| ^ LEAVE (East. time.) | . . . . ● . . . . . . . . . . . . . . ● . . . .
+| New York— | AM AM . . AM AM AM AM . . Noon kNoon PM . PM PM PM ♮PM . PM PM . PM PM
+| Gd. Cent. Tern. {+} | †1245 §110 . . *700 *800 *900 *1000 . . *1200p c1200p *100p . *300p †400p §400p c410p . n555p *600p . ‡900p k1000p
+| 125th St. {+} (Note▲) | - - . . 710 810 910 1010 . . 1210p c1210p - . 310p 410p 410p c420p . - 610p . 910p 1010p
+---
+| New York— | . . AM . . . . . AM AM . . . PM . . . . PM . . PM . .
+| Penna. Station. {+} | . . *230 . . . . . *1000 *1100 . . . *200p . . . . *500p . . *700p . .
+---
+| ^ {rail-auto} LEAVE | AM AM AM . AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| 0 New Haven (Note ⊡) {+} | †300 §307 *408 . *840 *940 *1030 *1135 *1145 *1240p *130p k145p *230p *340p *435p †530p §540p ♮555p *645p n735p *740p *840p ‡1055p k1150p
+| 9.1 Branford | - - - . - - - - - - - 202p - - - - - 612p - - - - - -
+| 11.4 Pine Orchard | - - - . - - - - - - - 207p - - - - - 616p - - - - - -
+| 12.5 Stony Creek | - - - . - - - - - - - 210p - - - - - 619p - - - - - -
+| 14.0 Leete's Island | - - - . - - - - - - - 213p - - - - - 622p - - - - - -
+| 16.8 Guilford | - - - . - - - - - - - 217p - - - - - 627p - - - - - -
+| 20.9 Madison {+} | - - - . - - - - - - - 223p - - - a557p - 634p - - - - - -
+| 24.6 Clinton, Conn. {+} | - - - . - - e1059 - - - - 228p - - - - - 640p - - - - - -
+| 33.0 Saybrook (Note ⊡) {+} | - 344 - . - 1018 1111 - - 117p 207p 237p - 417p - 610p 617p 654p 724p - 817p - 1135p 1229
+| 48.8 East Lyme and Niantic | - - - . - - - - - - - 255p - - - - - 715p - - - - - -
+| 50.8 New London (Note ⊡) {+} ar. | 400 408 505 AM 938 1040 1134 1232p 1242p 139p 229p 308p 326p 438p 531p 633p 638p 727p 746p 832p 839p 938p 1159p 1252
+| 50.8 New London (Note ⊡) {rail-auto} lv | 415 420 513 †635 938 1043 1138 1235p 1245p 142p 232p PM 328p 443p 534p 638p 643p PM 751p 835p 844p 943p 1204 100
+| 58.2 Noank | - - - 647 - - - - - - - . - - - - - . - - - - - -
+| 59.5 West Mystic | - - - 649 - - - - - - - . - - - - - . - - - - - -
+| 60.3 Mystic {+} | - - - 658 - - f1154 - - - - . - - - a652p - . - - - - - -
+| 63.7 Stonington | - - - 704 - - - - - - - . - - - a657p - . - - - - - -
+| 69.2 Westerly (Note ⊡) {+} | - 448 538 b727 - 1108 1205p 100p 109p 207p 257p . - 508p 559p 705p 708p . 816p - 908p - - -
+| 81.0 Shannock | - - - 748 - - - - - - - . - - - - - . - - - - - -
+| 81.7 Kenyons | - - - 752 - - - - - - - . - - - - - . - - - - - -
+| 86.0 Kingston, R.I. (Note ⊡) {+} | - - 557 804 1017 - 1227p - - 225p 316p . - 529p - 725p 729p . - - 926p - - -
+| 93.6 Wickford Junc. {+} | - - - 817 - - - - - - - . - - - - - . - - - - - -
+| 99.7 East Greenwich | - - - 824 - - - - - - - . - - - - - . - - - - - -
+| 113.0 Providence (Note ⊡) {+} | 535 555 627 842 1045 1153 1258p 147p 157p 257p 347p . 432p 602p 648p 756p 801p . 908p 947p 956p 1052p 120 210
+| ^ {rail-auto} ARRIVE | AM AM AM AM AM AM PM PM PM PM PM . PM PM PM PM PM . PM PM PM PM AM AM
+---
+| Back Bay {+} | 645 722 740 952 1135 1245p 155p 240p 250p 350p 440p . 525p 655p 740p 850p 855p . 1005p 1040p 1100p 1145p . .
+| 156.8 South Station {+} | 650 727 745 957 1140 1250p 200p 245p 255p 355p 445p . 530p 700p 745p 855p 900p . 1010p 1045p 1105p 1150p . .
+| ^ Boston. {rail-auto} ARRIVE | AM AM AM AM AM PM PM PM PM PM PM . PM PM PM PM PM . PM PM PM PM . .
+
+[table 19] Providence to New London and New Haven
+at: 0.09 0.475 0.97 0.80
+date: 1947-09-28
+clock: Eastern
+text: For schedules additional express trains between Providence, New London and New Haven, see Table I.
+reads: down
+cols: | 187 5 125 401-67 7 9 175 11 13 177 23 525 15 171 183 521 29 31 189 165 33 43 45 197 179
+name 187 = The Quaker.
+name 5 = The Narragansett.
+name 125 = State of Maine.
+name 7 = The Roger Williams.
+name 9 = The Murray Hill.
+name 175 = The Colonial.
+name 11 = The Bay State.
+name 13 = Forty-Second St. Express.
+name 177 = The Senator.
+name 23 = Yankee Clipper.
+name 15 = The New Yorker.
+name 171 = The Patriot.
+name 183 = The Pilgrim.
+name 29 = The Gilt Edge.
+name 31 = The Sundown.
+name 189,165 = The William Penn.
+name 33,43 = The Pershing Square.
+name 45 = The Commander.
+name 197,179 = Hell Gate Express.
+| ^ LEAVE | . . . . ● . . . . . . . . . . . . . . . . . ● . .
+| Boston— | AM AM . . AM AM AM AM AM Noon PM . PM PM PM . PM PM PM PM PM PM PM PM PM
+| South Station | *1205 †1245 . . *700 *800 *900 *1000 *1100 *1200p *100p . *200p *300p *400p . *505p §555p †600p §600p †700p §700p *800p §900p †900p
+| Back Bay | 1210 1250 . . 705 805 905 1005 1105 1205p 105p . 205p 305p 405p . 510p 600p 605p 605p 705p 705p 805p 905p 905p
+---
+| ^ LEAVE | AM AM AM . AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| Providence (Note ⊡) | *110 †210 *315 . *755 *855 *1000 *1055 *1155 *100p *155p k210p *300p *356p *500p ♮530p *602p §650p †659p §655p †800p §800p *855p §1010p †1005p
+| East Greenwich | - - . . - - - - - - - 227p - - - 548p - 707p - - 819p - - - -
+| Wickford Junc | - - - . - - - - - - - 236p - - - 558p - - - - - - - - -
+| Kingston, R.I. (Note ⊡) | - - - . 823 - 1032 - 1225p 129p - 248p 330p 425p 531p 613p - - 730p 725p - 830p - 1040p 1034p
+| Kenyons | - - - . - - - - - - - 253p - - - 640p - - - - - - - - -
+| Shannock | - - - . - - - - - - - 256p - - - 643p - - - - - - - - -
+| Westerly (Note ⊡) | - - - . - 940 1053 - 1243p 151p - 317p 352p 446p 550p 706p - - 750p 745p - 850p - 1100p 1052p
+| Stonington | - - - . - - - - - - - 325p - - - 715p - - - - - - - - -
+| Mystic | - - - . - - - - - - - 332p - - - 721p - - - - - - - - -
+| West Mystic | - - - . - - - - - - - - - - - - - - - - - - - - -
+| Noank | - - - . - - - - - - - - - - - - - - - - - - - - -
+| New London (Note ⊡) | 220 340 432 AM 901 1004 1119 1201p 107p 215p 259p 350p 417p 509p 615p 754p 707p 800p 813p 810p 911p 914p 959p 1124p 1116p
+| New London (Note ⊡) | 225 350 437 †615 903 1007 1123 1203p 109p 220p 301p PM 422p 511p 619p PM 711p 803p 818p 815p 919p 919p 1001p 1131p 1129p
+| East Lyme and Niantic | - - - 625 - - - - - - - . - - - . - - - - - - - - -
+| Saybrook (Note ⊡) | - - - 640 926 1030 1146 - 132p 243p - . 445p - 642p . - - - 839p 943p 944p - 1154p 1151p
+| Clinton, Conn. | - - - 653 - - - - - - - . - - - . - - - - - - - - -
+| Madison | - - - 701 - - - - - - - . - - - . - - - - - 959p - - -
+| Guilford | - - - 711 - - - - - - - . - - - . - - - - - - - - -
+| Leete's Island | - - - 715 - - - - - - - . - - - . - - - - - - - - -
+| Stony Creek | - - - 718 - - - - - - - . - - - . - - - - - - - - -
+| Pine Orchard | - - - 721 - - - - - - - . - - - . - - - - - - - - -
+| Branford | - - - 730 - - - - - - - . - - - . - - - - - - - - -
+| New Haven (Note ⊡) | 325 500 540 745 1002 1108 1224p 102p 210p 323p 357p . 525p 607p 720p . 810p 905p 915p 920p 1022p 1028p 1058p 1232 1229
+| ^ ARRIVE | AM AM AM AM AM AM PM PM PM PM PM . PM PM PM . PM PM PM PM PM PM PM AM AM
+---
+| Penna. Station | 530 . . . . . 210p . . 512p . . . 743p 905p . . . 1100p 1100p . . . 230 240
+| New York— | AM . . . . . PM . . PM . . . PM PM . . . PM PM . . . AM AM
+---
+| 125th St. (Note ▲) | . 649 718 - 1123 1234p . 225p 330p . 519p . 700p . . . 935p 1025p . . 1159p 1159p 1229 . .
+| Gd. Cent. Term. | . 700 730 925 1133 1245p . 235p 340p . 530p . 710p . . . 945p 1035p . . 1210 1210 1240 . .
+| ^ New York. ARRIVE | . AM AM AM AM PM . PM PM . PM . PM . . . PM PM . . AM AM AM . .
+
+[table 20] New London to Norwich. Connecticut Co. Bus Schedule. (Via Connecticut College.)
+at: 0.45 0.805 0.96 0.875
+date: 1948-01
+clock: Eastern
+company: Connecticut Co.
+text: Railroad tickets not accepted; pay fare on Bus.
+reads: down
+cols: | Bus Bus@2 Bus@3 Bus@4 Bus@5 Bus@6 Bus@7 Bus@8
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8 = Bus
+note Bus@6 = Then every half hour until (printed sideways between this column and the next)
+note Bus@7 = Then every hour until (printed sideways between this column and the next)
+| ^ LEAVE | ■AM ■AM ■AM AM ✓AM AM PM Night
+| New London {+} | †1210 †100 †450 *700 †730 *800 *900p *1200p
+| Connecticut College | . . . 710 740 810 910p 1210
+| (Franklin Square) | 1245 135 525 743 813 843 943p 1243
+| Norwich, Conn. ARR. | AM AM AM AM AM AM PM AM
+[note] MISPRINT? The midnight bus "*12 00" under "Night" is printed bold.
+
+[table 20] Norwich to New London. Connecticut Co. Bus Schedule.
+at: 0.45 0.875 0.96 0.94
+date: 1948-01
+clock: Eastern
+company: Connecticut Co.
+reads: down
+cols: | Bus Bus@2 Bus@3 Bus@4 Bus@5 Bus@6 Bus@7 Bus@8 Bus@9
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9 = Bus
+note Bus@5 = Then every half hour until (printed sideways between this column and the next)
+note Bus@6 = Then every hour until (printed sideways between this column and the next)
+| ^ LVE. | ■AM ■AM AM ✓AM AM PM PM ■PM PM
+| Norwich, Conn. (Franklin Square) | †1212 †400 *615 †645 *715 *845p *1045p ‡1120p *1130p
+| Connecticut College | . . 648 718 748 918p 1118p . ⊙
+| New London | 1247 435 658 728 758 928p 1128p 1155p 1218
+| ^ ARRIVE | AM AM AM AM AM PM PM PM AM

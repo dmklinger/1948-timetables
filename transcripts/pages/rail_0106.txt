@@ -1,0 +1,135 @@
+format: 2
+page: rail_0106
+printed: 96
+kind: timetable
+company: Boston and Maine Railroad
+text: Line of the Minute Man
+text: "Minute Man Service"
+
+[signs]
+* = Daily.
+† = Daily, except Sunday
+§ = Sunday only.
+b = Stops to receive passengers for Boston or Cambridge.
+c = Daily, except Saturday and Sunday.
+d = Stops only to take passengers.
+e = Stops to leave passengers.
+f = Stops on signal.
+g = Stops to leave passengers from Boston or Cambridge.
+k = Saturday only.
+s = Stops Sunday only.
+z = Stops to leave from Boston.
+▲ = Will not run October 13, November 11, 27, December 25, January 1, February 23 or April 19.
+● = No checked baggage handled west of Ayer.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] A torn corner of the scan takes away the number of the column between 5005 and 97, and part of the first figure of No. 5005.
+[note] Many columns print "A M" or "P M" (once "*A M", No. 5502, written at the head) again in the cell just above their first or below their last figure; these marks are written here only at the head and foot of the tables. Where the head of a column has dots, its mark stands in the column above its first figure.
+[note] MISPRINT? The figures "12 00" in Nos. 512, 54 and 64 are printed light (AM), though they are noon by the order of the times.
+
+[table 6] Boston to Troy, N.Y.
+at: 0.07 0.13 0.90 0.54
+date: 1948-03-01
+clock: Eastern Standard
+cols: 51 5501 501 503 55 5609 5503 57 507 509 511 5611 5507 59 513 5509 515 517 5205 61 5511 521 63 523 5551 65 67 5003 95 5005 - 97
+name 5503 = Green Mountain. (printed sideways)
+name 59 = Minute Man. (printed sideways)
+name 5509 = Monadnock. (printed sideways)
+name 5511 = Mount Royal. (printed sideways)
+name #31 = Mount Royal. (printed sideways)
+note 5501 = Train for Bellows Falls. (printed sideways)
+note 5503 = Train for Bellows Falls. (printed sideways)
+note 5507 = Train for Bellows Falls. (printed sideways)
+note 5509 = Train for Bellows Falls. (printed sideways)
+note 5511 = Train for Bellows Falls. (printed sideways)
+note 5551 = Train for Bellows Falls. (printed sideways)
+note #31 = Train for Bellows Falls. (printed sideways; the number is torn off)
+note 509 = No checked baggage handled on this train. (printed sideways)
+note 5205 = No checked baggage handled on this train. (printed sideways)
+note 521 = Train runs to Worcester. (printed sideways)
+AM . AM ▲ AM . AM AM ▲ PM PM . PM PM PM PM ▲ ▲ PM PM PM PM ●PM PM . . AM PM PM PM PM ●PM | ^ [LEAVE
+†215 . †625 †803 †830 . *900 †1115 †1220p k100p k127p . †300p *400p †420p *510p c514p c522p †535p †605p †745p †945p †1115p †1145p . . §810 §130p §620p §650p? §805p §1130p | 0 Boston {+ {rail-auto}}
+- . 633 811 838 . 908 1123 1228p - 135p . 308p 407p 428p d518p - 530p d543p 613p 753p 953p - 1153p . . 818 138p 628p 658p 813p 1138p | 3.4 Cambridge {+ {rail-auto}}
+- . 639 818 - . - - 1236p 113p 143p . - - 437p - - 540p - - - - - 1202 . . - - - - - - | 7.4 Waverley {+}
+233 . 648 823 848 . 919 1136 1241p 119p 148p . 319p - 443p - - 548p 553p 622p 802p 1004p - 1207 . . 833 148p 638p 708p 823p 1148p | 9.9 Waltham {+}
+- . 705 845 - . - 1149 1255p 135p 204p . 328p - 457p - 538p - 609p 633p - 1024p - 1226 . . e842 200p - 723p - 1203 | 16.7 Lincoln
+248 . 716 853 902 . - 1156 100p 141p 210p . 336p - 507p - 544p 610p 614p 640p 815p 1030p 1143p 1232 . . 848 206p 652p 729p 837p 1208 | 20.1 Concord {+}
+253 . 721 857 - . - 1202p 104p 145p 214p . - - 512p - 548p - 618p - - 1035p - 1236 . . f852 210p - 732p - e1211 | 21.9 West Concord {+}
+300 . 727 903 - . 938 1209p 110p 151p 219p . - - 518p - 554p 618p 624p 647p - 1043p - 1241 . . 858 216p 700p 737p - 1216 | 25.1 South Acton {+}
+- . 731 . - . - 1213p . . 223p . - - 521p - 557p . . 651p - g1048p - e1244 . . f902 220p - f741p - e1220 | 26.8 West Acton
+z309 . 739 . - . - 1221p . . 231p . - - 530p - 606p . . 657p - g1056p - e1251 . . e909 227p - f748p - e1227 | 31.5 Littleton
+323 . 800 . 920 . 953 1233p . . 239p . 357p - 543p 557p 614p . . 708p 840p 1115p 1215 1258 . . 923 235p 715p 755p 858p 1236 | 36.1 Ayer {+}
+- . 809 . - . - 1240p . . 245p . e403p - 549p e602p f620p . . g713p - . - e104 . . e929 241p - f801p - e1243 | 39.4 Shirley
+343 . 825 . - . 1006 1252p . . 254p . - - 602p - 630p . . 721p - . - 113 . . 939 250p - f811p - e1253 | 45.3 No. Leominster {+}
+356 †425 835 . 940 . 1017 104p . . 301p . 425p 500p 610p 615p 638p . . 740p 858p . 1234 123 §505 . 953 300p 734p 819p 916p 107 | 49.6 Fitchburg {+ {rail-auto}}
+- 444 . . - . f1036 121p . . . . 444p - . . . . . 759p . . - . 523 . - . e752p . . - | 59.9 So. Ashburnham {+}
+427 . . . 1007 . . 136p . . . . . 525p . . . . . 816p . . 103 . . . 1022 . 802p . . 131 | 64.7 Gardner {+}
+434 . . . 1015 . . 145p . . . . . - . . . . . 825p . . - . . . f1030 . 809p . . - | 70.5 Baldwinville {+}
+455 . . . 1036 . . 208p . . . . . 550p . . . . . 854p . . e127 . . . 1048 . 830p . . e156 | 81.9 Athol {+}
+504 . . . 1043 . . 215p . . . . . 556p . . . . . 903p . . g134 . . . 1055 . 838p . . g203 | 86.3 Orange {+}
+521 . . . 1058 . . 232p . . . . . - . . . . . 920p . . - . . . f1110 . 854p . . - | 97.3 Millers Falls {+}
+539 . . . 1110 . . 247p . . . . . 620p . . . . . 935p . . 202 . . . 1123 . 908p . . 230 | 105.6 Greenfield {+} arr
+605 . . . 1128 . . 305p . . . . . 628p . . . . . . . . 250 . . §650 1135 . . . . 235 | 105.6 Greenfield lve
+624 . . . 1148 . . 325p . . . . . 648p . . . . . . . . - . . 710 1154 . . . . e254 | 118.6 Shelburne Falls {+}
+720 . . . 1236p . . 413p . . . . . 730p . . . . . . . . 410 . . 800 1240p . . . . 338 | 142.4 North Adams {+ {rail-auto}}
+731 . . . 1245p . . 423p . . . . . 738p . . . . . . . . e417 . . 809 1248p . . . . e346 | 147.0 Williamstown {+}
+759 . . . 106p . . 452p . . . . . 759p . . . . . . . . - . . 836 109p . . . . - | 163.4 Hoosick Falls {+}
+807 . . . f112p *333p . 505p . . . . . - . . . . . . . . - . . 843 e115p . . . . - | 167.6 Eagle Bridge {+}
+818 . . . f121p - . 517p . . . *735p . - . . . . . . . . - . . f853 f125p . . . . - | 174.1 Johnsonville {+}
+850 . . . 150p 405p . 545p . . . 805p . 835p . . . . . . . . 545 . . 920 150p . . . . 510 | 190.4 Troy {+} arr
+---
+. . . . 200p 555p . 555p . . . 850p . 850p . . . . . . . . . . . . 200p . . . . . | 190.4 Troy (N.Y.C.R.R.) lv
+. . . . 220p 620p . 620p . . . 910p . 910p . . . . . . . . . . . . 220p . . . . . | 196.6 Albany {ditto}
+AM . . . . PM . PM . . . PM . PM . . . . . . . . AM . . AM PM . . . . AM | ^ [ARRIVE
+
+[table 6] Troy, N.Y., to Boston.
+at: 0.07 0.56 0.74 0.97
+date: 1948-03-01
+clock: Eastern Standard
+cols: 502 506 5202 5502 508 5504 52 512 54 5604 520 522 5508 5606 58 5510 524 60 62 5004 5550 64 5006 5008 5512 68 66
+name 5502 = Mount Royal. (printed sideways)
+name 58 = Minute Man. (printed sideways)
+name 5510 = Green Mountain. (printed sideways)
+name 5512 = Green Mountain. (printed sideways)
+note 5202 = No checked baggage handled on this train. (printed sideways)
+note 5502 = Train from Bellows Falls. (printed sideways)
+note 5504 = Train from Bellows Falls. (printed sideways)
+note 5508 = Train from Bellows Falls. (printed sideways)
+note 5510 = Train from Bellows Falls. (printed sideways)
+note 5512 = Train from Bellows Falls. (printed sideways)
+note 5550 = Train from Bellows Falls. (printed sideways)
+. . . *AM . . . ▲ AM . . ▲ . AM AM . ▲ AM . . . . . . . . . | ^ [LEAVE
+. . . . . . . . †645 . . . . *1120 *1120 . . †1120 . . . . . . . . . | lv Albany (N.Y.C.R.R.)
+. . . . . . . . 706 . . . . 1140 1140 . . 1140 . . . . . . . . . | Troy {ditto} arr
+---
+. . . . . . †540 . †750 *800 . . . *1150 *100p . . †225p †510p . . §730 . . . §250p §510p | Troy lve
+. . . . . . - . 822 s828 . . . - - . . 253p 540p . . - . . . e314p 534p | Johnsonville
+. . . . . . - . 834 *842 . . . 1225p - . . 314p 552p . . - . . . f323p 555p | Eagle Bridge
+. . . . . . 620 . 843 . . . . . 138p . . 324p 601p . . 810 . . . 330p 605p | Hoosick Falls
+. . . . . . 641 . 914 . . . . . 158p . . 352p 625p . . 831 . . . 353p 628p | Williamstown
+. . . . . . 657 . 927 . . . . . 208p . . 404p 642p . . 847 . . . 404p 642p | North Adams
+. . . . . . 739 . 1017 . . . . . d245p . . 449p f720p . . 928 . . . f445p f720p | Shelburne Falls
+. . . . . . 756 . 1034 . . . . . 302p . . 506p 738p . . 945 . . . 502p 738p | Greenfield arr
+. . . . †615 . 820 . 1100 . . . . . 305p . . 520p 805p §710 . 1003 . . . 520p 805p | Greenfield lve
+. . . . 631 . - . f1113 . . . . . - . . 538p - f723 . - . . . f535p - | Millers Falls
+. . . . 651 . 848 . 1129 . . . . . - . . 557p - 738 . 1031 . . . 553p f836p | Orange
+. . . . 701 . 858 . 1140 . . . . . 337p . . 606p 841p 745 . 1040 . . . 602p 845p | Athol
+. . . . 720 . f917 . 1200 . . . . . - . . 626p - - . - . . . 622p - | Baldwinville
+. . . . 730 . 930 . 1210p . . . . . 405p . . 640p 910p 811 . 1112 . . . 633p 915p | Gardner
+. . . f627 740 †835 - . f1219p . . . †313p . - . . - - - §1115 - . . . d642p - | So. Ashburnham
+†550 †635 . 706 758 855 958 . 1238p . †130p . 332p . 429p †601p . 707p 940p 837 1128 1142 §300p §505p §551p 703p 940p | Fitchburg
+- 642 . 714 805 902 - . - . f137p . 340p . - - . 714p - - . - 307p 512p - - - | No. Leominster
+- 652 . 724 d813 d910 - . - . f146p . 351p . - - . - - - . - 316p 520p - b718p - | Shirley
+613 659 . 735 820 916 1017 . 100p . 154p . 403p . - 618p . 748p 1005p 855 . 1200 322p 528p - 724p 1000p | Ayer
+620 707 . 742 827 - - . - . 201p . - . - - . - - - . - 328p 535p - - - | Littleton
+627 716 . 752 833 - - . - . f207p . - . - - . - - - . - - - - 735p - | West Acton
+631 720 †742 756 - 929 - †1130 - . 211p †325p 421p . - - †700p 806p - 909 . 1215p 338p 544p - 739p - | South Acton
+637 725 747 801 - 934 - 1135 - . 216p 330p 427p . - - 705p f811p - - . - 343p 549p - 744p - | West Concord
+641 730 752 806 843 938 1038 1139 121p . 220p 334p 432p . - 638p 709p 818p - 916 . 1223p 347p 554p - 748p - | Concord
+647 736 759 814 - 944 - 1145 - . 226p 340p 440p . - - 715p - - - . - 353p 600p - - - | Lincoln
+705 754 815 827 857 957 1055 1200 137p . 237p 355p 454p . - 656p 728p 836p - 932 . 1237p 405p 612p 637p 802p 1032p | Waltham
+710 801 820 - - - - 1204p - . - 359p - . - - 739p - - - . - - 618p - - - | Waverley
+717 809 827 837 907 1007 1106 1212p 147p . 247p 407p 507p . 522p 706p 747p 847p 1046p 942 . 1247p 415p 625p 647p 812p 1042p | Cambridge
+725 817 835 845 915 1015 1115 1220p 155p . 255p 415p 515p . 530p 715p 755p 855p 1055p 950 . 1255p 423p 633p 655p 820p 1050p | Boston
+AM AM AM AM AM AM AM PM PM . PM PM PM . PM PM PM PM PM AM . PM PM PM PM PM PM | ^ [ARRIVE

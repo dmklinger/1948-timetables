@@ -1,0 +1,10 @@
+# python -m pip install -r tools/requirements.txt
+# for tools/rebuild.py
+rapidfuzz>=3
+numpy>=2
+opencv-python-headless
+pillow
+# only for reading new scans (run_all.py and the steps before finalize)
+pymupdf
+rapidocr
+torch

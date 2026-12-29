@@ -1,0 +1,167 @@
+format: 2
+page: rail_0108
+printed: 98
+kind: timetable
+company: Boston and Maine Railroad
+text: "Minute Man Service"
+text: Eastern Standard time.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = daily, except Saturday and Sunday
+c = stops to leave from Worcester and south
+e = stops to leave passengers
+f = stops on signal
+k = Saturday only
+v = stops to discharge from east of Portland
+x = stops Saturday only
+z = stops to leave from Boston
+♯ = No checked baggage handled on this train.
+♮ (looks like a natural sign) = Stops Saturday only, also October 13, November 11, 27, December 25, January 1, February 23 and April 19.
+■ = Will not run October 13, November 11, 27, December 25, January 1, February 23 or April 19.
+● = Stops only on October 13, November 11, 27, December 25, January 1, February 23 and April 19.
+⁝ = Workingmen's train.
+□ = Will not run November 27, December 25 or January 1.
+Ψ = Stops on signal to discharge or receive passengers on October 13, November 11, 27, December 25, January 1, February 23 and April 19.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 8] Boston to Portland, via Dover
+at: 0.12 0.14 0.97 0.33
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+text: For additional trains between Boston and Portland, see Table 11.
+cols: | 101 81 83 2907 105 107 109 11 113 115 117 15 191 119 121 123 125 131 133 137 139 141 143 19 145 147
+name 81,83 = State of Maine.
+name 11 = Kennebec.
+name 15 = Flying Yankee.
+name 19 = Pine Tree.
+| ^ LEAVE | AM . . AM AM AM ■AM AM AM AM ■AM Noon PM PM ♯PM PM ♯PM PM PM ♯PM PM PM ■PM PM PM PM
+| 0 Boston {+ rail-auto} | †230 . . †640 †745 †830 †904 †945 †1015 a1055 †1140 †1200p k1226p †1230p k1245p *115p k125p †140p †230p k301p †328p †355p a400p †430p †432p †455p
+| 4.7 Malden {+} | - . . 651 758 - 916 - 1025 1105 1150 - - 1240p 1255p - 134p 154p 239p 310p 339p - 413p - 443p -
+| 6.7 Melrose {+} | - . . 657 805 - 921 - 1030 1110 1155 - 1241p - 102p - - 204p - 315p 345p - 421p - 449p -
+| 9.9 Wakefield {+} | 250 . . 709 814 - 933 - 1039 1120 1206p - 1249p 1253p 112p - 145p 215p 251p 325p 355p - 433p - 458p -
+| 12.0 Reading {+} | 256 . . 717 818 - 937 - 1043 1125 1210p - 1254p 1258p 117p - 150p 219p 257p 329p 359p - 437p - 503p -
+| 12.5 R'd'gH'lands | - . . - - - 940 - - - 1213p - 1257p - 120p - - 221p - PM - - 440p - - -
+| 22.7 Andover {+} | 316 AM AM 738 837 - AM - 1059 1146 PM - PM 114p PM - 209p PM 313p . 418p 425p PM - 520p -
+| 26.0 Lawrence {+ rail-auto} | 331 †446 §540 754 846 907 . - 1110 1154 . - . 125p . 153p 218p . 322p . 426p 433p . - 527p 533p
+| 32.9 Haverhill {+ rail-auto} | 353 458 555 820 AM 922 . - 1120 AM . - . 140p . 206p PM . 335p . PM 452p . - PM 547p
+| 40.8 Newton Junc. {+} | - - - 835 . - . - AM . . - . 152p . - . . PM . . 526p . - . -
+| 50.4 Exeter {+} | 420 c519 c618 857 . 942 . - . . . - . 208p . 228p . . . . . 544p . - . 613p
+| 55.4 Rockingham | - - - 912 . - . - . . . - . - . - . . . . . 601p . - . -
+| 61.7 Durham {+} | - - - 928 . 957 . - . . . - . 227p . - . . . . . 618p . - . 626p
+| 67.1 Dover {+} | 505 543 640 940 . 1013 . - . . . - . 240p . 255p . . . . . 628p . - . 650p
+| 77.4 N. Berwick {+} | 525 - - AM . 1028 . - . . . - . PM . 309p . . . . . PM . - . 707p
+| 84.9 Wells Beach {+} | - e607 659 . . f1038 . - . . . - . . . f319p . . . . . . . - . 717p
+| 90.0 Kennebunk {+} | 544 f616 f705 . . 1046 . - . . . - . . . 326p . . . . . . . - . 725p
+| 99.1 Biddeford {+} | 603 628 718 . . 1102 . - . . . - . . . 341p . . . . . . . 609p . 740p
+| 103.7 Old Orchard Beach {+} | 614 - - . . 1112 . - . . . - . . . 350p . . . . . . . - . 750p
+| 114.7 Portland {+ rail-auto} | 632 650 745 . . 1130 . 1145 . . . 200p . . . 410p . . . . . . . 632p . 810p
+| ^ ARRIVE | AM AM AM . . AM . AM . . . PM . . . PM . . . . . . . PM . PM
+
+[note] Additional Trains—Leave Boston for Reading Highlands §12 45, ♯k2 00, §4 40, ⁝♯†6 05, §6 17, †6 20, §9 55 p.m.
+
+[table said] Boston-Reading Highlands
+from: note
+cols: - - - - - - -
+§1245p ♯k200p §440p ⁝♯†605p §617p †620p §955p | lv Boston
+
+[table 8] Boston to Portland, via Dover (continued)
+at: 0.12 0.33 0.93 0.52
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 149 151 153 155 157 159 161 167 25 169 171 23 175 177 183 1001 1013 1005 1007 1043 1019 1023 1027 1029 1035 1039
+name 23 = Gull.
+| ^ LEAVE | ♯■ PM ♯■ ♯PM ■♯ □♯ PM PM PM ♯PM PM PM PM PM PM ♯PM AM AM AM PM PM PM PM PM PM PM
+| Boston | †458p †514p a516p †517p a532p †535p †555p †700p *730p †750p †840p ‡930p †940p †1055p †1155p §105 §755 §910 §1030 §200p §330p §510p §610p §735p §845p §1130p
+| Malden | x507p - - 531p - - - 711p - 759p 850p - 950p 1105p 1205 - 806 - 1042 209p 340p - - 746p 855p 1141p
+| Melrose | x511p - 532p ♮538p - - - 717p - 805p 856p - 958p 1111p 1213 - 812 - 1049 214p 345p - - 753p 902p 1146p
+| Wakefield | 522p - 544p 548p 556p 559p - 725p - 815p 906p - 1010p 1121p 1223 - 823 - 1057 223p 354p - - 803p 911p 1158p
+| Reading | 527p - 549p 553p 601p 605p 614p 730p - 819p 911p - 1015p 1126p 1228 - 829 932 1102 227p 359p 531p - 807p 917p 1203
+| R'd'gH'lands | 530p - 552p 557p - 608p - - - - - - - - - - - - - - - - - - - -
+| Andover | PM 545p PM PM 619p PM 633p 747p - 834p 928p - 1032p 1142p 1244 - 846 - 1118 243p 414p 547p - 825p 935p 1221
+| Lawrence | . 554p . . 626p . 643p 757p 804p 842p 935p - 1041p 1150p 1258 - 856 949 1126 252p 421p 555p 643p 837p 943p 1230
+| Haverhill | . 610p . . PM . 656p 809p 814p PM 947p - 1053p 1201 110 - 913 1001 1139 PM 434p 616p 655p 849p 955p 1243
+| Newton Junction | . 632p . . . . PM PM - . PM - PM AM AM - 928 - AM . PM 632p - PM PM AM
+| Exeter | . 647p . . . . . . 836p . . z1034p . . . - 943 1022 . . . 648p 716p . . .
+| Rockingham | . - . . . . . . - . . - . . . - - - . . . - - . . .
+| Durham | . 704p . . . . . . 848p . . - . . . - 1004 - . . . 708p - . . .
+| Dover | . 712p . . . . . . 859p . . 1055p . . . - 1012 1043 . . . 719p 740p . . .
+| N. Berwick | . PM . . . . . . - . . - . . . - AM 1102 . . . PM 758p . . .
+| Wells Beach | . . . . . . . . - . . - . . . - . f1111 . . . . - . . .
+| Kennebunk | . . . . . . . . - . . - . . . - . 1118 . . . . 815p . . .
+| Biddeford | . . . . . . . . - . . - . . . - . 1129 . . . . 830p . . .
+| Old Orchard Beach | . . . . . . . . - . . - . . . - . 1137 . . . . 840p . . .
+| Portland | . . . . . . . . 955p . . 1150p . . . 330 . 1155 . . . . 900p . . .
+| ^ ARRIVE | . . . . . . . . PM . . PM . . . AM . AM . . . . PM . . .
+
+[table 8] Portland to Boston, via Dover
+at: 0.12 0.52 0.97 0.72
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 106 110 112 114 116 118 120 122 124 8 126 128 130 132 134 136 2914 140 146 142 14 148 10 150 152 156 160 162
+name 8 = Gull.
+name 14 = Pine Tree.
+| ^ LEAVE | . . . . . . . . . AM . . . AM AM . . . . . AM . AM . . . . .
+| Portland | . . . . . . . . . ¶615 . . . †650 †820 . . . . . †1110 . *1120 . . . . .
+| Old Orchard Beach | . . . . . . . . . - . . . 713 - . . . . . - . 1138 . . . . .
+| Biddeford | . . . . . . . . . - . . . 726 839 . . . . . - . 1149 . . . . .
+| Kennebunk | . . . . . . . . . - . . . 742 - . . . . . - . 1202p . . . . .
+| Wells Beach | . . . . . . . . . - . . . 751 - . . . . . - . f1209p . . . . .
+| N. Berwick | . . . . AM . . . AM - . . . 805 - . AM . . . - . 1222p . . . . .
+| Dover | . . . . †550 . . . †630 715 . . . 825 910 . †915 . . . - . 1241p . . . . .
+| Durham | . . . . - . . . 640 - . . . 835 - . - . . . - . f1250p . . . . .
+| Rockingham | . . . . - . . . - - . . . 850 - . - . . . - . - . . . . .
+| Exeter | ⁝ . . . 610 . . . 659 - . . . 859 - . - ♯ . . - . 104p . . . . .
+| Newton Junc. | AM . ■♯ . 626 . ♯ . 714 - . AM . - - . 951 AM AM . - . - . . PM PM .
+| Haverhill | †515 . AM . 700 . AM . 740 v758 . †821 AM 920 - . 1002 †1100 †1155 PM - . 126p PM . †310p †415p .
+| Lawrence | 532 □♯ †637 ♯ 718 ■♯ †722 ■♯ 758 v810 ■ 834 †905 931 - ■♯ 1014 1113 1211p †1245p - . 138p a205p ♯ 323p 431p .
+| Andover | 539 AM 646 AM 725 AM 730 AM 809 - AM 843 914 937 - AM 1020 1119 1217p 1254p - PM - 213p PM 331p 442p ■♯
+| R'd'gH'lands | - †639 - †718 - †738 - †752 - - †830 - - - - †1012 - - - - - †112p - - †300p - - PM
+| Reading | 600 642 706 722 ●738 742 752 756 ●823 - 833 901 927 - - 1016 Ψ1032 1135 1230p 110p - 115p - 230p 303p 346p 500p a508p
+| Wakefield | 604 646 711 726 ●740 747 757 801 ●824 - 838 905 932 - - 1020 - 1139 1234p 115p - 119p - 235p 308p 351p ♮503p 514p
+| Melrose | 614 656 - 735 - 757 ●805 810 - - 847 915 939 - - 1029 - 1148 1244p - - 129p - - 317p 400p ♮507p 524p
+| Malden | 621 703 - 742 - - 812 - - - 855 922 945 - - 1036 - 1155 1251p - - 135p - 247p 323p 405p ♮510p 531p
+| Boston | 634 713 729 754 759 812 822 828 840 845 905 931 955 1005 1025 1045 1051 1204p 100p 132p 110p 144p 215p 256p 332p 414p 519p 541p
+| ^ ARRIVE | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM
+
+[table 8] Portland to Boston, via Dover (continued)
+at: 0.12 0.72 0.97 0.92
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 164 168 12 176 174 178 16 182 82 1000 1006 1010 1008 1016 1020 1018 1028 1030 1040 1034 1036 1042 1044 1556 1046 1048
+name 12 = Kennebec.
+name 16 = Flying Yankee.
+name 82 = State of Maine.
+name 1046 = Flying Yankee.
+note 82 rows R'd'gH'lands to Boston = No Boston connection.
+| ^ LEAVE | . PM PM . . . PM . PM . . AM . . . . . . PM . . PM PM . PM .
+| Portland | . †315p †520p . . . †815p . *930p . . §855 . . . . . . §315p . . §630p §635p . §825p .
+| Old Orchard Beach | . 340p - . . . - . 949p . . 912 . . . . . . 334p . . - 655p . - .
+| Biddeford | . 351p - . . . - . 1000p . . 921 . . . . . . 344p . . - 705p . - .
+| Kennebunk | . 405p - . . . - . f1013p . . 933 . . . . . . 357p . . - 721p . - .
+| Wells Beach | . 415p - . . . - . f1020p . . 940 . . . . . . 405p . . - - . - .
+| N. Berwick | . 429p - . PM . - . - . AM 952 . . . . PM . 416p . . - 744p . - .
+| Dover | . 456p - . †510p . 904p . 1048p . §800 1010 . . . . §235p . 436p . . - 808p . 914p .
+| Durham | . 505p - . 525p . - . - . 811 - . . . . 244p . 446p . . - 818p . - .
+| Rockingham | . - - . 546p . - . - . - - . . . . - . - . . - - . - .
+| Exeter | . 520p - . 557p . - . 1119p . 827 1032 . . . . 302p . 501p . . - 831p . - .
+| Newton Junc. | PM - - . 617p PM - PM - AM f840 - . Noon . PM 318p . - PM . - - . - PM
+| Haverhill | †514p 541p - . 645p †805p - †1020p 1132p §641 855 1052 . §1200p . §220p 333p . 523p §600p . - 853p PM - §1015p
+| Lawrence | 529p 552p - ♯ 703p 823p - 1031p 1143p 655 907 1102 . 1213p . 230p 349p . 535p 612p . - 905p §915p - 1029p
+| Andover | 539p - - PM 713p 831p - 1037p PM 701 916 - AM 1220p PM 236p 356p PM - 619p PM - - 922p - 1038p
+| R'd'gH'lands | - - - †719p - - - - . f717 - - §1130 - §131p - - §527p - - §740p - - - - -
+| Reading | 558p - - 723p 729p 849p - 1055p . 720 933 - 1133 1238p 134p 253p 413p 530p - 637p 743p - - 941p - 1058p
+| Wakefield | 603p - - 728p 736p 854p - 1059p . 724 937 - 1137 1242p 138p 257p 417p 535p - 641p 748p - - 945p - 1103p
+| Melrose | 609p - - 738p 747p 902p - 1108p . 733 945 - 1145 1249p 148p 304p 425p 543p - 649p 756p - - 954p - 1112p
+| Malden | 614p - - 745p 757p 909p - 1113p . 741 951 - 1151 1256p 155p 310p 432p 549p - 656p 802p - - 1001p - 1119p
+| Boston | 623p 626p 720p 754p 806p 918p 1015p 1122p . 753 1000 1135 1200p 106p 206p 320p 441p 558p 608p 705p 811p 830p 935p 1010p 1025p 1128p
+| ^ ARRIVE | PM PM PM PM PM PM PM PM . AM AM AM Noon PM PM PM PM PM PM PM PM PM PM PM PM PM

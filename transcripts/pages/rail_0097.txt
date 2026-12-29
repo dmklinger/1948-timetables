@@ -1,0 +1,229 @@
+format: 2
+page: rail_0097
+printed: 87
+kind: timetable, equipment
+company: Bangor and Aroostook Railroad Company
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = connects at Presque Isle with 9 38 a. m. bus due Bangor 3 18 p. m.
+b = passengers from Bangor leave 9 00 a.m., arrive Presque Isle 2 40 p.m.
+c = daily, except Sunday, mixed train between Derby and Greenville
+d = connection made via Northern Maine Junction
+f = stops on signal or notice to conductor
+k = Saturday only
+⊙ = Mixed train
++ = Coupon stations
+
+[table 6] Boston, Portland, Bangor, Dover-Foxcroft and Greenville
+at: 0.08 0.10 0.50 0.39
+date: 1947-09-29
+clock: Eastern
+cols: 9 | 12
+= Standard—Eastern time.
+‡930p | lv Boston (B. & M. R.R.) ar | 720p
+†1205 | lve Portland (M.C.R.R.) arr | 505p
+335 | arr Bangor (M.C.R.R.) lve | d-
+---
+. | ^ LEAVE] [ARRIVE | .
+†400 | 0 Bangor | 200p
+412 | 5.7 arr Northern Maine Jn. lve | 150p
+420 | 5.7 lve Northern Maine Jn. arr | 145p
+504 | 33.8 Lagrange | -
+518 | 42.0 arr Derby lve | 1251p
+c535 | 42.0 lve Derby arr | c1100
+545 | 47.7 South Sebec | 1045
+f553 | 52.4 East Dover | f1033
+610 | 55.4 Dover and Foxcroft Union Station {+} | 1025
+f618 | 59.8 Low's Bridge | f1005
+623 | 62.7 Sangerville | 1000
+635 | 63.1 Guilford {+} | 955
+700 | 69.2 Monson Junction | 940
+720 | 77.1 Blanchard | 915
+745 | 83.8 Shirley | 900
+c800 | 90.7 arr Greenville lve | c845
+== Canadian Pacific Railway.
+†1201p | 0 lve Greenville arr | 1240p
+f1220p | 10.8 Moosehead | f1220p
+135p | 31.7 Long Pond | f1115
+200p | 40.2 Jackman | 1050
+f220p | 45.3 Attean | f1018
+315p | 52.9 Holeb | 1000
+f345p | 64.3 Lowelltown | f855
+450p | 83.7 Megantic | †800
+. | ^ ARRIVE] [LEAVE | .
+
+[table 7] Phair and Fort Fairfield
+at: 0.08 0.39 0.50 0.48
+date: 1947-09-29
+clock: Eastern
+cols: 67 65 61 | 62 66 68
+⊙ = Mixed train
+⊙ ⊙ . | ^ | . ⊙ ⊙
+PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM
+†1030p †510p †1045 | 0 Phair | 825 455p 1015p
+1039p 519p 1054 | 3.8 Easton | 816 446p 1006p
+f1046p f526p f1101 | 6.8 Fairmount | f808 f438p f958p
+f1052p f532p f1107 | 9.2 Maple Grove | f803 f433p f953p
+1100p 540p 1115 | 13.2 Fort Fairfield | †755 †425p †945p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 9] Millinocket and East Millinocket
+at: 0.51 0.10 0.95 0.16
+date: 1947-09-29
+clock: Eastern
+cols: 163 161 | 162 164
+⊙ = Mixed train
+⊙ ⊙ | ^ | ⊙ ⊙
+†1145 †715 | 0 lve Millinocket arr | 1105 150p
+- - | 4.8 Gilbert | - -
+f1208p f738 | 7.3 Dolby | f1040 f125p
+1215p 745 | 9.2 arr East Millinocket lve | †1035 †120p
+
+[table 10] Fort Kent and Presque Isle (Via Ashland and Mapleton.)
+at: 0.51 0.16 0.95 0.33
+date: 1947-09-29
+clock: Eastern
+cols: - 71 | 72 -
+kind #1,#4 = Bus
+kind 71,72 = Mix.
+AM . | ^ LEAVE] [ARRIVE | . PM
+†700 . | Fort Kent | . 700p
+705 . | Fort Kent Mills | . 655p
+710 . | Michaud | . 650p
+718 . | Soldier Pond | . 642p
+725 . | Wallagrass | . 635p
+729 . | Plaisted | . 631p
+739 . | Eagle Lake | . 621p
+750 . | Winterville | . 610p
+825 . | Portage | . 525p
+847 . | Ashland | . 513p
+. AM | ^ | AM .
+914 †1145 | Mapleton | 1120 446p
+920 f1152 | Brannen | f1110 440p
+a930 1205p | Presque Isle | †1100 b430p
+AM PM | ^ ARRIVE] [LEAVE | AM †PM
+
+[table 11] Houlton, Island Falls, Patten and Sherman
+at: 0.51 0.33 0.95 0.39
+date: 1947-09-29
+clock: Eastern
+cols: - - | - -
+kind #1,#2,#3,#4 = Bus
+†400p . | 0 lve Houlton arr | 1252p .
+513p . | 26.1 Island Falls | 1139 .
+700p †1010 | 44.0 Patten | 1117 825p
+720p 1030 | 50.8 arr Sherman lve | †1057 †805p
+
+[equipment] Potatoland Special
+Sleeping Car | Boston-Van Buren | AIR-CONDITIONED (10-Sections, 2-Compartments, 1-Drawing-room) | daily, except Saturday from Boston; except Sunday from Van Buren
+Coaches | Bangor-Van Buren | AIR-CONDITIONED
+Dining Car Service
+[equipment] Aroostook Flyer
+Coaches | Bangor-Van Buren | AIR-CONDITIONED
+Dining Car Service
+[equipment] Trains 9 and 12
+Coaches | between Derby and Greenville
+
+[table SJLC] St. Johnsbury and Lake Champlain Railroad
+at: 0.08 0.57 0.50 0.81
+date: 1948-03
+clock: Eastern
+company: St. Johnsbury and Lake Champlain Railroad
+cols: 77 75 51 | 52 74
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+f = stops on signal
++ = Coupon stations
+♁ = Telegraph stations
+AM PM AM | ^ LEAVE [ARRIVE | PM PM
+§615 †300p †530 | 0 St. Johnsbury¹ {+ ♁} | 110p 445p
+700 350p 610 | 11.5 Danville {+ ♁} | 1238p 410p
+f710 400p 619 | 14.9 West Danville | 1228p 400p
+f720 413p 631 | 19.7 Walden {♁} | 1216p f350p
+750 441p 703 | 27.8 Greensboro {+ ♁} | 1145 315p
+f758 449p 711 | 31.0 East Hardwick {♁} | 1132 257p
+810 500p 725 | 34.7 Hardwick {+ ♁} | 1120 240p
+f825 f515p 739 | 41.0 Wolcott {♁} | 1103 f213p
+905 541p 810 | 48.9 Morrisville {+ ♁} | 1045 155p
+f913 550p 818 | 51.6 Hyde Park {+ ♁} | 1029 128p
+925 603p 830 | 56.4 Johnson {+ ♁} | 1017 117p
+955 637p 845 | 64.3 Cambridge Junc. {+ ♁} | †1002 100p
+. . AM | ^ | AM .
+f1020 f702p . | 74.2 East Fairfield {♁} | . f1226p
+f1040 f725p . | 78.4 Fairfield | . 1215p
+f1052 f736p . | 83.1 Sheldon | . f1159
+f1105 f750p . | 84.6 Sheldon Junction² | . 1155
+f1115 f810p . | 87.4 East Highgate {♁} | . f1138
+f1128 f820p . | 90.9 Highgate {♁} | . f1128
+f1130 f830p . | 94.7 East Swanton {♁} | . f1115
+1140 840p . | 96.1 Swanton³ {♁} | . *1110
+AM PM . | ^ ARRIVE] [LEAVE | . AM
+[note] Connections.—1 With Canadian Pacific Ry. and Maine Central R.R. 2 and 3 With Central Vermont Ry.
+
+[table BC] Barre and Chelsea Railroad: Montpelier and Woodsville
+at: 0.51 0.66 0.95 0.80
+date: 1948-03
+clock: Eastern
+company: Barre and Chelsea Railroad Company
+cols: 90 4 2 | 1 3 91
+† = Daily, except Sunday
+§ = Sunday only
+f = flag stop
++ = Coupon stations
+♁ = Telegraph stations
+PM PM AM | ^ (Eastern time.) | PM PM PM
+§130p †145p †635 | 0 lv Montpelier¹ ar | 1225p 745p 735p
+f145p f204p f650 | 5.7 Fairmont | f1205p f729p f715p
+207p 230p 701 | 9.5 Plainfield {+ ♁} | 1155 720p 705p
+227p 300p 723 | 15.4 Marshfield | 1131 703p 645p
+f237p f317p f736 | 18.7 Lanesboro | f1119 f652p f633p
+- f329p f749 | 23.5 Lakeside | - f639p f620p
+f253p f332p f752 | 24.9 Rickers | f1100 f635p f615p
+305p 340p 804 | 28.3 Groton {♁} | 1045 625p 602p
+325p 405p 817 | 31.4 South Ryegate {+ ♁} | 1035 615p 550p
+f335p f413p f825 | 34.3 Boltonville | f1017 f603p -
+345p f420p 835 | 37.9 Wells River² {♁} | 1005 553p 513p
+350p 425p 840 | Woodsville {♁} | †1000 †550p §510p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM
+[note] Above the table: Barre¹ (0) and Montpelier¹ (6 miles): Freight Service only.
+[note] Branch.—Barre¹, Vt., to Websterville (7.18 miles). Freight service only.
+[note] Connections.—1 With C. V. Ry. 2 With C. P. Ry. and B. & M. R.R.
+
+[table BML] Belfast & Moosehead Lake Railroad
+at: 0.51 0.83 0.95 0.95
+date: 1948-03
+clock: Eastern
+company: Belfast & Moosehead Lake Railroad Company
+cols: 28 6 4 2 | 1 3 5 27
+† = Daily except Sunday
+§ = Sunday only
+f = flag stop to receive or discharge passengers
+■ = Monday only
+♯ = Daily; except Sunday and Monday
+♮ = Mixed train
+= Standard—Eastern time.
+♮ . ♮ ♮ | ^ | ♮ ♮ . ♮
+PM PM AM AM | ^ LEAVE] [ARRIVE | AM AM PM PM
+§330p †300p ■840 ♯835 | 0 Burnham Junction¹ | 720 750 145p 145p
+f335p f310p f845 f840 | 3.63 Winnecook | f705 f740 f135p f135p
+350p 320p 905 915 | 8.12 Unity | 700 735 128p 130p
+405p 330p 920 935 | 11.67 Thorndike | 640 720 113p 110p
+f415p f337p f930 f945 | 14.60 Knox | f625 f710 f107p f1255p
+435p 346p 950 1005 | 20.80 Brooks | 610 655 1255p 1240p
+f450p f400p f1000 f1020 | 25.92 Waldo | f544 f645 f1245p f1220p
+f500p f409p f1010 f1030 | 30.91 City Point | f535 f635 f1235p f1205p
+510p 415p 1020 1035 | 33.07 Belfast | ♯530 ■630 †1230p §1200p
+PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM Noon
+[note] Connection 1—With Maine Central R.R.
+[note] General Offices—Belfast, Maine.
+
+[note] Fore River Railroad Corporation: extends from Quincy Point, Mass., to Fore River and East Braintree, Mass. (2½ miles). Operated for freight service only. Mar., 1948. Connection.—At East Braintree, Mass.—With N.Y.N.H.&H.RR.
+[note] Prattsburgh Railway Corporation: Prattsburgh to Kanona (11.4 miles). Freight and express service only. Connection.—At Kanona—With Erie R.R. March, 1948.
+[note] Marcellus & Otisco Co., Inc.: Martisco¹ to Marcellus (3 miles). Freight service only. Connection.—1 With New York Central R.R. March, 1948.
+[skipped] lists of officers

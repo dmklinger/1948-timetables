@@ -1,0 +1,118 @@
+{"schema":1,"page":"rail_0120","scan":"work/pages/rail_0120.jpeg","book":"Official Guide of the Railways, April 1948","head":[
+{"line":1,"key":"format","text":"2"},
+{"line":2,"key":"page","text":"rail_0120"},
+{"line":3,"key":"printed","text":"110"},
+{"line":4,"key":"kind","text":"timetable, equipment"},
+{"line":5,"key":"company","text":"The New York, New Haven and Hartford Railroad Co."}],"signs":[
+{"line":8,"sign":"*","text":"Daily."},
+{"line":9,"sign":"†","text":"Daily, except Sunday."},
+{"line":10,"sign":"‡","text":"Daily, except Saturday."},
+{"line":11,"sign":"¶","text":"Daily, except Monday."},
+{"line":12,"sign":"§","text":"Sunday only."},
+{"line":13,"sign":"d","text":"Stops only to leave passengers from Worcester or beyond"},
+{"line":14,"sign":"e","text":"Stops only to leave passengers."},
+{"line":15,"sign":"f","text":"Stops only on signal or notice to conductor."},
+{"line":16,"sign":"k","text":"Saturday only."},
+{"line":17,"sign":"z","text":"By connecting bus to or from New London; railroad tickets accepted."},
+{"line":18,"sign":"▲","text":"NOTE ▲: Stops of outbound trains at 125th Street Station, New York, are to receive passengers only; of inbound trains to leave passengers only."}],"tables":[
+{"line":20,"type":"table","id":"7","layout":"columns","title":"State of Maine","head":[
+{"line":21,"key":"at","text":"0.11 0.155 0.76 0.42"},
+{"line":22,"key":"date","text":"1947-09-28"},
+{"line":23,"key":"clock","text":"Eastern Standard"}],"signs":[],"columns":[{"head":"126","side":"left","days":"Sat.only"},{"head":"124","side":"left","days":"Ex.Sat."},{"head":"125","side":"right","days":"Daily"}],"about":[
+{"line":26,"what":"name","columns":["126"],"text":"State of Maine."},
+{"line":27,"what":"name","columns":["124"],"text":"State of Maine."},
+{"line":28,"what":"name","columns":["125"],"text":"State of Maine."}],"rows":[
+{"line":29,"type":"stop","stop":{"at":"lv","name":"New York (Penna. Sta) (N.Y.N.H.&H.)","at_right":"ar"},"middle":"lv New York (Penna. Sta) (N.Y.N.H.&H.) ar","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"},{"c":2,"raw":".","t":"dots"}]},
+{"line":30,"type":"stop","stop":{"at":"lv","name":"New York (G. C. Term.) (N.Y.N.H.&H.) {ditto}","at_right":"ar"},"middle":"lv New York (G. C. Term.) (N.Y.N.H.&H.) {ditto} ar","bars":2,"cells":[{"c":0,"raw":"k1000p{PM}","beside":"PM","t":"time","h":10,"m":0,"pm":true,"min":1320,"signs":["k"]},{"c":1,"raw":"‡900p{PM}","beside":"PM","t":"time","h":9,"m":0,"pm":true,"min":1260,"signs":["‡"]},{"c":2,"raw":"730{AM}","beside":"AM","t":"time","h":7,"m":30,"pm":false,"min":450}]},
+{"line":31,"type":"stop","stop":{"at":"lv","name":"New York (125th St.) {▲} (N.Y.N.H.&H.) {ditto}","at_right":"ar"},"middle":"lv New York (125th St.) {▲} (N.Y.N.H.&H.) {ditto} ar","bars":2,"cells":[{"c":0,"raw":"1010p{PM}","beside":"PM","t":"time","h":10,"m":10,"pm":true,"min":1330},{"c":1,"raw":"910p{PM}","beside":"PM","t":"time","h":9,"m":10,"pm":true,"min":1270},{"c":2,"raw":"718{AM}","beside":"AM","t":"time","h":7,"m":18,"pm":false,"min":438}]},
+{"line":32,"type":"stop","stop":{"at":"lv","name":"Stamford (N.Y.N.H.&H.) {ditto}","at_right":"ar"},"middle":"lv Stamford (N.Y.N.H.&H.) {ditto} ar","bars":2,"cells":[{"c":0,"raw":"1048p{PM}","beside":"PM","t":"time","h":10,"m":48,"pm":true,"min":1368},{"c":1,"raw":"953p{PM}","beside":"PM","t":"time","h":9,"m":53,"pm":true,"min":1313},{"c":2,"raw":"641{AM}","beside":"AM","t":"time","h":6,"m":41,"pm":false,"min":401}]},
+{"line":33,"type":"stop","stop":{"at":"lv","name":"Bridgeport (N.Y.N.H.&H.) {ditto}","at_right":"ar"},"middle":"lv Bridgeport (N.Y.N.H.&H.) {ditto} ar","bars":2,"cells":[{"c":0,"raw":"1119p{PM}","beside":"PM","t":"time","h":11,"m":19,"pm":true,"min":1399},{"c":1,"raw":"1025p{PM}","beside":"PM","t":"time","h":10,"m":25,"pm":true,"min":1345},{"c":2,"raw":"614{AM}","beside":"AM","t":"time","h":6,"m":14,"pm":false,"min":374}]},
+{"line":34,"type":"stop","stop":{"at":"ar","name":"New Haven (N.Y.N.H.&H.) {ditto}","at_right":"lv"},"middle":"ar New Haven (N.Y.N.H.&H.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"1140p{PM}","beside":"PM","t":"time","h":11,"m":40,"pm":true,"min":1420},{"c":1,"raw":"1045p{PM}","beside":"PM","t":"time","h":10,"m":45,"pm":true,"min":1365},{"c":2,"raw":"550{AM}","beside":"AM","t":"time","h":5,"m":50,"pm":false,"min":350}]},
+{"line":35,"type":"stop","stop":{"at":"lv","name":"New Haven (N.Y.N.H.&H.) {ditto}","at_right":"ar"},"middle":"lv New Haven (N.Y.N.H.&H.) {ditto} ar","bars":2,"cells":[{"c":0,"raw":"k1150p{PM}","beside":"PM","t":"time","h":11,"m":50,"pm":true,"min":1430,"signs":["k"]},{"c":1,"raw":"1055p{PM}","beside":"PM","t":"time","h":10,"m":55,"pm":true,"min":1375},{"c":2,"raw":"540{AM}","beside":"AM","t":"time","h":5,"m":40,"pm":false,"min":340}]},
+{"line":36,"type":"stop","stop":{"at":"ar","name":"Saybrook (N.Y.N.H.&H.) {ditto}","at_right":"ar"},"middle":"ar Saybrook (N.Y.N.H.&H.) {ditto} ar","bars":2,"cells":[{"c":0,"raw":"§1229{AM}","beside":"AM","t":"time","h":12,"m":29,"pm":false,"min":29,"signs":["§"]},{"c":1,"raw":"‡1135p{PM}","beside":"PM","t":"time","h":11,"m":35,"pm":true,"min":1415,"signs":["‡"]},{"c":2,"raw":"-","t":"dash"}]},
+{"line":37,"type":"stop","stop":{"at":"lv","name":"New London (N.Y.N.H.&H.) {ditto}","at_right":"ar"},"middle":"lv New London (N.Y.N.H.&H.) {ditto} ar","bars":2,"cells":[{"c":0,"raw":"100{AM}","beside":"AM","t":"time","h":1,"m":0,"pm":false,"min":60},{"c":1,"raw":"‡1204{AM}","beside":"AM","t":"time","h":12,"m":4,"pm":false,"min":4,"signs":["‡"]},{"c":2,"raw":"432{AM}","beside":"AM","t":"time","h":4,"m":32,"pm":false,"min":272}]},
+{"line":38,"type":"rule"},
+{"line":39,"type":"stop","stop":{"at":"ar","name":"Norwich (N.Y.N.H.&H.)","at_right":"lv"},"middle":"ar Norwich (N.Y.N.H.&H.) lv","bars":2,"cells":[{"c":0,"raw":"z1235{AM}","beside":"AM","t":"time","h":12,"m":35,"pm":false,"min":35,"signs":["z"]},{"c":1,"raw":"z1145p{PM}","beside":"PM","t":"time","h":11,"m":45,"pm":true,"min":1425,"signs":["z"]},{"c":2,"raw":"z300{AM}","beside":"AM","t":"time","h":3,"m":0,"pm":false,"min":180,"signs":["z"]}]},
+{"line":40,"type":"rule"},
+{"line":41,"type":"stop","stop":{"at":"ar","name":"Providence (N.Y.N.H.&H.)","at_right":"lv"},"middle":"ar Providence (N.Y.N.H.&H.) lv","bars":2,"cells":[{"c":0,"raw":"§220{AM}","beside":"AM","t":"time","h":2,"m":20,"pm":false,"min":140,"signs":["§"]},{"c":1,"raw":"†125{AM}","beside":"AM","t":"time","h":1,"m":25,"pm":false,"min":85,"signs":["†"]},{"c":2,"raw":"315{AM}","beside":"AM","t":"time","h":3,"m":15,"pm":false,"min":195}]},
+{"line":42,"type":"stop","stop":{"at":"ar","name":"Worcester (N.Y.N.H.&H.) {ditto}","at_right":"lv"},"middle":"ar Worcester (N.Y.N.H.&H.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"330{AM}","beside":"AM","t":"time","h":3,"m":30,"pm":false,"min":210},{"c":1,"raw":"235{AM}","beside":"AM","t":"time","h":2,"m":35,"pm":false,"min":155},{"c":2,"raw":"200{AM}","beside":"AM","t":"time","h":2,"m":0,"pm":false,"min":120}]},
+{"line":43,"type":"rule"},
+{"line":44,"type":"stop","stop":{"at":"lv","name":"Worcester (B.&M.)","at_right":"ar"},"middle":"lv Worcester (B.&M.) ar","bars":2,"cells":[{"c":0,"raw":"350{AM}","beside":"AM","t":"time","h":3,"m":50,"pm":false,"min":230},{"c":1,"raw":"255{AM}","beside":"AM","t":"time","h":2,"m":55,"pm":false,"min":175},{"c":2,"raw":"135{AM}","beside":"AM","t":"time","h":1,"m":35,"pm":false,"min":95}]},
+{"line":45,"type":"stop","stop":{"at":"ar","name":"Ayer (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Ayer (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"428{AM}","beside":"AM","t":"time","h":4,"m":28,"pm":false,"min":268},{"c":1,"raw":"334{AM}","beside":"AM","t":"time","h":3,"m":34,"pm":false,"min":214},{"c":2,"raw":"1250{AM}","beside":"AM","t":"time","h":12,"m":50,"pm":false,"min":50}]},
+{"line":46,"type":"stop","stop":{"at":"ar","name":"Lowell (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Lowell (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"504{AM}","beside":"AM","t":"time","h":5,"m":4,"pm":false,"min":304},{"c":1,"raw":"407{AM}","beside":"AM","t":"time","h":4,"m":7,"pm":false,"min":247},{"c":2,"raw":"1220{AM}","beside":"AM","t":"time","h":12,"m":20,"pm":false,"min":20}]},
+{"line":47,"type":"stop","stop":{"at":"ar","name":"Lawrence (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Lawrence (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"536{AM}","beside":"AM","t":"time","h":5,"m":36,"pm":false,"min":336},{"c":1,"raw":"440{AM}","beside":"AM","t":"time","h":4,"m":40,"pm":false,"min":280},{"c":2,"raw":"1143p{PM}","beside":"PM","t":"time","h":11,"m":43,"pm":true,"min":1423}]},
+{"line":48,"type":"stop","stop":{"at":"ar","name":"Haverhill (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Haverhill (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"555{AM}","beside":"AM","t":"time","h":5,"m":55,"pm":false,"min":355},{"c":1,"raw":"458{AM}","beside":"AM","t":"time","h":4,"m":58,"pm":false,"min":298},{"c":2,"raw":"1132p{PM}","beside":"PM","t":"time","h":11,"m":32,"pm":true,"min":1412}]},
+{"line":49,"type":"stop","stop":{"at":"ar","name":"Exeter (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Exeter (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"d618{AM}","beside":"AM","t":"time","h":6,"m":18,"pm":false,"min":378,"signs":["d"]},{"c":1,"raw":"d519{AM}","beside":"AM","t":"time","h":5,"m":19,"pm":false,"min":319,"signs":["d"]},{"c":2,"raw":"1119p{PM}","beside":"PM","t":"time","h":11,"m":19,"pm":true,"min":1399}]},
+{"line":50,"type":"stop","stop":{"at":"ar","name":"Dover (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Dover (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"636{AM}","beside":"AM","t":"time","h":6,"m":36,"pm":false,"min":396},{"c":1,"raw":"537{AM}","beside":"AM","t":"time","h":5,"m":37,"pm":false,"min":337},{"c":2,"raw":"1048p{PM}","beside":"PM","t":"time","h":10,"m":48,"pm":true,"min":1368}]},
+{"line":51,"type":"stop","stop":{"at":"ar","name":"Wells Beach (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Wells Beach (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"659{AM}","beside":"AM","t":"time","h":6,"m":59,"pm":false,"min":419},{"c":1,"raw":"e607{AM}","beside":"AM","t":"time","h":6,"m":7,"pm":false,"min":367,"signs":["e"]},{"c":2,"raw":"f1020p{PM}","beside":"PM","t":"time","h":10,"m":20,"pm":true,"min":1340,"signs":["f"]}]},
+{"line":52,"type":"stop","stop":{"at":"ar","name":"Kennebunk (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Kennebunk (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"f705{AM}","beside":"AM","t":"time","h":7,"m":5,"pm":false,"min":425,"signs":["f"]},{"c":1,"raw":"f616{AM}","beside":"AM","t":"time","h":6,"m":16,"pm":false,"min":376,"signs":["f"]},{"c":2,"raw":"f1013p{PM}","beside":"PM","t":"time","h":10,"m":13,"pm":true,"min":1333,"signs":["f"]}]},
+{"line":53,"type":"stop","stop":{"at":"ar","name":"Biddeford (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Biddeford (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"718{AM}","beside":"AM","t":"time","h":7,"m":18,"pm":false,"min":438},{"c":1,"raw":"628{AM}","beside":"AM","t":"time","h":6,"m":28,"pm":false,"min":388},{"c":2,"raw":"1000p{PM}","beside":"PM","t":"time","h":10,"m":0,"pm":true,"min":1320}]},
+{"line":54,"type":"stop","stop":{"at":"ar","name":"Old Orchard Beach (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Old Orchard Beach (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"-","t":"dash"},{"c":1,"raw":"-","t":"dash"},{"c":2,"raw":"949p{PM}","beside":"PM","t":"time","h":9,"m":49,"pm":true,"min":1309}]},
+{"line":55,"type":"stop","stop":{"at":"ar","name":"Scarboro Beach (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Scarboro Beach (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"-","t":"dash"},{"c":1,"raw":"-","t":"dash"},{"c":2,"raw":"-","t":"dash"}]},
+{"line":56,"type":"stop","stop":{"at":"ar","name":"Portland (B.&M.) {ditto}","at_right":"lv"},"middle":"ar Portland (B.&M.) {ditto} lv","bars":2,"cells":[{"c":0,"raw":"§745{AM}","beside":"AM","t":"time","h":7,"m":45,"pm":false,"min":465,"signs":["§"]},{"c":1,"raw":"†650{AM}","beside":"AM","t":"time","h":6,"m":50,"pm":false,"min":410,"signs":["†"]},{"c":2,"raw":"*930p{PM}","beside":"PM","t":"time","h":9,"m":30,"pm":true,"min":1290,"signs":["*"]}]}],"sides":2,"cols_line":24,"days_line":25,"days_bar":1,"uses":{"*":"Daily.","d":"Stops only to leave passengers from Worcester or beyond","e":"Stops only to leave passengers.","f":"Stops only on signal or notice to conductor.","k":"Saturday only.","z":"By connecting bus to or from New London; railroad tickets accepted.","§":"Sunday only.","†":"Daily, except Sunday.","‡":"Daily, except Saturday."}}],"notes":[
+{"line":58,"text":["For connections at Portland, see Maine Central R.R. pages. For connections at Lowell and Dover, see Boston and Maine R.R. pages."],"table":0},
+{"line":60,"text":["PARLOR, SLEEPING AND DINING CAR SERVICE - North and Eastbound"],"table":0},
+{"line":61,"text":["Parlor Cars on trains operated in conjunction with the Pennsylvania Railroad via the Hell Gate Bridge Route and locally to and from Pennsylvania Station, New York, are Pullman Company operated. All other Parlor Cars are owned and operated by the New Haven Railroad. All Sleeping Cars are Pullman Company operated."],"table":0},
+{"line":62,"text":["Air-conditioned equipment is assigned as far as possible, but the right is reserved to employ non air-conditioned cars in emergencies or when the volume of traffic makes it necessary."],"table":0},
+{"line":63,"text":["All trains not listed here carry coaches only."],"table":0},
+{"line":125,"text":["(Continued on following page.)"],"table":0}],"equipment":[
+{"line":65,"title":"No. 2, The Owl. Daily.","rows":[
+{"line":66,"cells":["Bedroom Cars","New York to Boston","(Single Rooms)","Car Nos. 106, 107, 111, 114"]},
+{"line":67,"cells":["Sleeping Cars","New York to Boston","(Sections, Drawing-room, Compartment)","Car Nos. 103, 104, 105, 108, 109, 110, 112, 114"]},
+{"line":68,"cells":["Sleeping Cars","New York to Providence","(Section, Drawing-room) (Saturday night only)","Car No. 35"]},
+{"line":69,"cells":["Coaches","New York to Boston","(Saturday night only)"]}],"table":0},
+{"line":70,"title":"No. 4, The Narragansett. Daily, except Sunday.","rows":[
+{"line":71,"cells":["Bedroom Car","New York to Providence","(Single rooms)","Car No. 36"]},
+{"line":72,"cells":["Sleeping Cars","New York to Boston","(Section, D.R.)","Car No. 25"]},
+{"line":73,"cells":["Sleeping Cars","New York to Providence","(Section, D.R.)","Car No. 35"]},
+{"line":74,"cells":["Coaches","New York to Boston"]}],"table":0},
+{"line":75,"title":"No. 6, The Roger Williams. Daily.","rows":[
+{"line":76,"cells":["Parlor Car [Car No. 34], Grill Car and Coaches","New York to Boston"]}],"table":0},
+{"line":77,"title":"No. 8, The Murray Hill. Daily.","rows":[
+{"line":78,"cells":["Parlor Car [Car No. 53], Dining Car and Coaches","New York to Boston"]}],"table":0},
+{"line":79,"title":"No. 10, The Mayflower. Daily.","rows":[
+{"line":80,"cells":["Parlor Car [Car Nos. 14, 15], Grill Car and Coaches","New York to Boston"]}],"table":0},
+{"line":81,"title":"No. 12, The Bay State. Daily.","rows":[
+{"line":82,"cells":["Parlor Car [Car Nos. 29, 30], Grill Car and Coaches","New York to Boston"]}],"table":0},
+{"line":83,"title":"No. 14, The Bostonian. Daily.","rows":[
+{"line":84,"cells":["Parlor Car [Car Nos. 58, 59], Grill Car and Coaches","New York to Boston"]}],"table":0},
+{"line":85,"title":"No. 20, The Puritan. Daily.","rows":[
+{"line":86,"cells":["Parlor Car [Car Nos. 64, 65], Dining Car and Coaches","New York to Boston"]}],"table":0},
+{"line":87,"title":"No. 22, Yankee Clipper. Daily.","rows":[
+{"line":88,"cells":["Parlor Cars","New York to Boston","Car Nos. 160, 161, 162, 163"]},
+{"line":89,"cells":["Dining Car, Grill Car and Coaches","New York to Boston"]}],"table":0},
+{"line":90,"title":"No. 24, The Shoreliner. Daily, except Sunday.","rows":[
+{"line":91,"cells":["Parlor Car [Car Nos. 74, 75], Dining Car and Coaches","New York to Boston"]}],"table":0},
+{"line":92,"title":"No. 26, Merchants Limited. Daily, except Saturday and Sunday. (No Coaches.) EXTRA FARE TRAIN","rows":[
+{"line":93,"cells":["Parlor Cars","New York to Boston","Car Nos. 77-84, incl., and No. 86"]},
+{"line":94,"cells":["Dining Car","New York to Boston"]}],"table":0},
+{"line":95,"title":"No. 28, The Gilt Edge. Daily.","rows":[
+{"line":96,"cells":["Parlor Car [Car Nos. 89, 90], Dining Car and Coaches","New York to Boston"]}],"table":0},
+{"line":97,"title":"No. 30, Advance Gilt Edge. Friday and Sunday only.","rows":[
+{"line":98,"cells":["Parlor Car [Car No. 31]","New York to Boston"]},
+{"line":99,"cells":["Dining Car and Coaches","New York to Boston"]}],"table":0},
+{"line":100,"title":"No. 36, The Hub. Sunday only.","rows":[
+{"line":101,"cells":["Parlor Car","New York to Boston","Car Nos. 91-93, inclusive"]},
+{"line":102,"cells":["Dining Car and Coaches","New York to Boston"]}],"table":0},
+{"line":103,"title":"No. 42, The Shoreliner. Sunday only.","rows":[
+{"line":104,"cells":["Parlor Car","New York to Boston","Car Nos. 74, 75"]},
+{"line":105,"cells":["Dining Car and Coaches","New York to Boston"]}],"table":0},
+{"line":106,"title":"No. 46, The Commander. Daily.","rows":[
+{"line":107,"cells":["Parlor Car [Car No. 66], Grill Car and Coaches","New York to Boston"]}],"table":0},
+{"line":108,"title":"No. 46-428. Daily, except Sunday.","rows":[
+{"line":109,"cells":["Parlor Car [Car No. 41]","New York to Springfield"]},
+{"line":110,"cells":["Grill Car","New York to New Haven"]},
+{"line":111,"cells":["Coaches","New York to Springfield"]}],"table":0},
+{"line":112,"title":"No. 48. Sunday only.","rows":[
+{"line":113,"cells":["Parlor Car [Car Nos. 44 and 45], Dining Car and Coaches","New York to Boston"]}],"table":0},
+{"line":114,"title":"No. 48-448. Sunday only.","rows":[
+{"line":115,"cells":["Coaches","New York to Winsted"]}],"table":0},
+{"line":116,"title":"No. 50. Daily.","rows":[
+{"line":117,"cells":["Parlor Car","New York to Springfield","(Daily, except Sun.)","Car No. 24"]},
+{"line":118,"cells":["Coaches","New York to Boston"]}],"table":0},
+{"line":119,"title":"No. 54. Daily.","rows":[
+{"line":120,"cells":["Parlor Car","New York to Boston","Car No. 38"]},
+{"line":121,"cells":["Parlor Car","New York to Springfield","Car No. 39"]},
+{"line":122,"cells":["Grill Car","New York to Springfield"]},
+{"line":123,"cells":["Coaches","New York to Boston"]},
+{"line":124,"cells":["Coaches","New York to White River Junc."]}],"table":0}],"fares":[],"skipped":[],"format":2,"signs_at":[7]}

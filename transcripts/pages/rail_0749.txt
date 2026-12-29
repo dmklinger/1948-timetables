@@ -1,0 +1,196 @@
+format: 2
+page: rail_0749
+printed: 739
+kind: timetable
+company: Missouri Pacific Lines
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+c = Stops on signal to take revenue passengers.
+f = Stops on signal.
+o = Stops on signal to leave revenue passengers.
+♮ = Stops on signal to take or leave revenue passengers.
+■ = Via bus—rail tickets honored. Mail and express handled by truck.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD—Central time.
+
+[table 17] St. Louis, Jefferson City, Joplin, Fort Scott and Wichita
+at: 0.11 0.16 0.59 0.73
+date: 1948-03
+clock: Central
+cols: 19-419 9-231 19-221-321 | 306-206-6 232-20 420-20
+kind 9-231 = Bus
+kind 232-20 = Bus
+name 19-419 = "The Sunflower." (printed sideways)
+name 420-20 = "The Sunflower." (printed sideways)
+PM PM PM | ^ LEAVE] (C.T.) [ARRIVE | PM AM AM
+*540p *1150p *540p | 0 St. Louis {+ ♁ rail-auto} | 540p 805 805
+549p 1158p 549p | 2.9 Tower Grove {+ ♁} | 527p 745 745
+610p c1219 610p | 12.9 Kirkwood {+ ♁} | o515p 730 730
+650p 107 650p | 51.1 Washington {+ ♁} | ♮428p 635 635
+o703p - o703p | 63.5 New Haven {+ ♁} | - o615 o615
+720p ♮138 720p | 77.3 Hermann {+ ♁} | - ♮556 ♮556
+820p 240 820p | 121.5 Jefferson City {+ ♁} | 320p 500 500
+940p 430 940p | 185.1 Sedalia {+ ♁} | 210p 335 335
+1015p 507 1015p | 214.6 Warrensburg {+ ♁} | 137p o259 o259
+- - - | 229.0 Holden {+ ♁} | - - -
+1059p 601 1059p | 245.5 arr Pleasant Hill {+ ♁} lve | ♮105p 220 220
+1110p 905 1240 | 245.5 lve Pleasant Hill arr | 1250p 805p 210
+1132p 920 105 | 255.7 Harrisonville {+ ♁} | 1224p ♮747p ♮142
+1215 951 150 | 284.0 Butler {+ ♁} | 1134 713p 105
+1234 1006 218 | 295.9 arr Rich Hill {+ ♁} lve | 1110 654p 1249
+---
+. 1006 218 | 295.9 lve Rich Hill arr | 1110 654p .
+. - f232 | 304.3 Horton {♁} | f1100 - .
+. 1033 310 | 314.3 Nevada {+ ♁} | 1050 630p .
+. ♮1042 f321 | 321.0 Milo | f1030 - .
+. ♮1050 f331 | 327.8 Sheldon {+ ♁} | 1022 - .
+. ♮1056 f340 | 332.6 Irwin | f1016 - .
+. 1106 353 | 339.1 Lamar {+ ♁} | 1007 549p .
+. ♮1120 f412 | 350.4 Jasper {+ ♁} | 955 - .
+. 1134 440 | 361.0 arr Carthage {+ ♁} lve | 934 514p .
+. ■1140 440 | 361.0 lve Carthage arr | 934 ■514p .
+. ■1205p 500 | 371.8 Webb City {+ ♁} / Carterville {♁} (braced, one line of times) | 915 ■455p .
+. ■1220p 515 | 378.6 Joplin {+ ♁ rail-auto} | *905 ■440p .
+. PM AM | ^ ARRIVE] [LEAVE | AM *PM .
+---
+1234 . . | 295.9 lve Rich Hill {+ ♁} arr | . . 1249
+1255 . . | 304.8 Metz | . . 1233
+112 . . | 313.5 Richards {♁} | . . 1222
+135 . . | 323.1 arr Fort Scott {+ ♁} lve | . . 1208
+145 . . | 323.1 lve Fort Scott arr | . . 1158p
+- . . | 330.9 Marmaton | . . -
+201 . . | 333.0 Redfield {♁} | . . ♮1132p
+210 . . | 338.3 Uniontown | . . ♮1124p
+222 . . | 345.6 Bronson {♁} | . . ♮1114p
+232 . . | 351.0 Moran {+ ♁} | . . ♮1106p
+245 . . | 358.2 La Harpe {+ ♁} | . . ♮1057p
+305 . . | 363.9 Iola {+ ♁} | . . 1050p
+317 . . | 371.2 Piqua {♁} | . . ♮1035p
+- . . | 375.2 Athens | . . -
+330 . . | 380.2 arr Durand {♁} lve | . . 1025p
+401 . . | 380.2 lve Durand arr | . . 1025p
+410 . . | 382.6 arr Yates Center {+ ♁} lve | . . 1002p
+410 . . | 382.6 lve Yates Center arr | . . 1002p
+f420 . . | 390.7 Batesville | . . -
+429 . . | 396.2 Toronto {+ ♁} | . . f945p
+440 . . | 404.0 Neal {♁} | . . f934p
+503 . . | 416.9 Eureka {+ ♁} | . . 917p
+516 . . | 426.8 Reece {♁} | . . f902p
+f526 . . | 431.3 Sallyards | . . f854p
+538 . . | 437.6 Rosalia {+ ♁} | . . f845p
+f545 . . | 442.9 Pontiac | . . -
+608 . . | 450.0 Eldorado {+ ♁} | . . 831p
+f619 . . | 455.8 Midian | . . f821p
+626 . . | 459.0 Towanda {+ ♁} | . . f817p
+636 . . | 464.9 Benton {♁} | . . f810p
+646 . . | 470.1 Greenwich {♁} | . . f804p
+715 . . | 481.0 Wichita {+ ♁} | . . *745p
+AM . . | ^ ARRIVE] [LEAVE | . . PM
+
+[table 19] Kansas City, Pleasant Hill, Nevada, Carthage and Joplin
+at: 0.60 0.16 0.92 0.60
+date: 1948-03
+clock: Central
+cols: 419 210-221-321 212-231 | 306-206-205 232-211 420-9
+kind 212-231 = Bus
+kind 232-211 = Bus
+. PM AM | ^ LEAVE] [ARRIVE | PM PM AM
+. *1120p *800 | 0 Kansas City {+ ♁ rail-auto} | 220p 920p 730
+PM 1220 900 | 33.8 arr Pleasant Hill {+} lve | 110p 818p 601
+*1110p 1240 905 | 33.8 lve Pleasant Hill {♁} arr | 1250p 805p 210
+- - - | 38.9 Ore {♁} | - - -
+1132p 105 920 | 44.0 Harrisonville {+ ♁} | 1224p ♮747p ♮142
+- - - | 50.7 Lone Tree | - - -
+- f128 ♮934 | 56.9 Archie {♁} | 1159 - ♮133
+o1201 f137 ♮940 | 62.8 Adrian {+ ♁} | 1150 ♮723p ♮117
+- f144 - | 68.0 Passaic | f1142 - -
+1215 150 951 | 72.3 Butler {+ ♁} | 1134 713p 105
+- - - | 78.7 Athol | - - -
+1234 218 1006 | 84.2 Rich Hill {+ ♁} | 1110 654p *1249
+AM - - | 87.6 Panama | - - AM
+. - - | 90.2 Arthur | - - .
+. f232 - | 92.6 Horton {♁} | f1100 - .
+. 310 1033 | 102.6 Nevada {+ ♁} | 1050 630p .
+. f321 ♮1042 | 109.3 Milo | f1030 - .
+. f331 ♮1050 | 116.1 Sheldon {+ ♁} | 1022 - .
+. f340 ♮1056 | 120.9 Irwin | f1016 - .
+. 353 1106 | 127.4 Lamar {+ ♁} | 1007 549p .
+. f401 - | 132.9 Boston | f1001 - .
+. f412 ♮1120 | 138.7 Jasper {+ ♁} | 955 - .
+. 440 1134 | 149.3 arr Carthage {+ ♁} lve | 934 514p .
+. 440 ■1140 | 149.3 lve Carthage arr | 934 ■514p .
+. 500 ■1205p | 160.1 Webb City {+ ♁} / Carterville {♁} (braced, one line of times) | 915 ■455p .
+. 515 ■1220p | 166.9 Joplin {+ ♁ rail-auto} | *905 ■440p .
+. AM PM | ^ ARRIVE] LEAVE | AM *PM .
+
+[table 20] St. Louis, Kansas City, Durand, Coffeyville, Arkansas City, Conway Springs and Larned
+at: 0.60 0.63 0.92 0.93
+date: 1947-09-14
+clock: Central
+cols: 11-719 | 720 116-20
+PM | ^ (Union Station.) | . AM
+*400p | 0 lve St. Louis {+ ♁ rail-auto} arr | . 805
+900p | 279.2 arr Kansas City lve | . 120
+---
+PM | ^ LEAVE] [ARRIVE | . PM
+*930p | 0 Kansas City {+ ♁ rail-auto} | . 1150p
+1253 | 124.4 Durand {♁} | . 827p
+141 | 163.8 Neodesha {+ ♁} | . 740p
+205 | 178.1 Independence {+ ♁} | . 721p
+240 | 196.9 ar Coffeyville {+ ♁} lv | PM *700p
+---
+*730 | 0 lve Coffeyville arr | 450p PM
+740 | 5.3 Dearing {♁} | 440p .
+753 | 11.8 Tyro {♁} | 428p .
+805 | 18.8 Caney {+ ♁} | 415p .
+815 | 24.4 Niotaze {♁} | 402p .
+825 | 29.9 Peru {+ ♁} | 352p .
+837 | 35.5 Sedan {+ ♁} | 342p .
+f854 | 44.4 Lowe | f321p .
+904 | 49.0 Wauneta {♁} | f311p .
+923 | 57.6 Cedar Vale {♁} | 255p .
+f930 | 61.5 Taussig | f245p .
+f945 | 67.4 Hooser {♁} | f235p .
+1000 | 74.3 arr Dexter {♁} lve | 220p .
+---
+1000 | 0 lve Dexter arr | 220p .
+1030 | 15.8 arr Silverdale {♁} lve | 149p .
+1050 | 25.2 Arkansas City {+ ♁} | *130p .
+AM | ^ ARRIVE] [LEAVE | PM .
+---
+<< Freight Service only.
+. | 74.3 Dexter | . .
+. | 80.3 Eaton | . .
+. | 85.2 Tisdale | . .
+. | 93.9 Winfield | . .
+. | 103.8 Oxford | . .
+. | 114.6 Belle Plaine | . .
+. | 121.1 Riverdale | . .
+. | 128.9 Anson | . .
+. | 135.4 Conway Springs | . .
+---
+. | 163.3 Wichita | . .
+---
+. | 143.6 Milton | . .
+. | 148.0 Norwich | . .
+. | 157.1 Belmont | . .
+. | 162.0 Alameda | . .
+. | 168.1 Kingman | . .
+. | 182.5 Penalosa | . .
+. | 186.7 Olcott | . .
+. | 191.2 Turon | . .
+. | 197.6 Neola | . .
+. | 205.4 Stafford | . .
+. | 216.0 Hudson | . .
+. | 225.2 Seward | . .
+. | 230.6 Radium | . .
+. | 234.0 Ray | . .
+. | 241.6 Larned | . .
+>>

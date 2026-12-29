@@ -1,0 +1,46 @@
+"""The pages that come from the baseline (data/parsed, made by parse.py from baseline/pages), handed to publish.py in the form of a printed column.
+
+They were read by eye, so nothing that repairs a scan is let near them: no junk guard, no corrections.txt, no by_hand.py. What the parser found out is kept:
+  - the branches of one train (the same number again from another town) are further segments of that train
+  - a bus or a connecting train with two times or more is a trip of its own
+  - one with a single time (Jackson Avenue 8:21, change at Jersey City) says when its passengers leave or arrive: it stays in the column of the train that it meets, in the place where it is printed
+SINGLES keeps count of these, so that nothing goes unseen."""
+import json
+from collections import Counter
+from pathlib import Path
+import clocks; from printed_names import taken
+R=Path(__file__).resolve().parent.parent; IN=R/'data/parsed'
+def has(n): return (IN/f'{n}.json').exists() and not (n.startswith('rail') and int(n[5:9])<80)      # the pages of the airlines come with Step 2
+def names(): return {p.stem for p in IN.glob('*.json') if has(p.stem)}
+def large(P): return lambda n:P.key(n) in P.MAJ or P.key(n) in LARGE
+LARGE=set('richmond washington newark baltimore dallas houston cleveland cincinnati detroit indianapolis louisville memphis denver'.split())
+def known(P,b): return lambda n:(k:=P.key(P.split_state(P.wide(n))[0])) in P.BY[2]['bus' if b=='bus_' else 'rail'] or k in P.BY[2]['bus'] or k in P.BY[2]['rail']
+def load(n,P=None):
+    d=json.loads((IN/f'{n}.json').read_text(encoding='utf8')); st=Counter()
+    F={x['operator'] for t in d['tables'] for x in t['trips'] if x.get('operator')}; full={f:max((g for g in F if g.startswith(f)),key=len) for f in F}      # 'Reading Transportation' and 'Reading Transportation Co.' on one page
+    for t in d['tables']:
+        out=[]; new={}
+        for i,x in enumerate(t['trips']):
+            x=dict(x); calls=[c for s in x['segments'] for c in s]; w=x.get('meets',x.get('branch')); host=new.get(w) if type(w) is int and w!=i else None
+            for c in calls:
+                if P:
+                    part=taken(c['stop'],large(P),known(P,n[:4]),c.pop('group',None)); k=clocks.of(c['stop']); full_=c['stop']
+                    if k: c['clock']=k
+                    if part.get('road'): c['road']=part['road']
+                    if part.get('bus'): c['by']='bus'
+                    c['stop']=part['town'] or full_
+                    if part.get('station'): c['housed']=f"{part['town']} ({part['station']})"
+                if x.get('mode') in('bus','ferry') and not c.get('by'): c['by']=x['mode']
+            x['_i']=i; x['_host']=w if type(w) is int and w!=i else None; new[i]=x; out.append(x)
+        keep=[]
+        for x in out:
+            h=new.get(x['_host']); size=sum(map(len,x['segments']))
+            if h is not None and ('branch' in x or size<2):
+                h['segments']=h['segments']+x['segments']; h['_more']=True; st['branches' if 'branch' in x else 'singles']+=1
+            else: keep.append(x)
+        for j,x in enumerate(keep):
+            if x.pop('_more',0): x['segments']=sorted(x['segments'],key=lambda s:s[0]['line'],reverse=x['direction']=='up')
+            x['column']=j; x.pop('_i',0); x.pop('_host',0)
+            if x.get('operator') and x.get('mode')=='bus': x['line']=full[x['operator']]
+        t['trips']=keep; t['baseline']=True
+    d['st']=st; return d

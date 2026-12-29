@@ -1,0 +1,231 @@
+format: 2
+page: rail_0096
+printed: 86
+kind: timetable
+company: Bangor and Aroostook Railroad Company
+text: Total Mileage, 616.
+
+[signs]
+* = Daily
+† = daily, except Sun.
+‡ = daily, except Sat.
+¶ = daily, except Mon.
+§ = Sun. only
+d = connects with Kennebec Limited leaving Northern Maine Jn. 155 p.m. for Boston
+f = stops on signal or notice to conductor
+k = Sat. only
+n = via bus, daily, except Sun., connection made at Sherman
+z = time shown is for bus terminal—Saturday, Sunday and Monday only. (printed like two colons before the figure; the legend beside table 4 reads "Time shown is for bus terminal.")
+# = Friday only.
+◆ = Flying Yankee between Boston and Northern Maine Jn.
+♮ = Connection made via Northern Maine Jn.
+● = Mixed train between Van Buren and Fort Kent.
+Ψ = Maine Central via Rockland; Saturday, Sunday and Monday only.
+□ = Connects with Flying Yankee arriving Northern Maine Jn. 5 10 p.m. from Boston.
+▲ = Freight service only.
+■ = Daily, except Sunday; mixed train between Caribou and Limestone.
++ = Coupon stations.
+
+[skipped] list of officers
+
+[table 1] Table 1.
+at: 0.11 0.20 0.705 0.92
+date: September 29, 1947
+clock: Eastern Standard
+cols: - - - - 7 93 1 | 2 94 8 - - -
+kind #1,#2,#3,#4,#11,#12,#13 = Bus
+name #5 = Aroostook Flyer. (printed sideways between North Bangor and Derby)
+name #8 = Aroostook Flyer. (printed sideways between North Bangor and Lagrange)
+note #6 = Mixed. (printed sideways beside the rows Presque Isle to Caribou)
+note #9 = Mixed. (printed sideways beside the rows Presque Isle to Caribou)
+note #5 = In the rows Boston to Bangor the column is split in two: ◆ Flying Yankee connection | A M. In the Bangor arr row the ◆ half shows ♮ (connection via Northern Maine Jn.) instead of a time.
+. . *AM . ◆AM . PM | ^ LEAVE] [ARRIVE | PM . AM AM . .
+. . z100 . †1200/†945 . †930p | Boston (B. & M. R.R.) | 720p . ¶655 z1230 . .
+. . z430 . †205p/†1200 . †1205 | lv Portland (M.C.R.R.) ar | 505p . ¶330 Ψ845p . .
+§PM #PM . . . . . | ^ | . . . . PM PM
+. . z845 . ./325p . 335 | arr Bangor lve | ♮ . 1130p Ψ400p . .
+z430p z430p z900 . †455p/†455p . †400 | 0 lve Bangor arr | 200p . †1100p z318p 920p 948p
+---
+. . . . †PM . AM | ^ LEAVE] [ARRIVE | PM . PM . . .
+. . . . □515p . †420 | 5.7 Northern Maine Junction | d145p . 1045p . . .
+. . . . - . - | 11.2 North Bangor | - . - . . .
+. . . . - . - | 14.5 Glenburn | - . - . . .
+. . . . - . f444 | 21.6 Hudson | - . f1021p . . .
+. . . . - . f451 | 26.7 Bradford | - . f1013p . . .
+. . . . - . f457 | 30.3 South Lagrange | - . f1007p . . .
+. . . . - . f504 | 33.8 Lagrange | - . f1001p . . .
+. . . . - . 526 | 42.0 Derby | 1251p . f946p . . .
+. . . . 612p . 532 | 43.4 Milo {+} | 1240p . 941p . . .
+. . . . 623p . 543 | 47.9 Brownville {+} | 1231p . 929p . . .
+---
+. . . . . . . | 51.9 Brownville Junc. {▲} | . . . . . .
+---
+. . . . - . f602 | 58.7 Schoodic | - . f910p . . .
+. . . . - . f610 | 62.5 Packards | - . f902p . . .
+. . . . - . f619 | 66.9 West Seboois | - . 855p . . .
+. . . . - . f629 | 73.5 Perkins | - . f843p . . .
+. . . . - . f633 | 75.6 Norcross | - . f839p . . .
+. . . . 718p . 651 | 81.0 Millinocket {+} | 1136 . 827p . . .
+. . . . - . f706 | 89.9 Grindstone | - . f805p . . .
+. . . . - . f727 | 101.2 Stacyville | - . f745p . . .
+. . . . 802p . 738 | 105.0 Sherman {+} | 1056 . 739p . . .
+. . . . - . f747 | 110.3 Crystal | - . f725p . . .
+746p . 1204p . 821p . 758 | 116.1 arr Island Falls {+} lve | 1036 . 716p 1214p . 644p
+---
+. . . . n825p . . | arr Patten lve {Via Bus; one brace} | n1010 . n700p . . .
+. . . . n700p . . | lve Patten arr {Via Bus; one brace} | n1117 . n825p . . .
+---
+746p . 1204p . 821p . 758 | 116.1 lve Island Falls arr | 1036 . 716p 1214p . 644p
+. . . . - . f810 | 122.6 Dyer Brook | - . f705p . . .
+. . . . 840p . 823 | 124.9 arr Oakfield {+} lve | 1020 . 700p . . .
+---
+. . . . . . 1008 | 168.2 arr Ashland lve | . . 459p . . .
+. . . . . . 1146 | 220.2 arr Fort Kent {+} lve | . . †315p . . .
+---
+. . . . 840p . 823 | 124.9 lve Oakfield arr | 1020 . 700p . . .
+820p . 1238p . - . f836 | 131.8 Ludlow | - . f639p 1140 . 610p
+. . . . - . f844 | 135.9 New Limerick | - . 632p . . .
+858p 830p 116p . 913p . 903 | 142.2 Houlton {+} | 946 . 622p 1122 552p 552p
+f911p f843p f129p . f925p . f915 | 150.4 Littleton {+} | f929 . 605p f1049 f519p f519p
+922p 854p 140p . f932p . 926 | 154.6 Monticello | f922 . 557p 1038 508p 508p
+. . . . - . f934 | 159.7 Harvey | - . f548p . . .
+939p 911p 157p . f951p . 946 | 165.7 Bridgewater {+} | f904 . 539p 1021 451p 451p
+. . . . - . 954 | 169.4 Robinson {+} | - . 531p . . .
+956p 928p 214p . 1006p . 1005 | 172.5 Mars Hill {+} | 851 . 524p 1004 434p 434p
+f1011p f943p f229p . f1014p . 1016 | 177.5 Westfield | f841 . 514p f949 f419p f419p
+. . . . - . 1031 | 182.2 arr Phair lve | 833 . - . . .
+---
+. . . . . . 1115 | 195.4 ar Fort Fairfield {+} lv | 755 . . . . .
+---
+1022p 954p *240p . 1044p . 1051 | 187.9 ar Presque Isle {+} lv | 821 . 449p *938 408p 408p
+---
+1050p 1050p †545p . 1050p . 100p | lv Presque Isle (Bus) ar | 826 . 355p †826 355p 355p
+1145p 1145p †640p . 1145p . 155p | ar Fort Fairfield (Bus) lv | †731 . †300p †731 §300p §300p
+---
+. PM . . f1058p . f1105 | 196.3 Maysville | - . f432p . . .
+1053p . *311p . 1114p AM 1125 | 202.5 arr Caribou {+} lve | 754 PM 422p *907 §337p §337p
+---
+. . . . . †1000 ■1135 | 202.5 lve Caribou arr | . 135p ■235p . . .
+. . . . . f1010 f1145 | 206.6 Grimes Mill | . f126p f226p . . .
+. . . . . f1015 f1150 | 208.8 Murphy Road | . f121p f221p . . .
+. . . . . f1019 f1154 | 211.1 Houghtonville | . f117p f217p . . .
+. . . . . 1022 1157 | 212.3 Goodrich | . 114p 214p . . .
+. . . . . f1025 f1200 | 213.5 Morrow Road | . f111p f211p . . .
+. . . . . f1027 f1202p | 214.5 East Road | . f108p f208p . . .
+. . . . . 1035 ■1210p | 218.4 arr Limestone {+} lve | . †100p ■200p . . .
+---
+§1053p . 311p . 1114p AM †1125 | 202.5 lve Caribou {+} arr | 754 PM 422p *907 337p 337p
+. . . . f1131p . 1145 | 211.7 New Sweden | 737 . 404p . . .
+. . . . f1138p . f1152 | 216.4 Jemtland | f727 . f354p . . .
+. . . . 1144p . 1159 | 219.0 Stockholm | 723 . 349p . . .
+1133p . 351p AM 1210 . 1226p | 235.6 arr Van Buren {+} lve | †655 . †320p *827 §257p §257p
+---
+PM . 351p *915 AM . ●1235p | 235.6 lve Van Buren arr | AM . ●1115 †827 257p 257p
+. . 356p 920 . . f1240p | 238.5 Keegan | . . f1108 822 252p 252p
+. . f405p 929 . . f1251p | 243.3 Parent | . . f1055 f813 f243p f243p
+. . 409p 933 . . f1256p | 245.4 Notre Dame | . . f1050 809 239p 239p
+. . 415p 939 . . f103p | 248.6 Lille | . . f1041 803 233p 233p
+. . f421p f945 . . f110p | 251.2 Grand Isle | . . f1035 f757 f227p f227p
+. . f433p f957 . . f120p | 255.5 St. David | . . f1015 f745 f215p f215p
+. . f440p 1004 . . 155p | 260.4 Madawaska | . . 945 738 208p 208p
+. . 452p 1016 . . f210p | 268.2 Frenchville | . . f700 726 156p 156p
+. . 459p 1023 . . f215p | 270.0 Upper Frenchville | . . f625 719 149p 149p
+. . 518p 1042 . . ●235p | 279.9 Fort Kent {+} | . . ●600 †700 §130p §130p
+. . PM AM . . PM | ^ ARRIVE] [LEAVE | . . †AM AM PM PM
+[note] Eastern Standard time.
+[note] MISPRINT? No. 1 Morrow Road f1200 is printed light although noon has passed; No. 7 column: Boston †1200 and Portland †1200 (noon) are printed light.
+[note] Additional Mixed Trains— Leaves Caribou †6 30 a.m., arrives Limestone 7 25 a.m. Leaves Limestone †7 45 a.m., arrives Caribou 9 05 a.m.
+
+[table said] Caribou-Limestone
+from: note
+cols: -
+kind #1 = mixed
+†630 | lv Caribou
+725 | ar Limestone
+
+[table said2] Limestone-Caribou
+from: note
+cols: -
+kind #1 = mixed
+†745 | lv Limestone
+905 | ar Caribou
+
+[table 2] Table 2—BUS SERVICE—MILLINOCKET-BANGOR
+at: 0.705 0.21 0.975 0.37
+date: September 29, 1947
+clock: Eastern Standard
+cols: - | -
+kind #1,#2 = Bus
+AM | ^ LEAVE] [ARRIVE | PM
+*815 | Millinocket | 728p
+831 | Dolby | 712p
+835 | East Millinocket | 708p
+905 | Mattawamkeag | 638p
+f911 | Winn | f632p
+f926 | Lincoln Center | f617p
+930 | Lincoln | 613p
+1005 | West Enfield | 538p
+f1013 | Passadumkeag | f530p
+1020 | Olamon | 523p
+f1034 | Costigan | f509p
+f1042 | Milford | f501p
+1044 | Old Town | 459p
+f1053 | Orono | f450p
+1113 | Bangor (Bus Term.) | *430p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 3] Table 3—OAKFIELD, FORT KENT AND ST. FRANCIS.
+at: 0.705 0.375 0.975 0.60
+date: September 29, 1947
+clock: Eastern Standard
+cols: 97 21 | 98 22
+. AM | ^ LEAVE] [ARRIVE | . PM
+. †840 | 0 Oakfield {+} | . 625p
+. 848 | 2.3 Smyrna Mills | . 616p
+. - | 5.6 Dudley | . -
+. f904 | 12.0 Weeksboro | . f559p
+. f913 | 15.7 Howe Brook | . 552p
+. f918 | 19.3 St. Croix | . f546p
+. f924 | 22.6 Hawkins | . f540p
+. f930 | 25.2 Griswold | . f535p
+. 943 | 32.9 Masardis | . 522p
+. 956 | 37.2 Squa Pan | . 513p
+. 1008 | 43.3 Ashland {+} | . 459p
+. 1013 | 44.6 Sheridan | . 453p
+. 1020 | 55.0 Portage | . 433p
+. f1043 | 63.6 Nixon | . f417p
+. f1050 | 68.0 McNally | . f409p
+. 1056 | 71.5 Winterville | . 403p
+. 1108 | 78.0 Eagle Lake | . 352p
+. f1118 | 82.7 Wallagrass | . f342p
+PM 1127 | 86.6 Soldier Pond | PM 333p
+†1204p 1146 | 95.3 Fort Kent {+} | 255p †315p
+f1212p AM | 97.4 Fort Kent Village | f245p PM
+f1220p . | 102.0 Ledges | f238p .
+f1222p . | 103.6 Wheelock | f236p .
+f1230p . | 107.6 St. John | f228p .
+1238p . | 112.4 St. Francis | †220p .
+PM . | ^ ARRIVE] [LEAVE | PM .
+
+[table 4] Table 4—SQUA PAN AND VAN BUREN.
+at: 0.705 0.60 0.93 0.755
+date: Sept. 29, 1947
+clock: Eastern Standard
+cols: 85 | 86
+kind 85,86 = mixed
+AM | ^ LEAVE] [ARRIVE | PM
+†1000 | 0 Squa Pan | 150p
+f1016 | 9.7 Walker | f120p
+1125 | 19.8 Mapleton | 100p
+f1135 | 21.3 State Road | f1215p
+f1140 | 24.4 Shaw | f1150
+1200 | 26.0 Washburn | 1145
+f1215p | 30.5 Perham | f1050
+f1225p | 33.6 Spaulding | f1025
+f1232p | 36.2 Hanford | f1005
+f1240p | 39.5 Blackstone | f955
+115p | 47.7 Stockholm | 930
+150p | 64.3 Van Buren {+} | †815
+PM | ^ ARRIVE] [LEAVE | AM
+[note] MISPRINT? Washburn 1200 (noon) is printed light.
+[note] Table 5—NORTHERN MAINE JUNCTION AND SEARSPORT. Freight Service only. Stations and miles: No. Maine Junc. 0; Hampden 3.4; Arey 5.1; Winterport 10.0; Frankfort 13.6; Prospect 18.7; Sandy Point 22.4; Stockton 25.6; Kidders 27.6; Searsport 29.7.

@@ -1,0 +1,120 @@
+format: 2
+page: rail_0313
+printed: 303
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Arriving time only of connecting train; no baggage car; passengers change at South Amboy; Nos. 714, 718, 722 and 780 do not stop at Perth Amboy, Woodbridge, Rahway or Elizabeth.
+b = Arriving time only of connecting train; no baggage car; passengers change at Perth Amboy; No. 782 does not stop at Woodbridge, Rahway or Elizabeth.
+c = Stops only to receive passengers.
+d = Stops week-days only.
+e = Arriving time only of connecting train, except Saturday; on Saturday arrives thirteen minutes later. Passengers change at South Amboy. No. 702 does not stop at Perth Amboy, Woodbridge, Rahway or Elizabeth.
+f = Stops on signal or notice to agent or conductor to receive or discharge passengers.
+k = Saturday only.
+n = Leaving time only of connecting train; no baggage car; passengers change at South Amboy; Nos. 719, 729, 733, 737, 741 and 797 do not stop at Elizabeth, Rahway, Woodbridge or Perth Amboy.
+q = Leaving time only of connecting train except Saturdays; passengers change at South Amboy; No. 723 does not stop at Rahway, Woodbridge or Perth Amboy.
+x = Jersey City R.R. Station.
+y = Runs week-days, except Saturday.
+z = Stops Saturday and Sunday only.
+■ = No baggage car.
+♯ = Daily, except Saturday and Sunday.
+♮ = Hudson & Manhattan R.R. Station.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] MISPRINT? No. 797 at Rahway is printed n509 (between n602 at Elizabeth and n615 at Woodbridge).
+[note] Columns 737 and 720 are each one train column, split in two only in the four rows New York (Hud. Term.), Jersey City, Journal Square and Newark: two connecting times side by side. Written here as two columns, 737 and 737@2, 720 and 720@2; in all other rows the figure (printed across the whole column) stands in the first and the second has dots.
+[skipped] three empty columns at the right of the first table and one at the right of the second; ornaments of the heading
+
+[table 38] New York, Asbury Park, Point Pleasant and Bay Head Junction
+at: 0.09 0.16 0.94 0.455
+date: 1948-02-16
+clock: Eastern Standard
+reads: down
+cols: | 701 703 781 785 709 711 717 719 787 723 725 729 733 735 737 737 797 741 799 743 791
+| ^ | . ■ ■ . . . . . ■ . ■ ■ ■ ■ ■ . . ■ ■ ■ ■
+| ^ New York— {rail-auto} LEAVE | AM AM AM AM AM AM PM PM PM PM PM PM . PM PM . PM PM . PM .
+| 0 Penna. Station {= New York, Penna. Station} {+} | *1215 †615 §845 §925 †940 *1040 k1235p ♯105p §140p †240p †350p ♯433p PM †515p †550p . §550p †740p §815p †1030p §1105p
+---
+| lv New York (Hud. Term.) | *1201 †600 §830 §910 †930 *1020 k1220p ♯1250p §120p †230p †330p ♯422p ♯504p †500p k530p y536p §540p †730p §800p †1010p §1050p
+| lv Jersey City (Ex. Pl.) {♮ +} | 1204 603 833 913 933 1023 1223p 1253p 123p 233p 333p 425p x510p 503p k533p y539p 543p 733p 803p 1013p 1053p
+| lv Journal Square | 1210 609 839 919 939 1029 1229p 1259p 129p 239p 339p 431p - 509p k539p y545p 549p 739p 809p 1019p 1059p
+| ar Newark {+} | 1221 620 850 930 950 1040 1240p 110p 140p 250p 350p 442p 523p 520p k550p y556p 600p 750p 820p 1030p 1110p
+---
+| 10.0 lv Newark {rail-auto} | 1230 629 859 939 954 1054 1249p 119p 154p 254p 404p 447p 523p 529p †604p . 605p 755p 830p 1044p 1120p
+| 15.5 Elizabeth {+} | 1238 637 907 947 1002 1102 1257p n112p 202p 302p - n444p n512p - n602p . n602p n748p - - c1128p
+| 20.8 Rahway {+ rail-auto} | 1245 - 914 953 1008 - 104p n118p 209p q303p - n452p n523p - n609p . n509p n757p - - -
+| 24.5 Woodbridge {+} | 1255 - - 1007 1014 - - n125p 216p q309p - n500p n531p - - . n615p n803p - - -
+| 28.0 Perth Amboy {+} | 102 701 - 1014 1022 1119 117p n133p 224p q315p 429p n507p n537p - n621p . n621p n810p - 1108p -
+| 30.0 South Amboy | 111 705 - - 1031 - 126p 149p 233p 329p - 518p 550p - 635p . 636p 825p 900p 1116p 1151p
+| 35.2 Matawan | 120 714 - 1025 1040 1136 135p 158p 242p 338p - 527p - 607p 644p . 645p 834p 909p 1125p -
+| 41.2 Middletown | 128 - - - - - - - - - - - - - - . - - - - -
+| 45.0 Red Bank | 133 726 956 1037 1052 1148 147p 210p 254p 350p 456p 539p 609p 619p 656p . 657p 846p 921p 1136p 1211
+| 47.4 Little Silver (Oceanport) | 137 731 - 1042 1057 - 151p 214p 259p - 500p - - 623p - . 701p 850p 925p 1140p 1215
+| 49.9 Branchport | f140 - - - - - 155p - - - 504p - - 627p - . - - - - -
+| 51.0 Long Branch {+} | 143 739 1006 1049 1103 1158 158p 220p 305p 400p 507p 548p 619p 631p 705p . 709p 857p 934p 1146p 1222
+| 51.8 West End-West Long Branch | - - - - - - - - - - 510p - - 634p - . - - - - -
+| 53.2 Elberon | 147 743 1010 1054 1107 1202p 202p 224p - 404p 513p 552p 623p 637p 709p . 713p 901p - - -
+| 54.7 Deal | f150 - - - - - - - - - 516p - - 640p - . - - - - -
+| 55.2 Allenhurst | 152 - 1014 1058 1111 1206p 206p 228p 312p 408p 518p 556p 627p 643p 713p . 717p 905p - - -
+| 56.0 North Asbury Park | 157 749 1017 1101 - - 208p 231p 315p 411p 520p - 630p 645p - . - 908p - - -
+| 56.7 Asbury Park and Ocean Grove | 201 752 1020 1105 1116 1210p 211p 234p 318p 414p 523p 600p 633p 648p 717p . 722p 911p 943p 1156p 1231
+| 57.6 Bradley Beach | 204 755 1023 1108 1119 1213p 214p 237p 321p 417p 526p 603p 636p 651p 720p . 725p 914p 946p - -
+| 58.5 Avon-by-the-Sea (Neptune City) | f207 - 1026 1111 1122 - 217p 239p - - 528p 606p 639p - - . 728p 917p - - -
+| 59.3 Belmar | 210 759 1028 1114 1125 1217p 220p 242p 325p 421p 531p 609p 642p 655p 724p . 730p 920p 950p 1201 1236
+| 61.4 Spring Lake-Spring Lake Heights | 214 803 1032 1118 1129 1221p 224p 246p 329p 425p 535p 613p 646p 659p 728p . 734p 924p 954p 1205 1240
+| 62.8 Sea Girt {+} | 217 806 1035 1121 1133 z1223p 227p 249p 332p - 538p 616p 649p 702p 731p . 737p 927p - 1208 1243
+| 63.5 Manasquan {+} | 220 809 1038 1124 1136 1225p 230p 252p 335p 429p 541p 619p 652p 705p 733p . 740p 930p 959p 1211 1246
+| 65.5 ar Point Pleasant | 224 813 1042 1128 1140 1229p 234p 256p 339p 433p 545p 623p 656p 709p 738p . 745p 934p 1003p 1215 1250
+---
+| 66.6 Bay Head Junction | 227 816 1045 1131 1143 1232p 237p 259p 342p 436p 548p 626p 659p 712p 741p . 748p 937p 1006p 1218 1253
+| ^ [ARRIVE | AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM . PM PM PM AM AM
+
+[table 38] Bay Head Junction to New York (second half of Table 38)
+at: 0.09 0.455 0.94 0.755
+date: 1948-02-16
+clock: Eastern Standard
+reads: down
+cols: | 702 734 740 704 706 708 710 742 712 714 752 744 746 718 782 720 720 784 722 762 726 788 728 780
+| ^ STATIONS. | ■ ■ ■ ■ ■ ■ ■ ■ ■ . ■ . . . . ■ . ■ . ■ . ■ ■ ■
+| ^ LEAVE | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM . PM PM PM PM PM PM PM
+| Bay Head Junction | †545 ♯633 k635 ♯638 ♯644 ♯715 ♯744 k745 ♯755 *855 §1215p ♯1216p k1224p †110p §124p †249p . §449p †504p §719p †727p §730p †954p §954p
+---
+| lv Point Pleasant | †548 ♯637 k638 ♯641 ♯647 ♯718 ♯747 k748 ♯758 *859 §1218p ♯1219p k1227p †113p §127p †252p . §452p †507p §722p †731p §733p †957p §957p
+| Manasquan | 552 - 642 645 651 722 751 752 - 903 1222p 1223p 1231p 117p 131p 256p . 456p 511p - 735p 737p 1001p 1001p
+| Sea Girt | 555 - 645 - 654 725 753 754 - 906 1225p 1226p 1234p - 134p 259p . 459p 514p 727p 738p - 1004p 1004p
+| Spring Lake-Spring Lake Heights | 558 - 648 650 - 728 756 757 804 909 1228p 1230p 1238p 121p 137p 302p . 502p 517p - 741p 741p 1007p 1007p
+| Belmar | 602 648 652 654 658 732 800 801 808 913 1232p 1234p 1242p 125p 141p 306p . 506p 522p 734p 745p 745p 1011p 1011p
+| Avon-by-the-Sea (Neptune City) | 605 - 654 656 - 735 802 803 - 916 - - - - - 309p . - - - - 748p - 1013p
+| Bradley Beach | 608 - 657 - 702 738 805 806 - 919 - - - 129p 145p 312p . 510p 527p 739p 749p - 1016p 1016p
+| Asbury Park and Ocean Grove | 611 655 700 701 705 741 808 809 813 923 1237p 1239p 1248p 132p 149p 315p . 513p 530p 742p 753p 753p 1019p 1019p
+| North Asbury Park | 614 - 703 704 - 744 810 811 - 926 1240p - - 135p 152p 318p . 516p 533p - - - 1022p 1022p
+| Allenhurst | 617 700 705 - 710 747 - 813 816 929 - - - 138p 155p 321p . 519p 536p - 757p 757p 1025p 1025p
+| Deal | - - 707 - 713 749 - 815 818 - - - - - - - . - - - - - - -
+| Elberon | 621 704 710 - - 753 - 818 821 933 - - - 142p 159p 325p . 523p 540p - 801p 801p 1029p 1029p
+| West End-West Long Branch | - - 713 710 - - - 821 824 - - - - - - - . - - - - - - -
+| Long Branch | 625 709 716 714 719 757 819 824 - 937 1250p 1250p 1259p 147p 204p 329p . 527p 544p 753p 805p 805p 1033p 1033p
+| Branchport | 629 - 719 717 - - - - - - - - - - - - . - - - - - - -
+| Little Silver (Oceanport) | 633 - 723 - 726 - 824 830 - d943 - 1256p 105p 153p - 335p . - 550p - - - - -
+| Red Bank | 639 719 727 727 731 807 - 834 834 950 101p 101p 111p 158p 214p 341p . 539p 556p - 816p 814p 1043p 1043p
+| Middletown | - - - - - - - - - - - - - - - - . - - - - - - -
+| Matawan | 652 - 740 - 743 - - - - 1003 114p 114p 125p 211p 226p 353p . - 610p - 828p 826p 1055p 1055p
+| ar South Amboy | 700 - 749 748 - - - - - 1012 122p - - 220p - 401p . - 619p - - - 1103p 1103p
+| Perth Amboy | e715 - 753 - 754 - - - - a1025 130p 130p 139p a235p 243p 409p . - a632p - 844p - 1111p a1118p
+| Woodbridge | e723 - - - - - - 906 - a1032 - - - a242p b256p - . - a639p - - - 1117p a1123p
+| Rahway | e731 - - - - - - - - a1038 - - - a249p b303p 420p . - a646p - - - 1124p a1130p
+| Elizabeth | e740 - 816 - 816 846 - - - a1045 - - - a256p b310p 427p . 626p a655p - 901p 900p 1131p a1140p
+| ar Newark | 734 812 824 814 824 854 910 923 923 1046 154p 154p 204p 253p 305p 434p . 634p 654p 849p 909p 909p 1139p 1139p
+---
+| lv Newark | 738 814 831 814 826 858 910 931 931 1051 201p 201p 211p 301p 311p y435p k441p 641p 701p 851p 911p 911p 1145p 1145p
+| ar Journal Square | 749 825 842 - 837 909 - 942 942 1102 212p 212p 222p 312p 322p y446p k452p 652p 712p 902p 922p 922p 1156p 1156p
+| ar Jersey City (Ex. Pl.) {♮} | 755 831 848 x829 843 915 x923 948 948 1108 218p 218p 228p 318p 328p y452p k458p 658p 718p 908p 928p 928p 1202 1202
+| ar New York (Hud. Term.) | 758 834 851 835 846 918 929 951 951 1111 221p 221p 231p 321p 331p y455p k501p 701p 721p 911p 931p 931p 1205 1205
+---
+| Penna. Station {= New York, Penna. Station} | 750 828 840 AM 840 910 AM 938 938 1105 210p 210p 220p 310p 320p 450p . 650p 710p 905p 925p 925p 1155p 1155p
+| ^ New York. [ARR. | AM AM AM . AM AM . AM AM AM PM PM PM PM PM PM . PM PM PM PM PM PM PM

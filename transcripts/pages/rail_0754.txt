@@ -1,0 +1,232 @@
+format: 2
+page: rail_0754
+printed: 744
+kind: timetable
+company: Missouri Pacific Lines
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = connection made at Little Rock
+b = Houston-Galveston section leaves Little Rock 2 15 a.m., Gurdon 3 35 a.m., Prescott o3 50 a.m., Hope 4 15 a.m., arrives Texarkana 5 30 a.m.
+f = stops on signal
+k = Saturday only
+o = stops on signal to discharge revenue passengers
+u = daily, via Airline Motor Coaches bus—rail tickets honored—all checked baggage handled by local freight train—corpse cannot be handled
+v = South Texas Section leaves Longview 5 55 p.m., Marshall 6 30 p.m., arrives Texarkana 8 00 p.m., leaves Texarkana 8 15 p.m., arrives Little Rock 11 25 p.m. and the Galveston-Houston Section leaves Texarkana 8 25 p.m., Prescott 9 20 p.m., Gurdon 9 45 p.m., arrives Little Rock 11 35 p.m.
+x = via Missouri Pacific Trailways bus—rail tickets honored—corpse cannot be handled
+y = via Texas Bus Lines, Inc.
+z = via Santa Fe
+Ψ = Stops to discharge passengers holding tickets from connecting lines.
+♮ = Stops on signal to receive or discharge revenue passengers.
+□ = Stops to discharge revenue passengers from points west of Longview.
+♯ = Daily connection by bus.
+■ = South Texas Section leaves Longview 8 05 a.m., Marshall 8 45 a.m., arrives Texarkana 11 05 a.m.; leaves Texarkana 11 35 a.m., arrives Little Rock 3 00 p.m.
+● = San Antonio section of train No. 21, "Sunshine Special," will stop to receive revenue passengers for points west of Palestine and discharge passengers occupying space in through cars from beyond St. Louis. The Houston section of train No. 21 will continue to make a regular stop at this point.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For additional service between Memphis and Wynne, see Table 64.
+[note] For Through Sleeping Car Service, see pages 731-735.
+[note] NOTE—Passengers to and from Mexico. Customs inspection is made on the Sunshine Special at a convenient hour en route. (printed sideways in Table 48)
+[skipped] emblems of the heading
+
+[table 47] Memphis, Little Rock, Hot Springs, Texarkana and points in Louisiana, Texas, Mexico and Southern California.
+at: 0.11 0.17 0.575 0.475
+date: 1948-01-04
+clock: Central
+cols: 201 225 219 231 | 220 226 224 232
+name 201 rows Levesque to Kensett = Sunshine Special. (printed sideways)
+name 226 rows Wynne to Kensett = Sunshine Special. (printed sideways)
+note 231 rows Kensett to Hot Springs = To Newport. See Table 11.
+PM PM AM AM | ^ LEAVE] [ARRIVE | PM AM AM PM
+*915p *635p *810 *730 | 0 Memphis {+ ♁ rail-auto} | 710p 650 1159 1115p
+- - - - | 2.8 Bridge Junction {♁} | - - - -
+- 701p - 755 | 17.3 Crawfordsville {♁} | - 604 - o1039p
+- 712p - 806 | 26.6 Earle {+ ♁} | 619p 551 1111 o1026p
+- 720p - 813 | 32.0 Parkin {♁} | - 543 1102 o1017p
+- - - - | 41.3 Levesque | - - - -
+1030p 742p 908 833 | 46.1 Wynne {+ ♁} | 553p 518 1042 950p
+- - - - | 59.0 Fair Oaks {♁} | - ♮448 - -
+- 808p - 901 | 69.5 McCrory {+ ♁} | 525p 435 1017 ♮855p
+- - - - | 71.4 Patterson {♁} | - - - -
+- 819p 944 914 | 78.7 New Augusta {+ ♁} | 513p 425 1005 ♮840p
+- - - - | 85.1 Rio Vista | - - - -
+1120p 835p ♮1002 - | 91.5 ar Bald Knob lv {+ ♁} | 455p 405 940 *813p
+---
+1120p 835p ♮1002 AM | 91.5 lv Bald Knob ar {+} | 453p 400 940 PM
+- 845p o1012 . | 99.7 Kensett {+ ♁} | ♮439p 345 923 .
+- - - . | 103.0 Higginson {♁} | - - - .
+- o903p - . | 116.0 Beebe {+ ♁} | - - 905 .
+1230 945p 1105 . | 149.0 Little Rock {+ ♁ rail-auto} | *350p *245 *825 .
+AM PM AM . | ^ ARRIVE] [LEAVE | PM AM AM .
+---
+815 . 1120 . | 149.0 lv Little Rock ar {rail-auto} | 320p 830p . .
+855 . 1146 . | 172.0 arr Benton lve {+ ♁} | 248p 755p . .
+855 . 1146 . | 172.0 lve Benton arr | 248p 755p . .
+955 . 1245p . | 202.6 ar Hot Springs lv {+ ♁ rail-auto} | *200p *700p . .
+
+[table 47 Little Rock to Texarkana] Table 47 continued.
+at: 0.11 0.475 0.575 0.565
+date: 1948-01-04
+clock: Central
+cols: 201 201@2 225 219 231 | 220 226 226@2 224 232
+note 201,201@2 = The column of train 201 is split in two here; the right half is printed 201@2.
+note 226,226@2 = The column of train 226 is split in two here; the right half is printed 226@2.
+note 231 = To Newport. See Table 11. (printed sideways, continued from above)
+AM AM PM AM . | ^ LEAVE] [ARRIVE | PM PM AM AM .
+150 b205 1030p 1125 . | 149.0 Little Rock {rail-auto} | ■340p v1150p 215 750 .
+- - ♮1117p 1207p . | 192.0 Malvern {+ ♁} | □247p - - 640 .
+- - 1144p 1232p . | 214.3 Arkadelphia {+ ♁} | □225p - - 605 .
+310 b325 1205 1255p . | 229.6 Gurdon {+ ♁} | 210p 1013p 1238 545 .
+- - - 115p . | 245.7 Prescott {+ ♁} | - - o1218 520 .
+- b405 1245 135p . | 261.1 Hope {+ ♁} | 135p 933p - 457 .
+500 b515 145 230p . | 293.5 Texarkana {+ ♁} | ■1255p v853p *1125p *415 .
+AM AM AM PM . | ^ ARRIVE] [LEAVE | *PM *PM PM AM .
+
+[table 47 beyond Texarkana] Table 47 continued.
+at: 0.11 0.565 0.575 0.89
+date: 1948-01-04
+clock: Central; El Paso Mountain, Los Angeles Pacific
+cols: 201 201@2 225 219 219@2 231 | 220 226 226@2 224 232
+note 219,219@2 = The column of train 219 is split in two here; the right half is printed 219@2.
+AM AM AM PM PM . | ^ (Texas & Pacific.) | PM PM PM AM .
+510 530 200 255p 400p . | 293.5 lve Texarkana arr | ■1240p v843p 1115p 355 .
+634 700 325 420p 550p . | 360.3 arr Marshall lve | ■1115 v720p 950p 220 .
+710 735 410 505p 650p . | 383.4 Longview | ■1040 v647p *910p *123 .
+AM AM AM PM PM . | ^ ARRIVE] [LEAVE | *AM *PM PM AM .
+---
+950 . 730 830p . . | 510.9 arr Dallas lve | 800 415p 600p 945p .
+1045 . 830 1000p . . | 542.5 Fort Worth {+ rail-auto} | *710 *315p *450p *815p .
+AM . AM PM . . | ^ ARRIVE] [LEAVE | AM PM PM PM .
+645 . . 150p . . | 1157.6 arr El Paso (M.T.) lve | 1210p *900p . . .
+710 . . 925 . . | 1970.3 Los Angeles (S.P.) | *1245p *810p . . .
+AM . . AM . . | ^ ARRIVE] (P.T.) [LEAVE | PM PM . . .
+---
+. AM AM . PM . | ^ LEAVE] (I.-G.N.) [ARRIVE | AM PM PM . .
+. 745 440 . 710p . | 383.4 Longview {+} | 745 545p 830p . .
+. 955 645 . 940p . | 464.1 arr Palestine lve {+} | 505 340p 615p . .
+. b200p 1045 . 545 . | 615.9 ar Houston (I.-G.N.) lv {+} | 1150p 1145 230p . .
+. b410p y1245p . z855 . | 665.2 Galveston {+} | z730p *940 y1201p . .
+. PM PM . AM . | ^ ARRIVE] [LEAVE | *PM AM *PM . .
+---
+. AM PM . . . | ^ (Mo. Pac. Lines.) | AM PM . . .
+. 830 1125p . . . | 987.4 Brownsville {+} | *730 *815p . . .
+. AM PM . . . | ^ ARRIVE] [LEAVE | AM PM . . .
+---
+. PM . . AM . | ^ ARRIVE] (I.-G.N.) [LEAVE | PM AM . . .
+. 320p . . 435 . | 645.0 Austin | 1030p 1050 . . .
+. 320p . . 435 . | 645.0 lve Austin arr {+} | 1030p 1050 . . .
+. 535p . . 710 . | 723.7 ar San Antonio lv {+} | 755p 840 . . .
+---
+. 500 AM . 1255p . | 873.2 Corpus Christi (M.P.) {+ rail-auto} | *200p *1145p . . .
+. 925 x1225 . PM . | 1002.5 Mission {+} | x630 *630p . . .
+. AM AM . . . | ^ ARRIVE] [LEAVE | *AM PM . . .
+---
+. 600p . . 830 . | 723.7 lve San Antonio arr | 710p 805 . . .
+. 1000p . . 100p . | 877.0 Laredo {+} | *245p *340 . . .
+. PM . . PM . | ^ ARRIVE] LEAVE | PM AM . . .
+---
+. AM . . . . | ^ (Nat'l Rys. of Mex.) | . PM . . .
+. 130 . . . . | 879.0 lv Nuevo Laredo ar | . 815p . . .
+. 650 . . . . | 1045.0 arr Monterrey lve | . 310p . . .
+. 850 . . . . | 1680.0 Mexico City | . *400p . . .
+. AM . . . . | ^ ARRIVE] [LEAVE | . . . . .
+
+[table 48] Longview-San Antonio-Laredo.
+at: 0.585 0.17 0.955 0.875
+date: 1948-01-04
+clock: Central
+cols: 7-37 25 21 | 22 26 38-8
+AM PM PM | ^ LEAVE] [ARRIVE | AM AM PM
+*130 *210p *530p | 0 St. Louis {+ rail-auto} | 830 1130 1115p
+810 635p 915p | lve Memphis arr {+ rail-auto} | 650 650 710p
+♯710 a700p . | lve Hot Springs arr {+ rail-auto} | . . ♯620p
+1125 1030p 205 | 349 lve Little Rock arr {+ rail-auto} | 1125p 215 300p
+230p 145 515 | 493 arr Texarkana lve | 815p 1125p 1135
+400p 200 530 | 493 lve Texarkana (T. & P.) arr | 800p 1115p 1105
+601p 335 700 | 560 lve Marshall arr {ditto} | 630p 950p 845
+---
+PM AM AM | ^ LEAVE [ARRIVE | PM PM AM
+*710p *440 *745 | 0 Longview {+ ♁} | 545p 830p 745
+730p ♮458 ●803 | 13 Kilgore {♁} | 523p 806p 720
+750p ♮513 ●821 | 22 Overton {♁} | 508p 750p 657
+805p Ψ Ψ | 29 Arp {♁} | Ψ 735p 641
+820p ♮534 843 | 36 arr Troup lve {+ ♁} | 447p 725p 629
+---
+u830p . u855 | lve Troup (Bus) arr | u435p u715p .
+u910p . u935 | arr Tyler lve | u355p u635p .
+---
+u635p . u755 | lve Tyler (Bus) arr | u540p u910p .
+u715p . u830 | arr Troup lve | u500p u830p .
+---
+820p ♮534 843 | 36 lve Troup arr | 447p 725p 629
+Ψ Ψ Ψ | 42 Gould | Ψ Ψ Ψ
+Ψ Ψ Ψ | 48 Tecula | Ψ Ψ Ψ
+845p ♮557 907 | 54 Jacksonville {+ ♁} | 422p 659p 557
+Ψ Ψ Ψ | 58 Hume | Ψ Ψ Ψ
+Ψ Ψ Ψ | 65 Prices | Ψ Ψ Ψ
+913p Ψ Ψ | 70 Neches {♁} | Ψ Ψ f524
+Ψ Ψ Ψ | 77 Wells Creek | Ψ Ψ Ψ
+940p 645 955 | 81 arr Palestine lve {+ ♁} | 349p *615p 505
+1020p AM 1020 | 81 lve Palestine arr | 320p PM 435
+♮1033p . Ψ | 91 Tucker | Ψ . ♮404
+f1047p . Ψ | 99 Oakwood {♁} | Ψ . 348
+f1101p . Ψ | 107 Keechi | Ψ . 329
+f1114p . Ψ | 118 Buffalo {♁} | Ψ . 317
+1130p . 1124 | 125 Jewett {♁} | 220p . 300
+f1146p . Ψ | 136 Marquez {♁} | Ψ . 237
+f1157p . Ψ | 145 Ridge | Ψ . 222
+f1205 . Ψ | 150 Easterly | Ψ . 212
+f1212 . Ψ | 154 New Baden | Ψ . 203
+1219 . 1208p | 158 Franklin {♁} | 136p . 155
+1250 . 1230p | 171 Hearne {+ ♁} | 120p . 135
+110 . 1245p | 175 Valley Junction {♁} | 110p . 120
+121 . Ψ | 181 Gause | Ψ . 102
+143 . 114p | 191 Milano {+ ♁} | 1236p . 1241
+159 . 128p | 200 Rockdale {+ ♁} | 1225p . 1229
+224 . Ψ | 214 Thorndale {♁} | Ψ . 1208
+240 . Ψ | 220 Thrall {♁} | Ψ . 1157p
+305 . 210p | 226 Taylor {+ ♁} | 1150 . 1145p
+325 . Ψ | 235 Hutto | Ψ . 1119p
+337 . Ψ | 243 Round Rock {+ ♁} | Ψ . 1106p
+349 . Ψ | 248 McNeil {+ ♁} | Ψ . Ψ
+435 . 320p | 261 Austin {+} | 1050 . 1030p
+457 . Ψ | 271 Manchaca | Ψ . ♮946p
+506 . Ψ | 276 Buda {♁} | Ψ . 938p
+518 . Ψ | 282 Kyle {♁} | Ψ . 926p
+539 . 412p | 291 San Marcos {+} | 953 . 910p
+552 . Ψ | 298 Hunter | Ψ . ♮859p
+608 . 436p | 309 New Braunfels {+ ♁} | 927 . 845p
+f629 . Ψ | 322 Bracken | Ψ . f826p
+640 . Ψ | 329 Wetmore | Ψ . f816p
+700 . 522p | 337 Monte Vista | 849 . 804p
+710 . 535p | 340 arr San Antonio lve {+} | 840 . 755p
+830 . 600p | 340 lve San Antonio arr {♁} | 805 . 710p
+858 . Ψ | 353 Von Ormy | Ψ . 632p
+Ψ . Ψ | 356 Kirk | Ψ . Ψ
+916 . Ψ | 363 Lytle {♁} | Ψ . 617p
+925 . Ψ | 368 Natalia | Ψ . 607p
+935 . 658p | 373 Devine {♁} | f654 . 557p
+949 . Ψ | 382 Moore | Ψ . 543p
+1009 . 727p | 394 Pearsall {♁} | 619 . 522p
+1022 . Ψ | 403 Derby | Ψ . 508p
+1042 . 748p | 410 Dilley {♁} | 557 . 454p
+1053 . Ψ | 417 Millett | Ψ . 443p
+1103 . f806p | 421 Gardendale {♁} | f536 . 435p
+1114 . 817p | 427 Cotulla {♁} | 526 . 425p
+1132 . Ψ | 438 Artesia Wells {♁} | Ψ . 409p
+Ψ . Ψ | 440 Pacific | Ψ . Ψ
+1158 . 903p | 455 Encinal {♁} | 444 . 344p
+100p . 1000p | 494 arr Laredo lve {+ ♁} | *340 . *245p
+PM . PM | ^ (Nat'l Rys. of Mex.) | AM . PM
+. . 650 | Monterrey | *310p . .
+. . AM | ^ ARRIVE] [LEAVE | PM . .
+---
+. . 850 | Mexico City | *400p . .
+. . AM | ^ ARRIVE] [LEAVE | PM . .
+
+[note] In Table 48 cells printed "Ψ -" are written Ψ (stop only for the purpose of the sign, no time).

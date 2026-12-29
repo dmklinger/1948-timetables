@@ -1,0 +1,26 @@
+format: 2
+page: rail_0115
+printed: 105
+kind: timetable, map
+company: The New York, New Haven and Hartford R.R. Co.
+text: Merchants Limited. Extra fare train - no coaches. 4⅓ hours between Boston and New York
+text: The New York, New Haven and Hartford Railroad Co. Operated and controlled lines of. Serving New York and the great industrial states of Massachusetts, Rhode Island and Connecticut
+
+[train] Merchants Limited | Boston to New York | Runs daily, except Saturday and Sunday. | Extra fare train - no coaches
+at: 0.07 0.175 0.45 0.225
+cols: -
+500p | lv Boston
+555p | lv Providence
+751p | ar New Haven {due}
+920p | ar New York {due}
+
+[train] Merchants Limited | New York to Boston | Runs daily, except Saturday and Sunday. | Extra fare train - no coaches
+at: 0.58 0.175 0.93 0.225
+cols: -
+500p | lv New York
+628p | lv New Haven
+823p | ar Providence {due}
+920p | ar Boston {due}
+
+[skipped] map of the system in Massachusetts, Rhode Island and part of Connecticut (dated 9-30-45); "Total Mileage, 1,838.89."; pictures of locomotives and emblem
+[note] The map marks by a dashed line the steamship line New Bedford - Woods Hole - Vineyard Haven - Oak Bluffs - Nantucket, "N.B. M.V. & N. Line, Mass. S.S. Lines Inc."
