@@ -1,0 +1,108 @@
+format: 2
+page: rail_1237
+printed: 1227
+kind: ship
+company: Alaska Steamship Company; Puget Sound Navigation Company; Norfolk, Baltimore and Carolina Line, Incorporated
+text: Alaska Steamship Company, Serving All of Alaska. The Alaska Line
+text: Passenger, Freight and Auto Ferry Service
+
+[signs]
+■ = Daily, except Sunday and holidays.
+♯ = Sunday and holidays.
+
+[note] ALASKA STEAMSHIP COMPANY. Executive Department, Traffic Department, Accounting Department, Purchasing Department, 65 Marion St. Viaduct. Ticket Office—823 Second Ave. Ship Operations—Pier 42. Seattle 4, Washington.
+
+[table AK1 across] 1948 Sailing Schedule, Southeastern and Southwestern Alaska Route
+at: 0.10 0.24 0.94 0.38
+date: 1948
+kind #1,#2 = Ship
+cols: Steamer | Seattle, Leave Pier 42 9 00 A M | Ketchikan, Arrive Leave | Juneau, Arrive Leave | Cordova, Arrive Leave | Valdez, Arrive Leave | Seward, Arrive A M | Seward, Leave 9 00 P M | Valdez, Arrive Leave | Cordova, Arrive Leave | Juneau, Arrive Leave | Ketchikan, Arrive Leave | Seattle, Arrive Pier 42 A M
+ALEUTIAN | Apr. 3 | Apr. 5 | Apr. 6 | . | . | Apr. 8 | Apr. 8 | Apr. 9 | Apr. 9 | Apr. 11 | Apr. 12 | Apr. 15
+BARANOF | Apr. 10 | Apr. 12 | Apr. 13 | Apr. 15 | Apr. 15 | Apr. 16 | Apr. 16 | . | . | Apr. 18 | Apr. 19 | Apr. 22
+ALEUTIAN | Apr. 17 | Apr. 19 | Apr. 20 | . | . | Apr. 22 | Apr. 22 | Apr. 23 | Apr. 23 | Apr. 25 | Apr. 26 | Apr. 29
+BARANOF | Apr. 24 | Apr. 26 | Apr. 27 | Apr. 29 | Apr. 29 | Apr. 30 | Apr. 30 | . | . | May 2 | May 3 | May 6
+ALEUTIAN | May 1 | May 3 | May 4 | . | . | May 6 | May 6 | May 7 | May 7 | May 9 | May 10 | May 13
+BARANOF | May 8 | May 10 | May 11 | May 13 | May 13 | May 14 | May 14 | . | . | May 16 | May 17 | May 20
+ALEUTIAN | May 15 | May 17 | May 18 | . | . | May 20 | May 20 | May 21 | May 21 | May 23 | May 24 | May 27
+BARANOF | May 22 | May 24 | May 25 | May 27 | May 27 | May 28 | May 28 | . | . | May 30 | May 31 | June 3
+ALEUTIAN | May 29 | May 31 | June 1 | . | . | June 3 | June 3 | June 4 | June 4 | June 6 | June 7 | June 10
+
+[table AK2 across] Kodiak Island-Cook Inlet-Yakutat Route
+at: 0.10 0.385 0.94 0.47
+date: 1948
+cols: Steamer | Seattle, Leave Pier 42 9 00 A M | Ketchikan, Arrive Leave | Yakutat, Arrive Leave | Seward, Arrive Leave | Seldovia, Arrive Leave | Outports, Arrive Leave | Kodiak, Arrive Leave | Outports, Arrive Leave | Seldovia, Arrive Leave | Seward, Arrive Leave | Yakutat, Arrive Leave | Ketchikan, Arrive Leave | Seattle, Arrive Pier 42
+DENALI | Apr. 15 | Apr. 17 | . | . | . | April 20-21 | Apr. 22 | Apr. 23 | Apr. 24 | Apr. 25 | Apr. 26 | Apr. 28 | May 1
+DENALI | May 6 | May 8 | May 10 | May 11 | May 12 | May 13 | May 14 | May 15-16 | . | . | . | May 19 | May 22
+DENALI | May 27 | May 29 | . | . | . | June 1-2 | June 3 | June 4 | June 5 | June 6 | June 7 | June 9 | June 12
+
+[note] Freight steamers do not operate on schedule. For information regarding freight or passenger service, address Alaska Steamship Company, 65 Marion Street Viaduct, Seattle 4, Wash. All sailings subject to change without notice.
+[note] Connections—At Seattle with Chicago, Milwaukee, St. Paul and Pacific Railway, Great Northern Railway, Northern Pacific Railway, Union Pacific Railroad. At Skagway with White Pass & Yukon Route. At Seward with The Alaska Railroad.
+[note] PUGET SOUND NAVIGATION COMPANY. General Offices: Colman Ferry Terminal, Seattle 4, Wash. Passenger, Freight and Auto Ferry Service.
+[note] Seattle-Port Townsend-Port Angeles-Victoria Route—Motor Vessel Chinook—leaves Seattle daily at 11 45 p.m., leaves Port Townsend 2 30 a.m., arrives Port Angeles 5 00 a.m. Leaves Port Angeles 6 30 a.m., arrives Victoria 8 00 a.m. Returning, leaves Victoria 12 15 p.m. daily, arrives Seattle 7 00 p.m. daily.
+
+[table said] Seattle-Port Townsend-Port Angeles-Victoria Route
+from: note
+clock: Pacific
+cols: - -
+kind #1,#2 = Ship
+1145p . | lv Seattle
+230 . | lv Port Townsend
+500 . | ar Port Angeles
+630 . | lv Port Angeles
+800 1215p | Victoria {ar down, lv for the second column}
+. 700p | ar Seattle
+
+[note] Port Angeles-Victoria Route—Motor Vessel Chinook—leaves Port Angeles daily 6 30, 10 15 a.m., arrives Victoria 8 00, 11 30 a.m. Returning, leaves Victoria daily 8 30 a.m., 12 15 p.m., arrives Port Angeles 9 45 a.m., 1 30 p.m. (The 6 30 from Port Angeles and the 12 15 from Victoria are also named in the sentence of the Seattle route above.)
+
+[table said] Port Angeles-Victoria
+from: note
+clock: Pacific
+cols: - -
+kind #1,#2 = Ship
+630 1015 | lv Port Angeles
+800 1130 | ar Victoria
+
+[table said] Victoria-Port Angeles
+from: note
+clock: Pacific
+cols: - -
+kind #1,#2 = Ship
+830 1215p | lv Victoria
+945 130p | ar Port Angeles
+
+[note] Olympic Peninsula Route—Ferries Klickitat and Nisqually leave Edmonds for Port Ludlow (connection by auto stage from Central Stage Terminal, Seattle, for Port Townsend and all Olympic Peninsula points). Nine round trips 6 30 a.m. to 10 30 p.m.
+[note] Anacortes-San Juan Islands-Sidney Route—Effective April 1 to 30—Motor Vessel Vashon, leaves Anacortes ■9 30 a.m., operating through to Sidney, B.C., arriving ■1 40 p.m. Returning, leaves Sidney, B.C., ■2 00 p.m., arriving Anacortes ■6 15 p.m. Additional trips leave Anacortes ♯10 30 a.m., ♯4 00, ■6 45, ♯8 45 p.m. for Friday Harbor; returning, leave Friday Harbor ■6 45, ♯7 45 a.m., ♯1 10, ♯6 00 p.m. ■Daily, except Sunday and holidays. ♯Sunday and holidays. Summer schedule providing increased service this route in effect commencing May 1.
+
+[table said] Anacortes-Sidney
+from: note
+date: 1948-04-01 to 04-30
+clock: Pacific
+cols: - -
+kind #1,#2 = Ship
+■930 . | lv Anacortes
+■140p ■200p | Sidney, B.C. {ar down, lv for the second column}
+. ■615p | ar Anacortes
+
+[table said] Anacortes-Friday Harbor (additional trips)
+from: note
+date: 1948-04-01 to 04-30
+clock: Pacific
+cols: - - - -
+kind #1,#2,#3,#4 = Ship
+♯1030 ♯400p ■645p ♯845p | lv Anacortes for Friday Harbor
+
+[table said] Friday Harbor-Anacortes (additional trips)
+from: note
+date: 1948-04-01 to 04-30
+clock: Pacific
+cols: - - - -
+kind #1,#2,#3,#4 = Ship
+■645 ♯745 ♯110p ♯600p | lv Friday Harbor
+
+[note] Bremerton-Navy Yard Route—Ferries Willapa, Enetai and Kalakala—22 round trips daily at approximately 30 minute intervals ■5 45, 6 15 a.m. to 11 45 p.m. Last departure at night, 1 10 a.m.
+[note] Freight Service—Daily less carload and carload service between Seattle and Bremerton, U. S. Navy Yard, Port Townsend, Port Angeles and Victoria, B.C.; also car ferry service, carloads only, intact via car barge to Bremerton; Puget Sound Navy Yard, Keyport (Naval Torpedo Station) and Ostrich Bay (Naval Ammunition Depot).
+[note] Standard—Pacific time.
+[note] Holidays referred to in connection with schedules shown herein are New Year's, Washington's Birthday, Memorial, Independence, Labor, Thanksgiving and Christmas Days.
+[note] Steamers sailing dates and ports of call subject to change without notice. March, 1948.
+[note] NORFOLK, BALTIMORE AND CAROLINA LINE, Incorporated. DIRECT ALL-WATER FREIGHT SERVICE Between Norfolk, Va., Baltimore, Md., Charleston, S.C., Philadelphia, Pa., Richmond, Va., Petersburg, Va., and points in Eastern Virginia, North and South Carolina. Daily Overnight Service Between Norfolk, Va., and Baltimore, Md. Connecting at these points with carriers serving interior points in Virginia, Maryland, Pennsylvania, Delaware and District of Columbia. Regular Service between Norfolk, Va., and New Bern, N.C., Beaufort, N.C., Plymouth, N.C., Williamston, N.C., Greenville, N.C., Washington, N.C., Wilmington, N.C. Connecting at these points with carriers serving points in the interior in North and South Carolina. General Offices 937 Water Street, Norfolk, Va. Baltimore Office, Pier 2 Light St. Bonded Carrier. Full Cargo Insurance. March, 1948.
+[skipped] names of officers; emblems and flag
