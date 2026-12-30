@@ -1,0 +1,225 @@
+format: 2
+page: rail_1121
+printed: 1111
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+c = daily, but on Sunday leaves 11 10 a.m.
+d = on Sunday arrives 7 15 p.m.
+e = stops on signal Sunday only
+f = stops on signal
+g = stops Wednesday and Friday for passengers from Moncton or for beyond Campbellton
+h = stops for passengers from beyond Moncton or to beyond Campbellton
+i = stops for passengers for Moncton or beyond, and for passengers from stations beyond Campbellton
+j = stops Tuesday, Thursday and Saturday for passengers from Moncton, or for beyond Campbellton
+k = Saturday only
+l = Stops for passengers from beyond Moncton or to beyond Campbellton—on Saturday from Moncton
+m = stops for passengers from beyond Campbellton—flag stop Saturday only for passengers to Moncton
+n = stops to leave passengers from Matapedia or beyond and to take for Mont Joli or beyond
+o = stops to leave from Mont Joli or beyond and to take for Campbellton or beyond
+p = stops Wednesday for passengers from Moncton or for beyond Campbellton
+q = stops daily, except Monday, for passengers from Moncton or beyond or for beyond Campbellton
+r = stops for passengers to or from Levis and beyond
+s = stops Sunday only
+u = stops Saturday for passengers from Moncton or for beyond Campbellton
+v = stops Tuesday and Saturday for passengers from Moncton or for beyond Campbellton
+w = stops Monday and Saturday for passengers from Moncton or to beyond Campbellton
+x = stops Monday, Thursday and Saturday to take passengers for Montreal and beyond
+y = stops Monday and Friday for passengers from Moncton or for beyond Campbellton
+z = motor train—limited baggage accommodation between Campbellton and Mont Joli
+: = Stops Thursday for passengers from Moncton or for beyond Campbellton
+♮ = Stops Saturday only for passengers to Moncton
+● = Daily, except Sunday, motor train; limited baggage accommodation
+⊙ = Stops Sunday, Wednesday and Friday to take passengers for Montreal and beyond
+■ = Motor train; limited baggage accommodation
+△ = Stops for passengers from beyond Campbellton
+þ = Stops only to leave passengers
+□ = Stops for passengers from Montreal and beyond
+√ = Stops Monday only for passengers to Levis and beyond
+♯ = Stops for passengers from Gaspe Coast points or to Levis and beyond
+Ψ = Stops Sunday only to receive passengers for Causapscal and other stations where scheduled to stop
+◈ (diamond outline with dot) = Stops Monday only to leave passengers from Causapscal
+◆ = Stops 12 01 p.m., Sunday only, for passengers to Levis or beyond
+▲ = Restaurant or lunch counter
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+⊡ = Checked baggage must leave Quebec on the previous ferry connection in order to insure connection with the train.
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] For Equipment of Trains, see pages 1107-1110.
+
+[table 1] Halifax-Saint John-Moncton-Mont Joli-Quebec-Montreal
+at: 0.09 0.125 0.65 0.85
+date: 1948-02-29
+clock: Atlantic; Eastern from Campbellton
+cols: 51 31 25 1 59 3 | 4 60 2 26 52 32
+note 59 rows Berry Mills to Adamsville = The Scotian. (printed sideways)
+name 59 = The Scotian
+name 60 = The Scotian
+note 3 rows St. Philippe de Neri to St. Valier = The Ocean Limited. (printed sideways)
+name 3 = The Ocean Limited
+name 4 = The Ocean Limited
+note 1 rows St. Valier to St. Joseph = The Maritime Exp. (printed sideways)
+name 1 = The Maritime Express
+note 2 rows St. Pierre to St. Joseph = The Maritime Express. (printed sideways)
+name 2 = The Maritime Express
+. . ■ PM AM AM | ^ (Atlantic time.) | PM PM PM ■ . .
+PM . AM †310p *815 *800 | 0 lv Halifax, N.S. {+ ▲ ♁ rail-auto} ar | 750p 1030p †600p PM PM .
+---
+a1250p . †700 †515p c1020 †1020 | lv Saint John, N. B. {+ ▲ ♁} ar | d535p 715p †120p 535p 535p .
+---
+PM . AM PM PM PM | ^ LEAVE] [ARRIVE | PM PM AM PM PM .
+a510p . †1040 †1000p *220p *120p | 188.7 Moncton, N.B. {+ ▲ ♁} | 230p 410p †1000 100p 130p .
+f525p . 1058 u1017p - - | 197.5 Berry Mills {+ ♁} | - - ♮937 1244p þ111p .
+537p . f1107 - - - | 200.9 Pacific Junction {♁} | - - - - a106p .
+PM . 1123 v1038p - - | 209.2 Canaan {+ ♁} | - - △- 1220p PM .
+. . 1140 w- - - | 217.8 Coal Branch {+ ♁} | - - m- 1159 . .
+. . 1152 y1056p - - | 221.1 Adamsville | - - m- 1152 . .
+. . 1205p 1106p l325p - | 226.9 Harcourt {+ ♁} | - f307p 846 1141 . .
+. . 1217p :1117p - - | 235.9 Kent Junction {+ ♁} | - - f834 1126 . .
+. . 1242p 1132p h350p - | 246.9 Rogersville {+ ♁} | - f239p 817 1104 . .
+. . 108p p1148p - - | 258.8 Barnaby River {♁} | - - - 1035 . .
+. . 122p - - - | 264.9 Derby Juncton {♁} | - - - 1023 . .
+. . 135p 1205 425p 320p | 268.6 arr Newcastle {+ ♁} lve | 1235p 205p 735 1015 . .
+. . 155p 1220 440p 335p | 268.6 lve Newcastle {▲} arr | 1225p 155p 725 1010 . .
+. . f238p - - - | 289.4 Bartibog {♁} | - - - f925 . .
+. . 315p 125 545p 440p | 312.7 Bathurst {+ ♁} | 1110 1240p 610 834 . .
+. . 344p q148 - - | 324.1 Petit Rocher {+ ♁} | - - i553 809 . .
+. . 358p - - - | 332.2 Belledune {+ ♁} | - - - 752 . .
+. . 420p f212 e628p - | 341.1 Jacquet River {+ ♁} | - - f530 733 . .
+. . 429p - - - | 344.7 Nash Creek {+ ♁} | - - - 723 . .
+. . 444p g227 - - | 351.0 New Mills {+ ♁} | - - i516 708 . .
+. . 458p j237 - - | 356.8 Charlo {+ ♁} | - - i508 654 . .
+. . 509p - - - | 362.4 Eel River {+ ♁} | - - - 642 . .
+. . 519p f255 703p - | 366.8 Dalhousie Junction {+ ♁} | - 1125 f453 634 . .
+. . f525p - - - | 370.3 McLeod | - - - 626 . .
+. †AM 535p 315 725p 615p | 375.6 ar Campbellton (A. T.) {+} lv | 940 1105 435 †615 . PM
+. z650 PM 235 645p 535p | 375.6 lv Campbellton (E. T.) {▲ ♁} ar | 825 945 315 AM . z850p
+. 703 . - - - | 380.4 Tide Head {♁} | - - - . . 837p
+. 712 . - - - | 385.6 Flatlands, N.B. {♁} | - - - . . 827p
+. 720 . 315 713p 603p | 388.4 Matapedia, Que {+ ♁} | 757 910 238 . . 814p
+. 730 . - - - | 393.7 St. Alexis {♁} | - - - . . 804p
+. 800 . - - - | 398.3 Millstream {♁} | - - - . . 755p
+. 826 . - - - | 409.5 Routhierville {♁} | - - - . . 728p
+. 845 . rΨ - - | 416.6 Ste. Florence {+ ♁} | - - r◈ . . 715p
+. 908 . 406 810p - | 423.1 Causapscal {+ ♁} | - 804 135 . . 700p
+. 924 . f426 - - | 430.9 Lac au Saumon {+ ♁} | - - f118 . . 643p
+. 937 . 436 837p - | 436.5 Amqui {+ ♁} | - 742 107 . . 630p
+. 955 . f449 ♯853p - | 444.9 Val Brillant {+ ♁} | - 729 f1252 . . 613p
+. 1010 . 503 905p - | 451.5 Sayabec {+ ♁} | - 719 1239 . . 557p
+. 1032 . n518 - - | 459.0 St. Noel {+ ♁} | - - o1224 . . 536p
+. 1052 . n531 - - | 467.0 Padoue {+ ♁} | - - o1210 . . 518p
+. 1104 . - - - | 471.8 Petit Metis {+ ♁} | - - - . . 505p
+. 1112 . f605 - - | 475.6 St. Octave {+ ♁} | - - r1148p . . 455p
+. z1125 . ¶620 *1005p *840p | 481.0 arr Mont Joli {+ ♁} lve | *525 *620 ‡1135p . . z440p
+---
+. ●920 . . ●730p ●730p | lve Metis Beach arr | ●720 ●720 . . . ●520p
+---
+. †1145 . *640 *1020p *900p | 481.0 lve Mont Joli arr | *505 *605 *1115p . . †425p
+. 1210p . 659 r1035p - | 489.2 Luceville {+ ♁} | - r546 1058p . . 408p
+. 1255p . 717 1055p 929p | 499.0 Rimouski {+ ♁} | 435 525 1025p . . 340p
+. 105p . r728 - - | 503.2 Sacre Cœur {+ ♁} | - - r1015p . . 320p
+. 115p . 739 1120p - | 509.5 Bic {+ ♁} | - 507 1005p . . 310p
+. 135p . 800 - - | 518.9 St. Fabien {+ ♁} | - r453 941p . . 252p
+. 155p . 816 - - | 528.8 St. Simon {+ ♁} | - - 926p . . 237p
+. 218p . 836 1203 - | 537.4 Trois Pistoles {+ ♁} | - 427 908p . . 218p
+. 239p . 846 - - | 543.8 St. Eloi {+ ♁} | - - 855p . . 202p
+. 250p . 856 √1218 - | 548.2 Isle Verte {+ ♁} | - r412 846p . . 151p
+. 305p . 915 - - | 556.7 St. Arsene {+ ♁} | - - 831p . . 137p
+. 313p [135] 920 - - | 558.9 Cacouna {+ ♁} | - - 825p [136] . 130p
+. 325p AM 935 1250 1120p | 564.4 arr Riviere du Loup lve | 305 350 815p PM . 120p
+. 405p *515 955 110 1135p | 564.4 lve Riviere du Loup {+ ♁} arr | 250 335 800p 1000p . 100p
+. 430p 537 - - - | 576.2 St. Alexandre {+ ♁} | - - - 930p . 1225p
+. f438p 545 - - - | 580.5 St. Andre {+ ♁} | - - - 920p . f1210p
+. 445p 552 - - - | 584.2 Ste. Helene {+ ♁} | - - - 912p . 1201p
+. 455p 602 1033 - - | 589.8 St. Pascal {+ ♁} | - - 710p 858p . 1140
+. 505p 612 - - - | 595.7 St. Philippe de Neri {+ ♁} | - - - 845p . 1125
+. 512p 619 - - - | 599.4 Riviere Ouelle {+ ♁} | - - - 836p . 1116
+. 516p 623 - - - | 601.3 St. Pacome {+ ♁} | - - - 832p . 1110
+. 526p 634 1057 x215 - | 605.5 Ste. Anne {+ ♁} | - f230 649p 823p . 1057
+. 541p 647 - - - | 612.9 Ste. Louise {+ ♁} | - - - 806p . 1040
+. 557p 705 f1118 - - | 620.7 St. Jean Port Joli {+ ♁} | - - □628p 750p . 1025
+. 618p 722 1128 - - | 629.1 L'Islet {+ ♁} | - r202 618p 732p . 1008
+. 632p 737 - - - | 635.6 Cap St. Ignace {+ ♁} | - - - 720p . 955
+. 645p 752 1148 ⊙304 - | 642.5 Montmagny {+ ♁} | - 142 555p 705p . 940
+. 655p 804 - - - | 647.4 St. Pierre {+ ♁} | - - - 655p . 929
+. 703p 815 ◆- - - | 650.7 St. Francois {+ ♁} | - - - 645p . 922
+. 715p 828 - - - | 655.9 St. Valier {+ ♁} | - - - 630p . 912
+. 731p 902 - - - | 659.2 La Durantaye {+ ♁} | - - - 617p . 902
+. 747p 937 - - - | 665.7 St. Charles {+ ♁} | - - - 601p . 851
+. f818p f1007 - - - | 677.1 St. Joseph {+} | - - - f535p . f825
+. 825p 1015 *100p *410 *235 | 679.2 arr Levis {+ ♁} lve | *1150p *1235 *445p *530p . †820
+---
+. 850p 1050 *150p *450 *320 | Quebec, Que. {+ ♁} {Note ⊡ in the miles column} | *1130p *1200 *400p *500p . †800
+. PM AM PM AM AM | ^ ARR.] (Via Ferry.) [LVE. | PM Night PM PM . AM
+= Table 1 continued on following page.
+
+[note] Note ⊡—Checked baggage must leave Quebec on the previous ferry connection in order to insure connection with the train.
+
+[table 1a] Campbellton-Matapedia-New Carlisle-Gaspe
+at: 0.66 0.12 0.95 0.385
+date: 1948-02-29
+clock: Eastern
+cols: 36 | 35
+AM | ^ LVE.] (East. time.) [ARR. | PM
+†825 | Campbellton {+ ▲ ♁} | 520p
+855 | ar Matapedia {+ ♁} lv | 440p
+940 | 0 lve Matapedia arr | 425p
+1005 | 12.8 Cross Point {+ ♁} | 355p
+1104 | 35.5 Nouvelle {+ ♁} | 259p
+1153 | 52.7 Maria {+ ♁} | 210p
+1214p | 60.7 Cascapedia {+ ♁} | 151p
+1234p | 67.8 New Richmond {+ ♁} | 131p
+1244p | 71.8 Black Capes {+} | 122p
+104p | 78.6 Caplan {+ ♁} | 104p
+133p | 89.3 Bonaventure {+ ♁} | 1235p
+225p | 98.1 New Carlisle {+ ♁} | 1215p
+240p | 101.7 Paspebiac {+ ♁} | 1141
+300p | 109.2 St. Godfroi {+} | 1123
+315p | 114.3 Marcil {+} | 1102
+333p | 120.6 Port Daniel {+ ♁} | 1039
+352p | 126.4 Gascons {+} | 1020
+417p | 135.0 Newport {+ ♁} | 955
+440p | 142.0 Chandler {+ ♁} | 934
+453p | 146.2 St. Adelaide {+} | 919
+512p | 152.1 Grande Riviere (Grand River) {+ ♁} | 904
+538p | 160.4 Cape Cove {+ ♁} | 842
+551p | 163.2 Perce {+ ♁} | 830
+635p | 177.4 Barachois {+ ♁} | 750
+f- | 186.1 Brillant Cove | f-
+722p | 194.8 Douglastown {+ ♁} | 705
+745p | 202.3 ar Gaspe, Que. {+ ♁} lv | †645
+
+[table 2] Oxford Junction-Pictou
+at: 0.66 0.39 0.95 0.545
+date: 1948-02-29
+clock: Atlantic
+cols: 334 332 | 333 331
+note 334,332,333,331 = ■ (printed before each train number)
+PM AM | ^ LVE.] (Atl. time.) [ARR. | AM PM
+†220p †1135 | 0 Oxford Jn., N.S. {+ ♁} | 1055 145p
+225p 1145 | 2.8 Oxford {+ ♁} | 1045 †135p
+251p AM | 15.6 Pugwash Junction {+ ♁} | 1013 PM
+---
+300p . | 20.2 arr Pugwash {+ ♁} lve | 959 .
+---
+321p . | 15.6 Pugwash Junction {♁} | 943 .
+337p . | 23.2 Wallace {+ ♁} | 930 .
+348p . | 27.5 Malagash {+ ♁} | 920 .
+410p . | 35.1 Tatamagouche {+ ♁} | 901 .
+425p . | 41.8 Denmark {+ ♁} | 848 .
+435p . | 47.2 River John {+ ♁} | 837 .
+451p . | 55.3 Meadowville {♁} | 821 .
+515p . | 60.3 Scotsburn {+ ♁} | 811 .
+535p . | 67.4 Brown Point {♁} | 755 .
+550p . | 69.2 Pictou, N.S. {+ ♁} | †750 .
+PM . | ^ ARRIVE] [LEAVE | AM .

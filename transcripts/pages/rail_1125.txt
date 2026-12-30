@@ -1,0 +1,303 @@
+format: 2
+page: rail_1125
+printed: 1115
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = Daily, except Sunday
+‡ = Daily, except Saturday
+¶ = Daily, except Monday
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+e = Tuesday and Friday
+f = Flag stop
+h = Wednesday only
+p = Monday only
+q = Thursday only
+r = Stops only to leave passengers
+t = Stops on signal Saturday only
+u = Monday and Saturday
+v = Monday, Thursday and Saturday
+x = Sun., leaves 6 00 p.m.
+y = Daily, except Sunday and Wednesday
+z = Stops on signal Sunday and Monday only
+■ = Motor train; limited baggage accommodation
+♮ = Stops on signal Sunday only
+▲ = Restaurant or lunch counter
+◆ = Freight service only
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+
+[table 33] Saint John-Centreville
+at: 0.10 0.125 0.425 0.26
+date: 1948-02-29
+clock: Atlantic
+cols: 243 245 | 242 244
+note 243,245,242,244 = M (mixed train)
+. AM | ^ LVE.] (Atlantic time.) [ARR. | PM .
+. b900 | 0 Saint John, N.B. {+ ♁} | 200p .
+. 945 | 14.0 Westfield Beach | 115p .
+. f1030 | 28.5 Oak Point | f1225p .
+. 1202p | 51.9 Gagetown {+ ♁} | 1102 .
+. 110p | 71.4 Oromocto | 956 .
+. 200p | 83.8 arr Fredericton {+ ♁} lve | a920 .
+AM PM | ^ (Union Station.) | AM AM
+a800 . | 83.8 lve Fredericton arr | . 1030
+1159 . | 146.8 Woodstock {+ ♁} | . 658
+130p . | 172.6 Centreville, N.B. {+ ♁} | . b430
+PM . | ^ ARRIVE] [LEAVE | . AM
+
+[table 32] Mount Stewart Junction-Georgetown
+at: 0.43 0.14 0.70 0.265
+date: 1948-02-29
+clock: Atlantic
+cols: 57 59 | 58
+note 57,59,58 = M (mixed train)
+PM PM | ^ LVE.] (Atlantic time.) [ARR. | AM
+a400p b345p | 0 Mt. Stewart Jn., P.E.I. {+ ♁} | 910
+420p 405p | 7.0 Peake's {+} | 836
+458p 443p | 18.1 Cardigan {+ ♁} | 802
+501p 446p | 19.2 Montague Junction | 755
+---
+525p 510p | 25.6 Montague {+ ♁} | 735
+---
+541p 526p | 31.9 Montague Junction | 715
+600p 545p | 36.7 Georgetown, P.E.I. {+ ♁} | †700
+PM PM | ^ ARRIVE] [LEAVE | AM
+
+[table 32a] McGivney-Moncton
+at: 0.71 0.14 0.945 0.265
+date: 1948-02-29
+clock: Atlantic
+cols: 52 | 51
+AM | ^ LVE.] (Atl. time.) [ARR. | PM
+a1050 | 0 McGivney, N.B. {+ ♁} | 830p
+f1115 | 15.8 Bantalor | f758p
+1142 | 31.0 Hardwood Ridge {+ ♁} | 727p
+1157 | 39.6 Chipman {+ ♁} | 705p
+f1242p | 72.9 North Branch | f601p
+106p | 85.4 Pacific Junc. {♁} | 537p
+r111p | 88.7 Berry Mills {+ ♁} | f525p
+130p | 97.5 Moncton, N.B. {+ ♁} | a510p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 38] Quebec-Hervey (Montreal-Hervey)-Senneterre-Noranda-Rouyn-Taschereau-Cochrane
+at: 0.095 0.26 0.53 0.885
+date: 1948-02-29
+clock: Eastern
+cols: 698 109 21 11 | 12 22 697 112 108
+note 698,697 = ■ (printed above the train number)
+. AM PM PM | ^ LVE.] (East. time.) [ARR. | AM AM . AM PM
+. †1000 ‡1130p *810p | 0 Quebec, Que. (Palais Sta.) {+ ♁} | ¶930 ¶715 . 730 330p
+. 1021 1150p 831p | 8.9 Cap Rouge {♁} | 909 654 . 709 307p
+. f1032 - f842p | 15.8 St. Augustin (de Portneuf) | f855 - . f655 f254p
+. 1044 - 854p | 22.5 Neuville {+ ♁} | 842 - . 642 242p
+. 1102 - 912p | 31.4 Donnacona {+ ♁} | 823 - . 623 224p
+. 1108 - 918p | 33.8 Cap Sante {+} | 817 - . 617 218p
+. 1137 - 947p | 48.4 St. Marc {+ ♁} | 748 - . 548 149p
+. 1148 - 957p | 52.8 St. Casimir {+ ♁} | 738 - . 538 139p
+. 1203p - 1014p | 61.3 St. Prosper {+ ♁} | 723 - . 523 124p
+---
+PM 1240p . . | arr Garneau {+ ♁} lve | . . PM . †1245p
+†110p PM . . | lve Garneau arr | . . 1210p . PM
+---
+. . - 1035p | 71.8 St. Adelphe {+ ♁} | 702 - . 502 .
+155p . †150 1055p | 80.5 arr Hervey {+ ♁} lve | 645 445 1131 445 .
+---
+AM . PM *PM | ^ LEAVE] [ARRIVE | AM AM PM AM .
+†840 . ‡945p x550p | 0 Montreal (Central Sta.) | 1115 900 445p 900 .
+155p . †155 1042p | 125.2 arr Hervey lve | 650 440 1131 440 .
+---
+†156p . †215 1115p | 80.5 lve Hervey arr | 615 400 1130 400 .
+f221p [M] - t1137p | 92.8 Gouin | - - f1110 f337 [M]
+234p [221] - f1152p | 99.4 Doheny {+ ♁} | f538 - 1057 f323 [222]
+f307p AM - z1226 | 114.7 René | ♮506 - f1022 f250 PM
+348p b730 347 120 | 131.1 La Tuque {+ ♁} | 435 220 950 220 300p
+355p 740 355 *130 | 134.3 arr Fitzpatrick {♁} lve | 425 210 †940 p210 250p
+PM 800 410 †150 | 134.3 lve Fitzpatrick arr | 405 ¶150 AM AM 240p
+. 930 - 235 | 154.5 Rapide Blanc {+ ♁} | 314 - . . 115p
+. 1115 - 329 | 177.7 Windigo {+ ♁} | 220 - . . 1143
+. f1215p - 400 | 192.1 Vandry | 150 - . . f1058
+[M] 105p - 430 | 204.2 Sanmaur {+ ♁} | 120 - [M] . 1020
+[541] f205p - f500 | 219.1 Hibbard | 1251 - [542] . f925
+AM f235p - 519 | 228.0 Casey {+ ♁} | ¶1232 - PM . f855
+a845 400p 815 640 | 253.1 Parent {+ ▲ ♁} | †1145p †1015p 215p . a800
+f935 PM - f725 | 276.6 Greening | f1016p - f1245p . AM
+1000 . - 747 | 287.1 Oskelaneo River {+ ♁} | 955p - 1145 . .
+1035 . - 805 | 294.8 Clova {+ ♁} | 940p - 1105 . .
+1120 . - 838 | 309.4 Monet | 905p - 1002 . .
+220p . - 1014 | 355.6 Doucet {♁} | 735p - 755 . .
+340p . 1225p †1145 | 391.3 arr Senneterre {+ ♁} lve | 625p 555p b615 . .
+---
+PM . 1255p . | 391.3 lve Senneterre arr | . 530p AM . .
+. . f110p . | 398.2 Tiblemont | . f510p . . .
+. . 131p . | 412.6 Pascalis {+ ♁} | . 447p . . .
+. . 205p . | 427.7 Val d'Or {+ ♁} | . 420p . . .
+. . 240p . | 445.0 Malartic {+ ♁} | . 341p . . .
+. . 315p . | 458.5 Cadillac {+ ♁} | . 315p . . .
+. . 430p . | 492.8 ar Noranda-Rouyn, Que. {+} lv | . †215p . . .
+---
+. . PM †115p | 391.3 lve Senneterre arr | 520p PM . . .
+. . . 126p | 396.5 Belcourt {+ ♁} | 507p . . . .
+. . . 151p | 409.9 Barraute {+ ♁} | 440p . . . .
+. . . 206p | 418.6 Fisher | 420p . . . .
+. . . 221p | 426.9 Landrienne {+ ♁} | 405p . . . .
+. . . 235p | 434.6 Amos {+ ♁} | 345p . . . .
+. [M] . 320p | 447.2 Villemontel {+ ♁} | 320p [M] . . .
+. [232] . 335p | 455.3 Launay {♁} | 305p [231] . . .
+. PM . 350p | 462.7 ar Taschereau {+ ▲ ♁} lv | †250p PM . . .
+---
+. †410p . . | 0 lve Taschereau arr | . 210p . . .
+. f542p . . | 36.6 Waite | . f1237p . . .
+. 600p . . | 43.9 ar Noranda-Rouyn, Que. lv | . †1220p . . .
+---
+. PM . †400p | 462.7 lve Taschereau arr | 240p PM . . .
+. . . 417p | 471.6 Authier {+ ♁} | 220p . . . .
+. . . 433p | 478.5 Makamik {+ ♁} | 200p . . . .
+. . . 455p | 488.6 La Sarre {+ ♁} | 136p . . . .
+. . . 510p | 495.9 Dupuy {+ ♁} | 119p . . . .
+. . . 524p | 502.9 La Reine, Que. {+ ♁} | 101p . . . .
+. . . 718p | 560.4 Norembega, Ont. {+ ♁} | 1112 . . . .
+. . . f730p | 566.1 Brower | f1102 . . . .
+. . . 750p | 575.3 Cochrane, Ont. {+ ♁} | †1045 . . . .
+. . . PM | ^ ARRIVE] [LEAVE | AM . . . .
+
+[table 34] Fredericton-Newcastle
+at: 0.53 0.255 0.785 0.425
+date: 1948-02-29
+clock: Atlantic
+cols: 28 | 27
+PM | ^ LVE.] (Atlantic time.) [ARR. | PM
+†630p | 0 Fredericton, N.B. (Un. Sta.) {+ ♁} | 1230p
+645p | 1.7 South Devon {+ ♁} | 1214p
+652p | 3.8 Marysville {+ ♁} | 1204p
+f703p | 8.6 Penniac | f1156
+746p | 26.2 Cross Creek {+ ♁} | 1111
+---
+◆ | 32.0 Stanley | ◆
+◆ | Stanley | ◆
+---
+820p | 35.6 arr McGivney {+ ♁} lve | 1050
+835p | 35.6 lve McGivney arr | 1045
+904p | 48.3 Boiestown {+ ♁} | 1012
+940p | 64.3 Doaktown {+ ♁} | 936
+1038p | 88.4 Blackville {+ ♁} | 843
+1058p | 96.2 Renous {♁} | 823
+1123p | 106.4 Millerton {♁} | 757
+1132p | 110.7 Derby Junction {♁} | 748
+1145p | 114.4 Newcastle, N.B. {+ ▲ ♁} | †740
+PM | ^ ARRIVE] [LEAVE | AM
+
+[note] Additional Trains—Leave Fredericton a■9 00 a.m., arrive Newcastle 1 45 p.m. Leave Newcastle a■5 00 p.m., arrive Fredericton 10 25 p.m.
+
+[table said] Fredericton-Newcastle
+from: note
+cols: - -
+a■900 1025p | lv Fredericton ar
+145p a■500p | ar Newcastle lv
+
+[table 37] Bridgewater-Caledonia-Middleton-Bridgetown
+at: 0.53 0.465 0.945 0.63
+date: 1948-02-29
+clock: Atlantic
+cols: 257 255 253 | 258 254 256
+note 257,255,253,258,254,256 = M (mixed train)
+PM . AM | ^ LVE.] (Atlantic time.) [ARR. | AM PM PM
+b315p . †845 | 0 Bridgewater, N.S. {+ ▲} | 955 510p 630p
+321p . 851 | 1.1 Bridgewater Junction | 950 505p 625p
+f335p . f902 | 5.7 Mossman | f935 f452p f610p
+f355p . f917 | 10.9 Pinehurst | 917 434p 554p
+- . - | 15.4 Caledonia Junction | - - -
+415p . 935 | 16.5 arr New Germany {+ ♁} lve | 855 415p 540p
+---
+446p . . | 17.6 Caledonia Junction | 845 . .
+615p . . | 39.5 arr Caledonia {+ ♁} lve | b705 . .
+---
+PM . 935 | 16.5 lve New Germany arr | AM 415p 540p
+. . 1010 | 26.4 Springfield {+ ♁} | . 335p 505p
+. AM 1132 | 50.8 Nictaux {♁} | . f219p f345p
+. h1155 1145 | 55.0 Middleton {+ ♁} | . y205p 325p
+. 1245p AM | 69.4 Bridgetown, N.S. {+ ♁} | . PM h215p
+. PM . | ^ ARRIVE] [LEAVE | . . PM
+
+[table 41] Bathurst-Tracadie
+at: 0.48 0.625 0.71 0.765
+date: 1948-02-29
+clock: Atlantic
+cols: 398 | 397
+note 398,397 = ■ (printed before the train number)
+PM | ^ LVE.] (Atl. time.) [ARR. | AM
+†240p | 0 Bathurst, N.B. {+ ♁} | 1140
+325p | 8.7 East Bathurst | 1101
+358p | 25.4 Stonehaven | 1020
+435p | 41.6 Burnsville {+ ♁} | 935
+505p | 53.2 Caraquet {+ ♁} | 907
+529p | 63.9 Pokemouche Junc. {♁} | 837
+---
+559p | 70.8 Shippigan {+ ♁} | 820
+---
+614p | 77.6 Pokemouche Junc. {♁} | 751
+620p | 79.4 Inkerman {+ ♁} | 746
+655p | 91.1 Tracadie, N.B. {+ ♁} | †715
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 36] Campbellton-Edmundston
+at: 0.71 0.625 0.945 0.765
+date: 1948-02-29
+clock: Atlantic
+cols: 217 | 216
+note 217,216 = M (mixed train)
+AM | ^ LEAVE] (Atlantic time.) [ARRIVE | PM
+†815 | 0 Campbellton, N.B. {+ ♁} | 515p
+835 | 4.7 Tide Head {♁} | 445p
+932 | 18.3 Upsalquitch {+ ♁} | 355p
+1220p | 54.4 Kedgwick {+ ♁} | 135p
+130p | 69.8 St. Quentin {+ ♁} | 1230p
+415p | 111.9 ar St. Leonard {+ ♁} lv | 950
+450p | 111.9 lve St. Leonard arr | 940
+f531p | 127.1 Green River {+ ♁} | f909
+600p | 137.1 Edmundston, N.B. {+ ♁} | †845
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 45] New Glasgow-Stellarton-Sunny Brae
+at: 0.48 0.76 0.945 0.865
+date: 1948-02-29
+clock: Atlantic
+cols: 339 337 231 335 | 336 232 338 340
+note 339,337,335,336,338,340 = ■ (printed above the train number)
+note 231,232 = M (mixed train)
+PM PM . . | ^ LVE.] (Atlantic time.) [ARR. | AM . PM PM
+q530p u305p AM AM | 0 New Glasgow, N.S. {+ ♁} | 1015 AM 500p 730p
+537p 310p e810 v800 | 2.1 lve Stellarton, N.S. {+ ♁} arr | 1005 1040 450p 720p
+550p 320p 820 810 | 3.7 lve Ferrona Jn., N.S. {+ ♁} arr | 955 1030 440p 710p
+553p 323p 823 813 | 4.4 Ferrona | 950 1025 438p 708p
+607p 337p 845 835 | 10.2 Bridgeville {+} | 928 1000 423p 653p
+630p 400p 915 855 | 16.2 Sunny Brae, N.S. {+} | v910 e930 u405p q635p
+PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM
+
+[table 39] New Glasgow-Thorburn
+at: 0.095 0.885 0.48 0.945
+date: 1948-02-29
+clock: Atlantic
+cols: 295 293 | 294 296
+note 295,293,294,296 = M (mixed train)
+PM AM | ^ LEAVE] (Atlantic time.) [ARRIVE | AM PM
+†345p †631 | 0 New Glasgow, N.S. {+ ♁} | 825 440p
+410p 650 | 5.8 Thorburn, N.S. | †800 †415p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 47] Richibucto-Kent Junc.
+at: 0.71 0.86 0.945 0.945
+date: 1948-02-29
+clock: Atlantic
+cols: 331 | 332
+note 331,332 = M (mixed train)
+AM | ^ LVE.] (Atl. time.) [ARR. | PM
+a830 | 0 Richibucto, N.B. {+} | 235p
+848 | 2.1 Rexton {+ ♁} | 221p
+1100 | 26.4 Kent Junc., N.B. {+ ♁} | a1235p
+AM | ^ ARRIVE] [LEAVE | PM

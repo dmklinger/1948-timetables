@@ -1,0 +1,231 @@
+format: 2
+page: rail_1138
+printed: 1128
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+a = Monday, Wednesday and Friday.
+b = Tuesday, Thursday and Saturday.
+f = Flag stop.
+k = Saturday only.
+n = Stops for passengers to or from Toronto.
+p = Stops for passengers to or from Parry Sound and beyond.
+r = Tuesday and Saturday.
+y = Monday and Friday.
+z = Stops for passengers to or from Toronto or Longlac and beyond.
+■ = Motor train; limited baggage accommodation.
+◇ = Freight service only.
+⊙ = Baggage will not be checked from, to or via Lucan Crossing.
+♮ = Stops for passengers for Washago and beyond.
+□ = Motor train.
+▲ = Restaurant or lunch counter.
+△ = Non-agency stations.
++ = Coupon stations.
+♁ = Telegraph stations.
+M = Mixed train.
+{rail-auto} = Rail-Auto Service available at this point.
+♯ = Note ♯: Taxi transfer service from Washago to Orillia for passengers off southbound train No. 4.
+
+[note] For Equipment of Trains, see pages 1107-1110.
+[note] For complete schedules west of Capreol, see Table 75.
+[note] Note A-No. 4 will stop on signal at any station between Winnipeg and Armstrong for passengers to east of Nakina; between Foleyet and Capreol for passengers from Winnipeg; between Capreol and Toronto for revenue passengers from Winnipeg and beyond.
+[note] Note C-No. 3 will stop on signal at any station between Washago and South Parry for revenue passengers to Winnipeg and beyond; between Armstrong and Winnipeg on signal for passengers from east of Nakina.
+[note] Note ♯-Taxi transfer service from Washago to Orillia for passengers off southbound train No. 4. For the convenience of revenue passengers on train No. 4, taxi service will be provided from Washago to Orillia, when tickets read to or beyond Orillia, for passengers and ordinary hand baggage on tickets of all classes reading from Sudbury, Sudbury Junction and beyond.
+
+[table 122] Toronto-Parry Sound-Sudbury-Capreol-Winnipeg-Vancouver
+at: 0.13 0.12 0.70 0.71
+date: 1948-02-29
+clock: Eastern; Winnipeg Central; Vancouver Pacific
+cols: 633 49 215 3 | 4 50 634 216
+note 633,634 = □ Motor train
+kind 215,216 = mixed
+name 3 = The Continental Limited. Operates Toronto-Washago via Allandale.
+name 4 = The Continental Limited.
+name 49 = The Northland.
+name 50 = The Northland.
+note 3 rows Washago to Lake Joseph = See Note C
+note 4 rows Washago to Lake Joseph = See Note A
+note 49 rows Hamilton to Sparrow Lake = To North Bay-Timmins.
+note 50 rows Barrie to Bala Park = From Timmins-North Bay.
+AM PM . PM | ^ LVE.] (Eastern time.) [ARR. | AM AM PM .
+a940 ‡605p . *1100p | 0 Toronto, Ont. (Un. Sta.) {+ ▲ rail-auto} | 710 810 505p .
+948 - . . | 2.0 Don (Queen St. East) {+ ♁} | - - 458p .
+. . . . | Leaside {◇} | . . . .
+f1006 - . . | 11.2 Oriole | - - f438p .
+1025 - . . | 21.2 Richmond Hill {+ ♁} | - - 421p .
+f1034 - . . | 25.9 Gormley {♁} | - - f412p .
+f1044 - . . | 31.0 Vandorf | - - f402p .
+f1053 - . . | 35.5 Pine Orchard | - - f353p .
+1104 - . . | 40.9 Mount Albert {+ ♁} | - - 342p .
+f1113 - . . | 45.2 Zephyr | - - f333p .
+f1121 - . . | 49.2 Cedar Brae | - - f323p .
+1132 - . . | 55.5 Pefferlaw {+ ♁} | - - 314p .
+f- - . . | 57.9 Port Bolster | - - f- .
+f- - . . | 59.9 Maple Beach | - - f- .
+f- - . . | 61.9 Cedarhurst | - - f- .
+f- - . . | 62.3 Moorelands | - - f- .
+1155 f800p . . | 64.2 Beaverton {♁} | f522 f622 257p .
+f1204p - . . | 68.9 Gamebridge East | - - f249p .
+f1210p - . . | 72.4 Brechin East {♁} | - - f242p .
+f1219p - . . | 77.5 Udney {+ ♁} | - - f234p .
+f1227p - . . | 81.4 Rathburn | - - f226p .
+1245p 842p . 152 | 88.9 arr Washago {+ ♁} lve | 440 †541 213p .
+---
+a715 PM . . | lve Hamilton {+ ♁ rail-auto} arr | . AM 820p .
+840 . . . | lve Georgetown {+ ♁} arr | . . 635p .
+1135 . . ♮1255 | lve Allandale {+ ♁} arr | . . 424p .
+---
+1138 . . ♮100 | lve Barrie {+ ♁} arr | . . 420p .
+1222p . . ♮132 | lve Orillia {+ ♁} arr | . . 334p .
+1248p . . 152 | arr Washago {♯} lve | . . 306p .
+---
+1250p . . 157 | 88.9 lve Washago arr | 440 . 213p .
+100p . . - | 93.9 Sparrow Lake {+ ♁} | - . 201p .
+f- . . - | 100.3 Hydro Glen | - . f- .
+130p . . - | 112.0 Torrance {+ ♁} | - . 130p .
+f134p . . - | 113.3 Bala Park {♁} | - . f125p .
+f142p . . - | 118.2 Medora | - . f114p .
+155p . . - | 125.3 Footes Bay {+ ♁} | - . 100p .
+f204p . . - | 129.8 Lake Joseph {♁} | - . f1251p .
+241p . AM 337 | 147.1 arr South Parry {♁} lve | 250 . 1212p PM
+241p . r915 347 | 147.1 lve South Parry arr | 240 . 1212p 335p
+250p . 1000 358 | 150.0 arr Parry Sound {+} lve | 229 . b1205p 325p
+PM . 1022 - | 158.0 Waubamik {♁} | - . PM 310p
+. . 1055 n432 | 172.1 Ardbeg {+ ♁} | n149 . . 230p
+. . f1103 - | 175.8 Bolger | - . . f205p
+. . f1118 - | 181.3 Burton | - . . f145p
+. . f1125 - | 183.6 So. Magnetawan | - . . f135p
+. . f1140 - | 186.9 No. Magnetawan | - . . f125p
+. . 1210p - | 198.8 Mowat | - . . 1258p
+. . 105p p536 | 213.9 Key Junction {♁} | p1241 . . 1215p
+. . f115p f539 | 215.6 Pickerel River | f1237 . . f1150
+. . f125p - | 218.1 Hartley Bay | - . . f1135
+. . f150p 557 | 222.0 Bayswater | 1223 . . f1125
+. . 220p 622 | 236.1 Burwash {+ ♁} | 1155p . . 1035
+. . f235p - | 241.7 Waterfall | - . . f1005
+. . f250p - | 248.7 St. Cloud | - . . f945
+. . 315p z659 | 257.1 Coniston {+ ♁} | z1120p . . 930
+. . 340p 710 | 262.1 arr Sudbury Junc. {+ ♁} lve | 1110p . . 910
+---
+. . . 745 | 267.4 arr Sudbury {+ ♁} lve | *1030p . . .
+. . . *640 | lve Sudbury {rail-auto} arr | 1130p . . .
+---
+. . 340p 725 | 262.1 lve Sudbury Junc. arr | 1100p . . 910
+. . 405p - | 271.7 Hanmer | - . . 840
+. . 420p 755 | 276.1 arr Capreol {+ ▲ ♁} lve | 1040p . . y830
+. . PM 815 | 276.1 lve Capreol (E.T.) arr | 1020p . . AM
+. . . 930 | 1206.9 arr Winnipeg, Man. (C.T.) {+ ▲} lve | 740p . . .
+. . . 1015 | 1206.9 lve Winnipeg, Man. (C.T.) {rail-auto} arr | 650p . . .
+. . . 845 | 2778.7 Vancouver, B.C. {+ ▲ rail-auto} | *745p . . .
+. . . AM | ^ ARR.] (Pacific time.) [LVE. | PM . . .
+
+[table 122a] Sudbury-Clarabelle-Garson-Falconbridge
+at: 0.13 0.79 0.39 0.93
+cols: - | -
+note #1,#2 rows Sudbury to Algo = Freight only.
+. | 0 Sudbury, Ont. | .
+. | 1.3 Algo | .
+---
+. | 0 Clarabelle | .
+. | 3.8 Algo | .
+---
+. | 0 Algo | .
+. | 4.2 Sudbury Junction | .
+. | 5.2 Garson | .
+. | 6.2 Falconbridge, Ont. | .
+[note] Table 122a: Sudbury-Algo, Freight only. Clarabelle-Algo, Carload Freight only. Algo-Falconbridge, Freight only.
+
+[table 123] Hamilton-Allandale
+at: 0.71 0.125 0.97 0.41
+date: 1948-02-29
+clock: Eastern
+cols: 660-661 | 662-663
+note 660-661,662-663 = ■ Motor train
+AM | ^ (Eastern time.) (James Street) | PM
+†715 | 0 lv Hamilton, Ont. {+ ▲ rail-auto} ar | 820p
+f723 | 4.4 Aldershot {♁} | f810p
+731 | 7.3 Burlington {+ ♁} | 805p
+758 | 21.2 Milton {+ ♁} | 735p
+820 | 32.8 ar Georgetown {+ ♁} lv | 712p
+---
+†725 | 29.3 lv Toronto {+ ▲ rail-auto} ar | †730p
+---
+840 | 32.8 lve Georgetown arr | 635p
+900 | 40.9 Cheltenham {+ ♁} | f613p
+907 | 43.6 Inglewood {+ ♁} | 607p
+921 | 50.0 Caledon East {+ ♁} | 554p
+936 | 56.3 Palgrave {♁} | 541p
+950 | 62.2 Tottenham {+ ♁} | 530p
+1002 | 66.9 Beeton {+ ♁} | 520p
+1023 | 75.8 Cookstown {+ ♁} | 502p
+1036 | 81.7 Thornton {♁} | 451p
+1100 | 91.5 Allandale {+ ▲ ♁} | 430p
+1138 | 92.6 Barrie, Ont. {+ ♁} | †420p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 124] Fort Erie-Brantford-Stratford
+at: 0.71 0.41 0.97 0.73
+date: 1948-02-29
+clock: Eastern
+cols: 219 | 218
+kind 219,218 = mixed
+. | Black Rock, N.Y. {Freight Service only} | .
+PM | ^ LVE.] (East. time.) [ARR. | PM
+†415p | 0 Fort Erie, Ont. {+ ♁} | 1215p
+435p | 8.9 Ridgeway {+ ♁} | 1148
+455p | 19.0 arr Port Colborne {+} lve | 1130
+455p | 19.0 lve Port Colborne {♁} arr | 1130
+522p | 37.8 arr Dunnville {+ ♁} lve | 1055
+537p | 37.8 lve Dunnville arr | 1040
+- | 45.3 Canfield Junction {♁} | -
+553p | 46.1 Canfield {♁} | 1025
+614p | 58.6 arr Caledonia {+ ♁} lve | 1005
+---
+720p | 75.8 arr Hamilton {+ ▲ rail-auto} lve | †910
+---
+633p | 58.6 lve Caledonia arr | 952
+f650p | 67.6 Onondaga {♁} | 936
+705p | 75.6 arr Brantford {+ ♁} lve | 920
+---
+914p | 130.8 arr London {+ ▲ ♁ rail-auto} lve | †815
+---
+757p | 75.6 lve Brantford arr | 837
+810p | 82.8 Paris {+} | 827
+f824p | 89.2 Richwood {△} | 813
+832p | 91.8 Drumbo {+ ♁} | 807
+846p | 97.5 Bright {+ ♁} | 754
+908p | 107.2 Tavistock {+ ♁} | 734
+925p | 114.9 Stratford, Ont. {+ ▲ ♁} | †715
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 125] London-Clinton-Goderich
+at: 0.71 0.74 0.97 0.945
+date: 1948-02-29
+clock: Eastern
+cols: 603 | 604
+note 603,604 = ■ Motor train
+AM | ^ LVE.] (E. T.) [ARR. | PM
+†900 | 0 London, Ont. {+ ▲ rail-auto} | 535p
+910 | 4.1 Hyde Park {♁} | f527p
+f920 | 7.6 Ettrick | f518p
+928 | 11.2 Ilderton {+ ♁} | 511p
+938 | 15.5 Denfield {♁} | 502p
+f945 | 18.7 Lucan Crossing {⊙ △} | f455p
+949 | 20.4 Clandeboye | 452p
+1002 | 26.3 Centralia {+ ♁} | 439p
+1017 | 31.1 Exeter {+ ♁} | 424p
+1034 | 36.9 Hensall {+ ♁} | 408p
+1043 | 39.3 Kippen {♁} | 359p
+1055 | 43.3 Brucefield {+} | 347p
+1112 | 49.7 Clinton Jn. {△} | 330p
+1120 | 50.3 arr Clinton {+ ♁} lve | 325p
+1158 | 50.3 lve Clinton arr | 325p
+1220p | 63.1 Goderich {+} | †300p
+PM | ^ ARRIVE] [LEAVE | PM

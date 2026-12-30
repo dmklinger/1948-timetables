@@ -1,0 +1,195 @@
+format: 2
+page: rail_1135
+printed: 1125
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+d = bus connection provided C. N. Station Hamilton to Dundas, leaving Hamilton 3 45 p.m.
+e = stops to take passengers only
+f = flag stop
+g = daily, but on Sunday and holidays runs 20 minutes later
+h = daily, but on Sunday and holidays runs 15 minutes later
+i = Wednesday only
+k = Saturday only
+n = daily, but on Sunday and holidays runs 30 minutes later
+o = does not stop Sunday
+p = will stop Saturday and Sunday to leave passengers from Windsor
+s = Stops Sunday only
+t = through train does not operate via Buffalo, connection made at Depew Junction
+u = stops to leave passengers from stations west of London
+x = Friday only
+z = stops to leave from London and beyond
+● = On Sunday arrives 4 35 p.m.
+◘ = Daily, except Sunday, bus connection to and from Petrolia
+○ = Also runs holidays
+◈ (diamond with a dot) = Will not run holidays
+♯ = Stops to take passengers for stations west of Port Huron
+□ = Motor train; limited baggage accommodation
+√ = Daily, except Sunday and holidays, bus connection to and from Petrolia
+◗ = Bus transfer, via Canada Coach Lines, will be provided from Dundas to Hamilton for passengers and ordinary hand baggage, arriving Dundas on Train 20 holding rail tickets reading to Hamilton and beyond
+♮ = Daily bus connection to and from Petrolia
+⁑ (printed like a colon with bars) = Regular stop on Sunday
+▲ = Restaurant or lunch counter
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] For Equipment of Trains, see pages 1107-1110.
+
+[table 90] Montreal (Central Station)-Toronto-Hamilton-Buffalo-London-Detroit-Chicago
+at: 0.11 0.125 0.95 0.76
+date: 1948-02-29
+clock: Eastern; west of Battle Creek Central
+cols: 15 5 75-83 83 183 73 77 17 9 | 10 14 80 82 6 18 118 - 20 16
+name 15 = The International Limited
+name 5 = The La Salle
+name 17 = The Inter-City Limited
+name 14 = The International Limited
+name 6 = The Inter-City Limited
+name 16 rows London to Detroit, Mich. = The Maple Leaf
+name 20 = The Ontario Limited
+note 10 rows Copetown to Ingersoll = Via Stratford and Guelph
+note 75-83,83 = Below London one column is printed across both (No. 83 London-Detroit, and motor train 605 London-Port Huron); written once, under 83
+kind 605,606,621,620 = motor car
+
+PM PM . AM AM . . . . | ^ LVE.] (East. time.) [ARR. | . PM . . PM . . . . .
+*530p *235p . †850 §850 . . *AM . | Buffalo (N.Y.C.) (Cent. Term.) | . 100p . . 700p PM PM . . .
+. . . . . . . t450 . | lve Buffalo (L. V.) arr | . . . . . 1125p 1125p . . .
+PM PM . PM PM . . . . | ^ LVE.] (East. time.) [ARR. | . AM . . PM . . . . .
+*650p *430p . †1245p §1245p . . *630 . | Suspension Bridge {+} | . 1105 . . ●445p 950p 950p . . .
+---
+. AM . . . . PM PM . | lv Montreal, Que. {+ rail-auto} ar | PM PM . . . AM AM . AM AM
+PM *915 . . . . ‡855p *1100p PM | 0 Central Station | †545p 545p . . PM 630 630 . 730 730
+*330p . . . . . . . *330p | 0 Windsor Station | . . . . *1015p . . . . .
+*945p *525p PM PM PM PM †630 *715 *945p | 335.4 ar Toronto {+ rail-auto} lv | †915 *915 AM AM *400p †845p §930p . *1130p *1130p
+---
+*1000p *600p †330p †135p §135p k115p †710 *830 *1159p | 335.4 lve Toronto {+ ▲} arr | †800 850 1050 1035 325p 810p 816p . 1005p 1040p
+1011p 611p 341p 145p 144p 125p 721 841 1210 | 338.8 Sunnyside {♁} | . 839 1039 1024 314p 759p 759p . 954p 1029p
+- 631p - 220p 215p - 753 - 1236 | 356.7 Oakville {+ ♁} | . - 1013 - 250p 731p 731p . - z1006p
+1055p 655p - 257p 245p 210p 830 925 101 | 374.7 ar Hamilton {rail-auto} lv | . *752 †943 - *227p †702p §702p . - *945p
+---
+*1058p *705p d- †307p §255p k215p †850 *932 *113 | 374.7 lv Hamilton, Ont. {+ ▲ ♁} ar | . 745 932 - 212p 649p 648p . ◗- 940p
+- - - - - - - - - | 377.1 Bayview | . - - - - - - . - -
+- - d424p 326p 312p - f907 - - | 381.8 Dundas {+ ♁} | . - 920 - - 631p 630p . 909p -
+- - - 337p - - - - - | 386.7 Copetown {♁} | . - 913 - - - - . - -
+- - - 344p 329p - 923 - - | 391.1 Lynden {♁} | . - 906 - - 616p f617p . - -
+1143p 748p 447p 356p 344p 254p 934 1015 158 | 400.1 arr Brantford {+ ♁} lve | . 705 855 919 132p 603p 605p . 846p 900p
+1143p 755p 447p 403p 344p 254p 940 1020 205 | 400.1 lve Brantford arr | . 705 855 919 126p 555p 605p . 846p 900p
+- ⁑808p - 416p 356p - 953 1034 f219 | 407.3 Paris {+} | . 650 839 - 116p 545p 550p . u834p 846p
+- - - 431p f410p - f1004 - - | 414.9 Princeton {+ ♁} | . - 825 - - 530p 536p . - -
+1217 834p 516p 451p 426p 325p 1022 1104 250 | 426.6 Woodstock {+ ♁} | . 627 809 847 1252p 515p 522p . 812p 821p
+- - - 458p f432p - - - - | 431.5 Beachville {+} | . - 755 - - 500p f513p . - -
+- 849p - 506p 440p - 1036 1118 305 | 436.1 Ingersoll {+ ♁} | . 610 748 - 1234p 453p 506p . - 804p
+- - - 518p 452p - - - - | 445.6 Dorchester {+ ♁} | . - 735 - - 439p 454p . - -
+1247 914p 550p 535p 507p 400p †1100 1142 330 | 455.3 London {+ ▲ ♁ rail-auto} | †420 *547 †720 †815 *1210p †425p §440p . *735p *740p
+AM PM PM PM PM PM AM AM AM | ^ ARR.] (East. time.) [LVE. | AM AM AM AM PM PM PM . PM PM
+---
+. [105] . [83] [183] . . [117] [9] | ^ (Eastern time.) | [10] [10] . . [12] [18] [118] . . [16]
+. PM . PM PM . . PM AM | ^ LEAVE] [ARRIVE | AM AM . . AM PM PM . . PM
+. *925p . †600p §515p . . *1208p *400 | 0 London {+ ▲ ♁ rail-auto} | †305 305 . . 1159 415p 430p . . 728p
+. - . - - . . - - | 4.1 Hyde Park {♁} | - - . . - - - . . -
+. - . e613p e527p . . - 415 | 10.0 Komoka {+ ♁} | - - . . - 400p 416p . . -
+. - . 621p 533p . . - 425 | 14.7 Mount Brydges {+ ♁} | - - . . - 351p 408p . . -
+. - . 629p f540p . . - 433 | 20.7 Longwood {♁} | - - . . - 341p 401p . . -
+. - . 636p 547p . . - 441 | 25.7 Appin {+ ♁} | - - . . - 332p 354p . . -
+. 959p . 646p 555p . . 1244p 452 | 30.4 Glencoe {+ ♁} | 225 225 . . 1124 325p 347p . . 648p
+. - . 654p 603p . . - o502 | 36.6 Newbury {+ ♁} | - - . . - 313p f337p . . -
+. - . 703p 612p . . f1257p o511 | 41.7 Bothwell {+ ♁} | p206 p206 . . 1109 304p 329p . . -
+. - . 713p 622p . . f106p o523 | 49.2 Thamesville {+ ♁} | - - . . f1058 253p 317p . . -
+. - . f723p f630p . . - o532 | 55.3 Northwood {+ ♁} | - - . . - 243p f307p . . -
+. 1035p . 740p 650p . . 130p 558 | 64.3 Chatham {+ ♁} | 135 135 . . 1040 231p 255p . . 605p
+. - . 758p 708p . . - - | 78.0 Jeannette's Creek {+ ♁} | - - . . - 205p f233p . . -
+. - . 807p 716p . . z151p 626 | 84.6 Stoney Point {+ ♁} | - - . . - 155p 223p . . -
+. - . 819p 727p . . - o639 | 92.7 Belle River {+ ♁} | - - . . - 144p f212p . . -
+. - . 831p 738p . . - o653 | 101.9 Tecumseh {+ ♁} | - - . . - 132p f201p . . -
+. 1118p . 843p 748p . . 218p 707 | 108.3 Walkerville {+ ♁} | - - . . 950 122p 152p . . 507p
+. 1125p . 850p 755p . . 225p 715 | 109.9 Windsor, Ont. {+ ♁ rail-auto} | †1230 1230 . . 945 115p 145p . . 500p
+. 1210 . 935p 835p . . 310p 805 | 111.5 Detroit, Mich. {+ ▲ rail-auto} | ‡1030p *1030p . . *855 †1220p §105p . . *400p
+. AM . PM PM . . PM AM | ^ ARRIVE] [LEAVE | PM PM . . AM PM PM . . PM
+---
+[15] [5] . [□605] . . [□621] [17] . | ^ (Eastern time.) | . [14] . [□606] [6] . . [□620] [20] .
+AM PM . PM . . PM PM . | ^ LEAVE] [ARRIVE | . AM . AM AM . . PM PM .
+*1252 *930p . †605p . . *1220p *1205p . | 455.3 London, Ont. {+ ▲ ♁ rail-auto} | . 537 . 810 1150 . . 615p 725p .
+- - . 612p . . f1228p - . | 459.4 Hyde Park {♁} | . - . f800 - . . - - .
+- - . 620p . . 1235p - . | 465.2 Komoka {+ ♁} | . - . 750 f1136 . . 555p - .
+- 953p . 635p . . 1250p ♯1228p . | 475.2 Strathroy {+ ♁} | . - . 735 1120 . . 540p - .
+- 1008p . 657p . . 112p ♯1240p . | 488.5 Watford {+ ♁} | . - . 710 1100 . . 518p - .
+- 1022p . †717p . . 130p ♯1252p . | 500.6 arr Wyoming {+ ♁} lve | . - . 653 1041 . . 500p - .
+---
+. ♮1039p . √742p . . ♮147p . . | 506.3 arr Petrolia {+ ♁} lve | . . . ◘625 ♮1010 . . ♮430p . .
+. ♮950p . √655p . . ♮100p . . | 506.3 lve Petrolia arr | . . . ◘712 ♮1058 . . ♮517p . .
+---
+- 1022p . †717p . . 130p ♯1252p . | 500.6 lve Wyoming arr | . - . 653 1041 . . 500p - .
+154 1040p . 735p . . *155p 110p . | 514.2 ar Sarnia, Ont. {+ ♁} lv | . 440 . †635 1020 . . *440p 625p .
+216 1102p . PM . . PM 132p . | 517.3 ar Port Huron {+ ▲} lv | . *420 . AM *935 . . PM *605p .
+---
+*230 *1120p . . . . . *150p . | 517.3 lv Port Huron, Mich. {▲} ar | . 405 . . 900 . . . 545p .
+- 140 . . . . . 340p . | 597.4 Durand {+ ▲} | . 215 . . 635 . . . 405p .
+520 330 . . . . . 515p . | 674.1 ar Battle Creek (E.T.) {+} lv | . 1235 . . 405 . . . 218p .
+430 240 . . . . . 425p . | 674.1 lv Battle Creek (C.T.) {▲} ar | . 1122p . . 250 . . . 113p .
+555 435 . . . . . 605p . | 750.8 South Bend, Ind. {+} | . 1000p . . 115 . . . 1140 .
+800 700 . . . . . 810p . | 851.0 Chicago, Ill. {+ ▲ rail-auto} | . *800p . . *1100p . . . *940 .
+AM AM . . . . . PM . | ^ ARR.] (Cent. time.) [LVE. | . PM . . PM . . . AM .
+
+[table 91] Trenton-Maynooth
+at: 0.10 0.76 0.43 0.96
+date: 1948-02-29
+clock: Eastern
+cols: 321 315 313 | 316 314 320
+kind 321,315,313,316,314,320 = mixed
+. . AM | ^ LVE.] (East. time.) [ARR. | . PM .
+. . a1115 | 0 Trenton, Ont. {+ ♁ rail-auto} | . 450p .
+. . 1130 | 1.6 Trenton Junc. {+ ♁} | . 440p .
+. . 1220p | 7.9 Frankford {+ ♁} | . 410p .
+. . f1255p | 15.4 Anson {♁} | . f335p .
+. . 125p | 25.0 Bonarlaw {+ ♁} | . 250p .
+. . 210p | 30.4 Marmora {+ ♁} | . 225p .
+. . 250p | 40.6 Eldorado {♁} | . 115p .
+. . 310p | 45.6 Bannockburn {+ ♁} | . 100p .
+. . f325p | 50.0 Millbridge {♁} | . f1210p .
+. . 400p | 59.6 Gilmour {+ ♁} | . 1145 .
+. . - | 66.3 ar Ormsby Jn. {♁} lv | . 1110 .
+---
+. . . | 73.5 arr Coe Hill {+ ♁} lve | . b1030 .
+---
+. . - | 80.7 lve Ormsby Jn. arr | . 845 .
+AM PM 520p | 93.2 Detlor {+ ♁} | AM 800 PM
+i730 x620p 540p | 100.3 Bancroft {+ ♁} | 700 b730 330p
+- - PM | 103.1 York River | - AM -
+830 720p . | 116.1 Maynooth, Ont. {+ ♁} | k600 . i200p
+AM PM . | ^ ARRIVE] [LEAVE | AM . PM
+
+[table 92] Wyoming-Petrolia
+at: 0.43 0.775 0.95 0.83
+date: 1948-02-29
+clock: Eastern
+cols: #1 #2 #3 #4 #5 #6 | #7 #8 #9 #10 #11 #12
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12 = Bus
+. ◈ . . . . | ^ (Eastern time.) | . . . . ◈ .
+PM PM PM PM AM AM | ^ LEAVE] [ARRIVE | AM AM PM PM PM PM
+*1024p †727p *502p *132p *1045 †657 | 0 Wyoming, Ont. {+ ♁} | 640 1025 115p 445p 710p 1005p
+1039p 742p 517p 147p 1058 712 | 5.7 Petrolia, Ont. {+ ♁} | †625 *1010 *100p *430p †655p *950p
+PM PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM PM
+
+[table 93] Ingersoll-Tillsonburg
+at: 0.43 0.83 0.95 0.88
+date: 1948-02-29
+clock: Eastern
+cols: #1 #2 #3 #4 #5 #6 | #7 #8 #9 #10 #11 #12
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12 = Bus
+PM ○ PM PM AM ◈AM | ^ LVE.] (Eastern time.) [ARR. | ◈AM PM PM PM ○ AM
+k1100p §1010p k700p h515p g1130 †610 | Ingersoll {+} | 730 130p 700p 930p 1130p 1230
+1140p 1050p 740p 555p 1210p 650 | Tillsonburg {+} | †650 n1250p n620p k850p §1050p k1150p
+PM PM PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM PM
+
+[note] MISPRINT? Table 93, second bus from Tillsonburg: AM stands under the column at Tillsonburg, but 12 50 is printed bold (PM) and arrives Ingersoll 1 30 PM.

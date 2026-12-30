@@ -1,0 +1,250 @@
+format: 2
+page: rail_1137
+printed: 1127
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+f = flag stop
+k = Saturday only
+■ = Motor train; limited baggage accommodation
+⊡ = Via Lorneville
+♯ = Daily, except Sunday and Monday
+▲ = Restaurant or lunch counter
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 113] Toronto-Peterboro-Port Hope-Belleville
+at: 0.11 0.13 0.60 0.53
+date: 1948-02-29
+clock: Eastern
+cols: 364 94 84 92 | 93 95 85-87 365
+kind 364,365 = mixed
+. PM . AM | ^ LVE.] (East time.) [ARR. | AM PM PM .
+. †535p . †905 | 0 Toronto, Ont. {+ ▲ ♁ rail-auto} | 950 840p 1015p .
+. 548p . 917 | 5.2 Danforth {+ ♁} | 938 829p 1006p .
+. 559p . 928 | 8.8 Scarboro {+ ♁} | 928 817p 958p .
+. 607p . 937 | 13.7 Agincourt {+ ♁} | 920 810p 951p .
+. f611p . - | 16.6 Millikens | f914 - - .
+. 619p . 950 | 19.5 Unionville {+ ♁} | 907 759p 942p .
+. 624p . 955 | 22.3 Markham {+ ♁} | 902 754p 937p .
+. 638p . 1008 | 28.7 Stouffville {+ ♁} | 850 739p 926p .
+. 650p . 1019 | 34.1 Goodwood {+ ♁} | f838 724p f915p .
+. 705p . 1033 | 40.9 Uxbridge {+ ♁} | 824 705p 902p .
+. 722p . 1050 | 50.6 arr Blackwater {+ ♁} lve | 810 651p 848p .
+. 722p . 1050 | 50.6 lve Blackwater arr | 810 651p 847p .
+. 730p . 1058 | 56.9 Manilla | 758 639p ⊡ .
+. 738p . 1104 | 61.8 Mariposa {+ ♁} | 751 632p . .
+. 750p PM 1115 | 69.3 arr Lindsay {+ ♁} lve | 740 620p 755p .
+. 800p §550p 1125 | 69.3 lve Lindsay arr | 730 610p 750p .
+. f809p f559p f1133 | 74.5 Reaboro | f722 f601p f742p .
+. 814p f605p 1140 | 78.8 Omemee {+} | 716 555p 737p .
+. f- f- f- | 84.3 Carmagner | f- f- f- .
+. f- f- f- | 85.8 Bests | f- f- f- .
+. 840p 630p 1203p | 92.2 arr Peterboro {+ ♁} lve | 652 530p §715p .
+. . PM 1213p | 92.2 lve Peterboro arr | . 517p PM .
+. . . 1232p | 100.0 Fraserville | . 455p . .
+. . . 1246p | 105.3 Millbrook {+ ♁} | . 445p . .
+. . . f- | 108.6 Carmel | . f432p . .
+. . . 103p | 113.8 Campbellcroft {♁} | . 427p . .
+. . . f- | 115.0 Perrytown | . f422p . .
+. . . f- | 117.8 Quays | . f419p . .
+. . . 121p | 123.0 Port Hope (Main St.) {+} | . 409p . .
+. . . 125p | 123.6 Port Hope, Ont. {+} | . †405p . .
+. . . PM | ^ ARRIVE] LEAVE | . PM . .
+---
+. 850p . . | 92.2 lve Peterboro, Ont. arr | 642 . . .
+. 910p . . | 101.9 Keene {♁} | 617 . . .
+. 935p . . | 114.5 Hastings {+ ♁} | 557 . . .
+. 955p . . | 124.8 Campbellford {+ ♁} | 536 . . .
+. f1017p . . | 136.0 Anson {♁} | f513 . . .
+. 1023p . . | 138.2 Stirling {+ ♁} | 509 . . .
+PM f1033p . . | 143.5 ar Madoc Junc {♁} lv | f458 . . AM
+---
+b1201p . . . | 158.4 lve Madoc {+ ♁} arr | . . . 1040
+---
+110p f1033p . . | 143.5 lve Madoc Junc. arr | f458 . . 935
+f135p f1048p . . | 152.9 Corbyville {△} | 445 . . f905
+145p 1055p . . | 155.7 Belleville, Ont. {+ ♁} | †440 . . b900
+PM PM . . | ^ ARRIVE] [LEAVE | AM . . AM
+
+[table 113a] Blackwater-Orillia-Midland
+at: 0.11 0.53 0.60 0.66
+date: 1948-02-29
+clock: Eastern
+cols: 45 605 603 | 42 602 604 148 86-87
+note 605,603,602,604 = ■ Motor train
+. PM AM | ^ LVE.] (E.T.) [ARR. | . AM PM . PM
+. †730p †1100 | 0 Blackwater, Ont. {+ ♁} | . 800 615p . 847p
+. 735p 1105 | 2.2 Sunderland {+ ♁} | . 755 610p . 843p
+. 745p 1115 | 8.2 Cannington {+ ♁} | . 746 558p . 833p
+. 752p 1122 | 12.1 Woodville {+ ♁} | . 739 549p . 825p
+. 757p 1128 | 13.9 Lorneville {+ ♁} | . †735 541p . §821p
+. PM 1139 | 21.4 Beaverton East {+ ♁} | . AM 525p . PM
+. . 1144 | 25.9 Gamebridge | . . 515p . .
+. . 1149 | 29.3 Brechin | . . 509p . .
+. . f- | 32.5 Schepeler | . . f- . .
+. . 1201p | 36.8 Uptergrove | . . 452p . .
+. . 1205p | 39.2 Atherley {♁} | . . 447p . .
+PM . 1230p | 41.6 arr Orillia {+ ♁} lve | AM . 440p PM .
+†905p . 1230p | 41.6 lve Orillia arr | 755 . 335p 650p .
+f918p . 1243p | 49.5 Uhthoff | 740 . 323p f634p .
+f922p . 1248p | 52.3 Foxmead | f736 . f318p f631p .
+929p . 1257p | 57.1 Coldwater {+ ♁} | 728 . 310p 623p .
+f933p . 101p | 59.2 Fesserton | f723 . f305p f618p .
+938p . 107p | 61.2 Waubaushene {+ ♁} | 719 . 301p 614p .
+f- . f- | 63.6 Sturgeon Bay | f- . f- f- .
+946p . 117p | 67.0 Victoria Harbor {♁} | 709 . 250p 604p .
+f954p . f124p | 71.0 Martyr's Shrine | f700 . f237p f556p .
+1005p . 135p | 74.0 Midland {+ ♁} | ♯655 . †230p §550p .
+PM . PM | 74.2 Midland Dock, Ont. | AM . PM PM .
+~ | ^ ARRIVE] [LEAVE | ~
+
+[table 114] Peterboro-Lakefield
+at: 0.11 0.66 0.60 0.74
+date: 1948-02-29
+clock: Eastern
+cols: 373 | 372
+kind 373,372 = mixed
+†300p | 0 Peterboro, Ont. {+ ♁} | 500p
+330p | 9.8 Lakefield, Ont. {+ ♁} | †430p
+. | ^ ARRIVE] [LEAVE | .
+
+[table 115] Lindsay-Coboconk
+at: 0.11 0.74 0.60 0.87
+date: 1948-02-29
+clock: Eastern
+cols: 85 387 601 | 386 606
+kind 387,386 = mixed
+note 601,606 = ■ Motor train
+PM AM AM | ^ LVE.] (East. time.) [ARR. | PM PM
+§755p a1015 †705 | 0 Lindsay, Ont. {+ ♁} | 535p 825p
+- f1050 f725 | 11.1 Grass Hill | f510p f807p
+820p 1105 732 | 15.1 arr Lorneville {+ ♁, brace} lve | 500p †801p
+PM 1130 AM | 15.1 lve Lorneville {ditto} arr | 440p PM
+. 1210p . | 26.4 Kirkfield {+ ♁} | 400p .
+. 1225p . | 29.2 Victoria Road {♁} | 345p .
+. 1250p . | 37.6 Coboconk, Ont. {+ ♁} | a315p .
+. PM . | ^ ARRIVE] [LEAVE | PM .
+
+[table 116] Toronto-Longlac-Port Arthur-Fort William
+at: 0.62 0.13 0.96 0.28
+date: 1948-02-29
+clock: Eastern
+cols: 79 | 80
+PM | ^ (Eastern time.) | AM
+*1100p | 0 lv Toronto, Ont. {+ ♁ rail-auto} ar | *710
+*430p | 572.2 lv Hornepayne, Ont. {+ ♁} ar | *145p
+*656p | 673.5 arr Longlac, Ont. {♁} lve | *1105
+---
+*810p | 0 lve Longlac, Ont. {+} arr | 930
+950p | 49.7 arr Jellicoe {+ ♁} lve | 740
+1000p | 49.7 lve Jellicoe arr | 730
+1115p | 86.3 Macdiarmid | 602
+1129p | 91.0 Orient Bay {♁} | 551
+1240 | 127.6 Nipigon {+ ♁} | 443
+121 | 149.6 Dorion {♁} | 357
+305 | 197.6 ar Port Arthur, Ont. {+ ♁ rail-auto} lv | *215
+335 | 201.4 Fort William {+ rail-auto ♁} | *145
+AM | ^ ARR.] (East. time.) [LVE. | AM
+
+[table 119] Toronto-Peterboro. (Via Port Hope.)
+at: 0.62 0.29 0.96 0.38
+date: 1948-02-29
+clock: Eastern
+cols: 10-95 | 92-5
+PM | ^ (Eastern time.) LEAVE] [ARRIVE | PM
+†135p | 0 Toronto, Ont. {+ ♁ rail-auto} | 525p
+321p | 63.1 arr Port Hope {+} lve | 355p
+405p | 63.1 lve Port Hope {♁} arr | 125p
+517p | 94.4 Peterboro, Ont. {+ ♁} | †1213p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 120] Brantford-Tillsonburg. (Via Norwich and Otterville.)
+at: 0.62 0.38 0.96 0.64
+date: 1948-02-29
+clock: Eastern
+cols: 329 | 328
+kind 329,328 = mixed
+note 329 = The number changes down the column: M329, M331, M330, M333, M329
+. | ^ (James Street.) lv Hamilton (E.T.) {+ ▲ ♁ rail-auto} ar | 940p
+---
+†925 | 0 lve Brantford, Ont. {+ ♁} arr | 700p
+f940 | 1.3 Brantford (Colborne St.) {+ ♁} | 650p
+1020 | 10.7 Burford {+ ♁} | 625p
+f1045 | 17.7 Hatchley | f555p
+f1105 | 21.8 Norwich East {♁} | f545p
+1110 | 23.5 arr Norwich Junction {♁} lve | †540p
+---
+[M331] | ~ | .
+†1110 | 0 lve Norwich Junction {♁} arr | 540p
+1115 | 1.1 arr Norwich {+ ♁} lve | †535p
+---
+. | 3.5 Burgessville {♁} | .
+---
+[M330] | ~ | .
+†1140 | 1.1 lve Norwich {+ ♁} arr | 525p
+1155 | 4.1 arr Otterville {♁} lve | .
+[M333] | ~ | .
+†1201p | 0 lve Otterville {♁} arr | .
+1215p | 3.0 arr Norwich Junction {♁} lve | †515p
+---
+[M329] | ~ | .
+†1215p | 23.5 lve Norwich Junction {♁} arr | 515p
+1240p | 28.5 Springford | 500p
+100p | 34.2 arr Tillsonburg {+ ♁} lve | 445p
+120p | 34.2 lve Tillsonburg arr | 155p
+130p | 36.2 arr Tillsonburg Junction {♁} lve | †145p
+---
+345p | 59.2 arr St. Thomas, Ont. {+ ♁} lve | †630
+
+[table 121] Hamilton-Jarvis-Simcoe-Port Dover-Port Rowan-St. Thomas
+at: 0.62 0.65 0.96 0.96
+date: 1948-02-29
+clock: Eastern
+cols: 355 233 | 238 356
+kind 355,356 = mixed
+. AM | ^ (Eastern time.) | PM .
+. †800 | lv Toronto, Ont. {+ ▲ ♁ rail-auto} ar | 940p .
+---
+. AM | lv Hamilton, Ont. {+ ▲} ar | PM .
+. †910 | 0 (James Street) {+ ♁} | 720p .
+. 1000 | 17.2 arr Caledonia {+ ♁} lve | 632p .
+. 1017 | 17.2 lve Caledonia arr | 625p .
+PM 1037 | 26.9 Hagersville {+ ♁} | 605p AM
+†1205p 1055 | 32.6 Jarvis {+ ♁} | 550p 1055
+1240p 1115 | 43.2 Simcoe (North Sta.) {+ ♁} | f525p 1035
+. 1128 | 46.1 arr Simcoe (So. Sta.) {+} lve | 517p .
+---
+. 1135 | 46.1 lve Simcoe (So. Sta.) arr | 255p .
+. 1155 | 51.6 Vittoria {♁} | 236p .
+. 1220p | 60.0 St. Williams {+ ♁} | 211p .
+. 1230p | 63.3 Port Rowan, Ont. {♁} | †200p .
+. PM | ^ ARRIVE] [LEAVE | PM .
+---
+. [236] | ^ LEAVE] [ARRIVE | [235] .
+. †305p | 0 Simcoe (So. Station) | 515p .
+. 340p | 7.5 Port Dover {+ ♁} | †445p .
+. PM | ^ ARRIVE] [LEAVE | PM .
+---
+1240p . | 43.2 lve Simcoe (No. Sta.) arr | . 1035
+1255p . | 47.7 Nixon {♁} | . 1000
+125p . | 52.9 Delhi {+ ♁} | . 944
+140p . | 59.8 Courtland {♁} | . 905
+200p . | 64.3 Tillsonburg {+ ♁} | . 845
+215p . | 66.0 Tillsonburg Junction {♁} | . 830
+225p . | 70.3 Corinth {♁} | . 810
+310p . | 78.3 Aylmer {+ ♁} | . 745
+345p . | 89.0 St. Thomas, Ont. {+ ♁} | . †630
+PM . | ^ ARRIVE] [LEAVE | . AM

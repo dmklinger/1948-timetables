@@ -1,0 +1,269 @@
+format: 2
+page: rail_1124
+printed: 1114
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+† = Daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Mon., Wed. and Fri.
+b = Tues., Thurs. and Sat.
+d = Mon., Wed., Thurs. and Fri.
+f = flag stop
+k = Sat. only
+o = Tues. and Sat.
+r = Mon. and Fri.
+t = Tuesday, Wednesday, Friday and Saturday
+z = leave except Friday and Saturday—passengers for P. E. I. points stay overnight at Saint John or Moncton
+♯ = Tuesday and Thursday
+♮ = Sun., Tues., and Thurs.
+■ = Motor train; limited baggage accommodation
+▲ = Restaurant or lunch counter
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+{rail-auto} = Rail-Auto Service available at this point
+
+[table 23] Fredericton-Moncton-Quebec
+at: 0.11 0.11 0.445 0.55
+date: 1948-02-29
+clock: Atlantic; Eastern from Monk
+cols: 67 28-51 | 52-27 68
+. PM | ^ LVE.] (Atlantic time.) [ARR. | PM .
+. †630p | 0 Fredericton {+ ♁} | †1230p .
+. †820p | 35.6 arr McGivney {+ ♁} lve | †1050 .
+---
+. PM | | PM .
+. a510p | 0 lve Moncton, N.B. {+ ▲ ♁} arr | a130p .
+. 830p | 97.5 arr McGivney {+ ♁} lve | a1050 .
+---
+. a845p | 97.5 lve McGivney, N.B. {+ ♁} arr | a1035 .
+. 940p | 118.7 Napadogan {+ ▲ ♁} | 1000 .
+. 1015p | 134.7 Juniper {+ ♁} | 922 .
+. a1125p | 166.8 Plaster Rock {+ ♁} | 816 .
+. b1201 | 183.1 New Denmark {+ ♁} | 736 .
+. 1228 | 194.9 Grand Falls {+ ♁} | 711 .
+. 1253 | 206.5 St. Leonard {+ ♁} | 649 .
+. f111 | 215.5 Quisibis | f632 .
+. f114 | 217.6 Theriault | f625 .
+. f124 | 221.8 Green River {+ ♁} | f620 .
+. f134 | 226.9 St. Basil | f610 .
+PM b145 | 231.8 arr Edmundston {+ ▲ ♁} lve | a600 AM
+♮500p †210 | 231.8 lve Edmundston arr | ¶430 b830
+- 230 | 244.1 Baker Brook | 405 -
+- 235 | 247.8 Caron Brook | 400 -
+- 250 | 253.1 Lac Baker, N.B. {+ ♁} | 345 -
+- f305 | 260.8 Courchesne, Que. | f332 -
+- 320 | 267.5 Glendyne {+ ♁} | 320 -
+f613p 345 | 277.0 Riviere Bleue {+ ♁} | 252 f708
+- 359 | 283.6 Sully | 240 -
+630p 407 | 286.2 Estcourt {♁} | 235 651
+f641p 421 | 291.4 St. Eleuthere {♁} | 226 f639
+- 441 | 299.7 Pelletier {♁} | 205 -
+- 516 | 317.6 River Manie {♁} | 132 -
+- f545 | 331.4 Holliday {♁} | f105 -
+- 605 | 343.9 De Gaulle | 1242 -
+- 627 | 352.6 Lafontaine {♁} | 1222 -
+835p 635 | 355.6 arr Monk {♁} (A. T.) lve | ¶1215 445
+750p 600 | 355.6 lve Monk (East. time) arr | †1050p 325
+- 630 | 370.5 Bras d'Apic {+ ♁} | 1015p -
+- 651 | 379.3 Ste. Apolline {+ ♁} | 957p -
+- 708 | 387.3 Rosaire {♁} | 937p -
+- 720 | 393.0 Ste. Euphemie {♁} | 925p -
+905p 737 | 401.4 Armagh {+ ♁} | 905p 210
+- 808 | 412.1 St. Damien {+ ♁} | 835p -
+- 832 | 421.3 St. Malachie {+ ♁} | 812p -
+- f852 | 428.1 Ste. Claire {+ ♁} | f755p -
+- f908 | 434.9 St. Anselme {+ ♁} | f737p -
+- 923 | 441.1 St. Isidore (Dorchester) {+ ♁} | 723p -
+- f942 | 447.2 Cantin | f708p -
+1054p 1021 | 459.1 Charny {+ ♁} | 645p b1217
+1125p †1055 | 473.3 arr Quebec, Que. (E. T.) {+ ♁} (Palais Station.) lve | †610p a1145p
+PM AM | ^ | PM PM
+
+[table 24] Newcastle-Chatham-Loggieville
+at: 0.11 0.55 0.445 0.655
+date: 1948-02-29
+clock: Atlantic
+cols: 306 304 302 | 301 303 305
+note 306,304,302,301,303,305 = ■ (printed above the column)
+PM PM AM | ^ LVE.] (Atl. T.) [ARR. | AM PM PM
+†440p †215p †755 | 0 Newcastle, N.B. {+ ▲ ♁} | 710 1205p 405p
+445p 220p 800 | 3.7 Derby Junction {♁} | 700 1155 354p
+446p 221p 801 | 4.2 Nelson Junction | 658 1154 353p
+453p 228p 808 | 7.0 South Nelson {+ ♁} | 650 1146 345p
+510p 240p 825 | 12.4 Chatham {+ ♁} | 635 1130 330p
+530p 300p 845 | 17.7 Loggieville, N.B. {+ ♁} | †625 †1115 †320p
+PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM
+
+[table 25] Charlottetown-Souris
+at: 0.11 0.655 0.445 0.79
+date: 1948-02-29
+clock: Atlantic
+cols: 55 51 215 | 52 56 216
+note 55,215,56,216 = M (mixed train)
+PM PM . | ^ LVE.] (Atl. time.) [ARR. | AM AM .
+a230p b230p b730 | 0 Charlottetown, P.E.I. {+ ♁} | 1020 1100 530p
+f237p f235p f737 | 1.9 St. Dunstan's | f1010 f1048 f520p
+f- f- f- | 3.9 Sherwood | f- f- f-
+f250p 245p 750 | 5.3 Royalty Junction {♁} | 1002 1040 510p
+302p 254p 802 | 9.0 York | 950 1024 450p
+317p 306p 819 | 13.7 Bedford {+ ♁} | 937 1008 435p
+345p 335p 915 | 22.1 Mount Stewart Jn. {+ ♁} | 915 940 405p
+416p 358p 942 | 31.4 Morell {+ ♁} | 844 857 320p
+445p 420p 1005 | 38.6 St. Peters {+ ♁} | 823 833 245p
+f520p f444p f1032 | 47.9 St. Charles | f801 f807 f203p
+530p 450p 1039 | 50.0 Bear River {♁} | 756 802 156p
+600p 507p 1100 | 55.3 Harmony Junction | 742 742 142p
+630p 530p 1130 | 60.1 Souris, P.E.I. {+ ♁} | b730 a730 b130p
+PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM
+
+[table 27] Charlottetown-Murray Harbor
+at: 0.11 0.79 0.445 0.91
+date: 1948-02-29
+clock: Atlantic
+cols: 209 65 | 66 210
+note 209,210 = M (mixed train)
+PM PM | ^ LVE.] (Atl. time.) [ARR. | AM AM
+d315p o315p | 0 Charlottetown, P.E.I. {+ ♁} | 945 1045
+400p 346p | 12.9 Lake Verde | 905 935
+---
+418p 400p | 16.8 Vernon {+ ♁} | 853 920
+---
+430p 412p | 20.8 Lake Verde | 838 904
+447p 425p | 24.5 Vernon River {+ ♁} | 828 848
+510p 443p | 30.9 Grandview {+} | 806 825
+633p 542p | 51.6 Murray River {+ ♁} | 710 715
+650p 555p | 55.7 Murray Harbor, P.E.I. {+ ♁} | o700 d700
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 28] Charlottetown-Borden-Sackville-Halifax-Sydney-Moncton-Saint John-Boston-Montreal
+at: 0.445 0.11 0.96 0.49
+date: 1948-02-29
+clock: Atlantic; Eastern at Boston, Levis and Montreal
+cols: 53 301 39 | 206 54 40 302
+note 53,206,54 = M (mixed train)
+note 301,302 = ■ (motor train)
+PM AM AM | ^ LEAVE] (Atlantic time.) [ARRIVE | AM PM PM PM
+†330p †840 †700 | 0 Charlottetown, P.E.I. {+ ♁} | 1000 110p 610p 640p
+f334p f844 f704 | 1.9 St. Dunstan's | f950 f1258p f600p f632p
+343p 853 713 | 5.3 Royalty Junction {♁} | 942 1250p 550p 625p
+405p 915 735 | 15.6 North Wiltshire {+ ♁} | 915 1223p 523p 558p
+414p 924 744 | 19.3 Hunter River {+ ♁} | 858 1210p 513p 548p
+434p 944 804 | 28.0 Bradalbane {+ ♁} | 827 1145 450p 525p
+440p 950 810 | 30.4 arr Emerald Junction {+ ♁} lve | †820 †1130 †445p †520p
+---
+†500p †950 †825 | 30.4 lve Emerald Junction arr | †803 1130 415p †520p
+†550p †1030 †940 | 47.4 arr Summerside {+} lve | †715 †1030 †245p †440p
+†930p b530p AM | 115.2 arr Tignish {+} lve | AM †630 a830 PM
+---
+a830 PM AM | 0 lve Tignish arr | b530p AM †930p .
+†245p . †715 | 67.8 lve Summerside arr | †940 . 550p .
+†415p . †803 | 84.8 arr Emerald Junction lve | †825 . 500p .
+---
+†445p . †820 | 30.4 lve Emerald Junction arr | 800 . 430p .
+458p . 829 | 34.2 Kinkora {+ ♁} | 745 . 420p .
+510p . 837 | 37.7 Albany {+ ♁} | 730 . 413p .
+†530p . 850 | 42.2 arr Borden, P.E.I. {+ ♁} lve | †710 . 400p .
+PM . 910 | 43.0 lve Borden, P.E.I. (Ferry) arr | AM . 335p .
+. . 1005 | 52.5 arr Cape Tormentine, N.B. {+} lve | . . 240p .
+. . 1025 | 53.3 lve Cape Tormentine, N.B. {♁} arr | . . 215p .
+. . 1100 | 68.8 Port Elgin {+ ♁} | . . 141p .
+. . f1105 | 70.9 Baie Verte {+} | . . f131p .
+. . †1140 | 88.7 arr Sackville, N.B. {▲ +} lve | . . †100p .
+---
+. . †1205p | 0 lve Sackville, N.B. {♁} arr | . . †1240p .
+. . †350p | 86.7 arr Truro, N.S. {+ ▲ rail-auto} lve | . . †1005 .
+---
+. . †600p | 150.7 arr Halifax, N.S. {+ ▲ rail-auto} lve | . . †815 .
+---
+. . †1000p | 129.4 arr New Glasgow, N.S. {+} lve | . . †700 .
+. . ¶715 | 310.9 arr Sydney, N.S. {+} lve | . . ‡930p .
+---
+. . †1210p | 88.7 lve Sackville, N.B. arr | . . †1205p .
+. . †125p | 126.7 arr Moncton, N.B. {▲} lve | . . †1045 .
+---
+. . †245p | 0 lve Moncton arr | . . †1005 .
+. . †535p | 89.3 ar Saint John, N.B. {+ ▲} (A. T.) lv | . . †700 .
+. . ¶845 | arr Boston (E. T.) lve | . . z930p .
+---
+. . †220p | 0 lve Moncton, N.B. {+} (A. T.) arr | . . †1000 .
+. . ¶410 | 490.5 arr Levis, Que. {+} (E. T.) lve | . . ‡445p .
+. . ¶845 | 651.3 Montreal, Que. {▲ rail-auto} (E. T.) | . . ‡1130 .
+. . AM | ^ ARRIVE] [LEAVE | . . AM .
+
+[table 29] New Glasgow-Pictou
+at: 0.445 0.49 0.82 0.59
+date: 1948-02-29
+clock: Atlantic
+cols: 367 265 124-263 361 | 360 262-5 264 366
+note 367,361,360,366 = ■ (printed above the column)
+note 124-263,262-5 = M (mixed train)
+PM PM AM AM | ^ (Atlantic time.) LEAVE] [ARRIVE | AM AM PM PM
+†1045p †300p †1030 †610 | 0 New Glasgow, N.S. {+ ♁} | 550 1040 245p 650p
+1100p 330p 1105 630 | 2.1 Stellarton {+ ♁} | 545 955 240p 645p
+1110p 340p 1120 640 | 5.1 Westville {+ ♁} | 532 945 225p 630p
+1140p 410p 1149 708 | 14.1 Brown Point {♁} | 505 905 158p 605p
+1150p 420p 1201p 715 | 15.9 Pictou, N.S. {+ ♁} | †500 †900 †150p †600p
+PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM PM
+
+[table 30] Hopewell-Stellarton-Pictou Landing
+at: 0.445 0.59 0.96 0.675
+date: 1948-02-29
+clock: Atlantic
+cols: 131 125 123 121 119 | 120 122 124 124@2 126 130
+note 131,125,121,119,120,122,126,130 = ■ (printed above the column)
+PM PM . AM AM | ^ (Atlantic time.) | AM AM . . PM PM
+k1100p †635p . †713 †600 | 0 lv Hopewell, N.S. {+ ♁} ar | 553 708 . . 630p 1055p
+1105p f638p ■ 717 603 | 1.4 Eureka | f545 f703 . ■ 623p 1050p
+1108p f640p PM 722 605 | 2.2 Ferrona Junc. {+ ♁} | f543 f701 ■ AM 620p 1043p
+1118p 650p †445p 730 617 | 5.9 Stellarton {+ ♁} | †535 652 AM 1035 610p 1036p
+1125p PM 500p 745 623 | 7.9 New Glasgow {+ ♁} | AM 645 850 †1030 601p k1030p
+PM . 505p 748 627 | 9.6 Trenton {+ ♁} | . †638 840 AM 553p PM
+. . 525p 810 AM | 16.2 Pictou Landing, N.S. {♁} | . AM †820 . †535p .
+. . PM AM . | ^ ARRIVE] [LEAVE | . . AM . PM .
+
+[table 31] Charlottetown-Summerside-Tignish
+at: 0.445 0.675 0.96 0.875
+date: 1948-02-29
+clock: Atlantic
+cols: 53 211 301 39-208 | 206 54 212 207-40 302
+note 53,211,39-208,206,54,212,207-40 = M (mixed train)
+note 301,302 = ■ (motor train)
+PM . AM . | ^ LVE.] (Atl. time.) [ARR. | AM PM . . PM
+†330p . †840 †700 | 0 Charlottetown, P.E.I. {+ ♁} | 1000 110p . 610p 640p
+440p . 950 810 | 30.4 ar Emerald Junc {+ ♁} lv | 820 1130 . 445p 520p
+---
+530p . . †850 | 42.2 arr Borden {+ ♁} lve | †710 . . †400p .
+†400p . . 710 | lve Borden arr | 850 . . 530p .
+---
+500p . 950 825 | 30.4 lve Emerald Junc. arr | 803 1130 . 415p 520p
+512p . 958 840 | 33.8 Freetown {+ ♁} | 753 1115 . 355p 512p
+525p . 1010 903 | 39.0 Kensington {+ ♁} | 740 1055 . 330p 500p
+550p PM 1030 940 | 47.4 ar Summerside {+ ♁} lv | †715 1030 PM †245p †440p
+615p b1201p AM AM | 47.4 lve Summerside arr | AM 1000 150p PM PM
+629p 1220p . . | 52.5 Miscouche {+ ♁} | . 938 125p . .
+645p 1245p . . | 59.1 Wellington {+ ♁} | . 920 1250p . .
+712p 130p . . | 69.1 Port Hill {+ ♁} | . 842 1201p . .
+755p 300p . . | 87.4 O'Leary {+ ♁} | . 755 1025 . .
+818p 330p . . | 93.2 Bloomfield {+ ♁} | . 735 957 . .
+847p 420p . . | 102.2 Alberton {+ ♁} | . 705 920 . .
+903p 450p . . | 108.8 St. Louis {♁} | . 649 855 . .
+930p 530p . . | 115.7 Tignish, P.E.I. {+ ♁} | . †630 a830 . .
+PM PM . . | ^ ARRIVE] [LEAVE | . AM AM . .
+
+[table 31a] Elmira-Souris
+at: 0.445 0.875 0.82 0.945
+date: 1948-02-29
+clock: Atlantic
+cols: 63 | 62 64
+note 63,62,64 = M (mixed train)
+AM | ^ LEAVE] (Atlantic time.) [ARRIVE | PM PM
+t630 | 0 Elmira, P.E.I. {+ ♁} | 630p 730p
+700 | 9.9 Harmony Junction | 600p 700p
+715 | 14.7 Souris, P.E.I. {+ ♁} | ♯545p r645p
+AM | ^ ARRIVE] [LEAVE | PM PM

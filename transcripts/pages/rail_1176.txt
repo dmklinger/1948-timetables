@@ -1,0 +1,416 @@
+format: 2
+page: rail_1176
+printed: 1166
+kind: timetable
+company: Canadian Pacific Railway
+text: World's Greatest Travel System
+
+[signs]
+* = Daily
+† = daily, except Sun.
+§ = Sun. only
+a = Mon. and Fri.
+b = Tues., Thurs. and Sat.
+d = Mon. and Thurs.
+f = stops on signal
+i = Fri. only
+k = Sat. only
+n = Tues. and Fri.
+o = Mon., Wed. and Fri.
+q = Tues. only
+t = Mon. only
+v = Wed. and Sat.
+x = Wed. only
+z = Thurs. only
+● = Thurs. and Sat.
+♯ = Wed. and Fri.
+√ = Operates second Fri. of each month
+◆ = Will not operate on the second Fri. of each month
+□ = Operates the Sat. following second Fri. of each month
+♮ = Tuesday and Thursday
+Ψ = Tuesday and Saturday
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+
+[table 85] Moose Jaw, Weyburn, Shaunavon and Lethbridge
+at: 0.11 0.12 0.39 0.40
+date: 1948-02-29
+clock: Mountain
+cols: 429 319 | 320 430
+kind 429,430 = Mixed train
+. AM | ^ LVE.] (M.T.) [ARR. | PM .
+. †945 | 0 Moose Jaw {+ ‖ ‖ ♁} | †505p .
+. 1054 | 29.4 Dunkirk {♁} | 356p .
+. 1132 | 43.6 Mossbank {♁} | 316p .
+. 1150 | 51.9 Vantage {♁} | 258p .
+AM †1230p | 67.5 ar Assiniboia {‖ ‖ ♁} lv | †225p PM
+---
+d830 o740 | 0 lv Weyburn {+ ♁} ar | b700p 230p
+920 817 | 16.5 Trossachs {♁} | 618p 130p
+1030 903 | 37.6 Pangman {♁} | 532p 1225p
+1110 921 | 44.2 Amulet | 514p 1210p
+---
+430p . | 91.5 arr Cardross lve | . n745
+---
+PM 941 | 51.9 Ogema {♁} | 455p AM
+. 1032 | 75.2 Viceroy {♁} | 403p .
+. 1117 | 94.6 Readlyn {♁} | 320p .
+[M] o1200 | 111.3 ar Assiniboia {♁} lv | b245p [M]
+---
+[643] †100p | 67.5 lve Assiniboia {‖ ‖} arr | †155p [644]
+AM 321p | 128.3 Aneroid {♁} | 1144 PM
+♯900 †530p | 185.7 Shaunavon {♁} | †945 415p
+210p PM | 248.2 Consul | AM 955
+235p . | 251.4 lve Notukeu {♁} arr | . 930
+340p [M] | 263.6 Govenlock {♁} | [M] 840
+610p [641] | 307.8 ar Manyberries {♁} lv | [642] Ψ615
+PM b700 | 307.8 lve Manyberries arr | 540p AM
+. 845 | 335.8 Nemiscam {♁} | 315p .
+. 945 | 343.1 Foremost {‖ ‖ ♁} | 250p .
+. 120p | 392.3 Stirling {♁} | 1050 .
+. 230p | 411.5 Lethbridge {+ ‖ ‖ ♁} | o950 .
+. PM | ^ ARRIVE] [LEAVE | AM .
+
+[note] Additional Trains — Leaves Shaunavon for Consul Mt900 a.m. Leaves Consul for Shaunavon Mz900 a.m.
+
+[table said] Shaunavon-Consul
+from: note
+cols: - -
+kind #1,#2 = Mixed train
+t900 . | lv Shaunavon
+. z900 | lv Consul
+
+[table 85a] Consul and Valmarie
+at: 0.11 0.40 0.39 0.485
+date: 1948-02-29
+clock: Mountain
+cols: 646 | 645
+kind 646,645 = Mixed train
+q900 | 0 Consul | 300p
+945 | 3.2 Notukeu {♁} | 235p
+755p | 99.6 Valmarie | x630
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 86] Assiniboia, Mankota, Killdeer and Big Beaver
+at: 0.39 0.12 0.71 0.30
+date: 1948-03
+clock: Mountain
+cols: 493 439 432 | 431 440 492
+kind 493,439,432,431,440,492 = Mixed train
+x200p n200p d200p | 0 Assiniboia {‖ ‖ ♁} | 1130 1130 1050
+f235p 235p 235p | 12.8 Maxstone | 1045 f1045 f1005
+---
+. 725p . | 78.3 arr Mankota lve | . v600 .
+---
+420p PM 410p | 38.2 arr Rockglen lve | 845 AM 800
+---
+630p . . | 61.8 arr Killdeer lve | . . z600
+---
+PM . 735p | 80.9 Big Beaver | n530 . AM
+. . PM | ^ ARRIVE] [LEAVE | AM . .
+
+[table 87] Calgary and Edmonton
+at: 0.39 0.29 0.71 0.54
+date: 1948-02-29
+clock: Mountain
+cols: 521 525 523 | 524 526 522
+PM PM AM | ^ LVE.] (M.T.) [ARR. | PM PM AM
+*1145p *500p *930 | 0 Calgary {+ ‖ ‖ ♁} | 115p 650p 620
+f1225 535p 1011 | 20.4 Airdrie {♁} | 1236p 607p f538
+f1242 550p 1030 | 30.3 Crossfield {♁} | 1221p 550p 521
+f1258 608p 1048 | 40.8 Carstairs {♁} | 1205p 533p 504
+f110 619p 1101 | 47.8 Didsbury {♁} | 1154 520p 452
+129 635p 1119 | 57.9 Olds {♁} | 1139 503p 435
+f147 650p 1137 | 68.6 Bowden {♁} | 1122 446p f418
+f200 704p 1155 | 76.5 Innisfail {♁} | 1111 433p 406
+f216 717p 1212p | 85.2 Penhold {♁} | 1057 418p f352
+255 745p 1245p | 94.9 Red Deer {+ ‖ ‖ ♁} | 1045 400p 335
+f325 f801p 106p | 106.7 Blackfalds {♁} | 1015 322p f241
+339 811p 120p | 113.2 Lacombe {+ ♁} | 1003 309p 225
+417 836p 154p | 129.8 Ponoka {♁} | 936 239p 156
+505 908p 240p | 152.0 Wetaskiwin {+ ♁} | 906 152p 118
+f523 923p 259p | 161.7 Millet {♁} | 849 130p f1259
+544 940p 321p | 174.0 Leduc {♁} | 833 111p 1237
+625 1015p 400p | 194.0 Edmonton {+ ‖ ‖ ♁} | *800 *1230p *1155p
+AM PM PM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 88] Wilkie-Edmonton
+at: 0.39 0.54 0.71 0.615
+date: 1948-02-29
+clock: Mountain
+cols: 63 461-462 435 | 436 464-463 466-465
+kind 461-462,435,436,464-463,466-465 = Mixed train
+note 461-462 = Printed M461-M462
+note 464-463 = Printed M464-M463
+note 466-465 = Printed M466-M465
+. . AM | ^ LVE.] (M.T.) [ARR. | PM ◆ .
+. o920 o940 | 0 Wilkie {♁} | 415p 740p 300p
+. f1015 1100 | 20.5 Rockhaven {♁} | 235p 650p 205p
+. 1035 1125 | 28.7 Cutknife | 205p 630p 140p
+---
+. 1055 . | 33.6 Rosemound | . 610p 120p
+. 1245p . | 62.6 ar Battleford lv | . 420p 1130
+. 145p . | 76.5 ar No. Battleford lv | . o320p 1030
+. √300p . | 76.5 lv No. Battleford ar | . PM 855
+. √630p . | 125.5 arr Ravenhead lve | . . □530
+---
+. PM 1125 | 28.7 Cutknife {♁} | 205p . .
+. . 1215p | 40.3 Baldwinton {♁} | 115p . [64]
+AM . 205p | 66.0 Marsden {♁} | 1100 . PM
+†645 . 505p | 105.2 Lloydminster {♁} | b800 . 520p
+805 [M] PM | 145.5 Clandonald {♁} | AM [M] 346p
+831 [619] . | 157.7 Derwent {♁} | . 620p 320p
+1014 AM . | 210.6 arr Willingdon {♁} lve | . PM 110p
+---
+. v745 . | 234.7 lve Vegreville arr | . 415p .
+---
+1014 915 . | 210.6 lve Willingdon arr | . n245p 110p
+1240p AM . | 279.7 So. Edmonton | . PM 1054
+1255p . . | 281.9 Edmonton {+ ‖ ‖ ♁} | . . †1045
+PM . . | ^ ARRIVE] [LEAVE | . . AM
+
+[table 89] Swift Current, Bassano and Irricana
+at: 0.11 0.49 0.39 0.71
+date: 1948-02-29
+clock: Mountain
+cols: 65 673 | 674 66
+kind 673,674 = Mixed train
+note 65 = From the foot of the table from Bassano on it is M627 (mixed train)
+note 66 = From Irricana to Bassano it is M628 (mixed train)
+PM . | ^ LVE.] (M.T.) [ARR. | . AM
+†520p q900 | 0 Swift Current {+ ‖ ♁} | 455p 1140
+545p 930 | 13.0 Cantuar {♁} | 425p 1107
+558p 945 | 19.8 Success {♁} | 410p 1055
+616p 1035 | 28.4 Pennant | q350p 1035
+627p AM | 33.1 Battrum {♁} | PM 1020
+711p . | 56.8 Abbey {♁} | . 920
+753p . | 75.1 Lemsford {♁} | . 835
+830p [M] | 94.3 Leader {♁} | [M] 740
+f845p [611] | 99.5 Westerham {♁} | [612] f728
+920p AM | 117.9 arr Empress {♁} lve | PM †700
+PM ●830 | 117.9 lve Empress arr | 630p AM
+. 1055 | 163.1 Atlee {♁} | 350p .
+[M] 1145 | 175.6 Jenner {♁} | 315p [M]
+[627] 1205p | 181.1 Iddesleigh {♁} | 245p [628]
+AM 140p | 200.4 Patricia {♁} | 140p PM
+q1040 450p | 236.3 Bassano {+ ♁} | a1000 330p
+1205p PM | 257.3 Hussar {♁} | AM 130p
+1250p . | 265.4 Chancellor {♁} | . 1230p
+135p . | 272.1 Standard {♁} | . 1145
+220p . | 281.8 Tudor {♁} | . 1050
+320p . | 291.2 Nightingale {♁} | . 1000
+430p . | 308.8 Irricana {♁} | . i900
+PM . | ^ ARRIVE] [LEAVE | . AM
+
+[note] 89a—Swift Current and Stewart Valley. Leaves Swift Current for Stewart Valley (28.1 miles) Mi930 a.m. Returning, leaves Stewart Valley Mi1220 p.m. (Mount. time.)
+
+[table said] Swift Current-Stewart Valley
+from: note
+cols: - -
+clock: Mountain
+kind #1,#2 = Mixed train
+i930 . | lv Swift Current
+. i1220p | lv Stewart Valley
+
+[table 90] Calgary and Lethbridge
+at: 0.39 0.615 0.63 0.89
+date: 1948-02-29
+clock: Mountain
+cols: 542 538 | 541 537
+note 538,537 rows High River to Monarch = Via Aldersyde Sub-Division.
+PM AM | ^ LVE.] (M.T.) [ARR. | AM PM
+*730p *915 | 0 Calgary {+ ‖ ‖ ♁} | 1130 1055p
+747p 936 | 10.1 Midnapore | 1107 1034p
+800p 952 | 18.5 Dewinton {♁} | 1051 f1018p
+816p 1007 | 27.6 Okotoks {♁} | 1036 1000p
+827p 1020 | 33.2 arr Aldersyde lve | 1020 948p
+842p . | 39.9 High River {+ ♁} | 1008 .
+858p . | 49.2 Cayley {♁} | 946 .
+911p . | 57.3 Nanton {♁} | 930 .
+924p . | 65.8 Parkland {♁} | 912 .
+936p . | 72.1 Stavely {♁} | 900 .
+956p . | 81.9 Claresholm {♁} | 840 .
+1016p . | 93.4 Granum {♁} | 815 .
+f1034p . | 105.1 Mekastoe | f752 .
+1045p . | 108.6 arr Macleod {+} lve | 745 .
+1100p . | 108.6 lve Macleod {♁} arr | 720 .
+f1131p . | 124.7 Monarch {♁} | 655 .
+---
+. 1020 | 33.2 lve Aldersyde {♁} arr | . 948p
+. 1035 | 40.4 Mazeppa {♁} | . f935p
+. 1048 | 46.2 Blackie {♁} | . 926p
+. 1106 | 55.1 Brant {♁} | . 907p
+. 1125 | 69.2 Vulcan {♁} | . 840p
+. 1140 | 74.4 Kirkcaldy | . 825p
+. 1159 | 82.1 Champion {♁} | . 810p
+. 1216p | 90.6 Carmangay {♁} | . 753p
+. 1235p | 100.0 Barons {♁} | . 736p
+. 1250p | 108.2 Nobleford {♁} | . 720p
+- f107p | 118.6 Kipp {♁} | 644 -
+1155p 130p | 126.5 Lethbridge {+ ‖ ‖ ♁} | *630 *645p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 91] Calgary and Bassano
+at: 0.11 0.73 0.39 0.90
+date: 1948-02-29
+clock: Mountain
+cols: 629 632 | 631 630
+kind 629,632,631,630 = Mixed train
+i720 t720 | 0 Calgary {+ ‖ ‖ ♁} | 430p 230p
+850 850 | 20.7 Langdon {♁} | 245p 100p
+f910 f910 | 27.6 Inverlake | f210p f1220p
+945 945 | 39.2 Keoma | 130p 1135
+1020 1020 | 46.9 Irricana {♁} | 100p 1100
+1045 1045 | 52.2 Beiseker {♁} | 1215p 1015
+1145 1145 | 60.5 Acme {‖ ‖ ♁} | 1140 935
+1150 1150 | 62.4 Cosway {♁} | 1110 k915
+. 100p | 78.7 Carbon | 950 .
+AM f200p | 95.5 Kirkpatrick | f820 PM
+q800 230p | 99.4 Knee Hill | z800 230p
+1000 PM | 115.1 East Coulee | AM 115p
+f1100 . | 132.0 Trefoil | . 1130
+140p . | 168.7 Rosemary | . 920
+240p . | 186.0 Bassano {+} | . x800
+PM . | ^ ARRIVE] [LEAVE | . AM
+
+[table 92] Cranbrook and Golden
+at: 0.71 0.12 0.96 0.32
+date: 1948-02-29
+clock: Pacific
+cols: 831 829 | 832 830
+kind 831,829,832,830 = Mixed train
+. t1000 | Cranbrook {+} | . 425p
+. 1135 | 0 Colvalli {♁} | . 245p
+. 1205p | 9.0 Bull River {♁} | . f210p
+. 1255p | 23.0 Fort Steele {♁} | . 110p
+AM 420p | 77.1 Fairmont Hot Springs | PM 850
+♮720 540p | 92.8 Lake Windermere {‖} | 100p k800
+745 PM | 101.4 Radium | 1225p AM
+805 . | 107.1 Edgewater {♁} | 1200 .
+910 . | 125.6 Spillimacheen | 1045 .
+1130 . | 166.7 Golden {+ ♁} | ♯800 .
+AM . | ^ ARRIVE] [LEAVE | AM .
+
+[table 93] Lacombe-South Edmonton
+at: 0.71 0.32 0.96 0.47
+date: 1948-02-29
+clock: Mountain
+cols: 615 | 616
+kind 615,616 = Mixed train
+note 615,616 = AM and PM are printed beside the figures
+b745 | 0 lv Lacombe {+} ar | 500p
+900 | 18.3 Bentley | 310p
+955 | 33.0 Rimbey | 200p
+1102 | 48.9 Hoadley | 1242p
+1205p | 59.3 Winfield {‖} | 1155
+1226p | 64.5 Norbuck | 1129
+105p | 71.3 Breton | 1055
+250p | 92.7 Thorsby | 915
+445p | 114.4 ar Leduc lv | 755
+445p | 114.4 lv Leduc ar | 750
+540p | 132.2 ar So. Edmonton lv | o715
+
+[table 94] Lethbridge and Turin
+at: 0.71 0.47 0.96 0.52
+date: 1948-02-29
+clock: Mountain
+cols: 648 | 649
+kind 648,649 = Mixed train
+z900 | 0 Lethbridge {+ ♁} | 445p
+1250p | 32.6 Turin | z200p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 95] Red Deer and Rocky Mt. House
+at: 0.71 0.52 0.96 0.60
+date: 1948-02-29
+clock: Mountain
+cols: 613 | 614
+kind 613,614 = Mixed train
+b110p | 0 Red Deer {+ ‖ ♁} | 935
+220p | 19.8 Sylvan Lake {♁} | 820
+430p | 50.3 Alhambra | 600
+505p | 62.1 Rocky Mt. House {♁} | o530
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 96] Lloydminster and Hillmond
+at: 0.71 0.60 0.96 0.655
+date: 1948-02-29
+clock: Mountain
+cols: 451 | 452
+kind 451,452 = Mixed train
+i730 | 0 Lloydminster {♁} | 1245p
+915 | 25.3 Hillmond | i1030
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 97] Lloydminster and Paradise Valley
+at: 0.71 0.66 0.96 0.735
+date: 1948-02-29
+clock: Mountain
+cols: 448 | 447
+kind 448,447 = Mixed train
+z900 | 0 Lloydminster {♁} | 500p
+950 | 16.1 Epping | 400p
+1130 | 35.4 Paradise Valley | z130p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 98] Lacombe and Kerrobert
+at: 0.71 0.735 0.96 0.86
+date: 1948-02-29
+clock: Mountain
+cols: 530-618 | 529 617
+kind 617 = Mixed train
+note 530-618 = Printed 530-M618
+PM | ^ LVE.] (M.T.) [ARR. | AM .
+†150p | 0 Lacombe {+ ♁} | 945 .
+217p | 13.3 Clive {♁} | 905 .
+247p | 26.8 Alix {♁} | 839 .
+319p | 42.5 Erskine {♁} | 805 .
+334p | 49.8 Stettler {+ ♁} | 750 .
+353p | 57.6 Botha | 734 .
+410p | 64.8 Gadsby {♁} | 720 .
+458p | 85.2 Castor {♁} | 641 .
+†550p | 106.9 ar Coronation {♁} lv | †600 PM
+b740 | 106.9 lve Coronation arr | AM 615p
+835 | 122.4 Veteran {♁} | . 505p
+1005 | 139.0 Consort {♁} | . 335p
+1050 | 148.7 Monitor {♁} | . 250p
+115p | 180.1 Compeer {♁} | . 1225p
+b445p | 223.4 Kerrobert {♁} | . o915
+PM | ^ ARRIVE] [LEAVE | . AM
+
+[table 99] Calgary and Wimborne
+at: 0.71 0.86 0.96 0.89
+date: 1948-02-29
+clock: Mountain
+cols: 629 | 630
+kind 629,630 = Mixed train
+note 629,630 = AM and PM are printed beside the figures
+i720 | 0 lv Calgary {+ ‖ ‖ ♁} ar | 230p
+i1145 | 60.5 lve Acme {‖ ‖ ♁} arr | 935
+230p | 82.7 Torrington {♁} | 755
+300p | 89.7 ar Wimborne lv | k700
+
+[table 100] Wickett and Verlo
+at: 0.39 0.89 0.63 0.93
+date: 1948-02-29
+clock: Mountain
+cols: 673 | 674
+kind 673,674 = Mixed train
+note 673,674 = AM and PM are printed beside the figures
+q900 | Swift Current {+ ‖ ♁} | 455p
+1100 | 0 Wickett | 325p
+1245p | 24.5 arr Verlo lve | q145p
+
+[table 101] Hatton and Golden Prairie
+at: 0.71 0.89 0.96 0.915
+date: 1948-02-29
+clock: Mountain
+cols: 605 | 604
+kind 605,604 = Mixed train
+q150p | 0 Hatton {♁} | 410p
+240p | 17.2 Golden Prairie {♁} | q320p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[note] 102—Cassils and Scandia. 23.2 miles—Freight Service only.

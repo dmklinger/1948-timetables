@@ -1,0 +1,197 @@
+format: 2
+page: rail_1187
+printed: 1177
+kind: timetable, notes, map
+company: International Railway Company
+text: Buffalo-Niagara Falls Bus Service. The Honeymoon Line
+
+[signs]
+♮ = To Bell-Niagara Falls Plant.
+♯ = From Bell-Niagara Falls Plant.
+● = Express route.
+
+[note] Trustees: John W. Van Allen and Henry W. Keitzel, for International Railway Company, Debtor. General Offices—Walbridge Building, 43 Court Street, Buffalo, N.Y.
+[note] Buses leave foot of Main Street, Buffalo, passing through downtown business district. Delaware-River Road Route passes through Kenmore, Tonawanda and North Tonawanda. Boulevard Route serves University of Buffalo, Wurlitzer and Bell Aircraft plants. Both routes operate to I R C Terminal in Niagara Falls, in hotel and business district, and directly across Riverway from New York State Niagara Reservation. Distance—25 miles. FARE—60c. One way—85c. Round-trip.
+[note] Free transfers issued to local bus and car routes in Buffalo and Niagara Falls.
+[note] Direct connection at IRC's Niagara Falls Terminal, with buses to Old Fort Niagara. January 18, 1948. Eastern Standard time.
+[note] FREIGHT SERVICE. Rail freight service operated between North Tonawanda and Lockport. Interchange arrangements with Erie Railroad at North Tonawanda. Private sidings to majority of industries at Lockport. (Use Erie switching tariff.)
+[skipped] officers; map of IRC bus lines and freight line
+
+[table to-NF departures] TO NIAGARA FALLS, Buses leave Foot of Main St.
+at: 0.44 0.33 0.70 0.87
+date: 1948-01-18
+clock: Eastern Standard
+cols: Via_Delaware_River_Road Via_B-N_Falls_Blvd. Via_Delaware_River_Road@2 Via_B-N_Falls_Blvd.@2 Via_Delaware_River_Road@3 Via_B-N_Falls_Blvd.@3
+days: Week-days_except_Saturdays Week-days_except_Saturdays Saturdays Saturdays Sundays_and_Holidays Sundays_and_Holidays
+kind #1,#2,#3,#4,#5,#6 = Bus
+AM AM AM AM AM AM | ^
+540 . 540 . . . | lv Foot of Main St.
+600 . . . 600 . |
+615 . 610 . . . |
+630 645 630 . . . |
+655 . 655 645 . . |
+720 ♮720 720 . . . |
+. 745 . . 730 . |
+800 . 800 . . . |
+●840 830 ●840 830 830 . |
+900 . 900 . . 900 |
+930 . 930 . 930 . |
+1030 . 1000 . 1000 . |
+1130 1100 1030 . 1030 . |
+1200 . 1100 1115 1100 1115 |
+. . 1130 . 1130 . |
+. . 1200 . 1200 . |
+PM PM PM PM PM PM | ^
+1230p . . 1215p . 1215p |
+. 100p 1230p . 1230p . |
+130p . 100p . 100p . |
+200p . . . . . |
+. 215p 130p . 130p . |
+230p . 200p . 150p 215p |
+300p . . 215p 210p . |
+. 315p 230p . 230p . |
+330p . 300p . 300p 315p |
+345p . . 315p . . |
+400p . 330p . 330p . |
+. 405p 400p . 400p . |
+415p . 420p . . . |
+430p . 440p . 430p . |
+445p . 500p . 500p 515p |
+455p 505p . 515p . . |
+515p . 530p . 530p . |
+530p . 600p . 600p 615p |
+550p . . 605p . . |
+. 605p 630p . 630p . |
+625p . 700p . 700p . |
+700p . . . . . |
+. . . . 730p . |
+730p . 730p . . . |
+. 800p 800p 815p 800p 815p |
+830p . 830p . 830p . |
+900p . 900p . 900p . |
+930p . 930p . 930p . |
+1000p . 1000p . 1000p . |
+1030p . 1030p . 1030p . |
+. 1100p 1100p . 1100p 1130p |
+1130p . 1130p 1130p 1200p . |
+. ♮1200p 1200p . . . |
+AM . AM . AM . | ^
+1230 . 1230 . 1230 . |
+. . 130 . 130 . |
+
+[table to-Buffalo departures] TO BUFFALO, Buses leave IRC Terminal
+at: 0.70 0.33 0.94 0.87
+date: 1948-01-18
+clock: Eastern Standard
+cols: Via_River_Road_Del'w're Via_B-N_Falls_Blvd. Via_River_Road_Del'w're@2 Via_B-N_Falls_Blvd.@2 Via_River_Road_Del'w're@3 Via_B-N_Falls_Blvd.@3
+days: Week-days_except_Saturdays Week-days_except_Saturdays Saturdays Saturdays Sundays_and_Holidays Sundays_and_Holidays
+kind #1,#2,#3,#4,#5,#6 = Bus
+AM AM AM AM AM AM | ^
+550 . 550 . . . | lv IRC Terminal
+615 . . . 600 . |
+635 650 630 650 . . |
+710 . 710 . 730 . |
+740 725 740 725 . 830 |
+755 . 755 . 900 . |
+815 830 815 830 930 . |
+900 930 900 . 1000 . |
+1000 . 1000 930 . 1030 |
+1030 . 1030 . 1100 . |
+1100 1130 1100 . 1130 . |
+1200 . 1130 . 1200 . |
+. . 1200 . . . |
+PM PM PM PM PM PM | ^
+. 1230p 1230p . 1230p . |
+. . . 1245p . 1245p |
+100p . 100p . 100p . |
+130p . 130p . 130p . |
+. . . 145p . 145p |
+200p . 200p . 200p . |
+. 230p 230p . 230p . |
+300p . . . . . |
+330p . 300p . 300p . |
+345p . 330p . 330p . |
+400p . . 345p . 345p |
+415p . 400p . 400p . |
+. 435p 430p 425p 415p . |
+440p ♯445p . . . . |
+. . 445p . 430p . |
+. . 500p 500p 500p 445p |
+500p . 530p . 530p . |
+515p ♯510p . . . . |
+545p 530p 605p . 600p 645p |
+615p . 630p . 630p . |
+645p 630p . 645p . . |
+700p . 700p . 700p . |
+735p . 730p . 730p . |
+. . . . . 745p |
+800p . 800p . 800p . |
+830p . 830p . 830p . |
+900p . 900p . 900p . |
+930p . 930p . 930p . |
+. . . 945p . 950p |
+1000p . 1000p . 1000p . |
+1030p . 1030p . 1030p . |
+1100p . 1100p . 1100p . |
+. 1130p 1130p . 1130p . |
+1200p . 1200p . 1200p . |
+AM AM AM AM AM AM | ^
+1230 . 1230 . . 1240 |
+100 ♯110 . 100 100 . |
+. . 130 . . . |
+
+[table FtN departures] NIAGARA FALLS, LEWISTON, YOUNGSTOWN AND FORT NIAGARA BUS SERVICE. Leave IRC Terminal
+at: 0.10 0.70 0.27 0.91
+date: 1948-01-18
+clock: Eastern Standard
+cols: - - -
+days: Week-days Saturdays Sundays_and_Holidays
+kind #1,#2,#3 = Bus
+text: A M and P M are printed after each time
+550 550 . | lv IRC Terminal
+650 650 . |
+830 830 900 |
+---
+1015 1015 1100 |
+---
+1215p 1215p 1215p |
+200p 115p . |
+. . 215p |
+305p 230p . |
+345p 345p 415p |
+440p 440p . |
+530p 530p 515p |
+630p 630p 630p |
+815p 815p . |
+. . 815p |
+1000p 1000p 1000p |
+---
+1150p 1150p 1150p |
+
+[table FtN2 departures] NIAGARA FALLS, LEWISTON, YOUNGSTOWN AND FORT NIAGARA BUS SERVICE. Leave Fort Niagara
+at: 0.27 0.70 0.44 0.91
+date: 1948-01-18
+clock: Eastern Standard
+cols: - - -
+days: Week-days Saturdays Sundays_and_Holidays
+kind #1,#2,#3 = Bus
+text: A M and P M are printed after each time
+635 635 . | lv Fort Niagara
+740 740 . |
+915 915 1000 |
+---
+1105 1105 1200{Noon} |
+---
+105p 105p 110p |
+250p 205p . |
+. . 310p |
+350p 320p . |
+440p 440p 510p |
+530p 530p . |
+620p 620p 610p |
+720p 720p 720p |
+905p . . |
+. 905p 905p |
+1050p 1050p 1050p |
+---
+1235 1235 1235 |

@@ -1,0 +1,260 @@
+format: 2
+page: rail_1136
+printed: 1126
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+c = Tuesday and Saturday
+f = flag stop
+k = Saturday only
+x = stops to leave revenue passengers
+z = stops to leave revenue passengers from Chicago
+♮ = Stops at Canadian Pacific Station
+Ψ = Sunday and Thursday
+♯ = Monday and Friday
+√ = Time shown is for Ottawa, Bank Street Station; no checked baggage handled
+□ = Sunday arrives Detroit 8 25 a.m.
+● = No checked baggage handled
+◆ = CANADIAN NATIONAL-CANADIAN PACIFIC POOL TRAINS
+▲ = Restaurant or lunch counter
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+{rail-auto} = Rail-Auto Service available at this point
+
+[table 95] Port Huron-Chicago, Grand Trunk Railway System
+at: 0.13 0.13 0.54 0.56
+date: 1948-02-29
+clock: Eastern; Central west of Battle Creek
+company: Grand Trunk Railway System
+cols: 5 17 15 | 20 14 6
+name 5 = The La Salle
+name 17 = The Inter-City Limited
+name 15 = The International Limited
+name 20 = The Maple Leaf
+name 14 = The International Limited
+name 6 = The Inter-City Limited
+PM PM AM | ^ LVE.] (Eastern time.) [ARR. | PM AM AM
+*1120p *150p *230 | 0 Port Huron, Mich. {+ ▲ ♁} | *545p *405 *900
+- - - | 11.0 Goodells | - - 840
+- - - | 16.0 Emmett {♁} | - - 831
+- - - | 24.6 Capac {+ ♁} | - - 820
+1158p 228p - | 32.0 Imlay City {+ ♁} | f509p - 808
+1217 245p - | 43.9 Lapeer {+ ♁} | 453p - 748
+- - - | 54.7 Davison {+ ♁} | - - 728
+1250 312p 337 | 63.3 Flint {+ ♁ rail-auto} | 430p 240 715
+- - - | 71.9 Swartz Creek {♁} | - - 648
+*110 *332p - | 80.1 arr Durand {+ ♁} lve | *405p *215 *635
+---
+†425 *600p . | 172.8 arr Grand Rapids {+} lve | *105p AM †230
+†545 *715p . | 207.5 arr Muskegon {+} lve | *1205p . †1201
+---
+AM †1145 . | lve Bay City arr | †645p . AM
+. †1230p . | lve Saginaw {+} arr | †555p . .
+---
+PM PM . | ^ (Eastern time.) | PM AM AM
+*1115p *140p . | lve Detroit {+ ▲ ♁ rail-auto} arr | *550p †740 □810
+---
+*140 *340p - | 80.1 lve Durand {+ ▲ ♁} arr | *355p *208 *600
+- - - | 84.9 Bancroft {♁} | - - -
+- - - | 91.2 Morrice {♁} | - - -
+230 420p 435 | 112.5 Lansing {+ ♁ rail-auto} | 318p 130 520
+- - - | 124.7 Potterville {♁} | - - -
+256 443p - | 131.0 Charlotte {+ ♁} | 248p z103 443
+- - - | 139.1 Olivet | - - -
+- - - | 144.2 Bellevue | - - -
+330 515p 520 | 156.8 arr Battle Creek {+ ▲ ♁} lve | 218p 1235 405
+. . . | ^ (Central time.) | . . .
+240 425p 430 | 156.8 lve Battle Creek arr | 113p 1122p 250
+- - - | 168.4 Climax {♁} | - - -
+- - - | 173.3 Scotts {♁} | - - -
+- - - | 176.2 Pavilion {♁} | - - -
+315 455p - | 181.2 Vicksburg {+ ♁} | 1244p z1055p -
+- - - | 186.6 Schoolcraft {+ ♁} | - - -
+- 514p - | 197.6 Marcellus {+ ♁} | f1224p - -
+355 534p - | 210.5 Cassopolis {+ ♁} | 1208p x1027p 149
+- - - | 219.4 Edwardsburg, Mich. {♁} | - - -
+- - - | 229.4 Mishawaka, Ind. {♁} | - - -
+435 605p 555 | 233.5 South Bend {+ ♁} | 1140 1000p 115
+- - - | 249.1 Mill Creek {♁} | - - -
+- - - | 253.5 Stillwell {♁} | - - -
+- - - | 258.8 Kingsbury {♁} | - - -
+- - - | 262.6 Wellsboro {♁} | - - -
+- - - | 263.5 Union Mills {♁} | - - -
+- - - | 269.8 Haskells {♁} | - - -
+533 655p 645 | 277.9 Valparaiso, Ind. {+ ♁} | 1049 909p 1213
+- - - | 310.5 Harvey, Ill. {+ ♁} | - - -
+632 745p 734 | 323.4 Chicago Lawn {♁} | 959 819p -
+*700 *810p 800 | 333.7 Chicago, Ill. (C.T.) {+ ▲ ♁ rail-auto} (Dearborn Sta.) | *940 *800p *1100p
+AM PM AM | ^ ARR.] (Dearborn Sta.) [LVE. | AM PM PM
+
+[table 95a] Pavilion-Kalamazoo
+at: 0.13 0.565 0.54 0.59
+cols: - | -
+note #1,#2 = Operated for Freight Service only.
+. | 0 Pavilion, Mich. | .
+. | 11.4 Kalamazoo, Mich. | .
+
+[table 98] Beeton-Collingwood
+at: 0.55 0.125 0.96 0.40
+date: 1948-02-29
+clock: Eastern
+cols: 391 | 394
+kind 391,394 = mixed
+†725 | ^ (Eastern time.) lv Toronto, Ont. {▲ + rail-auto} ar | 730p
+†715 | lve Hamilton {▲ + rail-auto} arr | 820p
+---
+†1020 | 0 lve Beeton, Ont. {+ ♁} arr | 455p
+1045 | 6.6 Alliston {+ ♁} | 435p
+1059 | 11.1 Everett {♁} | 349p
+1118 | 17.1 Lisle {♁} | 327p
+1129 | 20.2 Glencairn {♁} | 311p
+1155 | 25.1 Creemore {+ ♁} | 244p
+1219p | 33.1 Duntroon {♁} | 212p
+1245p | 41.9 Collingwood, Ont. {+ ♁} | †145p
+. | ^ ARRIVE] [LEAVE | .
+
+[table 99] Palmerston-Kincardine
+at: 0.55 0.40 0.96 0.51
+date: 1948-02-29
+clock: Eastern
+cols: 177 331 | 176 332
+kind 331,332 = mixed
+PM AM | ^ LVE.] (East. time.) [ARR. | AM PM
+†910p †1115 | 0 Palmerston, Ont. {+ ♁} | 800 350p
+f920p f1128 | 5.6 Gowanstown {♁} | f746 f339p
+928p 1140 | 8.7 Listowel {+ ♁} | 740 333p
+938p 1154 | 14.7 Atwood {+ ♁} | 727 312p
+f945p f1204p | 18.7 Henfryn | f720 f258p
+f951p 1214p | 21.7 Ethel {+ ♁} | 714 252p
+1001p 1227p | 27.3 Brussels {+ ♁} | 703 239p
+f1014p 1241p | 34.2 Bluevale {+ ♁} | 650 224p
+1024p 1258p | 38.4 Wingham {+ ♁} | 640 214p
+f1034p f110p | 43.7 Whitechurch | 628 148p
+1046p 123p | 50.0 Lucknow {+ ♁} | 616 135p
+1101p 210p | 58.1 Ripley {+ ♁} | 601 1245p
+1120p 235p | 66.6 Kincardine, Ont. {+ ♁} | †545 †1225p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 100] Toronto-Lindsay-Bancroft-Haliburton
+at: 0.55 0.51 0.96 0.75
+date: 1948-02-29
+clock: Eastern
+cols: 393 391-324 389 | 388 323-390 392
+kind 391-324,389,388,323-390,392 = mixed
+note 393,392 = Last trip April 24.
+. AM AM | ^ LVE.] (E.T.) [ARR. | AM PM .
+. b905 a905 | Toronto {+ ♁ rail-auto} | 950 840p .
+---
+. AM AM | ^ LEAVE] [ARRIVE | AM PM .
+. b1150 a1150 | 0 Lindsay, Ont. {+ ♁} | 715 445p .
+. 1210p 1210p | 7.4 Cameron {△} | 653 415p .
+. 1240p 1240p | 14.0 Fenelon Falls {+ ♁} | 640 355p .
+. f1256p f1256p | 19.2 Fell | f626 f327p .
+. 115p 115p | 24.8 Burnt River {♁} | 616 306p .
+PM f125p f125p | 29.0 Watsons | f606 f257p PM
+b245p 140p 150p | 33.4 Kinmount {+ ♁} | 557 245p 100p
+250p 145p - | 35.7 arr Howland lve | - b215p 1250p
+---
+. 200p . | 0 lve Howland arr | . 100p .
+. 636p . | 50.9 York River | . 839 .
+. 645p . | 53.7 Bancroft {+ ♁} | . b830 .
+. PM . | ^ ARRIVE] [LEAVE | . AM .
+---
+320p . 225p | 42.8 Gelert {+ ♁} | 533 . 1230p
+420p . 330p | 55.5 Haliburton, Ont. {+ ♁} | a500 . b1145
+PM . PM | ^ ARRIVE] [LEAVE | AM . AM
+
+[table 103] Ottawa-Toronto Services. Via Smiths Falls, Peterboro, Brockville, Napanee.
+at: 0.13 0.60 0.66 0.90
+date: 1948-02-29
+clock: Eastern
+cols: 23 33 445 559-15 563-35 563-5 | 14-562 36-562 6-560 446 34 24
+note 23,33,559-15,6-560,34,24 = Pool train. See Note ◆
+note 445,446 = M (mixed train)
+kind 445,446 = mixed
+note 563-35 = Via Smiths Falls and Peterboro.
+note 563-5 = Via Smiths Falls and Brockville.
+note 14-562 = Via Brockville and Smiths Falls.
+note 36-562 = Via Peterboro and Smiths Falls.
+note #5,#6,#7,#8 = See Table 82 for service between Napanee and Toronto
+● . . . . . | ~ | . . . . . ●
+PM PM †PM PM AM AM | ^ (Eastern time.) (Union Station.) | PM PM PM AM AM AM
+‡1155p *1100p √700p *330p †920 †920 | 0 lv Ottawa, Ont. {+ ▲ rail-auto} ar | 535p 535p 1000p √600 720 †750
+. . f810p . . . | 19.9 Richmond {+ ♁} | . . . f450 . .
+---
+. . . 425p 1025 1025 | Carleton Place (C. P. Sta.) {+ ♁} | 435p 435p 916p . . .
+†205 1230 . 455p 100p 1055 | Smiths Falls {ditto CP station} {+ ♁} | 355p 355p 856p . 600 635
+225 1250 . . 116p . | Perth {ditto CP station} | . 320p . . 528 550
+. 455 . . 515p . | Peterboro {ditto CP station} | . 1140 . . 135 .
+---
+. . . 530p . 1145 | arr Brockville (Un. Sta.) lve | 255p . 810p . . .
+---
+. . 915p . . . | 42.4 Smiths Falls (C.N.Sta.) {+ ♁} | . . . 345 . .
+. . f945p . . . | 58.6 Portland {△} | . . . f315 . .
+. . 1000p . . . | 62.6 Forfar {+ ♁} | . . . f305 . .
+. . f1025p . . . | 69.8 Chaffey's Locks | . . . f245 . .
+. . 1100p . . . | 88.0 Sydenham {+ ♁} | . . . 210 . .
+. . f1115p . . . | 92.4 Harrowsmith {+ ♁} | . . . f155 . .
+. . 1145p . . . | 98.7 Yarker {+ ♁} | . . . 140 . .
+. . f1155p . . . | 102.6 Camden East | . . . f125 . .
+. . f1201 . . . | 105.1 Newburgh {+ ♁} | . . . f120 . .
+. . f1205 . . . | 107.0 Strathcona {+ ♁} | . . . f115 . .
+. . 1215 . . . | 111.7 arr Napanee {+ ♁} lve | . . . †105 . .
+---
+. . . 555p . 1215p | lv Brockville (Un. Sta.) {+} ar | 240p . 750p . . .
+. . . 647p . 125p | lv Kingston (C.N.Sta.) {+ rail-auto} ar | 132p . 659p . . .
+♮450 . ¶310 748p . 240p | lv Belleville (C.N.Sta.) {+} ar | 1215p . 558p ‡558p . ♮318
+740 647 . . 710p . | arr Leaside lve {CP station} | . 944 . . 1147p 1157p
+750 657 . . 720p . | arr Don {ditto CP station} lve | . 936 . . . .
+---
+†800 710 ¶630 945p 730p 525p | 246.7 Toronto, Ont. {+ ▲ ♁ rail-auto} (Union Sta.) | †915 †930 *400p ‡400p *1130p ‡1140p
+AM AM AM PM PM PM | ^ ARR.] (Union Sta.) [LVE. | AM AM PM PM PM PM
+
+[table 107] Valleyfield-Cantic
+at: 0.66 0.60 0.96 0.71
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Valleyfield | .
+. | 2.5 Cecile | .
+. | 10.0 St. Louis | .
+. | 15.0 Ayrness | .
+. | 20.2 Aubrey | .
+. | 25.7 Holton | .
+. | 30.3 Barrington | .
+. | 36.9 Henrysburg | .
+. | 40.4 Lacolle | .
+. | 41.8 Cantic | .
+
+[table 108] Cochrane-Hearst-Nakina
+at: 0.66 0.71 0.96 0.86
+date: 1948-02-29
+clock: Eastern
+cols: 11 149 | 12 150 422
+kind 421,422 = mixed
+note 149 rows Lowther to Nakina = Below the rule the column is M 421, a mixed train
+PM AM | ^ LVE.] (East. time.) [ARR. | AM PM .
+*800p †1005 | 0 Cochrane, Ont. {+ ♁} | 1035 510p .
+855p 1100 | 30.3 Smooth Rock {+ ♁} | 933 413p .
+931p 1136 | 49.7 Fauquier {+ ♁} | 856 336p .
+943p 1148 | 55.8 Moonbeam {+ ♁} | 845 325p .
+1010p 1215p | 69.4 Kapuskasing {+ ♁} | 820 †300p .
+1022p PM | 75.4 Valrita {+ ♁} | 808 PM .
+1051p . | 91.3 Opasatika {+ ♁} | 739 . .
+f1105p [M421] | 98.8 Lowther | f725 . .
+1126p . | 110.0 Mattice {+ ♁} | 704 . .
+1159p AM | 129.1 ar Hearst {+ ▲ ♁} lv | *630 . PM
+PM Ψ900 | 129.1 lve Hearst arr | AM . 615p
+. f102p | 205.1 Pagwa River {♁} | . . f230p
+. 450p | 273.2 Nakina, Ont. {+ ▲} | . . ♯1115
+. PM | ^ ARRIVE] [LEAVE | . . AM

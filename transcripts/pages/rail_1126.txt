@@ -1,0 +1,203 @@
+format: 2
+page: rail_1126
+printed: 1116
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+d = Sunday leaves 6 00 p.m.
+f = flag stop
+k = Saturday only
+n = stops Monday only for passengers to Jonquiere, Arvida and Chicoutimi
+y = stops to take passengers for beyond St. Johns—flag stop on Sunday only
+z = on Sunday arrives 11 59 p.m.
+: = Stops for sleeping car passengers to Riviere a Pierre and beyond
+♯ = Stops to take passengers for beyond St. Johns
+√ = Trains 211 and 212 will stop at any station between Riviere a Pierre and Chicoutimi for sleeping car passengers
+⊡ = Baggage will not be checked to or from Bridge Street Station
+● = Stops to take passengers for or leave from St. Albans and beyond
+◈ = Freight service only
+Ψ = Daily, except Sunday and Monday
+▲ = Restaurant or lunch counter
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] For Equipment of Trains, see pages 1107-1110.
+
+[table 50] Quebec-St. Raymond-Riviere a Pierre (Montreal-Riviere a Pierre)-Chambord-Dolbeau-Chicoutimi
+at: 0.12 0.12 0.65 0.47
+date: 1948-02-29
+clock: Eastern
+cols: 163 163-211 171 177 165 161 | 172 162 166 164 212-164 178
+note 163-211 rows Summit to Bilodeau = See Note √ (printed sideways)
+note 212-164 rows Van Bruyssels to Bilodeau = See Note √ (printed sideways)
+PM PM PM AM . AM | ^ (Eastern time.) LEAVE] [ARRIVE | AM PM . AM AM PM
+*1020p *1020p †525p §915 . b850 | 0 Quebec, Que. (Palais Sta.) {+ ♁} | 840 320p . 545 545 955p
+1026p 1026p 531p 921 . 856 | 0.5 Limoilou {♁} | 832 310p . 537 537 947p
+1041p 1041p 550p 941 . 917 | 8.4 Loretteville {+ ♁} | 816 246p . 521 521 928p
+1054p 1054p 605p 957 . 931 | 16.2 Valcartier {+ ♁} | 802 233p . 508 508 913p
+1104p 1104p 614p 1007 . 940 | 21.0 Ste. Catherine {+} | 752 223p . 458 458 902p
+f1117p f1117p f629p f1023 . f956 | 27.6 Lac Sergent | f734 f207p . f444 f444 f844p
+1132p 1132p 645p 1040 . 1010 | 34.2 St. Raymond {+ ♁} | †720 153p . 429 429 §830p
+f1142p f1142p PM AM . 1019 | 38.5 St. Leonard de Portneuf | AM 144p . f419 f419 PM
+f1149p f1149p . . . f1026 | 42.0 Allen's Mill {♁} | . f136p . f411 f411 .
+1220 1220 . . . 1101 | 56.3 ar Riviere a Pierre {+ ♁} lv | . 105p . 340 340 .
+---
+*PM *PM . . . . | ^ (Central Station.) | . . . AM AM .
+d700p d700p . . . . | 0 lve Montreal {+ ♁} arr | . . . 900 900 .
+z1220 z1220 . . . . | 146.6 arr Riviere a Pierre lve | . . . *330 *330 .
+---
+*130 *100 . . . b1101 | 56.3 lve Riviere a Pierre arr | . 105p . 235 310 .
+225 - . . . 1148 | 78.3 Linton {♁} | . 1213p . 145 - .
+340 300 . . . 101p | 111.7 arr Lac Edouard {+} lve | . 1105 . 1225 105 .
+350 310 . . . 110p | 111.7 lve Lac Edouard {♁} arr | . 1050 . 1215 100 .
+- - . . . f136p | 123.7 Summit | . f1026 . - :1217 .
+f434 - . . . 201p | 134.5 Van Bruyssels {+ ♁} | . 1005 . f1125p - .
+530 - . . . 255p | 159.4 Lac Bouchette {+ ♁} | . 916 . 1037p - .
+f541 - . . . f305p | 164.0 Bilodeau {+} | . f906 . f1026p - .
+605 515 . . . 330p | 176.0 arr Chambord {+ ♁} lve | . 840 . 1000p 1105p .
+---
+855 855 . . PM 1155p | 233.4 arr Dolbeau {+ ♁} lve | . a400 AM *715p *715p .
+*400 AM . . a115p b115p | 233.4 lve Dolbeau arr | . 1055 1055 1155p PM .
+---
+*620 *530 . . a340p b340p | 176.0 lve Chambord {+ ♁} arr | . 830 830 940p 1050p .
+633 - . . 353p 353p | 181.8 Desbiens {+ ♁} | . 817 817 925p :1039p .
+643 n547 . . 401p 401p | 185.4 Metabetchouan {+ ♁} | . 808 808 913p :1033p .
+656 - . . 414p 414p | 190.8 St. Gedeon {+ ♁} | . 755 755 900p - .
+712 - . . 429p 429p | 197.6 Hebertville {+ ♁} | . 738 738 845p 1013p .
+730 - . . 435p 435p | 199.4 Saguenay Power {♁} | . 730 730 840p - .
+- - . . f- f- | 213.4 La Ratiere | . f- f- - - .
+820 650 . . 513p 513p | 217.1 Jonquiere {+ ♁} | . 655 655 802p 940p .
+845 708 . . 525p 525p | 220.9 Arvida {+} | . 642 642 750p 930p .
+915 730 . . 550p 550p | 227.4 Chicoutimi, Que. {+ ♁} | . a620 b620 *725p *910p .
+AM AM . . PM PM | ^ ARRIVE] [LEAVE | . AM AM PM PM .
+
+[table 53] Montreal-Quebec-St. Anne de Beaupre-Murray Bay-La Malbaie
+at: 0.66 0.14 0.95 0.36
+date: 1948-02-29
+clock: Eastern
+cols: 354 | 353 357
+note 354,353,357 = Pool (printed above the number)
+AM | ^ LVE.] (Eastern time.) [ARR. | PM AM
+†945 | 0 Montreal (Windsor Sta.) {+ rail-auto} | 550p 715
+145p | 178.3 arr Quebec (Palais Sta.) lve | 200p 1155p
+---
+[176] | ^ | [175] [173]
+PM | ^ LEAVE] [ARRIVE | PM PM
+†300p | 0 Quebec (Palais Sta.) {+ ♁} | 1210p 1010p
+353p | Ste. Anne de Beaupre | 1115 915p
+415p | 25.1 St. Joachim {+ ♁} | 1055 855p
+f453p | 40.8 Sault au Cochon | f1013 f816p
+515p | 49.4 Petite Riviere {+ ♁} | 950 755p
+540p | 59.6 Baie St. Paul {+ ♁} | 927 732p
+600p | 67.8 Les Eboulements {+ ♁} | 906 711p
+630p | 80.2 St. Irenee {+ ♁} | 835 640p
+645p | 86.0 Pointe au Pic; Murray Bay {+ ♁} {one line of times} | 820 625p
+700p | 87.8 arr La Malbaie, Que. {+ ♁} lve | Ψ815 §620p
+PM | 92.1 Nairn's Falls, Que. {◈} | AM PM
+
+[table 54] Villeroy-Parisville
+at: 0.66 0.36 0.95 0.47
+date: 1948-02-29
+clock: Eastern
+cols: 255 | 256
+note 255,256 = M (mixed train)
+PM | ^ (Eastern time.) | AM
+†600p | lve Levis, Que. {+ ♁} arr | 915
+---
+†745p | 0 lve Villeroy, Que. {+ ♁} arr | 710
+840p | 10.3 Fortierville {+ ♁} | 615
+855p | 13.1 Parisville, Que. {+} | †600
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 51] Montreal (Central Station)-St. Johns (St. Jean)-Rouses Point
+at: 0.12 0.48 0.95 0.67
+date: 1948-02-29
+clock: Eastern
+cols: 52 20 608 606 332 64 | 51 21 605 607 65 307
+name 52 = The Mount Royal
+name 20 = The Washingtonian
+name 332 = The Ambassador
+name 64 = The Green Mountain Flyer
+name 51 = The Mount Royal
+name 21 = The Montrealer
+name 65 = The Green Mountain Flyer
+name 307 = The Ambassador
+note 608,606 rows St. Johns (St. Jean) to Rouses Point = To Waterloo. (printed sideways below St. Johns)
+note 605,607 rows St. Johns (St. Jean) to Rouses Point = From Waterloo. (printed sideways below St. Johns)
+PM PM PM AM AM AM | ^ (Eastern time.) (Central Station.) | AM AM AM PM PM PM
+*930p *840p †640p †1010 *920 *900 | 0 lve Montreal {+ ▲ ♁ rail-auto} arr | 805 900 940 555p 710p 930p
+- - 648p 1018 - - | 1.9 Bridge Street {+ ⊡} | - - - - - -
+951p ●858p 655p 1025 ●940 921 | 4.0 St. Lambert {+ ♁} | 743 ●838 920 535p 649p 912p
+- - f704p f1034 - y928 | 9.1 Brosseau {+ ♁} | - - f911 f526p f639p -
+- - f715p f1045 - ♯937 | 17.0 Lacadie {+ ♁} | - - f900 f515p f628p -
+1016p ●925p 725p 1055 1006 946 | 23.2 ar St. Johns (St. Jean) {+ ♁} lv | 715 810 850 505p 618p 846p
+---
+. . 735p 1105 . . | 23.9 Iberville {+ ♁} | . . †842 †457p . .
+. . PM AM . . | ^ ARRIVE] [LEAVE | . . AM PM . .
+---
+1016p ●925p . . 1006 946 | 23.2 lve St. Johns (St. Jean) arr | 715 810 . . 618p 846p
+- - . . - 955 | 29.7 Grande Ligne {+ ♁} | - - . . 607p -
+- - . . - - | 32.1 Girard | - - . . - -
+- - . . - 1003 | 35.8 St. Valentin {♁} | - - . . 557p -
+1042p 950p . . 1031 1012 | 40.3 Cantic, Que. {+ ♁} | 649 *744 . . 549p *819p
+1052p PM . . AM 1022 | 45.5 Rouses Point, N.Y. {+ ▲ ♁} | *635 AM . . *537p PM
+PM . . . . AM | ^ ARR.] (East. time.) [LVE. | AM . . . PM .
+
+[table 52] Richmond-Quebec
+at: 0.12 0.68 0.57 0.885
+date: 1948-02-29
+clock: Eastern
+cols: 48 46 44 50 42 | 41 43 45 47 49
+PM PM AM . . | ^ (Eastern time.) (Central Station.) | AM PM PM PM .
+§825p †625p †910 AM AM | lv Montreal {+ ▲ rail-auto} ar | 1055 610p 925p 920p PM
+---
+§1100p †920p †1110 §830 †630 | 0 lv Richmond, Que. {+ ▲ ♁} ar | 745 400p 640p 645p 1100p
+1121p 941p 1131 850 651 | 12.2 Danville {+ ♁} | 719 337p 615p 623p 1038p
+1130p 950p 1140 858 705 | 16.2 Kingsey {+ ♁} | 705 329p 604p 615p 1030p
+f- f- f- f- f- | 19.4 Tingwick | f- f- f- f- f-
+1144p 1004p 1154 912 719 | 24.2 Warwick {+ ♁} | 650 315p 548p 600p 1016p
+1201 1020p 1210p 927 732 | 32.1 Victoriaville {+ ♁} | 635 257p 530p 545p 1001p
+1216 1037p 1227p 943 748 | 41.0 Princeville {+ ♁} | 618 241p 512p 528p 945p
+1227 1050p 1238p 953 759 | 47.0 Plessisville {+ ♁} | 607 230p 500p 517p 935p
+1241 1107p 1253p 1007 815 | 55.2 Ste. Julie {+ ♁} | 553 215p 444p 503p 921p
+1250 1120p 103p 1017 825 | 59.7 Lyster {+ ♁} | †545 206p 435p §455p 913p
+AM PM 118p 1031 839 | 67.5 Dosquet {+ ♁} | AM 152p 421p PM 859p
+. . 135p 1047 855 | 75.8 St. Agapit {+ ♁} | . 135p 405p . 843p
+. . 200p 1108 920 | 87.4 Chaudiere {♁} | . 111p 341p . 822p
+. . 206p 1112 926 | 88.6 Charny {+ ♁} | . 106p 336p . 818p
+. . 214p 1120 934 | 91.9 Bridge | . 1255p 325p . 810p
+. . 219p 1125 939 | 93.9 Cap Rouge, Que. {♁} | . 1250p 320p . 805p
+. . 240p 1145 1000 | 102.8 arr Quebec {+} lve (Palais Station) | . †1230p †300p . §745p
+. . PM PM AM | ^ | . PM PM . PM
+
+[table 55] Chambord-St. Felicien-Dolbeau
+at: 0.58 0.68 0.95 0.83
+date: 1948-02-29
+clock: Eastern
+cols: 195 167 193 | 194 168 196
+PM AM AM | ^ LVE.] (E. T.) [ARR. | AM PM PM
+*950p †850 *635 | 0 Chambord, Que. {+ ♁} | 555 320p 920p
+f1003p f903 f648 | 6.6 Val Jalbert | f541 f302p f902p
+1014p 914 659 | 12.0 Roberval {+ ♁} | 530 249p 849p
+f1027p f927 f715 | 16.8 Pointe Bleue | f520 f238p f838p
+1041p 941 727 | 22.1 St. Prime {+ ♁} | 511 228p 828p
+1056p 956 742 | 29.5 St. Felicien {+ ♁} | 459 215p 815p
+f- f- f- | 33.1 Ticouape | f- f- f-
+1123p 1023 808 | 42.7 Normandin {+ ♁} | 432 147p 747p
+f- f- f- | 44.8 Rang Nord | f- f- f-
+f- f- f- | 45.9 Ruisseau Clair | f- f- f-
+1134p 1034 825 | 47.8 Albanel {+ ♁} | 420 135p 735p
+f- f- f- | 52.3 L'Afrique | f- f- f-
+1155p 1055 855 | 57.4 Dolbeau, Que. {+ ♁} | *400 †115p *715p
+PM AM AM | ^ ARRIVE] [LEAVE | AM PM PM

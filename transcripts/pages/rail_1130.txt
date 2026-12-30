@@ -1,0 +1,173 @@
+format: 2
+page: rail_1130
+printed: 1120
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System. Transcontinental Service
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+c = stops for passengers to North Bay and beyond
+d = stops for passengers to or from Ottawa, North Bay and beyond
+e = stops for passengers to St. Polycarpe and beyond
+f = flag stop
+g = stops for passengers from Levis and beyond or to Coteau and beyond
+h = stops on signal for revenue passengers
+i = Tuesday only
+j = stops for passengers from St. Polycarpe and beyond
+k = Saturday only
+l = daily, except Saturday and Sunday—on Saturday and Sunday leaves 5 35 p.m.
+o = stops Monday only
+p = stops for revenue passengers to or from Winnipeg and beyond
+q = stops on signal Thursday only
+r = stops for passengers to or from Winnipeg and beyond
+s = stops Sunday only
+t = Thursday and Saturday
+u = Thursday only
+v = Tuesday and Saturday
+x = Monday and Friday
+y = on Sunday arrives 6 55 p.m.
+z = Wednesday and Friday.
+Ψ = Daily, except Saturday and Sunday.
+♮ = Stops for revenue passengers to or from North Bay and beyond.
+■ = Stops on Monday, Wednesday and Friday.
+⁑ (printed like a colon) = Stops to leave passengers from west of Coteau.
+♯ = Stops on flag Tuesday only.
+□ = Stops for passengers to or from Ottawa and beyond.
+√ = Wednesday only.
+● = Stops to take passengers.
+▲ = Restaurant or lunch counter.
++ = Coupon stations
+♁ = Telegraph stations.
+M = Mixed train.
+
+[note] Rail-Auto Service available at this point.
+[note] CHATEAU LAURIER HOTEL, 1000 Guests. European Plan. Open all year. (printed in the table at Ottawa)
+[note] Note A—No. 1 will stop on signal at any station between Armstrong and Winnipeg for passengers from east of Capreol; between Winnipeg and Edmonton for revenue passengers from east or south of Winnipeg, and upon sufficient advance notice to nearest agent for revenue passengers to Jasper and west.
+[note] Note B—No. 2 will stop at any station, upon sufficient advance notice to nearest agent, between Jasper and Rivers for revenue passengers to east of Capreol, between Rivers and Winnipeg for passengers to east of Capreol; between Winnipeg and Armstrong on signal for passengers to east of Capreol; between Foleyet and Capreol for passengers from west of Winnipeg.
+[note] Note C—No. 3 will stop on signal at any station between Armstrong and Winnipeg for passengers from east of Nakima; between Winnipeg and Jasper for revenue passengers from east or south of Winnipeg.
+[note] Note D—No. 4 will stop at any station between Edmonton and Winnipeg for revenue passengers from Jasper and west, and upon sufficient advance notice to nearest agent for revenue passengers to east or south of Winnipeg; between Winnipeg and Armstrong on signal for passengers to east of Nakina; between Foleyet and Capreol for passengers from Winnipeg; between Capreol and Toronto for revenue passengers from Winnipeg and beyond.
+[note] Note ○—Bus transfer connections between Capreol and Sudbury for passengers traveling on trains Nos. 1 and 2 east of Capreol.
+
+[table 75] Montreal-Ottawa-North Bay-Toronto-Capreol-Winnipeg (Saskatoon-Edmonton-Jasper-Vancouver)
+at: 0.12 0.13 0.82 0.95
+date: 1948-02-29
+clock: Eastern to Armstrong; Central from Armstrong west
+text: Continued on following page.
+cols: 45 153 51 151 47 205 1 3 | 4 2 48 46 206 50 210 152
+kind 205 = M Mixed train
+kind 206,210 = M Mixed train
+name 1 rows Montreal to Winnipeg = The Continental Limited. (printed sideways)
+name 2 rows Montreal to Winnipeg = The Continental Limited. See Note D (printed sideways)
+note 1 rows Sioux Lookout to Winnipeg = See Note A
+note 3 rows Minaki to Winnipeg = See Note C
+note 2 rows Sioux Lookout to Minaki = See Note B
+PM PM PM PM AM . . . | ^ LVE.] (Central Sta.) [ARR. | . . AM AM . PM . PM
+§945p §650p Ψ430p k130p *930 . *820p{PM} . | 0 Montreal, Que. (E.T.) {+ ▲ rail-auto} | . 900{AM} 1100 1100 . 740p . 950p
+1009p □716p e456p e157p g956 . c841p{»} . | 9.4 Lachine {+} | . - ⁑1030 1030 . j710p . □923p
+- - □500p - - . - . | 11.8 Dorval {+} | . - - - . - . -
+1022p 728p 513p 210p 1010 . ♮854p{PM} . | 22.3 Ste. Anne de Bellevue {+ ♁} | . ♮819{AM} 1014 1013 . 656p . □908p
+f1027p - 517p - ●1015 . - . | 26.0 Vaudreuil (Dorion) {+ ♁} | . - ⁑1010 f1009 . - . 904p
+- 741p - - 1022 . - . | 30.7 Cedar-Cedres {+ ♁} | . - ⁑1003 - . - . 857p
+1042p 800p 533p 227p 1038 . - . | 39.4 arr. Coteau {+ ♁} lve. | . - 953 953 . 637p . 840p
+---
+1105p 900p . 245p 1100 . . . | 44.7 arr. Valleyfield {+ ♁} lve. | . . †930 §930 . l515p . §735p
+§1025p §735p Ψ515p k200p *930 . . . | 44.7 lve Valleyfield arr. | . . 1100 1100 . y720p . 900p
+---
+1045p 804p 539p 230p 1044 . - . | 39.4 lve. Coteau arr. | . - 950 950 . 633p . 837p
+- 811p 545p 236p 1050 . - . | 43.2 St. Polycarpe {+ ♁} | . - 942 f942 . 624p . -
+- f816p 549p 241p - . - . | 45.6 De Beaujeu {♁} | . - 937 f936 . - . -
+- 825p 558p 248p 1100 . - . | 50.4 Ste. Justine, Que. {+ ♁} | . - 929 f930 . 613p . -
+- 833p 606p 256p 1110 . - . | 54.9 Glen Robertson, Ont. {+ ♁} | . - 922 f925 . 606p . -
+1114p 846p 619p 308p 1122 . 938p . | 62.4 Alexandria {+ ♁} | . - 908 915 . 554p . 812p
+- f854p 630p 318p 1132 . - . | 69.0 Greenfield {+} | . - 855 f904 . 540p . -
+1128p 901p 640p 326p 1140 . - . | 73.7 Maxville {+ ♁} | . - 848 858 . 532p . -
+- 910p 650p 336p 1149 . - . | 79.7 Moose Creek {+ ♁} | . - 839 f850 . 523p . -
+1148p 919p 701p 346p 1159 . - . | 86.9 Casselman {+ ♁} | . - 828 841 . 512p . -
+- 929p 712p 356p 1209p . - . | 95.3 Limoges {+ ♁} | . - 816 f830 . 500p . -
+- 936p 720p 404p 1217p . - . | 100.1 Vars {+ ♁} | . - 809 f823 . 453p . -
+- f946p 731p 415p - . - . | 106.4 Carlsbad Springs {♁} | . - 800 f815 . - . -
+1230 1005p 750p 435p 1245p . 1045p{PM} . | 117.7 ar. Ottawa, Ont. (Un.Sta.) {+ ▲} lv. | . 635{AM} †745 §800 . *430p . §705p
+AM PM PM PM PM . . . | ^ (CHATEAU LAURIER HOTEL) | . . AM AM . PM . PM
+---
+. . . . . . . . | lve. Ottawa, Ont. {▲ rail-auto} arr. | . . . . . . . .
+. . . . . AM 1055p{PM} . | 117.7 (Union Station.) {+ ♁} | . 610{AM} . . PM . . .
+. . . . . u820 - . | 119.6 (Bank Street) | . - . . 340p . . .
+. . . . . f945 - . | 146.6 Woodlawn {♁} | . - . . f220p . . .
+. . . . . 1000 f1210{AM} . | 152.6 Fitzroy, Ont. {+ ♁} | . f509{»} . . 200p . . .
+. . . . . f1020 - . | 159.3 Pontiac, Que. | . - . . f125p . . .
+. . . . . f1030 - . | 164.6 Norway Bay | . - . . f110p . . .
+. . . . . 1055 f1237{»} . | 166.9 Bristol {+ ♁} | . f448{»} . . 105p . . .
+. . . . . 1145 f1258{»} . | 178.2 Portage du Fort, Que. {+ ♁} | . f432{»} . . 1225p . . .
+[209] . . . . 100p 128{»} . | 191.6 Beachburg, Ont. {+ ♁} | . 410{»} . . 1130 . . .
+[209] . . . . f125p - . | 198.8 Finchley | . - . . f1050 . . .
+AM . . . . 145p 148{AM} . | 205.8 Pembroke Junction | . 348{AM} . . 1030 . PM .
+z800 . . . . 200p . . | 207.2 Pembroke {+ rail-auto ♁} | . . . . k1000 . 510p .
+825 . . . . PM 200{AM} . | 205.8 Pembroke Junction | . 348{AM} . . AM . f445p .
+f850 . . [213] . . - . | 215.7 Alice | . - . [214] . . f415p .
+f1005 . . [213] . . - . | 242.2 Achray | . - . [214] . . f300p .
+1105 . . AM . . f348{»} . | 259.8 Lake Traverse {+ ♁} | . f227{»} . PM . . 210p .
+1205p . . v700 . . 445{»} . | 282.9 Brent {+ ♁} | . 150{»} . 530p . . z110p .
+PM . . f708 . . - . | 286.9 Government Park | . - . f515p . . AM .
+. . . f758 . . f517{»} . | 304.6 Kiosk {+ ♁} | . 1249{»} . f425p . . . .
+. . . f823 . . s538{»} . | 317.7 Fossmill | . o1223{»} . 320p . . . .
+. . . 850 . . d550{»} . | 325.6 Alderdale {♁} | . d1208{AM} . 250p . . . .
+. . . 950 . . 624{»} . | 344.3 arr. North Bay, Ont. {▲ ♁} lve. | . 1130p{PM} . 120p . . . .
+. . . 1000 . . 639{»} . | 344.3 lve. North Bay, Ont. {+} arr. | . 1120p{»} . 120p . . . .
+. . . f1030 . . - . | 359.0 Meadowside | . - . f1235p . . . .
+. . . 1150 . . 728{»} . | 376.6 Field {+ ♁} | . 1034p{»} . 1150 . . . .
+. . . f140p . . - . | 404.9 Crerar {♁} | . - . f1014 . . . .
+. . . f235p . . - . | 417.0 Skead | . - . f946 . . . .
+. . . 310p . . 850{AM} . | 427.7 arr. Capreol {▲ ♁} (Note ○) lve. | . 920p{PM} . x925 . . . .
+---
+. . . PM . [217] . PM | ^ LEAVE] [ARRIVE | AM . . AM [218] . . .
+. . . . . [217] . *1100p | 0 Toronto, Ont. {+ ▲ rail-auto ♁} | 710 . . . [218] . . .
+. . . . . AM . *755 | 276.1 arr. Capreol lve. | 1040p . . . PM . . .
+---
+. . . . . a930 910{AM} *815 | 427.7 lve. Capreol {+} arr. | 1020p 900p{PM} . . 400p . . .
+. . . . . 950 - - | 436.9 Milnet {♁} | - - . . 335p . . .
+. . . . . 1140 - - | 479.3 Ruel {♁} | - - . . 140p . . .
+. . . . . 1245p f1049{»} - | 492.0 Westree {+ ♁} | u834p - . . 105p . . .
+. . . . . f1255p - - | 496.3 Ostrom {♁} | - - . . f1220p . . .
+. . . . . 225p 1126{AM} 1031 | 514.3 Gogama, Ont. {+ ♁} | 759p 641p{»} . . 1130 . . .
+. . . . . f245p - - | 523.4 Bethnal {♁} | - - . . f943 . . .
+. . . . . 305p - - | 532.8 Stackpool {♁} | - - . . 925 . . .
+. . . . . 405p - - | 553.2 Tionaga {+ ♁} | - - . . 815 . . .
+. . . . . 535p 100p{PM} 1205p | 576.0 arr. Foleyet {+ ♁} lve. | 625p 510p{»} . . b730 . . .
+. . . . . PM 110p{»} 1215p | 576.0 lve. Foleyet arr. | 615p 500p{»} . . AM . . .
+---
+. . . . . . ♯205p{»} - | 610.9 Elsas {♁} | - ♯404p{»} . . . . . .
+. . . . . . 406p{»} 308p | 685.3 Oba {+ ♁} | 308p 200p{»} . . . . . .
+. . . . . . 525p{»} 430p | 723.8 Hornepayne {+ ▲ ♁} | 205p 1255p{PM} . . . . . .
+. . . . . . - - | 743.3 Nagogami River | - - . . . . . .
+. . . . . . 751p{»} 656p | 825.1 arr. Longlac {+ ▲ ♁} lve. | 1105 1004{AM} . . . . . .
+. . . . . [211] 850p{»} 755p | 855.4 arr. Nakina {+ ▲ ♁} lve. | 1015 915{»} . . [212] . . .
+. . . . . [211] q926p{»} - | 870.4 Cavell | - q838{»} . . [212] . . .
+. . . . . AM 1145p{»} 1050p | 967.6 arr. Armstrong {♁} (E.T.) lve. | 745 640{»} . . PM . . .
+. . . . . t715 1055p{PM} 1000p | 967.6 lve. Armstrong (C.T.) {+ ▲} arr. | 635 530{»} . . 430p . . .
+. . . [213] . 1230p h203{AM} - | 1083.5 Ghost River {♁} | h335 - . [214] 1020 . . .
+. . . [213] . 105p - f135 | 1100.1 Superior Junction {♁} | f310 - . [214] 920 . . .
+. . . AM . 120p 255{»} 150 | 1106.5 arr. Sioux Lookout {+ ♁} lve. | 255 150{»} . PM z855 . . .
+. . . a830 . PM 310{»} 210 | 1106.5 lve. Sioux Lookout {▲} arr. | 240 135{AM} . 310p AM . . .
+. . . 930 . . 335{AM} 240 | 1119.1 Hudson {+ ♁} | 210 110 . 228p . . . .
+. . . 230p . . 517 - | 1181.1 Quibell {+ ♁} | 1226 - . 1025 . . . .
+. . . 300p [215] . 532 - | 1190.0 McIntosh {♁} | 1211 - [216] 1000 . . . .
+. . . f435p [215] . r617 - | 1219.9 Farlane | r1126p - [216] f836 . . . .
+. . . 500p AM . 635 535 | 1229.6 arr. Redditt {+ ▲ ♁} lve. | 1110p 1015p PM b800 . . . .
+. . . PM b800 . 645 545 | 1229.6 lve. Redditt arr. | 1100p 1005p 435p AM . . . .
+. . . . 815 . - - | 1236.2 Ena | - - 414p . . . . .
+. . . . 840 . 708 610 | 1244.0 Minaki {+ ♁} | 1034p 939p{PM} 359p . . . . .
+. . . . 855 . p720{AM} - | 1250.2 Wade | p1024p - 315p . . . . .
+. . . . 925 . p736{»} - | 1259.7 Malachi, Ont. {♁} | p1010p - 235p . . . . .
+. . . . f1039 . - - | 1288.3 Indigo, Man. | - - f1232p . . . . .
+. . . . 200p . - - | 1351.4 Transcona {♁} | - - 915 . . . . .
+. . . . 230p . 1010{AM} 930 | 1358.5 arr. Winnipeg (C.T.) {+ ▲ rail-auto} lve. | *740p *645p{PM} a835 . . . . .
+. . . . PM . . AM | ^ (Continued on following page.) | PM . AM . . . . .
+[note] MISPRINT? Table 75, M 210 (Brent to Pembroke): the mark at Government Park is printed AM below bold times 1 10 to 5 10; surely PM, after M 209 arrives Brent 12 05 PM.
+[note] Table 75, No. 4 at Westree: the sign before the bold 8 34 is small and unclear in print, read as u.

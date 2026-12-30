@@ -1,0 +1,130 @@
+format: 2
+page: rail_1181
+printed: 1171
+kind: timetable
+company: Dominion Atlantic Railway (Canadian Pacific Railway Lines)
+text: "Land of Evangeline" Route
+text: Nova Scotia—New Brunswick—Prince Edward Island—Newfoundland. Total Mileage, 304.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+c = on Wednesday arrives 6 30 p.m.
+f = flag stop
+k = Saturday only
+▲ = Service suspended during winter season.
++ = Coupon stations
+♁ = Telegraph stations
+
+[note] Trains and steamers run on Atlantic Standard time.
+[note] Sleeping Cars on 99 and 100 between Yarmouth and Halifax. Passengers permitted to occupy sleeper up to one hour after arrival at destination.
+[note] Air-Conditioned Buffet Parlor Cars and Coaches on Trains 95 and 98 between Halifax and Yarmouth.
+[note] G. P. Carbrey, General Agent, Passenger Department, Room 506 Little Building, 80 Boylston St., Boston 16, Mass.
+[skipped] officers and agents; map of the Dominion Atlantic Railway and connections
+
+[table] Boston, Yarmouth, Digby, Saint John and Kentville
+at: 0.09 0.59 0.51 0.845
+date: 1947-09-29
+clock: Atlantic Standard
+cols: 100 98 | 95 99
+kind 98,95 rows Boston to Yarmouth = ship
+kind 98,95 rows Digby to Saint John = ship
+note 98,95 rows Boston to Yarmouth = Eastern S.S. Lines
+note 98,95 rows Digby to Saint John = C.P.S.S.
+= (Eastern S.S. Lines.)
+. ▲ | lve Boston arr | ▲ .
+. ▲ | arr Yarmouth lve | ▲ .
+---
+. . | ^ LEAVE] [ARRIVE | . .
+PM AM | ^ Evangeline Wharf | PM AM
+*730p †915 | 0 Yarmouth {+ ♁} | 450p 715
+837p 1012 | 29 Meteghan {+ ♁} | 353p 605
+f845p 1019 | 32 Saulnierville | 346p -
+916p 1047 | 45 Weymouth {+ ♁} | 318p 525
+1010p 1130 | 66 arr Digby {+ ♁} lve | 235p 425
+---
+. †345p | lve Digby (C.P.S.S.) arr | 1045 .
+. 630p | arr Saint John, N.B. (C.P.S.S. {ditto}) lve | †745 .
+---
+1025p 1201p | 66 lve Digby {+ ♁} arr | 210p 410
+- 1220p | 72 Bear River {♁} | 150p -
+- 1236p | 79 Clementsport {♁} | 135p -
+1140p 1255p | 86 Annapolis Royal {+ ♁} | 120p 310
+1215 122p | 100 Bridgetown {+ ♁} | 1252p 220
+- 131p | 105 Paradise {+ ♁} | 1241p -
+f1240 138p | 108 Lawrencetown {+ ♁} | 1235p f200
+1255 151p | 114 arr Middleton {+ ♁} lve | 1219p 145
+---
+. c510p | arr Bridgewater (C.N.) lve | †845 .
+---
+1255 151p | 114 lve Middleton {+ ♁} arr | 1219p 145
+- f201p | 118 Wilmot {♁} | f1210p -
+- 208p | 121 Kingston {+ ♁} | 1159 f125
+- 222p | 127 Aylesford {+ ♁} | 1145 f105
+155 232p | 133 Berwick {+ ♁} | 1133 1250
+225 258p | 145 Kentville {+ ♁} | †1105 *1215
+AM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table] Kentville, Windsor, Truro, Sydney and Halifax
+at: 0.52 0.59 0.94 0.82
+date: 1947-09-29
+clock: Atlantic Standard
+cols: 96 34-3 100 98-1 | 2-95 97 4-33 99
+AM AM AM PM | ^ LEAVE] [ARRIVE | AM PM PM PM
+†845 k600 *300 †310p | 145 Kentville {+ ♁} | 1050 625p 900p 1140p
+903 615 316 328p | 152 Wolfville {+ ♁} | 1032 607p 843p 1122p
+909 f621 - 334p | 155 Grand Pre {+ ♁} | 1025 559p f835p -
+929 640 f341 352p | 163 Hantsport {+ ♁} | 1008 539p 814p 1050p
+950 658 400 410p | 170 arr Windsor {+ ♁} lve | 950 520p 755p 1030p
+---
+. 705 . 430p | 170 lve Windsor arr | 925 . 748p .
+. 814 . 538p | 197 Kennetcook {+} | 814 . 645p .
+. 846 . 613p | 211 South Maitland {+ ♁} | 740 . 613p .
+. 930 . 700p | 229 arr Truro {+ ♁} lve | 700 . 530p .
+---
+. AM . †930p | lve Truro (Can. Nat.) arr | 530 . 430p .
+. . . 1050p | Stellarton | 348 . 258p .
+. . . 1107p | New Glasgow | †333 . k243p .
+. . . PM | ^ ARRIVE] [LEAVE | AM . PM .
+---
+. . . †930p | lve Truro (Can. Nat.) arr | †530 . 430p .
+. . . ¶115 | Antigonish | †150 . 110p .
+. . . 255 | Mulgrave | ‡1205 . 1130 .
+. . . 815 | North Sydney | ‡745p . 710 .
+. . . ¶900 | Sydney | ‡700p . k630 .
+. . . AM | ^ ARRIVE] [LEAVE | PM . AM .
+---
+1010 . 415 425p | 170 lve Windsor {+ ♁} arr | 935 505p . 1015p
+1140 . 530 540p | 202 Windsor Junc. {+ ♁} | 825 335p . 845p
+f1152 . - f552p | 207 Bedford {+ ♁} | f808 f312p . f825p
+1220p . 620 615p | 217 Halifax {+ ♁} | †745 †245p . *800p
+PM . AM PM | ^ ARRIVE] [LEAVE | AM PM . PM
+
+[table] Kentville-Kingsport
+at: 0.09 0.87 0.51 0.955
+date: 1947-12-15
+clock: Atlantic Standard
+cols: 13 11 | 12 14
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+†400p †1130 | 0 Kentville {+} | 830 200p
+416p 1146 | 5 Centreville {+} | 810 142p
+435p 1205p | 11 Canning {+} | 739 124p
+445p 1215p | 14 Kingsport {+} | †730 †115p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table] Centreville-Weston
+at: 0.52 0.83 0.94 0.91
+clock: Atlantic Standard
+cols: - | -
+note #1,#2 = No Regular Service
+. | 0 Kentville | .
+. | 5 Centreville | .
+. | 7 Billtown | .
+. | 10 Lakeville | .
+. | 12 Woodville | .
+. | 14 Grafton | .
+. | 17 Somerset | .
+. | 19 Weston | .

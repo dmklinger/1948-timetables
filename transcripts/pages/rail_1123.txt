@@ -1,0 +1,314 @@
+format: 2
+page: rail_1123
+printed: 1113
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+f = flag stop
+h = except Sunday and Thursday
+i = Tuesday only
+j = Tuesday and Thursday
+k = Saturday only
+n = connection made via Stellarton
+t = daily, except Saturday and Sunday
+v = stops for revenue passengers
+x = daily, except Sunday and Monday
+y = on Sunday arrives 7 15 p.m.
+z = Friday only
+♯ = Thursday only
+■ = Motor train; limited baggage accommodations
+Ψ = All sleeping car train; coach passengers arrive Moncton 2 00 p.m.
+: = Connection made via Stellarton, daily, except Sunday
+● = On Sunday leaves 11 10 a.m.
+♮ = Monday, Wednesday and Saturday
+þ = Monday, Wednesday, Friday and Saturday
+▲ = Restaurant or lunch counter
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+{rail-auto} = Rail-Auto Service available at this point
+Su_Th = Sunday, Thursday
+We_Sa = Wednesday, Saturday
+Tu_Fr = Tuesday, Friday
+Mo_Fr = Monday, Friday
+Mo_Th = Monday, Thursday
+
+[note] For Equipment of Trains, see pages 1107-1110.
+
+[table 5] Halifax-Saint John-Sydney
+at: 0.11 0.12 0.445 0.555
+date: 1948-02-29
+clock: Atlantic
+cols: 7 9 5 | 6 8 10
+PM PM AM | ^ LVE.] (Atl. time.) [ARR | PM AM AM
+*700p †530p †630 | 0 Halifax, N.S. {+ ▲ ♁ rail-auto} | 700p 845 1150
+*855p †805p †840 | 64.0 ar Truro {+ ♁ rail-auto} lv | †450p *630 †930
+---
+●1250p . t515p | 0 lv Saint John, N.B. {+} ar | x840 y535p †535p
+*430p . t1100p | 89.3 lv Moncton, N.B. {+ ♁} ar | †940p Ψ105p Ψ105p
+---
+*930p †830p †905 | 64.0 lv Truro, N.S. {+ ▲ ♁} ar | 430p *530 850
+v940p 840p f914 | 68.5 Valley {♁} | 418p - 837
+v948p f848p f922 | 72.6 Union {+} | f410p - f826
+v956p 856p 930 | 76.7 Riversdale {+ ♁} | 402p 453 818
+v1011p 911p 945 | 84.6 West River {+ ♁} | 340p f433 803
+v1027p f924p f959 | 92.3 Glengarry {♁} | f325p - f746
+v1039p 935p 1011 | 98.9 Hopewell {+ ♁} | 311p f401 729
+v1042p 937p f1014 | 100.3 Eureka | 308p f358 724
+v1043p f938p f1016 | 101.0 Ferrona Junc. {+ ♁} | f306p - 722
+1050p 945p 1025 | 104.7 ar Stellarton {+ ♁} lv | 258p 348 715
+*1107p †1000p 1040 | 106.8 ar New Glasgow {+ ♁} lv | 243p 333 700
+---
+:1150p †1150p n1201p | arr Pictou {+} lve | n150p AM †500
+PM †600 †900 | lve Pictou {♁} arr | 420p 715 1201p
+---
+*1125p †1010p †1050 | 106.8 lv New Glasgow {+ ♁} ar | 240p 328 640
+f1138p f1023p f1102 | 112.6 Woodburn {♁} | f227p - -
+f1159p f1041p 1120 | 120.3 Merigomish {+ ♁} | 211p f255 f604
+f1215 f1058p 1138 | 128.9 Avondale {+ ♁} | 155p f235 f545
+f1240 f1120p 1156 | 138.7 James River {♁} | 135p f210 f523
+115 1145p 1222p | 148.2 Antigonish {+ ♁} | 110p 150 500
+- †1155p f1235p | 153.3 South River {♁} | f1255p f130 f448
+f145 ¶1209 1250p | 160.3 Heatherton {+ ♁} | 1240p f116 f430
+f150 f1213 1255p | 162.6 Bayfield Road {♁} | 1234p - -
+f201 f1225 f106p | 168.2 Tracadie {♁} | f1223p - -
+f210 1232 115p | 170.3 Monastery {+ ♁} | 1218p f1255 f405
+f227 f1258 130p | 176.9 Harbor au Bouche {+ ♁} | 1202p f1241 f350
+255 125 200p | 186.4 Mulgrave {+ ♁} | 1130 1205 315
+420 230 300p | 186.8 Point Tupper {+ ♁} | 1030 1100p 135
+f437 f247 318p | 193.7 MacIntyre Lake {+ ♁} | 1010 1040p f115
+f452 f303 332p | 200.3 West Bay Road {+ ♁} | 955 f1025p f100
+f510 f317 345p | 207.6 River Denys {+ ♁} | 942 f1010p f1243
+530 f337 404p | 215.6 Orangedale {+ ♁} | 921 951p †1226
+f607 f415 439p | 231.9 Iona {+ ♁} | 841 f919p ‡1154p
+f612 f420 444p | 232.5 Grand Narrows {+ ♁} | 835 f914p f1149p
+f629 f440 f501p | 241.2 Shenacadie | f817 f857p f1132p
+f650 f500 519p | 249.9 Boisdale {+ ♁} | 801 f840p f1115p
+f724 f535 553p | 266.4 Little Bras d'Or {+ ♁} | 729 f806p f1043p
+740 545 605p | 270.5 Sydney Mines {+ ♁} | 718 755p 1035p
+815 620 620p | 273.2 North Sydney, N.S. {+ ♁} | 710 745p 1025p
+---
+= See Schedule below. St. John's, N.F. ARR.] (Newfld. Ry.) [LVE. See Schedule below.
+---
+- f630 f630p | 278.0 Leitches Creek {+ ♁} | f655 f725p f955p
+*900 ¶715 700p | 288.3 Sydney, N.S. {+ ♁} | †630 *700p ‡930p
+AM AM PM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 9] Halifax-Yarmouth-Boston
+at: 0.445 0.12 0.815 0.47
+date: 1948-02-29
+clock: Atlantic; Eastern at Boston
+cols: 283 87 | 88 284
+note 283 = M (mixed train)
+note 284 = M (mixed train)
+PM AM | ^ (Atlantic time.) | PM AM
+†345p †730 | 0 lv Halifax, N.S. {+ ▲ rail-auto} ar | 545p 1115
+410p 740 | 4.3 Southwestern Junc. | 532p 1100
+452p 815 | 21.4 French Village {+ ♁} | f452p 1024
+f513p f832 | 30.0 Ingramport {♁} | f434p f1006
+531p 844 | 36.4 Hubbard {+ ♁} | 422p 953
+613p 920 | 52.6 Chester {+ ♁} | 344p 920
+626p 932 | 58.1 Chester Basin {+ ♁} | 331p 900
+700p 1005 | 71.1 arr Mahone Bay lve | 300p 830
+---
+730p 1035 | 77.7 ar Lunenburg {+ ♁} lv | †225p †800
+†625p †935 | lve Lunenburg arr | 335p 905
+---
+700p 1005 | 71.1 lve Mahone Bay {♁} arr | 300p 830
+f705p f1011 | 72.6 Blockhouse | f253p f821
+f712p f1020 | 76.2 Maitland | f245p f814
+725p 1035 | 82.3 arr Bridgewater {♁} lve | 230p 800
+755p 1050 | 82.3 lve Bridgewater {+ ▲} arr | 215p 735
+f825p f1117 | 93.7 Italy Cross | f152p f703
+850p 1143 | 104.9 Medway {+ ♁} | 129p 635
+915p 1201p | 113.4 arr Liverpool {+ ♁} lve | 110p †615
+PM 1210p | 113.4 lve Liverpool arr | 105p AM
+. 1240p | 125.8 Port Mouton {+ ♁} | 1240p .
+. 128p | 148.6 arr Lockeport {+ ♁} lve | 1152 .
+. 143p | 148.6 lve Lockeport {▲} arr | 1137 .
+. 218p | 164.4 Shelburne {+ ♁} | 1055 .
+. 316p | 189.4 Port Clyde {+ ♁} | 956 .
+. 331p | 196.7 Barrington {+ ♁} | 938 .
+. 345p | 200.1 Barrington Passage {+ ♁} | 930 .
+. 436p | 222.0 Pubnico {+ ♁} | 844 .
+. f458p | 231.1 Argyle | f824 .
+. f511p | 236.5 Belleville | f815 .
+. 520p | 239.4 Tusket {+ ♁} | 808 .
+. 545p | 250.0 ar Yarmouth, N.S. {+ ♁} lv | †745 .
+. PM | arr Lovitt Street lve | AM .
+---
+= (Eastern S.S. Lines)
+. . | lv Yarmouth (A. T.) ar | . .
+. . | Boston (E. T.) | . .
+. . | ^ ARRIVE] [LEAVE | . .
+
+[table 10] Moncton-Buctouche
+at: 0.82 0.12 0.955 0.38
+date: 1948-02-29
+clock: Atlantic
+cols: 204 | 203
+note 204 = M (mixed train)
+note 203 = M (mixed train)
+PM | ^ LEAVE] (Atl. time.) [ARRIVE | AM
+þ400p | 0 Moncton, N.B. {+ ♁} | 950
+405p | 2.0 Humphrey {+ ♁} | 945
+525p | 19.4 Notre Dame {+} | 825
+545p | 24.0 St. Anthony | 805
+620p | 32.4 Buctouche, N.B. {+ ♁} | þ730
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 11] Windsor Junction-Dartmouth
+at: 0.82 0.38 0.955 0.66
+date: 1948-02-29
+clock: Atlantic
+cols: 385 381 247 386 | 378 248 382
+note 385,381,386,378,382 = ■ (printed above the train number)
+note 247 = M (mixed train)
+note 248 = M (mixed train)
+PM PM AM AM | ^ LEAVE] (Atlantic time.) [ARRIVE | AM PM PM
+k1145p †705p †1130 †625 | 0 Windsor Jn., N.S. {+ ♁} | 640 650p 725p
+1150p 710p f1140 630 | 2.0 Waverley {♁} | †635 f640p †720p
+PM PM f1148 AM | 9.9 Burnside | AM f- PM
+. . 1220p . | 12.4 Dartmouth, N.S. {+ ♁} | . †600p .
+. . PM . | ^ ARRIVE] [LEAVE | . PM .
+
+[table 12] Moncton-Point du Chene
+at: 0.45 0.47 0.82 0.56
+date: 1948-02-29
+clock: Atlantic
+cols: 78 292 276 | 77 279 289
+PM PM AM | ^ LVE.] (Atl. time) [ARR. | AM PM PM
+†525p k110p †1035 | 0 Moncton, N.B. {+ ♁} | 745 1230p 315p
+530p 115p 1040 | 2.0 Humphrey {+} | 737 f1225p f310p
+545p 125p 1050 | 7.0 Painsec Junction {♁} | 723 1212p 257p
+600p 135p 1103 | 12.8 Scoudouc | 710 1159 244p
+614p 147p 1115 | 16.6 Shediac {+ ♁} | 700 1149 234p
+620p 200p 1120 | 18.6 Point du Chene, N.B. {♁} | †655 †1145 k230p
+PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM
+
+[table 13] Campbellton-Dalhousie
+at: 0.40 0.56 0.82 0.65
+date: 1948-02-29
+clock: Atlantic
+cols: 228 226 222 224 | 221 223 227 225
+. PM AM AM | ^ LVE.] (Atl. time.) [ARR. | . PM PM PM
+PM †215p †1105 †555 | 0 Campbellton {+ ▲ ♁} | AM 135p 725p 915p
+---
+†715p †240p †1130 †650 | 8.9 Dalhousie Junc. {+ ♁} | 1050 110p 650p 850p
+f- f- f- f- | 11.5 Summit | f- f- f- f-
+f- f- f- f- | 12.8 McNeish | f- f- f- f-
+735p 300p 1150 710 | 15.1 Dalhousie, N.B. (A.T.) {+ ♁} | †1030 †1245p †605p †820p
+PM PM AM AM | ^ ARRIVE] [LEAVE | AM PM PM PM
+
+[table 7] Dartmouth-Upper Musquodoboit
+at: 0.11 0.555 0.39 0.66
+date: 1948-02-29
+clock: Atlantic
+cols: 232 230 | 231 229
+note 232,230,231,229 = M (mixed train)
+PM PM | ^ LVE.] (Atl. time.) [ARR. | AM AM
+k450p j300p | 0 Dartmouth, N.S. {+ ♁} | 925 1030
+f500p f310p | 2.6 Imperoyal {+ ♁} | 914 f1012
+629p 508p | 35.0 Musquodoboit Harbour {+ ♁} | 742 808
+726p 620p | 56.8 Musquodoboit {+ ♁} | 647 655
+800p 710p | 69.3 Upper Musquodoboit, N.S. {+ ♁} | k615 j615
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 8] Inverness-Point Tupper
+at: 0.11 0.67 0.39 0.77
+date: 1948-02-29
+clock: Atlantic
+cols: 158 156 | 155 157
+note 158 = M (mixed train)
+note 155 = M (mixed train)
+AM AM | ^ (Atlantic time.) | PM PM
+b930 †640 | 0 lv Inverness, N.S. {+ ♁} ar | 345p 630p
+- 655 | 4.2 Strathlorne | - 615p
+- 730 | 16.4 Mabou {+ ♁} | - 535p
+- 803 | 28.3 Port Hood {+ ♁} | - 500p
+- 825 | 37.5 Judique {+ ♁} | - 430p
+130p 925 | 56.1 Port Hastings {+ ♁} | 1205p 337p
+150p 943 | 59.5 Port Hawkesbury {+ ♁} | 1145 325p
+205p 955 | 61.6 Point Tupper, N.S. {+ ♁} | a1120 †315p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 8a] Point Tupper-St. Peters
+at: 0.11 0.77 0.39 0.83
+date: 1948-02-29
+clock: Atlantic
+cols: 222 | 221
+note 222 = M (mixed train)
+note 221 = M (mixed train)
+b325p{PM} | 0 Point Tupper, N.S. {+ ♁} | 950{AM}
+455p{»} | 16.9 Louisdale | 835{»}
+600p{PM} | 28.9 ar St. Peters, N.S. {+ ♁} lv | a745{AM}
+
+[table 14] Salisbury-Albert
+at: 0.40 0.65 0.69 0.76
+date: 1948-02-29
+clock: Atlantic
+cols: 258-262 256 | 255 257
+note 258-262,256,255,257 = M (mixed train)
+PM AM | ^ (Atlantic time.) | PM .
+♮1220p ♯840 | lve Moncton, N.B. {+ ♁} arr | 735p .
+h155p 1020 | 0 lve Salisbury, N.B. {+ ♁} ar | 640p .
+h320p 1145 | 24.3 arr Hillsboro {♁} lve | †510p PM
+PM 1235p | 24.3 lve Hillsboro arr | PM 420p
+. f200p | 44.0 Riverside | . f304p
+. 205p | 44.7 Albert, N.B. {♁} | . ♯300p
+. PM | ^ ARRIVE] [LEAVE | . PM
+
+[table 15] Elgin-Moncton
+at: 0.69 0.65 0.96 0.73
+date: 1948-02-29
+clock: Atlantic
+cols: 253-14 | 254
+note 253-14 = M (mixed train)
+note 254 = M (mixed train)
+AM | ^ LVE.] (Atl. time.) [ARR. | AM
+i1145 | 0 Elgin {+} | 1125
+1235p | 13.9 arr Petitcodiac {+} lve | 1040
+135p | 23.5 Salisbury {+} | 920
+335p | 36.9 Moncton {+} | i840
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 15a] Havelock-Moncton
+at: 0.69 0.73 0.96 0.815
+date: 1948-02-29
+clock: Atlantic
+cols: 260-14 | 259
+note 260-14 = M (mixed train)
+note 259 = M (mixed train)
+. | ^ LVE.] (Atl. time) [ARR. | AM
+z1145 | 0 Havelock | 1125
+1235p | 12.3 arr Petitcodiac {+} lve | 1040
+135p | 21.9 Salisbury {+} | 930
+335p | 35.3 arr Moncton {+} lve | z840
+
+[table NFR] Newfoundland Ry.: North Sydney-Port aux Basques-St. John's, Nfld.
+at: 0.40 0.81 0.96 0.90
+date: 1948-02-29
+clock: Atlantic at North Sydney; Newfoundland from Port aux Basques
+company: Newfoundland Railway
+cols: North_Sydney | St._John's
+note North_Sydney = From North Sydney
+note St._John's = From St. John's
+Su_Th | ^ LVE.] (Steamer) [ARR. | We_Sa
+900 | North Sydney {Atlantic Time} | 600
+500p | Port aux Basques {Newf'l'd Time} | 900p
+Su_Th | ^ ARRIVE] [LEAVE | Tu_Fr
+---
+Su_Th | ^ LVE.] (Nfld. Ry.) ARR. | Tu_Fr
+700p | Port aux Basques {Newf'l'd Time} | 800p
+1000p | St. John's, Nfld. {Newf'l'd Time} | 500p
+Mo_Fr | ^ ARRIVE] [LEAVE | Mo_Th
+= TIME—Noon Atlantic time is 12 30 p.m. Newfoundland time.

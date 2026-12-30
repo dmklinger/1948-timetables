@@ -1,0 +1,224 @@
+format: 2
+page: rail_1133
+printed: 1123
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+a = Monday, Wednesday and Friday.
+b = Tuesday, Thursday and Saturday.
+e = Stops to take passengers for stations beyond Suspension Bridge.
+f = Flag stop.
+g = Tuesday and Friday.
+i = Wednesday, Thursday and Saturday.
+k = Saturday only.
+t = Wednesday and Saturday.
+v = Windsor Station time.
+x = Stops for passengers from London and beyond.
+y = Through train does not operate via Buffalo; connection made at Depew Junction.
+z = Sunday, Tuesday and Thursday.
+♮ = Stops to leave passengers from New York and beyond.
+Ψ = Tuesday, Thursday and Friday.
+□ = Daily, except Saturday and Sunday.
+▲ = Restaurant or lunch counter.
+△ = Non-agency stations.
++ = Coupon stations.
+♁ = Telegraph stations.
+M = Mixed train.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[note] For Equipment of Trains, see pages 1107-1110.
+
+[table 79] Montreal-Toronto-Hamilton-Niagara Falls-Buffalo
+at: 0.11 0.13 0.74 0.46
+date: 1948-03
+clock: Eastern
+reads: down
+cols: | 77 101 17 73 85 83 183 79 5 81 89 15 187 9 -
+name 89 rows Mimico to Bayview = The Maple Leaf. (printed sideways across these rows)
+name 17 rows Hamilton to Jordan = The Inter-City Limited. (printed sideways; the column has no times here)
+name 15 rows Hamilton to Niagara Falls, Ont. = The International Limited. (printed sideways; the column has no times here)
+| lv Montreal, Que. (E. T.) {+ rail-auto} | PM PM PM . . . . . AM AM AM . . . .
+| Central Station | ‡855p *1100p *1100p . . . . . *915 □915 *915 PM PM PM .
+| Windsor Station | . . . . . . . . . . . *330p k330p *330p .
+---
+| (Union Station) LEAVE | AM AM AM PM PM PM PM PM PM PM PM PM PM PM .
+| 0 Toronto, Ont. {+ ▲ ♁ rail-auto} | †710 *800 *830 k115p k125p †135p §135p †520p *600p □620p *730p *1000p k1145p *1159p .
+| 3.5 Sunnyside {♁} | 721 811 841 125p 134p 145p 144p 529p 611p 629p 741p 1011p k1156p 1210 .
+| 6.8 Mimico {+ ♁} | 727 - - - 140p 152p - 535p - 635p - - - - .
+| 11.1 Lakeview | - - - - f147p - - 543p - f642p - - - - .
+| 12.8 Port Credit {+ ♁} | 735 - - - 152p 202p 159p 548p - 647p - - - 1222 .
+| 15.0 Lorne Park {△} | 739 - - - 156p - - 552p - 651p - - - - .
+| 16.1 Clarkson's {+ ♁} | 743 - - - 200p 209p f205p 555p - 655p - - - - .
+| 21.4 Oakville {+ ♁} | 753 832 - - 210p 220p 215p 607p 631p 705p e801p - - 1236 .
+| 25.6 Bronte {♁} | 759 - - - 219p 228p f222p 615p - f714p - - - - .
+| 32.0 Burlington {+ ♁} | 811 846 - - 230p 240p 231p 625p - 725p - - - - .
+| 34.9 Aldershot {♁} | 816 - - - - - - 629p - f730p - - - - .
+| Bayview | - - - - - - - - - - - - - - .
+| 39.3 ar Hamilton (James St.) {+ ♁} | 830 900 925 210p 245p 257p 245p 640p 655p 740p 825p 1055p §1240 101 .
+---
+| (Eastern time.) | AM [102] AM PM PM [86] [186] PM PM PM [90] PM [184] AM [84]
+| (James St. Sta.) LEAVE | . AM . . . PM PM . . . PM . AM . AM
+| 39.3 Hamilton {▲ rail-auto} | . *915 . . . †310p §255p . . . *835p . §1250 . †310
+| 45.4 Stoney Creek {+} | . - . . . 321p 306p . . . - . f100 . -
+| 50.8 Winona {+ ♁} | . 933 . . . 328p f313p . . . - . f105 . -
+| 55.5 Grimsby {+ ♁} | . 942 . . . 338p 323p . . . 856p . 112 . -
+| 57.3 Grimsby Beach | . - . . . 341p f326p . . . - . - . -
+| 59.7 Beamsville {+ ♁} | . 951 . . . 346p 331p . . . - . f117 . -
+| 64.1 Vineland {+ ♁} | . - . . . 352p f337p . . . - . f123 . -
+| 65.5 Jordan {+ ♁} | . f1001 . . . 355p 340p . . . - . f125 . -
+| 71.2 arr St. Catharines {+ ♁} | . 1008 . . . 405p 352p . . . 918p . 133 . 350
+| 73.5 arr Merritton {+ ♁} | . 1021 . . . 416p 400p . . . 923p . f140 . 355
+| 82.4 arr Niagara Falls, Ont. {+} | . 1046 . . . 433p 418p . . . 940p . 200 . 425
+| 83.0 arr Suspension Bridge, N.Y. {+ ♁} | . 1105 . . . 445p 435p . . . 950p . AM . AM
+---
+| 84.8 arr Niagara Falls (L. V.) | . . . . . . . . . . 1010p . . . .
+| 118.1 arr Buffalo (Lehigh Valley) | . . . . . . . . . . 1125p . . . .
+---
+| Niagara Falls, N.Y. (N.Y.C.) | . 1201p . . . 550p 550p . . . PM . . . .
+| Buffalo (N. Y. Cent.) | . 100p . . . 700p 700p . . . . . . . .
+| (Central Term.) ARRIVE | . PM . . . PM PM . . . . . . . .
+
+[table 79] Buffalo-Niagara Falls-Hamilton-Toronto-Montreal
+at: 0.11 0.46 0.66 0.78
+date: 1948-03
+clock: Eastern
+reads: down
+cols: | - - - 93 - 95 91 - 107 -
+name 14 = The International Limited. (printed sideways beside the column)
+name 93 rows Suspension Bridge to Toronto = The Maple Leaf. (printed sideways beside the column)
+name 95 = The Inter-City Limited. (printed sideways beside the column)
+| (Cent. Term.) LEAVE | . . . . . AM PM . PM .
+| Buffalo (N. Y. C.) | . . . . . *850 *235p . *530p .
+| Niag. Falls, N.Y. (N.Y.C.) | . . . *AM . *956 *341p . *628p .
+---
+| lve Buffalo (L. V.) | . . . y450 . . . . . .
+| Niagara Falls (L. V.) | . . . 611 . . . . . .
+---
+| lve Suspension Bridge | . . . *630 . *1245p *430p . *650p .
+| Niagara Falls | . . . 645 . 100p 445p . 700p .
+| Merritton | . . . 700 . 115p 503p . 718p .
+| St. Catharines | . . . 709 . 124p 517p . 728p .
+| Jordan | . . . 717 . - 527p . 738p .
+| Vineland | . . . - . - 534p . 742p .
+| Beamsville | . . . f724 . - 542p . 750p .
+| Grimsby Beach | . . . - . - f546p . - .
+| Grimsby | . . . 730 . 145p 553p . 801p .
+| Winona | . . . f737 . - f603p . 810p .
+| Stoney Creek | . . . - . - f614p . - .
+| ar Hamilton (James St.) {▲} | . . . 755 . 210p 630p . 830p .
+---
+| STATIONS | [74] [76] [14] [94] [80] [6] [92] [18] [108] [16]
+| LEAVE | AM AM AM AM AM PM PM PM PM PM
+| Hamilton (James St. Sta.) {▲} | †615 †705 *752 *800 †943 *227p *640p *702p *840p *945p
+| Aldershot | f624 f714 - - - - f649p - - -
+| Burlington | 629 719 - - 958 - 655p 717p f854p -
+| Bronte | 638 f727 - - - - - - - -
+| Oakville | 647 740 - f821 1013 250p 710p 731p f906p x1006p
+| Clarkson's | 655 748 - - 1020 - - - - -
+| Lorne Park | 658 751 - - - - - - - -
+| Port Credit | 703 756 - ♮831 1025 - 725p 745p - -
+| Lakeview | 707 759 - - - - - - - -
+| Mimico | 718 812 - - - - - - - -
+| Sunnyside | 724 819 839 844 1039 314p 739p 759p 929p 1029p
+| Toronto (Union Sta.) {▲} | 735 830 850 855 1050 325p 750p 810p 940p 1040p
+| ARRIVE | AM AM AM AM AM PM PM PM PM PM
+---
+| Central Station | 545p 545p 545p 545p . v1015p 630 630 730 730
+| arr Montreal | PM PM PM PM . PM AM AM AM AM
+
+[table 79a] Victoriaville-Des Ormeaux-Trois Rivieres
+at: 0.67 0.56 0.96 0.69
+date: 1948-02-29
+clock: Eastern
+cols: 137 | 138
+PM | ^ LVE.] (East. time.) [ARR. | PM
+†315p | 0 Victoriaville, Que. {+ ♁} | 120p
+400p | 16.3 Aston Junction {+ ♁} | 1238p
+403p | 17.8 Aston | 1234p
+434p | 30.5 St. Gregoire {+} | 1201p
+447p | 35.3 Des Ormeaux, Que. {+ ♁} | 1150
+450p | 35.7 arr Ferry Wharf lve | †1135
+---
+545p | 37.1 Trois Rivieres (Ferry) {+} | †1100
+PM | arr (Three Rivers) lve | AM
+
+[table 81] Picton-Trenton-Belleville
+at: 0.67 0.70 0.96 0.83
+date: 1948-02-29
+clock: Eastern
+cols: 353-354 | 351-352
+kind 353-354,351-352 = mixed
+M | ^ (Eastern time.) | M
+a130p | 0 lve Picton, Ont. {+ ♁} arr | 1150
+150p | 4.3 Bloomfield {+ ♁} | 1135
+215p | 10.9 Wellington {+ ♁} | 1100
+250p | 21.2 Consecon {+ ♁} | 1005
+315p | 30.5 ar Trenton {+ ♁ rail-auto} lv | 930
+345p | arr Trenton Jn {+ ♁} lve | 835
+420p | 44.3 arr Belleville {+ ♁} lve | a800
+---
+v1015p | ar Montreal, Que. {+ ♁ rail-auto} lv | z1100p
+---
+855p | ar Toronto, Ont. {+ rail-auto} lv | z845p
+
+[table 81a] Madoc-Madoc Junction
+at: 0.67 0.83 0.96 0.92
+date: 1948-02-29
+clock: Eastern
+cols: 364 | 365
+kind 364,365 = mixed
+PM | ^ (Eastern time.) | AM
+b1201p | 0 lve Madoc, Ont. {+ ♁} arr | 1040
+109p | 14.9 arr Madoc Junc. {♁} lve | b936
+---
+145p | 27.2 Belleville, Ont. {+ ♁} | b900
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 80] Brockville-Westport
+at: 0.11 0.78 0.40 0.93
+date: 1948-02-29
+clock: Eastern
+cols: 339 335 | 336 340
+kind 339,335,336,340 = mixed
+. AM | ^ LVE.] (East. time.) [ARR. | . PM
+. Ψ830 | 0 Brockville (G. T. Sta.) {+ ♁} | . 415p
+. 850 | 5.2 Lyn {♁} | . 355p
+. f915 | 12.9 Forthton | . f335p
+. 950 | 17.6 Athens {+ ♁} | . 320p
+. 1035 | 26.4 Lyndhurst {+ ♁} | . 255p
+. 1050 | 28.1 Delta {♁} | . 235p
+. f1105 | 33.1 Phillipsville | . f220p
+PM 1130 | 35.1 arr Forfar {+ ♁} lve | PM 210p
+t1215p 1130 | 35.1 lve Forfar arr | 135p 210p
+1230p 1150 | 40.0 Newboro {♁} | 120p 150p
+1245p 1205p | 44.5 Westport, Ont. {+ ♁} | g105p i140p
+PM PM | ^ ARRIVE] [LEAVE | PM PM
+
+[table 81b] Forfar-Napanee
+at: 0.39 0.78 0.66 0.93
+date: 1948-02-29
+clock: Eastern
+cols: 445 337 | 446 338
+kind 445,337,446,338 = mixed
+PM PM | ^ LVE.] (E.T.) [ARR. | AM PM
+†1000p g210p | 0 Forfar {+ ♁} | 305 1201p
+f1010p 220p | 1.9 Elgin | f255 1155
+f1025p f240p | 7.2 Chaffey's Locks | f245 f1140
+f1045p 310p | 18.6 Perth Road | f225 f1115
+1100p 325p | 25.4 Sydenham {+ ♁} | 210 1100
+f1115p f340p | 29.7 Harrowsmith {+ ♁} | f155 f1045
+1145p 420p | 36.0 arr Yarker {+ ♁} lve | 140 1025
+1145p 420p | 36.0 lve Yarker arr | 140 1025
+f1155p 435p | 40.0 Camden East {♁} | f125 1005
+f1201 445p | 42.5 Newburgh {+ ♁} | f120 955
+f1205 510p | 44.4 Strathcona {+ ♁} | f115 945
+1215 520p | 49.1 Napanee {+ ♁} | †105 t930
+AM PM | ^ ARRIVE] [LEAVE | AM AM

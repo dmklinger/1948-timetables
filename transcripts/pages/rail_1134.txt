@@ -1,0 +1,169 @@
+format: 2
+page: rail_1134
+printed: 1124
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+c = Sunday leaves 8 00 a.m.
+d = Canadian Pacific Station-stops only for passengers from east of Smith Falls
+e = stops Monday, Wednesday and Friday only
+f = flag stop
+g = on Sunday arrives 9 20 a.m.
+h = Canadian Pacific Station-stops to leave revenue passengers from Belleville and beyond
+i = stops to leave from beyond Sunnyside, St. Clair Avenue and West Toronto
+j = stops Tuesday, Thursday and Saturday only
+k = Saturday only
+l = stops on signal to take passengers
+m = daily, except Sunday-stops for passengers from Danforth and beyond
+n = stops to take passengers for Belleville and beyond
+o = Canadian Pacific Station-stops to take revenue passengers for Toronto and beyond
+p = on Saturday leaves 5 35 p.m.
+q = Canadian Pacific Station-stops to take passengers for Montreal and beyond
+r = stops to take for or leave passengers from Danforth and beyond
+s = stops Sunday
+t = stops to leave passengers from Belleville and beyond
+u = stops to take passengers for Cornwall and beyond
+v = stops to take passengers for Montreal and beyond
+x = daily, except Saturday-on Sunday arrives 10 05 p.m.
+y = stops to leave from or take passengers for Kingston and beyond
+z = stops to leave passengers from Toronto and beyond
+Ψ = Daily, except Saturday and Sunday
+⁑ (printed like a colon with bars) = Stops Friday only to discharge passengers
+● = Monday only
+♮ = Sunday leaves 7 05 p.m.
+⊙ = On Sunday stops to take passengers for Montreal
+♯ = Canadian Pacific Station
+◇ = Miles from Bonaventure Station
+◗ = Stops to take passengers for Toronto and beyond
+√ = Stops to leave revenue passengers
+□ = Canadian Pacific Station-stops on signal
+△ = Stops to discharge passengers from Montreal
+✤ = Stops on signal to take or leave revenue passengers
+♭ = Does not carry local passengers from Montreal, Windsor Station, to Westmount
+◆ = CANADIAN NATIONAL-CANADIAN PACIFIC POOL TRAINS
+▲ = Restaurant or lunch counter
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+{rail-auto} = Rail-Auto Service available at this point
+
+[table 82] Montreal (Central Station)-Ottawa-Toronto
+at: 0.11 0.13 0.97 0.82
+date: 1948-02-29
+clock: Eastern
+note 17 = Pool Train. The Inter-City Limited. No. 17 is a Pool Train between Montreal and Toronto only-See Note ◆
+note 21 = Pool Train. No. 21 is a Pool Train between Montreal and Toronto only-See Note ◆. Runs on C. P. Lines via Smiths Falls, Perth and Belleville. Stops at C. P. Stations.
+note 15 = Pool Train. The International Limited. No. 15 is a Pool Train between Montreal and Toronto only-See Note ◆
+note 109 = Pool Train. See Note ◆
+note 9 = Pool Train. See Note ◆
+note 5 = Pool Train. The La Salle. No. 5 is a Pool Train between Montreal and Toronto only-See Note ◆
+note 14 = Pool Train. The International Limited. No. 14 is a Pool Train between Toronto and Montreal only-See Note ◆
+note 10 = Pool Train. See Note ◆
+note 6 = Pool Train. The Inter-City Limited. No. 6 is a Pool Train between Toronto and Montreal only-See Note ◆
+note 22 = Pool Train. No. 22 is a Pool Train between Toronto and Montreal only-See Note ◆. Runs on C. P. Lines via Belleville, Perth and Smiths Falls. Stops at C. P. Stations.
+note 16 = Pool Train. The Maple Leaf. No. 16 is a Pool Train between Toronto and Montreal only-See Note ◆
+note 18,118 = One column down to Brockville; its figures stand for both
+name 17 = The Inter-City Limited
+name 15 = The International Limited
+name 5 = The La Salle
+name 14 = The International Limited
+name 6 = The Inter-City Limited
+name 16 = The Maple Leaf
+kind 445,446 = mixed
+note Ogdensburg,Gananoque = The two rows held by a brace are the connecting ferry (Ogdensburg-Prescott) and branch (Via T. I. Ry.) times: lve and arr, not in line with the through times above and below
+cols: 17 21 19 25 445 15 109 9 5 | 14 10 6 18 118 22 16 26 446
+PM . PM . . . . . AM | + Montreal, Que. {▲ ♁ rail-auto} | PM . . AM AM . AM . .
+*1100p . *855p PM . . . . *915 | 0 Central Station | 545p . . 630 630 . 730 AM .
+. . . †525p . . . . . | Bonaventure Station | . . . . . . . 935 .
+- . - 530p . . . . - | 1.5 St. Henri {+ ◇ miles from Bonaventure Station} | - . . - - . - 929 .
+◗1122p . r925p 546p . . . . n944 | 9.4 Lachine {+} | t515p . . r558 r558 . z709 915 .
+---
+. PM . . . PM . . . | lv] Montreal (E.T.) {+ ▲ ♁} [ar | . . PM . . AM . . .
+. *1100p . . . *330p . . . | 0 Windsor Station | . . 1015p . . 745 . . .
+. 1106p . . . ♭336p . . . | 2.0 Westmount {♁} | . . 1007p . . 737 . . .
+. l1112p . . . l342p . . . | 4.7 Montreal West {♁} | . . 1000p . . 730 . . .
+---
+◗1138p o1132p 941p 618p . - . . u959 | 22.3 Ste. Anne de Bellevue {+ ♁} | y459p . - 536 536 h707 z632 848 .
+- . - 632p . - . . - | 26.0 Vaudreuil (Dorion) {+ ♁} | - . - y⊙ y⊙ . - 841 .
+- . - 641p . - . . - | 30.7 Cedars-Cedres {+ ♁} | - . - - - . - 835 .
+- . - f646p . - . . - | 32.8 St. Dominique {♁} | - . - - - . - 831 .
+- . - 652p . - . . - | 36.3 Wilsonvale {+} | - . - - - . - 827 .
+- . 1003p 704p . - . . *1019 | 39.4 arr Coteau {+ ♁} lve | 438p . - 512 512 . - 821 .
+---
+. . *935p p515p . . . . *930 | 44.7 lve Valleyfield {+ ♁} arr | 455p . . g745 g745 . m745 845 .
+---
+. . ♮430p †430p . . . . c745 | 117.7 lv Ottawa (Un. Sta.) {+ ▲ rail-auto} ar | x750p . . 1245p 1245p . . 1245p .
+---
+r1159p . 1003p †704p . - . . *1019 | 39.4 lve Coteau {+ ♁} arr | 438p . - 512 512 . r609 821 .
+- . - f708p . - . . - | 41.3 St. Zotique | - . - - - . - f813 .
+- . - 714p . - . . - | 44.9 River Beaudette, Que. {♁} | - . - - - . - 808 .
+- . - 724p . - . . - | 50.1 Bainsville, Ont. {+ ♁} | - . - - - . - 800 .
+- . f1021p 732p . - . . - | 55.5 Lancaster {+ ♁} | - . - rv rv . - 749 .
+- . - 742p . - . . - | 61.1 Summerstown {♁} | - . - - - . - 740 .
+1236 . 1042p 800p . 447p . . 1052 | 69.2 Cornwall {+ ♁} | 406p . 854p 437 437 . 536 728 .
+- . - - . - . . - | 70.5 Cornwall Junction {♁} | - . - - - . - - .
+- . - 809p . - . . - | 74.0 Mille Roches {+ ♁} | - . - - - . - 715 .
+- . - 812p . - . . - | 75.3 Moulinette | - . - - - . - 710 .
+- . - 818p . - . . - | 78.8 Wales {+ ♁} | - . - - - . - 705 .
+- . - 827p . - . . - | 83.2 Farran's Point | - . - - - . - 657 .
+- . - 832p . - . . - | 85.7 Aultsville {+ ♁} | - . - - - . - 653 .
+- . 1110p 844p . - . . 1119 | 94.1 Morrisburg {+ ♁} | 333p . - rv rv . - 642 .
+- . s1120p 855p . - . . y△ | 100.8 Iroquois {+ ♁} | vy . - - - . - 632 .
+- . y△ 905p . - . . y△ | 106.3 Cardinal {+ ♁} | vy . - - - . - 623 .
+---
+. . . 725p . . . . . | 52.9 lv Ottawa (C.P. Sta.) {+} ar | . . . . . . . 835 .
+---
+- . 1142p 918p . - . . 1147 | 115.4 arr Prescott {+ ♁} lve | 307p . - 339 339 . - 610 .
+---
+. . PM 1015p . . . . 1215p | arr Ogdensburg lve {one brace with Ferry} | *230p . . *1245 *1245 . AM AM .
+. . *1030p †830p . . . . *1030 | lve (Ferry) arr {Ogdensburg} | 415p . . 600 600 . i600 715 .
+---
+- . 1142p 918p . - . . 1147 | 115.4 lve Prescott {+ ♁} arr | 307p . - 339 339 . i444 610 .
+- . - 930p . - . . - | 122.1 Maitland | - . - - - . - 558 .
+145 . 1204 940p . 545p . . *1205p | 127.1 arr Brockville {+ ♁} lve | *250p . 755p *320 *320 . 425 †550 .
+---
+. . . PM . *330p . . †920 | lv Ottawa (Un. Sta.) {+ ▲ rail-auto} ar | †535p . 1000p . . . . AM .
+. . . . . 530p . . †1145 | ar Brockville (Un. Sta.) lv | †255p . 810p . . . . . .
+---
+155 . 1220 . . 555p . . *1215p | 127.1 lv Brockville (Un. Sta.) ar | *240p . 750p ¶305 ●305 . 415 . .
+- . 1242 . . - . . e1233p | 139.8 Mallorytown {♁} | j218p . - 238 240 . - . .
+- . 1254 . . - . . j1244p | 148.1 Landsdowne {+ ♁} | e208p . - 223 230 . - . .
+---
+. . 115 . . . . . 110p | 159.9 arr Gananoque {+} lve | *120p . . ¶140 ●140 . . . .
+. . *1230 . . . . . *1220p | lve Gananoque (Via T. I. Ry.) arr {ditto} | 215p . . 240 240 . . . .
+---
+- . 108 . . - . . 1255p | 155.4 lve Gananoque Jn. {+ ♁} arr | 157p . - 207 219 . - . .
+305 . 140 . . 647p . . 125p | 174.5 Kingston {+ ♁ rail-auto} | 132p . 659p 133 149 . 316 . .
+- . - . . - . . - | 181.9 Collin's Bay {+ ♁} | - . - - - . - . .
+- . - . PM - . . - | 189.6 Ernestown {+ ♁} | - . - - - . - . AM
+---
+. . . . †700p . . . . | lv Ottawa (Bank St) {+ ▲ rail-auto} ar | . . . . . . . . 600
+---
+- . 218 . ¶1215 - . . 157p | 200.4 arr Napanee {+ ♁} lve | 1256p . - 1255 110 . i238 . 105
+- . 218 . 1220 - . . 157p | 200.4 lve Napanee arr | 1256p . - 1255 110 . i238 . 1259
+- . - . - - PM PM - | 208.6 Marysville {♁} | - PM - - - . - . -
+422 ♯415 310 . ¶115 748p §630p Ψ550p 240p | 222.2 Belleville {+ ♁} | 1220p 440p 601p 1210 1235 ♯225 202 . †1201
+- . 334 . AM - 647p 610p 300p | 234.3 Trenton Junction {+ ♁} | 1159 423p - 1133p 1205 . - . AM
+. ♯435 . . . . . . . | Trenton {+ ♁ rail-auto, ♯ in the miles column} | . . . . . ♯155 . . .
+- . 348 . . - 659p 622p 314p | 243.5 Brighton {+ ♁} | 1144 408p - 1112p f1151p . - . .
+- . 359 . . - 709p 632p - | 251.1 Colborne {+ ♁} | 1133 358p - z1102p z1141p . - . .
+- . - . . - 717p 640p - | 257.6 Grafton {♁} | - 345p - - - . - . .
+f520 ♯525 428 . . - 727p 654p 342p | 265.5 Cobourg {+ ♁} | 1111 336p - 1045p 1123p ♯113 f109 . .
+f531 □535 442 . . f831p 737p 705p 355p | 272.3 Port Hope {+ ♁} | 1100 321p f513p 1030p 1110p q102 f1258 . .
+- . - . . - 755p 723p - | 287.9 Newcastle {+ ♁} | 1038 256p - - 1049p . - . .
+- d605 512 . . - 802p 733p 421p | 292.3 Bowmanville {+ ♁} | 1029 248p - 1003p 1042p ♯1233 - . .
+614 ♯620 532 . . 905p 815p 748p 436p | 302.0 Oshawa {+ ♁} | 1013 233p 443p 945p 1027p ♯1215 1225 . .
+- . f540 . . - 822p 800p 444p | 306.5 Whitby {+ ♁} | 1002 223p - 934p 1015p . - . .
+- . - . . - 830p 811p - | 313.0 Pickering {+ ♁} | - 212p - - - . - . .
+- . - . . - - ✤820p - | 319.1 Port Union {♁} | - f204p - - - . - . .
+- . f610 . . - √847p √835p - | 326.5 Scarboro {+ ♁} | - f155p - - - . - . .
+701 . 618 . . ⁑934p 854p 843p 514p | 330.1 Danforth {+ ♁} | 932 148p - 859p 945p . 1145p . .
+715 730 630 . . 945p 905p 855p *525p | 335.4 Toronto, Ont. (E.T.) {+ ▲ ♁ rail-auto} (Union Sta.) | *915 †135p *400p †845p §930p *1110p *1130p . .
+AM AM AM . . PM PM PM PM | ^ ARR.] (Union Sta.) [LVE. | AM PM PM PM PM PM PM . .

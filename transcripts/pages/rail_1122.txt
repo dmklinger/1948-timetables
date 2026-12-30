@@ -1,0 +1,176 @@
+format: 2
+page: rail_1122
+printed: 1112
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sun.
+‡ = daily, except Sat.
+¶ = daily, except Mon.
+§ = Sun. only
+c = stops to leave from Manseau and west or take for east of Levis
+d = stops to take or leave for or from Levis and beyond
+f = stops on signal
+g = stops daily, except Sun., for passengers to St. Hyacinthe or beyond—regular stop on Sun.
+h = stops to take passengers for Manseau and west or leave from east of Levis
+i = stops to leave from Manseau and west or take for east of Levis—regular stop Sun.
+j = stops Sun. to leave from St. Wenceslas and east
+k = Sat. only
+n = stops Mon., Wed. and Fri. for passengers for Levis and east or from Montreal
+o = stops Mon., Wed. and Fri. for passengers from Levis and east or to St. Lambert and west
+p = stops to take or leave passengers for or from east of St. Hyacinthe
+q = stops Tues., Thurs. and Sat. for passengers from Levis and east or to St. Lambert and west
+r = stops Tues., Thurs. and Sat. for passengers for Levis and east or from Montreal
+u = stops to take for Manseau and west or to leave from east of Levis—regular stop Sun.
+v = stops daily to leave passengers from Boston, Montreal or beyond—stops on signal on Sun. only
+x = stops for passengers to or from Truro and beyond
+y = stops on signal Sun.
+z = stops to leave sleeping car passengers from beyond Moncton
+● = Stops for passengers from west of Saint John
+: = Stops to leave passengers from beyond Moncton
+√ = Stops for passengers to or from beyond Moncton
+♯ = Stops on Sunday for passengers to Truro and beyond
+⊡ = Baggage will not be checked to and from Bridge Street Station
+■ = Motor train; limited baggage accommodation
+♮ = Daily, except Saturday and Sunday
+◗ = Checked baggage must leave Quebec on the previous ferry connection in order to insure connection with the train
++ = Coupon stations
+♁ = Telegraph stations
+▲ = Restaurant or lunch counter
+M = Mixed train
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] For Pool Service between Montreal and Quebec, see Table 59a. For additional service between Montreal and Quebec, see Tables 59 and 64.
+
+[table 1] Halifax-Saint John-Moncton-Mont Joli-Quebec-Montreal (continued)
+at: 0.11 0.15 0.75 0.50
+date: 1948-02-29
+clock: Eastern
+cols: 241 31 255 1 43 135 59 3 | 32 256 44 2 136 4 60
+note 255 = M (mixed train)
+note 256 = M (mixed train)
+note 255 rows Manseau to St. Germain = Operates to Parisville, due 8 55 p.m. (printed sideways)
+note 256 rows Lemieux to Bagot = Operates from Parisville, leaving 6 00 a.m. (printed sideways)
+note 59 rows Chaudiere to Val Alain = The Scotian. (printed sideways)
+name 59 = The Scotian
+name 60 = The Scotian
+note 3 rows Chaudiere to Aston Junction = The Ocean Limited. (printed sideways)
+name 3 = The Ocean Limited
+name 4 = The Ocean Limited
+. PM PM PM . AM AM AM | ^ (Eastern time.) LVE.] (Via Ferry.) [ARR. | AM AM . PM PM AM AM
+. †800p †530p *100p . *1000 *400 *200 | Quebec, Que. {+ ♁} {Note ◗ in the miles column} | 820 950 . 450p 550p 1220 1250
+---
+. †845p †600p *120p . *1035 *430 *250 | 679.2 lve Levis {+ ♁} arr | 750 915 . 425p 510p 1135p 1215
+. 859p 612p - . 1049 - - | 683.5 St. Romuald {+ ♁} | 733 858 . 414p 451p - -
+---
+. . . . PM . . . | ^ (Palais Station.) | . . PM . . . .
+. . . . †1230p . . . | lve Quebec {+ ♁} arr | . . 240p . . . .
+---
+. 910p 623p 140p 106p 1100 - - | 687.3 Charny {+ ♁} | 721 846 205p 405p *443p - 1154p
+. PM 628p h145p 110p AM - - | 688.5 Chaudiere {♁} | †715 840 †201p c354p PM - -
+. . f635p h152p PM . - - | 691.9 St. Nicholas | AM f830 PM c347p . - -
+. . 650p u203p . . - - | 700.6 St. Apollinaire {+ ♁} | . 812 . i334p . - -
+. . 707p 213p . . - - | 708.6 Laurier {+ ♁} | . 752 . 321p . - -
+. . 730p h231p . . - - | 719.2 Val Alain {♁} | . 726 . c258p . - -
+. . 745p h248p . . - - | 725.5 arr Villeroy {+ ♁} lve | . †710 . c248p . - -
+. . PM f303p . . o548 - | 731.8 Manseau {+ ♁} | . AM . 238p . - n1054p
+. . . f317p . . - - | 739.8 Lemieux {♁} | . . . 225p . - -
+. . . f328p . . - - | 746.1 Daveluyville {+ ♁} | . . . 212p . - -
+. [141] . 340p . . q616 - | 751.2 Aston Junction {+ ♁} | . . [142] 156p . - r1029p
+PM PM . f350p . . - - | 755.0 St. Wenceslas {♁} | . . PM 149p . - -
+---
+k140p ♮520p . . . [143] . . | lve Nicolet {+} arr | . . 1240p . [38] . .
+f200p f540p . . . AM . . | Ste. Monique | . . f1220p . PM . .
+---
+227p 608p . 400p . †800 - - | 759.2 St. Leonard de Nic. {♁} | . . 1150 135p 835p - -
+235p 617p . j412p . 809 - - | 764.1 Ste. Perpetue {+ ♁} | . . 1140 - 821p - -
+f238p f620p . - . f812 - - | 765.6 Mitchell {+ ♁} | . . f1135 - f815p - -
+f245p f629p . j423p . f821 - - | 770.2 Bon Conseil | . . f1128 - f806p - -
+248p 634p . j429p . 826 - - | 772.9 St. Cyrille {+ ♁} | . . 1122 - 800p - -
+255p 705p . 440p . 837 653 515 | 777.5 Drummondville {+ ♁} | . . 1110 107p 745p 921p 956p
+305p 713p . j450p . 845 - - | 782.0 St. Germain {+ ♁} | . . 1102 - 738p - -
+317p 725p . j500p . 856 - - | 788.3 St. Eugene {+ ♁} | . . 1051 - 725p - -
+327p 734p . j507p . 905 - - | 793.4 Bagot {+ ♁} | . . 1041 - 716p - -
+f335p f744p . - . f913 - - | 798.1 St. Edward | . . f1032 - f707p - -
+f343p f756p [23] - [11] f923 - - | 804.1 Ste. Rosalie {+ ♁} | . [16] f1021 - f656p - -
+345p 758p PM - AM 924 - - | 804.5 Ste. Rosalie Jn. {+ ♁} | . AM f1019 - f654p - -
+355p 805p †815p 536p †937 928 744 614 | 806.5 St. Hyacinthe {+ ♁} | . 1007 †1015 1234p 650p 849p 924p
+- PM - - 950 AM - - | 814.0 Ste. Madeleine {+ ♁} | . - AM - 632p - -
+434p . 904p d616p 1033 . p825 - | 836.0 St. Lambert {+ ♁} | . 929 . d1150 541p - p835p
+446p . 916p - 1046 . - - | 838.1 Bridge Street {+ ⊡} | . 923 . - 534p - -
+455p . 925p 640p 1055 . 845 720 | 840.0 Montreal, Que. (Central Sta.) {+ ▲ ♁ rail-auto} | . †910 . *1130 †520p *800p *815p
+PM . PM PM AM . AM AM | ^ ARR.] [LVE. | . AM . AM PM PM PM
+
+[table 4] Halifax-Moncton-Saint John
+at: 0.11 0.50 0.96 0.95
+date: 1948-02-29
+clock: Atlantic
+cols: 385 7-11 381 9 383 379 77-19 5 1 59 3-13 | 2 44 4 14-60 378 8 10 20-12 380 384 6 382
+note 385,381,383,379,378,380,384,382 = ■ (printed before the train number)
+note 59 rows Bedford to Shubenacadie = The Scotian. (printed sideways)
+name 59 = The Scotian
+name 14-60 rows Fairview Junction to Milford = The Scotian (printed sideways)
+note 3-13 rows Rockingham to Brookfield = The Ocean Limited. (printed sideways)
+name 3-13 = The Ocean Limited
+name 4 rows Rockingham to Shubenacadie = The Ocean Limited. (printed sideways)
+note 1 rows Boundary Creek to Coldbrook = The Maritime Express. (printed sideways, under the end of train 1 at Moncton)
+note 2 rows Boundary Creek to Coldbrook = The Maritime Express. (printed sideways, under the start of train 2 at Moncton)
+note 385 = Printed sideways in the empty part of the columns at the left: + Coupon stations; ♁ Telegraph stations. ▲ Restaurant or lunch counter. Rail-Auto Service available at this point. M—Mixed train.
+PM PM PM PM PM PM . AM PM AM AM | ^ LVE.] (Atl. time.) [ARR. | PM . PM . PM AM AM . PM PM PM PM
+k1100p *700p †620p †530p k130p ♮130p . †630 †310p *815 *800 | 0 Halifax, N.S. {+ ▲ ♁ rail-auto} | 600p . 750p 1030p 735 845 1150 . 255p 400p 700p 810p
+1111p - 631p f544p 140p 140p . - - - - | 4.9 Fairview Junction | - . - - 719 f829 f1136 . 245p 350p - 759p
+1114p f712p 634p 547p 143p 143p . 641 - - - | 6.0 Rockingham {+ ♁} | - . - - 713 825 1133 . 241p 347p 642p 757p
+1127p 720p 647p 603p 153p 153p . 649 √328p - - | 10.6 Bedford {+ ♁} | :537p . - - 655 813 1122 . 228p 337p 631p 745p
+1140p 730p 700p 620p 205p 205p . 700 338p - - | 15.8 Windsor Junction {+ ♁} | z530p . - y1000p †645 801 1110 . ♮215p 325p 620p k733p
+PM - PM f- f234p PM . f- - - - | 29.7 Enfield {+ ♁} | - . - - AM f- f- . PM f256p f- PM
+. f752p . 704p 240p . . 730 - - - | 32.1 Elmsdale {+ ♁} | - . - - . 730 1037 . . k250p 549p .
+. f808p . 714p PM . . 744 - - - | 38.4 Milford {+ ♁} | - . - - . 718 1027 . . PM 539p .
+. 816p . 723p . . . 752 413p - - | 42.2 Shubenacadie {+ ♁} | z455p . - v923p . 712 1021 . . . 532p .
+. 824p . 731p . . . 802 421p - - | 46.7 Stewiacke {+ ♁} | z447p . - v916p . 703 1013 . . . 524p .
+. - . 749p . . . 820 - - - | 56.0 Brookfield {+ ♁} | - . - - . f645 955 . . . 506p .
+. *855p . 805p . . . 840 455p 950 930 | 64.0 arr Truro {+ ♁} lve | 415p . 620p 845p . *630 †930 AM . . †450p .
+. ‡1000p . PM . . . AM 515p 1005 945 | 64.0 lve Truro {▲ rail-auto} arr | 350p . 605p 825p . AM AM ¶500 . . PM .
+. f1010p . . . . . . 526p - - | 71.6 Belmont {+ ♁} | 335p . - - . . . 440 . . . .
+. f1017p . . . . . . 534p f1022 - | 75.3 Debert {+ ♁} | 323p . - f805p . . . 425 . . . .
+. f1027p . . . . . . 548p 1033 - | 81.1 Londonderry {+ ♁} | 310p . - 755p . . . 406 . . . .
+. f1044p . . . . . . f603p - - | 88.7 Folly Lake {+ ♁} | f255p . - - . . . f347 . . . .
+. f1052p . . . . . . f611p - - | 93.3 Wentworth {+ ♁} | f240p . - x732p . . . 333 . . . .
+. f1100p . . . . . . f620p f1106 - | 97.9 Westchester {+ ♁} | 228p . - ♯720p . . . 319 . . . .
+. - . . . . . . f633p - - | 106.6 Thomson {♁} | f209p . - - . . . f255 . . . .
+. 1120p . . . . . . 642p 1127 - | 110.8 Oxford Junction {+ ♁} | 201p . - 653p . . . 243 . . . .
+. - . . . . . . f653p - - | 117.0 Salt Springs {+ ♁} | f142p . - - . . . f221 . . . .
+. 1150p . . . . . . 720p 1155 1122 | 123.6 Springhill Junction {+ ♁} | 130p . 435p 635p . . . 205 . . . .
+. f1202 . . . . . . 736p 1208p - | 132.7 Maccan {+ ♁} | 1258p . - 605p . . . 135 . . . .
+. - . . . . . . f742p - - | 136.3 Nappan {♁} | 1244p . - - . . . f122 . . . .
+. 1220 . . . [39] . . 754p 1222p 1145 | 140.9 Amherst, N.S. {+ ♁} | 1235p . 358p 549p . . . 110 . [40] . .
+. - . . . PM . . f804p - - | 146.9 Aulac, N.B. {♁} | 1212p . - - . . . f1251 . PM . .
+. 1235 . . . †1210p . . 821p 1248p 1205p | 150.7 Sackville {+ ▲ ♁} | 1205p . 345p 530p . . . 1245 . 1205p . .
+. f1255 . . . 1235p . . 846p 110p - | 162.2 Dorchester {+ ♁} | 1115 . - 512p . . . ¶1205 M 1137 . .
+. f105 [289] [279] . 1245p . . 858p g121p - | 167.8 College Bridge {+ ♁} | 1006 . - 504p . . . †1150p [276] 1124 [292] [78]
+. - PM PM . 1250p AM . - - - | 169.5 Memramcook {♁} | - . - - . . . f1145p AM 1121 PM PM
+. - k257p †1212p . - †723 . f925p - - | 181.8 Painsec Junction {♁} | - . - - . . . f1116p 1050 f1100 125p 545p
+. - f310p f1225p [49] - 737 [43] - - - | 186.8 Humphrey {+ ♁} | - . - - [50] [50] . f1105p 1040 - 115p 530p
+. †145 315p 1230p PM 125p 745 AM 940p 200p *105p | 188.7 arr Moncton {+ ♁} lve | †1030 AM *245p *430p PM PM . 1100p †1035 †1045 k110p †525p
+. AM PM PM *430p PM †1020 †405 PM PM †245p | 188.7 lve Moncton {▲} arr | AM 1005 PM †335p 1250p 150p . 915p AM AM PM PM
+. . . . f448p . f1035 f424 . . - | 198.9 Boundary Creek {♁} | . f943 . - - f131p . f851p . . . .
+. . . . 453p . 1040 433 . . 310p | 202.1 Salisbury {+ ♁} | . 937 . 310p 1225p 126p . 845p . . . .
+. . . . f500p . 1048 f440 . . 317p | 206.9 River Glade {+} | . 928 . ●302p f1217p f119p . f836p . . . .
+. . . . 510p . 1058 450 . . 326p | 211.7 Petitcodiac {+ ♁} | . 920 . 255p 1210p 111p . 828p . . . .
+. . . [357] 519p . 1107 f459 . . - | 217.3 Anagance {+ ♁} | . 909 . - - f102p [358] 817p . . . .
+. . . PM 532p . 1121 f512 . . - | 226.9 Penobsquis {+ ♁} | . 853 . - - f1249p PM 800p . . . .
+. . . k635p 544p . 1136 550 . . 410p | 234.3 Sussex {+ ♁} | . 843 . 220p 1136 1233p 255p 750p . . . .
+. . . k643p 553p . 1148 610 . . 419p | 238.8 Apohaqui {+ ♁} | . 831 . 209p 1125 1223p 246p 715p . . . .
+. . [355] k653p 604p . 1159 632 . [351] 429p | 245.4 Norton {+ ♁} | . 818 . 157p 1115 1211p 235p 653p [352] [354] . .
+. . PM k705p 613p . 1209p 650 . AM f437p | 250.4 Bloomfield {+ ♁} | . 807 . - - f1202p 225p 637p PM PM . .
+. . k1145p †745p 625p . 1223p 715 . †615 448p | 256.1 Hampton {+ ♁} | . 754 . 138p 1058 1152 215p 625p 715p 1130p . .
+. . f1157p 757p f636p . f1235p 740 . 625 - | 261.3 Nauwigewauk {♁} | . 740 . - - f1142 200p 608p 655p 1116p . .
+. . f1220 820p 653p . 101p 802 . 651 514p | 269.2 Rothesay {+ ♁} | . 722 . 112p f1035 f1129 134p 542p 636p 1056p . .
+. . f1236 836p 705p . f112p 825 . 719 - | 275.0 Coldbrook {+ ♁} | . f707 . - - 1117 122p 522p 622p 1040p . .
+. . 1245 †845p 715p . 120p 840 . 730 †535p | 278.1 Saint John, N.B. {+ ▲ ♁} | . †700 . †1250p †1020 §1110 k115p †515p ♮615p *1030p . .
+. . AM PM PM . PM AM . AM PM | ^ ARR.] (Atlantic time.) [LVE. | . AM . PM AM AM PM PM PM PM . .
+
+[note] MISPRINT? Train 378: PM is printed at the head of the column above light (AM) figures and an AM mark at its foot; it leaves Windsor Junction 6 45 a.m. and reaches Halifax 7 35 a.m.
+[note] MISPRINT? No. 2 at College Bridge: printed 10 06 AM, meant 11 06 AM, between Moncton 10 30 AM and Dorchester 11 15 AM.

@@ -1,0 +1,189 @@
+format: 2
+page: rail_1132
+printed: 1122
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+d = daily, except Saturday and Sunday
+e = Tuesday only
+f = flag stop
+h = Tuesday and Saturday
+i = runs daily, except Friday, Saturday and Sunday
+k = Saturday only
+o = Friday only
+p = daily, except Sunday and Monday
+z = Monday and Friday.
+■ = Motor train; passengers and hand baggage only.
+⊡ = Baggage will not be checked to or from Mount Royal Station.
+▲ = Restaurant or lunch counter.
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations.
+M = Mixed train.
+
+[note] Rail-Auto Service available at this point.
+
+[table 76] Ottawa-Pembroke-Barrys Bay-Madawaska-Whitney
+at: 0.11 0.13 0.59 0.44
+date: 1948-02-29
+clock: Eastern
+cols: 47-389 221 89 219 | 220 90-50 222 390
+kind 221,219,220,222 = M Mixed train
+AM . . . | ^ LVE.] (E.T.) [ARR. | . PM . .
+k930 . . . | 0 Montreal, Que. {▲ rail-auto} | . 740p . .
+1245p . . . | 117.7 arr. Ottawa lve. | . †430p . .
+PM . AM . | ^ (Union Station.) | . PM . PM
+k230p . †750 . | 0 lv. Ottawa {+ ▲ rail-auto} ar. | . 350p . 945p
+258p . 819 . | 14.6 South March | . 319p . 914p
+309p . 830 . | 20.6 Carp {+ ♁} | . 309p . 904p
+322p . 844 . | 29.0 Kinburn {+ ♁} | . 255p . 850p
+331p . 853 . | 33.6 Galetta {+ ♁} | . 246p . 841p
+344p . 905 . | 38.7 Arnprior {+ ♁} | . 234p . 829p
+357p . 918 . | 46.3 Glasgow {♁} | . 221p . 816p
+415p . 937 . | 55.0 Renfrew {+ ♁} | . 203p . 758p
+430p . 952 . | 61.2 Admaston {+} | . 149p . 744p
+440p . 1002 . | 66.9 Douglas {+ ♁} | . 139p . 734p
+446p . 1008 . | 69.9 Caldwell {+ ♁} | . 133p . 728p
+500p . 1022 . | 77.2 Eganville {+ ♁} | . 119p . 714p
+516p . 1038 . | 84.9 ar. Golden Lake {+ ♁} lv. | . 104p . 659p
+---
+. . †1040 . | 0 lve. Golden Lake arr. | . 1254p . .
+. . 1125 . | 21.1 arr. Pembroke {+} lve. | . †1210p . .
+---
+. . †900 . | 0 lv. Pembroke {rail-auto} ar. | . 235p . .
+. . 1000 . | 21.1 ar. Golden Lake lv. | . †120p . .
+---
+516p . 1038 . | 84.9 lv. Golden Lake ar. | . 104p . 659p
+540p . 1058 . | 94.0 Killaloe {+ ♁} | . 1240p . 635p
+600p AM 1118 AM | 102.4 Wilno {+ ♁} | AM 1220p PM 615p
+615p e1145 1133 o630 | 109.0 Barrys Bay {+ ♁} | 1145 †1205p 500p §600p
+PM 100p AM 730 | 130.1 ar. Madawaska {+ ♁} lv. | 1045 PM 400p PM
+. 100p . 730 | 130.1 lve. Madawaska arr. | 1045 . 400p .
+. 155p . 830 | 145.9 Whitney {+ ♁} | o915 . e225p .
+. PM . AM | 156.8 Rock Lake | AM . PM .
+. . . . | 163.1 Two Rivers | . . . .
+. . . . | ^ ARRIVE] [LEAVE | . . . .
+
+[table 78] Algonquin Park-Scotia-(Toronto)-Parry Sound
+at: 0.59 0.13 0.96 0.335
+date: 1948-02-29
+clock: Eastern
+cols: 263 | 264
+kind 263,264 = M Mixed train
+AM | ^ (Eastern time.) | PM
+h920 | 0 lv. Algonquin Park {+ ♁} ar. | 640p
+f942 | 7.7 Joe Lake {△} | f607p
+945 | 8.1 Canoe Lake {+} | 603p
+f1020 | 14.7 Brule Lake {♁} | f533p
+1120 | 32.0 Ravensworth {♁} | 437p
+1205p | 39.2 Kearney {+ ♁} | 415p
+1240p | 45.0 arr. Scotia {+ ♁} lve. | 340p
+---
+655p | 206.2 arr. Toronto {▲ + rail-auto} lve. | z910
+h910 | lve. Toronto arr. | 655p
+---
+330p | 45.0 lve. Scotia arr. | 1240p
+408p | 56.2 Sprucedale {+ ♁} | 1145
+427p | 59.2 Whitehall {♁} | 1117
+530p | 74.4 Edgington {+ ♁} | 1002
+610p | 87.8 Holmur | f900
+622p | 91.5 South Parry | 850
+635p | 94.4 Parry Sound {+ ♁} | z840
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 78a] Glen Robertson-Hawkesbury
+at: 0.59 0.345 0.96 0.44
+date: 1948-02-29
+clock: Eastern
+cols: 217 | 216
+kind 217,216 = M Mixed train
+AM | ^ LVE.] (Eastern time.) [ARR. | AM
+†1112 | 0 Glen Robertson, Ont. {+} | 900
+1125 | 3.6 Glen Sandfield {+} | 840
+1140 | 7.2 Dalkeith {+ ♁} | 825
+1205p | 13.7 Vankleek Hill {+ ♁} | 800
+1230p | 21.0 Hawkesbury, Ont. {+ ♁} | †735
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 77] Montreal (Central Station)-St. Eustache-sur-le-Lac-Calumet Beach
+at: 0.11 0.44 0.96 0.625
+date: 1948-02-29
+clock: Eastern
+cols: 351 353 355 83 357 375 359 85 91 361 81 363 367 369 371 373
+note ◆ = Service between St. Eustache-sur-le-Lac and Calumet Beach discontinued throughout the Winter season.
+■ ■ ■ . ■ ■ ■ . . ■ . ■ ■ ■ ■ ■ | ^ (Eastern time.) [LEAVE
+AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM | ^ (Central Station.)
+†550 †645 *830 §1000 *1030 k1225p ‡120p k150p i340p *400p d510p d540p *635p †830p †1000p *1159p | 0 Montreal, Que. {+ ♁ rail-auto}
+558 655 840 1009 1039 1234p 129p 159p 348p 409p 519p 548p 645p 840p 1009p 1209 | 3.9 Mount Royal {⊡ + ♁}
+- f700 f845 f1013 f1043 - f133p f203p - - - - f649p f844p f1013p f1213 | 5.4 Vertu
+- f703 f848 f1016 f1046 - f136p f206p - - - - f652p f848p f1016p f1216 | 6.8 Monklands
+607 707 852 1022 1053 1243p 140p 212p 400p 417p 530p 556p 700p 855p 1025p 1223 | 7.3 Val Royal {+ ♁}
+f618 f719 f902 f1031 f1105 f1255p f152p f224p - f428p f543p f608p f714p f908p f1037p f1232 | 12.8 Ste. Genevieve
+f622 f723 f906 1035 f1109 f1259p f156p f228p - f432p f547p f613p f718p f912p f1041p f1236 | 14.7 Bigras Island
+f628 f728 f912 f1040 f1116 f106p f205p f237p - f438p f553p f622p f724p f918p f1048p f1243 | 16.5 Laval sur le Lac
+630 730 915 1042 1120 110p 210p 240p 419p 440p 555p 625p 725p 920p 1050p 1245 | 17.0 St. Eustache-sur-le-Lac {+} ar.
+---
+AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM AM | ^ See Note ◆
+. . . . . . . . . . . . . . . . | 17.0 St. Eustache-sur-le-Lac lv.
+. . . . . . . . . . . . . . . . | 19.6 Pine Beach
+. . . . . . . . . . . . . . . . | 20.7 Roger Beach
+. . . . . . . . . . . . . . . . | 22.2 St. Joseph du Lac
+. . . . . . . . . . . . . . . . | 22.6 Calumet Beach
+. . . . . . . . . . . . . . . . | ^ [ARRIVE
+
+[table 77] Calumet Beach-St. Eustache-sur-le-Lac-Montreal (Central Station)
+at: 0.11 0.625 0.96 0.79
+date: 1948-02-29
+clock: Eastern
+reads: down
+cols: 352 354 82 356 92 358 376 360 360-314 362 364 368 84 370 100 372 374
+note ◆ = Service between St. Eustache-sur-le-Lac and Calumet Beach discontinued throughout the Winter season.
+. . . . . . . . . . . . . . . . . | ^ See Note ◆ [LEAVE
+. . . . . . . . . . . . . . . . . | Calumet Beach
+. . . . . . . . . . . . . . . . . | St. Joseph du Lac
+. . . . . . . . . . . . . . . . . | Roger Beach
+. . . . . . . . . . . . . . . . . | Pine Beach
+■ ■ . ■ . ■ ■ ■ ■ ■ ■ ■ . ■ . ■ ■ | ^ St. Eustache-sur-le-Lac ar.
+AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM AM | ^ St. Eustache-sur-le-Lac ar.
+---
+†640 †742 †830 *930 p1025 *1130 k125p d230p §230p *450p d635p *735p §900p †930p §940p †1100p *1255 | St. Eustache-sur-le-Lac lv.
+f642 f744 f832 f932 f1027 f1132 f127p f232p f232p f452p f638p f737p f902p f932p - f1102p f1257 | Laval sur le Lac
+f647 f751 f837 f939 - f1140 f135p f237p f237p f458p f645p f742p 908p f937p 946p f1107p f102 | Bigras Island
+f651 f756 f841 f943 - f1144 f139p f241p f241p f502p f649p f746p f912p f941p - f1112p f106 | Ste. Genevieve
+711 812 854 953 1045 1203p 150p 253p 303p 513p 700p 808p 925p 958p 1003p 1125p 115 | Val Royal
+f712 - - f954 - f1204p - - f304p f514p - f809p f926p f959p - f1127p AM | Monklands
+f715 - 858 f957 - f1207p - - f307p f517p - f812p f929p f1002p - f1130p . | Vertu
+720 820 905 1000 1055 1210p 200p 300p 310p 520p 710p 815p 935p 1005p 1010p 1135p . | Mount Royal {⊡}
+730 830 915 1010 1105 1220p 210p 310p 320p 530p 720p 825p 945p 1015p 1020p 1145p . | Montreal, Que.
+AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM . | ^ (Central Station.)
+. . . . . . . . . . . . . . . . . | ^ [ARRIVE
+
+[table 77a] Montreal-Hawkesbury
+at: 0.11 0.79 0.53 0.945
+date: 1948-02-29
+clock: Eastern
+cols: 81 85 83 | 82 84
+PM PM AM | ^ LEAVE] (East. time.) [ARRIVE (Central Station.) | AM PM
+d510p k150p §1000 | 0 Montreal, Que. {+ ▲ ♁ rail-auto} | 915 945p
+519p 159p 1009 | 3.9 Mount Royal {+ ⊡ ♁} | 905 935p
+530p 212p 1022 | 7.3 Val Royal {+ ♁} | 854 925p
+f553p f237p f1040 | 16.5 Laval sur le Lac | f832 f902p
+555p 240p 1042 | 17.0 St. Eustache-sur-le-Lac {+} | 830 900p
+605p 250p 1054 | 22.0 Fresniere {+ ♁} | 818 850p
+620p 305p 1108 | 27.9 St. Benoit {♁} | 800 836p
+635p 320p 1124 | 34.9 Lalande | 745 820p
+647p 332p 1135 | 39.7 St. Andrews East {+ ♁} | 735 810p
+f700p f347p f1150 | 46.6 Cushing {♁} | f722 f758p
+f708p f354p f1158 | 50.0 Stonefield | f715 f749p
+715p 400p 1205p | 53.0 Grenville, Que. {+ ♁} | 710 743p
+720p 405p 1210p | 54.4 Hawkesbury {+ ♁} | †705 §740p
+PM PM PM | ^ ARRIVE] [LEAVE | AM PM

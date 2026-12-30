@@ -1,0 +1,165 @@
+format: 2
+page: rail_1128
+printed: 1118
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+c = stops to leave passengers from Montreal
+d = stops for passengers for Cornwall and beyond
+e = stops to leave passengers from Kingston or beyond
+f = flag stop
+h = daily, except Sat. and Sun.
+i = stops for passengers to or from Joliette and beyond
+j = Fri. only
+k = Sat. only
+l = stops for passengers from or to St. Polycarpe and beyond
+n = stops to take passengers for or leave from Ottawa and beyond
+o = daily, except Sun.—on Sat. leaves 5 35 p.m.
+p = stops to leave passengers from or take for Danforth and beyond
+q = stops for passengers to La Tuque and beyond
+r = stops on signal Sun. only
+u = stops for passengers from Levis and beyond—or to Coteau and beyond
+v = daily, except Sat. and Sun.—on Sat. and Sun. leaves 5 35 p.m.
+x = stops to take passengers for North Bay and beyond
+y = stops for passengers from Kingston and beyond—on Sunday stops to pick up passengers for Montreal
+z = stops for revenue passengers for or from North Bay and beyond.
+⁑ (printed like a colon) = Stops only to leave passengers.
+♮ = Daily, except Fri., Sat. and Sun.
+● = Stops to take passengers for Belleville and beyond.
+□ = Stops to leave passengers from Belleville and beyond.
+♯ = Stops to leave passengers from west of Coteau.
+◗ (half moon) = Miles from Bonaventure Station.
+⊡ = Baggage will not be checked to or from Mount Royal Station.
+▲ = Restaurant or lunch counter.
++ = Coupon stations
+♁ = Telegraph stations.
+M = Mixed train.
+
+[note] Rail-Auto Service available at this point.
+
+[table 61] Suburban Service Montreal-Lachine-Ste. Annes-Vaudreuil-Coteau-Valleyfield-Ottawa
+at: 0.11 0.11 0.96 0.38
+date: 1948-02-29
+clock: Eastern
+cols: 225 227 235 237 5 47 249 251 253 151 255 51 259 261 25 263 265 153 1 19 271 45 279
+name 5 = The La Salle. Pool Train. (printed sideways in this column)
+name 1 = The Continental Limited. Montreal-Vancouver. (printed sideways beside this column)
+. . . . AM AM . . . PM . PM . . . . . PM PM PM . PM . | ^ (East. time.) [LEAVE Montreal, Que. {▲ + rail-auto}
+AM AM AM AM *915 *930 PM PM PM k130p PM h430p PM PM PM PM PM §650p *820p *855p PM §945p PM | 0 Central Station
+†555 †620 †705 §840 . . k1245p k115p §115p . k150p . h450p h515p †525p †550p *615p . . . *920p . *1140p | Bonaventure Sta.
+559 625 710 845 . . 1250p 120p 120p . 155p . 455p 520p 530p 555p 620p . . . 925p . 1145p | ◗1.5 St. Henri {+}
+609 636 f721 f856 - - 101p - 131p - 206p - 506p - 541p 606p 631p - - - f936p - f1156p | 8.1 Dominion {+}
+611 638 f723 858 - - 103p - 133p - 208p - 508p - 543p 608p 633p - - - 938p - 1158p | 8.5 Convent {+}
+613 640 725 900 ●944 u956 105p - 135p l157p 210p l456p 510p - 546p 610p 635p n716p x841p p925p 940p 1009p 1200p | 9.4 Lachine {+}
+f615 f643 728 903 - - 108p - 138p - 213p - 513p - 549p 613p 638p - - - f943p - 1203 | 10.8 Dixie {+}
+617 646 730 905 - - 110p 135p 141p - 216p n500p 515p - 553p 616p 641p - - - 946p - 1206 | 11.8 Dorval {+}
+f620 649 733 f908 - - 113p 138p 144p - 219p - 518p - 558p 619p 644p - - - 949p - 1209 | 13.7 Strathmore
+622 651 735 f910 - - 115p 140p 146p - 221p - 520p 535p 600p 621p 646p - - - 951p - 1211 | 14.3 Valois
+f624 f653 737 f912 - - 117p 142p 148p - 223p - 522p - 602p 623p 648p - - - 953p - 1213 | 14.9 Lakeside
+626 656 740 915 - - 120p 145p 152p - 227p n506p 525p 539p 606p 627p 652p - - - 957p - 1217 | 16.2 Pointe Claire {+}
+f628 f659 f742 f917 - - 122p 147p 154p - f229p - f527p - 609p f629p f654p - - - f959p - 1219 | 17.2 Beaconsfield
+f631 f702 f745 f920 - - 125p 150p 157p - f232p - 530p 543p 612p 632p 657p - - - f1002p - f1222 | 19.1 Beaurepaire
+f634 f705 f748 f923 - - - - 200p - f235p - f533p - f615p f635p f700p - - - f1005p - f1225 | 20.7 Baie d'Urfe
+636 709 751 926 d959 1010 131p 155p 204p 210p 239p 513p 536p 548p 618p 639p 704p 728p z854p 941p 1009p 1022p 1229 | 22.3 Ste. Anne de Bellevue {+}
+f639 f712 f754 f929 - - 134p ⁑158p f207p - f242p - f539p f550p 621p f642p f707p - - - f1012p - f1232 | 23.6 Isle Perrot
+645 720 800 935 - f1015 140p 200p 215p - 250p 517p 545p 555p 632p 650p 715p - - - 1020p f1027p 1240 | 26.0 Vaudreuil (Dorion) {+}
+AM AM AM AM - 1022 PM PM PM - 258p - PM 603p 641p PM PM 741p - - PM - AM | 30.7 Cedars-Cedres {+}
+. . . . - f1026 . . . - f302p - . f608p f646p . . f747p - - . - . | 32.8 St. Dominique
+. . . . - 1032 . . . - f309p - . f613p 652p . . c752p - - . - . | 36.3 Wilsonvale {+}
+. . . . 1019 1038 . . . 227p 315p 533p . 620p 704p . . 800p - 1003p . 1042p . | 39.4 Coteau, Que. {+} arr.
+---
+. . . . 1100 1100 . . . 245p PM 720p . 720p 720p . . 900p . 1020p . 1105p . | 44.7 Valleyfield, Que. {+}
+. . . . AM AM . . . PM . PM . PM PM . . PM . PM . PM . | ^ [ARRIVE
+---
+. . . . . 1245p . . . 435p . 750p . . . . . 1005p 1045p . . 1230 . | 117.7 Ottawa, Ont. {▲ + rail-auto}
+. . . . . PM . . . PM . PM . . . . . PM PM . . AM . | ^ (East. time.) [ARRIVE
+[note] Additional Local Trains—Leave Montreal (Bonaventure Station) k12 15, k2 30 p.m., arrive Vaudreuil 1 10, 3 25 p.m.
+
+[table said] Additional Local Trains Montreal-Vaudreuil
+from: note
+clock: Eastern
+cols: - -
+k1215p k230p | lv Montreal (Bonaventure Station)
+110p 325p | ar Vaudreuil
+
+[table 61] Suburban Service Ottawa-Valleyfield-Coteau-Vaudreuil-Ste. Annes-Lachine-Montreal
+at: 0.11 0.39 0.90 0.65
+date: 1948-02-29
+clock: Eastern
+reads: down
+cols: 18 226 236 238 242 2 244 26 48 46 252 254 256 262 14 272 50 270-274 280 152 284
+name 2 = The Continental Limited. Vancouver-Montreal. (printed sideways in this column)
+name 14 = The International Limited. Pool Train. (printed sideways in this column)
+. . . . . AM . . AM AM . . . . . . PM . . PM . | ^ (East. time.) [LEAVE
+. . . . . *635 . . †745 §800 . . . . . . *430p . . §705p . | Ottawa, Ont. {▲}
+---
+. . . . . . . AM AM AM . . . . PM . *PM †PM . PM . | ^ [LEAVE
+AM . . . . . . †755 †930 §930 . . . . *405p . v515p o515p . §735p . | Valleyfield, Que.
+---
+*512 . . . . - . 821 953 §953 . . . . 438p . *637p †645p . §840p . | Coteau, Que. lve.
+- . . . . - . 827 - - . . . . - . - f651p . 847p . | Wilsonvale
+- . . . . - . 831 - - . . . . - . - 655p . f852p . | St. Dominique
+- AM AM AM AM - AM 835 ♯1003 - Noon PM PM PM - PM - 701p PM 857p PM | Cedars-Cedres
+y530 †542 †715 *735 †755 - †820 841 ♯1010 f1009 §1200 k120p k250p k425p - *555p - 715p *750p 904p *1035p | Vaudreuil (Dorion)
+- f545 f718 f738 f758 - f823 f844 - - f1203p f123p f253p f428p - f558p - f719p f753p - f1038p | Isle Perrot
+536 551 722 742 802 z819 827 848 1014 1013 1207p 127p 257p 432p e459p 603p 656p 723p 757p n908p 1042p | Ste. Anne de Bellevue
+- f555 f725 f745 - - f829 f851 - - f1210p f130p f300p f435p - f606p - f726p f800p - f1045p | Baie d'Urfe
+- f558 728 748 808 - 832 f853 - - 1214p 134p 304p 439p - f609p - f729p f804p - f1049p | Beaurepaire
+- f601 f731 f751 - - 835 856 - - f1217p f137p f307p f442p - f612p - f732p f807p - f1052p | Beaconsfield
+- 604 734 754 814 - 837 859 ♯1022 f1021 1220p 140p 310p 445p - 615p - 735p 810p - 1055p | Pointe Claire
+- 607 737 757 817 - 839 f902 - - 1223p 143p f313p 448p - f618p - f738p f813p - f1058p | Lakeside
+- 609 739 759 819 - 841 f904 - - 1225p 145p 315p 450p - 620p - 740p 815p - 1100p | Valois
+- 611 741 801 - - 843 f906 - - 1227p 147p f317p 453p - 622p - f742p f817p - 1102p | Strathmore
+- 614 745 805 - - 846 909 - - 1230p 150p 320p 455p - 626p - 746p f820p - 1105p | Dorval
+- 617 748 809 - - 848 f912 - - 1233p 153p 323p 458p - 628p - 749p f823p - 1108p | Dixie
+p558 620 753 813 - - 850 915 ♯1030 1030 1235p 155p 325p 500p □515p 630p l710p 752p 825p n923p 1110p | Lachine
+- 621 756 816 - - 851 917 - - 1236p 156p 326p 501p - f632p - 755p 826p - 1111p | Convent
+- 623 758 818 - - f853 - - - 1238p 158p - f503p - 634p - 757p 828p - - | Dominion
+. 634 809 829 839 . 904 929 . . 1249p 209p 339p 514p . 645p . 809p 839p . 1124p | St. Henri
+. 640 815 835 845 . 910 935 . . 1255p 215p 345p 520p . 650p . 815p 845p . 1130p | Bonaventure Sta.
+630 AM AM AM AM 900 AM AM 1100 1100 PM PM PM PM 545p PM 740p PM PM 950p PM | Central Station
+AM . . . . AM . . AM AM . . . . PM . PM . . PM . | Montreal, Que. {▲}
+. . . . . . . . . . . . . . . . . . . . . | ^ (East. time.) [ARRIVE
+
+[table 63] Montreal-L'Epiphanie-Rawdon
+at: 0.11 0.65 0.96 0.81
+date: 1948-02-29
+cols: 34 208 116 216 114 202 210 110 206 | 115 201 113 33 109 205 209
+kind 202,201 = M Mixed train
+PM PM PM PM PM PM PM AM AM | ^ (Central Station.) | AM AM AM AM PM PM PM
+‡945p j720p †700p §600p †550p ♮315p k130p *840 §820 | 0 lve. Montreal, Que. {+ ♁ rail-auto} arr. | 900 940 1040 1115 445p 915p 1030p
+955p 730p i710p i609p i559p 324p 139p 849 830 | 3.9 Mount Royal {+ ⊡ ♁} | i850 930 i1030 1105 435p 905p 1020p
+q1030p 802p 745p 642p 635p 402p 218p 923 902 | 19.2 Pointe aux Trembles {+ ♁} | *810 856 1000 1033 402p 832p 945p
+PM 808p PM - - 408p 224p 930 908 | 22.4 Charlemagne {♁} | AM 845 - r1025 355p 826p 937p
+. 820p . 657p 652p 425p 236p 943 920 | 29.6 L'Assomption {+ ♁} | . 832 943 r1012 340p 815p 922p
+. 825p . 705p 658p 437p 242p 948 925 | 32.6 arr. L'Epiphanie {+ ♁} lve. | . 825 †938 r1007 †335p 810p §915p
+---
+. 825p . PM PM 437p 242p AM 925 | 32.6 lve. L'Epiphanie arr. | . 825 AM ¶AM PM 810p PM
+. 849p . . . 459p 304p . 949 | 41.2 St. Jacques {+ ♁} | . 755 . . . 745p .
+. f851p . . . f504p f306p . f951 | 42.0 St. Alexis | . f750 . . . f742p .
+. f902p . . . f519p f317p . f1002 | 46.4 Cordon | . f735 . . . f730p .
+. f910p . . . f525p f325p . f1010 | 48.7 Hamilton | . f725 . . . f725p .
+. 915p . . . 530p 330p . 1015 | 50.2 Rawdon, Que. {+ ♁} | . †720 . . . §720p .
+. PM . . . PM PM . AM | ^ ARRIVE] [LEAVE | . AM . . . PM .
+
+[table 62] Toronto-St. Catharines-Welland-Port Colborne (Rail-Bus Service)
+at: 0.11 0.81 0.53 0.945
+date: 1948-02-29
+cols: 89-90 83-86 101-102 | 93-94 95-6 107-108
+kind 89-90,83-86,101-102,93-94,95-6,107-108 rows St. Catharines lve to Port Colborne = Bus
+PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM
+*730p †135p †800 | 0 Toronto | 855 325p 940p
+918p 405p 1008 | 71.2 arr. St. Catharines {+} lve. | †709 †124p *728p
+[Bus] [Bus] [Bus] | - | [Bus] [Bus] [Bus]
+*920p †410p †1010 | lve. St. Catharines {+} arr. | 703 116p 720p
+1000p 445p 1045 | arr. Welland {+} lve. | 630 1245p 645p
+1020p 505p 1105 | Port Colborne {+} | †605 †1220p *620p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM
+[note] Table 62: Passengers hand baggage and steamer trunks will be handled—not commercial baggage. Passes are not honored on the Bus Service.

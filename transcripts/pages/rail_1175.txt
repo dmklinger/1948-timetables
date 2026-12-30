@@ -1,0 +1,411 @@
+format: 2
+page: rail_1175
+printed: 1165
+kind: timetable
+company: Canadian Pacific Railway
+text: World's Greatest Travel System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+b = Tuesday, Thursday and Saturday
+c = Tuesday only
+d = Monday, Wednesday and Friday
+f = stops on signal
+h = Tuesday and Friday
+k = Saturday only
+n = Mon. only
+o = Mon. and Thurs.
+p = Fri. only
+t = Wed. only
+v = Wed. and Sat.
+x = daily except Sun. and Mon.
+z = Thurs. only
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+
+[table 58] Brandon and Lenore
+at: 0.09 0.11 0.36 0.20
+date: 1948-02-29
+clock: Central
+cols: 217 | 218
+kind 217,218 = Mixed train
+h820 | 0 lv Brandon {+ ‖ ♁} ar | 420p
+935 | 16.3 Forrest {♁} | 330p
+1035 | 35.3 Wheatland {♁} | 220p
+1107 | 43.7 Bradwardine {♁} | 155p
+1122 | 46.7 Harding {♁} | 140p
+1142 | 50.3 Kenton {♁} | 125p
+1210p | 57.2 ar Lenore {♁} lv | h105p
+
+[table 62] North Portal and Moose Jaw
+at: 0.36 0.11 0.63 0.20
+date: 1948-02-29
+clock: Mountain
+cols: 13 | 14
+name 13,14 = Soo-Dominion
+*220p | 0 lv North Portal {♁} (M.T.) ar | 130p
+310p | 23.1 Estevan {+ ♁} | 1235p
+445p | 76.3 Weyburn {+ ‖ ♁} | 1105
+512p | 93.3 Yellow Grass {♁} | 1026
+548p | 113.7 Milestone {♁} | 950
+627p | 135.8 Rouleau {♁} | 912
+710p | 160.6 Pasqua {♁} | 835
+730p | 167.5 ar Moose Jaw {+ ‖ ♁} lv | *820
+
+[table 61] Winnipeg and Great Falls
+at: 0.09 0.20 0.63 0.345
+date: 1948-02-29
+clock: Central
+cols: 102 208 206 | 101 207 205 103
+kind 208,207,205 = Mixed train
+note 206 rows Birds Hill to St. Ouens = Via Oakbank.
+PM . AM | ^ LEAVE] (C.T.) [ARRIVE | AM . . PM
+†515p . v700 | 0 Winnipeg {+ ‖ ♁} | 1015 . 340p 830p
+530p . - | 7.9 Birds Hill {♁} | 958 . 315p 813p
+f540p . - | 14.8 Gonor | f948 . f255p f803p
+550p . - | 21.5 East Selkirk {♁} | 938 . 240p 753p
+603p . - | 29.1 Tyndall {♁} | 926 . 200p 741p
+613p . - | 35.6 Beausejour {♁} | 917 . 130p 732p
+618p . - | 38.6 St. Ouens | f911 . 1245p 726p
+630p PM 845 | 44.8 ar Molson {♁} lv | 900 AM h1230p 715p
+640p z115p AM | 44.8 lv Molson ar | 900 1135 PM 715p
+656p f135p . | 49.7 Buchan | 842 f1117 . f700p
+711p f200p . | 55.7 Milner Ridge | 827 f1100 . f648p
+735p 230p . | 65.8 Lac du Bonnet {♁} | 805 1025 . 630p
+835p 400p . | 80.3 Great Falls | x720 p845 . §550p
+PM PM . | ^ ARRIVE] [LEAVE | AM AM . PM
+
+[table 63] Winnipeg-Arborg
+at: 0.09 0.345 0.36 0.45
+date: 1948-02-29
+clock: Central
+cols: 107 211 | 108 212
+kind 211,212 = Mixed train
+PM . | ^ LVE.] (C.T.) [ARR. | AM .
+d505p b330p | 0 Winnipeg {+ ‖ ♁} | 935 1205p
+532p 415p | 13.5 Stony Mountain {♁} | 905 1115
+546p 450p | 20.1 Stonewall {♁} | 853 1025
+626p 620p | 39.6 Teulon {♁} | 812 845
+642p 645p | 47.8 Komarno {♁} | 757 810
+724p 751p | 68.7 Rembrandt | 715 700
+745p 820p | 76.2 Arborg {♁} | d700 b630
+PM PM | ^ ARR. ] [LVE. | AM AM
+
+[table 66] Souris-Wolseley
+at: 0.09 0.455 0.36 0.57
+date: 1948-02-29
+clock: Central
+cols: 245 | 246
+kind 245,246 = Mixed train
+note 245,246 = AM and PM are printed beside the figures
+n700 | 0 lv Souris {+ ♁} ar | k525p
+720 | 5.4 Schwitzer {♁} | 505p
+n830 | 31.5 Pipestone {♁} | k345p
+d920 | 37.9 lv Reston {♁} ar | b310p
+1040 | 65.7 Maryfield {♁} | 140p
+1110 | 73.0 Fairlight {♁} | 115p
+1230p | 89.5 Wawota {‖ ♁} | 1220p
+135p | 106.6 Kennedy {♁} | 1125
+200p | 115.8 Bender {♁} | 1055
+245p | 129.3 Windthorst {♁} | 1020
+330p | 143.5 Baring {♁} | 935
+d450p | 160.3 Wolseley {♁} | b840
+
+[table 64] Moose Jaw, Vanguard and Swift Current
+at: 0.36 0.345 0.69 0.485
+date: 1948-02-29
+clock: Mountain
+cols: 495 405 411 | 406 494 412
+kind 495,405,411,406,494,412 = Mixed train
+p1030 . c825 | 0 Moose Jaw {+ ‖ ♁} | . 145p 345p
+140p . 1135 | 50.0 Coderre {♁} | . 1115 1205p
+230p . 1225p | 60.8 Shamrock {♁} | . 1035 1105
+310p . 105p | 69.3 Kelstern {♁} | . 1000 1030
+405p . 200p | 83.9 Dendron | . 905 935
+430p . 225p | 90.1 Hallonquist {♁} | . 845 915
+455p . 250p | 95.9 Braddock | . 825 855
+525p . 320p | 105.7 McMahon | . 755 825
+600p PM 400p | 115.2 ar Wymark {♁} lv | PM 720 750
+---
+. v1245p . | 0 lv Meyronne ar | 1215p . .
+. 235p . | 32.5 lv Vanguard ar | 900 . .
+---
+600p 440p 400p | 115.2 lv Wymark ar | 650 720 750
+700p 540p 500p | 131.0 ar Swift Current {+} lv | v600 z630 n700
+
+[table 65] Lanigan and Gronlid
+at: 0.36 0.485 0.63 0.57
+date: 1948-02-29
+clock: Mountain
+cols: 327 | 328
+note 327,328 = AM and PM are printed beside the figures
+†1040 | lv Regina {+ ‖} (M.T.) ar | 400p
+†330p | 0 lv Lanigan {‖ ♁} ar | 1135
+402p | 17.0 Leroy {♁} | 1056
+422p | 29.7 Watson {♁} | 1031
+500p | 49.8 Naicam {♁} | 950
+610p | 82.8 Melfort {♁} | 830
+720p | 101.8 ar Gronlid lv | †730
+
+[table 67] Bredenbury and Nipawin
+at: 0.36 0.57 0.63 0.665
+date: 1948-02-29
+clock: Mountain
+cols: 329 | 330
+note 329,330 = AM and PM are printed beside the figures
+b845 | 0 lv Bredenbury (M.T.) ar | 535p
+1210p | 67.9 lv Sheho {♁} (M.T.) ar | 300p
+1225p | 73.8 Goudie | 245p
+1240p | 80.3 Layco | 230p
+102p | 91.1 Fishing Lake | 207p
+135p | 103.4 Wadena {♁} | 141p
+225p | 120.9 Fosston | 100p
+415p | 157.5 Sylvania {♁} | 1115
+450p | 168.3 Tisdale {♁} | 1048
+620p | 205.5 ar Nipawin {♁} lv | d920
+
+[table 68] Brandon and Portage la Prairie
+at: 0.09 0.575 0.36 0.67
+date: 1948-02-29
+clock: Central
+cols: 220 | 219
+kind 220,219 = Mixed train
+v715 | 0 Brandon {+ ‖ ‖ ♁} | 415p
+835 | 23.8 Varcoe {♁} | 255p
+940 | 42.4 Brookdale {♁} | 148p
+1022 | 52.6 Wellwood {♁} | 103p
+1155 | 79.3 ar MacGregor {♁} lv | 1145
+100p | 101.5 Portage la Prairie {+ ♁} | o1045
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 69] Brandon, Minnedosa and Miniota
+at: 0.09 0.675 0.36 0.77
+date: 1948-02-29
+clock: Central
+cols: 221 215 | 222 216
+kind 221,215,222,216 = Mixed train
+o730 h600 | 0 Brandon {+ ‖ ♁} | 505p 505p
+845 650 | 16.3 Forrest {♁} | 415p 410p
+915 710 | 23.8 Varcoe | 355p 345p
+---
+1005 745 | 35.8 Rapid City {♁} | 315p h255p
+1100 . | 51.3 ar Minnedosa {+ ♁} lv | o225p .
+---
+AM 1100 | 77.1 Miniota {♁} | PM h1205p
+. AM | ^ ARRIVE] [LEAVE | . PM
+
+[table 70] Saskatoon and Baljennie
+at: 0.09 0.77 0.37 0.85
+date: 1948-02-29
+clock: Mountain
+cols: 437 | 438
+kind 437,438 = Mixed train
+note 437,438 = AM and PM are printed beside the figures
+z815 | 0 lv Saskatoon {+ ‖ ♁} (M.T.) ar | 550p
+f835 | 7.4 Cory | f535p
+920 | 24.5 Asquith | 435p
+1035 | 44.6 Arelee | 315p
+1145 | 56.3 Sonningdale | 225p
+1215p | 65.2 Spinney Hill | 150p
+1245p | 71.4 ar Baljennie lv | z130p
+
+[table 71] Estevan-Neptune-Minton
+at: 0.09 0.855 0.37 0.955
+date: 1948-02-29
+clock: Mountain
+cols: 409 433 | 410 434
+kind 409,433,410,434 = Mixed train
+n630 h630 | 0 Estevan {+ ‖ ♁} | 205p 645p
+850 850 | 32.0 ar Bromhead {♁} lv | 1155 450p
+---
+1005 . | 54.1 ar Neptune lv | n1035 .
+---
+AM 850 | 32.0 lv Bromhead ar | AM 450p
+. 1240p | 79.0 Minton | . h125p
+. PM | ^ ARRIVE] [LEAVE | . PM
+
+[table 72] Medicine Hat-Lomond-Aldersyde
+at: 0.37 0.665 0.69 0.79
+date: 1948-02-29
+clock: Mountain
+cols: 665 653 | 538-652 666
+kind 665,653,666 = Mixed train
+note 538-652 = Printed 538-M652. From Blackie to Calgary the column is split in two; the mark AM stands in the left half on the Calgary row
+note 653,538-652 rows Suffield to Grantham = See Note ⊡
+note ⊡ = Regular service between Suffield and Grantham temporarily discontinued.
+. . | Medicine Hat {+ ‖ ♁} | . .
+PM . | 0 Suffield {♁} | . AM
+h1245p . | 45.9 Grantham | . 1150
+445p v915 | 84.3 Lomond {♁} | 410p h845
+PM 1200{Noon} | 124.1 Arrowwood {♁} | 100p AM
+. 310p | 151.0 Blackie {♁} | 1048/1048 .
+. 410p | 164.0 Aldersyde {♁} | o930/1020 .
+. 1055p | 197.2 ar Calgary {+ ‖ ♁} lv | ./*915 .
+
+[table 73] Fox Valley and Empress
+at: 0.37 0.79 0.69 0.855
+date: 1948-02-29
+clock: Mountain
+cols: 671 | 672
+kind 671,672 = Mixed train
+note 671,672 = AM and PM are printed beside the figures
+t830 | 0 lv Fox Valley ar | 530p
+1205p | 31.6 Schuler {‖ ♁} | 200p
+400p | 69.5 ar Leader {♁} lv | 900
+545p | 93.1 ar Empress {♁} lv | c630
+
+[table 74] Regina, Valeport, Colonsay
+at: 0.37 0.855 0.69 0.955
+date: 1948-02-29
+clock: Mountain
+cols: 301 | 302
+note 301,302 = AM and PM are printed beside the figures
+†840 | 0 lv Regina {+ ‖ ♁} ar | 615p
+f929 | 25.7 Valeport | f518p
+954 | 39.7 Kedleston {♁} | 447p
+1052 | 69.7 Liberty {♁} | 354p
+1121 | 83.8 Imperial {♁} | 327p
+1135 | 90.9 Simpson {♁} | 315p
+1203p | 104.6 Renown {♁} | 252p
+1230p | 117.8 Young {♁} | 231p
+105p | 133.9 ar Colonsay {♁} lv | †205p
+
+[table 76] Regina, Lanigan-Saskatoon-Prince Albert-Nipawin
+at: 0.63 0.12 0.96 0.345
+date: 1948-02-29
+clock: Mountain
+cols: 303 327 60 | 328 59 304
+PM AM AM | ^ LVE.] (M.T.) [ARR. | PM PM AM
+*1155p †1040 †925 | 0 Regina {+ ‖ ‖ ♁} | 400p 450p 510
+- 1131 - | 25.7 Valeport | 304p - -
+---
+1257 1142 - | 30.7 Silton {♁} | 254p 352p 406
+122 1210p 1045 | 43.8 Bulyea {‖ ‖ ♁} | 230p †330p 343
+139 1235p AM | 51.2 Strasbourg {♁} | 210p PM 331
+242 140p . | 82.0 Nokomis | 112p . 242
+335 240p . | 105.5 ar Lanigan {♁} lv | †1220p . *200
+650 PM . | 181.3 Saskatoon {+ ‖ ‖ ♁} | PM . *1120p
+AM . . | ^ ARRIVE] [LEAVE | . . PM
+---
+*410 . . | 105.5 lv Lanigan {‖ ‖ ♁} ar | . . 1255
+500 . . | 132.0 Humboldt {♁} | . . 1156p
+621 . . | 162.2 St. Benedict {♁} | . . 1047p
+704 . [M] | 182.6 Crystal Springs {♁} | . [M] 1005p
+740 [334] [442] | 199.9 Northway {♁} | [333] [441] 930p
+825 PM AM | 218.9 ar Prince Albert {♁} lv | AM PM *845p
+AM h500p o920 | 218.9 lv Prince Albert ar | 1150 505p PM
+. 702p 1210p | 252.8 Weirdale | 952 200p .
+. 826p 300p | 284.1 Choiceland | 831 1040 .
+. 904p 415p | 297.5 Love | 755 935 .
+. 940p 550p | 310.6 Nipawin {♁} | h720 v830 .
+. PM PM | ^ ARRIVE] [LEAVE | AM AM .
+
+[table 77] Prince Albert-Meadow Lake
+at: 0.69 0.345 0.96 0.42
+date: 1948-02-29
+clock: Mountain
+cols: 453 455 | 460 458
+kind 453,455,460,458 = Mixed train
+n900 p700 | 0 Prince Albert {♁} | 430p 435p
+350p 100p | 94.4 Leoville | 1100 1150
+730p 440p | 153.6 Meadow Lake | z730 k800
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 78] Moose Jaw and Macklin
+at: 0.69 0.42 0.96 0.68
+date: 1948-02-29
+clock: Mountain
+cols: 311 481 | 312 480
+kind 481,480 = Mixed train
+AM . | ^ LVE.] (M.T.) [ARR. | PM .
+†1125 . | 0 Moose Jaw {+ ‖ ‖ ♁} | 455p .
+1159 . | 15.8 Tuxford {♁} | 420p .
+1227p . | 30.9 Keeler {♁} | 357p .
+1241p . | 38.2 Brownlee {♁} | 345p .
+1256p . | 45.5 Eyebrow {♁} | 333p .
+129p . | 60.7 Bridgeford {♁} | 307p .
+158p . | 76.7 Elbow {♁} | 235p .
+218p . | 84.5 Loreburn {♁} | 218p .
+243p . | 91.6 Strongfield {♁} | 200p .
+300p . | 97.2 Hawarden {♁} | 148p .
+325p . | 108.0 Glenside {♁} | 126p .
+338p . | 113.3 Broderick {♁} | 114p .
+420p . | 119.4 Outlook {‖ ‖ ♁} | 100p .
+508p . | 141.7 Milden {♁} | 1143 .
+600p . | 165.0 Rosetown {♁} | 1053 .
+650p . | 181.4 Herschel {♁} | 1010 .
+723p . | 197.8 Plenty {♁} | 940 .
+736p AM | 204.7 Druid {♁} | 926 PM
+825p t900 | 221.9 Kerrobert {♁} | 850 630p
+914p 1035 | 245.8 Salvador {♁} | 748 500p
+930p 1115 | 253.2 Denzil {♁} | 732 425p
+947p 1145 | 261.2 Primate {♁} | 715 340p
+1005p 1205p | 268.3 ar Macklin {♁} lv | †650 c250p
+
+[table 79] Wilkie-Kerrobert
+at: 0.69 0.68 0.96 0.73
+date: 1948-02-29
+clock: Mountain
+cols: 414 | 413
+kind 414,413 = Mixed train
+note 414,413 = AM and PM are printed beside the figures
+c930 | 0 lv Wilkie {♁} (M.T.) ar | 530p
+f1000 | 8.4 Reford | f455p
+100p | 44.6 ar Kerrobert {♁} lv | c215p
+
+[table 80] Wilkie-Kelfield
+at: 0.69 0.73 0.96 0.775
+date: 1948-02-29
+clock: Mountain
+cols: 418 | 417
+kind 418,417 = Mixed train
+note 418,417 = AM and PM are printed beside the figures
+z1000 | 0 lv Wilkie {♁} (M.T.) ar | 445p
+1200{Noon} | 26.1 Handel {♁} | 250p
+1245p | 35.4 ar Kelfield {♁} lv | z200p
+
+[table 81] North Battleford-Meadow Lake
+at: 0.69 0.78 0.96 0.825
+date: 1948-02-29
+clock: Mountain
+cols: 457-459 | 456-454
+kind 457-459,456-454 = Mixed train
+note 457-459 = Printed M457-M459
+note 456-454 = Printed M456-M454
+note 457-459,456-454 = AM and PM are printed beside the figures
+t900 | 0 North Battleford | 630p
+300p | 88.7 ar Leoville lv | 1120
+700p | 147.8 ar Meadow Lake lv | c730
+
+[table 82] Outlook, Matador and McMorran
+at: 0.69 0.825 0.96 0.90
+date: 1948-02-29
+clock: Mountain
+cols: 421 427 | 422 428
+kind 421,427,422,428 = Mixed train
+h1130 n700 | 0 Outlook {‖ ‖} | 205p 615p
+130p 830 | 22.3 Milden | 1250p 508p
+400p 1020 | 53.0 Gunnworth {♁} | 1020 300p
+---
+745p . | 91.5 Kyle {♁} | 650 .
+805p . | 96.6 ar Matador lv | v620 .
+---
+PM 1220p | 83.1 McMorran | AM n1255p
+. PM | ^ ARRIVE] [LEAVE | . PM
+
+[table 83] Calgary-Bassano
+at: 0.69 0.90 0.96 0.955
+date: 1948-02-29
+clock: Mountain
+cols: 4 2 | 3 1
+*840p *700 | 0 lv Calgary {+ ‖} (M.T.) ar | 820 1020p
+f914p 736 | 20.7 Langdon {♁} | f736 935p
+933p 757 | 34.8 Strathmore {♁} | 715 912p
+1003p 830 | 55.5 Gleichen {♁} | 647 843p
+1045p 930 | 82.7 ar Bassano {+ ♁} lv | *605 *800p
