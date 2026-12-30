@@ -1,0 +1,170 @@
+format: 2
+page: rail_0998
+printed: 988
+kind: timetable
+company: Chicago, Milwaukee, St. Paul and Pacific R.R.
+text: Fast Schedules between Chicago and Madison via Milwaukee, also Janesville
+text: Central Standard time.
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+a = Stops to leave passengers from Chicago or to take passengers for Calmar or beyond.
+b = Daily, except Saturday and Sunday.
+c = Stops to take revenue passengers for Milwaukee or beyond.
+e = Stops Sunday and holidays to take or leave revenue passengers.
+f = Stops on signal to take or leave passengers.
+g = Stops to take or leave revenue passengers for or from Nos. 21 and 27; see Table 9.
+j = Stops to leave revenue passengers from Milwaukee or beyond.
+k = Saturday only.
+n = Stops to leave revenue passengers from Watertown or beyond.
+o = Stops on flag to leave or take revenue passengers.
+q = Stops Sundays to take passengers for beyond Brookfield.
+t = Stops to leave revenue passengers from Madison or beyond.
+u = Stops to leave revenue passengers from Chicago and to take revenue passengers for west of Marquette.
+v = Stops to take revenue passengers for Chicago.
+w = Stops to leave revenue passengers from west of Brookfield.
+x = Tuesday, Thursday and Saturday.
+y = Monday, Wednesday and Friday
+z = Saturday and Sunday only.
+♯ = Stops Sunday only to leave revenue passengers.
+□ = Stops daily, except Sunday and New Year's Day, Memorial Day, July 4th, Labor Day, Thanksgiving and Christmas.
+√ = Stops to leave revenue passengers from Waukesha or beyond.
+● = Stops Sundays to take revenue passengers for Madison.
+■ = Flag stop week-days; regular stop Sunday.
+Ψ = Motor.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 16] Chicago-Walworth-Janesville-Madison
+at: 0.11 0.14 0.95 0.385
+date: 1948-02-22
+clock: Central
+cols: 147 3 151 131 11 141 139 159 143 137 145-113 117 135 | 130 134 136 138 22 140 20 144 152 118 156-158
+name 3 rows Deerfield to Spring Grove = The Marquette (printed sideways)
+name 11 rows Rondout to Ingleside = The Sioux (printed sideways)
+name 117 rows Western Avenue to Ingleside = The Varsity (printed sideways)
+name 22 rows Libertyville to Long Lake = The Sioux (printed sideways)
+name 20 rows Western Avenue to Ingleside = The Varsity (printed sideways)
+name 118 rows Western Avenue to Ingleside = The Marquette (printed sideways)
+PM PM PM PM PM PM PM PM PM PM . AM AM | ^ LVE.] (Union Sta.) [ARR. | AM AM AM AM AM AM AM PM PM PM .
+*1145p *1030p *930p *648p *645p †541p b515p k445p b445p †305p ‡1150 *920 †715 | 0 Chicago (C.T.) {+ ♁ rail-auto} | 642 805 814 838 850 940 1050 115p 430p 750p *930p
+1153p - 938p 656p - 549p 523p 453p 453p 313p 1158 - 723 | 3 Western Avenue {♁} | 632 755 804 828 840 930 - 105p 420p - 920p
+1237 - 1022p 740p - 623p 559p - - 408p 1243p - 820 | 23 Deerfield {+} | 555 - 724 753 t814 846 - 1219p 330p - 831p
+f1250 - - 753p - - o612p - - f420p f1255p - 837 | 32 Rondout {♁} | f546 o704 - - - f835 - 1208p f318p - ■820p
+1256 - 1040p 758p - 641p 618p 530p - 426p 101p - 843 | 36 Libertyville {+ ♁} | 539 - 710 736 - 830 - 1202p 312p - 815p
+104 - 1048p 805p - 648p 626p 538p - 434p 108p - 853 | 41 Gray's Lake {♁} | 532 651 - 728 - 822 - 1153 301p - 805p
+109 - 1053p 815p - 700p 632p 544p 539p 438p 113p - 900 | 44 Round Lake {♁} | 528 - 657 722 - 816 - 1148 256p - 800p
+114 - 1058p 823p - f707p 637p 549p - 442p 117p - f905 | 46 Long Lake | f524 640 - 717 - 811 - 1144 252p - 755p
+119 - 1103p 829p - 714p 644p 557p - 448p 123p - 913 | 48 Ingleside {♁} | 520 634 - - - 805 - 1139 248p - 750p
+125 - 1110p 835p - 722p 653p 602p 547p 455p ‡130p 1020 920 | 50 Fox Lake {♁} | †517 †630 †648 710 e742 †802 954 *1135 b245p □655p *742p
+AM - PM PM - PM PM f610p f552p PM §f139p - AM | 54 Spring Grove {♁} | AM AM AM f703 - AM - AM PM - §728p
+. - . . - . . f614p f555p . f143p - . | 56 Solon Mills | . . . f659 - . - . . - f724p
+. - . . - . . f637p f609p . f204p - . | 68 Zenda, Wis. {♁} | . . . f644 - . - . . - f710p
+. 1156p . . 811p . . 650p 620p . §215p 1050 . | 74 Walworth {+ ♁} | . . . †635 709 . 923 . . 626p §700p
+. - . . - . . PM PM . PM g1100 [33] | 82 Bardwell | . . . AM - . - . [26] - PM
+. - . . - . . . . . . f1110 Ψ | 89 Avalon {♁} | . . . . - . - . Ψ - .
+. 1228 . . 845p . . . . . . 1125 AM | 99 arr Janesville {+ ♁} lve | . . . . 636 . 855 . PM 557p .
+---
+. 1232 . . 849p . . . . . . 1129 *820 | 99 lve Janesville arr | . . . . 631 . 853 . 630p 553p .
+. - . . f901p . . . . . . - 840 | 107 Milton Junction {+ ♁} | . . . . - . f840 . 611p - .
+. a1253 . . 913p . . . . . . 1151 851 | 115 Edgerton {+ ♁} | . . . . 602 . 830 . 600p 529p .
+. a104 . . 928p . . . . . . 1204p 904 | 124 Stoughton {+ ♁} | . . . . 549 . 817 . 549p 515p .
+. - . . - . . . . . . - f908 | 127 Lake Kegonsa | . . . . - . - . - - .
+. - . . u938p . . . . . . - 916 | 133 McFarland {♁} | . . . . - . v808 . 537p - .
+. - . . - . . . . . . - - | 134 Lake Waubesa | . . . . - . - . - - .
+. 124 . . 949p . . . . . . 1225p 930 | 140 Madison {+ ♁ rail-auto} | . . . . *526 . *800 . *525p *455p .
+. AM . . PM . . . . . . PM AM | ^ ARRIVE] LEAVE | . . . . AM . AM . PM PM .
+[note] Additional Trains: Leave Chicago §8 13 a.m., k12 10, k1 18, b4 48, §5 17 p.m., arrive Fox Lake 9 53 a.m., 1 55, 2 45, 6 03, 6 55 p.m. Leave Fox Lake †5 40, §6 35 a.m., z3 05, §5 15, ‡9 45 p.m., arrive Chicago 7 21, 8 05 a.m., 4 35, 6 55, 11 15 p.m.
+
+[table said] Chicago-Fox Lake
+from: note
+cols: - - - - -
+§813 k1210p k118p b448p §517p | lv Chicago
+953 155p 245p 603p 655p | ar Fox Lake
+
+[table said] Fox Lake-Chicago
+from: note
+cols: - - - - -
+†540 §635 z305p §515p ‡945p | lv Fox Lake
+721 805 435p 655p 1115p | ar Chicago
+
+[note] For other trains between Chicago, Janesville and Madison, see Table 13.
+
+[table 17] Chicago-Milwaukee-Watertown-Madison
+at: 0.11 0.42 0.95 0.67
+date: 1948-03
+clock: Central
+cols: 7-111 19-27 23-7-11 23 101-47 101-29 55-21-117 55-33 | 12 20-8-28 28 46 14 118-6-58 40-58
+name 55-33 = "On Wisconsin." (printed sideways)
+name 14 = "On Wisconsin." (printed sideways)
+note 23-7-11,55-21-117 rows Nashotah to Marshall = Via Waukesha. (printed sideways)
+note 20-8-28,118-6-58 rows Okauchee to Marshall = Via Waukesha. (printed sideways)
+PM PM PM PM PM PM AM AM | ^ LEAVE] (Central time.) (Union Station.) [ARRIVE | AM PM PM PM PM PM PM
+*620p §505p *350p †350p k100p b100p *130 *130 | 0 Chicago {+ ♁ rail-auto} | 1040 121p 121p 520p 940p 1030p 1030p
+- - - - - - - - | 3 Western Avenue {♁} | - - - - - ♯1020p ♯1020p
+740p 630p 515p 515p 215p 215p 305 305 | 85 arr Milwaukee {+ ♁ rail-auto} lve | 915 1201p 1201p 400p 805p 900p 900p
+755p 705p 540p 530p 218p 218p 820 735 | 85 lve Milwaukee arr | 820 1126 1150 351p 642p 815p 850p
+●804p 717p f552p 541p f228p - 831 745 | 90 Wauwatosa {♁} | 806 1113 - 341p 632p 800p 836p
+- - q605p 548p - - 838 - | 95 Elm Grove {♁} | 758 1106 - - - √754p w-
+- - 615p f557p - - 850 - | 99 Brookfield {♁} | 750 1100 - - - 745p n822p
+- - . f601p - - . - | 102 Duplainville | f745 . - - - . n818p
+- 739p . 607p j243p - . 803 | 105 Pewaukee {♁} | 742 . - - - . 813p
+- - . 617p j249p - . - | 110 Hartland {♁} | 735 . - - 611p . 806p
+- - . 622p j253p - . - | 113 Nashotah {♁} | 729 . - - - . 801p
+- - . 626p j256p - . - | 115 Okauchee {♁} | 725 . - - - . 756p
+833p 755p . 636p 302p 253p . 818 | 118 Oconomowoc {+ ♁} | 720 . 1114 315p 601p . 751p
+- - . 643p - - . - | 124 Ixonia {♁} | 710 . - - - . f741p
+848p 810p . 655p 315p 306p . 833 | 131 arr Watertown {+ ♁} lve | †700 . 1100 301p 546p . 732p
+849p 810p . 657p 316p 307p . 834 | 131 lve Watertown arr | AM . 1059 300p 545p . 730p
+- - . - - - . - | 139 Hubbellton {♁} | . . - - - . f721p
+j905p 827p . 716p 329p - . 849 | 144 Waterloo {♁} | . . 1045 - 530p . 712p
+- - . - j333p - . 855 | 148 Marshall {♁} | . . - - v524p . 707p
+- - . - - - . - | 150 Deansville | . . - - - . -
+j916p f840p . 728p j343p j331p . 908 | 156 Sun Prairie {♁} | . . c1032 - 514p . 657p
+- - . - - - . - | 160 Burke | . . - - - . -
+935p 859p . 746p 402p 348p . 930 | 167 Franklin Street (Madison) {+ ♁} | . . 1016 221p 456p . 640p
+940p 908p 949p 755p 407p 353p 1225p 935 | 168 Madison {+ ♁ rail-auto} | . *800 *1010 *215p †451p *455p §635p
+PM PM PM PM PM PM PM AM | ^ ARRIVE] [LEAVE | . AM AM PM PM PM PM
+
+[table 18] Milton-Milton Junction-Janesville
+at: 0.11 0.675 0.53 0.75
+date: 1948-02-22
+clock: Central
+cols: 26 700 210 20 | 33 801 601 11
+kind 26,700,33,801 = Motor
+Ψ ΨPM AM . | ^ LEAVE] [ARRIVE | Ψ ΨAM PM .
+PM *750p *1010 *AM | Milton {+ ♁} | AM 926 618p PM
+*611p . . f840 | Milton Junction {+ ♁} | 840 . . 901p
+- - - - | Anderson | - - - -
+630p 815p 1030 853 | Janesville {+ ♁} | *820 *905 *558p *849p
+PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM
+
+[table 19] Chicago-Janesville-Mineral Point
+at: 0.11 0.755 0.53 0.945
+date: 1948-02-22
+clock: Central
+cols: 193 91 117-21 | 6-118 24-6-118 194
+. . AM | ^ (Central time.) (Union Station.) | PM PM .
+. . *920 | 0 lv Chicago {+ ♁} ar | 750p 750p .
+. . 1125 | 99 ar Janesville {+ ♁} lv | 557p 557p .
+---
+. [Mix.] *820 | 0 lv Milwaukee {+} ar | 815p 815p .
+. AM 1030 | 71 ar Janesville lv | 558p 558p .
+---
+. †730 *1130 | 0 lv Janesville {+ ♁} ar | 535p 545p .
+. 745 f1150 | 8 Hanover | f510p f530p .
+. 800 1202p | 12 Orfordville {♁} | 500p f521p .
+[Mix.] 815 1217p | 19 Brodhead {+ ♁} | 445p 510p [Mix.]
+PM AM 1229p | 25 Juda {♁} | 425p f458p AM
+x125p . 1255p | 34 Monroe {+ ♁} | 405p 443p 1140
+200p . 115p | 42 Browntown {♁} | 333p f423p 1110
+220p . 125p | 47 South Wayne | 318p f413p 1050
+325p . 153p | 56 Gratiot {♁} | 255p 353p 1030
+400p . 225p | 66 Darlington {+ ♁} | 225p 330p 735
+430p . 240p | 72 Calamine {♁} | 205p 317p 705
+500p . 300p | 82 Mineral Point {+ ♁} | †140p §305p y645
+PM . PM | ^ ARRIVE] [LEAVE | PM PM AM

@@ -1,0 +1,198 @@
+format: 2
+page: rail_0997
+printed: 987
+kind: timetable
+company: The Milwaukee Road (Chicago, Milwaukee, St. Paul and Pacific R.R.)
+text: The Marquette Serves Northern Iowa and Southern Minnesota
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+b = stops to leave revenue passengers from Madison and east or take revenue passengers for west of Marquette
+d = daily, except Saturday and Sunday
+f = stops on signal to take or leave passengers
+j = stops to leave from Calmar or points beyond, and on Sunday to leave from west of Marquette
+k = Saturday only
+o = stops on signal to take revenue passengers for Chicago
+r = stops Sunday to leave passengers from west of Marquette
+s = stops Sunday only
+t = stops to leave revenue passengers from Chicago and to take for west of Marquette
+u = connection made at Savanna
+v = Stops to leave passengers from or take for Chicago and Milwaukee
+y = stops Sunday only to take revenue passengers for Madison
+□ = Stops to take revenue passengers for points beyond Marquette and south of Calmar and to leave passengers from St. Paul and beyond
+♯ = Stops Sunday only to leave revenue passengers
+√ = Stops to take revenue passengers for points beyond Marquette and south of Calmar
+● = Stops to take passengers for Madison, Milwaukee and Chicago
+Ψ = Waits not exceeding 20 minutes for No. 26. See Table 8
+♮ = Waits not exceeding 30 minutes for No. 108. See Table 6
+⊙ = Stops to leave passengers from Chicago and to take passengers for Calmar and beyond
+⁚ (two dots, one over the other) = Stops to leave revenue passengers from Watertown and beyond
+◗ = Motor
+■ = Will wait for passengers from Train 23
+▲ = Mixed
+✤ = Stops on signal Sunday only
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[table 13] Chicago-Milwaukee-Waukesha-Madison-Prairie du Chien-Marquette
+at: 0.11 0.155 0.83 0.59
+date: 1948-02-22
+clock: Central
+cols: 3 7 19 23 23@2 101 101@2 55 55@2 33 | 22 32 28 28@2 46 14 58 58@2 26
+note 7,19,23@2,101,101@2,55@2 rows Waukesha to Milton = Via Watertown. See Table 17. (printed sideways)
+note 28@2,46,14,58@2 rows Waukesha to Milton = Via Watertown. See Table 17. (printed sideways)
+name 33 rows Milton to Janesville = Motor. (printed sideways)
+name 26 rows Middleton to Mazomanie = Motor. (printed sideways)
+. . . . . . . . . . | ^ (Central time.) (Union Station.) | . . . . . . . . .
+. PM PM PM PM PM PM AM AM . | ^ | . . PM PM PM PM PM PM .
+. *620p §505p *350p †350p k100p †100p *130 *130 . | 0 lv Chicago {+ ♁ rail-auto} ar | . . 121p 121p 520p *940p 1030p 1030p .
+. - - - - - - - - . | 3 Western Avenue | . . - - - - ♯1020p ‡1020p .
+. 740p 630p 515p 515p 215p 215p 305 305 . | 85 ar Milwaukee {+ ♁ rail-auto} lv | . . *1201p *1201p *400p *805p *900p §900p .
+---
+. [111-11] [27] [7-11] [23] [47] [29] [21-117] [33] . | ^ (Madison Division.) | . . [20-8] [28] [46] [14] [118-6] [40] .
+. PM PM PM PM PM PM AM AM . | ^ LEAVE] [ARRIVE | . . AM AM PM PM PM PM .
+. *755p §705p *540p †530p k218p d218p *820 *735 . | 85 Milwaukee {+ ♁ rail-auto} | . . 1126 1150 351p †642p 815p 850p .
+. y804p 717p f552p 541p f228p - 831 745 . | 90 Wauwatosa {♁} | . . 1113 - 341p 632p 800p 836p .
+. - - ■615p f557p - - 850 - . | 99 Brookfield {♁} | . . 1100 - - - 745p ⁚822p .
+. . . 632p . . . 904 . . | 106 Waukesha {+ ♁} | . . 1045 . . . 732p . .
+. . . 647p . . . 917 . . | 113 Genesee {♁} | . . 1031 . . . 717p . .
+. . . 654p . . . f921 . . | 116 North Prairie {♁} | . . 1025 . . . 712p . .
+. . . 704p . . . 928 . . | 122 Eagle {♁} | . . 1014 . . . 704p . .
+. . . 714p . . . 936 . . | 127 Palmyra {♁} | . . 1005 . . . 654p . .
+. . . 730p . . . 950 . . | 136 Whitewater {+ ♁} | . . 950 . . . 637p . .
+. . . f740p . . . 958 . . | 142 Lima Center | . . 936 . . . f626p . .
+. . . 750p . . . 1010 . . | 147 arr Milton {+ ♁} lve | . . 926 . . . 618p . .
+. . . 750p . . . 1010 . . | 147 lve Milton {+ ♁} arr | . . 926 . . . 618p . .
+. . . - . . . - . . | ar Milton Jn. {+ ♁} lv | . . f- . . . - . .
+PM . . 815p . . . 1030 . . | 156 arr Janesville lve | AM . *905 . . . *558p . .
+---
+*1030p . . *645p . . . *920 . . | 0 lv Chicago (Un. Sta.) {+} ar | 850 . 1050 . . . 750p . .
+1228 . . 845p . . . 1125 . AM | 99 arr Janesville {+} lve | 636 . 855 . . . 557p . PM
+---
+*1232 . . *849p . . . *1129 . *820 | 156 lve Janesville arr | 631 . 853 . . . 553p . 630p
+- . . f901p . . . - . 840 | 164 lv Milton Jn. {+ ♁} ar | - . f840 . . . - . 611p
+⊙- . . 913p . . . 1151 . 851 | 172 Edgerton {+ ♁} | 602 . 830 . . . 529p . 600p
+⊙- . . 928p . . . 1204p . 904 | 181 Stoughton {+ ♁} | 549 . 817 . . . 515p . 549p
+- . . - . . . - . f908 | 184 Lake Kegonsa | - . - . . . - . -
+- . . t938p . . . - . 916 | 190 McFarland {♁} | - . o808 . . . - . 537p
+- . . - . . . - . - | 191 Lake Waubesa | - . - . . . - . -
+. 935p 859p . 746p 402p 348p . 930 . | ar Franklin Street {+ ♁} lv | . . . 1016 221p 456p . 640p .
+124 940p 908p 949p 755p 407p 353p 1225p *935 930 | 197 ar Madison {+ ♁ rail-auto} lv | *526 AM *800 *1010 *215p †451p *455p §635p *525p
+---
+134 1000p PM 1000p PM PM PM PM †950 AM | 197 lve Madison arr | 511 915 AM AM PM PM 438p PM PM
+- - . - . . . . 1025 . | 204 Middleton {♁} | r- 858 . . . . - . .
+- - . - . . . . 1047 . | 212 Cross Plains {♁} | r- 838 . . . . - . .
+- - . - . . . . 1059 . | 216 Black Earth {♁} | r- 828 . . . . - . .
+- 1029p . 1029p . . . . 1109 . | 220 Mazomanie {+ ♁} | j- 820 . . . . - . .
+- - . - . . . . 1119 . | 226 Arena {♁} | r- 806 . . . . - . .
+- 1046p . 1046p . . . . 1133 . | 234 Spring Green {♁} | j- 749 . . . . v356p . .
+225 1102p . 1102p . . . . 1159 . | 240 Lone Rock {+ ♁} | 407 735 . . . . 348p . .
+- b1111p . b1111p . . . . 1209p . | 247 Avoca {♁} | r- 718 . . . . - . .
+- 1121p . 1121p . . . . 1222p . | 253 Muscoda {♁} | jv 703 . . . . ●333p . .
+- b1131p . b1131p . . . . 1237p . | 259 Blue River {♁} | r- 648 . . . . - . .
+256 1146p . 1146p . . . . 1257p . | 267 Boscobel {+ ♁} | 323 632 . . . . 319p . .
+- - . - . . . . 107p . | 273 Woodman {♁} | r- 617 . . . . - . .
+- 1201 . 1201 . . . . 117p . | 277 Wauzeka {♁} | jv 608 . . . . - . .
+- - . - . . . . 137p . | 287 Bridgeport {♁} | r- 548 . . . . - . .
+340 1230 . 1230 . . . . 145p . | 294 Prairie du Chien, Wis. {+ ♁} | 246 535 . . . . 251p . .
+355 1248 . 1248 . . . . †200p . | 296 Marquette, Iowa {+ ♁} | *232 †515 . . . . *242p . .
+AM AM . AM . . . . PM . | ^ ARRIVE] [LEAVE | AM AM . . . . PM . .
+[note] Advertisement in columns 23-55 of table 13: Buy United States Savings Bonds.
+
+[table 14] Chicago-Milwaukee-Calmar-Austin-St. Paul-Minneapolis
+at: 0.22 0.59 0.55 0.945
+date: 1948-02-22
+clock: Central
+cols: 123 121 3-103 | 118 122-22
+. . . | ^ (Central time.) (Union Station.) | . .
+. . PM | ^ | PM AM
+. . *1030p | 0 lve Chicago {+ rail-auto} arr | *750p 850
+. . 124 | 140 arr Madison {+ rail-auto} lve | *455p 526
+---
+. . *755p | 0 lv Milwaukee {+ ♁ rail-auto} ar | †642p .
+. . 940p | 83 arr Madison {+ rail-auto} lve | †451p .
+---
+. . *134 | 140 lve Madison {+ rail-auto} arr | *438p 511
+. . 403 | 239 lve Marquette {+ ♁} arr | *239p 225
+PM PM 521 | 281 arr Calmar {+ ♁} lve | *127p *1240
+---
+§245p †155p *550 | 281 lve Calmar {+ ♁} arr | 115p 1225
+- 200p - | 284 Conover {♁} | □- -
+f301p 211p 606 | 291 Ridgeway {♁} | □- 1207
+315p 225p 621 | 299 Cresco {+ ♁} | 1249p 1155p
+f329p 239p 636 | 310 Lime Springs | □- 1136p
+f336p 247p f643 | 315 Chester | □- f1128p
+345p 257p 653 | 323 Le Roy {+} | 1220p 1118p
+f355p 307p f703 | 331 Taopi {♁} | □- f1106p
+400p 314p 709 | 335 Adams | □- 1101p
+410p 324p - | 341 Rose Creek | □- f1052p
+420p 335p 730 | 349 arr Austin {+ ♁} lve | 1145 1040p
+425p 350p 745 | 349 lve Austin {+ ♁} arr | 1135 1025p
+- - - | 352 Ramsey | - -
+441p 409p 804 | 364 Blooming Prairie {+ ♁} | 1117 1003p
+f448p 418p - | 370 Bixby | □- -
+f454p f426p - | 376 Pratt | □- -
+505p 436p 829 | 382 Owatonna {+ ♁} | 1053 938p
+f511p 445p - | 387 Medford {♁} | □- f925p
+525p 500p 850 | 397 Faribault {+ ♁} | 1030 913p
+f538p 515p - | 407 Dundas {♁} | √- -
+545p 520p 907 | 410 Northfield {+ ♁} | 1009 849p
+f552p 530p - | 416 Castle Rock {♁} | √- -
+605p 605p 927 | 423 Farmington {♁} | 942 827p
+f619p 615p - | 430 Rosemount {♁} | 935 -
+635p 635p 953 | 443 Mendota {♁} | √- -
+700p 700p 1010 | 449 arr St. Paul {+ ♁ rail-auto} lve | 900 745p
+750p 750p 1050 | 460 Minneapolis {+ ♁ rail-auto} | *820 *700p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 15] Chicago-Savanna-Dubuque-La Crosse-St. Paul-Minneapolis
+at: 0.56 0.59 0.95 0.945
+date: 1948-02-22
+clock: Central
+cols: 35-37 102-23 103-21 | 22-103 24-102 38 36-24-102
+kind 35-37,38,36-24-102 = Motor
+. . . | ^ (Central time.) (Union Station.) | . . . .
+. . PM | ^ | . PM . .
+. . *1250p | 0 lv Chicago {+ ♁ rail-auto} ar | . 910p . 910p
+PM AM 310p | 138 arr Savanna lve | AM 639p AM 639p
+---
+*440p *925 . | lve Sioux Falls {+} arr | 1225 . u1115 .
+710p 1140 . | Sioux City {+ rail-auto} | 1008p . u825 .
+810p 1240p . | Omaha {+ rail-auto} | 920p . u800 .
+1050p 205p . | Des Moines {+ rail-auto} | 735p . u435 .
+436 612p . | arr Green Island {♁} lve | *336p . . .
+---
+*420 . 318p | 138 lve Savanna {+ ♁} arr | . 632p *845p 632p
+Ψ440 . - | 141 Sabula {♁} | . - f835p -
+♮500 *615p 337p | 153 Green Island {♁} | 305p 612p f820p 612p
+515 f629p f353p | 162 Bellevue {+ ♁} | f247p f542p 800p f542p
+600 708p 430p | 185 ar Dubuque {+} lv | *210p *505p *710p 505p
+620 PM PM | 185 lve Dubuque arr | PM PM †655p 440p
+627 . . | 187 arr Dubuque Shops lve | . . 650p 435p
+627 . . | 187 lve Dubuque Shops arr | . . 650p 430p
+- . . | 197 Specht's Ferry {♁} | . . - 408p
+703 . . | 205 Waupeton | . . 617p 354p
+711 . . | 209 North Buena Vista {♁} | . . - 346p
+✤720 . . | 213 Turkey River {♁} | . . - f338p
+735 . . | 220 Guttenberg {+ ♁} | . . 550p 328p
+755 . . | 229 Clayton {♁} | . . 528p f310p
+809 . . | 238 arr McGregor {+ ♁} lve | . . 514p 255p
+*817 . . | 240 ar Marquette {+ ♁} lv | . . 507p §250p
+†825 . . | 240 lve Marquette arr | . . 459p PM
+- . . | 247 Waukon Junc. {♁} | . . f445p .
+847 . . | 251 Harper's Ferry {♁} | . . 439p .
+915 . . | 266 Lansing {+ ♁} | . . 415p .
+938 . . | 278 New Albin {♁} | . . 336p .
+955 . . | 285 Reno {♁} | . . 322p .
+f1008 . . | 292 Brownsville {♁} | . . f310p .
+1029 . . | 301 La Crescent {♁} | . . 253p .
+†1044 . . | 305 arr La Crosse {+ ♁} lve | . . †245p .
+---
+†337p . . | 305 lve La Crosse arr | . . 143p .
+605p . . | 434 arr St. Paul {+ ♁ rail-auto} lve | . . 1040 .
+†645p . . | 445 ar Minneapolis {+ ♁ rail-auto} lv | . . †1000 .
+PM . . | ^ (Via L. C.-Riv. Div.) | . . AM .

@@ -1,0 +1,313 @@
+format: 2
+page: rail_1001
+printed: 991
+kind: timetable
+company: The Milwaukee Road (Chicago, Milwaukee, St. Paul and Pacific R.R.)
+text: Travel Problems? . . . Let Our Travel Specialists Solve Them!
+text: Branch Lines in Illinois-Indiana-Iowa
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Tuesday, Thursday and Saturday.
+b = Monday, Wednesday and Friday.
+c = Sunday, Monday, Wednesday and Friday only.
+f = Stops on signal to take or leave passengers.
+■ = Motor.
+□ = Mixed service.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 26] Chicago-Rockford-Janesville-Madison
+at: 0.11 0.165 0.60 0.37
+date: 1948-02-22
+clock: Central
+cols: 107 - 103 - 330-33 | 26-325 108 - 102 -
+kind 330-33,26-325 = Motor
+kind #2,#4,#8,#10 = Bus
+PM . PM . . | ^ LVE.] (Un. Sta.) [ARR. | . AM . PM .
+*625p . *1250p . . | 0 Chicago (C.T.) {+ rail-auto} | . 910 . 910p .
+822p . 209p . . | 80 arr Davis Junc. lve | . *705 . *744p .
+[Bus.] PM [Bus.] AM . | ^ | . [Bus.] PM [Bus.] PM
+*823p *745p *210p *705 . | 80 lv Davis Junc. {♁} ar | . 655 200p 730p 810p
+. . . . [Motor.] | 88 Camp Grant {+} | [Motor.] . . . .
+855p 815p 240p 735 *630{AM} | 92 Rockford {+ ♁ rail-auto} | 815p{PM} *625 *130p *700p *740p
+PM PM PM AM - | 97 Ruby | - AM PM PM PM
+. . . . - | 100 Latham Park | - . . . .
+. . . . - | 103 Roscoe | - . . . .
+. . . . 658{»} | 107 Rockton, Ill. {♁} | 745p{»} . . . .
+. . . . 704{»} | 110 ar Beloit, Wis. {+ ♁} lv | 733p{»} . . . .
+. . . . 725{»} | 110 lv Beloit, Wis. {+ ♁} ar | 700p{»} . . . .
+. . . . f745{»} | 120 Afton | f641p{»} . . . .
+. . . . 805{»} | 126 arr Janesville {+} lve | 632p{»} . . . .
+. . . . 820{»} | 126 lve Janesville {♁} arr | 630p{»} . . . .
+. . . . 840{»} | 134 Milton Junc. {+ ♁} | 611p{»} . . . .
+. . . . 851{»} | 141 Edgerton {+ ♁} | 600p{»} . . . .
+. . . . 904{»} | 151 Stoughton {+ ♁} | 549p{»} . . . .
+. . . . f908{»} | 154 Lake Kegonsa | - . . . .
+. . . . 916{»} | 160 McFarland {♁} | 537p{»} . . . .
+. . . . - | 161 Lake Waubesa | - . . . .
+. . . . 930{AM} | 166 ar Madison {+ ♁ rail-auto} lv | *525p{PM} . . . .
+[note] See Table 6 for Midwest Hiawatha connections at Davis Junc.
+[note] Advertisement under columns 107-Bus: Buy United States Savings Bonds.
+
+[table 27] Terre Haute-Seymour-Westport
+at: 0.60 0.165 0.95 0.525
+date: 1948-02-22
+clock: Central
+cols: 182 82 4 | 71 1 171
+. . ■AM | ^ Terre Haute (C.T.) | . ■PM .
+. . †645 | 0 lve Hulman St. arr | . 230p .
+. . f700 | 8 Keller | . f213p .
+. . f705 | 11 Blackhawk | . f208p .
+. . 712 | 15 Lewis {♁} | . 201p .
+. . 722 | 20 Coalmont {+ ♁} | . 152p .
+. . 730 | 23 Jasonville {+ ♁} | . 146p .
+. . 733 | 24 Latta | . f142p .
+. . f737 | 26 Midland | . f138p .
+. . f741 | 28 Vicksburg | . f133p .
+. . 757 | 32 Linton {+ ♁} | . 123p .
+. . 803 | 35 Sponsler | . 115p .
+. . f809 | 38 Beehunter | . f108p .
+. . f811 | 40 Ilene | . f106p .
+. . 820 | 44 Elnora {♁} | . 1259p .
+. . 835 | 50 Odon {♁} | . 1247p .
+. . 850 | 56 Crane {+ ♁} | . 1236p .
+. . f857 | 60 Blankenship | . f1212p .
+. . 907 | 64 Indian Springs | . 1210p .
+. . f909 | 65 Cale | . f1208p .
+. . f917 | 68 Mt. Olive | . f1159 .
+[Fht.] [Fht.] 925 | 72 Williams {♁} | [Fht.] 1152 [Fht.]
+AM AM f937 | 77 Coxton | PM f1141 PM
+a730 c730 1000 | 82 Bedford {+ ♁} | 300p †1130 530p
+f750 f750 AM | 90 Heltonville {♁} | f225p AM f500p
+f805 f805 . | 95 Zelma | f215p . f445p
+f810 f810 . | 97 Norman | f205p . f440p
+f825 f825 . | 101 Kurtz {♁} | f155p . f425p
+f840 f840 . | 105 Freetown {♁} | f145p . f410p
+f855 f855 . | 110 Surprise | f135p . f355p
+f910 f910 . | 115 Cortland | f125p . f340p
+1050 930 . | 120 arr Seymour {♁} lve | c100p . 320p
+---
+- AM . | 0 lv Seymour Jn. ar | PM . -
+f1105 . . | 5 Reddington | . . f210p
+f1120 . . | 8 Azalia | . . f150p
+f1135 . . | 12 Elizabethtown | . . f135p
+f1150 . . | 17 Grammer | . . f120p
+f1201p . . | 19 Alert | . . f110p
+f1210p . . | 22 Sardinia | . . f100p
+1215p . . | 25 Westport {♁} | . . a1250p
+PM . . | ^ ARRIVE] [LEAVE | . . PM
+
+[table 27a] St. Bernice-Terre Haute
+at: 0.60 0.525 0.95 0.61
+date: 1948-02-22
+clock: Central
+cols: 104 | 101
+. | 0 lve St. Bernice (C.T.) arr | .
+. | 7 Bradshaw | .
+PM | 13 Fayette | AM
+†402p | 15 lve Bridge Junc. arr | 607
+407p | 18 Grover | 600
+410p | 19 arr Maple Avenue lve | †555
+PM | 28 Hulman Street | AM
+. | Terre Haute | .
+
+[table 30] Chicago-Terre Haute
+at: 0.60 0.61 0.95 0.825
+clock: Central
+cols: | -
+note #1 = Freight Service only.
+| Chicago | .
+| 0 Franklin Park | .
+| 36 Chicago Heights | .
+| 41 Faithorn | .
+| 58 Delmar | .
+| 64 Tallmadge | .
+| 75 Hooper | .
+| 78 Nelson | .
+| 86 Webster | .
+| 90 Darrow | .
+| 97 Stockland | .
+| 102 Greer | .
+| 107 Cheneyville | .
+| 115 Gundy | .
+| 130 Walz | .
+| 141 Meeks | .
+| 147 Humrick | .
+| 155 West Dana | .
+---
+| 157 Dana | .
+---
+| 161 St. Bernice | .
+| 162 West Clinton | .
+| 168 Bradshaw | .
+| 175 Fayette | .
+| 187 Belt Junction | .
+| 191 Terre Haute | .
+
+[table 28] Davis Junction-Ladd-Oglesby
+at: 0.11 0.375 0.35 0.62
+clock: Central
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Davis Junc. | .
+. | 3 Holcomb | .
+. | 7 Kings | .
+. | 11 Flag Center | .
+. | 14 Rochelle | .
+. | 20 Steward Junc. | .
+. | 25 Scarboro | .
+. | 31 Roxbury | .
+. | 36 Welland | .
+. | 43 Mendota | .
+. | 46 Peterstown | .
+. | 49 Fitchmoor | .
+. | 55 Ladd | .
+---
+. | 58 Cherry | .
+---
+. | 55 Ladd | .
+. | 58 Seatonville Junction | .
+. | 61 Howe | .
+. | 62 De Pue Junction | .
+. | 64 Moronts | .
+. | 69 Granville Junc. | .
+. | 71 Standard | .
+. | 74 Cedar Point | .
+. | 79 Oglesby | .
+
+[table 29] St. Maries-Bovill-Elk River
+at: 0.36 0.375 0.60 0.54
+date: 1948-02-22
+clock: Pacific
+cols: 103 | 102
+kind 103,102 = Mixed
+†930{AM} | 0 St. Maries {+} | 415p{PM}
+f1000{»} | 9 Lotus | f341p{»}
+f1010{»} | 11 Alder Creek | f335p{»}
+f1025{»} | 14 Rover | f325p{»}
+f1050{»} | 20 Mashburn | f305p{»}
+f1105{»} | 23 Santa | f253p{»}
+f1112{»} | 25 Tyson Creek | f246p{»}
+1120{»} | 27 Fernwood | f239p{»}
+f1135{AM} | 31 Emerald Creek | f223p{»}
+1210p{PM} | 37 Clarkia {+} | 205p{»}
+f1240p{»} | 45 Sherwin | f140p{»}
+f1258p{»} | 50 Purdue | f120p{»}
+105p{PM} | 52 arr Bovill {+} lve | †115p{PM}
+. | 61 Neva | .
+. | 70 Jersey | .
+. | 72 Elk River | .
+
+[table 31] De Witt-Delmar-Maquoketa
+at: 0.36 0.54 0.60 0.62
+date: 1948-02-22
+clock: Central
+cols: 272 | 261
+□AM | ^ LVE.] (C.T.) [ARR. | □AM
+†1100 | 0 De Witt | 1040
+1125 | 7 Welton | 1010
+1150 | 14 arr Delmar {+ ♁} lve | 950
+1240p | 14 lve Delmar arr | 930
+100p | 20 Maquoketa {+ ♁} | †910
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 34] Cedar Rapids-Monticello-Calmar
+at: 0.11 0.62 0.40 0.90
+date: 1948-02-22
+clock: Central
+cols: 94 24 | 93 23
+kind 94,93 = Mixed
+[Mix.] ■AM | ^ LVE.] (Cent. time.) [ARR. | [Mix.] ■PM
+AM †630 | 0 Cedar Rapids {+ ♁ rail-auto} | PM 655p
+†620 700 | 6 lve Marion {+ ♁} arr | 215p 638p
+f635 f713 | 14 lve Paralta {♁} lve | f200p 617p
+705 720 | 17 Springville {♁} | f150p 609p
+f715 729 | 20 Viola {♁} | f135p 601p
+f725 736 | 23 Stone City | f120p 555p
+758 748 | 27 Anamosa {+ ♁} | 105p 547p
+f815 803 | 34 Langworthy | f1235p 532p
+905 820 | 38 Monticello {+ ♁} | 1220p 525p
+920 - | 41 arr Junction Switch lve | - -
+---
+†925 . | 41 lve Junction Switch arr | 1035 .
+f935 . | 44 Sand Springs | f1025 .
+955 . | 51 arr Worthington lve | †1005 .
+---
+1110 837 | 46 Hopkinton {♁} | 1110 506p
+1135 856 | 54 Delhi {♁} | 1040 449p
+f1150 906 | 58 Delaware | f1025 440p
+1205p 915 | 63 Oneida | 1010 430p
+1230p 922 | 66 Greeley {♁} | 955 423p
+1255p 935 | 71 Edgewood | 935 412p
+125p 953 | 79 Strawberry Point {♁} | 905 359p
+150p 1011 | 87 Arlington {♁} | 835 338p
+220p 1031 | 97 Fayette {+ ♁} | 805 318p
+f235p 1047 | 107 Donnan | f735 304p
+253p 1059 | 109 Hawkeye {♁} | 720 253p
+345p 1121 | 118 Waucoma | 650 232p
+405p 1133 | 123 Jackson Junc. {♁} | 635 222p
+- 1145 | 128 Fort Atkinson {♁} | - 206p
+440p 1205p | 134 Calmar {+ ♁} | †600 †155p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 33] Latta-Hawton
+at: 0.41 0.63 0.60 0.70
+clock: Central
+cols: | -
+note #1 = Freight Service only.
+| 0 Latta | .
+| 2 Lattas Creek Junc. | .
+| 3 Gilmour | .
+| 8 Hawton | .
+
+[table 35] Davenport-Dixon
+at: 0.41 0.70 0.60 0.80
+date: 1948-02-22
+clock: Central
+cols: 90 | 97
+□AM | ^ LVE.] (C.T.) [ARR. | □PM
+†930 | 0 Davenport {+ ♁} | 100p
+f942 | 3 Oakton | f1235p
+f955 | 8 Mount Joy | f1210p
+1015 | 11 Eldridge {♁} | 1150
+1028 | 17 Donahue {♁} | 1130
+1045 | 23 Dixon {♁} | †1115
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 35a] Oxford Junction-Monticello
+at: 0.41 0.80 0.60 0.895
+date: 1948-02-22
+clock: Central
+cols: 190 | 197
+□AM | ^ LVE.] (C.T.) [ARR. | □PM
+†800 | 0 Oxford Junc. {♁} | 140p
+825 | 6 Wyoming {♁} | 120p
+f840 | 13 Center Junc. {♁} | f100p
+855 | 17 Scotch Grove {♁} | 1245p
+915 | 23 Monticello {+ ♁} | †1230p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 36] Savanna-Davenport
+at: 0.60 0.825 0.95 0.91
+date: 1948-02-22
+clock: Central
+cols: 25 | 26
+note 25 rows Fulton to Rock Island = Via Clinton. See Table 8. (printed sideways)
+note 26 rows Fulton to Rock Island = Via Clinton. See Table 8. (printed sideways)
+PM | ^ LVE.] (Central time.) [ARR. | AM
+*1015p | 0 Savanna {+} | 445
+. | 17 Fulton | .
+. | 24 Albany | .
+. | 34 Cordova | .
+. | 39 Port Byron | .
+. | 46 Watertown | .
+. | 48 East Moline | .
+. | 52 Moline {+ rail-auto} | .
+. | 56 Rock Island {rail-auto} | .
+1151p | 59 ar Davenport (Union Station) {+ rail-auto} lv | *305
+PM | ^ | AM
+[note] Table 36, beside the columns: "Freight Service only. Passenger Service via Clinton."

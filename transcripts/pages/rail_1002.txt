@@ -1,0 +1,337 @@
+format: 2
+page: rail_1002
+printed: 992
+kind: timetable
+company: Chicago, Milwaukee, St. Paul and Pacific R.R.
+text: Any Day is a Good Day to Travel by Train
+text: Branch Lines in Iowa and Minnesota
+
+[signs]
+* = Daily,
+† = Daily, except Sunday.
+¶ = Daily, except Monday.
+§ = Sunday only
+a = Stops to take or leave passengers for or from Savanna or beyond.
+c = Stops to take or leave passengers for or from Manilla and beyond.
+f = Stops on signal to take or leave passengers.
+k = Saturday only.
+y = Stops at intersecting highway, 3/4 mile south of Lavinia.
+z = Tuesday, Thursday and Saturday.
+□ = Motor train.
+♯ = Arrives 8 40 a.m.
+■ = Motor between Farmington and Wells.
+♮ = Mixed train.
+Ψ = Bus service between Rockwell City and Storm Lake.
+● = Monday, Wednesday and Friday.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+[note] Standard - Central time.
+
+[table 37] Calmar-Decorah
+at: 0.13 0.155 0.21 0.62
+date: 1948-02-22
+clock: Central
+text: printed sideways
+cols: 205 | 222
+♮PM | ^ LV.] (C.T.) [AR. | ♮PM
+†400p | 0 Calmar {+ ♁} | 635p
+410p | 3 Conover {♁} | 629p
+445p | 12 Decorah {+ ♁} | †600p
+PM | ^ ARR.] [LVE. | PM
+
+[table 38] Des Moines-Spencer-Spirit Lake
+at: 0.21 0.155 0.53 0.49
+date: 1948-02-22
+clock: Central
+cols: 33 | 36
+kind 33,36 = Motor
+note 33,36 = Trains 33 and 36 carry Air-Conditioned Lounge Coach. (printed sideways)
+□AM | ^ (Central time.) | □AM
+†740 | 0 lv Des Moines {+ ♁ rail-auto} ar | 1205
+f753 | 7 Clive {♁} | -
+- | 10 Campbell | -
+f810 | 15 Waukee {♁} | f1130p
+- | 19 Ortonville | -
+824 | 22 Adel {+ ♁} | 1113p
+- | 28 Kennedy | -
+841 | 32 Redfield {+ ♁} | f1058p
+854 | 37 Linden {♁} | f1048p
+903 | 43 Panora {+ ♁} | 1038p
+916 | 49 Yale {+ ♁} | f1025p
+925 | 54 Herndon {♁} | 1018p
+934 | 59 Cooper {♁} | f1006p
+- | 62 Winkelmans | -
+952 | 66 Jefferson {+ ♁} | 955p
+f1004 | 72 Farlin | f942p
+1016 | 79 Churdan {+ ♁} | 927p
+f1022 | 81 Adaza | f921p
+1032 | 87 Lohrville {+ ♁} | 913p
+- | 91 Rands | -
+1055 | 97 arr Rockwell City {+ ♁} lve | 856p
+1055 | 97 lve Rockwell City arr | 856p
+f1110 | 104 Jolley {♁} | f836p
+1117 | 108 Knoke | f831p
+1132 | 114 Fonda {+ ♁} | 819p
+1143 | 120 Varina {♁} | f808p
+1159 | 129 Albert City | 754p
+1210p | 134 Marathon {+ ♁} | 743p
+1222p | 141 Webb | f732p
+f1231p | 145 Gillett Grove | f723p
+1254p | 158 arr Spencer {+ ♁} lve | 702p
+100p | 158 lve Spencer arr | 653p
+f112p | 164 Fostoria | f643p
+122p | 170 Milford {+} | 634p
+132p | 173 Arnold's Park {+} | 628p
+f135p | 174 Okoboji | 625p
+145p | 178 Spirit Lake {+} | †620p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 40] Albert Lea-St. Clair
+at: 0.54 0.155 0.95 0.23
+date: 1948-02-22
+clock: Central
+cols: 461 | 460
+kind 461,460 = Mixed
+z1000{AM} | 0 lve Albert Lea {+} arr | 320p{PM}
+1045{»} | 13 Freeborn | 235p{»}
+1110{»} | 21 Matawan | 205p{»}
+1135{AM} | 27 Waldorf | 140p{»}
+1210p{PM} | 34 Pemberton | 115p{»}
+1230p{PM} | 40 arr St. Clair lve | z1250p{PM}
+
+[table 42] Farmington-Cologne
+at: 0.54 0.23 0.75 0.35
+date: 1948-02-22
+clock: Central
+cols: 205 | 206
+kind 205,206 = Mixed
+[Mix.] | ^ LVE.] [ARR. | [Mix.]
+†1010 | 0 Farmington {♁} | 345p
+1025 | 5 Lakeville {♁} | 330p
+1050 | 16 Prior Lake {♁} | 250p
+1135 | 24 Shakopee {♁} | 225p
+1150 | 28 Chaska | 205p
+f1155 | 30 Carver | f148p
+1230p | 38 Cologne {♁} | †130p
+PM | ^ ARR.] [LVE. | PM
+
+[table 43] Mason City-Austin
+at: 0.54 0.355 0.75 0.45
+clock: Central
+cols: | -
+note #1 = Freight Service only.
+| 0 Mason City | .
+| 9 Plymouth | .
+| 16 Grafton | .
+| 22 Carpenter | .
+| 26 Otranto | .
+| 30 Lyle | .
+| 41 Austin | .
+
+[table 44] Hastings-Stillwater
+at: 0.76 0.23 0.95 0.35
+date: 1948-02-22
+clock: Central
+cols: 301 | 302
+kind 301,302 = Mixed
+♮AM | ^ LVE.] (C.T.) [ARR. | ♮PM
+†815 | 0 Hastings {+ ♁} | 100p
+- | 8 Elevator Bay | -
+910 | 15 Afton {♁} | 1215p
+924 | 18 Lakeland | 1201p
+943 | 20 Lakeland Junc. | 1155
+953 | 23 Bayport {♁} | 1145
+1010 | 26 Stillwater {+ ♁} | †1130
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 45] Red Wing-Cannon Falls
+at: 0.76 0.36 0.95 0.45
+date: 1948-02-22
+clock: Central
+cols: 315 | 356
+kind 315,356 = Mixed
+♮PM | ^ LEAVE] [ARRIVE | ♮PM
+†700p | 0 Red Wing {+} | 1145p
+800p | 12 Welch | 1100p
+845p | 21 Cannon Falls {♁} | †1030p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 47] Caledonia-Preston-Isinours
+at: 0.54 0.455 0.95 0.58
+date: 1948-02-22
+clock: Central
+cols: 422 433 420 471 | 404 472 403 405
+kind 433,471,404,472 = Mixed
+kind 422,420,403,405 = Mixed
+. ♮PM . ♮PM | ^ LEAVE] [ARRIVE | ♮AM ♮PM . .
+. †400p . †1201p | 0 Caledonia {♁} | 1130 330p . .
+. 430p . 1230p | 10 Spring Grove {♁} | 1050 255p . .
+. f445p . f1245p | 15 Newhouse | f1014 f230p . .
+. 510p . 115p | 19 Mabel {♁} | 1005 215p . .
+. 530p . 130p | 24 Prosper {♁} | 935 155p . .
+. 545p . 145p | 28 Canton {♁} | 920 145p . .
+. 610p . 240p | 33 Harmony {♁} | 900 115p . .
+[Mix.] f622p [Mix.] f252p | 37 Hutton | f845 f1250p [Mix.] [Mix.]
+PM 700p PM 330p | 44 arr Preston {♁} lve | †830 †1230p PM PM
+†730p PM †400p PM | 44 lve Preston arr | AM PM 500p 900p
+800p . 430p . | 50 Isinours | . . †435p †830p
+PM . PM . | ^ ARRIVE] [LEAVE | . . PM PM
+
+[table 46] Des Moines-Madrid
+at: 0.12 0.49 0.53 0.59
+date: 1948-02-22
+clock: Central
+cols: 209 203 201 | 208 200 202
+kind 203,201,200,202 = Motor
+PM □PM □PM | ^ LEAVE] [ARRIVE | AM □PM □PM
+*1050p *525p *205p | 0 Des Moines {+ ♁ rail-auto} | 435 410p 735p
+- - - | 7 Clive {♁} | - - -
+f1112p c546p a226p | 14 Grimes {♁} | 406 c348p a711p
+- - - | 17 Ingersoll | - - -
+f1119p c554p a235p | 19 Granger {♁} | 354 c339p a703p
+f1138p f608p f246p | 28 South Woodward | f339 f327p f647p
+1150p 620p 256p | 34 Madrid {+ ♁} | *330 *319p *638p
+PM PM PM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 46a] Madrid-Boone
+at: 0.12 0.59 0.53 0.635
+clock: Central
+cols: - | -
+. | 0 Madrid | .
+. | 6 Luther | .
+. | 14 Boone | .
+[note] Table 46a is a list of stations and miles; no times and no word on service are printed.
+
+[table 48] Rockwell City-Storm Lake
+at: 0.12 0.635 0.53 0.75
+date: 1948-02-22
+clock: Central
+cols: - - 263 | - 260 -
+kind #1,#4 = Bus
+kind 263,260 = Mixed
+note #2,#6 = Ψ Bus service between Rockwell City and Storm Lake.
+kind #2,#6 = Bus
+. AM . | ^ LEAVE] [ARRIVE | . . AM
+. †740 [Mix] | 0 Des Moines {+ ♁} | . [Mix.] 1205
+PM 1055 AM | 97 ar Rockwell City {+ ♁} lv | AM PM 856p
+†905p †1100 †800 | 0 lv Rockwell City ar | 835 330p 835p
+y916p y1110 820 | 6 Lavinia | y822 310p y825p
+927p 1120 850 | 12 Lytton {♁} | 805 250p 805p
+937p 1130 930 | 19 Sac City {+ ♁} | 750 230p 740p
+959p 1155 1000 | 27 Nemaha {♁} | 725 135p 725p
+1015p 1210p 1015 | 33 Juniata | 715 115p 710p
+1030p 1225p 1050 | 38 Storm Lake {+ ♁} | †700 †100p †655p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 50] Glencoe-Hutchinson
+at: 0.54 0.58 0.95 0.63
+date: 1948-02-22
+clock: Central
+cols: 315 | 392
+kind 315,392 = Mixed
+†1045{AM} | 0 lv Glencoe {+ ♁} arr | 110p{PM}
+1105{»} | 7 Biscay | 1246p{»}
+1125{AM} | 14 arr Hutchinson {+ ♁} lve | †1230p{PM}
+
+[table 49] Farmington-Mankato-Wells
+at: 0.12 0.75 0.39 0.95
+date: 1948-02-22
+clock: Central
+cols: 118-40 | 41-121
+■AM | ^ LEAVE] [ARRIVE | ■PM
+†820 | 0 Minneapolis {+} | 750p
+900 | 11 lve St. Paul {+} arr | 700p
+1010 | 40 lve Farmington {♁} arr | 520p
+1031 | 51 Elko {♁} | 503p
+1036 | 54 Webster | 457p
+1046 | 59 Lonsdale {♁} | 446p
+1100 | 68 Montgomery {♁} | 430p
+1121 | 76 Le Center {♁} | 414p
+1133 | 83 Cleveland {♁} | 353p
+1146 | 91 Kasota {♁} | 340p
+- | 96 Benning | -
+1205p | 100 arr Mankato {♁} lve | 320p
+1210p | 100 lve Mankato arr | 315p
+1227p | 107 Rapidan | 258p
+1238p | 113 Good Thunder | 246p
+1254p | 121 Mapleton | 231p
+109p | 130 Minnesota Lake | 216p
+130p | 138 Wells {+ ♁} | †200p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 51] Marquette-Beulah-Elkader
+at: 0.54 0.635 0.75 0.775
+date: 1948-02-22
+clock: Central
+cols: 203-305 | 316-214
+kind 203-305,316-214 = Mixed
+♮ | ^ LEAVE] [ARRIVE | ♮
+†805 | 0 Marquette {+ ♁} | 215p
+- | 5 Giard | f159p
+♯1015 | 9 Beulah | 147p
+1020 | 10 Froelich | 137p
+1040 | 15 Farmersburg {♁} | 120p
+1100 | 18 St. Olaf {♁} | 105p
+1135 | 28 Elkader {♁} | †1230p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 52] Marquette-Waukon Junction-Waukon
+at: 0.54 0.775 0.75 0.855
+date: 1948-02-22
+clock: Central
+cols: 303 | 368
+kind 303,368 = Mixed
+♮AM | ^ LEAVE] [ARRIVE | ♮PM
+†615 | 0 Marquette {+ ♁} | 125p
+635 | 8 Waukon Junc. {♁} | 105p
+720 | 17 Waterville {♁} | 1236p
+f737 | 22 Rossville | f1221p
+815 | 31 Waukon {+ ♁} | †1155
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 53] Zumbro Falls-Faribault
+at: 0.76 0.775 0.95 0.89
+date: 1948-02-22
+clock: Central
+cols: 641 | 602
+kind 641,602 = Mixed
+AM | ^ LEAVE] [ARRIVE | PM
+z830 | 0 Zumbro Falls {♁} | 320p
+905 | 10 Mazeppa {♁} | 230p
+940 | 18 Zumbrota {+ ♁} | 145p
+f951 | 23 Barr | f120p
+1005 | 25 Wanamingo {♁} | 110p
+1020 | 31 Bombay | 1235p
+1035 | 36 Kenyon {♁} | 1215p
+f1044 | 39 Epsom | f1155
+f1057 | 44 Ruskin | f1140
+1130 | 53 Faribault {+ ♁} | ●1115
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 52a] Kirkland-De Kalb
+at: 0.54 0.855 0.75 0.90
+clock: Central
+cols: | -
+note #1 = Freight Service only.
+| 0 Kirkland | .
+| 14 De Kalb | .
+
+[table 52b] Joliet-Delmar
+at: 0.54 0.90 0.75 0.955
+clock: Central
+cols: | -
+note #1 = Freight Service only.
+| 0 Joliet | .
+| 20 Peotone | .
+| 34 Momence | .
+| 37 Delmar | .
+
+[table 53a] Hollandale Junc. and Hollandale
+at: 0.76 0.90 0.95 0.955
+clock: Central
+cols: | -
+note #1 = Freight Service only.
+| 0 Hollandale Junc. | .
+| 8 Hollandale | .

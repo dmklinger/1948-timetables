@@ -1,0 +1,238 @@
+format: 2
+page: rail_0996
+printed: 986
+kind: timetable
+company: Chicago, Milwaukee, St. Paul and Pacific R.R.
+text: Keep 'Em Rolling . . . Load and Unload Freight Cars Promptly
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+a = Monday, Wednesday and Friday
+d = stops to leave revenue passengers from points between Milwaukee and Madison, Wis., but not including Madison; also to receive revenue passengers for Clear Lake and beyond
+f = stops on signal to take or leave passengers
+k = Saturday only
+t = stops on flag to leave passengers from Marquette or beyond
+u = stops for passengers destined to points north and south of Calmar, or beyond Marquette
+v = runs Tuesday, Thursday and Saturday
+y = arrives 9 20 p.m.
+■ = Mixed train
+♯ = Wednesday only
+♮ = Motor
+⁚ (two dots, one over the other) = Arrives 12 15 a.m.
+● = Stops to leave revenue passengers from beyond Calmar and to take revenue passengers for points beyond Marquette
+Ψ = Arrives 6 35 p.m.
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[table 11] Chicago-Milwaukee-Madison-Mason City-Sioux Falls, Mitchell, Rapid City
+at: 0.11 0.155 0.57 0.945
+date: 1948-02-22
+clock: Central; Mountain west of Murdo
+cols: - 33 3 11 | 2-22 218-108 98 118 14
+name 3 rows Milwaukee to Madison = The Marquette (printed sideways; No. 3 does not run over these rows)
+name 118 rows Milwaukee to Madison = The Marquette (printed sideways)
+name 2-22 rows Milwaukee to Franklin St. = The Sioux (printed sideways)
+name 11 rows Sheldon to Canton = The Sioux (printed sideways)
+note 98 rows Mason City to Canton = Connects with No. 22 leaving Canton 4 50 p.m.
+. . . . | ^ (Central time. (Union Station.) | . . . . .
+. . PM PM | ^ | AM . . PM .
+. . *1030p *645p | 0 lv Chicago (C.T.) {+ ♁ rail-auto} ar | 850 . . 750p .
+. . 1156p 811p | 74 lve Walworth {+ ♁} lve | 709 . . 626p .
+. . 1232 849p | 99 lve Janesville {+ ♁} lve | 636 . . 557p .
+. . 124 949p | 140 arr Madison {+ ♁ rail-auto} lve | 526 . . 455p .
+. AM . . | ^ | . . . . PM
+---
+. *735 . *755p | 0 lve Milwaukee {+ ♁ rail-auto} arr | . . . . 642p
+. 834 . 849p | 46 lve Watertown {+ ♁} arr | . . . . 545p
+. 930 . 935p | 81 lve Franklin St. {+ ♁} arr | . . . . 456p
+. *935 . 940p | 83 arr Madison {+ rail-auto} lve | AM . . . †451p
+---
+. . . . | 0 lve Milwaukee {+ rail-auto} arr | 1126 . . 815p PM
+. . . . | 71 lve Janesville {+ ♁} lve | 905 . . 558p .
+. . . . | 112 arr Madison {+ rail-auto} lve | 800 . . *455p .
+---
+. †950 *134 *1000p | 140 lve Madison {+ rail-auto} arr | 511 . . 438p .
+. 200p 355 1248 | 239 arr Marquette {+ ♁} lve | *232 . . *242p .
+---
+. PM *403 *1255 | 239 lve Marquette {+ ♁} arr | 225 . . 239p .
+. . 432 d123 | 253 Monona {♁} | 150 . . 207p .
+. . 452 139 | 264 Postville {+ ♁} | 118 . . 153p .
+. . 511 d154 | 274 Ossian {+ ♁} | ●1250 . . ●137p .
+. . 535 212 | 281 Calmar {+ ♁} | ⁚1240 . . 127p .
+. . 545 - | 287 Fort Atkinson {♁} | - . . - .
+. . t554 - | 292 Jackson Junction {♁} | - . . - .
+. . 604 d239 | 299 Lawler {♁} | f1146p . . u1255p .
+. . 621 254 | 308 New Hampton {+ ♁} | 1133p . . 1245p .
+. . 656 321 | 328 Charles City {+ ♁} | 1102p . . 1222p .
+. . 721 - | 345 Nora Springs {♁} | - . . - .
+. . f722 344 | 346 Nora Junction {♁} | 1035p . . - .
+. . 745 405 | 356 ar Mason City {+ ♁ rail-auto} lv | 1020p . . *1150 .
+. . AM 420 | 356 lv Mason City {+ ♁ rail-auto} ar | 1000p . . AM .
+. . . 437 | 365 Clear Lake {+ ♁} | 945p . . . .
+. . . 502 | 376 Garner {+ ♁} | 925p . . . .
+. . . 527 | 386 Britt {+ ♁} | 910p . . . .
+. . . 604 | 408 Algona {+ ♁} | 832p . . . .
+. . . 621 | 419 Whittemore {♁} | 814p . . . .
+. . . 645 | 432 Emmetsburg {+ ♁} | 753p . . . .
+. . . 705 | 443 Ruthven {+ ♁} | 732p . . . .
+. . [65] 730 | 456 Spencer {+ ♁} | 710p . . [66] [64]
+. . [Fht.] 743 | 465 Everly {♁} | 644p . . [Mix.] [Mix.]
+. . PM 756 | 473 Hartley {+ ♁} | 634p . . AM AM
+. . †730p 815 | 482 Sanborn {+ ♁} | 618p . . 715 715
+. . 810p 828 | 492 Sheldon {+ ♁} | 601p . . f640 f640
+. . 835p 848 | 499 Boyden {♁} | 543p . . f605 f605
+. . 900p 858 | 506 Hull {+} | 533p . . f535 f535
+. . 950p 912 | 514 Rock Valley {+ ♁} | 518p . . f510 f510
+. . 1020p 928 | 525 Inwood {+ ♁} | 504p . . f435 f435
+. [22-3] 1201 945 | 534 arr Canton {+ ♁} lve | 450p . . 405 405
+---
+. [Mix] . *1010 | 534 lve Canton arr | 440p . [Mix.] . .
+[107-217] PM [103-133] 1045 | 555 arr Sioux Falls {+} lve | *405p . PM . .
+. †405p . *925 | lve Sioux Falls arr | 1045 . 555p . .
+PM 440p PM 955 | arr Canton lve | *1010 AM †520p . .
+---
+*625p . *1250p . | 0 lve Chicago {+ rail-auto} arr | 910p 910 . . .
+1050p . 525p . | 381 lve Des Moines {+ rail-auto} arr | 410p 435 . . .
+825 . 1008p . | 513 arr Sioux City {+ rail-auto} lve | 1140 710p . . .
+1038 . 1146p . | 583 arr Canton {+} lve | 955 510p . . .
+1115 . 1225 . | 604 arr Sioux Falls {+} lve | *925 *440p . . .
+---
+AM †445p AM 1005 | 534 lve Canton arr | 920 PM 355p 405 405
+. f458p . f1017 | 543 Worthing {♁} | f905 . 330p f220 f235
+. f508p . 1027 | 550 Lennox {♁} | 855 . 320p 200 f215
+. 529p . 1047 | 562 Parker {+ ♁} | 834 . 250p f1255 f120
+. 540p . 1059 | 569 Marion Junction {♁} | 822 . 230p y1235 f1250
+. f603p . 1123 | 584 Bridgewater {+ ♁} | f752 . 150p t820p f1150p
+. f632p . 1151 | 600 Alexandria {+ ♁} | f721 . 110p f730p f1045p
+. 655p . 1215p | 613 arr Mitchell {+} lve | *700 . †1245p a705p v1000p
+. PM . . | ^ | . . PM PM PM
+---
+. . . *850 | 0 lve Sioux City {+ rail-auto} arr | . . . . .
+. . . 1210p | 137 arr Mitchell {+ ♁} lve | . . . . .
+---
+. . . 1245p | 613 lve Mitchell {+ ♁} arr | 640 . . . .
+. . . 105p | 625 Mt. Vernon {♁} | f611 . . . .
+. . . 124p | 636 Plankinton {♁} | 552 . . . .
+. . . 145p | 648 White Lake {♁} | 532 . . . .
+. . . 206p | 660 Kimball {♁} | 511 . . . .
+. . . 245p | 680 Chamberlain {+ ♁} | 432 . . . .
+. . . 317p | 697 Reliance {♁} | 400 . . . .
+. . . 343p | 710 Kennebec {♁} | 335 . . . .
+. . . 402p | 720 Presho {♁} | 315 . . . .
+. . . 422p | 732 Vivian {♁} | f255 . . . .
+. . . 446p | 745 Draper {♁} | f233 . . . .
+. . . 505p | 755 arr Murdo (C. T.) lve | 212 . . . .
+. . . 407p | 755 lve Murdo {♁} (M. T.) arr | 104 . . . .
+. . . 425p | 766 Okaton {♁} | f1240 . . . .
+. . . 506p | 788 Belvidere {♁} | 1201 . . . .
+. . . 550p | 801 Kadoka {♁} | 1130p . . . .
+. . . 639p | 827 Interior {+ ♁} | 1051p . . . .
+. . . 659p | 838 Conata {♁} | f1030p . . . .
+. . . 715p | 848 Imlay | f1010p . . . .
+. . . 732p | 857 Scenic {♁} | 953p . . . .
+. . . f753p | 870 Creston | f931p . . . .
+. . . f813p | 880 Farmingdale {♁} | 915p . . . .
+. . . 823p | 886 Caputa | 905p . . . .
+. . . 900p | 899 arr Rapid City {+ ♁} (M.T.) lve | *830p . . . .
+. . . PM | ^ The Black Hills. | PM . . . .
+[note] Printed in the empty columns of table 11: "See Table 13 for complete service between Chicago-Milwaukee-Madison and Marquette." "Fast thru service to Chicago via Sioux City, see Table 4." "See Table 4 for connections at Mitchell."
+[note] For equipment of trains, see pages 976-980.
+[note] MISPRINT? Table 11, No. 118 at Bridgewater: printed sign looks like t ("t820", bold), probably f (flag stop) is meant.
+
+[table 12] Chicago-La Crosse-Austin-Sioux Falls-Wessington Springs
+at: 0.575 0.155 0.945 0.815
+date: 1948-03
+clock: Central
+cols: 5 3-103-203-303 ♮157 | 322-222-122-22 100 172
+name ♮157 rows Junius to Vilas = Motor. (printed sideways)
+name 100 rows Junius to Vilas = Motor. (printed sideways)
+name 5 rows Chandler to Flandreau = Mixed. (printed sideways beside No. 396)
+AM . . | ^ (Union Station.) | . PM .
+†1030 . . | 0 lv Chicago (C.T.) {+ ♁ rail-auto} ar | . 715p .
+1152 . . | 85 lv Milwaukee {+ ♁ rail-auto} ar | . 555p .
+332p . . | 281 arr La Crosse {+ ♁} lve | . 308p .
+---
+[■105] . . | ^ (Central time.) | . [♮158] [Mix.]
+PM . AM | ^ LEAVE] [ARRIVE | . PM PM
+†400p . †305 | 281 La Crosse {+ ♁} | . 105p 800p
+410p . 315 | 284 La Crescent {♁} | . 1250p 700p
+445p . 325 | 289 Hokah | . 1238p 645p
+f455p . 335 | 295 Mound Prairie | . 1227p f620p
+530p . 348 | 302 Houston {♁} | . 1216p 600p
+f540p . f354 | 306 Perkins | . f1206p f540p
+615p . 408 | 313 Rushford {♁} | . 1156 520p
+630p . 417 | 318 Peterson {♁} | . 1146 445p
+f650p . 435 | 327 Whalan {♁} | . 1130 415p
+745p . 445 | 331 Lanesboro {+ ♁} | . 1120 400p
+830p . f455 | 337 Isinours | . f1106 f305p
+900p . 515 | 342 Fountain {♁} | . 1053 240p
+915p . 528 | 350 Wykoff {♁} | . 1038 215p
+935p . 545 | 357 Spring Valley {+ ♁} | . 1022 150p
+1010p . 605 | 366 Grand Meadow {♁} | . 1006 125p
+1035p . 619 | 373 Dexter {♁} | . 953 105p
+1050p . 636 | 381 Brownsdale {♁} | . 937 1240p
+1115p PM 655 | 389 arr Austin {+ ♁} lve | AM †920 1215p
+---
+PM *1030p AM | 0 lv Chicago (C.T.) {+ ♁ rail-auto} ar | *850 AM †PM
+. *730 . | 349 arr Austin lve | *1040p . .
+---
+. †750 . | 389 lve Austin arr | †645p . .
+. 808 . | 393 Oakland | f620p . .
+. - . | 398 Hollandale Junction | - . .
+. 821 . | 401 Hayward {♁} | 600p . .
+. 850 . | 408 Albert Lea {+ ♁} | 535p . .
+. 908 . | 418 Alden {♁} | 510p . .
+. 927 . | 427 Wells {+ ♁} | 450p . .
+. 944 . | 436 Easton {♁} | 425p . .
+. 955 . | 442 Delavan {♁} | 410p . .
+. 1008 . | 449 Winnebago {+ ♁} | 350p . .
+. 1016 . | 454 Huntley | 340p . .
+. 1027 . | 460 Granada {♁} | 325p . .
+. 1042 . | 466 Fairmont {+ ♁} | 310p . .
+. 1058 . | 474 Welcome {♁} | 250p . .
+. 1108 . | 480 Sherburn {♁} | 240p . .
+. 1120 . | 487 Alpha | 222p . .
+. 1135 . | 493 arr Jackson {+ ♁} lve | 210p . .
+. 1142 . | 493 lve Jackson arr | 150p . .
+. 1205p . | 504 Lakefield {♁} | 120p . .
+. 1221p . | 512 Okabena | 1259p . .
+. 1228p . | 515 Miloma {♁} | 1253p . .
+. 1240p . | 523 Kinbrae | 1240p . .
+. 1253p . | 529 Fulda {♁} | 1222p . .
+. 110p . | 539 Iona Lake | 1158 . .
+[396] 130p . | 548 Chandler {♁} | 1140 . .
+. 147p . | 553 Edgerton {♁} | 1118 . .
+. f200p . | 565 Hatfield | 1101 . .
+. 213p . | 572 Pipestone {+ ♁} | 1044 . [395]
+. f225p . | 578 Airlie {♁} | f1031 . [Mix.]
+PM 240p . | 587 Flandreau {+ ♁} | 1015 . PM
+†250p 246p . | 591 Egan {♁} | 1004 . 1215p
+---
+. . . | 593 arr Sioux Falls Junc. {♁} lve | 1000 . .
+300p . [315] | 0 lve Sioux Falls Junc. arr | 959 [316] 1210p
+445p . AM | 32 arr Sioux Falls {♁} lve | †850 PM †830
+PM . †850 | lve Sioux Falls arr | AM 1030p AM
+---
+. 305p 1019 | 601 Colman {♁} | 940 911p .
+. 320p 1035 | 609 Wentworth {♁} | 925 858p .
+. 335p 1050 | 617 arr Madison {+ ♁} lve | 910 †845p .
+. 345p AM | 617 lve Madison arr | 835 PM .
+. 402p . | 623 Junius | 810 . .
+. 418p . | 630 Winfred | 745 . .
+. 450p . | 638 Howard {♁} | 720 . .
+. 500p . | 642 Vilas | 655 . .
+. 512p . | 647 Roswell | 642 . .
+. 525p . | 651 Fedora | 630 . .
+. 545p . | 658 Artesian | 615 . .
+. 609p . | 667 Forestburg | 550 . .
+. Ψ800p . | 676 Woonsocket {+ ♁} | 525 . .
+. 825p . | 684 Lane | 420 . .
+. 845p . | 692 Wessington Springs | †400 . .
+. PM . | ^ ARRIVE] [LEAVE | AM . .
+[note] See Table 1 for connections at La Crosse for points east and north. Table 15 for points south.
+[note] See Table 14 for connections at Austin.

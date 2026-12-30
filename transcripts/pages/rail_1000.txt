@@ -1,0 +1,207 @@
+format: 2
+page: rail_1000
+printed: 990
+kind: timetable
+company: Chicago, Milwaukee, St. Paul and Pacific R.R.
+text: The Natural High-Speed Route between Downtown Chicago and Downtown Milwaukee
+text: Central Standard time.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+a = stops to leave passengers from Superior Division points
+b = stops to take passengers for Green Bay or beyond
+c = stops to take passengers for points beyond New Lisbon
+f = stops on signal to take or leave passengers
+k = Saturday only
+s = stops Sunday only
+t = stops on flag to leave or take revenue passengers
+w = stops on signal to take passengers for or leave from Chicago and Western Avenue
+x = stops to leave or take revenue passengers for or from Trains 21 and 27, see Table 9
+y = stops to take passengers for beyond Milwaukee
+z = stops to leave passengers from St. Paul or beyond
+⊡ = Connecting service between Sturtevant and Racine is performed by motor bus; for schedules, see Table 25
+♮ = Daily, except Saturday and Sunday
+♯ = Stops Sunday to leave revenue passengers
+■ = Daily, except Saturday, Sunday and holidays
+● = Saturday and Sunday only
+Ψ = Stops to leave passengers from points beyond Milwaukee
+√ = Daily, except Sunday and holidays
+□ = Stops to leave passengers from Milwaukee or beyond
+◗ = Stops to leave passengers from Milwaukee or beyond
++ = Coupon stations (printed sideways in table 25a)
+♁ = Telegraph stations (printed sideways in table 25a)
+{rail-auto} = Rail-Auto Service available at this point
+
+[table 24] Chicago-Milwaukee
+at: 0.12 0.135 0.96 0.43
+date: 1948-03
+clock: Central
+reads: down
+cols: | 55 135 27 133 29 5 145-113 21 101 137 15 23 143-159 155 19 139 153 141 7 131 9 51 151 1 17 147
+name 5 = The Morning Hiawatha. 75 Minute train. (printed sideways)
+note 27 = 85 Minute train. (printed sideways)
+note 29 = 80 Minute train. (printed sideways)
+name 21 = The Chippewa. 80 Minute train. (printed sideways)
+name 101 = The Afternoon Hiawatha. 75 Minute train. (printed sideways)
+note 101 = Does not carry checked baggage or dogs.
+name 15 = The Olympian Hiawatha. All seats reserved. 75 Minute train. (printed sideways)
+note 23 = 85 Minute train. (printed sideways)
+note 19 = 85 Minute train. (printed sideways)
+note 7 = 80 Minute train. (printed sideways)
+note 9 = 85 Minute train. (printed sideways)
+note 51 = 80 Minute train. (printed sideways)
+name 1 = The Pioneer Limited. (printed sideways)
+name 17 = The Columbian. (printed sideways)
+| ^ (Union Sta.) [Lv. | AM AM AM AM AM AM . PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| 0 Chicago {+ ♁ rail-auto} | *130a †715 *810 §813 *910 *1030 ‡1150 *1230p *100p †305p *330p *350p †445p ♮448p *505p ♮515p §517p †541p *620p *648p *740p *925p *930p *1015p *1115p *1145p
+| 3 Western Ave. {♁} | - 723 - 821 - - 1158 - - 313p - - 453p 456p - 523p 525p 549p - 656p - - 938p - - 1153p
+| 6 Healy {♁} | - 728 - 826 - - 1205p - - 319p - - 459p 502p - 530p 532p 556p - 702p - - 944p - - 1159p
+| 8 Grayland | - 731 - 829 - - 1209p - - 323p - - - - - - 535p - - 705p - - 947p - - 1202
+| 9 Mayfair | - 733 - 831 - - 1213p - - 326p - - - - - - 537p - - 707p - - 949p - - 1204
+| 10 Forest Glen {♁} | - 736 - 834 - - 1216p - - 329p - - - - - - 540p - - 710p - - 952p - - 1207
+| 11 Edgebrook | - 740 - 837 - - 1219p - - 332p - - - - - - 543p - - 713p - - 955p - - 1210
+| 14 Morton Grove {♁} | - 744 - 842 - - 1224p - - 347p - - - - - - 549p - - 719p - - 1001p - - 1216
+| 16 Golf | - 748 - 846 - - 1228p - - 351p - - - - - - w- - - 723p - - 1005p - - f1220
+| 18 Glenview {+ ♁} | - 759 - 849 - - 1231p - - 355p - - - - - 544p 556p 610p - 727p - - 1009p - - 1223
+| 20 Techny | - 806 - 854 - - 1235p - - 400p - - - - - - w- - - 732p - - 1014p - - 1229
+| 21 Northbrook {♁} | - 811 - 857 - - 1238p - - 403p - - - - - 553p 604p 619p - 735p - - 1017p - - 1232
+| 24 Deerfield {+ ♁} | - 820 - 902 - - 1243p y1253p - 408p - - - - - 559p 609p 623p - 740p b806p - 1022p - c1145p 1237
+| 28 West Lake Forest {♁} | - f830 - f907 - - f1249p - - f414p - - - - - 605p w- w- - 746p - - w- - - f1243
+| 32 Rondout {♁} | - 837 - 913 - - 1255p - - 420p - - - - - t612p 620p - - 753p - - - - - 1250
+| 37 Wilson | - AM - AM - - PM - - PM - - PM PM - PM PM PM - PM - - PM - - AM
+| 39 Gurnee {♁} | - . - . - - . - - . - - . . - . . . - . - - . - - .
+| 43 Wadsworth {♁} | - . - . - - . - - . - - . . - . . . - . - - . - - .
+| 47 Russell, Ill {♁} | - . - . - - . - - . - - . . - . . . - . - - . - - .
+| 52 Ranney, Wis. | - . - . - - . - - . - - . . - . . . - . - - . - - .
+| 53 Truesdell | - . - . - - . - - . - - . . - . . . - [361-] - - . - - .
+| 58 Somers {♁} | - [261] - . - - . - - . - - . . - . . . - [201] - - . - - .
+| 62 Sturtevant {♁ ⊡} ar. | - AM 910 . - - . - - . - 446p . . - . . . - PM - - . - - .
+| 62 Sturtevant {♁} lve. | - *900 910 . - - . - - . - 446p . . - . . . - *737p - - . - - .
+| 66 Franksville {♁} | - - - . - - . - - . - - . . - . . . - f742p - - . - - .
+| 70 Caledonia | - - - . - - . - - . - - . . - . . . - f747p - - . - - .
+| 73 Oakwood {♁} | - - - . - - . - - . - - . . - . . . - f752p - - . - - .
+| 78 Lake {♁} | - - - . - - . - - . - - . . - . . . - f757p - - . - - .
+| 83 Stowell | - - - . - - . - - . - - . . - . . . - - - - . - - .
+| 85 Milwaukee {+ ♁ rail-auto} | 305 930 935 . 1030 1145 . 150p 215p . 445p 515p . . 630p . . . 740p 810p 905p 1045p . 1145p 1245 .
+| ^ ARRIVE | AM AM AM . AM AM . PM PM . PM PM . . PM . . . PM PM PM PM . PM AM .
+[note] Additional Trains: Leave Chicago k1 21, †4 51, ♮5 21, †5 24, †5 44 p.m., arrive Deerfield 2 16, 5 48, 6 12, 6 20, 6 39 p.m. Leaves Chicago k12 10 p.m., arrives West Lake Forest 1 11 p.m. Leaves Chicago k1 18 p.m., arrives Rondout 2 11 p.m.
+
+[table said] Chicago-Deerfield
+from: note
+cols: - - - - -
+k121p †451p ♮521p †524p †544p | lv Chicago
+216p 548p 612p 620p 639p | ar Deerfield
+
+[table said] Chicago-West Lake Forest
+from: note
+cols: -
+k1210p | lv Chicago
+111p | ar West Lake Forest
+
+[table said] Chicago-Rondout
+from: note
+cols: -
+k118p | lv Chicago
+211p | ar Rondout
+
+[table 24] Milwaukee-Chicago
+at: 0.12 0.44 0.96 0.765
+date: 1948-03
+clock: Central
+reads: down
+cols: | 56 130 2 132 4 134 142 136 138 18 24 210 12 270 10 28 16 6 152 46 154 250 100 158 14 58 146 8
+name 4 = The Pioneer Limited. (printed sideways)
+name 18 = The Columbian. (printed sideways)
+name 24 = The Traveler. 80 Minute train. (printed sideways)
+note 12 = 85 Minute train. (printed sideways)
+note 10 = 80 Minute train. (printed sideways)
+note 28 = 80 Minute train. (printed sideways)
+name 16 = The Olympian Hiawatha. All seats reserved. 75 Minute train. (printed sideways)
+name 6 = The Morning Hiawatha. 75 Minute train. (printed sideways)
+note 46 = 80 Minute train. (printed sideways)
+name 100 = The Afternoon Hiawatha. 75 Minute train. (printed sideways)
+note 100 = Does not carry checked baggage or dogs.
+name 14 = Chippewa. (printed sideways)
+note 8 = 80 Minute train. (printed sideways)
+| ^ [LEAVE (Union Sta.) | AM . AM . AM . . . . AM AM AM AM AM AM PM PM PM . PM . PM PM . PM PM . PM
+| Milwaukee | *445 . *505 . *610 . . . . *705 *745 †845 *915 §920 *1010 *1201p *1230p *125p . *400p . *515p *600p . *805p *900p . §1030p
+| Stowell | - . - . - . . . . - - - - - - - - - . - . - - . - - . -
+| Lake | - . - . - . . . . - - f858 - f930 - - - - . - . - - . - - . -
+| Oakwood | - . - . - . . . . - - 905 - f936 - - - - . - . - - . - - . -
+| Caledonia | - . - . - . . . . - - 910 - f940 - - - - . - . - - . - - . -
+| Franksville | - . - . - . . . . - - 917 - f945 - - - - . - . - - . - - . -
+| Sturtevant {⊡} ar. | Ψ512 . a530 . - . . . . - - 925 942 950 - - - - . - . 545p - . 830p - . -
+| Sturtevant lv. | - . - . - . . . . - - AM 942 AM - - - - . - . PM - . 830p - . -
+| Somers | - . - . - . . . . - - . - . - - - - . - . . - . - - . -
+| Truesdell | - . - . - . . . . - - . - . - - - - . - . . - . - - . -
+| Ranney Wis. | - . - . - . . . . - - . - . - - - - . - . . - . - - . -
+| Russell, Ill | - . - . - . . . . - - . - . - - - - . - . . - . - - . -
+| Wadsworth | - . - . - . . . . - - . - . - - - - . - . . - . - - . -
+| Gurnee | - . - . - . . . . - - [140] - [144] - - - - . - . [156] - . - - . -
+| Wilson | - AM - AM - †AM AM AM AM - - AM - PM - - - - PM - PM PM - PM - - PM -
+| Rondout | - †546 - †614 - t704 §705 †- †- - - †835 - *1208p - - - - ♮318p - §547p †820p - §820p - - ‡- -
+| West Lake Forest | - 550 - 621 - 710 710 - 747 - - 840 - f1213p - - - - f324p - f553p f825p - f825p - - 1020p -
+| Deerfield | Ψ547 555 a603 628 - - 715 724 753 - - 846 - 1219p - - - - 330p - 600p 831p - 832p ◗904p - 1025p -
+| Northbrook | - 559 - 632 - 720 719 - - - - 852 - 1224p - - - - 337p - 605p 836p - 837p - - 1029p -
+| Techny | - 601 - 634 - - f721 - - - - 854 - 1226p - - - - 339p - 608p f838p - 839p - - f1031p -
+| Glenview | - 605 - 639 - - 725 735 804 - - 900 - 1231p - - - - 344p - 614p 843p - 845p - - 1035p -
+| Golf | - 607 - f642 - 726 728 - - - - f903 - 1234p - - - - 347p - 617p 846p - 848p - - 1038p -
+| Morton Grove | - 610 - 646 - - 732 741 - - - 907 - 1239p - - - - 354p - 620p 851p - 854p - - 1042p -
+| Edgebrook | - 614 - 651 - - 737 746 - - - 912 - 1244p - - - - 400p - 625p 856p - 859p - - 1047p -
+| Forest Glen | - 616 - 654 - 734 740 - - - - 915 - 1247p - - - - 404p - 628p 900p - 904p - - 1050p -
+| Mayfair | - 618 - 658 - 739 743 - - - - 918 - 1250p - - - - 406p - 631p 903p - 909p - - 1053p -
+| Grayland | - 621 - 701 - 743 745 - - - - 920 - 1253p - - - - 410p - 635p 908p - 912p - - 1055p -
+| Healy | - 625 - 705 - 747 749 756 821 - - 924 - 1259p - - - - 414p - 638p 913p - 917p - - 1059p -
+| Western Ave. | 620 632 640 711 z749 755 755 804 828 - - 930 - 105p - - - - 420p - 645p 920p - 925p - ♯1020p 1105p -
+| Chicago arr. | 630 642 650 721 800 805 805 814 838 845 905 940 1040 115p 1130 121p 145p 240p 430p 520p 655p 930p 715p 935p 940p 1030p 1115p 1150p
+| ^ (Union Sta.) | AM AM AM AM AM AM AM AM AM AM AM AM AM PM AM PM PM PM PM PM PM PM PM PM PM PM PM PM
+[note] Additional Trains: Leave Deerfield †6 46, †7 27, †7 36 a.m., †6 00 p.m., arrive Chicago 7 44, 8 22, 8 33 a.m., 7 10 p.m. Leaves West Lake Forest ●3 40 p.m., arrives Chicago 4 35 p.m.
+
+[table said] Deerfield-Chicago
+from: note
+cols: - - - -
+†646 †727 †736 †600p | lv Deerfield
+744 822 833 710p | ar Chicago
+
+[table said] West Lake Forest-Chicago
+from: note
+cols: -
+●340p | lv West Lake Forest
+435p | ar Chicago
+
+[table 25] Sturtevant-Racine, Motor Bus
+at: 0.12 0.775 0.55 0.875
+date: 1948-02-22
+clock: Central
+cols: - - - - - | - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Bus
+PM PM PM AM AM | ^ LEAVE] [ARRIVE | AM AM PM PM PM
+■640p *530p *130p *920 √710 | 0 Sturtevant | 710 850 130p 530p 640p
+650p 540p 140p 930 720 | 3 Gatliff | 655 835 115p 515p 625p
+705p 555p 155p 945 740 | 6 Racine Junc. | 645 825 105p 505p 615p
+710p 600p 200p 950 745 | 8 Racine {+} | √640 *820 *100p *500p *610p
+PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM
+
+[table 25a] Chicago-Sturtevant-Bardwell-Beloit-Freeport
+at: 0.55 0.775 0.96 0.91
+date: 1948-02-22
+clock: Central
+cols: 23-25 117-27 117-21 27 27-21 | 26-12 20-14 36-14
+note 117-27,117-21 rows Western Avenue to Delavan = Via Walworth. (printed sideways)
+PM AM AM AM AM | ^ (Central time.) (Union Station.) | AM PM PM
+*350p §920 †920 §810 †810 | 0 lve Chicago {+} arr | 1040 940p 940p
+- . . - - | 3 Western Avenue | - - -
+446p . . 910 910 | 62 arr Sturtevant lve | 942 830p 830p
+547p . . 953 928 | 62 lve Sturtevant arr | 857 735p 735p
+613p . . 1021 1001 | 82 ar Burlington {+} lv | 827 703p 703p
+638p . . 1039 1024 | 95 lve Elkhorn {+} | 806 638p 638p
+645p . . 1045 1031 | 101 Delavan {+} | 758 622p 622p
+- x1100 x1100 1055 1050 | 107 arr Bardwell lve | - 609p 609p
+- 1105 1105 1105 1105 | 107 lve Bardwell arr | - 609p 609p
+720p 1131 1131 1131 1131 | 123 Beloit {+} | 723 §548p 548p
+828p AM 1235p AM 1235p | 158 Freeport {+} | *627 PM †445p
+PM . PM . PM | ^ ARRIVE] [LEAVE | AM . PM
+[note] For equipment of trains, see pages 976-980.
