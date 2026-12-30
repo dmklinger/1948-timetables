@@ -1,0 +1,135 @@
+format: 2
+page: rail_1075
+printed: 1065
+kind: timetable
+company: Great Northern Railway
+text: Route of the Streamlined Empire Builder. Serves The Best Of The Great Northwest
+
+[signs]
+* = Daily
+† = daily, except Sunday
+f = flag stop for revenue passengers
+n = stops to pick up revenue passengers for points west of Williston where No. 3 is scheduled to stop
+r = stops on flag to receive revenue passengers for points west of Larimore
+♯ = Burlington Zephyr
+√ = Stops to discharge revenue passengers from Chicago and east and to receive revenue passengers destined Fargo and west.
+ψ = Stops to discharge revenue passengers from Fargo and west and to receive revenue passengers destined Chicago and east.
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 1] Main Line, via Willmar, Fargo and Grand Forks
+at: 0.10 0.13 0.95 0.91
+date: 1948-02-08
+clock: Central
+cols: 211 201 205 209 27 9 1 3 | 4 10 28 2 212 202 206
+name 9,10 = Dakotan.
+name 1,2 = The New Empire Builder.
+name 3,4 = The Oriental Limited.
+note 27 = Carries coach passengers only.
+note 28 = Carries coach passengers only.
+note 27 rows Harwood to Norwich = Via New Rockford. Carries coach passengers only. See table No. 2.
+note 1 rows Harwood to Norwich = Via New Rockford. See table No. 2.
+note 28 rows Harwood to Norwich = Via New Rockford. See table No. 2. Carries coach passengers only.
+note 2 rows Harwood to Norwich = Via New Rockford. See table No. 2.
+note 211 = From Sarles. See Table 28.
+note 212 = To Sarles. See Table 28.
+note 205 = To Hannah. See Table 25.
+note 206 = From Hannah. See Table 25.
+note 209 = To St. John. See Table 24.
+note 202 rows Crary to Norwich = From St. John. See Table 24.
+= (Burlington Route).
+. . . . . *900 *100p *1115p | lv Chicago (C. T.) ar | 845 ♯240p . 200p . . .
+. . . . . 315p 745p 815 | ar St. Paul lv | 1115p ♯825 . 715 . . .
+= (Great Northern Ry.)
+. . . . *845 *900p *800p *850 | 0 lv St. Paul {+ ♁ rail-auto} ar | 1030p 740 450 700 . . .
+. . . . 910 925p 825p 915 | 11 ar Minneapolis {+ rail-auto} lv | 1005p 715 425 635 . . .
+. . . . 918 955p 830p 925 | 11 lv Minneapolis {♁} ar | 1000p 705 415 630 . . .
+. . . . - 1017p - √945 | 24 Wayzata | ψ920p f630 - - . . .
+. . . . - f1023p - - | 27 Long Lake {♁} | - 623 - - . . .
+. . . . - 1029p - - | 31 Maple Plain {♁} | - 613 - - . . .
+. . . . - 1041p - - | 38 Delano {+ ♁} | - 558 - - . . .
+. . . . - 1051p - - | 45 Montrose {♁} | - 543 - - . . .
+. . . . - 1056p - - | 48 Waverly {♁} | - 526 - - . . .
+. . . . - 1106p - - | 53 Howard Lake {+ ♁} | - 518 - - . . .
+. . . . - 1117p - - | 59 Cokato {♁} | - 508 - - . . .
+. . . . - 1127p - - | 65 Dassel {+ ♁} | - 458 - - . . .
+. . . . - f1135p - - | 70 Darwin {♁} | - 448 - - . . .
+. . . . - 1143p - 1053 | 76 Litchfield {+ ♁} | 812p 438 215 - . . .
+. . . . - 1205 - - | 84 Grove City {♁} | - f420 - - . . .
+. . . . - 1213 - - | 89 Atwater {+ ♁} | - f412 - - . . .
+. . . . - f1221 - - | 96 Kandiyohi {♁} | - 402 - - . . .
+. . . . 1100 1245 1005p 1130 | 102 Willmar {+ ♁} | 740p 350 130 446 . . .
+. . . . - 1256 - - | 109 Pennock {♁} | - f328 - - . . .
+. . . . - 107 - - | 116 Kerkhoven {♁} | - f318 - - . . .
+. . . . - 115 - - | 121 Murdock {+ ♁} | - f310 - - . . .
+. . . . - 123 - - | 125 DeGraff {♁} | - f302 - - . . .
+. . . . - 142 - 1211p | 133 Benson {+ ♁} | 658p 250 1220 - . . .
+. . . . - 151 - - | 138 Clontarf {♁} | - f235 - - . . .
+. . . . - 207 - - | 149 Hancock {+ ♁} | - f222 - - . . .
+. . . . - 238 - 1245p | 158 Morris {+ ♁} | 630p 210 1145p - . . .
+. . . . - 252 - - | 166 Donnelly {♁} | - f148 - - . . .
+. . . . - 308 - - | 176 Herman {+ ♁} | - 135 - - . . .
+. . . . - 331 - - | 181 Norcross {♁} | - 126 - - . . .
+. . . . - 348 - - | 193 Tintah {+ ♁} | - f109 - - . . .
+. . . . - f400 - - | 200 Campbell {+ ♁} | - f100 - - . . .
+. . . . - f412 - - | 207 Doran {♁} | - f1251 - - . . .
+. . . . 127p 435 1157p 203p | 215 Breckenridge {+ ♁} | 530p 1240 1015p 300 . . .
+. . . . - 440 - 205p | 216 Wahpeton {+ ♁} | 521p 1220 - - . . .
+. . . . - f452 - - | 224 Brushvale | - f1151p - - . . .
+. . . . - f502 - - | 229 Kent | - f1143p - - . . .
+. . . . - f516 - - | 238 Wolverton {♁} | - f1130p - - . . .
+. . . . - f526 - - | 245 Comstock | - f1120p - - . . .
+. . . . - f536 - - | 250 Rustad | - f1114p - - . . .
+. . . . - 555 - 310p | 260 Moorhead, Minn {+ ♁} | 413p 1055p 855p - . . .
+. . . . 240p 620 1255 315p | 262 ar Fargo, N.D. {+ ♁} lv | 405p 1045p 850p 200 . . .
+. . . . 245p 620 100 325p | 262 lv Fargo ar | 405p 1025p 850p 155 . . .
+. . . . . 633 . n- | 270 Harwood | - f1009p . . . . .
+. . . . . 642 . n- | 276 Argusville {♁} | - 1000p . . . . .
+. . . . . 652 . n- | 282 Gardner | - 949p . . . . .
+. . . . . 701 . n- | 289 Grandin {+ ♁} | - 938p . . . . .
+. . . . . 710 . n- | 295 Kelso | - f928p . . . . .
+. . . . . 722 . 424p | 301 Hillsboro {+ ♁} | 256p 918p . . . . .
+. . . . . 734 . n- | 308 Cummings | - 903p . . . . .
+. . . . . 744 . n- | 314 Buxton {+ ♁} | - 852p . . . . .
+. . . . . 752 . n- | 319 Reynolds {+ ♁} | - 842p . . . . .
+. . . . . 803 . n- | 327 Thompson {+ ♁} | - 830p . . . . .
+. . . . . f811 . n- | 331 Merrifield | - f820p . . . . .
+. PM AM . . 825 . 515p | 340 ar Grand Forks {+} lv | 155p 755p . . . AM PM
+. †315p †925 . . 845 . 525p | 340 lv Grand Forks {♁} ar | 145p 735p . . . 1110 655p
+. - - . . r- . - | 342 University | - - . . . - -
+. f328p f939 . . r- . - | 347 Powell | - - . . . f1058 f644p
+. 344p 958 . . r916 . - | 356 Emerado {♁} | - - . . . f1043 630p
+. 355p 1009 . . r925 . - | 362 Arvilla {♁} | - - . . . f1032 621p
+. 410p 1020 . . 936 . - | 368 Larimore {+ ♁} | - 655p . . . †1020 †611p
+. PM AM . . f946 . - | 375 Shawnee | - f641p . . . AM PM
+. . . . . 958 . - | 381 Niagara {+ ♁} | - 631p . . . . .
+. . . . . 1009 . - | 388 Petersburg {+ ♁} | - 621p . . . . .
+. . . . . 1019 . - | 394 Michigan {+ ♁} | - 611p . . . . .
+PM . . . . 1027 . - | 398 Mapes {♁} | - 602p . . AM . .
+†437p . . . . 1043 . 703p | 404 Lakota {+ ♁} | 1217p 553p . . 1020 . .
+445p . . . . 1050 . - | 408 Bartlett {♁} | - 541p . . 1006 . .
+456p . . . . 1058 . - | 413 Doyon {♁} | - 533p . . 956 . .
+506p . . . . 1106 . - | 418 Crary {+ ♁} | - 525p . . 946 [210] .
+f517p . . PM . f1114 . - | 423 Keith | - f517p . . f935 AM .
+530p . . †140p . 1142 . 747p | 429 Devils Lake {+ ♁} | 1142 508p . . †925 1035 .
+PM . . f155p . - . - | 436 Grand Harbor {♁} | - f440p . . AM f1021 .
+. . . 205p . f1210p . - | 442 Penn {♁} | - 431p . . . 1010 .
+. . . 215p . 1220p . - | 448 Church's Ferry {+ ♁} | - 421p . . . †959 .
+. . . PM . f1230p . - | 455 Niles | - f410p . . . AM .
+. . . . . 1239p . - | 459 Leeds {+ ♁} | - 403p . . . . .
+. . . . . 1250p . - | 465 York {+ ♁} | - 352p . . . . .
+. . . . . 100p . - | 471 Knox {♁} | - 341p . . . . .
+. . . . . 109p . - | 477 Pleasant Lake {♁} | - 333p . . . . .
+. . . . . 140p . 913p | 486 Rugby {+ ♁} | 1021 320p . . . . .
+. . . . . 150p . - | 491 Tunbridge | - 305p . . . . .
+. . . . . 201p . - | 497 Berwick {♁} | - 256p . . . . .
+. . . . . 217p . f939p | 505 Towner {+ ♁} | f953 246p . . . . .
+. . . . . f231p . - | 513 Denbigh {♁} | - f231p . . . . .
+. . . . . 257p . - | 526 Granville {+ ♁} | - 214p . . . . .
+. . . . . 309p . - | 532 Norwich {♁} | - 157p . . . . .
+. . . . - 323p - - | 540 Surrey | - 146p - - . . .
+. . . . 705p 335p 450 1045p | 547 ar Minot {+ ♁} lv | *855 *130p *240p *1010p . . .
+
+[note] Main Line continued on Table 3, second page following.
+[note] In column 202 a double rule divides the upper train (202) from the lower one, which is numbered 210 over its column.

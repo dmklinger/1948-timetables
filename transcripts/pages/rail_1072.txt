@@ -1,0 +1,165 @@
+format: 2
+page: rail_1072
+printed: 1062
+kind: timetable
+company: Great Northern Railway
+text: Through Service between Chicago, Seattle and Portland via Glacier National Park in Montana—1,500 Square Miles of Mountain Wonderland
+text: Condensed Schedules of Through Trains.—For Through Car Service, see pages 1063 and 1064.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+a = stops to pick up revenue passengers for Spokane and west where No. 3 is scheduled to stop and to discharge revenue passengers from points south of Shelby and east of Williston
+e = stops to let off revenue passengers from Seattle and beyond or pick up revenue passengers for points south of Tacoma
+f = flag stop for revenue passengers
+h = stops to discharge revenue passengers from Vancouver and beyond or pick up revenue passengers for beyond Seattle
+u = stops to discharge revenue passengers from Spokane and west and to pick up revenue passengers for points east of Havre where No. 4 is scheduled to stop or points south of Shelby
+y = connection with No. 4 at Everett
+⊙ = Via Willmar
+■ = The New Empire Builder leaving Chicago at 1 00 p.m. and arriving St. Paul 7 45 p.m. connects with the Winnipeg Limited, train No. 7, for Winnipeg and Western Canada.
+» = ditto (the same example day as above)
+Monday = Monday (example day)
+Tuesday = Tuesday (example day)
+Wednesday = Wednesday (example day)
+Thursday = Thursday (example day)
+Friday = Friday (example day)
+
+[table Oriental Limited] The Oriental Limited
+at: 0.26 0.18 0.80 0.58
+clock: Central to Williston (C. T.); Mountain from Williston (M. T.) to Troy (M T.); Pacific from Troy (P. T.) west
+cols: Ex 3 | 4 Ex
+kind Ex = example day
+days: - Daily | Daily -
+note 3 = Daily No. 3—WEST
+note 4 = EAST—No 4 Daily
+name 3,4 = The Oriental Limited
+Monday 1115p | lv Chicago (C. T.) C. B. & Q. ar | 845 Thursday
+Tuesday 815 | ar St. Paul C. B. & Q. lv | 1115p Wednesday
+» 850 | lv St. Paul G N. Ry ar | 1030p »
+» 925 | lv Minneapolis ar | 1000p »
+» 1245p | lv Morris ar | 630p »
+» 203p | lv Breckenridge ar | 530p »
+» 325p | lv Fargo lv | 405p »
+» 515p | ar Grand Forks lv | 155p »
+» 525p | lv Grand Forks ar | 145p »
+» 1045p | ar Minot lv | 855 »
+» 1050p | lv Minot ar | 845 »
+Wednesday 150 | ar Williston (C. T.) lv | 610 »
+» 1255 | lv Williston (M. T.) ar | 505 »
+» 430 | lv Glasgow ar | 140 »
+» 800 | ar Havre lv | 1030p Tuesday
+---
+Wednesday 1130 | ar Great Falls lv | 650p Tuesday
+» 235p | ar Helena lv | 310p »
+---
+Wednesday 810 | lv Havre ar | 1015p Tuesday
+» 1030 | lv Shelby ar | 800p »
+» a1225p | ar Glacier Park lv | u617p »
+» a210p | ar Belton lv | u425p »
+» 238p | ar Columbia Falls lv | 400p »
+---
+Wednesday 308p | ar Kalispell lv | 325p Tuesday
+---
+Wednesday 255p | ar Whitefish lv | 340p Tuesday
+» 305p | lv Whitefish ar | 330p »
+» f557p | ar Libby lv | f1242p »
+» 625p | ar Troy (M T.) lv | 1215p »
+» 530p | lv Troy (P. T.) ar | 1110 »
+» f715p | ar Sand Point lv | f928 »
+» 915p | ar Spokane lv | 730 »
+---
+Thursday 735 | ar Portland S. P. & S. Ry. lv | 845p Monday
+---
+Wednesday 935p | lv Spokane G. N. Ry ar | 700 Tuesday
+Thursday 150 | ar Wenatchee lv | 235 »
+» 445 | ar Skykomish lv | 1205 »
+» 628 | ar Everett lv | 1034p Monday
+» 730 | ar Seattle (King Street Station) lv | 930p »
+---
+Thursday 1245p | ar Vancouver lv | y500p Monday
+---
+Friday 800 | ar Victoria (Steamer via Seattle) lv | 1215p Monday
+---
+Thursday 820 | lv Seattle (King Street Station) ar | 900p Monday
+» 854 | ar Auburn lv | h828p »
+» e909 | ar Puyallup lv | h813p »
+» 925 | ar Tacoma lv | 800p »
+
+[table Kansas City-Seattle] Kansas City, Billings, Great Falls, Spokane and Seattle
+at: 0.11 0.59 0.53 0.885
+clock: Central (Chicago, Burl. & Q.) to Lincoln; Mountain from Denver to Whitefish (M.T.); Pacific from Spokane (P.T.) west
+cols: Ex 43 | 42 Ex
+kind Ex = example day
+text: Westbound. Eastbound. Columns headed Example.
+= (Central time.)
+= (Chicago, Burl. & Q.)
+Tuesday *1215p | lv St. Louis ar | 736 Thursday
+Tuesday 600p | lv Kansas City ar | 1259p Thursday
+Tuesday 742p | lv St. Joseph ar | 1130 Thursday
+Tuesday 940p | lv Omaha ar | 845 Thursday
+Tuesday 1140p | lv Lincoln ar | 700 Thursday
+---
+= (Mountain time.)
+Tuesday *1030p | lv Denver ar | 700 Thursday
+Wednesday 720 | lv Alliance ar | 935p Wednesday
+Wednesday 845p | ar Billings lv | *800 Wednesday
+---
+Tuesday *815p | lv Denver ar | 715 Thursday
+Wednesday 615p | ar Billings lv | *845 Wednesday
+---
+. [43] | ^ (Great Northern.) | [42] .
+Wednesday *1130p | lv Billings ar | *655 Wednesday
+Thursday 645 | ar Great Falls lv | 1115p Tuesday
+Thursday 715 | lv Great Falls ar | 1055p Tuesday
+Thursday 1015 | ar Shelby lv | 810p Tuesday
+---
+. [3] | ^ | [4] .
+Thursday *1030 | lv Shelby ar | 800p Tuesday
+Thursday 1105 | ar Cut Bank lv | 723p Tuesday
+Thursday a1225p | ar Glacier Park lv | u617p Tuesday
+Thursday a210p | ar Belton lv | u425p Tuesday
+---
+Thursday 308p | ar Kalispell lv | *325p Tuesday
+---
+Thursday 255p | ar Whitefish lv | 340p Tuesday
+Thursday 305p | lv Whitefish (M.T.) ar | 330p Tuesday
+---
+Thursday 915p | ar Spokane (P.T.) lv | 730 Tuesday
+Friday 730 | ar Seattle lv | 930p Monday
+Friday 925 | ar Tacoma lv | *800p Monday
+Friday 735 | ar Portland (S. P.&S.) lv | *845p Monday
+
+[table Winnipeg Limited] The Winnipeg Limited. St. Paul, Minneapolis and Winnipeg
+at: 0.53 0.59 0.95 0.73
+clock: Central
+cols: 7 | 8
+name 7,8 = The Winnipeg Limited
+= Daily.
+= (Central time.
+■ | ^ | .
+802p | lv St. Paul ar | 800
+832p | lv Minneapolis ar | 730
+1005p | lv St. Cloud ar | 550
+1139p | lv Alexandria ar | 355
+1247 | lv Fergus Falls lv | 232
+410 | lv Crookston lv | 1130p
+650 | lv Noyes lv | 910p
+900 | ar Winnipeg lv | 700p
+
+[table St. Paul-Grand Forks] St. Paul, Minneapolis and Grand Forks
+at: 0.53 0.76 0.95 0.885
+clock: Central
+cols: 29 9 7-35 11 | 10 36-8 12 30
+note 7-35 = ■
+PM PM PM AM | ^ LEAVE] [ARRIVE | AM AM PM PM
+*950p *900p *802p *830 | St. Paul | 740 *800 415p 905p
+1025p 955p 832p 858 | lv Minneapolis ar | 705 730 345p 830p
+1215 . 1005p 1040 | St. Cloud | . 555 215p 640p
+337 ⊙ 1247 135p | Fergus Falls | ⊙ 232 1120 245p
+435 . 140 222p | Barnesville | . 140 1039 157p
+. 620 . 308p | Fargo | 1045p . *1000 .
+715 . *410 PM | ar Crookston lv | . *1130p AM 1141
+715 . ¶620 . | lv Crookston ar | . †1110p . 1141
+755 825 ¶700 . | Grand Forks | *755p †1020p . *1100
+AM AM AM . | ^ ARRIVE] [LEAVE | PM PM . AM

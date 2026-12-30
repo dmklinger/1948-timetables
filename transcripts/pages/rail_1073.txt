@@ -1,0 +1,158 @@
+format: 2
+page: rail_1073
+printed: 1063
+kind: timetable, equipment
+company: Great Northern Railway
+text: Route of the Streamlined Empire Builder. Serves The Best Of The Great Northwest
+text: Condensed Schedules of Through Trains—Continued—For Through Car Service, see below.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+b = Stops on flag to discharge passengers from Portland and beyond or take for Tacoma and beyond.
+d = Stops on flag to discharge passengers from Tacoma and beyond or receive for Portland and beyond.
+f = Flag stop for revenue passengers.
+h = Stops on flag to receive revenue passengers for Minot and east.
+j = Stops on flag to discharge revenue passengers from Minot and east.
+● = Connecting train via Burlington Route.
+
+[table St. Paul-Butte] St. Paul, Minneapolis and Havre, Great Falls, Helena and Butte
+at: 0.10 0.14 0.95 0.315
+clock: Central; Mountain from Williston (M T.) west
+cols: 3-235 1-237 9 | 10 238-2 236-4
+= (Central time.
+*1115p *100p *900 | lv Chicago (C. B. & Q.) ar | ●240p 200p 845
+815 745p 315p | ar St. Paul (C. B. & Q.) lv | ●825 715 1115p
+*850 800p *900p | lv St. Paul ar | 740 700 1030p
+925 830p 955p | lv Minneapolis ar | 705 630 1000p
+1130 1005p 1245 | lv Willmar ar | 340 446 740p
+315p 1255 620 | ar Fargo lv | 1045p 200 405p
+325p 100 620 | lv Fargo ar | 1025p 155 405p
+525p . 845 | lv Grand Forks ar | 735p . 145p
+747p . 1142 | lv Devils Lake lv | 508p . 1142
+1045p 450 *335p | ar Minot lv | *130p 1010p 855
+150 720 †830p | ar Williston (C. T.) lv | †615 740p 610
+1255 620 . | lv Williston (M T.) ar | . 640p 505
+430 j910 . | lv Glasgow ar | . h345p 140
+800 1205p . | ar Havre lv | . 1255p 1030p
+---
+820 115p . | lv Havre ar | . 1145 955p
+1130 400p . | ar Great Falls lv | . *900 650p
+235p . . | ar Helena lv | . . 310p
+520p . . | ar Butte lv | . . *1225p
+
+[table St. Paul-Duluth] St. Paul, Minneapolis, Duluth-Superior
+at: 0.10 0.32 0.51 0.43
+clock: Central
+cols: 66 20 62 62@2 24 | 61 23 63 19 65
+note 66 = N. P.
+note 20 = G. N.
+note 62 = Soo
+note 62@2 = N. P.
+note 24 = G. N.
+note 61 = N. P.
+note 23 = G. N.
+note 63 = Soo
+note 19 = G. N.
+note 65 = N. P.
+text: Tickets issued for Great Northern trains will be honored on Northern Pacific or Soo Line trains, and vice versa.
+PM PM PM AM AM | ^ LEAVE] [ARRIVE | PM AM PM PM AM
+*1159p *430p *140p †835 *800 | St. Paul | 1240p 1159 519p 800p 555
+1120p 500p 100p 720 827 | Minneapolis | . 1130 550p 730p 640
+540 745p 530p . 1143 | Superior | . 815 125p 445p 1206
+630 800p 550p †1235p 1158 | Duluth | †845 *800 *100p *430p *1130p
+AM PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM
+[note] Great Northern Train 19 connects at Minneapolis with westbound Empire Builder leaving Minneapolis 8 30 p.m.
+
+[table Duluth-West] Duluth, Superior, Crookston, Grand Forks and West
+at: 0.10 0.44 0.51 0.56
+clock: Central to Minot (C. T.); Pacific from Spokane (P. T.)
+cols: 35-9-3 | 4-10-36
+†930p | lv Duluth ar | ¶700
+†945p | Superior | 645
+¶238 | Cass Lake | 238
+309 | Bemidji | 215
+620 | Crookston | 1140p
+¶700 | ar Grand Forks lv | †1020p
+*845 | lv Grand Forks ar | *735p
+335p | ar Minot (C. T.) lv | 130p
+915p | ar Spokane (P. T.) lv | 730
+730 | ar Seattle lv | 930p
+925 | ar Tacoma lv | *800p
+*735 | ar Portland (S.P.&S.) lv | *845p
+
+[table Sioux City-Aberdeen] St. Paul, Minneapolis, Sioux City, Yankton, Aberdeen
+at: 0.52 0.32 0.95 0.48
+clock: Central
+cols: 9-191 9-51 9-161 | 162-28 52-28 192-28
+. PM PM | ^ LEAVE] ARRIVE | AM AM .
+‡900p *900p *900p | St. Paul | 450 450 ¶740
+955p 955p 955p | Minneapolis ar | 415 415 705
+†1245 130 130 | Willmar | 130 130 350
+430 . . | ar Breckenridge lv | . . ¶1240
+. 715 715 | ar Garretson lv | 800p 800p .
+---
+. 1000 . | ar Sioux City lv | . *450p .
+---
+. AM 840 | Sioux Falls lv | 650p PM .
+. . 1040 | ar Yankton lv | *430p . .
+---
+445 . AM | lv Breckenridge ar | PM . 1105p
+511 . . | lv Campbell ar | . . 1040p
+612 . . | lv Hankinson ar | . . 936p
+915 . . | ar Aberdeen lv | . . †630p
+
+[table Vancouver-Seattle] Vancouver and Seattle
+at: 0.52 0.485 0.95 0.565
+clock: Pacific
+cols: 355 357 359 | 356 360 358
+. PM . | ^ LEAVE] [ARRIVE | PM . .
+*500p *415p *810 | Vancouver | 115p 1245p 930p
+524p 442p 833 | lv New Westminster lv | 1255p 1226p 910p
+648p 648p 1003 | lv Bellingham lv | 1101 1101 748p
+727p 745p 1042 | lv Burlington lv | 1004 1018 703p
+830p 920p 1147 | lv Everett lv | 838 912 600p
+930p 1020p 1245p | Seattle | *715 *815 *500p
+. PM . | ^ ARRIVE] [LEAVE | AM . .
+
+[table Seattle-Portland] Seattle, Tacoma, Portland
+at: 0.10 0.57 0.51 0.69
+clock: Pacific
+cols: 402 458 408 460 | 457 407 459 401
+PM . PM AM | ^ LEAVE] ARRIVE | . PM PM AM
+*1130p PM *1225p *820 | Seattle (King St.) | PM 410p 900p 645
+. *400p . . | lv Seattle (Union Sta.) ar | 200p . . .
+100 510p 119p 935 | lv Tacoma ar | 1235p 311p 750p 500
+253 628p 230p 1055 | lv Centralia lv | 1110 200p 637p 310
+305 637p d237p 1108 | lv Chehalis lv | 1058 b150p 627p 245
+435 730p 324p 1220p | lv Kelso-Longview lv | 956 105p 543p 130
+610 814p 408p 115p | ar Vancouver lv | 858 1222p 455p 1205
+645 845p 435p 150p | Portland | *830 *1201p *430p *1130p
+AM PM PM PM | ^ ARRIVE [LEAVE | AM PM PM PM
+
+[equipment] Through Car Service, West and North. Train No. 1—The New Empire Builder. No Extra Fare.
+Observation-Lounge-Sleeping Car | Chicago to Seattle | 2 Double Bedrooms, 1 Drawing-room | Car 19
+Observation-Lounge-Cafe Car | from Spokane to Portland via S. P. & S. Ry.
+Pullman Standard Sleeping Cars | Chicago to Seattle | 8 Duplex Roomettes, 4 Double Bedrooms and 4 Sections | Car 15
+Pullman Standard Sleeping Cars | Chicago to Seattle | 16 Duplex Roomettes and 4 Double Bedrooms, 2 Cars | Cars 16-17
+Pullman Standard Sleeping Cars | Chicago to Portland | 8 Duplex Roomettes, 4 Double Bedrooms and 4 Sections (S. P. & S. Ry. from Spokane) | Car P-18
+Lounge-Coffee Shop Car | Chicago to Seattle
+Dining Car Service | Chicago to Seattle, Tacoma and Portland
+Luxury Day-Nite Coaches | Chicago to Seattle | 2 Cars each containing 48 reclining seats (Cars 100-101), 1 car 60 reclining seats (Car 160)
+Luxury Day-Nite Coaches | Chicago to Portland | 1 car 48 reclining seats (S. P. & S. Ry. from Spokane) | Car P-102
+[equipment] Through Car Service, East and South. Train No. 2—The New Empire Builder. No Extra Fare.
+Observation-Lounge-Sleeping Car | Seattle to Chicago | 2 Double Bedrooms, 1 Drawing-room | Car 29
+Observation-Lounge-Cafe Car | from Portland to Spokane via S. P. & S. Ry.
+Pullman Standard Sleeping Cars | Seattle to Chicago | 8 Duplex Roomettes, 4 Double Bedrooms and 4 Sections | Car 25
+Pullman Standard Sleeping Cars | Seattle to Chicago | 16 Duplex Roomettes and 4 Double Bedrooms, 2 Cars | Cars 26-27
+Pullman Standard Sleeping Cars | Portland to Chicago | 8 Duplex Roomettes, 4 Double Bedrooms and 4 Sections (S. P. & S. Ry. to Spokane) | Car P-28
+Lounge-Coffee Shop Car | Seattle to Chicago
+Dining Car Service | Portland, Tacoma and Seattle to Chicago
+Luxury Day-Nite Coaches | Seattle to Chicago | 2 Cars each containing 48 reclining seats (Cars 200-201), 1 car 60 reclining seats (Car 260)
+Luxury Day-Nite Coaches | Portland to Chicago | 1 car 48 reclining seats (S. P. & S. Ry. to Spokane) | Car P-202
+
+[note] Trains 1 and 2: All seats reserved in advance (no extra cost). Seats also reserved for children under five years of age at no extra charge. Radio in all cars, except sleepers. Tickets—see note.
+[note] All one-way and round-trip tickets will be honored on the New Empire Builders (Nos. 1-2) except as follows: tickets endorsed Clergy, Charity, Employee, D. V. S., V. A. H., Blind and Attendant, Blind and Guide Dog, will not be honored. Circus, Show, Banana Messenger, Drover's or Caretaker's tickets and Live Stock Contracts will not be honored.
+[note] (Through Car Service continued on following page.)

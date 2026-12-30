@@ -1,0 +1,83 @@
+format: 2
+page: rail_1071
+printed: 1061
+kind: timetable, equipment
+company: Great Northern Railway
+text: Route of the Streamlined Empire Builder. Serves The Best Of The Great Northwest
+text: The New Empire Builder. Chicago, St. Paul, Minneapolis, Seattle and Portland with Direct Connections to Tacoma, British Columbia and California
+
+[signs]
+a = Stops to discharge revenue passengers from Williston and east and to pick up revenue passengers for Spokane and west
+b = stops to discharge revenue passengers from Minot, N.D., and east thereof and will stop on flag to receive revenue passengers for Spokane and west
+c = stops on flag to discharge revenue passengers from Spokane and west and to pick up revenue passengers for Minot and east
+d = stops to discharge revenue passengers from Spokane and west and to pick up revenue passengers for Williston and east
+e = stops to let off revenue passengers from Seattle and beyond or pick up revenue passengers for points south of Tacoma
+h = stops to take revenue passengers for Seattle and beyond and to leave revenue passengers from Tacoma and beyond.
+□ = Time shown is for Union Depot.
+» = ditto (the same example day as above)
+Monday = Monday (example day)
+Tuesday = Tuesday (example day)
+Wednesday = Wednesday (example day)
+
+[table Empire Builder] The New Empire Builder, Chicago, Seattle and Portland
+at: 0.25 0.275 0.79 0.605
+clock: Central to Williston (C.T.); Mountain from Williston (M.T.) to Troy (M.T.); Pacific from Troy (P.T.) west
+cols: Ex 1 | 2 Ex
+kind Ex = example day
+days: - Daily | Daily -
+note 1 = Daily No. 1—WEST
+note 2 = EAST—No. 2 Daily
+name 1,2 = The New Empire Builder
+Monday 100p | lv Chicago (C.T.) C. B. & Q. ar | 200p Wednesday
+» 745p | ar St. Paul C. B. & Q. lv | 715 »
+» 800p | lv St. Paul G. N. Ry. ar | 700 »
+» 830p | lv Minneapolis ar | 630 »
+» 1005p | lv Willmar ar | 446 »
+» 1157p | lv Breckenridge ar | 300 »
+Tuesday 100 | lv Fargo lv | 200 »
+» 302 | lv New Rockford ar | 1148p Tuesday
+» 450 | ar Minot lv | 1010p »
+» 455 | lv Minot ar | 1005p »
+» 720 | ar Williston (C.T.) lv | 740p »
+» 620 | lv Williston (M.T.) ar | 640p »
+» b910 | lv Glasgow ar | c345p »
+» 1205p | ar Havre lv | 1255p »
+---
+Tuesday 400p | ar Great Falls lv | 900 Tuesday
+---
+Tuesday 1205p | lv Havre ar | 1255p Tuesday
+» 210p | lv Shelby ar | 1045 »
+» a245p | ar Cut Bank lv | d1016 »
+» 615p | ar Whitefish lv | 655 »
+» 615p | lv Whitefish ar | 655 »
+» 915p | ar Troy (M.T.) lv | 355 »
+» 815p | lv Troy (P.T.) ar | 255 »
+» 1130p | ar Spokane lv | 1130p Monday
+---
+Wednesday 800 | ar Portland S. P. & S. Ry. lv | 300p Monday
+---
+Tuesday 1159p | lv Spokane G. N. Ry. ar | 1100p Monday
+Wednesday 330 | ar Wenatchee lv | 730p »
+» 555 | ar Skykomish lv | 513p »
+» 710 | ar Everett lv | 355p »
+» 800 | ar Seattle (King Street Station) lv | 300p »
+---
+Wednesday 1245p | ar Vancouver lv | 810 Monday
+---
+Wednesday 820 | lv Seattle (King Street Station) ar | □200p Monday
+» 854 | ar Auburn lv | h122p »
+» e909 | ar Puyallup lv | . .
+» 925 | ar Tacoma lv | 1245p Monday
+
+[equipment] The New Empire Builder, Nos. 1 and 2 (CONSIST)
+Observation-Lounge Car (also contains 2 Double Bedrooms and 1 Drawing-room) | between Chicago and Seattle
+Observation-Lounge-Cafe Car | between Spokane and Portland via S. P. & S. Ry.
+Special Standard Pullman Cars, 2 cars | Chicago and Seattle | each containing 16 Duplex Roomettes and 4 Double Bedrooms
+Special Standard Pullman car | Chicago and Seattle | 8 Duplex Roomettes, 4 Double Bedrooms and 4 Sections
+Special Standard Pullman car | Chicago and Portland (via S. P. & S. Ry. between Spokane and Portland) | 8 Duplex Roomettes, 4 Double Bedrooms and 4 Sections
+Luxury Day-Nite Coaches | between Chicago and Seattle, and between Chicago and Portland (via S. P. & S. Ry. between Spokane and Portland) | Each coach has 48 reclining seats
+60 reclining seat coach | between Chicago and Seattle
+Lounge-Coffee Shop Car | between Chicago and Seattle
+Dining Car service | between Chicago and Seattle, Tacoma and Portland
+
+[note] All coach seats reserved in advance (no extra cost). Seats also reserved for children under 5 years of age at no extra charge.
