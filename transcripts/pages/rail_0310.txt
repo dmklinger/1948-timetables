@@ -1,0 +1,109 @@
+format: 2
+page: rail_0310
+printed: 300
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+g = Passengers change at Rahway for points beyond.
+h = Stops daily, except Sunday.
+k = Saturday only.
+s = Stops Sunday only.
+y = Will not stop Saturday or Sunday.
+♯ = Passengers for Pennsylvania Station change at Newark.
+■ = Daily, except Saturday and Sunday.
+△ = Passengers for Hudson Terminal or Jersey City change at Newark.
+♮ = Hudson & Manhattan R.R. Station.
+▲ = Passengers for Hudson Terminal change at Jersey City.
+◆ = No checked baggage handled on this train.
+Ψ (trident) = Daily, except Sunday and holidays.
++ = Coupon stations.
+
+[note] For Through Trains, some of which make local stops, see Table 22. New York Zone.
+
+[table 26] NEW YORK DIVISION—LOCAL TRAINS. NEW BRUNSWICK, PERTH AMBOY, RAHWAY, ELIZABETH, NEWARK, NEW YORK AND WAY STATIONS.
+at: 0.07 0.11 0.89 0.555
+date: 1948-02-21
+clock: Eastern Standard
+reads: down
+cols: | 3702-3750 3750 3706 702 2500 3752 3708 3756 3710 704 3754 3758 740 706 3718 708 4244 712-742 3760 3722 714 3724 3726 3768 3770 744 752 746 718 3772 3728 782 4232 4252 3776
+note 2500 rows New Brunswick to Colonia = Runs via Jamesburg.
+| [LEAVE | . ◆ . . . ◆ . ◆ . . . . . . . . . . ◆ . . . . ◆ ◆ . . . . ◆ . . . ◆ .
+| [LEAVE | . AM . . . AM . AM . . AM . . . . . AM . AM . . . . PM PM . . . . PM . . . PM PM
+| New Brunswick {+} | . *545 . . . ■703 . ■721 . . ■748 . . . . . §820 . †842 . . . . *1227p *115p . . . . †230p . . . §336p †345p
+| Stelton {+} | . - . . . 706 . - . . - . . . . . 823 . 845 . . . . h1230p - . . . . - . . . f339p 348p
+| Metuchen {+} | . 552 . . . 711 . 729 . . 755 . . . . . 827 . 849 . . . . 1235p 123p . . . . - . . . 343p 352p
+| Menlo Park | . - . . . 714 . - . . - . . . . . - . f852 . . . . - - . . . . - . . . - 355p
+| Iselin {+} | ◆ 556 ◆ ◆ . 717 ◆ - ◆ ◆ - . ◆ . ◆ . 831 . 855 ◆ . ◆ ◆ 1239p f127p . ◆ . . - ◆ . ◆ 347p 358p
+| Colonia {+} | †AM 558 AM AM . 719 AM - AM AM - . AM ◆ AM . - . 857 AM AM AM PM h1241p - . PM . PM - PM . PM - 400p
+---
+| lv South Amboy (N.Y.& L.B.) | g538 . ■634 †705 AM . Ψ710 . †723 ■748 . . k749 AM ■759 . . . . ■914 *1017 *1021 k1217p . . PM §127p PM †225p . †230p PM §244p . .
+| Perth Amboy {+} | g542 . 638 - †654 . 715 . 727 - . . 753 ■754 803 . . ◆ . 918 - 1025 1221p . . ■130p 130p k139p - . 235p §243p 249p . .
+| Genasco | - . - - - . - . f732 - . . - - f808 . . AM . - - - - . . - - - - . - - - . .
+| Woodbridge {+} | g548 . 644 - 701 . 723 . 734 - . . - - 810 . . k906 . 924 - 1032 1227p . . - - - - . 242p - 256p . .
+| Edgar | - . 646 - 703 . - . 736 - . ◆ - - 813 . . - . f926 - - 1229p . . - - - - . - - - . .
+| Avenel {+} | g551 . 648 - 706 . - . 738 - . AM - - 815 . . - . 928 - - 1231p . . - - - - . f245p - - . .
+---
+| Rahway {+} | †602 602 652 - 712 724 731 738 742 - - ■759 - - 820 . 836 - 901 933 - 1038 1236p 1245p 132p - - - - 243p 249p - 303p 352p 404p
+| North Rahway | 604 604 654 - 714 - - - 744 - - 801 - - 822 . - - 904 - - - 1238p y1247p - - - - - - - - - - 406p
+| Linden {+} | 607 607 657 - 718 729 - 742 747 - - 804 - - 825 ◆ 841 - 909 936 - - 1241p 1250p 135p - - - - - - - - 355p 409p
+| South Elizabeth {+} | 610 610 701 - 723 - - - 750 - - 808 - - 828 AM - - - - - - - - - - - - - - - - - - -
+| Elizabeth {+} | 612 612 703 - 726 736 740 747 753 - - 810 816 816 830 ■846 846 - 916 941 - 1045 1246p 1255p 140p - - - - 250p 256p - 310p 400p 414p
+| North Elizabeth {+} | 615 615 706 - 729 - 743 - - - - 813 - - 833 - 849 - 919 944 - - 1249p 1258p - - - - - - - - - 403p 417p
+| Newark, South St. {+} | 619 619 - - 734 - 747 - 759 - - 817 - - 838 - - - - - - 1051 1253p h102p - - - - - - - - - - 421p
+| arr Newark {+} | 622 622 712 734 738 744 750 755 802 814 816 820 824 824 841 854 855 923 926 950 1046 1054 1256p 105p 148p 154p 154p 204p 253p 258p 304p 305p 318p 409p 425p
+---
+| Harrison | 633 633 - 740 740 - - 758 - - 822 - 833 828 - 900 903 933 - - 1053 1103 - 113p 153p 203p 203p 213p 303p 303p 313p 313p 323p 413p -
+| Journal Square | 642 642 - 749 749 - - 807 - - 831 - 842 837 - 909 912 942 - - 1102 1112 - 122p 202p 212p 212p 222p 312p 312p 322p 322p 332p 422p -
+| arr Jersey City (Ex.Pl.) {+} | ♮648 ♮648 726 ♮755 ♮755 758 805 ♮813 816 829 ♮837 834 ♮848 ♮843 855 ♮915 ♮918 ♮948 939 1003 ♮1108 ♮1118 109p ♮128p ♮208p ♮218p ♮218p ♮228p ♮318p ♮318p ♮328p ♮328p ♮338p ♮428p 439p
+| arr Hud. Term. (H.& M.) {+} | 651 651 734 758 758 806 812 816 822 835 840 840 851 846 902 918 921 951 947 1011 1111 1121 117p 131p 211p 221p 221p 231p 321p 321p 331p 331p 341p 431p 448p
+| New York | △ △ ▲ △ △ ▲ ▲ △ ▲ ▲ △ ▲ △ △ ▲ △ △ △ ▲ ▲ △ △ ▲ △ △ △ △ △ △ △ △ △ △ △ ▲
+---
+| Pennsylvania Station {+} | 640 640 AM 750 755 ♯810 ♯810 810 ♯832 ♯835 832 ♯847 840 840 ♯910 910 910 938 ♯945 ♯1015 1105 1110 ♯120p 120p 205p 210p 210p 220p 310p 315p 320p 320p 334p 425p ♯450p
+| New York [ARRIVE | AM AM . AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM
+
+[table 26b] NEW YORK DIVISION—LOCAL TRAINS. NEW BRUNSWICK, PERTH AMBOY, RAHWAY, ELIZABETH, NEWARK, NEW YORK AND WAY STATIONS.
+at: 0.07 0.555 0.74 0.95
+date: 1948-02-21
+clock: Eastern
+reads: down
+cols: | 720 4234 4254 3778 3730 3780 3734 784 722 3736 286 4236 4256 3784 788 726 4238 728 780 4240
+| [LEAVE | . . ◆ ◆ . ◆ . . . . . . ◆ . . . . . . .
+| [LEAVE | . . PM PM . PM . . . . PM . PM PM . . . . . .
+| New Brunswick {+} | . . §436p †441p . †520p . . . . §629p . §730p †810p . . . . . .
+| Stelton {+} | . . 439p 444p . 523p . . . . 632p . - - . . . . . .
+| Metuchen {+} | . . 443p 449p . 527p . . . . 636p . 737p 817p . . . . . .
+| Menlo Park | . . - - . - . . . . - . - - . . . . . .
+| Iselin {+} | ◆ ◆ 447p - ◆ 531p . . . ◆ 640p ◆ 741p 821p . . ◆ ◆ ◆ ◆
+| Colonia {+} | PM PM - - PM 533p PM . PM PM - PM - - . . PM PM PM PM
+---
+| lv South Amboy (N.Y.& L.B.) | †406p §415p . . ■448p . ■528p . †619p †628p . §654p . . . PM §940p †1108p §1108p §1114p
+| Perth Amboy {+} | 409p 419p . . 452p . 532p . - 632p . 658p . . . †844p 944p 1111p - 1118p
+| Genasco | - - . . 457p . 537p . - - . - . . . - - - - -
+| Woodbridge {+} | - 425p . . 459p . 540p . - 639p . 704p . . . - 950p 1117p - 1123p
+| Edgar | - - . . 501p . f542p . - - . - . . . - - - - -
+| Avenel {+} | - f428p . . 503p . 544p . - - . - . . . - 953p - - -
+---
+| Rahway {+} | 420p 432p 452p 457p 509p 537p 549p . - 646p 645p 711p 747p 826p . - 958p 1124p - 1130p
+| North Rahway | - - - 459p 511p 539p 551p . - - - - - - . - - - - -
+| Linden {+} | - 435p 456p 503p 514p - 554p ◆ - 650p 649p 714p 752p 830p ◆ - 1001p - - 1134p
+| South Elizabeth {+} | - - - - 518p - 558p PM - - - - - - PM - - - - -
+| Elizabeth {+} | 427p 440p 501p 509p 520p 545p 601p §626p - 655p 655p 719p 759p 835p §900p 901p 1006p 1131p - 1140p
+| North Elizabeth {+} | - - 504p 512p 523p 547p 604p - - - - - - 838p - - 1009p - - -
+| Newark, South St. {+} | - - - 517p 529p 551p 608p - - - - - - - - - - - - -
+| arr Newark {+} | 434p 448p 510p 520p 532p 554p 611p 634p 654p 703p 704p 727p 808p 844p 909p 909p 1015p 1139p 1139p 1149p
+---
+| Harrison | ■437p/k443p 453p 513p - - 601p - 643p 703p 713p 713p 733p 813p 853p 913p 913p 1023p 1147p 1147p 1207
+| Journal Square | ■446p/k452p 502p 522p - - 610p - 652p 712p 722p 722p 742p 822p 902p 922p 922p 1032p 1156p 1156p 1216
+| arr Jersey City (Ex.Pl.) {+} | ♮452p/♮458p ♮508p ♮528p 534p 545p ♮616p 624p ♮658p ♮718p ♮728p ♮728p ♮748p ♮828p ♮908p ♮928p ♮928p ♮1038p ♮1202 ♮1202 ♮1222
+| arr Hud. Term. (H.& M.) {+} | ■455p/k501p 511p 531p 540p 552p 619p 631p 701p 721p 731p 731p 751p 831p 911p 931p 931p 1041p 1205 1205 1225
+| New York | △ △ △ ▲ ▲ △ ▲ △ △ △ △ △ △ △ △ △ △ △ △ △
+---
+| Pennsylvania Station {+} | 450p 505p 525p ♯539p ♯555p 610p ♯640p 650p 710p 720p 720p 742p 825p 900p 925p 925p 1030p 1155p 1155p 1205
+| New York [ARRIVE | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM

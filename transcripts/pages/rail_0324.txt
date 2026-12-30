@@ -1,0 +1,181 @@
+format: 2
+page: rail_0324
+printed: 314
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+text: Eastern Region
+
+[signs]
+* = Daily
+† = Daily, except Sunday.
+§ = Sunday only.
+c = Stops only to receive passengers.
+d = Stops only to discharge passengers.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+k = Saturday only.
+q = Receives passengers for Pittsburgh and beyond.
+s = Stops Sunday only.
+y = Stops Saturday only.
+z = Stops Saturday only to discharge passengers.
+♮ = No checked baggage handled on this train.
+♯ = No checked baggage from Washington to Baltimore.
+■ = Daily, except Saturday and Sunday.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Coaches on all trains.
+[note] Note 1.—Only those coach passengers for The Jeffersonian destinations must reserve their coach seats in advance through Ticket Agents.
+
+[table 90] MARYLAND DIVISION.—Baltimore and Harrisburg
+at: 0.10 0.14 0.79 0.55
+date: 1948-02-29
+clock: Eastern Standard
+reads: down
+cols: | 513 535 571 521 533 505 529 541 569 59 543 531 523 575 539 545 51
+note 571 = Parlor Car. Cafe Car.
+name 533 = The St. Louisan.
+note 533 = Sleeping Car. Dining Car.
+note 529 = No checked baggage handled on this train.
+name 569 = The Red Arrow.
+note 569 = Sleeping Cars. Dining Car. Buffet Lounge Car.
+name 59 = Liberty Limited.
+note 59 = Sleeping Cars. Dining Car. Observation Buffet Lounge Car. Reserved Seat Coaches.
+note 543 = No checked baggage handled on this train.
+name 531 = The Jeffersonian (Coach passengers, see Note 1.) Spirit of St. Louis.
+note 531 = Sleeping Cars. Observation Buffet Lounge Car. Dining Car.
+name 523 = The Admiral.
+note 523 = Sleeping Car. Cafe Coach.
+name 575 = Washington to Chicago, St. Louis, Buffalo, Canandaigua and Rochester.
+note 575 = Sleeping Cars. Buffet Lounge Car.
+name 539 = The Clevelander. The Sunshine Special.
+note 539 = Sleeping Car (12 S., D.R.) York to New York, arriving New York 7 10 a.m. (Open 9 00 p.m.) Sleeping Cars.
+note 545 = No checked baggage handled on this train.
+name 51 = The Statesman. The Pennsylvanian.
+note 51 = Sleeping Cars. (Open in Washington and Baltimore 10 00 p.m.) Buffet Lounge Car.
+| ^ | . . . . . ♯ . . . ♮ . . . . . . .
+| ^ LEAVE | . . AM Noon PM PM PM PM PM *PM PM PM PM PM PM PM PM
+| Washington {+ rail-auto} | . . *810 k1200 *130p †200p ■300p *430p *520p q530p †520p *625p *650p *805p *850p *900p *1125p
+| ^ Baltimore lv. {rail-auto} | . AM . PM . . PM PM . . PM . . . . PM .
+| ^ | AM . AM . PM PM . . PM *PM . PM PM PM PM . AM
+| Calvert Sta. {+} | . †700 . k125p . . ■428p †525p . . †635p . . . . †1115p .
+| 0 Penna. Sta. {+} | *450 *707 *903 129p *217p †318p 432p *529p *605p q615p 639p *710p *743p *852p *937p *1120p *1222
+| 2.3 Woodberry {+ ♁} | - f714 - f135p - 324p f438p f535p - - f645p - - - - f1126p -
+| 5.0 Mt. Washington {+} | - 719 - 140p - 329p 443p 540p - - 650p - - - - f1131p -
+| 5.6 Bare Hills | - f720 - - - - f444p f541p - - f652p - - - - - -
+| 6.8 Lake | - 725 - f145p - f333p f447p f544p - - - - - - - f1137p -
+| 7.4 Ruxton | 504 727 - 147p - 335p 449p 546p - - 657p - - - - f1139p -
+| 8.2 Riderwood {+} | - 729 - 149p - 337p 451p 549p - - 659p - - - - f1140p -
+| 9.5 Lutherville {+} | 509 733 - 152p - 340p 455p 553p - - 702p - - - - f1143p -
+| 10.7 Timonium {♁} | - 736 - 155p - f343p 458p 556p - - f705p - - - - f1146p -
+| 11.9 Padonia | - f738 - f157p - f345p f500p f558p - - f709p - - - - f1148p -
+| 12.5 Texas | - 739 - 159p - 348p 502p 600p - - 711p - - - - f1149p -
+| 13.9 Cockeysville {+ ♁} | f516 743 - 202p - 352p 505p 604p - - 712p - - - - f1152p -
+| 14.8 Ashland | - f745 - f204p - f354p f507p f606p - - f714p - - - - - -
+| 16.8 Phoenix | - 750 - f208p - f357p f511p f610p - - f717p - - - - f1158p -
+| 18.6 Sparks | - 754 - 212p - 401p f514p 614p - - f721p - - - - f1202 -
+| 19.5 Glencoe {+} | - f757 - 214p - f404p f517p 617p - - f723p - - - - f1204 -
+| 21.3 Corbett | - f801 - f219p - f407p f521p 621p - - f727p - - - - - -
+| 22.0 Monkton | f529 804 - 221p - 410p f524p 624p - - f729p - - - - f1209 -
+| 24.0 Blue Mount | f532 f808 - f225p - f415p f527p f628p - - f732p - - - - - -
+| 25.5 White Hall {+} | f535 811 - 229p - 420p f531p 632p - - f736p - - - - f1214 -
+| 26.2 Graystone | f539 f813 - 231p - f422p f533p f634p - - f738p - - - - - -
+| 27.8 Parkton {+ ♁} | 549 *817 - 235p - 427p 538p *638p - - 742p - - - - *1220 -
+| ^ | . AM . PM . . PM PM . . PM . . . . AM .
+| 33.3 Freeland | f601 . - . - f440p . . - - . - - - - . -
+| 36.1 New Freedom {+ ♁} | 609 . 1005 . - 447p . . - - . - - - y1036p . -
+| 37.6 Shrewsbury | f613 . - . - f450p . . - - . - - - - . -
+| 40.8 Glen Rock {+ ♁} | 618 . 1014 . - 456p . . - - . - - - - . -
+| 43.3 Larue | f621 . - . - f501p . . - - . - - - - . -
+| 46.0 Smyser {+} | f628 . - . - f508p . . - - . - - - - . -
+| 56.2 York {+ ♁} | 702 . 1039 . 347p 528p . . 733p q745p . 839p 913p 1021p 1106p . 153
+| 60.6 Emigsville {+} | f709 . - . - f547p . . - - . - - - - . -
+| 63.9 Mount Wolf {+} | 716 . - . - 552p . . - - . - - - - . -
+| 67.4 York Haven {+} | 725 . - . - 558p . . - - . - - - - . -
+| 68.8 Cly | 728 . - . - 601p . . - - . - - - - . -
+| 71.3 Goldsboro {♁} | 733 . - . - 606p . . - - . - - - - . -
+| 80.1 New Cumberland {+} | 745 . - . - 618p . . - - . - - - - . -
+| 83.3 Harrisburg {+ ♁} | 757 . 1125 . 430p 630p . . 817p q825p . 920p 1000p 1105p 1150p . 235
+| ^ ARRIVE | AM . AM . PM PM . . PM PM . PM PM PM PM . AM
+
+[table 90] MARYLAND DIVISION.—Harrisburg and Baltimore
+at: 0.10 0.55 0.77 0.94
+date: 1948-02-29
+clock: Eastern Standard
+reads: down
+cols: | 538 504 532 568 58 534 574 530 536 502 554 540 562 528 544 518
+name 538 = The Sunshine Special. The Clevelander.
+note 538 = Buffet Lounge Car. Sleeping Cars.
+name 504 = The American.
+note 504 = Dining Car. Sleeping Cars.
+name 568 = The Red Arrow.
+note 568 = Dining Car. Sleeping Cars. Buffet Lounge Car.
+name 58 = Liberty Limited.
+note 58 = Sleeping Cars. Dining Car. Observation Buffet Lounge Car. Reserved Seat Coaches.
+note 574 = Sleeping Car (12 S., D.R.) New York to York, leaving New York 11 59 p.m. (Open 10 00 p.m.) (May be occupied until 7 30 a.m.) Sleeping Cars. Dining Car. Buffet Lounge Car.
+name 530 = Spirit of St. Louis.
+note 530 = Dining Car. Sleeping Cars. Observation Buffet Lounge Car.
+note 536 = No checked baggage Baltimore to Washington.
+name 502 = Pennsylvania Limited.
+note 502 = Sleeping Car. Cafe Coach.
+name 554 = The Juniata.
+note 554 = Parlor Car.
+note 562 = Parlor Car. Cafe Car.
+note 528 = No checked baggage handled on this train.
+note 544 = Parlor Car. Dining Car Sunday only.
+| ^ | . ♮ . . ♮ . . . . . . . . . . .
+| ^ LEAVE | AM AM . AM AM . AM AM . AM PM . PM . PM AM
+| Harrisburg | *430 *445 . *525 *546 . *615 *705 . *908 *157p . *512p . *715p *100
+| New Cumberland | - - . - - . - - . - z205p . 521p . - -
+| Goldsboro | - - . - - . - - . - z216p . 532p . - f119
+| Cly | - - . - - . - - . - z221p . 537p . - -
+| York Haven | - - . - - . - - . - z224p . 540p . - -
+| Mount Wolf | - - . - - . - - . - z230p . 547p . - -
+| Emigsville | - - . - - . - - . - z234p . f554p . - -
+| York | 506 521 . 603 627 . 655 742 . 948 240p . 602p . 753p 145
+| Smyser | - - . - - . - - . - - . - . - -
+| Larue | - - . - - . - - . - - . - . - -
+| Glen Rock | - - . - - . - - . 1018 z305p . 632p . f822p f219
+| Shrewsbury | - - . - - . - - . - - . - . - -
+| New Freedom | - - . - - . - - . 1027 316p . 642p . f832p f227
+| ^ | . . AM . . AM . . AM . . PM . PM . .
+| Freeland | - - . - - . - - . - - . - . - -
+| Parkton | - - †625 - - †723 - - *840 1043 - *345p f658p *704p f848p 240
+| Graystone | - - f627 - - f726 - - f843 - - f347p - f707p - -
+| White Hall | - - 630 - - 729 - - 846 - - f349p - 709p - -
+| Blue Mount | - - f633 - - 732 - - f849 - - f352p - f712p - -
+| Monkton | - - 637 - - 736 - - 852 - - 355p - 715p - -
+| Corbett | - - 640 - - 739 - - f855 - - 357p - 717p - -
+| Glencoe | - - 644 - - 743 - - f858 f1057 - 401p - 721p - -
+| Sparks | - - 647 - - 746 - - 901 - - 403p - 724p - -
+| Phoenix | - - 651 - - 750 - - f905 - - 407p - 728p - -
+| Ashland | - - f655 - - 754 - - f908 - - f410p - 731p - -
+| Cockeysville | - - 658 - - 757 - - 912 1106 - 413p s722p 734p - -
+| Texas | - - 701 - - 800 - - 915 - - f416p - 737p - -
+| Padonia | - - f703 - - f802? - - f917 - - f418p - f739p - -
+| Timonium | - - 706 - - 805 - - 920 - - 422p - 742p - -
+| Lutherville | - - 709 - - 808 - - 923 f1113 - 425p - 744p - -
+| Riderwood | - - 712 - - 811 - - 925 - - 428p - 747p - -
+| Ruxton | - - 714 - - 813 - - 927 f1116 - 430p - 748p f921p -
+| Lake | - - f715 - - f814 - - f928 - - f431p - f750p - -
+| Bare Hills | - - f718 - - f817 - - f931 - - f434p - f754p - -
+| Mt. Washington | - - f720 - - 818 - - 933 - - 435p - 756p - -
+| Woodberry | - - f726 - - f823 - - f939 - - f441p - f800p - -
+| Penna. Sta. | 643 655 731 741 d804 830 846 923 *946 1130 413p *446p 748p *806p 935p 325
+| ^ | AM AM . AM AM . AM AM . AM PM . PM . PM AM
+| Calvert Sta. | . . 735 . . 836 . . †950 . . †450p . †810p . .
+| ^ Baltimore arr. | . . AM . . AM . . AM . . PM . PM . .
+| Washington | 735 755 830 830 850 935 935 1010 *1045 1220p 500p *535p 840p *925p 1030p 500
+| ^ ARRIVE | AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM AM
+
+[table 92] DELMARVA DIVISION. GEORGETOWN-REHOBOTH
+at: 0.77 0.55 0.95 0.65
+cols: -
+note #1 = Freight Service only.
+. | 0 Georgetown
+. | 6.0 Broadkill
+. | 8.1 Cool Spring
+. | 11.6 Nassau
+. | 14.3 Lewes
+. | 19.7 Rehoboth

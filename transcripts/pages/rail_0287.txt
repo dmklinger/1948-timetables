@@ -1,0 +1,167 @@
+format: 2
+page: rail_0287
+printed: 277
+kind: timetable, equipment
+company: Pennsylvania Railroad
+
+[signs]
+* = Daily.
+† = daily, except Sunday.
+‡ = daily, except Sat.
+¶ = daily, except Mon.
+§ = Sun. only.
+b = Stops on notice to conductor to discharge passengers.
+c = Stops only to receive passengers.
+d = Stops only to discharge passengers.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+o = Stops only to discharge passengers from points west of Pittsburgh.
+p = On Sunday, leaves Newark 2 00 a.m., arrives Jersey City 2 17 a.m., Hudson Terminal 2 20 a.m.
+r = Stops only on notice to conductor to discharge passengers from points west of Pittsburgh.
+s = Stops Sunday only.
+t = Stops only to discharge passengers from St. Louis and points beyond.
+v = Stops only to discharge passengers from points west of Philadelphia.
+y = Passengers for New York change cars at Pennsylvania Station (30th Street).
+z = Electric car between Scranton and Wilkes-Barre, via Lackawanna & Wyoming Valley R.R.; leaves Scranton Sunday 8 00 a.m., arrives Scranton Sunday 7 25 p.m.
+■ = Hudson & Manhattan R.R. station.
+♮ = Stops only to discharge passengers from Pittsburgh and points west.
+⊡ = Via Harrisburg.
+● = Sunday leaves Harrisburg 4 00 a.m., arrives Sunbury 5 36 a.m.
+# = No checked baggage.
+◆ = Bus service under private management is operated between Lewistown and State College connecting with certain trains.
+‖ = Meals.
+
+[note] For Equipment, see pages 279-283.
+
+[table 13] Pittsburgh to Washington and New York. Eastward
+at: 0.07 0.10 0.89 0.60
+date: 1948-02-29
+clock: Eastern
+reads: down
+cols: | 42 2 14-214 32 72 54 24 74 46-186 18 22 16 16-580 4 38 60 66 36 70 40 68 76 48 58 28 30 64
+name 42 = The Rainbow
+name 2 = The Pennsylvania Ltd.
+name 32 = The St. Louisan
+name 72 = The Juniata
+note 72 = No checked baggage.
+name 54 = Gotham Limited
+name 74 = The Duquesne
+name 46-186 = New Englander Quaker
+name 18 = Mail
+note 18 = No checked baggage.
+name 22 = Manhattan Limited
+name 16 = Iron City Exp.
+name 16-580 = Philadelphia Exp.
+name 4 = The Sunshine Special
+name 38 = The Clevelander
+note 38 = No checked baggage Harrisburg to New York.
+name 60 = The Pittsburgher
+note 60 = No Coaches.
+name 66 = The American
+name 36 = Philadelphia Night Exp.
+name 70 = The Admiral. The Akronite
+name 40 = Cincinnati Limited
+name 68 = The Red Arrow
+name 76 = The Trail Blazer
+note 76 = All-Coach Train. Reclining Seat Coaches (all seats reserved).
+name 48 = The General
+note 48 = No Coaches. No checked baggage.
+name 58 = Liberty Limited.
+note 58 = Sleeping Cars and Reserved Seat Coaches.
+name 28 = Broadway Limited
+note 28 = No Coaches.
+name 30 = "Spirit of St. Louis"
+note 30 = No Coaches.
+name 64 = The Jeffersonian
+note 64 = All-Coach Train. Reclining Seat Coaches (all seats reserved).
+| ^ [LEAVE | AM AM AM AM AM AM AM PM PM PM PM PM PM *PM PM PM PM PM PM PM AM AM AM AM AM AM AM
+| lv Pittsburgh | *333 *352 *405 *748 *830 *915 *930 *200p *400p *540p *955p *1005p *1005p t1025p *1055p *1100p *1115p *1130p *1149p *1153p *1220 *1232 *1242 *1254 *126 *131 *151
+| East Liberty | - - - - 841 - 942 211p c411p 552p - c1016p c1016p - c1120p c1110p - c1141p - - - - - - - - -
+| Greensburg | - - 448 - 913 - 1048 244p 445p 638p - 1050p 1050p - - - - 1213 - - - - - - - - -
+| Latrobe | - - - - 925 - 1105 256p 458p 656p - 1104p 1104p - - - - - - - - - - - - - -
+| Torrance | - - - - - - 1130 - 512p 723p - - - - - - - - - - - - - - - - -
+| Johnstown | - - 545 917 1007 1043 1220p 336p 542p 800p - 1147p 1147p - - - - 108 - - - - - - - - -
+| Cresson | - - 633 - - - 117p - 618p 850p - - - - - - - - - - - - - - - - -
+| ar Altoona | 608 627 705 1021 1110 1147 150p 440p 650p 927p 1230 1258 1258 t113 143 133 155 215 225 234 254 ♮308 316 324 d356 406 427
+| lv Altoona | 608 627 715 1021 1110 1147 200p 440p 654p 939p 1230 1258 1258 t113 143 133 155 215 225 234 254 ♮308 316 324 d356 406 427
+| Tyrone | - - 738 - 1130 - 228p - 711p 956p 1252 - - - - - - - - - - - - - - - -
+| Huntingdon | - 713 813 - 1157 - 259p - 738p 1023p - 143 143 - - - - - - - - - - - - - -
+| Lewistown (State Col.) {◆} | - 751 904 - 1237p - 351p 559p 825p 1103p - 223 223 - - - - - - - - - - - - - -
+| ar Harrisburg | 832 901 1015 1245p 149p 214p 550p 707p 938p 1221 300 338 338 t345 408 400 420 440 449 500 517 ♮532 539 546 d617 628 d651
+---
+| lv Harrisburg | . *908 . . *157p . . *715p . . *430 *430 . t430 *430 . *445 . . . *525 . . *546 . *705 *705
+| ar York | . 948 . . 240p . . 753p . . 506 506 . t506 506 . 521 . . . 603 . . 627 . 742 742
+| Baltimore (Pa. Sta.) | . 1130 . . 413p . . 935p . . 643 643 . t643 643 . 655 . . . 741 . . d804 . 923 923
+| Washington | . 1220p . . 500p . . 1030p . . 735 735 . t735 735 . 755 . . . 830 . . 850 . 1010 1010
+| ^ (Union Station) [ARR. | . PM . . PM . . PM . . AM AM . AM AM . AM . . . AM . . AM . AM AM
+---
+| lv Harrisburg | ‖839 910 1030 1245p 159p 214p 620p 720p 948p 1251 300 338 450 t345 408 437 420 515 449 500 525 ♮532 550 . d617 628 d651
+| Lancaster | 913 944 1107 126p 234p 254p 700p 755p 1028p 133 - - 524 - - - - - - - 559 - 625 . - 706 737
+| Coatesville | 943 - - - 305p - 731p - 1100p 204 - - 615 - - - - - - - - - - . - - -
+| Downingtown | - - - - - - s739p - - - - - 624 - - - - - - - - - - . - - -
+| ar Paoli | 1003 1033 1155 210p 324p 340p 752p 842p 1123p - - - 705 - 535 - 550 640 616 625 d645 ♮657 d715 . r739 753 823
+| Phila. Pa. Sta. (30th St.) | . . 1228p . . . 816p . 1147p . . . 734 . . . . 706 . . . . . . . . .
+| ar Phila. (Broad St.) | . . 1235p . . . 825p . 1155p . . . 740 . . . . 710 . . . . . . . . .
+| North Philadelphia | d1031 d1100 - d240p d355p d407p PM 907p 1244 254 d501 d533 AM t543 d602 d625 d620 AM d644 d653 d713 ♮724 d745 . d804 821 d852
+| Trenton | v1058 - 138p 307p - - . - 112 d339 528 - . t613 631 - 649 . o714 - 746 - o815 . - o848 v923
+| ar Newark | d1144 d1214p 221p 356p 513p 518p . 1024p 158 430 617 654 . t706 726 d757 742 . 804 809 835 ♮839 d905 . d915 d935 v1009
+---
+| lv Newark | 1151 1221p 221p 356p 517p 521p . 1031p p230 430 621 656 . t708 726 802 744 . 808 812 838 841 905 . 921 941 1011
+| ar Jersey City (Exch. Pl.) | ■1228p ■1238p ■238p ■413p ■534p ■540p . ■1048p p■247 ■447 ■638 ■713 . t■725 ■743 ■819 ■801 . ■825 ■831 ■855 ■901 ■922 . ■938 ■958 ■1028
+| ar New York (Hudson Term.) | 1211p 1241p 241p 416p 537p 543p . 1051p p250 450 641 716 . t728 746 822 804 . 828 834 858 904 925 . 941 1001 1031
+---
+| ar Pennsylvania Sta. {New York} | 1200 1230p y237p 415p 530p 535p . 1040p 215 455 635 710 . t725 745 815 800 . 820 825 850 855 925 . 930 950 1025
+| ^ New York [ARR. | Noon PM PM PM PM PM . PM AM AM AM AM . AM AM AM AM . AM AM AM AM AM . AM AM AM
+
+[note] Coaches on all Trains, except Nos. 28, 30, 48 and 60.
+[note] MISPRINT? No. 42 arrives Jersey City 12 28 p.m., later than New York (Hudson Term.) 12 11 p.m.
+
+[table 15] Scranton, Wilkes-Barre, Williamsport and Pittsburgh
+at: 0.07 0.61 0.33 0.94
+date: 1948-02-29
+clock: Eastern
+cols: 35 501-511-69 509-500-75 | 14-510-570-512 16
+PM . *AM | ^ (Eastern time.) | PM AM
+*540p . z830 | lv Scranton (D. L. & W.) ar | z655p 1045
+630p . . | lv Kingston; Wilkes-Barre ar {one line of times} | . 945
+---
+. . *940 | lv Wilkes-Barre (Pa.) ar | 604p .
+910p PM *1154 | ar Sunbury lv | *355p *655
+---
+*924p †450p †1212p | lv Sunbury (Penna.) ar | 347p ●552
+1050p . 135p | ar Harrisburg lv | . ●405
+148 . 300p | lv Harrisburg ar | . 338
+. †518p . | lv Milton ar | 326p .
+⊡ *630p ⊡ | lv Williamsport ar | 1201p ⊡
+. f645p . | lv Jersey Shore ar | 1140 .
+. 705p . | lv Lock Haven ar | 1120 .
+. 801p . | lv Bellefonte ar | 948 .
+- 902p 518p | lv Tyrone ar | 850 -
+415 925p 541p | ar Altoona lv | 830 1258
+522 1156p 641p | ar Johnstown lv | 545 1147p
+620 - 734p | ar Greensburg lv | 448 1050p
+708 - 812p | ar East Liberty lv | - c1016p
+730 *129 †825p | ar Pittsburgh lv | *405 *1005p
+AM AM PM | ^ .. | AM PM
+
+[equipment] Table 15. No. 14-510-570-512
+Parlor car | Williamsport to Sunbury
+Dining car | Williamsport to Sunbury
+Coach | Altoona to Williamsport
+
+[equipment] Table 15. Nos. 35 and 16
+Sleeping car | Pittsburgh and Scranton | 12-section, drawing-room | may be occupied in Pittsburgh until 8 00 a.m.
+Coaches | Pittsburgh and Harrisburg
+Coaches | Harrisburg and Sunbury
+Coaches | Sunbury and Scranton
+
+[equipment] Table 15. No. 501-511-69
+Coaches | Sunbury to Williamsport
+Coaches | Williamsport to Altoona
+Coaches | Altoona to Pittsburgh
+
+[equipment] Table 15. No. 509-500-75
+Parlor car | Harrisburg to Pittsburgh
+Dining car | Harrisburg to Pittsburgh
+Coaches | Wilkes-Barre to Sunbury
+Coaches | Sunbury to Harrisburg
+Coaches | Harrisburg to Pittsburgh

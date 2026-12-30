@@ -1,0 +1,137 @@
+format: 2
+page: rail_0226
+printed: 216
+kind: timetable
+company: New York Central System
+text: The Water Level Route - You Can Sleep
+
+[signs]
+* = Daily
+† = Daily, except Sunday
+‡ = Daily, except Saturday
+¶ = Daily, except Monday
+§ = Sunday only
+d = Stops, except Saturday and Sunday
+h = Stops regularly but only to receive passengers
+k = Saturday only
+s = Stops Sunday only
+z = Saturday and Sunday only
+♮ (printed like a small flag or natural sign) = Daily, except Saturday and Sunday
+◆ = Does not carry baggage
+■ = Stops Saturday only
++ = Coupon stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] The Rail-Auto Service sign stands at the heading New York of the table.
+[note] Additional Sunday Train: Leaves New York ◆6 22 p.m., arrives Mount Vernon 6 56 p.m.
+
+[table said] Additional Sunday Train
+from: note
+cols: -
+◆ | ^
+§622p | lv New York
+656p | ar Mount Vernon
+
+[table 89] New York to Mount Vernon and White Plains
+at: 0.11 0.15 0.96 0.38
+date: 1948-02-22
+clock: Eastern Standard
+reads: down
+cols: | 531 517 301 403 405 407 409 401 355 411 551 413 437 473 529 415 555 451 419 477 421 417 479 449
+| ^ | ◆ ◆ ◆ ◆ ◆ ◆ . ◆ ◆ ◆ ◆ . ◆ ◆ ◆ . . ◆ ◆ ◆ . ◆ ◆ ◆
+| ^ LEAVE | AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM
+| 0 Gd. Cent. Term. {New York} {+} | *1223 ¶1235 *110 †615 *706 †733 †756 †907 *945 *1042 *1122 *1135 k1207p †1216p k1232p ♮1232p k1252p k107p ♮120p *135p *148p †223p k228p k240p
+| 4 125th Street {New York} {+} | 1233 h1245 120 625 h716 743 806 917 955 1052 1132 h1145 h1217p 1226p h1242p h1242p 102p h117p h130p 145p h158p 233p 238p h250p
+| 5 The Bronx (138th St.) {New York} {+} | 1235 1247 122 627 h718 745 808 - 957 - 1134 - - 1228p h1244p h1244p 104p - h132p 147p h200p - 240p -
+| 7 Melrose (162d Street) | 1238 - - 629 720 747 811 - 959 - 1137 - - 1231p - - 106p - - 149p - - 242p -
+| 7 Morrisania (168th St.) | 1239 - - 631 722 749 813 - 1001 - 1138 - - 1232p - - 108p - - 151p - - 244p -
+| 8 Claremont Pk. (171st St.) | - - - 632 723 - 814 - 1002 - - - - - - - - - - - - - 246p -
+| 8 Tremont (177th St.) | 1242 - - 634 725 752 816 - 1004 - 1141 - - 1236p - - 111p - - 154p - - 248p -
+| 9 183d Street | - - - - 727 753 818 - 1005 - - - - - - - 113p - - 155p - - 249p -
+| 9 Fordham (190th St.) {+} | 1245 - - 637 729 755 821 - 1006 - 1144 - - 1238p - - 115p - - 157p - d242p 251p -
+| 10 Botanical Garden (200th St.) | 1247 - - 639 731 757 823 - 1008 - 1146 - - 1240p - - 117p - - 200p - - 253p -
+| 11 Williams Bridge (210th St.) | 1249 - - 641 733 759 825 - 1011 - 1147 - - 1242p - - 120p - - 202p - - 255p -
+| 12 Woodlawn (233d St.) | 1252 - - 644 736 802 828 - 1014 - 1150 - - 1245p - - 123p - - 205p - - 258p -
+| 13 Wakefield (241st St.) | 1253 - - 645 737 803 829 - 1015 - 1152 - - 1246p - - 125p - 142p 206p - - 259p -
+| 14 Mount Vernon {+} | 1256 1259 134 647 739 805 837 930 1017 1105 1155 1158 1230p 1250p 1256p 1256p 128p 131p 144p 209p 212p 249p 302p 304p
+| ^ | AM . . . . . . . . . AM . . PM . . PM . . PM . . PM .
+| 15 Fleetwood | . 101 136 649 741 807 840 932 1019 1107 . 1159 1232p . 1258p 1259p . 134p 146p . 214p 251p . 306p
+| 16 Bronxville {+} | . 104 139 652 744 810 843 935 1022 1110 . 1204p 1235p . 101p 102p . 137p 149p . 217p 254p . 308p
+| 16 Tuckahoe | . 106 141 654 746 812 845 937 1024 1112 . 1206p 1237p . 103p 104p . 139p 151p . 219p 256p . 310p
+| 17 Crestwood | . 108 143 656 748 814 848 939 1026 1114 . 1208p 1239p . 105p 106p . 141p 153p . 221p 258p . 313p
+| 19 Scarsdale {+} | . 112 147 700 752 818 854 943 1030 1118 . 1213p 1244p . 109p 111p . 145p 157p . 225p 302p . 317p
+| 21 Hartsdale | . 116 151 703 755 821 859 947 1034 1122 . 1217p 1248p . 112p 115p . 149p 201p . 229p 306p . 321p
+| 23 White Plains {+} | . 120 155 707 800 825 905 951 1038 1126 . 1222p 1252p . 117p 121p . 153p 205p . 234p 310p . 325p
+| ^ | . . AM . . . . . . . . . . . . . . . . . . . . .
+| 24 White Plains (North Sta.) | . 125 . 712 807 832 912 956 1046 1132 . 1229p 1259p . 123p 129p . 159p 210p . 241p 316p . 331p
+| ^ ARRIVE | . AM . AM AM AM AM AM AM AM . PM PM . PM PM . PM PM . PM PM . PM
+
+[table 89] New York to Mount Vernon and White Plains (continued, block 2)
+at: 0.11 0.39 0.96 0.62
+date: 1948-02-22
+clock: Eastern Standard
+reads: down
+cols: | 423 471 425 427 429 431 523 433 475 435 501 487 525 445 511 513 503 485 439 441 505 443 521 519 507
+| ^ | . ◆ ◆ ◆ . ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆
+| ^ LEAVE | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| 0 Gd. Cent. Term. {New York} {+} | ♮251p k315p *325p *340p †408p †431p *435p ♮453p ♮502p k505p ♮505p †507p ♮522p ♮525p ♮528p k528p ♮530p †540p ♮544p ♮545p ♮547p ♮600p ♮603p k605p ♮606p
+| 4 125th Street {New York} {+} | 301p h325p h335p h350p 418p h441p 445p 503p h512p h515p h515p h517p - - - h538p - 550p - h555p h557p h610p - h615p h616p
+| 5 The Bronx (138th St.) {New York} {+} | 303p h327p h337p h352p 420p h443p 447p - h514p h517p - h519p - - - - - 552p - - h559p h612p - - -
+| 7 Melrose (162d Street) | 306p - 339p - 422p - 449p - - - - 522p - - - - - 555p - - - - - - -
+| 7 Morrisania (168th St.) | 308p - 341p - 424p - 451p - - - - - - - - - - 557p - - - - - - -
+| 8 Claremont Pk. (171st St.) | 310p - - - 425p - 453p - - - - - - - - - - - - - - - - - -
+| 8 Tremont (177th St.) | 312p - 343p - 427p - 455p - - - - 527p - - - - - 601p - - - - - - -
+| 9 183d Street | 314p - 344p - 429p - 456p - - - - - - - - - - 603p - - - - - - -
+| 9 Fordham (190th St.) {+} | 316p - 346p - 431p - 459p - - - - 531p - - - - - 605p - - - - - - -
+| 10 Botanical Garden (200th St.) | 318p - 348p - 433p - 502p - - - - 533p - - - - - 607p - - - - - - -
+| 11 Williams Bridge (210th St.) | 320p - 351p - 436p - 505p - - - - 536p - - - - - 610p - - - - - - -
+| 12 Woodlawn (233d St.) | 323p - 355p - 439p - 508p - - - - 540p - - - - - 614p - - - - - - -
+| 13 Wakefield (241st St.) | 324p - 357p - 441p - 510p - - - - 542p - - - - - 616p - - - - - - -
+| 14 Mount Vernon {+} | 327p 339p 400p 405p 444p 455p 514p 517p 527p 530p 529p 546p - - 551p 552p 553p 620p - 610p 613p - 627p 629p 630p
+| ^ | . . PM . . . PM . . . . PM . . . . . PM . . . . . . .
+| 15 Fleetwood | 329p 341p . 407p 446p 458p . 520p - 533p 532p . - 550p - 555p 556p . - - 617p - - 632p 635p
+| 16 Bronxville {+} | 332p 343p . 410p 450p 502p . 523p 532p 536p 535p . 548p - - 558p 600p . - 616p - - 632p 635p 639p
+| 16 Tuckahoe | 334p 345p . 412p 452p 504p . - - 539p 538p . - - - 600p 602p . - - 621p - - 637p 641p
+| ^ | . . . . . . . . . . . . . . . . PM . . . . . . . .
+| 17 Crestwood | 337p 348p . 415p 454p 507p . 526p - 541p 542p . - - 600p 603p . . - - 624p - - 640p 645p
+| ^ | . . . . . . . . . . PM . . . . . . . . . PM . . . PM
+| 19 Scarsdale {+} | 341p 352p . 419p 458p 511p . 531p 540p 544p . . - 600p 605p 607p . . 619p - . 635p 641p 644p .
+| 21 Hartsdale | 344p 355p . 423p 502p 515p . - 544p 548p . . 558p - 609p 611p . . - 628p . - 646p 648p .
+| 23 White Plains {+} | 348p 359p . 427p 507p 520p . 538p 548p 552p . . 602p - 613p 616p . . 627p 633p . 644p 652p 653p .
+| ^ | . . . . . . . . . . . . . . . . . . PM . . . PM . .
+| 24 White Plains (North Sta.) | 353p 405p . 433p 514p 524p . 542p 553p 557p . . 606p 612p 617p 622p . . . 638p . 649p . 659p .
+| ^ ARRIVE | PM PM . PM PM PM . PM PM PM . . PM PM PM PM . . . PM . PM . PM .
+
+[table 89] New York to Mount Vernon and White Plains (continued, block 3)
+at: 0.11 0.62 0.96 0.86
+date: 1948-02-22
+clock: Eastern Standard
+reads: down
+cols: | 489 447 497 509 453 527 455 933 457 515 533 459 495 461 463 499 467 903 911 913 927 929 931 937 935
+| ^ | ◆ ◆ ◆ ◆ . ◆ ◆ ◆ ◆ ◆ ◆ . ◆ . ◆ ◆ ◆ . ◆ ◆ ◆ . . ◆ ◆
+| ^ LEAVE | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM PM PM PM PM PM PM PM
+| 0 Gd. Cent. Term. {New York} {+} | †610p †626p †633p ♮637p †652p ♮728p ♮740p z740p *835p †905p *945p *1000p †1033p †1045p †1135p †1142p †1155p §800 §1245p §232p §453p §535p §636p §1030p §1135p
+| 4 125th Street {New York} {+} | 620p h636p 643p 647p h702p 738p 750p 750p 845p 915p 955p h1010p 1043p h1055p h1145p 1152p h1205 810 h1255p 242p h503p 545p h646p 1040p 1145p
+| 5 The Bronx (138th St.) {New York} {+} | 622p - 645p - - 740p - h752p 847p - 957p - 1045p - h1147p 1154p h1207 812 h1257p 244p - 547p h648p 1042p 1147p
+| 7 Melrose (162d Street) | 625p - 648p - - 742p - 754p 849p - 959p - 1047p - - 1156p - 814 1259p 246p - 549p - 1044p 1149p
+| 7 Morrisania (168th St.) | 627p - 650p - - 744p - 756p 851p - ■1001p - 1049p - - 1158p - 816 101p 248p - 551p - 1046p 1151p
+| 8 Claremont Pk. (171st St.) | - - - - - - - - - - ■1002p - - - - - - 817 - 250p - 553p - - -
+| 8 Tremont (177th St.) | 630p - 653p - - 747p - 800p 854p - 1003p - 1052p - - 1201 - 819 104p 252p - 555p - 1049p 1154p
+| 9 183d Street | 632p - 655p - - 749p - 802p - - 1005p - 1053p - - - - 820 106p 254p - 557p - 1050p 1155p
+| 9 Fordham (190th St.) {+} | 634p - 657p - - 751p - 803p 856p - 1007p - 1055p - - 1204 - 823 108p 255p - 558p - 1052p 1157p
+| 10 Botanical Garden (200th St.) | 637p - 659p - - 753p - 805p 858p - 1009p - 1058p - - 1206 - 825 110p 257p - 600p - 1054p 1159p
+| 11 Williams Bridge (210th St.) | 640p - 701p - - 755p - 807p 901p - 1012p - 1101p - - 1208 - 827 113p 259p - 602p - 1057p 1202
+| 12 Woodlawn (233d St.) | 643p - 704p - - 758p - 811p 904p - 1015p - 1104p - - 1211 - 830 116p 302p - 605p - 1100p 1205
+| 13 Wakefield (241st St.) | 645p - 706p - - 800p - 813p 906p - 1016p - 1105p - - 1212 - 832 118p 303p - 606p - 1101p 1206
+| 14 Mount Vernon {+} | 648p 650p 710p 701p 716p 803p 804p 816p 909p 927p 1019p 1024p 1108p 1109p 1159p 1215 1219 835 121p 306p 517p 609p 700p 1104p 1209
+| ^ | PM . PM . . PM . . . . PM . PM . . AM . . . . . . . . .
+| 15 Fleetwood | . 653p . 705p 719p . 806p 819p 911p 929p . 1026p . 1111p 1201 . 1221 838 123p 308p 519p 611p 702p 1106p 1211
+| 16 Bronxville {+} | . 656p . 708p 722p . 809p 822p 914p 932p . 1030p . 1113p 1204 . 1224 841 126p 310p 522p 614p 704p 1109p 1214
+| 16 Tuckahoe | . 659p . 711p 724p . 811p 824p 916p 934p . 1033p . 1115p 1206 . 1226 843 128p 312p 524p 616p 706p 1111p 1216
+| 17 Crestwood | . 701p . 714p 726p . 813p 827p 919p 936p . 1035p . 1117p 1208 . 1228 846 130p 315p 527p 619p 709p 1113p 1218
+| ^ | . . . PM . . . . . . . . . . . . . . . . . . . . .
+| 19 Scarsdale {+} | . 706p . . 730p . 817p 831p 923p 940p . 1040p . 1121p 1212 . 1232 851 134p 319p 531p 623p 713p 1117p 1223
+| 21 Hartsdale | . 710p . . 734p . 821p 835p 927p 944p . 1044p . 1125p 1216 . 1236 856 138p 323p 535p 627p 717p 1121p 1227
+| 23 White Plains {+} | . 714p . . 738p . 826p 839p 932p 949p . 1050p . 1129p 1220 . 1240 901 142p 327p 539p 631p 721p 1126p 1231
+| 24 White Plains (North Sta.) | . 718p . . 745p . 831p 847p 941p 954p . 1056p . 1140p 1226 . 1246 907 150p 334p 546p 638p 728p 1135p 1238
+| ^ ARRIVE | . PM . . PM . PM PM PM PM . PM . PM AM . AM AM PM PM PM PM PM PM AM

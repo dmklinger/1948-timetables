@@ -1,0 +1,164 @@
+format: 2
+page: rail_0282
+printed: 272
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+text: Through Time-Tables
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+a = Stops only on signal or notice to agent to receive passengers.
+b = Stops only on notice to conductor to discharge passengers.
+c = Stops only to receive passengers.
+d = Stops only to discharge passengers.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+g = Stops only to receive passengers for Lancaster, Pittsburgh and points west.
+h = Stops only to receive passengers for Pittsburgh and points west.
+i = No. 11 runs via Piqua; connecting train for Xenia and Dayton leaves Columbus 2 10 p.m.
+j = Stops Monday only.
+k = Saturday only.
+l = Stops Saturday only.
+n = Stops only on signal or notice to agent to receive passengers for points beyond Pittsburgh.
+o = Stops only to receive passengers for St. Louis and points beyond.
+p = Stops only on signal to receive passengers for Pittsburgh and beyond.
+q = Stops only to discharge passengers from points west of Pittsburgh.
+r = Stops to discharge passengers from points east of Pittsburgh and to receive passengers.
+t = Stops only to discharge passengers from St. Louis and points beyond.
+y = Receives passengers for points beyond Columbus.
+Ψ = Stops only to discharge passengers from points west of Philadelphia.
+⁝ (printed like a colon with two heavy dots) = Stops only to receive passengers for points west of Philadelphia.
+● = Stops to discharge passengers or to receive passengers for points east of Pittsburgh.
+♮ = Station for Uhrichsville.
+# = No. 155 leaves Dayton 12 15 a.m.
+√ = Stops to discharge passengers and to receive passengers for Pittsburgh and points west.
+þ = Stops only to receive passengers for points west of Pittsburgh.
+
+[table 5] NEW YORK, PHILADELPHIA, WASHINGTON AND BALTIMORE, TO INDIANAPOLIS, LOUISVILLE AND ST. LOUIS
+at: 0.11 0.155 0.73 0.565
+reads: down
+clock: Eastern to Dayton; Central from Richmond
+text: For Equipment, see pages 279-283.
+cols: | 13 25-155-33 33 31 65 67 3 37-11 51-11
+name 25-155-33 = The Metropolitan
+name 33 = The St. Louisan
+name 31 = Spirit of St. Louis
+note 31 = No Coaches.
+name 65 = The Jeffersonian
+note 65 = All-Coach Train. Reclining Seat Coaches. (All Seats Reserved.)
+name 67 = The American
+name 3 = The Sunshine Special
+name 37-11 = Iron City Express
+note 37-11 = No checked baggage Pittsburgh to St. Louis.
+name 51-11 = The Statesman
+note 51-11 = No checked baggage Pittsburgh to St. Louis.
+| (Eastern time.) NEW YORK— | AM AM *PM *PM *PM *PM *PM *PM .
+| 0 Penna. Station lv | *335 *800 ⁝125p þ610p g615p ⁝750p o850p ⁝1050p .
+| Hud. Term. (H.&M.) | 300 745 ⁝110p þ550p g600p ⁝740p o840p ⁝1040p .
+| 10.0 Newark | 350 c817 ⁝140p þ625p g630p ⁝805p o905p ⁝1105p .
+| 58.1 Trenton | j437 c905 - - - - - ⁝1154p .
+| 85.9 North Phila | 510 935 c249p þ740p g746p c919p o1018p c1223 .
+| 91.4 PHILA. (Broad St. Sta.) | . . . . . . . . .
+| PHILA. Pa. Sta. (30th St.) | . . . . . . . . .
+| 111.4 Paoli | - 1007 316p þ805p g814p 946p - - .
+| 159.3 Lancaster | 650 1100 400p þ848p √858p - - 137 .
+| 194.6 HARRISBURG ar | 740 1135 434p þ922p h933p 1106p o1159p 215 PM
+---
+| 0 WASHINGTON lv | . *810 *130p þ625p h625p *805p o850p . *1125p
+| 40.1 BALTIMORE (Pa. Sta.) | . 903 217p þ710p h710p 852p o937p . 1222
+| 96.3 York | . 1039 347p þ839p h839p 1021p o1106p . 153
+| 123.4 HARRISBURG ar | . 1125 430p þ920p h920p 1105p o1150p . 235
+---
+| 194.6 HARRISBURG lv | 755 1135 434p þ922p h945p 1120p o1159p 225 300
+| 325.4 Altoona | 1055 217p 706p þ1152p h1205 143 o234 450 522
+| 439.3 PITTSBURGH ar | 150p 500p 936p þ223 235 415 o508 750 825
+---
+| 439.3 PITTSBURGH lv | 234p 605p 949p 223 235 425 o508 y910 y910
+| 482.5 Steubenville ar | 344p 715p r1055p - - f532 - y1020 y1020
+| 529.8 Dennison {♮} | 446p 817p - - 445 f632 - y1123 y1123
+| 561.7 Coshocton | 524p 855p - - - 708 - - -
+| 575.4 Trinway | 542p f911p - - - 724 - - -
+| 597.1 Newark, O | 614p 939p - - 557 751 - y1244p y1244p
+| 630.2 COLUMBUS ar | 701p 1022p 142 620 642 835 o905 130p 130p
+| 630.2 COLUMBUS lv | 730p 1035p 142 620 642 835 o905 145p 145p
+| 684.9 Xenia | 850p - - - f745 - - i306p i306p
+| 700.9 Dayton (E.T.) ar | 913p #1157p 304 742 806 1002 o1029 i327p i327p
+| 742.4 Richmond (C.T.) ar | 925p 1215 253 735 801 953 o1017 320p 320p
+| 742.4 Richmond lv | 940p 1225 253 735 801 953 o1017 330p 330p
+| 810.6 INDIANAPOLIS ar | 1105p 150 410 *852 *918 1105 o1130 455p 455p
+---
+| 810.6 INDIANAPOLIS lv | . 335 500 †1000 †1000 215p . 515p 515p
+| 921.7 LOUISVILLE ar | . 610 755 †1245p †1245p 445p . 750p 750p
+---
+| 810.6 INDIANAPOLIS lv | 1135p 410 410 *852 *918 1105 o1130 520p 520p
+| 882.6 Terre Haute ar | 135 535 535 1023 1043 1237p o101p 700p 700p
+| 950.5 Effingham | 307 638 638 1128 1147 149p - 830p 830p
+| 1000.2 Greenville | 422 - - - - - - - -
+| 1047.3 East St. Louis | 550 b815 b815 b102p b122p b322p - 1040p 1040p
+| 1030.6 ST. LOUIS ar | 610 835 835 *120p *140p 340p 400p 1100p 1100p
+| (Central time.) | AM AM AM PM PM PM PM PM PM
+
+[table 5 return] ST. LOUIS, LOUISVILLE AND INDIANAPOLIS, TO BALTIMORE, WASHINGTON, PHILADELPHIA AND NEW YORK
+at: 0.11 0.565 0.73 0.955
+reads: down
+clock: Central to Richmond; Eastern from Dayton
+cols: | 4 66 30 64 26-74 32 6-18
+name 4 = The Sunshine Special
+name 66 = The American
+name 30 = Spirit of St. Louis
+note 30 = No Coaches.
+name 64 = The Jeffersonian
+note 64 = All-Coach Train. Reclining Seat Coaches. (All Seats Reserved.)
+name 32 = The St. Louisan
+note 6-18 = No checked baggage Pittsburgh to New York.
+| (Central time.) | AM AM PM PM PM PM AM
+| ST. LOUIS lve | *930 *1000 *1230p *100p *345p *600p *1227
+| East St. Louis | - a1015 a1245p a115p 400p a615p 1242
+| Greenville | - - - - 502p - -
+| Effingham | - 1150 - p244p 619p 752p 235
+| Terre Haute | t1224p 1258p 322p 352p 815p 905p 405
+| INDIANAPOLIS arr | t147p 225p 440p 507p 1000p 1025p 552
+---
+| LOUISVILLE lve | . 830 200p 200p . 750p 1130p
+| INDIANAPOLIS arr | . 1040 418p 418p . 1020p 205
+---
+| INDIANAPOLIS lve | t147p 230p 455p 507p 1020p 1040p 645
+| Richmond arr | t302p 340p 605p 621p 1131p 1150p 800
+| Richmond (C.T.) lve | t302p 340p 605p 621p 1131p 1150p 810
+| Dayton (E.T.) | t454p 529p 758p 813p 230 150 1020
+| Xenia | - - - - b320 - 1049
+| COLUMBUS arr | t619p 656p 920p 935p 430 315 1159
+| COLUMBUS lve | t619p 656p 920p 935p 505 325 1220p
+| Newark, O | - 747p 1010p 1025p 616 414 112p
+| Trinway | - f810p - - 651 - -
+| Coshocton | - 828p - l1102p 715 - 157p
+| Dennison {♮} | - 907p - 1143p 810 - 242p
+| Steubenville | - 1007p n1222 ●1241 938 624 349p
+| PITTSBURGH arr | t1025p 1115p 131 151 1100 735 500p
+---
+| PITTSBURGH lve | t1025p 1115p 131 151 200p 748 540p
+| Altoona arr | t113 155 406 427 440p 1021 927p
+| HARRISBURG arr | t345 420 628 d651 707p 1245p 1221
+---
+| HARRISBURG lve | t430 445 705 705 715p 157p .
+| York arr | t506 521 742 742 753p 240p .
+| BALTIMORE (Pa. Sta.) | t643 655 923 923 935p 413p .
+| WASHINGTON arr | t735 755 1010 1010 1030p 500p .
+---
+| HARRISBURG lve | t345 420 628 d651 720p 1245p 1251
+| Lancaster arr | - - 706 737 755p 126p 133
+| Paoli | - 550 753 823 842p 210p -
+| PHILA. Pa. Sta. (30th St.) | . . . . . . .
+| PHILA. (Broad St. Sta.) | . . . . . . .
+| No. Philadelphia | t543 d620 821 d852 907p d240p 254
+| Trenton | t613 640? q848 Ψ923 - 307p d339
+| Newark | t706 742 d935 Ψ1009 1024p 356p 430
+| Hud. Term. (H.&M.) arr | t728 804 1001 1031 1051p 416p 450
+| Penna. Station arr | t725 800 950 1025 1040p 415p 455
+| NEW YORK (E.T.) | AM AM AM AM PM PM AM
+
+[note] Column 66 at Trenton the figure is blotted out in the print; read as 6 40.
