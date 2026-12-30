@@ -1,0 +1,141 @@
+format: 2
+page: rail_0649
+printed: 639
+kind: timetable, through
+company: Gulf Mobile and Ohio R.R.
+text: "The Alton Route"
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+§ = Sunday only.
+a = Stops to discharge revenue passengers from Springfield and points north.
+b = Daily, except Saturday and Sunday.
+f = Stops on flag to receive and discharge revenue passengers.
+h = Stops to discharge revenue passengers from Springfield and south and on signal to pick up revenue passengers for Chicago.
+k = Saturday only.
+n = Stops to receive passengers for Chicago and stations where scheduled to stop.
+r = Stops to discharge revenue passengers from Chicago.
+t = Stops Sunday and Monday to discharge passengers.
+u = Stops on signal to pick up revenue passengers for Springfield and beyond.
+v = Stops on signal to receive revenue passengers for Chicago.
+x = Will not handle checked baggage to or from Wood River.
+y = Stops to let off revenue passengers from Springfield and south.
+z = Stops on signal to discharge revenue passengers from Chicago and pick up revenue passengers for St. Louis.
+● = Will stop at 5th Street, Lockport, to receive passengers.
+□ = Runs via Merchants Terminal Bridge.
+♮ = Stops on signal to pick up revenue passengers for Chicago and discharge revenue passengers from St. Louis.
+√ = Will stop at 5th Street, Lockport, to receive and discharge passengers.
+■ = Stops on signal to pick up revenue passengers.
+⊡ = Only through baggage handled from Chicago to St. Louis.
+Ψ = Stops on signal to let off revenue passengers from St. Louis.
+þ (a barred p) = For passengers only; no baggage checked to or from College Avenue, Alton.
+# (double-barred sharp) = Stops to discharge revenue passengers from Chicago and to pick up revenue passengers for St. Louis; regular stop Sunday morning.
++ = Coupon stations
+♁ = Telegraph stations.
+
+[table 1] CHICAGO, SPRINGFIELD AND ST. LOUIS LINE.
+at: 0.09 0.11 0.97 0.65
+date: 1948-03
+clock: Central Standard
+cols: 9 7 505 5 17 3 173 1 11 19 | 16 524 24 12 2 4 6 18 8 10
+note 19 = ⊡ (under the number)
+name 9 = The Midnight Special
+name 7 = The Advance Midnight Special
+name 3 = The Abraham Lincoln
+name 1 = The Alton Limited
+name 19 = The Ann Rutledge
+name 2 = The Abraham Lincoln
+name 4 = The Alton Limited
+name 6 = The Prairie State Express
+name 18 = The Ann Rutledge
+name 8 = The Advance Midnight Special
+name 10 = The Midnight Special
+note 9,7,5,3,1,19,2,4,6,18,8,10 = Air-conditioned. Diesel-Electric. (printed sideways in or beside the column)
+kind 9,7,5,3,1,19,2,4,6,18,8,10 = Diesel-Electric
+PM PM PM PM PM PM PM AM AM AM | ^ (Union Station.) | AM AM AM . PM PM PM PM AM AM
+*1159p *1130p §655p †600p b515p *450p k130p *1145 †845 *825 | 0 lv Chicago {+ ♁} ar | 735 915 1110 . 208p 515p 930p 940p 630 745
+- - - 608p 523p - 138p - f853 - | 2.6 Halsted Street | 723 - - . - - - - - -
+- - - 615p 527p - 144p - f858 - | 5.2 Brighton Park {♁} | 717 - - . - - - - - -
+- - - - - - - - f905 - | 10.3 Glenn {♁} | 707 - - . - - - - - -
+- - - 626p 535p - 154p - 907 - | 11.9 Summit {♁} | 705 - f1025 . - - - - - -
+- - - f632p f541p - 203p - - - | 17.5 Willow Springs {♁} | 655 - f954 . - - - - - -
+- - r730p 641p 549p - 214p - 924 - | 25.3 Lemont {+ ♁} | 642 f831 f947 . - - - - - -
+- - r741p √654p √604p - √224p - 935 - | 32.9 Lockport {+ ♁} | ●632 f823 f932 . - - - - - -
+- - - - - - f230p - - - | 35.8 State Prison | - - - . - - - - - -
+- 1220 748p 705p 615p ■530p 235p u1225p 945 905 | 37.2 Joliet {+ ♁} | †625 817 920 . y119p Ψ427p 827p y850p - Ψ640
+- - - - PM - PM - 1000 - | 45.8 Elwood {♁} | AM - f839 . - - . - - .
+- - - 726p . - . - 1009 - | 52.5 Wilmington {+ ♁} | . - f828 . - - . - - .
+- - - 732p . - . - 1016 - | 57.3 Braidwood {♁} | . - f819 . - - . - - .
+- - - - . - . - 1022 - | 61.2 Braceville {♁} | . - - . - - . - - .
+- - - f741p . - . - 1030 - | 64.5 Gardner {+ ♁} | . - f807 . - - - - - -
+- #105 829p 753p . - . - 1042 941 | 73.6 Dwight {+ ♁} | . 732 755 . - - 738p - - 545
+- - - - . - . - 1055 - | 81.7 Odell {+ ♁} | . - f745 . - - - - - -
+- - - - . - . - f1102 - | 86.9 Cayuga {♁} | . - - . - - - - - -
+155 f126 848p 816p . - . - 1110 1002 | 91.9 Pontiac {+ ♁} | . 710 734 . - f330p 714p - - 521
+- - - - . - . - f1117 - | 97.7 Ocoya {♁} | . - - . - - - - - -
+t215 t136 - 827p . - . - 1124 - | 102.3 Chenoa {+ ♁} | . - f716 . - - h702p - - -
+- - f907p f836p . - . - 1135 - | 110.3 Lexington {+ ♁} | . - f705 . - - - - - -
+- - - - . - . - 1144 - | 118.2 Towanda {♁} | . - f656 . - - - - - -
+- - - 855p . - . - 1154 - | 124.1 Normal {♁} | . - 649 . - - - - - -
+315 205 935p 915p . 654p . 148p 1205p 1038 | 126.6 arr. Bloomington {+ ♁} lve. | . 630 640 . 1151 255p 635p 723p 350 440
+315 220 935p 915p . 657p . 153p 1235p 1041 | 126.6 lve. Bloomington {+ ♁} arr. | . 630 640 . 1148 250p 625p 718p 335 440
+- - - - . - . - 1242p - | 132.2 Shirley {♁} | . f613 f613 . - - - - - -
+- - - - . - . - f1248p - | 136.3 Funk's Grove {♁} | . - - . - - - - - -
+- - - - . - . - 1253p - | 140.9 McLean {♁} | . 602 602 . - - - - - -
+- - - - . - . - 101p - | 145.8 Atlanta {+ ♁} | . 555 555 . - - - - - -
+- - - - . - . - - - | 149.7 Lawndale {♁} | . f549 f549 . - - - - - -
+- 303 1005p 945p . z726p . - 118p 1110 | 156.4 Lincoln {+ ♁} | . 540 540 . ♮1114 - 540p ♮648p - n350
+- - - - . - . - f129p - | 163.4 Broadwell {♁} | . f530 f530 . - - - - - -
+- - - - . - . - 137p - | 167.3 Elkhart {♁} | . f525 f525 . - - - - - -
+- - - - . - . - 146p - | 173.0 Williamsville {♁} | . 518 518 . - - - - - -
+- - - - . - . - - - | 177.6 Sherman {♁} | . - - . - - - - - -
+440 340 1055p 1035p . 756p . 250p 215p 1140 | 185.1 ar. Springfield {+ ♁} lv. | . §500 †500 PM 1048 154p 505p 621p 218 303
+440 400 1055p 1035p . 759p . 253p 230p 1145 | 185.1 lve. Springfield arr. | . AM AM 1210p 1046 150p 455p 618p 205 303
+- - - - . - . - 248p - | 194.5 Chatham {+ ♁} | . . . 1148 - - - - - -
+- - - - . - . - 319p - | 200.6 Auburn {♁} | . . . 1138 - - - - - -
+- - - - . - . - - - | 204.3 Thayer {♁} | . . . 1130 - - - - - -
+- - - - . - . - 327p - | 207.0 Virden {+ ♁} | . . . 1124 - - - - - -
+- - - - . - . - 332p - | 210.8 Girard {+ ♁} | . . . 1118 - - - - - -
+- - - - . - . - f341p - | 214.5 Nilwood {♁} | . . . 1110 - - - - - -
+- 456 r1136p r1117p . - . - 359p r1223p | 223.8 Carlinville {+ ♁} | . . . 1058 - f112p 412p - 118 -
+- - - - . - . - f417p - | 229.7 Macoupin | . . . 1044 - - - - - -
+- - - - . - . - f425p - | 234.2 Plainview {♁} | . . . 1038 - - - - - -
+- - - - . - . - 432p - | 238.3 Shipman {♁} | . . . 1030 - - - - - -
+- - - - . - . - - - | 243.2 Miles | . . . - - - - - - -
+- - - - . - . - 445p - | 246.0 Brighton {♁} | . . . 1015 - - - - - -
+- - - - . - . - 520p - | 252.1 Godfrey {+ ♁} | . . . 1000 - - - - - -
+þ637 600 1214 1156p . 907p . 403p 530p 1255p | 257.0 Alton (College Ave.) {+ ♁} | . . . 857 938 1237p 332p 510p 1236 -
+. . . . . . . . x538p . | 262.8 Wood River | . . . x845 . . . . . -
+- a638 - - . r930p . - 610p - | 274.9 Granite City {+ ♁} | . . . 832 - - - v452p 1212 -
+. . . . . . . . f617p . | 278.0 Venice {♁} | . . . 826 . . . . . -
+□ □ □ □ . □ . □ 645p □ | 280.8 East St. Louis {+ ♁} | . . . 809 □ □ □ □ □ □
+732 657 - - . 949p . 444p 654p 135p | Wash. Ave., St. Louis | . . . 754 906 1203p 253p 438p - -
+743 708 115 100 . 1000p . 455p 705p 145p | 283.9 arr. St. Louis {+ ♁} lve. | . . . †745 *858 *1155 *245p *430p *1145p *1230
+AM AM AM AM . PM . PM PM PM | ^ (Union Station.) | . . . AM AM AM PM PM PM AM
+
+[note] In the column of No. 6 and No. 10 dots are printed from Elwood to Braceville. An empty dotted column stands at the right edge of the table.
+
+[note] NEW THROUGH SLEEPING CAR SERVICE BETWEEN CHICAGO AND MOBILE
+
+[table mobile] Through sleeping car service between Chicago and Mobile
+at: 0.09 0.80 0.63 0.95
+clock: Central
+cols: 9-1 1-15 | 16-2 2-18
+1159p 1145 | lv Chicago, Ill. (Union Station) (C. T.) ar | 208p 940p
+743 455p | ar St. Louis. Mo. (Union Station) lv | 858 430p
+1201p 605p | lv St. Louis, Mo. (Union Station) ar | 805 420p
+1219p 623p | lv East St. Louis, Ill. (Relay Station) ar | 735 400p
+441p 952p | ar North Cairo, Ill lv | 340 1145
+755p 1220 | ar Jackson, Tenn lv | 110 825
+↓ 428 | ar Artesia, Miss lv | 855p ↑
+↓ 718 | ar Tuscaloosa, Ala lv | 605p ↑
+↓ 1034 | ar Montgomery, Ala. (Union Station) lv | 255p ↑
+↓ 630 | ar Meridian, Miss lv | 700p ↑
+↓ 1015 | ar Mobile, Ala. (Terminal Station) lv | 330p ↑
+530 . | ar Jackson, Miss lv | . 1050p
+849 . | ar Bogalusa, La lv | . 755p
+1059 . | ar New Orleans, La. (Terminal Station) lv | . 600p
+
+[note] Through sleeping car service all the way between Chicago and Mobile with no change for Pullman passengers at St. Louis, Southbound Train 1-15, Northbound Train 16-2. Hospitable hostesses . . . smooth diesel power . . . cool, clear air-conditioning. You will appreciate the convenience and comfort of this fine new service.
+[note] Passengers to or from Montgomery may use the through sleeping car service, making convenient car-to-car transfer en route. Southbound, arrival at Montgomery is at 10 34 a.m. Northbound, departure from Montgomery is at 2 55 p.m. (Chicago and St. Louis arrivals and departure are as shown.)
