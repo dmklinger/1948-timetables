@@ -1,0 +1,145 @@
+format: 2
+page: rail_0811
+printed: 801
+kind: timetable
+company: Chicago and North Western System
+text: 1848 — A Century of Transportation Service — 1948
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = stops to leave revenue passengers from Granger, Wyo., and beyond
+b = stops Friday and Saturday only to discharge revenue passengers from Omaha and beyond
+e = connecting service via bus
+f = stops on signal to receive or discharge passengers
+m = stops on signal to receive revenue passengers for Chicago
+o = passengers not carried locally from Oak Park to Chicago
+q = stops to discharge revenue passengers from west of Omaha, also from Onawa and beyond
+s = stops Sunday only
+x = stops to discharge revenue passengers from Denver or beyond
+z = flag stop to receive revenue passengers for scheduled stops.
+√ = Connection is for revenue passengers from west of Omaha, also from Onawa and beyond.
+□ = Stops to discharge revenue passengers from Council Bluffs and beyond.
+■ = Stops to discharge revenue passengers from west of Boone.
+Ψ = Stops to discharge revenue passengers from Ames, Des Moines, Boone, Jefferson, Carroll, Denison, Sioux City, Omaha and Granger and beyond; Sundays makes regular stop.
+♮ = Flag stop on Sunday only to receive revenue passengers for Chicago.
+▲ = Stops week-days to discharge revenue passengers from Granger, Wyo., and beyond; Sunday makes regular stop.
+● = Stops to discharge revenue passengers from Ogden, Utah, and beyond.
+○ = Stops to discharge revenue passengers from Cedar Rapids and beyond.
+◈ (diamond with a diamond inside) = Stops to discharge revenue passengers from Salt Lake City and beyond.
+: (printed like two dots) = Stops to discharge revenue sleeping car passengers from Des Moines.
+
+[note] Note ◆—Reservations for space, Pullman or Coach, should be applied for as much in advance as possible. Coach seats on Streamliners reserved by number. Tickets of all classes (intermediate class tickets good in coaches) will be honored on these trains: CITY OF SAN FRANCISCO, Nos. 101 and 102, CITY OF LOS ANGELES, Nos. 103 and 104, CITY OF PORTLAND, Nos. 105 and 106, EXCEPT that the following tickets will NOT be honored: Banana Messenger, ⊡ Blind and Attendant, Blind and Dog, # Caretaker, Charity, Clergy, Commutation, Disabled Volunteer Soldier and Sailor, # Drover, Employe, Furlough, # Live Stock Contract, Resort Hotel Employe, Show Scrip Book, Veterans Army Home and Hospital NOR any other tickets bearing endorsement that they are NOT valid on above trains. ⊡ This restriction will NOT apply when TWO FULL FARE tickets are presented. # Will be honored on City of Portland, Nos. 105 and 106, between Chicago and Omaha and intermediate points.
+[note] CITY OF DENVER, Nos. 111 and 112. Furlough tickets will NOT be honored on City of Denver, Nos. 111 and 112, except between Chicago and Council Bluffs and Omaha and points beyond for through continuous passage. There are no restrictions as to honoring Drover and Caretaker tickets and Live Stock Contracts on these trains.
+
+[table 10] Omaha to Chicago.
+at: 0.10 0.14 0.77 0.89
+date: 1948-03
+clock: Central
+cols: 26 112 104 102 106 28 2 16 14 24 22
+name 112 = The Streamliner, City of Denver.
+note 112 = Daily. Coach seats reserved. For restrictions, see Note ◆
+name 104 = The Streamliner, City of Los Angeles.
+note 104 = Daily. Extra fare train. Coach seats reserved. For restrictions, see Note ◆
+name 102 = The Streamliner, City of San Francisco.
+note 102 = Daily. Extra fare train. Coach seats reserved. For restrictions, see Note ◆
+name 106 = The Streamliner, City of Portland.
+note 106 = Daily. Coach seats reserved. For restrictions, see Note ◆
+name 28 = San Francisco Overland.
+note 28 = Coach seats reserved.
+name 2 = Los Angeles Limited.
+note 2 = Coach seats reserved.
+name 14 = Chicago Express.
+name 24 = Gold Coast.
+name 22 = The Pacific.
+. AM AM AM AM AM AM . AM PM PM | ^ (Cent. time.) [LEAVE
+. *145 *250 *300 *335 *340 *455 . *830 *750p *845p | Omaha
+. - - - - - - . 840 - - | C. B. Transfer lve.
+. 155 - - 345 355 505 . 855 805p 900p | Council Bluffs lve.
+. - - - - - - . - - - | Crescent
+. - - - - - - . - - - | Honey Creek
+. - - - - - - . - - - | Loveland
+. - - - - - - . 925 - 935p | Missouri Valley
+. - - - - - - . - z□ - | Logan
+. - - - - - - . 941 z□ - | Woodbine
+. - - - - - - . - bz - | Dunlap
+. - - - - - - . - - - | Dow City
+. - - - - - - . - - - | Arion
+. - - - - - - . 1011 - 1019p | Denison
+. - - - - - - . - - - | Vail
+. - - - - - - . - - - | West Side
+. - - - - - - . - - - | Arcadia
+. - - - 509 - - . 1044 950p 1050p | Carroll
+. - - - - - - . - - - | Glidden
+. - - - - - - . - - - | Ralston
+. - - - - - - . - - - | Scranton
+. - - - - - - . 1111 - 1118p | Jefferson
+. - - - - - - . - - - | Grand Junction
+. - - - - - - . - - - | Beaver
+. - - - - - - AM - - - | Ogden
+. 400 505 515 600 630 740 †1130 1150 1100p 1201 | Boone
+. - - - - - - - - - - | Jordan
+. - - - - - - - - - - | Ontario
+. 415 ◈- ●- 618 - - 1155 1210p 1125p 1220 | Ames arr.
+---
+. *540 . . . . . e1230p e1230p *1145p *540 | Ames lve.
+. 650 . . . . . e135p e135p 1245 650 | Des Moines arr.
+---
+. *140 . . *140 . . e950 e950 *930p *930p | Des Moines lve.
+. 240 . . 240 . . e1050 e1050 1025p 1025p | Ames arr.
+---
+. 415 - - 618 - - 1155 1210p 1125p 1220 | Ames lve.
+. - - - - - - 1210p 1222p 1136p - | Nevada
+. - - - - - - - - - - | Colo
+. - - - - - - m■ - - - | State Center
+. - - - - - - - - - - | Lamoille
+. 448 - - 656 - - 1257p 1255p 1215 q- | Marshalltown
+. - - - - - - - - - - | Le Grand
+. - - - - - - - - - - | Montour
+. - - - 715 - - 125p 115p 1239 - | Tama
+. - - - - - - - - - - | Chelsea
+. - - - - - - 145p 133p 1258 - | Belle Plaine
+. - - - - - - - - - - | Luzerne
+. - - - - - - - - - - | Blairstown
+. - - - - - - - - - - | Watkins
+. - - - - - - - - - - | Norway
+. - - - - - - - - - - | Fairfax
+. 555 655 705 810 838 955 245p 230p 200 240 | Cedar Rapids
+. - - - - - - 309p 254p - - | Mount Vernon
+. - - - - - - - - - - | Lisbon
+. - - - - - - m■ - - - | Mechanicsville
+. - - - - - - m■ - - - | Stanwood
+. - - - - - - m■ - - - | Clarence
+. - - - - - - m■ - - - | Lowden
+. - - - - - - m■ - - - | Wheatland
+. - - - - - - m■ - - - | Calamus
+. - - - - - - m■ - - - | Grand Mound
+. - - - - - - 410p 343p m- - | De Witt
+. - - - - - - - - - - | Low Moor
+AM 715 815 825 925 1005 1135 445p 420p 350 435 | Clinton arr.
+†520 715 815 825 930 1015 1145 500p 430p 400 445 | Clinton lve.
+540 - - - - - - 520p 448p - s- | Morrison
+546 - - - - - - - - - - | Round Grove
+600 741 - - - - - 600p 504p am- ▲- | Sterling (Rock Falls)
+607 - - - - - - - - - - | Nelson
+618 751 - - - - - 620p 517p am- ▲- | Dixon
+628 - - - - - - - - - - | Nachusa
+635 - - - - - - - - - - | Franklin Grove
+642 - - - - - - - - - - | Ashton
+655 - - - - - - 645p 543p a- ▲- | Rochelle
+703 - - - - - - - - - - | Creston
+710 - - - - - - - - - - | Malta
+720 - - - - - - 720p 603p 544 620 | De Kalb
+728 - - - - - - - - - - | Cortland
+735 - - - - - - - ♮- - - | Maple Park
+745 - - - - - - - - - - | Elburn
+753 - - - - - - - - - - | La Fox
+808 - - - - - - 750p 625p :626 Ψ- | Geneva
+- - - - - - - - - - - | West Chicago
+- - - - - - - - ○- - - | Wheaton
+- - - - - - - - - - - | Maywood
+852 x915 - - - - - 835p 705p o710 o752 | Oak Park (Marion St.)
+- - - - - - - - - - - | Kedzie
+915 935 1045 1045 1150 100p 235p 900p 730p 730 815 | Chicago
+AM AM AM AM AM PM PM PM PM AM AM | ^ (Cent. time.) [ARRIVE

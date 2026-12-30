@@ -1,0 +1,247 @@
+format: 2
+page: rail_0812
+printed: 802
+kind: timetable
+company: Chicago and North Western System
+text: 1848 — A Century of Transportation Service — 1948
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+a = stops to leave revenue passengers from points east of Missouri Valley and from Council Bluffs and beyond
+b = stops only on signal to receive revenue passengers for Marshalltown and beyond
+c = Tuesday and Saturday
+e = stops to leave passengers
+f = stops on signal to receive or discharge passengers
+i = stops to leave passengers received via C. & N. W. Ry. junction points, or received from C. M. St. P. & P. at Miloma
+k = Saturday only
+l = stops to leave passengers from Omaha and beyond
+r = arrives and leaves from Webster Street Station
+u = stops to discharge revenue passengers from Des Moines
+x = stops to discharge passengers from east of Missouri Valley and on signal to receive passengers for Rochester, Minn.
+y = stops on signal to take passengers for Omaha and beyond—also for points on C. & N. W. Ry. east of Missouri Valley—stops to let off passengers from Twin Cities and beyond—also from and via Mankato
+z = stops to let off passengers from Twin Cities and beyond—also from and via Mankato.
+♮ = Stops to leave passengers ticketed from connecting lines, via St. Paul and Minneapolis; also passengers ticketed from or via Mankato, Butterfield and Alton.
+: (printed like two dots) = Stops to let off revenue passengers from Twin Cities and beyond.
+√ = Stops to receive passengers for Twin Cities or beyond when request is made to agent prior to station being closed.
+⊙ = Stops to let off passengers received via C. & N. W. Junction points and stops on flag to leave passengers from Sioux City and take passengers for Worthington or beyond.
+▲ = Motor coach service between Sioux City and Omaha.
+◈ (diamond with a diamond inside) = Stops to let off passengers received via C. & N. W. Junction points and stops to let off passengers from Sioux City and beyond and from the Sioux Falls line and take passengers for Mankato or beyond that are regular stops for No. 204.
+⊡ = Stops to discharge passengers from St. Paul.
+# = Tuesday, Thursday and Saturday.
+þ = Streamliner; coach seats must be reserved.
+● = Time shown is for bus station.
+□ = Monday, Wednesday and Friday.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD—Central time.
+
+[table 11] Minneapolis, St. Paul, Sioux City and Omaha.
+at: 0.10 0.14 0.66 0.655
+date: 1948-02-08
+clock: Central
+cols: 53 73 61 209 201 203 | 204 210 202 50 70 60
+note 73 rows Sheldon to Omaha = ▲Motor Coach.
+note 61 rows Sheldon to Omaha = ▲Motor Coach.
+note 50 rows Sheldon to Omaha = ▲Motor Coach.
+kind 73,61,50 rows Sioux City to Omaha = Bus
+note 209 rows Onawa to Missouri Valley = Via Emerson. See Table 53.
+note 210 rows Onawa to Missouri Valley = Via Emerson. See Table 53.
+. . . PM PM AM | ^ LEAVE] [ARRIVE | PM AM AM . . .
+. . . *1015p *915p *930 | 0 Minneapolis {+ ♁ rail-auto} | 815p 735 820 . . .
+. . . 1100p 955p 1010 | 10.6 lve. St. Paul {+ ♁ rail-auto} arr. | 740p 700 745 . . .
+. . . - - ♮1025 | 16.8 Mendota | i718p - l- . . .
+. . . 1133p - 1042 | 29.2 Savage {♁} | f704p f627 l- . . .
+. . . 1147p - 1055 | 38.8 Shakopee {+} | 652p 613 l- . . .
+. . . - - ♮1101 | 44.6 Merriam {♁} | i642p - l- . . .
+. . . :1201 - ⊡♮ | 48.1 Mudbaden | i638p e555 l- . . .
+. . . - - ⊡♮ | 49.6 Jordan {+} | i637p - l- . . .
+. . . 1216 - 1116 | 57.1 Belle Plaine {+ ♁} | i√ 544 l- . . .
+. . . 1224 - f1121 | 61.5 Blakeley | i√ f536 l- . . .
+. . . 1234 - 1130 | 68.2 Henderson {+} | 615p 527 l- . . .
+. . . 1246 - 1138 | 72.8 LeSueur {+ ♁} | 608p 520 l- . . .
+. . . 1255 - ♮1145 | 78.9 Ottawa | i558p - l- . . .
+. . . 107 - 1155 | 83.2 St. Peter {+} | 552p 502 l- . . .
+. . . 113 - f1159 | 86.3 Kasota {+ ♁} | i542p f455 l- . . .
+. . . 128 1150p 1210p | 94.8 arr. Mankato {+ ♁} lve. | 530p 440 545 . . .
+Mix . . 150 1205 1230p | 94.8 lve. Mankato arr. | 520p 409 535 Mix . .
+PM . . 211 - 1248p | 107.0 Lake Crystal {+ ♁} | 505p f350 l- AM . .
+†235p . Mix 234 - 107p | 117.8 Madelia {+ ♁} | 452p 332 l- 725 . Mix
+- . AM - - ♮114p | 124.2 Grogan | i441p - l- - . PM
+300p . □800 300 1255 125p | 129.5 St. James {+ ♁} | 435p 310 455 †700 . 1201p
+PM . 825 316 - 140p | 137.5 Butterfield {+ ♁} | 423p f250 l- AM . 1130
+. . 845 328 - 150p | 144.8 Mountain Lake {+} | 410p 238 l- . . 1050
+. . 905 342 - f158p | 151.0 Bingham Lake {+ ♁} | 359p 228 l- . . #1020
+. Mix AM 353 z- 208p | 155.6 Windom {+ ♁} | 352p 220 l- . Mix AM
+. PM . 402 - ♮217p | 161.2 Wilder | i340p f205 l- . AM .
+. #1210p . 421 - 225p | 167.8 Heron Lake {+ ♁} | 332p 155 l- . 855 .
+. 1220p . 430 - 234p | 171.1 Miloma {+} | 324p 144 l- . 840 .
+. 1245p . 440 - 244p | 177.8 Brewster {+} | ◈- 135 l- . 825 .
+. 105p . 520 220 310p | 186.2 Worthington {+ ♁} | 305p 125 335 . □800 .
+. PM . 549 f242 335p | 203.8 Sibley {+ ♁} | 230p 1242 l- . AM .
+. . . 626 f305 405p | 220.0 Sheldon {+ ♁} | 205p 1215 240 . . .
+. . . 638 - 415p | 227.9 Hospers {+} | ⊙- f1157p l- . . .
+. . . 653 - 430p | 236.1 arr. Alton {+ ♁} lve. | 140p 1145p - . . .
+. . . 653 - 430p | 236.1 lve. Alton arr. | 140p 1145p l- . . .
+. . . 720 y- 450p | 252.1 Le Mars {+ ♁} | 115p 1120p lx . . .
+. PM PM 815 430 535p | 277.2 arr. Sioux City {+ ♁ rail-auto} lve. | 1235p 1035p 120 PM . .
+. *405p *1220p 830 500 605p | 277.2 lve. Sioux City arr. | 1201p 1015p 105 ●725p . .
+. 435p 1250p . - - | 291.6 Salix {♁} | - . a- 650p . .
+. 445p 100p . - - | 297.5 Sloan {♁} | - . a- 640p . .
+. 500p 115p . - - | 305.8 Whiting {+ ♁} | - . a- 625p . .
+[56] ●516p ●131p . 545 650p | 314.4 Onawa {+ ♁} | 1115 . 1222 ●614p [59] .
+Mix 526p 141p . - - | 320.4 Blencoe {♁} | 1103 . a- 559p Mix .
+PM 541p 156p . - - | 329.4 River Sioux {♁} | 1051 . a- 544p AM .
+c220p 551p 206p . - - | 336.5 Mondamin {+ ♁} | 1040 . a- 534p 920 .
+240p . . . - - | 342.2 Modale {♁} | 1030 . a- . 905 .
+255p . . . - - | 346.6 California Junc {♁} | - . a- . 850 .
+320p ●613p ●228p . - - | 353.1 arr. Missouri Valley {+ ♁} lve. | 1015 . 1130p ●512p c825 .
+PM ●655p ●310p . 710 808p | 374.5 arr. Council Bluffs {+ ♁} lve. | 925 . 1045p ●430p AM .
+. . . . 728 820p | 375.9 ar. Council Bluffs Transfer lv. | 915 . 1035p . . .
+. 715p 330p r1245p 745 835p | 377.3 Omaha, Neb. {♁ rail-auto} | *900 r620p *1025p *410p . .
+. PM PM PM AM PM | ^ ARRIVE] [LEAVE | AM *PM PM PM . .
+
+[table 11 Missouri Pacific] Omaha and Kansas City (Missouri Pacific R.R.)
+at: 0.10 0.54 0.66 0.655
+date: 1948-02-08
+clock: Central
+company: Missouri Pacific R.R.
+cols: 110 110 106 | 119 105
+PM PM AM | ^ (Missouri Pacific R.R.) | AM PM
+*410p *410p *800 | 0 lve. Omaha arr. | 730 640p
+535p 535p 904 | 45 arr. Nebraska City lve. | 545 525p
+800p 800p 1055 | 151 arr. Atchison lve. | 205 330p
+835p 835p 1123 | 172 arr. Leavenworth lve. | 120 300p
+920p 920p 1205p | 199 arr. Kansas City lve. | *1225 *225p
+PM PM PM | ^ | AM PM
+
+[table 11 Burlington] Omaha and Kansas City (Chicago, Burl. & Q. R.R.)
+at: 0.10 0.66 0.66 0.775
+date: 1948-02-08
+clock: Central
+company: Chicago, Burlington & Quincy R.R.
+cols: 22 26 26 20 22 | 23 21 27
+PM PM PM AM PM | ^ (Chicago, Burl. & Q. R.R.) | AM PM PM
+*1145p *430p *430p *900 *1145p | 0 lve. Omaha arr. | 700 800p 230p
+1220 *442p *442p *910 1220 | 3 lv. Council Bluffs Transfer ar. | 640 750p *215p
+. †610p †610p †1010 . | 52 arr. Nebraska City lve. | . . †1230p
+430 *740p *740p *1130 430 | 132 arr. St. Joseph lve. | 200 522p *1045
+. . . 1216p . | 154 arr. Atchison lve. | . 435p 940
+. . . 1240p . | 172 arr. Leavenworth lve. | . 410p 920
+655 925p 925p 1259p 655 | 196 arr. Kansas City lve. | *1158p *400p *900
+AM PM PM PM AM | ^ | PM PM AM
+
+[table 11a] Omaha, Rochester and Winona.
+at: 0.66 0.14 0.97 0.25
+date: 1948-02-08
+clock: Central
+cols: 202-508 204-514 | 515-203 501-201
+PM AM | ^ LEAVE] (Central time.) [ARRIVE | PM AM
+*1025p *900 | lve. Omaha arr. | 835p 745
+1045p 925 | lve. Council Bluffs arr. | 808p 710
+120 1235p | lve. Sioux City arr. | 535p 430
+535 520p | arr. Mankato lve. | 1230p 1205
+910 810p | arr. Rochester | 815 830p
+1045 953p | Winona | *605 *645p
+AM PM | ^ ARRIVE LEAVE | AM PM
+
+[table 12] Currie Line.
+at: 0.66 0.25 0.97 0.34
+date: 1948-02-08
+clock: Central
+cols: 61 | 60
+kind 61,60 = Mixed
+□930 | 0 Bingham Lake {+ ♁} | 1050
+955 | 6.4 Delft | 1030
+1015 | 14.0 Jeffers | 1005
+1040 | 20.5 Storden {♁} | 940
+1110 | 26.2 Westbrook | 915
+1130 | 32.1 Dovray | 850
+1150 | 38.3 arr. Currie {♁} lve. | #830
+[note] Table 12: the times are printed with A M or ditto marks; all are A.M.
+
+[table 14] Pipestone Branch.
+at: 0.66 0.34 0.97 0.44
+date: 1948-02-08
+clock: Central
+cols: 71 | 72
+kind 71,72 = Mixed
+□930 | 0 Heron Lake {+ ♁} | 1115
+950 | 8.2 Dundee | 1101
+1025 | 19.8 Avoca {♁} | 1030
+1130 | 26.1 Slayton {+} | 1010
+1145 | 31.2 Hadley | 935
+1205p | 36.2 Lake Wilson {♁} | 920
+1230p | 44.1 Woodstock | 855
+1255p | 55.0 ar. Pipestone {+ ♁} lv. | #830
+
+[table 15] Fairmont Branch.
+at: 0.66 0.44 0.97 0.52
+date: 1948-02-08
+clock: Central
+cols: 51 | 52
+kind 51,52 = Mixed
+†800 | 0 Madelia {+ ♁} | 210p
+835 | 9.6 Lewisville | 145p
+915 | 16.2 Truman | 120p
+930 | 22.5 Northrop | 1250p
+945 | 28.2 ar. Fairmont {+ ♁} lv. | †1230p
+
+[table 16] Minneapolis, St. Paul and Sioux Falls, Mitchell.
+at: 0.64 0.52 0.93 0.775
+date: 1948-02-08
+clock: Central
+cols: 203-81 201-83 | 80-204 82-210
+AM PM | ^ LEAVE] [ARRIVE | PM AM
+†930 *915p | Minneapolis {+ rail-auto} | 815p 735
+1010 955p | lv. St. Paul {+ rail-auto} ar. | 740p 700
+PM AM | ^ LEAVE] [ARRIVE | PM AM
+†315p *505 | 0 Worthington {+ ♁} | 230p 105
+335p 527 | 11.8 Rushmore {+} | 206p 1239
+347p 542 | 18.6 Adrian {+ ♁} | 152p 1224
+359p 556 | 26.1 Magnolia | 137p 1207
+420p 630 | 32.7 Luverne {+ ♁} | 125p 1150p
+432p 646 | 41.1 Beaver Creek | 107p 1130p
+f437p - | 45.0 Manley | f101p -
+440p 659 | 46.8 Valley Springs {♁} | 1257p 1118p
+450p 712 | 53.3 Brandon | 1245p 1105p
+515p 730 | 61.9 arr. Sioux Falls lve. | 1230p *1050p
+545p AM | 61.9 lv. Sioux Falls {+} ar. | 1155 PM
+f558p . | 68.5 Ellis | f1135 .
+612p . | 76.1 Hartford {♁} | 1120 .
+624p . | 82.9 Humboldt | 1110 .
+640p . | 90.0 Montrose {♁} | 1052 .
+730p . | 101.5 Salem {+ ♁} | 1030 .
+750p . | 111.0 Spencer | 958 .
+758p . | 116.3 Farmer | 950 .
+810p . | 123.0 Fulton {♁} | 940 .
+830p . | 133.9 Mitchell {+ ♁} | †920 .
+PM . | ^ ARRIVE] [LEAVE | AM .
+
+[table 13] Chicago and Des Moines. (Chicago to Ames)
+at: 0.11 0.775 0.62 0.815
+date: 1948-02-29
+clock: Central
+cols: 111 23 | 112 24
+þ*500p *830p | 0 Chicago {+ ♁ rail-auto} | þ935 730
+þ954p 345 | 326.7 arr. Ames lve. | þ415 1125p
+
+[table 13 Ames] Chicago and Des Moines. (Ames to Des Moines)
+at: 0.11 0.815 0.62 0.875
+date: 1948-02-29
+clock: Central
+cols: 59 53 | 50 56
+*1145p *540 | 326.7 Ames {+ ♁} | 240 1025p
+f1158p 554 | 332.7 Kelley | f227 f1013p
+f1204 602 | 337.3 Slater {♁} | f219 u1007p
+1206 605 | 338.7 Sheldahl {♁} | f217 f1005p
+1212 613 | 343.0 Polk City Junction | - -
+f1223 625 | 350.2 Ankeny {♁} | f201 b949p
+- - | 354.7 Saylor | f154 -
+1245 650 | 361.2 arr. Des Moines {+ ♁ rail-auto} lve. | *140 *930p
+
+[note] Table 13: For Equipment, see pages 791-795.

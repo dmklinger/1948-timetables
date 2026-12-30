@@ -1,0 +1,186 @@
+format: 2
+page: rail_0813
+printed: 803
+kind: timetable
+company: Chicago and North Western System
+text: 1848 — A Century of Transportation Service — 1948
+
+[signs]
+* = Daily.
+† = Daily, except Sunday
+§ = Sunday only.
+b = Stops to discharge revenue passengers from Chicago.
+c = Stops to discharge revenue passengers from east of Wyeville.
+d = Stops to discharge revenue passengers from Madison and beyond and to receive revenue passengers for Eau Claire and beyond.
+e = Stops to discharge revenue passengers from Elroy and beyond.
+f = Stops on signal to receive or discharge passengers.
+g = Stops to discharge revenue passengers from Madison, Milwaukee or beyond.
+i = Stops week-days to discharge revenue passengers from Chicago; Sunday stops to receive or discharge revenue passengers.
+k = Saturday only.
+o = Regular stop week-days; flag stop on Sunday.
+t = Stops to receive revenue passengers for Wyeville and beyond.
+x = Monday, Wednesday and Friday.
+y = Stops on signal to discharge revenue passengers and on advance request to receive revenue passengers.
+z = Daily, except Saturday and Sunday.
+□ = Daily bus connection.
+♮ = Tuesday, Thursday and Saturday.
+■ = Stops only to receive passengers.
+Ψ = Mixed train, daily except Sunday.
+√ = Arrives 4 15 a.m.
+● = Daily, except Sunday, time shown is for Elroy yard.
+# = Stops June 1 to September 1, inclusive to discharge revenue passengers from Madison or beyond.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Standard—Central time.
+[note] For Equipment, see pages 791-795.
+
+[table 17] Chicago-Milwaukee-Madison-St. Paul-Minneapolis.
+at: 0.11 0.14 0.72 0.955
+date: 1948-03
+clock: Central
+reads: down
+cols: | 507 119-601 167-601 501 403 509 155-609 401 107-611 223-611 529 511-515 515 405
+= For Complete Service between Chicago and Milwaukee, see Table 90.
+name 501 = The Viking.
+note 501 = Via Madison.
+name 403 = The Mountaineer.
+note 403 = First trip June 29. Last trip September 3.
+note 507,509 = Via Harvard.
+note 119-601,167-601,107-611,223-611 = Via Jefferson Junction. See Table 102.
+name 155-609 = Streamliner "Capitol 400."
+note 155-609 = Via Jefferson Junc. See Table 102.
+name 401 = Streamliner, Twin Cities "400."
+note 401 = No Extra Fare. Via Milwaukee.
+note 107-611 = Will not run holidays.
+note 223-611 = Also runs holidays.
+name 529 = The Madisonian.
+note 529 = Via Harvard.
+name 511-515 = Duluth-Superior Limited.
+note 511-515 = Via Madison.
+name 515 = The Victory.
+note 515 = Via Madison.
+name 405 = North Western Limited.
+note 405 = Via Milwaukee.
+| ^ (Central time.) [LEAVE | AM AM AM AM PM PM PM PM PM PM PM PM PM PM
+| 0 CHICAGO {+ ♁ rail-auto} | *100 †800 §800 *900 *1230p k110p †130p *245p †415p §515p z530p *630p *930p *1100p
+| 12.0 Evanston {+} | . 822 817 . ■1246p . ■143p ■257p 432p 535p . . . ■1118p
+| 16.8 Winnetka {+ ♁} | . 829 - . - . - - 439p 546p . . . ■1127p
+| 35.9 Waukegan {+ ♁ rail-auto} | . 905 841 . - . - - 514p 621p . . . 1150p
+| 51.6 Kenosha {+ ♁} | . 929 858 . - . 213p - 543p 639p . . . 1207
+| 61.9 Racine {+ ♁} | . 953 910 . 133p . 223p t336p 605p 653p . . . 1222
+| 85.0 MILWAUKEE {+ ♁ rail-auto} arr. | . 1025 935 . 155p . 245p 400p 645p 720p . . . 1250
+| 85.0 MILWAUKEE lve. | . 1030 1030 . 200p . 300p 400p 722p 722p . . . 100
+| 100.3 Butler {♁} | . . . . . . . . . . . . . .
+| 119.7 Mapleton {♁} | . . . . - . . - . . . . . -
+| 123.5 Ashippun {♁} | . . . . - . . - . . . . . -
+| 129.7 Lebanon {♁} | . . . . - . . - . . . . . -
+| 136.5 Clyman Junction {♁} | . . . . - . . - . . . . . -
+| 141.6 North Lowell {♁} | . . . . - . . - . . . . . -
+| 148.0 So. Beaver Dam (Beaver Dam) {+ ♁} | . . . . - . . 457p . . . . . 210
+| 155.6 South Randolph {♁} | . . . . - . . - . . . . . -
+| 162.0 Friesland {♁} | . . . . - . . - . . . . . y225
+| 167.9 Engle | . . . . - . . - . . . . . -
+| 170.8 Dalton {♁} | . . . . - . . - . . . . . y234
+| 181.0 Glenoak {♁} | . . . . - . . - . . . . . -
+| 191.5 Oxford {♁} | . . . . - . . - . . . . . y255
+| 197.0 Brooks {♁} | . . . . . . . - . . . . . -
+| 202.4 Grand Marsh {♁} | . . . . . . . - . . . . . -
+| 209.5 Adams {+ ♁} | . . . . 430p . . 554p . . . . . 324
+| 238.9 WYEVILLE {♁} arr. | . . . . - . . 623p . . . . . -
+---
+| 42.9 Crystal Lake {+ ♁} | 205 . . 954 . 204p . . . . 625p 719p 1019p .
+| 51.3 Woodstock {+ ♁} | 218 . . 1005 . 218p . . . . 635p 729p 1029p .
+| 62.7 Harvard {+ ♁} | 240 . . 1021 . 233p . . . . 653p 746p 1042p .
+| 78.4 Clinton Junction {♁} | . . . . . . . . . . - . b1100p .
+---
+| Beloit {+ ♁} | 350 . . 1102 . 323p . . . . . 823p . .
+---
+| 91.1 Janesville {+ ♁} | √435 . . 1130 . 345p . . . . 730p 847p 1119p .
+| 107.3 Evansville {+ ♁} | 457 . . 1150 . - . . . . - 908p - .
+| 129.7 MADISON {+ ♁ rail-auto} arr. | 600 1225p 1225p 1225p . 445p 435p . 917p 917p 830p 938p 1210 .
+| 129.7 MADISON lve. | AM PM PM 1235p . PM PM . PM PM PM 950p 1225 .
+| 139.5 Waunakee {♁} | . . . f1253p . . . . . . . - - .
+| 144.3 Dane {♁} | . . . f103p . . . . . . . - - .
+| 149.1 Lodi {+ ♁} | . . . 112p . . . . . . . 1015p - .
+| 153.0 Okee | . . . f119p . . . . . . . - - .
+| 155.7 Merrimac {♁} | . . . f126p . . . . . . . - - .
+| 163.5 Devils Lake | . . . #140p . . . . . . . - - .
+| 166.6 Baraboo {+ ♁} | . . . 150p . . . . . . . 1040p 110 .
+| 172.8 North Freedom {♁} | . . . f201p . . . . . . . - - .
+| 175.9 Rock Springs {♁} | [21] . . f207p . . . . . . . - - .
+| 182.2 Reedsburg {+ ♁} | . . . 218p . . . . . . . 1104p i132 .
+| 190.0 La Valle {+ ♁} | . . . 229p . . . . . . . - - .
+| 197.1 Wonewoc {♁} | . . . 240p . . . . . . . d1127p - .
+| 200.0 Union Center {♁} | . . . 245p . . . . . . . - - .
+| 203.9 Elroy {+ ♁} arr. | AM . . 305p . . . . . . . 1140p 210 .
+| 203.9 Elroy lve. | ●630 . . 315p . . . . . . . 1145p 235 .
+| 217.3 Camp Douglas {♁} | 720 . . 337p . . . . . . . 1209 300 .
+| 226.4 WYEVILLE {♁} arr. | 755 [167] . - . . . . . . . - - .
+---
+| 226.4 WYEVILLE lve. | 755 . . - - . . 623p . . . - - -
+| 229.0 Valley Junction | f801 . . - - . . - . . . - - -
+| 235.8 Warren {+} | 820 . . o402p - . . - . . . - - -
+| 244.1 Millston {♁} | 840 . . g413p - . . - . . . - - -
+---
+| 254.3 Black River Falls {+} | 930 AM . 435p . . . . . . . 100 . .
+---
+| 266.7 Merrillan {+ ♁} | 1105 x1100 . 501p - . . - . . . 125 405 -
+| 272.5 Humbird | 1120 - [25] 511p - . . - . . . - - -
+| 279.3 Fairchild {+ ♁} | 1205p 1120 . 521p - . . - . . . - - -
+| 288.6 Augusta {+ ♁} | 1230p AM . 532p - . . - . . . e150 - -
+| 298.5 Fall Creek | 1255p . . 544p - . . - . . . e159 - -
+| 307.3 Altoona {♁} | 115p . . - - . . - . . . 230 513 539
+| 310.6 EAU CLAIRE {+ ♁} arr. | PM [32-] AM 600p 657p . . 735p . . . 240 530 554
+| 310.6 EAU CLAIRE lve. | . [33] ♮735 615p 657p . . 735p . . . 530 530 554
+| 315.0 Truax | . . f745 - - . . - . . . - - -
+| 321.4 Elk Mound {+} | . . 800 631p - . . - . . . - - -
+| 328.8 Rusk | . . 815 f640p - . . - . . . - - -
+| 333.5 Menomonie Junc. {+ ♁} arr. | . . 835 655p - . . - . . . 602 602 c619
+---
+| 336.4 Menomonie {+ ♁} arr. | . AM . □715p . . . . . . . □612 □612 □640
+| Menomonie lve. | . †1040 . □635p . . . . . . . □540 □540 .
+---
+| 333.5 Menomonie Junction lve. | . 1055 835 655p - . . - . . . 602 602 -
+| 342.1 Knapp {♁} | . f1110 855 f706p - . . - . . . - - -
+| 346.8 Wilson | . f1120 915 - - . . - . . . - - -
+| 352.7 Woodville {+ ♁} | . 1140 935 f721p - . . - . . . - - -
+| 356.8 Baldwin {+} | . AM 1035 728p - . . - . . . - - -
+| 360.2 Hammond {+} | . . 1050 735p - . . - . . . - - -
+| 366.0 Roberts {+ ♁} | . . 1110 745p - . . - . . . - - -
+| 373.9 Northline | . . f1125 - - . . - . . . - - -
+| 376.9 Hudson {+ ♁} | . . 1145 815p - . . - . . . *702 *702 *711
+---
+| 382.9 Stillwater {+ ♁} arr. | . . AM . . . . . . . . Ψ815 Ψ815 Ψ815
+| Stillwater lve. | . . . . . . . . . . . . . .
+---
+| 384.3 Lake Elmo | . . . f826p - . . - . . . - - -
+| 396.1 ST. PAUL {+ ♁ rail-auto} | . . . 850p 845p . . 900p . . . 735 735 745
+| 406.7 MINNEAPOLIS {+ ♁ rail-auto} | . . . *925p 920p . . 930p . . . *815 *815 *825
+| ^ [ARRIVE | . . . PM PM . . PM . . . AM AM AM
+
+[table 20] Mondovi Line.
+at: 0.72 0.75 0.97 0.85
+date: 1947-06-29
+clock: Central
+cols: 168 | 167
+kind 168,167 = Mixed
+AM | ^ LEAVE] [ARRIVE | PM
+♮1115 | 0 Mondovi {+ ♁} | 220p
+1135 | 9.7 Eleva | 155p
+1220p | 22.5 Osseo {♁} | 115p
+1252p | 36.4 Fairchild {+ ♁} | x1215p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 21] Woodville-Spring Valley.
+at: 0.72 0.86 0.97 0.955
+date: 1947-06-29
+clock: Central
+cols: 33 | 34
+kind 33,34 = Mixed
+AM | ^ LEAVE] ARRIVE | PM
+†1150 | 0 Woodville {+ ♁} | 215p
+1230p | 10.4 Spring Valley {♁} | †145p
+PM | ^ ARRIVE] [LEAVE | PM

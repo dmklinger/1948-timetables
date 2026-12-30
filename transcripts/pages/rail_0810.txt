@@ -1,0 +1,145 @@
+format: 2
+page: rail_0810
+printed: 800
+kind: timetable
+company: Chicago and North Western System
+text: 1848 — A Century of Transportation Service — 1948
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+e = Connecting service via bus.
+f = Stops on signal to receive or discharge passengers.
+g = Stops to receive revenue passengers for Mount Vernon, Ia., Sioux City, Ia., Omaha, Neb., Granger, Wyo., and beyond.
+i = Regular stop but does not carry passengers locally from Chicago to Oak Park.
+o = Connection is for passengers for Salt Lake City and beyond.
+p = Connection is for passengers for Ogden, Utah, and beyond.
+s = Stops Sunday only.
+v = Stops to leave revenue passengers from Chicago.
+y = Stops to take revenue passengers destined to Ames and beyond.
+z = Stops to discharge revenue passengers from Geneva and Chicago including passengers holding stock drovers' tickets.
+⊡ = Regular stop on holidays only to receive or discharge revenue passengers.
+# = Stops on signal to receive revenue passengers for Granger, Wyo., and beyond.
+: (printed like two dots) = Stops on signal to receive revenue passengers for Ogden, Utah, and beyond.
+√ = Arrives 7 00 a.m.
+■ = Stops on signal to receive revenue passengers for Salt Lake City and beyond.
+△ = Stops on signal to receive revenue passengers for Geneva and scheduled stops beyond.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Equipment, see pages 791-795.
+
+[table 10] Chicago to Omaha.
+at: 0.12 0.14 0.76 0.91
+date: 1948-03
+clock: Central
+cols: 13 1 111 25 105 103 101 27 21 23 15
+name 1 = Los Angeles Limited.
+note 1 = Coach seats reserved.
+name 111 = The Streamliner, City of Denver.
+note 111 = Daily. Coach seats reserved. For restrictions, see Note ◆ on following page.
+note 25 = On holidays operates 10 minutes later.
+note 25 = At Clinton lve. a mark "P M" is printed in the column; below it the column is blank.
+name 105 = The Streamliner, City of Portland.
+note 105 = Daily. Coach seats are reserved. For restrictions, see Note ◆ on following page.
+name 103 = The Streamliner, City of Los Angeles.
+note 103 = Daily. Extra fare train. Coach seats reserved. For restrictions, see Note ◆ on following page.
+name 101 = The Streamliner, City of San Francisco.
+note 101 = Daily. Extra fare train. Coach seats reserved. For restrictions, see Note ◆ on following page.
+name 27 = San Francisco Overland.
+note 27 = Coach seats reserved.
+name 21 = The Pacific.
+name 23 = Gold Coast.
+AM PM PM PM PM PM PM PM PM PM PM | ^ (Cent. time.) [LEAVE
+*915 *1201p *500p †505p *600p *715p *730p *800p *810p *830p ‡1101p | 0 Chicago {+ ♁ rail-auto}
+- - - △- - - - - - - - | 3.6 Kedzie {+ ♁}
+i931 - - ⊡- - - - - i823p - - | 8.6 Oak Park (Marion St.) {+}
+- - - ⊡- - - - - - - - | 10.4 Maywood
+- - - ⊡- - - - - - - - | 24.9 Wheaton {+ ♁}
+- - - ⊡- - - - - - - 1141p | 30.0 West Chicago {+ ♁}
+1003 - - 547p - - - - g- 911p 1151p | 35.5 Geneva {+ ♁}
+- - - 554p - - - - - - - | 40.6 La Fox
+- - - 559p - - - - - - y1204 | 44.0 Elburn {♁}
+- - - 608p - - - - - - y1212 | 50.6 Maple Park {♁}
+- - - v614p - - - - - - - | 55.4 Cortland {♁}
+1035 - - 625p - - - - #- 945p 1238 | 58.3 De Kalb {+ ♁}
+- - - 634p - - - - - - - | 64.3 Malta {♁}
+- - - 641p - - - - - - - | 69.7 Creston {♁}
+1055 - - 649p - - - - #- 1000p 103 | 74.8 Rochelle {+ ♁}
+- - - 659p - - - - - - - | 83.7 Ashton {♁}
+- - - 706p - - - - - - - | 88.0 Franklin Grove {♁}
+- - - 712p - - - - - - - | 92.9 Nachusa {♁}
+1125 - - 720p 728p - - - #- 1023p 148 | 97.9 Dixon {+ ♁}
+- - - 734p - - - - - - - | 104.3 Nelson {♁}
+1145 - - 745p 740p - - - #- 1034p 230 | 109.5 Sterling (Rock Falls) {+ ♁}
+- - - f754p - - - - - - - | 118.6 Round Grove {♁}
+1207p - - 804p - - - - - 1050p 300 | 123.8 Morrison {+ ♁}
+1231p 216p 702p 830p 807p 927p 942p 1015p 1040p 1110p 340 | 138.1 Clinton {+ ♁ rail-auto} arr.
+1245p 225p 702p . 807p 927p 942p 1025p 1050p 1120p 355 | 138.1 Clinton lve.
+- - - . - - - - - - 415 | 147.6 Low Moor
+109p - - . - - - - - yz 435 | 157.1 De Witt {+ ♁}
+- - - . - - - - - - 448 | 162.9 Grand Mound
+- - - . - - - - - - 501 | 168.7 Calamus
+- - - . - - - - - z1159p 512 | 172.8 Wheatland {♁}
+- - - . - - - - - - 525 | 177.8 Lowden {♁}
+- - - . - - - - - - 538 | 184.8 Clarence
+- - - . - - - - - z1216 553 | 189.8 Stanwood {♁}
+- - - . - - - - - - 605 | 195.0 Mechanicsville {+}
+- - - . - - - - - - 618 | 201.9 Lisbon
+157p - - . - - - - z1159p - 633 | 203.3 Mount Vernon {+ ♁}
+235p 345p 815p . 925p 1040p 1055p 1146p 1230 100 √730 | 219.4 Cedar Rapids {+ ♁ rail-auto}
+- - - . - - - - - - 751 | 227.7 Fairfax
+- - - . - - - - - - 802 | 234.4 Norway
+- - - . - - - - - - 810 | 238.5 Watkins
+- - - . - - - - - - 819 | 243.8 Blairstown {♁}
+- - - . - - - - - - 827 | 248.9 Luzerne
+325p - - . - - - - - 150 840 | 254.0 Belle Plaine {+ ♁}
+- - - . - - - - - - 850 | 260.4 Chelsea
+343p - - . 1015p - - - - 210 910 | 270.7 Tama {+ ♁}
+- - - . - - - - - - 920 | 277.8 Montour
+- - - . - - - - - - 926 | 281.0 Le Grand
+410p - 920p . - - - - 210 240 945 | 289.1 Marshalltown {+ ♁}
+- - - . - - - - - - 956 | 296.4 Lamoille
+- - - . - - - - - - 1009 | 303.2 State Center {♁}
+- - - . - - - - - - 1020 | 311.1 Colo {+}
+442p - - . - - - - - - 1040 | 318.2 Nevada {+ ♁}
+500p - 954p . - - - - 305 345 1105 | 326.7 Ames {+ ♁} arr.
+---
+e710p . 1145p . . . . . 540 540 e1230p | 326.7 Ames lve.
+e815p . 1245 . . . . . 650 650 e135p | 361.2 Des Moines {+ ♁ rail-auto} ar.
+---
+e335p . e830p . . o930p p930p . *140 *140 e950 | 0 Des Moines lve.
+e435p . e940p . . o1025p p1025p . 240 240 e1050 | 34.5 Ames arr.
+---
+500p - 954p . - ■1216 :1231 - 305 345 1105 | 326.7 Ames lve.
+- - - . - - - - - - 1113 | 330.0 Ontario
+- - - . - - - - - - 1123 | 333.1 Jordan
+540p 605p 1010p . 1130p 1235 1250 205 345 430 1155 | 340.2 Boone {+ ♁}
+- - - . - - - - - - 1210p | 348.4 Ogden {+}
+- - - . - - - - - - 1218p | 354.6 Beaver
+- - - . - - - - - - 1228p | 359.5 Grand Junc {+ ♁}
+612p - - . - - - - - 504 1240p | 366.4 Jefferson {+}
+- - - . - - - - - - 1253p | 375.3 Scranton {+ ♁}
+- - - . - - - - - - 101p | 380.1 Ralston
+- - - . - - - - - - 110p | 385.1 Glidden {♁}
+645p - - . 1220 - - - 450 540 133p | 392.7 Carroll {+ ♁}
+- - - . - - - - - - 154p | 402.6 Arcadia
+- - - . - - - - - - 200p | 405.6 West Side {+}
+- - - . - - - - - - 210p | 411.6 Vail
+720p - - . - - - - ■530 628 227p | 420.3 Denison {+ ♁}
+- - - . - - - - - - 241p | 427.7 Arion {♁}
+- - - . - - - - - - 245p | 429.7 Dow City
+- - - . - - - - - - 258p | 437.6 Dunlap {♁}
+- - - . - - - - - - 313p | 447.3 Woodbine {+}
+- - - . - - - - - - 325p | 455.3 Logan {+}
+840p - - . - - - - 645 - 340p | 463.7 Missouri Valley {+ ♁}
+- - - . - - - - - - 348p | 467.8 Loveland
+- - - . - - - - - - 356p | 472.9 Honey Creek
+- - - . - - - - - - 403p | 478.2 Crescent
+910p 845p 1217 . 155 - - 510 730 810 420p | 485.1 Council Bluffs {+ ♁} arr.
+925p - 1221 . - - - - - - 430p | 486.5 C. B. Transfer {♁} arr.
+945p 900p 1230 . 210 300 315 530 800 840 450p | 487.9 Omaha {+ ♁ rail-auto}
+PM PM AM . AM AM AM AM AM AM PM | ^ [ARRIVE

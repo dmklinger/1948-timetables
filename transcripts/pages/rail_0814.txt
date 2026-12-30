@@ -1,0 +1,213 @@
+format: 2
+page: rail_0814
+printed: 804
+kind: timetable
+company: Chicago and North Western System
+text: 1848 — A Century of Transportation Service — 1948
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Time shown is for Elroy Yard.
+c = Stops week-days to receive revenue passengers for Chicago, regular stop Sundays.
+f = Stops on signal to receive or discharge passengers.
+k = Saturday only.
+o = Sunday bus connection.
+s = Stops Sunday.
+t = Stops on signal to discharge revenue passengers, and on advance request to receive revenue passengers.
+v = Stops to discharge revenue passengers from west and north of Elroy destined to suburban stations Crystal Lake to Jefferson Park, inclusive, such passengers transferring to local trains at Crystal Lake.
+x = Monday, Wednesday and Friday.
+y = Tuesday, Thursday and Saturday.
+z = Stops only to leave revenue passengers.
+# = Motor between Janesville and Fond du Lac.
+■ = No. 514 arrives Altoona at 10 19 p.m.
+Ψ = Mixed train.
+♮ = Daily bus connection.
+● = Daily, except Sunday, bus connection.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Standard—Central time.
+
+[table 17] Minneapolis-St. Paul-Madison-Milwaukee-Chicago.
+at: 0.11 0.14 0.78 0.955
+date: 1948-03
+clock: Central
+reads: down
+cols: | 502 520 500 620-400 404 508 508-522 400 514 528 506 406 610-206 22 26 168 34-35
+= For complete service between Milwaukee and Chicago, see Table 90.
+name 500 = Streamliner, Capitol "400."
+note 500,528,506 = Via Harvard.
+note 502,520 = Via Madison.
+note 620-400,610-206 = Via Jefferson Junction. See Table 102.
+name 404 = The Mountaineer.
+note 404 = First trip July 5. Last trip September 4.
+name 508,508-522 = The Viking.
+note 508,508-522 = Via Madison.
+name 400 = Streamliner, Twin Cities "400."
+note 400 = No extra fare. Via Milwaukee.
+name 514 = The Victory.
+note 514 = Via Madison.
+name 406 = North Western Limited.
+note 406 = Via Milwaukee.
+kind 22,26,168,34-35 = Mixed
+| ^ (Central time.) [LEAVE | . . . . AM AM AM PM PM . . PM . . . . .
+| MINNEAPOLIS | . . . . *625 †730 §730 *215p *720p . . *1100p . . . . .
+| ST. PAUL | . . . . 705 815 815 245p 805p . . 1135p . . . . .
+| Lake Elmo | . . . . - 837 f837 - - . . - . . . . .
+| Stillwater arr. | . . . . . . . . . . . . . . . . .
+| Stillwater lve. | . . . . . . . . . . . . . . AM . .
+---
+| Hudson | . . . . - 902 902 - 843p . . - . . x705 . .
+| Northline | . . . . - - - - - . . - . . f715 . .
+| Roberts | . . . . - 921 921 - - . . - . . 800 . .
+| Hammond | . . . . - 930 930 - - . . - . . 820 . .
+| Baldwin | . . . . - 936 936 - - . . - . . 940 . PM
+| Woodville | . . . . - f943 f943 - - . . - . . 950 . †220p
+| Wilson | . . . . - - - - - . . - . . 1010 . 234p
+| Knapp | . . . . - f957 f957 - - . . - . . 1045 . 243p
+| Menomonie Junction arr. | . . . . - 1009 1009 - 939p . . - . . 1130 . 258p
+---
+| Menomonie arr. | . . . . . ●1030 o1030 . ♮1000p . . . . . AM . 310p
+| Menomonie lve. | . . . . . ●950 o950 . ♮920p . . . . . x1040 . PM
+---
+| Menomonie Junction lve. | . . . . - 1009 1009 - *939p . . - . . 1130 . .
+| Rusk | . . . . - f1016 f1016 - - . . - . . 1145 . .
+| Elk Mound | . . . . - 1026 1026 - - . . - . . 1215p . .
+| Truax | . . . . - - - - - . . - . . f1230p . .
+| EAU CLAIRE arr. | . . . . 842 1046 1046 409p 1010p . . 116 . . 1250p . .
+| EAU CLAIRE lve. | . . . . 842 1046 1046 409p 1010p . . 116 . . PM . .
+| Altoona | . . . . - 1058 1058 - ■1045p . . 141 . AM . . .
+| Fall Creek | . . . . - 1111 1111 - - . . - . †630 . . .
+| Augusta | . . . . - 1123 1123 - - . . - . 650 . PM .
+| Fairchild | . . . . - 1136 1136 - - . . - . 725 . y100p .
+| Humbird | . . . . - 1145 1145 - - . . - . 740 . - .
+| Merrillan | . . . . - 1207p 1207p - 1147p . . - . 855 . 120p .
+---
+| Black River Falls | . . . . . 1230p 1230p . . . . . . 1015 . PM .
+---
+| Millston | . . . . - f1255p f1255p - - . . - . 1045 . . .
+| Warren | . . . . - f107p f107p - - . . - . 1110 . . .
+| Valley Junction | . . . . - - - - - . . - . f1120 . . .
+| WYEVILLE arr. | . . . . - - - 522p - . . - . 1150 . . .
+---
+| WYEVILLE lve. | . . . . . - - . - . . . . 1150 . . .
+| Camp Douglas | . . . . . 132p 132p . 1251 . . . . 1220p . . .
+| Elroy arr. | AM PM . . . 155p 155p . 115 . . . . a100p . . .
+| Elroy lve. | †515 §1240p . . . 210p 210p . 130 . . . . PM . . .
+| Union Center | 523 - . . . 218p 218p . - . . . . . . . .
+| Wonewoc | 530 1250p . . . 225p 225p . - . . . . . . . .
+| La Valle | 540 - . . . 237p 237p . - . . . . . . . .
+| Reedsburg | 551 110p . . . 250p 250p . c155 . . . . . . . .
+| Rock Springs | 602 - . . . 301p 301p . - . . . . . . . .
+| North Freedom | 608 - . . . 307p 307p . - . . . . . . . .
+| Baraboo | 621 138p . . . 320p 320p . 215 . . . . . . . .
+| Devils Lake | - - . . . f325p f325p . - . . . . . . . .
+| Merrimac | 640 - . . . 335p 335p . - . . . . . . . .
+| Okee | - - . . . f339p - . - . . . . . . . .
+| Lodi | 654 206p . . . 347p 347p . - . . . . . . . .
+| Dane | 705 - . . . 356p 356p . - . . . . . . . .
+| Waunakee | 713 220p . . . 405p 405p . - . . . . . . . .
+| MADISON arr. | 735 240p PM PM . 430p 430p . 305 AM AM . AM . . . .
+| MADISON lve. | 1045 300p †500p *500p . 510p 500p . 320 †530 *800 . *800 . . . .
+| Evansville | 1110 324p - . . 539p 527p . - 557 824 . . . . . .
+| Janesville | 1130 347p 538p . . 625p 554p . 420 630 845 . . . . . .
+---
+| Beloit | 1150 408p 555p . . 703p 617p . . 700 904 . . . . . .
+---
+| Clinton Junction | . . . . . . . . 440 . . . . . . . .
+| Harvard arr. | 1230p 444p 625p . . 806p 654p . 500 740 940 . . . . . .
+| Woodstock | 1248p 459p 638p . . 828p 710p . - 802 956 . . . . . .
+| Crystal Lake | 1259p 508p - . . 841p 722p . v528 816 1008 . . . . . .
+---
+| WYEVILLE lve. | . . . . - . . 522p . . . - . . . . .
+| Adams | . . . . 1052 . . 554p . . . 343 . . . . .
+| Grand Marsh | . . . . - . . - . . . - . . . . .
+| Brooks | . . . . - . . - . . . - . . . . .
+| Oxford | . . . . - . . - . . . t359 . . . . .
+| Glenoak | . . . . - . . - . . . - . . . . .
+| Dalton | . . . . - . . - . . . t418 . . . . .
+| Engle | . . . . - . . - . . . - . . . . .
+| Friesland | . . . . - . . - . . . t425 . . . . .
+| South Randolph | . . . . - . . - . . . - . . . . .
+| So. Beaver Dam (Beaver Dam) | . . . . - . . 645p . . . 438 . . . . .
+| North Lowell | . . . . - . . - . . . - . . . . .
+| Clyman Junction | . . . . - . . - . . . - . . . . .
+| Lebanon | . . . . - . . - . . . - . . . . .
+| Ashippun | . . . . - . . - . . . - . . . . .
+| Mapleton | . . . . - . . - . . . - . . . . .
+| Butler | . . . . - . . - . . . - . . . . .
+| MILWAUKEE arr | . . . 655p 125p . . 740p . . . 545 1000 . . . .
+| MILWAUKEE lve. | . . . 745p 130p . . 745p . . . 600 1020 . . . .
+| Racine | . . . - 155p . . - . . . 632 1045 . . . .
+| Kenosha | . . . - - . . - . . . 647 1058 . . . .
+| Waukegan | . . . - - . . - . . . s705 1114 . . . .
+| Winnetka | . . . - - . . - . . . - - . . . .
+| Evanston | . . . z845p z245p . . z845p . . . z755 1140 . . . .
+| CHICAGO | 200p 600p 730p 900p 305p 940p 830p 900p 630 915 1101 815 1159 . . . .
+| ^ [ARRIVE | PM PM PM PM PM PM PM PM AM AM AM AM AM . . . .
+
+[table 22] Janesville-Fond du Lac.
+at: 0.72 0.565 0.97 0.765
+date: 1947-04-27
+clock: Central
+cols: 507-25 | 28-508
+#AM | ^ LEAVE] (C. T.) [ARRIVE | #PM
+†100 | 0 Chicago {+ ♁ rail-auto} | 940p
+415 | 91.1 arr. Janesville {+} lve. | 625p
+†545 | 91.1 lve. Janesville {♁} arr. | 542p
+600 | 98.9 Milton Junction {♁} | 520p
+630 | 110.8 Fort Atkinson {+ ♁} | 450p
+644 | 116.5 Jefferson {+ ♁} | 410p
+652 | 119.0 Jefferson Junc. {♁} | 401p
+659 | 121.9 Johnson Creek {♁} | 355p
+715 | 130.3 Watertown {+ ♁} | 340p
+730 | 138.3 Clyman | 318p
+735 | 139.4 Clyman Junction {♁} | 314p
+747 | 145.1 Juneau {♁} | 302p
+f754 | 148.3 Minnesota Junc. {♁} | f253p
+802 | 152.0 Burnett {♁} | 245p
+f820 | 160.3 East Waupun {♁} | f229p
+f830 | 165.4 Oak Center | f220p
+837 | 168.5 Oakfield {♁} | 214p
+855 | 176.6 Fond du Lac {+ ♁} | †155p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 23] Stillwater Line. (Hudson to Stillwater)
+at: 0.73 0.77 0.97 0.84
+date: 1947-06-29
+clock: Central
+reads: down
+cols: | 601 617
+kind 601,617 = Mixed
+| 0 Hudson {+ ♁} | †745 †140p
+| 3.4 Bayport | 800 153p
+| 6.0 Stillwater {+ ♁} | 815 210p
+| ^ [ARRIVE | AM PM
+
+[table 23 back] Stillwater Line. (Stillwater to Hudson)
+at: 0.73 0.84 0.97 0.885
+date: 1947-06-29
+clock: Central
+reads: down
+cols: | 600 616
+kind 600,616 = Mixed
+| Stillwater | †845 †230p
+| Bayport | 855 245p
+| Hudson | 915 300p
+| ^ [ARRIVE | AM PM
+
+[table 24] Hudson-Ellsworth.
+at: 0.73 0.89 0.97 0.955
+date: 1947-06-29
+clock: Central
+cols: 626 | 627
+ΨAM | ^ LEAVE] [ARRIVE | ΨPM
+†930 | 0 Hudson {+ ♁} | 135p
+935 | 0.8 Hudson City | 127p
+1020 | 11.7 River Falls {+ ♁} | 1255p
+1045 | 20.6 Beldenville | 1206p
+1055 | 24.7 Ellsworth {+ ♁} | †1155
+AM | ^ ARRIVE] [LEAVE | AM
