@@ -1,0 +1,267 @@
+format: 2
+page: rail_1083
+printed: 1073
+kind: timetable
+company: Great Northern Railway
+text: Route of the Streamlined Empire Builder
+text: Serves The Best Of The Great Northwest
+
+[signs]
+* = Daily
+† = Daily, except Sunday
+‡ = Daily, except Saturday.
+f = Flag stop for revenue passengers.
+k = Saturday only
+y = Monday and Thursday.
+● = Monday and Friday
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 38] Havre, Great Falls, Helena and Butte
+at: 0.10 0.12 0.52 0.69
+date: 1948-02-08
+clock: Central St. Paul to Minot; Mountain at Havre and beyond
+cols: 1-237 3-235 27-221 | 238-2 236-4 222-28
+PM AM AM | ^ (Central time.) | AM PM AM
+*800p *850 *845 | 0 lv St. Paul {+ rail-auto} ar | 700 1030p 450
+830p 925 918 | 11 lv Minneapolis {+ rail-auto} ar | 630 1000p 415
+450 1045p 705p | 475 arr Minot {+} lve | 1010p 855 240p
+= (Mountain time.)
+1205p 800 320 | 904 arr Havre {+ ♁} lve | 1255p 1030p 250
+PM AM AM | ^ | AM PM AM
+*115p *820 *345 | 0 lve Havre arr | 1145 955p 230
+- - f357 | 8 Assinniboine {♁} | - - f217
+- f842 f407 | 15 Laredo | - - f207
+- 855 f420 | 25 Box Elder {♁} | - f921p f155
+158p 909 f434 | 36 Big Sandy {+ ♁} | 1100 908p 141
+- - f442 | 41 Verona | - - f132
+- f930 f454 | 49 Virgelle | - f845p f120
+- - f502 | 55 Stranahan | - - f112
+- - f509 | 60 Lippard | - - f104
+- f958 f517 | 66 Chappell {+ ♁} | - f821p f1256
+- - f524 | 71 Teton | - - f1249
+258p 1023 536 | 79 Fort Benton {+ ♁} | 958 758p 1237
+- - f546 | 84 Kershaw | - - f1229
+- - f555 | 89 Tunis | - - f1222
+- f1046 f605 | 94 Carter {+ ♁} | - f734p f1214
+- f1053 f614 | 99 Floweree {♁} | - f727p f1207
+- f1102 f629 | 107 Portage {♁} | - f716p f1156p
+- - f639 | 113 Sheffels | - - f1148p
+- - - | 117 Rainbow | - - -
+400p 1130 700 | 123 ar Great Falls {+ rail-auto} lv | *900 650p *1130p
+PM 1145 AM | 123 lve Great Falls {♁} arr | AM 625p PM
+. - . | 128 Flood | . - .
+. f1208p . | 137 Ulm | . - .
+. - . | 144 Riverdale | . - .
+. 1231p . | 152 Cascade {+ ♁} | . 525p .
+. f1244p . | 160 Hardy | . f510p .
+. f1256p . | 168 Mid Canon {♁} | . f455p .
+. 108p . | 175 Craig {♁} | . f442p .
+. 122p . | 183 Wolf Creek {+ ♁} | . 428p .
+. f144p . | 192 Sieben | . f406p .
+. f204p . | 204 Silver City {♁} | . f344p .
+. - . | 208 Gearing | . - .
+. - . | 213 Iron | . - .
+. 235p . | 221 arr Helena {+} lve | . 310p .
+. 250p . | 221 lve Helena {♁} arr | . 245p .
+. - . | 226 Four Range | . - .
+. - . | 230 Montana City | . - .
+. 320p . | 236 Clancy {♁} | . 222p .
+. 322p . | 237 Alhambra | . 220p .
+. - . | 241 Jefferson | . - .
+. f337p . | 243 Corbin {♁} | . 208p .
+. - . | 247 Wickes | . - .
+. - . | 248 Portal {♁} | . - .
+. f354p . | 249 Amazon {♁} | . f151p .
+. 405p . | 255 Boulder {+ ♁} | . 139p .
+. - . | 260 Fuller | . - .
+. 420p . | 263 Basin {+ ♁} | . 125p .
+. - . | 267 Bernice | . - .
+. f444p . | 275 Elk Park | . f104p .
+. - . | 280 Trask | . - .
+. - . | 284 Woodville {♁} | . - .
+. - . | 289 Mountain Spur | . - .
+. 520p . | 293 Butte {+ ♁} | . *1225p .
+. PM . | ^ ARRIVE] [LEAVE | . PM .
+
+[table 39] Bend and Klamath Falls
+at: 0.53 0.14 0.73 0.33
+date: 1946-01-01
+clock: Pacific
+cols: - | -
+note #1,#2 = See note below. (printed sideways in the empty columns; no times)
+= (Pacific time.)
+= LEAVE] [ARRIVE
+. | 0 Bend | .
+. | 13 Lava | .
+. | 15 Hixon Junction | .
+. | 24 Stearns | .
+. | 32 La Pine | .
+. | 39 Beal | .
+. | 45 Fremont | .
+. | 52 Crescent | .
+. | 68 Chemult | .
+. | 115 Chiloquin | .
+. | 124 Modoc Point | .
+. | 133 Algoma | .
+. | 144 Klamath Falls | .
+= ARRIVE] [LEAVE
+
+[table 40] Klamath Falls and San Francisco
+at: 0.53 0.37 0.73 0.65
+date: 1946-01-01
+cols: - | -
+note #1,#2 = See note below. (printed sideways in the empty columns; no times)
+. | 0 lv Klamath Falls ar | .
+. | 1 Bieber Line Junc | .
+. | 1 South Klamath | .
+. | 15 Merrill | .
+. | 20 Adams Point | .
+. | 25 Malin | .
+. | 32 Stronghold | .
+. | 37 Kandra | .
+. | 44 Mammoth | .
+. | 50 Tionesta | .
+. | 55 Kephart | .
+. | 66 Scarface | .
+. | 78 Lookout | .
+. | 90 ar Bieber lv | .
+== (Western Pacific R.R.)
+. | 90 lv Bieber ar | .
+. | 112 Willow Springs | .
+. | 164 Westwood | .
+. | 188 Greenville | .
+. | 194 Crescent Mills | .
+. | 202 Keddie | .
+. | 278 Oroville | .
+. | 304 Marysville | .
+. | 327 Pleasant Grove | .
+. | 344 Sacramento | .
+. | 389 Stockton | .
+. | 426 Altamont | .
+. | 435 Livermore | .
+. | 476 Oakland | .
+. | 483 ar San Francisco lv | .
+
+[note] NOTE—The line of the Great Northern between Bend, Ore., and Bieber, Cal., and the connecting line of the Western Pacific, Bieber to Keddie, Cal., where it joins its main line into San Francisco, is used only for the handling of freight.
+
+[table 41] Butte, Helena, Great Falls and Lewistown
+at: 0.10 0.70 0.52 0.86
+date: 1948-02-08
+clock: Mountain
+cols: 236 240 | 239 367-43
+note 239,367-43 = Above Great Falls (lv 11 45 AM to Butte) the two columns are one, headed No. 235; its figures are printed once across both.
+[note] Table 41: AM or PM is printed after each figure in the columns (ditto marks under them).
+= (Mountain time.)
+*1225p . | 0 lve Butte {+ ♁} arr | 520p 520p
+310p . | 72 lve Helena {+ ♁} arr | 235p 235p
+625p . | 170 ar Great Falls {+} lv | 1145 1145
+[42-368] . | ^ | [No._239] [367-43]
+*1115p *230p | 170 lv Great Falls {rail-auto} ar | 1055 645
+*415 *514p | 258 lv Moccasin {+} ar | 815 145
+f439 527p | 265 Kolin | 759 101
+f500 539p | 272 Rossfork | 745 1236
+f519 f551p | 278 Kingston | f734 f1212
+555 620p | 288 Lewistown {+ ♁} | *715 *1130p
+= ARRIVE] [LEAVE
+
+[table 44] Bonner's Ferry and Port Hill
+at: 0.10 0.86 0.52 0.94
+date: 1948-02-08
+clock: Pacific
+cols: 380 | 379
+PM | ^ LEAVE] (Pac. time.) [ARRIVE | AM
+●1245p | 0 Bonner's Ferry {+ ♁} | 930
+120p | 8 Ritz | 855
+200p | 17 Copeland | 810
+245p | 26 Port Hill | ●730
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 45a] Oroville, Keremeos and Hedley
+at: 0.53 0.77 0.73 0.94
+cols: | -
+note #1 = Freight Service only.
+| 0 Oroville | .
+| 11 Nighthawk | .
+| 21 Chopaka | .
+| 34 Cawston | .
+| 38 Keremeos | .
+| 51 Bradshaw | .
+| 56 Hedley | .
+
+[table 42] Vaughn and Augusta
+at: 0.74 0.13 0.95 0.42
+date: 1948-02-08
+clock: Mountain
+cols: 365 | 366
+AM | ^ LVE.] (M. T.) [ARR. | PM
+†655 | 0 Great Falls {+ ♁ rail-auto} | 1225p
+740 | 12 Vaughn {♁} | 1157
+f803 | 21 Sun River | f1127
+f816 | 25 Fort Shaw | f1114
+833 | 31 Simms | 1056
+f845 | 35 Lowry | f1044
+f902 | 42 Riebeling | f1027
+f915 | 46 Bickel | f1014
+f930 | 52 Gilman {♁} | f1001
+940 | 54 Augusta | †955
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 43] Wenatchee and Mansfield
+at: 0.74 0.45 0.95 0.66
+date: 1948-02-08
+clock: Pacific
+cols: 382 | 381
+AM | ^ (Pacific time.) | PM
+y630 | 0 lv Wenatchee {+ ♁} ar | 530p
+f650 | 7 Malaga | f510p
+f700 | 11 Rock Island | f500p
+f705 | 12 Voltage | f445p
+715 | 16 arr Columbia River {♁} lve | 440p
+725 | 16 lve Columbia River {♁} arr | 430p
+810 | 32 Palisades | 345p
+f830 | 37 McCue | f305p
+910 | 47 Alstown | 225p
+1005 | 52 Douglas {+ ♁} | 200p
+f1030 | 59 Supplee | f130p
+1101 | 65 Withrow | 110p
+f1120 | 71 Touhey | f1250p
+1140 | 76 Mansfield {♁} | y1230p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 45] Wenatchee and Oroville
+at: 0.74 0.67 0.95 0.92
+date: 1948-02-08
+clock: Pacific
+cols: 254 | 253
+AM | ^ (Pacific time.) | PM
+†700 | 0 lve Wenatchee {+} arr | 700p
+f707 | 3 Olds | f650p
+f717 | 8 Zena | f640p
+f728 | 14 Wagnersburg | f628p
+740 | 19 Entiat {♁} | 616p
+f755 | 26 Winesap | f601p
+f807 | 32 Stayman | f548p
+819 | 38 Chelan Falls | 536p
+830 | 39 Chelan {♁} | 532p
+f840 | 44 Hugo | f518p
+f852 | 50 Azwell | f506p
+f900 | 53 Starr | f459p
+920 | 59 Pateros {♁} | 449p
+935 | 65 Brewster {♁} | 435p
+f950 | 72 Monse | f422p
+f1000 | 76 Wakefield | f413p
+f1013 | 83 Malott {♁} | f401p
+f1020 | 87 Chillowist | f354p
+1035 | 92 Okanogan {♁} | 345p
+1050 | 96 Omak {+ ♁} | 330p
+f1100 | 101 Cherokee | f316p
+1108 | 105 Riverside {♁} | 307p
+f1119 | 110 Barker | f256p
+f1130 | 115 Janis | f245p
+1140 | 120 Tonasket {♁} | 235p
+f1152 | 126 Ellisford | f223p
+f1203p | 132 Cordell | f212p
+1215p | 137 Oroville {+ ♁} | †200p
+PM | ^ ARRIVE] [LEAVE | PM

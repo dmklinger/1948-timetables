@@ -1,0 +1,240 @@
+format: 2
+page: rail_1085
+printed: 1075
+kind: timetable
+company: Great Northern Railway
+text: Route of the Streamlined Empire Builder
+text: Serves The Best Of The Great Northwest
+
+[signs]
+* = Daily
+† = daily, except Sunday
+a = Saturday and Sunday only
+f = flag stop for revenue passengers
+x = daily, except Sunday and holidays.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+▲ = The New Empire Builder leaving Chicago at 1 00 p.m., arriving Minneapolis at 8 25 p.m., connects with Great Northern Train 19. Other Great Northern trains from or to Duluth connect at St. Paul with fast day trains to and from Chicago and east.
+
+[note] Standard—Pacific time. (printed with the signs below Table 55)
+
+[table 51] Spokane and Republic
+at: 0.10 0.13 0.40 0.30
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Spokane | .
+. | 96 Kettle Falls | .
+. | 106 Boyds | .
+. | 111 Barstow | .
+. | 116 Dulwich | .
+. | 118 Orient | .
+. | 122 Goldstake | .
+. | 128 Laurier | .
+. | 140 Grand Forks | .
+. | 143 Danville | .
+. | 147 Hurlburt | .
+. | 153 Curlew | .
+. | 159 Malo | .
+. | 166 Pollard | .
+. | 169 Torboy | .
+. | 174 Republic | .
+
+[table 52] Spokane and South Nelson
+at: 0.10 0.31 0.40 0.47
+text: For Passenger Service See Table 50.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Spokane | .
+. | 96 Kettle Falls | .
+. | 129 Northport | .
+. | 137 Boundary | .
+. | 139 Waneta | .
+. | 143 Columbia Gardens | .
+. | 149 Fruitvale | .
+. | 158 Meadows | .
+. | 161 Erie | .
+. | 164 Salmo | .
+. | 172 Ymir | .
+. | 179 Hall | .
+. | 182 Apex | .
+. | 190 South Nelson (Nelson, B.C.) | .
+
+[table 53] St. Paul, Minneapolis, Duluth and Superior
+at: 0.40 0.12 0.96 0.47
+date: 1947-11-30
+clock: Central
+cols: 62 66 62 20 24 | 23 19 61 65 63
+note 62 = SOO
+note 66 = N. P.
+note 62@2 = N. P.
+note 20 = G. N.
+note 24 = G. N.
+note 23 = G. N.
+note 19 = G. N. ▲
+note 61 = N. P.
+note 65 = N. P.
+note 63 = SOO
+= (Central time.)
+PM PM AM PM AM | ^ lve St. Paul {+ ♁ rail-auto} arr | AM ▲ PM AM PM
+*140p *1159p †835 *430p *800 | 0 Union Station {of St. Paul} | 1159 800p 1240p 555 519p
+. . . . . | 11 lv Minneapolis {+ rail-auto} ar | . . . . .
+PM *1120p †720 *500p *827 | Great Northern Station {of Minneapolis} | 1130 730p . 640 PM
+*100p . . . . | C. M. St. P. & Pac. Sta. {of Minneapolis} | . . . . 550p
+. . . - f846 | 23 Coon Creek Junc. {♁} | f1111 - . . .
+. . . - f851 | 29 Andover | f1105 - . . .
+. . . - f858 | 35 Cedar | f1100 - . . .
+. . . - 907 | 41 Bethel {+ ♁} | 1053 - . . .
+. . . - 915 | 47 Isanti {+ ♁} | 1044 - . . .
+. . . 549p 925 | 52 Cambridge {+ ♁} | 1037 642p . . .
+. . . - 932 | 57 Grandy {♁} | 1030 - . . .
+. . . - 936 | 60 Stanchfield | 1026 - . . .
+. . . - 941 | 63 Braham {+ ♁} | 1021 - . . .
+. . . - 947 | 68 Grasston {♁} | 1014 - . . .
+. . . - 954 | 74 Henriette | 1007 - . . .
+. . . - 1000 | 80 Brook Park {+ ♁} | 1000 - . . .
+. . . - 1010 | 88 Hinckley {+ ♁} | 949 - . . .
+. . . 636p 1020 | 97 Sandstone {♁} | 939 555p . . .
+. . . - 1027 | 103 Askov {♁} | 929 - . . .
+. . . - 1037 | 111 Bruno {+ ♁} | 918 - . . .
+. . . - f1044 | 117 Kerrick {♁} | 910 - . . .
+. . . - f1049 | 119 Duquette | 905 - . . .
+. . . - f1054 | 123 Nickerson {♁} | 900 - . . .
+. . . - f1103 | 130 Holyoke {♁} | f851 - . . .
+. . . - f1110 | 135 Foxboro {♁} | 844 - . . .
+. . . - f1119 | 141 Dedham {♁} | f836 - . . .
+. . . . . | 156 arr Superior {+ ♁} lve | . . . . .
+. 540 . 745p 1143 | Union Station {of Superior} | 815 445p . 1206 .
+530p . . . . | Soo Line Station {of Superior} | . . . . 125p
+. . . . . | 160 Duluth {+ ♁ rail-auto} | . . . . .
+. 630 1235p 800p 1158 | Union Station {of Duluth} | *800 *430p †845 *1130p .
+550p AM PM PM AM | Soo Line Station {of Duluth} | AM PM AM PM *100p
+PM . . . . | ^ ARRIVE] [LEAVE | . . . . PM
+
+[note] Great Northern and Northern Pacific trains arrive at and leave from Great Northern Station, Minneapolis; Union Station, Superior, and Union Station, Duluth. Soo Line trains arrive at and leave from C. M. St. P. & P. Station, Minneapolis; Soo Line Station, Superior, and Soo Line Station, Duluth.
+[note] ▲The New Empire Builder leaving Chicago at 1 00 p.m., arriving Minneapolis at 8 25 p.m., connects with Great Northern Train 19. Other Great Northern trains from or to Duluth connect at St. Paul with fast day trains to and from Chicago and east.
+
+[table 55] Rockport and Anacortes
+at: 0.10 0.52 0.40 0.65
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Rockport | .
+. | 9 Concrete | .
+. | 10 Grassmere | .
+. | 15 Birdsview | .
+. | 21 Hamilton | .
+. | 24 Lyman | .
+. | 29 Cokedale | .
+. | 32 Sedro-Woolley | .
+. | 37 Burlington | .
+. | 44 Whitney | .
+. | 48 Whitmarsh | .
+. | 53 Anacortes | .
+
+[table 57] Spokane and Cœur d'Alene (Bus Service)
+at: 0.40 0.52 0.96 0.69
+date: 1947-07
+clock: Pacific
+company: Operated by Auto Interurban Bus Co. Great Northern Ry. tickets honored.
+cols: - - | -
+kind #1,#2,#3 = Bus
+= (Pacific time.)
+AM AM | ^ LEAVE] [ARRIVE | AM
+*715 x530 | 0 Spokane | 730
+730 545 | 8.6 Irvin | 711
+731 546 | 9.7 Trentwood | 710
+740 553 | 14.7 Otis Orchards | 709
+745 555 | 18.5 East Farms | 700
+749 559 | 21.8 McGuires | 655
+752 602 | 23.8 Post Falls | 648
+755 604 | 25.2 Ross | 645
+815 620 | 33.0 Coeur d'Alene | *630
+AM AM | ^ ARRIVE] [LEAVE | AM
+
+[note] Additional Bus Service. From Spokane, eastbound, every hour after 7 15 a.m. up to and including 12 30 a.m. (Buses leave Spokane 15 minutes after the hour.)
+
+[table said] Spokane eastbound additional buses
+from: note
+cols: - -
+kind #1,#2 = Bus
+note #1 = Then every hour until
+715 1230 | lv Spokane
+
+[note] Additional Bus Service. From Coeur d'Alene, westbound, every hour after 7 30 a.m. up to and including 11 30 p.m. (Buses leave Coeur d'Alene 30 minutes after the hour.)
+
+[table said] Coeur d'Alene westbound additional buses
+from: note
+cols: - -
+kind #1,#2 = Bus
+note #1 = Then every hour until
+730 1130p | lv Coeur d'Alene
+
+[note] Bus service between Coeur d'Alene and Farragut, Idaho, via Interlake Bus Lines. Hourly service in each direction. Leaves Coeur d'Alene 45 minutes after the hour and leaves Farragut 15 minutes after the hour.
+
+[table 56] Spokane and Moscow
+at: 0.10 0.70 0.42 0.94
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Spokane | .
+. | 7 Moran | .
+. | 9 Parkview | .
+. | 13 Sharon | .
+. | 15 Excelsior | .
+. | 16 Valley Ford | .
+. | 19 Freeman | .
+. | 21 Ochlare | .
+. | 25 Mount Hope | .
+. | 30 West Fairfield | .
+. | 34 Waverly | .
+. | 36 Jefferson | .
+. | 40 Spring Valley | .
+. | 45 Fairbanks | .
+. | 47 Seabury | .
+. | 49 Geary | .
+. | 53 Oakesdale | .
+. | 57 Sokulk | .
+. | 60 Crabtree | .
+. | 65 Garfield | .
+. | 69 Ladow | .
+. | 71 Grinnell | .
+. | 75 Palouse | .
+. | 82 Viola | .
+. | 87 Estes | .
+. | 90 Moscow | .
+
+[table 57] Spokane and Cœur d'Alene
+at: 0.43 0.70 0.62 0.94
+text: Freight Service only. Passenger service by bus. See Table above.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Spokane | .
+. | 4 Parkwater | .
+. | 6 Orchard Avenue | .
+. | 7 Millwood | .
+. | 11 Carders | .
+. | 12 Flora | .
+. | 13 Greenacres | .
+. | 19 Spokane Bridge | .
+. | 22 McGuires | .
+. | 23 Post Falls | .
+. | 28 Huetter | .
+. | 29 Atlas | .
+. | 30 Gibbs | .
+. | 32 Cœur d'Alene | .
+
+[table 58] Spring Valley and Colfax
+at: 0.63 0.79 0.96 0.94
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Spring Valley | .
+. | 2 Rollins | .
+. | 5 Rosalia | .
+. | 8 Early | .
+. | 10 Balder | .
+. | 12 Stoneham | .
+. | 15 Thornton | .
+. | 19 Cashup | .
+. | 24 Steptoe | .
+. | 29 Rye | .
+. | 31 Manning | .
+. | 36 Colfax | .
