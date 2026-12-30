@@ -1,0 +1,103 @@
+format: 2
+page: rail_0718
+printed: 708
+kind: timetable
+company: Missouri-Kansas-Texas Lines
+text: Katy Lines
+text: NOTE for permissive stops for Limited Trains, see below.
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+§ = Sunday only.
+f = Stops on signal.
+o = Stops to receive revenue passengers for Waco and points north that are regular stops for Nos. 6 and 26.
+y = Stops to discharge revenue passengers from any station San Antonio to Weir, inclusive.
+z = Stops to discharge revenue passengers from north of Waco.
+■ = Sleeper ready at 9 30 p.m
+▲ = Station for Fort Sam Houston, Brooks Field, Dodd Field, San Antonio Air Service Command, San Antonio Aviation Cadet Centre, San Antonio Arsenal, Camp Bullis, Camp Stanley, Randolph Field, Normoyle Field and Camp Cushing.
+◗ (half moon) = Stops to discharge revenue passengers from St. Louis.
+# = Stops to receive revenue passengers for St. Louis.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD—Central time. Mexico Time one hour earlier than U.S. Central Time.
+[note] Trains 3 and 23. THE KATY LIMITED . . . will stop at any station in Texas to discharge passengers from Kansas City and beyond.
+[note] Trains 5-25 and 6-26. THE KATY FLYER . . . will stop at any station in Texas to receive or discharge revenue passengers to or from Kansas City; also to or from stations St. Louis to South Mound, inclusive.
+[note] Famous Table d'Hote Meals! Now popular priced club meals to add zest—with economy—to your journey. For example: Breakfast at 75 cents, Luncheon at One Dollar, Dinner at $1.15. Enjoy again air-conditioned dining car comfort, at moderate prices.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 4] Waco and San Antonio-Houston
+at: 0.11 0.16 0.94 0.69
+date: 1947-09
+clock: Central
+cols: 25 5 3 11 1 | 4 24 6 26 2
+name 5 = Katy Flyer. (printed sideways in the column)
+name 3 = Katy Limited. (printed sideways in the column)
+name 1 = Texas Special. (printed sideways in the column)
+name 4 = Katy Limited. (printed sideways in the column)
+name 6 = Katy Flyer. (printed sideways in the column)
+name 2 = Texas Special. (printed sideways in the column)
+note 25,5 rows St. Louis to Fort Worth = one column above Waco, a figure printed once for both
+note 11,1 rows St. Louis to Fort Worth = one column above Waco, a figure printed once for both
+note 4,24 rows St. Louis to Fort Worth = one column above Waco, a figure printed once for both
+note 6,26 rows St. Louis to Fort Worth = one column above Waco, a figure printed once for both
+note 25,11,24,26 rows lve Granger to San Antonio = an arrow runs down (up) these columns past the San Antonio line; the trains go on in the rows below "See Note ▲" toward Houston
+■*1125p{PM} ■*1125p{PM} . *530p{PM} *530p{PM} | 0 lve St. Louis {rail-auto} arr | . . 730{AM} 730{AM} 830{AM}
+*920{AM} *920{AM} *1030p{PM} . . | lve Kansas City {rail-auto} arr | 755{AM} 755{AM} 950p{PM} 950p{PM} .
+*1100p{PM} *1100p{PM} *215p{PM} *1005{AM} *1005{AM} | 767.2 lve Dallas {rail-auto} arr | 845p{PM} 845p{PM} 700{AM} 700{AM} 400p{PM}
+*1100p{PM} *1100p{PM} . *1010{AM} *1010{AM} | 757.4 lve Fort Worth {rail-auto} arr | 840p{PM} 840p{PM} 710{AM} 710{AM} .
+---
+. . . . . | ^ LEAVE] [ARRIVE | . . . . .
+*205{AM} *200{AM} *520p{PM} *1245p{PM} *1240p{PM} | 845.5 Waco {+ ♁} | 555p{PM} 540p{PM} 410{AM} 350{AM} 125p{PM}
+- - f536p{»} f110p{»} - | 853.1 Hewitt {♁} | y536p{»} f522p{»} - - -
+- - f544p{»} f118p{»} - | 858.4 Lorena | y529p{»} f513p{»} - - -
+- - f- z- - | 863.1 Bruceville {♁} | y- f- - - -
+- - f554p{»} 128p{»} - | 865.2 Eddy {♁} | y520p{»} f503p{»} - - -
+- - f604p{»} f138p{»} - | 872.1 Troy {♁} | y511p{»} f453p{»} - - -
+310{»} 303{»} 620p{»} 158p{»} 135p{»} | 880.0 Temple {+ ♁} | 500p{»} 440p{»} 310{»} 233{»} 1235p{PM}
+- - f631p{»} f210p{»} - | 887.6 Little River | y446p{»} f422p{»} - - -
+- - - z- - | 892.0 Rothmeyer | y440p{»} - - - -
+- - 645p{»} 223p{»} - | 896.8 Holland {+ ♁} | 433p{»} 407p{»} - - -
+343{»} - 657p{»} 235p{»} - | 902.8 Bartlett {+ ♁} | 423p{»} 355p{»} - f153{»} -
+f350{»} - 705p{»} 245p{»} - | 908.1 arr Granger {♁} lve | 415p{»} 345p{»} - f145{»} -
+. - 705p{»} . - | 908.1 lve Granger {+} arr | 415p{»} . - . -
+. - f717p{»} . - | 917.4 Weir {♁} | f403p{»} . - . -
+. 401{»} 725p{»} . ◗- | 923.3 Georgetown {+ ♁} | 355p{»} . 209{»} . #1135{AM}
+. - f746p{»} . - | 937.9 Pflugerville {♁} | f334p{»} . - . -
+. - - . - | 944.4 Sprinkle {♁} | - . - . -
+. 455{»} 820p{»} . 320p{»} | 955.5 arr Austin {+ ♁} lve | 255p{»} . 115{»} . 1045{»}
+. 510{»} 830p{»} . 325p{»} | 955.5 lve Austin arr | 245p{»} . 105{»} . 1045{»}
+. 603{»} 934p{»} . ◗- | 986.5 San Marcos {+ ♁} | 153p{»} . 1215{AM} . #958{»}
+. 635{»} 1002p{»} . ◗- | 1003.3 New Braunfels {+ ♁} | 125p{»} . o- . #936{»}
+. 745{AM} 1110p{PM} . 535p{PM} | 1038.6 San Antonio {+ ♁ rail-auto} | *1230p{PM} . ■*1100p{PM} . *845{AM}
+. . . . . | ^ ARRIVE] See Note ▲ [LEAVE | . . . . .
+---
+f350{»} . . 245p{»} . | 908.1 lve Granger {+ ♁} arr | . 345p{»} . f145{»} .
+404{»} . . 259p{»} . | 919.0 Taylor {+ ♁} | . 325p{»} . 130{»} .
+- . . 314p{»} . | 926.8 Coupland {♁} | . 306p{»} . - .
+433{»} . . 325p{»} . | 934.8 Elgin {+ ♁} | . 256p{»} . f105{»} .
+- . . f340p{»} . | 943.7 Sayers | . f242p{»} . - .
+f452{»} . . f348p{»} . | 947.3 Dunstan | . f236p{»} . f1249{»} .
+505{»} . . 401p{»} . | 954.0 Bastrop {+ ♁} | . 225p{»} . 1239{»} .
+- . . f408p{»} . | 958.4 Little | . f217p{»} . - .
+- . . z- . | 962.3 Upton | . f210p{»} . - .
+530{»} . . 425p{»} . | 969.4 arr Smithville {+ ♁} lve | . 200p{»} . 1215{»} .
+535{»} . . 435p{»} . | 969.4 lve Smithville arr | . 150p{»} . 1210{AM} .
+- . . z- . | 974.0 Kirtley | . - . - .
+- . . 451p{»} . | 978.3 West Point {+ ♁} | . 133p{»} . - .
+- . . 500p{»} . | 982.4 Plum {♁} | . 125p{»} . - .
+605{»} . . 512p{»} . | 988.3 La Grange {+ ♁} | . 116p{»} . 1140p{PM} .
+- . . f523p{»} . | 994.4 Halsted | . f105p{»} . - .
+f- . . 535p{»} . | 1001.6 Fayetteville {♁} | . 1253p{»} . f- .
+- . . z- . | 1006.6 Nichols | . - . - .
+- . . 553p{»} . | 1013.7 New Ulm {♁} | . 1237p{»} . - .
+- . . 608p{»} . | 1024.1 Cat Spring {♁} | . 1221p{»} . - .
+f705{»} . . 623p{»} . | 1035.5 Sealy {+ ♁} | . 1205p{PM} . f1039p{»} .
+f- . . 644p{»} . | 1047.9 Brookshire {+ ♁} | . 1144{AM} . f- .
+- . . 656p{»} . | 1055.8 Katy {♁} | . 1133{»} . - .
+- . . 712p{»} . | 1066.6 Addicks {♁} | . f1117{»} . - .
+f805{»} . . f734p{»} . | 1081.3 Houston Heights | . f1055{»} . f940p{»} .
+815{AM} . . 745p{PM} . | 1084.1 Houston {+ ♁ rail-auto} | . *1045{AM} . *930p{PM} .
+. . . . . | ^ ARRIVE] [LEAVE | . . . . .

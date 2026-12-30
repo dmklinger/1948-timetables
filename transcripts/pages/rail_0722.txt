@@ -1,0 +1,91 @@
+format: 2
+page: rail_0722
+printed: 712
+kind: timetable
+company: Kansas City Southern Lines
+text: K. C. S. Ry.—L. & A. Ry.
+text: Condensed Schedules
+
+[signs]
+* = Daily.
+
+[note] For Equipment, see page 715.
+[note] Traffic and Service Agencies—Joint K. C. S. Ry.-L. & A. Ry. City Ticket Office, New Orleans, 709 Gravier, Tel. Magnolia 7482. Depot Ticket Offices (telephones only printed) at Alexandria, Beaumont, Fort Smith, Hope, Joplin, Lake Charles, New Orleans, Shreveport, Texarkana and Winnfield.
+[skipped] list of traffic and service agencies with addresses, agents and telephones
+
+[table KCS] Between Kansas City Southern Stations
+at: 0.11 0.65 0.53 0.78
+clock: Central
+cols: 15 1 | 2 16
+*920p{PM} *930{AM} | lve Kansas City arr | 750p{PM} 815{AM}
+1240{AM} 1150{AM} | lve Pittsburg arr | 520p{PM} 450{AM}
+125{AM} 1230p{PM} | lve Joplin arr | 450p{PM} 415{AM}
+505{AM} 325p{PM} | lve Fort Smith arr | 200p{PM} 1230{AM}
+1130{AM} 850p{PM} | lve Texarkana arr | 845{AM} 625p{PM}
+130p{PM} 1030p{PM} | arr Shreveport lve | *700{AM} 440p{PM}
+200p{PM} . | lve Shreveport arr | . 400p{PM}
+750p{PM} . | arr Beaumont lve | . 1005{AM}
+830p{PM} . | arr Port Arthur lve | . 915{AM}
+750p{PM} . | arr Lake Charles lve | . *1000{AM}
+
+[table STX] Between Kansas City-Houston and South Texas
+at: 0.11 0.79 0.53 0.94
+clock: Central
+cols: 15 1 | 2 16
+= (Via Kansas City Southern.)
+*920p{PM} *930{AM} | lve Kansas City arr | 750p{PM} 815{AM}
+1130{AM} 850p{PM} | lve Texarkana lve | 900{AM} 640p{PM}
+130p{PM} 1030p{PM} | arr Shreveport lve | *700{AM} 440p{PM}
+200p{PM} . | lve Shreveport arr | . 400p{PM}
+750p{PM} . | arr Beaumont lve | . *1005{AM}
+---
+== (Via Southern Pacific.)
+. *1145p{PM} | lve Shreveport arr | 615{AM} 410p{PM}
+. 700{AM} | arr Houston lve | *1100p{PM} *900{AM}
+---
+== (Via Missouri Pacific.)
+*400p{PM} *200{AM} | lve Texarkana arr | . 1010{AM}
+. . | lve Beaumont arr | . .
+545{AM} 1045{AM} | arr Houston lve | . 1100p{PM}
+---
+== (Via Southern Pacific.)
+. . | lve Beaumont arr | . 928{AM}
+. . | arr Houston lve | . 745{AM}
+
+[table KCNO] Quickest Time between Kansas City and New Orleans
+at: 0.53 0.65 0.96 0.78
+clock: Central
+cols: 15-5 1 | 2 6-16
+= (Via Kansas City Southern.)
+*920p{PM} *930{AM} | lve Kansas City arr | 750p{PM} 815{AM}
+1240{AM} 1150{AM} | lve Pittsburg arr | 520p{PM} 450{AM}
+125{AM} 1230p{PM} | lve Joplin lve | 450p{PM} 415{AM}
+505{AM} 325p{PM} | lve Fort Smith arr | 200p{PM} 1230{AM}
+1130{AM} 850p{PM} | lve Texarkana lve | 900{AM} 640p{PM}
+130p{PM} 1030p{PM} | arr Shreveport lve | *700{AM} *440p{PM}
+---
+== (Via Louisiana & Arkansas Ry.)
+200p{PM} *1115p{PM} | lve Shreveport arr | 630{AM} 410p{PM}
+620p{PM} 225{AM} | Alexandria | 330{AM} 1155{AM}
+1115p{PM} 715{AM} | arr New Orleans lve | *1045p{PM} *700{AM}
+
+[table STL] St. Louis via Texarkana or Hope
+at: 0.53 0.79 0.96 0.94
+clock: Central
+cols: 2 16 | 3 15 1
+note 2 = K. C. S. 2
+note 16 = K. C. S. No. 16
+note 3 = L. & A. No. 3
+note 15 = K. C. S. No. 15
+note 1 = K. C. S. 1
+. *915{AM} | lve Port Arthur arr | . 830p{PM} .
+. 1005{AM} | lve Beaumont arr | . 750p{PM} .
+. 1000{AM} | lve Lake Charles arr | . 750p{PM} .
+AM 400p{PM} | arr Shreveport lve | . 200p{PM} PM
+*700 440p{PM} | lve Shreveport arr | 750{AM} 130p{PM} 1030p
+845 625p{PM} | arr Texarkana lve | . 1130{AM} 850p
+1255p 853p{PM} | lve Texarkana (M.P.) arr | . 530{AM} 230p
+. . | arr Hope (L. & A.) lve | 435{AM} . .
+. . | lve Hope arr | 405{AM} . .
+1115p 830{AM} | arr St. Louis (M.P.) lve | *530p{PM} *530p{PM} *130
+PM . | ^ | . . AM

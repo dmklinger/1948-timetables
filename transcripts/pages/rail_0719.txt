@@ -1,0 +1,287 @@
+format: 2
+page: rail_0719
+printed: 709
+kind: timetable
+company: Missouri-Kansas-Texas Lines
+text: Katy Lines
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+f = Stops on signal.
+h = Stops to leave revenue passengers from Kansas City and Paola.
+n = Stops to leave revenue passengers from Oklahoma City and to take revenue passengers for regular stops north of Parsons and Neosho Division points.
+t = Monday, Wednesday and Friday.
+x = Tuesday, Thursday and Saturday.
+z = Stops to take revenue passengers for Oklahoma City.
+γ = Mixed train.
+△ = Regular stops for Trains 25 and 26.
+■ = Sleeper ready at 9 30 p.m.
+# = Motor.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD—Central time.
+
+[table 5] Kansas City-Bartlesville-Oklahoma City
+at: 0.11 0.12 0.53 0.45
+date: 1946-09-15
+clock: Central
+cols: 25 5 23 | 6 26 28
+name 23 = The Sooner. (printed sideways in the column)
+name 28 = The Sooner. (printed sideways in the column)
+note 25,5 rows lve Parsons to Oklahoma City = one column, a figure printed once for both
+note 6,26 rows lve Parsons to Oklahoma City = one column, a figure printed once for both
+. *PM . | ^ LEAVE] [ARRIVE | AM . .
+. ■1125p . | St. Louis {+ rail-auto} | 730 . .
+. 1145 . | arr Parsons lve | 735p . .
+---
+AM . PM | ^ LEAVE] [ARRIVE | . PM AM
+*920 . *1030p | 0 Kansas City {+ rail-auto} | . 950p 745
+1205p . 210 | 136.0 arr Parsons lve | . 705p 405
+---
+PM PM AM | ^ LEAVE] [ARRIVE | PM PM AM
+*1230p *1230p *225 | 136.0 Parsons {+ ♁} | 645p 645p 340
+1248p 1248p hz | 148.2 Mound Valley {+ ♁} | 617p 617p n-
+118p 118p 318 | 166.9 Coffeyville {+ ♁} | 540p 540p 254
+127p 127p 328 | 170.1 South Coffeyville {♁} | 523p 523p 245
+145p 145p - | 182.1 Wann {♁} | 504p 504p -
+201p 201p hz | 192.9 Dewey {+ ♁} | 445p 445p n-
+216p 216p 408 | 196.9 ar Bartlesville {+ ♁} | 433p 433p 159
+254p 254p - | 216.7 Nelagony {+ ♁} | 355p 355p -
+△- △- hz | 220.2 Pershing {♁} | △- △- n-
+307p 307p 451 | 224.8 Wynona {+} | 342p 342p 111
+327p 327p 506 | 235.2 Hominy {+ ♁} | 327p 327p f1258
+345p 345p hz | 244.4 arr Osage {♁} lve | 314p 314p n-
+---
+510p 510p . | arr Tulsa {+ rail-auto} lve | *1245p *1245p .
+*1245p *1245p . | lve Tulsa arr | 510p 510p .
+---
+350p 350p hz | 244.4 lve Osage arr | 309p 309p n-
+355p 355p 524 | 247.5 Cleveland {+ ♁} | 302p 302p 1237
+409p 409p - | 255.7 Hallett | 250p 250p -
+414p 414p - | 259.4 Jennings {+ ♁} | 244p 244p -
+429p 429p hz | 269.6 Yale {+ ♁} | 229p 229p n-
+452p 452p 616 | 279.5 Cushing {+ ♁} | 208p 208p 1148p
+510p 510p h- | 289.8 Agra {♁} | 151p 151p -
+520p 520p h- | 296.2 Tryon {♁} | 141p 141p -
+529p 529p h- | 301.0 Carney {♁} | 132p 132p -
+541p 541p - | 309.5 Fallis {♁} | 121p 121p -
+552p 552p - | 316.2 Luther | 111p 111p -
+605p 605p - | 323.9 Arcadia {♁} | 100p 100p -
+645p 645p 750 | 343.1 Oklahoma City {+ ♁ rail-auto} | *1230p *1230p *1010p
+PM PM AM | ^ ARRIVE] [LEAVE | PM PM PM
+
+[table 6] Columbia and McBaine
+at: 0.54 0.12 0.96 0.33
+date: 1946-05-12
+clock: Central
+cols: 65 | 66
+kind 65,66 = mixed
+γAM | ^ LEAVE] [ARRIVE | γAM
+*140 | 0 Columbia {+ ♁} | 505
+f155 | 4.7 Brunkhorst | f448
+215 | 8.8 arr McBaine {♁} lve | *435
+---
+730 | St. Louis {+ ♁} | *1125p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 7] El Dorado Division
+at: 0.54 0.36 0.96 0.54
+date: 1946-05-12
+clock: Central
+cols: 53 | 52
+kind 53,52 = Mixed
+†135p{PM} | 0 Walker {♁} | 735{AM}
+f144p{»} | 2.5 Doyle | f727{»}
+f202p{»} | 6.8 Dederick | f713{»}
+225p{PM} | 13.9 El Dorado Springs {+ ♁} | †645{AM}
+
+[table 8] Iola Branch
+at: 0.54 0.37 0.96 0.46
+date: 1946-09-15
+clock: Central
+text: Miles from K.C.
+cols: 59 | 60
+kind 59,60 = mixed (γ)
+†115p{PM} | 93.9 lve Moran {+ ♁} arr | 345p{PM}
+f- | 101.3 La Harpe {♁} | f-
+159p{PM} | 107.1 arr Iola {+ ♁} lve | †215p{PM}
+
+[table 9] Muskogee, Tulsa and Oklahoma City
+at: 0.11 0.46 0.36 0.67
+date: 1946-09-15
+clock: Central
+cols: 54 | 57
+kind 54,57 = mixed (γ)
+*800{AM} | 0 lv Muskogee {+ ♁} ar | 710p{PM}
+815{»} | 5.0 Chase {♁} | 655p{»}
+829{»} | 11.4 Tullahassee | 642p{»}
+841{»} | 16.5 Porter {♁} | 629p{»}
+902{»} | 26.2 Coweta {+ ♁} | 605p{»}
+928{»} | 37.5 Broken Arrow {+ ♁} | 545p{»}
+f940{»} | 42.8 Trovillion {♁} | f535p{»}
+1010{AM} | 51.4 arr Tulsa Union Depot {+ rail-auto} lve | 515p{»}
+1245p{PM} | 51.4 lve Tulsa Union Depot arr | 510p{»}
+110p{»} | 59.4 Sand Springs | 442p{»}
+f120p{»} | 63.2 Wekiwa | f432p{»}
+150p{»} | 77.5 Prue {♁} | 405p{»}
+210p{PM} | 85.0 arr Osage {♁} lve | *350p{PM}
+---
+350p{PM} | 85.0 lve Osage arr | 309p{PM}
+355p{»} | 88.1 arr Cleveland {+ ♁} lve | 302p{»}
+414p{»} | 100.0 Jennings {+} | 244p{»}
+429p{»} | 110.2 Yale {+ ♁} | 229p{»}
+452p{»} | 120.1 Cushing {+} | 208p{»}
+541p{»} | 150.1 Fallis | 121p{»}
+645p{PM} | 183.7 Oklahoma City {+ rail-auto} | *1230p{PM}
+
+[table 10] Holden Division
+at: 0.11 0.67 0.36 0.83
+date: 1946-05-12
+clock: Central
+text: Miles from St. L.
+cols: 57 | 56
+kind 57,56 = Mixed
+t805{AM} | 243.8 Bryson {♁} | 1145{AM}
+f- | 250.0 Sutherland | f-
+842{»} | 255.7 Leeton {♁} | 1059{»}
+f853{»} | 258.8 Post Oak | f1049{»}
+f915{»} | 264.7 Chilhowee {♁} | f1029{»}
+935{»} | 269.3 Magnolia {♁} | 1014{»}
+1000{»} | 276.2 Holden {♁} | 946{»}
+f1039{»} | 287.0 Gunn City | 908{»}
+1051{»} | 290.7 East Lynne {♁} | 855{»}
+1120{»} | 297.5 Harrisonville {♁} | 829{»}
+1155{AM} | 306.8 Freeman {♁} | 753{»}
+f- | 311.4 West Line {♁} | f-
+1226p{PM} | 316.8 Louisburg {♁} | 718{»}
+110p{PM} | 330.5 arr Paola {+ ♁} lve | x630{AM}
+
+[table 11] Neosho Division
+at: 0.38 0.46 0.66 0.69
+date: 1946-09-15
+clock: Central
+cols: 38 | 37
+kind 38,37 = Motor
+. | lve St. Louis {+ rail-auto} arr | 730{AM}
+---
+*545{AM} | 0 Parsons {+ ♁} | 635p{PM}
+611{»} | 10.5 Galesburg {♁} | 558p{»}
+624{»} | 16.9 Urbana {♁} | 545p{»}
+644{»} | 25.9 Chanute {+ ♁} | 523p{»}
+655{»} | 30.5 Petrolia | 509p{»}
+705{»} | 35.1 Humboldt {+ ♁} | 459p{»}
+724{»} | 44.2 Piqua {+ ♁} | 440p{»}
+736{»} | 49.8 Neosho Falls {+ ♁} | 429p{»}
+747{»} | 55.3 Moody | 420p{»}
+f- | 58.7 Richey | f-
+815{»} | 67.3 Burlington {+ ♁} | 353p{»}
+828{»} | 75.5 Strawn {♁} | 338p{»}
+840{»} | 81.8 Hartford {♁} | 325p{»}
+915{»} | 95.3 Emporia {+ ♁} | 256p{»}
+934{»} | 103.9 Americus {♁} | 234p{»}
+951{»} | 111.4 Dunlap {♁} | 219p{»}
+1017{»} | 120.1 Council Grove {+ ♁} | 201p{»}
+f1034{»} | 127.1 Downing | f144p{»}
+1047{»} | 132.6 Parkerville {♁} | 131p{»}
+1059{»} | 137.6 White City {♁} | 119p{»}
+1150{AM} | 156.8 arr Junction City {+ ♁} lve | *1235p{PM}
+
+[table 12] Moberly Division
+at: 0.38 0.69 0.66 0.78
+date: 1946-05-12
+clock: Central
+cols: 51 | 50
+kind 51,50 = mixed (γ)
+†930{AM} | 0 lve Moberly {♁} arr | 830{AM}
+955{»} | 9.7 Higbee {+ ♁} | 735{»}
+f1017{»} | 18.2 Burton | f705{»}
+1040{»} | 24.8 Fayette {+ ♁} | 645{»}
+- | 32.7 Estill {♁} | -
+f1110{»} | 35.2 Franklin {♁} | f605{»}
+1115{AM} | 36.0 arr New Franklin {+} lve | †600{AM}
+
+[table 13] Wilburton Branch
+at: 0.11 0.82 0.36 0.91
+date: 1946-09-15
+clock: Central
+cols: 93 | 92
+kind 93,92 = Mixed
+. | 0 lv McAlester {+ ♁} ar | .
+t1045{AM} | 1.8 North McAlester | 800{AM}
+1105{»} | 5.7 Krebs {♁} | 745{»}
+f1125{AM} | 7.9 Carbon | f725{»}
+f1205p{PM} | 19.2 Drumb | f650{»}
+f1240p{»} | 27.2 Degnan | f615{»}
+100p{PM} | 30.2 ar Wilburton {+ ♁} lv | x600{AM}
+
+[table 14] Waco and Rotan
+at: 0.67 0.45 0.96 0.85
+date: 1946-05-12
+clock: Central
+cols: 57 35 | 36 56
+note 35 = #35 (Motor)
+note 36 = #36 (Motor)
+kind 35,36 = Motor
+kind 57,56 = Mixed (Mix.)
+. AM | ^ LEAVE] ARRIVE | PM .
+. *700 | 0 Waco {+ ♁} | 1010p .
+. f732 | 13.0 Ross | f937p .
+. f739 | 16.4 Wiggins | f930p .
+. 756 | 23.7 Aquilla | 912p .
+. 813 | 33.9 Whitney {♁} | 857p .
+. f823 | 40.0 Schmidt | f848p .
+. f833 | 45.2 Steiner {♁} | f840p .
+. 849 | 53.9 Morgan {♁} | 824p .
+. 907 | 63.4 Walnut Springs {+ ♁} | 805p .
+. 927 | 73.4 Iredell | 744p .
+. 947 | 84.6 Hico {+ ♁} | 725p .
+. f1000 | 91.9 Clairette {♁} | f709p .
+. f1010 | 97.1 Alexander {♁} | f659p .
+. 1030 | 105.9 Dublin {+ ♁} | 640p .
+. - | 109.9 Deavers | - .
+. f1045 | 114.1 Comyn | f623p .
+. 1055 | 119.1 De Leon {+ ♁} | 615p .
+. f1110 | 124.6 Rucker | f557p .
+. 1120 | 130.0 Gorman {+ ♁} | 548p .
+. 1140 | 140.3 Carbon {♁} | 528p .
+. f1150 | 144.3 Mangum {♁} | f518p .
+. 1210p | 154.7 arr Cisco {+ ♁} lve | 500p .
+. 1210p | 154.7 lve Cisco arr | 500p .
+. - | 160.9 Rufus | - .
+. f1235p | 167.5 Pueblo | f433p .
+. 1245p | 172.7 Moran {+ ♁} | 423p .
+. f1255p | 177.4 Sedwick | f413p .
+. 115p | 188.0 Albany {+ ♁} | 353p .
+. f136p | 197.5 Acampo | f331p .
+. f144p | 203.2 Bud Matthews | f323p .
+. 202p | 212.3 Lueders {♁} | 304p .
+. 213p | 219.3 Avoca {♁} | 252p .
+Mix. 230p | 226.3 arr Stamford {+ ♁} lve | *240p Mix.
+PM PM | ^ | PM PM
+†430p . | 226.3 lve Stamford arr | . 1140p
+f510p . | 235.5 Tuxedo | . f1100p
+555p . | 246.3 Hamlin {+ ♁} | . 1015p
+f715p . | 263.0 North Roby {♁} | . f855p
+745p . | 268.6 Rotan {+ ♁} | . †830p
+PM . | ^ ARRIVE] [LEAVE | . PM
+
+[table 14a] Houston-Galveston
+at: 0.38 0.78 0.66 0.91
+clock: Central
+text: Miles from St. L.
+text: No Regular Passenger Service
+cols: - | -
+. | 1084.7 Houston | .
+. | 1090.0 Harrisburg | .
+. | 1094.8 Dumont | .
+. | 1098.5 Genoa | .
+. | 1105.9 Webster | .
+. | 1108.5 League City | .
+. | 1112.9 Dickinson | .
+. | 1120.4 La Marque | .
+. | 1122.9 Texas City Junc. | .
+. | 1133.5 Galveston | .
