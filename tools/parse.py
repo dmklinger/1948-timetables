@@ -212,6 +212,8 @@ def table(P,t,i,far):
         L=[(r,next((x for x in r['cells'] if x['c']==c),None)) if 'cells' in r else (r,None) for r in rows]; L=L[::-1] if up else L; L=twelve(L) if t['layout']!='departures' else L
         kinds=' '.join(a['text'] for a in of(c,'kind')); said=meaning(kinds); kind=next((v for k,v in KIND.items() if k in kinds.lower()),None); col_by='bus' if re.search(r'(?i)\b(bus|motor coach)\b',kinds+' '+col['head']) else 'ship' if re.search(r'(?i)\b(ship|steamer|steamship)\b',kinds) else None
         pieces=[]; cur=None; over=None; number=None if col['head']=='-' else col['head']; num=number; gap=True; last=prior=None; lasts={}; fresh=ruled=road=over_road=False; flags=[]; spare=[]
+        halves=sum('dots' in x['split'] for r,x in L if x and x['t']=='time' and x.get('split'))>=3; pair=re.match(r'([^\W_]+)/([^\W_]+)(-.*)?$',num or '') if halves else None      # '119/173-375-3': two trains side by side in one column, New York 3:20 in its left half and Boston 11:00 PM in its right half, till both come together
+        if pair: number=num=pair[1]+(pair[3] or '')
         # upwards the number of a lower train stands above its times: it is met after them
         ahead=[x['text'] for r,x in L if x and x['t']=='head'] if up else []
         if up and ahead: num=ahead.pop(0)
@@ -252,6 +254,7 @@ def table(P,t,i,far):
             if kind: q.setdefault('kind',kind)
             if info[r['line']]['zone']: q['zone']=info[r['line']]['zone']
             if way: q['by']=way
+            if halves and x.get('split') and x['split'][0]=='dots': spare.append((q,next(iter(ms),{}))); continue
             own_=next((m['days'] for m in ms if m.get('days')),None); start=cur is None
             k_=link or ('bus' if way in('bus','ship','air') else None); last=lasts.get(k_)      # the bus from Lowell to Worcester stands between Lowell and Boston, and its times say nothing of the train
             back=last is not None and (x['min']-last)%1440>900 and t['layout']!='departures'
@@ -271,7 +274,11 @@ def table(P,t,i,far):
             elif own_ and own_!=cur['days'] and cur['segs'][-1]: q['days_here']=own_
             for y in x.get('also',()): spare.append((dict(q,printed=x['raw'],time=f"{y['min']//60:02}:{y['min']%60:02}",mark=''.join(y.get('signs',[])),also=True),next((m for s in y.get('signs',[]) if (m:=means(s))),{})))      # the other half of a column split in two
             cur['segs'][-1].append(q); cur['end']=(here[0],x['min']); lasts[k_]=x['min']; cur['block']=info[r['line']]['block']
-        if spare: pieces.append(dict(number=None,by=None,firm=None,link=next((m['change'] for _,m in spare if m.get('change')),'?'),mark=None,days=next((m['days'] for _,m in spare if m.get('days')),None),segs=[[q for q,_ in spare]],back=False,dp=None))
+        if spare:
+            m_=lambda q:int(q['time'][:2])*60+int(q['time'][3:]); run,alone=[],[]
+            for z,(q,m) in enumerate(spare):      # New London 11:29 PM, Springfield 8:55 PM, New Haven 2:20 AM: Springfield is a connection of its own
+                after=next((o for o,_ in spare[z+1:]),None); (alone if halves and run and (m_(q)-m_(run[-1][0]))%1440>900 and after and (m_(after)-m_(run[-1][0]))%1440<=900 else run).append((q,m))
+            for n_,l in [(pair and pair[2],run),*((None,[a]) for a in alone)]: pieces.append(dict(number=n_,by=None,firm=None,link=next((m['change'] for _,m in l if m.get('change')),'?'),mark=None,days=next((m['days'] for _,m in l if m.get('days')),None),segs=[[q for q,_ in l]],back=False,dp=None))
         d=col.get('days'); d=None if d in(None,'-') else means(d).get('days') or SHORT.get(re.sub(r'[^a-z]','',d.lower())) or days_in(d.replace('_',' ')); names_=[(a['text'],beside_rows(rows,a.get('rows'))) for a in of(c,'name')]; numbers=len({p['number'] for p in pieces if not p['by']})
         for p in pieces:      # of the two the shorter one is the connection, whichever comes first
             if o:=p.get('waits'):
