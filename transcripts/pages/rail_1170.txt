@@ -1,0 +1,242 @@
+format: 2
+page: rail_1170
+printed: 1160
+kind: timetable
+company: Canadian Pacific Railway
+text: World's Greatest Travel System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+c = stops to leave passengers from Montreal
+f = stops on signal
+k = Saturday only
+o = stops to leave passengers
+s = stops Sunday only
+u = daily, except Friday
+x = stops to leave revenue passengers from Montreal and beyond
+y = flag stop Sunday only to take passengers
+z = arrives 3 50 p.m.
+■ = Daily, except Saturday and Sunday
+♮ = Friday only
+Ψ = Stops to take revenue passengers
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+▲ = Berthier-Berthierville Motor Bus meets Trains 349, 350, 351, 352—daily
+○ = Regular bus service between Trois Rivieres and Cap de la Madeleine
+[note] Standard—Eastern time.
+
+[table 14] Montreal and Quebec—Pool Services
+at: 0.11 0.12 0.955 0.53
+date: 1948-02-29
+clock: Eastern
+company: Canadian Pacific Railway and Canadian National Railway pool
+cols: 60 4 2 358 356 352 362 354 378 350 | 349 353 351 355 375 357 3 59 1
+note 60,4,2,3,59,1 = C. N.
+note 358,356,362,354,353,355,357 = Pool
+note 352,378,350,349,351,375 = C. P.
+name 356,355 = Viger (printed sideways down the column)
+name 354,353 = Frontenac (printed sideways down the column)
+note 378 rows St. Vincent de Paul to La Perade = To St. Gabriel. (printed sideways down the column below Lanoraie)
+note 375 rows St. Vincent de Paul to La Perade = From St. Gabriel. (printed sideways down the column below Lanoraie)
+. . . PM PM . PM AM . AM | + MONTREAL (E. T.) {♁} | . PM PM PM . AM . . .
+. . . *1155p ‡700p . k120p *945 . *740 | 0 lve Windsor Station {‖} arr | . 550p 900p 1005p . 715 . . .
+. . . 1201 706p . 126p 951 . 746 | 2.0 lve Westmount arr | . 542p 852p 957p . 707 . . .
+. . . 1207 712p PM 132p 957 AM 752 | 4.7 lve Montreal West {+} arr | PM 535p 845p 950p PM 700 . . .
+. . . . . *445p . . §900 . | lve Place Viger Station {‖} arr | 1215p . . . 1025p . . . .
+PM PM AM 1225 730p 500p 150p 1015 915 810 | 11.8 lve Park Avenue Station arr | 1158 520p 830p 935p 1010p 630 AM AM PM
+*815p *800p *1130 . . . . . . . | lve Central Station {‖} arr | . . . . . . 720 845 *640p
+---
+. . . 1233 - 506p f156p - 921 816 | 15.5 lve Bordeaux {♁} arr | 1150 - 817p - 1001p 620 . . .
+. . . - - - - - f927 - | 18.5 arr St. Martin Junction lve | - - - - o955p y610 . . .
+---
+. . . - - - - - f927 - | 18.5 lv St. Martin Junction {♁} ar | - - - - o955p y610 . . .
+. . . - - 519p - - f935 828 | 23.4 St. Vincent de Paul {♁} | 1135 - 800p - o945p f559 . . .
+. . . c100 - 528p - - 943 836 | 28.9 Terrebonne {♁} | 1125 - 753p - o935p 546 . . .
+. . . c107 - 535p - - f949 841 | 32.7 Mascouche {♁} | 1118 - 744p - o928p f537 . . .
+. . . 123 - 552p - - 1000 856 | 41.3 L'Epiphanie {♁} | 1100 - 727p - 915p 521 . . .
+. . . - - 604p - - f1012 f907 | 48.9 Lavaltrie {♁} | f1042 - f711p - o904p f507 . . .
+. . . 146 - 618p 240p 1103 1025 920 | 54.2 Lanoraie {♁} | 1030 - 700p - §855p 454 . . .
+---
+. . . 202 - 633p - - AM 932 | 62.5 Berthier (Berthierville) {one line of times} | 1016 - 646p - PM f432 . . .
+. . . c217 - 649p - - . 945 | 70.7 St. Barthelemy {♁} | 1004 - 631p - . f417 . . .
+. . . c228 - 658p - - . 954 | 76.2 Maskinonge | 954 - 622p - . f406 . . .
+. . . 237 - 708p 307p 1130 . 1003 | 80.2 Louiseville {+ ♁} | 943 Ψ403p 615p - . 357 . . .
+. . . 248 - 718p - - . 1012 | 85.8 Yamachiche | 934 - 606p - . f346 . . .
+. . . 315 915p 740p 335p 1155 . 1035 | 100.8 ar (Three Rivers) {‖ ♁ Note ○} lv | 915 340p 545p 740p . 315 . . .
+. . . 335 925p 755p 345p 1205p . 1045 | 100.8 lv Trois Rivieres {+ ‖ Note ○} ar | 905 330p 535p 730p . 250 . . .
+. . . 402 - 814p - - . 1104 | 113.5 Champlain {♁} | 844 - 514p - . f221 . . .
+. . . 416 - 824p - - . 1114 | 120.5 Batiscan {♁} | 834 - 504p - . 206 . . .
+. . . 426 - 832p f416p - . 1125 | 125.7 La Perade | 826 - 456p - . 155 . . .
+. . . f440 - 845p - - . 1138 | 132.9 Grondines | 814 - 444p - . f140 . . .
+. . . 447 - 850p - - . 1144 | 136.0 Lachevrotiere | 809 - 439p - . 133 . . .
+. . . 504 - 903p f442p x1252p . 1159 | 143.5 Portneuf {♁} | 758 - 428p - . 116 . . .
+. . . f514 - 912p - - . 1209p | 148.1 St. Basile | 750 - 420p - . 105 . . .
+. . . 526 - 921p f459p x107p . 1219p | 152.8 Pont Rouge | 741 - 411p - . 1255 . . .
+. . . f605 - f953p - - . f1253p | 170.9 Lorette {♁} | 713 - 343p - . - . . .
+---
+1154p . 405p . . . . . . . | arr Charny lve | . . . . . . . . *140p
+. . . . . . . . . . | | . . . . . . . . Motor
+. . . . . . . . . . | lve Charny arr | . . . . . . . . †105p
+. . . . . . . . . . | arr Quebec (Palais Sta.) {‖} lve | . . . . . . . . †1230p
+---
+1215 1135p 425p . . . . . . . | arr Levis (Station) lve | . . . . . . *250 *430 *120p
+Ferry Ferry Ferry . . . . . . . | lve Levis (Wharf) arr | . . . . . . Ferry Ferry Ferry
+1250 1220 450p . . . . . . . | arr Quebec (Wharf) lve | . . . . . . *200 *400 *100p
+---
+AM AM PM 625 1100p 1010p 540p 145p . 110p | 178.3 Quebec (Palais Sta.) {+ ‖ ♁} | *700 *200p *330p *600p . *1155p AM AM PM
+. . . AM PM PM PM PM . PM | ^ ARRIVE] [LEAVE | AM PM PM PM . PM . . .
+[note] For Equipment of Trains, see pages 1155-1156.
+[note] Table 14, beside Berthier (Berthierville): See Note ▲. The mile column prints 62.5 and 64.6.
+
+[table 15] Montreal and Drummondville
+at: 0.11 0.53 0.50 0.64
+date: 1948-02-29
+clock: Eastern
+cols: 42-269 40-253 204-265 202-251 | 254-39 250 252-203 268-205
+kind 253,265,254 = mixed
+note 253 rows Montreal to Drummondville = the number is printed 40-M253
+note 265 = printed 204-M265
+PM . . AM | lv Montreal {+ ‖} ar | . . PM PM
+§740p ■315p k140p †850 | 0 Windsor Station | 1135 . 635p 955p
+933p 510p 333p 1041 | 69.5 arr Foster lve | 934 PM 441p 800p
+---
+§940p ■540p k339p †1105 | 69.5 lve Foster arr | 910 325p 415p 728p
+955p 557p z520p 1120 | 73.9 Waterloo | 858 315p 404p 715p
+1033p 650p 613p 1158 | 93.2 Roxton Falls | 758 231p 316p 618p
+1045p 710p 633p 1210p | 99.0 Actonvale | 743 219p 302p 606p
+1120p 815p 735p 1245p | 116.1 Drummondville | †700 k145p ■225p §530p
+PM PM PM PM | ^ ARRIVE] [LEAVE | AM PM PM PM
+[note] Additional Mixed Trains—Leave Foster for Waterloo k1 47, ■2 34 p.m. Leave Waterloo for Foster k2 00, ■4 50 p.m.
+
+[table said] Foster-Waterloo
+from: note
+cols: - - - -
+k147p ■234p . . | lv Foster
+. . k200p ■450p | lv Waterloo
+kind #1,#2,#3,#4 = mixed
+
+[table 16] Montreal, Brome and Sutton (via Foster)
+at: 0.11 0.64 0.50 0.755
+date: 1948-02-29
+clock: Eastern
+cols: 40-268 40-252 204-250 202-254 | 251-39 261-215 255-203 269-205
+kind 254,261-215,255-203 = mixed
+note 202-254 = printed 202-M254
+note 261-215,255-203 = printed M 261-215 and M 255-203
+PM PM PM . | lv Montreal {+ ‖} ar | AM . . PM
+§315p ■315p k140p †850 | 0 Windsor Station | 1135 425p 635p 955p
+510p 510p 333p 1041 | 69.5 arr Foster lve | 934 234p 441p 800p
+---
+§728p ■530p k345p †1100 | 69.5 lve Foster arr | 901 147p 225p 756p
+740p 543p 357p 1130 | 74.8 Knowlton | 845 133p 210p §745p
+PM 553p 406p 1140 | 78.1 Brome | 835 121p 155p PM
+. 605p 415p 1150 | 81.7 Enlaugra | 825 110p 140p .
+. 615p 425p 1205p | 84.9 Sutton | †815 k100p ■130p .
+. PM PM PM | ^ ARRIVE] [LEAVE | AM PM PM .
+
+[table 17] Montreal, St. Guillaume and Stanbridge
+at: 0.11 0.755 0.41 0.89
+date: 1948-02-29
+clock: Eastern
+cols: 263 271 262 | 262@2 263@2
+kind 262,263@2 = mixed
+PM PM . | lve Montreal {+ ‖} arr | AM .
+■315p k140p †920 | Windsor Station | 1135 635p
+---
+■535p k330p . | 0 lve Farnham {+} arr | 910 .
+548p 343p . | 5.6 Canrobert | 856 .
+601p 356p . | 11.5 Abbotsford | 841 .
+611p 406p . | 16.4 St. Pie | 830 .
+626p 421p . | 24.7 St. Hyacinthe {+} | 815 .
+631p 426p . | 26.4 Ste. Rosalie Junc. | 810 .
+f634p f429p . | 27.3 Ste. Rosalie | f806 .
+644p 439p . | 33.0 St. Simon | 754 .
+653p 448p . | 38.1 St. Hugues | 743 .
+f700p f455p . | 40.9 Cavignac | f735 .
+715p 510p . | 46.7 ar St. Guillaume lv | †715 .
+---
+PM PM †1055 | 0 lve Farnham arr | AM 300p
+. . f1122 | 9.1 Mystic | . f215p
+. . 1155 | 13.8 Stanbridge | . ■100p
+. . AM | ^ ARRIVE] [LEAVE | . PM
+[note] Additional Mixed Train—Leaves Stanbridge for Montreal (Windsor Station) k12 30 p.m.
+
+[table said] Stanbridge-Montreal
+from: note
+cols: -
+k1230p | lv Stanbridge
+kind #1 = mixed
+
+[table 18] Trois Rivieres, Shawinigan Falls-Grand Mere
+at: 0.50 0.565 0.955 0.65
+date: 1948-02-29
+clock: Eastern
+cols: 387 385 383 381 379 | 380 382 384 386 388
+kind 385,383,379,386,388 = mixed
+PM . . PM . | ~ | AM PM PM . .
+‡930p k800p *355p *1220p †530 | 0 lv Three Rivers; Trois Rivieres {+ ♁, one line of times} ar | 855 320p 720p 1115p 1225
+f951p f825p f420p f1241p f558 | 9.8 Marchand | f829 f254p f654p f1047p f1157p
+f957p f833p f428p f1247p f607 | 13.0 La Gabelle | f822 f247p f647p f1039p f1149p
+f1001p f838p f433p f1251p f613 | 14.5 Les Gres | f818 f243p f643p f1035p f1145p
+f1006p f844p f439p f1256p f620 | 16.7 Labissonniere | f813 f238p f638p f1029p f1139p
+1020p 856p 451p 110p 634 | 21.1 ar Shawinigan Falls {+} lv | 800 225p 625p 1015p 1125p
+1040p 925p 520p 130p 705 | 27.4 Grand Mere {+} | †745 *210p *610p k1000p ‡1110p
+PM PM PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM PM PM
+
+[table 19] Lanoraie and St. Gabriel
+at: 0.50 0.65 0.955 0.73
+date: 1948-02-29
+clock: Eastern
+cols: 309 307 305 378 | 304 306 308 375
+PM PM AM AM | ^ LVE.] (E. T.) [ARR. | AM PM PM PM
+†710p k250p †1115 §1030 | 0 Lanoraie {♁} | 1015 220p 610p 855p
+725p 305p 1130 1045 | 6.3 Joliette {+} | 1000 205p 555p 840p
+f742p f322p f1147 1101 | 11.5 Lourdes | f941 f146p f536p 821p
+755p 335p 1159 1112 | 16.7 St. Felix | 929 134p 524p 809p
+820p 400p 1225p 1135 | 27.6 St. Gabriel | †905 k110p †500p §745p
+PM PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM PM
+
+[note] Table 21—Trains leave Montreal (Place Viger) §8 15 a.m., k1 10, ■6 15 p.m. for Ste. Therese, Lepage, Bruchesi, arrive St. Lin (36.8 miles) 9 35 a.m., 2 35, 7 40 p.m. Returning, leave St. Lin for Montreal †6 00 a.m., §6 50 p.m.
+
+[table said] Montreal-St. Lin (21)
+from: note
+cols: - - - - -
+§815 k110p ■615p . . | 0 lv Montreal (Place Viger)
+935 235p 740p . . | 36.8 ar St. Lin
+. . . †600 §650p | 36.8 lv St. Lin
+. . . . . | 0 ar Montreal
+
+[table 20] Montreal and Mont Laurier
+at: 0.41 0.73 0.955 0.89
+date: 1948-02-29
+clock: Eastern
+cols: 463 465 455 457 445 453 441 439 | 464 466 452 454 460 456
+. . PM . . AM AM . | lv Montreal {+ ‖} ar | . . . PM PM .
+PM PM k705p PM PM †855 §820 AM | Windsor Station {‖} | AM AM PM 700p 1025p PM
+u1130p ♮830p . ■520p k200p . . §800 | 0 Place Viger {‖} | 835 935 200p . . 1115p
+1212 912p 800p 605p 245p 951 915 847 | 19.9 Ste. Therese | 747 847 112p 555p 920p 1025p
+1236 936p 830p 637p 318p 1023 945 915 | 33.2 St. Jerome {+} | 722 822 1245p 529p - 958p
+1257 957p 851p 701p 340p 1043 1006 936 | 41.8 Shawbridge | 702 802 1225p 510p - 937p
+107 1007p 901p 712p 350p 1053 1016 946 | 46.0 Piedmont | 653 753 1215p 500p - 927p
+129 1029p 923p 735p 412p 1115 1038 1008 | 53.6 Ste. Marguerite | 637 737 1157 444p - 908p
+200 1100p 1005p 820p 500p 1205p 1110 1050 | 63.7 Ste. Agathe {‖} | †615 §715 1130 420p 755p 840p
+AM PM 1038p 852p 533p 1238p AM 1123 | 76.9 St. Faustin | AM AM 1046 338p 713p 751p
+. . 1058p 911p 553p 1258p . 1143 | 85.0 St. Jovite | . . 1026 320p 655p 730p
+. . 1111p 924p 606p 111p . 1157 | 90.6 Mont Tremblant | . . 1012 307p 642p 717p
+. . 1130p 943p 625p 130p . 1215p | 100.1 Labelle | . . 955 †250p 625p §700p
+. . PM 1032p 713p PM . 103p | 123.6 Nominingue | . . 907 PM 537p PM
+. . . 1145p 825p . . 215p | 158.1 Mont Laurier | . . †800 . §430p .
+. . . PM PM . . PM | ^ ARRIVE] [LEAVE | . . AM . PM .
+[note] Additional Sunday Train—No. 462—Leaves Ste. Agathe 5 30 p.m., arrives Montreal (Windsor Station) 8 10 p.m.
+
+[table said] Ste. Agathe-Montreal (No. 462)
+from: note
+cols: 462
+§530p | lv Ste. Agathe
+810p | ar Montreal (Windsor Station)

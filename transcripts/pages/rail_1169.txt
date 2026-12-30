@@ -1,0 +1,310 @@
+format: 2
+page: rail_1169
+printed: 1159
+kind: timetable
+company: Canadian Pacific Railway
+text: World's Greatest Travel System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+b = stops to leave revenue passengers from east of Saint John
+d = stops to leave passengers
+e = stops to take revenue passengers for points beyond Bangor
+f = stops on signal
+h = stops to leave revenue passengers from points beyond McAdam
+k = Saturday only
+o = stops on signal to take revenue passengers for Concord and south and to leave from Newport and beyond
+s = stops Sunday only
+x = daily, except Saturday and Sunday
+z = Monday and Thursday
+● = On Sunday leaves Brownville Junction 4 45 a.m., Mattawamkeag 5 45 a.m., arrives Vanceboro 7 15 a.m., McAdam 8 40 a.m., Saint John 11 00 a.m., leaves Saint John 11 10 a.m., arrives Moncton 1 50 p.m.
+□ = Arrives 4 30 p.m.
+■ = Stops to take revenue passengers for west of McAdam
+# = Stops on signal Saturday only to take revenue passengers for Montreal
+♮ = Stops to leave revenue passengers from Montreal
+: = Stops on signal to receive revenue passengers for Montreal
+Ψ = Motor train
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+
+[table 2] Saint John, N.B., Vanceboro and Boston
+at: 0.11 0.125 0.63 0.33
+date: 1948-02-29
+clock: Atlantic; Eastern at Bangor, Portland and Boston
+cols: 113 39 103 105 41 101 | 40 106 104 42 114 110 102
+PM PM PM PM PM AM | ^ (Atlantic time.) | AM AM AM AM PM . PM
+†830p †800p §545p †545p †500p †700 | 0 lv Saint John {+ ‖ ♁} ar | 645 840 1100 1145 1220p . 1030p
+- f810p f553p 555p 510p 709 | 2.2 Fairville {♁} | f635 830 1050 1135 1210p . 1020p
+e850p b820p ■604p f617p f522p f719 | 9.9 Grand Bay {♁} | f619 807 h1036 h1121 h1156 . f1004p
+e857p b826p ■610p 632p f530p 728 | 14.0 Westfield Beach {♁} | - 751 h1029 h1113 h1148 . f954p
+- b840p - 651p - 745 | 23.8 Welsford {♁} | - 727 - - h1134 . 940p
+- - - f700p - f753 | 28.2 Clarendon | - f720 - - - . f932p
+- - - 715p - 808 | 36.9 Hoyt {♁} | - 706 - - h1116 . 913p
+945p 908p 654p 730p 612p 819 | 44.4 ar Fredericton Jn. {♁} lv | 530 652 947 1030 1105 PM 855p
+---
+. †925p . PM †625p †835 | 44.4 lv Fredericton Jn. ar | . 647 . 1015 . 540p 830p
+. f939p . . f639p f849 | 52.6 Rusagonis | . f633 . f958 . f523p f813p
+. f952p . . - f902 | 61.2 Glasier | . f620 . f945 . - f800p
+. 1005p . . 705p 915 | 66.6 ar Fredericton {+ ♁} lv | . †610 . †930 . †500p †745p
+---
+- f955p 727p . 657p 908 | 65.1 Harvey | - AM 918 956 1030 PM 814p
+1055p 1025p 800p . 730p 950 | 84.4 ar McAdam {+ ♁} lv | 430 . 850 925 1000 . †730p
+†1140p 1100p 823p . 810p AM | 90.3 ar Vanceboro {+ ♁} lv | †405 . §825 †845 †915 . PM
+---
+¶200 PM PM . PM . | 204.0 Bangor (Me. C.) (E.T.) | AM . AM AM †435 . .
+¶550 . . . . . | 339.4 Portland (Me. C.) | . . . . †1205 . .
+¶845 . . . . . | 454.1 Boston (B. & M.) | . . . . ‡930p . .
+AM . . . . . | ^ ARRIVE] (E.T.) [LEAVE | . . . . PM . .
+[note] Additional Train—Leaves Fredericton Junction †11 15 a.m. for Fredericton.
+
+[table said] Fredericton Junction-Fredericton
+from: note
+cols: -
+†1115 | lv Fredericton Junction
+. | ar Fredericton
+
+[table 3] Vanceboro and Edmundston
+at: 0.63 0.125 0.945 0.325
+date: 1948-02-29
+clock: Atlantic
+cols: 151 153 | 152 154
+PM AM | ^ (Atlantic time.) | AM PM
+†755p †1030 | 0 lv McAdam {+ ‖ ♁} ar | 855 645p
+839p 1112 | 22.5 Canterbury {♁} | 812 600p
+913p 1147 | 40.4 Debec Junction | 736 522p
+935p 1210p | 51.1 ar Woodstock {+ ♁} lv | †715 500p
+PM 1240p | 51.1 lv Woodstock {‖} ar | AM 450p
+. f1246p | 53.5 Upper Woodstock | . f441p
+. 1251p | 55.3 Newburg {♁} | . 437p
+. 112p | 64.1 Hartland {+ ♁} | . 420p
+. 135p | 74.9 Florenceville {♁} | . 359p
+. 218p | 93.0 Kilburn | . 322p
+. 236p | 100.2 Perth Junction {♁} | . 309p
+. 244p | 101.5 Andover {♁} | . 303p
+. 305p | 105.8 Aroostook {♁} | . 255p
+. 427p | 137.1 St. Leonard {♁} | . 128p
+. 530p | 161.9 Edmundston {♁} | . †1230p
+. PM | ^ ARRIVE] [LEAVE | . PM
+---
+= Freight Service only.
+. . | 105.8 Aroostook | . .
+. . | 113.3 Fort Fairfield | . .
+. . | 125.3 Caribou | . .
+. . | 139.8 Presque Isle | . .
+[note] (printed sideways beside the table) Additional Motor Train—Leaves Woodstock †4 25 p.m. for Newburg. Returning leaves Newburg †11 53 a.m.
+
+[table said] Woodstock-Newburg
+from: note
+cols: - -
+†425p . | lv Woodstock
+. †1153 | lv Newburg
+kind #1,#2 = Motor train
+
+[table 4] Halifax, Saint John, N.B., and Montreal
+at: 0.11 0.335 0.61 0.59
+date: 1948-02-29
+clock: Atlantic; Eastern from Vanceboro west
+cols: 205 257 49 19 39 103 41 | 204 40 42-104 118 256
+kind 257,118,256 = mixed
+note 103,41 rows Brownville Jn. (lv) to Montreal = printed as one column for both numbers
+. . . . AM . AM | ^ (Atlantic time.) | . PM . . .
+. . PM AM †800 . ‡815 | 0 lv Halifax (Can. Nat.) ar | . †600p *1030p . .
+. . *430p †1020 †245p . †405 | 188.7 lv Moncton » ar | . †1005 ●335p . .
+. . 715p 120p †535p . †840 | 278.1 ar Saint John » lv | . †700 ●1250p . .
+---
+. . PM PM AM . . | ^ (Atlantic time.) | . PM PM . .
+. . . . †745 . . | lv Halifax (D. A.) ar | . †615p . . .
+. . . . †345p . . | lv Digby (C.P.S.S.) ar | . †1045 . . .
+. . . . †630p PM . | ar Saint John » lv | . †745 AM . .
+---
+. . . . †800p §545p †500p | 0 lv Saint John {‖} (A.T.) ar | . †645 ●1145 . .
+. . . . 1045p 810p 755p | 84.4 lv McAdam {+ ‖} (A.T.) ar | . 420 ●900 . .
+. . . . 1010p 730p 720p | 90.3 Vanceboro {+ ♁} (E.T.) | . 405 ●735 . .
+. . . [M117] †1140p 905p 905p | 146.4 Mattawamkeag {♁} | . 139 ●550 . .
+. . . AM ¶100 §1010p †1010p | 189.5 ar Brownville Jn. lv | . 1240 ●445 PM .
+. . . †1000 110 *1020p *1020p | 189.5 lv Brownville Jn. ar | . †1230 *435 315p .
+. . . 1201p 220 1134p 1134p | 222.9 Greenville {+ ♁} | . ‡1134p 345 1240p .
+. . . 200p 330 1243 1243 | 263.1 Jackman {♁} | . 1038p 247 1050 .
+. PM . 450p ¶515 225 225 | 306.6 ar Megantic {+ ♁} lv | PM 915p 120 †800 AM
+. †320p . . *530 240 240 | 306.6 lv Megantic ar | 725p 855p 110 . 1145
+. 510p [203] [215] 706 - - | 354.0 Cookshire {♁} | 544p 726p 1140p [202] 934
+PM 602p PM PM 750 435 435 | 372.0 Lennoxville {+} | 459p 643p 1058p AM 840
+§700p 610p x330p k130p 815 455 455 | 375.1 Sherbrooke {+ ‖ ♁} | 450p 635p 1050p 1155 †830
+727p PM 400p 158p 847 521 521 | 393.4 Magog {♁} | 415p 552p 1004p 1123 AM
+800p . 441p 234p 934 554 554 | 412.2 Foster {♁} | 338p 516p 933p 1046 .
+843p . 525p 314p 1025 632 632 | 438.5 Farnham {+ ♁} | 252p 423p 845p 957 .
+903p . 542p 333p 1046 655 655 | 452.2 St. Johns {+ ♁} | 228p 401p 828p 938 .
+955p . 635p 425p *1135 *755 *755 | 481.7 Montreal {+ ‖ ♁} | k140p ‡315p *740p *850 .
+PM . PM PM AM AM AM | ^ ARR.] Windsor Sta. [LVE. | PM PM PM AM .
+[note] MISPRINT? Table 4, No. 41 at Halifax: printed ‡8 15 light under AM; surely 8 15 p.m., as it is at Moncton 4 05 a.m. and Saint John 8 40 a.m.
+
+[table 5] Debec Junction and Houlton
+at: 0.61 0.335 0.945 0.405
+date: 1948-02-29
+clock: Atlantic
+cols: 173 171 | 172 174
+kind 173,171,172,174 = mixed
+~ | ^ LEAVE] (A. T.) [ARRIVE | ~
+†525p †1155 | 0 Debec Junction {♁} | 1110 455p
+f530p f1201p | 1.9 Elmwood | f1105 f450p
+f535p f1205p | 3.5 Green Road | f1100 f445p
+550p 1220p | 8.0 Houlton | †1045 †430p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 6] Norton and Chipman
+at: 0.61 0.405 0.90 0.46
+date: 1948-02-29
+clock: Atlantic
+cols: 159 | 160
+kind 159,160 = mixed
+†830 | 0 lv Norton ar | 340p
+943 | 20.2 Cody | 223p
+1120 | 44.6 Chipman | †110p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 7] Chipman, Otis and Woodstock
+at: 0.61 0.46 0.90 0.59
+date: 1948-02-29
+clock: Atlantic
+cols: 155 | 156
+kind 155,156 = Motor train
+Ψ{AM} | ^ (Atlantic time.) | Ψ{PM}
+†730 | 0 lv Chipman ar | 900p
+757 | 12.6 Minto | 833p
+900 | 45.7 South Devon | 725p
+930 | 46.9 North Devon | 720p
+1057 | 82.7 ar Southampton lv | 532p
+---
+<< Fht. Service only.
+. | 0 lv Southampton ar | .
+. | 12.5 ar Otis lv | .
+>>
+---
+1105 | 84.1 Millville | 529p
+1153 | 104.7 Newburg | 437p
+1205p | 108.9 Woodstock {+ ♁} | †425p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[note] 3a—Leaves Perth Junction M†3 20 p.m., arrives Plaster Rock (27.5 miles) 5 30 p.m. Leaves Plaster Rock M†11 15 a.m., arrives Perth Junction 1 30 p.m.
+
+[table said] Perth Junction-Plaster Rock (3a)
+from: note
+cols: - -
+†320p . | 0 lv Perth Junction
+530p . | 27.5 ar Plaster Rock
+. †1115 | 27.5 lv Plaster Rock
+. 130p | 0 ar Perth Junction
+kind #1,#2 = mixed
+
+[table 8] McAdam, St. Stephen and St. Andrews
+at: 0.535 0.59 0.945 0.70
+date: 1948-02-29
+clock: Atlantic
+cols: 154 152-164 | 153 151 163
+kind 152-164,163 = mixed
+PM . | ^ LEAVE] (A. T.) [ARRIVE | AM PM .
+†800p †1035 | 0 McAdam {+ ‖ ♁} | 910 650p 710p
+829p 1104 | 14.8 ar Watt {♁} lv | 841 621p 641p
+f838p f1112 | 19.2 Honeydale | f830 f610p .
+f850p f1124 | 25.2 Moore's Mills | f818 f558p .
+f857p f1131 | 28.6 Maxwell | f811 f551p .
+910p 1145 | 33.9 ar St. Stephen {+ ♁} lv | †800 †540p .
+---
+PM 1108 | 14.8 lv Watt ar | AM PM 637p
+. f1115 | 18.1 Dumbarton | . . f625p
+. 1225p | 42.3 St. Andrews {+ ♁} | . . †515p
+. PM | ^ ARRIVE] [LEAVE | . . PM
+
+[table 9] West Saint John and Bonny River
+at: 0.535 0.70 0.945 0.775
+date: 1948-02-29
+clock: Atlantic
+cols: 115 | 116
+kind 115,116 = mixed
+†830{AM} | 0 lv West Saint John {♁} (A.T.) ar | 345p{PM}
+936{»} | 16.9 Musquash {♁} | 245p{»}
+f1000{»} | 24.5 Lepreaux {♁} | f223p{»}
+1150{AM} | 47.8 St. George {♁} | 101p{»}
+1220p{PM} | 53.5 ar Bonny River {♁} lv | †1225p{PM}
+
+[table 11] Montreal, Newport, Wells River and Boston
+at: 0.11 0.59 0.54 0.885
+date: 1948-02-29
+clock: Eastern
+cols: 210 214 770 212 | 209 769 213 211
+kind 770,769 = mixed
+PM PM . AM | ^ LV.] (Windsor Sta.) (E.T.) [AR. | AM . AM PM
+*840p †530p . *920 | 0 Montreal {+ ‖ ♁} | 830 . 1120 755p
+846p 536p . 926 | 2.0 Westmount {♁} | 822 . 1112 747p
+852p 545p . 932 | 4.7 Montreal West {+ ♁} | d815 . 1105 740p
+921p 630p . 1022 | 29.5 St. Johns {+ ♁} | 736 . 1020 650p
+938p 705p . 1043 | 43.2 Farnham {+ ♁} | 716 . 945 625p
+958p 739p . 1103 | 56.4 Cowansville {♁} | 656 . 913 603p
+- 801p . - | 65.7 Enlaugra | #640 . 842 :546p
+1021p 814p . 1125 | 68.9 Sutton, Que. {♁} | 633 . 832 541p
+- 824p . ♮1133 | 74.4 Abercorn {♁} | - . 819 :528p
+1033p 830p . 1137 | 76.9 Richford {+ ♁} | 617 . 812 524p
+- 849p . - | 85.0 Glenton | - . 750 :510p
+- 857p . 1158 | 91.1 Highwater | - . 739 501p
+f1058p 910p PM 1203p | 93.6 North Troy {♁} | 552 AM 731 456p
+1150p 940p *200p 1245p | 107.9 Newport {+ ♁} | 525 650 †700 430p
+1208 PM 227p 102p | 116.9 Orleans {♁} | 454 610 AM 357p
+1220 . 250p 114p | 122.1 Barton {♁} | 444 548 . 347p
+- . f350p o137p | 135.0 West Burke {♁} | - 510 . 322p
+104 . 410p 154p | 142.7 Lyndonville {+ ♁} | 354 450 . 302p
+130 . □445p 215p | 151.4 St. Johnsbury {+ ♁} | 338 415 . *246p
+---
+. . . †710p | 282.7 ar Portland (Me. C.) lv | . . . †800
+. . . †1013p | 307.4 ar Kennebunk (B.&M.) lv | . . . †544
+---
+- . f452p - | 154.4 Passumpsic {♁} | - f353 . -
+- . f459p o228p | 158.3 Inwood | - f340 . f228p
+- . 515p o234p | 161.0 Barnet {♁} | f308 333 . f219p
+- . f527p o239p | 163.7 McIndoes {♁} | - f320 . f214p
+210 . 600p 254p | 171.6 arr Wells River {♁} lve | *250 300 . -
+AM . 630p 258p | 171.9 arr Woodsville lve | AM *245 . *200p
+---
+320 . PM PM | White River Jn. (B. & M.) | 130 AM . PM
+805 . . 745p | 338.8 Boston (B. & M.) {‖ ditto} | *845p . . *900
+AM . . PM | ^ ARRIVE] [LEAVE | PM . . AM
+
+[table 12] Eastray and Kingsbury
+at: 0.535 0.775 0.72 0.885
+date: 1948-02-29
+clock: Eastern
+cols: 275 | 276
+kind 275,276 = mixed
+~ | ^ LV.] (E. T.) [AR. | ~
+z920 | 0 Eastray | 355p
+930 | 1.4 Eastman | 345p
+f945 | 5.5 Kartoum | f255p
+f1005 | 9.5 North Stukely | f240p
+1015 | 10.9 Lawrenceville | 225p
+1040 | 15.3 Valcourt | 155p
+1100 | 18.8 Racine | f125p
+f1120 | 21.6 Flodden | f110p
+1145 | 27.9 Kingsbury | z1245p
+AM | ^ ARR.] [LVE. | PM
+
+[table 13] Trois Rivieres-Grandes Piles
+at: 0.72 0.775 0.945 0.885
+date: 1948-02-29
+clock: Eastern
+cols: 367 | 366
+kind 367,366 = mixed
+~ | ^ LEAVE] (E. T.) [ARRIVE | ~
+PM | ^ (Three Rivers) | PM
+†810p | 0 Trois Rivieres {+ ♁} | 320p
+820p | 2.6 Cap de la Madeleine | 310p
+845p | 9.3 St. Maurice | 247p
+905p | 13.8 St. Narcisse | f232p
+925p | 20.9 Lac a la Tortue {♁} | 207p
+930p | 22.9 arr Garneau {♁} lve | 200p
+1030p | 29.5 Grandes Piles {♁} | †110p
+PM | ^ ARRIVE] [LEAVE | PM

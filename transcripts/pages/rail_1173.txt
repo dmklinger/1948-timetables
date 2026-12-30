@@ -1,0 +1,341 @@
+format: 2
+page: rail_1173
+printed: 1163
+kind: timetable
+company: Canadian Pacific Railway
+text: World's Greatest Travel System
+
+[signs]
+* = Daily
+† = daily, except Sun.
+‡ = daily, except Sat.
+¶ = daily, except Mon.
+§ = Sun. only
+f = stops on signal
+h = Tues. and Fri.
+k = Sat. only
+n = stops to leave sleeping car passengers and take for Webbwood and west, and stops on flag Sun.
+r = stops to leave passengers from Webbwood and west and stops on flag Sun.
+t = Mon., Wed, Thurs. and Sat.
+x = daily, except Sat. and Sun.
+♮ = Thurs. only
+□ = Motor train
+⊙ = Motor train between Hamilton and Goderich
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+
+[table 40] Montreal, Toronto, Sudbury, Little Current, Sault Ste. Marie, Duluth, St. Paul, Minneapolis
+at: 0.11 0.125 0.365 0.53
+date: 1948-02-29
+clock: Eastern; Central from Sault Ste. Marie, Mich. west
+cols: 27-873 7 | 8 874-28
+kind 27-873,874-28 = mixed
+note 27-873 = printed 27-M873
+note 874-28 = printed M874-28
+. . | ^ LVE.] (E. T.) [ARR. | . .
+. PM | 0 Montreal {+ ‖ ♁} | AM .
+. *800p | (Windsor Sta.) | 920 .
+. 1025p | 111.4 lv Ottawa {+ ‖ ♁} ar | 650 .
+. 455 | 358.9 North Bay {+ ‖ ♁} | 1225 .
+. *650 | 437.9 Sudbury {+ ‖ ♁} | *1025p .
+. AM | ^ ARRIVE] [LEAVE | PM .
+---
+. [27] | | [28] .
+‡PM PM | ^ LEAVE] [ARRIVE | AM AM
+1125p *1125p | 0 Toronto {+ ‖ ♁} | 640 §640
+†755 755 | 259.8 arr Sudbury {‖} lve | 1015p †1015p
+---
+†845 825 | 437.9 lv Sudbury {+} ar | 945p 730p
+858 838 | 442.4 Copper Cliff {♁} | 932p 715p
+f925 n858 | 456.2 White Fish {♁} | r910p f637p
+1020 931 | 479.8 arr McKerrow {♁} lve | 832p 530p
+---
+1020 . | 0 lve McKerrow {♁} arr | . 530p
+1040 . | 1.8 Espanola | . 525p
+1245p . | 38.7 ar Little Current lv | . †315p
+---
+PM 950 | 486.1 Webbwood | 810p PM
+. 1018 | 504.3 Walford {♁} | 738p .
+. f1035 | 515.4 Cutler {♁} | f715p .
+. f1105 | 533.1 Algoma {♁} | f646p .
+. 1120 | 540.3 Blind River {♁} | 637p .
+. 1136 | 550.7 Dean Lake {♁} | 619p .
+. 1207p | 568.7 Thessalon {♁} | 551p .
+. 1245p | 589.2 Desbarats {♁} | 510p .
+. 107p | 602.3 Echo Bay {♁} | 447p .
+. 130p | 617.1 S. Ste. Marie (Ont.) {+ ♁} | 425p .
+. 205p | 621.0 S. Ste. M. (Mich.) {+ ♁} | *345p .
+. PM | ^ ARR.] (E. T.) [LVE. | PM .
+---
+= (M. St. P. & S. S. M.) (Central time.)
+. PM | ^ | AM .
+. *350p | 621.0 lv S. S. M. Mich. ar | 1145 .
+. 720p | 728.8 Manistique | 815 .
+. 331 | 985.8 ar Ladysmith lv | 1213 .
+---
+. 810 | 1101.6 arr Duluth lve | *600p .
+---
+. 735 | 1112.0 arr St. Paul lve | 820p .
+. 815 | 1122.9 Minneapolis | *735p .
+. AM | ^ ARRIVE] [LEAVE | PM .
+
+[table 41] Toronto, Orangeville and Owen Sound
+at: 0.36 0.115 0.70 0.54
+date: 1948-02-29
+clock: Eastern
+cols: 707 705 709 | 706 708 710
+PM AM AM | ^ LEAVE] (E. T.) [ARRIVE | Noon PM PM
+†600p †755 §755 | 0 Toronto {+ ‖ ♁} | 1200 915p 915p
+618p 813 813 | 4.5 West Toronto {♁} | 1145 900p 900p
+645p 845 845 | 21.2 Streetsville {♁} | 1115 830p 830p
+650p 852 - | 23.3 Meadowvale {♁} | f1110 822p -
+702p 905 900 | 28.7 Brampton {+ ♁} | 1100 808p 812p
+719p 925 916 | 38.3 Cheltenham {♁} | f1044 750p 755p
+726p 931 921 | 41.0 Inglewood {♁} | 1039 743p 750p
+743p 948 936 | 47.8 arr Cataract {♁} lve | 1025 728p 736p
+---
+. †1105 . | 47.8 lve Cataract arr | . 600p .
+. 1120 . | 52.3 Erin {♁} | . 540p .
+. 1130 . | 56.0 Hillsburg {♁} | . 525p .
+. 1158 . | 65.4 Belwood {♁} | . 455p .
+. 1225p . | 74.8 Fergus {+ ♁} | . 420p .
+. 115p . | 77.2 arr Elora {+ ♁} lve | . †330p .
+---
+†743p †948 §936 | 47.8 lve Cataract arr | 1025 728p 736p
+750p 956 943 | 50.9 Alton {♁} | 1019 722p 730p
+f755p f1002 - | 53.0 Melville {♁} | f1015 f717p -
+800p 1010 955 | 55.8 arr Orangeville {+ ‖} lve | 1010 710p 720p
+---
+. †1035 . | 55.8 lve Orangeville {♁} arr | . 615p .
+. 1055 . | 59.8 Fraxa {♁} | . 600p .
+. f1113 . | 65.8 Waldemar {♁} | . f530p .
+. 1125 . | 68.0 Grand Valley {♁} | . 520p .
+. 1154 . | 79.4 Arthur {♁} | . 440p .
+. 1250p . | 94.1 Mt. Forest {+ ♁} | . 340p .
+. 130p . | 103.9 Harriston {+ ♁} | . 250p .
+. 158p . | 112.3 Fordwich {♁} | . 222p .
+. 210p . | 116.3 Gorrie {♁} | . 210p .
+. 220p . | 118.3 Wroxeter {♁} | . 203p .
+---
+. 305p . | 129.2 arr Wingham {+ ♁} lve | . 130p .
+---
+. f330p . | 134.1 Glenannan | . f107p .
+. 350p . | 139.1 arr Teeswater {♁} lve | . †1255p .
+---
+†810p †1020 §1000 | 55.8 lve Orangeville {+ ♁} arr | 1000 700p 715p
+820p 1030 1010 | 59.8 Fraxa {♁} | 950 650p 705p
+843p 1051 1031 | 71.8 Shelburne {♁} | 928 628p 644p
+857p 1104 1044 | 79.1 Corbetton {♁} | 915 613p 632p
+905p 1112 1052 | 83.1 Dundalk {♁} | 907 606p 625p
+914p 1120 1100 | 88.1 Proton {♁} | 859 557p 617p
+918p 1125 1105 | 90.2 Saugeen {♁} | 855 552p 613p
+925p 1135 1113 | 93.5 Flesherton {♁} | 849 546p 608p
+935p 1150 1123 | 99.9 Markdale {♁} | 838 535p 559p
+f944p 1201p f1132 | 105.2 Berkeley {♁} | f828 525p 551p
+f952p 1209p - | 109.3 Holland Centre {♁} | 820 517p -
+1005p 1222p 1152 | 116.2 Chatsworth {♁} | 808 505p 535p
+1030p 1245p 1215p | 128.8 Owen Sound {+ ♁} | †745 †445p §515p
+PM PM PM | ^ ARRIVE] [LEAVE | AM PM PM
+[note] Additional Mixed Trains—Leaves Cataract †6 00 p.m., arrives Orangeville 6 30 p.m. Leaves Orangeville †10 45 a.m., arrives Cataract 11 05 a.m.
+
+[table said] Cataract-Orangeville
+from: note
+cols: - -
+†600p . | lv Cataract
+630p . | ar Orangeville
+. †1045 | lv Orangeville
+. 1105 | ar Cataract
+kind #1,#2 = mixed
+
+[table 42] Toronto, St. Thomas and Port Burwell
+at: 0.70 0.13 0.96 0.51
+date: 1948-02-29
+clock: Eastern
+cols: 655 660-655 | 656 659
+kind 655,660-655,656,659 = mixed
+note 660-655 = printed M660-M655
+. . | ^ LVE.] (E. T.) [ARR. | PM PM
+AM †830 | 0 Toronto {+ ‖} | 940p 940p
+†1000 1120 | 87.8 lv Woodstock {+ ♁} ar | 500p 545p
+f1010 1131 | 92.0 Beachville {♁} | f445p 534p
+1025 1143 | 96.7 ar Ingersoll {+ ♁} lv | 430p 520p
+---
+AM †1155 | 96.7 lve Ingersoll arr | 430p .
+. f1210p | 101.9 Putnam | f355p .
+. f1225p | 106.6 Harrietsville | f340p .
+. 1250p | 112.6 Belmont | 315p .
+. 110p | 121.4 ar St. Thomas {+ ♁} lv | †240p .
+---
+. †1150 | 96.7 lve Ingersoll arr | PM 515p
+. f1205p | 101.2 Salford | . f500p
+. 1213p | 104.4 Mount Elgin {♁} | . 445p
+. f1226p | 109.0 Ostrander | . f430p
+. 100p | 112.1 Tillsonburg {+ ♁} | . 415p
+. f123p | 118.8 Eden | . f335p
+. 135p | 122.5 Straffordville {♁} | . 325p
+. f144p | 125.4 Kinglake | . f315p
+. 153p | 128.2 Vienna {♁} | . 305p
+. 200p | 130.3 Port Burwell {♁} | . †255p
+. PM | ^ ARRIVE] [LEAVE | . PM
+
+[table 42a] Mattawa and Angliers
+at: 0.70 0.51 0.96 0.72
+date: 1948-02-29
+clock: Eastern
+cols: 49 | 50
+AM | ^ LVE.] (E. T.) [ARR. | PM
+†810 | 0 Mattawa {♁} | 905p
+813 | 0.5 Town Hall | 900p
+f909 | 24.6 Crest | f804p
+945 | 37.9 Timiskaming {♁} | 731p
+1005 | 44.1 ar Gendreau {♁} lv | 708p
+---
+1008 | 45.4 arr Kipawa {♁} lve | 702p
+1008 | 45.4 lve Kipawa arr | 702p
+---
+1015 | 44.1 lve Gendreau arr | 655p
+f1122 | 74.0 Shehyn {♁} | f545p
+1148 | 85.3 Fabre {♁} | 523p
+1208p | 94.1 Gaboury {♁} | 500p
+1235p | 101.8 Ville Marie {♁} | 440p
+1255p | 94.1 Gaboury | 412p
+103p | 97.1 Lorrainville {♁} | 406p
+140p | 113.3 Angliers {♁} | †330p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 41a] Toronto-Walkerton
+at: 0.11 0.54 0.36 0.65
+date: 1948-02-29
+clock: Eastern
+cols: 715 | 716
+kind 715,716 = mixed
+~ | ^ LVE.] (E. T.) [ARR. | ~
+†755 | 0 Toronto {+ ♁} | 915p
+1135 | 90.2 lve Saugeen {♁} arr | 430p
+f1155 | 95.7 Priceville {♁} | f410p
+f1207p | 100.1 Glen | f355p
+f1212p | 102.1 McWilliams | f350p
+1240p | 106.8 Durham {+ ♁} | 335p
+f100p | 113.4 Allan Park | f300p
+115p | 117.7 Hanover {♁} | 245p
+245p | 127.8 Walkerton {+ ♁} | †115p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 46a] Swift Current-Simmie
+at: 0.37 0.565 0.67 0.65
+date: 1948-02-29
+clock: Mountain
+cols: 404 | 403
+kind 404,403 = mixed
+~ | ^ (Mountain time.) | ~
+♮930{AM} | 0 lve Swift Current {+ ♁} arr | 245p{PM}
+950{»} | 7.7 Player | 220p{»}
+1015{»} | 13.1 Wyatt | 155p{»}
+1050{»} | 20.9 Duncairn | 120p{»}
+1110{»} | 25.2 Vesper | 100p{»}
+1140{AM} | 32.3 arr Simmie lve | ♮1225p{PM}
+
+[table 44] Toronto, Hamilton, Guelph and Goderich
+at: 0.11 0.655 0.67 0.845
+date: 1928-02-29
+clock: Eastern
+cols: 653 651 649 647 637 643 | 642 644 646 648 650 640 652
+. PM PM PM ⊙ . | ^ LEAVE] (E. T.) [ARRIVE | AM AM PM . . PM PM
+. †540p x330p k130p †830 . | 0 Toronto {+ ‖ ♁} | 830 1030 315p . . 940p 1020p
+. 648p 425p 225p 947 . | 39.2 arr Guelph Junc. {‖} lve | 719 936 212p . . 825p 913p
+---
+□ □ □ □ †840 □ | 0 lve Hamilton {‖} arr | □ □ □ □ □ 840p □
+PM PM PM PM 920 AM | 19.3 arr Guelph Junc. lve | AM AM PM PM PM †755p PM
+---
+†915p †650p x430p k230p †1000 †720 | 39.2 lve Guelph Junc. arr | 710 930 210p 420p 640p 755p 900p
+950p 725p 505p 305p 1032 755 | 54.4 Guelph {+ ♁} | †640 †900 †140p x350p †610p 725p †830p
+PM PM PM PM 1054 AM | 60.5 Ariss {♁} | AM AM PM PM PM 655p PM
+. . . . 1105 . | 66.5 West Montrose {♁} | . . . . . 644p .
+. . . . 1113 . | 70.4 Elmira {+ ♁} | . . . . . 636p .
+. . . . 1131 . | 79.4 Linwood {♁} | . . . . . 617p .
+. . . . 1141 . | 85.0 Millbank {♁} | . . . . . 606p .
+. . . . 1149 . | 89.2 Milverton {♁} | . . . . . 558p .
+. . . . 1204p . | 97.9 West Monkton {♁} | . . . . . 543p .
+. . . . 1225p . | 110.5 Walton {♁} | . . . . . 521p .
+. . . . 1238p . | 118.1 Blyth {♁} | . . . . . 509p .
+. . . . 1249p . | 124.0 Auburn {♁} | . . . . . 458p .
+. . . . 110p . | 134.6 Goderich {♁} | . . . . . †435p .
+. . . . PM . | ^ ARRIVE] [LEAVE | . . . . . ⊙ .
+[note] MISPRINT? Table 44 is dated February 29, 1928; surely 1948, like the other tables of the page.
+[note] Additional Motor Train—Lvs. Guelph Junction for Guelph x2 15 p.m.
+
+[table said] Guelph Junction-Guelph
+from: note
+cols: -
+x215p | lv Guelph Junction
+. | ar Guelph
+kind #1 = Motor train
+
+[table 43] St. Paul-Emerson-Winnipeg
+at: 0.67 0.545 0.96 0.69
+date: 1948-02-29
+clock: Central
+cols: 109 | 110
+note 109,110 = No.
+*800p{PM} | 0 lve St. Paul (C. T.) arr | 800{AM}
+*840p{PM} | 11 lve Minneapolis arr | 722{AM}
+*720{AM} | 399 lve Emerson {+ ♁} arr | 855p{PM}
+737{»} | 409 Dominion City {♁} | 832p{»}
+751{»} | 417 Arnaud {♁} | 815p{»}
+804{»} | 425 Dufrost {♁} | 800p{»}
+814{»} | 430 Carey {♁} | 751p{»}
+821{»} | 434 Otterburne {♁} | 744p{»}
+833{»} | 442 Niverville {♁} | 731p{»}
+f842{»} | 448 Willard | f722p{»}
+850{»} | 454 Grande Pointe | 715p{»}
+905{»} | 462 St. Boniface | 702p{»}
+915{AM} | 464 arr Winnipeg {+ ‖ ♁} lve | *655p{PM}
+
+[table 45] Woodstock and St. Marys
+at: 0.67 0.695 0.96 0.80
+date: 1948-02-29
+clock: Eastern
+cols: 681 | 682
+kind 681,682 = mixed
+note 681,682 = M No.
+~ | ^ LEAVE] (E. T.) [ARRIVE | ~
+†830{AM} | Toronto {+ ♁} | 940p{PM}
+---
+†1115{AM} | lve Woodstock {+ ♁} ar | 550p{PM}
+1140{AM} | arr Zorra {♁} lve | 535p{PM}
+---
+†1145{AM} | 0 lve Zorra {♁} arr | 505p{PM}
+1201p{PM} | 5.0 Embro {♁} | 450p{»}
+f1217p{»} | 9.2 McConkey | f427p{»}
+1228p{»} | 12.0 Lakeside {♁} | 419p{»}
+100p{PM} | 20.7 arr St. Marys {+ ♁} lve | †350p{PM}
+
+[table 45a] Sudbury-Creighton
+at: 0.67 0.81 0.96 0.855
+date: 1948-02-29
+clock: Eastern
+cols: 89 | 90
+kind 89,90 = mixed
+note 89,90 = M No.
+†1000{AM} | 0 lve Sudbury {+ ♁} (E.T.) arr | 630p{PM}
+1201p{PM} | 11.9 arr Creighton {♁} lve | †425p{PM}
+
+[table 46] Winnipeg, Gimli and Riverton
+at: 0.11 0.85 0.67 0.955
+date: 1948-02-29
+clock: Central
+cols: 237 125 115 | 238 126 116
+. . PM | ^ LVE.] (C. T.) [ARR. | . . AM
+. . †520p | 0 Winnipeg {+ ‖ ♁} | . . 930
+. . 555p | 22.9 Selkirk {+} | . . 852
+. . 606p | 30.9 Clandeboye | . . 842
+. . 612p | 35.1 Petersfield {♁} | . . 835
+. . f636p | 46.9 Ponemah | . . f814
+. . 645p | 49.0 Winnipeg Beach {♁} | . . 810
+PM PM 710p | 58.4 arr Gimli lve | AM AM †745
+h720p t720p PM | 58.4 lve Gimli {♁} arr | 730 740 AM
+805p 749p . | 70.3 Arnes | 653 710 .
+850p 820p . | 83.8 Riverton {♁} | h615 t640 .
+PM PM . | ^ ARRIVE] [LEAVE | AM AM .

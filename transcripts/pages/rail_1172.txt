@@ -1,0 +1,206 @@
+format: 2
+page: rail_1172
+printed: 1162
+kind: timetable
+company: Canadian Pacific Railway
+text: World's Greatest Travel System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Stops on signal to take revenue passengers for Toronto and beyond
+b = Stops to take for Toronto and beyond
+c = Sunday leaves 6 55 a.m.
+d = Stops on signal to take for Toronto and points west of Guelph
+f = Stops on signal
+g = Tuesday, Thursday and Saturday
+h = Stops to leave revenue passengers from Belleville and beyond
+i = Stops on signal to pick up passengers only
+j = Stops to leave passengers
+k = Saturday only
+l = Stops to leave revenue passengers from east of Smiths Falls and from Kingston, also to receive revenue passengers for Toronto
+n = Stops on signal to entrain for Montreal or beyond
+p = Regular stop week-days; flag stop on Sundays
+q = Stops to leave revenue passengers from Toronto, also receive revenue passengers for Kingston and east of Smiths Falls
+r = Daily, but on Saturday leaves Toronto 11 30 p.m., arrives Hamilton 12 25 a.m.
+s = Stops Sunday only
+t = Stops on signal to leave revenue passengers from Belleville and beyond and to take revenue passengers for Montreal
+u = Stops to leave from Toronto and beyond
+v = stops Sunday to take passengers, also to leave from London and west
+y = daily, except Saturday and Sunday
+z = Monday, Wednesday and Friday
+♮ = Stops on signal to leave revenue passengers and to take revenue passengers for Belleville and beyond
+♭ = Stops on signal Sunday to take passengers
+Ψ = Stops to entrain for Cornwall and west
+● = Does not carry local passengers from Montreal, Windsor Station, to Westmount
+□ = Stops to leave passengers from east of Smith Falls, also on Sunday to entrain for Toronto and beyond
+# = Stops daily to leave from Kingston and beyond
+◗ = No checked baggage handled on this train
+✠ = On Sunday leaves 10 50 a.m.
+: = Daily, but on Saturday leaves 9 30 p.m.
+■ = Flag stop for revenue passengers only
+▲ = On Saturday runs 2 hours earlier
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train
+
+[table 37] Montreal, Ottawa, Toronto, Hamilton, Detroit and Chicago
+at: 0.12 0.125 0.83 0.665
+date: 1948-02-29
+clock: Eastern
+cols: 85 17 21 23 33 29 15-19 597 35 5-37 | 22 34 16 24 30 20-14 36 38-6 86 598
+kind 85,86 = mixed
+note 17,21,23,33,15-19,5-37,22,34,16,24,20-14,38-6 = Pool
+note 17 = Pool Train. Via Canadian National. (printed sideways down the column)
+note 21 = Pool Train via Canadian Pacific. (printed sideways down the column)
+note 23,33 = Pool Train via Canadian Pacific. (printed sideways down the column)
+note 15-19 = Pool Train via Canadian National. (printed sideways down the column)
+note 5-37 = Pool Train via Canadian Nat. (printed sideways down the column)
+note 22,34,24 = Pool Train via Canadian Pacific. (printed sideways down the column)
+note 16,38-6 = Pool Train via Canadian National. (printed sideways down the column)
+note 20-14 = Pool Train via Canadian Nat. (printed sideways down the column)
+note 23 rows Winchester = the mark PM is printed ◗PM
+note 33,35,34,36 rows Colborne to Whitby = Via Peterboro. (printed sideways down the column)
+. . PM . . PM PM AM AM . | lve Montreal {+ ♁} arr | AM . . . Noon . PM PM . PM
+. PM *1100p . . †440p *330p §925 †915 AM | 0 Windsor Station | 745 . AM . 1200 PM 730p 1015p . 830p
+. *1100p . . . . . . . *915 | 0 Central Station | . . 730 . . *545p . . . .
+. . 1106p . . 446p ●336p 931 921 . | 2.0 Westmount {♁} | 737 . . . 1152 . 722p 1007p . 822p
+. . i1112p . . 455p i342p 937 927 . | 4.7 Montreal, West {+ ♁} | 730 . . . 1130 . 715p 1000p . 815p
+. b1138p a1132p . . 531p . 1013 944 Ψ959 | 20.4 St. Annes (Ste. Anne de Bellevue) {+ ♁} | h707 . u632 . 1101 #459p 651p . . 736p
+. . - . . 538p . 1020 950 . | 23.7 Vaudreuil (Dorion) {♁} | - . . . 1055 . 645p . . 730p
+. . - . . 609p . 1043 1019 . | 40.2 De Beaujeu {♁} | - . . . 1015 . 619p . . 705p
+. . - . . 626p . 1055 1029 . | 46.3 Dalhousie Mills {♁} | - . . . 957 . 606p . . 653p
+. . - . . 639p . f1107 1045 . | 54.0 Green Valley {♁} | - . . . 940 . 555p . . 640p
+. . - . . 725p . 1144 1125 . | 79.0 Finch {♁} | - . . . 849 . 515p . . 604p
+. . ♮1244 . . 743p . 1155 1139 . | 86.7 Chesterville {♁} | t552 . . . 833 . 456p . . 552p
+. . ♮1252 PM PM 755p . 1203p 1148 . | 92.6 Winchester {♁} | t544 AM . AM 820 . 444p . . 543p
+---
+. . . ‡1155p *1100p †725p . . . . | lve Ottawa {+ ‖ ♁} arr | . 720 . †750 835 . . . . .
+---
+. . . - - 830p . 1225p 1214p . | 107.9 lve Bedell {♁} arr | . - . - 730 . 421p . . 520p
+. . . †110 - 852p . 1243p 1234p . | 119.6 Merrickville {♁} | . f612 . - 713 . 404p . . 503p
+. . 140 125 1220 910p . 100p 1250p AM | 128.7 arr Smiths Falls {+ ‖ ♁} lve | 505 600 . 635 700 . 350p . . §450p
+---
+AM . . . . . *330p PM †920 †920 | lve Ottawa {+ ‖ ♁} arr | . . . . . †535p †535p *1000p PM PM
+---
+z1130 . 150 205 1230 935p 455p . 100p †1055 | 128.7 lve Smiths Falls arr | 455 550 . 620 650 †340p 340p 853p 400p .
+†1245p . 210 225 1250 955p . . 116p . | 140.3 Perth {+ ♁} | 430 528 . 550 †630 . 320p . 240p .
+125p . - - - 1005p . [Pool] 123p . | 144.1 Glen Tay | - - . - AM . 310p . 220p [Pool]
+310p AM *256 †312 . . . [9] . PM | 169.5 Tichborne | 342 . AM †445 . . . . 100p [10]
+---
+z1030 *305 :830p :830p . PM *647p PM . *125p | lve Kingston {+} arr | 745 . 316 †745 . *132p . 659p 515p PM
+---
+545p 422 *415 †450 . §630p 748p y550p . *240p | 221.0 Belleville {+ ♁} | 225 . 202 †318 . 1220p . 601p 910 440p
+700p . 445 520 . 647p . 610p . 300p | 231.4 Trenton {+ ♁} | 205 . . 255 . 1159 . . g800 423p
+PM . - - . 709p . 632p . - | 249.4 Colborne {♁} | - . . - . 1133 . . AM 358p
+. f520 525 600 . 727p . 655p . 342p | 263.8 Cobourg {♁} | 113 . f109 200 . 1111 . . . 336p
+. f531 f535 610 . 737p f831p 705p . 355p | 270.1 Port Hope {♁} | n102 . f1258 147 . 1100 . f513p . 321p
+. . □605 640 . 802p . 733p . 421p | 293.2 Bowmanville {♁} | 1233 . . 112 . 1029 . . . 248p
+. 614 620 655 . 815p 905p 748p . 436p | 303.1 Oshawa {+ ♁} | 1215 . 1225 †1250 . 1013 . 443p . 233p
+. . - - . 822p . 800p . 444p | 307.7 Whitby {+ ♁} | - . . - . 1002 . . . 223p
+. . - - - - . . 657p . | 327.7 Agincourt {♁} | - f1205 . - . . 957 . . .
+. . 710 740 647 [Pool_109] . . 710p . | 335.2 Leaside {♁} | 1127p 1147p . ‡1157p . . 944 . . .
+. . - 750 657 - . . 720p . | 338.5 Don {♁} | - - . - . . 936 . . .
+. 715 730 †800 710 905p 945p 855p 730p *525p | 340.5 arr Toronto {+ ‖ ♁} lve | *1110p *1130p *1130p ‡1140p . *915 †930 *400p . †135p
+---
+. *820 *820 †820 *820 §930p r1010p y930p †930p *610p | lve Toronto arr | 1015p 1015p 1015p 1015p . 905 905 310p . 1145
+. 915 915 915 915 1025p r1105p 1025p 1025p 705p | Hamilton | *920p *920p *920p ‡920p . c810 †810 ✠215p . †1050
+. AM AM AM AM . PM PM PM PM | ^ ARRIVE] [LEAVE | PM PM PM ◗PM . *AM AM *PM . AM
+
+[table 37] Montreal, Ottawa, Toronto, Hamilton, Detroit and Chicago (west of Toronto)
+at: 0.12 0.515 0.83 0.75
+date: 1948-02-29
+clock: Eastern; Central at Chicago
+cols: 707 629 21 - 705-709 635 19 37 | 22 - 632 - 630 20 - 38 708 706
+note 707 = Daily, but on Saturday leaves 9 30 p.m. (printed sideways below the column, with the sign :)
+note 19,37 = between these two columns, printed sideways: □ Stops to leave passengers from east of Smith Falls, also on Sunday to entrain for Toronto and beyond. # Stops daily to leave from Kingston and beyond. ◗ No checked baggage handled on this train. ✠ On Sunday leaves 10 50 a.m.
+note 708 rows Guelph Junc. to Detroit = ■ Flag stop for revenue passengers only. ▲ On Saturday runs 2 hours earlier. (printed sideways)
+note 706 rows Guelph Junc. to Detroit = ‖ Meals. + Coupon stations. ♁ Telegraph stations. M—Mixed train. (printed sideways)
+PM ▲ AM . . PM PM PM | ^ (Eastern time.) LEAVE] [ARRIVE | PM . PM . AM AM . PM PM Noon
+†600p †330p *830 . *755 ‡1145p *1000p *540p | 340.5 Toronto {+ ♁} | 1020p . †940p . 1030 830 . 315p 915p 1200
+608p f337p 838 . 803 1152p 1008p 548p | 342.8 Parkdale {♁} | 1010p . 930p . f1022 820 . 307p 907p 1152
+618p 342p 848 . 813 †1206 1018p 558p | 345.0 West Toronto {♁} | 1002p . 922p . 1017 812 . 300p 900p 1145
+633p - - . 830 f1221 - - | 354.7 Cooksville {♁} | - . 901p . - - . - - 1128
+643p - - . 842 f1232 - - | 361.7 Streetsville {♁} | v936p . f852p . - f748 . - *832p †1118
+PM - f928 . AM f1247 - 631p | 372.6 Milton {+ ♁} | v924p . 837p . - 731 . 223p PM AM
+. 425p p947 . . 110 - p648p | 379.7 Guelph Junc. {‖ ♁} | 913p . 825p . 936 p719 . p212p . .
+. 445p 1017 . . 155 1123p 714p | 397.7 Galt {+ ♁} | 845p . 740p . 915 656 . 147p . .
+. - p1035 . . f213 - 730p | 408.1 Ayr {♁} | ♭822p . 708p . - d639 . 125p . .
+. - f1044 . . f221 - ■738p | 414.8 Drumbo {♁} | - . 658p . - - . ■116p . .
+. 523p 1110 . . 245 1159p 805p | 428.3 Woodstock {+ ♁} | 757p . 640p . 839 613 . 100p . .
+. - f1131 . . f310 - - | 441.5 Thamesford {♁} | - . 610p . - - . ■1240p . .
+. 550p 1205p . . 345 1235 850p | 455.1 London {+ ‖ ♁} | 720p . †550p . †810 535 . 1220p . .
+. PM - . . - - - | 485.3 Glencoe {♁} | - . PM . AM - . ■1120 . .
+. . j1254p . . f445 - ■941p | 504.4 Thamesville {♁} | - . . . . - . 1056 . .
+. . 108p . . 525 142 1000p | 519.3 Chatham {+ ♁} | 555p . . . . 413 . 1033 . .
+. . 131p . . 550 - 1024p | 535.0 Tilbury {♁} | 522p . . . . - . 1003 . .
+. . - . . f610 - ■1039p | 549.3 Belle River {♁} | f504p . . . . - . ■944 . .
+. . 210p . . 635 240 1105p | 566.6 ar Windsor (E.T.) {+ ♁} lv | 440p . . . . 315 . 920 . .
+. . 220p . . 650 250 1115p | 566.6 lve Windsor (E.T.) arr | 425p . . . . 305 . 910 . .
+. . 230p . . †700 300 1125p | 569.3 Detroit (E. T.) {+ ♁} | *415p . . . . *255 . *900 . .
+. [31] PM . . AM AM PM | ^ ARRIVE] [LEAVE | PM . . . . AM . AM . .
+---
+. PM PM . . AM AM PM | (New York Central.) | PM . . . . AM . AM . .
+. *445p *240p . . *715 *315 *1159p | 569.3 lve Detroit (E.T.) arr | 330p . . . . 235 . 740 . .
+. 845p . . . . . . | Chicago (La Salle St.) (C.T.) | . . . . . . . . . .
+. PM 810p . . 1115 830 *720 | 852.8 Chicago (Cent. Sta.) (C.T.) | *930 . . . . *750p . *1130p . .
+. . PM . . AM AM AM | ^ ARRIVE] [LEAVE | AM . . . . PM . PM . .
+
+[note] For Equipment of Trains, see pages 1155-1156.
+[note] NOTE—Pool Services—Pool Trains 5, 17, 9 westbound, and 16, 14 and 10 eastbound stop at Canadian National Stations between Montreal and Toronto. Pool Trains 15 and 6, west of Dorval do likewise. They, however, depart from and arrive at Windsor Station, Montreal. Pool Trains 21, 22, 23, 24, 33 and 34 depart from and arrive at Canadian Pacific Stations.
+
+[table 38] Montreal, Ottawa and Toronto.—Via Peterboro
+at: 0.12 0.775 0.615 0.945
+date: 1948-02-29
+clock: Eastern
+cols: 33 619 35 605 601 | 620 36 606 602 34
+kind 605,606 = mixed
+note 33,34 = Pool
+. . AM . . | (Windsor Sta.) (E. T.) | . PM . . AM
+PM . †915 . . | 0 lve Montreal {+ ♁} arr | . 730p . . .
+---
+*1100p . †920 . . | lve Ottawa {+ ‖ ♁} arr | . 535p . . 720
+---
+*1230 . †100p . . | 128.7 lv Smiths Falls {+ ♁} ar | . 340p . . 550
+135 . 155p . . | 165.5 Sharbot Lake {♁} | . 230p . . 440
+l215 . 240p . . | 190.4 Kaladar | . 148p . . q400
+245 . 313p . . | 206.6 Tweed {+ ♁} | . 118p . . 330
+- PM 344p AM . | 224.5 Bonarlaw {♁} | PM 1249p PM . 255
+410 §445p 415p †745 AM | 237.8 Havelock {♁} | 1205p 1232p 630p PM 235
+455 530p 515p 1010 †710 | 262.1 Peterboro {+ ♁} | 1120 1140 †530p 850p 135
+- f556p - 1050 f731 | 276.5 Dranoel {♁} | f1055 1115 PM f823p -
+- f622p 608p AM 755 | 292.1 Burketon {♁} | f1030 1049 . 758p -
+- 637p 623p . 808 | 301.4 Myrtle {♁} | 1015 1035 . 743p -
+- 722p 657p . 848 | 325.8 arr Agincourt {♁} lve | 933 957 . 657p f1205
+647 735p 710p . 900 | 333.3 Leaside {♁} | 918 944 . 642p 1147p
+657 745p 720p . 907 | 336.6 Don {♁} | 907 936 . 635p -
+710 755p 730p . 915 | 338.6 Toronto {+ ‖ ♁} | §900 †930 . †630p *1130p
+AM PM PM . AM | ^ ARRIVE] [LEAVE | AM AM . PM PM
+
+[table 39] Toronto, Hamilton and Buffalo. Via New York Central (Toronto to Buffalo)
+at: 0.615 0.825 0.955 0.89
+date: 1948-02-29
+clock: Eastern
+cols: | 721 731 741 761 801 821 763 765
+reads: down
+| [LVE. | AM AM PM PM PM PM PM PM
+| 0 Toronto {‖ +} | *820 †930 *120p †515p *610p *930p ‡1010p k1130p
+| 39.3 Hamilton ar. | 915 1025 215p 610p 705p 1025p 1105p 1225
+| 102.1 Buffalo arr. (Cent. Term.) | 1135 AM 435p PM 915p 1240 PM AM
+| ^ | AM . PM . PM AM . .
+
+[table 39] Toronto, Hamilton and Buffalo. Via New York Central (Buffalo to Toronto)
+at: 0.615 0.89 0.955 0.945
+date: 1948-02-29
+clock: Eastern
+cols: | 712 732 752 722 792 832 762
+reads: down
+| (Central Term.) | AM AM AM . PM PM .
+| lve Buffalo | *455 †535 *840 PM *300p *550p PM
+| lve Hamilton | 655 810 1100 †215p 515p 815p *920p
+| Toronto {‖} | 800 905 1155 310p 610p 910p 1015p
+| ^ [ARR. | AM AM AM PM PM PM PM
