@@ -31,8 +31,12 @@ def group(text,P,t):
 def cities(rows):
     """the town whose stations these rows are: 'NEW YORK' heads the hotels and stations of Route 1 to Route 5. Within a brace it holds for all of it, wherever it stands; elsewhere for what follows, up to the next line across"""
     name=lambda s:(m[0].strip(' .').title() if (m:=re.match(r'(?:[A-Z][A-Za-z]+[. ]*){1,3}$',re.sub(r'(?i)\{[^}]*\}|\([^)]*\)|\broute \d+|^\W*(?:lve?|arr?)\b\.?|\b(?:lve?|arr?|arrive|leave)\b\W*$','',s).strip(' .').replace('  ',' '))) and not re.search(r'(?i)\b(arrive|leave|via|service|only|daily|line|branch|time|route|division|rail|bus)\b',s.replace('rail-auto','')) or m and 'oute' in s else None)
-    o={}; brace=[]; now=None
-    for r in rows:
+    o={}; brace=[]; now=None; soft=False
+    def over(t):      # 'LVE.] (East. time.) [ARR. + Pittsburgh', and under it '(P. & L. E. Station)', '(B. & O. Station)'
+        w=re.sub(r'\{[^}]*\}|\([^)]*\)|(?i:\b(?:leave|arrive|lve?|arr?)\b)|[^A-Za-z .]',' ',t).strip(' .'); return re.sub(r'\s+',' ',w) if re.fullmatch(r'[A-Z][a-z]+\.?(?:\s+[A-Z][a-z]+){0,2}',w) else None
+    for k,r in enumerate(rows):
+        if r['type'] in('marks','text') and not brace and (b:=next((x['stop']['name'] for x in rows[k+1:k+3] if x['type']=='stop'),'')) and re.fullmatch(r'\W*\([^()]*\)\W*',re.sub(r'\{[^}]*\}','',b)) and over(r.get('text') or '') and not name(r['text']): now=over(r['text']); soft=True; continue
+        if soft and not(r['type']=='stop' and re.match(r'\W*\(',re.sub(r'\{[^}]*\}','',r['stop']['name']))): soft=False; now=None      # only for the stations in brackets right below it
         if r['type']=='open': brace.append([None,[]])
         elif r['type']=='close' and brace:
             n,l=brace.pop(); o.update({x:n for x in l if n})

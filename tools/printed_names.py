@@ -15,17 +15,18 @@ def taken(s,large=lambda n:False,known=lambda n:False,group=None):
     def out(m):
         w=m[1].strip(' .') if not re.search(r'[A-Z]\.$',m[1].strip()) else m[1].strip()
         if CLOCK.match(m[1].strip()): o['clock']=m[1].strip()
-        elif NOTE.match(w) or re.search(r'(?i)\b(flyer|limited|special|express|table \d+|line \d+)$|^via\b|^for\b|^except|^read|^see',w): pass
+        elif NOTE.match(w) or re.search(r'(?i)\b(flyer|limited|special|express|table \d+|line \d+)$|^via\b|^for\b|^except|^read(?!(?:ing|\.)? term)|^see',w): pass
         elif re.match(r'(?i)[½¼¾\d]+\W*mi',w): return m[0]
         elif ROAD.search(w) and not re.search(r'(?i)\b(sta|station|term|terminal|depot)\b',w): o['road']=w
         else: part.append(w)
         return ' '
     t=re.sub(r'\(([^()]*)\)',out,t); t=re.sub(r'\s+',' ',t).strip(' ,;')
     if not re.search(r'(?i)\b(?:st|jn|jct|sta|term|ave?|[A-Z]|[a-z]{1,5})\.$',t): t=t.strip('.')
-    m=re.match(r"((?:[A-Z][\w.']+ ?){1,3}?)[, ]+(?:(?:Pa|N\.? ?Y|N\.? ?J|Va|Md)\W+)?(.+)$",t)
+    if re.match(r"(?i)read(?:ing|\.)? term(?:inal|'l|\.)?(?=\W|$)",t) and (group or 'Philadelphia').lower()!='reading': part.insert(0,'Reading Terminal'); t='Philadelphia'      # the station of the Reading in Philadelphia, not one in Reading
+    m=re.match(r"([A-Z][\w.']+(?: [A-Z][\w.']+){0,2}?)[, ]+(?:(?:Pa|N\.? ?Y|N\.? ?J|Va|Md)\W+)?(.+)$",t)
     while m and HALL.search(m[2]):      # 'New York Penna. Station', 'New York, 8th Avenue at W. 32d St.', 'Phila., Pa. Sta.'
         w=re.sub(r'^Phila\.?$','Philadelphia',re.sub(r'[ ,.]+(?:Pa|N\.? ?Y|N\.? ?J|Va|Md)\.?$','',m[1].strip(' ,')))
-        if large(w) and not re.fullmatch(r'(?i)(ave(nue)?|st(reet)?|pl(ace)?|sq(uare)?)\.?',m[2].strip()): part.insert(0,t[m.end(1):].strip(' ,')); t=w; break
+        if large(w.rstrip('.')) and not (w=='New York' and m[2].startswith('Central Sta')) and not re.fullmatch(r'(?i)(ave(nue)?|st(reet)?|pl(ace)?|sq(uare)?)\.?',m[2].strip()): part.insert(0,t[m.end(1):].strip(' ,.') if t[m.end(1):].count('.')<2 else t[m.end(1):].strip(' ,')); t=w.rstrip('.'); break
         k=len(m[1].split()); m=re.match(r"((?:[A-Z][\w.']+[, ]+){%d})(.+)$"%(k+1),t) if k<3 else None
     t=re.sub(r'^Phila\.?(?=$|,)','Philadelphia',t)
     if group and large(group) and t and t!=group and not known(t) and (HALL.search(t) or HALL.search(' '.join(part))): part.insert(0,t); t=group      # 42d Street Station among the rows headed NEW YORK
