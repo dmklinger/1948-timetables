@@ -1,0 +1,242 @@
+format: 2
+page: rail_0859
+printed: 849
+kind: timetable
+company: Union Pacific Railroad
+text: Branch Lines in Utah, Nevada and California
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+a = Stops only to discharge or pick up passengers.
+f = Stops on signal.
+ŧ (a slanted t) = Train connection between Salt Lake City and Lund.
+♯ = This trip is made only when there are passengers to be carried.
+■ = Local freight with combination coach-baggage car.
+♮ = Operates only on call.
+Ψ = Daily, except Sunday and holidays.
++ = Coupon stations.
+♁ = Telegraph stations.
+◆ = Note: Bus Service between Boulder City and Lake Meade discontinued.
+● = Note: Motor coach service of the Union Pacific Stage Co., shown in Tables 88, 89 and 91 is operated over public highways. Rail tickets honored on motor coaches. Check baggage through via U. P. to any destination shown in tables. Consult agent regarding points of arrival and departure at intermediate towns.
+
+[table 78] Salt Lake City and Lynndyl
+at: 0.11 0.13 0.45 0.42
+date: 1948-02-29
+clock: Mountain
+cols: 305 | 306
+■ | ^ LVE.] (Mountain time.) [ARR. | ■
+*730 | 0 Salt Lake City {+ ♁} | 145p
+f810 | 7.2 Murray | f100p
+f825 | 12.6 Sandy {♁} | f1230p
+905 | 17.1 Draper {♁} | 1215p
+f925 | 24.5 Mount | f1140
+f935 | 29.0 Cutler {♁} | f1125
+f950 | 30.5 Lehi {♁} | f1115
+f1025 | 33.5 American Fork {♁} | f1105
+f1050 | 36.5 Pleasant Grove {+ ♁} | f1050
+f1100 | 42.6 Geneva | f1025
+100p | 47.3 Provo {+ ♁} | 1015
+f110p | 52.0 Springville | f900
+120p | 55.6 Spanish Fork {+ ♁} | f847
+f127p | 58.4 Benjamin | f840
+144p | 63.2 Payson {♁} | f830
+f157p | 69.3 Santaquin | f811
+f203p | 72.0 York | f805
+f215p | 78.0 Starr | f750
+f222p | 81.6 Mona | f740
+f226p | 83.3 Burriston | f735
+300p | 89.2 Nephi {+ ♁} | 715
+f315p | 96.4 Sharp | f645
+f330p | 103.7 Juab {♁} | f620
+f345p | 110.7 Mills | f600
+f411p | 118.9 Parley | f540
+f416p | 121.0 Soma | f530
+f431p | 128.7 Leamington | f515
+f436p | 130.1 Mack | f510
+445p | 134.1 ar Lynndyl {♁} lv | *500
+
+[table 79] Delta and Fillmore
+at: 0.11 0.42 0.45 0.49
+date: 1948-03-01
+clock: Mountain
+cols: - | -
+kind #1,#2 = Bus
+Ψ700 | 0 lv Delta (M. T.) {+} ar | 1225p
+720 | 11.3 Harding | 1200
+730 | 18.5 McCornick | 1140
+750 | 25.4 Greenwood | 1120
+930 | 40.4 ar Fillmore lv | Ψ1030
+[note] Harding, right column, is printed "12 00 Noon".
+
+[table 80] Eureka, Mammoth, Silver City and Tintic
+at: 0.11 0.49 0.45 0.59
+date: 1948-03-01
+clock: Mountain
+cols: - - - | - - -
+kind #1,#2,#3,#4,#5,#6 = Bus
+PM PM AM | ^ LVE.] (Mount. time.) [ARR. | AM PM PM
+♯335p ♯1201p *240 | 0 Eureka {+ ♁} | 510 115p 500p
+345p 1211p 250 | 1.5 Mammoth {♁} | 455 100p 445p
+355p 1221p 300 | 3.1 Silver City {♁} | 445 1250p 435p
+405p 1231p 310 | 5.5 Tintic {♁} | *430 ♯1240p ♯425p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 88] East Los Angeles-Pasadena and Glendale
+at: 0.44 0.13 0.95 0.22
+date: 1948-03-01
+clock: Pacific
+text: See Note ●
+cols: ♮103 ♮101 ♮1-103 ♮137 | ♮104 ♮102 ♮1-104 138
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+PM AM . AM | ^ LEAVE] (Pacific time.) [ARRIVE | AM Noon . PM
+345p 1025 845 650 | 0 East Los Angeles {+} | 930 1200 450p 600p
+420p 1100 920 725 | 12.1 Pasadena Depot {+} | 855 1125 410p 525p
+445p 1125 945 750 | 18.6 Glendale City {+} | 830 1100 340p 455p
+455p 1135 955 800 | 19.5 Glendale Depot {+} | 820 1050 330p *445p
+PM AM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM
+
+[table 89] East Los Angeles-Long Beach, and San Pedro (Los Angeles Harbor.)
+at: 0.44 0.22 0.95 0.34
+date: 1948-03-01
+clock: Pacific
+text: See Note ●
+cols: ♮203 ♮201 ♮2-103 ♮237 | ♮204 ♮202 ♮2-104 238
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+PM AM AM AM | ^ LVE.] (Pacific time.) [ARR. | AM Noon PM PM
+345p 1025 845 650 | 0 East Los Angeles {+} | 930 1200 450p 600p
+a- a- a- a- | 4.3 Bell (Maywood) | a- a- a- a-
+a- a- a- a- | 9.8 Rancho Los Amigos | a- a- a- a-
+a- a- a- a- | 13.0 Paramount {♁} | a- a- a- a-
+435p 1115 935 740 | 23.3 ar Long Beach City {+} lv | 835 1100 350p 500p
+505p 1150 1005 815 | 33.3 ar San Pedro (Los Angeles Harbor.) {+} lv | 800 1030 320p *425p
+PM AM AM AM | ^ | AM AM PM PM
+
+[table 91] Anaheim Branch
+at: 0.44 0.35 0.95 0.44
+date: 1948-03-01
+clock: Pacific
+text: See Note ●
+cols: ♮303 ♮301 ♮3-103 ♮337 | ♮304 ♮302 ♮3-104 338
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+PM AM . AM | ^ LVE.] (Pacific time.) [ARR. | AM Noon . PM
+345p 1025 845 650 | 0 East Los Angeles {+} | 930 1200 450p 600p
+. . . . | 5.6 Pico {+} | . . . .
+405p 1045 905 710 | 7.6 Whittier {+} | 910 1140 430p 540p
+425p 1105 925 730 | 15.3 La Habra {+} | 850 1120 410p 520p
+440p 1120 940 745 | 20.3 Fullerton {+} | 835 1105 355p 505p
+450p 1130 950 755 | 23.4 Anaheim {+} | 825 1055 345p *455p
+PM AM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM
+
+[table 92] Cedar City Branch
+at: 0.44 0.48 0.95 0.59
+date: 1948-03-01
+clock: Mountain
+cols: - - - | - - -
+kind #1,#2,#3,#4,#5,#6 = Bus
+*AM . *PM | ^ (Mountain time.) | PM . AM
+ŧ910 . ŧ1120p | lv Salt Lake City ar | ŧ445p . ŧ430
+PM AM AM | ^ LEAVE] [ARRIVE | AM PM PM
+*345p *1100 *410 | 0 Lund {+} | 1040 315p 945p
+. . . | 9.4 Avon | . . .
+. . . | 21.0 Iron Springs | . . .
+. . . | 25.2 Halivah | . . .
+. . . | 30.3 Stock Yards | . . .
+445p 1200 510 | 32.5 Cedar City {+} | *940 *215p *845p
+PM Noon AM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 82] Cutler and 5 Mile Pass
+at: 0.11 0.59 0.34 0.67
+clock: Mountain
+cols: | - - -
+note #1,#2,#3 = Irregular Service.
+| 0 Cutler | . . .
+| 4.9 Clinton | . . .
+| 20.3 Fairfield | . . .
+| 23.6 5 Mile Pass | . . .
+
+[table 85] Caliente and Pioche
+at: 0.11 0.67 0.34 0.74
+cols: - | -
+. | 0 Caliente | .
+. | 14.5 Panaca | .
+. | 21.4 Delmues | .
+. | 32.7 Pioche | .
+[note] Table 85: Passenger service discontinued, but private bus line available.
+
+[table 86] Moapa and Mead Lake
+at: 0.34 0.60 0.69 0.66
+cols: - | -
+note #1,#2 = Passenger Service discontinued.
+. | 0 Moapa | .
+. | 10.2 Logandale | .
+. | 14.8 Overton | .
+. | 16.7 Mead Lake | .
+
+[table 87] Riverside and Crestmore
+at: 0.70 0.60 0.95 0.66
+cols: - | -
+note #2 = Freight Service only.
+. | 0 Riverside | .
+. | 4.2 Crestmore | .
+
+[table 93] Las Vegas-Boulder City
+at: 0.34 0.67 0.72 0.80
+date: 1948-03-01
+clock: Pacific
+text: See Note relative to side trips Las Vegas to Boulder City on page 832.
+cols: - - - - | - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+PM PM PM AM | ^ LVE.] (P. T.) [ARR. | PM PM PM PM
+*1015p *545p *130p *815 | 0 Las Vegas | 100p 415p 730p 1140p
+1036p 606p 151p 836 | 11 Henderson (Royson) | 1234p 349p 704p 1115p
+1055p 630p 215p 900 | 24 ar Boulder City {+} lv | 1215p *330p *645p *1100p
+PM PM PM 945 | ar Hoover Dam lv | *1050 PM PM PM
+---
+. . . AM | Boulder City {+ ◆} | AM . . .
+. . . . | Lake Mead {◆} | . . . .
+. . . . | ^ ARRIVE] [LEAVE | . . . .
+
+[table] Laramie-Coalmont
+at: 0.11 0.80 0.52 0.95
+date: 1940-07-01
+clock: Mountain
+company: Laramie, North Park & Western Railroad Company
+text: General Offices - Union Pacific Building, Omaha, Neb.
+cols: 1 | 2
+x = Tuesday, Thursday and Saturday only
+z = Monday Wednesday and Friday only.
+⊡ = Mixed or motor.
+⊡ | ^ (Mountain time.) | ⊡
+z800 | 0 lv Laramie ar | 205p
+900 | 18 Millbrook | 110p
+950 | 30 Centennial | 1230p
+1040 | 40 Albany | 1140
+1210p | 55 Fox Park | 1030
+152p | 80 Northgate | 745
+233p | 92 Walden | 715
+343p | 111 ar Coalmont lv | x600
+
+[table] Walcott-Encampment
+at: 0.52 0.80 0.95 0.95
+date: 1942-05-05
+clock: Mountain
+company: Saratoga & Encampment Valley Railroad Company
+text: General Offices - Union Pacific Building, Omaha, Neb.
+cols: 201 | 202
+b = Tuesday, Thursday and Saturday
+f = stops on signal.
+kind 201,202 = Mixed
+= Mixed. | Mixed. (at the head of the two columns)
+. | ^ (Mountain time.) | .
+b1115 | 0 lv Walcott ar | 1030
+f1135 | 7 Meads | f1010
+f1155 | 12 Overland | f953
+f1220p | 21 Fish Hatchery | f928
+1245p | 24 Saratoga | 916
+f100p | 28 Dahlstrom | f900
+f106p | 30 Davis | f852
+f112p | 32 Days | f846
+f116p | 34 Cow Creek | f842
+f140p | 40 Canyon | f817
+200p | 44 ar Encampment lv | b800
