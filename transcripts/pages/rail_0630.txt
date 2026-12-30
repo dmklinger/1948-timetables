@@ -1,0 +1,163 @@
+format: 2
+page: rail_0630
+printed: 620
+kind: timetable, stations, map
+company: Birmingham Southern Railroad Company; Flemingsburg & Northern Railroad; Buffalo, Union-Carolina Railroad; South Georgia Railway Company; Kentucky & Tennessee Railway; Hartwell Railway; Augusta & Summerville Railroad Company
+
+[skipped] officers of the companies; map of the Birmingham Southern Railroad and connecting lines; advertisement of industrial locations in Birmingham District
+
+[table BS] FREIGHT SERVICE ONLY, MAIN LINE
+at: 0.60 0.17 0.95 0.28
+date: 1948-03
+company: Birmingham Southern Railroad Company
+text: General Offices—Brown-Marx Building, Birmingham, Ala.
+cols: -
+note #1 = Freight Service only.
+¹ = see Connections note below (stations marked 1)
+² = see Connections note below (stations marked 2)
+³ = see Connections note below (stations marked 3)
+⁴ = see Connections note below (stations marked 4)
+. | 0 Birmingham {¹}
+. | 2.8 East Thomas {²}
+. | 3.6 Thomas
+. | 3.7 Thomas Junction
+. | 6.2 Ensley {³}
+. | 8.0 Fairfield
+. | 12.2 Woodward
+. | 13.4 Passcut
+. | 15.8 Bessemer {⁴}
+
+[table BSB] FREIGHT SERVICE ONLY, BRANCH
+at: 0.60 0.28 0.95 0.32
+date: 1948-03
+company: Birmingham Southern Railroad Company
+cols: -
+note #1 = Freight Service only.
+. | 0 Thomas Junction
+. | 1.4 Pratt City
+. | 5.0 Wylam
+. | 6.0 Exum
+
+[note] Birmingham Southern. Freight schedules arranged to make connection with fast freight trains via Birmingham.
+[note] Birmingham Southern. CONNECTIONS.—Alabama Great Southern R.R., 1, 3 and 4. Atlantic Coast Line R.R., 1 and 4. Birmingham Belt R.R., 1 and 2. Central of Georgia Ry., 1 and 2. Illinois Central R.R., 1, 2, 3 and 4. Louisville & Nashville R.R., 1, 3 and 4. Gulf, Mobile and Ohio R.R., 1. St. Louis-San Francisco Ry., 1, 2, 3 and 4. Seaboard Air Line R.R., 1, 3 and 4. Southern Ry., 1, 3 and 4. Warrior River Terminal Co., 3.
+
+[table FN] Flemingsburg & Northern Railroad, Flemingsburg to Flemingsburg Junction
+at: 0.12 0.56 0.52 0.66
+date: 1948-03
+clock: Central; Cincinnati Eastern
+company: Flemingsburg & Northern Railroad
+cols: 11 15
+kind 11,15 = Mixed
+† = Trains marked † run daily, except Sunday
+¹ = With Kentucky Division, Louisville & Nashville R.R.
+†1030 †1255p | 0 Lve. Flemingsburg
+1100 125p | 6 Arr. Flemingsburg Junction {¹}
+---
+. . | Arr. Maysville (C. T.) (L. & N.)
+. . | Arr. Paris (C. T.) (L. & N.) {ditto}
+. . | Arr. Lexington (C. T.) (L. & N.) {ditto}
+. . | Arr. Louisville (C. T.) (L. & N.) {ditto}
+. . | Arr. Cincinnati (E. T.) (L. & N.) {ditto}
+
+[table FN2] Flemingsburg & Northern Railroad, Flemingsburg Junction to Flemingsburg
+at: 0.12 0.66 0.52 0.73
+date: 1948-03
+clock: Central; Cincinnati Eastern
+company: Flemingsburg & Northern Railroad
+cols: 12 16
+kind 12,16 = Mixed
+† = Trains marked † run daily, except Sunday
+. . | Lve. Cincinnati (E. T.) (L. & N.)
+. . | Lve. Louisville (C. T.) (L. & N.) {ditto}
+. . | Lve. Lexington (C. T.) (L. & N.) {ditto}
+. . | Lve. Paris (C. T.) (L. & N.) {ditto}
+. . | Lve. Maysville (C. T.) (L. & N.) {ditto}
+---
+†1115 †140p | Lve. Flemingsburg Junction
+1145 210p | Arr. Flemingsburg
+
+[table BUC] Buffalo, Union-Carolina Railroad, Buffalo, Union and Pride
+at: 0.52 0.60 0.95 0.73
+date: 1948-03
+clock: Eastern
+company: Buffalo, Union-Carolina Railroad
+text: GENERAL OFFICES—UNION, S. C.
+cols: 4 2 | 1 3
+* = Trains marked * run daily
+. . | ^ LEAVE] [ARRIVE | . .
+. *830 | 0 Buffalo | 755 .
+. 840 | 4 arr Union lve | *745 .
+*930 . | 4 lve Union arr | . 1135
+935 . | 6 Monarch | . 1128
+949 . | 10 Gregory | . 1114
+1010 . | 16 Neal Shoals | . 1100
+1030 . | 20 Pride | . *1045
+. . | ^ ARRIVE] [LEAVE | . .
+
+[note] Buffalo, Union-Carolina. Connections.—At Pride, S.C.—With Seaboard Air Line R.R.; at Union, S.C., with Southern Ry.
+
+[table SG] South Georgia Railway, Adel, Perry and Springdale
+at: 0.11 0.80 0.52 0.94
+date: 1948-03
+clock: Eastern
+company: South Georgia Railway Company
+cols: 1 11 | 2 10
+kind 11,10 = Mixed
+* = Daily
+f = flag stop
+⊙ = Springdale, Fla., interchange connection L. O. P. & G. R.R. No schedule service.
+¹ = With Georgia & Fla. R.R. and Georgia South. & Fla. Ry.
+² = With Atl. Coast Line R.R.
+³ = With Seab. Air Line R.R.
+⁴ = With Atl. Coast Line and Live Oak, Perry & Gulf R.Rs.
+*400p *800 | 0 lve. Adel arr. {¹} | 1205p 935p
+425p 845 | 10.8 Barney | 1136 900p
+443p 910 | 15.7? Morven | 1122 840p
+f500p 930 | 21.8 Spain | f1106 820p
+520p 1100 | 27.5 Quitman {²} | 1050 800p
+- - | 30.0 County Prison Farm | - -
+f535p 1120 | 32.2 Baden | f1035 725p
+550p 1145 | 38.5 Lovett | 1015 700p
+625p 1230p | 50.9 Greenville {³} | 945 625p
+645p 1255p | 59.0 Sirmans | 920 600p
+700p 115p | 63.8 Shady Grove | 906 545p
+720p 145p | 70.7 Boyd | 847 530p
+735p 230p | 76.0 ar Perry lv {⁴} | *830 *500p
+. . | 77.4 Springdale {⊙} | . .
+
+[note] South Georgia. Mileage of Morven is blotted in the print.
+[note] Kentucky & Tennessee Railway (March, 1948; Central time). L. C. Bruce, Stearns, Ky. Trains leave Stearns¹ †5 30, †10 30 a.m. arrive Co-operative (13 miles), 6 21, 11 27 a.m. Returning, leave Co-operative †6 35 a.m., †3 30 p.m., arrive Stearns 7 34 a.m., 4 19 p.m. † Daily, except Sunday. Connection.—¹ With C. N. O. & T. P. Ry. (Southern Ry. Sys.).
+
+[table said] Kentucky & Tennessee Railway, Stearns to Co-operative
+from: note
+clock: Central
+company: Kentucky & Tennessee Railway
+cols: - -
+† = Daily, except Sunday
+†530 †1030 | lv Stearns
+621 1127 | 13 ar Co-operative
+
+[table said] Kentucky & Tennessee Railway, Co-operative to Stearns
+from: note
+clock: Central
+company: Kentucky & Tennessee Railway
+cols: - -
+† = Daily, except Sunday
+†635 †330p | lv Co-operative
+734 419p | ar Stearns
+
+[note] Kentucky & Tennessee. Freight Service—Comargo and Blue Heron (1 mile); White Oak Junction and Bell Farm (8 miles).
+[note] Hartwell Railway (March, 1948; Eastern time). Braxton Bowers, Agent and Superintendent, Hartwell, Ga. Train leaves Hartwell †10 30 a.m., arrives Bowersville¹ (10 miles) 11 05 a.m. Returning, leaves Bowersville †11 25 a.m., arrives Hartwell 12 00 noon. † Daily, except Sunday. Connection.—¹ With Southern Ry.
+
+[table said] Hartwell Railway, Hartwell and Bowersville
+from: note
+clock: Eastern
+company: Hartwell Railway
+cols: -
+† = Daily, except Sunday
+†1030 | lv Hartwell
+1105 | 10 ar Bowersville
+†1125 | lv Bowersville
+1200p | ar Hartwell
+
+[note] Augusta & Summerville Railroad Company (March, 1948). S. R. Young, President, 4 Hunter St., S. E., Atlanta 3, Ga. Switching road at Augusta, Ga. Connections with all roads entering Augusta.
