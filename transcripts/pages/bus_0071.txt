@@ -1,0 +1,206 @@
+format: 2
+page: bus_0071
+printed: 67
+kind: timetable
+company: New England Greyhound Lines
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+f = Flag stop.
+‖ = Lunch stop.
+# = Rest stop.
+¶ = Overnight stop-over.
+† = Daily except Sundays.
+(20) = Bangor and Aroostook Transp. Co.
+(23) = Central Greyhound Lines, Inc. of New York.
+(25) = Eastern Greyhound Lines of New England.
+(26) = New England Greyhound Lines, Inc.
+(53) = Acadian Lines.
+(61) = Staples Motor Coach Co.
+(EST) = Eastern Standard Time.
+(AST) = Atlantic Standard Time.
+(58) = S M T (Eastern) Limited.
+(30) = Pennsylvania Greyhound Lines, Inc.
+● = Will hold for connection.
+◆ = (a diamond) Interstate only.
+§ = ? not explained
+▲ = explained on page 62
+
+[table 62] Boston-Portland-Bangor-Saint John
+at: 0.04 0.07 0.47 0.75
+date: 1948-06-15
+clock: Eastern standard; from the row St. Stephen (AST) Atlantic standard
+text: TABLE CONTINUED FROM PRECEDING PAGE
+cols: - - - - - - - - - - - | - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #1,#7,#14,#21 = A heavy bracket runs beside the times of this column from Machias to Saint John, as in the columns headed Maritime Express and Thru Coach on page 66.
+note #2 = At St. John an arrow leads from this column into column #1.
+note #13 = At St. John an arrow leads from this column into column #14.
+1015 . . . . . 1035p . . . . | ar Machias ar | . . #1250 . . . . . . #1145 .
+1024 . . . . . 1044p . . . . | East Machias | . . 1241 . . . . . . 1136 .
+1046 . . . . . 1106p . . . . | Whiting | . . 1221 . . . . . . 1116 .
+1102 . . . . . 1122p . . . . | Dennysville | . . 1205 . . . . . . 1100 .
+1114 . . . . . 1134p . . . . | Pembroke | . . 1155p . . . . . . 1050 .
+1124 . . . . . 1144p . . . . | Perry | . . 1145p . . . . . . 1040 .
+1139 . . . . . 1159p . . . . | Robbinston | . . 1130p . . . . . . 1025 .
+1145 . . . . . 1205 . . . . | Red Beach | . . 1125p . . . . . . 1020 .
+1201p . . . . . 1220 . . . . | Calais | . . 1110p . . . . . . 1005 .
+1205p . . . . . 1222 . . . . | International Bd'ry | . . 1100p . . . . . . 1000 .
+1210p . . . . . 1225 . . . . | ar St. Stephen, NB (EST) {(25)} lv | . . 1030p . . . . . . 930 .
+---
+110p 130p . . †505 . 135 125 . . . | lv St. Stephen, NB (EST) {(53)} ar | . . 1005p . . . . . . 905 .
+210p 230p . . †605 . 235 225 . . . | lv St. Stephen (AST) ar | . . 1105p . †605p . . . . 1005 .
+430p 545p . . †920 . 500 525 . . . | ar St. John lv | . . 845p . †245p . . . . 745 .
+645p . . ? 1100 . 600 615 . . . | lv St. John ar | . 755p 800p †945 100p . . . . 100 .
+817p . . 512p? 1242p . - 747 . . . | ar Sussex lv | . 603p - †800 1115 . . . . 1133p .
+955p . . 700p 225p . 825 925 . . . | lv Moncton, N.B. {(53)} lv | . 430p 535p †615 930 . . . . 1000p .
+---
+. . . . 235p . . 940 . . . | lv Moncton, N.B. {(53)} ar | . . 525p . . . . . . . .
+. . . . §755p . . 225p . . . | ar Borden, P.E.I. lv | . . 1201p . . . . . . . .
+. . . . §1035p . . 420p . . . | ar Charlottetown, P.E.I. {(53)} lv | . . 1015 . . . . . . . .
+---
+1000p . . †715p 235p . 830 . . . . | lv Moncton, N.B. {(53)} ar | . . 525p . . †1225p . . . 905p .
+1130p . . †845p 355p . 935 . . . . | ar Amherst, N.S. {(53)} lv | . . 400p . . †1100 . . . 745p .
+. . . . 800p . 1245p . . . . | ar Truro, N.S. {(58)} lv | . . 1250p . . . . . . 325p .
+---
+. . . . 820p 315p 110p . . 900 700 | lv Truro, N.S. {(58)} ar | 940 . 1235p . . . . . . 255p 810p
+. . . . 1015p 500p 235p . . 1045 845 | ar Bedford lv | 755 . 1110 . . . . . . 110p 625p
+. . . . 1030p 525p 300p . . 1110 910 | ar Halifax, N.S. {(58)} lv | 730 . 1045 . . . . . . 1245p 600p
+---
+. . . . . . . . 100p 945 700 | lv Halifax, N.S. {(58)} ar | . . . 400p 420p . . . . . .
+. . . . . . . . 125p 1010 725 | ar Bedford lv | . . . 335p 355p . . . . . .
+. . . . . . . . 1020p 445p 330p | ar Yarmouth, N.S. {(58)} lv | . . . 900 800 . . . . . .
+---
+. . . . . . 105p . . . . | lv Truro, N.S. {(58)} ar | . . 1225p . . . . . . 255p 755p
+. . . . . . 415p . . . . | ar Mulgrave lv | . . 915 . . . . . . 1025 325p
+. . . . . . 430p . . . . | ar Port Hawkesbury ar | . . 855 . . . . . . 1000 300p
+. . . . . . 635p . . . . | ar Sydney lv | . . 650 . . . . . . 725 1225p
+. . . . . . 705p . . . . | ar Glace Bay, N.S. {(58)} lv | . . 615 . . . . . . 645 1145
+
+[table 63A] Boston-Manchester
+at: 0.04 0.76 0.48 0.97
+date: 1948-06-15
+clock: Eastern standard
+company: (25) Via Eastern Greyhound Lines of New England
+text: DOWN (left), READ UP (right). (EST). Run Numbers
+cols: - 1674 - - 1622 | - 1629 - 1685 -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+T = Through bus.
+note #1,#3,#4 = Via Vermont Transit Lines
+note #6,#8,#10 = Via Vermont Transit Lines
+note #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 rows Stoneham to Londonderry = Interstate only (printed beside these stations)
+PM AM AM PM PM | ^ | PM PM AM AM AM
+100p 900 300 1059p 900p | lv New York, N.Y. (Cap. Term.) {(26)} ar | 425p 425p 400 605 635
+339p 1130 518 112 1116p | lv Bridgeport, Conn. ar | 153p - 139 349 -
+419p 1210p 558 149 1153p | lv New Haven, Conn. ar | 113p 130p 102 312 241
+- 126p - 302 106 | lv Hartford, Conn. ar | 1157 1217p - 159 130
+930p 450p 1059 620 425 | ar Boston, Mass. lv | 800 900 800p 1059p 1130p
+---
+. . . . . | ^ | . T . T .
+1030p 600p 1130 745 500 | lv Boston, Mass. {◆} 60 Park Square {(25)} ar | 655 850 710p 1050p 1105p
+- 625p - - 525 | lv Stoneham lv | - 825 - 1025p -
+- 635p - - 535 | lv Reading lv | - 815 - 1015p -
+- 650p - - 550 | lv Andover lv | - 800 - 1000p -
+- 700p - - 600 | lv Lawrence lv | - 750 - 950p -
+- 705p - - 605 | lv Methuen, Mass. lv | - 745 - 945p -
+- 712p - - 612 | lv Rockingham Park lv | - 738 - 938p -
+- 713p - - 613 | lv Salem ar | - 737 - 937p -
+- 727p - - 627 | lv Derry lv | - 723 - 923p -
+- 736p - - 636 | lv Londonderry lv | - 714 - 914p -
+1226 750p 136p 946 650 | ar Manchester, N.H. {◆ (25)} lv | 454 700 504p 900p 924p
+
+[table 64] New York-Burlington via Torrington and Pittsfield
+at: 0.55 0.08 0.89 0.79
+date: 1948-04-25
+clock: Eastern standard
+company: (26) Via New England Greyhound Lines, Inc.
+text: DOWN (left), UP (right). (EST)
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+(30) = Pennsylvania Greyhound Lines.
+(63) = New England Transport Co.
+(104) = Vermont Transit Co.
+(23) = Central Greyhound Lines, Inc. of New York City.
+(26) = New England Greyhound Lines, Inc.
+♦ = (a drop) Thru coach New York City to Burlington.
+‡ = (two drops) Schedule makes connection at Hartford for New Haven, Conn.
+x = On weekdays this trip will leave Barre at 8 40 a.m.
+a = Will operate only from June 25 to Sept. 12 inclusive.
+note #2 = ♦
+note #1,#2,#3,#4,#5,#6 rows Danbury to Winsted = Interstate and Intrastate. See Restrictions
+AM PM AM | ^ | AM AM PM
+1215 930p . | lv Washington, D.C. {(30)} ar | 600 730 .
+140 1100p . | lv Baltimore, Md. ar | 440 606 .
+515 238 . | lv Philadelphia, Pa. ar | 120 235p .
+912 642 . | ar New York, N.Y. {(30)} lv | 1005p 1045p .
+---
+1110 700 . | lv New York City, N.Y. (26), Penn. Grey. Term. ar | 600p 1035p .
+1130 720 . | lv New York City, Capitol Grey. Term. ar | 550p 1025p .
+1155 745 . | lv New York City, 1375 Jerome Avenue ar | 527p 1002p .
+1201p 750 . | lv New York City, 187th & Gr'd Concourse ar | 522p 957p .
+1231p 821 . | lv White Plains lv | 451p 926p .
+123p 913 . | lv State Line, N.Y.-Conn. lv | 357p 832p .
+129p 919 . | lv Ridgefield lv | 351p 827p .
+151p 941 . | ar Danbury lv | 329p 806p .
+---
+151p 941 . | lv Danbury ar | 329p 806p .
+#154p ‖944 . | ar Danbury Diner lv | 326p 803p .
+209p 1009 . | lv Danbury Diner ar | 316p #743p .
+236p 1036 . | lv New Milford lv | 248p 718p .
+f f . | lv New Preston lv | f f .
+304p 1104 . | lv Bantam lv | 221p 651p .
+311p 1111 . | lv Litchfield lv | 214p 644p .
+324p 1124 . | ar Torrington lv | 201p 631p .
+---
+1110 910 . | lv New Haven, Conn {(63)} ar | 512p . .
+1220p 1033 . | lv Waterbury ar | 328p 1014p .
+110p 1123 . | ar Torrington {(63)} lv | 243p 925p .
+---
+324p 1124 . | lv Torrington, Conn. ar | 201p 631p .
+342p 1142 . | ar Winsted lv | 143p 613p .
+---
+235p 1015 . | lv Hartford, Conn. {(63)} ar | 305p ‡725p .
+337p 1117 . | ar Winsted {(63)} lv | 200p ‡620p .
+---
+342p 1142 . | lv Winsted ar | 143p 613p .
+358p 1158 . | lv State Line, Conn.-Mass. lv | 127p 557p .
+403p 1203p . | lv New Boston lv | 122p 552p .
+417p 1217p . | lv Otis lv | 109p 539p .
+439p 1239p . | lv Lee lv | 1247p 517p .
+446p 1246p . | lv Lenox lv | 1240p 510p .
+‖500p #100p . | ar Pittsfield {(26)} lv | 1230p 500p .
+520p 110p 1015 | lv Pittsfield {(104)} ar | 1205p 430p 735p
+f - f | ar Cheshire lv | f - f
+551p - 1046 | ar Adams lv | 1134 - 704p
+605p - 1100 | ar North Adams lv | 1120 - 650p
+615p 150p 1112 | ar Williamstown lv | 1105 345p 635p
+---
+515p - 1015 | lv Albany, N.Y. {(104)} ar | 1200p - 730p
+540p - 1040 | lv Troy lv | 1135 - 705p
+640p - 1140 | ar Bennington, Vt. {(104)} lv | 1040 - 610p
+---
+645p 215p 1145 | lv Bennington, Vt. ar | 1035 320p 605p
+715p 240p 1215p | ar Arlington lv | 1005 250p 535p
+730p 255p 1230p | ar Manchester lv | 950 235p 520p
+#830p #355p ‖130p | ar Rutland lv | 850 135p 420p
+---
+. 500p 200p | lv Rutland {(104)} ar | . 1120 400p
+. 720p 420p | ar Montpelier lv | . 900 140p
+. 740p 455p | ar Barre {(104)} lv | . x810 110p
+---
+840p 405p 150p | lv Rutland ar | #840 #120p #410p
+910p 435p 220p | ar Brandon lv | 805 1245p 335p
+940p 500p 250p | ar Middlebury lv | 735 1220p 305p
+1005p 520p 315p | ar Vergennes lv | 710 1155 240p
+1050p 600p 400p | ar Burlington {(104)} lv | 630 1115 200p
+---
+. a630p 505p | lv Burlington {(23)} ar | . a1026 .
+. a721p 556p | ar St. Albans lv | . a927 .
+. a805p 728p | ar St. Johns, Que. lv | . a754 .
+. a955p 830p | ar Montreal, Que. {(23)} lv | . a700 .
+
+[note] Table 64 Restrictions: Intrastate passengers will be carried in the State of Connecticut except when their entire ride is within the following zones: Winstad-Torrington; Torrington-Danbury; Danbury-Ridgefield. However, passengers may be carried from one zone to another.
+[note] The tables print a dashed line where a bus does not run (written "."); where an arrow or sideways text covers the column and the bus goes on, "-" is written.
+[note] Table 62, column #4: the time at St. John shows only 3 0 (bold, last figure not printed); at Sussex the last figure of 5 12 is broken.
+[note] Table 62, column #5: the sign printed inside 7 55 (Borden) and 10 35 (Charlottetown) looks like a section mark; the page explains only ¶ (overnight stop-over).
+[note] MISPRINT? Table 64, column #5 (second read-up column): Philadelphia 2 35 is printed bold (PM), between New York 10 45 PM and Baltimore 6 06 AM; 2 35 AM is surely meant.
