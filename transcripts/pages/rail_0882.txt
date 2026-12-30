@@ -1,0 +1,212 @@
+format: 2
+page: rail_0882
+printed: 872
+kind: timetable
+company: Southern Pacific
+text: Southern Pacific Lines
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+text: Overland Route
+
+[signs]
+* = Daily
+† = daily, except Sunday
+c = stops on signal to receive revenue passengers for Sacramento and beyond or to discharge revenue passengers from beyond Ogden
+f = flag stop
+k = Saturday only
+v = stops to discharge revenue passengers from Ogden or beyond
+z = stops to discharge revenue passengers from Sacramento or beyond and on signal to take revenue passengers for beyond Ogden
+▲ = Service between Truckee and Lake Tahoe via Pacific Greyhound bus
+● = Stops to detrain pay passengers from Ogden and beyond; also during winter season entrain Sacramento or beyond
+♯ = Stops on signal to take revenue passengers for Sparks or beyond
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[table 15] Westbound - Ogden, Reno, Sacramento, San Francisco
+at: 0.11 0.19 0.54 0.85
+date: 1948-03
+clock: Central at Chicago; Mountain to Fernley; Pacific Standard at Promontory Point and Fernley as marked; California Daylight Saving from Sparks
+cols: | 27 21 23 31-25 101
+reads: down
+name 27 = San Francisco Overland. (printed sideways)
+name 21 = Mail. (printed sideways)
+name 23 = Gold Coast. (printed sideways)
+name 101 = The Streamliner, "City of San Francisco." Daily Service. (printed sideways)
+| ^ (Central time.) | PM . PM . PM
+| 0 lv Chicago (C. & N. W.) | *800p . *830p . *730p
+| 1478 ar Ogden (M. T.) (U. P.) | 103 . 930 . 635p
+---
+| ^ (Mountain time.) LEAVE | . . AM . .
+| 0 Salt Lake City (D. & R. G. W.) | PM . *735 . .
+| 0 lv Salt Lake City (U. P.) | *1155p . . . .
+| 36 ar Ogden (M. T.) | 1255 . 850 . .
+---
+| ^ (Mountain time.) LVE. | AM AM AM AM PM
+| 0 Ogden {+ rail-auto ♁} (So. Pac.) | *118 *815 *1015 *1030 *645p
+| 24 Promontory Point (P. T.) {♁} | - - c- f1005 -
+| 47 Lakeside {♁} | - - c1037 1102 -
+| 103 Lucin, Utah {♁} | - - c1136 1218p -
+| 115 Tecoma, Nev. {♁} | - - c1153 f1237p -
+| 121 Montello {+ ♁} | 251 1013 1209p 1253p -
+| 138 Cobre {♁} | - - c- 128p -
+| 176 Wells {♁} | - 1145 141p 232p -
+| 180 Alazon | - - c148p f239p -
+| 199 Deeth {♁} | - - c205p 305p -
+| 211 Halleck {♁} | - - c220p 323p -
+| 233 Elko {+ ♁} | - 1246p 251p 359p -
+| 254 Carlin {+ ♁} | 541 123p 332p 440p 1001p
+| 263 Palisade {♁} | - - c345p 455p -
+| 280 Beowawe {+ ♁} | - - c406p 516p -
+| 310 Battle Mountain {+ ♁} | - 232p f449p 600p -
+| 350 Golconda {+ ♁} | - - c539p 651p -
+| 362 Weso | - - c556p f707p -
+| 366 Winnemucca {+ ♁} | - 348p 610p 720p -
+| 394 Mill City {♁} | - - c645p f755p -
+| 399 Imlay {♁} | 818 435p 705p 811p -
+| 406 Humboldt {♁} | - - c713p f821p -
+| 425 Oreana {♁} | - - c734p 841p -
+| 439 Lovelock {+ ♁} | - 525p 750p 905p -
+| 495 Hazen {+ ♁} | - 632p f859p 1025p -
+| 507 Fernley (Pacific Stand. time) {♁} | - f650p c- 1050p -
+| 538 Sparks (Cal. Daylight Sav. time) | 1201p 900p 1125p 101 -
+| 540 ar Reno {+ rail-auto} | 1211p 925p 1150p 126 327
+| 540 lv Reno {♁} | 1211p 925p 1150p 126 327
+| 551 Verdi, Nev. {♁} | - - v1208 f144 -
+| 561 Floriston, Cal. {♁} | - - v- f- -
+| 567 Boca {♁} | - - v1236 f212 -
+| 575 ar Truckee {+ ♁} | 109p 1025p 101 235 -
+---
+| 0 lv Truckee {▲} | . . . 800 .
+| 15 ar Lake Tahoe {▲} | . PM . 840 .
+---
+| 0 lv Lake Tahoe {▲} | . *830p . AM .
+| 15 ar Truckee {▲} | . 910p . . .
+---
+| 575 lv Truckee | 109p 1025p 101 235 -
+| 591 Norden | - - ●151 314 -
+| 593 Soda Springs | - - ●- f- -
+| 603 Cisco {♁} | - - v- f- -
+| 612 Emigrant Gap {♁} | - - v237 f357 -
+| 617 Blue Canon {♁} | - - v- f- -
+| 625 Towle {♁} | - - v- f- -
+| 628 Dutch Flat | - - v- f- -
+| 630 Gold Run {♁} | - - v326 f441 -
+| 637 Cape Horn | - - v340 f455 -
+| 641 Colfax {+ ♁} | - 1246 355 515 -
+| 646 New England Mills | - - v- f- -
+| 649 West Applegate | - - v- f- -
+| 654 Bowman | - - v423 f543 -
+| 658 Auburn (R.R. Street) {+ ♁} | - - 438 558 -
+| 662 Newcastle {♁} | - - v448 f608 -
+| 666 Penryn {♁} | - - v- f- -
+| 669 Loomis {♁} | - - v503 f620 -
+| 676 Roseville {+ ♁} | 439p 210 530 645 -
+| 694 ar Sacramento {+} | 510p 250 605 720 755
+| 694 lv Sacramento {♁} | 515p 320 625 AM 800
+| 707 Davis {♁} | - f336 v643 . -
+| 715 Dixon {+ ♁} | - - v653 . -
+| 734 Suisun-Fairfield {+ ♁} | - 406 v716 . -
+| 751 Martinez (To Benicia) {+} | - - 740 . -
+| 757 Crockett (To Vallejo) | 628p 441 758 . -
+| 771 Richmond {+ ♁} | v649p 510 828 . -
+| 777 Berkeley (University Ave.) | 701p 530 846 . 928
+| 780 ar Oakland (16th St.) {+ ♁ rail-auto} | 712p 550 858 . 938
+| 782 ar Oakland Pier {+ ♁} | 720p 600 905 . 945
+| 782 lv Oakland Pier (Ferry) | 730p 630 930 . 955
+| 786 San Francisco (Cal. D. S. T.) (Market St.) {+ ♁ rail-auto} | 750p 650 950 . 1015
+| ^ ARR. | PM AM AM . AM
+
+[table 15] Eastbound - San Francisco, Sacramento, Reno, Ogden
+at: 0.54 0.19 0.97 0.85
+date: 1948-03
+clock: California Daylight Saving to Sparks; Pacific Standard at Fernley and Promontory Point as marked; Mountain; Central at Chicago
+cols: | 28 102 24 22 26-32
+reads: down
+name 28 = San Francisco Overland. (printed sideways)
+name 102 = The Streamliner, "City of San Francisco." Daily Service. (printed sideways)
+name 24 = Gold Coast. (printed sideways)
+name 22 = Mail. (printed sideways)
+| ^ (Market Street Ferry) LEAVE | Noon PM PM PM PM
+| San Francisco (Cal. Day. Sav. time) | *1200 *600p *800p *835p *900p
+| ar Oakland Pier | 1220p 620p 820p 850p 920p
+| lv Oakland Pier | 1230p 630p 835p 905p 955p
+| Oakland (16th Street) | 1238p 637p 844p 914p 1006p
+| Berkeley (University Ave.) | 1247p 645p 854p 924p 1018p
+| Richmond | 1256p - 906p 936p 1032p
+| Crockett (To Vallejo) | 117p - 930p 1000p 1058p
+| Martinez (To Benicia) | - - 945p 1014p 1115p
+| Suisun-Fairfield | - - 1010p 1038p 1141p
+| Dixon | - - ♯1033p - f1207
+| Davis | - - 1054p 1120p 1230
+| ar Sacramento | 235p 813p 1120p 1145p 1255
+| lv Sacramento | 240p 818p 1140p 1210 130
+| Roseville | 317p - 1225 1255 225
+| Loomis | . . . . .
+| Penryn | . . . . .
+| Newcastle | - - - - f255
+| Auburn (Nevada Street) | - - 101 - 310
+| Bowman | - - - - f320
+| East Applegate | - - - - f328
+| New England Mills | - - - - f-
+| Colfax | 417p - 145 210 410
+| Cape Horn | - - - - f-
+| Gold Run | - - - - f440
+| Dutch Flat | - - - - f-
+| Towle | - - - - f-
+| Blue Canon | - - - - f-
+| Emigrant Gap | - - - - f540
+| Cisco | - - - - f607
+| Soda Springs | - - - - f-
+| Norden | - - f355 - 640
+| ar Truckee | 640p - f430 500 715
+---
+| lv Truckee {▲} | . . 800 800 800
+| ar Lake Tahoe {▲} | . . 840 840 840
+---
+| lv Lake Tahoe {▲} | . . AM AM AM
+| ar Truckee {▲} | . . . . .
+---
+| lv Truckee | 640p - f430 500 730
+| Boca | - - - - f-
+| Floriston, Cal. | - - - - f-
+| Verdi, Nev. | - - - - f814
+| ar Reno | 740p 1252 545 615 900
+| lv Reno | 740p 1252 545 615 900
+| Sparks (Cal. Daylight Sav. time) | 802p - 610 640 930
+| Fernley (Pacific Standard time) | - - z- z- 910
+| Hazen | - - f605 635 945
+| Lovelock | - - 717 743 1115
+| Oreana | - - z733 z758 1140
+| Humboldt | - - z754 z819 1201p
+| Imlay | 932p - 810 835 1230p
+| Mill City | - - z816 z842 1240p
+| Winnemucca | - - 854 919 125p
+| Weso | - - z900 z925 f133p
+| Golconda | - - z913 z938 152p
+| North Battle Mountain | - - f950 f1015 247p
+| Beowawe | - - z1019 z1044 328p
+| Palisade | - - z1038 z1103 355p
+| Carlin | 1209 421 1100 1125 420p
+| Elko | - - 1127 1150 457p
+| Halleck | - - z1156 z1220p f527p
+| Deeth | - - z1208p z1232p f541p
+| Alazon | - - z1225p z1250p f601p
+| Wells | - - 1237p 102p 625p
+| Cobre | - - z- z- 725p
+| Montello | 249 - 209p 233p 802p
+| Tecoma, Nev. | - - z218p z242p f-
+| Lucin, Utah | - - f229p z254p 830p
+| Lakeside | - - z331p z356p 945p
+| Promontory Point (P. S. T.) | - - z- z- f-
+| Ogden | 625 940 600p 630p 1230
+| ^ (Mountain time.) ARR. | AM AM PM PM AM
+---
+| lv Ogden (M. T.) (U. P.) | 645 955 700p . .
+| ar Chicago (C. & N. W.) | 100p 1045 730 . .
+| ^ (Central time.) | PM AM AM . .
+---
+| lv Ogden (M. T.) | 700 . 710p . .
+| ar Salt Lake City (U. P.) | 800 . . . .
+| ar Salt Lake City (D. & R. G. W.) | AM . 825p . .
+| ^ (Mountain time.) ARRIVE | . . PM . .

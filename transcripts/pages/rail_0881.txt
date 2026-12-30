@@ -1,0 +1,165 @@
+format: 2
+page: rail_0881
+printed: 871
+kind: timetable, equipment
+company: Southern Pacific
+text: Southern Pacific Lines
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+text: Table 14 - Overland Route - Eastbound
+
+[signs]
+Ψ (trident) = C. & N. W. Passenger Station (Madison Canal and Clinton Streets)
+★ = Regularly assigned cars are air-conditioned
+f = Flag stop
+Mo = Monday, as printed in the example day columns
+Tu = Tuesday (example day)
+We = Wednesday (example day)
+Th = Thursday (example day)
+Fr = Friday (example day)
+Sa = Saturday (example day)
+Su = Sunday (example day)
+
+[note] C. T. = Central time. M. T. = Mountain time. P. T. = Pacific time. C. D. S. T. = California "Daylight Saving" time.
+
+[table 102] Train 102. "CITY OF SAN FRANCISCO." Extra Fare. THE STREAMLINER
+at: 0.09 0.25 0.51 0.37
+clock: Central, Mountain Standard, California Daylight Saving as marked
+cols: | 102 Ex Ex@2 Ex@3 Ex@4 Ex@5 Ex@6 Ex@7
+reads: down
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+note Ex = The seven columns give the days of an example journey, one for each day of starting.
+| lv San Francisco (Market St.) (S. P.) | 600p Mo Tu We Th Fr Sa Su
+| lv Oakland Pier (S. P. {ditto}) | 630p Mo Tu We Th Fr Sa Su
+| lv Oakland (16th Street) (S. P. {ditto}) | 637p Mo Tu We Th Fr Sa Su
+| lv Berkeley (S. P. {ditto}) | 645p Mo Tu We Th Fr Sa Su
+| lv Sacramento (S. P. {ditto}) | 818p Mo Tu We Th Fr Sa Su
+| lv Reno (Calif. Day. Sav. time) (S. P. {ditto}) | 1252 Tu We Th Fr Sa Su Mo
+| ar Ogden (Mountain Std. time) (S. P. {ditto}) | 940 Tu We Th Fr Sa Su Mo
+| lv Ogden (M. T.) (Un. Pac.) | 955 Tu We Th Fr Sa Su Mo
+| lv Cheyenne (M. T.) (Un. Pac. {ditto}) | 640p Tu We Th Fr Sa Su Mo
+| ar Omaha (C. T.) (Un. Pac. {ditto}) | 250 We Th Fr Sa Su Mo Tu
+| ar Chicago {Ψ} (C. T.) (C. & N. W.) | 1045 We Th Fr Sa Su Mo Tu
+
+[table 28] Train 28. SAN FRANCISCO OVERLAND
+at: 0.09 0.42 0.51 0.59
+clock: Central, Mountain Standard, California Daylight Saving as marked
+cols: | 28 Ex Ex@2 Ex@3 Ex@4 Ex@5 Ex@6 Ex@7
+reads: down
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+note Ex = The seven columns give the days of an example journey, one for each day of starting.
+| lv San Francisco (Market St.) (S. P.) | 1200p Mo Tu We Th Fr Sa Su
+| lv Oakland Pier (S. P. {ditto}) | 1230p Mo Tu We Th Fr Sa Su
+| lv Oakland (16th St.) (S. P. {ditto}) | 1238p Mo Tu We Th Fr Sa Su
+| lv Sacramento (S. P. {ditto}) | 240p Mo Tu We Th Fr Sa Su
+| lv Reno (Calif. Day. Sav. time) (S. P. {ditto}) | 740p Mo Tu We Th Fr Sa Su
+| ar Ogden (Mountain Std. time) (S. P. {ditto}) | 625 Tu We Th Fr Sa Su Mo
+---
+| lv Ogden (M. T.) (U. P.) | 645 Tu We Th Fr Sa Su Mo
+| ar Omaha (C. T.) (U. P. {ditto}) | 305 We Th Fr Sa Su Mo Tu
+| lv Omaha (C. & N. W.) | 340 We Th Fr Sa Su Mo Tu
+| ar Chicago {Ψ} (C. T.) (C. & N. W. {ditto}) | 100p We Th Fr Sa Su Mo Tu
+---
+| lv Ogden (M. T.) (U. P.) | 700 Tu We Th Fr Sa Su Mo
+| ar Salt Lake City (U. P. {ditto}) | 800 Tu We Th Fr Sa Su Mo
+---
+| lv Ogden (M. T.) (U. P.) | 645 Tu We Th Fr Sa Su Mo
+| ar Denver (U. P. {ditto}) | 740p Tu We Th Fr Sa Su Mo
+| lv Denver (M. T.) (U. P. {ditto}) | 755p Tu We Th Fr Sa Su Mo
+| ar Kansas City (C. T.) (U. P. {ditto}) | 745 We Th Fr Sa Su Mo Tu
+---
+| lv Kansas City (C. T.) (Wabash) | 800 We Th Fr Sa Su Mo Tu
+| ar St. Louis (C. T.) (Wabash {ditto}) | 100p We Th Fr Sa Su Mo Tu
+
+[table 24] Train 24. GOLD COAST
+at: 0.09 0.63 0.51 0.79
+clock: Central, Mountain Standard, California Daylight Saving as marked
+cols: | 24 Ex Ex@2 Ex@3 Ex@4 Ex@5 Ex@6 Ex@7
+reads: down
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+note Ex = The seven columns give the days of an example journey, one for each day of starting.
+| lv San Francisco (Market St.) (S. P.) | 800p Mo Tu We Th Fr Sa Su
+| lv Oakland Pier (S. P. {ditto}) | 835p Mo Tu We Th Fr Sa Su
+| lv Oakland (16th Street) (S. P. {ditto}) | 844p Mo Tu We Th Fr Sa Su
+| lv Sacramento (Cal. Day. Sav. T.) (S. P. {ditto}) | 1140p Mo Tu We Th Fr Sa Su
+| ar Ogden (Mountain Std. time) (S. P. {ditto}) | 600p Tu We Th Fr Sa Su Mo
+---
+| lv Ogden (M. T.) (U. P.) | 650p Tu We Th Fr Sa Su Mo
+| ar Denver (M. T.) (U. P. {ditto}) | 745 We Th Fr Sa Su Mo Tu
+| ar Kansas City (C. T.) (U. P. {ditto}) | 1150p We Th Fr Sa Su Mo Tu
+---
+| lv Ogden (M. T.) (U. P.) | 700p Tu We Th Fr Sa Su Mo
+| ar Omaha (C. T.) (U. P. {ditto}) | 730p We Th Fr Sa Su Mo Tu
+---
+| lv Omaha (C. T.) (Wabash) | 820p We Th Fr Sa Su Mo Tu
+| ar St. Louis (C. T.) (Wabash {ditto}) | 755 Th Fr Sa Su Mo Tu We
+---
+| lv Omaha (C. & N. W.) | 750p We Th Fr Sa Su Mo Tu
+| ar Chicago {Ψ} (C. T.) (C. & N. W. {ditto}) | 730 Th Fr Sa Su Mo Tu We
+
+[table 26-32] Train 26-32. PASSENGER
+at: 0.09 0.81 0.51 0.86
+clock: Central, Mountain Standard, California Daylight Saving as marked
+cols: | 26-32 Ex Ex@2 Ex@3 Ex@4 Ex@5 Ex@6 Ex@7
+reads: down
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+note Ex = The seven columns give the days of an example journey, one for each day of starting.
+| lv San Francisco (Market St.) (S. P.) | 900p Mo Tu We Th Fr Sa Su
+| lv Oakland Pier (S. P. {ditto}) | 955p Mo Tu We Th Fr Sa Su
+| lv Oakland (16th St.) (S. P. {ditto}) | 1006p Mo Tu We Th Fr Sa Su
+| lv Sacramento (Cal. Day. Sav. T.) (S. P. {ditto}) | 130 Tu We Th Fr Su Sa Mo
+| ar Ogden (Mountain Std. time) (S. P. {ditto}) | 1230 We Th Fr Sa Su Mo Tu
+[note] MISPRINT? Train 26-32, leaving Sacramento: the days of the fifth and sixth example columns are printed Su, Sa (Sa, Su expected).
+
+[table 22] Train 22. MAIL
+at: 0.09 0.90 0.51 0.955
+clock: Central, Mountain Standard, California Daylight Saving as marked
+cols: | 22 Ex Ex@2 Ex@3 Ex@4 Ex@5 Ex@6 Ex@7
+reads: down
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+note Ex = The seven columns give the days of an example journey, one for each day of starting.
+| lv San Francisco (Market St.) (S. P.) | 830p Mo Tu We Th Fr Sa Su
+| lv Oakland Pier (S. P. {ditto}) | 905p Mo Tu We Th Fr Sa Su
+| lv Oakland (16th St.) (S. P. {ditto}) | 914p Mo Tu We Th Fr Sa Su
+| lv Sacramento (Cal. Day. Sav. T.) (S. P. {ditto}) | 1210 Tu We Th Fr Sa Su Mo
+| ar Ogden (Mountain Std. time) (S. P. {ditto}) | 630p Tu We Th Fr Sa Su Mo
+
+[equipment] No. 102 - "CITY OF SAN FRANCISCO." Extra Fare. Via S. P.-U. P.-C. & N. W.
+Radio and valet
+Lounge | ★ San Francisco to Chicago | for Pullman passengers
+Standard sleepers | ★ San Francisco to Chicago | sections, roomettes, duplex single rooms, bedrooms, compartments, drawing-rooms
+Chair cars | ★ San Francisco to Chicago | all seats reserved
+Dining car | ★ San Francisco to Chicago
+Coffee shop | ★ San Francisco to Chicago
+Tickets honored - ask agents
+
+[equipment] Train 28 - SAN FRANCISCO OVERLAND. Via S. P.-U. P.-C. & N. W.
+Full lounge car (for Pullman passengers) | ★ San Francisco to Chicago | barber, valet
+Standard sleeper | ★ San Francisco to New York | sections, drawing-room, compartments | on N. Y. C. No. 22 from Chicago
+Standard sleeper | ★ San Francisco to New York | sections, compartments, drawing-room | on Penna. No. 42 from Chicago
+Standard sleeper | ★ San Francisco to Chicago | sections, compartments, drawing-rooms, bedrooms, roomettes
+Standard sleeper | ★ San Francisco to St. Louis | sections, roomettes, bedrooms | No. 28 to Cheyenne, U. P. No. 10 via Denver to Kansas City, Wabash No. 10 to St. Louis
+Standard sleeper | ★ San Francisco to Salt Lake City | sections, drawing-room, compartments | U. P. No. 30 from Ogden
+Dining car | ★ San Francisco to Chicago
+Reclining chair cars | ★ San Francisco to Chicago | all seats in chair cars must be reserved in advance
+Tickets honored - ask agents
+
+[equipment] Train 24 - GOLD COAST. Via S. P.-U. P.-C. & N. W.
+Full lounge car | ★ San Francisco to Chicago | for Pullman car passengers
+Standard sleeper | ★ San Francisco to Washington | sections, drawing-room | B. & O. No. 10-18 from Chicago
+Standard sleeper | ★ San Francisco to Washington | sections, drawing-room | Penna. No. 22 from Chicago
+Standard sleeper | ★ San Francisco to Chicago | sections, drawing-room
+Standard sleeper | ★ San Francisco to Ogden | sections, drawing-room
+Standard sleeper | ★ San Francisco to St. Louis | sections, drawing-room | No. 24 to Omaha, Wabash No. 14 to St. Louis
+Standard sleeper | ★ San Francisco to Kansas City | sections, drawing-room | U. P. No. 38 from Ogden via Denver
+Reclining chair cars and coaches | ★ San Francisco to Chicago
+Reclining chair cars and coaches | ★ San Francisco to Kansas City | U. P. No. 38 from Ogden via Denver
+Dining car | ★ San Francisco to Chicago | does not serve dinner from San Francisco
+News agent car | ★ San Francisco to Ogden
+Tickets honored - ask agents
+
+[equipment] Train 26-32 - PASSENGER
+Standard sleeper | ★ San Francisco to Reno | sections, drawing-room | returns on Train 23
+Coach | San Francisco to Ogden
+
+[equipment] Train 22 - MAIL
+Coach | San Francisco to Ogden

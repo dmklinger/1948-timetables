@@ -1,0 +1,255 @@
+format: 2
+page: rail_0876
+printed: 866
+kind: timetable
+company: Southern Pacific
+text: Southern Pacific Lines
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+text: Sunset and Golden State Routes
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+a = stops to discharge revenue passengers from El Paso and beyond
+b = stops on signal to discharge passengers from Tucson or beyond
+c = stops on signal to receive passengers for Yuma or beyond
+d = stops on signal to discharge revenue passengers from Tucumcari or beyond
+e = stops to discharge revenue passengers from Kansas City or beyond
+f = flag stop
+i = stops on flag for Gila line and Los Angeles passengers
+z = stops to discharge revenue passengers from Wellton or beyond
+♯ = Stops to discharge passengers from Santa Barbara or beyond
+♮ = Time shown is for Eighth Street
+● = Bus
+▲ = Gateway to Hollywood, Beverly Hills, Santa Monica and Pasadena; taxi service available
+Ψ (trident) = Arrives Sacramento 8 30 a.m.
+□ = Stops on flag at Palm Springs to discharge passengers originating Calexico, El Centro and Brawley
+■ = Stops to detrain revenue passengers from El Paso or beyond; also entrain for Colton and beyond
+◊ (diamond with a dot) = Stops to receive revenue passengers for Los Angeles or beyond
+: (two dots over each other) = Stops to leave revenue passengers from Phoenix or beyond; also entrain for Los Angeles or beyond
+△ = Stops to take revenue passengers for Alhambra or beyond
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+√ = Oakland Lark (see the note in the coast line table)
+
+[table 9] Westbound - El Paso to Bowie, Douglas, Tucson, Phoenix and Yuma
+at: 0.11 0.18 0.49 0.88
+date: 1948-01-04
+clock: Mountain
+cols: | 3 5 43 47 1 39
+reads: down
+name 3 = Streamliner Golden State. Extra Fare. Via Columbus and Douglas. (printed sideways)
+name 5 = Argonaut, via Columbus and Douglas. (printed sideways)
+note 47 = Via Columbus and Douglas. (printed sideways)
+name 39 = Imperial. Via Columbus and Douglas. (printed sideways)
+note 43 = Via Lordsburg and Bowie. (printed sideways in the block via Columbus and Douglas)
+name 1 = Sunset Limited. Via Lordsburg and Bowie. (printed sideways in the block via Columbus and Douglas)
+| ^ (Mountain time.) (Union Sta.) LEAVE | AM AM AM AM PM PM
+| 1190 lv El Paso, Tex. {+ ♁} | *1255 *850 *910 *1000 *235p *545p
+| 1226 Afton, N.M. | . . f1006 . - .
+| 1251 Cambray {♁} | . . f1031 . - .
+| 1277 Deming {+ ♁} | . . 1102 . 424p .
+| 1297 Gage {♁} | . . f1127 . - .
+| 1317 Separ {♁} | . . f1153 . - .
+| 1337 Lordsburg {+ ♁} | . . 1230p . 537p .
+| 1357 Steins, N.M. {♁} | . . f1255p . - .
+| 1371 San Simon, Ariz. {♁} | . . f116p . - .
+| 1387 ar Bowie {+ ♁} | . . 142p . 644p .
+---
+| 1387 lv Bowie (To Apache Trail) | . . 300p . . .
+| 1511 ar Globe {+} | . . 710p . . .
+---
+| 0 lv Globe | . . *845 . . .
+| 124 ar Bowie | . . 100p . . .
+---
+| 1387 lv Bowie | . . 142p . 644p .
+| 1411 Willcox {+ ♁} | . . 219p . ■715p .
+| 1421 Cochise {+ ♁} | . . f232p . - .
+| 1431 Dragoon {♁} | . . f246p . - .
+| 1453 Benson {+ ♁} | . . 325p . 815p .
+| 1462 Mescal {♁} | . . - . - .
+| 1482 Vail | . . - . - .
+| 1502 ar Tucson {+ ♁ rail-auto} | . . 440p . 925p .
+---
+| 14 lv Mastodon, N.M. | - - . - . -
+| 73 Columbus {+ ♁} | - 1025 . 1150 . -
+| 117 Hachita {+ ♁} | - f1125 . 1255p . -
+| 165 Rodeo {+ ♁} | - 1235p . 155p . -
+| 202 Cazador, Ariz. | - - . - . -
+| 216 ar Douglas {+ ♁ rail-auto} | 440 140p . 300p . 1010p
+| 216 lv Douglas | 445 155p . 315p . 1017p
+| 238 ar Bisbee Junction {+} | f510 242p . 357p . f1047p
+---
+| 238 lv Bisbee Junc. (Bus) | 515 307p . . . 1052p
+| 246 ar Bisbee (Bus) {+ ♁} | 535 327p . . . 1112p
+---
+| 0 lv Bisbee (Bus) | *445 *140p . *242p . *1022p
+| 8 ar Bisbee Junc. (Bus) | 505 207p . 302p . 1042p
+---
+| 238 lv Bisbee Junction | f510 242p . 357p . f1047p
+| 242 Naco {+ ♁} | - 249p . 405p . -
+| 254 Hereford {+} | - 307p . 425p . -
+| 265 Lewis Springs {♁} | - - . f438p . -
+| 275 Fairbank {+ ♁} | - 335p . 455p . -
+| 339 ar Tucson {rail-auto} | 700 455p . 615p . 1245
+---
+| 1502 lv Tucson | 710 520p 505p 640p 940p 100
+| 1514 Cortaro | - - - - - -
+| 1519 Rillito | - - - - - -
+| 1524 Marana | - - - - - -
+| 1528 Naviska | - - - - - -
+| 1535 Red Rock | - - - - - -
+| 1548 ar Picacho {♁} | - i- - f- - -
+---
+| 0 lv Picacho | - . - f- - -
+| 19 Coolidge | - . 620p 750p - a202
+| 52 Chandler {+} | e◊ . 705p 830p a1129p a236
+| 57 McQueen | - . - - - -
+| 59 Mesa {+} | - . 725p 850p f1139p a246
+| 66 Tempe {+ ♁} | - . 742p 910p - -
+| 75 ar Phoenix (To Apache Trail) {+ ♁} | 929 . 800p 930p 1210 325
+| 75 lv Phoenix {rail-auto} | 942 . 825p 955p 1225 345
+| 91 Litchfield | - . f853p 1025p - -
+| 105 Buckeye | - . f915p 1058p - a423
+| 113 Hassayampa | - . - - - -
+| 158 Hyder (Agua Caliente Springs) | - . 1040p 1215 - -
+| 205 Ming | - . - - - -
+| 211 ar Wellton {♁} | - . f1150p 125 - -
+---
+| 1548 lv Picacho | . i- . . . .
+| 1553 Eloy | . 625p . . . .
+| 1557 Toltec | . bc . . . .
+| 1567 Casa Grande | . 650p . . . .
+| 1588 Maricopa {♁} | . 722p . . . .
+| 1630 Gila {+} | . 840p . . . .
+| 1659 Sentinel | . 922p . . . .
+| 1674 Aztec | . f940p . . . .
+| 1679 Dateland | . f949p . . . .
+| 1693 Mohawk | . f1011p . . . .
+| 1702 Colfred | . - . . . .
+| 1709 Tacna | . - . . . .
+| 1715 Wellton | - f1045p f1150p 125 - -
+| 1739 Blaisdell | - - - - - -
+| 1753 ar Yuma {+ ♁} | 1249p 1140p 1255 230 410 715
+| ^ (Mountain time.) | PM PM AM AM AM AM
+
+[table 9] Westbound - Yuma to San Diego and Los Angeles
+at: 0.48 0.18 0.96 0.60
+date: 1948-03
+clock: California Daylight Saving
+cols: | 3 5 39 43 47 1 451 357
+reads: down
+name 3 = Streamliner Golden State. Extra Fare. (printed sideways)
+name 5 = Argonaut. (printed sideways)
+note 5 = Connects Train 39 at Yuma (printed sideways)
+name 39 = Imperial. (printed sideways)
+name 1 = Sunset Limited. (printed sideways)
+kind 451,357 = Mixed
+| ^ (Cal. "Day. Saving" time.) | PM AM . AM AM AM . .
+| 1753 lv Yuma, Ariz. | *1259p *1210 . *115 *250 *425 . .
+| 1769 Ogilby, Cal. | - - . - - - . .
+| 1818 ar Niland {♁} | 207p 200 AM 305 440 a542 . .
+---
+| 0 lv Yuma (So. Pac.) | . *810 *735 . . *810 . .
+| 9 Cantu (Int.-Cal.) {♁} | . 834 753 . . 834 . .
+| 10 Algodones {♁} | . 838 f755 . . 838 . .
+| 60 Mexicali {♁} | . 1015 f905 . . 1015 Mix. Mix.
+| 61 ar Calexico {+ ♁} | . 1025 910 . . 1025 AM PM
+| 61 lv Calexico (So. Pac.) | . 1032 915 . . 1032 *730 *830p
+| 65 Heber | . - - . . - f737 840p
+| 70 ar El Centro {+ ♁} | . 1045 933 . . 1045 745 915p
+---
+| 0 lv El Centro (S. D. & A. E.) | . *1050 . . . *1050 800 .
+| 55 Jacumba | . 1256p . . . 1256p 1159 .
+| 130 Agua Caliente | . - . . . - - .
+| 132 San Ysidro | . 340p . . . 340p 417p .
+| 143 National City (12th St.) | . - . . . - - .
+| 148 ar San Diego {rail-auto} | . 415p . . . 415p ♮455p .
+---
+| 70 lv El Centro (So. Pac.) | . PM 933 . . PM PM 915p
+| 74 Imperial {+} | . . - . . . . 925p
+| 83 Brawley {+} | . . 952 . . . . 1000p
+| 88 Rockwood | . . - . . . . -
+| 94 Calipatria | . . - . . . . 1015p
+| 102 ar Niland | . . - . . . . 1030p
+---
+| 1818 lv Niland | 207p 200 - 305 440 - . PM
+| 1848 Salton | - - - - - - . .
+| 1862 Mecca | - z312 - f353 f532 - . .
+| 1868 Thermal | - z320 - z400 f550 - . .
+| 1872 Coachella | - z325 - - f558 - . .
+| 1875 Indio | d302p 345 1125 420 620 654 . .
+| 1903 Palm Springs {+ rail-auto} | :336p f435 a□△ 510 710 f732 . .
+| 1912 Cabazon | - - - - f- - . .
+| 1918 Banning | - f510 - z◊ 745 - . .
+| 1924 Beaumont {♁} | - f525 a1237p z◊ 800 807 . .
+| 1939 Redlands {+ ♁} | - f555 - z620 - - . .
+| 1943 Loma Linda | - - - - - - . .
+| 1947 Colton {+ ♁} | a451p 620 120p 640 910 855 . .
+| 1951 Bloomington | - - - - - - . .
+| 1962 Guasti | - - - - - - . .
+| 1966 Ontario (To Upland) {+ ♁} | - f649 - f706 938 - . .
+| 1972 Pomona {+ ♁ rail-auto} | a521p 659 a152p f716 948 z929 . .
+| 1985 Puente | - - - - - - . .
+| 1988 Bassett | - - - - - - . .
+| 1991 El Monte | - z727 - z741 f1015 - . .
+| 1995 San Gabriel | - - - - - - . .
+| 1998 Alhambra (Pasadena) {+ ♁ rail-auto} | 555p 740 235p 751 1025 1004 . .
+| 2004 Los Angeles {+ ♁ rail-auto} | *615p 800 300p 810 1045 1025 . .
+| ^ ARRIVE | PM AM PM AM AM AM . .
+
+[table 9] Los Angeles to San Francisco (Via Coast Line)
+at: 0.48 0.60 0.96 0.80
+date: 1948-03
+clock: California Daylight Saving
+cols: | 71 99 97 69 75
+reads: down
+| ^ LEAVE | AM AM PM PM PM
+| 2004 Los Angeles {rail-auto} | *600 *815 *1215p *755p *900p
+| 2010 lv Glendale {▲ rail-auto} | 620 833 1233p 815p 922p
+| 2107 ar Santa Barbara {rail-auto} | 945 1030 228p 1045p 1137p
+| 2226 ar San Luis Obispo | 135p 1250p 447p 150 228
+| 2359 ar Salinas | 555p 337p 735p 515 542
+---
+| 2359 lv Salinas | . ●345p ●740p ●550 ●550
+| 2381 ar Del Monte | . ●425p ●820p ●630 ●630
+| 2382 ar Monterey | . ●433p ●823p ●633 ●633
+| 2385 ar Pacific Grove | . ●450p ●840p ●650 ●650
+---
+| 2359 lv Salinas | 555p ●345p 735p ●700 ●700
+| 2377 ar Watsonville Junc | 626p . 757p . .
+| 2377 lv Watsonville Junc | ●800p . ●800p . .
+| 2379 ar Watsonville | ●809p ●432p ●809p ●758 ●758
+| 2397 ar Santa Cruz | ●900p ●530p ●900p ●850 ●850
+---
+| 2377 lv Watsonville Junc | 640p - 758p 550 620
+| 2427 ar San Jose {rail-auto} | 755p 458p 856p 658 √725
+| 2444 ar Palo Alto | 837p - - 745 809
+| 2457 ar Burlingame | 901p - - 814 ♯829
+| 2474 San Francisco (3d Street) {rail-auto} | 930p 600p 955p 845 900
+| ^ ARRIVE | PM PM PM AM AM
+[note] √ Oakland Lark leaves San Jose 7 47 a.m., arrives Oakland (First Street) 9 05 a.m., Oakland Pier 9 20 a.m.
+
+[table said] Oakland Lark, San Jose-Oakland
+from: note
+clock: California Daylight Saving
+cols: -
+747 | lv San Jose
+905 | ar Oakland (First Street)
+920 | ar Oakland Pier
+
+[table 9] Los Angeles to San Francisco (Via San Joaquin Valley Line)
+at: 0.48 0.80 0.96 0.88
+date: 1948-03
+clock: California Daylight Saving
+cols: | 51 57 59 55
+reads: down
+| ^ LEAVE | AM PM PM PM
+| 2004 Los Angeles {rail-auto} | *825 *550p *730p *830p
+| 2174 lv Bakersfield {rail-auto} | 116p 1145p 115 450
+| 2281 ar Fresno {rail-auto} | 320p 235 345 900
+| 2487 San Francisco (Market St.) {rail-auto} | 830p 850 Ψ- 720p
+| ^ ARRIVE | PM AM AM PM
+[note] Bus and Street Car service available between Southern Pacific Third Street Station and Ferry Station, San Francisco.
