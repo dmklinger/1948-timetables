@@ -35,7 +35,7 @@ STAR={'*':'daily','†':'except_sunday','‡':'except_saturday','§':'sunday_onl
 HOLY=re.compile(r"(?i)\b(new year|washington's birth|memorial|independence|labor day|thanksgiving|christmas)"); DATED=re.compile(r'(?i)\b(sun|mon|tues|wednes|thurs|fri|satur)day,? (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? (\d+)')
 def dated(m):
     day=['mon','tues','wednes','thurs','fri','satur','sun'].index(m[1].lower()); mon='jan feb mar apr may jun jul aug sep oct nov dec'.split().index(m[2].lower())+1
-    return '' if any(date(y,mon,min(int(m[3]),28 if mon==2 else 30)).weekday()==day for y in(1947,1948)) else m[0]      # 'Friday, November 28' is one day of the year, not every Friday
+    return '' if any(date(y,mon,min(int(m[3]),[31,28,31,30,31,30,31,31,30,31,30,31][mon-1])).weekday()==day for y in(1947,1948)) else m[0]      # 'Friday, November 28' is one day of the year, not every Friday
 STOPS=r'(?:stops?|flag|will not stop|do(?:es)? not stop|denotes train stops)'
 KNOWN=None
 SHORTS={r'\bLtd\b\.?':'Limited',r'\bSan Fran\b\.?':'San Francisco',r'\bLos Ang\b\.?':'Los Angeles',r'\bExp\b\.?(?=$|[.,-]|\s)':'Express',r'\bSpl\b\.?':'Special'}
