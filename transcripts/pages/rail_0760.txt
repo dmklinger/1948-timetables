@@ -1,0 +1,249 @@
+format: 2
+page: rail_0760
+printed: 750
+kind: timetable, stations
+company: Missouri Pacific Lines
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+f = stops on signal
+h = daily, except Saturday and Sunday
+k = Saturday only.
+■ = Arrives 11 50 a.m.
+▲ = Local Freight.
++ = Coupon stations
+♁ = Telegraph stations.
+
+[note] STANDARD-Central time.
+
+[table 87] San Benito-Monte Christo
+at: 0.11 0.13 0.52 0.31
+date: 1948-03-28
+clock: Central
+company: S. B. & R. G. V. Ry.
+cols: 763 751 | 750 762
+kind 751,750 = Local Freight ▲
+. AM | ^ LEAVE] [ARRIVE | PM .
+. †945 | 0 San Benito {+ ♁} | 710p .
+. 1020 | 4.4 La Paloma Junction | 640p .
+. 1037 | 9.4 Los Indios | 620p .
+. 1053 | 10.4 Rangerville | 600p .
+. 1117 | 16.5 Santa Maria {♁} | 537p .
+. 1139 | 23.5 Progreso | 515p .
+. 1240p | 43.6 Hidalgo {♁} | 420p .
+▲ f101p | 51.5 Madero | f350p ▲
+PM 120p | 55.5 arr. Mission {+ ♁} lve. | †330p PM
+k130p PM | 55.5 lve. Mission arr. | PM 320p
+f145p . | 59.7 Alton | . f258p
+f200p . | 62.7 Cantu | . f250p
+225p . | 68.5 Monte Christo | . k225p
+PM . | ^ ARRIVE] [LEAVE | . PM
+
+[table 87a] La Paloma Junction and La Paloma
+at: 0.11 0.31 0.52 0.38
+date: 1948-03-28
+clock: Central
+company: S. B. & R. G. V. Ry.
+cols: 753 | 752
+kind 753,752 = Local Freight ▲
+▲ | ^ LEAVE] [ARRIVE | ▲
+†1010 | 0 La Paloma Junction | 1020
+1015 | 0.2 La Paloma | †1015
+= ARRIVE] [LEAVE
+
+[table 88] San Benito-Rio Hondo
+at: 0.11 0.39 0.52 0.48
+date: 1948-03-28
+clock: Central
+company: S. B. & R. G. V. Ry. Co.
+cols: 757 | 756
+kind 757,756 = Local Freight ▲
+▲ | ^ LEAVE] [ARRIVE | ▲
+†1000 | 0 San Benito {+ ♁} | 1159
+- | 2.0 Place Junction | f1137
+1040 | 9.0 Rio Hondo {♁} | †1110
+= ARRIVE] [LEAVE
+
+[table 89] San Benito, Abney and Port Isabel
+at: 0.11 0.49 0.52 0.60
+clock: Central
+company: S. B. & R. G. V. Ry. Co.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | San Benito | .
+. | 0 Place Junction | .
+. | 8.5 Laureles | .
+. | 14.7 Bayview | .
+. | 18.0 Abney | .
+. | 21.5 Esoes | .
+. | 30.7 Port Isabel | .
+
+[table 90] New Iberia & Northern R.R.
+at: 0.11 0.60 0.52 0.775
+clock: Central
+company: New Iberia & Northern R.R.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Port Barre | .
+. | 0.6 Port Barre Junction | .
+. | 11.1 Arnaudville | .
+. | 25.5 Parks | .
+. | 39.3 Loreauville | .
+. | 43.5 Morbihan | .
+. | 46.9 New Iberia | .
+. | 52.1 Olivier | .
+. | 58.9 Jeanerette | .
+. | 62.7 Sorrell | .
+. | 64.5 Adeline | .
+. | 68.4 Charenton | .
+. | 73.6 Oaklawn | .
+. | 77.8 Sterling Junction | .
+. | 79.2 Franklin | .
+. | 82.4 Garden City | .
+. | 84.7 Centerville | .
+. | 87.9 Shadyside | .
+
+[note] Table 91-Jefferson Island Branch.-(N. I. & N. R.R.)-New Iberia to Jefferson Island (9.9 miles). Freight service only.
+
+[table 92] Crowley Branch
+at: 0.11 0.805 0.52 0.86
+clock: Central
+company: N. O. T. & M. Ry.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Eunice | .
+. | 7.1 Mowata | .
+. | 12.1 Maxie | .
+. | 21.9 Crowley | .
+
+[note] Table 93-Erwinville Branch.-(N. O. T. & M. Ry.)-Erwinville Junction to Mix (12.5 miles). Freight service only.
+
+[table 94] Raymondville and San Juan
+at: 0.53 0.12 0.95 0.23
+clock: Central
+company: St. L. B. and M. Ry.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Raymondville | .
+. | 8.6 La Sara | .
+. | 15.1 Hargill | .
+. | 22.8 Faysville | .
+. | 30.4 Edinburg | .
+. | 38.1 San Juan | .
+
+[table 95] Hargill and Weslaco
+at: 0.53 0.23 0.95 0.31
+date: 1948-03-28
+clock: Central
+company: St. L. B. and M. Ry.
+cols: 655 653 | 652 656
+kind 655,653,652,656 = Local Freight ▲
+▲ ▲ | ^ LEAVE] [ARRIVE | ▲ ▲
+k115p h1215p | 0 Hargill {♁} | 140p 340p
+130p 1230p | 5.8 Monte Alto | 125p 325p
+145p 1255p | 11.0 Ed Couch {♁} | h100p 305p
+220p . | 21.0 arr. Weslaco {+ ♁} lve. | . k220p
+
+[table 96] Victoria, Austwell and Seadrift
+at: 0.53 0.31 0.95 0.475
+date: 1948-03-28
+clock: Central
+company: St. L. B. and M. Ry.
+cols: 549 553-555 | 548 552-554
+kind 549,553-555,548,552-554 = Local Freight ▲
+▲ . | ^ LEAVE] [ARRIVE | ▲ .
+†900 . | 0 Victoria {+ ♁} | 730 .
+f930 . | 4.5 Hughes | f700 .
+- . | 8.4 Dernal | - .
+1000 ▲ | 13.6 ar. Bloomington {+} lv. | †630 ▲
+. †800 | 13.6 lv. Bloomington {♁} ar. | . 150p
+. 820 | 18.6 arr. Heyser lve. | . 126p
+---
+. 820 | 18.6 lve. Heyser arr. | . 1100
+. 905 | 29.1 Tivoli {♁} | . 1015
+. f915 | 31.3 Maudlow | . f1005
+. 935 | 35.0 arr. Austwell {+ ♁} lve. | . †945
+---
+. 1100 | 18.6 lve. Heyser arr. | . 126p
+. f1121 | 23.9 Green Laké | . f105p
+. f1135 | 27.6 Long Mott | . f1250p
+. 1159 | 33.3 Seadrift {♁} | . †1225p
+= ARRIVE] [LEAVE
+
+[table 97] Faysville and Monte Christo
+at: 0.53 0.475 0.95 0.52
+clock: Central
+company: St. L. B. and M. Ry.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Faysville | .
+. | 10.4 Monte Christo | .
+
+[table 98] Santa Monica Branch
+at: 0.53 0.52 0.95 0.59
+clock: Central
+company: St. L. B. and M. Ry.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Raymondville | .
+. | 7.9 San Perlita | .
+. | 11.5 Willamar | .
+. | 18.0 Santa Monica | .
+
+[table 99] San Antonio and Jourdanton
+at: 0.53 0.59 0.95 0.68
+clock: Central
+company: S. A. S. Ry.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 San Antonio | .
+. | 5.2 South San Antonio | .
+. | 13.0 Von Ormy | .
+. | 16.0 Kirk | .
+. | 21.0 Somerset | .
+. | 36.0 Poteet | .
+. | 45.0 Jourdanton | .
+
+[table 100] Anchor-Hoskins-Freeport
+at: 0.53 0.68 0.95 0.80
+clock: Central
+company: H. & B. V. Ry.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Anchor | .
+. | 4.4 Angleton | .
+. | 11.7 Ross | .
+. | 13.9 Clute | .
+---
+. | 0 Hoskins | .
+. | 4.6 Mims | .
+. | 8.9 Stratton Ridge | .
+. | 12.9 Hoskins Junc. | .
+---
+. | 15.8 Hoskins Junc. | .
+. | 19.8 Velasco | .
+. | 21.5 Freeport | .
+
+[table 101] Newton and Orange
+at: 0.53 0.80 0.95 0.95
+clock: Central
+company: O. & N. W. R.R.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Newton | .
+. | 7.8 Howards | .
+. | 11.9 Bleakwood | .
+. | 18.4 Call | .
+. | 29.8 Bessmay | .
+. | 31.6 Buna | .
+. | 34.5 Bunker Hill | .
+. | 41.8 Robertson | .
+. | 43.3 Gist | .
+. | 47.3 Texla | .
+. | 48.8 Mauriceville | .
+. | 53.9 Peveto | .
+. | 56.0 Bancroft | .
+. | 59.0 Doc Brown | .
+. | 61.5 Orange | .

@@ -1,0 +1,219 @@
+format: 2
+page: rail_0763
+printed: 753
+kind: timetable
+company: Missouri-Illinois Railroad Company
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+f = Stops on signal for passengers
+▲ = Traffic between Kellogg, Ill., and Thomure, Mo., the operation is by Car Ferry
+
+[note] STANDARD-Central time.
+
+[table Salem-Kellogg] Between Salem and Kellogg
+at: 0.11 0.10 0.52 0.415
+date: 1946-06-09
+clock: Central
+cols: 69 63 91 1 | 2 68 62 90
+kind 69,63,68,62 = Red Ball Freight
+kind 91,90 = Local Freight
+kind 1,2 = Local Passenger
+note 2 = No. 2 will wait at Coulterville, Ill., not to exceed 15 minutes, for Illinois Central R.R. trains Nos. 201 and 202 when passengers are reported.
+. PM AM AM | ^ LEAVE] [ARRIVE | PM . AM PM
+. *200p †730 †850 | 0 Salem | 445p . 1100 115p
+. 211p 740 f858 | 3.09 Selmaville | f436p . 1050 1250p
+. 225p 751 f907 | 6.57 Robinett | f426p . 1017 1225p
+. 240p 804 - | 11.12 Branch Junction | - . 950 1206p
+. 242p 809 f924 | 12.00 Central City | f410p . 945 1201p
+. 247p 814 928 | 13.56 Centralia | 407p . 940 1155
+. 310p 1130 f940 | 18.21 Noltings | f350p . 835 940
+. 316p 1140 f945 | 20.76 Alda | f344p . 825 932
+. 338p 1159 950 | 23.20 Hoyleton | 338p . 815 925
+. 400p 1215p f958 | 26.81 Huegely | f331p . 805 915
+. 425p 1235p 1010 | 32.64 L. & N. Junction | 321p . 740 855
+---
+. . 1245p 1015 | 33.21 Nashville | 317p . 735 850
+---
+. 425p 110p 1017 | 32.64 L. & N. Junction | 313p . 725 840
+. - 120p f1022 | 35.56 Kempside | f308p . 715 830
+. 440p 128p f1026 | 37.62 Cordes | f303p . 700 820
+. 455p 140p 1032 | 40.90 Oakdale | 256p . 645 810
+. 510p 150p f1039 | 44.35 McKinley | f249p . 625 750
+. . . 1047 | 48.70 Coulterville {braced, upper line} | 240p . 550 720
+. . . . | 48.70 Coulterville {braced, lower line} {ditto} | 212p . . .
+note 62,90 rows Coulterville = one time printed for both lines of the brace
+PM 620p 300p 1100 | 55.99 Sparta | 158p AM 520 650
+*730p 635p 330p 1110 | 57.45 Mo.-Ill. Shops | 152p 215 *500 †630
+745p PM PM 1116 | 60.88 Schulines | 145p 205 AM AM
+800p . . 1123 | 64.79 Walsh | 139p 155 . .
+810p . . f1130 | 68.51 Pautler | f132p 145 . .
+815p . . 1135 | 69.67 Evansville | 127p 125 . .
+825p . . f1139 | 71.10 Clark | f120p 120 . .
+840p . . f1148 | 75.80 Collins | f110p 100 . .
+845p . . f1153 | 76.90 Roots | f106p 1250 . .
+930p . . f1157 | 78.45 Flinton | f102p 1245 . .
+1000p . . 1205p | 81.84 Kellogg {▲} | †1250p *1201 . .
+PM . . PM | ^ ARRIVE] [LEAVE | PM AM . .
+
+[table Thomure-Bismarck] Between Thomure and Bismarck
+at: 0.53 0.10 0.78 0.31
+date: 1946-06-09
+clock: Central
+cols: 93 | 92
+kind 93,92 = Local Freight
+AM | ^ LEAVE] [ARRIVE | AM
+*1235 | 83.00 Thomure {▲} | 810
+120 | 85.00 Ste. Genevieve | 800
+f130 | 87.07 Mosher | f750
+f140 | 89.75 Marlo | f740
+f150 | 91.69 Zell | f735
+f210 | 95.70 New Offenburg | f725
+220 | 97.46 Weingarten | 720
+f240 | 101.60 Millers | f708
+f300 | 105.13 Sprott | f700
+f315 | 110.77 Ogborn | f640
+f320 | 112.88 Hurryville | f630
+f325 | 115.26 Esther | f615
+330 | 116.53 Flat River | 610
+f335 | 117.09 Central | f605
+f337 | 117.70 Elvins | f538
+340 | 118.20 Derby | 535
+400 | 126.14 Bismarck | *500
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table Riverside-Derby] Between Riverside and Derby
+at: 0.53 0.31 0.96 0.51
+date: 1946-06-09
+clock: Central
+cols: 95 97 | 98 96
+kind 95,97,98,96 = Local Freight
+. . | 0 lve. Riverside arr. | . .
+*1000p . | 1.96 Herculaneum | . 655p
+1015p . | 5.20 Festus (Crystal City) | . 635p
+- . | 7.94 Howe | . -
+1040p . | 11.92 Plattin | . 605p
+- . | 14.71 Flucom | . -
+1113p . | 18.65 Burnside | . 540p
+- . | 20.69 Valles Mines | . -
+- . | 23.46 Tunnel | . -
+- . | 24.40 Silver Springs | . -
+1155p *405 | 31.14 Bonne Terre | 1145 *445p
+. 423 | 35.63 Desloge | 1125 .
+. - | 36.43 St. Francois | - .
+. 427 | 37.18 Flat River | 1115 .
+. 430 | 37.69 Rivermines | 1110 .
+. - | 38.36 Elvins | - .
+. 435 | 38.81 arr. Derby Junction lve. | *640 .
+
+[table Bonne-Leadwood] Between Bonne Terre and Leadwood
+at: 0.11 0.415 0.34 0.505
+date: 1946-06-09
+clock: Central
+cols: 65 | 66
+kind 65,66 = Local Freight
+= LVE.] [ARR.
+†800 | 0 Bonne Terre | 1025
+840 | 6.64 Leadwood | †945
+= ARR.] [LVE.
+
+[table Sparta-Shaws Mine] Sparta and Shaws Mine
+at: 0.34 0.415 0.52 0.505
+clock: Central
+cols: - | -
+note #1,#2 = Service temporarily discontinued.
+. | 0 Sparta | .
+. | 1.0 Eden Mine | .
+. | 1.6 Moffat Mine | .
+. | 2.8 Shaws Mine | .
+
+[table RGS] The Rio Grande Southern Railroad
+at: 0.11 0.51 0.52 0.95
+date: 1945-07
+clock: Mountain
+company: The Rio Grande Southern Railroad
+cols: 371 | 372
+* = Daily
+f = flag stop to receive or discharge passengers.
+♮ = Connection between Vance Junction and Telluride by bus.
+● = Via Bus.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+= (D.&R.G.W.) Via Bond.
+*805p | lve + Denver arr | 720
+710 | + Grand Junction {♁} | 850p
+●1010 | + Montrose {♁} | 600p
+●1100 | arr Ridgway lve | ●420p
+---
+= (Rio Grande Southern.)
+*1250p | 0 lve + Ridgway (1) {♁} arr | 105p
+f104p | 5.2 Hagen | f1252p
+f131p | 9.6 Valley View | f1239p
+153p | 13.3 Peak | 1230p
+f220p | 22.2 Brown | f1154
+240p | 26.6 Placerville {♁} | 1140
+f246p | 29.1 Fall Creek | f1117
+f256p | 32.6 Wilson | f1107
+318p | 37.8 arr Vance Junc. lve | 1052
+---
+♮349p | 45.1 arr + Telluride {♁} lve | ♮1030
+♮244p | 45.1 lve Telluride arr | ♮1130
+. | 47.4 Pandora | .
+---
+318p | 37.8 lve Vance Junc. (2) arr | 1052
+f329p | 41.3 Ames | f1041
+347p | 45.0 Ophir | 1030
+f352p | 46.7 Matterhorn | f1024
+f403p | 49.1 Trout Lake | f1016
+415p | 52.6 Lizard Head | 1005
+f423p | 55.7 Gallagher | f954
+456p | 66.2 + Rico {♁} | 920
+f516p | 74.5 King | f849
+f530p | 80.2 Bear Creek | f834
+f543p | 85.9 Muldoon | f818
+f607p | 96.3 Stapleton | f747
+621p | 102.3 arr + Dolores {♁ ‖} lve | *730
+= Freight Service only. (Dolores to Durango, both columns)
+. | 102.3 Dolores | .
+. | 111.8 Glencoe | .
+. | 115.6 Millwood | .
+. | 121.5 Mancos | .
+. | 125.3 Menefee | .
+. | 136.5 Kane | .
+. | 141.2 Cima | .
+. | 145.6 Hesperus | .
+. | 154.2 Pine Ridge | .
+. | 157.1 Porter | .
+. | 162.6 Durango (3) | .
+
+[note] STANDARD-Mountain time. (Rio Grande Southern)
+[note] Rio Grande Southern, Connections.-(1) With Ouray Branch of Denver & Rio Grande Western R.R. (2) With Telluride Branch, Rio Grande Southern R.R. (3) With Alamosa to Silverton and Farmington Branches of Denver & Rio Grande Western R.R.
+
+[table GHH] Galveston, Houston & Henderson Railroad
+at: 0.53 0.51 0.96 0.73
+date: 1948-03
+clock: Central
+company: Galveston, Houston & Henderson Railroad
+cols: 21 | 22
+* = Daily
+f = flag stop.
+♁ = Telegraph stations.
+note 21,22 = I.-G. N.
+= LEAVE] [ARRIVE
+*225p | 0 Houston (1) (I.-G. N. Union Sta.) {♁} | 1115
+- | 5.8 Harrisburg (2) {♁} | f1054
+251p | 10.5 Dumont | 1046
+259p | 14.2 Genoa {♁} | 1040
+313p | 21.6 Webster | 1027
+318p | 24.2 League City | 1022
+326p | 28.6 Dickinson | 1016
+f338p | 36.2 La Marque {♁} | 1005
+f345p | 38.6 Texas City Junction (3) {♁} | f1001
+- | 42.7 Virginia Point (4) | -
+410p | 49.5 arr. Galveston {♁} lve. | *940
+
+[note] Galveston, Houston & Henderson, Connections.-(1) With lines diverging. (2) With Tex. & New Orleans R.R. (3) With Texas City Term. Co. (4) With Tex. & New Orleans R.R. and Gulf, Colo. & S. F. Ry.
+[note] Houston Belt & Terminal Railway Co. General Offices-Union Station, Houston, Tex. Operating Union Station and Freight and Passenger Terminals of The Beaumont, Sour Lake & Western Railway Company. The St. Louis, Brownsville and Mexico Railway Company. Gulf, Colorado & Santa Fe Railway Company. Burlington-Rock Island Railroad Company. Also Passenger Terminals of International-Great Northern Railroad. Connections.-With all lines entering Houston, Tex. November, 1947.
+[skipped] names of officers of the companies
