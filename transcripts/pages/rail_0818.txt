@@ -1,0 +1,210 @@
+format: 2
+page: rail_0818
+printed: 808
+kind: timetable
+company: Chicago and North Western System
+text: 1848 - A Century of Transportation Service - 1948
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+a = Monday, Wednesday and Friday.
+c = Tuesday, Thursday and Saturday.
+f = Stops on signal to receive or discharge passengers.
+k = Saturday only.
+n = Via bus; times shown are at railroad station.
+o = Stops to discharge revenue passengers from Salem and beyond.
+# = Stops to leave passengers from west of Emerson or to take for points beyond Sioux City.
+⊡ = Motor between Ames and Huron.
+☽ = Via Blencoe.
+Ψ = Stops to receive passengers for Chicago.
+● = Via bus; times shown are at bus stations.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Equipment, see pages 791-795.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 50] Omaha-Sioux City-Huron-Aberdeen-Oakes-Jamestown
+at: 0.11 0.14 0.54 0.74
+date: 1948-02-08
+clock: Central
+cols: 37 202-1 204-9-23 | 24-10-203 2-201 38
+kind 37,38 = Mixed
+note 204-9-23 rows Omaha to Sioux City = column split in two: left half via bus, right half by rail
+note 24-10-203 rows Omaha to Sioux City = column split in two: left half via bus, right half by rail
+note 204-9-23 rows Omaha to Sioux City = The marks over the two halves are †AM (bus) and AM (rail).
+note 24-10-203 rows Omaha to Sioux City = The marks over the two halves are PM (bus) and PM (rail).
+note 204-9-23,24-10-203 rows Council Bluffs = In the bus half stands the sign ☽ (Via Blencoe) instead of a time.
+note 24-10-203 rows Missouri Val. = Blank (dots) in the bus half, dashes in the rail half.
+note 202-1 rows Hurley to Unityville = Motor Sioux City to Huron.
+note 204-9-23 rows Salem to Huron = Motor Sioux City to Huron.
+note 24-10-203 rows Salem to Huron = Motor Huron to Sioux City.
+note 2-201 rows Hurley to Salem = Motor Huron to Sioux City.
+note 202-1 rows Huron to Oakes = Mixed train Huron to Oakes.
+note 2-201 rows Huron to Oakes = Mixed train Oakes to Huron.
+. PM †AM | ^ (Central time.) | PM AM .
+. ‡1025p ●930/†900 | lve 0 Omaha {+ ♁ rail-auto} arr | ●715p/835p 745 .
+. 1035p ./915 | lve 1.4 C. B. Transfer {♁} arr | ./820p 728 .
+. 1045p ./925 | lve 2.8 Council Bluffs {+ ♁} arr | ./808p 710 .
+. 1130p ./1015 | lve 24.2 Missouri Val. {+ ♁} arr | - - .
+. 1222 ./1115 | lve 62.9 Onawa {+ ♁} arr | ./650p 545 .
+. 105 n1240p/1201p | ar 100.1 Sioux City {♁ rail-auto} lv | n405p/605p 500 .
+---
+. 130 †320p | lve 0 Sioux City {+} arr | 200p 305 .
+. - 355p | 18.3 Merrill {♁} | 114p - .
+. 212 406p | 25.0 Brunsville {♁} | 103p f212 .
+. 222 417p | 31.5 Craig {♁} | 1252p f201 .
+. - f427p | 36.7 McNally | f1242p - .
+. 247 445p | arr 43.1 Hawarden {+ ♁} lve | 1230p 135 .
+. 252 450p | lve 43.1 Hawarden arr | 1230p 130 .
+. 312 510p | 51.7 Alcester {+ ♁} | 1212p 115 .
+Mix 330 527p | 60.5 Beresford {+ ♁} | 1155 100 Mix.
+AM 352 545p | arr 70.7 Centerville {+ ♁} lve | 1135 1234 AM
+---
+†615 . . | lve 0 Centerville arr | . . 1015
+642 . . | 10.5 Wakonda {♁} | . . 946
+740 . . | arr 28.5 Yankton {+ ♁} lve | . . †900
+---
+AM 352 545p | lve 70.7 Centerville {+ ♁} arr | 1135 1234 AM
+. f403 f556p | 77.3 Hooker | 1123 - .
+. 415 608p | 83.8 Hurley {♁} | 1112 1208 .
+. 432 624p | 92.7 Parker {+ ♁} | 1059 1152p .
+. 448 641p | 100.3 Monroe {♁} | 1046 f1136p .
+. 505 656p | 109.0 Canistota {♁} | 1033 1121p .
+. 525 710p | arr 119.1 Salem {+ ♁} lve | 1015 †1105p .
+---
+. . 730p | lve 0 Salem arr | 1015 . .
+. . 830p | arr 32.4 Mitchell {+ ♁} lve | †920 . .
+---
+. †1030 . | lve 0 Salem arr | . 700p .
+. 1155 PM | arr 39.6 Sioux Falls lve | AM †545p .
+. AM †545p | lve 0 Sioux Falls {+} arr | †1155 PM .
+. . 700p | arr 39.6 Salem lve | †1030 . .
+---
+. 525 740p | lve 119.1 Salem {+ ♁} arr | 1015 1105p .
+. f535 f750p | 125.2 Unityville | 947 - .
+. 546 800p | 131.2 Canova {♁} | 938 1030p .
+. 603 816p | 141.3 Vilas {♁} | 923 1012p .
+. f610 f823p | 146.1 Argonne {♁} | 913 - .
+. f623 836p | 153.8 Carthage {♁} | 900 948p .
+. f635 848p | 160.7 Esmond {♁} | 848 - .
+. 650 910p | 169.3 Iroquois {♁} | 833 918p .
+. o706 o922p | 178.6 Cavour {♁} | 815 - .
+. ‖720 940p | arr 187.4 Huron {+ ♁} lve | †800 840p .
+. 915 PM | lve 187.4 Huron arr | AM 720p .
+. 945 . | 199.8 Broadland {♁} | . 645p .
+. 1005 . | 209.6 Hitchcock {♁} | . 625p .
+. f1025 . | 220.0 Crandon {♁} | . f605p .
+. 1101 . | arr 227.8 Redfield {+ ♁} lve | . 550p .
+. 1101 . | lve 227.8 Redfield arr | . 550p .
+. 1120 . | 237.8 Athol {♁} | . 510p .
+. 1140 . | 248.0 Northville {♁} | . 445p .
+. 1155 . | 254.0 Mansfield {♁} | . 429p .
+. - . | 261.4 Rudolph | . f410p .
+. 105p . | 270.0 Aberdeen {+ ♁} | . 345p .
+. f125p . | 278.5 Ordway | . f255p .
+. 140p . | 284.2 Columbia {♁} | . 240p .
+. 210p . | 295.9 Houghton {♁} | . 210p .
+. 230p . | 304.6 Hecla, S.D {♁} | . 135p .
+. 250p . | 313.5 Ludden, N.D {♁} | . 110p .
+. 315p . | arr 325.5 Oakes {+ ♁} lve | . †1245p .
+---
+. PM . | lve 325.5 Oakes arr | . 1235p .
+. . . | 394.5 Jamestown | . †850 .
+. . . | ^ ARR.] (No. Pac. Ry.) [LVE. | . AM .
+
+[table 51] Chicago, Harvard and Caledonia
+at: 0.54 0.16 0.96 0.28
+date: 1947-09-28
+clock: Central
+cols: 509 507 | 528 508
+PM AM | ^ LVE.] (Cent. time.) [ARR. | AM PM
+k110p *100 | Chicago {+ ♁ rail-auto} | 915 940p
+---
+PM AM | ^ (Central time.) LEAVE] [ARRIVE | AM PM
+k233p *240 | 0 Harvard {+ ♁} | 740 806p
+250p f250 | 6.8 Capron {+ ♁} | 733 Ψ757p
+258p f300 | 11.9 Poplar Grove {♁} | 724 -
+305p 310 | 15.5 Caledonia {♁} | †718 †-
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 52] Des Moines, Huron, Pierre and Rapid City
+at: 0.54 0.30 0.96 0.54
+date: 1948-02-29
+clock: Central; Rapid City Mountain
+cols: 50-52-23 | 24-57-59
+⊡ | ^ (Central time.) | ⊡
+†140{AM} | lv 0 Des Moines {+ ♁ rail-auto} ar | ¶1245{AM}
+240{»} | arr 34.5 Ames {+ ♁} lve | 1145p{PM}
+605{»} | lve 34.5 Ames arr | 935p{»}
+617{»} | 41.5 Gilbert | f917p{»}
+635{»} | 47.5 Story City {+ ♁} | 907p{»}
+f643{»} | 50.8 Randall {♁} | f901p{»}
+700{»} | arr 56.7 Jewell {+ ♁} lve | 850p{»}
+725{»} | lve 56.7 Jewell arr | 840p{»}
+737{»} | arr 64.0 Kamrar {♁} lve | 828p{»}
+758{»} | 71.3 Webster City {+ ♁} | 813p{»}
+811{»} | 78.5 Woolstock {♁} | 752p{»}
+825{»} | arr 86.1 Eagle Grove {+ ♁} lve | 740p{»}
+1104{AM} | 154.2 Sioux Rapids {+ ♁} | 500p{»}
+1251p{PM} | 204.8 Alton {+ ♁} | 325p{»}
+450p{»} | 231.1 Hawarden {+ ♁} | 230p{PM}
+710p{»} | arr 307.1 Salem {+ ♁} lve | †1015{AM}
+740p{»} | lve 307.1 Salem arr | 1015{»}
+940p{PM} | 375.4 Huron {+ ♁} | †800{AM}
+. | ^ ARRIVE] [LEAVE | .
+---
+¶130{AM} | arr 494.5 Pierre (C.T.) {+ ♁} lve | †225{AM}
+¶645{AM} | 662.2 Rapid City (M.T.) {+ ♁} | ‡800p{PM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table 53] Omaha, Emerson and Sioux City
+at: 0.54 0.55 0.96 0.77
+date: 1948-02-08
+clock: Central
+cols: 10 | 9
+. | ^ LVE.] (Cent. time.) [ARR | .
+*620p{PM} | 0 Omaha (Webster St.) {+ ♁ rail-auto} | 1245p{PM}
+650p{»} | 16.0 Fort Calhoun | f1209p{PM}
+707p{»} | 24.8 Blair {+ ♁} | 1153{AM}
+721p{»} | 34.9 Herman | 1132{»}
+735p{»} | 42.0 Tekamah {+ ♁} | 1120{»}
+751p{»} | 51.2 Craig {♁} | 1059{»}
+805p{»} | 57.8 Oakland {+ ♁} | 1046{»}
+817p{»} | 64.6 Lyons {+} | 1033{»}
+830p{»} | 72.2 Bancroft {+} | 1020{»}
+846p{»} | 81.8 Pender {+ ♁} | 1003{»}
+915p{»} | 94.3 Emerson {+ ♁} | 940{»}
+#938p{»} | 106.9 Hubbard | f907{»}
+#945p{»} | 111.2 Coburn {♁} | -
+#953p{»} | 116.3 Dakota City | 851{»}
+#958p{»} | 119.5 S. Sioux City (Neb.) | 845{»}
+1015p{PM} | 123.4 Sioux City {+ ♁} | *830{AM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table 54] Carroll, Audubon and Harlan
+at: 0.54 0.77 0.96 0.92
+date: 1948-02-29
+clock: Central
+cols: 515 417 | 416 514
+kind 515,417,416,514 = Mixed
+AM AM | ^ (Central time.) | PM PM
+a1115 c1030 | lve 0 Carroll {+ ♁} arr | 500p 700p
+- - | 8.6 Halbur | - -
+1225p 1215p | arr 17.3 Manning {+ ♁} lve | 345p 545p
+. 1240p | 24.8 Gray | 300p .
+. 100p | 30.4 Ross | 235p .
+. 115p | arr 34.6 Audubon {+ ♁} lve | c215p .
+---
+1245p PM | lve 17.3 Manning {+ ♁} arr | PM 530p
+110p . | 22.8 Botna | . 500p
+140p . | 28.9 Irwin {♁} | . 445p
+200p . | 34.8 Kirkman {♁} arr | . 420p
+215p . | 41.1 Harlan {+ ♁} | . a400p
+PM . | ^ ARRIVE] [LEAVE | . PM

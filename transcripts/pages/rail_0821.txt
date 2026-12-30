@@ -1,0 +1,233 @@
+format: 2
+page: rail_0821
+printed: 811
+kind: timetable
+company: Chicago and North Western System
+text: 1848 - A Century of Transportation Service - 1948
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = daily, except Sunday, via motor train
+c = stops to leave passengers from east of Winona
+f = stops on signal to receive or discharge passengers
+n = stops on signal to receive passengers for Mankato and beyond
+o = stops on signal to receive passengers for La Crosse and beyond
+q = stops to discharge passengers from Milwaukee and beyond
+r = stops to receive passengers
+s = stops Sunday only
+t = stops on signal to take passengers for Winona and beyond
+u = stops to discharge passengers
+v = on Sunday leaves Madison 5 00 p.m., Janesville 5 54 p.m., Beloit 6 17 p.m., Harvard 6 56 p.m., arrives Chicago 8 30 p.m.
+x = stops week-days on signal to take for Mankato and beyond or to leave passengers from Rochester and beyond
+y = stops on signal to receive passengers for Milwaukee and beyond
+z = stops to leave from Mankato and beyond and on signal to take for Tracy and beyond
+◊ (diamond with a dot) = Daily bus service between Deadwood and Lead
+■ = Daily motor bus service; see Table 59
+# = Stops to discharge revenue passengers from Brookings and beyond
+: = Bus between Oral and Hot Springs
+● = Monday, Wednesday and Friday
+□ = Tuesday, Thursday and Saturday
+♮ = Stops to receive revenue passengers for Wyeville and beyond
+þ = Stops to receive revenue passengers for regular stops beyond
+Ψ = Stops to discharge revenue passengers from Pierre or beyond or on signal to receive for Mankato or beyond
+▲ = Stops to discharge revenue passengers from Pierre and beyond
+☽ = Stops on signal to receive revenue passengers for Rochester and beyond
+√ = Arrives 8 55 p.m.
+◆ = Connection to and from La Crosse for these trains made by bus at Onalaska, running time 20 minutes.
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[table said] Sunday times of column 504-508-522
+from: note v
+cols: 504-508-522
+500p | lv Madison
+554p | lv Janesville
+617p | lv Beloit
+656p | lv Harvard
+830p | ar Chicago
+
+[table 67] Chicago to La Crosse, Winona, Rochester, Pierre, Black Hills (Chicago to Tracy)
+at: 0.10 0.14 0.57 0.89
+date: 1947-09-28
+clock: Central
+cols: 433 515 401-419-503 501-503 | 514-418-400 514 504-508-522 434
+kind 433,434 = Mixed
+name 401-419-503 rows Onalaska to St. Charles = Minnesota "400". (printed sideways across these rows)
+name 514-418-400 rows Minnesota City to Haverhill = Minnesota "400". (printed sideways across these rows)
+note 401-419-503 rows South Randolph to Grand Marsh = Transfer at Wyeville.
+note 514-418-400 rows South Randolph to Grand Marsh = Transfer at Wyeville.
+[note] Note ◆ - Connection to and from La Crosse for these trains made by bus at Onalaska, running time 20 minutes.
+. PM PM AM | ^ (Central time.) LEAVE] [ARRIVE | PM AM PM .
+. *930p *245p *900 | 0 Chicago {+ ♁ rail-auto} | 900p 630 v940p .
+. 1042p . 1021 | 62.7 Harvard {+ ♁} | . 505 v810p .
+. . . 1102 | 91.0 Beloit {+ ♁} | . . v703p .
+. 1119p . 1130 | 103.3 Janesville, Wis. {+ ♁} | . 420 v625p .
+. 1225 . 1235p | 129.7 Madison {+ ♁ rail-auto} | . 320 v510p .
+. 110 . 150p | 166.6 Baraboo {+ ♁} | . 215 320p .
+. 300 . 320p | 203.9 Elroy {+ ♁} | . 130 210p .
+. 312 . 330p | 210.1 Kendalls {♁} | . 1256 128p .
+. 334 . 350p | 219.3 Wilton {♁} | . 1237 109p .
+. 347 . 402p | 224.8 Norwalk {+ ♁} | . 1226 1258p .
+. 424 . 441p | arr 237.6 Sparta {+ ♁} lve | . 1201 1235p .
+---
+. . r257p . | 12.0 Evanston {+} | u845p . . .
+. . - . | 35.9 Waukegan {+ ♁ rail-auto} | - . . .
+. . - . | 51.6 Kenosha {+ ♁} | - . . .
+Mix. . ♮336p . | 61.9 Racine {+ ♁} | - . . Mix.
+AM . 400p . | ar 85.0 Milwaukee {+ rail-auto} lv | 745p . . PM
+●700 . 400p . | lve 85.0 Milwaukee {♁} arr | 740p . . 300p
+800 . - . | 107.7 Sussex {♁} | - . . 200p
+835 . - . | 114.6 North Lake {♁} | - . . 130p
+855 . - . | 119.7 Mapleton {♁} | - . . 110p
+915 . - . | 123.5 Ashippun | - . . 100p
+935 . - . | 129.7 Lebanon {♁} | - . . 1230p
+1030 . - . | 136.5 Clyman Junc. {♁} | - . . 1210p
+1040 . - . | 141.6 North Lowell {♁} | - . . 1115
+1130 . 457p . | 148.0 So. Beaver Dam; Beaver Dam {+ ♁ one line of times} | 645p . . 1100
+1148 . - . | 155.6 South Randolph {♁} | - . . 1015
+1215p . - . | 162.0 Friesland {♁} | - . . 1000
+1225p . - . | 167.9 Engle | - . . 935
+100p . - . | 170.8 Dalton {♁} | - . . 930
+130p . - . | 181.0 Glenoak {♁} | - . . 855
+200p . - . | 191.5 Oxford {♁} | - . . 815
+215p . - . | 197.0 Brooks {♁} | - . . 755
+230p . - . | 202.4 Grand Marsh {♁} | - . . 740
+255p . 554p . | 209.5 Adams {+ ♁} | 554p . . □720
+PM . 623p . | arr 238.9 Wyeville lve | 522p . . AM
+. . 628p . | lve 238.9 Wyeville arr | 510p . . .
+. . 650p . | 256.6 Camp McCoy | 445p . . .
+. . 706p . | arr 262.8 Sparta lve | 431p . . .
+---
+. 424 706p 441p | lve 237.6 Sparta arr | 431p 1201 1235p .
+. - - - | 243.2 Rockland {♁} | - - f1222p .
+. - - 457p | 247.0 Bangor {+ ♁} | - 1139p 1217p .
+. 442 - 507p | 251.7 West Salem {+ ♁} | - 1132p 1210p .
+. . ◆ 528p | 262.8 La Crosse {+ ♁} | ◆ 1110p 1151 .
+. 458 738p 545p | 269.0 Onalaska {♁} | 400p 1049p 1137 .
+. 504 - 551p | 272.5 Midway {♁} | - - 1132 .
+. 521 - 607p | 282.8 Trempealeau {♁} | - 1029p 1119 .
+. 545 820p 630p | arr 296.1 Winona {+ ♁} lve | 325p 1008p 1100 .
+. 605 825p 645p | lve 296.1 Winona arr | 320p 953p 1045 .
+. 617 - 657p | 302.1 Minnesota City {♁} | - o- 1035 .
+. cn - f703p | 307.1 Stockton {♁} | - - 1029 .
+. 642 - 720p | 315.1 Lewiston {♁} | - 924p 1015 .
+. þ650 - f727p | 318.1 Utica {♁} | - - 1007 .
+. 700 q904p 738p | 324.1 St. Charles {+ ♁} | y240p 904p 959 .
+. c☽ - 744p | 328.1 Dover {♁} | - t856p 953 .
+. 717 - 754p | 333.1 Eyota {+ ♁} | - 850p 945 .
+. f731 - - | 340.1 Haverhill | - - f933 .
+. 745 940p 815p | ar 346.1 Rochester {+} lv | 210p 830p 925 .
+. 815 945p 830p | lv 346.1 Rochester {♁ rail-auto} ar | 210p 810p 910 .
+. 830 - sx | 355.4 Byron {♁} | - f755p 855 .
+. 845 - 855p | 360.6 Kasson {+ ♁} | - 745p 845 .
+. 901 q1016p 907p | 366.6 Dodge Center {+ ♁} | sy 732p 832 .
+. 914 f1026p f918p | 373.6 Claremont {♁} | - 721p 823 .
+. 940 1045p 940p | 386.1 Owatonna {+ ♁} | 112p 702p 807 .
+. f955 - - | 395.1 Meriden {♁} | - - 754 .
+. 1015 1110p 1010p | 401.1 Waseca {+ ♁} | 1252p 635p 745 .
+. 1031 - 1026p | 411.4 Janesville, Minn. {+ ♁} | - 607p 725 .
+. - - - | 414.7 Smiths Mill {♁} | - f559p 718 .
+. f1047 - - | 421.0 Eagle Lake {♁} | - 549p 708 .
+. 1105 *1155p *1100p | arr 430.2 Mankato {+ ♁} lve | *1210p 530p *650 .
+. 1210p ‡1157p ‡1157p | lve 430.2 Mankato arr | 1145 1145 ¶410 .
+. f1221p z- z- | 440.6 Judson {♁} | ▲- ▲- 352 .
+. f1231p z- z- | 447.1 Cambria {♁} | ▲- ▲- f343 .
+. 1252p †1247 †1247 | 456.0 New Ulm {+ ♁} | 1106 1106 325 .
+. f105p z- z- | 464.3 Essig {♁} | ▲- ▲- f309 .
+. 117p 117 117 | 470.4 Sleepy Eye {+ ♁} | 1040 1040 301 .
+. f129p z- z- | 476.6 Cobden {♁} | ▲- ▲- 247 .
+. 145p 140 140 | 483.9 Springfield {♁} | 1017 1017 236 .
+. 200p 155 155 | 492.2 Sanborn {♁} | 1002 1002 222 .
+. 212p 207 207 | 499.3 Lamberton {♁} | ▲- ▲- 207 .
+. f220p z- z- | 504.3 Revere {♁} | ▲- ▲- f154 .
+. 230p 222 222 | 509.5 Walnut Grove {♁} | ▲- ▲- 147 .
+. 245p †235 †235 | 517.1 Tracy {+ ♁} | *925 *925 ¶135 .
+. PM AM AM | ^ ARRIVE] [LEAVE (Continued in next column.) | AM AM AM .
+
+[table 67] Chicago to La Crosse, Winona, Rochester, Pierre, Black Hills (Tracy westward)
+at: 0.57 0.14 0.94 0.77
+date: 1947-06-29
+clock: Central to Pierre; Mountain beyond
+cols: 14 515-75 503 | 514 504 74-76 86
+kind 74-76,86 = Mixed
+kind 515-75 rows lve Rapid City to Hot Springs = Bus
+kind 86 rows lve Rapid City to Hot Springs = Bus
+. PM AM | ^ LVE.] (Central time.) [ARR. | AM AM . .
+. *310p †255 | 517.1 Tracy | 905 105 . .
+. 325p 310 | 524.3 Garvin {♁} | ▲- 1251 . .
+. 336p 322 | 530.1 Balaton {+ ♁} | ▲- 1241 . .
+. f348p - | 536.5 Burchard | ▲- - . .
+. 402p 350 | 544.3 Tyler {♁} | 828 1218 . .
+. 416p 407 | 552.1 Lake Benton {♁} | Ψ816 1155p . .
+. 426p 418 | 558.2 Verdi {♁} | ▲- f1141p . .
+. 437p 431 | 564.9 Elkton {♁} | 757 1131p . .
+. 453p 448 | 575.7 Aurora {♁} | ▲- f1113p . .
+. 510p 505 | ar 581.4 Brookings {+ ♁} lv | 734 1103p . .
+. 510p 505 | lv 581.4 Brookings ar | 734 1103p . .
+. 523p 516 | 588.0 Volga {♁} | ▲- 1040p . .
+. 545p 535 | 598.9 Arlington {♁} | 707 1023p . .
+. 555p 544 | 604.4 Hetland {♁} | ▲- 1009p . .
+. 607p 556 | 611.5 Lake Preston {+ ♁} | 650 957p . .
+. 622p 610 | 620.1 De Smet {♁} | Ψ637 942p . .
+. 634p 624 | 628.9 Manchester | ▲- f925p . .
+. 648p 636 | 635.3 Iroquois {♁} | Ψ615 √915p . .
+. 701p #649 | 644.6 Cavour {♁} | ▲- 839p . .
+. ‖720p ‖705 | arr 653.4 Huron {+} lve | 550 825p . .
+. 1000p 910 | lve 653.4 Huron {♁} arr | ‖530 ‖750p . .
+. 1027p 935 | 666.8 Wolsey {♁} | 508 720p . .
+. 1047p 955 | 678.2 Wessington {♁} | f449 658p . .
+. f1057p 1006 | 683.8 Vayland {♁} | - 649p . .
+. 1109p 1018 | 691.0 St. Lawrence {♁} | - 637p . .
+. 1117p 1025 | 693.5 Miller {♁} | 428 632p . .
+. 1135p 1044 | 704.0 Ree Heights {♁} | f413 612p . .
+. 1157p 1106 | 715.9 Highmore {♁} | 357 554p . .
+. f1210 1118 | 723.8 Holabird | - 537p . .
+. 1222 1129 | 730.6 Harrold {♁} | f330 524p . .
+. 1244 1149 | 743.0 Blunt {♁} | 312 503p . .
+. - 1203p | 751.8 Canning {♁} | - 447p . .
+. 130 1235p | ar 772.5 Pierre (C.T) {+ ♁} lv | 225 †415p . .
+. 1255 PM | lve 772.5 Pierre (M.T.) arr | 115 PM . .
+. 109 . | 774.9 Fort Pierre {♁} | f109 . . .
+. - . | 784.2 Teton | - . . .
+. 149 . | 793.8 Wendte | 1241 . . .
+. 206 . | 803.6 Van Metre | 1224 . . .
+. 226 . | 814.1 Capa {♁} | 1205 . . .
+. 244 . | 823.9 Midland {♁} | 1147p . . .
+. 300 . | 831.5 Nowlin | 1130p . . .
+. 318 . | 841.6 Powell {♁} | 1112p . . .
+. 340 . | 850.4 Philip {♁} | 1056p . . .
+. 404 . | 864.1 Cottonwood {♁} | 1028p . . .
+. 424 . | 875.2 Quinn {♁} | 1008p . . .
+. 440 . | 881.7 Wall {♁} | 955p . . .
+. 516 . | 895.6 Wasta {♁} | 922p . . .
+. 534 . | 906.1 Owanka {♁} | 902p . . .
+. 556 . | 919.7 Underwood {♁} | 840p . . .
+. 618 . | 931.4 Box Elder | f818p . Mix. .
+. *645 . | arr 940.2 Rapid City {+} lve | *800p . PM .
+. †745 . | lve 940.2 Rapid City {♁} arr | PM . †110p .
+. 825 [85] | 954.0 Piedmont {♁} | . . 1220p .
+. 840 Mix. | 959.2 Tilford {♁} | . . 1205p Mix.
+. 910 AM | 968.9 Sturgis {+ ♁} | . . 1135 AM
+. †930 †957 | ar 975.6 Whitewood {+ ♁} lv | . . †1100 1150
+. AM †1035 | ar 984.6 Deadwood {+ ♁} lv | . . . †1115
+. PM AM | arr 989.2 Lead {◊} lve | . . . AM
+---
+. †1220p . | lv 0 Whitewood {+ ♁} ar | . . 1100 .
+. 1256p [73] | 7.4 St. Onge {♁} | . . 1010 .
+. 110p Mix. | 13.5 Redwater | . . 945 .
+. †125p AM | arr 18.9 Belle Fourche {+} lve | . . †930 .
+. PM ●620 | lve 18.9 Belle Fourche {♁} arr | . . ●905 .
+. . 645 | 27.4 Fruitdale {♁} | . . 840 .
+. [Bus.] 710 | 34.8 Nisland {♁} | . [13] 820 [Bus.]
+PM AM ●730 | arr 42.0 Newell {♁} lve | . PM ●750 PM
+---
+†1230p ■1000 AM | lve 0 Rapid City {+ ♁} arr | . 500p AM 759p
+208p . . | 56.2 Oral {♁} | . 315p . .
+:415p 1215p . | Hot Springs {+ ♁} | . :120p . ■540p
+PM PM . | ^ ARRIVE] [LEAVE | . †PM . PM

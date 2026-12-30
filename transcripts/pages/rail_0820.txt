@@ -1,0 +1,208 @@
+format: 2
+page: rail_0820
+printed: 810
+kind: timetable
+company: Chicago and North Western System
+text: 1848 - A Century of Transportation Service - 1948
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+a = Reserve coach seats in advance.
+b = Tuesday and Friday.
+d = Sunday and Wednesday.
+e = Sunday, Tuesday and Thursday.
+f = Stops on signal to receive or discharge passengers.
+p = Monday and Thursday.
+t = Stops to leave passengers from west of Emerson and on signal to take for points beyond Sioux City.
+◊ (diamond with a dot) = Bus service between Deadwood and Lead.
+♯ = Motor.
+● = Monday, Wednesday and Friday.
+■ = Tuesday, Thursday and Saturday.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Standard - Central time.
+[note] For Equipment, see pages 791-795.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide
+[note] For Chicago, Deadwood, Lead, Bell Fourche Service via Pierre, see Table 67.
+
+[table 59] Chicago-Deadwood-Lead-Belle Fourche-Newell, via Omaha
+at: 0.13 0.14 0.66 0.56
+date: 1947-12
+clock: Central to Norfolk; Mountain beyond
+cols: - - - 75-85 1 13 | 14 76 86 - - -
+kind #1,#2,#3,#10,#11,#12 = Bus
+kind 73,74 = Mixed
+. . . . ‡PM AM | ^ (Central time.) | PM . . . . .
+. . . . a1201p ‡915 | lve 0 Chicago {+ ♁ rail-auto} arr | ¶730p . . . . .
+. . . . a900p ‡945p | arr 487.9 Omaha {rail-auto} lve | 830 . . . . .
+. . . . . [13] | ^ | [14] . . . . .
+. . . . . PM | ^ LEAVE] [ARRIVE | AM . . . . .
+. . . . . ‡1130p | 487.9 Omaha {+ ♁ rail-auto} | ¶630 . . . . .
+. . . . . †100 | lve 529.2 Fremont {+ ♁} arr | 510 . . . . .
+. . . . . 143 | lve 553.4 Scribner {+ ♁} arr | 425 . . . . .
+. . . . . 340 | arr 610.1 Norfolk {♁} lve | 250 . . . . .
+. . . . . 405 | lve 610.1 Norfolk (C.T.) {+} arr | ¶235 . . . . .
+. . . . . 120p | arr 934.6 Chadron (M.T.) {+} lve | †355p . . . . .
+. . . . . †150p | lve 934.6 Chadron {♁} arr | 330p . . . . .
+. . . . . - | 939.6 Dakota Junction | - . . . . .
+. . . . . f218p | 951.4 Wayside {♁} | 303p . . . . .
+. . . . . 242p | 966.4 Oelrichs {♁} | 242p . . . . .
+. . . . . 300p | 976.0 Smithwick {♁} | 222p . . . . .
+. . . . . 315p | arr 983.2 Oral {♁} lve | 208p . . . . .
+---
+. . . . . †325p | lve Oral (Bus) arr | 155p . . . . .
+PM AM AM . . 415p | ar Hot Springs {+ ditto Bus} lv | †120p . . PM PM AM
+---
+*540p *715 *409 . . †120p | lv Hot Springs {♁} (Bus) ar | 415p . . 1215p 922p 222
+. . . . . 155p | arr Oral (Bus) {ditto} lve | †325p . . . . .
+---
+. . . . . 315p | lve 983.2 Oral arr | 208p . . . . .
+. . . . . 330p | arr 990.3 Buffalo Gap {♁} lve | 155p . . . . .
+. . . . . - | 998.1 Melvin | - . . . . .
+. . . . . 401p | 1006.7 Fairburn {♁} | 127p . . . . .
+. . . . . - | 1012.9 Urban | - . . . . .
+. . 558 Mix. . 424p | 1018.4 Hermosa {♁} | 105p Mix. . . . 1232
+. . . AM . - | 1031.0 Warbonnet | - PM . . . .
+759p 935 630 †745 . 500p | 1039.4 Rapid City {+ ♁} | †1230p 110p . *1000 *645p *1159p
+PM AM AM 825 . PM | 1053.2 Piedmont {♁} | PM 1220p . AM PM PM
+. . . 840 . . | 1058.4 Tilford {♁} | . 1205p . . . .
+. . . 910 . . | 1068.1 Sturgis {+ ♁} | . 1135 Mix. . . .
+. . . 930 . . | arr 1074.8 Whitewood {+ ♁} lve | . †1100 AM . . .
+. . . 957 . . | lve 1074.8 Whitewood arr | . . 1150 . . .
+. . . 1035 . . | arr 1083.8 Deadwood {+ ♁} lve | . . †1115 . . .
+. . . ◊ . . | arr 1088.4 Lead lve | . . ◊ . . .
+---
+. . . †1220p . [73] | lve 1074.8 Whitewood {+ ♁} arr | [74] 1100 AM . . .
+. . . 1256p . Mix. | 1082.2 St. Onge {♁} | Mix. 1010 . . . .
+. . . 110p . AM | 1088.3 Redwater | AM 945 . . . .
+. . . 125p . ●620 | 1093.7 Belle Fourche {+ ♁} | 905 †930 . . . .
+. . . PM . 645 | 1102.2 Fruitdale {♁} | 840 AM . . . .
+. . . . . 710 | 1109.6 Nisland {♁} | 820 . . . . .
+. . . . . 730 | 1116.8 Newell {♁} | ●750 . . . . .
+. . . . . AM | ^ ARRIVE] [LEAVE | AM . . . . .
+
+[table 60] Scribner and Oakdale
+at: 0.66 0.14 0.97 0.41
+date: 1947-04
+clock: Central
+cols: 565 | 566
+kind 565,566 = Mixed
+d915{AM} | lve 0 Chicago {+ ♁ rail-auto} arr | .
+. | ^ LEAVE] [ARRIVE | .
+d1130p{PM} | 487.9 Omaha {+ ♁ rail-auto} | .
+p100{AM} | lve 529.2 Fremont {+ ♁} arr | .
+p143{AM} | arr 553.4 Scribner lve | .
+Mixed. | ^ LEAVE] [ARRIVE | Mixed.
+p700{AM} | 0 Scribner {+ ♁} | 425p{PM}
+725{»} | 6.9 Snyder {♁} | 355p{»}
+750{»} | 12.1 Dodge {♁} | 325p{»}
+825{»} | 20.7 Howells {♁} | 245p{»}
+900{»} | 27.8 Clarkson {♁} | 205p{»}
+940{»} | 35.2 Leigh {♁} | 135p{»}
+1005{»} | 42.5 Creston {♁} | 105p{»}
+1025{»} | 50.5 Humphrey {♁} | 1230p{»}
+1040{»} | 54.9 Cornlea | 1215p{PM}
+1115{AM} | 62.0 Lindsay {♁} | 1150{AM}
+1205p{PM} | 67.5 Newman's Grove {♁} | 1130{»}
+110p{»} | 82.3 Albion {+ ♁} | 1045{»}
+125p{»} | 89.0 Loretto | 1015{»}
+155p{»} | 95.4 Petersburg {♁} | 1000{»}
+205p{»} | 98.7 Raeville | 945{»}
+240p{»} | 105.0 Elgin {♁} | 930{»}
+300p{PM} | 115.3 Oakdale {+ ♁} | b900{AM}
+. | ^ ARRIVE] LEAVE | .
+
+[table 64] Sioux City, Emerson and Crofton
+at: 0.66 0.41 0.97 0.57
+date: 1948-02-08
+cols: 9-31 | 32-10
+kind 9-31,32-10 = Mixed
+Mixed. | ^ LEAVE] [ARRIVE | Mixed.
+●830{AM} | 0 Sioux City {+ ♁} | 1015p{PM}
+845{»} | 3.9 South Sioux City | t958p{»}
+851{»} | 7.1 Dakota City | t953p{»}
+- | 12.2 Coburn {♁} | t945p{»}
+f907{»} | 16.5 Hubbard | t938p{»}
+f921{»} | 23.8 Nacora | t924p{»}
+940{»} | arr 29.1 Emerson {+} lve | 915p{»}
+955{»} | lve 29.1 Emerson {♁} arr | 450p{»}
+1020{»} | arr 38.4 Wakefield lve | 430p{»}
+1045{»} | lve 38.4 Wakefield {+ ♁} arr | 415p{»}
+1110{»} | 48.6 Concord | 355p{»}
+1130{»} | 54.6 Laurel {♁} | 340p{»}
+1155{AM} | 62.6 Coleridge | 320p{»}
+1245p{PM} | 72.1 Hartington {+ ♁} | 250p{»}
+105p{»} | 79.9 Fordyce | 220p{»}
+130p{PM} | 87.3 Crofton {♁} | ●200p{PM}
+. | ^ ARRIVE [LEAVE | .
+
+[table 63] Fremont-Superior
+at: 0.13 0.58 0.56 0.85
+date: 1947-03-30
+clock: Central
+cols: 339 | 340
+kind 339,340 = Mixed
+. | ^ LVE.] (C. T.) [ARR. | .
+e915{AM} | 0 Chicago {+ ♁ rail-auto} | .
+e1130p{PM} | lv 487.9 Omaha {+ ♁ rail-auto} ar | .
+●100{AM} | arr 529.2 Fremont lve | .
+Mixed. | ^ LEAVE] [ARRIVE | Mixed
+●630{AM} | 0 Fremont {+ ♁} | 915p{PM}
+- | 7.0 Platte River | -
+720{»} | 15.6 Morse Bluff | 830p{»}
+750{»} | arr 24.2 Linwood {♁} lve | 805p{»}
+750{»} | lve 24.2 Linwood arr | 805p{»}
+810{»} | 30.4 Abie {♁} | 740p{»}
+840{»} | 34.0 Bruno {♁} | 725p{»}
+905{»} | 41.8 Brainard {♁} | 655p{»}
+930{»} | 49.2 Dwight {♁} | 635p{»}
+950{»} | 55.1 Bee {♁} | 605p{»}
+1025{»} | 62.9 Seward {+ ♁} | 535p{»}
+1045{»} | 71.0 Goehner {♁} | 435p{»}
+1115{»} | 76.6 Beaver Crossing {♁} | 415p{»}
+1135{»} | 82.2 Cordova {♁} | 350p{»}
+1155{AM} | 89.4 Exeter {♁} | 325p{»}
+1245p{PM} | 101.2 Geneva {♁} | 235p{»}
+100p{»} | 107.4 Martland | 105p{»}
+125p{»} | 111.3 Shickley {♁} | 1250p{»}
+135p{»} | 116.3 Carlisle | 1235p{»}
+210p{»} | 120.1 Davenport {♁} | 1225p{PM}
+240p{»} | 127.7 Oak {♁} | 1155{AM}
+310p{»} | 134.5 Nora | 1130{»}
+330p{»} | 140.0 Cadams | 1105{»}
+350p{PM} | arr 146.5 Superior {♁} lve | ■1045{AM}
+
+[table 65] Wayne and Bloomfield
+at: 0.56 0.59 0.97 0.74
+date: 1948-02-08
+cols: 9-91 | 92-10
+kind 9-91,92-10 = Mixed
+Mixed. | ^ LEAVE] [ARRIVE | Mixed.
+■830{AM} | 0 Sioux City {+ ♁} | 1015p{PM}
+955{AM} | lve 29.1 Emerson {+ ♁} arr | 525p{PM}
+1020{»} | lve 38.4 Wakefield {+ ♁} arr | 505p{»}
+■1130{AM} | lve 47.5 Wayne {+ ♁} arr | 430p{»}
+1201p{PM} | 57.0 Carroll | 405p{»}
+1216p{»} | 63.5 Sholes | 350p{»}
+1251p{»} | 68.1 Randolph {+ ♁} | 335p{»}
+106p{»} | 76.2 Magnet | 315p{»}
+130p{»} | 80.8 Wausa | 300p{»}
+200p{PM} | 90.1 Bloomfield {♁} | ■230p{PM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table 66] Wayne and Norfolk
+at: 0.56 0.75 0.97 0.84
+text: Freight Service only. Table of stations and miles without times
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Wayne | .
+. | 9.6 Winside | .
+. | 19.7 Hoskins | .
+. | 29.4 Norfolk | .
