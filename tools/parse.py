@@ -332,15 +332,52 @@ def table(P,t,i,far):
     to_the_train(trips,[r['stop']['name'] for r in rows if r['type']=='stop']); trips+=between(trips,of)
     return base|dict(stops=list(dict.fromkeys(r['stop']['name'] for r in rows if r['type']=='stop')),trips=trips)
 def across(t,means,of):
-    """one trip per line, the towns on top"""
-    out=[]; H=[re.match(r'^(?:(lv|ar|arr|lve)\.? )?(.*)$',c['head'],re.I) for c in t['columns']]
+    """one trip per line, the towns on top. 'Trip' counts the lines and is no number of a train; 'Trip No.' is one.
+    LEAVE NEW YORK Penn. Sta. 3:20 | Hudson Term. 3:00 | Jersey City, H.&M. Sta. 3:03 | Newark 3:36: the tubes are another way to the train, that meets it in Newark; so is what has the sign 'change at Haddonfield' where the train itself leaves from another station of the town. Each is a connection of its own ('change'), with the time of the train where they meet ('joint').
+    't500/h530' is one time on Sundays and another on week-days: a trip for each, and what both have in common is not counted twice ('again')."""
+    out=[]; H=[]
+    for c in t['columns']:
+        m=re.match(r'^(?:(leave|arrive|lve|lv|arr|ar)\b\.? *)?(.*)$',c['head'],re.I); n=m[2]; g=re.match(r"((?:[A-Z]{3,}[ -]?)+)(?: (?=[A-Z0-9][\w.]*[a-z.])(.+))?$",n); group=None
+        if g:
+            group=g[1].strip().title(); n=group if not g[2] else f"{group} ({re.sub(r' *[()]+ *',', ',g[2]).strip(', ')})" if re.search(r'(?i)\b(sta|term|street|st|wharf|broadway)\b',g[2]) and not re.match(r'(?:North|South|East|West) [A-Z]',g[2]) else re.sub(r'\.? Sta\.?$','',g[2]).replace('Phila.','Philadelphia').replace('Phila','Philadelphia').replace('Philadelphiadelphia','Philadelphia')
+        H.append(dict(kind=m[1] and ('arrive' if m[1].lower()[0]=='a' else 'depart'),stop=n,group=group if g and g[2] else None,tube=bool(re.search(r'H\. ?& ?M\b|Hudson Term',c['head'])),head=c['head']))
+    counted=bool(re.fullmatch(r'(?i)trip',H[0]['head'].strip()))
     for r in t['rows']:
         if r['type']!='trip': continue
-        calls=[]; d=None; lead=[c for c in r['cells'] if c['t'] not in('time','dash','dots','nothing')]
-        for h,c in zip(H,r['cells']):
-            for s in c.get('signs',[]): d=d or means(s).get('days')
-            if c['t']=='time' and h is not H[0]: calls.append(dict(stop=h[2],printed=c['raw'],time=f"{c['min']//60:02}:{c['min']%60:02}",line=r['line'],**({'type':'arrive' if h[1].lower().startswith('a') else 'depart'} if h[1] else {}),**({'mark':''.join(c['signs'])} if c.get('signs') else {})))
-        if calls: out.append(dict(number=r['cells'][0]['raw'],days=d,days_printed=None,direction='down',confidence='high',segments=[calls],column=0,at=dict(table=None,column=None,lines=[r['line']]*2)))
+        C=[(h,c,[means(s) for s in c.get('signs',[])]) for h,c in zip(H,r['cells'])][1:]; times=[z for z in C if z[1]['t']=='time']; words=[c.get('text') or c['raw'] for h,c,_ in C if c['t'] not in('time','dash','dots','nothing')]
+        if not times: continue
+        turn=lambda z:next((m['change'] for m in z[2] if m.get('change')),None); side=[z for z in times if turn(z)]; rest=[z for z in times if not turn(z)]
+        if side and not any(z[0]['kind']==side[0][0]['kind'] and (z[0]['kind']=='depart' or times.index(z)>=min(map(times.index,side))-1) for z in rest): side,rest=[],times      # the whole trip is by way of that change
+        tube=[z for z in rest if z[0]['tube']]
+        if tube and len(tube)<len(rest) and any(z[0]['group'] and not z[0]['tube'] and 'York' in z[0]['group'] for z in rest): rest=[z for z in rest if not z[0]['tube']]
+        else: tube=[]
+        def trips_of(Z,link=None,joint=None):
+            """one trip for each half of the divided times"""
+            for k in range(max(1+len(z[1].get('also',())) for z in Z)):
+                calls=[]; d=None
+                for h,c,ms in Z:
+                    y=c if not k or k>len(c.get('also',())) else c['also'][k-1]; own=[means(s) for s in y.get('signs',[])] if y is not c else ms; divided=bool(c.get('also'))
+                    v=next((m['days'] for m in own if m.get('days')),None); d=v if v and (divided or d is None) else d
+                    calls.append(dict(stop=h['stop'],printed=c['raw'],time=f"{y['min']//60:02}:{y['min']%60:02}",line=r['line'],**({'group':h['group']} if h['group'] else {}),**({'type':h['kind']} if h['kind'] else {}),**({'mark':''.join(y['signs'])} if y.get('signs') else {}),**({'also':True} if y is not c else {'again':True} if k else {})))
+                if joint:
+                    h,c,_=joint[1]; q=dict(stop=h['stop'],printed=c['raw'],time=f"{c['min']//60:02}:{c['min']%60:02}",line=r['line'],type='arrive' if joint[0] else 'depart',joint=True,**({'group':h['group']} if h['group'] else {})); calls=calls+[q] if joint[0] else [q]+calls
+                off=0; prev=None; T=[int(q['time'][:2])*60+int(q['time'][3:]) for q in calls]
+                for i,q in enumerate(calls):      # 11:50, 12:00 is noon, though 12 stands in the light figures of the morning; so is 12:01 before 1:10 PM
+                    if T[i]<60 and (i and 600<=T[i-1]<780 or i+1<len(T) and 720<=T[i+1]<840 and not(i and T[i-1]>1200)): T[i]+=720; q['time']=f"{T[i]//60:02}:{T[i]%60:02}"
+                for q in calls:
+                    v=int(q['time'][:2])*60+int(q['time'][3:]); off+=prev is not None and v<prev; prev=v
+                    if off: q['day_offset']=off
+                yield dict(number=None if link or counted else r['cells'][0]['raw'],days=d,days_printed=None,direction='down',confidence='high',segments=[calls],column=0,at=dict(table=None,column=None,lines=[r['line']]*2),**({'change':link} if link else {}))
+        way=next(filter(None,map(turn,rest)),None) if not side else None; head=len(out); order=[id(z[0]) for z in C]
+        for x in trips_of(rest):
+            if words: x['about']=' · '.join(words)
+            if way: x['by_change']=way
+            out.append(x)
+        for Z,link in((side,side and turn(side[0])),(tube,'?')):
+            if not Z: continue
+            first,last=order.index(id(Z[0][0])),order.index(id(Z[-1][0])); on=next((z for z in rest if order.index(id(z[0]))>last and (z[0]['group']!=Z[0][0]['group'] or not z[0]['group'])),None); off=next((z for z in reversed(rest) if order.index(id(z[0]))<first and (z[0]['group']!=Z[-1][0]['group'] or not z[0]['group'])),None)
+            joint=(True,on) if Z[0][0]['kind']=='depart' and on else (False,off) if off else None
+            for x in trips_of(Z,link,joint): x['meets']=head; x['days']=x['days'] or out[head]['days']; out.append(x)
     return out
 class Far:
     """signs that another page of the guide explains"""
@@ -355,7 +392,7 @@ class Far:
 def page(name,far=Far()):
     P=json.loads((IN/f'{name}.json').read_text(encoding='utf8')); book=name.split('_')[0]; T=[table(P,t,i,far) for i,t in enumerate(P['tables'])]
     doc=dict(mode='train' if book=='rail' else 'bus',guide='Official Guide of the Railways' if book=='rail' else 'Official Motor Coach Guide',issue='1948-04' if book=='rail' else '1948-07',pdf_page=int(name.split('_')[1]),sideways=False,masthead=' / '.join(headed(P,'company')),source='baseline',kinds=headed(P,'kind'),tables=[t for t in T if t['trips']])
-    have=Counter((t['line'],r['line'],c['raw']) for t in P['tables'] for r in t['rows'] if r['type'] in('stop','trip') for j,c in enumerate(r.get('cells',[])) if c['t']=='time' and not(r['type']=='trip' and j==0)); got=Counter((P['tables'][int(t['id'].rsplit('_',1)[1])]['line'],q['line'],q['printed']) for t in T for x in t['trips'] if not x.get('every') for s in x['segments'] for q in s if not q.get('also') and not q.get('joint'))
+    have=Counter((t['line'],r['line'],c['raw']) for t in P['tables'] for r in t['rows'] if r['type'] in('stop','trip') for j,c in enumerate(r.get('cells',[])) if c['t']=='time' and not(r['type']=='trip' and j==0) for _ in range(1+len(c.get('also',())))); got=Counter((P['tables'][int(t['id'].rsplit('_',1)[1])]['line'],q['line'],q['printed']) for t in T for x in t['trips'] if not x.get('every') for s in x['segments'] for q in s if not q.get('again') and not q.get('joint'))
     return doc,have-got,got-have
 if __name__=='__main__':
     sys.stdout.reconfigure(encoding='utf8'); N=sys.argv[1:] or sorted(p.stem for p in IN.glob('*.json')); OUT.mkdir(parents=True,exist_ok=True); C=Counter()

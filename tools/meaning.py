@@ -60,7 +60,11 @@ def train(text):
     return KNOWN.get(letters(a),a),'. '.join(more).replace('~','.')
 def letters(s): return re.sub(r'[^a-z0-9]','',re.sub(r'(?i)^the\s+','',s).lower())
 def meaning(text):
-    t=spell(re.sub(r'\s+',' ',text or '').strip()); l=t.lower(); o={}
+    t=spell(re.sub(r'\s+',' ',text or '').strip()); o={}
+    t=re.sub(r'(?i),? except runs \w+day,? [a-z]+\.? \d+,? instead of .*$','',t)      # 'Sunday only, except runs Monday, Feb. 23, instead of Sunday, Feb. 22': one week of the year
+    if m:=re.match(r"(?is)(.*?\w.*?)\s*(?:[—–]|;)\s*(?:but )?(?:on )?((?:(?:sun|mon|tues|wednes|thurs|fri|satur)days?(?: nights?)?|holidays?|week-?days?|and|,| )+?),? (?:(?:hudson division |the )?connection )?(arrives?|leaves?|runs)\b(?! only)(.*)$",t):      # 'change at Wayne Junction—Sun. and holidays leaves 6 minutes earlier': another time on some days, no word on which days it runs
+        o['varies']=dict(days=days(m[2]) or m[2],how=m[3]+m[4]); t=m[1]
+    l=t.lower()
     if not l or IGNORE.match(l): return {'ignore':True}
     if re.search(r'temporarily suspended|discontinued',l): o['suspended']=True      # only recorded: the site shows the normal schedule, no trip is dropped or marked for it (a strike, an airport closed for a while)
     if re.search(r'\bferry\b(?! (?:st|terminal|station))',l) and not re.search(r'no ferry|see ferry',l): o['by']='ferry'
@@ -71,6 +75,7 @@ def meaning(text):
     for k in('streamline','diesel','electric'):
         if re.search(rf'\b{k}',l) and 'kind' not in o: o.setdefault('traction',[]).append(k.replace('streamline','streamliner'))
     if m:=re.search(r'\b[Cc]hange (?:cars |trains )?at ([A-Z][\w.\' ]+?)(?=[,;.(]| and | to |$)',t): o['change']=m[1].strip()
+    elif 'varies' in o and (m:=re.search(r'\. (?:Passengers )?[Cc]hange at ([A-Z][\w\' ]+?)\.',o['varies']['how'])): o['change']=m[1].strip()
     if m:=re.search(r'(?i)time shown (?:is )?(?:for|at) (?:the )?(.+?)(?: station)?\.?$',t): o['station']=m[1]
     if re.match(r'(by |direct |week-day |\w+bound )?(train )?connect(ion|ing)',l): o['connection']=True
     # a time that is another on some days: the trip runs on the others too
