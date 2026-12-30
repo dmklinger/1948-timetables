@@ -90,16 +90,19 @@ def between(trips,of):
             new.append(z)
     return new
 FERRY=re.compile(r"(?i)\bf(?:erry|'?ry)\b|\bchambers st")
-def to_the_train(trips):
+def to_the_train(trips,stops):
     """Rockefeller Center 8:30, 8th Avenue 8:35 and 8:37: a coach whose stops all lie in one town is printed without its other end, for that is the train in whose column it stands. It gets the town that the words over it name ("direct to trainside, Jersey City"), or else the first town of the train after it, or the last one before it, with the time printed there ('joint'), if that is within an hour and a half, or three hours where one sleeps in the train before it leaves. Never the ferry: the coach is the other way to the train.
     Fort Meade, arrive 7:45, leave 6:30: that is a coach that comes and another that goes, each with its one time."""
     at=lambda q:int(q['time'][:2])*60+int(q['time'][3:]); town=lambda q:q.get('group') or plain_town(q['stop']); more=[]
-    base=lambda y:str(y['number'] or '').split('@')[0]; short=lambda n:re.sub(r'(?:term|terminal|sta|station)$','',plain_town(n)); told=lambda q,said:len(short(q['stop']))>3 and short(q['stop']) in plain_town(said); keep=lambda q:{k:v for k,v in q.items() if k in('stop','printed','time','line','group','zone')}
+    base=lambda y:str(y['number'] or '').split('@')[0]; words=lambda n:re.sub(r'[^a-z]+',' ',re.sub(r'\([^)]*\)|\{[^}]*\}','',n.lower())).strip(); short=lambda n:re.sub(r' (?:term|terminal|sta|station|n j|n y|pa|conn|mass|md|ill|cal|calif|tex)$','',words(n))
+    def told(q,said):      # how far into the words the town is named, as whole words: Miami is not in 'Tamiami Trail'
+        z=short(q['stop']); m=re.search(rf'\b{z}\b',re.sub(r'[^a-z]+',' ',said.lower())) if len(z)>3 else None; return m and m.start()+1
+    keep=lambda q:{k:v for k,v in q.items() if k in('stop','printed','time','line','group','zone')}
     def ends(x,c,said):
         kinds={q.get('type') for q in c}; way=-1 if x['direction']=='up' else 1; here={plain_town(q['stop']) for q in c}; h=trips[x['meets']]
         T=[q for y in trips if y.get('mode')!='bus' and not y.get('change') and (y['column']==x['column'] or base(y) and base(y)==base(h) and y['direction']==x['direction']) for s in y['segments'] for q in s if plain_town(q['stop']) not in here and not q.get('by') and not FERRY.search(q['stop'])]
         if len(c)==1:      # one time alone gets its other end only where a sign or the words over it name the town: 'by connecting bus to or from Meriden'
-            T=[q for q in T if told(q,said)]
+            T=[q for q in T if told(q,said)]; first=min((v for n in stops if plain_town(n) not in here and (v:=told(dict(stop=n),said))),default=0); T=[q for q in T if told(q,said)==first]      # 'between Welland and Niagara Falls ... handled via Buffalo': the town named first
             on=min(T,key=lambda q:(at(q)-at(c[0]))%1440,default=None) if kinds!={'arrive'} else None; off=min(T,key=lambda q:(at(c[0])-at(q))%1440,default=None) if kinds!={'depart'} else None
             if on and off and (at(on)-at(c[0]))%1440>(at(c[0])-at(off))%1440: on=None
             if on and (at(on)-at(c[0]))%1440<=120: x['segments']=[[c[0],dict(keep(on),type='arrive',joint=True)]]
@@ -279,7 +282,7 @@ def table(P,t,i,far):
     if (said:=in_title(t['title'])):      # 'Week-days, except Holidays. Bus Service.' stands over the whole table
         for x in trips:
             if x['days'] is None: x['days']=said; x['days_from']='title'
-    to_the_train(trips); trips+=between(trips,of)
+    to_the_train(trips,[r['stop']['name'] for r in rows if r['type']=='stop']); trips+=between(trips,of)
     return base|dict(stops=list(dict.fromkeys(r['stop']['name'] for r in rows if r['type']=='stop')),trips=trips)
 def across(t,means,of):
     """one trip per line, the towns on top"""

@@ -5,13 +5,20 @@ import re
 W=dict(sun='sun',mon='mon',tue='tue',wed='wed',thu='thu',fri='fri',sat='sat'); ORDER=list(W)[1:]+['sun']; ONE=dict(sun='sunday_only',mon='monday_only',tue='tuesday_only',wed='wednesday_only',thu='thursday_only',fri='friday_only',sat='saturday_only')
 DAYW=re.compile(r'(?i)\b(sun|mon|tues?|wed(?:nes)?|thur?s?|fri|sat(?:ur)?)(?:day)?s?\b\.?'); IGNORE=re.compile(r'(?i)^(coupon|telegraph|agency|non-agency|meals?\b|rail.?auto|no checked|does not carry baggage|baggage|\? not explained|complimentary)')
 def named(s): return [x for x in ORDER if x in {m[1][:3].lower() for m in DAYW.finditer(s)}]
+LONG=[(re.compile(r'(?i)(?<![a-z])'+a+r'(?![a-z])\.?'),b) for a,b in (('sats?','Saturday'),('suns?','Sunday'),('mons?','Monday'),('tues?','Tuesday'),('weds?','Wednesday'),('thu(?:rs?)?','Thursday'),('fri','Friday'),('hols?','holidays'),(r'exc?(?=\.? (?:mon|tue|wed|thu|fri|sat|sun|hol))','except'),('incl?','inclusive'))]
+def spell(t):
+    """'daily, ex. Sat. and Sun.': the days in full, so that the full stop of "Sat." is not taken for the end of the sentence"""
+    for a,b in LONG: t=a.sub(b,t)
+    return t
 def days(s):
+    s=spell(s)
     """'Daily, except Saturday and Sunday' -> 'mon_tue_wed_thu_fri'"""
     s=re.sub(r'\s+',' ',s).strip(' .').lower(); hol='holiday' in s
     if m:=re.search(r'\bexcept(?:ing)?\b(.*)',s):
         d=named(m[1].split(';')[0]); 
         if not d: return 'daily' if not hol else 'except_sunday_holidays' if re.search(r'week.?day',s) else 'except_holidays'
         if d==['sun']: return 'except_sunday_holidays' if hol else 'except_sunday'
+        if re.search(r'week.?days?\b.*except',s) and 'sun' not in d: d=[*d,'sun']      # week-days are Monday to Saturday
         return 'except_'+dict(sat='saturday',mon='monday',tue='tuesday',wed='wednesday',thu='thursday',fri='friday')[d[0]] if len(d)==1 else '_'.join(x for x in ORDER if x not in d)
     if re.match(r'daily\b',s) or s=='dly': return 'daily'
     if re.match(r'(holidays?)( only)?$',s): return 'holidays_only'
@@ -48,7 +55,7 @@ def train(text):
     return KNOWN.get(letters(a),a),'. '.join(more).replace('~','.')
 def letters(s): return re.sub(r'[^a-z0-9]','',re.sub(r'(?i)^the\s+','',s).lower())
 def meaning(text):
-    t=re.sub(r'\s+',' ',text or '').strip(); l=t.lower(); o={}
+    t=spell(re.sub(r'\s+',' ',text or '').strip()); l=t.lower(); o={}
     if not l or IGNORE.match(l): return {'ignore':True}
     if re.search(r'temporarily suspended|discontinued',l): o['suspended']=True      # only recorded: the site shows the normal schedule, no trip is dropped or marked for it (a strike, an airport closed for a while)
     if re.search(r'\bferry\b(?! (?:st|terminal|station))',l) and not re.search(r'no ferry|see ferry',l): o['by']='ferry'

@@ -1,0 +1,145 @@
+format: 2
+page: rail_0312
+printed: 302
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation. Eastern Region and New York Zone.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+d = Stops only to discharge passengers.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+k = Saturday only.
+p = Receives passengers for Bordentown, Palmyra and intermediate points only.
+x = On Saturdays leaves five minutes earlier.
+z = Stops daily, except Sunday.
+Ψ (trident) = No checked baggage New York to Trenton.
+♮ = Hudson & Manhattan Railroad Station.
+■ = No checked baggage handled on this train.
+● = Daily, except Saturday and Sunday.
+: = Bus on public highway between Toms River and Island Heights and Toms River, Seaside Park and Point Pleasant.
++ = Coupon stations.
+
+[note] Eastern Standard time.
+
+[table 32] POINT PLEASANT, BARNEGAT PIER AND TOMS RIVER TO PHILADELPHIA (Market Street Wharf).
+at: 0.11 0.155 0.65 0.595
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 986 988 990 994 996 998
+| [LEAVE | . . . AM PM PM
+| Barnegat Pier | . . . †746 †310p §600p
+| Ocean Gate {+} | . . . f749 f312p f603p
+| Pine Beach | . . . f752 f315p f609p
+| Beachwood | . . . f755 f318p f612p
+| Toms River | . . . 758 321p 622p
+---
+<< Bus on Public Highway
+| lv Point Pleasant | . . . :658 :213p :505p
+| Bay Head {+} | . . . 703 218p 510p
+| Mantoloking | . . . 707 223p 515p
+| Lavallette | . . . 715 231p 523p
+| Ortley | . . . 718 234p 526p
+| Seaside Park | . . . 725 243p 537p
+| Berkeley | . . . 727 245p 540p
+| Seaside Heights | . . . 729 247p 543p
+| arr Toms River | . . . 753 316p 617p
+---
+| lv Island Heights | . . . :742 :305p :606p
+| arr Toms River | . . . 753 316p 617p
+>>
+---
+| Toms River {+} | . . . †758 †321p §622p
+| Keswick Grove | . . . f811 f337p f633p
+| Whitings {+} | . . . 814 343p f637p
+| Upton {+} | . . . f826 f355p f649p
+| Browns Mills {+} | . . . f832 f401p -
+| New Lisbon {+} | ■ ■ ■ f836 f405p f658p
+| South Pemberton | AM AM AM f843 412p f705p
+---
+| lv Pemberton {+} | †611 †647 †715 . . .
+---
+| Birmingham {+} | f616 f652 f720 846 417p f708p
+| Ewansville | f619 f655 f723 f849 - -
+| Smithville {+} | f622 f658 f726 f852 f421p -
+| Mt. Holly {+} | 627 703 731 857 435p 715p
+| Hainesport | f631 707 735 - - -
+| Masonville | f635 711 739 - f442p -
+| Hartford | 638 714 742 - f445p -
+| Stanwick Ave. (Moorestown) | 643 719 747 f908 - -
+| Moorestown {+} | 645 721 749 911 458p f729p
+| West Moorestown {+} | 647 722 751 914 501p -
+| Lenola | 650 726 755 f917 f505p -
+| Maple Shade {+} | 653 729 758 f920 f509p -
+| Pensauken | f656 732 - - - -
+| Merchantville {+} | 659 735 802 925 516p 739p
+| West Merchantville | 701 737 f804 - - -
+| Broadway (Camden) {+} | 709 745 812 934 525p 749p
+| Camden {+} | 712 748 815 937 528p 753p
+| Phila. (Market St. Wharf) {+} | 720 755 825 945 535p 800p
+| [ARRIVE | AM AM AM AM PM PM
+
+[table 37] KINKORA BRANCH.
+at: 0.66 0.155 0.95 0.275
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Kinkora | .
+. | 4.5 Columbus | .
+. | 7.6 Jobstown | .
+. | 9.6 Juliustown | .
+. | 13.3 Pemberton | .
+. | 14.8 Birmingham | .
+
+[table 33] TRENTON-BURLINGTON-CAMDEN-PHILADELPHIA.
+at: 0.11 0.60 0.95 0.945
+date: 1948-02-16
+clock: Eastern Standard
+reads: down
+cols: | 2557 2559 2591 2561 2593 1073 2569 1075 2571 1077 2577
+note 1073 rows Trenton (Broad St.) to East Burlington = Buffet Parlor Car.
+note 1075 rows Trenton (Broad St.) to East Burlington = Parlor Car.
+note 1077 rows Trenton (Broad St.) to East Burlington = Buffet Parlor Car.
+| lv New York {+} | ■AM . . AM ■AM AM ■AM PM . PM ΨPM
+| Penna. Station | †320 . . †510 p†600 *1015 k1100 k105p . †310p †400p
+| Hud. Term. (H.& M.R.R.) | 300 . . 500 p530 1000 1050 1250p . 250p x345p
+| Jersey City (Ex. Pl.) {+} | ♮303 . . ♮503 p♮533 ♮1003 ♮1053 ♮1253p . ♮253p x♮348p
+| Newark {+} | 336 . . 529 p615 1030 1115 119p . 324p 414p
+| Elizabeth {+} | - . . 539 - 1038 - - . - -
+| New Brunswick {+} | - . ■ 615 - 1054 - 143p . 346p -
+| arr Trenton {+} | 425 AM AM 654 p706 1119 1203p 210p . 413p 500p
+---
+| lv Trenton {+} | 537 †630 p●650 700 p729 1123 1220p 214p . 418p 518p
+| Trenton (Broad St.) | - f632 - 702 fp731 - 1222p - . - 520p
+| Trenton (Lalor St.) | - - - f704 - - - - . - f522p
+| Bordentown {+} | 546 640 659 713 739 - 1230p - . - 531p
+| Fieldsboro | f548 - - - - - - - . - -
+| Roebling {+} | 552 646 705 719 f745 - 1236p - . - 539p
+| Florence | f554 - f707 f721 - - f1238p - ■ - f541p
+| East Burlington | - - - - - - - - PM - -
+| Burlington {+} | 602 657 717 731 754 1145 1247p 236p ●405p 440p 554p
+| Edgewater Park | f606 f701 f721 735 f758 - - - f409p - f558p
+| Beverly {+} | 608 704 723 738 800 - 1252p - 412p - 600p
+| Perkins | - f706 - - - - - - - - -
+| Delanco {+} | 615 709 727 742 804 - f1256p - 417p - 604p
+| Riverside {+} | 618 711 729 747 806 - 1259p - 419p - 612p
+| Cambridge | - - - - f807 - - - - - -
+| Riverton {+} | 624 716 734 753 812 - 104p - 424p - 617p
+| Palmyra {+} | 627 718 737 756 815 - 107p - 426p - 621p
+| Delair {+} | 633 724 . f801 . . - . 430p . f626p
+---
+| Haddonfield | . . . . . z1212p . - . 512p .
+| arr Atlantic City | . . . . . 105p . 354p . 604p .
+---
+| Pavonia {+} | 638 728 . - . PM f114p PM f434p PM f630p
+| Broadway (Camden) | 643 733 . 809 . . 119p . 439p . 635p
+| Camden {+} | 646 736 . 812 . . 122p . 442p . 638p
+| Market St. Wharf | 655 745 . 820 . . 135p . 455p . 645p
+| Frankford Junc. | AM AM f750 AM f828 . PM . PM . PM
+| No. Philadelphia | . . 756 . 833 . . . . . .
+| Pa. Sta. (30th St.) | . . 806 . 843 . . . . . .
+| Broad Street Sta. | . . 810 . 847 . . . . . .
+| arr Philadelphia {+} | . . AM . AM . . . . . .

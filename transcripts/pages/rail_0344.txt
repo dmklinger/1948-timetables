@@ -1,0 +1,154 @@
+format: 2
+page: rail_0344
+printed: 334
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+‡ = Daily, except Saturday.
+a = Stops only on signal or notice to agent to receive passengers.
+b = Stops only on notice to conductor to discharge passengers.
+c = Stops only to receive passengers.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+j = Stops to discharge passengers from points east of Pittsburgh and to receive passengers.
+p = Regular stop daily, except Sunday; stops Sunday only on signal or notice to agent or conductor to receive or discharge passengers.
+q = Stops only on notice to conductor to discharge passengers from Pittsburgh and beyond.
+t = Stops only on signal or notice to agent to receive passengers for Richmond and points west.
+u = Regular stop daily, except Sunday.
+v = Coach train; all seats reserved, Pittsburgh to Columbus.
+y = Stops Saturday only on signal or notice to agent or conductor to receive or discharge passengers.
+z = Receives passengers only for points beyond Columbus.
+♮ = Stops only to receive passengers for St. Louis and points beyond.
+● = Station for Granville.
+■ = Station for Uhrichsville.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Coaches on all trains, except No. 31.
+
+[table 173] Pittsburgh, Columbus and Indianapolis to St. Louis
+at: 0.10 0.14 0.96 0.80
+date: 1948-02-29
+clock: Eastern, Pittsburgh to New Paris; Central, Richmond to St. Louis
+reads: down
+cols: | 31 65 67 3 11 907 267 13-213 13 203 155-33 33 27 227 41
+name 31 = "Spirit of St. Louis"
+note 31 = No Coaches.
+name 65 = The Jeffersonian.
+note 65 = All Coach Train. All seats reserved.
+name 67 = The American.
+name 3 = The Sunshine Special.
+note 11 = No checked baggage.
+note 11 rows South Charleston to New Paris = Runs via Piqua. See Table 174.
+note 27 rows South Charleston to New Paris = Runs via Piqua. See Table 174.
+name 33 = The St. Louisan.
+name 41 = Cincinnati Limited.
+= (Eastern time.)
+| ^ [LEAVE | AM AM AM *AM *AM . AM PM PM . PM PM . PM AM
+| 0 Pittsburgh {+ rail-auto} | *223 *235 *425 ♮508 z910 . *930 ‡234p *234p . *605p *949p . *1045p *138
+| 8.5 Carnegie {+} | - - - - - . - - - . - - . - -
+| 43.2 Steubenville {+} | - - f532 - z1020 . 1042 344p 344p . 715p j1055p . 1206 -
+| 46.3 Mingo Junction | - - - - - . - c350p c350p . - - . - -
+| 57.7 Broadacre | - - - - - . - - - . - - . - -
+| 61.4 Unionport | - - - - - . - - - . - - . - -
+| 69.9 Jewett, O. {+} | - - - - - . 1118 - - . - - . - -
+| 75.1 Scio {+} | - - - - - . - - - . 755p - . - -
+| 81.2 Bowerston {+} | - - - - - . - - - . - - . - -
+| 90.5 Dennison, O {■ +} | - 445 f632 - z1123 . 1147 446p 446p . 817p - . 110 -
+| 96.9 Gnadenhutten {+} | - - - - - . - - - . - - . - -
+| 101.8 Port Washington {+} | - - - - - . - - - . - - . - -
+| 108.1 Newcomerstown {+} | - - f652 - - . 1208p - - . 838p - . - -
+| 115.8 West Lafayette {+} | - - - - - . - - - . - - . - -
+| 122.4 Coshocton {+} | - - 708 - - . 1226p 524p 524p . 855p - . 150 -
+| 136.1 Trinway {+} | - - 724 - - . 1243p 542p 542p . f911p - . - -
+| 141.9 Frazeysburg | - - - - - . - - - . - - . - -
+| 149.8 Hanover {+} | - - - - - . - - - . - - . - -
+| 157.8 Newark {● +} | - 557 751 - z1244p . 115p 614p 614p . 939p - . 245 -
+| 161.8 Heath | - - - - - . - - - . - - . - -
+| 169.1 Outville | - - - - - . - - - . - - . - -
+| 173.3 Pataskala | - - - - - . - - - . - - . - -
+| 177.4 Summit | - - - - - . - - - . - - . - -
+| 180.6 Black Lick | - - - - - . - - - . - - . - -
+| 190.9 ar Columbus {+ rail-auto} | 620 642 835 ♮905 130p PM 200p 701p 701p . 1022p 142 AM 335 544
+| 190.9 lv Columbus | 620 642 835 ♮905 145p *210p 215p 721p 730p . 1035p 142 *220 400 544
+| 216.0 London {+} | - - - - - a237p 255p f750p y810p . - - - - -
+| 226.9 South Charleston {+} | - - - - . - 310p f802p y825p PM - - . - -
+| 245.6 Xenia {+} | - f745 - - . 306p 335p 824p 850p *1115p - - . 515 p648
+| 261.6 ar Dayton {+ rail-auto} | 742 806 1002 ♮1029 . 327p PM PM 913p 1135p 1157p 304 . AM AM
+| 261.6 lv Dayton | 742 806 1002 ♮1029 . 330p . . 930p 1159p 1215 304 . . .
+| 268.9 Trotwood | - - - - . - . . - - - - . . .
+| 274.7 Brookville {+} | - - - - . f346p . . - 1219 - - . . .
+| 287.2 West Manchester {+} | - - - - . f401p . . - t1234 - - . . .
+| 289.8 Eldorado | - - - - . - . . - - - - . . .
+| 297.6 New Paris | - - - - . - . . - - - - . . .
+= (Central time.)
+| 303.1 ar Richmond {+} | 735 801 953 ♮1017 320p 325p . . 925p 1158p 1215 253 420 . .
+| 303.1 lv Richmond | 735 801 953 ♮1017 330p PM . . 940p PM 1225 253 445 . .
+| 318.5 Cambridge City {+} | - - - - - . . . - . - - p505 . .
+| 350.6 Greenfield {+} | - - - - - . . . p1035p . - - 540 . .
+| 371.3 ar Indianapolis {+ rail-auto} | 852 918 1105 ♮1130 455p . . . 1105p . 150 410 610 . .
+| 371.3 lv Indianapolis | 852 918 1105 ♮1130 520p . . . 1135p . 410 410 630 . .
+| 410.2 Greencastle {+} | - - q1158 - - . . . 1229 . - - 722 . .
+| 428.2 Brazil {+} | - - - - 629p . . . - . - - f747 . .
+| 443.3 Terre Haute {+ rail-auto} | 1023 1043 1237p ♮101p 700p . . . 135 . 535 535 820 . .
+| 461.6 Marshall, Ill | - - - - - . . . - . - - - . .
+| 472.3 Martinsville {+} | - - - - - . . . - . - - u857 . .
+| 478.7 Casey {+} | - - - - - . . . - . - - u908 . .
+| 488.9 Greenup {+} | - - - - - . . . - . - - u923 . .
+| 493.5 Jewett | - - - - - . . . - . - - - . .
+| 501.6 Montrose | - - - - - . . . - . - - - . .
+| 507.0 Teutopolis | - - - - - . . . - . - - f949 . .
+| 511.2 Effingham {+} | 1128 1147 149p - 830p . . . 307 . 638 638 1010 . .
+| 522.8 Altamont {+} | - - - - - . . . 333 . - - f1032 . .
+| 528.5 St. Elmo | - - - - - . . . - . - - f1042 . .
+| 532.5 Avena | - - - - - . . . - . - - - . .
+| 534.5 Brownstown | - - - - - . . . - . - - - . .
+| 542.8 Vandalia {+} | - - - - f912p . . . - . - - 1108 . .
+| 546.8 Hagarstown | - - - - - . . . - . - - - . .
+| 552.6 Mulberry Grove {+} | - - - - - . . . - . - - - . .
+| 556.9 Smithboro {+} | - - - - - . . . - . - - - . .
+| 560.9 Greenville {+} | - - - - - . . . 422 . - - 1139 . .
+| 570.3 Pocahontas | - - - - - . . . - . - - f1149 . .
+| 574.5 Pierron | - - - - - . . . - . - - - . .
+| 579.7 Highland {+} | - - - - - . . . 453 . - - 1204p . .
+| 584.6 St. Jacob | - - - - - . . . - . - - - . .
+| 597.3 Collinsville {+} | - - - - - . . . 525 . - - 1228p . .
+| 608.0 East St. Louis {+} | b102p b122p b322p - 1040p . . . 550 . b815 b815 1240p . .
+| 611.3 St. Louis {+ rail-auto} | 120p 140p 340p 400p 1100p . . . 610 . 835 835 100p . .
+| ^ [ARRIVE (Central time.) | PM PM PM PM PM . . . AM . AM AM PM . .
+
+[table 174] Columbus to Richmond (Via Piqua.)
+at: 0.69 0.56 0.96 0.80
+date: 1948-02-29
+clock: Eastern to New Madison; Central from Richmond
+reads: down
+cols: | 27 115 11 109
+note 11 = No checked baggage.
+name 115 = The Ft. Hayes.
+name 109 = The Ohioan.
+| ^ (East. time.) [LVE. | PM *AM *AM PM
+| 0 Pittsburgh {+} | *949p v235 z910 *605p
+---
+| ^ (East. time.) [LVE. | AM AM PM PM
+| 190.9 Columbus {+} | *220 *845 *145p *1150p
+| 208.6 Plain City {+} | - - - -
+| 218.9 Milford Centre {+} | - - - -
+| 237.9 Urbana {+} | - 952 242p 100
+| 248.9 St. Paris {+} | - - - -
+| 264.0 Piqua {+} | ♮400 1025 315p 155
+| 270.2 Covington {+} | - - - AM
+| 274.2 Bradford {+} | - 1047 - .
+| 278.0 Gettysburg | - AM - .
+| 285.4 Greenville {+} | 445 . 348p .
+| 295.7 New Madison | - . - .
+= (Central time.)
+| 310.5 Richmond {+} | 420 . 320p .
+| ^ [ARRIVE | AM . PM .
+---
+| ^ (Cent. time.) [LVE. | AM . PM .
+| 310.5 Richmond | 445 . 330p .
+| 378.7 ar Indianapolis {+} | 610 . 455p .
+| 618.7 St. Louis {+} | 100p . 1100p .
+| ^ (Cent. time.) [ARR. | PM . PM .

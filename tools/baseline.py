@@ -198,8 +198,12 @@ if __name__=='__main__':
     sys.stdout.reconfigure(encoding='utf8'); N=sys.argv[1:] or sorted(p.stem for p in T.glob('*.txt'))
     with ProcessPoolExecutor(min(6,len(N))) if len(N)>20 else __import__('contextlib').nullcontext() as ex:
         Q=list(ex.map(one,N,chunksize=8) if ex else map(one,N))
+    astray=0
     for n,f,b,g,k,c in Q:
         if b or g or len(N)<20: print(f'{n}: {k} times in {c} cells'+(', nothing lost' if not g else f', {len(g)} LINES LOST')+(f', {len(b)} not understood' if b else '')+('' if f>=2 else ' (format 1: dots and dashes not told apart)'))
         for x in (g+b)[:40]: print('  ',x)
+        if len(N)<20 and f>=2:      # does every time get into a trip? Where one does not, a column has no head, or 'cols:' and the rows are not of one form
+            sys.path.insert(0,str(Path(__file__).resolve().parent)); import parse; l=parse.page(n)[1]
+            if l: astray+=1; print(f'   {sum(l.values())} TIMES GET INTO NO TRIP (lines '+', '.join(map(str,sorted({z[1] for z in l})[:12]))+'): see whether "cols:" has as many heads as the rows have times, with | where the stations stand')
     print(f'{len(Q)} pages, {sum(q[4] for q in Q)} times in {sum(q[5] for q in Q)} cells; {sum(len(q[3]) for q in Q)} lines lost, {sum(len(q[2]) for q in Q)} not understood; {sum(q[1]<2 for q in Q)} pages still in format 1')
-    sys.exit(any(q[3] for q in Q))
+    sys.exit(any(q[3] for q in Q) or bool(astray))
