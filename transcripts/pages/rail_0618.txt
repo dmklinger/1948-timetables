@@ -1,0 +1,189 @@
+format: 2
+page: rail_0618
+printed: 608
+kind: timetable, equipment
+company: Seaboard Air Line Railroad
+text: Route of the Silver Star. Through the Heart of the South
+text: CALIFORNIA—TEXAS—NEW ORLEANS—FLORIDA
+text: Fast service between California and Texas points connecting at New Orleans with air-conditioned coach, dining and sleeping car service to Jacksonville, and S. A. L. completely air-conditioned trains to Central and both coasts of Florida — and Eastern cities
+
+[signs]
+a = Stops to receive and discharge passengers for and from Savannah, Hamlet and beyond
+b = sleeper open 10 00 p.m.
+c = when Train 107 arrives Tampa too late for connection with Train 257 for Sarasota and Venice, transfer to these points may be protected by bus
+d = sleeper parked until 7 30 a.m.
+f = flag stop
+g = stops to receive and discharge passengers for or from Richmond, Portsmouth, Savannah, Athens and beyond
+h = Stops to receive and discharge passengers for or from Savannah, Jacksonville and beyond
+t = coach passengers may leave New Orleans 11 20 a.m., Mobile 2 33 p.m.
+u = stops only to discharge passengers
+x = stops only to receive passengers
+z = Port Boca Grande-New York sleeper open 9 00 p.m.
+● = Via Tamiami Trail Tours bus from and to Tampa; S. A. L. R.R. tickets honored
+♮ = Bus service
+♯ = Sleeper open 9 30 p.m.
+‡ (printed like a colon) = Port Boca Grande sleeper parked until 8 00 a.m.
+
+[table daily] DAILY SCHEDULE
+at: 0.12 0.26 0.62 0.66
+clock: Pacific; Phoenix Mountain; San Antonio to Pensacola Central; from Chattahoochee Eastern
+cols: L&N38-63_SAL36 Ex L&N4-65-61_SAL38 Ex@2 | L&N60-64-1_SAL39 Ex@3 L&N62-99_SAL37 Ex@4
+name L&N38-63_SAL36,L&N62-99_SAL37 = New Orleans-Florida Ltd.
+name L&N4-65-61_SAL38,L&N60-64-1_SAL39 = Seaboard Mail and Express
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+note Ex,Ex@2,Ex@3,Ex@4 = Ex. by Days
+800p 1st 715 1st | lv San Francisco (P.T.) (S.P.) ar | 500p 5th 855p 4th
+1245p 2d 830p 1st | lv Los Angeles {(S.P.) ditto} ar | 700 5th 925 4th
+. . 200p 1st | lv San Diego ar | . 5th 315p 4th
+1201 3d . . | lv Phoenix (M.T.) ar | . . 1210 4th
+255 3d 1120 2d | lv Tucson ar | 455p 4th 925p 3d
+1045 3d 805p 2d | lv El Paso ar | 815 4th 210p 3d
+210 4th 255p 3d | lv San Antonio (C.T.) ar | 315p 3d 1245 3d
+745 4th 940p 3d | lv Houston ar | 910 3d 755p 2d
+415p 4th 730 4th | ar New Orleans lv | 1100p 2d 1130 2d
+---
+1015p . . . | lv Fort Worth (C.T.) (S.P.) ar | . . 800 .
+1130p . 500p . | lv Dallas ar | 910p . 655 .
+415p . 730 . | ar New Orleans lv | 1100p . 1130 .
+---
+815p . 450p . | lv Fort Worth (C.T.) (T.&P.) ar | 215p . 830 .
+945p . 600p . | lv Dallas ar | 100p . 730 .
+100p . 715 . | ar New Orleans lv | 1100p . 445p .
+---
+1130p . . . | lv Corpus Christi (C.T.) (S.P.) ar | . . 500 .
+415p . . . | ar New Orleans lv | . . 1130 .
+---
+1130p . 220p . | lv Austin (C.T.) (S.P.) ar | 1230p . 530 .
+928 . 1003p . | lv Beaumont lv | 440 . 613p .
+415p . 645 . | ar New Orleans lv | 800p . 1130 .
+---
+900p . ♮915 . | lv Waco (C.T.) (S.P.) ar | ♮1240p . 630 .
+415p . 645 . | ar New Orleans lv | 800p . 1130 .
+---
+650p . . . | lv Brownsville (C.T.) (S.P.) ar | . . 930 .
+740p . . . | lv Harlingen ar | . . 835 .
+415p . . . | ar New Orleans lv | . . 1130 .
+---
+♮545 . 545p . | lv Galveston (C.T.) (S.P.) ar | ♮1140 . ♮1100p .
+745 . 800p . | lv Houston ar | 910 . 755p .
+415p . 645 . | ar New Orleans lv | 1100p . 1130 .
+---
+1045p 4th t845 4th | lv New Orleans (L.&N.) ar | 750p 2d 745 2d
+245 5th t110p 4th | lv Mobile ar | 325p 2d 345 2d
+450 5th 405p 4th | lv Flomaton ar | 1225p 2d 1050p 1st
+610 5th 510p 4th | ar Pensacola lv | 1100 2d 925p 1st
+650 5th 600p 4th | lv Pensacola (C.T.) ar | 1020 2d 835p 1st
+1230p 5th 1230 5th | ar Chattahoochee (E.T.) lv | 610 2d 450p 1st
+1240p 5th 1240 5th | lv Chattahoochee (S.A.L.) ar | 555 2d 440p 1st
+145p 5th 155 5th | ar Tallahassee lv | 425 2d 315p 1st
+200p 5th 215 5th | lv Tallahassee ar | 415 2d 305p 1st
+357p 5th 436 5th | ar Live Oak lv | 200 2d 1250p 1st
+421p 5th 510 5th | ar Lake City lv | 115 2d 1210p 1st
+525p 5th 624 5th | ar Baldwin lv | 1154p 1st 1103 1st
+600p 5th d700 5th | ar Jacksonville lv | 1130p 1st 1040 1st
+
+[table west] NEW ORLEANS, GRAND CANYON AND PACIFIC COAST.
+at: 0.62 0.26 0.95 0.44
+clock: Central; Williams and Grand Canyon Mountain; from Barstow Pacific
+cols: - Ex | - Ex@2
+kind Ex,Ex@2 = example day
+note Ex,Ex@2 = Ex. by Days
+Su = Sunday (day of the example journey)
+Mo = Monday (day of the example journey)
+Tu = Tuesday (day of the example journey)
+We = Wednesday (day of the example journey)
+945p Su | lv New Orleans (C.T.) (Mo.Pac.) ar | 720 We
+1205 Su | lv Baton Rouge {(Mo.Pac.) ditto} lv | 510 We
+745 Mo | ar Houston {(Mo.Pac.) ditto} lv | 930p Tu
+825p Mo | ar Sweetwater {(Mo.Pac.) ditto, (S.Fe.)} ar | 715 Tu
+230 Tu | ar Clovis {(S.Fe.) ditto} lv | 145 Tu
+450p Tu | ar Williams (M.T.) {(S.Fe.) ditto} lv | 1120 Mo
+---
+♮905p Tu | ar Grand Canyon (M.T.) (S.Fe.) lv | ♮800 Mo
+---
+145 We | ar Barstow (P.T.) (S.Fe.) lv | 1240 Mo
+715 We | ar Los Angeles {(S.Fe.) ditto} lv | 815p Su
+1045 We | ar San Diego {(S.Fe.) ditto} lv | 345p Su
+---
+830p We | ar San Francisco (P.T.) (S.Fe.) lv | 930 Su
+
+[table texas] BETWEEN NEW ORLEANS AND TEXAS
+at: 0.62 0.44 0.95 0.58
+clock: Central
+cols: - | -
+945p | lv New Orleans (C.T.) (Mo.Pac.) ar | 720
+925 | lv Houston {(Mo.Pac.) ditto} ar | 430p
+325p | ar Waco {(Mo.Pac.) ditto} lv | 1035
+610p | ar Fort Worth {(Mo.Pac.) ditto} lv | 800
+905p | ar Dallas {(T.&P.)} lv | .
+---
+945p | lv New Orleans (C.T.) (Mo.Pac.) ar | 705p
+1105 | lv Houston {(Mo.Pac.) ditto} ar | 730
+550p | ar Corpus Christi {(Mo.Pac.) ditto} lv | ♯1145p
+1020p | ar Harlingen {(Mo.Pac.) ditto} lv | 915p
+1125p | ar Brownsville {(Mo.Pac.) ditto} lv | 815p
+---
+445p | lv New Orleans (C.T.) (T.&P.) ar | 715
+730 | ar Dallas {(T.&P.) ditto} lv | 600p
+830 | ar Fort Worth {(T.&P.) ditto} lv | 450p
+
+[equipment] Nos. 36-37—THE NEW ORLEANS-FLORIDA LIMITED.
+Coaches | All points
+Dining Car | Serving all meals
+Sleeping Cars | New Orl.-Jacksonv. | 12-S., 1-D.R. | (E.B., L.-22; W.B., B.-22.)
+Sleeping Cars | New Orleans-Jacksonville-Miami | 12-Section, 1-Drawing-room | (E. B., L.-20; W. B., B.-11.)
+
+[equipment] Nos. 38-39—SEABOARD MAIL AND EXPRESS.
+Coaches | All points
+Dining Car | Serving all meals
+Sleeping Cars | New Orleans-Jacksonville | 12-Section, 1-Drawing-room | (E. B., L.-7; W. B., B.-7.)
+Sleeping Cars | Pensacola-Jacksonville | 12-Sec., 1-D.R. | (E.B., L.-28; W.B., B.-8.)
+
+[table east] BETWEEN JACKSONVILLE AND EASTERN CITIES
+at: 0.13 0.73 0.54 0.91
+clock: Eastern
+cols: - - | - -
+= (Eastern time.)
+800p 815 | lv Jacksonville (S.A.L.) ar | 800 820p
+h920p h958 | ar Thalmann {(Brunswick-Sea Island), (S.A.L.) ditto} lv | h625 h632p
+1035p 1130 | ar Savannah (Un. Sta.) lv | 515 515p
+135 305p | ar Columbia lv | 210 120p
+a225 359p | ar Camden lv | a114 1218p
+g500 710p | ar Southern Pines lv | g1036p 912
+625 900p | ar Raleigh lv | 910p 735
+---
+1145 . | ar Norfolk (Ferry) lv | 355p .
+---
+1015 100 | ar Richmond (S.A.L.) {(Main Street Station)} lv | 555p 342
+120p d405 | ar Washington (R.F.&P.) lv | 300p b1245
+252p 530 | ar Baltimore (P.R.R.) lv | 142p 1135p
+353p 635 | ar Wilmington lv | 1239p 1035p
+423p 725 | ar Philadelphia (30th St.) lv | 1210p 1006p
+557p 859 | ar Newark lv | 1045 845p
+615p 915 | ar New York lv | 1030 830p
+
+[table south] BETWEEN JACKSONVILLE AND SOUTH FLORIDA CITIES
+at: 0.55 0.73 0.95 0.91
+clock: Eastern
+cols: - - | - -
+1000p 840 | lv Jacksonville (E.T.) (S.A.L.) ar | 715 725p
+230 130p | ar West Lake Wales-Lake Wales {one line of times} lv | 200 220p
+540 445p | ar West Palm Beach-Palm Beach {one line of times} lv | 1100p 1115
+658 601p | ar Fort Lauderdale lv | 950p 959
+715 f620p | ar Hollywood lv | 928p f940
+800 710p | ar Miami lv | 900p 900
+---
+1030p 840 | lv Jacksonville (S.A.L.) ar | 630 725p
+x1054p x900 | lv Baldwin ar | u548 u655p
+415 1255p | ar Plant City lv | 1157p 231p
+‡510 140p | ar Tampa lv | z1125p 200p
+700 . | ar Clearwater (Belleview-Bilt. Hotel) {one line of times} lv | 935p .
+f704 . | ar Belleair lv | f924p .
+800 . | ar St. Petersburg lv | 845p .
+---
+●835 c440p | ar Sarasota (S.A.L.) lv | ●800p 840
+●915 c525p | ar Venice lv | ●715p 755
+---
+1255p . | ar Boca Grande (S.A.L.) lv | 310p .
+105p . | ar Port Boca Grande lv | 300p .
+155p . | ar Useppa Island (Yacht) lv | 210p .

@@ -1,0 +1,154 @@
+format: 2
+page: rail_0621
+printed: 611
+kind: timetable
+company: Seaboard Air Line Railroad
+text: Route of the Silver Meteor. Through the Heart of the South
+
+[signs]
+* = Daily
+a = Stops to receive and discharge passengers for and from points beyond Wildwood where train stops
+b = Stops to discharge passengers from east of Coleman, Tampa and Plant City and to receive for Jacksonville and beyond
+c = Stops to receive and discharge passengers for and from West Savannah and beyond
+d = Stops to discharge passengers from Richmond and beyond and receive passengers for points beyond Wildwood where train stops
+e = Stops to take or leave passengers for or from Savannah, Jacksonville and beyond
+f = Stops to discharge passengers on notice to conductor; to receive passengers on signal or on notice to ticket agent
+g = Sleeping car open 10 00 p.m.
+h = Stops to take or leave for or from Savannah and beyond
+i = Stops to leave from Jacksonville and beyond and to take passengers for Plant City, Tampa, West Palm Beach and Miami
+j = Stops to discharge passengers from beyond Wildwood and receive passengers for Petersburg and beyond
+l = Stops to receive and discharge for and from Macon and beyond
+m = Stops to receive passengers for Columbia and beyond
+n = Stops to receive and discharge passengers for and from Columbia and Savannah and beyond
+o = Sleeper may be occupied until 7 30 a.m.
+p = Stops to discharge only
+q = Stops to receive and discharge passengers for and from Raleigh and beyond
+r = Stops to discharge passengers from Richmond and beyond and to receive passengers for Jacksonville and beyond
+t = Via SAL bus service between Yulee and Fernandina
+u = Stops to receive and discharge passengers for and from Richmond and beyond
+v = Stops to discharge passengers from Jacksonville or beyond and to receive passengers for Norlina and beyond
+x = Stops to discharge passengers from Norlina and beyond and receive passengers for Jacksonville or beyond
+y = Stops to receive only
+z = Stops to receive or discharge passengers for or from Petersburg and beyond, also for or from West Palm Beach and Miami
+♯ = Stops to discharge passengers holding tickets from points north of Jacksonville
+■ = Stops to discharge passengers from Columbia and beyond
+‡ (printed like a colon) = Stops to take or leave for or from Petersburg and beyond
+● = Stops to take or leave passengers for or from Petersburg and beyond; also for or from points beyond Wildwood
+♆ (trident) = Stops to discharge passengers south of Tampa and from points east of Coleman
+▲ = Automobile service between Thalmann and Brunswick
+⊳ = Stops to receive passengers for points beyond Wildwood where train stops
+☽ = Stops to discharge passengers from Savannah and beyond and take for Ocala, Tallahassee and beyond
+♮ = Stops to discharge passengers from Wildwood and beyond
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[table 3] WASHINGTON, RICHMOND, NORFOLK, PORTSMOUTH, COLUMBIA, SAVANNAH, JACKSONVILLE AND WILDWOOD.
+at: 0.09 0.22 0.75 0.95
+date: 1948-03
+clock: Eastern
+text: STANDARD—Eastern time
+cols: 9 1 57 45 7 21 3 69 | 10 2 58 46 8 22 4 70
+name 9,10 = The Palmland.
+name 1,2 = The Palmland.
+name 57,58 = The Silver Meteor.
+name 45 = Orange Blossom Special. No Coaches. Last trip from Washington April 16. Connecting service New York to Washington until April 16.
+name 46 = Orange Blossom Special. No Coaches. Last trip April 18.
+name 7,8 = The Camellia.
+name 21 = The Silver Star. Last trip from New York April 24, last trip from Washington April 30.
+name 22 = The Silver Star. Last trip May 1.
+name 69 = The Florida Sunbeam. Last trip April 10.
+name 70 = The Florida Sunbeam. Last trip April 11.
+note 3,4 = Coaches only.
+note 3 rows Baldwin to Wildwood = {rail-auto} Rail-Auto Service available at this point. (printed sideways)
+note 21,22 rows Yulee to White House = Via Gross.
+= (Eastern time.)
+PM . PM PM AM AM AM . | ^ | AM . AM PM PM PM AM .
+*830p . *235p *130p *1030 *1005 *320 . | lv New York (P.R.R.) ar | 915 . 1030 325p 615p 615p 258 .
+1006p . 421p 312p 1210p 1149 518 . | lv Phila. Pa. Sta. (30th St) ar | 725 . 847 138p 423p 423p 118 .
+1135p . 602p 452p 142p 124p 712 . | lv Baltimore (P.R.R.) ar | 530 . 713 1207p 252p 252p 1143p .
+1215 . 645p 535p 225p 205p 800 . | ar Washington {(P.R.R.) ditto} lv | 445 . 630 1125 205p 210p 1100p .
+g1245 . 705p 600p 300p 225p 845 . | lve Washington arr | o405 . 610 1105 120p 145p 1010p .
+*342 . m952p c847p *555p h512p *1201p . | 0 lv Richmond {+ rail-auto} ar | 100 . ■323 c815 1015 c1055 555p .
+. . . . 355p . 910 . | lve Norfolk {+ rail-auto} arr | . . . . 1145 . 730p .
+. AM . . 415p . 930 . | lv Portsmouth {+} ar | . PM . . 1130 . 715p .
+1040 *900 240 a145 1140p 1000p 750p . | 253.8 lve Hamlet {+} arr | 555p 1000p 1035p a315 405 600 820 .
+120p 1205p 445 a340 210 1159p 1015p . | 359.7 lv Columbia {+ ♁} ar | 305p 645p 830p a105 135 400 540 .
+- f1227p - - - - - . | 366.7 Dixiana | - f613p - - - - - .
+- f1239p - - - - - . | 375.0 Gaston | - f600p - - - - - .
+- f1247p - - - - - . | 380.8 Swansea {♁} | - f549p - - - - - .
+- f1256p - - - - - . | 386.1 Woodford {♁} | - f538p - - - - - .
+q213p f102p - - - - - . | 389.7 North {♁} | q203p f530p - - - - - .
+- f110p - - - - - . | 394.3 Livingston {♁} | - f520p - - - - - .
+- f113p - - - - - . | 395.8 Neeces {♁} | - f517p - - - - - .
+- f122p - - - - - . | 401.7 Norway {♁} | - f505p - - - - - .
+n247p 135p - - 317 - 1135p . | 410.3 Denmark {+ ♁} | n135p 449p - - 1220 - 402 .
+- f147p - - - - - . | 417.6 Govan | - f433p - - - - - .
+- f152p - - - - - . | 420.7 Olar {♁} | - f425p - - - - - .
+- f205p - - - - - . | 426.7 Ulmers {♁} | - f411p - - - - - .
+- f213p - - - - - . | 430.8 Sycamore {♁} | - f400p - - - - - .
+n323p 223p - - x346 - - . | 436.4 Fairfax {+ ♁} | n1257p 348p - - v1153p - f316 .
+- f233p - - - - - . | 443.1 Gifford | - f335p - - - - - .
+- f238p - - - - - . | 446.4 Luray | - f330p - - - - - .
+r345p f246p - - - - - . | 450.5 Estill {♁} | u1240p f323p - - - - - .
+- f255p - - - - - . | 455.6 Scotia {♁} | - f313p - - - - - .
+r359p f305p - - - - - . | 460.7 Garnett {♁} | u1229p f305p - - - - - .
+- f320p - - - - - . | 469.1 Clyo {♁} | - f255p - - - - - .
+- f330p - - - - - . | 476.7 Stillwell | - f243p - - - - - .
+- f340p - - - - - . | 482.5 Rincon {♁} | - f235p - - - - - .
+. . . d605 . . . . | 498.3 West Savannah {♁} | . . . j1030p . j140 . .
+505p 425p 710 - 505 225 130 . | 500.6 arr Savannah {+} lve | 1140 210p 610p . 1045p . 140 .
+515p 445p 715 - 515 230 145 . | 500.6 lve Savannah {♁} arr | 1130 155p 605p . 1035p . 115 .
+- - - - - - - . | 512.8 Burroughs {♁} | - - - - - - - .
+- f509p - - - - - . | 517.0 Richmond Hill {♁} | - f123p - - - - - .
+- - - - - - - . | 525.6 Limerick | - - - - - - - .
+- f528p - - - - - . | 528.7 Dorchester | - f105p - - - - - .
+- f538p - - - - - . | 533.3 Riceboro {♁} | - f1258p - - - - - .
+- f551p - - - - - . | 540.6 Jones {♁} | - f1245p - - - - - .
+- f558p - - - - - . | 543.7 Warsaw | - f1240p - - - - - .
+u609p f604p - - - - - . | 547.6 Townsend {♁} | u1024 1235p - - - - - .
+- f615p - - - - - . | 554.0 Cox | - f1225p - - - - - .
+- f625p - - - - - . | 560.3 Everett {♁} | u1008 f1215p - - - - - .
+e632p 641p ●821 d713 e625 - - . | 567.9 Thalmann (Brunswick Junc.) {+ ▲} | e958 1203p ●452p j912p e920p - - .
+- - - - - - - . | 571.4 Bladen | - - - - - - - .
+- f706p - - - - - . | 582.3 Waverly | - f1143 - - - - - .
+- f714p - - - - - . | 586.1 White Oak {♁} | - 1135 - - - - - .
+- f724p - - - - - . | 590.6 Woodbine {♁} | u923 1127 - - - - - .
+- - - - - - - . | 597.4 Seals | - - - - - - - .
+- 743p - - - - - . | 602.4 Kingsland {♁} | - 1113 - - - - - .
+- - - - - - - . | 608.9 arr Gross {♁} lve | - - - - - - - .
+h726p 800p - - ☽711 - - . | 615.5 arr Yulee {♁} lve | h849 1053 - - h831p . f1051p .
+---
+t840p t840p . . t1140 . . . | 627.6 ar Fernandina {+} lv | . t1015 . . t715p . t715p .
+PM t715p . . AM . . . | 627.6 lv Fernandina {♁} ar | . t1140 . . PM . PM .
+---
+h726p 800p - - ☽711 . - . | 615.5 lve Yulee {♁} arr | h849 1053 - - h831p . f1051p .
+- - - - - . - . | 632.9 Panama Park | - - - - - . - .
+820p 900p 947 835 800 . 500 . | 639.6 ar Jacksonville {+ rail-auto} lv | 815 1015 342p 823p 800p . *1015p .
+1000p 1030p 955 843 840 . AM . | 639.6 lve Jacksonville {♁} arr | 715 630 335p 815p 725p . PM .
+- - - - ♯850 . . . | 646.4 Marietta | - - - - ♆706p . . .
+- - - - ♯852 . . . | 650.0 White House | - - - - ♆703p . . .
+- - - - ♯900 - . . | 657.9 arr Baldwin {+ ♁} lve | - - - - ♮655p - . .
+- y1054p - - ⊳900 - . . | 657.9 lve Baldwin arr | - p548 - - ♮655p - . .
+- f1104p - - ♯907 - . . | 665.5 Maxville | - f538 - - ♆646p - . .
+- f1111p - - ♯914 - . . | 671.9 Highland {♁} | - f530 - - ♆639p - . .
+- f1116p - - ♯918 - . . | 676.9 Lawtey {♁} | - f522 - - ♆634p - . .
+1052p f1135p - - 928 - . AM | 683.8 Starke {+ ♁} | 553 f511 - - 627p - . AM
+- f1145p - - ♯935 - . *330 | 690.0 Hampton {+} | - f450 - - ♆618p - . 245
+1107p f1158p ‡1050 - 940 - . - | 695.4 Waldo {+ ♁} | 531 f442 ‡225p - 613p - . -
+- f1205 - - ♯948 - . - | 700.7 Orange Heights | - f427 - - ♆605p - . -
+- f1210 - - ♯- - . - | 704.7 Campville {♁} | - f420 - - ♆- - . -
+- f1215 - - i956 - . - | 709.7 Hawthorne {+ ♁} | - f412 - - b555p - . -
+- f1226 - - ♯1005 - . - | 716.2 Lochloosa | - f358 - - ♆547p - . -
+- f1232 - - ♯- - . - | 719.8 Island Grove | - f350 - - ♆- - . -
+- f1238 - - ♯1010 - . - | 722.3 Citra {♁} | - f342 - - ♆542p - . -
+- f1243 - - ♯1014 - . - | 727.8 Sparr {♁} | - f330 - - ♆538p - . -
+- f1253 - - ♯1018 - . - | 731.1 Anthony {♁} | - f324 - - ♆534p - . -
+1201 f122 z1131 - 1034 ‡610 . l430 | 734.7 arr Ocala {+} lve | 430 f308 z145p - 523p ‡959p . l122
+1201 f122 z1131 - 1034 ‡610 . l430 | 734.7 lve Ocala {♁} arr | 430 f308 z145p - 523p ‡959p . l122
+- f130 - - ♯1044 - . - | 748.5 Santos {♁} | - f250 - - ♆509p - . -
+- f138 - - ♯1048 - . - | 752.4 Belleview {♁} | - f244 - - ♆505p - . -
+- f146 - - ♯1052 - . - | 756.4 Summerfield {♁} | - f236 - - ♆501p - . -
+- f155 - - ♯1057 - . - | 762.2 Oxford {♁} | - f225 - - ♆456p - . -
+1235 215 1205p 1025 1110 640 . 505 | 766.8 Wildwood {+ ♁} | *400 *215 *120p *605p *450p *933p . *1250
+AM AM PM AM AM AM . AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM PM . AM
