@@ -47,16 +47,16 @@ def freight(x):
     C=[c for s in x['segments'] for c in s]; return bool(C) and all('freight' in str(c.get('kind')) for c in C)      # not by a note 'Freight Service only', which often holds for the end of the line alone (Summit Park to Thiells)
 ONLY=re.compile(r'(?i)(eastern|central|mountain|pacific|atlantic)( standard)?( time)?( \([A-Z. ]+\))?')
 def clock_heading(t,book):
-    """what the heading of the table says of its clock, for clocks.py: 'Eastern Daylight Saving Time' over a table of buses, and '(Pacific time.)' over Jasper to Prince Rupert, where Jasper, Geikie and Decoigne are in Alberta. A railroad table says it with one word, and so it holds only where nothing else in the table names another zone"""
+    """what the heading of the table says of its clock, for clocks.py: 'Eastern Daylight Saving Time' over a table of buses, and '(Pacific time.)' over Jasper to Prince Rupert, where Jasper, Geikie and Decoigne are in Alberta. One that names two zones, 'Eastern to Maumee, Central from Ft. Wayne', leaves each town its own. A railroad table says it with one word, and so it holds only where nothing else in the table names another zone"""
     s=t.get('clock_text') or ''
-    if book!='rail': v=clocks.heading([s]); t.update({'clock':v} if v else {}); return
+    if book!='rail': v=clocks.heading([s]); v=[None,bool(clocks.DL.search(s))] if len({w[0].lower() for w in clocks.WORD.findall(s)})>1 else v; t.update({'clock':v} if v else {}); return
     m=ONLY.fullmatch(s.strip(' .()')); top=m and m[1].title(); C=[c for x in t['trips'] for g in x['segments'] for c in g]
-    if len({(c.get('zone') or top or '').split(' ')[0] for c in C}-{''})>1:      # '(Mountain time.)' on a line of its own between the towns: all that stands below it goes by that clock
+    if len({(c.get('zone') or top or '').split(' ')[0] for c in C}-{'','?'})>1:      # '(Mountain time.)' on a line of its own between the towns: all that stands below it goes by that clock
         for c in C:
-            if (w:=c.get('zone') or top) and not clocks.of(c['stop']): c['line_clock']=(clocks.ZONES[w[0].lower()]-('daylight' in w.lower()),'daylight' in w.lower())
+            if (w:=c.get('zone') or top) and w!='?' and not clocks.of(c['stop']): c['line_clock']=(clocks.ZONES[w[0].lower()]-('daylight' in w.lower()),'daylight' in w.lower())
     if not m: return
     z=clocks.ZONES[m[1][0].lower()]
-    if all(k is None or k==(z,False) for k in {clocks.of(c['stop']) for c in C}) and all(clocks.ZONES.get(c['zone'][0].lower())==z for c in C if c.get('zone')): t['heading_zone']=z
+    if all(k is None or k==(z,False) for k in {clocks.of(c['stop']) for c in C}) and all(clocks.ZONES.get(c['zone'][0].lower())==z for c in C if c.get('zone','?')!='?'): t['heading_zone']=z
 def load(n,P=None):
     d=json.loads((IN/f'{n}.json').read_text(encoding='utf8')); st=Counter()
     F={x['operator'] for t in d['tables'] for x in t['trips'] if x.get('operator')}; full={f:max((g for g in F if g.startswith(f)),key=len) for f in F}      # 'Reading Transportation' and 'Reading Transportation Co.' on one page

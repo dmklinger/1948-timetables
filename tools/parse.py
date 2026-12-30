@@ -62,6 +62,13 @@ def date(s):
     if m:=re.search(r'(?i)\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*(\d{1,2})?\s*,?\s*(19[34]\d)',s): return f'{m[3]}-{MON[m[1].lower()]:02}'+(f'-{int(m[2]):02}' if m[2] else '')
     if m:=re.search(r'\b(\d{1,2})-(\d{1,2})-(4\d)\b',s): return f'19{m[3]}-{int(m[1]):02}-{int(m[2]):02}'
 def clock(s): return (m[1].title()+(' '+m[2].title() if m[2] else '')) if (m:=CLOCK.search(s or '')) else None
+ZLINE=re.compile(r'(?i)\b(east|cent|mount|pac|atl)[a-z]*\b\.?\W*((?:stand|std|day)\w*\.?\W*(?:sav\w*\.?\W*)?)?time\b')
+def zone_line(s): return next((dict(e='Eastern',c='Central',m='Mountain',p='Pacific',a='Atlantic')[m[1][0].lower()]+(' Daylight' if re.match('(?i)day',m[2] or '') else '') for m in ZLINE.finditer(s or '')),None)      # '(Mountain time.)', but not '(Central Station.)' or '(Central Vermont.)'
+def zone_after(zone,r,before):
+    """the zone below a stop that names its own: 'North Platte (C. T.)' and under it 'North Platte (M. T.)' turn the clock for what follows, against the line '(Central time.)' far above; a town that says it once may stand alone with it, and then nothing is known ('?')"""
+    k=clocks.of(r['stop']['name']); w=k and not k[1] and next((n for n in('Eastern','Central','Mountain','Pacific','Atlantic') if clocks.ZONES[n[0].lower()]==k[0]),None)
+    if not k or w and w==zone: return zone
+    return w if w and before and before[0]==plain_town(r['stop']['name']) and before[1] and before[1]!=k else '?'
 def group(text,P,t):
     """what a brace or a line between the rows says of the rows in it"""
     m=meaning(text); by=m.get('by')
@@ -262,13 +269,14 @@ def table(P,t,i,far):
         return [a for key in ('all',f'#{c+1}',h if n==1 else None,f'{h}@{n}') if key and key!='-' for a in about.get(key,()) if a['what']==k]
     if t['layout']=='across': return base|dict(trips=across(t,means,of),stops=[c['head'] for c in t['columns'][1:]])
     if t['layout']=='departures': base['departures']=True
-    rows=t['rows']; city=cities(rows); by=None; info={}; stack=[]; words=[]; route=stretch=0; block=None; zone=None
+    rows=t['rows']; city=cities(rows); by=None; info={}; stack=[]; words=[]; route=stretch=0; block=None; zone=before=None
     for r in rows:      # what holds for each row: the brace it is in, the block it belongs to, the clock
         stretch+=r['type'] in('rule','block','close')
         if r['type']=='open': by=group(r['text'],P,t); stack.append(by); words.append(r['text']); route+=not re.match(r'(?i)\W*(?:narrow gauge|through|main) ',r['text'] or '')
         elif r['type']=='close': stack and stack.pop(); words and words.pop(); by=stack[-1] if stack else None
         elif r['type']=='block': block=re.sub(r'(?i)^via ','',r['text'])
-        if r['type'] in('text','marks') and (z:=clock(r.get('text'))): zone=z
+        if r['type'] in('text','marks','block') and (z:=zone_line(r.get('text'))): zone=z
+        if r.get('stop'): zone=zone_after(zone,r,before); before=(plain_town(r['stop']['name']),clocks.of(r['stop']['name']))
         if r['type']=='text' and re.search(r'(?i)\broute \d',r['text']): route+=1      # 'Route 2.': another coach than the one of Route 1 above it
         info[r['line']]=dict(said=words[-1] if words else None,route=route,by=by,block=block,zone=zone,stretch=stretch,group=city.get(r['line']))
     sea=over_sea(rows); feed=feeders(rows)
