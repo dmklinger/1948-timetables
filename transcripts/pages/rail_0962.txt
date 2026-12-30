@@ -1,0 +1,204 @@
+format: 2
+page: rail_0962
+printed: 952
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+♮ = Motor coach service; regular railroad tickets may be exchanged at Williams or Grand Canyon for motor coach tickets without additional charge.
+■ = Via Texas motor coaches.
+♯ = Passengers from San Diego, Del Mar, Oceanside and Santa Ana destined Williams, also Belen and beyond who wish to use train No. 24 transfer from No. 73 at Fullerton 1 47 p.m. to train No. 24 leaving Fullerton 2 05 p.m.
+Su = Sunday (example day)
+Mo = Monday (example day)
+Tu = Tuesday (example day)
+We = Wednesday (example day)
+» = ditto (the day above)
+
+[table U] Texas, Oklahoma and California. North and West, via Wichita and Amarillo, also via Newton and La Junta.
+at: 0.11 0.18 0.53 0.50
+clock: Central; Mountain west of Amarillo; Pacific from Needles
+cols: | 112-12-1 Ex 112-12-3 Ex@2 16-28-23 Ex@3
+reads: down
+days: | Daily - Daily - Daily -
+kind Ex = example day
+kind Ex@2 = example day
+kind Ex@3 = example day
+= (Central time.)
+| 0 Lv Galveston (G. C. & S.F.) | . . . . 645 Su
+| 53 Lv Houston | . . . . 800 »
+| 175 Lv Milano | . . . . - .
+| 318 Lv Cleburne | . . . . 116p »
+| 346 Ar Ft. Worth | . . . . 150p »
+---
+| | [112] . [112] . . .
+| 0 Lv Dallas (G. C. & S. F.) | 930p Su 930p Su ■1245p Su
+| 31 Ar Ft. Worth | 1015p » 1015p » ■150p »
+---
+| 346 Lv Ft. Worth (G. C. & S. F.) | 1110p Su 1110p Su 200p Su
+| 411 Lv Gainesville | 111 Mo 111 Mo 306p »
+| 551 Lv Oklahoma City (A.T.&S.F.) | 645 » 645 » 915p »
+| 723 Ar Wichita | 955 » 955 » 140 Mo
+---
+| 723 Lv Wichita (A. T. & S. F.) | . . 955 » . .
+| 750 Ar Newton | . . 1030 » . .
+---
+| 723 Lv Wichita (A. T. & S. F.) | 145p Mo Runs . 205 Mo
+| 1070 Ar Amarillo | 1120p » via . 930 »
+| 1414 Ar Belen (M. T.) | 745 Tu La_Junta . 340p »
+| 1452 Ar Albuquerque | . . 1035 Tu . .
+| 1741 Ar Winslow | 140p Tu 420p » 825p Mo
+| 1833 Ar Williams | 450p » 655p » 1100p »
+---
+| 1833 Lv Williams {Motor Coach} | ♮705p Tu ♮705p Tu 415 Tu
+| 1897 Ar Grand Canyon {Motor Coach} | ♮905p » ♮905p » 700 »
+---
+| 0 Lv Grand Canyon {Motor Coach} | ♮800 Tu ♮445p Tu 800p Mo
+| 64 Ar Williams {Motor Coach} | ♮1000 » ♮645p » 1020p »
+---
+| 1833 Lv Williams (A. T. & S. F.) | 450p Tu 655p Tu 1120p Mo
+| 1856 Ar Ash Fork | 545p » 750p » 1210 Tu
+= (Pacific time.)
+| 2032 Ar Needles (A. T. & S. F.) | 910p Tu 1050p Tu 235 Tu
+| 2200 Ar Barstow | 145 We 305 We 600 »
+| 2281 Ar San Bernardino | 435 » 540 » 840 »
+| 2332 Ar Pasadena | 640 » 713 » . .
+| 2341 Ar Los Angeles | 715 » 745 » 1040 Tu
+
+[table U] Texas, Oklahoma and California. East and South, via Amarillo and Wichita, also via La Junta and Newton.
+at: 0.54 0.18 0.95 0.50
+clock: Pacific to Needles; Mountain from Ash Fork; Central from Newton
+cols: | 4-11-111 Ex 2-11-111 Ex@2 24-27-15 Ex@3
+reads: down
+days: | Daily - Daily - Daily -
+kind Ex = example day
+kind Ex@2 = example day
+kind Ex@3 = example day
+= (Pacific time.)
+| 0 Lv Los Angeles (A. T. & S. F.) | 700p Su 815p Su 130p Su
+| 9 Lv Pasadena | 730p » 843p » . .
+| 59 Lv San Bernardino | 855p » 1008p » 330p Su
+| 141 Lv Barstow | 1132p » 1240 Mo 625p »
+| 309 Lv Needles | 308 Mo 410 » 915p »
+= (Mountain time.)
+| 485 Lv Ash Fork (A. T. & S. F.) | 910 Mo 1020 Mo 220 Mo
+| 508 Ar Williams | 1010 » 1120 » 320 »
+---
+| 508 Lv Williams {Motor Coach} | ♮1020 Mo ♮705p Mo 415 Mo
+| 572 Ar Grand Canyon {Motor Coach} | ♮1220p » ♮905p » 700 »
+---
+| 0 Lv Grand Canyon {Motor Coach} | ♮800 Mo ♮800 Mo 800p Su
+| 64 Ar Williams {Motor Coach} | ♮1000 » ♮1000 » 1020p »
+---
+| 508 Lv Williams (A. T. & S. F.) | 1010 Mo 1120 Mo 340 Mo
+| 600 Lv Winslow | 1230p » 135p » 555 »
+| 889 Lv Albuquerque | 630p » . . . .
+| 873 Lv Belen | Runs_via . 700p Mo 1100 Mo
+| 917 Lv Amarillo | La_Junta . 530 Tu 640p »
+| 1591 Ar Newton (C. T.) | 215p Tu . . . .
+---
+| 1591 Lv Newton (A. T. & S. F.) | 842p Tu . . . .
+| 1618 Ar Wichita | 915p » 425p Tu 205 Tu
+---
+| 1618 Lv Wichita (A. T. & S. F.) | 915p » 915p Tu 255 Tu
+| 1790 Ar Oklahoma City | 1235 We 1235 We 800 »
+| 1930 Ar Gainesville (G. C. & S. F.) | 506 » 506 » 1150 »
+| 1995 Ar Ft. Worth | 650 » 650 » 1255p »
+---
+| | [111] . [111] . . .
+| 1995 Lv Ft. Worth (G. C. & S. F.) | 715 We 715 We ■105p Tu
+| 2026 Ar Dallas | 800 » 800 » ■205p »
+---
+| 1995 Lv Ft. Worth (G. C. & S. F.) | . . . . 105p Tu
+| 2023 Ar Cleburne | . . . . 143p »
+| 2166 Ar Milano | . . . . - .
+| 2288 Ar Houston | . . . . 700p »
+| 2341 Ar Galveston | . . . . 815p »
+
+[table U-con] Connecting Trains (North and West side)
+at: 0.11 0.51 0.53 0.63
+clock: Central for Beaumont, Houston, San Antonio, Ft. Worth; Pacific in California
+cols: | - Ex - Ex@2 - Ex@3
+reads: down
+kind Ex = example day
+kind Ex@2 = example day
+kind Ex@3 = example day
+| 0 Lv Beaumont (Mo.Pac.) | 525 Su 525 Su . .
+| 90 Ar Houston | 745 » 745 » . .
+---
+| 0 Lv San Antonio (M.K.T.) | 1230p Su 1230p Su . .
+| 280 Ar Ft. Worth | 840p » 840p » [23-61] .
+---
+| 0 Lv Barstow (A. T. & S.F.) | 620 We 620 We 620 Tu
+| 454 Ar Oakland | 800p » 800p » 500p »
+| 461 Ar San Francisco | 830p » 830p » 525p »
+---
+| 0 Lv Pasadena {Motor Coach} | 720 We 720 We . .
+| 35 Ar Long Beach {Motor Coach} | 835 » 835 » . .
+---
+| 0 Lv Los Angeles (A.T.&S.F.) | 800 We 800 We 1145 Tu
+| 128 Ar San Diego | 1045 » 1045 » 230p »
+[note] The number 23-61 is printed in the third column (16-28-23) in the Ft. Worth row of the connecting trains, above the Barstow-San Francisco times.
+
+[table U-con] Connecting Trains (East and South side)
+at: 0.54 0.51 0.95 0.63
+clock: Pacific in California; Central in Texas
+cols: | - Ex - Ex@2 - Ex@3
+reads: down
+kind Ex = example day
+kind Ex@2 = example day
+kind Ex@3 = example day
+| 0 Lv San Diego (A. T. & S. F.) | 345p Su 345p Su ♯1145 Su
+| 128 Ar Los Angeles | 630p » 630p » ♯- »
+---
+| 0 Lv Long Beach {Motor Coach} | 545p Su 640p Su . .
+| 35 Ar Pasadena {Motor Coach} | 700p » 755p » . .
+---
+| 0 Lv San Francisco (A. T. & S. F.) | 930 Su 930 Su 800 Su
+| 7 Lv Oakland | 955 » 955 » 822 »
+| 461 Ar Barstow | 1050p » 1050p » 610p »
+---
+| 0 Lv Ft. Worth (M. K. T.) | 1010 We 1010 We . .
+| 280 Ar San Antonio | 535p » 535p » . .
+---
+| 0 Lv Houston (Mo. Pac.) | 930p We 930p We . .
+| 90 Ar Beaumont | 1134p » 1134p » . .
+
+[equipment] No. 16-Galveston to Oklahoma City. No. 28-Oklahoma City to Wichita. No. 23-Wichita to California. Daily (Texas Chief-The Grand Canyon).
+Lounge Car | Galveston to Oklahoma City. Wichita to California.
+Sleeping Car | Galveston to Oklahoma City | 6-Section, 6 Roomettes, 4 Double Bedrooms, 24 Duplex Roomettes.
+Sleeping Car | Oklahoma City to Los Angeles | 6-Section, 6 Roomettes, 4 Double Bedrooms.
+Lunch Counter Diner | Galveston to Oklahoma City.
+Dining Car | Newton to Los Angeles.
+Chair Car | Galveston to Los Angeles (with changes).
+
+[equipment] No. 112-Dallas to Oklahoma City. No. 12-Oklahoma City to Wichita. No. 1-Wichita to California (The Scout).
+Lounge Car | Wichita to Los Angeles.
+Sleeping Car | Dallas to Wichita | 8-Section, 2 Compartments, 2 Double Bedrooms; 6-Section, 6 Roomettes 4 Double Bedrooms.
+Sleeping Car | Wichita to Los Angeles | 8-Section, Drawing-room, 2 Compartments.
+Dining Car | Wichita to Los Angeles (Fred Harvey service).
+Chair Car | Dallas to Wichita. Wichita to Los Angeles.
+
+[equipment] No. 112-Dallas to Oklahoma City. No. 12-Oklahoma City to Newton. No. 3-Newton to California. Daily (California Limited).
+Lounge Car | Newton to Los Angeles.
+Sleeping Car | Dallas to Newton | 8-Section, 2 Compartments, 2 Double Bedrooms.
+Chair Car | Dallas to Newton.
+[note] (For equipment Train 3, see Table F.)
+
+[equipment] No. 24-California to Wichita. No. 27-Wichita to Oklahoma City. No. 15-Oklahoma City to Galveston. Daily (The Grand Canyon).
+Lounge Car | Los Angeles to Newton.
+Sleeping Car | Los Angeles to Oklahoma City | 6-Section, 6 Roomettes, 4 Double Bedrooms.
+Sleeping Car | Oklahoma City to Galveston | 6-Section, 6 Roomettes, 4 Double Bedrooms, 24 Duplex Roomettes.
+Dining Car | Los Angeles to Newton.
+Lunch Counter Diner | Oklahoma City to Galveston.
+Chair Car | Los Angeles to Galveston (with changes).
+
+[equipment] No. 4-California to Newton. No. 11-Newton to Oklahoma City. No. 111-Oklahoma City to Dallas. Daily (California Limited).
+Sleeping Car | Newton to Dallas | 8-Section, 2 Compartments, 2 Double Bedrooms; 6-Section, 6 Roomettes, 4 Double Bedrooms.
+Chair Car | Newton to Dallas.
+[note] (For equipment Train 4, see Table F.)
+
+[equipment] No. 2-California to Wichita. No. 11-Wichita to Oklahoma City. No. 111-Oklahoma City to Dallas. Daily (The Scout).
+Sleeping Car | Newton to Dallas | 8-Section, 2 Compartments, 2 Double Bedrooms; 6-Section, 6 Roomettes, 4 Double Bedrooms.
+Chair Car | Newton to Dallas.
+[note] (For equipment Train 2, see Table E.)

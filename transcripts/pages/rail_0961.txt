@@ -1,0 +1,171 @@
+format: 2
+page: rail_0961
+printed: 951
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+b = Via Missouri Pacific
+r = stops to discharge from Amarillo and beyond and to receive passengers for Belen and beyond
+t = stops to discharge from Belen and beyond and to take for Amarillo and beyond
+v = via No. 77
+z = via No. 23.
+● = Via No. 30.
+■ = Via No. 26.
+♮ = Via No. 27.
+Ψ = Via bus.
+♯ = Via No. 25.
+▲ = Via Texas motor coach.
+□ = Via No. 37.
+Sat = Saturday (example day)
+Sun = Sunday (example day)
+Mon = Monday (example day)
+Tue = Tuesday (example day)
+Wed = Wednesday (example day)
+Sunday = Sunday (example day)
+Monday = Monday (example day)
+Tuesday = Tuesday (example day)
+» = ditto (the day above)
+
+[table R] New Orleans, Texas and California via Houston, Temple and Clovis
+at: 0.11 0.14 0.51 0.46
+clock: Central to Clovis; Mountain from Clovis to Ash Fork; Pacific west of it
+cols: 16-66-75-92-97-1 Ex | 2-98-91-76-65-15 Ex
+days: Daily - | Daily -
+kind Ex = example day
+b945p Sat | 0 lve New Orleans (C.T.) arr | b720 Wed
+b745 Sun | 367 arr Houston lve | b930p Tue
+---
+645 Sun | 0 lve Galveston (G. C. & S. F.) arr | 815p Tue
+830 » | 53 lve Houston arr | 650p »
+1228p » | 198 lve Milano arr | 244p »
+130p » | 242 arr Temple lve | 150p »
+---
+150p Sun | 242 lve Temple (G. C. & S. F.) arr | 140p Tue
+515p » | 374 lve Brownwood arr | 1020 »
+835p » | 488 lve Sweetwater (P. & S. F.) arr | 715 »
+1105p » | 594 lve Slaton arr | 440 »
+230 Mon | 708 arr Clovis (C.T.) (A. T. & S. F.) lve | 145 »
+150 » | 708 lve Clovis (M.T.) arr | 1230 »
+745 » | 948 arr Belen (M.T.) lve | 700p Mon
+---
+855 Mon | 978 arr Albuquerque (A.T.&S.F.) lve | 540p Mon
+---
+450p Mon | 1313 arr Williams (A.T.&S.F.) lve | 1120 Mon
+---
+Ψ705p Mon | 0 lve Williams (M.T.) (A.T.&S.F.) arr | Ψ1000 Mon
+Ψ905p » | 64 arr Grand Canyon lve | Ψ800 »
+---
+Ψ800 Mon | 0 lv Grand Canyon (M.T.) (A.T.&S.F.) ar | Ψ905p Mon
+Ψ1000 » | 64 arr Williams lve | Ψ705p »
+---
+450p Mon | 1313 lve Williams (M.T.) (A.T.&S.F.) arr | 1120 Mon
+545p » | 1336 arr Ash Fork (M.T.) lve | 1020 »
+145 Tue | 1680 arr Barstow (P.T.) lve | 1240 »
+715 » | 1821 arr Los Angeles (P.T.) lve | 815p Sun
+---
+1045 Tue | arr San Diego (A. T. &S. F.) lve | 345p Sun
+---
+z620 Tue | 0 lve Barstow (A. T. &S. F.) arr | 1050p Sun
+z830p » | 461 arr San Francisco (P.T.) lve | 930 »
+
+[table S] Chicago, Kansas City, Wichita, Amarillo and Carlsbad
+at: 0.11 0.47 0.96 0.71
+clock: Central to Clovis; Mountain west of Clovis
+cols: 23 Ex 1-25 Ex@2 | 24 Ex@3 26-2 Ex@4
+days: Daily - Daily - | Daily - Daily -
+kind Ex = example day
+kind Ex@2 = example day
+kind Ex@3 = example day
+kind Ex@4 = example day
+1201p Sunday 900p Sunday | 0 lv Chicago (C.T.) (S. Fe) ar | 330p Monday 845 Tuesday
+915p » 715 Monday | 451 ar Kansas City lv | 700 » 1045p Monday
+945p Sunday 800 » | 451 lv Kansas City ar | 630 Monday 1015p »
+. . 925 » | lv Topeka lv | . . 845p »
+1145p Sunday 1050 » | 563 lv Emporia lv | 420 Monday 730p »
+110 Monday 1250p » | 636 lv Newton lv | 310 » 610p »
+205 » 145p » | 663 lv Wichita lv | 220 » 435p »
+320 » 255p » | 698 lv Wellington lv | 110 Monday 305p »
+615 » 655p » | 840 lv Woodward lv | 1001p Sunday 1022 »
+652 » 750p » | 872 lv Shattuck lv | 919p » 928 »
+- . 812p » | 886 lv Higgins (P & S. Fe) lv | - . 902 »
+930 » 1120p » | 1010 ar Amarillo lv | 640p » 530 »
+940 » 1140p » | 1010 lv Amarillo ar | 630p » 510 »
+1140 » 220 Tuesday | 1114 ar Clovis (C.T.) (S.Fe) lv | 435p Sunday 210 Monday
+---
+. . ♯245 Tuesday | 1114 lv Clovis (M.T.) (S. Fe) ar | . . ■1220 Monday
+. . ♯815 » | 1298 ar Carlsbad lv | . . ■700p Sunday
+---
+. . ■700p Monday | 0 lv Carlsbad (S.Fe) ar | . . ♯815 Monday
+. . ■1220 Tuesday | 184 ar Clovis lv | . . ♯245 Monday
+---
+1055 Monday 150 Tuesday | 1114 lv Clovis (M.T.) (S. Fe) ar | 325p Sunday 1230 Monday
+r120p » 450 » | 1245 lv Vaughn ar | t101p » 940p Sunday
+340p » 745 » | 1354 ar Belen lv | 1100 Sunday 700p Sunday
+---
+●405p Monday ■805 Tuesday | 1354 lv Belen (M.T.) (S. Fe) ar | ♮1035 Sunday □630p Sunday
+●455p » ■855 » | 1384 ar Albuquerque lv | ♮945 Sunday □540p Sunday
+
+
+[equipment] No. 16-Galveston to Houston. No. 66-Houston to Temple. No. 75-Temple to Sweetwater. No. 92-Sweetwater to Texico. No. 97-Texico to Clovis. No. 1-Clovis to California. Daily. (California Special.)
+Dining Car | New Orleans to Houston (on connecting train).
+Lounge Car | Clovis to Los Angeles.
+Sleeping Car | Houston to Los Angeles | 10-Section, D.R., 2 Compts.
+Sleeping Car | Houston to Oakland | 10-Section, Drawing-room.
+Sleeping Car | Clovis to Los Angeles | 8-Section, Drawing-room, 2-Compts. (on No. 1 from Chicago).
+Dining Car | Houston to Lubbock.
+Dining Car | Clovis to Los Angeles. (Fred Harvey service.)
+Santa Fe Parlor Lounge Car | Los Angeles to San Diego (on connecting train).
+Chair Car | Houston to Oakland (on No. 23 from Barstow).
+Chair Car | New Orleans to Houston (on connecting train).
+Chair Car | Barstow to Oakland.
+[note] (For other equipment west of Clovis, see consist of Train 1, Table E.)
+
+[equipment] No. 2-Los Angeles to Clovis. No. 98-Clovis to Texico. No. 91-Texico to Sweetwater. No. 76-Sweetwater to Temple. No. 65-Temple to Houston. No. 15-Houston to Galveston. Daily. (The Texan.)
+Lounge Car | Los Angeles to Clovis.
+Dining Car | Houston to New Orleans (on connecting train).
+Sleeping Car | Los Angeles to Houston | 10-Section, D.R., 2-Compts.
+Sleeping Car | Los Angeles to Clovis | 8-Section, Drawing-room, 2-Compts.
+Sleeping Car | Oakland to Houston | 10-Section, 2-Drawing-room.
+Dining Car | Los Angeles to Clovis.
+Dining Car | Lubbock to Houston. (Fred Harvey service.)
+Santa Fe Parlor-Lounge Car | San Diego to Los Angeles (on connecting train).
+Chair Car | Oakland to Houston.
+Chair Car | Oakland to Barstow.
+Chair Car | Houston to New Orleans (on connecting train).
+
+[equipment] No. 1-Chicago to Clovis. No. 25-Clovis to Carlsbad. Daily. (The Scout.)
+Lounge Car | Chicago to Clovis.
+Sleeping Car | Chicago to Kansas City | 14-Section; 6-Sec., D.R., 4-Dbl. Bdrms.; 8-Sec., D.R., 2-Compts., 24 Duplex Roomettes.
+Sleeping Car | Chicago to Los Angeles, via Carlsbad | 8-Sec., D.R., 2-Compts. (Carlsbad Caverns). Car lays over at Carlsbad from 8 15 a.m. until 7 00 p.m. same day.
+Sleeping Car | Chicago to Los Angeles | 8-Section, Drawing-room, 2-Compts. (on No. 1 from Clovis).
+Dining Car | Chicago to Los Angeles (Fred Harvey service) (on No. 1 from Clovis).
+Chair Cars | Chicago to Los Ang. (on 1 from Clovis). (Ladies' Lounge and Men's Dressing room). Free Reclining seats.
+Chair Cars | Chicago to Oakland (on No. 1 from Clovis).
+Chair Cars | Chicago to Los Angeles (for women and children only).
+Smoker-Chair Car | Clovis to Carlsbad.
+
+[equipment] No. 23-Chicago to Belen. No. 30-Belen to Albuquerque. Daily. (The Grand Canyon.)
+Lounge Car | Chicago to Belen.
+Sleeping Car | Chicago to Los Angeles | 10-Section, D.R., 2-Compts.; 24 Duplex Roomettes; 14-Sec.; 8-Sec., 2-Compts., 2-Dbl. Bdrms. (on No. 23 from Belen).
+Dining Car | Chicago to Belen (Fred Harvey service).
+Chair Car | Chicago to Belen. (Ladies' Lounge, Men's Dressing room.) Free Reclining Seats.
+Motor Car | Belen to Albuquerque. (Not Air-Conditioned.)
+
+[equipment] No. 26-Carlsbad to Clovis. No. 2-Clovis to Chicago. Daily. (The Scout.)
+Lounge Car | Clovis to Chicago.
+Sleeping Car | Los Angeles to Chicago via Carlsbad | 8-Section, Drawing-room, 2-Compartments (Carlsbad Caverns) car lays over at Carlsbad from 8 15 a.m. until 7 00 p.m. same day.
+Sleeping Car | Los Angeles to Chicago | 8-Section, Drawing-room, 2-Compts. (on No. 2 to Clovis).
+Dining Car | Los Angeles to Chicago (Fred Harvey service) (on No. 2 to Clovis).
+Chair Cars | Los Angeles to Chicago (for women and children) (on No. 2 to Clovis).
+Chair Cars | Los Angeles to Chicago (on No. 2 to Clovis). (Ladies' Lounge and Men's Dressing-room.) Free reclining seats.
+Chair Cars | Oakland to Chicago (on No. 2 to Clovis).
+Smoker-Chair Car | Carlsbad to Clovis.
+
+[equipment] No. 27-Albuquerque to Belen. No. 24-Belen to Chicago. Daily. (The Grand Canyon.)
+Lounge Car | Belen to Chicago.
+Sleeping Car | Belen to Chicago | 10-Section, Drawing-room, 2-Compartments; 24 Duplex Roomettes; 14-Section; 8-Section, 2-Compartments, 2-Double Bedrooms.
+Dining Car | Belen to Chicago. (Fred Harvey service.)
+Chair Car | Belen to Chicago. (Ladies' Lounge.) Free Reclining seats.
+Chair Car | Albuquerque to Belen.

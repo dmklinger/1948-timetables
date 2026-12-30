@@ -1,0 +1,165 @@
+format: 2
+page: rail_0965
+printed: 955
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+e = Stops to receive paying passengers for Belen and beyond.
+f = Flag stop.
+n = Stops to discharge paying passengers from Kansas City and beyond or receive paying passengers for La Junta and beyond.
+o = Stops to receive paying passengers for west and south of Newton.
+⊡ = Stops to receive paying passengers for Las Animas and beyond.
+♯ = Stops to receive paying passengers for New Mexico, Arizona or California points where No. 19 is scheduled to stop. See note, page 940.
+◆ = Taxi service provided between Ottawa Junction and Ottawa for passengers making connections to or from points Ottawa Junction and south or to or from points intermediate Ottawa Junction-Lawrence or to or from points intermediate Ottawa Junction-Kansas City. Checked baggage will not be handled via taxi-cab service.
+♮ = Operating stops only.
+● = Fred Harvey meal stop.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 2] Kansas City, Newton and Dodge City
+at: 0.11 0.14 0.96 0.83
+date: 1948-04-04
+clock: Central Standard time
+reads: down
+cols: | 21 15 47 17 13 1 3 11 211 27 23 19 9 23@2 61 51 55
+note 15,47 = The times in the rows Chicago and Kansas City arr are printed once, under No. 15, for both columns 15 and 47.
+note 11,211 = The times in the rows Chicago and Kansas City arr are printed once, under No. 11, for both columns 11 and 211.
+note 27,23 = The times in the rows Chicago and Kansas City arr are printed once, under No. 23, for both columns 27 and 23.
+name 21 = El Capitan.
+note 21 = Lightweight Streamlined extra fare train. Chair Cars only. For restrictions, see note on page 940.
+note 21 rows Holliday to Emporia = Via Ottawa Cut-off.
+note 21 rows Nickerson to Kinsley = Via St. John.
+name 15 = Texas Chief.
+note 15 = Non Extra Fare Train. For schedule south of Newton, see Table 72.
+note 15 rows Holliday to Emporia = Via Ottawa Cut-off.
+note 47 = For schedule south of Ottawa, see Table 8.
+name 17 = The Super Chief.
+note 17 = Extra fare train. Lightweight Streamlined Standard Sleeping Cars only. For restrictions, see note on page 940.
+note 17 rows Holliday to Emporia = Via Ottawa Cut-off.
+note 17 rows Nickerson to Kinsley = Via St. John.
+kind 13 = motor
+note 13 = For schedule south of Ottawa, see Table 8.
+name 1 = The Scout.
+note 1 = Non Extra Fare Train. Via Topeka. For schedule beyond Newton, see Table 7.
+name 3 = California Limited.
+note 3 = Non Extra Fare Train.
+note 3 rows Olathe to Emporia = Via Topeka.
+note 3 rows Nickerson to Garfield = Via Great Bend.
+note 11 = Via Topeka. For schedule beyond Newton, see Table 72.
+name 11 = The Kansas Cityan.
+note 11 rows Newton to Kinsley = Non Extra Fare Train. Lightweight Streamlined train.
+name 211 = The Tulsan.
+note 211 = No extra fare. Lightweight Streamlined train. For schedule south of Ottawa, see Table 8.
+name 27 = The Antelope.
+note 27 = Via Topeka. For schedule south of Newton, see Table 72. For connecting service west of Newton, see train No. 9. Train No. 27 connects with No. 9 at Newton.
+name 23 = The Grand Canyon.
+note 23 = Non Extra Fare Train. For schedule beyond Newton, see Table 7.
+note 23 rows Holliday to Emporia = Via Ottawa Cut-off.
+name 19 = The Chief.
+note 19 = Extra fare train. Lightweight Streamlined Standard Sleeping Cars only, for interstate passengers only. For restrictions, see note on page 940.
+note 19 rows Holliday to Emporia = Via Ottawa Cut-off.
+note 19 rows Nickerson to Kinsley = Via St. John.
+name 9 = Centennial State.
+note 9 rows Nickerson to Kinsley = Via St. John.
+note 23@2 rows Olathe to Emporia = Via Topeka.
+note 23@2 rows Partridge to Kinsley = Via Great Bend.
+kind 61 = motor
+kind 51 = motor
+kind 55 = mixed
+| ^ LEAVE | PM PM PM PM . PM PM AM AM PM PM PM . PM . . .
+| 0 Chicago {+ ♁ rail-auto} | *545p *600p *600p *700p . *900p *1130p *930 *930 *1201p *1201p *130p . *1201p . . .
+| 451.1 Kansas City arr | 1250 130 130 205 . 715 1000 500p 500p 915p 915p 950p . 915p . . .
+---
+|  | . [15] [47] . . . . [11] [211] [27] [23] . . [127] . . .
+| ^ LEAVE | AM AM AM AM AM AM AM PM PM PM PM PM . PM . . .
+| 451.1 Kansas City {tables 1,7,8} {+ ♁ rail-auto} | *100 *150 *200 *215 *600 *800 *1045 *515p *520p *940p *945p *1015p . *1030p . . .
+| 455.3 Kansas City, Kan. (Arg. Sta.) {+ ♁} | - - - - 612 - - - - - e- - . 1040p . . .
+| 461.0 Morris {♁} | - - - - f624 - - - - - e- - . f1049p . . .
+| 464.2 Holliday {tables 8,16} {♁} arr | - - - - 630 - - - - - e- - . 1055p . . .
+---
+| 464.2 Holliday lve | - - - - 630 . . . - . e- - . . . . .
+| 476.7 Olathe {tables 8} {+ ♁} | - - f233 - 655 . . . - . e- - . . . . .
+| 485.3 Gardner {tables 8} {♁} | - - - - 710 . . . - . e- - . . . . .
+| 496.2 Wellsville {tables 8} {+ ♁} | - - - - 728 . . . - . e- - . . . . .
+| 508.0 Ottawa Junction {tables 8,22} {◆ ♁} | - - - - f745 . . . - . o- - . . . . .
+---
+| 508.9 Ottawa {tables 8,20,22} {+ ◆ ♁} | . . 320 . 755 . . . 620p . . . . . . . .
+---
+| ^ | . . AM . AM . . . PM . . . . . . . .
+| 522.5 Quenemo {+ ♁} | - - . - . . . . . . e- - . . . . .
+| 544.5 Lebo {♁} | - - . - . . . . . . e- - . . . . .
+| 552.4 Neosho Rapids {♁} | - - . - . . . . . . e- - . . . . .
+| 563.2 Emporia {tables 26} {+ ♁} arr | - 345 . - . . . . . . 1145p ♯1215 . . . . .
+---
+| 464.2 Holliday lve | . . . . . - - - . - . . . 1055p . . .
+| 475.4 De Soto {♁} | . . . . . - - - . - . . . 1110p . . .
+| 483.4 Eudora {+ ♁} | . . . . . - - - . - . . . f1120p . . .
+| 490.8 Lawrence {tables 22} {+ ♁} | . . . . . 848 1138 556p . 1031p . . . 1135p . . .
+| 501.7 Lecompton {♁} | . . . . . - - - . - . . . f1149p . . .
+| 512.6 Tecumseh {♁} | . . . . . - - - . - . . . f1203 . . .
+| 516.9 Topeka {tables 15} {+} arr | . . . . . 920 1210p 625p . 1105p . . . 1210 . . .
+| 516.9 Topeka lve | . . . . . 925 1220p 625p . 1110p . . . 1220 . . .
+| 523.4 Pauline {♁} | . . . . . - - - . - . . . f1230 . . .
+| 533.9 Carbondale {+ ♁} | . . . . . - - - . - . . . f1247 . . .
+| 537.6 Scranton {♁} | . . . . . - - - . - . . . f1253 . . .
+| 542.9 Burlingame {tables 21} {+ ♁} | . . . . . - - - . - . . . f104 . . .
+| 551.1 Osage City {+ ♁} | . . . . . - f117p - . - . . . 115 . . .
+| 562.7 Reading {♁} | . . . . . - - - . - . . . f128 . . .
+| ^ | . . . . . . . . . . . . . . . AM AM
+| 578.2 Emporia {tables 17,25,26} {+ ♁} arr | . . . . . 1045 200p 730p . 1225 . . . 200 . . .
+---
+| 563.2 Emporia lve | - 345 . - . 1050 205p 730p . 1230 1145p ♯1215 . 210 . †415 §415
+| 574.5 Saffordville {tables 25} {♁} | - - . - . - - - . - e- - . - . 431 431
+| 582.8 Strong City {tables 26} {+ ♁} | - - . - . - - - . - e- - . 240 . 452 452
+| ^ | . . . . . . . . . . . . . . . AM AM
+| 589.4 Elmdale {♁} | - - . - . - - - . - e- - . - . . .
+| 596.7 Clements {♁} | - - . - . - - - . - e- - . - . . .
+| 601.8 Cedar Point {♁} | - - . - . - - - . - e- - . - . . .
+| 608.0 Florence {tables 34} {+ ♁} | - - . - . 1132 - - . - e- - . 317 . . .
+| 619.4 Peabody {+ ♁} | - - . - . - f305p - . - e- - . f330 . . .
+| 629.4 Walton {♁} | - - . - . - - - . - e- - . - . . .
+| 636.2 Newton {tables 7,72} {+ ♁} arr | 345 450 . ♮500 . 1205p 330p 838p . 145 1255 135 . 355 . . .
+| ^ | . AM . . . PM . PM . AM AM . AM . PM . .
+| 636.2 Newton lve | 350 . . ♮505 . . 355p . . . . 145 *300 420 *850p . .
+| 645.7 Halstead {+ ♁} | - . . - . . f407p . . . . - ⊡- 434 f905p . .
+| 655.2 Burrton {+ ♁} | - . . - . . - . . . . - ⊡- 445 f916p . .
+| 669.1 Hutchinson {tables 30} {+} arr | n418 . . - . . 445p . . . . 220 332 530 945p . .
+---
+| 669.1 Hutchinson lve | n418 . . - . . . . . . . 220 332 . 950p . .
+| 680.0 Partridge {♁} | - . . - . . . . . . . - ⊡- . 1012p . .
+| 686.2 Abbyville {♁} | - . . - . . . . . . . - ⊡- . 1025p . .
+| 691.8 Plevna | - . . - . . . . . . . - ⊡- . 1037p . .
+| 697.5 Sylvia {♁} | - . . - . . . . . . . - ⊡- . 1047p . .
+| 702.2 Zenith | - . . - . . . . . . . - ⊡- . 1056p . .
+| 708.1 Stafford {+ ♁} | - . . - . . . . . . . - f418 . 1108p . .
+| 717.1 St. John {+ ♁} | - . . - . . . . . . . - f428 . 1124p . .
+| 728.7 Macksville {♁} | - . . - . . . . . . . - f439 . 1147p . .
+| 736.0 Belpre {♁} | - . . - . . . . . . . - ⊡- . 1201 . .
+| 753.5 Kinsley {+ ♁} arr | - . . - . . . . . . . - 505 . 1230 . .
+---
+| ^ | . . . . . . . . . . . . . . AM . .
+| 669.1 Hutchinson lve | . . . . . . 445p . . . . . . 530 . . .
+| 679.7 Nickerson {+ ♁} | . . . . . . n . . . . . . 545 . . .
+| 687.8 Sterling {+ ♁} | . . . . . . f513p . . . . . . 558 . . .
+| 694.0 Alden {♁} | . . . . . . n- . . . . . . f606 . . .
+| 700.1 Raymond {♁} | . . . . . . n- . . . . . . f614 . . .
+| 710.5 Ellinwood {tables 34} {+ ♁} | . . . . . . f548p . . . . . . 635 . . .
+| 720.6 Great Bend {tables 32} {+ ♁} | . . . . . . 612p . . . . . . 707 . . .
+| 734.1 Pawnee Rock {♁} | . . . . . . n- . . . . . . 727 . . .
+| 742.9 Larned {tables 38} {+ ♁} | . . . . . . 647p . . . . . . 740 . . .
+| 753.6 Garfield {♁} | . . . . . . n- . . . . . . 759 . . .
+| 767.8 Kinsley {+ ♁} arr | . . . . . . f725p . . . . . . 825 . . .
+---
+| 753.5 Kinsley {+ ♁} lve | - . . - . . f725p . . . . - 505 825 . . .
+| 761.5 Offerle {♁} | - . . - . . n- . . . . - ⊡- 837 . . .
+| 767.1 Bellefont | - . . - . . n- . . . . - ⊡- f846 . . .
+| 772.9 Spearville {+ ♁} | - . . - . . n- . . . . - ⊡- 857 . . .
+| 781.5 Wright {♁} | - . . - . . n- . . . . - ⊡- 912 . . .
+| 789.3 Dodge City {tables 3,40} {+ ♁} | 558 . . ♮717 . . 815p . . . . 415 550 ●925 . . .
+| ^ ARRIVE | AM . . AM . . PM . . . . AM AM AM . . .

@@ -1,0 +1,162 @@
+format: 2
+page: rail_0966
+printed: 956
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Stops to discharge paying passengers from Wichita and beyond.
+f = Flag stop.
+z = Stops to discharge paying passengers from beyond Chanute.
+▲ = Stops to discharge paying passengers from Las Animas and beyond.
+√ = Stops to discharge paying passengers from Arizona and California points.
+◆ = Taxi service provided between Ottawa Junction and Ottawa for passengers making connections to or from points Ottawa Junction and south or to or from points intermediate Ottawa Junction-Lawrence or to or from points intermediate Ottawa Junction-Kansas City; checked baggage will not be handled via taxi-cab service.
+♮ = Operating stop only.
+♯ = Stops to receive paying passengers for Kansas City and beyond or discharge paying passengers from La Junta and beyond.
+● = Fred Harvey meal stop.
+
+[table 2] Dodge City, Newton and Kansas City
+at: 0.11 0.14 0.96 0.83
+date: 1948-04-04
+clock: Central Standard time
+reads: down
+cols: | 28-24 24 10 18 212-12 12 14-4 4 48-4 2 68 22 128 20 52 56 16
+note 28-24,24 = The times in the rows Kansas City lve and Chicago are printed once for both columns, No. 28-24 and No. 24.
+note 212-12,12 = The times in the rows Kansas City lve and Chicago are printed once for both columns, No. 212-12 and No. 12.
+note 14-4,4,48-4 = The times in the rows Kansas City lve and Chicago are printed once for the three columns, No. 14-4, No. 4 and No. 48-4.
+name 28-24 = The Antelope.
+note 28-24 = For schedule south of Newton, see Table 72. For connection west of Newton, see train No. 10. Train No. 10 connects with train No. 28 at Newton.
+note 28-24 rows Reading to De Soto = Via Ottawa Cut-off.
+name 24 = The Grand Canyon.
+note 24 = No extra fare. For schedule beyond Newton, see Table 7.
+note 24 rows Reading to De Soto = Via Ottawa Cut-off.
+name 10 = Centennial State.
+note 10 rows Garfield to Nickerson = Via St. John.
+name 18 = The Super Chief.
+note 18 = Extra fare train. Lightweight Streamlined Standard Sleeping Cars only. For restrictions, see note on page 940.
+note 18 rows Garfield to Nickerson = Via St. John.
+note 18 rows Reading to De Soto = Via Ottawa Cut-off.
+name 212-12 = The Tulsan.
+note 212-12 = No extra fare. Lightweight Streamlined train. For schedule south of Ottawa, see Table 8.
+name 12 = The Chicagoan.
+note 12 = Lightweight Streamlined train. Non extra fare train. For schedule south of Newton, see Table 72.
+note 12 rows Neosho Rapids to Olathe = Via Topeka.
+kind 14-4 = motor
+note 14-4 = For schedule south of Ottawa, see Table 8.
+name 4 = California Limited.
+note 4 = Non extra fare train.
+note 4 rows Kinsley to Partridge = Via Great Bend.
+note 4 rows Neosho Rapids to Olathe = Via Topeka.
+note 48-4 = For schedule south of Ottawa, see Table 8.
+name 2 = The Scout.
+note 2 = Non extra fare train. Via Topeka. For schedule beyond Newton, see Table 7.
+kind 68 = motor
+name 22 = El Capitan.
+note 22 = Lightweight Streamlined extra fare train. Chair Cars only. For restrictions, see note on page 940.
+note 22 rows Garfield to Nickerson = Via St. John.
+note 22 rows Reading to De Soto = Via Ottawa Cut-off.
+note 128 rows Belpre to Partridge = Via Great Bend.
+note 128 rows Neosho Rapids to Olathe = Via Topeka.
+name 20 = The Chief.
+note 20 = Extra fare train. Lightweight Streamlined Standard Sleeping Cars only; for interstate passengers only. For restrictions, see note on page 940.
+note 20 rows Garfield to Nickerson = Via St. John.
+note 20 rows Reading to De Soto = Via Ottawa Cut-off.
+kind 52 = motor
+kind 56 = mixed
+name 16 = Texas Chief.
+note 16 = Non extra fare train. For schedule south of Newton, see Table 72.
+note 16 rows Reading to De Soto = Via Ottawa Cut-off.
+| ^ LEAVE | . . PM *AM . . . AM . . . PM PM PM . . .
+| Dodge City | . . *1035p ♮1258 . . . *950 . . . *623p *750p *857p . . .
+| Wright | . . ▲- - . . . ♯- . . . - f802p - . . .
+| Spearville | . . ▲- - . . . ♯- . . . - 812p - . . .
+| Bellefont | . . ▲- - . . . ♯- . . . - f819p - . . .
+| Offerle | . . ▲- - . . . ♯- . . . - 830p - . . .
+| Kinsley arr | . . ▲- - . . . f1035 . . . - 845p - . . .
+---
+| Kinsley lve | . . . . . . . f1035 . . . . 845p . . . .
+| Garfield | . . . . . . . ♯- . . . . f903p . . . .
+| Larned | . . . . . . . 1112 . . . . 920p . . . .
+| Pawnee Rock | . . . . . . . ♯- . . . . f930p . . . .
+| Great Bend | . . . . . . . 1150 . . . . 955p . . . .
+| Ellinwood | . . . . . . . f1210p . . . . 1015p . . . .
+| Raymond | . . . . . . . ♯- . . . . f1033p . . . .
+| Alden | . . . . . . . ♯- . . . . f1043p . . . .
+| Sterling | . . . . . . . f1247p . . . . 1056p . . . .
+| Nickerson | . . . . . . . ♯- . . . . 1107p . . . .
+| ^ | . . . . . . . . . . AM . . . . . .
+| Hutchinson arr | . . . . . . . 125p . . . . 1130p . . . .
+---
+| Kinsley lve | . . ▲- - . . . . . . *600 - . - . . .
+| Belpre | . . ▲- - . . . . . . 628 - . - . . .
+| Macksville | . . f1147p - . . . . . . 638 - . - . . .
+| St. John | . . f1203 - . . . . . . 654 - . - . . .
+| Stafford | . . f1214 - . . . . . . 707 - . - . . .
+| Zenith | . . ▲- - . . . . . . f716 - . - . . .
+| Sylvia | . . ▲- - . . . . . . 725 - . - . . .
+| Plevna | . . ▲- - . . . . . . f735 - . - . . .
+| Abbyville | . . ▲- - . . . . . . f746 - . - . . .
+| Partridge | . . ▲- - . . . . . . f756 - . - . . .
+| Hutchinson arr | . . 1255 - . . . . . . 810 ♯757p . 1042p . . .
+---
+| Hutchinson lve | . . 1255 - . . . 125p . . 815 ♯757p 1130p 1042p . . .
+| Burrton | . . ▲- - . . . - . . f845 - 1158p - . . .
+| Halstead | . . ▲- - . . . f158p . . f900 - 1210 - . . .
+| ^ | AM AM . . . AM . . . PM . . . . . . PM
+| Newton arr | . . 150 ♮300 . . . 215p . . 915 830p 1225 1125p . . .
+| ^ | . . AM . . . . . . . AM . . . . . .
+| Newton lve | *245 *310 . ♮305 . *1035 . 240p . *610p . 835p 330 1130p . . *1010p
+| Walton | - √- . - . - . - . a- . - - - . . -
+| Peabody | - √- . - . - . f307p . a- . - f352 - . . -
+| Florence | - √- . - . - . 320p . a- . - 406 - . . -
+| Cedar Point | - √- . - . - . - . a- . - - - . . -
+| Clements | - √- . - . - . - . a- . - - - . . -
+| ^ | . . . . . . . . . . . . . . PM PM .
+| Elmdale | - √- . - . - . - . a- . - - - . . -
+| Strong City | - √- . - . - . f350p . a- . - 440 - †408p §456p -
+| Saffordville | - √- . - . - . - . a- . - - - 421p 513p -
+| Emporia arr | 405 420 . - . 1140 . 420p . 725p . - 510 1240 435p 540p 1115p
+---
+| Emporia lve | . . . . . 1140 . 425p . 730p . . 530 . . . .
+| ^ | . . . . . . . . . . . . . . PM PM .
+| Reading | . . . . . - . - . a- . . 600 . . . .
+| Osage City | . . . . . - . f502p . a- . . 619 . . . .
+| Burlingame | . . . . . - . f513p . a- . . 631 . . . .
+| Scranton | . . . . . - . - . a- . . 641 . . . .
+| Carbondale | . . . . . - . - . a- . . 648 . . . .
+| Pauline | . . . . . - . - . a- . . f705 . . . .
+| Topeka arr | . . . . . 1245p . 550p . 840p . . 715 . . . .
+| Topeka lve | . . . . . 1245p . 600p . 845p . . 725 . . . .
+| Tecumseh | . . . . . - . - . a- . . 732 . . . .
+| Lecompton | . . . . . - . - . a- . . 745 . . . .
+| Lawrence | . . . . . 112p . 650p . 920p . . 802 . . . .
+| Eudora | . . . . . - . - . a- . . 817 . . . .
+| De Soto | . . . . . - . - . a- . . 831 . . . .
+| Holliday arr | . . . . . - . - . a- . . 846 . . . .
+---
+| Emporia lve | 415 420 . - . . . . . . . - . 1240 . . 1115p
+| Neosho Rapids | - √- . - . . . . . . . - . - . . -
+| Lebo | - √- . - . . . . . . . - . - . . -
+| Quenemo | - √- . - . . . . . . . - . - . . -
+| ^ | . . . . PM . PM . PM . . . . . . . .
+---
+| Ottawa {◆} | . . . . *1224p . *552p . *620p . . . . . . . .
+---
+| Ottawa Junction {◆} | 527 f519 . - - . - . - . . - . - . . -
+| Wellsville | - √- . - - . 615p . - . . - . - . . -
+| Gardner | - √- . - - . 634p . - . . - . - . . -
+| Olathe | - √- . - - . 651p . z- . . - . - . . -
+| Holliday arr | - √- . - - . 710p . - . . - . - . . -
+---
+| Holliday lve | - √- . - - - 710p - - a- . - 846 - . . -
+| Morris | - √- . - - - 715p - - a- . - f852 - . . -
+| Kansas City, Kan. (Arg.Sta.) | - √- . - - - 725p - - f1003p . - 902 - . . -
+| Kansas City arr | 650 630 . 555 130p 200p 740p 800p 755p 1015p . 1125p 915 240 . . 110
+---
+| Kansas City lve | 700 700 . 610 215p 215p 900p 900p 900p 1045p . 1140p AM 255 . . 130
+| Chicago | 330p 330p . 145p 945p 945p 730 730 730 845 . 715 . 1130 . . 900
+| ^ ARRIVE | PM PM . PM PM PM AM AM AM AM . AM . AM . . AM

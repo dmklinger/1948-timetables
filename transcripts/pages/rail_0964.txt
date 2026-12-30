@@ -1,0 +1,139 @@
+format: 2
+page: rail_0964
+printed: 954
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily.
+† = Daily, except Sunday
+§ = Sunday only.
+f = Flag stop.
+n = Stops to receive paying passengers for beyond Chicago.
+p = Stops to leave paying passengers from beyond Kansas City.
+y = Stops to discharge paying passengers from Wichita and beyond.
+z = Stops to discharge paying passengers from scheduled stops in California.
+√ = Stops to discharge paying passengers from California and Arizona points.
+♮ = Operating stop only.
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 1] Kansas City and Chicago
+at: 0.11 0.14 0.69 0.93
+date: 1948-04-04
+clock: Central Standard time
+reads: down
+cols: | 16 20 18 24 12 58 4 2 22 26 14
+name 16 = Texas Chief.
+note 16 = Non Extra Fare Train.
+name 20 = The Chief.
+note 20 = Extra fare train. Lightweight Streamlined Standard Sleeping Cars only; for interstate passengers only. Completely Air-conditioned. For restrictions see note on page 940.
+name 18 = The Super Chief.
+note 18 = Extra fare train. Lightweight Streamlined Standard Sleeping Cars only. Completely Air-conditioned. For restrictions see note on page 940.
+name 24 = The Grand Canyon.
+note 24 = Non Extra Fare Train.
+name 12 = The Chicagoan.
+note 12 = Lightweight Streamlined train. Completely Air-conditioned. Non Extra Fare Train.
+name 4 = California Limited.
+note 4 = Non Extra Fare Train.
+name 2 = The Scout.
+note 2 = Non Extra Fare Train.
+name 22 = El Capitan.
+note 22 = Lightweight Streamlined extra fare train. Completely Air-conditioned. Chair Car passengers only. For restrictions see note on page 940.
+kind 58 = motor
+kind 26 = motor
+kind 14 = motor
+| ^ LEAVE | AM AM AM AM PM PM PM PM PM . .
+| Kansas City | *130 *255 *610 *700 *215p *545p *900p *1045p *1140p . .
+| Sheffield | - - - √- - - - p- - . .
+| Sugar Creek | - - - √- - 603p - p- - . .
+| Courtney | - - - √- - 608p - p- - . .
+| Atherton | - - - √- - f615p - p- - . .
+| Sibley | - - - √- - 627p - p- - . .
+| Floyd | - - - √- - f635p - p- - . .
+| Camden | - - - √- - 645p - p- - . .
+| Henrietta | - - - √- - 655p 955p p- - . .
+| Hardin | - - - √- - 705p - p- - . .
+| Norborne | - - - √- - 720p - p- - . .
+| Carrollton | - √- - √- - 735p 1030p p- - . .
+| Standish | - - - √- - f740p - p- - . .
+| Bosworth | - - - √- - 753p - p- - . .
+| Dean Lake | - - - √- - f805p - p- - . .
+| Whitham | - - - √- - f810p - p- - . .
+| Mendon | - - - √- - 820p - p- - . .
+| Rothville | - - - √- - f828p - p- - . .
+| Marceline arr | - √- - 855 355p 840p 1115p 1245 - . .
+| Marceline lve | - - - 855 355p 845p 1120p 1250 - . .
+| Bucklin | - - - √- - 855p - f100 - . .
+| Hart | - - - √- - f905p - p- - . .
+| Ethel | - - - √- - 915p - p- - . .
+| Elmer | - - - √- - 925p - p- - . .
+| La Plata | y- √- - f934 430p 945p 1205 f134 - . .
+| Gibbs | - - - √- - f955p - p- - . .
+| Hurdland | - - - √- - 1005p - p- - . .
+| Kenwood | - - - √- - - - p- - . .
+| Baring | - - - √- - 1020p - p- - . .
+| Rutledge | - - - √- - 1035p - p- - . .
+| Gorin | - - - √- - 1045p - p- - . .
+| Wyaconda | - - - √- - 1055p - p- - . .
+| Medill | - - - √- - 1110p - p- - . .
+| Revere | - - - √- - f1125p - p- - . .
+| Dumas | - - - √- - - - p- - . .
+| Argyle | - - - √- - f1140p - p- - . .
+| New Boston | - - - √- - f1150p - p- - . .
+| ^ | . . . . . . . . . AM .
+| Shopton | 505 650 ♮950 1105 550p 1205 200 330 315 †455 .
+| Fort Madison | 510 655 - 1110 555p 1210 210 340 318 530 .
+| ^ | . . . . . AM . . . . .
+| East Fort Madison | - - - √- - . - p- - 535 .
+| Pontoosuc | - - - √- - . - p- - 541 .
+| Dallas City | - - - √- - . - p- - 545 .
+| Lomax | - - - √- - . - p- - 554 .
+| Stronghurst | - - - √- - . - p- - 609 .
+| Media | - - - √- - . - p- - 615 .
+| Smithshire | - - - √- - . - p- - 620 .
+| Ponemah | - - - √- - . - p- - 626 .
+| Ormonde | - - - √- - . - p- - 633 .
+| Nemo | - - - √- - . - p- - f636 .
+| Cameron | - - - √- - . - p- - 642 .
+| Surrey | - - - √- - . - p- - f646 .
+| Galesburg | 555 √- z- 1201p 640p . 315 435 z- 700 .
+| East Galesburg | - - - √- - . - p- - f707 .
+| Knox | - - - √- - . - p- - f710 .
+| Appleton | - - - √- - . - p- - 717 .
+| Dahinda | - - - √- - . - p- - 721 .
+| Williamsfield | - - - √- - . - p- - 730 .
+| Laura | - - - √- - . - p- - 737 .
+| Monica | - - - √- - . - p- - 744 .
+| Princeville | - - - √- - . - p- - 750 .
+| Edelstein | - - - √- - . - p- - 800 .
+| Chillicothe arr | 635 √- - 1250p 720p . 410 530 z- 812 .
+| Chillicothe lve | 635 - - 1250p 720p . 415 535 - 815 .
+| Wilbern | - - - √- - . - p- - 828 .
+| La Rose | - - - √- - . - p- - 837 .
+| Toluca | - - - √- - . - np - 847 .
+| Leeds | - - - √- - . - p- - 859 .
+| ^ | . . . . . . . . . . AM
+| Ancona | - - - √- - . - p- - f909 †905
+| Moon | - - - √- - . - p- - f914 f908
+| Streator | 715 √- - 130p 800p . 510 625 z- 920 930
+| ^ | . . . . . . . . . AM .
+| Kernan | - - - √- - . - p- - . 940
+| Ransom | - - - √- - . - np - . 948
+| Kinsman | - - - √- - . - np - . 956
+| Verona | - - - √- - . - np - . 1002
+| Mazon | - - - √- - . - np - . 1010
+| Gorman | - - - √- - . - p- - . f1015
+| Coal City | - - - √- - . - 700 - . 1021
+| Lorenzo | - - - √- - . - p- - . f1029
+| Drummond | - - - √- - . - p- - . f1037
+| Millsdale | - - - √- - . - p- - . f1040
+| Joliet | 805 √- - √- 850p . f619 735 z- . 1055
+| Lockport | - - - √- - . - p- - . 1106
+| Romeo | - - - √- - . - p- - . f1111
+| Lemont | - - - √- - . - p- - . 1118
+| Willow Springs | - - - √- - . - p- - . f1130
+| McCook | - - - √- - . - p- - . 1139
+| Chicago (Dearborn Sta.) | 900 1130 145p 330p 945p . 730 845 715 . 1210p
+| ^ ARRIVE | AM AM PM PM PM . AM AM AM . PM

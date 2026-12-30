@@ -1,0 +1,143 @@
+format: 2
+page: rail_0963
+printed: 953
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+d = Stops to leave paying passengers from beyond Chicago.
+f = Flag stop.
+g = Stops to take paying passengers for Belen and beyond.
+x = Stops to take paying passengers for Kansas City and beyond.
+y = Stops to receive paying passengers for Wichita and beyond and to discharge paying passengers from Chicago.
+z = Stops to receive revenue passengers for scheduled stops in California.
+♯ = Stops to receive paying passengers for New Mexico, Arizona or California points where No. 19 is scheduled to stop. See note page 940.
+♮ = Operating stop only.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Numbers following Station Names refer to Tables of Connecting Trains.
+
+[table 1] Chicago and Kansas City
+at: 0.11 0.14 0.69 0.93
+date: 1948-04-04
+clock: Central Standard time
+reads: down
+cols: | 57 11 23 25 19 13 21 15 17 1 3
+name 11 = The Kansas Cityan.
+note 11 = Lightweight Streamlined train. Completely Air-conditioned. Non extra fare train.
+name 23 = The Grand Canyon.
+note 23 = No extra fare.
+name 19 = The Chief.
+note 19 = Extra fare train. Lightweight Streamlined Standard Sleeping Cars only-for interstate passengers only. Completely Air-conditioned. For restrictions, see note on page 940.
+name 21 = El Capitan.
+note 21 = Lightweight Streamlined extra fare train. Completely Air-conditioned. Chair Car passengers only. For restrictions, see note on page 940.
+name 15 = Texas Chief.
+note 15 = Non extra fare train.
+name 17 = The Super Chief.
+note 17 = Extra fare train. Lightweight Streamlined Standard Sleeping Cars only. Completely Air-conditioned. For restrictions, see note on page 940.
+name 1 = The Scout.
+note 1 = Non extra fare train.
+name 3 = California Limited.
+note 3 = Non extra fare train.
+kind 57 = motor
+kind 25 = motor
+kind 13 = motor
+| ^ (Dearborn Station.) LEAVE | . AM PM . PM PM PM PM PM PM PM
+| 0 Chicago {+ ♁ rail-auto} | . *930 *1201p . *130p †135p *545p *600p *700p *900p *1130p
+| 12.7 McCook {♁} | . - g- . - 200p - - - dx -
+| 17.4 Willow Springs {♁} | . - g- . - 207p - - - dx -
+| 25.1 Lemont {+ ♁} | . - g- . - 220p - - - dx -
+| 29.3 Romeo {♁} | . - g- . - f225p - - - dx -
+| 32.7 Lockport {+ ♁} | . - g- . - 230p - - - dx -
+| 37.5 Joliet {+ ♁} | . 1013 1255p . ♯- 240p z- 643p - 955p 1220
+| 46.1 Millsdale {♁} | . - g- . - f250p - - - dx -
+| 48.2 Drummond | . - g- . - f253p - - - dx -
+| 52.8 Lorenzo {♁} | . - g- . - f258p - - - dx -
+| 58.2 Coal City {+ ♁} | . - g- . - 307p - - - 1020p -
+| 61.9 Gorman | . - g- . - f312p - - - dx -
+| 66.1 Mazon {+ ♁} | . - g- . - 319p - - - dx -
+| 70.8 Verona {♁} | . - g- . - 326p - - - dx -
+| 74.8 Kinsman {♁} | . - g- . - 332p - - - dx -
+| 79.7 Ransom {+ ♁} | . - g- . - 339p - - - dx -
+| 84.4 Kernan {♁} | . - g- . - 346p - - - dx -
+| ^ | . . . PM . . . . . . .
+| 89.6 Streator {tables 13} {+ ♁} | . 1058 150p †155p ♯- 400p z- 728p - 1100p 135
+| 93.9 Moon {♁} | . - g- f201p - f407p - - - dx -
+| 95.8 Ancona {tables 13} {♁} | . - g- 206p - 412p - - - dx -
+| ^ | . . . . . PM . . . . .
+| 102.1 Leeds {♁} | . - g- f215p - . - - - dx -
+| 109.9 Toluca {+ ♁} | . - g- 225p - . - - - dx 202
+| 116.0 La Rose {♁} | . - g- 235p - . - - - dx -
+| 120.9 Wilbern {♁} | . - g- 241p - . - - - dx -
+| 130.1 Chillicothe {+} arr | . 1135 240p 252p - . - 805p - 1145p 230
+| 130.1 Chillicothe {♁} lve | . 1135 240p 255p ♯- . z- 805p - 1150p 235
+| 138.1 Edelstein {♁} | . - g- 307p - . - - - dx -
+| 144.7 Princeville {+ ♁} | . - g- 316p - . - - - dx -
+| 148.3 Monica {♁} | . - g- 321p - . - - - dx -
+| 153.4 Laura {♁} | . - g- 329p - . - - - dx -
+| 158.3 Williamsfield {+ ♁} | . - g- 335p - . - - - dx -
+| 163.3 Dahinda {♁} | . - g- 343p - . - - - dx -
+| 165.9 Appleton {♁} | . - g- 347p - . - - - dx -
+| 171.2 Knox {♁} | . - g- f354p - . - - - dx -
+| 174.1 East Galesburg | . - g- f358p - . - - - dx -
+| 177.5 Galesburg {+} | . 1217p 335p 410p ♯- . z- 847p z- 1255 340
+| 183.3 Surrey {♁} | . - g- f418p - . - - - dx -
+| 186.0 Cameron {♁} | . - g- 423p - . - - - dx -
+| 190.2 Nemo {♁} | . - g- 430p - . - - - dx -
+| 191.9 Ormonde {♁} | . - g- 434p - . - - - dx -
+| 197.1 Ponemah {♁} | . - g- f442p - . - - - dx -
+| 201.5 Smithshire {♁} | . - g- 448p - . - - - dx -
+| 204.6 Media {♁} | . - g- 453p - . - - - dx -
+| 208.9 Stronghurst {+ ♁} | . - g- 459p - . - - - dx -
+| 218.9 Lomax {♁} | . - g- 517p - . - - - dx -
+| 224.8 Dallas City {+ ♁} | . - g- 526p - . - - - dx -
+| 226.6 Pontoosuc {♁} | . - g- 530p - . - - - dx -
+| 231.0 East Ft. Madison {♁} | . - g- 537p - . - - - dx -
+| ^ | AM . . . . . . . . . .
+| 232.9 Ft. Madison {+ ♁} | *600 110p 440p 550p 535p . 920p 940p - 205 500
+| 234.6 Shopton {♁} | 605 120p 450p 555p 545p . 930p 950p ♮1045p 215 510
+| ^ | . . . PM . . . . . . .
+| 243.4 New Boston {♁} | f615 - g- . - . - - - - -
+| 248.0 Argyle {♁} | f622 - g- . - . - - - - -
+| 252.3 Dumas {♁} | - - g- . - . - - - - -
+| 256.0 Revere {♁} | f635 - g- . - . - - - - -
+| 263.1 Medill {+ ♁} | 650 - g- . - . - - - - 543
+| 272.3 Wyaconda {+ ♁} | 705 - g- . - . - - - - -
+| 277.6 Gorin {♁} | 715 - g- . - . - - - - -
+| 282.6 Rutledge {+ ♁} | 725 - g- . - . - - - - -
+| 290.7 Baring {+ ♁} | 745 - g- . - . - - - - -
+| 296.2 Kenwood | f- - g- . - . - - - - -
+| 300.1 Hurdland {+ ♁} | 800 - g- . - . - - - - -
+| 306.4 Gibbs {♁} | f810 - g- . - . - - - - -
+| 312.7 La Plata {+ ♁} | 820 240p 621p . ♯- . - y- - 350 645
+| 322.9 Elmer {+ ♁} | 840 - g- . - . - - - - -
+| 329.7 Ethel {♁} | 852 - g- . - . - - - - -
+| 336.3 Hart {♁} | f905 - g- . - . - - - - -
+| 341.5 Bucklin {+ ♁} | 915 - g- . - . - - - - -
+| 347.3 Marceline {+} arr | 925 315p 700p . - . - - - 430 725
+| 347.3 Marceline {♁} lve | 930 315p 700p . ♯- . - - - 435 730
+| 354.6 Rothville {♁} | 940 - g- . - . - - - - -
+| 360.7 Mendon {♁} | 950 - g- . - . - - - - -
+| 364.7 Whitham | f- - g- . - . - - - - -
+| 368.1 Dean Lake {♁} | f1000 - g- . - . - - - - -
+| 374.3 Bosworth {♁} | 1012 - g- . - . - - - - -
+| 382.1 Standish {♁} | f1022 - g- . - . - - - - -
+| 386.4 Carrollton {+ ♁} | 1035 - g- . - . - - - - 815
+| 396.6 Norborne {+ ♁} | 1055 - g- . - . - - - - -
+| 405.4 Hardin {+ ♁} | 1110 - g- . - . - - - - -
+| 411.3 Henrietta {tables 14} {+ ♁} | 1120 - 808p . - . - - - 552 -
+| 416.9 Camden {♁} | 1130 - g- . - . - - - - -
+| 421.7 Floyd {♁} | f1140 - g- . - . - - - - -
+| 426.7 Sibley {♁} | f1150 - g- . - . - - - - -
+| 434.0 Atherton {♁} | f1201p - g- . - . - - - - -
+| 439.4 Courtney | f1210p - g- . - . - - - - -
+| 442.6 Sugar Creek | f1217p - g- . - . - - - - -
+| 446.3 Sheffield | - - g- . - . - - - - -
+| 451.1 Kansas City {tables 2,7,8} {+ ♁ rail-auto} | 1240p 500p 915p . 950p . 1250 130 205 715 1000
+| ^ ARRIVE | PM PM PM . PM . AM AM AM AM AM
