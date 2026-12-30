@@ -1,0 +1,59 @@
+format: 2
+page: rail_0910
+printed: 900
+kind: timetable, notes, map
+company: Oregon, California & Eastern Railway Company; Petaluma and Santa Rosa Railroad Company; Quincy Railroad Company; Pullman Railroad Company; Chicago Union Station Company; Condon, Kinzua & Southern Railroad Co.
+
+[signs]
+* = daily (Trains marked * run daily.)
+† = Daily, except Sunday
+k = Saturday only
+■ = Daily, except Saturday and Sunday
+¹ = With Union Pacific R.R.
+
+[skipped] map of Oregon, California & Eastern Ry.; map of Petaluma and Santa Rosa Railroad Company and connections; lists of officers of the companies
+
+[note] Oregon, California & Eastern Railway Company: Tariffs filed and traffic handled between Klamath Falls and Bly, Ore. (65.39 miles). (See Map.) January, 1948.
+[note] Petaluma and Santa Rosa Railroad Company: Rail Lines Diesel Electric Operated—38 miles. Stern-wheel River Steamers (not car barges) operated between San Francisco and Petaluma—39 miles.
+[note] TRACK CONNECTIONS. At Santa Rosa and Petaluma—With Northwestern Pacific R.R.
+[note] This Company is a member of the Freight Claim Division of the Association of American Railroads. All matters pertaining to freight claims should be addressed to H. S. Graham, Traffic Manager, Petaluma, Cal. For car movements, per diem, etc., address H. S. GRAHAM, Assistant to General Manager, Petaluma, Cal.
+[note] THROUGH TRANS-CONTINENTAL FREIGHT RATES. Trans-Continental FREIGHT RATES, both east and westbound, apply to and from all points on the Petaluma and Santa Rosa Railroad (excepting San Francisco), via established routes. March, 1948.
+
+[note] Quincy Railroad Company, General Office, Quincy, Cal.
+[note] CONNECTIONS. At Quincy—With Meadow Valley stage. At Quincy Junction—With Western Pacific R.R.
+
+[table Q] Quincy Railroad Company
+at: 0.10 0.60 0.52 0.68
+date: 1947-07-06
+clock: Pacific (Standard)
+company: Quincy Railroad Company
+cols: 3 1 | 2 4
+. . | ^ LEAVE] [ARRIVE | . .
+*745p{PM} *730{AM} | 0 Quincy | 830{AM} 835p{PM}
+805p{PM} 800{AM} | 6 Quincy Junction | *810{AM} *810p{PM}
+. . | ^ ARRIVE] [LEAVE | . .
+
+[note] PULLMAN RAILROAD COMPANY: A connecting Railroad between the Pullman, Burnside and Kensington, Ill., districts and all Railroads entering Chicago. Furnishes railroad facilities to the INDUSTRIES and MANUFACTURERS of Pullman, Burnside and Kensington, Ill.
+[note] DIRECT CONNECTIONS. At Pullman Junction, Ill.: Baltimore & Ohio Railroad; Belt Railway of Chicago; Chesapeake & Ohio Railway; Chicago & Western Indiana Railroad; Chic. Ind. & L. Ry.—For receipt of cars only; Chicago, Rock Island & Pacific Railroad; Chicago Short Line Railway; Chicago, West Pullman & Southern Railroad. At Kensington Transfer, Ill.: New York, Chicago & St. Louis Railroad; Chic. South Shore & South Bend R.R. (Electric); Illinois Central Railroad; Indiana Harbor Belt Railroad; Michigan Central Railroad. Also connects via Belt Ry. of Chicago, and Indiana Harbor Belt Railroad with all lines entering Chicago. Mileage 18 miles. Locomotives, 4. Cars, 7. Gauge, 4 feet 8½ inches. March, 1948.
+
+[note] Chicago Union Station Company, General Offices—210 South Canal Street, Chicago, Ill. This Company operates a Union Passenger Station in the city of Chicago, serving Gulf, Mobile and Ohio Railroad (The Alton Route), Chicago, Burlington & Quincy R.R. Co., Chicago Milwaukee, St. Paul & Pacific R.R. Co. and Pennsylvania R.R. Co., and, in addition thereto, a United States Mail Terminal and Transfer Station. March, 1948.
+
+[note] CONDON, KINZUA & SOUTHERN RAILROAD CO.: Motor car leaves Condon¹ †7 00 a.m., arriving Kinzua (24 miles) 8 10 a.m. Returning, leave Kinzua k5 00 ■5 30 p.m. arrive Condon 6 15, 6 45 p.m. Pacific time. Connection.—¹ With Union Pacific R.R. March, 1948.
+
+[table said] Condon-Kinzua
+from: note
+clock: Pacific
+company: Condon, Kinzua & Southern Railroad Co.
+cols: -
+kind #1 = motor car
+†700 | 0 lv Condon {¹}
+810 | 24 ar Kinzua
+
+[table said] Kinzua-Condon
+from: note
+clock: Pacific
+company: Condon, Kinzua & Southern Railroad Co.
+cols: - -
+kind #1,#2 = motor car
+k500p ■530p | lv Kinzua
+615p 645p | ar Condon {¹}

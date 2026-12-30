@@ -1,0 +1,57 @@
+format: 2
+page: rail_0911
+printed: 901
+kind: timetable, notes, fares
+company: Carlsbad Cavern Coaches
+text: Carlsbad Caverns National Park
+
+[note] From EL PASO, TEXAS. Schedule from Union Railroad Depot. Leave 8:30 a.m. Return 7:30 p.m. (Will call for passengers at the Del Norte, Hilton, Cortez and Knox hotels at 8:15 a.m.)
+[note] From CARLSBAD, N.M. Schedule from Hotels and Bus Depot. Leave 10:00 a.m. Return 4:45 p.m.
+[note] TOUR OF THE CAVERNS: The complete tour is 3 miles where the visitor walks in and uses the elevator out, but persons unable to make the entire tour may use the elevator both ways, make a 1½ mile tour around the Big Room, and see the outstanding formations of the Caverns.
+[note] EQUIPMENT: Large, modern coaches with wide, individual reclining chairs are used.
+[note] RESERVATIONS are not necessary except for large groups.
+[note] Agents will deduct commission and remit only the amount of sale, plus tax.
+[note] For descriptive folders, please write Carlsbad Cavern Coaches, 212 San Francisco Street, El Paso, Texas. DALE RESLER, Manager
+
+[fares] From El Paso: All-Expense Tour, including Round-Trip Transportation, $7.50; Government Entrance Fee, $1.50; and Lunch in the Caverns, 50 cents.
+Adults $9.50 | Tax $1.13 | Total $10.63 | Comm. $1.00
+12 to 17 years $8.50 | Tax $1.13 | Total $9.63 | Comm. $1.00
+5 to 12 years $4.25 | Tax $ .57 | Total $4.82 | Comm. $ .50
+(There is no additional charge for use of elevator either way.)
+PARTY RATES: 10 or More $8.00 | Tax .90 | Total $8.90 Net | No Commission.
+
+[fares] From Carlsbad: All-Expense Tour from Train to Train. Includes transfer Depot to Hotel and return, breakfast and dinner at the hotel, round-trip transportation to Carlsbad Caverns, Government entrance fee, and lunch in the Caverns.
+Adults $8.75 | Tax $ .45 | Total $9.20 | Comm. $1.00
+12 to 17 years $7.75 | Tax $ .45 | Total $8.20 | Comm. $1.00
+5 to 12 years $5.40 | Tax $ .23 | Total $5.63 | Comm. $ .50
+PARTY RATES: 10 or More $7.50; Tax .38; Total $7.88 Net per Capita—No Commission.
+FEES: The government entrance fee is $1.50 for adults; 12 to 17 years, 50 cents; under 12, no charge. Lunch in the Caverns is 50 cents. No charge for elevator.
+
+[table said] From El Paso, Union Railroad Depot
+from: note
+cols: - -
+kind #1,#2 = Bus
+815 . | lv Del Norte, Hilton, Cortez and Knox hotels
+830 . | lv El Paso (Union Railroad Depot)
+. 730p | ar El Paso (Union Railroad Depot) {Return}
+
+[table said] From Carlsbad, Hotels and Bus Depot
+from: note
+cols: - -
+kind #1,#2 = Bus
+1000 . | lv Carlsbad (Hotels and Bus Depot)
+. 445p | ar Carlsbad (Hotels and Bus Depot) {Return}
+
+[table D] Daily service between El Paso, Texas and Carlsbad, New Mexico
+at: 0.11 0.745 0.96 0.81
+date: 1947-11-30
+cols: - - - - - | - - - - -
+text: Daily service
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Bus
+615p{PM} 1230p{PM} 830{AM} 830{AM} 145{AM} | lv El Paso arr | 630{AM} 100p{PM} 730p{PM} 815p{PM} 100{AM}
+815p{PM} 230p{PM} 1030{AM} 1030{AM} 345{AM} | lv Salt Flats lv | 430{AM} 1100{AM} 530p{PM} 615p{PM} 1100p{PM}
+930p{PM} 400p{PM} 1145{AM} 1145{AM} 500{AM} | arr White City, N.M. lv | 310{AM} 945{AM} 415p{PM} 500p{PM} 1000p{PM}
+. . 1201p{PM} . . | arr Caverns lv | . . 400p{PM} . .
+. . 400p{PM} . . | lv Caverns arr | . . 1045{AM} . .
+930p{PM} 400p{PM} 415p{PM} 1145{AM} 500{AM} | lv White City, N.M. arr | 310{AM} 945{AM} 1030{AM} 500p{PM} 1000p{PM}
+1000p{PM} 430p{PM} 445p{PM} 1215p{PM} 530{AM} | arr Carlsbad lv | 240{AM} 915{AM} 1000{AM} 430p{PM} 930p{PM}
