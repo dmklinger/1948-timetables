@@ -45,12 +45,20 @@ def ridden(tables):
 def freight(x):
     """a train that takes no passengers: it stays in data/parsed, and the site, which is for travellers, does not show it. A mixed train is none"""
     C=[c for s in x['segments'] for c in s]; return bool(C) and all('freight' in str(c.get('kind')) for c in C)      # not by a note 'Freight Service only', which often holds for the end of the line alone (Summit Park to Thiells)
+ONLY=re.compile(r'(?i)(eastern|central|mountain|pacific|atlantic)( standard)?( time)?( \([A-Z. ]+\))?')
+def clock_heading(t,book):
+    """what the heading of the table says of its clock, for clocks.py: 'Eastern Daylight Saving Time' over a table of buses, and '(Pacific time.)' over Jasper to Prince Rupert, where Jasper, Geikie and Decoigne are in Alberta. A railroad table says it with one word, and so it holds only where nothing else in the table names another zone"""
+    s=t.get('clock_text') or ''
+    if book!='rail': v=clocks.heading([s]); t.update({'clock':v} if v else {}); return
+    if not(m:=ONLY.fullmatch(s.strip(' .()'))): return
+    z=clocks.ZONES[m[1][0].lower()]; C=[c for x in t['trips'] for g in x['segments'] for c in g]
+    if all(k is None or k==(z,False) for k in {clocks.of(c['stop']) for c in C}) and all(clocks.ZONES.get(c['zone'][0].lower())==z for c in C if c.get('zone')): t['heading_zone']=z
 def load(n,P=None):
     d=json.loads((IN/f'{n}.json').read_text(encoding='utf8')); st=Counter()
     F={x['operator'] for t in d['tables'] for x in t['trips'] if x.get('operator')}; full={f:max((g for g in F if g.startswith(f)),key=len) for f in F}      # 'Reading Transportation' and 'Reading Transportation Co.' on one page
     st['freight trains that take passengers']=len(list(ridden(d['tables'])))
     for t in d['tables']:
-        out=[]; new={}
+        clock_heading(t,n[:4]); out=[]; new={}
         for i,x in enumerate(t['trips']):
             if freight(x): st['freight']+=1; continue
             if x.get('mode')=='air': st['air']+=1; continue      # 'Havana (Pan-Am. Airways) 2:00 PM' in the column of a train: it stays in data/parsed, and comes with the timetables of the air (Step 2)

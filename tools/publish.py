@@ -513,7 +513,7 @@ def one(p):
             if f: y['flag_stops_untimed']=[dict(stop=res[c['stop']][0],state=res[c['stop']][1]) for c in f]
             T.append(y); st[conf]+=1; st['stops']+=n; st['stops_resolved']+=n-un
         if not T: continue
-        out.append(dict(id=t['id'],mode=mode,operator=nice(op),operator_from=of,table=t['table'],title=t['title'],effective=t['effective'],timezone=t['timezone'],timezone_from=t['timezone_from'],**({'motor':True} if t.get('motor') else {}),**({'clock':t['clock']} if t.get('clock') is not None else {}),**({'page_clock':d['clock']} if d.get('clock') else {}),source=dict(guide=d['guide'],issue=d['issue'],pdf_page=pg),trips=T,**({'poor':names} if poor else {}),**({'few':1} if few else {}))); st['tables']+=1; st['trips']+=len(T); st['m_'+mode]+=len(T)
+        out.append(dict(id=t['id'],mode=mode,operator=nice(op),operator_from=of,table=t['table'],title=t['title'],effective=t['effective'],timezone=t['timezone'],timezone_from=t['timezone_from'],**({'motor':True} if t.get('motor') else {}),**({'clock':t['clock']} if t.get('clock') is not None else {}),**({'heading_zone':t['heading_zone']} if 'heading_zone' in t else {}),**({'page_clock':d['clock']} if d.get('clock') else {}),source=dict(guide=d['guide'],issue=d['issue'],pdf_page=pg),trips=T,**({'poor':names} if poor else {}),**({'few':1} if few else {}))); st['tables']+=1; st['trips']+=len(T); st['m_'+mode]+=len(T)
     return p.stem,out,st
 if __name__=='__main__':
     sys.stdout.reconfigure(encoding='utf8'); F=[f for f in sorted((R/'data/pages').glob('*.json')) if b'"later":true' not in f.read_bytes()[:400]]; F=sorted(F+[R/f'data/pages/{n}.json' for n in from_baseline.names()-{f.stem for f in F}]); init(); tot=Counter(); A=[]

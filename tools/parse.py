@@ -222,6 +222,28 @@ def apart(rows,means,right=()):
         two=[(x,y) for x in a.get('cells',[]) if x['t']=='time' and x['c'] not in right and (y:=at(b,x['c'])) and not bus(a,x) and not bus(b,y)]
         if two and all(signed(y) for x,y in two) and 180<=sorted((y['min']-x['min'])%1440 for x,y in two)[len(two)//2]<=900: out.add(r['line'])
     return out
+WORD_KIND=[(r'(?i)^(loc\b.*(fht|freight)|fht|freight)','local freight'),(r'(?i)^mix','mixed'),(r'(?i)^motor(?!.?(bus|coach))','motor')]
+def number__(n):
+    """the head of a column -> (the number of the train, the signs beside it, what a word beside it says of the train, a name that stands there for the number). '●4', '3-Ψ69', 'No._103', '29_Mix.', 'Bus@2', 'Royal_Palm': what is no number is not shown as one"""
+    if not n: return n,[],None,None
+    raw=n; n=re.sub(r'@\d+$','',n); signs=re.findall(r"[^\w\-/@&,.'? ()+]",n); n=re.sub(r"[^\w\-/@&,.'? ()+]",'',n).strip('_ '); n=re.sub(r'(?i)^No\.?_*(?=\d)','',n)
+    word=re.sub(r'^\W*\d[\w-]*?_(?=[A-Z])','',n) if re.match(r'\d',n) else n; kind=next((k for p,k in WORD_KIND if re.match(p,word)),None)
+    n=re.sub(r'(?i)(?<=\d)_(daily|mix(ed)?|motor|bus)\.?$','',n)
+    if re.search(r'\d',n) and not re.match(r'(?i)(via|note|see)_',n): return (raw if n==re.sub(r'@\d+$','',raw) else n),signs,kind,None
+    name=n.replace('_',' ') if re.fullmatch(r"(?!Via|See|Note|Thru|Loc|Motor)[A-Z][a-z]+(?:[_-][A-Z][A-Za-z]+)+",n) else None
+    return None,signs,kind,name
+def miles(r): return r['type']=='stop' and r['stop'].get('miles') is not None
+def beyond(L,right,means,kind,head):
+    """A table of a branch that has the trains of the main line above its own first mile: 'lv Minneapolis 11:20 PM, lv St. Paul 11:59 PM | 0 lve Rush City 5:00 AM, Grantsburg 5:40', the mixed train No. 736. Its passengers come by them, but they are no part of it. The rows before the first that has miles are theirs
+    where the train leaves from there on days of its own and is a mixed one, or where the days are others: two numbers alone say nothing, the trains of the Pennsylvania change theirs on the way -> (line of the row where the train itself begins, the lines before it)"""
+    at=lambda r:(r['stop'].get('at_right') if right and 'at_right' in r['stop'] else r['stop'].get('at')); days=lambda x:next((d for z in x.get('signs',[]) if (d:=means(z).get('days'))),None); T=[(r,x) for r,x in L if x and x['t']=='time' and r['type']=='stop']
+    if not any(miles(r) for r,x in T): return None
+    k=next(i for i,(r,x) in enumerate(T) if miles(r)); out=T[:k]
+    if not out or k+1>=len(T): return None
+    r,x=T[k]; a,y=out[-1]
+    if not days(x) or at(r)=='ar' or at(a)=='ar' or plain_town(a['stop']['name'])==plain_town(r['stop']['name']) or (x['min']-y['min'])%1440<120: return None
+    if kind=='mixed' or all(days(o) and days(o)!=days(x) for _,o in out): return r['line'],[q['line'] for q,_ in out]
+    return None
 def table(P,t,i,far):
     H={h['key']:h['text'] for h in t['head']}; own={s['sign']:s for s in P['signs']+t['signs']}; M={}
     def means(s):
@@ -276,8 +298,9 @@ def table(P,t,i,far):
         ahead=[whole(x['text']) for r,x in L if x and x['t']=='head'] if up else []
         if up and ahead: num=ahead.pop(0)
         off_way=aside_rows(L,info) if t['layout']!='departures' and not col_by and not('rail_0'<=P['page']<'rail_0080') else set()      # not in the timetables of the air
+        first_=beyond(L,col['side']=='right',means,kind,number__(col['head'])[0]) if t['layout']!='departures' and not col_by else None; parts_=(number__(col['head'])[0] or '').split('-'); parts_=parts_ if len(parts_)==2 and all(map(str.isdigit,parts_)) and abs(int(parts_[0])-int(parts_[1]))>1 else []      # 351-352 is one train with two numbers
         for r,x in L:
-            if r['line'] in other: fresh=True
+            if r['line'] in other or first_ and (r['line']==first_[0] or r['type']=='rule' and any(l in first_[1] for l in(q['line'] for z in pieces for g in z['segs'] for q in g)) and not any(q['line']==first_[0] for z in pieces for g in z['segs'] for q in g)): fresh=True
             if r['type'] in('rule','block','close'): ruled=True
             if r['type']=='block': over_road=True
             if r['type'] in('block','marks','text') and ROAD.search(r.get('text') or ''): road=True
@@ -355,6 +378,15 @@ def table(P,t,i,far):
                 elif not o['link']: o['link']='?'; p['back']=o['back']
         for p in pieces:
             if not p['by'] and re.fullmatch(r'(?i)\W*(thru[ _])?bus\W*(@\d+)?',p['number'] or ''): p['number']=None      # the train to a bus is not called Bus
+        if first_:
+            for p in pieces:
+                L_=[q['line'] for g in p['segs'] for q in g]
+                if L_ and all(l in first_[1] for l in L_):
+                    if len(parts_)==2: p['number']=parts_[0]; p['back']=False
+                    else: p['number']=None; p['link']=p['link'] or '?'
+                elif L_ and first_[0] in L_:
+                    p['back']=False
+                    if len(parts_)==2: p['number']=parts_[1]
         aside(pieces,info,t['title'])
         guest=lambda p:p['by'] in('bus','ship','air') and p['by']!=col_by      # what stands in the column of a train for its passengers
         main=[p for p in pieces if not p['by'] or p['by']==col_by]; first=next((p for p in main if p['days']),None)
@@ -395,7 +427,13 @@ def table(P,t,i,far):
                 for q in s:
                     v=int(q['time'][:2])*60+int(q['time'][3:]); off+=prev is not None and v<prev; prev=v
                     if off: q['day_offset']=off
-            x=dict(number=None if guest(p) else p['number'],days=p['days'] or d or (first or {}).get('days'),days_printed=p['dp'] or col.get('days'),direction='up' if up else 'down',confidence='high' if sum(bool(q.get('uncertain')) for q in p['calls'])<=.1*len(p['calls']) else 'medium',segments=p['segs'],column=c,at=dict(table=i,column=c,lines=[p['calls'][0]['line'],p['calls'][-1]['line']]))
+            no_,sg_,kd_,nm_=number__(p['number']); mg_=[means(z) for z in sg_]
+            x=dict(number=None if guest(p) else no_,days=p['days'] or d or (first or {}).get('days') or next((m['days'] for m in mg_ if m.get('days')),None),days_printed=p['dp'] or col.get('days'),direction='up' if up else 'down',confidence='high' if sum(bool(q.get('uncertain')) for q in p['calls'])<=.1*len(p['calls']) else 'medium',segments=p['segs'],column=c,at=dict(table=i,column=c,lines=[p['calls'][0]['line'],p['calls'][-1]['line']]))
+            if no_!=p['number'] and p['number']: x['head']=p['number']
+            if (kd_:=kd_ or next((m['kind'] for m in mg_ if m.get('kind')),None)) and not p['by']:
+                for q in p['calls']: q.setdefault('kind',kd_)
+            if (tr_:=next((m['traction'] for m in mg_ if m.get('traction')),None)) and not p['by']: x['traction']=tr_
+            name=name or nm_
             if name and not guest(p): x.update({k:v for k,v in zip(('train_name','about'),train(name)) if v})
             if over_it: x['name_of_column']=over_it
             if p['by']: x['mode']=p['by']
