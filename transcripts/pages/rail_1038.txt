@@ -1,0 +1,137 @@
+format: 2
+page: rail_1038
+printed: 1028
+kind: timetable
+company: Burlington Lines
+text: The Short Route to Denver-Burlington All the Way
+text: Chicago, Burlington & Quincy Railroad Company
+text: Burlington Route. Everywhere West
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+a = Stops to receive or let off revenue passengers for or from Omaha and beyond
+b = Stops only to let off revenue passengers
+c = Baggage cannot be checked using Minden as junction point
+e = Stops daily to pick up revenue passengers for Hastings and west, and on Sundays to let off revenue passengers from Lincoln or east
+f = Stops to let off passengers, or on signal to receive passengers
+j = Stops to let off revenue passengers from east of Omaha
+n = Stops to let off revenue passengers from west of Crete
+p = Stops to let off revenue passengers from Denver and beyond
+x = Stops to discharge revenue passengers from Denver and beyond and pick up revenue passengers for Chicago and beyond
+y = Stops to take revenue passengers for Lincoln and east when notified at Denver
+z = Does not carry baggage to or from this station
+♮ = Stops on flag to leave or take revenue passengers only
+Ψ = Stops to let off revenue passengers from Burlington or beyond and receive revenue passengers for Denver
+■ = Stops to let off revenue passengers from east of Oxford and to receive passengers for west of Brush
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] NOTE 1-All space on the Denver Zephyrs-both Coach and Pullman-is reserved and specifically assigned in advance, reservations for trips under 300 miles not being made prior to date of departure. No train baggageman. Checked baggage is carried only for through movement between Chicago and Denver and not to or from intermediate points. No extra fare on any Burlington train.
+[note] Note 2-No train baggageman. Carries baggage only from Chicago to Omaha and points beyond.
+[note] Note 3-No train baggageman. Carries baggage only from Omaha and west to Chicago.
+[note] For Equipment of these trains, see pages 1021-1026.
+
+[table 1] CHICAGO, OMAHA, LINCOLN AND DENVER-Continued.
+at: 0.11 0.165 0.96 0.78
+date: 1948-02
+clock: Central; Mountain at McCook (M.T.) and west
+cols: Bus Bus@2 Bus@3 21 3 15 5 1 39 11 | 40 10 20 6 22 12 14 14@2 30 302 Bus@4 Bus@5 Bus@6
+= Westbound-Read Down. Eastbound-Read Up.
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6 = Bus
+note Bus,Bus@2,Bus@3 rows Stratton to Akron = Operates via Sterling, Colo.
+note Bus@4,Bus@6 rows Stratton to Akron = Operates via Sterling, Colo.
+name 21,20 = Silver Streak Zephyr.
+name 5 rows Omaha to Lincoln = Ak-Sar-Ben.
+name 5 rows Lincoln to Funk = Pioneer Zephyr.
+name 30 = Ak-Sar-Ben.
+name 22 = Pioneer Zephyr.
+name 11,12 = Nebraska Zephyr.
+name 1,10 = Denver Zephyr.
+name 39 = Exposition Flyer. Chicago to San Francisco.
+name 40 = Exposition Flyer. San Francisco to Chicago.
+note 1,10 = See Note 1.
+note 39 = See Note 2.
+note 40 = See Note 3.
+note 21 rows Fairmont to Funk = From St. Joseph. See Table 7.
+note 14 rows Sutton to Atlanta = To St. Joseph. See Table 7.
+note 5 rows Haigler to Akron = From Alliance. See Table 22.
+note 302 rows Haigler to Akron = To Alliance. See Table 22.
+. . . PM PM AM AM AM PM PM | ^ (Central time.) | PM AM AM AM . AM . PM PM . . . .
+. . . *815p *430p *845 *815 *115 *1035p *940p | 0 lve. Omaha {+ ♁ rail-auto} arr. | 1155p 1240 815 845 . 1159 . 525p 1010p . . . .
+. . . - - f853 - - - - | 4 South Omaha {♁} | - - - - . - . - - . . . .
+. . . - - f858 - - - - | 8 Ralston | - - - - . - . - - . . . .
+. . . - - f906 - - - - | 15 Chalco {♁} | - - - - . - . - - . . . .
+. . . - - f914 - - - - | 21 Gretna {♁} | - - - - . - . - - . . . .
+. . . - - - - - - - | 25 Melia | - - - - . - . - - . . . .
+. . . - 512p 930 854 - j1112p - | 31 Ashland {+ ♁} | - - - - . - . ♮440p - . . . .
+. . . - - f939 - - - - | 38 Greenwood {♁} | - - - - . - . - - . . . .
+. . . - - f947 - - - - | 43 Waverly {♁} | - - - - . - . - - . . . .
+. . . - - b955 - - - - | 50 Havelock {♁} | - - - - . - . - - . . . .
+. . . 910p ‖545p 1005 920 212 1145p 1040p | 55 Lincoln {+ ♁ rail-auto} | 1050p 1143p *720 740 . *1100 . *415p *900p . . . .
+. . . PM . . . . . PM | ^ ARRIVE] [LEAVE | . . AM . . AM . PM PM . . . .
+---
+. . . . . . [5] . . . | ~
+. . . . . . AM . . . | ^ LEAVE] [ARRIVE | . . . . AM . . . . . . . .
+. . . . 615p . *1115 *219 *1208 . | 55 Lincoln | 1025p 1136p . 710 940 . . . . . . . .
+. . . . - . 1130 - - . | 65 Denton {♁} | - - . - n925 . . . . . . . .
+. . . . e641p . 1151 - - . | 75 Crete {+ ♁} | x957p - . p642 908 . . . . . . . .
+. . . . j651p . 1206p - - . | 84 Dorchester {♁} | - - . - 848 . . . . . . . .
+. . . . j701p . 1221p - - . | 93 Friend {+ ♁} | - - . - 839 . . . . . . . .
+. . . . j710p . 1234p - - . | 101 Exeter {+ ♁} | - - . - 826 . . . . . . . .
+. . . . 727p . 1246p - 115 . | 108 Fairmont {+ ♁} | 928p - . - 815 . . . . . . . .
+. . . . j735p . 1257p - - . | 115 Grafton {♁} | - - . - 800 . . . . . . . .
+. . . . 751p . 114p - - . | 123 Sutton {+ ♁} | - - . - 750 . . . . . . . .
+. . . . j756p . 122p - - . | 128 Saronville {♁} | - - . - 740 . . . . . . . .
+. . . . 805p . 135p - 139 . | 136 Harvard {+ ♁} | - - . - 730 . . . . . . . .
+. . . . - . 151p - - . | 143 Inland {♁} | - - . - f719 . . . . . . . .
+. . . . 823p . 205p 344 203 . | 152 arr. Hastings {+} lve. | 847p 1016p . 535 710 . . . . . . . .
+. . . . 840p . 215p 346 215 . | 152 lve. Hastings arr. | 840p 1015p . 525 ‖655 . . . . . . . .
+. . . . - . 220p - - . | 155 Ingleside | - - . - f644 . . . . . . . .
+. . . . - . 227p - - . | 158 Juniata {♁} | - - . - 635 . . . . . . . .
+. . . . - . 240p - - . | 167 Kenesaw {+ ♁} | - - . - 622 . . . . . . . .
+. . . . - . 250p - - . | 174 Heartwell {♁} | - - . - 612 . . . . . . . .
+. . . . c920p . c303p - f246 . | 184 Minden {+ ♁} | 759p - . p433 601 . . . . . . . .
+. . . . - . 315p - - . | 193 Axtell {♁} | - - . - 542 . . . . . . . .
+. . . . - . 325p - - . | 200 Funk {♁} | - - . - 530 . . . . . . . .
+. . . . 1005p . 345p Ψ430 328 . | 206 Holdrege {+ ♁} | 730p - . 359 517 . . . . . . . .
+. . . [15] - . 355p - - . | 214 Atlanta {♁} | - - . - 457 . . . . . . . .
+. . . AM - . 405p - - . | 222 Mascot {♁} | - - . - 428 . PM . . . . . .
+. . . *630 1045p . 425p - 410 . | 230 Oxford {+ ♁} | 659p - . 320 420 . 735p . . . . . .
+. . . 644 - . 435p - - . | 237 Edison {♁} | - - . - 359 . - . . . . . .
+. . . 659 - . 446p - - . | 244 Arapahoe {+ ♁} | - - . - 349 . - . . . . . .
+. . . 711 - . 455p - - . | 250 Holbrook {♁} | - - . - 339 . - . . . . . .
+. . . 726 ■1125p . 510p - - . | 258 Cambridge {+ ♁} | - - . - 328 . - . . . . . .
+. . . 742 - . 522p - - . | 266 Bartley {♁} | - - . - 314 . - . . . . . .
+. . . 755 - . 533p - - . | 272 Indianola {+ ♁} | - - . - 305 . - . . . . . .
+PM AM AM ‖815 1205 . 550p 538 500 . | 283 arr. McCook (C.T.) {+} lve. | 605p 825p . 225 *245 . ‖630p . . . PM PM AM
+*340p *830 *150 AM 1125p . PM 440 410 . | 283 lv. McCook (M.T.) ar. | 455p 722p . 115 AM . *PM . . . 322p 1039p 715
+357p 847 204 . 1140p . . - - . | 294 Culbertson {♁} | - - . 1253 . . . . . . 305p 1022p 656
+---
+. 902 . . 1155p . . - - . | 305 Trenton {+ ♁} | - - . 1238 . . . . . . . 1011p .
+. 919 . . 1210 . . - - . | 317 Stratton {♁} | - - . 1220 . . . . . . . 950p .
+. 932 . . 1228 . . - - . | 326 Max | - - . 1204 . . . . . . . 937p .
+. 945 . . 1244 . [301] - - . | 335 Benkelman {+ ♁} | - - . 1148p . . . . . . . 919p .
+. . . . 101 . . - - . | 345 Parks | - - . 1128p . . . . . . . . .
+. 1016 . . 114 . . - - . | 357 Haigler {♁} | - - . 1115p . . . . . . . 853p .
+. 1030 . . 125 . . - - . | 366 Laird {♁} | - - . 1103p . . . . . . . 839p .
+. 1039 . . 134 . . - - . | 373 Wray {+ ♁} | - - . 1054p . . . . . . . 830p .
+. 1100 . . 209 . . - - . | 388 Eckley {♁} | - - . 1030p . . . . . . . 809p .
+. 1119 . . 230 . . - - . | 400 Yuma {+ ♁} | - - . 1016p . . . . . . . 750p .
+. 1220p . . 247 . . - - . | 413 Otis {♁} | - - . 1002p . . . . . . . ‖730p .
+. 1238p . . 315 . . - z630 . | 426 Akron {+ ♁} | z251p - . 945p . . . . . . . 623p .
+846p 112p 607 . 355 . AM - - . | 450 arr. Brush {+ ♁} lve. | - - . 915p . . . . . AM 1023 551p 247
+846p 126p 607 . 355 . *435 - - . | 450 lve. Brush arr. | - - . 915p . . . . . 1235 1023 551p 247
+912p 152p 620 . - . 452 715 - . | 460 Fort Morgan {+ ♁} | - y459p . 901p . . . . . 1220 1008 536p 233
+934p 212p 641 . - . 513 - - . | 474 Wiggins {♁} | - - . - . . . . . 1153p 936 503p 201
+959p 237p 704 . - . 538 - - . | 491 Roggen {♁} | - - . - . . . . . 1133p 912 438p 138
+1013p 251p 716 . - . 550 - - . | 501 Keenesburg {♁} | - - . - . . . . . 1119p 858 424p 126
+1024p 302p 742 . - . 601 - - . | 508 Hudson {♁} | - - . - . . . . . 1109p 847 413p 115
+1040p 318p 757 . - . f619 - - . | 520 Barr {♁} | - - . - . . . . . f1054p 832 357p 100
+1057p 335p 812 . - . 637 - - . | 531 Derby {♁} | - - . - . . . . . - 815 340p 1245
+1115p 350p 830 . 600 . 700 830 820 . | 538 Denver {+ ♁ rail-auto} | *100p *400p . *745p . . . . . *1030p *800 *325p *1230
+PM PM AM . AM . AM AM AM . | ^ ARRIVE] [LEAVE | PM PM . PM . . . . . PM AM PM AM

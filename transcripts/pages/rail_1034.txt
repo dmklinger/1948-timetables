@@ -1,0 +1,212 @@
+format: 2
+page: rail_1034
+printed: 1024
+kind: timetable, equipment
+company: Burlington Lines
+text: 11,000 Miles in Fourteen States
+text: Condensed Schedules and Equipment from and to Chicago and St. Louis
+text: Burlington Route. Everywhere West
+
+[signs]
+† = Daily, except Sunday
+a = via St. Joseph
+c = stops to let off revenue passengers from Denver
+h = motor train
+i = via bus
+● = Burlington bus leaves from and arrives at Union Bus Depot; C. B. & Q. rail tickets honored on these buses
+◆ = Service to and from Leavenworth is performed by bus
+♮ = Via Kansas City
+⊙ = Connection
+■ = Burlington bus to and from Deaver
+‖ = Meals
+
+[table G] CHICAGO-QUINCY-ST. JOSEPH-KANSAS CITY
+at: 0.11 0.15 0.46 0.305
+clock: Central
+cols: 3 55 | 56 4-30
+= DAILY SERVICE. Detailed Schedules in Table 6.
+= Westbound-Read Down. Eastbound-Read Up.
+PM PM | ^ | AM AM
+1000p 630p | 0 lve. Chicago (C. T.) arr. | 830 800
+1053p 720p | 38 lve. Aurora arr. | 740 716
+---
+745p 745p | lve. Peoria {⊙} arr. | 715 715
+---
+310 1030p | 162 lve. Galesburg arr. | 455 100
+630 1240 | 262 arr. Quincy lve. | 245 1005p
+1045 420 | 281 arr. Hannibal lve. | 725p 630p
+655p 730 | 468 arr. St. Joseph lve. | 815p 1132
+. ♮1020 | 490 arr. Atchison lve. | ♮435p a940
+. ♮1000 | 510 arr. Leavenworth {◆} lve. | ♮510p a920
+730p 745 | 490 arr. Kansas City lve. | 800p 1045
+PM AM | ^ | PM AM
+
+[table H] CHICAGO-OMAHA-SHERIDAN-BILLINGS
+at: 0.11 0.31 0.46 0.545
+clock: Central; Mountain at Alliance and west
+cols: 3-41 11-43 | 42-6 44-10
+days: Daily Daily | Daily Daily
+= Detailed Schedules in Tables 1 and 20.
+= Westbound-Read Down. Eastbound-Read Up.
+PM PM | ^ (Central time.) | PM AM
+1000p 1245p | 0 lve. Chicago arr. | 815p 835
+1053p - | 38 lve. Aurora arr. | 720p c755
+---
+745p ●1020 | lve. Peoria {⊙} arr. | ●945p ●1000
+---
+300 310p | 162 lve. Galesburg arr. | 420p 616
+248p . | 492 lve. Council Bluffs arr. | . .
+330p 915p | 496 arr. Omaha lve. | 915 1245
+430p 940p | 496 lve. Omaha arr. | 845 1240
+---
+100p . | lve. Sioux City {⊙} arr. | 1235p .
+---
+‖545p 1040p | 551 arr. Lincoln lve. | 740 1143p
+630p 1140p | 551 lve. Lincoln arr. | 700 955p
+500 655 | 917 arr. Alliance (M. T.) lve. | 1000p ‖1100
+AM 210p | 1158 arr. Casper lve. | 245p AM
+---
+. 1015 | 1027 arr. Edgemont lve. | 640p .
+. 315p | 1134 arr. Deadwood-Lead lve. | 130p .
+---
+. 1135 | 1072 arr. Newcastle lve. | 510p .
+. 430p | 1250 arr. Sheridan lve. | 1210p .
+. 845p | 1392 arr. Billings lve. | 800 .
+. ■120p | 1506 arr. Cody (Yellowstone Park) lve. | ■130p .
+. PM | ^ | PM .
+
+[table J] ST. LOUIS-MEXICO-KANSAS CITY-OMAHA-LINCOLN
+at: 0.11 0.55 0.57 0.69
+clock: Central
+cols: 25 33 23 - | 44 22 - 26
+= Detailed Schedules in Tables 7, 13 and 20. DAILY SERVICE.
+= Westbound-Read Down. Eastbound-Read Up.
+name 25,26 = Night Hawk
+name 33,44 rows St. Louis to Kansas City = General Pershing Zephyr
+name - = Silver Streak Zephyr.
+1215 1215p . . | 0 lve. St. Louis arr. | 155p . . 736
+318 219p . . | 117 Mexico arr. | 1146 . . 340
+740 535p . . | 279 arr. Kansas City lve. | 830 . . 1100p
+[27] [43] [23] . | ^ | [44] [22] . [26]
+900 600p 1158p 400p | 0 lve. Kansas City arr. | 720 700 1259p 925p
+1045 742p 200 522p | 64 lve. St. Joseph arr. | 500 430 1130 740p
+230p . 700 800p | 195 arr. Omaha lve. | . 1145p 900 430p
+545p 1105p 920 910p | 250 Lincoln | 1230 PM 720 .
+. PM AM . | ^ ARRIVE] [LEAVE | AM . . .
+
+[table K] ST. LOUIS-KANSAS CITY-DENVER
+at: 0.11 0.70 0.46 0.855
+clock: Central; Mountain at Denver
+cols: 25-27-3 33-43-39 | 6-20-26 10-44-32 40-44-32
+= Detailed Schedules in Tables 1, 7, 13 and 20. DAILY SERVICE. Mls. Via Mexico.
+= Westbound-Read Down. Eastbound-Read Up.
+AM PM | ^ (Central time.) | AM PM PM
+1215 1215p | 0 lve. St. Louis (via Mexico) arr. | 736 155p 155p
+740 535p | 279 arr. Kansas City lve. | 1100p 830 830
+900 600p | 279 lve. Kansas City arr. | 1259p 720 720
+920 610 | lve. Leavenworth {◆ ⊙} arr. | 1240p . .
+h940 h635 | lve. Atchison {⊙} arr. | h1216p . .
+1045 742p | 343 lve. St. Joseph arr. | 1130 500 500
+430p . | lve. Omaha lve. | 900 . .
+‖615p 1208 | 489 lve. Lincoln (C. T.) lve. | 720 1230 1230
+600 820 | 992 arr. Denver (M. T.) lve. | 745p 400p 100p
+AM AM | ^ | PM PM PM
+
+[note] MISPRINT? Table K, train 33-43-39 at Leavenworth (610) and Atchison (h635) printed in light italics, meant PM, between Kansas City 6 00 PM and St. Joseph 7 42 PM.
+
+[equipment] AMERICAN ROYAL. WESTBOUND-No. 55.
+Lounge-Sleeping Car A C | Chicago to St. Joseph. | (Lounge Seats assigned.)
+Sleeping Cars A C | Chicago to Kan. City | 12-Sec., 2 D.B.R.
+Sleeping Cars A C | Chicago to St Joseph | Sections (may be occupied until 800 a.m.).
+Dining Car A C | For dinner. (Dinner ready 545 p.m.)
+Chair Coach A C | Chicago to Kansas City. Chicago to St. Joseph.
+[equipment] AMERICAN ROYAL. EASTBOUND-No. 56.
+Lounge-Sleeping Car A C | St. Joseph to Chicago. | (Lounge Seats assigned.)
+Sleeping Cars A C | Kansas City to Chicago | 12-Sec., 2 D.B.R.
+Sleeping Cars A C | St. Joseph to Chicago | Sections.
+Dining Car A C | For breakfast.
+Chair Coach A C | Kansas City to Chicago. St. Joseph to Chicago.
+[equipment] WESTBOUND-No. 3.
+Sleeping Car A C | Chicago to Quincy | D.R. and Sections.
+Chair Coach A C | Chicago to Galesburg.
+Coach | Galesburg to Kansas City. Cameron Junction to St. Joseph.
+[equipment] EASTBOUND-No. 4-30.
+Sleeping Car A C | Quincy to Chicago | D.R. and Sections.
+Dining Car A C | For breakfast.
+Coach | Kansas City to Galesburg.
+Coach A C | Galesburg to Chicago
+Coach | St. Joseph to Cameron Junction.
+
+[equipment] WESTBOUND-No. 11-43.
+Burlington Parlor Car A C | Chicago to Omaha-Lincoln. | 30 Seats and D.R.
+Sleeping Cars A C | Omaha to Billings | 10 Sec. Obs.
+Sleeping Cars A C | Lincoln to Alliance | 12-Sections, D.R.
+Sleeping Cars A C | Omaha to Casper | 12-Sec., D.R.
+Dining Car A C | For all meals.
+Chair Coach A C | Chicago to Lincoln.
+Chair Coach A C | Lincoln to Billings.
+Chair Coach A C | Alliance to Casper.
+Chair Coach A C | Edgemont to Deadwood.
+[equipment] EASTBOUND-No. 42-6.
+Burlington Dining Parlor Car A C | Lincoln-Omaha to Chicago.
+Sleeping Cars A C | Billings to Lincoln-Omaha | 10 Section Observation.
+Sleeping Cars A C | Casper to Lincoln-Omaha | 12 Sections, Drawing-room.
+Dining Car A C | For all meals.
+Chair Coach A C | Billings to Lincoln.
+Chair Coach A C | Lincoln to Chicago. (On No. 6.)
+Chair Coach A C | Lincoln to Omaha. (On No. 6.)
+Chair Coach A C | Casper to Alliance.
+Chair Coach A C | Deadwood to Alliance.
+[equipment] WESTBOUND-No. 3-41.
+Sleeping Cars A C | Chicago to Omaha | 12 Sec., D.R.
+Chair Coach A C | Chicago to Lincoln
+Chair Coach A C | Lincoln to Alliance.
+[equipment] EASTBOUND-No. 44-10.
+Sleeping Cars A C | Alliance to Lincoln | 12-Sections. D.R.
+Sleeping Cars A C | Lincoln to Chicago (Zephyr). | D. R., Compts., Bedrooms, Chambrettes, Roomettes and Sections.
+Chair Coach A C | Alliance to Lincoln.
+Chair Coach A C | Lincoln to Chicago (Zephyr). (Seats Reserved.)
+
+[equipment] Nos. 32 and 33-GENERAL PERSHING ZEPHYR.
+Burlington Parlor Car A C | St. Louis and Kansas City-St. Joseph
+Dining Car A C | For all meals.
+Chair Coach A C | St. Louis-Kansas City-Denver.
+[note] Nos. 32 and 33: Baggage carried only between St. Louis and Kansas City.
+[equipment] Nos. 25 and 26-NIGHT HAWK.
+Sleeping Car A C | St. Louis and Kansas City | Sections.
+Chair Coach A C | St. Louis and Kansas City.
+[note] A C Regularly assigned cars Air-Conditioned.
+[note] For additional equipment between Kansas City and Lincoln, see Table P.
+
+[equipment] WESTBOUND-No. 33-43-39
+Sleeping Cars A C | Kansas City to Denver | 14-Sections.
+Burlington Parlor Car A C | St. Louis to Kansas City-St. Joseph.
+Dining Car A C | For all meals.
+Reclining Chair Coach A C | St. Louis to Kansas City
+Reclining Chair Coach A C | St. Louis to Denver.
+[equipment] WESTBOUND-No. 25-27-3.
+Sleeping Cars A C | St. Louis to Kansas City | Sections.
+Sleeping Cars A C | Omaha to Denver | 12-Sections, Drawing-room.
+Burlington Parlor Car A C | Kansas City to Omaha.
+Dining Car A C | Kansas City to Omaha
+Chair Coach A C | St. Louis to Kansas City (via Mexico). Kansas City to Omaha. Omaha to Denver.
+[equipment] EASTBOUND-No. 40-44-32.
+Sleeping Cars A C | Denver to Kansas City | 14-Sections.
+Sleeping Cars A C | Lincoln to Kansas City | 12-Sec., D.R.
+Burlington Parlor Car A C | St. Joseph-Kansas City to St. Louis.
+Dining Car A C | For all meals.
+Reclining Chair Coach A C | Denver to St. Louis.
+Reclining Chair Coach A C | Lincoln to Kansas City-St. Louis.
+[equipment] EASTBOUND-No. 10-44-32.
+Burlington Parlor-Lounge Car A C | Denver to Lincoln.
+Burlington Parlor Car A C | St. Joseph-Kansas City to St. Louis.
+Sleeping Cars A C | Denver to Lincoln | (See Denver Zephyr).
+Sleeping Cars A C | Lincoln to Kansas City | 12-Sec., D.R.
+Dining Car A C | For all meals.
+Reclining Chair Coach A C | Denver to Lincoln. (Seats Reserved.)
+Reclining Chair Coach A C | Lincoln to Kansas City-St. Louis.
+[equipment] EASTBOUND-No. 6-20-26.
+Sleeping Cars A C | Denver to Lincoln-Omaha | 12-Sec., D.R.
+Sleeping Cars A C | Kansas City to St. Louis | Sections.
+Dining Parlor Car A C | Lincoln to Kansas City.
+Chair Coach A C | Denver to Lincoln. Lincoln-Omaha to Kans. City-St. Louis.

@@ -1,0 +1,263 @@
+format: 2
+page: rail_0975
+printed: 965
+kind: timetable
+company: Santa Fe
+text: A. T. & S. F. Ry.—G. C. & S. F. Ry.
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+a = stops to discharge revenue passengers from Houston and beyond and to receive for west of Coleman
+b = stops to discharge revenue passengers from points west of Coleman and to receive for Houston and beyond
+f = flag stop.
+√ = Stops to receive paying passengers for west of Brownwood.
+Ψ = Stops to discharge revenue passengers from west of Brownwood.
+♯ = Motor train.
+■ = Via Texas motor coaches.
+⊡ = Connection between Dallas and Fort Worth by Texas motor coaches.
+● = Fred Harvey meal stop.
+‖ = Meal stop (not Fred Harvey service).
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 72] Newton, Purcell, Ft. Worth, Dallas, Temple, Houston and Galveston
+at: 0.11 0.175 0.61 0.635
+date: 1948-04-04
+clock: Central Standard
+cols: 11-111 1 1-5 15 23-27 | 6-2 16 112-12 2 28-24
+name 11-111 = The Kansas Cityan. Lightweight Streamlined train.
+note 1 = For schedule west of Mulvane. See Table 7.
+name 1-5 = Scout-The Ranger.
+name 15 = Texas Chief.
+name 6-2 = The Ranger.
+name 16 = Texas Chief.
+name 112-12 = The Chicago Express. Lightweight Streamlined train.
+note 2 = For schedule west of Mulvane. See Table 7.
+. PM PM PM . | ^ LEAVE] [ARRIVE | AM AM . AM .
+*930 *900p *900p *600p *1201p | 0 Chicago {+ ♁} | 845 900 945p 845 330p
+500p 715 715 130 915p | 451.1 ar Kansas City {+} lv | 1045p 130 215p 1045p 700
+515p 800 800 150 940p | 451.1 lv Kansas City {♁} ar | 1015p 110 200p 1015p 650
+838p 1205p 1205p 450 145 | 651.2 arr Newton {+ ♁} lve | 610p 1010p 1035 610p 245
+---
+*842p *1250p *1230p *500 *205 | 651.2 lv Newton {table 2,7} {+ ♁} ar | 550p 1005p 1030 520p 225
+- f103p - - - | 661.3 Sedgwick {+ ♁} | - - - 504p -
+- 110p - - - | 667.9 Valley Center {♁} | - - - 455p -
+915p 130p 110p 535 245 | 678.4 ar Wichita {table 7,23,28,29,91} lv | 510p 930p 955 435p 150
+915p 145p 120p 535 255 | 678.4 lv Wichita {+ ♁} ar | 500p 930p 955 425p 140
+- 205p - - - | 694.0 Mulvane {table 7,23,91} {+ ♁} | - - - *355p -
+- PM - - - | 704.0 Udall {table 23} {+ ♁} | - - - PM -
+1000p . 208p 620 345 | 716.9 Winfield {table 23,25} {+ ♁} | 412p - 916 . 1235
+- . - - - | 722.2 Hackney {♁} | - - - . -
+1017p . 230p 640 415 | 729.5 Arkansas City {table 45} {+ ♁} | 350p 822p 902 . 1215
+- . 248p - 437 | 741.9 Newkirk {table 45} {+ ♁} | 326p - - . f1152p
+- . f254p - - | 747.1 Kildare | f322p - - . -
+1045p . 310p 710 505 | 755.0 Ponca City {table 30,52} {+ ♁} | 310p 745p 827 . 1135p
+- . f325p - - | 766.4 Marland {♁} | f250p - - . -
+- . f335p - - | 772.9 Red Rock {+ ♁} | - - - . 1105p
+1122p . 355p f753 600 | 787.7 Perry {+ ♁} | 225p f713p 753 . 1043p
+- . - - 620 | 798.8 Orlando {+ ♁} | f210p - - . -
+- . - - 633 | 804.9 Mulhall {+ ♁} | - - - . 1012p
+1156p . 438p 825 700 | 818.7 Guthrie {table 46,50} {+ ♁} | 145p 638p 722 . 955p
+- . - - 712 | 826.2 Seward {♁} | - - - . -
+- . f500p - 735 | 836.2 Edmond {+ ♁} | f120p - - . 935p
+- . - - 745 | 842.9 Britton {♁} | f110p - - . -
+1235 . 525p 900 800 | 850.1 ar Oklahoma City {rail-auto} lv | 100p 600p 645 . *915p
+1250 . 535p 905 AM | 850.1 lv Oklahoma City {+ ♁} ar | 1250p 555p 600 . PM
+105 . f546p - . | 859.3 Moore {+ ♁} | - - 540 . .
+120 . 600p 923 . | 867.9 Norman {+ ♁} | 1225p 538p 525 . .
+f130 . f610p - . | 874.2 Noble {♁} | - - 510 . .
+145 . 625p 940 . | 883.4 ar Purcell {+ ♁} lv | 1202p 520p 455 . .
+150 . 630p 945 . | 883.4 lv Purcell (G.C.&S.F.) {+ ♁} ar | 1157 515p 450 . .
+f211 . - - . | 890.7 Wayne {+ ♁} | - - f426 . .
+236 . 707p - . | 905.4 Paul's Valley {+ ♁} | 1121 - 359 . .
+249 . - - . | 912.9 Wynnewood {+ ♁} | - - 339 . .
+304 . - - . | 922.9 Davis {+ ♁} lve | - - 321 . .
+320 . - - . | 931.3 Dougherty {+ ♁} | - - 304 . .
+f338 . - - . | 940.6 Gene Autry {♁} | - - f246 . .
+359 . 810p 1105 . | 950.3 Ardmore {+ ♁} | 1011 352p 228 . .
+428 . 833p - . | 967.8 Marietta {+ ♁} | 947 - 151 . .
+f442 . - - . | 977.9 Thackerville {♁} | - - f132 . .
+- . - - . | 986.5 Windsor | - - - . .
+506 . 905p 1150 . | 990.2 Gainesville {+ ♁} | 914 306p 111 . .
+f520 . - - . | 1001.1 Valley View {♁} | - - f1244 . .
+f533 . - - . | 1008.7 Sanger {♁} | - - f1231 . .
+f546 . - - . | 1017.3 Krum {♁} | - - f1218 . .
+f606 . - - . | 1030.3 Justin {♁} | - - f1156p . .
+650 . 1025p 1255p . | 1054.7 ar Fort Worth {rail-auto} lv | *800 *200p *1110p . .
+---
+715 . ■*1110p ■105p . | 1054.7 lv Fort Worth {+ ♁} ar | ■745 ■150p 1015p . .
+800 . ■1225 ■205p . | 1085.7 Dallas {+ ♁ rail-auto} | ■645 ■1245p *930p . .
+AM . AM PM . | ^ ARRIVE] [LEAVE | *AM *PM PM . .
+
+[table 72] Newton, Purcell, Ft. Worth, Dallas, Temple, Houston and Galveston (continued)
+at: 0.60 0.175 0.95 0.635
+date: 1948-04-04
+clock: Central Standard
+cols: 1-5 15 65 | 16 66 6-2
+name 15 = Texas Chief.
+name 65 = The Texan.
+name 16 = Texas Chief.
+name 66 = California Special.
+note 15,16 rows Dallas to Fort Worth = ⊡ (one sign for both rows)
+PM . . | ^ LEAVE] [ARRIVE | . . .
+*930p ⊡ . | 0 Dallas {rail-auto} | ⊡ . .
+1015p ⊡ . | 31.0 arr Fort Worth {rail-auto} lve | ⊡ . AM
+---
+*1100p . . | lv Ft. Worth (M.-K.-T.) ar | . . 710
+455 . . | arr Austin {M.-K.-T. ditto} lve | . . 115
+745 PM . | arr San Antonio {M.-K.-T. ditto} lve | PM . *1100p
+---
+1055p *105p . | 1054.7 lve Fort Worth arr | 150p . 740
+f1119p - . | 1067.2 lve {ditto} Crowley {♁} lve | - . f715
+f1132p - . | 1075.6 lve {ditto} Joshua {♁} lve {ditto} | - . f703
+1150p 145p . | 1083.4 lve {ditto} Cleburne {+ ♁} lve {ditto} | 116p . 650
+f1201 - . | 1091.4 lve {ditto} Rio Vista {♁} lve {ditto} | - . f626
+f1209 - . | 1097.8 lve {ditto} Blum {♁} lve {ditto} | - . f615
+f1219 - . | 1105.9 lve {ditto} Kopperl {♁} lve {ditto} | - . f603
+1232 - . | 1113.1 lve {ditto} Morgan {+ ♁} lve {ditto} | - . 553
+1243 - . | 1120.5 lve {ditto} Meridian {+ ♁} lve {ditto} | - . 541
+1259 - . | 1130.8 lve {ditto} Clifton {+ ♁} lve {ditto} | - . 524
+f116 - . | 1141.9 lve {ditto} Valley Mills {+ ♁} lve {ditto} | - . 503
+f130 - . | 1150.9 lve {ditto} Crawford {+ ♁} lve {ditto} | - . f448
+145 - . | 1157.6 lve {ditto} McGregor {+ ♁} lve {ditto} | - . 437
+201 - . | 1167.6 lve {ditto} Moody {+ ♁} lve {ditto} | - . 419
+f211 - . | 1175.6 lve {ditto} Pendleton lve {ditto} | - . f408
+225 327p PM | 1182.9 arr Temple {+ ♁} lve | 1132 PM 355
+235 329p *150p | 1182.9 lve Temple arr | 1130 130p 340
+f246 - Ψ- | 1188.7 lve {ditto} Heidenheimer {♁} lve | - √- f329
+257 - Ψ- | 1196.3 lve {ditto} Rogers {+ ♁} lve {ditto} | - √- 320
+f310 - Ψ- | 1203.7 lve {ditto} Buckholts lve {ditto} | - √- f310
+327 - 228p | 1213.0 lve {ditto} Cameron {+ ♁} lve {ditto} | - 1250p 250
+343 - 244p | 1226.6 lve {ditto} Milano {+ ♁} lve {ditto} | - 1228p 228
+f402 - Ψ- | 1236.2 lve {ditto} Chriesman lve {ditto} | - √- f207
+415 - 311p | 1243.1 lve {ditto} Caldwell {+ ♁} lve {ditto} | - 1159 158
+f433 - Ψ- | 1256.0 lve {ditto} Lyons {♁} lve {ditto} | - √- f136
+445 - 335p | 1259.4 lve {ditto} Somerville {+ ♁} lve {ditto} | - 1130 130
+f454 - Ψ- | 1265.1 lve {ditto} Gay Hill lve {ditto} | - √- f116
+515 - 401p | 1274.7 lve {ditto} Brenham {+ ♁} lve {ditto} | - 1102 1259
+f529 - Ψ- | 1284.5 lve {ditto} Kenney lve {ditto} | - √- f1247
+545 - 430p | 1293.1 lve {ditto} Bellville {+ ♁} lve {ditto} | - 1040 1235
+620 - Ψ- | 1306.2 lve {ditto} Sealy {+ ♁} lve {ditto} | - √- 1203
+639 - Ψ- | 1318.5 lve {ditto} Wallis {+ ♁} lve {ditto} | - √- 1144p
+f648 - Ψ- | 1324.5 lve {ditto} Orchard lve {ditto} | - √- f1133p
+710 - 545p | 1334.9 lve {ditto} Rosenberg {+ ♁} lve {ditto} | - 932 1116p
+f714 - Ψ- | 1337.9 lve Richmond {♁} arr | - √- f1108p
+= Via T.& N.O. R.R. Rosenberg to Houston.
+---
+810 700p 650p | 1374.3 arr Houston {+ ♁} lve | 800 830 1015p
+835 710p 710p | 1374.3 lve Houston arr | 750 750 1000p
+f906 - - | 1388.4 arr Pearland lve | - - f930p
+916 - - | 1398.3 arr Alvin {+ ♁} lve | - - 916p
+---
+918 - - | 1398.3 lve Alvin arr | - - 914p
+f923 - - | 1402.5 lve {ditto} Algoa {♁} lve | - - f909p
+f928 - - | 1406.2 lve {ditto} Arcadia {♁} lve {ditto} | - - f904p
+938 - - | 1412.7 lve {ditto} Hitchcock {+ ♁} lve {ditto} | - - 854p
+1005 815p 815p | 1427.3 Galveston {+ ♁} | *645 *645 *830p
+AM PM PM | ^ ARRIVE] [LEAVE | AM AM PM
+
+[table 73] Dallas-Fort Worth and Brownwood-San Angelo
+at: 0.11 0.635 0.37 0.85
+date: 1948-04-04
+clock: Central
+cols: 112-77 | 78-111
+note 112-77,78-111 = Trains 112-77 and 78-11 carry 10-Section, 2 D.R. Pullman between Dallas and San Angelo.
+[note] MISPRINT? table 73, sideways note: printed "78-11", the train of the column is 78-111.
+PM | ^ (Central time.) | AM
+*930p | 0 lve Dallas {+ rail-auto} arr | 800
+1015p | 31.0 ar Fort Worth {+ ♁} lv | 715
+*1100p | 31.0 lv Fort Worth {rail-auto} ar | 615
+f1125p | 42.8 Primrose {△} | f545
+f1133p | 46.4 Plover {△} | f537
+1156p | 56.2 Cresson {♁} | 515
+- | 65.1 Waples {△} | -
+1226 | 70.9 Granbury {+ ♁} | 442
+1244 | 80.8 Tolar {♁} | 422
+102 | 89.5 Bluffdale {♁} | 406
+f117 | 96.9 Immermere {△} | f354
+136 | 106.7 Stephenville {+ ♁} | 335
+f201 | 115.3 Harbin {△} | f315
+220 | 120.5 Dublin {+ ♁} | 302
+307 | 142.6 Comanche {+ ♁} | 200
+- | 149.9 Watson {△} | -
+f343 | 156.1 Blanket | f120
+430 | 173.2 ar Brownwood {+ ♁} lv | *1245
+730 | 270.3 San Angelo {+} | *945p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 75] Cleburne-Dallas and Paris
+at: 0.37 0.635 0.60 0.85
+date: 1948-04-04
+clock: Central
+cols: 67 | 68
+note 68 rows Cleburne to Dallas = No Passenger Service (printed sideways with a brace over the first four stations)
+kind 67,68 = Motor (♯ above the AM and PM marks)
+. | ^ (Central time.) | .
+. | 0 Cleburne | .
+. | 19.6 Venus | .
+♯ | 34.6 Cedar Hill | .
+AM | 53.3 Dallas | PM
+*845 | 53.3 lve Dallas {+ ♁ rail-auto} arr | 840p
+f921 | 63.0 Reinhardt | f804p
+931 | 69.1 Garland {♁} | 754p
+f940 | 75.0 Sachse | f744p
+948 | 79.2 Wylie {♁} | 737p
+f956 | 83.6 Clear Lake | f728p
+f1003 | 87.7 Copeville | f721p
+1016 | 94.4 Farmersville {+ ♁} | 709p
+f1028 | 99.5 Merit | f655p
+1044 | 107.0 Celeste | 641p
+1102 | 116.0 Wolfe City {+ ♁} | 623p
+1119 | 124.3 Ladonia {+ ♁} | 606p
+1132 | 130.3 Pecan Gap {♁} | 553p
+1144 | 135.7 Ben Franklin | 541p
+1156 | 141.2 Roxton {♁} | 529p
+1225p | 153.8 Paris (Union Depot) {+ ♁} | *500p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 74] Galveston and Houston
+at: 0.11 0.85 0.37 0.96
+date: 1948-04-04
+clock: Central
+cols: 6 16 | 5 15
+PM AM | ^ LVE.] (C.T.) [ARR. | AM PM
+*830p *645 | 0 Galveston {+ ♁} | 1005 815p
+916p - | 29.0 Alvin {+ ♁} | 918 -
+f930p - | 38.9 Pearland {♁} | f906 -
+f938p - | 42.9 Mykawa | f859 -
+1000p 750 | 53.0 Houston {+ ♁} (Union Sta.) | *835 *710p
+PM AM | ^ ARR.] [LVE. | AM PM
+
+[table 76] Temple and San Angelo
+at: 0.60 0.635 0.95 0.85
+date: 1948-04-04
+clock: Central
+cols: 75 73 77 | 76 74 78
+PM ♯AM . | ^ LVE.] (Cent. time.) [ARR. | PM ♯AM .
+*150p *410 . | 0 Temple {+ ♁} | 140p 130 .
+a205p 430 . | 8.2 Belton {+ ♁} | b121p 110 .
+- f444 . | 17.5 Nolanville | - f1250 .
+a230p 504 . | 25.3 Killeen {+ ♁} | b1259p 1240 .
+- 524 . | 36.0 Copperas Cove {♁} | - 1217 .
+- f538 . | 44.9 Kempner | - f1201 .
+a- 612 . | 56.5 Lampasas (Radio Jh.) {+ ♁} | b- 1136p .
+345p 654 . | 75.5 Lometa {+ ♁} | 1151 1056p .
+a413p 729 . | 97.2 Goldthwaite {+ ♁} | b1116 1013p .
+- 745 . | 107.5 Mullen {♁} | - f950p .
+- 805 . | 120.0 Zephyr {♁} | - f932p .
+505p 830 AM | 132.2 arr Brownwood {+ ♁} lve | 1030 910p AM
+515p 850 *450 | 132.2 lve Brownwood arr | 1020 855p 1225
+553p 926 526 | 153.6 Santa Anna {+ ♁} | 944 805p 1152p
+613p 945 . | 162.2 arr Coleman {+ ♁} lve | *930 737p .
+PM 1026 548 | 168.7 Valera {♁} | AM 705p 1126p
+. 1041 603 | 178.2 Talpa {♁} | . 650p 1112p
+. 1111 627 | 194.2 Ballinger {+ ♁} | . 623p 1048p
+. 1130 641 | 202.9 Rowena | . 603p 1030p
+. 1144 654 | 211.5 Miles {+ ♁} | . 548p 1017p
+. 1220p 730 | 230.2 San Angelo {+ ♁} | . *515p *945p
+. PM AM | ^ ARRIVE] [LEAVE | . PM PM

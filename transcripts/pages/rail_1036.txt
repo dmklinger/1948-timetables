@@ -1,0 +1,184 @@
+format: 2
+page: rail_1036
+printed: 1026
+kind: timetable, equipment
+company: Burlington Lines
+text: Condensed Schedules and Equipment-Concluded
+text: Burlington Route. Everywhere West
+
+[signs]
+a = Twin Star Rocket between Dallas and Houston. See Note ⊡
+b = Sam Houston Zephyr. See Note ▲
+h = Motor car
+z = Texas Bus Lines-rail tickets honored
+♮ = Via C. R. I. & P.-So. Pacific between Dalhart and El Paso
+● = Via Southern Pacific Lines
+■ = Daily, via Burlington bus between Cody and Deaver, connects with Trains 29 and 30 to and from Billings. C. B. & Q. rail tickets honored on these buses
+⊙ = Connection
+♯ = Texas Motor Coach bus service
+‖ = Meals
+▲ = The Zephyr is not an extra fare train, but all seats-both coach and parlor-are reserved; individually assigned in advance, and sold by number (Sam Houston Zephyr)
+⊡ = Twin Star Rocket is not an extra fare train, but all seats-both coach and parlor-are reserved, individually assigned in advance and sold by number
+
+[note] A C-Regularly assigned cars Air-Conditioned.
+
+[table Q] DENVER-ALLIANCE-DEADWOOD-BILLINGS
+at: 0.11 0.13 0.46 0.285
+clock: Mountain
+cols: 302-43 | 42-301
+= Detailed Schedules in Tables 20 and 22. DAILY SERVICE.
+= Northbound-Read Down. Southbound-Read Up.
+PM | ^ | AM
+1030p | 0 lve. Denver (M. T.) arr. | 700
+420 | 201 arr. Bridgeport lve. | 101
+530 | 237 arr. Alliance lve. | 1201
+720 | 237 lve. Alliance arr. | 935p
+1015 | 347 arr. Edgemont lve. | 640p
+---
+315p | 454 arr. Deadwood-Lead lve. | 130p
+---
+1135 | 392 arr. Newcastle lve. | 510p
+430p | 570 arr. Sheridan lve. | 1210p
+845p | 712 arr. Billings lve. | 800
+PM | ^ | AM
+
+[table R] DENVER-CASPER-CODY-BILLINGS
+at: 0.11 0.285 0.46 0.44
+clock: Mountain
+cols: 31 29 | 30 32
+= Detailed Schedules in Tables 24 and 74. DAILY SERVICE.
+= Northbound-Read Down. Southbound-Read Up.
+note 31 rows Thermopolis to Billings = Zephyr Connection.
+note 32 rows Thermopolis to Billings = Zephyr Connection.
+AM PM | ^ (Colo. & South. Lines) | AM PM
+840 815p | 0 lv. Denver (M. T.) ar. | 715 345p
+1034 1029p | 60 Loveland | 505 148p
+1101 1103p | 74 Fort Collins | 445 131p
+1210p 105 | 120 Cheyenne | 320 1220p
+PM 820 | 340 Casper (Burl.) arr. | 730p PM
+. 1159 | 475 Thermopolis | 315p .
+. 330p | 520 arr. Deaver lve. | 1130 .
+---
+. ■525p | 642 arr. Cody lve. | ■930 .
+. ■130p | 642 lve. Cody arr. | ■120p .
+---
+. ‖615p | 670 arr. Billings lve. | ‖845 .
+. PM | ^ | AM .
+
+[table S] COLORADO-LOUISIANA-TEXAS
+at: 0.11 0.44 0.47 0.86
+clock: Mountain north of Texline; Central south of Texline
+cols: 3 11 507 7 1 | 2 8 12 508 4
+= Detailed Schedules in Tables 83 and 84. DAILY SERVICE.
+name 3,4 = Sam Houston Zephyr.
+note 3,4 = ▲
+name 507,508 = Twin Star Rocket.
+note 507,508 = ⊡
+. . . PM PM | ^ lv (Colo. & Sou.) ar | AM PM . . .
+. . . 700p 100p | Denver (M. T.) | 815 940p . . .
+. . . 905p 240p | Colorado Spgs. | 635 745p . . .
+. . . 1020p 330p | Pueblo | 540 ‖635p . . .
+. . . ‖745 1023p | Dalhart (C. T.) | 1221 1140 . . .
+---
+. . . ♮525p . | ar. El Paso lv. | ♮120p ♮835p . . .
+---
+. . . 1030 1221 | Amarillo | 1025p 915 . . .
+. . . 1150 125 | Clarendon | 856p 706 . . .
+. . . 140p 235 | Childress | 745p 520 . . .
+. . . 227p 309 | Quanah | 703p 421 . . .
+. . . 315p 340 | Vernon | 627p 315 . . .
+. . . 450p 442 | Wichita Falls | 530p 149 . . .
+PM AM AM 755p 700 | ar. Ft. Worth lv. | 310p 1030p PM PM PM
+400p ♯1045 805 815p 720 | lv. Ft. Worth ar. | 250p 1005p ♯815p 955p 155p
+445p ♯1145 900 910p 825 | ar. Dallas lv. | 200p 915p ♯715p 915p 110p
+---
+500p h1201p 910 ●1130p a910 | lv. Dallas ar. | b105p a900p h650p 900p 105p
+900p h650p 115p ●630 a115p | Houston | b900 a500p h1201p 500p 900
+PM PM PM AM PM | ^ ARR.] [LVE. | AM PM PM PM AM
+---
+. . . [5-25] [1-11] | (Mo.-Kan.-Tex.) | [26-6] [4-24] . . .
+---
+. . . PM AM | ^ LVE.] [ARR. | AM PM . . .
+. . . 1100p 1005 | Dallas | 700 845p . . .
+. . . 1100p 1010 | lv. Ft. Worth ar. | 710 840p . . .
+. . . 745 535p | ar. San Antonio lv. | 1100p 1230p . . .
+. . . 815 745p | Houston | 930p 1045 . . .
+. . . AM PM | ^ ARR.] [LVE. | PM AM . . .
+---
+. . . [18-2] . | (So. Pac. Lines.) | . [5-13] . . .
+---
+. . . PM . | ^ LVE.] [ARR. | . . . . .
+. . . 1015p . | Fort Worth | . PM . . .
+. . . 1130p . | lv. Dallas ar. | . 910p . . .
+. . . 630 . | ar. Houston lv. | . 445p . . .
+---
+. . . 945 . | ar. Galveston lv. | . z245p . . .
+---
+. . . 745 . | lv. Houston ar. | . 910 . . .
+. . . 928 . | ar. Beaumont lv. | . 710 . . .
+. . . 415p . | New Orleans | . 1100p . . .
+. . . PM . | ^ ARR.] [LVE. | . PM . . .
+---
+. . . [4-24] [8-20] | (Tex & Pac. Ry.) | [21-11] [27-7] . . .
+---
+. . . 815p 710 | lv. Ft. Worth ar. | 245p 1000p . . .
+. . . 945p 800 | lv. Dallas lv. | 200p 915p . . .
+. . . 345 420p | Shreveport | 810 245p . . .
+. . . 100p 759 | New Orleans | 1130p PM . . .
+. . . PM AM | ^ ARR.] [LVE. | PM . . . .
+
+[equipment] NORTHBOUND-No. 302-43.
+Dining Car A C | Alliance to Billings.
+Chair Coach A C | Denver to Edgemont-Deadwood.
+Chair Coach A C | Alliance to Billings.
+[equipment] SOUTHBOUND-No. 42-301.
+Dining Car A C | Billings to Alliance.
+Chair Coach A C | Billings to Alliance.
+Chair Coach A C | Deadwood-Edgemont to Denver.
+[equipment] NORTHBOUND-No. 29.
+Sleeping Cars A C | Denver to Billings. | 12 Sections, Drawing-room (C-291).
+Dining Car | For breakfast and lunch.
+Reclining Chair Coach A C | Denver to Billings.
+[equipment] SOUTHBOUND-No. 30.
+Sleeping Cars A C | Billings to Denver. | 12 Sections, Drawing-room (B-305).
+Dining Car | For lunch and dinner.
+Reclining Chair Coach A C | Billings to Denver
+[equipment] NORTHBOUND-No. 31.
+Coach AC | Denver to Cheyenne.
+[equipment] SOUTHBOUND-No. 32.
+Coach A C | Cheyenne to Denver.
+
+[equipment] Nos. 1 and 2-TEXAS ZEPHYR. (Completely Air-Conditioned.) Streamline Equipment-Diesel Power-Radio-Economy Meals-No Extra Fare.
+Dining Lounge Car | Denver-Fort Worth-Dallas.
+Standard Sleepers | Denver-Fort Worth-Dallas | Sections, Double Bedrooms. (17 Southward, 27 Northward.)
+Standard Sleepers | Denver-Fort Worth-Dallas | Sections, Drawing-room, Compartment. (18 Southward, 28 Northward.)
+Standard Sleepers | Dallas-Fort Worth-Denver | Sections, Drawing-room (29).
+Standard Sleepers | Amarillo-Fort Worth-Dallas | Sections, Drawing-room (ready for occupancy at Amarillo 930 p.m.) (12 and 14).
+Chair Cars | Denver-Fort Worth-Dallas | Reclining, revolving seats
+[note] All Regular Equipment Air-Conditioned. (Nos. 7 and 8)
+[equipment] Nos. 7 and 8-GULF COAST SPECIAL. SOUTHBOUND-No. 7.
+Sleeping Car | Denver to Amarillo | Sections, D. R. (72).
+Dining-Lounge Car | Amarillo to Fort Worth.
+Chair Car | Denver to Fort Worth-Dallas.
+Coach | Texline to Fort Worth-Dallas.
+[equipment] Nos. 7 and 8-GULF COAST SPECIAL. NORTHBOUND-No. 8.
+Sleeping Car | Dallas-Fort Worth to Amarillo | Sections, Drawing-room (82) (southbound [12] on No. 1, Texas Zephyr).
+Dining-Lounge Car | Fort Worth to Amarillo.
+Chair Car | Dallas-Fort Worth to Denver.
+Coach | Dallas-Fort Worth to Texline.
+[equipment] TWIN STAR ROCKET-Completely Air-Conditioned. NORTHBOUND-No. 508.
+Parlor Car and Chair Cars | Houston to Dallas-Fort Worth.
+Dining Car Service | for all meals.
+[equipment] TWIN STAR ROCKET. SOUTHBOUND-No. 507.
+Parlor Car and Chair Cars | Fort Worth-Dallas to Houston.
+Dining Car service | for all meals.
+[equipment] SAM HOUSTON ZEPHYR-Completely Air-Conditioned. NORTHBOUND-No. 4.
+Dining-Parlor Car and Chair Cars | Houston to Dallas-Fort Worth.
+Dining Car service | for all meals.
+[equipment] SAM HOUSTON ZEPHYR. SOUTHBOUND-No. 3.
+Dining-Parlor Car and Chair Cars | Fort Worth-Dallas to Houston.
+Dining Car service | for all meals.
+[equipment] NORTHBOUND-No. 12.
+Coach N A C | Houston to Dallas.
+[equipment] SOUTHBOUND-No. 11.
+Coach N A C | Dallas to Houston.

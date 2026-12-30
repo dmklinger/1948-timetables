@@ -1,0 +1,168 @@
+format: 2
+page: rail_1033
+printed: 1023
+kind: timetable, equipment
+company: Burlington Lines
+text: The Short Route to Denver-Burlington all the Way
+text: Condensed Schedules and Equipment From and To Chicago
+text: Everywhere West. Burlington Route
+
+[signs]
+† = Daily, except Sunday
+a = stops to receive revenue passengers for St. Paul or beyond
+b = stops to let off revenue passengers from Spokane or beyond
+d = stops to receive revenue passengers for west of Minneapolis
+h = Burlington Trailways bus leaves from and arrives at Union Bus Depot
+t = stops to receive revenue passengers for Omaha and beyond
+v = stops to let off revenue passengers from Chicago or receive for Denver when notified at Creston
+x = stops to receive revenue passengers for west of Minneapolis
+z = stops to let off revenue passengers from Denver
+♮ = Stops to receive revenue passengers
+‖ = Meals
+▲ = All Space on the Denver Zephyrs-both Coach and Pullman-is reserved and specifically assigned in advance, reservations for trips under 300 miles not being made prior to date of departure. Checked baggage is carried only for through movement between Chicago and Denver and not to or from intermediate points. No extra fare on any Burlington train.
+
+[note] ALL TRAINS AIR-CONDITIONED
+[note] No extra fare on any Burlington Train.
+
+[table E] CHICAGO-ST. PAUL-MINNEAPOLIS (Detailed Schedules in Table 2.)
+at: 0.11 0.15 0.96 0.26
+clock: Central
+cols: 53 51 47 23 49 45 21 | 44 22 52 24 50 48 54
+= DAILY SERVICE.
+= Northbound-Read Down. Southbound-Read Up.
+name 53,54 = Oriental Limited
+name 51,50 = North Coast Limited
+name 47,48 = The Black Hawk
+name 23,24 = Afternoon Zephyr
+name 49,44 = Empire Builder
+name 21,22 = Morning Zephyr
+. . . . . AM . | ^ | . . PM . . . .
+1115p 1100p 930p 400p 100p 905 900 | 0 lve. Chicago arr. | 200p 240p 835p 1100p 750 820 845
+1207 1150p 1021p ♮434p a135p 955 ♮934 | 38 lve. Aurora arr. | b116p v201p 740p v1021p 659 728 753
+233 204 113 607p 317p ‖1250p 1107 | 145 lve. Savanna lve. | 1132 1229p 430p 847p 430 503 524
+---
+255 d155 155 630p 340p 120p 1130 | 186 lve. Dubuque lve. | 1030 1130 255p 750p . 255 .
+---
+523 454 426 807p 521p ‖429p 107p | 297 ar. La Crosse lv. | 917 1020 1226p 638p 121 131 203
+815 800 720 1015p 745p 840p 315p | 427 arr. St. Paul lve. | 715 825 900 445p 1045p 1100p 1115p
+920 905 800 1045p 825p 920p 345p | 437 ar. Minneapolis lv. | 635 800 815 415p 935p 1020p 1005p
+
+[table F] CHICAGO-OMAHA-LINCOLN-DENVER (Detailed Schedules in Table 1)
+at: 0.11 0.39 0.67 0.6
+clock: Central to Lincoln; Mountain west of Lincoln
+cols: 3 15 5 1 39 11 19 9 | 30 40 10 6 12 14
+= DAILY SERVICE.
+= Westbound-Read Down. Eastbound-Read Up.
+name 15 = Fast Mail
+name 5,30 = Ak-Sar-Ben
+name 1,10 = Denver Zephyr
+note 1,10 = ▲
+name 39,40 = Exposition Flyer
+name 11,12 = Nebraska Zephyr
+PM PM PM PM PM PM AM AM | ^ (Central time.) | AM AM AM PM PM AM
+1000p 900p 630p 530p 130p 1245p 1145 930 | lve. Chicago arr. | 800 945 835 815p 845p 700
+1053p - 720p t604p - - - 1021 | lve. Aurora arr. | 716 858 z755 720p - 610
+---
+745p 745p 745p h300p h1020 h1020 h1020 h1020 | lve. Peoria arr. | 715 h1000 h1000 h945p h945p 715
+---
+300 1201 1025p 742p 357p 310p 212p 150p | lve. Galesburg arr. | 500 655 616 420p 552p 335
+625 1255 1129p 824p 443p 356p 259p 315p | lv. Burlington lv. | 410 558 533 323p 507p 230
+‖820 224 119 930p 556p 509p 410p 459p | arr. Ottumwa lve. | 250 433 423 150p 352p 1248
+‖1155 453 425 1122p 759p 710p 631p PM | lve. Creston arr. | 1235 215 235 1130 200p 935p
+248p 704 . v1248 . - 830p . | arr. Council Bluffs lve. | 1046p . . . 1228p .
+330p 745 730 110 1000p 915p 905p . | arr. Omaha lve. | 1030p 1159p 1245 915 1215p ‖615p
+430p 815 815 115 1035p 940p PM . | lve. Omaha arr. | 1010p 1155p 1240 845 1159 PM
+‖545p 920 920 212 1145p 1040p . . | arr. Lincoln lve. | 900p 1050p 1143p 740 1100 .
+615p AM AM 219 1208 PM . . | lv. Lincoln (C.T.) ar. | PM 1025p 1136p 710 AM .
+600 . . 830 820 . . . | arr. Denver lve. | . 100p 400p 745p . .
+AM . . AM AM . . . | ^ (Mountain time.) | . PM PM PM . .
+
+[equipment] THE NEW VISTA DOME TWIN ZEPHYRS. NORTHBOUND-Nos. 21-23.
+Burlington Vista Dome Parlor Car | Chicago to Minneapolis | Reclining Chairs (D. R. and 30 Parlor seats.)
+Dining Car | Chicago to Mpls.
+Vista Dome Reclining Chair Coaches | Chicago to Minneapolis.
+[equipment] THE NEW VISTA DOME TWIN ZEPHYRS. SOUTHBOUND-Nos. 22-24.
+Burlington Vista Dome Parlor Car | Minneapolis to Chicago | Reclining Chairs (D. R. and 30 Parlor seats.)
+Dining Car | Mpls. to Chicago.
+Vista Dome Reclining Chair Coaches | Minneapolis to Chicago.
+[note] Twin Zephyrs: Radio Reception in Center Coach, Diner, Parlor Car and Individual Radio in Drawing-room. Checked baggage carried only for through movement between Chicago and St. Paul-Minneapolis and not to or from intermediate points.
+
+[equipment] THE BLACK HAWK, NORTHBOUND-No. 47.
+Dining-Lounge Car (Buffet Service) | Chicago to St. Paul-Minneapolis.
+Sleeping Cars | Chicago to St. Paul-Minneapolis | D.R., Cpt., Double Bedrooms, Sections.
+Reclining Chair Coaches | Chicago to St. Paul-Minneapolis.
+[equipment] THE BLACK HAWK, SOUTHBOUND-No. 48.
+Dining-Lounge Car (Buffet Service) | Minneapolis-St. Paul to Chicago.
+Sleeping Cars | Minneapolis-St. Paul to Chicago | D.R., Compt., Double Bedrooms, Sections.
+Reclining Chair Coaches | Minneapolis-St. Paul to Chicago.
+[note] No. 49-EMPIRE BUILDER-No. 44. No. 51-NORTH COAST LIMITED-No. 50. No. 53-ORIENTAL LIMITED-No. 54. For Equipment, see Tables A and B. Nos. 45 and 52-Coaches.
+
+[equipment] EXPOSITION FLYER-Air-Conditioned. WESTBOUND-No. 39.
+Observation Lounge Car | Chicago to Denver-San Francisco.
+Sleeping Cars | Chicago to Denver-San Francisco | Double Bedrooms, Compt., D.R., Secs.
+Sleeping Cars | Chicago to Denver | Sec., Compt., D.R.
+Tourist Sleeping Car | Chicago to Denver-San Francisco | Sections.
+Dining Car | For all meals.
+Reclining Chair Coach | Chicago to Denver-San Francisco.
+Vista Dome Coach | Chicago to Denver San Francisco.
+[equipment] EXPOSITION FLYER, EASTBOUND-No. 40.
+Observation Lounge Car | San Francisco-Denver to Chicago.
+Sleeping Cars | San Francisco-Denver to Chicago | Dble. Bdms., Compt., D.R., Secs.
+Sleeping Cars | Denver to Chicago | Sec., Compt., D.R.
+Tourist Sleeping Car | San Francisco-Denver to Chicago | Sections.
+Dining Car | For all meals
+Reclining Chair Coach | San Francisco-Denver to Chicago.
+Vista Dome Coach | San Francisco-Denver to Chicago.
+[note] Chicago and California-see Table C.
+
+[equipment] THE DENVER ZEPHYR-(Completely Air-Conditioned). WESTBOUND-No. 1.
+Burlington Parlor Lounge | Chicago to Denver.
+Standard Sleepers | Chicago to Denver | 36 Sec., 10 Double Bedrooms, 4 Compts., 2 D.R. 4 Chambrettes, 4 Roomettes.
+Dining Car | Chicago to Denver
+Reclining-Revolving Chair Coaches | Chicago to Denver | (3 Cars.) (Seats reserved.)
+[equipment] THE DENVER ZEPHYR, EASTBOUND-No. 10.
+Burlington Parlor Lounge | Denver to Chicago.
+Standard Sleepers | Denver to Chicago | 36 Sec., 10 Double Bedrooms, 4 Compts., 2 D.R., 4 Chambrettes, 4 Roomettes.
+Dining Car | Denver to Chicago.
+Reclining-Revolving Chair Coaches | Denver to Chicago. | (3 Cars.) (Seats reserved.)
+[note] Denver Zephyr: Radio reception in Parlor Lounge, Diner and Chair Car. Individual Radios in most rooms. Valet Service, Shower Bath, Buffet.
+
+[equipment] AK-SAR-BEN, WESTBOUND-No. 5.
+10-Section Lounge-Sleeping Car A C | Chicago to Galesburg. | (Lounge Seats assigned.)
+Sleeping Cars A C | Chicago to Omaha-Lincoln | Sections, D.R.
+Dining Car A C | For all meals. (Dinner ready 545 p.m.)
+Chair Coach A C | Chicago to Lincoln.
+[equipment] AK-SAR-BEN, EASTBOUND-No. 30.
+Lounge-Sleeping Car A C | Lincoln and Omaha to Chicago | Buffet Service. (Lounge Seats assigned.)
+Sleeping Cars A C | Lincoln and Omaha to Chicago | Drawing-room, Compartments, Double and Single Bedrooms, Secs.
+Dining Car A C | For breakfast.
+Chair Coach A C | Lincoln and Omaha to Chicago.
+
+[equipment] NEBRASKA ZEPHYR, WESTBOUND-No. 11.
+Burlington Parlor Car A C | Chicago to Omaha-Lincoln | 30 seats and Drawing-room.
+Dining Car A C | For all meals.
+Dinette Coach A C-Reclining Chair Coaches A C | Chicago to Omaha-Lincoln.
+[equipment] NEBRASKA ZEPHYR, EASTBOUND-No. 12.
+Burlington Parlor Car A C | Lincoln-Omaha to Chicago | 30 seats and Drawing-room.
+Dining Car A C | For all meals
+Dinette-Coach A C-Reclining Chair Coaches A C | Lincoln-Omaha to Chicago
+
+[equipment] FAST MAIL, WESTBOUND-No. 15.
+Lounge-Sleeping Car A C | Chicago to Lincoln.
+Sleeping Car A C | Chicago to Omaha-Lincoln. | D.R., Compts., Double and Single Bedrooms and Sections.
+Dining Car A C | For breakfast.
+Chair Coach A C | Chicago to Lincoln. | (Through cars handled on No. 5 Omaha to Lincoln.)
+[equipment] WESTBOUND-No. 3.
+Sleeping Cars A C | Chicago to Denver | D.R., Secs., (ready 1000 p.m. and may be occupied at Denver until 7 30 a.m.).
+Chair Coach A C | Chic. to Denver.
+[equipment] WESTBOUND-No. 19.
+Burlington Dining-Parlor Car A C | Chicago to Omaha.
+Coach A C
+[equipment] EASTBOUND-No. 14.
+Sleeping Car A C | Omaha to Chicago | Drawing-room, Secs.
+Chair Coach A C | Omaha to Chicago.
+[equipment] EASTBOUND-No. 6.
+Burlington Dining-Parlor Car A C | Lincoln to Chicago.
+Sleeping Car A C | Denver to Omaha | D.R., Secs.
+Chair Coach A C | Denver to Chicago.
+[note] A C-Regularly assigned cars Air-Conditioned.

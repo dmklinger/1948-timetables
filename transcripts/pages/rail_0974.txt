@@ -1,0 +1,289 @@
+format: 2
+page: rail_0974
+printed: 964
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+¶ = Daily, except Monday.
+e = Monday only.
+f = Flag stop.
+▲ = Motor.
+♮ = Arrives 11 10 a.m.
+♯ = Arrives 12 15 p.m.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD OF TIME - West of Seligman, Pacific time.
+[note] Numbers following Station Names refer to Tables of Connecting Trains.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 55] Williams and Grand Canyon
+at: 0.11 0.14 0.52 0.25
+date: 1948-02-29
+clock: Mountain
+cols: - - 14 | - - 15
+kind #1,#2,#4,#5 = Bus
+PM AM AM | ^ LVE.] (Mount. time.) [ARR. | AM PM PM
+*705p *1020 *415 | 0 Williams {table 4,7,11} {+ ♁} | 1000 645p 1020p
+. . f439 | 9.5 Red Lake | . . f948p
+. . f504 | 21.1 Quivero | . . f925p
+. . - | 38.3 Willaha | . . f854p
+. . f547 | 45.5 Anita | . . f843p
+. . f612 | 52.6 Apex | . . f827p
+. . f628 | 57.8 Coconino | . . -
+905p 1220p 700 | 64.3 Grand Canyon {table 4,7} {+ ♁} | *800 *445p *800p
+PM PM AM | ^ ARRIVE LEAVE | AM PM PM
+
+[table 56] Prescott and Blue Bell
+at: 0.11 0.25 0.52 0.33
+date: 1948-02-29
+clock: Mountain
+cols: 26 | 25
+kind 26,25 = Mixed
+Mixed. | ^ (Mountain time.) | Mixed.
+e900{AM} | 0 lv Prescott {table 4,11} {+ ♁} ar | 245p{PM}
+925{»} | 6.1 Entro {♁} | 225p{»}
+1050{»} | 22.8 Humboldt | 100p{»}
+1130{»} | 32.0 Mayer {♁} | 1205p{PM}
+1140{AM} | 34.2 arr Blue Bell lve | e1155{AM}
+
+[table 57] Drake and Clarkdale
+at: 0.11 0.33 0.52 0.40
+date: 1948-02-29
+clock: Mountain
+cols: 235 | 236
+kind 235,236 = Mixed
+Mixed. | ^ (Mountain time.) | Mixed.
+†1220p{PM} | 0 lve Drake {table 11} {♁} arr | 1130{AM}
+125p{»} | 18.8 Perkinsville | 1015{»}
+240p{PM} | 38.0 arr Clarkdale {table 11} {+} lve | †910{AM}
+
+[table 58] Rice and Blythe
+at: 0.11 0.40 0.52 0.47
+date: 1948-02-29
+clock: Pacific
+cols: 25 | 26
+kind 25,26 = Mixed
+Mixed. | ^ (Pacific time.) | Mixed.
+¶445{AM} | 0 lve Rice {table 12} {♁} arr | 200{AM}
+600{»} | 18.3 Midland {+} | 1201{AM}
+- | 22.6 Inca | -
+730{AM} | 42.0 arr Blythe {+ ♁} lve | †930p{PM}
+
+[table 59] Oceanside and Escondido
+at: 0.11 0.47 0.52 0.54
+cols: - | -
+note #1,#2 = Freight Service only.
+= STATIONS.
+. | 0 Oceanside {table 6,61} | .
+. | 10.2 Vista | .
+. | 13.4 Buena | .
+. | 17.2 San Marcos | .
+. | 22.1 Escondido | .
+
+[table 60] Reedley and Piedra
+at: 0.11 0.54 0.52 0.62
+date: 1948-02-29
+cols: - | -
+note #1,#2 = Freight train service generally daily, except Sunday, between Reedley and Piedra. Will carry passengers. See agent at Reedley for information.
+kind #1,#2 = Mixed
+. | 0 lv Reedley {table 65} {+ ♁} ar | .
+. | 5.9 Wahtoke | .
+. | 9.3 Minkler | .
+. | 11.3 Oakhurst | .
+. | 16.9 arr Piedra lve | .
+
+[table 61] Oceanside and Fallbrook
+at: 0.11 0.62 0.52 0.70
+cols: - | -
+note #1,#2 = Freight Service only.
+= STATIONS.
+. | 0 Oceanside {table 6,59} | .
+. | 9.0 Chappo | .
+. | 11.4 Jofegan | .
+. | 18.1 De Luz | .
+. | 19.9 Fallbrook | .
+
+[table 62] San Bernardino, Redlands and Highland
+at: 0.11 0.69 0.39 0.85
+date: 1948-03-21
+clock: Pacific
+cols: -
+= Taxi service is provided between San Bernardino and Redlands or vice versa for interstate passengers.
+= LVE.] (Pac. time.) [ARR.
+. | 0 San Bernardino {table 4,64,66} {+ ♁}
+. | 9.0 Redlands {+ ♁}
+. | 12.2 Mentone
+. | 16.3 East Highlands {♁}
+. | 18.8 Highland {+ ♁}
+. | 19.8 Patton
+. | 21.6 Del Rosa {♁}
+. | 27.4 San Bernardino {+ ♁}
+= ARRIVE] [LEAVE
+
+[table 63] Corona and Elsinore
+at: 0.11 0.85 0.39 0.91
+date: 1948-02-29
+clock: Pacific
+cols: 508 | 509
+kind 508,509 = Mixed
+Mixed. | ^ (Pacific time.) | Mixed.
+†1030{AM} | 0 lve Corona {table 64} {+ ♁} arr | 240p{PM}
+1125{»} | 17.8 Alberhill {♁} | 110p{»}
+1150{AM} | 23.4 arr Elsinore {♁} lve | †1230p{PM}
+
+[table 64] San Bernardino and Los Angeles
+at: 0.53 0.13 0.95 0.40
+date: 1948-03-21
+clock: Pacific
+cols: 23 55 51 | 24 54
+name 23 = The Grand Canyon.
+name 24 = The Grand Canyon.
+note 23,55,51,24,54 = Taxi service provided between Riverside and San Bernardino for interstate travel.
+= (Pacific time.)
+AM PM AM | ^ LEAVE] {rail-auto} [ARRIVE | PM PM
+*845 *140p *700 | 0 San Bernardino {table 4,62,66} {+ ♁} | 325p 750p
+- 152p 710 | 3.5 Colton {table 66} {+ ♁} | - 740p
+- 158p 716 | 7.3 Highgrove {table 66} {♁} | - 730p
+905 210p 725 | 10.4 Riverside {+ ♁ rail-auto} | 300p 722p
+- 215p 732 | 14.6 Casa Blanca {♁} | - f711p
+- 220p 736 | 17.0 Arlington {+ ♁} | - f706p
+f923 235p 748 | 24.7 Corona (Norco) {table 63} {+ ♁} | f235p 652p
+- 302p 810 | 41.3 Atwood | - 624p
+---
+. . . | 43.7 Olive | . .
+. . . | 47.2 Orange {table 6} {+ ♁} | . .
+. . . | 52.1 Anaheim {table 6} {+ ♁} | . .
+---
+- 306p 815 | 43.6 Placentia {+ ♁} | - 618p
+f951 312p 827 | 46.6 Fullerton {table 6} {+ ♁} | 205p 613p
+1040 410p 920 | 72.2 Los Angeles {+ ♁ rail-auto} | *130p *530p
+AM PM AM | ^ ARRIVE] [LEAVE | PM PM
+
+[table 64a] Fullerton and Long Beach
+at: 0.53 0.40 0.93 0.45
+date: 1948-02-29
+clock: Pacific
+cols: 23 | 24
+kind 23,24 = Bus
+= Motor Coach Connections. (Daily Service.) Via Santa Fe Trailways Bus Service.
+= Connection with Train.
+f951{AM} | arr Fullerton (Pac. time.) lve | 205p{PM}
+1000{AM} | lve Fullerton arr | 135p{PM}
+1105{AM} | arr Long Beach lve | 1230p{PM}
+
+[table 65] Corcoran and Fresno (via Visalia)
+at: 0.53 0.45 0.93 0.55
+date: 1948-02-29
+clock: Pacific
+cols: 15 25 | 30 26
+kind 25,30,15,26 = Motor (▲)
+. ▲ | ^ (Pacific time.) | ▲ .
+. PM | ^ LEAVE] [ARRIVE | AM .
+. *100p | 0 Corcoran {table 5} {+ ♁} | 845 .
+. f106p | 4.1 Waukena | f835 .
+. 125p | 14.7 Tulare {+ ♁} | 814 .
+. 145p | 24.8 Visalia {+ ♁} | 752 .
+. f155p | 31.4 Peral | f739 .
+. f201p | 35.8 Calgro {♁} | f732 .
+. 205p | 38.1 Cutler {table 69} {♁} | 722 .
+. f210p | 41.3 Sultana | f717 .
+. f216p | 44.8 Dinuba {+ ♁} | 710 .
+. 223p | 48.5 Reedley {table 60} {+ ♁} | 703 .
+. f230p | 50.7 Lacjac | f655 .
+. 235p | 53.1 Parlier {♁} | 651 .
+▲ 245p | 58.2 Del Rey {♁} | 641 ▲
+AM f252p | 64.1 Lone Star {♁} | f632 PM
+*540 302p | 68.6 Calwa {table 5} | 625 327p
+550 310p | 71.5 Fresno {table 5} {+ ♁} | *615 *320p
+AM PM | ^ ARRIVE LEAVE | AM PM
+
+[table 66] San Bernardino and San Jacinto
+at: 0.53 0.55 0.93 0.69
+date: 1948-02-29
+clock: Pacific
+cols: 505 | 506
+kind 505,506 = Mixed
+Mixed. | ^ LVE.] (Pacific time.) [ARR. | Mixed.
+†905{AM} | 0 San Bernardino {table 4,62,64} {+ ♁} | 430p{PM}
+f916{AM} | 3.5 Colton {table 64} {+ ♁} | f415p{PM}
+925{AM} | 7.3 Highgrove {table 64} {♁} | 405p{PM}
+f947{»} | 14.3 Box Springs | f325p{»}
+f952{»} | 16.6 March Field {+} | f316p{»}
+f954{»} | 17.7 Alessandro | f312p{»}
+f1000{»} | 20.6 Val Verde | f305p{»}
+1015{»} | 25.3 Perris {+ ♁} | 255p{»}
+f1027{»} | 29.2 Ethanac | f243p{»}
+f1034{»} | 31.5 Menifee | f235p{»}
+f1046{»} | 35.4 Winchester | f223p{»}
+f1059{»} | 39.8 Egan | f210p{»}
+♮1130{»} | 42.5 Hemet {+ ♁} | ♯200p{»}
+1140{AM} | 44.8 arr San Jacinto {+ ♁} lve | †1201p{PM}
+
+[table 67] Laton and Lanare
+at: 0.39 0.69 0.66 0.73
+cols: -
+note #1 = Service temporarily discontinued
+= STATIONS.
+. | 0 Laton {table 5}
+. | 17.4 Lanare
+
+[table 68] Sunset Railway
+at: 0.39 0.73 0.66 0.83
+cols: -
+= STATIONS.
+. | 0 Bakersfield
+. | 9.7 lve Gosford arr
+. | 12.7 Bannister
+. | 19.2 Conner
+. | 23.9 Millux
+. | 37.1 Pentland
+. | 39.3 Kerto
+. | 45.8 arr Taft lve
+
+[table 69] Cutler and Bakersfield
+at: 0.39 0.83 0.66 0.92
+cols: -
+note #1 = Freight Service only.
+= STATIONS.
+. | 0 Cutler {table 65}
+. | 4.8 Seville
+. | 12.2 Hillmaid
+. | 20.2 Exeter
+. | 27.7 Lindsay
+. | 39.2 Porterville
+. | 97.0 Bakersfield {table 5}
+
+[table 71] Pasadena and Long Beach
+at: 0.66 0.69 0.95 0.81
+date: 1948-02-29
+clock: Pacific
+reads: down
+cols: | 20 22 4 18 2
+kind 20,22,4,18,2 = Bus
+= Motor Coach Connections. (Daily Service.) Via Santa Fe Trailways Bus Service.
+= Connection to Train.
+| ^ (Pacific time.) | AM AM PM PM PM
+| lv Long Beach | 1125 1125 545p 640p 640p
+| ar Pasadena | 1240p 1240p 700p 755p 755p
+| lv Pasadena | 100p 158p 730p 828p 843p
+| ^ | PM PM PM PM PM
+
+[table 71] Pasadena and Long Beach (from train)
+at: 0.66 0.81 0.95 0.89
+date: 1948-02-29
+clock: Pacific
+reads: down
+cols: | 1 21 3 19 17
+kind 1,21,3,19,17 = Bus
+= Connection from Train.
+| ^ (Pacific time.) | AM AM AM AM AM
+| ar Pasadena | 640 657 713 755 812
+| lv Pasadena | 720 720 720 820 820
+| ar Long Beach | 835 835 835 935 935
+| ^ | AM AM AM AM AM

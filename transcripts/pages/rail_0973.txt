@@ -1,0 +1,298 @@
+format: 2
+page: rail_0973
+printed: 963
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+§ = Sunday only.
+a = Monday, Wednesday and Friday.
+b = Tuesday, Thursday and Saturday.
+f = Flag stop.
+o = Wednesday and Saturday.
+Ψ = Will be operated only when there are passengers arriving or departing Lamy on connecting trains.
+▲ = Motor.
+⊙ = Mixed train.
++ = Coupon stations
+♁ = Telegraph stations.
+
+[note] The explanation of signs is printed sideways at the right edge, beside tables 45 and 46.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 40] Dodge City and Boise City
+at: 0.11 0.13 0.35 0.27
+date: 1948-02-29
+clock: Central
+cols: 73 | 74
+kind 73,74 = Mixed (⊙ at the number)
+AM | ^ LEAVE] [ARRIVE | PM
+*1000 | 0 Dodge City {table 2,3} (C.T.) {+ ♁} | 315p
+1110 | 26.5 Montezuma {♁} | 135p
+1220p | 49.8 Sublette {♁} | 1220p
+1240p | 58.2 Satanta {table 41} {+ ♁} | 1201p
+205p | 87.0 Hugoton {♁} | 1015
+250p | 103.0 Rolla | 927
+345p | 119.9 Elkhart {♁} | 850
+f417p | 132.3 Sturgis | f815
+450p | 143.8 Keyes {♁} | 750
+600p | 159.5 Boise City {table 96} {♁} | *715
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 41] Satanta and Pritchett
+at: 0.11 0.27 0.35 0.41
+date: 1948-02-29
+clock: Central
+cols: 85 | 86
+kind 85,86 = Mixed (⊙ at the number)
+PM | ^ LEAVE] [ARRIVE | PM
+a1240p | 0 Satanta {table 40} (C.T.) {+ ♁} | 1201p
+205p | 23.9 Ulysses {+ ♁} | 1005
+f245p | 35.1 Bigbow | f930
+325p | 45.7 Johnson {+ ♁} | 905
+352p | 53.5 Manter {+ ♁} | 845
+f450p | 69.0 Bartlett | f805
+520p | 77.0 Walsh {♁} | 745
+f555p | 86.5 Vilas | f710
+630p | 95.9 Springfield {table 96} {♁} | 645
+745p | 109.6 Pritchett {♁} | b600
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 42] Holly and La Junta
+at: 0.11 0.41 0.35 0.74
+date: 1948-02-29
+clock: Mountain
+cols: 85 | 86
+kind 85,86 = Mixed (⊙ at the number)
+AM | ^ (Mountain time.) | PM
+b640 | 0 lve Holly {table 3} {+ ♁} arr | 205p
+f654 | 6.2 lve {ditto} Millwood arr {ditto} | f145p
+659 | 8.1 lve {ditto} Hartman {♁} arr {ditto} | 138p
+f706 | 11.1 lve {ditto} Warwick arr {ditto} | f127p
+713 | 13.3 lve {ditto} Bristol {♁} arr {ditto} | 122p
+f721 | 17.4 lve {ditto} Parrish arr {ditto} | f113p
+f728 | 20.1 lve {ditto} Goodale arr {ditto} | f107p
+f739 | 25.4 lve {ditto} Karl arr {ditto} | f1256p
+f742 | 27.0 lve {ditto} Channing arr {ditto} | f1253p
+750 | 30.6 arr Wilson Junc. lve | 1245p
+1000 | 30.6 lv Wilson Junc. {table 43} ar | 1140
+f1010 | 33.7 lv {ditto} Sugar ar {ditto} | f1130
+1018 | 36.4 lv {ditto} Wiley {♁} ar {ditto} | 1120
+f1028 | 39.8 lv {ditto} Keesee ar {ditto} | f1110
+1040 | 43.7 lv {ditto} McClave {♁} ar {ditto} | 1058
+f1055 | 48.1 lv {ditto} Lubers ar {ditto} | f1045
+1100 | 50.2 lv {ditto} Hasty ar {ditto} | 1040
+f1112 | 54.2 lv {ditto} Beethurst ar {ditto} | f1030
+f1120 | 58.0 lv {ditto} Kreybill ar {ditto} | f1020
+1130 | 61.4 lv {ditto} Fort Lyon {♁} ar {ditto} | 1010
+f1136 | 63.4 lv {ditto} Melina ar {ditto} | f1004
+1140 | 64.5 arr Waveland lve | 1000
+---
+1150 | 67.4 ar Las Animas {table 3,96} {+ ♁} lv | 950
+1215p | 67.4 lve Las Animas arr | 935
+---
+1225p | 64.5 lve Waveland arr | 925
+f1237p | 68.8 lve {ditto} Cornelia arr {ditto} | f915
+f1248p | 72.4 lve {ditto} Marlman arr {ditto} | f907
+f108p | 79.8 lve {ditto} Castiel arr {ditto} | f850
+115p | 82.3 lve {ditto} Cheraw {♁} arr {ditto} | 843
+f120p | 84.1 lve {ditto} Orr arr {ditto} | f838
+f127p | 86.4 lve {ditto} Randall arr {ditto} | f834
+f132p | 87.9 lve {ditto} Shelton arr {ditto} | f830
+f135p | 89.1 lve {ditto} Hays arr {ditto} | f827
+150p | 93.5 lve {ditto} Swink {table 9} {♁} arr {ditto} | 815
+205p | 98.4 La Junta {table 3,9,96} {+ ♁} | a805
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 43] Wilson Junction and Lamar
+at: 0.11 0.74 0.39 0.86
+date: 1948-02-29
+clock: Mountain
+cols: 83 89 | 82 90
+kind 83,89,82,90 = Mixed (⊙ at the number)
+AM AM | ^ LVE.] (M.T.) [ARR. | AM PM
+a1140 b800 | 0 Wilson Junction {table 42} | 930 1245p
+f1143 f803 | 1.0 Culp | f927 f1242p
+f1148 f807 | 2.3 Markham | f923 f1238p
+1155 815 | 4.9 Lamar {table 3} {+ ♁} | b915 a1230p
+AM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 44] Moriarty and Willard
+at: 0.11 0.86 0.39 0.96
+date: 1948-02-29
+clock: Mountain
+cols: 40 | 39
+kind 40,39 = Mixed
+Mixed | ^ (Mountain time.) | Mixed
+o1040{AM} | 0 lve Moriarty arr | 1015{AM}
+1201p{PM} | 16.0 Estancia | 910{»}
+1230p{PM} | 27.8 arr Willard {table 7} {+} lve | o840{AM}
+
+[table 45] Arkansas City and South Shawnee
+at: 0.35 0.13 0.81 0.36
+date: 1948-04-04
+clock: Central
+cols: 55 79 305 51 | 306 52 80 56
+kind 55,56 = Motor (▲ at the number)
+kind 51,52 = Motor
+note 305,306 = Motor. (printed sideways in rows Kendrick to Payson; the times of this column are below (305) and below (306) it)
+▲ . . Motor. | ^ LEAVE] (Cent. time.) [ARRIVE | . Motor. . ▲
+§525 . . †700{AM} | 0 Arkansas City {table 72} {+ ♁} | . 300p{PM} . 340p
+545 . . 720{»} | 12.4 lve Newkirk {table 72} {+ ♁} arr | . 235p{»} . 315p
+605 . . 738{»} | 23.1 lve {ditto} Uncas {♁} lve | . 219p{»} . f254p
+615 . . 747{»} | 28.9 lve {ditto} Kaw {♁} lve {ditto} | . 209p{»} . 244p
+628 . . 803{»} | 37.2 lve {ditto} Burbank {♁} lve {ditto} | . 155p{»} . 228p
+645 . . 825{»} | 49.1 lve {ditto} Fairfax {+ ♁} lve {ditto} | . 138p{»} . 206p
+655 . . 836{»} | 54.6 lve {ditto} Ralston {table 39} {+ ♁} lve {ditto} | . 130p{»} . 155p
+707 . . 851{»} | 63.8 lve {ditto} Skedee {♁} lve {ditto} | . - . 137p
+720 . . 911{»} | 72.2 lve {ditto} Pawnee {+ ♁} lve {ditto} | . 1240p{»} . 120p
+741 . . 933{»} | 83.5 lve {ditto} Glencoe {♁} lve {ditto} | . 1220p{PM} . 100p
+810 Mix . 957{»} | 95.5 lve {ditto} Stillwater {+ ♁} lve {ditto} | . 1155{AM} Mix 1237p
+f820 AM . f1013{»} | 103.5 lve {ditto} Mehan lve {ditto} | . f1135{»} PM f1220p
+825 ¶145 . 1019{»} | 106.0 lve {ditto} Ripley {table 50} {♁} lve {ditto} | . 1128{»} 730p 1215p
+845 215 . 1043{»} | 116.6 lve {ditto} Cushing {table 50,51} {+ ♁} lve {ditto} | . 1105{»} †700p 1152
+855 AM . 1054{»} | 123.6 lve {ditto} Avery lve {ditto} | . - PM 1140
+905 . . 1107{»} | 131.0 lve {ditto} Kendrick lve {ditto} | . 1045{»} . 1127
+915 . . 1117{»} | 136.6 lve {ditto} Davenport {♁} lve {ditto} | . 1035{»} . 1117
+925 . . 1130{»} | 143.9 lve {ditto} Sparks {♁} lve {ditto} | . 1023{»} . 1105
+932 . . 1138{»} | 148.8 lve {ditto} Payson lve {ditto} | . f1015{»} . f1057
+939 . PM 1146{AM} | 153.6 lve {ditto} Meeker {♁} lve {ditto} | AM 1008{»} . 1049
+1000 . †1220p 1210p{PM} | 166.2 lve {ditto} Shawnee {table 77} {+ ♁} lve {ditto} | 910 †945{AM} . §1030
+AM . 1225p . | 167.9 South Shawnee {♁} | †902 . . AM
+. . PM . | ^ ARRIVE] [LEAVE | AM . . .
+
+[table 46] Guthrie and Kiowa
+at: 0.35 0.36 0.95 0.50
+date: 1948-04-04
+clock: Central
+cols: 54 | 53
+kind 54,53 = Motor (▲ under the number)
+▲ | ^ LEAVE] (Cent. time.) [ARRIVE | ▲
+*835{AM} | 0 Guthrie {table 50,72} {+ ♁} | 420p{PM}
+900{»} | 13.9 Crescent {♁} | 355p{»}
+909{»} | 21.5 Lovell {♁} | 345p{»}
+920{»} | 28.3 Marshall {♁} | 335p{»}
+933{»} | 36.3 Douglas {♁} | 320p{»}
+945{»} | 43.9 Fairmont {♁} | 305p{»}
+1010{»} | 55.4 Enid {+ ♁} | 245p{»}
+1035{»} | 68.8 Hillsdale {♁} | 218p{»}
+1045{»} | 76.7 Nash {♁} | 205p{»}
+1057{»} | 84.8 Jet {♁} | 150p{»}
+1115{»} | 97.0 Cherokee {table 91} {+ ♁} | 135p{»}
+1130{»} | 107.8 Burlington {♁} | 120p{»}
+1145{AM} | 116.9 arr Kiowa {table 7,91} {+ ♁} lve | *105p{PM}
+
+[table 47] Lamy and Santa Fe
+at: 0.35 0.50 0.95 0.56
+date: 1948-02-29
+clock: Mountain
+cols: - - - - - 93 | - - 94 - - -
+kind #1,#2,#3,#4,#5,#7,#8,#10,#11,#12 = Bus
+kind 93,94 = Mixed
+PM Ψ Ψ Ψ AM Mix. | ^ LEAVE] (M.T.) [ARRIVE | AM Ψ Mix. Ψ Ψ PM
+*805p 155p 115p 1010 *900 †610 | 0 Lamy {table 3} {♁} | 830 945 1130 1245p 135p 745p
+850p 240p 200p 1055 945 710 | 18.1 Santa Fe {table 3} {+ ♁} | *745 900 †1030 1201p 1250p *700p
+PM PM PM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM PM
+
+[table 48] Socorro and Magdalena
+at: 0.35 0.56 0.64 0.62
+date: 1948-02-29
+clock: Mountain
+cols: 43 | 44
+kind 43,44 = Mixed (⊙ at the number)
+†845{AM} | 0 lv Socorro {table 10} (M.T.) {+ ♁} ar | 1145{AM}
+f935{»} | 15.9 Water Canyon | f1100{»}
+1000{AM} | 26.8 arr Magdalena {♁} lve | †1030{AM}
+
+[table 49] Rincon, Deming and Silver City
+at: 0.35 0.62 0.64 0.74
+date: 1948-02-29
+clock: Mountain
+cols: 47 | 48
+kind 47,48 = Mixed (⊙ at the number)
+*530{AM} | 0 lve Rincon {table 10} (M.T.) {♁} arr | 1040p{PM}
+550{»} | 5.2 lve {ditto} Hatch arr {ditto} | 1020p{»}
+f610{»} | 14.3 lve {ditto} Hockett arr {ditto} | f1000p{»}
+f632{»} | 25.3 lve {ditto} Nutt {♁} arr {ditto} | f938p{»}
+f659{»} | 38.6 lve {ditto} Florida arr {ditto} | f910p{»}
+740{»} | 53.3 arr Deming {+ ♁} lve | 840p{»}
+810{»} | 53.3 lve Deming arr | 815p{»}
+f825{»} | 57.3 lve {ditto} Peruhill arr {ditto} | f759p{»}
+f855{»} | 70.9 lve {ditto} Spalding arr {ditto} | f727p{»}
+910{»} | 77.7 lve {ditto} Faywood arr {ditto} | f715p{»}
+945{»} | 84.5 lve {ditto} Whitewater {table 53} {♁} arr {ditto} | 700p{»}
+f955{»} | 90.6 lve {ditto} San Vincente arr {ditto} | f630p{»}
+1105{AM} | 100.7 arr Silver City {+ ♁} lve | *600p{PM}
+
+[table 50] Cushing and Guthrie
+at: 0.65 0.56 0.95 0.69
+date: 1948-04-04
+clock: Central
+cols: 80-87 | 88-79
+kind 80-87,88-79 = Mixed (⊙ at the number)
+. | ^ (Central time.) | .
+†700p{PM} | 0 lve Cushing {table 45,51} {+ ♁} arr | 215{AM}
+f720p{»} | 6.4 Amabel | f155{»}
+740p{»} | 10.6 Ripley {table 45} {♁} | 145{»}
+815p{»} | 20.6 Perkins {+ ♁} | 100{»}
+f835p{»} | 27.0 Goodnight | f1240{»}
+855p{»} | 32.3 Coyle {♁} | 1220{»}
+f910p{»} | 37.1 Pleasant Valley | f1201{AM}
+1000p{PM} | 50.5 arr Guthrie {table 46,72} {+} lve | †1115p{PM}
+
+[table 51] Drumright and Cushing
+at: 0.65 0.69 0.95 0.74
+date: 1948-04-04
+clock: Central
+cols: 60 | 59
+kind 60,59 = Mixed
+Mixed. | ^ (Central time.) | Mixed.
+†145p{PM} | 0 lve Drumright arr | 820{AM}
+250p{PM} | 13.6 arr Cushing {table 45,50} {+ ♁} lve | †730{AM}
+
+[table 52] Wellington, Tonkawa and Ponca City
+at: 0.39 0.74 0.95 0.84
+date: 1948-02-29
+clock: Central
+cols: - - - | - - -
+kind #1,#2,#3,#4,#5,#6 = Bus
+. . AM | ^ LVE.] (Central time.) [ARR. | . . AM
+. . *645 | 0 Wellington {table 7} {+ ♁} | . . 1250
+. . 735 | 15.2 South Haven {table 27} {+ ♁} | . . 1209
+. . 742 | 18.5 Hunnewell {♁} | . . 1158p
+PM PM 814 | 25.8 Braman {♁} | PM PM 1135p
+*415p *145p 825 | 35.2 Blackwell {table 30} {+ ♁} | 130p 415p 1115p
+520p 215p 940 | 43.7 Tonkawa {+ ♁} | 110p 355p 1050p
+545p 250p 1005 | Ponca City {table 30,72} {+} | *1215p *305p *600p
+PM PM AM | ^ ARRIVE] [LEAVE | PM PM PM
+
+[table 53] Whitewater and Santa Rita
+at: 0.39 0.85 0.66 0.96
+date: 1948-02-29
+clock: Mountain
+cols: 55 51 | 50 52
+kind 55,51,50,52 = Mixed (⊙ at the number)
+PM AM | ^ LVE.] (Mount. time.) [ARR. | AM PM
+†335p †1005 | 0 Whitewater {table 49} {♁} | 930 315p
+405p 1115 | 8.3 Hurley {♁} | †905 250p
+PM 1140 | 12.9 Bayard {♁} | AM 155p
+. . | (Fort Bayard.) | . .
+. 1151 | 14.4 arr Hanover Jn {table 54} lve | . 150p
+. 1151 | 14.4 lve Hanover Jn arr | . 1245p
+. f1155 | 14.7 Cobre | . f1240p
+. 1205p | 16.7 arr Santa Rita lve | . †1230p
+
+[table 54] Hanover Junction and Fierro
+at: 0.67 0.85 0.95 0.92
+date: 1948-02-29
+clock: Mountain
+cols: 53 | 54
+kind 53,54 = Mixed (⊙ at the number)
+PM | ^ (Mountain time.) | PM
+†1245p | 0 lve Hanover Junction {table 53} arr | 150p
+100p | 3.3 lve {ditto} Hanover arr {ditto} | 135p
+115p | 5.8 Fierro {♁} | †120p
+PM | ^ ARRIVE] [LEAVE | PM

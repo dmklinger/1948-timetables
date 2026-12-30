@@ -1,0 +1,314 @@
+format: 2
+page: rail_0976
+printed: 966
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily
+† = daily, except Sunday
+a = Monday, Wednesday and Friday
+c = Tuesday, Thursday and Saturday
+d = Monday, Wednesday and Saturday
+e = Sunday, Tuesday and Thursday
+f = flag stop
+z = arrives 7 30 a.m.
+Ψ = Mixed train.
+♯ = Motor.
+‖ = Meal stop (not Fred Harvey service).
+⊙ = Telephone stations
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations.
+
+[note] Central time.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 77] Shawnee and Lindsay
+at: 0.11 0.14 0.45 0.36
+date: 1948-04-04
+clock: Central
+cols: 85 301 305 | 306 302 86
+kind 305,306 = Motor (♯ at the number)
+kind 85,301,302,86 = Mixed
+. . PM | ^ LEAVE] (Cent. time.) [ARRIVE | AM . .
+. . †1220p | 0 Shawnee {table 45} {+ ♁} | 910 . .
+Mix . f1232p | 4.4 Tecumseh {♁} | f856 . Mix
+PM . 121p | 30.3 Wanette {♁} | 805 . PM
+†830p Mix. 135p | 37.3 Byars {table 78} {♁} | 754 Mix. 320p
+905p PM 208p | 52.3 arr Pauls Valley {table 78} {+} lve | 720 PM †250p
+PM a1240p 212p | 52.3 lve Pauls Valley {♁} arr | 715 145p PM
+. 130p 240p | 64.9 Maysville | 647 1255p .
+. 225p 310p | 76.2 Lindsay {♁} | †620 c1215p .
+. PM PM | ^ ARRIVE] [LEAVE | AM PM .
+
+[table 78] Ada and Pauls Valley
+at: 0.11 0.37 0.45 0.49
+date: 1948-04-04
+clock: Central
+cols: 86-85 | 86-85@2
+kind 86-85,86-85@2 = Mixed
+Mixed. | ^ LVE.] (Cent. time.) [ARR. | Mixed.
+†640p{PM} | 0 Ada | 510p{PM}
+f730p{»} | 12.6 Vanoss {♁} | f419p{»}
+753p{»} | 19.3 Stratford {♁} | 356p{»}
+825p{»} | 27.9 arr Byars {table 77} lve | 325p{»}
+830p{»} | 27.9 lve Byars {♁} arr | 320p{»}
+905p{PM} | 42.9 ar Pauls Valley {table 77} {+ ♁} lv | †250p{PM}
+
+[table 79] Sealy and Matagorda
+at: 0.11 0.50 0.45 0.72
+date: 1948-04-04
+clock: Central
+cols: 115 | 116
+kind 115,116 = Mixed (Ψ at the AM and PM marks)
+ΨAM | ^ LEAVE] (C.T.) [ARRIVE | ΨPM
+†645 | 0 Sealy {+ ♁} | 200p
+f707 | 10.1 Beard | f135p
+z940 | 18.3 Eagle Lake {+ ♁} | 105p
+f1002 | 23.8 Matthews | f1235p
+f1010 | 26.1 McDow | f1225p
+f1020 | 29.1 Bonus | f1215p
+f1025 | 30.3 Nedra | f1210p
+f1035 | 33.5 Egypt | f1201p
+f1048 | 38.1 Glen Flora {♁} | f1148
+1105 | 44.3 arr Wharton {+ ♁} lve | 1120
+1125 | 44.3 lve Wharton arr | 1030
+f1150 | 52.6 Lane City {♁} | f955
+f1159 | 56.3 Cane Junction | f940
+f1205p | 57.6 Magnet | f935
+- | 61.6 McCroskey | -
+1255p | 69.7 arr Bay City {+ ♁} lve | 900
+150p | 69.7 lve Bay City arr | 815
+f225p | 80.7 Wadsworth | f740
+f250p | 86.0 Gulf Hill | f715
+330p | 91.1 Matagorda {♁} | †700
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 80] Somerville and Beaumont
+at: 0.11 0.72 0.45 0.94
+date: 1948-04-04
+clock: Central
+cols: 205 | 206
+kind 205,206 = Motor (♯ at the number)
+AM | ^ LEAVE] (Central time.) [ARRIVE | PM
+*520 | 0 Somerville {+ ♁} | 1100p
+541 | 12.0 Clay {♁} | 1030p
+f552 | 18.4 Allenfarm {♁} | f1017p
+f600 | 22.7 Herrington | f1009p
+614 | 28.3 Navasota {+ ♁} | 958p
+f634 | 37.8 Yarboro | f937p
+f639 | 40.6 Stoneham | f932p
+645 | 43.6 Plantersville {♁} | 926p
+f656 | 49.1 Bobville {♁} | f915p
+659 | 50.1 Dobbin | 912p
+714 | 55.7 Montgomery {+ ♁} | 857p
+f728 | 62.5 Keenan {♁} | f839p
+f734 | 65.4 Honea | f834p
+755 | 74.1 Conroe {+ ♁} | 817p
+f759 | 76.6 Beach | f809p
+f803 | 79.0 Youens | f804p
+f806 | 81.1 Waukegan {♁} | f800p
+f812 | 85.0 Timber | f753p
+f815 | 87.0 Security | f749p
+824 | 91.6 Fostoria {♁} | 741p
+835 | 96.9 Cleveland {+ ♁} | 730p
+f847 | 104.2 Hightower | f717p
+f852 | 107.4 Rayburn {♁} | f711p
+902 | 113.0 Romayor | 701p
+f908 | 116.0 Milvid {♁} | f655p
+f911 | 117.9 Rye | f652p
+f914 | 119.7 Fuqua {♁} | f649p
+921 | 123.5 Votaw {♁} | 643p
+f931 | 130.1 Bragg {♁} | f631p
+f939 | 135.4 Lelavale | f624p
+943 | 137.5 Honey Island | 620p
+f947 | 140.2 Dies | f616p
+959 | 145.2 Kountze {+ ♁} | 607p
+- | 150.2 Fresenius | -
+1015 | 154.1 arr Silsbee {+ ♁} lve | *550p
+1105 | 175.1 Beaumont {+ ♁} | *500p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 81] Brownwood and Menard
+at: 0.45 0.14 0.69 0.32
+date: 1948-04-04
+clock: Central
+cols: 81 | 82
+kind 81,82 = Motor (♯ at the number)
+AM | ^ LVE] (Cent. time.) [ARR. | PM
+*445 | 0 Brownwood {+} | 825p
+f504 | 7.5 Dalzell {△} | f801p
+519 | 14.2 Brookesmith | 747p
+533 | 20.3 Winchell | 733p
+543 | 24.8 Mercury {♁} | 722p
+f555 | 31.3 Placid | f707p
+612 | 38.9 Rochelle {♁} | 652p
+638 | 48.8 arr Brady {+ ♁} lve | 626p
+643 | 48.8 lve Brady arr | 621p
+705 | 59.3 Whiteland {♁} | 557p
+f725 | 66.9 Lightner {△} | f539p
+f743 | 73.9 Callan {△} | f524p
+f753 | 78.2 Scalp Creek {△} | f515p
+810 | 85.6 Menard {+ ♁} | *500p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 82] San Angelo and Sterling City
+at: 0.45 0.32 0.69 0.45
+date: 1948-04-04
+clock: Central
+cols: 83 | 84
+kind 83,84 = Mixed
+PM | ^ LEAVE] (Cent. time.) [ARRIVE | PM
+d530p | 0 San Angelo {+ ♁} | 400p
+f608p | 9.2 Pulliam | f311p
+f621p | 13.4 Turnerdale | f255p
+639p | 19.3 Carlsbad {+ ♁} | 235p
+659p | 25.9 Water Valley {♁} | 207p
+f728p | 35.4 Broome | f132p
+800p | 46.1 Sterling City {♁} | e100p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 83] Eagle Lake and Garwood
+at: 0.45 0.45 0.69 0.53
+date: 1948-04-04
+clock: Central
+cols: 109 | 110
+kind 109,110 = Mixed
+AM | ^ LEAVE] (Cent. time.) [ARRIVE | AM
+†735 | 0 Eagle Lake {+ ♁} | 930
+815 | 10.3 Eldridge | -
+830 | 12.2 Garwood | †840
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 84] Cleburne and Weatherford
+at: 0.45 0.53 0.69 0.60
+cols: -
+= STATIONS.
+. | 0 Cleburne
+. | 11.3 Godley
+. | 19.4 Cresson
+. | 39.8 Weatherford
+
+[table 85] Beaumont and Longview
+at: 0.45 0.60 0.69 0.86
+date: 1948-04-04
+clock: Central
+cols: 202 | 201
+kind 202,201 = Motor (♯ at the number)
+AM | ^ LEAVE] [ARRIVE | PM
+*935 | 0 Beaumont {+ ⊙} | 315p
+1025 | 21.0 Silsbee {+ ♁} | 231p
+f1034 | 26.9 Evadale | f218p
+1050 | 36.4 Buna {♁} | 203p
+1055 | 38.7 Bessmay {♁} | 158p
+1109 | 48.3 Call Junction {♁} | 142p
+‖1138 | 52.7 Kirbyville {+ ♁} | ‖134p
+f1155 | 62.7 Roganville | f1256p
+1218p | 73.9 Jasper {+ ♁} | 1237p
+f1243p | 87.7 Browndell {♁} | f1203p
+1249p | 90.9 Brookeland {♁} | 1155
+103p | 97.8 Pineland | 1143
+118p | 105.0 Bronson {♁} | 1131
+152p | 120.7 San Augustine {+ ♁} | 1101
+f205p | 127.3 Calgary | f1045
+232p | 140.1 Center {+ ♁} | 1017
+f245p | 146.9 Flat Fork | f1000
+258p | 151.9 Tenaha | 948
+f308p | 155.5 Saxet | f936
+320p | 162.0 Gary {⊙} | 925
+343p | 172.0 Carthage {+ ⊙} | 907
+400p | 181.7 Beckville {⊙} | 848
+412p | 188.1 Tatum | 837
+f420p | 191.8 Flanagan {⊙} | f830
+f427p | 195.6 Easton | f823
+f431p | 197.8 Tallys {⊙} | f819
+500p | 207.9 Longview {+ ⊙} | *800
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 86] Temple, Lometa and Eden
+at: 0.69 0.14 0.95 0.36
+date: 1948-04-04
+clock: Central
+cols: 73-53 | 54-74
+note 73-53 = ♯73-Ψ53 (motor No. 73, mixed No. 53)
+note 54-74 = Ψ54-♯74 (mixed No. 54, motor No. 74)
+AM | ^ LVE.] (C.T.) [ARR. | AM
+e410 | 0 Temple {+ ♁} | 130
+654 | 75.5 ar Lometa {+ ♁} lv | 1056p
+e900 | 0 lv Lometa ar | 640p
+- | 11.0 Chadwick | f607p
+1017 | 24.9 ar San Saba {+} lv | 522p
+1045 | 24.9 lv San Saba {♁} ar | 511p
+1110 | 32.8 Algerita | 445p
+1140 | 39.6 Richland Spgs. {♁} | 422p
+1201p | 46.1 Hall | 400p
+f1214p | 49.8 Sellman | f348p
+f1238p | 56.6 Satuit | f327p
+115p | 66.1 ar Brady {+ ♁} lv | 300p
+200p | 66.1 lv Brady ar | 148p
+f212p | 69.8 Niblock | f136p
+233p | 76.5 Whiteland {♁} | 115p
+254p | 82.1 Melvin | 1255p
+f320p | 90.2 Welview | f1224p
+345p | 98.0 Eden {♁} | a1201p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 87] Ardmore-Ringling
+at: 0.69 0.37 0.95 0.49
+date: 1948-04-04
+clock: Central
+cols: 311 | 310
+kind 311,310 = Mixed (Ψ at the number)
+AM | ^ LVE.] (C.T.) [ARR. | PM
+†800 | 0 Ardmore {+ ♁} | 1255p
+f834 | 10.2 Lone Grove | f1222p
+910 | 19.9 Wilson | 1146
+---
+947 | 30.7 arr Healdton lve | †1010
+---
+1050 | 41.8 Ringling | †1110
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 88] Kirbyville and Oakdale
+at: 0.69 0.51 0.95 0.64
+date: 1948-04-04
+clock: Central
+cols: 292 | 291
+kind 292,291 = Motor (♯ at the number)
+PM | ^ LVE.] (C.T.) [ARR. | AM
+*115p | 0 Kirbyville {+ ♁} | 1040
+f145p | 15.8 Bon Wier | f1009
+157p | 21.6 Merryville | 957
+f- | 36.2 Hite | f-
+236p | 39.7 De Ridder {+ ♁} | 915
+f250p | 45.0 Ikes | f900
+f318p | 58.4 Cravens {♁} | f832
+328p | 63.8 Pitkin | 820
+345p | 73.5 Elizabeth {♁} | 800
+400p | 82.3 Oakdale {+ ♁} | *740
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 89] Cane Junction-Thompsons
+at: 0.69 0.66 0.95 0.73
+cols: - | -
+note #1,#2 = Freight Service only.
+= STATIONS.
+. | 0 Cane Junction | .
+. | 6.6 Newgulf | .
+. | 33.9 Thompsons | .
+
+[table 90] High Island and Beaumont
+at: 0.69 0.74 0.95 0.86
+cols: - | -
+= STATIONS.
+. | 0 High Island | .
+. | 7.1 White's Ranch | .
+. | 10.6 Sea Breeze | .
+. | 15.5 Stowell | .
+. | 17.6 Winnie | .
+. | 22.9 Hamshire | .
+. | 28.8 Fannett | .
+. | 33.8 Cheek | .
+. | 42.9 Beaumont | .

@@ -1,0 +1,218 @@
+format: 2
+page: rail_0977
+printed: 967
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily
+a = stops to discharge passengers from points west of Coleman and to receive passengers for Houston and beyond
+b = Monday, Wednesday and Friday
+c = connection made at Fort Worth
+d = via Texas and Pacific R.R., connection made at Sweetwater
+e = Tuesday, Thursday and Sunday
+f = flag stop
+o = stops to discharge passengers from Houston and beyond and to receive passengers for points west of Coleman
+x = stops to discharge passengers from Temple and beyond and to receive passengers for Brownwood and beyond
+z = via Texas Motor Coaches.
+■ = Stops to receive passengers for Temple or beyond or discharge passengers from Brownwood and beyond.
+♯ = Meal stop (not Fred Harvey service).
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] The signs ■, ♯, +, ♁ and rail-auto are explained sideways at the left edge of table 91; the others under table 92.
+
+[table 91] Wichita and Presidio
+at: 0.11 0.14 0.52 0.955
+date: 1948-04-04
+clock: Central
+cols: 145 23-27 | 28-24 146
+. *1201p{PM} | 0 lve Chicago (C.T.) {+} arr | 330p{PM} .
+. 940p{PM} | 451.1 lve Kansas City {+} arr | 650{AM} .
+. 245{AM} | 663.4 arr Wichita {+} lve | *150{AM} .
+---
+. [45] | (Central time.) | [46] .
+. Motor. | ^ LEAVE] [ARRIVE | Motor. .
+. *540{AM} | 0 Wichita {table 7,23,28,29,72} {+ ♁} {elev 1315} | 1030p{PM} .
+. 600{»} | 16.6 Mulvane {table 7,23,72} {+ ♁} | 1000p{»} .
+. 640{»} | 38.1 Wellington {table 7,52} {+ ♁} | 925p{»} .
+. 653{»} | 46.2 Mayfield {♁} | 908p{»} .
+. 702{»} | 53.3 Milan {♁} | 857p{»} .
+. 716{»} | 58.4 Argonia | 847p{»} .
+. 725{»} | 65.7 Danville {♁} | 835p{»} .
+. 743{»} | 73.0 Harper {table 7,30} {+ ♁} {elev 1432} | 823p{»} .
+. 805{»} | 84.8 Attica {table 7,35} {+ ♁} | 759p{»} .
+. 815{»} | 91.4 Crisfield | 745p{»} .
+. 825{»} | 99.0 Hazelton {table 7} {+ ♁} | 730p{»} .
+. 840{»} | 106.1 Kiowa {table 7,46} {+} {elev 1331} | 715p{»} .
+. 911{»} | 126.0 Cherokee {table 46} {+ ♁} {elev 1199} | 635p{»} .
+. 925{»} | 131.8 Yewed {+ ♁} {elev 1270} | 625p{»} .
+. 941{»} | 140.2 Carmen {+ ♁} {elev 1358} | 607p{»} .
+. 950{»} | 145.0 Aline {+ ♁} {elev 1309} | 558p{»} .
+. 1003{»} | 152.3 West Cleo {elev 1204} | 544p{»} .
+. 1009{»} | 155.5 Orienta {♁} {elev 1264} | 538p{»} .
+. 1027{»} | 161.7 Fairview {+ ♁} {elev 1317} | 525p{»} .
+. 1051{»} | 173.3 Longdale {+ ♁} {elev 1675} | 500p{»} .
+. 1104{»} | 179.7 Canton {+ ♁} {elev 1610} | 448p{»} .
+. 1126{»} | 190.7 Oakwood {+ ♁} {elev 1854} | 428p{»} .
+. f1137{»} | 197.0 Nobscott {elev 1590} | f415p{»} .
+. 1153{AM} | 204.5 Thomas {+ ♁} {elev 1749} | 400p{»} .
+. 1213p{PM} | 213.7 Custer City {+ ♁} {elev 1800} | 342p{»} .
+. 1228p{»} | 220.9 Arapaho {+ ♁} {elev 1568} | 329p{»} .
+. 1250p{»} | 226.5 Clinton {+ ♁} {elev 1600} | 315p{»} .
+. f118p{»} | 237.5 Braithwaite {elev 1579} | f239p{»} .
+. 133p{»} | 245.6 Dill City {+ ♁} {elev 1850} | 226p{»} .
+. 151p{»} | 254.4 Sentinel {+ ♁} {elev 1611} | 213p{»} .
+. f202p{»} | 260.5 Cambridge {elev 1590} | f202p{»} .
+. 213p{»} | 266.6 Lone Wolf {+ ♁} {elev 1573} | 148p{»} .
+. 226p{»} | 274.0 Lugert {♁} {elev 1540} | 135p{»} .
+. 242p{»} | 283.2 Blair {+ ♁} {elev 1460} | 121p{»} .
+. 300p{»} | 293.0 arr Altus {+ ♁} {elev 1384} lve | 105p{»} .
+. 305p{»} | 293.0 lve Altus arr {elev 1384} | ♯1240p{»} .
+. 325p{PM} | 304.0 Elmer, Okla {♁} {elev 1271} | 1220p{PM} .
+= Okla.-Texas State Line (P.& S.F.)
+. 343p{PM} | 314.0 Odell, Tex {♁} {elev 1340} | 1204p{PM} .
+. 359p{»} | 323.2 Chillicothe {+ ♁} {elev 1387} | 1148{AM} .
+. 412p{»} | 330.0 Medicine Mound {elev 1489} | 1136{»} .
+. 429p{»} | 340.3 Margaret {elev 1370} | 1119{»} .
+. 443p{»} | 347.0 Crowell {+ ♁} {elev 1456} | 1108{»} .
+. 457p{»} | 354.8 Foard City {elev 1485} | 1055{»} .
+. 512p{»} | 364.1 Truscott {♁} {elev 1522} | 1039{»} .
+. 533p{»} | 376.8 Benjamin {+ ♁} {elev 1468} | 1018{»} .
+. 556p{»} | 388.8 Knox City {+ ♁} {elev 1530} | 1000{»} .
+. 601p{»} | 391.4 O'Brien {elev 1575} | 956{»} .
+. 609p{»} | 396.2 Rochester {+} {elev 1592} | 948{»} .
+. 624p{»} | 405.8 Rule {+ ♁} {elev 1687} | 933{»} .
+. 638p{»} | 414.1 Sagerton {+ ♁} {elev 1636} | 920{»} .
+. 715p{»} | 431.5 Hamlin {+ ♁} {elev 1720} | 850{»} .
+Motor. 731p{»} | 440.0 McCaulley {elev 1882} | 831{»} .
+. 739p{»} | 444.8 Sylvester {♁} {elev 1856} | 823{»} .
+. 752p{»} | 452.2 Longworth {elev 1963} | 810{»} .
+AM 820p{PM} | 465.8 arr Sweetwater {+ ♁} {elev 2138} lve | *745{AM} Motor.
+---
+*730 . | 465.8 lve Sweetwater arr {elev 2138} | . 815p{PM}
+f739 . | 471.1 Shaufler {elev 2175} | . f804p{»}
+800 . | 483.0 Maryneal {elev 2564} | . 746p{»}
+823 . | 496.7 Blackwell {♁} {elev 2100} | . 725p{»}
+f833 . | 503.2 Ft. Chadbourne {elev 1960} | . f711p{»}
+846 . | 511.0 Bronte {♁} {elev 1893} | . 700p{»}
+903 . | 521.2 Tennyson {elev 1872} | . 642p{»}
+914 . | 527.8 Wooland | . 631p{»}
+945 . | 543.1 arr San Angelo {+ ♁} {elev 1835} lve | . 600p{»}
+1000 . | 543.1 lve San Angelo arr {elev 1835} | . 545p{»}
+1032 . | 558.1 Tankersly {elev 2002} | . 515p{»}
+1052 . | 571.4 Mertzon {+ ♁} {elev 2184} | . 456p{»}
+f1132 . | 597.3 Barnhart {♁} {elev 2548} | . 413p{»}
+f1203p . | 616.3 Big Lake {+ ♁} {elev 2677} | . 343p{»}
+1219p . | 626.4 Best {♁} {elev 2744} | . 326p{»}
+f1223p . | 628.5 Rita Santa {♁} | . f321p{»}
+1229p . | 630.5 Texon {+ ♁} | . 318p{»}
+1255p . | 645.6 Rankin {+ ♁} {elev 2494} | . 256p{»}
+125p . | 664.3 McCamey {+ ♁} | . 225p{»}
+141p [129] | 675.3 Girvin {♁} {elev 2267} | [130] 205p{»}
+f152p Mixed. | 682.6 Owego {♁} {elev 2277} | Mixed. f152p{»}
+230p e530p{PM} | 707.4 Fort Stockton {+ ♁} {elev 2951} | 1100p{PM} *115p{PM}
+PM f559p{»} | 718.6 Belding {elev 3188} | f1034p{»} .
+. f625p{»} | 730.0 Chancellor {elev 3385} | f1007p{»} .
+. f655p{»} | 742.9 Hovey {elev 3530} | f937p{»} .
+. f735p{»} | 760.1 Titley {elev 4068} | f856p{»} .
+. 845p{»} | 770.0 arr Alpine {+ ♁} {elev 4469} lve | 835p{»} .
+. 845p{»} | 770.0 lve Alpine arr {elev 4469} | 750p{»} .
+. f925p{»} | 782.6 Paisano | f710p{»} .
+. f954p{PM} | 795.0 Tinaja | f640p{»} .
+. b1215{AM} | 852.4 arr Presidio lve | b430p{PM} .
+[note] Motor Car Trains operate between Wichita and Fort Stockton.
+
+[table 92] Amarillo, Clovis, Lubbock, Sweetwater, Brownwood, Temple and Galveston
+at: 0.53 0.14 0.95 0.89
+date: 1948-04-04
+clock: Central
+company: A. T. & S. F. Ry.—Panhandle and Santa Fe Railway
+cols: 93 98 | 97 96
+note 93 = No. 95 carries through 12 Sec. D.R. Pullman and Chair Car between Lubbock and Dallas.
+note 93 rows Brownwood to Fort Worth = For additional service Brownwood to Temple, see Table 76.
+note 96 = No. 94 carries through 12 Sec. D.R. Pullman and Chair Car between Dallas and Lubbock.
+note 96 rows Brownwood to Temple = For additional service Temple to Brownwood, see Table 76.
+= (Central time.)
+= LEAVE] [ARRIVE
+*1000{AM} . | 0 Amarillo {table 7,96} {+ ♁ rail-auto} | . 545p{PM}
+1020{»} . | 17.4 Canyon {table 7} {+ ♁} | . 525p{»}
+f1038{»} . | 29.1 Ogg | . f507p{»}
+1047{»} . | 35.4 Happy {+ ♁} | . 458p{»}
+f1055{»} . | 43.4 Kaffir | . f447p{»}
+1105{»} . | 50.3 Tulia {+ ♁} | . 438p{»}
+f1112{»} . | 54.8 Eunice | . f426p{»}
+1121{»} . | 62.3 Kress {+ ♁} | . 418p{»}
+f1129{»} . | 68.8 Finney | . f408p{»}
+1142{»} . | 74.6 Plainview {table 98} {+ ♁} | . 401p{»}
+f1150{»} . | 81.0 Furguson | . f345p{»}
+1159{AM} . | 87.9 Hale Center {+ ♁} | . 337p{»}
+f1206p{PM} . | 93.5 Underwood | . f327p{»}
+1220p{»} . | 104.0 Abernathy {+ ♁} | . 315p{»}
+f1227p{»} . | 110.3 Monroe | . f305p{»}
+1245p{PM} . | 121.6 ar Lubbock {table 99,100,102} {+ ♁} lv | . *245p{PM}
+---
+. *145{AM} | 0 lve Clovis {table 7,93} {+ ♁} arr | 230{AM} .
+. [91] | | [92] .
+. 157{AM} | 9.3 lve Farwell-Texico {+ ♁} lve | 218{AM} .
+. f205{»} | 18.9 Lariat | f205{»} .
+. 225{»} | 31.3 Muleshoe {+ ♁} | 145{»} .
+. 250{»} | 47.2 Sudan | 116{»} .
+. 301{»} | 54.6 Amherst | 104{»} .
+. 315{»} | 62.1 Littlefield {+} | 1251{»} .
+. 330{»} | 74.7 Anton {♁} | 1225{»} .
+. f338{»} | 79.0 Roundup {♁} | f1215{»} .
+. 350{»} | 87.2 Shallowater | 1201{AM} .
+. 410{AM} | 98.8 ar Lubbock {table 99,100,102} {+ ♁} lv | *1135p{PM} .
+---
+[95] [91] | | [92] [94]
+*915p{PM} *420{AM} | 0 lve Lubbock {rail-auto} arr | 1125p{PM} 730{AM}
+f928p{»} - | 10.0 Posey | - f714{»}
+935p{»} 440{»} | 15.3 arr Slaton {table 103} {+ ♁} lve | 1105p{»} 705{»}
+940p{»} 445{»} | 15.3 lve Slaton arr | 1100p{»} 700{»}
+951p{»} f455{»} | 22.7 Southland {♁} | - 650{»}
+1023p{»} 515{»} | 39.2 Post {+ ♁} | 1023p{»} 625{»}
+f1045p{»} - | 54.4 Justiceburg | - f605{»}
+- f557{»} | 72.2 Dermott | - f540{»}
+1120p{PM} 615{»} | 82.3 Snyder {+ ♁} | 932p{»} 527{»}
+- 631{»} | 94.0 Hermleigh | - 508{»}
+1215{AM} 715{AM} | 121.3 arr Sweetwater {table 91} {+ ♁} lve | *835p{PM} *430{AM}
+T.&P. [76] | (G. C. & S. F. Ry.) | [75] T.&P.
+d1245{AM} *725{AM} | 121.3 lve Sweetwater {+ ♁} arr | 825p{PM} d400{AM}
+. f756{»} | 145.8 Blair | f746p{»} .
+. 811{»} | 157.5 View {+} | 732p{»} .
+. 828{»} | 163.7 Buffalo Gap {♁} | 720p{»} .
+. 836{»} | 168.7 Tuscola {+ ♁} | 705p{»} .
+. 845{»} | 174.6 Lawn {♁} | 656p{»} .
+. f901{»} | 187.4 Novice {♁} | f638p{»} .
+. f908{»} | 193.0 Silver Valley | f630p{»} .
+. 930{»} | 205.8 Coleman {+ ♁} | 613p{»} .
+. 944{»} | 214.3 Santa Anna {table 76} {+ ♁} | 553p{»} .
+. 1001{»} | 226.1 Bangs {table 73,76} | 535p{»} .
+. 1020{AM} | 235.7 arr Brownwood {+ ♁} lve | *515p{PM} .
+---
+. [76] | | [75] .
+. *1030{AM} | 235.7 lv Brownwood {table 73,76,81} {+ ♁} ar | 505p{PM} .
+. - | 247.9 Zephyr {♁} | - .
+. - | 260.4 Mullen {♁} | - .
+. ■- | 270.7 Goldthwaite {+ ♁} | x- .
+. 1151{AM} | 292.4 Lometa {table 76,81} {+ ♁} | 345p{»} .
+. ■- | 311.4 Lampasas (Radio Jn.) {+ ♁} | x- .
+. - | 323.0 Kempner | - .
+. - | 331.9 Copperas Cove {♁} | - .
+. ■1259p{PM} | 342.6 Killeen {+ ♁} | x230p{»} .
+. - | 350.4 Nolanville | - .
+. a- | 359.7 Belton {+ ♁} | o- .
+. 140p{PM} | 367.9 arr Temple {table 72,76,86} {+ ♁} lve | *150p{PM} .
+---
+. . | 367.9 lve Temple arr | . .
+d615{AM} . | 496.1 arr Fort Worth {+ rail-auto} lve | . d*1040p{PM}
+d750{AM} . | 527.1 arr Dallas {+ rail-auto} lve | . d*915p{PM}
+---
+. [65-15] | | [16-66] .
+. *150p{PM} | 367.9 lve Temple arr | 130p{PM} .
+. 650p{PM} | 555.8 arr Houston {+} lve | 830{AM} .
+. 815p{PM} | 586.1 Galveston {+} | *645{AM} .
+= ARRIVE] [LEAVE

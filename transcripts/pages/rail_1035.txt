@@ -1,0 +1,228 @@
+format: 2
+page: rail_1035
+printed: 1025
+kind: timetable, equipment
+company: Burlington Lines
+text: The National Park Line
+text: Condensed Schedules and Equipment from and to St. Louis and Kansas City
+text: Everywhere West. Burlington Route
+
+[signs]
+h = Motor train
+j = on Sunday arrives Union Bus Depot, Peoria, 12 40 p.m. by Burlington bus
+n = on Sunday leaves 300 p.m., via Burlington bus from Union Bus Depot
+◆ = Service to and from Leavenworth is performed by bus
+⊙ = Connection
+▲ = Connection made via Owatonna with C. & N. W. Ry.
+♮ = Stops at Quincy (West Station) across river from Quincy. Connecting bus outbound leaves 4th and Maine Sts. at 6 10 a.m. and 9 35 p.m.; inbound arrives 6 25 a.m. and 9 45 p.m.
+‖ = Meals
+
+[table said] 4th and Maine Sts.-Quincy (West Station)
+from: note
+cols: - -
+kind #1,#2 = Bus
+610 935p | lv 4th and Maine Sts.
+
+[table said] Quincy (West Station)-4th and Maine Sts.
+from: note
+cols: - -
+kind #1,#2 = Bus
+625 945p | ar 4th and Maine Sts.
+
+[note] A C Regularly assigned cars Air-Conditioned.
+
+[table L] ST. LOUIS-KANSAS CITY-ST. JOSEPH-LINCOLN-BILLINGS
+at: 0.10 0.145 0.48 0.36
+clock: Central; Mountain at Alliance and west
+cols: 25-41 33-43 | 42-20 44-32
+= Detailed Schedules in Tables 7, 13, 20, 21 and 23. DAILY SERVICE.
+= Westbound-Read Down. Eastbound-Read Up.
+= AM and PM are printed beside each figure of the columns 25-41 and 42-20.
+. PM | ^ | . PM
+1215 1215p | lv. St. Louis (Cent. time.) {⊙} ar. | 736 155p
+. . | (Via Mexico.) | . .
+740 535p | arr. Kansas City {⊙} lve. | 1100p 830
+---
+1000 600p | 0 lve. Kansas City arr. | 1259p 720
+‖1214p 742p | 64 lve. St. Joseph arr. | 1130 500
+‖445p 1105p | 210 arr. Lincoln lve. | 720 1230
+630p 1140p | 210 lve. Lincoln arr. | 700 955p
+500 655 | 576 arr. Alliance (M. T.) lve. | 1000p ‖1100
+---
+. 210p | 817 arr. Casper lve. | 245p AM
+---
+. 1015 | 686 arr. Edgemont lve. | 640p .
+---
+. 1045 | 686 lve. Edgemont arr. | 600p .
+. 315p | 793 arr. Deadwood-Lead lve. | 130p .
+---
+. 1135 | 731 arr. Newcastle lve. | 510p .
+. 430p | 909 arr. Sheridan lve. | 1210p .
+. 845p | 1051 arr. Billings lve. | 800 .
+. PM | ^ (Mountain time.) | . .
+
+[table M] ST. LOUIS-BURLINGTON-ST. PAUL-MINNEAPOLIS
+at: 0.10 0.365 0.48 0.58
+clock: Central
+cols: X41 43 1 15 | 12 8 44 X42
+= (West Side Mississippi River.) Detailed Schedules in Table 9. DAILY SERVICE.
+= Northbound-Read Down. Southbound-Read Up.
+name 43,44 = Mark Twain Zephyr.
+name 15,8 = Zephyr-Rocket.
+. AM PM PM | ^ (Central time.) | PM AM PM .
+. 845 1130p 500p | 0 lv. St. Louis ar. | 143p 745 1010p .
+. 1022 1255 609p | 68 lv. Elsberry ar. | 1134 550 805p .
+AM 1101 132 640p | 94 lv. Louisiana ar. | 1046 515 730p PM
+600 1148 225 725p | 120 lv. Hannibal ar. | 1000 420 625p 1005p
+♮619 1222p 318 806p | 139 lv. Quincy lv. | 930 349 558p ♮940p
+704 126p 440 906p | 178 lv. Keokuk ar. | 820 245 500p 857p
+731 203p 528 947p | 202 lv. Fort Madison ar. | 731 205 425p 830p
+801 235p 605 1015p | 221 ar. Burlington lv. | 700 135 400p 805p
+---
+1135 815p 1135 700 | ar. Chicago lv. | 1000p 900p 1245p 435p
+---
+== via C.R.I.& P.
+AM PM 920 1255 | 319 ar. Cedar Rapids lv. | PM 1050p PM PM
+. . 810p 910 | ar. Rochester {⊙ ▲} lv. | . . . .
+. . 545p 655 | 575 ar. St. Paul lv. | . 530p . .
+. . 615p 730 | 585 ar. Minneapolis lv. | . 500p . .
+. . PM AM | ^ | . PM . .
+
+[table N] ST. LOUIS-GALESBURG-ST. PAUL-MINNEAPOLIS
+at: 0.10 0.585 0.48 0.745
+clock: Central
+cols: 51-21 47 | 48 52
+= Detailed Schedules in Table 8. (East Side Mississippi River.) DAILY SERVICE.
+= Northbound-Read Down. Southbound-Read Up.
+= AM and PM are printed beside each figure of the columns 51-21 and 52.
+note 51-21 rows Savanna to Minneapolis = The Zephyr.
+926p 825 | 0 lve. St. Louis (C. T.) arr. | 545p 705
+125 ‖1225p | 113 lve. Beardstown arr. | ‖152p 155
+---
+745p n135p | lve. Peoria {⊙} arr. | j1240p .
+---
+530 605p | 208 lve. Galesburg arr. | 1015 920p
+‖735 ‖755p | 263 arr. Rock Island lve. | 815 720p
+830 915p | 263 lve. Rock Island arr. | ‖740 ‖650p
+1107 113 | 323 lve. Savanna lve. | 512 440p
+---
+1205p 232 | 364 arr. Dubuque lve. | 255 255p
+---
+315p 720 | 605 arr. St. Paul lve. | 1100p 900
+345p 800 | 615 arr. Minneapolis lve. | 1020p 815
+PM AM | ^ | PM .
+
+[table P] KANSAS CITY-ST. JOSEPH-OMAHA-LINCOLN
+at: 0.10 0.745 0.47 0.89
+clock: Central
+cols: 27 23 21 | 20 22 26
+= Detailed Schedules in Table 13. Daily Service. (See also Table J.)
+= Northbound-Read Down. Southbound-Read Up.
+name 21,20 = Silver Streak Zephyr
+AM PM PM | ^ | PM AM PM
+900 1158p 400p | 0 lve. Kansas City arr. | 1259p 700 925p
+920 . 410p | lve. Leavenworth {◆ ⊙} arr. | 1250p . .
+h940 . h435p | lve. Atchison {⊙} arr. | h1216p . .
+1045 200 522p | 64 lve. St. Joseph arr. | 1130 430 740p
+158p 610 729p | 191 arr. Council Bluffs lve. | 914 1225 448p
+230p 700 809p | 195 arr. Omaha lve. | 900 1145p 430p
+545p 920 910p | 250 arr. Lincoln lve. | 720 PM PM
+PM AM PM | ^ | AM . .
+
+[equipment] WESTBOUND-No. 25-41.
+Sleeping Car A C | St. Louis to Kansas City | Sections.
+Chair Coach A C | St. Louis to Kansas City
+Chair Coach A C | Kansas City to Alliance.
+[equipment] WESTBOUND-No. 33-43.
+Burlington Parlor Car A C | St. Louis to Kansas City-St. Joseph.
+Sleeping Cars A C | Kansas City to Alliance | 12 Sec., D.R.
+Sleeping Cars A C | Omaha-Lincoln to Billings | 10 Sec. Observ. (on 11 Omaha to Lincoln).
+Sleeping Cars A C | Omaha-Lincoln to Casper | 12-Sec., Drawing-room.
+Dining Car A C | For all meals.
+Chair Coach A C | St. Louis to Kan. City
+Chair Coach A C | Kansas City to Billings.
+Chair Coach A C | Alliance to Casper.
+Chair Coach A C | Edgemont to Deadwood.
+[equipment] EASTBOUND-No. 44-32.
+Burlington Parlor Car A C | St. Joseph-Kansas City to St. Louis.
+Sleeping Cars A C | Alliance to Kansas City | 12 Sec., D.R.
+Sleeping Cars A C | Lincoln to Kansas City | 14 Sections.
+Chair Coach A C | Alliance to Kansas City.
+Chair Coach A C | Kansas City to St. Louis.
+[equipment] EASTBOUND-No. 42-20.
+Sleeping Cars A C | Billings to Lincoln-Omaha | 10 Section Observation. (On No. 6 Lincoln to Omaha.)
+Sleeping Cars A C | Casper to Lincoln-Omaha | 12 Sec., Drawing-room. (On No. 6 Lincoln to Omaha.)
+Burlington Parlor Car A C | Lincoln-Omaha to Kansas City.
+Dining Car A C | For all meals.
+Chair Coach A C | Billings to Lincoln-Kansas City.
+Chair Coach A C | Kansas City to St. Louis.
+Chair Coach A C | Casper to Alliance.
+Chair Coach A C | Deadwood to Alliance.
+
+[equipment] ZEPHYR-ROCKET. NORTHBOUND-No. 15.
+Burlington Parlor-Lounge Car A C | St. Louis-St. Paul-Minneapolis.
+Sleeping Cars A C | St. Louis-St. Paul-Mpls. | D.R., Dble. Bdrms. and S. (open until 800 a.m.).
+Dining Car | For all meals.
+Reclining Chair Coach A C | St. Louis-St. Paul-Minneapolis.
+[equipment] ZEPHYR-ROCKET. SOUTHBOUND-No. 8.
+Burlington Parlor-Lounge Car A C | Minneapolis-St. Paul-St. Louis.
+Sleeping Cars A C | Mpls.-St. Paul-St. Louis | D.R., Dble. Bedrms. and S. (open until 800 a.m.).
+Dining Car | For all meals.
+Reclining Chair Coach A C | Minneapolis-St. Paul-St. Louis.
+[equipment] MARK TWAIN ZEPHYR. NORTHBOUND-No. 43.
+Burlington Parlor Car A C | St. Louis to Burlington.
+Dining Car A C | For all meals.
+Coach A C | St. Louis to Burlington.
+[equipment] MARK TWAIN ZEPHYR. SOUTHBOUND-No. 44.
+Burlington Parlor Car A C | Burlington to St. Louis.
+Dining Car A C | For all meals.
+Coach A C | Burlington to St. Louis.
+[equipment] NORTHBOUND-No. X41.
+Burlington Parlor Car AC | Hannibal to Chicago | 24 Seats-Assigned.
+Chair Coach AC | Hannibal to Chicago.
+[note] No. X41: Dinette Service.
+[equipment] SOUTHBOUND-No. X42.
+Burlington Parlor Car AC | Chicago to Hannibal | 24 Seats-Assigned.
+Chair Coach AC | Chicago to Hannibal.
+[note] No. X42: Dinette Service.
+
+[equipment] NORTHBOUND-No. 47.
+Sleeping Car A C | Rock Island to St. Paul-Minneapolis | 12-Sections, D.R.
+Dining Car AC | For breakfast.
+Chair Coach A C | Savanna to Minneapolis.
+Coach | St. Louis to Savanna.
+[equipment] NORTHBOUND-No. 51-21.
+Burlington Parlor Car A C | Savanna to St. Paul-Minneapolis | (on The Zephyr).
+Sleeping Car A C | St. Louis to Rock Island | 14 Sections, Observation.
+Dining Service A C | Savanna to Minneapolis (on The Zephyr).
+Coach | St. Louis to Savanna.
+Chair Coach A C | Savanna to Minneapolis (on The Zephyr).
+[equipment] SOUTHBOUND-No. 48.
+Sleeping Car A C | Minneapolis-St. Paul to Rock Island | 12-Sections, Drawing-room.
+Reclining Chair Coach A C | Minneapolis to Savanna.
+Coach | Savanna to St. Louis.
+[equipment] SOUTHBOUND-No. 52.
+Sleeping Car A C | Rock Island to St. Louis | 14 Sections, Observation.
+Coaches A C | Minneapolis to Savanna.
+Coaches A C | Savanna to St. Louis.
+
+[equipment] Nos. 20 and 21-SILVER STREAK ZEPHYR, NORTHBOUND-No. 21
+Burlington Parlor Car A C | Kansas City to Omaha-Lincoln.
+Chair Coach A C | Kansas City to Omaha-Lincoln.
+Dining Car | For all meals.
+[equipment] SOUTHBOUND-No. 20.
+Burlington Parlor Car A C | Lincoln-Omaha to Kansas City.
+Chair Coach A C | Lincoln-Omaha to Kansas City.
+Dining Car | For all meals.
+[equipment] NORTHBOUND-No. 23
+Sleeping Cars A C | Kansas City to Omaha-Lincoln | Sections, Drawing-room.
+Chair Coach A C | Kansas City to Omaha-Lincoln.
+[equipment] SOUTHBOUND-No. 22.
+Sleeping Cars A C | Omaha to Kansas City | Sections, Drawing-room.
+Chair Coach A C | Omaha to Kansas City.
+[equipment] NORTHBOUND-No. 27
+Burlington Parlor Car A C and Reclining Chair Coach A C | Kansas City to Omaha.
+Dining Car | For all meals.
+[equipment] SOUTHBOUND-No. 26.
+Burlington Parlor Car A C and Reclining Chair Coach A C | Omaha to Kansas City.
+Dining Car | For all meals.

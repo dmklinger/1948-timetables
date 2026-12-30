@@ -1,0 +1,334 @@
+format: 2
+page: rail_0972
+printed: 962
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Monday, Wednesday and Friday.
+c = Tuesday, Thursday and Saturday.
+f = Flag stop.
+■ = Mixed train.
+▲ = Motor.
++ = Coupon stations
+♁ = Telegraph stations.
+
+[table 26] Emporia and Superior
+at: 0.11 0.13 0.48 0.40
+date: 1948-04-04
+clock: Central
+cols: 55 51 73 | 74 52 56
+kind 51,52 = Motor (▲ at the number)
+■AM AM ■ | ^ (Central time.) | ■ PM ■PM
+§415 †415 AM | 0 lve Emporia {table 2,17,26} {+ ♁} arr | PM 435p 540p
+452 452 †305 | 19.6 Strong City {table 2} {+ ♁} | 900p 408p 456p
+517 517 - | 31.4 Hymer {♁} | - 348p 432p
+f529 529 - | 37.2 Diamond Springs | - 336p f420p
+541 543 - | 43.0 Burdick {♁} | - 326p 408p
+602 600 - | 49.3 Lost Springs {♁} | - 313p 354p
+626 614 - | 60.6 Hope {♁} | - 250p 326p
+642 629 - | 68.2 Navarre {♁} | - 236p f310p
+658 644 - | 75.9 Enterprise {+ ♁} | - 223p 255p
+720 655 600 | 82.0 Abilene {table 37} {+ ♁} | 525p 210p 240p
+741 715 622 | 90.8 Talmage {♁} | 340p 150p 210p
+753 726 635 | 96.6 Manchester {table 33} {♁} | 326p 140p 157p
+805 735 650 | 102.2 Longford {♁} | 313p 130p 144p
+f817 746 705 | 107.5 Oak Hill {♁} | 300p 120p f132p
+837 805 730 | 116.8 Miltonvale {+ ♁} | 237p 105p 112p
+856 819 755 | 125.9 Aurora {♁} | 217p 1247p 1250p
+930 855 828 | 137.3 arr Concordia {+ ♁} lve | 145p †1225p §1225p
+AM AM 1015 | 137.3 lve Concordia arr | 1205p PM PM
+. . f1101 | 151.5 Kackley {♁} | f1130 . .
+. . 1115 | 157.5 Courtland {♁} | 1115 . .
+. . f1140 | 165.0 Lovewell {♁} | f1050 . .
+. . 1155 | 170.8 Webber {♁} | 1035 . .
+. . 1215p | 177.6 Superior {+ ♁} | †1015 . .
+. . PM | ^ ARRIVE] [LEAVE | AM . .
+
+[table 27] Geuda Springs and Anthony
+at: 0.11 0.40 0.39 0.54
+date: 1948-04-04
+clock: Central
+cols: 81 79 | 80 82
+note 79 = Mixed. (printed sideways in rows Caldwell to Metcalf, below the last time of this column)
+note 80 = Mixed. (printed sideways in rows Caldwell to Metcalf, below the last time of this column)
+note 81,82 = Mix. (printed in the column, above its AM PM mark)
+. AM | ^ LEAVE] (C.T.) [ARRIVE | AM .
+. c1010 | 0 Geuda Springs {♁} | 1000 .
+Mix. 1030 | 5.1 Ashton {♁} | 945 Mix.
+AM 1055 | 9.2 Portland {♁} | 930 PM
+c1115 1115 | 15.0 South Haven {table 52} {+ ♁} | c900 1205p
+1135 AM | 19.4 Drury | AM 1135
+1205p . | 25.2 Caldwell {+ ♁} | . 1100
+f1225p . | 29.1 Johnstons | . f1025
+f1235p . | 31.7 Doster | . f1015
+f1253p . | 35.8 Metcalf | . f1001
+115p . | 40.9 Bluff City {♁} | . 945
+200p . | 51.8 Anthony {table 30} {+ ♁} | . a900
+PM . | ^ ARRIVE] [LEAVE | . AM
+
+[table 28] Wichita and Englewood
+at: 0.11 0.54 0.39 0.77
+date: 1948-04-04
+clock: Central
+cols: 47 | 48
+kind 47,48 = Motor (▲ at the number)
+AM | ^ (Central time.) | PM
+*600 | 0 lve Wichita {table 7,23,29,72,91} {+ ♁} arr | 445p
+f620 | 9.7 lve {ditto} Schulte arr {ditto} | f427p
+f630 | 15.9 lve {ditto} Clonmel arr {ditto} | f418p
+642 | 23.3 lve {ditto} Viola {+ ♁} arr {ditto} | 406p
+650 | 28.1 lve {ditto} Anness arr {ditto} | 355p
+703 | 34.9 lve {ditto} Norwich {+ ♁} arr {ditto} | 342p
+715 | 42.1 lve {ditto} Adams arr {ditto} | 329p
+725 | 47.8 lve {ditto} Rago {table 30} {♁} arr {ditto} | 318p
+732 | 52.3 lve {ditto} Spivey {♁} arr {ditto} | 308p
+745 | 59.0 lve {ditto} Zenda {♁} arr {ditto} | 258p
+759 | 66.7 lve {ditto} Nashville {♁} arr {ditto} | 244p
+814 | 74.0 lve {ditto} Isabel {♁} arr {ditto} | 232p
+828 | 81.5 lve {ditto} Sawyer {♁} arr {ditto} | 219p
+843 | 89.5 lve {ditto} Coats {♁} arr {ditto} | 206p
+f855 | 96.1 lve {ditto} Springvale arr {ditto} | f154p
+901 | 99.0 lve {ditto} Crofts {♁} arr {ditto} | 149p
+913 | 105.4 lve {ditto} Belvidere {table 35} {♁} arr {ditto} | 136p
+935 | 117.5 lve {ditto} Wilmore {♁} arr {ditto} | 111p
+950 | 126.0 lve {ditto} Coldwater {+ ♁} arr {ditto} | 1256p
+1007 | 135.7 lve {ditto} Protection {♁} arr {ditto} | 1239p
+1023 | 145.5 lve {ditto} Sitka {♁} arr {ditto} | 1222p
+1033 | 151.8 lve {ditto} Ashland {♁} arr {ditto} | 1212p
+1045 | 159.8 lve {ditto} Acres arr {ditto} | 1158
+1100 | 167.1 Englewood {+ ♁} | *1145
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 29] Wichita and Pratt
+at: 0.11 0.77 0.39 0.89
+date: 1948-04-04
+clock: Central
+cols: 67 | 68
+■AM | ^ (Central time.) | ■PM
+†610 | 0 lv Wichita {table 7,23,28,72,91} {+ ♁} ar | 430p
+653 | 15.2 lv {ditto} Goddard {♁} lve | 310p
+723 | 27.0 lv {ditto} Cheney {+ ♁} lve {ditto} | 230p
+744 | 35.3 lv {ditto} Murdock {♁} lve {ditto} | 205p
+830 | 45.6 lv {ditto} Kingman {table 30} {+ ♁} lve {ditto} | 130p
+930 | 63.6 lv {ditto} Cunningham {♁} lve {ditto} | 1125
+1015 | 80.7 Pratt {+ ♁} | †1030
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 30] Hutchinson and Ponca City
+at: 0.48 0.13 0.72 0.40
+date: 1948-04-04
+clock: Central
+cols: 93 | 92
+kind 93,92 = Motor (▲ at the number)
+. | ^ (Central time.) | PM
+. | 0 lve Kansas City {+ ♁} arr | 800p
+PM | 218.0 arr Hutchinson {+ ♁} lve | 125p
+---
+*230p | 0 lve Hutchinson {table 2} arr | 1100
+f249p | 8.8 Darlow | f1037
+259p | 14.2 Castleton {♁} | 1027
+310p | 21.0 Pretty Prairie {♁} | 1013
+316p | 25.3 Varner | 1002
+328p | 33.0 Kingman {table 29} {+ ♁} | 950
+341p | 40.1 Carvel | 933
+f347p | 44.7 Basil | f924
+356p | 49.4 Rago {table 28} {♁} | 915
+405p | 54.0 Duquoin | 906
+420p | 61.5 Harper {table 7,91} {+ ♁} | 850
+440p | 71.7 Anthony {table 27} {+ ♁} | 830
+458p | 82.9 Manchester {♁} | 806
+f505p | 87.9 Gibbon | f756
+513p | 92.9 Wakita {♁} | 746
+f524p | 99.1 Clyde | f734
+533p | 104.4 Medford {+ ♁} | 724
+f547p | 111.7 Numa | f709
+557p | 116.5 Deer Creek {♁} | 700
+605p | 120.5 Nardin {♁} | 652
+630p | 129.7 Blackwell {table 52} {+ ♁} | 630
+f643p | 136.7 Autwine | f611
+f652p | 140.8 Bodock | f604
+705p | 146.0 Ponca City {table 52,72} {+ ♁} | *550
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 31] Waynoka and Buffalo
+at: 0.40 0.41 0.71 0.53
+date: 1948-04-04
+clock: Central
+cols: 41 | 42
+kind 41,42 = Mixed (■ at the number)
+†825{AM} | 0 lve Waynoka {table 7} (C.T.) {+} arr | 425p{PM}
+f840{»} | 4.6 McKinley | f412p{»}
+f855{»} | 10.7 Brace | f400p{»}
+f905{»} | 14.4 Fair Valley | f354p{»}
+920{»} | 20.1 Freedom | 342p{»}
+f935{»} | 26.2 Edith | f326p{»}
+f950{»} | 32.4 Salt Springs | f315p{»}
+f1000{»} | 37.3 Lovedale | f305p{»}
+1015{»} | 43.8 Selman | 250p{»}
+1040{AM} | 52.2 arr Buffalo lve | †230p{PM}
+
+[table 32] Great Bend and Garden City
+at: 0.40 0.54 0.71 0.78
+date: 1948-02-29
+clock: Central to Scott City; Mountain Scott City to Garden City
+cols: 69 70 | 70@2 69@2
+note 69 = Mixed. (printed sideways in this column below Scott City, after its last time)
+note 70 = Mixed. (printed sideways in rows Alamota to Grigston, above its first time)
+note 70@2 = Mixed. (printed sideways in rows Scott City (M.T.) to Alfalfa, below its last time)
+note 69@2 = Mixed. (printed sideways in rows Alamota to Grigston, above its last time)
+AM . | ^ LEAVE] (Cent. time.) [ARRIVE | PM .
+†900 . | 0 Great Bend {table 2} {+ ♁} | 300p .
+920 . | 8.3 Heizer {♁} | 225p .
+945 . | 15.4 Albert | 205p .
+1000 . | 19.8 Shaffer | 145p .
+1017 . | 24.5 Timken | 125p .
+1042 . | 32.2 Rush Center {♁} | 105p .
+1102 . | 39.1 Nekoma | 1245p .
+1125 . | 45.1 Alexander | 1225p .
+1201p . | 52.8 Bazine | 1201p .
+1235p . | 64.4 Ness City {+ ♁} | 1135 .
+f100p . | 72.8 Laird | f1042 .
+125p . | 80.5 Beeler | 1027 .
+145p . | 87.2 Alamota | 1012 .
+210p . | 96.0 Dighton {♁} | 955 .
+f235p . | 103.5 Amy | f928 .
+250p . | 109.8 Grigston | 915 .
+335p AM | 120.1 arr Scott City (C.T.) {♁} lve | †845 PM
+PM c730 | 120.1 lve Scott City (M.T.) arr | AM 1230p
+. 752 | 128.3 Shallow Water | . 1205p
+. 827 | 136.0 Friend {♁} | . 1132
+. f847 | 142.9 Tennis | . f1112
+. f907 | 149.2 Alfalfa | . f1053
+. f915 | 152.1 Gillespie | . f1045
+. 930 | 157.9 Garden City {table 3} (M.T.) {+ ♁} | . a1030
+. AM | ^ ARRIVE] [LEAVE | . AM
+
+[table 33] Manchester and Barnard
+at: 0.40 0.78 0.71 0.90
+date: 1948-04-04
+clock: Central
+cols: 85 | 86
+kind 85,86 = Mixed (■ at the number)
+. | ^ LVE.] (Central time.) [ARR. | .
+†735{AM} | 0 Manchester {table 26} {♁} | 1230p{PM}
+750{»} | 5.7 Vine Creek | 1205p{PM}
+820{»} | 14.4 Wells | 1145{AM}
+853{»} | 24.1 Minneapolis {+ ♁} | 1126{»}
+926{»} | 34.3 Ada {♁} | 1045{»}
+940{»} | 38.7 Milo | 1035{»}
+955{AM} | 43.1 arr Barnard {♁} lve | †1025{AM}
+
+[table 34] Florence and Ellinwood
+at: 0.72 0.13 0.94 0.40
+date: 1948-04-04
+clock: Central
+cols: 57 | 58
+kind 57,58 = Motor (▲ under the number)
+▲ | ^ LVE.] (Central time.) [ARR. | ▲
+*140p | 0 Florence {table 2} {+ ♁} | 1140
+201p | 10.5 Marion {+ ♁} | 1115
+210p | 15.7 Canada {♁} | 1105
+222p | 20.9 Hillsboro {+ ♁} | 1053
+231p | 26.7 Lehigh {♁} | 1042
+244p | 34.5 Canton {+ ♁} | 1031
+254p | 40.3 Galva {♁} | 1020
+310p | 47.6 McPherson {+ ♁} | 1005
+320p | 54.1 Conway {♁} | 950
+331p | 61.0 Windom {♁} | 938
+348p | 66.6 Little River {table 36} {+ ♁} | 926
+401p | 72.4 Mitchell {♁} | 915
+415p | 78.5 Lyons {+ ♁} | 903
+430p | 86.4 Chase {+ ♁} | 852
+500p | 98.9 Ellinwood {table 2} {+ ♁} | *830
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 35] Attica and Belvidere
+at: 0.72 0.40 0.94 0.53
+date: 1948-04-04
+clock: Central
+cols: 69 | 70
+kind 69,70 = Mixed (■ at the number)
+AM | ^ LVE.] (Cent. time.) [ARR. | PM
+†645 | 0 Attica {table 7} {+ ♁} | 715p
+715 | 10.8 Sharon {♁} | 640p
+f730 | 15.9 Pixley | f625p
+830 | 20.9 Medicine Lodge {+ ♁} | 605p
+915 | 35.0 Lake City {♁} | 330p
+940 | 40.7 Sun City | 300p
+1030 | 51.9 Belvidere {table 28} {♁} | †110p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 36] Little River and Galatia
+at: 0.72 0.53 0.94 0.69
+date: 1948-04-04
+clock: Central
+cols: 89 | 90
+■AM | ^ LVE.] (Cent. time.) [ARR. | ■PM
+†935 | 0 Little River {table 34} {+ ♁} | 330p
+1005 | 11.5 Geneseo {♁} | 245p
+1020 | 20.6 Lorraine {♁} | 220p
+1040 | 26.2 Holyrood {♁} | 200p
+f1110 | 36.6 Hitschmann | f125p
+1125 | 41.3 Beaver {♁} | 110p
+1140 | 47.1 Susank {♁} | 1255p
+f1150 | 50.0 Stickney | f1242p
+f1158 | 53.0 Millard | f1235p
+1210p | 57.0 Galatia {♁} | †1225p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 37] Abilene, Salina and Osborne
+at: 0.72 0.69 0.94 0.84
+date: 1948-04-04
+clock: Central
+cols: 79 | 80
+kind 79,80 = Mixed (■ at the number)
+AM | ^ LVE.] (Cent. time.) [ARR. | PM
+†800 | 0 Abilene {table 26} {+ ♁} | 350p
+f- | 3.7 Sand Springs | f-
+f- | 8.3 Solomon {♁} | f-
+930 | 22.6 arr Salina {+ ♁} lve | 205p
+930 | 22.6 lve Salina arr | 205p
+f950 | 30.7 Hedville | f135p
+1005 | 37.4 Glendale | 120p
+f1015 | 42.7 Juniata | f107p
+1025 | 46.0 Westfall | 1258p
+f1035 | 49.5 Edalgo | f1250p
+1100 | 57.4 Lincoln Center | 1235p
+1120 | 65.7 Denmark | 1215p
+1135 | 72.2 Ash Grove | 1159
+1145 | 77.6 Hunter | 1145
+1205p | 86.5 Tipton | 1120
+1240p | 103.0 Osborne {+ ♁} | †1030
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 38] Larned and Jetmore
+at: 0.72 0.84 0.94 0.92
+date: 1948-02-29
+clock: Central
+cols: 71 | 72
+kind 71,72 = Mixed (■ at the number)
+AM | ^ (Central time.) | PM
+†900 | 0 lve Larned {table 2} {+ ♁} arr | 145p
+945 | 17.0 lve {ditto} Rozel {♁} arr {ditto} | 1250p
+1002 | 23.9 lve {ditto} Burdett arr {ditto} | 1230p
+1032 | 35.4 lve {ditto} Olney arr {ditto} | 1155
+1100 | 46.2 Jetmore {♁} | †1130
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 39] Caney and Ralston
+at: 0.72 0.92 0.94 0.99
+date: 1948-04-04
+clock: Central
+cols: 71 | 72
+■AM | ^ (Central time.) | ■PM
+†725 | 0 lve Caney {table 8} {+ ♁} arr | 135p
+744 | 9.4 Hulah {♁} | 110p
+f808 | 22.2 Bigheart {♁} | f1245p
+836 | 37.1 Pawhuska {♁} | 1215p
+1000 | 66.5 Ralston {table 45} {+ ♁} | †1040
+AM | ^ ARRIVE] [LEAVE | AM
