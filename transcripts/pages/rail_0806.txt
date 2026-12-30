@@ -1,0 +1,129 @@
+format: 2
+page: rail_0806
+printed: 796
+kind: timetable
+company: Chicago and North Western System
+text: 1848 - A Century of Transportation Service - 1948
+
+[signs]
+* = Daily.
+b = Stops to discharge revenue passengers from Granger, Wyo., and beyond.
+f = Stops on signal to receive or discharge passengers.
+o = Passengers not carried locally from Oak Park to Chicago.
+p = Connection for passengers destined Ogden, Utah, and beyond.
+s = Stops Sunday only.
+t = Stops on signal to receive revenue passengers for Ogden, Utah, and beyond.
+v = Stops to discharge revenue passengers from Ogden, Utah, and beyond.
+◆ = Stops to receive revenue passengers for Chicago and to discharge revenue passengers Granger, Wyo., and beyond.
+◈ (diamond with a dot inside) = Stops to receive revenue passengers for east of Council Bluffs or to discharge from west of Ogden.
+♮ = Stops to let off revenue passengers from east of Council Bluffs.
+Ψ = Stops to take revenue passengers for Denver and to leave from C. & N.W. stations east of Council Bluffs.
+# = Stops to discharge revenue sleeping car passengers from Des Moines.
+» = ditto mark: the same day as in the line above (the example columns)
+Su = Sunday (the example columns)
+Mo = Monday (the example columns)
+Tu = Tuesday (the example columns)
+We = Wednesday (the example columns)
+Sun = Sunday (the example columns of Table 2)
+Mon = Monday (the example columns of Table 2)
+
+[note] For Equipment, see pages 791-795.
+
+[table 1] Chicago and San Francisco
+at: 0.12 0.15 0.88 0.60
+clock: Central to North Platte; Mountain North Platte to Ogden; Pacific west of Ogden, as printed beside the stations
+company: Chicago & North Western. Union Pacific. Southern Pacific.
+cols: 23 Ex 27 Ex@2 101 Ex@3 | 28 Ex@4 102 Ex@5 24 Ex@6
+days: Daily - Daily - Daily - | Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6 = example day
+name 23,24 = Gold Coast.
+name 27,28 = San Francisco Overland.
+name 101,102 = Streamliner City of San Francisco
+note 27 rows Oak Park to Clinton = Coach seats are reserved. (printed sideways)
+note 28 rows Oak Park to Clinton = Coach seats are reserved. (printed sideways)
+note 101 rows Oak Park to Clinton = Extra fare train. (printed sideways)
+note 101 rows Belle Plaine to No. Platte = Coach seats are reserved. (printed sideways)
+note 102 rows Oak Park to Clinton = Extra fare train. (printed sideways)
+note 102 rows Belle Plaine to No. Platte = Coach seats are reserved. (printed sideways)
+= (Central time.)
+830p Su 800p Su 730p Su | 0 lv CHICAGO (C.&N.W.) ar | 100p Tu 1045 Tu 730 We
+- . - . - . | 9 lv Oak Pk. (Marion St.) ar | - . - . o710 »
+911p » - . - . | 35 lv Geneva ar | - . - . #626 »
+945p » - . - . | 58 lv DeKalb ar | - . - . 544 »
+1000p » - . - . | 75 lv Rochelle ar | - . - . b- .
+1023p » - . - . | 98 lv Dixon ar | - . - . ◆- .
+1034p » - . - . | 110 lv Sterling ar | - . - . ◆- .
+1120p » 1025p » 942p » | 138 lv Clinton ar | 1005 » 825 » 350 »
+100 Mo 1146p » 1055p » | 219 lv Cedar Rapids ar | 838 » 705 » 200 »
+150 » - . - . | 254 lv Belle Plaine ar | - . - . 1258 »
+210 » - . - . | 271 lv Tama ar | - . - . 1239 »
+240 » - . - . | 289 lv Marshalltown ar | - . - . 1215 »
+---
+140 Mo . . p930p Su | lv Des Moines (C.&N.W.) ar | . . . . 1245 We
+---
+345 Mo - . t1231 Mo | 327 lv Ames {(C.&N.W.)} ar | - . v- . 1125p Tu
+430 » 205 Mo 1250 » | 340 lv Boone ar | 620 Tu 515 Tu 1050p »
+540 » - . - . | 393 lv Carroll ar | - . - . 950p »
+628 » - . - . | 420 lv Denison ar | - . - . - .
+810 » 510 » - . | 485 lv Council Bluffs ar | 355 » - . 805p »
+840 » 530 » 315 » | 488 ar OMAHA lv | 340 » 300 » 750p »
+910 » 545 » 325 » | 488 lv OMAHA {(U.P.)} ar | 305 » 250 » 730p »
+959 » ♮- . - . | 524 ar Fremont lv | ◈- . - . 629p »
+1058 » ♮- . - . | 570 ar Columbus lv | ◈- . - . 529p »
+1220p » 815 » 525 » | 632 ar Grand Island lv | 1227 » 1236 » 420p »
+125p » ♮- . - . | 674 ar Kearney lv | ◈- . - . 310p »
+325p » 1040 » 716 » | 769 ar No. Platte (C.T.) lv | 1012p Mo 1048p Mo 110p »
+235p » 950 » 617 » | 769 lv No. Platte (M.T.) ar | 902p » 945p » 1159 »
+f412p » - . - . | 850 ar Julesburg lv | - . - . f1019 »
+515p » 1203p » 802 » | 893 ar Sidney lv | 710p » 802p » 935 »
+750p » 220p » 948 » | 995 ar Cheyenne lv | 525p » 640p » 730 »
+955p » 352p » 1117 » | 1051 ar Laramie lv | 345p » 518p » 520 »
+100 Tu 607p » 104p » | 1168 ar Rawlins lv | 125p » 324p » 223 »
+440 » 900p » 315p » | 1302 ar Green River lv | 1040 » 110p » 1110p Mo
+720 » 1110p » 504p » | 1402 ar Evanston lv | 838 » 1127 » 904p »
+930 » 103 Tu 635p » | 1478 ar OGDEN lv | 645 » 955 » 700p »
+1015 » 118 » 645p » | 1478 lv OGDEN (M.T.) (S.P.) ar | 625 » 940 » 600p »
+251p » - . - . | 1704 ar Elko (P. T.) lv | - . - . 1127 »
+1050p » 1111 » 227 Tu | 2017 ar Reno lv | 640p Su 1152p Su 445 »
+1201 We 1209p » - . | 2052 ar Truckee lv | 540p » - . f330 »
+505 » 410p » 655 » | 2171 ar Sacramento lv | 140p » 718p » 1040p Su
+746 » 601p » 828 » | 2251 ar Berkeley lv | 1147 » 545p » 754p »
+758 » 612p » 838 » | 2254 ar Oakland lv | 1138 » 537p » 744p »
+805 » 620p » 845 » | 2256 ar Oakland Pier lv | 1130 » 530p » 735p »
+850 » 650p » 915 » | 2261 SAN FRANCISCO | 1100 » 500p » 700p »
+. . . . . . | ^ ARRIVE] [LEAVE | . . . . . .
+
+[table 2] Chicago and Denver
+at: 0.12 0.61 0.86 0.84
+clock: Central; Mountain west of North Platte, as printed beside the stations
+company: Chicago & North Western. Union Pacific.
+cols: Ex 1-53 Ex@2 111 | 112 Ex@3 54-14 Ex@4
+days: - Daily - Daily | Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+name 111,112 = Streamliner City of Denver.
+note 111 rows Boone to Julesburg = Coach seats are reserved. (printed sideways)
+note 112 rows Boone to Julesburg = Coach seats are reserved. (printed sideways)
+= (Central time.)
+Sun 1201p Sun 500p | 0 lve CHICAGO (C. & N. W.) arr | 935 Mon 730p Mon
+» 345p » 815p | 219 lve CEDAR RAPIDS, IA. arr | 555 » 220p »
+. - » 954p | 327 lve Ames {(C. & N. W)} arr | 415 » 1210p »
+Sun 605p » 1010p | 340 lve Boone, Ia arr | 400 » 1140 »
+» 845p Mon 1217 | 485 arr Council Bluffs, Ia arr | 155 » 855 »
+» 900p » 1230 | 488 arr OMAHA, NEB lve | 145 » 830 »
+---
+Sun 930 Sun 930 | lv Minneapolis (C. St. P. M. & O.) ar | 815p Mon 815p Mon
+» 1010 » 1010 | lve St. Paul arr | 740p » 740p »
+» 605p » 605p | lve Sioux City arr | 1201p » 1201p »
+» 835p » 835p | arr OMAHA lve | 900 » 900 »
+---
+Sun 925p Mon 1240 | 488 lve OMAHA {(U.P.)} arr | 135 Mon 650 Mon
+» 1158p » 245 | 632 arr Grand Island lve | 1134p Sun 340 »
+. Ψ- » f321 | 674 arr Kearney lve | 1059p » 233 »
+Mon 220 » 437 | 769 arr No. Platte, Neb. (C. time) lve | 950p » 1235 »
+» 140 » 340 | 769 lve No. Platte (Mount. time) arr | 847p » 1110p Sun
+» 330 » - | 851 arr Julesburg, Colo lve | 744p » 920p »
+» 335 » - | 851 lve Julesburg, Colo arr | 744p » 915p »
+» 720 » 657 | 1001 arr La Salle, Colo lve | 543p » 530p »
+» 900 » 800 | 1047 arr DENVER lve | 500p » 430p »
+
+[note] Box beside Table 2: National Parks Special. Will be in Service During Summer Season 1948. Details later.

@@ -1,0 +1,156 @@
+format: 2
+page: rail_0809
+printed: 799
+kind: timetable, equipment
+company: Chicago and North Western System
+text: 1848 - A Century of Transportation Service - 1948
+text: Through Coast-to-Coast Sleeping Car Service - See Equipment Below
+
+[signs]
+# = Passengers must transfer at St. Paul.
+» = ditto mark: the same day as in the line above (the example columns)
+Su = Sunday (the example columns)
+Mo = Monday (the example columns)
+Tu = Tuesday (the example columns)
+We = Wednesday (the example columns)
+Th = Thursday (the example columns)
+Sun = Sunday (the example columns of Table 9)
+Mon = Monday (the example columns of Table 9)
+Tue = Tuesday (the example columns of Table 9)
+Wed = Wednesday (the example columns of Table 9)
+
+[table 8] New York-Washington-Los Angeles-San Francisco
+at: 0.09 0.15 0.93 0.37
+clock: Eastern to Toledo and Pittsburgh; Central at Chicago; Pacific at Los Angeles and San Francisco
+company: New York Central System. Pennsylvania Railroad. Baltimore & Ohio Railroad. Chicago & North Western. Union Pacific. Southern Pacific.
+reads: down
+cols: | 65 Ex 49 Ex@2 59 Ex@3 79 Ex@4 59@2 Ex@5 51-79 Ex@6 7 Ex@7
+days: | Daily - Daily - Daily - Daily - Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+note 65 = New York to Los Angeles. N.Y.C. Sys. 65.
+note 49 = New York to Los Angeles. Penna. R.R. 49.
+note 59 = Washington-Los Angeles. Penna. R.R. 59.
+note 79 = New York to San Francisco. Penna. R.R. 79.
+note 59@2 = New York to San Francisco. N.Y.C. Sys. 59.
+note 51-79 = Washington to San Francisco. Penna. R.R. 51-79.
+note 7 = Washington to San Francisco. B. & O. R.R. 7.
+name 65 = Advance Commodore
+name 49 = The General
+name 59 = Liberty Limited
+name 79 = The Pennsylvanian
+name 59@2 = Chicagoan
+name 51-79 = The Statesman-The Pennsylvanian
+name 7 = Shenandoah
+= (Eastern time.)
+| Lve New York | 415p Su 435p Su . . 1125p Su 1130p Su . . . .
+| Lve North Philadelphia | . . 609p Su . . 1254 Mo . . . . . .
+| Lve Washington | . . . . 530p Su 1125p Su . . 1125p Su 1140p Su
+| Lve Baltimore | . . . . 615p Su 1222 Mo . . 1222 Mo 1030p Su
+| Lve Harrisburg | . . 756p Su 825p Su 240 Mo . . 240 Mo . .
+| Lve Pittsburgh | . . 1253 Mo 119 Mo 755 Mo . . 755 Mo 730 Mo
+| Lve Toledo | 507 Mo . . . . . . 1223p Mo . . . .
+= (Central time.)
+| Arr Chicago | 825 Mo 820 Mo 835 Mo 340p Mo 330p Mo 340p Mo 345p Mo
+= Below Chicago the columns go on as: C. & N. W., U. P. 1 Los Angeles Limited (first three); C. & N. W., U. P.-S. P. 27 San Francisco Overland (next two); C. & N. W., U. P.-S. P. 23 Gold Coast (last two)
+| | [1] . [1] . [1] . [27] . [27] . [23] . [23] .
+| Lve Chicago | 1201p Mo 1201p Mo 1201p Mo 800p Mo 800p Mo 830p Mo 830p Mo
+= (Pacific time.)
+| Arr Los Angeles | 1040 We 1040 We 1040 We . . . . . . . .
+| Arr San Francisco | . . . . . . 650p We 650p We 850 Th 850 Th
+
+[table 8] Los Angeles-San Francisco-Washington-New York
+at: 0.09 0.38 0.93 0.61
+clock: Pacific at Los Angeles and San Francisco; Central at Chicago; Eastern east of Chicago
+company: Southern Pacific. Union Pacific. Chicago & North Western. Baltimore & Ohio Railroad. Pennsylvania Railroad. New York Central Railroad.
+reads: down
+cols: | 2 Ex 2@2 Ex@2 2@3 Ex@3 28 Ex@4 28@2 Ex@5 24 Ex@6 24@2 Ex@7
+days: | Daily - Daily - Daily - Daily - Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+note 2 = Los Angeles to New York. U. P., C. & N. W.
+note 2@2 = Los Angeles to New York. U. P., C. & N. W.
+note 2@3 = Los Angeles to Washington. U. P., C. & N. W.
+note 28 = San Francisco to New York. S. P.-U. P., C. & N. W.
+note 28@2 = San Francisco to New York. S. P.-U. P., C. & N. W.
+note 24 = San Francisco to Washington. S. P.-U. P., C. & N. W.
+note 24@2 = San Francisco to Washington. S. P.-U. P., C. & N. W.
+name 2,2@2,2@3 = Los Angeles Limited
+name 28,28@2 = San Francisco Overland
+name 24,24@2 = Gold Coast
+= (Pacific time.)
+| Lve San Francisco | . . . . . . 1100 Su 1100 Su 700p Su 700p Su
+| Lve Los Angeles | 1201p Su 1201p Su 1201p Su . . . . . . . .
+= (Central time.)
+| Arr Chicago | 235p Tu 235p Tu 235p Tu 100p Tu 100p Tu 730 We 730 We
+= Below Chicago the columns go on as: N.Y.C. Sys. 22 Lake Shore Limited; Penna. R.R. 2 Pennsylvania Limited; Penna. R.R. 2 Pennsylvania Limited; N.Y.C. Sys. 22 Lake Shore Limited; Penna. R.R. 42 The Rainbow; B. & O. R.R. 10-18 Washington Express; Penna. R.R. 22 Manhattan Limited
+| | [22] . [2] . [2] . [22] . [42] . [10-18] . [22] .
+| Lve Chicago | 630p Tu 630p Tu 630p Tu 630p Tu 530p Tu 1040 We 1130 We
+= (Eastern time.)
+| Arr Toledo | 1115p Tu . . . . 1115p Tu . . . . . .
+| Arr Pittsburgh | . . 352 We 352 We . . 333 We 1025p We 935p We
+| Arr Harrisburg | . . 901 We 901 We . . 832 We . . 300 Th
+| Arr Baltimore | . . . . 1130 We . . . . 825 Th 643 Th
+| Arr Washington | . . . . 1220p We . . . . 730 Th 735 Th
+| Arr North Philadelphia | . . 1100 We . . . . 1031 We . . . .
+| Arr New York | 1230p We 1230p We . . 1230p We 1200p{Noon} We . . . .
+
+[equipment] WESTBOUND. New York to Los Angeles
+New York to Los Angeles | 6-Sec., 6 D.B.R. Sleeping Car (Penna. No. 49-C&NW-UP No. 1).
+New York to Los Angeles | 6-Sec., 6 D.B.R. Sleeping Car (NYC No. 65-C&NW-UP No. 1).
+[equipment] WESTBOUND. New York to San Francisco
+New York to San Francisco | 8-Sec., 1 D.R., 2 Cpt. Sleeping Car (NYC No. 59-C&NW-UP-SP No. 27).
+New York to San Francisco | 10-Sec., 1 D.R., 2 Cpt. Sleeping Car (Pa. No. 79-C&NW-UP-SP No. 27).
+[equipment] WESTBOUND. Washington to Los Angeles
+Washington to Los Angeles | 12-Sec., 1 D.R. Sleeping Car (Penna. No. 59-C&NW-UP No. 1).
+[equipment] WESTBOUND. Washington to San Francisco
+Washington to San Francisco | 12-Sec., 1 D.R. Sleeping Car (Penna. No. 51-79-C&NW-UP-SP No. 23).
+Washington to San Francisco | 12-Sec., 1 D.R. Sleeping Car (B&O No. 7-C&NW-UP-SP No. 23).
+[equipment] EASTBOUND. Los Angeles to New York
+Los Angeles to New York | 6-Sec., 6 D.B.R. Sleeping Car (UP-C&NW No. 2-NYC No. 22).
+Los Angeles to New York | 6-Sec., 6 D.B.R. Sleeping Car (UP-C&NW No. 2-Penna. No. 2).
+[equipment] EASTBOUND. Los Angeles to Washington
+Los Angeles to Washington | 12-Sec., 1 D.R. Sleeping Car (UP-C&NW No. 2-Penna. No. 2).
+[equipment] EASTBOUND. San Francisco to New York
+San Francisco to New York | 8-Sec., 1 D.R., 2 Compt. Sleeping Car (SP-UP-C&NW No. 28-NYC No. 22).
+San Francisco to New York | 10-Sec., 1 D.R., 2 Compt. Sleeping Car (SP-UP.-C&NW No. 28-Pa. No. 42).
+[equipment] EASTBOUND. San Francisco to Washington
+San Francisco to Washington | 12-Sec., 1 D.R. Sleeping Car (SP-UP-C&NW No. 24-B&O No. 10-18).
+San Francisco to Washington | 12-Sec., 1 D.R. Sleeping Car (SP-UP-C&NW No. 24-Penna. No. 22).
+
+[table 9] Chicago-Portal-Banff-Lake Louise-Vancouver
+at: 0.09 0.74 0.79 0.94
+clock: Central to Portal; Mountain from North Portal; Pacific from Field, as printed beside the stations
+company: Chicago & North Western, Soo Line, Canadian Pacific.
+cols: 403-3-13 Ex 401-3-13-3 Ex@2 | 8-14-4-400 Ex@3 14-4-404 Ex@4
+days: Daily - Daily - | Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+note 403-3-13 = Daily, June 29 to Sept. 3, Incl.
+note 14-4-404 = Daily, July 2 to Sept. 1, Incl.
+name 403-3-13,14-4-404 = The Mountaineer.
+name 401-3-13-3 = Twin Cities "400" Soo Dominion
+name 8-14-4-400 = Soo Dominion Twin Cities "400"
+1230p Sun #245p Sun | 0 lve Chicago (C. T.) arr | 900p Wed 305p Wed
+---
+200p Sun 400p Sun | 85 lve Milwaukee arr | 740p Wed 125p Wed
+---
+845p Sun #900p Sun | 396 arr St. Paul lve | 245p Wed 705 Wed
+935p » 935p » | 396 lve St. Paul arr | 715 » 640 »
+1025p Sun 1025p Sun | 406 lve Minneapolis arr | 630 Wed 610 Wed
+205p Mon 220p Mon | 958 arr Portal (C. T.) lve | 320p Tue 215p Tue
+215p » 220p » | 958 lve North Portal (M.T.) arr | 130p » 1240p »
+655p Mon 730p Mon | 1125 arr Moose Jaw lve | 820 Tue 735 Tue
+---
+730p Mon 835p Mon | 1125 lve Moose Jaw arr | 640 Tue 555 Tue
+720 Tue 820 Tue | 1558 arr Calgary lve | 800p Mon 715p Mon
+1015 » 1130 » | 1641 arr Banff lve | 515p » 445p »
+1135 » 1235p » | 1676 arr Lake Louise lve | 415p » 335p »
+100p » 140p » | 1696 arr Field (M. T.) lve | 305p » 210p »
+1215p Tue 1255p Tue | 1696 lve Field (P. T.) arr | 150p Mon 1255p Mon
+825 Wed 845 Wed | 2200 arr Vancouver (P. T.) lve | 715p Sun 645p Sun
+---
+1030 Wed 1030 Wed | lve Vancouver (C.P.S.S.) arr | 635p Sun 530p Sun
+330p » 330p » | arr Victoria lve | 135p » 115p »
+430p » 430p » | lve Victoria arr | 1250p » 1225p »
+930p Wed 930p Wed | arr Seattle lve | 750 Sun 830 Sun
+
+[note] Box beside Table 9: The Mountaineer. Famous Summer Train to the Canadian Rockies will again operate in 1948. See Schedule, Table No. 9.
+[note] Table 9: between Vancouver, Victoria and Seattle the station line reads (C.P.S.S.), Canadian Pacific steamship.
