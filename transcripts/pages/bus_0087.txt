@@ -1,0 +1,126 @@
+format: 2
+page: bus_0087
+printed: 83
+kind: timetable
+company: Central Greyhound Lines
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+text: (23)—Via Centra Greyhound Lines, Inc. of New York
+
+[signs]
+■ = Operates into Sharon Springs Village.
+# = Rest stop.
+‖ = Meal stop.
+(19) = Canadian Greyhound Lines, Ltd.
+(21) = Central Greyhound Lines, Inc.
+(23) = Central Greyhound Lines, Inc. of New York.
+(72) = Grand Island Transit Corporation.
+★ = Interstate and Intrastate, local passengers will be carried.
+f = Flag stop.
+♦ = Interstate passengers only will be carried to or from these points on this trip.
+▲ = ? not explained
+⊙ = ? not explained
+↓ = arrow or sideways text down the column: passes without stopping, or runs by the other route that the column names
+↑ = arrow or sideways text up the column: passes without stopping, or runs by the other route that the column names
+
+[table 100] Albany—Syracuse—Rochester—Buffalo
+at: 0.04 0.13 0.96 0.75
+date: 1948-06-15
+clock: Standard Time
+text: READ DOWN; READ UP
+cols: - - - - - - - - - - | - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #2 = Express—This Trip—Will operate from June 15 to Sept. 12, inclusive
+note #15 = Express—This Trip—Will operate from June 15 to Sept. 12, inclusive
+note #4 = This trip will operate only from June 15th thru Sept. 11th inclusive
+note #18 = This trip will operate only from June 16th thru Sept. 12th inclusive
+note #5,#9 = Thru Coach New York City to Watertown
+note #13,#19 = Thru Coach Watertown to New York City
+note #7 = Via Utica. Interstate only from Albany to Syracuse
+note #17 = Via Utica. Interstate only from Syracuse to Albany
+note #8 = Express. Will operate from June 15 to Sept. 12, inclusive
+name #8 = The West Coast Express
+note #11 = Express. Will operate from June 15 to Sept. 12, inclusive
+name #11 = The Atlantic Express
+PM PM AM AM AM PM PM PM PM PM | ^ | PM AM AM AM AM AM PM PM PM PM
+1220p 1220p 800 800 750 1130p 1130p 1130p 950p 700p | lv ▲New York, N.Y. {(23)} ar | . 335 335 435 725 1020 100p 405p 540p 540p
+535p 535p 105p 105p 1255p 523 523 523 250 1245 | ar ▲Albany, N.Y. {(23)} lv | . 1035p 1035p 1100p 305 430 800 1055 1230p 1230p
+---
+1159 1159 800 . . 1159p 1159p 1159p . 615p | lv ▲Boston, Mass. {(23)} ar | 1045p . 535 535 735 1045 230p . 655p 655p
+610p 515p 210p . . 545 545 510 . 1230 | ar ▲Albany, N.Y. {(23)} lv | 525p . 1125p 1125p 215 445 810 . 100p 100p
+---
+640p 545p 230p 130p 125p 700 ♦610 535 300 1245 | lv ▲Albany, N.Y. {★} {(23)} ar | 455p 730p 1020p 1100p 200 430 ♦745 1035 1205p 1230p
+720p ↓ 310p ↓ 205p 740 ♦710 ↓ 340 125 | lv ▲Schenectady lv | ↑ 650p 940p 1020p ↑ 350 ♦645 955 1125 1150
+↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ | Gifford's Corners | ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+f ↓ f ↓ f f ↓ ↓ f f | Kelly's | ↑ f f f ↑ f ↑ f f f
+742p ↓ 332p 212p 227p 802 ↓ ↓ 402 147 | ▲Duanesburg | ↑ 628p 918p 958p ↑ 328 ↑ 933 1103 1128
+753p ↓ 343p 224p 238p 813 ↓ ↓ 413 158 | ▲Esperance | ↑ 617p 907p 947p ↑ 317 ↑ 921 1052 1117
+759p ↓ 349p 231p 244p 819 ↓ ↓ 419 204 | ▲Sloansville | ↑ 611p 901p 941p ↑ 311 ↑ 914 1046 1111
+809p ↓ 359p 241p 254p 829 ↓ ↓ 429 214 | ▲Carlisle | ↑ 601p 851p 931p ↑ 301 ↑ 904 1036 1101
+817p ↓ 407p 249p 302p 837 ↓ ↓ 437 222 | Sharon | ↑ 553p 843p 923p ↑ 253 ↑ 856 1028 1053
+f ↓ f f f f ↓ ↓ f f | Sharon Center | ↑ f f f ↑ f ↑ f f f
+826p ↓ 416p ■258p 311p ■846 ↓ ↓ 446 231 | ▲Sharon Springs Jct. | ↑ 544p 834p 914p ↑ 244 ↑ ■837 1019 1044
+f ↓ f f f f ↓ ↓ f f | Leesville | ↑ f f f ↑ f ↑ f f f
+839p ↓ 429p 321p 324p 909 ↓ ↓ 459 244 | ▲Cherry Valley | ↑ 531p 821p 901p ↑ 231 ↑ 824 1006 1031
+f ↓ f f f f ↓ ↓ f f | East Springfield | ↑ f f f ↑ f ↑ f f f
+f ↓ f f f f ↓ ↓ f f | Springfield | ↑ f f f ↑ f ↑ f f f
+852p ↓ 442p 334p 337p 922 ↓ ↓ 512 257 | Springfield Center | ↑ 518p 808p 848p ↑ 218 ↑ 811 953 1018
+f ↓ f f f f ↓ ↓ f f | ▲Warren | ↑ f f f ↑ f ↑ f f f
+#902p ↓ ‖452p 345p ‖347p #932 ↓ ↓ #522 #307 | ar ▲Richfield Springs lv | ↑ 508p 758p 838p ↑ 208 ↑ 800 943 1008
+912p ↓ 522p . 412p 947 ↓ ↓ 547 317 | lv ▲Richfield Springs ar | ↑ ‖443p #748p #828p ↑ #153 ↑ . #933 #958
+f ↓ f . f f ↓ ↓ f f | Brighton | ↑ f f f ↑ f ↑ . f f
+f ↓ f . f f ↓ ↓ f f | Winfield | ↑ f f f ↑ f ↑ . f f
+932p ↓ 542p . 432p 1007 ↓ ↓ 607 337 | W. Winfield | ↑ 423p 728p 808p ↑ 133 ↑ . 913 938
+938p ↓ 548p . 438p 1013 ↓ ↓ 613 343 | ▲Bridgewater | ↑ 417p 722p 802p ↑ 127 ↑ . 907 932
+↓ ↓ ↓ . 451p ↓ ↓ ↓ 626 . | Clayville | ↑ ↑ 709p ↑ ↑ ↑ ↑ . 854 ↑
+↓ ↓ ↓ . 456p ↓ ↓ ↓ 631 . | Sauquoit | ↑ ↑ 704p ↑ ↑ ↑ ↑ . 849 ↑
+↓ ↓ ↓ . 459p ↓ ↓ ↓ 634 . | Chadwicks | ↑ ↑ 701p ↑ ↑ ↑ ↑ . 846 ↑
+↓ ↓ ↓ . 515p ↓ ♦946 ↓ 650 . | ar ▲Utica lv | ↑ ↑ 645p ↑ ↑ ↑ ♦419 . 830 ↑
+951p ↓ 601p . . 1026 ↓ ↓ . 356 | Sangerfield | ↑ 404p . 749p ↑ 114 ↑ . . 919
+1004p ↓ 614p . . 1039 ↓ ↓ . 409 | ▲Madison | ↑ 351p . 736p ↑ 101 ↑ . . 906
+↓ ↓ 626p . . 1051 ↓ ↓ . ↓ | ▲Hamilton | ↑ ↑ . 724p ↑ ↑ ↑ . . 854
+1008p ↓ 638p . . 1103 ↓ ↓ . 413 | ▲Bouckville | ↑ 347p . 712p ↑ 1257 ↑ . . 842
+f ↓ f . . f ↓ ↓ . f | Pine Woods | ↑ f . f ↑ f ↑ . . f
+f ↓ f . . f ↓ ↓ . f | Morrisville Station | ↑ f . f ↑ f ↑ . . f
+1016p ↓ 646p . . 1111 ↓ ↓ . 421 | ▲Morrisville | ↑ 339p . 704p ↑ 1249 ↑ . . 834
+1028p ↓ 658p . . 1123 ↓ ↓ . 433 | ▲Nelson | ↑ 327p . 652p ↑ 1237 ↑ . . 822
+1035p ↓ 705p . . 1130 ↓ ↓ . 440 | ▲Cazenovia | ↑ 320p . 645p ↑ 1230 ↑ . . 815
+f ↓ f . . f ↓ ↓ . f | Oran | ↑ f . f ↑ f ↑ . . f
+1052p ↓ 722p . . 1147 ↓ ↓ . 457 | Manlius | ↑ 303p . 628p ↑ 1213 ↑ . . 758
+1057p ↓ 727p . . 1152 f ↓ . 502 | Fayetteville | ↑ 258p . 623p ↑ 1208 ♦f . . 753
+#1120p #945p #750p . . ‖1215p ♦1130 ‖935 . ‖525 | ar ▲Syracuse lv | 1255p 235p . 600p 1000p 1145p ♦235 . . 730
+1130p 1000p 805p . . 1240p 1159 1000 . 550 | lv ▲Syracuse ar | ‖1225p #215p . ‖530p ‖940p #1125p #225 . . ‖700
+f ↓ f . . f f ↓ . f | Camillus | ↑ f . f ↑ f f . . f
+1202 ↓ 839p . . 114p 1234p ↓ . 624 | ▲Elbridge | ↑ 141p . 456p ↑ 1051p 151 . . 626
+1221 ↓ 859p . . 134p 1254p ↓ . 644 | ▲Auburn | ↑ 121p . 436p ↑ 1031p 131 . . 606
+1250 ↓ 929p . . 204p 124p ↓ . 714 | ▲Seneca Falls | ↑ 1251p . 406p ↑ 1001p 101 . . 536
+1257 ↓ 936p . . 211p 131p ↓ . 721 | ▲Waterloo | ↑ 1244p . 359p ↑ 954p 1254 . . 529
+111 ↓ 950p . . 225p 145p ↓ . 735 | ▲Geneva | ↑ 1230p . 345p ↑ 940p 1240 . . 515
+140 #1159p 1020p . . 255p 215p #1159 . 805 | ar ▲Canandaigua lv | 1025 1200p . 315p 740p 910p 1210 . . 445
+140 1215 1020p . . 255p 215p 1215p . 805 | lv ▲Canandaigua ar | #1015 1200p . 315p #730p 910p 1210 . . 445
+↓ ↓ ↓ . . 300p ↓ ↓ . ↓ | U.S. Government Hospital | ↑ 1155 . 310p ↑ ↑ ↑ . . ↑
+158 ↓ 1038p . . 318p 233p ↓ . 823 | ▲Victor | ↑ 1137 . 252p ↑ 852p 1152p . . f
+210 ↓ 1050p . . 330p 245p ↓ . 835 | Bushnell Basin | ↑ 1125 . 240p ↑ 840p 1140p . . f
+216 ↓ 1056p . . 336p 251p ↓ . 841 | ▲Pittsford | ↑ 1119 . 234p ↑ 834p 1134p . . f
+#235 ↓ #1115p . . #355p #310p ↓ . 900 | ar ▲Rochester {★} {(23)} lv | ↑ 1100 . 215p ↑ 815p 1115p . . 355
+250 ↓ 1130p . . 410p 325p ↓ . ⊙930 | lv ▲Rochester {★} {(23)} ar | ↑ #1045 . #200p ↑ #800p #1100p . . #340
+f ↓ 1155p . . 437p 352p ↓ . 957 | Spencerport | ↑ 1016 . 131p ↑ 731p ↑ . . ↑
+335 ↓ 1210 . . 455p 410p ↓ . 1015 | ▲Brockport | ↑ 959 . 114p ↑ 714p 1014p . . 300
+f ↓ 1219 . . 505p 420p ↓ . 1025 | ▲Holley | ↑ 949 . 104p ↑ 704p 1004p . . 251
+f ↓ 1227 . . 514p 429p ↓ . 1034 | ▲Fancher | ↑ 941 . 1256p ↑ 656p 956p . . 242
+405 ↓ 1237 . . 524p 439p ↓ . 1044 | lv ▲Albion lv | ↑ 931 . 1246p ↑ 646p 946p . . 232
+420 ↓ 1256 . . 543p 458p ↓ . 1103 | ▲Medina | ↑ 912 . 1227p ↑ 627p 927p . . 214
+430 ↓ 106 . . 554p 509p ↓ . 1114 | ▲Middleport | ↑ 901 . 1216p ↑ 616p 916p . . 205
+440 ↓ 116 . . 605p 520p ↓ . 1125 | ▲Gasport | ↑ 850 . 1205p ↑ 605p 905p . . 155
+453 ↓ 129 . . 620p 535p ↓ . 1140 | ▲Lockport | ↑ 835 . 1150 ↑ 550p 850p . . 140
+503 ↓ 139 . . 630p 545p ↓ . 1150 | Millersport | ↑ 825 . 1140 ↑ 540p 840p . . 130
+540 245 215 . . 710p 625p 245p . 1230p | ar ▲Buffalo, N.Y. Grey. Term., 672 Main St. {★} {(23)} lv | 745 745 . 1100 500p 500p 800p . . 100
+---
+630 . . . . 720p 630p 300p . 1245p | lv Buffalo, N.Y. {(19)} {(72)} ar | 720 720 . 1022 325p 325p 740p . . 1225
+725 . . . . 812p 722p 355p . 137p | ar Niagara Falls {(72)} lv | 625 625 . 930 230p 230p 630p . . 1100p
+215p . . . . . . 1145p . . | ar Detroit, Mich. {(19)} lv | 1045p 1045p . . 630 630 1045 . . 445p
+---
+630 300 300 . . 715p 715p 345p . . | lv Buffalo, N.Y. {(23)} ar | 710 710 . . 415p 415p 725p . . 1250
+1230p 845 845 . . 110 110 950p . . | ar Cleveland, Ohio {(21)} lv | 115 115 . . 945 945 120p . . 650p
+445p 120p 120p . . 445 445 230 . . | ar Toledo, Ohio lv | 904p 904p . . 540 540 900 . . 250p
+625p 230p 230p . . 635 635 635 . . | ar Detroit, Mich. lv | 700p 700p . . 1245 1245 700 . . 1240p
+1055p 725p 725p . . 1055 1055 735 . . | ar Chicago, Ill. {(21)} lv | 1245p 1245p . . 1015p 1015p 1245 . . 645

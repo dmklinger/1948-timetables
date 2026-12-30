@@ -1,0 +1,139 @@
+format: 2
+page: bus_0089
+printed: 85
+kind: timetable
+company: Central Greyhound Lines
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+(21) = Central Greyhound Lines, Inc.
+(23) = Central Greyhound Lines, Inc. of New York. (23) or ‡
+(30) = Pennsylvania Greyhound Lines, Inc.
+f = Flag stop.
+# = Rest stop.
+⊙ = Change buses, stop-over permitted.
+‖ = Lunch stop.
+= = Service temporarily suspended account of road construction.
+↓ = arrow printed down the column: passes without stopping, or runs by the other route that the column names
+↑ = arrow printed up the column: passes without stopping, or runs by the other route that the column names
+↷ = curved arrow: the column goes on in the neighbouring column
+↶ = curved arrow: the column comes from the neighbouring column
+
+[note] Printed beside the station names: Interstate and Intrastate.
+[note] MISPRINT? Table 102, columns #9 and #12: Stroudsburg and E. Stroudsburg are printed 3 37 and 3 31 PM (#9) and 10 42 and 10 36 AM (#12), the later time at the station listed first, with Del. Water Gap 3 44 PM and 10 49 AM.
+[note] MISPRINT? Table 102, column #16 read up: E. Stroudsburg 12 14 PM and Stroudsburg 12 08 PM, after Del. Water Gap 12 01 PM, so the order of the two goes back; column #19 likewise E. Stroudsburg 6 29 PM and Stroudsburg 6 23 PM after Del. Water Gap 6 16 PM.
+
+[table 102] Rochester—Syracuse—Philadelphia, Via Ithaca—Binghamton—Scranton
+at: 0.04 0.05 0.96 0.81
+date: 1948-06-15
+clock: Standard time
+text: READ DOWN; READ UP
+cols: - - - - - - - - - - - - | - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #1,#3,#4,#6,#7,#9,#10,#11,#13,#14,#16,#17,#21,#23 = Via Syracuse (between Geneva and Waterloo)
+note #2,#5,#8,#15,#18,#20,#22 = Via Ithaca (between Geneva and Lisle)
+note #3 = Via Scranton and Wilkes-Barre
+note #7,#10,#13,#17 = Via Wilkes-Barre (between Binghamton and Wilkes-Barre)
+note #1,#4,#6,#9,#11,#12,#14,#16,#18,#19,#23 = Via Scranton (between Scranton and Easton)
+note #21 = Via Wilkes-Barre and Scranton
+PM PM PM AM AM AM AM AM AM AM AM AM | ^ | PM PM PM PM AM PM PM AM AM AM PM
+1115p 715p 615p 1100 1100 900 900 700 530 350 350 . | lv Rochester, N.Y. {(23)} ar | 810p 810p 700p 955p 235 1155p . 845 1010 1115 1215p
+1134p 734p 634p 1119 1119 919 919 719 549 f f . | Pittsford | 751p 751p f 936p 216 1139p . f 951 ↑ 1156
+1140p f 640p 1125 1125 925 925 725 555 f f . | Bushnell Basin | 745p 745p f 930p 210 f . 820 945 ↑ 1150
+1152p 752p 652p 1137 1137 937 937 737 607 f f . | Victor | 733p 733p 623p 918p 158 1122p . 808 933 ↑ 1138
+1210 810p 710p 1200p 1155 955 955 755 625 445 445 . | Canandaigua | 715p 715p 605p 900p 140 1105p . 750 915 955 1115
+1240 840p 740p 1230p 1225p 1025 1025 825 655 515 515 . | Geneva | 645p 645p 535p 830p 111 1035p . 720 845 925 1045
+↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ . | Alleman Corner | ↑ ↑ f ↑ ↑ f . f ↑ f ↑
+↓ 906p ↓ ↓ 1251p ↓ ↓ 851 ↓ ↓ ↓ . | Sampson (Navy Base) | ↑ ↑ 509p ↑ ↑ ↑ . 654 ↑ 859 ↑
+↓ 914p ↓ ↓ 1259p ↓ ↓ 859 ↓ ↓ ↓ . | Willard | ↑ ↑ 501p ↑ ↑ ↑ . 646 ↑ 851 ↑
+↓ 920p ↓ ↓ 105p ↓ ↓ 905 ↓ ↓ ↓ . | Ovid | ↑ ↑ 455p ↑ ↑ 1005p . 640 ↑ 845 ↑
+↓ 933p ↓ ↓ 118p ↓ ↓ 918 ↓ ↓ ↓ . | Interlaken | ↑ ↑ 442p ↑ ↑ 952p . 627 ↑ 832 ↑
+↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ . | Covert | ↑ ↑ f ↑ ↑ f . f ↑ f ↑
+↓ 945p ↓ ↓ 130p ↓ ↓ 930 ↓ ↓ ↓ . | Trumansburg | ↑ ↑ 430p ↑ ↑ 940p . 615 ↑ 819 ↑
+↓ 951p ↓ ↓ 136p ↓ ↓ 936 ↓ ↓ ↓ . | Jacksonville | ↑ ↑ 424p ↑ ↑ 934p . 609 ↑ 814 ↑
+↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ . | County Home | ↑ ↑ f ↑ ↑ f . f ↑ f ↑
+↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ . | I. O. O. F. Home | ↑ ↑ f ↑ ↑ f . f ↑ f ↑
+↓ #1006p ↓ ↓ #151p ↓ ↓ #951 ↓ ↓ ↓ . | ar Ithaca lv | ↑ ↑ 409p ↑ ↑ 919p . 544 ↑ 759 ↑
+↓ 1016p ↓ ↓ 201p ↓ ↓ 1001 ↓ ↓ ↓ . | lv Ithaca ar | ↑ ↑ #359p ↑ ↑ #909p . 544 ↑ #749 ↑
+↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ . | Slaterville Springs | ↑ ↑ f ↑ ↑ f . f ↑ f ↑
+↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ . | Caroline | ↑ ↑ f ↑ ↑ f . f ↑ f ↑
+↓ 1048p ↓ ↓ 233p ↓ ↓ 1033 ↓ ↓ ↓ . | Richford | ↑ ↑ 327p ↑ ↑ 837p . 512 ↑ 717 ↑
+↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ . | Centerlisle | ↑ ↑ f ↑ ↑ f . f ↑ f ↑
+1254 ↓ 754p 1244p ↓ 1039 1039 ↓ 709 529 529 . | Waterloo | 631p 631p ↑ 816p 1257 ↑ . ↑ 831 ↑ 1031
+101 ↓ 801p 1251p ↓ 1046 1046 ↓ 716 536 536 . | Seneca Falls | 624p 624p ↑ 809p 1250 ↑ . ↑ 824 ↑ 1024
+131 ↓ 831p 121p ↓ 1116 1116 ↓ 746 606 606 . | Auburn | 554p 554p ↑ 739p 1221 ↑ . ↑ 754 ↑ 954
+151 ↓ 851p 141p ↓ 1136 1136 ↓ 806 626 626 . | Elkbridge | 534p 534p ↑ 719p 1202 ↑ . ↑ 734 ↑ 934
+⊙225 ↓ ⊙925p ⊙215p ↓ ⊙1210p ⊙1210p ↓ ⊙840 ⊙700 ⊙700 . | ar Syracuse lv | ⊙500p ⊙500p ↑ ⊙645p ⊙1130p ↑ . ↑ ⊙700 ↑ ⊙900
+---
+235 ↓ 945p 300p ↓ 100p 100p ↓ 915 715 715 . | lv Syracuse ar | 410p 410p ↑ 645p 955p ↑ . ↑ 630 ↑ 840
+259 ↓ 1009p 324p ↓ 124p 124p ↓ 939 739 739 . | Lafayette | 346p 346p ↑ 621p 931p ↑ . ↑ 606 ↑ 816
+311 ↓ 1021p 336p ↓ 136p 136p ↓ 951 751 751 . | Tully | 334p 334p ↑ 609p 919p ↑ . ↑ 554 ↑ 804
+f ↓ f f ↓ f f ↓ f f f . | Baltimore | f f ↑ f f ↑ . ↑ f ↑ f
+f ↓ f f ↓ f f ↓ f f f . | Randall Corners | f f ↑ f f ↑ . ↑ f ↑ f
+331 ↓ 1041p 356p ↓ 156p 156p ↓ 1011 811 811 . | Homer | 314p 314p ↑ 549p 859p ↑ . ↑ 534 ↑ 744
+337 ↓ 1047p 402p ↓ 202p 202p ↓ 1017 817 817 . | Cortland | 308p 308p ↑ 543p 853p ↑ . ↑ 528 ↑ 738
+f ↓ f f ↓ f f ↓ f f f . | Blodgett Mills | f f ↑ f f ↑ . ↑ f ↑ f
+f ↓ f f ↓ f f ↓ f f f . | Messengerville | f f ↑ f f ↑ . ↑ f ↑ f
+402 ↓ 1112p 427p ↓ 227p 227p ↓ 1042 842 842 . | Marathon | 243p 243p ↑ 518p 828p ↑ . ↑ 503 ↑ 713
+f ↓ f f ↓ f f ↓ f 847 847 . | Killawog | f f ↑ f f ↑ . ↑ f ↑ f
+414 ↓ 1124p 439p ↓ 239p 239p ↓ 1054 854 854 . | Lisle Jct. | 231p 231p ↑ 506p 816p ↑ . ↑ 451 ↑ 701
+↓ 1108p ↓ ↓ 253p ↓ ↓ 1053 ↓ ↓ ↓ . | Lisle | ↑ ↑ 307p ↑ ↑ ↑ . 452 ↑ 657 ↑
+418 1113p 1128p 443p 258p 243p 243p 1058 1058 858 858 . | Whitney Point | 227p 227p 302p 502p 812p 817p . f 447 652 657
+432 f 1142p 457p f 257p 257p f 1112 912 912 . | Castle Creek | 213p 213p 248p 448p 758p 812p . f 433 638 643
+f f f f f f f f f f f . | Glen Castle | f f f f f f . f f f f
+#450 #1145p #1159p #515p #330p #315p #315p ‖1130 ‖1130 #930 #930 . | ar Binghamton lv | 155p 155p 230p 430p 740p 758p . 415 415 620 625
+---
+500 1205 1210 530p 345p 330p 330p 1155 1155 940 940 715 | lv Binghamton, N.Y. ar | #145p #145p #220p #420p #720p #730p 1010p #405 #405 ↶ #610
+527 1232 1237 557p 415p 357p 357p 1222p 1225p 1007 1007 745 | Great Bend, Pa. {(23)} {(21)} | 118p 118p 153p 353p 653p 703p 940p 338 338 . 543
+528 1233 1238 558p 417p 358p 358p 1223p 1227p 1008 1008 747 | Hallstead | 117p 117p 152p 352p 652p 702p 938p 337 337 . 542
+538 1243 1248 608p 428p 408p 408p 1233p 1238p 1018 1018 758 | New Milford | 107p 107p 142p 342p 642p 652p 927p 327 327 . 532
+540 1245 1250 610p 430p 410p 410p 1235p 1240p 1020 1020 800 | Summit | 105p 105p 140p 340p 640p 650p 925p 325 325 . 530
+546 1251 1256 616p ↓ 416p 416p 1241p ↓ 1026 1026 ↓ | Heart Lake | 1259p 1259p 134p 334p 634p 644p ↑ 319 319 . 524
+555 100 105 625p ↓ 425p 425p 1250p ↓ 1035 1035 ↓ | Montrose | 1250p 1250p 125p 325p 625p 635p ↑ 310 310 . 515
+600 105 110 630p ↓ 430p 430p 1255p ↓ 1040 1040 ↓ | South Montrose | 1245p 1245p 120p 320p 620p 630p ↑ 305 305 . 510
+f f f f ↓ f f f ↓ f f ↓ | Louden Hill | f f f f f f ↑ f f . f
+606 111 116 636p ↓ 436p 436p 101p ↓ 1046 1046 ↓ | Dimock | 1239p 1239p 114p 314p 614p 624p ↑ 259 259 . 504
+612 117 122 642p ↓ 442p 442p 107p ↓ 1052 1052 ↓ | Springville | 1233p 1233p 108p 308p 608p 618p ↑ 253 253 . 458
+616 121 126 646p ↓ 446p 446p 111p ↓ 1056 1056 ↓ | Lynn | 1229p 1229p 104p 304p 604p 614p ↑ 249 249 . 454
+622 127 132 652p ↓ 452p 452p 117p ↓ 1102 1102 ↓ | Lemon | 1223p 1223p 1258p 258p 558p 608p ↑ 243 243 . 448
+625 130 135 655p ↓ 455p 455p 120p ↓ 1105 1105 ↓ | Lake Carey | 1220p 1220p 1255p 255p 555p 605p ↑ 240 240 . 445
+633 138 143 703p ↓ 503p 503p 128p ↓ 1113 1113 ↓ | Tunkhannock | 1212p 1212p 1247p 247p 547p 557p ↑ 232 232 . 437
+641 146 151 711p ↓ 511p 511p 136p ↓ 1121 1121 ↓ | Osterhout | 1204p 1204p 1239p 239p 539p 549p ↑ 224 224 . 429
+= = = = = = ↓ = = ↓ = = | Alford | ↑ = = = ↑ = = = = . =
+= = = = = = ↓ = = ↓ = = | Kingsley | ↑ = = = ↑ = = = = . =
+= = = = 512p = ↓ = 122p ↓ = 842 | Nicholson | ↑ = = = ↑ = 843p = = . =
+= = = = 523p = ↓ = 133p ↓ = 853 | Factoryville | ↑ = = = ↑ = 832p = = . =
+= = = = 526p = ↓ = 136p ↓ = 856 | La Plume | ↑ = = = ↑ = 829p = = . =
+= = = = 530p = ↓ = 140p ↓ = 900 | Dalton | ↑ = = = ↑ = 825p = = . =
+704 209 214 734p 537p 534p ↓ 159p 147p ↓ 1144 907 | Clark's Summit | ↑ 1141 1216p 216p ↑ 526p 818p 201 201 . 406
+---
+⊙720 ⊙225 #230 ⊙750p ⊙555p ⊙550p ↓ ⊙215p ⊙205p ↓ ⊙1159 ⊙925 | ar Scranton {(21)} lv | ↑ ⊙1125 ⊙1159 ⊙200p ↑ ⊙510p ⊙800p ⊙145 145 . ⊙350
+730 ↷ 245 900p ↷ 615p ↓ ↷ 225p ↓ 1230p 930 | lv Scranton {(30)} ar | ↑ 1050 ↶ 120p ↑ 435p 735p ↶ #132 . 257
+747 . ↓ 917p . 632p ↓ . 242p ↓ 1247p 947 | Daleville Jct. | ↑ 1033 . 103p ↑ 418p 718p . ↑ . 240
+804 . ↓ 934p . 649p ↓ . 259p ↓ 104p 1004 | Tobyhanna | ↑ 1016 . 1246p ↑ 401p 701p . ↑ . 223
+813 . ↓ 943p . 658p ↓ . ↓ ↓ 113p ↓ | Mt. Pocono | ↑ 1007 . ↑ ↑ 352p ↑ . ↑ . 214
+↓ . ↓ ↓ . ↓ ↓ . 316p ↓ ↓ 1021 | Henryville | ↑ ↑ . 1229p ↑ ↑ 644p . ↑ . ↑
+817 . ↓ 947p . 702p ↓ . ↓ ↓ 117p ↓ | Swiftwater | ↑ 1003 . ↑ ↑ 348p ↑ . ↑ . 210
+f . ↓ f . f ↓ . ↓ ↓ f ↓ | Tannersville | ↑ f . ↑ ↑ f ↑ . ↑ . f
+828 . ↓ 958p . 713p ↓ . ↓ ↓ 128p ↓ | Bartonsville | ↑ 952 . ↑ ↑ 337p ↑ . ↑ . 159
+836 . ↓ 1006p . 721p ↓ . 337p ↓ 136p 1042 | Stroudsburg | ↑ 944 . 1208p ↑ 329p 623p . ↑ . 151
+842 . ↓ 1012p . 727p ↓ . 331p ↓ 142p 1036 | E. Stroudsburg | ↑ 938 . 1214p ↑ 323p 629p . ↑ . 145
+849 . ↓ 1019p . 734p ↓ . 344p ↓ 149p 1049 | Del. Water Gap | ↑ 931 . 1201p ↑ 316p 616p . ↑ . 138
+↓ . ↓ ↓ . ↓ 516p . ↓ 1126 ↓ ↓ | Hoben Heights | 1159 ↑ . ↑ 534p ↑ ↑ . ↑ . ↑
+↓ . ↓ ↓ . ↓ 521p . ↓ 1131 ↓ ↓ | Falls | 1154 ↑ . ↑ 529p ↑ ↑ . ↑ . ↑
+↓ . ↓ ↓ . ↓ 531p . ↓ 1141 ↓ ↓ | Ransom | 1144 ↑ . ↑ 519p ↑ ↑ . ↑ . ↑
+↓ . ↓ ↓ . ↓ 538p . ↓ 1148 ↓ ↓ | Coxton Yards | 1137 ↑ . ↑ 512p ↑ ↑ . ↑ . ↑
+↓ . ↓ ↓ . ↓ 542p . ↓ 1152 ↓ ↓ | West Pittston | 1133 ↑ . ↑ 508p ↑ ↑ . ↑ . ↑
+↓ . ↓ ↓ . ↓ 545p . ↓ 1155 ↓ ↓ | Exeter | 1130 ↑ . ↑ 505p ↑ ↑ . ↑ . ↑
+↓ . ↓ ↓ . ↓ 548p . ↓ 1158 ↓ ↓ | Wyoming | 1127 ↑ . ↑ 502p ↑ ↑ . ↑ . ↑
+↓ . ↓ ↓ . ↓ 555p . ↓ 1205p ↓ ↓ | Forty Fort | 1120 ↑ . ↑ 455p ↑ ↑ . ↑ . ↑
+↓ . ↓ ↓ . ↓ 559p . ↓ 1209p ↓ ↓ | Kingston | 1116 ↑ . ↑ 451p ↑ ↑ . ↑ . ↑
+↓ . ↓ ↓ . ↓ ‖605p . ↓ ‖1215p ↓ ↓ | ar Wilkes-Barre lv | 1110 ↑ . ↑ 445p ↑ ↑ . 1252 . ↑
+↓ . 325 ↓ . ↓ 630p . ↓ 1245p ↓ ↓ | lv Wilkes-Barre ar | ‖1042 ↑ . ↑ ‖412p ↑ ↑ . 1252 . ↑
+---
+#929 . #511 #1059p . #814p #816p . #424p #231p #229p #1129 | ar Easton lv | 856 851 . 1121 226p 236p 536p . 1106p . 1258
+939 . 521 1109p . 824p 826p . 434p 241p 239p 1139 | lv Easton ar | #846 #841 . #1111 #216p #226p #526p . #1056p . #1248
+f . f f . f f . f f f f | Ottsville | f f . f f f f . f . f
+1031 . 613 1201 . 916p 918p . 526p 333p 331p 1231p | Doylestown | 754 749 . 1019 124p 134p 434p . 1004p . 1156p
+1053 . 635 1223 . 938p 940p . 548p 355p 353p 1253p | Willow Grove | 732 727 . 957 102p 112p 412p . 942p . 1134p
+1130 . 712 100 . 1015p 1017p . 625p 432p 430p 130p | ar Philadelphia (Brd. St. Sta.) {(30)} lv | 650 645 . 915 1220p 1230p 330p . 900p . 1100p
