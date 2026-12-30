@@ -1,0 +1,107 @@
+format: 2
+page: rail_0604
+printed: 594
+kind: timetable, ship
+company: The Peninsular & Occidental Steamship Co.; Cape Fear Railways, Inc.; Columbia, Newberry & Laurens Railroad; Rockingham Railroad; Mississippi & Alabama Railroad
+text: The shortest, most dependable and most popular route between the United States and Cuba for more than 40 years. United States fast mail routes for Cuba and the West Indies via Miami, Fla.
+
+[skipped] map of the Peninsular and Occidental S.S. Co. and connections (names connecting steamship lines and Florida Motor Lines via Overseas Highway to Miami); officers and traffic representatives of the companies
+
+[note] P. & O. General offices: 601 Florida Nat'l Bank Bldg (P. O. Box 479), Jacksonville 1, Fla. Havana, Cuba: Espigon del Arsenal. Miami 8, Fla.: Municipal Pier No. 2.
+
+[table PO1] Miami-Havana, S.S. "Florida", spring and summer schedules, Miami to Havana
+at: 0.54 0.51 0.96 0.62
+date: 1948-04-05
+clock: Eastern
+company: The Peninsular & Occidental Steamship Co.
+cols: - -
+days: Monday Friday
+kind #1,#2 = ship
+name #1,#2 = S.S. "Florida"
+600p 600p | lv Miami
+800 800 | ar Havana {Tuesday, Saturday}
+
+[table PO2] Miami-Havana, S.S. "Florida", spring and summer schedules, Havana to Miami
+at: 0.54 0.59 0.96 0.63
+date: 1948-04-05
+clock: Eastern
+company: The Peninsular & Occidental Steamship Co.
+cols: - -
+days: Thursday Sunday
+kind #1,#2 = ship
+name #1,#2 = S.S. "Florida"
+600p 600p | lv Havana
+830 830 | ar Miami {Friday, Monday}
+
+[note] All schedules subject to change, cancellation, or individual postponement without notice. Eastern Standard time.
+
+[table CF1] Fort Bragg-Fort Junction
+at: 0.12 0.68 0.53 0.74
+date: 1948-03
+clock: Eastern
+company: Cape Fear Railways, Inc.
+cols: - | -
+note #1,#2 = Special train service all hours.
+. | 0 lv Fort Bragg, N.C. ar | .
+. | 2 ar Fort Junction¹ lv | .
+
+[table CF2] Fort Bragg-Skibo
+at: 0.12 0.75 0.53 0.81
+date: 1948-03
+clock: Eastern
+company: Cape Fear Railways, Inc.
+cols: - | -
+note #1,#2 = Special train service all hours.
+. | 0 lv Fort Bragg, N.C. ar | .
+. | 9 ar Skibo² lv | .
+
+[note] Cape Fear Railways: General Offices--Fort Bragg, N.C. STANDARD--Eastern time. Connections.--¹ With Atlantic Coast Line R.R. ² With Aberdeen & Rockfish R.R. (Seaboard at Aberdeen, or Norfolk Southern at Aberdeen or Fayetteville, N.C.)
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+f = stops on signal.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[table CNL] Columbia, Newberry & Laurens Railroad
+at: 0.54 0.78 0.96 0.90
+date: 1948-03
+clock: Eastern
+company: Columbia, Newberry & Laurens Railroad
+cols: 12 | 13
+kind 12,13 = mixed
+= STANDARD--Eastern time.
+. | 0 lv Columbia¹ {+ ♁} ar | .
+*1030 | 1.6 Gervais Street {♁} | 715p
+1100 | 10.6 Irmo | 650p
+f1115 | 18.1 White Rock | f633p
+1132 | 23.0 Chapin {♁} | 625p
+1148 | 28.5 Little Mountain {♁} | 614p
+1210p | 35.9 Prosperity⁴ {+ ♁} | 555p
+1237p | 43.1 Newberry⁴ {+ ♁} | 535p
+117p | 59.6 Goldville {♁} | 442p
+144p | 65.5 Clinton² {+ ♁} | 423p
+210p | 75.0 ar Laurens³ {+ ♁} lv | *345p
+
+[note] Columbia, Newberry & Laurens: in the row of Columbia the word "Mixed." stands in the columns of Nos. 12 and 13 in place of a time. Gervais Street is printed in italics.
+[note] Connections (Columbia, Newberry & Laurens).--¹ With railroads diverging. ² With S. A. L. R.R. ³ With Charles. & West. Car. Ry. ⁴ With So. Ry.
+
+[note] ROCKINGHAM RAILROAD. (Atlantic Coast Line Railroad Lines.) Rockingham to Gibson¹ (19 miles) and Bennettsville² (31 miles). Freight service only. October, 1947. Connection.--¹ With A. C. L. R.R. and Seaboard Air Line R.R. ² With A. C. L. R.R.
+[note] MISSISSIPPI & ALABAMA RAILROAD. Trains leave Vinegar Bend¹, Ala., *9 05 a.m., †4 45 p.m., arrive Leakesville, Miss. (17 miles), 10 15 a.m., 5 55 p.m. Returning, leave Leakesville *7 30 a.m., †3 15 p.m., arrive Vinegar Bend 8 40 a.m., 4 25 p.m. * Daily; † daily, except Sunday. March, 1948. Central time. Connection.--¹ With Gulf, Mobile & Ohio R.R.
+
+[table said] Vinegar Bend-Leakesville
+from: note
+clock: Central
+company: Mississippi & Alabama Railroad
+cols: - -
+*905 †445p | lv Vinegar Bend¹
+1015 555p | 17 ar Leakesville
+
+[table said] Leakesville-Vinegar Bend
+from: note
+clock: Central
+company: Mississippi & Alabama Railroad
+cols: - -
+*730 †315p | lv Leakesville
+840 425p | ar Vinegar Bend
