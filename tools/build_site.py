@@ -1312,6 +1312,7 @@ def main():
                 c[3]=(beside,1); continue
             if (not c[3] or c[3][1] or c[3][0].startswith('station')) and not c[2]&2048 and (s_:=stations.theirs((PL[pid[kk(c[1])]][0],c[1][1]),of_[j] or [x['op']],c[1]==l[at[0]][1] or c[1]==l[at[-1]][1],c[3] and c[3][0],x['op'])) and s_!=(c[3] or ('',))[0]: c[3]=(s_,1); n_+=1
     print('stations by stations.txt',n_)
+    if none:=[(A[x['t']][1],x['op'],x['no'],x['tn']) for x in keep if not x['q']]: raise SystemExit(f'trips that lost all their stops: {none}')
     for x in (keep[i] for i in order):
         if x['t'] not in tab: t,pg,_=A[x['t']]; k_=SEEN['kinds'][x['t']]; tab[x['t']]=len(TB); TB.append([int(t['mode']=='train'),ops.setdefault(firm_of[x['t']]['firm'],len(ops)),t['table'],t['effective'],pg,int(k_['kind']=='summary')+2*bool(k_['foreign'])])
         place_[x['i']]=(len(E['n']),x['q'][0][0]//1440)

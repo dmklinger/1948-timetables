@@ -939,7 +939,10 @@ def fetched(keep):
                 its=[(abs(c[0]-y['q'][j][0]),y['no']) for y,m,j in at[town(a),a[0]%DAY] if not m&n for c in (y['q'][:j] if e else y['q'][j+1:]) if town(c)==town(b)]
                 between=any(m==n and same(x,y) and any(town(c)!=town(b) and 0<abs(c[0]-y['q'][j][0])<hop for c in (y['q'][j+1:] if e else y['q'][:j])) for near in range(-5,6) for y,m,j in at[town(b),(b[0]+near)%DAY])      # a full table has it on the way there
                 if its and hop>=45+min(its)[0] and not between: cut.append((x,e,q[:k+1] if e else q[k:])); show.append(f"{x['op'][:12]} {x['no']} without {f(a)} ({f(b)}) and {len(q)-k-2 if e else k-1} more: {min(its)[1]}"); break
-    for x,e,q in cut: x['q']=[c for c in x['q'] if any(c is o for o in q)]
+    for x,e,q in cut:
+        left=[c for c in x['q'] if any(c is o for o in q)]
+        if len(left)>1: x['q']=left      # cut at both ends, nothing of the train would be left: then the second end stays
+        else: print('not cut at its other end as well',x['op'],x['no'],[f(c) for c in x['q']])
     print('a town that belongs to the train before or after',len(show),show)
 def look(keep,page):
     """Finds the kinds of the tables and the trains and buses that the columns ride in -> dict(kinds {t: ...}, train, bus: Trains, home {stop: (column, place in it)})"""
