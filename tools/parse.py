@@ -48,6 +48,14 @@ def feeders(rows):
             if j>i and 0<=k<len(B) and not any(map(road,B[k][0])) and town(B[k][0][0 if end else -1])==town(B[i][0][end]): of|={r['line']:(n,B[n][1]) for n in range(i,j+1) for r in B[n][0]}
             i=j+1
     return of
+def aside_rows(L,info):
+    """a town by itself between two lines, off the way of the train: Excelsior Springs 6:45 | St. Joseph 10:15 | Kansas City 7:50. The train runs on from the row above it to the row below it, and the time between does not fit there: it is a connection. A town that stands in the column twice is where a branch begins (Navajas 4:30 | Cardenas 6:00 | Navajas 4:38 | Jaguey 6:00)"""
+    T=[(r['line'],info[r['line']]['stretch'],x['min'],r['stop']['name'],bool(x.get('signs'))) for r,x in L if x and x['t']=='time' and r['type']=='stop' and not x.get('split')]; out=set()
+    a=T[0] if T else None
+    for b,c in zip(T[1:],T[2:]):
+        if a[1]!=b[1]!=c[1] and sum(plain_town(z[3])==plain_town(b[3]) for z in T)==1 and 0<(c[2]-a[2])%1440<=180 and (b[2]-a[2])%1440>(c[2]-a[2])%1440: out.add(b[0])
+        else: a=b
+    return out
 def date(s):
     if m:=re.search(r'(19\d\d)-(\d\d)(?:-(\d\d))?',s): return m[0]
     if m:=re.search(r'(?i)\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*(\d{1,2})?\s*,?\s*(19[34]\d)',s): return f'{m[3]}-{MON[m[1].lower()]:02}'+(f'-{int(m[2]):02}' if m[2] else '')
@@ -258,6 +266,7 @@ def table(P,t,i,far):
         whole=lambda n:number if number and '-' in number and n!=number and set(n.split('-'))<=set(number.split('@')[0].split('-')) else n      # a column headed 55-53, and [53] where the train takes its second number: one train, not two
         ahead=[whole(x['text']) for r,x in L if x and x['t']=='head'] if up else []
         if up and ahead: num=ahead.pop(0)
+        off_way=aside_rows(L,info) if t['layout']!='departures' and not col_by and not('rail_0'<=P['page']<'rail_0080') else set()      # not in the timetables of the air
         for r,x in L:
             if r['line'] in other: fresh=True
             if r['type'] in('rule','block','close'): ruled=True
@@ -284,7 +293,7 @@ def table(P,t,i,far):
             elif num and re.search(r'(?i)(?<![a-z])(?:bus|motor[_ ]?coach|coach[_ ]line)(?![a-z])',num): way='bus'      # '[Bus]' or '[Motor_Bus]' inside the column of a train: from here on it is one
             here_=' '.join(k for (a,b),k in part if a<=r['line']<=b)
             if here_ and not way: way='bus' if re.search(r'(?i)\b(bus|motor coach)\b',here_) else 'ship' if re.search(r'(?i)\b(ship|steamer|steamship|yacht|boat)\b',here_) else 'ferry' if re.search(r'(?i)\bferry\b',here_) else None
-            link=next((m['change'] for m in ms if m.get('change')),None) or ('?' if any(m.get('connection') for m in ms) else None)
+            link=next((m['change'] for m in ms if m.get('change')),None) or ('?' if any(m.get('connection') for m in ms) or r['line'] in off_way and not way else None)
             q=dict(stop=r['stop']['name'],printed=x['raw'],time=f"{x['min']//60:02}:{x['min']%60:02}",line=r['line'])
             if info[r['line']]['group']: q['group']=info[r['line']]['group']
             if r['stop'].get('means'): q['means']=r['stop']['means']
@@ -307,6 +316,7 @@ def table(P,t,i,far):
             here=(plain_town(r['stop']['name']),clocks.of(r['stop']['name']) or clocks.of(f"({info[r['line']]['zone'] or ''} time)"))
             if back and (last-x['min'])%1440<=125 and prior and (prior[0]==here[0] or here[1] and prior[1]!=here[1] and (prior[1] or not over_road)): back=False      # North Platte (C. T.) 7:01, North Platte (M. T.) 6:02, or a line '(Central time.)' between Lima 4:24 and Decatur 4:15: the clock is set back, not the train
             # Denver 9:25 | (D. & R. G. W. R.R.) Denver 2:00: who waits three hours for what stands behind a line has another train before them
+            if cur is not None and ruled and way=='bus'==cur['by'] and any(cur['segs']) and here[0]==plain_town(cur['segs'][0][0]['stop']) and len({plain_town(q_['stop']) for g_ in cur['segs'] for q_ in g_})>1: fresh=True      # Salinas 5:50, Pacific Grove 6:50 | Salinas 7:00, Santa Cruz 8:50: two buses
             waits=cur is not None and ruled and (road or own_) and num and not(way or link or cur['by'] or cur['link']) and prior and prior[0]==here[0] and 180<=(x['min']-last)%1440<=900 and t['layout']!='departures'
             if fd: back=False      # New York 7:30 PM, St. Louis 3:55 PM: twenty hours, and one train
             prior=here; road=over_road=False
