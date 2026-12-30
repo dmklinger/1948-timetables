@@ -1,0 +1,141 @@
+format: 2
+page: rail_0844
+printed: 834
+kind: timetable
+company: Union Pacific Railroad
+
+[signs]
+* = Daily.
+‡ = Daily, except Saturday.
+a = Stops to let off or take on paying passengers for the Utah Parks.
+f = Stops only on signal.
+h = Saturday only.
+x = Stops to take paying passengers for Los Angeles.
+z = Stops to take paying passengers for Omaha and beyond.
+⊡ = Nos. 1 and 2, and 103 and 104 do not operate into Ogden Union Station.
+● = Daily bus service between Lund and Cedar City.
+◗ (half moon) = Stops to let off or take on paying passengers.
++ = Coupon stations.
+♁ = Telegraph stations.
+⊙ = Gateway to Zion-Bryce Canyon-Grand Canyon National Parks.
+
+[note] Table 3 continued on following page.
+
+[table 3] CHICAGO, OMAHA, DENVER, OGDEN, SALT LAKE CITY AND SOUTHERN CALIFORNIA
+at: 0.10 0.12 0.79 0.855
+date: 1948-02-29
+clock: Central to Omaha and at Kansas City; Mountain west of Omaha and at Denver to Caliente; Pacific from Caliente west
+cols: 21-37 13-3 1 103 | 4-14 2 104 38-22
+name 21-37 = Pacific; Pony Express
+name 13-3 = Utahn
+name 1 = Los Angeles Limited
+name 103 = Streamliner, City of Los Angeles
+name 4-14 = Utahn
+name 2 = Los Angeles Limited
+name 104 = Streamliner, City of Los Angeles
+name 38-22 = Pony Express; Pacific
+note 103 = Streamliner, City of Los Angeles. Extra Fare. Daily.
+note 104 = Streamliner City of Los Angeles. Extra Fare. Daily.
+kind 21-37,13-3,1,103,4-14,2,104,38-22 rows Cedar City to Cedar City = Bus
+. . . . | ^ (Chicago & N. W.) | . . . .
+. . . . | ^ (Central time.) | . . . .
+*810p *915 *1201p *715p | 0 lve Chicago arr | 730p 235p 1045 815
+800 945p 900p 300 | 488 arr Omaha lve | 830 455 250 845p
+---
+. . . . | ^ (Chicago & N. W.) | . . . .
+*915p *930 *930 . | 0 lv Minneapolis ar | 815p 815p . 820
+955p 1010 1010 . | 11 lve St. Paul arr | 740p 740p . 745
+745 835p 835p . | 377 arr Omaha lve | 900 900 . 1025p
+---
+. . . . | ^ (Union Pacific) | . . . .
+*830 *1100p *925p *310 | 0 lve Omaha (C.T.) arr | 630 435 240 750p
+615p 1010 605 930 | 507 ar Cheyenne (M.T.) lv | 535p 645p 630p 755
+---
+. . . . | ^ (Central time.) | . . . .
+*1130p *930p . *930p | 0 lve Kansas City arr | 745 . . 1150p
+520p 755 . 755 | 640 lve Denver (M.T.) arr | 740p . . 745
+---
+625p 1045 615 940 | 507 lv Cheyenne (M.T.) ar | 450p 615p 620p 730
+615 945p ⊡ ⊡ | 990 arr Ogden lve | 605 ⊡ ⊡ 715p
+715 1010p ⊡ ⊡ | 990 lve Ogden arr | 540 ⊡ ⊡ 615p
+810 1100p 525p 705p | 1026 ar Salt Lake City lv | 450 710 900 520p
+. . . . | ^ LEAVE] [ARRIVE | . . . .
+*910 *1120p *550p *720p | 0 Salt Lake City {+ ♁} | 430 640 845 445p
+◗- - - - | 5 Buena Vista | - - - ◗-
+937 - - - | 16 Garfield {♁} | - - - f413p
+◗- - - - | 20 Lake Point | - - - ◗-
+◗- - - - | 24 Morris | - - - ◗-
+◗- - - - | 28 Erda | - - - ◗-
+◗- - - - | 32 Shields | - - - ◗-
+1010 - - - | 36 Warner {+ ♁} | - - - 348p
+1025 - - - | 41 Stockton {♁} | - - - 337p
+1035 - - - | 48 St. John {+ ♁} | - - - 327p
+f1049 - - - | 61 Faust {♁} | - - - ◗-
+◗- - - - | 67 Pehrson | - - - ◗-
+◗- - - - | 70 Dunbar | - - - ◗-
+f1109 - - - | 74 Lofgreen | - - - f257p
+1135 1255 - - | 85 Tintic {♁} | - - - 237p
+◗- - - - | 92 McIntyre | - - - ◗-
+◗- - - - | 99 Jericho | - - - ◗-
+◗- - - - | 113 Adams | - - - ◗-
+1225p 137 - - | 118 Lynndyl {♁} | 205 - - 145p
+◗- - - - | 124 Cline | - - - ◗-
+1244p - - - | 135 Delta {+ ♁} | - - - 112p
+1252p - - - | 140 Oasis {♁} | - - - 102p
+◗- - - - | 153 Clear Lake {♁} | - - - ◗-
+◗- - - - | 158 Neels | - - - ◗-
+◗- - - - | 163 Borden | - - - ◗-
+◗- - - - | 169 Bloom | - - - ◗-
+◗- - - - | 174 Cruz | - - - ◗-
+◗- - - - | 179 Pumice | - - - ◗-
+158p - - - | 185 Black Rock {♁} | - - - f1212p
+◗- - - - | 194 Read | - - - ◗-
+◗- - - - | 199 Murdock | - - - ◗-
+◗- - - - | 203 Kipp | - - - ◗-
+230p 305 925p - | 207 arr Milford {♁} lve | 1235 245 - 1145
+240p 315 930p - | 207 lve Milford arr | 1225 240 - 1135
+◗- - - - | 222 Thermo | - - - ◗-
+◗- - - - | 229 Nada | - - - ◗-
+330p 358 x1000p a1054p | 243 arr Lund {+ ♁} lve | 1150p z203 a512 1055
+---
+●445p ●510 ●510 ●510 | ar Cedar City {⊙} lv | ●845p ●845p ●845p ●940
+---
+●215p ●845p ●845p ●845p | lv Cedar City {⊙} ar | ●510 ●510 ●1200{Noon} ●1200{Noon}
+---
+330p 358 x1000p a1054p | 243 lve Lund arr | 1150p z203 a512 1055
+◗- - - - | 253 Zane | - - - ◗-
+◗- - - - | 257 Beryl {♁} | - - - 1031
+411p - - - | 274 Modena {♁} | - - - 1012
+◗- - - - | 278 Tomas | - - - ◗-
+◗- - - - | 283 Uvada | - - - ◗-
+◗- - - - | 286 Lien | - - - ◗-
+◗- - - - | 290 Crestline | - - - ◗-
+◗- - - - | 299 Acoma | - - - ◗-
+◗- - - - | 305 Barclay | - - - ◗-
+◗- - - - | 309 Islen | - - - ◗-
+◗- - - - | 316 Minto | - - - ◗-
+◗- - - - | 320 Eccles | - - - ◗-
+550p 600 1210 1235 | 325 arr Caliente {+ ♁} lve | 945p 1210 335 840
+. . . . | ^ (Pacific time.) | . . . .
+505p 510 1120p 1140p | 325 lve Caliente arr | 835p 1055p 230 725
+◗- - - - | 329 Etna | - - - ◗-
+◗- - - - | 334 Stine | - - - ◗-
+◗- - - - | 345 Elgin | - - - f632
+◗- - - - | 350 Kyle | - - - ◗-
+◗- - - - | 355 arr Leith lve | *- *- *- *◗
+. . . . | ^ (Cont'd next page.) | . . . .
+
+[table 3a] SALT LAKE CITY-SMELTER
+at: 0.10 0.855 0.95 0.95
+date: 1948-03-01
+clock: Mountain
+cols: - - - | - - - -
+kind #1,#2,#3,#4,#5,#6,#7 = Motor Bus
+PM PM AM | ^ LEAVE] (Mount. time.) [ARRIVE | AM PM PM AM
+*1040p *240p *640 | Salt Lake City (U. P. Depot) {+ ♁} | 835 435p 505p 1235
+1042p 242p 642 | lve 4th So. & 2nd West lve | 833 433p 503p 1233
+1045p 245p 645 | lve 8th So. & 2nd West lve | 830 430p 500p 1230
+1050p 250p 650 | lve 8th So. & 8th West lve | 825 425p 455p 1225
+1053p 253p 653 | lve Poplar Grove lve | 822 422p 452p 1222
+1120p 320p 720 | Smelter | *755 *355p *425p *1155p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM PM

@@ -1,0 +1,161 @@
+format: 2
+page: rail_0843
+printed: 833
+kind: timetable
+company: Union Pacific Railroad
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+f = stops only on signal.
+o = stops to let off paying passengers from Cheyenne or beyond.
+t = stops to let off paying passengers from Ogden or beyond, and from Granger or beyond.
+u = stops to let off paying passengers from Cheyenne or beyond, also to take for Omaha or beyond.
+v = stops to let off paying passengers from Denver, also to take for Chicago.
+y = stops to let off paying passengers from Salt Lake City or south, also to take for C. & N. W. points east of Council Bluffs.
+z = stops to let off paying passengers from west of Ogden or from Pocatello—also to take for C. & N. W. points east of Council Bluffs.
+Ψ = Stops to let off paying passengers from Ogden, Granger or beyond.
+# = Stops to let off paying passengers from Colorado.
+♮ = Runs via Borie Cut-off.
+⊙ = Utahn No. 4 carries through coach and sleeping car from Los Angeles for Omaha, connecting at Cheyenne with No. 14 to Omaha.
+◗ (half moon) = Stops to take paying sleeping car passengers for Omaha or beyond.
+♁ = Telegraph stations.
+
+[table 2] MAIN LINE—California, Salt Lake City, Ogden and Denver to Omaha—Continued.
+at: 0.10 0.12 0.83 0.96
+date: 1948-03
+clock: Mountain west of North Platte; Central from North Platte east
+reads: down
+cols: | 24 6 22 28 4-14 104 102 2 106 54 112 38 18 354-94
+name 24 = Gold Coast
+name 22 = Pacific
+name 28 = San Francisco-Overland
+name 4-14 = Utahn ⊙
+name 104 = Streamliner, City of Los Angeles
+name 102 = Streamliner, City of San Francisco
+name 2 = Los Angeles Limited
+name 106 = Streamliner, City of Portland
+name 54 = Columbine
+name 38 = Pony Express
+name 18 = Portland Rose
+name 354-94 = North Platte Valley Exp.
+note 6 = Carries only coaches for passengers; no dining car or sleeping car.
+note 104 = Streamliner, City of Los Angeles. Extra Fare. Daily Service.
+note 102 = Streamliner, City of San Francisco. Extra Fare. Daily Service.
+note 106 = Streamliner, City of Portland. No Extra Fare. Daily Service.
+note 28 = All Coach Seats Reserved.
+note 2 = All Coach Seats Reserved.
+note 112 = All Coach Seats Reserved. Streamliner, City of Denver. Daily.
+note 354-94 = Operates via North Platte Cut-off from Cheyenne; see Table 15.
+kind 354-94 rows LaSalle to North Platte = Mix
+kind 18 rows Grand Island to Central City = Motor
+| ^ (Mountain time.) | AM AM AM . PM . . . . . . . . .
+| 1303 ar Cheyenne | 700 705 730 510p 450p 620p 630p 615p 725p . . . . [354-94]
+---
+| ^ | *AM AM *AM . . . . . . . . *AM *AM .
+| 1303 lv Cheyenne | ♮ *800 ♮ *530p . . . . . . . ♮ ♮ .
+| 1357 lv Greeley | 610 918 610 629p . . . . . . . 610 639 .
+| 1362 lv LaSalle | - 930 - - . . . . . . . - - Mix
+| 1409 ar Denver | 745 1045 745 740p . . . . . . . 745 810 .
+| ^ | . . . . PM . . . . . . . . AM
+---
+| 1303 lv Cheyenne {♁} | *730 *725 *755 *525p *535p *630p *640p *645p *735p . . AM AM *815
+| 1323 Hillsdale | u- - Ψ- - - - - - - . . . . 845
+| 1330 Burns {♁} | u- - Ψ- - - - - - - . . . . 900
+| 1335 Egbert {♁} | u- - Ψ- - f613p - - - - . . . . 915
+| 1346 Pine Bluffs {♁} | u- - Ψ- - 628p - - - - . . . . .
+| 1356 Bushnell {♁} | u- - Ψ- - 641p - - - - . . . . .
+| 1368 Kimball {♁} | f843 - f908 - 657p - - - - . . . . .
+| 1377 Dix | u- - Ψ- - 712p - - - - . . . . .
+| 1386 Potter {♁} | u- - Ψ- - 725p - - - - . . . . .
+| 1397 Brownson | u- - Ψ- - - - - - - . . . . .
+| 1405 Sidney {♁} | 935 920 1000 710p 815p 757p 802p 832p 858p . . . . .
+| 1416 Sunol {♁} | u- - Ψ- - 835p - - - - . . . . .
+| 1423 Lodge Pole {♁} | f952 - Ψ- - 847p - - - - . . . . .
+| 1432 Chappell {♁} | f1002 - Ψ◗ - 901p - - - - . . . . .
+| 1447 ar Julesburg {♁} | f1019 - f1041 - f925p - - - - PM PM . . .
+---
+| lv Denver | . . . . . . . . . *430p *500p . . .
+| ar Julesburg | . . . . . . . . . 915p 744p . . .
+---
+| 1447 lv Julesburg {♁} | f1019 - f1041 - f925p - - - - *920p *744p . . .
+| 1459 Big Springs {♁} | f1032 - Ψ- - - - - - - 936p - . . .
+| 1469 Brule {♁} | f1042 - Ψ◗ - - - - - - 948p - . . .
+| 1478 Ogallala {♁} | f1053 - Ψ◗ - f1006p - - - - 1000p - . . .
+| 1485 Roscoe | u- - Ψ- - - - - - - 1010p - . . .
+| 1497 Paxton {♁} | f1114 - Ψ◗ - - - - - - 1025p - . . .
+| 1509 Sutherland {♁} | f1129 - Ψ◗ - - - - - - 1037p - . . .
+| 1512 O'Fallons {♁} | u- - Ψ- - - - - - - #- - . . 705p
+| 1516 Hershey {♁} | u- - Ψ- - - - - - - #- - . . f710p
+| 1522 Birdwood | u- - Ψ- - - - - - - #- - . . -
+| 1529 ar North Platte {♁} (Mt. time) | 1159 1120 1215p 902p 1115p 937p 945p 1025p 1035p 1110p 847p . . 735p
+| 1529 lv North Platte {♁} (Cent. time) | 110p 1230p 125p 1012p 1230 1040p 1048p 1140p 1138p 1235 950p . . PM
+| 1542 Maxwell {♁} | o- - t- - - - - - - f1252 - . . .
+| 1551 Brady Island {♁} | o- - t- - - - - - - f101 - . . .
+| 1564 Gothenburg {♁} | f152p - Ψ◗ - f112 - - - - 117 - . . .
+| 1570 Willow Island | o- - t- - - - - - - #123 - . . .
+| 1574 Cozad {♁} | f209p - Ψ◗ - f127 - - - - 132 - . . .
+| 1580 Darr | o- - t- - - - - - - #138 - . . .
+| 1588 Lexington {♁} | f228p - Ψ◗ - f145 - - - - 150 - . . .
+| 1599 Overton {♁} | o- - t- - - - - - - f203 - . . .
+| 1608 Elm Creek {♁} | o- - t- - - - - - - f213 - . . .
+| 1614 Odessa {♁} | o- - t- - - - - - - #219 - . . .
+| 1624 Kearney {♁} | 310p 201p 322p z- 225 - - y- - 233 1059p . . .
+| 1628 Buda | o- - t- - - - - - - #241 - . [548] .
+| 1637 Gibbon {♁} | o- - t- - - - - - - f249 - . . .
+| 1643 Shelton {♁} | o- - t- - - - - - - f257 - . . .
+| 1650 Wood River {♁} | o- - t- - - - - - - f305 - . . .
+| 1658 Alda {♁} | o- - t- - - - - - - #315 - . . .
+| 1666 ar Grand Island {♁} | 410p 250p 422p 1217 315 1232 1235 153 122 330 1133p . AM .
+| 1666 lv Grand Island | 420p 300p 432p 1227 325 1233 1236 203 123 340 1134p . *600 .
+| 1678 Chapman {♁} | o- - t- - - - - - - #352 - . f618 .
+| 1688 Central City {♁} | f446p - Ψ◗ - f352 - - - - 405 - . 640 .
+| 1699 Clarks | o- - t- - - - - - - f416 - . AM .
+| 1705 Havens | o- - t- - - - - - - #421 - . . .
+| 1710 Silver Creek {♁} | o- - t- - - - - - - f428 - . . .
+| 1721 Duncan {♁} | o- - t- - - - - - - f438 - . . .
+| 1728 Columbus {♁} | 529p 405p f541p z- 437 - - y- - 458 1223 . . .
+| 1736 Richland {♁} | o- - t- - - - - - - f506 - . . .
+| 1744 Schuyler {♁} | 549p - Ψ◗ - f457 - - - - 516 - . . .
+| 1751 Rogers {♁} | o- - t- - - - - - - f524 - . . .
+| 1758 North Bend {♁} | o- - t- - - - - - - f533 - . . .
+| 1766 Ames | o- - t- - - - - - - f541 - . . .
+| 1773 Fremont {♁} | 629p 449p f643p z- 532 - - y- - 552 v- . . .
+| 1778 Mercer | o- - t- - - - - - - #558 - . . .
+| 1785 Valley {♁} | o- - t- - - - - - - f607 - . . .
+| 1788 Waterloo {♁} | o- - t- - - - - - - f612 - . . .
+| 1791 Elkhorn {♁} | o- - t- - - - - - - f616 - . . .
+| 1796 Lane {♁} | o- - t- - - - - - - #621 - . . .
+| 1811 Omaha | 730p 540p 750p 305 630 240 250 435 325 650 135 . . .
+| ^ [ARRIVE | PM PM PM . AM . . . . AM AM . . .
+---
+| lv Omaha (C. & N. W.) | 750p . 845p 340 830 250 300 455 335 . 145 . . .
+| lv Council Bluffs (C. & N. W.) {ditto} | 805p . 900p 355 855 - - 505 345 . 155 . . .
+| ar Chicago (C. & N. W.) {ditto} | 730 . 815 100p 730p 1045 1045 235p 1150 . 935 . . .
+| ^ | AM . AM . PM . . . . . AM . . .
+---
+| ^ | PM . PM . AM . . . . . AM . . .
+| lv Omaha (C. & N. W.) | 1025p . 1025p 900 900 . . 900 . . 900 . . .
+| ar St. Paul (C. & N. W.) {ditto} | 745 . 745 740p 740p . . 740p . . 740p . . .
+| ar Minneapolis (C. & N. W.) {ditto} | 820 . 820 815p 815p . . 815p . . 815p . . .
+| ^ | AM . AM . PM . . . . . PM . . .
+---
+| lv Omaha (Wabash) | 820p . 820p . . . . . . . . . . .
+| ar St. Louis (Wabash) {ditto} | 755 . 755 . . . . . . . . . . .
+| ^ (Central time.) | AM . AM . . . . . . . . . . .
+
+[table 2a] OMAHA AND FREMONT. Motor Coach connections with Main Line Trains.
+at: 0.83 0.12 0.945 0.57
+date: 1947-04-15
+clock: Central
+text: printed sideways
+cols: - - - - - | - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Motor Coach
+M.C. M.C. M.C. M.C. M.C. | ^ | M.C. M.C. M.C. M.C. M.C.
+PM PM PM AM AM | ^ LV.] (C. T.) [AR. | AM PM PM PM PM
+*600p *515p *1230p *830 *745 | Omaha | 1145 405p 445p 845p 1040p
+638p . . 908 . | Elkhorn | 1108 . . 807p .
+643p . . 913 . | Waterloo | 1103 . . 802p .
+649p 555p 110p 919 825 | Valley | 1057 325p 405p 756p 955p
+715p 620p 130p 945 845 | Fremont | *1031 *300p *345p *730p *935p
+PM PM PM AM AM | ^ ARR.] [LVE. | AM PM PM PM PM
