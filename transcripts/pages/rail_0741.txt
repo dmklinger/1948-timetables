@@ -1,0 +1,228 @@
+format: 2
+page: rail_0741
+printed: 731
+kind: timetable
+company: Missouri Pacific Lines
+text: Condensed Schedules
+
+[signs]
+# = Stops to receive or discharge revenue passengers.
+● = Stops to discharge revenue passengers.
+Su = Sunday (columns Example: the day of an example journey)
+Mo = Monday (columns Example)
+Tu = Tuesday (columns Example)
+We = Wednesday (columns Example)
+
+[note] For equipment, see following page.
+
+[table A] St. Louis-Kansas City
+at: 0.12 0.17 0.97 0.235
+clock: as named at the stations
+reads: down
+cols: | 5 Ex 23 Ex@2 15 Ex@3 11 Ex@4 19 Ex@5 9 Ex@6
+days: | Daily - Daily - Daily - Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6 = example day
+| lv ST. LOUIS (C. T.) | 850 Su 857 Su 150p Su 400p Su 540p Su 1150p Su
+| ar JEFFERSON CITY | 1050 Su 1145 Su 405p Su 602p Su 815p Su 228 Mo
+| ar SEDALIA | 1201p Su 134p Su 525p Su 715p Su 940p Su 430 Mo
+| ar KANSAS CITY | 210p Su 400p Su 730p Su 900p Su 1155p Su 730 Mo
+
+[table A] St. Louis-Kansas City (westward half above, eastward here)
+at: 0.12 0.235 0.97 0.29
+clock: as named at the stations
+reads: down
+cols: | 10 Ex 20 Ex@2 12 Ex@3 16 Ex@4 6 Ex@5 14 Ex@6
+days: | Daily - Daily - Daily - Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6 = example day
+| lv KANSAS CITY (C. T.) | 1145p Su 120 Su 701 Su 900 Su 1220p Su 400p Su
+| lv SEDALIA | 215 Mo 335 Su 838 Su 1105 Su 210p Su 600p Su
+| lv JEFFERSON CITY | 400 Mo 500 Su 945 Su 1235p Su 320p Su 720p Su
+| ar ST. LOUIS | 728 Mo 805 Su 1201p Su 400p Su 540p Su 948p Su
+
+[table B] St. Louis-Kansas City-Denver-San Francisco
+at: 0.12 0.30 0.54 0.635
+clock: as named at the stations
+reads: down
+cols: | 15 Ex 11 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+name 11 rows ST. LOUIS to DENVER = Colo. Eagle Streamliner. (printed sideways)
+[note] In No. 15 a line with an arrow leads from Ar. PUEBLO 11 35 a.m. to Lv. PUEBLO (Via Royal Gorge) 12 05 p.m. In No. 11 a long arrow leads from Ar. Salt Lake City down to Ar. Ogden.
+| lv ST. LOUIS (C. T.) | 150p Su 400p Su
+| ar PLEASANT HILL | ●635p Su #813p Su
+| ar KANSAS CITY | 730p Su 900p Su
+| lv KANSAS CITY | 800p Su 910p Su
+| lv OSAWATOMIE | 910p Su 1013p Su
+| lv GENESEO | 258 Mo 132 Mo
+| ar PUEBLO (M. T.) | 1135 Mo 645 Mo
+---
+= (Via D. & R. G. W.)
+| lv PUEBLO | 330p Mo 655 Mo
+| ar COLORADO SPRINGS (A. T. & S. F. Sta.) | 430p Mo 745 Mo
+| ar DENVER | 630p Mo 925 Mo
+---
+= (Via Moffat Tunnel.)
+| lv DENVER | . . 200p Mo
+| ar GLENWOOD SPRINGS | . . 830p Mo
+| ar SALT LAKE CITY (M. T.) | . . 725 Tu
+---
+= (Via Royal Gorge.)
+| lv PUEBLO | 1205p Mo ↓ .
+| ar GLENWOOD SPRINGS | 805p Mo ↓ .
+| ar SALT LAKE CITY (M. T.) | 705 Tu ↓ .
+---
+| ar OGDEN (M. T.) | 850 Tu 850 Tu
+---
+= (Via Western Pacific.)
+| lv SALT LAKE CITY (M. T.) | 830 Tu 830 Tu
+| ar SAN FRANCISCO (P. T.) | 850 We 850 We
+---
+= (Via Southern Pacific.)
+| lv OGDEN (M. T.) | 1015 Tu 1015 Tu
+| ar SAN FRANCISCO (P. T.) | 850 We 850 We
+---
+= CONNECTING TRAINS.
+| lv LITTLE ROCK (C. T.) | . . 1120 Su
+| ar OSAWATOMIE | . . 955p Su
+---
+| lv WICHITA | 930p Su 930p Su
+| ar GENESEO | 1215 Mo 1215 Mo
+---
+| lv MEMPHIS | . . 730 Su
+| ar PLEASANT HILL | . . 805p Su
+
+[table G] San Francisco-Denver-Kansas City-St. Louis
+at: 0.55 0.30 0.97 0.655
+clock: as named at the stations
+reads: down
+cols: | 16 Ex 12 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+name 12 rows DENVER to ST. LOUIS = Colo. Eagle Streamliner. (printed sideways)
+[note] In No. 16 a line with an arrow leads from Ar. PUEBLO 3 10 p.m. to Lv. PUEBLO 3 50 p.m. In No. 12 a long arrow leads from Ar. Salt Lake City (Via Western Pacific) down to Lv. Salt Lake City (Via Moffat Tunnel).
+= (Via Southern Pacific.)
+| lv SAN FRANCISCO (P. T.) | 700p Su 735p Su
+| ar OGDEN (M. T.) | 600p Mo 630p Mo
+---
+= (Via Western Pacific.)
+| lv SAN FRANCISCO (P. T.) | 600p Su 600p Su
+| ar SALT LAKE CITY (M. T.) | 730p Mo 730p Mo
+---
+= (Via D. & R. G. W.)
+| lv OGDEN (M. T.) | 710p Mo ↓ .
+---
+= (Via Royal Gorge.)
+| lv SALT LAKE CITY (M. T.) | 850p Mo ↓ .
+| lv GLENWOOD SPRINGS | 730 Tu ↓ .
+| ar PUEBLO | 310p Tu ↓ .
+---
+= (Via Moffat Tunnel.)
+| lv SALT LAKE CITY (M. T.) | . . 800p Mo
+| lv GLENWOOD SPRINGS | . . 535 Tu
+| ar DENVER | . . 1150 Tu
+---
+| lv DENVER | 850 Tu 410p Tu
+| lv COLORADO SPRINGS (D.&R.G.W.Sta.) | 1047 Tu 550p Tu
+| ar PUEBLO | 1145 Tu 640p Tu
+---
+| lv PUEBLO (M. T.) | 350p Tu 650p Tu
+| ar GENESEO (C. T.) | 1250 We 151 We
+| ar OSAWATOMIE | 627 We 522 We
+| ar KANSAS CITY | 810 We 640 We
+| lv KANSAS CITY | 900 We 701 We
+| ar PLEASANT HILL | 951 We - .
+| ar ST. LOUIS | 400p We 1201p We
+---
+= CONNECTING TRAINS
+| lv KANSAS CITY (C. T.) | . . 800 We
+| lv OSAWATOMIE | 950 We 950 We
+| ar LITTLE ROCK | 950p We 950p We
+---
+| lv GENESEO | 315 We 315 We
+| ar WICHITA | 615 We 615 We
+---
+| lv KANSAS CITY | . . 800 We
+| lv PLEASANT HILL | . . 905 We
+| ar MEMPHIS | . . 1115p We
+
+[table C] St. Louis-Kansas City-Los Angeles
+at: 0.12 0.645 0.54 0.75
+clock: as named at the stations
+reads: down
+cols: | 11 Ex 9 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv ST. LOUIS (C. T.) | 400p Su 1150p Su
+| ar KANSAS CITY | 900p Su 730 Mo
+---
+= (Via Rock Island-So. Pac.)
+| lv KANSAS CITY (C. T.) | 1045p Su 840 Mo
+| ar LOS ANGELES (P. T.) | 200p Tu 515p Tu
+---
+= (Via Santa Fe.)
+| lv KANSAS CITY (C. T.) | 1015p Su 845 Mo
+| ar LOS ANGELES (P. T.) | 830 Tu 715 We
+
+[table D] St. Louis-Kansas City-Omaha-Lincoln
+at: 0.12 0.76 0.54 0.835
+clock: as named at the stations
+reads: down
+cols: | 5-105-605 Ex 19-119-609 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv ST. LOUIS (C. T.) | 850 Su 540p Su
+| lv KANSAS CITY | 225p Su 1225 Mo
+| ar OMAHA | 640p Su 730 Mo
+---
+| ar LINCOLN | 720p Su 1030 Mo
+
+[table E] St. Louis-Wichita
+at: 0.12 0.845 0.54 0.90
+clock: as named at the stations
+reads: down
+cols: | 19-419 Ex
+days: | Daily -
+kind Ex = example day
+| lv ST. LOUIS (C. T.) | 540p Su
+| ar WICHITA | 715 Mo
+
+[table H] Los Angeles-Kansas City-St. Louis
+at: 0.55 0.665 0.97 0.78
+clock: as named at the stations
+reads: down
+cols: | 10 Ex 20 Ex@2 16 Ex@3
+days: | Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3 = example day
+= (Via So. Pac.-Rock Island.)
+| lv LOS ANGELES (P. T.) | 810p Su 1230p Su 245p Su
+| ar KANSAS CITY (C. T.) | 950p Tu 1255 Tu 825 Tu
+---
+= (Via Santa Fe.)
+| lv LOS ANGELES (P. T.) | 815p Su . . 130p Su
+| ar KANSAS CITY (C. T.) | 915p Tu . . 630 Tu
+---
+| lv KANSAS CITY (C. T.) | 1145p Tu 120 Tu 900 Tu
+| ar ST. LOUIS (C. T.) | 728 We 805 Tu 400p Tu
+
+[table I] Lincoln-Omaha-Kansas City-St. Louis
+at: 0.55 0.79 0.97 0.89
+clock: as named at the stations
+reads: down
+cols: | 610-110-10 Ex 606-106-6 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv LINCOLN (C. T.) | 330p Su 720 Su
+---
+| lv OMAHA | 410p Su 800 Su
+| ar KANSAS CITY | 920p Su 1205p Su
+| ar ST. LOUIS | 728 Mo 540p Su
+
+[table J] Wichita-St. Louis
+at: 0.55 0.90 0.97 0.945
+clock: as named at the stations
+reads: down
+cols: | 420-20 Ex
+days: | Daily -
+kind Ex = example day
+| lv WICHITA (C. T.) | 745p Su
+| ar ST. LOUIS | 805 Mo

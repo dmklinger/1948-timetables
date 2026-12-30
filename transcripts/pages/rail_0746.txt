@@ -1,0 +1,181 @@
+format: 2
+page: rail_0746
+printed: 736
+kind: timetable
+company: Missouri Pacific Lines
+text: For Through Sleeping Car Service, see pages 732-735.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+c = Stops on signal to receive revenue passengers.
+d = Stops on signal to receive or discharge revenue passengers.
+e = Time shown is for the Road.
+f = Stops on signal
+i = Flag stop at the Junction.
+n = Stops on signal to discharge revenue passengers.
+x = Time shown is for the Junction.
+z = Flag stop at the Road.
+# = Leaves from and arrives at Trailways Bus Depot, 706 North Broadway.
+Ψ = Will not run New Year's, Decoration, July 4, Labor Day, Thanksgiving or Christmas Days.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Standard - Central time.
+
+[table 1] St. Louis, Jefferson City, Sedalia and Kansas City
+at: 0.11 0.15 0.97 0.64
+date: 1948-03
+clock: Central
+cols: Bus Bus@2 Bus@3 Bus@4 Bus@5 35 9 19 11 15 23 5 | 12 16 6 14 10 20 Bus@6 36 Bus@7 Bus@8 Bus@9 Bus@10
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9,Bus@10 = Bus
+name 9 = Missourian. (printed sideways)
+name 19 = "The Sunflower" (printed sideways)
+name 11 = Colorado Eagle. Streamlined Train. (printed sideways)
+name 15 = The Royal Gorge. (printed sideways)
+name 5 = Missouri River Eagle. Streamlined Train. (printed sideways)
+name 12 = Colorado Eagle. Streamlined Train. (printed sideways)
+name 16 = The Royal Gorge. (printed sideways)
+name 6 = Missouri River Eagle. Streamlined Train. (printed sideways)
+name 10 = Missourian. (printed sideways)
+name 20 = "The Sunflower." (printed sideways)
+*PM *PM *AM . *PM ΨPM PM PM PM PM AM AM | ^ (Central time.) | PM PM PM PM AM AM AM ΨAM AM PM PM .
+#1000p #130p #730 . #530p †525p *1150p *540p *400p *150p *857 *850 | 0 lv St. Louis {+ ♁ rail-auto} ar | 1201p 400p 540p 948p 728 805 1100 757 #905 #430p #920p .
+. . . . . 533p 1158p 549p 407p 200p 905 858 | 2.9 Tower Grove {+ ♁} | 1144 344p 527p 933p 711 745 . 739 . . . .
+1020p 150p 750 . 600p 541p - - - - f910 - | 6.6 Maplewood {+ ♁} | - 337p - - 700 n739 1030 733 840 355p 850p .
+. . . . . 552p - 601p c415p - 919 - | 9.5 Webster Groves {+ ♁} | - n331p - - 650 - . 724 . . . .
+e1030p e200p e800 . e610p 605p c1219 610p c420p d212p 925 c910 | 12.9 Kirkwood {+ ♁} | n1131 325p n515p n921p 645 730 e1019 715 e829 e339p e839p .
+. . . . . 612p - - - - - - | 15.9 Barrett | - - - - - - . 655 . . . .
+. . . . . 617p - - - - - - | 18.3 Valley Park {♁} | - - - - - - . 651 . . . .
+. . . . . 632p - - - - - - | 23.3 Jedburg {♁} | - - - - - - . 639 . . . .
+. . . . . 637p - - - - . - | Glencoe {♁} | . - - . - - . 631 . . . .
+. . . . . 643p - - - - - - | 27.3 Eureka {♁} | - - - - - - . 625 . . . .
+. . . . . f- - - - - - - | 29.5 Allenton {♁} | - - - - - - . f- . . . .
+. . . . . 655p - - - - 945 - | 34.2 Pacific {♁} | - 245p - - - - . †615 . . . .
+1109p 239p 839 . 649p PM - - - - f950 - | 39.3 Gray Summit {♁} | - f237p - - - - 940 AM 750 300p 800p .
+. . . . . . - - - - - - | 41.2 Labadie {♁} | - - - - - - . . . . . .
+. . . . . . 107 650p d455p d250p 1007 d945 | 51.1 Washington {+ ♁} | - 225p d428p 831p 550 635 . . . . . .
+. . . . . . - n703p - d305p 1025 - | 63.5 New Haven {+ ♁} | d1040 205p - - 525 n615 . . . . . .
+. . . . . . - - - - f- - | 67.2 Etlah | - - - - - - . . . . . .
+. . . . . . - - - - 1036 - | 71.4 Berger {♁} | - 148p - - 506 - . . . . . .
+. . . . . . d138 720p - - 1048 - | 77.3 Hermann {+ ♁} | - 137p - - 455 d556 . . . . . .
+. . . . . . - - - - 1059 - | 84.8 Gasconade {♁} | - 125p - - - 545 . . . . . .
+. . . . . . - - - - 1105 - | 89.1 Morrison {♁} | - d118p - - 440 - . . . . . .
+. . . . . . - d743p - - 1113 - | 96.5 Chamois {+ ♁} | - 110p - - - 530 . . . . . .
+. . . . . . - - - - f- - | 101.5 St. Aubert {♁} | - d100p - - - - . . . . . .
+. . . . . . - - - - 1130 - | 109.3 Bonnot's Mill {♁} | - 1252p - - 417 - . . . . . .
+. . . . . . - - - - 1136 - | 113.5 Osage {♁} | - d1243p - - - - . . . . . .
+140 510p 1110 AM 920p . 228 815p 602p 405p 1145 1050 | 121.5 ar Jefferson City {+} lv | 945 1235p 320p 720p 400 500 *715 . 525 1235p 530p PM
+150 530p 1130 *700 PM . 240 820p 605p 410p 1201p 1052 | 121.5 lv Jefferson City {♁} ar | 941 1230p 315p 713p 350 450 AM . 515 1210p 510p 1015p
+. . . . . . - - - - - - | 128.6 Scott | - - - - - - . . . . . .
+z- z- z- z- . . - - - - - - | 131.4 Elston {♁} | - - - - - - . . z- z- z- z-
+f- 550p 1150 720 . . - - - - - - | 136.5 Centertown {♁} | - - - - - - . . f- 1152 452p 952p
+f- 556p 1156 726 . . - - - - - - | 140.9 McGirk {♁} | - - - - - - . . f- 1146 446p 946p
+220 605p 1205p 735 . . d320 852p d631p - f1240p d1118 | 146.6 California {+ ♁} | d916 f1158 d249p - 310 n417 . . 445 1138 438p 938p
+z- e614p e1214p e744 . . - - - - - - | 152.8 Clarksburg {♁} | - - - - - - . . z- e1128 e428p e928p
+i- x623p x1223p x753 . . d335 d907p - - f1256p - | 159.1 Tipton {+ ♁} | - f1144 - - 250 - . . i- x1120 x420p x920p
+f- 630p 1230p 800 . . - - - - - - | 164.3 Syracuse {♁} | - - - - - - . . f- 1112 412p 912p
+f- 642p 1242p 812 . . - - - - - - | 172.0 Otterville {♁} | - - - - - - . . f- 1100 400p 900p
+z- e650p e1250p e820 . . - - - - - - | 177.4 Smithton {♁} | - - - - - - . . z- e1052 e352p e852p
+315 705p 105p 835 . . 430 940p 715p 525p 134p 1201p | 185.1 arr Sedalia {+ ♁} lve | 838 1105 210p 600p 215 335 . . 355 1040 340p 840p
+320 715p 115p 845 . . 430 940p 715p 525p 134p 1201p | 185.1 lve Sedalia arr | 838 1105 210p 600p 215 335 . . 350 1030 330p 830p
+f- 730p 130p 900 . . - - - - - - | 191.9 Dresden {♁} | - - - - - - . . f- 1017 317p 817p
+z- e737p e137p e907 . . - - - - - - | 197.1 Lamonte {♁} | - - - - - - . . z- e1010 e310p e810p
+350 747p 147p 917 . . - d1000p - - f205p - | 204.3 Knobnoster {+ ♁} | - f1041 - - - - . . 320 1000 300p 800p
+f- 752p 152p 922 . . - - - - - - | 208.0 Montserrat {♁} | - - - - - - . . f- 955 255p 755p
+410 810p 210p 940 . . 507 1015p d744p 600p 222p 1228p | 214.6 Warrensburg {+ ♁} | d808 1026 137p 518p 123 n259 . . 305 945 245p 745p
+z- z- z- z- . . - - - - f230p - | 220.7 Centerview {♁} | - f1018 - - - - . . z- z- z- z-
+. . . . . . - - - - d240p - | 229.0 Holden {+ ♁} | - d1010 - - 1259 - . . . . . .
+. . . . . . - - - - - - | 233.8 Kingsville {♁} | - - - - - - . . . . . .
+. . . . [211] [205] - - - - - - | 239.3 Strasburg {♁} | - - - - - - [212] [210] . . . .
+. . . . PM PM 601 1059p d813p n635p 300p d105p | 245.5 ar Pleasant Hill {+} lv | - 951 d105p c445p - 220 AM AM . . . .
+. . . . *818p *110p 601 1059p d813p - 300p d105p | 245.5 lv Pleasant Hill {♁} ar | - 951 d105p - - 220 900 1220 . . . .
+. . . . - f119p - - - - - - | 251.3 Greenwood {♁} | - - - - - - f847 - . . . .
+500 910p 310p 1040 831p 126p n617 - - - f313p d120p | 256.1 Lee's Summit {+ ♁} | - f938 d1251p - c1224 - 840 1210 210 840 140p 640p
+. . . . - - - - - - - - | 262.0 Little Blue {♁} | - - - - - - f- - . . . .
+. . . . 848p 153p 645 n1135p d838p d703p 332p d145p | 269.5 Independence {+ ♁} | d716 920 d1236p d418p f1205 - 820 1145p . . . .
+545 959p 359p 1125 920p 220p 730 1155p 900p 730p 400p 210p | 279.2 Kansas City {+ ♁ rail-auto} | *701 *900 *1220p *400p *1145p *120 *800 *1120p *130 *800 *100p *600p
+AM PM PM AM PM PM AM PM PM PM PM PM | ^ ARRIVE] [LEAVE | AM AM PM PM PM AM AM PM AM AM PM PM
+
+[table 2] Jefferson City and Kansas City (River Line)
+at: 0.11 0.645 0.36 0.945
+date: 1948-01-04
+clock: Central
+cols: 33 | 34
+AM | ^ LEAVE] [ARRIVE | PM
+*857 | 0 St. Louis {+ ♁ rail-auto} | 948p
+*1215p | 121.5 lv Jefferson City {+ ♁} ar | 640p
+- | 125.6 Cole {♁} | -
+d- | 130.3 McKinney | f-
+f1236p | 135.3 Marion | f615p
+1242p | 140.0 Sandy Hook {♁} | f605p
+f1253p | 147.3 Lupus {♁} | 550p
+102p | 152.9 Woolridge {♁} | 540p
+f109p | 157.2 Overton | f530p
+f115p | 160.8 Merna | f525p
+125p | 167.0 Boonville {+ ♁} | 515p
+205p | 183.1 Blackwater {♁} | 440p
+210p | 185.8 Nelson {♁} | 432p
+f220p | 191.2 Napton {♁} | 422p
+255p | 200.2 arr Marshall {+ ♁} lve | *400p
+PM | 209.6 Stanhope | PM
+. | 215.2 Malta Bend | .
+. | 219.9 Grand Pass | .
+. | 224.5 Waverly {+} | .
+. | 230.6 Hodge | .
+. | 235.2 Dover | .
+. | 238.7 Northrup | .
+. | 247.6 Myrick | .
+. | 253.4 Wellington | .
+. | 258.0 Napoleon | .
+. | 261.5 Levasy | .
+. | 265.1 Buckner | .
+. | 268.7 Lake City | .
+. | 288.8 Kansas City {+} | .
+. | ^ ARRIVE LEAVE | .
+note 33 rows Stanhope to Kansas City = Passenger Service Marshall to Kansas City by bus. (printed sideways)
+note 34 rows Kansas City to Stanhope = Passenger Service Kansas City to Marshall by bus. (printed sideways)
+
+[table 3] St. Louis and Chapman
+at: 0.37 0.645 0.73 0.82
+date: 1948-01-04
+cols: 193 | 194
+. | ^ LEAVE] [ARRIVE | .
+. | 0 St. Louis {+ ♁} | .
+. | 2.9 Tower Grove {+ ♁} | .
+. | 5.8 Benton | .
+. | 6.2 Ellendale | .
+. | 6.6 Maplewood {+} | .
+Loc.Fht. | 7.6 Edgebrook | Loc.Fht.
+†846{AM} | 7.8 Lake Junc. Station {♁} | 1016{AM}
+f849{»} | 8.6 Brentwood | f1013{»}
+f852{»} | 9.1 Rock Hill | f1008{»}
+f858{»} | 10.3 Litzinger Road | f1003{»}
+f902{»} | 11.8 Dwyer | f957{»}
+f905{»} | 12.6 Chaminade | f953{»}
+f908{»} | 14.2 Malcolm | f947{»}
+f911{»} | 15.3 Ballas Road | f941{»}
+920{AM} | 16.8 Chapman | †935{AM}
+. | ^ ARRIVE] [LEAVE | .
+kind 193,194 = Loc. Fht. (local freight)
+
+[table 4] Jefferson City and Springfield
+at: 0.37 0.825 0.73 0.93
+date: 1947-11-01
+cols: Bus Bus@2 | Bus@3 Bus@4
+kind Bus,Bus@2,Bus@3,Bus@4 = Bus
+PM PM | ^ LEAVE] [ARRIVE | AM PM
+*605p *1255p | Jefferson City (R.R. Sta.) {+ ♁} | 1130 510p
+615p 115p | 0 Jefferson City (Bus Dep.) | 1120 500p
+705p 205p | 31 Eldon {♁} | 1025 410p
+735p 235p | 44 Lake Ozarks | 1000 345p
+800p 300p | 60 Linn Creek | 928 313p
+810p 310p | 63 Camdenton | 920 305p
+845p 345p | 88 arr Lebanon lve | 845 230p
+850p 350p | 88 lve Lebanon arr | 840 225p
+1035p 530p | 144 Springfield (Tr'lw'ys Depot.) {+} | *655 *1240p
+PM PM | ^ ARR.] [LVE. | AM PM

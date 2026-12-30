@@ -1,0 +1,368 @@
+format: 2
+page: rail_0745
+printed: 735
+kind: timetable, equipment
+company: Missouri Pacific Lines
+text: Condensed Schedules
+text: Central Standard time.
+
+[signs]
+♮ = Via Missouri Pacific Trailway bus-rail tickets honored - corpse cannot be handled.
+# = Memphis-Alexandria sleeping car handled on Train 225 leaving Memphis 6 35 p.m.
+Sa = Saturday (columns Example: the day of an example journey)
+Su = Sunday (columns Example)
+Mo = Monday (columns Example)
+Tu = Tuesday (columns Example)
+
+[table S] Kansas City-Little Rock-Hot Springs-New Orleans-Lake Charles (southbound)
+at: 0.09 0.16 0.39 0.26
+clock: Central
+reads: down
+cols: | 125 Ex 117 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv KANSAS CITY | 800 Su 930p Su
+| lv COFFEYVILLE | 1250p Su 255 Mo
+| lv FT. SMITH | 503p Su 645 Mo
+| ar LITTLE ROCK | 950p Su 1115 Mo
+---
+| lv LITTLE ROCK | ♮1030p Su 1120 Mo
+| ar HOT SPRINGS | ♮1220 Mo 1245p Mo
+---
+| lv HOT SPRINGS | 700p Su 200p Mo
+| ar LITTLE ROCK | 830p Su 320p Mo
+
+[table S] Little Rock-New Orleans-Lake Charles (southbound)
+at: 0.09 0.26 0.39 0.31
+clock: Central
+reads: down
+cols: | 101 Ex 103 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv LITTLE ROCK | 215 Mo 615p Mo
+| ar MONROE | 735 Mo 1150p Mo
+| ar ALEXANDRIA | 1000 Mo 235 Tu
+| ar NEW ORLEANS | 705p Mo 759 Tu
+| ar LAKE CHARLES | 115p Mo . .
+
+[table S] Lake Charles-New Orleans-Little Rock-Hot Springs (northbound)
+at: 0.38 0.16 0.66 0.26
+clock: Central
+reads: down
+cols: | 102 Ex 116 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv LAKE CHARLES | 1235p Su . .
+| lv NEW ORLEANS | 810 Su 830p Su
+| lv ALEXANDRIA | 355p Su 155 Mo
+| lv MONROE | 625p Su 425 Mo
+| ar LITTLE ROCK | 1115p Su 940 Mo
+---
+| lv LITTLE ROCK | ♮1230 Mo 1120 Mo
+| ar HOT SPRINGS | ♮220 Mo 1245p Mo
+---
+| lv HOT SPRINGS | 200p Su ♮710 Mo
+| ar LITTLE ROCK | 320p Su ♮900 Mo
+
+[table S] Little Rock-Kansas City (northbound)
+at: 0.38 0.26 0.66 0.31
+clock: Central
+reads: down
+cols: | 124 Ex 116 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv LITTLE ROCK | 430p Su 1120 Mo
+| lv FT. SMITH | 930p Su 326p Mo
+| lv COFFEYVILLE | 200 Mo 700p Mo
+| ar KANSAS CITY | 730 Mo 1150p Mo
+
+[equipment] No. 117, The Rainbow Special
+Sleeper | Kansas City to New Orleans | (from Little Rock No. 103) (12 Sec., 1 D.R.) [1171]
+Coach | Kansas City to Little Rock
+Dining-Parlor Car | Coffeyville to Little Rock | [1172]
+
+[equipment] No. 125, The Southerner
+Dining-Parlor Car | Kansas City to Little Rock | [1251]
+Coach | Kansas City to Little Rock
+
+[equipment] No. 103
+Dining-Parlor Car | Little Rock to Monroe
+Sleeper | Little Rock to New Orleans | 12 D.R. [1171]
+Sleeper | Monroe to New Orleans | 10 Sec., 1 D.R., 2 Compt. [1032]. (Ready for occupancy 9 30 p.m.)
+Coaches | Little Rock to New Orleans
+
+[equipment] No. 124, The Rainbow Special
+Sleeper | Little Rock to Kansas City | (12 Sec., 1 D.R.) [1161]
+Coach | Little Rock to Kansas City
+Dining-Parlor Car | Little Rock to Coffeyville | [1242]
+
+[equipment] No. 116, The Southerner
+Dining-Parlor Car | Monroe to Little Rock
+Sleeper | New Orleans - Kansas City | (from Little Rock No. 124) (12-Sec., 1 D.R.) [1161]
+Sleeper | New Orleans - Monroe | (10-Sec., 1 D.R., 2 Compt.) [1162]. (May be occupied until 8 00 a.m.)
+Coaches | New Orleans-Little Rock
+Dining-Parlor Car | Little Rock-Kansas City | [1163]
+Coach | Little Rock-Kansas City
+
+[table T] St. Louis-Memphis-New Orleans-Lake Charles (southbound)
+at: 0.09 0.49 0.39 0.57
+clock: Central
+reads: down
+cols: | 3-335-103 Ex 21-201-101 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv ST. LOUIS | 805 Su 530p Su
+| lv MEMPHIS | 400p Su #915p Su
+| ar MONROE | 1150p Su 735 Mo
+| ar ALEXANDRIA | 235 Mo 1000 Mo
+| ar NEW ORLEANS | 759 Mo 705p Mo
+---
+| ar LAKE CHARLES | . . 115p Mo
+
+[table T] Lake Charles-New Orleans-Memphis-St. Louis (northbound)
+at: 0.38 0.49 0.66 0.57
+clock: Central
+reads: down
+cols: | 102-226-2 Ex 116-334-8 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv LAKE CHARLES | 1235p Su . .
+---
+| lv NEW ORLEANS | 810 Su 830p Su
+| lv ALEXANDRIA | 355p Su 155 Mo
+| lv MONROE | 625p Su 425 Mo
+| ar MEMPHIS | 650 Mo 1159 Mo
+| ar ST. LOUIS | 830 Mo 1115p Mo
+
+[equipment] No. 101, Louisiana Sunshine Special
+Sleeper | St. Louis to Lake Charles | (No. 31 to Little Rock) (10-Sec., 1 D.R., 2 Compt.) [1017]
+Sleeper | Memphis to Alexandria | (12-Sec., 1 D.R.) [1019]. (No. 225 to Little Rock. Open for occupancy at 10 00 p.m.)
+Coach | Little Rock-Alexandria
+Coaches | St. Louis-Lake Charles | (No. 21 to Little Rock.)
+Dining Car | St. Louis to Alexandria
+
+[equipment] No. 102, Louisiana Sunshine Special
+Sleeper | Lake Charles to St. Louis | (No. 22 from Little Rock). (10-Sec., 1 D.R., 2 Compt.) [1021]
+Sleeper | Alexandria to Memphis | (No. 226 from Little Rock). (12-Sec., 1 D.R.) [1023]
+Coach | Alexandria to Little Rock
+Coaches | Lake Charles to St. Louis | (No. 22 from Little Rock).
+Dining Car | Alexandria to St. Louis
+
+[table U] Kansas City-Little Rock-Memphis (to Memphis)
+at: 0.66 0.19 0.96 0.27
+clock: Central
+reads: down
+cols: | 212-231-232 Ex
+days: | Daily -
+kind Ex = example day
+name 212-231-232 = The Southern Scenic.
+| lv KANSAS CITY | 800 Su
+| ar BRANSON | 156p Su
+| ar HOLLISTER | 201p Su
+---
+| ar LITTLE ROCK | 1000p Su
+---
+| ar MEMPHIS | 1115p Su
+
+[table U] Memphis-Little Rock-Kansas City
+at: 0.66 0.27 0.96 0.32
+clock: Central
+reads: down
+cols: | 231-232-211 Ex
+days: | Daily -
+kind Ex = example day
+name 231-232-211 = The Southern Scenic.
+| lv MEMPHIS | 730 Su
+---
+| lv LITTLE ROCK | 815 Su
+---
+| lv HOLLISTER | 301p Su
+| lv BRANSON | 310p Su
+| ar KANSAS CITY | 920p Su
+
+[equipment] No. 212-231-232, The Southern Scenic, 231-232-211
+Parlor Car | Kansas City-Memphis | [2310-2120]
+Coach Cafe | Kansas City and Memphis
+
+[table V] New Orleans-Baton Rouge-Beaumont-Houston (to Houston)
+at: 0.66 0.38 0.96 0.43
+clock: Central
+reads: down
+cols: | 3 Ex 9 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+name 3 = The Orleanean.
+name 9 = The Houstonian.
+| lv NEW ORLEANS | 810 Su 945p Su
+| lv BATON ROUGE | 1030 Su 1205 Mo
+| ar BEAUMONT | 415p Su 515 Mo
+| ar HOUSTON | 645p Su 745 Mo
+
+[table V] Houston-Beaumont-Baton Rouge-New Orleans
+at: 0.66 0.43 0.96 0.48
+clock: Central
+reads: down
+cols: | 4 Ex 10 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+name 4 = The Orleanean.
+name 10 = The Houstonian.
+| lv HOUSTON | 830 Su 930p Su
+| lv BEAUMONT | 1050 Su 1145p Su
+| ar BATON ROUGE | 445p Su 500 Mo
+| ar NEW ORLEANS | 705p Su 720 Mo
+
+[equipment] Nos. 3 and 4, The Orleanean
+Dining-Parlor Car | Between New Orleans and Houston | [31-41]
+De Luxe Coach | New Orleans and Houston
+
+[equipment] Nos. 9 and 10, The Houstonian
+Sleeper | Between New Orleans and Houston | (12-Section, Drawing-room.) [95-105]
+Cafe-Lounge Car | New Orleans and Houston
+Chair Car-Coach | Between New Orleans and Houston
+
+[table W] Houston and Ft. Worth (to Ft. Worth)
+at: 0.66 0.57 0.96 0.61
+clock: Central
+reads: down
+cols: | 18 Ex
+days: | Daily -
+kind Ex = example day
+| lv HOUSTON | 925 Su
+| ar FT. WORTH | 610p Su
+
+[table W] Ft. Worth to Houston
+at: 0.66 0.61 0.96 0.65
+clock: Central
+reads: down
+cols: | 17 Ex
+days: | Daily -
+kind Ex = example day
+| lv FT. WORTH | 800 Su
+| ar HOUSTON | 430p Su
+
+[equipment] Table W trains
+Grill Coach and Coach | Between Houston and Ft. Worth
+
+[table X] Ft. Worth, Laredo and Corpus Christi (southward)
+at: 0.09 0.70 0.39 0.79
+clock: Central
+reads: down
+cols: | 17-21-215 Ex
+days: | Daily -
+kind Ex = example day
+| lv FT. WORTH | 800 Su
+| ar VALLEY JUNCTION | 1245p Su
+| lv VALLEY JUNCTION | 1245p Su
+| ar AUSTIN | 320p Su
+| ar SAN ANTONIO | 535p Su
+| lv SAN ANTONIO | 600p Su
+| ar LAREDO | 1000p Su
+---
+| ar CORPUS CHRISTI | 500 Mo
+
+[table X] Corpus Christi, Laredo and Ft. Worth (northward)
+at: 0.09 0.79 0.39 0.88
+clock: Central
+reads: down
+cols: | 216-22-18 Ex
+days: | Daily -
+kind Ex = example day
+| lv CORPUS CHRISTI | 1145p Sa
+---
+| lv LAREDO | 340 Su
+| ar SAN ANTONIO | 805 Su
+| lv SAN ANTONIO | 840 Su
+| lv AUSTIN | 1050 Su
+| ar VALLEY JUNCTION | 110p Su
+| lv VALLEY JUNCTION | 110p Su
+| ar FT. WORTH | 610p Su
+
+[equipment] Table X trains
+Sleeper | Between Valley Jct.-San Antonio-Laredo
+Sleeper | Between San Antonio-Corpus Christi
+Coaches | San Antonio and Valley Junction
+Coaches | Valley Junction and Ft. Worth
+
+[table Y] St. Louis and Memphis to the Rio Grande Valley (VIA HOUSTON), southward
+at: 0.38 0.68 0.66 0.78
+clock: Central
+reads: down
+cols: | 31-201-15 Ex 25-225-11 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv ST. LOUIS | 530p Su 210p Su
+| lv MEMPHIS | 915p Su 635p Su
+| ar HOUSTON | 200p Mo 1045 Mo
+| lv HOUSTON | 945p Mo 1105 Mo
+| ar CORPUS CHRISTI | 500 Tu 550p Mo
+| ar HARLINGEN | 730 Tu 1020p Mo
+| ar BROWNSVILLE | 830 Tu 1125p Mo
+| ar MISSION | 925 Tu ♮1225 Tu
+
+[table Y] The Rio Grande Valley to Memphis and St. Louis (VIA HOUSTON), northward
+at: 0.38 0.78 0.66 0.85
+clock: Central
+reads: down
+cols: | 16-226-32 Ex 12-220-38-8 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv MISSION | 630p Su ♮630 Su
+| lv BROWNSVILLE | 815p Su 730 Su
+| lv HARLINGEN | 915p Su 818 Su
+| lv CORPUS CHRISTI | 1145p Su 1255p Su
+| ar HOUSTON | 730 Mo 750p Su
+| lv HOUSTON | 1145 Mo 1150p Su
+| ar MEMPHIS | 650 Tu 710p Mo
+| ar ST. LOUIS | 830 Tu 1115p Mo
+
+[table Y] St. Louis and Memphis to the Rio Grande Valley (VIA SAN ANTONIO), southward
+at: 0.66 0.68 0.96 0.78
+clock: Central
+reads: down
+cols: | 7-37-219-205 Ex 21-201-215 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv ST. LOUIS | 130 Su 530p Su
+| lv MEMPHIS | 810 Su 915p Su
+| ar SAN ANTONIO | 710 Mo 535p Mo
+| lv SAN ANTONIO | 835 Mo 1040p Mo
+| ar CORPUS CHRISTI | 110p Mo 500 Tu
+| ar HARLINGEN | . . 730 Tu
+| ar BROWNSVILLE | . . 830 Tu
+| ar MISSION | . . 925 Tu
+
+[table Y] The Rio Grande Valley to Memphis and St. Louis (VIA SAN ANTONIO), northward
+at: 0.66 0.78 0.96 0.85
+clock: Central
+reads: down
+cols: | 216-226-22 Ex 206-220-38-8 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv MISSION | 630p Su . .
+| lv BROWNSVILLE | 815p Su . .
+| lv HARLINGEN | 915p Su . .
+| lv CORPUS CHRISTI | 1145p Su 200p Mo
+| ar SAN ANTONIO | 645 Mo 620p Mo
+| lv SAN ANTONIO | 840 Mo 755p Mo
+| ar MEMPHIS | 650 Tu 710p Tu
+| ar ST. LOUIS | 830 Tu 1115p Tu
+
+[equipment] Nos. 15 and 16, The Pioneer
+Sleeper | Between Memphis and Corpus Christi | 12-Section, Drawing-room [217-265]. (At Corpus Christi sleeper is ready for occupancy at 9 30 p.m. - may be occupied until 8 00 a.m.)
+Sleeper | Houston and Brownsville | (10 S., 1 D.R., 2 Cpt.)
+Chair Car and Coaches | Between Houston and Corpus Christi
+Chair Car and Coaches | Between Houston and Brownsville
+
+[equipment] Nos. 11 and 12
+Grill Coaches | Houston and Brownsville
+
+[equipment] No. 215-15 and 16-216
+Sleeper | Between San Antonio and Corpus Christi | 12-Section, Drawing-room [2151-2161]. (At Corpus Christi sleeper is ready for occupancy at 9 30 p.m. - may be occupied until 8 00 a.m.)
+Sleeper | San Antonio and Mission | (10 S., 1 D.R., 2 Cpt.)
+Coach | San Antonio and Mission, via Odem
+Chair Car | San Antonio and Corpus Christi
+
+[equipment] Nos. 37-205 and 38-206
+Sleeper | Between St. Louis and San Antonio | 12-Section, Drawing room [75-82]
+Coach | San Antonio and Corpus Christi

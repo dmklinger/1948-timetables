@@ -1,0 +1,258 @@
+format: 2
+page: rail_0743
+printed: 733
+kind: timetable
+company: Missouri Pacific Lines
+text: Condensed Schedules
+
+[signs]
+♮ = Via bus; rail tickets honored.
+Sa = Saturday (columns Example: the day of an example journey)
+Su = Sunday (columns Example)
+Mo = Monday (columns Example)
+Tu = Tuesday (columns Example)
+We = Wednesday (columns Example)
+
+[note] For Equipment, see following page.
+
+[table L] St. Louis-Memphis and San Antonio-Mexico City (southwestward)
+at: 0.09 0.18 0.52 0.40
+clock: Central
+reads: down
+cols: | 21 Ex 1 Ex@2 7-37 Ex@3
+days: | Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3 = example day
+name 21,1 = Sunshine Special.
+name 7-37 = The Southerner.
+note 21,1 = From Memphis Gateway down one figure is printed across Nos. 21 and 1 for both.
+| lv ST. LOUIS | 530p Su 530p Su 130 Su
+| ar LITTLE ROCK | 115 Mo 1245 Mo 1020 Su
+---
+| Memphis Gateway | [201-21] . [201-21] . [219-7] .
+| lv MEMPHIS | 915p Su 915p Su 810 Su
+| ar LITTLE ROCK | 1230 Mo 1230 Mo 1105 Su
+---
+| lv LITTLE ROCK | 205 Mo 205 Mo 1125 Su
+| ar Texarkana | 515 Mo 515 Mo 230p Su
+| lv Texarkana | 530 Mo 530 Mo 400p Su
+= (Via T. & P.)
+| ar Longview | 735 Mo 735 Mo 650p Su
+| lv Longview | 745 Mo 745 Mo 710p Su
+= (Via Mo. Pac.)
+| ar Palestine | 955 Mo 955 Mo 940p Su
+| lv Palestine | 1020 Mo 1020 Mo 1020p Su
+| ar AUSTIN | 320p Mo 320p Mo 435 Mo
+| ar SAN ANTONIO | 535p Mo 535p Mo 710 Mo
+| ar LAREDO | 1000p Mo 1000p Mo 100p Mo
+= (Via N. R. of M.)
+| lv NUEVO LAREDO | 130 Tu 130 Tu . .
+| ar MONTERREY | 650 Tu 650 Tu . .
+| ar MEXICO CITY | 850 We 850 We . .
+
+[table L] Mexico City-San Antonio-Memphis-St. Louis (northeastward)
+at: 0.52 0.18 0.95 0.40
+clock: Central
+reads: down
+cols: | 22 Ex 2 Ex@2 38-8 Ex@3
+days: | Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3 = example day
+name 22,2 = Sunshine Special.
+name 38-8 = The Southerner.
+note 22,2 = One figure is printed across Nos. 22 and 2 for both down to Ar. Memphis; below that each has its own.
+= (Via N. R. of M.)
+| lv MEXICO CITY | 400p Sa 400p Sa . .
+| lv MONTERREY | 310p Su 310p Su . .
+| ar NUEVO LAREDO | 815p Su 815p Su . .
+= (Via Mo. Pac.)
+| lv LAREDO | 340 Mo 340 Mo 245p Su
+| lv SAN ANTONIO | 840 Mo 840 Mo 755p Su
+| lv AUSTIN | 1050 Mo 1050 Mo 1030p Su
+| ar Palestine | 320p Mo 320p Mo 435 Mo
+| lv Palestine | 340p Mo 340p Mo 505 Mo
+| ar Longview | 545p Mo 545p Mo 745 Mo
+| lv Longview | 555p Mo 555p Mo 805 Mo
+= (Via T. & P.)
+| ar Texarkana | 800p Mo 800p Mo 1105 Mo
+| lv Texarkana | 815p Mo 815p Mo 1135 Mo
+| ar LITTLE ROCK | 1125p Mo 1125p Mo 300p Mo
+---
+| Memphis Gateway | [22-226] . [22-226] . [38-220] .
+| lv LITTLE ROCK | 245 Tu 245 Tu 350p Mo
+| ar MEMPHIS | 650 Tu 650 Tu 710p Mo
+---
+| lv LITTLE ROCK | 1155p Mo 1240 Tu 400p Mo
+| ar ST. LOUIS | 830 Tu 830 Tu 1115p Mo
+
+[table M] St. Louis-Memphis and Houston-Galveston (southwestward)
+at: 0.09 0.42 0.52 0.61
+clock: Central
+reads: down
+cols: | 25 Ex 31 Ex@2 1 Ex@3 7-37 Ex@4
+days: | Daily - Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+name 25 = The Texan.
+name 31,1 = Sunshine Special.
+name 7-37 = The Southerner.
+note 31,1 = From Memphis Gateway down one figure is printed across Nos. 31 and 1 for both.
+| lv ST. LOUIS | 210p Su 530p Su 530p Su 130 Su
+| ar LITTLE ROCK | 1000p Su 115 Mo 1245 Mo 1020 Su
+---
+| Memphis Gateway | [225-25] . [201-31] . [201-31] . [219-7] .
+| lv MEMPHIS | 635p Su 915p Su 915p Su 810 Su
+| ar LITTLE ROCK | 945p Su 1230 Mo 1230 Mo 1105 Su
+---
+| lv LITTLE ROCK | 1030p Su 215 Mo 215 Mo 1125 Su
+| ar Texarkana | 145 Mo 530 Mo 530 Mo 230p Su
+| lv Texarkana | 200 Mo 530 Mo 530 Mo 400p Su
+= (Via T. & P.)
+| ar Longview | 410 Mo 735 Mo 735 Mo 650p Su
+| lv Longview | 440 Mo 745 Mo 745 Mo 710p Su
+= (Via Mo. Pac.)
+| ar Palestine | 645 Mo 955 Mo 955 Mo 940p Su
+| lv Palestine | 700 Mo 1015 Mo 1015 Mo 1159p Su
+| ar HOUSTON | 1045 Mo 200p Mo 200p Mo 545 Mo
+| ar GALVESTON | ♮1245p Mo 410p Mo 410p Mo 855 Mo
+
+[table M] Galveston-Houston-Memphis-St. Louis (northeastward)
+at: 0.52 0.42 0.95 0.61
+clock: Central
+reads: down
+cols: | 32 Ex 2 Ex@2 26 Ex@3 28-38-8 Ex@4
+days: | Daily - Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+name 32,2 = Sunshine Special.
+name 26 = The Texan.
+name 28-38-8 = The Southerner.
+note 32,2 = One figure is printed across Nos. 32 and 2 for both down to Ar. Memphis; below that each has its own.
+| lv GALVESTON | 940 Mo 940 Mo ♮1201p Mo 730p Su
+| lv HOUSTON | 1145 Mo 1145 Mo 230p Mo 1150p Su
+| ar Palestine | 325p Mo 325p Mo 600p Mo 410 Mo
+| lv Palestine | 340p Mo 340p Mo 615p Mo 505 Mo
+| ar Longview | 545p Mo 545p Mo 830p Mo 745 Mo
+| lv Longview | 555p Mo 555p Mo 910p Mo 805 Mo
+= (Via T. & P.)
+| ar Texarkana | 800p Mo 800p Mo 1115p Mo 1105 Mo
+| lv Texarkana | 825p Mo 825p Mo 1125p Mo 1135 Mo
+= (Via Mo. Pac.)
+| ar LITTLE ROCK | 1135p Mo 1135p Mo 215 Tu 300p Mo
+---
+| Memphis Gateway | [32-226] . [32-226] . [26-226] . [38-220] .
+| lv LITTLE ROCK | 245 Tu 245 Tu 245 Tu 350p Mo
+| ar MEMPHIS | 650 Tu 650 Tu 650 Tu 710p Mo
+---
+| lv LITTLE ROCK | 1215 Tu 1240 Tu 240 Tu 400p Mo
+| ar ST. LOUIS | 830 Tu 830 Tu 1130 Tu 1115p Mo
+
+[table N] Chicago-St. Louis-Hot Springs (to Hot Springs)
+at: 0.09 0.63 0.52 0.70
+clock: Central
+reads: down
+cols: | 3 Ex 25 Ex@2 17-817 Ex@3 7-219 Ex@4
+days: | Daily - Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+| lv CHICAGO | . . . . 450p Su . .
+| lv ST. LOUIS | 805 Su 210p Su 1100p Su 130 Su
+| ar LITTLE ROCK | 545p Su 1000p Su 745 Mo 1020 Su
+| lv LITTLE ROCK | ♮720p Su ♮1035p Su 815 Mo 1120 Su
+| ar HOT SPRINGS | ♮935p Su ♮1220 Mo 955 Mo 1245p Su
+
+[table N] Hot Springs-St. Louis-Chicago
+at: 0.52 0.63 0.95 0.70
+clock: Central
+reads: down
+cols: | 220-8 Ex 818-18 Ex@2 4 Ex@3
+days: | Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3 = example day
+| lv HOT SPRINGS | 200p Su 700p Su ♮505 Su
+| ar LITTLE ROCK | 320p Su 830p Su ♮700 Su
+| lv LITTLE ROCK | 400p Su 900p Su 815 Su
+| ar ST. LOUIS | 1115p Su 710 Mo 550p Su
+| ar CHICAGO | 745 Mo . . . .
+
+[table O] St. Louis-Memphis
+at: 0.09 0.72 0.52 0.755
+clock: Central
+reads: down
+cols: | 25-325-232 Ex
+days: | Daily -
+kind Ex = example day
+| lv ST. LOUIS | 210p Su
+| ar MEMPHIS | 1115p Su
+
+[table O] Memphis-St. Louis
+at: 0.09 0.76 0.52 0.795
+clock: Central
+reads: down
+cols: | 231-304-4 Ex
+days: | Daily -
+kind Ex = example day
+| lv MEMPHIS | 730 Su
+| ar ST- LOUIS | 550p Su
+
+[table P] Memphis-Hot Springs
+at: 0.09 0.815 0.52 0.87
+clock: Central
+reads: down
+cols: | 219 Ex 225 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv MEMPHIS | 810 Su 635p Su
+| ar LITTLE ROCK | 1105 Su 945p Su
+| lv LITTLE ROCK | 1120 Su ♮1035p Su
+| ar HOT SPRINGS | 1245p Su ♮1220 Mo
+
+[table P] Hot Springs-Memphis
+at: 0.09 0.87 0.52 0.93
+clock: Central
+reads: down
+cols: | 220 Ex 818-226 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv HOT SPRINGS | 200p Su 700p Su
+| ar LITTLE ROCK | 320p Su 830p Su
+| lv LITTLE ROCK | 350p Su 245 Mo
+| ar MEMPHIS | 710p Su 650 Mo
+
+[table Q] St. Louis-Memphis and Shreveport (to Shreveport)
+at: 0.52 0.72 0.95 0.765
+clock: Central
+reads: down
+cols: | 31-201 Ex
+days: | Daily -
+kind Ex = example day
+| lv ST. LOUIS | 530p Su
+| lv MEMPHIS | 915p Su
+| ar SHREVEPORT | 750 Mo
+
+[table Q] Shreveport-Memphis-St. Louis
+at: 0.52 0.765 0.95 0.815
+clock: Central
+reads: down
+cols: | 226-22 Ex 220-8 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv SHREVEPORT | 440p Su 700 Su
+| ar MEMPHIS | 650 Mo 710p Su
+| ar ST. LOUIS | 830 Mo 1115p Su
+
+[table R] St. Louis-Memphis and El Dorado (to El Dorado)
+at: 0.52 0.835 0.95 0.88
+clock: Central
+reads: down
+cols: | 31-201-821 Ex 7-219 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv ST. LOUIS | 530p Su 130 Su
+| lv MEMPHIS | 915p Su 810 Su
+| ar EL DORADO | 830 Mo ♮400p Su
+
+[table R] El Dorado-Memphis-St. Louis
+at: 0.52 0.88 0.95 0.93
+clock: Central
+reads: down
+cols: | 822-226-22 Ex 220-8 Ex@2
+days: | Daily - Daily -
+kind Ex,Ex@2 = example day
+| lv EL DORADO | 700p Su ♮920 Su
+| ar MEMPHIS | 650 Mo 710p Su
+| ar ST. LOUIS | 830 Mo 1115p Su
