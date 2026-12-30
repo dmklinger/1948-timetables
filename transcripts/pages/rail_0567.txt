@@ -1,0 +1,139 @@
+format: 2
+page: rail_0567
+printed: 557
+kind: timetable
+company: Tennessee, Alabama & Georgia Railway Company; Nelson & Albemarle Railway; Atlantic and Western Railway Co.; Beaufort and Morehead Railroad Company
+
+[signs]
+* = Daily
+† = daily, except Sunday
+f = stops on signal
+■ = Motor cars; handle a limited amount of baggage and express; will not handle theatrical paraphernalia.
++ = Coupon stations
+♁ = Telegraph stations
+
+[skipped] map of the lines between Nashville, Knoxville, Atlanta, Columbus, Montgomery and Birmingham; lists of officers
+[note] Tennessee, Alabama & Georgia Ry. General Offices: Chattanooga 2, Tenn. Chairman of the Board: 120 Wall Street, New York 5, N.Y.
+
+[table TAG] Tennessee, Alabama & Georgia Railway
+at: 0.52 0.29 0.86 0.48
+company: Tennessee, Alabama & Georgia Railway Company
+date: 1948-03
+clock: Central
+text: Standard—Central time.
+cols: ■1 | ■2
+~ | ^ Mls (Union Depot.) | ~
+*755{AM} | 0 lve + Chattanooga¹ {♁} arr | 515p{PM}
+809{»} | 3.1 Alton Park | 500p{»}
+820{»} | 8.4 Flintstone | 448p{»}
+826{»} | 11.0 Cenchat² | 442p{»}
+833{»} | 14.1 High Point | 435p{»}
+847{»} | 20.0 Cassandra | 423p{»}
+851{»} | 21.8 Kensington | 419p{»}
+910{»} | 31.5 Bronco | 357p{»}
+922{»} | 38.1 Harrisburg | 345p{»}
+933{»} | 42.8 Chelsea | 334p{»}
+940{»} | 46.2 Menlo, Ga. {+ ♁} | 327p{»}
+948{»} | 51.0 Burgess | 316p{»}
+956{»} | 55.1 Jamestown | 307p{»}
+1000{»} | 57.5 Blanche | 300p{»}
+1005{»} | 59.6 Taff | 255p{»}
+f- | 63.5 Congo | f-
+1027{»} | 68.8 Blue Pond {+ ♁} | 232p{»}
+1037{»} | 73.4 Bristow | 221p{»}
+1115{AM} | 91.7 arr + Gadsden³ {♁} lve | *140p{PM}
+[note] Connections.—¹With all lines diverging. ²With Cent. of Georgia Ry. ³With Louisville & Nashville R.R., Nashville, Chattanooga & St. Louis Ry., Southern Ry., Alabama Great Southern R.R.
+
+[table NA-down] Nelson & Albemarle Railway, Esmont to Schuyler
+at: 0.09 0.57 0.30 0.65
+company: Nelson & Albemarle Railway
+date: 1948-03
+clock: Eastern
+cols: 3 5
+AM PM | ^ Ms [LEAVE
+†1000 †250p | 0 Esmont¹
+1005 255p | 1 Guthrie
+1025 315p | 5 Damon
+1040 335p | 9 Schuyler arr
+AM AM | ^ [ARRIVE
+[note] MISPRINT? Column 5 has AM at the foot although its times are PM.
+
+[table NA-up] Nelson & Albemarle Railway, Schuyler to Esmont
+at: 0.09 0.65 0.30 0.73
+company: Nelson & Albemarle Railway
+date: 1948-03
+clock: Eastern
+text: (East. time.)
+cols: 2 4
+AM AM | ^ [LEAVE
+†900 †1100 | Schuyler
+915 1115 | Damon
+930 1130 | Guthrie
+935 1135 | Esmont¹
+AM AM | ^ [ARRIVE
+
+[note] No. 210—Leaves Esmont †12 45 p.m. (via C. & O. Ry.), arrives Warren² (6 miles) 1 10 p.m. No. 209—Leaves Warren †1 50 p.m., arrives Esmont 2 15 p.m.
+
+[table said] Esmont-Warren (via C. & O. Ry.)
+from: note
+company: Nelson & Albemarle Railway
+clock: Eastern
+cols: 210
+†1245p | lv Esmont
+110p | ar Warren²
+
+[table said] Warren-Esmont
+from: note
+company: Nelson & Albemarle Railway
+clock: Eastern
+cols: 209
+†150p | lv Warren
+215p | ar Esmont
+[note] Connections.—¹ and ²With Chesapeake and Ohio Railway.
+
+[note] Terminal Railway Alabama State Docks (An Agency of the State of Alabama), Mobile, Ala.: This road performs switching service between Alabama State Docks' New Ocean Terminals, Industries on its line to and including Chickasaw, Ala., and Team Tracks on own rails; connections with Alabama, Tennessee & Northern R.R.; Gulf, Mobile & Ohio R.R.; Louisville & Nashville R.R.; Southern Railway. Mileage 43.0. 7 Switch Engines. March, 1948.
+[note] Carolina Western Railroad, Sumter, S.C. In operation for freight service between St. Stephens, S.C., and Russellville, S.C. (4½ miles). Connection.—At St. Stephens—With Atlantic Coast Line R.R. January, 1948.
+
+[note] Atlantic and Western Railway Co. Trains leave Sanford¹ *7 00, †10 30 a.m., *2 45 p.m., arriving Lillington² 8 10 a.m., 12 30, 3 55 p.m. Returning leave Lillington *8 20 a.m., †1 00, *4 05 p.m., arriving Sanford 9 30 a.m., 3 00, 5 15 p.m. *Daily; †daily, except Sunday. Eastern time. March, 1948.
+
+[table said] Sanford-Lillington
+from: note
+company: Atlantic and Western Railway Co.
+date: 1948-03
+clock: Eastern
+cols: - - -
+*700 †1030 *245p | lv Sanford¹
+810 1230p 355p | ar Lillington²
+
+[table said] Lillington-Sanford
+from: note
+company: Atlantic and Western Railway Co.
+date: 1948-03
+clock: Eastern
+cols: - - -
+*820 †100p *405p | lv Lillington
+930 300p 515p | ar Sanford
+[note] Connections.—¹With Seaboard Air Line R.R., Atlantic Coast Line R.R. and Atlantic & Yadkin Ry. ²With Norfolk Southern Ry.
+
+[note] Beaufort and Morehead Railroad Company. Train leaves Morehead City¹ *11 25 a.m., arrives Beaufort (3 miles) 11 40 a.m. Returning, leaves Beaufort *3 15 p.m., arrives Morehead City 3 35 p.m. *Daily. Standard—Eastern time. Jan., 1948.
+
+[table said] Morehead City-Beaufort
+from: note
+company: Beaufort and Morehead Railroad Company
+date: 1948-01
+clock: Eastern
+cols: -
+*1125 | lv Morehead City¹
+1140 | ar Beaufort
+
+[table said] Beaufort-Morehead City
+from: note
+company: Beaufort and Morehead Railroad Company
+date: 1948-01
+clock: Eastern
+cols: -
+*315p | lv Beaufort
+335p | ar Morehead City
+[note] Connection.—¹With Atlantic and East Carolina Ry.
+
+[note] Lawndale Railway and Industrial Company. Extends from Shelby to Lawndale Junction (2 miles), Metcalfs (6 miles), Double Shoals (8 miles), Fallston (10 miles), and Lawndale (11 miles). Freight service only by motor truck. Connection.—At Shelby—With Seaboard Air Line R.R. and Southern Ry. March, 1948.

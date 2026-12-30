@@ -1,0 +1,257 @@
+format: 2
+page: rail_0566
+printed: 556
+kind: timetable
+company: The Nashville, Chattanooga & St. Louis Railway
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+a = Monday, Wednesday and Friday.
+b = Tuesday, Thursday and Saturday.
+c = Stops on flag to take on passengers for points south of Elora.
+d = Stops to discharge passengers from points south of Elora.
+f = Flag stop.
+z = Flag stop for revenue passengers only.
+● = Mixed train.
+⊙ = Freight service only.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+A = Taxi service daily. (see the note below table 17)
+
+[note] Advertisement: For Information concerning Southern Industrial Advantages please communicate with J. A. Senter, General Development Agent, The Nashville, Chattanooga & St. Louis Ry., Nashville 2, Tenn.
+[skipped] empty columns; emblems
+
+[table 2] Memphis, Bruceton and Paducah.
+at: 0.13 0.135 0.41 0.35
+date: 1948-02-01
+clock: Central
+cols: 103 | 104
+PM | ^ Mls. LVE.] (Cent. time) [ARR. | PM
+*1245p | + Memphis {rail-auto} | 310p
+---
+[103] | ^ | [104]
+PM | ^ LEAVE] [ARRIVE | AM
+*525p | 0 Bruceton {♁} | 1005
+f540p | 5.7 Vale | f942
+551p | 11.5 Mansfield | 930
+f559p | 15.7 Van Dyke | f922
+620p | 22.2 Paris {+ ♁} | 904
+634p | 27.7 Whitlock {♁} | 853
+645p | 33.2 Puryear {♁} | 843
+653p | 37.2 Hazel (State Line) {♁} | 835
+712p | 45.0 Murray {+ ♁} | 820
+f725p | 51.1 Almo | f807
+f731p | 54.4 Dexter | f800
+734p | 55.9 Hardin {♁} | 757
+f742p | 60.0 Glade | f749
+749p | 64.0 Benton {+ ♁} | 741
+f758p | 68.3 Iola | f731
+f805p | 72.2 Elva | f724
+f815p | 77.2 Oaks | f714
+845p | 84.8 arr Paducah {+ ♁ rail-auto} lve | *700
+. | Metropolis {⊙} | .
+PM | ^ | AM
+[note] For schedule Memphis to Bruceton, see Table 1.
+
+[table 3] Centreville Branch.
+at: 0.41 0.135 0.68 0.35
+date: 1947-06-22
+clock: Central
+cols: 161 | 162
+kind 161,162 = mixed
+AM | ^ Mls. LEAVE] [ARRIVE | AM
+a900 | 0 Dickson {+} | 900
+930 | 2.2 Colesburg {♁} | 845
+f938 | 4.8 Pomona | f836
+f945 | 6.5 Tidwell | f830
+f951 | 8.3 Iron Hill | f822
+f1001 | 11.0 Bon Aqua | f812
+1030 | 14.4 Lyle {♁} | 801
+f- | 21.3 Brown | f-
+f1056 | 22.8 Graham | f731
+1106 | 24.3 Nunnelly | 726
+f1114 | 26.1 Goodrich | f718
+f- | 28.5 Moore | f-
+f1130 | 30.1 Grinders | f705
+1145 | 32.4 Centreville {♁} | 655
+1155 | 33.6 Twomey {♁} | 650
+f1203p | 35.5 Deans | f635
+f1215p | 38.4 Watson | f625
+f1220p | 39.4 Buffalo | f620
+f1232p | 42.6 Aetna | f605
+f1247p | 45.9 Kimmins | f555
+110p | 52.3 Hohenwald {♁} | b535
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 4] Nashville, Bruceton and Hickman.
+at: 0.68 0.135 0.96 0.35
+date: 1947-06-22
+clock: Central
+cols: 4 | 3
+text: (For schedule Nashville to Bruceton, see Table 1.)
+AM | ^ Ms. LVE.] (C.T.) [ARR. | PM
+*700 | + Nashville {rail-auto} | 830p
+*1020 | 0 lv Bruceton {♁} ar | 510p
+1025 | 1.7 Hollow Rock {♁} | 455p
+z1033 | 6.3 Rosser | z448p
+1040 | 10.5 Huntingdon {+ ♁} | 440p
+f1055 | 17.5 Hico | f425p
+1110 | 22.2 ar McKenzie {+} lv | 410p
+1110 | 22.2 lv McKenzie {♁} ar | 410p
+1124 | 30.0 Gleason {♁} | 355p
+1138 | 37.3 Dresden {♁} | 340p
+1155 | 43.5 Ralston | 325p
+1208p | 46.5 Martin {+ ♁} | 312p
+1215p | 49.3 Gardner | 307p
+1222p | 52.5 Terrell | 300p
+1232p | 56.1 Gibbs {♁} | 253p
+1245p | 59.3 Union City {+ ♁} | 243p
+1257p | 65.1 Woodland Mills | 225p
+f102p | 66.6 State Line | f222p
+f115p | 73.0 Ryan | z210p
+130p | 76.6 Hickman {+ ♁} | *200p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 6] Pikeville Branch.
+at: 0.13 0.35 0.38 0.525
+date: 1947-12-03
+clock: Central
+cols: ●189 | ●188
+kind 189,188 = mixed
+AM | ^ Ms LVE.] (C.T.) [ARR. | PM
+†600 | 0 Bridgeport {+ ♁} | 115p
+610 | 2.9 Richard City {♁} | 1243p
+625 | 4.9 So. Pittsburg {+ ♁} | 1233p
+f634 | 7.7 Kimball | f1213p
+645 | 11.8 Jasper {♁} | 1201p
+f655 | 15.6 Sequatchie | 1145
+f705 | 19.0 Victoria | 1132
+720 | 22.6 Whitwell {♁} | 1120
+z- | 25.8 Shirleyton | z-
+z- | 29.5 Cartwright | z-
+743 | 32.4 Daus | 1050
+758 | 37.0 Dunlap {♁} | 1035
+f815 | 42.3 Mt. Airy | f1015
+f824 | 44.9 Pailo | f1005
+832 | 48.3 College | 955
+f842 | 51.9 Lees | f945
+900 | 56.9 Pikeville {+ ♁} | †930
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 9] Sparta Branch.
+at: 0.37 0.35 0.655 0.50
+date: 1946-05-12
+clock: Central
+cols: 185 | 184
+kind 185,184 = mixed
+†525{AM} | 0 lv Tullahoma {+ ♁} | 300p{PM}
+605{»} | 11.7 Manchester {♁} | 210p{»}
+630{»} | 19.2 Summitville {♁} | 145p{»}
+645{»} | 24.3 Morrison {♁} | 130p{»}
+700{»} | 29.5 Smartts | 115p{»}
+755{»} | 34.2 McMinnville {+ ♁} | 100p{PM}
+f815{»} | 41.3 Rowland | f1159{AM}
+825{»} | 44.5 Campaign | 1149{»}
+832{»} | 46.4 Rock Island | 1139{»}
+837{»} | 47.9 Walling | 1133{»}
+845{»} | 49.8 Quebeck | 1127{»}
+907{»} | 54.2 Doyle {♁} | 1115{»}
+922{AM} | 60.5 ar Sparta {+ ♁} lv | †1100{AM}
+
+[table 10] Shelbyville Branch.
+at: 0.65 0.355 0.96 0.425
+date: 1947-12-03
+clock: Central
+cols: 225 221 | 220 224
+●AM ●AM | ^ Mls. LEAVE] [ARRIVE | ●AM ●PM
+†1130 †810 | 0 Wartrace {+ ♁} | 1120 255p
+1155 835 | 8.2 Shelbyville {+ ♁} | †1055 †230p
+AM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 14] Decherd, Huntsville, Gunters Landing and Gadsden.
+at: 0.645 0.425 0.96 0.72
+date: 1946-11-09
+clock: Central
+cols: 149 | 148
+kind 149,148 = mixed
+note 149,148 rows Huntsville Arsenal to Gadsden = Freight Service only.
+~ | ^ Mls. LEAVE] (Cent. time.) [ARRIVE | ~
+†915{AM} | 0 Decherd {+ ♁} | 455p{PM}
+c927{»} | 3.2 Winchester {♁} | d445p{»}
+1025{»} | 21.6 Elora {♁} | 400p{»}
+1037{»} | 26.7 Plevna | 345p{»}
+1047{»} | 30.8 New Market {♁} | 330p{»}
+f1057{»} | 35.0 Deposit | f317p{»}
+f1113{»} | 37.2 Bell Factory | f309p{»}
+f1127{AM} | 42.4 Chase {♁} | f255p{»}
+1205p{PM} | 48.5 Huntsville {+ ♁} | †240p{PM}
+~ | ^ ARRIVE] [LEAVE | ~
+. | 52.4 Huntsville Arsenal | .
+. | 54.1 Lily Flag | .
+. | 58.2 Redstone | .
+. | 62.7 Hobbs Island | .
+. | 63.5 Incline | .
+. | 85.1 Gunters Landing | .
+. | 86.0 Guntersville | .
+. | 88.1 Rayburn | .
+. | 92.2 Lane | .
+. | 96.3 Albertville | .
+. | 101.6 Boaz | .
+. | 105.4 Mountainboro | .
+. | 106.7 Carlisle | .
+. | 110.6 Sligo | .
+. | 112.0 Littleton | .
+. | 116.4 Attalla | .
+. | 119.4 Alabama City | .
+. | 121.4 Gadsden | .
+
+[table 15] Fayetteville and Lewisburg Branch.
+at: 0.37 0.50 0.655 0.72
+date: 1947-09-28
+clock: Central
+cols: 149 147 | 148 146
+kind 149,147,148,146 = mixed
+AM AM | ^ Mls LEAVE] [ARRIVE | PM PM
+†915 †630 | 0 Decherd {+ ♁} | 455p 655p
+c927 645 | 3.2 Winchester {♁} | d445p 635p
+c937 f655 | 7.2 Kasserman | d436p f620p
+c943 706 | 9.1 Belvidere | d432p 613p
+c949 714 | 12.0 Maxwell | d425p 606p
+c955 725 | 14.5 Beans Creek | d420p 600p
+c1002 735 | 15.9 Huntland {♁} | d415p 555p
+1020 755 | 21.6 arr Elora {♁} lve | †400p 540p
+AM 755 | 21.6 lve Elora arr | PM 535p
+. 810 | 26.6 Flintville {♁} | . 525p
+. f817 | 28.2 Brighton | . f520p
+. 829 | 31.9 Kelso {♁} | . 500p
+. 900 | 38.9 arr Fayetteville {+ ♁} lve | . 445p
+. 1015 | 38.9 lve Fayetteville arr | . 345p
+. f1035 | 45.7 Howell | . f307p
+. 1055 | 52.1 Petersburg {♁} | . 246p
+. f1115 | 56.2 Talley | . f233p
+. f1130 | 61.1 Belfast | . f218p
+. 1205p | 66.9 Lewisburg {♁} | . †200p
+. PM | ^ ARRIVE] [LEAVE | . PM
+
+[table 17] Cowan, Monteagle, Tracy City and Palmer.
+at: 0.34 0.72 0.96 0.842
+date: 1948-03
+clock: Central
+cols: A A@2 A@3 133 131 | 132 130 A@4 A@5 A@6
+note A,A@2,A@3,A@4,A@5,A@6 = Taxi service daily.
+kind A,A@2,A@3,A@4,A@5,A@6 = Taxi
+kind 133,131,132,130 = mixed
+PM PM PM ●AM . | ^ Mls. LVE.] (Cent. time.) [ARR. | ●AM . PM PM PM
+*530p *250p *100p †1010 . | 0 Cowan {+} | 835 . 1215p 230p 515p
+555p 315p 125p 1105 . | 8.0 Sewanee {+} | 755 . 1155 155p 440p
+600p 320p 130p z- . | 9.9 St. Andrews | z- . 1150 150p 435p
+615p 335p 145p 1135 . | 13.7 Monteagle | 725 . *1140 *140p *425p
+PM PM PM z- ● | 16.0 Summerfield | z- ● AM PM PM
+. . . 1155 AM | 19.8 arr Tracy City {♁} lve | †700 AM . . .
+. . . AM †800 | 19.8 lve Tracy City arr | AM 1115 . . .
+. . . . 820 | 26.8 Coalmont | . 1050 . . .
+. . . . 900 | 37.6 Palmer | . †1000 . . .
+. . . . AM | ^ ARRIVE] [LEAVE | . AM . . .
+[note] A—Taxi service daily. Tickets reading through from Nashville or points beyond, or from Chattanooga or points beyond, destined to Sewanee or Monteagle; also from Monteagle or Sewanee to Nashville or points beyond, or to Chattanooga or points beyond will be honored in taxi service without additional charge, on advance notice to conductor or agent at Cowan or Sewanee. Baggage handled on mixed trains. All baggage checked to Monteagle will be put off and held at Sewanee for delivery or until arrangements are made by passenger with Agent, Sewanee, to forward on first train to Monteagle where passenger or transferman expressly agrees to meet train and receive baggage, surrendering duplicate check to conductor. Passengers holding tickets from Monteagle desiring to forward baggage will either check from Sewanee or present baggage to conductor of train at Monteagle, who will check to Cowan only where passenger will recheck to destination. Holders of tickets to Cowan (proper) will make own arrangements and pay regular taxi charges.
