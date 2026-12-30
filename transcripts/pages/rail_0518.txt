@@ -1,0 +1,179 @@
+format: 2
+page: rail_0518
+printed: 508
+kind: timetable, equipment
+company: Southern Railway System
+text: New York, Washington, Bristol, Knoxville, Chattanooga, Nashville, Memphis, Birmingham, Meridian, New Orleans and Shreveport.
+text: Serves the South
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = Stops to leave from south of Washington; coach passengers leave Washington P. R.R. No. 120 at 7 00 a.m., arrive New York 11 00 a.m.
+b = Stops to receive passengers for points south of Washington; coach passengers leave New York P. R.R. No. 143 at 7 30 p.m., arrive Washington 11 20 p.m.
+d = New York-Memphis sleeping car NW-10, open 10 15 p.m. handled in P. R.R. No. 103 leaves New York 12 55 a.m., arrives Washington 7 15 a.m. except on Sundays and holidays, when forwarded in P. R.R. No. 101 leaves New York 12 30 a.m., arrives Washington 5 15 a.m.
+e = Philadelphia-Washington sleeping car placed 10 00 p.m., Broad St. Station and until 7 30 a.m. Washington; handled daily, except Saturday, Sunday and Monday, in P. R.R. 431 leaving Broad Street Station 1 00 a.m., Pennsylvania Station (30th Street) 1 14 a.m., arriving Washington 5 00 a.m., on Monday, leaves Broad Street Station in No. 449 at 2 05 a.m., Pennsylvania Station (30th Street) 2 12 a.m., arriving Washington 4 50 a.m. (car does not operate on Saturday or Sunday).
+j = Silver Meteor—Reserved-Seat Coaches.
+l = Orange Blossom Special, all-Pullman train.
+n = Diesel-powered Streamlined Coach Train, "The Southerner." All seats reserved; no additional charge.
+o = Memphis-New York sleeping car handled in P. R.R. 108 leaving Washington 2 10 a.m. (open 10 00 p.m. at Washington), arrives New York 6 25 a.m.
+# = "Florida Special," All-Pullman train Nos. 87-88, with coach passengers using F. E. C. Ry. Nos. 5 and 6 south of Jacksonville.
+● = Reserved seat coach train, Chattanooga-Nashville.
+
+[note] (C. T.)—Central time. (E. T.)—Eastern time.
+
+[table main] New York-Washington-Bristol-Memphis, New Orleans and Shreveport
+at: 0.11 0.14 0.89 0.435
+clock: Eastern to Knoxville; Central from Chattanooga
+cols: 45 17-35 41 | 42 36-18 46
+= Daily Service.
+name 45,46 = The Tennessean.
+name 41,42 = The Pelican.
+name 17-35 rows Meridian to New Orleans (Term. Sta.) = The Southerner
+name 36-18 rows New Orleans (Term. Sta.) to Meridian = The Southerner
+note 45 = Diesel-Powered Washington-Monroe and Bristol-Memphis.
+note 17-35 = Diesel-Powered Washington-Monroe and Bristol-Birmingham.
+note 41 = Diesel-Powered Bristol-New Orleans.
+note 42 = Diesel-Powered New Orleans-Bristol and Monroe-Washington.
+note 36-18 = Diesel-Powered Birmingham-Bristol.
+note 46 = Diesel-Powered Memphis-Bristol and Monroe-Washington.
+d*320 *1230p b*650p | lve New York (E.T.) (Pa. Sta.) (Penna.) arr | 1130 405p o105
+336 1245p b704p | lve Newark arr {ditto} | a1114 347p 1247
+425 131p b754p | lve Trenton arr {ditto} | a1027 259p 1202
+459 201p b825p | lve North Philadelphia arr {ditto} | a1001 231p 1135p
+e518 210p b840p | lve Phila. Pa. Sta. (30th St.) arr {ditto} | a948 218p 1122p
+557 239p b912p | lve Wilmington arr {ditto} | a916 147p 1047p
+712 341p b1022p | lve Baltimore arr {ditto} | a815 1243p 941p
+d800 425p b1105p | arr Washington lve {ditto} | a730 1200p o900p
+835 450p 1155p | lve Washington (So. Ry. Sys.) arr | 640 1125 810p
+1245p 850p 412 | arr Lynchburg lve {ditto} | 158 715 355p
+1255p 855p 420 | lve Lynchburg (N. & W. Ry.) arr | 150 715 350p
+205p 1001p 530 | arr Roanoke lve {ditto} | 1240 602 242p
+---
+*635p . *625 | lve Roanoke (N. & W. Ry.) arr | 1210 . 1135
+150 . 100p | arr Williamson lve {ditto} | *540p . *505
+---
+610p 155 1000 | arr Bristol (N. & W. Ry.) lve | 755p 220 1050
+620p 210 1010 | lve Bristol (So. Ry. Sys.) arr | 740p 210 1040
+930p 515 140p | arr Knoxville (E. T.) lve {ditto} | 355p 1100p 725
+1130p 710 400p | arr Chattanooga (C. T.) lve {ditto} | 1120 700p 335
+---
+630 ●230p . | arr Nashville (N.C. & St. L.) lve | . ●352p *900p
+---
+405 1235p 900p | arr Sheffield (So. Ry. Sys.) lve {for Muscle Shoals} | *600 100p 1115p
+. . . | ~ | . . .
+745 535p . | arr Memphis lve {ditto} | . *800 *740p
+---
+. 1030 815p | arr Birmingham (So. Ry. Sys.) lve | 730 *330p .
+. n440p 1255 | arr Meridian lve {ditto} | 255 n1219p .
+---
+. ↓ 240 | lve Meridian (Ill. Central) arr | 200 ↓ .
+. ↓ 530 | arr Jackson lve {ditto} | 1130p ↓ .
+. ↓ 735 | arr Vicksburg lve {ditto} | 955p ↓ .
+. ↓ 130p | arr Shreveport lve {ditto} | *440p ↓ .
+---
+. n445p 110 | lve Meridian (So. Ry. Sys.) arr | 235 n1214p .
+. n550p 232 | arr Laurel lve {ditto} | 110 n1107 .
+. n630p 320 | arr Hattiesburg lve {ditto} | 1220 n1033 .
+. n910p 655 | arr New Orleans (Term. Sta.) lve {ditto} | *900p n*800 .
+
+[note] Sleeping car equipment. Abbreviations: S Section; C Compartment; DR Drawing-room; DBR Double Bedroom; Rstr Restaurant; Lge Lounge. Dining Car Service (see page 517). Coaches on all trains, unless otherwise noted (see page 519).
+
+[equipment] No. 17, Birmingham Special. Diesel-Powered Washington-Monroe and Bristol-Birmingham.
+Sleeping car | New York-Birmingham | 8S, 5DBR
+Sleeping car | New York-Birmingham | 10S, C, 2DBR
+Sleeping car | New York-Knoxville | 12S, DR, with 10S, C, 2DBR car filling run every third day. (May be occupied until 7 30 a.m. at Knoxville.)
+Sleeping car, restaurant-lounge | Washington-Memphis | 8S, Rstr-Lge. (Meal service on No. 35 Chattanooga-Memphis).
+
+[equipment] No. 41, The Pelican. Diesel-Powered Bristol-New Orleans.
+Sleeping car | New York-New Orleans | 10S, C, 2DBR
+Sleeping car | New York-New Orleans | 10S, DR, 2C
+Sleeping car | New York-Shreveport | 12S, DR
+Sleeping car | New York-Williamson | 10S, DR, C (in N. & W. No. 15 from Roanoke)
+Sleeping car | New York-Bristol | 10S, 2DR
+Sleeping car | Washington-New Orleans | 10S, Lge (ready 10 00 p.m. at Washington)
+Sleeping car | Washington-Roanoke | 12S, DR (ready 10 00 p.m. Washington and may be occupied until 8 00 a.m. Roanoke)
+Sleeping car | Atlanta-Shreveport | 12 S, DR (between Birmingham and Meridian)
+[note] No. 41: Sleeping cars may be occupied until 7 30 a.m. at New Orleans.
+
+[equipment] No. 45, The Tennessean. Diesel-Powered Washington-Monroe and Bristol-Memphis.
+Streamlined Coach Train | Washington-Memphis | also handling following Pullman cars
+Sleeping car | New York-Memphis | 10S, 3 DBR (New York to Washington in P. R.R. No. 103 except on Sundays and holidays when handled in P. R.R. No. 101). (Open 10 15 p.m. New York.)
+Sleeping car | Washington-Nashville | 12S, DR (via Chattanooga and N. C. & St. L. Ry.) (may be occupied until 8 00 a.m. at Nashville)
+Sleeping car | Knoxville-Memphis | 12S, DR
+Sleeping car | Chattanooga-Memphis | 12S, DR (ready 9 30 p.m. Chattanooga)
+
+[equipment] No. 18, Birmingham Special. Diesel-Powered Birmingham-Bristol.
+Sleeping car | Birmingham-New York | 8S, 5DBR
+Sleeping car | Birmingham-New York | 10S, C, 2DBR
+Sleeping car | Chattanooga-New York | 12S, DR, with 10S, C, 2DBR car filling run every third day.
+Sleeping car, restaurant-lounge | Memphis-Washington | 8S, Rstr-Lge. (Meal service in No. 36 Memphis-Chattanooga)
+
+[equipment] No. 42, The Pelican. Diesel-Powered New Orleans-Bristol and Monroe-Washington.
+Sleeping car | New Orleans-New York | 10S, C, 2DBR
+Sleeping car | New Orleans-New York | 10S, DR, 2C
+Sleeping car | Shreveport-New York | 12S, DR
+Sleeping car | New Orleans-Washington | 10S-Lge (may be occupied until 7 30 a.m. Washington)
+Sleeping car | Bristol-New York | 10S, 2DR
+Sleeping car | Williamson-New York | 10S, DR, C (in N. & W. No. 16 to Roanoke)
+Sleeping car | Roanoke-Washington | 12S, DR (ready 9 30 p.m. Roanoke and may be occupied until 7 30 a.m. Washington)
+Sleeping car | Shreveport-Atlanta | 12S, DR (between Meridian and Birmingham)
+
+[equipment] No. 46, The Tennessean. Diesel-Powered Memphis-Bristol and Monroe-Washington.
+Streamlined Coach Train | Memphis-Washington | also handling following Pullman Cars
+Sleeping car | Memphis-New York | 10S, 3DBR (in P. R.R. 108 Washington to New York (may be occupied 10 00 p.m. Washington)
+Sleeping car | Nashville-Washington | 12S, DR (via N. C. & St. L. Ry. and Chattanooga)
+Sleeping car | Memphis-Chattanooga | 12S, DR (may be occupied Chattanooga until 7 30 a.m.)
+Sleeping car | Memphis-Knoxville | 12S, DR (may be occupied Knoxville until 7 30 a.m.)
+
+[table KCF] Kansas City-Florida Special—The Sunnyland.
+at: 0.11 0.71 0.53 0.875
+clock: Central to Birmingham; Eastern from Atlanta
+cols: 8-7 40 | 39 8-7
+= Daily Service.
+name 8-7 = Kansas City-Florida Special
+name 40,39 = The Sunnyland
+825p . | lve Kansas City (Frisco Lines) arr | . 800
+---
+1100p 848 | lve St. Louis (Frisco Lines) arr | 410p 715
+---
+925 1040p | lve Memphis (Frisco Lines) arr | 655 705p
+420p 725 | lve Birmingham (C. T.) (Sou. Ry.) arr | 825p 1140
+1010p 125p | arr Atlanta (E. T.) lve {ditto} | 430p 745
+1030p . | lve Atlanta arr {ditto} | . 630
+1240 . | arr Macon lve {ditto} | . 400
+515 . | arr Jesup lve {ditto} | . 1110p
+---
+710 . | arr Brunswick (South. Ry.) lve | . 935p
+---
+730 . | arr Jacksonville (South. Ry.) lve | . 900p
+---
+#820 . | lve Jacksonville (F. E. C. Ry.) arr | . 835p
+201p . | arr West Palm Beach lve {ditto} | . 249p
+340p . | arr Miami lve {ditto} | . #115p
+---
+840 l843 | lve Jacksonville (Seaboard) arr | 815p 725p
+140p 1240p | arr Tampa lve {ditto} | 355p 200p
+j405p 230p | arr St. Petersburg lve {ditto} | l210p j915
+[note] Columns 40 and 39: a thick black bar stands in the row "lve Atlanta" (the train ends or begins at Atlanta).
+
+[equipment] Nos. 8-7, Kansas City-Florida Special (Southbound)
+Sleeping car | Kansas City-Miami | 10S, DR, 2C. (Via F. E. C. Ry. south of Jacksonville.)
+Sleeping car | Kansas City-Jacksonville | (One) 10S, DR, 2C and (One) 12S, DR
+Sleeping car | Atlanta-Brunswick | 10S, DR, 2C (in No. 7 Jesup to Brunswick)
+Sleeping car | Birmingham-Washington | 12S, DR (in No. 36 Atlanta-Washington)
+
+[equipment] Nos. 8-7, Kansas City-Florida Special (Northbound)
+Sleeping car | Miami-Kansas City | 10S, DR, 2C (Via F. E. C. Ry. south of Jacksonville)
+Sleeping car | Jacksonville-Kansas City | (One) 10S, DR, 2C and (One) 12S, DR
+Sleeping car | Brunswick-Atlanta | 10S, DR, 2C (in No. 8 Brunswick to Jesup)
+Sleeping car | Washington-Birmingham | 12S, DR (in No. 35 Washington-Atlanta)
+
+[equipment] No. 39, The Sunnyland
+Sleeping car | Atlanta-Memphis | 12S, DR
+Sleeping car | Atlanta-Shreveport | 12S, DR (in No. 41 Birmingham-Meridian)
+
+[equipment] No. 40, The Sunnyland
+Sleeping car | Memphis-Atlanta | 12S, DR
+Sleeping car | Shreveport-Atlanta | 12S, DR (in No. 42 Meridian-Birmingham)

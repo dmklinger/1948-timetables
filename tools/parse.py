@@ -306,7 +306,9 @@ def table(P,t,i,far):
             if p['firm'] and (w:=firm_of(p['firm'],base['operator'] or '')): x['operator']=w
             elif p.get('block'): x['line_name']=p['block']
             if p['link']: x['change']=p['link']
-            for a in of(c,'note'): x.setdefault('notes',[]).append(a['text'])
+            for a in of(c,'note'):
+                x.setdefault('notes',[]).append(a['text'])
+                if x['days'] is None and not p['by'] and re.match(r'(?i)(?:runs|operates|(?:will|does) not (?:run|operate)|daily|week.?days?|holidays?|(?:sun|mon|tues|wednes|thurs|fri|satur)days?)\b',a['text']) and not re.search(r'(?i)\b(between|car|sleeper|coach|diner)\b',a['text'].split('.')[0]) and (v:=meaning(a['text']).get('days')): x['days']=v; x['days_from']='note'
             if said.get('traction'): x['traction']=said['traction']
             if p['back'] and not p['by'] and not p['link']: x['branch']=True      # the same number again from an earlier town: the other branch of the train, or its connection
             if p['by']=='bus' and col_by!='bus' or p['link']: x['meets']=True      # printed inside the column of a train, for its passengers

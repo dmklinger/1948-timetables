@@ -1,7 +1,7 @@
 """What the wording of a sign or note means. One place for all rules on words; nothing here knows a page.   python tools/meaning.py       lists every wording of the baseline with what was understood
 
 meaning(text) -> {'days': ..., 'stop': flag|receive_only|discharge_only, 'only': days on which the train calls here, 'by': bus|ferry|ship|air, 'firm': ..., 'kind': mixed|motor|diesel|electric|streamliner|freight, 'change': town, 'ignore': True}"""
-import re
+from datetime import date; import re
 W=dict(sun='sun',mon='mon',tue='tue',wed='wed',thu='thu',fri='fri',sat='sat'); ORDER=list(W)[1:]+['sun']; ONE=dict(sun='sunday_only',mon='monday_only',tue='tuesday_only',wed='wednesday_only',thu='thursday_only',fri='friday_only',sat='saturday_only')
 DAYW=re.compile(r'(?i)\b(sun|mon|tues?|wed(?:nes)?|thur?s?|fri|sat(?:ur)?)(?:day)?s?\b\.?'); IGNORE=re.compile(r'(?i)^(coupon|telegraph|agency|non-agency|meals?\b|rail.?auto|no checked|does not carry baggage|baggage|\? not explained|complimentary)')
 def named(s): return [x for x in ORDER if x in {m[1][:3].lower() for m in DAYW.finditer(s)}]
@@ -13,9 +13,10 @@ def spell(t):
 def days(s):
     s=spell(s)
     """'Daily, except Saturday and Sunday' -> 'mon_tue_wed_thu_fri'"""
-    s=re.sub(r'\s+',' ',s).strip(' .').lower(); hol='holiday' in s
+    s=re.sub(r'\s+',' ',re.sub(r'(?i)\(except as (?:noted|shown)\.?\)\.?','',s)).strip(' .').lower(); hol='holiday' in s
     if m:=re.search(r'\bexcept(?:ing)?\b(.*)',s):
         d=named(m[1].split(';')[0]); 
+        if not d and (w:=s[:m.start()].strip(' ,')) and (named(w) or re.search(r'week.?day',w)) and not hol: return days(w)      # 'Week-days, except February 23'
         if not d: return 'daily' if not hol else 'except_sunday_holidays' if re.search(r'week.?day',s) else 'except_holidays'
         if d==['sun']: return 'except_sunday_holidays' if hol else 'except_sunday'
         if re.search(r'week.?days?\b.*except',s) and 'sun' not in d: d=[*d,'sun']      # week-days are Monday to Saturday
@@ -31,6 +32,10 @@ def days(s):
     return '_'.join(d) or None
 SHORT={'dly':'daily','daily':'daily','exs':'except_sunday','exsu':'except_sunday','exsun':'except_sunday','exsh':'except_sunday_holidays','so':'sunday_only','sun':'sunday_only','su':'sunday_only','wk':'except_sunday','sat':'saturday_only','sato':'saturday_only','sh':'sundays_holidays','ssh':'sundays_holidays','ss':'saturdays_sundays','exsat':'except_saturday','exss':'mon_tue_wed_thu_fri','mon':'monday_only','fri':'friday_only'}
 STAR={'*':'daily','†':'except_sunday','‡':'except_saturday','§':'sunday_only','¶':'except_monday'}
+HOLY=re.compile(r"(?i)\b(new year|washington's birth|memorial|independence|labor day|thanksgiving|christmas)"); DATED=re.compile(r'(?i)\b(sun|mon|tues|wednes|thurs|fri|satur)day,? (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? (\d+)')
+def dated(m):
+    day=['mon','tues','wednes','thurs','fri','satur','sun'].index(m[1].lower()); mon='jan feb mar apr may jun jul aug sep oct nov dec'.split().index(m[2].lower())+1
+    return '' if any(date(y,mon,min(int(m[3]),28 if mon==2 else 30)).weekday()==day for y in(1947,1948)) else m[0]      # 'Friday, November 28' is one day of the year, not every Friday
 STOPS=r'(?:stops?|flag|will not stop|do(?:es)? not stop|denotes train stops)'
 KNOWN=None
 SHORTS={r'\bLtd\b\.?':'Limited',r'\bSan Fran\b\.?':'San Francisco',r'\bLos Ang\b\.?':'Los Angeles',r'\bExp\b\.?(?=$|[.,-]|\s)':'Express',r'\bSpl\b\.?':'Special'}
@@ -80,6 +85,7 @@ def meaning(text):
         elif d and (DAYW.search(l) or 'holiday' in l): o['only']=d
         on=re.search(r'\b(receive|take|entrain|pick ?up)',l); off=re.search(r'\b(discharge|leave|let off|detrain)',l); o['stop']='receive_only' if on and not off else 'discharge_only' if off and not on else 'flag' if re.search(r'signal|notice|flag',l) else 'limited' if on and off else o.get('stop')
         if not o['stop']: del o['stop']
+    elif (m:=re.match(r'(?:(?:will|do|does|is|are) not (?:run|operate|operated|be run|be operated)|not (?:run|operated)|runs not)\b(?: on)?,? ([^.;]*)',DATED.sub(dated,l))) and (named(m[1]) or HOLY.search(m[1])) and not re.search(r'\b(between|to|from|beyond|via|(?:east|west|north|south) of)\b',m[1]): o['days']='except_holidays' if (h:=HOLY.search(m[1])) and not named(m[1][:h.start()]) else days('daily, except '+(m[1][:h.start()] if h else m[1]))
     elif not re.match(r'(on|arrives?|leaves?|runs|also|will not|via|connect)',l):
         d=days(re.split(r'[;.](?= )',t)[0])
         if d and (DAYW.search(l) or 'daily' in l or 'holiday' in l or 'week' in l): o['days']=d

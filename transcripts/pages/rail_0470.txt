@@ -1,0 +1,187 @@
+format: 2
+page: rail_0470
+printed: 460
+kind: timetable, equipment
+company: Norfolk and Western Railway
+text: Condensed Through Schedules
+
+[signs]
+* = Daily
+a = stops to discharge revenue passengers from north of Lynchburg and to receive revenue passengers for Bristol and beyond
+b = stops to discharge revenue passengers from Bristol or beyond and to receive revenue passengers for north of Lynchburg, via So. Ry.
+c = stops to discharge revenue passengers from beyond Bristol and to receive revenue passengers for Roanoke and beyond
+d = stops to discharge revenue passengers from Roanoke and beyond and to receive revenue passengers for Bristol and beyond
+g = stops to discharge revenue passengers from Roanoke and beyond or from Kenova and beyond and to receive revenue passengers for Knoxville and beyond
+i = stops to discharge revenue passengers from Knoxville or beyond or to receive revenue passengers for Washington or beyond, also to receive revenue passengers for beyond Kenova.
+o = Stops to discharge revenue passengers from beyond Roanoke and to receive revenue passengers for beyond Bristol
+p = stops to discharge revenue passengers from Charlottesville and beyond or receive revenue passengers for beyond Bristol
+r = stops to discharge revenue passengers from Charlottesville and beyond
+x = stops to discharge or receive revenue passengers
+z = stops to discharge revenue passengers from Bristol and beyond or to receive revenue passengers for Roanoke and beyond or for beyond Kenova.
+♮ = Coach passengers leave Washington 7 00 a.m., arrive New York 11 00 a.m.
+# = Stops only to take for points south of Washington; coach passengers leave New York 7 30 p.m., arrive Washington 11 20 p.m.
+■ = Stops to leave from south of Washington.
+● = Streamlined coach train seats reserved in advance without additional charge.
+Ψ (trident) = Stops to discharge revenue passengers from Bristol and beyond.
+★ = Air-conditioned equipment
+
+[table G] THE PELICAN. NEW YORK-WASHINGTON-CHATTANOOGA-BIRMINGHAM-NEW ORLEANS AND SHREVEPORT.
+at: 0.11 0.17 0.58 0.52
+clock: Eastern to Cleveland; Central from Chattanooga
+cols: 41 | 42
+#*650p | lv New York (Pa. Sta.) (E.T.) (P.R.R.) ar | ♮1130
+#637p | lv New York (H. Ter.) (H. & M.) ar | 1141
+#704p | lv Newark (Penna.) ar | ■1114
+#825p | lv North Philadelphia {ditto Penna.} ar | ■1001
+#840p | lv Phila. Pa. Sta. (30th St.) ar | ■948
+#912p | lv Wilmington ar | ■916
+#1022p | lv Baltimore ar | ■815
+#1105p | ar Washington lv | ♮730
+1155p | lv Washington (Southern) ar | 640
+232 | ar Charlottesville ar | 336
+412 | ar Lynchburg (Kemper St. Sta.) lv | 158
+420 | lv Lynchburg (Kemper St. Sta.) {ditto} (N. & W.) ar | 150
+530 | ar Roanoke lv | 1240
+---
+100p | ar Williamson (N. & W.) lv | *540p
+---
+555 | lv Roanoke (N. & W.) ar | 1205
+a608 | lv Salem lv | b1148p
+a646 | lv Christiansburg lv | b1107p
+a713 | lv Radford lv | x1047p
+d737 | lv Pulaski lv | x1023p
+d811 | lv Wytheville lv | x949p
+d849 | lv Marion lv | x908p
+o915 | lv Glade Spring lv | c841p
+o935 | lv Abingdon lv | x819p
+1000 | ar Bristol lv | 755p
+1010 | lv Bristol (Southern) ar | 740p
+1052 | ar Johnson City lv | 647p
+1237p | ar Morristown lv | 500p
+140p | ar Knoxville lv | 355p
+357p | ar Cleveland (E.T.) lv | 120p
+400p | ar Chattanooga (C.T.) lv | 1129
+430p | lv Chattanooga ar | 1100
+815p | ar Birmingham lv | 730
+1255 | ar Meridian lv | 255
+655 | ar New Orleans lv | *900p
+---
+240 | lv Meridian (Ill. Cent.) ar | 200
+530 | ar Jackson lv | 1130p
+735 | ar Vicksburg lv | 955p
+130p | ar Shreveport lv | *440p
+
+[table H] NORFOLK-CHATTANOOGA-NEW ORLEANS-MEMPHIS-BIRMINGHAM AND NASHVILLE. Via Bristol and Chattanooga.
+at: 0.58 0.17 0.96 0.52
+clock: Eastern to Cleveland; Central from Chattanooga
+cols: 15-41 3-17 25-45 | 18-4 42-16 46-26
+name 25-45 rows Chattanooga to Nashville = THE TENNESSEAN (printed sideways over the rows Chattanooga (lv) to Shreveport)
+name 46-26 rows Chattanooga to Nashville = THE TENNESSEAN (printed sideways over the rows Chattanooga (lv) to Shreveport)
+PM PM AM | ^ LEAVE] [ARRIVE | PM AM PM
+*1100p *240p ●*730 | Norfolk (E.T.) (N. & W.) | 405p 700 ●*1155p
+1133p 308p 756 | lv Suffolk ar | *335p *625 1127p
+---
+*1130p *325p *800 | lv Richmond (E.T.) (A. C. L.) ar | 305p *700 *1110p
+---
+*1255 *420p *855 | lv Petersburg (N. & W.) ar | 220p 505 1030p
+405 705p 1125 | lv Lynchburg (Un. Sta.) ar | 1130 200 800p
+525 822p 1235p | ar Roanoke lv | 1020 *1245 ●*655p
+---
+*555 *1013p ●*220p | lv Roanoke (N. & W.) ar | 547 1205 ●227p
+a608 p1026p - | lv Salem lv | - b1148p -
+a646 p1102p 311p | lv Christiansburg lv | - b1107p 138p
+a713 1127p d332p | lv Radford lv | Ψ444 x1047p z120p
+d737 r1149p d355p | lv Pulaski lv | - x1023p z1259p
+d811 r1219 g428p | lv Wytheville lv | - x949p i1230p
+d849 - g506p | lv Marion lv | - x908p i1153
+o915 - g529p | lv Glade Spring lv | - c841p i1129
+o935 - g549p | lv Abingdon lv | - x819p i1112
+1000 155 610p | ar Bristol lv | 220 *755p *1050
+---
+*1010 *210 *620p | lv Bristol (Southern) ar | 210 740p 1040
+1052 245 655p | ar Johnson City lv | 131 647p 952
+1237p 420 833p | ar Morristown lv | 1159p 500p 820
+140p 515 930p | ar Knoxville lv | 1100p 355p 725
+357p 718 1136p | ar Cleveland (E.T.) lv | 850p 120p 521
+400p 710 1130p | ar Chattanooga (C.T.) lv | 700p 1120 ●335
+430p 725 . | lv Chattanooga ar | 635p 1100 .
+815p 1030 . | ar Birmingham lv | 330p 730 .
+1255 ●440p . | ar Meridian lv | ●1219p 255 .
+655 ●910p . | ar New Orleans lv | ●800 *900p .
+---
+240 . . | lv Meridian (Ill. Cent.) ar | . 200 .
+130p . . | ar Shreveport lv | . *440p .
+---
+PM . . | ^ | . PM .
+. *745 *1150p | lv Chattanooga (Southern) ar | 625p . 310
+. 535p ●745 | ar Memphis lv | *800 . ●*740p
+---
+. *100p *1245 | lv Chattanooga (N.C. & St.L.) ar | 652p . 230
+. 515p 630 | Nashville | *352p . *900p
+. PM AM | ^ ARRIVE] [LEAVE | PM . PM
+
+[note] MISPRINT? Table G prints 11 29 A.M. for No. 42 leaving Chattanooga (C.T.), Table H prints 11 20 for 42-16.
+[note] THROUGH CAR SERVICE. ★Air-conditioned equipment is indicated by a "★". All Sleeping Cars referred to below are Standard Cars—12-Section, 1 Drawing-room—unless otherwise designated.
+
+[equipment] Nos. 1-2—Table B
+Sleeping Cars | ★New York and Roanoke | 10-Sec., 3 Double Bedroom | [K-17 sb] [W-6 nb]
+Sleeping Cars | ★New York and Roanoke | 12-Sec., D.R. | [K-20 sb] [R N-1 nb]
+Lounge-Diner | ★Shenandoah and Roanoke.
+Coaches | ★Harrisburg, Pa., and Roanoke.
+
+[equipment] Nos. 3-4—THE POCAHONTAS—Tables A and C
+Sleeping Cars | ★Norfolk and Cincinnati | 10-Sec. Lnge | [111 wb] [124 eb]
+Sleeping Cars | ★Winston-Salem and Cincinnati | 10-Sec., 3 Double Bedroom | (Nos. 21 and 22 Winston-Salem and Roanoke.) [104 wb] [R-121 eb]
+Sleeping Cars | ★Roanoke and Cleveland, O. | (Nos. 33 and 34 Columbus and Portsmouth; N. Y. C. Nos. 444 and 445 from and to Columbus.) [102 wb] [4450 eb]
+Sleeping Cars | ★Norfolk and Chicago | 12-Sec., D.R. | [M-1 wb] [2089 eb]
+Dining Car | ★Norfolk to Bluefield. ★Bluefield to Norfolk.
+Coaches | ★Norfolk and Cincinnati. ★Norfolk and Columbus.
+
+[equipment] Nos. 15-16—THE CAVALIER—Tables A and C
+Sleeping Cars | ★Norfolk and Bluefield | 10-Sec., Lounge | [C-1 wb] [148 eb] (Open at Norfolk 9 30 p.m., may be occupied at Norfolk until 8 00 a.m.)
+Sleeping Cars | ★N.Y. and Williamson | 10-Sec., 1 Compt., 1 D.R. | [NW-12 sb] [WN-1 nb] (Nos. 41 and 42 N.Y. and Roanoke).
+Sleeping Cars | ★Norfolk and Roanoke. | [99] (Open at 9 30 p.m. until 8 00 a.m.)
+Sleeping Cars | ★Richmond and Bristol. | [100 wb] [101 eb] (Open at Richmond 9 30 p.m., may be occupied at Richmond until 7 30 a.m.)
+Sleeping Cars | ★Richmond and Roanoke. | [A-34 wb] [R-2 eb] (Open at Richmond and Roanoke 9 30 p.m., and may be occupied at Roanoke until 8 00 a.m., and at Richmond until 7 30 a.m.)
+Lounge-Diner | ★Roanoke to Cincinnati. ★Cincinnati to Roanoke.
+Coaches | ★Norfolk and Cincinnati. ★Norfolk and Columbus. (Nos. 35 and 36 Portsmouth and Columbus.)
+
+[equipment] Nos. 17-18—THE BIRMINGHAM SPECIAL—Table D
+Sleeping Cars | ★New York to Knoxville. | [N W-15] (Northbound from Chattanooga.) (May be occupied at Knoxville until 7 30 a.m.)
+Sleeping Cars | ★New York and Birmingham | 10-Sec., 1 Compt., 2 Double Bedroom | [N W-16sb] [S-45nb]
+Sleeping Cars | ★Washington and Memphis | 8-Sec., Restaurant | [S-46]
+Sleeping Cars | ★New York and Birmingham | 8-Section, 5 Double Bedroom | [NW-17sb] [S-8nb]
+Dining Cars | ★Washington and Birmingham.
+Coaches | ★Washington-Birmingham-Memphis.
+
+[equipment] Nos. 21-22—CANNON BALL—Table E
+Sleeping Car | ★New York and Norfolk | 10-Section, 2 Compt., D.R. | [NW-18 sb] [NS-3 nb]
+Coaches | ★Richmond and Norfolk.
+
+[equipment] Nos. 21-22—Table 5
+Sleeping Car | ★Winston-Salem and Cincinnati | 10-Sec., 3 Dbl. Bdrm. | (3 and 4 bet. Roanoke and Cincinnati). [104 wb] [R-121 eb]
+Coaches | ★Winston-Salem and Roanoke.
+
+[equipment] Nos. 25-26—THE POWHATAN ARROW—Table C
+[note] Nos. 25-26: Streamlined Coach train between Norfolk and Cincinnati. All seats reserved. Tavern Lounge Car. De Luxe Diner.
+
+[equipment] Nos. 41-42—THE PELICAN—Table G
+Sleeping Cars | ★N.Y. and New Orleans | 10-Sec., 1 Cpt., 2 Dble. Bedroom | [N W-11 sb] [N-9 nb]
+Sleeping Cars | ★New York and New Orleans | 10-Sec., 2 Compts., D.R. | [NW-20 sb] [G-67 nb]
+Sleeping Cars | ★New York and Shreveport. | [N W-14 sb] [N-33 nb]
+Sleeping Cars | ★New York and Williamson | 10-Sec., 1 Compt., 1 D.R. | [NW-12sb] [WN-1nb] (Nos. 15 and 16 between Roanoke and Williamson.)
+Sleeping Cars | ★New York and Bristol | 10-Sec., 2 D.R. | [NW-19sb] [BN-1nb]
+Sleeping Cars | ★Washington and New Orleans | 10-Sec., Lounge | [S-64sb] [S-44nb] (open at Washington 10 00 p.m. until 7 30 a.m.)
+Sleeping Cars | ★Richmond and Bristol | [100-WB] [101-EB] (A. C. L. Nos. 33 and 22 between Richmond and Petersburg; Nos. 15 and 16 between Petersburg and Roanoke.) (Open at Richmond 9 30 p.m. until 7 30 a.m.)
+Sleeping Cars | ★Wash. and Roanoke | (open at Wash. 10 00 p.m. until 7 30 a.m.) (Roanoke 9 30 p.m. until 8 00 a.m.) [S-18-sb] [W3-nb]
+Dining Car | ★Roanoke and Birmingham.
+Coaches | ★Washington and New Orleans.
+
+[equipment] Nos. 45-46—"THE TENNESSEAN" Streamliner—Table F
+Sleeping Cars | ★New York and Memph. | 10-Sec., 3 Dble. Br. | [NW-10 sb] [S-27 nb] [PRR-103 sb] (NB in No. 1st 108)
+Sleeping Cars | ★Washington and Nashville. | [S-66 sb] [K-37 nb]
+Sleeping Cars | ★Knoxville and Memphis | [S-20 sb] [S-20 nb] (open Knoxville until 7 30 a.m.).
+Sleeping Cars | ★Chattanooga and Memphis | [62 sb] [62 nb] (Open Chattanooga 9 30 p.m.; until 7 30 a.m.).
+Dining Car | ★Washington and Chattanooga.
+18-Seat Observation-Tavern Car (Radio) | ★Washington and Memphis.
+Coaches | ★Washington and Memphis.
