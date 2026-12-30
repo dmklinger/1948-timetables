@@ -1,0 +1,321 @@
+format: 2
+page: rail_0989
+printed: 979
+kind: equipment, timetable
+company: The Milwaukee Road (Chicago, Milwaukee, St. Paul and Pacific R.R.)
+text: No Extra Fare on Any Milwaukee Road Train
+text: Equipment and Condensed Schedules. East and Southbound, Continued
+
+[signs]
+† = Daily, except Sunday
+§ = Sunday only.
+f = Stops on signal to take or leave passengers.
+● = Connection during Yellowstone Park Season.
+△ = Sleeping car may be occupied until 7 30 a.m.
+★ = Regularly assigned cars are Air-Conditioned.
+» = ditto
+Sun = Sunday (example day)
+Mon = Monday (example day)
+Tue = Tuesday (example day)
+Wed = Wednesday (example day)
+
+[note] Unless designated as "Pullman" all cars are Milwaukee Road owned and operated.
+[skipped] emblem of the railroad
+
+[table No. 10 and 12-10]
+at: 0.10 0.15 0.54 0.24
+clock: Central
+cols: 10 12-10
+note 10 = ★No. 10 Except Sunday, 12-10 Sunday only. Green Bay-Milwaukee-Chicago. (See Table 20.)
+AM AM | ^
+†700 §725 | lv Green Bay (Washington St.) (Milwaukee Road Station)
+708 733 | lv De Pere
+830 f847 | lv Plymouth
+1010 1010 | lv Milwaukee
+1130 1130 | ar Chicago
+AM AM | ^
+
+[equipment] ★No. 10 Except Sunday, 12-10 Sunday only, Green Bay-Milwaukee-Chicago
+Parlor Solarium Car | Green Bay to Chicago [P-100] | A la carte or club breakfast
+Reclining Seat Lounge Coaches | Green Bay to Chicago
+
+[table No. 14 Chippewa]
+at: 0.10 0.24 0.54 0.35
+clock: Central
+cols: 14
+days: Daily
+note 14 = ★No. 14. THE CHIPPEWA. Ontonagon-Iron Mountain-Green Bay-Milwaukee-Chicago. (See Table 20.)
+name 14 = The Chippewa
+1110 | lv Ontonagon (Milwaukee Road Sta.)
+200p | lv Channing
+245p | lv Iron Mountain
+305p | lv Pembine
+525p | lv Green Bay (Washington St.)
+602p | lv Hilbert
+648p | lv Plymouth
+755p | ar Milwaukee
+940p | ar Chicago
+
+[equipment] ★No. 14, THE CHIPPEWA, Daily
+Beaver-Tail Parlor Car. Radio | Channing to Chicago [P-142]
+Dining-Buffet Service | Channing to Chicago | Table d'hote luncheon and dinner. Also a la carte service
+Reclining Seat Lounge Coaches | Ontonagon to Chicago
+
+[table No. 14 On Wisconsin]
+at: 0.10 0.35 0.54 0.43
+clock: Central
+cols: 14
+days: Ex.Sun.
+note 14 = ★No. 14. "On Wisconsin." (See Table 17.)
+name 14 = On Wisconsin
+451p | lv Madison (Milwaukee Road Sta.)
+456p | lv Franklin Street
+546p | lv Watertown
+642p | ar Milwaukee
+940p | ar Chicago
+
+[equipment] ★No. 14, "On Wisconsin", Ex. Sun.
+Parlor Solarium Car | Madison to Milwaukee [P-141]
+Parlor Car | Milwaukee to Chicago [P-140]
+Dining-Buffet Service | Madison to Milwaukee-Chicago | Table d'hote or a la carte dinner
+Reclining Seat Lounge Coaches | Madison to Milwaukee-Chicago
+
+[table No. 16]
+at: 0.10 0.43 0.54 0.62
+clock: Pacific at Tacoma to Spokane; Mountain at Butte; Central from Aberdeen
+cols: Ex 16
+days: Daily
+note 16 = ★No. 16. THE OLYMPIAN HIAWATHA. (See Tables 1, 2, 3.)
+name 16 = The Olympian Hiawatha
+kind Ex = example day
+Sun 130p | lv Tacoma (Milwaukee Road Station)
+» 245p | lv Seattle
+» 1015p | lv Spokane (P. T.)
+Mon 838 | lv Butte (M. T.)
+---
+Mon ● | ar Gallatin Gateway
+» ● | lv Gallatin Gateway
+---
+Mon 1030 | lv Three Forks
+Tue 145 | lv Aberdeen (C. T.)
+» 645 | ar Minneapolis
+» 725 | ar St. Paul
+» 935 | ar La Crosse
+» 1225p | ar Milwaukee
+» 145p | ar Chicago
+
+[equipment] ★No. 16, THE OLYMPIAN HIAWATHA, Daily
+Pullman-Observation-Lounge-Sleeping Car | Tacoma-Seattle to Chicago | 3 Compts., 2 D.R. [162]
+Pullman Bedroom Car | Tacoma-Seattle to Chicago | 6 Secs., 6 Dbl. Bdrms. [161]
+Touralux Sleeping Cars | Tacoma-Seattle to Chicago | 14 Sections [A-16, B-16]
+Dining Car | Tacoma-Seattle to Chicago | Table d'hote luncheon and dinner. Club breakfast. Also a la carte service
+Tip-Top Grill Car | Tacoma-Seattle to Chicago | Buffet Service and Beverages
+Reclining Seat Lounge Coaches | Tacoma-Seattle to Chicago [165-166-167] | All Seats Reserved
+
+[table No. 18]
+at: 0.10 0.62 0.54 0.84
+clock: Pacific to Avery; Mountain from Avery; Central from Mobridge
+cols: Ex 18
+days: Daily
+note 18 = ★No. 18. THE COLUMBIAN. (See Tables 1, 2 and 3.) Tacoma-Seattle-Spokane-Minneapolis-St. Paul-Chicago.
+name 18 = The Columbian
+kind Ex = example day
+Sun 845p | lv Tacoma (Milwaukee Road Station)
+» 1030p | lv Seattle
+Mon 800 | lv Spokane
+» 1115 | ar Avery (P. T.)
+» 1225p | lv Avery (M. T.)
+» 723p | lv Butte
+---
+Mon ● | ar Gallatin Gateway
+» ● | lv Gallatin Gateway
+---
+Mon 920p | lv Three Forks
+Tue 1235p | ar Mobridge (M. T.)
+» 150p | lv Mobridge (C. T.)
+» 410p | lv Aberdeen
+» 1035p | ar Minneapolis
+» 1125p | ar St. Paul
+Wed 245 | ar La Crosse
+» 655 | ar Milwaukee
+» 845 | ar Chicago
+
+[equipment] ★No. 18, THE COLUMBIAN, Daily
+Pullman-Observation-Lounge-Sleeping Car | Tacoma-Seattle to Chicago | 10 Sections [180]
+Pullman Standard Sleeping Cars | Tacoma-Seattle to Chicago | 10 Sections, Compt., Drawing-room [181]
+Pullman Standard Sleeping Cars | Tacoma-Seattle to Spokane | 10 Sections, Compt., D.R. [189]
+Tourist Sleeping Car | Tacoma-Seattle to Chicago | 12 Sections [K-18]
+Dining Car | Tacoma-Seattle to Chicago | Club breakfast. Table d'hote luncheon and dinner. Also a la carte service
+Reclining Seat Lounge Coaches | Tacoma-Seattle to Chicago
+
+[table No. 20]
+at: 0.10 0.84 0.54 0.90
+clock: Central
+cols: 20
+days: Daily
+note 20 = ★No. 20. THE VARSITY. Madison-Janesville-Chicago. (See Table 16.)
+name 20 = The Varsity
+800 | lv Madison (C. T.) (Milwaukee Road Sta.)
+855 | lv Janesville
+1050 | ar Chicago
+
+[equipment] ★No. 20, THE VARSITY, Daily
+Parlor Car | Madison to Chicago [P-200]
+Reclining Seat Lounge Coaches | Madison to Chicago
+
+[table No. 22]
+at: 0.54 0.15 0.96 0.33
+clock: Central
+cols: 22
+days: Daily
+note 22 = ★No. 22. THE SIOUX. Sioux Falls-Mason City-Chicago. (See Tables 11, 13, 14 and 16.)
+name 22 = The Sioux
+405p | lv Sioux Falls (Milwaukee Road Sta.)
+450p | lv Canton
+601p | lv Sheldon
+710p | lv Spencer
+832p | lv Algona
+1020p | lv Mason City
+1102p | lv Charles City
+1240 | lv Calmar
+232 | lv Marquette
+526 | lv Madison
+636 | lv Janesville
+709 | lv Walworth
+850 | ar Chicago
+
+[equipment] ★No. 22, THE SIOUX, Daily
+Standard Sleeping Car | Sioux Falls to Chicago | 12 Sections, Drawing-room [221]
+Standard Sleeping Car | Mason City to Chicago | 10 Sections, Compt., D.R. [220]
+Parlor-Dining Car Service | Sioux Falls to Mason City | Table d'hote or a la carte dinner
+Parlor-Dining Car Service | Madison to Chicago | A la carte or club breakfast. Obtain Parlor Car space from Sleeping Car Conductor
+Reclining Seat Lounge Coaches | Sioux Falls to Chicago
+
+[table No. 24]
+at: 0.54 0.33 0.96 0.39
+clock: Central
+cols: 24
+days: Daily
+note 24 = ★No. 24. THE TRAVELER. Milwaukee-Chicago. (See Table 24.)
+name 24 = The Traveler
+745 | lv Milwaukee (Un. Sta.)
+905 | ar Chicago
+
+[equipment] ★No. 24, THE TRAVELER, Daily
+Parlor Car [P-240] | Milwaukee to Chicago
+Dining Car | Club or a la carte breakfast
+Reclining Seat Lounge Coaches
+
+[table No. 26]
+at: 0.54 0.39 0.96 0.62
+clock: Central
+cols: 26
+days: Daily
+note 26 = ★No. 26. THE SOUTHWEST LIMITED. Wisconsin Section. Kansas City-Excelsior Springs-Davenport-Milwaukee. Omaha-Milwaukee. (See Tables 4, 5, 6, 8, 9 and 46.)
+name 26 = The Southwest Limited, Wisconsin Section
+725p | lv Kansas City (Union Station) No. 26
+807p | lv Excelsior Springs
+924p | lv Chillicothe
+1218 | lv Ottumwa (Sherman St.)
+255 | ar Davenport
+400 | ar Clinton
+445 | ar Savanna
+---
+440p | lv Sioux Falls No. 218
+710p | lv Sioux City No. 218
+810p | lv Omaha No. 108
+1050p | lv Des Moines No. 209
+---
+627 | ar Freeport No. 26
+713 | ar Beloit
+805 | ar Janesville No. 330
+930 | ar Madison No. 33
+---
+758 | ar Delavan No. 26
+806 | ar Elkhorn
+930 | ar Milwaukee
+
+[equipment] ★No. 26, THE SOUTHWEST LIMITED, Wisconsin Section, Daily
+Pullman Standard Sleeping Car | Kansas City to Milwaukee | 10 Sections, Compt., D.R. [261]
+Standard Sleeping Car | Omaha to Milwaukee | 10 Sections, Compt., D.R. [1084]
+Dining-Buffet Service | Kansas City to Milwaukee | Table d'hote or a la carte dinner; a la carte or club breakfast
+Coaches | Kansas City-Savanna to Milwaukee
+Coaches | Omaha-Madrid to Savanna
+Coaches | Sioux Falls-Sioux City to Savanna
+Coaches | Des Moines to Madrid
+
+[table No. 26-108]
+at: 0.54 0.62 0.96 0.75
+clock: Central
+cols: 26-108
+days: Daily
+note 26-108 = ★No. 26-108. THE SOUTHWEST LIMITED. Kansas City-Excelsior Springs-Chillicothe-Ottumwa-Davenport-Chicago. (See Tables 6 and 8.)
+name 26-108 = The Southwest Limited
+725p | lv Kansas City (Union Station) No. 26
+807p | lv Excelsior Springs
+924p | lv Chillicothe
+1218 | lv Ottumwa (Sherman St.)
+112 | ar Washington
+215 | ar Muscatine
+255 | ar Davenport
+400 | ar Clinton
+528 | lv Savanna No. 108
+910 | ar Chicago
+
+[equipment] ★No. 26-108, THE SOUTHWEST LIMITED, Daily
+Lounge Car | Savanna to Chicago | Buffet Service. Radio
+Pullman Standard Sleeping Car | Kansas City to Chicago | 12 Sections, Drawing-room [260]
+Dining-Buffet Service | Kansas City to Chicago | Table d'hote or a la carte dinner; a la carte or club breakfast
+Coaches | Kansas City to Savanna-Chicago
+
+[table No. 28]
+at: 0.54 0.76 0.96 0.83
+clock: Central
+cols: 28
+days: Daily
+note 28 = ★No. 28. Madison-Milwaukee-Chicago. (See Table 17.)
+1010 | lv Madison (Milwaukee Road Sta.)
+1100 | lv Watertown
+1150 | ar Milwaukee
+121p | ar Chicago
+
+[equipment] ★No. 28, Daily
+Parlor Car | Milwaukee to Chicago [P-280]
+Dining Car | Milwaukee to Chicago | Table d'hote or a la carte luncheon
+Reclining Seat Lounge Coaches | Madison to Chicago
+
+[table No. 46]
+at: 0.54 0.83 0.96 0.87
+clock: Central
+cols: 46
+days: Daily
+note 46 = ★No. 46. Madison-Milwaukee-Chicago. (See Table 17.)
+215p | lv Madison (Milwaukee Road Station) (Cent. time)
+221p | lv Franklin St.
+301p | lv Watertown
+351p | ar Milwaukee
+520p | ar Chicago
+
+[equipment] ★No. 46, Daily
+Parlor Car | Madison to Chicago [P-460]
+Reclining Seat Lounge Coaches | Madison to Chicago
+
+[table No. 56]
+at: 0.54 0.87 0.96 0.93
+clock: Central
+cols: 56
+days: Daily
+note 56 = ★No. 56. THE FAST MAIL. Minneapolis-St. Paul-La Crosse-Milwaukee-Chicago. (See Table 1.)
+name 56 = The Fast Mail
+840p | lv Minneapolis (C. T.) (Milwaukee Road Station)
+920p | lv St. Paul
+1013p | lv Red Wing
+1134p | lv Winona
+1222 | lv La Crosse
+153 | lv New Lisbon
+432 | ar Milwaukee
+630 | ar Chicago
+
+[equipment] ★No. 56, THE FAST MAIL, Daily
+Pullman Standard Sleeping Cars | △ Minneapolis-St. Paul to Chicago | 10 Sections, Compt., D.R. [560.]
+Reclining Seat Lounge Coaches | Minneapolis-St. Paul to Chicago

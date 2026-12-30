@@ -1,0 +1,201 @@
+format: 2
+page: rail_1031
+printed: 1021
+kind: timetable, equipment
+company: Burlington Lines
+text: Two Scenic Routes to the Pacific Northwest
+text: Chicago, Burlington & Quincy Railroad Company; The Colorado and Southern Railway Company; Fort Worth and Denver City Railway Company; The Wichita Valley Railway Company
+text: Condensed Schedules and Equipment Between Chicago and the Pacific Northwest
+text: Everywhere West. Burlington Route
+
+[signs]
+a = Connection
+f = flag stop
+j = stops to let off revenue passengers
+y = stops to let off revenue passengers from Spokane or beyond
+z = stops to receive revenue passengers for St. Paul or beyond
+▲ = No. 22 is the Morning Twin Zephyr between St. Paul-Minneapolis and Chicago. No extra fare on any Burlington train.
+Sun = Sunday (example day)
+Mon = Monday (example day)
+Tue = Tuesday (example day)
+Wed = Wednesday (example day)
+Thu = Thursday (example day)
+
+[table A] Burlington-Great Northern. Detailed Schedules between Chicago and St. Paul-Minneapolis in Table 2.
+at: 0.11 0.215 0.54 0.58
+clock: Central to Williston; Mountain at Havre; Pacific from Spokane
+cols: 53-3 Ex 49-1 Ex@2 | 2-44 Ex@3 4-54 Ex@4
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+days: Daily - Daily - | Daily - Daily -
+name 53-3,4-54 = Oriental Limited.
+name 49-1,2-44 = Empire Builder
+note 53-3 = Daily (One day for example)
+note 49-1 = Daily (1 day for example)
+note 2-44 = Daily (1 day for example)
+note 4-54 = Daily (One day for example)
+text: Westbound-Read Down. Eastbound-Read Up. Miles from Chicago
+== (Burlington Route.)
+PM . PM . | ^ (Central time.) | PM . AM .
+1115p Sun 100p Sun | 0 lve Chicago arr | 200p Wed 845 Thu
+1207 Mon z135p Sun | 38 Aurora, Ill. | y116p Wed 753 Thu
+255 Mon 340p Sun | 186 Dubuque, Ia. | 1100 Wed 425 Thu
+523 Mon 521p Sun | 297 La Crosse, Wis. arr | 917 Wed 203 Thu
+815 Mon 745p Sun | 427 arr St. Paul lve | 715 Wed 1115p Wed
+== (Great Northern.)
+[3] . [1] . | ^ (Great Northern.) | [2] . [4] .
+AM . PM . | ^ | AM . PM .
+850 Mon 800p Sun | 427 lve St. Paul arr | 700 Wed 1030p Wed
+925 Mon 830p Sun | 438 lve Minneapolis arr | 630 Wed 1000p Wed
+325p Mon 1255 Mon | 689 Fargo, N.D. | 200 Wed 405p Wed
+525p Mon . . | 769 Grand Forks, N.D. | . . 155p Wed
+747p Mon . . | 856 Devils Lake | . . 1142 Wed
+1050p Mon 455 Mon | 974 lve Minot lve | 1010p Tue 855 Wed
+150 Tue 720 Mon | 1094 arr Williston (C.T.) lve | 740p Tue 610 Wed
+800 Tue 1205p Mon | 1404 ar Havre, Mont. (M.T.) lv | 1255p Tue 1030p Tue
+---
+820 Tue 115p Mon | 1404 lve Havre, Mont. arr | 1145 Tue 955p Tue
+1130 Tue 400p Mon | 1527 arr Great Falls lve | 900 Tue 650p Tue
+915p Tue 1130p Mon | 1933 arr Spokane (P.T.) lve | 1130p Mon 730 Tue
+628 Wed 710 Tue | 2231 Everett | 355p Mon 1034p Mon
+730 Wed 800 Tue | 2263 arr Seattle lve | 300p Mon 930p Mon
+930 Wed 930 Tue | 2304 arr Tacoma, Wash. lve | 100p Mon 750p Mon
+AM . AM . | ^ (Pacific time.) | PM . PM .
+== (S. P. & S.)
+[3] . [1] . | ^ (S. P. & S.) | [2] . [4] .
+735 Wed 800 Tue | 2313 arr Portland, Ore. lve | 300p Mon 845p Mon
+AM . AM . | ^ (Pacific time.) | PM . PM .
+== (Great Northern.)
+[360] . [360] . | ^ (Great Northern.) | [359] . [355] .
+815 Wed 815 Tue | 0 lve Seattle, Wash. arr | 1245p Mon 930p Mon
+1101 Wed 1101 Tue | 96 Bellingham, Wash. | 1003 Mon 648p Mon
+1245p Wed 1245p Tue | 154 arr Vancouver, B.C. lve | 810 Mon 500p Mon
+PM . PM . | ^ (Pacific time.) | AM . PM .
+
+[table B] Burlington-Northern Pacific. Detailed Schedules between Chicago and St. Paul-Minneapolis in Table 2.
+at: 0.54 0.215 0.96 0.535
+clock: Central to Bismarck; Mountain from Billings to Missoula; Pacific from Spokane
+cols: 49 Ex 51-1 Ex@2 | 2-50 Ex@3 22 Ex@4
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+days: Daily - Daily - | Daily - Daily -
+name 51-1,2-50 = North Coast Ltd.
+note 49 = Daily (One day for example)
+note 51-1 = Daily (1 day for example)
+note 2-50 = Daily (1 day for example)
+note 22 = ▲No. 22 Daily (One day for example)
+text: Westbound-Read Down. Eastbound-Read Up. Miles from Chicago
+== (Burlington Route.)
+PM . PM . | ^ (Central time.) | AM . PM .
+100p Sun 1100p Sun | 0 lve Chicago arr | 750 Thu 240p Thu
+z135p Sun 1150p Sun | 38 Aurora, Ill. | 659 Thu j201p Thu
+340p Sun . . | 186 Dubuque, Ia. | 402 Thu 1205p Thu
+521p Sun 454 Mon | 297 La Crosse, Wis. | 121 Thu 1020 Thu
+545p Sun . . | 327 Winona, Minn. arr | 1240 Thu 1000 Thu
+745p Sun 800 Mon | 427 arr St. Paul lve | 1045p Wed 825 Thu
+== (Northern Pacific.)
+[3] . [1] . | ^ (Northern Pacific.) | [2] . [4] .
+PM . AM . | ^ | PM . AM .
+910p Sun 840 Mon | 427 lve St. Paul arr | 1000p Wed 745 Thu
+955p Sun 915 Mon | 437 lve Minneapolis arr | 927p Wed 710 Thu
+525 Mon 228p Mon | 679 arr Fargo, N.D. arr | 411p Wed 1050p Wed
+835 Mon 450p Mon | 771 arr Jamestown lve | 215p Wed 745p Wed
+1210p Mon 705p Mon | 873 arr Bismarck (C.T.) lve | 1210p Wed 430p Wed
+1110p Mon 500 Tue | 1319 arr Billings (M.T.) lve | 100 Wed 715p Tue
+245 Tue 750 Tue | 1435 arr Livingston lve | 1035p Tue 410p Tue
+402 Tue 858 Tue | 1460 arr Bozeman | 930p Tue 252p Tue
+a730 Tue 1215p Tue | 1555 arr Butte lve | 630p Tue a1115 Tue
+---
+710 Tue a1145 Tue | 1558 arr Helena lve | a620p Tue 1145 Tue
+---
+1115 Tue 305p Tue | 1675 arr Missoula (M.T.) lve | 345p Tue 715 Tue
+620p Tue 835p Tue | 1932 arr Spokane (P.T.) lve | 840 Tue 925p Mon
+715 Wed 730 Wed | 2331 arr Seattle lve | 1030p Mon 800 Mon
+730 Wed 730 Wed | 2368 arr Tacoma lve | 1010p Mon 750 Mon
+---
+735 Wed 735 Wed | 2317 arr Portland (S.P.&S.) lve | 845p Mon 900 Mon
+AM . AM . | ^ (Pacific time.) | PM . AM .
+
+[note] The miles of the Seattle-Vancouver rows of Table A (0, 96, 154) count from Seattle.
+
+[equipment] Empire Builder. Westbound
+Buffet Observation Lounge Car A C | Chicago to Seattle
+Sleeping Cars A C | Chicago to Seattle | D. R., Duplex Roomettes, Double Bedrooms and Sections
+Sleeping Cars A C | Chicago to Portland | Double Bedrooms, Duplex Roomette, Sections
+Dining Car A C | Chicago to Seattle
+Lounge-Coffee Shop A C | Chicago to Seattle
+Day-Nite Coaches (Seats Reserved) | Chicago to Seattle
+Day-Nite Coaches (Seats Reserved) | Chicago to Portland
+Coach | Chicago to Seattle | Seats Reserved
+
+[equipment] Empire Builder. Eastbound
+Buffet Observation Lounge Car A C | Seattle to Chicago
+Sleeping Cars A C | Seattle to Chicago | D. R., Duplex Roomettes, Double Bedrooms and Sections
+Sleeping Cars A C | Portland to Chicago | Double Bedrooms, Duplex Roomettes, Sections
+Dining Car A C | Seattle to Chicago
+Lounge-Coffee Shop A C | Seattle to Chicago
+Day-Nite Coaches (Seats Reserved) | Seattle to Chicago
+Day-Nite Coaches (Seats Reserved) | Portland to Chicago
+Coach | Seattle to Chicago | Seats Reserved
+
+[equipment] Oriental Limited. CB&Q No. 53-GN No. 3. Westbound
+(Train Ready for Occupancy in Chicago 10 00 p.m.)
+Observation Lounge A C | Chicago to Seattle
+Sleeping Cars A C | Chicago to Seattle | Double Bedrooms, Sections, D.R., Compts.
+Sleeping Cars A C | Chicago to Portland | Sections, Drawing-room, Compts.
+Tourist Sleeping Cars A C | Chicago to Seattle
+Dining Car A C | For all meals
+Coach A C | Chicago to Seattle-Portland
+
+[equipment] Oriental Limited. GN No. 4-CB&Q No. 54. Eastbound
+Observation Lounge A C | Seattle to St. Paul
+Sleeping Cars A C | Seattle to Chicago | Double Bedrooms, Sections, Compts., D.R.
+Sleeping Cars A C | Portland to Chicago | Sections, Drawing-room, Compts.
+Tourist Sleeping Cars A C | Seattle to Chicago
+Dining Car A C | For all meals
+Coach A C | Seattle-Portland to Chicago
+
+[equipment] North Coast Limited. Westbound
+(Train Ready for Occupancy in Chicago 10 00 p.m.)
+Buffet-Observation-Lounge Car A C | Chicago to Seattle | D.R. and Compts., 20 Lounge seats
+Sleeping Cars A C | Chicago to Seattle | Double Bedrooms, D.R., Compt., Secs.
+Sleeping Cars A C | Chicago to Portland | D. R., Compt., Sections
+Tourist Sleeping Cars A C | Chicago to Seattle
+Tourist Sleeping Cars A C | Spokane to Portland
+Dining Car A C | For all meals
+Coach-Buffet-Lounge Car | St. Paul to Seattle
+Day-Nite Coaches A C | Chicago to Seattle and Portland
+Coach | Chicago to Seattle
+
+[equipment] North Coast Limited. Eastbound
+Buffet-Observation-Lounge Car A C | Seattle to Chicago | D.R. and Compts., 20 Lounge seats
+Sleeping Cars A C | Seattle to Chicago | Double Bedrooms, D.R., Compt., Secs.
+Sleeping Cars A C | Portland to Chicago | D. R., Compt., Sections
+Tourist Sleeping Cars A C | Seattle to Chicago
+Tourist Sleeping Cars A C | Portland to Spokane
+Dining Car A C | For all meals
+Coach-Buffet-Lounge Car | Seattle to St. Paul
+Day-Nite Coaches A C | Seattle to Chicago
+Day-Nite Coaches A C | Portland to Chicago
+Coach | Seattle to Chicago
+
+[equipment] Westbound. Burlington No. 49
+Chicago to St. Paul.
+Buffet-Observation Lounge Car A C
+Sleeping Cars A C | Secs., Drawing-rooms, Duplex Roomettes, Double Bedrooms
+Coaches A C (Seats Reserved)
+Dining Car A C
+Lounge Coffee Shop A C
+
+[equipment] Westbound. Northern Pacific No. 3
+Sleeping Cars A C | St. Paul to Spokane | Secs., D.R., Compt.
+Cafe Car A C | Fargo to Mandan and Helena to Spokane
+Coaches | St. Paul to Seattle-Portland
+
+[equipment] Eastbound. Burlington No. ▲22
+Burlington Parlor Car A C | Minneapolis to Chicago | 30 Seats, 1 Drawing-room
+Reclining Chair Cars A C | Minneapolis to Chicago
+Dining Car A C | Minneapolis to Chicago
+
+[equipment] Eastbound. Northern Pacific No. 4
+Sleeping Car A C | Spokane to St. Paul | Sections, Drawing-room, Compartment
+Cafe Car A C | Seattle to Helena and Mandan to Fargo
+Coaches | Portland-Seattle to St. Paul

@@ -1,0 +1,227 @@
+format: 2
+page: rail_1032
+printed: 1022
+kind: timetable, equipment
+company: Burlington Lines
+text: Through the Heart of the Colorado Rockies
+text: Burlington Route. Everywhere West
+
+[signs]
+† = Daily, except Sunday
+a = connection from Northern Pacific 3 at Logan
+b = Burlington bus arrives at and leaves from Union Bus Depot
+f = flag stop
+♯ = Via D. & R. G. W. R.R. to and from Ogden
+♮ = Connects with Northern Pacific 2 at Logan
+‖ = Meals
+Mon = Monday (example day)
+Tue = Tuesday (example day)
+Wed = Wednesday (example day)
+Thu = Thursday (example day)
+Fri = Friday (example day)
+
+[table C] Condensed Schedules and Equipment to and from California. Burlington-Rio Grande-Western Pacific. Exposition Flyer between Chicago-Denver-Salt Lake City-San Francisco
+at: 0.11 0.21 0.52 0.64
+clock: Central to Lincoln; Mountain from Denver to Salt Lake City; Pacific from Sacramento
+cols: 1 Ex 39 Ex@2 | 40 Ex@3 6 Ex@4
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+days: Daily - Daily - | Daily - Daily -
+note 1 = Via Royal Gorge. 1-Daily (1 day for example.)
+note 39 = Via Moffat Tunnel. 39-Daily (1 day for example.)
+note 40 = Via Moffat Tunnel. 40-Daily (1 day for example.)
+note 6 = Via Royal Gorge. 6-Daily (1 day for example.)
+text: Detailed schedules between Chicago, St. Louis and Denver in Tables 1, 7, 13 and 20. Westbound-Read Down. Eastbound-Read Up.
+= lve New York arr; arr Chicago lve (See Note.)
+== (Burlington Route.)
+PM . PM . | ^ (Burlington Route.) | AM . PM .
+530p Mon 130p Mon | lve Chicago (C.T.) arr | 945 Thu 815p Thu
+---
+b300p Mon b1020 Mon | lve Peoria arr | b1000 Thu b945p Thu
+---
+742p Mon 357p Mon | lve Galesburg arr | 655 Thu 420p Thu
+824p Mon 443p Mon | lve Burlington arr | 558 Thu 315p Thu
+932p Mon 558p Mon | lve Ottumwa arr | 430 Thu 145p Thu
+115 Tue 1035p Mon | lve Omaha arr | 1155p Wed 845 Thu
+219 Tue 1208 Tue | lve Lincoln arr | 1025p Wed 710 Thu
+830 Tue 820 Tue | arr Denver (M.T.) lve | 100p Wed 745p Wed
+== (Rio Grande.)
+[1] . . . | ^ (Rio Grande.) | . . [2] .
+850 Tue 200p Tue | lve Denver (M.T.) arr | 1150 Wed 630p Wed
+. . 414p Tue | arr Moffat Tunnel lve | 930 Wed . .
+1042 Tue . . | arr Colorado Springs lve | . . 435p Wed
+1145 Tue . . | arr Pueblo lve | . . 330p Wed
+128p Tue . . | arr Royal Gorge arr | . . 146p Wed
+805p Tue 830p Tue | arr Glenwood Springs lve | 535 Wed 730 Wed
+705 Wed 725 Wed | arr Salt Lake City (M.T.) lve | 800p Tue 850p Tue
+== (Western Pacific.)
+[39] . . . | ^ (Western Pacific.) | . . [40] .
+830 Wed 830 Wed | lve Salt Lake City (M.T.) arr | 730p Tue 730p Tue
+345 Thu 345 Thu | arr Sacramento (P.T.) lve | 1030p Mon 1030p Mon
+750 Thu 750 Thu | ar Oakland (3d and Wash.) lv | 645p Mon 645p Mon
+805 Thu 805 Thu | arr Oakland Pier lve | 630p Mon 630p Mon
+850 Thu 850 Thu | arr San Francisco (P.T.) lve | 600p Mon 600p Mon
+AM . AM . | ^ | PM . PM .
+
+[table C connecting] Connecting Trains
+at: 0.11 0.485 0.52 0.66
+clock: Central to Lincoln; Mountain at Denver and Salt Lake City; Pacific at Los Angeles and San Francisco
+cols: 25-27-3 Ex 33-39 Ex@2 | 40-32 Ex@3 6-42 Ex@4
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+== (Burlington Route.)
+AM . PM . | ^ (Burlington Route.) | PM . . .
+1215 Mon 1215p Mon | lve St. Louis (C.T.) arr | 155p Thu . .
+. . . . | ^ | . . PM .
+900 Mon 600p Mon | lve Kansas City arr | 720 Thu 635p Thu
+1045 Mon 742p Mon | lve St. Joseph arr | 500 Thu 410p Thu
+615p Mon 1208 Tue | lve Lincoln lve | 1230 Thu 1145 Thu
+600 Tue 820 Tue | arr Denver (M.T.) lve | 100p Wed 745p Wed
+AM . AM . | ^ | PM . PM .
+== (Union Pacific.)
+[37] . [37] . | ^ (Union Pacific.) | [38] . [38] .
+AM . AM . | ^ | PM . . .
+910 Wed 910 Wed | lve Salt Lake City (M.T.) arr | 445p Tue 445p Tue
+715 Thu 715 Thu | arr Los Angeles (P.T.) lve | 600p Mon 600p Mon
+AM . AM . | ^ | PM . PM .
+== (Southern Pacific.)
+[23] . [23] . | ^ (Southern Pacific.) | . . [22] .
+AM . AM . | ^ | . . PM .
+♯735 Wed ♯735 Wed | lve Salt Lake City (M.T.) arr | . . ♯825p Tue
+850 Thu 850 Thu | arr San Francisco (P.T.) lve | . . 730p Mon
+AM . AM . | ^ | . . PM .
+
+[table D] Condensed Schedules and Equipment to and from the Pacific Northwest. Burlington-Great Northern-Northern Pacific. Between St. Louis-Kansas City-Denver and Spokane-Seattle-Portland
+at: 0.52 0.21 0.96 0.58
+clock: Central to Lincoln; Mountain from Alliance to Billings; Pacific from Spokane
+cols: 43 Ex 3-1 Ex@2 | 42-20 Ex@3 4-42 Ex@4
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+note 43 = Daily (One day for example)
+note 42-20 = Daily (One day for example)
+text: Detailed Schedules St. Louis-Kansas City in Table 7. Kansas City-Billings in Table 20. Denver-Alliance Table 22. Westbound-Read Down. Eastbound-Read Up. Miles from St. Louis
+== (Burlington Route)
+1215p{PM} Tue . . | 0 lve St. Louis (C.T.) arr | 736{AM} Fri . .
+600p{PM} Tue . . | 279 lve Kansas City arr | 1259p{PM} Thu . .
+742p{PM} Tue . . | 343 lve St. Joseph arr | 1130{AM} Thu . .
+1105p{PM} Tue . . | 489 arr Lincoln lve | 720{AM} Thu . .
+---
+940p{PM} Tue . . | lve Omaha arr | 845{AM} Thu . .
+---
+1140p{PM} Tue . . | 489 lve Lincoln (C.T.) arr | 700{AM} Thu . .
+720{AM} Wed . . | 854 lve Alliance (M.T.) lve | 1000p{PM} Wed . .
+1035{AM} Wed . . | 964 lve Edgemont, S.D. lve | 640p{PM} Wed . .
+1135{AM} Wed . . | 1010 lve Newcastle, Wyo arr | 510p{PM} Wed . .
+430p{PM} Wed . . | 1288 arr Sheridan lve | 1210p{PM} Wed . .
+845p{PM} Wed . . | 1330 arr Billings, Mont. lve | 800{AM} Wed . .
+= Great Northern 43-3; Northern Pacific 3-1 | Northern Pacific 2; Great Northern 4-42
+[43-3] . [3-1] . | ^ | [2] . [4-42] .
+PM . PM . | ^ | AM . AM .
+1130p Wed 1135p Wed | lve Billings (M.T.) arr | 1250 Wed 655 Wed
+1015 Thu . . | arr Shelby (G.N.) lve | . . 810 Tue
+---
+. . 245 Thu | arr Livingston (N.P.) lve | 1035p Tue . .
+---
+. . a730 Thu | arr Butte (N.P.) lve | 630p Tue . .
+. . 710 Thu | arr Helena (N.P.) lve | ♮620p Tue . .
+915p Thu 620p Thu | arr Spokane (P.T.) lve | 840 Tue 730 Tue
+730 Fri 715 Fri | arr Seattle lve | 1030p Mon 930p Mon
+930 Fri 730 Fri | arr Tacoma (P.T.) lve | 1010p Mon 750p Mon
+---
+735 Fri 735 Fri | arr Portland (S.P.& S.Ry.) lve | 845p Mon . .
+. . . . | ^ | . . PM .
+AM . AM . | ^ | PM . . .
+
+[table D connecting] Connecting Trains
+at: 0.52 0.485 0.96 0.575
+clock: Central to Lincoln; Mountain from Denver
+cols: 11 Ex | 6 Ex@2
+kind Ex,Ex@2 = example day
+== (Burlington Route)
+1245p{PM} Tue | lve Chicago (Cent. time) arr | 815p{PM} Thu
+915p{PM} Tue | arr Omaha lve | 915{AM} Thu
+1040p{PM} Tue | arr Lincoln lve | 740{AM} Thu
+== (Burlington Route)
+[29] . | ^ (Burlington Route) | [30] .
+815p{PM} Tue | lve Denver (M.T.) arr | 715{AM} Thu
+755{AM} Wed | arr Casper lve | 800p{PM} Wed
+615p{PM} Wed | arr Billings lve | 845{AM} Wed
+
+[note] Note: New York-San Francisco sleeping car operates between New York and Chicago via Pennsylvania R.R. one day and New York Central the next.
+[note] (Via Royal Gorge) Rio Grande Nos. 1 and 2 carry Standard Sleeping Cars between Denver and Salt Lake City; also Chair Cars and Diner.
+[note] For Equipment Chicago-Denver Trains 1 and 12, see Table F.
+[note] A C = Regularly assigned cars Air-Conditioned.
+
+[equipment] Exposition Flyer (Via Moffat Tunnel). Westbound No. 39
+Observation Lounge Car AC | Chicago to San Francisco
+Sleeping Cars AC | Chicago to San Francisco | Sections, Double Bedrooms, D.R.
+Sleeping Cars AC | New York to San Francisco (See Note) | 10-Sections, 2-Compartments, 1-Drawing-room, via N. Y. C. No. 67 and P. R.R. No. 49 on alternate days to Chicago (on D. & R. G. W. No. 5 to Salt Lake City and W. P. No. 39 to San Francisco)
+Sleeping Cars AC | Kansas City to Denver | 14-Sec.
+Tourist Sleeping Cars AC | Chicago to San Francisco | Sec.
+Dining Car AC | For all meals
+Chair Coaches AC | Chicago to San Francisco
+Chair Coaches AC | St. Louis to Denver
+Vista Dome Coach | Chicago to San Francisco
+
+[equipment] Exposition Flyer (Via Moffat Tunnel). Eastbound No. 40
+Observation Lounge Car AC | San Francisco to Chicago
+Sleeping Cars AC | San Francisco to Chicago | Sections, Double Bedrooms, D.R.
+Sleeping Cars AC | San Francisco to New York (See Note) | 10-Sections, 2-Compartments, 1-Drawing-room, via W. P. No. 40 San Francisco to Salt Lake City and D. & R. G.W. No. 6 to Denver (N.Y.C. No. 66 and P. R.R. No. 70 on alternate days from Chicago)
+Sleeping Cars AC | Denver to Kansas City | 14-Sec.
+Tourist Sleeping Cars AC | San Francisco to Chicago | Sec.
+Dining Car AC | For all meals
+Chair Coaches AC | San Francisco to Chicago
+Chair Coaches AC | Denver to St. Louis
+Vista Dome Coach | San Francisco to Chicago
+
+[equipment] Westbound No. 43
+Burlington Parlor Car A C | Chicago to Omaha | 30 Seats, 1-Drawing-room
+Burlington Parlor Car A C | St. Louis to Kansas City-St. Joseph | 22 Seats
+Sleeping Cars A C | Denver to Billings | 12 Sections, Drawing-room (on No. 29)
+Sleeping Cars A C | Kansas City to Alliance | 12 Sections, Drawing-room
+Sleeping Cars A C | Omaha to Shelby | 10 Sections, Observation
+Dining Car | For all meals
+Reclining Chair Coaches A C | Chicago to Lincoln
+Reclining Chair Coaches A C | St. Louis to Kan. City-Billings
+Reclining Chair Coaches A C | Denver to Billings
+
+[equipment] Northern Pacific No. 3-1 (westbound)
+Sleeping Cars A C | Billings to Spokane | 10-Sec., 1 Bedroom, 1 Compartment
+Sleeping Cars A C | Spokane to Seattle
+Sleeping Cars A C | Spokane to Portland | 10-Sec., 1 Drawing-room, 1 Compt.
+Tourist Sleeping Cars A C | Spokane to Portland | 14-Sec.
+Tourist Sleeping Cars A C | Spokane to Seattle | 14-Sec.
+Coaches A C | Billings to Seattle-Portland
+
+[equipment] Great Northern No. 43-3 (westbound)
+Sleeping Cars A C | Billings to Shelby | 10-Sec.
+Sleeping Cars A C | Shelby to Seattle | Double Bedrooms, Sections, Compt., D.R.
+Tourist Sleeping Cars A C | Shelby to Seattle | 16-Sec.
+Dining Car A C | Shelby to Seattle
+Coaches A C | Billings to Shelby
+Coaches A C | Seattle to Portland
+
+[equipment] Eastbound No. 42-20
+Burlington Dining Parlor Car A C | Lincoln to Chicago
+Burlington Parlor Car A C | Lincoln to Kansas City
+Sleeping Cars A C | Billings to Denver | 12 Sections, Drawing-room (on No. 30)
+Sleeping Cars A C | Alliance to Omaha | 12-Sections, Drawing-room
+Sleeping Cars A C | Shelby to Omaha | 10 Sec., Obs.
+Dining Car | For all meals
+Reclining Chair Coaches A C | Billings to Lincoln-Kansas City
+Reclining Chair Coaches A C | Lincoln to Chicago
+Reclining Chair Coaches A C | Kansas City to St. Louis
+Reclining Chair Coaches A C | Billings to Denver
+
+[equipment] Northern Pacific No. 2 (eastbound)
+Sleeping Cars A C | Seattle to Billings | Secs., D.R., Compt., Double Bedrooms
+Sleeping Cars A C | Portland to Billings | 10-Secs., 1 Drawing-room, 1 Compt.
+Tourist Sleeping Cars A C | Portland to Spokane | 14-Sec.
+Tourist Sleeping Cars A C | Seattle to Billings | 14-Sec.
+Dining Car A C | Seattle to Billings
+Coach-Buffet-Lounge Car | Seattle to Billings
+Coaches A C | Seattle-Portland to Billings
+
+[equipment] Great Northern No. 4-42 (eastbound)
+Sleeping Cars A C | Seattle to Shelby | Double Bedrooms, Secs., Compt., D.R.
+Sleeping Cars A C | Shelby to Billings | 10-Sections
+Tourist Sleeping Cars A C | Seattle to Shelby | 16-Sections
+Dining Car A C | Seattle to Shelby
+Coaches A C | Seattle-Portland to Shelby

@@ -1,0 +1,205 @@
+format: 2
+page: rail_1009
+printed: 999
+kind: timetable
+company: Duluth, Missabe & Iron Range Railway
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+f = Flag stop.
+▲ = Freight service only.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[note] Standard—Central time.
+[note] In the column heads of the tables: left columns are read down (LEAVE), right columns up (ARRIVE).
+[note] AM and PM are printed beside the figures of the first and last rows of a column and where the half of the day changes, ditto marks between.
+
+[table DH] DULUTH AND HIBBING.
+at: 0.10 0.11 0.51 0.37
+date: 1947-11-30
+clock: Central
+cols: 1 | 2
+*820{AM} | 0 Duluth (Un. Depot) {+ ♁} | 410p{PM}
+826 | 2 Missabe Junction {♁} | 403p
+832 | 4 57th Ave. W | 356p
+847 | 9 Proctor {+ ♁} | 345p
+854 | 13 Adolph | 336p
+f900 | 16 Munger | f331p
+910 | 23 Saginaw {♁} | 322p
+913 | 25 Grand Lake | 318p
+918 | 28 Burnett {♁} | 311p
+923 | 31 Culver | 306p
+942 | 34 Alborn {♁} | 300p
+f949 | 39 Birch | f245p
+957 | 43 Payne | f239p
+1002 | 47 Kelsey | 233p
+f1009 | 51 Sax | f227p
+f1016 | 55 Fens | f221p
+1021 | 58 Zim | 217p
+1028 | 62 Forbes | 211p
+1046 | 66 Iron Junction {♁} | 206p
+1052 | 68 Wolf | 153p
+f1056 | 70 Macon | f147p
+f1103 | 75 Sherwood | f141p
+1117 | 79 Wilpen | 131p
+1130 | 82 Mitchell | 123p
+1138{AM} | 84 Hibbing {+ ♁} | *115p{PM}
+
+[table CB] COLERAINE BRANCH.
+at: 0.10 0.38 0.51 0.59
+date: 1947-11-30
+clock: Central
+cols: 1-3 | 4-2
+*820{AM} | 0 Duluth (Un. Depot) {+ ♁} | 410p{PM}
+942{AM} | 34 lv Alborn {♁} ar | 250p{PM}
+950 | 39 Prosit | 236p
+f952 | 40 Aerie Lake | f234p
+1002 | 46 Meadowlands {+ ♁} | 224p
+1007 | 49 Elmer | 219p
+1017 | 56 Toivola | f208p
+1022 | 59 Hull Junction | 203p
+f1035 | 65 Silica | f152p
+f1045 | 72 Noyes | f140p
+1051 | 75 Pengilly {+ ♁} | 133p
+f1055 | 78 Cort | f128p
+1057 | 79 Calumet {+ ♁} | 126p
+1100 | 80 Marble {+ ♁} | 124p
+f1107 | 83 Holman Junction | f117p
+1109 | 84 Taconite Junction | 115p
+1111 | 85 Taconite | 113p
+1118 | 87 Bovey {+ ♁} | 107p
+1120{AM} | 88 Coleraine {+ ♁} | *105p{PM}
+
+[table EV] EVELETH-VIRGINIA BRANCH.
+at: 0.10 0.60 0.51 0.72
+date: 1947-11-30
+clock: Central
+cols: 1-11 | 12 18-2
+*820{AM} | 0 Duluth (Un. Depot) {+ ♁} | . 410p{PM}
+1046{AM} | 66 lv Iron Jn. {♁} ar | 1020{AM} 156p{PM}
+f- | 67 Ramshaw | f1017 f-
+f1050 | 68 Spruce | f1015 f150p
+1100 | 71 Eveleth {+ ♁} | 1008 141p
+1112 | 74 Largo | 952 112p
+f1115 | 76 Rainy Junction | f949 f109p
+1122{AM} | 78 Virginia {+ ♁} | *945{AM} *105p{PM}
+
+[table MI] MOUNTAIN IRON BRANCH.
+at: 0.10 0.72 0.51 0.78
+clock: Central
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Wolf | .
+. | 6 Mountain Iron | .
+
+[table BCS] BUHL-CHISHOLM-SHENANGO.
+at: 0.10 0.78 0.51 0.88
+date: 1947-02
+clock: Central
+cols: 1 | 2
+= Bus Service between Wilpen and Buhl.
+note 1 rows Wilpen to Buhl = Bus Service between Wilpen and Buhl.
+note 2 rows Buhl to Wilpen = Bus Service between Wilpen and Buhl.
+*820{AM} | 0 Duluth (Un. Depot) {+ ♁} | *410p{PM}
+1118{AM} | 79 lv Wilpen ar | 130p{PM}
+1129 | 82 Shenango {+} | 120p
+*1134{AM} | 83 Chisholm {+ ♁} | *115p
+†1205p{PM} | 90 Buhl | †1220p{PM}
+
+[table SB] SHERWOOD TO BUHL.
+at: 0.10 0.89 0.51 0.95
+clock: Central
+cols: - | -
+. | 0 Sherwood | .
+. | 3 Buhl | .
+
+[table DMV] DULUTH, MESABA AND VERMILION RANGE.
+at: 0.52 0.11 0.94 0.47
+date: 1947-11-30
+clock: Central
+cols: 5 | 6
+*900{AM} | 0 Duluth (Un. Depot) {+ ♁} | 545p{PM}
+906 | 2 Endion {♁} | 539p
+915 | 5 Lakeside | 530p
+f918 | 6 Lester Park | f526p
+f925 | 9 Lakewood | f519p
+f930 | 12 Clifton | f515p
+f932 | 13 French River | f513p
+f937 | 16 Palmers | f508p
+942 | 19 Knife River | 503p
+f947 | 22 Larsmont | f458p
+1000 | 27 Two Harbors {+ ♁} | 445p
+f1015 | 30 Waldo | f435p
+f1020 | 32 Stewart | f432p
+f1025 | 35 York | f428p
+f1029 | 37 Alger | f423p
+f1034 | 39 Lauren | f420p
+1042 | 41 Highland {♁} | 416p
+1047 | 44 Wales | 411p
+f1055 | 49 Rollins | f405p
+1100 | 51 Brimson | 400p
+f1105 | 54 Breda | f355p
+f1108 | 56 Hornby | f352p
+1112 | 58 Fairbanks {+ ♁} | 348p
+f1117 | 61 Reno | f343p
+f1125 | 67 Skibo | f335p
+1133 | 72 ar Allen Junc. {♁} lv | 327p
+1143 | 72 lv Allen Junc. ar | 327p
+1150 | 77 Mesaba | 320p
+f1154{AM} | 80 Hinsdale | f315p
+1201p{PM} | 84 Embarrass {+ ♁} | 308p
+f1210p | 90 Athens | f259p
+f1212p | 91 Wahlsten | f257p
+1221p | 96 Tower Junction {♁} | 248p
+1226p | 98 Tower {+ ♁} | 243p
+f1244p | 104 Eagles Nest | f224p
+f1251p | 107 Robinson | f217p
+f103p | 114 Burntside | f205p
+110p | 116 Ely {+ ♁} | 200p
+122p{PM} | 120 Winton {+ ♁} | *123p{PM}
+
+[table WM] WESTERN MESABA BRANCH.
+at: 0.52 0.48 0.94 0.61
+clock: Central
+cols: - | -
+note #1,#2 rows Colby to Eveleth = Freight Service only.
+. | 0 Duluth (Union Depot) | .
+. | 72 Allen Junction | .
+<< Freight Service only.
+. | 77 Colby | .
+. | 80 Aurora | .
+. | 87 Biwabik | .
+. | 90 McKinley | .
+---
+. | 93 Gilbert | .
+. | 90 McKinley | .
+---
+. | 93 Pettit | .
+. | 95 Sparta | .
+. | 99 Eveleth | .
+>>
+
+[table WB] WALES BRANCH.
+at: 0.52 0.62 0.94 0.75
+date: 1947-11-30
+clock: Central
+cols: - | -
+. | 0 Duluth (Un. Depot) {+ ♁} | .
+. | 44 lv Wales ar | .
+. | 51 McNair | .
+. | 54 Darby Junction | .
+. | 59 Scott Junction | .
+. | 63 Whyte | .
+. | 76 Isabella {▲} | .
+. | 86 Sawbill Landing {▲} | .
+
+[table MB] MESABA TO BABBITT.
+at: 0.52 0.76 0.94 0.83
+clock: Central
+cols: - | -
+. | 0 Mesaba | .
+. | 7 Ridge | .
+. | 15 Babbitt | .

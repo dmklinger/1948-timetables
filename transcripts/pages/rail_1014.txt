@@ -1,0 +1,299 @@
+format: 2
+page: rail_1014
+printed: 1004
+kind: timetable, equipment
+company: The Minneapolis & St. Louis Railway Company
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+f = flag stop
+o = arrives 330 p.m.
+z = arrives 100 p.m.
+√ = Time shown is for Fort Dodge Yard.
+◊ (diamond in a diamond) = For carload freight only; no passengers or package freight handled to or from this station.
+⊡ = Train No. 3 is held at Des Moines 10 minutes for revenue passengers from connecting lines.
+þ (b-like sign) = Mixed train.
+‖ = Meals.
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations.
+▲ = Note ▲—M. & St L. passenger trains terminate at Minneapolis. Passengers are handled between St. Paul and Minneapolis via connecting trains of other lines.
+◗ (crescent) = Note ◗—Local freight train—carries passengers.
+
+[note] Standard—Central time.
+[note] PM and AM are printed beside the figures of the first and last rows of a column and where the half of the day changes, ditto marks between.
+[note] NOTE—The line between Oskaloosa, Ia., Tracy, Ia., and Des Moines, Ia., is operated for freight service only.
+[note] EQUIPMENT. Air-Conditioned Chair Cars and Sleepers on Wabash Ry. between Des Moines, Albia and St. Louis. Coaches on Trains 1, 2, 3, 4, 7, 8, 13 and 14.
+
+[table A] TWIN CITIES, ALBERT LEA, ALBIA AND ST. LOUIS.
+at: 0.11 0.09 0.34 0.27
+clock: Central
+cols: 2-8 | 7-1
+note 2-8,7-1 = ▲
+AM | ^ (Mpls & St. Louis Ry.) | PM
+†805 | lve St. Paul {▲} arr | †745p
+†910 | lv Minneapolis (U.D.) ar | †625p
+†1230p | arr Albert Lea lve | †300p
+*400p | lve Albert Lea arr | *1040
+1055p | arr Albia lve | 345
+---
+== (Wabash Ry.)
+*1215 | lve Albia arr | 310
+755 | arr St. Louis (U.D.) lve | *750p
+---
+. | arr Kansas City lve | *450p
+
+[table 1] OSKALOOSA, MONMOUTH AND PEORIA.
+at: 0.11 0.27 0.34 0.60
+date: 1947-12-28
+clock: Central
+cols: 10 | 9
+kind 10,9 = Mixed
+note 10,9 = þ Mixed train.
+þAM | ^ LEAVE] [ARRIVE | þPM
+†800 | 0 Oskaloosa {+ ♁} | 830p
+815 | 8.0 Wright {△} | 755p
+830 | 13.2 Fremont {♁} | 745p
+855 | 20.4 Hedrick {♁} | 730p
+905 | 23.7 Martinsburg {△} | 717p
+f915 | 28.7 Pekin {△} | f707p
+935 | 29.9 Linby {△} | 705p
+950 | 33.1 Packwood {♁} | 655p
+1000 | 38.6 Woolson {△} | 640p
+1035 | 47.7 Brighton {♁} | 620p
+1100 | 57.7 Wayland {♁} | 550p
+1130 | 64.0 Olds {♁} | 520p
+1150 | 69.9 Winfield {♁} | 445p
+- | 74.7 Marsh {◊} | -
+1240p | 80.3 Morning Sun {♁} | 415p
+f1248p | 84.1 Newport {△} | f345p
+110p | 91.9 Oakville {♁} | 330p
+130p | 97.9 Keithsburg {+ ♁} | 310p
+150p | 105.1 Seaton {♁} | 250p
+230p | 112.4 Little York {♁} | 230p
+f245p | 116.3 Eleanor {△} | f212p
+o600p | 123.0 Monmouth {+ ♁} | z200p
+- | 127.3 Nemo {♁} | -
+715p | 132.5 Berwick {♁} | 1150
+740p | 140.2 Abingdon {+ ♁} | 1130
+752p | 146.3 Hermon {△} | 1055
+815p | 151.2 London Mills {♁} | 1045
+- | 156.9 Rapatee {△} | -
+900p | 160.3 Middle Grove {♁} | 1010
+920p | 165.4 Farmington {+ ♁} | 940
+f930p | 168.5 Cramers {♁} | 930
+936p | 171.5 Trivoli {△} | 920
+945p | 176.5 Hanna {♁} | 910
+- | 181.4 Maxwell {△} | -
+1045p | 185.7 Peoria {+ ♁} | †835
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 2] TWIN CITIES, ALBERT LEA, ALBIA AND ST. LOUIS.
+at: 0.34 0.09 0.61 0.60
+date: 1947-12-28
+clock: Central
+cols: 2-8 | 7-1
+note 2-8,7-1 = ▲
+†805 | 0 St. Paul {+ ▲} | †745p
+910 | 12.0 Minneapolis (U.D.) {+} | 625p
+†1230p | 119.0 arr Albert Lea {+} lve | †300p
+---
+*400p | 0 lve Albert Lea {♁} arr | 1040
+414p | 6.9 Glenville {♁} | 1024
+f420p | 11.6 Gordon {△} | f1010
+428p | 16.7 Northwood {+ ♁} | 1002
+437p | 23.0 Kensett {♁} | 953
+445p | 27.8 Manly {+ ♁} | 945
+505p | 36.9 Mason City {+ ♁} | 920
+- | 37.9 Mason City Jn. {△} | -
+527p | 48.7 Rockwell {+ ♁} | 850
+537p | 55.2 Sheffield {+ ♁} | -
+542p | 59.3 Chapin {♁} | 830
+555p | 65.7 Hampton {+ ♁} | 818
+607p | 72.4 Geneva {♁} | 803
+615p | 77.2 Faulkner | 755
+630p | 81.6 Ackley {+ ♁} | 745
+- | 86.1 Abbott Crossing {△} | -
+f639p | 86.7 Abbott {△} | f734
+650p | 93.5 Steamboat Rock {♁} | 722
+700p | 97.8 Eldora {+ ♁} | 715
+710p | 103.3 Gifford {♁} | 700
+720p | 107.0 Union {+ ♁} | 653
+730p | 112.0 Liscomb {♁} | 643
+740p | 117.5 Albion {♁} | 633
+800p | 124.7 arr Marshalltown {+ ♁} lve | 620
+810p | 124.7 lve Marshalltown {+ ♁} arr | 610
+f822p | 131.8 Dillon | f550
+f825p | 134.3 Pickering {♁} | f547
+832p | 138.9 Gilman {+ ♁} | 540
+840p | 143.4 Newburg {♁} | 533
+855p | 149.8 Grinnell {+ ♁} | 520
+912p | 161.3 Searsboro {♁} | 500
+927p | 170.0 New Sharon {+ ♁} | 448
+950p | 182.1 arr Oskaloosa {+} lve | 430
+1000p | 182.1 lve Oskaloosa {♁} arr | 425
+1020p | 192.3 Eddyville {♁} | 405
+1055p | 205.6 arr Albia {+ ♁} lve | *345
+== (Wabash Ry.)
+1215 | lve Albia arr | 310
+1259 | ar Moulton, Ia. ar | 220
+f126 | Glenwood, Mo. | 150
+205 | Kirksville | 100
+235 | La Plata | 1233
+312 | Macon | 1200p{Night}
+400 | arr Moberly lve | 1120p
+508 | Centralia | 1030p
+528 | Mexico | 1006p
+729 | St. Louis (Delmar) | 804p
+755 | St. Louis (U. D.) | *750p
+---
+. | lve Moberly arr | 725p
+. | Kansas City (U.D.) | *450p
+
+[table 3] TWIN CITIES AND WATERTOWN.
+at: 0.61 0.09 0.95 0.43
+date: 1947-12-28
+clock: Central
+cols: 13 | 14
+note 13,14 = ▲
+†800p | 0 St. Paul {+ ▲ ♁} | 740
+945p | 12 lv Minneapolis (U.D.) {+ ♁} ar | 615
+1006p | 20 Hopkins {+ ♁} | 550
+f1017p | 27 Deephaven {△} | f536
+1027p | 30 Excelsior {♁} | 531
+- | 35 Zumbra Heights {△} | -
+1039p | 36 Victoria | 517
+1053p | 43 Waconia {♁} | 505
+1109p | 51 Young America {♁} | 450
+1113p | 52 Norwood {△} | 446
+1120p | 55 Hamburg {♁} | 436
+1130p | 60 Green Isle {♁} | 427
+1143p | 66 Arlington {♁} | 412
+1159p | 74 Gaylord {♁} | 358
+1225 | 81 Winthrop {+ ♁} | 345
+1241 | 89 Gibbon {♁} | 323
+1259 | 99 Fairfax {♁} | 308
+114 | 107 Franklin {♁} | 255
+130 | 112 lve Morton {♁} lve | 240
+148 | 118 Redwood {+ ♁} | 219
+205 | 125 Delhi {♁} | 205
+215 | 130 Belview {♁} | 151
+224 | 135 Echo {+ ♁} | 139
+234 | 141 Wood Lake {♁} | 126
+247 | 146 Hanley Falls {♁} | 114
+259 | 152 Hazel Run {♁} | 101
+310 | 157 Clarkfield {♁} | 1250
+322 | 164 Boyd {♁} | 1238
+342 | 173 Dawson {+ ♁} | 1220
+401 | 182 Madison {+ ♁} | 1202
+f410 | 187 Haydenville {△} | f1150p
+423 | 193 Marietta {♁} | 1138p
+438 | 201 Revillo {♁} | 1123p
+508 | 211 Strandburg {△} | 1103p
+525 | 217 Troy {△} | 1051p
+542 | 224 Waverly {♁} | 1039p
+615 | 235 Watertown {+ ♁} | †1010p
+
+[table 4] ESTHERVILLE AND FORT DODGE.
+at: 0.11 0.61 0.61 0.76
+date: 1947-12-28
+clock: Central
+cols: 18 | 17
+†1245p | 0 Estherville {+ ♁} | 1100
+115p | 14 Terril {♁} | 1024
+132p | 23 Langdon {♁} | 1008
+144p | 29 Spencer {+ ♁} | 955
+214p | 41 Ruthven {♁} | 920
+229p | 49 Ayrshire {♁} | 900
+241p | 55 Curlew {♁} | 847
+250p | 59 Mallard {♁} | 836
+300p | 64 Plover {♁} | 824
+313p | 71 Rolfe {♁} | 810
+325p | 78 Gilmore City {+ ♁} | 755
+337p | 84 Pioneer {♁} | 742
+348p | 89 Clare {♁} | 730
+402p | 96 arr Tara {♁} lve | 715
+420p | 101 Fort Dodge {+ ♁} | †700
+
+[table 5] TWIN CITIES, ALBERT LEA, FT. DODGE AND DES MOINES.
+at: 0.61 0.43 0.95 0.89
+date: 1947-12-28
+clock: Central
+cols: 50 4 2 | 1 3 51
+kind 50,51 = Local freight train, carries passengers
+note 50,51 = Loc. Fht. See Note ◗
+note 4,2,1,3 = ▲
+. PM AM | ^ LEAVE] [ARRIVE | PM AM .
+. *800p †805 | 0 St. Paul {+ ▲ ♁} | 745p 740 .
+. *835p †910 | 12 lv Minneapolis (U.D.) {+ ♁} ar | 625p 655 .
+. 857p 928 | 20 lve Hopkins {+ ♁} arr | 602p f632 .
+. f908p - | 27 Eden Prairie {△} | - - .
+. 919p 950 | 35 Chaska {♁} | 529p f607 .
+. 927p 956 | 37 Carver {♁} | 524p f602 .
+. f932p f1001 | 39 Merriam {♁} | f520p - .
+. 941p 1012 | 44 Jordan {♁} | 511p f547 .
+. 1002p 1030 | 54 New Prague {+ ♁} | 454p 528 .
+. 1018p 1045 | 62 Montgomery {+ ♁} | 442p 515 .
+. f1025p f1052 | 66 Doyle {△} | f432p - .
+. 1032p 1100 | 70 Kilkenny {♁} | 426p f458 .
+. 1045p 1112 | 77 Waterville {+ ♁} | 413p 445 .
+. 1109p 1133 | 88 Waseca {+ ♁} | 354p 426 .
+. f1120p 1144 | 95 Otisco {♁} | 342p - .
+. 1132p 1154 | 101 New Richland {+ ♁} | 332p f403 .
+. 1143p 1205p | 107 Hartland {♁} | 321p f352 .
+. f1154p 1215p | 113 Manchester {♁} | 311p - .
+AM 1210 1230p | 119 arr Albert Lea {+ ♁} lve | †300p 330 PM
+†700 1220 PM | 119 lve Albert Lea arr | PM 320 315p
+f720 1235 . | 127 Twin Lakes {△} | . f257 f250p
+740 1250 . | 132 Emmons {♁} | . 245 230p
+805 102 . | 139 Lake Mills {+ ♁} | . 231 210p
+830 118 . | 148 Leland {♁} | . 213 145p
+850 130 . | 153 Forest City {+ ♁} | . 201 130p
+f905 - . | 159 Hawley {△} | . - f110p
+930 210 . | 168 Britt {+ ♁} | . 130 1245p
+1010 228 . | 179 Corwith {+ ♁} | . 1258 1215p
+1040 246 . | 187 Lu Verne {♁} | . 1241 1125
+1100 258 . | 193 Livermore {♁} | . 1230 1100
+1145 318 . | 204 Humboldt (Dakota City) {+ ♁} | . 1204 955
+1225p 337 . | 213 Badger {♁} | . 1147p 910
+√110p 405 . | 222 arr Fort Dodge {+ ♁} lve | . 1125p √830
+PM 425 . | 222 lve Fort Dodge arr | . 1100p †AM
+. 440 . | 227 Tara {♁} | . 1040p .
+. 450 . | 231 Moorland {♁} | . f1028p .
+. 502 . | 237 Callender {♁} | . 1018p .
+. 515 . | 242 Gowrie {+ ♁} | . 1008p .
+. 532 . | 251 Paton {♁} | . 952p .
+. 540 . | 255 Dana {△} | . 944p .
+. 552 . | 261 Grand Junction {+ ♁} | . 935p .
+. 605 . | 268 Rippey {♁} | . 923p .
+. f613 . | 273 Angus {△} | . 914p .
+. 625 . | 277 Perry {+ ♁} | . 905p .
+. 640 . | 284 Minburn {♁} | . 854p .
+. 655 . | 290 Dallas Center {+ ♁} | . 844p .
+. 710 . | 296 Waukee {♁} | . 832p .
+. 730 . | 306 West Des Moines {♁} | . 815p .
+. 755 . | 311 Des Moines {+ ♁} | . *800p .
+. AM . | ^ ARRIVE] [LEAVE | . PM .
+. . . | ^ | . ⊡ .
+
+[table 6] WINTHROP AND ESTHERVILLE.
+at: 0.11 0.77 0.61 0.89
+clock: Central
+cols: - | -
+note #1,#2 rows New Ulm to Ormsby = Freight Service only.
+. | 0 Winthrop | .
+. | 7 LaFayette | .
+. | 13 Klossner | .
+. | 19 New Ulm | .
+. | 32 Hanska | .
+. | 38 La Salle | .
+. | 45 St. James | .
+. | 56 Ormsby | .
+. | 62 Monterey | .
+. | 69 Sherburn | .
+. | 76 Dunnell | .
+. | 81 Huntington | .
+. | 88 Estherville | .

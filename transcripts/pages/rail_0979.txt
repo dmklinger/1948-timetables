@@ -1,0 +1,127 @@
+format: 2
+page: rail_0979
+printed: 969
+kind: timetable, officers
+company: Ferrocarril Kansas City Mexico y Oriente, S.A.
+
+[signs]
+a = Friday only.
+b = Monday only.
+d = Monday and Wednesday.
+f = Flag stop.
+k = Saturday only.
+x = Monday, Wednesday and Friday.
+z = Tuesday, Thursday and Saturday.
+# = Arrives 4 35 p.m.
+♮ = Arrives 10 40 a.m.
+♁ = Telegraph stations.
+
+[note] Standard-Mexico time.
+[note] General Offices: Chihuahua, Chih., Mex. Post Office Address: Calles 51 y Trias. Superintendent, Pacific Division, Los Mochis, Sin., Mex.
+[note] Connections.-1 At Chihuahua-With Mex. N. W. Ry. (passenger traf. only); Nat. Rys. of Mex. (pas. and freight traf.). 2 At Tabalaopa-With Mex. N. W. Ry. (freight traffic only). 3 At La Junta-With Mex. N. W. Ry. (passenger and freight traffic). 4 At San Blas-With So. Pac. of Mex. (passenger and freight traffic). 5 At Los Mochis-With Mex. Pac. R.R. (pas. and freight traffic). 6 At Ojinaga-With Panhandle & Santa Fe Ry. Co. (pas. and freight traffic).
+[note] In these tables AM, PM, Noon and ditto marks are printed beside the figures.
+
+[table KCMO-1] Chihuahua Division
+at: 0.11 0.215 0.52 0.60
+date: 1948-02-16
+clock: Mexico time
+cols: 4 2 | 1 3
+kind 4,3 = Motor Train
+kind 2,1 = Mixed
+x900{AM} z900{AM} | 0 lv Ojinaga 6 {♁} {km 0} arr | 550p{PM} 250p{PM}
+940{»} 1000{»} | 19 Chapo {♁} {km 32} | 500p{»} 213p{»}
+1000{»} 1030{»} | 27 La Mula {km 45} | 431p{»} 153p{»}
+1023{»} 1055{»} | 36 Lagunitas {km 59} | 406p{»} 133p{»}
+1053{»} 1130{»} | 50 Volcanes {km 80} | 328p{»} 110p{»}
+1108{»} 1155{AM} | 57 Chilicote {♁} {km 93} | 306p{»} 100p{»}
+1136{»} 1225p{PM} | 71 Pulpito {km 116} | 231p{»} 1225p{»}
+1146{AM} 1237p{»} | 76 Marquez {km 124} | 210p{»} 1210p{PM}
+1213p{PM} 104p{»} | 79 Falomir {♁} {km 128} | 200p{»} 1200{Noon}
+1221p{»} 114p{»} | 82 Pueblito {km 132} | 133p{»} 1132{AM}
+1238p{»} 131p{»} | 87 Picachos {♁} {km 141} | 115p{»} 1117{»}
+1255p{»} 202p{»} | 94 San Sostenes {km 153} | 1255p{»} 1056{»}
+120p{»} 230p{»} | 102 Colonias {km 165} | 1227p{»} 1036{»}
+137p{»} 251p{»} | 109 Encantada {km 176} | 1205p{PM} 1018{»}
+228p{»} 351p{»} | 131 Trancas {km 212} | 1105{AM} 926{»}
+307p{»} 441p{»} | 148 Aldama {km 238} | 1015{»} 846{»}
+310p{»} 446p{»} | 150 Bosque {km 241} | 1005{»} 842{»}
+317p{»} 453p{»} | 152 Calera {km 245} | 944{»} 835{»}
+330p{»} 507p{»} | 158 Muller {km 255} | 930{»} 821{»}
+342p{»} 522p{»} | 163 Tabalaopa 2 {km 263} | 910{»} 806{»}
+350p{PM} 540p{PM} | 168 arr Chihuahua 1 {♁} {km 270} lv | x900{AM} z800{AM}
+---
+. . | lv Chihuahua arr | . .
+= (Via Mexico North Western Ry.)
+. . | arr La Junta lv | . .
+
+[table KCMO-2] Mountain Division (K. C. M. & O.)
+at: 0.11 0.45 0.52 0.695
+date: 1948-02-16
+clock: Mexico time
+cols: 2 | 1
+kind 2,1 = Mixed
+x245p{PM} | 0 lv La Junta 3 {♁} {km 0} arr | 240p{PM}
+f- | 1 Carpio {km 2} | f-
+305p{»} | 7 Minaca {♁} {km 10} | 220p{»}
+f- | 13 San Pedro {km 21} | f-
+f335p{»} | 16 Gonzales {km 25} | f140p{»}
+f343p{»} | 18 San Francisco {km 29} | f130p{»}
+355p{»} | 22 Terrero {♁} {km 34} | 115p{»}
+f405p{»} | 25 Vergel {km 40} | f1258p{»}
+f420p{»} | 29 Sigoyna {km 46} | f1238p{»}
+f435p{»} | 33 Pichachic {km 52} | f1220p{PM}
+458p{»} | 39 Ataros {♁} {km 62} | 1155{AM}
+f525p{»} | 45 Trevino {km 71} | f1130{»}
+550p{»} | 51 San Juanito {♁} {km 82} | 1055{»}
+f600p{»} | 53 Yerbaniz {km 86} | f1038{»}
+f608p{»} | 56 La Laja {km 90} | f1027{»}
+f623p{»} | 59 Babureachic {km 95} | f957{»}
+633p{»} | 63 Bocoyna {♁} {km 101} | 940{»}
+710p{PM} | 74 arr Creel {♁} {km 119} lv | z900{AM}
+
+[table KCMO-3] Projected Line
+at: 0.11 0.69 0.52 0.715
+clock: Mexico time
+cols: - | -
+. | 0 Creel {km 0} | .
+. | 199 San Pedro {km 212} | .
+
+[table KCMO-4] Pacific Division
+at: 0.11 0.715 0.52 0.775
+date: 1948-02-16
+clock: Mexico time
+cols: 6 4 2 | 5 1 3
+kind 6,4,2,5,1,3 = Mixed
+note 4 = Mixed. (printed sideways in this column)
+note 2 = Mixed. (printed sideways in this column)
+note 5 = Mixed. (printed sideways in this column, also below Los Mochis)
+note 1 = Mixed. (printed sideways in this column)
+note 3 = No. 3 Mixed. (heading printed within the column, beside Norotes and Vega)
+. . . | ^ | PM . .
+a210p{PM} . . | 0 lv San Pedro {♁} {km 0} arr | 150p . .
+230p{»} . . | 5 Hornillos {km 8} | 134p . .
+242p{»} . . | 9 Tetaroba {km 14} | 122p . .
+307p{»} . . | 15 El Fuerte {♁} {km 25} | 100p . .
+347p{»} . . | 26 Norotes {km 42} | 1220p . .
+. PM . | ^ | . . .
+412p{»} . . | 33 Vega {km 54} | 1155 . .
+#530p{»} d520p . | 40 San Blas 4 {♁} {km 64} | ♮1130 . 250p{PM}
+545p{»} 535p . | 43 Sufragio {km 69} | 1023 . 235p{»}
+600p{»} 550p . | 46 Charay {km 74} | 1008 . 215p{»}
+615p{»} 602p . | 50 Canas {km 80} | 956 . 203p{»}
+621p{»} 610p . | 52 Constancia {km 83} | 950 . 157p{»}
+640p{»} 627p . | 56 Cerrillos {km 91} | 938 . 140p{»}
+. . AM | ^ | . Noon .
+710p{»} 652p . | 64 Emp. Mochis {km 104} | 908 . 108p{»}
+720p{PM} 700p b900 | Los Mochis 5 {♁} | a900 1200 d100p{PM}
+. PM . | ^ | AM . .
+. . 909 | 64 Emp. Mochis {km 104} | . 1150 .
+. . 918 | 67 Case {km 108} | . 1141 .
+. . 929 | 70 Viznaga {km 114} | . 1124 .
+. . 950 | 78 Topolobampo {♁} {km 125} | . b1100 .
+. . AM | ^ ARRIVE] [LEAVE | . AM .
+
+[note] Chicago Short Line Railway Co., South Chicago, Ill.: This Company operates a Switching and Terminal Railway in the Calumet District, serving various industries at South Chicago and South Deering, Ill. 29 Miles of Track. March, 1948.
+[note] Chicago Junction Railway Co. (Property leased to The Chicago River & Indiana Railroad Company, Lessee.) January, 1948.
+[note] The Union Stock Yard & Transit Company of Chicago (Located on Chicago Junction Railway, the inner industrial belt line of Chicago, exclusively serving the Union Stock Yard and the Central Manufacturing District and connecting with all railway lines entering Chicago.) October, 1947.
+[skipped] officers of the three companies and of the F.C. Kansas City Mexico y Oriente; list of direct connections and junction points of the Chicago Short Line (freight connections)
