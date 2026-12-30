@@ -1,0 +1,120 @@
+format: 2
+page: bus_0100
+printed: 96
+kind: timetable
+company: Central Greyhound Lines
+text: CHICAGO—ST. JOSEPH—BENTON HARBOR—KALAMAZOO
+text: KALAMAZOO—BENTON HARBOR—ST. JOSEPH—CHICAGO
+text: (21)—Via Central Greyhound Lines, Inc.
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+c = Time shown and connection made at 7834 Stony Island Chicago
+k = k or Sat., Saturday only
+§ = § or Sun., Sunday only
+‡ = Time shown and connection made at Hammond, Ind.
+♦ = Mondays only
+⊙ (small circled mark between hour and minutes) = ? not explained
+■ = ? not explained
+△ = ? not explained
+‖ = ? not explained
+# = ? not explained
+f = ? not explained
+(17) = ? not explained
+(21) = Central Greyhound Lines, Inc.
+
+[table 112] Chicago-St. Joseph-Benton Harbor-Kalamazoo (Read down)
+at: 0.02 0.12 0.76 0.43
+date: 1948-06-15
+clock: Standard; Central to Michigan City, Eastern beyond
+reads: down
+cols: | 406 506 422 530 426 534 1133 438 546 448 1151 556 1163 570 470 1069 1191 594
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Sat. Dly Dly
+note 1133,1151,1163,1191 rows Union Pier to Kalamazoo = To Detroit
+note 1069 rows Ogden Dunes to Lawrence = Via South Bend
+| ^ | PM PM PM PM PM PM PM PM AM AM AM AM AM AM AM AM PM PM
+| lv St. Louis, Mo. (17) | 500p 500p 830p 1045p 1045p 1045p 1045p 1045p 1245 240 240 240 615 615 745 1015 115p 115p
+| ar Chicago, Ill. (17) | 1230 1230 450 615 615 615 615 615 930 c1134 1159 1159 320p 320p c445p 700p c1014p 1040p
+---
+| lv Grey. Dpt., 170 N. State St. {Chicago, Ill. (21)} | 1250 1250 450 550 650 750 750 850 950 1105 1205p 1250p 305p 350p 450p k650p 950p 1050p
+| lv Union Dpt. 1157 So. Wabash | 115 115 515 615 715 815 815 915 1015 1130 1230p 130p 330p 415p 515p k715p 1015p 1115p
+| lv Grey. Dpt. 6302 Stony Isl. | 135 135 535 635 735 835 835 935 1035 1150 1250p 150p 350p 435p 535p k735p 1035p 1135p
+| lv 7834 Stony Island Ave. | 142 142 542 642 742 842 842 942 1042 1157 1257p 157p 357p 442p 542p k742p 1042p 1142p
+| lv 92nd & So. Chicago Ave. | 149 149 549 649 749 849 848 949 1049 1204p 103p 204p 403p 449p 549p k748p 1048p 1149p
+| lv Hammond, Ind. | 210 210 610 710 810 910 912 1010 1110 1225p 127p 225p 427p 510p 610p k812p 1112p 1210
+| lv Gary | 230 230 630 730 830 930 932 1030 1130 1245p 148p 245p 448p 530p 630p k832p 1134p 1230
+| lv Ogden Dunes {■} | 245 245 645 745 845 945 ↓ 1045 1145 100p ↓ 300p ↓ 545p 645p ↓ ↓ 1245
+| lv Tremont {■} | 258 258 658 758 858 958 ↓ 1058 1158 113p ↓ 313p ↓ 558p 658p ↓ ↓ 1258
+| lv Beverly Shores {■} | 304 304 704 804 904 1004 ↓ 1104 1204p 119p ↓ 319p ↓ 604p 704p ↓ ↓ 104
+| ar Michigan City | ‖313 ‖313 713 813 913 1013 #1010 1113 1213p 128p #227p 328p #527p 613p 713p k912p #1214 113
+| lv Michigan City (CT) | 333 333 713 813 913 1013 1021 1113 1213p 128p 238p 328p 538p 613p 713p k923p 1225 113
+| lv Grand Beach, Mich. (ET) | f f f f f f f f f f f f f f f ↓ f f
+| lv New Buffalo | 450 450 830 930 1030 1130 1140p 1230p 130p 245p 357p 445p 657p 730p 830p - 142 300
+| lv Union Pier {■} | 455 455 835 935 1035 1135 . 1235p 135p 250p . 450p . 735p 835p - . 305
+| lv Lakeside {■} | 458 458 838 938 1038 1138 . 1238p 138p 253p . 453p . 738p 838p - . 308
+| lv Harbert {■} | 502 502 842 942 1042 1142 . 1242p 142p 257p . 457p . 742p 842p - . 312
+| lv Sawyer U.S. 12 {■} | 505 505 845 945 1045 1145 . 1245p 145p 300p . 500p . 745p 845p - . 315
+| lv Bridgman U.S. 12 | 511 511 851 951 1051 1151 . 1251p 151p 306p . 506p . 751p 851p - . 321
+| lv Stevensville U.S. 12 {■} | 518 518 858 958 1058 1158 . 1258p 158p 313p . 513p . 758p 858p - . 328
+| lv St. Joseph | 530 ↓ ↓ 1010 ↓ ↓ . 110p ↓ 325p . 525p . ↓ 910p - . ↓
+| ar Benton Harbor, Mich. (21) | ⊙535 ↓ ↓ 1015 ↓ ↓ . ⊙115p ↓ ⊙330p . ⊙530p . ↓ ⊙915p - . ↓
+| Run Numbers | [1929] ↓ ↓ [1941] ↓ ↓ . [1953] ↓ [1965] . [1969] . ↓ [1985] - . ↓
+| lv St. Joseph, Mich. (21) | 635 530 910 1015 1110 1210p . 105p 210p 335p . 535p . 810p 920p - . 340
+| lv Benton Harbor, Mich. | 645 535 915 1025 1115 1215p . 115p 215p 345p . 545p . 815p 930p - . 345
+| lv Coloma | 705 555 955 1045 1155 . . 135p . 405p . 605p . 855p 950p - . .
+| lv Watervliet | 710 . . 1050 . . . 140p . 410p . 610p . . 955p - . .
+| lv Hartford | 720 . . 1100 . . . 150p . 420p . 620p . . 1005p - . .
+| lv Lawrence | 731 . . 1111 . . . 201p . 431p . 631p . . 1016p - . .
+| lv Teapot Dome {■} | 739 . . 1119 . . . 209p . 439p . 639p . . 1024p kf . .
+| lv Paw Paw City | 746 . . 1126 . . . 216p . 446p . 646p . . 1031p kf . .
+| lv Oshtemo | 806 . . 1146 . . . 236p . 506p . 706p . . 1051p kf . .
+| ar Kalamazoo, Mich. (21) | 820 . . 1159 . . . 250p . 520p . 720p . . 1105p k109 . .
+
+[table 112 west] Kalamazoo-Benton Harbor-St. Joseph-Chicago (Read down)
+at: 0.02 0.49 0.76 0.80
+date: 1948-06-15
+clock: Standard; Eastern to Grand Beach, Central beyond
+reads: down
+cols: | 501 403 1190 1934 439 1946 1134 443 1954 453 555 1148 1966 563 1160 1974 577 1072 1988
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Sun Dly
+note 1190,1134,1148,1160 rows Coloma to Union Pier = From Detroit
+note 1072 rows Hartford to Grand Beach = Via South Bend
+| ^ | AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Kalamazoo, Mich. (21) | . . . 835 . 1035 . . 100p . . . 345p . . 545p . §826p 915p
+| lv Oshtemo | . . . 849 . 1049 . . 114p . . . 359p . . 559p . §f 929p
+| lv Paw Paw City | . . . 909 . 1109 . . 134p . . . 419p . . 619p . §f 949p
+| lv Teapot Dome {■} | . . . 916 . 1116 . . 141p . . . 426p . . 626p . §f 956p
+| lv Lawrence | . . . 924 . 1124 . . 149p . . . 434p . . 634p . §f 1004p
+| lv Hartford | . . . 935 . 1135 . . 200p . . . 445p . . 645p . ↓ 1015p
+| lv Watervliet | . . . 945 . 1145 . . 210p . . . 455p . . 655p . ↓ 1025p
+| lv Coloma | . 235 . 950 . 1150 . . 215p . 420p . 500p 605p . 700p 855p ↓ 1030p
+| lv Benton Harbor | 245 255 . 1010 1130 1210p . 145p 235p 400p 500p . 520p 645p . 720p 945p ↓ 1050p
+| ar St. Joseph, Mich. | 250 300 . 1020 1135 1220p . 150p 245p 405p 505p . 530p 650p . 730p 950p ↓ 1055p
+| Run Numbers | ↓ ↓ . [531] ↓ [539] . ↓ [547] ↓ ↓ . [459] ↓ . [471] ↓ - .
+| lv Benton Harbor, Mich. (21) | ↓ ↓ . ⊙1015 ↓ ⊙1245p . ↓ ⊙245p ↓ ↓ . ⊙615p ↓ . ⊙830p ↓ - .
+| lv St. Joseph | ↓ ↓ . 1020 ↓ 1250p . ↓ 250p ↓ ↓ . 620p ↓ . 835p ↓ - .
+| lv Stevensville U.S. 12 {■} | 302 312 . 1032 1147 102p . 202p 302p 417p 517p . 632p 702p . 847p 1002p - .
+| lv Bridgman U.S. 12 | 309 319 . 1039 1154 109p . 209p 309p 424p 524p . 639p 709p . 854p 1009p - .
+| lv Sawyer U.S. 12 {■} | 315 325 . 1045 1200p 115p . 215p 315p 430p 530p . 645p 715p . 900p 1015p - .
+| lv Harbert {■} | 318 328 . 1048 1203p 118p . 218p 318p 433p 533p . 648p 718p . 903p 1018p - .
+| lv Lakeside {■} | 322 332 . 1052 1207p 122p . 222p 322p 437p 537p . 652p 722p . 907p 1022p - .
+| lv Union Pier {■} | 325 335 . 1055 1210p 125p . 225p 325p 440p 540p . 655p 725p . 910p 1025p - .
+| lv New Buffalo | 330 340 356 1100 1215p 130p 130p 230p 330p 445p 545p 555p 700p 730p 855p 915p 1030p - .
+| lv Grand Beach (ET) | f f f f f f f f f f f f f f f f f ↓ .
+| ar Michigan City, Ind. (CT) | ‖247 #257 #315 1017 1132 1247p #1249p 147p 247p 402p 502p #514p 617p 647p #814p 832p 947p §1014p .
+| lv Michigan City | 317 317 326 1017 1132 1247p 1255p 147p 247p 402p 502p 525p 617p 647p 825p 832p 947p §1025p .
+| lv Beverly Shores {■} | 326 326 ↓ 1026 1141 1256p ↓ 156p 256p 411p 511p ↓ 626p 656p ↓ 841p 956p ↓ .
+| lv Tremont {■} | 332 332 ↓ 1032 1147 102p ↓ 202p 302p 417p 517p ↓ 632p 702p ↓ 847p 1002p ↓ .
+| lv Ogden Dunes {■} | 345 345 ↓ 1045 1200p 115p ↓ 215p 315p 430p 530p ↓ 645p 715p ↓ 900p 1015p ↓ .
+| lv Gary | 400 400 404 1100 1215p 130p 133p 230p 330p 445p 545p 605p 700p 730p 905p 915p 1030p §1105p .
+| lv Hammond, Ind. | 420 420 423 1120 1235p 150p 152p 250p 350p 505p 605p 627p 720p 750p 927p 935p 1050p §1125p .
+| ar 92nd & So. Chicago Ave. {Chicago, Ill. (21)} | △441 △441 △446 △1141 △1256p △211p △216p △311p △411p △526p △626p △652p △741p △811p △952p △956p △1111p △1148p .
+| ar 7834 Stony Island Ave. | △448 △448 △451 △1148 △103p △218p △222p △318p △418p △533p △633p △658p △748p △818p △958p △1003p △1118p △1153p .
+| ar Grey. Depot 6302 Stony Isl. | 455 455 457 1155 110p 225p 229p 325p 425p 540p 640p 705p 755p 825p 1005p 1010p 1125p ♦1200 .
+| ar Union Depot 1157 So. Wab. | 515 515 515 1215p 130p 245p 250p 345p 445p 600p 700p 725p 815p 845p 1025p 1030p 1145p ♦1220 .
+= All incoming buses terminate at Union Bus Depot, 1157 South Wabash.
+| lv Chicago, Ill. (17) | 645 645 645 1215p 200p c227p c227p 445p 445p 630p c657p ‡725p ‡725p 930p 1045p 1045p 1215 c1242 .
+| ar St. Louis, Mo. (17) | 245p 245p 245p 935p 1100p 1135p 1135p 120 120 410 410 410 410 615 615 615 920 920 .
+
+[note] SEE PRECEDING PAGES FOR ADDITIONAL CENTRAL GREYHOUND LINES SERVICE.
+[note] The signs ■ △ ‖ # are not explained in the reference marks of this page; on pages 92-95 they are: ■ coaches stop on signal, △ incoming coaches stop on request only, ‖ meal stop, # rest stop.

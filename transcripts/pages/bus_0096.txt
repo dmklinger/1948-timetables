@@ -1,0 +1,141 @@
+format: 2
+page: bus_0096
+printed: 92
+kind: timetable
+company: Central Greyhound Lines
+text: CHICAGO—GRAND RAPIDS—MUSKEGON—LUDINGTON
+text: BENTON HARBOR—SOUTH HAVEN—HOLLAND—GRAND RAPIDS
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+(17) = Illinois Grey. Lines
+(2) = Great Lakes Grey. Lines
+(29) = Southern Limited, Inc.
+(21) = Central Grey. Lines
+(30) = Penn. Grey. Lines
+(177) = North Star Line, Inc.
+◊ (small diamond) = Daily except Sundays and Holidays
+‡ (printed like two dots over each other) = Times shown and connections made at Hammond, Ind.
+c = Time shown and connections made at 7834 Stony Island, Chicago
+△ = Incoming coaches stop at these stations only upon request
+# = Rest stop
+‖ = Meal stop
+▲ (printed beside stations as a small circled mark) = Agency stations
+† = ExS or † Daily except Sunday
+■ = Coaches stop at these points to pick up or discharge passengers, on signal only
+d = Operates daily except Mondays and days after Holidays
+§ = Sundays only
+f = ? not explained
+
+[table 110] Chicago-Grand Rapids-Muskegon-Ludington (Read down)
+at: 0.03 0.09 0.97 0.77
+date: 1948-06-15
+clock: Standard; Central to State Line, Eastern beyond
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly ◊ Dly Dly Dly Dly Dly Dly ◊ Dly Dly Dly Dly Dly
+note #3,#7,#12,#14 rows 92nd & So. Chicago Ave. to Michigan State Park = Express — Operates from July 1 to Sept. 6
+| ^ | AM PM PM PM PM PM PM PM PM AM AM AM AM AM AM AM AM AM PM PM PM
+| lv Louisville, Ky. (30) | . 600p 600p 800p 800p 1000p 1000p 1000p . 1201 245 245 245 400 600 . . 600 200p 200p 200p
+| ar Indianapolis, Ind. (30) | . 1000p 1000p 1155p 1155p 200 200 200 . 355 545 545 545 755 1000 . . 1000 600p 600p 600p
+---
+| lv Cincinnati, O. (30) | . 700p 700p 900p 900p 1100p 1100p 1100p . 100 330 330 330 500 700 . . 700 300p 300p 300p
+| ar Indianapolis, Ind. (30) | . 955p 955p 1155p 1155p 155 155 155 . 355 555 555 555 755 955 . . 955 555p 555p 555p
+---
+| lv Indianapolis, Ind. (30) | . 1025p 1025p 1225 1225 225 225 225 . 425 625 625 625 825 1025 . . 1025 625p 625p 625p
+| ar Chicago, Ill. (30) | . 445 445 ‡621 ‡621 ‡812 910 910 . ‡1015 ‡1156 1255p 1255p 340p ‡408p . . 510p ‡1156p 1255 1255
+---
+| lv Evansville, Ind. (29) | . 900p 900p 900p 900p . . . . 230 230 230 230 . 830 . . 830 100p 100p .
+| lv Paris, Ill. | . 1255 1255 1255 1255 . . . . 625 625 625 625 . 1230p . . 1230p 500p 500p .
+| lv Danville, Ill. | . 200 200 200 200 . . . . 730 730 730 730 . 135p . . 135p 605p 605p .
+| lv Chicago, Ill. (29) | . ‡512 610 ‡512 610 . . . . ‡1100 ‡1100 1205p 1205p . ‡510p . . ‡510p 1040p 1040p .
+---
+| lv St. Louis, Mo. (17) | . 830p 830p 830p 1045p 1045p 1045p 1045p . 1245 240 240 240 615 615 . . 745 115p 500p 500p
+| ar Chicago, Ill. (17) | . 450 450 450 615 615 615 615 . 930 c1134 1159 1159 320p 320p . . c445p 1040p 1230 1230
+---
+| lv Chicago, Ill. (21) Grey. Depot, 120 N. State St. | . 450 550 550 650 750 850 850 . 950 1105 105p 105p 350p 350p . . 450p 1050p 1250 1250
+| lv Un. Bus Dpt., 1157 So. Wabash | . 515 615 615 715 815 915 915 . 1015 1130 130p 130p 415p 415p . . 515p 1115p 115 115
+| lv Grey. Dpt., 6302 Stony Island | . 535 635 635 735 835 935 935 . 1035 1150 150p 150p 435p 435p . . 535p 1135p 135 135
+| lv 7834 Stony Island Ave. | . 542 642 642 742 842 942 942 . 1042 1157 157p 157p 442p 442p . . 542p 1142p 142 142
+| lv 92nd & So. Chicago Ave. | . 549 - 649 749 849 - 949 . 1049 1204p - 204p - 449p . . 549p 1149p 149 149
+| lv Hammond | . 610 - 710 810 910 - 1010 . 1110 1225p - 225p - 510p . . 610p 1210 210 210
+| lv Gary | . 630 - 730 830 930 - 1030 . 1130 1245p - 245p - 530p . . 630p 1230 230 230
+| lv Ogden Dunes {■} | . 645 - 745 845 945 - 1045 . 1145 100p - 300p - 545p . . 645p 1245 245 245
+| lv Tremont {■} | . 658 - 758 858 958 - 1058 . 1158 113p - 313p - 558p . . 658p 1258 258 258
+| lv Beverly Shores {■} | . 704 - 804 904 1004 - 1104 . 1204p 119p - 319p - 604p . . 704p 104 304 304
+| ar Michigan City | . 713 - 813 913 1013 - 1113 . 1213p 128p - 328p - 613p . . 713p 113 ‖313 ‖313
+| lv Michigan City | . 713 - 813 913 1013 - 1113 . 1213p 128p - 328p - 613p . . 713p 113 333 333
+| ar State Line (CT) | . 724 - 824 924 1024 - 1124 . 1224p 139p - 339p - 624p . . 724p 124 344 344
+| lv State Line (ET) | . 824 - 924 1024 1124 - 1224p . 124p 239p - 439p - 724p . . 824p 224 444 444
+| lv Grand Beach | . f - f f f - f . f f - f - f . . f f f f
+| ar New Buffalo | . 830 - 930 1030 1130 - 1230p . 130p 245p - 445p - 730p . . 830p ‖230 450 450
+| lv New Buffalo | . 830 - 930 1030 1130 - 1230p . 130p 245p - 445p - 730p . . 830p 300 450 450
+| lv Union Pier {■} | . 835 - 935 1035 1135 - 1235p . 135p 250p - 450p - 735p . . 835p 305 455 455
+| lv Lakeside {■} | . 838 - 938 1038 1138 - 1238p . 138p 253p - 453p - 738p . . 838p 308 458 458
+| lv Harbert {■} | . 842 - 942 1042 1142 - 1242p . 142p 257p - 457p - 742p . . 842p 312 502 502
+| lv Sawyer U.S. 12 {■} | . 845 - 945 1045 1145 - 1245p . 145p 300p - 500p - 745p . . 845p 315 505 505
+| lv Bridgman U.S. 12 | . 851 - 951 1051 1151 - 1251p . 151p 306p - 506p - 751p . . 851p 321 511 511
+| lv Stevensville U.S. 12 {■} | . 858 - 958 1058 1158 - 1258p . 158p 313p - 513p - 758p . . 858p 328 518 518
+| lv St. Joseph | . 910 - 1010 1110 1210p - 110p . 210p 325p - 525p - 810p . . 910p 340 530 530
+| ar Benton Harbor, Mich. | . #915 - ‖1015 #1115 ‖1215p - #115p . ‖215p #330p - ‖530p - #815p . . ‖915p 345 535 535
+---
+| lv South Bend, Ind. (CT) (21) | . . . 800 800 . . 1045 . 1045 115p . 315p . . . . 630p 945p . .
+| ar Benton Harbor, Mich. (ET) (21) {▲} | . . . 1025 1025 . . 110p . 110p 340p . 540p . . . . 855p 1210 . .
+---
+| lv Benton Harbor, Mich. | . 935 - 1045 1135 1245p - 135p . 245p 350p - 600p - 835p . . 945p 345 535 535
+| lv Coloma | . 955 - ↓ 1155 ↓ - 155p . ↓ 410p - ↓ - 855p . . ↓ ↓ ↓ 555
+| lv Ellinee (Paw Paw Lake) | . 1000 - ↓ 1200p ↓ - 200p . ↓ 415p - ↓ - 900p . . ↓ ↓ ↓ 600
+| lv Covert | . 1011 - ↓ 1211p ↓ - 211p . ↓ 426p - ↓ - 911p . . ↓ ↓ ↓ 611
+| lv Pottawattamie | . ↓ - 1057 ↓ 1257p - . . 257p ↓ - 612p - ↓ . . 957p 357 547 ↓
+| lv Lake Michigan Beach | . ↓ - 1100 ↓ 100p - . . 300p ↓ - 615p - ↓ . . 1000p 400 550 ↓
+| lv Palisades Park {■} | . ↓ - 1112 ↓ 112p - . . 312p ↓ - 627p - ↓ . . 1012p 412 602 ↓
+| lv Michigan State Park {■} | . ↓ - 1116 ↓ 116p - . . 316p ↓ - 631p - ↓ . . 1016p 416 606 ↓
+| lv South Haven | . 1025 1020 1125 1225p 125p 120p 225p . 325p 440p 535p 640p 820p 925p . . 1025p 425 615 625
+| lv Glenn | . 1040 . 1140 1240p 140p . 240p . 340p 455p . 655p . 940p . . 1040p 440 630 640
+| lv Ganges | . 1048 . 1148 1248p 148p . 248p . 348p 503p . 703p . 948p . . 1048p 448 638 648
+| lv Fennville Jct. (What Not Inn) | . 1050 . 1150 1250p 150p . 250p . 350p 505p . 705p . 950p . . 1050p 450 640 650
+| lv Douglas | . 1055 . 1155 1255p 155p . 255p . 355p 510p . 710p . 955p . . 1055p 455 645 655
+| lv Saugatuck | 900 1100 . 1200p 100p 200p . 300p . 400p 515p . 715p . 1000p . . 1100p 500 650 700
+| ar Holland | 920 1120 . 1220p 120p 220p . 320p . 420p 535p . 735p . 1020p . . 1120p 520 710 720
+---
+| lv Holland | 920 1120 . 1220p 120p 220p . 320p . 420p 535p . 740p . 1020p . . 1120p 520 710 720
+| lv Zeeland | 931 1131 . ↓ 131p ↓ . 331p . ↓ 546p . 751p . ↓ . . 1131p ↓ 721 ↓
+| lv Hudsonville | 948 1148 . ↓ 148p ↓ . 348p . ↓ 603p . 808p . ↓ . . 1148p ↓ 738 ↓
+| lv Jenison {■} | 957 1157 . ↓ 157p ↓ . 357p . ↓ 612p . 817p . ↓ . . 1157p ↓ 747 ↓
+| lv Grandville | 959 1159 . ↓ 159p ↓ . 359p . ↓ 614p . 819p . ↓ . . 1159p ↓ 749 ↓
+| ar Grand Rapids | 1015 1215p . ↓ 215p ↓ . 415p . ↓ 630p . 835p . ↓ . . 1215 ↓ 805 ↓
+---
+| lv Holland | . . . ↓ . ↓ . . . ↓ . . 740p . ↓ . . . ↓ . ↓
+| lv West Olive {■} | . . . 1237p . 237p . . . 437p . . 757p . 1037p . . . 537 . 737
+| lv Agnew {■} | . . . 1243p . 243p . . . 443p . . 803p . 1043p . . . 543 . 743
+| lv Grand Haven | . . . 1258p . 258p . . . 458p . . 818p . 1058p . . . 558 . 758
+| lv Spring Lake | . . . ↓ . ↓ . . . ↓ . . ↓ . ↓ . . . ↓ . ↓
+| lv Ferrysburg {■} | . . . 103p . 303p . . . 503p . . 823p . 1103p . . . 603 . 803
+| lv Muskegon Heights | . . . 120p . 320p . . . 520p . . 840p . 1120p . . . 602 . 820
+| ar Muskegon (21) | . . . 130p . 330p . . . 530p . . 850p . 1130p . . . 630 . 830
+---
+| lv Muskegon Grey. Depot (21) {▲} | . . ◊1245p 200p . 340p ◊350p ◊350p ◊545p †615p §615p . . . 1135p ◊1145p 1215 ◊715 720 845 900
+| lv White Lake Golf Club {■} | . . ↓ ↓ . ↓ ↓ ◊419p ◊614p ↓ §644p . . . ↓ ↓ ↓ ◊744 ↓ 914 ↓
+| lv Lakewood Cors. {■} | . . ◊104p 219p . 359p ◊409p ↓ ↓ †634p ↓ . . . 1154p d1204 1234 ↓ 739 ↓ 919
+| lv Whitehall | . . ◊114p 229p . 409p ◊419p ◊434p ◊629p †644p §659p . . . 1204 d1214 1244 ◊759 749 929 929
+| lv Montague | . . ◊117p 232p . 412p ◊422p ◊437p ◊632p †647p §702p . . . 1207 d1217 1247 ◊802 752 932 932
+| lv Rothbury | . . ◊127p 242p . 422p ◊432p . ◊642p †657p §712p . . . 1217 d1227 1257 . 802 942 942
+| lv New Era | . . ◊134p 249p . 429p ◊439p . ◊649p †704p §719p . . . 1224 d1234 104 . 809 949 949
+| lv Shelby | . . ◊141p 256p . 436p ◊446p . ◊656p †711p §726p . . . 1231 d1241 111 . 816 956 956
+| lv Hart | . . ◊153p 308p . 448p ◊458p . ◊708p †723p §738p . . . 1243 d1253 123 . 828 1008 1008
+| lv Pentwater | . . . 323p . 503p . . . †738p §753p . . . 1258 . 138 . 843 1023 1023
+| ar Ludington (21) | . . . 350p . 530p . . . †805p §820p . . . 125 . 205 . 910 1050 1050
+---
+| lv Ludington (21) | . . . 410p . . . . . †830p §830p . . . . . . . . . 1110
+| ar Scottville | . . . 425p . . . . . †845p §845p . . . . . . . . . 1125
+| ar Manistee | . . . 502p . . . . . †922p §922p . . . . . . . . . 1202p
+| ar Traverse City | . . . 650p . . . . . †1110p §1110p . . . . . . . . . 150p
+| ar Charlevoix | . . . 830p . . . . . . . . . . . . . . . . 330p
+| ar Petoskey (2) (21) | . . . 900p . . . . . . . . . . . . . . . . 400p
+| ar Bay View | . . . 905p . . . . . . . . . . . . . . . . 405p
+| ar Mackinaw City | . . . 1010p . . . . . . . . . . . . . . . . 505p
+| ar St. Ignace | . . . 1130p . . . . . . . . . . . . . . . . .
+| ar Sault Ste. Marie, Mich. (2) | . . . 1250 . . . . . . . . . . . . . . . . .
+
+[note] The table prints a dashed line in places where a bus does not run.
+[note] MISPRINT? Column 19 at Muskegon Heights: printed 6 02, between Ferrysburg 6 03 and Muskegon 6 30; 6 20 is surely meant.

@@ -1,0 +1,120 @@
+format: 2
+page: bus_0101
+printed: 97
+kind: timetable
+company: Central Greyhound Lines
+text: CLEVELAND—ELYRIA—OBERLIN—NORWALK—SANDUSKY—PORT CLINTON—TOLEDO—DETROIT
+text: DETROIT—TOLEDO—PORT CLINTON—SANDUSKY—NORWALK—OBERLIN—ELYRIA—CLEVELAND
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+(21) = ? not explained
+# = Rest stop
+‖ = Meal stop
+f = Flag stop
+→ = ? not explained (curved arrow leading into the neighbouring column)
+← = ? not explained (curved arrow leading into the neighbouring column, to the left)
+
+[table 118] Cleveland-Toledo-Detroit (Read down)
+at: 0.05 0.11 0.96 0.40
+date: 1948-06-15
+clock: Standard
+reads: down
+cols: | - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #2,#4,#8,#11,#17 = This trip will operate June 15 to Sept. 12, inclusive
+note #10 = This trip will operate June 16 to Sept. 13, inclusive
+note #4,#8,#10,#17 = Express
+note #1,#2,#5,#7,#11,#13,#15 rows North Ridgeville to Genoa Junction = Via Sandusky
+note #3,#6,#9,#12,#14,#16 rows Monroeville to Huron = Via Norwalk and Sandusky
+| ^ | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM
+| lv Cleveland, Ohio (21) 1465 Chester Ave. | 130 130 130 630 630 630 915 915 915 1145 110p 110p 115p 415p 700p 700p 1115p
+| lv Lakewood; Coulter's Drug {one line of times} | f f 149 - 649 651 f - 934 - 129p 131p 134p 436p 719p 720p -
+| lv North Ridgeville | - - f - - f - - f - - f - f - f -
+| lv Elyria | - - 218 - - 723 - - 1003 - - 201p - 508p - 750p -
+| lv Oberlin | - - 233 - - 739 - - 1018 - - 217p - 524p - 806p -
+| lv Kipton | - - f - - f - - f - - f - f - f -
+| lv Wakeman | - - 252 - - 800 - - 1038 - - 238p - 545p - 827p -
+| lv East Townsend | - - f - - f - - f - - f - f - f -
+| lv Norwalk | - - 311 - - 821 - - 1058 - - 258p - 606p - 847p -
+| lv Milan | - - 318 - - 829 - - 1106 - - 306p - 614p - 855p -
+| lv Bogart | - - 330 - - 842 - - 1119 - - 319p - 627p - 908p -
+| lv Monroeville | - - - - - - - - - - - - - - - - -
+| lv Bellevue | - - - - - - - - - - - - - - - - -
+| lv Clyde | - - - - - - - - - - - - - - - - -
+| ar Rainbow Gardens | - - - #845 - - - - - - - - - - - - -
+| lv Rainbow Gardens | - - - 856 - - - - - - - - - - - - -
+| lv Fremont | - - - f - - - - - - - - - - - - -
+| lv Hessville | - - - - - - - - - - - - - - - - -
+| lv Elmore | - - - - - - - - - - - - - - - - -
+| lv Genoa Junction | - - - - - - - - - - - - - - - - -
+| lv Avon | f - - - - - - - - - - - - - - - -
+| lv Lorain | 220 220 - - 722 - 1005 - - - 203p - 208p - 751p - -
+| lv Vermilion | 236 236 - - 739 - 1021 - - - 221p - 226p - 809p - -
+| lv Huron | 253 253 - - 757 - 1038 - - - 240p - 245p - 828p - -
+| lv Sandusky | 308 308 339 - 814 852 1053 - 1129 - 257p 329p 302p 637p 844p 918p -
+| lv Venice | 314 314 345 - 821 859 1059 - 1136 - 305p 336p 310p 644p 851p 925p -
+| lv Gypsum (Airport) | 326 326 357 - 834 913 1111 - 1149 - 319p 350p 324p 658p 904p 938p -
+| lv Port Clinton | 333 333 404 - 841 920 1118 - 1156 - 326p 357p 331p 705p 911p 945p -
+| ar Rainbow Inn | #336 #336 #407 - #844 #923 ‖1121 ‖1121 ‖1159 #153p #329p #400p #334p #708p #914p #948p #123
+| lv Rainbow Inn | 347 351 422 - 855 938 1146 1148 1220p 204p 340p 415p 345p 723p 925p 1003p 134
+| lv Camp Perry Entrance (S. R. 2) | f f f - f f f - f - f f f f f f -
+| ar Toledo | 445 450 520 950 955 1035 1245p 1245p 120p 300p 440p 515p 445p 820p 1025p 1100p 230
+| lv Toledo | → 450 520 . → 1035 1245p . . . 440p 515p ← 820p → 1100p .
+| lv Monroe Jct. | . 529 558 . . 1114 124p . . . 519p 554p . 859p . 1139p .
+| lv Flat Rock | . 553 622 . . 1138 148p . . . 543p 618p . 923p . 1203 .
+| ar Detroit (Wash. Blvd. and Grand River Ave.) (21) | . 635 705 . . 1220p 230p . . . 625p 700p . 1005p . 1245 .
+
+[table 118 west] Detroit-Toledo-Cleveland (Read down)
+at: 0.05 0.43 0.90 0.74
+date: 1948-06-15
+clock: Standard
+reads: down
+cols: | - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #1,#3,#9,#10,#15 = This trip will operate June 15th to Sept. 12th, inclusive
+note #3,#10,#15 = Express
+note #1,#4,#5,#8,#12,#14,#17 rows Avon to North Ridgeville = Via Sandusky
+note #2,#6,#9,#11,#13,#16 rows Huron to Monroeville = Via Sandusky and Norwalk
+note #7 rows Camp Perry Entrance to Lorain = Via Norwalk
+| ^ | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM
+| lv Detroit, Mich. (21) Wash. Blvd. and Grand River Ave. | 1245 1245 . . . 700 . 1015 1015 . 1240p . 400p . . 700p .
+| lv Flat Rock | 127 127 . . . 742 . 1057 1057 . 122p . 442p . . 742p .
+| lv Monroe Jct., Mich. | 151 151 . . . 806 . 1121 1121 . 146p . 506p . . 806p .
+| lv Toledo, Ohio | 230 230 → . . 845 → 1159 1159 . 225p → 545p → . 845p →
+| lv Toledo, Ohio | 230 230 240 305 540 845 900 1159 1159 220p 225p 250p 545p 630p 840p 845p 904p
+| ar Camp Perry Entrance (S.R. 2) | f f - f f f - f f - f f f f - f f
+| ar Rainbow Inn | #326 #328 #337 #402 #637 #945 - #1256p #100p #317p #325p #350p #641p ‖730p #937p #941p #1004p
+| lv Rainbow Inn | 341 343 352 417 657 1000 - 117p 115p 332p 340p 405p 656p 800p 952p 956p 1015p
+| lv Port Clinton | 344 346 - 420 700 1003 - 120p 118p - 343p 408p 659p 803p - 959p 1018p
+| lv Gypsum (Airport) | 351 353 - 427 707 1010 - 127p 125p - 350p 416p 706p 811p - 1006p 1026p
+| lv Venice | 403 405 - 439 719 1023 - 139p 138p - 403p 429p 719p 823p - 1019p 1038p
+| lv Sandusky | 409 411 420 445 725 1030 - 145p 145p 400p 410p 437p 726p 830p 1020p 1025p 1045p
+| lv Huron | 424 - - 502 740 - - 200p - - - 454p - 847p - - 1102p
+| lv Vermilion | 441 - - 521 757 - - 217p - - - 513p - 906p - - 1121p
+| lv Lorain | 457 - - 538 813 - - 233p - - - 531p - 923p - - 1138p
+| lv Avon | - - - f - - - - - - - - - - - - -
+| lv Genoa Junction | - - - - - - f - - - - - - - - - -
+| lv Elmore | - - - - - - f - - - - - - - - - -
+| lv Hessville | - - - - - - f - - - - - - - - - -
+| lv Fremont | - - - - - - 952 - - - - - - - - - -
+| ar Rainbow Gardens | - - - - - - #955 - - - - - - - - - -
+| lv Rainbow Gardens | - - - - - - 1006 - - - - - - - - - -
+| lv Clyde | - - - - - - 1016 - - - - - - - - - -
+| lv Bellevue | - - - - - - 1028 - - - - - - - - - -
+| lv Monroeville | - - - - - - 1041 - - - - - - - - - -
+| lv Bogart | - 420 - - - 1040 ↓ - 155p - 420p - 736p - - 1034p -
+| lv Milan | - 432 - - - 1053 ↓ - 208p - 433p - 749p - - 1046p -
+| lv Norwalk | - 440 - - - 1101 1049 - 216p - 441p - 757p - - 1054p -
+| lv East Townsend | - f - - - f f - f - f - f - - f -
+| lv Wakeman | - 500 - - - 1121 1108 - 236p - 501p - 817p - - 1114p -
+| lv Kipton | - f - - - f f - f - f - f - - f -
+| lv Oberlin | - 520 - - - 1142 1127 - 257p - 522p - 837p - - 1134p -
+| lv Elyria | - 535 - - - 1158 1142 - 313p - 538p - 853p - - 1150p -
+| lv North Ridgeville | - f - - - f f - f - f - f - - f -
+| ar Lakewood; Coulter's Drug {one line of times} | f f - f f f f f f - f f f f - f f
+| ar Cleveland, Ohio (21) Greyhound Bus Depot 1465 Chester Ave. | 550 625 605 630 905 1250p 1230p 325p 405p 545p 630p 625p 945p 1015p 1205 1240 1230
+
+[note] A.M. Time Shown in Light Face Type, P.M. Time Shown in Bold Face Type.
+[note] Printed sideways in the station column of both tables: "Interstate and Intrastate—See Restrictions".
+[note] Restrictions—Cleveland-Toledo-Detroit Division: Interstate passengers will be carried between all points. Intrastate passengers will be carreid within the State of Ohio between Cleveland and Toledo and all points intermediate on those trips operating via Milan, Ohio, between Cleveland and Bogart and all points intermediate on all trips, with the following exceptions: No passengers will be carried from Norwalk to Toledo or vice versa, nor from Sandusky to Toledo or vice versa. No intrastate passengers will be carried within the State of Mich.
