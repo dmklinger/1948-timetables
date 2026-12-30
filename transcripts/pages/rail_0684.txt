@@ -1,0 +1,198 @@
+format: 2
+page: rail_0684
+printed: 674
+kind: timetable, ship
+company: Central of Georgia Railway
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+d = Train 77 is held at Madison 15 minutes for Georgia R.R. Train 2
+f = flag stop
+q = train is held at Machen 30 minutes for Covington District Train
+t = Monday, Wednesday and Friday
+v = Tuesday, Thursday and Saturday
+♮ = Mixed train
+■ = Bus service operated by Southeastern Stages, Inc., tickets reading via Central of Georgia Ry. honored on bus
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations
+
+[table 12] Macon and Athens
+at: 0.12 0.10 0.36 0.31
+date: 1947-08-30
+clock: Eastern
+cols: 77 | 78
+kind 77,78 = mixed
+Mix. | ^ (Eastern time.) | Mix.
+AM | ^ LEAVE] [ARRIVE | PM
+*700 | 0 Macon {+ ♁} | 900p
+- | 4.2 Mogul {△} | -
+755 | 17.4 Gray {♁} | 804p
+805 | 20.9 Bradley | f756p
+824 | 27.7 Round Oak {△} | f738p
+842 | 33.5 Hillsboro {♁} | 725p
+920 | 45.2 Monticello {+ ♁} | 657p
+q950 | 53.1 Machen {♁} | q640p
+955 | 53.9 Shady Dale {△} | 620p
+1012 | 60.9 Godfrey {♁} | 606p
+d1050 | 72.5 Madison {+ ♁} | 540p
+1118 | 81.9 Apalachee {♁} | 512p
+1136 | 89.1 Farmington | 457p
+1145 | 92.2 Bishop {♁} | 448p
+1153 | 95.8 Watkinsville {♁} | 440p
+1208p | 100.9 Whitehall | 427p
+1235p | 105.4 Athens {+ ♁} | *415p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 13] Opelika and Roanoke
+at: 0.12 0.31 0.36 0.45
+date: 1947-12-01
+clock: Central
+cols: 73 | 74
+kind 73,74 = mixed
+♮AM | ^ (Central time.) | ♮PM
+†800 | 0 lve Opelika {+ ♁} arr | 1220p
+812 | 2.6 Roanoke Junction {△} | 1205p
+f827 | 8.3 Danway {△} | f1150
+f843 | 12.6 Boyd's {△} | f1139
+904 | 18.4 La Fayette {♁} | 1125
+f913 | 21.8 Buffalo {△} | f1115
+f929 | 28.1 Five Points {♁} | f1059
+f938 | 31.5 Stroud's {△} | f1050
+f944 | 33.7 Welch {△} | f1044
+1000 | 38.8 Roanoke {♁} | †1030
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 14] Savannah, Millen and Augusta
+at: 0.36 0.10 0.69 0.29
+date: 1948-04-01
+clock: Eastern
+cols: 5 107 | 6 2
+kind 107,2 rows Millen to Augusta = Bus
+PM AM | ^ (Eastern time.) | AM PM
+*800p *800 | lve Savannah {+} arr | 1130 500p
+1008p 921 | arr Millen {+} lve | 921 255p
+---
+PM ■[Bus] | ^ LEAVE] [ARRIVE | AM ■[Bus]
+*1015p *945 | 0 Millen {+ ♁} | 915 235p
+- . | 5.2 Lawton {△} | - .
+1028p 1000 | 7.6 Perkins | 904 220p
+- 1007 | 10.7 Munnerlyn | - 213p
+- . | 15.1 Idlewood {△} | - .
+1050p 1029 | 20.8 Waynesboro {+ ♁} | 845 155p
+- . | 27.4 Green's Cut {△} | - .
+1110p . | 33.2 McBean {△} | 825 .
+- . | 43.4 Nixon {△} | - .
+1150p 1120 | 53.9 Augusta {+ ♁} | *750 *100p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+[note] 5 and 6, Air-Conditioned Coaches between Savannah and Augusta.
+
+[table 15] Thomaston and Barnesville (Bus Service.)
+at: 0.36 0.30 0.69 0.45
+date: 1948-02-22
+clock: Eastern
+company: Central of Georgia Motor Transport Company
+cols: 104 102 100 | 101 103 105
+kind 104,102,100,101,103,105 = Bus
+PM AM AM | ^ (Eastern time.) | AM PM PM
+*340p *1140 *930 | lv Thomaston {+} ar | 1105 330p 800p
+f- f- f- | Ben Hill | f- f- f-
+348p 1148 940 | Blacksboro | 1050 320p 745p
+352p 1153 945 | The Rock | 1045 315p 740p
+f- f- f- | Topeka Junction | f- f- f-
+f- f- f- | Middlebrooks | f- f- f-
+f- f- f- | Graddick | f- f- f-
+410p 1215p 1010 | Barnesville {+} | *1030 *300p *725p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM
+[note] Bus service operated by Central of Georgia Motor Transport Company; tickets reading via Central of Georgia Railway honored on bus.
+
+[table 16] Cuthbert and Fort Gaines
+at: 0.69 0.10 0.97 0.22
+date: 1948-03-12
+clock: Eastern
+cols: 73 | 74
+kind 73,74 = mixed
+Mixed. | ^ (Eastern time.) | Mixed.
+v225p | 0 lve Cuthbert {+ ♁} arr | 900
+255p | 10.1 Coleman {♁} | 830
+f303p | 15.5 Jones {△} | f823
+f310p | 16.7 Pecan {△} | f814
+f320p | 20.0 Killen {△} | f805
+330p | 21.6 arr Fort Gaines {♁} lve | t800
+
+[note] Table 17. Chickamauga and Durham. Chickamauga to Durham (17.4 miles). Freight and mail service only.
+[note] Table 18. Fort Valley and Perry. Fort Valley to Perry (12.4 miles). Freight, express and mail service only.
+
+[table 19] Dover and Metter
+at: 0.69 0.31 0.97 0.42
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Dover | .
+. | 5.1 Clito {△} | .
+. | 9.9 Statesboro {♁} | .
+. | 15.4 Jimps {△} | .
+. | 18.7 Register {△} | .
+. | 23.3 Pulaski {△} | .
+. | 25.2 Parish {△} | .
+. | 29.5 Metter {♁} | .
+
+[table WT] Wrightsville & Tennille R.R.
+at: 0.12 0.52 0.51 0.67
+date: 1945-01
+clock: Eastern
+company: Wrightsville & Tennille Railroad Co.
+cols: 1 | 4
+¹ = Connection with Sandersville R.R. and Central of Georgia Ry at Tennille, Ga.
+² = Connection with Macon, Dublin & Savannah R.R. at Dublin, Ga.
+AM | ^ LVE.] [ARR. | PM
+†645 | 0 Tennille {¹ ♁} | 710p
+f701 | 5.8 Peacocks | f654p
+710 | 9.5 Harrison | 645p
+720 | 13.3 Donovan | 624p
+730 | 16.5 Wrightsville {♁} | 615p
+f745 | 21.4 Meadows | f555p
+753 | 23.8 Lovett | 549p
+f757 | 25.5 Manning | f546p
+804 | 27.9 Brewton | 540p
+f815 | 32.3 Condor | f527p
+835 | 36.3 Dublin {² ♁} | †510p
+AM | ^ ARR.] [LVE. | PM
+[note] Wrightsville & Tennille. Connections: ¹ Sandersville R.R. and Central of Georgia Ry at Tennille, Ga. ² Macon, Dublin & Savannah R.R. at Dublin, Ga. † Daily, except Sunday. f Flag stop. Standard Eastern time.
+
+[table WS] Wadley Southern Ry.
+at: 0.51 0.52 0.74 0.67
+date: 1945-01
+clock: Eastern
+company: Wadley Southern Railway Co.
+cols: 1 | 2
+¹ = Connection with Central of Georgia Ry. and Louisville & Wadley R.R.
+² = Connection with Georgia & Florida R.R.
+AM | ^ LEAVE] [ARRIVE | PM
+†930 | 0 Wadley {¹} | 1240p
+f942 | 4.6 Greenway | f1222p
+955 | 8.3 Blundale | 1210p
+f1013 | 14.2 Dellwood | f1150
+1030 | 19.8 Swainsboro {²} | †1130
+AM | ^ ARRIVE] [LEAVE | AM
+[note] Wadley Southern. Connections: ¹ With Central of Georgia Ry. and Louisville & Wadley R.R. ² With Georgia & Florida R.R. † Daily, except Sunday. f flag stop. Standard Eastern time.
+
+[table LW] Louisville & Wadley R.R.
+at: 0.74 0.52 0.97 0.67
+date: 1945-01
+clock: Eastern
+company: Louisville & Wadley Railroad Co.
+cols: 5 | 6
+¹ = Connection with Central of Georgia Ry. and Wadley Southern Ry.
+PM | ^ LEAVE] [ARRIVE | PM
+†210p | 0 Wadley {¹} | 400p
+f225p | 4.7 Moxley | f342p
+f230p | 6.7 Aldreds | f337p
+245p | 10.0 Louisville | †330p
+PM | ^ ARRIVE] [LEAVE | PM
+[note] Louisville & Wadley. Connections: ¹ With Central of Georgia Ry. and Wadley Southern Ry. † Daily except Sunday. f flag stop. Standard Eastern time.
+
+[note] Ocean Steamship Company of Savannah. Service Temporarily Suspended between New York and Savannah, Boston and Savannah, Boston and New York.
+[note] Ocean Steamship Company of Savannah: Pier 46, North River, New York.
+[skipped] officers of the Louisville & Wadley, Wadley Southern and Wrightsville & Tennille railroads and of the Ocean Steamship Company of Savannah
