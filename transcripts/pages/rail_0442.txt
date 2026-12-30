@@ -1,0 +1,198 @@
+format: 2
+page: rail_0442
+printed: 432
+kind: timetable, equipment
+company: Erie Railroad
+text: Table 1—Condensed Table of Through Trains. New York and Buffalo, Cleveland and Chicago
+
+[signs]
+b = Stops to receive passengers.
+h = Stops to discharge passengers.
+■ = Stops to discharge passengers from Port Jervis and west.
+
+[note] Air-Conditioned Trains—Air-conditioned equipment has been assigned to regular sections of trains as shown herein. Every effort will be made to provide it as specified, but the right is reserved to employ non-air-conditioned cars as necessitated by volume of traffic or emergencies.
+[note] (For local trains and intermediate time of through trains, see local tables.)
+[note] Condensed Table of Through Trains continued on following page.
+
+[train] The Erie Limited | No. 1 | Daily | New York-Buffalo-Jamestown-Chicago | Diesel Powered
+at: 0.11 0.28 0.33 0.56
+clock: Eastern; Chicago Central
+text: Westbound
+= Lve. New York—(E. T.)—
+<< Motor Coach
+830 | lv Rockefeller Center Term. 11 Rockefeller Plaza
+835 | 8th Ave.& W. 41st St. (Northwest Corner)
+837 | 8th Ave.& W. 34th St. (Hotel New Yorker)
+>>
+---
+850 | lv Chambers St. Ferry
+---
+915 | lv Jersey City (E. T.)
+b942 | lv Paterson
+b951 | lv Ridgewood
+238p | lv Binghamton
+358p | lv Elmira
+---
+805p | ar Buffalo—(Lehigh Val. Term.)
+---
+654p | lv Olean
+---
+510p | lv Buffalo—(Lehigh Val. Term.)
+---
+813p | lv Jamestown
+943p | lv Meadville
+1115p | lv Youngstown
+1136p | lv Warren
+---
+1241 | lv Akron (E. T.)
+805 | ar (Dearborn Sta.) Chicago—(Central time)
+
+[equipment] The Erie Limited, No. 1, Daily
+Air-Conditioned Sleeping Car | New York to Chicago | 10 Section, 2 Compartment, 1 Drawing-room
+Air-Conditioned Sleeping Car | Salamanca to Chicago | 6 Roomette, 6 Section, 4 Double Bedroom
+Air-Conditioned Sleeping Car | Akron to Chicago | 10 Section, 2 Double Bedroom, 1 Drawing-room | Sleeper open Akron 9 30 p.m.
+Air-Conditioned Diner-Lounge Car | New York to Chicago
+Air-Conditioned Individual Reclining Seat Coaches | New York to Chicago
+Air-Conditioned Coach—Diner | New York to Buffalo
+
+[train] The Erie Limited | No. 2 | Daily | Chicago-Jamestown-Buffalo-New York | Diesel Powered
+at: 0.54 0.28 0.75 0.56
+clock: Chicago Central; from Akron Eastern
+text: Eastbound
+610p | lv Chicago—(Central time.) (Dearborn Sta.)
+324 | lv Akron (E. T.)
+422 | lv Warren
+457 | lv Youngstown
+651 | lv Meadville
+824 | lv Jamestown
+---
+1115 | ar Buffalo—(Lehigh Val. Term.)
+---
+936 | lv Olean
+---
+745 | lv Buffalo—(Lehigh Val. Term.)
+---
+1217p | ar Elmira
+127p | ar Binghamton
+h624p | ar Ridgewood
+h632p | ar Paterson
+700p | ar Jersey City
+---
+= Arr. New York—(Eastern time.)
+714p | Chambers St. Ferry
+---
+<< Motor Coach
+721p | 8th Avenue at W. 32d St.
+723p | 8th Avenue at W. 42d St.
+730p | Rockefeller Center Term. 11 Rockefeller Plaza
+>>
+
+[equipment] The Erie Limited, No. 2, Daily
+Air-Conditioned Sleeping Car | Chicago to New York | 10 Section, 2 Compartment, 1 Drawing-room
+Air-Conditioned Diner-Lounge Car | Chicago to New York
+Air-Conditioned Individual Reclining Seat Coaches | Chicago to New York
+Air-Conditioned Coach—Diner | Buffalo to New York
+
+[train] The Lake Cities | No. 5 | Daily | New York-Buffalo-Jamestown-Cleveland-Akron-Chicago | Diesel Powered
+at: 0.11 0.57 0.33 0.87
+cols: -
+clock: Eastern; Chicago Central
+text: Westbound
+= Lve. New York—(E. T.)—
+<< Motor Coach
+750p | lv Rockefeller Center Term. 11 Rockefeller Plaza
+755p | 8th Ave.& W. 41st St. (Northwest Corner)
+757p | 8th Ave.& W. 34th St. (Hotel New Yorker)
+>>
+---
+815p | lv Chambers St. Ferry
+---
+830p | lv Jersey City (E. T.)
+b858p | lv Paterson
+b907p | lv Ridgewood
+---
+755 | ar Buffalo—(Lehigh Val. Term.)
+---
+545 | lv Olean
+---
+715 | ar Bradford
+---
+701 | lv Jamestown
+829 | lv Meadville
+---
+815/815 | lv Pittsburgh
+---
+1004/1010 | lv Youngstown
+1025/1031 | lv Warren
+---
+1132/. | ar Cleveland
+---
+./1127 | lv Akron {AM printed left of the figure}
+./125p | lv Marion (E. T.)
+./510p | (Dearborn Sta.)
+PM | ^ Arr. Chicago—(C. T.)
+
+[equipment] The Lake Cities, No. 5, Daily
+Air-Conditioned Sleeping Car | New York to Chicago | 10 Section, 1 Compartment, 1 Drawing-room
+Air-Conditioned Sleeping Car | New York to Cleveland | 6 Roomette, 6 Section, 4 Double Bedroom
+Air-Conditioned Sleeping Car | New York to Bradford | 10 Section, 1 Compartment, 1 Drawing-room | Sleeping car may be occupied at Bradford until 8 00 a.m.
+Air-Conditioned Diner-Lounge Car | New York to Port Jervis
+Air-Conditioned Diner-Lounge Car | Salamanca to Chicago
+Air-Conditioned Individual Reclining Seat Coach | New York to Chicago
+Air-Conditioned Individual Reclining Seat Coach | Pittsburgh to Chicago, via Youngstown
+Air-Conditioned Individual Reclining Seat Coach | New York to Cleveland
+Coaches | New York to Port Jervis
+Coaches | Hornell to Buffalo
+Coaches | Salamanca to Bradford
+
+[train] The Lake Cities | No. 6 | Daily | Chicago-Akron-Cleveland-Jamestown-New York | Diesel Powered
+at: 0.54 0.57 0.75 0.87
+cols: -
+clock: Chicago Central; from Marion Eastern
+text: Eastbound
+AM | ^ Lve. Chicago—(Cent. time.)
+./945 | lv (Dearborn Sta.)
+./329p | lv Marion (E. T.)
+./522p | lv Akron {PM printed left of the figure}
+---
+500p/. | lv Cleveland
+---
+605p/615p | lv Warren
+645p | lv Youngstown
+---
+905p | ar Pittsburgh
+---
+822p | lv Meadville
+951p | lv Jamestown
+---
+925p | lv Bradford
+---
+1037p | lv Salamanca
+1102p | lv Olean
+---
+915p | lv Buffalo—(Lehigh Val. Term.)
+---
+141 | ar Elmira
+■723 | ar Ridgewood
+755 | ar Jersey City
+---
+= Arr. New York—(Eastern time.)
+811 | Chambers St. Ferry
+---
+<< Motor Coach
+821 | 8th Avenue at W. 32d St.
+823 | 8th Avenue at W. 42d St.
+830 | Rockefeller Center Term. 11 Rockefeller Plaza
+>>
+
+[equipment] The Lake Cities, No. 6, Daily
+Air-Conditioned Sleeping Car | Chicago to New York | 10 Section, 1 Compartment, 1 Drawing-room
+Air-Conditioned Sleeping Car | Cleveland to New York | 6 Roomette, 6 Section, 4 Double Bedroom
+Air-Conditioned Sleeping Car | Bradford to New York | 10 Section, 1 Compartment, 1 Drawing-room
+Air-Conditioned Diner-Lounge Car | Chicago to Salamanca
+Air-Conditioned Diner-Lounge Car | Port Jervis to New York
+Air-Conditioned Individual Reclining Seat Coach | Chicago to New York
+Air-Conditioned Individual Reclining Seat Coach | Chicago to Pittsburgh, via Youngstown and P. & L. E. R.R.
+Air-Conditioned Individual Reclining Seat Coach | Cleveland to New York
+Coaches | Bradford to Salamanca
+Coaches | Buffalo to Hornell

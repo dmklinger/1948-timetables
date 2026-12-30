@@ -122,11 +122,17 @@ def to_the_train(trips,stops):
             c=[c[0]]
         ends(x,c,said)
     trips+=more
-def aside(pieces,info):
+def aside(pieces,info,title=''):
     """a branch printed between two lines in the middle of a train: Fostoria 3:02, Deshler 3:32 | Deshler 4:40, Toledo 5:30, Detroit 7:20 | Defiance 4:00, Chicago 7:00. The train goes on from 3:32 to 4:00, and the cars to Detroit are its connection; the same upwards, where the branch comes in"""
     at=lambda q:int(q['time'][:2])*60+int(q['time'][3:]); town=lambda q:plain_town(q['stop'])
-    own=[p for p in pieces if not p['by'] and not p['link']]; a=own[0] if own else None
+    own=[p for p in pieces if not p['by'] and not p['link'] and any(p['segs'])]
+    rank=lambda q:i if (i:=(title or '').lower().find(town(q).lower()))>=0 else 999      # of a single far town and a whole line the title names first where the train goes: 'Macon, Jesup, Jacksonville and Brunswick'
+    alive=own[:1]
     for b in own[1:]:
+        into=[q for s in b['segs'] for q in s]; k=info[into[0]['line']]['stretch'] if into else 0; after=[q for q in into if info[q['line']]['stretch']!=k]      # St. Louis 1:30, Cincinnati 9:40 | N. Vernon, Louisville | Louisville 5:15, Cincinnati 9:40 | Cincinnati 10:00, New York: what ends where the cars come in goes on
+        near=lambda p:(z:=p['segs'][-1][-1]) and town(z)==town(after[0])==town(into[-len(after)-1]) and at(z)==at(into[-len(after)-1])
+        a=alive[-1]
+        if after and not near(a): a=next((p for p in reversed(alive) if near(p)),a)
         A=[q for s in a['segs'] for q in s]; B=[q for s in b['segs'] for q in s]; S=None
         if b.get('went_back') and A and B and a['number'] and a['number']==b['number']:
             last=info[A[-1]['line']]['stretch']; first=info[B[0]['line']]['stretch']
@@ -139,11 +145,11 @@ def aside(pieces,info):
                 while e<len(A)-2 and town(A[e+1])==town(A[j]): e+=1
                 wait,wait_=(at(B[0])-at(A[j]))%1440,(at(A[e])-at(A[j]))%1440      # the train goes on with what leaves first; the other is its branch
                 cut=j+1 if wait<wait_ else e+1
-                if wait+10<wait_ or wait<=wait_+10 and len(B)>len(A)-cut or len(A)-cut==1 and len(B)>1: S=out=A[cut:]
+                if wait+10<wait_ or wait<=wait_+10 and len(B)>len(A)-cut or len(A)-cut==1 and len(B)>1 and rank(B[-1])<=rank(A[-1]): S=out=A[cut:]
             if S: pass
             elif before and 1<len(out)<=len(B) and town(out[0])==town(before[-1]) and (at(out[0])-at(before[-1]))%1440<=180 and (at(B[0])-at(before[-1]))%1440<=180: S=out
             elif after and 1<len(into)<=len(A) and town(into[-1])==town(after[0]) and (at(after[0])-at(into[-1]))%1440<=180 and (at(after[0])-at(A[-1]))%1440<=180: S=into
-        if S is None: a=b; continue
+        if S is None: alive.append(b); continue
         ids={id(q) for q in S}; keep=lambda p,yes:[z for s in p['segs'] if (z:=[q for q in s if (id(q) in ids)==yes])]
         src=a if S is out else b
         near=[q for q in (A if S is out else B) if id(q) not in ids and town(q)==town(S[0] if S is out else S[-1])]; apart_=min(((at(S[0])-at(q))%1440 if S is out else (at(q)-at(S[-1]))%1440 for q in near),default=0)      # over 45 minutes at the junction: another train
@@ -262,7 +268,7 @@ def table(P,t,i,far):
                 a,b=(sum(map(len,z['segs'])) for z in (o,p))
                 if b<=a: p['link']='?'
                 elif not o['link']: o['link']='?'; p['back']=o['back']
-        aside(pieces,info)
+        aside(pieces,info,t['title'])
         main=[p for p in pieces if not p['by'] or p['by']==col_by]; first=next((p for p in main if p['days']),None)
         # a piece that goes on where another ended (same number, no bus, clock runs on) is the same train
         done=[]

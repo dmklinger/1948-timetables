@@ -1,0 +1,157 @@
+format: 2
+page: rail_0448
+printed: 438
+kind: timetable, equipment
+company: Erie Railroad
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+a = Stops to leave passengers from Hornell and east.
+d = Stops to discharge passengers
+f = Stops on signal to receive and discharge revenue passengers.
+g = Stops to leave passengers from Cleveland and west, and to take passengers for Pittsburgh.
+i = Stops to receive passengers for Cleveland.
+k = Saturday only.
+t = Stops to receive passengers for Jamestown and east and to leave passengers from Cleveland.
+v = Stops Sunday only to discharge passengers.
+x = Stops to leave passengers from Cleveland, and to receive passengers for Warren and east
+y = Stops Sunday only to receive passengers for Youngstown.
+z = Stops to discharge passengers from points beyond Youngstown.
+♮ = Will not run New Year's Day Memorial Day, Independence Day, Labor Day, Thanksgiving Day or Christmas Day.
+Ψ = Stops to discharge passengers from east of Youngstown and to receive passengers for Cleveland.
+⊡ = Bus service between New Castle and New Castle (Washington Street).
+● = Stops to discharge passengers from Pittsburgh.
+ƴ = Stops Saturday only to leave passengers from Cleveland.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+★ = Indicates Air-Conditioned Cars.
+
+[table 13] Detroit-Toledo-Cleveland-Youngstown-Pittsburgh-Washington-Baltimore
+at: 0.33 0.12 0.97 0.51
+date: 1948-03-14
+clock: Eastern
+cols: 620 686 628 606 626 624 688 | 629 619 605 685 623 679 687
+note 620 = Runs to Sharon. No baggage carried on this train.
+name 624 = The Washingtonian.
+name 623 = The Washingtonian.
+name 606 rows Youngstown to Pittsburgh = The Lake Cities. (printed sideways in the P. & L. E. rows, where 606 has no times)
+name 605 rows North Randall to Jeddoe = The Lake Cities.
+PM PM . . AM . PM | ^ (Eastern time.) | . . . PM . . AM
+§530p *120p . . *800 . *1125p | lve Detroit (N. Y. C.) arr | . . . 800p . . 730
+. . . . . AM . | ^ | . . PM . AM AM .
+640p 305p ♮ . 945 *420 200 | lve Toledo (N. Y. C. {ditto}) arr | ♮ . 258p 615p 115 315 522
+---
+PM PM PM PM PM AM AM | ^ LEAVE] (E. T.) [ARRIVE | AM AM AM PM PM AM AM
+§1000p *600p †530p *500p *100p *800 *420 | 0 Cleveland {+ ♁ rail-auto} | 803 1015 1132 334p 925p 1203 323
+1008p 608p 537p y507p 107p 807 - | 3.3 East 55th Street {+ ♁} | 753 1006 v- 325p 917p d- -
+1013p 613p 542p 512p 111p 813 - | 5.6 East 93d Street {+ ♁} | 747 1000 1118 318p 911p 1149p -
+- - 551p - - - - | 10.7 North Randall {♁} | 739 - - - - - -
+f1028p - 559p - ƴ127p - - | 15.8 Solon {♁} | 731 - - - - - -
+f1033p - 605p - - - - | 20.4 Geauga Lake {♁} | 722 - - - - - -
+f1038p - 610p - ƴ135p - - | 23.6 Aurora {♁} | 717 937 - - - - -
+f1046p - 618p - x142p - - | 30.0 Mantua {+ ♁} | 706 i929 - f250p - - -
+- - f624p - - - - | 34.2 Jeddoe {♁} | f657 - - - - - -
+f1057p - 629p - 151p 850 - | 36.7 Garrettsville-Hiram {+ ♁} | 652 919 a1043 240p 834p ●1114p -
+- - f635p - - - - | 40.3 Mahoning {♁} | f645 - - - - - -
+- - 641p - - - - | 45.3 Phalanx {♁} | 636 908 - - - - -
+- - 651p - - - - | 49.4 Leavittsburg {♁} | 628 - - - - - -
+1118p 705p 700p 605p 212p 911 540 | 52.6 Warren {+ ♁} | 622 859 1025 222p 815p 1056p 218
+1127p 716p 718p t613p 220p 920 g550 | 57.7 Niles {+ ♁} | 607 849 f1015 211p 800p 1047p Ψ209
+f1134p - 724p - - - - | 61.9 Girard {+ ♁} | 558 - - - - - -
+1143p 730p 736p 626p 235p 935 605 | 66.5 Youngstown {+ ♁ rail-auto} | †550 §835 *1004 *157p *745p *1034p *158
+PM PM PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM PM AM
+---
+== P. & L. E. R.R.
+. PM . . PM AM AM | ^ (P. & L. E. R.R.) | . . AM PM PM PM AM
+. 735p . . 240p 940 615 | 66.5 lve Youngstown arr | . . 951 150p 740p 1030p 155
+. 800p . . 306p 1006 645 | 84.2 New Castle | . . 921 118p 706p 959p -
+---
+. 815p . . 321p 1021 721 | arr New Castle (Washington St.) {⊡} lve | . . 906 1255p 651p 944p .
+. PM . . PM AM AM | ^ | . . AM PM PM PM .
+---
+. 823p . . 328p 1028 z707 | 102.2 Beaver Falls (New Brighton) | . . 855 1254p 642p 936p -
+. 829p . . 334p 1035 z713 | 105.6 Beaver | . . 849 1248p 635p 931p -
+. 849p . . 353p 1057 z735 | 120.8 Coraopolis | . . 830 1229p 615p 914p -
+. 905p . . 410p 1115 750 | 131.4 Pittsburgh | . . *815 *1215p *600p *900p *1240
+. PM . . PM AM AM | ^ ARRIVE] [LEAVE | . . AM PM PM PM AM
+---
+== B. & O. R.R.
+. PM . . . AM AM | ^ (B. & O. R.R.) | . . AM . PM . AM
+. 1055p . . . 1140 920 | 131.4 lve Pittsburgh arr | . . 700 . 540p . 1210
+. 1113p . . . 1158 936 | 141.0 Braddock | . . 639 . 522p . -
+. 612 . . . 650p 412p | 425.7 Silver Spring | . . 1154p . 1018 . 544p
+. 630 . . . 710p 430p | 432.8 arr Washington lve | . . 1140p . 1005 . 530p
+. 738 . . . 815p 538p | 469.4 ar Baltimore (Camden Sta.) lv | . . 1030p . 905 . 425p
+. 746 . . . . 546p | 470.9 Baltimore (Mt. Royal Sta.) | . . *1022p . *900 . *418p
+. AM . . . PM PM | ^ ARRIVE] [LEAVE | . . PM . AM . PM
+
+[table 15] Meadville-Oil City
+at: 0.11 0.20 0.33 0.34
+note #1 = Freight Service only.
+cols: -
+. | 0 Meadville
+. | 6.0 Shaws
+. | 10.8 Cochranton
+. | 14.8 Carlton
+. | 24.0 Sugar Creek
+. | 27.8 Franklin
+. | 33.0 Reno
+. | 36.2 Oil City
+
+[table 16] Corning-Blossburg-Morris Run
+at: 0.11 0.35 0.33 0.50
+note #1 = Freight Service only.
+cols: -
+. | 0 Corning
+. | 13.5 Lawrenceville
+. | 20.7 Tioga
+. | 29.4 Mansfield
+. | 31.3 Canoe Camp
+. | 34.3 Covington
+. | 39.0 Blossburg
+. | 42.6 Morris Run
+
+[equipment] No. 606, Daily (Eastbound)
+★Sleeping Car | Cleveland to New York | 6 Roomette, 6 Section, 4 Double Bedroom
+★Coach | Cleveland to New York
+[equipment] No. 624, The Washingtonian, Daily (Eastbound)
+★B. & O. Parlor-Diner | Cleveland to Baltimore
+★Individual Reclining Seat Coaches | Cleveland to Washington and Baltimore
+[equipment] No. 626, Daily (Eastbound)
+★Erie Parlor-Buffet Car | Cleveland to Pittsburgh
+★Coach | Cleveland to Pittsburgh
+[equipment] No. 686, Daily (Eastbound)
+★Sleeping Car for Parlor Car Service | Detroit to Pittsburgh, via Cleveland
+★Coaches | Detroit to Pittsburgh, via Cleveland
+★Dining Car | Cleveland to Pittsburgh
+★Coach | Chicago to Pittsburgh, via Erie R.R. train No. 6, Youngstown and P. & L. E. R.R.
+★Coaches | Pittsburgh to Washington
+[equipment] No. 688, Daily (Eastbound)
+★Sleeping Car | Chicago to Pittsburgh | 12 Section and 2 Double Bedrooms
+★Sleeping Car | Detroit to Pittsburgh | 10 Section, 3 Double Bedroom
+Through Coaches | ★Chicago and ★Detroit to Pittsburgh, via Cleveland
+★Parlor Car, ★Dining Car and ★Coaches | Pittsburgh to Washington and Baltimore
+[equipment] No. 605, Daily (Westbound)
+★Sleeping Car | New York to Cleveland | 6 Roomette, 6 Section, 4 Double Bedroom
+★Erie Parlor-Buffet Car | Pittsburgh to Cleveland
+★Coach | New York to Cleveland
+★Coach | Pittsburgh to Cleveland
+★Coach | Pittsburgh to Chicago, via Youngstown and Erie R.R. train No. 5
+[equipment] No. 623, The Washingtonian, Daily (Westbound)
+★B. & O. Parlor-Diner | Baltimore to Cleveland
+★Individual Reclining Seat Coaches | Baltimore and Washington to Cleveland
+[equipment] No. 679, Daily (Westbound)
+★Sleeping Car | Pittsburgh to Chicago | 12 Section and 2 Double Bedrooms
+★Through Coaches | Pittsburgh to Chicago, via Cleveland
+[equipment] No. 685, Daily (Westbound)
+★Sleeping Car for Parlor Car Service | Pittsburgh to Detroit, via Cleveland
+★Coaches | Pittsburgh to Detroit, via Cleveland
+★Dining Car | Pittsburgh to Cleveland
+[equipment] No. 687, Daily (Westbound)
+★Sleeping Car | Pittsburgh to Detroit | 10 Section, 3 Double Bedrooms
+★Through Coaches | Pittsburgh to Detroit, via Cleveland
+★Coaches only | Washington to Pittsburgh
