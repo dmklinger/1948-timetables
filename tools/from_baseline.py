@@ -7,6 +7,7 @@ They were read by eye, so nothing that repairs a scan is let near them: no junk 
 SINGLES keeps count of these, so that nothing goes unseen."""
 import json,re
 from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 import clocks; from printed_names import taken
 R=Path(__file__).resolve().parent.parent; IN=R/'data/parsed'
@@ -30,12 +31,25 @@ def one(x,trips):
         if again or any(lo<l<hi for l in lines) or (m(b)-m(a))%1440>900: out.append(list(g)); continue
         off=a.get('day_offset',0)+(m(b)<m(a)); g=[dict(c,**({'day_offset':c.get('day_offset',0)+off} if off else {})) for c in g]; out[-1]+=g
     return out
+@lru_cache(None)
+def local_roads():
+    """the railroads that have a local freight which stops on signal"""
+    return {x.get('operator',t.get('operator')) for f in IN.glob('rail_*.json') for t in json.loads(f.read_text(encoding='utf8'))['tables'] for x in t['trips'] for C in [[c for s in x['segments'] for c in s]] if any(c.get('kind')=='local freight' for c in C) and (x.get('flag_stops_untimed') or any(c.get('stop_type')=='flag' for c in C))}
+def ridden(tables):
+    """freight trains that take passengers. The Guide keeps two things apart: 'Freight Service only', mostly without times, and local freights with their times among the passenger trains, which stop on signal ('f') at small stations. A stop on signal is for somebody who wants to board or alight: where a railroad has local freights with one, its local freights carry passengers; so does any other freight train that has one itself. They are shown as what they are for a traveller, mixed trains; data/parsed keeps the word"""
+    X=[(x,[c for s in x['segments'] for c in s],t) for t in tables for x in t['trips']]; flag=lambda C:any(c.get('stop_type')=='flag' for c in C); word=lambda C:next((c['kind'] for c in C if 'freight' in str(c.get('kind'))),None); no=lambda t:re.search(r'(?i)freight (service|schedules?)\b',t['title'] or '')
+    for x,C,t in X:
+        if (w:=word(C)) and not no(t) and (x.get('operator',t.get('operator')) in local_roads() if w=='local freight' else flag(C) or x.get('flag_stops_untimed')):
+            for c in C:
+                if c.get('kind')==w: c['kind']='mixed'
+            yield x
 def freight(x):
     """a train that takes no passengers: it stays in data/parsed, and the site, which is for travellers, does not show it. A mixed train is none"""
-    C=[c for s in x['segments'] for c in s]; return bool(C) and all(c.get('kind')=='freight' for c in C)      # not by a note 'Freight Service only', which often holds for the end of the line alone (Summit Park to Thiells)
+    C=[c for s in x['segments'] for c in s]; return bool(C) and all('freight' in str(c.get('kind')) for c in C)      # not by a note 'Freight Service only', which often holds for the end of the line alone (Summit Park to Thiells)
 def load(n,P=None):
     d=json.loads((IN/f'{n}.json').read_text(encoding='utf8')); st=Counter()
     F={x['operator'] for t in d['tables'] for x in t['trips'] if x.get('operator')}; full={f:max((g for g in F if g.startswith(f)),key=len) for f in F}      # 'Reading Transportation' and 'Reading Transportation Co.' on one page
+    st['freight trains that take passengers']=len(list(ridden(d['tables'])))
     for t in d['tables']:
         out=[]; new={}
         for i,x in enumerate(t['trips']):

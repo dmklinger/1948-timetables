@@ -75,7 +75,7 @@ def meaning(text):
     if re.search(r'\b(motor ?coach(?:es)?|bus(?:es)?|motor stage|greyhound|trailways|transit)\b',l) and not re.search(r'no (bus|motor)|buses? leave|coaches leave|from bus|change buses|express buses|time shown|(?<!york \(times square )bus (term|depot|stat)',l): o['by']='bus'
     if re.search(r'\bmixed\b',l): o['kind']='mixed'
     elif re.search(r'\b(motor (?:car|train)|rail ?(?:motor|car)|gas.?electric|rail diesel)\b',l): o['kind']='motor'
-    elif re.search(r'\bfreight\b',l): o['kind']='freight'
+    elif re.search(r'\bfreight\b',l) and not o.get('by'): o['kind']='local freight' if re.search(r'\bloc(al|\.) (freight|fht)',l) else 'freight'      # not of a bus whose 'checked baggage is handled by local freight train' (Tyler, p. 754)
     for k in('streamline','diesel','electric'):
         if re.search(rf'\b{k}',l) and 'kind' not in o: o.setdefault('traction',[]).append(k.replace('streamline','streamliner'))
     if m:=re.search(r'\b[Cc]hange (?:cars |trains )?at ([A-Z][\w.\' ]+?)(?=[,;.(]| and | to |$)',t): o['change']=m[1].strip()
