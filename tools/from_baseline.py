@@ -25,6 +25,7 @@ def load(n,P=None):
         out=[]; new={}
         for i,x in enumerate(t['trips']):
             if freight(x): st['freight']+=1; continue
+            if x.get('mode')=='air': st['air']+=1; continue      # 'Havana (Pan-Am. Airways) 2:00 PM' in the column of a train: it stays in data/parsed, and comes with the timetables of the air (Step 2)
             x=dict(x); calls=[c for s in x['segments'] for c in s]; w=x.get('meets',x.get('branch')); host=new.get(w) if type(w) is int and w!=i else None
             for c in calls:
                 if P:
@@ -35,6 +36,7 @@ def load(n,P=None):
                     c['stop']=part['town'] or full_
                     if part.get('station'): c['housed']=f"{part['town']} ({part['station']})"
                 if x.get('mode') in('bus','ferry') and not c.get('by'): c['by']=x['mode']
+                if x.get('mode')=='ship': c['by']='ferry'      # the site has one word for what goes on water, till the ships get their own (Step 2)
             x['_i']=i; x['_host']=w if type(w) is int and w!=i else None; new[i]=x; out.append(x)
         keep=[]
         for x in out:
@@ -45,6 +47,6 @@ def load(n,P=None):
         for j,x in enumerate(keep):
             if x.pop('_more',0): x['segments']=sorted(x['segments'],key=lambda s:s[0]['line'],reverse=x['direction']=='up')
             x['column']=j; x.pop('_i',0); x.pop('_host',0)
-            if x.get('operator') and x.get('mode')=='bus': x['line']=full[x['operator']]
+            if x.get('operator') and x.get('mode') in('bus','ship'): x['line']=full[x['operator']]
         t['trips']=keep; t['baseline']=True
     d['st']=st; return d
