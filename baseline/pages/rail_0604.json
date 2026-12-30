@@ -1,0 +1,84 @@
+{"schema":1,"page":"rail_0604","scan":"work/pages/rail_0604.jpeg","book":"Official Guide of the Railways, April 1948","head":[
+{"line":1,"key":"format","text":"2"},
+{"line":2,"key":"page","text":"rail_0604"},
+{"line":3,"key":"printed","text":"594"},
+{"line":4,"key":"kind","text":"timetable, ship"},
+{"line":5,"key":"company","text":"The Peninsular & Occidental Steamship Co.; Cape Fear Railways, Inc.; Columbia, Newberry & Laurens Railroad; Rockingham Railroad; Mississippi & Alabama Railroad"},
+{"line":6,"key":"text","text":"The shortest, most dependable and most popular route between the United States and Cuba for more than 40 years. United States fast mail routes for Cuba and the West Indies via Miami, Fla."}],"signs":[
+{"line":61,"sign":"*","text":"Daily"},
+{"line":62,"sign":"†","text":"daily, except Sunday."},
+{"line":63,"sign":"f","text":"stops on signal."},
+{"line":64,"sign":"+","text":"Coupon stations."},
+{"line":65,"sign":"♁","text":"Telegraph stations."}],"tables":[
+{"line":12,"type":"table","id":"PO1","layout":"columns","title":"Miami-Havana, S.S. \"Florida\", spring and summer schedules, Miami to Havana","head":[
+{"line":13,"key":"at","text":"0.54 0.51 0.96 0.62"},
+{"line":14,"key":"date","text":"1948-04-05"},
+{"line":15,"key":"clock","text":"Eastern"},
+{"line":16,"key":"company","text":"The Peninsular & Occidental Steamship Co."}],"signs":[],"columns":[{"head":"-","side":"left","days":"Monday"},{"head":"-","side":"left","days":"Friday"}],"about":[
+{"line":19,"what":"kind","columns":["#1","#2"],"text":"ship"},
+{"line":20,"what":"name","columns":["#1","#2"],"text":"S.S. \"Florida\""}],"rows":[
+{"line":21,"type":"stop","stop":{"at":"lv","name":"Miami"},"middle":"lv Miami","bars":1,"cells":[{"c":0,"raw":"600p","t":"time","h":6,"m":0,"pm":true,"min":1080},{"c":1,"raw":"600p","t":"time","h":6,"m":0,"pm":true,"min":1080}]},
+{"line":22,"type":"stop","stop":{"at":"ar","name":"Havana","marks":["Tuesday,","Saturday"]},"middle":"ar Havana {Tuesday, Saturday}","bars":1,"cells":[{"c":0,"raw":"800","t":"time","h":8,"m":0,"pm":false,"min":480},{"c":1,"raw":"800","t":"time","h":8,"m":0,"pm":false,"min":480}]}],"sides":1,"cols_line":17,"days_line":18,"days_bar":0,"uses":{"Saturday":null,"Tuesday,":null}},
+{"line":24,"type":"table","id":"PO2","layout":"columns","title":"Miami-Havana, S.S. \"Florida\", spring and summer schedules, Havana to Miami","head":[
+{"line":25,"key":"at","text":"0.54 0.59 0.96 0.63"},
+{"line":26,"key":"date","text":"1948-04-05"},
+{"line":27,"key":"clock","text":"Eastern"},
+{"line":28,"key":"company","text":"The Peninsular & Occidental Steamship Co."}],"signs":[],"columns":[{"head":"-","side":"left","days":"Thursday"},{"head":"-","side":"left","days":"Sunday"}],"about":[
+{"line":31,"what":"kind","columns":["#1","#2"],"text":"ship"},
+{"line":32,"what":"name","columns":["#1","#2"],"text":"S.S. \"Florida\""}],"rows":[
+{"line":33,"type":"stop","stop":{"at":"lv","name":"Havana"},"middle":"lv Havana","bars":1,"cells":[{"c":0,"raw":"600p","t":"time","h":6,"m":0,"pm":true,"min":1080},{"c":1,"raw":"600p","t":"time","h":6,"m":0,"pm":true,"min":1080}]},
+{"line":34,"type":"stop","stop":{"at":"ar","name":"Miami","marks":["Friday,","Monday"]},"middle":"ar Miami {Friday, Monday}","bars":1,"cells":[{"c":0,"raw":"830","t":"time","h":8,"m":30,"pm":false,"min":510},{"c":1,"raw":"830","t":"time","h":8,"m":30,"pm":false,"min":510}]}],"sides":1,"cols_line":29,"days_line":30,"days_bar":0,"uses":{"Friday,":null,"Monday":null}},
+{"line":38,"type":"table","id":"CF1","layout":"columns","title":"Fort Bragg-Fort Junction","head":[
+{"line":39,"key":"at","text":"0.12 0.68 0.53 0.74"},
+{"line":40,"key":"date","text":"1948-03"},
+{"line":41,"key":"clock","text":"Eastern"},
+{"line":42,"key":"company","text":"Cape Fear Railways, Inc."}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"right"}],"about":[
+{"line":44,"what":"note","columns":["#1","#2"],"text":"Special train service all hours."}],"rows":[
+{"line":45,"type":"stop","stop":{"miles":"0","at":"lv","name":"Fort Bragg, N.C.","at_right":"ar"},"middle":"0 lv Fort Bragg, N.C. ar","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":46,"type":"stop","stop":{"miles":"2","at":"ar","name":"Fort Junction¹","at_right":"lv"},"middle":"2 ar Fort Junction¹ lv","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]}],"sides":2,"cols_line":43,"uses":{}},
+{"line":48,"type":"table","id":"CF2","layout":"columns","title":"Fort Bragg-Skibo","head":[
+{"line":49,"key":"at","text":"0.12 0.75 0.53 0.81"},
+{"line":50,"key":"date","text":"1948-03"},
+{"line":51,"key":"clock","text":"Eastern"},
+{"line":52,"key":"company","text":"Cape Fear Railways, Inc."}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"right"}],"about":[
+{"line":54,"what":"note","columns":["#1","#2"],"text":"Special train service all hours."}],"rows":[
+{"line":55,"type":"stop","stop":{"miles":"0","at":"lv","name":"Fort Bragg, N.C.","at_right":"ar"},"middle":"0 lv Fort Bragg, N.C. ar","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":56,"type":"stop","stop":{"miles":"9","at":"ar","name":"Skibo²","at_right":"lv"},"middle":"9 ar Skibo² lv","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]}],"sides":2,"cols_line":53,"uses":{}},
+{"line":67,"type":"table","id":"CNL","layout":"columns","title":"Columbia, Newberry & Laurens Railroad","head":[
+{"line":68,"key":"at","text":"0.54 0.78 0.96 0.90"},
+{"line":69,"key":"date","text":"1948-03"},
+{"line":70,"key":"clock","text":"Eastern"},
+{"line":71,"key":"company","text":"Columbia, Newberry & Laurens Railroad"}],"signs":[],"columns":[{"head":"12","side":"left"},{"head":"13","side":"right"}],"about":[
+{"line":73,"what":"kind","columns":["12","13"],"text":"mixed"}],"rows":[
+{"line":74,"type":"text","text":"STANDARD--Eastern time."},
+{"line":75,"type":"stop","stop":{"miles":"0","at":"lv","name":"Columbia¹ {+ ♁}","at_right":"ar"},"middle":"0 lv Columbia¹ {+ ♁} ar","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":76,"type":"stop","stop":{"miles":"1.6","name":"Gervais Street","marks":["♁"]},"middle":"1.6 Gervais Street {♁}","bars":2,"cells":[{"c":0,"raw":"*1030","t":"time","h":10,"m":30,"pm":false,"min":630,"signs":["*"]},{"c":1,"raw":"715p","t":"time","h":7,"m":15,"pm":true,"min":1155}]},
+{"line":77,"type":"stop","stop":{"miles":"10.6","name":"Irmo"},"middle":"10.6 Irmo","bars":2,"cells":[{"c":0,"raw":"1100","t":"time","h":11,"m":0,"pm":false,"min":660},{"c":1,"raw":"650p","t":"time","h":6,"m":50,"pm":true,"min":1130}]},
+{"line":78,"type":"stop","stop":{"miles":"18.1","name":"White Rock"},"middle":"18.1 White Rock","bars":2,"cells":[{"c":0,"raw":"f1115","t":"time","h":11,"m":15,"pm":false,"min":675,"signs":["f"]},{"c":1,"raw":"f633p","t":"time","h":6,"m":33,"pm":true,"min":1113,"signs":["f"]}]},
+{"line":79,"type":"stop","stop":{"miles":"23.0","name":"Chapin","marks":["♁"]},"middle":"23.0 Chapin {♁}","bars":2,"cells":[{"c":0,"raw":"1132","t":"time","h":11,"m":32,"pm":false,"min":692},{"c":1,"raw":"625p","t":"time","h":6,"m":25,"pm":true,"min":1105}]},
+{"line":80,"type":"stop","stop":{"miles":"28.5","name":"Little Mountain","marks":["♁"]},"middle":"28.5 Little Mountain {♁}","bars":2,"cells":[{"c":0,"raw":"1148","t":"time","h":11,"m":48,"pm":false,"min":708},{"c":1,"raw":"614p","t":"time","h":6,"m":14,"pm":true,"min":1094}]},
+{"line":81,"type":"stop","stop":{"miles":"35.9","name":"Prosperity⁴","marks":["+","♁"]},"middle":"35.9 Prosperity⁴ {+ ♁}","bars":2,"cells":[{"c":0,"raw":"1210p","t":"time","h":12,"m":10,"pm":true,"min":730},{"c":1,"raw":"555p","t":"time","h":5,"m":55,"pm":true,"min":1075}]},
+{"line":82,"type":"stop","stop":{"miles":"43.1","name":"Newberry⁴","marks":["+","♁"]},"middle":"43.1 Newberry⁴ {+ ♁}","bars":2,"cells":[{"c":0,"raw":"1237p","t":"time","h":12,"m":37,"pm":true,"min":757},{"c":1,"raw":"535p","t":"time","h":5,"m":35,"pm":true,"min":1055}]},
+{"line":83,"type":"stop","stop":{"miles":"59.6","name":"Goldville","marks":["♁"]},"middle":"59.6 Goldville {♁}","bars":2,"cells":[{"c":0,"raw":"117p","t":"time","h":1,"m":17,"pm":true,"min":797},{"c":1,"raw":"442p","t":"time","h":4,"m":42,"pm":true,"min":1002}]},
+{"line":84,"type":"stop","stop":{"miles":"65.5","name":"Clinton²","marks":["+","♁"]},"middle":"65.5 Clinton² {+ ♁}","bars":2,"cells":[{"c":0,"raw":"144p","t":"time","h":1,"m":44,"pm":true,"min":824},{"c":1,"raw":"423p","t":"time","h":4,"m":23,"pm":true,"min":983}]},
+{"line":85,"type":"stop","stop":{"miles":"75.0","at":"ar","name":"Laurens³ {+ ♁}","at_right":"lv"},"middle":"75.0 ar Laurens³ {+ ♁} lv","bars":2,"cells":[{"c":0,"raw":"210p","t":"time","h":2,"m":10,"pm":true,"min":850},{"c":1,"raw":"*345p","t":"time","h":3,"m":45,"pm":true,"min":945,"signs":["*"]}]}],"sides":2,"cols_line":72,"uses":{"*":"Daily","+":"Coupon stations.","f":"stops on signal.","♁":"Telegraph stations."}},
+{"line":93,"type":"table","id":"said","layout":"columns","title":"Vinegar Bend-Leakesville","head":[
+{"line":94,"key":"from","text":"note"},
+{"line":95,"key":"clock","text":"Central"},
+{"line":96,"key":"company","text":"Mississippi & Alabama Railroad"}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"left"}],"about":[],"rows":[
+{"line":98,"type":"stop","stop":{"at":"lv","name":"Vinegar Bend¹"},"middle":"lv Vinegar Bend¹","bars":1,"cells":[{"c":0,"raw":"*905","t":"time","h":9,"m":5,"pm":false,"min":545,"signs":["*"]},{"c":1,"raw":"†445p","t":"time","h":4,"m":45,"pm":true,"min":1005,"signs":["†"]}]},
+{"line":99,"type":"stop","stop":{"miles":"17","at":"ar","name":"Leakesville"},"middle":"17 ar Leakesville","bars":1,"cells":[{"c":0,"raw":"1015","t":"time","h":10,"m":15,"pm":false,"min":615},{"c":1,"raw":"555p","t":"time","h":5,"m":55,"pm":true,"min":1075}]}],"sides":1,"cols_line":97,"uses":{"*":"Daily","†":"daily, except Sunday."}},
+{"line":101,"type":"table","id":"said","layout":"columns","title":"Leakesville-Vinegar Bend","head":[
+{"line":102,"key":"from","text":"note"},
+{"line":103,"key":"clock","text":"Central"},
+{"line":104,"key":"company","text":"Mississippi & Alabama Railroad"}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"left"}],"about":[],"rows":[
+{"line":106,"type":"stop","stop":{"at":"lv","name":"Leakesville"},"middle":"lv Leakesville","bars":1,"cells":[{"c":0,"raw":"*730","t":"time","h":7,"m":30,"pm":false,"min":450,"signs":["*"]},{"c":1,"raw":"†315p","t":"time","h":3,"m":15,"pm":true,"min":915,"signs":["†"]}]},
+{"line":107,"type":"stop","stop":{"at":"ar","name":"Vinegar Bend"},"middle":"ar Vinegar Bend","bars":1,"cells":[{"c":0,"raw":"840","t":"time","h":8,"m":40,"pm":false,"min":520},{"c":1,"raw":"425p","t":"time","h":4,"m":25,"pm":true,"min":985}]}],"sides":1,"cols_line":105,"uses":{"*":"Daily","†":"daily, except Sunday."}}],"notes":[
+{"line":10,"text":["P. & O. General offices: 601 Florida Nat'l Bank Bldg (P. O. Box 479), Jacksonville 1, Fla. Havana, Cuba: Espigon del Arsenal. Miami 8, Fla.: Municipal Pier No. 2."],"table":-1},
+{"line":36,"text":["All schedules subject to change, cancellation, or individual postponement without notice. Eastern Standard time."],"table":1},
+{"line":58,"text":["Cape Fear Railways: General Offices--Fort Bragg, N.C. STANDARD--Eastern time. Connections.--¹ With Atlantic Coast Line R.R. ² With Aberdeen & Rockfish R.R. (Seaboard at Aberdeen, or Norfolk Southern at Aberdeen or Fayetteville, N.C.)"],"table":3},
+{"line":87,"text":["Columbia, Newberry & Laurens: in the row of Columbia the word \"Mixed.\" stands in the columns of Nos. 12 and 13 in place of a time. Gervais Street is printed in italics."],"table":4},
+{"line":88,"text":["Connections (Columbia, Newberry & Laurens).--¹ With railroads diverging. ² With S. A. L. R.R. ³ With Charles. & West. Car. Ry. ⁴ With So. Ry."],"table":4},
+{"line":90,"text":["ROCKINGHAM RAILROAD. (Atlantic Coast Line Railroad Lines.) Rockingham to Gibson¹ (19 miles) and Bennettsville² (31 miles). Freight service only. October, 1947. Connection.--¹ With A. C. L. R.R. and Seaboard Air Line R.R. ² With A. C. L. R.R."],"table":4},
+{"line":91,"text":["MISSISSIPPI & ALABAMA RAILROAD. Trains leave Vinegar Bend¹, Ala., *9 05 a.m., †4 45 p.m., arrive Leakesville, Miss. (17 miles), 10 15 a.m., 5 55 p.m. Returning, leave Leakesville *7 30 a.m., †3 15 p.m., arrive Vinegar Bend 8 40 a.m., 4 25 p.m. * Daily; † daily, except Sunday. March, 1948. Central time. Connection.--¹ With Gulf, Mobile & Ohio R.R."],"table":4}],"equipment":[],"fares":[],"skipped":[
+{"line":8,"text":["map of the Peninsular and Occidental S.S. Co. and connections (names connecting steamship lines and Florida Motor Lines via Overseas Highway to Miami); officers and traffic representatives of the companies"]}],"format":2,"signs_at":[60]}
