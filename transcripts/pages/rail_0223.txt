@@ -1,0 +1,122 @@
+format: 2
+page: rail_0223
+printed: 213
+kind: timetable
+company: New York Central System
+text: The Water Level Route - You Can Sleep
+
+[signs]
+* = Daily
+† = Daily, except Sunday
+‡ = Daily, except Saturday
+¶ = Daily, except Monday
+§ = Sunday only
+f = Stops on signal to receive or discharge passengers
+i = Stops to discharge passengers only
+k = Saturday only
+s = Stops Sunday only
+z = Stops Saturday only
+■ = Daily, except Saturday and Sunday
+⊡ = Baggage cannot be handled and should, therefore, be forwarded to most convenient station, north or south
+◆ = Does not carry baggage
+◗ (half moon) = No baggage service on Sunday
++ = Coupon stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] For additional service Peekskill and New York, see Table 7.
+
+[table 85] Local trains between Peekskill and New York
+at: 0.09 0.16 0.93 0.42
+date: 1948-02-22
+clock: Eastern Standard
+reads: down
+cols: | 248 202 204 100 200 272 210 106 206 274 278 208 276 194 214 280 174 104 220 282 154 216 218 224 162
+| ^ | . . . ◆ ◆ . . ◆ . . . . . ◆ . . ◆ . . . . . . . .
+| ^ | . . . AM AM . . AM . . . . . AM . . AM AM . . AM . . . PM
+| Peekskill | . . . †623 †645 . . †707 . . . . . †759 . . *830 †828 . . †1004 . . . *1244p
+| Montrose | . . . 628 650 . . 713 . . . . . - . . s834 833 . . 1009 . . . 1250p
+| Crugers | . . . 633 655 . . 718 . . . . . - . . - 838 . . - . . . -
+| Oscawana | . . . 636 658 . . 721 . . . . . - . . s839 841 . . - . . . 1257p
+| ^ | ◆ ◆ . . . . ◆ . ◆ . . ◆ . . ◆ . . . . . . ◆ . ◆ .
+| ^ | AM AM AM . . . AM . AM . . AM . . AM . . . AM . . AM AM PM .
+| Croton-on-Hudson | *1237 †541 †617 641 703 . †710 726 †735 . . †740 . - †806 . - 846 †947 . - †1030 *1133 †1212p -
+| Harmon | 1242 545 623 649 711 . 715 734 740 . . 746 . 815 811 . 849 853 951 . 1024 1033 1136 1215p 111p
+| Ossining | 1246 549 627 653 716 . 720 - 745 . . 750 . 819 815 . 853 858 956 . - 1037 1140 1219p 117p
+| Scarborough | 1249 - 630 656 720 . 724 - 749 . . 753 . 822 - . - 902 959 . - 1041 1143 1223p -
+| Philipse Manor {⊡} | 1253 556 634 700 724 . 728 - 753 . . 757 . - 822 . - 906 1003 . - 1046 1147 1228p -
+| Tarrytown | 1256 559 637 703 727 . 731 - 757 . . 800 . 830 825 . 901 909 1006 . - 1049 1150 1232p 128p
+| Irvington | 101 604 642 708 - . 736 749 - . . 806 . - 829 . - 913 1011 . - 1054 1155 1237p -
+| Ardsley-on-Hudson | 103 - 644 711 - . 739 752 - . . 809 . - 831 . - 915 1013 . - 1056 1157 1239p -
+| Dobb's Ferry | 106 609 646 713 - . 741 755 - . . 812 . - 833 . - 918 1016 . - 1059 1159 1241p -
+| Hastings-on-Hudson | 109 612 649 716 - . 744 758 - . . 815 . - 836 . - 921 1020 . - 1101 1202p 1243p -
+| Greystone | - 615 652 719 - . 747 - - . . 818 . - 838 . - 923 1022 . - 1103 1204p 1245p -
+| ^ | . . . . . ◆ . . . ◆ ◆ . ◆ . . ◆ . . . ◆ . . . . .
+| ^ | . . . . . AM . . . AM AM . AM . . AM . . . AM . . . . .
+| Glenwood {⊡} | 114 618 655 722 - †741 750 - - †754 ■809 821 †830 - 841 †909 - 926 1024 †1030 - 1106 1206p 1248p -
+| Yonkers | 119 620 658 725 740 744 - 805 809 757 812 824 832 - 845 911 917 930 1028 1034 1051 1110 1210p 1252p 145p
+| Ludlow | 122 623 700 728 - 747 755 - - 800 814 - 834 - 848 913 - 933 - 1036 - 1113 1213p 1254p -
+| Mt. St. Vincent {⊡} | - - 701 - - 749 - - - 802 - - 835 - - 915 - - - - - 1115 1214p 1256p -
+| Riverdale | - - 702 - - 751 - - - - 817 - 836 - - 916 - - - 1039 - 1117 1216p 1258p -
+| Spuyten Duyvil | 128 - 705 - - 754 - - - 807 - - 840 - - 920 - - - 1042 - 1120 1219p 101p -
+| Marble Hill | 130 629 708 736 - 757 - - - 812 823 - 843 - 857 922 - - - 1044 - 1123 1222p 103p -
+| University Heights | 132 631 710 - - 800 - - - 815 827 z834 845 - - 924 - - - 1047 - 1125 1224p 105p -
+| Morris Heights | 134 633 712 740 - 802 - - - 817 - - 847 - 900 926 - - - 1049 - 1127 1226p 107p -
+| High Bridge | 137 635 715 742 755 806 - - - 822 - - 853 - 903 930 - 943 - 1053 - 1129 1228p 110p -
+| The Bronx (138th St.) {New York} | 142 640 i720 747 - 811 - - - - - - 857 - - 935 933 948 - - - 1134 - i115p i205p
+| 125th Street {New York} | 144 643 722 749 i803 813 i815 i824 i826 i829 i837 z842 859 i902 i910 937 i935 i950 1046 1100 i1111 1136 1235p i117p i207p
+| Gd. Cent. Term. {New York} | 156 654 733 800 814 824 826 835 837 840 848 853 910 913 921 948 948 1001 1058 1112 1123 1147 1246p 128p 218p
+| ^ ARRIVE New York | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM
+
+[table 85] Local trains between Peekskill and New York (continued, lower block)
+at: 0.09 0.42 0.93 0.69
+date: 1948-02-22
+clock: Eastern Standard
+reads: down
+cols: | 222 226 228 112 232 156 234 230 236 160 116 238 152 246 118 100 708 710 720 244
+| ^ | . . . . . . . ◆ . ◗ . . . . ◆ . . . . ◆
+| ^ | . PM . PM . PM . . . . . . PM . . AM . . . .
+| Peekskill | . *132p . †256p . *423p . *508p . *625p . . †844p . *1021p §623 . . . §928p
+| Montrose | . 137p . 301p . 429p . 513p . 631p . . 849p . 1026p 628 . . . 933p
+| Crugers | . 142p . 306p . 434p . 518p . 635p . . 853p . 1031p 633 . . . 938p
+| Oscawana | . 145p . 309p . 438p . 522p . 639p . . 856p . 1034p 636 . . . 942p
+| ^ | . . ◆ . ◆ . ◆ . ◆ . ◆ . . ◆ . . . ◆ . .
+| ^ | PM . PM . PM . PM . PM . PM PM . PM . . AM AM PM .
+| Croton-on-Hudson | †112p 151p *248p 314p *417p 442p †505p 526p *608p 644p *721p †800p - †951p 1039p 641 §847 §932 §859p 947p
+| Harmon | 116p 158p 251p 320p 422p 450p 509p 533p 611p 651p 725p 803p 906p 954p 1044p 649 851 935 903p 955p
+| Ossining | 122p 202p 255p 324p 426p 454p 513p 537p 615p 656p 729p 807p 910p 958p 1050p 653 856 940 907p 959p
+| Scarborough | 126p 206p 258p 328p 430p - 516p 540p 618p - 732p 810p - 1001p 1054p 656 859 944 910p 1002p
+| Philipse Manor {⊡} | 130p 210p 302p 332p 434p - 520p 544p 622p - 736p 814p - 1005p 1058p 700 903 948 914p 1006p
+| Tarrytown | 134p 214p 305p 337p 438p 502p 524p 547p 625p 705p 739p 817p 919p 1008p 1101p 703 906 951 917p 1009p
+| Irvington | 138p 218p 309p 342p 442p - 528p 551p 630p - 744p 822p 924p 1013p 1106p 708 910 956 923p 1014p
+| Ardsley-on-Hudson | 140p 220p 311p 344p 445p - 531p 553p 632p - 746p 824p 926p 1015p 1108p 711 912 958 925p 1016p
+| Dobb's Ferry | 142p 222p 314p 347p 448p - 534p 555p 635p - 748p 827p 929p 1018p 1111p 713 914 1001 928p 1019p
+| Hastings-on-Hudson | 144p 224p 316p 350p 450p - 536p 557p 638p - 750p 829p 932p 1020p 1114p 716 917 1004 931p 1022p
+| Greystone | 146p 226p 318p 353p 453p - 538p 559p 640p - 752p 831p - 1023p 1117p 719 920 1006 933p 1025p
+| Glenwood {⊡} | 149p 229p 321p 355p 456p - 541p 601p 643p - 754p 834p 938p 1026p 1120p 722 923 1008 936p 1028p
+| Yonkers | 153p 234p 326p 400p 501p 516p 545p 605p 646p 730p 800p 837p 942p 1029p 1123p 725 927 1012 939p 1031p
+| Ludlow | 155p 236p 328p 402p 503p - 547p 608p 648p - 802p 839p - 1031p 1125p 728 930 1014 941p 1033p
+| Mt. St. Vincent {⊡} | 157p 238p 329p 403p 505p - 548p 610p - - 804p 840p - 1033p 1127p 729 932 - - -
+| Riverdale | 159p 240p s331p 405p 507p - 550p 612p - - 806p 841p - 1035p 1129p 730 934 1017 943p 1036p
+| Spuyten Duyvil | 203p 243p s334p 409p 510p - 553p 615p - - 809p 844p - 1038p 1132p 733 937 1020 946p 1039p
+| Marble Hill | 205p 245p 336p 412p 513p - 556p 618p 655p - 812p 847p 954p 1040p 1134p 736 940 1022 949p 1041p
+| University Heights | 207p 247p 338p 414p 515p - 558p 620p 657p - 814p 849p - 1042p 1136p 738 942 1024 951p 1043p
+| Morris Heights | 209p 249p s340p 416p 517p - 600p 622p 659p - 816p 851p - 1044p 1138p 740 944 1026 953p 1045p
+| High Bridge | 212p 252p 342p 419p 520p - 604p 625p 702p - 822p 855p - 1047p 1140p 742 946 1030 957p 1049p
+| The Bronx {New York, Arr.} | i217p 257p 347p 424p i527p - 610p 632p 709p i754p 828p 900p - 1052p 1145p 747 - - 1002p 1055p
+| 125th Street {New York, Arr.} | i219p 259p 349p 426p i529p i538p 612p 634p 711p i757p 830p 903p i1006p 1054p 1147p 749 953 1037 1004p 1057p
+| Grand Cent. Term. {New York, Arr.} | 231p 311p 400p 437p 540p 550p 623p 645p 722p 808p 842p 915p 1020p 1105p 1159p 800 1004 1049 1016p 1108p
+| ^ ARRIVE New York | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM PM PM
+
+[table 86] Albany and Troy
+at: 0.09 0.71 0.93 0.83
+date: 1948-02-29
+clock: Eastern
+cols: 711 705 | 700 722 724 706 766
+AM AM | ^ LEAVE] (Eastern time.) [ARRIVE | AM PM PM PM PM
+*1120 †645 | 0 Albany {+ rail-auto} | 743 1205p 220p 620p 910p
+- 650 | .6 Rensselaer | - - - 615p -
+- 657 | 5.3 Iron Works | - - - 603p -
+z1132 700 | 6.3 Madison Street | - - - 600p -
+z1135 702 | 6.6 Adams Street | - - - 558p -
+1140 706 | 7.3 Troy {+ rail-auto} | †725 *1140 *200p *555p *850p
+AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM

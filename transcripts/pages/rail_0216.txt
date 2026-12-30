@@ -1,0 +1,234 @@
+format: 2
+page: rail_0216
+printed: 206
+kind: timetable
+company: New York Central System
+text: The Water Level Route—You Can Sleep
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+d = Stops on signal to leave passengers from Philadelphia, Watertown and points beyond.
+e = Stops on signal to leave passengers from Utica and beyond.
+f = Stops on signal to receive or discharge passengers.
+h = Stops regularly, but only to receive passengers.
+k = Saturday only.
+s = Stops Sunday only.
+■ = Via Rome and Richland.
+◆ = Does not carry baggage.
+♯ = Via Syracuse.
+● = Motor car.
+♮ = Monday only.
++ = Coupon stations.
+
+[note] Eastern Standard time.
+[note] Note ▲—Alexandria Bay (7 miles from Redwood) may be reached by bus and taxi service. Passengers will be met upon notice to ticket agent at Redwood.
+[note] For Pullman, Coach and Dining Car Service, see pages 164-172.
+
+[table 64] New York, Albany and Utica to Carthage, Watertown, Ogdensburg and Massena
+at: 0.11 0.155 0.52 0.435
+date: 1948-02-29
+clock: Eastern
+cols: | 55 55 5 49 35 35 35 163-43
+reads: down
+note 35,35@2,35@3 rows Gd. Cent. Term. to Utica = one column of train 35, printed once across the three columns below
+| ^ Lve. New York— | AM AM AM PM PM PM PM AM
+| 0 Gd. Cent. Term. | †810 †810 §915 *115p *1045p *1045p *1045p †1205
+| 142.2 Lve. Albany | 1110 1110 1240p 435p h140 h140 h140 520
+| 236.8 Arr. Utica | 1256p 1256p 316p 620p 325 325 325 749
+---
+| St. Lawrence Div. | [9] [75] [57] [71] [59] [55] [55] [67]
+---
+| 236.8 Lve. Utica | †1259p †200p §335p *640p *400 †410 §410 †845
+| 311.1 Arr. Carthage | ♯ 430p 558p ■ 613 ■ ■ 1118
+---
+| 328.8 Arr. Watertown | 445p 510p 640p *910p . 620 620 1205p
+---
+| Lve. Watertown | †530p PM §705p †945p . †635 §630 †1230p
+| Arr. Philadelphia | 603p . 738p †1020p . 709 701 106p
+---
+| 311.1 Lve. Carthage | . . . . *628 . . .
+| 324.0 Arr. Philadelphia | . . . . *702 . . .
+---
+| Lve. Philadelphia | . . . . †720 †720 . †120p
+| 345.3 Arr. Clayton | . . . . †800 800 . 215p
+---
+| ^ | [41] . . . . . . .
+---
+| Lve. Philadelphia | †610p . . . *702 . . .
+| 371.2 Arr. Ogdensburg | 740p . . . *845 . . .
+---
+| ^ | [9] . [719] [19] AM [17] [717] [1]
+| Lve. Philadelphia | †610p . §738p †1025p . †709 §701 †106p
+| 342.2 Arr. Gouverneur | 645p . 818p 1105p . 746 729 141p
+| 357.3 Arr. De Kalb Junc | 711p . 845p 1135p . 805 749 201p
+---
+| Lve. De Kalb Junc | . . . . . †830 . †215p
+| 376.2 Arr. Ogdensburg | . . . . . 915 . 255p
+---
+| 365.5 Arr. Canton | †724p . §903p †1159p . †833 §802 †230p
+| 376.1 Arr. Potsdam | 750p . 928p ¶1220 . 900 822 304p
+| 382.2 Arr. Norwood | 800p . 940p 1235 . 917 835 325p
+| 395.1 Arr. Massena | 820p . 1000p ¶110 . 940 900 350p
+| ^ | PM . PM AM . AM AM PM
+
+[table 64] Massena, Ogdensburg, Watertown and Carthage to Utica, Albany and New York
+at: 0.52 0.155 0.96 0.435
+date: 1948-02-29
+clock: Eastern
+cols: | - - 10 - 40 8 708 18 718
+reads: down
+| ^ St. Lawrence Div. | . . AM . . PM PM PM PM
+| Lve. Massena | . . †710 . . †230p §250p †700p §715p
+| Lve. Norwood | . . 730 . . 250p 310p 720p 735p
+| Lve. Potsdam | . . 741 . . 304p 321p 730p 746p
+| Lve. Canton | . . 757 . . 325p 338p 748p 805p
+---
+| Lve. Ogdensburg | . . †725 . . †300p . . .
+| Arr. De Kalb Junc | . . 800 . . 335p . . .
+---
+| Lve. De Kalb Junc | . . †811 . . †346p §352p †802p §820p
+| Lve. Gouverneur | . . 835 . . 407p 412p 829p 841p
+| Arr. Philadelphia | . . 906 . . 437p 442p 859p 909p
+---
+| ^ | . . . . AM . . [80] [80]
+| Lve. Ogdensburg | . . . . †945 . . †745p §745p
+| Arr. Philadelphia | . . . . 1215p . . 905p 905p
+---
+| Lve. Clayton | . . . . PM †330p . . .
+| Arr. Philadelphia | . . . . . 430p . . .
+---
+| ^ | [58] [56] [10] [16-70] [46-72] [8] [708] [80] [80]
+| Lve. Philadelphia | . . . . . . . †930p §930p
+| Arr. Carthage | . . . AM PM . . 1010p 1010p
+---
+| Lve. Philadelphia | . . †906 *1135 †100p †442p §442p †910p §912p
+| Arr. Watertown | AM AM 936 1225p 140p 518p 515p 945p 945p
+---
+| Lve. Watertown | †645 §815 †940 *100p †310p †535p §520p †1000p §1000p
+---
+| Lve. Carthage | †725 §853 ♯ ■ †350p ♯ ♯ †1050p §1050p
+| Arr. Utica | 930 1055 - 400p 615p 956p 956p 100 100
+---
+| ^ | [10] [138-38] [40] [50] [56] [52] [52] [140] [140]
+---
+| Lve. Utica | †958 §1110 - *457p †630p †1010p §1010p ¶245 ♮245
+| Arr. Albany | 1155 120p 247p 642p 830p 1215 1215 420 420
+| Arr. New York, Gd. Cent. Term. | 315p 430p 600p 945p 1138p 500 500 725 725
+| ^ | PM PM PM PM PM AM AM AM AM
+
+[table 65] Utica, Carthage, Philadelphia and Ogdensburg, St. Lawrence Division
+at: 0.11 0.46 0.52 0.755
+date: 1948-02-29
+clock: Eastern
+cols: | 59 67 11 75 57 41
+reads: down
+| ^ [LEAVE | AM AM AM PM PM .
+| 0 Utica {+} | *400 †845 §850 †200p §335p .
+| 6 Marcy | - 854 f859 f209p f346p .
+| 11 Stittville | - 901 f906 216p 353p .
+| 13 Holland Patent | - 907 f910 221p f359p .
+| 17 Barneveld | - 917 f917 233p f407p .
+| 18 Trenton Falls | - - - f237p - .
+| 22 Remsen | 443 933 930 250p 420p .
+| 29 Alder Creek | - 947 AM 302p f430p .
+| 35 Boonville | 506 1000 . 319p 441p .
+| 43 Port Leyden | - 1014 . 334p 454p .
+| 45 Lyons Falls | 526 1020 . 343p 501p .
+| 52 Glenfield | e535 1030 . 353p f513p .
+| 59 Lowville {+} | 552 1049 . 404p 529p .
+| 66 Castorland | - 1100 . 415p f540p .
+| 71 Deer River | - 1107 . 422p f548p .
+| 75 Carthage arr. {+} | 613 1118 . 430p 558p .
+| 75 Carthage lve. | 628 AM . PM PM .
+| 88 Philadelphia arr. | 702 . . . . PM
+| 88 Philadelphia lve. | 702 . . . . †610p
+| 93 Rivergate | - . . . . f620p
+| 96 Theresa | 719 . . . . 625p
+| 102 Redwood (See Note ▲) | 735 . . . . 636p
+| 109 Oakvale | - . . . . -
+| 113 Hammond | 757 . . . . 656p
+| 119 Brier Hill | 808 . . . . 705p
+| 124 Morristown | 820 . . . . 715p
+| 135 Ogdensburg {+} | 845 . . . . 740p
+| ^ [ARRIVE | AM . . . . PM
+
+[table 65] Ogdensburg, Philadelphia, Carthage and Utica, St. Lawrence Division
+at: 0.52 0.46 0.96 0.755
+date: 1948-02-29
+clock: Eastern
+cols: | 58 56 40 72 80
+reads: down
+note 40 = Does not carry baggage. (printed sideways in the empty part of the column, Carthage to Trenton Falls)
+| ^ [LEAVE | . . AM . PM
+| Ogdensburg | . . †945 . *745p
+| Morristown | . . 1015 . 804p
+| Brier Hill | . . 1027 . 813p
+| Hammond | . . 1100 . 822p
+| Oakvale | . . - . -
+| Redwood (See Note ▲) | . . 1145 . 841p
+| Theresa | . . 1159 . 851p
+| Rivergate | . . f1203p . -
+| Philadelphia arr. | . . 1215p . 905p
+| Philadelphia lve. | . . PM . 930p
+| Carthage arr. | AM AM . PM 1010p
+| Carthage lve. | †725 §853 . †350p 1050p
+| Deer River | f731 900 . 357p d-
+| Castorland | 738 907 . 415p f1104p
+| Lowville | 749 918 . 428p 1119p
+| Glenfield | 802 930 . 440p d-
+| Lyons Falls | 812 940 . 451p 1142p
+| Port Leyden | 817 945 . 457p d-
+| Boonville | 829 957 . 509p 1201
+| Alder Creek | 840 f1007 . 520p d-
+| Remsen | 850 1018 . 530p 1220
+| Trenton Falls | f856 - . - d-
+| Barneveld | 900 1029 . 539p d-
+| Holland Patent | 907 1036 . 547p d-
+| Stittville | 914 1040 . 554p d-
+| Marcy | f920 f1046 . f604p d-
+| Utica | 930 1055 . 615p 100
+| ^ [ARRIVE | AM AM . PM AM
+
+[table 66] De Kalb Junction-Ogdensburg
+at: 0.11 0.775 0.40 0.855
+date: 1948-02-29
+clock: Eastern
+cols: | 91 93 97
+reads: down
+| ^ [LEAVE | ●AM ●PM ●PM
+| 0 DeKalb Junction | †830 †215p †350p
+| 7 Rensselaer Falls | 846 228p 403p
+| 12 Heuvelton {+} | 859 237p 412p
+| 19 Ogdensburg {+} | 915 255p 430p
+| ^ [ARRIVE | AM PM PM
+
+[table 66] Ogdensburg-De Kalb Junction
+at: 0.40 0.775 0.62 0.855
+date: 1948-02-29
+clock: Eastern
+cols: | 90 92 96
+reads: down
+| ^ [LEAVE | ●AM ●PM ●PM
+| Ogdensburg | †725 †105p †300p
+| Heuvelton | 738 118p 313p
+| Rensselaer Falls | 747 127p 322p
+| DeKalb Junction | 800 145p 335p
+| ^ [ARRIVE | AM PM PM
+
+[table 67] Philadelphia-Clayton
+at: 0.62 0.775 0.96 0.855
+date: 1948-02-29
+clock: Eastern
+cols: 49 45 | 46 50
+◆ AM | ^ LEAVE] [ARRIVE | ◆ PM
+†120p †720 | 0 Philadelphia | 1030 430p
+f130p f730 | 6 Rivergate | f1020 f417p
+- - | 10 Stroughs | - -
+- - | 12 Orleans Corners | - -
+200p 744 | 15 LaFargeville | 950 350p
+215p 800 | 22 Clayton {+} | †930 †330p
+PM AM | ^ ARRIVE] [LEAVE | AM PM

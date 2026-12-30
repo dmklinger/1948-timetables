@@ -1,0 +1,142 @@
+format: 2
+page: rail_0258
+printed: 248
+kind: timetable, equipment
+company: Wabash Railroad Company
+text: Condensed Schedules and Equipment
+text: Follow the Flag
+
+[signs]
+a = Sarasota schedule is via Tamiami Trail Tours, Inc., south of Tampa. Tickets reading via A. C. L. for points south of Tampa honored on bus.
+♮ = For coach passengers, advance reservation necessary.
+C.T. = Central time.
+E.T. = Eastern time.
+
+[table 7] St. Louis-Omaha and San Francisco
+at: 0.11 0.20 0.53 0.36
+clock: Central
+cols: 11 | 14
+days: Daily | Daily
+note 11 = Westbound. No. 11, Omaha Limited
+note 14 = Eastbound. No. 14, St. Louis Limited
+name 11 = Omaha Limited
+name 14 = St. Louis Limited
+750p | 0 lv St. Louis (Union Station) (Wabash) ar | 755
+804p | 5.6 lv St. Louis (Delmar Blvd) ar | 729
+1115p | 147.1 lv Moberly lv | 440
+109 | 225.0 ar Chillicothe lv | 239
+421 | 318.1 ar Maryville lv | 1130p
+556 | 362.6 ar Shenandoah lv | 1007p
+801 | 410.8 ar Council Bluffs lv | 835p
+820 | 413.6 ar Omaha lv | 820p
+---
+910 | 413.6 lv Omaha (Union Pacific) ar | 730p
+850 | 2189.6 ar San Francisco (Southern Pacific) lv | 700p
+
+[equipment] No. 11, Omaha Limited
+Standard Sleeping Car | St. Louis to Omaha | 12 Section, D.R. [Car 39]
+Standard Sleeping Car | St. Louis to Oakland on U. P.-S.P. | 12 Section, Drawing-room [Car 234] | No. 23 from Omaha
+Cafe Car (Radio)
+Reclining Chair Cars
+
+[equipment] No. 14, St. Louis Limited
+Standard Sleeping Car | Omaha to St. Louis | 12 Section, D.R. [Car 30]
+Standard Sleeping Car | Oakland to St. Louis on S. P.-U. P. | 12 Section, Drawing-room [Car 244] | No. 24 to Omaha
+Cafe Car (Radio)
+Reclining Chair Cars
+
+[table 8] St. Louis-Des Moines
+at: 0.54 0.20 0.96 0.36
+clock: Central
+cols: 11 | 14
+days: Daily | Daily
+note 11 = Westbound. No. 11, Des Moines Limited
+note 14 = Eastbound. No. 14, St. Louis Limited
+name 11 = Des Moines Limited
+name 14 = St. Louis Limited
+750p | 0 lv St. Louis (Union Station) (Wabash) ar | 755
+804p | 5.6 lv St. Louis (Delmar Blvd) ar | 729
+836p | 22.8 lv St. Charles lv | 703
+1006p | 109.1 lv Mexico lv | 528
+1110p | 147.1 ar Moberly lv | 440
+1120p | 147.1 lv Moberly ar | 400
+1200{Night} | 170.4 ar Macon lv | 312
+100 | 205.1 lv Kirksville lv | 205
+223 | 243.1 lv Moulton lv | 101
+310 | 271.3 lv Albia lv | 1215
+600 | 339.9 ar Des Moines lv | 1000p
+
+[equipment] No. 11, Des Moines Limited
+Sleeping Car | 14 Section [Car 87]
+Cafe Car (Radio) | St. Louis to Moberly only
+Reclining Chair Cars
+
+[equipment] No. 14, St. Louis Limited
+Sleeping Car | 14 Section [Car 32]
+Reclining Chair Cars
+
+[table 9] Detroit-Cincinnati-Atlanta-Tampa-St. Petersburg-Jacksonville-Miami
+at: 0.11 0.47 0.53 0.80
+cols: 201 201@2 | 2 2@2
+days: Daily Daily | Daily Daily
+name 201,201@2,2,2@2 = The Southland
+note 201,201@2 = Southbound. The Southland, No. 201. From Detroit to Atlanta (Un. Sta.) one column, printed once for both.
+note 2,2@2 = Northbound. The Southland, No. 2. From Atlanta (Un. Sta.) to Detroit one column, printed once for both.
+1159p 1159p | 0 lv Detroit (E. T.) (Wabash) ar | 830 830
+155 155 | 146.5 ar Fort Wayne (C. T.) lv | 414 414
+---
+227 227 | 146.5 lv Fort Wayne (C. T.) (Penna.) ar | 250 250
+730 730 | 312.3 ar Cincinnati (E. T.) lv | 1140p 1140p
+---
+800 800 | 312.3 lv Cincinnati (E. T.) (L. & N.) ar | 945p 945p
+300p 300p | 605.3 ar Knoxville (E. T.) lv | 205p 205p
+730p 730p | 801.3 ar Atlanta (Un. Sta.) (E. T.) lv | 945 945
+---
+800p 905p | 801.3 lv Atlanta (Term. Sta.) (E. T.) (C. of Ga.) ar | 900 800
+1015p 1130p | 904.1 ar Macon (Terminal Sta.) (E.T.) lv | 620 503
+100 235 | 1010.2 ar Albany (E. T.) lv | 355 210
+---
+115 . | 1010.2 lv Albany (E. T.) (A. C. L.) ar | 345 .
+255 . | 1068.7 ar Thomasville (E. T.) lv | 205 .
+750 . | 1281.4 ar Trilby (E. T.) lv | 901p .
+---
+815 . | 1281.4 lv Trilby (E. T.) (A. C. L.) ar | 838p .
+935 . | 1339.0 ar Clearwater (E. T.) lv | 715p .
+1015 . | 1356.7 ar St. Petersburg (E. T.) lv | 645p .
+---
+815 . | 1281.4 lv Trilby (E. T.) (A. C. L.) ar | 838p .
+925 . | 1325.5 ar Tampa (E. T.) lv | 735p .
+a1235p . | 1377.7 ar Sarasota (E.T.) lv | a515p .
+---
+PM . | ^ | PM .
+. 245 | 1010.2 lv Albany (E. T.) (A. C. L.) ar | . 200
+. 745 | 1197.4 ar Jacksonville (E. T.) lv | . 910p
+---
+. ♮910 | 1197.4 lv Jacksonville (E. T.) (F. E. C.) ar | . ♮750p
+. 943 | 1234.4 ar St. Augustine (E. T.) lv | . 703p
+. 212p | 1496.4 ar West Palm Beach (E. T.) lv | . 204p
+. ♮345p | 1563.4 ar Miami (E. T.) lv | . ♮1230p
+
+[equipment] No. 201, The Southland
+Sleeping Car (Open 10 00 p.m.) | Detroit to St. Petersburg | 10 Sections, 2 Drawing-rooms [Car 2000] | To Tampa effective May 13. (Car-to-car transfer en route to Tampa, Jacksonville or Miami.)
+Lounge-Buffet Car | Ft. Wayne to Tampa | 8 Sections
+Dining Car Service
+Coach Service | between all points | No advance reservations required, except between Jacksonville and Miami.
+
+[equipment] No. 2, The Southland
+Sleeping Car | St. Petersburg to Detroit | 10 Sections, 2 Drawing-rooms [Car A-80] | From Tampa effective May 15.
+Lounge-Buffet Car | Tampa to Ft. Wayne | 8 Sections
+Dining Car Service
+Coach Service | between all points | No advance reservations required, except between Miami and Jacksonville.
+
+[table 10] Decatur and Hannibal
+at: 0.11 0.81 0.53 0.92
+cols: 3 | 2
+days: Daily | Daily
+note 3 = Westbound
+note 2 = Eastbound
+kind 3,2 = motor car
+515 | Decatur | 820p
+1035 | Hannibal | 327p
+
+[note] Nos. 3 and 2 (Motor Trains). Coach Service only.

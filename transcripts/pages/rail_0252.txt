@@ -1,0 +1,160 @@
+format: 2
+page: rail_0252
+printed: 242
+kind: timetable
+company: Lackawanna & Wyoming Valley Railroad Co.; The Youngstown and Northern Railroad Company; Morristown & Erie Railroad; The Dansville and Mount Morris Railroad Co.; Unadilla Valley Railway Company; Middletown and New Jersey Railway Co., Inc.; The Ahnapee and Western Railway Company
+text: Laurel Line. High-Speed Electric Service between Scranton-Pittston and Wilkes-Barre
+
+[signs]
+f = Flag stop.
++ = Coupon stations.
+⊙ = Telephone stations (Morristown & Erie)
+♁ = Telegraph stations (Morristown & Erie)
+
+[note] Lackawanna & Wyoming Valley: General Offices: 125 Cedar Avenue, Scranton 5, Pa. Standard - Eastern time. March, 1948.
+[skipped] officers of the companies; emblem of the Laurel Line
+[skipped] Lackawanna & Wyoming Valley freight connections: D. L. & W. R.R. at Scranton; Erie R.R. at Pittston; Lehigh Valley R.R. at Wilkes-Barre.
+
+[table Laurel] SPECIMEN SCHEDULE OF LOCAL TRAINS. Scranton-Pittston and Wilkes-Barre
+at: 0.11 0.28 0.35 0.46
+date: 1948-03
+clock: Eastern
+company: Lackawanna & Wyoming Valley Railroad Co. (Laurel Line)
+cols: - | -
+kind #1,#2 = electric
+AM | ^ Mls. LEAVE] [ARRIVE | AM
+600 | 0 Scranton {+} | 648
+f603 | 2 South Scranton | f645
+f605 | Connell Junction | f643
+f606 | 4 Virginia | f642
+f609 | Rocky Glen | f639
+f610 | 6 Moosic | f638
+f613 | Avoca | f636
+f614 | 8 South Avoca | f635
+f616 | 10 Dupont | f632
+f618 | North Pittston | f629
+620 | 11 Pittston {+} | 627
+f623 | South Pittston | f626
+f625 | 14 Inkerman | f623
+f628 | 16 Hilldale | f620
+630 | 17 Plains {+} | 618
+f632 | 18 Midvale | f616
+f635 | River Street (Wilkes-Barre) | f613
+638 | 19 Wilkes-Barre {+} | 610
+AM | ^ ARRIVE] LEAVE | AM
+
+[note] From Scranton.—Local trains leave week-days 100, 2 30, 4 00, 5 30 a.m., and every 30 minutes on the hour and half hour until 7 00 p.m.; then hourly on the hour up to 12 00 night.
+[table said] From Scranton, week-days
+from: note
+clock: Eastern
+cols: - - - - - -
+kind #1,#2,#3,#4,#5,#6 = electric
+note #4 = Then every half hour until
+note #5 = Then every hour until
+100 230 400 530 700p 1200p | lv Scranton
+
+[note] From Wilkes-Barre.—Local trains leave week-days 12 45, 1 45, 3 15, 4 45, 5 40, 6 10, 6 45, 7 10, 7 45 a.m.; then every 30 minutes at 15 and 45 minutes after the hour until 7 45 p.m.; then hourly 45 minutes after the hour up to 11 45 p.m.
+[table said] From Wilkes-Barre, week-days
+from: note
+clock: Eastern
+cols: - - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11 = electric
+note #9 = Then every half hour until
+note #10 = Then every hour until
+1245 145 315 445 540 610 645 710 745 745p 1145p | lv Wilkes-Barre
+
+[note] Laurel Line: Frequent Sunday Service. Thru interline tickets are sold and baggage handled in connection with all lines. Thru interchange of freight carloads and less is in effect between all carriers at competitive rates.
+
+[note] The Youngstown and Northern Railroad Company. General Offices—Frick Building, Pittsburgh, Pa. This Road connects at Youngstown, O., with the Pennsylvania R.R., Baltimore & Ohio R.R., Erie R.R. and through the Lake Erie & Eastern Railroad, with the New York Central Lines (New York Central R.R. and Pittsburgh & Lake Erie R.R.) and Youngstown & Southern Ry., and serves various furnaces, mills and industries located at Youngstown, Girard and McDonald, O. The total mileage is 4.80 miles. March, 1948.
+
+[table M&E] Morristown & Erie Railroad
+at: 0.54 0.38 0.96 0.47
+date: 1948-03
+company: Morristown & Erie Railroad
+cols: - | -
+note #1,#2 = Freight Service only.
+¹ = With Erie R.R.
+² = With Delaware Lackawanna & Western R.R.
+. | ^ Mls. LEAVE] [ARRIVE | .
+. | 0 Essex Fells {¹ ⊙ ♁} | .
+. | 0.5 Roseland | .
+. | 1.5 Beaufort | .
+. | 3.5 Hanover | .
+. | 5.5 Whippany {⊙} | .
+. | 8.5 Monroe-Cedar Knoll | .
+. | 10.5 Morristown {² ⊙} | .
+. | ^ ARRIVE] [LEAVE | .
+[note] Morristown & Erie connections: ¹ With Erie R.R. ² With Delaware Lackawanna & Western R.R.
+
+[table D&MM] The Dansville and Mount Morris Railroad Co.
+at: 0.11 0.65 0.53 0.73
+date: 1948-03
+company: The Dansville and Mount Morris Railroad Co.
+cols: - | -
+note #1,#2 = Freight Service only.
+¹ = With Delaware, Lackawanna & Western R.R.
+. | 0 Dansville | .
+. | 1.1 Cumminsville | .
+. | 3.0 White Bridge | .
+. | 4.5 West Sparta | .
+. | 7.8 Groveland {¹} | .
+[note] Dansville and Mount Morris: General Offices—Dansville, N.Y. Connection—¹ With Delaware, Lackawanna & Western R.R.
+
+[table UV] Unadilla Valley Railway Company
+at: 0.54 0.56 0.96 0.72
+date: 1948-03
+company: Unadilla Valley Railway Company
+cols: | -
+note #1 = Freight Service only.
+| 0 Bridgewater | .
+| 2 River Forks | .
+| 5 Leonardsville | .
+| 9 West Edmeston | .
+| 12 Sweets | .
+| 15 South Edmeston | .
+| 20 New Berlin | .
+---
+| 0 New Berlin | .
+| 7 Edmeston | .
+---
+| 20 New Berlin | .
+| 28 South New Berlin | .
+| 29 Holmesville | .
+| 34 Rockwells Mills | .
+| 36 Mount Upton | .
+| 39 Rockdale | .
+| 42 New Berlin Junction | .
+[note] Unadilla Valley: Executive Offices—225 Broadway, New York City. General Offices—New Berlin, N.Y. Connections.—At Bridgewater—With Lackawanna Railroad. At New Berlin Junction—With New York, Ontario and Western Ry.
+
+[table M&NJ] Middletown and New Jersey Railway Co., Inc.
+at: 0.11 0.84 0.53 0.91
+date: 1948-03
+company: Middletown and New Jersey Railway Co., Inc.
+cols: - | -
+note #1,#2 = Operated for freight service only.
+. | ^ Mls. STATIONS. | .
+. | 0 Middletown | .
+. | 5.5 Slate Hill | .
+. | 8.0 Johnson | .
+. | 10.8 Westtown | .
+. | 13.8 Unionville | .
+. | 14.6 M. & U. R.R. Junction | .
+. | (Hanford, N.J.) | .
+[note] Middletown and New Jersey: General Offices—Middletown, N.Y. Connections. At Middletown—With Erie R.R. and New York, Ontario & Western Ry. At M. & U. R.R. Junction (Hanford, N.J.)—With New York, Susquehanna & Western R.R.
+
+[table A&W] The Ahnapee and Western Railway Company
+at: 0.54 0.85 0.96 0.93
+date: 1948-03
+company: The Ahnapee and Western Railway Company
+cols: - | -
+note #1,#2 = For Freight Service only.
+¹ = With Kewaunee, Green Bay and Western Railroad Company.
+. | ^ Mls. STATIONS. | .
+. | 0 Casco Junction {¹} | .
+. | 2.5 Casco | .
+. | 7.5 Rio Creek | .
+. | 14.0 Algoma | .
+. | 21.0 Forestville | .
+. | 25.2 Maplewood | .
+. | 34.0 Sturgeon Bay | .
+[note] Ahnapee and Western: General Offices: Gordon Bent Building, 127 Main Street, Green Bay, Wis. Connection. ¹ With Kewaunee, Green Bay and Western Railroad Company.

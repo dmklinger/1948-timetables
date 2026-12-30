@@ -1,0 +1,115 @@
+format: 2
+page: rail_0241
+printed: 231
+kind: timetable, equipment
+company: Detroit and Mackinac Railway Company
+text: General Office—Tawas City, Mich. Total Mileage, 230.00.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+f = Flag stop to receive or discharge passengers.
+⊙ = Telephone stations.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[note] Standard—Eastern time.
+[skipped] list of officers; map of Detroit and Mackinac Railway
+
+[table main] Main Line.—Bay City and Cheboygan.
+at: 0.08 0.21 0.51 0.66
+date: 1948-02-01
+clock: Eastern
+cols: 41 1 | 42 12
+kind 41,42 = Mixed
+note 41 = Will not run holidays. (printed sideways in the column)
+name 1 = Fisherman's Special
+name 12 = Sunset
+note 42 = Will not run holidays. (printed sideways in the column)
+= 207 and 202 are New York Central numbers (New York Central.)
+. [207] | ^ LEAVE] [ARRIVE | . [202]
+. PM | ^ (Eastern time.) | . AM
+. *1100p | Detroit | . 650
+---
+= (Detroit & Mackinac Ry.) (Eastern time.)
+. AM | ^ LEAVE] [ARRIVE | . PM
+. *630 | 0 Bay City {+ ♁} | . 915p
+. - | 1.9 Foss | . -
+. - | 3.0 North Bay City | . -
+. 710 | 19.9 Pinconning {+ ♁} | . f820p
+. - | 29.4 Pine River {⊙} | . f807p
+. 735 | 34.2 Omer {+ ♁} | . 800p
+. 744 | 39.3 Twining {♁} | . 750p
+. 748 | 41.5 Turner {+ ♁} | . 746p
+. 803 | 48.6 National City {+ ♁} | . 735p
+. 807 | 50.5 McIvor {⊙} | . -
+. 825 | 60.2 East Tawas; Tawas City {+ ♁} {one line of times} | . 715p
+. 848 | 74.2 Oscoda {+ ♁} | . 650p
+. 908 | 86.3 Greenbush {♁} | . 630p
+. 920 | 91.8 Harrisville {+ ♁} | . 619p
+. 938 | 102.7 Black River | . f600p
+. 953 | 112.5 Ossineke {+ ♁} | . 547p
+. 1015 | 124.0 arr Alpena {+} lve | . *530p
+AM AM | ^ | PM PM
+†1030 . | 124.0 lve Alpena {♁} arr | 400p .
+- . | 124.8 Alpena Junc. | - .
+1103 . | 133.2 Cathro {⊙} | 332p .
+1110 . | 135.5 Bolton {⊙} | 325p .
+f1121 . | 140.4 Polaski | f314p .
+1130 . | 143.5 arr Posen lve | 305p .
+1145 . | 143.5 lve Posen {+ ♁} arr | 1215p .
+- . | 144.7 Rogers City Junc. | - .
+1210p . | 148.5 Metz | 1146 .
+1221p . | 152.6 La Rocque {+ ♁} | 1136 .
+f1237p . | 158.6 Big Cut {⊙} | f1117 .
+1247p . | 161.6 Millersburg {♁} | 1110 .
+125p . | 170.4 Onaway {+ ♁} | 1050 .
+135p . | 174.3 Tower {⊙} | 1020 .
+f215p . | 188.4 Aloha (Mullet Lake) {⊙} | f950 .
+245p . | 196.5 Cheboygan {+ ♁} | †930 .
+PM . | ^ ARRIVE] [LEAVE | AM .
+
+[table RC] Rogers City Branch.
+at: 0.50 0.665 0.93 0.74
+date: 1948-02-01
+clock: Eastern
+cols: 51 | 52
+kind 51,52 = Mixed
+note 51 = Will not run holidays. (printed sideways beside the column)
+note 52 = Will not run holidays. (printed sideways beside the column)
+†1230p{PM} | 0 lve Posen {+ ♁} arr | 250p{PM}
+f1240p{»} | 3.0 Orchard | f-
+- | 12.0 Calcite | -
+115p{PM} | 14.8 ar Rogers City {+ ⊙} lv | †200p{PM}
+
+[table HB] Hillman Branch.
+at: 0.50 0.75 0.93 0.82
+clock: Eastern
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Alpena | .
+. | 6.1 Kerston | .
+. | 8.7 Paxton | .
+. | 11.0 Emerson | .
+
+[table AG] Au Gres Branch.
+at: 0.50 0.83 0.93 0.89
+clock: Eastern
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Omer | .
+. | 4.4 Umstead | .
+. | 4.7 Wheeler Spur | .
+. | 8.1 Au Gres | .
+
+[equipment] No. 1. Fisherman's Special. Daily.
+Coaches | Bay City to Alpena, via D. & M. Ry
+Coaches | Detroit to Bay City, via M. C. R.R.
+[equipment] No. 12. Sunset. Daily.
+Coaches | Alpena to Bay City via D. & M. Ry
+Coaches | Bay City to Detroit, via M. C. R.R.
+[equipment] No. 41. Daily except Sunday and Holidays.
+Coach | Alpena to Cheboygan.
+[equipment] No. 42. Daily, except Sunday and Holidays.
+Coach | Cheboygan to Alpena.

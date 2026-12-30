@@ -1,0 +1,158 @@
+format: 2
+page: rail_0283
+printed: 273
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+a = Stops only on signal or notice to agent to receive passengers.
+b = Stops only on notice to conductor to discharge passengers.
+c = Stops only to receive passengers.
+d = Stops only to discharge passengers.
+e = Stops only to discharge passengers and to receive passengers for Pittsburgh and points west.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+i = Stops Monday only.
+p = Stops only to receive passengers for Lancaster, Pittsburgh and points west.
+v = Stops only to discharge passengers from points west of Pittsburgh.
+y = Stops only to receive passengers for points west of Pittsburgh.
+z = Stops only to receive passengers for points west of Philadelphia.
+♮ = Bus on public highway; hand baggage only carried.
+● = No checked baggage handled at this station.
+
+[note] For Equipment, see pages 279-283.
+
+[table 6] New York, Philadelphia, Washington, Baltimore, Harrisburg, Pittsburgh, Wheeling, Cleveland, Toledo and Detroit
+at: 0.09 0.16 0.95 0.555
+clock: Eastern
+reads: down
+cols: | 13-319 25-363 25-45 75-329 33-47-105 69 67 23-9 39 35-53-453 35-309 37-53-453 37-309 51-309
+name 25-363,25-45 = The Metropolitan.
+name 75-329 = The Duquesne.
+name 33-47-105 = The St. Louisan (Pittsburgh Section).
+name 69 = The Red Arrow.
+name 67 = The American.
+name 23-9 = Manhattan Limited. The Akronite.
+name 39 = The Clevelander.
+name 35-53-453,35-309 = Pittsburgh Night Express.
+name 37-53-453,37-309 = Iron City Express.
+name 51-309 = The Statesman.
+| ^ New York— (Eastern time.) | AM AM AM AM *PM *PM *PM *PM *PM . . *PM *PM .
+| 0 lv Pennsylvania Station {New York} | *335 *800 *800 *1100 z125p z505p z750p z800p p835p . . z1050p z1050p .
+| lv Hudson Term. (H. & M.) {New York} | 300 745 745 1050 z110p z450p z740p z750p p820p . . z1040p z1040p .
+| 10.0 lv Newark | 350 c817 c817 1115 z140p z519p z805p z815p p850p . . z1105p z1105p .
+| 58.1 lv Trenton | i437 c905 c905 1203p - z605p - z900p p936p . . z1154p z1154p .
+| 85.9 lv North Philadelphia | 510 935 935 1232p c249p c634p c919p c931p p1007p PM PM c1223 c1223 .
+| 91.4 lv PHILADELPHIA (Broad St.) | . . . 105p . . - . . *1125p *1125p . . .
+| lv PHILA. Pa. Sta. (30th St.) | . . . 109p . . - . . 1130p 1130p . . .
+| 111.4 lv Paoli | - 1007 1007 138p 316p 704p 946p 958p p1035p 1157p 1157p - - .
+| 159.3 lv Lancaster | 650 1100 1100 226p 400p 748p - - e1119p 1254 1254 137 137 .
+| 194.6 ar HARRISBURG | 740 1135 1135 300p 434p 825p 1106p 1118p y1154p 135 135 215 215 PM
+---
+| 0 lv WASHINGTON | . *810 *810 . *130p *520p *805p *805p y*850p . . . . *1125p
+| 40.1 lv BALTIMORE (Pa. Sta.) | . 903 903 . 217p 605p 852p 852p y937p . . . . 1222
+| 96.3 lv York | . 1039 1039 . 347p 733p 1021p 1021p y1106p . . . . 153
+| 123.4 ar HARRISBURG | . 1125 1125 . 430p 817p 1105p 1105p y1150p . . . . 235
+---
+| 194.6 lv HARRISBURG | 755 1135 1135 300p 451p 830p 1120p 1128p y1154p 148 148 225 225 300
+| 325.4 lv Altoona | 1055 217p 217p 541p 733p 1055p 143 211 y226 422 422 450 450 522
+| 439.3 ar PITTSBURGH | 150p 500p 500p 825p 1020p 129 415 443 500 730 730 750 750 825
+---
+| 439.3 lv PITTSBURGH | . . . . . . 520 . . . . . . .
+| 505.1 ar WHEELING | . . . . . . 800 . . . . . . .
+---
+| 439.3 lv PITTSBURGH | 300p 515p 700p 840p . . AM 500 520 . 850 . 850 850
+| 486.9 ar New Castle Junc. | ●406p . ●826p ●953p . . . ●604 . . ●1009 . ●1009 ●1009
+---
+| 489.0 ar New Castle | ♮418p . ♮838p ♮1005p . . . ♮616 . . ♮1021 . ♮1021 ♮1021
+---
+| 504.5 ar Youngstown | 433p . 900p 1021p . . . 635 . . 1039 . 1039 1039
+| 514.0 ar Niles | 451p . 919p 1040p . . . 656 . . 1058 . 1058 1058
+| 508.9 ar Salem | . 648p . . . . . . f640 . . . . .
+| 522.3 ar Alliance | . 708p 1001p . . . . . 704 . . . . .
+| 540.1 ar Ravenna | 523p 732p PM 1114p . . . f730 f727 . 1130 . 1130 1130
+| 552.0 ar Hudson | 538p 747p . 1130p . . . - 741 . 1146 . 1146 1146
+---
+| 559.8 ar Cuyahoga Falls | 605p 807p . 1146p . . . b801 900 . 1205p . 1205p 1205p
+| 564.8 ar AKRON | 615p 817p . 1155p . . . 815 910 . 1215p . 1215p 1215p
+---
+| 569.9 ar Harvard Ave. (Cleveland) | 557p 806p . 1150p . . . AM 805 . 1206p . 1206p 1206p
+| 574.2 ar Euclid Ave. (Cleveland) {ditto} | 606p 815p . 1200p . . . . 815 . 1215p . 1215p 1215p
+| 577.4 ar CLEVELAND (Pa. Sta.) | 615p 825p . 1210 . . . . 825 . 1225p . 1225p 1225p
+---
+| 439.3 lv PITTSBURGH | PM PM . AM 1110p 129 . . AM 840 PM 840 PM PM
+| 522.3 lv Alliance | . . . . 1256 - . . . 1037 . 1037 . .
+| 541.0 lv Canton | . . . . 123 - . . . 1103 . 1103 . .
+| 614.6 lv Mansfield | . . . . 313 454 . . . 1236p . 1236p . .
+| 700.4 ar TOLEDO (Summit St. Sta.) | . . . . 540 635 . . . 312p . 312p . .
+| 756.6 ar DETROIT (Fort St. Un. Sta.) | . . . . 715 755 . . . 435p . 435p . .
+| ^ (Eastern time.) | . . . . AM AM . . . PM . PM . .
+
+[table 6] Detroit, Toledo, Cleveland, Wheeling, Pittsburgh, Washington and New York
+at: 0.09 0.56 0.69 0.96
+clock: Eastern
+reads: down
+cols: | 362-74 308-74 452-52-16 328-16 38 38-580 10-70 68 106-72
+name 362-74,308-74 = The Duquesne.
+name 452-52-16 = Iron City Express.
+name 328-16 = The Buckeye.
+name 38 = The Clevelander.
+note 38 = No checked baggage Harrisburg to New York.
+name 38-580 = The Clevelander.
+name 10-70 = The Akronite.
+name 68 = The Red Arrow.
+name 106-72 = The Juniata.
+| ^ (Eastern time.) | . . AM . . . . PM PM
+| lv DETROIT (Fort St. Un. Sta.) | . . *1140 . . . . *550p *1145p
+| lv TOLEDO (Summit St. Sta.) | . . 110p . . . . 708p 127
+| ar Mansfield | . . 342p . . . . 857p 335
+| lv Canton | . . 513p . . . . 1019p 512
+| lv Alliance | . . 540p . . . . f1042p 538
+| ar PITTSBURGH | AM AM 735p PM PM PM . 1220 735
+---
+| lv CLEVELAND (Penna Sta.) | *800 *1010 . *500p *800p *800p . . .
+| lv Euclid Ave. (Cleveland) | 808 1018 . 508p 810p 810p . . .
+| lv Harvard Ave. (Cleveland) {ditto} | 815 1025 . 515p - - PM . .
+---
+| lv AKRON | 807 1020 . *503p . . *835p . .
+| lv Cuyahoga Falls | 814 1029 . 512p . . a845p . .
+---
+| lv Hudson | 841 1050 . 543p 838p 838p - . .
+| lv Ravenna | 856 1105 . 558p - - 912p . .
+| lv Alliance | 921 . . . 912p 912p . . .
+| lv Salem | 939 . . . 928p 928p . . .
+| lv Niles | . 1140 . 631p . . 944p . .
+| lv Youngstown | . 1201p . 650p . . 1003p . .
+---
+| lv New Castle | . ♮1208p . ♮656p . . ♮1010p . .
+---
+| lv New Castle Junc. | . ●1228p . ●716p . . ●1030p . .
+| ar PITTSBURGH | 1115 140p . 835p 1055p 1055p 1135p . .
+---
+| lv WHEELING | . . . *730p . . . . .
+| ar PITTSBURGH | . . . 930p . . . . .
+---
+| lv PITTSBURGH | 200p 200p 1005p 1005p 1055p 1055p 1149p 1220 830
+| ar Altoona | 440p 440p 1258 1258 143 143 225 254 1110
+| ar HARRISBURG | 707p 707p 338 338 408 408 449 517 149p
+---
+| lv HARRISBURG | 715p 715p 430 430 430 . . 525 157p
+| lv York | 753p 753p 506 506 506 . . 603 240p
+| lv BALTIMORE (Pa. Sta.) | 935p 935p 643 643 643 . . 741 413p
+| ar WASHINGTON | 1030p 1030p 735 735 735 . . 830 500p
+---
+| lv HARRISBURG | 720p 720p 338 338 408 450 449 525 159p
+| ar Lancaster | 755p 755p - - - 524 - 559 234p
+| ar Paoli | 842p 842p - - 535 705 616 d645 324p
+| ar PHILA. Pa. Sta. (30th St.) | . . . . . 734 . . .
+| ar PHILADELPHIA (Broad St.) | . . . . . 740 . . .
+| ar North Philadelphia | 907p 907p d533 d533 d602 AM d644 d713 d355p
+| ar Trenton | - - - - 631 . v714 746 -
+| ar Newark | 1024p 1024p 654 654 726 . 804 835 513p
+| ar Hudson Term. (H. & M.) {New York} | 1051p 1051p 716 716 746 . 828 858 537p
+| ar Pennsylvania Station {New York} | 1040p 1040p 710 710 745 . 820 850 530p
+| ^ New York. | PM PM AM AM AM . AM AM PM

@@ -1,0 +1,227 @@
+format: 2
+page: rail_0217
+printed: 207
+kind: timetable
+company: New York Central System
+text: The Water Level Route—You Can Sleep
+
+[signs]
+* = Daily
+† = Daily, except Sunday.
+§ = Sunday only.
+c = Sunday and holidays only.
+f = Stops on signal to receive or discharge passengers.
+i = Stops only to discharge passengers.
+k = Saturday only.
+z = Daily, except Sunday and holidays.
+‖ = Meals or refreshments.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Eastern Standard time.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[note] For Pullman, Coach and Dining Car Service, see pages 164-172.
+
+[table 69] Syracuse, Richland, Watertown, Philadelphia and Massena, St. Lawrence Division
+at: 0.11 0.19 0.55 0.53
+date: 1947-12-07
+clock: Eastern
+cols: | 55 17 7 1 9 71 19 717 719 715
+reads: down
+| ^ [LEAVE | . . AM . PM . . . . PM
+| 0 Syracuse {+ rail-auto} | . . †700 . †230p . . . . §815p
+| 5 Liverpool | . . 719 . - . . . . -
+| 8 Woodard | . . f724 . - . . . . -
+| 11 Clay | . . 730 . - . . . . -
+| 15 Brewerton | . . 737 . 302p . . . . f845p
+| 18 Central Square | . . 742 . 307p . . . . i849p
+| 21 Mallory | . . 748 . - . . . . -
+| 24 Morse | . . f752 . - . . . . -
+| 27 Parish | . . 758 . 321p . . . . i901p
+| 31 Maple View | . . 805 . 328p . . . . f908p
+| 33 Fernwood | . . 811 . f333p . . . . -
+| 38 Pulaski | . . 821 . 341p . . . . f920p
+| 42 Richland arr. | AM . 830 . 351p PM . . . f928p
+| 42 Richland lve. | *531 . 845 . 351p *817p . . . f928p
+| 48 Lacona {+} | - . 856 . 359p f824p . . . f935p
+| 52 Mannsville | - . 904 . f406p f832p . . . -
+| 54 Pierrepont Manor | - . 908 . f409p f836p . . . f944p
+| 60 Adams | 557 . 919 . 418p f845p . . . i953p
+| 63 Adams Center | 604 . 927 . f425p f851p . . . f959p
+| 73 Watertown arr. {+} | 620 AM 950 PM 445p 910p PM AM PM 1020p
+| 73 Watertown lve. | AM †635 AM †1230p 530p PM †945p §630 §705p 1030p
+| 78 Calcium | . 648 . 1243p f542p . f1000p - f718p -
+| 83 Evans Mills | . 657 . 1253p 552p . 1010p f650 727p -
+| 90 Philadelphia arr. | . 709 . 106p 603p . 1020p 701 738p 1102p
+| 90 Philadelphia lve. | . 709 . 106p 610p . 1025p 701 738p 1102p
+| 96 Antwerp | . 718 . 117p 621p . 1040p 711 749p f1111p
+| 102 Keenes | . 727 . 126p f629p . f1050p - f757p -
+| 108 Gouverneur {+} | . 746 . 141p 645p . 1105p 729 818p f1128p
+| 116 Richville | . 755 . 152p f656p . f1120p - 830p -
+| 123 DeKalb Junc. arr. | . 805 . 201p 711p . 1135p 749 845p f1147p
+| 123 DeKalb Junc. lve. | . 811 . 210p 711p . 1140p 749 845p f1147p
+| 127 Pyrites | . - . f217p - . - - - -
+| 132 Canton {+} | . 833 . 230p 724p . 1159p 802 903p f1158p
+| 137 Eben | . f843 . f240p f738p . f1210 - f913p -
+| 142 Potsdam {+} | . 900 . 304p 750p . 1220 822 928p f1220
+| 148 Norwood {+} | . 917 . 325p 800p . 1235 835 940p f1235
+| 161 Massena {+} | . 940 . 350p 820p . 110 900 1000p 1255
+| ^ [ARRIVE | . AM . PM PM . AM AM PM AM
+
+[table 69] Massena, Philadelphia, Watertown, Richland and Syracuse, St. Lawrence Division
+at: 0.55 0.19 0.96 0.53
+date: 1947-12-07
+clock: Eastern
+cols: | 10 16 46 70 8 18 708 718
+reads: down
+note 46 = Does not carry baggage. (printed sideways in the empty part of the column, Adams Center to Morse)
+note 70 = Does not carry baggage. (printed sideways in the empty part of the column below Richland)
+| ^ [LEAVE | AM . . . PM PM PM PM
+| Massena | †710 . . . †230p †700p §250p §715p
+| Norwood | 730 . . . 250p 720p 310p 735p
+| Potsdam | 741 . . . 304p 730p 321p 746p
+| Eben | - . . . f313p f738p f328p f755p
+| Canton | 757 . . . 325p 748p 338p 805p
+| Pyrites | - . . . - f756p - -
+| DeKalb Junction arr. | 809 . . . 346p 802p 352p 820p
+| DeKalb Junction lve. | 811 . . . 346p 802p 352p 820p
+| Richville | f822 . . . 356p 813p f401p f830p
+| Gouverneur | 835 . . . 407p 829p 412p 841p
+| Keenes | f845 . . . f417p f839p f422p f851p
+| Antwerp | 856 . . . 428p 849p 431p 900p
+| Philadelphia arr. | 906 AM PM . 437p 859p 442p 909p
+| Philadelphia lve. | 906 *1135 †100p . 442p 910p 442p 912p
+| Evans Mills | 917 1150 f115p . 453p 921p 453p 923p
+| Calcium | - - - . f504p - f501p -
+| Watertown arr. | 936 1225p 140p PM 518p 945p 515p 945p
+| Watertown lve. | 940 PM PM *100p 535p PM 520p PM
+| Adams Center | f957 . . - 554p . 540p .
+| Adams | 1006 . . - 605p . 548p .
+| Pierrepont Manor | f1013 . . - 615p . 556p .
+| Mannsville | - . . - 619p . f559p .
+| Lacona | 1024 . . - 630p . 607p .
+| Richland arr. | 1033 . . 155p 645p . 616p .
+| Richland lve. | 1033 . . PM 705p . 631p .
+| Pulaski | 1042 . . . 713p . 639p .
+| Fernwood | - . . . f719p . f645p .
+| Maple View | - . . . 725p . f650p .
+| Parish | 1059 . . . 732p . 657p .
+| Morse | - . . . f736p . f701p .
+| Mallory | - . . . f740p . f705p .
+| Central Square | 1112 . . . 746p . 712p .
+| Brewerton | 1118 . . . 752p . 720p .
+| Clay | - . . . f800p . f726p .
+| Woodard | - . . . f806p . f731p .
+| Liverpool | - . . . f811p . i735p .
+| Syracuse | 1150 . . . 830p . 750p .
+| ^ [ARRIVE | AM . . . PM . PM .
+
+[table 70] Watertown-Carthage
+at: 0.11 0.53 0.35 0.62
+date: 1947-12-07
+clock: Eastern
+cols: | 581 561 721 411
+reads: down
+| ^ LEAVE | AM AM PM PM
+| 0 Watertown {+} | †645 §815 †310p *1000p
+| 7 Black River | 700 830 325p 1015p
+| 9 Felt's Mills | 705 835 330p f1019p
+| 11 Great Bend | 710 840 335p 1024p
+| 18 Carthage {+} | 720 850 345p 1035p
+| ^ [ARRIVE | AM AM PM PM
+
+[table 70] Carthage-Watertown
+at: 0.11 0.62 0.35 0.69
+date: 1947-12-07
+clock: Eastern
+cols: | 672 752 572
+reads: down
+| ^ [LEAVE | AM PM PM
+| Carthage | †1123 †433p §600p
+| Great Bend | 1135 445p 613p
+| Felt's Mills | f1139 450p f618p
+| Black River | 1146 455p f623p
+| Watertown | 1205p 510p 640p
+| ^ [ARRIVE | PM PM PM
+
+[table 71] Watertown-Clayton-Alexandria Bay, Bus Service
+at: 0.36 0.54 0.96 0.62
+date: 1947-12-07
+clock: Eastern
+text: Railroad tickets between Watertown and Clayton accepted on buses.
+cols: - - - - | - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+PM PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM PM
+*935p *515p *200p *1100 | Watertown | 910 140p 440p 755p
+. . . . | Depauville | . . . .
+1010p 600p 245p 1145 | Clayton | 820 1255p 355p 710p
+1035p 625p 310p 1210p | Alexandria Bay | *800 *1230p *330p *645p
+PM PM PM PM | ^ ARRIVE] [LEAVE | AM PM PM PM
+
+[note] Table 72, Watertown-Sackets Harbor. Bus Service. (Railroad tickets not accepted on busses.) Bus Service—Leave Watertown z545, c700, z745, *1030, k1130 a.m., z230, *410, z520, *900, *1030 p.m. Leaves Sackets Harbor z615, c800, z815, k1100 a.m., *1215, z300, *450, z550, *930, *1059 p.m.
+
+[table said] Watertown-Sackets Harbor
+from: note
+at: 0.36 0.62 0.70 0.69
+date: 1947-12-07
+clock: Eastern
+cols: - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Bus
+z545 c700 z745 *1030 k1130 z230p *410p z520p *900p *1030p | lv Watertown
+
+[table said] Sackets Harbor-Watertown
+from: note
+at: 0.36 0.62 0.70 0.69
+date: 1947-12-07
+clock: Eastern
+cols: - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Bus
+z615 c800 z815 k1100 *1215p z300p *450p z550p *930p *1059p | lv Sackets Harbor
+
+[table 73] Helena-Ottawa
+at: 0.70 0.62 0.96 0.90
+date: 1947-12-07
+clock: Eastern
+cols: 61 | 62
+AM | ^ LEAVE] [ARRIVE | PM
+†725 | 0 Helena | 630p
+750 | 13 Rooseveltown | 616p
+f757 | 15 Uscan | f607p
+817 | 16 Cornwall | 600p
+820 | 17 Cornwall Junction | 551p
+f831 | 24 Black River | f539p
+835 | 25 Harrison | 536p
+841 | 27 Northfield | 530p
+847 | 31 Newington | 524p
+855 | 35 arr. Finch lve. | 516p
+903 | 35 lve. Finch arr. | 509p
+908 | 38 Berwick | 505p
+915 | 41 Crysler | 458p
+921 | 44 St. Albert | 453p
+f925 | 45 Cambridge | f449p
+933 | 49 Embrun | 444p
+941 | 52 Russell | 437p
+f948 | 56 Pana | f430p
+956 | 59 Edwards | 425p
+f1004 | 62 Piperville | f419p
+1012 | 65 Ramsayville | 413p
+f1016 | 67 Hawthorne | f410p
+1030 | 72 Ottawa (N.Y.C. Sta.) | †400p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 74] Watertown-Cape Vincent, Bus Service
+at: 0.11 0.70 0.68 0.82
+date: 1947-12-07
+clock: Eastern
+text: Railroad tickets not accepted on buses.
+cols: - - - | - - - -
+kind #1,#2,#3,#4,#5,#6,#7 = Bus
+PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM PM
+k900p †515p †1100 | 0 Watertown {+} | 845 130p 345p 645p
+. . . | 4.83 Brownville | . . . .
+. . . | 8.64 Limerick | . . . .
+. . . | 13.53 Chaumont | . . . .
+. . . | 16.96 Three Mile Bay | . . . .
+. . . | 20.31 Rosiere | . . . .
+1000p 615p 1159 | 24.70 Cape Vincent | †745 †1230p c245p k545p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM PM

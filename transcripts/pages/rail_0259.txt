@@ -1,0 +1,113 @@
+format: 2
+page: rail_0259
+printed: 249
+kind: timetable
+company: Wabash Railroad Company
+text: Follow the Flag
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+a = Stops on signal to take revenue passengers for Champaign, Ill., or for Fort Wayne and scheduled stops east thereof.
+b = Stops on signal to take or leave revenue passengers.
+f = Flag stop.
+h = Stops on signal to leave revenue passengers from Fort Wayne and scheduled stops east thereof.
+i = Stops on signal to discharge revenue passengers from St. Louis or to receive revenue passengers for Chicago.
+j = Stops on signal to leave revenue passengers from Chicago.
+n = Stops on signal to discharge revenue passengers from Huntington and scheduled stops east thereof.
+q = Tuesday, Thursday and Saturday.
+r = Stops on signal to leave revenue passengers.
+t = Stops on signal to receive revenue passengers for Chicago.
+u = Stops on signal to discharge revenue passengers from Chicago or to receive revenue passengers for St. Louis.
+y = Stops on signal to leave revenue passengers from Englewood and Chicago.
+z = Stops on signal to receive revenue passengers for Decatur, Taylorville, Litchfield, Granite City and St. Louis.
+■ = Stops on signal to receive revenue passengers for Decatur and scheduled stops east thereof.
+√ = Monday, Wednesday and Friday.
+♯ = Stops on signal to discharge revenue passengers from Englewood and Chicago or to receive revenue passengers for St. Louis.
+♮ = Stops on signal to receive revenue passengers for Tolono and scheduled stops east thereof.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 11] St. Louis, Decatur and Chicago
+at: 0.11 0.14 0.79 0.73
+date: 1947-09-28
+clock: Central
+cols: 70 76 74 12 18 2 24 10 4 | 11 21 13 17 3 1 99 75 71
+kind 70,76,74,99,75,71 = Fht.
+name 24,21 rows Wing to Essex = Blue Bird. (printed sideways)
+name 10,11 rows Symerton to Palos Park = Banner Blue. (printed sideways)
+note 2,4 rows Oakley to Gibson City = To Detroit, see Table 12.
+note 3,1 rows Oakley to Gibson City = From Detroit, see Table 12.
+note 76 = [74] is printed over the column below a double rule at Sibley: the column from there is No. 74.
+note 99 = [75] is printed over the column at Sibley: the column from there down is No. 75. A double rule stands under Decatur.
+. . . . PM PM PM Noon AM | ^ LVE.] (Union Sta.) [ARR. | PM PM . AM AM PM . . .
+. . . . *1145p *615p *445p *1200 *915 | 0 St. Louis {+ ♁ rail-auto} | 455p 1010p . 735 815 700p Fht. . .
+. . . . 1158p 630p 458p 1213p 929 | 5.6 Delmar Blvd {+ ♁} | 437p 952p . 711 751 634p AM . .
+. . . . t1227 a656p t522p - ■954 | 8.3 Granite City {+ ♁} | - y926p . f643 h723 r608p 1105 . .
+. . . . - - - - - | 11.3 Nameoki | - - . - - - f1058 . .
+. . . . - - - - - | 13.8 Mitchell {♁} | - - . - - - f1050 . .
+. . . . t1247 714p - i1250p 1010 | 21.8 Edwardsville {+ ♁} | j356p - . 622 n705 r551p 1035 . .
+. Fht. . . - - - - - | 32.6 Worden {♁} | - - . - - - 852 . .
+. AM . . - - - - ♮1027 | 38.5 Staunton {+ ♁} | - - . j553 h645 f529p 842 . .
+. q810 . . - - - - - | 44.2 Mt. Olive {+ ♁} | - - . j542 h638 f522p 830 . .
+. 900 . . 130 753p t604p i119p 1044 | 52.3 Litchfield {+ ♁} | u325p ♯844p . 531 627 512p 810 . .
+. 945 . . - - - - - | 63.3 Raymond {♁} | - - . - - - 740 . .
+. 1000 . . - - - - - | 66.6 Harvel {♁} | - - . - - - 730 . .
+. 1020 . . - - - - - | 72.6 Morrisonville {♁} | - - . - - - 718 . .
+. 1030 . . - - - - - | 76.4 Palmer {♁} | - - . - - - 708 . .
+. 1215p . . 214 830p t633p i149p 1119 | 84.8 Taylorville {+ ♁} | u255p y815p . 445 h542 433p 652 . .
+. 1250p . . - - - - - | 93.5 Stonington {♁} | - - . - - - 636 . .
+. 115p . . - - - - - | 99.0 Blue Mound {♁} | - - . - - - 626 . .
+. 130p . . - - - - - | 104.9 Boody | - - . - - - 616 . .
+Fht. 200p . AM 250 905p 702p 217p 1152 | 113.2 ar Decatur {+ ♁} lv | 227p 747p PM 405 505 357p †600 . Fht.
+AM PM . †140 300 920p 705p 222p 1157 | 113.2 lv Decatur ar | 222p 744p 935p 355 *455 *352p AM . PM
+√720 . . - - PM - - AM | 114.3 East Decatur {♁} | - - - - AM PM . . 1220p
+740 . . - - . - - . | 121.0 Oakley | - - b- - . . . . 1140
+748 . Fht. t154 - . - - . | 125.1 Cerro Gordo {♁} | - - b921p - . . . Fht. 1120
+810 . AM 205 - . - - . | 133.4 ar Bement {♁} lv | - - 912p - . . . AM q1015
+AM . √750 205 - . - - . | 133.4 lv Bement ar | - - 912p - . . . 1145 AM
+. . 820 220 i337 . - i253p . | 140.7 Monticello {+ ♁} | u149p - 902p 310 . . . 1105 .
+. . 835 f228 - . - - . | 146.4 Lodge {♁} | - - b852p - . . . 1050 .
+. . 850 f233 - . - - . | 149.6 Galesville | - - b848p - . . . 1040 .
+. . 905 249 - . - - . | 154.5 Mansfield {+ ♁} | - - b843p - . . . 1030 .
+. . 920 f255 - . - - . | 158.4 Blue Ridge | - - b839p - . . . 956 .
+. . 930 f258 - . - - . | 160.6 Osman {♁} | - - b836p - . . . 950 .
+. . 940 f301 - . - - . | 162.3 Lotus {♁} | - - b834p - . . . 946 .
+. . 955 f306 - . - - . | 165.5 Foosland {♁} | - - b829p - . . . 940 .
+. . 1035 320 i425 . - - . | 173.6 Gibson City {+ ♁} | - - 820p 218 . . . 920 .
+. [74] 1105 f332 - . - - . | 181.7 Sibley {♁} | - - b812p - . . [75] 831 .
+. Fht. 1120 f340 - . - - . | 186.3 Strawn {♁} | - - b752p - . . Fht. 755 .
+. AM 1150 352 455 . - 350p . | 193.3 ar Forrest {+ ♁} lv | 1257p - 740p 151 . . PM q730 .
+. q600 AM 402 459 . - 350p . | 193.3 lv Forrest ar | 1257p - 736p 147 . . 1230p AM .
+. 630 . f412 - . - - . | 198.3 Wing {♁} | - - b730p - . . 1155 . .
+. 645 . f422 - . - - . | 203.3 Saunemin {♁} | - - b724p - . . 1145 . .
+. 659 . f432 - . - - . | 209.1 Emington {♁} | - - b718p - . . 1135 . .
+. 715 . f442 - . - - . | 213.5 Campus {♁} | - - b713p - . . 1125 . .
+. 730 . f453 - . - - . | 219.7 Reddick {♁} | - - b706p - . . 1105 . .
+. 745 . f504 - . - - . | 225.9 Essex {♁} | - - b659p - . . 1050 . .
+. f759 . f515 - . - - . | 231.5 Custer Park | - - b653p - . . f1035 . .
+. 805 . f519 - . - - . | 232.8 Ritchie {♁} | - - b651p - . . 1027 . .
+. 825 . f529 - . - - . | 238.7 Symerton {♁} | - - b645p - . . 1008 . .
+. 845 . 548 - . - - . | 246.1 Manhattan {♁} | - - b637p - . . 945 . .
+. 905 . f557 - . - - . | 251.1 Brisbane {♁} | - - b631p - . . 920 . .
+. - . f559 - . - - . | 252.1 Steele {♁} | - - b- - . . - . .
+. f925 . f606 - . - - . | 255.6 Marley {♁} | - - b626p - . . f850 . .
+. 955 . 653 i648 . - - . | 262.5 Orland Park {♁} | - - 617p - . . 838 . .
+. - . f- - . - - . | 264.5 Southmoor | - - f- - . . - . .
+. 1005 . 659 - . - - . | 265.8 Palos Park | - - 611p - . . 830 . .
+. 1015 . 703 - . - - . | 267.9 Worth | - - 607p - . . 825 . .
+. 1030 . 706 - . - - . | 269.3 Chicago Ridge {♁} | - - 604p - . . 820 . .
+. f1040 . 712 - . - - . | 270.9 Oak Lawn | - - 601p - . . 815 . .
+. 1050 . 718 - . - - . | 273.5 Ashburn {♁} | - - 557p - . . 805 . .
+. 1115 . 722 - . - - . | 274.9 Landers | - - 553p - . . √800 . .
+. AM . 726 - . - - . | 275.6 Western Avenue | - - 551p - . . AM . .
+. . . 729 - . - - . | 276.6 Ashland Avenue | - - 548p - . . . . .
+. . . 733 - . - - . | 277.1 Racine Avenue | - - 545p - . . . . .
+. . . 736 - . - - . | 277.6 Halsted Street | - - 543p - . . . . .
+. . . 739 730 . 955p 525p . | 279.1 Englewood (63d St.) {+ ♁} | 1129 z459p 540p 1204 . . . . .
+. . . 744 r734 . - - . | 281.1 Forty-seventh Street {♁} | - - 535p - . . . . .
+. . . 757 745 . 1010p 540p . | 285.7 ar Chicago (Dearborn Station.) {+ ♁ rail-auto} lv | *1115 *445p †525p *1150p . . . . .
+. . . AM AM . PM PM . | ^ (Central time.) | AM PM PM PM . . . . .

@@ -1,0 +1,102 @@
+format: 2
+page: rail_0219
+printed: 209
+kind: timetable
+company: New York Central System
+text: The Water Level Route—You Can Sleep
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday.
+♮ = Daily, except Saturday and Sunday.
+f = Stops on signal to receive or discharge passengers.
+h = Stops on signal to receive passengers.
+i = Stops only to discharge passengers.
+k = Saturday only.
+n = Stops Saturday only to discharge passengers.
+o = Cortlandt St. Ferry will not operate Sunday.
+u = Stops on Saturday only.
+x = Stops to receive or discharge New York passengers.
+y = Daily, except Sunday and Monday.
+● = Runs Saturday and Sunday only.
+♯ = No baggage carried on Sunday.
+■ = Connection from Cortlandt St. Ferry Saturday only.
+◆ = This train does not carry baggage.
+⊡ = Ferry service is operated between Newburgh and Beacon throughout the year. Bus service is operated between Catskill and Hudson, connecting at Catskill for certain Catskill Mountain points throughout the year.
+r = ? not explained
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Eastern Standard time.
+[note] Continued on following page.
+
+[table 80] New York to West Point, Newburgh, Highland, Kingston, Catskill and Albany
+at: 0.07 0.09 0.89 0.88
+date: 1947-12-07
+clock: Eastern
+cols: | 19 61 67 9 409 401 99 11 1 41 21 39 7 43 201 25 55 29 59 97 81 209 13 69 71 207 83 45 173 73 57 221 85 213 91
+reads: down
+| ^ [LEAVE | . . . . . . . . . . . . . ♯ ◆ . ◆ . ◆ . ◆ ◆ . . ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆
+| New York {+ rail-auto} | ◆ ◆ ◆ . ◆ ◆ . AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| Foot Cortlandt St. | AM AM AM AM AM AM . †633 ■750 †815 ♮840 †1000 †1045 ■1220p k1240p ■1240p k100p k125p k125p ■220p k300p †335p †335p o410p ♮445p ♮445p †500p ♮515p ♮515p ♮515p ■515p ♮515p ♮515p ♮530p ♮545p
+| Foot West 42d St. | y1201 *1210 *105 †245 †315 †540 . 645 ●815 830 915 1015 1125 *1235p 1258p ●1258p 122p 135p 145p *235p 315p 350p 350p *425p 505p 505p 517p 530p 536p 536p ●536p 536p 536p 545p 603p
+| 0 Weehawken {+} | 1214 1221 119 259 329 554 . 704 829 844 929 1034 1137 1249p 109p 114p 134p 159p 202p 249p 329p 404p 409p 439p 516p 519p 531p 543p 546p 549p 549p 552p 555p 559p 614p
+| 2 North Bergen | - 1227 125 - 335 - . - - 850 - 1040 - 1255p 115p - - - 208p 255p - 410p - 445p - 525p ru - - - - - - - 620p
+| 6 Little Ferry | - 1233 131 - f341 - . - - 856 - 1048 - 101p 121p - 146p - 214p 302p 341p 416p - 452p - 533p 543p - - - 601p - 608p 612p 626p
+| 7 Ridgefield Park | - 1236 134 - 344 608 . 718 - 900 - 1052 - 103p 124p - 149p - 217p 305p 344p 419p - 455p - 536p 546p - - - 604p - 611p 616p 629p
+| 8 West View | - 1237 135 - f345 f620 . - - 901 - 1053 - 105p 125p - 150p - 218p 306p 346p 420p - 456p - 538p 547p - - - 605p - 612p 617p 630p
+| 8 Bogota (Hackensack) | - 1240 138 - f348 622 . 723 h843 905 h945 1057 - 108p 128p - 153p - 221p 310p 349p 423p - 500p - 541p 550p - - - 608p 607p 615p 621p 633p
+| 10 Teaneck | - 1243 141 - f351 630 . 727 - 908 - 1101 - 111p 131p - 156p - 224p 313p 353p 426p - 504p - 544p 553p - - - 611p 611p 618p 625p 636p
+| 11 West Englewood | - 1246 144 - 354 642 . 731 - 912 - 1105 - 114p 134p - 159p - 227p 316p 357p 429p - 508p - 548p 556p - - - 615p 615p 621p 628p 639p
+| 12 Bergenfield | - 1249 147 - 404 650 . 735 - 915 - 1109 - 117p 137p - 202p - 230p 320p 400p 432p - 512p 535p 552p 600p - - 609p 619p - 624p 632p 642p
+| 13 Dumont | - 1252 150 321 407 658 . 739 850 918 952 1113 1159 120p 140p 136p 205p - 233p 323p 403p 435p - 515p 538p 555p 603p - - 613p 623p 622p 628p 635p 645p
+| 15 Haworth | - 1255 153 - x411 703 . 743 - 921 - 1117 - 123p PM - 208p - 236p 326p 406p PM - 519p 542p PM PM - 611p 617p 627p PM PM 639p PM
+| 16 Harrington Park | - 1258 156 - x414 707 . 747 - 925 - 1121 - 127p . - 211p - 240p 329p 409p . - 523p 546p . . - 615p 621p 631p . . 643p .
+| 18 West Norwood | - 101 f159 - x417 711 . 751 - 928 - 1125 - 130p . - 214p - 243p 332p 412p . - 526p 550p . . - 619p 624p 634p . . 646p .
+| 20 Tappan | - 104 202 - 420 715 . 755 - 932 - 1129 - 134p . - 217p - 247p 336p 415p . - 530p 553p . . - 623p 628p 638p . . 650p .
+| 21 Orangeburg | - 108 205 - 424 AM . 759 900 936 1004 1133 - 138p . 149p 220p - 250p 340p PM . 441p 534p 557p . . - 626p 632p 642p . . PM .
+| 22 Blauvelt | - 112 f208 - x427 . . 803 - 940 - 1137 - 142p . - 223p - 253p 344p . . - 538p 600p . . 615p - 636p 645p . . . .
+| 25 West Nyack | - 116 212 - 434 . . 808 - 945 - 1141 - 146p . 154p 228p 233p 257p 349p . . 448p 543p 605p . . 621p 632p 641p 649p . . . .
+| 27 Valley Cottage | - 121 216 - x448 . ◆ 813 - 950 - 1146 - 151p . - 233p 238p 301p 354p . . 453p 548p 610p . . 626p - 646p 654p . . . .
+| 29 Congers | - 125 220 - 453 . AM 817 - 954 - 1151 - 155p . - 237p 242p 305p 358p . . 458p 553p 615p . . 631p 638p 650p 658p . . . .
+| 33 Haverstraw {+} | 107 132 227 350 502 . †645 830 917 1002 1022 1158 1228p 202p . 208p 245p 249p 312p 406p . . 507p 601p 622p . . 640p 646p 657p 706p . . . .
+| 34 West Haverstraw | - 135 230 353 505 . 648 834 920 1005 1025 1201p 1231p *205p . - 248p 252p 315p 409p . . 510p *605p 625p . . 644p 650p 700p 710p . . . .
+| 35 Stony Point | - AM AM - AM . 652 838 - AM i1028 PM 1235p PM . - PM 256p PM 413p . . 514p PM PM . . 648p PM PM 713p . . . .
+| 37 Tomkins' Cove | - . . - . . 655 843 i925 . x1031 . 1239p . . - . 259p . 416p . . 518p . . . . 652p . . 716p . . . .
+| 40 Jones' Point | - . . - . . 658 848 i928 . i1034 . f1243p . . - . 304p . 420p . . f522p . . . . 656p . . 720p . . . .
+| 41 Iona Island | x123 . . 405 . . 703 853 932 . 1038 . 1248p . . - . 308p . 424p . . 527p . . . . 701p . . 725p . . . .
+| 42 Bear Mountain | - . . - . . 705 856 935 . f1041 . 1251p . . 225p . 311p . 428p . . 530p . . . . 705p . . 728p . . . .
+| 43 Fort Montgomery | - . . - . . 708 859 x937 . x1044 . 1254p . . - . 314p . 431p . . 533p . . . . 708p . . 731p . . . .
+| 47 Highland Falls {+} | 136 . . 417 . . 715 910 943 . i1050 . 104p . . 232p . 323p . 439p . . 542p . . . . 717p . . 739p . . . .
+| 48 West Point {+} | 140 . . 421 . . 718 915 946 . 1053 . 108p . . 235p . 325p . 443p . . 547p . . . . 722p . . 742p . . . .
+| 53 Cornwall {+} | 152 . . 434 . . 727 925 955 . 1103 . 118p . . 245p . 334p . 452p . . 558p . . . . 731p . . 752p . . . .
+| 57 Newburgh {⊡ +} | 202 . . 450 . . 735 935 1005 . 1113 . 130p . . 255p . 343p . 500p . . 618p . . . . 740p . . 800p . . . .
+| 61 Roseton | - . . f457 . . AM AM f1011 . f1119 . 137p . . - . 350p . PM . . f627p . . . . PM . . PM . . . .
+| 64 Cedarcliff | - . . - . . . . f1014 . f1122 . - . . - . 353p . . . . f630p . . . . . . . . . . . .
+| 65 Marlborough | - . . f503 . . . . f1020 . f1126 . 143p . . - . 357p . . . . 633p . . . . . . . . . . . .
+| 69 Milton | - . . 508 . . . . f1026 . f1132 . 149p . . - . 404p . . . . 638p . . . . . . . . . . . .
+| 73 Highland {+} | - . . 518 . . . . 1034 . 1141 . 159p . . 314p . 412p . . . . 645p . . . . . . . . . . . .
+| 79 West Park | - . . f528 . . . . f1043 . f1150 . 207p . . x321p . 420p . . . . 655p . . . . . . . . . . . .
+| 81 Esopus | - . . f533 . . . . f1048 . f1155 . 211p . . f324p . 424p . . . . 700p . . . . . . . . . . . .
+| 83 Ulster Park | - . . f538 . . . . f1053 . f1159 . 215p . . x327p . 428p . . . . f704p . . . . . . . . . . . .
+| 86 Port Ewen | - . . f544 . . . . f1059 . f1204p . n220p . . - . 434p . . . . i709p . . . . . . . . . . . .
+| 89 Kingston arr. {+} | 246 . . 550 . . . . 1105 . 1210p . 225p . . 336p . 440p . . . . 715p . . . . . . . . . . . .
+| 89 Kingston lve. | 301 . . 610 . . . . 1110 . PM . 235p . . 338p . PM . . . . 730p . . . . . . . . . . . .
+| 93 Lake Katrine | - . . 620 . . . . - . . . 243p . . - . . . . . . f738p . . . . . . . . . . . .
+| 96 Mount Marion | - . . 627 . . . . - . . . 248p . . i349p . . . . . . f741p . . . . . . . . . . . .
+| 100 Saugerties {+} | x315 . . 642 . . . . 1125 . . . 258p . . 355p . . . . . . 746p . . . . . . . . . . . .
+| 102 Malden-on-Hudson | - . . 647 . . . . i1128 . . . 303p . . i358p . . . . . . f749p . . . . . . . . . . . .
+| 105 Alsen | - . . 654 . . . . - . . . 308p . . - . . . . . . f753p . . . . . . . . . . . .
+| 111 Catskill {⊡ +} | 335 . . 715 . . . . 1141 . . . 323p . . 417p . . . . . . 805p . . . . . . . . . . . .
+| 115 West Athens | - . . 725 . . . . - . . . 333p . . - . . . . . . f812p . . . . . . . . . . . .
+| 121 Coxsackie | x349 . . 735 . . . . 1154 . . . 343p . . 430p . . . . . . 820p . . . . . . . . . . . .
+| 125 New Baltimore | - . . 745 . . . . - . . . 351p . . - . . . . . . f825p . . . . . . . . . . . .
+| 128 Ravena arr. | 358 . . 755 . . . . 1205p . . . 401p . . 440p . . . . . . 832p . . . . . . . . . . . .
+| 128 Ravena lve. | AM . . 755 . . . . 1205p . . . 401p . . 440p . . . . . . 832p . . . . . . . . . . . .
+| 133 Selkirk | . . . 807 . . . . - . . . 411p . . - . . . . . . f842p . . . . . . . . . . . .
+| 136 Wemple | . . . 812 . . . . - . . . f416p . . - . . . . . . - . . . . . . . . . . . .
+| 138 Glenmont | . . . 820 . . . . - . . . f420p . . - . . . . . . - . . . . . . . . . . . .
+| 142 Albany (Union Station) arr. {+ rail-auto} | . . . 830 . . . . 1235p . . . 430p . . 505p . . . . . . 900p . . . . . . . . . . . .
+| ^ | . . . AM . . . . PM . . . PM . . PM . . . . . . PM . . . . . . . . . . . .

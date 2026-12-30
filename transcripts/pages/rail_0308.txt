@@ -1,0 +1,141 @@
+format: 2
+page: rail_0308
+printed: 298
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+b = Stops only on notice to conductor to discharge passengers.
+d = Stops only to discharge passengers.
+e = Passengers for Pennsylvania Station transfer at Newark.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+h = Stops daily, except Sunday.
+i = On Saturday leaves 3 40 p.m.
+k = Saturday only.
+o = Passengers change at North Philadelphia Station.
+r = Stops only on notice to agent or conductor to receive or discharge passengers for or from points on the Pennsylvania R.R.
+y = Stops week-days except Saturday.
+○ = No checked baggage handled on this train on Sunday.
+◊ (printed as a diamond with a dot inside) = No checked baggage between Washington and Trenton.
+■ = No checked baggage between Philadelphia and Trenton.
+□ = No checked baggage handled on this train.
+△ = Located on opposite side of river and connected by bridge.
+Ψ (trident) = No checked baggage between New York and Trenton.
+♮ = Daily, except Saturday and Sunday.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 23] NEW YORK DIVISION—ADDITIONAL TRAINS BETWEEN PHILADELPHIA AND TRENTON.
+at: 0.11 0.135 0.95 0.335
+date: 1948-02-16
+clock: Eastern Standard
+reads: down
+cols: | 254 3854 258 266 262 272 268 286 270 3878 278 274 252
+| Philadelphia {rail-auto} [LVE | . □ . . □ □ □ . . □ †□ □ .
+| Philadelphia {rail-auto} [LVE | AM . AM . . PM PM . PM . . . PM
+| 0 Broad Street Sta. {+} | †546 AM †810 PM PM †304p †430p PM †516p PM o800p *940p *1145p
+| Broad St. Sub'n Sta. {+} | . †711 . *1210p k121p . . §505p . †615p . . .
+| Pa. Sta. (30th St.) {+} | 549 714 814 1215p 124p 308p 434p 508p 519p 618p o804p 943p 1152p
+| 5.5 No. Philadelphia {+} | 558 722 824 1225p 133p 316p 442p 517p 528p 627p 827p 952p 1201
+| 6.6 North Penn | 600 724 826 - - - 444p - 531p - - - -
+| 8.7 Frankford Junc. {+} | 604 727 829 1230p 138p 323p 449p 523p 534p 632p f833p 957p 1206
+| 9.6 Frankford | 606 729 832 h1232p 140p 325p 452p f525p 536p 634p - 959p 1209
+| 10.3 Bridesburg | 608 731 834 f1234p - 328p 455p f527p 539p 636p f835p 1001p 1212
+| 11.1 Wissinoming | 610 733 836 f1236p f143p 330p 457p f529p 541p - - - f1213
+| 12.2 Tacony {+} | 612 735 839 f1238p 144p 332p 458p 531p 544p f639p f838p 1004p f1215
+| 13.3 Holmesburg Jn. | 615 737 843 f1241p f146p f335p 501p f534p 547p - - - f1218
+| 15.8 Torresdale {+} | f618 740 847 f1244p 149p 338p 504p 537p 551p 644p f844p 1010p f1222
+| 16.8 Andalusia | - - 850 f1246p f152p 340p f507p - 555p 646p f846p f1012p -
+| 17.9 Cornwells Heights {+} | 621 743 853 f1248p 155p 342p 510p 540p 558p 648p f849p f1014p f1226
+| 19.1 Eddington {+} | - 745 f856 b1250p 157p f344p 513p - 601p 650p f851p f1017p -
+| 20.8 Croydon {+} | 625 747 859 f1252p 200p 347p 516p 543p 604p 653p f854p f1020p 1231
+| 23.6 Bristol {+} | 630 751 906 1257p 204p 351p 520p 547p 608p 657p 858p 1024p 1235
+| 25.7 Edgely | 633 f754 - f100p f207p 354p f523p 550p 611p 700p f901p f1027p f1238
+| 26.9 Tullytown {+} | f635 756 f911 - f209p f356p 525p 552p 614p f702p - f1029p f1240
+| 31.9 Morrisville | f641 f802 - - f215p - f531p - 620p f708p - - -
+| 33.3 Trenton {+ rail-auto} [ARRIVE | 644 805 918 110p 220p 405p 534p 559p 624p 711p 910p 1036p 1248
+
+[table 23b] NEW YORK DIVISION—ADDITIONAL TRAINS BETWEEN PHILADELPHIA AND TRENTON. (Trenton to Philadelphia)
+at: 0.11 0.335 0.95 0.54
+date: 1948-02-16
+clock: Eastern
+reads: down
+cols: | 3853 253 3857 255 285 257 3859 261 263 287 275 289
+| | . . □ . . . □ . . . . .
+| [LEAVE | AM AM AM AM AM AM PM PM PM PM PM PM
+| Trenton | †615 †708 ♮735 †813 §943 †943 †1210p †408p †505p §635p †938p §1040p
+| Morrisville | f618 711 738 - - - - - f508p - - -
+| Tullytown | f624 717 f743 f820 - f950 f1218p 415p - f642p f945p f1047p
+| Edgely | 627 720 745 - - f952 f1220p 417p - 644p f947p -
+| Bristol | 632 725 748 825 954 956 1223p 422p 518p 647p 950p 1052p
+| Croydon | 636 729 752 - 958 1000 1227p 426p 522p 651p f954p f1056p
+| Eddington | 639 732 f755 - - - 1230p f429p 525p 653p - -
+| Cornwells Heights | 642 735 757 832 1001 1004 1233p 434p 528p 656p f958p f1100p
+| Andalusia | 644 738 759 - - 1007 f1235p - - - f1000p -
+| Torresdale | 647 741 802 836 1005 1010 1238p 439p 532p 659p f1002p 1105p
+| Holmesburg Junction | 652 746 806 - - f1015 f1242p 443p 536p - f1006p f1110p
+| Tacony | 654 748 - - - f1017 - 445p 537p f704p f1008p f1112p
+| Wissinoming | 656 751 809 - - - - f447p f539p - f1010p f1114p
+| Bridesburg | 658 753 - - - - f1247p 449p f541p - f1012p f1116p
+| Frankford | 701 756 812 - - - f1249p 451p f542p f708p - -
+| Frankford Junction | 703 758 814 - - f1021 f1251p 453p 544p - f1015p f1119p
+| North Penn | 708 802 - - - - - 456p - - - -
+| North Philadelphia | 712 805 820 850 1018 1026 1256p 459p 551p 715p d1020p 1124p
+| Penna. Sta. (30th St.) | 721 815 829 900 1026 1034 105p 507p 559p 723p d1030p 1133p
+| Broad St. Sub'n Sta. | . . 832 . 1029 . 108p . . 726p 1033p 1136p
+| Broad Street Station | 725 819 AM 905 AM 1039 PM 511p 602p PM PM PM
+| Philadelphia. [ARR. | AM AM . AM . AM . PM PM . . .
+
+[table 24] NEW YORK DIVISION.—BELVIDERE BRANCH.
+at: 0.11 0.545 0.66 0.945
+date: 1947-11-24
+clock: Eastern
+cols: 2372 586 | 2359 585
+. ◊ | ^ LEAVE] [ARRIVE | ◊ ◊
+†200p §445 | 0 Washington {rail-auto} | 1130 1025p
+242p 530 | 40.1 lv Baltimore (Pa.Sta.) {rail-auto} arr | 1045 942p
+453p d810 | 168.5 arr Trenton (Clinton St.) {rail-auto} lv | 831 733p
+---
+Ψ Ψ | lv New York {+ rail-auto} arr | Ψ .
+†400p §830 | 0 Pennsylvania Station | e910 820p
+i345p 818 | Hudson Terminal (H.& M.R.R.) | 910 831p
+414p 845 | 10.0 lv Newark {+ rail-auto} arr | 850 803p
+500p 930 | 58.1 arr Trenton (Clinton St.) {rail-auto} lv | 753 716p
+---
+. ■ | lv Philadelphia {rail-auto} arr | ■ ■
+■ §905 | 0 Broad Street Station {+} | 840 749p
+†417p 909 | Penna. Sta. (30th St.) {+} | d836 d745p
+426p 917 | 5.5 North Philadelphia {+} | d828 d736p
+453p 943 | 33.3 arr Trenton (Clinton St.) {rail-auto} lv | 801 708p
+---
+†515p §946 | 0 lv Trenton (Clinton St.) {+ rail-auto} arr | 745 650p
+521p - | 1.6 Warren Street | 739 643p
+532p - | 9.4 Washington Crossing | 727 -
+- - | 10.5 Titusville | - -
+548p 1015 | 16.2 Lambertville (New Hope△) {+} | 717 620p
+555p f1020 | 19.3 Stockton {+} | 711 613p
+f601p - | 22.6 Raven Rock | f706 -
+f606p f1027 | 24.3 Byram {+} | 703 f605p
+618p 1037 | 31.5 Frenchtown {+} | 652 555p
+625p f1043 | 35.0 Milford {+} | 644 548p
+f636p - | 41.8 Riegelsville {+} | - f539p
+- - | 45.3 Carpenterville | - -
+650p 1109 | 50.5 arr Phillipsburg {brace with Easton} lv | †619 525p
+. 1109 | 50.5 lv Easton△ {brace with Phillipsburg} arr | . 525p
+. - | 57.7 Martin's Creek {+} | . -
+. f1133 | 64.5 Belvidere {+} | . 502p
+. - | 67.7 Manunka Chunk | . -
+== (Delaware, Lack. & West.R.R.)
+. f1144 | 69.5 arr Delaware lv | . f450p
+. 1148 | Portland | . 446p
+. 1156 | 78.1 arr Water Gap lv | . 438p
+. 1205p | 82.5 arr Stroudsburg lv | . 430p
+. 1226p | 82.5 lv Stroudsburg arr | . 414p
+. 1249p | 95.5 Cresco | . 356p
+. r108p | 103.5 Pocono Summit | . r344p
+. 147p | 134.0 Scranton | . §300p
+. . | ^ [ARRIVE] [LEAVE | . .

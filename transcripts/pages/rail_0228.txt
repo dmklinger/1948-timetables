@@ -1,0 +1,129 @@
+format: 2
+page: rail_0228
+printed: 218
+kind: timetable
+company: New York Central System
+text: The Water Level Route—You Can Sleep
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+b = Hudson Division connection does not carry baggage
+f = stops on signal to receive or discharge passengers
+h = stops regularly, but only to receive passengers
+i = stops on signal to discharge passengers only
+k = Saturday only
+n = daily, except Sunday—on Saturday Hudson Division connection leaves Grand Central Terminal 612 p.m.
+p = passengers for Putnam Division make connection at Morris Heights
+w = stops only February 23
+z = on holidays Hudson Division connection operates thirteen minutes later
+○ = Passengers for Hudson Division make connection at University Heights
+⊡ = No baggage handled at Sedgwick Avenue
+♮ = Daily, except Saturday and Sunday
+♦ = Does not carry baggage
+● = On Saturday Hudson Division connection leaves Grand Central 2 minutes earlier
+■ = Will not run February 23
++ = Coupon stations
+{rail-auto} = Rail-Auto Service available at this point
+⊙ = Note: Beaver Hill is eight-tenths of a mile west of Elmsford
+
+[table 90] New York, Yorktown Heights, Lake Mahopac-Brewster—Via High Bridge
+at: 0.09 0.15 0.95 0.505
+date: 1947-12-07
+clock: Eastern Standard
+reads: down
+cols: | 101 141 533 129 111 151 119 537 155 105 157 159 107 135 137 121 183 129@2 193 197
+| ^ | p . . b b b ■ . ■♦ ♦ ■♦ ■♦ ♦ ♦ ♦ ♦ . ♦ ♦ ♦
+| ^ LEAVE New York— {rail-auto} | AM PM . PM PM PM PM . PM †PM PM PM PM PM PM PM AM PM PM PM
+| Grand Cent. Term. {+} | †729 k1235p . ♮104p k123p k304p †434p . ♮503p ●519p ♮535p ♮554p n627p ♮713p †1005p †1143p §832 §104p §530p §1057p
+| 125th Street {+} | h739 h1245p . 114p h133p 314p h444p . 513p ●529p h545p 604p 637p 723p 1015p 1153p 842 114p h540p h1107p
+| The Bronx (138th St.) {+} | h741 h1247p . 116p h135p 316p h446p . - ●531p - 606p 639p 725p 1017p - 844 116p h542p h1109p
+| ar High Bridge | - 1251p . 120p 139p 320p 450p . 519p ●536p 551p 610p n643p 729p 1022p 1159p 849 120p 547p 1113p
+---
+| 0 lv Sedgwick Ave {⊡} | †739 k1248p . ♮115p k137p k319p †448p . ♮518p †533p ♮549p ♮606p †643p ♮726p †1018p †1155p §854 §115p §542p §1110p
+| 1 lv High Bridge | 744 1254p . 121p 142p 324p 453p . 523p 538p 555p 612p 648p 731p 1023p 1201 900 121p 548p 1116p
+| 2 Morris Heights | 746 - . - - - 455p . - - - - - - - 1203 - - - -
+| 3 University Heights | - - . - - - 457p . - 541p - - - - - - - - - -
+| 5 Van Cortlandt | 753 102p . 128p 149p 331p 501p . 529p 544p 601p 618p 655p 738p 1030p 1208 907 128p 555p 1123p
+| 7 Lincoln | f758 107p . 133p 154p 336p 506p . 534p 550p 606p 623p 700p 742p 1035p f1213 f912 133p 600p 1128p
+| 8 Dunwoodie | 803 110p . 137p 158p 340p 510p . 538p 554p 611p 626p 705p 746p 1039p 1217 916 137p 604p 1132p
+| 10 Bryn Mawr Park | 806 113p . 140p 201p 343p 513p . 542p 557p 615p 630p 708p 750p 1042p 1220 919 140p 607p 1135p
+| 11 Nepperhan | 810 116p . 143p 204p 346p 516p . 545p 600p 618p 633p 712p 753p 1045p 1223 922 143p 610p 1138p
+| 11 Gray Oaks | f812 118p . f145p 206p 348p 518p . 548p 602p 620p 635p 714p 755p 1047p 1225 f924 f145p 612p f1140p
+| 12 Nepera Park | 814 120p . f147p 208p 350p 520p . f550p 604p 622p 637p 716p 757p 1049p f1227 926 f147p 614p 1142p
+| 13 Mount Hope | 821 123p . 150p 211p 352p 523p . 554p 608p 626p 640p 719p 800p 1052p 1230 929 150p 617p 1145p
+| 14 Chauncey | 826 f125p . 153p f214p 355p - . - w- f628p f643p - 803p f1055p f1233 932 153p 620p 1148p
+| 15 Ardsley | 834 127p . 155p 216p 357p 528p . 558p 612p 631p 645p 724p 805p 1057p 1235 934 155p 623p 1150p
+| 16 Woodlands | f837 f130p . f157p f218p f359p - . - f614p f634p f647p - - f1059p - f936 f157p f626p f1152p
+| 17 Worthington | f839 f133p . f200p f221p f401p - . - f617p f637p f650p f729p f810p f1102p f1240 f939 f200p f629p f1155p
+| 18 Elmsford (See Note ⊙) | 842 136p . 203p 224p 404p 535p . 604p 621p 641p 655p 732p 813p 1105p 1244 942 203p 632p 1158p
+| 21 East View | 847 143p . 210p 231p 411p 540p . f609p f626p f648p - f738p - f1111p f1250 949 210p 637p 1205
+| 24 Graham | f854 f150p . f217p f238p f418p - . f616p f633p - f711p - - f1118p f1257 f956 f217p f644p f1212
+| 26 Briarcliff Manor | 858 153p . 220p 241p 422p 551p . 620p 637p f701p 716p 749p 828p f1121p 101 1000 220p 648p 1215
+| 29 Millwood | 904 159p . 227p 248p 429p 558p . 627p f644p f708p f725p f755p f835p f1127p 107 1007 227p 655p 1221
+| 31 Kitchawan | 909 204p . 232p 253p f434p 603p . f632p f649p f713p f729p f800p f840p f1132p f112 1012 232p 700p f1226
+| 32 Croton Lake | f912 f206p . f235p f256p f437p f606p . f635p f652p f716p f731p f802p f842p f1134p f115 f1015 f235p 703p f1228
+| 34 Croton Heights | f916 f210p . f239p f300p f440p f609p . f638p f655p f719p f734p f805p f845p f1137p f119 f1019 f239p f706p f1231
+| 36 Yorktown Heights | 921 215p . 243p 304p 445p †613p . 642p 659p 723p 739p 809p 849p 1141p 123 1025 243p 710p 1235
+| 37 Amawalk | 924 PM . PM 308p PM ♮618p . PM f702p PM PM PM PM PM AM f1028 PM PM AM
+| 39 Granite Springs | 928 . ♦ . f313p . ♮622p ■♦ . f707p . . . . . . f1032 . . .
+| 41 Baldwin Place | 933 . PM . 318p . ♮627p PM . f712p . . . . . . f1037 . . .
+| 43 Lake Mahopac | 948 . k238p . 324p . ♮633p ♮640p . 722p . . . . . . 1050 . . .
+| 44 Mahopac | 952 . f240p . PM . PM 642p . f724p . . . . . . f1052 . . .
+| 46 Crafts | f1000 . 246p . . . . f648p . f728p . . . . . . f1056 . . .
+| 48 Carmel | 1012 . 252p . . . . 654p . 733p . . . . . . 1101 . . .
+| 51 Tilly Foster | 1019 . i258p . . . . i700p . f738p . . . . . . f1106 . . .
+| 53 Brewster | 1035 . PM . . . . PM . 751p . . . . . . 1115 . . .
+| ^ ARRIVE | AM . . . . . . . . PM . . . . . . AM . . .
+
+[table 90] Brewster-Lake Mahopac, Yorktown Heights, New York—Via High Bridge (southbound)
+at: 0.09 0.505 0.80 0.855
+date: 1947-12-07
+clock: Eastern
+reads: down
+cols: | 150 120 152 102 122 154 104 630 124 128 132 134 108 170 190 194 196
+| ^ | . . . ♦ . . . ■♦ . . . . . . . . .
+| ^ LEAVE | . . . AM . . . AM . . . . PM . . . PM
+| Brewster | . . . †547 . . . †653 . . . . †525p . . . §725p
+| Tilly Foster | . . . f555 . . . f701 . . . . 534p . . . f735p
+| Carmel | . . . 600 . . . 709 . . . . 539p . . . 741p
+| Crafts | . . . f605 . . . - ■♦ . . . f545p . . . f747p
+| Mahopac | . . . f609 . . . f721 AM . . . 549p . . . f752p
+| Lake Mahopac | . . . 611 . . . 726 †732 . . . 551p . . . 800p
+| Baldwin Place | . . . 619 . . . AM 739 . . . 600p . . . f810p
+| Granite Springs | ■♦ ♦ ■♦ f624 ■♦ ○♦ ■♦ . 743 . . . 604p ♦ ♦ ♦ 815p
+| Amawalk | AM AM AM f629 AM AM AM . 748 AM PM PM 609p AM PM PM f820p
+| Yorktown Heights | †505 †557 †616 632 †655 †719 †732 . 751 †934 k341p ♮353p 613p §829 §355p §530p 823p
+| Croton Heights | f509 f601 f620 f636 f659 f722 f736 . f754 f938 f345p f357p f617p f832 f359p f534p f827p
+| Croton Lake | f512 f604 f623 f639 f702 f725 - . f757 f941 f348p f359p f620p f835 f402p f538p f830p
+| Kitchawan | f515 f606 f625 f642 f705 f728 f742 . f759 f943 f350p f402p 622p f837 404p f541p f832p
+| Millwood | 520 610 f630 647 f710 f732 f746 . 803 947 354p 406p 627p 841 408p 546p 836p
+| Briarcliff Manor | 527 617 636 654 717 739 752 . 809 954 401p 413p 637p 848 415p 553p 843p
+| Graham | f530 f621 f639 f658 f720 w- f756 . - f958 - - - f851 f418p f557p f847p
+| East View | 537 f628 f646 f705 f727 w- 803 . - 1005 411p 424p 648p 858 425p 604p 854p
+| Elmsford (See Note ⊙) | 543 633 651 710 732 755 808 . 828 1010 417p 429p 655p 903 430p 610p 859p
+| Worthington | f546 636 655 w- f736 w- f811 . - f1013 f420p f431p f657p f906 f433p f613p f902p
+| Woodlands | f548 - f658 w- f738 w- f814 . - 1015 f423p f433p f659p f908 f435p f616p f905p
+| Ardsley | 551 641 701 716 741 801 816 . 834 1018 425p 436p 701p 910 437p 620p 907p
+| Chauncey | f554 f644 f704 w- f743 w- f818 . - 1021 428p 439p 703p 912 f439p f622p 910p
+| Mount Hope | 556 646 707 722 745 w- 821 . - 1023 431p 442p f705p 914 441p 624p 912p
+| Nepera Park | 559 649 711 726 749 w- 824 . - 1026 f434p f445p f707p 917 445p 627p 915p
+| Gray Oaks | 601 651 713 728 751 w- 826 . 842 f1028 f436p f447p f708p f919 f448p f629p f917p
+| Nepperhan | 604 653 715 731 754 w- 828 . - 1030 438p 449p 712p 922 451p 632p 920p
+| Bryn Mawr Park | 607 656 718 735 759 w- 831 . 846 1033 441p 452p 717p 926 455p 635p 924p
+| Dunwoodie | 610 700 720 738 803 w- 834 . 849 1037 446p 455p f720p 929 458p 638p 927p
+| Lincoln | 614 703 723 741 807 w- 837 . - 1040 f450p f458p f723p f932 f502p f642p f930p
+| Van Cortlandt | 618 707 729 747 812 821 841 . - 1044 455p 502p 727p 936 507p 647p 936p
+| University Heights | - - 733 w- - 825 - . 858 - - - - - - - -
+| Morris Heights | 623 - 735 w- - 827 - . - - 459p 506p - - - - -
+| ar High Bridge | 625 713 738 753 819 w- 847 . 901 1051 501p 508p 735p 943 513p 653p 943p
+| ar Sedgwick Ave. {⊡} | 628 716 741 757 822 832 850 . 904 1056 504p 511p 738p 947 518p 657p 947p
+---
+| lv High Bridge | 635 715 742 z755 822 - 853 . 903 b1053 b520p b520p b822p 946 520p 702p 957p
+| The Bronx (138th St.) | 640 i720 747 - - - 857 . - - i527p i527p b828p - i527p 709p 1002p
+| 125th Street | 643 722 749 iz803 i829 i837 859 . i910 b1100 i529p i529p b830p 953 i529p 711p 1004p
+| New York (G. C. T.) | 654 733 800 z814 840 848 910 . 921 b1112 b540p b540p b842p 1004 540p 722p 1016p
+| ^ ARRIVE | AM AM AM AM AM AM AM . AM AM PM PM PM AM PM PM PM

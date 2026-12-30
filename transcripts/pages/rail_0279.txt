@@ -1,0 +1,60 @@
+format: 2
+page: rail_0279
+printed: 269
+kind: timetable, equipment
+company: Pennsylvania Railroad
+text: Serving the Nation
+text: Daily Through Sleeping Car Service. Oklahoma, Texas from New York-Philadelphia. Via Pennsylvania Railroad, Frisco Lines, M-K-T Lines
+
+[signs]
+■ = Example Monday.
+↓ = the train runs on down the column (arrow)
+↑ = the train runs on up the column (arrow)
+» = ditto (in the columns Example: the day above)
+
+[note] From beginning to end, a fine, cool ride in an air-conditioned sleeping car-without a single change to make! Not a connection to worry about, no repacking and unpacking to do. Make your room or berth your home for the entire journey-from the heart of New York to the heart of Oklahoma or Texas!
+[note] To enjoy this convenient service, board The American of the Pennsylvania Railroad which takes you to St. Louis, where your car becomes a part of The Meteor of the Frisco Lines if you are going to Oklahoma-or of the Texas Special of the Frisco and M-K-T Lines, if your destination is Texas. Schedules in both directions as convenient as the through service!
+[skipped] route map: New York, Washington, St. Louis, Tulsa, San Antonio
+
+[table PF] SCHEDULE.
+at: 0.45 0.49 0.92 0.85
+clock: Eastern to Dayton; Central from Richmond
+cols: Ex American-Meteor American-TexasSpecial | Meteor-American TexasSpecial-American Ex
+days: - Dly Dly | Dly Dly -
+name American-Meteor = The American - The Meteor
+name American-TexasSpecial = The American - Texas Special
+name Meteor-American = The Meteor - The American
+name TexasSpecial-American = Texas Special - The American
+kind Ex = example day
+. PM PM | ^ (Eastern time.) | AM AM .
+Sun 750p 750p | 0 lv New York (Pa. Sta.) (P.R.R.) ar | 800 800 Tue
+» 805p 805p | 10 Newark, N.J. | 742 742 »
+» 919p 919p | 86 North Phila., Pa | 620 620 »
+» 1120p 1120p | 195 Harrisburg | 420 420 »
+Mon 143 143 | 325 Altoona | 155 155 »
+» 425 425 | 439 Pittsburgh | 1115p 1115p Mon
+» 835 835 | 630 Columbus, O | 656p 656p »
+» 1002 1002 | 701 Dayton | 529p 529p »
+= (Central time.)
+» 953 953 | 742 Richmond, Ind (P. R.R.) | 340p 340p »
+» 1105 1105 | 811 Indianapolis | 225p 225p »
+» 1237p 1237p | 883 Terre Haute | 1258p 1258p »
+» 340p 340p | 1051 ar St. Louis, Mo. (Un. Sta.) lv | 1000 1000 »
+» 617p 530p | 1051 lv St. Louis, Mo. (Un. Sta.) (Frisco.) ar | 759 830 »
+Tue 1201 ■1055p | 1290 ar Springfield, Mo lv | 130 245 »
+» 525 ↓ | 1476 ar Tulsa, Okla lv | 800p ↑ Sun
+---
+. AM ↓ | ^ (Central time.) | PM ↑ .
+Tue . 330 | 1477 ar Muskogee, Okla (M.-K.-T.) lv | . 1020p Sun
+» . 710 | 1634 Denison, Tex | . 655p »
+» . 955 | 1740 Dallas (Un. Sta.) | . 415p »
+» . 1230p | 1840 Waco | . 135p »
+» . 320p | 1950 Austin | . 1045 »
+» . 535p | 2033 ar San Antonio lv | . 845 »
+. . PM | ^ | . AM .
+
+[equipment] Through Sleeping Cars
+Sleeping car | New York to Dallas-San Antonio | 8-Sections, 5 Double Bedrooms
+Sleeping car | New York to Tulsa | 10-Sections, 3 Double Bedrooms. (May be occupied until 8 00 a.m.)
+Sleeping car | San Antonio-Dallas to New York | 8-Sections, 5 Double Bedrooms
+Sleeping car | Tulsa to New York | 10-Sections, 3 Double Bedrooms

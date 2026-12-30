@@ -1,0 +1,175 @@
+format: 2
+page: rail_0281
+printed: 271
+kind: timetable, equipment
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+a = Stops only on signal or notice to agent to receive passengers.
+b = Stops only on notice to conductor to discharge passengers.
+c = Stops only to receive passengers.
+d = Stops only to discharge passengers.
+e = Stops only on signal or notice to agent to receive passengers for Pittsburgh and points east.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+i = Stops only to discharge passengers from points west of Pittsburgh.
+k = Saturday only.
+l = Stops only on notice to conductor to discharge passengers from points west of Pittsburgh.
+n = Stops only on signal or notice to agent to receive passengers for points beyond Ft. Wayne.
+o = Stops only on signal or notice to agent to receive passengers for points beyond Crestline.
+v = Stops only to discharge passengers from points west of Philadelphia.
+x = Arrives 5 11 a.m.
+y = Stops only on signal or notice to agent to receive passengers for points south of Harrisburg.
+z = The South Wind, all coach train (seats reserved), for dates of operation, see Table 11.
+Ψ = Bus between New Castle Junction and New Castle; hand baggage only carried.
+● = Stops only to discharge passengers from Pittsburgh and points west.
+♮ = The Florida Arrow (seats reserved), for dates of operation, see Table 11.
+
+[table 1] CHICAGO TO BALTIMORE, WASHINGTON, PHILADELPHIA AND NEW YORK
+at: 0.09 0.16 0.95 0.515
+reads: down
+clock: Central to Fort Wayne; Eastern from Lima
+text: For Equipment Table 1, see pages 279-283.
+cols: | 52 22 70 76 48 58 28 42 2 34 62-72 54 44-144-74 44-74
+name 52 = The Fort Pitt
+name 22 = Manhattan Limited
+name 70 = The Admiral
+name 76 = The Trail Blazer
+note 76 = All-Coach Train. Reclining Seat Coaches (All Seats Reserved).
+name 48 = The General
+note 48 = No coaches or checked baggage.
+name 58 = Liberty Limited
+note 58 = Sleeping Cars and Reserved Seat Coaches.
+name 28 = Broadway Limited
+note 28 = No Coaches.
+name 42 = The Rainbow
+name 2 = Pennsylvania Limited
+name 34 = Valley Special
+note 34 = Runs via Youngstown.
+name 62-72 = The Golden Triangle. The Juniata
+note 62-72 = No checked baggage Pittsburgh to New York.
+name 54 = Gotham Limited
+| (Central time.) | AM AM PM PM PM PM PM PM PM PM PM PM PM PM
+| CHICAGO (Un.Sta.) lve | *830 *1130 *230p *310p *330p *350p *430p *530p *630p *830p *1015p *1120p k1145p ‡1145p
+| Englewood | 845 1145 c245p 325p 345p 405p 445p 545p 645p 845p 1030p 1135p k1159p ‡1159p
+| Gary | 907 a1209p - a347p e407p y427p - a607p - 908p n1051p o1158p - -
+| Valparaiso | 931 - - - - - - e628p - 931p - - §1249 †1249
+| Plymouth | 1015 - - 442p e503p y521p - 710p - - - - 133 133
+| Warsaw | 1045 - - - - - - 735p - 1038p - - - -
+| FORT WAYNE | 1128 203p 451p 539p 600p y618p 651p 817p 853p 1135p 1242 148 255 255
+| Lima (East. time) | 142p 405p 656p 741p - 820p - 1020p - 155 253 - 525 525
+| Upper Sandusky | 227p - - - - - - 1104p - - - - 607 607
+| Bucyrus | 252p - - - - - - - - 258 - - 628 628
+| Crestline | 319p 530p 807p 850p 911p y927p 959p 1140p 1211 355 406 d513 710 710
+| Mansfield | 342p 549p 832p 915p - - - - 1235 419 - - 740 740
+| Orrville | - 652p - - - - - 103 - x640 - - 905 915
+| Massillon | 455p 710p - - - - - - - 706 - - 925 941
+| Canton | 513p 727p 953p 1036p - - - 133 - 740 - 658 947 1007
+| Alliance | 540p 751p - - - - - - - 830 611 - 1018 1043
+| Salem | 556p - - - - - - - - - - 737 1043 1116
+| PITTSBURGH (E.T.) arr | 735p 935p 1149p 1232 1242 1254 126 333 352 1125 800 908 §100p †135p
+| PITTSBURGH (E.T.) lve | PM 955p 1149p 1232 1242 1254 126 333 352 AM 830 915 *200p *200p
+| Johnstown arr | . - - - - - - - - . 1007 1043 336p 336p
+| Altoona | . 1230 225 ●308 316 324 d356 608 627 . 1110 1147 440p 440p
+| HARRISBURG arr | . 300 449 ●532 539 546 d617 832 901 . 149p 214p 707p 707p
+---
+| HARRISBURG lve | . 430 . . . 546 . . 908 . 157p . *715p *715p
+| York arr | . 506 . . . 627 . . 948 . 240p . 753p 753p
+| BALTIMORE (Pa. Sta.) | . 643 . . . d804 . . 1130 . 413p . 935p 935p
+| WASHINGTON arr | . 735 . . . 850 . . 1220p . 500p . 1030p 1030p
+---
+| HARRISBURG lve | . 300 449 ●532 550 AM d617 839 910 . 159p 214p *720p *720p
+| Lancaster arr | . - - - 625 . - 913 944 . 234p 254p 755p 755p
+| Paoli | . - 616 ●657 d715 . l739 1003 1033 . 324p 340p 842p 842p
+| PHILA. Pa. Sta. (30th St.) | . . . . . . . . . . . . . .
+| PHILA. (Broad St. Sta.) | . . . . . . . . . . . . . .
+| No. Philadelphia | . d501 d644 ●724 d745 . d804 d1031 d1100 . d355p d407p 907p 907p
+| Trenton | . 528 i714 - i815 . - v1058 - . - - - -
+| Newark | . 617 804 ●839 d905 . d915 d1144 d1214p . 513p 518p 1024p 1024p
+| Hud. Ter. (H.&M.) | . 641 828 904 925 . 941 1211p 1241p . 537p 543p 1051p 1051p
+| Penna. Station arr | . 635 820 855 925 . 930 1200 1230p . 530p 535p *1040p *1040p
+| NEW YORK (E.T.) | . AM AM AM AM . AM Noon PM . PM PM PM PM
+
+[table 3] CHICAGO, INDIANAPOLIS AND LOUISVILLE
+at: 0.09 0.515 0.52 0.595
+clock: Central
+cols: 306 320 316 304 308 | 315 305 319 309 307
+note 306,307 = The Kentuckian
+note 304,305 = The Florida Arrow. For dates of operation see Table 11.
+note 308,309 = The South Wind. For dates of operation see Table 11.
+note 315 = Chicago Daylight Express
+note 316 = Louisville Daylight Express
+PM PM AM AM AM | ^ LEAVE] [ARRIVE | PM PM PM PM AM
+*1100p *100p *930 ♮900 z810 | 0 Chicago (Un. Sta.) | 325p 635p 850p 1055p 700
+320 500p 205p 1235p 1145 | 202.0 arr Indianapolis lve | 1050 255p 430p 705p 215
+335 515p 215p 1240p 1148 | 202.0 lve Indianapolis arr | 1040 250p 418p 703p 205
+610 750p 445p 245p 155p | 313.1 Louisville | *830 ♮1250p *200p z500p *1130p
+AM PM PM PM PM | ^ ARRIVE] [LEAVE | AM PM PM PM PM
+
+[table 4] PITTSBURGH, YOUNGSTOWN AND CHICAGO
+at: 0.52 0.535 0.93 0.68
+clock: Eastern; Central at Chicago and Fort Wayne
+cols: 45 | 34
+*700p | lve Pittsburgh arr | 1125
+---
+Ψ806p | lve New Castle arr | Ψ1021
+---
+*900p | 0 lve Youngstown arr | 935
+1006p | 36.9 lve Alliance arr | 830
+1120p | 77.9 arr Orrville lve | *640
+---
+1120p | 62.4 lve Orrville arr | 511
+255 | 258.8 arr Fort Wayne (C.T.) lve | 1135p
+545 | 399.8 arr Englewood lve | 845p
+600 | 406.8 ar Chicago (Un.Sta.) (C.T.) lv | *830p
+
+[equipment] Table 3, Nos. 304 and 305, The Florida Arrow
+See Table 11.
+
+[equipment] Table 3, No. 306, The Kentuckian
+Sleeping car | Chicago to Louisville | 8-Sec., 2 Compt., Drawing-room
+Sleeping car | Chicago to Louisville | 10-Sec., 3 Double Bedrooms
+Sleeping car | Chicago to Indianapolis | 12-Section, Drawing-room (open 10 00 p.m., C. T., may be occupied until 8 00 a.m.)
+Coaches | Chicago to Louisville | Reclining Seats
+
+[equipment] Table 3, No. 307, The Kentuckian
+Sleeping car | Louisville to Chicago | 8-Section, 2 Compt., Drawing-room
+Sleeping car | Louisville to Chicago | 10-Section, 3 Double Bedrooms (open 9 30 p.m.)
+Sleeping car | Indianapolis to Chicago | 12-Section, Drawing-room (open 9 00 p.m.)
+Coaches | Louisville to Chicago | Reclining Seats
+[note] No. 307: Sleeping cars may be occupied in Chicago until 7 20 a.m.
+
+[equipment] Table 3, Nos. 308 and 309, The South Wind
+See Table 11.
+
+[equipment] Table 3, No. 315, Chicago Daylight Express
+Parlor Cars | Louisville to Chicago | Cafe Lounge
+Cafe Car and Coaches | Louisville to Chicago
+
+[equipment] Table 3, No. 316, Louisville Daylight Express
+Parlor Cars | Chicago to Louisville | Cafe Lounge
+Cafe Car | Chicago to Louisville
+Coaches | Chicago to Louisville
+
+[equipment] Table 3, No. 319
+Parlor Car | Louisville to Chicago | Cafe Lounge
+Cafe Car | Louisville to Chicago
+Dining Car | Logansport to Chicago
+Coaches | Louisville to Chicago
+
+[equipment] Table 3, No. 320
+Parlor Car | Chicago to Louisville | Cafe Lounge
+Dining Car | Chicago to Logansport
+Cafe Car and Coaches | Chicago to Louisville
+
+[equipment] Table 4, No. 34, Valley Special
+Sleeping car | Chicago to Pittsburgh (via Youngstown) | 12-Section, Drawing-room
+Coach | Chicago to Pittsburgh
+
+[equipment] Table 4, No. 45
+Sleeping car | Pittsburgh to Chicago (via Youngstown) | 12-Section, Drawing-room. (In No. 45 to Fort Wayne, thence No. 63 to Chicago.)
+Coach | Pittsburgh to Chicago

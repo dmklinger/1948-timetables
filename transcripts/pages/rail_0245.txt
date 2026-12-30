@@ -1,0 +1,102 @@
+format: 2
+page: rail_0245
+printed: 235
+kind: timetable
+company: Toledo, Peoria & Western Railroad
+text: General Offices, Union Station, Peoria 2, Ill.
+
+[signs]
+* = Daily
+b = will not operate Saturday night or night preceding holidays
+f = flag stop.
+■ = Monday, Wednesday and Friday.
+⊡ = Will not run holidays.
+⊙ = Mixed trains, carrying passengers and freight; passenger service connections uncertain.
+△ = Non-agency stations.
++ = Coupon stations
+♁ = Telegraph stations.
+
+[skipped] list of officers; list of traffic department agents with addresses and telephones; emblem
+
+[table main] Toledo, Peoria & Western Railroad
+at: 0.08 0.21 0.51 0.74
+date: 1942-09
+clock: Central
+cols: 123 25 | 24 122 120
+kind 123,25,24,122,120 = mixed
+. ⊙ | ^ (Central time.) | ⊙ . .
+. PM | ^ LEAVE] [ARRIVE | AM . .
+. b825p | 0 Effner {♁} | 110 . .
+. f831p | 2.1 Sheldon {+ ♁} | f105 . .
+. f836p | 4.1 Webster {△} | f1255 . .
+. f901p | 11.1 Watseka {+ ♁} | f1230 . .
+. f915p | 17.4 Crescent City {♁} | f1215 . .
+. f935p | 24.6 Gilman {+ ♁} | f1155p . .
+. f945p | 29.5 La Hogue {△} | f1145p . .
+. f955p | 35.0 Piper City {+ ♁} | f1135p . .
+. f1010p | 40.3 Chatsworth {+ ♁} | f1120p . .
+. f1100p | 46.2 Forrest {+ ♁} | f1100p . .
+. f1124p | 51.8 Fairbury {+ ♁} | f1040p . .
+. f1140p | 57.9 Weston {△} | f1030p . .
+. f1152p | 62.8 Chenoa {+ ♁} | f1020p . .
+. f1202 | 67.2 Meadows {△} | f1008p . .
+. f1212 | 71.2 Gridley {+ ♁} | f1000p . .
+. f1229 | 78.3 El Paso {♁} | f930p . .
+. f1243 | 84.8 Secor {△} | f910p . .
+. f100 | 92.0 Eureka {+ ♁} | f855p . .
+. f103 | 94.0 Cruger {△} | f830p . .
+. f111 | 99.5 Washington {♁} | f820p . .
+⊙ f126 | 105.8 Farmdale {♁} | f805p ⊙ .
+PM 130 | 108.0 arr Peoria Yard {△ ♁} lve | b800p AM .
+*940p AM | 111.1 lve Peoria {+ ♁} arr | PM 930 .
+f1007p . | 118.6 Hollis {△} | . f850 .
+f1013p . | 122.5 Mapleton {△} | . f843 .
+f1026p . | 127.1 Glasford {♁} | . f836 .
+f1035p . | 133.6 Breeds {△} | . f823 .
+f1046p . | 136.8 Rawalts {△} | . f817 .
+f1053p . | 139.5 Canton {+ ♁} | . f810 .
+f1100p . | 144.1 Civer {△} | . f802 .
+f1111p . | 149.2 Cuba {+ ♁} | . f754 .
+f1119p . | 154.5 Smithfield {△} | . f745 .
+f1124p . | 157.8 Seville {△} | . f734 .
+f1131p . | 161.2 Marietta {△} | . f729 .
+f1140p . | 165.5 New Philadelphia {△} | . f722 .
+f1150p . | 170.9 Bushnell {+ ♁} | . f710 .
+? . | 175.4 Scottsburg {△} | . f702 .
+f1204? . | 179.6 Good Hope {△} | . f655 .
+f1210 . | 183.4 Sciota {△} | . f649 .
+f1219 . | 189.4 Blandinsville {+ ♁} | . f640 .
+1230 . | 195.5 arr La Harpe {+ ♁} lve | . *630 .
+---
+<< Freight Service only.
+. . | 195.5 La Harpe | . . .
+. . | 199.7 Disco | . . .
+. . | 206.0 Lomax | . . .
+>>
+---
+1230 . | 195.5 lve La Harpe arr | . . 820p
+f1237 . | 200.1 La Crosse {△} | . . f801p
+f1245 . | 205.1 Burnside {△} | . . f755p
+f1252 . | 209.5 Ferris {♁} | . . f746p
+f1255 . | 211.5 McCall {△} | . . f742p
+f102 . | 216.0 Elvaston {♁} | . . f735p
+f115 . | 222.6 Hamilton {♁} | . . f720p
+130 . | 223.9 Keokuk | . . *705p
+AM . | ^ ARRIVE] [LEAVE | . . ⊙
+
+[note] The figures of No. 123 at Scottsburg and Good Hope are destroyed by a blemish of the scan.
+
+[table HW] Hamilton and Warsaw.
+at: 0.08 0.69 0.51 0.77
+date: 1942-09
+clock: Central
+cols: 101 | 102
+kind 101,102 = mixed
+note #1,#2 = The PM marks are printed beside the figures.
+⊙⊡ | ^ LEAVE] [ARRIVE | ⊙⊡
+■400p{PM} | 0 Hamilton {♁} | 445p{PM}
+415p{PM} | 5.0 Warsaw | ■430p{PM}
+. | ^ ARRIVE] [LEAVE | .
+
+[note] Connections: A. T. & S. F., Lomax, Ill., Eureka, Ill.; C. B. & Q., Keokuk, Ia., Peoria, Canton, Bushnell, Cuba and Ferris, Ill.; C. C. C. & St. L., Sheldon, Ill.; C. C. C. & St. L. (P. & E.), Peoria, Ill.; C. R. I. & P., Keokuk Ia., Peoria, Ill.; C. & E. I., Watseka, Ill.; C. & I. M., Peoria, Ill.; C. M. St. P. & P., Webster, Ill.; C. & N. W., Peoria, Ill.
+[note] Connections: G. M. & O., Chenoa, Peoria and Washington, Ill.; I. C., Gilman, El Paso and Peoria, Ill.; I. T. R. R. S. (Electric), Peoria, Ill.; Inland Waterways Corp., Peoria, Ill.; M. & St. L., Peoria, Ill.; N. Y. C. & St. L., Peoria and Farmdale, Ill.; Pennsylvania, Effner Ind.; Pennsylvania (T.H.& P.), Peoria and Farmdale, Ill.; P. & P. U., Peoria, Ill.; P. T. Co., Peoria, Ill.; Wabash, Forrest, Fairbury and Elvaston, Ill.

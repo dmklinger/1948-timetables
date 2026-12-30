@@ -1,0 +1,155 @@
+format: 2
+page: rail_0257
+printed: 247
+kind: timetable, equipment
+company: Wabash Railroad Company
+text: Condensed Schedules and Equipment
+text: Follow the Flag
+
+[signs]
+» = ditto: the example day above
+We = Wednesday, as printed in the Example columns
+♯ = Will wait not to exceed 30 minutes for passengers arriving Kansas City on Union Pacific train due 11 50 p.m.
+
+[note] Each time is printed with A M or P M beside it.
+[note] The columns headed Example give the days of an example journey.
+[note] "(Summer Service only.)" is printed across the columns on the West Yellowstone lines, both directions.
+
+[table 4] St. Louis, Kansas City, Denver, Los Angeles, San Francisco, Portland and Seattle. WESTBOUND
+at: 0.09 0.16 0.96 0.44
+clock: C.T. to Kansas City; Denver to Ogden and Salt Lake City M.T.; San Francisco, Los Angeles, Portland to Seattle P.T.
+cols: | 23 - Ex 3 9 Ex 17
+reads: down
+days: | Daily_except_Sun. - - Daily Daily - Daily
+kind 23 = Local
+kind Ex = example day
+kind Ex@2 = example day
+| 0 Lv. St. Louis (Union Sta.) (C. T.) {route Wabash} | 740 . . 900 400p Sun 1159p
+| 5.6 Lv. St. Louis (Delmar Station.) {route Wabash} | 753 . . 913 413p » 1214
+| 109.1 Ar. Mexico {route Wabash} | 1100 . . 1100 553p » 221
+| 123.2 Ar. Centralia {route Wabash} | 1122 . . 1116 609p » 245
+| 147.1 Ar. Moberly {route Wabash} | 1210p . . 1139 632p » 320
+| 278.1 Ar. Kansas City {route Wabash} | . . . 220p 900p » 735
+---
+| 278.1 Lv. Kansas City (C. T.) {route Un. Pac.} | . 1130p Sun . 930p Sun .
+| 918. Ar. Denver (M. T.) {route Un. Pac.} | . 330p Mon . 740 Mon .
+| 918. Lv. Denver {route Un. Pac.} | . 520p » . 755 » .
+| 1024. Ar. Cheyenne {route Un. Pac.} | . via_Borie . . 1020 » .
+---
+| 1024. Lv. Cheyenne (M. T.) {route Un. Pac.} | . via_Borie . . 1045 Mon .
+| 1508. Ar. Ogden (M. T.) {route Un. Pac.} | . 635 Tue . 945p » .
+| 1508. Lv. Ogden (M. T.) {route So. Pac.} | . 1015 » . 118 Tue .
+| 2294. Ar. San Francisco (P. T.) {route So. Pac.} | . 850 We . 650p » .
+---
+| 1024. Lv. Cheyenne (M. T.) {route Un. Pac.} | . . . . 1045 Mon .
+| 1508. Ar. Ogden (M. T.) {route Un. Pac.} | . . . . 945p » .
+| 1508. Lv. Ogden (M.T.) {route Un. Pac.} | . 715 Tue . 1010p » .
+| 1543. Ar. Salt Lake City {route Un. Pac.} | . 810 » . 1100p » .
+| 1543. Lv. Salt Lake City (M. T.) {route Un. Pac.} | . 910 » . 1120p » .
+| 2328. Ar. Los Angeles (P. T.) {route Un. Pac.} | . 715 We . 400p Tue .
+---
+| 918. Lv. Denver {route Un. Pac.} | . 505p Mon . . . .
+| 1024. Lv. Cheyenne (M. T.) {route Un. Pac.} | . via_Borie . . 1045 Mon .
+| 1576. Ar. Pocatello {route Un. Pac.} | . 945 Tue . 1115p » .
+---
+| 1734. Ar. West Yellowstone {(Summer Service only.)} {route Un. Pac.} | . . . . . . .
+---
+| 2290. Ar. Portland (P. T.) {route Un. Pac.} | . 630 We . 615p Tue .
+| 2290. Lv. Portland {route Un. Pac.} | . 830 » . 1130p » .
+| 2435. Ar. Tacoma {route Un. Pac.} | . 1235p » . 500 We .
+| 2473. Ar. Seattle (P. T.) {route Un. Pac.} | . 200p » . 645 » .
+
+[table 4] St. Louis, Kansas City, Denver, Los Angeles, San Francisco, Portland and Seattle. EASTBOUND
+at: 0.09 0.44 0.96 0.71
+clock: P.T. from Los Angeles, San Francisco, Seattle to Portland; M.T. from Salt Lake City, Ogden to Denver; C.T. from Kansas City
+cols: | 22 10 Ex 12 18 Ex
+reads: down
+days: | Daily_except_Sun. Daily - Daily Daily -
+kind 22 = Local
+kind Ex = example day
+kind Ex@2 = example day
+| Lv. Los Angeles (P. T.) {route Un. Pac.} | . 930 Sun . 600p Sun
+| Lv. Salt Lake City (M.T.) {route Un. Pac.} | . 450 Mon . 520p Mon
+| Lv. Ogden {route Un. Pac.} | . 605 » . 650p »
+| Ar. Cheyenne {route Un. Pac.} | . 450p » . via_Borie .
+| Ar. Denver {route Un. Pac.} | . . . . 745 Tue
+---
+| Lv. San Francisco (P. T.) {route So. Pac.} | . 1100 Sun . 700p Sun
+| Lv. Ogden (M. T.) {route Un. Pac.} | . 645 Mon . 650p Mon
+| Ar. Cheyenne {route Un. Pac.} | . 510p » . via_Borie .
+| Ar. Denver {route Un. Pac.} | . . . . 745 Tue
+---
+| Lv. Seattle (P. T.) {route Un. Pac.} | . 1130p Sat . 400p Sun
+| Lv. Tacoma {route Un. Pac.} | . 100 Sun . 510p »
+| Ar. Portland {route Un. Pac.} | . 645 » . 845p »
+| Lv. Portland {route Un. Pac.} | . 810 » . 910p »
+---
+| Lv. West Yellowstone {(Summer Service only.)} {route Un. Pac.} | . . . . . .
+---
+| Lv. Pocatello {route Un. Pac.} | . 420 Mon . 530p .
+| Ar. Cheyenne (M. T.) {route Un. Pac.} | . 450p » . via_Borie .
+| Ar. Denver {route Un. Pac.} | . . . . 810 Tue
+---
+| Lv. Cheyenne (M. T.) {route Un. Pac.} | . 530p Mon . . .
+| Ar. Denver {route Un. Pac.} | . 740p » . . .
+| Lv. Denver {route Un. Pac.} | . 755p » . 850 Tue
+| Ar. Kansas City (C. T.) {route Un. Pac.} | . 745 Tue . 1150p »
+---
+| Lv. Kansas City {route Wabash} | . 800 Tue 450p ♯1155p Tue
+| Lv. Moberly {route Wabash} | 430p 1020 » 730p 320 We
+| Ar. Centralia {route Wabash} | 508p 1043 » 755p 401 »
+| Ar. Mexico {route Wabash} | 527p 1100 » 813p 431 »
+| Ar. St. Louis (Delmar Station.) {route Wabash} | 751p 1236p » 1007p 706 »
+| Ar. St. Louis (Union Station.) (C. T.) {route Wabash} | 815p 100p » 1030p 730 »
+
+[equipment] No. 9—Streamliner "City of St. Louis"
+Reserved Seat Coaches (Reclining Seats) | St. Louis to Los Angeles | [Car No. 98] | (On U.P. No. 9 to Cheyenne; U.P. No. 3 beyond.)
+Reserved Seat Coaches (Reclining Seats) | St. Louis to Portland | [Car No. 99] | (On U. P. No. 9 to Cheyenne; U. P. No. 3-11 beyond.)
+Reserved Seat Coaches (Reclining Seats) | St. Louis to Cheyenne | [Cars Nos. 96 and 97] | (On U.P. No. 9.)
+Reserved Seat Coaches (Reclining Seats) | Cheyenne to San Fran. | [Car No. 277] | (U. P.-S. P. 27.)
+Standard Sleeping Car | St. Louis to San Francisco [Car No. 92] | 6 Sections, 6 Roomettes, 4 Double Bedrooms | (On U. P. No. 9-3 to Ogden; S. P. No. 27 beyond.)
+Standard Sleeping Car | St. Louis to Los Angeles [Car No. 94] | 6 Sections, 6 Roomettes, 4 Double Bedrooms | (On U. P. No. 9 to Cheyenne; U.P. No. 3 beyond.)
+Standard Sleeping Car | St. Louis to Portland [Car No. 93] | 10-Sec., D.R., Compt. | (On U. P. No. 9 to Cheyenne; U. P. No. 3-11 beyond.)
+Dining Car
+Club-Lounge Car (Radio)
+All space on "City of St. Louis," both Coach and Pullman, is reserved and specifically assigned in advance.
+
+[equipment] No. 3—Streamliner "City of Kansas City"
+Reclining Chair Cars—"Sleepy Hollow" Seats | St. Louis to Kansas City
+"Coffee Shop Club" for coach passengers | St. Louis to Kansas City
+Dining Car | St. Louis to Kansas City
+Pullman Drawing-room Observation Parlor-Lounge Car [No. 77]—"Sleepy Hollow" Reclining Revolving Seats | St. Louis to Kansas City
+
+[equipment] No. 17—Midnight Limited
+Sleeping Car [Car No. 111] | St. Lo. to Kan. City | 8 Sec, D.R., 2 Compt.
+Sleeping Car [Car No. 113] (Open 9 30 p.m.) | Delmar Station to Kansas City | 12 Sec., D.R.
+Reclining Chair Cars. Open 11 30 p.m.
+
+[equipment] No. 23—Local
+Reclining Chair Cars
+
+[equipment] No. 10—Streamliner "City of St. Louis"
+Reserved Seat Coaches (Reclining Seats) | Los Angeles to St. Louis | [Car No. 108] | (On U. P. No. 4 to Cheyenne; U. P.-Wab. No. 10 to St. Louis.)
+Reserved Seat Coaches (Reclining Seats) | Portland to St. Louis | [Car No. 109] | (On U. P. No. 12-4 to Cheyenne; U. P.-Wabash No. 10 to St. Louis.)
+Reserved Seat Coaches (Reclining Seats) | San Fran. to Cheyenne | [Car No. 280.] | (On S.P.-U. P. 28.)
+Reserved Seat Coaches (Reclining Seats) | Cheyenne to St. Louis | [Cars Nos. 106 and 107] | (On U. P.-Wabash No. 10 to St. Louis.)
+Standard Sleeping Car | Los Angeles to St. Louis [Car No. 49] | 6 Sections, 6 Roomettes, 4 Double Bedrooms | (On U. P. No. 4 to Cheyenne; U.P.-Wabash No. 10 to St. Louis.)
+Standard Sleeping Car | San Fran. to St. Louis [Car No. 288] | 6 Sec., 6 Roomettes, 4 Double Bedrooms | (On S. P. No. 28 to Ogden; U. P. No. 28-10 to St. Louis.)
+Standard Sleeping Car | Portland to St. Louis [Car No. 128] | 10-Sec., D.R., Compt. | (On U.P. 12-4 to Cheyenne; U.P.-Wab. 10 to St. Louis.)
+Dining Car
+Club-Lounge Car (Radio)
+All space on "City of St. Louis," both Coach and Pullman, is reserved and specifically assigned in advance.
+
+[equipment] No. 12—Streamliner "City of Kansas City"
+Reclining Chair Cars—"Sleepy Hollow" Seats | Kansas City to St. Louis
+"Coffee Shop Club" for Coach Passengers | Kansas City to St. Louis
+Dining Car | Kansas City to St. Louis
+Pullman Drawing-room Observation Parlor-Lounge Car [No. 78]—"Sleepy Hollow" Reclining Revolving Seats | Kansas City to St. Louis
+
+[equipment] No. 18—Midnight Limited
+Sleeping Car [Car No. 118] | Kan. City to St. Lo. | 8 Sec., D.R., 2 Compt.
+Sleeping Car [Car No. 112] (Open 10 00 p.m.) | Kansas City to St. Louis | 12 Section, D.R.
+Reclining Chair Cars. Open 11 25 p.m.
+
+[equipment] No. 22—Local
+Reclining Chair Cars

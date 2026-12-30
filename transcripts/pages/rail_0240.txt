@@ -1,0 +1,130 @@
+format: 2
+page: rail_0240
+printed: 230
+kind: timetable, equipment
+company: The Toronto, Hamilton and Buffalo Railway Co.
+text: Montreal, Ottawa, Toronto, Hamilton, Buffalo and the East.
+text: Total Mileage, 111.03.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+f = flag stop
+t (crossed t-like f) = flag stop daily, except Sunday
+x = stops daily, on signal, to discharge from Toronto and on signal Sunday to receive and discharge passengers
+z = stops on signal Sunday to receive and discharge passengers
+♮ = Connection by bus.
+● = Arrives at and leaves from Windsor Station, Montreal.
+Ψ = Connection by bus, except Sunday.
+♯ = Arrives at and leaves from Central Sta., Montreal.
+■ = All seats reserved.
+
+[skipped] list of officers; map of Toronto, Hamilton and Buffalo Railway (shows T.H.&B. bus service Smithville-Dunnville-Port Maitland)
+
+[table main] Montreal, Ottawa, Toronto, Hamilton, Buffalo and the East.
+at: 0.11 0.49 0.68 0.87
+date: 1947-12-07
+clock: Eastern
+cols: 382 380 76 374 372 | 371 73 375 379 383
+note 382,380,76,374,372,371,73,375,379,383 = Connections—¹With Michigan Central R.R. and Canadian National Rys. ²With Canadian Pacific Ry. ³With Michigan Central R.R. (printed sideways at the left)
+. *AM . . *PM | ^ (Can. Pac. Ry.) | *PM †PM PM . .
+. ♯915 . . ●1100p | lve Montreal (E.T.) arr | ♯545p ♯545p ●1015p . .
+. †920 . . *1100p | lve Ottawa arr | †535p †535p 1000p . .
+PM . . PM . | ^ | . . . PM PM
+*930p *610p . *120p *820 | lve Toronto arr | *800 905 1155 610p 910p
+1025p 705p . 215p 915 | arr Hamilton lve | 655 810 1100 515p 815p
+---
+PM PM PM PM AM | ^ (T.H.& B.Ry.) | AM AM AM PM PM
+*1030p *710p †400p *220p *920 | 0 lv Hamilton (E.T.) ar | 652 805 *1055 *505p 805p
+- - - - - | 7 Stoney Creek | - f747 - - -
+- - f418p - - | 11 Vinemount | - f738 - f445p -
+- - f424p - t943 | 15 Grassies | - f732 - f439p -
+- f744p 432p f250p f950 | 20 Smithville | - 723 f1018 f432p f727p
+---
+. 840p †530p . †1110 | arr Dunnville {♮ ♮} lve | . . †855 †330p *630p
+---
+- - f437p - Ψ1031 | 23 St. Anns | - f718 - Ψ408p -
+- - f442p - - | 26 Silverdale | - f713 - - -
+- x759p f451p f305p f1006 | 31 Fenwick | - f705 z1003 f415p f713p
+1132p 812p 510p 320p *1020 | 38 arr Welland¹ lve | f556 †655 953 *405p *703p
+---
+PM PM PM PM AM | ^ (N.Y. Cent.) | . AM AM PM PM
+. ♮915p . ♮410p ♮1105 | ar Niagara Falls, Ont. lv | . . ♮820 ♮240p ♮525p
+. ♮935p . ♮430p ♮1125 | ar Niagara Falls, N.Y. lv | . . ♮800 ♮220p ♮505p
+---
+1158p 837p 555p 352p 1052 | arr Fort Erie, Ont. lve | 528 615 926 337p 630p
+1215 850p 615p 410p 1110 | arr Black Rock lve | 517 559 904 324p 615p
+1229 903p 627p 423p 1123 | Buffalo (Terrace Station) | - 545 851 311p 601p
+1240 915p 640p 435p 1135 | Buffalo (Central Terminal) | *455 †535 *840 *300p *550p
+AM PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM
+---
+. AM . . . | ^ (Penna. R.R.) | . . PM . .
+. 846 . . . | arr Baltimore lve | . . 852p . .
+. 935 . . . | arr Washington lve | . . *805p . .
+---
+. 910 . . . | Philadelphia (Broad St.) | . . *820p . .
+. AM . . . | ^ ARR.] (Penna. R.R.) [LVE. | . . PM . .
+---
+AM PM . PM PM | ^ LVE.] (N.Y. Cent.) [ARR. | AM . AM PM PM
+1259 1010p . 445p 1215p | Buffalo (Central Terminal) | 438 . 805 1245p 447p
+- 1128p . 601p 122p | Rochester | - . 649 *1123 339p
+905 640 . 500 855p | arr New York lve | *805p . *1150p AM *810
+1120 910 . 720 PM | Boston | *450p . PM *1100p AM
+AM AM . AM . | ^ ARRIVE] LEAVE | PM . . PM .
+---
+715 . . 935p 520p | ar Cleveland (N.Y.C.) lv | *1120p . *225 ■955 *1230p
+. 845 . 705 PM | ar Cincinnati " {ditto = (N.Y.C.)} lv | *400p . AM *1150p PM
+815 AM . 1115p . | arr Pittsburgh lve | PM . *1130p PM *1030
+AM . . PM . | ^ (Via P.& L.E.) | . . PM . AM
+
+[table CW] Chicago, Waterford, Hamilton and Toronto.
+at: 0.68 0.50 0.96 0.67
+date: 1947-12-07
+clock: Eastern; Chicago Central
+cols: 144 | 145
+note #1,#2 = The AM, PM and ditto marks are printed beside the figures.
+. | ^ LVE.] (C.T.) [ARR. | .
+‡1130p{PM} | Chicago (N.Y.C.) | 720{AM}
+■†820{AM} | lv Detroit (E.time) ar | ■1015p{PM}
+■†1027{AM} | St. Thomas (E.T.) ar | ■805p{PM}
+= (Eastern time.)
+†1130{AM} | 0 lv Waterford³ ar | 1045{AM}
+f1146{AM} | 8 Scotland | f1028{»}
+1205p{PM} | 18 Brantford | 1010{»}
+f1224p{»} | 28 Jerseyville | f955{»}
+f1230p{»} | 32 Summit | f950{»}
+f1243p{»} | 39 Dundas | -
+1255p{PM} | 43 ar Hamilton² lv | †925{AM}
+---
+. | ^ (Can. Pac. Ry.) | .
+215p{PM} | lve Hamilton arr | 915{AM}
+310p{PM} | Toronto | †820{AM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table DB] Dunnville—Bus Service.
+at: 0.68 0.67 0.96 0.80
+date: 1947-12-07
+clock: Eastern
+cols: 6 4 2 | 1 3 5
+kind 6,4,2,1,3,5 = Bus
+PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM
+*750p †440p †1020 | Smithville | 945 425p 720p
+. . 1036 | St. Ann's | . 408p .
+806p 455p 1041 | Bismark | 929 404p 704p
+812p 501p 1047 | Wellandport | 923 358p 658p
+840p 530p 1115 | Dunnville | †855 †330p *630p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[note] Rail tickets honored on bus
+[note] Through Car Service — All Regular Line Cars are Air-Conditioned.
+[equipment] Through Car Service
+No. 371 | Coaches Buffalo and New York to Hamilton and Toronto; through Sleepers Boston, New York and Cleveland to Hamilton and Toronto.
+No. 375 | Diner Lounge Buffalo to Hamilton and Toronto; Coaches Buffalo to Hamilton and Toronto; through Sleepers New York and Pittsburgh to Hamilton and Toronto.
+No. 379 | Coaches Buffalo to Hamilton and Toronto
+No. 383 | Cafe-Parlor Car Buffalo to Toronto; Diner Lounge N. Y. to Buffalo; Coaches Buffalo and New York to Hamilton and Toronto.
+No. 372 | Cafe-Parlor Car Toronto to Buffalo; Coaches Toronto and Hamilton to Buffalo and New York.
+No. 374 | Coaches Toronto and Hamilton to Buffalo.
+No. 380 | Diner Lounge Toronto and Hamilton to Buffalo; Sleeper Toronto and Hamilton to Boston; Coaches Toronto and Hamilton to Buffalo and New York.
+No. 382 | Coach Toronto and Hamilton to Buffalo; also Sleepers Toronto to New York, Cleveland and Pittsburgh.
+Nos. 73, 76, 144 and 145 | Gas-Electric Car.

@@ -1,0 +1,160 @@
+format: 2
+page: rail_0224
+printed: 214
+kind: timetable
+company: New York Central System
+text: The Water Level Route - You Can Sleep
+
+[signs]
+† = Daily, except Sunday
+‡ = Daily, except Saturday
+¶ = Daily, except Monday
+§ = Sunday only
+a = Stops Friday only to receive or discharge passengers
+f = Stops on signal to receive or discharge passengers
+h = Stops regularly, but only to receive passengers
+i = Stops only to discharge passengers
+k = Saturday only
+r = Runs Friday and Saturday only
+v = Friday only
+x = Stops only to receive or discharge passengers for or from White Plains and beyond
+z = Stops Saturday only
+⊙ = Does not carry baggage on Saturday
+⊡ = Shenorock is nine-tenths of a mile west of Lincolndale
+♮ (printed like a small flag or natural sign) = Daily, except Saturday and Sunday
+◆ = Does not carry baggage
+‖ = Meals
++ = Coupon stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] For Additional Service between New York and White Plains, see Table 89.
+[note] COACH AND DINING CAR SERVICE. Coaches only on all trains unless otherwise shown.
+[note] No. 5 (Except Sunday). Diner Lounge.
+[note] No. 13 (Saturday only). Diner Lounge.
+[note] No. 15 (Except Sunday). Diner Lounge (except Saturday).
+[note] No. 41 (Sunday only). Diner Lounge.
+[note] No. 59 (Sunday only). Diner Lounge.
+[note] No. 63 (Friday and Saturday only). Diner Lounge (Friday only).
+[note] New York: Rail-Auto Service sign stands at the heading New York of tables 87 and 88.
+
+[table 87] New York to Brewster, Pawling and Chatham
+at: 0.11 0.14 0.97 0.49
+date: 1948-02-22
+clock: Eastern
+reads: down
+cols: | 301 1 3 5 71 33 9 13 329 11 335 357 57 15 17 19 37 21 23 345 347 349 25 63
+| ^ | ◆ . . . . ◆ ⊙ . ◆ . ◆ ◆ . . . ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆
+| ^ LEAVE | AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| 0 Gd. Cent. Term. {New York} {+} | †110 †545 †812 †837 †1100 k1250p †1255p k135p k142p †225p k255p ♮320p v337p †402p †420p ♮450p ♮453p ♮503p †519p ♮539p ♮541p †557p †624p r650p
+| 5 125th Street {New York} {+} | 120 h555 h822 h847 h1110 h1259p h105p h145p h152p h235p h305p h330p h347p h412p h430p h500p h503p h513p h529p - - h607p h634p h700p
+| 5 The Bronx (138th St.) {New York} | 122 h557 h824 - - - - - - - - - - - h432p - - - - - - - - -
+| 23 White Plains {+} | 155 622 847 912 1134 122p 129p h210p 218p 259p 329p 354p h411p h436p 454p - 529p 543p 557p - 622p 638p 659p h725p
+| 26 Valhalla | f207 634 859 - 1146 - 142p - 232p 312p 342p 406p - - 506p - - 555p 610p - 634p 650p 713p -
+| 29 Hawthorne | 213 642 907 - 1155 - 149p - 237p 319p 349p 411p - - 512p - - 600p 616p - 639p 655p 720p -
+| 30 Thornwood | 216 645 910 - 1158 - 152p - 239p 322p 352p 414p - - 515p - - 603p 620p - 642p 658p 723p -
+| 31 Pleasantville | 219 650 913 933 1201p 142p 155p - 242p 325p 355p 417p - - 518p - 549p 606p 624p 635p 645p 702p 727p -
+| 33 Chappaqua | 223 655 917 937 1205p 147p 159p - 246p 329p 359p 421p - - 522p - 554p 610p 628p 640p 650p 706p 731p -
+| 37 Mount Kisco | 229 708 924 944 1212p 154p 205p - 252p 335p 405p 428p - - 530p 550p - 616p 635p 647p 657p 713p 738p -
+| ^ | . . . . . . . . . . . . . . . . . . . . PM . . .
+| 40 Bedford Hills {+} | f234 715 929 949 1217p 159p 210p - 257p 340p 410p 434p - - 535p 555p - 621p 640p 652p . 719p 743p -
+| 42 Katonah | f238 723 934 954 1222p 204p 215p - 302p 345p 415p 439p - - 539p 600p - 626p 645p 657p . 723p 747p -
+| 44 Golden's Bridge | 244 729 939 - 1227p 210p 220p - 307p 350p 420p 444p - - 544p - 610p 632p z649p 702p . 729p 752p -
+| ^ | . . . . . PM . . . . . . . . . . PM . . . . . . .
+| 47 Purdy's | 249 734 944 - 1232p . 225p - 312p 355p 425p 450p - - 549p 608p . 637p 653p 707p . 734p 757p -
+| 48 Croton Falls | 253 738 948 - 1236p . 229p - 316p 359p 429p 455p - - 553p 612p . 641p 657p 711p . 738p 801p -
+| 52 Brewster | 300 753 957 1011 1244p . 236p 254p 323p 406p 436p 503p 459p 523p 601p 623p . 648p 705p 719p . 745p 809p 814p
+| ^ | AM . . . . . PM . PM . PM PM . . . . . PM . PM . PM PM .
+| 55 Dykeman's | . 801 f1004 - f1252p . . - . 415p . . - - 606p - . . z711p . . . . -
+| 58 Towner's | . 807 1009 - 1257p . . - . 420p . . x508p - 611p f632p . . f716p . . . . -
+| 61 Patterson | . 812 1014 - 102p . . - . 425p . . - a537p 615p 636p . . 720p . . . . i830p
+| 64 Pawling | . 818 1022 1027 109p . . 310p . 435p . . 517p 542p 623p 641p . . 728p . . . . 836p
+| ^ | . . AM . . . . . . PM . . . . PM . . . PM . . . . .
+| 70 Wingdale | . 835 . 1036 119p . . 319p . . . . 527p 551p . 704p . . . . . . . 847p
+| 77 Dover Plains | . 849 . f1045 132p . . 328p . . . . 539p 559p . 715p . . . . . . . 856p
+| ^ | . . . . PM . . . . . . . . . . . . . . . . . . .
+| 82 Wassaic | . 859 . - . . . - . . . . - 611p . 724p . . . . . . . 906p
+| 85 Amenia | . 906 . 1059 . . . 342p . . . . 554p 618p . 729p . . . . . . . 911p
+| 88 Sharon Station | . 918 . - . . . - . . . . - - . f734p . . . . . . . -
+| 89 Coleman's | . 922 . - . . . - . . . . - - . f737p . . . . . . . -
+| 93 Millerton {+} | . 930 . 1117 . . . 359p . . . . 610p 638p . 743p . . . . . . . 926p
+| 96 Mount Riga | . f937 . - . . . - . . . . - - . x750p . . . . . . . -
+| 100 Boston Corners | . f943 . - . . . - . . . . - - . f756p . . . . . . . -
+| 105 Copake Falls | . 951 . 1132 . . . 418p . . . . 626p 655p . 804p . . . . . . . 944p
+| 109 Hillsdale | . 957 . 1138 . . . 425p . . . . 632p 702p . 809p . . . . . . . 953p
+| 112 Craryville | . 1003 . f1143 . . . x430p . . . . 637p x708p . f813p . . . . . . . 1000p
+| 116 Martindale | . 1010 . - . . . - . . . . - - . f820p . . . . . . . -
+| 119 Philmont | . 1017 . f1155 . . . - . . . . - 721p . 826p . . . . . . . 1012p
+| 125 Ghent | . 1027 . - . . . - . . . . - - . f834p . . . . . . . -
+| 128 Chatham | . 1037 . 1215p . . . 500p . . . . 715p 739p . 850p . . . . . . . 1030p
+| ^ ARRIVE | . AM . PM . . . PM . . . . PM PM . PM . . . . . . . PM
+
+[table 87] New York to Brewster, Pawling and Chatham (continued, lower block)
+at: 0.11 0.49 0.78 0.84
+date: 1948-02-22
+clock: Eastern
+reads: down
+cols: | 27 35 29 53 31 301 41 809 65 43 39 817 45 49 59 47 51
+| ^ | ◆ ◆ ◆ ◆ ◆ ◆ . ◆ ◆ . ◆ ◆ ◆ . ◆ ◆ ◆
+| ^ LEAVE | PM PM PM PM PM AM AM AM AM AM AM AM PM PM PM PM PM
+| 0 Gd. Cent. Term. {New York} {+} | †710p †815p †920p †1028p †1151p §110 §810 §830 §905 §915 §1020 §1156 §225p §623p §750p §835p §1103p
+| 5 125th Street {New York} {+} | h720p h825p h930p h1038p 1201 120 h820 h840 h915 h925 h1030 h1206p h235p h633p h800p h845p h1113p
+| 5 The Bronx (138th St.) {New York} | - - 932p 1040p 1203 122 - - - - - - - - - - 1115p
+| 23 White Plains {+} | 745p 849p 954p 1104p 1226 155 844 906 h940 950 1055 1230p 259p 657p h823p 909p 1138p
+| 26 Valhalla | 757p 902p 1007p 1117p 1238 f207 - 918 - - 1107 1243p 312p 710p - 922p 1151p
+| 29 Hawthorne | 803p 907p 1012p 1122p 1246 213 - 927 - - 1116 1252p 321p 715p - 927p 1156p
+| 30 Thornwood | 806p 910p 1015p 1125p 1249 216 - 930 - - 1119 1255p 325p 718p - 930p 1159p
+| 31 Pleasantville | 809p 914p 1019p 1128p 1252 219 - 933 - - 1123 1259p 328p 721p - 933p 1202
+| 33 Chappaqua | 813p 918p 1023p 1132p 1256 223 - 937 - - 1128 104p 332p 726p - 937p 1206
+| 37 Mount Kisco | 820p 925p 1030p 1138p 102 229 911 943 - - 1135 112p 339p 733p - 944p 1212
+| 40 Bedford Hills {+} | 825p 930p 1035p 1143p 107 f234 - 948 - - 1140 117p 344p 739p - 949p 1217
+| 42 Katonah | 829p 934p 1039p 1147p 111 f238 - 953 - - 1145 123p 349p 744p - 953p 1221
+| 44 Golden's Bridge | 834p 938p 1043p 1152p 116 244 - 958 - h1022 1150 128p 354p 749p - 958p 1226
+| ^ | . . . . . . . AM . . . PM . . . . .
+| 47 Purdy's | 839p 944p 1049p 1157p 121 249 - . - 1027 1155 . f359p 755p - 1004p 1232
+| 48 Croton Falls | 843p 948p 1053p 1201 125 253 - . - 1031 1159 . 403p 759p - 1008p 1236
+| 52 Brewster | 850p 955p 1100p 1208 132 300 933 . - 1040 1208p . 411p 810p 910p 1016p 1243
+| ^ | . PM PM AM . AM . . . . PM . . . . . AM
+| 55 Dykeman's | f858p . . . 139 . - . - 1045 . . f420p 816p - f1026p .
+| 58 Towner's | f903p . . . 145 . - . - 1050 . . f425p 821p - f1031p .
+| 61 Patterson | 909p . . . 150 . - . - 1055 . . 430p 826p - f1037p .
+| 64 Pawling | 916p . . . 157 . 950 . 1038 1102 . . 440p 832p 931p 1045p .
+| ^ | PM . . . . . . . . . . . PM . . PM .
+| 70 Wingdale | . . . . 208 . 959 . - 1112 . . . 843p - . .
+| 77 Dover Plains | . . . . 220 . 1008 . 1058 1124 . . . 854p 950p . .
+| ^ | . . . . AM . . . . . . . . . . . .
+| 82 Wassaic | . . . . . . f1016 . - 1135 . . . 910p - . .
+| 85 Amenia | . . . . . . 1021 . 1115 1141 . . . 917p 1005p . .
+| 88 Sharon Station | . . . . . . - . - f1146 . . . 923p - . .
+| 89 Coleman's | . . . . . . - . - x1150 . . . x926p - . .
+| 93 Millerton {+} | . . . . . . 1035 . 1130 1158 . . . 935p 1020p . .
+| 96 Mount Riga | . . . . . . - . - x1204p . . . x940p - . .
+| 100 Boston Corners | . . . . . . - . - f1210p . . . f946p - . .
+| 105 Copake Falls | . . . . . . 1051 . 1146 1216p . . . 953p - . .
+| 109 Hillsdale | . . . . . . 1057 . 1153 1223p . . . 959p 1042p . .
+| 112 Craryville | . . . . . . 1102 . 1158 1228p . . . 1004p x1047p . .
+| 116 Martindale | . . . . . . - . - f1235p . . . f1010p - . .
+| 119 Philmont | . . . . . . 1114 . - 1242p . . . f1016p - . .
+| 125 Ghent | . . . . . . - . - f1251p . . . f1025p - . .
+| 128 Chatham | . . . . . . 1132 . 1230p 103p . . . 1035p 1115p . .
+| ^ ARRIVE | . . . . . . AM . PM PM . . . PM PM . .
+
+[table 88] Lake Mahopac Branch
+at: 0.11 0.84 0.46 0.96
+date: 1948-02-22
+clock: Eastern
+reads: down
+cols: | 533 537 523 509 517
+| ^ | ◆ ◆ ◆ ◆ ◆
+| ^ LEAVE | PM PM PM AM AM
+| 0 Gd. Cent. Term. {New York} {+} | k1250p ♮453p k519p §830 §1156
+| 44 lv Golden's Bridge | 216p 615p 653p 1003 138p
+| 48 Lincolndale {⊡} | 225p 624p 702p 1012 148p
+| 52 Lake Mahopac | 238p 640p 713p 1025 203p
+| ^ | . . PM AM PM
+| 53 Mahopac | f240p 642p . . .
+| 55 Crafts | 246p f648p . . .
+| 57 Carmel | 252p 654p . . .
+| 60 Tilly Foster | i258p i700p . . .
+| ^ | PM PM . . .
+| 62 Brewster | . . . . .
+| ^ ARRIVE | . . . . .

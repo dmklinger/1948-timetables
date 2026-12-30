@@ -1,0 +1,72 @@
+format: 2
+page: rail_0278
+printed: 268
+kind: timetable, equipment
+company: Pennsylvania Railroad
+text: Serving the Nation
+text: Daily through train between New York and Texas (through St. Louis)
+
+[signs]
+c = Stops only to receive passengers for St. Louis and points beyond.
+d = Stops only to discharge passengers from St. Louis and points beyond.
+» = ditto (in the columns Example: the day above)
+
+[note] A great train to a great state! Every day both ways-a through train between Eastern cities and the fast-growing cities of Texas! The Pennsylvania as far as St. Louis, then the Missouri Pacific Lines and Texas and Pacific Railway the rest of the way. A completely air-conditioned home on wheels for both Pullman and coach passengers! A variety of rooms as well as berths. No changes to make. No connections to worry about.
+[note] MEXICO CITY. Through Sleeping car every day both ways between New York and Mexico City via Laredo and National Railways of Mexico.
+[skipped] route map: New York, Washington, St. Louis, Texas, Mexico City
+
+[table SS] The Sunshine Special. SCHEDULE via Pennsylvania Railroad and Sunshine Route
+at: 0.48 0.35 0.94 0.72
+clock: Eastern to Dayton; Central from Richmond; Mountain at El Paso
+cols: Ex The_Sunshine_Special | The_Sunshine_Special@2 Ex
+name The_Sunshine_Special,The_Sunshine_Special@2 = The Sunshine Special
+days: - Dly | Dly -
+kind Ex = example day
+. PM | ^ | AM .
+Sun c850p | 0 Lv NEW YORK (Pa. Sta.) PRR (EST) Ar | d725 Tue
+» c905p | 10 Newark N.J. PRR {ditto} | d706 »
+. - | 58 Trenton PRR {ditto} | d613 »
+» c1018p | 86 North Phila., Pa. PRR {ditto} | d543 »
+---
+Sun c850p | Lv WASHINGTON, D.C. PRR (EST) Ar | d735 Tue
+» c937p | Baltimore, Md. PRR {ditto} | d643 »
+» c1106p | York, Pa. PRR {ditto} | d506 »
+---
+Sun c1159p | 195 Lv Harrisburg, Pa. PRR (EST) Ar | d345 Tue
+Mon c234 | 325 Altoona PRR {ditto} | d113 »
+» c508 | 439 Pittsburgh PRR {ditto} | d1025p Mon
+» c905 | 630 Columbus, Ohio PRR {ditto} | d619p »
+» c1029 | 701 Dayton PRR {ditto} | d454p »
+» c1017 | 742 Richmond, Ind. PRR {ditto} (CST) | d302p »
+» c1130 | 811 Indianapolis PRR {ditto} | d147p »
+» c101p | 883 Terre Haute PRR {ditto} | d1224p »
+» 400p | 1051 Ar ST. LOUIS, Mo. (Un.Sta) PRR {ditto} Lv | 930 »
+» 530p | 1051 Lv ST. LOUIS (Un.Sta.) Mo. Pac. Ar | 830 »
+Tue 1245 | 1400 Ar Little Rock, Ark. Mo. Pac. {ditto} Lv | 1215 »
+» 950 | 1762 DALLAS, Texas T.&P. | 415p Sun
+» 1045 | 1793 FORT WORTH T.&P. {ditto} | 315p »
+Wed 645 | 2409 El Paso T.&P. {ditto} (MST) | 900p Sat
+---
+Tue 200p | 1867 Ar HOUSTON, Tex. Mo. Pac. (CST) Lv | 1145 Sun
+» 410p | 1916 Galveston Mo. Pac. {ditto} | 940 »
+---
+Tue 320p | 1896 Ar Austin Texas Mo.Pac. (CST) Lv | 1050 Sun
+» 535p | 1975 SAN ANTONIO Mo.Pac. {ditto} | 840 »
+Wed 650 | 2296 Monterrey, Mex. N.R.M. | 310p Sat
+Thu 850 | 2931 Ar MEXICO CITY, Mex. N.R.M. {ditto} Lv | 400p Fri
+. AM | ^ | PM .
+
+[equipment] The Sunshine Special, Daily
+Sleeping car | New York and Houston | 10 Roomettes, 5 Double Bedrooms
+Sleeping car | New York and San Antonio | 8 Sec., 5 Double Bedrooms
+Sleeping car | New York and Dallas-Fort Worth | 14 Roomettes, 4 Double Bedrooms
+Sleeping car | New York and Mexico City | 10 Sec., 2 Compt., D.R.
+Sleeping car | Washington and Dallas-Fort Worth | 8 Sec., 5 Double Bedrooms
+Sleeping car | Washington and Houston-Galveston | 10 Sec., 2 Compt., D.R.
+Lounge Car | New York and Dallas-Fort Worth | 3 Double Bedrooms, D.R. Buffet
+Dining Car | New York and Dallas-Fort Worth
+Coaches | New York and Dallas-Fort Worth | Reclining Seats
+Coaches | New York and San Antonio | Reclining Seats
+Coaches | Washington and Harrisburg
+
+[note] Passengers entering Mexico, other than Mexican citizens, must have tourist card issued by a Mexican Consul.

@@ -1,0 +1,110 @@
+format: 2
+page: rail_0309
+printed: 299
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+c = Stops only to receive passengers.
+d = Stops only to discharge passengers.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+k = Saturday only.
+n = Runs Saturday and Sunday only.
+r = On Saturday leaves 5 15 p.m.
+s = Stops Sunday only.
+z = Stops week-days, except Saturday.
+◆ = No checked baggage handled on this train.
+△ = Passengers from Hudson Terminal or Jersey City change at Newark.
+♮ = Hudson & Manhattan R.R. Station.
+▲ = Passengers from Hudson Terminal change at Jersey City.
+■ = Daily, except Saturday and Sunday.
+♯ = Passengers from Pennsylvania Station change at Newark.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Through Trains, some of which make local stops, see Table 22.
+
+[table 26] NEW YORK DIVISION—LOCAL TRAINS. NEW YORK, NEWARK, ELIZABETH, RAHWAY, PERTH AMBOY, NEW BRUNSWICK AND WAY STATIONS.
+at: 0.07 0.11 0.89 0.555
+date: 1948-02-21
+clock: Eastern Standard
+reads: down
+cols: | 701 703 3703 3753 4241 3751 3707 3755 781 785 709 711 4231 717 3713 2507 719 4247 3767 787 3715 4235 3717 723 725 3769 4251 3719 729 3771 3723 733 3775 3727
+note 2507 rows Colonia to New Brunswick = Runs via Jamesburg.
+| [LEAVE | . ◆ ♯ ◆ ◆ ♯ . ◆ ◆ . . . ◆ . ◆ . . ◆ ◆ ◆ ◆♯ ◆ . . ◆ ◆ ◆ ♯ ◆ ◆♯ ◆♯ ◆♯ ◆♯ ◆♯
+| New York— {rail-auto} | AM AM AM AM AM AM . AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM . PM PM PM PM PM PM PM PM PM PM PM
+| 0 Pennsylvania Station | *1215 †615 †615 ■640 §650 ■700 ◆▲ ■740 §845 §925 †940 *1040 §1140 k1235p ■1250p k1250p ■105p §105p †108p §140p k130p §210p ◆▲ †240p †350p †408p §408p †408p ■433p ■433p ■433p ■500p ■508p ■515p
+---
+| New York— [LEAVE | △ △ ▲ △ △ ▲ AM △ △ △ △ △ △ △ △ △ △ △ △ △ ▲ △ PM △ △ △ △ ▲ △ ▲ ▲ ▲ ▲ ▲
+| Hudson Terminal (H.& M.) | *1201 †600 †622 ■630 §630 ■702 †722 ■730 §830 §910 †930 *1020 §1130 k1220p ■1240p k1240p ■1250p §1250p †1250p §120p k139p §200p ■226p †230p †330p †350p §350p †408p ■422p ■426p ■440p ■504p ■507p ■510p
+| Jersey City (Ex. Pl.) | ♮1204 ♮603 633 ♮633 ♮633 710 734 ♮733 ♮833 ♮913 ♮933 ♮1023 ♮1133 ♮1223p ♮1243p ♮1243p ♮1253p ♮1253p ♮1253p ♮123p 151p ♮203p 232p ♮233p ♮333p ♮353p ♮353p 422p ♮425p 437p 450p 510p 515p 520p
+| Journal Square | 1210 609 - 639 639 - - 739 839 919 939 1029 1139 1229p 1249p 1249p 1259p 1259p 1259p 129p - 209p - 239p 339p 359p 359p - 431p - - - - -
+| Harrison | 1219 618 - 648 648 - - 748 848 928 948 1038 1148 1238p 1258p 1258p 108p 108p 108p 138p - 218p - 248p 348p 407p 407p - 440p - - - - -
+---
+| 10.0 Newark {rail-auto} [LEAVE | 1230 629 648 654 704 727 748 755 859 939 954 1054 1155 1249p 104p 105p 119p 120p 122p 154p 204p 225p 248p 254p 404p 422p 423p 435p 447p 450p 503p 523p 528p 533p
+| 11.0 Newark, South Street | - - 650 - - 729 750 - - - - - - - - 107p - - 124p - - - - - - - - 437p - 452p 505p - - -
+| 14.4 North Elizabeth | - - 654 700 - 733 755 - - - - - 1201p - - 111p - - - - 210p 231p - - - - - 441p - 456p 509p - - -
+| 15.5 Elizabeth | 1238 637 657 703 711 738 758 803 907 947 1002 1102 1204p 1257p 112p 114p - 128p 130p 202p 213p 234p 256p 302p - 430p 431p 444p - 459p 512p - 536p 541p
+| 16.1 South Elizabeth | - - 659 - - 740 800 - - - - - - - - - - - - - 215p - - - - - - - - - 514p - - -
+| 18.7 Linden | - - 703 - 715 745 803 807 - - - - 1208p - - 119p - 134p 135p - 218p 238p 300p - - - 435p 448p - 504p 518p - - 546p
+| 20.2 North Rahway | - - 705 - - 750 805 810 - - - - - - - - - - - - 221p - - - - - - - - 507p 520p - - 548p
+| 20.8 Rahway {rail-auto} | 1245 - 709 - 718 756 808 813 914 953 1008 - 1212p 104p 118p 123p - 138p 139p 209p 223p 241p 303p - - - 438p 452p - 509p 523p - - 551p
+---
+| 23.0 Avenel | f1249 - 713 . . . 812 . AM - - - 1216p - f122p 127p - . . - 227p f245p - - - . . 456p - . 527p - . 554p
+| 23.7 Edgar | - - - . . . 814 . . - - - - - - f129p - . . - f229p - - - - . . 458p - . f529p - . 556p
+| 24.5 Woodbridge | 1255 - 717 . . . 816 . . 1007 1014 - 1219p - 125p 132p - . . 216p 231p 248p 309p - - . . 500p - . 531p - . 559p
+| 25.5 Genasco | - - 720 . . . 819 . . - - - - - - - - . . - f233p - - - - . . 502p - . - - . -
+| 28.0 Perth Amboy arr | 102 701 725 . . . 824 . . 1014 1022 1119 1225p 117p 133p 139p - . . 224p 238p 255p 315p - 429p . . 507p - . 537p - . 606p
+| 30.0 South Amboy (N.Y.& L.B.) arr | 106 705 730 . . . 829 . . AM 1026 AM 1230p 121p 138p PM 144p . . 228p 243p 300p 320p 324p PM . . 511p 518p . 542p 550p . 610p
+---
+| 22.9 Colonia | AM AM AM - - 800 AM - . . AM . PM PM PM . PM - - PM PM PM PM PM . - - PM PM 512p PM PM - PM
+| 24.1 Iselin | . . . 713 723 803 . - . . . . . . . . . 143p - . . . . . . - 443p . . 515p . . 547p .
+| 25.4 Menlo Park | . . . - - 806 . - . . . . . . . . . - - . . . . . . - - . . - . . - .
+| 27.2 Metuchen | . . . 717 727 812 . 820 . . . . . . . . . 147p 147p . . . . . . 444p 447p . . 519p . . 551p .
+| 30.3 Stelton | . . . 721 731 816 . 824 . . . . . . . . . - - . . . . . . - - . . 523p . . 555p .
+| 32.7 New Brunswick | . . . 725 735 821 . 829 . . . . . . . . . 154p 154p . . . . . . 452p 454p . . 528p . . 559p .
+| [ARRIVE | . . . AM AM AM . AM . . . . . . . . . PM PM . . . . . . PM PM . . PM . . PM .
+
+[table 26b] NEW YORK DIVISION—LOCAL TRAINS. NEW YORK, NEWARK, ELIZABETH, RAHWAY, PERTH AMBOY, NEW BRUNSWICK AND WAY STATIONS.
+at: 0.07 0.555 0.66 0.95
+date: 1948-02-21
+clock: Eastern
+reads: down
+cols: | 2509 3779 3731 737 797 3735 4255 3787 3739 3789 3741 741 4259 799 3743 4239 743 3795 791
+note 2509 rows Colonia to New Brunswick = Runs via Jamesburg.
+| [LEAVE | . ◆♯ . ◆ . . ◆ ◆♯ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆
+| New York— {rail-auto} | PM †PM PM PM PM ◆ PM PM PM PM PM PM PM PM PM PM PM PM PM
+| 0 Pennsylvania Station | ■520p r520p *540p †550p §550p PM §605p †600p †635p *653p †725p †740p §805p §815p †925p §940p †1030p *1055p §1105p
+---
+| New York— [LEAVE | △ ▲ △ △ △ ▲ △ ▲ △ ▲ △ △ △ △ △ △ △ △ △
+| Hudson Terminal (H.& M.) | ■506p †522p n520p/■524p k530p/■536p §540p ■542p §550p †558p k620p/■624p *637p †710p †730p §750p §800p †910p §930p †1010p *1040p §1050p
+| Jersey City (Ex. Pl.) | ♮509p 533p ♮523p/♮527p ♮533p/♮539p ♮543p 552p ♮553p 610p ♮623p/♮627p ♮640p ♮713p ♮733p ♮753p ♮803p ♮913p ♮933p ♮1013p ♮1043p ♮1053p
+| Journal Square | 515p - n529p/■533p k539p/■545p 549p - 559p - k629p/■633p 646p 719p 739p 759p 809p 919p 939p 1019p 1049p 1059p
+| Harrison | 524p - n538p/■542p k548p/■554p 558p - 608p - k638p/■642p 655p 728p 748p 808p 818p 928p 948p 1028p 1058p 1108p
+---
+| 10.0 Newark {rail-auto} [LEAVE | ■536p 546p *554p †604p 605p 605p 621p 623p †650p 708p 740p 755p 821p 830p 940p 955p 1044p 1110p 1120p
+| 11.0 Newark, South Street | - 548p - - - 607p - - - - 742p - - - - - - - -
+| 14.4 North Elizabeth | 542p 552p - - - 611p - 629p 656p - - - - - 946p - - 1116p -
+| 15.5 Elizabeth | 545p 555p 602p - - 614p 631p 632p 659p 716p 748p - 830p - 949p 1003p - 1119p c1128p
+| 16.1 South Elizabeth | - 557p - - - 616p - z634p - - - - - - - - - - -
+| 18.7 Linden | 551p 600p - - - 619p 637p 637p 703p 722p 753p - 836p - 953p 1008p - 1124p -
+| 20.2 North Rahway | - 602p - - - 621p - 639p 705p - - - - - - - - 1127p -
+| 20.8 Rahway {rail-auto} | 555p 605p 609p - - 624p 642p 642p 708p 726p 757p - 842p - 957p 1012p - 1129p -
+---
+| 23.0 Avenel | f559p . - - - 628p . . 712p . - - . - 1001p 1016p - . -
+| 23.7 Edgar | - . - - - 630p . . f714p . - - . - f1003p f1018p - . -
+| 24.5 Woodbridge | 603p . s615p - - 632p . . 716p . 803p - . - 1005p 1020p - . -
+| 25.5 Genasco | - . - - - 634p . . - . - - . - - - - . -
+| 28.0 Perth Amboy arr | 610p . 621p - - 639p . . 722p . 810p - . - 1011p 1026p 1108p . -
+| 30.0 South Amboy (N.Y.& L.B.) arr | PM . 625p 630p 631p 644p . . 727p . 814p 820p . 855p 1016p 1031p 1111p . 1146p
+---
+| 22.9 Colonia | . 608p PM PM PM PM - 646p PM 729p PM PM - PM PM PM PM - PM
+| 24.1 Iselin | . 611p . . . . - 649p . 731p . . 847p . . . . 1134p .
+| 25.4 Menlo Park | . 613p . . . . - 651p . - . . - . . . . - .
+| 27.2 Metuchen | . 616p . . . . 651p 654p . 735p . . 851p . . . . 1138p .
+| 30.3 Stelton | . 620p . . . . - 658p . - . . 855p . . . . 1142p .
+| 32.7 New Brunswick | . 624p . . . . 658p 702p . 743p . . 859p . . . . 1146p .
+| [ARRIVE | . PM . . . . PM PM . PM . . PM . . . . PM .

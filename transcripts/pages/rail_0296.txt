@@ -1,0 +1,150 @@
+format: 2
+page: rail_0296
+printed: 286
+kind: timetable, equipment
+company: Pennsylvania Railroad
+text: Serving the Nation
+text: Eastern Region. Table 19 - New York, Newark, Philadelphia, Wilmington, Baltimore, Washington. For Express Service between New York, Philadelphia, Baltimore, Washington and Richmond, see following page.
+
+[signs]
+* = Daily
+† = daily, except Sun.
+¶ = daily, except Mon.
+§ = Sun. only
+a = stops Sat. and Sun. only
+b = on Sat., Sun. and holidays leaves four minutes earlier
+c = stops only to receive passengers
+d = stops only to discharge passengers
+h = daily, except Sun. and Feb. 23
+n = on Sun. and holidays leaves five minutes earlier
+o = stops daily, except Sun.
+p = on Sat., Sun. and holidays leaves five minutes later
+r = stops daily, except Mon. mornings
+t = stops only to receive passengers for points south of Philadelphia
+x = on Sun. mornings run 30 minutes earlier
+y = on Sat. leaves five minutes earlier
+z = arriving time of Washington-Philadelphia sleeping car
+√ = Runs Mon., Feb. 23, instead of Sun., Feb. 22.
+♯ = Hudson & Manhattan R.R. Station.
+▲ = No checked baggage handled on this train.
+Ψ = Monday only.
+■ = Stops to discharge passengers from Washington and Baltimore or to receive for Newark, N.J., and beyond and Harrisburg and beyond.
+□ = Also runs Feb. 23.
+☽ = Has Parlor Car, Buffet Lounge Car, Dining Car.
+⊡ = Has Parlor Car, Parlor Buffet Lounge Car, Dining Car.
+◆ = Has Parlor Car, Parlor Buffet Car, Dining Car.
+● = Has Dining Car, Parlor Car.
+
+[table 19] New York to Washington - SOUTHBOUND
+at: 0.06 0.12 0.89 0.47
+date: 1948-02-29
+clock: Eastern Standard
+cols: 431 449 101 103 107 119 401 131 109 111 169 115 121 123 125 129 175 155 153 177 137 143 171 147 135 145 161
+note 449,103,119,401,109,115,121,125,153 = ▲
+note 131,111,143 = ◆▲
+note 169 = ☽
+note 129 = ●▲
+note 155 = ☽▲
+note 177,171 = ⊡
+note 137 = ⊡▲
+note 147 = ▲
+note 145 = √▲
+note 161 = □▲
+note 431 = Sleeping Car.
+note 449,101 = Sleeping Cars.
+note 103 = No Coaches. Sleeping Cars.
+note 119 = Sleeping Car.
+note 401 = Parlor Car. Dining Car.
+note 109,121,123,125,175,153 = Parlor Car. Parlor Buffet Lounge Car. Dining Car.
+note 115 = Parlor Car. Buffet Parlor Lounge Car. Dining Car.
+note 147 = Parlor Car. Parlor Buffet Car.
+. . AM AM AM AM . AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM | ^ LEAVE
+. . *1230 h1255 *115 *320 . *630 *730 *830 *835 *930 *1030 *1130 *1230p *130p *230p *330p *430p *530p *630p *730p *755p *830p *930p §1030p §1135p | 0 New York (Penna. Sta.)
+---
+. . *1215 - *100 *300 . n620 y715 *818 b824 *920 *1020 *1120 *1220p *120p *220p *320p p415p *518p *618p *720p *740p *820p *920p §1020p §1120p | lve New York (Hudson Term.)
+. . 1218 - 103 303 . n623 y718 821 b827 923 1023 1123 1223p 123p 223p 323p p418p 521p 621p 723p 743p 823p 923p 1023p 1123p | lve Jersey City (Exch. Place) {♯}
+. . 1235 - 120 320 . 640 735 838 844 940 1040 1140 1240p 140p 240p 340p 435p 538p 638p 740p 800p 840p 940p 1040p 1140p | arr Newark
+---
+. . c1247 - c133 336 . 644 745 845 850 945 1045 1145 1245p 145p 245p 345p c444p 544p 645p 745p t810p 845p 946p c1045p c1150p | 10.0 lve Newark
+. . c1255 - - - . - - - 858 - - - - - - - - - - - - - - - - | 15.5 lve Elizabeth
+. . c121 - c202 - . 707 - - 915 - - - - c208p - - - - - - - - - - - | 32.7 lve New Brunswick
+. . c152 - c234 425 . 732 831 930 940 1031 1131 1234p 131p 233p 332p 435p - - 733p 829p - 929p 1034p - - | 58.1 lve Trenton
+AM AM 224 - 307 459 AM 800 900 1000 1011 1100 1201p 104p 201p 302p 401p 504p 549p 701p 800p 857p 924p 957p 1107p 1203 c108 | 85.9 lve North Philadelphia
+---
+¶100 Ψ205 . . . . †705 . . . . . . . . . . . . . . . . . . . . | 91.4 lve Philadelphia (Broad St. Sta.)
+---
+114 212 243 - - 518 709 812 912 1011 1027 1110 1210p 116p 210p 312p 412p 513p 557p 711p 810p 907p 934p 1006p 1127p 1213 117 | lve Philadelphia Pa. Sta. (30th St.)
+140 229 259 - - - 726 a827 - - 1044 - - 132p - - 430p - - - - 924p - - - 1230 133 | 104.8 lve Chester
+217 247 317 - 436 557 744 845 941 1045 1102 1139 1239p 147p 239p 341p 446p 543p 624p 740p 840p 939p 1003p 1035p 1202 1245 149 | 118.1 lve Wilmington
+241 - - - 458 - 803 908 - - 1121 - - - - - - - - - - - - - - 105 - | 136.0 lve Elkton
+258 - - - 520 - 821 925 - - 1140 - - - - 412p - - - - - - - - r1239 121 - | 150.3 lve Perryville
+- - - - 527 - 825 - - - 1144 - - - - - - - - - - - - - - - - | 151.5 lve Harve de Grace
+- - - - 538 - 833 - - - - - - - - - - - - - - - - - r1248 132 225 | 156.3 lve Aberdeen
+- - - - - - 846 - - - - - - - - o430p - - - - - - - - - 144 237 | 166.0 lve Edgewood
+332 400 421 550 616 705 908 1002 1045 1148 1220p 1243p 142p 253p 341p 452p 551p 646p 724p 842p 942p 1040p 1105p 1135p 116 210 259 | 186.5 arr Baltimore (Penna. Sta.)
+- - - - 655 - - - - - 1246p - - - - - - - - - - - - - - 234 - | 204.3 arr Odenton
+500 450 515 715 730 800 955 1045 1130 1230p 110p 125p 225p 335p 425p 535p 640p 730p 805p 925p 1025p 1120p 1145p 1215 210 300 340 | 226.6 Washington (Union Station)
+AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM AM | ^ ARRIVE
+
+[table 19] Washington to New York - NORTHBOUND
+at: 0.06 0.47 0.89 0.79
+date: 1948-02-29
+clock: Eastern Standard
+cols: 440 102 400 108 118 120 124 126 174 130 132 176 142 170 152 168 154 156 100 158 198 160 150 172
+note 108,120,124,126,152,154,100,158,198 = ▲
+note 118 = Adv. 118. ▲
+note 130 = ◆▲
+note 132 = ◆
+note 142 = ◆▲
+note 168 = ☽
+note 156 = ⊡▲
+note 102 = Sleeping Cars.
+note 108 = Sleeping Cars. No Coaches.
+note 118 = Dining Car.
+note 120 = Parlor Car. Parlor Buffet Car. Dining Car.
+note 124,126,174,176,170,152,154,100,158 = Parlor Car. Parlor Buffet Lounge Car. Dining Car.
+note 198,160 = Parlor Car. Parlor Buffet Lounge Car.
+note 150 = Parlor Car. Parlor Buffet Car.
+note 172 = Buffet Lounge Car.
+ΨAM AM AM AM ▲ AM AM AM AM AM Noon PM PM PM PM PM PM PM PM PM PM PM PM PM | ^ LEAVE
+1235 *100 ¶130 *210 *445 *700 *800 *900 *1000 *1100 *1200p *100p *200p *300p *400p *410p *500p *600p §700p †700p §800p †800p *900p *1100p | Washington (Union Station)
+101 - 155 - - - - - - - - - - - - - - - - - - - - - | lve Odenton
+131 155 245 255 530 743 845 942 1042 1143 1243p 142p 242p 342p 441p 457p 546p 643p 742p 748p 841p 851p 943p 1143p | lve Baltimore (Penna. Sta.)
+152 - 306 - - - - - - - - - - - - - - - - - - - - - | lve Edgewood
+202 - 317 - - - - - - - - - - - - - - - - - - - - - | lve Aberdeen
+209 - 324 - - - - 1015 - - - - - - - - - - 815p 822p - - - - | lve Harva de Grace
+216 - 342 - - - - 1017 - - 118p - - - - - - - 819p 826p - - - - | lve Perryville
+237 - 409 - - - 932 - - 1230p - - - - - - - - 835p 842p - - - - | lve Elkton
+259 304 500 405 635 845 955 1046 1143 1248p 150p 244p 344p 444p ■541p 604p 655p 746p 857p 906p 942p 1000p 1050p 1246 | lve Wilmington
+- 323 - - - - 1011 - - 103p - - 359p - - - - - 912p 921p - - 1105p - | lve Chester
+338 342 541 436 d725 915 1029 1115 1212p 121p 218p 313p 417p 513p 608p 634p 727p 815p 929p 938p 1010p 1030p 1122p 118 | arr Philadelphia Penna. Sta. (30th St.)
+---
+343 . 545 z535 . . . . . . . . . . . . . . . . . . . . | arr Philadelphia (Broad St. Sta.)
+---
+AM 356 AM 450 d739 925 1039 1125 1221p 131p 231p 322p 426p 522p 616p 648p 738p 825p 939p 955p 1020p 1044p 1135p 127 | arr North Philadelphia
+. 431 . - d810 953 1106 1153 - 158p 259p - 453p - - 716p 805p 852p 1007p 1023p 1048p 1113p 1202 155 | arr Trenton
+. 456 . - - d1018 - d1218p - - - - - - - - - - 1030p 1050p - 1136p - - | arr New Brunswick
+. - . - - - - - - - - - - - - - - - 1047p 1111p - - - - | arr Elizabeth
+. 521 . 606 d859 1042 1152 1243p 128p 243p 347p 429p 543p 629p 720p 803p 853p 939p 1055p 1119p 1133p 1159p 1247 241 | arr Newark
+---
+. 531 . 611 901 1051 1201p 1251p 131p 251p 349p 429p 547p 631p 721p 811p 901p 941p 1101p 1121p 1145p 1205 100 x330 | lve Newark
+. 548 . 628 922 1108 1218p 108p 148p 308p 406p 446p 604p 651p 738p 828p 918p 958p 1118p 1138p 1202 1222 117 x347 | arr Jersey City (Exchange Place) {♯}
+. 551 . 631 925 1111 1221p 111p 151p 311p 409p 449p 607p 654p 741p 831p 921p 1001p 1121p 1141p 1205 1225 120 x350 | arr New York (Hudson Term.)
+---
+. 545 . 625 915 1100 1210p 100p 145p 300p 405p 445p 600p 645p 735p 820p 910p 955p 1110p 1135p 1150p 1215 105 258 | New York (Penna. Sta.)
+. AM . AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM | ^ ARRIVE
+
+[equipment] SLEEPING CARS
+Sleeping cars No. 101 | New York to Washington | Drawing-room, Compartments, Double Bedrooms, Single Bedrooms and Sections | Sunday and February 23
+Sleeping cars No. 101 | New York to Baltimore | Duplex Rooms and Sections | Sunday and February 23
+Sleeping cars No. 103 | New York to Washington | Drawing-rooms, Compartments, Double Bedrooms, Single Bedrooms, Duplex Rooms and Sections | daily, except Sunday and February 23
+Sleeping cars No. 103 | New York to Baltimore | Duplex Rooms and Sections | daily, except Sunday and February 23
+Sleeping car No. 119 | New York to Washington | Drawing-rooms and Sections | daily, except Saturday and Sunday
+Sleeping car Nos. 431 and 449 | Philadelphia to Washington | Drawing-room and Sections | daily, except Saturday, Sunday and February 23
+Sleeping cars No. 102 | Washington to New York | Sections, Drawing-room and Single Bedrooms, daily; Drawing-rooms, Compartments, Single Bedrooms, Duplex Rooms and Sections; daily, except Sunday and holidays
+Sleeping cars No. 102 | Baltimore to New York | Duplex Rooms and Sections | daily
+Sleeping cars No. 108 | Washington to New York | Double Bedroom and Sections | daily
+Sleeping cars No. 108 | Washington to Philadelphia | Drawing-room and Sections | daily, except Saturday, Sunday and February 23
+
+[note] Sleeping Cars open for occupancy in New York No. 103 at 10 15 p.m., No. 101 at 10 30 p.m., and 119 at 10 45 p.m.; in Philadelphia, Washington and Baltimore 10 00 p.m. Sleeping Cars may be occupied in Philadelphia and Baltimore until 8 00 a.m., Washington until 7 30 a.m., and in New York until 7 00 a.m.
+[note] MISPRINT? "Harva de Grace" in the northbound table. The last figure of No. 155 at New York (Penna. Sta.) is broken (read as 3 30).

@@ -1,0 +1,210 @@
+format: 2
+page: rail_0210
+printed: 200
+kind: timetable
+company: New York Central System
+text: The Water Level Route - You Can Sleep
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday
+¶ = Daily, except Monday.
+§ = Sunday only.
+d = Stops daily, except Monday.
+f = Stops on signal to receive or discharge passengers.
+h = Stops on signal to receive or discharge passengers for or from Detroit and beyond
+i = Stops only to discharge passengers.
+z = Stops daily, except Sunday.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Pullman, Coach and Dining Car Service, see pages 164-172.
+
+[table 35] Detroit-Toledo-Cleveland
+at: 0.13 0.14 0.55 0.265
+date: 1948-02-29
+clock: Eastern
+cols: 301 303 305 761 307 309 311
+name 761 = The Mercury
+note 761 = The Mercury. All seats reserved. (printed sideways beside the column)
+AM AM PM PM PM PM PM | ^ (Eastern time.) [LEAVE
+*800 *1100 *120p *530p *1110p *1120p *1125p | 0 Detroit {+ rail-auto}
+821 1121 141p - 1131p 1141p 1147p | 10.3 Wyandotte {+}
+858 1149 209p - 1157p 1208 1217 | 34.0 Monroe (Kentucky Ave.) {+}
+935 1225p 250p 636p 1240 1250 105 | 57.6 arr Toledo {+}
+---
+[52] PM [46] [76] AM AM [280] |
+*945 . *305p *640p . . *230 | 57.6 lve Toledo
+1048 . 403p - . . 350 | 104.4 Sandusky {+}
+1130 . 444p - . . 450 | 139.1 Elyria {+}
+1159 . 512p 807p . . 522 | 158.1 arr Linndale
+1218p . 530p 825p . . 540 | 164.3 Cleveland (Union Term.) {+ rail-auto}
+PM . PM PM . . AM | ^ [ARRIVE
+
+[table 35] Cleveland-Toledo-Detroit
+at: 0.55 0.15 0.97 0.265
+date: 1948-02-29
+clock: Eastern
+cols: 89 302 304 75 35 73 43
+name 75 = The Mercury
+note 75 = The Mercury. All seats reserved. (printed sideways beside the column)
+PM . . AM AM PM PM | STATIONS. (Eastern time.) [LEAVE
+*1159p . . *745 *1130 *400p *540p | Cleveland (Union Term.)
+1209 . . 755 1140 410p 550p | Linndale
+1242 . . - - 440p 620p | Elyria
+125 . . - - 515p 657p | Sandusky
+230 . . 929 125p 615p 757p | arr Toledo
+---
+[314] AM AM [750] [312] [306] [310] |
+*320 *520 *600 *933 *230p *630p *820p | lve Toledo
+409 600 640 - 312p 710p 900p | Monroe (E. Chester St.)
+444 f635 709 - 343p 740p 929p | Wyandotte
+510 700 730 1040 405p 800p 950p | Detroit
+AM AM AM AM PM PM PM | ^ [ARRIVE
+
+[table 36] Detroit-Alpena. Via Bay City and Detroit & Mackinac Railway.
+at: 0.13 0.275 0.55 0.47
+date: 1948-02-29
+clock: Eastern
+cols: 337 | 338
+PM | ^ LVE.] (Eastern time.) [ARR. | AM
+*1100p | Detroit | 650
+1109p | Woodward Avenue | 638
+205 | Saginaw (Gen. Ave.) | 348
+235 | Bay City | *318
+AM | ^ ARRIVE] [LEAVE | AM
+---
+[1] | D. & M. Ry | [12]
+---
+AM | ^ LEAVE] [ARRIVE | PM
+*630 | Bay City | 915p
+710 | Pinconning | f820p
+735 | Omer | 800p
+803 | National City | 735p
+825 | East Tawas-Tawas City | 715p
+848 | Oscoda | 650p
+908 | Greenbush | 630p
+920 | Harrisville | 619p
+1015 | Alpena | *530p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 37] Grand Rapids-Detroit. Via Jackson.
+at: 0.55 0.275 0.97 0.47
+date: 1948-02-29
+clock: Eastern
+cols: 326-360 328-44 | 33-325 345-327
+PM PM | ^ LVE.] (Eastern time.) [ARR. | AM AM
+*1150p *1235p | 0 Grand Rapids {+} | 1145 530
+- - | 10.5 Dutton {+} | - -
+f1212 h1255p | 15.2 Caledonia {+} | - -
+1222 102p | 21.3 Middleville {+} | 1114 z455
+1242 116p | 32.5 Hastings {+} | 1058 433
+- - | 36.8 Quimby | - -
+100 132p | 44.7 Nashville {+} | 1041 410
+d108 - | 48.3 Vermontville | - z401
+- - | 54.3 Chester | - -
+135 153p | 59.5 Charlotte {+} | 1024 336
+158 208p | 70.3 Eaton Rapids {+} | 1008 317
+- - | 77.0 Onondaga | - -
+245 240p | 94.5 arr Jackson {+ rail-auto} lve | 935 240
+320 251p | 94.5 lve Jackson arr | 925 105
+417 331p | 132.7 Ann Arbor {+ rail-auto} | 846 1210
+430 344p | 140.6 Ypsilanti {+} | 834 1155p
+515 425p | 168.6 Detroit {+ rail-auto} | *800 *1115p
+AM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 38] Charleston-Hitop
+at: 0.13 0.48 0.55 0.755
+date: 1948-02-29
+clock: Eastern
+cols: 113 111 | 112 114
+PM AM | ^ LV.] (East. time.) [AR. | AM PM
+†250p †540 | 0 Charleston {+} | 923 630p
+- - | 0.7 Bigley Avenue | 918 625p
+f301p f551 | 3.5 Wilson | f911 f618p
+f305p f555 | 5.4 Mink Shoals | f907 f614p
+f308p f558 | 6.7 Creed | f904 f611p
+f312p 602 | 8.0 Clyde | f901 608p
+f313p f603 | 8.4 Big Chimney | f900 f606p
+f317p f607 | 10.1 Sandy | f855 f602p
+f319p f609 | 10.9 North Pinch | f853 f600p
+323p 613 | 12.5 Elkview | 849 557p
+329p 619 | 14.1 Blue Creek | 841 552p
+f333p f623 | 15.3 Oil Siding | f838 f548p
+f337p f627 | 16.3 Three Mile | f834 f545p
+339p 629 | 16.8 Victor | 832 543p
+f343p f633 | 17.9 Shrader | f828 f539p
+f347p 637 | 19.2 Coco | f824 535p
+350p 640 | 20.1 Pentacre | 821 532p
+f357p 647 | 22.5 Quick | f814 526p
+f401p f649 | 23.2 Coalridge | f812 f524p
+409p 657 | 25.8 Sanderson | 805 517p
+f414p f702 | 27.5 Acup | f800 f512p
+420p 707 | 28.9 Middle Fork | 756 508p
+f428p 715 | 31.1 Kendalia | f750 502p
+f433p f720 | 33.0 Wills Hollow | f742 f452p
+438p 725 | 34.3 Blakeley | 738 448p
+f440p f727 | 35.0 Amelia | f735 f445p
+442p 730 | 35.3 Hitop | †733 †443p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 39] Elkhart-Toledo. Via Old Road.
+at: 0.55 0.48 0.97 0.71
+date: 1948-02-29
+clock: Central at Elkhart and Bristol; Eastern from White Pigeon
+cols: 614 52 | 607 647
+PM AM | ^ LV.] (Cent. time.) [AR. | AM PM
+*430p *345 | 0 Elkhart {+} | 1000 650p
+443p z358 | 8.3 Bristol | 948 628p
+= (Eastern time.)
+558p 518 | 18.8 White Pigeon | 1035 715p
+f606p - | 24.9 Klinger Lake | f1023 f658p
+620p 553 | 30.5 Sturgis | 1015 650p
+630p 603 | 36.7 Burr Oak | 1003 630p
+643p 616 | 43.5 Bronson | 953 619p
+710p 645 | 54.2 Coldwater {+} | 935 602p
+722p 655 | 60.6 Quincy | 922 550p
+f730p - | 67.1 Allen | 912 539p
+738p 710 | 72.2 Jonesville | 904 531p
+800p 730 | 76.7 Hillsdale | 855 523p
+810p 739 | 82.5 Osseo | 840 508p
+819p 748 | 86.3 Pittsford | 833 501p
+840p 800 | 92.6 Hudson {+} | 823 450p
+850p f810 | 99.0 Clayton | 810 438p
+915p 836 | 110.0 Adrian {+} | 750 423p
+- - | 114.2 Lenawee Junction | - 410p
+i925p - | 116.0 Palmyra | 734 406p
+935p 856 | 120.2 Blissfield | 728 359p
+1015p 930 | 142.4 Toledo (E.T.) {+} | *650 *320p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 40] Toledo-Cleveland. Via Norwalk.
+at: 0.55 0.71 0.97 0.945
+date: 1948-02-29
+clock: Eastern
+cols: 626 | 627
+note 626 = Will not run May 31, July 5, September 6, November 25, December 25 or January 1.
+note 627 = Will not run May 31, July 5, September 6, November 25, December 25 or January 1.
+AM | ^ LVE.] (East. time.) [ARR. | PM
+†300 | 0 Toledo {+} | 920p
+- | 7.5 Millbury Junction | f906p
+322 | 12.4 Genoa | 857p
+331 | 17.1 Elmore | 848p
+340 | 22.4 Lindsey | 840p
+408 | 29.5 Fremont {+} | 825p
+421 | 37.9 Clyde {+} | 755p
+435 | 45.3 Bellevue {+} | 742p
+447 | 52.8 Monroeville {+} | 723p
+515 | 57.3 Norwalk | 708p
+525 | 63.9 Collins | 651p
+535 | 68.6 Wakeman | 642p
+545 | 73.8 Kipton | 633p
+609 | 78.5 Oberlin {+} | 626p
+634 | 87.4 Elyria {+} | 612p
+647 | 91.9 Shawville | 603p
+657 | 97.8 Olmsted Falls | 555p
+709 | 100.6 Berea {+} | 550p
+720 | 106.6 Linndale | 535p
+740 | 112.6 Cleveland {+} | †525p
+AM | ^ ARRIVE] [LEAVE | PM

@@ -1,0 +1,207 @@
+format: 2
+page: rail_0260
+printed: 250
+kind: timetable
+company: Wabash Railroad Company
+text: Follow the Flag
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+a = Stops on signal to discharge revenue passengers from Huntington and scheduled stops east thereof.
+b = Stops on signal to discharge revenue passengers from St. Louis or to receive revenue passengers for Toledo and Detroit.
+c = Stops on signal to receive revenue passengers for Fort Wayne.
+d = Monday, Wednesday and Friday.
+e = Tuesday, Thursday and Saturday.
+f = Flag stop.
+g = Stops on signal to take revenue passengers for Decatur and scheduled stops east thereof.
+h = Stops on signal to receive passengers.
+i = Stops on signal to receive revenue passengers for Danville or scheduled stops west thereof.
+j = Stops only on signal or notice to agent or conductor to discharge passengers from points beyond Fort Wayne.
+l = Stops on signal to leave revenue passengers.
+o = Stops on signal to discharge passengers from scheduled stops west of Fort Wayne.
+r = Stops only on signal to receive or discharge revenue passengers to or from points beyond Fort Wayne.
+x = Stops on signal to discharge revenue passengers from Toledo.
+y = Stops on signal to discharge revenue passengers from St. Louis and to receive revenue passengers for Lafayette and scheduled stops east thereof.
+z = Stops on signal to discharge paying passengers from Lafayette and scheduled stops east thereof and to receive paying passengers for St. Louis.
+♯ = Stops on signal to take revenue passengers for Champaign, Ill., or for Fort Wayne and scheduled stops east thereof.
+■ = Stops to leave revenue passengers from Fort Wayne and scheduled stops east thereof.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] NOTE ◆: Wabash tickets reading to or from Champaign and Urbana will be honored via the Illini Coach Co. through Tolono, also all baggage checked under usual rules will be handled on through checks between above points without extra charge.
+
+[table 12] St. Louis, Ft. Wayne, Detroit and Toledo
+at: 0.11 0.14 0.62 0.86
+date: 1947-09-28
+clock: Central; Eastern east of Fort Wayne (Toledo, and Montpelier to Detroit)
+cols: 70 74 8 44 2 4 | 1 3 201 7 75 71
+kind 70,74,75,71 = Fht.
+note 8,44 rows Peru to Fort Wayne = From Chicago. See Table 13. (printed sideways)
+note 201,7 rows Peru to Fort Wayne = To Chicago. See Table 13. (printed sideways)
+note 74 = Sideways over the empty part of the column: + Coupon stations; ♁ Telegraph stations.
+note 75 = Sideways over the empty part of the column: ■ Stops to leave revenue passengers from Fort Wayne and scheduled stops east thereof.
+note 70 = [72] is printed over the column at Logansport and [70] at Butler: the column from there down is No. 72, then No. 70.
+note 71 = [73] is printed over the column at Logansport and [71] at Butler.
+note 2,4,1,3 rows Tolono to Urbana = Via Illini Coach Company (See Note ◆). Bus between Tolono, Champaign and Urbana, both blocks.
+. . . . PM AM | ^ (Central time.) | PM AM . . . .
+. . . . *615p *915 | 0 lv St. Louis {+ ♁ rail-auto} ar | 700p 815 . . . .
+. . . . 630p 929 | 5.6 Delmar Boulevard {+} | 634p 751 . . . .
+. . . . ♯656p g954 | 8.3 Granite City {+ ♁} | l608p ■723 . . . .
+. . . . 714p 1010 | 21.8 Edwardsville {+ ♁} | l551p a705 . . . .
+. . . . 753p 1044 | 52.3 Litchfield {+ ♁} | 512p 627 . . . .
+. . . . 830p 1119 | 84.8 Taylorville {+ ♁} | 433p ■542 . . . .
+Fht. . . . 905p 1152 | 113.2 ar Decatur {+} lv | 357p 505 . . . Fht.
+AM . . . 920p 1157 | 113.2 lv Decatur {♁} ar | 352p 455 . . . PM
+d720 . . . - - | 114.3 East Decatur {♁} | - - . . . 1220p
+740 . . . - - | 118.2 Oakley | - - . . . 1140
+748 . . . - - | 125.1 Cerro Gordo {♁} | - - . . . 1120
+810 . . . - - | 133.4 Bement {♁} | z326p - . . . 1015
+820 . . . - - | 140.2 Ivesdale {♁} | f315p - . . . 930
+840 . . . - - | 146.3 Sadorus {♁} | f306p - . . . 915
+920 . . . 1011p 1247p | 150.8 ar Tolono {+ ♁} lv | 258p 403 . . . 900
+---
+. . . . 1021p 1250p | lv Tolono ar | 248p 355 . . . .
+. . . . 1041p 110p | ar Champaign lv | 228p 334 . . . .
+. . . . 1046p 115p | ar Urbana lv | 208p 315 . . . .
+. . . . PM PM | ^ | PM AM . . . .
+== Via Illini Coach Company (See Note ◆)
+. . . . PM AM | ^ | PM AM . . . .
+. . . . 919p 1157 | lv Urbana ar | 325p 434 . . . .
+. . . . 939p 1217p | lv Champaign ar | 320p 429 . . . .
+. . . . 1004p 1237p | ar Tolono lv | 300p 409 . . . .
+---
+920 . . . 1011p 1247p | 150.8 lv Tolono ar | 258p 403 . . . 900
+945 . . . - - | 156.6 Philo {♁} | f248p - . . . 845
+1010 . . . - - | 161.2 Sidney {♁} | f240p - . . . 835
+1030 . . . - y109p | 167.3 Homer {+ ♁} | f230p - . . . 816
+1100 . . . - - | 174.1 Fairmount {♁} | f220p - . . . 755
+1140 Fht. . . - - | 181.0 Catlin {♁} | f210p - . . Fht. 740
+1220p AM . . - - | 184.9 ar Tilton {♁} lv | - - . . PM e730
+PM †600 . . - - | 184.9 lv Tilton ar | - - . . 105p AM
+. f605 . . 1110p 145p | 187.1 Danville {+ ♁ rail-auto} | 150p 305 . . f1245p .
+. f625 . . - - | 194.5 State Line {♁} | - - . . f1215p .
+. f635 . . - - | 199.9 Marshfield | - - . . f1155 .
+. f645 . . - - | 203.8 West Lebanon {♁} | - - . . f1145 .
+. f700 . . - 214p | 209.0 Williamsport {♁} | 113p - . . f1130 .
+. 735 . . b1145p 221p | 211.9 Attica {+ ♁} | 107p - . . 1120 .
+. f750 . . - - | 216.5 Riverside | - - . . f1020 .
+. f805 . . - - | 223.4 West Point {♁} | - - . . f955 .
+. 835 . . 1221 255p | 233.3 Lafayette {+ ♁} | 1243p 133 . . 925 .
+. f905 . . - - | 241.3 Buck Creek | - - . . f905 .
+. f920 . . - - | 244.9 Colburn | - - . . f855 .
+. 935 . . - 320p | 250.1 Delphi {+ ♁} | 1217p - . . 840 .
+. f1000 . . - - | 256.6 Rockfield | - - . . f825 .
+. f1010 . . - - | 260.9 Burrows | - - . . f750 .
+[72] 1152 . . 132 349p | 270.3 Logansport {+ ♁} | 1152 1219 . . 657 [73]
+Fht. f1215p . . - - | 279.5 New Waverly {♁} | - - . . f620 Fht.
+AM 1245p . . 200 412p | 286.2 ar Peru {+} lv | 1128 1140p . . †600 PM
+†600 PM . . 210 420p | 286.2 lv Peru {♁} ar | 1120 1130p . . AM 100p
+f615 . . . - - | 294.5 Rich Valley {♁} | - - . . . f1205p
+645 . . . 237 444p | 299.9 Wabash {+ ♁} | 1103 1110p . . . 1145
+f700 . . . - - | 305.5 Lagro | - - . . . f1110
+f720 . . . - 503p | 312.5 Andrews {♁} | - - . . . f1020
+1000 . . . 310 520p | 318.3 Huntington {+ ♁} | 1040 1045p . . . 1000
+f1040 . . . - - | 327.1 Roanoke {♁} | - - . . . f735
+1125 . . . 352 602p | 342.3 ar Fort Wayne (C.T.) {+} lv | 1005 1002p . . . †700
+---
+AM . AM AM 820 . | 437.0 ar Toledo (E. T.) {+} lv | . *745p AM PM . AM
+---
+. . *1141 *230 414 636p | 342.3 lv Fort Wayne (C.T.) {♁ rail-auto} ar | 950 940p 155 638p . .
+. . - - - - | 348.5 New Haven {♁} | - - - - . .
+[70] . - f314 - - | 373.9 Butler {+ ♁} | - - - - . [71]
+Fht. . . . . . | ^ (Eastern time.) | . . . . . Fht.
+AM . 128p 440 617 - | 391.9 ar Montpelier {+} lv | 955 948p 156 - . Noon
+e810 . 129p 445 620 - | 391.9 lv Montpelier {♁} ar | 954 947p 155 - . 1200
+825 . - - - - | 399.0 Kunkle {♁} | - - - - . 1125
+840 . - f501 - - | 402.7 Alvordton | - - - - . 1117
+f902 . - - - - | 408.8 Munson | - - - - . f1058
+923 . - - - - | 415.2 North Morenci {♁} | - - - - . f1047
+f933 . - - - - | 418.6 Seneca | - - - - . f1041
+958 . - - - - | 422.8 Sand Creek | - - - - . f1032
+1025 . 208p 545 704 903p | 429.6 Adrian {+ ♁} | 914 912p 112 607p . 1020
+f1055 . - - - - | 436.4 Holloway {♁} | - - - - . f943
+1125 . - f605 - - | 441.5 Britton {♁} | - - - - . 933
+f1145 . - - - - | 446.2 Cone {♁} | - - - - . f924
+1210p . - f620 o729 - | 451.1 Milan {+ ♁} | - i850p c1245 - . 850
+f1237p . - - - - | 456.9 Whittaker {♁} | - - - - . f838
+f1259p . - - - - | 460.2 Willis {♁} | - - - - . f832
+118p . - f645 - - | 464.6 Belleville {♁} | - - - - . 824
+136p . - f700 - - | 469.4 Romulus {♁} | - - - - . 814
+230p . - - - - | 481.8 Oakwood {♁} | - - - - . d755
+PM . 325p 735 830 1025p | 488.8 Detroit {+ ♁ rail-auto} | *805 *800p *1159p *500p . AM
+. . PM AM AM PM | ^ ARRIVE] [LEAVE (Eastern time.) | AM PM PM PM . .
+
+[table 13] Detroit-Ft. Wayne-Chicago
+at: 0.62 0.15 0.96 0.50
+date: 1947-09-28
+clock: Eastern to Montpelier; Central west of Montpelier
+cols: 201-63 7 1 | 8 14-4 200-44
+= (Eastern time.)
+= (Wabash R.R.)
+PM PM AM | ^ | PM PM AM
+*1159p *500p *805 | 0 lv Detroit (Union Sta., 3d & Fort St.) {+ ♁ rail-auto} ar | 325p 1025p 735
+- - - | 7.1 Oakwood | - - -
+- - - | 19.0 Romulus {♁} | - - f700
+- - - | 23.8 Belleville {♁} | - - f645
+- - - | 28.6 Willis {♁} | - - -
+- - - | 31.5 Whittaker {♁} | - - -
+c1245 - - | 37.3 Milan {+ ♁} | - - f620
+- - - | 42.2 Cone {♁} | - - -
+- - - | 46.7 Britton {♁} | - - f605
+- - - | 52.4 Holloway {♁} | - - -
+112 607p 914 | 58.8 Adrian {+ ♁} | 208p 903p 545
+- - - | 65.6 Sand Creek lv | - - -
+- - - | 70.2 Seneca | - - -
+- - - | 73.2 North Morenci {♁} | - - -
+- - - | 79.5 Munson | - - -
+- - - | 85.7 Alvordton | - - f501
+- - - | 89.8 Kunkle {♁} | - - -
+155 - 954 | 96.9 ar Montpelier {+} lv | 129p - 445
+156 - 955 | 96.9 lv Montpelier {♁} ar | 128p - 440
+= (Central time.)
+- - - | 114.9 Butler {+ ♁} | - - f314
+- - - | 140.5 New Haven | - - -
+155 638p 950 | 146.5 ar Fort Wayne {+ ♁ rail-auto} lv | 1141 636p 230
+== (Pennsylvania R.R.)
+433 643p 1000 | 146.5 lv Fort Wayne ar | 1141 636p 159
+- - - | 185.8 Warsaw {+} | - - -
+- - - | 210.7 Plymouth {+} | - - -
+- - - | 250.9 Valparaiso {+} | - - -
+r640 r833p r1150 | 268.9 Gary {♁} | r952 r452p r1207
+l705 l855p l1210p | 287.4 Englewood (63d Street.) {+ ♁} | 930 h430p 1145p
+730 910p 1225p | 294.5 Chicago (Union Sta.) {+ ♁ rail-auto} | *915 *415p *1130p
+AM PM PM | ^ ARR.] [LVE. (Pennsylvania R.R.) | AM PM PM
+
+[table 14] St. Louis-Toledo
+at: 0.62 0.51 0.96 0.74
+date: 1947-09-28
+clock: Central to Woodburn; Eastern from Antwerp
+cols: 70 2-12 | 13-3 71
+kind 70,71 = Fht.
+= (Central time.)
+= (Union Station.)
+. PM | ^ | AM .
+. *615p | 0 lv St. Louis {+ ♁ rail-auto} ar | 815 .
+Fht. 630p | 5.6 Delmar Blvd {+} | 751 Fht.
+AM 352 | 342 ar Ft. Wayne {+} lv | 1002p PM
+†610 420 | 342 lv Ft. Wayne {♁ rail-auto} ar | 930p 1223p
+f625 f432 | 348 New Haven {♁} | - f1210p
+f640 - | 354 Gar Creek | - f1113
+f655 448 | 358 Woodburn {♁} | - f1050
+= (Eastern time.)
+f820 559 | 365 Antwerp {♁} | 951p f1125
+f850 612 | 373 Cecil {+ ♁} | 938p f1100
+1025 638 | 386 Defiance {+ ♁} | 915p 1025
+f1040 f648 | 391 Jewell | - f1010
+f1050 f656 | 395 Okolona | - f1002
+1110 707 | 401 Napoleon {+ ♁} | 846p 950
+f1150 719 | 408 Liberty Center {+ ♁} | 835p f935
+f1214p f725 | 411 Colton | - f925
+f1245p f732 | 416 Neapolis | x823p f915
+f100p 740 | 420 White House {+ ♁} | f816p f905
+f130p 756 | 428 Maumee | f802p f845
+200p - | 436 Toledo Yard | - †815
+PM 820 | 437 Toledo {+} | *745p AM
+. AM | ^ ARRIVE] [LEAVE (Eastern time.) | PM .

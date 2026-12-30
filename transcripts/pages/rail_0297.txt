@@ -1,0 +1,108 @@
+format: 2
+page: rail_0297
+printed: 287
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+text: Eastern Region. Table 20 - Express Service New York to Philadelphia, Baltimore, Washington and Richmond.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+¶ = Daily, except Monday.
+c = Stops only to receive passengers.
+t = Stops only on notice to conductor to discharge revenue passengers.
+u = Stops only to receive passengers for points south of Washington.
+x = Stops only to receive passengers for points south of Richmond.
+y = Stops only to receive passengers for Columbia and beyond.
+▲ = No checked baggage handled between New York and Washington.
+♯ = Hudson & Manhattan R.R. Station.
+Ψ = Monday only.
+
+[note] For additional service between New York, Newark, Philadelphia, Wilmington, Baltimore and Washington, see Table 19.
+[note] For Through Car Service, see pages 289-292.
+[note] For condensed schedules additional trains between New York, Newark, Philadelphia, Wilmington, Baltimore, and Washington, See Table 19.
+[skipped] empty columns of dots at the right of the lower table; emblems
+
+[table 20] Express Service New York to Richmond - SOUTHBOUND
+at: 0.06 0.16 0.89 0.48
+date: 1948-04-01
+clock: Eastern Standard
+cols: 431 449 101 103 119 401 109 115 115 191 121 125 125 197 129 149 105 175 113 133
+note 103,119,401,109,115,115@2,121,125,125@2,197,129,105 = ▲
+note 103 = No Coaches New York to Washington. Will not run May 31.
+note 115@2 = Reclining Seat Coaches. All Seats Reserved from Washington. Last trip April 29.
+note 191 = Reclining Seat Coaches. All Seats Reserved. Last trip from New York April 24; from Washington April 30.
+note 125@2 = No Coaches from Washington. Last trip May 6.
+note 197 = Reclining Seat Coaches. All Seats Reserved.
+note 129 = No Coaches from Washington. Last trip April 16.
+note 149 = No Coaches New York to Washington.
+note 105 = All Coach Train - Reclining Seats - All Seats Reserved.
+note 175 = No Coaches Washington to Miami. Last trip from Washington April 8.
+note 113 = Reclining Seat Coaches. All Seats Reserved.
+note 133 = No Coaches.
+. . AM AM AM . AM AM AM *AM AM PM PM *PM PM *PM *PM PM *PM *PM | ^ LEAVE
+. . *1230 †1255 *320 . *730 *930 *930 x1005 *1030 *1230p *1230p u1245p *130p u150p u225p *230p x235p u250p | New York (Pennsylvania Station)
+---
+. . *1215 . *300 . *715 *920 *920 x950 *1020 *1220p *1220p u1230p *120p u140p u210p *220p x220p u240p | lve New York (Hudson Terminal)
+. . 1218 . 303 . 718 923 923 x953 1023 1223p 1223p u1233p 123p u143p u213p 223p x223p u243p | Jersey City (Exchange Place) {♯}
+. . 1235 - 320 . 738 940 940 x1010 1040 1240p 1240p u1250p 140p u200p u230p 240p x240p u300p | arr Newark
+---
+. . c1247 - 336 . 745 945 945 x1020 1045 1245p 1245p u100p 145p u205p u240p 245p x250p u305p | lve Newark
+. . c1255 - - . - - - - - - - - - - - - - - | lve Elizabeth
+. . c152 - 425 . 831 1031 1031 x1107 1133 131p 131p u152p 233p u254p u327p 332p x337p u352p | lve Trenton
+. . 224 - 459 . 900 1100 1100 x1139 1201p 201p 201p u219p 302p u325p u356p 401p x409p u420p | lve North Philadelphia
+AM AM 233 - 508 AM 910 1110 1110 x1149 1210p 210p 210p u230p 312p u335p u406p 412p x419p u430p | arr Philadelphia Penna. Sta. (30th Street)
+---
+¶100 Ψ205 . . . †705 . . . . . . . . . . . . . . | lve Philadelphia (Broad Street Station)
+---
+114 212 243 - 518 709 912 1110 1110 x1149 1210p 210p 210p u230p 312p u338p u406p 412p x421p u430p | lve Philadelphia Penna. Sta. (30th Street)
+140 229 259 - - 726 - - - - - - - - - - - 430p - - | lve Chester
+217 247 317 - 557 744 941 1139 1139 x1221p 1239p 239p 239p u300p 341p u410p u435p 446p x452p u502p | lve Wilmington
+332 400 421 550 705 908 1045 1243p 1243p x124p 142p 341p 341p u403p 452p u513p u535p 551p x602p u607p | arr Baltimore (Pennsylvania Station)
+407 400 430 605 712 908 1048 1243p 1243p x124p 142p 341p 341p u403p 452p u519p u535p 557p x602p u607p | lve Baltimore (Pennsylvania Station)
+500 450 515 †715 800 †955 1130 125p 125p x205p 225p 425p 425p u445p 535p u600p u620p 640p x645p u650p | arr Washington (Union Station)
+535 535 535 *745 845 *1025 AM PM 150p x225p 300p 500p 530p 510p x600p PM 640p 715p x705p 710p | lve Washington (Union Sta.) (R. F. & P.)
+553 553 553 805 905 1043 . . - - 318p 520p - - - . - - - - | arr Alexandria
+658 658 658 930 1008 1148 . . - - 419p 610p - t629p - . - - - - | arr Fredericksburg
+. . . . 1140 . . . . x512p 545p . . 754p x847p . . . y952p . | arr Richmond (Main Street Sta.) (S. A. L.)
+815 815 815 *1105 AM *105p . . 420p PM PM 715p 800p PM PM . 910p 945p PM 940p | Richmond (Broad Street Sta.) (R. F. & P.)
+AM AM AM AM . PM . . PM . . PM PM . . . PM PM . PM | ^ ARRIVE
+
+[table 20] Express Service New York to Richmond - SOUTHBOUND (continued)
+at: 0.06 0.47 0.53 0.79
+date: 1948-04-01
+clock: Eastern Standard
+cols: 195 195 153 157 137 139 147 141
+note 195,195@2,153,157,137,147 = ▲
+note 195 = Reclining Seat Coaches. All Seats Reserved.
+note 195@2 = No Coaches New York to Washington.
+note 157 = All Coach Train - Reclining Seats - All Seats Reserved.
+note 139 = No Coaches New York to Washington.
+*PM *PM PM *PM PM *PM PM *PM | ^ LEAVE
+u305p u305p *430p u440p *630p u650p *830p u950p | New York (Pennsylvania Station)
+---
+u250p u250p *415p u430p *618p u637p *820p u940p | lve New York (Hudson Terminal)
+u253p u253p 418p u433p 621p u640p 823p u943p | Jersey City (Exchange Place) {♯}
+u310p u310p 435p u450p 638p u657p 840p u1000p | arr Newark
+---
+u320p u320p c444p u455p 645p u704p 845p u1005p | lve Newark
+- - - - - - - - | lve Elizabeth
+u405p u405p - u544p 733p u754p 929p u1056p | lve Trenton
+u437p u437p 549p u614p 800p u825p 957p u1128p | lve North Philadelphia
+u449p u449p 557p u623p 810p u834p 1006p u1137p | arr Philadelphia Penna. Sta. (30th Street)
+---
+. . . . . . . . | lve Philadelphia (Broad Street Station)
+---
+u449p u449p 557p u623p 810p u840p 1006p u1137p | lve Philadelphia Penna. Sta. (30th Street)
+- - - - - - - u1155p | lve Chester
+u519p u519p 624p u652p 840p u912p 1035p u1213 | lve Wilmington
+u630p u630p 724p u753p 942p u1013p 1135p u124 | arr Baltimore (Pennsylvania Station)
+u630p u630p 724p u753p 942p u1022p 1135p u135 | lve Baltimore (Pennsylvania Station)
+u715p u715p 805p u835p 1025p u1105p 1215 u220 | arr Washington (Union Station)
+745p 750p 900p PM PM PM 1245 255 | lve Washington (Union Sta.) (R. F. & P.)
+- 808p 918p . . . 103 313 | lve Alexandria
+t904p 913p 1023p . . . 204 430 | lve Fredericksburg
+. . 1155p . . . 328 . | arr Richmond (Main Street Sta.) (S. A. L.)
+1015p 1030p PM . . . AM 600 | Richmond (Broad Street Sta.) (R. F. & P.)
+PM PM . . . . . AM | ^ ARRIVE

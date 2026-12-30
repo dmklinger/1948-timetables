@@ -1,0 +1,184 @@
+format: 2
+page: rail_0209
+printed: 199
+kind: timetable, equipment
+company: New York Central System
+text: The Water Level Route - You Can Sleep
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+a = Stops on signal to receive or discharge revenue passengers for or from Columbus or beyond.
+c = Stops on signal to receive or discharge passengers for or from Columbus or Charleston.
+d = Stops Saturday only.
+f = Stops on signal to receive or discharge passengers
+h = Stops regularly, but only to receive passengers.
+i = Stops only to discharge passengers.
+s = Stops Sunday only.
+♮ = Does not run into Gallipolis.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 33] Chicago, Detroit, Toledo, Columbus and Charleston
+at: 0.09 0.15 0.58 0.645
+date: 1948-02-29
+clock: Central at Chicago; Eastern from Toledo
+cols: 98 46 4 52 2 90 | 65 35 73 5
+note 98 rows Bowling Green to West Mansfield = Runs via C. & O. Ry.
+note 52 rows Bowling Green to West Mansfield = Runs via C. & O. Ry.
+note 65 rows Bowling Green to West Mansfield = Runs via C. & O. Ry.
+note 73 rows Bowling Green to West Mansfield = Runs via C. & O. Ry.
+note 98 rows Baltimore to Athens = Runs via C. & O. Ry.
+note 65 rows Baltimore to Athens = Runs via C. & O. Ry.
+PM AM . AM . PM | ^ LVE.] [ARR. | AM PM PM AM
+*230p *935 . *100 . *1100p | lv Chicago (C.T.), La Salle Street Station {+ rail-auto} arr | 825 500p 930p 710
+h245p h949 . - . h1114p | lv Englewood arr | i810 i445p i915p 656
+715p 255p . 930 . 350 | Toledo (E.T.) | *507 *135p *626p *325
+PM PM . AM . AM | ^ ARRIVE] [LEAVE | AM PM PM AM
+---
+[46] [305] . [301] . [311] | | [47] [312] [306] [314]
+. PM . AM . PM | ^ LVE.] (Eastern time.) [ARR. | . PM PM AM
+PM *120p . *800 . *1125p | Detroit {+ rail-auto} | AM 405p 800p 510
+*601p . . . . . | lv Detroit (C. & O.) {+} arr | 700 . . .
+745p *250p . *935 . *105 | Toledo | *505 *230p *630p *320
+PM PM . AM . AM | ^ ARRIVE] [LEAVE | AM PM PM AM
+---
+[46] [8] . [36] . [4] | | [47] [7] [35] [1]
+PM PM . AM . AM | ^ LVE.] (Eastern time.) [ARR. | AM PM PM AM
+*805p *305p . *950 . *415 | 0 Toledo {+} | 445 125p 608p 255
+. - . . . - | 10.1 Lime City | . - . -
+. - . . . - | 15.9 Dunbridge | . - . -
+. - . . . - | 18.1 Sugar Ridge | . - . -
+- 343p . - . 459 | 22.0 Bowling Green {+} | - 1247p - 214
+- - . - . - | 25.3 Portage | - - - -
+- - . - . - | 31.3 Cygnet | - - - -
+- - . - . - | 40.2 Mortimer | - - - -
+- 417p . - . 539 | 45.4 Findlay {+} | - 1213p - 140
+- - . - . 553 | 55.3 Arlington {+} | - - - -
+- - . - . - | 59.4 Williamstown | - - - -
+- 440p . - . - | 62.5 Dunkirk {+} | - 1147 - -
+- 457p . - . 620 | 73.5 Kenton {+} | - 1133 - 1252
+- - . - . - | 82.8 Ridgeway | - - - -
+- 520p . - . 642 | 91.0 West Mansfield {+} | - 1109 - 1226
+. - . . . - | 97.0 Raymonds | . - . -
+. - . . . - | 98.8 Peoria | . - . -
+. 543p . . . 706 | 105.5 Marysville {+} | . 1051 . 1208
+1100p 625p . 115p . 750 | 134.5 Columbus (Union Sta.) {+ rail-auto} | 145 *1005 *315p *1120p
+PM PM . PM . AM | ^ ARRIVE] [LEAVE | AM AM PM PM
+---
+[46-14] . . . . . | | [47] . [3] [9]
+PM . PM . AM . | ^ LEAVE] [ARRIVE | AM . PM PM
+*1125p . *345p . †900 . | 134.5 Columbus (Union Sta.) | 120 . 220p 1015p
+. . - . 932 . | 151.4 Brice | . . 145p -
+. . - . 939 . | 156.2 Pickerington | . . 138p -
+. . - . 950 . | 164.4 Basil | . . 127p -
+- . - . 953 . | 164.9 Baltimore | - . 125p -
+- . 438p . 1000 . | 168.0 Thurston | - . 118p 924p
+- . - . 1005 . | 170.7 Pleasantville {+} | - . 110p -
+- . - . 1015 . | 176.5 Rushville | - . 100p -
+- . 500p . 1024 . | 181.0 Bremen {+} | - . 1250p 903p
+- . 510p . 1037 . | 187.8 Junction City | - . 1237p 851p
+- . 522p . 1045 . | 192.4 New Lexington {+} | - . 1228p 842p
+- . - . f1058 . | 199.2 Moxahala | - . f1214p -
+- . - . f1106 . | 203.4 Rendville | - . f1205p -
+- . 549p . 1114 . | 204.6 arr Corning {+} lve | - . 1202p 820p
+- . 633p . 1202p . | 227.5 arr Athens {+} lve | - . 1106 738p
+. . 753p . 127p . | 263.8 arr Hobson {+} lve | . . 942 634p
+. . ♮ . 159p . | 278.7 arr Gallipolis {+} lve | . . 914 ♮
+. . 821p . 232p . | 276.6 arr Pt. Pleasant {+} lve | . . 850 606p
+830 . 950p . 415p . | 333.6 arr Charleston {+} lve | *855p . †650 *445p
+AM . PM . PM . | ^ (Eastern time.) | PM . AM PM
+
+[table 34] Columbus, Corning and Charleston
+at: 0.58 0.15 0.96 0.62
+date: 1948-02-29
+clock: Eastern
+cols: 4 2 30 | 3 37 9
+note 30 rows Corning to Chauncey = Runs via C. & O. Ry.
+note 37 rows Corning to Chauncey = Runs via C. & O. Ry.
+= (Eastern time.)
+PM AM AM | ^ LVE.] (Union Sta.) [ARR. | PM PM PM
+*345p †900 †835 | Columbus {+ rail-auto} | 220p 800p 1015p
+PM AM . | ^ LEAVE] [ARRIVE | PM . PM
+*549p †1114 - | 0 Corning {+} | 1202p - 820p
+- f1124 - | 5.4 Palos | f1149 - -
+609p 1130 - | 8.0 Glouster {+} | 1143 - 805p
+- 1133 - | 9.3 Trimble | 1139 - -
+c613p 1136 - | 10.4 Jacksonville {+} | 1136 - c759p
+- - - | 13.9 Millfield | - - -
+c623p 1150 - | 16.8 Chauncey | 1120 - c751p
+633p 1202p 1125 | 23.0 arr Athens {+} lve | 1106 †535p 738p
+634p 1209p AM | 23.0 lve Athens arr | 1056 PM 731p
+c712p 1236p . | 36.0 Albany {+} | 1027 . c712p
+c722p 1246p . | 40.9 Carpenter | 1016 . c702p
+- f1253p . | 44.5 Dyesville | f1010 . -
+c734p 100p . | 47.6 Dexter | 1004 . c652p
+- f107p . | 51.2 Langsville | f958 . -
+c- 115p . | 54.3 Rutland {+} | 951 . c641p
+753p 127p . | 59.2 arr Hobson {+} lve | 942 . 634p
+. . . | (Middleport-Pomeroy) | . . .
+753p 127p . | 59.2 lve Hobson {+} arr | 942 . 634p
+f812p 151p . | 69.5 arr Kanauga lve | 921 . 612p
+♮ 159p . | 74.0 arr Gallipolis {+} lve | 914 . ♮
+---
+♮ 204p . | 74.0 lve Gallipolis arr | 912 . ♮
+f812p 222p . | 69.5 lve Kanauga arr | f858 . 612p
+821p 232p . | 72.1 Pt. Pleasant, W. Va. {+} | 850 . 606p
+- f240p . | 77.4 Brosia | f839 . -
+- f245p . | 80.9 Beech Hill | f834 . -
+as 250p . | 83.8 Leon {+} | 829 . ad
+as840p 255p . | 86.3 Arbuckle | 823 . -
+- f- . | 89.0 Grim | f- . -
+- f301p . | 90.3 Robertsburg | - . -
+a849p 306p . | 93.6 Buffalo | 810 . -
+- f- . | 97.0 Woods | f- . -
+- f314p . | 99.2 Rumer | f759 . -
+a- 320p . | 103.0 Red House {+} | 751 . -
+- 328p . | 107.4 Bancroft | 738 . -
+- 335p . | 113.2 Poca | 732 . -
+918p 343p . | 113.5 Nitro {+} | 724 . 515p
+- f346p . | 116.6 Sattes | 717 . -
+- - . | 119.9 Institute | - . -
+931p 357p . | 122.1 Dunbar | 705 . 503p
+- f404p . | 126.3 West Charleston | f658 . -
+950p 415p . | 129.2 arr Charleston {+} lve | †650 . *445p
+PM PM . | ^ (Eastern time.) | AM . PM
+
+[note] Tickets honored on any train between Columbus-Toledo-Detroit and between Columbus and Athens.
+[note] Arbuckle, column 4: a small s stands under the a of a840.
+
+[equipment] Pullman, Coach and Dining Service. Regularly assigned cars Air-Conditioned.
+[equipment] No. 4
+Sleeping cars | Chicago to Columbus | open 10 00 p.m. | from No. 90 at Toledo
+Sleeping cars | Detroit to Columbus | open 10 00 p.m. | from No. 311 at Toledo
+Coaches | Chicago to Columbus | from No. 90 at Toledo
+Coaches | Toledo to Columbus | Snack Car
+Coaches | Columbus to Charleston | Buffet
+[equipment] No. 8
+Coach | Toledo to Columbus | Snack Car
+[equipment] C. & O. No. 36
+Coach | Detroit to Columbus | from N.Y.C. No. 301 at Toledo
+[equipment] C. & O. No. 46
+Sleeping car | Chicago to Hinton, W. Va. | from N.Y.C. No. 98 at Toledo (Occupied at Huntington until 6 55 a.m. and handled in C. & O. No. 14 beyond)
+Coaches | Chicago to Columbus | from N.Y.C. No. 98 at Toledo
+Coaches | Detroit to Columbus
+Dining Service
+[equipment] No. 1
+Sleeping cars | Columbus to Chicago | open 10 00 p.m. | in No. 5 from Toledo
+Sleeping cars | Columbus to Detroit | in No. 314 from Toledo (open until 7 30 a.m.)
+Coaches | Columbus to Toledo | Snack Car
+[equipment] No. 7
+Coaches | Columbus to Chicago | in No. 35 from Toledo
+Coaches | Columbus to Toledo | Snack Car
+[equipment] No. 9
+Coach | Charleston to Columbus | Buffet
+[equipment] C. & O. No. 35
+Coaches | Columbus to Chicago | in N.Y.C. No. 73 from Toledo
+Coaches | Columbus to Detroit | in N.Y.C. No. 306 from Toledo
+[equipment] C. & O. No. 47
+Sleeping car | Phoebus, Va., to Chicago | in N.Y.C. No. 65 from Toledo
+Coach | Columbus to Detroit
+Dining Service
+
+[note] The Federal Valley Railroad (C. F. Weigele, General Manager, Cleveland, O.; L. W. Fisher, Superintendent, Columbus, O.): Operated for freight service only between Palos, O., and Bishopville, O. (2.2 miles), Federal, O. (7.7 miles), Amesville, O. (12.1 miles), and Lathrop, O. (15.6 miles). Connections: At Palos O. with New York Central (Ohio Central Division).
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.

@@ -1,0 +1,222 @@
+format: 2
+page: rail_0263
+printed: 253
+kind: timetable
+company: Wabash Railroad Company
+text: Follow the Flag
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+f = Flag stop.
+p = Stops on signal to discharge revenue passengers from St. Louis or to receive revenue passengers for Toledo and Detroit.
+♯ = Motor train between Decatur and Hannibal.
+♮ = Tuesday, Thursday and Saturday.
+● = Monday, Wednesday and Friday.
+⊡ = Note: Taxicab service is operated between Pittsfield and Griggsville.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For local schedules between Decatur and Chicago, see Table 11; between Decatur and Detroit, see Table 12; between Fort Wayne and Toledo, see Table 14.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 20] Detroit, Toledo, Chicago, Decatur, Hannibal and Moberly
+at: 0.11 0.15 0.52 0.73
+date: 1947-09-28
+clock: Central; Eastern at Detroit and Toledo
+cols: 71 73 3 | 2 72 70
+kind 71,73,72,70 = Fht.
+note 3,2 rows Hannibal to Moberly = Freight Service only. (printed sideways beside a brace)
+= LEAVE] [ARRIVE
+= (Union Station.)
+. . PM | ^ | AM . .
+. . *800p | 0 Detroit (E. T.) {+ rail-auto} | 830 . .
+. . 940p | 146.5 ar Ft. Wayne (C.T.) {rail-auto} lv | 414 . .
+---
+. . *745p | 0 lv Toledo (E. T.) {+} ar | 820 . .
+. . 930p | 94.5 ar Ft. Wayne (C.T.) {rail-auto} lv | 420 . .
+---
+= LEAVE] [ARRIVE
+= (Central time.)
+. . PM | ^ | AM . .
+. . *1002p | 146.5 Fort Wayne {+} | 352 . .
+. . 1045p | 170.4 Huntington {+} | 310 . .
+. . 1140p | 202.2 Peru {+} | 200 . .
+. . 1219 | 218.5 Logansport {+} | 132 . .
+. . 133 | 255.4 Lafayette {+} | 1221 . .
+. . - | 276.8 Attica {+} | p1145p . .
+. . 305 | 301.6 Danville {+ rail-auto} | 1110p . .
+. . 455 | 375.6 Decatur | *920p . .
+. . AM | ^ ARRIVE [LEAVE | PM . .
+---
+= LEAVE] [ARRIVE
+= (Dearborn Station.)
+. . PM | ^ | AM . .
+. . *1150p | 0 Chicago (C T.) {+ ♁ rail-auto} | 745 . .
+. . 355 | 172.5 Decatur | 300 . .
+. Fht. AM | ^ ARRIVE] [LEAVE | AM Fht. .
+---
+. AM *AM | ^ LEAVE] [ARRIVE | PM AM .
+. ●630 ♯515 | 375.6 Decatur {+ ♁} | 820p 1120 .
+. f658 f528 | 382.8 Harristown {♁} | f804p f1045 .
+. 708 f535 | 387.2 Niantic {♁} | f754p 1031 .
+. 720 544 | 391.1 Illiopolis {♁} | 747p 1010 .
+. f735 f554 | 396.8 Lanesville {♁} | f737p f950 .
+. f745 f600 | 400.0 Buffalo {♁} | f732p f940 .
+. 755 f607 | 402.9 Dawson {♁} | f726p 926 .
+. 835 633 | 414.7 (Shops) Springfield {+ ♁} | 70?p 850 .
+. 859 f653 | 423.0 Curran {♁} | ? 815 .
+. f913 f701 | 427.3 Bates | 631?p f805 .
+. 930 707 | 430.6 New Berlin {♁} | 625p 755 .
+. 956 722 | 437.4 Alexander {♁} | 614p 722 .
+. f1014 f732 | 443.0 Arnold {♁} | f606p f701 .
+. 1105 748 | 447.9 Jacksonville {+ ♁} | 556p 650 .
+Fht 1133 809 | 457.9 Chapin {♁} | 534p 630 Fht
+AM 1201p 827 | 465.4 ar Bluffs {+ ♁} lv | 516p ♮601 AM
+♮640 PM 827 | 465.4 lv Bluffs ar | 516p AM 959
+f703 . f834 | 469.3 Naples | f507p . f945
+715 . f844 | 473.8 Valley City {♁} | f457p . 935
+730 . 910 | 478.7 ar Griggsville {♁} lv | 448p . 910
+---
+. . . | ar Pittsfield lv {See Note ⊡} | . . .
+---
+730 . 910 | 478.7 lv Griggsville {+} ar | 448p . 910
+740 . f917 | 482.1 Maysville {♁} | f438p . 845
+f750 . f924 | 484.7 New Salem {♁} | f433p . f836
+815 . 934 | 488.6 Baylis {♁} | 427p . 826
+838 . 948 | 496.4 Barry {+ ♁} | 408p . 810
+901 . 1002 | 502.9 Kinderhook {♁} | 352p . 745
+918 . 1009 | 505.7 Hulls {♁} | 346p . 737
+f935 . f1023 | 514.1 East Hannibal {♁} | f332p . f719
+945 . 1035 | 515.7 Hannibal {+ ♁} | ♯327p . ●711
+AM . AM | ^ ARRIVE] [LEAVE | *PM . AM
+---
+. . . | 515.7 Hannibal | . . .
+. . . | 527.9 Rensselaer | . . .
+. . . | 530.9 Huntington | . . .
+. . . | 534.6 Monroe City | . . .
+. . . | 546.5 Stoutsville | . . .
+. . . | 556.2 Paris | . . .
+. . . | 564.0 Holliday | . . .
+. . . | 568.7 Madison | . . .
+. . . | 574.1 Evansville | . . .
+. . . | 582.2 Moberly | . . .
+
+[table 21] Bluffs and Keokuk
+at: 0.11 0.73 0.52 0.91
+date: 1947-09-28
+clock: Central
+cols: 3 | 12
+kind 3,12 = Freight
+= LEAVE] [ARRIVE
+*815{AM} | 0 Bluffs {+ ♁} | 650p{PM}
+835{»} | 6.0 Meredosia {♁} | 620p{»}
+859{»} | 13.6 Versailles {♁} | 549p{»}
+f919{»} | 20.0 Hersman | f529p{»}
+947{»} | 22.6 Mount Sterling {♁} | 520p{»}
+f1003{»} | 28.6 Timewell | f503p{»}
+1019{»} | 33.5 Clayton {♁} | 450p{»}
+1042{»} | 40.2 Golden {♁} | 429p{»}
+f1051{»} | 43.1 Chatton | f420p{»}
+f1110{»} | 48.9 Bowen {♁} | 406p{»}
+f1123{»} | 53.6 Denver {♁} | 353p{»}
+f1133{»} | 57.5 Bentley | f340p{»}
+1157{AM} | 62.6 Carthage {♁} | 325p{»}
+1222p{PM} | 68.0 Elvaston {♁} | 305p{»}
+1232p{»} | 74.5 Hamilton {♁} | 240p{»}
+130p{PM} | 75.8 ar Keokuk {♁} lv | *230p{PM}
+
+[table 22] Gary and Montpelier
+at: 0.53 0.15 0.96 0.55
+date: 1947-09-28
+clock: Central; Eastern from Edon
+cols: 52 | 51
+kind 52,51 = Mixed
+= (Central time.)
+Mixed. | ^ LEAVE] [ARRIVE | Mixed.
+♮600{AM} | 0 Gary {♁} | 230p{PM}
+623{»} | 11.1 Crocker {♁} | 147p{»}
+654{»} | 24.4 Westville {♁} | 115p{»}
+f718{»} | 34.2 Kingsbury | f1252p{»}
+750{»} | 48.6 North Liberty {♁} | 1213p{PM}
+810{»} | 56.7 Lakeville {♁} | 1144{AM}
+833{»} | 62.4 Wyatt {♁} | 1128{»}
+851{»} | 70.3 Wakarusa {♁} | 1109{»}
+903{»} | 74.9 Foraker {♁} | 1050{»}
+914{»} | 80.1 New Paris {♁} | 1030{»}
+926{»} | 83.5 Benton {♁} | 959{»}
+950{»} | 95.5 Topeka {♁} | 910{»}
+1016{»} | 104.8 Wolcottville {♁} | 835{»}
+f1031{»} | 109.7 South Milford {♁} | 816{»}
+1043{»} | 115.1 Helmer {♁} | 805{»}
+1056{»} | 120.1 Ashley-Hudson {♁} | 755{»}
+1116{AM} | 128.3 Hamilton {♁} | 735{AM}
+= (Eastern time.)
+1246p{PM} | 136.2 Edon {♁} | 820{AM}
+145p{PM} | 144.5 ar Montpelier {+ ♁} lv | ●800{AM}
+
+[table 23] Forrest and Streator
+at: 0.53 0.55 0.96 0.67
+date: 1947-09-28
+clock: Central
+cols: 72 | 73
+kind 72,73 = Freight
+= (Central time.)
+†1030{AM} | 0 lv Forrest {+ ♁} ar | 500p{PM}
+1045{»} | 5.6 Fairbury {♁} | 435p{»}
+1120{»} | 16.8 Pontiac {♁} | 405p{»}
+1150{AM} | 26.3 Cornell {♁} | 330p{»}
+1245p{PM} | 36.9 ar Streator {♁} lv | †245p{PM}
+
+[table 24] Sidney and Champaign
+at: 0.53 0.67 0.96 0.73
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Sidney | .
+. | 3.4 Deer's | .
+. | 6.3 Mira | .
+. | 9.5 Urbana | .
+. | 11.7 Champaign | .
+
+[table 25] Quincy and Hannibal
+at: 0.53 0.69 0.96 0.74
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Quincy | .
+. | 6.6 Marblehead | .
+. | 9.5 Bluff Hall | .
+. | 12.4 Fall Creek | .
+. | 18.8 Hannibal | .
+
+[table 26] Bement and Sullivan
+at: 0.53 0.74 0.96 0.79
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Bement | .
+. | 3.8 Voorhies | .
+. | 8.5 Hammond | .
+. | 14.7 Lovington | .
+. | 18.7 Cushman | .
+. | 22.8 Sullivan | .
+
+[table 27] Maysville and Pittsfield
+at: 0.53 0.79 0.96 0.82
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Maysville | .
+. | 6.2 Pittsfield | .
+
+[table 28] Montpelier and Toledo
+at: 0.53 0.82 0.96 0.88
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Montpelier | .
+. | 9.2 West Unity | .
+. | 15.9 Elmira | .
+. | 24.6 Wauseon | .
+. | 49.6 Maumee | .
+. | 57.5 Toledo Yards | .
+. | 58.8 Toledo | .

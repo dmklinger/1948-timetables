@@ -1,0 +1,237 @@
+format: 2
+page: rail_0284
+printed: 274
+kind: timetable, equipment
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+c = Stops only to receive passengers.
+d = Stops only to discharge passengers.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+k = Saturday only.
+r = Passengers may use local sleeping car, leaving Cincinnati 10 50 p.m., arriving Nashville 8 05 a.m.
+x = Regular stop daily, except Sunday; stops on signal Sunday.
+y = Stops Monday only.
+: (two dots over each other) = Stops only to receive passengers for west of Philadelphia.
+▲ = Mileage via Logansport; via Fort Wayne to Richmond and beyond it is 15.8 miles farther.
+
+[note] For equipment Table 7, see pages 279-283.
+
+[table 7] New York, Philadelphia, Washington and Baltimore, to Columbus, Cincinnati and Louisville
+at: 0.11 0.16 0.535 0.455
+clock: Eastern; Louisville, Memphis, Nashville, Birmingham Central
+reads: down
+cols: | 13-213 33-47-227 41 37-267 51-267
+name 33-47-227 = The St. Louisan. (Pittsburgh Section.)
+name 41 = Cincinnati Limited.
+name 37-267 = Iron City Express.
+name 51-267 = The Statesman.
+| ^ NEW YORK— (Eastern time.) | AM *PM *PM *PM .
+| 0 lv Pennsylvania Sta. {New York} | *335 :125p :525p :1050p .
+| lv Hudson Term. (H. & M.) {New York} | 300 :110p :510p :1040p .
+| 10.0 lv Newark | 350 :140p :539p :1105p .
+| 58.1 lv Trenton | y437 - - :1154p .
+| 85.9 lv North Philadelphia | 510 c249p c655p c1223 .
+| lv PHILA. Pa. Sta. (30th St.) | . . . . .
+| 111.4 lv Paoli | - 316p 721p - .
+| 159.3 lv Lancaster | 650 400p 804p 137 .
+| 194.6 ar HARRISBURG | 740 434p 838p 215 PM
+---
+| 0 lv WASHINGTON | . *130p . . *1125p
+| 40.1 lv BALTIMORE (Pa. Sta.) | . 217p . . 1222
+| 96.3 lv York | . 347p . . 153
+| 123.4 ar HARRISBURG | . 430p . . 235
+---
+| 194.6 lv HARRISBURG | *755 451p 838p 225 300
+| 325.4 lv Altoona | 1055 733p 1107p 450 522
+| 439.3 ar PITTSBURGH | 150p 1020p 138 750 825
+| 439.3 lv PITTSBURGH | 234p 1045p 138 930 930
+| 482.5 ar Steubenville | 344p 1206 - 1042 1042
+| 597.1 ar Newark | 614p 245 - 115 115
+| 630.2 ar COLUMBUS | *701p 335 544 200p 200p
+| 630.2 lv COLUMBUS | ‡721p 400 544 215p 215p
+| 684.9 ar Xenia | 824p 515 x648 335p 335p
+| 755.1 ar CINCINNATI | ‡1000p 725 830 530p 530p
+| 755.1 lv CINCINNATI (L. & N.) (E. T.) | *1050p 900 900 650p 650p
+| 869.1 ar LOUISVILLE (C. T.) {= L. & N.} | 120 1110 1110 920p 920p
+---
+| 1249.3 ar MEMPHIS (L. & N.) | *415p 905p 905p 745 745
+---
+| 1055.6 ar NASHVILLE (L. & N.) | *805 340p 340p r200 r200
+| 1261.0 ar BIRMINGHAM {= L. & N.} | *345p 815p 815p 720 720
+| ^ (Central time.) | PM PM PM AM AM
+
+[table 7] Louisville, Cincinnati and Columbus, to Baltimore, Washington, Philadelphia and New York
+at: 0.53 0.16 0.96 0.455
+clock: Central; Cincinnati and east Eastern
+reads: down
+cols: | 202-32 206-6-18 222-16 40
+note 206-6-18 = No checked baggage Pittsburgh to New York.
+name 222-16 = Iron City Express.
+name 40 = Cincinnati Limited.
+| ^ (Central time.) | AM PM PM PM
+| lv BIRMINGHAM (L. & N.) | *815 ‡803p *910p *1105p
+| lv NASHVILLE {= L. & N.} | *1255p ‡1157p *220 *640
+---
+| lv MEMPHIS (L. & N.) | *750 ‡1135 *815p .
+---
+| lv LOUISVILLE (L. & N.) (C. T.) | 540p †338 730 1240p
+| ar CINCINNATI (E. T.) {= L. & N.} | 1005p 730 1205p 500p
+| lv CINCINNATI | *1120p †910 *100p *515p
+| lv Xenia | 110 1100 243p 651p
+| ar COLUMBUS | 210 †1205p 347p 749p
+| lv COLUMBUS | 225 *1220p 353p 749p
+| lv Newark | 320 112p 443p 842p
+| lv Steubenville | 545 349p 723p -
+| ar PITTSBURGH | 700 500p 830p 1153p
+| lv PITTSBURGH | 748 540p 1005p 1153p
+| ar Altoona | 1021 927p 1258 234
+| ar HARRISBURG | 1245p 1221 338 500
+---
+| lv HARRISBURG | 157p . 430 .
+| ar York | 240p . 506 .
+| ar BALTIMORE (Pa. Sta.) | 413p . 643 .
+| ar WASHINGTON | 500p . 735 .
+---
+| lv HARRISBURG | 1245p 1251 338 500
+| ar Lancaster | 126p 133 - -
+| ar Paoli | 210p - - 625
+| ar PHILA. Pa. Sta. (30th St.) | . . . .
+| ar North Philadelphia | d240p 254 d533 d653
+| ar Trenton | 307p d339 - -
+| ar Newark | 356p 430 654 809
+| ar Hudson Term. (H. & M.) {New York} | 416p 450 716 834
+| ar Pennsylvania Sta. {New York} | 415p *455 710 825
+| ^ NEW YORK (E. T.) | PM AM AM AM
+
+[table 8] Chicago, Richmond, Cincinnati and Norfolk
+at: 0.11 0.48 0.54 0.62
+clock: Central; from Cincinnati Eastern
+cols: 200 236 208 216 | 215 207 237 201
+text: miles column is headed Mls. ▲
+name 200,201 = The Southland.
+name 208,207 = The Union.
+name 216 = Cincinnati Daylight Express.
+name 236 = Cincinnati Night Express.
+name 215 = Chicago Daylight Express.
+name 237 = Chicago Night Express.
+PM PM PM AM | ^ LEAVE] (Central time.) [ARRIVE | PM PM AM AM
+*1130p *920p *100p *930 | 0 Chicago (Un. Sta.) | 325p 850p 545 700
+227 . . . | lv Fort Wayne ar | . . . 247
+. 1215 320p 1215p | 116.6 lv Logansport ar | 1235p 618p 255 .
+440 330 555p 310p | 224.2 lv Richmond ar | 948 338p 1058p 1228
+= (Eastern time.)
+730 630 835p 615p | 298.0 ar Cincinnati (Un. Term.) lv | *850 *300p *1000p *1140p
+---
+820 820 1020p PM | 298.0 lv Cincinnati (N. & W.) ar | 810 PM 740p 1115p
+645p 645p 1000 . | 722.3 ar Roanoke lv | 845p . 625 1245p
+1115p 1115p 200p . | 844.2 ar Winston-Salem lv | 245p . . 815
+800p 800p 1130 . | 774.9 ar Lynchburg lv | 705p . 405 1125
+. . 405p . | 892.0 ar Durham lv | 310p . 510p .
+1030p 1030p 220p . | 893.7 ar Petersburg lv | 420p . 1255 855
+1155p 1155p 405p . | 974.6 Norfolk | *240p . *1100p *730
+PM PM PM . | ^ ARRIVE] [LEAVE | PM . PM AM
+
+[table 9] To and from North Michigan
+at: 0.11 0.69 0.54 0.96
+clock: Central; Columbus and Cincinnati Eastern; from Kalamazoo north Eastern
+cols: 201-537-509 | 510-506-200
+. | ^ LEAVE] STATIONS. (Central time.) [ARRIVE | .
+*600p{PM} | St. Louis (P. R.R.) | *100p{PM}
+---
+*750p{PM} | lv Louisville (C. T.) ar | †1245p{PM}
+---
+*1040p{PM} | lv Indianapolis (C. T.) ar | *610{AM}
+---
+*1035p{PM} | lv Columbus (E. T.) ar | *1159{AM}
+---
+*1140p{PM} | lv Cincinnati (E. T.) ar | 730{AM}
+---
+*1240{AM} | lv Richmond (C. T.) ar | 430{AM}
+*247{AM} | ar Fort Wayne lv | *227{AM}
+---
+*1145p{PM} | lv Chicago (C. T.) ar | *600{AM}
+230{AM} | ar Fort Wayne (C. T.) lv | *315{AM}
+---
+*330{AM} | lv Fort Wayne (C. T.) ar | *123{AM}
+---
+= (Eastern time.)
+*725{AM} | lv Kalamazoo (P. R.R.) ar | 1140p{PM}
+*850{AM} | ar Grand Rapids lv | *1000p{PM}
+†910{AM} | lv Grand Rapids ar | †450p{PM}
+†1220p{PM} | ar Cadillac lv | †130p{PM}
+---
+. | ar Traverse City lv | .
+---
+†408p{PM} | ar Petoskey lv | †955{AM}
+---
+. | lv Petoskey ar | .
+. | ar Harbor Springs lv | .
+---
+†520p{PM} | ar Mackinaw City lv | †845{AM}
+---
+. | Mackinac Island | .
+. | ^ ARR.] (Steamer.) [LVE. | .
+
+[equipment] Table 8 Northbound. No. 201, The Southland, Daily
+Sleeping car | Cincinnati to Chicago | 10 roomettes, 5 double bedrooms | open 9 30 p.m., may be occupied in Chicago until 7 15 a.m.
+Coaches | Norfolk to Cincinnati | reserved seats
+Coaches | Cincinnati to Chicago | reclining seats
+
+[equipment] Table 8 Northbound. No. 207, The Union, Daily
+Parlor car | Cincinnati to Chicago | cafe lounge
+Cafe car | Cincinnati to Chicago
+Dining car | Richmond to Chicago
+Coaches | Cincinnati to Chicago
+
+[equipment] Table 8 Northbound. No. 215, Chicago Daylight Express, Daily
+Lounge car | Norfolk to Cincinnati | 10 sections
+Sleeping cars | Norfolk to Chicago | 12 section, drawing-room
+Sleeping car | Norfolk to Cincinnati | 12 section, drawing-room
+Sleeping car | Winston-Salem to Cincinnati | 10 sections, 3 double bedrooms
+Cafe coach | Cincinnati to Chicago
+Coaches | Norfolk to Cincinnati
+Coaches | Cincinnati to Chicago
+
+[equipment] Table 8 Northbound. No. 237, Chicago Night Express, Daily
+Sleeping car | Norfolk to Bluefield, W. Va. | 10 sections, lounge | open 9 30 p.m.
+Coaches | Cincinnati to Chicago
+Coaches | Norfolk to Cincinnati
+
+[equipment] Table 8 Southbound. No. 200, The Southland, Daily
+Sleeping car | Chicago to Cincinnati | 10 roomettes, 5 double bedrooms | open 10 00 p.m.
+Coaches | Chicago to Cincinnati | reclining seats
+Coaches | Cincinnati to Norfolk | reserved seats
+
+[equipment] Table 8 Southbound. No. 208, The Union, Daily
+Lounge car | Cincinnati to Norfolk | 10 sections
+Sleeping cars | Chicago to Norfolk | 12 section, drawing-room
+Sleeping car | Cincinnati to Norfolk | 12 section, drawing-room
+Sleeping car | Cincinnati to Winston-Salem | 10 sections, 3 double bedrooms
+Cafe coach | Chicago to Cincinnati
+Coaches | Chicago to Cincinnati
+Coaches | Cincinnati to Norfolk
+
+[equipment] Table 8 Southbound. No. 216, Cincinnati Daylight Express, Daily
+Parlor car | Chicago to Cincinnati | cafe lounge
+Cafe car | Chicago to Cincinnati
+Coaches | Chicago to Cincinnati
+
+[equipment] Table 8 Southbound. No. 236, Cincinnati Night Express, Daily
+Coaches | Chicago to Cincinnati
+Coaches | Cincinnati to Norfolk | reserved seats
+
+[equipment] Table 9. Nos. 201-537-509
+Sleeping car | Cincinnati to Grand Rapids | 12-section, drawing-room | open 9 30 p.m.
+Coaches | Cincinnati to Grand Rapids
+Coaches | Grand Rapids to Mackinaw City
+
+[equipment] Table 9. Nos. 510-506-200
+Sleeping car | Grand Rapids to Cincinnati | 12-section, drawing-room | open 9 30 p.m.
+Coaches | Mackinaw City to Grand Rapids
+Coaches | Grand Rapids to Cincinnati

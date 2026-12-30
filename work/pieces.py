@@ -13,5 +13,6 @@ for f in sorted(parse.IN.glob('*.json')):
     if not o.exists(): continue
     a,b=cnt(json.loads(o.read_text(encoding='utf8'))),cnt(d); dn+=sum(len(a[k])>len(b[k]) for k in list(a)); w=[k for k in list(b) if len(b[k])>len(a[k])]; up+=len(w); ch=[k for k in list(b) if a[k]!=b[k] and len(b[k])==len(a[k])]
     for k in w[:2]: print('MORE',k,a[k],'->',b[k])
+    for k in [k for k in a if len(a[k])>len(b[k])][:2]: print('FEWER',k,a[k],'->',b[k])
     for k in ch[:2]: print('OTHER',k,a[k],'->',b[k])
 print('more pieces',up,'fewer',dn,'lost',lost,'twice',twice)
