@@ -1,0 +1,198 @@
+format: 2
+page: rail_0549
+printed: 539
+kind: timetable, equipment
+company: Louisville & Nashville Railroad
+
+[signs]
+* = Daily
+a = passengers may leave St. Louis on The Georgian, coach streamliner, 8 55 a.m., arrive Evansville 12 25 p.m. and transfer at that point
+b = sleepers open 10 15 p.m.
+c = sleepers open 9 30 p.m.
+d = sleepers occupied until 8 00 a.m.
+f = stops on signal
+♮ = Via Winchester.
+‖ = Meals.
+N = Non-Air-Conditioned Car.
+
+[note] C. T.—Central time. E. T.—Eastern time. AC Air-Conditioned.
+[note] (AC)—Air-Conditioned cars are generally assigned principal through main-line trains and every effort will be made to provide same; but the right is reserved to use non-Air-Conditioned equipment when necessary, due to volume of traffic or operating contingencies.
+
+[table NY] Memphis, Cincinnati, Pittsburgh, Philadelphia, New York
+at: 0.09 0.135 0.515 0.34
+clock: Central to Cincinnati (C.T.); Eastern from Cincinnati (E.T.)
+text: For local schedules between Memphis and Cincinnati, see Table 11.
+cols: 104-4 102-2 198-98 | 99-199 1-101 3-103
+name 104-4,1-101 = The Azalean.
+name 198-98 = The Pan-American
+name 99-199 = The Pan-American.
+PM AM AM | ^ (L. & N.) | PM AM PM
+*815p *1135 *750 | 0 lv Memphis ar | 905p 745 415p
+340 915p 235p | 266 ar Bowling Green lv | 210p 1215 640
+415 1010p 250p | 266 lv Bowling Green ar | 150p 1150p 510
+715 130 525p | 380 ar Louisville lv | 1125 935p 150
+730 210 540p | 380 lv Louisville ar | 1110 920p 120
+1105 615 905p | 494 ar Cincinnati (C.T.) lv | 800 550p 950p
+1205p 715 1005p | 494 Cincinnati (E.T.) | 900 650p c1050p
+---
+PM AM PM | ^ (Pennsylvania.) | AM PM *PM
+100p . c1120p | 494 lv Cincinnati (E.T.) ar | 830 530p .
+347p . 210 | 619 ar Columbus lv | 544 215p .
+830p . 700 | 810 Pittsburgh | 138 930 .
+533 . 240p | 1163 North Philadelphia | 655p 1223 .
+710 . 415p | 1249 ar New York (E.T.) lv | *525p b1050p .
+AM . PM | ^ | PM *PM .
+
+[note] Eastbound: the columns on the left (104-4, 102-2, 198-98). Westbound: the columns on the right (99-199, 1-101, 3-103).
+
+[equipment] No. 102-2—Daily. (AC) Eastbound
+Sleeper [6] | Bowling Green-Cincinnati | Drawing-room (en route from Nashville)
+Coaches | Memphis-Bowling Green. Bowling Green-Cincinnati.
+
+[equipment] No. 104-4—The Azalean. (Daily.) (AC) Eastbound
+Lounge Car [74] | Memphis-Louisville | 10-Sections
+Sleeper [L-3] | Memphis-New York | Drawing-room
+Diners | Louisville-Cincinnati. Cincinnati-Pittsburgh.
+Coaches | Memphis-Louisville-Cincinnati (individual reclining seats). Cincinnati-Pittsburgh-New York.
+
+[equipment] No. 198-98—The Pan-American. (Daily.) (AC) Eastbound
+Sleeper [80] | Memphis-Cincinnati | Drawing-room (operated as Parlor Car)
+Sleeper [2021] | Cincinnati-New York | Drawing-room
+Diners | Memphis-Guthrie (1 15 p.m.). Bowling Green-Cincinnati. Pittsburgh-New York.
+Coaches | Memphis-Cincinnati (individual reclining seats). Cincinnati-Pittsburgh-New York.
+
+[equipment] No. 1-101—The Azalean. (Daily.) (AC) Westbound
+Lounge Car [73] | Louisville-Memphis | 10-Sections
+Sleeper [K-374] | New York-Louisville | Drawing-room
+Sleeper [79] | Cincinnati-Memphis | Drawing-room
+Diners | Pittsburgh-Columbus. Cincinnati-Louisville.
+Coaches | New York-Pittsburgh-Cincinnati. Cincinnati-Louisville-Memphis (individual reclining seats).
+
+[equipment] No. 3-103—Daily. (AC) Westbound
+Sleeper [5] | Cincinnati-Bowling Green | Drawing-room (en route to Nashville)
+Coaches | Cincinnati-Bowling Green. Bowling Green-Memphis.
+
+[equipment] No. 99-199—The Pan-American. (Daily.) (AC) Westbound
+Sleeper [K-419] | New York-Louisville | 8-Section, 1 Drawing-room, 3 Double Bedrooms
+Sleeper [K-418] | New York-Memphis | Drawing-room
+Diners | New York-Cincinnati. Cincinnati-Bowling Green. Guthrie (3 35 p.m.)-Memphis.
+Coaches | New York-Cincinnati (individual reclining seats). Cincinnati-Memphis (individual reclining seats).
+
+[table LYN] Cincinnati, Louisville, Lexington, Lynch and Norton
+at: 0.09 0.765 0.515 0.95
+clock: Central and Eastern as printed at the stations (C.T. / E.T.)
+cols: 17-21-11 29-23 | 18-24 12-22-32
+PM AM | ^ | AM PM
+*800p *915 | 0 lv Cincinnati (E.T.) ar | 800 945p
+700p 815 | 0 Cincinnati (C.T.) | 700 845p
+---
+805p 745 | 0 lv Lexington (C.T.) ar | 708 750p
+---
+1259 345p | 188 ar Corbin (E.T.) lv | 254 510p
+---
+*645p *845 | 0 lv Louisville (C.T.) ar | 655 935p
+1245 325p | 172 ar Corbin (E.T.) lv | *315 *515p
+---
+500 405p | 0 lv Corbin (E.T.) ar | 1205 415p
+631 522p | 31 ar Pineville (E.T.) lv | 1053p 258p
+810 705p | 70 Harlan (E.T.) | *925p 111p
+955 PM | 98 Lynch (E.T.) | PM *1140
+---
+725 . | 44 ar Middlesboro (E.T.) lv | . 202p
+1015 . | 118 ar Norton (E.T.) lv | . *1125
+AM . | ^ | . AM
+
+[note] Through sleepers tri-weekly between Louisville and Harlan in Nos. 21 and 24. Leaves Louisville Sunday, Tuesday and Thursday; leaves Harlan Monday, Wednesday and Friday. Through coaches in Nos. 23 and 24 between Louisville and Harlan and in Nos. 21 and 22 between Louisville and Lynch.
+
+[table STL] St. Louis—Louisville, Lexington, Knoxville
+at: 0.515 0.135 0.93 0.27
+clock: Central to Louisville; Eastern at Knoxville
+cols: 153 55-155 51-151 | 152-52 156-56 154
+. *PM *AM | ^ | PM AM .
+. c1040p a815 | 0 lv St. Louis ar | 515p 750 .
+. 1100p 835 | 3 lv East St. Louis ar | 443p 721 .
+AM 240 ‖120p | 165 ar Evansville lv | 1220p 345 PM
+*705 300 140p | 165 lv Evansville ar | ‖1155 325 850p
+730 322 200p | 178 lv Henderson ar | 1125 234 810p
+835 402 242p | 207 lv Owensboro ar | 1042 145 716p
+1215p d720 535p | 321 ar Louisville lv | *740 c1100p *330p
+---
+PM *735 . | 0 lv Louisville ar | . 830p PM
+. 1115 . | 98 ar Lexington lv | . *445p .
+---
+. *845 *645p | 0 lv Louisville (C.T.) ar | d655 935p .
+. 830p 400 | 277 ar Knoxville (E.T.) lv | *1145p *205p .
+. PM AM | ^ | PM PM .
+
+[equipment] Nos. 51-151 and 152-52—Daily.
+Sleeper | Knoxville-Louisville (northbound only)
+Coaches | Between St. Louis-Louisville. Between Louisville-Corbin. Between Corbin-Knoxville.
+
+[equipment] No. 55-155—Daily. (AC)
+Sleeper [29] | St. Louis-Louisville | Drawing-room
+Coaches | St. Louis-Louisville. Louisville-Lexington. Louisville-Corbin. Corbin-Knoxville.
+
+[equipment] Nos. 153 and 154—Daily.
+Coaches | Between Evansville-Louisville.
+
+[equipment] No. 156-56—Daily. (AC)
+Sleeper [10] | Louisville-St. Louis | Drawing-room
+Coaches | Lexington-Louisville. Louisville-St. Louis. Knoxville-Corbin-Louisville.
+
+[table HAZ] Cincinnati, Lexington, Hazard and Fleming
+at: 0.515 0.425 0.93 0.6
+clock: Eastern and Central as printed at Cincinnati
+text: Non-Air-Conditioned coaches on all trains between Lexington and Fleming.
+cols: 17 29 | 18 30
+PM AM | ^ | AM PM
+*800p *915 | 0 lv Cincinnati (E.T.) ar | 800 455p
+700p 815 | 0 lv Cincinnati (C.T.) ar | 700 355p
+932p 1130 | 98 ar Winchester lv | *429 *1238p
+---
+[1] [3] | | [2] [4]
+---
+PM AM | ^ | PM PM
+*1150p *1140 | 0 lv Lexington ar | 945p 1245p
+1257 1250p | 20 lv Winchester ar | 837p 1122
+146 142p | 46 lv Irvine lv | 749p 1030
+307 315p | 80 ar Beattyville lv | 631p 913
+415 418p | 102 ar Jackson lv | 530p 810
+‖620 ‖635p | 147 ar Hazard lv | 335p 615
+905 900p | 188 ar Whitesburg lv | 146p 435
+1010 1005p | 202 ar Fleming lv | *110p *405
+AM PM | ^ | PM AM
+
+[table CL] Cincinnati and Lexington
+at: 0.515 0.6 0.93 0.685
+clock: Eastern and Central as printed at Cincinnati
+cols: 31 29 | 34 30
+PM AM | ^ | AM PM
+*605p *915 | 0 lv Cincinnati (E.T.) ar | 1150 455p
+505p 815 | 0 lv Cincinnati (C.T.) ar | 1050 355p
+710p 1055 | 81 ar Paris (C.T.) lv | 827 115p
+750p ♮1245p | 100 ar Lexington lv | *745 ♮1140
+PM PM | ^ | AM *AM
+
+[equipment] No. 29—Daily.
+Coaches | Cincinnati-Winchester. N Winchester-Lexington.
+
+[equipment] No. 30—Daily.
+Coaches | N Lexington-Winchester. Winchester-Cincinnati.
+
+[equipment] No. 31—Daily.
+Coaches | Cincinnati-Lexington.
+
+[equipment] No. 34—Daily.
+Coaches | Lexington-Cincinnati.
+
+[table LFL] Louisville, Frankfort, Lexington
+at: 0.515 0.77 0.93 0.85
+text: Non-Air-Conditioned Coaches.
+cols: 20 | 15
+AM | ^ | PM
+*735 | 0 lv Louisville ar | 830p
+1005 | 69 ar Frankfort lv | 547p
+1115 | 98 ar Lexington lv | *445p
+AM | ^ | PM
+
+[skipped] emblems of the heading
