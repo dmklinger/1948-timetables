@@ -1,0 +1,173 @@
+format: 2
+page: rail_0363
+printed: 353
+kind: timetable
+company: Pennsylvania-Reading Seashore Lines
+
+[signs]
+a = Daily, except Saturday and Sunday.
+g = Stops only on February 23.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+k = Saturday only.
+q = Passengers for points east of Haddonfield change at Haddonfield.
++ = Coupon stations.
+
+[note] For additional service Philadelphia to Hammonton and Atlantic City, via Clementon, see Table 4.
+[skipped] emblems
+
+[table 2] Philadelphia to Atlantic City. Week-days, except February 23, except as noted
+at: 0.08 0.20 0.95 0.54
+date: 1947-12-15
+clock: Eastern Standard
+reads: down
+cols: | 105 505 1005-505 305 1007 573 573-1073 1013 603 141 651 517 1017-517 1017 655 607 1021 315 1077 165 509 1025
+note 1005-505 = Parlor Car from Broad St. Station.
+note 1007 = Parlor Car.
+note 573-1073 = Buffet Parlor Car from New York.
+note 1013 = Saturday only.
+note 603 = Saturday only. Runs via Clementon.
+note 141 = Saturday only.
+note 651 = Saturday only.
+note 517 = Daily, except Saturday and Sunday.
+note 1017-517 = Daily, except Saturday and Sunday.
+note 1017 = Saturday only.
+note 607 = Runs via Clementon.
+note 1021 = Parlor Car.
+note 1077 = Buffet Parlor Car.
+| ^ [LEAVE | . . AM . AM . . PM . . . . PM PM . . PM . . . . PM
+| Broad Street Station {Philadelphia} {+} | . . 825 . 1030 . . k1230p . . . . a130p k130p . . 425p . . . . 525p
+| Penna Station (30th St.) {+} | . . 830 . 1036 . . 1234p . . . . 136p 136p . . 429p . . . . 529p
+| North Philadelphia {+} | . . 840 . 1047 . . 1244p . . . . 147p 147p . . 439p . . . . 538p
+| Frankford Junction {+} | AM AM 846 AM 1053 AM AM 1249p PM PM PM PM f153p f153p PM PM 445p PM . PM PM 544p
+| 0 Phila. (Market St. Wharf) {+} | 650 830 q830 850 . 1145 q1145 . k1245p k100p k100p a140p q140p . 315p 430p . 450p . 500p 505p .
+| Camden (Federal Street) {+} | 658 843 q843 858 . 1153 q1153 . 1255p 108p 109p 148p q148p . 323p 439p . 457p . 508p 513p .
+| Broadway (Camden) {+} | 701 846 q846 901 . 1156 q1156 . 1258p 111p 112p 151p q151p . 326p 442p . 500p . 511p 516p .
+| 5.1 Collingswood {+} | 708 - - - - - - - - - 118p - - - 332p - - - . - 523p -
+| 5.8 Cuthbert | f710 - - - - - - - - - 120p - - - f334p - - - . - 525p -
+| 6.5 Westmont | f712 - - - - - - - - - 122p - - - f336p - - - . - 527p -
+| 7.0 West Haddonfield | f714 - - - - - - - - - 124p - - - f338p - - - PM - 530p -
+| 7.5 Haddonfield {+} | 716 855 902 910 - 1204p 1212p 105p - - 126p 159p 208p 208p 340p - 501p 509p 512p - 532p 559p
+| 9.6 Woodcrest | f720 AM - AM - PM - - - - 130p PM - - f344p - - PM - - f535p -
+| 10.5 Ashland {+} | 722 . - . - . - - - - 132p . - - 346p - - . - - 538p -
+| 11.2 Osage | f723 . - . - . - - - - f134p . - - f348p - - . - - PM -
+| 12.2 Kirkwood | 726 . - . - . - - - - 137p . - - 350p - - . - - . -
+| 13.3 Lindenwold | 729 . - . - . - - - - 140p . - - f353p - - . - - . -
+| 14.6 Lucaston {+} | 732 . - . - . - - - - f143p . - - f356p - - . - - . -
+| 16.0 West Berlin {+} | 735 . - . - . - - - - 146p . - - 359p - - . - - . -
+| 16.8 Reed Crossing | f737 . - . - . - - - - f148p . - - f401p - - . - - . -
+| 17.2 Berlin {+} | 739 . - . - . - - - - 150p . - - 403p - - . - - . -
+| 18.4 Bishops Bridge | f741 . - . - . - - - - 152p . - - f405p - - . - - . -
+| 19.8 Atco {+} | 745 . - . - . - - - - 156p . - - 409p - - . - - . -
+| 21.4 Dunbarton | f749 . - . - . - - - - f159p . - - f412p - - . - - . -
+| 22.0 Fisher | f750 . - . - . - - - - f201p . - - f413p - - . - - . -
+| 22.8 Chesilhurst | f752 . - . - . - - - - f203p . - - f415p - - . - - . -
+| 23.5 Waterford | 755 . - . - . - - - - 205p . - - f417p - - . - - . -
+| 25.5 Ancora | f758 . - . - . - - - - - . - - - - - . - - . -
+| 27.9 Winslow Junction | 801 . - . - . - - - - - . - - f423p - - . - - . -
+| 31.0 Hammonton {+} | 808 . 926 . - . - 129p 200p 142p 216p . 233p 233p 428p 546p - . - 541p . 623p
+| 37.2 Elwood | 816 . - . - . - - PM - PM . - - PM PM - . - - . -
+| 42.1 Egg Harbor {+} | 826 . 937 . - . - - . 153p . . 245p 245p . . - . - 552p . -
+| 47.3 Pomona | 833 . - . - . - - . - . . - - . . - . - - . -
+| 52.8 Absecon—Pleasantville {+} | 844 . 953 . 1150 . 1255p - . 205p . . 303p 303p . . 544p . 554p 603p . 643p
+| 58.9 Atlantic City {+} | 855 . 1003 . 1200 . 105p 157p . 215p . . 313p 313p . . 554p . 604p 615p . 653p
+| ^ [ARRIVE | AM . AM . Noon . PM PM . PM . . PM PM . . PM . PM PM . PM
+
+[table 2] Philadelphia to Atlantic City. Week-days, except February 23, except as noted - Continued
+at: 0.08 0.54 0.55 0.89
+date: 1947-12-15
+clock: Eastern Standard
+reads: down
+cols: | 611 511 663 173 613 665 529 1029-529 1033
+note 611 = Daily, except Saturday and Sunday. Runs via Clementon.
+note 511 = Daily, except Saturday and Sunday.
+note 173 = Runs via Clementon.
+note 613 = Runs via Clementon.
+note 665 = Daily, except Saturday and Sunday.
+note 1029-529 = Parlor Car from Broad St. Station.
+| ^ [LEAVE | . . . . . . . PM PM
+| Broad Street Station {Philadelphia} {+} | . . . . . . . 835p 1159p
+| Penna Station (30th St.) {+} | . . . . . . . 840p 1203
+| North Philadelphia {+} | . . . . . . . 851p 1214
+| Frankford Junction {+} | PM PM PM PM PM PM PM - -
+| 0 Phila. (Market St. Wharf) {+} | a525p a530p 545p 600p 600p a625p 845p q845p .
+| Camden (Federal Street) {+} | 535p 540p 553p 608p 610p 633p 853p q853p .
+| Broadway (Camden) {+} | 538p 543p 556p 611p 613p 636p 856p q856p .
+| 5.1 Collingswood {+} | - 554p 602p . . 642p - - -
+| 5.8 Cuthbert | - 557p 604p . . 644p - - -
+| 6.5 Westmont | - 559p 606p . . 646p - - -
+| 7.0 West Haddonfield | - 601p 608p . . 648p - - -
+| 7.5 Haddonfield {+} | - 604p 610p . . 650p 904p 912p 1236
+| 9.6 Woodcrest | - f608p f614p . . 654p PM - -
+| 10.5 Ashland {+} | - 612p 616p . . 656p . - -
+| 11.2 Osage | - PM 618p . . f658p . - -
+| 12.2 Kirkwood | - . 621p . . f701p . - -
+| 13.3 Lindenwold | - . 624p . . f704p . - -
+| 14.6 Lucaston {+} | - . 627p . . f707p . - -
+| 16.0 West Berlin {+} | - . 630p . . 710p . - -
+| 16.8 Reed Crossing | - . 632p . . f712p . - -
+| 17.2 Berlin {+} | - . 634p . . 714p . - -
+| 18.4 Bishops Bridge | - . 636p . . f716p . - -
+| 19.8 Atco {+} | - . 640p . . 719p . - -
+| 21.4 Dunbarton | - . f644p . . f722p . - -
+| 22.0 Fisher | - . 646p . . f724p . - -
+| 22.8 Chesilhurst | - . 648p . . f726p . - -
+| 23.5 Waterford | - . 650p . . f728p . - -
+| 25.5 Ancora | - . f653p . . f731p . - -
+| 27.9 Winslow Junction | - . - . . f735p . - -
+| 31.0 Hammonton {+} | 638p . 700p 645p 720p 740p . 939p 101
+| 37.2 Elwood | PM . PM f650p PM PM . - -
+| 42.1 Egg Harbor {+} | . . . 659p . . . 952p 113
+| 47.3 Pomona | . . . - . . . - -
+| 52.8 Absecon—Pleasantville {+} | . . . 710p . . . 1003p 125
+| 58.9 Atlantic City {+} | . . . 720p . . . 1013p 135
+| ^ [ARRIVE | . . . PM . . . PM AM
+
+[table 2] Philadelphia to Atlantic City. Sundays and February 23, except as noted
+at: 0.55 0.54 0.95 0.89
+date: 1947-12-15
+clock: Eastern Standard
+reads: down
+cols: | 113 1003 375 1007 131 1013 147 1021 315 1077 529 1029-529 1033
+note 1003 = Parlor Car.
+note 1007 = Parlor Car.
+note 1021 = Parlor Car.
+note 315 = Runs February 23 only.
+note 1077 = Runs February 23 only. Buffet Parlor Car.
+note 1029-529 = Parlor Car from Broad St. Station.
+| ^ [LEAVE | . AM . AM . PM . PM . . . PM PM
+| Broad Street Station {Philadelphia} {+} | . 930 . 1030 . 1230p . 425p . . . 835p 1159p
+| Penna Station (30th St.) {+} | . 934 . 1036 . 1234p . 429p . . . 840p 1203
+| North Philadelphia {+} | . 944 . 1047 . 1244p . 439p . . . 851p 1214
+| Frankford Junction {+} | AM 949 AM 1053 AM 1249p PM 445p PM . PM - -
+| 0 Phila. (Market St. Wharf) {+} | 900 . 950 . 1100 . 200p . 450p . 845p q845p .
+| Camden (Federal Street) {+} | 908 . 958 . 1108 . 208p . 457p . 853p q853p .
+| Broadway (Camden) {+} | 911 . 1001 . 1111 . 211p . 500p . 856p q856p .
+| 5.1 Collingswood {+} | - - - - - - - - - . - - -
+| 5.8 Cuthbert | - - - - - - - - - . - - -
+| 6.5 Westmont | - - - - - - - - - . - - -
+| 7.0 West Haddonfield | - - - - - - - - - PM - - -
+| 7.5 Haddonfield {+} | - 1004 1010 - - 105p - g501p 509p 512p 904p 912p 1236
+| 9.6 Woodcrest | - - AM - - - - - PM - PM - -
+| 10.5 Ashland {+} | - - . - - - - - . - . - -
+| 11.2 Osage | - - . - - - - - . - . - -
+| 12.2 Kirkwood | - - . - - - - - . - . - -
+| 13.3 Lindenwold | - - . - - - - - . - . - -
+| 14.6 Lucaston {+} | - - . - - - - - . - . - -
+| 16.0 West Berlin {+} | - - . - - - - - . - . - -
+| 16.8 Reed Crossing | - - . - - - - - . - . - -
+| 17.2 Berlin {+} | - - . - - - - - . - . - -
+| 18.4 Bishops Bridge | - - . - - - - - . - . - -
+| 19.8 Atco {+} | - - . - - - - - . - . - -
+| 21.4 Dunbarton | - - . - - - - - . - . - -
+| 22.0 Fisher | - - . - - - - - . - . - -
+| 22.8 Chesilhurst | - - . - - - - - . - . - -
+| 23.5 Waterford | - - . - - - - - . - . - -
+| 25.5 Ancora | - - . - - - - - . - . - -
+| 27.9 Winslow Junction | - - . - - - - - . - . - -
+| 31.0 Hammonton {+} | 942 - . - - 129p 242p - . - . 939p 101
+| 37.2 Elwood | - - . - - - - - . - . - -
+| 42.1 Egg Harbor {+} | f953 - . - - - 253p - . - . 952p 113
+| 47.3 Pomona | - - . - - - - - . - . - -
+| 52.8 Absecon—Pleasantville {+} | f1005 1047 . 1150 1159 - 305p 544p . 554p . 1003p 125
+| 58.9 Atlantic City {+} | 1015 1056 . 1200 1208p 157p 315p 554p . 604p . 1013p 135
+| ^ [ARRIVE | AM AM . Noon PM PM PM PM . PM . PM AM

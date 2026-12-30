@@ -1,0 +1,338 @@
+format: 2
+page: rail_0365
+printed: 355
+kind: timetable
+company: Pennsylvania-Reading Seashore Lines
+text: Table 3. Philadelphia and Ocean City, Sea Isle City, Stone Harbor, Wildwood and Cape May
+
+[signs]
+a = Stops only on signal or notice to agent to receive passengers.
+b = stops only on notice to conductor to discharge passengers.
+f = stops only on signal or notice to agent or conductor to receive or discharge passengers.
+i = passengers change at Haddonfield.
+k = Saturday only.
+♮ = Via Clementon; one mile more via Haddonfield.
++ = Coupon stations.
+
+[skipped] emblems
+
+[table 3] Philadelphia to Ocean City, Sea Isle City, Stone Harbor, Wildwood and Cape May. Week-days, except February 23, except as noted
+at: 0.07 0.11 0.36 0.89
+date: 1947-11-15
+clock: Eastern Standard
+reads: down
+cols: | 301 305 311 315
+note 301 = Runs via Millville. (printed across the column from Tuckahoe to the Ocean City rows)
+note 311 = Saturday only.
+| ^ [LEAVE | . . . .
+| ^ Philadelphia— | . AM . PM
+| Broad Street Station {Philadelphia} {+} | . i825 . i425p
+| Pennsylvania Sta. (30th St.) {+} | . i830 . i429p
+| North Philadelphia {+} | . i840 . i439p
+| Frankford Junction {+} | . i846 . i445p
+---
+| ^ [LEAVE | AM AM PM PM
+| 0 Philadelphia (Market St. Wharf) {+} | 430 850 1245p 450p
+| Camden (Federal Street) {+} | 445 858 1253p 457p
+| Broadway (Camden) {+} | a448 901 1256p 500p
+| Haddonfield {+} | . 910 - 509p
+| 54.3 arr. Tuckahoe {+} {♮} | . 1000 154p 601p
+---
+| 54.3 lve. Tuckahoe {♮} | . 1005 159p 606p
+| 57.5 Petersburg {♮} | . f1010 f204p f611p
+| 60.5 Palermo {♮} | . f1014 f208p f615p
+| 62.9 51st Street {Ocean City} {+ ♮} | . 1019 213p 620p
+| 64.7 34th Street {Ocean City} {♮} | . f1023 f217p f624p
+| 65.8 24th Street {Ocean City} {♮} | . 1026 220p 627p
+| 66.8 14th Street {Ocean City} {♮} | . 1030 f224p f631p
+| 67.3 10th Street {Ocean City} {+ ♮} | . 1033 227p 634p
+| 67.9 4th Street {Ocean City} {♮} | . 1037 231p 638p
+| 68.4 Gardens {Ocean City} {♮} | . 1040 234p 641p
+| ^ [ARRIVE | . AM PM PM
+---
+<< Bus
+| ^ [LEAVE | . AM PM PM
+| Ocean City (51st Street) | . 1020 214p 621p
+| arr. Strathmere (Tecumsha Ave.) | . 1029 223p 630p
+| Sea Isle City (41st St. & Landis Ave.) | . 1036 230p 637p
+| Townsend Inlet (86th St. and Roberts Ave.) | . 1044 238p 645p
+| ^ [ARRIVE | . AM PM PM
+>>
+---
+| ^ [LEAVE | . AM PM PM
+| 54.3 Tuckahoe {♮} | . 1000 154p 601p
+| 58.4 Woodbine Junction {♮} | - f1008 b200p f607p
+| 61.8 Dennisville {♮} | f748 - - -
+| 63.1 South Dennis {♮} | f751 - - -
+| 66.3 Goshen {♮} | f756 - - -
+| 69.3 Cape May Court House {+ ♮} | 803 1022 214p 621p
+| ^ [ARRIVE | AM AM PM PM
+---
+<< Bus
+| ^ [LEAVE | . AM PM PM
+| Cape May Court House | . 1023 215p 622p
+| Stone Harbor (96th Street) | . 1035 227p 634p
+| Avalon (21st St. and 3d Ave.) | . 1048 240p 647p
+| Avalon (6th St. and 2d Ave.) | . 1053 245p 652p
+| ^ [ARRIVE | . AM PM PM
+>>
+---
+| ^ [LEAVE | AM AM PM PM
+| 69.3 Cape May Court House {♮} | 803 1022 214p 621p
+| 72.5 Whitesboro {♮} | f809 - - -
+| 73.5 arr. Wildwood Junction {♮} | 812 1031 223p 631p
+---
+| 73.5 lve. Wildwood Junction {♮} | 812 1031 223p 631p
+| 76.3 West Wildwood {♮} | - b1037 b229p b636p
+| 77.5 Wildwood {+ ♮} | 825 1042 234p 640p
+| 78.1 Andrews Avenue (Wildwood) {+ ♮} | AM 1046 238p 644p
+| 78.8 Wildwood Crest {+ ♮} | . 1049 241p 647p
+| ^ [ARRIVE | . AM PM PM
+---
+| 73.5 lve. Wildwood Junction {♮} | . 1034 226p 634p
+| 74.8 Rio Grande {♮} | . 1038 f229p f638p
+| 77.1 Erma (Bennett) {♮} | . f1042 f233p f642p
+| 80.5 Cape May Harbor {♮} | . - - -
+| 81.1 Cape May {+ ♮} | . 1049 241p 649p
+| ^ [ARRIVE | . AM PM PM
+
+[table 3] Philadelphia to Ocean City, Sea Isle City, Stone Harbor, Wildwood and Cape May. Sundays and February 23, except as noted
+at: 0.37 0.11 0.50 0.89
+date: 1947-11-15
+clock: Eastern Standard
+reads: down
+cols: | 301 373 375 315
+note 301 = Runs February 23 only. Runs via Millville.
+note 373 = Sunday only.
+note 315 = Runs February 23 only.
+| ^ [LEAVE | . . . .
+| ^ Philadelphia— | . . AM PM
+| Broad Street Station {Philadelphia} {+} | . . i930 i425p
+| Pennsylvania Sta. (30th St.) {+} | . . i934 i429p
+| North Philadelphia {+} | . . i944 i439p
+| Frankford Junction {+} | . . i949 i445p
+---
+| ^ [LEAVE | AM AM AM PM
+| 0 Philadelphia (Market St. Wharf) {+} | 430 750 950 450p
+| Camden (Federal Street) {+} | 445 758 958 457p
+| Broadway (Camden) {+} | a448 801 1001 500p
+| Haddonfield {+} | . - 1010 509p
+| 54.3 arr. Tuckahoe {+} {♮} | . 858 1059 601p
+---
+| 54.3 lve. Tuckahoe {♮} | . 903 1104 606p
+| 57.5 Petersburg {♮} | . f908 f1109 f611p
+| 60.5 Palermo {♮} | . f912 f1113 f615p
+| 62.9 51st Street {Ocean City} {+ ♮} | . 917 1118 620p
+| 64.7 34th Street {Ocean City} {♮} | . f921 f1122 f624p
+| 65.8 24th Street {Ocean City} {♮} | . 924 1125 627p
+| 66.8 14th Street {Ocean City} {♮} | . 928 1129 f631p
+| 67.3 10th Street {Ocean City} {+ ♮} | . 931 1132 634p
+| 67.9 4th Street {Ocean City} {♮} | . 935 1136 638p
+| 68.4 Gardens {Ocean City} {♮} | . 938 1139 641p
+| ^ [ARRIVE | . AM AM PM
+---
+<< Bus
+| ^ [LEAVE | . AM AM PM
+| Ocean City (51st Street) | . 918 1119 621p
+| arr. Strathmere (Tecumsha Ave.) | . 927 1128 630p
+| Sea Isle City (41st St. & Landis Ave.) | . 934 1135 637p
+| Townsend Inlet (86th St. and Roberts Ave.) | . 942 1143 645p
+| ^ [ARRIVE | . AM AM PM
+>>
+---
+| ^ [LEAVE | . AM AM PM
+| 54.3 Tuckahoe {♮} | . 858 1059 601p
+| 58.4 Woodbine Junction {♮} | - f906 f1105 f607p
+| 61.8 Dennisville {♮} | f748 - - -
+| 63.1 South Dennis {♮} | f751 - - -
+| 66.3 Goshen {♮} | f756 - - -
+| 69.3 Cape May Court House {+ ♮} | 803 920 1119 621p
+| ^ [ARRIVE | AM AM AM PM
+---
+<< Bus
+| ^ [LEAVE | . AM AM PM
+| Cape May Court House | . 921 1120 622p
+| Stone Harbor (96th Street) | . 933 1132 634p
+| Avalon (21st St. and 3d Ave.) | . 946 1145 647p
+| Avalon (6th St. and 2d Ave.) | . 951 1150 652p
+| ^ [ARRIVE | . AM AM PM
+>>
+---
+| ^ [LEAVE | AM AM AM PM
+| 69.3 Cape May Court House {♮} | 803 920 1119 621p
+| 72.5 Whitesboro {♮} | f809 - - -
+| 73.5 arr. Wildwood Junction {♮} | 812 929 1128 631p
+---
+| 73.5 lve. Wildwood Junction {♮} | 812 929 1128 631p
+| 76.3 West Wildwood {♮} | - b935 b1134 b636p
+| 77.5 Wildwood {+ ♮} | 825 940 1139 640p
+| 78.1 Andrews Avenue (Wildwood) {+ ♮} | AM 944 1143 644p
+| 78.8 Wildwood Crest {+ ♮} | . 947 1146 647p
+| ^ [ARRIVE | . AM AM PM
+---
+| 73.5 lve. Wildwood Junction {♮} | . 932 1131 634p
+| 74.8 Rio Grande {♮} | . 936 f1135 f638p
+| 77.1 Erma (Bennett) {♮} | . - - f642p
+| 80.5 Cape May Harbor {♮} | . - - -
+| 81.1 Cape May {+ ♮} | . 947 1146 649p
+| ^ [ARRIVE | . AM AM PM
+
+[table 3] Cape May, Wildwood, Stone Harbor, Sea Isle City and Ocean City to Philadelphia. Week-days, except February 23
+at: 0.50 0.11 0.77 0.89
+date: 1947-11-15
+clock: Eastern Standard
+reads: down
+cols: | 302 308 310
+note 308 = Runs via Millville. (printed across the column in the Ocean City rows)
+| ^ [LEAVE | AM . PM
+| Cape May | 638 . 343p
+| Cape May Harbor | - . -
+| Erma (Bennett) | f645 . f350p
+| Rio Grande | f649 . 354p
+| Wildwood Junction | 653 . 358p
+| ^ [ARRIVE | AM . PM
+---
+| ^ [LEAVE | AM . PM
+| Wildwood Crest | 638 . 343p
+| Andrews Avenue (Wildwood) | 641 PM 346p
+| Wildwood | 645 320p 350p
+| West Wildwood | a648 - a352p
+| arr. Wildwood Junction | 657 f329p 402p
+---
+| lve. Wildwood Junction | 657 f329p 402p
+| Whitesboro | - f332p -
+| Cape May Court House | 703 338p 410p
+| ^ [ARRIVE | AM PM PM
+---
+<< Bus
+| ^ [LEAVE | AM . PM
+| Avalon (6th St. and 2d Ave.) | 629 . 336p
+| Avalon (21st St. and 2d Ave.) | 634 . 341p
+| Stone Harbor (96th Street) | 647 . 354p
+| Cape May Court House | 659 . 406p
+| ^ [ARRIVE | AM . PM
+>>
+---
+| ^ [LEAVE | AM PM PM
+| Cape May Court House | 703 338p 410p
+| Goshen | - f346p -
+| South Dennis | - f351p -
+| Dennisville | - f355p -
+| Woodbine Junction | f717 - f424p
+| Tuckahoe | 726 . 436p
+| ^ [ARRIVE | AM . PM
+---
+<< Bus
+| ^ [LEAVE | AM . PM
+| Townsend Inlet (86th St. and Roberts Ave.) | 638 . 348p
+| Sea Isle City (41st St. & Landis Ave.) | 646 . 356p
+| Strathmere (Tecumsha Ave.) | 653 . 403p
+| Ocean City (51st Street) | 702 . 412p
+| ^ [ARRIVE | AM . PM
+>>
+---
+| ^ [LEAVE | AM . PM
+| Gardens {Ocean City} | 646 . 356p
+| 4th Street {Ocean City} | 649 . 359p
+| 10th Street {Ocean City} | 653 . 403p
+| 14th Street {Ocean City} | f656 . 406p
+| 24th Street {Ocean City} | 700 . 410p
+| 34th Street {Ocean City} | f703 . f413p
+| 51st Street {Ocean City} | 707 . 417p
+| Palermo | f712 . f422p
+| Petersburg | f716 . f426p
+| arr. Tuckahoe | 721 . 431p
+---
+| lve. Tuckahoe | 726 . 436p
+| Haddonfield | 816 . 526p
+| Broadway (Camden) | 825 729p 535p
+| Camden (Federal Street) | 828 732p 538p
+| Philadelphia (Market St. Wharf) | 835 740p 545p
+| ^ [ARRIVE | AM PM PM
+---
+| Frankford Junction | i840 . i551p
+| North Philadelphia | i846 . i558p
+| Pennsylvania Station (30th St.) | i855 . i610p
+| Broad Street Station | i900 . i615p
+| ^ Philadelphia [ARRIVE | AM . PM
+
+[table 3] Cape May, Wildwood, Stone Harbor, Sea Isle City and Ocean City to Philadelphia. Sundays and February 23, except as noted
+at: 0.77 0.11 0.88 0.89
+date: 1947-11-15
+clock: Eastern Standard
+reads: down
+cols: | 302 308 310 374
+note 302 = Runs February 23 only.
+note 308 = Runs February 23 only. Runs via Millville.
+note 374 = Sunday only.
+| ^ [LEAVE | AM . PM PM
+| Cape May | 638 . 343p 555p
+| Cape May Harbor | - . - -
+| Erma (Bennett) | f645 . f350p -
+| Rio Grande | 649 . 354p f606p
+| Wildwood Junction | 653 . 358p 610p
+| ^ [ARRIVE | AM . PM PM
+---
+| ^ [LEAVE | AM . PM PM
+| Wildwood Crest | 638 . 343p 555p
+| Andrews Avenue (Wildwood) | 641 PM 346p 558p
+| Wildwood | 645 320p 350p 602p
+| West Wildwood | a648 - a352p a605p
+| arr. Wildwood Junction | 657 f329p 402p 615p
+---
+| lve. Wildwood Junction | 657 f329p 402p 615p
+| Whitesboro | - f332p - -
+| Cape May Court House | 703 f338p 410p 623p
+| ^ [ARRIVE | AM PM PM PM
+---
+<< Bus
+| ^ [LEAVE | AM . PM PM
+| Avalon (6th St. and 2d Ave.) | 629 . 336p 549p
+| Avalon (21st St. and 2d Ave.) | 634 . 341p 554p
+| Stone Harbor (96th Street) | 647 . 354p 607p
+| Cape May Court House | 659 . 406p 619p
+| ^ [ARRIVE | AM . PM PM
+>>
+---
+| ^ [LEAVE | AM PM PM PM
+| Cape May Court House | 703 338p 410p 623p
+| Goshen | - f346p - -
+| South Dennis | - f351p - -
+| Dennisville | - f355p - -
+| Woodbine Junction | f717 - f424p f637p
+| Tuckahoe | 726 . 436p 649p
+| ^ [ARRIVE | AM . PM PM
+---
+<< Bus
+| ^ [LEAVE | AM . PM PM
+| Townsend Inlet (86th St. and Roberts Ave.) | 638 . 348p 601p
+| Sea Isle City (41st St. & Landis Ave.) | 646 . 356p 609p
+| Strathmere (Tecumsha Ave.) | 653 . 403p 616p
+| Ocean City (51st Street) | 702 . 412p 625p
+| ^ [ARRIVE | AM . PM PM
+>>
+---
+| ^ [LEAVE | AM . PM PM
+| Gardens {Ocean City} | 646 . 356p 609p
+| 4th Street {Ocean City} | 649 . 359p 612p
+| 10th Street {Ocean City} | 653 . 403p 616p
+| 14th Street {Ocean City} | f656 . 406p 619p
+| 24th Street {Ocean City} | 700 . 410p 623p
+| 34th Street {Ocean City} | f703 . f413p f626p
+| 51st Street {Ocean City} | 707 . 417p 630p
+| Palermo | f712 . f422p f635p
+| Petersburg | f716 . f426p f639p
+| arr. Tuckahoe | 721 . 431p 644p
+---
+| lve. Tuckahoe | 726 . 436p 649p
+| Haddonfield | 816 . 526p -
+| Broadway (Camden) | 825 729p 535p 746p
+| Camden (Federal Street) | 828 732p 538p 749p
+| Philadelphia (Market St. Wharf) | 835 740p 545p 800p
+| ^ [ARRIVE | AM PM PM PM
+---
+| Frankford Junction | i840 . i551p .
+| North Philadelphia | i846 . i558p .
+| Pennsylvania Station (30th St.) | i855 . i610p .
+| Broad Street Station | i900 . i615p .
+| ^ Philadelphia [ARRIVE | AM . PM .

@@ -1,0 +1,195 @@
+format: 2
+page: rail_0345
+printed: 335
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+a = Stops only on signal or notice to agent to receive passengers.
+b = Stops only on notice to conductor to discharge passengers.
+e = Stops to discharge passengers and to receive passengers for points east of Pittsburgh.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+t = Stops only on signal to receive passengers for points beyond Pittsburgh.
+u = Regular stop daily, except Sunday.
+y = Stops only on signal to receive passengers for Pittsburgh and points beyond.
+z = Stops Saturday only.
+♮ = Stops only to discharge passengers from St. Louis and points beyond.
+● = Station for Granville.
+■ = Station for Uhrichsville.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Coaches on all trains, except No. 30.
+
+[table 173] St. Louis, Indianapolis and Columbus to Pittsburgh
+at: 0.09 0.14 0.66 0.81
+date: 1948-02-29
+clock: Central, St. Louis to Richmond; Eastern, New Paris to Pittsburgh
+reads: down
+cols: | 4 66 40 908 30 64 202 26 32 204 916 6 206-6 222
+name 4 = "The Sunshine Special."
+name 66 = The American.
+name 40 = Cincinnati Limited.
+name 30 = "Spirit of St. Louis."
+note 30 = No Coaches.
+name 64 = The Jeffersonian.
+note 64 = All Coach Train. All seats reserved.
+name 32 = The St. Louisan.
+note 916 rows New Paris to South Charleston = Runs via Piqua. See Table 174.
+= (Central time.)
+| ^ [LEAVE | AM AM . . PM PM . PM PM . PM AM . .
+| St. Louis | *930 *1000 . . *1230p *100p . *345p *600p . *1100p *1227 . .
+| East St. Louis | - a1015 . . a1245p a115p . 400p a615p . 1115p 1242 . .
+| Collinsville | - - . . - - . u415p - . - - . .
+| St. Jacob | - - . . - - . - - . - - . .
+| Highland | - - . . - - . 436p - . - - . .
+| Pierron | - - . . - - . - - . - - . .
+| Pocahontas | - - . . - - . - - . - - . .
+| Greenville | - - . . - - . 502p - . 1159p - . .
+| Smithboro | - - . . - - . - - . - - . .
+| Mulberry Grove | - - . . - - . - - . - - . .
+| Hagarstown | - - . . - - . - - . - - . .
+| Vandalia | - - . . - - . 523p - . 1220 - . .
+| Brownstown | - - . . - - . - - . - - . .
+| Avena | - - . . - - . - - . - - . .
+| St. Elmo | - - . . - - . 540p - . - - . .
+| Altamont | - - . . - - . 549p - . 1240 - . .
+| Effingham | - 1150 . . - y244p . 619p 752p . 120 235 . .
+| Teutopolis | - - . . - - . - - . - - . .
+| Montrose | - - . . - - . - - . - - . .
+| Jewett | - - . . - - . - - . - - . .
+| Greenup | - - . . - - . u646p - . - - . .
+| Casey | - - . . - - . 702p - . - 308 . .
+| Martinsville | - - . . - - . 716p - . - - . .
+| Marshall, Ill. | - - . . - - . f738p - . - - . .
+| Terre Haute | ♮1224p 1258p . . 322p 352p . 815p 905p . 255 405 . .
+| Brazil | - - . . - - . 838p - . - 430 . .
+| Greencastle | y1259p - . . - - . 904p - . - - . .
+| ar Indianapolis | ♮147p 225p . . 440p 507p . 1000p 1025p . 425 552 . .
+| lv Indianapolis | ♮147p 230p . . 455p 507p . 1020p 1040p . 455 645 . .
+| Greenfield | - - . . - - . - - . u528 - . .
+| Cambridge City | - - . . - - . - - . u617 - . .
+| ar Richmond | ♮302p 340p . PM 605p 621p . 1131p 1150p AM 639 800 . .
+| lv Richmond | ♮302p 340p . *600p 605p 621p . 1131p 1150p *410 700 810 . .
+= (Eastern time.)
+| New Paris | - - . - - - . - - - . - . .
+| Eldorado | - - . - - - . - - - . - . .
+| West Manchester | - - . - - - . - - 532 . - . .
+| Brookville | - - . - - - . - - 545 . - . .
+| Trotwood | - - . - - - . - - - . - . .
+| ar Dayton | ♮454p 529p . 743p 758p 813p . 211 144 559 . 959 . .
+| lv Dayton | ♮454p 529p PM 745p 758p 813p AM 230 150 635 . 1020 AM PM
+| Xenia | - - *651p 807p - - *110 b320 - 657 . 1049 †1100 *243p
+| South Charleston | - - - - - - - - - AM . 1112 b1123 -
+| London | - - - b838p - - - - - . . 1127 b1137 f317p
+| ar Columbus | ♮619p 656p 749p 905p 920p 935p 210 430 315 . 1130 1159 1205p 347p
+| lv Columbus | ♮619p 656p 749p PM 920p 935p 225 505 325 . AM 1220p 1220p 353p
+| Black Lick | - - - . - - - f529 - . . - - -
+| Summit | - - - . - - - f536 - . . - - -
+| Pataskala | - - - . - - - f542 - . . - - -
+| Outville | - - - . - - - f548 - . . - - -
+| Heath | - - - . - - - f557 - . . - - -
+| Newark {●} | - 747p 842p . 1010p 1025p 320 616 414 . . 112p 112p 443p
+| Hanover | - - - . - - - 629 - . . - - -
+| Frazeysburg | - - - . - - - 643 - . . 132p 132p -
+| Trinway | - f810p - . - - - 651 - . . - - 508p
+| Coshocton | - 828p - . - z1102p - 715 - . . 157p 157p 528p
+| West Lafayette | - - - . - - - 724 - . . - - -
+| Newcomerstown | - - - . - - - 737 - . . 215p 215p 547p
+| Port Washington | - - - . - - - f745 - . . - - -
+| Gnadenhutten | - - - . - - - f751 - . . - - -
+| Dennison, O. {■} | - 907p - . - 1143p 438 810 - . . 242p 242p 613p
+| Bowerston | - - - . - - - f825 - . . - - -
+| Scio | - - - . - - - 834 - . . - - 632p
+| Jewett, O | - - - . - - - 845 - . . - - -
+| Unionport | - - - . - - - f900 - . . - - -
+| Broadacre | - - - . - - - f908 - . . - - -
+| Mingo Junction | - - - . - - - 923 - . . - - -
+| Steubenville | - 1007p 1048p . t1222 e1241 545 938 624 . . 349p 349p 723p
+| Carnegie | - - - . - - - 1039 - . . u441p 441p -
+| Pittsburgh | ♮1025p 1115p 1153p . 131 151 700 1100 735 . . 500p 500p 830p
+| ^ [ARRIVE (Eastern time.) | PM PM PM . AM AM AM AM AM . . PM PM PM
+
+[table 174] Richmond to Columbus (Via Piqua.)
+at: 0.67 0.14 0.94 0.63
+date: 1948-02-29
+clock: Central to Richmond; Eastern from New Madison
+reads: down
+cols: | 110 916 116 906
+name 110 = The Ohioan.
+name 116 = The Ft. Hayes.
+| ^ (Central time.) [LEAVE | . PM . .
+| St. Louis {rail-auto} | . *1100p . .
+| lv Indianapolis {rail-auto} | . 455 . .
+| ar Richmond | . 639 . .
+---
+| ^ (Central time.) [LEAVE | . AM . PM
+| Richmond | . *700 . *640p
+= (Eastern time.)
+| New Madison | . - . -
+| Greenville | . u850 . 818p
+| Gettysburg | . - PM -
+| Bradford | . - *410p -
+| Covington | AM - - -
+| Piqua | *610 935 425p 845p
+| St. Paris | - - - -
+| Urbana | 650 1020 505p 920p
+| Milford Centre | - - - -
+| Plain City | - - - -
+| ar Columbus (E. T.) {rail-auto} | 755 1130 600p 1015p
+---
+| Pittsburgh {rail-auto} | AM 500p 1115p PM
+| ^ (Eastern time.) [ARRIVE | . PM PM .
+
+[table 174a] Trinway and Zanesville
+at: 0.67 0.64 0.94 0.76
+date: 1948-02-29
+clock: Eastern
+cols: - - | - -
+kind #1,#2,#3,#4 = Bus
+note #1,#2,#3,#4 = All classes of tickets good for passage on the Pennsylvania Railroad will be accepted on the above busses. Pittsburgh is reached by train.
+PM AM | ^ LVE.] (East. time.) [ARR. | . PM
+*234p *425 | Pittsburgh (Train) {+} | AM 830p
+---
+*545p *730 | lv Trinway {+} ar | 710 445p
+555p 738 | Dresden | 700 430p
+640p 815 | Zanesville {+} | *625 *350p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 175] Waynesburg and Washington R.R.
+at: 0.67 0.76 0.94 0.82
+text: (Narrow gauge.)
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Waynesburg | .
+. | 10.3 West Union | .
+. | 18.4 Baker | .
+. | 28.2 Washington | .
+
+[table 175a] Sandusky Branch
+at: 0.67 0.82 0.94 0.95
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Columbus | .
+. | 9.8 Worthington | .
+. | 17.7 Lewis Center | .
+. | 25.0 Delaware | .
+. | 32.9 Troyton | .
+. | 36.8 Waldo | .
+. | 46.2 Marion | .
+. | 56.7 Monnette | .
+. | 64.0 Bucyrus | .
+. | 70.6 Ridgeton | .
+. | 77.6 Carrothers | .
+. | 82.5 Attica | .
+. | 84.2 Attica Junction | .
+. | 86.9 Omar | .
+. | 91.3 Frank | .
+. | 94.6 Flat Rock | .
+. | 99.2 Bellevue | .
+. | 103.1 Parkertown | .
+. | 105.4 Weyers | .
+. | 112.1 Sandusky | .

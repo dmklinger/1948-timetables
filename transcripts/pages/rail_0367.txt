@@ -1,0 +1,124 @@
+format: 2
+page: rail_0367
+printed: 357
+kind: timetable
+company: Pennsylvania-Reading Seashore Lines
+text: Eastern Standard time.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only
+a = Stops only on signal or notice to agent to receive passengers.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+k = Saturday only.
+t = Saturday only; passengers change cars.
+u = Passengers change cars.
+x = Daily except Saturday and Sunday; passengers change cars.
+y = Daily, except Saturday and Sunday.
+z = Saturday and Sunday only.
++ = Coupon stations.
+
+[table 9] Philadelphia and Millville
+at: 0.08 0.17 0.93 0.43
+date: 1947-09-28
+clock: Eastern Standard
+
+cols: 751 301 753 755 759 701 705 763 765 707 769 709 771 773 711 715 713 775 779
+note 753,765,769,709,711,713,775 = Will not run February 23.
+AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM | ^ Philadelphia [LV.
+*1210 †430 †705 *805 †1210p k1235p k110p k145p y245p k245p *405p y440p k450p y505p y510p k525p y525p †550p †700p | 0 Philadelphia Market St. Wharf {+}
+1218 445 715 813 1218p 1243p 119p 154p 253p 253p 413p 448p 503p 513p 523p 533p 533p 558p 708p | Camden (Fed. St.) {+}
+1221 a448 718 816 1221p 1246p 122p 157p 256p 256p 416p 451p 506p 516p 526p 536p 536p 601p 711p | B'way (Camden) {+}
+f1225 - f722 820 f1225p - f126p - f300p f300p f420p f454p f510p - - f539p f539p f605p f715p | 3.6 South Camden
+1227 - f725 823 f1227p - f128p f202p f302p f302p 422p 456p 512p 521p - f541p f541p f607p f717p | 4.1 Yorkship
+f1229 456 728 826 1230p 1254p 131p f205p f305p f305p f427p 459p f515p f524p - 544p 544p 610p 720p | 5.4 Gloucester {+}
+f1230 - f729 828 f1231p - f133p f206p f306p f306p f428p f500p f516p 526p - f545p f546p f611p f721p | 5.9 South Gloucester
+f1232 - f731 831 f1233p 1256p f136p f208p f308p f308p f430p f502p f518p 527p - f547p f549p f613p f723p | 6.6 Brooklawn
+f1233 501 734 833 1234p 1258p 138p f209p f309p f309p f433p 503p 519p 528p - 548p 551p 614p 724p | 7.2 Westville {+}
+f1234 - f736 835 f1235p 1259p f140p f210p f310p f310p f434p 504p f520p - f536p f549p f553p f615p f725p | 7.7 South Westville
+f1236 - f738 838 f1237p 102p f143p f212p f312p f312p f436p 507p 522p 531p f539p 552p 556p 617p f727p | 8.9 No. Woodbury
+1238 509 746 841 1242p 105p 146p 215p 315p 315p 439p 510p 525p 536p 542p 555p 559p 620p 729p | 9.8 Woodbury {+}
+f1241 522 f749 844 f1245p 108p f149p f218p f318p f318p f442p 513p f529p 539p 545p 558p 602p f623p f732p | 11.2 Woodbury Hgts. {+}
+f1244 526 752 848 1248p 111p f153p 221p 321p 321p 446p 517p 532p 544p 550p 601p 606p 626p 735p | 12.9 Wenonah {+}
+f1247 530 756 852 f1251p 115p f156p f224p f324p f324p f449p 521p f536p 548p 554p 604p 609p f629p f738p | 14.7 Sewell {+}
+1251 536 801 857 1256p 120p 200p 229p 329p 329p 454p 526p 541p 553p 559p 609p 613p 634p 743p | 17.3 Pitman {+}
+1254 546 807 900 103p 125p 204p 233p 333p 333p 459p 530p 546p 558p 604p 612p 617p 638p 746p | 19.3 Glassboro {+}
+f1255 f548 f809 902 f104p PM f207p f234p f334p PM f501p PM f548p f600p PM PM f620p f640p f747p | 20.0 South Glassboro
+100 553 814 906 109p . 212p 239p 339p . 506p . 553p 605p . . 625p 645p 752p | 22.9 Clayton {+}
+f104 559 819 910 114p . PM f247p f343p . 511p . 558p 610p . . PM f650p f756p | 25.6 Franklinville {+}
+f106 f602 f822 f913 f116p . . f249p f345p . f513p . f601p f613p . . . f652p f758p | 26.8 Iona
+f109 f606 f825 f917 f119p . . f252p f348p . f517p . f604p f617p . . . f656p f800p | 29.2 Malaga
+114 615 830 923 124p . . 259p 353p . 522p . 610p 623p . . . 701p 805p | 31.5 Newfield {+}
+f117 f618 f833 f927 f127p . . f302p f356p . f525p . f613p f627p . . . f703p f808p | 32.8 North Vineland
+124 635 845 934 134p . . 309p 404p . 532p . 620p 634p . . . 710p 815p | 35.6 Vineland {+}
+f129 f640 f850 939 f139p . . f315p f409p . f537p . f625p f639p . . . f715p f820p | 38.4 South Vineland
+135 655 855 944 145p . . 320p 415p . 545p . 630p 645p . . . 720p 825p | 41.4 Millville {+}
+AM AM AM AM PM . . PM PM . PM . PM PM . . . PM PM | ^ [ARRIVE
+
+[table 9] Millville and Philadelphia
+at: 0.08 0.43 0.93 0.69
+date: 1947-09-28
+clock: Eastern Standard
+cols: 750 704 754 752 706 708 710 756 758 760 764 766 768 308 776
+note 750,704,754,752,706,708,710,758,760,768 = Will not run February 23.
+AM . AM AM . . . AM AM AM AM PM PM PM PM | ^ [LEAVE
+†500 . y555 z555 . . . †705 †730 †810 †1115 *200p †330p †526p *1025p | Millville
+f505 . f600 f600 . . . f710 f735 f815 f1120 f205p f335p 537p f1030p | South Vineland
+510 . 605 605 . . . 715 740 820 1126 210p 341p 551p 1035p | Vineland
+f515 . f611 f611 . . . f721 - f826 f1132 f216p f347p f558p f1041p | North Vineland
+517 . 614 614 . . . 724 747 829 1135 220p 350p 609p 1044p | Newfield
+521 . f619 f619 . . . f728 - f833 f1139 f225p f355p f624p f1048p | Malaga
+f524 . f623 f623 . . . f732 - f837 f1142 f228p f358p f628p f1051p | Iona
+526 . 626 626 . AM . 734 f754 f839 f1144 231p 400p f631p f1053p | Franklinville
+531 . 632 632 . †650 . 739 758 844 1148 239p 405p 634p f1057p | Clayton
+f535 AM f635 f635 . f655 AM f742 f802 f848 f1151 f244p f408p f637p f1100p | South Glassboro
+539 †615 639 639 . 658 †725 747 805 853 1155 248p 413p 645p 1104p | Glassboro
+543 618 643 643 . 702 728 751 808 856 1158 251p 417p 649p 1107p | Pitman
+546 622 647 647 . 706 732 755 811 f900 1202p 254p 421p 654p f1110p | Sewell
+549 625 650 650 . 709 736 758 814 903 1205p 257p 424p 658p 1113p | Wenonah
+552 628 653 653 AM 713 740 802 817 f906 f1208p 300p f427p - f1116p | Woodbury Hgts.
+556 632 658 658 y701 716 743 805 821 911 1213p 304p 433p 708p 1120p | Woodbury
+558 634 - 700 703 719 745 807 - f913 f1215p 307p f435p - f1122p | North Woodbury
+f600 637 - 703 706 722 748 - - f915 f1217p f309p f438p - f1124p | South Westville
+601 638 - 704 708 724 750 - 825 f917 1219p 311p 440p 713p f1125p | Westville
+f602 f639 - f705 710 f726 752 - f827 f918 f1220p f312p f441p - f1126p | Brooklawn
+f604 f641 - f707 712 728 753 - - f919 f1222p f314p f443p - f1128p | South Gloucester
+606 643 - 709 713 730 755 - 830 f921 1224p 317p 445p 720p f1130p | Gloucester
+f609 f646 f706 f712 715 733 758 f813 833 f923 1227p 320p f448p - f1133p | Yorkship
+f611 f648 - f715 717 f735 f800 f815 - - f1229p 322p f450p - f1135p | South Camden
+615 653 712 719 721 739 804 819 839 929 1234p 327p 454p 729p 1139p | Broadway (Camden)
+618 656 715 722 724 742 807 822 842 932 1237p 330p 457p 732p 1142p | Camden (Fed. St.)
+625 705 725 735 735 755 815 835 855 940 1245p 340p 505p 740p 1150p | Market St Wharf
+AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM | ^ Philadelphia [AR.
+
+[table 10] Philadelphia and Atlantic City, via Newfield
+at: 0.08 0.69 0.64 0.93
+date: 1947-09-28
+clock: Eastern Standard
+cols: 815 813 811 | 810 812 814
+note 815,813,811,810,812,814 = Will not run February 23.
+PM/PM . AM | ^ LEAVE] [ARRIVE | AM . PM
+y505p/k450p . †430 | 0 Philadelphia (Market St. Whf.) {+} | 835 . 740p
+513p/503p . 445 | Camden (Federal St.) {+} | 822 . 732p
+516p/506p . a448 | Broadway (Camden) {+} | 819 . 729p
+536p/525p . 509 | 9.8 Woodbury {+} | 805 . 708p
+553p/541p . 536 | 17.3 Pitman {+} | 751 . 649p
+558p/546p . 546 | 19.3 Glassboro {+} | 747 . 645p
+x623p/t610p . u615 | 31.5 arr Newfield {+} lve | 724 . 609p
+†625p . 725 | 31.5 lve Newfield arr | u712 . u551p
+f631p . f731 | 34.4 Forest Grove | f706 . f545p
+f637p . f735 | 36.0 Minotola | 700 . 539p
+f640p . f738 | 37.2 Buena | f657 . f536p
+f647p . f745 | 40.6 Richland | 650 . 529p
+f651p PM f749 | 42.4 Mizpah {+} | f646 AM f525p
+704p †1225p 802 | 48.7 May's Landing {+} | 633 935 512p
+f712p f1233p f810 | 52.3 Reega | f625 f926 f504p
+f717p f1239p 816 | 55.0 McKee City | f620 f920 f459p
+f721p f1243p f820 | 56.8 Cardiff | f616 f916 f455p
+f725p - f824 | 58.9 Mount Calvary | f612 f911 f451p
+733p 1253p 833 | 60.4 Pleasantville {+} | 608 907 447p
+†745p 105p 845 | 65.5 Atlantic City {+} | †555 †855 †435p
+PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.

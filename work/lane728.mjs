@@ -1,0 +1,3 @@
+import fs from 'fs'; import { Network } from '../docs/network.js'; const D = f => JSON.parse(fs.readFileSync(new URL('../docs/data/' + f + '.json', import.meta.url), 'utf8'));
+const n = new Network(D('places'), D('network'), D('runs')), v = n.services[3183]; console.log(JSON.stringify(n.whose.get(3183))); const w = n.drawings.get(3183); console.log(w.length, w.map(l => [l[1], l[2], l[3].length]));
+for (const x of v.runs) console.log(x, n.no[x], Array.from({ length: n.start[x + 1] - n.start[x] }, (_, i) => n.start[x] + i).map(c => n.stopName(c) + ' ' + Math.floor(n.T[c] / 60) + ':' + n.T[c] % 60).join(' · ').slice(0, 1500));

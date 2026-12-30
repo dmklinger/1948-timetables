@@ -1,0 +1,200 @@
+format: 2
+page: rail_0375
+printed: 365
+kind: timetable
+company: Reading Railway System
+text: For description of Terms used regarding Routes, see page 372.
+
+[signs]
+e = Change at Wayne Junction
+f = stops only on signal or notice to conductor
+g = passengers for Jersey City and New York change to Train 600 at Belle Mead, arriving Jersey City 8 38 a.m., New York (Liberty-Cortlandt St.) 8 50 a.m.
+k = Saturday only
+n = passengers for Plainfield, Elizabeth, Jersey City and New York change to Train 602 at Belle Mead
+o = leaves 14 minutes later on Saturday
+q = change at Belle Mead and Bound Brook
+v = daily, except Monday a.m. and a.m. following holidays
+w = Change to Train 652 at Belle Mead
+x = stops daily, except Saturday
+■ = Stops on notice to conductor to discharge passengers from Wayne Junction and points beyond
+⊡ = Trains arrive at and leave from Warren Street Station, Trenton; buses arrive at and leave from State and Broad Streets, Trenton
+♯ = Pullman and dining cars
+◗ (half moon) = Reclining seat coach and lunch counter
+△ = Parlor and dining cars
+● = Stops Saturday only
+▲ = Change to train No. 654 at Belle Mead
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] EASTERN STANDARD TIME. Table 1, March 1, 1948.
+[note] Holidays: The term "holidays" refers to New Year's Day, Memorial, Independence, Labor, Thanksgiving and Christmas Days or days celebrated as such.
+[note] INTERCHANGEABLE TICKETS. Tickets of all classes (except commutation and tickets restricted to designated trains) valid for passage between Philadelphia or Wayne Junction and Plainfield, Elizabeth, or New York on the Reading-Jersey Central Route or Baltimore & Ohio Route trains will be honored within their limits and conditions on trains of either route. Passengers using Baltimore & Ohio Route trains are entitled to supplemental motor coach service between Jersey City and established motor coach stations in New York and Brooklyn.
+
+[table 1] Philadelphia, Trenton, Bound Brook, Plainfield, Elizabeth and New York. Week-day, except holiday, Trains.
+at: 0.07 0.09 0.88 0.48
+date: 1948-03-01
+clock: Eastern
+reads: down
+cols: | 634 528 652 530 600 654 532 602 534 510 606 2 538 1656 540 6 542 544 614 1664 4 546 666 548 504 552 620 668 554 558 28 560
+note 634 = R-J.C. Route 634.
+note 528 = B. & O. Route 528. Through Train.
+note 600 = R-J.C. Route 600. "Crusader" Streamlined Train. Reclining Chair Cars, Dining Car with Cocktail Lounge and Observation Car.
+note 602 = R-J.C. Route 602. Wall Street. Reclining Chair Cars, Dining Car with Cocktail Lounge and Club Car.
+note 510 = B. & O. Route 510. Through Train.
+note 606 = R-J.C. Route 606. Dining Club Car.
+note 2 = B. & O. Route 2. Through Train. The National Limited.
+note 1656 = Runs Saturday only.
+note 6 = B. & O. Route 6. Through Train. The Capitol Limited.
+note 614 = R-J.C. Route 614. "Crusader" Streamlined Train. Reclining Chair Cars, Dining Car with Cocktail Lounge and Observation Car.
+note 1664 = Runs Saturday only.
+note 4 = B. & O. Route 4. Through Train. The Diplomat.
+note 504 = B. & O. Route 504. Through Train. The Marylander.
+note 620 = R-J.C. Route 620.
+note 28 = B. & O. Route 28. Through Train. The Royal Blue.
+name 2 = The National Limited
+name 6 = The Capitol Limited
+name 4 = The Diplomat
+name 504 = The Marylander
+name 28 = The Royal Blue
+name 600,614 = Crusader
+name 602 = Wall Street
+| ^ [LEAVE | . ◗ . . . . . . . △ . ♯ . . . ♯ . . . . ♯ . . . △ . . . . . △ .
+| ^ Philadelphia {rail-auto +} | AM AM . AM AM . AM AM AM AM AM AM AM . AM AM PM PM PM . PM PM . PM PM PM PM . PM PM PM PM
+| 0 lv Reading Terminal {+} | v101 . . 625 700 . 715 740 840 e925 1000 e1025 1040 . 1140 e1140 1240p 140p 200p . e210p 240p . 340p e340p 440p 500p . 517p 540p e555p 618p
+---
+| 0 24th and Chestnut Streets | . 417 . . . . . . . 930 . 1025 . . . 1140 . . . . 210p . . . 340p . . . . . 601p .
+---
+| 2.9 North Broad St. {+} | 108 . . 630 706 . 720 746 845 e930 1006 e1030 1045 . 1145 e1145 1245p 145p 206p . e216p 246p . 345p e345p 445p 506p . 523p 546p e603p 627p
+| 5.1 Wayne Junc. {+ ♁} | 114 434 . 635 711 . 725 751 850 946 1011 1041 1050 . 1150 1156 1250p 150p 211p . 226p 251p . 350p 356p 450p 511p . 528p 551p 616p 632p
+| 10.8 Jenkintown (Wyncote) {+ ♁} | 123 - . 644 718 . 734 758 859 - 1019 - 1059 . 1159 - 1259p 158p 218p . - 300p . 359p - 459p 520p . 537p 559p - 642p
+| 15.1 Bethayres {+ ♁} | - - . 653 - . 742 - 907 - - - 1107 . 1207p - 107p 206p - . - 308p . 408p - 507p - . 546p 609p - 650p
+| 18.2 Somerton {+ ♁} | - - . 658 - . 748 - 913 - - - 1112 . 1212p - 112p 211p - . - 313p . 414p - 512p - . 551p 614p - 656p
+| 23.9 Langhorne (Penndel) {+ ♁} | 140 - . 712 - . 759 - 923 - 1033 - 1123 . 1223p - 123p 221p - . - 323p . 426p - 522p 534p . 603p 624p - 706p
+| 32.5 West Trenton {+} arr. | 155 - . 728 738 . 813 818 937 - 1045 - 1138 . 1237p - 137p 234p 238p . - 337p . 443p - 536p 545p . 618p 638p - 722p
+---
+| 36.5 Trenton (Rail) {rail-auto} ar | . - . 742 . . . . 1017 - x1055 - . . . - . . . . - ●417p . . - . . . . 701p - .
+| Trenton (Bus) {+ ♁} ar | . - . 756 756 . 843 843 1008 - 1108 - 1208p . 108p - 208p 258p 258p . - 408p . 508p - 608p 608p . 638p 708p - 740p
+| ^ See Note ⊡ | . . AM AM . AM AM . AM . . . PM AM PM . PM PM . PM . PM PM PM . PM . PM PM PM . PM
+| Trenton (Bus) lve | . - 650 . 708 720 . 750 . - 1020 - . k1150 . - . . 215p k215p - . 350p . - . 515p 515p . . - .
+| 36.5 Trenton (Rail) lve | . - 707 . 707 744 . 744 . - x1022 - . k1210p . - . . . . - . o407p . - . 530p 530p . . - .
+---
+| 32.5 West Trenton {♁} lve | 155 - 720 . 738 758 . 818 . - 1045 - . 1225p . - . . 238p 250p - . 438p . - . 545p 548p . . - .
+| 37.9 Pennington {+ ♁} | - - g728 . - n807 . - . - - - . 1233p . - . . - 258p - . 446p . - . - 557p . . - .
+| 42.6 Hopewell {+ ♁} | - - g736 . - n817 . - . - 1056 - . 1241p . - . . - 306p - . 455p . - . 556p 606p . . - .
+| 45.8 Skillman {+ ♁} | - - g742 . - n824 . - . - - - . 1247p . - . . - 312p - . 501p . - . - 612p . . - .
+| 50.1 Belle Mead {+ ♁} | - - 754 . 754 835 . 835 . - 1105 - . 1253p . - . . - 318p - . 508p . - . 605p 619p . . - .
+| 60.1 Bound Brook {♁} arr | 231 - 808 . w- 851 . ▲ . - 1118 - . 113p . - . . 304p 337p - . 527p . - . 618p 640p . . - .
+---
+== C.R.R. of N.J.
+| 60.1 Bound Brook lve | 231 - AM . - 857 . - . - 1118 - . 121p . - . . 304p 356p - . 532p . - . 618p PM . . - .
+| 67.3 Plainfield arr | 245 ■553 . . - 907 . q907 . ■1041 1127 ■1136 . 133p . ■1251p . . 313p 410p ■321p . 541p . ■451p . 630p . . . ■711p .
+| 78.8 Elizabeth | 309 ■611 . . - 925 . q925 . ■1054 1146 ■1149 . 147p . ■104p . . 326p 436p ■334p . 606p . ■504p . 654p . . . ■724p .
+| 90.3 Jersey City {rail-auto} | 334 630 . . 838 943 . 919 . 1110 1202p 1205p . 206p . 120p . . 342p 512p 350p . 624p . 520p . 713p . . . 740p .
+| 91.3 Liberty-Cortlandt St. | 346 650 . . 850 955 . 931 . 1124 1215p 1220p . 218p . 134p . . 354p 524p 404p . 636p . 533p . 725p . . . 754p .
+| ^ New York {rail-auto} [ARR.] | AM AM . . AM AM . AM . AM PM PM . PM . PM . . PM PM PM . PM . PM . PM . . . PM .
+
+[table 1b] Table 1. Week-day, except Holidays, Trains, Continued.
+at: 0.07 0.48 0.29 0.87
+date: 1948-03-01
+clock: Eastern
+reads: down
+cols: | 8 562 628 564 566 570
+note 8 = B. & O. Route 8. Through Train. The Shenandoah.
+note 628 = R-J.C. Route 628.
+name 8 = The Shenandoah
+| ^ [LEAVE | ♯ . . . . .
+| ^ Philadelphia | PM PM PM PM PM PM
+| lv Reading Terminal | e720p 740p 900p 940p 1040p 1155p
+---
+| 24th and Chestnut Streets | 725p . . . . .
+---
+| North Broad Street | e726p 745p 906p 945p 1046p 1200p
+| Wayne Junction | 741p 750p 912p 950p 1051p 1205
+| Jenkintown (Wyncote) | - 759p 920p 1000p 1102p 1218
+| Bethayres | - 807p - 1008p 1110p 1226
+| Somerton | - 812p - 1013p 1115p 1231
+| Langhorne (Penndel) | - 822p 935p 1024p 1125p 1242
+| West Trenton arr | - 836p 946p 1038p 1140p 1257
+---
+| Trenton (Rail) arr | - . . . . .
+| Trenton (Bus) arr | - 908p 1008p 1108p 1200p 115
+| ^ See Note ⊡ | . PM . PM Night AM
+| Trenton (Bus) lve | - . 920p . . .
+| Trenton (Rail) lve | - . . . . .
+---
+| West Trenton lve | - . 946p . . .
+| Pennington | - . f1002p . . .
+| Hopewell | - . 1010p . . .
+| Skillman | - . 1015p . . .
+| Belle Mead | - . f1021p . . .
+| Bound Brook arr | - . 1036p . . .
+---
+== C.R.R. of N.J.
+| Bound Brook lve | - . 1036p . . .
+| Plainfield arr | ■836p . 1046p . . .
+| Elizabeth | ■849p . 1103p . . .
+| Jersey City | 905p . 1123p . . .
+| Liberty-Cortlandt St. | 920p . 1136p . . .
+| ^ New York [ARR.] | PM . PM . . .
+
+[table 1S] Table 1. Sunday and Holiday Trains, except as noted.
+at: 0.29 0.48 0.79 0.87
+date: 1948-03-01
+clock: Eastern
+reads: down
+cols: | 528 530 2532 2602 510 2536 2606 2 540 6 544 2614 4 504 2548 2618 558 28 2622 8 2562 2628 564 566 570
+note 528 = B. & O. Route 528. Through Train.
+note 2602 = R-J.C. Route 2602.
+note 510 = B. & O. Route 510. Through Train.
+note 2606 = R-J.C. Route 2606.
+note 2 = B. & O. Route 2. Through Train. The National Limited.
+note 6 = B. & O. Route 6. Through Train. The Capitol Limited.
+note 2614 = R-J.C. Route 2614.
+note 4 = B. & O. Route 4. Through Train. The Diplomat.
+note 504 = B. & O. Route 504. Through Train. The Marylander.
+note 2618 = R-J.C. Route 2618.
+note 28 = B. & O. Route 28. Through Train. The Royal Blue.
+note 2622 = R-J.C. Route 2622.
+note 8 = B. & O. Route 8. Through Train. The Shenandoah.
+note 2628 = R-J.C. Route 2628.
+name 2 = The National Limited
+name 6 = The Capitol Limited
+name 4 = The Diplomat
+name 504 = The Marylander
+name 28 = The Royal Blue
+name 8 = The Shenandoah
+| ^ [LEAVE | ◗ . . . △ . . ♯ . ♯ . . ♯ △ . . . △ . ♯ . . . . .
+| ^ Philadelphia | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Reading Terminal | . 625 735 800 e925 940 1000 e1025 1140 e1140 140p 200p . e340p 340p 410p 540p e550p 610p e725p 749p 900p 940p 1040p 1155p
+---
+| 24th and Chestnut Streets | 417 . . . 930 . . 1025 . 1140 . . 210p 340p . . . 601p . 725p . . . . .
+---
+| North Broad Street | . 630 741 806 e930 945 1006 e1030 1145 e1145 145p 206p . e345p 345p 416p 546p e557p 616p e731p 754p 906p 945p 1046p 1200p
+| Wayne Junction | 434 635 746 811 946 950 1011 1041 1150 1156 150p 211p 226p 356p 350p 421p 551p 616p 621p 741p 759p 912p 950p 1051p 1205
+| Jenkintown (Wyncote) | - 644 755 818 - 959 1018 - 1159 - 158p 218p - - 359p 429p 559p - 628p - 809p 921p 1000p 1102p 1218
+| Bethayres | - 653 803 - - 1007 - - 1207p - 206p - - - 407p - 609p - - - 817p - 1008p 1110p 1226
+| Somerton | - 658 808 - - 1012 - - 1212p - 211p - - - 412p - 614p - - - 822p - 1013p 1115p 1231
+| Langhorne (Penndel) | - 712 819 - - 1023 1032 - 1223p - 221p - - - 422p - 624p - - - 832p 937p 1024p 1125p 1242
+| West Trenton arr | - 728 832 838 - 1037 1042 - 1237p - 234p 238p - - 436p 449p 638p - 648p - 846p 949p 1038p 1140p 1257
+---
+| Trenton (Rail) arr | - . . . - . . - . - . . - - . . . - . - . . . . .
+| Trenton (Bus) arr | - 807 907 907 - 1107 1107 - 107p - 307p 307p - - 508p 508p 707p - 707p - 907p 1009p 1115p 1200p 115
+| ^ See Note ⊡ | . AM AM . . AM . . PM . PM . . . PM . PM . . . PM . PM Night AM
+| Trenton (Bus) lve | - . . 820 - . 1015 - . - . 220p - - . 420p . - 620p - . 920p . . .
+| Trenton (Rail) lve | - . . . - . . - . - . . - - . . . - . - . . . . .
+---
+| West Trenton lve | - . . 838 - . 1042 - . - . 238p - - . 449p . - 648p - . 949p . . .
+| Pennington | - . . - - . - - . - . - - - . 455p . - 655p - . f957p . . .
+| Hopewell | - . . - - . f1052 - . - . 248p - - . 501p . - 703p - . f1005p . . .
+| Skillman | - . . - - . - - . - . - - - . 505p . - 708p - . f1010p . . .
+| Belle Mead | - . . f855 - . - - . - . - - - . 512p . - 714p - . f1016p . . .
+| Bound Brook arr | - . . 907 - . 1110 - . - . 307p - - . 527p . - 727p - . 1031p . . .
+---
+== C.R.R. of N.J.
+| Bound Brook lve | - . . 907 - . 1110 - . - . 307p - - . 527p . - 727p - . 1031p . . .
+| Plainfield arr | ■553 . . 917 ■1041 . 1118 ■1136 . ■1251p . 315p ■321p ■451p . 535p . ■711p 736p ■836p . 1041p . . .
+| Elizabeth | ■611 . . 930 ■1054 . 1131 ■1149 . ■104p . 328p ■334p ■504p . 548p . ■724p 750p ■849p . 1058p . . .
+| Jersey City | 630 . . 948 1110 . 1147 1205p . 120p . 344p 350p 520p . 605p . 740p 806p 905p . 1117p . . .
+| Liberty-Cortlandt St. | 650 . . 1000 1124 . 1159 1220p . 134p . 356p 404p 533p . 617p . 754p 819p 920p . 1129p . . .
+| ^ New York [ARR.] | AM . . AM AM . AM PM . PM . PM PM PM . PM . PM PM PM . PM . . .

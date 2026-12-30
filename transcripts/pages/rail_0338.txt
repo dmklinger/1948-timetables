@@ -1,0 +1,134 @@
+format: 2
+page: rail_0338
+printed: 328
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+text: Eastern and Central Regions.
+text: For Through Car Service, see page 330.
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+‡ = daily, except Saturday.
+¶ = daily, except Monday.
+§ = Sunday only
+c = stops only to receive passengers
+d = stops only to discharge passengers
+f = stops only on signal or notice to agent or conductor to receive or discharge passengers
+g = stops Saturday and Sunday only to receive or discharge passengers
+h = stops on signal to discharge passengers from Corry and to receive passengers for Renovo and beyond
+k = Saturday only
+n = stops only on signal to discharge passengers from Renovo and beyond and to receive passengers for Corry and beyond
+v = stops only to receive passengers for points west of Philadelphia
+x = no checked baggage handled at this station.
+◊ = Passengers from New York change at Pennsylvania Station (30th Street).
+● = Stops on signal Sunday only to receive or discharge passengers.
+√ = Stops only to discharge passengers; no checked baggage handled at this station.
+‖ = Meals.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 151] PHILADELPHIA, WASHINGTON, PITTSBURGH, HARRISBURG, WILLIAMSPORT AND ERIE
+at: 0.11 0.17 0.96 0.84
+date: 1948-02-29
+clock: Eastern
+cols: 581-575 581 71-581 525 527 511 501 25-571-973 25-571-971 11-503 61-503 579 577 | 580-70 580 574-604 526 500 510 970-570 578
+note 581-575 = ◊
+note 581,71-581 = From the Washington line down one column of figures stands for both (581 and 71-581).
+note 25-571-973,25-571-971 = Down to Buffalo one column of figures stands for both.
+note 11-503,61-503 = From the Washington line down one column of figures stands for both.
+note 580-70,580 = From the Washington line down one column of figures stands for both.
+note 11-503 = No coaches New York to Harrisburg in No. 61.
+note 61-503 = No coaches New York to Harrisburg in No. 61.
+name 527 = The Susquehannock.
+name 526 = The Susquehannock.
+*PM . *PM §PM †◊ . AM AM AM AM ‡PM kPM ‡PM | ^ lve. New York {+ rail-auto} arr. | AM AM AM PM PM . PM AM
+x630p . v645p v525p x500p . †1100 *800 *800 †1201 v1159p v1050p v1050p | Pennsylvania Sta. | 820 x945 x1100 x139p 530p . 910p x455
+x618p . v630p v510p x448p . 1050 745 745 ‡1150p v1150p v1040p v1040p | Hudson Term. (H. & M. R.R.) | 828 x951 x1111 x151p 537p . 921p x450
+x645p . v659p v539p x515p . 1115 c817 c817 c1216 v1220 v1105p v1105p | Newark {+ rail-auto} | 804 x930 x1042 x123p 513p . 853p x430
+x733p . - - x601p . 1203p c905 c905 - - v1154p v1154p | Trenton {+ rail-auto} | - x843 x953 x1238p - . 805p √339
+- . c814p c655p - . 1232p 935 935 129 c137 c1223 c1223 | lve. North Phila. arr. | d644 - - - d355p . - x254
+. PM . . . . . . . . . . . | ^  | . . . . . . . .
+820p *820p . . x655p . 105p . . . . . . | lv. Phila. (Broad St.) {+ rail-auto} ar. | . 740 910 1120 . . 721p .
+825p 825p . . x659p . 109p . . . . . . | lve. Pa. Sta. (30th St.) {+} arr. | . 734 905 1116 . . 717p .
+857p 857p 842p 721p x726p . 138p 1007 1007 - - - - | lve. Paoli {+} arr. | 616 705 838 1052 324p . 653p -
+1007p 1007p 927p 804p x813p . 226p 1100 1100 - - 137 137 | lv. Lancaster {+ rail-auto} ar. | - 524 732 958 234p . 556p x133
+1049p 1049p 1005p 838p x850p . 300p 1135 1135 †319 †330 §215 †215 | arr. Harrisburg lve. | 449 450 645 915 159p . 513p x1251
+---
+. . . . . . PM . . . . . . | ^  | . . . . . . . .
+*805p *650p *650p §520p †520p . . *810 *810 ‡1125p ‡1125p k1125p ‡1125p | lv. Washington {+ rail-auto} ar. | x755 x755 935 1220p 500p . 840p 515
+852p 743p 743p 605p 605p . . 903 903 †1222 †1222 §1222 †1222 | lv. Baltimore {+ rail-auto} ar. | x655 x655 846 1130 413p . 748p 325
+1021p 913p 913p 733p 733p . . 1039 1039 †153 †153 §153 †153 | lve. York {+} arr. | x521 x521 655 948 240p . 602p 145
+1105p 1000p 1000p 817p 817p . . 1125 1125 †235 †235 §235 †235 | arr. Harrisburg lve. | x445 x445 615 908 157p . 512p 100
+. . . . . . AM . . . . . . | ^  | . . . . . . . .
+---
+*400p *400p *400p §200p †200p . †915 *405 *405 ‡1005p ‡1005p k1005p ‡955p | lve. Pittsburgh {+ rail-auto} arr. | 139p 139p 139p 500p 825p . 1157p 730
+938p 938p 938p 707p 707p . 214p 1015 1015 †338 †338 §338 †300 | arr. Harrisburg lve. | 730 730 730 1135 300p . 645p 148
+---
+PM PM PM PM PM . PM AM AM AM AM AM AM | ^ LEAVE] [ARRIVE | AM AM AM AM PM . PM PM
+*1133p *1103p *1103p §858p †858p . †320p *1150 *1150 †405 †405 §400 †320 | 0 Harrisburg {+} | 435 435 551 856 135p . 500p 1050p
+- - - f926p f926p . 350p g1218p g1218p - - - - | 21.2 Halifax {+} | - - - f828 1259p . - f1017p
+- 1138p 1138p 934p 934p . 403p 1225p 1225p 449 449 444 - | 27.0 Millersburg {+} | - - - 818 1250p . 420p 1006p
+1246 1214 1214 1008p 1008p . 450p 100p 100p 552 552 536 434 | 53.4 Sunbury {+} | 328 328 439 744 1212p . 347p 924p
+- - - - - . 456p - - 559 559 552 - | 55.3 Northumberland {+} | - - - - 1200 . - 858p
+- - - 1018p 1018p . 506p - - 607 607 601 - | 62.1 Montandon | - - - 730 1149 . - f847p
+- 1231 1231 1025p 1025p . 518p 118p 118p 623 623 611 455 | 65.9 Milton {+} | 302 302 - 724 1142 . 326p 840p
+- - - f1031p f1031p . 527p - - 630 630 619 - | 70.4 Watsontown {+} | - - - 716 1134 . - 830p
+- - - - - . f532p - - f635 f635 f623 - | 72.6 Dewart {+} | - - - - - . - 823p
+- - - f1040p f1040p . 543p - - 646 646 635 - | 77.0 Montgomery {+} | - - - f705 1123 . - 816p
+- - - f1048p f1048p . 550p 137p 137p 656 656 644 - | 80.9 Muncy {+} | - - - 701 1117 . f306p 808p
+. . . . . PM . . . . . . . | ^  | . . . . . PM . .
+137 109 109 1115p 1115p . 606p 155p 155p 720 720 706 531 | 93.3 arr. Williamsport {+} lve. | 222 222 347 †645 †1100 . 248p 750p
+. . . PM PM . PM . . AM AM . . | ^  | . . . AM AM . . .
+152 130 130 . . *630p . 209p 209p . . 730 555 | 93.3 lve. Williamsport arr. | 150 150 335 . . 1201p 235p ‖710p
+- - - . . f645p . 233p 233p . . 753 617 | 104.9 Jersey Shore {+} | - - - . . 1140 215p 650p
+- - - . . - . - - . . 805 628 | 113.0 McElhattan | - - - . . 1128 - 638p
+233 205 205 . . 702p . 256p 256p . . 819 640 | 117.8 Lock Haven {+} | 115 115 300 . . *1120 200p 629p
+. . . . . PM . . . . . . . | ^  | . . . . . AM . .
+- - - . . . . - - . . f829 f650 | 123.4 Farrandsville | - - - . . . - f607p
+- - - . . . . - - . . f853 f710 | 139.2 Hyner | - - - . . . - 547p
+- - - . . . . - - . . 858 715 | 142.5 North Bend {+} | - - - . . . - 542p
+316 240 240 . . . . 336p 336p . . 905 727 | 145.8 arr. Renovo {+} lve. | 1240 1240 224 . . . 123p *536p
+. . . . . . . . . . . AM AM | ^  | . . . . . . . PM
+332 303 303 . . . . 343p 343p . . . . | 145.8 lve. Renovo arr. | 1215 1215 216 . . . 119p .
+- - - . . . . - - . . . . | 148.7 Shintown | - - - . . . ●111p .
+- - - . . . . f352p f352p . . . . | 151.6 Westport | - - - . . . f105p .
+- - - . . . . ●400p ●400p . . . . | 158.2 Keating | - - - . . . - .
+- - - . . . . f413p f413p . . . . | 170.1 Sinnemahoning | - - - . . . - .
+- - - . . . . f418p f418p . . . . | 173.1 Driftwood {+} | - - - . . . f1237p .
+- - - . . . . - - . . . . | 182.5 Sterling Run | - - - . . . f1223p .
+432 404 404 . . . . *443p *443p . . . . | 191.0 arr. Emporium {+} lve. | 1103p 1103p f111 . . . 1212p .
+---
+600 . . . . . . *629p *629p . . . . | 241.8 arr Olean {+} lve. | . . 1151p . . . 1037 .
+755 . . . . . . *825p *825p . . . . | 312.1 arr. Buffalo {+ rail-auto} lve. | . . *1000p . . . *845 .
+---
+AM . . . . . . . . . . . . | ^  | . . PM . . . . .
+. 404 404 . . . . §500p †455p . . . . | 191.0 lve. Emporium arr. | 1103p 1103p . . . . 1130 .
+. 446 446 . . . . 537p 532p . . . . | 212.7 St. Marys {+} | 1015p 1015p . . . . 1054 .
+. - - . . . . f544p f540p . . . . | 218.0 Daguscahonda | - - . . . . f1039 .
+. 516 516 . . . . 554p 558p . . . . | 223.1 Ridgway {+} | 956p 956p . . . . 1030 .
+. 536 536 . . . . 609p 613p . . . . | 230.8 Johnsonburg {+} | 939p 939p . . . . 1011 .
+. n548 n548 . . . . 620p 624p . . . . | 237.3 Wilcox {+} | h928p h928p . . . . 956 .
+. - - . . . . f628p f632p . . . . | 242.1 Sergeant | - - . . . . f943 .
+. 615 615 . . . . 644p 654p . . . . | 246.3 Kane {+} | 913p 913p . . . . 935 .
+. f630 f630 . . . . 700p 716p . . . . | 255.5 Ludlow {+} | - - . . . . 913 .
+. 643 643 . . . . 711p 725p . . . . | 261.9 Sheffield {+} | 842p 842p . . . . 901 .
+. - - . . . . f720p f735p . . . . | 268.4 Clarendon {+} | - - . . . . f845 .
+. 716 716 . . . . 748p 803p . . . . | 275.3 Warren {+} | 818p 818p . . . . 830 .
+. - - . . . . f801p f816p . . . . | 280.9 Irvineton | - - . . . . 807 .
+. f733 f733 . . . . f806p f821p . . . . | 283.7 Youngsville {+} | f748p f748p . . . . 801 .
+. - - . . . . f811p f826p . . . . | 286.9 Pittsfield | - - . . . . f752 .
+. - - . . . . f817p f832p . . . . | 291.0 Garland | - - . . . . f745 .
+. - - . . . . f832p f852p . . . . | 297.0 Spring Creek | - - . . . . f736 .
+. 805 805 . . . . 843p 905p . . . . | 303.9 arr. Corry {+} lve. | 718p 718p . . . . 725 .
+---
+. *820 *820 . . . . . . . . . . | 303.9 lve. Corry arr. | 637p 637p . . . . . .
+. 945 945 . . . . . . . . . . | 359.4 arr. Oil City lve. | *500p *500p . . . . . .
+---
+. 817 817 . . . . 858p 925p . . . . | 303.9 lve. Corry arr. | 700p 700p . . . . 705 .
+. - - . . . . f908p f938p . . . . | 309.5 Elgin | - - . . . . f657 .
+. 835 835 . . . . 916p 950p . . . . | 314.9 Union City {+} | 642p 642p . . . . 650 .
+. 850 850 . . . . f927p f1005p . . . . | 322.6 Waterford | - - . . . . f635 .
+. 930 930 . . . . §955p †1045p . . . . | 340.3 Erie {+ rail-auto} | *600p *600p . . . . *600 .
+. AM AM . . . . PM PM . . . . | ^ ARRIVE] [LEAVE | PM PM . . . . AM .

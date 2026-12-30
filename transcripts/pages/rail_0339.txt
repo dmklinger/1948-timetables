@@ -1,0 +1,124 @@
+format: 2
+page: rail_0339
+printed: 329
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+text: Eastern Region
+text: For Through Car Service, see page 330.
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+‡ = daily, except Saturday.
+¶ = daily, except Monday.
+§ = Sunday only
+c = stops only to receive passengers
+d = stops only to discharge passengers
+f = stops only on signal or notice to agent or conductor to receive or discharge passengers
+k = Saturday only
+v = stops only to receive passengers for points west of Philadelphia
+x = no checked baggage handled at this station
+y = Monday only.
+♮ = Stops Saturday and Sunday only to receive or discharge passengers.
+▲ = Bus operating on public highway between Harrisburg and Millersburg
+◊ = Passengers from New York change at Pennsylvania Station (30th Street).
+♯ = On Sunday leaves Canandaigua 8 46 a.m., arrives Rochester 9 36 a.m.
+■ = Stops only to discharge passengers from points west of Philadelphia.
+√ = Stops only to discharge passengers, no checked baggage handled at this station.
+‖ = Meals.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD: Eastern time.
+
+[table 155] WILLIAMSPORT DIVISION. Philadelphia, Washington, Pittsburgh, Harrisburg, Williamsport, Elmira and Canandaigua
+at: 0.09 0.21 0.95 0.87
+date: 1948-02-29
+clock: Eastern Standard
+cols: 581-575-595 581 71-581 525 527 061 501 25-571-597 11-503 61-503 579 577 | 580-70 580 596-580 598-580 574-604 060 526 500 594-570 578
+note 581,71-581 = From the Washington line down one column of figures stands for both (581 and 71-581).
+note 11-503,61-503 = From the Washington line down one column of figures stands for both.
+note 580-70,580 = From the Washington line down one column of figures stands for both.
+note 11-503 = No Coaches New York to Harrisburg in No. 61.
+note 61-503 = No Coaches New York to Harrisburg in No. 61.
+note 061 = ▲ Bus operating on public highway between Harrisburg and Millersburg
+note 060 = ▲ Bus operating on public highway between Harrisburg and Millersburg
+kind 061,060 rows Harrisburg to Millersburg = Bus
+name 527 = The Susquehannock.
+name 526 = The Susquehannock.
+◊ . . . ◊ . . . . . . . | ^ Eastern time. | . . . . . . . . . .
+*PM . *PM §PM †PM †PM AM AM AM ‡PM kPM ‡PM | ^ lve. New York {+ rail-auto} arr. | AM AM . . AM Noon PM PM PM AM
+x630p . v645p v525p x500p v125p †1100 *800 †1201 v1159p v1050p v1050p | Pennsylvania Station | 820 x945 . . x1100 1200 x139p 530p *910p x455
+x618p . v630p v510p x448p v110p 1050 745 ‡1150p v1150p v1040p v1040p | Hud. Ter. (H. & M. R.R.) | 828 x951 . . x1111 1211p x151p 537p 921p x450
+x645p . v659p v539p x515p v140p 1115 c817 c1216 v1220 v1105p v1105p | Newark {+ rail-auto} | 804 x930 . . x1042 d1144 x123p 513p 853p x430
+x733p . - - x601p - 1203p c905 - - v1154p v1154p | Trenton {+ rail-auto} | - x843 . . x953 ■1058 x1238p - 805p √339
+- PM c814p c655p - c249p 1232p 935 129 c137 c1223 c1223 | lve. North Phila. {+} arr. | d644 - AM AM . d1031 - d355p - x254
+820p *820p . . x655p . 105p . . . . . | lv. Phila. (Broad St.) {+ rail-auto} ar. | . 740 740 740 910 . 1120 . 721p .
+825p 825p . . x659p . 109p . . . . . | lve. Pa. Sta. (30th St.) {+} arr. | . 734 734 734 905 . 1116 . 717p .
+857p 857p 842p 721p x726p 316p 138p 1007 - - - - | lve. Paoli {+} arr. | 616 705 705 705 838 1003 1052 324p 653p -
+1007p 1007p 927p 804p x813p 400p 226p 1100 - - 137 137 | lv. Lancaster {+ rail-auto} ar. | - 524 524 524 732 913 958 234p 556p x133
+1049p 1049p 1005p 838p x850p 434p 300p 1135 †319 †330 §215 †215 | Harrisburg | 449 450 450 450 645 839 915 159p 513p x1251
+PM PM PM PM PM PM PM AM AM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM AM AM AM AM PM PM AM
+---
+PM PM PM PM PM PM . AM PM PM PM PM | ^ LEAVE] [ARRIVE | AM AM AM AM AM . PM PM PM AM
+*805p *650p *650p §520p †520p †130p . *810 ‡1125p ‡1125p k1125p ‡1125p | Washington {+ rail-auto} | x755 x755 x755 x755 935 . 1220p 500p 840p 515
+852p 743p 743p 605p 605p 217p . 903 †1222 †1222 §1222 †1222 | lv. Baltimore {+ rail-auto} ar. | x655 x655 x655 x655 846 . 1130 413p 748p 325
+1021p 913p 913p 733p 733p 347p . 1039 †153 †153 §153 †153 | lve. York {+} arr. | x521 x521 x521 x521 655 . 948 240p 602p 145
+1105p 1000p 1000p 817p 817p 420p . 1125 †235 †235 §235 †235 | Harrisburg | x445 x445 x445 x445 615 . 908 157p 512p 100
+PM PM PM PM PM PM . AM AM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM AM AM . AM PM PM AM
+---
+PM PM PM PM PM AM AM AM PM PM PM PM | ^ LEAVE] [ARRIVE | PM PM PM PM PM . PM PM PM AM
+*400p *400p *400p §200p †200p †915 †915 *405 ‡1005p ‡1005p k1005p ‡955p | Pittsburgh {+ rail-auto} | 139p 139p 139p 139p 139p . 500p 825p 1157p 730
+938p 938p 938p 707p 707p 214p 214p 1015 †338 †338 §338 †300 | Harrisburg | 730 730 730 730 730 . 1135 300p 645p 148
+PM PM PM PM PM PM PM AM AM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM AM AM . AM PM PM AM
+---
+PM PM PM PM PM ▲ PM AM AM AM AM AM | ^ LEAVE] [ARRIVE | AM AM AM AM AM ▲ AM PM PM PM
+*1133p *1103p *1103p §858p †858p †530p †320p *1150 †405 †405 §400 †320 | 0 Harrisburg {+} | 435 435 435 435 551 815 856 135p 500p 1050p
+- - - - - 548p f334p - - - - - | 8.9 Dauphin | - - - - - 752 - 117p - -
+- - - - - 554p - - - - - - | 11.9 Speeceville | - - - - - 745 - - - -
+- - - - - 559p - - - - - - | 14.2 Clark's Ferry | - - - - - 740 - - - -
+- - - - - 602p - - - - - - | 16.1 Inglenook | - - - - - 736 - - - -
+- - - f926p f926p 613p 350p ♮1218p - - - - | 21.2 Halifax {+} | - - - - - 725 f828 1259p - f1017p
+- 1138p 1138p 934p 934p 625p 403p 1225p 449 449 444 - | 27.0 Millersburg {+} | - - - - - †713 818 1250p 420p 1006p
+- - - - - PM 417p - 504 504 - - | 37.0 Dalmatia {+} | - - - - - AM - 1236p - f949p
+- - - - - . 425p - 513 513 - - | 41.9 Herndon {+} | - - - - - . - 1228p - 941p
+1246 1214 1214 1008p 1008p . 450p *100p 552 552 536 434 | 53.4 Sunbury {+} | *328 *328 ¶328 y328 *439 . †744 †1212p *347p *924p
+AM AM AM PM PM . PM PM AM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM AM AM . AM PM PM PM
+---
+AM AM AM PM PM . PM PM AM AM AM AM | ^ LEAVE] [ARRIVE | AM AM AM AM AM . AM PM PM PM
+1246 1214 1214 1008p 1008p . 450p *100p 552 552 536 434 | 53.4 Sunbury {+} | 328 328 328 328 439 . 744 1212p 347p 924p
+- 1231 1231 1025p 1025p . 518p 118p 623 623 611 455 | 65.9 Milton {+} | 302 302 302 302 - . 724 1142 326p 840p
+137 109 109 1115p 1115p . 606p *155p 720 720 706 531 | 93.3 Williamsport {+} | *222 *222 ¶222 y222 *347 . †645 †1100 *248p *750p
+AM AM AM PM PM . PM PM AM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM AM AM . AM AM PM PM
+---
+AM . . . . . . PM . . . . | ^ LEAVE] [ARRIVE | . . AM AM . . . . †PM .
+235 . . . . . . †255p . . . . | 93.3 Williamsport | . . ¶147 y125 . . . . ‖105p .
+- . . . . . . 316p . . . . | 106.5 Trout Run {+} | . . - - . . . . 1231p .
+f314 . . . . . . f332p . . . . | 117.0 Ralston | . . f1259 f1244 . . . . f1213p .
+- . . . . . . f338p . . . . | 121.1 Roaring Branch {+} | . . - - . . . . f1205p .
+342 . . . . . . 356p . . . . | 131.3 Canton {+} | . . 1234 1221 . . . . 1147 .
+- . . . . . . f407p . . . . | 138.2 Cowley {+} | . . - - . . . . f1124 .
+404 . . . . . . 419p . . . . | 143.5 Troy {+} | . . ¶1208 y1201 . . . . 1105 .
+- . . . . . . 427p . . . . | 148.1 Columbia X Roads {+} | . . - - . . . . 1055 .
+445 . . . . . . 501p . . . . | 168.1 arr. Elmira {+ rail-auto} lve. | . . †1120p §1118p . . . . 1020 .
+454 . . . . . . 509p . . . . | 168.1 lve. Elmira arr. | . . 1055p 1108p . . . . 1005 .
+506 . . . . . . 519p . . . . | 173.4 Horseheads {+} | . . f1044p f1057p . . . . 955 .
+528 . . . . . . 540p . . . . | 186.4 Montour Falls {+} | . . 1018p 1032p . . . . 933 .
+538 . . . . . . 552p . . . . | 189.7 Watkins Glen {+} | . . 1012p 1026p . . . . 926 .
+- . . . . . . f604p . . . . | 195.9 Rock Stream | . . - - . . . . f914 .
+- . . . . . . f608p . . . . | 198.1 Glenora | . . - - . . . . f909 .
+f602 . . . . . . 617p . . . . | 200.6 Starkey {+} | . . f953p f1007p . . . . 904 .
+f610 . . . . . . f625p . . . . | 204.6 Himrod {+} | . . - - . . . . f856 .
+628 . . . . . . 650p . . . . | 212.2 Penn Yan {+} | . . 937p 951p . . . . 844 .
+- . . . . . . - . . . . | 216.2 Benton | . . - - . . . . f832 .
+- . . . . . . f659p . . . . | 218.1 Bellona {+} | . . - - . . . . f827 .
+f645 . . . . . . 704p . . . . | 222.0 Hall {+} | . . f919p f934p . . . . 822 .
+650 . . . . . . 710p . . . . | 224.6 Stanley {+} | . . f915p f929p . . . . 817 .
+720 . . . . . . †735p . . . . | 236.4 arr. Canandaigua {+} lve. | . . †855p §910p . . . . †755 .
+AM . . . . . . PM . . . . | ^ (New York Central) | . . PM PM . . . . AM .
+♯840 . . . . . . †830p . . . . | lve. Canandaigua arr. | . . 821p 821p . . . . 721 .
+♯935 . . . . . . 925p . . . . | Rochester | . . 730p 730p . . . . 630 .
+*1245p . . . . . . †1040p . . . . | Buffalo (Cent. Term.) | . . 540p 540p . . . . †320 .
+*341p . . . . . . PM . . . . | Niagara Falls | . . †330p §330p . . . . AM .
+PM . . . . . . . . . . . | ^ ARRIVE] [LEAVE | . . PM PM . . . . . .

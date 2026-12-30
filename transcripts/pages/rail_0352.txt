@@ -1,0 +1,184 @@
+format: 2
+page: rail_0352
+printed: 342
+kind: timetable, equipment
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+a = Stops only on signal or notice to agent to receive passengers.
+b = Stops only on notice to conductor to discharge passengers.
+d = Stops only to discharge passengers.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+r = Stops only on notice to conductor to discharge passengers from Cincinnati, or on notice to agent to receive passengers for Richmond and points west.
+■ = New Albany is 3 miles from Jeffersonville—bus service.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+◆ = For dates of operation, see Table 11.
+
+[table 206] Chicago and Cincinnati. Western Region
+at: 0.14 0.14 0.66 0.40
+date: 1948-02-29
+clock: Central to Richmond; Eastern from Eaton
+cols: 200 236 208 216 | 215 207 237 201
+name 200 = The Southland. Runs via Ft. Wayne. (printed sideways)
+name 201 = The Southland. Runs via Ft. Wayne. (printed sideways)
+name 208 = The Union. (printed sideways)
+name 207 = The Union. (printed sideways)
+PM PM PM AM | ^ LVE.] (Un. Sta.) [ARR. | PM PM AM AM
+*1130p *920p *100p *930 | 0 Chicago {+ rail-auto} | 325p 850p 545 700
+1145p 935p 115p 945 | 7.0 Englewood {+} | d310p d835p d530 d630
+. 1014p 152p 1025 | 38.0 Crown Point {+} | 225p 750p 440 .
+. - - - | 48.9 Hebron | - - - .
+. f1107p f229p 1110 | 74.4 No. Judson (Bass Lake) {+} | 133p f713p 352 .
+. f1125p - 1128 | 89.1 Winamac {+} | 115p - 335 .
+. 1159p 315p 1201p | 116.6 arr Logansport {+} lve | 1245p 630p 305 .
+. 1215 320p 1215p | 116.6 lve Logansport arr | 1235p 618p 255 .
+. 1255 354p 1252p | 139.3 Kokomo {+} | 1205p 550p 220 .
+. 125 419p 120p | 161.0 Elwood {+} | 1127 521p 125 .
+. 205 446p 150p | 175.9 Anderson {+} | 1105 455p 1255 .
+. 240 518p 222p | 197.4 New Castle {+} | 1034 423p 1201 .
+. - - f238p | 208.5 Hagerstown {+} | f1019 - - .
+430 315 550p 259p | 224.2 arr Richmond {+} lve | 957 338p 1120p 1240
+440 330 555p 310p | 224.2 lve Richmond arr | 948 338p 1058p 1228
+= (Eastern time.)
+- 454 - 435p | 240.5 Eaton {+} | 1024 - 1135p -
+- f502 - 445p | 249.3 Camden {+} | f1008 - r1120p -
+640 540 750p 525p | 268.1 Hamilton {+} | 940 345p 1055p 1227
+d709 d610 d815p d555p | 288.8 Norwood (Cincinnati) | 910 320p 1020p 1159p
+d719 d619 d824p d604p | 293.3 Winton Place {+} | 900 310p 1010p 1150p
+730 630 835p 615p | 298.0 ar Cincinnati (Union Term.) {+ rail-auto} lv | *850 *300p *1000p *1140p
+AM AM PM PM | ^ (Eastern time.) | AM PM PM PM
+
+[equipment] Sleeping, Parlor, Dining Cars and Coaches. Regularly assigned cars are Air-Conditioned. (Table 206.)
+No. 200 | Chicago to Cincinnati | Sleeping Car (10-Roomettes, 5 Double Bedrooms) (open 10 00 p.m., C.T.). Coaches (Reclining Seats).
+No. 201 | Cincinnati to Chicago | Sleeping Car (10-Roomettes, 5 Double Bedrooms) (open 9 30 p.m., may be occupied in Chicago until 7 15 a.m.). Coaches (Reclining Seats).
+No. 207 | Cincinnati to Chicago | Parlor Cafe Lounge Car and Coaches
+No. 207 | Richmond to Chicago | Dining Car
+No. 208 | Chicago to Cincinnati | Cafe Coach and Coaches
+No. 215 | Cincinnati to Chicago | Cafe Coach and Coaches
+No. 216 | Chicago to Cincinnati | Parlor Cafe Lounge Car and Coaches
+No. 236 | Chicago to Cincinnati | Coaches
+No. 237 | Cincinnati to Chicago | Coaches
+
+[table 207] Chicago, Indianapolis and Louisville
+at: 0.14 0.44 0.72 0.73
+date: 1948-02-29
+clock: Central
+cols: 306 208-320 216-316 304 308 326 312 | 315-215 305 319-207 309 327 307
+text: NOTE ◆—For dates of operation, see Table 11.
+name 306 = The Kentuckian. (printed sideways)
+name 304 = The Florida Arrow. Seats Reserved. See Note ◆ (printed sideways)
+name 308 = The South Wind. Seats reserved. All-Coach Train. See Note ◆ (printed sideways)
+name 305 = The Florida Arrow. Seats Reserved. See Note ◆ (printed sideways)
+name 309 = All-Coach Train. See Note ◆. The South Wind. Seats reserved. (printed sideways)
+name 327 = The St. Louisan. (printed sideways)
+name 307 = The Kentuckian. (printed sideways)
+PM PM AM AM AM . . | ^ LVE.] (Un. Sta.) [ARR. | PM PM PM PM . AM
+*1100p *100p *930 900 810 . . | 0 Chicago {+ rail-auto} | 325p 635p 850p 1055p . 700
+1115p 115p 945 913 823 . . | 7.0 Englewood {+} | d310p d622p d835p d1040p . d645
+- 152p 1025 - - . . | 38.0 Crown Point {+} | 225p - 750p - . 555
+- f229p 1110 - - . . | 74.4 North Judson (Bass Lake) {+} | 133p - f713p - . -
+- - 1128 - - . . | 89.1 Winamac {+} | 115p - - - . 450
+- 315p 1201p - - . . | 116.6 arr Logansport {+} lve | 1245p - 630p - . -
+- 322p 1210p - - . . | 116.6 lve Logansport arr | 1238p - 623p - . -
+- f343p 1237p - - . . | 131.0 Camden | f1215p - f558p - . -
+- f349p 1242p - - . . | 135.3 Flora {+} | 1208p - 553p - . -
+210 410p 110p - - . . | 154.1 Frankfort {+} | 1147 - 530p - . 325
+- - 128p - - . . | 170.4 Lebanon {+} | - - a510p - . -
+320 500p 205p 1235p 1145 AM AM | 202.0 ar Indianapolis {+ rail-auto} lv | 1050 255p 430p 705p PM 215
+335 515p 215p 1240p 1148 †1000 *500 | 202.0 lve Indianapolis arr | 1040 250p 418p 703p 1020p 205
+- - - - - 1027 - | 212.6 Greenwood | - - - - - -
+- 543p 242p - - f1044 - | 222.3 Franklin {+} | 1016 - 350p - - -
+- 557p - - - - - | 232.5 Edinburg {+} | - - 335p - - -
+- 612p 321p - - 1113 559 | 243.0 Columbus {+} | 950 - 321p - 920p 107
+450 642p 345p - - 1136 624 | 261.0 Seymour {+} | 931 - 302p - 858p 1238
+- - - - - 1148 - | 272.5 Crothersville | - - - - - -
+- - 401p - - 1154 - | 276.5 Austin | 914 - - - - -
+- 706p 409p - - 1202p 646 | 281.1 Scottsburg {+} | 908 - 240p - 835p -
+547 737p 437p - - 1233p 732 | 309.1 Jeffersonville {+} | 840 - 211p - 802p 1142p
+. . . . . . . | (New Albany) {■} | . . . . . .
+610 750p 445p 245p 155p 1245p 755 | 313.1 ar Louisville (10th & Broadway) {+ rail-auto} lv | *830 1250p *200p 500p *750p *1130p
+AM PM PM PM PM PM AM | ^ | AM PM PM PM PM PM
+
+[equipment] Sleeping, Parlor, Dining Cars and Coaches. (Table 207.) Regularly assigned cars are Air-Conditioned.
+No. 208-320 | Chicago to Louisville | Parlor Cafe Lounge Car and Coaches
+No. 208-320 | Chicago to Logansport | Dining Car
+No. 216-316 | Chicago to Louisville | Parlor Cafe Lounge Car and Coaches
+Nos. 304 and 305 | The Florida Arrow | See Table 11.
+No. 306 | Chicago to Louisville | Sleeping Cars (8-Sec., 1 D. R., 2 Compt. and 10-Sec., 3 Double Bedrooms). (Cars open 10 00 p.m., C.T., may be occupied until 8 00 a.m.)
+No. 306 | Chicago to Indianapolis | (12-Sec., D.R.).
+No. 306 | Chicago to Louisville | Coaches (Reclining Seats).
+No. 307 | Louisville to Chicago | Sleeping Cars (8-Sec., 1 D. R., 2 Compt. and 10-Sec., 3 Double Bedrooms) (open 9 30 p.m.).
+No. 307 | Indianapolis to Chicago | (12-Sec., D.R.) (open 9 00 p.m.). (Cars may be occupied in Chicago until 7 20 a.m.)
+No. 307 | Louisville to Chicago | Coaches (Reclining Seats).
+Nos. 308 and 309 | The South Wind | See Table 11.
+No. 312 | N. Y. to Louisv. | Sleeping Car (12-Sec., D.R.) (from No. 33 at Indianapolis).
+No. 312 | Indianapolis to Louisville | Coaches
+No. 312 | Indianapolis to Louisville | Parlor Cafe Lounge Car
+No. 315-215 | Louisville to Chicago | Parlor Cafe Lounge Car and Coaches
+No. 319-207 | Louisville to Chicago | Parlor Cafe Lounge Car and Coaches
+No. 319-207 | Logansport to Chicago | Dining Car
+No. 326 | Indianapolis to Louisv. | Coaches
+No. 327 | Louisville to Pittsburgh | Sleeping Car (12-Sec., D. R.) (to No. 32 at Indianapolis).
+No. 327 | Louisville to Indianapolis | Parlor Cafe Lounge Car and Coaches
+
+[table 208] Logansport and South Bend
+at: 0.40 0.76 0.66 0.92
+cols: - | -
+text: Freight Service only.
+note #1,#2 = Freight Service only.
+. | 0 Logansport | .
+. | 11.0 Lucerne | .
+. | 16.5 Grass Creek | .
+. | 21.4 Kewanna | .
+. | 35.5 Culver | .
+. | 38.4 Hibbard | .
+. | 45.7 Plymouth | .
+. | 54.0 La Paz Junction | .
+. | 58.9 Lakeville | .
+. | 69.0 South Bend | .
+
+[table 209] Shelbyville Branch
+at: 0.67 0.75 0.81 0.93
+cols: - | -
+text: Freight Service only.
+note #1,#2 = Freight Service only.
+. | 0 Columbus | .
+. | 6.4 Clifford | .
+. | 9.2 St. Louis Crossing | .
+. | 12.4 Flat Rock | .
+. | 15.1 Lewis Creek | .
+. | 19.2 Fenns | .
+. | 24.0 Shelbyville | .
+. | 29.9 Rays Crossing | .
+. | 33.0 Manilla | .
+. | 35.2 Homer | .
+. | 42.2 Rushville | .
+. | 48.4 Gings | .
+. | 52.7 Falmouth | .
+. | 57.3 Bentonville | .
+. | 62.1 Dublin Junction | .
+
+[table 210] Effner Branch
+at: 0.82 0.75 0.97 0.93
+cols: - | -
+text: Freight Service only.
+note #1,#2 = Freight Service only.
+. | 0 Logansport | .
+. | 8.7 Lake Ciecott | .
+. | 12.1 Burnettsville | .
+. | 15.1 Idaville | .
+. | 21.2 Monticello | .
+. | 26.9 Reynolds | .
+. | 32.8 Seafield | .
+. | 35.8 Wolcott | .
+. | 41.5 Remington | .
+. | 48.9 Goodland | .
+. | 52.7 Perkins | .
+. | 57.0 Kentland | .
+. | 61.2 Effner | .

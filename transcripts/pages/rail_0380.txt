@@ -1,0 +1,297 @@
+format: 2
+page: rail_0380
+printed: 370
+kind: timetable
+company: Reading Railway System
+text: Reading Lines
+text: Air-conditioned cars are available on certain express trains and while every effort will be made to provide air-conditioned service, the right is reserved to employ non-air-conditioned cars as necessitated by volume of traffic or emergencies.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+a = daily, except Sunday and holidays
+b = Sunday and holidays only
+c = daily, but on Sunday and holidays between Harrisburg and Myerstown runs 5 minutes later
+d = stops on notice to conductor to leave from beyond Reading
+e = stops Sunday and holidays
+f = stops only on signal or notice to conductor or bus operator
+g = runs Monday a.m., and a.m. following holidays
+h = train connection between Norristown (DeKalb St.) and Reading Terminal daily, except Sunday and holidays—on Sunday and holidays arrives Philadelphia (Reading Terminal) 9 37 a.m., via connecting train
+i = leaves Saturday only at 9 37 a.m.
+k = Saturday only
+p = stops Sunday only on notice to conductor to leave passengers
+q = daily, via connecting train
+r = daily connecting train, but on Sunday and holidays leaves Reading (Franklin St.) 8 03 a.m.
+s = stops Sunday only
+u = connecting train daily, except Sunday and holidays
+x = stops Saturday only
+z = stops only on notice to conductor to leave
+: = Does not stop Sunday and holidays
+■ = On Sunday and holidays runs 5 minutes earlier
+▲ = Bus connection for Indiantown Gap
+y = Connecting train Sunday and holidays only
+● = Capitol Greyhound Terminal, 51st St. at 8th Ave.; leave Penn Motor Coach Terminal, 242 West 34th St., 15 minutes later, westbound, arr. 15 minutes earlier, eastbound
+♮ = Connecting train
++ = Coupon stations
+
+[note] EQUIPMENT—TABLE 9—Nos. 192 and 199—Daily—"Queen of the Valley." No. 193—Daily—No. 194—Daily—"Harrisburg Special."—Dining Club Car and Reclining Chair Car and Coaches between Harrisburg and New York.
+[note] Holidays—The term "holidays" refers to New Year's Day, Memorial, Independence, Labor, Thanksgiving and Christmas Days or days celebrated as such.
+
+[table 9] Allentown, Reading, Lebanon and Harrisburg
+at: 0.09 0.14 0.95 0.55
+date: 1948-02-08
+clock: Eastern Standard
+cols: Bus 199 Bus 195 Bus 193 Bus Bus Bus 2191 101 149 | 190 Bus 192 Bus Bus Bus Bus Bus 194 112 Bus 2112
+kind #1,#3,#5,#7,#8,#9,#14,#16,#17,#18,#19,#20,#23 = Bus
+name 192,199 = Queen of the Valley
+name 193,194 = Harrisburg Special
+. . . . . . . . . . . . | ^ LVE.] (Via Cent. of N.J.) [ARR. | . PM . *PM PM PM . PM . . . .
+. PM . PM . AM . . . . . . | New York | AM ●1228p PM ●345p ●707p ●750p . 1115p PM . . .
+PM *500p PM a110p PM *852 AM AM AM . AM . | Liberty-Cortlandt St. | 1143 AM *1247p PM PM PM PM PM 950p PM PM .
+*1015p *740p *630p a430p *150p *1126 *845 b650 a720 . a530 . | 0 lve. Allentown {+ rail-auto} arr. | 815 853 1015 1215p 240p *413p 620p 735p 704p 831p 915p .
+1025p - . 441p . - . . . . 541 . | 5.7 Emmaus {+} | 758 . - . 221p . . . - 815p . .
+1033p - . 447p . - . . . . 546 . | 9.2 Macungie {+} | 750 . - . 212p . . . - 807p . .
+1040p - . 452p . - . . . . 551 . | 11.8 Alburtis {+} | 745 . - . 205p . . . - 801p . .
+1045p - . 456p . - . . . . f555 . | 14.3 Shamrock | 740 . - . 159p . . . - f757p . .
+1047p - . 459p . - . . . . 558 . | 15.3 Mertztown {+} | 737 . - . 157p . . . - 755p . .
+1051p - . f501p . - . . . . f600 . | 16.1 Hancock | 734 . - . 153p . . . - - . .
+1054p - . 505p . 1153 . . . . 603 . | 17.1 Topton {+} | 732 . - . 150p . . . 639p 751p . .
+1104p . 705p . 226p . 921 724 754 . . . | Kutztown (Bus only) | . 819 . 1139 139p 337p 543p 659p . . 840p .
+. - . 509p . - . . . . 608 . | 19.7 Bowers | 727 . - . . . . . - f746p . .
+. - . 512p . - i937 . . . 611 . | 20.7 Lyons | 724 . - . . . . . - 744p . .
+. - . 519p 239p - 934 . . . 617 . | 24.5 Fleetwood | 717 . - . . . :536p . 628p 737p 830p .
+. - . 524p 249p - 944 . . . 624 . | 28.0 Blandon | 711 . - . . . . . - 731p 820p .
+1125p - . 531p 256p - 951 745 815 . 629 . | 30.9 Temple {+} | 705 758 - 1118 118p 316p 523p 638p - 726p 813p .
+1140p . *735p . 310p . 1005 800 830 . . . | 35.8 Reading (Franklin St.) {+} | . 745 . 1105 105p *303p 510p 625p . . 800p .
+. 828p . 542p . *1216p . . . . 640 . | 35.8 arr. Reading {+ rail-auto} lve. | 656 . 931 . . . . . 612p 718p . .
+---
+PM PM . . AM . . . . . . . | New York (C. of N.J.) | . AM . . . PM . . . . . .
+b800p a515p aPM PM *1000 AM *AM . aAM AM AM . | Liberty-Cortlandt St. | AM y1159 AM PM . a709p PM . PM . PM PM
+q1000p *705p ♮543p a415p ♮130p a1040 ♮830 . ♮700 b700 a400 . | lv Philadelphia {rail-auto} ar. | 825 h1009 1055 *125p . q427p *725p . 751p . u1018p 1020p
+q1137p *836p ♮717p a552p ♮302p a1218p ♮1000 . ♮834 b837 a632 AM | arr. Reading lve. | a653 r810 *928 *1115 . q258p *515p . 612p . u845p 842p
+---
+. *849p PM a607p . *1226p AM . . b845 a655 a455 | 35.8 lve. Reading {rail-auto} arr. | 630 . 921 . . . . . 607p 703p . 818p
+*1145p . *800p . *315p . *1010 b840 a840 . . . | 35.8 Reading (Franklin St.) | . 740 . 1100 1250p *250p 505p 610p . - ■755p .
+f- - f- f610p f- - f- f- f- f850 - f459 | 37.6 Wyomissing | 625 f- - f- f- f- f- f- - f658p f- f812p
+1203 - 818p 617p 333p - 1028 858 858 855 705 506 | 41.5 Sinking Spring {+} | 617 722 - ■1042 1232p 232p 447p 552p - 652p ■737p 804p
+1210 902p 825p 622p 340p 1238p 1035 905 905 901 710 511 | 44.4 Wernersville {+} | 610 716 908 ■1036 1226p 226p 441p 546p 553p 647p ■731p 759p
+f- - f- - f- - f- f- f- f904 f712 f514 | 45.6 South Mountain | f606 f- - f- f- f- f- f- - - f- -
+1216 - 831p 628p 346p - 1041 911 911 908 716 518 | 47.8 Robesonia {+} | 600 710 - ■1030 1220p 220p 435p 540p - 641p ■725p 752p
+1221 p910p 836p 633p 351p - 1046 916 916 912 720 523 | 50.2 Womelsdorf {+} | 554 704 - ■1024 1214p 214p 429p 534p - 635p ■719p 746p
+1228 - 843p 638p 358p - 1053 . 923 916 724 528 | 52.6 Sheridan {+} | 548 657 - :1017 1207p :207p 422p e527p - 631p :712p 741p
+1233 e915p 848p 643p 403p x1251p 1058 . 928 921 728 533 | 54.4 Richland {+} | 542 652 - :1012 1202p :202p 417p e522p - 625p :707p 737p
+1242 d919p 857p 648p 412p 1254p 1107 932 937 925 733 537 | 56.9 Myerstown {+} | 536 643 850 1003 1153 c153p 408p ■518p - 620p 658p 732p
+1250 - 905p - 420p - 1115 940 945 f932 741 f545 | 61.5 Avon | 527 635 - 955 1145 145p 400p ■510p - - 650p -
+1255 931p 910p 705p 425p 105p 1120 945 950 939 747 555 | 63.5 arr. Lebanon {+ ▲} lve. | 522 630 841 950 1140 c140p 355p ■505p 526p 609p 645p 721p
+1259 931p 914p 705p 429p 105p 1124 949 954 939 747 555 | 63.5 lve. Lebanon {▲} arr. | 522 626 841 946 1136 c136p 351p ■501p 526p 609p 641p 721p
+103 - 918p - 433p - 1128 953 955 - - f600 | 66.3 Cleona | f508 622 - 942 1132 132p 347p ■457p - - 637p -
+107 d938p 922p 714p 437p - 1132 957 1002 947 755 604 | 68.3 Annville {+} | 505 618 - 938 1128 128p 343p ■453p - 555p 633p 711p
+115 z945p 930p 722p 445p - 1140 1005 1010 954 803 612 | 73.1 Palmyra {+} | 457 610 - 930 1120 120p 335p ■445p - 547p 625p 704p
+121 950p 936p 729p 451p 124p 1146 1011 1016 959 808 617 | 76.5 Hershey {+} | 450 604 823 924 1114 114p 329p ■439p 508p 541p 619p 658p
+123 - 938p - 453p - 1148 1013 1018 f1001 810 f619 | 77.4 Swatara | - 602 - 922 1112 112p 327p ■437p - - 617p -
+129 - 944p 735p 459p - 1154 1019 1024 1005 816 625 | 80.0 Hummelstown {+} | 442 556 - 916 1106 106p 321p ■431p - 533p 611p 652p
+134 - 949p - 504p - 1159 1024 1029 - - 632 | 83.7 Rutherford | 435 550 - 910 1100 100p 315p ■425p - 526p 605p 645p
+150 1014p 1005p 757p 520p *145p 1215p 1040 1045 1020 835 645 | 89.2 Harrisburg {+} | a425 *537 *805 *857 *1047 c1247p *302p ■412p *450p a515p *552p b635p
+AM PM PM PM PM PM PM AM AM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM AM AM *PM PM *PM PM PM PM PM
+
+[note] Additional Bus Service—Lv. N.Y. b●8 10, a●8 10, ●*11 50 a.m., b6 30 p.m., arr. Reading (Franklin St.) 12 45, 12 50, 5 25, 11 40 p.m., arr. Harrisburg 2 55, 3 00, 7 35 p.m., g1 45 a.m. Lvs. N.Y. ●*4 00 p.m., arr. Reading (Franklin St.) 9 05 p.m. Lv. Allentown b1 00, a2 45, a5 55 p.m., arr. Reading (Franklin St.) 2 10, 4 10, 7 20 p.m. Lv. Harrisburg g1 50 a.m., a8 35, b8 35, *10 45 p.m., arr. Reading (Franklin St.) 3 50 a.m., a10 40, b10 35 p.m., 12 50 a.m. Lv. Reading (Franklin St.) a4 50 a.m., arr. New York ●10 27 a.m. Lv. Reading a6 00, b6 10, a11 30, b11 35 a.m., arr. Harrisburg 8 05, 8 15 a.m., 1 35, 1 35 p.m. Lv. Reading (Franklin St.) b5 40 a.m., a4 25, *11 15 p.m., arr. Allentown 6 50 a.m., 5 55 p.m., 12 30 a.m. Lv. Allentown *9 30 a.m., k12 20 p.m., arr. Topton 10 19 a.m., 1 09 p.m. Lv. Topton *10 25 a.m., k1 10 p.m., arr. Allentown 11 15 a.m., 2 00 p.m. Lv. Womelsdorf a6 58 a.m., b1 40, b3 52, a4 30, a10 05 p.m., arr. Lebanon 7 25 a.m., 2 15, 4 21, 5 04, 10 39 p.m. Lv. Lebanon a6 30 a.m., b1 05, b3 10, a5 27 p.m., arr. Womelsdorf 6 58 a.m., 1 40, 3 45, 6 02 p.m. Lv. Lebanon *12 05, a5 15, a6 00, b7 00, a7 30, *9 00, *10 15 a.m., a12 00 noon, b1 00, *3 00, *5 15, *7 30, *9 32, *10 40 p.m., arr. Harrisburg 1 05, 6 15, 7 00, 8 00, 8 30, 10 00, 11 15 a.m., 1 00, 2 00, 4 00, 6 15, 8 30, 10 30, 11 40 p.m. Lv. Harrisburg *1 10, a6 15, a7 30, b8 00, a8 30, *10 00 a.m., *12 00 noon, *2 05, *5 00, *7 00, *9 15, *11 05 p.m., *12 00 night, arr. Lebanon 2 10, 7 15, 8 30, 9 00, 9 30, 11 00 a.m., 1 00, 3 05, 6 00, 8 00, 10 15 p.m., 12 05, 1 00 a.m. Lvs. Allentown b2 45 p.m., arr. Kutztown 3 34 p.m. Lvs. Kutztown b3 40 p.m., arr. New York 9 27 p.m. Lvs. Wernersville b8 55 a.m., arr. Lebanon 9 35 a.m. Lvs. Lebanon *8 08 a.m., arr. Wernersville 8 55 a.m.
+
+[table said] New York-Reading-Harrisburg
+from: note
+cols: - - - -
+kind #1,#2,#3,#4 = Bus
+b●810 a●810 ●*1150 b●630p | lv New York
+1245p 1250p 525p 1140p | ar Reading (Franklin St.)
+255p 300p 735p g145 | ar Harrisburg
+
+[table said] New York-Reading
+from: note
+cols: -
+kind #1 = Bus
+●*400p | lv New York
+905p | ar Reading (Franklin St.)
+
+[table said] Allentown-Reading
+from: note
+cols: - - -
+kind #1,#2,#3 = Bus
+b100p a245p a555p | lv Allentown
+210p 410p 720p | ar Reading (Franklin St.)
+
+[table said] Harrisburg-Reading
+from: note
+cols: - - - -
+kind #1,#2,#3,#4 = Bus
+g150 a835p b835p *1045p | lv Harrisburg
+350 a1040p b1035p 1250 | ar Reading (Franklin St.)
+
+[table said] Reading-New York
+from: note
+cols: -
+kind #1 = Bus
+a450 | lv Reading (Franklin St.)
+●1027 | ar New York
+
+[table said] Reading-Harrisburg
+from: note
+cols: - - - -
+kind #1,#2,#3,#4 = Bus
+a600 b610 a1130 b1135 | lv Reading
+805 815 135p 135p | ar Harrisburg
+
+[table said] Reading-Allentown
+from: note
+cols: - - -
+kind #1,#2,#3 = Bus
+b540 a425p *1115p | lv Reading (Franklin St.)
+650 555p 1230 | ar Allentown
+
+[table said] Allentown-Topton
+from: note
+cols: - -
+kind #1,#2 = Bus
+*930 k1220p | lv Allentown
+1019 109p | ar Topton
+
+[table said] Topton-Allentown
+from: note
+cols: - -
+kind #1,#2 = Bus
+*1025 k110p | lv Topton
+1115 200p | ar Allentown
+
+[table said] Womelsdorf-Lebanon
+from: note
+cols: - - - - -
+kind #1,#2,#3,#4,#5 = Bus
+a658 b140p b352p a430p a1005p | lv Womelsdorf
+725 215p 421p 504p 1039p | ar Lebanon
+
+[table said] Lebanon-Womelsdorf
+from: note
+cols: - - - -
+kind #1,#2,#3,#4 = Bus
+a630 b105p b310p a527p | lv Lebanon
+658 140p 345p 602p | ar Womelsdorf
+
+[table said] Lebanon-Harrisburg
+from: note
+cols: - - - - - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14 = Bus
+*1205 a515 a600 b700 a730 *900 *1015 a1200p b100p *300p *515p *730p *932p *1040p | lv Lebanon
+105 615 700 800 830 1000 1115 100p 200p 400p 615p 830p 1030p 1140p | ar Harrisburg
+
+[table said] Harrisburg-Lebanon
+from: note
+cols: - - - - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13 = Bus
+*110 a615 a730 b800 a830 *1000 *1200p *205p *500p *700p *915p *1105p *1200 | lv Harrisburg
+210 715 830 900 930 1100 100p 305p 600p 800p 1015p 1205 100 | ar Lebanon
+
+[table said] Allentown-Kutztown
+from: note
+cols: -
+kind #1 = Bus
+b245p | lv Allentown
+334p | ar Kutztown
+
+[table said] Kutztown-New York
+from: note
+cols: -
+kind #1 = Bus
+b340p | lv Kutztown
+927p | ar New York
+
+[table said] Wernersville-Lebanon
+from: note
+cols: -
+kind #1 = Bus
+b855 | lv Wernersville
+935 | ar Lebanon
+
+[table said] Lebanon-Wernersville
+from: note
+cols: -
+kind #1 = Bus
+*808 | lv Lebanon
+855 | ar Wernersville
+
+[note] i937 at Lyons (column 7) stands before 934 at Fleetwood, as printed; the sign i is "leaves Saturday only at 9 37 a.m."
+
+[table 10] Reading and Lancaster
+at: 0.09 0.65 0.39 0.855
+date: 1948-02-08
+cols: 903 | 902
+kind 903,902 = Mixed
+. | lv New York (C. of N.J.) ar. | .
+AM | Liberty-Cortlandt St. | .
+a400 | Philadelphia {+ rail-auto} | PM
+---
+a800 | 0 lv Reading {+ rail-auto} ar. | 125p
+820 | 5.7 Sinking Spring {+} | 110p
+f825 | 6.6 Montello | f100p
+f830 | 8.4 Fritztown | f1251p
+f836 | 10.1 Vinemont | 1245p
+845 | 12.4 Reinholds {+} | 1240p
+855 | 15.1 Denver | 1230p
+900 | 16.6 Stevens | 1220p
+935 | 19.4 Ephrata {+} | 1210p
+940 | 21.5 Akron | 1150
+945 | 23.0 Millway | 1145
+f950 | 24.4 Rothsville | f1140
+1030 | 27.0 Lititz {+} | 1135
+1110 | 31.7 Manheim {+} | 1110
+f1130 | 34.1 Lancaster Junc. | f1055
+1140 | 37.3 East Petersburg | 1040
+f1145 | 39.0 Shreiners | f1030
+1155 | 41.9 ar Lancaster (Reading Co. Sta.) {+ rail-auto} lv | a1020
+AM | ^ | AM
+[note] Bus Service. Bus service is also available between Reading and Lancaster. (printed sideways beside table 10)
+
+[table 11] Lebanon, Pine Grove and Tremont
+at: 0.39 0.65 0.66 0.855
+date: 1948-02-08
+cols: 393 | 396
+AM | ^ LEAVE] [ARRIVE | PM
+k935 | 0 Lebanon | 522p
+f941 | 2.3 Westmont | -
+f946 | 3.8 Heilman Dale | f501p
+f951 | 5.7 Bunker Hill | f457p
+1010 | 7.2 Jonestown | 454p
+1020 | 10.5 Indiantown Gap {+} | 445p
+f1026 | 12.5 Inwood | f440p
+f1034 | 13.6 Green Point | f431p
+f1040 | 14.6 Murray | f428p
+1055 | 18.8 Suedburg | 418p
+f1105 | 20.2 Irving | f413p
+f1110 | 21.5 Exmoor | f408p
+1130 | 23.8 Pine Grove {+} | 358p
+f1134 | 25.7 North Pine Grove | f343p
+1138 | 26.6 Lorberry Junction | f339p
+1159 | 30.7 arr. Tremont {+} lve. | k321p
+---
+130p | 53.8 Lykens {+} | k200p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 12] Tremont and Lykens
+at: 0.67 0.65 0.95 0.83
+date: 1948-02-08
+cols: 393 | 396
+AM | ^ LEAVE] [ARRIVE | PM
+k1159 | 0 Tremont {+} | 321p
+f1203p | 1.0 Donaldson | f317p
+f1209p | 2.5 West End | f313p
+1229p | 5.4 Good Spring | 305p
+1237p | 7.1 Keffers | 258p
+- | 10.5 East Brookside | 248p
+1250p | 11.9 Williams Valley Jn. | 244p
+1256p | 13.5 Reiner (Reinerton) | 232p
+106p | 15.0 Tower City {+} | 225p
+f112p | 17.9 Green Fields | f213p
+119p | 18.5 Williamstown | 211p
+- | 20.1 Dayton | -
+130p | 23.1 Lykens {+} | k200p
+PM | ^ ARRIVE] [LEAVE | PM
+[note] {rail-auto} Rail-Auto Service available at this point. (printed sideways beside table 12)

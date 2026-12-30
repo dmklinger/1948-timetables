@@ -1,0 +1,134 @@
+format: 2
+page: rail_0368
+printed: 358
+kind: timetable
+company: Reading Railway System, Pennsylvania Railroad
+text: Consolidated Time-Tables
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+a = on holidays runs 5 minutes earlier
+b = stops on notice to conductor to discharge passengers
+c = stops at Airy and De Kalb Streets
+d = on holidays runs 6 minutes earlier
+e = stops Saturday only
+f = stops only on signal or notice to conductor
+k = Saturday only
+n = daily, except Saturday and Sunday
+o = daily, except Saturday and Sunday and February 23
+s = stops Sunday only
+v = connection not available February 23
+x = stops Sunday and holidays only
+y = Sunday and holidays only
+z = stops daily, except Saturday, on notice to conductor to discharge passengers from Philadelphia or New York.
+● = Stops Sunday only on notice to conductor to let off passengers.
+# = Located on opposite side of river and connected by bridge
+■ = Reading Railway and Penna. R.R. DeKalb St. Stations are adjacent and accessible by covered passageway
+◆ = No baggage handled on P.R.R. train.
+▲ = Will not run holidays.
+: = Bus connection from Franklin St. Station to Pottsville, inclusive; see bus note.
+□ = Bus stop is made at Orwigsburg, Pa.
+⊡ = Bus and taxi service is available between Phoenixville and Valley Forge General Hospital.
+Ψ = Arrives 6 49 p.m.
+√ = Connection not available February 23; on Saturday and Sunday connection leaves Broad Street Suburban Station 6 07 p.m., 30th Street Station 6 10 p.m., arrives Norristown 6 44 p.m.; no connection on holidays.
+♮ = Connection not available holidays.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Explanation of Signs, see following page.
+[note] For Bus Note, see following page.
+[note] For information regarding interchangeable tickets, see page 361.
+[note] For complete local service between Philadelphia and Norristown, see individual schedules on pages 317, 318 and 367.
+
+[table Phoenixville westward] Philadelphia, Phoenixville, Pottstown, Reading, Schuylkill Haven and Pottsville. WESTWARD
+at: 0.11 0.19 0.96 0.89
+date: 1947-09-28
+clock: Eastern Standard
+cols: 1 - 91 2091 23 2003-3003 2041 113 5 2053 121 123 123 7 53 95 31
+text: Columns headed Rdg. are Reading trains, Bus. and Thru Bus. buses, P RR Pennsylvania trains. Miles are printed Rdg. and P RR; "Station on" says on which road the station is.
+note #2 = Bus Service. (See Bus Note.)
+note 113 = Train Bus Service. (See Bus Note.)
+note 2053 = Bus Service. (See Bus Note.)
+note 53 = Bus Service. (See Bus Note.)
+kind #2,2053,53 = Bus
+kind 113 rows Norristown to Read-ing = Bus
+note 91 = Reclining Chair Car without additional cost to Port Clinton.
+note 2003-3003 = Reclining Chair Car without additional cost to Port Clinton (except on holidays).
+note 2041 = Through train to Allentown via Perkiomen Branch.
+note 7 = Reclining Chair Car without additional cost.
+note 123@2 = Runs Saturday only. (printed down column 697 below Reading)
+▲ . . . ▲ . . ▲ ▲ . . . . . ▲ ▲ ▲ | ^ (signs under the numbers)
+AM . AM AM AM AM AM AM AM AM nAM PM PM PM PM PM PM | ^ Philadelphia {rail-auto} [LEAVE
+†400 . †700 §700 †830 y830 y910 †920 †1040 y1030 ♮1152 §1220p k1220p *130p †215p †415p †441p | 0 Reading Terminal {+} {Station on Reading}
+407 . 707 707 838 838 917 925 1047 1040 ♮1157 1226p 1226p 137p 225p 422p 447p | 2.9 North Broad Street {+} {Station on Reading}
+451 . 733 733 900 903 954 952 1111 c1120 ♮1224p 1253p 1253p *200p c305p 445p 524p | 17.2 arr Norristown (DeKalb St.) {rail-auto ■} {Station on Reading}
+---
+== P RR
+. . [653] . [657] [655] . . [673] . [663] [685] [689] [665] . [669] [671] | ^ P RR train numbers
+. . ◆ . ▲◆ . . . ▲◆ . . . ◆ ◆ . ▲◆ ▲◆ | ^ (signs under the numbers)
+. . . . . . . . . . . PM . . . . . | ^ Philadelphia [LEAVE
+. . †AM . †AM AM . . AM . PM §1220p PM PM . PM †PM | 0 Broad Street Station {+} {Station on Penna.}
+. . v630 . v820 y730 . . †1022 . n1210p . k1234p v†119p . †325p v443p | 0 Broad St. Suburban Sta. {+} {Station on Penna.}
+. . v633 . v823 733 . . 1025 . 1213p 1224p 1237p v†122p . 328p v446p | 0 Pennsylvania Sta. (30th St.) {+} {Station on Penna.}
+. . v704 . v854 805 . . 1054 . 1243p 102p 108p v†155p . 401p v518p | 17.6 arr Norristown (DeKalb St.) {+ ■} {Station on Penna.}
+---
+. [901-853] . . . . . [51] . [Thru_Bus] [695] [685] [697] . [Thru_Bus] . . | ^ numbers of the trains and buses from Norristown
+. ▲ . . ▲ . . ▲ ▲ . . . . . ▲ ▲ ▲ | ^ (signs under the numbers)
+†451 . †733 §733 †900 y903 y954 †953 †1111 c1120 . . . *200p c305p †445p †524p | 17.2 lve Norristown (DeKalb St.) {rail-auto ■} {Station on Reading}
+. . . . . . . . . . n1245p §102p k110p . . . . | 17.6 Norristown (DeKalb St.) {+ ■} {Station on Penna.}
+. . . . . . . . . . f1248p 104p f113p . . . . | 18.2 Haws Avenue (Norristown) {Station on Penna.}
+- . - - - - - . - . . . . - . - - | 19.1 Abrams {Station on Reading}
+. . . . . . . . . . f1252p f108p f117p . . . . | 20.1 Port Indian {Station on Penna.}
+- . - b739 - - - . - . . . . - . - - | 21.5 Port Kennedy (# Betzwood) {+} {Station on Reading}
+. . . . . . . . . . f1255p f111p f120p . . . . | 21.8 Betzwood (# Port Kennedy) {+} {Station on Penna.}
+. . . . . . . . . . f1259p f115p f124p . . . . | 23.2 Protectory {Station on Penna.}
+- . - - - - 1004 . - . . . . ●209p . - - | 23.7 Valley Forge {Station on Reading}
+- . - - - - 1007 . - . . . . ●211p . - - | 24.9 Perkiomen Junction {Station on Reading}
+. . . . . . AM . . . f103p f119p f128p . . . . | 24.8 Oaks {+} {Station on Penna.}
+. . . . . . . . . . f107p - f132p . . . . | 26.6 Port Providence {Station on Penna}
+. . . . . . . . . . f109p f125p f134p . . . . | 27.4 Mont Clare {Station on Penna}
+512 . 748 748 915 917 . . 1126 . . . . 214p . 458p 538p | 27.7 Phoenixville (Valley Forge General Hospital) {+ ⊡} {Station on Reading}
+. . . . . . . . . . 112p 128p 137p . . . PM | 28.1 Phoenixville (Valley Forge General Hospital) {+ ⊡} {Station on Penna.}
+---
+522 . 755 755 922 924 . . 1134 . . . . 222p . 505p . | 32.0 Royersford (# Spring City) {+} {Station on Reading}
+. . . . . . . . . . 119p 135p 144p . . . . | 32.2 Spring City (# Royersford) {+} {Station on Penna.}
+. . . . . . . . . . f121p f137p f146p . . . . | 33.1 Pennhurst {Station on Penna.}
+527 . 759 759 - - . . - . . . . z225p . 509p . | 34.4 Linfield (# Parker Ford) {+} {Station on Reading}
+. . . . . . . . . . f125p f141p f150p . . . . | 35.1 Parker Ford (# Linfield) {Station on Penna}
+. . . . . . . . . . f129p f145p f154p . . . . | 36.8 Frick's Lock {Station on Penna.}
+- AM - - - - . 1029 - 1155 . . . ●231p 337p - . | 37.3 Sanatoga {Station on Reading}
+547 †700 808 808 933 935 . 1037 1148 1203p . . . 236p 345p 521p . | 40.5 Pottstown {+} {Station on Reading}
+. . . . . . . . . . 135p 151p 200p . . . . | 40.2 Pottstown {+} {Station on Penna.}
+552 704 - - - - . 1041 - 1206p . . . - 348p - . | 42.2 Stowe {Station on Reading}
+558 709 - - - - . 1046 - 1212p . . . - 354p - . | 44.7 Douglassville {Station on Reading}
+. . . . . . . . . . f142p f158p f207p . . . . | 44.4 Douglassville {Station on Penna.}
+604 714 - - - - . 1051 - 1219p . . . - 401p - . | 47.1 Monocacy {Station on Reading}
+. . . . . . . . . . f146p f202p f211p . . . . | 46.7 Monocacy {Station on Penna.}
+610 . 820 820 945 947 . . 1201p . . . . 248p . 534p . | 49.5 Birdsboro {+} {Station on Reading}
+. . . . . . . . . . 151p 207p 216p . . . . | 49.0 Birdsboro {+} {Station on Penna.}
+616 . - - - - . . - . . . . - . - . | 52.3 Lorane {Station on Reading}
+f620 . - - - - . . - . . . . - . - . | 54.4 Neversink {Station on Reading}
+629 750 834 834 1000 1000 . 1112 1215p 100p . . . 302p . 549p . | 58.1 Franklin Street (Reading) {Station on Reading}
+632 . 837 837 1003 1003 . AM 1218p . . . . 305p 440p 552p . | 58.8 ar Read-ing (Depot) {+ rail-auto} {Station on Reading}
+. . . . . . . . . . 207p 223p 232p . . . . | 58.4 ar Read-ing (Front & Penn Sts.) {+} {Station on Penna.}
+---
+655 . 847 842 . 1008 . . 1230p . PM PM PM 313p . 610p . | 58.8 lv Reading (Depot) {+ rail-auto} {Station on Reading}
+- 811 - - :1026 - . . - 121p . . . - 501p - . | 63.2 Tuckerton {Station on Reading}
+f706 . - - . - . . - . . . . - . - . | 64.9 Rickenbach {Station on Reading}
+710 820 - 853 :1035 - . . 1241p 130p . . . 324p 510p 621p . | 66.3 Leesport {+} {Station on Reading}
+- . - - . - . . - . . . . - . 625p . | 67.4 Dauberville {Station on Reading}
+716 825 - - :1040 - . . - 135p . . . - 515p 628p . | 68.6 Mohrsville {Station on Reading}
+721 830 - - :1045 - . . - 140p . . . - 520p 632p . | 70.2 Shoemakersville {+} {Station on Reading}
+726 . - - . - . . - . . . . - . 637p . | 72.8 Berne {Station on Reading}
+735 840 910 905 :1055 1030 . . 1254p 150p . . . 337p 530p 642p . | 75.3 Hamburg {+} {Station on Reading}
+742 AM 921 910 :1103 a1040 . . 100p 158p . . . 343p 538p Ψ704p . | 78.3 Port Clinton {+} {Station on Reading}
+- . - - . - . . - . . . . - . - . | 80.9 Stony Creek {Station on Reading}
+751 . 931 920 . df1050 . . 110p . . . . 351p . 712p . | 83.5 Auburn {+} {Station on Reading}
+757 . - - □1117 - . . e114p □212p . . . 357p □552p - . | 86.4 Landingville {Station on Reading}
+806 . 941 930 :1125 d1100 . . 120p 220p . . . 404p 600p 721p . | 89.1 Schuylkill Haven {+} {Station on Reading}
+809 . - - :1127 - . . - 222p . . . - 602p - . | 90.0 Cressona {Station on Reading}
+816 . 951 940 :1135 d1110 . . 130p 230p . . . *413p 610p 731p . | 93.6 Pottsville {+} {Station on Reading}
+AM . AM AM AM AM . . PM PM . . . PM PM PM . | ^ ARRIVE

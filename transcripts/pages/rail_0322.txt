@@ -1,0 +1,215 @@
+format: 2
+page: rail_0322
+printed: 312
+kind: timetable, equipment
+company: Pennsylvania Railroad
+text: Serving the Nation
+text: Delmarva Division. Eastern Region.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+§ = Sunday only
+b = Baltimore and Washington passengers change at Wilmington
+e = passengers change at Pennsylvania Station (30th Street)—no checked baggage New York and Philadelphia
+f = stops only on signal or notice to agent or conductor to receive or discharge passengers
+k = Saturday only
+o = passengers change trains
+y = stops only on notice to conductor to discharge passengers from Wilmington and beyond and to receive passengers for Cape Charles and beyond
+z = Monday only.
+◈ = Buses arrive and depart from Norfolk Southern Bus Corp., Central Bus Terminal, Plume and Granby Streets, Norfolk.
+● = Sleeping cars may be occupied until 8 00 a.m. at Cape Charles. Passengers may take steamers and bus of Virginia Ferry Corporation (see schedules Table 79.) Tickets good in sleeping cars will be honored via this route on application to Ticket Agent at Cape Charles. (For combination Coach-Pullman tickets, a slight additional charge will be made.)
+Ψ = Stops only on notice to conductor to discharge passengers from Wilmington and beyond.
+√ = No checked baggage Washington to Wilmington.
+■ = Taxi service available between Harrington and Milford.
+♮ = Hudson & Manhattan R.R. Station.
+□ = No checked baggage between New York and Wilmington.
+# = Sleeping car open 10 30 p.m.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 78] Delmarva Division—Southbound
+at: 0.11 0.16 0.62 0.83
+date: 1948-03-15
+clock: Eastern Standard
+reads: down
+cols: | 451 461 455 111-455 463 459 469
+name 455 = Del-Mar-Va Express.
+name 459 = The Furlough.
+note 459 = No checked baggage. Connects at Cape Charles with Virginia Ferry Corp. Steamer. See Table 79.
+name 469 = The Cavalier.
+| ^ New York— {rail-auto} [LEAVE | □AM §AM . □AM †PM PM PM
+| 0 Penna. Station {+} | †320 e525 . *830 e200p e§800p *900p
+| Hud. Term. (H. & M. R.R.) {+} | 300 e500 . 818 e150p e750p 850p
+| Jersey City (Exch. Pl.) {♮ +} | 303 e503 . 821 e153p e753p 853p
+| 10.0 Newark {+ rail-auto} lve. | 336 e540 . 845 e215p e818p 915p
+| 15.5 Elizabeth {+} lve. | - e548 . - - - -
+| 32.7 New Brunswick {+} lve. | - e611 . - - - -
+| 58.1 Trenton {+ rail-auto} lve. | 425 e637 . 930 e300p e911p 1005p
+| Philadelphia {rail-auto} | . . . . . . .
+| 85.9 North Phila. {+} lve. | 459 - . 1000 - - 1035p
+| Penna. Sta. (30th St.) arr. | - e719 . 1011 e338p e950p 1045p
+| 118.1 Wilmington arr. | o547 . . . . . .
+---
+| ^ Philadelphia— {rail-auto} | AM AM AM . PM . .
+| 0 Broad St. Sta. {+} lve. | †555 §735 *950 AM †350p PM PM
+| Penna. Sta. (30th St.) {+} | 602 740 957 *1011 355p §955p *1101p
+| 13.4 Chester {+ rail-auto} lve. | 631 - 1015 - 412p - -
+| 26.7 Wilmington arr. | 650 811 1031 1041 428p 1024p 1137p
+---
+| ^ [LEAVE | . . √AM . √PM √PM PM
+| 0 Washington {+ rail-auto} | . . *900 . †200p §800p *900p
+| 40.1 Baltimore (Pa. Sta.) {+ rail-auto} lve. | . . *942 . †242p §841p 943p
+| 108.5 Wilmington {+} arr. | . . o1045 . o343p o941p o1047p
+---
+| ^ [LEAVE | AM AM AM . PM PM PM
+| 0 Wilmington {+ ♁} | †710 §815 *1050 . †438p §1030p *1151p
+| 6.3 New Castle {+ ♁} | 723 825 - . 449p - -
+| 11.7 Bear {♁} | 731 - - . - - -
+| 16.4 Kirkwood {+ ♁} | 738 - - . f504p - -
+| 20.6 Mt. Pleasant {♁} | 746 - - . - - -
+| 24.8 Middletown {+ ♁} | 755 f854 1128 . 516p 1113p 1229
+| 29.0 Townsend {+ ♁} | 805 904 - . 524p - -
+| 36.8 Clayton (Smyrna) {+ ♁} | 820 919 1147 . 536p - 1249
+| 42.4 Cheswold {♁} | 828 f925 - . f543p - -
+| 47.6 Dover {+ ♁} | 839 934 1203p . 553p - 107
+| 50.7 Wyoming {+ ♁} | 844 f938 - . 559p - -
+| 54.1 Woodside {♁} | 851 - - . f603p - -
+| 56.1 Viola {♁} | 855 f945 - . - - -
+| 58.3 Felton {+ ♁} | 859 f949 - . 610p - -
+| 64.4 Harrington (■Milford) {+ ♁} | 917 958 1226p . 623p - 135
+| 68.1 Farmington {♁} | 922 - - . - - -
+| 72.4 Greenwood {+ ♁} | 930 f1007 - . 632p - -
+| 77.0 Bridgeville {+ ♁} | 938 f1013 1242p . 641p - 153
+| 79.9 Cannon {♁} | f943 - - . - - -
+| 84.2 Seaford {+ ♁} | 1015 1025 1253p . 653p 1226 211
+| 90.4 Laurel {+ ♁} | 1025 1034 103p . 703p - 221
+| 97.3 Delmar {♁} arr. | 1038 1045 113p . 713p 1242 231
+| 97.3 Delmar {+} lve. | 1045 AM 120p . 713p 1249 238
+| 103.2 Salisbury {+ ♁} | 1111 . 133p . 725p 100 302
+| 107.0 Fruitland {+ ♁} | 1118 . - . PM - -
+| 110.2 Eden {♁} | 1124 . - . . - -
+| 116.3 Princess Anne {+ ♁} | 1134 . 150p . . - 326
+| 124.6 Costen {♁} | f1145 . - . . - -
+| 128.2 Pocomoke {+ ♁} | 1155 . 207p . . - 348
+| 132.1 Beaver Dam {+ ♁} | f1200 . - . . - -
+| 134.6 New Church {+ ♁} | 1205p . - . . - -
+| 137.6 Lecato {+ ♁} | 1218p . 219p . . Ψ137 406
+| 138.7 Oak Hall {+ ♁} | 1222p . - . . - -
+| 140.0 Makemie Park {+ ♁} | 1227p . - . . - -
+| 142.3 Hallwood {+ ♁} | 1231p . - . . - 416
+| 144.0 Mears {+ ♁} | 1235p . - . . - -
+| 146.1 Bloxom {+ ♁} | 1240p . - . . - y422
+| 147.8 Hopeton {+ ♁} | 1243p . - . . - -
+| 149.7 Parksley {+ ♁} | 1251p . 234p . . - 429
+| 152.9 Green Bush {+ ♁} | 1257p . - . . - -
+| 155.3 Tasley {+ ♁} | 107p . 246p . . 200 443
+| 157.0 Onley {+ ♁} | 112p . Ψ249p . . - -
+| 160.0 Melfa {+ ♁} | 117p . - . . - -
+| 162.5 Keller {+ ♁} | 122p . 258p . . - 456
+| 165.0 Painter {+ ♁} | 128p . - . . - -
+| 167.9 Belle Haven {♁} | f133p . - . . - -
+| 169.3 Exmore {+ ♁} | 140p . 309p . . - 508
+| 173.6 Nassawadox {+ ♁} | 148p . - . . - -
+| 174.9 Wierwood {+ ♁} | 152p . - . . - -
+| 176.4 Birdsnest {+ ♁} | 157p . - . . - -
+| 179.2 Machipongo {+ ♁} | 203p . - . . - -
+| 183.3 Eastville {+ ♁} | 212p . Ψ327p . . - 527
+| 186.2 Cobbs {+ ♁} | 218p . - . . - -
+| 187.7 Cheriton {+ ♁} | 222p . - . . - -
+| 192.3 Cape Charles {+ ♁} arr. | 235p . 345p . . 245 550
+| 192.3 Cape Charles (Ferry) lve. | 405p . 405p . . AM ●650
+| 216.3 Old Point Comfort (Ferry) {+} | 605p . 605p . . . ●850
+| 228.3 Norfolk (Ferry) {+} | 700p . 700p . . . ●940
+| ^ ARRIVE | PM . PM . . . AM
+
+[equipment] CAR SERVICE. (Coaches on All Trains.)
+No. 111-455 (See No. 455).
+No. 455—Del-Mar-Va Express | Parlor Car | New York to Cape Charles (Sleeper as Parlor) (from No. 111 at Wilmington)
+No. 455—Del-Mar-Va Express | Cafe Coach | New York to Delmar (from No. 111 at Wilmington)
+No. 469—The Cavalier | Sleeping Cars | New York to Cape Charles (12 S., D.R.) (3 Cars) and (12 S., C., D.R.) (may be occupied until 8 00 a.m.)
+[note] Meals are served on steamers between Cape Charles and Norfolk.
+[note] Printed sideways in the empty columns: Rail-Auto Service available at this point.
+
+[table 78 through car] Through Daily Sleeping Car Between New York and Norfolk, via Richmond
+at: 0.64 0.21 0.95 0.38
+date: 1948-03-15
+clock: Eastern Standard
+cols: 101 | 108
+note 101 = No. 101 (Penna. R.R.), No. 89 (R. F. & P.), No. 29 (A. C. L.), No. 22 (N. & W.). Sleeping car.
+note 108 = No. 108 (Penna. R.R.), No. 76 (R. F. & P.), No. 20 (A. C. L.), No. 21 (N. & W.). Sleeping car.
+days: Daily | Daily
+#1230 | lv New York (Pa. Sta.) ar | 625
+515 | ar Washington lv | 210
+535 | lv Washington ar | 135
+815 | ar Richmond lv | 1040p
+830 | lv Richmond ar | 1005p
+1055 | ar Norfolk lv | 740p
+
+[table 80] Crisfield Branch
+at: 0.64 0.39 0.94 0.47
+date: 1948-03-15
+clock: Eastern Standard
+cols: 499 | 498
+AM | ^ LEAVE] [ARRIVE | PM
+†1144 | 0 Princess Anne {+ ♁} | 610p
+1215p | 5.5 Westover {+ ♁} | 535p
+1230p | 9.2 Kingston {+ ♁} | 520p
+1255p | 12.7 Marion {+ ♁} | 507p
+130p | 18.6 Pine Street | 435p
+200p | 19.2 Crisfield {+ ♁} | †430p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 81] Delaware, Maryland and Virginia Branch
+at: 0.64 0.47 0.94 0.72
+date: 1948-03-15
+clock: Eastern Standard
+cols: 487 | 486
+□AM | ^ New York {+} | PM
+†320 | lv Pennsylvania Sta. ar | 910p
+300 | Hudson Term. (H. & M. R.R.) | 921p
+AM | ^ lv Philadelphia ar | PM
+†555 | Broad St. Station {+} | 715p
+602 | Penna. Sta. (30th St.) {+} | 707p
+710 | lv Wilmington {+} ar | b630p
+†935 | 0 lv Harrington {+ ♁} ar | o445p
+945 | 4.3 Houston {+ ♁} | 426p
+957 | 8.3 Milford {+ ♁} | 415p
+1005 | 11.3 Lincoln City {♁} | 403p
+1013 | 15.7 Ellendale {+ ♁} | 355p
+1034 | 23.9 Georgetown {+ ♁} | 340p
+1045 | 28.4 Stockley {+ ♁} | f324p
+1100 | 32.9 Millsboro {+ ♁} | 315p
+1111 | 36.6 Dagsboro {+ ♁} | 306p
+1119 | 38.8 Frankford {+ ♁} | 301p
+1135 | 43.0 Selbyville {+ ♁} | 252p
+1141 | 45.0 Bishop {+ ♁} | f239p
+1146 | 47.0 Showell {♁} | f234p
+1206p | 52.0 Berlin {+ ♁} | 226p
+1219p | 58.5 Queponco {+ ♁} | 211p
+1232p | 65.7 Snow Hill {+ ♁} | 158p
+f1242p | 71.5 Girdletree {+ ♁} | f148p
+f1247p | 74.3 Hursley {♁} | f143p
+1258p | 78.2 Franklin City {+ ♁} | †135p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 79] Virginia Ferry Corporation. Cape Charles and Little Creek. (Bus Service between Little Creek and Norfolk.)
+at: 0.11 0.83 0.95 0.93
+date: 1948-03-15
+clock: Eastern Standard
+cols: - - - - - - - - - - - - - - | - - - - - - - - - - - - -
+PM PM PM PM PM PM PM PM AM AM AM AM AM AM | ^ LEAVE] [ARRIVE | AM AM AM AM PM PM PM PM PM PM PM PM AM
+*1145p *1015p *845p *715p *545p *415p *245p *115p *1145 *1015 *845 *715 *545 *300 | Cape Charles | 645 815 945 1115 1245p 215p 345p 515p 645p 815p 945p 1115p 1245
+130 1200p 1030p 900p 730p 600p 430p 300p 130p 1200 1030 900 730 *445 | ar Little Creek lv | *500 630 800 930 1100 1230p 200p 330p 500p 630p 800p 930p 1100p
+AM 1235 1105p 935p 805p 635p 505p 335p 205p 1235p 1105 935 805 z520 | Norfolk (Bus) {◈} | AM *555 *700 *830 *1000 *1130 *100p *255p *400p *530p *700p *830p *1000p
+. AM PM PM PM PM PM PM PM PM AM AM AM AM | ^ ARRIVE] [LEAVE | . AM AM AM AM AM PM PM PM PM PM PM PM
+[note] Table 79: the Cape Charles—Little Creek runs are by ferry; Little Creek—Norfolk by bus.
+
+[note] Additional Ferry Service—Leaves Little Creek for Cape Charles *3 30 a.m.
+[table said] Additional Ferry Service
+from: note
+cols: -
+*330 | lv Little Creek
+kind #1 = Ferry

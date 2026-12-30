@@ -1,0 +1,151 @@
+format: 2
+page: rail_0387
+printed: 377
+kind: timetable
+company: Jersey Central Lines
+
+[signs]
+* = Daily
+† = Daily, except Sunday
+‡ = Daily, except Saturday
+§ = Sunday only
+a = Change at Elizabeth
+b = Change at Elizabethport; no connection on Sunday
+d = Change at Jersey City, this connecting train stops at all stations between Jersey City and West Side Ave.
+f = Stops on notice to agent or conductor
+h = No connection November 27, December 25, or January 1
+k = Saturday only
+p = Change at Elizabethport, except holidays; on holidays arrives 7 02 a.m.
+r = Change at Elizabethport
+u = Stops to take passengers for Philadelphia, Pa., High Bridge and east thereof
+v = Via Reading Transportation Co.
+x = Sunday arrives 12 12 p.m.
+z = Stops Saturday only; passengers will be transferred at Bethlehem between C. R.R. of Pa. station and Reading station without change.
+♮ = Daily, except Saturday and Sunday
+● = Change at Elizabethport; on Sunday arrives 12 36 p.m.
+■ = Connections can be made with local trains for this station.
+# = Stops only to discharge passengers.
+‖ = Meals
+
+[note] Holidays—Days celebrated as New Year's Day, Washington's Birthday, Memorial, Independence, Labor, Election, Thanksgiving and Christmas Days are considered holidays.
+
+[table 1] Scranton, Wilkes-Barre, Mauch Chunk, Allentown, Bethlehem, Philadelphia, Easton and New York
+at: 0.11 0.16 0.81 0.745
+date: 1948-03-01
+clock: Eastern Standard
+text: For equipment, see page 375.
+reads: down
+cols: | 200-404 202 202-7700 202-450 202-416 256 306 204 104 316 316-192 106 258 194 276-472 278 144-2194
+note 200-404 = Passengers to stations east of Raritan change at Raritan. Will not run holidays.
+note 202 = Will not run holidays.
+note 202-7700 = Passengers to stations east of Somerville change at Somerville. Will not run holidays.
+note 202-450 = Passengers to stations east of Somerville change at Somerville.
+note 202-416 = Passengers to stations east of Somerville change at Somerville. Will not run holidays.
+note 256 = Holidays only.
+name 204 = Hunterdon Hills Express
+note 204 = Will not run holidays.
+note 258 = Holidays only.
+note 276-472 = Passengers for stations east of Raritan change at Raritan.
+note 306 = Below a heavy rule under its Philadelphia arrival the column goes on as No. 250.
+| ^ [LEAVE | . . . . . . AM . . AM AM . . . . . .
+<< C. R.R. of Pa.
+| 0 Scranton | . . . . . . *135 . . *720 *720 . . . . . .
+| 10.1 Pittston | . . . . . . - . . - - . . . . . .
+| 18.5 Wilkes-Barre | . . . . . . 254 . . 800 800 . . . . . .
+| 21.8 Ashley | . . . . . . - . . 808 808 . . . . . .
+| 35.7 Penobscot | . . . . . . - . . - - . . . . . .
+| 48.7 White Haven | . . . . . . - . AM 850 850 PM . . . . PM
+| 73.2 Mauch Chunk | . . . . . . 440 . †705 927 927 †1235p . . . . §605p
+| 76.3 Lehighton | . . . . . . - . 711 932 932 1242p . . . . 610p
+| 77.1 Weissport | . . . . . . - . 714 - - 1245p . . . . -
+| 79.0 Parryville | . . . . . . - . 718 - - 1249p . . . . -
+| 80.0 Bowmanstown | . . . . . . - . 721 - - 1252p . . . . 616p
+| 82.9 Palmerton | . . . . . . - . 731 942 942 1259p . . . . 622p
+| 83.5 Lehigh Gap | . . . . . . - . - - - f101p . . . . -
+| 86.4 Walnutport (Slatington) | . . . . . . - . 738 - - 106p . . . . 629p
+| 88.6 Lockport | . . . . . . - . - - - f109p . . . . -
+| 91.2 Treichler | . . . . . . - . 746 - - 113p . . . . 638p
+| 95.5 Siegfried | . . . . . . - . 754 - - 121p . . . . -
+| 96.5 Northampton | . . . . . . - . 758 u1002 u1002 126p . . . . 648p
+| 98.6 Catasauqua | . . . . . . - . 806 - - 132p . . . . -
+| 102.5 Allentown arr. | . . . . . . 521 . 815 1013 1013 †140p . PM . . 658p
+>>
+---
+| Harrisburg (Read. Sys.) lve. | . . . . . . . . h425 . *805 . . †450p . . §450p
+| Reading (Read. Sys.) {ditto} lve. | . . . . . . . . h656 . 931 . . 612p . . 612p
+---
+| 102.5 Allentown (C. of Pa.) lve. | . . . . . . 538 . 830 1013 1024 †150p . 715p . . 713p
+| Bethlehem (Reading Sta.) arr. | . . . . . . 551 . . 1028 . . . . . . .
+| 107.5 Bethlehem (C. of Pa.) lve. | . . . . . . . . 844 . 1040 †204p . 733p . . 729p
+---
+| Philadelphia (Read. Sys.) Read. Term. arr. | . . . . . . 745 . . x1217p . z436p . . . . .
+| ^ | . . . . . . AM . . PM . PM . . . . .
+---
+| 110.4 Freemansburg (C. R.R. of Pa.) | . . . . . . . . - . - 209p . - . . -
+| 119.0 Easton (C. R.R. of Pa.) | . . . . . . . . 909 . 1059 229p . 755p . . 748p
+---
+<< C. R.R. of N.J.
+| 119.7 Phillipsburg | . . . . . . . . 912 . 1102 232p . 758p . . 751p
+| 127.1 Bloomsbury | . . . . . . [250] . 923 . - 242p . - . . -
+| 131.8 Ludlow-Asbury | AM AM AM AM AM AM AM AM 930 . - 249p PM - AM PM -
+| 135.2 Hampton | †455 †635 †635 k635 ♮635 649 k702 ♮714 936 . - 254p 749p - §750 §715p -
+| 136.7 Glen Gardner | 459 639 639 639 639 652 706 718 939 . - 257p 753p - 753 718p -
+| 139.6 High Bridge | 505 646 646 646 646 657 712 724 946 . 1128 303p 758p 824p 759 724p 816p
+| 141.4 Annandale | 509 650 650 650 650 701 717 729 950 . - 307p 803p - 803 727p -
+| 143.8 Lebanon | 514 655 655 655 655 705 722 734 955 . - 312p 808p - 807 731p -
+| 147.6 White House | 521 701 701 701 701 711 729 741 1001 . - 318p 815p - 813 737p -
+| 152.5 North Branch | 530 709 709 709 709 720 737 749 1009 . - 326p 823p - 821 745p -
+| 156.0 Raritan | 554 716 716 716 716 726 743 756 1016 . - 331p 829p - 830 751p -
+| 157.2 Somerville | 557 720 729 725 734 730 746 759 1019 . 1148 334p 832p 845p 834 754p 837p
+| 161.6 Bound Brook | 606 729 740 733 742 739 756 809 1027 . 1155 ■- 839p 852p 844 803p 844p
+| 165.9 Dunellen | 613 - 748 739 - 747 803 815 1033 . - ■- - - 851 810p -
+| 168.7 Plainfield-North Plainfield | 621 742 800 749 756 757 812 822 1039 . 1204p 349p 848p 902p 901 815p 854p
+| 171.2 Fanwood-Scotch Plains | 627 - 807 755 - 803 819 - - . - - - - 907 - -
+| 173.3 Westfield | 632 - 812 801 - 808 824 - 1048 . - ■- - - 912 822p -
+| 175.6 Cranford | 639 - 817 - - ■- 830 - 1053 . - ■- - - 920 827p -
+| 177.8 Roselle-Roselle Park | 646 - 821 - - ■- - - 1058 . - ■- - - 925 - -
+| 180.3 Elizabeth | 653 - 826 812 815 ■- 838 - 1105 . 1217p 404p 904p 917p 933 834p 909p
+| 182.2 Elizabethport arr. | 657 - - ■- ■- 820 - - 1109 . *1221p 408p 908p 921p 937 838p 913p
+---
+| Newark (Broad Street) arr | r721 . 843 a843 a843 r841 a922 . . . b1250p r449p . . r1008 . r934p
+| ^ | AM . AM AM AM AM AM . . . PM PM . . AM . PM
+---
+| Jackson Ave. (Jersey City) | d725 . . d850 d850 d850 . . d1145 . d1253p d445p . d1005p . . .
+---
+| 185.2 West 8th Street (Bayonne) | p706 - . ■- ■- ■- - - 1116 . ●100p r448p r941p r941p 943 845p r947p
+| 191.8 Jersey City (Terminal) arr. | 712 817 . 829 833 835 857 852 1131 . *1235p 423p 925p 936p 953 856p 928p
+>>
+---
+| 192.8 Liberty-Cortlandt St. arr. | 725 829 . 841 847 847 910 904 1143 . *1247p 435p 937p 950p 1007 908p 940p
+| New York | AM AM . AM AM AM AM AM AM . PM PM PM PM AM PM PM
+
+[table 1a] Harrisburg-Lebanon-Reading-Allentown-Elizabeth-Newark-New York
+at: 0.11 0.745 0.45 0.955
+date: 1948-01-03
+clock: Eastern
+text: Motor Coach Schedules
+reads: down
+cols: | Bus Bus Bus
+kind #1,#2,#3 = Bus
+| ^ [LEAVE | *AM *PM *PM
+| Harrisburg (Reading Station) | v857 v1247p v412p
+| Hershey (Hershey Inn) | v924 v114p v439p
+| Lebanon (Reading Station) | v950 v140p v505p
+| Wernersville (Penn Werner Hotel) | v1031 v226p v546p
+| Reading (Franklin St. Sta.) arr. | v1100 v250p v610p
+| Reading (Franklin St. Sta.) lve. | v1105 v303p v625p
+| Kutztown (Keystone Hotel) | v1139 v337p v659p
+| Allentown (Allentown Bus Term.) ar. | v1215p v413p v735p
+| Allentown (Allentown Bus Term.) lv. | 1220p 425p 750p
+| Allentown (Jersey Central Station) | 1225p 430p 755p
+| Bethlehem (American Hotel) | 1235p 440p 805p
+| Easton (Terminal Hotel Co.) | 100p 505p 830p
+| Phillipsburg (Post Office) | f- f- f-
+| White House (White House Restaurant) | 148p 553p 918p
+| Somerville (Somerset Hotel) | 210p 615p 940p
+| Elizabeth (289 North Broad Street) | . . .
+| Newark (Public Service Term.) arr. | #258p #703p #1028p
+| New York (Penn. Greyhound Term.) arr. | 330p 735p 1100p
+| New York (Capitol Greyhound Terminal) | 345p 750p 1115p
+| ^ [ARRIVE | PM AM PM
+[note] MISPRINT? In table 1a the second bus is marked AM at [ARRIVE, though its times there are printed bold (PM) and it leaves marked PM.

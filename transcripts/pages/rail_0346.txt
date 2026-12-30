@@ -1,0 +1,134 @@
+format: 2
+page: rail_0346
+printed: 336
+kind: timetable
+company: Pennsylvania Railroad
+text: Serving the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Stops only on signal to receive passengers.
+b = Stops only on notice to conductor to discharge passengers.
+d = Stops only to discharge passengers.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+k = Saturday only.
+n = Stops daily, except Sunday.
+s = Stops Sunday only.
+v = Stops on New Year's, Memorial, Independence, Labor, Thanksgiving and Christmas Days only.
+■ = Daily, except Saturday and Sunday.
+● = No checked baggage handled on this train.
+▲ = Will not run on New Year's, Memorial, Independence, Labor, Thanksgiving and Christmas Days or on Monday following, when any of these holidays falls on Sunday.
+♯ = Regular stop to discharge passengers.
++ = Coupon stations.
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 176] Pittsburgh-Beaver Falls-Enon
+at: 0.11 0.16 0.82 0.42
+date: 1948-03-28
+clock: Eastern
+reads: down
+text: For additional trains, see Tables 170, 178, 179 and 181.
+cols: | 421 415 53 309 447 423 319 425 427 429 405 497 431 329 105
+| ^ (Eastern time.) [LVE. | ▲ AM AM AM ●PM ▲ PM ▲● ▲ ▲● PM ▲● ▲● PM PM
+| 0 Pittsburgh {+} | †610 *735 *840 *850 k1230p †110p *300p †400p ■510p †520p †535p ■550p †610p *840p *1110p
+| 1.0 Federal Street {+} | 614 739 - 854 1234p 114p 304p 404p 514p 524p 539p 554p 614p 844p -
+| 3.4 Woods Run | 619 - - - - 119p - 409p - 529p - 559p - - -
+| 5.1 Bellevue | 622 - - - 1241p 122p - 412p - 533p - 603p - - -
+| 5.5 West Bellevue | - - - - f1242p b124p - 414p - 535p - 604p - - -
+| 6.0 Avalon | 625 - - - 1244p 126p - 416p - 537p 548p 606p 622p - -
+| 6.5 Ben Avon | - - - - 1246p b127p - 418p - 539p - 608p - - -
+| 7.0 Emsworth | 628 - - - 1248p 129p - 420p 524p 541p 551p 610p 625p - -
+| 7.7 Clifton {+} | - - - - 1250p b130p - 422p - 543p - 612p - - -
+| 8.4 Dixmont | 631 - - - - f132p - - - - - f614p - - -
+| 9.4 Glenfield | 633 - - - 1252p 135p - 425p - 546p - 615p - - -
+| 11.0 Haysville | - - - - f1254p 138p - 428p - 549p - 617p - - -
+| 11.9 Glen Osborne | - - - - 1256p b140p - 430p 530p - 559p 619p 630p - -
+| 12.5 Sewickley {+} | 639 755 859 910 1258p 146p 318p 432p 533p 552p 603p 621p 632p 859p 1129p
+| 13.4 Edgeworth | - - - - 100p b148p - 434p 535p - 605p 623p 634p - -
+| 14.1 Shields | - - - - f102p b150p - 436p 537p - 607p f624p f635p - -
+| 14.9 Leetsdale | 645 - - - 104p 153p - 439p 540p 558p 609p 626p - - -
+| 16.5 Ambridge {+} | 650 803 - 917 108p 158p - 442p 543p 601p 612p 629p 640p - -
+| 18.0 Economy | f655 - - - f112p 201p - f445p - - 616p f632p - - -
+| 20.6 Baden | 659 n809 - - 116p 205p - 449p 549p 607p 620p 635p 644p - -
+| 23.9 Freedom | 710 - - - 121p 212p - 457p 554p 613p 627p PM 650p - -
+| 25.8 Rochester {+} | 725 820 915 929 125p 222p 333p 501p 558p 617p 632p . 654p 914p 1145p
+| 29.0 New Brighton {+} | f730 825 - - 130p 227p - 506p 602p 621p 636p . 659p - -
+| 30.3 Beaver Falls {+} | 738 830 924 937 135p 235p 339p 512p 606p 625p 641p . 703p 921p 1151p
+| 32.8 Morado | AM AM AM AM PM PM PM f515p PM PM - . PM PM PM
+| 34.8 Homewood Junc. | . . . . . . . PM . . f653p . . . .
+| 40.2 New Galilee | . . . . . . . . . . PM . . . .
+| 45.2 Enon | . . . . . . . . . . . . . . .
+| ^ [ARRIVE | . . . . . . . . . . . . . . .
+
+[table 176] Enon-Beaver Falls-Pittsburgh
+at: 0.11 0.42 0.82 0.69
+date: 1948-03-28
+clock: Eastern
+reads: down
+cols: | 420 106 422 424 426 446 496 404 428 144 308 430 318 414 22 10
+| ^ (Eastern time.) [LEAVE | . . . . . . . . . . . . . . . .
+| Enon | . . . . . . . . . . . . . . . .
+| New Galilee | . . . . . . . †AM . . . . . . . .
+| Homewood Junc. | ▲● . ▲● ▲● ▲● ● . f746 ▲● . . ▲● . . . .
+| Morado | AM AM AM AM AM AM . - AM AM PM PM PM . PM .
+| Beaver Falls | †620 *645 †648 †724 ■730 k730 . 754 †835 §1153 *1256p †358p *452p . *850p .
+| New Brighton | 623 - 651 727 733 733 . 757 838 - 100p 401p - PM - PM
+| Rochester | 628 653 656 731 738 738 ▲● 803 843 1205p 106p 407p 500p *813p 859p *1101p
+| Freedom | 632 - 700 - 741 741 AM 807 846 - - 410p - - - -
+| Baden | 638 - 709 - 746 748 ■754 - 851 - - 418p - - - -
+| Economy | 642 - 713 - - 750 758 - - - - 422p - - - -
+| Ambridge | 646 - 717 743 751 753 801 818 857 1219p - 425p f511p 826p - -
+| Leetsdale | 649 - 721 - 754 755 805 v820 900 - - 428p - - - -
+| Shields | - - f724 - 756 759 - 822 902 - - - - - - -
+| Edgeworth | 653 - 727 - 758 801 - 824 904 - - - - - - -
+| Sewickley | 655 - 730 749 800 803 810 827 906 1235p 121p 432p 518p 833p 914p -
+| Glen Osborne | 657 - 732 - 802 805 - 829 - - - - - - - -
+| Haysville | 659 - 734 - - 807 813 - 910 - - - - - - -
+| Glenfield | 702 - 737 - 806 810 816 v833 913 - - 436p - - - -
+| Dixmont | f704 - - - - - - - - - - - - - - -
+| Clifton | 706 - 741 757 - 813 819 - - - - 439p - - - -
+| Emsworth | 708 - 744 759 - 815 821 v836 917 - - - - - - -
+| Ben Avon | 710 - 747 - - 817 823 - - - - 441p - - - -
+| Avalon | 712 - 749 - 811 819 825 - 920 - - 443p - - - -
+| West Bellevue | 714 - 751 - 813 821 - - - - - - - - - -
+| Bellevue | 716 - 753 - 815 823 827 - - - - 446p - - - -
+| Woods Run | 719 - 757 - - 826 830 - - - - 449p - - - -
+| Federal Street | ♯- - ♯- ♯- ♯- ♯- ♯- ♯- ♯- - ♯- ♯- ♯- ♯- - -
+| Pittsburgh | 730 735 808 814 827 837 840 850 935 100p 140p 500p 540p 855p 935p 1135p
+| ^ [ARRIVE | AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM
+
+[table 177] Pittsburgh and Washington, Pa.
+at: 0.11 0.69 0.95 0.95
+date: 1947-10-20
+clock: Eastern
+cols: 767 765 763 761 | 760 762 764
+▲ ▲● ▲ ●PM | ^ LVE.] (East. time.) [ARR. | ▲ ▲● ▲
+†552p ■525p ■410p k101p | 0 Pittsburgh {+} | 815 845 400p
+555p 528p 413p 104p | 0.6 Fourth Ave. {+} | ♯813 ♯843 ♯358p
+557p - 415p 106p | 1.3 Smithfield St. {+} | 809 - 354p
+605p - 422p 113p | 4.5 Corliss {+} | - - 348p
+608p - 425p 116p | 5.4 Ingram {+} | 759 - 345p
+610p 538p 428p 120p | 6.0 Crafton {+} | 756 - 343p
+612p - 431p 122p | 6.8 Idlewood | - - -
+615p - 434p 125p | 7.8 Rosslyn | - - f338p
+619p 545p 438p 130p | 8.5 Carnegie {+} | 750 825 335p
+f624p - 443p 135p | 10.2 Woodville | f741 - f329p
+626p - 445p 137p | 11.1 Bower Hill | 739 - f327p
+f627p - f447p - | 11.7 Kirwan | 737 - f325p
+630p 551p 451p 142p | 12.4 Bridgeville {+} | 735 818 324p
+637p - 458p 147p | 14.8 Mayview {+} | 728 - 316p
+f640p - 501p f149p | 16.0 Boyce | 724 - f312p
+643p - 504p 152p | 17.0 Hills {+} | 722 - 310p
+f648p - 511p f157p | 20.9 Morganza {+} | 715 - 304p
+650p - 513p f159p | 21.5 Richfol | f712 - f302p
+653p 609p 519p 203p | 22.6 Canonsburg {+} | 710 802 300p
+656p 612p 522p 206p | 23.8 Houston | 704 759 255p
+f702p - 529p f211p | 26.4 Meadow Lands | 658 - 251p
+f705p - f532p - | 28.3 Arden | - - f248p
+709p 623p 536p 217p | 30.2 Tylerdale | 650 - f245p
+712p 626p 541p 220p | 31.2 Chestnut Street {Washington} | 648 748 243p
+715p 630p 545p 225p | 31.9 Main Street {Washington} | †645 †745 ■240p
+PM PM PM PM | Washington {+} {ARRIVE] [LEAVE} | AM AM PM

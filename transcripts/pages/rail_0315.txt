@@ -1,0 +1,168 @@
+format: 2
+page: rail_0315
+printed: 305
+kind: timetable, equipment
+company: Pennsylvania Railroad
+text: Serving the Nation
+text: Eastern Region. Eastern Standard time.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+f = Stops only on signal or notice to agent or conductor to receive or discharge passengers.
+k = Saturday only.
+u = Hudson & Manhattan R.R. Station.
+y = Stops only on February 23.
+z = On Saturday leaves 5 minutes earlier.
+◈ (diamond with a dot) = Through train.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For service between PHILADELPHIA and ATLANTIC CITY, SEA ISLE CITY, OCEAN CITY, CAPE MAY, WILDWOOD and STONE HARBOR, also between PHILADELPHIA and MILLVILLE, BRIDGETON, SALEM and PENNSGROVE and intermediate points, see joint service operated by PENNSYLVANIA-READING SEASHORE LINES, pages 352 to 357.
+
+[table 47] New York and Atlantic City - Through Trains
+at: 0.11 0.155 0.68 0.29
+text: For New York and Atlantic City trains via North Philadelphia, see Table 48.
+date: 1947-09-28
+clock: Eastern Standard
+cols: 1077 1075 1073 | 1070 1072 1078 1080
+note 1072 = Will not run February 23.
+note 1078 = Also runs February 23.
+note 1080 = Also runs February 23. No checked baggage.
+PM PM AM | ^ LVE.] New York {rail-auto} [ARR. | AM PM PM PM
+†310p k105p *1015 | Pennsylvania Station {New York} | 1155 555p 755p 1010p
+250p 1250p 1000 | Hudson Terminal (H.& M.) | 1201p 601p 801p 1021p
+253p 1253p 1003 | Jersey City (Ex. Place) (u) | 1158 558p 758p 1018p
+324p 119p 1030 | Newark {rail-auto} | 1141 541p 741p 1001p
+- - 1038 | Elizabeth | 1129 531p - -
+418p 214p 1123 | Trenton {rail-auto} | 1041 440p 650p 900p
+604p 354p 105p | Atlantic City {rail-auto} | †900 †300p §510p §720p
+PM PM PM | ^ ARRIVE] [LEAVE | AM PM PM PM
+[note] Buffet Parlor Cars on Trains Nos. 1070, 1072, 1073, 1077 and 1078.
+[note] Parlor Cars on trains Nos. 1075 and 1080.
+
+[table 48] New York and Atlantic City - Connecting Trains, via North Philadelphia. Week-days, except February 23 (except as noted)
+at: 0.11 0.35 0.64 0.50
+text: For New York and Atlantic City Through Trains, see Table 47.
+date: 1947-09-28
+clock: Eastern Standard
+cols: 203-1005 207-1007 1073 75-1013 213-1017 1075 219-1021 1077 221-1025 227-1029 231-1033
+note 1073,1075,1077 = ◈
+note 75-1013 = Saturday only.
+note 1075 = Saturday only.
+note 231-1033 = Connection will be held at North Phila. 5 minutes if necessary.
+AM AM AM AM Noon PM PM PM PM PM PM | ^ New York— {rail-auto} [LEAVE
+700 900 1015 1100 1200p 105p 300p 310p 400p 700p 1000p | Pennsylvania Station {New York}
+650 848 1000 1050 1150 1250p 250p 250p z345p 645p 950p | Hudson Term. (H. & M.)
+653 851 1003 1053 1153 1253p 253p 253p z348p 648p 953p | Jersey City (Ex. Place) (u)
+714 915 1030 1115 1215p 119p 315p 324p 414p 715p 1015p | Newark {rail-auto}
+- - 1038 - - - - - - - - | Elizabeth
+801 1000 1123 1203p 101p 214p 358p 418p 500p 805p 1102p | Trenton {rail-auto}
+828 1029 . 1232p 128p . 426p . 528p 834p 1132p | arr North Philadelphia
+840 1047 . 1244p 147p . 439p . 538p 851p 1214 | lv North Philadelphia
+902 - 1212p 105p 208p - 501p 512p 559p 912p 1236 | arr Haddonfield
+953 1150 1255p - 303p 344p 544p 554p 643p 1003p 125 | arr Absecon-Pleasantville
+1003 1200 105p 157p 313p 354p 554p 604p 653p 1013p 135 | Atlantic City {rail-auto}
+AM Noon PM PM PM PM PM PM PM PM AM | ^ [ARRIVE
+
+[table 48] New York and Atlantic City - Connecting Trains, via North Philadelphia. Sundays and February 23 (except as noted)
+at: 0.645 0.35 0.955 0.50
+date: 1947-09-28
+clock: Eastern Standard
+cols: 205-1003 207-1007 1073 75-1013 219-1021 1077 227-1029 231-1033
+note 1073,1077 = ◈
+note 1077 = Runs February 23 only.
+note 231-1033 = Connection will be held at North Phila. 5 minutes if necessary.
+AM AM AM AM PM PM PM PM | ^ New York— {rail-auto} [LEAVE
+800 900 1015 1100 300p 310p 700p 1000p | Pennsylvania Station {New York}
+745 848 1000 1050 250p 250p 650p 950p | Hudson Term. (H. & M.)
+748 851 1003 1053 253p 253p 653p 953p | Jersey City (Ex. Place) (u)
+814 915 1030 1115 315p 324p 715p 1015p | Newark {rail-auto}
+- - 1038 - - - - - | Elizabeth
+858 1000 1123 1203p 358p 418p 805p 1102p | Trenton {rail-auto}
+929 1029 . 1232p 426p . 834p 1132p | arr North Philadelphia
+944 1047 . 1244p 439p . 851p 1214 | lv North Philadelphia
+1004 - - 105p y501p 512p 912p 1236 | arr Haddonfield
+1047 1150 1255p - 544p 554p 1003p 125 | arr Absecon-Pleasantville
+1056 1200 105p 157p 554p 604p 1013p 135 | Atlantic City {rail-auto}
+AM Noon PM PM PM PM PM AM | ^ [ARRIVE
+
+[table 48] Atlantic City to New York, via North Philadelphia. Week-days, except February 23 (except as noted)
+at: 0.11 0.51 0.535 0.66
+date: 1947-09-28
+clock: Eastern Standard
+cols: 1004-206 1008-208 1070 1010-212 1016-218 1072 1018-224 1026-228 1032-150
+note 1070,1072 = ◈
+AM AM AM AM PM PM PM PM PM | ^ [LEAVE
+730 835 900 1030 140p 300p 435p 635p 1000p | Atlantic City
+740 845 910 1040 - 310p 445p 645p - | Absecon-Pleasantville
+825 933 952 1130 235p - 536p 728p 1056p | Haddonfield
+846 954 . 1150 254p . 558p 749p 1118p | arr North Philadelphia
+912 1012 . 1212p 312p . 616p 813p 1135p | lv North Philadelphia
+- 1038 1041 1238p 338p 440p 647p 840p 1202 | arr Trenton
+- - 1129 - - 531p - - - | arr Elizabeth
+1021 1121 1141 131p 421p 541p 741p 931p 100 | lv Newark
+1038 1138 1158 148p 440p 558p 758p 948p 117 | arr Jersey City (Ex.Place) (u)
+1041 1141 1201p 151p 443p 601p 801p 951p 120 | Hudson Term. (H. & M.)
+1035 1135 1155 139p 438p 555p 749p 945p 105 | Pennsylvania Station {New York}
+AM AM AM PM PM PM PM PM AM | ^ arr New York
+
+[table 48] Atlantic City to New York, via North Philadelphia. Sundays and February 23 (except as noted)
+at: 0.54 0.51 0.955 0.66
+date: 1947-09-28
+clock: Eastern Standard
+cols: 1004-206 1070 1014-210 1016-218 1018-224 1078 1026-228 1080 1030-294 1032-150
+note 1070,1078,1080 = ◈
+note 1004-206 = Runs February 23 only.
+note 1070 = Runs February 23 only.
+note 1014-210 = Sunday only.
+note 1080 = Runs Sunday and February 23 only. No checked baggage.
+AM AM AM PM PM PM PM PM PM PM | ^ [LEAVE
+730 900 930 140p 435p 510p 635p 720p 840p 1000p | Atlantic City
+740 910 940 - 445p 520p 645p 730p - - | Absecon-Pleasantville
+825 952 1028 235p 536p - 728p - - - | Haddonfield
+846 . 1047 254p 558p . 749p . 951p 1118p | arr North Philadelphia
+912 . 1112 312p 616p . 813p . 1013p 1135p | lv North Philadelphia
+- 1041 1138 338p 647p 650p 840p 900p 1040p 1202 | arr Trenton
+- 1129 - - - - - - - - | arr Elizabeth
+1021 1141 1221p 421p 741p 741p 931p 1001p 1131p 100 | lv Newark
+1038 1158 1238p 440p 758p 758p 948p 1018p 1148p 117 | arr Jersey City (Ex.Place) (u)
+1041 1201p 1241p 443p 801p 801p 951p 1021p 1151p 120 | Hudson Term. (H. & M.)
+1035 1155 1236p 438p 749p 755p 945p 1010p 1140p 105 | Pennsylvania Station {New York}
+AM AM PM PM PM PM PM PM PM AM | ^ arr New York
+
+[equipment] Parlor and Dining Cars - New York and Atlantic City. Coaches on all trains.
+No. 75-1013 | New York to North Philadelphia | Buffet Lounge Parlor Cars and Dining Car
+No. 203-1005 | New York to North Philadelphia | Buffet Lounge Parlor Car and Dining Car
+No. 203-1005 | North Philadelphia to Atlantic City | Parlor Car
+No. 205-1003 | New York to North Philadelphia | Buffet Lounge Parlor Car and Dining Car
+No. 205-1003 | North Philadelphia to Atlantic City | Parlor Car
+No. 207-1007 | New York to North Philadelphia | Buffet Lounge Parlor Car and Dining Car
+No. 207-1007 | North Philadelphia to Atlantic City | Parlor Car
+No. 213-1017 | New York to North Philadelphia | Buffet Lounge Parlor Car and Dining Car
+No. 219-1021 | New York to North Philadelphia | Buffet Lounge Parlor Cars and Dining Car
+No. 219-1021 | North Philadelphia to Atlantic City | Parlor Car
+No. 221-1025 | New York to North Philadelphia | Buffet Lounge Parlor Car and Dining Car
+No. 227-1029 | New York to North Philadelphia | Buffet Lounge Parlor Car and Dining Car
+No. 227-1029 | North Philadelphia to Atlantic City | Parlor Car
+No. 231-1033 | New York to North Philadelphia | Buffet Lounge Parlor Car
+No. 1073 | New York to Atlantic City | Buffet Parlor Car and Coach
+No. 1075 | New York to Atlantic City | Parlor Car and Coach
+No. 1077 | New York to Atlantic City | Buffet Parlor Car and Coach
+No. 1004-206 | North Philadelphia to New York | Buffet Lounge Parlor Car and Dining Car
+No. 1004-206 | Atlantic City to North Philadelphia | Parlor Car
+No. 1008-208 | North Philadelphia to New York | Buffet Lounge Parlor Cars and Dining Car
+No. 1010-212 | North Philadelphia to New York | Buffet Lounge Parlor Cars and Dining Car
+No. 1014-210 | North Philadelphia to New York | Buffet Lounge Parlor Car and Dining Car
+No. 1016-218 | North Philadelphia to New York | Buffet Lounge Parlor Car and Dining Car
+No. 1016-218 | Atlantic City to North Philadelphia | Parlor Car
+No. 1018-224 | North Philadelphia to New York | Buffet Lounge Parlor Car and Dining Car
+No. 1018-224 | Atlantic City to North Philadelphia | Parlor Car
+No. 1026-228 | North Philadelphia to New York | Buffet Lounge Parlor Car and Dining Car
+No. 1030-294 | North Philadelphia to New York | Buffet Lounge Parlor Car
+No. 1032-150 | North Philadelphia to New York | Buffet Parlor Car
+No. 1032-150 | Atlantic City to North Philadelphia | Parlor Car
+No. 1070 | Atlantic City to New York | Buffet Parlor Car and Coach
+No. 1072 | Atlantic City to New York | Buffet Parlor Car and Coach
+No. 1078 | Atlantic City to New York | Buffet Parlor Car and Coach
+No. 1080 | Atlantic City to New York | Parlor Car and Coach. No checked baggage.

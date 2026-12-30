@@ -1,0 +1,125 @@
+format: 2
+page: rail_0378
+printed: 368
+kind: timetable
+company: Reading Railway System
+
+[signs]
+* = Daily
+† = daily, except Sun.
+¶ = daily, except Mon.
+§ = Sun. only
+a = daily, except Sun. and holidays
+f = stops on signal or notice to conductor
+k = Sat. only
+s = stops Sun.
+t = stops Sat. only
+u = train No. 437 does not stop at Jenkintown; passengers from Jenkintown to stations beyond Glenside should take train leaving Jenkintown 5 05 p.m. and change at Glenside
+v = stops on notice to conductor to let off passengers
+w = train No. 481 does not stop at Jenkintown; passengers from Jenkintown to stations beyond Glenside should take train leaving Jenkintown 5 42 p.m. and change at Glenside
+x = stops Saturday only; change at North Broad Street
+z = change at Wayne Junction
+● = Change at North Broad Street
+■ = Daily, except Saturday, Sunday and holidays
+♯ = Change at North Broad St.; connecting train stops only on notice to conductor to let off passengers
++ = Coupon stations
+
+[note] EASTERN STANDARD TIME. Table 6, October, 1947.
+[note] Holidays: The term "holidays" refers to New Year's Day, Memorial, Independence, Labor, Thanksgiving and Christmas Days or days celebrated as such.
+[note] For other Sunday and holiday service, see following page.
+
+[table 6] Philadelphia, Lansdale and Doylestown
+at: 0.06 0.11 0.88 0.54
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | 487 357 403 469 407 409 471 413 415 417 419 1419 421 1319 423 473 427 429 475 433 435 373 1437 437 479 481 439 483 441 443 445 485 449 451
+= Week-day trains on this line will not run on holidays unless otherwise noted; Sunday trains will run on holidays unless otherwise noted.
+= (For Express trains between Philadelphia, Jenkintown and Lansdale, see Table 7.)
+kind 417 rows Lansdale to Doylestown = Bus
+kind 427 rows Lansdale to Doylestown = Bus
+kind 433 rows Lansdale to Doylestown = Bus
+kind 435 rows Lansdale to Doylestown = Bus
+kind 403 rows Lansdale to Doylestown = Bus
+| ^ Philadelphia | AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| 0 lv Reading Terminal {+} | *1215 a535 a648 a750 a853 a925 a950 a1025 a1050 a1125 a1150 k1205p ■1225p k1225p a1250p a125p a150p a225p a250p a325p a350p ■425p k450p ■452p ■510p a525p a555p a620p a640p a733p a825p a925p a1025p a1125p
+| 0.8 Spring Garden St. {+} | - - - - - - ●944 - ●1044 ●1122 ●1144 1207p ●1222p ●1222p x1244p ●117p x144p - ●242p - 352p ●422p 452p - ●510p 527p 557p ●615p - ●724p - ●917p - ●1117p
+| 1.8 Columbia Avenue | - 540 ●646 - 857 - 954 - 1054 x1124 1154 1210p - - 1254p ●124p 154p ●224p - - 354p - - - 515p 530p 600p ●618p 644p ●727p - ●924p ●1023p -
+| 2.9 North Broad Street {+} | 1220 543 653 755 859 930 956 1030 1056 1130 1156 1212p 1230p 1231p 1256p 130p 156p 230p 256p 330p 356p 431p 456p 457p 518p 533p 603p 626p 646p 738p 830p 930p 1030p 1130p
+| 4.0 Tioga {+} | - - 656 757 902 - 959 - 1059 - 1159 1215p - - 1259p - 159p - 259p - 359p - - z448p z513p z526p 606p z624p 649p - z822p - - 1132p
+| 5.1 Wayne Junc. {+} | 1225 549 659 801 905 935 1002 1035 1102 1135 1202p 1218p 1235p 1236p 102p 135p 202p 235p 302p 335p 403p 437p 501p 502p 522p 537p 608p 630p 652p 743p 835p 935p 1035p 1135p
+| 5.9 Logan {+} | - 552 701 803 907 - 1004 - 1104 - 1204p - - - 104p - 204p - 304p - 405p - 503p - - - - - 654p - - - - -
+| 6.7 Tabor {+} | - 554 703 805 909 - 1006 - 1106 - 1206p - - - 106p - 206p - 306p - 407p - 505p - - - 611p - 656p - - - - -
+| 7.3 Fern Rock {+} | - 556 705 807 911 - 1008 - 1108 - 1208p - - - 108p - 208p - 308p - 409p - 507p - - - 613p - 658p - - - - -
+| 8.4 Oak Lane {+} | 1230 559 707 809 913 - 1010 - 1110 - 1210p 1224p - - 110p - 210p - 310p - 411p - 509p - - - - - 700p - - - - -
+| 9.2 Elkins Park {+} | - 602 709 811 915 - 1012 - 1112 - 1212p 1226p - - 112p - 212p - 312p - 413p - 511p - - - 616p 637p 702p - - 941p - -
+| 10.8 Jenkintown (Wyncote) {+} | 1235 606 712 814 918 944 1015 1044 1115 1144 1215p 1228p 1244p 1244p 115p 144p 215p 244p 315p 344p 416p 447p 514p u- 531p w- 619p 640p 705p 752p 844p 944p 1044p 1144p
+| 11.9 Glenside | 1238 611 714 816 920 946 1017 1046 1117 1146 1217p 1230p 1246p 1247p 117p 146p 217p 246p 317p 346p 418p 451p 516p 513p 534p 547p 621p 643p 707p 754p 846p 946p 1046p 1146p
+| 13.0 North Hills | 1240 614 716 818 922 948 1019 1048 1119 1148 1219p 1232p 1248p 1250p 119p 148p 219p 248p 319p 348p 420p 455p 518p 515p 536p 549p 623p 645p 709p 756p 848p 948p 1048p 1148p
+| 13.9 Oreland {+} | 1242 617 718 820 924 950 1021 1050 1121 1150 1221p 1234p 1250p 1253p 121p 150p 221p 250p 321p 350p 422p 458p 520p 517p 537p 551p 625p 647p 711p 758p 850p 950p 1050p 1150p
+| 14.8 Fellwick | f1244 f619 f720 f822 f926 f952 f1022 f1052 f1123 f1152 f1223p - f1252p f1255p f123p f152p f223p f252p f323p f352p f424p - 522p 519p - 553p 627p f649p f713p f800p f852p f952p f1052p f1152p
+| 15.9 Fort Washington {+} | 1246 622 722 823 928 954 1024 1054 1125 1154 1225p 1237p 1254p 1258p 125p 154p 225p 254p 325p 354p 426p 502p 524p 521p 541p 555p 629p 651p 715p 802p 854p 954p 1054p 1154p
+| 17.3 Ambler {+} | 1249 625 724 825 930 956 1026 1056 1127 1156 1227p 1239p 1256p 101p 127p 156p 227p 256p 327p 356p 428p 506p 526p 523p 543p 558p 631p 653p 717p 804p 856p 957p 1056p 1156p
+| 18.8 Penllyn {+} | 1252 629 727 828 933 959 1029 1059 1130 1159 1230p 1242p 1259p 104p 130p 159p 230p 259p 330p 359p 431p 510p 529p 526p 546p 601p 634p 656p 720p 807p 859p 1000p 1059p 1159p
+| 20.0 Gwynedd Valley {+} | 1254 632 729 830 935 1001 1031 1101 1132 1201p 1232p 1244p 101p 107p 132p 201p 232p 301p 332p 401p 433p 514p 531p 528p 548p 603p 636p 658p 722p 809p 901p 1002p 1101p 1201
+| 22.4 North Wales {+} | 1258 638 733 834 939 1005 1035 1105 1136 1205p 1236p 1248p 105p 113p 136p 205p 236p 305p 336p 405p 437p 520p 535p 532p 552p 607p 640p 702p 726p 813p 905p 1007p 1105p 1205
+| 23.5 Pennbrook | f100 641 f735 f836 f941 - f1037 - f1138 t1207p f1238p - - - f138p - f238p 307p f338p - f439p - f537p f534p - - f642p - f728p f815p v- f1009p f1107p 1207
+| 24.4 Lansdale {+} arr | 103 644 737 838 943 1009 1039 1109 1140 1209p 1240p 1252p 109p 117p 140p 209p 240p 310p 340p a409p 441p 525p 539p 536p 556p 611p 644p 706p 730p 817p 909p 1012p 1109p 1210
+---
+| ^  | [487] [493] AM [469] AM AM [471] AM AM [Bus] PM PM PM [1495] PM [473] [Bus] PM [475] [Bus] [Bus] [499] PM PM [479] [481] PM [483] PM PM PM [485] PM AM
+| 24.4 Lansdale {+} lve | 105 716 . 849 . . 1039 . . 1212p . . . 120p . 209p 245p . 340p k415p 445p 528p . . 600p 615p . 706p . . . 1012p . .
+| 25.9 Fortuna | f108 f720 Bus f852 . . f1042 . . 1217p . . . f123p . f212p 251p . f344p 421p 451p f531p . . 603p 618p . f709p . . . f1015p . .
+| 26.8 Colmar {+} | 111 722 AM 854 . . 1044 . . 1220p . . . 125p . 214p 253p . 346p 423p 453p 533p . . 605p 620p . 711p . . . 1017p . .
+| 29.7 Chalfont {+} | 115 726 a802 858 . . 1048 . . 1230p . . . 129p . 218p 303p . 351p 433p 503p 538p . . 609p 624p . 715p . . . 1022p . .
+| 31.4 New Britain {+} | 118 731 808 901 . . 1051 . . 1234p . . . 132p . 221p 306p . 354p 437p 506p 541p . . 612p 627p . 718p . . . 1025p . .
+| 32.7 Farm School {+} | f120 f733 812 f903 . . f1053 . . 1238p . . . f134p . f223p 310p . f356p 440p 510p f543p . . 614p f629p . f720p . . . f1027p . .
+| 34.4 Doylestown {+} ar | 123 736 817 906 . . 1056 . . 1242p . . . 137p . 226p 315p . 400p k445p 515p 546p . . 617p 632p . 723p . . . 1030p . .
+
+[table 6] Doylestown, Lansdale and Philadelphia
+at: 0.06 0.54 0.85 0.93
+date: 1947-10
+clock: Eastern
+reads: down
+cols: | 466 490 356 472 474 476 Bus 478 408 480 412 414 Bus@2 418 420 482 424 426 428 Bus@3 432 434 1370 Bus@4 484 440 442 Bus@5 498 452 454 456 488
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5 rows Doylestown to Lansdale = Bus
+| ^ [LEAVE | AM AM . AM AM AM AM AM . AM . . AM . . PM . . . PM . . . PM PM . . PM PM . . . PM
+| lv Doylestown | a526 a548 . a656 a720 a743 a745 a827 . a927 . . a1040 . . a1227p . . . a210p . . . a332p a422p . . a530p a645p . . . *1136p
+| Farm School | f529 f551 . 659 f723 f746 750 f830 . f930 . . 1045 . . f1230p . . . 215p . . . 342p f425p . . 535p f648p . . . f1139p
+| New Britain | 531 553 . 701 725 748 754 832 . 932 . . 1048 . . 1232p . . . 218p . . . 347p 427p . . 538p 650p . . . 1141p
+| Chalfont | 534 556 . 704 730 751 758 835 . 935 . . 1052 . . 1235p . . . 222p . . . 352p 430p . . 541p 655p . . . 1144p
+| Colmar | 538 600 . 708 734 755 AM 839 . 939 . . 1102 . . 1239p . . . 232p . . . 402p 434p . . 550p 700p . . . 1148p
+| Fortuna | 540 f602 . 710 736 757 . f841 . f941 . . 1104 . . f1241p . . . 234p . . . 404p 436p . . 552p f702p . . . f1150p
+| Lansdale arr | 544 605 . 714 739 800 [404] 845 . 945 . . 1110 . . 1245p . . . 240p . . . 410p 440p . . 600p 705p . . . 1154p
+---
+| ^  | [466] [352] AM [472] [474] [476] AM [478] AM [480] AM AM [416] AM PM [482] PM PM PM [430] PM PM PM [436] [484] PM PM [376] [448] PM PM PM [488]
+| Lansdale lve | a544 a610 a637 a717 a743 a803 a815 a845 a915 a945 a1015 a1045 a1115 a1145 a1215p a1245p a117p a145p a215p a245p a315p ■345p k345p a415p a445p a515p a545p a645p a715p a815p a945p a1045p *1154p
+| Pennbrook | f546 - 640 - f746 - f818 - f918 - f1018 - f1118 t1148 f1218p - f120p - f218p - 318p 348p 348p f418p 448p f518p - - f718p f818p f948p f1048p f1157p
+| North Wales | 549 615 643 722 749 808 820 850 920 950 1020 1050 1120 1150 1220p 1250p 122p 150p 220p 250p 320p 350p 350p 420p 450p 520p 550p 651p 720p 820p 950p 1050p 1159p
+| Gwynedd Valley | 553 620 648 726 753 812 824 854 924 954 1024 1054 1124 1154 1224p 1254p 126p 154p 224p 254p 324p 354p 354p 424p 454p 524p 554p 655p 724p 824p 954p 1054p 1203
+| Penllyn | 555 623 651 728 755 814 826 856 926 956 1026 1056 1126 1156 1226p 1256p 128p 156p 226p 256p 327p 356p 357p 426p 456p 526p 556p 658p 726p 826p 956p 1056p 1205
+| Ambler | 557 626 654 730 757 816 829 858 928 958 1028 1058 1128 1158 1228p 1258p 130p 158p 228p 258p 330p 358p 400p 428p 458p 528p 558p 703p 728p 828p 958p 1058p 1207
+| Fort Washington | 600 629 657 733 800 819 832 901 931 1001 1031 1101 1131 1201p 1231p 101p 133p 201p 231p 301p 333p 401p 403p 431p 501p 531p 601p 708p 731p 831p 1001p 1101p 1210
+| Fellwick | f602 f632 - 735 - - f835 f903 f933 f1003 f1033 f1103 f1133 f1203p f1233p f103p f135p f203p f233p f303p f335p f403p f405p f433p f503p f533p f603p - f733p f833p f1003p f1103p f1212
+| Oreland | 604 635 702 738 803 822 837 905 935 1005 1035 1105 1135 1205p 1235p 105p 137p 205p 235p 305p 337p 405p 408p 435p 505p 535p 605p 713p 735p 835p 1005p 1105p 1214
+| North Hills | 606 638 705 740 806 824 839 907 937 1007 1037 1107 1137 1207p 1237p 107p 139p 207p 237p 307p 339p 407p 410p 437p 507p 537p 607p 716p 737p 837p 1007p 1107p 1216
+| Glenside | 608 641 708 743 - 826 841 909 939 1009 1039 1109 1139 1209p 1239p 109p 141p 209p 239p 309p 341p 409p 413p 439p 509p 539p 609p 720p 739p 839p 1009p 1109p 1218
+| Jenkintown (Wyncote) | 611 644 711 746 810 - 844 911 942 1012 1042 1112 1142 1212p 1242p 112p 144p 211p 241p 311p 344p 412p 415p 442p 511p 542p 612p 725p 742p 842p 1012p 1112p 1221
+| Elkins Park | 614 - - - 813 - 847 - 945 - 1045 - 1145 - 1245p - 147p - 244p - 347p - - 445p - 545p - - 745p 845p 1015p - 1224
+| Oak Lane | - - - - - - 849 - 947 - 1047 - 1147 - 1247p - 149p - 246p - 349p - - 447p - 547p - - 747p 847p 1017p - 1226
+| Fern Rock | - - - - - - - - 949 - 1049 - 1149 - 1249p - 151p - 248p - 351p - - 449p - 549p - - 749p 849p 1019p - 1228
+| Tabor | - 651 - - - - - - 951 - 1051 - 1151 - 1251p - 153p - 250p - 353p - - 451p - 551p - - 751p 851p 1021p - 1230
+| Logan | - 653 - - - - - - 953 - 1054 - 1153 - 1253p - 155p - 252p - 355p - - 453p - 553p - - 753p 853p 1023p - 1232
+| Wayne Junc. | 620 656 721 755 820 837 855 920 955 1021 1056 1121 1155 1221p 1255p 121p 157p 220p 254p 320p 357p 421p 424p 455p 520p 555p 620p 735p 755p 855p 1025p 1121p 1234
+| Tioga | z629 700 z735 - z827 z849 - z934 958 - 1059 - 1158 - 1258p - 200p - 257p z333p - - - 458p - 558p z629p z742p 758p 858p - - 1237
+| North Broad Street | 625 703 725 759 824 841 859 924 1000 1025 1101 1125 1200 1225p 100p 125p 202p 224p 259p 325p 401p 425p 428p 500p 524p 600p 624p 741p 800p 900p 1029p 1125p 1239
+| Columbia Avenue | 627 707 ●728 ●806 826 ●844 - 926 1003 ♯1034 1104 ♯1134 1203p ♯1234p 102p - ●206p - 302p - - - - 503p - 602p ●634p - 803p 903p - - -
+| Spring Garden Street | 630 711 730 ●810 829 ●847 - 929 - - - - - ●1238p 105p - ●217p - 305p 329p - - - - - 605p - ●749p - - - - -
+| Reading Terminal | 633 714 733 806 832 847 905 932 1008 1031 1109 1131 1208p 1231p 108p 131p 208p 230p 308p 332p 407p 431p 436p 508p 530p 608p 630p 750p 808p 908p 1035p 1131p 1245
+| ^ Phila. arr | AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM
+
+[note] Add'l Bus: Leaves Lansdale †6 22 p.m., arrives Doylestown 6 50 p.m.
+[table said] Lansdale-Doylestown
+from: note
+cols: -
+†622p | lv Lansdale
+650p | ar Doylestown

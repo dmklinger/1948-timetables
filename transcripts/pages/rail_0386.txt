@@ -1,0 +1,159 @@
+format: 2
+page: rail_0386
+printed: 376
+kind: timetable
+company: Jersey Central Lines
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = Daily, except Monday
+§ = Sunday only
+a = Stops Saturday only
+b = Via Reading Transportation Co.; on Sunday and holidays 5 minutes earlier
+c = Change at Plainfield
+d = Change at Jersey City; this connecting train stops at all stations, between Jersey City and West Side Avenue
+e = No connection November 27, December 25 or January 1
+f = Stops on notice to agent or conductor
+h = Except Saturday and holidays; on Saturday and holidays leaves 5 54 p.m., change at Elizabeth
+i = Stops week-days to leave passengers from Newark and Elizabeth and to receive passengers for Phillipsburg and west; on Saturday and holidays stops to take or leave passengers; regular stop Sunday
+j = Will stop only Saturday and holidays
+k = Saturday only
+l = Change at Elizabeth; will not stop holidays
+n = Stops, except Saturday
+o = Except holidays change at Elizabeth; on holidays leave 5 09 p.m., change at Elizabethport; on Sunday leaves 5 10 p.m., change at Elizabethport
+p = Stops holidays only
+q = Change at Elizabeth
+r = Sunday only, change at Jersey City; this connecting train stops at all stations between Jersey City and West Side Avenue
+s = Stops Sunday only
+t = Stops week-days on notice to agent to take passengers for Phillipsburg and beyond; regular stop Sunday; on holidays will stop to take or leave passengers
+u = Change at Elizabeth; on Sunday leaves 5 11 p.m., change at Elizabethport
+v = Via Reading Transportation Co.
+x = Sunday and holidays only
+y = Monday only
+z = Passengers will be transferred at Bethlehem between C. R.R. of Pa. station and Reading station without charge
+■ = Stops Saturday only, change at Elizabethport
+● = Stops on notice week-days to take for Bound Brook and west; regular stop Sunday; on holidays will stop to take or leave passengers
+√ = Stops to leave passengers from Philadelphia, High Bridge and east thereof
+♮ = Daily, except Saturday and Sunday
+♭ (flat sign) = Daily, except Sunday, change at High Bridge
+◈ (diamond in a diamond) = Except holidays change at Elizabeth; on holidays leaves 5 42 p.m., change at Elizabethport
+‖ = Meals
++ = Coupon stations
+
+[note] Holidays—Days celebrated as New Year's Day, Washington's Birthday, Memorial, Independence, Labor, Election, Thanksgiving and Christmas Days are considered holidays. (printed sideways in table 1)
+
+[table 1] New York, Easton, Philadelphia, Bethlehem, Allentown, Mauch Chunk, Wilkes-Barre and Scranton
+at: 0.11 0.16 0.75 0.755
+date: 1948-03-01
+clock: Eastern Standard
+text: For equipment, see page 375.
+reads: down
+cols: | 301 101 193 251 107 205 199-327 327 207 209 275 2193-143 277
+name 207 = Hunterdon Hills Express
+note 207 = Will not run holidays.
+| New York | . AM AM PM PM PM PM . PM PM AM AM PM
+| 0 Liberty-Cortlandt St. {+} lve. | . †300 †852 k1220p †110p †420p *500p . ♮510p †600p §400 §852 §300p
+---
+<< Central R.R. of N.J.
+| 1.0 Jersey City Term. {+} lve. | . 330 904 1232p 123p 432p 513p . 523p 613p 416 904 313p
+| 7.6 West 8th St. (Bayonne) {+} | . 354 q838 - 134p l428p u514p . - h607p 435 q845 324p
+---
+| ^ | . . AM AM PM PM PM . PM PM . . .
+| Jackson Ave. (Jersey City) | . . d821 d1156 d1232p d415p r452p . d507p d539p . . .
+---
+| Newark (Broad St.) {+} lve. | . . q858 c1220p ■120p q425p o513p . . ◈557p . q858 .
+---
+| 10.6 Elizabethport {+} lve. | . 401 - - a140p - x529p . - p629p 442 - 331p
+| 12.5 Elizabeth {+} | . 410 920 - 144p 452p ●532p . - 633p 448 920 335p
+| 15.0 Roselle-Roselle Park {+} | . 423 - - n150p - - . - 639p 455 - 342p
+| 17.2 Cranford {+} | . 433 - - 155p j500p - . - 645p 501 - 347p
+| 19.5 Westfield {+} | . 444 - 1258p 200p 504p - . - 652p 509 - 354p
+| 21.6 Fanwood-Scotch Plains | . 449 - - - 509p - . - - 514 - 359p
+| 24.0 Plainfield-No. Plainfield {+} | . 500 935 109p 208p 514p t546p . 559p 702p 522 935 405p
+| 26.9 Dunellen {+} | . 510 - 115p 214p 521p - . - 708p 530 - 413p
+| 31.2 Bound Brook {+} | . 526 945 123p 220p 529p i556p . 611p 716p 538 945 420p
+| 35.6 Somerville {+} | . 543 952 132p 229p 539p i603p . 620p 723p 549 952 430p
+| 36.8 Raritan | . 546 - 135p 232p 542p - . 624p 726p 552 - 433p
+| 40.3 North Branch | . 552 - 141p 239p 548p - . 632p 738p 558 - 439p
+| 45.2 White House | . 604 - 150p 248p 556p 615p . 642p 746p 606 - 447p
+| 49.0 Lebanon | . 611 - 157p 255p 603p - . 650p 752p 612 - 453p
+| 51.4 Annandale | . 619 - 203p 301p 610p - . 657p 757p 617 - 458p
+| 53.2 High Bridge | . 625 1013 207p 305p 615p 627p . 701p 801p 621 1013 502p
+| 56.1 Glen Gardner | . 632 p1018 213p 312p 639p ♭639p . 709p 807p 627 1018 508p
+| 57.6 Hampton | . 637 - 218p 317p 643p ♭643p . 713p 811p 632 - 512p
+| 61.0 Ludlow-Asbury | . 643 - PM 323p PM - . PM PM AM - PM
+| 65.7 Bloomsbury | . 650 - . 331p . - . . . . - .
+| 73.1 Phillipsburg | . 700 1040 . 344p . 654p . . . . 1041 .
+>>
+---
+| 73.8 Easton (Cent. R.R. of Pa.) {+} | . 710 1044 . 349p . 658p . . . . 1045 .
+| 82.4 Freemansburg (Cent. R.R. of Pa.) | . 723 - . 402p . - . . . . - .
+---
+| ^ | PM . . . . . . PM . . . §AM .
+| Philadelphia (Read. Sys.) Read. Term. lve. | *1145p . . . . . . *540p . . . z900 .
+---
+| 85.3 Bethlehem (Cent. R.R. of Pa.) {+} | . 733 1103 . 410p . 718p . . . . 1103 .
+| Bethlehem (Reading Sta.) {+} | *123 . . . . . . 733p . . . . .
+| 90.3 Allentown (Cent. R.R. of Pa.) {+} arr. | 140 742 1114 . 420p . 728p 747p . . . 1114 .
+---
+| Reading (Reading Sys.) arr. | . . 1216p . e542p . 828p . . . . 1216p .
+| Harrisburg (Reading Sys.) {ditto} | . . 145p . e757p . 1014p . . . . 145p .
+| ^ [ARRIVE | . . PM . PM . PM . . . . PM .
+---
+<< Central R.R. of Pa.
+| 90.3 Allentown lve. | 140 835 . . 430p . 747p 747p . . . 1132 .
+| 94.2 Catasauqua | - 845 . . 439p . - - . . . - .
+| 96.3 Northampton | - 851 . . 445p . √757p √757p . . . 1143 .
+| 97.3 Siegfried | - 854 . . 449p . - - . . . - .
+| 101.6 Treichler | - 901 . . 457p . - - . . . 1151 .
+| 104.2 Lockport | - f905 . . f502p . - - . . . - .
+| 106.4 Walnutport (Slatington) | - 910 . . 507p . - - . . . 1159 .
+| 109.3 Lehigh Gap | - f914 . . f511p . - - . . . - .
+| 109.9 Palmerton {+} | - 919 . . 516p . 816p 816p . . . 1207p .
+| 112.8 Bowmanstown | - 925 . . 524p . - - . . . 1213p .
+| 113.8 Parryville | - 928 . . 527p . - - . . . - .
+| 115.7 Weissport | - 932 . . 531p . - - . . . - .
+| 116.5 Lehighton | - 940 . . 537p . 826p 826p . . . 1219p .
+| 119.6 Mauch Chunk {+} | 233 950 . . 545p . 833p 833p . . . 1225p .
+| 144.1 White Haven {+} | - AM . . PM . 913p 913p . . . PM .
+| 157.1 Penobscot | - . . . . . - - . . . . .
+| 171.0 Ashley {+} | - . . . . . 1001p 1001p . . . . .
+| 174.3 Wilkes-Barre {+} | 422 . . . . . 1011p 1011p . . . . .
+| 182.7 Pittston | - . . . . . - - . . . . .
+| 192.8 Scranton {+} | 528 . . . . . 1055p 1055p . . . . .
+>>
+| ^ (Eastern time.) [ARRIVE | AM . . . . . PM PM . . . . .
+
+[table 1a] New York-Newark-Elizabeth-Allentown-Reading-Lebanon-Harrisburg
+at: 0.11 0.755 0.53 0.955
+date: 1948-01-03
+clock: Eastern
+text: Motor Coach Schedules
+reads: down
+cols: | Bus Bus Bus
+kind #1,#2,#3 = Bus
+| ^ [LEAVE | AM PM PM
+| New York (Capitol Greyhound Term.) | *810 *400p *800p
+| New York (Penn. Greyhound Term.) | 825 415p 815p
+| Newark (Public Service Terminal) | 857 447p 847p
+| Elizabeth (289 North Broad Street) | . . .
+| Somerville (Somerset Hotel) | 950 540p 940p
+| White House (White House Restaurant) | 1005 555p 955p
+| Phillipsburg (Post Office) | f- f- f-
+| Easton (Terminal Hotel Co.) | 1055 645p 1045p
+| Bethlehem (American Hotel) | 1120 710p 1110p
+| Allentown (Jersey Central Station) | 1130 720p 1120p
+| Allentown (Allentown Bus Term.) arr. | 1135 725p 1125p
+| Allentown (Allentown Bus Term.) lve. | b1140 v755p PM
+| Kutztown (Keystone Hotel) | b1214p v829p .
+| Reading (Franklin Street Station) arr. | b1250p v905p .
+| Reading (Franklin Street Station) lve. | v1255p PM .
+| Wernersville (Penn Werner Hotel) | v120p . .
+| Lebanon (Reading Station) | b205p . .
+| Hershey (Hershey Inn) | v231p . .
+| Harrisburg (Reading Station) | v300p . .
+| ^ [ARRIVE | PM . .
+
+[note] NOTE ⊡—Page 375. Description of Train Routes New York and Philadelphia Express Service. BALTIMORE & OHIO ROUTE (or abbreviation B & O or B & O Route) refers to joint through interstate passenger train service operated by The Baltimore & Ohio Railroad between stations on that Railroad and Philadelphia (Park Junc.), Pa., Reading Company between Philadelphia (Park Junc.), Pa., and Bound Brook Junc., N.J., via Cheltenham, and Central Railroad of New Jersey between Bound Brook Junc., N.J., and New York (Liberty Street), N.Y.
+[note] JERSEY CENTRAL-READING ROUTE (or abbreviation JC-R or JC-R Route) refers to joint through passenger train service operated by The Central Railroad of New Jersey between New York (Liberty Street), N.Y., and Bound Brook Junction, N.J., and Reading Company between Bound Brook Junction, N.J., and Philadelphia (Reading Terminal), Pa., via Jenkintown.

@@ -1,0 +1,122 @@
+format: 2
+page: rail_0389
+printed: 379
+kind: timetable
+company: Jersey Central Lines
+text: Jersey Central Lines (sideways at the edge, with emblem)
+
+[signs]
+* = Daily
+† = daily, except Sun.
+¶ = daily, except Mon.
+§ = Sun. only
+e = daily, except Sat. and Sun.
+f = stops on notice to agent or conductor
+k = Sat. only
+o = change at Elizabethport, on Sat. arr. 8 12 a.m.
+t = runs Sat. and holidays only
+u = arr. Newark Airport Sat. only
+x = on Sat. arr. Newark 8 12 a.m., holidays arr. 7 59 a.m., Mon. to Sat. change at Elizabeth, holidays change at Elizabethport
+y = stops holidays only.
+● = Stops Sat. and holidays only.
+♮ = Will not run holidays.
+♯ = Runs holidays only.
+‡ (printed like two small squares one above the other) = Change at Elizabeth.
+ψ = Arr. Newark Airport, except Sat. and Sun.
+□ = Change at Elizabeth and Elizabethport.
+■ = Change at Elizabethport.
+
+[note] Holidays — Days celebrated as New Year's Day, Washington's Birthday, Memorial, Independence, Labor, Election, Thanksgiving and Christmas Days are considered holidays.
+[note] For additional service between Raritan and New York, see table No. 1. For additional service between Bound Brook and New York, see Reading Railway System table No. 2.
+[note] Additional Trains—Leave Raritan k7 21, ♯7 26 a.m., arrive New York (Liberty-Cortlandt Sreet) 8 41, 8 47 a.m.
+[table said] Raritan-New York
+from: note
+clock: Eastern Standard
+cols: - -
+k721 ♯726 | lv Raritan
+841 847 | ar New York (Liberty-Cortlandt St.)
+
+[table 2] Raritan, Somerville, Plainfield, Elizabeth to Newark and New York
+at: 0.06 0.13 0.88 0.49
+date: 1948-03-01
+reads: down
+clock: Eastern Standard
+cols: | 834 700 702 400 402 704 750 802 806 404 406 200 408 410 808 7600 7650 708 810 202 706 710 816 818 850 712 416 714 820 7700 250 204 716 718 7402 720 458
+note 7600 = Through Train to Newark.
+note 7650 = Through Train to Newark.
+note 706 = Arrives Kearny 8 08 a.m.
+note 710 = Arrives Kearny 8 17 a.m.
+note 7700 = Through Train to Newark.
+note 7402 = Through Train to Newark.
+| ^ LEAVE | . . . AM ♮AM . . . . AM ♮AM ♮AM AM ♮AM . . . . . ♮AM . . . . . . ♮AM . . ♮AM AM ♮AM . . . . AM
+| Raritan | . . . †440 †500 . . . . †554 e618 †603 †631 †648 . . . . . †716 . . . . . . e730 . . †725 k743 e756 . . . . ♯812
+| Somerville | . . . 444 503 . . . . 557 621 606 635 652 . . . . . 720 . . . . . . 734 . . 729 746 759 . . . . 816
+| Manville-Finderne | . . . f447 507 . . . . 601 625 - - - . . . . . - . . . . . . - . . 734 - - . . . . -
+| Bound Brook | . . ♮ 452 513 . . . . 606 629 614 644 700 . ♮ . ♮ . 729 . . . . . ♮ 742 ♮ . 740 756 809 . ♮ . ♮ 824
+| Middlesex | . AM AM f456 517 AM AM . . 609 633 618 648 - . AM AM AM . - AM AM . . . AM 746 AM . 744 - - AM AM . AM -
+| Dunellen | . *303 †403 500 521 e540 k540 . . 613 637 623 652 708 . e701 k703 e721 . - e714 e718 . . . e736 - e740 . 748 803 815 †754 e803 . †835 832
+| Clinton Avenue | . 306 406 503 524 543 543 . . 615 640 626 655 711 . 705 707 725 . - 717 - . . . 741 - 746 . 752 - - 757 - . 838 835
+| Grant Avenue | . 309 409 505 527 546 546 . . 618 642 629 658 714 . 708 710 728 . - - 724 . . . 746 - 750 . 756 808 - 759 809 . 841 838
+| Plainfield | . 313 413 508 530 550 550 . . 621 645 633 702 719 . 712 714 - . 742 723 728 . . . 751 756 - . 800 812 822 803 - . 845 841
+| Netherwood | . 316 416 511 533 553 553 . . 624 648 636 705 722 . 715 717 735 . - 726 - . . . 755 - - . 803 815 - 806 815 . 848 844
+| Fanwood | . 319 419 514 536 556 556 . . 627 - 640 709 726 . 719 721 739 . - 730 734 . . . - - 801 . 807 819 - 809 819 . 851 847
+| Westfield | . 324 424 519 541 601 601 ♮ . 632 654 645 714 732 ♮ 724 726 746 ♮ - 736 740 . ♮ . - - 809 ♮ 812 824 - 814 824 . 856 853
+| Garwood | AM 327 427 522 544 604 604 AM ♮ 635 - 649 717 - AM 728 730 - AM - - 743 ♮ AM AM - - - AM - - - 817 - . 859 857
+| Cranford | ¶1201 330 430 525 548 607 607 e620 AM 639 - 653 721 - e712 732 734 - e722 - 740 746 AM e754 t754 - - - e809 817 830 - 820 830 . 902 901
+| Aldene | - - - - 551 - 610 623 †635 642 - - - - 716 - - - 725 - - - e753 - 758 - - - - - - - - - AM - -
+| Roselle | 1206 335 435 530 554 612 613 627 640 646 - 658 726 - 720 737 739 - 730 - - 751 757 - 801 - - - 815 821 - - 825 - †850 907 907
+| Lorraine | - 337 437 532 556 615 615 630 643 - - - - - 723 - - - 734 - 746 - - 800 803 - - - - - - - - - 853 - -
+| Elmora Avenue | - 339 439 534 559 618 619 633 647 650 - - 731 - 726 741 743 - 737 - - 755 - 802 805 - 812 - 819 - - - 829 - 855 910 911
+| Elizabeth | 1222 342 442 537 602 622 622 636 654 653 - 704 735 - 729 744 747 - 740 - 750 758 803 - 808 - 815 - 822 826 838 - 833 838 858 913 915
+---
+| ar Newark | . . . . . . . . ■721 ■721 . ■731 x804 o808 ‡804 804 812 . ‡804 . ψ800 AM . . . . ‡843 . ‡843 843 . . ■924 . 924 . .
+---
+| Elizabethport | 1226 346 446 541 606 626 626 640 659 657 - 709 ●739 745 735 AM 755 - 748 - AM . - - - - - - - AM - - 837 - 908 917 919
+| West 8th St. {Bayonne} | 1248 353 453 548 613 632 632 647 706 y702 - 716 ●744 - 742 . AM - 755 - . . - - - - - - 832 . - - 844 - AM 924 926
+| East 22d St. {Bayonne} | 1251 356 456 551 616 - 635 650 709 y703 - 719 - - 745 . . - 758 - . . - - - - - - - . - - 847 - . - -
+| East 33d St. {Bayonne} | 1254 358 458 553 619 - 637 652 712 y704 - 722 - - 748 . . - 801 - . . - - - - - - - . - - 849 - . - -
+| East 45th St. {Bayonne} | 1257 400 500 555 622 - 639 654 714 - - - - - 750 . . - 804 - . . - - - - - - - . - - 852 - . - -
+| Greenville | 100 403 503 559 626 - 643 658 718 - - - - - 754 . . - 807 - . . - - - - - - - . - - 855 - . - -
+| Jersey City | 108 412 512 608 637 643 652 707 728 712 718 735 755 802 803 . . 815 817 817 . . 821 822 825 828 833 834 843 . 857 852 902 857 . 935 937
+| Liberty-Cortlandt St. {New York} | 121 424 524 620 650 655 705 721 740 725 730 747 808 815 815 . . 829 829 829 . . 835 835 837 841 847 847 856 . 910 904 914 910 . 948 949
+| ^ New York ARRIVE | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM . . AM AM AM . . AM AM AM AM AM AM AM . AM AM AM AM . AM AM
+
+[table 2] Raritan, Somerville, Plainfield, Elizabeth to Newark and New York (lower half)
+at: 0.06 0.49 0.88 0.85
+date: 1948-03-01
+reads: down
+clock: Eastern Standard
+cols: | 418 822 420 722 104 724 452 424 426 106 428 726 826 430 434 832 436 258 732 438 - - - - - - - - - - - - - - - - -
+days: | - - - - - - - - - - - - - - - - - - - - Sun. Sun. Sun. Sun. Sun. Sun. Sun. Sun. Sun. Sun. Sun. Sun. Sun. Sun. Sun. Sun. Sun.
+| ^ LEAVE | ♮AM . ♮AM . AM . PM PM PM PM PM . . PM PM . PM PM . PM AM . AM AM AM AM PM PM PM PM . PM PM . PM PM PM
+| Raritan | †845 . †955 . †1016 . k109p †111p †228p †331p †341p . . †425p †520p . †720p ♯829p . †1056p §510 . §715 §830 §924 §1127 §1218p §129p §240p §350p . §520p §620p . §751p §846p §1124p
+| Somerville | 848 . 959 . 1019 . 113p 115p 232p 334p 345p . . 440p 524p . 725p 832p . 1059p 513 . 718 834 927 1130 1221p 133p 243p 353p . 523p 623p . 754p 849p 1127p
+| Manville-Finderne | - . - . - . - 122p f236p - 350p . . 446p - . f731p - . f1102p f517 . f722 f838 f931 - - f137p f247p - . f527p f627p . - 853p -
+| Bound Brook | 857 . 1007 . 1027 . 121p 127p 243p - 356p . . 457p 532p . 743p 839p . 1109p 523 . 729 844 936 1138 1229p 143p 252p 401p . 533p 633p . 803p 859p 1135p
+| Middlesex | - . - AM - PM - f131p f247p - f400p PM . f501p - . f747p - PM f1112p 526 . f733 - f939 - - - f256p - . - f637p PM - - f1138p
+| Dunellen | - . - †955 1033 †1210p - 135p 251p - 404p †415p . 505p - . 751p - †933p 1116p 530 . 737 851 943 1144 1236p 149p 300p 407p . 541p 641p §736p 810p 906p 1142p
+| Clinton Avenue | - . - 958 - 1213p - 138p 254p - - 418p . - - . 753p - 936p 1118p 532 . 739 854 945 1147 - 151p 302p - . 544p 644p 739p - 909p 1144p
+| Grant Avenue | - . - 1001 - 1216p - 140p 257p - - 420p . 510p - . 756p - 938p 1120p 534 . 742 857 948 1149 - 154p 305p - . 546p 646p 742p - 912p 1147p
+| Plainfield | 907 . 1016 1004 1039 1220p 133p 144p 302p 349p 410p 424p . 514p 541p . 800p 848p 945p 1123p 537 . 746 901 951 1152 1241p 157p 309p 412p . 550p 650p 746p 815p 916p 1150p
+| Netherwood | - . - 1007 - 1223p - 147p 305p - - 427p . 517p - . 803p - 948p 1126p 540 . 749 904 954 1155 - 200p 312p - . 553p 653p 749p - 919p 1153p
+| Fanwood | - . - 1010 - 1226p - 150p 308p - - 430p . 520p - . 806p - 951p 1129p 543 . 752 907 957 1158 - 203p 315p - . 556p 656p 752p - 922p 1156p
+| Westfield | 916 . - 1015 1048 1231p - 156p 314p - 418p 435p . 525p 548p . 811p - 956p 1134p 548 . 757 912 1002 1203p 1249p 208p 320p 419p . 601p 701p 757p 822p 927p 1201
+| Garwood | - AM - 1018 - 1234p - 200p 318p - - 439p . 529p - PM 814p - 959p 1137p 551 AM 800 916 - 1207p - 211p 323p - PM 604p 705p 800p - 931p 1204
+| Cranford | - †950 - 1022 1053 1238p - 204p 322p - 423p 443p . 533p 554p †636p 818p - 1002p 1140p 554 §659 804 920 1007 1211p 1255p 214p 326p 424p §519p 607p 709p 803p 827p 935p 1208
+| Aldene | - 953 - - - - - - - - - 446p ♮ - - 639p - - - - - - - - - - - - - - - - - - - - -
+| Roselle | - 955 - 1027 1058 1243p - 209p 328p - 429p 450p PM 540p 601p 642p 823p - 1007p 1145p 559 704 809 925 1012 1216p 100p 219p 331p 428p 524p 612p 714p 808p - 940p 1213
+| Lorraine | - 957 - - - - - - 330p - - 452p †515p - - 644p - - - - 601 - - - - - - - - - 526p - - 810p - - -
+| Elmora Avenue | - 959 - 1030 - 1247p - 213p 332p - 433p 455p 518p 545p - 646p 828p - 1011p 1148p 603 707 812 930 1016 1220p - 223p 335p - 528p 616p 717p 812p - 944p -
+| Elizabeth | 925 1002 1030 1033 1105 1251p 147p 217p 335p 404p 436p 458p 521p 549p 606p 649p 833p 904p 1016p 1152p 606 710 815 933 1019 1224p 106p 227p 339p 433p 532p 619p 721p 815p 834p 948p 1219
+---
+| ar Newark | . . . ■1055 . ■117p . ■243p . ■449p ■529p ■529p ■601p ■631p . ■725p . . . . . . . ■1008 ■1052 . . ■253p . . . ■640p . . . ■1030p .
+---
+| Elizabethport | - 1006 - 1037 1109 1255p 151p 222p 340p 408p 441p 503p 525p 554p - 653p 839p 908p 1021p 1156p 610 714 819 937 1023 1229p 109p 231p 342p 437p 536p 623p 725p 819p 838p 953p 1223
+| West 8th St. {Bayonne} | - 1013 - 1044 1116 103p - 230p 347p - 448p 510p 532p 602p 614p 700p 846p - 1035p 1202 618 721 826 943 1030 1236p 115p 238p 349p 444p 543p 630p 731p 826p 845p 1000p 1230
+| East 22d St. {Bayonne} | - 1016 - - - 106p - 233p - - 451p - - 605p - 703p 849p - 1038p 1205 621 724 - - - 1239p - - - 446p 546p - - 829p - - -
+| East 33d St. {Bayonne} | - 1018 - - 1120 108p - 235p - - 454p - - 607p - 705p 851p - 1041p 1207 623 726 - - - 1241p - - - 448p 548p - - 831p - - 1234
+| East 45th St. {Bayonne} | - 1020 - - 1123 110p - 238p - - 457p - - 610p - 707p - - 1043p - 625 728 - - - 1244p - - - - 550p - - 833p - - -
+| Greenville | - 1023 - - - 114p - 242p - - 501p - - 614p - 710p - - - 1212 628 731 - - - 1248p - - - - 554p - - 837p - - -
+| Jersey City | 943 1032 1046 1055 1131 121p 206p 250p 358p 423p 512p 520p 542p 623p 624p 719p 901p 925p 1054p 1220 637 738 836 953 1041 1256p 126p 248p 359p 456p 602p 640p 742p 844p 856p 1011p 1243
+| Liberty-Cortlandt St. {New York} | 955 1044 1058 1108 1143 134p 218p 303p 411p 435p 524p 533p 554p 636p 636p 731p 914p 937p 1106p 1235 650 750 848 1007 1053 108p 138p 300p 411p 508p 617p 653p 754p 856p 908p 1024p 1255
+| ^ New York ARRIVE | AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM AM
