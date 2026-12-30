@@ -1,0 +1,256 @@
+format: 2
+page: rail_0757
+printed: 747
+kind: timetable
+company: Missouri Pacific Lines
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+d = stops on signal to leave revenue passengers
+f = stops on signal
+j = time shown is for Norphlet Road
+k = Saturday only
+t = daily, via Missouri Pacific Trailways bus—rail tickets honored—corpse cannot be handled between Wynne and Helena
+u = flag stop at the Junction
+v = stops on flag at the Junction
+x = time shown is for the Junction
+y = stops to discharge revenue passengers from Memphis
+z = Saturday and Sunday.
+♮ = Stops on signal to receive or discharge revenue passengers.
+√ = Leaves from and arrives at Trailways Bus Depot, 706 North Broadway.
+♯ = Stops on signal to take revenue passengers.
+■ = Rail connection.
+: = Stops at Lexa Junction.
+▲ = Local freight.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Standard—Central time.
+[note] For Through Sleeping Car Service, see pages 731-735.
+[skipped] emblems of the heading
+
+[table 64] St. Louis, Knobel, Paragould, Wynne, Bald Knob, Forrest City, Marianna, Lexa, Helena and Memphis
+at: 0.11 0.13 0.62 0.54
+date: 1948-02-10
+clock: Central
+cols: Bus Bus Bus 25-325-232 | 231-304-4 Bus Bus Bus
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6 = Bus
+. . . PM | ^ LEAVE] [ARRIVE | PM . . .
+. . . *210p | 0 St. Louis {+ ♁ rail-auto} | 550p . . .
+. . . 219p | 2.9 Tower Grove {+ ♁} | 530p . . .
+. . . ♯234p | 9.6 Broadway {+} | f509p . . .
+. . . 408p | 78.6 Bismarck {+ ♁} | 307p . . .
+. . . f517p | 129.9 Piedmont {+ ♁} | 142p . . .
+. . . f542p | 148.7 Williamsville {+ ♁} | 114p . . .
+. . . 610p | 168.8 ar Poplar Bluff {+ ♁} lv | 1245p . . .
+. . . 620p | 168.8 lv Poplar Bluff ar | 1240p . . .
+. . AM - | 183.8 Neelyville {+ ♁} | 1210p PM . .
+. . *650 ♮645p | 195.2 Corning {+ ♁} | 1152 120p . .
+. . . 700p | 201.7 ar Knobel {+ ♁} lv | 1142 . . .
+. . . 710p | 201.7 lv Knobel ar | 1120 . . .
+. . 725 f728p | 214.5 Gainesville | f1053 1240p . .
+. . 740 754p | 222.5 Paragould {+ ♁} | 1040 1225p . .
+. PM 805 f815p | 234.5 Brookland | 1008 1205p . PM
+. *440p 830 827p | 241.4 Nettleton; Jonesboro {+ ♁} {one line of times} | 955 1145 . 1115p
+. . . f850p | 254.9 Greenfield | f934 . . .
+. 530p 920 900p | 260.0 Harrisburg {+ ♁} | 925 1010 . 1025p
+. 545p 933 909p | 265.5 Whitehall | 915 955 . 1010p
+. 600p 945 919p | 271.1 Cherry Valley | 905 940 . 955p
+. 615p 1000 f929p | 277.4 Vanndale | 856 925 . 940p
+AM 630p 1015 940p | 283.5 ar Wynne {+ ♁} lv | *845 910 PM 925p
+---
+*1005 *500p . . | lv Bald Knob {+ ♁} ar | . 1040 700p .
+1140 640p . . | ar Wynne lv | . 900 530p .
+---
+330p . 1015 t940p | 283.5 lv Wynne {+ ♁} ar | t755 . 250p 910p
+357p . 1036 1007p | 294.1 Caldwell | 728 AM 223p 845p
+420p . 1045 1030p | 299.2 Forrest City {+ ♁} | 715 855 210p 830p
+. . . . | 307.1 Wrightland | . . . .
+455p . 1125 1120p | 313.1 Marianna {+ ♁} | 630 815 130p 750p
+:520p . :1152 :1145p | 325.5 Lexa | :600 :745 :100p :715p
+545p . 1220p t1220 | 338.6 ar Helena {+ ♁} lv | t530 *715 *1230p *645p
+---
+1150 640p 1015 950p | 283.5 lv Wynne ar | 833 900 520p 915p
+1225p 715p 1050 d1017p | 297.9 Parkin {♁} | 813 830 450p 845p
+1235p 725p 1100 d1026p | 303.3 Earle {+ ♁} | 806 815 435p 830p
+1255p 745p 1120 d1039p | 312.6 Crawfordsville | 755 755 415p 810p
+f- f- f- - | 314.2 Vincent | - f- f- f-
+145p 840p 1215p 1115p | 329.9 Memphis {+ ♁ rail-auto} | *730 *700 *320p *715p
+PM PM PM PM | ^ ARRIVE] [LEAVE | AM AM PM PM
+
+[table 65] Norman, Delight and Gurdon
+at: 0.62 0.13 0.95 0.33
+date: 1948-01-04
+clock: Central
+cols: 886 880 | 881 887
+note 886,880,881,887 = ▲ Local freight.
+kind 886,880,881,887 = Local freight
+. AM | ^ LEAVE] ARRIVE | AM .
+. †1100 | 0 Norman {♁} | 1040 .
+. f1120 | 5.1 Caddo Gap {♁} | f1020 .
+. 1145 | 12.4 Glenwood {♁} | 955 .
+. 1205p | 16.2 Rosboro {♁} | 940 .
+. 1225p | 20.6 Amity {♁} | 920 .
+. f1250p | 27.4 Twin Bridges | f855 .
+. f105p | 30.0 Shawmut | f845 .
+AM 155p | 39.4 ar Pike Junction lv | 810 AM
+---
+†900 . | 0 lv Delight {♁} ar | . 840
+925 . | 5.5 ar Pike Junction lv | . †815
+---
+AM 250p | 39.4 lv Pike Junction ar | 810 AM
+. f310p | 44.9 Okolona {♁} | f751 .
+. f325p | 49.3 Burtsell | f735 .
+. 405p | 59.6 Gurdon {+ ♁} | †700 .
+. PM | ^ ARRIVE] [LEAVE | AM .
+
+[table 66] Felsenthal, Farmerville and Monroe
+at: 0.62 0.33 0.95 0.54
+date: 1947-09-14
+clock: Central
+cols: 199 197 | 196 198
+note 199,197,196,198 = ▲ Local freight.
+kind 199,197,196,198 = Local freight
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+†1230p †845 | 0 Felsenthal {♁} | 800 1215p
+1240p 855 | 2.4 Huttig {♁} | 740 1205p
+1250p 905 | 5.6 Litroe | 725 1155
+---
+. 905 | 5.6 lv Litroe arr | . 1155
+. 930 | 13.8 Marion {♁} | . 1125
+. 1010 | 27.3 ar Farmerville {♁} ar | . †1045
+---
+f110p AM | 12.6 Dean | f700 AM
+f135p . | 18.0 Haile | f640 .
+f155p . | 23.8 Spencer {♁} | f620 .
+225p . | 29.3 Sterlington {♁} | 600 .
+f240p . | 33.2 Phillips | f542 .
+f250p . | 36.8 Lamkin | f531 .
+f300p . | 40.1 Idevan | f520 .
+330p . | 44.6 Monroe {+ ♁} | †500 .
+PM . | ^ ARRIVE] [LEAVE | AM .
+
+[table 68] Houston-Angleton-Freeport
+at: 0.11 0.54 0.53 0.73
+date: 1948-03-01
+clock: Central
+cols: Bus Bus Bus Bus | Bus Bus Bus Bus Bus
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9 = Bus
+PM PM PM AM | ^ LEAVE] [ARRIVE | AM AM PM PM PM
+*745p *445p *100p *1045 | 0 Houston (Bus Sta.) | 720 930 315p 740p 910p
+f- 508p 123p 1108 | 11.2 Almeda | 653 910 254p 721p f-
+f- 516p 131p 1116 | 16.2 Fresno | 645 905 246p 715p f-
+f- 522p 137p 1122 | 19.2 Arcola | 639 859 240p 709p f-
+f- 524p 139p 1124 | 20.4 Hawdon | 637 857 236p 707p f-
+f- 528p 143p 1128 | 21.9 Juliff | 633 853 234p 703p f-
+f- 536p 151p 1135 | 26.7 Sandy Point | 625 845 228p 655p f-
+f- 542p 157p 1141 | 29.3 Rosharon | 619 839 222p 651p f-
+f- 548p 203p 1146 | 31.8 Bonney | 613 833 215p 645p f-
+↓ ↓ 211p ↓ | 36.5 Chenango | . 825 ↑ ↑ ↑
+↓ ↓ 215p ↓ | 39.5 Anchor {♁} | . f- ↑ ↑ ↑
+900p 603p 222p 1201p | 42.3 ar Angleton {+} lv | 553 815 156p 630p 805p
+900p ↓ 222p 1201p | 42.3 lv Angleton ar | 553 815 ↑ ↑ 805p
+915p ↓ . 1216p | 53.5 Clute | 538 800 ↑ ↑ 750p
+925p ↓ 255p 1240p | 58.7 Velasco | 525 735 ↑ ↑ 735p
+930p ↓ 300p 1245p | 60.0 Freeport | *520 *730 ↑ ↑ *730p
+PM . PM PM | ^ ARRIVE] [LEAVE | AM AM . . PM
+---
+. 603p . . | 42.3 lv Angleton ar | . . 156p 630p .
+. f- . . | 54.3 East Columbia | . . 136p 610p .
+. 651p . . | 63.8 Brazoria {+} | . . 114p 551p .
+. 720p . . | 79.8 Freeport | . . *1250p *525p .
+. PM . . | ^ ARRIVE] [LEAVE | . . PM PM .
+
+[note] Additional Busses—Leave Houston *6 15, *8 00 a.m., *3 15, *5 30 p.m., arrive Freeport 8 15, 10 30 a.m., 5 00, 7 30 p.m. Leave Freeport *8 45, *10 30 a.m., *3 10 p.m., arrive Houston 10 30 a.m., 12 30, 5 20 p.m.
+
+[table said] Houston-Freeport
+from: note
+cols: - - - -
+kind #1,#2,#3,#4 = Bus
+*615 *800 *315p *530p | lv Houston
+815 1030 500p 730p | ar Freeport
+
+[table said] Freeport-Houston
+from: note
+cols: - - -
+kind #1,#2,#3 = Bus
+*845 *1030 *310p | lv Freeport
+1030 1230p 520p | ar Houston
+
+[table 69] Houston and Baytown (Electric Division B. S. L. & W.)
+at: 0.11 0.74 0.53 0.91
+date: 1948-03-01
+clock: Central
+text: the table has no time columns; the times are in the text beside it
+cols: | -
+| lv Houston {+} arr | .
+| 0 Union Station (Bus) | .
+| 7.2 lv McCarty Ave. arr | .
+| 13.8 Greens Bayou | .
+| 17.8 Ridlon | .
+| 22.5 Highlands | .
+| 25.3 McNair | .
+| 26.5 Coady | .
+| 30.2 S. J. Siding | .
+| 33.4 arr Baytown {+} lve | .
+
+[note] Leave Houston (Union Station) *9 00 a.m., *5 40 p.m. Leave Baytown *8 10 a.m., *4 45 p.m.
+[note] Via Bus between Union Station intersection of Lyons and McCarty Avenue including downtown district and Electric service between McCarty Avenue and Baytown. Running time Houston (Union Station) to Baytown, 1 hour 30 minutes.
+
+[table said] Houston-Baytown
+from: note
+cols: - -
+*900 *540p | lv Houston (Union Station)
+
+[table said] Baytown-Houston
+from: note
+cols: - -
+*810 *445p | lv Baytown
+
+[table 70] St. Louis, Little Rock, Gurdon, Camden, El Dorado and Collinston
+at: 0.53 0.54 0.96 0.83
+date: 1948-01-04
+clock: Central
+cols: Bus 803 841-101 31-821 | 822-22 816 Bus 102-842
+kind Bus,Bus@2 = Bus
+note 803 rows Smackover to Crossett = Motor. (printed sideways in this column)
+note 816 rows Smackover to Crossett = Motor. (printed sideways in this column)
+kind 803,816 = Motor
+*AM . . . | ^ LEAVE] [ARRIVE | . . PM .
+■130 . . *530p{PM} | 0 St. Louis {+ ♁ rail-auto} | 830{AM} . ■1115p .
+■1125 . . 215{AM} | 348.9 Little Rock {+ rail-auto} | 1155p{PM} . ■400p .
+■1255p . . 335{AM} | 429.5 ar Gurdon lv | 935p{PM} . ■210p .
+---
+*120p . . *620{AM} | 0 lv Gurdon {+ ♁} ar | 915p{PM} . 1150 .
+134p . . 632{»} | 6.5 Whelen Springs | 856p{»} . 1132 .
+. . . 640{»} | 11.6 Reader | 848p{»} . . .
+210p . . 652{»} | 18.5 Chidester {♁} | 835p{»} . 1100 .
+x226p . . f704{»} | 25.9 Lester | f820p{»} . 1045 .
+247p . . 720{»} | 33.7 Camden {+ ♁} | 802p{»} . 1025 .
+v- . . f- | 42.9 Elliott | f- . v- .
+316p . . 743{»} | 48.1 Louann | 734p{»} . 955 .
+v- . . f747{»} | 50.0 Griffin | f731p{»} . v- .
+327p . . 753{»} | 52.5 Smackover {+ ♁} | 727p{»} . 946 .
+j342p . . 804{»} | 58.1 Norphlet {+ ♁} | 713p{»} . j932 .
+400p . . 830{AM} | 66.5 ar El Dorado {+ ♁} lv | *700p{PM} . *920 .
+---
+420p . . . | lv El Dorado ar | . . 855 .
+534p PM . . | ar Crossett {+} lv | . AM *718 .
+---
+PM *400p . . | 66.5 lv El Dorado ar | . 915 AM .
+. 425p . . | 77.7 Lawson | . 854 . .
+. f435p . . | 82.4 Payne | . f842 . .
+. 445p . . | 87.3 Strong {♁} | . 833 . .
+. 454p . . | 92.6 Lapile | . 824 . .
+. 509p . . | 99.4 Felsenthal {♁} | . 810 . .
+. 531p . . | 110.5 White {♁} | . 749 . .
+. f544p AM . | 117.5 Stevenson | . f736 . PM
+. 603p *620 . | 128.0 Bastrop {+ ♁} | . 715 . 720p
+. 620p 635 . | 134.6 ar Collinston {+ ♁} lv | . *700 . *705p
+---
+. 710p 735 . | 154.9 Monroe {+ ♁} | . *620 . *625p
+. PM AM . | ^ ARRIVE] [LEAVE | . AM . PM

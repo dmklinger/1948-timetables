@@ -1,0 +1,216 @@
+format: 2
+page: rail_0759
+printed: 749
+kind: timetable
+company: Missouri Pacific Lines
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = stops on signal to let off revenue passengers from Illmo and points south
+f = stops on signal
+i = stops on flag to receive revenue passengers for Illmo and points south
+o = Tuesday, Thursday and Saturday
+t = Monday, Wednesday and Friday
+y = train connection.
+■ = Via Monroe.
+● = Motor.
+♮ = Stops at Lavaca Road
+♯ = Stops at Ursula Road.
+b = Stops on signal to leave revenue passengers from St. Louis and beyond and receive revenue passengers for Illmo and points beyond.
+□ = Motor train between Helena and Clarendon.
+Ψ (trident) = Time shown is for Van Buren Yard.
+: = Via bus between Vidalia and Natchez.
+▲ = Mixed train.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Standard—Central time.
+[note] The explanation of signs is printed sideways in the lower right corner.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[skipped] emblems of the heading
+
+[table 80] St. Louis, Gorham, Bush, Marion, Thebes and Cairo
+at: 0.11 0.11 0.47 0.64
+date: 1947-09-14
+clock: Central
+cols: 905 335 | 906 336
+kind 905,906 = Cotton Belt
+kind 335,336 = Motor
+note 905,906 = Cotton Belt.
+*1032p{PM} *615p{PM} | 0 St. Louis {+ ♁ rail-auto} | 728{AM} 1125
+i1058p{»} 638p{»} | 13.6 Dupo | a654{»} 1059
+- - | 15.6 Bixby | - -
+- f651p{»} | 22.6 Warnock | - f1040
+- f655p{»} | 25.0 Fountain | - f1035
+i1123p{»} 705p{»} | 30.1 Valmeyer {♁} | a622{»} 1026
+i1130p{»} 715p{»} | 35.5 Maeystown | a613{»} 1015
+i1138p{»} 725p{»} | 41.1 Fults | a604{»} 1006
+- 731p{»} | 44.7 Renault | - 959
+i1152p{PM} 740p{»} | 49.2 Prairie du Rocher {♁} | a548{»} 951
+- 747p{»} | 53.2 Modoc {♁} | - 943
+- f753p{»} | 56.7 Flinton | - f937
+i1211{AM} 801p{»} | 61.6 Reily Lake {♁} | a527{»} 929
+- f- | 63.4 Fort Gage | - f-
+i1219{»} 811p{»} | 68.1 Menard | a518{»} 917
+1224{»} 818p{»} | 69.1 Chester {+ ♁} | 515{»} 914
+i1235{»} f830p{»} | 78.0 Rockwood | a458{»} f859
+i1237{»} 833p{»} | 79.2 Cora {♁} | a455{»} 857
+i1244{»} f843p{»} | 84.7 Raddle | a446{»} f846
+- 849p{»} | 88.4 Jacob | - 840
+1256{AM} 855p{PM} | 91.7 ar Gorham {♁} lv | 433{AM} 833
+---
+. 900p{PM} | 91.7 lv Gorham {♁} ar | . 833
+. f906p{»} | 94.0 Grimsby | . f825
+. 920p{»} | 101.7 Murphysboro {+ ♁} | . 816
+. f924p{»} | 104.0 Harrison | . f806
+. f934p{»} | 110.1 De Soto | . f757
+. 944p{»} | 115.7 Bush {♁} | . 749
+. f951p{»} | 119.5 Clifford | . f741
+. 958p{»} | 122.5 Herrin | . 735
+. 1016p{»} | 129.8 Johnston City | . 717
+. 1045p{PM} | 135.0 ar Marion lv | . *700
+---
+1256{AM} . | 91.7 lv Gorham ar | 433{AM} AM
+i105{»} . | 98.0 Howardton | a418{»} .
+b119{»} . | 107.3 Wolf Lake {♁} | a401{»} .
+i125{»} . | 111.6 Ware | a353{»} .
+i132{»} . | 117.3 Reynoldsville | a344{»} .
+i137{»} . | 120.9 McClure | a338{»} .
+i148{»} . | 125.3 Gale | a330{»} .
+155{AM} . | 128.8 ar Thebes {♁} lv | *325{AM} .
+. . | 128.8 lv Thebes ar | . .
+. . | 132.1 Fayville | . .
+. . | 133.9 Tankville | . .
+. . | 138.4 Miller City | . .
+. . | 141.1 Roth | . .
+. . | 143.3 Cache | . .
+. . | 152.5 ar Cairo {+ ♁} lv | . .
+
+[table 79] Van Buren, Fort Smith and Paris
+at: 0.48 0.12 0.96 0.45
+date: 1947-12-15
+clock: Central
+cols: Bus Bus Bus Bus 790-795 Bus | Bus 797-796 Bus Bus Bus
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9 = Bus
+kind 790-795,797-796 = Mixed
+. . . . †▲ . | ^ LEAVE] (C. T.) [ARRIVE | . ▲ . . .
+. . . . Ψ740 . | Van Buren {+ ♁} | . Ψ135p . . .
+PM PM PM AM 815 AM | ar Fort Smith {+} lv | AM 100p PM PM PM
+*715p *400p *130p *955 †815 *700 | 0 lv Fort Smith {♁} ar | 840 100p 1220p 620p 850p
+. . . . 840 . | 5.0 South Fort Smith | . 1245p . . .
+f- f- f- f- 855 f- | 10.0 Barling | f- 1230p f- f- f-
+f- f- f- f- 905 f- | 13.0 Central City | f- 1220p f- f- f-
+738p f♮ 153p f♮ 920 f♮ | 17.9 Lavaca {♁} | 818 1210p f♮ f♮ f♮
+f♯ f♯ f♯ f♯ 935 f♯ | 23.0 Ursula | f♯ 1155 f♯ f♯ f♯
+757p 440p 212p 1037 950 742 | 28.0 Charleston {♁} | 800 1145 1138 538p 808p
+. . . . 955 . | 28.8 Thessing | . 1142 . . .
+805p 448p 220p 1045 1005 750 | 33.0 Branch {♁} | 752 1132 1130 530p 800p
+812p 455p 227p 1052 1015 757 | 37.0 Ratcliff {♁} | 745 1122 1123 523p 753p
+827p 510p 242p 1107 1040 812 | 46.0 Paris {+ ♁} | *730 †1100 *1108 *508p *738p
+PM PM PM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM
+
+[table 81] Menard, Chester and Mt. Vernon
+at: 0.48 0.45 0.96 0.62
+date: 1947-09-14
+clock: Central
+cols: 831 | 832
+note 831 = ●No. 831
+note 832 = ●No. 832
+kind 831,832 = Motor
+†105p{PM} | 0 lv Menard {♁} ar | 1125{AM}
+115p{»} | 1.3 Chester {+ ♁} | 1118{»}
+140p{»} | 11.3 Welge {♁} | 1044{»}
+155p{»} | 16.7 Steeleville {♁} | 1033{»}
+202p{»} | 18.9 Percy {♁} | 1027{»}
+207p{»} | 22.1 Cutler {♁} | 1021{»}
+f211p{»} | 23.2 Jamestown | f1013{»}
+216p{»} | 26.9 Conants | 1009{»}
+226p{»} | 32.0 Pinckneyville {♁} | 959{»}
+249p{»} | 42.3 Tamaroa {♁} | 937{»}
+306p{»} | 50.6 Scheller | 918{»}
+316p{»} | 54.0 Waltonville {♁} | 910{»}
+f326p{»} | 59.7 Marcoe | f900{»}
+350p{PM} | 64.4 ar Mt. Vernon {♁} lv | †845{AM}
+
+[table 82] Memphis, Helena, Brinkley and Clarendon
+at: 0.48 0.62 0.96 0.90
+date: 1948-01-04
+clock: Central
+cols: 335-841 895 891 | 840-334 894 890
+kind 895,891,894,890 = Mixed
+□PM . . | ^ LEAVE] [ARRIVE | AM . .
+*400p . . | Memphis {+ ♁ rail-auto} | 1159 . .
+529p . . | Lexa | 1015 . .
+554p . ▲ | ar Helena {+} lv | 953 . ▲
+650p . AM | lv Helena {♁} ar | 850 . PM
+---
+724p . †715 | 0 Barton Junction | 820 . 445p
+726p . 725 | 0.5 Barton {♁} | 815 . 435p
+f735p . 804 | 5.2 Poplar Grove {♁} | f804 . 415p
+742p ▲ 825 | 8.8 Marvell {♁} | 755 ▲ 400p
+803p AM 950 | 19.7 ar Brinkley Br. Jn. lv | 731 PM 318p
+---
+. †950 . | 0 lv Brinkley Br. Jn. ar | . 1250p .
+. 1010 . | 6.0 Blackton | . 1225p .
+. 1030 . | 10.6 Monroe | . 1205p .
+. 1110 . | 23.0 ar Brinkley {+ ♁} lv | . †1125 .
+. AM . | ^ | . AM .
+---
+803p . 1250p | 19.7 Brinkley Br. Junc. | 731 . 318p
+815p . 118p | 25.3 Holly Grove {♁} | 719 . 300p
+845p . 150p | 35.5 Clarendon {+ ♁} | *700 . †230p
+PM . PM | ^ ARRIVE] [LEAVE | □AM . PM
+
+[table 83] Asphalt Belt Railway
+at: 0.11 0.62 0.28 0.68
+cols: -
+note #1 = Freight Service only.
+. | 0 A. B. Junction |
+. | 13.3 Blewett |
+. | 17.9 Dabney |
+
+[table 84] Fort Smith and Greenwood
+at: 0.28 0.61 0.47 0.68
+cols: -
+note #1 = Freight Service only.
+. | 0 Fort Smith |
+. | 4.1 Arkansas Central Jn. |
+. | 6.6 Buell |
+. | 10.7 Lallie |
+. | 12.8 Jenny Lind |
+. | 18.1 Greenwood |
+
+[table 85] Monroe, Collinston, Bastrop, Ferriday, Vidalia and Natchez
+at: 0.11 0.68 0.77 0.93
+date: 1948-03-01
+clock: Central
+cols: Bus Bus Bus Bus Bus 816-841 | 842-803 Bus Bus Bus Bus Bus
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9,Bus@10 = Bus
+PM PM PM AM AM AM | ^ LEAVE] [ARRIVE | PM AM AM PM PM PM
+*525p *325p *1230p *1015 *745 *620 | 0 Monroe {+ ♁} | 710p 830 1025 1240p 430p 825p
+. . . . . - | 9.6 Swartz {♁} | - . . . . .
+. . . . . 650 | 20.3 ar Collinston {+ ♁} lv | 630p . . . . .
+---
+. . . . . 715 | 6.6 ar Bastrop {+ ♁} lv | 603p . . . . .
+. . . . . *620 | 6.6 lv Bastrop ar | 720p . . . . .
+---
+. . . . . 705 | 20.3 lv Collinston ar | 600p . . . . .
+. . . . . 720 | 27.4 Oak Ridge {♁} | 545p . . . . .
+. 408p 113p . 828 750 | 37.8 Rayville {+ ♁} | 520p . 942 . 347p 742p
+610p 425p 130p 1100 845 808 | 46.7 Archibald | 502p 745 925 1155 330p 725p
+615p 430p 135p 1105 850 815 | 49.5 Mangham {♁} | 452p 740 920 1150 325p 720p
+623p 438p 143p 1113 858 823 | 53.4 Baskin | 444p 732 912 1142 317p 712p
+635p 450p 155p 1125 910 843 | 60.4 Winnsboro {+ ♁} | 432p 720 900 *1130 305p 700p
+653p 508p 213p AM 928 905 | 69.4 Gilbert {♁} | 407p 702 842 AM 247p 642p
+702p 517p 222p . 937 915 | 74.4 Wisner {♁} | 357p 653 833 . 238p 633p
+715p 534p 239p . 954 935 | 83.4 Sicily Island | 340p *640 816 . 221p 616p
+PM 555p 300p . 1015 1002 | 96.1 Clayton {♁} | 315p AM 755 . 200p 555p
+. . . . . - | 97.2 Clayton Junction | - . . . . .
+. 607p 312p . 1027 1025 | 102.8 ar Ferriday {+ ♁} lv | 300p . 743 . 148p 543p
+. 607p 312p . 1027 1025 | 102.8 lv Ferriday ar | 300p . 743 . 148p 543p
+. 627p 332p . 1047 1045 | 112.2 ar Vidalia {♁} lv | *225p . 723 . 128p 523p
+. 635p 340p . 1055 :1055 | 116.1 Natchez | :120p . *715 . *120p *515p
+. PM PM . AM AM | ^ ARRIVE] [LEAVE | *PM . AM . PM PM
