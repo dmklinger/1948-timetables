@@ -1,0 +1,173 @@
+format: 2
+page: rail_0948
+printed: 938
+kind: timetable, equipment
+company: Santa Fe
+text: Super Chief Only 39 3/4 Hours
+text: Automatic Block Signals or Train Control
+
+[signs]
+◆ = Gateway to Hollywood, Beverly Hills, Glendale and Santa Monica.
+√ (check mark) = Via train No. 23 Barstow to Bakersfield, then train No. 61 Bakersfield to San Francisco—No. 23 arrives Bakersfield 10 50 a.m., No. 61 leaves Bakersfield 11 20 a.m.
+SuMoTuWeThFrSa = days, Sunday to Saturday (column By Days)
+MoTuWeThFrSaSu = days, Monday to Sunday (column By Days)
+TuWeThFrSaSuMo = days, Tuesday to Monday (column By Days)
+SuMoTuWeTuFrSa = as printed at Barstow (eastbound connecting train), column By Days
+a = Motor coach service via Santa Fe Trailways
+b = stops to discharge passengers from Amarillo and beyond and to receive passengers for Belen and beyond
+c = stops to receive passengers for New Mexico, Arizona or California points where train is scheduled to stop
+d = stops to receive passengers for scheduled stops in California
+e = stops to discharge passengers from Kansas City and beyond or receive for La Junta and beyond
+f = flag stop
+g = stops to discharge from Trinidad and beyond and to receive for Gallup and beyond
+h = stops to discharge passengers from Albuquerque and beyond or receive for Barstow and beyond
+i = stops to receive passengers from Prescott and points south for Albuquerque and beyond
+j = stops to discharge from Arizona and California points
+l = bus service—regular railroad tickets may be exchanged at Williams or Grand Canyon for bus tickets without additional charge—certain employe and other special rate tickets will be exchanged only on payment of the difference
+m = stops to receive passengers for Belen and beyond or discharge from Barstow and beyond
+o = stops to discharge passengers from Albuquerque and beyond destined south of Ash Fork
+p = stops to receive for Albuquerque and beyond or to discharge from Barstow and beyond
+q = stops to discharge from Gallup and beyond or to receive for Trinidad and beyond
+r = stops to receive for Kansas City and beyond and to discharge passengers
+t = stops to discharge from La Junta and beyond or to receive for Kansas City and beyond
+u = stops to discharge passengers from scheduled stops in California
+v = stops to receive passengers for Clovis and beyond or discharge passengers from Prescott and beyond
+w = stops to receive passengers for Prescott and beyond or discharge from Clovis and beyond
+y = stops to receive paying passengers for Raton and beyond
+z = passengers from Long Beach make connection with train No. 24 at Fullerton—motor coach leaves Long Beach 12 30 p.m., arrives Fullerton 1 35 p.m.—No. 24 leaves Fullerton 2 05 p.m.
+‡ (printed like two dots) = Operating stop only.
+Ψ = Stops to receive passengers for Kansas City and beyond.
+■ = Motor coach; passengers from train No. 23 for Long Beach transfer at Fullerton at 9 51 a.m. to motor coach leaving Fullerton 10 00 a.m., arriving Long Beach 11 05 a.m.
+♮ = Stops to discharge passengers from Belen and beyond or receive passengers for Barstow and beyond.
+♯ = Passengers from San Diego, Del Mar, Oceanside and Santa Ana destined Williams; also Belen and beyond who wish to use train No. 24 transfer from No. 73 at Fullerton 1 47 p.m. to train No. 24 leaving Fullerton 2 05 p.m.
+▲ = Stops to discharge passengers from Belen and beyond and receive for Amarillo and beyond.
+● = Bus leaves Prescott 7 10 a.m., arrives Ash Fork 8 50 a.m.
+
+[note] Explanation of Signs for Transcontinental Train Schedules on preceding page: the signs a to ● above.
+[note] See Rules on page 940.
+[note] Interstate revenue passengers to and from these points (Riverside, Redlands) are transported via limousine without charge. (San Bernardino-Riverside and San Bernardino-Redlands, both directions)
+
+[table A] Between Chicago, Kansas City and California. Westbound—No. 17—The Super Chief—Extra Fare. Daily
+at: 0.12 0.26 0.54 0.45
+clock: Central; Mountain at La Junta and Albuquerque; Pacific from Barstow
+cols: 17 By_Days
+kind By_Days = days of the week
+700p SuMoTuWeThFrSa | 0 lv Chicago (C.T.) (A. T. & S. F.)
+205 MoTuWeThFrSaSu | 451 ar Kansas City
+---
+215 MoTuWeThFrSaSu | 451 lv Kansas City (C.T.) (A.T.& S.F.)
+857 MoTuWeThFrSaSu | 992 ar La Junta (M. T.)
+420p MoTuWeThFrSaSu | 1338 ar Albuquerque
+430p MoTuWeThFrSaSu | 1338 lv Albuquerque
+450 TuWeThFrSaSuMo | 2086 ar Barstow (P. T.)
+700 TuWeThFrSaSuMo | 2168 ar San Bernardino
+812 TuWeThFrSaSuMo | 2218 ar Pasadena {◆}
+845 TuWeThFrSaSuMo | 2227 ar Los Angeles
+
+[table A-StL-W] St. Louis-Kansas City connections for No. 17
+at: 0.12 0.33 0.54 0.36
+clock: Central
+cols: - - - By_Days
+kind By_Days = days of the week
+note #1 = G.M.&O-Burl.
+note #2 = Wabash
+note #3 = Mo. Pac.
+1215p 400p 540p SuMoTuWeThFrSa | lv St. Louis
+535p 900p 1155p SuMoTuWeThFrSa | ar Kansas City
+
+[table A-conn-W] Connecting Trains (westbound)
+at: 0.12 0.45 0.54 0.58
+clock: Pacific
+cols: - By_Days
+kind By_Days = days of the week
+√620 TuWeThFrSaSuMo | 0 lv Barstow (A. T. & S. F.)
+√1050 TuWeThFrSaSuMo | 141 ar Bakersfield
+√102p TuWeThFrSaSuMo | 251 ar Fresno
+√307p TuWeThFrSaSuMo | 375 ar Stockton
+√500p TuWeThFrSaSuMo | 454 ar Oakland
+√525p TuWeThFrSaSuMo | 461 ar San Francisco
+---
+. . | 0 lv San Bernardino (A.T.&S.F.)
+. . | 10 ar Riverside
+---
+. . | 0 lv San Bernardino (A.T.&S.F.)
+. . | 9 ar Redlands
+---
+820 TuWeThFrSaSuMo | 0 lv Pasadena {Motor Coach}
+935 TuWeThFrSaSuMo | 35 ar Long Beach {Motor Coach}
+---
+1145 TuWeThFrSaSuMo | 0 lv Los Angeles (A. T. & S. F.)
+230p TuWeThFrSaSuMo | 128 ar San Diego
+
+[table A-18] Eastbound—No. 18—The Super Chief—Extra Fare. Daily
+at: 0.54 0.26 0.96 0.45
+clock: Pacific; Mountain at Albuquerque and La Junta; Central from Kansas City
+cols: 18 By_Days
+kind By_Days = days of the week
+800p SuMoTuWeThFrSa | 0 lv Los Angeles (P.T.) (A.T.& S.F.)
+828p SuMoTuWeThFrSa | 9 lv Pasadena {◆}
+935p SuMoTuWeThFrSa | 59 lv San Bernardino
+1130p SuMoTuWeThFrSa | 141 lv Barstow (P. T.)
+200p MoTuWeThFrSaSu | 889 ar Albuquerque (M. T.)
+210p MoTuWeThFrSaSu | 889 lv Albuquerque
+920p MoTuWeThFrSaSu | 1236 lv La Junta (M. T.)
+555 TuWeThFrSaSuMo | 1776 ar Kansas City (C. T.)
+---
+610 TuWeThFrSaSuMo | 1776 lv Kansas City (A. T. & S. F.)
+145p TuWeThFrSaSuMo | 2227 ar Chicago (C. T.)
+
+[table A-StL-E] Kansas City-St. Louis connections from No. 18
+at: 0.54 0.33 0.96 0.36
+clock: Central
+cols: - - - By_Days
+kind By_Days = days of the week
+note #1 = Mo. Pac.
+note #2 = G.M.&O-Burl.
+note #3 = Wabash
+701 830 800p TuWeThFrSaSuMo | lv Kansas City
+1201p 155p 100 TuWeThFrSaSuMo | ar St. Louis
+
+[table A-conn-E] Connecting Trains (eastbound)
+at: 0.54 0.45 0.96 0.58
+clock: Pacific
+cols: - By_Days
+kind By_Days = days of the week
+345p SuMoTuWeThFrSa | 0 lv San Diego (P.T.) (A. T. & S. F.)
+630p SuMoTuWeThFrSa | 128 ar Los Angeles
+---
+640p SuMoTuWeThFrSa | 0 lv Long Beach {Motor Coach}
+755p SuMoTuWeThFrSa | 35 ar Pasadena {Motor Coach}
+---
+. . | 0 lv Riverside (A. T. & S. F.)
+. . | 10 ar San Bernardino
+---
+. . | 0 lv Redlands (A. T. & S. F.)
+. . | 9 ar San Bernardino
+---
+930 SuMoTuWeThFrSa | 0 lv San Francisco (A.T.& S.F.)
+955 SuMoTuWeThFrSa | 7 lv Oakland
+1220p SuMoTuWeThFrSa | 86 lv Stockton
+340p SuMoTuWeThFrSa | 212 lv Fresno
+645p SuMoTuWeThFrSa | 320 lv Bakersfield
+1050p SuMoTuWeTuFrSa | 461 ar Barstow
+[note] MISPRINT? By Days at Barstow (eastbound connecting train) is printed SuMoTuWeTuFrSa.
+
+[equipment] The Super Chief, No. 17, Daily. Completely Air-Conditioned. Lightweight Streamlined Extra Fare Train. Sleeping Car Passengers Only.
+Valet, Maid-Manicure Service, Barber Service, Shower Bath and Radio. Extra Fare from Chicago and Kansas City, $15.00. (Federal Tax not included.)
+Baggage Lounge Car | Chicago to Los Angeles
+Sleeping Car | Chicago to Los Angeles | 2 Drawing-room, 4 Compartments, 4 Double Bedrooms. (3 Cars.)
+Lounge Car | Chicago to Los Angeles
+Dining Car | Chicago to Los Angeles | Serves all meals. (Fred Harvey service.)
+Sleeping Car | Chicago to Los Angeles | 10 Roomettes, 3 Double Bedrooms, 2 Compartments. (3 Cars.)
+Observation Car | Chicago to Los Angeles | 4 D. R., 1 Double Bedroom
+Santa Fe Parlor-Lounge Car | Los Ang. to San Diego (on connecting train)
+
+[equipment] The Super Chief, No. 18, Daily. Completely Air-Conditioned. Lightweight Streamlined Extra Fare Train. Sleeping Car Passengers Only.
+Valet, Maid-Manicure Service, Barber Service, Shower Bath and Radio. Extra Fare to Kansas City and Chicago, $15.00. (Federal Tax not included.)
+Baggage Lounge Car | Los Angeles to Chicago
+Sleeping Car | Los Angeles to Chicago | 2 Drawing-room, 4 Compartments, 4 Double Bedrooms. (3 Cars.)
+Lounge Car | Los Angeles to Chicago
+Dining Car | Los Angeles to Chicago | Serves all meals. (Fred Harvey service.)
+Sleeping Car | Los Angeles to Chicago | 10 Roomettes, 3 Double Bedrooms, 2 Compartments. (3 Cars.)
+Observation Car | Los Angeles to Chicago | 4 D. R., 1 Double Bedroom
+Santa Fe Parlor-Lounge Car | San Diego to Los Ang. (on connecting train)
