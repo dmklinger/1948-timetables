@@ -1,0 +1,148 @@
+format: 2
+page: rail_0958
+printed: 948
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+c = Stops to discharge passengers from beyond La Junta
+e = stops to receive passengers for Las Animas and beyond
+f = flag stop
+g = stops to receive passengers for beyond La Junta.
+» = ditto: the example day above
+Su = Sunday (example day)
+Mo = Monday (example day)
+Tu = Tuesday (example day)
+Sun = Sunday (example day)
+Mon = Monday (example day)
+Tue = Tuesday (example day)
+
+[table M] CHICAGO, KANSAS CITY, KANSAS, AND COLORADO.
+at: 0.10 0.12 0.96 0.38
+clock: Central to Hutchinson; Mountain from Dodge City
+text: WEST--Read down; EAST--Read up
+company: A.T.&S.F.Ry.
+cols: 127 Ex 3-13-130 Ex 19-9-90 Ex 23-9-90 Ex | 101-10-24 Ex 141-14-4 Ex 128 Ex
+days: Daily - Daily - Daily - Daily - | Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+name 3-13-130,141-14-4 = California Limited.
+name 19-9-90 = The Chief.
+name 23-9-90,101-10-24 = Centennial State.
+note 19-9-90 = Extra fare train Chicago to La Junta. (printed sideways)
+. . 1130p Su 130p Su 1201p Su | 0 lv Chicago (Dearborn Sta.) ar | 330p Mo 730 Tu . .
+. . 1220 Mo - . 1255p » | 38 lv Joliet ar | - . f619 » . .
+. . 135 » - . 150p » | 90 lv Streator ar | 130p » 510 » . .
+. . 235 » - . 240p » | 130 lv Chillicothe ar | 1250p » 410 » . .
+. . 340 » - . 335p » | 178 lv Galesburg ar | 1201p » 315 » . .
+. . 500 » 535p » 440p » | 233 lv Fort Madison ar | 1110 » 210 » . .
+. . 730 » - . 700p » | 347 lv Marceline ar | 855 » 1115p Mo . .
+. . 815 » - . - . | 386 lv Carrollton ar | - . 1030p » . .
+. . 1000 » 950p » 915p » | 451 ar Kansas City (Union Sta.) lv | 700 » 900p » . .
+1030p Su 1045 » 1015p » 945p » | 451 lv Kansas City (Union Sta.) ar | 630 » 800p » 915 Mo
+210 Mo 205p » - . 1145p » | 563 lv Emporia ar | 420 » 420p » 510 »
+420 » 355p » 145 Mo 300 Mo | 636 lv Newton ar | 150 » 215p » 1225 »
+530 » 445p » 220 » 332 » | 669 lv Hutchinson (C.T.) ar | 1255 » 125p » 1130p Su
+845 » 725p » 320 » 455 » | 789 lv Dodge City {M.T.} ar | 930p Su 840 » 630p »
+954 » 825p » - . 555 » | 839 lv Garden City ar | 825p » 720 » 520p »
+1105 » 932p » - . 652 » | 891 lv Syracuse ar | 720p » 547 » 355p »
+125p » 1220 Tu 625 » 845 » | 992 ar La Junta lv | 520p » 350 » 155p »
+. . 330 » 900 » 900 » | 992 lv La Junta ar | 510p » 1230 » . .
+. . 345 » 920 » 920 » | 1002 ar Rocky Ford lv | 449p » 1205 » . .
+. . 445 » 1045 » 1045 » | 1056 ar Pueblo (Union Depot) lv | 400p » 1105p Su . .
+. . 600 » 1159 » 1159 » | 1100 ar Colo. Spgs. (Santa Fe Sta.) lv | 300p » 1000p » . .
+. . c- » c- » c- » | 1123 ar Palmer Lake (D.&R.G.Sta.) lv | e- » g- » . .
+. . 750 » 200p » 200p » | 1175 ar Denver (Union Depot) lv | 105p » 750p » . .
+
+[table N] COLORADO AND EL PASO
+at: 0.10 0.74 0.53 0.91
+clock: Mountain
+text: SOUTH--Read down; NORTH--Read up
+company: A.T.&S.F.Ry.
+cols: 141-14-3-13 Ex | 14-4-13-130 Ex
+days: Daily - | Daily -
+kind Ex,Ex@2 = example day
+750p Sun | 0 lv Denver (Union Depot) ar | 750 Tue
+1000p » | 75 lv Colorado Springs (Santa Fe Depot) ar | 600 »
+1105p » | 119 lv Pueblo (Union Depot) ar | 445 »
+1230 Mon | 183 ar La Junta lv | 330 »
+1250 » | 183 lv La Junta ar | 310 »
+245 » | 264 ar Trinidad lv | 115 »
+620 » | 398 ar Las Vegas lv | 1000p Mon
+847 » | 462 ar Lamy lv | 755p »
+---
+945 Mon | 480 ar Santa Fe (Motor Coach) lv | 700p Mon
+---
+1035 Mon | 530 ar Albuquerque lv | 630p Mon
+1045p » | 530 lv Albuquerque ar | 715 »
+256 Tue | 670 ar Engel lv | 315 »
+400 » | 707 ar Rincon lv | 155 Mon
+= N.M.-Tex. State Line--P.&S.F.Ry.
+700 Tue | 784 ar El Paso lv | 1110p Sun
+
+[equipment] No. 23--Chicago to Newton. No. 9--Newton to Pueblo. No. 90--Pueblo to Denver. (Centennial State.)--Daily.
+Lounge Car | Chicago to Kansas City (for Los Angeles)
+Sleeping Car | Chicago to Kansas City | 10-Section, D.R., 2 Compts.
+Sleeping Car | Kansas City to Denver | 10-Section, 2 Drawing-room
+Sleeping Car | Oklahoma City to Denver | 12-Section, Drawing-room (on No. 28 to Newton)
+Dining Car | Chicago to Kansas City (for Los Angeles)
+Cafe-Obs. Car | Dodge City to Denver (Fred Harvey service)
+Chair Car | Chicago to Kansas City
+Chair Car | Kansas City to Denver
+Smoker-Chair Car | Kansas City to Denver
+[equipment] No. 19--Chicago to La Junta. No. 9--La Junta to Pueblo. No. 90--Pueblo to Denver. (The Chief.)--Daily.
+Lounge Car | Chicago to La Junta
+Sleeping Car | Chicago to Los Angeles | 17 Roomettes, 2 D.R., 4 Compts., 4 D.B.R., 6 Roomettes, 6-Sec., 4 D.B.R. (on No. 19 from La Junta)
+Sleeping Car | La Junta to Denver | 10-Section, 2 Drawing-room (on No. 23-9 from Kansas City)
+Dining Car | Chicago to La Junta (Fred Harvey service)
+Cafe-Obs. Car | La Junta to Denver (Fred Harvey service)
+[equipment] No. 3--Chicago to La Junta. No. 13--La Junta to Pueblo. No. 130--Pueblo to Denver--Daily. (California Limited.)
+Lounge Car | Chicago to La Junta
+Sleeping Car | Chicago to Los Angeles | 8-Sec., D.R., 2 Compts.--6 Compts., 3 D.R. (on No. 3 from La Junta)
+Sleeping Car | Chicago to Los Angeles | 10-Sec., Lounge (on No. 3 from La Junta)
+Sleeping Car | Dodge City to Denver | 12-Sec., D.R.
+Dining Car | Chicago to Los Angeles (Fred Harvey service) (on No. 3 from La Junta)
+Chair Car | Chicago to La Junta. La Junta to Denver. (Ladies' Lounge and Men's Dressing-room.) Free reclining seats.
+Smoker-Chair Car | Chicago to Denver
+[equipment] No. 127--Kansas City to La Junta--Daily.
+Sleeping Car | Kansas City to Dodge City | 10-Section, Lounge
+Smoker-Chair Car | Kansas City to Dodge City
+[equipment] No. 128--La Junta to Newton.
+Sleeping Car | Dodge City to Kansas City | 10-Section, Lounge
+Smoker-Chair Car | Dodge City to Kansas City | Free reclining seats
+[equipment] No. 101--Denver to Pueblo. No. 10--Pueblo to Newton. No. 24--Newton to Chicago. (Centennial State.)--Daily.
+Lounge Car | Kansas City to Chicago (from Los Angeles)
+Sleeping Car | Denver to Kansas City | 10-Section, 2 Drawing-room
+Sleeping Car | Denver to Oklahoma City | 12-Section, Drawing-room (on No. 27 from Newton)
+Sleeping Car | Kansas City to Chicago | 10-Section, Drawing-room, 2 Compartments
+Cafe-Obs. Car | Denver to Dodge City (Fred Harvey service)
+Dining Car | Kansas City to Chicago (from Los Angeles)
+Smoker-Chair Car | Denver to Kansas City
+Chair Car | Denver to Kansas City
+Chair Car | Kansas City to Chicago
+[equipment] No. 141--Denver to Pueblo. No 14--Pueblo to La Junta. No. 4--La Junta to Chicago. (California Limited.)--Daily.
+Lounge Car | Los Angeles to Chicago (on No. 4 to La Junta)
+Sleeping Car | Denver to Dodge City | 12-Section, Drawing-room
+Sleeping Car | Los Angeles to Chicago | 10-Section, Lounge (on No. 4 to La Junta)
+Sleeping Car | Los Angeles to Chicago | 6 Compartments, 3 Drawing-room--8-Section, Drawing-room, 2 Compartments (on No. 4 to La Junta)
+Sleeping Car | Tulsa to Chicago | 8-Section, 2 Compartments, 2 Double Bedrooms (on No. 48 to Kansas City)
+Sleeping Car | Kansas City to Chicago | 8-Sec., D.R., 2 Compts.
+Sleeping Car | Kansas City to Chicago | 24 Duplex Roomettes
+Dining Car | Los Angeles to Chicago (Fred Harvey service) (on No. 4 to La Junta)
+Chair Car | Denver to La Junta
+Chair Car | La Junta to Chicago
+Smoker-Chair Car | Denver to Chicago
+[equipment] No. 141--Denver to Pueblo. No. 14--Pueblo to La Junta. No. 3--La Junta to Albuquerque. No. 13--Albuquerque to El Paso.--Daily. (California Limited.)
+Lounge Car | La Junta to Albuquerque
+Sleeping Car | Denver to Albuquerque | 8-Section, Drawing-room, 2 Compartments
+Sleeping Car | Albuquerque to El Paso | 10-Section, 2 Drawing-room
+Dining Car | La Junta to Albuquerque (Fred Harvey service)
+Chair Car | Denver to Albuquerque
+Chair Car | Albuquerque to El Paso
+[equipment] No. 14--El Paso to Albuquerque. No. 4--Albuquerque to La Junta. No. 13--La Junta to Pueblo. No. 130--Pueblo to Denver--Daily. (California Limited.)
+Lounge Car | Albuquerque to La Junta
+Sleeping Car | El Paso to Albuquerque | 10-Section, 2 Drawing-room
+Sleeping Car | Albuquerque to Denver | 8-Section, Drawing-room, 2 Compartments
+Dining Car | Albuquerque to La Junta (Fred Harvey service)
+Chair Car | El Paso to Albuquerque
+Chair Car | Albuquerque to Denver

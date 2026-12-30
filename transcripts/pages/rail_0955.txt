@@ -1,0 +1,123 @@
+format: 2
+page: rail_0955
+printed: 945
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+f = Flag stop
+g = stops to discharge paying passengers from beyond Kansas City.
+⊡ = Stops to discharge paying passengers from Los Angeles or Santa Ana.
+♯ = Stops to receive paying passengers for Santa Ana or Los Angeles and beyond.
+Ψ = Stops to discharge passengers from east of Barstow or west of Bakersfield.
+● = Fred Harvey meal stop.
+■ = Passengers from San Diego, Del Mar, Oceanside and Santa Ana, destined Williams; also Belen and beyond who wish to use train No. 24 transfer from No. 73 at Fullerton 147 p.m. to train No. 24, leaving Fullerton 205 p.m.
+♮ = Operating stop only.
+√ = Stops to receive paying passengers for Wichita and beyond and to discharge paying passengers from Chicago.
+◗ (half moon) = Stops to discharge paying passengers from Wichita and beyond.
+
+[table H] CHICAGO AND KANSAS CITY
+at: 0.10 0.12 0.96 0.28
+clock: Central
+text: West--Read down; East--Read up
+cols: 3 1 17 15 21 19 23 11 | 16 20 18 24 12 4 2 22
+days: Daily Daily Daily Daily Daily Daily Daily Daily | Daily Daily Daily Daily Daily Daily Daily Daily
+name 3,4 = California Limited.
+name 1,2 = The Scout.
+name 17,18 = The Super Chief--Extra Fare.
+name 15,16 = Texas Chief.
+name 21,22 = El Capitan--Extra Fare.
+name 19,20 = The Chief--Extra Fare.
+name 23,24 = The Grand Canyon.
+name 11 = The Kansas Cityan.
+name 12 = The Chicagoan.
+PM PM PM PM PM PM PM AM | ^ (Dearborn Station.) | AM AM PM PM PM AM AM AM
+1130p 900p 700p 600p 545p 130p 1201p 930 | 0 lv Chicago ar | 900 1130 145p 330p 945p 730 845 715
+1220 955p - 643p - - 1255p 1013 | 38 lv Joliet lv | 805 - - - 850p f619 735 -
+135 1100p - 728p - - 150p 1058 | 90 lv Streator lv | 715 - - 130p 800p 510 625 -
+235 1150p - 805p - - 240p 1135 | 130 lv Chillicothe lv | 635 - - 1250p 720p 415 535 -
+340 1255 - 847p - - 335p 1217p | 178 lv Galesburg lv | 555 - - 1201p 640p 315 435 -
+500 205 - 940p 920p 535p 440p 110p | 233 lv Ft. Madison lv | 510 655 - 1110 555p 210 340 318
+510 215 ♮1045p 950p 930p 545p 450p 120p | 235 lv Shopton lv | 505 650 ♮950 1105 550p 200 330 315
+645 350 - √- - - 621p 240p | 313 lv La Plata lv | ◗- - - f934 430p 1205 f134 -
+730 435 - - - - 700p 315p | 347 lv Marceline lv | - - - 855 355p 1120p 1250 -
+815 - - - - - - - | 386 lv Carrollton lv | - - - - - 1030p g- -
+1000 715 205 130 1250 950p 915p 500p | 451 ar Kansas City lv | 130 255 610 700 215p 900p 1045p 1140p
+AM AM AM AM AM PM PM PM | ^ (Union Depot.) | AM AM AM AM PM PM PM PM
+
+[equipment] No. 1--Daily. (The Scout.) Chicago to Kansas City
+Lounge Car, Standard Sleeping Cars, Chair Car, Fred Harvey Dining Car
+[equipment] No. 3--Daily. (California Limited.) Chicago to Kansas City
+Lounge Car, Standard Sleeping Cars, Chair Car, Fred Harvey Dining Car
+[equipment] No. 11--Daily. (The Kansas Cityan. Lightweight Streamlined Train.) Completely Air-Conditioned. Chicago to Kansas City
+Chair Lounge Car, Chair Cars, Santa Fe Parlor-Observation Car, Fred Harvey Dining Car
+[equipment] No. 15--Daily. (Texas Chief.) Chicago to Kansas City
+Lounge Car, Standard Sleeping Cars, Chair Car, Fred Harvey Lunch Counter Diner
+[equipment] No. 17--Daily. (The Super Chief. Lightweight Streamlined Standard Sleeping Cars only.) Extra Fare. Completely Air-Conditioned. Chicago to Kansas City
+Lounge Car, Standard Sleeping Cars, Fred Harvey Dining Car
+[equipment] No. 19--Daily. (The Chief. Lightweight Streamlined Standard Sleeping Cars only.) Extra Fare. Completely Air-Conditioned. Chicago to Kansas City
+Lounge Car, Standard Sleeping Cars, Fred Harvey Dining Car
+[equipment] No. 21--Daily. (El Capitan. Lightweight Streamlined Train.) Extra Fare. Completely Air-Conditioned. Chicago to Kansas City
+Chair Cars only, Fred Harvey Dining Car
+[equipment] No. 23--Daily. (The Grand Canyon.) Chicago to Kansas City
+Lounge Car, Standard Sleeping Cars, Chair Cars, Fred Harvey Dining Car
+[equipment] No. 2--Daily. (The Scout.) Kansas City to Chicago
+Lounge Car, Standard Sleeping Cars, Chair Car, Fred Harvey Dining Car
+[equipment] No. 4--Daily. (California Limited.) Kansas City to Chicago
+Lounge Car, Standard Sleeping Cars, Chair Car, Fred Harvey Dining Car
+[equipment] No. 12--Daily. (The Chicagoan. Lightweight Streamlined Train.) Completely Air-Conditioned. Kansas City to Chicago
+Chair Lounge Car, Chair Cars, Santa Fe Parlor-Observation Car, Fred Harvey Dining Car
+[equipment] No. 16--Daily. (Texas Chief) Kansas City to Chicago
+Lounge Car, Standard Sleeping Cars, Chair Car, Fred Harvey Lunch Counter Diner
+[equipment] No. 18--Daily. (Super Chief. Lightweight Streamlined Standard Sleeping Cars only.) Extra Fare. Completely Air-Conditioned. Kansas City to Chicago
+Lounge Car, Standard Sleeping Cars, Fred Harvey Dining Car
+[equipment] No. 20--Daily. (The Chief. Lightweight Streamlined Standard Sleeping Cars only.) Extra Fare. Completely Air-Conditioned. Kansas City to Chicago
+Lounge Car, Standard Sleeping Cars, Fred Harvey Dining Car
+[equipment] No. 22--Daily. (El Capitan. Lightweight Streamlined Train.) Extra Fare. Completely Air-Conditioned. Kansas City to Chicago
+Chair Cars only, Fred Harvey Dining Car
+[equipment] No. 24--Daily. (The Grand Canyon.) Kansas City to Chicago
+Lounge Car, Standard Sleeping Cars, Chair Car, Fred Harvey Dining Car
+
+[table I] LOS ANGELES-BAKERSFIELD-SAN FRANCISCO
+at: 0.10 0.52 0.96 0.66
+clock: Pacific
+text: Daily Service.
+cols: 7 63 23 61 | 60 2 62 6
+kind 7,63,23,61,60,2,62,6 rows Los Angeles to Bakersfield = Motor Coach
+= Motor Coach
+540p 1215p 755 755 | 0 lv Los Angeles (P.T.) (Bus) ar | 525p 1030p 340 1145
+917p 335p 1115 1115 | 112 ar Bakersfield lv | 210p 705p 1215 800
+---
+= No. 7, No. 63, No. 23, No. 61 | No. 60, No. 2, No. 62, No. 6
+935p 345p 1125 1120 | 112 lv Bakersfield (P.T.) (A.T.&S.F.) ar | 205p 630p 1205 730
+1128p 455p 110p 1230p | 192 ar Hanford lv | 1245p 430p 1041p 530
+1212 527p 156p 102p | 222 ar Fresno lv | 1205p 340p 1007p 440
+145 629p 330p 204p | 280 ar Merced lv | 1108 204p 909p 304
+345 731p 510p 307p | 346 ar Stockton lv | 1012 1220p 810p 115
+559 855p 729p 429p | 415 ar Richmond lv | 850 1025 650p 1105p
+620 915p 750p 450p | 423 ar Berkeley lv | 832 1005 632p 1045p
+630 925p 800p 500p | 426 ar Oakland (P.T.) lv | 822 955 622p 1035p
+---
+700 950p 830p 525p | 433 ar San Francisco (P.T.) (A.T.&S.F.) lv | 800 930 600p 1000p
+
+[note] EQUIPMENT. Completely Air-Conditioned. Nos. 60, 61, 62 and 63 (Golden Gate) are Lightweight streamlined trains operating daily between Bakersfield and San Francisco. Air-conditioned, each train carries baggage and chair cars, chair-lounge and Fred Harvey lunch-counter dining car. Motor Coaches are streamlined and air-conditioned.
+[note] Nos. 23 and 2 carry sleeping cars, dining car and chair car between Barstow and Oakland.
+[note] Nos. 7 and 6 carry chair car between Bakersfield and Oakland.
+
+[table J] LOS ANGELES AND SAN DIEGO. Daily Service.
+at: 0.10 0.74 0.96 0.85
+clock: Pacific
+cols: 78 76 74 72 70 | 71 73 75 77 79
+name 78,76,74,72,71,73,77,79 = San Diegan.
+730p 330p 1145 800 1230 | 0 lv Los Angeles (P.T.) ar | 1045 230p 600p 630p 1000p
+- - - Ψ- 109 | 26 lv Fullerton lv | - ■147p 508p - -
+- - - - 119 | 28 lv Anaheim lv | - - 456p - -
+- - - - 130 | 33 lv Orange lv | - - 450p - -
+812p 412p 1227p 842 143 | 36 lv Santa Ana lv | 945 132p 440p 533p 857p
+910p 506p 122p 937 322 | 87 lv Oceanside lv | 850 1238p 305p 434p 810p
+⊡- ⊡- ⊡- ⊡- f405 | 105 lv Del Mar (Rancho Santa Fe) lv | ♯- ♯- f228p ♯- ♯-
+1015p 615p 230p 1045 515 | 128 ar San Diego lv | 800 1145 145p 345p 715p
+
+[note] EQUIPMENT. Completely Air-Conditioned. Nos. 71, 72, 73, 74, 76, 77, 78 and 79 (San Diegan) are lightweight streamlined trains operating daily between Los Angeles and San Diego. Air-Conditioned, these trains carry baggage and chair cars, Santa Fe parlor-lounge car and Fred Harvey dining car.
+[note] Nos. 70 and 75 carry chair cars only.

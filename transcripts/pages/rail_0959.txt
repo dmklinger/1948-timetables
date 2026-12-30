@@ -1,0 +1,124 @@
+format: 2
+page: rail_0959
+printed: 949
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+♮ = Motor coach service; regular railroad tickets may be exchanged at Williams or Grand Canyon for motor coach tickets without additional charge
+■ = Via Texas motor coaches.
+» = ditto: the example day above
+Sunday = Sunday (example day)
+Monday = Monday (example day)
+Tuesday = Tuesday (example day)
+
+[table O] COLORADO AND CALIFORNIA--Via Albuquerque.
+at: 0.11 0.15 0.53 0.47
+clock: Mountain to Ash Fork; Pacific from Barstow
+text: SOUTH and WEST--Read down. EAST and NORTH--Read up.
+company: A.T.&S.F.Ry.
+cols: 141-14-3 Ex | 4-13-130 Ex
+days: Daily - | Daily -
+kind Ex,Ex@2 = example day
+name 141-14-3,4-13-130 = California Limited.
+750p Sunday | 0 lv Denver (Union Depot) ar | 750 Tuesday
+1000p » | 75 lv Colo. Spgs. (Santa Fe Depot) ar | 600 »
+1105p » | 119 lv Pueblo (Union Depot) ar | 445 »
+1230 Monday | 183 ar La Junta lv | 330 »
+---
+1250 Monday | 183 lv La Junta ar | 310 Tuesday
+1050 » | 530 lv Albuquerque ar | 615p Monday
+344p » | 786 lv Holbrook ar | 106p »
+430p » | 819 lv Winslow ar | 1220p »
+605p » | 877 lv Flagstaff ar | 1105 »
+655p » | 911 ar Williams lv | 1010 »
+---
+♮705p Monday | 911 lv Williams ar | ♮1000 Monday
+♮905p » | 975 ar Grand Canyon lv | ♮800 »
+---
+♮445p Monday | 0 lv Grand Canyon ar | ♮1220p Monday
+♮645p » | 64 ar Williams lv | ♮1020 »
+---
+655p Monday | 911 lv Williams ar | 1010 Monday
+750p » | 934 ar Ash Fork lv | 910 »
+= (Pacific time.)
+305 Tuesday | 1278 ar Barstow lv | 1132p Sunday
+540 » | 1359 ar San Bernardino lv | 855p »
+745 » | 1419 ar Los Angeles lv | 700p »
+1045 » | 1547 ar San Diego lv | 345p »
+---
+= No. 23 | No. 2
+620 Tuesday | 1278 lv Barstow ar | 1050p Sunday
+830p » | 1739 ar San Francisco lv | 930 »
+== CONNECTING TRAINS.
+100 Tuesday | 0 lv Ash Fork ar | 1130p Sunday
+300 » | 57 ar Prescott lv | 940p »
+800 » | 194 ar Phoenix lv | 500p »
+
+[equipment] No. 141--Denver to Pueblo. No. 14--Pueblo to La Junta. No. 3--La Junta to California. Daily. (California Limited.)
+Lounge Car | La Junta to Los Angeles. Barstow to Oakland. Los Angeles to San Diego.
+Sleeping Car | Denver to Los Angeles | 8-Section, Drawing-room, 2 Compartments
+Sleeping Car | Denver to Phoenix | 10-Section, 2 Drawing-room (on No. 47 from Ash Fork)
+Sleeping Car | La Junta to Oakland | 10-Section, Drawing-room, 2 Compartments
+Dining Car | La Junta to Los Angeles. Barstow to Oakland. Los Angeles to San Diego.
+Chair Car | Denver to Los Angeles. Barstow to Oakland. Los Angeles to San Diego.
+Cafe Lounge Car | Ash Fork to Phoenix
+[note] (For other equipment No. 3, La Junta to California, see Table F.)
+[equipment] No. 4--California to La Junta. No. 13--La Junta to Pueblo. No. 130--Pueblo to Denver. Daily. (California Limited.)
+Lounge Car | Los Angeles to La Junta. Oakland to Barstow. San Diego to Los Angeles.
+Sleeping Car | Los Angeles to Denver | 8-Section, Drawing-room, 2 Compartments
+Sleeping Car | Phoenix to Denver | 10-Section, 2 Drawing-room (on No. 42 to Ash Fork)
+Sleeping Car | Oakland to La Junta | 10-Section, Drawing-room, 2-Compartments
+Dining Car | Los Angeles to La Junta. Oakland to Barstow. San Diego to Los Angeles.
+Chair Car | Los Angeles to Denver. Oakland to Barstow. San Diego to Los Angeles.
+Cafe Lounge Car | Phoenix to Ash Fork
+[note] (For other equipment No. 4, California to La Junta, see Table F.)
+
+[table P] COLORADO, OKLAHOMA AND TEXAS--Via Newton.
+at: 0.11 0.49 0.95 0.76
+clock: Mountain to La Junta; Central from Dodge City
+text: EAST and SOUTH--Read down. NORTH and WEST--Read up.
+company: A.T.&S.F.Ry.
+cols: 101-10-27-15 Ex | 16-28-9-90 Ex
+days: Daily - | Daily -
+kind Ex,Ex@2 = example day
+105p Sunday | 0 lv Denver (Union Depot) ar | 200p Monday
+300p » | 75 lv Colorado Springs (Santa Fe Depot) ar | 1159 »
+400p » | 119 lv Pueblo (Union Depot) ar | 1045 »
+520p » | 183 lv La Junta ar | 845 »
+= (Central time.)
+1035p Sunday | 386 lv Dodge City ar | 550 Monday
+150 Monday | 553 ar Newton lv | 300 »
+205 » | 553 lv Newton ar | 225 »
+245 » | 580 ar Wichita lv | 150 »
+410 » | 631 ar Arkansas City lv | 1215 »
+800 » | 752 ar Oklahoma City lv | 915p Sunday
+940 » | 785 ar Purcell lv | 520p »
+= (G.C.&S.F.Ry.)
+1255p Monday | 956 ar Fort Worth lv | 200p Sunday
+---
+■105p Monday | 956 lv Fort Worth ar | ■150p Sunday
+■205p » | 987 ar Dallas lv | ■1245p Sunday
+---
+105p Monday | 956 lv Fort Worth ar | 150p Sunday
+143p » | 985 ar Cleburne lv | 116p »
+327p » | 1085 ar Temple lv | 1132 »
+- . | 1128 ar Milano lv | - .
+- . | 1161 ar Somerville lv | - .
+700p » | 1273 ar Houston lv | 800 »
+815p » | 1303 ar Galveston lv | 645 »
+
+[equipment] No. 101--Denver to Pueblo. No. 10--Pueblo to Newton. No. 27--Newton to Oklahoma City. No. 15--Oklahoma City to Galveston. Daily.
+Cafe-Observation Car | Denver to Dodge City | (Fred Harvey service.)
+Lounge Car | Oklahoma City to Galveston
+Sleeping Cars | Denver to Oklahoma City | 12-Section, Drawing-room
+Sleeping Cars | Oklahoma City to Galveston | 6-Section, 6 Roomettes, 4 Double Bedrooms, 24 Duplex Roomettes (on No. 15 from Chicago)
+Lunch-Counter Diner | Oklahoma City to Galveston | (Fred Harvey service.)
+Chair Car | Denver to Galveston (with changes)
+[equipment] No. 16--Galveston to Oklahoma City. No. 28--Oklahoma City to Newton. No. 9--Newton to Pueblo. No. 90--Pueblo to Denver. Daily.
+Lounge Car | Galveston to Oklahoma City
+Cafe-Observation Car | Dodge City to Denver | (Fred Harvey service.)
+Sleeping Car | Galveston to Oklahoma City | 6-Section, 6 Roomettes, 4 Double Bedrooms, 24 Duplex Roomettes (on No. 16 to Chicago)
+Lunch-Counter Diner | Galveston to Oklahoma City | (Fred Harvey service)
+Chair Car | Galveston to Denver (with changes)

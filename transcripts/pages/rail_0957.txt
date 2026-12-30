@@ -1,0 +1,171 @@
+format: 2
+page: rail_0957
+printed: 947
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+b = Stops to discharge paying passengers from beyond Chanute.
+c = Stops to discharge paying passengers from Kansas City and beyond, and receive paying passengers for Chanute and beyond.
+d = Stops to receive paying passengers for Wichita and beyond, and discharge paying passengers from Chicago.
+e = Stops to receive paying passengers for Kansas City and beyond.
+f = Flag stop.
+» = ditto: the example day above
+Sun = Sunday (example day)
+Mon = Monday (example day)
+
+[table L] CHICAGO, KANSAS CITY AND TULSA. WEST and SOUTH.
+at: 0.11 0.17 0.53 0.50
+clock: Central
+company: A.T.&S.F.Ry.
+cols: | 11-211 Ex 15-47 Ex 13 Ex
+reads: down
+days: | Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3 = example day
+kind 11-211 = Streamlined Train. No Extra Fare.
+kind 13 = Motor
+| 0 lv Chicago | 930 Sun 600p Sun . .
+| 38 lv Joliet | 1013 » 643p » . .
+| 90 lv Streator | 1058 » 728p » . .
+| 130 lv Chillicothe | 1135 » 805p » . .
+| 178 lv Galesburg | 1217p » 847p » . .
+| 233 lv Ft. Madison | 110p » 940p » . .
+| 313 lv La Plata | 240p » d- . . .
+| 347 lv Marceline | 315p » - . . .
+| 386 lv Carrollton | - . - . . .
+| 451 ar Kansas City | 500p » 130 Mon . .
+| 451 lv Kansas City | 520p » 200 » 600 Sun
+| 477 lv Olathe | - . f233 » 655 »
+| 509 lv Ottawa | 620p » 320 » 755 »
+| 534 lv Garnett | c649p » - . 838 »
+| 550 lv Colony | - . - . 902 »
+| 560 lv Iola | 717p » 450 » 919 »
+| 568 lv Humboldt | - . 458 » 930 »
+| 577 ar Chanute | 735p » 520 » 950 »
+| 577 lv Chanute | 737p » 535 » . .
+| 584 lv Earlton | - . 550 » . .
+| 591 lv Thayer | - . 601 » . .
+| 607 lv Cherryvale | 809p » 624 » . .
+| 616 ar Independence | 824p » 645 » . .
+| 616 lv Independence | 824p » 645 » . .
+| 633 ar Havana | - . 706 » . .
+| 639 ar Caney | 849p » 714 » . .
+| 647 ar Copan | - . 725 » . .
+| 653 ar Dewey | - . 734 » . .
+| 657 ar Bartlesville | 912p » 750 » . .
+| 675 ar Ramona | - . 813 » . .
+| 688 ar Collinsville | - . 828 » . .
+| 707 ar Tulsa | 1010p » 900 » . .
+
+[table L] CHICAGO, KANSAS CITY AND TULSA. NORTH and EAST.
+at: 0.53 0.16 0.95 0.49
+clock: Central
+company: A.T.&S.F.Ry.
+cols: | 212-12 Ex 48-4 Ex 14 Ex
+reads: down
+days: | Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3 = example day
+kind 212-12 = Streamlined Train. No Extra Fare.
+kind 14 = Motor
+| 0 lv Tulsa | 840 Sun 200p Sun . .
+| 19 lv Collinsville | - . 224p » . .
+| 32 lv Ramona | - . 239p » . .
+| 50 lv Bartlesville | 930 » 306p » . .
+| 54 lv Dewey | - . 312p » . .
+| 60 lv Copan | - . f320p » . .
+| 68 lv Caney | 951 » 330p » . .
+| 74 lv Havana | - . f338p » . .
+| 91 ar Independence | 1020 » 400p » . .
+| 91 lv Independence | 1020 » 400p » . .
+| 100 lv Cherryvale | 1033 » 415p » . .
+| 116 lv Thayer | - . 434p » . .
+| 123 lv Earlton | - . f445p » . .
+| 130 ar Chanute | 1108 » 458p » . .
+| 130 lv Chanute | 1110 » 503p » 345p Sun
+| 139 lv Humboldt | - . 514p » 402p »
+| 147 lv Iola | 1129 » 524p » 419p »
+| 157 lv Colony | - . - . 439p »
+| 173 lv Garnett | be » 553p » 506p »
+| 198 lv Ottawa | 1224p » 620p » 552p »
+| 230 lv Olathe | - . b- » 651p »
+| 256 ar Kansas City | 130p » 755p » 740p »
+| 256 lv Kansas City | 215p » 900p » . .
+| 321 ar Carrollton | - . 1030p » . .
+| 360 ar Marceline | 355p » 1115p » . .
+| 394 ar La Plata | 430p » 1205 Mon . .
+| 474 ar Ft. Madison | 555p » 210 » . .
+| 529 ar Galesburg | 640p » 315 » . .
+| 577 ar Chillicothe | 720p » 410 » . .
+| 617 ar Streator | 800p » 510 » . .
+| 669 ar Joliet | 850p » f619 » . .
+| 707 ar Chicago | 945p » 730 » . .
+
+[table L-connecting] CONNECTING TRAINS (Coffeyville)
+at: 0.11 0.52 0.53 0.54
+clock: Central
+cols: | - Ex - Ex - Ex
+reads: down
+kind Ex,Ex@2,Ex@3 = example day
+| 0 lv Cherryvale | 810p Sun . . . .
+| 17 ar Coffeyville | 845p » . . . .
+
+[table L-connecting] CONNECTING TRAINS (Wichita)
+at: 0.11 0.54 0.53 0.60
+clock: Central
+cols: | - Ex - Ex - Ex
+reads: down
+kind Ex,Ex@2,Ex@3 = example day
+| 0 lv Cherryvale | . . 1033 Mon . .
+| 17 lv Independence | . . 1050 » . .
+| 54 ar Moline | . . 1142 » . .
+| 98 ar Winfield (Main St.) | . . 100p » . .
+| 121 ar Mulvane | . . 137p » . .
+| 137 ar Wichita | . . 200p » . .
+
+[table L-connecting] CONNECTING TRAINS (North and East)
+at: 0.53 0.50 0.95 0.53
+clock: Central
+cols: | - Ex - Ex - Ex
+reads: down
+kind Ex,Ex@2,Ex@3 = example day
+| 0 lv Coffeyville | 1000 Sun . . . .
+| 17 ar Cherryvale | 1025 » . . . .
+
+[equipment] No. 11--Chicago to Kansas City (The Kansas Cityan, Lightweight Streamlined Train). No. 211--Kansas City to Tulsa (The Tulsan, Lightweight Streamlined Train)--Daily. Completely Air-Conditioned.
+Chair-Lounge Car | Chicago to Kansas City
+Chair Cars | Chicago to Kansas City
+Chair Cars | Chicago to Tulsa
+Dining Car | Chicago to Kansas City
+Dining Car | Kansas City to Tulsa
+Santa Fe Parlor-Observation Car | Chicago to Tulsa
+[note] Nos. 11-211 dining: Serving all meals (Fred Harvey service). Breakfast, $1.15 and up; Dinner, $1.50 and up. Also a la carte service.
+[equipment] No. 15--Chicago to Kansas City. No. 47--Kansas City to Tulsa--Daily (Oil Flyer).
+Lounge Car | Chicago to Kansas City
+Sleeping Car | Chicago to Tulsa | 8-Section, 2 Compartments, 2 Double Bedrooms
+Dining Car | Chicago to Kansas City (Fred Harvey service)
+Santa Fe Cafe-Observation Car | Kansas City to Tulsa
+Chair Car | Chicago to Kansas City
+Chair Car | Kansas City to Tulsa
+[equipment] No. 13--Kansas City to Chanute--Daily.
+Motor Car | Kansas City to Chanute | (Not Air-Conditioned.)
+[equipment] No. 212--Tulsa to Kansas City (The Tulsan, Lightweight Streamlined Train). No. 12--Kansas City to Chicago (The Chicagoan Lightweight Streamlined Train)--Daily. Completely Air-Conditioned.
+Chair-Lounge Car | Kansas City to Chicago
+Chair Cars | Tulsa to Chicago
+Chair Cars | Kansas City to Chicago
+Dining Car | Tulsa to Kansas City
+Dining Car | Kansas City to Chicago
+Santa Fe Parlor-Observation Car | Tulsa to Chicago
+[note] Nos. 212-12 dining: Serving all meals (Fred Harvey service). Breakfast, $1.15 and up; Dinner, $1.50 and up. Also a la carte service.
+[equipment] No. 48--Tulsa to Kansas City. No. 4--Kansas City to Chicago--Daily (Oil Flyer).
+Lounge Car | Kansas City to Chicago
+Sleeping Car | Tulsa to Chicago | 8-Section, 2 Compartments, 2 Double Bedrooms
+Sleeping Car | Kansas City to Chicago | 8-Section, Drawing-room, 2 Compartments--6 Compartments, 3 Drawing-room
+Sleeping Car | Kansas City to Chicago | 10-Section, Lounge
+Sleeping Car | Kansas City to Chicago | 24-Duplex Roomettes
+Santa Fe Cafe-Observation Car | Tulsa to Kansas City (Fred Harvey service)
+Dining Car | Kansas City to Chicago (Fred Harvey service)
+Chair Car | Tulsa to Kansas City
+Chair Car | Kansas City to Chicago
+[equipment] No. 14--Chanute to Kansas City--Daily.
+Motor Car | Chanute to Kansas City | (Not Air-Conditioned)

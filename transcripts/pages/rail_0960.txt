@@ -1,0 +1,122 @@
+format: 2
+page: rail_0960
+printed: 950
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily.
+♮ = Via Texas motor coaches.
+» = ditto: the example day above
+Su = Sunday (example day)
+Mo = Monday (example day)
+Tu = Tuesday (example day)
+
+[table Q] CHICAGO, KANSAS CITY, OKLAHOMA AND TEXAS
+at: 0.11 0.14 0.95 0.39
+clock: Central
+cols: 1-5 Ex 15 Ex 23-27 Ex 11-111 Ex | 112-12 Ex 6-2 Ex 16 Ex 28-24 Ex
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7,Ex@8 = example day
+*900p Su *600p Su *1201p Su *930 Su | 0 lv Chicago (C.T.) (Santa Fe) ar | 945p Mo 845 Tu 900 Mo 330p Mo
+715 Mo 130 Mo 915p » 500p » | 451 ar Kansas City lv | 215p » 1045p Mo 130 » 700 »
+800 » 150 » 940p » 515p » | 451 lv Kansas City ar | 200p » 1015p » 110 » 650 »
+925 » . . 1110p » 625p » | 517 lv Topeka lv | 1245p » 845p » . . . .
+1230p » 500 Mo 205 Mo 842p » | 636 lv Newton lv | 1035 » 610p » 1010p Su 245 Mo
+120p » 535 » 255 » 915p » | 663 lv Wichita lv | 955 » 510p » 930p » 150 »
+225p » 640 » 410 » 1015p » | 715 ar Arkansas City lv | 902 » 350p » 822p » 1215 »
+438p » 825 » 645 » 1156p » | 804 ar Guthrie lv | 722 » 145p » 638p » 955p Su
+525p » 900 » 800 » 1235 Mo | 835 ar Oklahoma City lv | 645 » 100p » 600p » 915p »
+630p » 945 » . . 150 » | 868 lv Purcell (G.C.&S.F.) lv | 455 » 1202p » 520p » . .
+1025p » 1255p » . . 650 » | 1040 ar Fort Worth lv | *1110p Su *800 » *200p » . .
+---
+♮1110p Mo ♮105p Mo . . 715 Mo | 1040 lv Fort Worth (G.C.&S.F.) ar | 1015p Su ♮745 Mo ♮150p Su . .
+♮1225 Tu ♮205p » . . 800 » | 1071 ar Dallas lv | 930p » ♮645 » ♮1245p » . .
+---
+930p Mo . . . . . . | 0 lv Dallas (G.C.&S.F.) ar | . . . . . . . .
+1015p » . . . . . . | 31 ar Fort Worth lv | . . . . . . . .
+---
+1100p Mo . . . . . . | 0 lv Fort Worth (G.C.&S.F.) ar | . . 615 Mo . . . .
+430 Tu . . . . . . | 142 ar Brownwood lv | . . 1245 » . . . .
+---
+1055p Mo 105p Mo . . . . | 1040 lv Ft. Worth (G.C.&S.F.) ar | . . 740 Mo 150p Su . .
+235 Tu 329p » . . . . | 1168 lv Temple ar | . . 340 » 1130 » . .
+343 » - . . . . . | 1212 ar Milano lv | . . 228 » - . . .
+445 » - . . . . . | 1244 ar Somerville lv | . . 130 » - . . .
+810 » 700p » . . . . | 1357 ar Houston lv | . . 1015p Su 800 » . .
+1005 » 815p » . . . . | 1410 ar Galveston lv | . . *830p » *645 » . .
+---
+1100p Mo . . . . 1010 Mo | 0 lv Ft. Worth (M.-K.-T.) ar | 840p Su 710 Mo . . . .
+745 Tu . . . . 535p » | 280 ar San Antonio lv | *1230p » *1100p Su . . . .
+
+[equipment] No. 11--Chicago to Oklahoma City. No. 111--Oklahoma City to Dallas--Daily (The Kansas Cityan). No Extra Fare. Lightweight Streamlined Train. Completely Air-Conditioned.
+Chair Lounge Car | Chicago to Oklahoma City | Radio
+Chair Cars | Chicago to Oklahoma City
+Chair Cars | Chicago to Dallas
+Dining Car | Chicago to Oklahoma City. Serves all meals. (Fred Harvey service.) Breakfast $1.15 and up; Dinner $1.50 and up.
+Sleeping Car | Chicago to Dallas | 6 Roomettes, 6-Section, 4 Double Bedrooms
+Sleeping Car | Kansas City to Dallas | 8-Section, 2 Compartments, 2 Double Bedrooms
+Sleeping Car | Oklahoma City to Dallas | 14-Section
+Santa Fe Parlor-Observation Car | Chicago to Kansas City
+[equipment] No. 23--Chicago to Kansas City. No. 27--Kansas City to Oklahoma City--Daily (The Antelope).
+Lounge Car | Chicago to Kansas City
+Sleeping Car | Chicago to Kansas City | 10-Sec., D.R., 2 Compts.
+Sleeping Car | Kansas City to Oklahoma City | 14-Section
+Sleeping Car | Kansas City to Wichita | 12-Sec., D.R. (May be occupied at Wichita until 8 00 a.m.)
+Sleeping Car | Denver to Oklahoma City | 12-Section, Drawing-room (on No. 101-10 to Newton)
+Sleeping Car | Los Angeles to Oklahoma City | 6-Section, 6 Roomettes, 4 Double Bedrooms (on No. 24 to Wichita)
+Dining Car | Chicago to Kansas City. (Fred Harvey service)
+Chair Car | Chicago to Kansas City
+Chair Car | Kansas City to Oklahoma City
+[equipment] No. 15--Chicago to Galveston--Daily (Texas Chief).
+Lounge Car | Chicago to Galveston | Radio
+Sleeping Car | Chicago to Galveston | 24 Duplex Roomettes
+Sleeping Car | Chicago to Galveston | 6-Sec. D.R., 4 Double Bedrooms
+Sleeping Car | Chicago to Wichita | 6 Roomettes, 6-Section, 4 Double Bedrooms
+Sleeping Car | Chicago to Oklahoma City | 6 Double Bedrooms, 2 Drawing-room, 2 Compartments
+Sleeping Car | Chicago to Tulsa | 8-Section, 2 Compartments, 2 Double Bedrooms
+Lunch-Counter Diner | Chicago to Galveston
+Chair Cars | Chicago to Galveston. (Ladies' Lounge and Men's Dressing-room.)
+[equipment] No. 1--Chicago to Newton. No. 5--Newton to Galveston--Daily (The Scout-Ranger).
+Lounge Car | Chicago to Newton
+Sleeping Car | Chicago to Galveston | 10-Section, Drawing-room, 2 Compartments
+Sleeping Car | Chicago to Newton | 8-Section, Drawing-room, 2 Compartments
+Dining Car | Chicago to Newton. (Fred Harvey service.)
+Dining Car | Newton to Fort Worth. (Fred Harvey service.)
+Chair Car | Chicago to Newton
+Chair Car | Newton to Galveston
+[equipment] No. 112--Dallas to Oklahoma City. No. 12--Oklahoma City to Chicago--Daily (The Chicago Express). No Extra Fare. Lightweight Streamlined Train. Completely Air-Conditioned.
+Chair Lounge Car | Oklahoma City to Chicago | Radio
+Chair Cars | Oklahoma City to Chicago
+Chair Cars | Dallas to Chicago
+Dining Car | Oklahoma City to Chicago. Serves all meals. (Fred Harvey service.) Breakfast $1.15 and up; Dinner $1.50 and up.
+Sleeping Car | Dallas to Chicago | 6 Roomettes, 6-Sections, 4 Double Bedrooms
+Sleeping Car | Dallas to Kansas City | 8-Section, 2 Compartments, 2 Double Bedrooms
+Sleeping Car | Dallas to Oklahoma City | 14-Section
+Santa Fe Parlor-Observation Car | Kansas City to Chicago
+[equipment] No. 6--Galveston to Newton. No. 2--Newton to Chicago--Daily (The Ranger).
+Lounge Car | Newton to Chicago
+Sleeping Car | Galveston to Chicago | 10-Section, Drawing-room, 2 Compartments
+Sleeping Car | Newton to Chicago | 8-Section, Drawing-room, 2 Compartments
+Dining Car | Fort Worth to Newton. (Fred Harvey service.)
+Dining Car | Newton to Chicago. (Fred Harvey service.)
+Chair Car | Galveston to Newton
+Chair Car | Newton to Chicago
+[equipment] No. 16--Galveston to Chicago--Daily (Texas Chief).
+Lounge Car | Galveston to Chicago | Radio
+Sleeping Car | Galveston to Chicago | 6-Sec., D.R., 4 Double Bedrooms
+Sleeping Car | Galveston to Chicago | 24 Duplex Roomettes
+Sleeping Car | Oklahoma City to Chicago | 6 Double Bedrooms, 2 Drawing-room, 2 Compartments
+Sleeping Car | Wichita to Chicago | 6 Roomettes, 6-Section, 4 Double Bedrooms
+Lunch-Counter Diner | Galveston to Chicago. (Fred Harvey service.)
+Chair Cars | Galveston to Chicago. (Ladies' Lounge and Men's Dressing-room.)
+[equipment] No. 28--Oklahoma City to Kansas City. No. 24--Kansas City to Chicago--Daily (The Antelope).
+Lounge Car | Kansas City to Chicago
+Sleeping Car | Oklahoma City to Kansas City | 14-Section
+Sleeping Car | Oklahoma City to Denver | 12-Section, Drawing-room (on No. 9-90 from Newton)
+Sleeping Car | Oklahoma City to Los Angeles | 6-Section, 6 Roomettes, 4 Double Bedrooms (on No. 23 from Wichita)
+Sleeping Car | Kansas City to Chicago | 10-Section, D.R., 2 Compt.
+Sleeping Car | Wichita to Kansas City | 12-Sec., D.R. (Open 9 30 p.m.)
+Dining Car | Kansas City to Chicago. (Fred Harvey service.)
+Chair Car | Oklahoma City to Kansas City
+Chair Car | Kansas City to Chicago
