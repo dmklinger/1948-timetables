@@ -1,0 +1,212 @@
+format: 2
+page: rail_0883
+printed: 873
+kind: timetable, equipment
+company: Southern Pacific
+text: Southern Pacific Lines. OVERLAND ROUTE.
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+
+[signs]
+★ = Regular cars are air-conditioned.
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily except Monday.
+f = Flag stop.
+k = Saturday only.
+z = Stops on signal to take revenue passengers for Sparks or beyond.
+♯ = Stops on signal to discharge revenue passengers from Ogden and beyond.
+Ψ = Mixed.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[note] C. D. S. T. — California "Daylight Saving" time. P. S. T.—Pacific Standard time.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 17] San Francisco, Sacramento, Reno, Hazen, Mina
+at: 0.10 0.18 0.43 0.41
+date: 1948-03
+clock: Cal. Daylight Saving; from Sparks Pacific Standard
+cols: 28-Ψ606 | Ψ605-23
+= LVE.] (Cal.Day.Sav.T.) [ARR.
+*1200p | 0 San Francisco (Mkt.St.) {+ ♁} | *950
+1230p | 4 Oakland Pier {+ ♁} ar | 905
+240p | 92 lv Sacramento {+ ♁} ar | 605
+*740p | 245 arr Reno {+ ♁} lve | *1150p
+†1000p | 245 lve Reno (C.D.S.T.) arr | †850p
+f905p | 248 Sparks (P.S.T.) | f740p
+1021p | 279 Fernley {♁} | 628p
+1115p | 291 Hazen {+ ♁} | 610p
+- | 295 Bango | f530p
+f1257 | 319 Churchill {♁} | f414p
+†146 | 331 Wabuska {+ ♁} | 340p
+¶309 | 357 Schurz {♁} | 223p
+450 | 387 Thorne {♁} | 100p
+607 | 411 Luning | 1155
+¶635 | 420 Mina (P.S.T.) {♁} | †1130
+= ARRIVE] [LEAVE
+
+[table 19] Lake Tahoe. San Francisco, Sacramento, Truckee
+at: 0.43 0.18 0.93 0.41
+date: 1948-03
+clock: Cal. Daylight Saving
+cols: 26 22 24 28 | 21 23 27
+PM PM PM Noon | ^ LVE.] (Cal. Day. Sav. time.) [ARR. | AM AM PM
+*900p *835p *800p *1200p | San Francisco (Market St.) {+} | 650 950 758p
+955p 905p 835p 1230p | lve Oakland Pier {+} arr | 600 905 720p
+1006p 914p 844p 1238p | lve Oakland (16th St) {+} arr | 550 858 712p
+1018p 924p 854p 1247p | lv Berkeley (University Ave.) {+} ar | 530 846 701p
+1032p 936p 906p 1256p | lve Richmond {+} arr | 510 828 ♯649p
+1115p 1014p 945p - | lve Martinez {+} lve | - 740 -
+f1207 - z1033p - | lve Dixon {+} lve | - ♯653 -
+1230 1120p 1054p - | lve Davis lve | f336 ♯643 -
+1255 1145p 1120p 235p | arr Sacramento {+} lve | 320 625 515p
+130 1210 1140p 240p | lve Sacramento arr | 250 605 510p
+- - - - | lve Planehaven arr | - - -
+225 1255 1225 317p | lve Roseville {+} lve | 210 530 439p
+- - - - | lve Newcastle lve | - ♯448 -
+310 - 101 - | lve Auburn lve | - 438 -
+410 210 145 417p | lve Colfax {+} lve | 1246 355 -
+- - - - | lve Dutch Flat lve | - ♯- -
+- - - - | lve Cisco lve | - ♯- -
+715 500 f430 640p | Truckee {+} | *1025p *101 *109p
+AM AM AM PM | ^ ARRIVE] [LEAVE | PM AM PM
+
+[table 18] San Francisco, Sacramento and Reno
+at: 0.10 0.41 0.51 0.53
+date: 1948-03
+clock: Cal. Daylight Saving
+cols: 26 | 23
+= LEAVE] (Cal. Day. Sav. T.) [ARRIVE
+*900p | San Francisco (Mkt.St.) {+} | 950
+955p | Oakland Pier {+} arr | 905
+1006p | Oakland (16th Street) {+} | 858
+1018p | Berkeley (University Ave.) {+} | 846
+1032p | Richmond {+} | 828
+1115p | Martinez {+} | 740
+1255 | arr Sacramento {+} lve | 625
+130 | lve Sacramento arr | 605
+900 | arr Reno {+} lve | *1150p
+
+[equipment] Table 18
+Standard Sleeper | ★San Francisco to Reno | Sections, Drawing-room | on Train 26, returns on Train 23
+
+[table 20] Reno, Alturas and Klamath Falls
+at: 0.10 0.53 0.43 0.65
+date: 1948-03
+clock: Cal. Daylight Saving
+company: P. G. L. Bus
+cols: - | -
+kind #1,#2 = Bus
+*745 | lve Reno {+} arr | 600p
+1159 | Ravendale | 200p
+1230p | Madeline {+ ♁} | 130p
+1255p | Likely {+ ♁} | 100p
+130p | arr Alturas {+ ♁} lve | 1230p
+230p | lve Alturas arr | 1130
+300p | Canby | 1100
+450p | Merrill | 907
+530p | arr Klamath Falls {+} lve | *830
+
+[table 21] Truckee-Lake Tahoe
+at: 0.10 0.65 0.43 0.71
+date: 1948-03
+cols: -
+kind #1 = Bus
+= [LEAVE
+*800 | 0 Truckee {+ ♁}
+840 | 14.7 Lake Tahoe {♁}
+= [ARRIVE
+
+[table 21] Truckee-Lake Tahoe (from Lake Tahoe)
+at: 0.10 0.71 0.43 0.76
+date: 1948-03
+cols: -
+kind #1 = Bus
+= [LEAVE
+*830p | Lake Tahoe
+910p | Truckee
+= [ARRIVE
+
+[table 22] Alturas and Lakeview
+at: 0.10 0.76 0.43 0.86
+date: 1947-08
+cols: - | -
+kind #1,#2 = Bus
+*200p | 0 lve Alturas {+} arr | 945
+. | 21 Davis Creek | .
+. | 33 Willow Ranch {+} | .
+. | 40 Fairport | .
+400p | 54 arr Lakeview {+} lve | *745
+
+[table 23] Reno-Susanville-Westwood
+at: 0.10 0.86 0.43 0.95
+date: 1947-08
+company: Mt. Lassen Transit Co.
+cols: - - - | - - -
+kind #1,#2,#3,#4,#5,#6 = Bus
+PM PM AM | ^ (Mt. Lassen Transit Co.) | AM PM PM
+*1100p *315p *815 | lve Reno {+} arr | 1010 415p 710p
+200 615p 1100 | arr Susanville {+} lve | *700 140p *400p
+AM PM 1100 | lve Susanville arr | AM 140p PM
+. . 1205p | Westwood | . *1230p .
+. . PM | ^ ARRIVE] [LEAVE | . PM .
+
+[table 25] Woodland and Grace
+at: 0.43 0.53 0.70 0.58
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Woodland | .
+. | 9.1 Knights Landing | .
+. | 11.6 Grace | .
+
+[table 26] Yuba City Branch
+at: 0.43 0.58 0.70 0.64
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Wilson | .
+. | 11.2 Yuba City | .
+. | 14.4 Berg | .
+
+[table 27] Oroville Branch
+at: 0.43 0.64 0.70 0.70
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Marysville | .
+. | 12.3 Honcut | .
+. | 19.8 Palermo | .
+. | 25.2 Oroville | .
+
+[table 28] Sacramento and Placerville
+at: 0.43 0.70 0.70 0.79
+date: 1947-09
+cols: - - - | - - -
+kind #1,#2,#3,#4,#5,#6 = Bus
+PM PM AM | ^ LEAVE] ]ARRIVE | AM PM PM
+*555p *215p *925 | Sacramento {+} | 900 330p 740p
+630p 250p 1000 | Folsom | 825 255p 700p
+710p 330p 1040 | El Dorado | 745 215p 620p
+715p 335p 1050 | Diamond Springs | 740 210p 615p
+725p 345p 1055 | Placerville | *730 *200p *605p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 29] Sacramento and Isleton
+at: 0.43 0.79 0.70 0.88
+cols: - | -
+. | ^ LEAVE] [ARRIVE | .
+. | 0 Sacramento | .
+. | 9 Freeport | .
+. | 17 Hood | .
+. | 25 Walnut Grove | .
+. | 34 Isleton | .
+. | ^ ARRIVE] [LEAVE | .
+
+[table 30] Hazen and Fallon
+at: 0.43 0.88 0.70 0.95
+date: 1947-07-06
+cols: 602 | 603
+kind 602,603 = Mixed
+AM | ^ LEAVE] [ARRIVE | PM
+†745 | 0 Hazen {+ ♁} | 1220p
+820 | 16 Fallon {+ ♁} | †1145
+AM | ^ ARRIVE] [LEAVE | AM

@@ -1,0 +1,224 @@
+format: 2
+page: rail_0887
+printed: 877
+kind: timetable
+company: Southern Pacific
+text: Southern Pacific Lines. NORTHBOUND. Table 35—SHASTA ROUTE.
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+
+[signs]
+* = Daily
+a = stops on signal to leave pay passengers from Eugene and beyond
+c = stops on signal to leave passengers from Gerber and beyond, and to take for Eugene or beyond
+d = stops on signal to take revenue passengers for Woodland or beyond
+f = flag stop
+g = stops to take revenue passengers for Portland and beyond
+o = stops to leave pay passengers from Sacramento or beyond, and to take for Klamath Falls and beyond
+p = stops to leave pay passengers from Klamath Falls and beyond
+q = stops on signal to take for Eugene or beyond and to leave from Klamath Falls or beyond
+u = stops on signal to leave pay passengers from Davis or beyond
+v = stops to receive passengers for Black Butte or beyond
+x = stops to discharge pay passengers from Davis or beyond or to receive for Portland and beyond
+✓ = Stops on flag to take pay passengers for Eugene or beyond.
+Ψ = Stops on signal to receive for Klamath Falls and beyond.
+■ = Bus connection.
+♯ = Stops to discharge from Gerber and beyond.
+● = Stops on signal to leave from Crescent Lake or beyond and to take for Eugene and beyond.
+◆ = S. P. rail tickets will be honored on Pacific Greyhound buses taking passengers from trains at Dunsmuir for Siskiyou Line points.
+♮ = Pacific Greyhound daily bus makes connection with trains at Dunsmuir, Cal.
+▲ = Gateway to Hollywood, Beverly Hills, Santa Monica and Pasadena; taxi service available.
+△ = Stops May 15 to September 30 to discharge pay passengers from Redding or beyond and to take for Klamath Falls and beyond.
+◈ = P. G. L. bus leaves Yreka 8 58 p.m.
+⁚ (two dots) = Stops on flag to leave from Davis and west, also take for Dunsmuir and beyond.
+
+[note] C.D.S.T.—California "Daylight Saving" time. P.S.T.—Pacific Standard time.
+
+[table 35] San Francisco to Klamath Falls (Shasta Route, Northbound)
+at: 0.10 0.16 0.54 0.89
+date: 1948-03
+clock: Cal. Daylight Saving
+reads: down
+cols: | Bus 224-202 224-16 14 12 20 328
+kind Bus = Bus
+| (Cal. "Daylight Sav." time.) [LVE | . AM AM PM PM PM .
+| 0 San Francisco (Market St.) | . *720 *720 *500p *600p *900p .
+| 4 Oakland Pier (Ferry) arr | . 740 740 520p 620p 920p .
+| 4 Oakland Pier lve | . 747 747 530p 635p 945p .
+| 6 Oakland (16th Street) | . 753 753 539p 643p 955p .
+| 9 Berkeley (University Ave.) | . 801 801 549p 651p 1007p .
+| 15 Richmond | . - - - ✓700p 1021p .
+| 29 Crockett (To Vallejo) | . 829 829 619p 721p 1047p .
+| 35 Martinez (To Benicia) | . 838 838 653p - 1102p .
+| 52 Suisun-Fairfield | . 900 900 - - 1125p .
+| 71 Dixon | . - - - - d1144p .
+| 79 Davis arr | . 930 930 728p 820p 1200p .
+| 92 Sacramento arr | . 950 950 . . . .
+---
+| [LEAVE | . PM PM . . AM .
+| 0 Los Angeles | . *730p *730p . . *825 .
+| 6 Glendale {▲} | . 753p 753p . . 843 .
+| 170 Bakersfield | . 115 115 . . 116p .
+| 277 Fresno | . 400 400 . . 328p .
+| 332 Merced | . 515 515 . . 430p .
+| 399 Stockton | . 710 710 . . 610p .
+| 448 Sacramento arr | . 830 830 . . 730p .
+---
+| 0 Sacramento lve | . 1005 . . . . .
+| 18 Roseville | . 1043 . . . . .
+| 24 Whitney | . - . . . . .
+| 28 Lincoln | . 1058 . . . . .
+| 36 Sheridan | . - . . . . .
+| 39 Wheatland | . 1116 . . . . .
+| 52 Marysville | . 1144 . . . . .
+| 56 Berg | . - . . . . .
+| 63 Live Oak | . 1201p . . . . .
+| 69 Gridley | . 1209p . . . . .
+| 73 Biggs | . 1219p . . . . .
+| 79 Richvale | . 1230p . . . . .
+| 83 Nelson | . - . . . . .
+| 89 Durham | . f1244p . . . . .
+| 95 Chico | . 106p . . . . .
+| 114 Vina | . f133p . . . . .
+| 121 Los Molinos | . f145p . . . . .
+| 123 Tehama arr | . - . PM PM *PM .
+---
+| 448 Sacramento lve | . . *1130 ■645p ■645p ■1105p .
+| 461 Davis arr | . . 1150 ■715p ■715p ■1127p .
+---
+| 79 Davis lve | . . 1155 735p 825p 1235 .
+| 88 Woodland | . . 1215p f749p - 1252 .
+| 93 Yolo | . . - - - - .
+| 99 Zamora | . . - - - - .
+| 106 Dunnigan | . . - - - - .
+| 111 Harrington | . . - - - - .
+| 117 Arbuckle | . . 1253p - - f126 .
+| 127 Williams | . . 108p - - 141 .
+| 132 Cortena | . . - - - - .
+| 136 Maxwell | . . - - - f153 .
+| 141 Delavan | . . - - - - .
+| 145 Norman | . . - - - - .
+| 152 Willows | . . 146p ⁚850p - 223 .
+| 160 Artois | . . - - - - .
+| 168 Orland | . . 210p ⁚908p - 302 .
+| 176 Kirkwood | . . - - - - .
+| 182 Corning | . . 232p - - 335 .
+| 185 Richfield | . . - - - - .
+| 190 Tehama arr | . . - - - - .
+---
+| 190 Tehama lve | . - - - - - .
+| 191 Gerber arr | . 200p 255p 940p 1020p 415 .
+| 191 Gerber lve | . PM 325p 950p 1030p 430 .
+| 201 Red Bluff | . . 350p ⁚1004p - 452 .
+| 218 Cottonwood | . . ♯Ψ - - 519 .
+| 225 Anderson | . . 427p - - 531 .
+| 236 Redding | . . 450p f1045p f1125p 610 .
+| 267 Delta | . . f550p - - 710 .
+| 271 Lamoine | . . - - - v- .
+| 286 Castella | . . - - - f800 .
+| 290 Castle Crag | ◆ . - - - v- .
+| 293 Dunsmuir arr | PM . 700p 1230 110 820 AM
+| 293 Dunsmuir lve | *715p . 720p 1255 120 840 *150
+| 296 Shasta Springs | f- . △- - - uΨ -
+| 307 Mt. Shasta | 733p . 810p - - 935 240
+| 316 Black Butte | PM . o825p - - - 300
+| 339 Grass Lake | . . f912p - - - AM
+| 351 Leaf | . . 936p - - 1104 .
+| 352 Bray | . . - - - f1108 .
+| 364 Mt. Hebron | . . - - - f1126 .
+| 367 Macdoel | . . f958p - - 1132 .
+| 377 Dorris, Cal. | . . 1011p - - 1150 .
+| 385 Worden, Ore | . . - - - - .
+| 400 Klamath Falls | . . 1050p 400 425 1230p .
+| (Cal. "Daylight Sav." time) [ARR. | . . PM AM AM PM .
+[note] Sideways in column Bus, rows Delavan to Castella: Siskiyou Line Bus connects with 16. ◆
+[note] Sideways in column 224-202, rows Woodland to Corning: Train 202, Via Marysville. (It runs by the Marysville block, not through Woodland and Orland.)
+[note] Sideways in the Sacramento-Marysville block: column 224-16 West Coast. Column 14 Beaver—Economy type train. Column 12 Cascade. All Pullman. Column 20 Klamath. (These trains do not run by way of Marysville.)
+[note] Sideways in column 328: rows Tehama to Castle Crag: Connects with No. 14. Rows Leaf to Klamath Falls: Shasta. To Grants Pass.
+
+[table 35] Klamath Falls to Portland (Shasta Route, Northbound)
+at: 0.54 0.16 0.93 0.82
+date: 1948-03
+clock: Pacific Standard; Black Butte to Ashland ar Cal. Daylight Saving
+reads: down
+cols: | 330 224-16 14 12 20 328
+| (P. S. T.) [LEAVE | . PM AM AM AM .
+| 400 Klamath Falls | . *1005p *310 *335 *1145 .
+| 409 Algoma | . q1021p - - c1201p .
+| 416 Modoc Point | . q1031p - - c1212p .
+| 427 Chiloquin | . 1045p - - 1229p .
+| 428 Pine Ridge | . - - - - .
+| 432 Braymill | . - - - - .
+| 441 Kirk | . f1107p - - c1253p .
+| 459 Mazama | . - - - c120p .
+| 463 Yamsay | . - - - - .
+| 474 Chemult | . f1205 - u501 138p .
+| 499 Crescent Lake arr | . 1245 505 530 220p .
+| 507 Cascade Summit | . q101 - - f242p .
+| 540 McCredie Springs | . - - - ●403p .
+| 551 Oakridge | . 237 - - 429p .
+| 553 Westfir | . q- - - f- .
+| 574 Lowell | . - - - c- .
+| 590 Springfield | . - - - c526p .
+| 594 Eugene (Pac. Stand. time.) arr | . 355 755 815 535p AM
+---
+| 0 Black Butte, Cal. (C.D.S.T.) lve | . ◆ . . . *305
+| 4 Weed | . ♮756p . . . 322
+| 9 Edgewood | . . . . . 335
+| 17 Gazelle | . 823p . . . 348
+| 25 Grenada | . . . . . 401
+| 32 Montague (To Yreka) | . ◈ . . . 425
+| 42 Ager | . . . . . f455
+| 49 Hornbrook | . 924p . . . 520
+| 58 Hilt, Cal. | . f- . . . 548
+| 68 Siskiyou, Ore | . f- . . . 620
+| 85 Ashland (Cal.Day.Sav.time.) ar | PM 1037p . . . 710
+| 85 Ashland (Pac.Stand.time.) lve | *600p 937p . . . 620
+| 98 Medford | 640p 943p . . . 700
+| 102 Central Point | 647p 1014p . . . 708
+| 113 Gold Hill | 707p 1032p . . . f720
+| 121 Rogue River | f718p 1047p . . . f740
+| 130 Grants Pass | 743p ♮1104p . . . 755
+| 139 Merlin | f805p PM . . . AM
+| 150 Leland | f831p . . . . .
+| 164 Glendale | 910p . . . . .
+| 178 West Fork | f941p . . . . .
+| 200 Riddle | 1031p . . . . .
+| 206 Myrtle Creek | 1047p . . . . .
+| 218 Dillard | f1110p . . . . .
+| 229 Roseburg | 1146p . . . . .
+| 237 Wilbur | f1206 . . . . .
+| 242 Sutherlin | f1216 . . . . .
+| 245 Oakland | f1224 . . . . .
+| 260 Yoncalla | f1254 . . . . .
+| 265 Drain | f108 . . . . .
+| 283 Cottage Grove | 156 . . . . .
+| 292 Creswell | f215 . . . . .
+| 297 Goshen | f224 . . . . .
+| 303 Eugene arr | 237 . . . . .
+---
+| 594 Eugene lve | 300 410 805 825 550p .
+| 607 Junction City | f- - - - f611p .
+| 612 Harrisburg | f332 - - - - .
+| 620 Halsey | f343 - - - ag .
+| 626 Shedd | f350 - - - - .
+| 631 Tangent | f357 - - - - .
+| 638 Albany | 420 510 856 u916 711p .
+| 646 Jefferson | f437 - - - - .
+| 651 Marion | f445 - - - - .
+| 657 Turner | f453 - - - - .
+| 665 Salem | 520 555 928 948 757p .
+| 670 Chemawa | f- p- - - ag .
+| 674 Brooks | f538 - - - - .
+| 679 Gervais | f545 - - - - .
+| 682 Woodburn | 558 p619 - - 830p .
+| 685 Hubbard | f603 - - - - .
+| 690 Aurora | - - - - - .
+| 693 Canby | 618 p638 - - f849p .
+| 702 Oregon City | 637 p655 - - 905p .
+| 707 Clackamas | f648 - - - - .
+| 718 Portland (Pacific Stand. time.) | 725 740 1115 1130 950p .
+| ARRIVE | AM AM AM AM PM .
+[note] Sideways in column 328, rows Klamath Falls to Springfield: Shasta. Connects with No. 14 at Dunsmuir.
+[note] Sideways in column 330, rows Edgewood to Siskiyou: Rogue River.
+[note] Sideways, rows Merlin to Eugene arr: column 224-16 West Coast, Via Cascade Line. Column 14 Beaver—Economy type train, Via Cascade Line. Column 12 Cascade, Via Cascade Line. All Pullman. Column 20 Klamath, Via Cascade Line.
+[note] Column 224-16 from Black Butte to Grants Pass is the connecting Greyhound bus (signs ◆ ♮).

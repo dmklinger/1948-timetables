@@ -1,0 +1,205 @@
+format: 2
+page: rail_0885
+printed: 875
+kind: timetable, equipment
+company: Southern Pacific
+text: Southern Pacific Lines. Table 33—SHASTA ROUTE—Northbound
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+
+[signs]
+f = Flag stop.
+★ = Regularly assigned cars are air-conditioned.
+Mo = Monday (example day)
+Tu = Tuesday (example day)
+We = Wednesday (example day)
+Th = Thursday (example day)
+Fr = Friday (example day)
+Sa = Saturday (example day)
+Su = Sunday (example day)
+
+[note] C. D. S. T.—California "Daylight Saving" time. P. S. T.—Pacific Standard time.
+
+[table 33] Train 12—CASCADE
+at: 0.10 0.18 0.52 0.31
+clock: Cal. Daylight Saving; from Eugene Pacific Standard
+reads: down
+cols: | 12 Ex1 Ex2 Ex3 Ex4 Ex5 Ex6 Ex7
+kind Ex1,Ex2,Ex3,Ex4,Ex5,Ex6,Ex7 = example day
+name 12 = CASCADE
+| Lve. San Francisco (Market St.) (S. P.) | 600p Mo Tu We Th Fr Sa Su
+| Lve. Oakland Pier | 635p Mo Tu We Th Fr Sa Su
+| Lve. Oakland (16th St.) | 643p Mo Tu We Th Fr Sa Su
+| Lve. Davis | 825p Mo Tu We Th Fr Sa Su
+| Lve. Redding | f1125p Mo Tu We Th Fr Sa Su
+| Lve. Dunsmuir | 120 Tu We Th Fr Sa Su Mo
+| Arr. Klamath Falls (Cal.D.S.T.) | 425 Tu We Th Fr Sa Su Mo
+| Arr. Eugene (Pac.Stand.time.) | 815 Tu We Th Fr Sa Su Mo
+| Lve. Eugene | 825 Tu We Th Fr Sa Su Mo
+| Arr. Portland | 1130 Tu We Th Fr Sa Su Mo
+---
+| Lve. Portland | 1201p Tu We Th Fr Sa Su Mo
+| Arr. Tacoma | 311p Tu We Th Fr Sa Su Mo
+| Arr. Seattle (King Street) | 410p Tu We Th Fr Sa Su Mo
+
+[table 33] No. 14—BEAVER—Economy Type Train
+at: 0.10 0.31 0.52 0.43
+clock: Cal. Daylight Saving; from Eugene Pacific Standard
+reads: down
+cols: | 14 Ex1 Ex2 Ex3 Ex4 Ex5 Ex6 Ex7
+kind Ex1,Ex2,Ex3,Ex4,Ex5,Ex6,Ex7 = example day
+name 14 = BEAVER
+kind 14 = Economy Type Train
+| Lve. San Francisco (Market St.) (S. P.) | 500p Mo Tu We Th Fr Sa Su
+| Lve. Oakland Pier | 530p Mo Tu We Th Fr Sa Su
+| Lve. Oakland (16th St.) | 539p Mo Tu We Th Fr Sa Su
+| Lve. Davis | 735p Mo Tu We Th Fr Sa Su
+| Lve. Redding | f1045p Mo Tu We Th Fr Sa Su
+| Arr. Klamath Falls (Cal.D.S.T.) | 400 Tu We Th Fr Sa Su Mo
+| Arr. Eugene (Pac.Stand.time.) | 755 Tu We Th Fr Sa Su Mo
+| Arr. Salem | 928 Tu We Th Fr Sa Su Mo
+| Arr. Portland | 1115 Tu We Th Fr Sa Su Mo
+---
+| Lve. Portland | 1201p Tu We Th Fr Sa Su Mo
+| Arr. Tacoma | 311p Tu We Th Fr Sa Su Mo
+| Arr. Seattle (King Street) | 410p Tu We Th Fr Sa Su Mo
+
+[table 33] Train 14-328—SHASTA
+at: 0.10 0.43 0.52 0.48
+clock: Cal. Daylight Saving; at Grants Pass Pacific Standard
+reads: down
+cols: | 14-328 Ex1 Ex2 Ex3 Ex4 Ex5 Ex6 Ex7
+kind Ex1,Ex2,Ex3,Ex4,Ex5,Ex6,Ex7 = example day
+name 14-328 = SHASTA
+| Lve. San Francisco (Market St.) (S. P.) | 500p Mo Tu We Th Fr Sa Su
+| Arr. Dunsmuir | 1230 Tu We Th Fr Sa Su Mo
+---
+| Lve. Dunsmuir (Cal. D. S. T.) (S. P.) | 150 Tu We Th Fr Sa Su Mo
+| Arr. Grants Pass (Pac. Stand. T.) | 755 Tu We Th Fr Sa Su Mo
+
+[table 33] Train 20—KLAMATH
+at: 0.10 0.48 0.52 0.61
+clock: Cal. Daylight Saving; from Eugene Pacific Standard
+reads: down
+cols: | 20 Ex1 Ex2 Ex3 Ex4 Ex5 Ex6 Ex7
+kind Ex1,Ex2,Ex3,Ex4,Ex5,Ex6,Ex7 = example day
+name 20 = KLAMATH
+| Lve. San Francisco (Market St.) (S. P.) | 900p Mo Tu We Th Fr Sa Su
+| Lve. Oakland Pier | 945p Mo Tu We Th Fr Sa Su
+| Lve. Oakland (16th St.) | 955p Mo Tu We Th Fr Sa Su
+| Lve. Davis | 1235 Tu We Th Fr Sa Su Mo
+| Lve. Redding | 610 Tu We Th Fr Sa Su Mo
+| Arr. Dunsmuir | 820 Tu We Th Fr Sa Su Mo
+| Arr. Klamath Falls (Cal.D.S.T.) | 1230p Tu We Th Fr Sa Su Mo
+| Arr. Eugene (Pac.Stand.time.) | 535p Tu We Th Fr Sa Su Mo
+| Arr. Salem | 757p Tu We Th Fr Sa Su Mo
+| Arr. Portland | 950p Tu We Th Fr Sa Su Mo
+---
+| Lve. Portland | 1130p Tu We Th Fr Sa Su Mo
+| Arr. Tacoma | 500 We Th Fr Sa Su Mo Tu
+| Arr. Seattle (King Street) | 645 We Th Fr Sa Su Mo Tu
+
+[table 33] Train 16—WEST COAST (59-16)
+at: 0.10 0.61 0.52 0.78
+clock: Cal. Daylight Saving; from Eugene Pacific Standard
+reads: down
+cols: | 16 Ex1 Ex2 Ex3 Ex4 Ex5 Ex6 Ex7
+kind Ex1,Ex2,Ex3,Ex4,Ex5,Ex6,Ex7 = example day
+name 16 = WEST COAST (59-16)
+| Lve. San Francisco (Market St.) (S. P.) | 720 Tu We Th Fr Sa Su Mo
+| Lve. Oakland Pier | 747 Tu We Th Fr Sa Su Mo
+| Lve. Oakland (16th St.) | 753 Tu We Th Fr Sa Su Mo
+| Arr. Sacramento | 950 Tu We Th Fr Sa Su Mo
+---
+| Lve. Los Angeles (S. P.) | 730p Mo Tu We Th Fr Sa Su
+| Arr. Sacramento | 830 Tu We Th Fr Sa Su Mo
+---
+| Lve. Sacramento (S. P.) | 1130 Tu We Th Fr Sa Su Mo
+| Lve. Davis | 1155 Tu We Th Fr Sa Su Mo
+| Lve. Redding | 450p Tu We Th Fr Sa Su Mo
+| Arr. Dunsmuir | 700p Tu We Th Fr Sa Su Mo
+| Arr. Klamath Falls (Cal.D.S.T.) | 1050p Tu We Th Fr Sa Su Mo
+| Arr. Eugene (Pac.Stand.time.) | 355 We Th Fr Sa Su Mo Tu
+| Arr. Salem | 555 We Th Fr Sa Su Mo Tu
+| Arr. Portland | 740 We Th Fr Sa Su Mo Tu
+---
+| Lve. Portland | 830 We Th Fr Sa Su Mo Tu
+| Arr. Tacoma | 1235p We Th Fr Sa Su Mo Tu
+| Arr. Seattle (Union Station) | 200p We Th Fr Sa Su Mo Tu
+
+[table 33] Train 224-202
+at: 0.10 0.78 0.52 0.84
+clock: Cal. Daylight Saving
+reads: down
+cols: | 224-202 Ex1 Ex2 Ex3 Ex4 Ex5 Ex6 Ex7
+kind Ex1,Ex2,Ex3,Ex4,Ex5,Ex6,Ex7 = example day
+| Lve. San Francisco (C.D.S.T.) (S. P.) | 720 Mo Tu We Th Fr Sa Su
+| Lve. Sacramento | 1005 Mo Tu We Th Fr Sa Su
+| Lve. Roseville | 1043 Mo Tu We Th Fr Sa Su
+| Lve. Marysville | 1144 Mo Tu We Th Fr Sa Su
+| Lve. Chico | 106p Mo Tu We Th Fr Sa Su
+| Arr. Gerber | 200p Mo Tu We Th Fr Sa Su
+
+[table 33] Train 330—ROGUE RIVER
+at: 0.10 0.84 0.52 0.90
+clock: Pacific Standard
+reads: down
+cols: | 330 Ex1 Ex2 Ex3 Ex4 Ex5 Ex6 Ex7
+kind Ex1,Ex2,Ex3,Ex4,Ex5,Ex6,Ex7 = example day
+name 330 = ROGUE RIVER
+| Lve. Ashland (P. S. T.) (S. P.) | 600p Mo Tu We Th Fr Sa Su
+| Lve. Medford | 640p Mo Tu We Th Fr Sa Su
+| Lve. Grants Pass | 743p Mo Tu We Th Fr Sa Su
+| Lve. Eugene | 300 Tu We Th Fr Sa Su Mo
+| Arr. Albany | 420 Tu We Th Fr Sa Su Mo
+| Lve. Salem | 520 Tu We Th Fr Sa Su Mo
+| Arr. Portland | 725 Tu We Th Fr Sa Su Mo
+
+[equipment] Train 12—CASCADE. All Pullman.
+Full Lounge Car | ★San Francisco to Portland
+Standard Sleepers | ★San Francisco to Portland | Sections, Double Bedrooms, Drawing-rooms, Compartments
+Standard Sleepers | ★San Francisco to Seattle | Sections, Double Bedrooms, Drawing-rooms, Compartments
+Dining Car | ★San Francisco to Portland | Dinner served from San Francisco
+Tickets Honored | Ask Agents
+
+[equipment] Train 14—BEAVER—Economy Type Train.
+Full Lounge Car | ★San Francisco to Portland | For Sleeping Car passengers
+Reclining Chair Cars and Coaches | ★San Francisco to Portland
+News Agent Coach | ★San Francisco to Portland | Sandwiches, Coffee, etc.
+Tourist Sleepers | ★San Francisco to Portland
+Dining Car | ★San Francisco to Portland | Serving "Economy" meals. Dinner served from San Francisco
+Tickets Honored | Ask Agents
+
+[equipment] Train 20—KLAMATH.
+Standard Sleeper | ★San Francisco to Portland and Seattle | Sections, Drawing-rooms, Compartments
+Chair Cars and Coaches | ★San Francisco to Portland
+News Agent Coach | ★San Francisco to Portland | Sandwiches, Coffee, etc.
+Dining Car | ★San Francisco to Portland | Does not serve dinner from San Francisco
+Tickets Honored | All classes
+
+[equipment] Train 14-328—SHASTA.
+Standard Sleeper | ★San Francisco to Grants Pass | Sections, Drawing-rooms, Compartments | on Train 14 to Dunsmuir
+Chair Car | ★San Francisco to Grants Pass | on Train 14 to Dunsmuir
+Cafe-Lounge | ★Dunsmuir to Grants Pass | For meal service
+
+[equipment] Train 16—WEST COAST. (Trains 59-16.)
+Observation Lounge | ★Los Angeles to Portland | for Pullman passengers
+Standard Sleepers | ★Los Angeles to Seattle | Sections, Drawing-room, Compartments
+Standard Sleepers | ★Los Angeles to Portland | Sections, Drawing-room, Compartments
+Tourist Sleepers | ★Los Angeles to Portland
+Dining Car | ★Los Angeles to Portland | Dinner served from Los Angeles
+Chair Cars and Coaches | ★Los Angeles to Portland
+News Agent Coach | ★Los Angeles to Portland | Sandwiches, Coffee, etc.
+Coaches and Cafe-Lounge | San Francisco to Sacramento | on train No. 224
+Tickets Honored | All classes
+
+[equipment] Train 202. Daily.
+Coaches | ★Sacramento to Gerber
+Tickets Honored | All classes
+
+[equipment] Train 330—ROGUE RIVER.
+Standard Sleepers | ★Ashland to Portland | Sections, Drawing-room
+Standard Sleepers | Eugene to Portland | Sections, Drawing-room | on No. 333 from Coos Bay
+Coaches | Ashland to Portland
+Coaches | Eugene to Portland | en route from Coos Bay
+Lunch Car | Ashland to Portland
+Tickets Honored | Ask Agents
