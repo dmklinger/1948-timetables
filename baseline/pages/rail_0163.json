@@ -5,24 +5,69 @@
 {"line":4,"key":"kind","text":"timetable"},
 {"line":5,"key":"company","text":"Cambria and Indiana Railroad Company; Montour Railroad Company; Genesee and Wyoming Railroad Company; Youngstown & Southern Railway Company; Skaneateles Short Line Railroad; South Buffalo Railway Co.; Buffalo Creek & Gauley Railroad"}],"signs":[
 {"line":8,"sign":"†","text":"Daily, except Sunday."}],"tables":[
-{"line":21,"type":"table","id":"said","layout":"columns","title":"Buffalo Creek & Gauley, Widen-Dundon","head":[
-{"line":22,"key":"from","text":"note"},
-{"line":23,"key":"date","text":"1948-03"},
-{"line":24,"key":"clock","text":"Eastern"}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"left"},{"head":"-","side":"left"}],"about":[],"rows":[
-{"line":26,"type":"stop","stop":{"miles":"0","at":"lv","name":"Widen"},"middle":"0 lv Widen","bars":1,"cells":[{"c":0,"raw":"†1030","t":"time","h":10,"m":30,"pm":false,"min":630,"signs":["†"]},{"c":1,"raw":"†1215p","t":"time","h":12,"m":15,"pm":true,"min":735,"signs":["†"]},{"c":2,"raw":"†730p","t":"time","h":7,"m":30,"pm":true,"min":1170,"signs":["†"]}]},
-{"line":27,"type":"stop","stop":{"miles":"18","at":"ar","name":"Dundon"},"middle":"18 ar Dundon","bars":1,"cells":[{"c":0,"raw":"1230p","t":"time","h":12,"m":30,"pm":true,"min":750},{"c":1,"raw":"145p","t":"time","h":1,"m":45,"pm":true,"min":825},{"c":2,"raw":"945p","t":"time","h":9,"m":45,"pm":true,"min":1305}]}],"sides":1,"cols_line":25,"uses":{"†":"Daily, except Sunday."}},
-{"line":29,"type":"table","id":"said","layout":"columns","title":"Buffalo Creek & Gauley, Dundon-Widen","head":[
-{"line":30,"key":"from","text":"note"},
-{"line":31,"key":"date","text":"1948-03"},
-{"line":32,"key":"clock","text":"Eastern"}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"left"},{"head":"-","side":"left"}],"about":[],"rows":[
-{"line":34,"type":"stop","stop":{"miles":"0","at":"lv","name":"Dundon"},"middle":"0 lv Dundon","bars":1,"cells":[{"c":0,"raw":"†1000","t":"time","h":10,"m":0,"pm":false,"min":600,"signs":["†"]},{"c":1,"raw":"†400p","t":"time","h":4,"m":0,"pm":true,"min":960,"signs":["†"]},{"c":2,"raw":"†1130p","t":"time","h":11,"m":30,"pm":true,"min":1410,"signs":["†"]}]},
-{"line":35,"type":"stop","stop":{"miles":"18","at":"ar","name":"Widen"},"middle":"18 ar Widen","bars":1,"cells":[{"c":0,"raw":"1145","t":"time","h":11,"m":45,"pm":false,"min":705},{"c":1,"raw":"600p","t":"time","h":6,"m":0,"pm":true,"min":1080},{"c":2,"raw":"130","t":"time","h":1,"m":30,"pm":false,"min":90}]}],"sides":1,"cols_line":33,"uses":{"†":"Daily, except Sunday."}}],"notes":[
-{"line":12,"text":["Cambria and Indiana Railroad (March, 1948): Operated for Freight Service only. General Offices: Room 1333, Broad Street Station Building; 1617 Pennsylvania Boulevard, Philadelphia 3, Pa."],"table":-1},
-{"line":13,"text":["Montour Railroad (March, 1948): Freight Service only. Table of stations Montour Junction to Mifflin Junction with miles, no times."],"table":-1},
-{"line":14,"text":["Genesee and Wyoming Railroad (March, 1948): Freight Service only. Pittsburgh & Lehigh Jn. to Greigsville; Retsof to Retsof Junc.; no times."],"table":-1},
-{"line":15,"text":["Youngstown & Southern Railway (March, 1948): Freight Service only. Youngstown-Leetonia and Columbiana-New Galilee; no times. General Offices 21-23 East Front Street, Youngstown 1, O."],"table":-1},
-{"line":16,"text":["Skaneateles Short Line Railroad (March, 1948): Skaneateles to Skaneateles Junction (5 miles). Freight service only."],"table":-1},
-{"line":17,"text":["South Buffalo Railway (March, 1948): Freight connections at Buffalo, N.Y. with railroads diverging."],"table":-1},
-{"line":19,"text":["Buffalo Creek & Gauley Railroad (March, 1948). Eastern time. Trains leave Widen †10 30 a.m., †12 15, †7 30 p.m., arrive Dundon (18 miles) 12 30, 1 45, 9 45 p.m. Leave Dundon †10 00 a.m., †4 00, †11 30 p.m., arrive Widen 11 45 a.m., 6 00 p.m., 1 30 a.m. † Daily, except Sunday. Connection.- At Dundon - With Baltimore & Ohio R.R."],"table":-1}],"equipment":[],"fares":[],"skipped":[
-{"line":10,"text":["lists of officers; freight connections"]},
-{"line":11,"text":["Cambria and Indiana: mileage tables of stations (main line Manver-Revloc, Rexis line, Colver line), no times"]}],"format":2,"signs_at":[7]}
+{"line":11,"type":"table","id":"CI-Main","layout":"columns","title":"Cambria and Indiana Railroad, Main Line","head":[
+{"line":12,"key":"at","text":"0.11 0.29 0.53 0.48"},
+{"line":13,"key":"date","text":"1948-03"},
+{"line":14,"key":"company","text":"Cambria and Indiana Railroad Company"},
+{"line":15,"key":"text","text":"Operated for Freight Service only; columns are miles from Manver (See Note No. 1), from Rexis (See Note No. 2) and from Nant-Y-Glo Interchange (See Note No. 3)"}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"right"}],"about":[
+{"line":17,"what":"note","columns":["#1","#2"],"text":"Freight Service only."}],"rows":[
+{"line":18,"type":"stop","stop":{"name":".0 Manver (Note 1) (from Rexis 17.9, from Nant-Y-Glo Interchange 24.3)"},"middle":".0 Manver (Note 1) (from Rexis 17.9, from Nant-Y-Glo Interchange 24.3)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":19,"type":"stop","stop":{"name":".9 Pine Flats (from Rexis 17.0, from Nant-Y-Glo Interchange 23.4)"},"middle":".9 Pine Flats (from Rexis 17.0, from Nant-Y-Glo Interchange 23.4)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":20,"type":"stop","stop":{"miles":"3.0","name":"Glory (from Rexis 14.9, from Nant-Y-Glo Interchange 21.3)"},"middle":"3.0 Glory (from Rexis 14.9, from Nant-Y-Glo Interchange 21.3)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":21,"type":"stop","stop":{"miles":"4.1","name":"Greismore (from Rexis 13.8, from Nant-Y-Glo Interchange 20.2)"},"middle":"4.1 Greismore (from Rexis 13.8, from Nant-Y-Glo Interchange 20.2)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":22,"type":"stop","stop":{"miles":"5.3","name":"Sides (from Rexis 12.6, from Nant-Y-Glo Interchange 19.0)"},"middle":"5.3 Sides (from Rexis 12.6, from Nant-Y-Glo Interchange 19.0)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":23,"type":"stop","stop":{"miles":"7.3","name":"Kinter (from Rexis 10.6, from Nant-Y-Glo Interchange 17.0)"},"middle":"7.3 Kinter (from Rexis 10.6, from Nant-Y-Glo Interchange 17.0)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":24,"type":"stop","stop":{"miles":"8.5","name":"Stiles (from Rexis 9.4, from Nant-Y-Glo Interchange 15.8)"},"middle":"8.5 Stiles (from Rexis 9.4, from Nant-Y-Glo Interchange 15.8)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":25,"type":"stop","stop":{"miles":"12.2","name":"Adams (from Rexis 5.7, from Nant-Y-Glo Interchange 12.1)"},"middle":"12.2 Adams (from Rexis 5.7, from Nant-Y-Glo Interchange 12.1)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":26,"type":"stop","stop":{"miles":"13.4","name":"Elkdale Junction (Note 4) (from Rexis 4.5, from Nant-Y-Glo Interchange 10.9)"},"middle":"13.4 Elkdale Junction (Note 4) (from Rexis 4.5, from Nant-Y-Glo Interchange 10.9)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":27,"type":"stop","stop":{"miles":"14.4","name":"Concrete Bridge (from Rexis 5.5, from Nant-Y-Glo Interchange 9.9)"},"middle":"14.4 Concrete Bridge (from Rexis 5.5, from Nant-Y-Glo Interchange 9.9)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":28,"type":"stop","stop":{"miles":"15.4","name":"Regan Junction (Note 4) (from Rexis 6.5, from Nant-Y-Glo Interchange 8.9)"},"middle":"15.4 Regan Junction (Note 4) (from Rexis 6.5, from Nant-Y-Glo Interchange 8.9)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":29,"type":"stop","stop":{"miles":"16.6","name":"Edwards (from Rexis 7.7, from Nant-Y-Glo Interchange 7.7)"},"middle":"16.6 Edwards (from Rexis 7.7, from Nant-Y-Glo Interchange 7.7)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":30,"type":"stop","stop":{"miles":"18.7","name":"Belsano (from Rexis 9.8, from Nant-Y-Glo Interchange 5.6)"},"middle":"18.7 Belsano (from Rexis 9.8, from Nant-Y-Glo Interchange 5.6)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":31,"type":"stop","stop":{"miles":"21.0","name":"Cardiff (from Rexis 12.1, from Nant-Y-Glo Interchange 3.3)"},"middle":"21.0 Cardiff (from Rexis 12.1, from Nant-Y-Glo Interchange 3.3)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":32,"type":"stop","stop":{"miles":"22.1","name":"Romar (from Rexis 13.2, from Nant-Y-Glo Interchange 2.2)"},"middle":"22.1 Romar (from Rexis 13.2, from Nant-Y-Glo Interchange 2.2)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":33,"type":"stop","stop":{"miles":"23.0","name":"Nant-Y-Glo (Note 3) (from Rexis 14.1, from Nant-Y-Glo Interchange 1.3)"},"middle":"23.0 Nant-Y-Glo (Note 3) (from Rexis 14.1, from Nant-Y-Glo Interchange 1.3)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":34,"type":"stop","stop":{"miles":"27.9","name":"Revloc (from Rexis 19.0, from Nant-Y-Glo Interchange 6.0)"},"middle":"27.9 Revloc (from Rexis 19.0, from Nant-Y-Glo Interchange 6.0)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]}],"sides":2,"cols_line":16,"uses":{}},
+{"line":36,"type":"table","id":"CI-Rexis","layout":"columns","title":"Cambria and Indiana Railroad, Rexis Line","head":[
+{"line":37,"key":"at","text":"0.11 0.48 0.53 0.53"},
+{"line":38,"key":"date","text":"1948-03"},
+{"line":39,"key":"company","text":"Cambria and Indiana Railroad Company"},
+{"line":40,"key":"text","text":"Operated for Freight Service only; columns are miles from Manver (See Note No. 1), from Rexis (See Note No. 2) and from Nant-Y-Glo Interchange (See Note No. 3)"}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"right"}],"about":[
+{"line":42,"what":"note","columns":["#1","#2"],"text":"Freight Service only."}],"rows":[
+{"line":43,"type":"stop","stop":{"miles":"13.4","name":"Elkdale Junction (Note 4) (from Rexis 4.5, from Nant-Y-Glo Interchange 10.9)"},"middle":"13.4 Elkdale Junction (Note 4) (from Rexis 4.5, from Nant-Y-Glo Interchange 10.9)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":44,"type":"stop","stop":{"miles":"13.8","name":"White Mill (from Rexis 4.1, from Nant-Y-Glo Interchange 11.3)"},"middle":"13.8 White Mill (from Rexis 4.1, from Nant-Y-Glo Interchange 11.3)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":45,"type":"stop","stop":{"miles":"15.1","name":"Nipton (from Rexis 2.8, from Nant-Y-Glo Interchange 12.6)"},"middle":"15.1 Nipton (from Rexis 2.8, from Nant-Y-Glo Interchange 12.6)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":46,"type":"stop","stop":{"miles":"17.9","name":"Rexis (Note 2) (from Rexis .0, from Nant-Y-Glo Interchange 15.4)"},"middle":"17.9 Rexis (Note 2) (from Rexis .0, from Nant-Y-Glo Interchange 15.4)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]}],"sides":2,"cols_line":41,"uses":{}},
+{"line":48,"type":"table","id":"CI-Colver","layout":"columns","title":"Cambria and Indiana Railroad, Colver Line","head":[
+{"line":49,"key":"at","text":"0.11 0.53 0.53 0.57"},
+{"line":50,"key":"date","text":"1948-03"},
+{"line":51,"key":"company","text":"Cambria and Indiana Railroad Company"},
+{"line":52,"key":"text","text":"Operated for Freight Service only; columns are miles from Manver (See Note No. 1), from Rexis (See Note No. 2) and from Nant-Y-Glo Interchange (See Note No. 3)"}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"right"}],"about":[
+{"line":54,"what":"note","columns":["#1","#2"],"text":"Freight Service only."}],"rows":[
+{"line":55,"type":"stop","stop":{"miles":"15.4","name":"Regan Junction (Note 4) (from Rexis 6.5, from Nant-Y-Glo Interchange 8.9)"},"middle":"15.4 Regan Junction (Note 4) (from Rexis 6.5, from Nant-Y-Glo Interchange 8.9)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":56,"type":"stop","stop":{"miles":"17.7","name":"Preisser (from Rexis 8.8, from Nant-Y-Glo Interchange 11.2)"},"middle":"17.7 Preisser (from Rexis 8.8, from Nant-Y-Glo Interchange 11.2)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]},
+{"line":57,"type":"stop","stop":{"miles":"18.7","name":"Colver (from Rexis 9.8, from Nant-Y-Glo Interchange 12.2)"},"middle":"18.7 Colver (from Rexis 9.8, from Nant-Y-Glo Interchange 12.2)","bars":2,"cells":[{"c":0,"raw":".","t":"dots"},{"c":1,"raw":".","t":"dots"}]}],"sides":2,"cols_line":53,"uses":{}},
+{"line":72,"type":"table","id":"said","layout":"columns","title":"Buffalo Creek & Gauley, Widen-Dundon","head":[
+{"line":73,"key":"from","text":"note"},
+{"line":74,"key":"date","text":"1948-03"},
+{"line":75,"key":"clock","text":"Eastern"}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"left"},{"head":"-","side":"left"}],"about":[],"rows":[
+{"line":77,"type":"stop","stop":{"miles":"0","at":"lv","name":"Widen"},"middle":"0 lv Widen","bars":1,"cells":[{"c":0,"raw":"†1030","t":"time","h":10,"m":30,"pm":false,"min":630,"signs":["†"]},{"c":1,"raw":"†1215p","t":"time","h":12,"m":15,"pm":true,"min":735,"signs":["†"]},{"c":2,"raw":"†730p","t":"time","h":7,"m":30,"pm":true,"min":1170,"signs":["†"]}]},
+{"line":78,"type":"stop","stop":{"miles":"18","at":"ar","name":"Dundon"},"middle":"18 ar Dundon","bars":1,"cells":[{"c":0,"raw":"1230p","t":"time","h":12,"m":30,"pm":true,"min":750},{"c":1,"raw":"145p","t":"time","h":1,"m":45,"pm":true,"min":825},{"c":2,"raw":"945p","t":"time","h":9,"m":45,"pm":true,"min":1305}]}],"sides":1,"cols_line":76,"uses":{"†":"Daily, except Sunday."}},
+{"line":80,"type":"table","id":"said","layout":"columns","title":"Buffalo Creek & Gauley, Dundon-Widen","head":[
+{"line":81,"key":"from","text":"note"},
+{"line":82,"key":"date","text":"1948-03"},
+{"line":83,"key":"clock","text":"Eastern"}],"signs":[],"columns":[{"head":"-","side":"left"},{"head":"-","side":"left"},{"head":"-","side":"left"}],"about":[],"rows":[
+{"line":85,"type":"stop","stop":{"miles":"0","at":"lv","name":"Dundon"},"middle":"0 lv Dundon","bars":1,"cells":[{"c":0,"raw":"†1000","t":"time","h":10,"m":0,"pm":false,"min":600,"signs":["†"]},{"c":1,"raw":"†400p","t":"time","h":4,"m":0,"pm":true,"min":960,"signs":["†"]},{"c":2,"raw":"†1130p","t":"time","h":11,"m":30,"pm":true,"min":1410,"signs":["†"]}]},
+{"line":86,"type":"stop","stop":{"miles":"18","at":"ar","name":"Widen"},"middle":"18 ar Widen","bars":1,"cells":[{"c":0,"raw":"1145","t":"time","h":11,"m":45,"pm":false,"min":705},{"c":1,"raw":"600p","t":"time","h":6,"m":0,"pm":true,"min":1080},{"c":2,"raw":"130","t":"time","h":1,"m":30,"pm":false,"min":90}]}],"sides":1,"cols_line":84,"uses":{"†":"Daily, except Sunday."}}],"notes":[
+{"line":59,"text":["Note 1.-Connection with New York Central R.R., Cherry Tree & Dixonville R.R. and Pennsylvania R.R."],"table":2},
+{"line":60,"text":["Note 2.-Connection with Pennsylvania R.R."],"table":2},
+{"line":61,"text":["Note 3.-Connection with Pennsylvania R.R"],"table":2},
+{"line":62,"text":["Note 4.-Junction point shown for mileage purposes only. No freight service."],"table":2},
+{"line":63,"text":["Cambria and Indiana Railroad (March, 1948): Operated for Freight Service only. General Offices: Room 1333, Broad Street Station Building; 1617 Pennsylvania Boulevard, Philadelphia 3, Pa."],"table":2},
+{"line":64,"text":["Montour Railroad (March, 1948): Freight Service only. Table of stations Montour Junction to Mifflin Junction with miles, no times."],"table":2},
+{"line":65,"text":["Genesee and Wyoming Railroad (March, 1948): Freight Service only. Pittsburgh & Lehigh Jn. to Greigsville; Retsof to Retsof Junc.; no times."],"table":2},
+{"line":66,"text":["Youngstown & Southern Railway (March, 1948): Freight Service only. Youngstown-Leetonia and Columbiana-New Galilee; no times. General Offices 21-23 East Front Street, Youngstown 1, O."],"table":2},
+{"line":67,"text":["Skaneateles Short Line Railroad (March, 1948): Skaneateles to Skaneateles Junction (5 miles). Freight service only."],"table":2},
+{"line":68,"text":["South Buffalo Railway (March, 1948): Freight connections at Buffalo, N.Y. with railroads diverging."],"table":2},
+{"line":70,"text":["Buffalo Creek & Gauley Railroad (March, 1948). Eastern time. Trains leave Widen †10 30 a.m., †12 15, †7 30 p.m., arrive Dundon (18 miles) 12 30, 1 45, 9 45 p.m. Leave Dundon †10 00 a.m., †4 00, †11 30 p.m., arrive Widen 11 45 a.m., 6 00 p.m., 1 30 a.m. † Daily, except Sunday. Connection.- At Dundon - With Baltimore & Ohio R.R."],"table":2}],"equipment":[],"fares":[],"skipped":[
+{"line":10,"text":["lists of officers; freight connections"]}],"format":2,"signs_at":[7]}

@@ -1,7 +1,117 @@
 format: 2
 page: rail_0560
 printed: 550
-kind: notes
+kind: timetable
 company: The Nashville, Chattanooga & St. Louis Ry.
+text: Principal Freight Schedules (Condensed)
+text: If it's routed N. C. & St. L., you can always get a record
 
-[skipped] principal freight schedules (condensed) of N. C. & St. L. fast freight trains, freight connections and through merchandise cars; no passenger service on the page
+[table freight south] Principal Freight Schedules (Condensed), Southbound and Eastbound
+at: 0.12 0.15 0.96 0.33
+clock: Central
+text: freight trains
+reads: down
+cols: | M-1 - 2d_M-1 M-5
+kind #1,#2,#3,#4 = Freight
+| (Central time.) | [M-1] . [2d_M-1] [M-5]
+| lv MEMPHIS (A) | 825 . 1130 805p
+| lv JACKSON (B) | 1105 . 400p 1100p
+| ar BRUCETON | 100p . 630p 105
+---
+| . | [SA-1] [CA-1] . .
+| lv MARTIN (C) | 1115 115p{(C)} . .
+| ar BRUCETON | 100p 245p . .
+---
+| . | . . . [Q-7]
+| lv PADUCAH (D) | . . . 700p
+| ar BRUCETON | . . . 1100p
+---
+| . | [M-1_and_SA-1] [CA-1] . [M-5_and_Q-7]
+| lv BRUCETON | 145p 330p . 130
+| ar NASHVILLE | 515p 630p . 545
+---
+| . | [M-1_and_SA-1] [CA-1_and_CED-7] [ED-9] [ED-3,_M-5_and_Q-7]
+| lv NASHVILLE (E) | 630p 730p 230p 700
+| ar CHATTANOOGA | 1205 1230 830p 1230p
+| lv CHATTANOOGA (F) | 115 130 930p 145p
+| ar ATLANTA (G) | 545 600 230 600p
+
+[note] Connections. (A) At Memphis: With Missouri Pacific, Cotton Belt, CRI & P, Frisco and IC.
+[note] (B) At Jackson: With GM & O and Illinois Central.
+[note] (C) At Martin: With Illinois Central: Train SE-1 from Chicago and SJ-1 from East St. Louis. Train CB-9 from Chicago.
+[note] (D) At Paducah: With CB & Q No. 15 from Chicago, St. Louis and beyond. With IC from Chicago, Louisville and St. Louis.
+[note] (E) At Nashville: With L & N: Trains ED-7, ED-9 and ED-3 from East St. Louis. Train CED-7 from Chicago, via C & EI-L & N.
+[note] (F) At Chattanooga: With Southern Ry. from Cincinnati, Louisville and beyond. Also with C of Ga and TA & G.
+[note] (G) At Atlanta: With A & WP, ACL, C of Ga, Georgia RR, SAL, Southern.
+
+[table freight north] Principal Freight Schedules (Condensed), Northbound and Westbound
+at: 0.12 0.46 0.96 0.62
+clock: Central
+text: freight trains
+reads: down
+cols: | ASC-2 ASC-4 ASC-8
+kind #1,#2,#3 = Freight
+| (Central time.) | [ASC-2] [ASC-4] [ASC-8]
+| lv ATLANTA | 1101{(G)} 330p 700p
+| ar CHATTANOOGA | 300p{(H)} 730p{(H)} 1130p{(H)}
+| lv CHATTANOOGA | 400p 830p 1230
+| ar NASHVILLE | 1030p{(J)} 200{(J-K)} 630{(J-L)}
+| lv NASHVILLE | 1130p 400 800
+| ar BRUCETON | 300 800 1150
+---
+| . | [ASC-2] [ASC-4] .
+| lv BRUCETON | 430 900 .
+| ar MARTIN | 630{(M)} 1100{(N)} .
+---
+| . | [Q-2] . .
+| lv BRUCETON | 400 . .
+| ar PADUCAH | 700{(P)} . .
+---
+| . | [NM-6] . [AM-2]
+| lv BRUCETON | 315 . 1130
+| ar JACKSON | 510{(Q)} . 120p
+| ar MEMPHIS | 835{(R)} . 435p
+
+[note] Connections. (H) At Chattanooga: With Southern Ry. to Cincinnati, Louisville and beyond.
+[note] (J) At Nashville: With L & N. (J) Train CED-2 to Chicago, via Evansville-C & EI. (J-K) Train ED-2 to Evansville and East St. Louis. (J-L) Trains LN-2 and LN-8 to Louisville.
+[note] (M) At Martin: With Illinois Central. (M) Trains BC-4 to Chicago, MS-4 to East St. Louis. (N) Train BC-2 to Chicago and East St. Louis.
+[note] (P) At Paducah: With CB & Q train No. 14 to Chicago, St. Louis and beyond. With Illinois Central R.R.
+[note] (Q) At Jackson: With GM & O and Illinois Central.
+[note] (R) At Memphis: With Missouri Pacific, Cotton Belt, CRI & P, Frisco and IC.
+[note] NOTE-The above condensed schedules are representative of N. C. & St. L. fast freight trains, and in addition thereto numerous subsidiary and local schedules are operated, which will be quoted on request.
+
+[equipment] Through Merchandise Cars (freight). Operated Daily with Arrival Day at Each Destination from
+Merchandise car | Atlanta to Chattanooga | 1st day
+Merchandise car | Atlanta to Chicago | 3rd day
+Merchandise car | Atlanta to East St. Louis | 2nd day
+Merchandise car | Atlanta to Memphis | 2nd day
+Merchandise car | Atlanta to Nashville | 1st day
+Merchandise car | Chattanooga to Atlanta | 1st day
+Merchandise car | Chattanooga to Chicago | 3rd day
+Merchandise car | Chattanooga to C & N W Proviso Trfr. (Chicago) | 3rd day
+Merchandise car | Chattanooga to East St. Louis | 2nd day
+Merchandise car | Chattanooga to Florence, S.C. | 2nd day
+Merchandise car | Chattanooga to Louisville | 2nd day
+Merchandise car | Chattanooga to Macon, Ga. | 2nd day
+Merchandise car | Chattanooga to Memphis | 2nd day
+Merchandise car | Chattanooga to Nashville | 1st day
+Merchandise car | Chattanooga to Paducah, Ky. | 2nd day
+Merchandise car | Chattanooga to Philadelphia Transfer, Pa. (Pa. R.R.) | 4th day
+Merchandise car | Chattanooga to Quincy, Ill. (C. B. & Q. Transfer) | 3rd day
+Merchandise car | Chattanooga to Trenton, N.J. (Pa. R.R.) | 4th day
+Merchandise car | Nashville to Atlanta | 1st day
+Merchandise car | Nashville to Chattanooga | 1st day
+Merchandise car | Nashville to Chicago | 2nd day
+Merchandise car | Nashville to Dallas, Tex. | 3rd day
+Merchandise car | Nashville to East St. Louis | 2nd day
+Merchandise car | Nashville to Florence, S.C. | 2nd day
+Merchandise car | Nashville to Kansas City | 3rd day
+Merchandise car | Nashville to Memphis | 1st day
+Merchandise car | Nashville to Paducah, Ky. | 1st day
+Merchandise car | Memphis to Atlanta | 2nd day
+Merchandise car | Memphis to Bruceton, Tenn. | 1st day
+Merchandise car | Memphis to Chattanooga | 2nd day
+Merchandise car | Memphis to Jackson, Tenn. | 1st day
+Merchandise car | Memphis to Nashville | 1st day
+
+[note] NOTE-The schedules and connections shown are not guaranteed, but every possible effort will be made to maintain them regularly.
