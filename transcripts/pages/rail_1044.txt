@@ -1,0 +1,252 @@
+format: 2
+page: rail_1044
+printed: 1034
+kind: timetable
+company: Burlington Lines
+text: Twelve Famous Zephyrs Travel More than Three Million Miles a Year
+text: Chicago, Burlington & Quincy Railroad Company
+text: Burlington Route. Everywhere West
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+f = Flag stop.
+i = Stops to let off passengers from south of Yates City.
+♮ = Daily, via Burlington Trailways bus.
+□ = No local service between Galesburg and Knoxville.
+▲ = Buses stop at C. B. & Q. Depot, Custer and Broadview Hotels.
+● = Mixed train between Mendota and Clinton.
+⊙ = Burlington buses stop at Union Bus Depot.
+♯ = Freight service only.
+√ = Motor car.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 24] Denver, Cheyenne and Billings
+at: 0.09 0.17 0.50 0.60
+date: 1947-12-07
+clock: Mountain
+text: Northbound—Read Down. Southbound—Read Up.
+cols: 31 31@2 29 | 30 32 32@2
+AM . PM | ^ LEAVE] (M.T.) [ARRIVE | AM . PM
+*840 . *815p | 0 Denver {+ rail-auto} (C. and S.) | 715 . 345p
+1034 . 1029p | 60 Loveland {+} (C. and S.) {ditto} | 505 . 148p
+1101 . 1103p | 74 Ft. Collins {+} (C. and S.) {ditto} | 445 . 131p
+1210p . 105 | 120 Cheyenne {+} (C. and S.) {ditto} | 300 . *1220p
+. . 510 | 241 arr Wendover (C. and S.) {ditto} lve | 1050p . .
+PM AM . | ^ | . PM PM
+---
+. *1115 . | 249 lve Guernsey {+} arr | . 530p .
+---
+. *1131 515 | 241 lve Wendover arr | 1045p 510p .
+. 1203p 545 | 257 Glendo | 1008p 442p .
+. 1227p 615 | 272 Orin {♁} | 941p 421p .
+. 1250p 640 | 287 Douglas {+ ♁} | 920p 400p .
+. 135p 721 | 316 Glenrock {♁} | 832p 315p .
+. 210p 755 | 340 arr Casper {+ ♁} lve | 800p *245p .
+. . 820 | 340 lve Casper arr | 730p . .
+. PM . | ^ | . PM .
+. . f917 | 379 Powder River {♁} | f623p . .
+. . 946 | 398 Arminto | 552p . .
+. . 1019 | 422 Lysite | 512p . .
+. . 1105 | 443 Bonneville {+ ♁} | 430p . .
+= Wind River Canyon
+. . 1159 | 475 Thermopolis {+} | 315p . .
+. . f1220p | 482 Lucerne | f254p . .
+. . 1230p | 487 Kirby {♁} | 245p . .
+. . f1238p | 492 Chatham | f237p . .
+. . 105p | 507 Worland {+ ♁} | 205p . .
+. . f124p | 520 Rairden | f145p . .
+. . 135p | 526 Manderson | 135p . .
+. . 150p | 535 Basin {+} | 118p . .
+. . 210p | 543 Greybull {+ ♁} | 105p . .
+. . 250p | 570 Kane | 1220p . .
+. . 310p | 580 Lovell {+ ♁} | 1205p . .
+. . 322p | 586 Cowley {+ ♁} | 1142 . .
+. . 330p | 592 arr Deaver lve | *1130 . .
+---
+. . ♮345p | lve Deaver arr | ♮1100 . .
+. . ♮525p | arr Cody {+} lve | ♮930 . .
+. . ♮130p | lve Cody arr | ♮120p . .
+. . ♮300p | arr Deaver lve | ♮1135 . .
+---
+. . *340p | 592 lve Deaver arr | *1120 . .
+. . 400p | 598 lv Frannie, Wyo. {+} ar | 1100 . .
+. . f419p | 603 Warren, Mont. | f1042 . .
+. . 453p | 626 East Bridger | 1006 . .
+. . 505p | 632 Fromberg | 955 . .
+. . f515p | 645 Silesia {♁} | 930 . .
+. . 545p | 655 Laurel {♁} | 910 . .
+. . 615p | 670 Billings {+ ♁ rail-auto} | *845 . .
+. . PM | ^ ARRIVE] [LEAVE | AM . .
+
+[table 25] Mendota, Denrock and Clinton
+at: 0.51 0.17 0.95 0.41
+date: 1947-12-07
+clock: Central
+text: Westbound—Read Down. Eastbound—Read Up.
+cols: 80 91 | 92 81
+note 91,92 = ●
+note 80 = Additional Service—Freight trains provide additional service Mendota and Denrock. Consult local agent for time.
+note 81 = Additional Service—Freight trains provide additional service Denrock and Mendota. Consult local agent for time.
+kind 80,81 = mixed
+. †930 | 0 lv Chicago {+} ar | 815p .
+. 1021 | Aurora {+ ♁} | 720p .
+. 1130 | 0 lve Mendota {+ ♁} arr | 625p .
+. - | 5 Wendel | - .
+. 1150 | 9 La Moille {♁} | 605p .
+. 1205p | 13 Van Orin {♁} | 550p .
+. 1220p | 19 Ohio {♁} | 535p .
+. 1245p | 26 Walnut {♁} | 520p .
+. 105p | 32 Deer Grove {♁} | 450p .
+. 125p | 37 Tampico {+ ♁} | 420p .
+. 205p | 45 Prophetstown {+ ♁} | 400p .
+. 215p | 49 arr Denrock {♁} lve | †300p .
+PM . | ^ | . AM
+---
+*845p . | 49 lve Denrock arr | . 130
+f901p . | 55 Erie {+ ♁} | . f1250
+f913p . | 61 Hillsdale {♁} | . f1235
+f925p . | 66 Joslin {♁} | . f1222
+1010p . | 74 Barstow {♁} | . *1205
+PM . | ^ ARRIVE] [LEAVE | . AM
+---
+. . | 49 lve Denrock {♁} arr | . .
+. . | 52 Fenton {♁} | . .
+. . | 59 Garden Plain {♁} | . .
+. . | 64 Clinton {+ ♁} | . .
+. . | ^ ARRIVE] [LEAVE | . .
+
+[table 26] Denver, Deaver and Cody
+at: 0.50 0.42 0.95 0.60
+date: 1948-02
+clock: Mountain
+cols: - - - 29 30 | - 30@2 - 29@2 -
+kind #1,#2,#6 = Bus
+. . . PM . | ^ LEAVE] (M.T.) [ARRIVE | . AM . . .
+PM PM . . AM | ^ | AM . . PM .
+. . . *815p . | Denver {+} (C. & S.) | . 715 . . .
+*800p *400p . . *845 | lve Billings {+} arr | 1035 . . 615p .
+. . . . 1100 | lve Frannie {+} arr | 842 . . 400p .
+957p 556p . 330p 1120 | arr Deaver lve | 835 1130 . 340p .
+---
+[Bus] [Bus] [Bus] [Bus] [Bus] | ^ | [Bus] [Bus] [Bus] [Bus] [Bus]
+PM PM PM PM AM | ^ LEAVE] [ARRIVE | AM AM PM PM PM
+*1025p *556p *400p *345p *1135 | 0 Deaver | 835 1100 135p 300p 1005p
+f- 611p 415p f- f- | 13 Garland {♁} | 819 f- 129p f- f-
+1050p 621p 425p 420p 1219p | 18 Powell {+} | 810 1025 120p 220p 940p
+f- f- f- f- f- | 25 Ralston | f- f- f- f- f-
+f- f- f- f- f- | 31 Vocation | f- f- f- f- f-
+1130p 700p 505p 515p 110p | ar Cody (Pawnee Hotel) lv | *730 940 *1230p 140p *900p
+. . . 525p 120p | 41 Cody (R.R. Depot) {+} | . *930 . *130p .
+PM PM PM . . | ^ | AM . PM . PM
+. . . PM PM | ^ ARRIVE] [LEAVE | . AM . PM .
+
+[table 27] Galesburg-Peoria
+at: 0.11 0.60 0.76 0.78
+date: 1947-11
+clock: Central
+text: Eastbound—Read Down. Westbound—Read Up.
+cols: 52 - - - 10 48 - 56 | 51 - - 11 47 - - 1
+kind #2,#3,#4,#7,#10,#11,#14,#15 = Bus
+note #2,#3,#4,#7,#10,#11,#14,#15 = □
+note 56,1 = √
+kind 10,11 = mixed
+PM PM PM AM . AM AM AM | ^ LEAVE] (C.T.) [ARRIVE | AM AM Noon . PM PM PM PM
+*1035p *800p *225p *1115 . *1045 *830 *530 | 0 Galesburg {+ ▲} | 440 815 1200 . 400p 430p 923p 925p
+1048p 813p 238p 1130 . 1055 845 542 | 5 Knoxville {+ ♁} | f428 f- 1135 . 345p 415p 910p f912p
+- f- f- f- . 1103 f- - | 11 Gilson {♁} | i- f- f- . 333p f- f- -
+f1105p 828p 253p 1145 . 1111 900 - | 16 Maquon {♁} | f412 745 1120 . 323p 400p 855p f853p
+- f- f- f- . 1117 f- - | 20 Douglas | i- f- f- . 315p f- f- -
+. . . . AM . . . | ^ | . . . PM . . . .
+1118p 843p 308p 1159 †1140 1125 915 620 | 24 Yates City {♁} | *400 730 1105 250p *310p 345p 840p 840p
+. 848p 313p 1205p 1145 . 920 627 | 26 Elmwood {+ ♁} | . 725 1100 245p . 340p 835p 830p
+PM . . . . AM . . | ^ | AM . . . PM . . .
+. f- ↓ f- 1157 . f- 637 | 32 Oak Hill {♁} | . f- f- 228p . f- ↑ f821p
+. . ↓ . f- . . - | 38 Olin | . . . - . . ↑ -
+. f- ↓ f- 1212p . f- f652 | 39 Edwards {♁} | . f- f- 213p . f- ↑ 810p
+. f- ↓ f- f1221p . f- f- | 45 Pottstown | . f- f- f158p . f- ↑ -
+. 945p 405p 1245p 1240p . 1000 715 | 53 Peoria {+ ⊙ ♁} | . *645 *1020 †135p . *300p *745p *745p
+. PM PM PM PM . AM AM | ^ ARRIVE] [LEAVE | . AM AM PM . PM PM PM
+
+[table 28] Galesburg, Aledo and Burlington
+at: 0.11 0.78 0.38 0.96
+date: 1947-09-28
+clock: Central
+cols: 177 | 176
+note 177,176 = √
+†230p | Galesburg {+} | 1045
+†320p | 0 lve Galva {+ ♁} arr | 1000
+f333p | 8 Nekoma {♁} | f945
+345p | 14 Woodhull {♁} | 933
+355p | 18 Alpha {+ ♁} | 925
+403p | 21 New Windsor {♁} | 916
+420p | 29 Viola {♁} | 901
+425p | 31 Gilchrist | 855
+440p | 37 Aledo {+ ♁} | 840
+455p | 44 Joy {♁} | 822
+501p | 48 arr Arpee lve | 811
+---
+508p | 51 arr New Boston {♁} lve | †804
+†509p | 51 lve New Boston arr | 801
+---
+516p | 48 lve Arpee arr | 755
+529p | 54 Keithsburg {♁} | 744
+f544p | 60 Milroy | f728
+557p | 66 Oquawka {♁} | 717
+610p | 71 arr Gladstone lve | †705
+630p | 81 ar Burlington {+ ♁} lv | †645
+
+[table 29] Aurora and Streator
+at: 0.38 0.78 0.64 0.96
+date: 1947-12-07
+clock: Central
+text: Read Down. Read Up.
+cols: 133 111 | 134 122
+note 133,111,134,122 = √
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+†345p †545 | Chicago {+} (C.T.) | 845 615p
+---
+†510p †810 | 0 lve Aurora {+ ♁} arr | 750 440p
+515p 815 | 2 Montgomery {♁} | 745 435p
+520p 823 | 6 Oswego {♁} | 737 424p
+530p 833 | 12 Yorkville {♁} | 724 409p
+f536p f839 | 15 Fox | f715 f401p
+542p 845 | 18 Millbrook {♁} | 709 355p
+547p 852 | 22 Millington {♁} | 702 347p
+555p 900 | 27 Sheridan {♁} | 653 337p
+559p 904 | 29 Burgess Junc. | 645 331p
+604p 908 | 31 Serena {♁} | 640 326p
+612p 917 | 35 Wedron {♁} | 632 317p
+619p 924 | 39 Dayton {♁} | 625 310p
+632p 935 | 43 Ottawa {+ ♁} | 617 301p
+648p 950 | 52 Grand Ridge {♁} | 602 244p
+710p 1010 | 60 Streator {+ ♁} | †550 †230p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 30] Streator and Zearing
+at: 0.65 0.78 0.96 0.95
+date: 1947-12-07
+clock: Central
+text: Read Down. Read Up.
+cols: 19 | 14
+note 19,14 = √
+†1035 | 0 lv Streator {+ ♁} ar | 150p
+f1042 | 4 Kangley {♁} | f140p
+f1047 | 7 Wilsman | f134p
+1052 | 10 Leonore {♁} | f129p
+---
+♯ | 13.7 arr Lowell lve | ♯
+---
+1114 | 21 Vroman | f108p
+1127 | 26 La Salle {♁} | 100p
+1132 | 27 Peru {♁} | 1253p
+1142 | 31 Spring Valley {♁} | 1245p
+1147 | 33 Dalzell | 1239p
+1154 | 36 Ladd {♁} | 1234p
+f1156 | 37 N. Y. C. Junction {♁} | f1231p
+1205p | 43 Zearing {♁} | †1220p
+. | 52 Kasbeer {♁} | .
+. | ^ ARRIVE] LEAVE | .

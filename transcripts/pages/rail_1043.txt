@@ -1,0 +1,293 @@
+format: 2
+page: rail_1043
+printed: 1033
+kind: timetable
+company: Burlington Lines
+text: To the Black Hills, Dude Ranches and Pacific Northwest
+text: Chicago, Burlington & Quincy Railroad Company
+text: Everywhere West. Burlington Route
+
+[signs]
+* = Daily
+† = daily, except Sunday
+f = flag stop
+p = stops to let off revenue passengers from stations Casper to Alliance and from stations west of Alliance
+x = stops to let off revenue passengers from west of Edgemont or to receive for Lincoln or east
+y = stops to let off revenue passengers from west of Alliance
+z = highway stop.
+◆ = Service to and from Leavenworth is performed by bus.
+♮ = Stops to let off revenue passengers from Lincoln or east.
+♯ = Motor car.
+□ = Daily bus from Edgemont.
+■ = Daily bus service.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Equipment of these trains, see pages 1021-1026.
+
+[table 20] Kansas City, St. Joseph, Lincoln and Billings
+at: 0.09 0.17 0.60 0.90
+date: 1948-02-29
+clock: Central to Ravenna; Mountain west of Ravenna
+text: Read Down. Read Up.
+cols: - - 21 23-5 25-41 33-43 | 42-20 44-32 42-26 - - -
+kind #1,#2,#10,#11,#12 = Bus
+note 21 rows Table Rock to Roca = Silver Streak Zephyr. Via Omaha.
+note 23-5 rows Table Rock to Roca = Via Omaha.
+note 42-20 rows Table Rock to Roca = Silver Streak Zephyr. Via Omaha.
+. . . . AM PM | ^ (Central time.) | . PM AM . . .
+. . . . *1215 *1215p | lv St. Louis {+ rail-auto} ar | . 155p 736 . . .
+. . . . . . | (Via Mexico.) | . . . . . .
+. . PM PM . . | ^ | PM . . . . .
+. . . . 740 535p | ar Kansas City {+} lv | . 830 1100p . . .
+---
+. . *400p *1158p *1000 *600p | 0 lv Kansas City {rail-auto} ar | 1259p 720 635p . . .
+. . 410p . 1025 610p | 30 lv Leavenworth {+ ◆} ar | 1240p . 555p . . .
+. . ♯435p . ♯1056 ♯635p | 50 lve Atchison {+} arr | ♯1216p . ♯520p . . .
+. . 514p 143 ‖1150 730p | 64 arr St. Joseph {+} lve | 1138 530 425p . . .
+. . 522p 200 1214p 742p | 64 lve St. Joseph arr | 1130 500 410p . . .
+. . . . 151p 853p | 118 Falls City {+ ♁} | . 336 232p . . .
+. . . . 244p 932p | 146 ar Table Rock {+ ♁} lv | . 235 145p . . .
+. . . . 244p 943p | 146 lve Table Rock arr | . 235 145p . . .
+. . . . 258p - | 155 Elk Creek {♁} | . 208 122p . . .
+. . . . 309p f1004p | 162 Tecumseh {+ ♁} | . 157 111p . . .
+. . . . f318p - | 168 Smartville {♁} | . f143 f1257p . . .
+. . . . 328p - | 174 Sterling {+ ♁} | . 132 1247p . . .
+. . . . 340p - | 181 Adams {♁} | . 120 1236p . . .
+. . . . 352p - | 188 Firth {♁} | . 108 1224p . . .
+. . . . 409p - | 195 Hickman {♁} | . 1256 1211p . . .
+. . . . 418p - | 198 Roca {♁} | . 1249 1204p . . .
+. . 910p 920 445p 1105p | 210 Lincoln {+ ♁ rail-auto} | *720 *1230 *1145 . . .
+. . PM AM PM PM | ^ ARRIVE] [LEAVE | AM AM AM . . .
+---
+. . . . PM PM | ^ (Central time.) | PM AM . . . .
+. . . . *1000p *1245p | 0 lv Chicago {+ rail-auto} ar | 815p 835 . . . .
+. . . . 430p 940p | 496 lve Omaha {+ rail-auto} arr | 845 1240 . . . .
+. . . . ‖545p 1040p | 551 arr Lincoln {rail-auto} lve | 740 1143p . . . .
+---
+PM PM PM AM PM PM | ^ (Central time.) | AM PM . PM PM PM
+*845p *405p *145p *945 *630p *1140p | 0 lve Lincoln {+ ♁} arr | 700 955p . 155p 525p 1101p
+. . . . f644p - | 8 Emerald {♁} | - - . . . .
+. . . . f651p - | 14 Pleasant Dale {♁} | - - . . . .
+. . . . 701p - | 20 Milford {+ ♁} | - - . . . .
+. . . . 706p - | 24 Ruby | - - . . . .
+928p 443p 228p 1023 716p 1220 | 29 Seward {+ ♁} | f616 905p . 112p 442p 1019p
+fz fz fz fz f726p - | 36 Tamora {♁} | - - . fz fz fz
+949p 504p 249p 1044 736p - | 42 Utica {♁} | - y846p . 1251p 421p 959p
+z959p z514p z259p z1054 746p - | 49 Waco {♁} | - y839p . z1241p z411p fz
+1014p 529p 314p 1109 754p 1251 | 56 York {+ ♁} | 541 830p . 1226p 356p 937p
+z1028p z543p z328p z1123 811p - | 64 Bradshaw {♁} | - y811p . z1212p z342p z923p
+z1041p 556p 341p 1136 823p - | 71 Hampton {♁} | - y801p . 1159 z329p z912p
+1052p 607p 352p 1147 843p 124 | 77 Aurora {+ ♁} | 515 747p . 1148 318p 902p
+fz fz fz fz f903p - | 83 Murphy | - - . fz fz fz
+fz fz fz fz f910p - | 89 Phillips {♁} | - f733p . fz fz fz
+1130p 645p 430p 1225p 956p 200 | 96 Grand Island {+ ♁} | 449 724p . *1110 *240p *831p
+PM PM PM PM . . | ^ | . . . AM PM PM
+. . . . f1004p - | 103 Ovina | - - . . . .
+. . . . f1008p - | 105 Abbott | - - . . . .
+. . . . 1022p - | 112 Cairo {♁} | - 700p . . . .
+. . . . 1035p - | 119 St. Michael {♁} | - - . . . .
+. . . . 1055p 240 | 128 arr Ravenna {+ ♁} lve | 410 640p . . . .
+= (Mountain time.)
+. . . . 1005p 150 | 128 lve Ravenna arr | 300 ‖510p . . . .
+. . . . f1015p - | 133 Sweetwater | - f500p . . . .
+. . . . 1025p - | 138 Hazard {♁} | - 449p . . . .
+. . . . 1038p - | 144 Litchfield {♁} | p234 438p . . . .
+. . . . 1052p - | 154 Mason {♁} | p221 424p . . . .
+. . . . 1109p 232 | 160 Ansley {+ ♁} | p212 415p . . . .
+. . . . 1122p - | 168 Berwyn {♁} | p203 f400p . . . .
+. . . . 1143p 300 | 176 Broken Bow {+ ♁} | 153 345p . . . .
+. . . . 1159p - | 185 Merna {♁} | p141 327p . . . .
+. . . . 1214 - | 196 Anselmo {♁} | p129 308p . . . .
+. . . . 1244 - | 216 Dunning {♁} | p106 239p . . . .
+. . . . 1255 - | 225 Halsey {♁} | p1255 227p . . . .
+. . . . 119 - | 243 Thedford {♁} | p1235 200p . . . .
+. . . . 145 441 | 258 Seneca {♁} | 1218 137p . . . .
+. . . . 205 458 | 269 Mullen {♁} | 1159p 117p . . . .
+. . . . f220 - | 279 Hecla {♁} | - f102p . . . .
+. . . . 245 - | 294 Whitman {♁} | - 1243p . . . .
+. . . . 306 542 | 307 Hyannis {+ ♁} | 1110p 1226p . . . .
+. . . . 330 - | 316 Ashby {♁} | - 1214p . . . .
+. . . . 344 - | 324 Bingham | - 1202p . . . .
+. . . . 409 - | 334 Ellsworth {♁} | - 1142 . . . .
+. . . . 422 - | 342 Lake Side {♁} | - 1134 . . . .
+. . . . f435 - | 350 Antioch | - f1121 . . . .
+. . . . 500 655 | 366 arr Alliance {+ ♁} lve | 1000p *1100 . . . .
+. . . . AM . | ^ | . AM . . . .
+. . . . . 720 | 366 lve Alliance arr | 935p . . . . .
+. . . . . 747 | 385 Hemingford {♁} | 909p . . . . .
+. . . . . 811 | 401 Marsland {♁} | 843p . . . . .
+. . . . . 826 | 410 Belmont {♁} | 828p . . . . .
+. . . . . 856 | 423 Crawford (Ft. Robinson) {+ ♁} | 806p . . . . .
+. . . . . f921 | 440 Orella | f735p . . . . .
+. . . . . 938 | 450 Ardmore {♁} | 719p . . . . .
+. . . . . f945 | 459 Rumford | f707p . . . . .
+. . . . . 1000 | 467 Provo | 657p . . . . .
+. . . . . 1015 | 476 Edgemont {+ ♁} | *640p . . . . .
+. . . . . AM | ^ ARRIVE] (M.T.) [LEAVE | PM . . . . .
+
+[table 20] Edgemont and Billings
+at: 0.60 0.17 0.96 0.62
+date: 1947-12-07
+clock: Mountain
+text: Read Down. Read Up.
+cols: - - 33-43 | 42-26 - -
+kind #1,#2,#5,#6 = Bus
+note #1,#2 = From Denver and Cheyenne.
+note #5,#6 = To Cheyenne and Denver.
+. . AM | ^ LEAVE] (Mountain time.) [ARRIVE | PM . .
+. . *1035 | 476 Edgemont | 620p . .
+. . f1102 | 496 Dewey {♁} | f545p . .
+. . 1135 | 521 arr Newcastle {+} lve | 510p . .
+PM PM . | ^ | . PM PM
+*820p *210p 1135 | 521 lve Newcastle {♁} arr | 510p 145p 835p
+f- f- 1159 | 535 Osage | 449p f- f-
+859p 239p 1220p | 549 Upton {+ ♁} | 430p 105p 755p
+926p 305p 1245p | 569 Moorcroft {+ ♁} | 402p 1238p 738p
+1020p 345p 140p | 597 Gillette {+ ♁} | 320p 1200 ‖700p
+. . 252p | 641 Arvada {+ ♁} | 156p . .
+1153p 528p 323p | 661 Clearmont {+ ♁} | 123p 955 455p
+. . f411p | 687 Arno | f1231p . .
+100 ‖645p 450p | 699 Sheridan {+ ♁} | 1210p 900 400p
+f- f- 505p | 708 Kleenburn (Monarch) | 1132 f- f-
+122 708p 518p | 715 Ranchester {+ ♁} | 1124 826 320p
+135 720p 540p | 724 Parkman {♁} | 1110 811 308p
+212 807p 617p | 750 Lodge Grass {♁} | 1022 738 229p
+. . . | Custer Battlefield | . . .
+239 837p 649p | 771 Crow Agency {+ ♁} | 946 706 151p
+308 857p 712p | 784 Hardin {+ ♁} | 921 648 133p
+. . 804p | 820 Ballantine | 834 . .
+. . 816p | 829 Huntley {♁} | 822 . .
+415 1005p 845p | 841 ar Billings {+ rail-auto} lv | *800 *540 *1225p
+AM PM PM | ^ (Mountain time.) | AM AM PM
+
+[table 21] Omaha, Lincoln, Alliance and Casper
+at: 0.60 0.56 0.96 0.89
+date: 1948-02
+clock: Central to Alliance; Mountain from Alliance
+text: Read Down. Read Up.
+cols: - 31 | 32 Train
+kind #1 = Bus
+. . | ^ LVE.] (Cent. time.) [ARR. | . AM
+. *1245p | Chicago {+} | 815p 835
+. 1215p | St. Louis {+} | . 155p
+. 600p | Kansas City {+} | 615p 720
+. 940p | Omaha {+} | 845 1240
+. 1140p | lve Lincoln (C.T.) {+} arr | 700 955p
+AM . | ^ | . .
+. 655 | arr Alliance (M.T.) lve | *1000p *1100
+---
+*1000 *715 | 0 lv Alliance (M.T.) {+ ♁} ar | 930p ■940
+. 815 | 36 Bridgeport {+ ♁} | 825p .
+. 820 | 39 Northport | 810p .
+1055 840 | 51 Bayard {+ ♁} | 753p 845
+1116 855 | 61 Minatare {♁} | 738p 824
+1145 925 | 70 Scottsbluff {+ ♁} | 725p 806
+1202p 940 | 79 Mitchell {+ ♁} | 657p 738
+1211p 952 | 85 Morrill {♁} | 648p 729
+1223p 1003 | 93 Henry {♁} | 638p 717
+1235p 1020 | 101 Torrington {+ ♁} | 620p ■705
+. . | ^ | . AM
+. 1034 | 111 Lingle {♁} | 608p .
+. 1050 | 121 Ft. Laramie {♁} | 554p .
+. 1115 | 134 Guernsey {+ ♁} | 535p .
+. 1131 | 142 arr Wendover lve | 510p .
+715p 210p | 241 arr Casper {+ ♁} lve | *245p .
+
+[table 22] Denver, Black Hills and Billings
+at: 0.54 0.62 0.74 0.87
+date: 1948-03
+clock: Mountain
+cols: 302 | 301
+PM | ^ (Mountain time.) | AM
+*1030p | 0 lv Denver {+ rail-auto} ar | 700
+*1240 | 88 lve Brush {+ ♁} arr | 435
+f1255 | 95 Hillrose {♁} | f418
+f102 | 99 Union {♁} | 410
+140 | 122 ar Sterling {+ ♁} lv | 335
+200 | 122 lve Sterling arr | 323
+214 | 133 Padroni | 307
+232 | 147 Peetz {♁} | 248
+f240 | 154 Lorenzo | f240
+255 | 162 Sidney {+ ♁} | 225
+f320 | 168 Huntsman | f152
+331 | 175 Gurley {♁} | 142
+340 | 181 Dalton {♁} | 133
+420 | 201 ar Bridgeport {+ ♁} lv | 101
+420 | 201 lve Bridgeport arr | 101
+445 | 216 Angora {♁} | 1233
+530 | 237 arr Alliance {+ ♁} lve | *1201
+1015 | 347 ar Edgemont {+} lv | 640p
+---
+1222p | 392 arr Custer {+} lve | 414p
+315p | 454 ar Deadwood {+} lv | *130p
+---
+315p | 454 arr Lead {+} lve | *130p
+---
+430p | 570 arr Sheridan {+} lve | 1210p
+845p | 712 Billings {+ rail-auto} | *800
+PM | ^ ARRIVE] [LEAVE | AM
+
+[note] Bus Service.—Leaves Denver *1 15 p.m., arrives Alliance 8 15 p.m. Leaves Alliance *10 00 a.m., arrives Denver 5 30 p.m. Leave Denver for Sterling *12 30, *8 00 a.m., *3 25 p.m. Leave Sterling for Denver *5 20 a.m., *12 35, *7 55 p.m.
+[table said] Denver-Alliance (Bus Service)
+from: note
+cols: -
+kind #1 = Bus
+*115p | lv Denver
+815p | ar Alliance
+[table said] Alliance-Denver (Bus Service)
+from: note
+cols: -
+kind #1 = Bus
+*1000 | lv Alliance
+530p | ar Denver
+[table said] Denver-Sterling (Bus Service)
+from: note
+cols: - - -
+kind #1,#2,#3 = Bus
+*1230 *800 *325p | lv Denver
+[table said] Sterling-Denver (Bus Service)
+from: note
+cols: - - -
+kind #1,#2,#3 = Bus
+*520 *1235p *755p | lv Sterling
+
+[table 23] Edgemont, Hot Springs and Deadwood
+at: 0.75 0.62 0.96 0.92
+date: 1947-12-07
+clock: Mountain
+cols: 141 | 142
+AM | ^ (Mountain time.) | PM
+*1045 | 0 lv Edgemont {+} ar | 600p
+f1104 | 8 Chilson | f540p
+1123 | 16 ar Minnekahta lv | 525p
+---
+□1145 | 29 ar Hot Springs {+} lv | ■450p
+. | lv Hot Springs ar | □610p
+. | (Evans Hotel) | .
+---
+1123 | 16 lv Minnekahta {♁} ar | 525p
+f1141 | 25 Argyle | f500p
+f1146 | 28 Loring | f453p
+1155 | 32 Pringle | 442p
+f1205p | 38 Mayo | f428p
+1209p | 39 Sanator | 425p
+1222p | 45 Custer {+} | 414p
+f1236p | 51 Berne | f358p
+f1247p | 55 Oreville | f346p
+101p | 60 Hill City {+} | 333p
+f122p | 68 Redfern | f317p
+140p | 75 Mystic | 258p
+202p | 82 Rochford | 230p
+f215p | 88 Nahant | f215p
+f229p | 94 Dumont | f204p
+f241p | 99 Englewood | f154p
+300p | 105 lve Pluma lve | 138p
+---
+315p | 107 arr Lead {+} lve | *130p
+---
+315p | 107 Deadwood {+} | *130p
+PM | Spearfish | ■730
+. | ^ ARRIVE] [LEAVE | AM

@@ -1,0 +1,199 @@
+format: 2
+page: rail_1039
+printed: 1029
+kind: timetable
+company: Burlington Lines
+text: The Twin City Zephyrs—Twice Daily—300 Miles Along the Scenic Mississippi
+text: Chicago, Burlington & Quincy Railroad Company
+text: Everywhere West. Burlington Route
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = No train baggageman. Checked baggage carried only for through movement between Chicago and St. Paul-Minneapolis and not to or from intermediate points.
+d = Stops to let off revenue passengers.
+f = Flag stop.
+h = Stops to receive revenue passengers.
+i = Stops to receive passengers for west of Minneapolis.
+j = Stops daily, except Sunday.
+n = Stops daily, except Monday.
+o = Stops Monday only.
+p = Stops to let off revenue passengers from west of Aurora.
+q = Stops to let off passengers from west of Minneapolis.
+s = Stops Sunday only.
+t = Stops to receive revenue passengers for Aurora and beyond when notified at Rochelle.
+u = Stops to let off revenue passengers from Spokane or beyond.
+v = Stops to receive revenue passengers for St. Paul or beyond.
+x = Stops to let off revenue passengers from St. Paul-Minneapolis.
+y = Stops to receive revenue passengers for St. Paul and Minneapolis when notified at Chicago.
+z = Stops to receive revenue passengers for Chicago when notified at Savanna; checked baggage not handled.
+● = Burlington Trailways Bus.
+▲ = Service between Dubuque and East Dubuque performed by bus.
+■ = Stops to let off Winona revenue passengers from Chicago; passengers handled to Winona by bus.
+♮ = Train connection.
+♯ = Highway stop.
+b = Connection with Train 45 made at Winona Junction Sunday and East Winona other days. (printed like a flat sign)
+Ψ (trident) = Stops for revenue passengers.
+◆ = Motor train between Aurora and Rockford.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+◗ (half moon) = see NOTE ◗
+
+[note] NOTE ◗—No passenger service between Galena and Galena Junction. Daily Greyhound Bus service between East Dubuque (two blocks from C. B. & Q. station) and Galena. One-way fare 25c. Leave East Dubuque 7 04 and 10 04 a.m., 1 04, 5 49 and 10 04 p.m. Leave Galena 6 05 and 11 50 a.m., 3 25, 6 45 and 11 45 p.m.
+[table said] East Dubuque-Galena (Greyhound Bus)
+from: note
+cols: - - - - -
+kind #1,#2,#3,#4,#5 = Bus
+704 1004 104p 549p 1004p | lv East Dubuque
+[table said] Galena-East Dubuque (Greyhound Bus)
+from: note
+cols: - - - - -
+kind #1,#2,#3,#4,#5 = Bus
+605 1150 325p 645p 1145p | lv Galena
+
+[note] For equipment of these trains, see pages 1021-1026.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[note] At Dubuque (▲, bus to East Dubuque) and Winona (Via Bus) the upper line is the arrival by bus from the train and the lower line the departure by bus to the train, so the clock goes back between the two lines, as printed.
+
+[table 2] Chicago, St. Paul and Minneapolis
+at: 0.08 0.17 0.71 0.83
+date: 1948-02
+clock: Central
+text: Northbound—Read Down. Southbound—Read Up.
+cols: 41 53 51 47 23 49 45 21 | 44 22 52 24 50 48 54 42
+note 41,42 = ◆
+note 53,51,23,49,44,22,50,48 = a
+name 53 = Oriental Limited.
+name 51 = North Coast Limited.
+name 47 = The Black Hawk.
+name 23 = Afternoon Zephyr.
+name 49 = Empire Builder.
+name 21 = Morning Zephyr.
+name 44 = Empire Builder.
+name 22 = Morning Zephyr.
+name 24 = Afternoon Zephyr.
+name 50 = North Coast Limited.
+name 48 = The Black Hawk.
+name 54 = Oriental Limited.
+note 21 rows White Pines State Park to Chadwick = No baggage carried. (printed sideways)
+note 24 rows White Pines State Park to Chadwick = No baggage carried. (printed sideways)
+note 49,45,21 rows Galena to Galena = See Note ◗ (printed across these columns)
+note 44,22,52 rows Galena to Galena = See Note ◗ (printed across these columns)
+PM PM PM PM PM PM AM AM | ^ (Central time.) | PM PM PM PM AM AM AM AM
+†345p *1115p *1100p *930p *400p *100p *905 *900 | 0 lv Chicago {+ rail-auto} ar | 200p 240p 835p 1100p 750 820 845 1100
+417p - - y951p - - - - | 14 La Grange {+} | - - p- - - x- - -
+505p 1202 1147p 1017p - - 951 - | 38 arr Aurora {+} lve | - - 745p - 704 731 758 1012
+---
+†518p 1207 1150p 1021p h434p v135p 955 h934 | 38 lve Aurora arr | u116p d201p 740p d1021p 659 728 753 950
+528p - - - - - - - | 45 Sugar Grove {♁} | - - - - - - - 940
+536p - - - - - - - | 50 Big Rock {♁} | - - - - - - - 929
+543p - - - - - - - | 55 Hinckley {+ ♁} | - - - - - - - 918
+556p - - - - - - - | 62 Waterman {♁} | - - - - - - - 907
+603p - - - - - - - | 67 Shabbona {♁} | - - t657p - - - - 858
+610p - - - - - - - | 71 Lee {♁} | - - - - - - - 848
+617p - - - - - - - | 77 Steward {♁} | - - - - - - - 838
+629p - - 1113p - - 1046 - | 83 Rochelle {+ ♁} | - - 635p - q558 630 q652 †829
+---
+718p . . . . . ●1150 . | 109 ar Rockford {+ rail-auto} lv | . . . . . . . †730
+---
+PM . . . . . . . | ^ | . . . . . . . AM
+. - - - - - 1056 - | 92 Chana {♁} | - - f614p - - - - .
+. - - 1143p 522p - 1115 1022 | 98 Oregon {+ ♁} | - 108p 605p 926p - 603 - .
+. - - - - - Ψ1120 - | 106 White Pines State Park | - - Ψ534p - - - - .
+. - - - - - f1124 - | 107 Stratford {♁} | - - f529p - - - - .
+. - - 1203 - - 1130 - | 111 Polo {+ ♁} | - - 517p - - 543 - .
+. - - - - - f1142 - | 117 Hazelhurst {♁} | - - f509p - - - - .
+. - - 1217 - - 1155 - | 122 Milledgeville {+ ♁} | - - 503p - z502 - - .
+. - - f1226 - - 1210p - | 129 Chadwick {♁} | - - 454p - z453 - - .
+. 221 201 1248 605p 315p ‖1235p 1105 | 145 arr Savanna {+ ♁} lve | 1132 1229p 430p 847p 430 503 524 .
+. 233 204 113 607p 317p 1250p 1107 | 145 lve Savanna arr | 1130 1228p 415p 846p 427 443 509 .
+. - - 124 - - 102p - | 153 Proving Ground | - - 402p - - - - .
+. - - - - - - - | 163 Blanding | - - f348p - - - - .
+. - - - - - - - | 171 Galena Junc. {♁} | - - - - - - - .
+---
+. . . . . - - - | 174 arr Galena {+ ♁, one brace with next row} lve | - - - . . . . .
+. . . . . - - - | 174 lve Galena {+ ♁} arr | - - - . . . . .
+---
+. 314 i247 217 644p 355p 155p 1144 | 184 lve East Dubuque arr | 1048 1148 321p 806p q323 342 q405 .
+---
+. 402 . 232 700p 410p 210p 1205p | 186 arr Dubuque {+ ▲} lve | 1030 1130 255p 750p . 255 . .
+. 255 i155 155 630p 340p 120p 1130 | 186 lve Dubuque arr | 1100 1205p 336p 820p 402 402 q425 .
+---
+. - - - - - 213p - | 199 Potosi {♁} | - - 259p - - - - .
+. - - - - - f220p - | 205 McCartney {♁} | - - - - - - - .
+. - - 246 - - 231p - | 212 Cassville {+ ♁} | - - 240p - - - - .
+. - - - - - 244p - | 222 Glen Haven {+ ♁} | - - 228p - - - - .
+. - - - - - 252p - | 228 Bagley {♁} | - - 218p - - - - .
+. - - - - - f257p - | 231 Wyalusing {♁} | - - f208p - - - - .
+. 421 i350 321 723p - 312p 1223p | 239 Prairie du Chien {+ ♁} | - 1102 154p 720p q218 228 q300 .
+. - - - - - 331p - | 254 Lynxville {♁} | - - 128p - - - - .
+. - - - - - 341p - | 261 Ferryville {♁} | - - 117p - - - - .
+. - - - - - 351p - | 269 De Soto {♁} | - - 106p - - - - .
+. - - - - - f356p - | 273 Victory {♁} | - - f1259p - - - - .
+. - - - - - 402p - | 280 Genoa {♁} | - - 1249p - - - - .
+. - - - - - f409p - | 286 Stoddard {♁} | - - f1240p - - - - .
+. 523 454 426 807p 521p 429p 107p | 297 La Crosse {+ ♁} | 917 1020 1226p 638p 121 131 203 .
+. - - 434 816p - ‖442p 116p | 299 North La Crosse {♁} | - 1015 1220p 633p 115 125 157 .
+. - - - - - 448p - | 302 Onalaska {♁} | - - 1204p - - - - .
+. - - - - - 505p - | 315 Trempealeau {♁} | - - 1146 - - - - .
+. - - - - - j518p - | 324 East Winona {♁} | - - - - - n1246 - .
+. - ■- 506 836p 556p s521p 136p | 326 ar Winona Jn., Wis. lv | u844 953 1134 609p q1235 o1244 q105 .
+---
+. . . 515 850p 615p 535p 145p | 327 ar Winona {+ ♁, one brace with next row} lv | . 938 1120 545p . 1220 . .
+. . . 450 820p 545p b455p 120p | 327 lv Winona (Via Bus) ar | u855 1000 1145 615p q1240 105 q116 .
+---
+. - - - - - 530p - | 332 Fountain City {+ ♁} | - - 1127 - - - - .
+. - - - - - 543p - | 341 Cochrane {♁} | - - 1115 - - - - .
+. - - 534 - - 555p - | 349 Alma {+ ♁} | - - 1104 - - - f1240 .
+. - - - - - 605p - | 357 Nelson {♁} | - - 1052 - - - - .
+. - - - - - 625p - | 364 Pepin {♁} | - - 1038 - - - - .
+. - - - - - 636p - | 370 Stockholm {♁} | - - 1028 - - - - .
+. - - - - - 647p - | 377 Maiden Rock {+ ♁} | - - 1018 - - - - .
+. - - - - - 700p - | 384 Bay City {♁} | - - 1007 - - - - .
+. - - - - - f709p - | 389 Hager {♁} | - - 959 - - - - .
+. - - - - - f718p - | 394 Diamond Bluff {♁} | - - f951 - - - - .
+. - - 634 - - 737p - | 406 Prescott {+ ♁} | - - 936 - - - f1142p .
+. - - - - - f745p - | 408 Hastings {♁} | - - f927 - - - - .
+. 815 800 720 1015p 745p 840p 315p | 427 ar St. Paul {+ rail-auto} lv | 715 825 900 445p 1045p 1100p 1115p .
+. 920 905 800 1045p 825p 920p 345p | 437 Minneapolis {+ rail-auto} | *635 *800 *815 *415p *935p *1020p *1005p .
+. AM AM AM PM PM PM PM | ^ ARRIVE] [LEAVE | AM AM AM PM PM PM PM .
+
+[table 3] Chicago, Rochelle, Rockford
+at: 0.08 0.83 0.53 0.96
+date: 1948-03
+clock: Central
+cols: 41 - - | 42 - -
+note 41,42 = ◆
+kind #2,#3,#5,#6 = Bus
+PM *AM . | ^ (Central time.) | AM . .
+†345p ♮905 . | 0 lve Chicago {+} arr | 1100 . .
+†518p ♮955 . | 38 lve Aurora {+} arr | 950 . .
+. . AM | ^ | . AM PM
+629p *1100 *725 | 83 lve Rochelle {+ ♁} arr | 829 1031 1100p
+f634p . . | 86 Flag Center | f812 . .
+642p f♯ 750 | 91 Kings {♁} | 804 f♯ 1040p
+650p f♯ 805 | 95 Holcomb {♁} | 756 f♯ 1025p
+657p f♯ 820 | 97 Davis Junction {♁} | 750 f♯ 1010p
+f705p 1135 830 | 103 New Milford {♁} | f740 955 955p
+707p . . | 105 Camp Grant | 738 . .
+718p 1150 900 | 109 Rockford {+ ♁} | †730 *940 *925p
+PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM
+
+[table 4] Oregon and Mt. Morris
+at: 0.53 0.84 0.95 0.94
+date: 1947-09-28
+clock: Central
+cols: 47 23 45 21 - | 48 52
+PM PM AM AM . | ^ (Central time.) | AM PM
+*930p *400p *905 *900 . | 0 lve Chicago {+} arr | *820 *835p
+1021p 434p 955 934 . | 38 lve Aurora {+ ♁} arr | 728 740p
+1143p *522p *1115 1022 . | 98 arr Oregon lve | *603 *605p
+---
+PM [Bus] [Bus] AM [Bus] | ^ | [Bus] [Bus]
+. †610p †1125 . †705 | 98 lve Oregon {+ ♁} arr | †600 †520p
+. †630p †1145 . †720 | 105 Mt. Morris {+ ♁} | †540 †500p
+. PM AM . AM | ^ ARRIVE] [LEAVE | AM PM
