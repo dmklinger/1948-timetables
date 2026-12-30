@@ -1,0 +1,249 @@
+format: 2
+page: rail_0595
+printed: 585
+kind: timetable
+company: Atlantic Coast Line Railroad
+text: For Through Schedules, Effective April 25, See Pages 570 and 571.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = stops to discharge passengers from Birmingham and beyond or receive passengers for Jacksonville and beyond
+b = stops to discharge passengers from Jacksonville and beyond or receive passengers for Birmingham and beyond
+c = stops to leave passengers from Jacksonville and take for Waycross and points beyond
+f = flag stop to receive or discharge passengers
+h = stops to take passengers for Montgomery and beyond
+j = stops to take passengers for Jacksonville and beyond
+n = stops on signal to let off and pick up revenue passengers to and from Thomasville and beyond and to and from Tampa and St. Petersburg and beyond
+p = stops to leave or take revenue passengers from or for Albany and Montgomery and points beyond
+q = stops to leave from Albany and beyond
+r = stops to let off and pick up passengers from and to Thomasville and beyond
+t = via Tamiami Trail tours bus south of Tampa
+v = stops to leave passengers from Montgomery and beyond
+x = stops to discharge revenue passengers from Atlanta, Birmingham and Montgomery or beyond
+y = stops to receive revenue passengers for Atlanta, Birmingham and Montgomery or beyond
+z = stops to let off from Jacksonville and beyond
+♮ = Stops to discharge or receive for or from Waycross and beyond and for or from Montgomery and beyond
+Ψ = Mixed train Abbeville to Grimes
+■ = Stops to discharge passengers holding foreign line tickets and passengers from Waycross and beyond
+♯ = Mixed train
+‖ = Meals
+♁ = Telegraph stations
++ = Coupon stations
+{rail-auto} = Rail-Auto Service available at this point
+⊡ = For dates of operation Chicago-Florida train, City of Miami, 15-5, 6-14 and The Sunchaser 19-9, 10-20, see equipment, pages 577-578
+▲ = For dates of operation Chicago-Florida trains, South Wind Nos. 6-11, 12-5 and The Florida Arrow 22-9, 10-21, see equipment, pages 577-578
+
+[table 23] Albany, Waycross and Jacksonville
+at: 0.09 0.09 0.60 0.33
+date: 1947-12-12
+clock: Eastern
+cols: 17 19-9 15-5 95 93 | 6-14 18 10-20 94 90
+name 17,18 = Flamingo. Dixie Limited.
+name 19-9,10-20 = The Sunchaser. Last trip May 6. See Note ⊡
+name 15-5,6-14 = City of Miami. See Note ⊡
+name 95,94 = Southland. Dixie Flyer.
+name 93,90 = Seminole.
+PM AM AM AM AM | ^ | AM PM . AM AM
+*420p 750 457 *245 *200 | 0 lv Albany {+ ♁} ar | 358 1230p 945p 200 300
+f437p - - - - | 9.7 Acree {♁} | - f1214p - - -
+450p - - f323 f243 | 19.6 Sylvester {+ ♁} | - 1153 - f124 f216
+f458p - - - - | 22.7 Poulan {♁} | - f1148 - - -
+f504p - - - - | 25.9 Sumner {♁} | - f1141 - - -
+f514p - - - - | 32.0 Ty Ty {♁} | - f1130 - - -
+528p a845 a549 400 321 | 40.7 Tifton {+ ♁} | b306 1110 b847p 1250 135
+f546p - - - - | 48.4 Brookfield {♁} | - f1057 - - -
+f552p - - - - | 52.1 Enigma | - f1050 - - -
+603p - - f421 f346 | 58.8 Alapaha {♁} | - 1041 - f1214 f100
+619p - - f434 f400 | 69.6 Willacoochee {+ ♁} | - 1024 - f1156p f1242
+f632p - - - - | 77.9 Kirkland {♁} | - f1010 - - -
+637p - - f447 f415 | 81.3 Pearson {+ ♁} | - 1006 - f1140p f1223
+f648p - - - - | 88.6 Axson {♁} | - f956 - - -
+f654p - - - - | 92.9 Millwood {♁} | - f945 - - -
+- - - - - | 96.3 Fairfax {♁} | - - - - -
+f710p - - - - | 104.0 Waresboro {♁} | - f928 - - -
+725p 1010 715 530 507 | 111.8 ar Waycross {+ ♁} lv | 140 915 725p 1100p 1135p
+---
+745p 1015 720 550 522 | 111.8 lv Waycross ar | 135 905 715p 1050p 1115p
+f840p - - q638 f614 | 145.7 Folkston {+ ♁} | - c814 - - 1020p
+f856p - - q- f631 | 157.3 Hilliard {♁} | - - - - f959p
+f908p - - q708 f644 | 167.5 Callahan {+ ♁} | - c751 - - f944p
+- - - q- f657 | 177.6 Dinsmore | - - - - f931p
+940p 1145 845 745 720 | 187.2 Jacksonville {+ rail-auto} | 1210 *730 545p *910p *915p
+PM AM AM AM AM | ^ ARRIVE LEAVE | AM AM PM PM PM
+
+[table 24] Waycross and Brunswick
+at: 0.09 0.34 0.60 0.45
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Waycross | .
+. | 8.2 Schlatterville | .
+. | 14.3 Hoboken | .
+. | 23.1 Nahunta | .
+. | 27.8 Lulaton | .
+. | 31.4 Atkinson | .
+. | 34.9 Waynesville | .
+. | 40.4 Bladen | .
+. | 43.3 Jamaica | .
+. | 57.7 Brunswick | .
+
+[table 25] Albany, Thomasville, Perry, Dunnellon, Belleair, St. Petersburg and Tampa. Via Perry Cut-off.
+at: 0.09 0.45 0.52 0.775
+date: 1947-12-12
+clock: Eastern
+cols: 291 33 | 292 32
+note 291 = Operates from Jacksonville. See Table 11.
+note 292 = Operates to Jacksonville. See Table 11.
+name 33,32 rows Albany to St. Petersburg = Southland.
+note 291,292 rows Trilby to Fort Myers = Champion (West Coast).
+. AM | ^ LVE.] (East. time.) [ARR. | . AM
+. *115 | 0 Albany {+ ♁} | . 345
+. f129 | 8.9 Putney {♁} | . f330
+. f140 | 17.1 Baconton {♁} | . f320
+. f147 | 20.3 Flint | . f312
+. f157 | 26.8 Camilla {+ ♁} | . f302
+. f211 | 34.5 Pelham {+ ♁} | . f250
+. f220 | 39.7 Meigs {+ ♁} | . f241
+. f230 | 47.0 Ochlocknee {♁} | . f230
+. 255 | 58.5 ar Thomasville {+ ♁} lv | . 205
+. 305 | 58.5 lv Thomasville ar | . 155
+. 335 | 81.8 Monticello, Fla. {+ ♁} | . 110
+. 426 | 117.7 Perry {+ ♁} | . 1225
+. n523 | 162.0 Cross City {+ ♁} | . n1125p
+*PM - | 173.1 Wilcox | PM -
+z118p 645 | 224.4 Dunnellon {+ ♁} | j222p 1010p
+z142p p710 | 242.4 Inverness {+ ♁} | j156p p938p
+215p 750 | 271.2 ar Trilby {+ ♁} lv | 121p 901p
+---
+*215p *815 | 271.2 lv Trilby ar | 120p 838p
+z311p 909 | 315.3 Tarpon Springs {+ ♁} | j1225p 737p
+z327p f927 | 325.6 Dunedin {+ ♁} | j1210p f722p
+334p 935 | 328.8 Clearwater {+ ♁ rail-auto} | 1204p 715p
+z338p r938 | 329.8 Belleair {Belleview-Biltmore Hotel} | j1201p r712p
+415p 1015 | 346.5 St. Petersburg {+ ♁ rail-auto} | *1130 *645p
+PM AM | ^ ARRIVE] LEAVE | AM PM
+---
+. 815 | 271.2 lv Trilby ar | . 838p
+. x825 | 277.7 Dade City {+ ♁} | . y828p
+. f839 | 288.1 Zephyrhills | . f813p
+. 925 | 315.3 ar Tampa {+ ♁ rail-auto} lv | . *735p
+. t1205p | 354.1 Palmetto {+ ♁} | . t545p
+. t1215p | 355.4 Bradenton {+ ♁} | . t535p
+. t1235p | 367.5 Sarasota {+ ♁} | . t515p
+. t620p | 448.2 Fort Myers {+ ♁} | . t100p
+. PM | ^ ARRIVE] [LEAVE | . *PM
+
+[table 26] Sprague and Luverne
+at: 0.60 0.095 0.93 0.215
+date: 1947-12-12
+clock: Central
+cols: 429 | 428
+kind 429,428 = Mixed
+†715 | 0 lv Sprague {♁} ar | 200p
+735 | 5.6 Sellers {♁} | 140p
+805 | 12.4 Lapine {♁} | 110p
+820 | 17.2 Bradleyton | 1255p
+835 | 21.4 Petrey | 1240p
+850 | 26.3 Patsburg | 1225p
+915 | 32.3 Luverne {+ ♁} | †1200{Noon}
+AM | ^ ARRIVE] [LEAVE | .
+
+[table 27] Dothan, Waterford and Elba
+at: 0.60 0.22 0.93 0.335
+date: 1947-12-12
+clock: Central
+cols: 425 | 424
+kind 425,424 = Mixed
+†640 | 0 Dothan {+ ♁} | 410p
+655 | 6.2 ar Grimes {♁} lv | 358p
+1005 | 6.2 lv Grimes ar | 358p
+1101 | 17.3 Waterford {♁} | 315p
+1120 | 25.3 Daleville | 248p
+1150 | 34.7 Enterprise, Ala {+ ♁} | 220p
+1210p | 43.9 New Brockton {♁} | 135p
+1235p | 54.0 ar Elba {+ ♁} lv | †110p
+
+[table 28] Dothan, Grimes and Abbeville
+at: 0.60 0.34 0.93 0.45
+date: 1947-12-12
+clock: Central
+cols: 425-427 | 426-424
+♯ | ^ | Ψ
+AM | ^ | PM
+†640 | 0 lv Dothan {+ ♁} ar | 410p
+655 | 6.2 ar Grimes lv | 358p
+655 | 6.2 lv Grimes {♁} ar | 950
+725 | 13.0 Headland {♁} | 930
+740 | 18.6 Newville | 910
+755 | 25.2 Capps | 855
+815 | 33.1 Abbeville {+ ♁} | †840
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 29] Montgomery and Jacksonville
+at: 0.52 0.46 0.95 0.95
+date: 1948-03
+clock: Central to Alaga; Eastern from Jakin
+cols: 12-5 58 180 22-9 | 189 10-21 57 6-11
+name 12-5,6-11 = South Wind. See Note ▲
+name 22-9,10-21 = Florida Arrow. Last trip May 7. See Note ▲
+note = NOTE ▲—For dates of operation Chicago-Florida trains, South Wind Nos. 6-11, 12-5 and The Florida Arrow 22-9, 10-21, see equipment, pages 577-578.
+PM PM AM AM | ^ LVE.] (Central time.) [ARR. | PM . AM AM
+1140p *625p *620 205 | 0 Montgomery {+ rail-auto ♁} | 700p 130 825 715
+- f653p 659 - | 18.8 Sprague {♁} | 611p - f747 -
+- f705p 714 - | 25.6 Ramer {♁} | f556p - f733 -
+- f713p f721 - | 29.8 Grady {♁} | f549p - f723 -
+- ■733p f742 - | 44.3 Youngblood | f523p - ■701 -
+jv 745p 758 a315 | 51.4 Troy {+ ♁} | 509p b1204 645 hz
+- f806p f818 - | 60.6 Banks | f453p - f629 -
+- 816p 830 - | 68.1 Brundidge {+ ♁} | 442p - 616 -
+- f827p f843 - | 75.7 Tennille {♁} | f430p - f603 -
+- f841p f853 - | 79.8 Ariton {♁} | f420p - f553 -
+jv 901p 914 a410 | 91.7 Ozark {+ ♁} | 358p b1109p 530 hz
+- ■917p f931 - | 101.6 Waterford {♁} | f341p - ■512 -
+- ■- f- - | 102.7 Newton {♁} | f- - ■- -
+- - f942 - | 106.2 Pinckard {♁} | f333p - - -
+- - f948 - | 108.8 Midland City | f327p - - -
+- - f954 - | 112.8 Grimes {♁} | f320p - - -
+218 955p 1012 450 | 119.0 Dothan {+ ♁} | 310p 1033p 445 426
+- - f1024 - | 125.4 Cowarts {♁} | f247p - - -
+- f1012p 1032 - | 129.9 Ashford {+ ♁} | 238p - f359 -
+- f1028p 1047 - | 138.8 Gordon {♁} | 222p - f345 -
+- - f1052 - | 141.5 Alaga (C.T.) {♁} | f216p - - -
+= (Eastern time.)
+- f1146p f1204p - | 146.8 Jakin {♁} | f307p - - -
+- 1157p 1216p - | 153.5 Donalsonville {♁} | 256p - 420 -
+- f1205 f1226p - | 158.1 Iron City {+ ♁} | f249p - f415 -
+- f1212 f1234p - | 163.2 Brinson {♁} | f241p - - -
+jv 1232 1255p a658 | 174.3 Bainbridge {+ ♁} | 220p b1013p 343 hz
+- 1258 115p - | 182.8 Climax {♁} | 209p - 325 -
+- f111 130p - | 189.4 Whigham {♁} | 159p - f315 -
+- 124 145p a724 | 196.4 Cairo {+ ♁} | 145p b949p 300 -
+- - f159p - | 203.1 Pine Park {♁} | f135p - - -
+510 155 215p 745 | 210.5 ar Thomasville {+ ♁} lv | 125p 930p 240 340
+513 210 225p 750 | 210.5 lv Thomasville ar | 115p 925p 230 337
+- 228 244p - | 222.7 Boston {+ ♁} | 1257p - 204 -
+- f236 f250p - | 227.2 Pidcock {♁} | f1246p - f155 -
+- f240 f255p - | 230.0 Dixie {♁} | f1238p - f150 -
+- 249 305p - | 236.8 Quitman {+ ♁} | 1224p - 137 -
+- - f315p - | 244.4 Ousley {♁} | f1210p - - -
+- - f321p - | 248.2 Kinderlou {♁} | 1205p - - -
+jv 325 338p a846 | 253.9 Valdosta {+ ♁} | 1146 b836p 108 hz
+- f352 358p - | 266.6 Naylor {+ ♁} | 1126 - f1245 -
+- f401 f407p - | 272.0 Stockton {♁} | f1119 - f1236 -
+- 413 420p - | 280.3 Dupont {+ ♁} | 1110 - f1222 -
+- - - - | 284.6 Cutting {♁} | - - - -
+- f427 435p - | 288.6 Homerville {♁} | 1056 - f1210 -
+- f436 f444p - | 294.8 Argyle {♁} | f1049 - f1201 -
+- f443 f452p - | 299.8 Manor {♁} | f1041 - f1153p -
+- - f456p - | 302.8 Glenmore {♁} | f1033 - - -
+- - f503p - | 308.3 Ruskin {♁} | f1026 - - -
+710 510 515p 1005 | 314.7 ar Waycross {+ ♁} lv | 1015 725p 1130p 143
+. 545 530p . | 314.7 lv Waycross ar | 1000 . 1040p .
+. 840 800p . | 410.6 ar Savannah {+} lv | *730 . *745p .
+---
+720 550 745p 1015 | 314.7 lv Waycross ar | 905 715p 1115p 135
+845 745 940p 1145 | 389.9 ar Jacksonville {+ rail-auto} lv | *730 545p *915p 1210
+= (Eastern time.)
+AM AM PM AM | ^ | AM PM PM AM
+[note] MISPRINT? Table 29, No. 57 at Jacksonville: the middle figure of *915 is broken and looks like a 7.
