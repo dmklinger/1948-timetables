@@ -1,0 +1,384 @@
+format: 2
+page: rail_1104
+printed: 1094
+kind: timetable
+company: Northern Pacific Railway (Yellowstone Park Line)
+text: "Main Street of the Northwest"
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+f = stops on flag
+i = Monday and Friday only.
+♮ = Connection via bus.
+# = Daily, except Sunday, via connecting train.
+● = Motor.
+Ⓣ = Pullman tickets sold at this station.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 31] Bitter Root Branch
+at: 0.16 0.14 0.41 0.33
+date: 1946-09
+clock: Mountain
+cols: - - | - -
+kind #1,#2,#3,#4 = Bus
+note #1,#2,#3,#4 = Bus.
+PM AM | ^ LVE.] [ARR. | PM PM
+*350p *800 | 0 Missoula {+} | 200p 750p
+. . | 4 Post | f- .
+420p 830 | 11 Lolo | 140p 725p
+. f- | 15 McClain | f- .
+435p 845 | 20 Florence | 120p 710p
+. f- | 23 Kenspur | f- .
+. f- | 26 Bass | f- .
+500p 910 | 28 Stevensville {+} | 100p 650p
+515p 925 | 36 Victor {+} | 1240p 630p
+. f- | 39 Tucker | f- .
+535p 945 | 44 Corvallis {+} | 1220p 615p
+550p 1000 | 48 Hamilton {+} | 1205p *600p
+PM f- | 51 Grantsdale | f1140 PM
+. f- | 62 Gorus | f1120 .
+. 1045 | 65 Darby {+} | *1110 .
+. AM | ^ ARRIVE] [LEAVE | AM .
+
+[table 33] Butte-Norris-Pony
+at: 0.16 0.33 0.41 0.43
+date: 1946-09
+clock: Mountain
+cols: - | -
+kind #1,#2 = Bus
+note #1,#2 = Bus.
+†1100{AM} | lve Butte {+ ♁} (M.T.) arr | 515p{PM}
+1201p{PM} | arr Whitehall {+} lve | 410p{»}
+1240p{»} | lve Whitehall {+} arr | 410p{»}
+130p{»} | lve Sappington lve | 325p{»}
+200p{»} | lve Harrison {+} lve | 305p{»}
+230p{PM} | arr Norris {+} lve | †245p{PM}
+---
+†205p{PM} | lve Harrison {+} arr | 150p{PM}
+235p{PM} | arr Pony lve | †120p{PM}
+
+[table 32] Flathead Valley Branch
+at: 0.41 0.14 0.67 0.29
+date: 1947-06-01
+clock: Mountain
+cols: - - | - -
+kind #1,#2,#3,#4 = Bus
+note #1,#2,#3,#4 = Bus.
+PM AM | ^ | AM PM
+*350p †530 | 0 lve Missoula {+} arr | 1140 300p
+435p f- | 28 Arlee {+} | f- f-
+455p 700 | 39 Ravalli {+} | 1035 145p
+530p . | 61 Ronan | 945 .
+555p . | 75 arr Polson {+ ♁} lve | *910 .
+---
+PM †700 | 39 lve Ravalli arr | AM 145p
+. 800 | 47 Dixon {+} | . 125p
+. . | 52 Moiese | . .
+. 900 | 61 Charlo {+ ♁} | . 1245p
+. 945 | Ronan {+} | . †1220p
+. AM | ^ ARRIVE] [LEAVE | . PM
+
+[table 34] Beach and Ollie
+at: 0.41 0.29 0.67 0.35
+date: 1947-12-03
+clock: Mountain
+cols: 199 | 200
+kind 199,200 = Mixed
+Mixed. | ^ | Mixed.
+i610{AM} | 0 lve Beach {+ ♁} arr | 905{AM}
+645{»} | 13 Golva | 820{»}
+705{»} | 21 Carlyle | 755{»}
+725{AM} | 26 arr Ollie lve | i735{AM}
+
+[table 35] Philipsburg Branch
+at: 0.41 0.35 0.67 0.43
+date: 1946-09
+clock: Mountain
+cols: - | -
+kind #1,#2 = Bus
+note #1,#2 = Bus.
+AM | ^ | AM
+†950 | lve Garrison {+ ♁} arr | 945
+1045 | 0 lve Drummond {+ ♁} ar | 820
+1055 | 6 Hall {+ ♁} | 800
+1110 | 15 Maxville | 735
+1135 | 26 Philipsburg {+ ♁} | †710
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 36] Ruby Valley Branch
+at: 0.09 0.42 0.50 0.57
+date: 1947-08-31
+clock: Mountain
+cols: - - - - | - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+note #1,#2,#3,#4,#5,#6,#7,#8 = Bus.
+. AM AM AM | ^ | PM . PM .
+AM #858 #858 #402 | lve Bozeman {+} arr | #252p . #930p PM
+§800 PM †100p AM | lve Butte {+} arr | 1030 PM 515p 215p
+. †1245p 1245p †755 | 0 lve Whitehall {+} arr | . 310p 230p .
+. 115p . . | 11 Waterloo | . . 200p .
+910 135p 155p 840 | 16 Silver Star | f- 240p †140p 100p
+930 PM 225p 910 | 26 Twin Bridges {+} | 900 220p PM 1235p
+955 . 250p 940 | 33 Sheridan {+} | 835 200p . 1210p
+1015 . 310p 1000 | 43 Laurin | 825 130p . 1150
+1025 . 320p 1020 | 46 Alder {+} | 820 120p . 1140
+1045 . 340p 1050 | 55 Virginia City | 805 †1250p . §1125
+AM . 430p AM | 69 Ennis | †720 PM . AM
+. . PM . | ^ ARRIVE] [LEAVE | AM . . .
+
+[note] MISPRINT? Table 36, third column from the left: Butte printed †1 00 (heavy, PM), but the bus is at Whitehall at 12 45 PM; perhaps 11 00 AM is meant (Table 33: leaves Butte 11 00 A M, arrives Whitehall 12 01 P M).
+
+[table 42] Missoula and Wallace
+at: 0.09 0.56 0.50 0.64
+date: 1947-10
+clock: Mountain
+cols: 1 3 | 2 4
+*AM AM | ^ | PM AM
+♮1115 *730 | 0 lv Helena {+ Ⓣ} ar | ♮640p 1125
+305p 1115 | 117 ar Missoula {Ⓣ} lv | *345p *715
+---
+*1225p *745 | 0 lv Butte {+ Ⓣ} ar | 620p 1110
+305p 1115 | 120 ar Missoula {Ⓣ} lv | *345p *715
+
+[table 42] Missoula and Wallace (bus)
+at: 0.09 0.63 0.50 0.87
+date: 1947-10
+clock: Mountain
+company: Northwest Greyhound Lines, Inc.
+text: Rail tickets honored.
+cols: - - - - - | - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Bus
+note #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Bus. Northwest Greyhound Lines, Inc.
+PM PM AM AM AM | ^ LEAVE] [ARRIVE | AM PM PM PM AM
+*615p *100p *1030 *405 *1210 | 0 Missoula {+ ♁} | 735 130p 615p 900p 155
+. . . . . | 7 De Smet {♁} | . . . . .
+. . . . . | 12 Gaspard | 713 . . . .
+636p 121p . . 1231 | 17 Frenchtown {+ ♁} | . 107p 553p 838p 133
+643p 128p . . 1238 | 22 Huson | . 100p 547p . 127
+f- f- . . f- | 26 Nine Mile | . f- . f- f-
+. . . . . | 32 Lothrop | . . . . .
+. . . . . | 37 Plateau | . . . . .
+. . . . . | 42 Cyr | . . . . .
+. . . . . | 48 Rivulet | . . . . .
+. . . . . | 52 Quartz | . . . . .
+. . . . . | 60 Westfall | . . . . .
+743p 228p 1153 525 138 | 64 Superior {+ ♁} | 606 1157 443p 735p 1230
+. . . . . | 70 Spring Gulch | . . . . .
+820p 310p 1245p . 158 | 78 St. Regis {+ ♁} | . 1137 420p 715p 1210
+. . . . . | 91 Henderson | . . . . .
+851p 336p . . 224 | 94 De Borgia {♁} | . 1112 345p . 1144p
+854p 339p . . 227 | 97 Haugan | . 1109 342p . 1141p
+903p 348p . . 300 | 102 Saltese {♁} | 510 1101 334p . 1133p
+f- f- . . f- | 107 Taft | . f- . f- f-
+f- f- f- . f- | 116 Lookout {♁} | . . . f- f-
+. . . . . | 120 Dorsey | . . . . .
+. . . . . | 125 Larson | . f- . f- f-
+936p 421p 156p 733 333 | 128 Mullan {+ ♁} | . . . . .
+950p 435p 210p 747 347 | 135 Wallace {+ Ⓣ ♁} | *407 *940 *245p *525p *1025p
+PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM
+
+[table 45] Roslyn Branch
+at: 0.09 0.87 0.28 0.95
+date: 1947-05-18
+clock: Pacific
+cols: | -
+| 0 Cle Elum {+ ♁} | .
+| 2 Mine 5 | .
+| 4 Roslyn {+ ♁} | .
+| 5 Ronald | .
+
+[table 47] Hauser and Coeur d'Alene
+at: 0.29 0.87 0.50 0.95
+date: 1948-01-01
+clock: Pacific
+cols: | -
+| 0 lve Hauser {♁} arr | .
+| 4 Post Falls | .
+| 10 Atlas | .
+| 14 Coeur d'Alene {+ ♁} | .
+
+[table 39] Bremerton Branch
+at: 0.50 0.43 0.67 0.62
+text: Freight Service only.
+cols: | -
+[note] Table 39: Freight Service only. Route Bremerton passengers via N.P. to Seattle, thence Puget Sound Navigation Co.
+| 0 Elma | .
+| 4 Whites | .
+| 8 McCleary Junction | .
+---
+| McCleary | .
+---
+| 10 Stimson | .
+| 15 Marmac | .
+| 25 Shelton | .
+| 28 Bay Shore | .
+| 57 Bremerton Junction | .
+---
+| 61 Bremerton | .
+---
+| 62 N. A. D. Junction | .
+| 64 Silverdale | .
+| 68 Bangor | .
+
+[table 40] Genesee Branch
+at: 0.50 0.62 0.67 0.72
+cols: | -
+note #1 = Freight Service only.
+| 0 Pullman | .
+| 1 Pullman Junction | .
+| 6 Staley | .
+| 8 Chamber | .
+| 11 Johnson | .
+| 16 Colton | .
+| 19 Uniontown | .
+| 28 Genesee | .
+
+[table 43] Pasco and Pendleton
+at: 0.50 0.72 0.67 0.95
+cols: | -
+note #1 rows Wallula to Fulton = Freight Service only.
+| Portland (S. P. & S.) | .
+| Pasco (S. P. & S.) {ditto} | .
+---
+| Seattle | .
+| Tacoma | .
+| Pasco | .
+---
+| Spokane | .
+| Pasco | .
+---
+| 0 Pasco | .
+| 12 Attalia | .
+| 14 Wallula | .
+| 15 Hunt | .
+| 25 Ring | .
+| 30 Vansycle | .
+| 32 Stanton | .
+| 33 Smeltz | .
+| 35 Apex | .
+| 37 Helix | .
+| 42 Myrick | .
+| 46 McCormmach | .
+| 48 Fulton | .
+| 54 Pendleton | .
+
+[table 44] Spokane, Pullman and Lewiston
+at: 0.66 0.14 0.95 0.38
+date: 1948-01-01
+clock: Pacific
+cols: 313 311 | 312 314
+PM AM | ^ LVE.] [ARR. | PM PM
+*945p *850 | 0 Spokane {+ Ⓣ ♁ rail-auto} | 100p 810p
+f1001p f905 | 9 Marshall {♁} | f1242p f755p
+1021p 922 | 20 Spangle {+ ♁} | 1219p 736p
+f1033p f934 | 28 Plaza {♁} | f1207p f723p
+1045p 946 | 36 Rosalia {+ ♁} | 1155 712p
+1106p 1005 | 47 Oakesdale {+ ♁} | 1135 654p
+1119p f1020 | 52 Belmont {♁} | f1126 f645p
+- f1026 | 56 Eden | f1119 -
+1133p 1031 | 58 Garfield {+ ♁} | 1113 633p
+1153p 1055 | 68 Palouse {+ ♁} | 1055 612p
+- f1107 | 75 Fallon | f1038 -
+- f1115 | 79 Whelan | f1030 -
+1231 1136 | 84 Pullman {+ Ⓣ ♁} | 1020 540p
+- f1148 | 90 Sunshine | f1006 -
+1250 1156 | 95 Moscow {+ Ⓣ ♁} | 958 515p
+129 1226p | 108 Troy {+ ♁} | 931 446p
+155 1250p | 120 Kendrick {+ ♁} | 858 413p
+204 1256p | 124 Juliaetta {+ ♁} | 850 405p
+220 114p | 132 Arrow | 835 350p
+f227 f122p | 135 Spalding | 828 343p
+f230 f125p | 136 North Lapwai {♁} | f825 f340p
+250 145p | 146 Lewiston {+ Ⓣ ♁} | *805 *320p
+AM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 46] Washington Central Branch
+at: 0.66 0.38 0.95 0.59
+date: 1948-01-01
+clock: Pacific
+cols: 315 | 316
+AM | ^ LVE.] [ARR. | PM
+†855 | 0 Spokane {+ Ⓣ ♁ rail-auto} | 520p
+f912 | 9 Marshall {♁} | f502p
+929 | 16 Cheney {+ Ⓣ ♁} | 445p
+950 | 27 Medical Lake {+ ♁} | 421p
+f957 | 32 Deep Creek | f412p
+f1006 | 37 Hite | f404p
+1016 | 43 Reardan {+ ♁} | 355p
+1028 | 50 Mondovi | 342p
+1043 | 58 Davenport {+ ♁} | 330p
+1053 | 64 Rocklyn | 316p
+f1105 | 73 Telford | f302p
+1118 | 81 Creston {♁} | 250p
+1138 | 91 Wilbur {+ ♁} | 231p
+1150 | 97 Govan {♁} | 219p
+1208p | 104 Almira {+ ♁} | 207p
+f1215p | 108 Hanson | f201p
+1224p | 113 Hartline {♁} | 152p
+f1243p | 122 Odair | f136p
+1250p | 125 Coulee City {+ ♁} | †130p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[note] Camas Prairie Railroad. R. E. Hanrahan, Manager, Lewiston, Idaho.
+
+[table 48] Camas Prairie Railroad
+at: 0.66 0.60 0.95 0.76
+date: 1948-02-01
+clock: Pacific
+company: Camas Prairie Railroad
+cols: 313-344 | 343-314
+*945p{PM} | lv Spokane {+ Ⓣ} (P.T.) ar | 810p{PM}
+*900{AM} | 0 lv Lewiston {+ Ⓣ ♁} ar | 300p{PM}
+f918{»} | 9 North Lapwai {♁} | f237p{»}
+920{»} | 10 Spalding | 234p{»}
+926{»} | 14 Lapwai {+ ♁} | 230p{»}
+930{»} | 16 Sweetwater | 225p{»}
+f936{»} | 18 Bundy | f220p{»}
+f939{»} | 20 Jacques | f218p{»}
+944{»} | 22 Culdesac {+ ♁} | 214p{»}
+1034{»} | 36 Reubens {♁} | 130p{»}
+f1040{»} | 40 Craig Junction | f124p{»}
+1051{»} | 45 Craigmont {+ ♁} | 117p{»}
+1106{»} | 53 Ferdinand {+ ♁} | 102p{»}
+1121{»} | 61 Cottonwood {+ ♁} | 1247p{»}
+1139{»} | 70 Fenn {♁} | 1227p{»}
+1158{AM} | 77 ar Grangeville {+ ♁} lv | *1208p{PM}
+
+[table 49] Camas Prairie Railroad
+at: 0.66 0.76 0.95 0.82
+date: 1948-02-01
+clock: Pacific
+company: Camas Prairie Railroad
+cols: 73 | 74
+*620p{PM} | 0 lv Lewiston {+ Ⓣ ♁} ar | 825{AM}
+718p{»} | 36 Almota {♁} | 715{»}
+830p{PM} | 71 arr Riparia {+ ♁} lve | *615{AM}
+
+[table 50] Camas Prairie Railroad
+at: 0.66 0.82 0.95 0.95
+date: 1948-02-01
+clock: Pacific
+company: Camas Prairie Railroad
+cols: 313-324 | 323-314
+*945p{PM} | 0 lv Spokane {+ Ⓣ} (P.T.) ar | 810p{PM}
+220{AM} | 132 arr Arrow lve | 350p{PM}
+---
+*910{AM} | 0 lv Lewiston {+ Ⓣ ♁} ar | 400p{PM}
+945{»} | 14 Arrow | 325p{»}
+f1009{»} | 26 Agatha | f253p{»}
+1013{»} | 27 Lenore {+ ♁} | 249p{»}
+1029{»} | 34 Peck {+ ♁} | 232p{»}
+1041{»} | 39 Ahsahka {♁} | 222p{»}
+1051{AM} | 43 Orofino {+ ♁} | 212p{PM}
+---
+. | 54 Headquarters | .
+---
+1114{AM} | 51 Greer {+ ♁} | 147p{PM}
+1156{AM} | 66 Kamiah {+ ♁} | 106p{»}
+1218p{PM} | 74 Kooskia {+ ♁} | 1245p{»}
+1230p{PM} | 77 arr Stites {♁} lve | *1234p{PM}

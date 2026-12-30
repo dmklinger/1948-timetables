@@ -1,0 +1,299 @@
+format: 2
+page: rail_1105
+printed: 1095
+kind: timetable
+company: Northern Pacific (Yellowstone Park Line)
+text: The North Coast Limited
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = southbound passengers from stations on Aberdeen-Hoquiam line destined to Centralia and beyond may use U. P. bus leaving Olympia at 5 25 p.m., connecting with Train 458 at East Olympia—passengers must make own arrangements for transfer between stations at Olympia (eight blocks)
+f = stops on flag
+s = stops on flag Sunday only.
+▲ = Mixed train.
+Ⓣ = Pullman tickets sold at this station.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 58] Pasco and Walla Walla
+at: 0.18 0.14 0.50 0.43
+date: 1948-01-01
+clock: Pacific
+cols: 347 | 348
+▲ | ^ | ▲
+PM | ^ LEAVE] [ARRIVE | AM
+*845p | 0 Portland (S. P. & S.) | 735
+*240 | 229 arr Pasco (S. P. & S.) {ditto, rail-auto} lve | 150
+---
+PM | ^ LEAVE] [ARRIVE | AM
+*1030p | 0 Seattle {+ Ⓣ rail-auto} | 715
+1010p | 0 lve Tacoma {+ Ⓣ rail-auto} arr | 730
+455 | 253 arr Pasco {+ Ⓣ rail-auto} lve | 1045p
+---
+PM | ^ LEAVE] [ARRIVE | AM
+*900p | 0 Spokane {+ Ⓣ rail-auto} | 700
+1213 | 146 arr Pasco {Ⓣ rail-auto} lve | 300
+---
+AM | ^ | PM
+*510 | 0 lve Pasco {+ Ⓣ ♁ rail-auto} arr | 955p
+517 | 3 Ainsworth Junction | f940p
+521 | 4 Burbank {♁} | 931p
+539 | 12 Attalia {♁} | 913p
+f559 | 21 Slater | f855p
+f613 | 28 Adkins | f842p
+623 | 34 Eureka {♁} | 832p
+f635 | 40 Lamar | f818p
+f- | 41 Harsha | f-
+f657 | 50 Rulo | f757p
+f703 | 52 Thiel | f752p
+f710 | 56 Dry Creek | f746p
+f- | 57 Sudbury | f-
+730 | 64 Walla Walla {+ Ⓣ ♁} | *730p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 59] Walla Walla and Dayton
+at: 0.18 0.43 0.50 0.55
+cols: - - | - -
+note #1,#2,#3,#4 = Freight Service only.
+. . | 0 Walla Walla | . .
+. . | 5 Walair | . .
+. . | 8 Buroker | . .
+. . | 10 Gilliam | . .
+. . | 11 Dixie | . .
+. . | 16 Minnick | . .
+. . | 21 Coppei | . .
+. . | 24 Waitsburg | . .
+. . | 31 Long | . .
+. . | 34 Dayton | . .
+
+[table 60] St. Clair, Aberdeen and Hoquiam
+at: 0.18 0.55 0.51 0.70
+date: 1947-05-18
+clock: Pacific
+cols: 422-461 | 464-423
+†745{AM} | 0 lv Seattle {+ Ⓣ rail-auto} (P.T.) ar | 820p{PM}
+†925{AM} | 40 lve Tacoma {+ Ⓣ rail-auto} arr | 642p{PM}
+946{AM} | 48 Lakeview {♁} | 619p{PM}
+f957{AM} | 53 Camp Murray | f611p{PM}
+1017{AM} | 56 Fort Lewis {+ Ⓣ ♁} | 600p{PM}
+1037{AM} | 64 lve St. Clair {♁} arr | 534p{PM}
+f1041{»} | 68 Union Mill | f526p{»}
+1043{»} | 68 Lacey | f520p{»}
+1117{»} | 73 Olympia {+ Ⓣ ♁} | 508p{»}
+f1129{»} | 78 Belmore | f447p{»}
+1139{»} | 85 Little Rock {♁} | f436p{»}
+f1144{»} | 88 Mima | -
+1156{AM} | 92 Gate {♁} | 425p{»}
+1204p{PM} | 97 Oakville {♁} | 412p{»}
+f1217p{»} | 103 Porter | f400p{»}
+1220p{»} | 105 Malone | 357p{»}
+1232p{»} | 110 Elma {+ ♁} | 348p{»}
+f1238p{»} | 114 Satsop | f340p{»}
+f1240p{»} | 116 Brady | f337p{»}
+1250p{»} | 120 Montesano {+ ♁} | 332p{»}
+f102p{»} | 128 Aberdeen Junction | f318p{»}
+115p{»} | 132 Aberdeen {+ Ⓣ rail-auto ♁} | 310p{»}
+130p{PM} | 135 Hoquiam {+ Ⓣ ♁} | †300p{PM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table 61] Portland, Olympia and Hoquiam
+at: 0.18 0.70 0.51 0.81
+date: 1948-04-04
+clock: Pacific
+cols: 401 | 458
+*1130p{PM} | 0 lv Portland {+ Ⓣ rail-auto} ar | *845p{PM}
+1205{AM} | 10 Vancouver {+ Ⓣ ♁} | 814p{»}
+245{»} | 89 Chehalis {+ Ⓣ ♁} | 637p{»}
+255{»} | 93 ar Centralia {+ ♁ Ⓣ} lv | 628p{»}
+- | 112 East Olympia | 559p{»}
+*500{AM} | 143 ar Tacoma {+ Ⓣ rail-auto} lv | *510p{PM}
+
+[table 61] Portland, Olympia and Hoquiam (Tacoma-Hoquiam)
+at: 0.18 0.81 0.51 0.94
+date: 1948-04-04
+clock: Pacific
+cols: 422-461 | 464-423
+†925{AM} | lve Tacoma {Ⓣ rail-auto} arr | 642p{PM}
+---
+1117{AM} | 0 lve Olympia {+ Ⓣ ♁} arr | a500p{PM}
+1156{AM} | 13 Gate | 425p{»}
+115p{PM} | 54 Aberdeen {+ Ⓣ rail-auto ♁} | †310p{»}
+†130p{PM} | 57 Hoquiam {+ Ⓣ ♁} | †300p{PM}
+. | Moclips | .
+. | ^ ARRIVE] [LEAVE | .
+
+[table 62] Portland-Seattle-Tacoma-Chehalis-Raymond-South Bend
+at: 0.51 0.14 0.75 0.24
+date: 1947-05-18
+clock: Pacific
+cols: 460 | 459
+*820{AM} | 0 lv Seattle {+ Ⓣ rail-auto} (P.T.) ar | 900p{PM}
+935{AM} | 40 lv Tacoma {Ⓣ rail-auto} lv | 800p{PM}
+1050{AM} | 89 arr Centralia {Ⓣ} lve | *637p{PM}
+
+[table 62] Portland-Chehalis
+at: 0.51 0.24 0.75 0.27
+date: 1947-05-18
+clock: Pacific
+cols: 457 | 458
+*830{AM} | lv Portland {+ Ⓣ rail-auto} ar | 845p{PM}
+1058{AM} | arr Chehalis {Ⓣ} lve | *637p{PM}
+
+[table 62] Tacoma-Centralia
+at: 0.51 0.27 0.75 0.38
+date: 1947-05-18
+clock: Pacific
+cols: 460 | 459
+*935{AM} | 0 lv Tacoma {+ Ⓣ rail-auto} ar | 750p{PM}
+. | 9 Lakeview {♁} | .
+. | 20 Roy | .
+. | 25 Yelm {+} | .
+. | 31 Rainier {♁} | .
+. | 40 West Tenino | .
+1039{AM} | 47 Bucoda {+ ♁} | .
+1050{AM} | 54 arr Centralia {Ⓣ} lve | *637p{PM}
+
+[table 62] Centralia-South Bend
+at: 0.51 0.38 0.75 0.52
+date: 1947-05-18
+clock: Pacific
+cols: 591 | 594
+note 591 = No. ▲591
+note 594 = No. ▲594
+kind 591,594 = Mixed
+†1125{AM} | 0 lv Centralia {+ Ⓣ ♁} ar | †550p{PM}
+1138{»} | 0 Chehalis {+ Ⓣ ♁} | 542p{»}
+f1151{»} | 4 Littell {♁} | f528p{»}
+1154{AM} | 6 Adna {♁} | 525p{»}
+f1205p{PM} | 12 Ceres | f514p{»}
+f1210p{»} | 14 Meskill | f508p{»}
+1219p{»} | 17 Dryad {♁} | 459p{»}
+1223p{»} | 19 Doty {♁} | 455p{»}
+1233p{»} | 23 Pe Ell {+ ♁} | 443p{»}
+f1237p{»} | 25 McCormick | f437p{»}
+f1242p{»} | 27 Walville | f432p{»}
+f1249p{»} | 30 Pluvius | f425p{»}
+104p{»} | 36 Frances | 405p{»}
+f107p{»} | 38 Globe | f400p{»}
+110p{»} | 39 Lebam | 357p{»}
+f117p{»} | 42 Nallpee | f350p{»}
+f120p{»} | 43 Holcomb | f347p{»}
+130p{»} | 48 Menlo | 339p{»}
+139p{»} | 52 Willapa | 331p{»}
+158p{»} | 54 Raymond {+ Ⓣ ♁} | 325p{»}
+†208p{PM} | 58 ar South Bend {+ Ⓣ ♁} lv | †300p{PM}
+
+[table 63] Seattle and Bellingham
+at: 0.76 0.15 0.96 0.45
+date: 1947-05-18
+cols: | -
+[note] Table 63: Tickets reading over the Northern Pacific Railway to or from Everett or Bellingham will be honored by the North Coast Transportation Company, which maintains frequent daily service. (printed sideways beside the stations; no times)
+| 0 Seattle {+} | .
+| 4 Interbay | .
+| 7 Fremont | .
+| 9 University | .
+| 16 Lake | .
+| 23 Bothell {+} | .
+| 24 Woodinville | .
+| 30 Maltby | .
+| 39 Snohomish {+} | .
+| 44 Machias | .
+| 47 Hartford | .
+| 51 Getchell | .
+---
+| 45 Everett {+} | .
+---
+| 58 Edgecomb | .
+| 61 Arlington {+} | .
+| 65 Bryant | .
+| 71 McMurray | .
+| 77 Montborne | .
+| 79 Big Lake | .
+| 84 Clear Lake | .
+| 87 Sedro-Woolley {+} | .
+| 95 Thornwood | .
+| 99 Wickersham {+} | .
+| 100 Mirror Lake | .
+| 102 Park | .
+| 109 Agate Bay | .
+| 118 Bellingham {+} | .
+
+[table 69] Moxee Branch
+at: 0.76 0.46 0.96 0.52
+date: 1947-05-18
+cols: | -
+| 0 Yakima | .
+| 9 Moxee City | .
+
+[table 65] Naches Branch
+at: 0.11 0.72 0.18 0.94
+date: 1947-05-18
+text: printed sideways; no times
+cols: | -
+| 0 Yakima | .
+| 14 Naches | .
+
+[table 68] Cowiche Branch
+at: 0.11 0.55 0.18 0.72
+date: 1947-05-18
+text: printed sideways; no times
+cols: | -
+| 0 Yakima | .
+| 17 Tieton | .
+
+[table 64] Billings, Red Lodge, Cooke City and Silver Gate
+at: 0.51 0.52 0.96 0.69
+date: 1947-09
+clock: Mountain
+cols: - - | - -
+kind #1,#2,#3,#4 = Bus
+note #1,#2,#3,#4 = Bus.
+*245p{PM} *730{AM} | 0 lve Billings {+ ♁} arr | 1130{AM} 615p{PM}
+310p{PM} 755{AM} | 15 Laurel {+ ♁} | 1105{AM} 555p{PM}
+. f- | 20 Mason | . f-
+325p{PM} 810{AM} | 25 Silesia {♁} | 1050{AM} 540p{PM}
+. f- | 27 Rockvale | f- f-
+f- f- | 29 Montaqua | f- f-
+340p{PM} 825{AM} | 33 Joliet {♁} | 1035{AM} 525p{PM}
+350p{PM} 835{AM} | 36 Boyd {♁} | 1025{AM} 515p{PM}
+. f- | 44 Selmes {♁} | . f-
+405p{PM} 850{AM} | 47 Roberts {♁} | 1000{AM} 500p{PM}
+. f- | 53 Fox | . f-
+430p{PM} 915{AM} | 59 arr Red Lodge {+ ♁} lve | *945{AM} *445p{PM}
+. . | lve Red Lodge arr | . .
+. . | "See Em Alive" | . .
+. . | Princeton Camp | . .
+. . | Richel Lodge | . .
+. . | Twin Lakes | . .
+. . | Summit | . .
+. . | Long Lake | . .
+. . | Beartooth | . .
+. . | LT-B4 Ranch | . .
+. . | arr Cooke City lve | . .
+. . | arr Silver Gate lve {Northeast Entrance Yellowstone Park} | . .
+
+[table 66] Livingston and Gardiner
+at: 0.51 0.69 0.96 0.86
+date: 1948-03
+clock: Mountain
+text: Gateway to Yellowstone National Park.
+cols: 217 #2 | #3 218
+kind #2,#3 = Bus
+note #2,#3 = Bus.
+note 217,218 = First trip June 20. Last trip September 11. (sideways beside the column)
+*830{AM} †800{AM} | 0 Livingston {+ ♁} | 120p{PM} 945p{PM}
+- . | 10 Brisbin | . -
+- f- | 17 Pray | f- -
+- . | 20 Chicory | . -
+- 850{AM} | 23 Emigrant (Chico Hot Springs) {♁} | 1230p{PM} -
+- . | 31 Dailey | . -
+- . | 37 Carbella | . -
+- . | 40 Sphinx | . -
+- f- | 47 Corwin Springs | f- -
+1030{AM} 1000{AM} | 54 Gardiner {+ ♁} | †1130{AM} *745p{PM}
+. . | ^ ARRIVE] [LEAVE | . .

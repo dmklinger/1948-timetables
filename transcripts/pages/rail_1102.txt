@@ -1,0 +1,306 @@
+format: 2
+page: rail_1102
+printed: 1092
+kind: timetable
+company: Northern Pacific Railway (Yellowstone Park Line)
+text: "Main Street of the Northwest"
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+a = Stops on flag to pick up or let off revenue passengers.
+f = Stops on flag.
+# = Mixed train daily, except Sunday.
+● = Motor.
+♮ = Mixed.
+‖ = Meals.
+Ⓣ = Pullman tickets sold at this station.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 9] Ashland and Duluth
+at: 0.11 0.14 0.40 0.36
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Ashland | .
+. | 5 Ashland Junction | .
+. | 10 Moquah | .
+. | 16 Ino | .
+. | 24 Topside | .
+. | 28 Iron River | .
+. | 32 Muskeg | .
+. | 36 Brule | .
+. | 40 Bellwood | .
+. | 41 Blueberry | .
+. | 44 Maple | .
+. | 48 Poplar | .
+. | 50 Wentworth | .
+. | 53 Amnicon Falls | .
+. | 57 Cutter | .
+. | 59 Parkdale | .
+. | 62 Allouez | .
+. | 63 Superior, E. End | .
+. | 67 Central Ave., Superior | .
+. | 71 Superior | .
+. | 75 Duluth | .
+
+[table 11] Little Falls, Brainerd and International Falls
+at: 0.11 0.36 0.40 0.79
+date: 1947-05-18
+clock: Central
+cols: 11 7-31 | 12 32-8
+PM AM | ^ | AM PM
+*745p †842 | 0 lv St. Paul {+ Ⓣ rail-auto} ar | 730 1025p
+825p 917 | 10 lv Minneapolis {+ Ⓣ rail-auto} ar | 655 952p
+---
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+*1053p †1125 | 107 Little Falls {+ Ⓣ ♁} | 330 700p
+f1105p f1137 | 113 Belle Prairie | f315 f645p
+f1108p f1141 | 115 Camp Ripley Junc. {♁} | f312 f642p
+f1111p f1144 | 116 Topeka | f310 f640p
+1120p 1153 | 122 Fort Ripley {♁} | 302 632p
+f1135p f1210p | 132 Crow Wing | f245 f615p
+f1138p f1214p | 133 Barrows | f241 f611p
+1155p 1225p | 139 arr Brainerd {Ⓣ ♁} lve | 230 †600p
+---
+PM PM | ^ LEAVE] [ARRIVE | AM PM
+*740p . | 0 Duluth {+ Ⓣ rail-auto} | 800 .
+752p . | 4 lve Superior {+ Ⓣ} arr | 744 .
+1134p . | 118 arr Brainerd lve | 420 .
+---
+1225 . | 139 lve Brainerd {+ ‖} arr | 200 .
+1246 . | 149 Merrifield | 138 .
+1255 . | 154 Lake Hubert | 130 .
+100 . | 156 Nisswa | 125 .
+113 . | 163 Pequot Lakes {+ ♁} | 113 .
+120 . | 166 Jenkins {♁} | 105 .
+132 . | 172 Pine River {+ ♁} | 1251 .
+150 . | 181 Backus {+ ♁} | 1231 .
+206 . | 189 Hackensack {+ ♁} | 1215 .
+233 . | 202 Walker {+ ♁} | 1149p .
+257 . | 214 Laporte {+ ♁} | 1122p .
+310 . | 220 Guthrie | 1109p .
+f318 Mix. | 225 Nary | f1058p Mix.
+336 AM | 234 ar Bemidji {+ Ⓣ ♁} lv | 1040p PM
+356 †900 | 234 lve Bemidji arr | 1025p 315p
+f419 f920 | 239 Lavinia | f1003p f254p
+f430 f935 | 245 Turtle River {♁} | f953p f241p
+443 948 | 251 Tenstrike {+ ♁} | 943p 227p
+449 955 | 254 Hines | 937p 220p
+459 1025 | 259 Blackduck {+ ♁} | 928p 208p
+512 1050 | 266 Funkley {♁} | 917p 151p
+---
+. 1145 | 277 arr Kelliher {+} lve | . †115p
+---
+532 AM | 275 Northome {+ ♁} | 900p PM
+544 . | 280 Mizpah {+ ♁} | 851p .
+555 . | 285 Gemmell {♁} | 842p .
+622 . | 297 Margie {♁} | 820p .
+640 . | 306 Big Falls {+ ♁} | 804p .
+f642 . | 307 Grand Falls | f801p .
+716 . | 325 Littlefork {+ ♁} | 729p .
+745 . | 341 International Falls {+ Ⓣ} | *700p .
+AM . | ^ ARRIVE] [LEAVE | PM .
+
+[table 14] St. Paul, Minneapolis-Grand Forks, Winnipeg
+at: 0.39 0.14 0.70 0.66
+date: 1947-05-18
+clock: Central
+cols: 7-13 | 14-8
+AM | ^ | PM
+*842 | 0 lve St. Paul {+ Ⓣ ♁ rail-auto} arr | 1025p
+917 | 10 lve Minneapolis {+ Ⓣ ♁ rail-auto} arr | 952p
+1045 | 76 St. Cloud {+ Ⓣ ♁} | 822p
+1124 | 107 Little Falls {+ Ⓣ ♁} | 737p
+1209p | 141 arr Staples {+ Ⓣ ♁} lve | 652p
+---
+AM | ^ | PM
+*730 | 0 lve Duluth {+ Ⓣ ♁ rail-auto} arr | 1050p
+745 | 4 Superior {+ Ⓣ ♁} | 1034p
+1140 | 148 arr Staples {+ ♁} lve | 650p
+---
+PM | ^ | PM
+*1219p | 141 lve Staples {+ ♁} arr | 635p
+1242p | 159 lve Wadena {+ Ⓣ ♁} arr | 611p
+136p | 203 arr Detroit Lakes {+ Ⓣ} lve | 507p
+136p | 203 lve Detroit Lakes {♁} arr | 507p
+203p | 224 arr Manitoba Junc. {♁} lve | 438p
+---
+PM | ^ | PM
+*1254p | 0 lve Fargo {+ Ⓣ} arr | 535p
+1258p | 1 Moorhead {+ Ⓣ ♁} | 531p
+150p | 28 Manitoba Junction {+ ♁} | 440p
+---
+*213p | 224 lv Manitoba Junc. {+ ♁} ar | 412p
+221p | 229 Hitterdal {+ ♁} | 402p
+231p | 236 Ulen {+ ♁} | 351p
+f241p | 243 Syre {♁} | f340p
+251p | 249 Twin Valley {+ ♁} | 331p
+301p | 256 Gary {+ ♁} | 320p
+324p | 268 Fertile {+ ♁} | 300p
+- | 284 Harold | -
+357p | 291 Crookston {+ Ⓣ ♁} | 223p
+- | 302 Freeman | -
+- | 307 Davidson | -
+- | 313 Carthage Junction | -
+445p | 318 E. Grand Forks, Minn. {+ ♁} | 146p
+450p | 319 Grand Forks, No. Dak. {+ Ⓣ rail-auto} | 135p
+514p | 335 Meckinock {♁} | 106p
+f521p | 340 Honeyford {♁} | f1257p
+527p | 344 Gilby {+ ♁} | 1250p
+f533p | 348 Johnstown | 1242p
+540p | 353 Forest River {+ ♁} | 1235p
+f552p | 358 Voss {+ ♁} | f1220p
+607p | 368 Grafton {+ ♁} | 1205p
+f619p | 375 Cashel {♁} | f1152
+635p | 383 Drayton {+ ♁} | 1141
+650p | 392 Bowesmont {+ ♁} | 1127
+708p | 401 Joliette {+ ♁} | 1111
+727p | 412 arr Pembina, No. Dak. {+ ♁} lve | 1055
+750p | 415 lve Emerson Jn., Man. arr | 1035
+a803p | 424 Letellier {+} | a1019
+a817p | 433 St. Jean B'Tiste | a1006
+828p | 440 Morris {+} | 956
+a857p | 457 St. Agathe | a928
+a911p | 465 Cartier | a916
+930p | 477 Portage Junction | 900
+940p | 480 Winnipeg {+} | *850
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 14a] Red Lake Falls Branch
+at: 0.39 0.67 0.70 0.80
+date: 1947-05-18
+clock: Central
+cols: - | -
+. | 0 lve Fertile {+} arr | .
+. | 6 Lee | .
+. | 12 Tilden Junction | .
+. | 16 Delorme | .
+. | 20 Perault | .
+. | 24 Red Lake Falls {+} | .
+. | 28 Hilltop | .
+. | 33 Dorothy | .
+. | 49 Key West | .
+. | 55 Carthage Junction | .
+. | 60 East Grand Forks {+} | .
+. | 61 Grand Forks {+} | .
+
+[table 15] Fargo and Southwestern and Streeter Branches
+at: 0.70 0.14 0.96 0.45
+date: 1948-02-08
+clock: Central
+cols: 3-139 | 140-4
+‡910p | lv St. Paul {+ Ⓣ rail-auto} ar | ¶745
+955p | lv Minneapolis {+ Ⓣ rail-auto} ar | 710
+AM | ^ | PM
+†705 | 0 lve Fargo {+ Ⓣ ♁} arr | 515p
+f714 | 4 Cotter | f504p
+f718 | 6 Osgood | f500p
+725 | 11 Horace {♁} | 454p
+734 | 16 Warren | 445p
+740 | 20 Davenport {+ ♁} | 438p
+751 | 26 Woods | 427p
+758 | 29 Leonard {+ ♁} | 421p
+f809 | 36 Coburn | f409p
+820 | 42 Sheldon {+ ♁} | 358p
+834 | 51 Buttzville {♁} | 343p
+846 | 56 Lisbon {+ ♁} | 333p
+901 | 64 Elliott {♁} | 317p
+909 | 69 Englevale {+ ♁} | 308p
+922 | 77 Verona {♁} | 256p
+933 | 83 Independence | 245p
+946 | 88 arr LaMoure {+ ♁} lve | 234p
+---
+#1138 | 0 lve LaMoure {+} arr | .
+#1235p | 21 arr Oakes {+ ♁} lve | .
+---
+946 | 88 lve LaMoure arr | 234p
+1006 | 98 Berlin {+ ♁} | 215p
+1017 | 104 Medberry {♁} | 204p
+1031 | 110 arr Edgeley {+ ♁} lve | 152p
+1031 | 110 lve Edgeley arr | 152p
+1048 | 115 Deisem {♁} | 131p
+1103 | 123 Jud {+ ♁} | 116p
+1117 | 130 Alfred {+ ♁} | 102p
+1131 | 137 Gackle {+ ♁} | 1248p
+1155 | 148 Streeter {♁} | †1225p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 16] Fargo-Casselton-Marion
+at: 0.70 0.45 0.96 0.66
+date: 1948-02-08
+clock: Central
+cols: 3-137 | 138-4
+‡910p | lv St. Paul {+ Ⓣ rail-auto} ar | ¶745
+955p | lv Minneapolis {+ Ⓣ rail-auto} ar | 710
+♮AM | ^ | ♮PM
+†720 | 0 lve Fargo {+ Ⓣ} arr | 530p
+810 | 19 arr Casselton {Ⓣ} lve | 440p
+830 | 19 lve Casselton {+ ♁} arr | 435p
+f835 | 21 Langers | f427p
+f842 | 23 Persis | f422p
+f848 | 25 Myra | f418p
+906 | 32 Embden {♁} | 404p
+932 | 38 Alice {♁} | 347p
+1010 | 47 Lucca {♁} | 315p
+1030 | 52 Nome {♁} | 300p
+1046 | 56 Eastedge | 244p
+1108 | 60 Kathryn {♁} | 226p
+1138 | 67 Hastings {+ ♁} | 200p
+1208p | 72 Litchville {+ ♁} | 140p
+1245p | 79 Marion {+ ♁} | †115p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 17] Oberon and Esmond
+at: 0.39 0.83 0.70 0.94
+date: 1948-02-08
+clock: Central
+cols: 173 | 174
+♮PM | ^ LVE.] [ARR. | ♮AM
+†215p | 0 Oberon {+ ♁} | 1030
+227p | 5 Josephine | 1017
+235p | 10 Flora {+ ♁} | 1005
+259p | 15 Maddock {+ ♁} | 950
+310p | 20 Hesper {♁} | 930
+345p | 28 Esmond {+ ♁} | †910
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 18] Fergus Falls Branch
+at: 0.70 0.66 0.96 0.94
+date: 1947-05-18
+clock: Central
+cols: 3-111 | 112-8
+PM | ^ | PM
+‡910p | lve St. Paul {+ Ⓣ ♁ rail-auto} arr | 1025p
+‡955p | lv Minneapolis {+ Ⓣ ♁ rail-auto} ar | 952p
+†600 | lve Staples {+ Ⓣ ♁} arr | 555p
+635 | 0 Wadena {+ Ⓣ ♁} | 523p
+658 | 10 Deer Creek {+ ♁} | 501p
+713 | 18 Henning {+ ♁} | 445p
+726 | 24 Vining {♁} | 432p
+736 | 29 Clitheral {♁} | 421p
+745 | 33 Battle Lake {+ ♁} | 412p
+802 | 41 Underwood {♁} | 356p
+f810 | 46 Wall Lake | f345p
+823 | 52 Fergus Falls {+ ♁} | 335p
+f834 | 58 French | f323p
+844 | 63 Foxhome {+ ♁} | 312p
+f853 | 68 Everdell | f304p
+909 | 77 Breckenridge {+ ♁} | 249p
+915 | 78 Wahpeton {+ ♁} | 244p
+f926 | 85 Farmington | f230p
+f931 | 88 Fairview Junction | f225p
+935 | 91 Mooreton {+ ♁} | 220p
+946 | 97 Barney {+ ♁} | 208p
+957 | 103 Wyndmere {+ ♁} | 156p
+1012 | 113 De Lamere {+ ♁} | 139p
+1022 | 119 Milnor {+ ♁} | 128p
+f1034 | 124 Hoving | f116p
+1044 | 129 Gwinner {+ ♁} | 106p
+1058 | 136 Stirum {♁} | 1251p
+1113 | 143 Crete {+ ♁} | 1236p
+1135 | 151 Oakes {+ ♁} | †1220p
+AM | ^ ARRIVE] [LEAVE | PM

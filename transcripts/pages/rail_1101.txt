@@ -1,0 +1,220 @@
+format: 2
+page: rail_1101
+printed: 1091
+kind: timetable
+company: Northern Pacific (Yellowstone Park Line)
+text: The North Coast Limited
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+¶ = daily, except Monday
+a = stops to leave revenue passengers from Vancouver and beyond and on flag to take for Tacoma and Seattle
+b = stops on flag for passengers for south of Tacoma
+c = stops to discharge revenue passengers from Tacoma and beyond and on flag to receive for Vancouver and beyond
+f = stops on flag
+n = stops on flag to leave revenue passengers from Vancouver and beyond and take for points beyond Seattle
+t = stops on flag to receive revenue passengers for Tacoma and south
+u = stops on flag to discharge passengers from Tacoma and beyond, or receive for Portland and beyond
+v = stops on flag to discharge passengers from Portland and beyond
+x = stops to take paying passengers for Seattle and beyond and to let off from Tacoma and beyond
+y = time shown is for North Puyallup
+z = stops to discharge passengers from Seattle and to take for south of Tacoma—flag stop Sunday
+♮ = Mixed
+▲ = Via Short Line
+◗ (crescent) = Via Fort Lewis
+Ψ (trident) = Stops on flag to receive revenue passengers for Vancouver and beyond and to discharge from points beyond Seattle; time shown is for North Puyallup.
+● = Stops on flag to leave from Portland and beyond or to take for Tacoma and beyond.
+□ = Stops on flag to receive revenue passengers for Vancouver and beyond and to discharge from points beyond Seattle.
+# = Stops to discharge passengers from Seattle and to take for south of Tacoma.
+‖ = Meals.
+Ⓣ = Pullman tickets sold at this station.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 4] Puget Sound Line—Seattle-Tacoma-Portland
+at: 0.10 0.135 0.67 0.47
+date: 1948-04-04
+clock: Pacific
+cols: 402 458 408 460 422 | 457 407 423 459 401
+note 422 = To Grays Harbor Points, see Table 60. (sideways below St. Clair)
+note 423 = From Grays Harbor Points, see Table 60. (sideways below St. Clair)
+PM . PM AM AM | ^ LEAVE] {rail-auto} [ARRIVE | . PM PM PM AM
+*1130p PM *1225p *820 †745 | 0 Seattle (King St. Sta.) {+ Ⓣ ♁} | PM 410p 820p 900p 645
+. *400p . . . | 0 lv Seattle (Un. Sta.) {+ Ⓣ ♁} ar | 200p . . . .
+t1154p □426p - b844 811 | 16 Kent {+ Ⓣ ♁} | x131p - 747p n837p 613
+1202 □433p - 854 820 | 22 Auburn {+ Ⓣ ♁} | x122p - 735p n828p 601
+- - - - f831 | 26 Dieringer | - - - - -
+f1212 □444p - z904 837 | 29 Sumner {+ Ⓣ ♁} | x107p - 719p n817p 548
+1220 Ψ448p - #909 845 | 32 Puyallup {+ Ⓣ ♁} | y102p - 712p n813p 540
+1240 500p 115p 925 905 | 40 arr Tacoma {+ Ⓣ ♁} lve | 1245p 315p 655p 800p 520
+100 510p 119p 935 925 | 40 lve Tacoma {rail-auto} arr | 1235p 311p 642p 750p 500
+- - - 1000 ◗ | 56 Steilacoom {+ ♁} | 1210p - ◗ - 425
+f138 - - f1011 1027 | 65 Nisqually | - - 544p f715p f410
+- - - - 1037{AM} | 68 St. Clair {♁} | - - †535p{PM} - -
+f151 559p 203p - . | 75 East Olympia | 1140 v224p . - -
+215 - - - . | 83 Tenino {+ ♁} | 1126 - . - 332
+. . . . . | 84 West Tenino | . . . . .
+f223 - - 1039 . | 87 Bucoda {+ ♁} | f1121 - . - f320
+253 628p 230p 1055 . | 94 Centralia {+ Ⓣ ♁} | 1110 200p . 637p 310
+305 637p u237p 1108 . | 98 Chehalis {+ Ⓣ ♁} | 1058 ●150p . 627p 245
+325 - - 1121 . | 105 Napavine {+ ♁} | 1043 - . - f229
+336 c655p - 1133 . | 111 Winlock {+ Ⓣ ♁} | 1035 - . a615p 215
+347 - - 1144 . | 119 Vader {+ ♁} | 1025 - . - f202
+405 - - 1202p . | 128 Castle Rock {+ ♁} | 1010 - . - 148
+f415 - - f1213p . | 134 Ostrander | f1001 - . - f135
+435 730p 324p 1220p . | 137 Kelso-Longview {+ Ⓣ ♁} | 956 105p . 543p 130
+f- - - 1230p . | 142 Carrolls | - - . - -
+455 - - 1235p . | 147 Kalama {+ ♁} | 939 - . - 1257
+516 - - 1248p . | 157 Woodland {+ ♁} | 925 - . - 1238
+531 - - 1256p . | 162 Ridgefield {+ ♁} | f916 - . - 1226
+f- - - f- . | 168 Knapp | - - . - -
+- - - f107p . | 170 Felida | f905 - . - -
+610 814p 408p 115p . | 176 Vancouver, Wash {+ Ⓣ ♁} | 858 1222p . 455p 1205
+- - - f- . | 178 North Portland, Ore. | f854 - . - -
+645 845p 435p 150p . | 186 Portland {+ Ⓣ rail-auto ♁} | *830 *1201p . *430p *1130p
+AM PM PM PM . | ^ ARRIVE] [LEAVE | AM PM . PM PM
+
+[table 5] Duluth, Superior, Brainerd and Staples
+at: 0.66 0.135 0.955 0.47
+date: 1947-07
+clock: Central
+cols: 57 55 | 58 56
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+*740p *730 | 0 Duluth {+ Ⓣ rail-auto ♁} | 800 1050p
+752p 745 | 4 lv Superior {+ Ⓣ ♁} ar | 744 1034p
+805p 754 | 8 Cent. Ave., Superior {+ ♁} | 733 f1025p
+f810p - | 11 Pokegama | f728 f1020p
+f818p - | 16 Anton {♁} | f720 f1014p
+f828p - | 20 Barker | f713 f1006p
+836p 819 | 23 Wrenshall {+ ♁} | 707 f1002p
+848p 828 | 27 Carlton {+ ♁} | 700 955p
+f858p - | 32 Iverson | f650 f947p
+908p 845 | 37 Sawyer {♁} | 643 f940p
+f917p - | 44 Corona | f632 f932p
+925p 903 | 49 Cromwell {♁} | 622 925p
+937p 913 | 55 Wright {♁} | 612 913p
+950p 922 | 61 Tamarack {+ ♁} | 602 902p
+1007p 935 | 70 McGregor {+ ♁} | 546 847p
+f1015p - | 74 Lansford | f539 f840p
+f1023p 948 | 79 Kimberly {♁} | f532 834p
+f1034p f956 | 85 Rossburg | f524 f824p
+1046p 1006 | 91 Aitkin {+ ♁} | 508 813p
+f1055p - | 96 Cedar Lake | f503 f808p
+1106p 1024 | 101 Deerwood {+ ♁} | 455 759p
+f1125p - | 111 Loerch {♁} | f434 f744p
+1134p 1044 | 118 ar Brainerd {+ Ⓣ ♁} lv | 420 734p
+1134p 1044 | 118 lve Brainerd arr | 420 734p
+f1148p - | 123 Baxter | f400 f727p
+1204 1111 | 132 Pillager {+ ♁} | 347 715p
+1221 1125 | 140 Motley {+ ♁} | 330 700p
+1240 1140 | 148 Staples {+ Ⓣ ♁} | *320 *650p
+AM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 6] Minneapolis, St. Paul and Superior-Duluth—"Duluth Short Line."
+at: 0.10 0.47 0.66 0.90
+date: 1948-01
+clock: Central
+text: Tickets issued for Northern Pacific trains will be honored on Soo Line and Great Northern trains, and vice versa, between St. Paul-Minneapolis and Duluth-Superior.
+cols: 66 20 62 24 4-62 | 61 23 63 19 65
+note 66 = N.P.
+note 4-62 = N.P.
+note 61 = N.P.
+note 65 = N.P.
+note 20 = G.N.
+note 24 = G.N.
+note 23 = G.N.
+note 19 = G.N.
+note 62 = Soo
+note 63 = Soo
+PM . . . AM | ^ LEAVE] {rail-auto} [ARRIVE | . . . . AM
+*1120p . PM . †720 | 0 Minneapolis, Hennepin Ave. Station {+ Ⓣ ♁} | . . PM . 640
+. . *100p . . | C. M. St. P. & P. Sta. | PM . 550p . .
+1159p PM 140p AM 835 | 10 lv St. Paul {+ Ⓣ ♁ rail-auto} ar | 1240p AM 519p PM 555
+---
+*1159p *430p *140p *800 †835 | 10 lve St. Paul {rail-auto} arr | 1240p 1159 519p 800p 555
+1120p 500p . 827 720 | 0 lv Minneapolis (Hen. Av.) ar | . 1130 . 730p 640
+---
+f1214 . . . f848 | 15 Gloster | f1227p . . . f540
+1230 . . . 900 | 22 White Bear Lake {+ ♁} | 1215p . . . 525
+f1239 . . . 908 | 27 Hugo {+ ♁} | 1207p . . . f512
+1251 . . . 919 | 35 Forest Lake {+ ♁} | 1154 . . . f456
+101 . . . 926 | 40 Wyoming {+ ♁} | 1147 . . . 447
+111 . . . 932 | 44 Stacy {+ ♁} | 1137 . . . f438
+125 . . . 942 | 52 North Branch {+ ♁} | 1128 . . . 421
+137 . . . 950 | 57 Harris {+ ♁} | 1120 . . . f410
+152 . . . 1001 | 64 Rush City {+ ♁} | 1111 . . . 355
+204 . . . 1009 | 69 Rock Creek {♁} | 1102 . . . f344
+218 . . . 1017 | 74 Pine City {+ ♁} | 1056 . . . 334
+229 . . . f1025 | 80 Beroun | f1048 . . . 322
+252 . . . 1039 | 87 Hinckley {+ ♁} | 1039 . . . 310
+f301 . . . - | 91 Friesland | - . . . f244
+309 . . . f1052 | 96 Groningen {♁} | f1028 . . . 236
+317 . . . 1057 | 100 Finlayson {♁} | 1022 . . . f228
+327 . . . f1103 | 105 Rutledge {♁} | f1015 . . . f218
+336 . . . 1108 | 109 Willow River {+ ♁} | 1009 . . . f210
+346 . . . 1114 | 113 Sturgeon Lake {♁} | 1003 . . . 200
+402 . . . 1123 | 119 Moose Lake {+ ♁} | 955 . . . 148
+412 . . . 1130 | 124 Barnum {+ ♁} | 948 . . . f136
+f424 . . . 1138 | 130 Mahtowa {+ ♁} | 940 . . . f124
+448 . . . 1155 | 141 arr Carlton {+ ♁} lve | 925 . . . 103
+456 . . . . | 141 lve Carlton arr | . . . . 1258
+f504 . . . ▲ | 146 Wrenshall {+} | ▲ . . . f1249
+f529 . . . . | 161 Cent. Ave., Superior {+} | . . . . 1220
+. . 530p . . | Superior (Soo L. Sta.) | . . 125p . .
+540 745p . 1143 . | 165 Superior (Un. Sta.) {+ Ⓣ ♁} | . 815 . 445p 1206
+612 . . . 1223p | 169 West Duluth {+ Ⓣ} | 855 . . . 1144p
+630 . . . 1235p | 174 ar Duluth {+ Ⓣ ♁ rail-auto} lv | †845 . . . *1130p
+---
+. . . . 1155 | 141 lve Carlton arr | 925 . . . .
+. . . . f1158 | 143 Thomson | f917 . . . .
+612 . 541p . 1223p | 157 West Duluth {+ ♁} | 855 . 111p . 1144p
+f622 . . . f1231p | 161 Twentieth Avenue {♁} | f848 . . . f1135p
+540 745p 530p 1143 . | 165 arr Superior {+} lve | 755 815 125p 445p 1206
+. . 550p . . | ar Duluth (Soo L. Sta.) lv | . . *100p . .
+630 800p PM 1158 1235p | 162 Duluth (Un. Depot) {+ Ⓣ} | †845 *800 PM *430p *1130p
+AM PM . AM PM | ^ ARRIVE] {rail-auto} [LEAVE | AM AM . PM PM
+
+[note] Northern Pacific and Great Northern trains arrive at and leave from Hennepin Avenue Station, Minneapolis; Union Station, Superior, and Union Depot, Duluth.
+[note] Soo Line trains arrive at and leave from C.M. St. P. & P. Station, Minneapolis; Soo Line Station, Superior, and Soo Line Station, Duluth.
+
+[table 6a] White Bear Lake-Stillwater
+at: 0.66 0.58 0.955 0.65
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 White Bear Lake | .
+. | 3.6 Mahtomedi | .
+. | 8.7 Summit | .
+. | 13.3 Stillwater | .
+
+[table 7] Grantsburg Branch
+at: 0.66 0.65 0.955 0.74
+date: 1947-05-18
+clock: Central
+cols: 736 | 735
+kind 736,735 = mixed
+note 736 = No. ♮736
+note 735 = No. ♮735
+‡1120p{PM} | lv Minneapolis {+ Ⓣ} ar | .
+†1159p{PM} | lve St. Paul {+ Ⓣ} arr | 1240p{PM}
+†500{AM} | 0 lve Rush City {+ ♁} arr | 725{AM}
+f513{»} | 5 St. Croix River | f713{»}
+f518{»} | 7 Benson | f708{»}
+540{AM} | 17 arr Grantsburg {+ ♁} lve | †645{AM}
+
+[table 8] Duluth-Superior-Carlton-Cloquet
+at: 0.66 0.74 0.955 0.84
+date: 1947-05-18
+clock: Central
+cols: 731 733 | 732 734
+♮AM . | ^ | . PM
+†730 . | 0 lv Duluth {+ Ⓣ ♁} ar | . 1050p
+745 Mix | 2 lv Superior {+ Ⓣ ♁} ar | Mix 1034p
+828 AM | 21 arr Carlton lve | AM *955p
+355p †625 | 21 lve Carlton {+ ♁} arr | 715 †500p
+f405p f635 | 24 Scanlon | f705 f448p
+415p 645 | 27 Cloquet {+ Ⓣ ♁} | †655 †440p
+PM AM | ^ ARRIVE] [LEAVE | AM ♮PM
