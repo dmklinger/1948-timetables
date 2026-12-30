@@ -634,7 +634,7 @@ export class Network {
   /** What is said of one for which the guide has a time that is a misprint beyond doubt (tools/misprints.txt), so that another stands here; '' for all others. */
   misprint(x) {
     const out = new Set(); for (const r of this.wrong.length ? this.tablesOf(x) : []) for (const [t, no, town, at, says] of this.wrong) if (t === this.tableOf[r] && (!no || String(this.no[r]).split('@')[0] === no)) {
-      let here = !town; for (let c = this.start[r]; c < this.start[r + 1] && !here; c++) here = this.stopName(c).startsWith(town) && [0, 60, DAY - 60].includes(mod(this.T[c] - at));      // an hour off where the state went by another clock
+      let here = !town; for (let c = this.start[r]; c < this.start[r + 1] && !here; c++) here = this.stopName(c).startsWith(town) && (no ? [0, 60, DAY - 60] : [0]).includes(mod(this.T[c] - at));      // an hour off where the state went by another clock; a train without a number is known by its minute alone
       if (here) out.add(says);
     }
     return [...out].join(' ');
