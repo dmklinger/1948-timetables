@@ -1,0 +1,169 @@
+format: 2
+page: rail_0543
+printed: 533
+kind: timetable, equipment
+company: Louisville & Nashville Railroad
+text: New York, Cincinnati, Louisville and Nashville, Birmingham, Gulf Coast, New Orleans
+
+[signs]
+* = Daily
+a = sleepers occupied until 8 00 a.m.
+c = stops to let off pay passengers from Montgomery or Pensacola and beyond
+d = sleepers open 9 00 p.m.
+e = sleepers open 9 30 p.m.
+f = stops on signal
+g = sleepers open 10.15 p.m.
+p = via Southern Pacific
+r = via A. T. & S. F.
+t = stops to take pay passengers for scheduled stops of this train on West Point Route and for Atlanta and beyond
+y = stops to take or leave revenue passengers for or from New Orleans, Mobile or beyond.
+♯ = En route from and to New York via Atlanta.
+△ = These cars arrive Montgomery in Piedmont Limited at 11 00 p.m.; when that train does not arrive Montgomery by 11 45 p.m., these sleepers will be carried in No. 33 south of Montgomery.
+♮ = Stops Sunday only to let off revenue passengers from New Orleans.
+⊙ = In No. 33 leaving Montgomery 11 30 p.m.
+‖ = Meals.
+Mo = Monday (example day, in the Ex'ple columns)
+Tu = Tuesday (example day)
+We = Wednesday (example day)
+Th = Thursday (example day)
+
+[note] C.T.—Central time. E.T.—Eastern time. M.T.—Mountain time. P.T.—Pacific time.
+[note] FOR DATES OF OPERATION AND SCHEDULES OF THE SOUTH WIND, STREAMLINED COACH TRAIN, SEE PAGE 536; FOR THE FLORIDA ARROW, SEE PAGE 535.
+[note] AIR-CONDITIONED CARS ARE GENERALLY ASSIGNED PRINCIPAL THROUGH MAIN LINE TRAINS.
+[note] In columns 1, 5, 7, 99, 4, 6, 98, 2 and 8 AM or PM is printed beside every time, agreeing with its light or bold type.
+[note] MISPRINT? No. 5 at Birmingham is printed 12 02 PM (light), after Decatur 10 25 p.m. and before Birmingham 12 09 AM.
+
+[table main] Southbound—Daily—Read down. Northbound—Daily—Read up. Local schedules Cincinnati to New Orleans, on Tables 1 and 8.
+at: 0.07 0.17 0.95 0.44
+clock: Eastern New York to Cincinnati; Central Cincinnati to New Orleans
+cols: 37 33 3 1 5 7 99 | 4 6 98 2 8 34 38
+name 1,4 = The Azalean
+name 5,6 = The Humming Bird.
+name 99,98 = The Pan-American
+note 5,6 rows North Philadelphia to Columbus = Coach Streamliner.
+kind 5,6 = Streamliner
+== (Pennsylvania.)
+. . . g1050p . . 525p | 0 lve New York (E.T.) arr | 710 . 415p . 825 . .
+. . . 1223 . . 655p | 86 lve North Philadelphia arr {ditto} | 533 . 240p . 653 . .
+. . . 930 . . 138 | 439 lve Pittsburgh arr {ditto} | 830p . 700 . 1153p . .
+. . . 215p . . 544 | 650 lve Columbus arr {ditto} | 347p . 210 . 749p . .
+. . . 530p . . 830 | 755 arr Cincinnati (E.T.) lve | 100p . e1120p . 515p . .
+== (Louisville & Nashville.)
+. . PM . . . . | ^ | . . . . . . .
+. . e1050p 650p 245p 955 900 | 0 lve Cincinnati (E.T.) arr | 1205p 730 1005p 715 500p . .
+. . 950p 550p 145p 855 800 | 0 lve Cincinnati (C.T.) arr {ditto} | 1105 630 905p 615 400p . .
+. . 120 920p 440p 105p 1110 | 114 arr Louisville (C.T.) lve | 730 338 540p 210 1240p . .
+. . 150 935p 450p 130p 1125 | 114 lve Louisville (C.T.) arr | 715 329 525p 130 1220p . .
+. . 510 1150p 649p 440p 150p | 228 arr Bowling Green lve | 415 123 250p 1010p 853 . .
+. . ‖805 200 815p 740p 340p | 301 arr Nashville lve {ditto} | 220 1157p 1255p 745p 640 . .
+. . 835 225 822p 1025p 355p | 301 lve Nashville arr | 155 1150p 1240p ‖720p 610 . .
+. . 1250p 512 f1025p 210 619p | 421 arr Decatur lve | 1115p f944p 1011 315p 200 . .
+. . 345p 720 1202p 550 815p | 506 arr Birmingham lve {ditto} | 910p 803p 815 1210p 1105p . .
+. . 405p 745 1209 . 835p | 506 lve Birmingham arr | 845p 756p 755 ‖1150 . . .
+PM PM 735p 1010 200 . 1045p | 604 arr Montgomery lve | 630p 611p 555 800 . AM AM
+1225p 1130p PM 1035 207 . 1115p | 604 lve Montgomery arr | 600p 604p 535 . . 230 715
+245p 230 . 115p 413 . 150 | 722 arr Flomaton lve | 310p 355p 247 . . 1130p 440
+---
+405p 450 . 145p 450 . 450 | 0 lve Flomaton arr | 240p 240p 1050p . . 1050p 1050p
+510p a610 . 305p 610 . 610 | 44 arr Pensacola lve | 130p 130p 925p . . 925p 925p
+---
+435p a505 . 325p 534 . 345 | 782 arr Mobile lve | 110p 233p d100 . . 930p 245
+604p 650 . 506p y653 . c516 | 842 arr Biloxi lve {ditto} | 1120 y113p 1115p . . t♮ 105
+621p 711 . 523p y707 . c534 | 855 arr Gulfport lve {ditto} | 1055 y1258p 1052p . . f716p 1245
+855p 915 . 750p 900 . 745 | 922 arr New Orleans lve | 845 1120 850p . . 500p g1045p
+PM AM . . . . . | ^ (Central time.) | . . . . . PM PM
+
+[table Westbound] CONNECTING SERVICE BEYOND NEW ORLEANS. WESTBOUND.
+at: 0.07 0.445 0.51 0.535
+clock: Central to San Antonio; Mountain El Paso; Pacific Los Angeles and San Francisco
+cols: | SP Ex SP@2 GCL Ex@2 SP@3 Ex@3 T&P Ex@4 GCL@2
+reads: down
+kind Ex = example day
+kind Ex@2 = example day
+kind Ex@3 = example day
+kind Ex@4 = example day
+| ^ | AM . PM PM . PM . PM . AM
+| Lve. New Orleans (C.T.) | *1130 Mo *800p *945p Mo *1100p Mo *1100p Mo *810
+| Arr. Houston (C.T.) | 755p Mo 650 745 Tu 910 Tu ↓ . 645p
+| Arr. San Antonio (C.T.) | 1245 Tu AM ↓ . 315p Tu ↓ . PM
+| Arr. El Paso (M.T.) | 210p Tu . ↓ . 815 We 645 We .
+| Arr. Los Angeles (P.T.) | 925 We . r715 Th 700 Th p700 Th .
+| Arr. San Francisco (P.T.) | 855p We . r830p Th 500p Th p500p Th .
+| ^ | PM . . PM . PM . PM . .
+
+[table Eastbound] CONNECTING SERVICE BEYOND NEW ORLEANS. EASTBOUND.
+at: 0.51 0.445 0.95 0.535
+clock: Pacific San Francisco and Los Angeles; Mountain El Paso; Central from San Antonio
+cols: | SP GCL SP@2 Ex T&P Ex@2 GCL@2 Ex@3 SP@3 Ex@4
+reads: down
+kind Ex = example day
+kind Ex@2 = example day
+kind Ex@3 = example day
+kind Ex@4 = example day
+| ^ | . . AM . *AM . *AM . PM .
+| Lve. San Francisco (P.T.) | . . *715 Mo p715 Mo r930 Mo *800p Mo
+| Lve. Los Angeles (P.T.) | . . 830p Mo p830p Mo r815p Mo 1245p Tu
+| Lve. El Paso (M.T.) | . . 805p Tu 900p Tu ↓ . 1045 We
+| Lve. San Antonio (C.T.) | PM AM 255p We ↓ . ↓ . 210 Th
+| Lve. Houston (C.T.) | *800p *830 940p We ↓ . 930p We 745 Th
+| Arr. New Orleans (C.T.) | 645 705p 730 Th 715 Th 720 Th 415p Th
+| ^ | AM PM AM . AM . AM . PM .
+
+[equipment] Nos. 1 and 4—The Azalean.
+Lounge Car | [73,74] Between Louisville and Memphis | 10-Sections
+Sleepers | [K-374, L-2] Between New York and Birmingham | D.R.
+Sleepers | [1, 4] Between Cincinnati and New Orleans | Drawing-room
+Sleepers | [933, L-19] Between Nashville and New Orleans | 10-Sections (Lounge) (en route to and from Chicago)
+Diners | Pittsburgh-Columbus (westbound). Cincinnati-Pittsburgh (eastbound). Between Cincinnati-Louisville. Between Birmingham-New Orleans.
+Coaches | Between New York-Pittsburgh-Cincinnati. Between Cincinnati and New Orleans (Individual Reclining Seats). Between Flomaton and Pensacola.
+[equipment] Nos. 2 and 3.
+Sleepers | [5, 6] Between Cincinnati and Nashville | Drawing-room
+Coaches | Between Cincinnati and Montgomery
+[equipment] Nos. 5 and 6—The Humming Bird. Streamlined Coach Train. (Diesel Powered.)
+Coaches (5) | [HB1 to 5] Between Cincinnati and New Orleans | All Seats Reserved
+Tavern Lounge Car | Between Cincinnati and New Orleans | Radio
+Diner | Between Cincinnati and New Orleans
+[note] Nos. 5 and 6, The Humming Bird: No Checked Baggage.
+[equipment] No. 7.
+Coaches | Cincinnati to Birmingham
+[equipment] No. 8.
+Sleepers | [L-402] Nashville to New York | Drawing-room
+Sleepers | [L-401] Louisville to New York | 8-Sec., 1 D.R., 3 Dble. Bedrooms
+Diners | Louisville-Cincinnati-New York
+Coaches | Birmingham to Cincinnati. Cincinnati to New York.
+[equipment] Nos. 33 and 34—Piedmont Limited.
+Sleepers | [42] Montgomery-Mobile (northbound in No. 98) | D.R.
+Sleepers | [67] Birmingham-Pensacola (in No. 99 to Montgomery, thence No. 33; northbound in No. 98) | Drawing-room
+Sleepers | [71] Birmingham-Mobile (in No. 99 to Montgomery, thence No. 33; northbound in No. 98) | Drawing-room
+Sleepers | New Orleans-Atlanta-Washington | Sec., Compts., Drawing-rooms southbound in No. 99; northbound in No. 34
+Coaches | Between Montgomery and New Orleans
+[equipment] Nos. 37 and 38—The Crescent.
+Sleepers | ♯ Between Montgomery and New Orleans | Sections, Compartments, Drawing-room and Double Bedrooms
+Diner | Montgomery to New Orleans
+Coaches | Between Montgomery and New Orleans
+[equipment] No. 98—The Pan-American.
+Sleepers | [78] New Orleans-Cincinnati | 10-Sections (Lounge) (Radio)
+Sleepers | [62] New Orleans-Cincinnati | 2 Double Bedrooms, 1 Drawing-room, 10-Section
+Sleepers | [66] New Orleans-Birmingham | Drawing-room
+Sleepers | [72] Mobile-Birmingham | Drawing-room
+Sleepers | [43] Mobile-Montgomery | Drawing-room
+Sleepers | [68] Pensacola-Birmingham | Drawing-room
+Sleepers | [2021] Cincinnati-New York | Drawing-room
+Diners | Birmingham-Cincinnati. Pittsburgh-New York.
+Coaches | New Orleans-Cincinnati (Individual Reclining Seats). Pensacola-Flomaton. Cincinnati-Pittsburgh-New York.
+[equipment] No. 99—The Pan-American.
+Sleepers | [K-417] New York-Nashville | Drawing-room
+Sleepers | [K419] New York-Louisville | 8-Section, 1 D.R., 3 Bedrooms
+Sleepers | [K418] New York-Memphis | Drawing-room
+Sleepers | [77] Cincinnati-New Orleans | 10-Sections (Lounge) (Radio)
+Sleepers | [61] Cincinnati-New Orleans | 10-Section, 2 Double Bedrooms, 1 Drawing-room
+Sleepers | [65] Birmingham-New Orleans | Drawing-room
+Sleepers | [67] Birmingham-Pensacola ⊙ | Drawing-room
+Sleepers | [71] Birmingham-Mobile ⊙ | Drawing-room
+Sleepers | [WS-1] New York-New Orleans △ | 10-Sec., 2 Compts., 1 D.R
+Sleepers | [SR-63] New York-New Orleans △ | Drawing-room
+Sleepers | [SR-64] New York-New Orleans △ | Drawing-room
+Sleepers | [S-56] Washington-New Orleans △ | 10-Sections, Lounge
+Sleepers | [S-35] Atlanta-New Orleans △ | Drawing-room
+Diner | New York-Cincinnati. Cincinnati-Birmingham. Mobile-New Orleans.
+Coaches | New York-Cincinnati. Flomaton-Pensacola. Cincinnati-New Orleans (Individual Reclining Seats).

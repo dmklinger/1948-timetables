@@ -1,0 +1,199 @@
+format: 2
+page: rail_0547
+printed: 537
+kind: timetable, equipment
+company: Louisville & Nashville Railroad
+text: Chicago, St. Louis and Atlanta, Florida via Evansville and Nashville.
+text: Air-conditioned cars are generally assigned principal through main line trains.
+
+[signs]
+* = Daily
+a = sleepers open 9 30 p.m.
+b = coach passengers leave Evansville 10 20 p.m., arrive Chicago 5 10 a.m. (C. T.)
+h = coach passengers may also use through St. Louis-Nashville coach on Train 53, leaving St. Louis 9 20 p.m., arriving Nashville 8 10 a.m.
+t = via Tamiami Trail Tours bus (connections made at Union Station, Tampa)
+x = coach passengers may also use through Nashville-St. Louis coach in Train 54 leaving Nashville 7 55 p.m., arriving St. Louis 6 15 a.m.
+♯ = Service via Perry, Fla.; see schedules below.
+‖ = Meals.
+▲ = Via Perry, Fla.
+
+[note] C. T.—Central time. E. T.—Eastern time.
+[note] For schedules, dates of operation and equipment of Dixie Flagler Streamlined Coach Train, see page 536; for The Dixieland, see page 535.
+
+[table SB] SOUTHBOUND. Via Nashville.
+at: 0.09 0.15 0.51 0.64
+clock: Central to Atlanta (C.T.); Eastern from Atlanta (E.T.)
+reads: down
+cols: | 95 93 93@2 81
+name 95 = Dixie Flyer.
+name 93 = Dixie Limited.
+name 93@2 = Dixie Limited.
+name 81 = The Georgian.
+note 93 rows Chicago to Atlanta = Effective until April 24. (printed sideways in the column)
+note 93@2 rows Chicago to Nashville = Effective April 25. (printed sideways in the column)
+| ..... (Chicago & Eastern Illinois.) | PM PM PM .
+| 0 Lve. Chicago (C. T.) | a*1030p *230p *205p .
+| 123 Danville | 101 502p 437p .
+| 178 Terre Haute | 218 607p 537p .
+| 287 Arr. Evansville | 505 845p 820p .
+---
+| ..... (Louisville & Nashville.) | PM PM PM AM
+| 0 Lve. St. Louis | ah*1040p *250p *215p *855
+| 165 Arr. Evansville | 240 735p 700p 1225p
+---
+| 287 Lve. Evansville | 525 905p 840p 1232p
+| 446 Arr. Nashville | 955 105 1245 345p
+== (Nashv. Chattanooga & St. Louis.)
+| 446 Lve. Nashville | 1010 120 110 352p
+| 598 Arr. Chattanooga (C. T.) | 225p 510 510 652p
+| 734 Atlanta (Union Sta.) (C. T.) | 615p 855 855 952p
+| 734 Atlanta (Union Sta.) (E. T.) | 715p 955 955 1052p
+== (Central of Georgia.)
+| ^ | . . . PM
+| 734 Lve. Atlanta (Term. Sta.) (E. T.) | 905p 1045 1045 .
+| 837 Arr. Macon | 1130p 105p 105p .
+| 943 Albany | 235 345p 345p .
+== (Atlantic Coast Line.)
+| 943 Lve. Albany | 245 420p 420p .
+| 1055 Arr. Waycross | 530 725p 725p .
+| 1130 Jacksonville (E. T.) | 745 940p 940p .
+---
+| ..... (Florida East Coast.) | AM PM PM .
+| 1130 Lve. Jacksonville | *910 *1100p *1100p .
+| 1167 Arr. St. Augustine | 943 1139p 1139p .
+| 1240 Daytona Beach | 1040 1257 1257 .
+| 1429 West Palm Beach | 212p 547 547 .
+| 1471 Fort Lauderdale | 307p 705 705 .
+| 1478 Hollywood | 319p 725 725 .
+| 1496 Miami | 345p 800 800 .
+---
+| ..... (Atlantic Coast Line.) | . PM PM .
+| 0 Lve. Jacksonville | ♯ *1100p *1100p .
+| 274 Arr. St. Petersburg | ♯ 750 750 .
+---
+| 0 Lve. Jacksonville | *1035 *1045p *1045p .
+| 147 Arr. Orlando | 200p 317 317 .
+---
+| 319 Arr. Fort Myers | t♯620p 1020 1020 .
+---
+| 207 Arr. Lakeland | 326p 545 545 .
+| 238 Tampa | ♯ 700 700 .
+| 291 Sarasota | ♯ 930 930 .
+| ^ | PM AM AM .
+---
+== Service via Perry, Fla.
+== (Central of Georgia.)
+| ^ | PM . . .
+| 734 Lve. Atlanta (Term. Sta.) (E. T.) | *800p . . .
+== (Atlantic Coast Line.)
+| 943 Lve. Albany (E. T.) | 115 . . .
+| 1257 Arr. Tampa (E. T.) | 925 . . .
+| 1309 Arr. Sarasota (E. T.) (Bus.) | t1235p . . .
+| ^ | PM . . .
+---
+== (Atlantic Coast Line.)
+| 1289 Arr. St. Petersburg (E. T.) | 1015 . . .
+| ^ | AM . . .
+
+[table NB] NORTHBOUND. Via Nashville.
+at: 0.51 0.15 0.95 0.64
+clock: Eastern to Atlanta (E.T.); Central from Atlanta (C.T.)
+reads: down
+cols: | 80 94 92
+name 80 = The Georgian.
+name 94 = Dixie Flyer.
+name 92 = Dixie Limited.
+| ..... (Florida East Coast.) | . PM PM
+| 0 Lve. Miami | . *1230p *1000p
+| 18 Hollywood | . 1252p 1026p
+| 25 Fort Lauderdale | . 104p 1041p
+| 67 West Palm Beach | . 204p 1152p
+| 256 Daytona Beach | . 606p 438
+| 329 St. Augustine | . 703p 546
+| 366 Arr. Jacksonville | . 750p 635
+---
+| ..... (Atlantic Coast Line.) | . PM PM
+| 0 Lve. Sarasota | . ♯ *715p
+| 53 Tampa | . ♯ 1015p
+| 84 Lakeland | . 1226p 1120p
+---
+| Lve. Fort Myers | . t♯100p 600p
+---
+| 144 Lve. Orlando | . 145p 100
+| 291 Arr. Jacksonville | . 525p 630
+---
+| 0 Lve. St. Petersburg | . ♯ *845p
+| 274 Arr. Jacksonville | . ♯ 620
+---
+| 366 Lve. Jacksonville (E. T.) | . *910p *730
+| 441 Waycross | . 1100p 915
+| 553 Arr. Albany | . 200 1230p
+== (Central of Georgia.)
+| 553 Lve. Albany | . 210 1235p
+| 659 Macon | . 503 315p
+| 762 Arr. Atlanta (Term. Sta.) (E. T.) | . 800 535p
+---
+== Service via Perry, Fla.
+== (Atlantic Coast Line.)
+| ^ | . PM .
+| Lve. St. Petersburg (E. T.) | . *645p .
+---
+| 0 Lve. Sarasota (E. T.) (Bus) | . t*515p .
+== (Atlantic Coast Line.)
+| 52 Lve. Tampa (E. T.) | . *735p .
+== (Central of Georgia.)
+| 366 Lve. Albany (E. T.) | . 355 .
+| 575 Arr. Atlanta (E. T.) | . 900 .
+---
+| ..... (Nashv. Chattanooga & St. Louis.) | AM AM PM
+| 762 Lve. Atlanta (Union Sta.) (E. T.) | *930 *1000 *645p
+| 762 Atlanta (Union Sta.) (C. T.) | *830 *900 545p
+| 898 Chattanooga (C. T.) | 1130 100p 935p
+| 1050 Arr. Nashville | 230p 515p 130
+== (Louisville & Nashville.)
+| 1050 Lve. Nashville | 237p 530p 215
+| 1209 Arr. Evansville | 550p 1000p 615
+---
+| 0 Lve. Evansville | 557p 345 730
+| 165 Arr. St. Louis | 922p x750 1220p
+| ^ | PM AM PM
+---
+| ..... (Chicago & Eastern Illinois.) | . AM AM
+| 1209 Lve. Evansville | . b100 *635
+| 1318 Arr. Terre Haute | . b331 917
+| 1373 Danville | . b455 1022
+| 1496 Chicago (C. T.) | . b735 1245p
+| ^ | . AM PM
+
+[equipment] Nos. 81 and 80—The Georgian. Daily. Streamlined Coach Train (Diesel Powered).
+Coaches (3) [GA-1-2-3] | St. Louis-Atlanta | All seats reserved
+Tavern Lounge | St. Louis-Atlanta | Radio
+Diner | St. Louis-Atlanta
+
+[note] Nos. 81 and 80 The Georgian: No checked baggage.
+
+[equipment] Nos. 93 and 92—Dixie Limited. Daily.
+Sleeper [937-F937] | Chicago-Miami | 8-Sec., 2 Compt., 1 D.R.
+Sleeper [930, K-25] | Chicago-Atlanta | 10-Section (Observation)
+Sleeper [931, K-24] | Chicago-Atlanta | 10-Section, 1 Compt., 1 D.R.
+Sleeper [935, A-128] | Chicago-Fort Myers | 8-Section, 2-Compt., 1-D.R. (To Jacksonville only effective April 24.)
+Sleeper [L-43, K-26] | St. Louis-Atlanta | 12-Sec., 1-Drawing-room
+Sleeper [H-123, A-10] | Jacksonville-Tampa-Sarasota | 12-Section, 1 D.R.
+Sleeper [H-122, A-17] | Jacksonville-St. Petersburg | 10-Sec., 1 Compt., 1 D.R.
+Diners | Between Chicago-Evansville. Between St. Louis-Evansville. Between Chattanooga-Albany.
+Coaches | Chicago-Jacksonville (Individual reclining seats.) St. Louis-Evansville. Between all other points.
+
+[equipment] Nos. 95 and 94—Dixie Flyer. Daily.
+Sleeper [951, A-44] | Chicago-Jacksonville | 12-Sec., 1 D.R.
+Sleeper [950, A-40] | Chicago-Jacksonville | 10-Section (Observation)
+Sleeper [955, A-955] | Chicago-St. Petersburg | 8-Sec., 1 D.R., 2 Compartment (Leaves Chicago April 1, 3, 4, 6, 7, 9, 10, 12, 13, 15, 16, 18, 19, 21, 22, 24, 25, discontinued thereafter.) (Leaves St. Petersburg April 2, 3, 5, 6, 8, 9, 11, 12, 14, 15, 17, 18, 20, 21, 23, 24, 26, 27, discontinued thereafter.) ▲
+Sleeper [956, A-956] | Chicago-Tampa | 8-Section, 1 D.R., 2 Compartment (Leaves Chicago April 2, 5, 8, 11, 14, 17, 20, 23, discontinued thereafter.) (Leaves Tampa April 1, 4, 7, 10, 13, 16, 19, 22, 25, discontinued thereafter.) ▲
+Sleeper [49, 48] | St. Louis-Nashville | D.R. Southbound arrives Nashville 8 10 a.m. Northbound leaves Nashville 7 55 p.m.
+Sleeper [2000, A-100] | Atlanta-St. Petersburg | 10-Section, 2 D.R. ▲
+Sleeper [10, A-4] | Atlanta-Tampa | Drawing-room ▲
+Sleeper [2001, A-67] | Atlanta-Tampa | 8-Section (Lounge Buffet.) ▲
+Diners | Evansville-Atlanta. Jacksonville-Miami. Thomasville-St. Petersburg. ▲
+Coaches (Individual Reclining Seats) | Chicago-Jacksonville. ▲ Atlanta-Tampa. ▲ Atlanta-St. Petersburg. Jacksonville-Miami.
+Coaches | St. Louis-Evansville (see notes h and x)
+
+[skipped] emblems of the heading

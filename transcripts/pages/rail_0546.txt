@@ -1,0 +1,149 @@
+format: 2
+page: rail_0546
+printed: 536
+kind: timetable, equipment
+company: Louisville & Nashville Railroad
+text: Streamlined Coach Trains between Chicago and Miami. Advance Reservations Necessary.
+text: Dixie Flagler. Every 3d Day. The South Wind. Every 3d Day.
+
+[signs]
+a = Connecting train, The Georgian, Coach Streamliner.
+d = Tamiami Trail Tours bus (connections made at Union Station, Tampa).
+
+[note] Dixie Flagler, dates of operation from CHICAGO: April 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. May 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. June 2, 5, 8, 11, 14, 17, 20, 23, 26, 29. July 2, 5, 8, 11, 14, 17, 20, 23, 26, 29. August 1, 4, 7, 10, 13, 16, 19, 22, 25, 28, 31. September 3, 6, 9, 12, 15, 18, 21, 24, 27, 30 and every 3d day thereafter.
+[note] Dixie Flagler, dates of operation from MIAMI: April 1, 4, 7, 10, 13, 16, 19, 22, 25, 28. May 1, 4, 7, 10, 13, 16, 19, 22, 25, 28, 31. June 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. July 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. August 2, 5, 8, 11, 14, 17, 20, 23, 26, 29. September 1, 4, 7, 10, 13, 16, 19, 22, 25, 28 and every 3d day thereafter.
+[note] The South Wind, dates of operation from CHICAGO: April 2, 5, 8, 11, 14, 17, 20, 23, 26, 29. May 2, 5, 8, 11, 14, 17, 20, 23, 26, 29. June 1, 4, 7, 10, 13, 16, 19, 22, 25, 28. July 1, 4, 7, 10, 13, 16, 19, 22, 25, 28, 31. August 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. September 2, 5, 8, 11, 14, 17, 20, 23, 26, 29 and every 3d day thereafter.
+[note] The South Wind, dates of operation from MIAMI: April 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. May 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. June 2, 5, 8, 11, 14, 17, 20, 23, 26, 29. July 2, 5, 8, 11, 14, 17, 20, 23, 26, 29. August 1, 4, 7, 10, 13, 16, 19, 22, 25, 28, 31. September 3, 6, 9, 12, 15, 18, 21, 24, 27, 30 and every 3d day thereafter.
+[note] Times are printed with A M and P M after each figure.
+
+[table DF] DIXIE FLAGLER
+at: 0.13 0.41 0.55 0.67
+clock: Central to Atlanta (C.T.); Eastern from Atlanta (E.T.)
+text: Read down. Read up. STATIONS.
+cols: - | -
+name #1,#2 = Dixie Flagler
+== (Chicago & Eastern Illinois.)
+810 | 0 lv Chicago (C.T.) ar | 1055p
+1013 | 123 lv Danville ar | 843p
+1115 | 178 lv Terre Haute ar | 743p
+1208p | 235 lv Vincennes ar | 644p
+123p | 287 ar Evansville lv | 542p
+---
+== (Louisville & Nashville.)
+a855 | 0 lv St. Louis ar | a922p
+a1225p | 165 ar Evansville lv | a557p
+---
+133p | 287 lv Evansville ar | 535p
+433p | 446 ar Nashville lv | 230p
+== (Nash. Chat. & St. Louis.)
+443p | 446 lv Nashville ar | 220p
+800p | 598 ar Chattanooga (C.T.) lv | 1102
+1123p | 734 ar Atlanta (C.T.) lv | 740
+1223 | 734 ar Atlanta (E.T.) lv | 840
+== (Atlantic Coast Line R.R.)
+1228 | 734 lv Atlanta ar | 830
+712 | 1013 ar Waycross lv | 143
+720 | 1013 lv Waycross ar | 135
+845 | 1088 ar Jacksonville lv | 1210
+== (Florida East Coast Ry.)
+910 | 1088 lv Jacksonville ar | 1155p
+943 | 1125 ar St. Augustine lv | 1113p
+1040 | 1198 ar Daytona Beach lv | 1023p
+212p | 1387 ar West Palm Beach lv | 700p
+307p | 1429 ar Fort Lauderdale lv | 608p
+319p | 1436 ar Hollywood lv | 557p
+345p | 1454 ar Miami (E.T.) lv | 535p
+
+[table SW] The SOUTH WIND
+at: 0.55 0.41 0.97 0.67
+clock: Central to Montgomery (C.T.); Eastern from Thomasville (E.T.)
+text: Read down. Read up. STATIONS.
+cols: - | -
+name #1,#2 = The South Wind
+== (Pennsylvania Railroad.)
+810 | 0 lv Chicago (C.T.) ar | 1055p
+1145 | 202 ar Indianapolis lv | 705p
+1148 | 202 lv Indianapolis ar | 703p
+155p | 313 ar Louisville lv | 500p
+== (Louisville & Nashville.)
+201p | 313 lv Louisville ar | 455p
+530p | 500 ar Nashville lv | 117p
+---
+a855 | 0 lv St. Louis ar | a922p
+a345p | 324 ar Nashville lv | a237p
+---
+537p | 500 lv Nashville ar | 110p
+923p | 705 ar Birmingham lv | 922
+930p | 705 lv Birmingham ar | 915
+1130p | 803 ar Montgomery (C.T.) lv | 725
+== (Atlantic Coast Line R.R.)
+1140p | 803 lv Montgomery (C.T.) ar | 715
+510 | 1013 ar Thomasville (E.T.) lv | 340
+513 | 1013 lv Thomasville (E.T.) ar | 337
+710 | 1117 ar Waycross (E.T.) lv | 143
+720 | 1117 lv Waycross (E.T.) ar | 135
+845 | 1193 ar Jacksonville lv | 1210
+== (Florida East Coast Ry.)
+910 | 1193 lv Jacksonville ar | 1155p
+943 | 1230 ar St. Augustine lv | 1113p
+1040 | 1303 ar Daytona Beach lv | 1023p
+212p | 1492 ar West Palm Beach lv | 700p
+307p | 1534 ar Fort Lauderdale lv | 608p
+319p | 1541 ar Hollywood lv | 557p
+345p | 1559 ar Miami (E.T.) lv | 535p
+
+[equipment] Dixie Flagler (All seats numbered and must be reserved in advance.)
+Coaches [DF-1, DF-2, DF-3, DF-4, DF-5] | Individual Reclining Seats
+Coach [DF-6] | Chicago-Jacksonville | Individual Reclining Seats
+Tavern-Lounge Car | Radio
+Diner | Chicago-Miami
+
+[equipment] The South Wind (All seats numbered and must be reserved in advance.)
+Coaches [SW-1, SW-2, SW-3, SW-4, SW-5] | Individual Reclining Seats
+Coach [SW-6] | Chicago-Jacksonville | Individual Reclining Seats
+Observation-Lounge-Broiler-Buffet Coach | Radio
+Diner | Chicago-Miami
+
+[note] All regularly assigned cars in above train air-conditioned. (printed under each of the two trains)
+
+[table CON1] Connecting Service at Jacksonville (under Dixie Flagler)
+at: 0.13 0.79 0.55 0.93
+clock: Eastern
+text: Read down. Read up. STATIONS.
+cols: - | -
+== (Atlantic Coast Line R.R.)
+1035 | 0 lv Jacksonville (E.T.) ar | 525p
+1245p | 107 ar DeLand lv | 300p
+115p | 124 ar Sanford lv | 237p
+200p | 147 ar Orlando lv | 145p
+326p | 207 ar Lakeland lv | 1226p
+420p | 238 ar Tampa lv | 1140
+d635p | 291 ar Sarasota lv | d940
+d900p | 319 ar Fort Myers lv | d730
+---
+1035 | 0 lv Jacksonville (E.T.) ar | 520p
+334p | 256 ar Clearwater lv | 1204p
+415p | 274 ar St. Petersburg lv | 1130
+[note] Coaches between Jacksonville and these points.
+
+[table CON2] Connecting Service at Jacksonville (under The South Wind)
+at: 0.55 0.79 0.97 0.93
+clock: Eastern
+text: Read down. Read up. STATIONS.
+cols: - | -
+== (Atlantic Coast Line R.R.)
+1035 | 0 lv Jacksonville (E.T.) ar | 525p
+1245p | 107 ar DeLand lv | 300p
+115p | 124 ar Sanford lv | 237p
+200p | 147 ar Orlando lv | 145p
+326p | 207 ar Lakeland lv | 1226p
+420p | 238 ar Tampa lv | 1140
+d635p | 291 ar Sarasota lv | d940
+d900p | 319 ar Fort Myers lv | d730
+---
+1035 | 0 lv Jacksonville (E.T.) ar | 520p
+334p | 256 ar Clearwater lv | 1204p
+415p | 274 ar St. Petersburg lv | 1130
+[note] Coaches between Jacksonville and these points.
+
+[skipped] emblems of the heading

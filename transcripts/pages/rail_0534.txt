@@ -1,0 +1,187 @@
+format: 2
+page: rail_0534
+printed: 524
+kind: timetable, officers
+company: Yadkin Railroad; Blue Ridge Railway; Danville and Western Railway; Carolina and Northwestern Railway; High Point, Randleman, Asheboro and Southern R.R.; Queen City Coach Company
+
+[skipped] lists of officers of the five railways
+
+[signs]
+* = Daily
+† = daily, except Sunday
+f = flag stop
+■ = Mixed train. (Danville and Western)
+♁ = Telegraph stations. (Danville and Western)
+¹ = see Connections note
+² = see Connections note
+³ = see Connections note
+⁴ = see Connections note
+⁵ = see Connections note
+⁶ = see Connections note
+⁷ = see Connections note
+
+[table YADKIN] Yadkin Railroad
+at: 0.13 0.19 0.54 0.33
+clock: -
+company: Yadkin Railroad
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Salisbury {¹} | .
+. | 5.0 Granite Quarry | .
+. | 8.6 Crescent | .
+. | 10.3 Rockwell | .
+. | 15.0 Gold Hill | .
+. | 19.0 Misenheimer Springs | .
+. | 21.0 Richfield | .
+. | 24.0 New London | .
+. | 25.0 Halls Ferry Junction | .
+---
+. | 6.0 Whitney | .
+. | 11.0 Badin | .
+---
+. | 25.0 Halls Ferry Junction | .
+. | 30.9 Albemarle {²} | .
+[note] Connections.—¹ With So. Ry. ² With Winston-Salem Southbound Ry.
+
+[table BLUE RIDGE] Blue Ridge Railway
+at: 0.55 0.20 0.96 0.38
+date: 1947-01-26
+clock: Eastern
+company: Blue Ridge Railway
+cols: 61 1 63 | 64 62 2
+kind 61,63,64,62 = Mixed
+kind 1,2 = Mixed
+note 63 rows West Anderson to La France = Mixed. (printed sideways in the empty column)
+note 62 rows West Anderson to La France = Mixed. (printed sideways in the empty column)
+PM . AM | ^ (Eastern time.) LEAVE] [ARRIVE | AM PM .
+†210p . †700 | 0 Belton {¹} | 625 155p .
+f- . f- | 8.8 Toxaway | f- f- .
+235p Mixed. 725 | 10.2 ar Anderson {²} lv | 600 †130p Mixed.
+300p *1030{AM} AM | 10.2 lv Anderson ar | 525 PM 250p{PM}
+- f- . | 12.0 West Anderson | - . f-
+f316p f1046{»} . | 17.3 Denver | f507 . f232p{»}
+f320p f1050{»} . | 19.4 Sandy Springs | f503 . f228p{»}
+f323p f1053{»} . | 20.4 La France | f500 . f225p{»}
+328p 1058{»} . | 22.9 Pendleton | 455 . 220p{»}
+f336p f1106{»} . | 26.7 Cherry's Cross'g | - . f212p{»}
+- f1110{»} . | 28.5 Adams Cross'g | f443 . f208p{»}
+f- f- . | 33.8 Jordania | - . f-
+355p 1123{»} . | 34.5 Seneca {³} | †430 . 155p{»}
+PM 1143{»} . | 42.4 West Union | AM . 135p{»}
+. 1148{AM} . | 44.2 Walhalla | . . *130p{PM}
+. . . | ^ ARRIVE] [LEAVE | . . .
+[note] Connections.—¹ and ³ With So. Ry. ² With Char. & West. Car. Ry.
+
+[table DW] Danville and Western Railway
+at: 0.13 0.45 0.54 0.59
+date: 1942-08-01
+clock: Eastern
+company: Danville and Western Railway
+cols: 3 | 6 4
+kind 3,6,4 = Mixed
+note 3 = ■3 printed at the head; the column is ■3, then ■5, then ■3 again
+note 6 = ■6 printed at the head
+note 4 = ■4 printed at the head
+AM | ^ LVE.] (Eastern time.) [ARR. | . PM
+†715 | 0 Danville, Va. {¹ ♁} | . 230p
+800 | 19.8 Leaksville Jn., Va. {♁} | . 140p
+AM | ^ ARRIVE] [LEAVE | . PM
+---
+[■5] | ^ | AM .
+†805 | 19.8 Leaksville Junc., Va. {♁} | 903 .
+810 | 22.3 Draper, N.C. {♁} | 853 .
+820 | 25.9 Spray, N.C. {♁} | 843 .
+825 | 27.1 ar Leaksville, N.C. {♁} lv | †835 .
+---
+[■3] | ^ LEAVE] [ARRIVE | AM [■4]
+918 | 19.8 Leaksville Jn., Va. | . 127p
+954 | 30.3 Axton, Va. {♁} | . 1257p
+1045 | 43.1 Martinsville, Va. {♁} | . 1222p
+1105 | 47.2 Koehler, Va. {² ♁} | . 1155
+1110 | 48.4 Fieldale, Va. | . †1140
+AM | ^ ARRIVE] [LEAVE | . AM
+[note] Connections.—¹ With Southern Ry. ² With Norfolk & Western Ry.
+
+[table HPRAS] High Point, Randleman, Asheboro and Southern R.R.
+at: 0.13 0.73 0.54 0.80
+clock: -
+company: High Point, Randleman, Asheboro and Southern R.R.
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 High Point {¹} | .
+. | 4.5 Trinity | .
+. | 9.4 Glenola | .
+. | 14.6 Sophia | .
+. | 18.9 Randleman | .
+. | 23.9 Spero | .
+. | 27.7 Asheboro {²} | .
+[note] Connections.—¹ With Southern Ry ² With Norfolk Southern Ry.
+
+[table CNW] Carolina and Northwestern Railway
+at: 0.55 0.56 0.89 0.81
+clock: -
+company: Carolina and Northwestern Railway
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Chester {¹} | .
+. | 6 Dinber | .
+. | 8 Lowry's | .
+. | 14 McConnells | .
+. | 16 Guthries | .
+. | 23 York {²} | .
+. | 28 Filbert | .
+. | 33 Clover | .
+. | 37 Bowlin | .
+. | 39 Crowders | .
+. | 42 South Gastonia | .
+. | 45 Gastonia {³} | .
+. | 49 Dallas | .
+. | 55 Hardins | .
+. | 56 High Shoals | .
+. | 59 Long Shoals | .
+. | 61 Southside | .
+. | 62 Laboratory | .
+. | 64 Lincolnton {⁴} | .
+. | 72 Maiden | .
+. | 80 Newton {⁵} | .
+. | 90 Hickory {⁶} | .
+. | 94 Cliffs | .
+. | 98 Granite Falls | .
+. | 101 Saw Mills | .
+. | 103 Hudson | .
+. | 107 Whitnel | .
+. | 110 Lenoir {⁷} | .
+[note] NOTE—C. & N. W. Ry. tickets will be honored on busses of Queen City Coach Company, operating on schedules shown below in table of that line.
+[note] Connections.—¹ With Seaboard Air Line R.R., Southern and Lancaster & Chester Railways. ², ³, ⁵ and ⁶ With Southern Railway. ⁴ With Seaboard Air Line Railroad. ⁷ With bus service to and from Blowing Rock, N.C., operated by Queen City Coach Company.
+
+[note] Carolina and Northwestern Railway Company tickets will be honored at option of passengers, on Busses of Queen City Coach Company, between Lenoir, N.C., and Hickory, N.C., operating on the following schedule: (Eastern time.) (April, 1947.)
+
+[table QCS] Queen City Coach Company, Lenoir to Hickory
+at: 0.13 0.83 0.95 0.89
+date: 1947-04
+clock: Eastern
+company: Queen City Coach Company
+reads: down
+cols: | - - - - - - - - - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15,#16,#17,#18 = Bus
+= SOUTHBOUND—DAILY unless prefixed †, denoting daily, except Sunday, service.
+| ^ | . . . . . . . PM PM PM PM PM PM PM PM PM PM PM
+| lve Lenoir | †630{AM} 715{AM} 745{AM} 815{AM} 915{AM} 942{AM} 1110{AM} 1201p 1212p 212p 300p 345p 347p 530p 615p 650p 727p 1015p
+| Hudson | 643{»} 727{»} 758{»} 827{»} 928{»} 954{»} 1123{»} 1213p 1223p 223p 313p 358p 358p 543p 627p 703p 738p 1028p
+| Granite Falls | 654{»} 737{»} 809{»} 837{»} 939{»} 1004{»} 1134{»} 1224p 1232p 232p 324p 409p 407p 554p 637p 714p 747p 1039p
+| arr Hickory | †710{AM} 750{AM} 825{AM} 850{AM} 955{AM} 1020{AM} 1150{AM} 1240p 1245p 245p 340p 425p 420p 610p 650p 730p 800p 1055p
+
+[table QCN] Queen City Coach Company, Hickory to Lenoir
+at: 0.13 0.90 0.95 0.95
+date: 1947-04
+clock: Eastern
+company: Queen City Coach Company
+reads: down
+cols: | - - - - - - - - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15,#16,#17 = Bus
+= NORTHBOUND—DAILY unless prefixed †, denoting daily, except Sunday, service.
+| ^ | . . . . . . . . PM PM PM PM PM PM PM PM AM
+| lve Hickory | †545{AM} 745{AM} 850{AM} 950{AM} 1100{AM} 1201p{PM} 130p{PM} 250p{PM} 320p 415p 450p 550p 625p 810p 930p 1145p 320
+| Granite Falls | 601{»} 801{»} 903{»} 1006{»} 1116{»} 1213p{»} 146p{»} 306p{»} 336p 431p 503p 606p 638p 823p 946p 1156p 332
+| Hudson | 612{»} 812{»} 912{»} 1017{»} 1127{»} 1222p{»} 157p{»} 317p{»} 346p 442p 512p 617p 647p 832p 957p 1204 340
+| arr Lenoir | †625{AM} 825{AM} 923{AM} 1030{AM} 1140{AM} 1233p{PM} 210p{PM} 330p{PM} 358p 455p 523p 630p 658p 843p 1010p 1213 350

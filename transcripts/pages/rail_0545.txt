@@ -1,0 +1,91 @@
+format: 2
+page: rail_0545
+printed: 535
+kind: timetable, equipment
+company: Louisville & Nashville Railroad
+text: 2 Winter Season Trains between Chicago and Miami, each operating every 3rd day with Pullmans and reserved seat coaches. The Florida Arrow. The Dixieland.
+
+[signs]
+a = Train 81—The Georgian, coach streamliner.
+b = Train 80—The Georgian, coach streamliner.
+c = Train 81—The Georgian, coach streamliner.
+d = Train 80—The Georgian, coach streamliner.
+▲ = Advance reservations necessary.
+
+[note] The Florida Arrow. From CHICAGO: April 3-6-9-12-15-18-21-24-27-30, May 3-6, after which train will be discontinued for this season.
+[note] The Florida Arrow. From MIAMI: April 1-4-7-10-13-16-19-22-25-28, May 1-4-7, after which train will be discontinued for this season.
+[note] The Dixieland. From CHICAGO: April 1-4-7-10-13-16-19-22-25-28, May 1-4, after which train will be discontinued for this season.
+[note] The Dixieland. From MIAMI: April 2-5-8-11-14-17-20-23-26-29, May 2-5, after which train will be discontinued for this season.
+[note] Times are printed with A M and P M after each figure.
+
+[table FA] The Florida Arrow
+at: 0.08 0.565 0.50 0.75
+clock: Central to Montgomery (C.T.); Eastern from Jacksonville (E.T.)
+text: SCHEDULE.
+cols: 9 | 10
+name 9,10 = The Florida Arrow
+900 | lv Chicago (C.T.) (Penna.) ar | 635p
+1240p | lv Indianapolis ar | 250p
+245p | ar Louisville lv | 1250p
+255p | lv Louisville (L. & N.) ar | 1235p
+710p | ar Nashville lv | 820
+---
+a855 | lv St. Louis (L. & N.) ar | b922p
+a345p | ar Nashville lv | b237p
+---
+717p | lv Nashville (L. & N.) ar | 810
+1135p | ar Birmingham lv | 350
+1145p | lv Birmingham ar | 340
+155 | ar Montgomery lv | 140
+205 | lv Montgomery (C.T.) (A. C. L.) ar | 130
+1145 | ar Jacksonville (E.T.) lv | 545p
+1215p | lv Jacksonville (F. E. C.) ar | 515p
+1250p | ar St. Augustine lv | 428p
+146p | ar Daytona Beach lv | 331p
+556p | ar West Palm Beach lv | 1129
+652p | ar Fort Lauderdale lv | 1029
+707p | ar Hollywood lv | 1017
+735p | ar Miami lv | 955
+
+[table DL] The Dixieland
+at: 0.51 0.565 0.93 0.75
+clock: Central to Chattanooga (C.T.); Eastern from Atlanta (E.T.)
+text: SCHEDULE.
+cols: 91 | 90
+name 91,90 = The Dixieland
+900 | lv Chicago (C.T.) (C. & E. I.) ar | 635p
+250p | ar Evansville lv | 1245p
+---
+c855 | lv St. Louis (L. & N.) ar | d922p
+c1225p | ar Evansville lv | d557p
+---
+300p | lv Evansville (L. & N.) ar | 1235p
+630p | ar Nashville lv | 905
+640p | lv Nashville (N. C. & St. L.) ar | 855
+1020p | ar Chattanooga (C.T.) lv | 515
+250 | ar Atlanta (E.T.) lv | 245
+300 | lv Atlanta (A. C. L.) ar | 235
+1145 | ar Jacksonville lv | 545p
+1215p | lv Jacksonville (F. E. C.) ar | 515p
+1250p | ar St. Augustine lv | 428p
+146p | ar Daytona Beach lv | 331p
+556p | ar West Palm Beach lv | 1129
+652p | ar Fort Lauderdale lv | 1029
+707p | ar Hollywood lv | 1017
+735p | ar Miami lv | 955
+
+[equipment] The Florida Arrow and The Dixieland. Car Numbers in both directions: The Florida Arrow / The Dixieland
+De Luxe Coaches ▲ | Chicago-Jacksonville | P 8 / D 8
+De Luxe Coaches ▲ | Chicago-Miami | P 9 / D 9
+Sleeper | Chicago-Miami | 8-Sections, 2 Compartments, 1 Drawing-room | P 106 / D 106
+Sleeper | Chicago-Miami | 8-Sections, 5 Double Bedrooms | P 105 / D 105
+Sleeper | Chicago-Miami | 6 Compartments, 3 Drawing-rooms | P 104 / D 104
+Sleeper | Chicago-Miami | 8-Sections, 5 Double Bedrooms | P 102 / D 102
+Sleeper | Chicago-Miami | 6 Compartments, 3 Drawing-rooms | P 101 / D 101
+Sleeper | Chicago-Jacksonville | 12-Sections, 1 Drawing-room | P 103 / D 103
+Sleeper | Louisville-Miami | 8-Sections, 2 Compartments, 1 Drawing-room | L 300 / ......
+Sleeper | Nashville-Miami | 8-Sections, 2 Compartments, 1 Drawing-room | ...... / N 300
+Observation Lounge | Chicago-Miami | 3 Compartments, 2 Drawing-rooms (open end with portable bar) | P 100 / D 100
+Dining Cars | Chicago-Jacksonville. Jacksonville-Miami.
+
+[skipped] picture of palm trees; emblems of the heading

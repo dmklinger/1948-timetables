@@ -1,0 +1,223 @@
+format: 2
+page: rail_0528
+printed: 518
+kind: timetable
+company: Southern Railway System
+text: The Southern Serves the South
+
+[signs]
+* = Daily.
+† = daily, except Sunday.
+¶ = daily, except Monday.
+§ = Sunday only.
+a = stops to leave pay passengers from points north of Meridian.
+c = stops to leave pay passengers from north of Hattiesburg.
+f = flag stop.
+h = stops Saturday to leave pay passengers from New Orleans.
+o = stops on signal to leave pay passengers from Chattanooga and beyond and to take for Birmingham, Meridian and beyond.
+r = stops on signal to leave pay passengers from Meridian, Birmingham and beyond and to take pay passengers for Chattanooga and beyond.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[table 52] Chattanooga and New Orleans
+at: 0.11 0.13 0.66 0.935
+date: 1947-08-24
+clock: Eastern at Cincinnati (E. T.); Central
+cols: 17 47 1-43 41 | 48 18 44-2 42
+name 17 = Birmingham Special. Diesel-Powered between Washington-Monroe and Bristol-Birmingham.
+name 47 = The Southerner. Diesel-Powered, Streamlined Coach Train. All seats reserved without additional charge.
+name 1-43 = Diesel-Powered between Cincinnati and Chattanooga.
+name 41 = The Pelican. Diesel-Powered between Bristol and New Orleans.
+name 48 = The Southerner. Diesel-Powered, Streamlined Coach Train. All seats reserved without additional charge.
+name 18 = Birmingham Special. Diesel-Powered between Birmingham and Bristol.
+name 44-2 = Diesel-Powered between Chattanooga and Cincinnati.
+name 42 = The Pelican. Diesel-Powered between New Orleans-Bristol and Monroe-Washington.
+kind 17,47,1-43,41,48,18,44-2,42 = Diesel
+. . PM AM | ^ LEAVE] [ARRIVE | . . AM PM
+. . *915p *910 | Cincinnati (E. T.) {+ ♁} | . . 755 955p
+. . *815p *810 | Cincinnati (C. T.) | . . 655 855p
+AM . AM PM | ^ (Terminal Station) | . PM PM AM
+== Alabama Great Southern Railroad
+*725 . *545 *430p | 0 lv Chattanooga {+ ♁} ar | . 635p 940p 1100
+- . - - | 5.8 Wauhatchie | . - - -
+- . - - | 12.1 Morganville | . - - -
+- . 610 o456p | 17.9 Trenton {♁} | . - f900p r1021
+- . - - | 25.7 Rising Fawn | . - - -
+- . - - | 31.0 Sulphur Springs | . - - -
+- . - - | 34.0 Battelle | . - - -
+- . 639 f528p | 40.2 Valley Head {+ ♁} | . - 831p 952
+= (For Cloudland and Mentone Springs.)
+- . - - | 45.2 Allen | . - - -
+830 . 702 546p | 50.7 Fort Payne {+ ♁} | . 516p 814p 937
+- . - - | 56.5 Collbran | . - - -
+- . f715 - | 61.0 Porterville | . - f756p -
+- . 722 o606p | 65.6 Collinsville {+ ♁} | . - 747p 914
+- . - - | 70.4 Flanders | . - - -
+- . - - | 74.6 Keener | . - - -
+915 . 801 645p | 87.2 Attalla {+ ♁} | . 437p 718p 844
+. . . . | Gadsden (Bus) {+} | . . . .
+- . f810 - | 95.6 Steele | . - f658p -
+- . f820 - | 102.5 Whitney | . - f650p -
+- . - - | 108.3 Caldwell | . - - -
+- . f840 o722p | 114.9 Springville {+ ♁} | . - f634p -
+- . - - | 121.6 Argo | . - - -
+- . f859 - | 128.6 Trussville | . - f614p -
+. PM . . | ^ | PM . . .
+1030 . 930 815p | 143.0 ar Birmingham {+} lv | . *330p 550p 730
+AM . . . | ^ | . PM . .
+. *135p 945 845p | 143.0 lv Birmingham {♁} ar | 315p . 535p 705
+. - - - | 145.8 West End | - . - -
+. - 1013 911p | 154.4 Bessemer {+} | - . 458p 632
+. - - - | 156.1 Burstall {♁} | - . - -
+. - - - | 160.2 McCalla | - . - -
+. - 1036 - | 172.3 Woodstock {+ ♁} | - . 424p -
+. - f1043 - | 177.8 Vance | - . f412p -
+. - f1052 - | 184.3 Coaling | - . f402p -
+. - - - | 186.9 Grimes | - . - -
+. - 1100 - | 191.1 Cottondale | - . 352p -
+. 246p 1123 1019p | 198.5 Tuscaloosa {+ ♁} | 203p . 334p 532
+. - - - | 208.7 Hull | - . - -
+. - 1145 - | 213.3 Moundville {♁} | - . 302p -
+. - - - | 220.7 Stewart | - . - -
+. - 1210p 1056p | 224.1 Akron {+ ♁} | - . 238p 450
+. - - - | 230.4 McClure | - . - -
+. - 1225p 1110p | 233.0 Eutaw {+ ♁} | - . 215p 434
+. - 1248p - | 242.8 Boligee | - . 158p -
+. - f104p - | 250.2 Epes {+} | - . f147p -
+. - 117p 1156p | 259.0 Livingston {+ ♁} | - . 133p 353
+. - - - | 262.5 Hixon | - . - -
+. - 147p 1213 | 268.3 York {+ ♁} | - . 112p 338
+. - f157p - | 274.6 Cuba {+} | - . f1256p -
+. - - - | 278.6 Kewanee | - . - -
+. - - - | 282.7 Toomsuba | - . - -
+. - - - | 288.2 Russell | - . - -
+. 440p 240p 1255 | 295.4 ar Meridian {+} lv | 1219p . 1225p 255
+== New Orleans & Northeastern Railroad
+. 445p 255p 110 | 295.4 lv Meridian {♁} ar | 1214p . 1210p 235
+. - - - | 301.2 Arundel | - . - -
+. - f322p - | 312.3 Enterprise | - . f1139 -
+. - f334p - | 322.3 Pachuta | - . f1125 -
+. - 350p a210 | 331.6 Vossburg {+ ♁} | - . 1113 -
+= (Stafford Springs)
+. - f356p - | 335.3 Heidelberg | - . f1106 -
+. - - - | 339.4 Markwald | - . - -
+. - f406p - | 343.2 Sandersville | - . f1055 -
+. - - - | 346.5 Hawkes | - . - -
+. 550p 419p 232 | 352.1 Laurel {+ ♁} | 1107 . 1038 110
+. - 440p 247 | 359.4 Ellisville {+ ♁} | - . 1023 1251
+. - f455p - | 368.4 Moselle | - . f1010 -
+. 630p 525p 320 | 381.0 ar Hattiesburg {+} lv | 1033 . 945 1220
+. 630p 535p 330 | 381.0 lv Hattiesburg {♁} ar | 1033 . 935 1210
+. - c547p - | 386.6 Richburg | - . - -
+. - c553p - | 392.0 Okahola | - . - -
+. - 601p 359 | 397.3 Purvis {+ ♁} | - . 908 1143p
+. - c608p - | 402.5 Talowah | - . - -
+. - 617p 415 | 408.1 Lumberton {+ ♁} | - . 851 1125p
+. - c625p - | 413.8 Hillsdale | - . - -
+. - 635p 435 | 420.7 Poplarville {+ ♁} | - . 832 1108p
+. - c642p - | 427.3 Derby | - . - -
+. - c647p - | 431.2 Tyler | - . - -
+. - f654p - | 434.7 McNeil | - . f810 -
+. - f701p - | 438.2 Carriere {+} | - . f804 -
+. - c- - | 442.4 Richardson | - . - -
+. - 710p 510 | 444.8 Picayune {+ ♁} | - . 755 1035p
+. - f725p - | 448.3 Nicholson {♁} | - . f740 -
+. - f737p f528 | 455.8 Pearl River | - . f728 f1014p
+. 807p 745p 537 | 463.0 Slidell {+ ♁} | 859 . 720 1005p
+. - f757p - | 467.8 North Shore | - . f712 h957p
+. - f815p f606 | 474.2 South Point | - . f656 f942p
+. - f823p - | 479.8 Little Woods | - . f650 -
+. - c834p - | 487.4 Seabrook | - . - -
+. 910p 900p 655 | 497.6 New Orleans {+ ♁} (Terminal Station.) | *800 . *615 *900p
+. PM PM AM | ^ ARR.] (Cent. time.) [LVE | AM . AM PM
+
+[note] Crescent Motors, Inc. (Busses) make connection with Alabama G. So. R.R. at Attalla, delivering passengers at Gadsden (5.3 miles) promptly.
+
+[table 53] Harriman and Northeastern Railroad
+at: 0.66 0.13 0.94 0.25
+company: Harriman and Northeastern Railroad
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Harriman (H. & N. E. Sta.) | .
+. | 6.7 De Armond | .
+. | 8.4 Christmas | .
+. | 11.1 Blue Gem | .
+. | 14.0 Coalfield | .
+. | 16.8 Stephens | .
+. | 19.5 Petros | .
+. | 20.0 State Mines | .
+
+[table 55] Atlanta and Columbus
+at: 0.66 0.25 0.94 0.54
+date: 1947-12-19
+clock: Eastern
+cols: 25 | 24
+text: AM, PM and » (ditto of AM or PM) are printed beside the figures
+= LVE.] (Eastern time.) [ARR.
+*515p{PM} | 0 Atlanta {+ ♁} | 1210p{PM}
+f526p{»} | 3.1 Roseland | f1158{AM}
+f531p{»} | 6.2 Constitution | f1153{»}
+f541p{»} | 12.9 Ellenwood | f1143{»}
+f- | 14.7 Rex | 1138{»}
+553p{»} | 18.8 Stockbridge | 1133{»}
+f601p{»} | 24.3 Flippen | f1122{»}
+607p{»} | 28.3 McDonough {+ ♁} | 1116{»}
+f613p{»} | 32.3 Greenwood | f1109{»}
+f619p{»} | 35.8 Luella | f1103{»}
+f626p{»} | 39.3 Towalaga | f1057{»}
+f637p{»} | 45.6 Experiment | f1046{»}
+644p{»} | 46.6 Griffin {+ ♁} | 1044{»}
+f653p{»} | 52.3 Rover | f1032{»}
+700p{»} | 54.3 Williamson {♁} | 1026{»}
+f708p{»} | 59.0 Jolly | f1015{»}
+714p{»} | 62.5 Concord {♁} | 1010{»}
+f721p{»} | 66.9 Neal | f959{»}
+726p{»} | 69.6 Molena {♁} | 954{»}
+735p{»} | 75.0 Woodbury {+ ♁} | 944{»}
+f743p{»} | 79.8 Raleigh | f934{»}
+751p{»} | 84.0 Warm Springs {+ ♁} | 927{»}
+f759p{»} | 88.4 Nebula | f918{»}
+806p{»} | 92.4 Shiloh | 911{»}
+f816p{»} | 98.2 Oak Mountain | f902{»}
+825p{»} | 102.6 Waverly Hall {♁} | 853{»}
+835p{»} | 107.9 Ellerslie | f843{»}
+843p{»} | 112.4 Midland | f835{»}
+f849p{»} | 115.6 Flat Rock | f830{»}
+920p{PM} | 126.0 ar Columbus {+ ♁} lv | *800{AM}
+
+[table 56] Atlanta and Fort Valley
+at: 0.66 0.54 0.94 0.80
+cols: - | -
+note #1,#2 = Freight Service only.
+= (Inman Yard)
+. | 0 Atlanta | .
+. | 3.1 Roseland | .
+. | 6.2 Constitution | .
+. | 12.9 Ellenwood | .
+. | 14.7 Rex | .
+. | 18.8 Stockbridge | .
+. | 24.3 Flippen | .
+. | 28.3 McDonough | .
+. | 32.3 Greenwood | .
+. | 35.8 Luella | .
+. | 39.3 Towalaga | .
+. | 45.6 Experiment | .
+. | 46.6 Griffin | .
+. | 52.3 Rover | .
+. | 54.3 Williamson | .
+. | 60.5 Zebulon | .
+. | 65.0 Meansville | .
+. | 67.5 Vega | .
+. | 70.3 Piedmont | .
+. | 74.5 Topeka Junction | .
+. | 80.5 Yatesville | .
+. | 85.8 Culloden | .
+. | 92.2 Musella | .
+. | 98.5 Roberta | .
+. | 103.0 Hammett | .
+. | 104.4 Gaillard | .
+. | 108.3 Zenith | .
+. | 109.2 Lee Pope | .
+. | 115.2 Fort Valley | .
+
+[note] Table 57. Cincinnati, Burnside & Cumberland River Railway. From Burnside Junction to Burnside Landing (2 miles). Operated for Freight only.

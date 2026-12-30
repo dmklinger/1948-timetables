@@ -1,0 +1,47 @@
+format: 2
+page: rail_0563
+printed: 553
+kind: timetable
+company: The Nashville, Chattanooga & St. Louis Ry.
+text: The Family Choice. Two New NC&StL Coach Streamliners. Deluxe Equipment, Luxurious Appointments, Fast, Safe, Roomy Comfort, Low Coach Fares, No Extra Charges
+text: NC&StL. Route of "City of Memphis" (Memphis-Nashville), "The Georgian" (St. Louis-Nashville-Chattanooga-Atlanta)
+
+[signs]
+* = (To Jackson and Memphis see table at left)
+
+[skipped] picture of the two streamliners; route diagram St. Louis, Nashville, Chattanooga, Atlanta, Memphis
+
+[table City] City of Memphis
+at: 0.14 0.59 0.50 0.74
+clock: Central
+cols: - | -
+name #1,#2 = City of Memphis
+kind #1,#2 = coach streamliner
+805 | lv Memphis, Tenn. (NC&StL) ar | 740p
+816 | lv Lenox (NC&StL) ar | 724p
+903 | lv Somerville (NC&StL) ar | 637p
+953 | lv Jackson (NC&StL) ar | 548p
+1025 | lv Lexington (NC&StL) ar | 517p
+1110 | lv Bruceton (NC&StL) ar | 435p
+1212p | lv Dickson (NC&StL) ar | 333p
+105p | ar Nashville (NC&StL) lv | 240p
+
+[note] City of Memphis: (To Chattanooga and Atlanta see table at right). No Seat Reservations Necessary.
+
+[table Georgian] The Georgian
+at: 0.52 0.59 0.88 0.74
+clock: Atlanta Eastern; Central from Chattanooga
+cols: - | -
+name #1,#2 = The Georgian
+kind #1,#2 = coach streamliner
+930 | lv Atlanta (ET) (NC&StL) ar | 1052p
+1125 | ar Chattanooga (CT) (NC&StL) lv | 657p
+1130 | lv Chattanooga (CT) (NC&StL) ar | 652p
+230p | ar Nashville (CT) (NC&StL) lv | 352p
+= * — — — — — — (broken rule)
+237p | lv Nashville (CT) (L&N) ar | 345p
+550p | ar Evansville (CT) (L&N) lv | 1232p
+557p | lv Evansville (CT) (L&N) ar | 1225p
+922p | ar St. Louis (CT) (L&N) lv | 855
+
+[note] The Georgian: All Seats Reserved. No Checked Baggage Handled.

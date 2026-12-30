@@ -1,0 +1,215 @@
+format: 2
+page: rail_0474
+printed: 464
+kind: timetable
+company: Norfolk and Western Railway
+
+[signs]
+A = Regularly assigned cars Air-Conditioned.
+* = Daily.
+† = Daily, except Sunday.
+f = Flag stop.
++ = Coupon stations.
+♁ = Telegraph stations.
+M = Mixed train.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 6] BLUESTONE BRANCH.
+at: 0.11 0.16 0.56 0.345
+date: 1946-06-16
+clock: Eastern
+cols: 36 34 51 47 22 20 | 17 19 48 21 60 35
+. PM . . AM . | ^ (Eastern time.) | . AM . . PM .
+PM . AM . . AM | ^ | AM . . AM . PM
+. *343p . . *918 . | 0 lv Boissevain ar | . 918 . . 343p .
+*854p 358p *1030 . 929 *700 | 3.9 Pocahontas {+} | 700 905 . 1030 333p 854p
+. . . AM . . | ^ | . . AM . . .
+859p 403p 1035 . 934 705 | 5.4 ar Bluestone lv | *655 *900 . *1025 328p *849p
+PM PM . . AM AM | ^ | AM AM . AM . PM
+. . 1045 *934 . . | 5.4 lv Bluestone ar | . . 959 . 328p .
+. . f1050 f938 . . | 6.8 Cooper | . . f954 . f323p .
+. . 1054 943 . . | 8.0 Bramwell | . . 949 . 319p .
+. . 1057 946 . . | 8.6 Simmons | . . *946 . 317p .
+. . . AM . . | ^ | . . AM . . .
+. . 1110 . . . | 12.9 ar Flipping lv | . . . . 306p .
+. . 1130 . . . | 12.9 lv Flipping ar | . . . . 306p .
+. . 1135 . . . | 14.0 ar Montcalm lv | . . . . 302p .
+. . 1215p . . . | 14.0 lv Montcalm ar | . . . . 224p .
+. . 1225p . . . | 16.6 Rock | . . . . 216p .
+. . 1240p . . . | 21.2 Matoaka | . . . . 201p .
+. . 1245p . . . | 22.2 Giatto | . . . . 156p .
+. . 1255p . . . | 24.9 Widemouth | . . . . . .
+. . f107p . . . | 23.4 Smokeless | . . . . f149p .
+. . 112p . . . | 24.1 Hiawatha | . . . . 146p .
+. . 117p . . . | 25.4 Springton | . . . . 140p .
+. . 135p . . . | 26.6 Wenonah | . . . . *136p .
+. . PM . . . | ^ ARRIVE] [LEAVE | . . . . PM .
+
+[table 6a] GOODWILL BRANCH.
+at: 0.11 0.35 0.56 0.41
+date: 1946-06-16
+clock: Eastern
+text: Times are printed with A M beside them
+cols: 129 | 130
+*1110 | 0 lve Flipping arr | 1130
+1112 | 0.3 Duhring | 1128
+1120 | 2.1 arr Goodwill lve | *1120
+
+[table 7] LYNCHBURG AND DURHAM.
+at: 0.11 0.42 0.56 0.665
+date: 1947-11-09
+clock: Eastern
+cols: 35 37 | 36 38
+note 35,36 = A
+note 37,38 = M
+kind 37,38 = mixed
+PM AM | ^ (Eastern time.) | PM PM
+*1235p *800 | 0 lv Lynchburg {+ ♁} ar | 630p 925p
+1245p 810 | 2.3 12th Street Depot {♁} | 621p 916p
+- f830 | 7.4 Lone Jack | - -
+105p 845 | 13.2 Rustburg {♁} | 602p f850p
+- f855 | 17.7 Winfall | - f841p
+f120p 903 | 22.1 Gladys {♁} | f548p 834p
+f131p 916 | 28.1 Naruna | f538p f822p
+139p 925 | 33.6 Brookneal {♁} | 528p 810p
+- f938 | 39.2 Clarkton {♁} | - f758p
+f159p 950 | 44.0 Nathalie {♁} | f507p 747p
+f205p f957 | 47.6 Lennig | f501p f739p
+f210p f1003 | 50.4 Crystal Hill | f456p f733p
+221p 1016 | 58.2 Halifax {♁} | 444p 719p
+230p 1028 | 63.4 South Boston {+ ♁} | 433p 708p
+- f1043 | 69.3 Cluster Springs | - f654p
+f249p f1051 | 72.5 Denniston {♁} | f414p f647p
+f259p f1103 | 78.4 Woodsdale | f406p f635p
+310p 1115 | 85.5 Roxboro {+ ♁} | 355p 620p
+- 1135 | 93.5 Helena | - f606p
+f332p 1146 | 98.4 Rougemont {♁} | f332p 556p
+f339p 1155 | 102.9 Bahama | f325p f547p
+- f1201p | 105.2 Willardville {♁} | - f540p
+- f1206p | 107.4 Fairntosh | - f534p
+405p 1235p | 117.1 Durham {+ ♁ rail-auto} | *300p *510p
+PM PM | ^ ARRIVE] [LEAVE | PM PM
+
+[note] Air-Conditioned coaches are operated in Trains 35, 36, 37 and 38 between Lynchburg and Durham.
+
+[table 8] BLUEFIELD AND NORTON.
+at: 0.11 0.67 0.56 0.935
+date: 1946-06-16
+clock: Eastern
+cols: 5 | 6
+note 5,6 = A
+AM | ^ LVE.] (Eastern time.) [ARR. | PM
+*1015 | 0 Bluefield, W.Va. {+ ♁} | 835p
+1024 | 3.3 Bluefield, Va. {+} | 825p
+f1044 | 13.2 Tip Top | 804p
+1105 | 22.6 Tazewell {+ ♁} | 744p
+f- | 30.5 Cliffield | f-
+1128 | 34.2 Pounding Mill {♁} | 718p
+1136 | 38.0 Cedar Bluff {♁} | 708p
+1147 | 41.0 Richlands {+ ♁} | 700p
+1156 | 44.5 Raven | 651p
+f1202p | 47.2 Daw | f646p
+1214p | 52.4 Swords Creek {♁} | 635p
+1226p | 57.2 Honaker {♁} | 624p
+1235p | 61.8 Finney {♁} | 612p
+1249p | 68.6 Cleveland {♁} | 557p
+f1255p | 71.5 Carbo | f550p
+f101p | 73.4 Carterton | 545p
+109p | 77.5 Castlewood {♁} | 536p
+122p | 80.4 St. Paul {+ ♁} | 528p
+f146p | 90.6 Banner | f502p
+151p | 92.7 arr Coeburn {♁} lve | 457p
+151p | 92.7 lve Coeburn arr | 437p
+f159p | 96.8 Tacoma {♁} | f429p
+215p | 103.2 Norton {+ ♁} | *415p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 9] PULASKI AND GALAX.
+at: 0.57 0.16 0.95 0.38
+date: 1948-01-18
+clock: Eastern
+cols: 57 49 | 48 56
+note 57 = M
+kind 57 = mixed
+. AM | ^ (Eastern time.) | PM .
+. *845 | 0 lv Pulaski {+ ♁} ar | 335p .
+. 900 | 6.3 Draper {♁} | 318p .
+. f905 | 9.1 Delton | f307p .
+. f- | 10.5 Hiwassee | f- .
+. 913 | 12.5 Allisonia {♁} | 259p .
+. f916 | 13.5 Reed | f255p .
+. 924 | 17.7 Barren Springs {♁} | 247p .
+. 936 | 23.9 Foster Falls | 234p .
+. 946 | 28.9 Austinville {♁} | 223p .
+. 955 | 31.7 Ivanhoe {♁} | 215p .
+PM . | ^ | . AM
+. 1011 | 39.8 ar Fries Junc. lv | 155p .
+---
+*1244p *1011 | 39.8 lv Fries Junc. ar | 155p 1040
+105p 1020 | 45.3 arr Fries {+ ♁} lve | *140p *1025
+---
+PM . | ^ | . AM
+. 1040 | 39.8 lv Fries Junc. ar | 1244p .
+. f1054 | 45.4 Chestnut Yard | f1234p .
+. f1107 | 49.5 Cliffview | f1221p .
+. 1115 | 52.2 Galax {+ ♁} | *1215p .
+. AM | ^ ARRIVE] [LEAVE | PM .
+
+[table 10] LENORE BRANCH.
+at: 0.57 0.39 0.95 0.45
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Naugatuck | .
+. | 4.5 Lenore | .
+. | 8.2 Tekram | .
+. | 15.5 Delbarton | .
+
+[table 11] TOMS CREEK BRANCH.
+at: 0.57 0.46 0.95 0.53
+date: 1946-06-16
+clock: Eastern
+cols: 119 | 120
+PM | ^ (Eastern time.) | PM
+*437p | 0 lve Coeburn {♁} arr | 457p
+447p | 2.5 Toms Creek {♁} | *447p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 12] CITY POINT BRANCH.
+at: 0.57 0.54 0.95 0.62
+date: 1947-11-09
+clock: Eastern
+cols: 56 | 55
+note 56,55 = M
+kind 56,55 = mixed
+AM | ^ (Eastern time.) | PM
+†730 | 0 lv Petersburg {+ ♁} ar | 400p
+805 | 8.7 Hopewell | †330p
+AM | ^ | PM
+. | 9.8 City Point | .
+. | ^ ARRIVE] [LEAVE | .
+
+[table 14] BLACKSBURG BRANCH.
+at: 0.57 0.64 0.95 0.72
+date: 1947-11-09
+clock: Eastern
+cols: 113 111 | 112 114
+note 113,111,112,114 = M
+kind 113,111,112,114 = mixed
+AM AM | ^ (Eastern time.) | AM PM
+†1120 †740 | 0 lv Christiansburg {+} ar | 905 1255p
+1140 800 | 5.1 Merrimac Mines | 850 1235p
+1155 815 | 8.9 Blacksburg | †835 †1220p
+AM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 16] SALTVILLE BRANCH.
+at: 0.57 0.74 0.95 0.82
+date: 1947-11-09
+clock: Eastern
+cols: 63 61 | 60 62
+note 63,61,60,62 = M
+kind 63,61,60,62 = mixed
+PM AM | ^ (Eastern time.) | PM PM
+†200p †1000 | 0 lv Glade Spring {♁} ar | 1245p 515p
+230p 1025 | 7.6 Plasterco {♁} | 1223p 453p
+240p 1035 | 9.4 Saltville {♁} | †1215p †445p
+PM AM | ^ ARRIVE] [LEAVE | PM PM

@@ -1,0 +1,230 @@
+format: 2
+page: rail_0557
+printed: 547
+kind: timetable
+company: Louisville & Nashville Railroad
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = stops to leave pay passengers from points beyond Flomaton using Main-Line Trains 4, 6 or 37
+c = stops to take pay passengers for Mobile, Montgomery and beyond
+f = stops on signal
+z = stops to take revenue passengers for Montgomery and beyond.
+⊡ = Freight service only.
+♯ = Stops to take or leave revenue passengers.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Tables 58, 59 and 60 print AM or PM beside the first figure and ditto marks below it; the marks are written beside the figure as {AM} {PM}, the ditto marks are not repeated.
+
+[table 57] Cincinnati, Louisville, Lexington, Hazard and Fleming
+at: 0.09 0.11 0.50 0.61
+date: 1948-02-01
+clock: Eastern at Cincinnati Union Terminal (first line); Central as marked
+cols: 1 31 3 | 2 34 4
+. . . | ^ LEAVE] [ARRIVE Cincinnati {rail-auto} | . . .
+PM PM AM | ^ (Eastern time.) | AM AM PM
+*800p *605p *915 | Union Terminal (Eastern time) | 800 1150 455p
+PM PM AM | ^ (Central time.) | AM AM PM
+*700p *505p *815 | Union Terminal (Central time) | 700 1050 355p
+---
+. . AM | ^ LVE.] (C. T.) [ARR. | . . PM
+. . *735 | Louisville {+ rail-auto} | . . 830p
+---
+PM PM AM | ^ LEAVE] [ARRIVE | PM AM PM
+*1150p *805p *1140 | 0 Lexington {+ ♁} | 945p 708 1245p
+- - f1204p | 9 Fenwick | - - f1213p
+f1220 f829p f1207p | 11 Avon | f910p f642 f1207p
+1239 853p 1225p | 20 ar Winchester {+} lv | 843p *625 1140
+1257 PM 1250p | 20 lve Winchester arr | 837p AM 1122
+146 . 142p | 46 Irvine {+} | 749p . 1030
+200 . 200p | 47 Ravenna {+} | 745p . 1025
+f214 . f215p | 53 Texola | f728p . f1008
+f223 . f226p | 57 Old Landing | f719p . f1000
+f230 . f233p | 62 Evelyn {♁} | f712p . f954
+251 . 256p | 74 Heidelberg | 647p . 930
+307 . 315p | 80 Beattyville {+} | 631p . 913
+- . f323p | 83 Maloney | - . f906
+f316 . f326p | 84 St. Helens {♁} | f621p . f902
+f323 . f335p | 88 Tallega {♁} | f613p . f854
+f327 . f340p | 90 Athol {♁} | f608p . f849
+f332 . f346p | 93 Oakdale | f602p . f842
+415 . 418p | 102 Jackson {+ ♁} | 530p . 810
+f429 . f433p | 106 Kragon | f523p . f803
+f435 . f439p | 108 Haddix {♁} | f517p . f758
+f445 . f448p | 113 Copland | f507p . f748
+f452 . f457p | 117 Whick {♁} | f457p . f740
+f507 . f516p | 123 Altro | f441p . f727
+517 . 526p | 127 Chavies | 434p . 717
+f526 . f537p | 131 Krypton | f424p . f708
+f541 . f552p | 137 Yerkes | f411p . f653
+556 . f606p | 141 Typo | 359p . 638
+‖645 . ‖655p | 147 Hazard {+ ♁} | 335p . 615
+700 . 703p | 148 Lothair | 321p . 603
+721 . f726p | 153 Jeff | 307p . 549
+f731 . f736p | 155 Viper {♁} | f301p . f544
+f740 . f746p | 160 Coolidge | f252p . f535
+f752 . f757p | 165 Cornettsville | f243p . f526
+f758 . f803p | 167 Ulvah | f237p . f521
+812 . 817p | 172 Blackey | 225p . 511
+f834 . f836p | 180 Hot Spot | f208p . f454
+905 . 900p | 188 Whitesburg {♁} | 146p . 435
+f- . f- | 193 Mayking | f- . f-
+f- . f- | 197 Millstone | f- . f-
+f940 . f932p | 198 Kona | f123p . f415
+f- . f- | 199 Seco | f- . f-
+f948 . f942p | 201 Neon | f115p . f408
+1010 . 1005p | 202 ar Fleming {+} lv | *110p . *405
+AM . PM | ^ 203 McRoberts {⊡ ♁} | PM . AM
+
+[table 58] Flomaton, Pensacola, Chattahoochee
+at: 0.50 0.12 0.94 0.445
+date: 1948-02-01
+clock: Central to Sneads; Eastern at Chattahoochee
+cols: 65-61 61 63 | 60-64 60 62
+. PM . | ^ LVE.] (C. T.) [ARR. | . . PM
+*405p{PM} *145p *450{AM} | 0 Flomaton {+ ♁} | 1225p{PM} 240p{PM} 1050p
+a413p 152p f458 | 2 Century {♁} | 1213p z232p f1034p
+a418p f157p f504 | 5 Bluff Springs {♁} | f1204p{PM} - -
+a424p f204p f511 | 10 McDavid {♁} | f1154{AM} - f1019p
+a431p f215p - | 17 Pine Barren | f1145 - -
+a- f- f- | 18 Barth | f- - f-
+a435p 225p f527 | 20 Molino {+ ♁} | 1136 c210p f1001p
+a441p f232p - | 25 Quintette | f1130 - -
+a- f- - | 27 Cottage Hill | f- - -
+a445p 240p f541 | 29 North Pensacola {♁} | 1123 c156p c950p
+a- f- - | 31 Gonzalez | f- - -
+510p 305p 610 | 44 ar Pensacola {+ rail-auto} lv | 1100 130p{PM} 925p
+600p 600p 650 | 44 lv Pensacola {♁} ar | 1020 1020{AM} 835p
+f629p f629p - | 57 Pace Junction | f953 f953 -
+645p 645p 727 | 64 Milton {+ ♁} | 935 935 743p
+f702p f702p - | 74 Harold | f922 f922 -
+718p 718p - | 82 Holts {♁} | 911 911 -
+729p 729p - | 90 Milligan {♁} | 858 858 -
+744p 744p 817 | 94 Crestview {+ ♁} | 850 850 700p
+f756p f756p - | 103 Deer Land | f830 f830 -
+f805p f805p - | 110 Mossy Head | f817 f817 -
+828p 828p 900 | 123 De Funiak Spgs. {+ ♁} | 755 755 610p
+838p 838p - | 128 Argyle | f749 f749 -
+848p 848p f916 | 135 Ponce de Leon {♁} | 736 736 ♯554p
+858p 858p - | 141 Westville | 725 725 -
+905p 905p f930 | 144 Caryville {♁} | 717 717 f542p
+920p 920p 946 | 152 Bonifay {+ ♁} | 703 703 530p
+938p 938p 1003 | 161 Chipley {+ ♁} | 638 638 505p
+1003p 1003p 1028 | 170 Cottondale {+ ♁} | 618 618 445p
+1017p 1017p 1042 | 179 Marianna {+ ♁} | 603 603 432p
+1043p 1043p - | 190 Cypress | 538 538 f413p
+1053p 1053p - | 193 Grand Ridge | 530 530 -
+1105p{PM} 1105p f1117{AM} | 199 Sneads (C. T.) | 521 521 f401p
+1230{AM} 1230 1230p{PM} | 205 Chattahoochee {+ ♁} | *610{AM} *610{AM} *450p
+. AM . | ^ ARR.] (E. T.) [LVE. | . . PM
+
+[table 59] Mobile, Bay Minette and Foley
+at: 0.50 0.46 0.94 0.57
+date: 1948-02-01
+clock: Central
+cols: 41 | 40
+kind 41,40 rows Bay Minette to Foley = Mixed
+. | ^ LEAVE] (C. T.) [ARRIVE | .
+†110p{PM} | Mobile {+ ♁} | 325p{PM}
+. | ^ LEAVE] [ARRIVE | .
+†230p{PM} | 0 Bay Minette {+ ♁} | 1225p{PM}
+f300p | 10 Stapleton | f1120{AM}
+340p | 19 Loxley | 1100
+410p | 24 Robertsdale | 1040
+430p | 29 Summerdale {♁} | 1020
+450p{PM} | 35 Foley {♁} | †1000{AM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table 60] Murphy Branch
+at: 0.50 0.58 0.94 0.66
+date: 1948-02-01
+clock: Eastern
+cols: 109 | 110
+kind 109,110 = Mixed
+. | ^ LVE.] (Eastern time.) [ARR. | .
+†1020{AM} | 0 Murphy {+ ♁} | 310p{PM}
+f1040 | 8 Ranger | f232p
+1050 | 11 Culberson {♁} | 225p
+f1057 | 14 Sweet Gum | f217p
+1115 | 21 Mineral Bluff {♁} | 155p
+1135{AM} | 25 Blue Ridge {+ ♁} | †140p{PM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table 61] Pineville, Blanche and Harber
+at: 0.09 0.615 0.50 0.73
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Pineville | .
+. | 1.7 Straight Creek | .
+. | 4.7 Heyburn | .
+---
+. | 4.7 Heyburn | .
+. | 5.6 Blanche | .
+. | 5.9 Blanche | .
+. | 6.8 Heyburn | .
+---
+. | 6.8 Heyburn | .
+. | 14.5 Harber | .
+
+[table 62] Pineville and Kettle Island
+at: 0.09 0.735 0.50 0.79
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Pineville | .
+. | 1.7 Straight Creek | .
+. | 5.9 Kettle Island | .
+
+[table 63] First Creek Branch
+at: 0.09 0.795 0.50 0.855
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Hazard | .
+. | 5.4 Typo | .
+. | 10.6 Harveyton | .
+
+[table 67] Opp, Florala and Crestview
+at: 0.09 0.86 0.50 0.945
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Opp | .
+. | 9 Green Bay | .
+. | 16 Stedman | .
+. | 21 Lockhart | .
+. | 23 Florala | .
+. | 29 Svea | .
+. | 33 Laurel Hill | .
+. | 43 Garden City | .
+. | 49 Crestview | .
+
+[table 64] Lots Creek Branch
+at: 0.50 0.675 0.94 0.73
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Hazard | .
+. | 5 Duane | .
+. | 11 Hardburly | .
+
+[table 65] Carrs Fork Branch
+at: 0.50 0.735 0.94 0.815
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Jeff | .
+. | 4.5 Defiance | .
+---
+. | 8.4 Emmons | .
+---
+. | 6.5 Vicco | .
+. | 6.9 Sassafras | .
+. | 9.2 Anco | .
+
+[table 66] Blackey and Carbon Glow
+at: 0.50 0.82 0.94 0.86
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Blackey {♁} | .
+. | 4.1 Carbon Glow | .

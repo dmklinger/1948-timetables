@@ -1,0 +1,198 @@
+format: 2
+page: rail_0550
+printed: 540
+kind: timetable
+company: Louisville & Nashville Railroad
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Stops to discharge revenue passengers, also to receive revenue passengers for Campbellsburg or beyond.
+b = Stops to discharge revenue passengers.
+d = Stops to leave revenue passengers from Covington or beyond and to take revenue passengers for Louisville or beyond.
+e = Stops to leave revenue passengers from Louisville or beyond and to take revenue passengers for Covington or beyond.
+f = Stops on signal.
+h = Stops to let off revenue passengers from Birmingham and beyond and to pick up revenue passengers for Nashville and beyond.
+k = Saturday only.
+l = Stops to leave pay passengers from north of Bowling Green and from points on the Memphis Line beyond Bowling Green; also to take pay passengers for south of Nashville.
+v = Stops to take pay passengers.
+x = Stops to leave or take pay passengers.
+y = Monday and Thursday.
+z = Stops to receive or discharge revenue passengers for or from stations south of Lebanon Junction on Main Line.
+♮ = Stops to leave revenue passengers from Cincinnati, St. Louis, Indianapolis or beyond and to take revenue passengers for Chattanooga, Memphis, Birmingham or beyond and for St. Louis or beyond via Guthrie.
+■ = Stops to leave revenue passengers from Birmingham, Memphis or beyond and from St. Louis or beyond via Guthrie, and to take revenue passengers for Cincinnati, St. Louis, Indianapolis or beyond.
+⊡ = Stops to leave pay passengers from Louisville or beyond or to take pay passengers for Latonia and beyond.
+□ = Stops to let off revenue passengers from Nashville and beyond and to take revenue passengers for Birmingham and beyond.
+♯ = Stops to leave revenue passengers from Decatur or beyond or to take revenue passengers for Nashville and scheduled stops beyond.
+◆ = Via Columbia.
+Ψ = Mixed train.
+√ = Arrives 11 18 a.m.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 1] Cincinnati, Louisville and New Orleans Line
+at: 0.11 0.11 0.77 0.91
+date: 1948-02-01
+clock: Eastern in the first block (Cincinnati to Latonia); Central from the second block on
+cols: 9 15 3 1 5 7 99 | 98 4 6 2 8 16 10
+name 9,10 = The Florida Arrow.
+name 15,16 = The South Wind—Coach Streamliner.
+name 1,4 = The Azalean.
+name 5,6 = The Humming Bird.
+name 99,98 = The Pan-American.
+note 9 = All seats reserved. Operates every 3d day. For dates operated, see page 535.
+note 10 = All seats reserved. Operates every 3d day. For dates operated, see page 535.
+note 15 = Advance reservations necessary. Operates every 3d day. For dates operated, see page 536.
+note 16 = Advance reservations necessary. Operates every 3d day. For dates operated, see page 536.
+note 5 = No checked baggage. Coach Streamliner. All Seats Reserved. Diesel-Powered.
+note 6 = No checked baggage. Coach Streamliner. All Seats Reserved. Diesel-Powered.
+kind 15,16,5,6 = streamliner
+kind 5,6 = Diesel
+= (Eastern time.)
+. . PM PM PM AM AM | ^ | PM PM AM AM PM . .
+. . *1050p *650p *245p *955 *900 | 0 lve Cincinnati {Union Terminal; + rail-auto} arr | 1005p 1205p 730 715 500p . .
+. . 1059p 659p 254p 1005 909 | 3 Covington {+} | 950p 1149 719 659 447p . .
+. . x1106p v706p - 1014 v915 | 5 Latonia {+} | x942p x1140 - x650 x440p . .
+---
+= (Central time.)
+. . PM PM PM AM AM | ^ | PM AM AM AM PM . .
+. . *950p *550p *145p *855 *800 | 0 lve Cincinnati {Union Terminal; rail-auto} arr | 905p 1105 630 615 400p . .
+. . 959p 559p 154p 905 809 | 3 Covington {+} | 850p 1049 619 559 347p . .
+. . x1006p v606p - 914 v815 | 5 Latonia {+} | x842p x1040 - x550 x340p . .
+. . f1035p - - f948 - | 21 Walton {♁} | - - - 520 - . .
+. . b1042p - - f1003 - | 26 Verona {♁} | - - - f509 - . .
+. . - - - f1013 - | 33 Zion | - - - f459 - . .
+. . - - - f1017 - | 35 Elliston {♁} | - - - f453 - . .
+. . a1102p - - f1027 - | 40 Glencoe {♁} | - - - f445 - . .
+. . 1110p d705p - f1038 - | 46 Sparta {+ ♁} | - e935 - 435 - . .
+. . - - - f1043 - | 48 Sanders | - - - 427 - . .
+. . 1132p 722p - 1102 - | 56 Worthville {+ ♁} | - 911 - 414 220p . .
+. . - - - f1109 - | 60 English | - - - f359 - . .
+. . 1159p - - f1128 - | 70 Campbellsburg {♁} | - - - 344 - . .
+. . - - - f1136 - | 75 Sulphur | - - - f333 - . .
+. . - - - 1154 - | 84 Lagrange {+ ♁} | - - - 317 ⊡- . .
+. . - - - f1211p - | 94 Pewee Valley | - - - - - . .
+. . - - - f1218p - | 99 Anchorage {+ ♁} | - - - f249 - . .
+. . - - - f1227p - | 105 St. Matthews | - - - - - . .
+. . f100 851p 419p 1238p 1047 | Baxter Avenue {♁} | 554p 744 352 227 1254p . .
+PM PM . . . . . | ^ | . . . . . PM PM
+. . 120 920p 440p 105p 1110 | 114 arr Louisville {+ ♁} lve | 540p 730 338 210 1240p . .
+255p 201p 150 935p 450p 130p 1125 | 114 lve Louisville {rail-auto} arr | 525p 715 329 130 1220p 455p 1235p
+- - - - - z157p - | 132 Shepherdsville {♁} | - - - - z1146 - -
+- - 230 1011p - 210p - | 144 Lebanon Junc {♁} | - 619 - f1235 1131 - -
+- - - - - f221p - | 148 Colesburg {♁} | - - - - f1121 - -
+- - 314 1036p f541p 242p f1226p | 156 Elizabethtown {+ ♁} | f418p 550 f233 1210 1107 - -
+- - - - - 252p - | 164 Glendale {♁} | - - - - 1051 - -
+- - - - - f - | 165 Homeland | - - - - f - -
+- - - - - f - | 167 Nolin | - - - - f - -
+- - - - - 300p - | 169 Sonora {♁} | - - - - 1041 - -
+- - - - - 307p - | 173 Upton {♁} | - - - - 1032 - -
+- - - - - f316p - | 180 Bonnieville {♁} | - - - - f1023 - -
+- - 353 - - 327p - | 187 Munfordville {♁} | - - - 1129p 1013 - -
+- - - - - f332p - | 189 Rowletts {♁} | - - - - 1006 - -
+- - 406 - - 340p - | 195 Horse Cave {+} | - - - f1117p 959 - -
+- - 430 - - 350p ♮112p | 199 Cave City {+ ♁} | ■316p - - 1100p 951 - -
+. . . . . . . | Mammoth Cave (See Note ▲) | . . . . . . .
+- - 445 - - 359p - | 205 Park City {+ ♁} | - - - 1042p 939 - -
+- - - - - 415p - | 210 Rocky Hill | - - - - 924 - -
+- - 456 - - 420p - | 214 Smith's Grove {♁} | - - - f1027p 917 - -
+- - - - - f - | 216 Oakland | - - - - f - -
+- - - - - f - | 220 Sunnyside | - - - - f - -
+- - - - - f430p - | 223 Bristow {♁} | - - - - f900 - -
+- - 510 1150p 649p 440p 150p | 228 arr Bowling Green {+ ♁} lve | 250p 415 123 1010p 853 - -
+- - 530 1205 649p 504p 200p | 228 lve Bowling Green arr | 240p 355 123 950p 845 - -
+- - f545 - - f519p - | 236 Rich Pond | - - - f932p f830 - -
+- - f551 - - 523p - | 240 Woodburn {♁} | - - - f927p 825 - -
+- - - - - f529p - | 244 Salmon {♁} | - - - - f816 - -
+- - 608 l1236 - 541p - | 248 Franklin {+ ♁} | - f330 - 917p 810 - -
+- - f618 - - f551p - | 255 Mitchellville | - - - f905p f800 - -
+- - 628 - - 603p - | 259 Portland {♁} | - - - 859p 754 - -
+- - - - - f - | 261 Fountain Head | - - - - f748 - -
+- - f641 - - f617p - | 267 South Tunnel {♁} | - - - f846p f741 - -
+- - 702 l113 - 630p - | 273 Gallatin {+ ♁} | - 300 - 835p 721 - -
+- - - - - f702p - | 285 Hendersonville {♁} | - - - - f706 - -
+- - - - - f - | 289 Edenwold | - - - - f - -
+- - f737 - - f711p - | 291 Amqui {♁} | - - - f802p f658 - -
+710p 530p ‖805 200 815p 740p 340p | 301 arr Nashville {+ ♁} lve | 1255p 220 1157p 745p 640 117p 820
+717p 537p 835 225 822p 1025p 355p | 301 lve Nashville {rail-auto} arr | 1240p 155 1150p ‖720p 610 110p 810
+---
+- - . 334 - . f457p | 355 Lewisburg {+ ♁} | f1132 1242 - . . - -
+- - ◆ 417 - ◆ - | 393 Ardmore {♁} | - ♯1155p - ◆ ◆ - -
+- - . 442 - . □557p | 408 arr Athens {+} lve | h1031 1135p - . . - -
+---
+. . 913 . . 1100p . | 319 Franklin {+ ♁} | . . . 640p 529 . .
+. . f930 . . f1116p . | 329 Thompsons {♁} | . . . f620p f510 . .
+. . f937 . . f1122p . | 332 Spring Hill {♁} | . . . f613p f503 . .
+. . f945 . . - . | 337 Carter's Creek | . . . f604p - . .
+. . 1015 . . 1158p . | 347 Columbia {+ ♁} | . . . 543p 440 . .
+. . f1029 . . f1212 . | 356 Pleasant Grove {♁} | . . . f519p f406 . .
+. . f1043 . . 1226 . | 364 Lynnville {+ ♁} | . . . 503p f348 . .
+. . f1049 . . - . | 368 Bufords | . . . f457p - . .
+. . - . . f1237 . | 372 Riversburg | . . . - f336 . .
+. . f1100 . . f1243 . | 375 Wales | . . . f446p f329 . .
+. . 1115 . . 1253 . | 380 Pulaski {+ ♁} | . . . 431p 317 . .
+. . f1125 . . - . | 387 Aspen Hill | . . . f423p - . .
+. . f1135 . . f112 . | 392 Prospect {♁} | . . . 413p f259 . .
+. . f1141 . . f117 . | 394 Veto | . . . f408p f254 . .
+. . f1150 . . 126 . | 400 Elkmont {♁} | . . . 400p f246 . .
+---
+- - 1214p 442 - 150 □557p | 408 lve Athens {+ ♁} arr | h1031 1135p - 343p 230 - -
+- - f1221p - - - - | 413 Tanner | - - - f330p - - -
+- - 1250p 512 f1025p 210 619p | 421 arr Decatur {+ ♁} lve | *1011 *1115p f944p *315p *200 - -
+1135p 923p 345p 720 1202 550 815p | 506 ar Birmingham {+ rail-auto} lv | *815 *910p *803p ‖1210p *1105p 922 350
+155 1130p 735p 1010 200 . 1045p | 604 arr Montgomery {+ rail-auto} lve | *555 *630p *611p *800 . 725 140
+. . . . . AM . | ^ | . . . . PM . .
+AM PM PM 750p 900 . 745 | 922 New Orleans {+ rail-auto} | *850p *845 *1120 . . . .
+. . . PM AM . AM | ^ ARRIVE] [LEAVE | PM AM AM AM . AM AM
+note 9,15,98,4,6,16,10 rows Franklin to Elkmont = Via Lewisburg.
+note 1,5,99 rows Franklin to Elkmont = Via Lewisburg.
+
+[note] NOTE ▲—Mammoth Cave is reached by taxi service from Cave City—fare $1.50 one way, $2.50 round trip.
+
+[table 2] Gallatin and Scottsville
+at: 0.77 0.12 0.96 0.40
+date: 1948-02-01
+clock: Central
+cols: 41 | 42
+kind 41,42 = mixed
+ΨAM | ^ (Central time.) | PM
+y730 | 0 lv Gallatin {+ ♁} ar | 140p
+f742 | 4 Trousdale | f127p
+f | 7 Desha | f
+f758 | 9 arr Rogana lve | √110p
+---
+y1120 | 9 lve Rogana arr | 107p
+1210p | 21 Hartsville {♁} | y1230p
+PM | ^ ARRIVE] [LEAVE | PM
+---
+f807 | 12 lve Bethpage arr | f1108
+f817 | 15 Bransford | f1058
+837 | 19 Westmoreland {♁} | 1043
+f | 24 Sugar Grove | f
+f858 | 26 Adolphus | f1021
+f909 | 29 Petroleum | f1010
+930 | 35 Scottsville {♁} | y950
+AM | ^ ARRIVE] [LEAVE | ΨAM
+
+[table 4] Myrtlewood and Selma
+at: 0.77 0.40 0.96 0.56
+date: 1948-02-01
+clock: Central
+cols: 67 | 66
+kind 67,66 = mixed
+ΨAM | ^ LVE.] (C. T.) [ARR. | ΨPM
+*945 | 0 Myrtlewood {♁} | 730p
+1020 | 10 Linden {♁} | 650p
+1050 | 21 Thomaston {♁} | 625p
+f1100 | 26 Consul | f610p
+f1115 | 32 Central Mills | f555p
+f | 36 Blalock | f
+f1135 | 41 Martin | f535p
+1145 | 45 Orrville {♁} | 525p
+f1152 | 48 Hazen | f512p
+f1158 | 51 Beloit | f505p
+1230p | 61 Selma {+ ♁} | *430p
+PM | ^ ARRIVE] [LEAVE | PM
