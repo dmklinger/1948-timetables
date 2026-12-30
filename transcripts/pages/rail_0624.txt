@@ -1,0 +1,218 @@
+format: 2
+page: rail_0624
+printed: 614
+kind: timetable
+company: Seaboard Air Line Railroad
+text: Route of the Silver Fleet. Through the Heart of the South
+
+[signs]
+* = Daily
+† = daily, except Sunday
+a = stops to receive or discharge passengers for or from Raleigh and beyond—also for and from points beyond Atlanta
+c = stops to receive and discharge passengers for and from Raleigh and beyond—also for and from Atlanta and beyond
+d = stops to receive and discharge passengers for and from Atlanta, Birmingham and beyond
+e = stops to discharge passengers from Birmingham and beyond
+f = stops to discharge passengers on notice to conductor—to receive passengers on signal or on notice to ticket agent.
+⊙ = For freight service only.
+♮ = Stops on flag Saturday and Sunday only to take passengers for Birmingham.
+■ = Stops on signal to receive passengers for points east of Monroe.
+● = Stops to leave passengers from points west of Monroe
+◆ = Gas-Electric motor trains.
+♯ = Portsmouth-Atlanta cars handled on Trains 7 and 8 between Norlina and Hamlet.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 27] Washington, Richmond, Norfolk, Portsmouth, Raleigh, Hamlet, Atlanta and Birmingham
+at: 0.13 0.17 0.66 0.945
+date: 1947-12-12
+clock: Eastern; Central west of Esom
+cols: 13 19 5 33 3-11 | 6 34 12-4 14 20
+name 5,6 = The Cotton Blossom. (printed sideways across the columns)
+name 33,34 = The Silver Comet. (printed sideways across the columns)
+note 3-11 rows Floyd to Parsons = Coach Train. Handles no Sleeping Cars. (printed sideways below the end of the column, at Atlanta)
+note 12-4 rows Floyd to Parsons = Coach Train. Handles no Sleeping Cars. (printed sideways above the start of the column, at Atlanta)
+. . PM PM AM | ^ (Eastern time.) | AM AM PM . .
+. . *900p *510p *845 | lve Washington arr | 915 1020 1010p . .
+. . AM PM PM | ^ | AM AM PM . .
+. . *1225 *758p *1201p | 0 lv Richmond {+ rail-auto} ar | 540 724 555p . .
+. . . ♯355p 910 | lve Norfolk {+ rail-auto} arr | . ♯1145 730p . .
+. . . ♯415p 930 | lv Portsmouth {+} ar | . ♯1130 715p . .
+. . 510 1045p 435p | 157.2 lve Raleigh {+} arr | 125 435 1230p . .
+PM AM - - 500p | 171.5 lve Apex {+ ♁} arr | - - 1155 AM PM
+*830p *900 845 1245 825p | 253.8 lve Hamlet {+ ♁} arr | 1020p 235 840 835 945p
+840p 911 855 - 835p | 260.0 Rockingham {+ ♁} | 1007p - 829 819 930p
+857p f925 - - - | 267.2 Pee Dee | - - ●815 f800 f915p
+906p f934 - - - | 273.6 Lilesville {♁} | - - ●807 f751 f906p
+918p 950 924 - 859p | 278.5 Wadesboro {+ ♁} | 944p - 800 741 859p
+- f956 - - - | 281.7 Russellville | - - ●746 f724 f839p
+931p f1003 - - - | 286.6 Polkton {♁} | - - ●741 f718 f833p
+937p f1010 - - - | 290.5 Peachland | - - ●736 f713 f827p
+945p 1022 - - - | 296.2 Marshville {♁} | - - ●730 704 818p
+954p f1032 - - - | 300.9 Wingate | - - ●724 f654 f810p
+1005p 1045 1000 152 950p | 306.4 arr Monroe {+ ♁} lve | 905p 134 715 *645 *800p
+PM AM 1010 157 1010p | 306.4 lve Monroe arr | 855p 129 700 AM PM
+. . - - f1022p | 314.2 Mineral Springs | - - f645 . .
+. . f1030 - f1030p | 318.7 Waxhaw {♁} | f835p - 633 . .
+. . - - - | 325.3 Payne | - - - . .
+. . f1041 - f1042p | 327.1 Van Wyck | - - f620 . .
+. . - - f1049p | 331.0 Catawba {♁} | ■820p - f612 . .
+. . f1057 - f1100p | 337.9 Edgmoor {♁} | - - f600 . .
+. . - - f1108p | 342.8 Rodman | - - f553 . .
+. . 1121 c250 1125p | 351.4 Chester {+ ♁} | 749p c1233 522 . .
+. . - - f1140p | 363.0 Leeds | - - f505 . .
+. . f1138 - - | 365.0 Pride {♁} | - - - . .
+. . - - 1152p | 368.4 Carlisle {+ ♁} | f726p - 445 . .
+. . 1203p - 1220 | 380.0 Whitmire {♁} | 705p - 422 . .
+. . - - f1233 | 389.9 Renno | - - f408 . .
+. . 1233p c344 1250 | 397.1 Clinton {+ ♁} | 635p c1140p 344 . .
+. . - - f104 | 406.5 Mountville {♁} | - - f324 . .
+. . f1252p - f112 | 410.9 Cross Hill {♁} | f614p - f316 . .
+. . 117p c418 155 | 424.9 Greenwood {+ ♁} | 555p c1109p 255 . .
+. . 145p c440 225 | 440.0 Abbeville {+ ♁} | 528p c1050p 215 . .
+. . f206p - 248 | 454.5 Calhoun Falls {+ ♁} | f458p - 140 . .
+. . - - f300 | 461.1 Heardmont {♁} | - - f128 . .
+. . - - f306 | 465.5 Middleton {♁} | - - f122 . .
+. . 234p c518 318 | 471.3 Elberton {+ ♁} | 430p c1007p 110 . .
+. . - - f337 | 478.9 Oglesby {♁} | - - f1249 . .
+. . f255p - f342 | 483.4 Berkeley {♁} | f409p - f1243 . .
+. . f304p - f350 | 489.0 Comer {♁} | f401p - f1235 . .
+. . f316p - f358 | 494.5 Colbert {♁} | f352p - f1227 . .
+. . - - f405 | 499.4 Hull {♁} | - - f1220 . .
+. . 335p 600 425 | 505.7 Athens {+ ♁} | 335p 927p 1210 . .
+. . - - f438 | 515.1 Bogart {♁} | - - f1139p . .
+. . - - f443 | 519.1 Statham {♁} | - - f1134p . .
+. . 416p - 458 | 527.0 Winder {+ ♁} | 255p - 1114p . .
+. . - - f507 | 533.5 Auburn {♁} | - - f1107p . .
+. . - - f512 | 538.1 Dacula {♁} | - - f1059p . .
+. . 438p - f520 | 544.1 Lawrenceville {+ ♁} | 232p - 1048p . .
+. . - - f535 | 550.0 Gloster {♁} | - - f1037p . .
+. . - - f541 | 555.0 Lilburn {♁} | - - f1030p . .
+. . - - f550 | 560.6 Tucker {♁} | - - f1022p . .
+. . f514p a712 f602 | 569.4 Emory University {+} | f157p a815p f1007p . .
+. . 540p 730 630 | 578.6 arr Atlanta {+ rail-auto} lve | 135p 755p *945p . .
+. . . . AM | ^ (Terminal Station) | . . PM . .
+. . 600p 750 . | 578.6 lve Atlanta {+ ♁} arr | 110p 735p . . .
+. . - - . | 593.8 Floyd {♁} | - - . . .
+. . - - . | 599.5 Powder Springs {♁} | - - . . .
+. . - - . | 604.2 Hiram {♁} | - - . . .
+. . f702p - . | 609.8 Dallas {♁} | f1219p - . . .
+. . - - . | 615.8 Hanlin {♁} | - - . . .
+. . 728p d901 . | 626.0 Rockmart {+ ♁} | 1152 d622p . . .
+. . - - . | 631.1 Fish {♁} | - - . . .
+. . 748p d917 . | 638.8 Cedartown {+ ♁} | 1133 d608p . . .
+. . - - . | 643.2 Akes | - - . . .
+. . f804p - . | 648.2 Esom (E. T.) {♁} | f1112 - . . .
+= (Central time.)
+. . f711p - . | 653.5 Borden Springs {♁} | f1004 - . . .
+. . 723p d845 . | 662.6 Piedmont {+ ♁} | 952 d439p . . .
+. . f734p - . | 670.3 Maxwellborn | f937 - . . .
+. . - - . | 673.3 Tredegar {♁} | - - . . .
+. . 748p - . | 681.2 Wellington {+ ♁} | 921 d416p . . .
+. . f758p d912 . | 688.0 Ohatchee {♁} | f912 - . . .
+. . f803p - . | 691.3 Lock | f905 - . . .
+. . f812p d928 . | 697.9 Ragland {♁} | 855 d355p . . .
+. . f825p - . | 707.0 Wattsville {♁} | f841 e343p . . .
+. . - - . | 713.3 Hardwick | - - . . .
+. . f841p - . | 716.3 Odenville {♁} | f825 - . . .
+. . ♮848p - . | 721.6 Sanie {♁} | f814 - . . .
+. . ♮853p - . | 725.1 Parsons | f807 - . . .
+. . - - . | 729.7 Roper | - - . . .
+. . f906p - . | 733.9 Alton {♁} | f754 - . . .
+. . - - . | 738.9 Irondale {♁} | - - . . .
+. . 930p 1045 . | 745.1 Birmingham {+ rail-auto} | *730 *245p . . .
+. . PM AM . | ^ ARRIVE] (C. T.) [LEAVE | AM PM . . .
+. . . . . | 763.2 Bessemer {⊙} | . . . . .
+
+[table 28] Hamlet, Charleston-Savannah
+at: 0.66 0.17 0.95 0.56
+date: 1947-12-12
+clock: Eastern
+cols: 25 | 26
+note 25 = ◆ No. 25
+note 26 = ◆ No. 26
+*905{AM} | 0 lve Hamlet {+ ♁} (E.T.) arr | 545p{PM}
+f916{»} | 5.6 Scholl | f522p{»}
+924{»} | 10.1 Gibson {♁} | 514p{»}
+f929{»} | 13.9 Fletcher | f504p{»}
+936{»} | 17.5 McColl {♁} | 456p{»}
+945{»} | 23.9 Clio {+ ♁} | 444p{»}
+f958{»} | 29.7 Minturn | f431p{»}
+1008{»} | 34.6 Little Rock {♁} | 421p{»}
+1017{»} | 38.8 Dillon {+ ♁} | 411p{»}
+f1030{»} | 45.9 Floydale | f358p{»}
+f1039{»} | 50.1 Smithboro {♁} | f350p{»}
+1055{»} | 55.7 Mullins {+ ♁} | 337p{»}
+1111{»} | 63.7 Rains {♁} | 313p{»}
+f1121{»} | 68.7 Centenary | f305p{»}
+f1133{»} | 76.5 Gresham | f251p{»}
+1141{»} | 80.3 Poston {♁} | 243p{»}
+1150{»} | 84.5 Johnsonville {♁} | 233p{»}
+1157{AM} | 88.8 Hemingway {♁} | 225p{»}
+f1204p{PM} | 94.0 Henry {♁} | f216p{»}
+f1209p{»} | 96.6 Nesmith {♁} | f212p{»}
+f1215p{»} | 100.3 Morrisville | f207p{»}
+f1226p{»} | 107.1 Warsaw | f157p{»}
+1233p{»} | 111.4 arr Andrews {+} lve | 150p{»}
+‖1253p{»} | 111.4 lve Andrews {♁} arr | ‖130p{»}
+f106p{»} | 119.5 Oceda | f106p{»}
+117p{»} | 125.1 Jamestown | 1258p{»}
+f138p{»} | 136.8 Witherbee | f1229p{»}
+145p{»} | 140.5 Cordesville | 1222p{PM}
+f207p{»} | 157.0 Inness | f1159{AM}
+f217p{»} | 161.0 North Charleston | f1148{»}
+248p{»} | 167.9 Charleston {+ ♁} | 1126{»}
+f254p{»} | 171.9 Albemarle | f1112{»}
+f306p{»} | 179.5 Stono | f1102{»}
+320p{»} | 187.3 Meggetts {♁} | 1048{»}
+f333p{»} | 193.2 Barrelville | f1038{»}
+f351p{»} | 203.3 Airy Hall | f1023{»}
+f359p{»} | 207.0 Wiggins {♁} | f1017{»}
+f413p{»} | 215.5 Dale {♁} | f1002{»}
+420p{»} | 218.6 Lobeco {♁} | 954{»}
+f424p{»} | 220.4 Coosaw | f950{»}
+f512p{»} | 246.3 Pritchard {♁} | f907{»}
+f519p{»} | 249.5 Levy | f900{»}
+615p{PM} | 262.9 arr Savannah (E.T.) lve | *820{AM}
+
+[table 29] Moncure and Pittsboro
+at: 0.66 0.55 0.95 0.605
+date: 1947-12-12
+clock: Eastern
+cols: 211 | 212
+note 211 = No. 211
+note 212 = No. 212
+kind 211,212 = mixed
+| ^ LVE.] (E. T.) [ARR. |
+†400p{PM} | 0 Moncure {♁} | 1100{AM}
+440p{PM} | 11.2 arr Pittsboro {+ ♁} lve | †1010{AM}
+
+[table 30] Rockmart and Cartersville
+at: 0.66 0.605 0.95 0.675
+date: 1947-12-12
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Rockmart | .
+. | 3.6 Aragon | .
+. | 8.5 Taylorsville | .
+. | 13.0 Stilesboro | .
+. | 18.7 Ladds | .
+. | 22.3 Cartersville | .
+
+[table 32] McBee, Florence and Poston
+at: 0.66 0.675 0.95 0.80
+date: 1947-12-12
+cols: | -
+note #1 rows McBee to Hartsville = Freight and Express Service McBee and Hartsville.
+note #1 rows Hartsville to Poston = Freight Service only Hartsville and Poston.
+| 0 McBee | .
+| 6.6 Leland | .
+| 15.8 Hartsville | .
+| 15.8 Hartsville | .
+| 21.4 Lunn | .
+| 28.5 Darlington | .
+| 33.3 Warner | .
+| 38.0 Florence | .
+| 57.9 Pamplico | .
+| 69.7 Poston | .
