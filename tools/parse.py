@@ -49,18 +49,6 @@ def feeders(rows):
             i=j+1
     return of
 TRAIN=re.compile(r'(?i)\bby connecting train')
-def forks(rows,right):
-    """'ar Chicago 9:30 PM | ar Indianapolis 12:05' one below the other, and in the next column 7:30 PM and 5:15 PM: no train goes from the one to the other, they are the ends of two branches. In most of the columns, for from El Paso to Los Angeles it is almost a day -> the lines of the second branch"""
-    out={}; T=lambda r:{x['c']:x['min'] for x in r.get('cells',[]) if x['t']=='time' and x['c'] not in right}; runs=[[]]
-    for r in rows:
-        if r['type']=='stop' and T(r) and (not runs[-1] or runs[-1][-1]['stop'].get('at')==r['stop'].get('at')) and r['stop'].get('at'): runs[-1].append(r)
-        elif r['type']!='marks': runs.append([r] if r['type']=='stop' and T(r) and r['stop'].get('at') else [])
-    for l in runs:
-        for i in range(1,len(l)):
-            a,b=T(l[i-1]),T(l[i]); both=[(b[c]-a[c])%1440 for c in a if c in b]; back=[d for d in both if 1440-300<=d<1440-20]
-            if l[i]['stop']['at']=='ar' and len(both)>2 and 2*len(back)>=len(both) and any(d<720 for d in both) and plain_town(l[i-1]['stop']['name'])!=plain_town(l[i]['stop']['name']):
-                for r in l[i:]: out[r['line']]=(f"fork {i}",None)
-    return out
 def aside_rows(L,info):
     """a town by itself between two lines, off the way of the train: Excelsior Springs 6:45 | St. Joseph 10:15 | Kansas City 7:50. The train runs on from the row above it to the row below it, and the time between does not fit there: it is a connection. A town that stands in the column twice is where a branch begins (Navajas 4:30 | Cardenas 6:00 | Navajas 4:38 | Jaguey 6:00)"""
     T=[(r['line'],info[r['line']]['stretch'],x['min'],r['stop']['name'],bool(x.get('signs'))) for r,x in L if x and x['t']=='time' and r['type']=='stop' and not x.get('split')]; out=set()
@@ -261,7 +249,7 @@ def table(P,t,i,far):
         if r['type'] in('text','marks') and (z:=clock(r.get('text'))): zone=z
         if r['type']=='text' and re.search(r'(?i)\broute \d',r['text']): route+=1      # 'Route 2.': another coach than the one of Route 1 above it
         info[r['line']]=dict(said=words[-1] if words else None,route=route,by=by,block=block,zone=zone,stretch=stretch,group=city.get(r['line']))
-    sea=over_sea(rows); feed=feeders(rows) or forks(rows,set() if H.get('reads','').startswith('down') else {c for c,x in enumerate(t['columns']) if x.get('side')=='right'})
+    sea=over_sea(rows); feed=feeders(rows)
     other=apart(rows,means,{c for c,x in enumerate(t['columns']) if x.get('side')=='right'})
     n=len(t['columns']) or 1+max((c['c'] for r in rows for c in r.get('cells',[])),default=-1)
     for c in range(n):
