@@ -1,0 +1,165 @@
+format: 2
+page: rail_0868
+printed: 858
+kind: through, equipment
+company: Southern Pacific
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+text: Table 2 - SUNSET ROUTE - Eastbound
+
+[signs]
+★ = Regularly assigned cars are air-conditioned.
+a = Panama Limited, all-Pullman.
+b = Via "The Southerner" all coach train between New Orleans and New York.
+f = Flag stop
+z = Stops on flag to take passengers for El Paso or beyond.
+♯ = Coach passengers leave Atlanta 1 55 p.m., arrive Washington 6 45 a.m., North Philadelphia 9 25 a.m., New York 11 00 a.m.
+□ = Change cars for points beyond Washington.
+● = Sunday night connection arrives North Philadelphia 9 39 p.m., New York 11 10 p.m
+■ = Sleeper may be occupied until 7 30 a.m.
+◆ = Runs via San Joaquin Valley Line.
+◈ (diamond with a dot) = Train 74-76.
+Mo = Monday (columns of the example days)
+Tu = Tuesday (columns of the example days)
+We = Wednesday (columns of the example days)
+Th = Thursday (columns of the example days)
+Fr = Friday (columns of the example days)
+Sa = Saturday (columns of the example days)
+Su = Sunday (columns of the example days)
+
+[note] C.D.S.T.-California "Daylight Saving" time. C.T.-Central time. E.T.-Eastern time. M.T.-Mountain time. P.T.-Pacific time.
+
+[table 2] Train 2 - SUNSET LIMITED. Los Angeles to New Orleans
+at: 0.11 0.19 0.55 0.53
+cols: 2 Ex Ex Ex Ex Ex Ex Ex
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+name 2 = Sunset Limited
+145p Mo Tu We Th Fr Sa Su | lv Los Angeles, Cal. (Cal. Daylight Saving time.) (S.P.)
+205p Mo Tu We Th Fr Sa Su | lv Alhambra, Cal. (Pasadena Table 130)
+322p Mo Tu We Th Fr Sa Su | lv Colton, Cal. (S.P.)
+520p Mo Tu We Th Fr Sa Su | lv Indio, Cal. (S.P.) {ditto}
+745p Mo Tu We Th Fr Sa Su | ar Yuma, Ariz. (Cal.D.S.T.) (S.P.) {ditto}
+---
+. . . . . . . . | lv San Diego, Cal. (S.D.&A.E.)
+. . . . . . . . | ar Yuma, Ariz. (Cal.Day.S.T.) (S.P.)
+---
+800p Mo Tu We Th Fr Sa Su | lv Yuma, Ariz. (Mt.Std.T.) (S.P.)
+1140p Mo Tu We Th Fr Sa Su | ar Phoenix, Ariz. (S.P.) {ditto}
+1201 Tu We Th Fr Sa Su Mo | lv Phoenix, Ariz. (S.P.) {ditto}
+f1234 Tu We Th Fr Sa Su Mo | ar Mesa, Ariz. (S.P.) {ditto}
+z1244 Tu We Th Fr Sa Su Mo | ar Chandler, Ariz. (S.P.) {ditto}
+240 Tu We Th Fr Sa Su Mo | ar Tucson, Ariz. (S.P.) {ditto}
+255 Tu We Th Fr Sa Su Mo | lv Tucson, Ariz. (S.P.) {ditto}
+555 Tu We Th Fr Sa Su Mo | ar Bowie, Ariz. (S.P.) {ditto}
+710 Tu We Th Fr Sa Su Mo | ar Lordsburg, N.M. (S.P.) {ditto}
+833 Tu We Th Fr Sa Su Mo | ar Deming, N.M. (S.P.) {ditto}
+1015 Tu We Th Fr Sa Su Mo | ar El Paso. Tex. (M.T.) (S.P.) {ditto}
+---
+1210p Tu We Th Fr Sa Su Mo | lv El Paso, Tex. (M.T.) (T.&P.)
+615 We Th Fr Sa Su Mo Tu | ar Fort Worth (C.T.) (T.&P.) {ditto}
+750 We Th Fr Sa Su Mo Tu | ar Dallas (T.&P.) {ditto}
+---
+1045 Tu We Th Fr Sa Su Mo | lv El Paso, Tex. (M.T.) (S.P.)
+145 We Th Fr Sa Su Mo Tu | ar San Antonio Tex. (C.T.) (S.P.) {ditto}
+---
+840 We Th Fr Sa Su Mo Tu | lv San Antonio, Tex. (C.T.) (Mo.Pac.)
+1155p We Th Fr Sa Su Mo Tu | lv Little Rock, Ark. (Mo.Pac.) {ditto}
+830 Th Fr Sa Su Mo Tu We | ar St. Louis, Mo. (Mo.Pac.) {ditto}
+---
+845 We Th Fr Sa Su Mo Tu | lv San Antonio, Tex. (Texas Spl.)
+415p We Th Fr Sa Su Mo Tu | lv Dallas, Tex. (Texas Spl.) {ditto}
+830 Th Fr Sa Su Mo Tu We | ar St. Louis, Mo. (C.T.) (Texas Spl.) {ditto}
+---
+210 We Th Fr Sa Su Mo Tu | lv San Antonio, Tex. (S.P.)
+715 We Th Fr Sa Su Mo Tu | ar Houston, Tex. (S.P.) {ditto}
+745 We Th Fr Sa Su Mo Tu | lv Houston, Tex. (S.P.) {ditto}
+415p We Th Fr Sa Su Mo Tu | ar New Orleans, La. (S.P.) {ditto}
+
+[table 2] San Francisco, Santa Barbara, Los Angeles
+at: 0.11 0.53 0.55 0.62
+text: Daily Service
+clock: California "Daylight Saving" time
+cols: 52 98 72 56 96 58 70 76
+. AM AM . PM . PM PM | ^ (Cal. Daylight Saving time.)
+AM 815 820 AM 1215p PM 700p 900p | lv San Francisco (3d Street)
+800 . . 1000 . 630p . ◈800p | lv San Francisco (Market St.)
+◆ 342p 825p ◆ 733p ◆ 510 610 | lv Santa Barbara, Cal.
+750p 600p 1201 600 955p 910 800 900 | ar Los Angeles (Union Sta.)
+PM PM AM AM PM AM AM AM | ^
+
+[table 2] New Orleans to Washington, New York
+at: 0.11 0.62 0.55 0.83
+text: Daily Service
+cols: - Ex - Ex - Ex
+kind Ex,Ex@2,Ex@3 = example day
+1045p We 845 Th 500p We | lv New Orleans, La. (L.&N.)
+115p Th 1240 Fr 830 Th | ar Atlanta, Ga. (A.&W.P.)
+♯430 Fr □645p Fr 130 Fr | ar Washington, D.C. (So.Ry.)
+♯739 Fr ●955p Fr 450 Fr | ar North Philadelphia, Pa. (P.R.R.)
+♯915 Fr ●1135p Fr 625 Fr | ar New York, N.Y. (P.R.R.) {ditto}
+---
+800 Th a500p Th 830p We | lv New Orleans, La. (I.C.)
+228p Th a1135p Th 635 Th | ar Memphis, Tenn. (I.C.) {ditto}
+1155p Th a930 Fr 430 Fr | ar Chicago, Ill. (C.T.) (I.C.) {ditto}
+---
+. . b800 Th 900p We | lv New Orleans, La. (So.Ry.)
+. . . . 1100 Th | ar Chattanooga, Tenn. (So.Ry.) {ditto}
+. . b130p Fr 1130 Fr | ar New York, N.Y. (P.R.R.)
+---
+845 Th 850p We . . | lv New Orleans, La. (C.T.) (L.&N.)
+1205p Fr 1005p Th . . | ar Cincinnati, O. (E.T.) (L.&N.) {ditto}
+---
+615 Th 900p We . . | lv New Orleans, La. (C.T.) (So.Ry.)
+755 Fr 955p Th . . | ar Cincinnati, O. (E.T.) (So.Ry.) {ditto}
+---
+1045p We 845 Th . . | lv New Orleans, La. (C.T.) (L.&N.)
+600p Th 700 Fr . . | ar Jacksonville (E.T.) (Seab.)
+---
+1045p We 845 Th 500p We | lv New Orleans, La. (C.T.) (L.&N.-Sou)
+800 Fr 100 Sa 700 Fr | lv Washington, D.C. (E.T.) (B.&O.)
+1023 Fr 403 Sa 928 Fr | ar Philadelphia, Pa. (B.&O.) {ditto}
+1250p Fr 710 Sa 1150 Fr | ar New York, N.Y. (E.T.) (B.&O.) {ditto}
+
+[table 2] New Coast-to-Coast Pullman Service
+at: 0.54 0.60 0.96 0.72
+text: See page 857 for description. Train Times in California are California "Daylight Saving" time.
+cols: - Ex Ex Ex Ex Ex Ex Ex
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+145p Mo Tu We Th Fr Sa Su | lv Los Angeles, Cal. (No. 2) (S.P.)
+1015 Tu We Th Fr Sa Su Mo | ar El Paso, Tex. (S.P.) {ditto}
+1045 Tu We Th Fr Sa Su Mo | lv El Paso, Tex. (S.P.) {ditto}
+210 We Th Fr Sa Su Mo Tu | lv San Antonio, Tex. (S.P.) {ditto}
+745 We Th Fr Sa Su Mo Tu | lv Houston, Tex. (S.P.) {ditto}
+415p We Th Fr Sa Su Mo Tu | ar New Orleans, La. (No. 2) (S.P.) {ditto}
+1045p We Th Fr Sa Su Mo Tu | lv New Orleans, La. (No. 38) (L.&N.)
+115p Th Fr Sa Su Mo Tu We | ar Atlanta, Ga. (No. 38) (A.&W.P.)
+♯■430 Fr Sa Su Mo Tu We Th | ar Washington, D.C. (No. 38) (So.Ry.)
+♯739 Fr Sa Su Mo Tu We Th | ar North Phila. (No. 118) (P.R.R.)
+♯915 Fr Sa Su Mo Tu We Th | ar New York (No. 118) (P.R.R.) {ditto}
+
+[table 2] Coast-to-Coast Service
+at: 0.54 0.72 0.96 0.89
+text: The Piedmont Limited of the Louisville & Nashville Railroad, connecting with Southern Pacific's Argonaut at New Orleans. Train Times in California are California "Daylight Saving" time.
+text: Daily
+cols: - Ex
+kind Ex = example day
+815 Monday | lv San Francisco (3d St.) (No. 98) (So. Pac.)
+930p Monday | lv Los Angeles (Un. Sta.) (No. 6) (So. Pac.) {ditto}
+805p Tuesday | lv El Paso, Tex. (M.T.) (So. Pac.) {ditto}
+940p Wednesday | lv Houston, Tex. (C.T.) (So. Pac.) {ditto}
+730 Thursday | ar New Orleans, La. (C.T.) (No. 6) (So. Pac.) {ditto}
+500p Thursday | lv New Orleans, La. (No. 34) (L.&N.) (Piedmont Ltd.)
+830 Friday | ar Atlanta, Ga. (E.T.) (A.&W.P.) {ditto}
+130 Saturday | ar Washington, D.C. (E.T.) (So.Ry.Sys.) {ditto}
+625 Saturday | ar New York (No. 108) (P.R.R.) (E.T.) {ditto}
+
+[equipment] Sunset Limited, No. 2, Los Angeles-El Paso-New Orleans
+Full Lounge Car | ★Los Angeles to New Orleans (For Pullman Passengers) (Barber, Shower Bath)
+Standard Sleeper | ★Los Angeles-New Orleans-New York | Sections, Compartments, Drawing-room | Car-to-Car arrangement at New Orleans - S.P. "Sunset Limited" No. 2 to New Orleans, thence L.&N. "Crescent Limited" No. 38 to New York
+Standard Sleeper | ★Los Angeles to New Orleans | Sections, Drawing-rooms, Compartments, Bedrooms
+Standard Sleeper | ★Los Angeles to San Antonio | Sections, Drawing-room, Compartments | Occupancy at San Antonio until 8 00 a.m.
+Standard Sleeper | Los Angeles to Dallas (S.P.-T.&P.) | Sections, Drawing-room
+Reclining Chair Car | ★Los Angeles to New Orleans | All seats in Chair Cars must be reserved in advance
+Reclining Chair Car | ★Los Angeles to Dallas (S.P.-T.&P.) | All seats in Chair Cars must be reserved in advance
+Dining Car | ★Los Angeles to New Orleans
+[note] News Agent Service - (Sandwiches, Coffee, etc.).
+[note] Tickets Honored - Ask Agents.
