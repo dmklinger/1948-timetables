@@ -1,0 +1,270 @@
+format: 2
+page: rail_0827
+printed: 817
+kind: timetable
+company: Chicago and North Western System
+text: 1848 - A Century of Transportation Service - 1948
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = stops to discharge revenue passengers from Madison and beyond
+b = stops to discharge revenue passengers from Milwaukee and beyond
+c = Monday and Thursday
+d = stops only to discharge passengers
+e = arrives 2 00 p.m.
+f = stops on signal to receive or discharge passengers
+g = daily, except Sunday - on Sunday leave Chicago 8 00 a.m.
+k = Saturday only
+n = stops to discharge revenue passengers from Woodstock and beyond
+o = daily, except Saturday and Sunday
+r = daily, except Sunday and Tuesday
+t = stops to discharge revenue passengers from west and north of Elroy destined to suburban stations Crystal Lake to Jefferson Park, inclusive, such passengers transferring to local trains at Crystal Lake
+u = stops to take or leave Chicago revenue passengers
+v = stops to leave revenue passengers from West Allis and beyond and to take revenue passengers for Madison and beyond
+x = stops to discharge revenue passengers from Waukesha and beyond
+z = stops on signal to receive revenue passengers for Madison and beyond
+□ = Monday, Wednesday and Friday.
+⊡ = Motor between Green Bay and Long Lake.
+ψ = Stops Sunday only to discharge revenue passengers from Milwaukee and beyond or on signal to receive for Madison and beyond.
+◊ = Stops to discharge revenue passengers from Harvard and beyond.
+♯ = Stops to leave revenue passengers from Madison and beyond and to take revenue passengers for West Allis and beyond.
+♮ = Flag stop to receive revenue passengers upon advance notice to agent.
+■ = Daily except Sunday and holidays; on Sunday and holidays leaves Chicago 5 15 p.m.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Standard - Central time.
+
+[table 101] Chicago, Janesville and Madison
+at: 0.11 0.135 0.96 0.39
+date: 1948-03
+clock: Central
+cols: 515 511 529 663 717 723 509 635 501 507 695 | 514 630 646 712 528 506 502 686 520 500 522 508
+name 529 = The Madisonian.
+note 529 = Via Clinton Junction. (printed sideways)
+note 515 rows Harvard to Janesville = Via Clinton Junction.
+note 514 rows Harvard to Janesville = Via Clinton Junction.
+note 511,509,501,507,528,506,502,520,500,522,508 rows Sharon to Clinton Junc. = Via Beloit.
+note 712 = Will also run holidays. (printed sideways)
+PM PM PM PM PM PM PM PM AM AM AM | ^ (Central time.) | AM AM AM AM AM AM PM PM PM PM PM PM
+*930p *630p o530p o525p k435p k235p k110p o1230p *900 *100 *1215 | 0 lv Chicago {+ rail-auto} ar | 630 802 836 912 915 1101 200p †420p 600p 730p 830p 940p
+- - - 533p 442p 243p 117p - - - 1223 | 2.9 Clybourn {+} | - 754 828 903 908 - - - - - - -
+- - - - - 252p - 1245p 915 - 1232 | 8.7 Jefferson Park {+} | - - - 851 - - n- 359p n- - 809p n-
+- - - - 456p 259p - 1255p - - 1241 | 13.1 Park Ridge {+} | - - - 842 - - - 346p - - - -
+- - - 619p 531p 333p 148p 126p - u142 117 | 31.6 Barrington {+ ♁} | - 707 747 815 835 - a- 308p a- - - ◊-
+1019p 719p 625p 641p 550p 353p 204p 146p 954 205 150 | 42.9 Crystal Lake {+ ♁} | t- 648 728 756 816 1008 1259p †250p 508p - 722p 841p
+- - - u646p - u358p - - - - - | 45.7 Ridgefield | - 640 f720 - - - - - - - - -
+1029p 729p 635p 654p 600p 406p 218p 200p 1005 218 203 | 51.3 Woodstock {+ ♁} | - 632 712 744 802 956 1248p o205p 459p 638p 710p 828p
+- - - u659p PM - - PM - - - | 55.7 Hartland | - 624 706 - - - - PM - - - -
+1041p 743p 649p 710p . 420p 231p . 1017 235 220 | 62.7 arr Harvard {+ ♁} lve | 505 †614 †657 §730 747 943 1233p . 445p 625p 656p 810p
+---
+. 746p - PM . PM 233p . 1021 240 AM | 62.7 lve Harvard arr | . AM AM AM 740 940 1230p . 444p 625p 654p 806p
+. - - . . . 305p . - f310 . | 78.2 Caledonia {♁} | . . . . 718 - - . - - - -
+. 823p - . . . 323p . 1102 350 . | 91.0 Beloit {+ ♁} | . . . . 700 904 1150 . 408p 555p 617p 703p
+. - - . . . - . - f400 . | 97.7 Afton {♁} | . . . . 640 - - . - - - -
+. 847p - . . . 345p . 1130 415 . | 103.3 ar Janesville {+ ♁} lv | . . . . 630 845 1130 . 347p 538p 554p 625p
+---
+1042p . 653p . . . . . . . . | 62.7 lve Harvard arr | 500 . . . . . . . . . . .
+u1051p . - . . . . . . . . | 70.8 Sharon {♁} | ♮449 . . . . . . . . . . .
+u1100p . - . . . . . . . . | 78.4 Clinton Junc. {♁} | 440 . . . . . . . . . . .
+1115p . 730p . . . . . . . . | 91.1 ar Janesville {+} lv | 420 . . . . . . . . . . .
+---
+1119p 847p 730p . . . 345p . 1130 435 . | 91.1 lv Janesville {♁} ar | 415 . . . 620 845 1130 . 347p 538p 554p 605p
+- 908p - . . . - . 1150 457 . | 107.3 Evansville {+ ♁} | - . . . 557 824 1110 . 324p - 527p 539p
+- - - . . . - . f1201p 508 . | 113.7 Brooklyn | - . . . - - - . - - - 532p
+- - - . . . - . - 520 . | 119.3 Oregon | - . . . - - 1057 . - - - 525p
+1210 938p 830p . . . 445p . 1225p 600 . | 129.7 Madison {+ ♁ rail-auto} | *320 . . . †530 *800 †1045 . §300p †500p §500p †510p
+AM PM PM . . . PM . PM AM . | ^ ARRIVE] [LEAVE | AM . . . AM AM AM . PM PM PM PM
+[note] For trains between Chicago, Milwaukee and Madison, via Jefferson Junction, see Table 102.
+
+[table 102] Chicago and Madison via Jefferson Junction
+at: 0.11 0.39 0.47 0.585
+date: 1947-09-28
+clock: Central
+cols: 107-611 155-609 119-167-601 | 610-206 620-400
+PM PM . | ^ (Central time.) | AM PM
+■415p †130p *800 | lve Chicago {+ ♁ rail-auto} arr | 1159 900p
+*722p †300p *1030 | 0 lv Milwaukee {+ rail-auto} ar | 1000 655p
+737p - 1044 | 8.5 West Allis | - d638p
+753p 326p 1100 | 19.6 Waukesha {+ ♁} | 925 624p
+xz- - 1111 | 27.7 Wales {♁} | 914 f612p
+xz- - v1116 | 32.6 Dousman {♁} | 906 ♯606p
+818p - v1122 | 38.5 Sullivan {♁} | 859 ♯559p
+- - 1127 | 44.0 Helenville {♁} | - -
+831p b354p 1134 | 49.1 arr Jefferson Jn. {♁} lve | 847 545p
+831p - 1134 | 49.1 lve Jefferson Jn. arr | 847 545p
+841p 401p 1144 | 56.0 Lake Mills {+ ♁} | 838 537p
+ψ- - - | 61.5 London | 830 529p
+ψ- - 1156 | 64.8 Deerfield {♁} | 825 525p
+ψ- - 1206p | 71.3 Cottage Grove {♁} | 817 ♯517p
+*917p 435p 1225p | 82.0 Madison {+ ♁ rail-auto} | *800 *500p
+PM PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 103] Madison, Lancaster and Benton
+at: 0.11 0.585 0.47 0.91
+date: 1947-09-28
+clock: Central
+cols: 635 629 507 | 500 634 628
+kind 635,629 rows Madison to Benton = Mix.
+kind 634,628 rows Madison to Benton = Mix.
+note 507,500 rows Montfort to Ipswich = Motor.
+. . AM | ^ LVE.] (Cent. time.) [ARR. | PM . .
+. . †100 | 0 Chicago {+ ♁ rail-auto} | 730p . .
+. . 600 | 129.7 ar Madison {+ rail-auto} lv | 500p . .
+---
+. . . | ^ LEAVE] [ARRIVE | PM . .
+. . . | 0 Milwaukee {+ ♁ rail-auto} | 655p . .
+. . . | 82.0 arr Madison {+ ♁} lve | †500p . .
+---
+. . [617] | ^ | [620] . .
+. . AM | ^ LEAVE] [ARRIVE | PM . .
+. . †630 | 0 Madison {+ ♁} | 300p . .
+Mix. . 652 | 11.1 Verona {♁} | 235p Mix. .
+AM . 707 | 19.4 Klevenville {♁} | 220p PM .
+†1000 . 720 | 23.4 Mount Horeb {+ ♁} | 213p 1240p .
+1015 . 730 | 28.4 Blue Mounds | 204p 1220p .
+1035 . 739 | 32.5 Barneveld {♁} | 155p 1205p .
+1100 . 750 | 38.2 Ridgeway {♁} | 145p 1150 .
+1120 . 809 | 47.3 Dodgeville {♁} | 129p 1120 .
+1214p . - | 54.8 Edmund {♁} | - 1025 .
+107p . 829 | 58.2 Cobb {♁} | 107p 1015 .
+117p . 840 | 62.7 Montfort Junction | 1258p - .
+140p . 845 | 63.7 arr Montfort {♁} lve | 1255p 950 .
+---
+140p . 845 | 62.7 lve Montfort {♁} arr | 1255p 950 .
+155p . - | 69.7 Preston | - 922 .
+215p . 902 | 73.7 Lancaster Junc. | 1238p 902 .
+---
+240p . 907 | 76.2 ar Fennimore {+ ♁} lv | 1233p 837 .
+---
+310p Mix. 930 | 77.7 Stitzer {♁} | 1216p 810 Mix
+PM AM 955 | 85.7 ar Lancaster {♁} lve | †1159 r745 AM
+---
+. †1120 AM | 60.5 lve Montfort {♁} arr | AM AM 1050
+. 1130 . | 62.7 Montfort Junction | . . 1045
+. 1210p . | 67.6 Livingston {♁} | . . 1020
+. 1230p . | 72.4 Rewey {♁} | . . 959
+. - . | 83.8 arr Ipswich {♁} lve | . . -
+---
+. 135p . | 87.8 ar Platteville {+ ♁} lv | . . .
+---
+. - . | 83.8 lve Ipswich arr | . . -
+. - . | 99.2 Cuba City | . . †900
+. 305p . | 102.7 Benton {♁} | . . AM
+. PM . | ^ ARRIVE] [LEAVE | . . .
+
+[table 104] Chicago, Milwaukee, Green Bay, Wabeno and Long Lake
+at: 0.47 0.39 0.70 0.64
+date: 1947-04-27
+clock: Central
+cols: 217-517 | 504-224-162
+⊡ | ^ (Central time.) | ⊡
+†100 | lv Chicago {+ ♁ rail-auto} ar | ¶645
+405 | lv Milwaukee {+ ♁ rail-auto} ar | ¶105
+†910 | 0 lv Green Bay {+ ♁ rail-auto} ar | 645p
+f928 | 11.0 Anston {♁} | f623p
+938 | 16.6 Pulaski {♁} | 614p
+948 | 22.8 Krakow | 600p
+952 | 25.4 arr Green Valley {♁} lve | 555p
+1008 | 32.8 Gillett {♁} | 543p
+1023 | 41.4 Suring {♁} | 526p
+1031 | 47.5 Breed | 516p
+f1037 | 50.9 Bonita | f510p
+1046 | 55.7 Mountain {♁} | 503p
+1105 | 65.1 Lakewood {♁} | 445p
+1112 | 69.2 Townsend {♁} | 437p
+1120 | 74.3 Carter | 428p
+1126 | 77.9 Soperton | 422p
+1130 | 79.0 Wabeno {♁} | 419p
+f1139 | 83.5 Padus | f410p
+1152 | 88.7 Laona {♁} | 400p
+1214p | 101.5 Newald {♁} | 337p
+1230p | 109.2 arr Long Lake {♁} lve | †320p
+PM | 115.3 Tipler | PM
+. | 123.4 Scott Lake | .
+
+[table 106] Eland and Rosholt
+at: 0.47 0.64 0.70 0.72
+date: 1947-04-27
+clock: Central
+cols: 461 | 460
+AM | ^ LEAVE] [ARRIVE | PM
+□945 | 0 Eland {♁} | 1215p
+1045 | 19.9 Rosholt | 1115
+AM | ^ ARRIVE] [LEAVE | □AM
+
+[table 107] Stager and Amasa
+at: 0.47 0.72 0.70 0.83
+clock: Central
+cols: -
+. | 0 Stager, Mich
+. | 1.9 Mastodon
+---
+. | 4.5 Alpha
+---
+. | 1.9 Mastodon
+. | 4.8 Panola
+. | 8.6 Crystal Falls
+. | 18.7 Balsam
+. | 23.8 Amasa
+[note] Freight Service only.
+
+[table 111] Gillett and Oconto
+at: 0.47 0.83 0.70 0.915
+date: 1947-04-27
+clock: Central
+cols: -
+. | 0 lve Gillett {♁} arr
+. | 5.5 North Branch
+. | 8.7 Oconto Falls {♁}
+. | 13.4 Stiles Junction
+. | 22.0 arr Oconto {+ ♁} lve
+[note] No times printed.
+
+[table 109] Antigo-White Lake
+at: 0.70 0.67 0.96 0.75
+date: 1947-04-27
+clock: Central
+cols: 551 | 552
+c720 | 0 lve Antigo {+ ♁} arr | 1215p
+745 | 8.6 arr Bryant lve | 1145
+---
+815 | 11.8 arr Polar lve | .
+---
+945 | 17.8 arr Elton lve | 1055
+1005 | 24.5 White Lake | c1030
+. | ^ ARRIVE] [LEAVE | .
+
+[table 110] Fond du Lac and Sheboygan
+at: 0.70 0.75 0.96 0.86
+date: 1947-04-27
+clock: Central
+cols: 46 | 47
+kind 46,47 = Mixed.
+†1145 | 0 lv Fond du Lac {+ ♁} (W. Cotton Street) ar | 215p
+1210p | 5.5 Peeble's | 148p
+1230p | 11.8 Malone | 130p
+1245p | 14.1 Calvary {♁} | 120p
+100p | 18.3 St. Cloud {♁} | 100p
+130p | 24.7 Glenbeulah {♁} | 1220p
+e500p | 30.3 Plymouth {♁} | 1145
+530p | 39.4 Sheboygan Falls | 900
+550p | 44.0 ar Sheboygan {+ ♁} lv | †815
+
+[table 112] Eagle River, Conover and Phelps
+at: 0.70 0.86 0.96 0.915
+date: 1947-04-27
+clock: Central
+cols: 805 | 804
+kind 805,804 = Mix.
+□PM | ^ | PM
+. | lve Eagle River arr | .
+1215p | 0 lve Conover {♁} arr | 220p
+1255p | 9.3 Phelps {♁} | □130p
+PM | ^ ARRIVE] [LEAVE | PM

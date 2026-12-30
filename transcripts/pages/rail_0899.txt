@@ -1,0 +1,169 @@
+format: 2
+page: rail_0899
+printed: 889
+kind: timetable, equipment
+company: Southern Pacific
+text: California Lines
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+f = Flag stop.
+y = Train connection made via Tulare.
+♯ = Daily, except Saturday, Sunday and school holidays.
+■ = Stops on signal to discharge revenue passengers from Martinez or beyond and to receive revenue passengers for Fresno and beyond.
+⊡ = Runs via Fresno.
+● = Saturday, Sunday and school holidays.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Holidays indicated are: New Year's Day, Washington's Birthday, Decoration Day, Fourth of July, Labor Day, Thanksgiving and Christmas.
+
+[table 118] Yosemite National Park. Via Merced and Fresno
+at: 0.11 0.22 0.59 0.48
+date: 1947-10-19
+clock: Pacific, California Daylight Saving Time
+cols: 56 59 52 54-52 51 | 55 51 51-53 56 60-57
+~ | ^ LEAVE] [ARRIVE | ~
+AM . AM . . | ^ (Market Street Ferry.) | PM PM . . AM
+*1000 . *800 . . | 0 San Francisco {+ rail-auto} | 720p 830p . . 850
+1030 . 825 . . | 4 lve. Oakland Pier {+} arr. | 645p 758p . . 815
+1038 . 832 . . | 6 lv. Oakland (16th St.) {+ rail-auto} ar. | 635p 751p . . 807
+1047 . 840 . . | 9 lv. Berkeley (Un. Ave.) {+} ar. | 620p 739p . . 752
+1057 . 849 . . | 15 lve. Richmond {+} arr. | 606p 728p . . 738
+1146 . 925 . . | 35 lve. Martinez {+} arr. | 517p 652p . . 648
+135p . 1020 . . | 82 lve. Tracy {+} arr. | 315p 555p . . 540
+401p . 1155 . . | 151 Merced {+} | *1155 *430p . . *1100p
+PM . AM . . | ^ ARRIVE] [LEAVE | AM PM . . PM
+---
+[60] . . . . | | . . . . [59]
+PM . . AM . | ^ LEAVE] [ARRIVE | . . PM . AM
+*745p . . *835 . | 0 Sacramento {+} | . . 730p . 830
+912p . . 1000 . | 49 lve. Stockton {+} arr. | . . 610p . 653
+- . . - . | 58 lve. Lathrop arr. | . . - . -
+1100p . . 1155 . | 116 Merced {+} | . . *430p . *515
+PM . . AM . | ^ ARRIVE] [LEAVE | . . PM . AM
+---
+[55] . . . . | | [52] . . . [60]
+PM PM . . AM | ^ LEAVE] [ARRIVE | PM . . AM AM
+*830p *730p . . *825 | 0 Los Angeles {+ rail-auto} | 750p . . 600 845
+450 115 . . 116p | 170 lve. Bakersfield {+ rail-auto} arr. | 301p . . 940p 305
+708 237 . . 224p | 232 lve. Tulare {+} arr. | 158p . . 735p 151
+900 345 . . 320p | 277 arr. Fresno {+ rail-auto} lve. | 108p . . 610p 1243
+1030 400 . . 328p | 277 lve. Fresno arr. | 100p . . 550p 1223
+1155 515 . . 430p | 332 Merced {+} | *1155 . . *401p *1100p
+AM AM . . PM | ^ ARRIVE] [LEAVE | AM . . PM PM
+
+[equipment] Nos. 51-53 and 52-54
+Streamlined Chair Cars, Coffee Shop Car, Diner, Tavern Car | ★San Francisco-Sacramento and Los Angeles. (Via Merced and Fresno.)
+[note] ★Regularly assigned cars are air-conditioned.
+
+[table YTS] Yosemite Transportation System. Merced and Yosemite Valley
+at: 0.11 0.59 0.59 0.62
+clock: Pacific
+cols: - - | - -
+kind #1,#2,#3,#4 = Bus
+*630p *200p | 0 lve. Merced (Via El Portal) arr. | 1105 405p
+915p 440p | 85 arr. Yosemite Valley lve. | *825 *125p
+
+[note] Yosemite Transportation Motor Coach Tours. Fresno and Yosemite Valley. Operated during Summer months only. No times printed. Stations: lve. Fresno arr.; arr. Mariposa Grove of Big Trees (Sentinels) lve.; lve. Mariposa Grove of Big Trees (Sentinels) arr.; arr. Yosemite Valley lve.
+[note] Tioga Pass Route. Operated during Summer months only. No times printed. Stations: lve. Yosemite Valley (Y.T.S.) arr.; arr. Mono Lake lve.; lve. Mono Lake arr.; arr. Lake Tahoe lve.
+
+[table 122] Ventura and Ojai.-Bus
+at: 0.11 0.84 0.59 0.89
+date: 1947-08
+clock: Pacific
+reads: down
+cols: | - - - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12 = Bus
+| ^ [LEAVE | AM AM AM AM AM AM PM PM PM PM PM PM
+| 0 Ventura | †600 ♯715 ●725 ♯735 *910 *1100 *115p *300p *515p †630p *1000p *1120p
+| 16 Ojai | 635 750 800 810 945 1135 150p 335p 550p 705p 1035p 1155p
+| ^ [ARRIVE | AM AM AM AM AM AM PM PM PM PM PM PM
+
+[table 122] Ojai to Ventura.-Bus
+at: 0.11 0.89 0.59 0.93
+date: 1947-08
+clock: Pacific
+reads: down
+cols: | - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Bus
+| ^ [LEAVE | AM AM AM AM AM PM PM PM PM PM
+| Ojai | †700 *815 *950 *1100 *1150 *200p *410p *615p †730p *1040p
+| Ventura | 735 850 1025 1135 1225p 235p 445p 650p 805p 1115p
+| ^ [ARRIVE | AM AM AM AM PM PM PM PM PM PM
+
+[table 119] San Francisco, Tracy, Los Banos and Fresno
+at: 0.60 0.18 0.96 0.40
+date: 1947-10-19
+clock: Pacific, California Daylight Saving Time
+cols: 58 | 57
+~ | ^ LEAVE] [ARRIVE | ~
+PM | ^ (Market St. Ferry) | AM
+*630p | 0 San Francisco {+ ♁} | 850
+700p | 4 Oakland Pier {+ ♁} | 815
+709p | 6 Oakland (16 St.) {+ ♁} | 807
+732p | 15 Richmond {+ ♁} | 738
+814p | 35 Martinez {+ ♁} | 653
+927p | 82 arr. Tracy {+ ♁} lve. | 548
+935p | 82 lve. Tracy arr. | 540
+- | 100 Westley | -
+f1011p | 107 Patterson | f504
+f1026p | 120 Newman {♁} | f448
+f1031p | 124 Gustine {♁} | f443
+1057p | 140 arr. Los Banos {♁} lve. | 423
+1057p | 140 lve. Los Banos arr. | 423
+1116p | 153 Dos Palos {♁} | f401
+■1132p | 166 Firebaugh {♁} | f346
+■1144p | 175 Mendota {♁} | f336
+■1206 | 193 Kerman {♁} | f315
+1240 | 208 Fresno {+ ♁} | *255
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 120] Berenda and Daulton
+at: 0.60 0.41 0.96 0.47
+clock: Pacific
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Berenda | .
+. | 11 Daulton | .
+
+[table 121] Fresno, Tulare, Exeter and Porterville
+at: 0.60 0.48 0.96 0.66
+date: 1947-08
+clock: Pacific
+cols: - | -
+kind #1,#2 = Bus
+*PM | ^ LEAVE] [ARRIVE | PM
+y108p | 0 Fresno {+ ♁} | y320p
+- | 15 Selma {+ ♁} | -
+- | 33 Goshen Junc. | -
+y158p | 44 ar. Tulare lv. | y224p
+---
+*1250p | Hanford {+} | 321p
+135p | arr. Tulare {+} lve. | 230p
+230p | 44 lve. Tulare {♁} arr. | 135p
+300p | 51 Visalia {+} | 110p
+326p | 61 ar. Exeter {+} lv. | 1227p
+---
+326p | 61 lv. Exeter {♁} ar. | 1227p
+349p | 68 Lindsay {+ ♁} | 1204p
+401p | 72 Strathmore {♁} | 1201p
+420p | 78 Porterville {+} | *1125
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 125] Stockton, Oakdale, Merced
+at: 0.60 0.67 0.96 0.77
+clock: Pacific
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Stockton | .
+. | 13 Peters | .
+. | 32 Oakdale | .
+. | 42 Waterford | .
+. | 72 Merced | .

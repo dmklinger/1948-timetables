@@ -1,0 +1,204 @@
+format: 2
+page: rail_0898
+printed: 888
+kind: timetable
+company: Southern Pacific
+text: San Joaquin Valley Line-Yosemite Valley Route
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Stops on flag to entrain pay passengers for Los Angeles or beyond; also detrain from beyond Fresno.
+c = Stops on signal to detrain pay passengers from Stockton or beyond.
+f = Flag stop to entrain or detrain passengers
+g = Stops on signal to detrain revenue passengers from Fresno and beyond.
+n = Stops on signal to entrain pay passengers for Glendale or beyond.
+o = Stops on signal to detrain revenue passengers from Tracy or beyond; also entrain for Glendale or beyond.
+p = Stops on signal to detrain pay passengers from Glendale or beyond; also entrain for Fresno or beyond.
+v = Stops on signal to entrain pay passengers for Fresno and beyond.
+x = Bus.
+y = Stops to receive pay passengers for Colton and beyond.
+z = Stops to detrain pay passengers from Fresno and beyond.
+■ = Does not stop at Lathrop station
+♯ = Stops to entrain revenue passengers for Mojave and beyond.
+♮ = Stops on signal to receive revenue passengers for Berkeley or beyond.
+● = Stops on flag to detrain pay passengers from Los Angeles or beyond; also entrain for beyond Fresno.
+▲ = Gateway to Hollywood, Beverly Hills, Santa Monica and Pasadena; taxi service available.
+Ψ = Stops on signal to entrain pay passengers for Stockton or beyond.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 113] San Francisco, Oakland, Modesto, Merced, Fresno, Bakersfield, Los Angeles. Southbound
+at: 0.10 0.19 0.55 0.79
+date: 1948-03
+clock: Pacific, California Daylight Saving Time; Portland Pacific Standard
+reads: down
+cols: | 52 54-52 56 58 15-60
+name 52 = San Joaquin Daylight. Seats should be reserved in advance.
+name 54-52 = Sacramento Daylight. Seats should be reserved in advance.
+name 15-60 = West Coast.
+name 58 = Owl.
+note 58 rows Manteca to Madera = Via Newman and Los Banos, see Table 119.
+| ^ (Market Street Ferry.) | AM . AM PM .
+| 0 San Francisco {+ ♁ rail-auto} lve. | *800 . *1000 *630p .
+| 4 Oakland Pier {+ ♁} | 825 . 1030 700p .
+| 6 Oakland (16th St.) {+ ♁ rail-auto} | 832 . 1038 709p .
+| 9 Berkeley (University Ave.) {+ ♁} | 840 . 1047 720p .
+| 15 Richmond {+ ♁} | 849 . 1057 732p .
+| 29 Crockett (Vallejo) {♁} | 912 . 1126 758p .
+| 35 Martinez (Benicia) {+ ♁} | 925 . 1146 814p .
+| 38 Avon {♁} | - . 1153 - .
+| 41 Port Chicago {+ ♁} | - . 1158 - .
+| 49 Pittsburg {+ ♁} | 940 . 1206p 833p .
+| 54 Antioch {+ ♁} {Diablo Valley} | - . 1224p - .
+| 62 Brentwood {♁} {Diablo Valley} | - . 1240p f857p .
+| 67 Byron {♁} {Diablo Valley} | - . 1252p - .
+| 82 Tracy {+ ♁} arr. | 1016 . 115p 927p .
+---
+| 0 Tracy lve. | x1030 . . x930p .
+| 20 Stockton (S. P. Sta.) arr. | x1110 . . x1010p .
+---
+| 82 Tracy lve. | 1020 . 135p 935p .
+| 93 Lathrop arr. | 1033 . 151p . PM
+---
+| 0 Portland {rail-auto} lve. | . . . . *950p
+| 646 Davis lve. | . . . . 625p
+| 659 Sacramento arr. | . AM . . 645p
+---
+| 0 Sacramento lve. | . *835 . . *745p
+| 36 Lodi lve. | . 930 . . 840p
+| 48 Stockton (S. P. Sta.) lve. | . 1000 . . 912p
+| 48 Stockton (Bus Sta.) lve. | . . . . .
+| 58 Lathrop arr. | . ■- . . ■926p
+---
+| 93 Lathrop {♁} lve. | 1033 ■- 154p . ■926p
+| 97 Manteca {♁} | - - 203p . -
+| 103 Ripon {♁} | - - 218p . -
+| 106 Salida {♁} | - - 225p . -
+| 113 Modesto {+ ♁} | 1109 1109 250p . 1000p
+| 117 Ceres {♁} | - - 257p . -
+| 126 Turlock {+ ♁} | 1126 1126 312p . 1021p
+| 136 Livingston {♁} | - - 329p . -
+| 143 Atwater {♁} | - - f337p . -
+| 151 Merced (Yosemite) {+ ♁} | 1155 1155 401p . 1100p
+| 168 Chowchilla {♁} | - - 443p . -
+| 184 Madera {+ ♁} | 1230p 1230p 515p . 1145p
+| 206 Fresno {+ ♁ rail-auto} arr. | 100p 100p 550p 1240 1223
+| 206 Fresno lve. | 108p 108p 610p 1255 1243
+| 215 Fowler {♁} | - - f627p - -
+| 221 Selma {+ ♁} | - - 639p a115 -
+| 226 Kingsburg {+ ♁} | - - 649p a121 -
+| 239 Goshen Junction {♁} | - - 708p - -
+| 250 Tulare {+ ♁} | 158p 158p 735p 150 151
+| 260 Tipton {♁} | - - 753p - -
+| 267 Pixley {♁} | - - 804p - -
+| 281 Delano {♁} | - - 842p o231 c-
+| 287 McFarland {♁} | - - 853p - -
+| 293 Famoso {+ ♁} | - - f907p - -
+| 301 Lerdo | - - f917p - -
+| 313 Bakersfield {+ ♁ rail-auto} arr. | 301p 301p 940p 310 305
+| 313 Bakersfield lve. | 308p 308p 1005p 320 315
+| 335 Caliente {♁} | - - 1051p - -
+| 349 Woodford {♁} | - - f1134p - -
+| 361 Tehachapi (The Loop) {♁} | 441p 441p 1219 f508 -
+| 365 Monolith | - - 1229 - -
+| 381 Mojave {♁} | 511p 511p 130 544 540
+| 406 Lancaster {♁} | 535p 535p 220 gn c613
+| 414 Palmdale {♁} | - - 237 gn -
+| 451 Saugus {♁} | - - 408 f754 c738
+| 462 San Fernando {+ ♁} | - - 452 yz c802
+| 472 Burbank {♁} | - - f527 z834 -
+| 477 Glendale {▲ ♁ rail-auto} | 733p 733p 537 850 828
+| 483 Los Angeles {+ ♁ rail-auto} | 750p 750p 600 910 845
+| ^ (Union Station) [ARRIVE | PM PM AM AM AM
+
+[table 113] Los Angeles, Bakersfield, Fresno, Merced, Modesto, Oakland, San Francisco. Northbound
+at: 0.55 0.19 0.96 0.79
+date: 1948-03
+clock: Pacific, California Daylight Saving Time; Portland Pacific Standard
+reads: down
+cols: | 51 51-53 57 59-16 55
+name 51 = San Joaquin Daylight. Seats should be reserved in advance.
+name 51-53 = Sacramento Daylight. Seats should be reserved in advance.
+name 59-16 = West Coast.
+name 57 = Owl.
+note 57 rows Madera to Manteca = Via Los Banos and Newman, see Table 119.
+| ^ (Union Station) [LEAVE | AM AM PM PM PM
+| 0 Los Angeles | *825 *825 *550p *730p *830p
+| 6 Glendale {▲} | 843 843 610p 753p 857p
+| 11 Burbank | - - ♯- - f905p
+| 21 San Fernando | - - v635p v816p 933p
+| 32 Saugus | - - 706p v840p 1009p
+| 69 Palmdale | - - p821p - 1134p
+| 77 Lancaster | 1037 1037 f834p v1007p 1204
+| 102 Mojave | 1106 1106 915p 1047p 105
+| 118 Monolith | - - - - 135
+| 122 Tehachapi (The Loop) | 1135 1125 f955p - 200
+| 134 Woodford | - - - - 234
+| 148 Caliente | - - - - f328
+| 170 Bakersfield arr. | 108p 108p 1135p 105 420
+| 170 Bakersfield lve. | 116p 116p 1145p 115 450
+| 182 Lerdo | - - - - f508
+| 190 Famoso | - - - - f519
+| 196 McFarland | - - - - 529
+| 202 Delano | - - f1226 Ψ- 535
+| 216 Pixley | - - - - 617
+| 222 Tipton | - - - - 633
+| 232 Tulare | 224p 224p 107 237 708
+| 244 Goshen Junction | - - - - 737
+| 257 Kingsburg | - - ●152 - 802
+| 262 Selma | - - ●200 - 815
+| 268 Fowler | - - - - 830
+| 277 Fresno arr. | 320p 320p 235 345 900
+| 277 Fresno lve. | 328p 328p 255 400 1030
+| 299 Madera | 353p 353p . 432 1103
+| 315 Chowchilla | - - . - 1126
+| 332 Merced (Yosemite) | 430p 430p . 515 1155
+| 340 Atwater | - - . - 1225p
+| 346 Livingston | - - . - 1231p
+| 357 Turlock | 454p 454p . 541 1247p
+| 365 Ceres | - - . - 109p
+| 370 Modesto | 515p 515p . 614 145p
+| 376 Salida | - - . - 155p
+| 380 Ripon | - - . - 218p
+| 386 Manteca | - - . - 239p
+| 390 Lathrop arr. | ■- ■- . ■638 250p
+| 401 Tracy arr. | 555p . 540 . 315p
+---
+| 0 Tracy lve. | . . . . .
+| 11 Lathrop lve. | . ■- . ■638 .
+| 20 Stockton (Bus Sta.) arr. | . . . . .
+| 20 Stockton (S. P. Sta.) arr. | . 610p . 653 .
+| 33 Lodi arr. | . 628p . 731 .
+| 68 Sacramento arr. | . 730p . 830 .
+---
+| 0 Sacramento lve. | . PM . 1130 .
+| 13 Davis lve. | . . . 1155 .
+| 659 Portland arr. | . . . 740 .
+---
+| 0 Stockton (S. P. Sta.) lve. | x500p . . AM .
+| 9 Lathrop arr. | . . . . .
+| 20 Tracy arr. | x550p . . . .
+---
+| 401 Tracy lve. | 600p . 548 . 345p
+| 416 Byron | - . - . 406p
+| 421 Brentwood | - . g♮ . 417p
+| 429 Antioch | - . - . 430p
+| 434 Pittsburg | 635p . 628 . 442p
+| 442 Port Chicago | - . - . 504p
+| 445 Avon | - . - . 510p
+| 448 Martinez (Benicia) | 655p . 653 . 523p
+| 454 Crockett (Vallejo) | 707p . 710 . 541p
+| 468 Richmond | 728p . 738 . 606p
+| 474 Berkeley (University Ave.) | 739p . 752 . 620p
+| 477 Oakland (16th Street) | 751p . 807 . 635p
+| 479 Oakland Pier arr. | 758p . 815 . 645p
+| 483 San Francisco | 830p . 850 . 720p
+| ^ (Market St. Ferry.) [ARR. | PM . AM . PM
+[note] MISPRINT? Tehachapi is printed 11 35 in column 51 and 11 25 in column 51-53.
+[note] Port Chicago, column 57: a blot or sign stands before the dash; it may be a mark that is explained nowhere.

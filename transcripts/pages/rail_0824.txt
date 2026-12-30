@@ -1,0 +1,209 @@
+format: 2
+page: rail_0824
+printed: 814
+kind: timetable
+company: Chicago and North Western System
+text: 1848 - A Century of Transportation Service - 1948
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+a = stops to discharge revenue passengers
+b = stops to discharge revenue passengers from Chicago
+f = stops on signal to receive or discharge passengers
+j = stops to leave revenue passengers from Milwaukee and beyond
+k = Saturday only
+o = stops holidays only
+s = regular stop Sunday
+t = stops on signal to take revenue passengers for Wyeville or points beyond
+v = stops to discharge revenue passengers from Kenosha and beyond
+x = stops on Sunday to leave revenue passengers from Milwaukee and beyond
+z = passengers carried locally from Chicago to Evanston on Sunday and holidays only
+♯ = Stops to leave revenue passengers from Eau Claire and beyond.
+⊙ = Stops to discharge revenue passengers from Antigo and beyond.
+■ = Stops to receive passengers.
+● = Daily, except Saturday and Sunday.
+▲ = Stops week-days to discharge revenue passengers from beyond Milwaukee.
+△ = Will also run New Year's Day, Memorial, Independence, Labor, Thanksgiving and Christmas Days.
+Ψ = Will not run New Year's Day, Memorial, Independence, Labor, Thanksgiving or Christmas Days.
+: = Stops to receive revenue passengers for Eau Claire and beyond.
+V (printed as a check mark) = Stops to discharge revenue passengers from Kenosha and beyond.
+⊡ = Stops on signal for revenue passengers for beyond Milwaukee.
+♮ = Stops Saturday only to discharge revenue passengers from Chicago.
+□ = Stops to discharge revenue passengers from beyond Green Bay.
++ = Coupon stations.
+{rail-auto} = Rail-Auto Service available at this point.
+♁ = ? not explained
+
+[table 90] Chicago, Waukegan, Kenosha, Racine and Milwaukee
+at: 0.13 0.15 0.97 0.375
+date: 1948-02-01
+clock: Central
+reads: down
+cols: | 217-417 311 149 167 119 239 151 153 345 115 803 403 361 811 155 845 401 365 209 107 377
+name 149 = Streamliner, Commuter "400." (printed sideways)
+name 167 = Streamliner, Shoreliner "400."
+name 239 = Streamliner, Valley "400."
+name 151 = Streamliner, City of Milwaukee "400."
+name 153 = Streamliner, Shoreland "400."
+name 115 = The Flambeau.
+note 115 = For days of operation, see Table 93.
+name 403 = The Mountaineer.
+note 403 = First trip June 29. Last trip September 3.
+name 155 = Streamliner, Capitol "400."
+name 401 = Streamliner, Twin Cities "400."
+name 209 = Streamliner, Peninsula "400."
+| ^ (Central time.) | . AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM ΨPM PM
+| 0 Chicago {+ ♁ rail-auto} lve | *100 †645 †730 §800 †800 §930 †945 †1115 †1105 1205p k1220p *1230p ●120p k125p †130p §210p *245p †305p *410p †415p ●445p
+| 2.9 Clybourn {+} | - 652 - - 806 - - - - - - - - 132p - - - - - - 452p
+| 6.2 Ravenswood-Wilson Ave. {+} | - 659 - - 811 - - - 1116 - - - 132p 137p - 221p - - - - -
+| 9.4 Rogers Park | - 705 - - 817 - - - 1121 - - - - 145p - 227p - - - - -
+| 12.0 Evanston {+} | - 711 ■745 817 822 944 ■957 ■1127 1134 ■1220p - ■1246p 146p 157p ■143p 233p ■257p 322p ■423p 432p -
+| 14.3 Wilmette {+} | - 718 - - - - - - 1140 - - - 152p 203p - 239p - 328p - - -
+| 15.2 Kenilworth {+} | - 720 - - - - - - 1141 - - - 155p 206p - 241p - 330p - - -
+| 16.8 Winnetka {+} | - 725 - - 829 - - - 1147 - - - 202p 213p - 244p - 335p - 439p 510p
+| 19.2 Glencoe {+} | - 731 - - - - - - 1154 - 1247p - 208p 219p - 248p - 341p - 445p 516p
+| 23.2 Highland Park {+} | - 741 - - 839 - - - 1201p - 1254p - 218p 229p - 254p - 350p - 451p 526p
+| 25.7 Fort Sheridan {+} | - - - - - - - - 1210p - a1259p - 224p 235p - a258p - f355p - - a532p
+| 28.3 Lake Forest {+} | - 750 - - 847 - - - 1214p - 104p - 230p 241p - 302p - 401p - 458p 537p
+| 30.2 Lake Bluff {+} | - 801 - - - - - - 1221p - 108p - 235p 246p - 314p - 405p - - 541p
+| 32.2 Great Lakes | - 804 - - - - - - - - - - - - - - - - - - -
+| 33.2 North Chicago {+} | - 807 - - 854 - - - 1228p - a113p - 243p 254p - a321p - - - 504p -
+| 35.9 Waukegan {+ rail-auto} | 146 818 806 841 905 1006 - 1150 1235p - 118p - 252p 304p - 328p - 419p - 514p 550p
+| 42.1 Zion {+} | - 826 - - b912 - - - f1244p - 127p - 303p 322p - - - 427p - 523p 600p
+| 43.1 Camp Logan | - - - - - - - - - - - - b306p b326p - - - - - - b602p
+| 44.4 Winthrop Harbor | - - - - - - - - - - b132p - 310p 330p - - - b430p - a526p 605p
+| 51.9 Kenosha {+} | 210 840 820 858 929 1020 1030 1205p 1256p 1256p 140p - 320p 340p 213p 348p - 439p 455p 543p 615p
+| 61.9 Racine {+} | 231 AM 832 910 953 1032 1042 1217p PM 109p PM 133p PM PM 223p PM t336p PM 507p 605p PM
+| 74.7 South Milwaukee {+} | - . - - 1006 - - - . - . - . . - . - . - 624p .
+| 78.2 Cudahy | - . - - b1011 - - - . - . - . . - . - . - 630p .
+| 85.0 Milwaukee {+ rail-auto} | 305 . 855 935 1025 1055 1105 1240p . 135p . 155p . . 245p . 400p . 530p 645p .
+| ^ [ARRIVE | AM . AM AM AM AM AM PM . PM . PM . . PM . PM . PM PM .
+
+[table 90 evening] Chicago to Milwaukee (continued)
+at: 0.13 0.375 0.60 0.605
+clock: Central
+reads: down
+cols: | 381 223 395 211 833 161 121 163 405 487
+name 163 = Streamliner, City of Milwaukee "400." (printed sideways)
+| ^ (Central time.) | PM △ PM PM PM PM PM PM PM PM
+| Chicago lve | ●510p §515p †535p *600p k602p *630p *925p ‡1000p *1100p *1150p
+| Clybourn | - o522p - - 609p - - - - 1156p
+| Ravenswood-Wilson Ave. | - 525p - - - - - - - 1202
+| Rogers Park | - 529p - - - - - - - 1209
+| Evanston | - 535p - z620p 621p z647p 945p 1012p ■1118p 1218
+| Wilmette | - 540p - - 626p - - - - 1225
+| Kenilworth | - a542p - - 628p - - - - a1227
+| Winnetka | - 546p 559p ⊡- 633p ⊡- - 1019p ■1127p 1233
+| Glencoe | - 552p 607p - 639p - - - - 1239
+| Highland Park | 540p 559p 617p - 647p 700p 1000p 1028p :1136p 1248
+| Fort Sheridan | - 604p - - - - - - - -
+| Lake Forest | 549p 607p 629p - 656p 709p 1010p 1035p :1142p 1258
+| Lake Bluff | 553p a610p 632p - 700p - - - - a102
+| Great Lakes | - - - - - - - - - -
+| North Chicago | 559p 615p - - 705p - - - - b106
+| Waukegan | 605p 621p 641p - 710p 720p 1022p 1045p 1150p 115
+| Zion | 614p 628p 648p - 717p - ♮1028p b1051p - AM
+| Camp Logan | - - - - a720p - - - - .
+| Winthrop Harbor | a618p - a652p - - - ♮1032p b1053p - .
+| Kenosha | 630p 639p 701p 710p 730p 740p 1042p 1100p 1207 .
+| Racine | PM 653p PM 726p PM 755p 1057p 1112p 1222 .
+| South Milwaukee | . 706p . - . b811p - - - .
+| Cudahy | . - . - . - - - - .
+| Milwaukee | . 720p . 800p . 830p 1130p 1135p 1250 .
+| ^ [ARRIVE | . PM . PM . PM PM PM AM .
+
+[table 90 morning south] Milwaukee to Chicago
+at: 0.60 0.375 0.97 0.605
+date: 1947-12
+clock: Central
+reads: down
+cols: | 162 212 330 802 406 358 152
+name 152 = Streamliner, Commuter "400." (printed sideways)
+| ^ [LEAVE | AM AM . . AM . AM
+| Milwaukee | *435 *450 . . *600 . †745
+| Cudahy | - - . . - . -
+| South Milwaukee | - - . . - . -
+| Racine | 506 525 AM AM 632 AM 805
+| Kenosha | 521 540 ●612 k612 647 †712 816
+| Winthrop Harbor | - - 620 620 - 721 -
+| Camp Logan | - - f623 f623 - - -
+| Zion | - - 626 626 - 725 -
+| Waukegan | 543 j601 638 638 s705 738 828
+| North Chicago | x- - - - - 745 -
+| Great Lakes | - - - - - - -
+| Lake Bluff | x- - 648 648 - 753 -
+| Lake Forest | j- j- 652 652 ♯719 800 -
+| Fort Sheridan | x- - 656 656 - - -
+| Highland Park | js j- 702 702 - 810 -
+| Glencoe | x- - 710 710 - - -
+| Winnetka | x▲ ⊙- 716 716 - - -
+| Kenilworth | x- - 721 721 - - -
+| Wilmette | x- - 724 724 - - -
+| Evanston | j- V652 730 730 a755 - -
+| Rogers Park | - - - 739 - - -
+| Ravenswood-Wilson Ave. | s631 - - 745 - - -
+| Clybourn | - - 746 751 - - -
+| Chicago arr | 645 715 754 759 815 840 905
+| ^ (Central time.) | AM AM AM AM AM AM AM
+
+[table 90 south] Milwaukee to Chicago (continued)
+at: 0.13 0.605 0.97 0.825
+clock: Central
+reads: down
+cols: | 382 812 156 386 206 158 214 240 404 446 160 852 454 458 168 216 468 400 110 220 120 218
+name 156 = Streamliner, City of Milwaukee "400." (printed sideways)
+name 158 = Streamliner, City of Milwaukee "400."
+name 214 = Streamliner, Peninsula "400."
+name 240 = Streamliner, Peninsular "400."
+name 404 = The Mountaineer.
+note 404 = First trip July 5. Last trip September 4.
+name 168 = Streamliner, Shoreliner "400."
+name 216 = Streamliner, Valley "400."
+name 400 = Streamliner, Twin Cities "400."
+name 110 = The Flambeau.
+note 110 = For days of operation, see Table 93.
+name 220 = Streamliner, Valley "400."
+| ^ [LEAVE | . . AM . AM AM PM PM PM . PM . . . PM PM . PM PM PM PM PM
+| Milwaukee | . . †910 . *1020 †1130 †115p §125p *130p . †340p . . . §635p †640p . *745p 800p §810p †825p §845p
+| Cudahy | . . - . - - - - - . 349p . . . - - . - - - - -
+| South Milwaukee | . . - . - - - - - . 354p . . . - - . - - - - -
+| Racine | AM AM 930 AM 1045 1150 135p 145p 155p PM 409p PM PM PM 658p 700p . - 821p 830p 853p 912p
+| Kenosha | ●848 k925 941 †1000 1058 1202p 147p 157p - †350p 424p §425p †505p †510p 709p 712p . - □832p 842p 907p 924p
+| Winthrop Harbor | 857 934 - - - - - - - - - - - 520p - - . - - - - -
+| Camp Logan | - - - - - - - - - - - - - - - - . - - - - -
+| Zion | 901 938 - 1011 - - - - - 403p - - - 530p - - PM - - - - -
+| Waukegan | 910 955 953 1020 1114 - - 211p - 412p 440p 445p 525p 540p 725p 726p *735p - - 855p 928p 945p
+| North Chicago | 915 1000 - 1025 - - - - - 417p - 450p 530p PM - - 740p - - - - -
+| Great Lakes | - - - - x- - - - - 418p - - - . - - - - - - - -
+| Lake Bluff | 920 1004 - - - - - - - 422p - - 537p . - - 745p - - - - 954p
+| Lake Forest | 923 1007 - 1032 - - - - - 426p - 500p 541p . - - 748p - - - 940p 958p
+| Fort Sheridan | - - - - x- - - - - 430p - f504p f545p . - - - - - - - 1001p
+| Highland Park | 932 1016 - 1038 - - - - - 435p - 509p 550p . - - 756p - - - 949p 1005p
+| Glencoe | 940 1024 - 1044 - - - - - 441p - 515p 557p . - - 802p - - - j956p 1010p
+| Winnetka | 946 1030 - 1049 - - - - - 447p - 519p 604p . - - 808p - - - 1001p 1015p
+| Kenilworth | 951 1034 - 1053 - - - - - 450p - 521p 607p . - - 812p - - - - -
+| Wilmette | 953 1036 - 1056 - - - - - 452p v- 523p 610p . - - 814p - - - - 1019p
+| Evanston | 959 1042 1015 1101 1140 1235p 220p 235p a245p 457p 515p 527p 615p . 750p 750p 819p a845p 914p 915p 1010p 1025p
+| Rogers Park | 1005 1048 - - - - - - - 504p - 532p 622p . - - 826p - - - - -
+| Ravenswood-Wilson Ave. | 1012 1055 - - - - - - - 515p - 537p 631p . - - 833p - - - j1019p 1035p
+| Clybourn | - - - - - - - - - 523p - - 639p . - - - - - - - -
+| Chicago arr | 1025 1110 1030 1120 1159 1250p 235p 250p 305p 531p 535p 550p 646p . 810p 805p 845p 900p 935p 930p 1035p 1050p
+| ^ (Central time.) | AM AM AM AM AM PM PM PM PM PM PM PM PM . PM PM PM PM PM PM PM PM
+[note] Additional Trains - Leave Chicago for Waukegan †5 30, †8 01, §8 14, †9 47 a.m., ‡12 20, k12 30, k1 35, k1 43, ●3 20, †4 12, ●4 51, k5 14, ●5 48, ●6 02, *7 59, †8 55, §9 00, †10 50 p.m. Leave Waukegan for Chicago †5 20, †6 17, §6 50, †6 59, ●7 15, k7 20, ●7 23, †8 00, †8 37, §9 00, †11 35 a.m., §12 20, †1 10, †2 07, §3 15, †6 30 p.m.
+
+[table said] Additional trains Chicago-Waukegan
+from: note
+reads: down
+cols: | - - - - - - - - - - - - - - - - - -
+| lv Chicago | †530 †801 §814 †947 ‡1220p k1230p k135p k143p ●320p †412p ●451p k514p ●548p ●602p *759p †855p §900p †1050p
+| ar Waukegan | . . . . . . . . . . . . . . . . . .
+
+[table said] Additional trains Waukegan-Chicago
+from: note
+reads: down
+cols: | - - - - - - - - - - - - - - - -
+| lv Waukegan | †520 †617 §650 †659 ●715 k720 ●723 †800 †837 §900 †1135 §1220p †110p †207p §315p †630p
+| ar Chicago | . . . . . . . . . . . . . . . .
