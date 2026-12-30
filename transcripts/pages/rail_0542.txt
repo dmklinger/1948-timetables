@@ -1,0 +1,227 @@
+format: 2
+page: rail_0542
+printed: 532
+kind: timetable, equipment
+company: Louisville & Nashville Railroad
+text: New York and New Orleans Via Washington and Atlanta
+
+[signs]
+* = Daily
+a = stops to take or leave pay passengers to or from Washington, D.C., or beyond, via Atlanta—for No. 38 advance arrangements must be made for train to stop
+b = sleeper open 10 00 p.m.
+c = on Sunday nights arrive Baltimore 7 42 p.m., Philadelphia (30th Street) 9 29 p.m., North Philadelphia 9 39 p.m., Newark 10 55 p.m., New York 11 10 p.m.
+d = stops to leave or take pay passengers from or for Montgomery, Pensacola or New Orleans
+e = sleepers occupied until 7 30 a.m.
+f = stops on signal
+g = sleepers occupied until 8 00 a.m.
+h = sleepers open 9 00 p.m.
+m = stops to leave pay passengers from scheduled stops of this train on West Point route and from Atlanta and beyond; also on Sunday at Pass Christian to take pay passengers for New Orleans
+q = stops to leave passengers from Montgomery, Pensacola or beyond
+t = coach passengers may leave New Orleans 11 20 a.m., arrive Montgomery 6 04 p.m.
+v = stops to take pay passengers for scheduled stops of this train on West Point route and for Atlanta and beyond.
+▲ = In No. 98 leaving Flomaton 2 47 a.m., arriving Montgomery 5 35 a.m.
+△ = Open on arrival from Birmingham 10 45 p.m. and carried in No. 33 south of Montgomery.
+⊡ = Coast to Coast, via Washington-Sunset Route.
+♮ = Stops Sunday only to let off revenue passengers from New Orleans.
+● = Coach passengers leave Washington 2 15 a.m., arrive New York 7 00 a.m.
+√ = Note √: No coaches New York to Atlanta.
+Mo = Monday (example day, in the Ex'ple columns)
+Tu = Tuesday (example day)
+We = Wednesday (example day)
+Th = Thursday (example day)
+
+[note] C.T.—Central time. E.T.—Eastern time. M.T.—Mountain time. P.T.—Pacific time.
+[note] AIR-CONDITIONED CARS ARE GENERALLY ASSIGNED PRINCIPAL THROUGH MAIN LINE TRAINS.
+
+[table South] SOUTHBOUND—Daily. Local schedules Montgomery to New Orleans on Table 8.
+at: 0.08 0.13 0.54 0.53
+clock: Eastern New York to Atlanta; Central Montgomery to New Orleans
+cols: | 35-37 37 33-99 33
+reads: down
+name 37 = The Crescent. See Note √
+name 33-99,33 = Piedmont Limited
+note 33-99 = Pullman
+note 33 = Coach
+== (Pennsylvania Railroad.)
+| ^ | AM PM PM PM
+| 0 Lve. New York (E.T.) | 930 √150p 950p 950p
+| 10 Lve. Newark | 945 205p 1005p 1005p
+| 86 Lve. North Philadelphia | 1100 325p 1128p 1128p
+| 86 Lve. Philadelphia (30th St.) | 1110 338p 1137p 1137p
+| 187 Lve. Baltimore | 1243p 519p 135 135
+| 227 Arr. Washington | 125p 600p 220 220
+== (Southern Railway.)
+| 227 Lve. Washington | 140p √625p b250 250
+| 339 Lve. Charlottesville | 430p 854p 530 530
+| 399 Lve. Lynchburg | 620p 1025p 725 725
+| 462 Lve. Danville | 805p 1143p 855 855
+| 511 Lve. Greensboro | 930p 1250 1010 1010
+| 560 Lve. Salisbury | 1050p 155 1125 1125
+| 604 Lve. Charlotte | 1159p 250 1225p 1225p
+---
+| 0 Lve. Asheville | 340p . 1120 1120
+| 69 Arr. Spartanburg | 635p . 155p 155p
+---
+| 679 Lve. Spartanburg | 205 425 202p 202p
+| 711 Lve. Greenville | 310 520 300p 300p
+| 864 Arr. Atlanta (E.T.) | 700 √830 645p 645p
+== (West Point Route.)
+| 864 Lve. Atlanta (E.T.) | 855 855 715p 715p
+| 1039 Arr. Montgomery (C.T.) | 1205p 1205p 1045p 1045p
+== (Louisville & Nashville R.R.)
+| 1039 Lve. Montgomery | 1225p 1225p 1115p 1130p
+| 1157 Arr. Flomaton | 245p 245p 150 230
+---
+| 0 Lve. Flomaton | 405p 405p 450 450
+| 44 Arr. Pensacola | 510p 510p 610 g610
+---
+| 1217 Arr. Mobile | 435p 435p 345 g505
+| 1257 Arr. Pascagoula | 534p 534p d444 f609
+| 1277 Arr. Biloxi | 604p 604p q516 650
+| 1283 Arr. Edgewater Park | a613p a613p q525 m703
+| 1290 Arr. Gulfport | 621p 621p q534 711
+| 1299 Arr. Pass Christian | - - - m725
+| 1305 Arr. Bay St. Louis | 650p 650p 600 738
+| 1357 Arr. New Orleans (C.T.) | 855p 855p 745 915
+| ^ | PM PM AM AM
+
+[table North] NORTHBOUND—Daily. Local schedules New Orleans to Montgomery on Table 8.
+at: 0.54 0.13 0.95 0.53
+clock: Central New Orleans to Montgomery; Eastern Atlanta to New York
+cols: | 4 34 38 38@2
+reads: down
+name 4 = The Azalean
+name 34 = Piedmont Limited
+name 38,38@2 = The Crescent
+note 38 = Pullman
+note 38@2 = Coach
+== (Louisville & Nashville R.R.)
+| ^ | AM PM PM PM
+| 0 Lve. New Orleans (C.T.) | t845 500p b1045p 1045p
+| 52 Lve. Bay St. Louis | 1025 630p 1218 1218
+| 57 Lve. Pass Christian | 1040 v702p - -
+| 67 Lve. Gulfport | 1055 f716p 1245 1245
+| 73 Lve. Edgewater Park | d1105 - a1254 a1254
+| 79 Lve. Biloxi | 1120 v♮736p 105 105
+| 100 Lve. Pascagoula | 1156 f812p 138 138
+| 140 Lve. Mobile | 110p 930p h245 245
+---
+| 0 Lve. Pensacola | 130p 925p 925p 925p
+| 44 Arr. Flomaton | 240p 1050p 1050p 1050p
+---
+| 199 Lve. Flomaton | 310p 1130p 440 440
+| 318 Arr. Montgomery | 600p 230 715 715
+== (West Point Route.)
+| 318 Lve. Montgomery (C.T.) | 630p 255 740 740
+| 493 Arr. Atlanta (E.T.) | 1240 830 115p 115p
+== (Southern Railway.)
+| 493 Lve. Atlanta (E.T.) | 110 900 145p 155p
+| 646 Arr. Greenville | 525 1245p 455p 545p
+| 678 Arr. Spartanburg | 622 150p 544p 640p
+---
+| 0 Lve. Spartanburg | 910 215p . .
+| 69 Arr. Asheville | 1220p 510p . .
+---
+| 753 Arr. Charlotte | 830 340p 725p 825p
+| 797 Arr. Salisbury | 945 455p 830p 945p
+| 846 Arr. Greensboro | 1110 615p 940p 1110p
+| 895 Arr. Danville | 1220p 725p 1049p 1230
+| 958 Arr. Lynchburg | 157p 900p 1215 210
+| 1017 Arr. Charlottesville | 349p 1047p f155 358
+| 1130 Arr. Washington | 645p e130 e430 645
+== (Pennsylvania Railroad.)
+| 1130 Lve. Washington | 700p ●210 455 700
+| 1170 Arr. Baltimore | c743p ●255 536 743
+| 1271 Arr. Philadelphia (30th St.) | c938p ●436 725 915
+| 1271 Arr. North Philadelphia | c955p ●450 739 925
+| 1347 Arr. Newark | c1119p ●606 859 1042
+| 1357 Arr. New York (E.T.) | c1135p ●625 915 1100
+| ^ | PM AM AM AM
+
+[table Westbound] CONNECTING SERVICE BEYOND NEW ORLEANS. WESTBOUND.
+at: 0.08 0.53 0.54 0.59
+clock: Central to San Antonio; Mountain El Paso; Pacific Los Angeles and San Francisco
+company: Southern Pacific
+cols: | - - - Ex - Ex@2
+reads: down
+days: | - - Dly - Dly -
+kind Ex = example day
+kind Ex@2 = example day
+| ^ | AM PM . . . .
+| Lve. New Orleans (C.T.) (So. Pac.) | *935 *800p 1100p Mo 1130 Mo
+| Arr. Houston (C.T.) (So. Pac.) {ditto} | 750p 650 910 Tu 755p Mo
+| Arr. San Antonio (C.T.) (So. Pac.) {ditto} | 615 AM 315p Tu 1245 Tu
+| Arr. El Paso (M.T.) (So. Pac.) {ditto} | AM . 815 We 210p Tu
+| Arr. Los Angeles (P.T.) (So. Pac.) {ditto} | . . 700 Th 925 We
+| Arr. San Francisco (P.T.) (So. Pac.) {ditto} | . . 500p Th 855p We
+[note] Each time in the two "Daily. Ex'ple" columns of the connecting tables has AM or PM printed beside it, agreeing with its bold or light type.
+
+[table Eastbound] CONNECTING SERVICE BEYOND NEW ORLEANS. EASTBOUND.
+at: 0.54 0.53 0.95 0.59
+clock: Pacific San Francisco and Los Angeles; Mountain El Paso; Central from San Antonio
+company: Southern Pacific
+cols: | - Ex - Ex@2 -@3 -@4
+reads: down
+days: | Dly - Dly - - -
+kind Ex = example day
+kind Ex@2 = example day
+| Lve. San Francisco (P.T.) (So. Pac.) | 715 Mo 800p Mo . .
+| Lve. Los Angeles (P.T.) (So. Pac.) {ditto} | 830p Mo 1245p Tu . .
+| Lve. El Paso (M.T.) (So. Pac.) {ditto} | 805p Tu 1045 We PM .
+| Lve. San Antonio (C.T.) (So. Pac.) {ditto} | 255p We 210 Th *1125p PM
+| Lve. Houston (C.T.) (So. Pac.) {ditto} | 940p We 745 Th 840 *800p
+| Arr. New Orleans (C.T.) (So. Pac.) {ditto} | 730 Th 415p Th 730p 645
+
+[equipment] Nos. 33 and 33-99—Piedmont Limited.
+Sleepers | ⊡ [WS-1] New York-New Orleans | 10-Sec., 2-Cpts., 1-D.R.
+Sleepers | ⊡ [WS-1] New Orleans-Los Angeles | 10-Sec., 2-Compts., 1-D.R.
+Sleepers | [SR-64] New York-New Orleans | Drawing-room
+Sleepers | [SR-63] New York-New Orleans | Drawing-room
+Sleepers | [S-56] Washington-New Orleans | 10-Sections (Lounge) (b)
+Sleepers | [S-35] Atlanta-New Orleans | Drawing-room
+[note] (Above sleepers in No. 99 south of Montgomery; when West Point No. 33 does not arrive Montgomery by 11 45 p.m., these sleepers will be carried in No. 33 south of Montgomery.)
+[equipment] Nos. 33 and 33-99—Piedmont Limited (continued).
+Sleepers | [67] Birmingham-Pensacola △ | Drawing-room
+Sleepers | [71] Birmingham-Mobile △ | Drawing-room
+Sleepers | [42] Montgomery-Mobile (in No. 33) | Drawing-room
+Diners | Monroe (7 05 a.m.)-Atlanta-Montgomery. Mobile-New Orleans (No. 99).
+Coaches | New York-Washington. Washington-New Orleans (No. 33).
+[equipment] No. 35-37.
+Sleepers | [S-77] Washington-New Orleans | Drawing-room
+Diners | New York-Washington. Washington-Spartanburg. Atlanta-Montgomery-New Orleans.
+Coaches | New York-Washington. Washington-Atlanta (So. Ry. 35). Atlanta-New Orleans.
+[equipment] No. 37—The Crescent.
+Club Car | Washington-Atlanta | Radio
+Sleepers | [SR-96] New York-New Orleans | 8-Secs., 5 Dble B.R.
+Sleepers | [SR-95] New York-New Orleans | 3-Compts., 2-D.R. (Obs.)
+Sleepers | [SR-97] New York-New Orleans | 10-Sections, 2-Compts., 1-D.R.
+Sleepers | [SR-99] New York-New Orleans | 6-Compts., 3-D.R.
+Sleepers | [S-101] Washington-New Orleans | 10-Secs., 1-D.R., 2 Dble. Bdrms
+Diners | New York-Atlanta-Montgomery. Montgomery-New Orleans.
+Coaches | Atlanta-New Orleans. (See Note √.)
+[equipment] No. 4—The Azalean.
+Sleepers | [L-24] New Orleans-Washington | Drawing-room
+Lounge | [L-19] New Orleans-Montgomery | 10-Sections
+Parlor Car | Washington-New York | Buffet Lounge
+Diners | New Orleans-Montgomery-Atlanta. Greenville-Wash.
+Coaches | New Orleans-Montgomery. Montgomery-Atlanta. Atlanta-Washington. Washington-New York.
+[equipment] No. 34—Piedmont Limited.
+Sleepers | [L-26] New Orleans-New York | 10-Sec., 2-Cpts., 1-D.R.
+Sleepers | [L-86] New Orleans-New York | Drawing-room
+Sleepers | [L-13] New Orleans-New York | Drawing-room
+Sleepers | [L-29] New Orleans-Washington | 10-Sections (Lounge) (e)
+Sleepers | [L-54] New Orleans-Atlanta | Drawing-room
+Diners | New Orleans-Mobile. Atlanta-Monroe (9 25 p.m.).
+Coaches | New Orleans-Washington. Washington-New York.
+[equipment] No. 38—The Crescent.
+Club Car | Atlanta-Washington | Radio
+Sleepers | [L-30] New Orleans-New York | 8-Sec., 5 Dble. Bedrooms
+Sleepers | [L-18] New Orleans-New York | 3-Compts., 2-D.R. (Obs.)
+Sleepers | ⊡ [WS-2] Los Angeles-New Orleans | 10-Sec., 2-Compts., 1-D.R.
+Sleepers | ⊡ [WS-2] New Orleans-New York | 10-Sec., 2-Compts., 1-D.R.
+Sleepers | [L-16] New Orleans-New York | 6-Compts., 3-D.R.
+Sleepers | [L-17] New Orleans-Washington | 10-Sec., 1 D.R., 2 D.B.R. (e)
+Sleepers | [43] Mobile-Montgomery (In No. 98 leaving Mobile 1 00 a.m., arriving Montgomery 5 35 a.m.) | Drawing-room
+Sleepers | [68] ▲ Pensacola-Birmingham | Drawing-room
+Diners | Montgomery-Atlanta-New York.
+Coaches | New Orleans-Atlanta. Atlanta-Washington (So. Ry. No. 30). Washington-New York.

@@ -1,0 +1,190 @@
+format: 2
+page: rail_0519
+printed: 509
+kind: timetable, equipment
+company: Southern Railway System
+text: Serves the South
+
+[signs]
+* = Daily
+a = Via Barber.
+b = Also connects with N. Y. C. System Streamlined Reserved-Seat Coach Train, "The James Whitcomb Riley" leaves Cincinnati 8 30 a.m. (E.T.), arrives Indianapolis 9 15 a.m. (C.T.), Chicago 12 55 p.m. (C.T.).
+c = "Florida Special." All-Pullman train Nos. 87-88 with coach passengers using F. E. C. Ry. Nos. 5 and 6 south of Jacksonville.
+d = "Silver Meteor," Reserved-Seat Coaches.
+e = Until April 15, inclusive, also connects with F. E. C. Ry. Train 35 leaving Jacksonville 10 30 p.m., arriving West Palm Beach 5 22 a.m., Miami 7 50 a.m.
+h = "Orange Blossom Special." All Pullman-Train.
+
+[note] (C. T.) Central time. (E. T.) Eastern time.
+
+[table PDL] Ponce de Leon, Trains Nos. 1 and 2. Royal Palm, Trains Nos. 3 and 4.
+at: 0.11 0.14 0.62 0.43
+clock: Central (C.T.) and Eastern (E.T.) as marked beside the stations
+cols: 15 3 1 | 2 4 16
+name 1,2 = Ponce de Leon
+name 3,4 = Royal Palm
+*1145p *1145p *100p | lv Chicago (C.T.) (N. Y. C. Sys.) ar | b240p 735 735
+420 420 520p | lv Indianapolis ar {ditto} | b1010 145 145
+750 750 905p | ar Cincinnati (E. T.) lv {ditto} | b900 1155p 1155p
+---
+*1250 *1250 *250p | lv Cleveland (E.T.) (N.Y.C.Sys.) ar | 330p 655 655
+400 400 550p | lv Columbus ar {ditto} | 1205p 315 315
+705 705 855p | ar Cincinnati lv {ditto} | 915 1150p 1150p
+---
+*1120p *1120p *1100 | lv Detroit (E.T.) (N. Y. C. Sys.) ar | 405p 700 700
+108 108 1233p | lv Toledo ar {ditto} | 220p 500 500
+650 650 545p | ar Cincinnati lv {ditto} | 900 1130p 1130p
+---
+*800 *910 *915p | lv Cincinnati (E.T.) (So. Ry.) ar | 755 955p 635p
+*700 *810 *815p | lv Cincinnati (C.T.) ar {ditto} | 655 855p 535p
+935 1000 1010p | lv Lexington ar {ditto} | 457 655p 310p
+---
+. . *750 | lv St. Louis (So. Ry.) ar | 610p . .
+. . *645p | lv Louisville ar {ditto} | 725 . .
+---
+1050 1045 1110p | lv Danville (So. Ry.) ar | 405 555p 210p
+540p 420p 520 | ar Chattanooga (C. T) lv {ditto} | 1015p 1201p *705
+. 935p 1040 | ar Atlanta (E. T.) lv {ditto} | 655p 840 .
+. 955p 1100 | lv Atlanta ar {ditto} | 635p 800 .
+. 1205 110p | ar Macon lv {ditto} | 425p 550 .
+---
+. 710 . | ar Brunswick (So. Ry.) lv | 945 935p .
+---
+. 730 755p | ar Jacksonville (E.T.) (So. Ry.) lv | *900 *1000p .
+---
+. c*820 e*1100p | lv Jacksonville (F. E. C. Ry.) ar | 635 835p .
+. 201p 547 | ar West Palm Beach lv {ditto} | 1152p 249p .
+. 340p 800 | ar Miami lv {ditto} | *1000p c*115p .
+---
+. d*955 *1000p | lv Jacksonville (Seaboard) ar | 715 725p .
+. 345p 540 | ar West Palm Beach lv {ditto} | 1100p 1115 .
+. 525p 800 | ar Miami lv {ditto} | *900p *900 .
+---
+. *840 *1030p | lv Jacksonville (Seaboard) ar | 630 725p .
+. 140p 510 | ar Tampa lv {ditto} | 1125p *200p .
+. d405p 800 | ar St. Petersburg lv {ditto} | *845p d915 .
+
+[table CAR] Carolina Special, Trains Nos. 27-28-22 and 21-27-28. Skyland Special, Trains Nos. 10-23 and 24-9.
+at: 0.11 0.44 0.62 0.96
+clock: Central (C. T.) and Eastern (E. T.) as marked beside the stations
+cols: 3 12-16-30-112-10-23 27-28-22 | 21-27-28 24-9-111-31-15-11 4
+name 27-28-22,21-27-28 = Carolina Special
+name 12-16-30-112-10-23,24-9-111-31-15-11 = Skyland Special
+*1145p . *100p | lv Chicago (C.T.) (N. Y. C. Sys.) ar | b240p . 735
+420 . 520p | lv Indianapolis ar {ditto} | b1010 . 145
+750 . 905p | ar Cincinnati (E. T.) lv {ditto} | b900 . 1155p
+---
+*1250 . *250p | lv Cleveland (E.T.) (N.Y.C.Sys.) ar | 330p . 655
+400 . 550p | lv Columbus ar {ditto} | 1205 . 315
+705 . 855p | ar Cincinnati lv {ditto} | 915 . 1150p
+---
+*1120p . *1100 | lv Detroit (E.T.) (N. Y. C. Sys.) ar | 405p . 700
+108 . 1233p | lv Toledo ar {ditto} | 220p . 500
+650 . 545p | ar Cincinnati lv {ditto} | 900 . 1130p
+---
+*910 . *950p | lv Cincinnati (E.T.) (So. Ry.) ar | 700 . 955p
+*810 . *850p | lv Cincinnati (C.T.) ar {ditto} | 600 . 855p
+1000 . 1045p | lv Lexington ar {ditto} | 403 . 655p
+---
+. . *750 | lv St. Louis (So. Ry.) ar | 610p . .
+. . *645p | lv Louisville ar {ditto} | 725 . .
+---
+215p . 345 | ar Oakdale (So. Ry.) lv | 1105p . *200p
+. . 350 | lv Oakdale ar {ditto} | 1050p . .
+---
+. . *845p | lv Nashville (C.T.) (T. C. Ry.) ar | 600 . .
+---
+. . 650 | ar Knoxville (E. T.) (So. Ry.) lv | 940p . .
+---
+. *900 715 | lv Knoxville (So. Ry.) ar | 910p 655p .
+. 1013 813 | ar Morristown lv {ditto} | 810p 545p .
+. 1206p 950 | ar Hot Springs lv {ditto} | 638p 404p .
+. 125p 1100 | ar Asheville lv {ditto} | 530p *250p .
+---
+. 345p 1125 | lv Asheville (So. Ry.) ar | 500p 830 .
+. 420p 1200p | ar Black Mountain lv {ditto} | 420p 745 .
+---
+. 755p 410p | ar Salisbury (So. Ry.) lv | 1205p 330 .
+---
+. . 510p | ar Charlotte (So. Ry.) lv | 1100 . .
+---
+. . a510p | ar Winston-Salem (So. Ry.) lv | a1110 . .
+. 1110p 615p | ar Greensboro lv {ditto} | 1015 135 .
+. 1201 700p | lv Greensboro ar {ditto} | 955 125 .
+. 154 850p | ar Durham lv {ditto} | 755 1155p .
+. 240 936p | ar Raleigh lv {ditto} | 705 1105p .
+. 405 1052p | ar Selma lv {ditto} | 605 948p .
+. 500 1146p | ar Goldsboro lv {ditto} | *520 *900p .
+---
+. 340p 1120 | lv Asheville (So. Ry.) ar | 510p 1220p .
+. 428p 1203p | lv Hendersonville lv {ditto} | 415p 1125 .
+. 635p 155p | ar Spartanburg lv {ditto} | 215p 910 .
+. 955p 445p | ar Columbia lv {ditto} | 1120 530 .
+---
+. . 500p | lv Columbia (So. Ry.) ar | 1110 . .
+. . *815p | ar Charleston lv {ditto} | *800 . .
+---
+. 715p . | lv Charlotte (So. Ry.) ar | . 805 .
+---
+. 1100p . | lv Columbia (So. Ry.) ar | . 425 .
+. 330 . | ar Savannah lv {ditto} | . 1240 .
+. 730 . | ar Jacksonville lv {ditto} | . *900p .
+---
+. c*820 . | lv Jacksonville (F. E. C. Ry.) ar | . 835p .
+. 201p . | ar West Palm Beach lv {ditto} | . 249p .
+. 340p . | ar Miami lv {ditto} | . c*115p .
+---
+h843 d*955 . | lv Jacksonville (Seaboard) ar | . 725p 815p
+210p 345p . | ar West Palm Beach lv {ditto} | . 1115 215p
+400p 525p . | ar Miami lv {ditto} | . *900 h100p
+---
+h843 *840 . | lv Jacksonville (Seaboard) ar | . 725p 815p
+1240p 140p . | ar Tampa lv {ditto} | . *200p 355p
+230p d405p . | ar St. Petersburg lv {ditto} | . d915 h210p
+
+[note] MISPRINT? Table CAR, column 21-27-28, lv Columbus is printed 12 05 A M (the upper table has 12 05 P M for train 2). Column 24-9-111-31-15-11, lv Jacksonville (Seaboard) 7 25: the letter before M is broken, read as PM.
+[note] Table CAR: thick black bars under 2 15 p.m. (No. 3) and 2 00 p.m. (No. 4) at Oakdale: the train of that column goes no farther on this route there.
+[note] Dining Car Service (see page 517). Coaches on all trains unless otherwise noted (see page 519). Sleeping car abbreviations: S Sections; C Compartment; DR Drawing-room; Restr Restaurant; Lge Lounge.
+
+[equipment] No. 1, Ponce de Leon. Diesel-Powered Cincinnati-Jacksonville.
+Sleeping car | Cleveland-Jacksonville | 10S, 2DR. (Eff. April 9.)
+Sleeping car | Cincinnati-Jacksonville | 10S., Lge.
+Sleeping car | Cincinnati-Chattanooga | 12S, DR. (May be occupied until 6 45 a.m. at Chattanooga.)
+Sleeping car, restaurant-lounge | Cincinnati-Birmingham | 10S, Restr-Lge (in No. 43 south of Chattanooga).
+
+[equipment] No. 2, Ponce de Leon. Diesel-Powered Jacksonville-Cincinnati.
+Sleeping car | Jacksonville-Cleveland | 10S, 2DR. (Eff. April 12.)
+Sleeping car | Jacksonville-Cincinnati | 10S., Lge.
+Sleeping car | Atlanta-Cincinnati | 12S, DR.
+Sleeping car, restaurant-lounge | Birmingham-Cincinnati | 10S, Restr-Lge (in No. 44 south of Chattanooga).
+
+[equipment] No. 3, Royal Palm. Diesel-Powered Cincinnati-Jacksonville.
+Sleeping car | Chicago-Jacksonville | 10S, 2DR.
+Sleeping car | Detroit-Jacksonville | 10S, 2DR.
+Sleeping car | Cincinnati-Jacksonville | 10S., Lge.
+
+[equipment] No. 4, Royal Palm. Diesel-Powered Jacksonville-Cincinnati.
+Sleeping car | Jacksonville-Chicago | 10S, 2DR.
+Sleeping car | Jacksonville-Detroit | 10S, 2DR.
+Sleeping car | Jacksonville-Cincinnati | 10S., Lge.
+
+[equipment] Nos. 27-28-22, Carolina Special. Diesel-Powered Cincinnati-Goldsboro.
+Sleeping car | Chicago-Charleston | 10S, DR, 2C.
+Sleeping car | Chicago-Goldsboro | 12S, DR.
+Sleeping car, restaurant-lounge | Cincinnati-Charleston | 10S, Rstr-Lge.
+Sleeping car | Cincinnati-Winston-Salem | 12S, DR.
+Sleeping car | Louisville-Asheville | 12S, DR (in No. 23 Louisville-Danville).
+
+[equipment] Nos. 21-27-28, Carolina Special. Diesel-Powered Goldsboro-Cincinnati.
+Sleeping car | Charleston-Chicago | 10S, DR, 2C.
+Sleeping car | Goldsboro-Chicago | 12S, DR.
+Sleeping car, restaurant-lounge | Charleston-Cincinnati | 10S, Rstr-Lge.
+Sleeping car | Winston-Salem-Cincinnati | 12S, DR.
+Sleeping car | Asheville-Louisville | 12S, DR (in No. 24 Danville-Louisville).
+
+[equipment] Nos. 10-23, Skyland Special
+Sleeping car, restaurant-lounge | Asheville-Jacksonville | 8S, C, Restr-Lge.
+Sleeping car | Charlotte-Jacksonville | 12S, DR.
+
+[equipment] Nos. 24-9, Skyland Special
+Sleeping car, restaurant-lounge | Jacksonville-Asheville | 8S, C, Restr-Lge.
+Sleeping car | Jacksonville-Charlotte | 12S, DR.

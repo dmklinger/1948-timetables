@@ -1,0 +1,256 @@
+format: 2
+page: rail_0526
+printed: 516
+kind: timetable
+company: Southern Railway System
+text: The Southern Serves the South
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+¶ = Daily, except Monday.
+f = Flag stop.
+z = Stops to take or leave passengers.
+■ (small raised block before a time) = Daily, mixed train.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[table 38] Asheville and Murphy
+at: 0.11 0.09 0.52 0.44
+date: 1947-09-28
+clock: Eastern
+cols: 17 | 18
+= (Eastern time.)
+AM | ^ LEAVE] [ARRIVE | AM
+*1030 | 0 Asheville {+ ♁} | 1030
+f- | 1.0 Emma | f-
+f1041 | 3.8 Boswell | f1015
+f- | 4.3 Sulphur Springs | f-
+1048 | 7.3 Enka | 1010
+z- | 8.7 Candler | z-
+f1052 | 8.8 Hominy {♁} | f1007
+f- | 12.8 Turnpike | f-
+1114 | 18.1 Canton {♁} | 948
+1121 | 22.5 Clyde {♁} | 938
+1129 | 25.7 Lake Junaluska {+ ♁} | 930
+1138 | 28.5 Waynesville {+ ♁} | 923
+1150 | 29.8 Hazelwood {♁} | 913
+f- | 32.0 Saunook | f-
+1208p | 36.2 Balsam {♁} | 900
+f1218p | 40.1 Willits {♁} | f848
+1226p | 43.0 Addie {♁} | 840
+f- | 43.7 Beta | f-
+1240p | 47.3 Sylva {+ ♁} | 830
+1245p | 48.9 Dillsboro {♁} | 827
+f- | 50.8 Barker's Creek | f-
+f- | 58.5 Wilmot | f-
+105p | 58.7 Whittier {♁} | 809
+f110p | 60.9 Ela {♁} | f804
+f- | 61.4 Governors Island | f-
+120p | 65.3 Bryson {+ ♁} | 756
+f146p | 77.3 Almond {♁} | f734
+210p | 87.3 Nantahala {♁} | 715
+225p | 91.4 Topton {♁} | 659
+f235p | 95.1 Rhodo | f650
+250p | 100.2 Andrews {♁} | 640
+301p | 106.0 Marble | 632
+f309p | 109.8 Tomotla | f625
+f- | 110.7 Regal | f-
+330p | 115.3 Murphy {+ ♁} | *615
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 43] Augusta and Charleston
+at: 0.52 0.09 0.80 0.44
+date: 1947-05-18
+clock: Eastern
+cols: 18-28 12 | 27-17 11
+= (Eastern time.)
+PM . | ^ | PM .
+*330p . | 0 lv Augusta (U. D.) {+ ♁} ar | 1210p .
+f347p . | 7.2 Bath | f1140 .
+f352p . | 9.0 Langley | f1137 .
+400p . | 12.0 Warrenville {♁} | 1132 .
+420p . | 17.5 Aiken {+ ♁} | 1120 .
+f428p . | 22.7 Montmorenci | f1106 .
+f440p . | 30.7 Windsor {♁} | f1054 .
+f447p . | 35.0 White Pond | f1046 .
+454p . | 38.4 Williston {♁} | 1041 .
+f459p . | 41.3 Elko {♁} | f1033 .
+f504p . | 44.2 Reynold | f1029 .
+514p . | 47.5 Blackville {+ ♁} | 1023 .
+f520p . | 51.2 Lees | f1015 .
+527p . | 55.5 Denmark {+ ♁} | 1009 .
+- . | 56.5 Sato | - .
+541p . | 62.1 Bamberg {+ ♁} | 956 .
+f546p . | 65.5 Midway | f948 .
+- . | 70.8 Embree | - .
+. AM | ^ | . PM
+605p . | 75.2 ar Branchville {+ ♁} lv | 935 .
+643p *1045 | 75.2 lv Branchville ar | 933 550p
+- 1059 | 85.5 Reevesville {♁} | - 531p
+702p 1110 | 89.9 St. George's {+ ♁} | 910 524p
+- f- | 93.4 Byrd | - f-
+- f1125 | 100.7 Dorchester | - f507p
+- 1135 | 106.3 Ridgeville {♁} | - 457p
+- f1144 | 111.5 Jedburg | - f447p
+- f- | 113.1 Drainland | - f-
+732p 1155 | 115.9 Summerville {+ ♁} | 835 440p
+- f- | 117.4 Lincolnville | - f-
+- f1204p | 120.5 Ladson | - f430p
+- f- | 122.3 Woodstock | - f-
+- f1212p | 125.2 Ashley Phosphate | - f424p
+- f- | 126.1 Midland Park | - f-
+- f- | 131.7 Six Mile | - f-
+- f- | 133.1 West | - f-
+815p 1245p | 137.7 ar Charleston (E. T.) {+ ♁} (Line St. Sta.) lv | *800 *400p
+PM PM | ^ | AM PM
+
+[table 39] Kingville, Rock Hill and Marion
+at: 0.11 0.44 0.52 0.72
+date: 1947-05-18
+clock: Eastern
+cols: 72 36 | 71 35
+text: AM, PM and » (ditto of AM or PM) are printed beside the figures
+note 72 rows Rock Hill to Shelby = Mixed Train. (printed sideways in the empty part of the column)
+note 71 rows Rock Hill to Shelby = Mixed Train. (printed sideways in the empty part of the column)
+kind 72,71 = Mixed train
+. . | lv Charleston (E. T.) {+ ♁} ar | . .
+†845{AM} . | lv Columbia {+ ♁} ar | 800p{PM} .
+1000{»} . | 0 lv Kingville {♁} ar | 350p{»} .
+f1024{»} . | 12.1 Foxville | f300p{»} .
+1036{»} . | 18.3 Claremont | f245p{»} .
+1054{»} . | 24.1 Hagood {♁} | 230p{»} .
+f1104{»} . | 28.3 Boykin {♁} | f215p{»} .
+1125{»} . | 37.1 Camden {+ ♁} | 150p{»} .
+f1150{AM} . | 47.1 DeKalb | f102p{»} .
+f1203p{PM} . | 52.7 Westville | f1245p{»} .
+1225p{»} . | 59.4 Kershaw {♁} | 1225p{PM} .
+100p{»} . | 66.0 Heath Springs {♁} | 1130{AM} .
+200p{»} . | 76.6 Lancaster {+ ♁} | 1040{»} .
+250p{»} . | 91.3 Catawba Junc. {♁} | 952{»} .
+325p{PM} . | 99.8 ar Rock Hill {+ ♁} lv | †930{AM} .
+. *800{AM} | 99.8 lv Rock Hill ar | . 900p{PM}
+. 830{»} | 114.1 York {+ ♁} | . 834p{»}
+. 840{»} | 121.1 Sharon {♁} | . 821p{»}
+. 848{»} | 126.8 Hickory Grove {♁} | . 811p{»}
+. 915{»} | 140.1 ar Blacksburg {+ ♁} lv | . 740p{»}
+. 950{»} | 140.1 lv Blacksburg ar | . 710p{»}
+. 1030{»} | 153.5 Shelby {+ ♁} | . 625p{»}
+. 1056{»} | 165.4 Mooresboro | . 551p{»}
+. f1106{»} | 169.7 Ellenboro | . 543p{»}
+. 1120{»} | 177.0 Forest City {+ ♁} | . 527p{»}
+. 1128{»} | 181.3 Spindale {♁} | . 516p{»}
+. 1136{»} | 183.4 Rutherfordton {+ ♁} | . 511p{»}
+. f1154{AM} | 194.3 Thermal City | . f450p{»}
+. 1230p{PM} | 208.5 ar Marion {+ ♁} lv | . *415p{PM}
+
+[table 41] Columbia and Greenville
+at: 0.11 0.72 0.52 0.96
+date: 1947-03-16
+clock: Eastern
+cols: 17 | 18
+= (Union Station.)
+PM | ^ | AM
+*820p | 0 lv Columbia {+ ♁} ar | 815
+f838p | 12.4 Montgomery | f756
+f849p | 21.7 Wallaceville | f745
+855p | 26.2 Alston {♁} | 740
+857p | 26.6 Peak | 731
+910p | 32.6 Pomaria {♁} | 720
+927p | 40.9 Prosperity {+} | 708
+945p | 47.9 Newberry {+ ♁} | 655
+f948p | 49.3 Helena | f640
+958p | 55.5 Silver Street | 630
+1019p | 66.0 Chappell {♁} | 612
+f1029p | 70.8 Dyson | f600
+1041p | 76.4 Ninety-six {♁} | 550
+1059p | 85.5 Greenwood {+ ♁} | 530
+f1110p | 89.7 Cothran | f508
+1120p | 95.3 Hodges {+ ♁} | 500
+1140p | 101.1 Shoals Junction {♁} | 450
+1153p | 104.1 Donalds {+ ♁} | 437
+1208 | 109.8 Honea Path {+ ♁} | 427
+1227 | 118.2 Belton {+ ♁} | 412
+1245 | 125.6 Williamston {♁} | 355
+1255 | 127.7 Pelzer {+ ♁} | 350
+112 | 133.2 Piedmont {+ ♁} | 340
+150 | 145.0 ar Greenville {+ ♁} lv | *315
+AM | ^ | AM
+= (Eastern time.)
+
+[table 46] Parrish and High Level
+at: 0.52 0.44 0.93 0.50
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Parrish | .
+. | 3.0 Lees Peer | .
+. | 5.0 Drifton | .
+. | 7.0 High Level | .
+
+[table 47] Birmingham and Columbus
+at: 0.52 0.50 0.93 0.73
+date: 1947-12-19
+clock: Central
+cols: 11 15 | 16 12
+text: AM, PM and » (ditto of AM or PM) are printed beside the figures
+kind 15,12 = Mixed
+= (Cent. time.) LV. | AR.
+*400p{PM} *715{AM} | 0 Birmingham (Ter. Sta.) {+ ♁} | 1030{AM} 730p{PM}
+410p{»} 730{»} | 2.4 North Birmingham | 1015{»} 715p{»}
+f426p{»} f748{»} | 8.4 Coalburg {♁} | f1002{»} f649p{»}
+f- f- | 10.5 Republic | f- f-
+f440p{»} f804{»} | 13.4 Brookside {♁} | f949{»} f636p{»}
+f445p{»} f810{»} | 15.2 Jefferson | f944{»} f631p{»}
+f457p{»} f825{»} | 20.4 Littleton {+ ♁} | f933{»} f616p{»}
+f504p{»} f833{»} | 23.5 Bryan | f927{»} f606p{»}
+f512p{»} f840{»} | 26.5 Burnwell {♁} | f921{»} f557p{»}
+532p{»} 903{»} | 34.0 Cordova {+ ♁} | 903{»} 532p{»}
+f- f- | 37.3 Big Ridge | f- f-
+f540p{»} f915{»} | 38.6 America Junction | f855{»} f520p{»}
+545p{»} 930{»} | 40.7 Parrish {+ ♁} | 850{»} 505p{»}
+f604p{»} f950{»} | 47.4 Oakman {♁} | f824{»} f444p{»}
+f617p{»} f1010{»} | 53.7 Corona {♁} | f813{»} f430p{»}
+f640p{»} f1038{»} | 64.0 Berry {♁} | f753{»} f405p{»}
+f650p{»} f1050{»} | 69.2 Bankston | f745{»} f352p{»}
+708p{»} 1116{»} | 79.9 Fayette {+ ♁} | 725{»} 320p{»}
+f723p{»} f1135{»} | 83.7 Covin | f714{»} f309p{»}
+f739p{»} f1157{AM} | 93.0 Kennedy {+ ♁} | f700{»} f248p{»}
+f750p{»} f1210p{PM} | 98.4 Millport {♁} | f650{»} f234p{»}
+f759p{»} f1220p{»} | 103.0 Fernbank | f642{»} f225p{»}
+f817p{»} f1243p{»} | 112.9 Steens | f623{»} f204p{»}
+845p{PM} 115p{PM} | 122.0 ar Columbus {+ ♁} lv | *600{AM} *130p{PM}
+
+[table 48] Sheffield and Parrish
+at: 0.52 0.73 0.93 0.96
+date: 1947-12-19
+clock: Central
+cols: 1-16 | 11-2
+text: AM, PM and » (ditto of AM or PM) are printed beside the figures
+note 1-16 = See Note A under Table 87.
+note 11-2 = See Note A under Table 87.
+. | lv Florence {+ ♁} ar | .
+= (Central time.)
+*500{AM} | 0 lv Sheffield {+ ♁} ar | 920p{PM}
+506{»} | 0 Tuscumbia {+ ♁} | 910p{»}
+509{»} | 0 Tuscumbia (5th St.) {+} | 907p{»}
+f- | 9.0 Spring Valley | f-
+f535{»} | 14.2 Littleville | f841p{»}
+f541{»} | 17.9 Good Springs | f834p{»}
+555{»} | 21.2 Russellville {+ ♁} | 827p{»}
+f603{»} | 24.8 Isbell | f815p{»}
+618{»} | 30.1 Spruce Pine {♁} | 800p{»}
+626{»} | 33.5 Phil Campbell {♁} | 753p{»}
+f637{»} | 39.3 Bear Creek {♁} | f741p{»}
+652{»} | 45.7 Haleyville {♁} | 730p{»}
+f702{»} | 50.0 Delmar | f720p{»}
+f715{»} | 56.7 Natural Bridge | f708p{»}
+726{»} | 61.6 Lynn {♁} | 657p{»}
+737{»} | 68.0 Nauvoo {+ ♁} | 646p{»}
+f748{»} | 73.4 Prospect | f634p{»}
+f800{»} | 80.2 Gamble | f620p{»}
+815{»} | 86.0 Jasper {+ ♁} | 610p{»}
+835{AM} | 95.6 ar Parrish {+ ♁} lv | *545p{PM}
+---
+850{AM} | 0 lv Parrish ar | 545p{PM}
+1030{AM} | 40.6 ar Birmingham {+} lv | *400p{PM}
