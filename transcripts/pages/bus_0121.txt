@@ -1,0 +1,126 @@
+format: 2
+page: bus_0121
+printed: 117
+kind: timetable
+company: Great Lakes Greyhound Lines, Inc. of Indiana
+text: Evansville - Los Angeles-Fort Worth-Dallas-Hot Springs-New Orleans-Memphis-Paducah-Washington-Bloomington - Indianapolis
+text: Table 152
+
+[signs]
+‡ = Through Express Service Memphis, Tenn.-Detroit, Mich. No change of coaches.
+# = Rest stop.
+‖ = Lunch stop.
+f = ? not explained
+▲ = ? not explained
+↓ = arrow printed down the column: the bus passes
+↶ = curved arrow at Indianapolis Lv in column 4234, pointing towards column 4012, not explained
+↷ = curved arrow at Henderson - Evansville in column 4440, from column 4038, not explained
+(14) = Pacific Greyhound Lines.
+(16) = Great Lakes Greyhound Lines, Inc. of Indiana.
+(27) = Dixie Greyhound Lines.
+(30) = Pennsylvania Greyhound Lines.
+(88) = Southwestern Greyhound Lines.
+(94) = Teche Greyhound Lines.
+
+[note] Restrictions: No local passengers carried whose entire ride is between Evansville and Washington.
+[note] Additional Great Lakes Greyhound Lines, Inc. of Indiana Schedules Shown on Following Page.
+[note] MISPRINT? Run 4054 at Indianapolis Ar: printed bold 8 50, meant 7 50 (after Glens Valley 7 33 PM).
+[note] MISPRINT? Run 4042 at Toledo and Detroit Ar: printed bold 1 30 and 3 15, meant AM (after Ft. Wayne 9 20 PM).
+[note] MISPRINT? Run 4484, McCutcheon Jct. to Loogootee: the column is set one row higher than the others (f already at Mitchell, 10 05 at Petersburg, 10#30 at Montgomery, 10 45 at Loogootee Ar); probably meant Washington 10 05, Loogootee 10#30 / 10 45. Kept as printed.
+[note] Run number 4426 is printed over two columns (second and seventh).
+
+[table 152] Evansville-Indianapolis
+at: 0.04 0.12 0.96 0.75
+date: 1948-06-15
+clock: Central (CST) as far as Ft. Wayne, Eastern (EST) from Toledo
+cols: 4222 4426 4126 4012 4234 4134 4426@2 4028 4434 4250 4150 4038 4440 4042 4266 4166 4054 4278 4466 4182 4074 4484 4092
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 4434,4484 = ‡ Through Express Service (sign printed above the column)
+note 4434,4484 rows Jct. Burns City & 45 to Oolitic = Express
+AM AM AM AM AM AM AM AM ‡AM PM PM AM PM AM PM PM PM PM PM PM PM ‡PM PM | ^ READ DOWN
+. . . 630 . . . . 930 . . . . . . . . . 150p . 700p 1000p . | lv Los Angeles, Cal. (88)
+. . . 645 . . . . 915 . . . . . . . . . 1245p . 630p 945p . | lv El Paso, Tex.
+. . . 1037p . . . . 500 . . . . . . . . . 817 . 118p 526p . | lv Ft. Worth
+. . . 1145p . . . . 720 . . . . . . . . . 1030 . 315p 715p . | lv Dallas
+. . . 551 . . . . 152p . . . . . . . . . 512p . 1001p 141 . | lv Texarkana, Tex.
+. . . 855 . . . . 445p . . . . . . . . . 945p . ↓ ↓ . | lv Hot Springs, Ark.
+. . . 1215p . . . . 715p . . . . . . . . . 115 . ↓ 645 . | lv Little Rock, Ark.
+. . . 524p . . . . 1229 . . . . . . . . . 623 . 823 1223p . | ar Memphis, Tenn. (88)
+---
+. . . . . . . . 1100 . . . . . . . . . . . 800p 100 . | lv New Orleans, La. (94)
+. . . . . . . . 1250p . . . . . . . . . . . 950p 245 . | lv Hammond, La.
+. . . 630 . . . . 240p . . . . . . . . . . . 1125p 420 . | lv McComb, Miss.
+. . . 905 . . . . 515p . . . . . . . . . . . 140 635 . | ar Jackson, Miss.
+. . . 1000 . . . . 545p . . . . . . . . . . . 155 700 . | lv Jackson, Miss. (94)
+. . . 600p . . . . 100 . . . . . . . 300 . . . 930 100p 1230p | lv Memphis, Tenn. (27)
+. . . 815p . . . . 255 . . . . . . . 512 . 700 . 1145 255p 302p | lv Dyersburg
+. . . 915p . . . . 345 . . . . . . . 605 . 932 . 1245p 345p 405p | lv Union City, Tenn.
+. . . 935p . . . . 400 . . . . . . . 630 . 1035 . 105p 400p 430p | lv Fulton, Ky.
+. . . 1016p . . . . 435 . . . . . . . 712 . 1100 . 140p 435p 512p | lv Mayfield
+. . . 1100p . . . . 520 . . . . . . . 755 . 1142 . 225p 520p 555p | ar Paducah
+. . . 1115p . . . . 530 . . 600 . . . . 945 . 1255p . 300p 550p 625p | lv Paducah
+. . . 1220 . . . . 630 . . 705 . . . . 1055 . 205p . 410p 650p 735p | lv Marion
+. . . 1245 . . . . ↓ . . 745 . . . . 1135 . 245p . 450p ↓ 815p | lv Sturgis
+. . . 150 . . . . ↓ . . 850 . . . . 1235p . 335p . 548p ↓ 905p | lv Henderson, Ky.
+. . . 215 . . . . 800 . . 920 ↷ . . . 100p . 400p . 615p 820p 930p | ar Evansville, Ind. (27)
+---
+. . . 245 . . 625 640 830 . . 925 945 . . . 125p . 430p . 630p 835p 1100p | lv Evansville, Ind. (CST) (16) {▲}
+. . . 320 . . ↓ 715 ↓ . . 1000 ↓ . . . 200p . ↓ . 705p ↓ 1135p | Boonville {▲}
+. . . 350 . . ↓ 745 ↓ . . 1029 ↓ . . . 229p . ↓ . 735p ↓ 1205 | Gentryville {▲}
+. . . 358 . . ↓ 753 ↓ . . 1037 ↓ . . . 237p . ↓ . 743p ↓ 1213 | Dale {▲}
+. . . 414 . . ↓ 809 ↓ . . 1054 ↓ . . . 254p . ↓ . 759p ↓ 1229 | Huntingburg {▲}
+. . . 427 . . ↓ 822 ↓ . . 1107 ↓ . . . 307p . ↓ . 812p ↓ 1241 | Jasper {▲}
+. . . 443 . . ↓ 838 ↓ . . 1123 ↓ . . . 323p . ↓ . 828p ↓ 1258 | Hayesville
+. . . 511 . . ↓ 906 ↓ . . 1151 ↓ . . . 351p . ↓ . 856p ↓ 126 | French Lick {▲}
+. . . 514 . . ↓ 909 ↓ . . 1154 ↓ . . . 354p . ↓ . 859p ↓ 129 | West Baden {▲}
+. . . 531 . . ↓ 926 ↓ . . 1211p ↓ . . . 411p . ↓ . 916p ↓ 146 | Paoli {▲}
+. . . ‖545 . . ↓ #940 ↓ . . ‖1225p ↓ . . . ‖425p . ↓ . #930p ↓ #200 | ar Orleans {▲}
+. . . 615 . . ↓ 955 ↓ . . 1255p ↓ . . . 455p . ↓ . 945p ↓ 215 | lv Orleans {▲}
+. . . 625 . . ↓ 1005 ↓ . . 105p ↓ . . . 505p . ↓ . 955p f 225 | Mitchell {▲}
+. . . ↓ . . 638 ↓ f . . ↓ 958 . . . ↓ . 443p . ↓ f ↓ | McCutcheon Jct.
+. . . ↓ . . 642 ↓ f . . ↓ 1002 . . . ↓ . 447p . ↓ f ↓ | Earl Jct.
+. . . ↓ . . 657 ↓ f . . ↓ 1017 . . . ↓ . 502p . ↓ f ↓ | Jct. SR 68 & SR 57
+. . . ↓ . . 706 ↓ f . . ↓ 1026 . . . ↓ . 511p . ↓ f ↓ | Mackey
+. . . ↓ . . 709 ↓ f . . ↓ 1029 . . . ↓ . 514p . ↓ f ↓ | Somerville
+. . . ↓ . . 715 ↓ f . . ↓ 1035 . . . ↓ . 520p . ↓ f ↓ | Jct. SR 64 & SR 57
+. . . ↓ . . 735 ↓ f . . ↓ 1055 . . . ↓ . 540p . ↓ 1005p ↓ | Petersburg
+. . . ↓ . . 800 ↓ 1000 . . ↓ 1120 . . . ↓ . 605p . ↓ ↓ ↓ | Washington
+. . . ↓ . . 812 ↓ ↓ . . ↓ 1132 . . . ↓ . 617p . ↓ #1030p ↓ | Montgomery
+. . . ↓ . . #825 ↓ #1025 . . ↓ ‖1145 . . . ↓ . ‖630p . ↓ 1045p ↓ | ar Loogootee
+. . . ↓ . . 840 ↓ 1040 . . ↓ 1215p . . . ↓ . 700p . ↓ ↓ ↓ | lv Loogootee
+. . . ↓ . . 857 ↓ ↓ . . ↓ 1232p . . . ↓ . 717p . ↓ ↓ ↓ | Jct. Burns City & 45
+. . . ↓ . . 900 ↓ ↓ . . ↓ 1235p . . . ↓ . 720p . ↓ ↓ ↓ | Farlen
+. . . ↓ . . 908 ↓ ↓ . . ↓ 1243p . . . ↓ . 728p . ↓ ↓ ↓ | Crane
+. . . ↓ . . 920 ↓ ↓ . . ↓ 100p . . . ↓ . 740p . ↓ ↓ ↓ | N. O. Terminal
+. . . ↓ . . 931 ↓ ↓ . . ↓ 111p . . . ↓ . 751p . ↓ ↓ ↓ | Bloomington Gate
+. . . ↓ . . 944 ↓ ↓ . . ↓ 124p . . . ↓ . 804p . ↓ ↓ ↓ | Jct. 54 & 45
+. . . ↓ . . 955 ↓ ↓ . . ↓ 130p . . . ↓ . 815p . ↓ ↓ ↓ | Stanford
+. . 625 645 . 825 ↓ 1025 ↓ . 1225p 125p ↓ 225p . 425p 525p . ↓ 825p 1015p ↓ 245 | Bedford
+. . 633 653 . 833 ↓ 1033 ↓ . 1233p 133p ↓ 235p . 433p 533p . ↓ 833p 1023p ↓ 253 | Oolitic
+510 610 710 730 810 910 1010 1110 1200p 1210p 110p 210p 145p 310p 410p 510p 610p 710p 830p 910p 1100p 1205 330 | Bloomington {▲}
+555 655 755 815 855 955 1055 1155 ↓ 1255p 155p 255p 230p 355p 455p 555p 655p 755p 915p 955p 1145p ↓ 415 | Martinsville {▲}
+620 720 820 840 920 1020 1120 1220p ↓ 120p 220p 320p 255p 420p 520p 620p 720p 820p 940p 1020p 1210 ↓ 440 | Waverly
+633 733 833 853 933 1033 1133 1233p ↓ 133p 233p 333p 308p 433p 533p 633p 733p 833p 953p 1033p 1223 ↓ 453 | Glens Valley
+650 750 850 910 950 1050 1150 1250p 125p 150p 250p 350p 325p 450p 550p 650p 850p 850p 1010p 1050p 1240 130 510 | ar Indianapolis, Ind. (CST) {▲}
+---
+. 800 . 1000 ↶ . 1200p . 155p . . . 400p 600p . . . 915p 1215 . . 145 600 | lv Indianapolis, Ind. (CST) (30) {▲}
+. 1019 . 1154 . . 219p . 342p . . . 619p 754p . . . 1134p 202 . . 332 747 | ar Marion (CST)
+. 1155 . 120p . . 355p . 500p . . . 755p 920p . . . 110 320 . . 450 910 | ar Ft. Wayne, Ind. (CST)
+. 455p . 555p . . 850p . 933p . . . 1245 130p . . . 528 753 . . 923 145p | ar Toledo, Ohio (EST)
+. 630p . 740p . . 1035p . 1115p . . . 230 315p . . . 710 935 . . 1105 330p | ar Detroit, Mich. (EST) {▲}
+---
+. 730p . 905p . . . . 100 . . . . 600 . . . 710 1010 . . 1120 410p | lv Detroit, Mich. (EST) (16) {▲}
+. 1010p . 1145p . . . . 325 . . . . 925 . . . 950 1250p . . 140p 650p | ar Lansing {▲}
+. . . 130 . . . . 510 . . . . 1105 . . . 1135 235p . . 300p 835p | ar Grand Rapids {▲}
+---
+. 700p . 805p . . . . . . . . . 520 . . . 800 1000 . . 1120 400p | lv Detroit (EST) (16) {▲}
+. 747p . 852p . . . . . . . . . 607 . . . 847 1047 . . 1207p 447p | ar Mt. Clemens {▲}
+. 850p . 1030p . . . . . . . . . 745 . . . 1025 1225p . . 110p 625p | ar Port Huron {▲}
+---
+. 700p . 750p . . . . 1135p . . . . 520 . . . 805 940 . . 1145 345p | lv Detroit (EST) (16) {▲}
+. 809p . 838p . . . . 1229 . . . . 614 . . . 900 1045 . . 1252p 445p | ar Pontiac {▲}
+. 913p . 931p . . . . 132 . . . . 717 . . . 957 ↓ . . 215p 542p | ar Flint {▲}
+. 1029p . 1020p . . . . 239 . . . . 833 . . . 1106 ↓ . . 339p 651p | ar Saginaw {▲}
+. 1055p . 1045p . . . . 304 . . . . 858 . . . 1130 1259p . . 407p 720p | ar Bay City {▲}
+. 530 . 530 . . . . . . . . . . . . . . 830p . . . . | ar St. Ignace {▲}
+. . . . . . . . . . . . . . . . . . 957p . . . . | ar S. S. Marie, Mich. {▲}

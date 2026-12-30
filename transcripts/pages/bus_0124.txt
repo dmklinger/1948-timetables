@@ -1,0 +1,115 @@
+format: 2
+page: bus_0124
+printed: 120
+kind: timetable
+company: Great Lakes Greyhound Lines, Inc. of Indiana
+text: Louisville - Cincinnati-Dayton-Jacksonville-Chattanooga-Nashville - Detroit
+text: Table 152a
+
+[signs]
+‡ = No local passengers carried between Dayton and Sidney. (explained on page 121)
+H = Stops on U.S. Highway 25 outside town. (explained on page 121)
+f = Flag stop. (explained on page 121)
+# = Rest stop. (explained on page 121)
+‖ = Lunch stop. (explained on page 121)
+▲ = ? not explained
+↓ = arrow or line printed down the column
+(86) = ? not explained on this page
+
+[note] Table Continued on Following Page
+[note] MISPRINT? Run 0606 at Jacksonville: printed light 1 30 in a column headed PM; 1 30 PM meant (arr Cincinnati 1240 AM).
+
+[table 152a] Louisville-Detroit, Jacksonville to Rawson
+at: 0.13 0.04 0.86 0.94
+date: 1948-06-15
+clock: as printed (EST or CST as marked at the stations)
+reads: down
+cols: 0606 0608 0586 3724 0594 0594a 0506 3832 3132 5056 0512 2132 3840 0520 3854 0528 4758 0536 3964 2160 0544 2164 0552 3880 3188 0560 0568 0578 0578a
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 0606 rows Macon to Covington = Sun King Thru Coach
+note 0606 rows Cincinnati to Rawson = Limited
+note 0512,0544,0578 = Express
+PM PM PM AM PM AM AM AM AM PM AM AM AM AM PM AM PM PM PM PM PM PM PM PM PM AM PM PM PM | ^ NORTHBOUND READ DOWN
+130 . . . 1130p 1130p . . . . 700 . . . . 700 . . . . 245p . . . . . . 1100p . | lv Jacksonville, Fla. (86)
+↓ . . . 715 715 . . . . 115p . . . . 300p . 415p . . 1030p . . . . . . 500 . | lv Macon, Ga.
+↓ . . . 1015 1015 . . . . 400p . . . . 630p . 745p . . 115 . . . . . . 800 . | lv Atlanta (EST)
+↓ . . . 200p 200p . . . . 650p . . . . 915p . 1215 . . 335 . . . . 600 . 1020 . | lv Chattanooga, Tenn. (EST)
+↓ 915p 915p . 1100p 1100p 1230 . . . 240 . . 445 . 700 . 900 . 1015 1125 . 115p . . 330p 530p 625p 740p | lv Lexington, Ky. (CST)
+↓ 100 100 . 245 245 415 . . . 605 . . 834 . 1054 . 1254p . 209p 250p . 509p . . 724p 924p 1020p 1125p | lv Cincinnati, Ohio (EST)
+---
+↓ . 500p . 715p . . . . . 900p . . 100 . 300 . . . . 500 . 845 . . . 100p 245p . | lv Jacksonville, Fla. (86)
+↓ . 1100p . 1245 . . . . . 230 . . 645 . 845 . . . . 1045 . 230p . . . 645p 830p . | lv Tallahassee, Fla.
+↓ . 440 . 700 . . . . . 905 . . 100p . 255p . . . . 515p . 840p . . . 1230 220 . | lv Montgomery, Ala.
+↓ . 830 . 1030 . . . . . 1245p . . 430p . 630p . . . . 915p . 1215 . . . 345 545 . | lv Birmingham, Ala.
+↓ . 330p . 545p . 700 . . . 900p . . 1130p . 130 . . . . 400 . 710 . . 800 1045 100p . | lv Nashville, Tenn.
+↓ . 908p . 1108p . 1215 . . . 215 . . 448 . 648 . . . . 939 . 1245p . . 135p 440p 647p . | ar Louisville, Ky.
+---
+↓ . 915p . 1115p 1115p 115 . . . 300 . . 500 . 700 . 900 . . 1100 . 100p . . 300p 500p 730p 730p | lv Louisville, Ky. {▲}
+↓ . 945p . 1145p 1145p 145 . . . 330 . . 532 . 732 . 932 . . 1132 . 132p . . 332p 532p ↓ 802p | Prospect
+↓ . 952p . 1152p 1152p 152 . . . 337 . . 539 . 739 . 939 . . 1139 . 139p . . 339p 539p ↓ 809p | Goshen {▲}
+↓ . 957p . 1157p 1157p 157 . . . 342 . . 544 . 744 . 944 . . 1144 . 144p . . 344p 544p ↓ 814p | Skylight {▲}
+↓ . 1016p . 1216 1215 216 . . . 401 . . 603 . 803 . 1003 . . 1203p . 203p . . 403p 603p ↓ 833p | Sligo
+↓ . 1029p . 1229 1229 229 . . . 414 . . 616 . 816 . 1016 . . 1216p . 216p . . 416p 616p ↓ 846p | Bedford
+↓ . 1047p . 1247 1247 247 . . . 432 . . 635 . 835 . 1035 . . 1235p . 235p . . 435p 635p ↓ 905p | Carrollton {▲}
+↓ . 1058p . 1258 1258 258 . . . 443 . . 646 . 846 . 1046 . . 1246p . 246p . . 446p 646p ↓ 916p | Ghent {▲}
+↓ . 1107p . 107 107 307 . . . 452 . . 655 . 855 . 1055 . . 1255p . 255p . . 455p 655p ↓ 925p | Etheridge
+↓ . 1111p . 111 111 311 . . . 456 . . 700 . 900 . 1100 . . 100p . 300p . . 500p 700p ↓ 930p | Warsaw {▲}
+↓ . 1140p . 140 140 340 . . . 525 . . 731 . 931 . 1131 . . 131p . 331p . . 531p 731p ↓ 1001p | Union (CST)
+↓ . 1248 . 248 248 448 . . . 633 . . 840 . 1040 . 1240p . . 240p . 440p . . 640p 840p ↓ 1110p | Florence (EST)
+↓ . 1251 . 251 251 451 . . . 636 . . 844 . 1044 . 1244p . . 244p . 444p . . 644p 844p ↓ 1114p | Erlanger
+↓ . 1256 . 256 256 456 . . . 641 . . 850 . 1050 . 1250p . . 250p . 450p . . 650p 850p ↓ 1120p | S. Ft. Mitchell
+↓ . 107 . 307 307 507 . . . 652 . . 901 . 1101 . 101p . . 301p . 501p . . 701p 901p ↓ 1131p | Covington, Ky. {▲}
+1240 . 115 . 315 315 515 . . . 700 . . 910 . 1110 . 110p . . 310p . 510p . . 710p 910p 1120p 1140p | ar Cincinnati, Ohio {▲}
+---
+130 145 145 . 345 345 545 . . . 730 740 . 940 . 1140 . 140p . 240p 340p 340p 540p . . 740p 940p 1150p 1200 | lv Cincinnati, Ohio {▲}
+↓ 207 207 . 407 407 607 . . . ↓ 805 . 1005 . 1205p . 205p . 305p ↓ 405p 605p . . 805p 1005p ↓ 1222 | Roselawn
+↓ 211 211 . 411 411 611 . . . ↓ 809 . 1009 . 1209p . 209p . 308p ↓ 409p 609p . . 809p 1009p ↓ 1226 | Reading
+↓ 217 217 . 417 417 617 . . . ↓ 816 . 1016 . 1216p . 216p . 314p ↓ 416p 616p . . 816p 1016p ↓ 1232 | Sharonville
+↓ 231 231 . 431 431 631 . . . ↓ 831 . 1031 . 1231p . 231p . 327p ↓ 431p 631p . . 831p 1031p ↓ 1246 | Mason
+↓ 244 244 . 444 444 644 . . . ↓ 845 . 1045 . 1245p . 245p . ↓ ↓ 445p 645p . . 845p 1045p ↓ 1259 | Lebanon
+↓ 255 255 . 455 455 655 . . . ↓ 856 . 1056 . 1256p . 256p . ↓ ↓ 456p 656p . . 856p 1056p ↓ 110 | Ridgeville
+↓ 306 306 . 506 506 706 . . . ↓ 908 . 1108 . 108p . 308p . 407p ↓ 508p 708p . . 908p 1108p ↓ 121 | Centerville
+319 #329 #329 . #529 #529 #729 . . . #914 934 . #1134 . #134p . #334p . 437p #524p 534p #734p . . #934p #1134p #134 #144 | ar Dayton, Ohio {▲}
+---
+. . . . . . . . . . ↓ [3140] . . . . . . . [3868] . [4772] . . . . . . . | Run Numbers
+---
+319 340 340 . 540 540 740 740 740 . 930 945 1000 ‡1150 140p 150p 215p ‡350p 350p 450p 540p 600p 750p 750p 940p 950p 1150p 150 155 | lv Dayton, Ohio {▲}
+↓ 355 ↓ . ↓ 559 ↓ ↓ 759 . ↓ 1004 ↓ ‡1210p ↓ ↓ 234p ‡410p ↓ ↓ ↓ 619p ↓ ↓ 959p 1010p ↓ ↓ 210 | Little York Road
+↓ 358 ↓ . ↓ 603 ↓ ↓ 803 . ↓ 1008 ↓ ‡1213p ↓ ↓ 238p ‡413p ↓ ↓ ↓ 625p ↓ ↓ 1003p 1013p ↓ ↓ 213 | Vandalia
+↓ 402 ↓ . ↓ 607 ↓ ↓ 808 . ↓ 1013 ↓ ‡1218p ↓ ↓ 242p ‡418p ↓ ↓ ↓ 629p ↓ ↓ 1008p 1018p ↓ ↓ 217 | Ginghamsburg
+↓ ↓ ↓ . ↓ 615 ↓ ↓ 818 . ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 1018p ↓ ↓ ↓ ↓ | Tipp City
+↓ 416 ↓ . ↓ 630 ↓ ↓ 833 . ↓ 1028 ↓ ‡1235p ↓ ↓ 257p ‡435p ↓ ↓ ↓ 645p ↓ ↓ 1033p 1035p ↓ ↓ 231 | Troy {▲}
+↓ 430 ↓ . ↓ 653 ↓ ↓ 857 . ↓ 1052 ↓ ‡1253p ↓ ↓ 318p ‡453p ↓ ↓ ↓ 708p ↓ ↓ 1053p 1053p ↓ ↓ 245 | Piqua {▲}
+↓ ↓ ↓ . ↓ ↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Lockington
+↓ 453 ↓ . ↓ 718 ↓ ↓ 922 . ↓ 1117 ↓ ‡117p ↓ ↓ 343p ‡517p ↓ ↓ ↓ 733p ↓ ↓ 1116p 1116p ↓ ↓ 308 | Sidney {▲}
+↓ 453 ↓ . ↓ 718 ↓ ↓ 922 . ↓ 1117 ↓ 117p ↓ ↓ 343p 517p ↓ ↓ ↓ 733p ↓ ↓ 1116p 1116p ↓ ↓ 308 | Sidney {▲}
+↓ 505 ↓ . ↓ 732 ↓ ↓ 936 . ↓ 1131 ↓ 131p ↓ ↓ 357p 531p ↓ ↓ ↓ 747p ↓ ↓ 1129p 1129p ↓ ↓ 320 | Anna
+↓ 513 ↓ . ↓ 739 ↓ ↓ 943 . ↓ 1138 ↓ 140p ↓ ↓ 404p 540p ↓ ↓ ↓ 753p ↓ ↓ 1137p 1137p ↓ ↓ 328 | Botkins
+↓ 525 ↓ . ↓ 753 ↓ ↓ 958 . ↓ 1153 ↓ 153p ↓ ↓ 415p 553p ↓ ↓ ↓ 808p ↓ ↓ 1149p 1149p ↓ ↓ 340 | Wapakoneta {▲}
+↓ ↓ ↓ . ↓ 808 ↓ ↓ H . ↓ H ↓ ↓ ↓ ↓ 428p ↓ ↓ ↓ ↓ H ↓ ↓ H ↓ ↓ ↓ ↓ | Cridersville
+↓ ↓ 355 . 557 ↓ 757 757 ↓ . ↓ ↓ 1017 ↓ 157p 207p ↓ ↓ 407p 507p ↓ ↓ 807p 807p ↓ ↓ 1205 ↓ ↓ | Wright Field
+↓ ↓ 359 . 602 ↓ 802 802 ↓ . ↓ ↓ 1022 ↓ 202p 212p ↓ ↓ 412p 512p ↓ ↓ 812p 812p ↓ ↓ 1210 ↓ ↓ | Air Serv. Command
+↓ ↓ 401 . 606 ↓ 806 806 ↓ . ↓ ↓ 1026 ↓ 206p 216p ↓ ↓ 415p 515p ↓ ↓ 816p 816p ↓ ↓ 1212 ↓ ↓ | Patterson Field
+↓ ↓ 403 . 609 ↓ 809 809 ↓ . ↓ ↓ 1029 ↓ 209p 219p ↓ ↓ 418p 518p ↓ ↓ 819p 819p ↓ ↓ 1214 ↓ ↓ | Osborn
+↓ ↓ 413 . 619 ↓ 819 819 ↓ . ↓ ↓ 1039 ↓ 219p 229p ↓ ↓ 427p 527p ↓ ↓ 829p 829p ↓ ↓ 1224 ↓ ↓ | Enon
+↓ ↓ 430 . 637 ↓ 837 837 ↓ . ↓ ↓ 1057 ↓ 237p 247p ↓ ↓ 445p 545p ↓ ↓ 847p 847p ↓ ↓ 1242 ↓ ↓ | ar Springfield {▲}
+↓ ↓ 430 545 637 ↓ 837 837 ↓ . ↓ ↓ 1057 ↓ 237p 247p ↓ ↓ 450p 550p ↓ ↓ 847p 847p ↓ ↓ 1242 ↓ ↓ | lv Springfield {▲}
+↓ ↓ 455 614 702 ↓ 902 902 ↓ . ↓ ↓ 1122 ↓ 302p 312p ↓ ↓ 519p 619p ↓ ↓ 912p 912p ↓ ↓ 107 ↓ ↓ | Urbana {▲}
+↓ ↓ 513 634 720 ↓ 920 920 ↓ . ↓ ↓ 1140 ↓ 320p 330p ↓ ↓ 539p 639p ↓ ↓ 930p 930p ↓ ↓ 125 ↓ ↓ | West Liberty
+↓ ↓ 528 649 735 ↓ 935 935 ↓ . ↓ ↓ 1155 ↓ 335p 345p ↓ ↓ 554p 654p ↓ ↓ 945p 945p ↓ ↓ 139 ↓ ↓ | ar Bellefontaine {▲}
+↓ ↓ 528 649 735 ↓ 935 935 ↓ . ↓ ↓ 1155 ↓ 335p 345p ↓ ↓ . 654p ↓ ↓ 945p 945p ↓ ↓ 139 ↓ ↓ | lv Bellefontaine {▲}
+↓ ↓ ↓ 702 ↓ ↓ ↓ 948 ↓ . ↓ ↓ 1208p ↓ 348p ↓ ↓ ↓ . 707p ↓ ↓ ↓ 958p ↓ ↓ ↓ ↓ ↓ | Huntsville
+↓ ↓ ↓ 715 ↓ ↓ ↓ 1001 ↓ . ↓ ↓ 1221p ↓ 401p ↓ ↓ ↓ . 720p ↓ ↓ ↓ 1011p ↓ ↓ ↓ ↓ ↓ | Russell's Point
+↓ ↓ ↓ 720 ↓ ↓ ↓ 1006 ↓ . ↓ ↓ 1226p ↓ 406p ↓ ↓ ↓ . 725p ↓ ↓ ↓ 1016p ↓ ↓ ↓ ↓ ↓ | Lakeview
+↓ ↓ ↓ 731 ↓ ↓ ↓ 1017 ↓ . ↓ ↓ 1237p ↓ 417p ↓ ↓ ↓ . 736p ↓ ↓ ↓ 1027p ↓ ↓ ↓ ↓ ↓ | New Hampshire
+↓ ↓ ↓ 739 ↓ ↓ ↓ 1025 ↓ . ↓ ↓ 1245p ↓ 425p ↓ ↓ ↓ . 744p ↓ ↓ ↓ 1035p ↓ ↓ ↓ ↓ ↓ | Waynesfield
+↓ ↓ ↓ 750 ↓ ↓ ↓ 1036 ↓ . ↓ ↓ 1256p ↓ 436p ↓ ↓ ↓ . 755p ↓ ↓ ↓ 1046p ↓ ↓ ↓ ↓ ↓ | Westminster
+↓ ↓ 606 ↓ 815 ↓ 1015 ↓ ↓ . ↓ ↓ ↓ ↓ ↓ 425p ↓ ↓ . ↓ ↓ ↓ 1025p ↓ ↓ ↓ 215 ↓ ↓ | Kenton {▲}
+↓ ↓ 623 ↓ 833 ↓ 1033 ↓ ↓ . ↓ ↓ ↓ ↓ ↓ 443p ↓ ↓ . ↓ ↓ ↓ 1043p ↓ ↓ ↓ 231 ↓ ↓ | Dunkirk
+↓ ↓ 635 ↓ 845 ↓ 1045 ↓ ↓ . ↓ ↓ ↓ ↓ ↓ 455p ↓ ↓ . ↓ ↓ ↓ 1055p ↓ ↓ ↓ 243 ↓ ↓ | Arlington
+↓ 549 ↓ 807 ↓ 828 ↓ 1053 1028 . 1129 1223p 113p 220p 453p ↓ 453p 620p . 812p 739p ‖838p ↓ 1103p 1214 1214 ↓ 349 404 | ar Lima {▲}
+↓ 549 ↓ . ↓ 828 ↓ . 1043 . 1129 1243p . 220p . ↓ 513p 620p . . 739p 858p ↓ . 1214 1214 ↓ 349 404 | lv Lima {▲}
+↓ 606 ↓ . ↓ 848 ↓ . ↓ . ↓ 103p . 240p . ↓ 535p 640p . . ↓ 918p ↓ . 1237 1231 ↓ ↓ 421 | Beaverdam
+↓ 616 ↓ . ↓ 858 ↓ . ↓ . ↓ 113p . 252p . ↓ 548p 652p . . ↓ 928p ↓ . 1241 1241 ↓ ↓ 431 | Bluffton {▲}
+↓ 623 ↓ . ↓ f ↓ . ↓ . ↓ f . 259p . ↓ f 659p . . ↓ f ↓ . 1248 1248 ↓ ↓ 438 | Mt. Cory Road
+↓ ↓ ↓ . ↓ 915 ↓ . ↓ . ↓ H . ↓ . ↓ H ↓ . . ↓ H ↓ . ↓ ↓ ↓ ↓ ↓ | Rawson

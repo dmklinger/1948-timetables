@@ -1,0 +1,122 @@
+format: 2
+page: bus_0120
+printed: 116
+kind: timetable
+company: Great Lakes Greyhound Lines, Inc. of Indiana
+text: Indianapolis - Bloomington-Washington-Paducah-Memphis-New Orleans-Hot Springs-Dallas-Fort Worth-Los Angeles - Evansville
+text: Table 152
+
+[signs]
+‡ = Through Express Service Detroit, Mich.-Memphis, Tenn. No change of coach.
+# = Rest stop.
+‖ = Lunch stop.
+f = ? not explained
+▲ = ? not explained
+↓ = arrow printed down the column: the bus passes
+↶ = curved arrow from column 4261 down into column 4161, not explained
+(14) = Pacific Greyhound Lines.
+(16) = Great Lakes Greyhound Lines, Inc. of Indiana.
+(27) = Dixie Greyhound Lines.
+(30) = Pennsylvania Greyhound Lines.
+(88) = Southwestern Greyhound Lines.
+(94) = Teche Greyhound Lines.
+
+[note] Restrictions: No local passengers carried whose entire ride is between Washington and Evansville.
+[note] Table and run numbers heading: "Run Numbers 152".
+
+[table 152] Indianapolis-Evansville
+at: 0.04 0.13 0.96 0.76
+date: 1948-06-15
+clock: Eastern north of Ft. Wayne (EST), Central from Ft. Wayne (CST)
+cols: 4417 4025 4429 4229 4133 4037 4241 4145 4449 4053 4257 4161 4261 4165 4265 4069 4471 4473 4177 4185 4093 4293 4011
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 4417,4471 = ‡ Through Express Service (sign printed above the column)
+note 4417,4471 rows Oolitic to Jct. Burns City & 45 = Express
+note 4161 = curved arrow printed beside rows Marion and Indianapolis, pointing from column 4261 into this column
+‡AM AM PM AM AM PM AM AM PM AM PM PM PM PM PM PM ‡AM PM PM AM AM PM AM | ^ READ DOWN
+720 . . . . . . . . . . . . . . 710p . . . . . . . | lv S. S. Marie, Mich. (EST) (16) {▲}
+845 . . . . . . . . . . . 545p . . 845p . . . . . . 545 | lv St. Ignace {▲}
+400p 530p 730p . . 915p . . . . . . 1231 . . 400 530 . . 800 1045 . 200p | lv Bay City {▲}
+433p 558p 754p . . 930p . . . . . . 100 . . 429 554 . . 824 1109 . 228p | lv Saginaw {▲}
+543p 722p 858p . . 1044p . . . . . . 204 . . 526 657 . . 928 1218p . 344p | lv Flint {▲}
+647p 826p 955p . . 1133p . . . . . . 315 . . 629 818 . . 1025 115p . 448p | lv Pontiac {▲}
+754p 933p 1050p . . 1225 . . . . . . 356 . . 729 918 . . 1120 210p . 555p | ar Detroit {▲}
+---
+535p . 915p . . . . . . . . . . . . 520 720 . . 920 1120 . 320p | lv Port Huron (16) {▲}
+638p . 1053p . . . . . . . . . . . . 658 823 . . 1023 1222p . 423p | lv Mt. Clemens {▲}
+725p . 1140p . . . . . . . . . . . . 745 910 . . 1110 110p . 510p | ar Detroit {▲}
+---
+350p 500p 715p . . . . . . . . . 115 . . . . . . 645 810 . 105p | lv Grand Rapids
+530p 645p 900p . . . . . . . . . 305 . . 520 . . . 910 955 . 330p | lv Lansing
+810p 925p 1140p . . . . . . . . . 545 . . 750 . . . 1150 1235p . 610p | ar Detroit, Mich.
+---
+900p 1015p 1155p . . 200 . . . . . . 630 . . 815 1015 . . 1215p 215p . 615p | lv Detroit, Mich. (30) {▲}
+1042p 1157p 137 . . 342 . . . . . . 815 . . 1000 1157 . . 200p 357p . 757p | lv Toledo, Ohio
+100 215 340 . . 600 . . . 850 . . 1050 . . 1250p 230p . . 450p 630p . 1015p | lv Ft. Wayne, Ind. (CST)
+218 333 458 . . 718 . . . 1026 . . 1216p . . 226p 348p . . 626p 748p . 1133p | lv Marion, Ind. (CST)
+405 520 645 . . 905 . . . 1245p . ↶ 205p . . 445p 535p . . 845p 935p . 120 | ar Indianapolis, Ind. (CST) {▲}
+---
+420 615 715 715 815 915 1015 1115 1215p 115p 215p 315p 315p 415p 415p 515p 605p 615p 715p 915p 1115p 1115p 245 | lv Indianapolis, Ind. (CST) (16) {▲}
+↓ 632 732 732 832 932 1032 1132 1232p 132p 232p 332p 332p 432p 432p 532p ↓ 632p 732p 932p 1132p 1132p 302 | Glens Valley
+↓ 645 745 745 845 945 1045 1145 1245p 145p 245p 345p 345p 445p 445p 545p ↓ 645p 745p 945p 1145p 1145p 315 | Waverly
+↓ 710 810 810 910 1010 1110 1210p 110p 210p 310p 410p 410p 510p 510p 610p ↓ 710p 810p 1010p 1210 1210 340 | Martinsville {▲}
+545 755 855 855 955 1055 1155 1255p 155p 255p 355p 455p 455p 555p 555p 655p 730p 755p 855p 1055p 1255 1255 425 | Bloomington {▲}
+↓ 832 ↓ . 1132 1132 . 132p ↓ 332p . 532p . 632p . 732p ↓ ↓ 932p 1132p 132 . 502 | Oolitic {▲}
+↓ 840 ↓ . 1140 1140 . 140p ↓ 340p . 540p . 640p . 740p ↓ ↓ 940p 1140p 140 . 510 | Bedford {▲}
+↓ ↓ 910 . . ↓ . . 210p ↓ . . . . . ↓ ↓ 810p . . ↓ . ↓ | Stanford
+↓ ↓ 921 . . ↓ . . 221p ↓ . . . . . ↓ ↓ 821p . . ↓ . ↓ | Jct. 54 & 45
+↓ ↓ 934 . . ↓ . . 234p ↓ . . . . . ↓ ↓ 834p . . ↓ . ↓ | Bloomington Gate
+↓ ↓ 945 . . ↓ . . 245p ↓ . . . . . ↓ ↓ 845p . . ↓ . ↓ | N. O. Terminal
+↓ ↓ 957 . . ↓ . . 257p ↓ . . . . . ↓ ↓ 857p . . ↓ . ↓ | Crane
+↓ ↓ 1005 . . ↓ . . 305p ↓ . . . . . ↓ ↓ 905p . . ↓ . ↓ | Farlen
+↓ ↓ 1008 . . ↓ . . 308p ↓ . . . . . ↓ ↓ 908p . . ↓ . ↓ | Jct. Burns City & 45
+‖705 ↓ ‖1025 . . ↓ . . 325p ↓ . . . . . ↓ #850p 925p . . ↓ . ↓ | ar Loogootee
+735 ↓ 1040 . . ↓ . . 325p ↓ . . . . . ↓ 905p 925p . . ↓ . ↓ | lv Loogootee
+↓ ↓ 1053 . . ↓ . . 340p ↓ . . . . . ↓ ↓ 940p . . ↓ . ↓ | Montgomery
+800 ↓ 1105 . . ↓ . . 353p ↓ . . . . . ↓ 930p 953p . . ↓ . ↓ | Washington
+f ↓ 1130 . . ↓ . . 405p ↓ . . . . . ↓ f 1005p . . ↓ . ↓ | Petersburg
+f ↓ 1150 . . ↓ . . 430p ↓ . . . . . ↓ f 1030p . . ↓ . ↓ | Jct. SR 64 & SR 57
+f ↓ 1156 . . ↓ . . 450p ↓ . . . . . ↓ f 1050p . . ↓ . ↓ | Somerville
+f ↓ 1159 . . ↓ . . 456p ↓ . . . . . ↓ f 1056p . . ↓ . ↓ | Mackay
+f ↓ 1208p . . ↓ . . 459p ↓ . . . . . ↓ f 1059p . . ↓ . ↓ | Jct. SR 64 & SR 57
+f ↓ 1223p . . ↓ . . 508p ↓ . . . . . ↓ f 1108p . . ↓ . ↓ | Earl Jct.
+f ↓ 1227p . . ↓ . . 523p ↓ . . . . . ↓ f 1123p . . ↓ . ↓ | McCutcheon Jct.
+↓ 900 ↓ . . 1200p . . 527p 400p . . . . . 800p f 1127p . . 200 . 530 | Mitchell {▲}
+↓ 910 ↓ . . ‖1210p . . ↓ ‖410p . . . . . ‖810p ↓ ↓ . . 210 . 540 | ar Orleans {▲}
+↓ 925 ↓ . . 1240p . . ↓ 440p . . . . . 840p ↓ ↓ . . 210 . 610 | lv Orleans {▲}
+↓ 939 ↓ . . 1254p . . ↓ 454p . . . . . 854p ↓ ↓ . . 224 . 624 | Paoli {▲}
+↓ 956 ↓ . . 111p . . ↓ 511p . . . . . 911p ↓ ↓ . . 241 . 641 | West Baden {▲}
+↓ 959 ↓ . . 114p . . ↓ 514p . . . . . 914p ↓ ↓ . . 244 . 644 | French Lick {▲}
+↓ 1027 ↓ . . 142p . . ↓ 542p . . . . . 942p ↓ ↓ . . 312 . 712 | Hayesville
+↓ 1037 ↓ . . 152p . . ↓ 558p . . . . . 958p ↓ ↓ . . 328 . 728 | Jasper {▲}
+↓ 1056 ↓ . . 211p . . ↓ 611p . . . . . 1011p ↓ ↓ . . 341 . 741 | Huntingburg {▲}
+↓ 1113 ↓ . . 228p . . ↓ 628p . . . . . 1028p ↓ ↓ . . 357 . 758 | Dale {▲}
+↓ 1121 ↓ . . 236p . . ↓ 636p . . . . . 1036p ↓ ↓ . . 405 . 806 | Gentryville {▲}
+↓ 1152 ↓ . . 307p . . ↓ 707p . . . . . 1107p ↓ ↓ . . 435 . 837 | Boonville {▲}
+930 1230p 1240p . . 345p . . 540p 745p . . . . . 1145p 1100p 1140p . . 515 . 915 | ar Evansville, Ind. (CST) {▲}
+---
+945 1245p . . . 400p . . 600p . . . . . . 100 1115p 100 . . 730 . 945 | lv Evansville, Ind. (27)
+↓ 110p . . . 425p . . 625p . . . . . . 125 ↓ 125 . . 755 . 1010 | ar Henderson, Ky.
+↓ 200p . . . 520p . . 720p . . . . . . 215 ↓ 215 . . 845 . 1100 | ar Sturgis
+1115 240p . . . 600p . . 810p . . . . . . 245 1245 245 . . 925 . 1140 | ar Marion
+1215p 350p . . . 715p . . 915p . . . . . . 355 145 355 . . 1035 . 1250p | ar Paducah
+1245p 420p . . . 740p . . . . . . . . . 410 155 410 . . 1105 . 100p | lv Paducah
+130p 503p . . . 825p . . . . . . . . . 453 240 453 . . 1148 . 145p | ar Mayfield
+205p 545p . . . 905p . . . . . . . . . 534 315 534 . . 1230p . 225p | ar Fulton, Ky.
+220p 610p . . . 925p . . . . . . . . . 559 330 559 . . 1255p . 245p | ar Union City, Tenn.
+310p 713p . . . 1020p . . . . . . . . . 702 420 702 . . 158p . 338p | ar Dyersburg
+505p 945p . . . 1229 . . . . . . . . . 935 615 935 . . 430p . 555p | ar Memphis, Tenn. (27)
+1245 815 . . . 815 . . . . . . . . . 705p 1225p 705p . . 1155p . 1245 | ar Jackson, Miss. (94)
+100 900 . . . 900 . . . . . . . . . 815p 1245p 815p . . . . 100 | lv Jackson, Miss.
+314 1134 . . . 1134 . . . . . . . . . 1039p 319p 1039p . . . . 314 | ar McComb, Miss.
+449 125p . . . 125p . . . . . . . . . 1214 509p 1214 . . . . 449 | ar Hammond, La.
+635 335p . . . 335p . . . . . . . . . 200 700p 200 . . . . 635 | ar New Orleans, La. (94)
+---
+530p . . . . . . . . . . . . . . 1030 715 1030 . . 530p . 745p | lv Memphis, Tenn. (88)
+1114p . . . . . . . . . . . . . . 410p 1140 410p . . 1114p . 114 | ar Little Rock, Ark.
+220 . . . . . . . . . . . . . . 620p 320p 620p . . 220 . ↓ | ar Hot Springs, Ark.
+358 . . . . . . . . . . . . . . 956p 603p 956p . . 358 . 622 | ar Texarkana, Tex.
+1056 . . . . . . . . . . . . . . 429 1244 429 . . 1056 . 107p | ar Dallas
+1210p . . . . . . . . . . . . . . 650 430 650 . . 1210p . 355p | ar Ft. Worth
+517 . . . . . . . . . . . . . . 910p 930p 910p . . 517 . 908 | ar El Paso, Tex.
+520 . . . . . . . . . . . . . . 645p 645p 645p . . 520 . 650 | ar Los Angeles, Cal. (88)
