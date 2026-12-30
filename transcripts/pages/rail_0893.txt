@@ -1,0 +1,187 @@
+format: 2
+page: rail_0893
+printed: 883
+kind: timetable, equipment
+company: Southern Pacific Lines
+text: Coast Line between Los Angeles and San Francisco
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+
+[signs]
+* = Daily
+a = daily via Peerless Stages (rail tickets honored) Oakland Depot, 20th and San Pablo, San Jose-S. P. Station, connecting with Trains 75, 76, 96, 97, 98, 99
+c = stops on flag to take pay passengers for Watsonville Junction and beyond
+f = flag stop
+h = stops on flag to take pay passengers for Gilroy or beyond.
+● = Stops on signal to receive passengers for Salinas and beyond.
+♮ = Pacific Greyhound bus.
+■ = No local passengers carried between San Francisco and San Jose.
+♯ = Stops on signal to discharge passengers from Salinas and beyond.
+Ψ (trident) = Frequent Pacific Greyhound Bus service between Salinas (P. G. L. Station), Monterey and Fort Ord.
+▲ = Gateway to Hollywood, Beverly Hills, Santa Monica and Pasadena; taxi service available.
+★ = Regularly assigned cars are air-conditioned.
+
+[table 101] Coast Line between Los Angeles and San Francisco, Northbound
+at: 0.11 0.17 0.53 0.34
+clock: California Daylight Saving Time
+reads: down
+cols: | 71 99 97 69 75 75-73
+name 99 = Morning Daylight
+name 97 = Noon Daylight
+name 69 = Coaster
+name 75 = Lark
+name 75-73 = Oakland Lark
+| ^ (Union Station.) | AM AM PM PM PM PM
+| 0 Lve. Los Angeles | *600 *815 *1215p *755p *900p *900p
+| 6 Lve. Glendale {▲} | 620 833 1233p 815p 922p 922p
+| 103 Lve. Santa Barbara | 1000 1035 232p 1055p 1144p 1144p
+| 222 Lve. San Luis Obispo | 150p 1253p 452p 200 240 240
+| 356 Lve. Salinas | 555p 337p 735p 515 542 542
+| 364 Lve. Castroville | 606p - - - - -
+| 374 Lve. Watsonville Junc. | 640p - 758p 550 620 620
+| 423 Arr. San Jose | 755p 458p 856p 658 725 725
+---
+| 423 Lve. San Jose | . 505p/a520p a903p 747 a750 747
+| 460 Arr. Fruitvale | . 559p/. - 852 . 852
+| 463 Arr. Oakland (1st Street) | . 610p/. - 905 . 905
+| 466 Arr. Oakland Pier | . 625p/a720p a1040p 920 a940 920
+| 470 Arr. San Francisco (Mkt. St.) | . 650p/. . 950 . 950
+---
+| ^ | . . . . . AM
+| 423 Lve. San Jose | 810p 503p 858p 718 745 .
+| 470 Arr. San Francisco (3d Street.) | 930p 600p 955p 845 900 .
+| ^ | PM PM PM AM AM .
+
+[table 101-S] Coast Line between Los Angeles and San Francisco, Southbound
+at: 0.53 0.17 0.95 0.34
+clock: California Daylight Saving Time
+reads: down
+cols: | 98 72 96 70 76 74-76
+name 98 = Morning Daylight
+name 96 = Noon Daylight
+name 70 = Coaster
+name 76 = Lark
+name 74-76 = Oakland Lark
+| ^ (3d Street.) | AM AM PM *PM PM .
+| Lve. San Francisco | *815 *820 *1215p ■700p *900p .
+| Arr. San Jose | 908 930 106p ■805p 1003p .
+| ^ | . . . . . PM
+---
+| ^ | AM . AM . PM .
+| Lve. San Francisco (Mkt. St.) | ./*700 . . . . *800p
+| Lve. Oakland Pier | a700/725 . a1100 . a730p 828p
+| Lve. Oakland (1st Street) | ./739 . - . . 842p
+| Lve. Fruitvale | ./747 . - . . 850p
+| Arr. San Jose | a855/845 . a1250p . a925p 950p
+---
+| Lve. San Jose | 912 945 108p 815p 1012p 1012p
+| Lve. Watsonville Junc. | - 1115 205p 935p 1125p 1125p
+| Lve. Castroville | - 1131 - - - -
+| Lve. Salinas | 1035 1159 230p 1005p 1155p 1155p
+| Lve. San Luis Obispo | 120p 410p 514p 130 311 311
+| Arr. Santa Barbara | 337p 810p 730p 500 558 558
+| Arr. Glendale {▲} | 540p 1138p 935p 738 839 839
+| Arr. Los Angeles (Union Station.) | 600p 1201 955p 800 900 900
+| ^ | PM AM PM AM AM AM
+
+[equipment] No. 97-Noon Daylight. Daily. No. 99-Morning Daylight. Daily.
+Streamlined, Air-Conditioned Train. All seats should be reserved in advance. Passenger Agent and Porter Service, Radio, Chair Cars, Coffee Shop Car, Diner, Tavern Car, Parlor Observation Car. (Railroad owned.)
+Tickets Honored-Ask Agents.
+
+[equipment] No. 71-Daily.
+Coaches | Los Angeles to San Francisco
+
+[equipment] No. 69-Coaster. Daily.
+Full Lounge Car | ★ Los Angeles to San Francisco (for Pullman passengers)
+Standard Sleepers | ★ Los Angeles to San Francisco (Sections, Drawing-room, Compartments, Single Bedrooms)
+Tourist Sleepers | ★ Los Angeles to San Francisco
+Coaches | Los Angeles to San Francisco
+Dining Car | ★ Los Angeles to San Francisco
+News Agent Car | ★ Los Angeles to San Francisco (Sandwiches, Coffee, etc.)
+Tickets Honored-Ask Agents.
+
+[equipment] No. 75-Lark. (Streamlined.) Daily.
+Full Lounge Car | ★ Los Angeles to San Francisco. (Radio.)
+Standard Sleepers | ★ Los Angeles to San Francisco (Double Bedrooms, Roomettes, Drawing-rooms, Compartments, Sections.)
+Dining Car | ★ (For Dinner and Breakfast)
+Tickets Honored-Ask Agents.
+
+[equipment] No. 75-73-Oakland Lark. (Streamlined.) Daily.
+Standard Sleepers | ★ Los Angeles to Oakland (Roomettes, Double Bedrooms, Drawing-room, Compartment, Sections)
+Buffet-Lounge Sleeper | ★ Los Angeles to Oakland. (Dinner and Breakfast service.)
+Coach | San Jose to Oakland Pier
+Tickets Honored-Ask Agents.
+
+[equipment] No. 77-Del Monte. Daily.
+★ Parlor-Buffet Car (Railroad owned), Coaches, Smoker | Pacific Grove to San Francisco
+
+[equipment] No. 96-Noon Daylight. Daily. No. 98-Morning Daylight. Daily.
+Streamlined, Air-Conditioned Train. All seats should be reserved in advance. Passenger Agent and Porter Service, Radio, Chair Cars, Coffee Shop Car, Diner, Tavern Car, Parlor Observation Car. (Railroad owned.)
+Tickets Honored-Ask Agents.
+
+[equipment] No. 72-Daily.
+Coaches | San Francisco to Los Angeles
+
+[equipment] No. 70-Coaster. Daily.
+Full Lounge Car | ★ San Francisco to Los Angeles (for Pullman passengers)
+Standard Sleepers | ★ San Francisco to Los Angeles (Sections, Drawing-room, Compartments, Single Bedrooms)
+Tourist Sleepers | ★ San Francisco to Los Angeles
+Coaches | San Francisco to Los Angeles
+Dining Car | ★ San Francisco to Los Angeles
+News Agent Car | ★ San Francisco to Los Angeles (Sandwiches, Coffee, etc.)
+Tickets Honored-Ask Agents.
+
+[equipment] No. 76-Lark. (Streamlined.) Daily.
+Full Lounge Car | ★ San Francisco to Los Angeles. (Radio.)
+Standard Sleepers | ★ San Francisco to Los Angeles (Double Bedrooms, Roomettes, Drawing-rooms, Compartments, Sections.)
+Dining Car | ★ (For Dinner and Breakfast)
+Tickets Honored-Ask Agents.
+
+[equipment] No. 74-76-Oakland Lark. (Streamlined.) Daily.
+Standard Sleepers | ★ Oakland to Los Angeles (Roomettes, Double Bedrooms, Drawing-room, Compartment, Sections)
+Buffet-Lounge Sleeper | ★ (Dinner and Breakfast service) Oakland to Los Angeles
+Coach | Oakland Pier to San Jose
+Tickets Honored-Ask Agents.
+
+[equipment] No. 78-Del Monte. Daily.
+★ Parlor-Buffet Car (Railroad owned), Coaches, Smoker | San Francisco to Pacific Grove
+
+[table 102] Los Angeles, Santa Barbara, Del Monte
+at: 0.11 0.73 0.53 0.89
+clock: California Daylight Saving Time
+cols: 75-Bus 69-Bus 97-Bus 99-Bus | Bus-98 Bus-96 Bus-70 Bus-76
+PM PM PM AM | ^ LEAVE] [ARRIVE | PM PM AM AM
+*900p *755p *1215p *815 | Los Angeles | 600p 955p 800 900
+922p 815p 1233p 833 | lve Glendale {▲} arr | 540p 935p 738 839
+- 946p - - | lve Oxnard lve | - - 608 -
+●1055p 958p - - | lve Ventura arr | - - 554 ♯656
+1144p 1055p 232p 1035 | lve Santa Barbara arr | 337p 730p 500 558
+240 200 452p 1253p | lve San Luis Obispo lve | 120p 514p 130 311
+- 311 - - | lve Paso Robles arr | - - 1201 -
+542 515 735p 337p | arr Salinas lve | 1035 230p 1005p 1155p
+♮550 ♮550 ♮740p ♮345p | lve Salinas arr | ♮1016 ♮220p ♮1000p ♮1125p
+Ψ Ψ Ψ Ψ | arr Ord (Fort Ord) lve | Ψ Ψ Ψ Ψ
+♮630 ♮630 ♮820p ♮425p | arr Del Monte lve | ♮941 ♮140p ♮925p ♮1050p
+♮633 ♮633 ♮823p ♮433p | arr Monterey lve | ♮930 ♮133p ♮915p ♮1043p
+♮650 ♮650 ♮840p ♮450p | Pacific Grove | ♮910 ♮115p ♮855p ♮1025p
+AM AM PM PM | ^ ARRIVE] [LEAVE | *AM *PM *PM *PM
+
+[table 102a] San Francisco, San Jose, Del Monte, Pacific Grove
+at: 0.57 0.73 0.95 0.89
+clock: California Daylight Saving Time
+cols: 70-Bus 78 96-Bus 98-Bus | 77 Bus-99 Bus-97
+*PM PM PM AM | ^ LEAVE] (3d St.) [ARRIVE | AM PM PM
+■700p *400p *1215p *815 | San Francisco | 1035 600p 955p
+■721p h417p - - | Burlingame | 1010 - -
+■739p c437p - - | Palo Alto | 949 - -
+815p 506p 108p 912 | San Jose | 925 458p 856p
+935p 610p 205p - | Watsonville Junc. | 823 - 758p
+- 623p - - | arr Castroville lve | 806 - -
+- ♮625p - - | lve Castroville arr | ♮803 - -
+1005p ♮642p 230p 1035 | arr Salinas lve | ♮743 337p 735p
+♮1010p . ♮240p ♮1040 | lve Salinas arr | . ♮320p ♮725p
+Ψ f640p Ψ Ψ | Ord (Fort Ord) | f746 Ψ Ψ
+♮1050p 654p ♮320p ♮1125 | Del Monte | 737 ♮245p ♮650p
+♮1053p 657p ♮328p ♮1128 | Monterey | 735 ♮238p ♮640p
+♮1110p 705p ♮345p ♮1145 | Pacific Grove | *725 ♮220p ♮620p
+PM PM PM AM | ^ ARRIVE] [LEAVE | AM *PM *PM
+[note] Ord (Fort Ord): the times of 78 (f640p) and 77 (f746) are earlier than the Pacific Greyhound bus time at Salinas printed above them, as printed.

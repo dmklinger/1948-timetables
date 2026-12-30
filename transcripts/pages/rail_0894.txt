@@ -1,0 +1,214 @@
+format: 2
+page: rail_0894
+printed: 884
+kind: timetable
+company: Southern Pacific Lines
+text: California - Coast Line
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only.
+a = Stops to take standard sleeping car passengers.
+d = Stops on signal to receive passengers for Salinas and beyond.
+f = Flag stop to entrain or detrain passengers
+p (printed as a crossed p) = Daily via Peerless Stages, Oakland depot, 20th and San Pablo; San Jose-S. P. Station (rail tickets honored); connects with Trains 75, 76, 96, 97, 98, 99.
+q = Stops on signal to detrain passengers from Santa Barbara and beyond.
+v = Stops on signal to discharge passengers from Salinas and beyond.
+x = Stops on signal to discharge passengers from any station.
+y = Arrives 11 26 p.m.
+▲ = Gateway to Hollywood, Beverly Hills, Santa Monica and Pasadena; taxi service available.
+■ = Stops on signal to entrain passengers for Gilroy or beyond.
+◆ = Stops on signal to discharge passengers from Los Angeles and to receive passengers for San Francisco.
+⊡ = Stops on signal to discharge passengers from San Francisco and to receive passengers for Los Angeles.
+Ψ (trident) = Frequent Pacific Greyhound bus service between Salinas, Monterey and Fort Ord.
+♮ = Stops on signal to receive revenue passengers for Los Angeles and beyond
+● = Stops on signal to entrain passengers for Watsonville Jn. or beyond.
+♯ = Pacific Greyhound bus.
+◈ (diamond with a dot) = Pacific Greyhound bus connection made at Salinas
+◗ (half moon) = Stops on signal to discharge passengers from Los Angeles and beyond.
+□ = No local passengers carried between San Francisco and San Jose.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Additional Local Service between San Francisco and San Jose, see Table 110.
+[note] Holidays indicated are: New Year's Day, Washington's Birthday, Decoration Day, Fourth of July, Labor Day, Thanksgiving and Christmas.
+
+[table 103] San Francisco, Oakland, San Jose, Salinas, Santa Barbara, Ventura, Los Angeles. Southbound
+at: 0.09 0.17 0.53 0.83
+date: 1948-03
+clock: California Daylight Saving Time
+reads: down
+cols: | 98 72 96 70 74-76 76 78
+name 98 rows Chualar to Santa Margarita = Morning Daylight. All seats reserved in advance.
+name 96 rows Chualar to Santa Margarita = Noon Daylight. All seats reserved in advance.
+name 74-76 rows Metz to Templeton = Oakland Lark.
+name 76 rows King City to San Miguel = S. F. Lark.
+note 74-76 rows Guadalupe to Goleta = Sleeping Cars only.
+note 76 rows Guadalupe to Goleta = Sleeping Cars only.
+| ^ [LEAVE | AM AM PM *PM . PM PM
+| 0 San Francisco (Third St.) {+ ♁ rail-auto} | *815 *820 *1215p □700p . *900p *400p
+| 16 Burlingame {♁} | - 845 - □721p . a923p ■420p
+| 30 Palo Alto {+ ♁} | - 905 - □739p . a942p ●437p
+| 47 San Jose {+ ♁ rail-auto} arr | 908 930 106p □805p . 1003p 459p
+| ^ | [250] [250] . . . . .
+---
+| ^ (Market Street.) | AM/. AM AM . PM PM .
+| 0 San Francisco {+ ♁ rail-auto} lv | *700 *700 . . *800p . .
+| 4 Oakland Pier {+ ♁} | 725/p700 725 p1100 . 828p p730p .
+| 7 Oakland (First St.) {+ ♁ rail-auto} | 739/. 739 . . 842p . .
+| 10 Fruitvale {+ ♁} | 747/. 747 . . 850p . .
+| 47 San Jose {+ ♁ rail-auto} arr | 845/p855 845 p1250p . 950p p925p .
+| ^ | [98] [72] [96] [70] [76] [76] [78]
+---
+| 47 San Jose {rail-auto} lve | 912 945 108p 815p 1012p 1012p 506p
+| 67 Morganhill {♁} | - 1011 - - - - -
+| 71 San Martin {♁} | - ♮- - - - - -
+| 77 Gilroy {♁} | - 1025 - 901p - - 540p
+| 83 Sargent {♁} | - ♮1034 - - - - -
+| 97 Watsonville Junc. {♁} arr | - 1100 204p 928p 1117p 1117p 608p
+| 97 Watsonville Junc. lve | - 1115 205p 935p 1125p 1125p 610p
+| 107 Castroville {♁} arr | - 1131 - - - - 623p
+---
+| 107 Castroville lve | ◈ . ◈ ◈ . . 624p
+| 116 Ord (Fort Ord) arr | Ψ . Ψ Ψ . . f640p
+| 121 Del Monte {+} arr | ♯1125 . ♯320p ♯1050p . . 654p
+| 122 Monterey {+} arr | ♯1128 . ♯328p ♯1053p . . 657p
+| 124 Pacific Grove {+ ♁} | ♯1145 . ♯345p ♯1110p . . 705p
+| ^ [ARRIVE | AM . PM PM . . PM
+---
+| 107 Castroville lve | - 1131 - - - - ♯625p
+| 114 Salinas {+ ♁} | 1035 1159 230p 1005p 1155p 1155p ♯642p
+| 125 Chualar {♁} | - 1217p - - - - PM
+| 131 Gonzales {♁} | - 1224p - - - - .
+| 140 Soledad {♁} | - 1240p - - - - .
+| 148 Metz {♁} | - f1250p - - - - .
+| 160 King City {♁} | - 106p - 1057p - - .
+| 169 San Lucas {♁} | - 116p - - - - .
+| 179 San Ardo {♁} | - 129p - - - - .
+| 192 Bradley {♁} | - 146p - - - - .
+| 200 McKay | - ♮208p - - - - .
+| 203 San Miguel {♁} | - 215p - ⊡- - - .
+| 212 Paso Robles {+ ♁} | - 232p - 1201 - - .
+| 218 Templeton {♁} | - 240p - - - - .
+| 223 Atascadero | - 251p - - - - .
+| 232 Santa Margarita {♁} | - 310p - 1231 - - .
+| 248 San Luis Obispo {+ ♁} arr | 117p 355p 511p 120 302 302 .
+| 248 San Luis Obispo lve | 120p 410p 514p 130 311 311 .
+| 259 Pismo | - 447p - - - - .
+| 262 Oceano {♁} | - 455p - - - - .
+| 273 Guadalupe {+ ♁} | - 521p - 235 - - .
+| 284 Casmalia {♁} | - 539p - - - - .
+| 294 Tangair | - ♮609p - - - - .
+| 299 Surf {♁} | - 625p - 318 - - .
+| 307 Arlight | - f- - - - - .
+| 321 Concepcion {♁} | - f702p - - - - .
+| 336 Gaviota {♁} | - 721p - - - - .
+| 351 Naples {♁} | - ♮740p - - - - .
+| 359 Goleta {♁} | - f751p - - - - .
+| 367 Santa Barbara {+ ♁} arr | 337p 810p 730p 500 558 558 .
+| 367 Santa Barbara {rail-auto} lve | 342p 825p 733p 510 610 610 .
+| 378 Carpinteria {♁} | - 845p - - - - .
+| 394 Ventura {+ ♁ rail-auto} | - 918p - 554 v656 v656 .
+| 399 Montalvo {♁} | - - - - - - .
+| 404 Oxnard {+ ♁} | - 937p - 608 - - .
+| 413 Camarillo {♁} | - 1002p - ♮618 - - .
+| 423 Moorpark {♁} | - f1028p - - - - .
+| 434 Santa Susana {♁} | - f1044p - - - - .
+| 442 Chatsworth {♁} | - f1056p - - - - .
+| 446 Northridge {♁} | - 1106p - - - - .
+| 459 Burbank {♁} | - f1124p - - - - .
+| 464 Glendale {▲ ♁ rail-auto} | 540p 1138p 935p 738 839 839 .
+| 470 Los Angeles (Union Station.) {+ ♁ rail-auto} | 600p 1201 955p 800 900 900 .
+| ^ [ARRIVE | PM AM PM AM AM AM .
+
+[table 103-N] San Francisco, Oakland, San Jose, Salinas, Santa Barbara, Ventura, Los Angeles. Northbound
+at: 0.54 0.17 0.96 0.83
+date: 1948-03
+clock: California Daylight Saving Time
+reads: down
+cols: | 71 99 97 69 75 75-73 77
+name 99 rows Santa Margarita to Chualar = Morning Daylight. All seats reserved in advance.
+name 97 rows Santa Margarita to Chualar = Noon Daylight. All seats reserved in advance.
+name 75 rows Gaviota to Guadalupe = S. F. Lark.
+name 75-73 rows Gaviota to Oceano = Oakland Lark.
+note 75 rows Atascadero to Gonzales = Sleeping Cars only.
+note 75-73 rows Atascadero to Gonzales = Sleeping Cars only.
+| ^ [LEAVE | AM AM PM PM PM PM .
+| Los Angeles (Union Sta.) | *600 *815 *1215p *755p *900p *900p .
+| Glendale {▲} | 620 833 1233p 815p 922p 922p .
+| Burbank | f632 - - - - - .
+| Northridge | f650 - - - - - .
+| Chatsworth | f703 - - - - - .
+| Santa Susana | f726 - - - - - .
+| Moorpark | f754 - - - - - .
+| Camarillo | f810 - - - - - .
+| Oxnard | 829 - - 937p - - .
+| Montalvo | f835 - - - - - .
+| Ventura | 851 - - 1001p d1055p d1055p .
+| Carpinteria | 925 - - - - - .
+| Santa Barbara arr | 945 1030 228p 1045p 1137p 1137p .
+| Santa Barbara lve | 1000 1035 232p 1055p 1144p 1144p .
+| Goleta | f1016 - - - - - .
+| Naples | x1025 - - - - - .
+| Gaviota | 1048 - - - - - .
+| Concepcion | f1106 - - - - - .
+| Arlight | f- - - - - - .
+| Surf | 1205p - - 1231 - - .
+| Tangair | x1212p - - - - - .
+| Casmalia | 1226p - - - - - .
+| Guadalupe | 1253p - - 112 - - .
+| Oceano | 109p - - - - - .
+| Pismo | 110p - - - - - .
+| San Luis Obispo arr | 135p 1250p 447p 150 228 228 .
+| San Luis Obispo lve | 150p 1253p 452p 200 240 240 .
+| Santa Margarita | 232p - - 246 - - .
+| Atascadero | 245p - - - - - .
+| Templeton | 253p - - - - - .
+| Paso Robles | 305p - - 311 - - .
+| San Miguel | 315p - - ◆- - - .
+| McKay | ◗- - - - - - .
+| Bradley | 349p - - - - - .
+| San Ardo | 408p - - - - - .
+| San Lucas | 420p - - - - - .
+| King City | 435p - - 416 - - .
+| Metz | f447p - - - - - .
+| Soledad | 501p - - - - - .
+| Gonzales | 511p - - - - - .
+| Chualar | 520p - - - - - *AM
+| Salinas | 555p 337p 735p 515 542 542 ♯743
+| Castroville arr | 606p - - - - - ♯803
+---
+| ^ [LEAVE | . *PM *PM . . . AM
+| Pacific Grove | . ♯220p ♯620p . . . *725
+| Monterey | . ♯238p ♯640p . . . 735
+| Del Monte | . ♯245p ♯650p . . . 737
+| Ord (Fort Ord) | . Ψ Ψ . . . f746
+| Castroville arr | . ◈ ◈ . . . 806
+---
+| Castroville lve | 606p - - - - - 806
+| Watsonville Junc. ar | 626p - 757p 540 608 608 821
+| Watsonville Junc. lv | 640p - 758p 550 620 620 823
+| Sargent | ◗- - - - - - -
+| Gilroy | 715p - - 622 - - 851
+| San Martin | ◗- - - - - - -
+| Morganhill | 728p - - - - - -
+| San Jose arr | 755p 458p 856p 658 725 725 925
+---
+| ^ | . [255] [Bus] [73] [Bus] [73] .
+note 99 = The second half of the column, below 255, is headed Bus.
+| San Jose lve | . *505p/p520p p903p *747 p750 *747 .
+| Fruitvale | . 559p/. . 852 . 852 .
+| Oakland (First St.) | . 610p/. . 905 . 905 .
+| Oakland Pier | . 625p/p720p p1040p 920 p940 920 .
+| San Francisco (Market Street.) arr | . 650p/. PM 950 AM 950 .
+| ^ [ARR. | . PM . AM . AM .
+---
+| ^ | [71] [99] [97] [69] [75] . [77]
+| San Jose lve | 810p 503p 858p 718 745 . 930
+| Palo Alto | 837p - - 745 809 . 949
+| Burlingame | 901p - - 814 q829 . 1010
+| San Francisco (Third Street.) arr | 930p 600p 955p 845 900 . 1035
+| ^ [ARR. | PM PM PM AM AM . AM

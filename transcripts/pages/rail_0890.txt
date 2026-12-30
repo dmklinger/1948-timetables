@@ -1,0 +1,239 @@
+format: 2
+page: rail_0890
+printed: 880
+kind: timetable
+company: Southern Pacific Lines
+text: Texas Lines
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Stops on flag to receive or discharge revenue passengers.
+b = Stops on flag to receive or discharge revenue passengers only to and from Houston and Dallas or beyond; no baggage handled to or from this station.
+f = Flag stop.
+p (printed as a crossed p) = Will entrain or detrain revenue passengers to or from Ennis to Dallas, College Station, Houston or beyond. No baggage will be checked to or from Ennis; will be handled on other train.
+x = Stops to receive revenue passengers for Houston.
+y = Arrives Flatonia 12 30 p.m. and connects with No. 5 Argonaut leaving Flatonia 12 45 p.m. for San Antonio, El Paso and west. No. 51 will be held one hour for through passengers on No. 5-Argonaut.
+z = Arrives 5 05 p.m. and connects at Flatonia with Train 6 Argonaut arriving Flatonia 5 20 p.m. from California, El Paso and San Antonio to Houston and New Orleans.
+þ = Stops on flag to leave revenue passengers from stations west of Hempstead that are regular or flag stops.
+Ψ (trident) = Stops on flag to take revenue passengers for stations west of Hempstead that are regular or flag stops.
+♯ = Stops to leave from points on Fort Worth Subdivision.
+● = Daily, Texas Bus Lines, between Galveston and Houston.
+□ = Stops on flag to receive revenue passengers for Houston or to discharge revenue passengers from Navasota and west.
+♮ = Motor train.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD - Central time.
+[note] For Through Car Service, see pages 860 and 861. (printed sideways beside table 63)
+
+[table 63] Houston-Fort Worth-Dallas. Double Daily STREAMLINED Service - "SUNBEAM" and "HUSTLER."
+at: 0.12 0.17 0.64 0.72
+date: 1946-05-19
+clock: Central
+cols: 1-45 1-17 5-13 3-43 3-15 | 16-4 42-4 14-6 46-2 18-2
+name 1-17 rows Cypress to Waller = The Owl.
+name 5-13 = Streamlined Sunbeam. (printed sideways beside the column)
+name 14-6 = Streamlined Sunbeam. (printed sideways beside the column)
+name 3-15 rows Fairbanks to Prairie View = Hustler.
+name 16-4 rows Fairbanks to Waller = Hustler.
+name 18-2 rows Fairbanks to Navasota = The Owl.
+note 1-45 rows Howth to Bryan = To Austin.
+note 3-43 rows Howth to Bryan = To Austin.
+note 42-4 rows Howth to Bryan = From Austin.
+note 46-2 rows Howth to Bryan = From Austin.
+AM AM PM PM PM | ^ | AM AM AM PM PM
+*1130 *1130 *1100p *800p *800p | 0 lve New Orleans, Union Station {+ rail-auto} arr | 645 645 730 415p 415p
+755p 755p 910 650 650 | 363 arr Houston {+} lve | *800p *800p *940p *745 *745
+---
+PM PM *PM *AM *AM | ^ LEAVE] ARRIVE | PM PM PM AM AM
+*545p *545p ●200p ●545 ●545 | 0 Galveston {+} | ●430p ●910p ●1155p ●730 945
+730p 730p ●400p ●745 ●745 | 57 arr Houston {+} lve | ●245p ●730p ●1015p ●545 *800
+---
+PM PM PM AM AM | ^ | PM PM PM AM AM
+*1135p *1130p *445p *805 *800 | 0 lve Houston (Grand Central Sta.) {+ ♁} arr | 205p 645p 925p 515 630
+f1157p - - 824 Ψ | 11 Fairbanks | þ 623p - f451 ♯-
+f1216 - - f839 - | 25 Cypress | - 606p - f432 ♯-
+f1229 - - 852 Ψ | 34 Hockley | þ 555p - f420 ♯-
+f1237 - - 859 Ψ | 40 Waller | þ 547p - f413 ♯-
+f1243 f1223 - f905 Ψ | 44 Prairie View {+} | xþ 540p - f406 f534
+1255 1235 - 915 853 | 49 Hempstead {+ ♁} | f108p *530p - *355 □
+AM - - AM - | 54 Howth | - PM - AM ♯-
+. - - . a- | 61 Courtney | a- . - . ♯-
+. 108 - . 917 | 70 Navasota {+ ♁} | 1243p . - . 504
+. - - . a- | 79 Millican | a- . - . ♯-
+. - - . a- | 87 Wellborn | a- . - . ♯-
+. 146 b612p . 950 | 94 College Station {+ ♁} | 1210p . b754p . 427
+. 200 - . 1000 | 98 Bryan {+ ♁} | 1156 . - . 415
+. - - . a- | 106 Benchley | a- . - . ♯-
+. 230 - . 1025 | 119 arr Hearne {+ ♁} lve | 1130 . - . 340
+. 240 - . 1025 | 119 lve Hearne arr | 1130 . - . 335
+. 255 - . 1036 | 127 Calvert {+ ♁} | 1116 . - . 321
+. - - . - | 136 Hammond | - . - . ♯-
+. 330 - . 1100 | 141 Bremond {+ ♁} | 1100 . - . 303
+. f346 - . f1113 | 152 Kosse {♁} | f1042 . - . f238
+. 357 - . f1122 | 160 Thornton {♁} | f1031 . - . 228
+. 412 - . 1135 | 168 Groesbeeck {+ ♁} | 1020 . - . 217
+. 432 - . 1150 | 180 Mexia {+ ♁} | 1003 . - . 157
+. f442 - . 1159 | 187 Wortham {+ ♁} | 952 . - . f138
+. - - . f1210p | 197 Richland | f941 . - . ♯-
+. - - . - | 203 Angus | - . - . ♯-
+. 520 - . 1228p | 209 Corsicana {+ ♁} | 928 . - . 113
+. - - . a- | 220 Rice | a- . - . ♯-
+. - - . a- | 224 Alma | a- . - . ♯-
+. 545 p- . 1255p | 230 arr Ennis {+ ♁} lve | 900 . p- . 1235
+---
+. 605 . . . | 230 lve Ennis arr | . . . . 1205
+. 800 . . . | 285 Ft. Worth (Un. Depot) {+ rail-auto} | . . . . *1015p
+. AM . . . | ^ ARRIVE] [LEAVE | . . . . PM
+---
+. 600 - . 100p | 230 lve Ennis arr | 855 . - . 1220
+. - - . - | 232 Garrett {♁} | - . - . -
+. - - . f111p | 237 Palmer {♁} | f844 . - . -
+. - - . f121p | 245 Ferris {♁} | f835 . - . -
+. - - . a- | 253 Hutchins | a- . - . -
+. 655 910p . 150p | 264 arr Dallas (Union Station) {+ ♁ rail-auto} lve | *810 . *500p . *1130p
+. AM PM . PM | ^ | AM . PM . PM
+<< Freight Service only.
+. . . . . | 264 Dallas | . . . . .
+. . . . . | 276 Richardson | . . . . .
+. . . . . | 281 Plano | . . . . .
+. . . . . | 287 Allen | . . . . .
+. . . . . | 295 McKinney | . . . . .
+. . . . . | 304 Mims | . . . . .
+. . . . . | 312 Van Alstyne | . . . . .
+. . . . . | 318 Howe | . . . . .
+. . . . . | 328 Sherman | . . . . .
+. . . . . | 337 Denison | . . . . .
+>>
+
+[note] "HUSTLER" Streamlined Equipment HOUSTON-DALLAS and Intermediates.
+[note] "HUSTLER" Streamlined Equipment DALLAS-HOUSTON and Intermediates.
+
+[table 64] Waco and Yoakum
+at: 0.12 0.72 0.36 0.95
+date: 1948-01-25
+clock: Central
+cols: 51 | 52
+♮AM | ^ (Union Sta.) | ♮PM
+*800 | 0 lv Waco {+ ♁} ar | 1015p
+844 | 22 Chilton | 926p
+856 | 28 Lott {♁} | 913p
+905 | 33 Travis | 902p
+915 | 38 Rosebud {+ ♁} | 853p
+923 | 42 Burlington | 843p
+930 | 45 Ben Arnold | 835p
+946 | 53 Cameron {+ ♁} | 818p
+1016 | 68 Rockdale {+ ♁} | 743p
+f1032 | 76 Hicks | f725p
+1038 | 80 Tanglewood | 720p
+1050 | 86 Lexington | 707p
+1109 | 96 Lincoln | 646p
+1125 | 104 Giddings {+ ♁} | 630p
+f1135 | 110 Northrup | f616p
+f1146 | 117 Winchester | f605p
+f1155 | 122 West Point {♁} | f556p
+f1214p | 132 Mulldoon | f541p
+y1240p | 142 Flatonia {+ ♁} | z525p
+1257p | 150 Moulton {♁} | 450p
+114p | 160 Shiner {+ ♁} | 433p
+135p | 171 Yoakum {+ ♁} | *410p
+PM | ^ ARR. [LVE. | PM
+
+[table 65] San Antonio and Kerrville
+at: 0.36 0.72 0.65 0.90
+clock: Central
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 San Antonio | .
+. | 10 Robards | .
+. | 14 Shavano | .
+. | 16 Beckmann | .
+. | 19 Viva | .
+. | 21 Leon Springs | .
+. | 22 Camp Stanley | .
+. | 32 Boerne | .
+. | 37 Spanish Pass | .
+. | 45 Waring | .
+. | 52 Comfort | .
+. | 60 Center Point | .
+. | 68 Legion | .
+. | 71 Kerrville | .
+
+[table 67] Gonzales and Harwood
+at: 0.64 0.17 0.95 0.23
+date: 1948-01-25
+clock: Central
+cols: 218 216 | 217 219
+kind 218,216,217,219 = Mixed
+PM PM | ^ LEAVE] [ARRIVE | PM PM
+†400p †1240p | 0 Gonzales {+ ♁} | 155p 515p
+430p 110p | 12 Harwood | †125p †445p
+PM PM | ^ ARRIVE] [LEAVE | PM PM
+
+[table 68] Houston, Victoria and San Antonio
+at: 0.64 0.23 0.95 0.45
+date: 1947-12-14
+clock: Central
+cols: 301 | 302
+. | ^ LEAVE] [ARRIVE | .
+*720{AM} | 0 Houston {+ ♁} | 420p{PM}
+f753{»} | 17 Missouri City | f340p{»}
+803{»} | 24 Sugar Land {+ ♁} | 327p{»}
+814{»} | 32 Richmond | 315p{»}
+823{»} | 37 Rosenberg {+ ♁} | 310p{»}
+914{»} | 63 Wharton {+ ♁} | 225p{»}
+1100{AM} | 129 arr Victoria {+ ♁} lve | 1225p{PM}
+---
+*1110{AM} | 129 lve Victoria arr | 1201p{PM}
+1131{»} | 140 Nursery | 1131{AM}
+f1141{AM} | 146 Thomaston | f1120{»}
+1201p{PM} | 157 Cuero {+ ♁} | 1057{»}
+1228p{»} | 171 Westhoff | 1037{»}
+1250p{»} | 184 Smiley | 1016{»}
+105p{»} | 192 Nixon | 1002{»}
+f113p{»} | 197 Pandora | f953{»}
+126p{»} | 204 Stockdale | 940{»}
+f136p{»} | 211 Sutherland Springs | f927{»}
+146p{»} | 217 Lavernia | 915{»}
+240p{PM} | 243 San Antonio (So. Pac. Sta.) {+ ♁} | *830{AM}
+. | ^ ARR.] [LVE. | .
+
+[table 69] Bremond and Waco
+at: 0.64 0.45 0.95 0.59
+date: 1948-03
+clock: Central
+cols: 3-15 1-65 | 16-4 66-2
+PM AM | ^ LEAVE] ARRIVE | AM PM
+*800p *1130 | New Orleans (Un. Sta.) {+} | 645 415p
+●545 *545p | Galveston {+} | ●430p 945
+*800 *1130p | lve Houston {+} arr | 205p 630
+Bus Mix | ^ | Bus Mix
+AM AM | ^ | AM PM
+kind 3-15 rows Bremond to Waco = Bus
+kind 16-4 rows Bremond to Waco = Bus
+kind 1-65 rows Bremond to Waco = Mixed
+kind 66-2 rows Bremond to Waco = Mixed
+*1105 *335 | 0 lve Bremond {+ ♁} arr | 1050 1150p
+1118 f355 | 9 Reagan | 1037 f1125p
+1135 435 | 18 Marlin {+ ♁} | 1020 1050p
+1148 f500 | 25 Perry | 1007 f956p
+1155 f515 | 29 Riesel | 1000 f944p
+f- f535 | 35 Harrison | f- f926p
+1225p 630 | 44 Waco (Union Sta.) {+ ♁} | *930 *900p
+PM AM | ^ ARR.] [LVE. | AM PM
+
+[table 70] Dayton and Baytown
+at: 0.64 0.59 0.95 0.67
+clock: Central
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Dayton, Tex. | .
+. | 7 Esperson | .
+. | 14 Mont Belvieu | .
+. | 20 Cedar Bayou | .
+. | 23 Goose Creek | .
+. | 25 Baytown | .
