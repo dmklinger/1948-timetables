@@ -9,7 +9,7 @@ import json,re
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
-import clocks; from printed_names import taken
+import clocks,misprint; from printed_names import taken
 R=Path(__file__).resolve().parent.parent; IN=R/'data/parsed'
 def has(n): return (IN/f'{n}.json').exists() and not (n.startswith('rail') and int(n[5:9])<80)      # the pages of the airlines come with Step 2
 def names(): return {p.stem for p in IN.glob('*.json') if has(p.stem)}
@@ -20,7 +20,6 @@ PLACES={(p,re.sub(r'\W+',' ',n).strip().lower()):to for l in (R/'tools/places_on
 def placed(page,table,*names):
     """the place that places_on_page.txt has for a town of this page: 'Louisville' on p. 684 is the one in Georgia"""
     return next((to for n in names if n for p in(f'{page}/{table}',page) if (to:=PLACES.get((p,re.sub(r'\W+',' ',re.sub(r'\{[^}]*\}|\([^)]*(?:time|T\.)\)','',n)).strip().lower())))),None)
-MEANT={tuple(f[:3]):f[3] for l in (R/'tools/misprints.txt').read_text(encoding='utf8').splitlines() if l.strip() and l[0]!='#' for f in [l.split(' | ')]}
 def one(x,trips):
     """the pieces of a numbered train between rows of dots, in one: Denver 2:00 | . . . | Bond 6:50 | Glenwood Springs 8:30. The parser found that the clock runs on under the same number; a town that stands alone between dots would be lost further on. Not where something else of the column stands between them (a bus, a branch), nor where a town comes twice"""
     if x.get('mode') not in(None,'bus') or x.get('change') or not x.get('number') and not(x.get('mode')=='bus' and 'meets' in x) or len(x['segments'])<2: return x['segments']
@@ -56,7 +55,7 @@ def load(n,P=None):
             if freight(x): st['freight']+=1; continue
             if x.get('mode')=='air': st['air']+=1; continue      # 'Havana (Pan-Am. Airways) 2:00 PM' in the column of a train: it stays in data/parsed, and comes with the timetables of the air (Step 2)
             n_=len(x['segments']); x=dict(x,segments=one(x,t['trips'])); st['pieces of a train in one']+=n_-len(x['segments']); calls=[c for s in x['segments'] for c in s]
-            if to:=MEANT.get((f"{n[5:]}/{t.get('table')}",x.get('number'),x.get('direction'))): x['number']=to
+            if to:=misprint.NUMBERS.get((f"{n}/{t.get('table')}",x.get('number'),x.get('direction'))): x['number']=to
             w=x.get('meets',x.get('branch')); host=new.get(w) if type(w) is int and w!=i else None
             for c in calls:
                 if P:

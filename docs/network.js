@@ -63,7 +63,7 @@ export class Network {
     this.lats = Float64Array.from(this.places, p => p.lat ?? NaN); this.lons = Float64Array.from(this.places, p => p.lon ?? NaN); this.cos_ = this.lats.map(v => Math.cos(v / 2 * RAD)); this.sin_ = this.lats.map(v => Math.sin(v / 2 * RAD));      // the cosine of the mean of two latitudes, without working it out each time: miles() is called a billion times in a rebuild
     this.tables = raw.tables; this.ops = raw.ops; this.names = raw.names; if (runs) raw = { ...raw, nt: raw.nt.concat(runs.nt), no: raw.no.concat(runs.no), dy: raw.dy.concat(runs.dy), cf: raw.cf.concat(runs.cf), tb: raw.tb.concat(runs.tb) }; this.titles = raw.nm; this.titleOf = raw.nt; for (const x of runs?.nn || []) this.titleOf[x] = 0; this.unsaid = new Map(); this.no = raw.no.map((v, x) => String(v).startsWith('~') ? (this.unsaid.set(x, v), 0) : v); this.days = raw.dy; this.dayList = raw.days; this.conf = raw.cf; this.tableOf = raw.tb;
     this.hung = new Map(); this.apart_ = new Set(runs?.o || []); for (const [x, y, to, days] of raw.tl || []) { (this.hung.get(y) || this.hung.set(y, []).get(y)).push({ x, to: !!to, days }); this.apart_.add(x); }      // connections printed above or below a bus in its column: lines of their own, not part of its way
-    this.made = new Map(raw.made || []); this.shifted = new Map(); for (const [t, ...s] of raw.moved || []) (this.shifted.get(t) || this.shifted.set(t, []).get(t)).push(s); this.meets = raw.bus || []; this.crossings = new Map(); for (const [a, b, kind, firms, not, most = DAY] of raw.x || []) for (const k of [`${a},${b}`, `${b},${a}`]) (this.crossings.get(k) || this.crossings.set(k, []).get(k)).push({ kind, firms: new Set(firms), not: !!not, most });
+    this.made = new Map(raw.made || []); this.shifted = new Map(); for (const [t, ...s] of raw.moved || []) (this.shifted.get(t) || this.shifted.set(t, []).get(t)).push(s); this.wrong = raw.wrong || []; this.meets = raw.bus || []; this.crossings = new Map(); for (const [a, b, kind, firms, not, most = DAY] of raw.x || []) for (const k of [`${a},${b}`, `${b},${a}`]) (this.crossings.get(k) || this.crossings.set(k, []).get(k)).push({ kind, firms: new Set(firms), not: !!not, most });
     const n0 = raw.n.length, m0 = raw.p.length, n = n0 + (runs ? runs.c.length : 0), m = m0 + (runs ? runs.c.reduce((k, l) => k + l.length, 0) : 0);
     this.start = new Int32Array(n + 1); this.P = new Int32Array(m); this.P.set(raw.p); this.T = new Int32Array(m); this.F = new Uint16Array(m); this.tripOf = new Int32Array(m); this.board = new Uint8Array(m);
     let c = 0;
@@ -630,6 +630,14 @@ export class Network {
     for (const r of this.tablesOf(x)) { const at = new Set(); for (let c = this.start[r]; c < this.start[r + 1]; c++) if (this.P[c] >= 0) at.add(this.places[this.P[c]].state); for (const [state, off, day] of this.shifted.get(this.tableOf[r]) || []) if (at.has(state)) { const k = (day ? 'day ' : off > 0 && zone[state] < home[state] ? 'standard ' : 'zone ') + off; (by.get(k) || by.set(k, new Set()).get(k)).add(stateName[state]); } }
     return [...by].map(([k, l]) => { const [how, off] = k.split(' '), names = [...l].sort(), where = names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names.at(-1) : names[0];
       return `The guide prints this ${kind} by ${{ day: 'daylight', standard: 'standard' }[how] || 'the next zone\u2019s'} time in ${where}. Most places there are printed by ${{ day: 'standard', standard: 'daylight' }[how] || 'their own'} time, so its times there are ${Math.abs(off) > 60 ? 'two hours' : 'an hour'} ${off < 0 ? 'earlier' : 'later'} here.`; }).join(' ');
+  }
+  /** What is said of one for which the guide has a time that is a misprint beyond doubt (tools/misprints.txt), so that another stands here; '' for all others. */
+  misprint(x) {
+    const out = new Set(); for (const r of this.wrong.length ? this.tablesOf(x) : []) for (const [t, no, town, at, says] of this.wrong) if (t === this.tableOf[r] && (!no || String(this.no[r]).split('@')[0] === no)) {
+      let here = !town; for (let c = this.start[r]; c < this.start[r + 1] && !here; c++) here = this.stopName(c).startsWith(town) && [0, 60, DAY - 60].includes(mod(this.T[c] - at));      // an hour off where the state went by another clock
+      if (here) out.add(says);
+    }
+    return [...out].join(' ');
   }
   /** 'Broadway Limited', or '' */
   title(x) { return this.titles[this.titleOf[x]] || ''; }

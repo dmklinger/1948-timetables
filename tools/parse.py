@@ -12,7 +12,7 @@ Every trip says where it stands ('at': table, columns, lines of the transcript),
 import json,os,re,sys
 from collections import Counter,defaultdict
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parent)); import clocks; from meaning import meaning,train,firm as firm_of,days as days_in,SHORT,STAR
+sys.path.insert(0,str(Path(__file__).resolve().parent)); import clocks,misprint; from meaning import meaning,train,firm as firm_of,days as days_in,SHORT,STAR
 R=Path(__file__).resolve().parent.parent; IN=Path(os.environ.get('BASELINE') or R/'baseline/pages'); OUT=Path(os.environ.get('PARSED') or R/'data/parsed')
 MON={m:i+1 for i,m in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split())}; CLOCK=re.compile(r'(?i)\b(eastern|central|mountain|pacific|atlantic)\b\.?\s*(standard|daylight)?'); BUSROW=re.compile(r'(?i)[({](?:motor )?(?:bus|coach|motor coach|via bus|by bus)[)};]')      # 'Laurel (Fort Meade Bus)' is a station of the train
 ROAD=re.compile(r'(?i)\bR\. ?R\b|\bR(?:ail)?wa?ys?\b|\bRy\b|\bRail(?:road|way)\b|\bLines?\b|\b[A-Z]\. ?(?:& ?)?[A-Z]\. ?&? ?[A-Z]\.')
@@ -256,7 +256,7 @@ def table(P,t,i,far):
         if t['layout']!='departures' and len(v:=[x['min'] for r in rows if r['type']=='stop' for x in r.get('cells',[]) if x['c']==c and x['t']=='time'])>5:      # which way it is read shows in its own times: hardly one of them may go back
             down_=sum((b-a)%1440>720 for a,b in zip(v,v[1:])); up_=sum((a-b)%1440>720 for a,b in zip(v,v[1:]))
             if (up_ if up else down_)>.6*len(v) and (down_ if up else up_)<.25*len(v): up=not up; turned.append(c)
-        L=[(r,next((x for x in r['cells'] if x['c']==c),None)) if 'cells' in r else (r,None) for r in rows]; L=L[::-1] if up else L; L=twelve(L) if t['layout']!='departures' else L
+        L=[(r,next((x for x in r['cells'] if x['c']==c),None)) if 'cells' in r else (r,None) for r in rows]; L=L[::-1] if up else L; L=misprint.amend(L,f"{P['page']}/{t['id'] or ''}",col['head'],c); L=twelve(L) if t['layout']!='departures' else L
         part=[(l,a['text']) for a in of(c,'kind') if a.get('rows') and (l:=beside_rows(rows,a['rows'],True))]; UNFOUND.update((P['page'],t['id'],a['rows']) for a in of(c,'kind') if a.get('rows') and not beside_rows(rows,a['rows'],True))      # 'rows Niagara Falls to Welland = Motor Bus' says nothing of the rest of the column
         kinds=' '.join(a['text'] for a in of(c,'kind') if not (a.get('rows') and beside_rows(rows,a['rows'],True))); said=meaning(kinds); kind=next((v for k,v in KIND.items() if k in kinds.lower()),None); col_by='bus' if re.search(r'(?i)\b(bus|motor coach)\b',kinds+' '+col['head']) else 'ship' if re.search(r'(?i)\b(ship|steamer|steamship)\b',kinds) else None
         pieces=[]; cur=None; over=None; number=None if col['head']=='-' else col['head']; num=number; gap=True; last=prior=None; lasts={}; fresh=ruled=road=over_road=False; flags=[]; spare=[]
@@ -294,7 +294,7 @@ def table(P,t,i,far):
             here_=' '.join(k for (a,b),k in part if a<=r['line']<=b)
             if here_ and not way: way='bus' if re.search(r'(?i)\b(bus|motor coach)\b',here_) else 'ship' if re.search(r'(?i)\b(ship|steamer|steamship|yacht|boat)\b',here_) else 'ferry' if re.search(r'(?i)\bferry\b',here_) else None
             link=next((m['change'] for m in ms if m.get('change')),None) or ('?' if any(m.get('connection') for m in ms) or r['line'] in off_way and not way else None)
-            q=dict(stop=r['stop']['name'],printed=x['raw'],time=f"{x['min']//60:02}:{x['min']%60:02}",line=r['line'])
+            q=dict(stop=r['stop']['name'],printed=x['raw'],time=f"{x['min']//60:02}:{x['min']%60:02}",line=r['line'],**({'misprint':x['misprint']} if 'misprint' in x else {}))
             if info[r['line']]['group']: q['group']=info[r['line']]['group']
             if r['stop'].get('means'): q['means']=r['stop']['means']
             at=r['stop'].get('at_right') if col['side']=='right' and 'at_right' in r['stop'] else r['stop'].get('at')
@@ -483,4 +483,5 @@ if __name__=='__main__':
                 print('\n',t['table'],t['title'],t['effective'],t['timezone'],t['operator'])
                 for x in t['trips']: print('  ',x['number'],x.get('mode','train'),x['days'],x['direction'],x.get('operator',''),f"meets {x['meets']}" if 'meets' in x else '',x.get('change',''),' || '.join(' '.join(f"{q['stop'][:14]} {q['time']}{'~' if q.get('by')=='ferry' else ''}" for q in (s if len(s)<5 else s[:2]+s[-2:])) for s in x['segments'])[:230])
     if UNFOUND: print('rows that a kind names and the table has not:',*list(UNFOUND)[:20])
+    if left:=[k for k in misprint.UNUSED if k[0].split('/')[0] in N]: print('misprints that no page has:',*left)
     print(dict(C)); sys.exit(bool(C['lost'] or C['twice']))
