@@ -1,0 +1,222 @@
+format: 2
+page: rail_1049
+printed: 1039
+kind: timetable
+company: Burlington Lines
+text: The National Park Line
+text: The Colorado and Southern Railway Company; Fort Worth and Denver City Railway Company; The Wichita Valley Railway Company
+text: Burlington Route. Everywhere West
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday.
+¶ = Daily, except Monday
+§ = Sunday only.
+a = Runs Monday, Wednesday and Friday.
+b = Runs Tuesday, Thursday and Saturday
+f = flag stop.
+z = Stops to let off passengers from points north of Cheyenne.
+♮ = Daily, via Burlington Trailways Bus, to and from Deaver.
+● = Stops to take passengers for points north of Cheyenne.
+■ = Stops to take revenue passengers for Colorado Springs and Pueblo.
+♯ = Motor Car.
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations.
+⊡ = NOTE: Trains 91 and 92 between Childress and Pampa are freight trains handling passengers in the waycar.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD OF TIME—South of Texline, Central time. North of Texline, Mountain time. (printed sideways at the right of table 78)
+
+[table 73] Denver, Colorado Springs and Pueblo Service
+at: 0.11 0.175 0.52 0.34
+date: 1947-12-14
+clock: Mountain
+company: The Colorado and Southern Railway Company
+text: VIA DIRECT LINE.
+cols: 141 27 101 21 | 130 22 90 28
+PM PM PM PM | ^ (Mountain time.) | AM AM PM PM
+*750p *700p *105p *100p | 0 lv Denver {+ ♁ rail-auto} ar | 750 815 200p 940p
+- f719p ■124p - | 10.7 Littleton | - - 136p -
+- f747p f152p - | 32.1 Castle Rock | - - - -
+- f823p - - | 51.4 Palmer Lake | - - - f827p
+1000p 905p 300p 240p | 74.5 ar Colorado Springs {+ ♁} lv | 600 635 1159 745p
+1000p 905p 300p 240p | 74.5 lv Colorado Springs {rail-auto} ar | 600 635 1159 745p
+1055p 1000p 355p 327p | 118.5 Pueblo {+ ♁ rail-auto} | *455 *540 *1055 *635p
+PM PM PM PM | ^ ARRIVE] [LEAVE | AM AM AM PM
+[note] All trains leave and arrive Denver and Pueblo Union Passenger stations, no transfer necessary. At Colorado Springs, southbound trains arrive at D. & R. G. W. station, northbound trains at C. and S.-A. T. & S. F. station.
+
+[table 74] Denver, Boulder, Fort Collins, Cheyenne and Billings
+at: 0.11 0.34 0.52 0.69
+date: 1947-12-14
+clock: Mountain
+company: The Colorado and Southern Railway Company
+cols: 29 31 | 30 32
+note 29,31 = Note ▲—Colorado Motor Way, Inc., operates two daily motor buses between Fort Collins and Greeley over Public Highway. (printed sideways in an empty column at the left)
+note 29,31,30,32 rows Longmont to Ft. Collins = Rocky Mountain National-Estes Park. (printed in a brace beside these stations)
+PM AM | ^ LEAVE] (Mt. time.) [ARRIVE | AM PM
+*815p *840 | 0 Denver {+ ♁ rail-auto} {elev 5183} | 715 345p
+●- f852 | 6.4 Westminster {♁} {elev 5301} | z658 f330p
+●- f857 | 9.4 Semper {elev 5447} | z653 f325p
+f843p 904 | 14.0 Broomfield {elev 5410} | f644 f318p
+●- - | 16.6 Coalton {♁} {elev 5350} | z640 -
+f853p 916 | 19.7 Louisville {elev 5331} | f633 309p
+- f929 | 27.9 ar Ara lv {elev 5265} | - f255p
+913p 935 | 29.6 ar Boulder {+ ♁} lv {elev 5337} | 610 249p
+925p 939 | 29.6 lv Boulder ar {elev 5337} | 607 244p
+- f945 | 27.9 Ara {elev 5265} | - f238p
+- f955 | 38.1 Niwot {♁} {elev 5096} | - f228p
+948p 1001 | 43.6 Longmont {+ ♁} {elev 4947} | 542 221p
+f1014p 1020 | 54.3 Berthoud {+ ♁} {elev 5025} | f518 202p
+- f1025 | 57.3 Campion {elev 5101} | z513 f157p
+1029p 1034 | 60.7 Loveland {+ ♁} {elev 4982} | 505 148p
+1103p 1101 | 74.3 ar Ft. Collins {♁} lv {elev 4982} | 445 131p
+---
+See_Note▲ See_Note▲ | 98.9 Greeley {♁} {elev 4651} | See_Note▲ See_Note▲
+---
+1103p 1101 | 74.3 lv Fort Collins {+ ♁} ar {elev 4982} | 445 131p
+f1123p 1117 | 85.3 Wellington {+ ♁} {elev 5204} | f418 108p
+●- f1126 | 91.7 Bulger, Colo. {elev 5495} | z409 f100p
+●- f1143 | 107.3 Warrenton, Wyo. {elev 6130} | z348 f1243p
+●- - | 112.6 Speer {♁} {elev 6340} | z340 -
+1235 1210p | 120.5 ar Cheyenne {+ ♁} lv {elev 6087} | 320 *1220p
+105 PM | 120.5 lv Cheyenne ar {elev 6087} | 300 PM
+f124 . | 120.7 Fort Francis E. Warren {♁} {elev 6131} | f234 .
+f223 . | 152.4 Horse Creek {+ ♁} {elev 6520} | f140 .
+318 . | 188.6 Chugwater {+ ♁} {elev 5288} | 1231 .
+413 . | 214.0 Wheatland {+ ♁} {elev 4579} | 1137p .
+510 . | 240.8 ar Wendover lv {elev 4442} | *1050p .
+515 . | 240.8 lv Wendover (C. B. & Q. R.R.) ar {elev 4442} | 1045p .
+640 . | 287.9 Douglas {+} {elev 4816} | 920p .
+755 . | 341.3 ar Casper {+} lv {elev 5115} | 800p .
+1159 . | 475.1 ar Thermopolis {+} lv {elev 4326} | 315p .
+f124p . | 520.2 ar Rairden lv {elev 3942} | f145p .
+205p . | 543.0 ar Greybull {+} lv {elev 3788} | 105p .
+330p . | 591.7 ar Deaver lv {elev 4108} | 1130 .
+*400p . | 598.0 ar Frannie {+} lv {elev 4221} | *1100 .
+---
+♮525p . | 640.7 ar Cody {+} lv {elev 4988} | ♮930 .
+---
+615p . | 670.1 Billings {+ rail-auto} {elev 3127} | *845 .
+PM . | ^ ARRIVE] [LEAVE | AM .
+
+[table 77] Between Childress and Pampa
+at: 0.11 0.69 0.52 0.955
+date: 1947-02-09
+clock: Central
+company: Ft. W. and D. C. Ry.
+cols: 92 | 91
+. | ^ LEAVE] (Central time) [ARRIVE | .
+‡200p{PM} | Dallas (Union Depot) {+} | ¶825{AM}
+‡310p{PM} | Fort Worth (T. & P. Depot) {+ ♁} | ¶700{AM}
+‡735p{PM} | ar Childress {+ ♁} lv | ¶235{AM}
+Note⊡ | ^ | Note⊡
+‡1145p{PM} | 0 lv Childress ar | †1130p{PM}
+f1235{AM} | 13.8 Smithdale | f1050p{»}
+f105{»} | 24.7 New Loco | f1020p{»}
+155{»} | 31.8 Wellington {+} | 955p{»}
+f230{»} | 46.6 Samnorwood | f902p{»}
+325{»} | 58.9 Shamrock {+} | 835p{»}
+405{»} | 71.7 Magic City | 750p{»}
+f455{»} | 85.6 Denworth | f705p{»}
+545{»} | 97.9 Lefors | 620p{»}
+f615{»} | 107.9 Elfco | f545p{»}
+†630{AM} | 111.1 Pampa {+} | †530p{PM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table 75] Between Childress-Sterley-Dimmitt and Lubbock
+at: 0.53 0.175 0.96 0.475
+date: 1947-09
+clock: Central
+company: Ft. W. and D. C. Ry.
+cols: 2-102-201-101 203 375 | 102-202-101-7 376 204
+note 2-102-201-101 = Head printed 2-♯102-201-101 (♯102 is a motor car).
+note 203 = ♯203
+note 102-202-101-7 = Head printed ♯102-202-101-7.
+note 204 = ♯204
+. . . | ^ LVE.] (Cent. time.) [ARR. | . . .
+†200p{PM} . . | Dallas (Un. Depot.) {+} | 910p{PM} . .
+310p{»} . . | Fort Worth (T.&P.Depot) {+ ♁} | 755p{»} . .
+530p{»} . . | Wichita Falls {+ ♁} | 430p{»} . .
+735p{»} . . | ar Childress {+ ♁} lv | 140p{»} . .
+755p{»} . . | 0 lv Childress ar | 1255p{»} . .
+f809p{»} . . | 7.8 Carey {♁} | f1239p{»} . .
+821p{»} . . | 16.5 Estelline {+ ♁} | 1226p{»} . .
+822p{»} . . | 16.8 Plains Junction | 1225p{»} . .
+f839p{»} . . | 27.0 Parnell | f1211p{PM} . .
+f857p{»} . . | 38.5 Tampico | f1155{AM} . .
+916p{»} . . | 48.7 Turkey {+} | 1139{»} . .
+934p{»} . . | 59.1 Quitaque {+} | 1123{»} . .
+f942p{»} . . | 65.0 Edgin | f1112{»} . .
+f1002p{»} . . | 74.7 Johnfarris | f1055{»} . .
+f1015p{»} . Mix. | 81.4 South Plains | f1045{»} Mix. .
+1025p{PM} AM AM | 86.2 ar Sterley {+} lv | †1037{AM} PM PM
+---
+†1025p{PM} †935 a730 | 86.2 lv Sterley {+} ar | 1037{AM} 415p 1127p
+f1037p{»} f947 f750 | 93.8 Cereal | f1023{»} f353p f1113p
+1054p{PM} 1004 815 | 104.1 ar Plainview {+} lv | †1006{AM} 330p †1056p
+. AM 915 | 104.1 lv Plainview ar | . 230p PM
+. . f950 | 117.4 Edmonson | . f145p .
+. . 1035 | 131.4 Hart | . 105p .
+. . 1120 | 147.4 ar Dimmitt lv | . a1220p .
+---
+†1127p{PM} . AM | 86.2 lv Sterley ar | 935{AM} PM .
+1140p{»} . . | 92.8 Lockney {+} | 922{»} . .
+f1158p{PM} . . | 103.5 Barwise | f904{»} . .
+¶1212{AM} . . | 112.5 Petersburg | 849{»} . .
+f1223{»} . . | 120.4 Becton | f836{»} . .
+f1236{»} . . | 129.5 Kitalou | f822{»} . .
+¶1255{AM} . . | 140.2 ar Lubbock {+} lv | †805{AM} . .
+
+[table 76] Between Sterley and Silverton
+at: 0.53 0.48 0.96 0.565
+date: 1947-02-09
+clock: Central
+cols: 402 | 401
+kind 402,401 = Mixed.
+Mixed. | ^ LEAVE] [ARRIVE | Mixed.
+b1115{AM} | 0 Sterley {+} (C.T.) | 215p{PM}
+f1150{AM} | 10.4 Whiteley | f140p{»}
+1215p{PM} | 19.2 ar Silverton lv | b115p{PM}
+
+[table 78] Wichita Valley Railway
+at: 0.53 0.565 0.96 0.84
+date: 1944-11-19
+clock: Central
+company: Wichita Valley Railway
+cols: 112 | 111
+Motor. | ^ LVE.] (Cent. time.) [ARR. | Motor.
+*700{AM} | 0 Abilene (W.V.) {+ ♁} | *1125p{PM}
+737{»} | 1.37 Hawley {♁} | 1047p{»}
+805{»} | 24.7 Anson {+} | 1020p{»}
+*836{AM} | 38.6 ar Stamford {+ ♁} lv | *935p{PM}
+---
+[117] | ^ | [118]
+Mixed. | ^ | Mixed.
+†900{AM} | 0 lv Stamford {+ ♁} ar | †715p{PM}
+955{»} | 14.5 Sagerton {♁} | 620p{»}
+1020{»} | 21.2 Old Glory {+} | 600p{»}
+1100{»} | 31.6 Aspermont {+ ♁} | 525p{»}
+1120{»} | 38.3 Swenson {♁} | 450p{»}
+1140{AM} | 44.6 Peacock {♁} | 430p{»}
+1235p{PM} | 58.5 Jayton {+ ♁} | 350p{»}
+105p{»} | 68.3 Girard {+ ♁} | 310p{»}
+†145p{PM} | 82.2 ar Spur {+ ♁} lv | †230p{PM}
+---
+Motor. | ^ | Motor.
+*850{AM} | 38.6 lv Stamford {+} ar | *930p{PM}
+920{»} | 54.4 Haskell {+ ♁} | 902p{»}
+941{»} | 66.3 Weinert {+ ♁} | 837p{»}
+958{»} | 75.4 Munday {+ ♁} | 820p{»}
+1009{»} | 80.9 Goree {+ ♁} | 808p{»}
+1022{»} | 87.6 Bomarton {+ ♁} | 755p{»}
+1045{»} | 99.8 Seymour {+ ♁} | 730p{»}
+1103{»} | 108.9 Mabelle {△} | 710p{»}
+f1115{»} | 115.8 Fulda {△} | f658p{»}
+1130{»} | 123.9 Dundee {♁} | 643p{»}
+1142{»} | 130.6 Mankins {♁} | 631p{»}
+1155{AM} | 136.9 Holliday {+ ♁} | 619p{»}
+1214p{PM} | 147.5 Maples {△} | 559p{»}
+*1230p{PM} | 151.3 Wichita Falls {+ ♁} | *545p{PM}
+. | ^ ARRIVE] [LEAVE | .

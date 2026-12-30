@@ -1,0 +1,243 @@
+format: 2
+page: rail_1048
+printed: 1038
+kind: timetable
+company: Burlington Lines
+text: Twelve Famous Zephyrs Travel More Than Three Million Miles a Year
+text: Chicago, Burlington & Quincy Railroad Company. Burlington Route. Everywhere West
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+§ = Sunday only.
+e = Monday, Wednesday and Friday.
+f = Flag stop.
+k = Saturday only.
+t = Tuesday and Thursday.
+x = Tuesday, Thursday and Saturday.
+z = Arrives 11 15 a.m.
+■ = Friday, Saturday and Sunday.
+▲ = Consult agent for time.
+⊙ = Connection.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 63] Holdrege-Beatrice
+at: 0.11 0.17 0.61 0.445
+date: 1948-02-29
+clock: Central
+text: Westbound—Read Down. Eastbound—Read Up.
+cols: 102 92 | 99 103
+kind 102,92,99,103 = Mix.
+note #1,#2 = Additional Service.—Freight trains provide additional service. Consult local agents for details. (printed sideways in an empty column at the left)
+note #3,#4 = Additional Service.—Beatrice to Edgar. Consult agent for time. (printed sideways in an empty column at the right)
+AM . | ^ LVE.] (Cent. time.) [ARR. | . PM
+x700 . | 0 Holdrege {+ ♁} | . 615p
+735 . | 12 Wilcox {+ ♁} | . 545p
+800 . | 19 Hildreth {♁} | . 515p
+825 . | 27 Upland {♁} | . 445p
+855 . | 36 Campbell {♁} | . 415p
+920 . | 43 Bladen {♁} | . 345p
+950 . | 51 Blue Hill {+ ♁} | . 315p
+1005 . | 57 Rosemont {♁} | . 245p
+1030 . | 63 Lawrence {♁} | . 225p
+1055 . | 72 Deweese {♁} | . 155p
+1115 AM | 81 ar Edgar lv | PM e130p
+---
+AM x1000 | 0 lv Nelson {+ ♁} ar | 245p PM
+. 1045 | 14 ar Edgar lv | 200p .
+---
+. 1140 | 81 lv Edgar {+ ♁} ar | 100p .
+. 1201p | 88 Ong {♁} | 1240p .
+. 1225p | 94 Shickley {+ ♁} | 1220p .
+. 1245p | 101 Strang {♁} | 1150 .
+. 115p | 108 Ohiowa {♁} | 1130 .
+. 135p | 115 Tobias {♁} | 1105 .
+. 200p | 123 Western {♁} | 1040 .
+. 220p | 129 Swanton {♁} | 1015 .
+. 250p | 138 De Witt {+ ♁} | 950 .
+. f305p | 145 Hoag {♁} | 923 .
+. 335p | 151 Beatrice {+ ♁} | e910 .
+. PM | ^ ARRIVE] [LEAVE | AM .
+
+[table 63a] Tecumseh-Nebraska City
+at: 0.11 0.445 0.61 0.59
+date: 1948-02-29
+clock: Central
+cols: - - 114 | 113 - -
+kind #1,#2 = Bus
+kind 114,113 = Mix.
+kind #5,#6 = Bus
+note 114,113 rows Shubert = The sign ⊙ (connection) is printed in the miles column of Shubert.
+. . AM | ^ LVE.] (Cent. time.) [ARR. | PM . .
+. . x900 | 0 Tecumseh {+ ♁} | 110p . .
+. . 935 | 7 Graf {♁} | 1245p . .
+. . 1000 | 13 Johnson {♁} | 1225p . .
+. . f1015 | 17 Rohrs | f1210p . .
+. . 1045 | 22 Auburn {+ ♁} | 1155 . .
+. . 1120 | 32 Nemaha {♁} | 1120 . .
+---
+. . ▲ | Shubert {♁ ⊙} | ▲ . .
+---
+PM AM 1140 | 36 Brownville {♁} | 1105 PM PM
+■545p *735 1215p | 44 Peru {+ ♁} | 1040 335p 745p
+. . f1230p | 49 Barney | f1015 . .
+615p 800 115p | 60 Nebraska City {+ ♁} | e935 *305p ■715p
+PM AM PM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 64] Republican and Oberlin
+at: 0.11 0.59 0.61 0.73
+date: 1947-12-07
+clock: Central
+cols: 143 141 | 144 142
+kind 143,144 = Mixed.
+kind 141,142 = Motor.
+Mixed. Motor. | ^ (Central time). | . Motor.
+e354{AM} †354{AM} | lv Red Cloud {+ ♁} ar | Mixed. 945p{PM}
+---
+e930{AM} †945{AM} | 0 lv Republican {+ ♁} ar | 245p{PM} 700p{PM}
+1007{»} 1007{»} | 11 Woodruff {♁} | 215p{»} 636p{»}
+1045{»} 1022{»} | 18 Long Island {+ ♁} | 150p{»} 617p{»}
+1129{»} 1044{»} | 28 Almena {♁} | 110p{»} 555p{»}
+f1145{AM} f1053{»} | 32 Calvert {♁} | f1245p{»} f547p{»}
+100p{PM} 1115{»} | 39 Norton {+ ♁} | z1203p{PM} 530p{»}
+215p{»} 1159{AM} | 57 Norcatur {♁} | 1000{AM} 445p{»}
+255p{»} 1226p{PM} | 69 Kanona {♁} | 925{»} f419p{»}
+330p{PM} 1245p{PM} | 78 Oberlin {+ ♁} | t845{AM} †400p{PM}
+. . | ^ ARRIVE] [LEAVE | . .
+
+[table 65] Orleans and Saint Francis
+at: 0.11 0.73 0.61 0.955
+date: 1947-12-07
+clock: Central
+cols: 189 | 190
+kind 189,190 = Motor.
+Motor. | ^ (Central time.) | Motor.
+†705{AM} | lv Oxford {+} ar | 635p{PM}
+726{»} | ar Orleans {+ ♁; one brace with the next row} lv | 610p{»}
+†740{»} | 0 lv Orleans {ditto} ar | 557p{»}
+753{»} | 7 Stamford {♁} | 544p{»}
+804{»} | 14 Hollinger | 531p{»}
+816{»} | 20 Beaver City {+ ♁} | 520p{»}
+828{»} | 28 Hendley {♁} | 503p{»}
+848{»} | 36 Wilsonville {♁} | 439p{»}
+910{»} | 46 Lebanon {♁} | 429p{»}
+924{»} | 53 Danbury {♁} | 420p{»}
+932{»} | 57 Marion {♁} | 409p{»}
+942{»} | 62 Cedar Bluffs {♁} | 401p{»}
+956{»} | 69 Traer {♁} | 347p{»}
+1015{»} | 76 Herndon {♁} | 335p{»}
+1033{»} | 86 Ludell {♁} | 312p{»}
+1045{»} | 91 Atwood {♁} | 305p{»}
+1055{»} | 95 Blakeman | 255p{»}
+1112{»} | 102 Beardsley | 245p{»}
+1131{»} | 110 McDonald {♁} | 232p{»}
+1151{AM} | 118 Bird City {♁} | 216p{»}
+1210p{PM} | 128 Wheeler | 158p{»}
+1230p{PM} | 134 Saint Francis {♁} | †145p{PM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table 66] Holdrege and Sterling
+at: 0.62 0.17 0.96 0.425
+date: 1947-12-07
+clock: Central to Holdrege; Mountain west of Holdrege
+text: Westbound—Read Down. Eastbound—Read Up.
+cols: 151 | 152
+kind 151,152 = Motor.
+Motor. | ^ | Motor.
+†640{AM} | lv Holdrege (C. T.) ar | 240p{PM}
+†540{»} | 0 lv Holdrege {+ ♁} (M.T.) ar | 140p{»}
+600{»} | 8 Loomis {♁} | 119p{»}
+615{»} | 16 Bertrand {♁} | 104p{»}
+628{»} | 22 Smithfield {♁} | 1252p{»}
+641{»} | 28 Elwood {♁} | 1240p{»}
+704{»} | 40 Eustis {♁} | 1218p{PM}
+726{»} | 50 Farnam {♁} | 1157{AM}
+739{»} | 56 Ingham | 1146{»}
+754{»} | 62 Moorefield {♁} | 1133{»}
+818{»} | 72 Curtis {+ ♁} | 1110{»}
+832{»} | 79 Maywood {♁} | 1057{»}
+850{»} | 88 Wellfleet {♁} | 1042{»}
+903{»} | 97 Somerset | 1028{»}
+925{»} | 104 Dickens {♁} | 1016{»}
+‖1005{»} | 114 Wallace {♁} | ‖956{»}
+1034{»} | 126 Elsie {♁} | 916{»}
+1049{»} | 134 Madrid {♁} | 902{»}
+1110{»} | 144 Grant {♁} | 846{»}
+1130{»} | 154 Brandon | 827{»}
+1145{AM} | 162 Venango {♁} | 814{»}
+1202p{PM} | 170 Amherst {♁} | 800{»}
+1222p{»} | 180 Holyoke {+ ♁} | 743{»}
+1240p{»} | 189 Paoli | 726{»}
+1257p{»} | 198 Haxtun {♁} | 712{»}
+120p{»} | 209 Fleming | 651{»}
+210p{PM} | 230 ar Sterling {+ ♁} (M.T.) lv | †600{AM}
+
+[table 67] Sterling-Cheyenne
+at: 0.62 0.43 0.96 0.57
+date: 1947-12-07
+clock: Mountain
+cols: 159 | 160
+kind 159,160 = Mixed.
+Mixed. | ^ (Mountain time.) | Mixed.
+e545{AM} | 0 lv Sterling {+} ar | 100p{PM}
+f615{»} | 9 Logan | f1217p{PM}
+645{»} | 17 Willard | 1152{AM}
+720{»} | 27 Stoneham | 1117{»}
+750{»} | 37 New Raymer | 1042{»}
+815{»} | 44 Buckingham | 1017{»}
+840{»} | 52 Keota {♁} | 952{»}
+930{»} | 66 Grover {♁} | 910{»}
+1000{»} | 75 Hereford | 843{»}
+f1035{»} | 87 Arcola | f803{»}
+f1050{»} | 93 Camp Stool | f745{»}
+f1110{»} | 100 Altvan | f722{»}
+1130{AM} | 106 ar Cheyenne {+} lv | x700{AM}
+
+[table 68] McCook and Imperial
+at: 0.62 0.57 0.96 0.70
+date: 1948-02
+clock: Mountain
+cols: - - | - -
+kind #1,#2,#3,#4 = Bus
+PM AM | ^ (Mountain time.) | AM PM
+*340p *150 | 0 lv McCook {+} ar | 715 322p
+357p 204 | 11 Culbertson {♁} | 656 305p
+408p 215 | 20 Beverly | 645 254p
+421p 227 | 29 Palisade {♁} | 633 241p
+431p 240 | 36 Hamlet | 623 231p
+443p 250 | 44 Wauneta {♁} | 612 219p
+. . | 53 Enders | . .
+507p 314 | 60 Imperial {♁} | *548 *155p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+[note] Table 68: Tri-weekly mixed trains provide additional service. Consult agent.
+
+[table 69] Denver and Lyons
+at: 0.62 0.705 0.96 0.84
+date: 1947-12-07
+clock: Mountain
+cols: - | -
+note #1 = Freight train leaves Denver at 8 00 a. m. Monday, Wednesday and Friday for Lyons. Consult agent for time. (printed sideways at the left)
+note #2 = Freight train leaves Lyons 12 30 p.m., Monday, Wednesday and Friday for Denver. Consult agent for time. (printed sideways at the right)
+. | ^ (Mountain time.) | .
+. | ^ LEAVE] [ARRIVE | .
+. | 0 Denver {+ ♁} | .
+. | 22 La Fayette {♁} | .
+---
+. | 38 ar Longmont {♁} lv | .
+. | 38 lv Longmont ar | .
+. | 43 Hygiene | .
+. | 48 ar Lyons {+ ♁} lv | .
+= (Via Motor.)
+. | ar Estes Park lv | .
+
+[table said] Denver-Lyons freight train
+from: note
+clock: Mountain
+cols: - -
+kind #1,#2 = Freight
+800 . | lv Denver
+. 1230p | lv Lyons
