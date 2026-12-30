@@ -1,0 +1,97 @@
+format: 2
+page: rail_1089
+printed: 1079
+kind: timetable
+company: Lake Superior & Ishpeming Railroad Co.
+
+[signs]
+† = Daily, except Sunday
+a = Tuesday, Thursday and Saturday
+f = stops on signal
++ = Coupon stations
+♁ = Telegraph stations
+1 = With Duluth, South Shore & Atlantic Ry.
+2 = With Minneapolis, St. Paul & Sault Ste. Marie R.R.
+3 = With Chicago & North Western Ry.
+4 = With Manistique & Lake Superior R.R.
+5 = With Duluth, South Shore & Atlantic Ry.
+6 = With Duluth, South Shore & Atlantic Ry. and Chicago & North Western Ry.
+
+[note] Total Mileage, 156
+[note] CONNECTIONS. 1 With Duluth, South Shore & Atlantic Ry. 2 With Minneapolis, St. Paul & Sault Ste. Marie R.R. 3 With Chicago & North Western Ry. 4 With Manistique & Lake Superior R.R. 5 With Duluth, South Shore & Atlantic Ry. 6 With Duluth, South Shore & Atlantic Ry. and Chicago & North Western Ry.
+[note] General Offices—Marquette, Mich.
+[skipped] list of officers; map of the line and its connections; empty columns
+
+[table main] Munising, Lawson, Princeton, Marquette, Ishpeming
+at: 0.11 0.63 0.59 0.94
+date: 1948-03
+clock: Central
+cols: 3 11 | 10 2 12
+PM . | ^ LEAVE] [ARRIVE | . AM .
+†330p . | 0 Munising {+ ♁} | . 900 .
+- . | 5 Merriam | . - .
+- . | 6 Munising Junc {1 ♁} | . - .
+f402p . | 9 Stillman | . f820 .
+- . | 10 Vail | . - .
+- . | 14 Dixon | . - .
+f428p . | 16 Slapneck | . f748 .
+442p . | 18 Chatham {+ ♁} | . 742 .
+f459p . | 20 Eben {2} | . f732 .
+f512p . | 23 Rumely | . f722 .
+f521p . | 25 Dorsey | . f714 .
+535p . | 28 arr Lawson lv | . †705 .
+---
+†550p . | 28 lv Lawson arr | . 650 .
+f605p . | 32 Carlshend | . f630 .
+640p . | 38 arr Little Lake {3 ♁} lv | . 615 .
+640p . | 38 lv Little Lake arr | . 455 .
+f701p . | 43 Gwinn {+ ♁} | . f440 .
+710p . | 45 arr Princeton lv | . †435 .
+PM AM | ^ | AM AM .
+---
+. †715 | 28 lv Lawson arr | 650 . .
+. f722 | 30 Dukes | f637 . .
+. f727 | 31 Selma | f630 . .
+. f738 | 34 Skandia | f618 . .
+. f748 | 38 Yalmer | f606 . .
+. f803 | 42 Mangum | f551 . .
+. f820 | 48 Harvey | f537 . .
+. . | ^ | . . PM
+. 840 | 52 ar Marquette {5 + ♁} lv | 525 . 1250p
+. 908 | 55 West Yard {♁} | †505 . a1237p
+. AM | ^ | AM . PM
+. . | 58 Forestville | . . .
+. . | 65 Eagle Mills | . . .
+. . | 71 Negaunee | . . .
+. . | 73 arr Ishpeming {6} lv | . . .
+. . | 79 Barnes | . . .
+
+[table BB] BIG BAY BRANCH.
+at: 0.59 0.63 0.96 0.75
+date: 1948-03
+clock: Central
+cols: 11 | 12
+. | lv Munising arr | .
+a855{AM} | 0 lv Marquette {+ ♁} arr | 1250p{PM}
+f927{»} | 5 Sugar Loaf | f1209p{PM}
+f938{»} | 9 Della | f1159{AM}
+f948{»} | 13 Buckroe | f1150{»}
+f956{»} | 15 Granot | f1143{»}
+f1001{»} | 16 Birch | f1140{»}
+f1015{»} | 21 Antlers | f1126{»}
+f1019{»} | 23 Homeier | f1122{»}
+1040{AM} | 27 arr Big Bay {+} lv | a1110{AM}
+
+[table EB] EAST BRANCH.
+at: 0.59 0.76 0.96 0.85
+date: 1948-03
+cols: - | -
+note #1,#2 = no times printed
+. | 0 lv Munising arr | .
+. | 9 Stillman | .
+. | 10 Coalwood | .
+. | 18 Juniper | .
+. | 20 Doty {4} | .
+. | 21 Hartho | .
+. | 28 Myren | .
+. | 32 arr Cusino lv | .
