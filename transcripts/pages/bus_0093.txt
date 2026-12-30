@@ -1,0 +1,151 @@
+format: 2
+page: bus_0093
+printed: 89
+kind: timetable
+company: Central Greyhound Lines
+text: New York-Kingston-Oneonta
+text: Syracuse-Watertown-Massena-Plattsburg
+
+[signs]
+(30) = Pennsylvania Greyhound Lines.
+(23) = Central Greyhound Lines, Inc. of N.Y.
+(21) = ? not explained
+(104) = ? not explained
+f = Flag stop (not explained on the page)
+Dly = Daily
+
+[note] See Following Page For Additional Central Greyhound Lines Schedules
+
+[note] Table 107: curved arrows at Kingston lead from column 3 into column 2, from column 5 into column 4, and (read up) from column 13 into column 12.
+[note] Table 107a: at Malone a curved arrow leads from column 3 into column 2 (the trip arriving 6 11 goes on from column 2).
+
+[table 107] New York-Kingston-Oneonta
+at: 0.14 0.16 0.55 0.69
+date: 1948-06-15
+clock: Eastern Standard
+cols: - - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+♦ = Interstate only, that is passengers picked up in one state and discharged in another state or picked up and discharged in same state, but passing through another state enroute.
+‡ (printed like two dots over each other) = Via Lincoln Tunnel.
+● (drop-shaped mark) = Via Holland Tunnel.
+# = Rest stop.
+▲ = Agency stations.
+x = Time shown and connection made at Pennsylvania Greyhound Terminal, New York, N.Y.
+note #1,#3,#6,#7 = Operates June 15 to Sept. 11, inclusive
+note #8,#10,#11 = Operates June 16 to Sept. 12, inclusive
+note #1,#6,#7,#8,#10,#11 = Express
+= READ DOWN | READ UP
+. . ● . . . ‡ | ^ | . . ‡ ‡ . ●
+AM AM AM PM AM PM PM | ^ | PM AM AM AM AM AM
+730 130 130 1130p . 1130p 1000p | lv Washington, D.C. (30) ar | 1045p 1245 320 400 600 600
+1210p 645 645 410 . 410 240 | lv Philadelphia, Pa. ar | 522p 722p 1022p 1120p 120 120
+335p 1042 1042 735 . 735 605 | ar New York, N.Y. (30) lv | 125p 320p 620p 745p 1005p x1025p
+---
+~ | New York, N.Y. {♦} (21) | ~
+430p 1205p 1135 735 . 735 700 | lv Penn. Grey. Term. {New York} ar | 1220p 215p 450p 620p 935p 950p
+450p 1225p 1115 755 . 755 720 | lv Capitol Grey. Term. {New York} ar | 1230p 205p 500p 630p 925p 1000p
+- 1255p - 825 . - - | lv 181st & Amsterdam {New York} ar | - 135p - - 855p -
+- 100p - 830 . - - | Fort Lee | - 130p - - 850p -
+- 111p - 841 . - - | Hackensack | - 119p - - 839p -
+- - 1155 - 710 - - | Jersey City | - - - - - 928p
+- - 1210p - 725 - - | Newark (Grey. Term.) | - - - - - .
+- - 1215p - 730 - - | Public Ser. Term. {Newark} | - - - - - 913p
+- - f - f - - | North Newark | - - - - - f
+- - f - f - - | Belleville | - - - - - f
+- - 1240p - 755 - - | Passaic | - - - - - 843p
+- - 1245p - 800 - - | Clifton | - - - - - 840p
+- - 1259p - 814 - - | Paterson | - - - - - 831p
+- - 110p - 825 - - | Ridgewood | - - - - - 820p
+- - 113p - 828 - - | Hohokus | - - - - - 818p
+- - 118p - 833 - - | Allendale | - - - - - 814p
+- - 127p - 842 - - | Mahwah | - - - - - 806p
+- 141p 131p 911 846 - - | Suffern (21) (23) | - 1249p - - 809p 803p
+- #159p #149p #929 #904 - - | ar Southfields lv | - 1231p - - 751p 746p
+- 214p 204p 939 919 - - | lv Southfields ar | - #1221p - - #736p #736p
+#730p #350p 340p #1115 1055 1035 1000 | ar Central Bus Ter. {Kingston, N.Y.} lv | 930 1045 200p 330p 600p 600p
+740p 400p ← 1125 ← 1035 1000 | lv Central Bus Ter. {Kingston, N.Y.} ar | 925 #1033 155p 325p #548p ↑
+805p 425p . 1150 . 1100 1025 | Saugerties | 900 1008 130p 300p 523p .
+815p 435p . 1200p . 1110 1035 | Quarryville | 850 958 120p 250p 513p .
+825p 443p . 1210p . 1120 1045 | Palenville | 840 950 110p 240p 505p .
+835p 453p . 1220p . 1130 1055 | Haines Falls | 831 940 101p 231p 455p .
+839p 457p . 1224p . 1134 1059 | Tannersville | 827 936 1257p 227p 451p .
+845p 503p . 1230p . 1140 1105 | Hunter (Eastside) | 821 930 1251p 221p 445p .
+848p 506p . 1233p . 1143 1108 | Hunter (Center) | 818 927 1248p 218p 442p .
+849p 507p . 1234p . 1144 1109 | Beecher's Corner | 817 926 1247p 217p 441p .
+901p 519p . 1246p . 1156 1121 | Hensonville | 805 914 1235p 205p 429p .
+906p 524p . 1251p . 1201p 1126 | Windham | 800 909 1230p 200p 424p .
+. 532p . 1259p . . . | Ashland | . 901 . . 416p .
+. 544p . 111p . . . | Prattsville | . 849 . . 404p .
+. 553p . 120p . . . | Grand Gorge | . 840 . . 355p .
+. 606p . 133p . . . | Stamford | . 827 . . 342p .
+. 613p . 140p . . . | Harpersfield | . 820 . . 335p .
+. 617p . 144p . . . | West Harpersfield | . 816 . . 331p .
+. 628p . 155p . . . | Davenport | . 805 . . 320p .
+. 634p . 201p . . . | Davenport Center | . 759 . . 314p .
+. 648p . 215p . . . | ar Oneonta, N.Y. (23) (Greyhound Term.) {♦} lv | . 745 . . 300p .
+
+[table 107a] Syracuse-Watertown-Massena-Plattsburg
+at: 0.56 0.18 0.87 0.73
+date: 1948-06-15
+clock: Eastern Standard
+cols: - - - - - | - - - -
+days: Dly Dly Dly Dly ø | Dly Dly Dly Dly
+★ = Intrastate local passengers may be carried.
+ø = Daily except Sun. and Mon.
+○ = Sat. and Sunday only.
+⊙ = Change buses.
+# = ? not explained (Rest stop in table 107)
+‖ = ? not explained
+● (drop-shaped mark) = ? not explained
+= READ DOWN | READ UP
+★ ★ ★ ★ ★ | ^ | ★ ★ ★ ★
+PM PM AM AM AM | ^ | AM PM PM PM
+415p 150p 1145 715 . | lv Syracuse, N.Y. (23) ar | 1155 430p 615p 925p
+527p 302p 1257p 827 . | Pulaski | 1049 318p 509p 813p
+559p 334p 129p 859 . | Adams | - 246p - 741p
+‖625p ‖400p #155p #925 . | ar Watertown lv | 955 220p 415p 715p
+655p 415p 210p 940 . | lv Watertown ar | #940 #205p #355p #655p
+704p 424p 219p 949 . | Calcium | 931 156p 346p 646p
+713p 433p 228p 958 . | Evans Mills | 922 147p 337p 637p
+725p 445p 240p 1010 . | Philadelphia {●} | 910 135p 325p 625p
+736p 456p 251p 1021 . | Antwerp | 859 124p 314p 614p
+758p 518p 313p 1043 . | ar Gouverneur lv | 837 102p 252p 552p
+758p 518p 313p 1043 . | lv Gouverneur ar | 837 102p 252p 552p
+809p 529p 324p 1054 . | Richville | 826 1251p 241p 541p
+825p 545p 340p 1110 . | De Kalb Junction | 810 1235p 225p 525p
+840p 600p 355p 1125 . | Canton | 755 1220p 210p 510p
+900p 620p #415p #1145 . | ar Potsdam lv | 735 1205p 150p 450p
+---
+900p 620p 430p ⊙1205p . | lv Potsdam ar | 735 ⊙1150 150p 450p
+f f f f . | Sissonville | f f f f
+910p 630p 440p 1215p . | Norwood | 725 1140 140p 440p
+916p 636p 446p 1221p . | Norfolk | 719 1134 134p 434p
+921p 641p 451p 1226p . | Raymondville | 714 1129 129p 429p
+935p 655p 505p 1240p . | ar Massena lv | 700 1115 115p 415p
+---
+. . ⊙455p 1220p . | lv Potsdam ar | . #1140 . ⊙430p
+. . 520p 1245p . | Hopkinton | . 1115 . 406p
+. . 525p 1250p . | Nicholville | . 1110 . 401p
+. . 537p 102p . | Lawrenceville | . 1058 . 349p
+. . 547p 112p . | Moira | . 1048 . 339p
+. . 551p 116p . | Brushton | . 1044 . 335p
+. . 601p 126p . | North Bangor | . 1034 . 325p
+. ↓ 611p 136p . | ar Malone lv | . 1024 . 315p
+. ○611p . 136p ø745 | lv Malone ar | . 1024 . 315p
+. ○634p . 159p ø808 | Chateaugay | . 1001 . 252p
+. ○659p . 224p ø833 | Ellenburg Cor. | . 936 . 221p
+. ○704p . 229p ø838 | Ellenburg Depot | . 931 . 216p
+. ○723p . 248p ø857 | Mooers Forks | . 912 . 157p
+. ○729p . 254p ø903 | Mooers | . 906 . 151p
+. ○738p . 303p ø912 | Sciota | . 857 . 142p
+. ○748p . 313p ø922 | ar W. Chazy lv | . 847 . 132p
+---
+. . . 459p 944 | lv W. Chazy, N.Y. ar | . . . 1004
+. . . 705p 1150 | ar Montreal, Que. lv | . . . 730
+---
+. ○748p . 313p 922 | lv W. Chazy, N.Y. ar | . 847 . 132p
+. ○754p . 319p 928 | lv Beekmantown lv | . 841 . 126p
+. ○805p . 330p 939 | ar Plattsburg lv | . 830 . 115p
+---
+. 810p . 335p . | lv Plattsburg, N.Y. (104) ar | . 820 . 110p
+. 940p . 510p . | ar Burlington, Vt. (104) lv | . 645 . 1130

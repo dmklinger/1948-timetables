@@ -1,0 +1,153 @@
+format: 2
+page: bus_0044
+printed: 40
+kind: timetable
+company: Pennsylvania Greyhound Lines
+text: All times shown are standard time-add one hour for daylight saving time
+text: Tables 9a-9b
+
+[signs]
+# = Rest stop (Comfort station).
+‖ = Lunch stop. (Table 9B calls its mark Meal stop.)
+f = Flag stop.
+♦ (diamond with a stem, at the head of a column) = Through coach Pittsburgh to and from Chicago.
+♦ (a drop-shaped mark, between hour and minutes) = Time shown and connections made at Massillon, Ohio.
+○ (small open circle) = Daily except Sundays and Holidays.
+● (small dot, in Table 9B) = Change buses.
+▲ = Agency stations to which baggage may be checked.
+(ET) = Eastern Standard Time (Table 9B also (EST))
+(CT) = Central Standard Time (Table 9B also (CST))
+ET = Eastern Standard Time
+CT = Central Standard Time
+(8) = Blue Ridge Lines
+(31) = Pennsylvania Greyhound Lines (Western Division)
+(44) = Co-Operative Bus Co.
+(80) = Ohio Greyhound Lines
+↘ (bent arrow, Table 9B) = the passengers go on in the column to the right
+↙ (bent arrow, Table 9B) = the passengers go on in the column to the left
+⤴ (bent arrow, Table 9B, read up) = goes on in this column from the column to its left
+⤶ (bent arrow, Table 9B, read up) = goes on in this column from the column to its right
+A.M. = Light face type
+P.M. = Heavy face type
+
+[note] Restrictions: No passengers will be transported locally whose whole ride is between Salem and Canton and intermediate points and vice versa; Canton and Minerva and intermediate points and vice versa; Lisbon and East Liverpool and intermediate points and vice versa; Massillon and Canton and intermediate points and vice versa.
+[skipped] empty columns at the sides of Table 9A
+
+[table 9A] East Liverpool-Canton-Wooster-Mansfield
+at: 0.08 0.09 0.93 0.59
+date: 1948-06-15
+clock: Eastern Standard Time; Chicago Central
+text: (31)-Via Pennsylvania Greyhound Lines, Inc. (Western Division). NORTHBOUND-READ DOWN | SOUTHBOUND-READ UP
+cols: - - - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+note #1 rows ▲New Brighton, Pa. to Sebring = Via East Liverpool
+note #3 rows ▲New Brighton, Pa. to Sebring = Via East Liverpool
+note #6 rows ▲New Brighton, Pa. to Sebring = Via East Liverpool
+note #13 rows ▲New Brighton, Pa. to Sebring = Via East Liverpool
+note #15 rows ▲New Brighton, Pa. to Sebring = Via East Liverpool
+note #16 rows ▲New Brighton, Pa. to Sebring = Via East Liverpool
+note #8 rows West Point to E. Canton, Ohio = Via Salem
+note #10 rows West Point to E. Canton, Ohio = Via Salem
+PM AM PM AM AM AM AM AM | ^ | PM PM PM PM PM AM AM AM
+♦ . ♦ . . ♦ . ♦ | ^ | . ♦ . . ♦ . ♦ ♦
+835p . 100p . . 720 . 115 | lv Pittsburgh, Pa. {ET (31)} ar | . 1218p . . 650p . 1232 633
+1000p . 253p . . 913 . - | ar East Liverpool, Ohio {(31)} lv | . - . . 457p . 1112p 442
+---
+1000p . 253p . . 913 . - | lv ▲East Liverpool, Ohio {(31)} ar | . - . . 457p . 1112p #427
+f . f . . f . - | lv West Point lv | . - . . f . f f
+1032p . 325p . . 945 . - | lv ▲Lisbon lv | . - . . 425p . 1040p 355
+f . f . . f . - | lv ▲Hanoverton lv | . - . . f . f f
+f . f . . f . - | lv Kensington lv | . - . . f . f f
+f . f . . f . - | lv E. Rochester lv | . - . . f . f f
+1106p . 359p . . 1019 . - | lv ▲Minerva lv | . - . . 351p . 1006p 321
+f . f . . f . - | lv Robertsville lv | . - . . f . f f
+f . f . . f . - | lv E. Canton, Ohio lv | . - . . f . f f
+- . - . . - . 230 | lv ▲New Brighton, Pa. lv | . 1057 . . - . - -
+- . - . . - . 234 | lv ▲Beaver Falls lv | . 1053 . . - . - -
+- . - . . - . 252 | lv ▲Darlington lv | . 1035 . . - . - -
+- . - . . - . 307 | lv ▲E. Palestine, Ohio lv | . 1020 . . - . - -
+- . - . . - . 326 | lv ▲Columbiana lv | . 1001 . . - . - -
+- . - . . - . 344 | lv ▲Salem lv | . 943 . . - . - -
+- . - . . - . f | lv Sebring lv | . f . . - . - -
+- . - . . - . 413 | lv ▲Alliance lv | . 914 . . - . - -
+#1138p . #431p . . #1051 . #453 | ar ▲Canton, Ohio lv | . 834 . . 319p . 934p 249
+---
+. . 645 645 . . . . | lv Clarksburg, W. Va. {(8)} ar | 505p 505p . . 1135p . . 1020
+. . 745 745 . . . . | lv Fairmont {(8)} ar | 405p 405p . . 1035p 435 . 920
+○710p . 1145 1145 740 510 . . | lv Wheeling, W. Va. {(44)} ar | 1150 1250p . . 650p 1050p . 650
+○845p . 1245p 1245p 915 715 . . | lv Steubenville, Ohio {(8) (44)} ar | ○945 1045 . . 535p 855p . 520
+○1110p . 305p 305p 1135 925 . . | ar Canton, Ohio {(8)} lv | ○725 825 . . 315p 645p . 315
+---
+830p . 1230p 1230p . 630 . . | lv Wheeling, W. Va. {(80)} ar | 1050 . 350p . 800p . 100 .
+928p . 133p 133p . 728 . . | lv Cadiz, Ohio lv | 952 . 252p . 702p . 1202 .
+1030p . 244p 244p 1105 830 705 . | lv New Philadelphia lv | 835 920 135p . 600p . 1100p .
+1145p . 345p 345p 1220p 945 805 . | ar Canton {(80)} lv | 735 ♦825 1235p . 445p . 945p .
+---
+. [974] . [866] [858] . [936] . | Run Numbers | [823] . [839] [945] . [965] . .
+---
+1153p 615p 446p 400p 225p 1106 830 508 | lv ▲Canton ar | 635 #819 1100 120p #304p 605p #919p 249
+1213 635p 506p 420p 245p 1126 850 528 | lv ▲Massillon lv | 615 759 1040 100p 244p 545p 859p 229
+f 642p f 427p 252p f 857 f | lv Brookfield lv | 608 f 1033 1253p f 538p f f
+f 647p f 432p 257p f 902 f | lv E. Greenville lv | 603 f 1028 1248p f 533p f f
+1230 654p 523p 439p 304p 1143 909 545 | lv ▲Dalton lv | 556 742 1021 1241p 227p 526p 842p 212
+f 702p f 447p 312p f 917 f | lv ▲Riceland lv | 548 f 1013 1233p f 518p f f
+f 707p f 452p 317p f 922 f | lv East Union lv | 543 f 1008 1228p f 513p f f
+f 714p f 459p 324p f 929 f | lv Honeytown lv | 536 f 1001 1221p f 506p f f
+1253 720p 546p 505p 330p 1206p 935 608 | ar ▲Wooster lv | 530 719 955 1215p 204p 500p 819p 149
+---
+120 720p . 505p 335p 120p 935 720 | lv Wooster {(31)} ar | 515 515 950 1210p 135p 255p 810p 1210
+405 1015p . 800p 630p 415p 1230p 1015 | ar Columbus {(31)} lv | 230 230 705 915 1040 1159 515p 925p
+755 215 . 1159p 1030p 825p 430p 215p | ar Cincinnati {(31)} lv | 1045p 1045p 330 515 645 800 115p 530p
+---
+1253 720p 546p . . 1206p 935 608 | lv ▲Wooster ar | . 719 . 1215p 204p 500p 819p #134
+f 729p f . . f 944 f | lv Jefferson lv | . f . 1206p f 451p f f
+↓ 739p ↓ . . ↓ 954 ↓ | lv New Pittsburgh lv | . ↑ . 1156 ↑ 441p ↑ ↑
+↓ 746p ↓ . . ↓ 1001 ↓ | lv Rowsburg lv | . ↑ . 1149 ↑ 434p ↑ ↑
+↓ 803p ↓ . . ↓ 1018 ↓ | lv ▲Ashland lv | . ↑ . 1132 ↑ 417p ↑ ↑
+↓ 818p ↓ . . ↓ 1033 ↓ | lv Windsor lv | . ↑ . 1117 ↑ 402p ↑ ↑
+f ↓ f . . f ↓ f | lv Reedsburg lv | . f . ↑ f ↑ f f
+118 ↓ 611p . . 1231p ↓ 633 | lv Jeromesville lv | . 654 . ↑ 139p ↑ 754p 109
+126 ↓ 619p . . 1239p ↓ 641 | lv ▲Haysville lv | . 646 . ↑ 131p ↑ 746p 101
+f ↓ f . . f ↓ f | lv Mifflin lv | . f . ↑ f ↑ f f
+#150 830p ‖643p . . ‖103p 1045 ‖705 | ar ▲Mansfield {(31)} lv | . 622 . 1105 107p 350p 722p 1237
+---
+205 . 713p . . 133p . 735 | lv Mansfield, Ohio {ET (31)} ar | . ‖552 . . ‖1237p . ‖652p 1237
+1155 . 435 . . 1125p . 530p | ar Chicago, Ill. {CT (31)} lv | . 615p . . 100 . 700 1245p
+
+[table 9B] Cleveland-Akron-Columbus-Indianapolis-Terre Haute-St. Louis
+at: 0.04 0.60 0.97 0.81
+date: 1948-06-15
+clock: Eastern to Dayton; Central from Richmond
+text: READ DOWN on the left, READ UP on the right
+cols: - - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #6 rows ▲Akron to ▲Sunbury = Express
+note #14 rows ▲Akron to ▲Sunbury = Express
+note #12 rows ▲Akron to ▲Delaware = Via Wooster
+note #17 rows ▲Medina to ▲Delaware = Via Wooster and Akron
+note #22 rows ▲Akron to ▲Sunbury = Express
+note #30 rows ▲Akron to ▲Sunbury = Express
+PM PM PM PM PM PM PM PM PM PM AM AM AM AM AM AM | ^ | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM
+1115p . 915p . . 630p . 300p . 130p . 1100 . 830 . 515 | lv ▲Cleveland, O. {ET (31)} ar | 245 . 535 . . 620 920 215p . 215p . 855p . 900p .
+1221 . 1021p . . ↓ . 406p . 236p . 1208p . ↓ . 621 | ▲Medina | - . 429 . . 529 814 109p . 109p . - . ↑ .
+↓ 1145p ↓ 1000p 545p - 330p ↓ 200p ↓ 1145 ↓ 800 - 545 ↓ | lv ▲Akron ar | - 135 - 455 650 - - - 145p - 145p - 810p - 945p
+↓ #105 ↓ #1120p #705p - #450p ↓ #320p ↓ #105p - #920 - #705 ↓ | ar ▲Wooster lv | - 1225 - 335 530 - - - 1225p - 1225p - 650p - 825p
+↓ 120 ↓ 1135p 720p - 505p ↓ 335p ↓ 120p - 935 - 720 ↓ | lv ▲Wooster ar | - 1210 - #320 #515 - - - #1210p - 1210p - #635p - #810p
+↓ 156 ↓ 1211 757p - 542p ↓ 412p ↓ 157p - 1012 - 757 ↓ | Loudonville | - 1134p - 244 439 - - - 1133 - 1133 - 558p - 733p
+↓ 237 ↓ 1252 841p - 626p ↓ 456p ↓ 241p - 1056 - 841 ↓ | ▲Mt. Vernon | - 1053p - 203 358 - - - 1049 - 1049 - 514p - 649p
+↓ 319 ↓ 134 926p - 711p ↓ 541p ↓ 326p - 1141 - 926 ↓ | ▲Sunbury | - 1011p - 121 316 - - - 1004 - 1004 ↑ 428p - 604p
+117 ↓ 1117p ↓ ↓ - ↓ 502p ↓ 332p ↓ - ↓ - ↓ 717 | ▲Ashland | - ↑ 333 ↑ ↑ 433 718 1213p ↑ 1213p ↑ 653p ↑ 801p ↑
+200 ↓ 1201 ↓ ↓ 840p ↓ 545p ↓ 415p ↓ - ↓ 1045 ↓ 800 | ▲Mansfield | - ↑ 305 ↑ ↑ 405 650 1145 ↑ 1145 ↑ 625p ↑ 700p ↑
+f ↓ 124 ↓ ↓ ↓ ↓ 709p ↓ 539p ↓ - ↓ ↓ ↓ 924 | ▲Delaware | - ↑ 126 ↑ ↑ ↑ f 1006 ↑ 1006 ↑ 431p ↑ ↑ ↑
+405 405 220 220 1015p 1030p 800p 805p 630p 635p 415p 415p 1230p 1235p 1015 1020 | ar ▲Columbus lv | ●925p 925p ●1230 1235 230 ●200 ●430 ●910 915 910 915 ●335p 340p ●445p 515p
+●435 ↙ ●340 ↙ ↘ ●1140p ↘ ●845p ↘ ●700p ↘ ●515p ●130p ↙ ↘ 1155 | lv ▲Columbus ar | 800p ⤴ 1115p ⤴ ⤶ 1245 245 700 ⤴ 905 ⤴ 205p ⤴ 430p ⤴
+550 . 500 . . 100 . 1005p . 815p . 630p 245p . . 110p | ▲Springfield | 645p . 955p . . 1130p 130 545 . 750 . 1250p . 315p .
+↓ . 547 . . 202 . 1107p . 917p . ↓ 347p . . ↓ | ▲Dayton, Ohio {ET} | 558p . 708p . . 1043p ↑ ↑ . 713 . ↑ . 228p .
+705 . 635 . . 210 . 1125p . 925p . 730p 355p . . 210p | ▲Richmond, Ind. {CT} | 320p . 650p . . 820p 1045p 245 . 435 . 1005 . 1150 .
+#835 . #840 . . ‖400 . #115 . #1115p . #920p ‖545p . . ‖400p | ar ▲Indianapolis lv | 130p . 445p . . 630p 840p 1255 . 245 . 800 . 1000 .
+910 . 855 . . 430 . 130 . 1130p . 935p 630p . . 430p | lv ▲Indianapolis ar | ‖100p . ‖415p . . ‖545p ‖800p #1240 . #230 . ‖730 . #945 .
+1100 . 1122 . . 657 . 320 . 120 . 1125p 820p . . 620p | ▲Terre Haute, Ind. | 1110 . 203p . . 355p 610p 1048p . 1240 . 540 . 755 .
+↓ . 1150 . . 725 . ↓ . ↓ . ↓ ↓ . . ↓ | ▲Marshall, Ill. | 1043 . 120p . . 328p ↑ 1005p . ↑ . ↑ . 730 .
+115p . 144p . . 904 . 535 . 320 . 125 1020p . . 820p | ▲Effingham | 925 . 1156 . . 210p 425p 841p . 1055p . 355 . 610 .
+205p . 239p . . 959 . 630 . ↓ . ↓ 1110p . . 910p | ▲Vandalia | 820 . 1031 . . 101p ↑ 731p . ↑ . ↑ . ↑ .
+355p . 440p . . 1159 . 830 . 600 . 405 100 . . 1100p | ar ▲St. Louis, Mo. {CT (31)} lv | 630 . 830 . . 1100 130p 530p . 800p . 100 . 300 .

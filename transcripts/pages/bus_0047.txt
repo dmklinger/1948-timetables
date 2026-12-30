@@ -1,0 +1,122 @@
+format: 2
+page: bus_0047
+printed: 43
+kind: timetable
+company: Pennsylvania Greyhound Lines
+text: All times shown are standard time-add one hour for daylight saving time
+text: Table 11a
+text: Additional Pennsylvania Greyhound Lines Schedules on Following Pages
+
+[signs]
+f = Flag stop.
+# = Rest stop. (Comfort station)
+† = Operates daily except Sundays.
+♦ (a drop-shaped mark) = Operates via U.S. 31 between Indianapolis and Whiteland, Ind.
+■ = Through Coach Chicago to and from Louisville.
+★ = Intrastate.
+▲ = Agency station to which baggage may be checked.
+(31) = Via Pennsylvania Greyhound Lines.
+(86) = Via Southeastern Greyhound Lines.
+A.M. = Figures light face type
+P.M. = Figures bold face type
+
+[table 11A] Indianapolis-Louisville (Southbound, read down)
+at: 0.03 0.09 0.96 0.40
+date: 1948-06-15
+clock: Central Standard Time
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly †
+note #21 rows Camp Atterbury to ▲Austin = Operates daily except Sundays
+| ^ | PM PM PM AM AM AM AM AM PM AM AM AM PM AM AM PM PM PM PM PM AM
+| ^ | ♦ . ♦ ♦ ♦ ♦ . ♦ ♦ ♦ ♦ ♦ . ♦ . ♦ . . ♦ ♦ .
+| lv Chicago, Ill. {(31)} | 1015p ■1145p 1145p 215 . ■400 400 545 . ■725 725 940 . ■1140 1140 140p 140p ■340p 525p ■800p .
+| ar Indianapolis, Ind. {(31)} | 425 630 630 834 . 1030 1030 1230p . 230p 230p 430p . 630p 630p 830p 830p 1030p 1230 230 .
+---
+| lv ▲Indianapolis, Ind. {★ (31)} | 500 700 800 900 1000 1100 1201p 100p 200p 300p 400p 500p 600p 700p 800p 900p 1000p 1100p 100 300 .
+| ▲Greenwood | ↓ 723 ↓ ↓ ↓ ↓ 1223p ↓ ↓ ↓ ↓ ↓ 623p ↓ 823p ↓ 1023p 1123p ↓ ↓ .
+| Whiteland | 531 731 831 931 1031 1131 1231p 131p 231p 331p 431p 531p 631p 731p 831p 931p 1031p 1131p 131 331 .
+| ▲Franklin | 540 740 840 940 1040 1140 1240p 140p 240p 340p 440p 540p 640p 740p 840p 940p 1040p 1140p 140 340 .
+| Amity | 549 749 849 949 1049 1149 1249p 149p 249p 349p 449p 549p 649p 749p 849p 949p 1049p 1149p 149 349 .
+| Camp Atterbury | f f f f f f f f f f f f f f f f f f f f .
+| ▲Edinburg | 600 800 900 1000 1100 1200p 100p 200p 300p 400p 500p 600p 700p 800p 900p 1000p 1100p 1200 200 400 .
+| Taylorsville | f f f f f f f f f f f f f f f f f f f f .
+| ▲Columbus | 620 820 920 1020 1120 1220p 120p 220p 320p 420p 520p 620p 720p 820p 920p 1020p 1120p 1220 220 420 .
+| Garden City | f f f f f f f f f f f f f f f f f f f f .
+| Walesboro | 628 828 928 1028 1128 1228p 128p 228p 328p 428p 528p 628p 728p 828p 928p 1028p 1128p 1228 228 428 .
+| Waynesville | 633 833 933 1033 1133 1233p 133p 233p 333p 433p 533p 633p 733p 833p 933p 1033p 1133p 1233 233 433 .
+| Jonesville | 640 840 940 1040 1140 1240p 140p 240p 340p 440p 540p 640p 740p 840p 940p 1040p 1140p 1240 240 440 .
+| ▲Seymour | 653 853 953 1053 1153 1253p 153p 253p 353p 453p 553p 653p 753p 853p 953p 1053p 1153p 1253 253 453 .
+| ar Grey. Post House | #700 #900 #1000 #1100 #1200p #100p #200p #300p #400p #500p #600p #700p #800p #900p #1000p #1100p #1200 #100 #300 #500 .
+| lv Grey. Post House | 715 915 1015 1115 1215p 115p 215p 315p 415p 515p 615p 715p 815p 915p 1015p 1115p 1215 115 315 515 .
+| Uniontown | 728 928 1028 1128 1228p 128p 228p 328p 428p 528p 628p 728p 828p 928p 1028p 1128p 1228 128 328 528 .
+| ▲Crothersville | 734 934 1034 1134 1234p 134p 234p 334p 434p 534p 634p 734p 834p 934p 1034p 1134p 1234 134 334 534 .
+| ▲Austin | 741 941 1041 1141 1241p 141p 241p 341p 441p 541p 641p 741p 841p 941p 1041p 1141p 1241 141 341 541 .
+| ▲Scottsburg | 749 949 1049 1149 1249p 149p 249p 349p 449p 549p 649p 749p 849p 949p 1049p 1149p 1249 149 349 549 630
+| ▲Underwood | 759 959 1059 1159 1259p 159p 259p 359p 459p 559p 659p 759p 859p 959p 1059p 1159p 1259 159 359 559 640
+| ▲Henryville | 807 1007 1107 1207p 107p 207p 307p 407p 507p 607p 707p 807p 907p 1007p 1107p 1207 107 207 407 607 649
+| ▲Memphis | 814 1014 1114 1214p 114p 214p 314p 414p 514p 614p 714p 814p 914p 1014p 1114p 1214 114 214 414 614 656
+| ▲Speeds | 823 1023 1123 1223p 123p 223p 323p 423p 523p 623p 723p 823p 923p 1023p 1123p 1223 123 223 423 623 705
+| ▲Sellersburg | 825 1025 1125 1225p 125p 225p 325p 425p 525p 625p 725p 825p 925p 1025p 1125p 1225 125 225 425 625 708
+| Cementville | 832 1032 1132 1232p 132p 232p 332p 432p 532p 632p 732p 832p 932p 1032p 1132p 1232 132 232 432 632 715
+| Claysburg | 840 ↓ 1140 ↓ 140p ↓ 340p ↓ 540p ↓ 740p ↓ 940p ↓ 1140p 1240 140 240 440 640 724
+| ▲Jeffersonville | 843 ↓ 1143 ↓ 143p ↓ 343p ↓ 543p ↓ 743p ↓ 943p ↓ 1143p 1243 143 243 443 643 728
+| ▲New Albany, Ind | ↓ 1042 ↓ 1242p ↓ 242p ↓ 442p ↓ 642p ↓ 842p ↓ 1042p ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| ar ▲Louisville, Ky. {★ (31)} | 855 1100 1155 100p 155p 300p 355p 500p 555p 700p 755p 900p 955p 1100p 1155p 1255 155 255 455 655 740
+---
+| lv Louisville, Ky. {(86)} | 915 1115 1215p 115p 215p 315p . 515p 615p 715p . 915p . 1115p 1215 115 . 315 515 715 815
+| ar Nashville, Tenn. {(86)} | 254p 458p 558p 658p 758p 900p . 1045p 1134p 1234 . 225 . 435 535 634 . 845 1105 1234p 158p
+---
+| lv Louisville, Ky. {(86)} | 900 1201p 100p 215p 215p 400p 500p 700p 700p 800p 800p 1000p 1000p 1201 1201 115 . . 500 715 800
+| ar Lexington, Ky. {(86)} | 1145 245p 345p 500p 500p 645p 745p 945p 945p 1052p 1052p 1238 1238 235 235 350 . . 742 1000 1054
+
+[table 11A] Louisville-Indianapolis (Northbound, read down)
+at: 0.03 0.41 0.96 0.72
+date: 1948-06-15
+clock: Central Standard Time
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly † Dly Dly Dly Dly Dly Dly Dly Dly
+note #13 rows Uniontown to ▲Greenwood = Operates daily except Sundays
+note #20 rows ▲Sellersburg to ▲Greenwood = Express
+| ^ | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM
+| ^ | ♦ . ♦ ♦ ♦ ♦ . ♦ ♦ ♦ ♦ ♦ . . . ♦ . . ♦ ♦ ♦
+| lv Lexington, Ky. {(86)} | 215 . 430 . 645 745 830 930 1045 1045 1215p 115p 215p 300p 400p 500p 530p . 730p 1035p .
+| ar Louisville, Ky. {(86)} | 445 . 708 . 939 1030 1115 1225p 130p 130p 300p 400p 509p 545p 645p 754p 815p . 1008p 110 .
+---
+| lv Nashville, Tenn. {(86)} | 1130p 130 130 . 400 . 600 710 800 . 930 1045 1045 1215p 100p . . 330p 545p 900p 1015p
+| ar Louisville, Ky. {(86)} | 448 648 648 . 939 . 1136 1245p 135p . 325p 440p 440p 554p 647p . . 908p 1108p 215 328
+---
+| lv ▲Louisville, Ky. {★ (31)} | 600 700 ■800 900 1000 1100 ■1201p 100p 200p 300p ■400p 500p 530p 600p 700p ■800p 900p 1000p ■1201 ■245 ■400
+| ▲New Albany, Ind. | 618 ↓ 818 ↓ 1018 ↓ 1218p ↓ 218p ↓ ↓ ↓ ↓ 618p ↓ ↓ ↓ 1018p ↓ - ↓
+| ▲Jeffersonville | ↓ 712 ↓ 912 ↓ 1112 ↓ 112p ↓ 312p 412p 512p 542p ↓ 712p 812p 912p ↓ 1212 - 412
+| Claysburg | ↓ 715 ↓ 915 ↓ 1115 ↓ 115p ↓ 315p 415p 515p 546p ↓ 715p 815p 915p ↓ 1215 - 415
+| Cementville | 628 723 828 923 1028 1123 1228p 123p 228p 323p 423p 523p 555p 628p 723p 823p 923p 1028p 1223 - 423
+| ▲Sellersburg | 635 730 835 930 1035 1130 1235p 130p 235p 330p 430p 530p 602p 635p 730p 830p 930p 1035p 1230 - 430
+| ▲Speeds | 637 732 837 932 1037 1132 1237p 132p 237p 332p 432p 532p 605p 637p 732p 832p 932p 1037p 1232 - 432
+| ▲Memphis | 646 741 846 941 1046 1141 1246p 141p 246p 341p 441p 541p 614p 646p 741p 841p 941p 1046p 1241 - 441
+| ▲Henryville | 653 748 853 948 1053 1148 1253p 148p 253p 348p 448p 548p 621p 653p 748p 848p 948p 1053p 1248 - 448
+| ▲Underwood | 701 756 901 956 1101 1156 101p 156p 301p 356p 456p 556p 630p 701p 756p 856p 956p 1101p 1256 - 456
+| ▲Scottsburg | 711 806 911 1006 1111 1206p 111p 206p 311p 406p 506p 606p 640p 711p 806p 906p 1006p 1111p 106 - 506
+| ▲Austin | 719 814 919 1014 1119 1214p 119p 214p 319p 414p 514p 614p . 719p 814p 914p 1014p 1119p 114 - 514
+| ▲Crothersville | 726 821 926 1021 1126 1221p 126p 221p 326p 421p 521p 621p . 726p 821p 921p 1021p 1126p 121 - 521
+| Uniontown | 732 827 932 1027 1132 1227p 132p 227p 332p 427p 527p 627p . 732p 827p 927p 1027p 1132p 127 - 527
+| ar Grey. Post House | #745 #840 #945 #1040 #1145 #1240p #145p #240p #345p #440p #540p #640p . #745p #840p #940p #1040p #1145p #140 - #540
+| lv Grey. Post House | 800 855 1000 1055 1200p 1255p 200p 255p 400p 455p 555p 655p . 800p 855p 955p 1055p 1200 155 - 555
+| ▲Seymour | 807 902 1007 1102 1207p 102p 207p 302p 407p 502p 602p 702p . 807p 902p 1002p 1102p 1207 202 - 602
+| Jonesville | 820 915 1020 1115 1220p 115p 220p 315p 420p 515p 615p 715p . 820p 915p 1015p 1115p 1220 215 - 615
+| Waynesville | 827 922 1027 1122 1227p 122p 227p 322p 427p 522p 622p 722p . 827p 922p 1022p 1122p 1227 222 - 622
+| Walesboro | 832 927 1032 1127 1232p 127p 232p 327p 432p 527p 627p 727p . 832p 927p 1027p 1127p 1232 227 - 627
+| Garden City | f f f f f f f f f f f f . f f f f f f - f
+| ▲Columbus | 840 935 1040 1135 1240p 135p 240p 335p 440p 535p 635p 735p . 840p 935p 1035p 1135p 1240 235 - 635
+| Taylorsville | f f f f f f f f f f f f . f f f f f f - f
+| ▲Edinburg | 900 955 1100 1155 100p 155p 300p 355p 500p 555p 655p 755p . 900p 955p 1055p 1155p 100 255 - 655
+| Camp Atterbury | f f f f f f f f f f f f . f f f f f f - f
+| Amity | 911 1006 1111 1206p 111p 206p 311p 406p 511p 606p 706p 806p . 911p 1006p 1106p 1206 111 306 - 706
+| ▲Franklin | 920 1015 1120 1215p 120p 215p 320p 415p 520p 615p 715p 815p . 920p 1015p 1115p 1215 120 315 - 715
+| Whiteland | 929 1024 1129 1224p 129p 224p 329p 424p 529p 624p 724p 824p . 929p 1024p 1124p 1224 129 324 - 724
+| ▲Greenwood | ↓ 1032 ↓ ↓ ↓ ↓ 337p ↓ ↓ ↓ ↓ ↓ . 937p 1032p ↓ 1232 137 ↓ - ↓
+| ar ▲Indianapolis, Ind. {★ (31)} | 1000 1055 1200p 1255p 200p 255p 400p 455p 600p 655p 755p 855p . 1000p 1055p 1155p 1255 200 355 545 755
+---
+| lv Indianapolis, Ind. {(31)} | 1025 . 1225p . 225p . 425p . 625p . 825p . . 1025p 1225 1225 225 225 425 625 825
+| ar Chicago, Ill. {(31)} | 510p . 720p . 915p . 1115p . 1255 . 320 . . 445 720 720 910 910 1115 1255p 340p

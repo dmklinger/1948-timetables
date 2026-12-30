@@ -1,0 +1,159 @@
+format: 2
+page: bus_0042
+printed: 38
+kind: timetable
+company: Pennsylvania Greyhound Lines
+text: All times shown are standard time-add one hour for daylight saving time
+text: Table 9
+
+[signs]
+○ (small open circle) = Daily except Sundays and Holidays.
+♦ (a drop-shaped mark) = No passengers will be transported on these trips whose entire ride is within the state of Illinois.
+● (small filled dot) = Blue Ridge Lines (explained on page 39)
+# = Rest stop (explained on page 39)
+‖ = Lunch stop (explained on page 39)
+★ = Intrastate, see Restrictions (explained on page 39)
+f = Flag stop (explained on page 39)
+▲ = Agency stations to which baggage may be checked (explained on page 39)
+(30) = Pennsylvania Greyhound Lines, Inc. (Eastern Div.) (explained on page 39)
+(31) = Pennsylvania Greyhound Lines, Inc. (Western Division)
+ET = Eastern time
+CT = Central time
+
+[note] RESTRICTIONS-Pittsburgh to St. Louis (printed "Pittsburgn"): No passengers may be picked up and discharged within one individual zone: Pittsburgh, Pa.-W. Va. State Line; Steubenville-Cadiz; Cadiz-Dennison; Coshocton-Jct. Ohio Routes 16 & 77; Jct. Ohio Routes 16 & 146-Newark; Vandalia-East St. Louis; Newark-Columbus; Columbus-Dayton. Passengers, may, however, board coaches within one zone and be discharged in another zone. Interstate passengers only may be carried on the route via Wheeling-Cambridge-Zanesville and Columbus from Pittsburgh to the Ohio-Indiana State Line near New Westville. Interstate passengers only may be carried to and from points in West Virginia.
+[note] "Intrastate-See Restrictions" is printed sideways beside the stations Newcomerstown to New Concord, and again beside Martinsville to Troy.
+[skipped] empty columns at the right of the table
+
+[table 9] Pittsburgh-Indianapolis-St. Louis
+at: 0.04 0.10 0.72 0.80
+date: 1948-06-15
+clock: Eastern to New Westville; Central from Richmond
+reads: down
+text: (31)-Via Pennsylvania Greyhound Lines, Inc. (Western Division). Standard Time. READ DOWN
+cols: | - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #2 rows ▲Crafton, Pa. to ▲Granville = Express
+note #3 rows ▲Crafton, Pa. to ▲Granville = Express
+note #4 rows ▲Crafton, Pa. to ▲Granville = Express
+note #7 rows ▲Crafton, Pa. to ▲Granville = Express
+note #9 rows ▲Crafton, Pa. to ▲Granville = Express
+note #12 rows ▲Crafton, Pa. to ▲Granville = Express
+note #15 rows ▲Crafton, Pa. to ▲Granville = Express
+note #3 rows ▲Centerville to ▲Greenfield = Express
+note #4 rows ▲Centerville to ▲Greenfield = Express
+note #7 rows ▲Centerville to ▲Greenfield = Express
+note #9 rows ▲Centerville to ▲Greenfield = Express
+note #12 rows ▲Centerville to ▲Greenfield = Express
+note #15 rows ▲Centerville to ▲Greenfield = Express
+note #2 rows ▲Dublin to ▲Greenfield = Exp
+note #2 rows ▲Altamont to ▲East St. Louis, Ill. = Express
+note #3 rows ▲Altamont to ▲East St. Louis, Ill. = Express
+note #4 rows ▲Altamont to ▲East St. Louis, Ill. = Express
+note #5 rows ▲Altamont to ▲East St. Louis, Ill. = Express
+note #7 rows ▲Altamont to ▲East St. Louis, Ill. = Express
+note #8 rows ▲Altamont to ▲East St. Louis, Ill. = Express
+note #9 rows ▲Altamont to ▲East St. Louis, Ill. = Express
+note #11 rows ▲Altamont to ▲East St. Louis, Ill. = Express
+note #13 rows ▲Altamont to ▲East St. Louis, Ill. = Express
+note #15 rows ▲Altamont to ▲East St. Louis, Ill. = Express
+note #8 rows ▲Richmond, Ind. to ▲Indianapolis, Ind. = Detroit Express
+note #11 rows ▲Richmond, Ind. to ▲Indianapolis, Ind. = Detroit Express
+note #13 rows ▲Richmond, Ind. to ▲Indianapolis, Ind. = Detroit Express
+| ^ | PM PM PM PM PM PM PM PM AM AM PM AM PM AM AM
+| lv New York, N.Y. {(30)} | 1230p 315p 615p 730p 730p . 1015p . 1245 1245 . 545 . 830 1115
+| lv Harrisburg, Pa. | 733p 938p 1159p 115 115 . 507 . 653 653 . 1159 . 302p 515p
+| ar Pittsburgh {(30)} | 1239 230 446 601 601 . 1013 . 1145 1145 . 446p . 803p 1001p
+---
+| lv Philadelphia {(30)} | 1215p 550p . 930p 700p . . . 1205 1205 . 740 . 800 100p
+| ar Pittsburgh, Pa. {(30)} | 1159p 239 . 611 629 . . . 1149 1149 . 450p . 744p 1010p
+---
+| lv Washington, D.C. {(30)} | 125p 545p ●745p 930p 815p . ●1115p . 120 120 . 750 . 915 100p
+| lv Baltimore, Md. | 250p 700p 745p 1045p 940p . 1115p . 240 240 . 905 . 1040 215p
+| ar Pittsburgh, Pa. {(30)} | 1145p 228 ●500 613 620 . ●845 . 1135 1135 . 448p . 735p 958p
+---
+| lv Pittsburgh, Pa. ▲Grey. Ter., Liberty and Grant {★ ET (31)} | 100 300 535 710 730 . 1100 . 1240p 130p . 535p . 840p 1030p
+| lv ▲Crafton, Pa. | f - - - f . - . - f . - . f -
+| lv ▲Weirton, W. Va. | 210 - - - 845 . - . - 245p . - . 955p -
+| lv ▲Steubenville, Ohio | 223 - - - 900 . - . - 300p . - . 1010p -
+| lv Hopedale | 257 - - - 935 . - . - 335p . - . 1045p -
+| lv ▲Cadiz | 311 - - - 950 . - . - 350p . - . 1100p -
+| lv Dennison | 351 - - - 1034 . - . - 434p . - . 1144p -
+| lv ▲Uhrichsville | 353 - - - 1037 . - . - 437p . - . 1147p -
+| ar Newcomerstown ▲Greyhound Post House | #426 - - - ‖1112 . - . - ‖512p . - . #1222 -
+| lv Newcomerstown ▲Greyhound Post House | 441 - - - 1142 . - . - 542p . - . 1237 -
+| lv ▲West Lafayette | 458 - - - 1200p . - . - 600p . - . 1255 -
+| lv ▲Coshocton | 521 - - - 1214p . - . - 614p . - . 109 -
+| lv ▲Frazeysburg | 547 - - - 1252p . - . - 652p . - . 147 -
+| lv ▲Newark | 615 - - - 122p . - . - 722p . - . 217 -
+| lv ▲Granville | 628 - - - 136p . - . - 736p . - . 231 -
+| lv ▲Washington, Pa. | - 400 635 810 - . 1200p . 140p - . 635p . - 1130p
+| ar ▲Wheeling, W. Va. | - #500 #735 #910 - . #100p . #240p - . #735p . - #1230
+| lv ▲Wheeling, W. Va. | - 515 750 925 - . 115p . 255p - . 750p . - 1245
+| lv Bridgeport, Ohio | - ↓ ↓ ↓ - . ↓ . ↓ - . ↓ . - ↓
+| lv ▲St. Clairsville | - ↓ ↓ ↓ - . ↓ . ↓ - . ↓ . - ↓
+| lv ▲Cambridge | - 642 917 1052 - . 242p . 422p - . 917p . - 212
+| lv ▲New Concord | - ↓ ↓ ↓ - . ↓ . ↓ - . ↓ . - ↓
+| lv ▲Zanesville | - 725 1000 1135 - . 325p . 505p - . 1000p . - 255
+| lv ▲Hebron | - ↓ ↓ ↓ - . ↓ . ↓ - . ↓ . - ↓
+| lv ▲Columbus, Grey. Term. | ‖720 ‖850 ‖1125 ‖100p #230p . ‖450p . ‖630p #830p . #1125p . #325 #420
+---
+| lv Columbus {(31)} | 815 920 1135 105p ○345p . 500p . 705p 835p . 250 . 430 430
+| ar Cincinnati {(31)} | 1150 1245p 310p 405p ○720p . 825p . 1030p 1159p . 615 . 755 755
+---
+| lv Cleveland {(31)} | . . 515 830 830 . 1100 . 130p 300p . 630p . 915p 1115p
+| ar Columbus {(31)} | . . 1020 1235p 1235p . 415p . 635p 805p . 1030p . 220 405
+---
+| lv ▲Columbus, Grey. Term. | 755 920 1155 130p 245p . 515p . 700p 845p . 1140p . 340 435
+| lv ▲Springfield | 915 1035 110p 245p 405p . 630p . 815p 1005p . 100 . 500 550
+| ar ▲Dayton | 1002 ‖1122 ↓ #332p ‖452p . ↓ . #902p #1052p . #147 . 547 ↓
+| lv ▲Dayton | 1002 1152 ↓ 347p 522p 522p ↓ . 917p 1107p . 202 . 547 ↓
+| lv New Lebanon | 1026 ↓ ↓ ↓ 546p 546p ↓ . ↓ f . f . ↓ ↓
+| lv ▲West Alexandria | 1041 ↓ ↓ ↓ 601p 601p ↓ . ↓ f . f . ↓ ↓
+| lv ▲Eaton | 1051 ↓ ↓ ↓ 611p 611p ↓ . ↓ f . f . ↓ ↓
+| lv New Westville {ET} | 1109 ↓ ↓ ↓ 629p 629p ↓ . ↓ f . f . ↓ ↓
+| ar ▲Richmond, Ind. {CT} | ‖1020 1200p #155p 355p 540p 540p #715p . 925p 1125p . 210 . ‖605 ‖635
+| lv ▲Richmond, Ind. | 1050 1200p 210p 355p 540p 540p 730p . 925p 1125p . 210 . 635 705
+| lv ▲Centerville | 1101 ↓ ↓ ↓ 551p 551p ↓ . ↓ f . ↓ . 646 ↓
+| lv ▲Cambridge City | 1118 1225p - - 608p 608p - . - f . - . 703 -
+| lv ▲Dublin | 1122 - - - 612p 612p - . - f . - . 707 -
+| lv ▲Lewisville | 1136 - - - 626p 626p - . - f . - . 721 -
+| lv ▲Dunreith | 1144 - - - 634p 634p - . - f . - . 728 -
+| lv ▲Knightstown | 1153 - - - 643p 643p - . - f . - . 737 -
+| lv ▲Greenfield | 1216p - - - 706p 706p - . - f . - . 800 -
+| ar ▲Indianapolis, Ind. | #1255p #150p ‖400p ‖545p ‖745p 745p #920p . #1115p #115 . ‖400 . #840 #855
+---
+| lv Indianapolis, Ind. {(31)} | 225p 225p 425p 625p 825p . 1025p . 1225 225 . 425 . 1025 1025
+| ar Chicago, Ill. {(31)} | 915p 915p 1115p 1255 320 . 445 . 720 910 . 1115 . 510p 510p
+---
+| lv Detroit, Mich. {(31)} | . . 630 1015 . . 1215p 215p . 415p 615p 900p 1015p 1155p 200
+| ar Indianapolis, Ind. {(31)} | . . 205p 535p . . 845p 935p . 1245 120 405 520 645 905
+---
+| lv ▲Indianapolis, Ind. | 115p 205p 430p 630p 815p . 935p 950p 1130p 130 135 430 550 855 910
+| lv ▲Plainfield | 145p ↓ ↓ ↓ 845p . ↓ ↓ ↓ ↓ ↓ 500 ↓ ↓ ↓
+| lv ▲Stilesville | 207p - - - 907p . - - - - - 522 - - -
+| lv ▲Greencastle | 229p - - - 929p . - - - - - 544 - - -
+| lv State Farm | ↓ f - - ↓ . - - - - f ↓ - - -
+| lv Pleasant Gardens | 245p - - - 945p . - - - - - 600 - - -
+| lv Harmony | 255p - - - 955p . - - - - - 610 - - -
+| lv ▲Brazil | 300p ↓ ↓ ↓ 1000p . ↓ 1115p ↓ ↓ ↓ 615 715 ↓ ↓
+| ar ▲Terre Haute, Ind. | #327p 355p 620p 820p #1027p . 1125p 1140p 120 320 325 #642 740 #1107 1100
+| lv ▲Terre Haute, Ind. | 342p 355p 620p 820p 1042p . 1125p ♦1140p 120 320 ♦325 657 ♦740 1122 1100
+| lv ▲Marshall, Ill. | 410p ↓ f ↓ 1110p . ↓ ↓ ↓ ↓ ↓ 725 ↓ 1150 ↓
+| lv ▲Martinsville | 429p - f - 1129p . - - - - - 744 - 1209p -
+| lv ▲Casey | 440p - f - 1140p . - - - - - 755 - 1220p -
+| lv ▲Greenup | 457p - f - 1157p . - - - - - 812 - 1237p -
+| lv ▲Teutopolis | 528p - f - 1228 . - - - - - 843 - 108p -
+| ar ▲Effingham (Grey. Post House) | ‖534p ‖540p #805p #1005p #1234 . #110 ♦125 #305 ‖505 ♦510 #849 ♦925 ‖114p ‖1245p
+| lv ▲Effingham (Grey. Post House) | 604p 610p 820p 1020p 1249 . 125 ♦140 320 535 ♦540 904 ♦940 144p 115p
+| lv ▲Altamont | 625p ↓ ↓ ↓ ↓ . ↓ ↓ ↓ 556 ↓ 925 ↓ 205p ↓
+| lv St. Elmo | 635p - - - - . - - - 606 - 935 - 215p -
+| lv ▲Brownstown | 645p - - - - . - - - 616 - 945 - 225p -
+| lv ▲Vandalia | 659p - 910p 1110p - . - - - 630 - 959 - 239p 205p
+| lv Mulberry Grove Jct. | 717p - - - - . - - - 648 - 1017 - 257p -
+| lv ▲Greenville | 731p - - - - . - - - 702 - 1031 - 311p -
+| lv ▲Highland | 802p - - - - . - - - 732 - 1102 - 342p -
+| lv ▲St. Jacobs | 811p - - - - . - - - 741 - 1111 - 351p -
+| lv Troy | 822p - - - - . - - - 752 - 1122 - 402p -
+| lv ▲Collinsville | 835p - - - - . - - - 805 - 1135 - 415p -
+| lv ▲East St. Louis, Ill. | 855p - - - - . - - - 825 - 1155 - 435p -
+| ar ▲St. Louis, Mo. {★ CT (31)} | 900p 850p 1100p 100 340 . 405 ♦420 600 830 ♦820 1159 ♦1220p 440p 355p

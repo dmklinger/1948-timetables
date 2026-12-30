@@ -1,0 +1,173 @@
+format: 2
+page: bus_0091
+printed: 87
+kind: timetable
+company: Central Greyhound Lines
+text: Schenectady-Albany-Kingston-New York
+
+[signs]
+■ = Service to and from Troy, N.Y. by connecting bus at Albany, N.Y.
+H = These trips operate via Holland Tunnel.
+L = These trips operate via Lincoln Tunnel.
+(3) = Atlantic Greyhound Lines.
+(23) = Central Greyhound Lines, Inc. of New York.
+(30) = Pennsylvania Greyhound Lines, Inc.
+★ = Intrastate: Local passengers may be carried.
+♦ (drop-shaped mark) = Time shown and connection made at Pennsylvania Greyhound Terminal, New York City, N.Y.
+(62) = Florida Greyhound Lines, Inc.
+(83) = Richmond Greyhound Lines.
+f = Flag stop.
+# = Rest stop.
+‖ = Lunch stop.
+c = Interstate buses Corp.
+(21) = ? not explained
+Dly = Daily
+
+[note] A.M. Figures-Light Face Tupe. P.M. Figures-Bold Face Type.
+[note] Holiday service will be operated on New Years, Memorial Day, Independence Day, Labor Day, Thanksgiving Day and Christmas.
+[note] "Interstate Only" is printed sideways on the brace beside the stations Schenectady to New York.
+[note] In the columns the lines with arrows mean the bus passes; dashed lines are blank places.
+[note] A blot or stray mark stands before 3 05 (column 19, 181st & Amsterdam).
+
+[table 105] Schenectady-Albany-Kingston-New York
+at: 0.03 0.10 0.96 0.80
+date: 1948-06-15
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #3 = Will operate from June 16 to Sept. 12 inclusive
+note #7 = Will operate from June 16 to Sept. 12 inclusive
+note #8 = Will operate from June 16 to Sept. 12 inclusive
+note #9 = Will operate from June 16 to Sept. 12 inclusive
+note #11 = Will operate from June 16 to Sept. 12 inclusive
+note #12 = Will operate from June 16 to Sept. 12 inclusive
+note #15 = Will operate from June 16 to Sept. 12 inclusive
+note #1 = Express
+note #3 = Express
+note #9 = Express
+note #11 = Express
+note #12 = Express
+note #14 = Express
+note #15 = Express
+note #18 = Express
+note #2 = Via Newburgh
+note #4 = Via Newburgh
+note #5 = Via Newburgh
+note #7 = Via Newburgh
+note #8 = Via Newburgh
+note #10 = Via Newburgh
+note #13 = Via Newburgh
+note #17 = Via Newburgh
+note #19 = Via Newburgh
+note #20 = Via Newburgh
+note #6 = Via New Paltz
+note #16 = Via New Paltz
+note #3 = Thru Coach from Windham
+note #6 = Thru Coach from Oneonta
+note #9 = Thru Coach from Windham
+note #11 = Thru Coach from Catskill
+note #12 = Thru Coach from Windham
+note #15 = Thru Coach from Catskill
+note #16 = Thru Coach from Oneonta
+= SOUTHBOUND - READ DOWN
+| ^ | L H L L . . . H L . L L . L L . H L . H
+| ^ | PM PM AM PM PM AM AM AM PM AM PM PM AM AM PM PM AM PM PM PM
+| lv Boston, Mass. (23) | . . . 1159p 1159p . . . . . . . . 800 . . 800 . . .
+| lv Springfield, Mass. | . . . 245 245 . . c745 . c745 . . c1020 1105 . . 1105 . c520p c520p
+| ar Albany, N.Y. (23) | . . . 545 545 . . c1110 . c1110 . . c115p 210p . . 210p . c815p c815p
+---
+| lv Montreal, Que. (23) | 700p 700p . . . . . . . . . . . 800 . . 730 230p 230p 200p
+| lv Plattsburg, N.Y. | 936p - . . . . . . . . . . . 1051 . . 1051 521p 521p 521p
+| lv Burlington, Vt. | - 1040p . . . . . . . 630 . . . - . . 900 - 515p 515p
+| ar Albany, N.Y. (23) | 305 410 . . . . . . . 1159 . . . 405p . . 405p 1035p 1035p 1055p
+---
+| lv Watertown (23) | . . . . . . . . . 600 . . . . . . . . 415p 415p
+| lv Utica | . . . . . . . . . 830 . . . . . . . . 645p 645p
+| ar Albany (23) | . . . . . . . . . 1205p . . . . . . . . 1020p 1020p
+---
+| lv Buffalo (23) | 500p 500p . 800p 800p . . . . 100 . . 100 . . . . . 745 1100
+| lv Rochester | - 815p . 1115p 1115p . . . . 355 . . 355 . . . . . 1100 215p
+| lv Syracuse | 1000p 1145p . 235 235 . . . . 730 . . 730 . . . . . 235p 600p
+| ar Albany (23) | 200 430 . 745 745 . . . . 1230p . . 1230p . . . . . 730p 1100p
+---
+<< Interstate Only
+| lv Schenectady, N.Y. {★} (23) | 225 330 . . 700 . 955 1053 . 1125 . . 1245p 325p . . 325p . 940p 1015p
+| Troy | - - . . 730 . - - . ■1135 . . - - . . ■225p . ■1000p ■1000p
+| Albany Airport {★} | f f . . - . - f . - . . f f . . f . f f
+| N.Y.C. R.R. Station {Albany} | f f . . - . - f . - . . f f . . f . f f
+| ar Albany {★} | 305 #410 . . 755 . #1035 #1133 . ‖1205p . . ‖135p 405p . . #405p . #1020p 1055p
+| lv Albany | 305 430 . 800 800 . 1055 1140 . 1230p . . 200p 405p . . 415p 1035p 1035p 1100p
+| Bethlehem Center | - f . f f . f f . f . . f - . . f - f f
+| Ravena | - 455 . 825 825 . 1120 1205p . 1255p . . 225p - . . 440p - 1100p 1125p
+| Coxsackie Cross Rds. | - 508 . 838 838 . 1133 1218p . 108p . . 238p - . . 453p - 1113p 1138p
+| Athens | - - . - 851 . - - . - . . - - . . - - - -
+| Catskill | - 526 . 856 901 . 1151 1236p . 126p 130p . 256p - 510p . 511p - 1131p 1156p
+| Cementon | - 536 . 909 914 . 1204p 1249p . 139p 144p . 309p - 524p . 524p - 1144p 1209
+| Saugerties | - 545 900 919 924 1008 1214p 1259p 130p 149p 154p 300p 319p - 534p 523p 534p - 1154p 1219
+| Mount Marion | - 549 904 923 928 1012 1218p 103p 134p 153p 158p 304p 323p - 538p 527p 538p - 1158p 1223
+| ar Kingston (Cen. Bus Ter.) | - 605 925 940 945 #1033 1235p 120p 155p 210p 215p 325p 340p - 555p #548p 555p - 1215 1240
+| lv (Central Bus Term.) {Kingston} | - 605 930 945 950 1045 1240p 125p 200p 215p 220p 330p 345p - 600p 600p 600p - 1215 1240
+| Port Ewen | - 610 - 950 955 - 1245p 130p - 220p - - 350p - - - 605p - 1220 1245
+| Ulster Park | - 616 - f 1001 - f f - 226p - - 356p - - - 611p - 1226 1251
+| Esopus | - 619 - 959 1004 - 1254p 139p - 229p - - 359p - - - 614p - 1229 1254
+| West Park | - 621 - 1001 1006 - 1256p 141p - 231p - - 401p - - - 616p - 1231 1256
+| Highland | - 631 - 1011 1016 - 106p 151p - 241p - - 411p - - - 626p - 1241 106
+| Milton | - 638 - 1018 1023 - 113p 158p - 248p - - 418p - - - 633p - 1248 113
+| Marlboro | - 645 - 1025 1030 - 120p 205p - 255p - - 425p - - - 640p - 1255 120
+| Middlehope | - 651 - 1031 1036 - 126p 211p - 301p - - 431p - - - 646p - 101 126
+| Newburgh | - 700 - 1040 1045 - 135p 220p - 310p - - 440p - - - 655p - 110 135
+| Vails Gate | - 712 - 1052 1057 - 147p 232p - 322p - - 452p - - - 707p - 122 147
+| Mountainville | - 718 - 1058 1103 - 153p 238p - 328p - - 458p - - - 713p - 128 153
+| Highland Mills | - 726 - 1106 1111 - 201p 246p - 336p - - 506p - - - 721p - 136 201
+| Central Valley | - 728 - 1108 1113 - 203p 248p - 338p - - 508p - - - 723p - 138 203
+| Bloomington | - - - - - f - - - - - - - - - f - - - -
+| Maple Hill | - - - - - 1055 - - - - - - - - - 610p - - - -
+| Rosendale | - - - - - 1057 - - - - - - - - - 612p - - - -
+| Tillson | - - - - - 1059 - - - - - - - - - 615p - - - -
+| New Paltz | - - - - - 1110 - - - - - - - - - 625p - - - -
+| Ireland Corners | - - - - - 1119 - - - - - - - - - 634p - - - -
+| Wallkill State Prison | - - - - - 1124 - - - - - - - - - 639p - - - -
+| Wallkill | - - - - - 1129 - - - - - - - - - 644p - - - -
+| Walden | - - - - - 1134 - - - - - - - - - 649p - - - -
+| Scotts Corners | - - - - - 1139 - - - - - - - - - 654p - - - -
+| Maybrook | - - - - - 1144 - - - - - - - - - 659p - - - -
+| Burnside | - - - - - f - - - - - - - - - f - - - -
+| Washingtonville | - - - - - 1155 - - - - - - - - - 710p - - - -
+| Zinderest Park | - - - - - 1204p - - - - - - - - - 719p - - - -
+| Monroe | - - - - - 1208p - - - - - - - - - 723p - - - -
+| Harriman | - 732 - 1112 1117 1212p 207p 252p - 342p - - 512p - - 727p 727p - 142 207
+| ar Southfields | - #741 - #1121 #1126 #1221p #216p #301p - #351p - - #521p - - #736p #736p - #151 #216
+| lv Southfields | - 756 - 1131 1136 1231p 231p 316p - 406p - - 536p - - 751p 746p - 201 226
+| Tuxedo | - 802 - 1137 1142 1237p 237p 322p - 412p - - 542p - - 757p 752p - 207 232
+| Sloatsburg | - 807 - 1142 1147 1242p 242p 327p - 417p - - 547p - - 802p 757p - 212 237
+| Ramapo | - 811 - 1146 1151 1246p 246p 331p - 421p - - 551p - - 806p 801p - 216 241
+| Suffern, N.Y. (21) (23) | - 814 - 1149 1154 1249p 249p 334p - 424p - - 554p - - 809p 803p - 219 243
+| State Line, N.J.-N.Y. | - 816 - 1151 1156 1251p 251p 336p - 426p - - 556p - - 811p 804p - 221 244
+| Mahwah, N.J. | - 818 - - - - - 338p - - - - - - - - 806p - - 246
+| Allendale | - 827 - - - - - 347p - - - - - - - - 814p - - 254
+| Hohokus | - 832 - - - - - 352p - - - - - - - - 818p - - 258
+| Ridgewood | - 835 - - - - - 355p - - - - - - - - 820p - - 300
+| Paterson | - 846 - - - - - 406p - - - - - - - - 831p - - 311
+| Clifton | - 900 - - - - - 420p - - - - - - - - 840p - - 320
+| Passaic | - 905 - - - - - 425p - - - - - - - - 843p - - 328?
+| Belleville | - f - - - - - f - - - - - - - - f - - f
+| North Newark | - f - - - - - f - - - - - - - - f - - f
+| Newark (Grey. Term.) | - 935 - - - - - 455p - - - - - - - - 913p - - 353
+| Jersey City | - 950 - - - - - 510p - - - - - - - - 928p - - 408
+| Hackensack | - - - 1219p 1224p 119p 319p - - 454p - - 624p - - 839p - - 249 -
+| Fort Lee, N.J. | - - - - 1235p 130p 330p - - 505p - - 635p - - 850p - - 300 -
+| New York, N.Y. (21) | . . . . . . . . . . . . . . . . . . . .
+| ar 181st & Amsterdam {New York} | - - - - 1240p 135p 335p - - 510p - - 640p - - 855p - - 305 -
+| ar Capitol Grey. Term. {New York} | 725 1020 1230p 100p 110p 205p 405p 540p 500p 540p 520p 630p 710p 825p 900p 925p 1000p 255 335 435
+| ar Penn. Grey. Term. {New York} | 715 1010 1220p 1250p 120p 215p 415p 530p 450p 550p 510p 620p 720p 815p 850p 935p 950p 245 345 425
+>>
+---
+| lv New York, N.Y. (30) | 750 1115 125p 225p 225p 320p 425p 620p 620p 620p 620p 745p 745p 1005p 1005p 1005p ♦1025p 425 425 525
+| ar Philadelphia, Pa. | 1201p 250p 522p 622p 622p 722p 800p 1022p 1022p 1022p 1022p 1120p 1120p 120 120 120 120 750 750 922
+| ar Baltimore, Md. | 346p 620p 916p 1016p 1016p 1116p 1141p 156 156 156 156 240 240 440 440 440 440 1110 1110 106p
+| ar Washington, D.C. (30) (83) | 515p 740p 1045p 1145p 1145p 1245 110 320 320 320 320 400 400 600 600 600 600 1230p 1230p 235p
+| ar Richmond, Va. (3) (83) | 810p 1105p 205 305 305 435 435 705 705 705 705 655 655 910 910 910 910 340p 340p 605p
+| ar Jacksonville, Fla. (3) (62) | 442p 1050p 1250 1250 1250 430 430 630 630 630 630 630 630 630 630 630 630 143p 143p 442p
+| ar Miami | 305 910 1045 1045 1045 330p 330p 530p 530p 530p 530p 530p 530p 530p 530p 530p 530p 1120p 1120p 305
+| ar Key West, Fla. (62) | 1245p 215p 415p 415p 415p 815p 815p 930p 930p 930p 930p 930p 930p 930p 930p 930p 930p 415 415 1245p

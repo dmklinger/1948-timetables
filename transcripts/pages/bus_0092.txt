@@ -1,0 +1,148 @@
+format: 2
+page: bus_0092
+printed: 88
+kind: timetable
+company: Central Greyhound Lines
+text: Rochester-Hanan's Corners-Newark-Lyons-Clyde-Syracuse
+text: Syracuse-Watertown-Ogdensburg, With Connections to Ottawa and Montreal
+text: ALL TIMES SHOWN ARE STANDARD TIME - ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+(23) = Central Greyhound Lines, Inc. of New York.
+(21) = ? not explained
+(30) = Pennsylvania Greyhound Lines, Inc.
+(31) = Colonial Coach Lines, Ltd.
+(224) = Prescott-Ogdensburg Ferry Co., Ltd.
+f = Flag stop (not explained on the page)
+Dly = Daily
+
+[note] Interstate and Intrastate passengers may be carried over this route. (23)-Central Greyhound Lines, Inc. of New York.
+[note] Holiday service will be operated on Christmas, New Years, Memorial Day, Independence Day, Labor Day and Thanksgiving Day.
+[note] MISPRINT? Table 106a, column 16 (read up) at Mexico: printed 3‡39 P M, between Maple View 3 31 and Colosse 3 36; a time between them is surely meant.
+[note] Table 106a: At Watertown a curved arrow leads from column 8 into column 7 (the trip arriving 12 05 goes on 12 20), and reading up from column 19 into column 20.
+[note] MISPRINT? Table 106a, column 7 at Ogdensburg (224): printed 2*50 P M leaving, but arrives Prescott 2*20; it arrives Ogdensburg at 2 05, so 2 05 or 2 10 is surely meant.
+
+[table 106] Rochester-Hanan's Corners-Newark-Lyons-Clyde-Syracuse
+at: 0.16 0.10 0.85 0.37
+date: 1948-07-01
+clock: Eastern Standard
+cols: - - - - - - - - - | - - - - - - - - - - - -
+days: Dly ExF Fri Dly ◊ Dly ◊ ◊ ◊ | ◊ ◊ ◊ Dly ◊ Dly ‡ ◊ Fri ExF SH Mon
+◊ = Operates daily except Sundays and Holidays.
+X = Via Pittsford.
+ExF = Daily except Friday. (also printed ○)
+○ = Daily except Friday.
+Fri = Friday only. (also printed ¶)
+¶ = Friday only.
+‡ (printed like two dots over each other) = Except Friday and Sunday.
+Mon = Monday only. (also printed ø)
+ø = Monday only.
+SH = Sundays and Holidays only. (also printed §)
+§ = Sundays and Holidays only.
+▲ = ? not explained
+note #16,#21 = Will also operate on Fridays during July and August.
+= READ DOWN | READ UP
+PM PM PM AM AM AM AM AM AM | ^ | AM AM PM PM PM PM PM PM PM AM AM PM
+300p 115p 115p 1159 845 545 . 100 . | lv Buffalo, N.Y. {▲} (23) ar | 1125 . 125p 525p 710p 850p . . 1125p 1125p 215 .
+600p 415p 415p 300p 1145 845 . 340 . | ar Rochester {▲} (23) lv | 825 . 1025 225p 410p 550p . . 825p 825p 1130p .
+---
+700p ○445p ¶405p 310p ◊1230p 915 . ◊530 . | lv Rochester {▲} (23) ar | ◊725 . ◊935 1235p ◊350p 535p . . ¶805p ○805p §1005p .
+- ○504p ¶504p - ◊1249p 934 . - . | Pittsford {▲} | - . ◊916 1216p - - . . - - - .
+724p X X 334p X X . ◊554 . | East Rochester {▲} | ◊701 . - - ◊325p 510p . . ¶740p ○740p §940p .
+734p - - 344p - - . ◊604 . | Fairport {▲} | ◊651 . X X ◊315p 500p . . ¶730p ○730p §930p .
+740p ○511p ¶511p 350p ◊1256p 941 . ◊610 . | Hanan's Corners {▲} (Jct. 250 and 31) | ◊645 . ◊909 1209p ◊309p 454p . . ¶724p ○724p §924p .
+f f○ f¶ f f◊ f . f◊ . | Egypt | f◊ . f◊ f f◊ f . . f f○ f§ .
+754p ○525p ¶525p 404p ◊110p 955 . ◊624 . | Macedon {▲} | ◊631 . ◊855 1155 ◊255p 440p . . ¶710p ○710p §910p .
+801p ○532p ¶532p 411p ◊117p 1002 . ◊631 . | Palmyra {▲} | ◊624 . ◊848 1148 ◊248p 433p . . ¶703p ○703p §903p .
+811p ○542p ¶542p 421p ◊127p 1012 . ◊641 . | Port Gibson {▲} | ◊614 . ◊838 1138 ◊238p 423p . . ¶653p ○653p §853p .
+818p ○549p ¶549p 428p ◊134p 1019 . ◊648 . | ar Newark {▲} lv | ◊607 . ◊831 1131 ◊231p 416p . . ¶646p ○646p §846p .
+818p ○549p ¶549p 428p ◊134p 1019 . ◊648 . | lv Newark {▲} ar | ◊547 . ◊831 1131 ◊231p 416p . . ¶646p ○646p §846p .
+830p ○601p ¶601p 440p ◊146p 1031 . ◊700 . | Lyons {▲} | ◊535 . ◊819 1119 ◊219p 404p . . ¶634p ○634p §834p .
+f f○ f¶ f f◊ f . f◊ . | Lock Berlin | f◊ . f◊ f f◊ f . . f f○ f§ .
+845p ○615p ¶615p 455p ◊201p 1046 . ◊715 . | Clyde {▲} | ◊520 . ◊804 1104 ◊205p 349p . . ¶619p ○619p §819p .
+. . ¶627p 507p . 1058 . . . | Savannah {▲} | . . . 1052 . 337p . . ¶607p . §807p .
+. . ¶638p 518p . 1109 . . . | Montezuma | . . . 1041 . 326p . . ¶556p . §756p .
+. . ¶647p 527p . 1118 ◊735 . . | Port Byron | . ◊732 . 1032 . 317p . ◊547p ¶547p . §747p .
+. . ¶654p 534p . 1125 ◊742 . ◊535 | Weedsport {▲} | . ◊725 . 1025 . 310p . ◊540p ¶540p . §740p ø855p
+. . ¶704p 544p . 1135 ◊752 . ◊545 | Jordan {▲} | . ◊715 . 1015 . 300p ‡530p ◊530p ¶530p . §730p ø845p
+. . f¶ f . f f◊ . f◊ | Peru {▲} | . f◊ . f . f f‡ f◊ f . f§ fø
+. . f¶ f . f f◊ . f◊ | Iona | . f◊ . f . f f‡ f◊ f . f§ fø
+. . ¶721p 601p . 1152 ◊809 . ◊602 | Warners | . ◊658 . 958 . 243p ‡513p ◊513p ¶513p . §713p ø828p
+. . ¶728p 608p . 1159 ◊816 . ◊609 | Amboy | . ◊651 . 951 . 236p ‡506p ◊506p ¶506p . §706p ø821p
+. . f¶ f . f f◊ . f◊ | Fairmount Station | . f◊ . f . f f‡ f◊ f . f§ fø
+. . ¶750p 630p . 1220p ◊840 . ◊630 | ar Syracuse, N.Y. {▲} (23) lv | . ◊630 . 930 . 215p ‡445p ◊445p ¶445p . §645p ø800p
+[table 106a] Syracuse-Watertown-Ogdensburg, with Connections to Ottawa and Montreal
+at: 0.04 0.40 0.96 0.77
+date: 1948-06-15
+clock: Eastern Standard
+cols: - - - - - - - - - - | - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly x Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly X Dly
+‡ (printed like two dots over each other) = On Fridays only this trip operates via Mexico, N.Y.
+★ = Interstate and Intrastate. Local passengers may be carried.
+♦ (drop-shaped mark) = This trip will operate into Parish when there are passengers to be discharged at that point. No passengers will be picked up at Parish for points North.
+⊙ = Change buses, stop-over permitted.
+ø = Operates to Mexico, N.Y., Sunday only, to discharge passengers.
+x = Fridays, Saturdays, Sundays and Holidays and days before Holidays.
+X = Fridays, Saturdays, Sundays and Holidays and days before Holidays.
+* = Daily.
+# = ? not explained (Rest stop in other tables)
+‖ = ? not explained (Lunch stop in other tables)
+note #3,#4,#6 = Thru Coach Syracuse to Massena
+note #9 = Thru Coach Syracuse to Plattsburg
+note #14,#18 = Thru Coach Massena to Syracuse
+note #16 = Thru Coach Plattsburg to Syracuse
+note #20 = Thru Coach Massena to Syracuse
+note #14,#18 rows N. Syracuse to Adams Center = Express
+= READ DOWN | READ UP
+AM AM AM PM PM PM PM PM PM PM | ^ (EST) | PM PM PM PM AM AM AM AM PM AM
+800 . . 1159p 1159p 1159p . 1159p 615p 615p | lv Boston, Mass. (23) ar | . . 1045p 1045p . 535 . . . 735
+750p . . 1130 1130 1130 . 935 525 525 | ar Syracuse, N.Y. (23) lv | . . 1255p 1255p . 600p . . . 1000p
+---
+905 645 645 . . . . 1115p 900p 900p | lv New York, N.Y. (21) ar | 710p 1040p 1040p 1040p 105 440 440 440 . 700
+145p 1100 1100 . . . . 335 130 130 | ar Scranton, Pa. (21) lv | 230p 615p 615p 615p 850p 1215 1215 1215 . 235
+---
+915 645 645 . . . . 1100p 900p 900p | lv Philadelphia, Pa. (30) ar | 625p 1015p 1015p 1015p 100 712 712 712 . 712
+120p 1050 1050 . . . . 257 132 132 | ar Scranton, Pa. (30) lv | 225p 615p 615p 615p 900p 245 245 245 . 245
+---
+200p 1110 1110 815 815 645 . 350 145 145 | lv Scranton, Pa. (21) ar | 205p 350p 550p 550p 750p 1159p 1159p 1159p . 230
+645p 410p 410p 130p 130p 1130 . 840 630 630 | ar Syracuse, N.Y. {⊙} (23) lv | 915 1100 100p 100p 300p 715p 715p 715p . 945p
+---
+115p 845 845 545 545 . . . 100 100 | lv Buffalo, N.Y. (23) ar | 330p 525p 710p 625p 1015p 1125p 215 215 . 540
+430p 1159 1159 900 900 700 . 530 355 355 | lv Rochester, N.Y. ar | 1215p 210p 355p 310p 610p 810p 955p 955p . 235
+740p 310p 310p 1210p 1210p 1035 . 840 700 700 | ar Syracuse, N.Y. (23) lv | 900 1100 1240p 1159 300p 500p 645p 645p . 1130p
+---
+800p 415p 415p 150p 150p 1145 . 945 715 715 | lv Syracuse, N.Y. {★} (23) ar | 840 1025 1205p 1155 255p 430p 635p 615p . 925
+820p 435p 435p 210p 210p 1205p . 1005 735 735 | N. Syracuse | 820 1005 1145 - 235p 410p 615p - . 905
+825p 440p 440p 215p 215p 1210p . 1010 740 740 | Cicero | 815 1000 1140 - 230p 405p 610p - . 900
+833p 448p 448p 223p 223p 1218p . 1018 748 748 | Brewerton | 807 952 1132 - 222p 357p 602p - . 852
+839p 454p 454p 229p 229p 1224p . 1024 754 754 | Central Square | 801 946 1126 - 216p 351p 556p - . 846
+849p 504p 504p 239p 239p 1234p . 1034 804 804 | Hastings | 751 936 1116 - 206p 341p 546p - . 836
+♦ 509p - - - - . - - - | Parish | 746 - - - - - - - . -
+854p 513p 509p 244p 244p 1239p . 1039 809 809 | Colosse | 742 931 1111 - 201p 336p 541p - . 831
+ø 521p - - - - . 1047 - - | Mexico | 734 - - - - ‡339p 533p - . -
+859p 529p 514p 249p 249p 1244p . 1054 814 814 | Maple View | 726 926 1106 - 156p 331p 526p - . 826
+912p 542p 527p 302p 302p 1257p . 1107 827 827 | Pulaski | 713 913 1053 1049 143p 318p 513p 509p . 813
+922p 552p 537p 312p 312p 107p . 1117 837 837 | Sandy Creek | 703 903 1043 1039 133p 308p 503p 459p . 803
+931p 601p 546p 321p 321p 116p . 1126 846 846 | Mannsville | 654 854 1034 - 124p 259p 454p - . 754
+934p 604p 549p 324p 324p 119p . 1129 849 849 | Pierrepont Manor | 651 851 1031 - 121p 256p 451p - . 751
+944p 614p 559p 334p 334p 129p . 1139 859 859 | Adams | 641 841 1021 1019 111p 246p 441p 439p . 741
+951p 621p 606p 341p 341p 136p . 1146 906 906 | Adams Center | 634 834 1014 - 104p 239p 434p - . 734
+1010p 640p #625p ‖400p #400p #155p ↓ 1205p #925 #925 | ar Watertown lv | 615 815 955 955 1245p 220p 415p 415p ↓ 715
+---
+. . 655p 415p 415p 210p x1220p . 940 940 | lv Watertown ar | . . #930 #940 . #205p #400p #355p x645p #655p
+. . . . 432p . x1237p . . 957 | Pamelia | . . 913 . . . 343p . x628p .
+. . . . 449p . x1254p . . 1014 | Theresa | . . 856 . . . 326p . x611p .
+. . . . 501p . x106p . . 1026 | Redwood | . . 844 . . . 314p . x559p .
+. . . . 515p . x120p . . 1040 | South Hammond | . . 830 . . . 300p . x545p .
+. . . . 522p . x127p . . 1047 | Hammond | . . 823 . . . 253p . x538p .
+. . . . 532p . x137p . . 1057 | Brier Hill | . . 813 . . . 243p . x528p .
+. . . . 539p . x144p . . 1104 | Morristown | . . 806 . . . 236p . x521p .
+. . . . 600p . x205p . . 1125 | ar Ogdensburg, N.Y. (23) lv | . . 745 . . . 215p . x500p .
+---
+. . . . 630p . *250p . . 1130 | lv Ogdensburg, N.Y. (224) ar | . . 715 . . . 115p . *415p .
+. . . . 645p . *220p . . 1145 | ar Prescott, Ont. (224) lv | . . 700 . . . 100p . *400p .
+. . . . . . *225p . . 225p | lv Prescott, Ont. (31) ar | . . . . . . 1126 . *326p .
+. . . . . . *305p . . 305p | ar Morrisburg lv | . . . . . . 1048 . *248p .
+. . . . . . *526p . . 526p | ar Williamsburg lv | . . . . . . 919 . ↑ .
+. . . . . . *425p . . 425p | ar Ottawa, Ont. lv | . . . . . . 930 . ↑ .
+. . . . . . *625p . . 625p | ar Montreal, Que. (31) lv | . . . . . . 730 . *1130 .

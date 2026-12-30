@@ -1,0 +1,162 @@
+format: 2
+page: bus_0041
+printed: 37
+kind: timetable
+company: Pennsylvania Greyhound Lines
+text: All times shown are standard time-add one hour for daylight saving time
+text: Table 8a
+
+[signs]
+f = Flag stop.
+# = Rest stop (Comfort Station).
+x = Blue Ridge Lines.
+■ = Through coach Pittsburgh-Chicago.
+♦ (a drop-shaped mark) = Through coach Pittsburgh-Cleveland.
+‡ (two marks one above the other) = Through coach Pittsburgh-Detroit.
+▲ = Agency stations to which baggage may be checked.
+= = Service temporarily discontinued account of road conditions. Detour via Aliquippa.
+(30) = Pennsylvania Greyhound Lines (Eastern Division)
+(31) = Pennsylvania Greyhound Lines (Western Division)
+(80) = ? not explained on this page
+(90) = Ohio Greyhound Lines
+↳ (bent arrow) = continues in the next column
+↷ (bent arrow) = continues in the next column
+A.M. = Figures light face type
+P.M. = Figures dark face type
+
+[note] Restrictions: No passengers may be picked up and discharged within one individual zone: Pittsburgh-Emsworth; Sewickley-Ambridge; Ambridge-Rochester; Rochester-Penn-Ohio State Line; New Brighton-Penn-Ohio State Line; Rochester-Aliquippa; Aliquippa-Ambridge; Monaca-Beaver Falls. No passengers may be carried whose origin is Aliquippa and whose final destination is a point between Aliquippa and Pittsburgh, including Pittsburgh or reverse. Interstate passengers only carried to Crafton, Pa., Chester, W. Va. and intermediate points.
+[note] MISPRINT? Table 8A westbound, column #7 at New Brighton: printed 8 86, surely 8 36 (between Rochester 8 28 and Beaver Falls 8 40).
+
+[table 8A] Pittsburgh-Beaver Falls-East Liverpool (Westbound, read down)
+at: 0.03 0.08 0.96 0.42
+date: 1948-06-15
+clock: Eastern Standard Time
+reads: down
+text: (31)-Via Pennsylvania Greyhound Lines (Western Division)
+cols: | - - - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #2 rows West Bridgewater to Salem = To Cleveland
+note #3 rows West Bridgewater to Salem = To Chicago
+note #4 rows West Bridgewater to Salem = To Detroit
+note #7 rows West Bridgewater to Salem = To Detroit
+note #8 rows Bellevue to Glasgow = To Cleveland via U. S. 30
+note #12 rows Bellevue to Glasgow = To Cleveland via U. S. 30
+note #13 rows West Bridgewater to Salem = To Detroit
+note #18 rows Bellevue to Glasgow = To Cleveland via U. S. 30
+note #19 rows West Bridgewater to Salem = To Detroit
+note #20 rows Bellevue to Crafton = To Chicago via U. S. 30
+note #11 = A bent arrow below East Liverpool 200p points to column #12 (East Liverpool lv 220p).
+note #17 = A bent arrow below East Liverpool 945p points to column #18 (East Liverpool lv 1005p).
+| ^ | PM PM PM PM AM PM PM PM PM PM AM AM AM AM AM AM AM AM AM AM AM
+| ^ | . ♦ ■ ‡ . . ‡ ♦ ■ . . ♦ ‡ ■ . . . ♦ ‡ ■ .
+| lv Washington, D.C. {(30)} | 125p 125p 125p 545p . 930p 815p 815p 815p x1115p 120 120 120 120 x315 x715 915 915 915 915 x1030
+| ar Pittsburgh, Pa. {(30)} | 1145p 1145p 1145p 228 . 613 620 620 620 x845 1135 1135 1135 1135 x1230p x320p 735p 735p 735p 735p x745p
+---
+| lv Philadelphia, Pa. {(30)} | 1215p 1215p 1215p 550p . 930p 930p 930p 930p . 1205 1205 1205 1205 . . 800 800 800 800 .
+| ar Pittsburgh, Pa. {(30)} | 1159p 1159p 1159p 234 . 604 604 604 604 . 1149 1149 1149 1149 . . 744p 744p 744p 744p .
+---
+| lv New York City, N.Y. {(30)} | 1115 1230p 1230p 315p . 730p 730p 730p 730p . 1245 1245 1245 1245 . . 730 830 830 830 830
+| ar Pittsburgh, Pa. {(30)} | 1001p 1239 1239 230 . 601 601 601 601 . 1145 1145 1145 1145 . . 739p 803p 803p 803p 803p
+---
+| lv ▲Pittsburgh, Pa. {(31)} | 1215 115 115 300 445 700 715 745 720 915 1201p 1245p 1245p 100p 230p 415p 745p 830p 830p 835p 915p
+| Bellevue | 1234 f f f 504 719 f - f 934 1219p - f f 249p 434p 804p - f - 933p
+| Avalon | 1237 f f f 507 722 f - f 937 1222p - f f 252p 437p 807p - f - 935p
+| Ben Avon | 1239 f f f 509 724 f - f 939 1224p - f f 254p 439p 809p - f - 937p
+| Emsworth | 1243 139 139 324 513 728 742 - 747 943 1228p - 112p 127p 258p 443p 813p - 857p - 941p
+| Glenfield | 1248 f f f 518 733 f - f 948 1233p - f f 303p 448p 818p - f - 946p
+| Haysville | 1250 f f f 520 735 f - f 950 1235p - f f 305p 450p 820p - f - 948p
+| ▲Sewickley | 1256 151 151 336 526 741 754 - 759 956 1241p - 124p 139p 311p 456p 826p - 909p - 954p
+| Edgeworth | 1258 f f f 528 743 f - f 958 1243p - f f 313p 458p 828p - f - 956p
+| Leetsdale | 102 f f f 532 747 f - f 1002 1247p - f f 317p 502p 832p - f - 1000p
+| ▲Ambridge | 107 202 202 347 537 752 805 - 810 1007 1252p - 135p 150p 322p 507p 837p - 920p - 1005p
+| Aliquippa | 115 ↓ 208 353 545 ↓ 813 - 818 ↓ 100p - 143p 158p 330p ↓ 845p - 928p - ↓
+| ▲Monaca | 128 ↓ 219 404 558 ↓ 825 - 830 ↓ 113p - 155p 210p 343p ↓ 858p - 940p - ↓
+| ▲Baden {=} | ↓ =f ↓ ↓ ↓ =803 ↓ - ↓ =1018 ↓ - ↓ ↓ ↓ =518p ↓ - ↓ - =1015p
+| Conway {=} | ↓ =f ↓ ↓ ↓ =807 ↓ - ↓ =1022 ↓ - ↓ ↓ ↓ =522p ↓ - ↓ - =1019p
+| ▲Freedom {=} | ↓ =218 ↓ ↓ ↓ =812 ↓ - ↓ =1027 ↓ - ↓ ↓ ↓ =527p ↓ - ↓ - =1024p
+| ▲Rochester | 131 222 222 407 601 816 828 - 833 1031 116p - 158p 213p 346p 531p 901p - 943p - 1028p
+| ▲New Brighton | ↓ 230 230 415 ↓ ↓ 886 - ↓ ↓ ↓ - 206p ↓ ↓ ↓ ↓ - 951p - ↓
+| ▲Beaver Falls | ↓ 234 234 419 ↓ ↓ 840 - ↓ ↓ ↓ - 210p ↓ ↓ ↓ ↓ - 955p - ↓
+| West Bridgewater | 134 - - - 604 819 - - f 1034 119p - - f 349p 534p 904p - - - 1031p
+| ▲Beaver | 136 - - - 606 821 - - 837 1036 121p - - 217p 351p 536p 906p - - - 1033p
+| Vanport | 141 - - - 611 826 - - f 1041 126p - - f 356p 541p 911p - - - 1037p
+| ▲Ohio View | 148 - - - 618 833 - - f 1048 133p - - f 403p 548p 918p - - - 1043p
+| Industry | 151 - - - 621 836 - - f 1051 136p - - f 406p 551p 921p - - - 1046p
+| ▲Midland | 157 - - - 627 842 - - 857 1057 142p - - 237p 412p 557p 927p - - - 1052p
+| Smith Ferry | 203 - - - 633 848 - - f 1103 148p - - f 418p 603p 933p - - - 1058p
+| Glasgow | 204 - - - 634 849 - - f 1104 149p - - f 419p 604p 934p - - - 1059p
+| ▲Crafton, Pa. | ↓ - - - ↓ ↓ - f ↓ ↓ ↓ f - ↓ ↓ ↓ ↓ f - - ↓
+| Chester, W. Va. | ↓ - - - ↓ ↓ - 859 ↓ ↓ ↓ 159p - ↓ ↓ ↓ ↓ 944p - 954p ↓
+| State Line, Pa.-Ohio | 205 - - - 635 850 - f f 1105 150p f - ↓ 420p 605p 935p f - f 1100p
+| ar ▲East Liverpool, O. {(31)} | 215 - - - 645 900 - #905 913 1115 200p 205p - 253p 430p 615p 945p #950p - 1000p 1110p
+---
+| lv East Liverpool, O. {(80)} | . - - - 807 920 - 920 913 . ↳ 220p - 253p 607p 952p ↳ 1005p - 1000p .
+| lv Lisbon {(80)} | . - - - 846 951 - 951 945 . . 251p - 325p 646p 1031p . 1036p - 1032p .
+| lv Salem {(80)} | . - 344 - 910 1009 - 1009 . . . 309p - . 710p 1055p . 1054p - . .
+| ar Youngstown, O. {(80)} | . 354 . 539 955 . 959 . . . . . 329p . 755p 1140p . . 1114p . .
+
+[table 8A] East Liverpool-Beaver Falls-Pittsburgh (Eastbound, read down)
+at: 0.03 0.42 0.96 0.76
+date: 1948-06-15
+clock: Eastern Standard Time
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #1 rows Salem to West Bridgewater = From Detroit
+note #3 rows Salem to West Bridgewater = From Cleveland
+note #7 rows Salem to West Bridgewater = From Detroit
+note #8 rows Lisbon to West Bridgewater = From Chicago
+note #9 rows Glasgow to Bellevue = From Cleveland via U. S. 30
+note #10 = A bent arrow in the rows Lisbon and East Liverpool leads from column #9 (East Liverpool ar 1055a) to column #10 (East Liverpool lv 1130a).
+note #12 rows Glasgow to Bellevue = From Cleveland via U. S. 30
+note #13 rows Salem to West Bridgewater = From Detroit
+note #18 rows Salem to West Bridgewater = From Cleveland
+note #19 rows Glasgow to Bellevue = From Cleveland via U. S. 30
+note #20 rows Glasgow to Bellevue = From Chicago via U. S. 30
+| ^ | AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM
+| ^ | ‡ ■ ♦ . . . ‡ ■ ♦ . . ♦ ‡ ■ . . . ‡ ♦ ■ .
+| lv Youngstown, Ohio {(80)} | 346 . 401 . . . 916 . . . 1115 . 401p . . 500p . 916p . . .
+| lv Salem {(80)} | - . - . . . - 943 1006 . 1200p 406p - . 406p 545p . - 1006p . 1006p
+| lv Lisbon {(80)} | - 355 - . . . - - 1024 ↷ 1224p 424p - 425p 424p 609p . - 1024p 1040p 1024p
+| ar East Liverpool, Ohio {(80)} | - #427 - . . . - - #1055 ↷ 103p #455p - 457p 455p 648p . - 1055p 1112p 1055p
+---
+| lv ▲East Liverpool, Ohio {(31)} | - 442 - 530 700 915 - - 1110 1130 300p 510p - 457p 515p 700p 1000p - 1110p 1112p 1120p
+| State Line, Ohio-Pa. | - f - 540 710 925 - - f 1140 310p f - f 525p 710p 1010p - f f 1130p
+| Chester, W. Va. | - ↓ - ↓ ↓ ↓ - - 1116 ↓ ↓ 516p - ↓ ↓ ↓ ↓ - 1116p 1118p ↓
+| ▲Crafton, Pa. | - ↓ - ↓ ↓ ↓ - - f ↓ ↓ f - ↓ ↓ ↓ ↓ - f f ↓
+| Glasgow | - f - 541 711 926 - - - 1141 311p - - f 526p 711p 1011p - - - 1131p
+| Smith Ferry | - f - 542 712 927 - - - 1142 312p - - f 527p 712p 1012p - - - 1132p
+| ▲Midland | - 458 - 548 718 933 - - - 1148 318p - - 513p 533p 718p 1018p - - - 1138p
+| Industry | - f - 554 724 939 - - - 1154 324p - - f 539p 724p 1024p - - - 1144p
+| ▲Ohio View | - f - 557 727 942 - - - 1157 327p - - f 542p 727p 1027p - - - 1147p
+| Vanport | - f - 604 734 949 - - - 1204p 334p - - f 549p 734p 1034p - - - 1154p
+| ▲Beaver | - 517 - 609 739 954 - - - 1209p 339p - - 533p 554p 739p 1039p - - - 1159p
+| West Bridgewater | - f - 611 741 956 - - - 1211p 341p - - f 556p 741p 1041p - - - 1201
+| ▲Beaver Falls | 505 ↓ 521 ↓ ↓ ↓ 1035 1053 - ↓ ↓ - 520p ↓ ↓ ↓ ↓ 1035p - - ↓
+| ▲New Brighton | 509 ↓ 525 ↓ ↓ ↓ 1039 1057 - ↓ ↓ - 524p ↓ ↓ ↓ ↓ 1039p - - ↓
+| ▲Rochester | 517 521 533 614 744 959 1047 1105 - 1214p 344p - 532p 537p 559p 744p 1044p 1047p - - 1204
+| ▲Freedom {=} | ↓ ↓ =537 =618 ↓ =1003 ↓ ↓ - =1218p ↓ - ↓ ↓ ↓ =748p ↓ ↓ - - ↓
+| Conway {=} | ↓ ↓ =f =623 ↓ =1008 ↓ ↓ - =1223p ↓ - ↓ ↓ ↓ =753p ↓ ↓ - - ↓
+| ▲Baden {=} | ↓ ↓ =f =627 ↓ =1012 ↓ ↓ - =1227p ↓ - ↓ ↓ ↓ =757p ↓ ↓ - - ↓
+| ▲Monaca | 520 524 ↓ ↓ 748 ↓ 1050 1108 - ↓ 348p - 535p 540p 603p ↓ 1048p 1050p - - 1208
+| Aliquippa | 531 535 ↓ ↓ 759 ↓ 1101 1119 - ↓ 359p - 546p 551p 614p ↓ 1059p 1101p - - 1219
+| ▲Ambridge | 539 542 553 638 807 1023 1109 1127 - 1238p 407p - 554p 559p 622p 808p 1107p 1109p - - 1227
+| Leetsdale | f f f 643 812 1028 f f - 1243p 412p - f f 627p 813p 1112p f - - 1232
+| Edgeworth | f f f 647 816 1032 f f - 1247p 416p - f f 631p 817p 1116p f - - 1236
+| ▲Sewickley | 551 553 604 649 818 1034 1121 1139 - 1249p 418p - 606p 611p 633p 819p 1118p 1121p - - 1238
+| Haysville | f f f 655 824 1040 f f - 1255p 424p - f f 639p 825p 1124p f - - 1244
+| Glenfield | f f f 657 826 1042 f f - 1257p 426p - f f 641p 827p 1126p f - - 1246
+| Emsworth | 603 605 616 702 831 1047 1133 1151 - 102p 431p - 618p 623p 646p 832p 1131p 1133p - - 1251
+| Ben Avon | f f f 706 835 1051 f f - 106p 435p - f f 650p 836p 1135p f - - 1255
+| Avalon | f f f 708 837 1053 f f - 108p 437p - f f 652p 838p 1137p f - - 1257
+| Bellevue | f f f 711 841 1056 f f - 111p 441p - f f 656p 842p 1141p f - - 101
+| ar ▲Pittsburgh, Pa. {(31)} | 630 633 640 730 900 1115 1159 1218p 1230p 130p 500p 630p 645p 650p 715p 900p 1159p 1159p 1230 1232 120
+---
+| lv Pittsburgh, Pa. {(30)} | 715 715 715 800 1000 100p 100p 100p 100p 200p 520p 745p 745p 745p 745p . 230 230 230 230 230
+| ar New York City, N.Y. {(30)} | 718p 718p 718p 641p 948p 103 103 103 103 1241 424 733 733 733 733 . 111p 111p 111p 111p 111p
+---
+| lv Pittsburgh, Pa. {(30)} | 730 730 730 1000 1000 145p 145p 145p 145p 145p . 730p 730p 730p 730p . 145 145 145 145 145
+| ar Philadelphia, Pa. {(30)} | 440p 440p 440p 656p 656p 129 129 129 129 129 . 659 659 659 659 . 1055 1055 1055 1055 1055
+---
+| lv Pittsburgh, Pa. {(30)} | x715 x715 745 745 1005 x1230p x1230p 200p 200p 200p 510p 740p 740p 740p 745p x1100p 145 145 145 145 145
+| ar Washington, D.C. {(30)} | x320p x320p 605p 605p 705p x940p x940p 1100p 1100p 1100p 155 425 425 425 445 x655 1205p 1205p 1205p 1205p 1205p

@@ -1,0 +1,146 @@
+format: 2
+page: bus_0094
+printed: 90
+kind: timetable
+company: Central Greyhound Lines
+text: Buffalo-Rochester-Geneva-Syracuse
+text: (23)-Via Central Greyhound Lines, Inc. of New York
+text: ALL TIMES SHOWN ARE STANDARD TIME - ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+(19) = Canadian Greyhound Lines Ltd.
+(21) = Central Greyhound Lines.
+(23) = Central Greyhound Lines, Inc. of New York
+★ = ? not explained
+# = ? not explained (rest stop on other pages)
+f = Flag stop (not explained on the page)
+S = ? not explained
+Dly = Daily
+
+[note] In the columns lines with arrows mean the bus passes; dashed lines are blank places. Curved arrows at Rochester lead from one column into the next.
+
+[table 108] Buffalo-Rochester-Geneva-Syracuse
+at: 0.03 0.07 0.96 0.55
+date: 1948-06-15
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #2,#5,#17,#22 = To New York City
+note #9 = To Scranton
+note #13 = To Binghamton
+= READ DOWN
+| ^ | AM AM AM AM AM PM AM AM PM AM AM PM PM PM PM PM PM PM PM AM AM AM AM
+| lv Chicago, Ill. (21) | . . . 945 . 1245p . . . . . . . 715p . 1015p . 1015p . 1245 1245 645 645
+| lv Cleveland, Ohio (21) | . . . 1100p . 115 . . . . . . . 700 . 945 . 945 . 120p 120p 650p 650p
+---
+| lv Detroit, Mich. (19) | . . . . . 1045p . . . . . . . . 630p 630p . . . 1045 1045 . 445p
+---
+| Buffalo, N.Y. {★} (23) | . . . . . . . . . . . . . . . . . . . . . . .
+| lv Grey. Term. (672 Main St.) {Buffalo} | . . . 545 . 745 845 1000 . 1100 1159 115p . 200p 300p 400p . 500p 600p 800p 930p 100 100
+| Millersport Hwy. & Sheridan | . . . 608 . 811 911 1026 . 1126 1226p 141p . 226p 326p 426p . 526p 626p 826p 956p 115 115
+| Millersport Hwy. & Campbell | . . . 612 . 816 916 1031 . 1131 1231p 146p . 231p 331p 431p . 531p 631p 831p 1001p 120 120
+| Sheridan Dr. & Transit Rd. | . . . - . - - - . - - - . - - - . - - - - - -
+| Millersport | . . . 621 . 825 925 1040 . 1140 1240p 155p . 240p 340p 440p . 540p 640p 840p 1010p 130 130
+| Lockport | . . . 635 . 835 935 1050 . 1150 1250p 205p . 250p 350p 450p . 550p 650p 850p 1020p 140 140
+| Terry's Corners | . . . 644 . - 944 1059 . - 1259p - . 259p 359p 459p . - 659p - 1029p - -
+| Gasport | . . . 650 . 850 950 1105 . 1205p 105p 220p . 305p 405p 505p . 605p 705p 905p 1035p 155 155
+| Middleport | . . . 701 . 901 1001 1116 . 1216p 116p 231p . 316p 416p 516p . 616p 716p 916p 1046p 205 205
+| Medina | . . . 712 . 912 1012 1127 . 1227p 127p 242p . 327p 427p 527p . 627p 727p 927p 1057p 214 214
+| Knowlesville Rd. | . . . 719 . 919 1019 1134 . 1234p 134p 249p . 334p 434p 534p . 634p 734p 934p 1104p f f
+| Albion | . . . 731 . 931 1031 1146 . 1246p 146p 301p . 346p 446p 546p . 646p 746p 946p 1116p 232 232
+| Fancher | . . . 741 . 941 1041 1156 . 1256p 156p 311p . 356p 456p 559p . 656p 756p 956p 1126p 242 242
+| Holley | . . . 749 . 949 1049 1204p . 104p 204p 319p . 404p 504p 604p . 704p 804p 1004p 1134p 251 251
+| Brockport | . . . 759 . 959 1059 1214p . 114p 214p 329p . 414p 514p 614p . 714p 814p 1014p 1144p 300 300
+| Adams Basin | . . . - . - - - . - - - . - - - . - - - - - -
+| Spencerport | . . . 816 . 1016 1116 1231p . 131p 231p 346p . 431p 531p 631p . 731p 831p - 1201 - -
+| Elm Grove | . . . 823 . 1023 1123 1238p . 138p 238p 353p . 438p 538p 638p . 738p 838p 1038p 1208 323 323
+| Glide St. | . . . f . f f f . f f f . f f f . f f f f f f
+| ar Rochester | . . . #845 . #1045 #1145 #100p . #200p #300p #415p . #500p #600p 700p . #800p 900p #1100p 1230 #340 #340
+| lv Rochester | 530 700 700 900 1100 1100 1159 115p 215p 215p 315p 430p 430p 515p 615p → 715p 815p . 1115p . 350 355
+| Ridgeland | - - 717 - - - - - - - - - 447p - - . - - . - . - -
+| Henrietta | - - 721 - - - - - - - - - 451p - - . - - . - . - -
+| Rush | - - 730 - - - - - - - - - 500p - - . - - . - . - -
+| Honeoye Falls | - - 739 - - - - - - - - - 509p - - . - - . - . - -
+| Lima | - - 746 - - - - - - - - - 516p - - . - - . - . - -
+| W. Bloomfield | - - 753 - - - - - - - - - 523p - - . - - . - . - -
+| E. Bloomfield | - - 803 - - - - - - - - - 533p - - . - - . - . - -
+| Holcomb | - - 805 - - - - - - - - - 535p - - . - - . - . - -
+| Pittsford | 549 719 - 919 1119 1119 1219p 134p 234p 234p 334p 449p - 534p 634p . 734p 834p . 1134p . 406 f
+| Bushnell Basin | 555 725 - 925 1125 1125 1225p 140p 240p 240p 340p 455p - 540p 640p . f 840p . 1140p . f f
+| Victor | 607 737 - 937 1137 1137 1237p 152p 252p 252p 352p 507p - 552p 652p . 752p 852p . 1152p . 423 f
+| U.S. Government Hospital | - - - - - 1155 - - - 310p - - - - - . - - . - . - -
+| ar Canandaigua | 625 755 820 955 1155 1200p 1255p 210p 310p 315p 410p 525p 550p 610p 710p . 810p 910p . 1210 . 440 445
+| lv Canandaigua | 625 755 820 955 1155 1200p 1255p 210p 310p 315p 410p 525p 550p 610p 710p . 810p 910p . 1210 . 440 445
+| Geneva | 655 825 850 1025 1225p 1230p 125p 240p 340p 345p 440p 555p 620p 640p 740p . 840p 940p . 1240 . 510 515
+| Waterloo | 709 . 904 1039 . 1244p 139p 254p . 359p 454p 609p . 654p 754p . . 954p . 1254 . . 529
+| Seneca Falls | 716 . 911 1046 . 1251p 146p 301p . 406p 501p 616p . 701p 801p . . 1001p . 101 . . 536
+| Auburn | 746 . 941 1116 . 121p 216p 331p . 436p 531p 646p . 731p 831p . . 1031p . 131 . . 606
+| Elbridge | 806 . 1001 1136 . 141p 236p 351p . 456p 551p 706p . 751p 851p . . 1051p . 151 . . 626
+| Camillus | f . f f . f f f . f f f . f f . . f . f . . f
+| ar Syracuse, N.Y. {★} (23) | 840 . 1035 1210p . 215p 310p 425p . 530p 625p 740p . 825p 925p . . 1125p . 225 . . 700
+---
+| ar Watertown, N.Y. (23) | 1205p . 155p 400p . 625p 625p . . . 1010p 1010p . . . . . . . . . . 925
+
+[table 108] Syracuse-Geneva-Rochester-Buffalo
+at: 0.03 0.55 0.96 0.81
+date: 1948-06-15
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #3,#17,#22 = From New York City
+note #7,#10 = From Binghamton
+note #13 = From Scranton
+= READ DOWN
+| ^ | AM AM AM AM AM AM AM AM AM PM AM AM PM AM PM PM PM PM PM PM PM PM PM
+| lv Watertown (23) | . . . . . . . . . . 815 955 . 955 . 1245p . 1245p 220p 415p . . 715p
+---
+| lv Syracuse, N.Y. {★} (23) | . 500 . 550 . 700 . . 900 . 1100 1159 . 1240p 200p 300p . 400p 500p 645p 805p . 1130p
+| Camillus | . f . f . f . . f . f f . f f f . f f f f . f
+| Elbridge | . 534 . 624 . 734 . . 934 . 1134 1234p . 114p 234p 334p . 434p 534p 719p 839p . 1202
+| Auburn | . 554 . 644 . 754 . . 954 . 1154 1254p . 134p 254p 354p . 454p 554p 739p 859p . 1221
+| Seneca Falls | . 624 . 714 . 824 . . 1024 . 1224p 124p . 204p 324p 424p . 524p 624p 809p 929p . 1250
+| Waterloo | . 631 . 721 . 831 . . 1031 . 1231p 131p . 211p 331p 431p . 531p 631p 816p 936p . 1257
+| Geneva | . 645 720 735 . 845 925 . 1045 1220p 1245p 145p 155p 225p 345p 445p 535p 545p 645p 830p 950p 1035p 111
+| ar Canandaigua | . 715 750 805 . 915 955 . 1115 1250p 115p 215p 225p 255p 415p 515p 605p 615p 715p 900p 1020p 1105p 140
+| lv Canandaigua | . 715 750 805 . 915 955 . 1115 1250p 115p 215p 225p 255p 415p 515p 605p 615p 715p 900p 1020p 1105p 140
+| U.S. Government Hospital | . - - - . - - . 1120 - - - - 300p - - - - - - - - -
+| Victor | . 733 808 823 . 933 - . 1138 108p 133p 233p 243p 318p - 533p 623p 633p 733p 918p 1038p 1122p 158
+| Bushnell Basin | . 745 820 835 . 945 - . 1150 f 145p 245p f 330p - 545p f 645p 745p 930p 1050p f 210
+| Pittsford | . 751 f 841 . 951 - . 1156 f 151p 251p f 336p - 551p f 651p 751p 936p 1056p 1139p 216
+| Holcomb | . - - - . - 1010 . - - - - - - 430p - - - - - - - -
+| E. Bloomfield | . - - - . - 1012 . - - - - - - 432p - - - - - - - -
+| W. Bloomfield | . - - - . - 1022 . - - - - - - 442p - - - - - - - -
+| Lima | . - - - . - 1029 . - - - - - - 449p - - - - - - - -
+| Honeoye Falls | . - - - . - 1036 . - - - - - - 456p - - - - - - - -
+| Rush | . - - - . - 1045 . - - - - - - 505p - - - - - - - -
+| Henrietta | . - - - . - 1054 . - - - - - - 514p - - - - - - - -
+| Ridgeland | . - - - . - 1058 . - - - - - - 518p - - - - - - - -
+| ar Rochester | . #810 845 900 . #1010 1115 . #1215p 145p #210p #310p 320p #355p #535p 610p #700p #710p #810p 955p #1115p 1155p #235
+| lv Rochester | 600 825 . → 930 1025 → 1125 1230p . 225p 325p ← 410p 550p . 715p 725p 825p . 1130p . 250
+| Glide St. | 610 835 . . 940 1035 . 1135 1240p . 235p 335p . 420p 600p . 725p 735p 835p . 1140p . f
+| Elm Grove | 619 844 . . 949 1044 . 1144 1249p . 244p 344p . 429p 609p . 734p 744p 844p . 1148p . f
+| Spencerport | 627 852 . . 957 1052 . 1152 1257p . 252p 352p . 437p 617p . 742p 752p 852p . 1155p . f
+| Adams Basin | - - . . - - . - - . - - . - - . - - - . - . -
+| Brockport | 645 910 . . 1015 1110 . 1210p 115p . 310p 410p . 455p 635p . 800p 810p 910p . 1210 . 335
+| Holley | 655 920 . . 1025 1120 . 1220p 125p . 320p 420p . 505p 645p . 810p 820p 920p . 1219 . f
+| Fancher | 704 929 . . 1034 1129 . 1229p 134p . 329p 429p . 514p 654p . 819p 829p 929p . 1227 . f
+| Albion | 714 939 . . 1044 1139 . 1239p 144p . 339p 439p . 524p 704p . 829p 839p 939p . 1237 . 405
+| Knowlesville Rd. | 726 951 . . 1056 1151 . 1251p 156p . 351p 451p . 536p 716p . 841p 851p 951p . 1248 . f
+| Medina | 733 958 . . 1103 1158 . 1258p 203p . 358p 458p . 543p 723p . 848p 858p 958p . 1256 . 420
+| Middleport | 744 1009 . . 1114 1209p . 109p 214p . 409p 509p . 554p 734p . 859p 909p 1009p . 106 . 430
+| Gasport | 755 1020 . . 1125 1220p . 120p 225p . 420p 520p . 605p 745p . 910p 920p 1020p . 116 . 440
+| Terry's Corner | 801 1026 . . - 1226p . - 231p . 426p - . 611p 751p . 916p - 1026p . - . -
+| Lockport | 810 1035 . . 1140 1235p . 135p 240p . 435p 535p . 620p 800p . 925p 935p 1035p . 129 . 453
+| Millersport | 820 1045 . . 1150 1245p . 145p 250p . 445p 545p . 630p 810p . 935p 945p 1045p . 139 . 503
+| Sheridan Dr. & Transit Rd. | S - . . - - . - - . - - . - - . - - - . - . -
+| Millersport Hwy. & Campbell | 828 1053 . . 1158 1253p . 153p 258p . 453p 553p . 638p 818p . 943p 953p 1053p . 147 . 511
+| Millersport Hwy. & Sheridan | 833 1058 . . 1203p 1258p . 158p 303p . 458p 558p . 643p 823p . 948p 958p 1058p . 152 . 516
+| ar Grey. Term. (672 Main St.) {Buffalo} | 900 1125 . . 1230p 125p . 225p 330p . 525p 625p . 710p 850p . 1015p 1025p 1125p . 215 . 540
+---
+| ar Detroit, Mich. (19) | . 800p . . . . . 1145p . . . . . . . . . . 700 . . . 215p
+---
+| ar Cleveland, Ohio (21) | 350p 600p . . . . . . 930p . . 110 . 110 . . . . 545 . 845 . 1230p
+| ar Chicago, Ill. (21) | 415 415 . . . . . . 735 . . 1055 . 1055 . . . . 310p . 555p . 1055p
+
