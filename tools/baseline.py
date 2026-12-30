@@ -29,7 +29,7 @@ def cell(raw,known,fmt):
     if raw=='?': return c|dict(t='illegible')
     if '/' in raw and all(TIME.match(x) or x in('-','.') for x in raw.split('/')) and any(TIME.match(x) for x in raw.split('/')):      # k530/y536: the column is split in two there; 375/- : one half has dashes
         l=[cell(x,known,fmt) for x in raw.split('/')]; first=next(x for x in l if x['t']=='time'); b=[x for x in l if x is not first and x['t']=='time']; return first|c|dict(split=[x['t'] for x in l],**({'also':b} if b else {}))
-    if raw not in known and (m:=re.match(r'^([^\w\s\-.{}\[\]]+|[A-Za-z]{1,2})([-.])$',raw)) and all(z in known for z in split(m[1],known)): return c|dict(t='sign',signs=split(m[1],known),over='dash' if m[2]=='-' else 'dots')      # a sign with dashes: said of the train that passes
+    if raw not in known and (m:=re.match(r'^((?:[^\w\s\-.{}\[\]]|[\u0370-\u03ff])+|[A-Za-z]{1,2})([-.])$',raw)) and all(z in known for z in split(m[1],known)): return c|dict(t='sign',signs=split(m[1],known),over='dash' if m[2]=='-' else 'dots')      # a sign with dashes: said of the train that passes
     b=re.sub(r'^[^A-Za-z0-9\[{]+(?=[A-Z])','',raw)      # *AM, ♯AM: a sign of the days above the marks
     if b in MARKS: return c|dict(t='half',half=b.replace('.','').lower(),**({'signs':split(raw[:-len(b)],known)} if b!=raw else {}))
     if m:=re.match(r'^(.*?)\[(.+)\]\??$',raw): return c|dict(t='head',text=m[2],**({'signs':split(m[1],known)} if m[1] else {}))
