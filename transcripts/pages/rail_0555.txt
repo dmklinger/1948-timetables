@@ -1,0 +1,258 @@
+format: 2
+page: rail_0555
+printed: 545
+kind: timetable
+company: Louisville & Nashville Railroad
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = stops to take passengers for Lagrange and beyond
+b = stops to take passengers for points on Eastern Kentucky Division beyond Lagrange
+f = stops on signal
+p = stops to leave passengers from south of Knoxville and from C. V. division points
+q = stops to leave passengers from Louisville and points south of Lebanon Junction on Main Line
+r = stops to leave passengers from south of Lebanon Junction
+t = stops to leave revenue passengers from or take for Knoxville and beyond
+v = stops to leave revenue passengers from or take for Louisville, Cincinnati and beyond
+x = stops to leave pay passengers from Birmingham or take pay passengers for Nashville or beyond
+y = stops to discharge pay passengers from Decatur or beyond and to pick up pay passengers for Nashville and scheduled stops beyond
+z = stops to leave pay passengers from Atlanta and beyond and to take for Cincinnati, Louisville and beyond.
+♮ = Tuesday and Friday.
+● = Stops on Sunday to take or leave pay passengers.
+□ = Stops to take passengers for Louisville and points south of Lebanon Junction on Main Line.
+♯ = Stops to discharge revenue passengers from Nashville and beyond, and to take revenue passengers for Birmingham and beyond.
+: = Stops to take pay passengers for Cincinnati or beyond.
+◊ = Freight service only.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 29] Louisville, Knoxville and Atlanta
+at: 0.09 0.11 0.45 0.67
+date: 1948-02-01
+clock: Central to Corbin; Eastern from Corbin to Atlanta
+cols: 21-17 23-29 | 18-24 30 32 22
+name 21-17,18-24 = The Flamingo.
+PM AM | ^ LV.] (Cent. time.) [AR. | AM . . PM
+*645p *845 | 0 Louisville {+ ♁ rail-auto} | 655 . . 935p
+- 853 | 3 South Louisville {♁} | - . . r●
+- f907 | 13 Brooks {♁} | - . . f843p
+- ●- | 15 Hubers | - . . r●
+710p f915 | 18 Shepherdsville {♁} | f609 . . f837p
+f715p f920 | 22 Bardstown Jn {♁} | f604 . . f832p
+- f925 | 25 Belmont {♁} | - . . f828p
+730p 940 | 30 Lebanon Junc {♁} | 556 . . 822p
+q735p f949 | 35 Boston {♁} | □547 . . f813p
+- f | 39 Nelsonville | - . . f
+q- f | 43 Lyons | - . . f
+f755p 1008 | 45 New Haven {+ ♁} | f534 . . f755p
+q800p 1014 | 48 Gethsemane | □529 . . 750p
+q- f | 50 New Hope {♁} | □- . . f
+q810p f1026 | 55 St. Francis | □518 . . f737p
+q- 1031 | 57 Loretto {♁} | f516 . . f733p
+q- f1039 | 62 St. Mary's | □- . . f
+840p 1100 | 67 Lebanon {+ ♁} | 503 . . 715p
+- f1116 | 77 Rileys | - . . f653p
+- f | 86 Mitchellsburg | - . . f
+q909p f1137 | 89 Parksville | □430 . . f633p
+921p 1150 | 95 Junction City {+ ♁} | 421 . . 625p
+940p 1206p | 104 Stanford {+} | 406 . . 610p
+- f1219p | 109 Maywood | - . . f
+955p 1229p | 115 Crab Orchard {+ ♁} | 348 . . 552p
+1005p 1239p | 122 Brodhead {♁} | 339 . . 543p
+- f1254p | 127 Maretburgh | - . . f
+1020p 1259p | 129 Mount Vernon {♁} | 326 . . 528p
+- f110p | 135 Pine Hill | - . . f518p
+- f115p | 137 Sinks {♁} | - . . f515p
+f1040p f121p | 140 Livingston | f309 . . f509p
+- f | 146 Hazel Patch | - . . f
+f1104p 147p | 152 East Bernstadt {+ ♁} | f246 . . 445p
+- f | 155 Pittsburg | - . . p-
+1115p 157p | 158 London {+ ♁} | 236 . . 436p
+- f205p | 163 Fariston | - . . p-
+1145p 225p | 172 arr Corbin {+} (C.T.) lve | 215 . . *415p
+= (Eastern time.)
+. . | ^ | . AM PM PM
+115 425p | 172 lve Corbin {♁} arr | 239 1000 500p .
+- 432p | 175 Woodbine {♁} | - 944 - .
+140 459p | 190 Williamsburg {+ ♁} | 208 916 424p .
+- f517p | 198 Saxton {♁} | - 846 - .
+- 523p | 201 arr Lot lve | - 840 - .
+---
+. 531p | 204 arr Jellico {♁} lve | . 830 . .
+. 535p | 204 lve Jellico arr | . 825 . .
+---
+- 549p | 201 lve Lot arr | - 817 - .
+241 645p | 224 LaFollette {+ ♁} | 103 720 z324p .
+- 727p | 250 Dossett {♁} | - 628 - .
+- f757p | 268 Amherst {♁} | - f555 - .
+400 830p | 277 arr Knoxville {+ ♁} lve | 1145p *530 205p .
+420 PM | 277 lve Knoxville {rail-auto} arr | 1125p AM 155p .
+- . | 298 Binfield | - . - .
+- . | 305 Jena {♁} | - . - .
+- . | 320 Madisonville {+ ♁} | - . - .
+- . | 329 Englewood {+ ♁} | - . - .
+540 . | 337 Etowah {+ ♁} | 1015p . 1245p .
+v711 . | 426 Cartersville {+} | v805p . :1058 .
+t748 . | 453 Marietta {+} | t724p . t1020 .
+830 . | 474 arr Atlanta {+ Un.Sta.; rail-auto} lve | *650p . *945 .
+AM . | ^ (East.time.) | PM . AM .
+
+[table 30] Lewisburg Division
+at: 0.46 0.12 0.93 0.29
+date: 1948-02-01
+clock: Central
+cols: 5 9 15 99 1 | 10 98 16 6 4
+name 5,6 = The Humming Bird.
+name 9,10 = The Florida Arrow.
+name 15,16 = The South Wind.
+name 99,98 = The Pan-American.
+name 1,4 = The Azalean.
+note 5 = No Checked Baggage.
+note 6 = No Checked Baggage.
+note 9 = All Seats Reserved. Operates every 3d day. For dates operated, see page 535.
+note 10 = All Seats Reserved. Operates every 3d day. For dates operated, see page 535.
+note 15 = Operates every 3d day. See Table 1.
+note 16 = Operates every 3d day. See Table 1.
+PM PM PM PM AM | ^ LVE.] (C. T.) [ARR. | AM PM PM PM AM
+*822p 717p 537p *355p *225 | 0 Nashville {+ ♁ rail-auto} | 810 1240p 110p 1150p 155
+- - - - - | 10.4 Brentwood {◊ ♁} | - - - - -
+- - - - - | 24.6 McDaniel {◊ ♁} | - - - - -
+- - - - - | 28.3 College Grove {◊ ♁} | - - - - -
+- - - - - | 40.4 Chapel Hill {◊ ♁} | - - - - -
+- - - - - | 46.0 Anes {◊ ♁} | - - - - -
+- - - f457p 334 | 54.3 Lewisburg {+ ♁} | - f1132 - - 1242
+- - - - - | 62.1 Cornersville {◊ ♁} | - - - - -
+- - - - - | 67.3 Diana {◊ ♁} | - - - - -
+- - - - - | 81.7 Delrose {◊ ♁} | - - - - -
+- - - - - | 84.3 Wheelerton {◊ ♁} | - - - - -
+- - - - 417 | 92.0 Ardmore {♁} | - - - - y1155p
+- - - ♯557p 442 | 107.6 Athens {+} | - x1031 - - 1135p
+f1025p - - 619p 512 | 120.9 Decatur {+} | - *1011 - f944p *1115p
+PM PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM AM *PM PM
+
+[note] Stations shown in Table 30 where no stops are indicated are points for freight service only.
+
+[table 32] Louisville, Frankfort and Lexington
+at: 0.09 0.67 0.45 0.96
+date: 1948-02-01
+clock: Central
+cols: 20 164 | 15 169
+kind 164,169 = mixed
+note 164 rows Pewee Valley to Cropper = Via Shelbyville.
+note 169 rows Pewee Valley to Cropper = Via Shelbyville.
+AM AM | ^ LVE.] (C. T.) [ARR. | PM PM
+*735 AM | 0 Louisville (U.S.) {= Union Station; + ♁ rail-auto} | 830p PM
+749 ♮618 | Baxter Avenue | 807p 110p
+f759 f630 | 9 St. Matthews {♁} | f756p f1257p
+a- f | 12 Lyndon | f f
+f809 642 | 15 Anchorage {+ ♁} | 745p 1245p
+---
+f816 . | 20 Pewee Valley | f736p .
+b- . | 21 Crestwood | f .
+- . | 26 Buckner {♁} | f724p .
+838 . | 30 Lagrange {+ ♁} | 714p .
+f850 . | 36 Jericho | f702p .
+f855 . | 39 Smithfield | f656p .
+904 . | 43 Eminence {+ ♁} | 646p .
+912 . | 47 Pleasureville | 640p .
+917 . | 50 Cropper | f634p .
+f922 . | 53 ar Christiansburg {♁} lv | f628p .
+---
+. 642 | 15 Anchorage {+ ♁} | . 1245p
+. f707 | 26 Simpsonville | . f1221p
+. 723 | 34 Shelbyville {+ ♁} | . ♮1205p
+---
+f922 AM | 53 lv Christiansburg {♁} ar | f628p PM
+929 . | 55 Bagdad | f622p .
+f941 . | 63 Benson | f605p .
+1005 . | 69 Frankfort {+ ♁} | 547p .
+f1019 . | 74 Jett | f533p .
+f1024 . | 76 Duckers | f527p .
+1029 . | 79 Spring Station | 521p .
+1037 . | 83 Midway {+ ♁} | 515p .
+f1045 . | 87 Paynes | f508p .
+f1052 . | 90 Yarnallton | f501p .
+1115 . | 98 Lexington {+ ♁} | *445p .
+AM . | ^ ARRIVE] [LEAVE | PM .
+
+[table 33] Birmingham, Anniston and Calera
+at: 0.46 0.30 0.93 0.67
+date: 1948-02-01
+clock: Central
+cols: 46-85 | 86-47
+= LVE.] (C. T.) [ARR.
+*825{AM} | 0 Birmingham {+ ♁ rail-auto} | 550p{PM}
+f833{»} | 3 Boyle's {♁} | f539p{»}
+902{»} | 15 Mt. Pinson | 511p{»}
+918{»} | 21 Village Springs {♁} | 458p{»}
+924{»} | 25 Remlap | 452p{»}
+f930{»} | 28 Inland | f445p{»}
+950{»} | 37 Oneonta {+ ♁} | 429p{»}
+f956{»} | 39 Champion | f421p{»}
+f1002{»} | 42 Taits Gap | f415p{»}
+1010{»} | 48 Altoona {♁} | 405p{»}
+f1024{»} | 54 Tumlin Gap | f351p{»}
+f1036{»} | 61 Ivalee | f337p{»}
+f1043{»} | 63 Moragne | f332p{»}
+1051{»} | 65 Attalla {+ ♁} | 325p{»}
+1058{»} | 68 Alabama City | 313p{»}
+1108{»} | 70 Gadsden {+ ♁} | 307p{»}
+f | 82 Read's Mill | f
+f | 84 Duke | f
+1146{»} | 86 Wellington {♁} | 228p{»}
+1153{AM} | 90 Alexandria | 218p{»}
+f1201p{PM} | 94 Leatherwood | f209p{»}
+1220p{»} | 99 arr Anniston {+} lve | 152p{»}
+1235p{»} | 99 lve Anniston {♁} arr | 140p{»}
+f1257p{»} | 107 Coldwater | f120p{»}
+110p{»} | 113 Munford | 110p{»}
+f | 116 McElderry | f
+f122p{»} | 121 Ironaton {♁} | f1252p{»}
+f | 124 Stockdale | f
+145p{»} | 129 Talladega {+ ♁} | 1238p{»}
+f202p{»} | 138 Rendalia | f1214p{»}
+212p{»} | 144 Sycamore {♁} | 1204p{PM}
+228p{»} | 151 Sylacauga {+ ♁} | 1147{AM}
+233p{»} | 154 Gantt's Junction {♁} | 1142{»}
+245p{»} | 161 Fayetteville | 1130{»}
+250p{»} | 164 Talladega Springs {♁} | 1125{»}
+f | 168 Mostellers | f
+310p{»} | 173 Shelby {♁} | 1103{»}
+330p{PM} | 184 arr Calera {+ ♁} lve | *1045{AM}
+---
+. | 0 lve Calera arr | 838{AM}
+. | 34 Birmingham {+ ♁ rail-auto} | *745{AM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table 37] Georgiana and Graceville
+at: 0.46 0.67 0.69 0.90
+date: 1948-02-01
+clock: Central
+cols: 27 | 28
+AM | ^ LVE.] (Cent. time.) [ARR. | PM
+†715 | 0 Georgiana {+ ♁} | 235p
+729 | 9 McKenzie {+ ♁} | 210p
+f738 | 14 Brooks | f201p
+f | 19 South | f
+753 | 21 Red Level {♁} | 145p
+806 | 27 River Falls {♁} | 131p
+824 | 33 Andalusia {+ ♁} | 120p
+f834 | 39 Sanford {♁} | f107p
+f | 45 Poley {♁} | f
+855 | 48 Opp {♁} | 1250p
+f910 | 55 Kinston | f1232p
+f926 | 62 Pera | f1216p
+934 | 65 Samson {♁} | 1210p
+f | 70 Marl | f
+959 | 77 Geneva {♁} | 1147
+f | 83 Thurston | f
+1012 | 86 Black | f1133
+f | 89 Highnote | f
+f1022 | 92 Esto | f1121
+f1025 | 93 Noma | f1117
+1040 | 100 Graceville {♁} | †1105
+AM | ^ ARRIVE] [LEAVE | AM

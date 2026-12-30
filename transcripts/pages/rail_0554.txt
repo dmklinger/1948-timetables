@@ -1,0 +1,229 @@
+format: 2
+page: rail_0554
+printed: 544
+kind: timetable
+company: Louisville & Nashville Railroad
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = stops to leave pay passengers from Cincinnati or beyond
+b = stops to take pay passengers for Cincinnati or beyond
+c = stops to take pay passengers for Covington or beyond
+f = stops on signal
+s = stops Sunday
+t = stops to take revenue passengers for or leave from Louisville, Cincinnati and beyond
+x = stops to take revenue passengers for or leave from Knoxville and beyond
+y = stops to leave pay passengers from Covington or beyond
+z = stops to leave revenue passengers from south of Corbin and from Cumberland Valley Division, and to take for Cincinnati and beyond
+□ = Tuesday, Thursday and Saturday.
+▲ = Via Friendsville, see Table 40.
+♮ = Stops to leave revenue passengers from Atlanta and beyond.
+■ = Stops to discharge passengers.
+♯ = Stops to leave revenue passengers from Covington and beyond and to take for Atlanta and beyond.
+√ = Stops to leave revenue passengers from Atlanta and beyond and to take for Cincinnati, Louisville and beyond.
+⊙ = Stops to leave passengers from Cumberland Valley Division and from south of Knoxville.
+Ψ = Mixed train.
+● = Stops to leave revenue passengers from Cincinnati and beyond and to take for Atlanta and beyond.
+◊ = Note: Trains 31 and 34 run via Lexington and Winchester
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 21] Hartford and Earlington
+at: 0.11 0.11 0.34 0.26
+date: 1948-02-01
+clock: Central
+cols: 31 | 32
+kind 31,32 = mixed
+ΨAM | ^ LEAVE] [ARRIVE | ΨAM
+†1120 | 0 Hartford {♁} | 1055
+f1135 | 6 Centertown {♁} | f1040
+f1155 | 11 Kronos | f1020
+1215p | 15 Moorman {♁} | 1000
+f1230p | 19 Bremen | f945
+f1245p | 21 Lynn City {♁} | f930
+f115p | 23 Millport | f900
+f135p | 30 Anton | f840
+210p | 36 Madisonville {+ ♁} | 815
+220p | 40 Earlington {+ ♁} | †800
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 22] Earlington and Clay
+at: 0.11 0.27 0.34 0.40
+date: 1948-02-01
+clock: Central
+cols: 40 | 41
+kind 40,41 = mixed
+ΨPM | ^ LEAVE] [ARRIVE | ΨPM
+†135p | 0 Earlington {+ ♁} | 610p
+140p | 4 Madisonville {+ ♁} | 550p
+f | 11 Manitou | f
+f205p | 14 Nebo {♁} | f515p
+235p | 21 Providence {+ ♁} | 445p
+f300p | 25 Upland | f355p
+320p | 29 Clay | †330p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 23] Elkton and Guthrie
+at: 0.11 0.40 0.34 0.50
+date: 1948-02-01
+clock: Central
+cols: 23 | 24
+kind 23,24 = mixed
+ΨAM | ^ LEAVE] [ARRIVE | ΨAM
+□750 | 0 Elkton {♁} | 735
+f755 | 2 Bradshaw | f725
+f802 | 5 Hermon | f718
+f810 | 8 Anderson | f711
+825 | 12 Guthrie {+ ♁} | □700
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 24] Elmore and Wetumpka
+at: 0.11 0.51 0.34 0.57
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Elmore | .
+. | 6.1 Wetumpka | .
+
+[table 25] Owensboro and Russellville
+at: 0.11 0.58 0.34 0.84
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Owensboro | .
+. | 5 Pettit | .
+. | 9 Brown's Valley | .
+. | 12 Utica | .
+. | 15 Livia | .
+. | 18 Nuckols | .
+. | 20 Livermore | .
+. | 24 Island | .
+. | 29 Moorman | .
+. | 32 South Carrollton | .
+. | 35 Central City | .
+. | 38 Cleaton | .
+. | 39 Bevier | .
+. | 42 Drakesboro | .
+. | 44 Browder | .
+. | 47 Belton | .
+. | 50 Penrod | .
+. | 53 Dunmor | .
+. | 56 Diamond Springs | .
+. | 58 Wolf Lick | .
+. | 60 Lewisburg | .
+. | 63 Edwards | .
+. | 65 Epleys | .
+. | 68 Danby | .
+. | 72 Russellville | .
+
+[note] Note ◊—Trains 31 and 34 run via Lexington and Winchester
+
+[table 28] Cincinnati, Lexington, Knoxville and Atlanta
+at: 0.34 0.11 0.97 0.87
+date: 1948-02-01
+clock: the first block and Corbin to Atlanta Eastern; Cincinnati to Corbin of the second block on Central
+cols: 1 21 23 17 31 29 33 | 32 18 34 30 24 22 4
+note 31 = Note ◊
+note 34 = Note ◊
+name 17,18 = The Flamingo.
+name 33,32 = The Southland.
+= (Eastern time.)
+. . . PM ◊ AM AM | ^ | PM AM ◊ PM . . .
+. . . *800p *605p *915 *800 | 0 LV.] Cincinnati {Union Terminal; rail-auto} [AR. | 945p 800 1150 455p . . .
+. . . 809p 614p 925 809 | 3 Covington {+ ♁} | 932p 745 1134 439p . . .
+. . . f817p 620p 934 - | 5 Latonia {+ ♁} | - f738 1125 432p . . .
+---
+. . . PM PM AM AM | ^ LEAVE] (C. T.) [ARRIVE | PM AM AM PM . . .
+. . . *700p *505p *815 *700 | 0 Cincinnati {rail-auto} | 845p 700 1050 355p . . .
+. . . 709p 514p 825 709 | 3 Covington {+ ♁} | 832p 645 1034 339p . . .
+. . . f717p 520p 834 - | 5 Latonia {+ ♁} | - f638 1025 332p . . .
+. . . - - f846 - | 9 Spring Lake | - - - f322p . . .
+. . . - - f907 - | 23 Morning View | - - - f258p . . .
+. . . - 554p 921 - | 30 Butler {♁} | - - 944 246p . . .
+. . . - 608p 936 - | 41 Falmouth {+ ♁} | - - 927 226p . . .
+. . . - - f959 - | 53 Boyd | - - - f205p . . .
+. . . - 642p 1020 - | 67 Cynthiana {+ ♁} | 704p - 845 137p . . .
+. . . - - f1037 - | 74 Shawhan | - - - f127p . . .
+. . . 859p 710p 1055 845 | 81 arr Paris {+ ♁} lve | 646p 457 827 115p . . .
+---
+. . . . 750p . . | 100 ar Lexington {+ ♁} lv | . . 745 . . . .
+. . . . . *745 *745 | 100 lve Lexington arr | 750p . . . . . .
+---
+. . . 859p . 1055 845 | 81 lve Paris arr | 646p 457 . 115p . . .
+. . . 932p . 1130 906 | 98 ar Winchester {+ ♁} lv | 623p 429 . 1238p . . .
+---
+. . . . . 1245p . | arr Lexington lve | . . . 1140 . . .
+. . . 805p 805p . . | lve Lexington arr | . 708 708 . . . .
+---
+. . . 932p 853p 1130 906 | 98 lve Winchester arr | 623p 429 625 1238p . . .
+. . . 1008p 933p 1218p 938 | 120 Richmond {+ ♁} | 549p 343 549 1143 . . .
+. . . 1032p 951p 1242p ●954 | 133 Berea {+ ♁} | z529p 317 527 1113 . . .
+. PM *PM - - f106p - | 144 Wildie | - - - f1050 AM PM .
+. *- f115p - - f127p - | 153 Sinks {♁} | - - - f1030 - f515p .
+. f1040p f121p - f1030p ■- - | 156 Livingston | - - f452 1025 f309 f509p .
+. f1104p 147p - f1054p ■- - | 168 East Bernstadt {+ ♁} | - - f430 1000 f246 445p .
+. - f - - ■- - | 170 Pittsburg | - - - f - ⊙- .
+. 1115p 157p y1133p 1104p 209p - | 174 London {+ ♁} | - c215 420 945 236 436p .
+. - f205p - f1112p ■- - | 178 Fariston | - - f409 f929 - ⊙- .
+. 1145p 225p 1159p 1135p 245p 1110 | 188 arr Corbin {+} (C.T.) lve | 410p 154 *355 910 *215 *415p .
+. PM PM . PM . . | ^ | . . AM . AM PM .
+= (Eastern time.)
+. . . 115 . 425p 1220p | 188 lve Corbin {♁} arr | 500p 239 . 1000 . . .
+. . . - . 432p - | 191 Woodbine {♁} | - - . 944 . . .
+. . . - . f440p - | 195 Faber | - - . f938 . . .
+. . . - . 445p - | 198 Rockhold {♁} | - - . 931 . . .
+. . . - . f450p - | 202 Wofford | - - . f924 . . .
+. . . 140 . 459p ♯1243p | 206 Williamsburg {+ ♁} | 424p 208 . 916 . . .
+. . . - . 503p - | 207 Savoy {♁} | - - . 905 . . .
+. . . - . f508p - | 210 Pleasant View | - - . f856 . . .
+. . . - . f517p - | 214 Saxton {♁} | - - . 846 . . .
+. . . - . 523p - | 217 arr Lot lve | - - . 840 . . .
+---
+. . . . . 531p . | 220 arr Jellico {♁} lve | . . . 830 . . .
+. . . . . 535p . | 220 lve Jellico arr | . . . 825 . . .
+---
+. . . - . 549p - | 217 lve Lot arr | - - . 817 . . .
+. . . - . f553p - | 219 High Cliff | - - . f814 . . .
+. . . - . f600p - | 222 Holton {♁} | - - . f807 . . .
+. . . - . 604p - | 223 Morley | - - . 803 . . .
+. . . - . 613p - | 227 Chaska | - - . 755 . . .
+. . . - . f632p - | 234 Duff {♁} | - - . f734 . . .
+. . . 241 . 645p ♯141p | 240 LaFollette {+ ♁} | √324p 103 . 720 . . .
+. . . - . 653p - | 245 Jacksboro | - - . 707 . . .
+. . . - . 708p - | 254 Lake City {+ ♁} | - - . 650 . . .
+. . . - . f712p - | 257 Medford | - - . f640 . . .
+. . . - . f717p - | 260 Granite | - - . f636 . . .
+. . . - . 727p - | 266 Dossett {♁} | - - . 628 . . .
+. . . - . 731p - | 267 Oak Ridge | - - . 623 . . .
+. . . - . f736p y221p | 271 Edgemoor | ♮243p - . f617 . . .
+. . . - . f749p - | 279 Byington | - - . f605 . . .
+. . . - . f757p - | 284 Amherst {♁} | - - . f555 . . .
+AM . . 400 . 830p 300p | 293 arr Knoxville {+ ♁} lve | 205p 1145p . *530 . . PM
+*900 . . 420 . PM 310p | 293 lve Knoxville {rail-auto} arr | 155p 1125p . AM . . 450p
+---
+926 . . - . . - | 305 Mentor {♁} | - - . . . . 420p
+. . . - . . - | 307 Armona | - - . . . . .
+▲ . . - . . - | 310 Alnwick | - - . . . . ▲
+. . . - . . - | 314 Binfield | - - . . . . .
+1010 . . - . [305] - | 321 Jena {♁} | - - . [302] . . 334p
+f1016 . [7] - . [Mix.] - | 325 McGhee | - - . [Mix.] [8] . f326p
+1034 . [Mix.] - . [PM] - | 336 Madisonville {+ ♁} | - - . [AM] [Mix.] . 310p
+1048 . [AM] - . †1201p - | 345 Englewood {+ ♁} | - - . 725 [PM] . 255p
+1112 . †700 540 . 1225p 425p | 353 Etowah {+ ♁} | 1245p 1015p . †700 210p . 241p
+. . f721 - . PM - | 367 Benton {♁} | - - . AM f145p . .
+. . f729 - . . - | 372 Ocoee {♁} | - - . . f138p . .
+. . f757 - . . - | 390 Crandall | - - . . f113p . .
+. . f802 - . . - | 393 Eton {♁} | - - . . f108p . .
+. . f808 625 . . - | 397 Chatsworth {+ ♁} | - √908p . . f103p . .
+. . f816 - . . - | 403 Ramhurst | - - . . f1254p . .
+. . f830 - . . - | 412 Oakman | - - . . f1237p . .
+. . f838 - . . - | 417 Ranger | - - . . f1231p . .
+. . f846 - . . - | 421 Fairmount {♁} | - - . . f1225p . .
+. . f900 - . . - | 429 Rydal {♁} | - - . . f1214p . .
+. . 935 t711 . . a611p | 442 Cartersville {+ ♁} | b1058 t805p . . †1130 . .
+445p . AM x748 . . x649p | 469 Marietta {+ ♁} | x1020 x724p . . AM . 903
+530p . . 830 . . 730p | 490 Atlanta {+ Un. Sta.; rail-auto} | *945 *650p . . . . *815
+PM . . AM . . PM | ^ AR.] (East. time.) [LV. | AM PM . . . . AM
+note 1,4 rows Benton to Rydal = Runs via Blue Ridge.
