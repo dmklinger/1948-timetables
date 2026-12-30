@@ -1,0 +1,170 @@
+format: 2
+page: rail_1059
+printed: 1049
+kind: timetable
+company: Minneapolis, St. Paul & Sault Ste. Marie Railroad (Soo Line)
+text: Lines East of St. Paul and Minneapolis
+
+[signs]
+* = Daily
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Stops on signal on Monday to receive or discharge passengers.
+b = Stops to take on and let off passengers to and from Neenah and beyond.
+c = Stops on signal to take on or let off passengers for or from Milwaukee, and Chicago, Duluth, Superior and beyond.
+e = Stops on signal on Friday to receive or discharge passengers.
+f = Stops on flag.
+h = Regular stop May 1 to November 1; flag stop November 1 to May 1.
+i = C. & N. W. Station, 8th Street and Ogden Avenue.
+j = C. & N. W. Station, South 5th Avenue West.
+n = Lake Front Station, foot of Wisconsin Avenue.
+p = Flag stop May 1 to November 1.
+t = Grand Central Station, Harrison and Wells.
+v = Soo Line Station, Superior Street and 6th Avenue West.
+x = Service to and from Milwaukee is via Kenosha Motor Coach Lines— Electric between Milwaukee and Waukesha.
+y = C. & N. W. Station, Canal and Madison Streets.
+‡ (printed like two dots over each other) = Stops to discharge revenue passengers from Eau Claire and beyond.
+□ = Soo Line Station, Winter Street and Ogden Avenue.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD—Central time.
+
+[table 4] Chicago-Milwaukee and Duluth-Superior. The Short Line.
+at: 0.11 0.19 0.64 0.47
+date: 1948-02-01
+clock: Central
+cols: 511 17 405-513 | 512-514 18 510-406
+note 511 = C. & N. W. No. 511
+note 17 = Soo No. 17
+note 405-513 = C. & N. W. 405-513
+note 512-514 = C. & N. W. 512-514
+note 18 = Soo No. 18
+note 510-406 = C. & N. W. 510-406
+= All tickets will be honored at option of passengers as follows: All classes of tickets reading via C. & N. W. or Soo Line between Chicago or Milwaukee and Superior, or between Chicago and Duluth, will be honored via either line.
+y*630p t*550p y*1100p | 0 lv Chicago {+ ♁ rail-auto} ar | y630 t745 y815
+---
+n722p x800p n100 | lv Milwaukee ar | n545 x600 n545
+---
+. *220 . | 281.1 lv Marshfield {+ ♁} ar | . 1138p .
+. 340 . | 308.6 Owen {+ ♁} | . 1030p .
+. b355 . | 320.4 Lublin {♁} | . b957p .
+. 404 . | 328.2 Gilman {♁} | . 944p .
+. 422 . | 340.3 Sheldon {♁} | . be .
+. ab . | 346.9 Conrath | . be .
+. 450 . | 353.3 Ladysmith {+ ♁} | . 910p .
+. - . | 364.0 Murry | . - .
+. 513 . | 369.1 Exeland {+ ♁} | . 837p .
+. - . | 370.9 Weirgor | . - .
+. f524 . | 377.1 Lemington | . - .
+. f533 . | 383.8 Hauer | . p817p .
+. 543 . | 389.4 Stone Lake {+ ♁} | . 810p .
+. c601 . | 402.6 Stanbery | . c753p .
+. - . | 406.9 Harmon | . - .
+. - . | 412.6 Chittamo | . - .
+- h626 951 | 420.9 Gordon {+ ♁} | 637p h730p -
+‡625 f639 1002 | 429.0 Solon Springs | 622p f718p -
+. - . | 440.5 Hillcrest | . - .
+. - . | 446.1 Way | . - .
+i725 □733 i1110 | 461.9 ar Superior {+ ♁} lv | i520p □625p i835p
+. 745 . | 465.2 ar West Duluth {+} lv | . 611p .
+j745 v810 j1130 | 469.1 ar Duluth {+ ♁ rail-auto} lv | j*500p v*600p j*815p
+
+[table 5] Chicago, Milwaukee and Ashland, Wis.
+at: 0.645 0.115 0.955 0.47
+date: 1948-02-01
+clock: Central
+cols: 158 117 | 118 157
+. PM | ^ (Central time.) | AM .
+. *550p | lv Chicago {+ ♁ rail-auto} ar | 745 .
+. x800p | Milwaukee | x600 .
+. *305 | 0 lv Spencer {+ ♁} ar | 1045p .
+. 317 | 6.8 Unity {♁} | 1031p .
+. 325 | 10.7 Colby {+ ♁} | 1022p .
+. 333 | 13.2 Abbotsford {+ ♁} | 1014p .
+. 342 | 17.2 Dorchester {♁} | 1006p .
+Mix. 351 | 22.3 Stetsonville {+ ♁} | 956p Mix.
+AM 406 | 27.0 Medford {+ ♁} | 939p AM
+†830 429 | 38.2 Chelsea | 920p 1045
+---
+850 . | 43.7 ar Rib Lake {+ ♁} lv | . †1025
+---
+AM 438 | 42.5 Westboro {♁} | 910p AM
+= double rule in columns 158 and 157
+. 450 | 48.8 Ogema {+ ♁} | 859p .
+. 515 | 55.8 Prentice {+ ♁} | 842p .
+. 542 | 68.3 Phillips {+ ♁} | 817p .
+. 605 | 81.9 Fifield {+ ♁} | 756p .
+. 617 | 86.4 Park Falls {+ ♁} | 749p .
+. 629 | 92.2 Butternut {+ ♁} | 734p .
+[352] 644 | 102.2 Glidden {+ ♁} | 718p [351]
+Mix. 658 | 108.7 Morse {♁} | 707p Mix.
+AM 725 | 120.4 ar Mellen {+ ♁} lv | 645p PM
+---
+†800 . | 120.4 lv Mellen ar | . 1245p
+f812 . | 124.5 Ballou | . f1233p
+f820 . | 127.2 Tyler Forks | . f1225p
+f831 . | 130.9 Rouse | . f1213p
+842 . | 133.9 Upson | . 1205p
+900 . | 138.6 Iron Belt | . 1150
+f910 . | 140.3 Hoyt | . f1140
+935 . | 146.5 Hurley {+} | . 1120
+950 . | 147.4 Ironwood {+ ♁} | . 1115
+1025 . | 153.7 ar Bessemer {+ ♁} lv | . †1045
+---
+AM 725 | 120.4 lv Mellen ar | 645p AM
+. 742 | 127.7 High Bridge | 629p .
+. 751 | 132.8 Marengo {♁} | 620p .
+. 815 | 145.8 Ashland {+ ♁} | *600p .
+. AM | ^ ARRIVE] [LEAVE | PM .
+kind 158,157 = mixed
+
+[table 6] Twin Cities to Duluth and Superior
+at: 0.11 0.49 0.96 0.81
+date: 1947-05-18
+clock: Central
+cols: 66 20 62 24 62@2 | 23 61 63 19 65
+note 66 = N. P. 66
+note 20 = G. N. 20
+note 62 = Soo 62
+note 24 = G. N. 24
+note 62@2 = N. P. 62
+note 23 = G. N. 23
+note 61 = N. P. 61
+note 63 = Soo 63
+note 19 = G. N. 19
+note 65 = N. P. 65
+= Through tickets issued for Soo Line trains will be honored on Northern Pacific and Great Northern trains and vice versa.
+. . PM . . | 0 lv Minneapolis {+ ♁ rail-auto} ar | . . PM . .
+PM PM *100p AM AM | ^ (Milwaukee Rd. Station) | AM . *550p PM AM
+*1120p *500p . *827 †720 | (Great Northern Station) | 1130 . . 730p 640
+PM PM PM AM AM | 10.9 lv St. Paul {+ ♁ rail-auto} ar | AM PM PM PM AM
+*1159p *430p *140p *800 †835 | (Union Station) | 1159 1240p 519p 800p 555
+. . 237p . . | 50.1 Osceola {+ ♁} | . . 421p . .
+. . 251p . . | 55.0 ar Dresser {+ ♁} lv | . . 413p . .
+. . *251p . . | 55.0 lv Dresser ar | . . *413p . .
+---
+. . †312p . . | 58.9 ar St. Croix Falls {+ ♁} lv | . . †315p . .
+---
+. . *304p . . | 63.3 Centuria {+ ♁} | . . *357p . .
+. . 313p . . | 69.4 Milltown {+ ♁} | . . 347p . .
+. . 320p . . | 73.0 Luck {+ ♁} | . . 338p . .
+. . 335p . . | 79.3 Frederic {+ ♁} | . . 328p . .
+. . 342p . . | 84.7 Lewis | . . 315p . .
+. . 350p . . | 90.4 Siren {♁} | . . 307p . .
+. . 359p . . | 96.7 Webster {+ ♁} | . . 258p . .
+. . 410p . . | 105.6 Danbury {+ ♁} | . . 245p . .
+. . 419p . . | 112.0 Markville {♁} | . . f235p . .
+. . 426p . . | 117.2 Cloverton {♁} | . . f228p . .
+. . f433p . . | 122.1 Kingsdale | . . f221p . .
+. . - . . | 134.0 Harlis | . . - . .
+. . 459p . . | 141.5 Patzau | . . f155p . .
+. . . . . | 160.9 ar Superior {+ ♁} lv | . . . . .
+. . 530p . . | (Soo Line Station) | . . 125p . .
+540 745p . 1143 . | (Union Station) | 815 755 . 445p 1206
+612 . 541p . 1223p | 164.2 West Duluth {+} | . 855 111p . 1144p
+. . . . . | 168.1 ar Duluth {+ ♁ rail-auto} lv | . . . . .
+. . *550p . . | (Soo Line Station) | . . *100p . .
+630 800p PM 1158 1235p | (Union Station) | *800 †845 PM *430p *1130p
+AM PM . AM PM | ^ | AM AM . PM PM

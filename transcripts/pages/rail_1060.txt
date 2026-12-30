@@ -1,0 +1,222 @@
+format: 2
+page: rail_1060
+printed: 1050
+kind: timetable, equipment
+company: Minneapolis, St. Paul & Sault Ste. Marie Railroad (Soo Line)
+text: Lines East of St. Paul and Minneapolis
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+a = Tuesday, Thursday and Saturday.
+c = Stops on flag week-days.
+d = Does not stop Sunday.
+f = Stops on flag.
+v = Monday, Wednesday and Friday.
+z = Regular stop except Sunday, flag stop Sunday.
+♦ = Motor bus service operated between Gladstone and Escanaba, Mich
+⊡ = Trains arrive at and depart from Milwaukee Rd. station, Third Avenue South and Washington.
++ = Coupon stations.
+♁ = Telegraph stations.
+⊙ = Note—Passengers destined Blaney Park should purchase tickets to Gulliver, Mich.
+▲ = Note—Auto bus connection between Tomahawk and Heafford Junction, Trains 7 and 8.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD—Central time.
+[note] MISPRINT? Table 7, No. 7 at Bruce: printed 7 35, between Weyerhaeuser 4 27 and Ladysmith 3 31; a time between those two is meant (possibly 3 55).
+
+[table 7] Twin Cities to Points in Wisconsin and Michigan
+at: 0.11 0.11 0.59 0.85
+date: 1947-02
+clock: Central
+cols: 32 84 62 8 | 7 85 63 31
+note 32 rows Brantwood to Rhinelander = Mixed.
+note 31 rows Brantwood to Rhinelander = Mixed.
+kind 32,31 = mixed
+note 84,62 rows Bradley to Heafford Junc. = See Note ▲
+note 85,63 rows Bradley to Heafford Junc. = See Note ▲
+
+. . PM PM | ^ LEAVE] (Central time.) [ARRIVE | AM . PM .
+. . *100p *735p | 0 Minneapolis {+ ⊡ ♁ rail-auto} | 815 . 550p .
+. . *140p *820p | 10.9 lv St. Paul {+ ♁ rail-auto} ar | 735 . 519p .
+. . - c853p | 31.0 Withrow {♁} | d703 . - .
+. . - - | 35.5 Maple Island | - . - .
+. . f223p d905p | 40.5 Marine {♁} | d648 . f437p .
+. . - d908p | 42.8 Copas, Minn | c643 . - .
+. . 237p 921p | 50.1 Osceola, Wis {+ ♁} | 630 . 421p .
+. PM . . | ^ | . PM . .
+. . 251p 936p | 55.0 ar Dresser {+ ♁} lv | 622 . *413p .
+. †420p . 936p | 55.0 lv Dresser ar | 622 220p . .
+. . PM . | ^ | . . PM .
+. 427p . - | 59.1 Nye | - 210p . .
+. 434p . - | 63.6 Wanderoos | - 202p . .
+. 439p . - | 66.9 Deronda {♁} | - 155p . .
+. 448p . 959p | 70.2 Amery {+ ♁} | 554 148p . .
+. f458p . - | 77.7 Joel | - f133p . .
+. 506p . 1017p | 83.0 Turtle Lake {+ ♁} | 534 125p . .
+. 521p . - | 88.3 Almena {+ ♁} | - 106p . .
+. 529p . - | 92.7 Poskin | - 1257p . .
+. 541p . 1044p | 98.3 Barron {+ ♁} | 500 1234p . .
+. 549p . 1055p | 103.4 ar Cameron {+ ♁} lv | 453 1227p . .
+. 642p . 1055p | 103.4 lv Cameron ar | 453 1227p . .
+. 649p . - | 107.9 Canton | - 1221p . .
+. f702p . - | 116.2 Strickland | - f1209p . .
+. 712p . 1122p | 121.4 Weyerhaeuser {+ ♁} | 427 1201p . .
+. 725p . 1140p | 128.6 Bruce {+ ♁} | 735 1145 . .
+. 745p . 1213 | 137.1 Ladysmith {+ ♁} | 331 †1130 . .
+. PM . . | ^ | . AM . .
+. . . 1223 | 143.0 Tony {+ ♁} | 323 . . .
+. . . f1231 | 147.9 Glen Flora {♁} | f315 . . .
+. . . f1238 | 152.0 Ingram | f308 . . .
+. . . 1247 | 156.6 Hawkins {+ ♁} | 301 . . .
+. . . 1258 | 163.1 Kennan {+ ♁} | 249 . . .
+. . . 104 | 166.0 Catawba {♁} | 242 . . .
+. . . - | 172.8 Pennington | - . . .
+. . . 138 | 178.0 Prentice {+ ♁} | 220 . . .
+. . . 153 | 186.4 Brantwood {♁} | 153 . . .
+. . . - | 190.7 Clifford | - . . .
+. . . 206 | 193.3 Tripoli {♁} | 140 . . .
+. . . f222 | 204.9 Bradley {+ ♁} | f122 . . .
+. . . 227 | 207.0 Heafford Junc. {▲ ♁} | 118 . . .
+. . . f241 | 216.1 Woodboro | f103 . . .
+AM . . . | ^ | . . . PM
+a530 . . 305 | 224.1 Rhinelander {+ ♁} | 1250 . . 300p
+f541 . . f314 | 229.7 Roosevelt | f1226 . . f235p
+555 . . f320 | 234.5 Starks {+ ♁} | f1219 . . 220p
+f610 . . f325 | 238.5 Gagen | f1213 . . f205p
+f625 . . - | 243.9 Atkins | - . . f150p
+715 . . 345 | 251.3 Argonne {+ ♁} | 1155p . . 130p
+800 . . - | 260.3 Laona Junction {+ ♁} | - . . 1245p
+815 . . f402 | 263.6 Cavour {+ ♁} | 1134p . . 1230p
+850 . . 416 | 272.9 Armstrong Creek {+ ♁} | 1119p . . 1159
+915 . . 424 | 277.6 Goodman {♁} | 1110p . . 1140
+f950 . . f437 | 286.9 Dunbar | f1056p . . f1045
+1100 . . 452 | 296.9 ar Pembine {+ ♁} lv | 1040p . . 1015
+1100 . . 522 | 296.9 lv Pembine ar | 1010p . . 1015
+f1150 . . f543 | 310.3 Faithorn, Mich | 947p . . f912
+1240p . . 558 | 318.0 Hermansville {+ ♁} | 934p . . 845
+f115p . . - | 332.4 Eustis | - . . f800
+145p . . - | 345.2 North Escanaba {♁} | - . . 735
+205p . . 645 | 350.0 ar Gladstone {+ ♁} lv | 845p . . v720
+. . . 700 | 350.0 lv Gladstone {♦} ar | 830p . . .
+PM . . . | ^ | . . . AM
+. . . z711 | 356.1 Rapid River {+ ♁} | z818p . . .
+. . . z721 | 361.6 Ensign | f809p . . .
+. . . z733 | 369.5 Nahma Junction {+ ♁} | z757p . . .
+. . . f739 | 374.1 Isabella | f749p . . .
+. . . z751 | 382.3 Cooks {+ ♁} | z738p . . .
+. . . 815 | 394.0 Manistique {+ ♁} | 720p . . .
+. . . z834 | 405.8 Gulliver {+ ⊙ ♁} | z647p . . .
+. . . f848 | 413.5 Inland Junction {♁} | f636p . . .
+. . . f857 | 418.5 Pike Lake | f629p . . .
+. . . z905 | 423.2 Gould City {+ ♁} | z621p . . .
+. . . 917 | 429.3 Engadine {+ ♁} | 611p . . .
+. . . f931 | 438.8 Gilchrist | f553p . . .
+. . . f939 | 443.0 Garnet | f542p . . .
+. . . z946 | 446.3 Rexton {+ ♁} | z537p . . .
+. . . - | 448.8 Caffey | - . . .
+. . . 1004 | 457.0 ar Trout Lake {+ ♁} lv | 518p . . .
+. . . 1025 | 457.0 lv Trout Lake ar | 503p . . .
+. . . f1049 | 471.3 Fibre | f441p . . .
+. . . f1054 | 474.0 Dryburg | f437p . . .
+. . . 1105 | 477.8 Rudyard {♁} | 431p . . .
+. . . f1113 | 482.9 Kinross {♁} | f421p . . .
+. . . z1125 | 490.5 Dafter | z410p . . .
+. . . 1145 | 501.4 Sault Ste. Marie {+ ♁} | *350p . . .
+. . . AM | ^ ARRIVE] [LEAVE | PM . . .
+
+[equipment] Trains 7-8. Table 7.
+★Sleeper (8-Section Restaurant Standard Sleeper) | Minneapolis-Sault Ste. Marie
+★Coaches | Minneapolis-Sault Ste. Marie
+CONNECTING EQUIPMENT
+★Sleeper | Sudbury-Montreal
+★Sleeper | Sault Ste. Marie-Toronto
+★Cafe-Parlor | Sault Ste. Marie-Sudbury
+★Buffet Observation-Parlor | Ottawa-Montreal
+★Coaches | Sault Ste. Marie-Toronto
+★Coaches | Sudbury-Montreal
+★ = Regularly assigned cars Air-Conditioned.
+
+[table CHI-SSM] Chicago to Sault Ste. Marie. Via The Milwaukee Rd. and Soo Line.
+at: 0.59 0.11 0.96 0.35
+clock: Central to Sault Ste. Marie (C.T.); Eastern from Sault Ste. Marie (E.T.)
+cols: 9-8 | 7-2
+= (Union Station.)
+*740p | 0 lv Chicago (C.T.) (Milw. Rd.) ar | 650
+915p | 85.0 lv Milwaukee (Milw. Rd.) {ditto} ar | 455
+1212 | 197.1 lv Green Bay (Washington St.) (Milw. Rd.) {ditto} ar | 140
+325 | 278.6 ar Pembine (Milw. Rd.) {ditto} lv | 1040p
+522 | 278.6 lv Pembine (Soo Line) ar | 1010p
+700 | 331.7 lv Gladstone {♦} (Soo Line) {ditto} ar | 830p
+815 | 375.7 Manistique (Soo Line) {ditto} | 720p
+1025 | 438.7 Trout Lake (Soo Line) {ditto} | 518p
+1145 | 483.1 ar Sault Ste. Marie (C.T.) (Soo Line) {ditto} lv | 350p
+345p | 483.1 lv Sault Ste. Marie (E.T.) (C.P.) ar | 205p
+810p | 618.0 Webbwood (C.P.) {ditto} | 950
+945p | 666.2 ar Sudbury (C.P.) {ditto} lv | 825
+1015p | 666.2 lv Sudbury (C.P.) {ditto} ar | 755
+---
+1215 | 745.2 ar North Bay (C.P.) lv | *505
+---
+140 | 771.5 Parry Sound (C.P.) | 424
+305 | 806.6 ar Bala (E. T.) (C.P.) {ditto} lv | *255
+= (Muskoka Lakes.)
+
+[note] Through 10-Section, Compartment, Drawing-room Sleeping Cars (AIR-CONDITIONED) between Chicago and Sault Ste. Marie; also Dining Buffet Service, Coaches.
+
+[table 8] Crandon and Argonne, via Neenah-Menasha to Chicago
+at: 0.59 0.36 0.96 0.62
+date: 1947-01-12
+clock: Central
+cols: 67-2 | 1-66
+kind 67-2,1-66 = mixed
+Mixed. | ^ (Central time.) | Mixed.
+†515 | 0 lv Argonne {+} ar | †535p
+520 | 1.3 Wisconsin Junc. | 525p
+545 | 7.6 Crandon {+ ♁} | 458p
+- | 12.1 Keith | -
+f615 | 18.5 Woodlawn | f431p
+f623 | 22.5 Choate | f421p
+f638 | 27.9 Lily {+ ♁} | f409p
+f652 | 33.7 Hollister | f347p
+f709 | 41.2 White Lake {+ ♁} | f330p
+- | 47.4 Perote | -
+f737 | 55.4 Neopit {+ ♁} | f254p
+- | 60.0 Scott | -
+f756 | 65.2 Gresham {+ ♁} | f230p
+- | 71.0 Thornton | -
+840 | 76.2 Shawano {+ ♁} | 205p
+- | 83.3 Lunds | -
+f908 | 89.9 Navarino | f113p
+f915 | 93.4 Nichols {+ ♁} | f105p
+f930 | 99.7 Black Creek {♁} | 1240p
+f943 | 104.8 Center Valley {+ ♁} | f1220p
+f- | 109.0 Mackville | f-
+1007 | 114.4 Appleton {+ ♁} | 1155
+†1025 | 120.8 ar Neenah-Menasha {+} lv | †1130
+*345p | 120.8 lv Neenah-Menasha ar | *759
+410p | 132.9 Oshkosh {+ rail-auto} | 730
+457p | 151.1 Fond du Lac {+} | 635
+639p | 209.5 Waukesha {+} | 450
+719p | 234.5 Burlington {+} | 356
+*950p | 307.2 ar Chicago {+ rail-auto} lv | *115
+
+[table 9] Minneapolis-St. Paul to Crandon, Appleton and Neenah-Menasha
+at: 0.59 0.63 0.96 0.75
+date: 1947-01-12
+clock: Central
+cols: 8-67 | 66-7
+. | ^ LVE.] (Cent. time.) [ARR. | .
+‡735p | Minneapolis {+ ⊡ rail-auto} | ¶815
+820p | lv St. Paul {+ rail-auto} ar | 735
+- | ar Wisconsin Junc. lv | -
+†345 | ar Argonne lv | †1155p
+---
+†515 | lv Argonne {+} ar | †535p
+520 | Wisconsin Junc. | 525p
+545 | Crandon {+} | 458p
+840 | Shawano {+} | 205p
+1007 | Appleton {+} | 1155
+†1025 | ar Neenah-Menasha {+} lv | †1130
