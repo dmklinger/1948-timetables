@@ -1,0 +1,260 @@
+format: 2
+page: rail_1081
+printed: 1071
+kind: timetable
+company: Great Northern Railway
+text: Route of the Streamlined Empire Builder. Serves The Best Of The Great Northwest
+
+[signs]
+* = Daily
+† = Daily, except Sunday
+b = Tuesday, Thursday and Saturday
+d = Friday only
+f = Flag stop for revenue passengers
+♮ = Monday, Wednesday, Thursday and Saturday
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[table 17] Willmar, Sioux City, Sioux Falls and Yankton
+at: 0.09 0.13 0.635 0.62
+date: 1948-02-08
+clock: Central (C.T.)
+cols: 9-51-161 | 162-52-28
+= LEAVE] (C.T.) [ARRIVE
+*900p | 0 St. Paul {+ rail-auto} | 450
+955p | 11 lv Minneapolis {+ rail-auto} ar | 415
+1230 | 102 arr Willmar lve | 130
+---
+*130 | 102 lve Willmar {+ ♁} arr | 1210
+f145 | 108 Priam | f1155p
+157 | 114 Raymond {+ ♁} | 1148p
+213 | 122 Clara City {+ ♁} | 1135p
+226 | 128 Maynard {♁} | 1120p
+f232 | 131 Asbury | f1113p
+247 | 137 Granite Falls {+ ♁} | 1105p
+f257 | 142 Lorne | f1052p
+308 | 146 Hanley Falls {+ ♁} | 1045p
+323 | 153 Cottonwood {♁} | 1032p
+338 | 160 Green Valley {♁} | 1020p
+346 | 165 Marshall {+ ♁} | 1010p
+418 | 172 Lynd | 950p
+430 | 178 Russell {♁} | 938p
+444 | 186 Florence | 925p
+457 | 191 Ruthton {♁} | 913p
+514 | 199 Holland {♁} | 859p
+547 | 208 Pipestone {+ ♁} | 845p
+615 | 214 Ihlen | 830p
+625 | 219 Jasper {+ ♁} | 820p
+637 | 227 Sherman | 807p
+715 | 230 arr Garretson {+} lve | 800p
+715 | 230 lve Garretson {♁} arr | 800p
+f726 | 236 Booge {♁} | f712p
+743 | 247 Hills {♁} | 657p
+755 | 254 Lester {+ ♁} | 646p
+808 | 261 Alvord {+ ♁} | 635p
+817 | 266 Doon {+ ♁} | 626p
+831 | 275 Perkins {♁} | 612p
+845 | 283 Sioux Center {+ ♁} | 601p
+857 | 291 Maurice | 546p
+907 | 296 Struble {♁} | 538p
+f918 | 303 West Le Mars | f526p
+927 | 309 Merrill {♁} | 519p
+938 | 315 Hinton | 509p
+1000 | 327 Sioux City {+ ♁ rail-auto} (U.D.) | *450p
+= ARR.] (U.D.) [LVE.
+---
+*715 | 230 lve Garretson {♁} arr | 725p
+732 | 238 Corson | 708p
+840 | 248 arr Sioux Falls {+} lve | 650p
+840 | 248 lve Sioux Falls {♁} arr | 650p
+859 | 259 Tea | 606p
+910 | 266 Lennox {+ ♁} | 552p
+925 | 275 Davis | 539p
+940 | 282 Viborg {+ ♁} | 527p
+955 | 289 Irene {+ ♁} | 514p
+f1002 | 294 Talmo | f505p
+1012 | 299 Volin | 456p
+1024 | 304 Mission Hill | 444p
+1040 | 311 arr Yankton {+ ♁} lve | *430p
+
+[table 18] Sioux Falls and Watertown
+at: 0.09 0.635 0.36 0.85
+date: 1948-02-08
+clock: Central (C.T.)
+cols: 54 | 53
+AM | ^ LEAVE] [ARRIVE | PM
+†930 | 0 Sioux Falls (C.T.) {+ ♁} | 646p
+f937 | 2 Level Siding | f640p
+955 | 9 Crooks {♁} | 625p
+1009 | 15 Lyons {♁} | 615p
+1024 | 21 Colton {♁} | 604p
+1040 | 28 Chester {♁} | 552p
+1057 | 36 Wentworth {♁} | 537p
+1109 | 42 Rutland {♁} | 526p
+1121 | 48 Nunda {♁} | 515p
+1134 | 54 Sinai {♁} | 505p
+f1144 | 58 Ahnberg | f456p
+1156 | 64 Arlington {♁} | 446p
+1216p | 73 Badger {♁} | 430p
+1230p | 80 Lake Norden {♁} | 418p
+1241p | 85 Hayti {♁} | 407p
+1254p | 92 Thomas {♁} | 356p
+f107p | 99 Foley | f346p
+120p | 103 Watertown {+ ♁} | †335p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 20a] Evansville and Elbow Lake
+at: 0.09 0.85 0.36 0.95
+date: 1948-02-08
+clock: Central
+cols: 339 | 340
+= (Central time.)
+d630p | 0 lve Evansville {+ ♁} arr | 840p
+655p | 7 Erdahl | 815p
+710p | 11 Thorsborg | 755p
+730p | 16 Elbow Lake | d740p
+. | ^ ARRIVE] [LEAVE | .
+
+[table 19] Crookston and Warroad
+at: 0.37 0.63 0.635 0.84
+date: 1948-02-08
+clock: Central
+cols: 135 | 136
+= (Central time.)
+AM | ^ | PM
+†905 | 0 lv Crookston {+ ♁} ar | 745p
+f921 | 8 Burwell | f730p
+f933 | 15 Benoit | f719p
+f945 | 19 Tilden Junc. {♁} | f710p
+1017 | 32 Red Lake Falls {+ ♁} | 635p
+1037 | 42 St. Hilaire {+ ♁} | 608p
+1101 | 50 Thief River Falls {+ ♁} | 550p
+f1114 | 56 Steiner | f524p
+1126 | 62 Holt | 513p
+1143 | 72 Middle River {+ ♁} | 455p
+1159 | 80 Strathcona | 439p
+1218p | 91 Greenbush {♁} | 419p
+1235p | 100 Badger {+ ♁} | 402p
+1247p | 107 Fox | 349p
+105p | 113 Roseau {+ ♁} | 338p
+124p | 122 Salol | 320p
+150p | 134 Warroad {+ ♁} | †300p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 20] Morris and Brown's Valley
+at: 0.37 0.84 0.68 0.95
+date: 1948-02-08
+clock: Central
+cols: 49 335 | 336 50
+= (Central time.)
+PM AM | ^ | PM PM
+†100p ♮530 | 0 lve Morris {+ ♁} arr | 100p 500p
+122p 605 | 8 Alberta {♁} | 1230p 440p
+136p 635 | 14 Chokio {+ ♁} | 1205p 428p
+147p 655 | 20 Johnson {♁} | 1145 415p
+201p 725 | 27 Graceville {+ ♁} | 1120 401p
+212p 745 | 33 Barry {♁} | 1100 345p
+226p 825 | 40 Beardsley {♁} | 1030 330p
+245p 900 | 47 Brown's Valley {♁} | ♮1000 †310p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 21] Sandstone and Willmar
+at: 0.635 0.125 0.94 0.38
+date: 1948-02-08
+clock: Central
+cols: 31 | 32
+= (Central time.)
+AM | ^ | PM
+†545 | 0 lv Sandstone {♁} ar | 500p
+605 | 9 Hinckley {+ ♁} | 437p
+622 | 17 Brook Park {+ ♁} | 425p
+632 | 22 Quamba | 412p
+646 | 29 Mora {+ ♁} | 400p
+701 | 36 Ogilvie {+ ♁} | 345p
+714 | 43 Bock | 332p
+732 | 48 Milaca {+ ♁} | 322p
+740 | 51 Foreston | 309p
+753 | 57 Oaks | 257p
+f759 | 60 Ronneby | f251p
+811 | 62 Foley {+ ♁} | 246p
+f821 | 66 Parent | f236p
+f837 | 76 East St. Cloud | f220p
+845 | 77 arr St. Cloud {+} lve | 215p
+850 | 77 lve St. Cloud {♁} arr | 155p
+f856 | 80 Waite Park | f147p
+911 | 87 Rockville | 133p
+920 | 92 Cold Spring {♁} | 124p
+930 | 97 Richmond {♁} | 115p
+942 | 103 Roscoe | 103p
+953 | 108 Paynesville {+ ♁} | 1253p
+f1005 | 114 Hawick | f1242p
+1017 | 120 New London {+ ♁} | 1231p
+1025 | 125 Spicer {+ ♁} | 1223p
+1045 | 135 Willmar {+ ♁} | †1201p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 21a] Minneapolis-Milaca
+at: 0.635 0.38 0.94 0.515
+date: 1947-11-30
+clock: Central
+cols: 305 | 306
+= (Central time.)
+AM | ^ LEAVE] [ARRIVE | PM
+†715 | 0 Minneapolis {+ rail-auto} | 300p
+738 | 8 Fridley | 237p
+748 | 12 Coon Creek Junc. {♁} | 227p
+815 | 18 Anoka {+ ♁} | 202p
+f830 | 25 Dayton | f147p
+852 | 30 Elk River {♁} | 137p
+925 | 40 Zimmerman | 100p
+1005 | 49 Princeton {+ ♁} | 1230p
+1020 | 53 Long's Siding | 1210p
+1038 | 59 Pease | 1155
+1055 | 63 Milaca {+ ♁} | †1135
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 22] Fargo-Crookston
+at: 0.635 0.52 0.94 0.665
+date: 1948-02-08
+clock: Central
+cols: 131 | 132
+= (Central time.)
+AM | ^ | PM
+†635 | 0 lve Fargo {+ ♁} arr | 920p
+643 | 1 Moorhead {+ ♁} | 913p
+701 | 10 Kragnes | 851p
+712 | 16 Georgetown | 836p
+726 | 23 Perley | 821p
+738 | 29 Hendrum | 806p
+753 | 35 Halstad {+ ♁} | 752p
+806 | 43 Shelly | 736p
+816 | 48 Nielsville | 725p
+827 | 53 Climax {+ ♁} | 714p
+838 | 59 Eldred | 703p
+f848 | 65 Girard | f653p
+905 | 70 Crookston {+ ♁} | †640p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 23] Fargo and Portland Junction
+at: 0.635 0.67 0.94 0.815
+date: 1948-02-08
+clock: Central
+cols: 341 | 342
+= (Central time.)
+AM | ^ | PM
+b825 | 0 lve Fargo {+ ♁} arr | 335p
+843 | 6 Pinkham | 256p
+855 | 12 Prosper {♁} | 232p
+905 | 17 Newman | 215p
+920 | 23 Vance | 200p
+945 | 29 Mason | 145p
+1005 | 34 Erie {♁} | 130p
+1035 | 44 Galesburg {♁} | 1255p
+1050 | 50 Clifford {♁} | 1240p
+1105 | 56 Roseville | 1225p
+1125 | 60 Portland {♁} | 1210p
+1140 | 65 Portland Junc. {+} | b1150
+AM | ^ ARRIVE] [LEAVE | AM
+
+[note] The schedule of Trains 341 and 342 is irregular and apt to vary from the time shown.
