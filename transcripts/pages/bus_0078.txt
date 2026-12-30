@@ -1,0 +1,147 @@
+format: 2
+page: bus_0078
+printed: 74
+kind: timetable
+company: Central Greyhound Lines
+text: New York-Kingston-Albany-Watertown
+text: All times shown are standard time-add one hour for daylight saving time
+
+[signs]
+c = Service to and from Troy, N.Y. by connecting bus at Albany.
+♟ (bulb or drop sign) = These trips operate via Holland Tunnel.
+‡ (two dots, one above the other) = Operates into Sharon Springs Village.
+■ = This trip operates via the Lincoln Tunnel.
+(62) = Florida Greyhound Lines, Inc.
+(3) = Atlantic Greyhound Lines.
+♦ = Interstate only-that is passengers picked up in one state and discharged in another state or picked up and discharged in the same state but passing through another state enroute.
+★ = Intrastate-Local passengers may be carried.
+(83) = Richmond Greyhound Lines, Inc.
+(30) = Pennsylvania Greyhound Lines, Inc.
+(225) = Thousand Island Bus Co.
+(23) = Central Greyhound Lines, Inc. of New York.
+(118) = Collacutt Coach Lines.
+(21) = ? not explained
+# = Rest stop.
+‖ = Meal stop.
+f = Will stop on flag at Bus Depot to pick up passengers when space is available, or to discharge passengers.
+⊙ = Change buses.
+◇ = Daily except Sundays and Holidays.
+▲ = ? not explained
+↶ = ? not explained (curved arrow drawn from one column into the next; see the note)
+↰ = ? not explained (curved arrow; see the note)
+← = ? not explained (curved arrow; see the note)
+A.M. = Light Face. P.M. = Bold Face.
+
+[table 80] New York-Kingston-Albany-Watertown
+at: 0.04 0.06 0.91 0.80
+date: 1948-06-15
+clock: standard time
+cols: - - - - - - - - - - - - | - - - - - - - - - -
+days: Dly ◇ Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly ◇ Dly Dly
+AM AM ♟PM PM ♟PM PM PM AM PM PM PM ♟AM | ^ READ DOWN / READ UP | ♟PM ■PM PM PM PM PM PM PM AM ♟PM
+. . 500p 500p 500p 100p . 700 . 1100p 1100p . | lv Key West, Fla. (62) ar | 215p 415p 415p 815p 930p . . . 415 1245p
+. . 1100p 1100p 1100p 600p . 100p . 1000 1000 . | lv Miami ar | 910 1045 1045 330p 530p . . . 1120p 305
+. . 830 830 830 445 . 1100p . 915p 915p . | lv Jacksonville, Fla. (3)(62) ar | 1050p 1250 1250 430 630 . . . 143p 442p
+. . 845 845 700 345 . 945p . 825p 700p . | lv Richmond, Va. (3)(83) ar | 1105p 305 305 435 705 . . . 340p 605p
+. . 130p 100p 1000 730 . 130 . 1130p 1000p . | lv Washington, D.C. (83)(30) ar | 740p 1145p 1145p 110 320 . . . 1230p 235p
+. . 300p 220p 1120 850 . 255 . 1250 1120p . | lv Baltimore, Md. ar | 620p 1016p 1016p 1141p 156 . . . 1110 106p
+. . 655p 540p 250p 1210p . 645 . 410 240 . | lv Philadelphia, Pa. ar | 250p 622p 622p 800p 1022p . . . 750 922
+. . 1047p 905p 615p 335p . 1042 . 735 605 . | lv New York, N.Y. (30) lv | 1115 225p 225p 425p 620p . . . 425 525
+---
+= New York, N.Y. (21) ♦
+. . 1150p 930p 720p 430p . 1159 . 740 730 . | lv Penn. Grey. Term. ar | 1010 1250p 120p 415p 550p . . . 345 425
+. . 1130p 950p 700p 450p . 1220p . 800 750 . | lv Capitol Grey. Term. ar | 1020 100p 110p 405p 540p . . . 335 435
+. . ↓ 1020p ↓ 520p . 1250p . 830 820 . | lv 181st & Amsterdam ar | ↑ ↑ 1240p 335p 510p . . . 305 ↑
+. . ↓ 1025p ↓ 525p . 1255p . 835 825 . | Fort Lee, N.J. | ↑ ↑ 1235p 330p 505p . . . 300 ↑
+. . ↓ 1036p ↓ 536p . 106p . 846 836 . | Hackensack | ↑ ↑ 1224p 319p 454p . . . 249 ↑
+. . 1210 ↓ 740p ↓ . ↓ . ↓ ↓ 710 | Jersey City | 950 1219p ↑ ↑ ↑ . . . ↑ 408
+. . 1225 ↓ 755p ↓ . ↓ . ↓ ↓ 725 | Newark (Grey. Term.) | 935 ↑ ↑ ↑ ↑ . . . ↑ 353
+. . - ↓ 800p ↓ . ↓ . ↓ ↓ 730 | Public Service Term. | - ↑ ↑ ↑ ↑ . . . ↑ -
+. . 1255 ↓ 825p ↓ . ↓ . ↓ ↓ 755 | Passaic | 905 ↑ ↑ ↑ ↑ . . . ↑ 323
+. . 1258 ↓ 828p ↓ . ↓ . ↓ ↓ 800 | Clifton | 800 ↑ ↑ ↑ ↑ . . . ↑ 320
+. . 107 ↓ 837p ↓ . ↓ . ↓ ↓ 814 | Paterson | 846 ↑ ↑ ↑ ↑ . . . ↑ 311
+. . 118 ↓ 848p ↓ . ↓ . ↓ ↓ 825 | Ridgewood | 835 ↑ ↑ ↑ ↑ . . . ↑ 300
+. . 120 ↓ 850p ↓ . ↓ . ↓ ↓ 828 | Hohokus | 832 ↑ ↑ ↑ ↑ . . . ↑ 258
+. . 124 ↓ 854p ↓ . ↓ . ↓ ↓ 833 | Allendale | 827 ↑ ↑ ↑ ↑ . . . ↑ 254
+. . 132 ↓ 902p ↓ . ↓ . ↓ ↓ 842 | Mahwah, N.J. | 818 ↑ ↑ ↑ ↑ . . . ↑ 246
+. . 134 1104p 904p 604p . 134p . 914 904 844 | State Line, N.J.-N.Y. | 816 1151 1156 251p 426p . . . 221 244
+. . 135 1106p 905p 606p . 136p . 916 906 846 | Suffern, N.Y. (21)(23) | 814 1149 1154 249p 424p . . . 219 243
+. . 141 1113p 911p 613p . 143p . 923 913 853 | Sloatsburg | 807 1142 1147 242p 417p . . . 212 237
+. . #152 #1124p #922p #624p . #154p . #934 #924 #904 | ar Southfields lv | 756 1131 1136 231p 406p . . . 201 226
+. . 207 1134p 932p 634p . 209p . 944 934 919 | lv Southfields ar | #741 #1121 #1126 #216p #351p . . . #151 #216
+. . 216 1143p 941p 643p . 218p . 953 943 928 | Harriman | 732 1112 1117 207p 342p . . . 142 207
+. . ↓ ↓ ↓ ↓ . ↓ . ↓ ↓ ↓ | Monroe | ↑ ↑ ↑ ↑ ↑ . . . ↑ ↑
+. . ↓ ↓ ↓ ↓ . ↓ . ↓ ↓ ↓ | Washingtonville | ↑ ↑ ↑ ↑ ↑ . . . ↑ ↑
+. . ↓ ↓ ↓ ↓ . ↓ . ↓ ↓ ↓ | Walden {▲} | ↑ ↑ ↑ ↑ ↑ . . . ↑ ↑
+. . ↓ ↓ ↓ ↓ . ↓ . ↓ ↓ ↓ | Wallkill {▲} | ↑ ↑ ↑ ↑ ↑ . . . ↑ ↑
+. . ↓ ↓ ↓ ↓ . ↓ . ↓ ↓ ↓ | New Paltz | ↑ ↑ ↑ ↑ ↑ . . . ↑ ↑
+. . 220 1147p 946p 647p . 222p . 957 947 932 | Central Valley | 728 1108 1113 203p 338p . . . 138 203
+. . 222 1149p 948p 649p . 224p . 959 949 934 | Highland Mills {▲} | 726 1106 1111 201p 336p . . . 136 201
+. . 248 1215 1014p 715p . 250p . 1025 1015 1000 | Newburgh {▲} | 700 1040 1045 135p 310p . . . 110 135
+. . 303 1230 1029p 730p . 305p . 1040 1030 1015 | Marlboro {▲} | 645 1025 1030 120p 255p . . . 1255 120
+. . 317 1244 1043p 744p . 319p . 1054 1044 1029 | Highland | 631 1011 1016 106p 241p . . . 1241 106
+. . 329 1256 1055p 756p . 331p . 1106 1056 1041 | Esopus | 619 959 1004 1254p 229p . . . 1229 1254
+. . 343 110 1109p 810p . 345p . 1120 1110 1055 | ar Kingston {▲} lv | 605 945 950 1240p 215p . . . 1215 1240
+. . 343 110 1109p 815p . 350p . 1125 1115 1100 | lv Kingston {▲} ar | 605 940 945 1235p 210p . . . 1215 1240
+. . 404 131 1129p 836p . 411p . 1146 1136 1121 | Saugerties {▲} | 545 919 924 1214p 149p . . . 1154p 1219
+. . 427 154 1149p 859p . 434p . 1209p 1159 1144 | Catskill {▲} | 526 856 901 1151 126p . . . 1131p 1156p
+. . ↓ ↓ ↓ ↓ . 444p . ↓ ↓ ↓ | Athens {▲} | ↑ ↑ 850 ↑ ↑ . . . ↑ ↑
+. . 523 #250 1245 955p ↶ 535p . ‖105p #1255p 1240p | ar Albany {▲ ♦} lv | ⊙430 ⊙800 800 1055 1230p ↰ . . 1035p ⊙1100p
+700 . ⊙610 300 ⊙1245 . 640p 540p 230p 130p 125p ← | lv Albany {▲ ★} ar | 430 745 755 #1035 ‖1205p 1230p 730p . #1020p 1100p
+↓ . 635 ↓ ↓ . ↓ 605p ↓ ↓ c140p . | Troy {▲ ♦} | ↑ 720 730 ↑ c1135 ↑ ↑ . c1000p c1000p
+↓ . f ↓ ↓ . ↓ f ↓ ↓ ↓ . | Watervliet {▲ ♦} | ↑ f f ↑ ↑ ↑ ↑ . ↑ ↑
+740 . 710 340 125 . 720p 635p 310p ↓ 205p . | ar Schenectady {▲ ♦} lv | 350 645 700 955 1125 1150 650p . 940p 1020p
+740 . 710 340 125 . 720p . 310p ↓ 205p . | lv Schenectady {▲ ★} ar | 350 645 . 955 1125 1150 650p . 940p 1020p
+802 . ↓ 402 147 . 742p . 332p 212p 227p . | Duanesburg {▲} | 328 ↑ . 933 1103 1128 628p . 918p 958p
+813 . ↓ 413 158 . 753p . 343p 224p 238p . | Esperance {▲} | 317 ↑ . 921 1052 1117 617p . 907p 947p
+819 . ↓ 419 204 . 759p . 349p 231p 244p . | Sloansville {▲} | 311 ↑ . 914 1046 1111 611p . 901p 941p
+829 . ↓ 429 214 . 809p . 359p 241p 254p . | Carlisle {▲} | 301 ↑ . 904 1036 1101 601p . 851p 931p
+837 . ↓ 437 222 . 817p . 407p 249p 302p . | Sharon | 253 ↑ . 856 1028 1053 553p . 843p 923p
+f . ↓ f f . f . f f f . | Sharon Center | f ↑ . f f f f . f f
+‡846 . ↓ 446 231 . 826p . 416p ‡258p 311p . | Sharon Springs Jct. {▲} | 244 ↑ . ‡837 1019 1044 544p . 834p 914p
+f . ↓ f f . f . f f f . | Leesville | f ↑ . f f f f . f f
+909 . ↓ 459 244 . 839p . 429p 321p 324p . | Cherry Valley {▲} | 231 ↑ . 824 1006 1031 531p . 821p 901p
+f . ↓ f f . f . f f f . | East Springfield | f ↑ . f f f f . f f
+f . ↓ f f . f . f f f . | Springfield | f ↑ . f f f f . f f
+922 . ↓ 512 257 . 852p . 442p 334p 337p . | Springfield Center | 218 ↑ . 811 953 1018 518p . 808p 848p
+f . ↓ f f . f . f f f . | Warren | f ↑ . f f f f . f f
+#932 . ↓ #522 #307 . #902p . ‖452p 345p ‖347p . | ar Richfield Springs {▲} lv | 208 ↑ . 800 943 1008 508p . 758p 838p
+947 ◇840 ↓ 547 317 . 912p . 522p . 412p . | lv Richfield Springs {▲} ar | #153 ↑ . . #933 #948 ‖443p ◇503p #748p #828p
+f ◇f ↓ f f . f . f . f . | Brighton | f ↑ . . f f f ◇f f f
+f ◇f ↓ f f . f . f . f . | Winfield | f ↑ . . f f f ◇f f f
+1007 ◇900 ↓ 607 337 . 932p . 542p . 432p . | West Winfield {▲} | 133 ↑ . . 913 938 423p ◇443p 728p 808p
+1013 ◇906 ↓ 613 343 . 938p . 548p . 438p . | Bridgewater {▲} | 127 ↑ . . 907 932 417p ◇437p 722p 802p
+↓ ◇f ↓ f ↓ . ↓ . ↓ . f . | Cassville | ↑ ↑ . . f ↑ ↑ ◇f f ↑
+↓ ◇919 ↓ 626 ↓ . ↓ . ↓ . 451p . | Clayville | ↑ ↑ . . 854 ↑ ↑ ◇424p 709p ↑
+↓ ◇924 ↓ 631 ↓ . ↓ . ↓ . 456p . | Sauquoit | ↑ ↑ . . 849 ↑ ↑ ◇419p 704p ↑
+↓ ◇927 ↓ 634 ↓ . ↓ . ↓ . 459p . | Chadwicks | ↑ ↑ . . 846 ↑ ↑ ◇416p 701p ↑
+↓ ◇943 946 650 ↓ . ↓ . ↓ . 515p . | ar Utica {▲} lv | ↑ 419 . . 830 ↑ ↑ ◇400p 645p ↑
+↓ ◇943 946 650 ↓ . ↓ . ↓ . 515p . | lv Utica {▲} ar | ↑ 419 . . 830 ↑ ↑ ◇342p 645p ↑
+↓ ◇1001 ↓ 708 ↓ . ↓ . ↓ . 533p . | South Trenton | ↑ ↑ . . 812 ↑ ↑ ◇324p 627p ↑
+↓ ◇1009 ↓ 715 ↓ . ↓ . ↓ . 540p . | Barneveld | ↑ ↑ . . 805 ↑ ↑ ◇316p 620p ↑
+↓ ◇1016 ↓ 722 ↓ . ↓ . ↓ . 547p . | Remsen | ↑ ↑ . . 758 ↑ ↑ ◇309p 613p ↑
+↓ ◇1029 ↓ 735 ↓ . ↓ . ↓ . 600p . | Alder Creek | ↑ ↑ . . 745 ↑ ↑ ◇256p 600p ↑
+↓ ◇1042 ↓ 747 ↓ . ↓ . ↓ . 612p . | Boonville {▲} | ↑ ↑ . . 733 ↑ ↑ ◇243p 548p ↑
+↓ ◇1050 ↓ 755 ↓ . ↓ . ↓ . 620p . | Talcottville | ↑ ↑ . . 725 ↑ ↑ ◇235p 540p ↑
+↓ ◇1059 ↓ 804 ↓ . ↓ . ↓ . 629p . | Potters Corners | ↑ ↑ . . 716 ↑ ↑ ◇226p 531p ↑
+↓ ◇1103 ↓ 808 ↓ . ↓ . ↓ . 633p . | Turin {▲} | ↑ ↑ . . 712 ↑ ↑ ◇222p 527p ↑
+↓ ◇1110 ↓ 815 ↓ . ↓ . ↓ . 640p . | Houseville | ↑ ↑ . . 705 ↑ ↑ ◇215p 520p ↑
+↓ ◇1118 ↓ 823 ↓ . ↓ . ↓ . 648p . | Martinsburg | ↑ ↑ . . 657 ↑ ↑ ◇207p 512p ↑
+↓ ◇1125 ↓ 830 ↓ . ↓ . ↓ . 655p . | Lowville {▲} | ↑ ↑ . . 650 ↑ ↑ ◇200p 505p ↑
+↓ ◇f ↓ f ↓ . ↓ . ↓ . f . | Hamlin's Corner | ↑ ↑ . . f ↑ ↑ ◇f f ↑
+↓ ◇1147 ↓ 852 ↓ . ↓ . ↓ . 717p . | Copenhagen | ↑ ↑ . . 628 ↑ ↑ ◇138p 443p ↑
+↓ ◇1205p ↓ 910 ↓ . ↓ . ↓ . 735p . | Burrville | ↑ ↑ . . 610 ↑ ↑ ◇120p 425p ↑
+↓ ◇1215p ↓ 920 ↓ . ↓ . ↓ . 745p . | ar Watertown {▲ ★(23)} lv | ↑ ↑ . . 600 ↑ ↑ ◇110p 415p ↑
+---
+↓ 210p ↓ 1110 ↓ . ↓ . ↓ . 945p . | ar Alexandria Bay, N.Y. {▲ (225)} lv | ↑ ↑ . . . ↑ ↑ 1130 230p ↑
+↓ 335p ↓ 1235p ↓ . ↓ . ↓ . . . | ar Kingston, Ont. {▲ (118)} lv | ↑ ↑ . . . ↑ ↑ 955 1250p ↑
+1215p . 1130 . 525 . 1120p . 750p . . . | ar Syracuse, N.Y. {▲} lv | 1145p 235 . . . 730 235p . . 600p
+355p . 310p . 900 . 235 . 1115p . . . | ar Rochester {▲} lv | 815p 1115p . . . 355 1100 . . 215p
+710p . 625p . 1120 . 540 . 215 . . . | ar Buffalo, N.Y. {▲ (23)} lv | 500p 800p . . . 100 745 . . 1100
+
+[note] Down column 3 rows Duanesburg to Chadwicks = Via Utica (printed sideways on the arrow). Up column 2 rows Duanesburg to Chadwicks = Via Utica (the same).
+[note] Down column 10, below Richfield Springs, printed sideways: This trip will operate only from June 15 to Sept. 11 inclusive.
+[note] Up column 4, below Richfield Springs (rows Brighton down to Turin or so), printed sideways: This trip will operate only from June 16 to Sept. 12 inclusive.
+[note] Curved arrows: down column 7 at Ar Albany (from column 6, which ends at Albany 955 PM, to column 7, leaving 640 PM); down column 12 at Lv Albany (from column 12, arriving 1240 PM, to column 11); up column 6 at Ar Albany row (to column 5); up column 8 (from its 503 at Richfield Springs to column 7).
+[note] Braces beside the stations: Interstate Only (Penn. Grey. Term. to Suffern and on to New Paltz); Interstate and Intrastate (Richfield Springs to Chadwicks and on); further braces without words from Central Valley to Warren and from South Trenton to Watertown.
+[note] MISPRINT? Up column 1 at Clifton: printed 800, between 905 Passaic and 846 Paterson; 900 is surely meant.

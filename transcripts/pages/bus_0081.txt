@@ -1,0 +1,113 @@
+format: 2
+page: bus_0081
+printed: 77
+kind: timetable
+company: Central Greyhound Lines
+text: Table 82 (continued): Boston-Albany-Syracuse-Buffalo-Cleveland-Chicago
+text: All times shown are standard time-add one hour for daylight saving time
+
+[signs]
+(53) = S.M.T. (Eastern Limited).
+(25) = Eastern Greyhound Lines of New England.
+(9) = Boston and Maine Transportation.
+(46) = Trailways of New England Inc.
+‡ (two dots, one above the other) = Trailways of New England Inc.
+(26) = New England Greyhound Lines, Inc.
+x = New England Greyhound Lines, Inc.
+(49) = Interstate Busses Corp.
+♟ (bulb or drop sign) = Interstate Busses Corp.
+(21) = Central Greyhound Lines, Inc.
+(23) = Central Greyhound Lines, Inc. of New York.
+(19) = ? not explained
+⊙ = Change buses, stop-over permitted.
+▲ = Agency stations to which baggage may be checked.
+# = Rest stop.
+‖ = Meal stop.
+X = Express.
+(40) = Gray Coach Lines, Ltd.
+¶ = On Wednesday only this trip will operate from Rochester, N.Y. to Batavia, N.Y., via Lima, N.Y., arriving Buffalo 12 05 p.m.
+♦ = Interstate passengers only, positively no intrastate passengers carried between these points on this trip.
+§ = Operates Sundays only.
+p = Peter Pan Bus Lines.
+V = Via Valparaiso.
+f = Flag stop.
+
+[table 82] Boston-Albany-Syracuse-Buffalo-Cleveland-Chicago (Canandaigua to Chicago)
+at: 0.13 0.02 0.92 0.66
+date: 1948-06-15
+clock: standard time
+cols: - - - - - - - - - - - - - | - - - - - - - - - - -
+255p 215p 1115 1215p 715 805 . . 140 . 1215 1020p 715p | lv Canandaigua {▲} ar | #1015 1200p 315p . 610p #730p 910p 1210 445 . 955
+318p 233p 1138 ↓ 733 823 . . 158 . ↓ 1038p 733p | Victor | ↑ 1137 252p . 552p ↑ 852p 1152p f . 937
+330p 245p 1150 ↓ 745 835 . . 210 . ↓ 1050p 745p | Bushnell Basin | ↑ 1125 240p . 540p ↑ 840p 1140p f . 925
+336p 251p 1156 ↓ 751 841 . . 216 . ↓ 1056p 751p | Pittsford {▲} | ↑ 1119 234p . 534p ↑ 834p 1134p f . 919
+#355p #310p #1215p ↓ #810 #900 . . #235 . ↓ #1115p #810p | ar Rochester {▲} lv | ↑ 1100 215p . 515p ↑ 815p 1115p 355 . 900
+410p 325p 1230p ↓ 825 910 600 . 250 . ↓ 1130p 825p | lv Rochester {▲} ar | ↑ #1045 #200p . #500p ↑ #800p #1100p #340 . #845
+455p 410p 115p ↓ 910 ↓ 645 . 335 . ↓ 1210 910p | Brockport | ↑ 959 114p . 414p ↑ 714p 1014p 300 . 759
+505p 420p 125p ↓ 920 ↓ 655 . f . ↓ 1219 920p | Holley | ↑ 949 104p . 404p ↑ 704p 1004p 251 . 749
+524p 439p 144p ↓ 939 ↓ 714 . 405 . ↓ 1237 939p | Albion | ↑ 931 1246p . 346p ↑ 646p 946p 232 . 731
+543p 458p 203p ↓ 958 ↓ 733 . 420 . ↓ 1256 958p | Medina | ↑ 912 1227p . 327p ↑ 627p 927p 214 . 712
+620p 535p 240p ↓ 1035 ↓ 810 . 453 . ↓ 129 1035p | Lockport {▲} | ↑ 835 1150 . 250p ↑ 550p 850p 140 . 635
+↓ ↓ ↓ ↓ ↓ 1010 ↓ . ↓ . ↓ ↓ ↓ | Batavia | ↑ ↑ ↑ . ↑ ↑ ↑ ↑ ↑ . ↑
+710p 625p 330p 245p 1125 1120 900 . 540 . 245 215 1125p | ar Buffalo, N.Y. {▲ (23)} lv | 745 745 1100 . 200p 500p 500p 800p 100 . 545
+---
+745p 745p 350p 350p 1250p 1250p . . 700 . . . . | lv Buffalo, N.Y. {(40)} ar | . . . . 1125 325p 325p 725p 1110p . .
+1105p 1105p 710p 710p 410p 410p . . 1055 . . . . | ar Toronto, Ont. {(40)} lv | . . . . 810 1210p 1210p 410p 715p . .
+---
+1145p 1145p . 300p 1245p 1215p 1215p . 630 . 630 630 1145p | lv Buffalo, N.Y. {(19)} ar | 720 720 . . . 325p 325p 625p 1225 . .
+700 700 . 1145p 800p 800p 800p . 215p . 215p 215p 700 | ar Detroit, Mich. {(19)(21)} lv | 1045p 1045p . . . 630 630 1045 445p . .
+300p 300p . 630 335 335 335 . 1025p . 1025p 1025p 250p | ar Chicago, Ill. {(21)} lv | 1230p 1230p . . . 830p 830p 1245 645 . .
+---
+. 1210p 1210p 1210p 810 810 . . . . . . 715p | lv Toronto, Ont. {(40)} ar | 1055 . . 710p 710p . . 1105p . . 1055
+. 325p 325p 325p 1125 1125 . . . . . . 1110p | ar Buffalo, N.Y. {(40)} lv | 700 . . 350p 350p . . 745p . . 700
+---
+. 715p 345p 345p 1215p 1215p 945 630 630 . 300 - 1145p | lv Buffalo, N.Y. {▲ (23)} ar | 645 710 . 125p 125p 400p 415p 725p 1225 1250 500
+. 811p 441p ↓ 111p ↓ 1041 726 726 . 352 - 1241 | Silver Creek {▲} | ↑ 614 . 1227p 1227p ↑ 317p 628p ↑ 1154p 404
+. 827p 458p ↓ 128p ↓ 1058 742 742 . 408 - 1258 | Dunkirk {▲} | ↑ 557 . 1209p 1209p ↑ 259p 611p ↑ 1137p 347
+. 833p 504p ↓ 134p ↓ 1104 748 748 . 414 - 104 | Fredonia {▲} | ↑ 551 . 1203p 1203p ↑ 253p 605p ↑ 1131p 341
+. 858p 529p ↓ 159p ↓ 1129 813 813 . 439 - 129 | Westfield {▲} | ↑ 526 . 1137 1137 ↑ 227p 539p ↑ 1105p 316
+. 912p 543p ↓ 213p ↓ 1143 827 827 . 453 - 143 | Ripley, N.Y. {▲} | ↑ 512 . 1123 1123 ↑ 213p 525p ↑ 1051p 302
+. 924p 555p ↓ 225p ↓ 1155 839 839 . 505 - 155 | North East, Pa. {▲} | ↑ 500 . 1110 1110 ↑ 200p 512p ↑ 1039p 250
+. #949p #621p #615p #251p #245p #1221p #903 #903 . #530 - #221 | ar Erie {▲ (23)} lv | 413 434 . 1044 1044 124p 134p 446p 958p 1013p 224
+. 1004p 636p 630p 306p 300p 1236p 918 918 . 540 - 236 | lv Erie {▲ (21)} ar | #403 #419 . ‖1019 ‖1019 ‖1254p ‖104p #431p #948p #1003p #209
+. f f ↓ f ↓ f f f . f - f | Fairview | ↑ f . f f ↑ f f ↑ f f
+. f f ↓ f ↓ f f f . f - f | Girard | ↑ f . f f ↑ f f ↑ f f
+. f f ↓ f ↓ f f f . f - f | E. Springfield, Pa. | ↑ f . f f ↑ f f ↑ f f
+. f f ↓ f ↓ f f f . f - f | W. Springfield, Ohio | ↑ f . f f ↑ f f ↑ f f
+. 1058p 730p ↓ 400p ↓ 130p 1012 1012 . 630 - 332 | Conneaut {▲} | ↑ 323 . 923 923 ↑ 1208p 337p ↑ 907p 113
+. 1122p 754p ↓ 424p ↓ 154p 1036 1036 . 654 - 356 | Ashtabula {▲} | ↑ 259 . 857 857 ↑ 1142 314p ↑ 842p 1249
+. 1139p 811p ↓ 441p ↓ 211p 1053 1053 . 711 - 413 | Geneva {▲} | ↑ 242 . 839 839 ↑ 1124 257p ↑ 824p 1232
+. f ↓ ↓ ↓ ↓ f f f . ↓ - ↓ | Madison | ↑ f . ↑ f ↑ ↑ ↑ ↑ ↑ ↑
+. 1209 842p ↓ 512p ↓ 242p 1124 1124 . 741 - 444 | Painesville {▲} | ↑ 211 . 807 807 ↑ 1052 225p ↑ 752p 1201
+. 1228 903p ↓ 533p ↓ 303p 1145 1145 . 800 - 503 | Willoughby {▲} | ↑ 152 . 747 747 ↑ 1032 205p ↑ 732p 1142p
+. 1255 935p ↓ 605p ↓ 335p 1215p 1215p . 830 - 530 | ar Cleveland E. 107 Euclid {▲ (21)} lv | ↑ 125 . 715 715 ↑ 1000 135p ↑ 705p 1115p
+. 110 950p 930p 620p 600p 350p 1230p 1230p . 845 - 545 | ar Grey. Bus Dpt., 1465 Chester {▲} lv | 115 115 . 700 700 945 945 120p 650p 650p 1100p
+---
+. 130 . . 700p 700p 415p 110p 110p . 915 . 630 | lv Cleveland, Ohio {(21)} ar | 1240 1240 . 550 550 . . 1250p 630p 630p 945p
+. 635 . . 1245 1245 1005p 625p 625p . 230p . 1220p | ar Detroit, Mich. {(21)} lv | 700p 700p . 1245 1245 . . 700 1240p 1240p 400p
+---
+. 130 1115p 1115p 700p 700p 700p 115p 115p 915 915 630 630 | lv Cleveland, Ohio {▲ (21)} ar | 1205 1230 . 605 630 905 905 1230p 545p 625p 1015p
+. ↓ ↓ ↓ - ↓ ↓ ↓ ↓ 1003 ↓ ↓ ↓ | Elyria | ↑ ↑ . ↑ ↑ ↑ ↑ 1142 ↑ ↑ ↑
+. ↓ ↓ ↓ - ↓ ↓ ↓ ↓ 1058 ↓ ↓ ↓ | Norwalk | ↑ ↑ . ↑ ↑ ↑ ↑ 1049 ↑ ↑ ↑
+. 220 ↓ ↓ 751p 751p 751p 208p 208p ↓ ↓ 722 ↓ | Lorain | ↑ 1138p . ↑ 538 813 813 ↑ ↑ 531p 923p
+. 308 ↓ ↓ 844p 844p 844p 302p 302p 1129 ↓ 814 ↓ | Sandusky | 1020p 1045p . 420 445 725 725 ↑ 400p 437p 830p
+. 333 ↓ ↓ 911p 911p 911p 331p 331p 1156 ↓ 841 ↓ | Port Clinton | ↑ 1018p . - 420 700 700 ↑ ↑ 408p 803p
+. 445 230 230 1025p 1025p 1025p 445p 445p 120p 1245p 955 950 | ar Toledo, Ohio {▲} lv | 840p 904p . 240 305 540 540 900 220p 250p 630p
+. 445 230 230 1025p 1025p 1025p 445p 445p 120p 1245p 955 950 | lv Toledo, Ohio {▲} ar | 840p 904p . 240 305 540 540 900 220p 250p 630p
+. 725 ↓ ↓ 1250 1250 1250 725p 725p 341p ↓ 1235p ↓ | Elkhart, Ind. | ↑ 424p . ↑ 1044p ↑ ↑ 417 ↑ 1015 154p
+. 800 f f 120 120 120 800p 800p 416p f 110p f | South Bend | 334p 351p . 949p 1011p 1249 1249 348 919 940 119p
+. 859 ↓ ↓ 219 219 219 859p 859p 529p ↓ 209p ↓ | Michigan City | ↑ 301p . ↑ 922p ↑ ↑ 256 ↑ 852 V
+. 937 f f 257 257 257 937p 937p 607p f 247p f | Gary | 210p 210p . 825p 833p 1125p 1125p 205 755 803 1105
+. 957 ↓ ↓ 317 317 317 957p 957p 627p ↓ 307p ↓ | Hammond, Ind. | ↑ 148p . ↑ 813p ↑ ↑ 143 ↑ 743 1043
+. 1055 735 735 415 415 415 1055p 1055p 725p 555p 405p 310p | ar Chicago, Ill., 1157 So. Wabash Ave. {▲ (21)} lv | 1245p 1245p . 715p 715p 1015p 1015p 1245 645 645 945
+~ | ar Grey. Depot, 170 N. State lv | 1220p 1220p . 650p 650p 950p 950p 1220 620 620 920
+
+[note] All incoming coaches terminate at Union Bus Depot, 1157 So. Wabash Ave.
+[note] Sideways in the columns. Down column 4, rows Canandaigua to Buffalo, and up column 1 = The (with a bracket; the name goes on over page 76 as Westcoast Express and Atlantic Express). Up column 6 rows Canandaigua to Buffalo, and down column 11: bracket and arrow, express.
+[note] Down column 4 and down column 6 rows Buffalo to Cleveland = Operates June 15-Sept. 12, incl. Express. Down columns 7 and 8 = Operates June 15-Sept. 12, incl. Up columns 1, 4, 6 and 9 = Operates June 15-Sept. 12, inclusive (up 1, 6 and 9 also Express).
+[note] Down columns 2, 3 and 4 rows Cleveland to Toledo: Exp (columns 3 and 4). Down columns 11 and 13 rows Cleveland to Toledo = Operates June 15-Sept. 12, Exp. Up columns 1, 4, 9 rows Toledo to Cleveland = Exp, Operates June 15.
+[note] Brackets and arrows at Cleveland: down column 11 (arriving 845) goes on in down column 10 (915); down column 13 (arriving 545) goes on in down column 12 (630).
+[note] Braces beside the stations: Buffalo to Erie, Interstate only; Erie to Cleveland and Cleveland to Chicago, Intrastate and Interstate see Restrictions.
+[note] RESTRICTIONS. Boston-Buffalo Division: Interstate passengers will be carried between all points. Intrastate passengers will be carried between all points within the State of New York with the following exceptions: Interstate passengers only will be carried between New Lebanon and Albany; between Albany and Syracuse on trips Nos. 2502 & 2581 only; between Rochester & Buffalo on trip Nos. 2574 only. No Intrastate passengers will be carried whose entire ride is between Albany and Schenectady.
+[note] Buffalo-Cleveland Division: Interstate passengers will be carried between all points. Intrastate passengers will be carried as follows: Within the State of New York no Intrastate passengers will be carried between Buffalo and the N.Y.-Penna. State Line or points intermediate. Within the State of Pennsylvania intrastate passengers will be carried between the N.Y.-Penna. State Line and the Penna.-Ohio State Line and all points intermediate. Within the State of Ohio intrastate passengers will be carried between Cleveland and Conneaut and all points intermediate
+[note] Cleveland-Chicago Division: Interstate passengers will be carried between all points. Intrastate passengers will be carried as follows: Within the State of Ohio ntrastate passengers will be carried between Cleveland-Norwalk & between Sandusky and the Ohio-Ind. State Line and all points intermediate with the following exceptions: No passengers will be carried whose origin is Toledo, and whose destination is Sandusky or Booth or Booth or Bono or vice versa. Within the State of Indiana intrastate passengers will be carried betweed all points, except that no passengers will be carried whose entire ride is from Hammond to Gary or vice versa.

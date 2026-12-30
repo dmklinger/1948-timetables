@@ -1,0 +1,153 @@
+format: 2
+page: bus_0079
+printed: 75
+kind: timetable
+company: Central Greyhound Lines
+text: New York-Albany-Burlington-Plattsburg-Montreal
+text: All times shown standard time-add one hour for daylight saving time
+
+[signs]
+♟ (bulb or drop sign) = These trips operate via Holland Tunnel.
+♦ = Interstate only-that is passengers picked up in one state and discharged in another state or picked up and discharged in same state, but passing through another state enroute.
+★ = Intrastate-Local passengers may be carried.
+‡ (two dots, one above the other) = These trips operate via Lincoln Tunnel. No passengers will be carried whose entire ride is between New York, N.Y. and Newark, N.J. and points intermediate or vice versa.
+(23) = Central Greyhound Lines, Inc. of New York.
+(21) = ? not explained
+A.M. = Light Face Type. P.M. = Bold face Type.
+# = Rest stop.
+‖ = Lunch stop.
+f = Flag stop.
+* = This trip does not operate thru Salisbury Village but stops to pick up or discharge passengers on U.S. Highway 7 outside Salisbury.
+(Lk. B.) = Lake Bomoseen.
+x = Stops only to pick up passengers when seats are available.
+A = see note on intrastate passengers
+B = see note on intrastate passengers
+C = see note on intrastate passengers
+D = see note on intrastate passengers
+
+[table 81] New York-Albany-Burlington-Plattsburg-Montreal
+at: 0.03 0.07 0.86 0.81
+date: 1948-06-15
+clock: standard time
+cols: - - - - - - - - - - - - - | - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+♟PM ‡PM ♟PM AM ‡PM ♟AM ‡AM AM PM PM ♟AM ‡AM PM | ^ READ DOWN / READ UP | ♟PM PM AM AM ♟PM ‡PM PM ♟AM ‡AM ‡AM ♟AM PM ‡AM
+name #7 = The Champlain Limited
+name #26 = The Manhattan Limited
+= New York, N.Y. ♦(21)
+1150p 1150p 720p . 720p 1135 1120 925 . . . 650 . | lv Penn. Grey. Term. ar | 530p 720p . . 950p 815p . 425 245 715 1010 . 1015
+1130p 1130p 700p . 700p 1115 1100 945 . . . 630 . | lv Capitol Grey. Term. ar | 540p 710p . . 1000p 825p . 435 255 725 1020 . 1025
+↓ ↓ ↓ . ↓ ↓ ↓ 1031 . . . ↓ . | lv Hackensack, N.J. lv | ↑ 624p . . ↑ ↑ . ↑ ↑ ↑ ↑ . ↑
+1210 ↓ 740p . ↓ 1155 ↓ ↓ . . 710 ↓ . | lv Jersey City lv | 510p ↑ . . 928p ↑ . 408 ↑ ↑ 950 . ↑
+1225 ↓ 755p . ↓ 1210p ↓ ↓ . . 725 ↓ . | lv Newark (Grey. Term.) lv | 455p ↑ . . 913p ↑ . 353 ↑ ↑ 935 . ↑
+- ↓ 800p . ↓ 1215p ↓ ↓ . . 730 ↓ . | lv Public Service Term. lv | - ↑ . . - ↑ . - ↑ ↑ - . ↑
+1255 ↓ 825p . ↓ 1240p ↓ ↓ . . 755 ↓ . | lv Passaic lv | 425p ↑ . . 843p ↑ . 323 ↑ ↑ 905 . ↑
+107 ↓ 837p . ↓ 1259p ↓ ↓ . . 814 ↓ . | lv Paterson, N.J. lv | 406p ↑ . . 831p ↑ . 311 ↑ ↑ 846 . ↑
+135 ↓ 905p . ↓ 131p ↓ 1101 . . 846 ↓ . | lv Suffern, N.Y. {(21)(23)} ar | 334p 554p . . 803p ↑ . 243 ↑ ↑ 814 . ↑
+↓ ↓ ↓ . ↓ ↓ ↓ ↓ . . ↓ ↓ . | lv New Paltz, N.Y. lv | ↑ ↑ . . ↑ ↑ . ↑ ↑ ↑ ↑ . ↑
+248 ↓ 1014p . ↓ 245p ↓ 1210p . . 1000 ↓ . | lv Newburgh lv | 220p 440p . . 655p ↑ . 135 ↑ ↑ 700 . ↑
+343 ↓ 1109p . ↓ 340p ↓ 105p . . 1055 ↓ . | ar Kingston ar | 125p 345p . . 600p ↑ . 1240 ↑ ↑ 605 . ↑
+343 ↓ 1109p . ↓ 345p ↓ 110p . . 1100 ↓ . | lv Kingston lv | 120p 340p . . 555p ↑ . 1240 ↑ ↑ 605 . ↑
+404 f 1129p . ↓ 406p ↓ 131p . . 1121 ↓ . | lv Saugerties lv | 1259p 319p . . 534p ↑ . 1219 ↑ ↑ 545 . ↑
+427 ↓ 1149p . ↓ 429p ↓ 154p . . 1144 ↓ . | lv Catskill lv | 1236p 256p . . 511p ↑ . 1156p ↑ ↑ 526 . ↑
+523 400 ‖1245 . 1130p ‖525p x315p #250p . . #1240p 1100 . | ar Albany {♦} lv | 1140 200p . . 415p 405p . 1100p 1035p 305 430 . x615
+530 400 100 . 1130p 550p x315p 300p . . 1250p 1100 . | lv Albany {★ A} ar | #1133 ‖135p . . #405p 405p . 1055p 1035p 305 #410 . x615
+f f f . f f ↓ f . . f f . | lv N. Y. C. R.R. Sta. {A} lv | f f . . f f . f f f f . ↑
+f ↓ f . f f ↓ f . . f ↓ . | lv Albany Airport {A} lv | f f . . f f . f ↑ f f . ↑
+610 ↓ 140 . 1210 630p ↓ 340p . . 130p ↓ . | ar Schenectady {A} ar | 1053 1245p . . 325p 325p . 1015p ↑ 225 330 . ↑
+610 ↓ 140 . 1210 630p ↓ 340p . . 130p ↓ . | lv Schenectady {A} lv | 1053 1245p . . 325p 325p . 1015p ↑ 225 330 . ↑
+640 ↓ 210 . ↓ 700p ↓ 410p . . 200p ↓ . | lv Ballston Spa {B} lv | 1023 1215p . . 255p ↑ . 945p ↑ ↑ 300 . ↑
+652 455 222 . 1252 712p ↓ 422p . . 212p 1200p . | lv Saratoga Springs {B} lv | 1011 1203p . . 243p 243p . 933p 933p 143 248 . ↑
+705 508 235 . 105 725p ↓ 435p . . 225p 1213p . | lv Wilton {B} lv | 958 1150 . . 230p 230p . 920p 920p 130 235 . ↑
+‖725 ‖528 ‖255 . ‖125 745p x445p 455p . . #245p ‖1233p . | ar Glens Falls {B} lv | 938 1130 . . 210p 210p . 900p 900p 110 215 . x445
+750 553 320 . 150 745p x515p 455p . . 305p 1258p . | lv Glens Falls {B} ar | ‖918 1130 . . ‖150p ‖150p . #835p #835p #1250 #155 . x415
+↓ ↓ 326 . ↓ - - - . . - - . | lv Hudson Falls lv | - - . . - - . - - - 149 . -
+↓ ↓ 343 . ↓ - - - . . - - . | lv Fort Ann lv | - - . . - - . - - - 135 . -
+↓ ↓ 350 . ↓ - - - . . - - . | lv Comstock lv | - - . . - - . - - - 129 . -
+↓ ↓ 404 . ↓ - - - . . - - . | lv Whitehall, N.Y. lv | - - . . - - . - - - 117 . -
+↓ ↓ 422 . ↓ - - - . . - - . | lv Fair Haven, Vt. lv | - - . . - - . - - - 104 . -
+↓ ↓ 428 . ↓ - - - . . - - . | lv Castleton Cor. (Lk. B.) lv | - - . . - - . - - - 1258 . -
+↓ ↓ 431 . ↓ - - - . . - - . | lv Castleton lv | - - . . - - . - - - 1255 . -
+↓ ↓ 452 . ↓ - - - . . - - . | lv Rutland {★} lv | - - . . - - . - - - 1237 . -
+↓ ↓ 507 . ↓ - - - . . - - . | lv Pittsford {★} lv | - - . . - - . - - - 1223 . -
+↓ ↓ 521 . ↓ - - - . . - - . | lv Brandon {★} lv | - - . . - - . - - - 1209 . -
+↓ ↓ *f . ↓ - - - . . - - . | lv Salisbury (L. Dunmore) {★} lv | - - . . - - . - - - *f . -
+↓ ↓ 549 . ↓ - - - . . - - . | lv Middlebury {★} lv | - - . . - - . - - - 1142p . -
+↓ ↓ f . ↓ - - - . . - - . | lv New Haven Jct. {★} lv | - - . . - - . - - - f . -
+↓ ↓ 615 . ↓ - - - . . - - . | lv Vergennes {★} lv | - - . . - - . - - - 1121p . -
+↓ ↓ f . ↓ - - - . . - - . | lv Charlotte {★} lv | - - . . - - . - - - f . -
+↓ ↓ ‖700 . ↓ - - - . . - - . | ar Burlington {★} lv | - - . . - - . - - - 1040p . -
+↓ ↓ 730 635 ↓ - - - 830p 630p - - 505p | lv Burlington ar | - - 955 1025 - - 245p - - - ‖1015p 1030p -
+↓ ↓ 739 642 ↓ - - - 837p 637p - - 512p | lv Winooski lv | - - 941 1011 - - 235p - - - 1005p 1020p -
+↓ ↓ 800 703 ↓ - - - 858p 658p - - 533p | lv Milton lv | - - 920 950 - - 214p - - - 944p 959p -
+↓ ↓ 812 715 ↓ - - - 910p 710p - - 545p | lv Georgia lv | - - 908 938 - - 202p - - - 932p 947p -
+↓ ↓ 823 726 ↓ - - - 921p 721p - - 556p | lv St. Albans lv | - - 857 927 - - 151p - - - 921p 936p -
+↓ ↓ 838 740 ↓ - - - 935p 735p - - 610p | lv Swanton lv | - - 842 912 - - 137p - - - 907p 922p -
+↓ ↓ 845 747 ↓ - - - 942p 742p - - 617p | lv Highgate Spgs. lv | - - 835 905 - - 130p - - - 900p 915p -
+↓ ↓ 910 812 ↓ - - - 1007p 807p - - 642p | lv Canadian Customs, Vt. lv | - - 810 840 - - 105p - - - 835p 850p -
+↓ ↓ 914 816 ↓ - - - 1011p 811p - - 646p | lv Phillipsburg, Que. lv | - - 806 836 - - 102p - - - 832p 847p -
+↓ ↓ 924 826 ↓ - - - 1021p 821p - - 656p | lv Pike River lv | - - 756 826 - - 1252p - - - 822p 837p -
+↓ ↓ 930 832 ↓ - - - 1027p 827p - - 702p | lv St. Sebastien lv | - - 750 820 - - 1246p - - - 816p 831p -
+↓ ↓ 934 836 ↓ - - - 1031p 831p - - 706p | lv Henryville lv | - - 746 816 - - 1243p - - - 813p 828p -
+↓ ↓ 943 845 ↓ - - - 1040p 840p - - 715p | lv Sabrevois, Que. lv | - - 737 807 - - 1234p - - - 804p 819p -
+807 610 - - 207 802p - 512p - - 322p 115p - | ar Lake George, N.Y. {C} lv | 901 1113 - - 133p 133p - 818p 818p 1233 - - -
+807 610 - - 207 802p - 512p - - 322p 115p - | lv Lake George {C} ar | 901 1113 - - 133p 133p - 818p 818p 1233 - - -
+817 620 - - 217 812p - 522p - - 332p 125p - | lv Warrensburg {C} lv | 851 1103 - - 124p 124p - 808p 808p 1223 - - -
+836 639 - - 236 831p - 541p - - 351p 144p - | lv Chestertown {C} lv | 832 1044 - - 106p 106p - 749p 749p 1204 - - -
+844 647 - - 244 839p - 549p - - 359p 152p - | lv Loon Lake (Warren Co.) {C} lv | 824 1036 - - 1259p 1259p - 741p 741p 1156p - - -
+852 655 - - 252 847p - 557p - - 407p 200p - | lv Pottersville {C} lv | 816 1028 - - 1252p 1252p - 733p 733p 1148p - - -
+858 701 - - 258 853p - 603p - - 413p 206p - | lv S. Schroon (Sc. Manor) {C} lv | 810 1022 - - 1246p 1246p - 727p 727p 1142p - - -
+908 711 - - 308 905p - #613p - - 423p 216p - | ar Schroon Lake {C} lv | 800 1012 - - 1239p 1239p - 717p 717p 1132p - - -
+908 711 - - 308 . - 633p - - 423p 216p - | lv Schroon Lake {C} ar | . #952 - - 1239p 1239p - 717p 717p 1132p - - -
+923 726 - - 323 . - 648p - - 438p 231p - | lv Schroon River {C} lv | . 937 - - 1225p 1225p - 702p 702p 1117p - - -
+940 743 - - 340 . - 705p - - 455p 248p - | lv Underwood {C} lv | . 920 - - 1209p 1209p - 645p 645p 1100p - - -
+953 756 - - 353 . - 718p - - 508p 301p - | lv New Russia {C} lv | . 907 - - 1157 1157 - 632p 632p 1047p - - -
+1000 803 - - 400 . - 725p - - 515p 308p - | lv Elizabethtown {C} lv | . 900 - - 1150 1150 - 625p 625p 1040p - - -
+1008 811 - - 408 . - ↓ - - 523p 316p - | lv Lewis {D} lv | . ↑ - - 1143 1143 - 617p 617p 1032p - - -
+1036 839 - - 436 . - ↓ - - 551p 344p - | lv Keeseville {D} lv | . ↑ - - 1116 1116 - 549p 549p 1004p - - -
+---
+1131 ↓ - - ↓ . - ↓ - - 701p ↓ - | lv Keeseville {(23)} ar | . ↑ - - 934 ↑ - 519p ↑ ↑ - - -
+↓ ↓ - - ↓ . - 747p - - ↓ ↓ - | lv Keene lv | . 838 - - ↑ ↑ - ↑ ↑ ↑ - - -
+↓ ↓ - - ↓ . - 758p - - ↓ ↓ - | lv Upper Jay lv | . 827 - - ↑ ↑ - ↑ ↑ ↑ - - -
+1208p ↓ - - ↓ . - 805p - - 738p ↓ - | lv Jay lv | . 820 - - 857 ↑ - 442p ↑ ↑ - - -
+1218p ↓ - - ↓ . - 814p - - 748p ↓ - | lv Wilmington lv | . 811 - - 847 ↑ - 432p ↑ ↑ - - -
+1243p ↓ - - ↓ . - 838p - - 813p ↓ - | ar Lake Placid lv | . 747 - - 822 ↑ - 407p ↑ ↑ - - -
+1256p ↓ - - ↓ . - 848p - - 826p ↓ - | lv Raybrook lv | . 737 - - 809 ↑ - 354p ↑ ↑ - - -
+105p ↓ - - ↓ . - 855p - - 835p ↓ - | ar Saranac Lake {(23)} lv | . 730 - - 800 ↑ - 345p ↑ ↑ - - -
+---
+1046 849 - - 446 . - . - - ↓ ↓ - | lv Peru {D} ar | . . - - ↑ 1106 - 538p ↑ 953p - - -
+1055 858 - - 455 . - . - - ↓ ↓ - | lv So. Plattsburg {D} lv | . . - - ↑ 1058 - 529p ↑ 944p - - -
+↓ ↓ - - ↓ . - . - - 555p 348p - | lv Ausable Chasm {D} lv | . . - - 1113 ↑ - ↑ 545p ↑ - - -
+↓ ↓ - - ↓ . - . - - ↓ ↓ - | lv Port Kent {D} lv | . . - - ↑ ↑ - ↑ ↑ ↑ - - -
+↓ ↓ - - ↓ . - . - - 607p 400p - | lv Valcour {D} lv | . . - - 1101 ↑ - ↑ 533p ↑ - - -
+↓ ↓ - - ↓ . - . - - 611p 404p - | lv Bluff Point {D} lv | . . - - 1058 ↑ - ↑ 529p ↑ - - -
+↓ ↓ - - ↓ . - . - - 613p 406p - | lv Cliff Haven {D} lv | . . - - 1056 ↑ - ↑ 527p ↑ - - -
+‖1104 #907 - - ‖504 . x815p . - - ‖619p ‖412p - | ar Plattsburg {D} lv | . . - - 1051 1051 - 521p 521p 936p - - x115
+1134 927 - - 534 . x830p . - - 649p 442p - | lv Plattsburg {D} ar | . . - - ‖1021 ‖1021 - ‖451p ‖451p #921p - - x100
+1145 938 - - 545 . ↓ . - - 700p 453p - | lv Beekmantown {D} lv | . . - - 1010 1010 - 440p 440p 910p - - ↑
+1151 944 - - 551 . ↓ . - - 706p 459p - | lv West Chazy {D} lv | . . - - 1004 1004 - 434p 434p 904p - - ↑
+1202p 955 - - 602 . ↓ . - - 717p 510p - | lv Chazy {D} lv | . . - - 953 953 - 423p 423p 853p - - ↑
+1215p 1008 - - 615 . ↓ . - - 730p 523p - | lv Champlain {D} lv | . . - - 940 940 - 410p 410p 840p - - ↑
+1223p ↓ - - ↓ . ↓ . - - 738p ↓ - | lv Rouses Point, N.Y. {D} lv | . . - - 932 ↑ - 402p ↑ ↑ - - ↑
+1252p ↓ - - ↓ . ↓ . - - 807p ↓ - | lv Cantic, Que. (Can. Cus.) {★} lv | . . - - 903 ↑ - 333p ↑ ↑ - - ↑
+↓ ↓ 955 857 ↓ . ↓ . 1052p 852p ↓ ↓ 727p | lv Iberville {★} lv | . . 725 755 ↑ ↑ 1222p ↑ ↑ ↑ 752p 807p ↑
+115p ↓ 956 858 ↓ . ↓ . 1053p 853p 840p ↓ 728p | lv St. Johns {★} lv | . . 724 754 825 ↑ 1221p 255p ↑ ↑ 751p 806p ↑
+135p ↓ 1006 908 ↓ . ↓ . 1103p 903p 850p ↓ 738p | lv St. Luc {★} lv | . . 714 744 815 ↑ 1212p 245p ↑ ↑ 742p 757p ↑
+155p ↓ 1025 926 ↓ . ↓ . 1121p 921p 910p ↓ 756p | lv Lapraire {★} lv | . . 655 725 755 ↑ 1154 225p ↑ ↑ 724p 739p ↑
+220p 1150 1050 950 800 . 1030p . 1145p 945p 935p 705p 820p | ar Montreal, Que. {(23) ★} lv | . . 630 700 730 800 1130 200p 230p 700p 700p 715p 1100p
+
+[note] Note-Intrastate passengers may be carried on the Albany-Montreal Division within the State of New York as follows: Between points designated "A" from points designated "A" to points designated "C" or "D" and vice versa. From points designated "B" or "C" to points designated "D" and vice versa. Between points designated "D" except no passengers will be carried whose entire ride is between Bluff Point and Plattsburg or points intermediate.
+[note] Brace beside Albany to Glens Falls and Peru to Rouses Point: See Note. Brace beside Rutland to Sabrevois and on: Interstate.
+[note] Sideways in the columns. Down column 2, 5 and 12 = Express. Up columns 6, 9, 10 = Express.
+[note] Down columns 1 and 2, down column 5, 11 and 12 rows Hudson Falls to Sabrevois = Via Adirondack Mountains. Up columns 5, 6, 8, 9, 10 the same = Via Adirondack Mountains.
+[note] Down column 3, rows Lake George to Rouses Point = Via Vermont; down columns 4, 9, 10, 13 the same. Up columns 3, 4, 7, 11, 12 = Via Vermont.
+[note] Down column 4 = From Boston, Mass. Down column 13 = From Boston Mass. Up columns 3 and 12 = To Boston, Mass.
+[note] Down column 7 = Extra fare Coach. The Champlain Limited-Operates June 18 to Sept. 11, inclusive. All seats reserved for New York City-Montreal passengers.
+[note] Up column 13 = The Manhattan Limited-Operates June 19 to Sept. 12, inclusive. All seats reserved for Montreal-New York City passengers. Extra fare Coach.
+[note] Down column 6 = Thru Coach New York City to Schroon Lake. Below Schroon Lake: This trip will operate only from June 15 to Sept. 11 inclusive.
+[note] Down column 8 = Thru Coach New York City to Lake Placid and Saranac Lake.
+[note] Down columns 9 and 10: This trip will operate only from June 25 to Sept. 12 inclusive.
+[note] Up column 1 = Thru Coach Schroon Lake to New York City. Below Schroon Lake: This trip will operate only from June 16 to Sept. 12 inclusive.
+[note] Up column 2 = Thru Coach Saranac Lake and Lake Placid to New York City.
+[note] Up column 4: This trip will operate only from June 26 to Sept. 12 inclusive.
+[note] Up column 7: This trip will operate only from June 25 to Sept. 12 inclusive.

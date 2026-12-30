@@ -1,0 +1,126 @@
+format: 2
+page: bus_0082
+printed: 78
+kind: timetable
+company: Central Greyhound Lines
+text: Montreal-Burlington-Montpelier-White River Junction-Claremont-Nashua-Manchester-Boston
+text: All times shown are standard time-add one hour for daylight saving time
+
+[signs]
+# = Rest stop.
+‖ = Meal stop.
+f = Flag stop.
+(23) = Central Greyhound Lines, Inc. of New York.
+(104) = Vermont Transit Lines.
+(26) = New England Greyhound Lines, Inc.
+(9) = Boston & Maine Transp. Co.
+b = Boston & Maine Transp. Co.
+★ = Interstate and Intrastate, local passengers may be carried.
+♦ = Interstate only, that is, passengers picked up in one state and discharged in another state or picked up and discharged in same state, but passing through another state enroute.
+
+[table 85] Montreal-Boston
+at: 0.04 0.10 0.96 0.775
+date: 1948-06-15
+clock: Eastern (EST)
+cols: - - - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM AM PM AM AM AM AM | ^ READ DOWN / READ UP (EST) | PM PM PM PM PM PM AM AM
+name #5 = The Bostonian Limited
+name #10 = La Canadienne Limited
+= Montreal, Que. (23)
+715p 700p 1130 . 800 700 630 . | lv Montreal, Que., Prov. Trans. Term. {(23)} ar | . 610p 820p 945p 1145p . 950 1050
+739p 724p 1154 . ↓ 725 655 . | La Prairie {★} | . ↑ 756p 921p 1121p . 926 1025
+757p 742p 1212p . ↓ 744 714 . | St. Luc {★} | . ↑ 738p 903p 1103p . 908 1006
+806p 751p 1221p . ↓ 754 724 . | St. Johns {★} | . ↑ 728p 853p 1053p . 858 956
+807p 752p 1222p . ↓ 755 725 . | Iberville {★} | . ↑ 727p 852p 1052p . 857 955
+819p 804p 1234p . ↓ 807 737 . | Sabrevois | . ↑ 715p 840p 1040p . 845 943
+828p 813p 1243p . ↓ 816 746 . | Henryville | . ↑ 706p 831p 1031p . 836 934
+831p 816p 1246p . ↓ 820 750 . | St. Sebastien | . ↑ 702p 827p 1027p . 832 930
+837p 822p 1252p . ↓ 826 756 . | Pike River | . ↑ 656p 821p 1021p . 826 924
+847p 832p 102p . ↓ 836 806 . | Phillipsburg | . ↑ 646p 811p 1011p . 816 914
+850p 835p 105p . ↓ 840 810 . | Canadian Customs, Que. | . ↑ 642p 807p 1007p . 812 910
+915p 900p 130p . ↓ 905 835 . | Highgate Springs, Vt. | . ↑ 617p 742p 942p . 747 845
+922p 907p 137p . ↓ 912 842 . | Swanton | . ↑ 610p 735p 935p . 740 838
+936p 921p 151p . ↓ 927 857 . | St. Albans | . ↑ 556p 721p 921p . 726 823
+947p 932p 202p . ↓ 938 908 . | Georgia | . ↑ 545p 710p 910p . 715 812
+959p 944p 214p . ↓ 950 920 . | Milton | . ↑ 533p 658p 858p . 703 800
+1020p 1005p 235p . ↓ 1011 941 . | Winooski | . ↑ 512p 637p 837p . 642 739
+‖1030p ‖1015p ‖245p . ‖1115 ‖1025 ‖955 . | ar Burlington {(23)} lv | . 255p 505p 630p 830p . 635 730
+---
+1055p ↓ 300p 245p 1145 1055 1030 615 | lv Burlington {(104) ★} ar | 130p #240p ‖435p ‖545p #815p 1035p ‖610 ↑
+f ↓ f 300p - 1110 1045 630 | Williston {★} | 110p - 415p 525p 800p f 550 ↑
+1120p ↓ f 310p - 1120 1055 640 | Richmond {★} | 100p - 405p f 750p 1010p 540 ↑
+f ↓ f 315p - 1125 1100 645 | Jonesville {★} | 1255p - 400p 515p 745p f 535 ↑
+f ↓ f 320p - 1130 1105 650 | Bolton {★} | 1250p - 355p f 740p f 530 ↑
+1140p ↓ f 335p - 1145 1120 705 | Waterbury {★} | 1240p - 345p 455p 730p 950p 520 ↑
+f ↓ f 345p - f 1130 715 | Middlesex {★} | 1225p - 330p 440p 715p 940p 510 ↑
+1205 ↓ 405p 400p - 1215p 1145 735 | Montpelier {★} | 1215p - 320p 430p 705p 930p 500 ↑
+1225 ↓ 425p 425p - . 1205p 755 | Barre {★} | 1150 - 255p . 645p 910p 440 ↑
+1240 ↓ f 436p - . 1220p 810 | Williamstown {★} | 1135 - 240p . 630p 859p 425 ↑
+1250 ↓ f 449p - . 1234p 824 | E. Brookfield {★} | 1121 - 226p . 616p 846p 415 ↑
+1259 ↓ f 459p - . 1244p 834 | E. Randolph {★} | 1111 - 216p . 606p 836p 406 ↑
+114 ↓ f 516p - . 101p 851 | Royalton {★} | 1054 - 159p . 549p 819p 351 ↑
+117 ↓ f 519p - . 104p 854 | S. Royalton {★} | 1051 - 156p . 546p 816p 348 ↑
+125 ↓ f 528p - . 113p 903 | Sharon {★} | 1042 - 147p . 537p 807p 340 ↑
+f ↓ f f - . f f | Hartford {★} | f - f . f f f ↑
+#145 ↓ ‖550p ‖550p - . #135p 925 | ar White River Jct. {★} lv | 1020 - 125p . 515p ‖745p 320 ↑
+200 ↓ 615p 615p - . 145p 930 | lv White River Jct. {★} ar | ‖955 - #115p . #450p #735p #305 ↑
+225 ↓ 640p 640p - . 210p 955 | Windsor {★} | 925 - 1245p . 420p 705p 243 ↑
+f ↓ f 650p - . 220p 1005 | Ascutney, Vt. {★} | 915 - 1235p . 410p 655p 233 ↑
+↓ ↓ ↓ ↓ #310p . ↓ ↓ | ar Canaan, N.H. lv | ↑ 1115 ↑ . ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ 325p . ↓ ↓ | lv Canaan ar | ↑ ‖1045 ↑ . ↑ ↑ ↑ ↑
+245 ↓ 700p 700p ↓ . 230p ‖1015 | ar Claremont {★} lv | 900 ↑ 1225p . 400p 645p 225 ↑
+---
+. ↓ . 700p ↓ . 300p 1040 | lv Claremont {(104) ★} ar | 900 ↑ 1205p . 345p 645p - ↑
+. ↓ . 720p ↓ . 322p 1059 | Charlestown, N.H. {★} | ↑ ↑ 1145 . 325p 625p - ↑
+. ↓ . 750p ↓ . 340p 1120 | Bellows Falls, Vt. {★} | 800 ↑ 1125 . 305p 610p - ↑
+. ↓ . 800p ↓ . 350p 1130 | Westminster {★} | 750 ↑ 1115 . 255p 559p - ↑
+. ↓ . 813p ↓ . 410p 1147 | Putney {★} | 733 ↑ 1058 . 241p 543p - ↑
+. ↓ . 830p ↓ . 435p 1210p | Brattleboro, Vt. {★} | 710 ↑ 1035 . 225p 515p - ↑
+. ↓ . f ↓ . 505p 1240p | Bernardston, Mass. {★} | 645 ↑ 1005 . 135p 448p - ↑
+. ↓ . 910p ↓ . 520p 1255p | Greenfield {★} | 630 ↑ 950 . 120p 435p - ↑
+. ↓ . f ↓ . 538p 115p | S. Deerfield {★} | 616 ↑ 932 . 102p 417p - ↑
+. ↓ . 950p ↓ . 605p 145p | Northampton {★} | 555 ↑ 910 . 1240p 355p - ↑
+. ↓ . 1010p ↓ . 625p 205p | Holyoke {★} | 535 ↑ 850 . 1220p 335p - ↑
+. ↓ . ↓ ↓ . 628p ↓ | Willimansett {★} | ↑ ↑ ↑ . 1215p ↑ - ↑
+. ↓ . ↓ ↓ . 633p ↓ | Chicopee {★} | ↑ ↑ ↑ . 1210p ↑ - ↑
+. ↓ . f ↓ . ↓ f | W. Springfield {★} | 520 ↑ 835 . ↑ 320p - ↑
+. ↓ . 1030p ↓ . 645p 225p | ar Springfield, Mass. {(104) ★} lv | 515 ↑ 830 . 1159 315p - ↑
+. ↓ . 1100p ↓ . - 300p | lv Springfield, Mass. {(26) ♦} ar | 505 ↑ . . . 241p . ↑
+. ↓ . 1154p ↓ . - 357p | Hartford, Conn. {♦} | 423 ↑ . . . 147p . ↑
+. ↓ . ↓ ↓ . - 452p | New Britain {♦} | ↑ ↑ . . . 119p . ↑
+. ↓ . 107 ↓ . - 528p | New Haven {♦} | 315 ↑ . . . 1210p . ↑
+. ↓ . 228 ↓ . - 605p | Bridgeport, Conn. {♦} | ↑ ↑ . . . 1130 . ↑
+. 1020 . 400 ↓ . - 830p | ar New York, N.Y. {(26) ♦} lv | 1130p ↑ . . . 900 . 700p
+---
+245 . 700p . ↓ . 230p b1040 | lv Claremont, N.H. ar | . ↑ 1225p . 400p . 225 .
+300 . 717p . ↓ . 247p 1100 | Newport | . ↑ 1208p . 343p . 210 .
+308 . 725p . ↓ . 255p 1110 | Sunapee | . ↑ 1200p . 335p . 202 .
+318 . 735p . ↓ . 305p 1125 | Newbury | . ↑ 1150 . 325p . 152 .
+329 . 745p . ↓ . 315p 1138 | Bradford | . ↑ 1140 . 315p . 141 .
+f . f . ↓ . f 1146 | Melvin | . ↑ f . f . f .
+344 . 800p . ↓ . 330p 1157 | Warner | . ↑ 1125 . 300p . 126 .
+f . 815p . ↓ . 345p 1208p | Contoocook | . ↑ 1110 . 245p . f .
+f . 821p . ↓ . 351p 1226p | Hopkinton | . ↑ 1104 . 239p . f .
+414 . 834p . ↓ . 404p 1245p | ar Concord lv | . ↑ 1051 . 226p . 1256 .
+415 . 835p . ↓ . 405p 120p | lv Concord ar | . ↑ 1050 . 225p . 1255 .
+f . f . ↓ . f f | Suncook | . ↑ f . f . f .
+f . #850p . ↓ . ‖425p ↓ | ar Scott's Tearoom lv | . ↑ 1025 . 205p . f .
+f . 900p . ↓ . 445p ↓ | lv Scott's Tearoom ar | . ↑ ‖1005 . #155p . f .
+444 . 919p . ↓ . 504p 210p | Manchester | . ↑ 946 . 136p . 1226 .
+510 . 950p . ↓ . 535p 240p | Nashua | . ↑ 915 . 105p . 1155p .
+530 . 1015p . ↓ . 605p 320p | Lowell {♦} | . ↑ 850 . 1235p . 1130p .
+f . f . ↓ . f f | Billerica {♦} | . ↑ f . f . f .
+f . f . ↓ . f f | Burlington {♦} | . ↑ f . f . f .
+f . f . ↓ . f f | Winchester {♦} | . ↑ f . f . f .
+620 . 1050p . ↓ . 645p f | Arlington {♦} | . ↑ 810 . 1155 . 1050p .
+630 . 1100p . ↓ . 655p f | Cambridge {♦} | . ↑ 800 . 1145 . 1040p .
+645 . 1115p . 655p . 710p b400p | ar Boston, Grey. Term. {(104) ♦} lv | . 715 745 . 1130 . 1030p .
+
+[note] Down column 3, rows Montreal to Burlington = Will operate June 26-Sept. 12 incl. Down column 6 the same = Will operate June 26-Sept. 12 incl; below = To Portland and Old Orchard Beach, Maine.
+[note] Up columns 4 and 5, rows Montreal to Burlington = Will operate June 25-Sept. 12 incl. Below up column 4 = From Portland and Old Orchard Beach, Maine.
+[note] Down column 2 = To New York City Via Glen Falls and Albany. Up column 8 = From New York City Via Albany and Glen Falls.
+[note] Down columns 4 and 8, rows Montreal to Burlington = From Burlington. Up columns 1 and 6 = To Burlington.
+[note] Down column 5 = Extra Fare Coach. All Seats Reserved For Montreal-Boston Passengers. The Bostonian Limited, First trip June 19th.
+[note] Up column 2 = Extra Fare Coach. All Seats Reserved For Boston-Montreal Passengers. La Canadienne Limited, First trip June 18th.
+[note] Braces beside the stations Burlington to Claremont and on: Interstate.

@@ -1,0 +1,191 @@
+format: 2
+page: bus_0083
+printed: 79
+kind: timetable
+company: Central Greyhound Lines
+text: (23)-Central Greyhound Lines, Inc. of New York
+
+[signs]
+X = Passengers wishing taxi for caverns will leave the coach at the Best Gas Station.
+★ = Interstate and Intrastate, Local passengers will be carried.
+(49) = Interstate Busses Corp.
+‡ (two dots, one above the other) = Interstate Busses Corp.
+(26) = New England Greyhound.
+♟ (bulb or drop sign) = New England Greyhound.
+◇ = Daily except Sundays and Holidays.
+* = Daily.
+□ = Operates Fridays, Saturdays, Sundays, Holidays and days preceding Holidays.
+† = Sundays and Holidays only.
+■ = Fridays, Saturdays and Sundays only.
+○ = Fridays and Saturdays only.
+(23) = Central Greyhound Lines, Inc. of New York.
+(21) = ? not explained
+(30) = ? not explained
+▲ = ? not explained
+# = ? not explained
+‖ = ? not explained
+f = ? not explained
+↶ = ? not explained (curved arrow; see the note)
+↷ = ? not explained (curved arrow; see the note)
+
+[table 90] Binghamton-Albany
+at: 0.13 0.09 0.50 0.86
+date: 1948-06-15
+clock: Eastern Standard Time
+cols: - - - - - - - | - - - - - - -
+days: □ ◇ Dly Dly Dly Dly ExS | Dly Dly Dly Dly ExS Dly □
+AM AM AM AM AM PM AM | ^ READ DOWN / READ UP | PM PM PM AM PM PM PM
+845 745 745 . 100 800p . | lv Buffalo, N.Y. {(23)} ar | 525p 625p 1015p 540 . 1230p 1230p
+1159p 1100 1100 700 355 1115p . | lv Rochester ar | 145p 320p 700p 1155p . 845 845
+410p 100p 100p 915 715 235 . | lv Syracuse ar | 1130 130p 410p 955p . 525 525
+625p 330p 330p 1130 930 450 . | ar Binghamton, N.Y. {(23)} lv | 915 1050 155p 740p . 310 310
+---
+. 800 800 . . 1115p . | lv New York, N.Y. {(21)} ar | 505p 710p 1040p 145 . 440 700
+. 645 645 . . 1100p . | lv Philadelphia, Pa. {(30)} ar | 430p 625p 1015p 342 . 712 712
+315p 110p 110p . . 350 . | lv Scranton, Pa. {(21)(30)} ar | 1159 205p 550p 915p . 1159p 225
+525p 330p 330p . . 610 . | ar Binghamton, N.Y. {(23)} lv | 940 1155 330p 655p . 940p 1205
+---
+400 400 400 1115p 800p 530p . | lv Washington, D.C. {(30)} ar | 945p 1050p 410 700 . 1130 230p
+520 520 520 1235 915p 655p . | lv Baltimore, Md. ar | 820p 935p 250 535 . 1005 105p
+800 800 800 315 1145p 945p . | lv Harrisburg, Pa. ar | 510p 640p 1210 300 . 655 1000
+1015 1015 1015 500 130 1145p . | lv Sunbury ar | 310p 505p 1010p 105 . 500 805
+315p 110p 110p 815 645 350 . | lv Scranton, Pa. {(21)(30)} ar | 1159 205p 550p 915p . 1159p 225
+525p 330p 330p 1035 855 610 . | ar Binghamton, N.Y. {(23)} lv | 940 1155 330p 655p . 940p 1205
+---
+□645p ◇415p 415p 1245p 1000 630 . | lv Binghamton {▲ ★ (23)} ar | 855 1040 155p 610p . 925p □1155p
+□f f f f f f . | Port Dickinson | f f f f . f □f
+□700p ◇430p 430p 100p 1015 645 . | Port Crane | 840 1025 140p 555p . 910p □1140p
+□f f f f f f . | Sanitario | 833 f f f . f □f
+□f f f f f f . | Belden | 826 f f f . f □f
+□723p ◇452p 452p 123p 1038 708 . | Harpursville {▲} | 818 1003 117p 533p . 848p □1117p
+□726p ◇455p 455p 126p 1041 711 . | Nineveh | 815 1000 114p 530p . 845p □1114p
+□736p ◇505p 505p 136p 1051 721 . | Afton {▲} | 805 950 104p 520p . 835p □1104p
+□747p ◇516p 516p 147p 1102 732 . | Bainbridge {▲} | 754 939 1253p 509p . 824p □1053p
+□758p ◇527p 527p 158p 1113 743 . | Sidney | 743 928 1242p 458p . 813p □1042p
+□807p ◇536p 536p 207p 1122 752 . | Unadilla {▲} | 734 919 1233p 449p . 804p □1033p
+□817p ◇546p 546p 217p 1132 802 . | Wellsbridge {▲} | 724 909 1223p 439p . 754p □1023p
+□825p ◇554p 554p 225p 1140 810 . | Otego {▲} | 716 901 1215p 431p . 746p □1015p
+□843p ◇610p #611p #243p #1158 #828 . | ar Oneonta {▲ #} lv | 700 844 1157 414p . 729p □957p
+□853p . 621p 253p 1208p 838 645 | lv Oneonta {▲ #} ar | . #834 #1147 #404p 404p #719p □947p
+□f . f f f f f | Emmons | . f f f f f □f
+□f . f f f f f | Collierville | . f f f f f □f
+□907p . 635p 307p 1222p 852 659 | Cooperstown Jct. | . 820 1133 351p 351p 705p □933p
+□916p . 644p 316p 1231p 901 708 | Maryland | . 811 1124 342p 342p 656p □924p
+□923p . 651p 323p 1238p 908 715 | Schenevus {▲} | . 804 1117 335p 335p 649p □917p
+□932p . 700p 332p 1247p 917 724 | Worcester {▲} | . 755 1108 326p 326p 640p □908p
+□941p . 709p 341p 1256p 926 733 | East Worcester {▲} | . 746 1059 317p 317p 631p □859p
+□f . f f f f f | W. Richmondville | . f f f f f □f
+□953p . 721p 353p 108p 938 745 | Richmondville | . 734 1047 305p 305p 619p □847p
+□f . f f f f f | Warnerville | . f f f f f □f
+□1003p . 731p 403p 118p 948 755 | Cobleskill {▲} | . 724 1037 255p 255p 609p □837p
+□1011p . 739p 411p 126p 956 803 | Howe Caverns {X} | . 716 1029 247p 247p 601p □829p
+□1017p . 745p 417p 132p 1002 809 | Old Central Bridge | . 710 1023 241p 241p 555p □823p
+↓ . 747p ↓ ↓ ↓ 811 | Central Bridge {▲} | . 708 ↑ ↑ ↑ 553p ↑
+□f . f f f f f | Sheldon's Corners | . f f f f f □f
+□1032p . 802p 432p 147p 1017 826 | Quaker Street | . 653 1008 226p 226p 538p □808p
+↓ . ↓ ↓ ↓ 1019 828 | Delanson | . ↑ ↑ 224p 224p ↑ ↑
+□1038p . 808p 438p 153p 1026 835 | Duanesburg {▲} | . 647 1002 217p 217p 532p □802p
+□f . f f f f f | Kelly's | . f f f f f □f
+□1100p . 830p 500p 215p 1048 857 | Schenectady {▲} | . 625 940 155p 155p 510p □740p
+□1140p . 910p 540p 255p 1130 . | ar Albany, N.Y. {▲ ★ (23)} lv | . 545 900 115p . 430p □700p
+---
+. . 1125p ‡835p ‡305p 100p . | lv Albany, N.Y. {(23)} ar | . 510 . ‡115p . 210p 610p
+. . 225 ‡1105p ‡610p 400p . | ar Springfield, Mass. lv | . 230 . ‡1020 . 1105 305p
+. . 535 . . 655p . | ar Boston, Mass. {(23)} lv | . 1159p . . . 800 1159
+---
+. . 1035p . 415p 1230p . | lv Albany, N.Y. {(23)} ar | . 523 . 105p . 250p 535p
+. . 335 . 1000p 540p . | ar New York, N.Y. {(21)} lv | . 1130p . 800 . 945 1220p
+---
+100 . 1130p . . 1250p . | lv Albany, N.Y. {(23)} ar | . 410 . 1159 . 405p .
+700 . 700 . . 655p . | ar Burlington, Vt. lv | . 1040p . 630 . ↑ .
+↓ . 504 . . 619p . | ar Plattsburg, N.Y. lv | . ↑ . . . 1051 .
+1050 . 800 . . 935p . | ar Montreal, Que. {(23)} lv | . 700p . . . 730 .
+
+[table 92] Montreal-Lake Placid-Saranac Lake
+at: 0.52 0.09 0.90 0.54
+date: 1948-06-15
+text: (23)-Via Central Greyhound Lines, Inc. of New York.
+♟ = Operates daily except Sunday and Monday.
+cols: - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM AM ♟AM | ^ READ DOWN / READ UP | PM AM AM PM PM PM PM
+. . 200p . . . 730 | lv Montreal, Que. {(23)} ar | . . . 220p . . 935p
+. . 402p . . . 932 | Rouses Point | . . . 1223p . . 738p
+. . 410p . . . 940 | Champlain | . . . 1215p . . 730p
+. . 423p . . . 953 | Chazy | . . . 1202p . . 717p
+. . 434p . . . 1004 | ar W. Chazy lv | . . . 1151 . . 706p
+---
+. . . . . . 132p | lv W. Chazy ar | . . . ♟922 . . 313p
+. . . . . . 315p | Malone | . . . ♟745 . . 136p
+. . . . . . 430p | Potsdam | . . . . . . 1220p
+. . . . . . 505p | Massena | . . . . . . 1115
+. . . . . . 655p | ar Watertown lv | . . . . . . 940
+---
+. . 434p . . . 1004 | lv W. Chazy ar | . . . 1151 . . 706p
+. . 440p . . . 1010 | Beekmantown | . . . 1145 . . 700p
+. ↶ ‖451p . . ↶ ‖1021 | ar Plattsburg lv | . . ↷ 1134 . ↷ 649p
+. 630p 521p 430p 115p 1100 1051 | lv Plattsburg ar | . 743 1005 ‖1104 330p 550p ‖619p
+. 636p ↓ ↓ 121p ↓ 1056 | Cliff Haven | . ↑ 959 ↑ 324p ↑ 613p
+. 638p ↓ ↓ 124p ↓ 1058 | Bluff Point | . ↑ 957 ↑ 321p ↑ 611p
+. 643p ↓ ↓ 129p ↓ 1101 | Valcour | . ↑ 952 ↑ 316p ↑ 607p
+. 657p ↓ ↓ 145p ↓ 1113 | Ausable Chasm | . ↑ 938 ↑ 300p ↑ 555p
+. ↓ 529p 438p . 1109 ↓ | So. Plattsburg | . 735 ↑ 1055 . 541p ↑
+. ↓ 538p 447p . 1119 ↓ | Peru | . 726 ↑ 1046 . 531p ↑
+. 701p 549p 458p . 1131 1116 | ar Keeseville lv | . 715 934 1036 . 519p 551p
+---
+945 630 . . . 1130p . | lv New York (Cap. Ter.) ar | 710p . 1000p . . 435 .
+↓ 725 . . . 1225 . | Newark, N.J. | ↑ . 913p . . 353 .
+1031 ↓ . . . ↓ . | Hackensack, N.J. | 624p . 839p . . ↑ .
+110p 1100 . . . 343 . | Kingston, N.Y. | 340p . 555p . . 1240 .
+300p 1250p . . . 530 . | Albany | 135p . 405p . . 1055p .
+340p 130p . . . 610 . | Schenectady | 1245p . 325p . . 1015p .
+455p 305p . . . 750 . | Glens Falls | 1130 . 150p . . 835p .
+↓ 551p . . . 1036 . | ar Keeseville lv | ↑ . 1116 . . 549p .
+---
+↓ 701p . . . 1131 . | lv Keeseville ar | ↑ . 934 . . 519p .
+↓ 715p . . . 1145 . | Clintonville | ↑ . 920 . . 505p .
+↓ 726p . . . 1156 . | Au Sable Fks. | ↑ . 909 . . 454p .
+747p ↓ . . . ↓ . | Keene | 838 . ↑ . . ↑ .
+758p ↓ . . . ↓ . | Upper Jay | 827 . ↑ . . ↑ .
+805p 738p . . . 1208p . | Jay | 820 . 857 . . 442p .
+814p 748p . . . 1218p . | Wilmington | 811 . 847 . . 432p .
+838p 813p . . . 1243p . | Lake Placid | 747 . 822 . . 407p .
+848p 826p . . . 1256p . | Raybrook | 737 . 809 . . 354p .
+855p 835p . . . 105p . | ar Saranac Lake {(23)} lv | 730 . 800 . . 345p .
+[note] Table 92. Down column 5, rows Montreal to Beekmantown = From Burlington July 1st to Sept. 6. Up column 5 the same rows = To Burlington 2 July 1st to Sept. 6 (the figure 2 is so printed).
+[note] Table 92. Curved arrows at the Ar Plattsburg row: down column 3 goes on in column 2, down column 7 in column 6; up column 2 goes on in column 3 and up column 5 in column 6, as drawn.
+[note] Table 92. Braces beside the stations: Interstate and Intrastate (Montreal to Keeseville), Interstate (Keeseville to Saranac Lake).
+[note] Table 92. The sign ♟ is printed with the time in up column 4 at W. Chazy and Malone and at the head of down column 7; small unclear marks stand after Dly over down columns 2, 6 and 7.
+
+[table 94] Syracuse-Bouckville-Hamilton-Norwich
+at: 0.52 0.59 0.90 0.91
+date: 1948-06-15
+text: (23)-Via Central Greyhound Lines, Inc. of New York
+cols: - - - - - - - | - - - - - - -
+days: Dly SH Dly ◇ Dly ■ Dly | Dly ◇ Dly FS SH Dly Dly
+PM AM AM AM AM AM AM | ^ READ DOWN / READ UP | PM PM PM PM AM AM AM
+500p *1159 1100 *845 745 . 100 | lv Buffalo, N.Y. {(23)} ar | 1230p *330p 710p *1025p *215 215 540
+815p *315p 215p *1159 1100 *530 355 | lv Rochester ar | 900 *1215p 355p *710p *955p 1115p 235
+1125p *625p 530p *310p 215p *840 700 | ar Syracuse {(23)} lv | 550 *900 1240p *400p *645p 805p 1130p
+---
+715p *415p 220p *1245p 955 *615 . | lv Watertown, N.Y. {(23)} ar | 925 1205p 400p *625p *1010p 1010p .
+925p *615p 430p *255p 1155 *840 . | ar Syracuse, N.Y. {(23)} lv | 715 945 150p *415p *800p 800p .
+---
+1145p †700p 600p ◇415p 235p ■1000 730 | lv Syracuse, N.Y. {★ (23)} ar | 525 ◇735 1215p ○350p †605p 750p 1120p
+1208 †723p 623p ◇438p 258p ■1023 753 | lv Fayetteville lv | 502 ◇712 1152 ○327p †542p 727p 1057p
+1213 †728p 628p ◇443p 303p ■1028 758 | lv Manlius lv | 457 ◇707 1147 ○322p †537p 722p 1052p
+f †f f ◇f f f f | lv Oran lv | f ◇f f ○f †f f f
+1230 †745p 645p ◇500p 320p ■1045 815 | lv Cazenovia lv | 440 ◇650 1130 ○305p †520p 705p 1035p
+1237 †752p 652p ◇507p 327p ■1052 822 | lv Nelson lv | 433 ◇643 1123 ○258p †513p 658p 1028p
+1249 †804p 704p ◇519p 339p ■1104 834 | lv Morrisville lv | 421 ◇631 1111 ○246p †501p 646p 1016p
+f f f ◇f f ■f f | lv Morrisville Station lv | f ◇f f ○f †f f f
+f †f f ◇f f ■f f | lv Pine Woods lv | f ◇f f ○f †f f f
+1257 †812p 712p ◇527p 347p ■1112 842 | lv Bouckville lv | 413 ◇623 1103 ○238p †453p 638p 1008p
+. †823p 724p ◇538p . ■1123 854 | lv Hamilton lv | . ◇612 1051 ○227p †442p 626p .
+. †835p . ◇550p . ■1135 . | lv Earlville lv | . ◇600 . ○215p †430p . .
+. †844p . ◇559p . ■1144 . | lv Sherburne lv | . ◇551 . ○206p †421p . .
+. †f . ◇f . ■f . | lv North Norwich lv | . ◇f . ○f †f . .
+. †905p . ◇610p . ■1205p . | ar Norwich, N.Y. {★ (23)} lv | . ◇530 . ○145p †400p . .
+[note] Table 94 heads two columns SH and one FS; the page does not explain these letters (the figures in them carry † and ○).
+[note] MISPRINT? Table 90, first column: Rochester is printed 11 59 in bold (PM), between Buffalo 8 45 AM and Syracuse 4 10 PM; 11 59 AM is surely meant.
+[note] Table 90, Albany-Montreal: Burlington is printed before Plattsburg with a later time (700 and 504 down in column 3, 655 and 619 PM in column 6); so printed.
