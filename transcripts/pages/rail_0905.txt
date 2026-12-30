@@ -1,0 +1,142 @@
+format: 2
+page: rail_0905
+printed: 895
+kind: timetable, equipment
+company: Southern Pacific Railroad Company of Mexico
+text: Southern Pacific Lines. Mexican Lines. The West Coast Route. Total Mileage, 1,348.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+c = daily, but on Sundays passengers use Auto Stages under optional honoring arrangement
+d = Friday only
+f = flag stop.
+♯ = Wednesday only.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Printed sideways beside the lower rows of the first table: {rail-auto} Rail-Auto Service available at this point.
+[skipped] addresses of general offices; list of officers
+
+[table SPM] San Francisco, Nogales, Mazatlan
+at: 0.10 0.53 0.54 0.93
+date: 1948-03
+clock: California Daylight Saving (San Francisco to Los Angeles); Mountain Standard from Yuma
+cols: 70-6 | 5-69
+= (Cal. "Daylight Saving" time.)
+*700p{PM} | 0 lv San Francisco ar {rail-auto} {elev 8} | 845{AM}
+800{AM} | 470 arr Los Angeles lve {rail-auto} {elev 293} | 755p{PM}
+*920p{PM} | 0 lve Los Angeles arr {elev 293} | 800{AM}
+= (Mount. Stand. time.)
+*400{AM} | 251 lve Yuma arr {elev 142} | *1140p{PM}
+c1105{AM} | 502 lve Tucson arr {elev 2386} | c450p{PM}
+c110p{PM} | 568 arr Nogales lve {elev 3869} | c245p{PM}
+---
+= (Mount. Stand. time.)
+[No.10] | ^ LEAVE] [ARRIVE | [No.9]
+*200p{PM} | 0 Nogales {+ ♁} {km 0} {elev 3869} | 1140{AM}
+343p{»} | 43 Imuris {♁} {km 68} {elev 2708} | 948{»}
+420p{»} | 55 Magdalena {+ ♁} {km 87} {elev 2460} | 912{»}
+449p{»} | 66 Santa Ana {+ ♁} {km 106} {elev 2252} | 846{»}
+551p{»} | 93 Benjamin Hill {km 150} {elev 2349} | 737{»}
+725p{»} | 130 Carbo {♁} {km 209} {elev 1520} | 605{»}
+f809p{»} | 151 Pesqueira {♁} {km 243} {elev 1075} | f518{»}
+924p{»} | 176 Hermosillo {+ ♁} {km 282} {elev 693} | 417{»}
+1152p{PM} | 236 Ortiz {♁} {km 379} {elev 347} | 142{»}
+1250{AM} | 260 arr Empalme lve {+ ♁} {km 418} {elev 5} | 1240{AM}
+---
+*130{AM} | 260 lve Empalme arr {km 418} {elev 5} | 1150p{PM}
+150{AM} | 266 arr Guaymas lve {+} {km 427} {elev 2} | *1130p{PM}
+*1130p{PM} | 0 lve Guaymas arr {♁} {km 0} {elev 2} | 150{AM}
+1150p{PM} | 5 arr Empalme lve {km 9} {elev 5} | *130{AM}
+---
+*120{AM} | 260 lve Empalme arr {km 418} {elev 5} | 1210{AM}
+350{»} | 324 Corral {♁} {km 520} {elev 122} | 953p{PM}
+407{»} | 329 Esperanza {+ ♁} {km 529} {elev 116} | 934p{»}
+430{»} | 335 Ciudad Obregon {+ ♁} {km 539} {elev 130} | 918p{»}
+615{»} | 377 Navojoa {+ ♁} {km 606} {elev 125} | 735p{»}
+930{»} | 461 arr San Blas lve {+ ♁} {km 741} {elev 115} | 405p{»}
+1015{»} | 461 lve San Blas arr {km 741} {elev 115} | 340p{»}
+1124{AM} | 491 Naranjo {♁} {km 790} {elev 152} | 246p{»}
+1253p{PM} | 526 Guamuchil {+ ♁} {km 846} {elev 139} | 1253p{PM}
+f217p{»} | 566 Retes {♁} {km 910} {elev 114} | f1132{AM}
+350p{»} | 597 Culiacan {+ ♁} {km 960} {elev 119} | 1025{»}
+505p{»} | 629 Quila {+ ♁} {km 1011} {elev 172} | 856{»}
+639p{»} | 672 La Cruz {♁} {km 1080} {elev 63} | 718{»}
+721p{»} | 688 Dimas {+ ♁} {km 1107} {elev 40} | 636{»}
+910p{PM} | 734 arr Mazatlan lve {+ ♁} {km 1181} {elev 4} | *455{AM}
+
+[table SPM-2] Mazatlan, Guadalajara, Mexico City
+at: 0.53 0.53 0.96 0.77
+date: 1946-11-24
+clock: Mountain Standard; Central Standard at Guadalajara
+cols: 10 | 9
+= (Mount. Stand. time.)
+*1000p{PM} | 734 LV. Mazatlan AR. {+ ♁} {km 1181} {elev 4} | 410{AM}
+1035p{»} | 748 Presidio lve {♁} {km 1203} {elev 26} | 332{»}
+1139p{PM} | 775 Rosario {♁} {km 1246} {elev 55} | 227{»}
+1215{AM} | 788 Escuinapa {♁} {km 1268} {elev 46} | 153{»}
+149{»} | 828 Acaponeta {+ ♁} {km 1332} {elev 81} | 1222{AM}
+315{»} | 870 arr Ruiz lve {♁} {km 1399} {elev 77} | 1040p{PM}
+335{»} | 870 lve Ruiz arr {km 1399} {elev 77} | 1010p{»}
+700{»} | 931 arr Tepic lve {+ ♁} {km 1498} {elev 3001} | 725p{»}
+720{»} | 931 lve Tepic arr {km 1498} {elev 3001} | 700p{»}
+809{»} | 952 Compostela {km 1532} | 559p{»}
+942{»} | 983 lve Tetitlan {♁} {km 1581} {elev 2466} | 430p{»}
+1013{»} | 997 Ahuacatlan {♁} {km 1603} {elev 3484} | 347p{»}
+1031{»} | 1003 Ixtlan {+ ♁} {km 1614} {elev 3394} | 331p{»}
+f1113{AM} | 1017 Barrancas {♁} {km 1636} {elev 4265} | f254p{»}
+f1204p{PM} | 1035 La Quemada {♁} {km 1665} {elev 4250} | f210p{»}
+1217p{»} | 1041 Magdalena {+ ♁} {km 1674} {elev 4461} | 158p{»}
+105p{»} | 1057 Tequila {♁} {km 1700} {elev 3997} | 105p{»}
+205p{PM} | 1079 Empalme de Orendain {♁} {km 1736} {elev 4730} | 1210p{PM}
+= (Central Stand. time.)
+500p{PM} | 1103 Guadalajara {+ ♁} {km 1774} {elev 5036} | *1140{AM}
+. | ^ ARRIVE] [LEAVE | .
+== (Nat'l Rys. of Mexico.)
+[No.6] | ^ | [No.5]
+*625p{PM} | 0 lve Guadalajara arr {♁} {km 0} {elev 5036} | *830{AM}
+825{AM} | 381 Mexico City {km 612} {elev 7349} | *700p{PM}
+. | ^ ARRIVE] [LEAVE | .
+
+[table Cananea] Nogales, Cananea, Naco
+at: 0.53 0.77 0.96 0.86
+date: 1946-12
+clock: Mountain
+cols: Pas. | Pas.@2
+AM | ^ LEAVE] [ARRIVE | PM
+a740 | 0 Nogales (M.T.) {+ ♁} {km 0} {elev 3869} | 500p
+1250p | 78 Del Rio {km 125} {elev 4681} | 1145
+115p | 87 arr Cananea lve {+ ♁} {km 140} {elev 5270} | b1115
+---
+a225p | 0 lve Cananea arr {km 0} {elev 5270} | 950
+300p | 9 Del Rio {km 14} {elev 4681} | 920
+445p | 39 Naco {♁} {km 62} {elev 4607} | b740
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table Corral] Corral, La Dura
+at: 0.53 0.86 0.96 0.90
+date: 1946-12
+clock: Mountain
+cols: Mixed. | Mixed.@2
+kind Mixed.,Mixed.@2 = mixed
+♯1000{AM} | 0 lve Corral (M.T.) arr {♁} {km 0} {elev 122} | 530p{PM}
+530p{PM} | 78 arr La Dura lve {km 126} {elev 599} | d1000{AM}
+
+[table Eldorado] Quila, Eldorado
+at: 0.53 0.90 0.96 0.93
+date: 1946-11-24
+clock: Mountain
+cols: Pas. | Pas.@2
+†530p{PM} | 0 lve Quila (M.T.) arr {+ ♁} {km 0} {elev 172} | 430p{PM}
+630p{PM} | 14 arr Eldorado lve {km 23} {elev 23} | †330p{PM}
+
+[equipment] Equipment
+Train 10 [Car 62] | 12-1-1 | Nogales to Mexico City.
+Train 10 [Car 14] | 6 Section, Cafe | Nogales to Mexico City.
+Train 9 [Car 82] | 12-1-1 | Mexico City to Nogales.
+Train 9 [Car 13] | 6 Section, Cafe | Mexico City to Nogales.

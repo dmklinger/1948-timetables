@@ -1,0 +1,201 @@
+format: 2
+page: rail_0904
+printed: 894
+kind: timetable
+company: Southern Pacific
+text: Oregon Lines
+
+[signs]
+* = Daily.
+† = Daily except Sunday.
+§ = Sunday only.
+f = Flag stop.
+k = Saturday only.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[note] STANDARD - Pacific time.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 162] Corvallis-Toledo-Newport - Bus
+at: 0.10 0.17 0.52 0.55
+date: 1947-12
+clock: Pacific
+text: Rail tickets honored (except to and from Newport).
+cols: Bus Bus@2 | Bus@3 Bus@4
+kind Bus,Bus@2,Bus@3,Bus@4 = Bus
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+*545p *1015 | 0 Corvallis (S.P.Sta.) {+} | 920 525p
+555p 1025 | 6 Philomath | 905 510p
+. . | 11 Wrens | . .
+. . | 16 Blodgett | . .
+. . | 21 Summit | . .
+. . | 26 Nashville | . .
+649p 1119 | 33 Eddyville | 815 421p
+. . | 38 Chitwood | . .
+. . | 44 Elk City | . .
+730p 1200 | 50 Toledo | 735 340p
+745p 1215p | 58 Newport | *720 *325p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 163] Albany-Lebanon-Sweet Home - Bus
+at: 0.10 0.36 0.52 0.46
+date: 1947-11
+clock: Pacific
+text: (Rail tickets honored except to and from Sweet Home.)
+cols: - - - - | - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+PM PM PM AM | ^ LEAVE] [ARRIVE | AM AM PM PM
+*710p *340p *1240p *900 | Albany {+} | 800 1005 305p 615p
+740p 410p 110p 930 | Lebanon | 730 935 240p 545p
+815p 445p 142p 1005 | Sweet Home | *700 *900 *210p *510p
+PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM PM
+
+[table 164] Albany-Lebanon-Salem
+at: 0.10 0.46 0.52 0.62
+date: 1947-10-19
+clock: Pacific
+cols: - - | - -
+. . | 0 Albany | . .
+. . | 3 Froman | . .
+. . | 5 Fry | . .
+. . | 7 Goltra | . .
+. . | 9 Tallman | . .
+. . | 13 Lebanon | . .
+. . | 17 Brewster | . .
+. . | 19 Griggs | . .
+. . | 30 Shelburn | . .
+. . | 32 West Stayton | . .
+. . | 40 Shaw | . .
+. . | 51 Salem | . .
+
+[table 165] Corvallis-Monroe
+at: 0.10 0.64 0.52 0.70
+date: 1947-10-19
+clock: Pacific
+cols: - - | - -
+. . | 0 Corvallis | . .
+. . | 18 Monroe | . .
+
+[table 166] Albany-Mill City
+at: 0.10 0.70 0.38 0.82
+date: 1947-10-19
+clock: Pacific
+cols: - - | - -
+. . | 0 Albany | . .
+. . | 9 Tallman | . .
+. . | 13 Lebanon | . .
+. . | 30 Shelburn | . .
+. . | 36 Kingston | . .
+. . | 44 Lyons | . .
+. . | 48 Fox Valley | . .
+. . | 52 Mill City | . .
+
+[table 174] Willamina-Broadmead-Whiteson
+at: 0.10 0.82 0.38 0.94
+date: 1947-10-19
+clock: Pacific
+cols: - - | - -
+. . | 0 Willamina | . .
+. . | 5 Sheridan | . .
+. . | 9 Ballston | . .
+. . | 12 Broadmead | . .
+. . | 12 Winch | . .
+. . | 19 Whiteson | . .
+
+[table 167] Salem-Mill City-Detroit - Bus
+at: 0.38 0.71 0.67 0.84
+date: 1947-09
+clock: Pacific
+text: Bus. - (Rail tickets honored.)
+cols: Bus Bus@2 Bus@3 | Bus@4 Bus@5 Bus@6
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6 = Bus
+PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM
+*500p *120p *1000 | Salem {+} | 900 1210p 450p
+540p 148p 1035 | Aumsville | 820 1144 414p
+605p 202p 1055 | Stayton | 800 1130 400p
+650p 242p 1140 | Mill City | *710 1049 320p
+PM 340p 1240p | Detroit | AM *940 *225p
+. PM PM | ^ ARRIVE] [LEAVE | . AM PM
+
+[table 169] Bellfountain-Alpine
+at: 0.53 0.17 0.96 0.29
+date: 1941-05-11
+clock: Pacific
+cols: - - - - | - - - - -
+. . . . | 0 Alpine Junction | . . . . .
+. . . . | 2 Bailey Junction | . . . . .
+---
+. . . . | 2 Bailey Junction | . . . . .
+. . . . | 6 Dawson | . . . . .
+---
+. . . . | 2 Bailey Junction | . . . . .
+. . . . | 3 Alpine | . . . . .
+
+[table 170] Salem-Monmouth - Bus
+at: 0.53 0.30 0.96 0.39
+date: 1947-12
+clock: Pacific
+cols: - - - | - - -
+kind #1,#2,#3,#4,#5,#6 = Bus
+PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM
+*825p *420p *835 | 0 Salem {+} | 810 315p 650p
+850p 445p 920 | 10 Rickreall | 747 250p 627p
+900p 455p 930 | 15 Monmouth | *735 *235p *615p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[table 171] Salem-Dallas-Falls City - Bus (to Falls City)
+at: 0.53 0.40 0.96 0.52
+date: 1947-12
+clock: Pacific
+text: (Rail tickets honored.)
+reads: down
+cols: | 509 501 503 511 513 515 517
+kind 509,501,503,511,513,515,517 = Bus
+| ^ [LEAVE | AM AM PM PM PM PM PM
+| 0 Salem {+} | *720 *1000 *100p *420p *600p *825p *1100p
+| 8 Rickreall | 747 1025 125p 443p 627p 850p 1125p
+| 13 Dallas {+} arr | 757 1035 135p 455p 637p 900p 1135p
+| 13 Dallas lve | AM 1040 140p 500p PM 905p 1140p
+| 23 Falls City ar | . 1100 200p 525p . 925p 1201
+| ^ [ARRIVE | . AM PM PM . PM AM
+
+[table 171] Salem-Dallas-Falls City - Bus (to Salem)
+at: 0.53 0.52 0.96 0.62
+date: 1947-12
+clock: Pacific
+text: (Rail tickets honored.)
+reads: down
+cols: | 502 510 504 506 512 514 518
+kind 502,510,504,506,512,514,518 = Bus
+| ^ [LEAVE | AM . AM PM PM . PM
+| Falls City | *705 . *1115 *210p *545p . *940p
+| Dallas arr | 730 AM 1135 230p 610p PM 1000p
+| Dallas lve | 735 *908 1140 235p 615p *640p 1005p
+| Rickreall | 747 920 1152 250p 627p 655p 1015p
+| Salem | 810 945 1215p 315p 650p 720p 1040p
+| ^ [ARRIVE | AM AM PM PM PM PM PM
+
+[table 172] Dallas-Black Rock
+at: 0.53 0.62 0.96 0.72
+date: 1947-10-19
+clock: Pacific
+cols: - - | - -
+. . | 0 Dallas | . .
+. . | 5 Gilliams | . .
+. . | 5 Ferns | . .
+. . | 7 Buman | . .
+. . | 10 Falls City | . .
+. . | 13 Black Rock | . .
+
+[table 173] Salem-Dallas
+at: 0.67 0.73 0.96 0.85
+date: 1947-10-19
+clock: Pacific
+cols: - - | - -
+. . | 0 Salem | . .
+. . | 2 West Salem | . .
+. . | 4 Winona | . .
+. . | 6 Eola | . .
+. . | 11 Gerlinger | . .
+. . | 16 Dallas | . .

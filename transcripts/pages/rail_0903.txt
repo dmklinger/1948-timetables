@@ -1,0 +1,274 @@
+format: 2
+page: rail_0903
+printed: 893
+kind: timetable
+company: Southern Pacific
+text: Oregon Lines
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday
+¶ = Daily, except Monday.
+§ = Sunday only.
+f = Flag stop.
+k = Saturday only.
+♯ = Time shown is for bus depot, 987 Pearl Street; taxi fare 25c
+▲ = Will not run holidays.
+‖ = Meals
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[note] STANDARD - Pacific time.
+
+[table 150] Portland-Eugene-Coos Bay
+at: 0.11 0.17 0.39 0.57
+date: 1947-10-19
+clock: Pacific
+cols: 329-334 | 333-330
+note 329-334,333-330 = Standard Sleeper - (Sections Drawing-room) - Portland and Coos Bay (Nos. 329-334 and 333-330). (printed sideways beside the columns)
+PM | ^ LEAVE] ARRIVE | AM
+*700p | 0 Portland (Union Sta.) {+} | 725
+1127p | 124 arr Eugene lve {+ ♁} | 300
+*100 | 0 lve Eugene arr | 1230
+120 | 13 Veneta | 1157p
+f- | 15 Long Tom | f-
+130 | 18 Noti | 1146p
+f- | 21 Vaughn | f-
+f145 | 24 Flagg | f-
+155 | 29 Walton | 1122p
+f- | 29 Shannon | f-
+f- | 32 Globe | f-
+f- | 35 Austa | f-
+f- | 37 Linslaw | f-
+f217 | 38 Richardson | f1102p
+f240 | 47 Nekoma | f1044p
+250 | 50 Swisshome | 1036p
+f- | 51 Siuslaw | f1032p
+f258 | 53 Rainrock | f1028p
+310 | 58 Mapleton {♁} | 1019p
+f- | 63 Beck | f-
+f332 | 68 Wendson | f956p
+347 | 69 Cushman (Florence) {♁} | 952p
+f400 | 71 Siboco | f944p
+f- | 74 Canary | f-
+420 | 78 Siltcoos (Westlake) | 925p
+f- | 80 Ada | f-
+f435 | 81 Booth | f917p
+f447 | 86 Kroll | f905p
+f455 | 88 Brenham | f900p
+505 | 92 Gardiner | 852p
+520 | 93 Reedsport {♁} | 845p
+f- | 96 School | f-
+f530 | 98 Tharp | f831p
+f- | 101 Willard | f-
+f- | 104 North Lake | f-
+555 | 105 Lakeside {♁} | 821p
+610 | 112 Hauser | 807p
+f- | 115 Rogers | f-
+f620 | 116 Cordes | f800p
+635 | 118 North Bend {+ ♁} | 750p
+700 | 122 Coos Bay {+ ♁} | *730p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 153] Portland-Timber-Tillamook
+at: 0.39 0.17 0.68 0.62
+date: 1947-10-19
+clock: Pacific
+cols: 687 | 688
+kind 687,688 = Mix.
+. | ^ LEAVE] [ARRIVE | .
+. | 0 Portland (Union Sta.) {♁} | .
+. | 7 Milwaukie | .
+. | 9 Oswego {+} | .
+. | 12 Bryant | .
+. | 13 Cook | .
+. | 16 Tigard | .
+. | 18 Fanno | .
+. | 21 Beaverton | .
+. | 25 Reedville | .
+. | 30 arr Hillsboro lve {+ ♁} | .
+. | 0 lve Hillsboro arr | .
+. | 5 Schefflin | .
+. | 8 Roy | .
+. | 10 Banks | .
+. | 16 Buxton {♁} | .
+. | 19 Scofield {♁} | .
+[Mix.] | 23 Strassel | [Mix.]
+AM | 27 Hulbert | PM
+†800 | 28 lve Timber arr {♁} | 230p
+- | 29 West Timber | -
+820 | 31 Wedeburg | 215p
+900 | 35 Cochran {♁} | 200p
+930 | 40 Mayo | 1255p
+940 | 42 Belding | 1245p
+1000 | 46 Enright {♁} | 1230p
+1010 | 48 Belfort | 1215p
+1025 | 50 Salmonberry | 1205p
+1050 | 53 Wakefield | 1150
+- | 58 Badger | -
+1130 | 60 Batterson | 1130
+1155 | 66 Mohler (Nehalem) | 1100
+1205p | 68 arr Wheeler lve {♁} | 1045
+1220p | 72 Jetty | 1030
+- | 75 Rockaway {♁} | -
+- | 76 Saltair | -
+1250p | 78 Barview | 1005
+105p | 80 Garibaldi {♁} | 955
+115p | 81 Miami | 945
+- | 84 Bay City {♁} | -
+- | 86 Idaville | -
+200p | 90 Tillamook {♁} | †900
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 156] Portland, Woodburn, Mt. Angel, Silverton
+at: 0.68 0.16 0.97 0.45
+date: 1947-08
+clock: Pacific
+text: (Rail tickets honored.)
+reads: down
+cols: | - - - - -
+kind #1,#2,#3,#4,#5 rows Woodburn City to Woodburn City = Bus
+| ^ LEAVE | . . . . .
+| Portland {+} | . . . . .
+| Woodburn {+} arr | . . . . .
+---
+| ^ Bus LEAVE | . . . . PM
+| Woodburn City | AM PM PM PM *650p
+| Woodburn Highway | *1010 *135p *425p *608p 710p
+| Mt Angel | 1022 147p 437p 620p 722p
+| Silverton | 1035 200p 450p 633p 735p
+| ^ ARRIVE | AM PM PM PM PM
+---
+| ^ Bus [LEAVE | AM PM PM PM PM
+| Silverton | *835 *105p *355p *615p *735p
+| Mt Angel | 848 118p 408p 628p 748p
+| Woodburn Highway | 900 130p 420p 640p 800p
+| Woodburn City | AM PM PM 645p PM
+| ^ [ARRIVE | . . . PM .
+---
+| Woodburn lve | . . . 830p .
+| Portland | . . . 950p .
+| ^ [ARRIVE | . . . PM .
+
+[table 157] Portland-McMinnville-Whiteson-Independence-Corvallis
+at: 0.68 0.46 0.97 0.62
+date: 1947-10-19
+clock: Pacific
+cols: - - | - -
+= (Union Station.)
+. . | 0 Portland | . .
+. . | 1 East Morrison St. | . .
+. . | 7 Milwaukie | . .
+. . | 9 Oswego | . .
+. . | 13 Cook | . .
+. . | 21 Beaverton | . .
+. . | 25 Reedville | . .
+. . | 30 Hillsboro | . .
+. . | 34 Cornelius | . .
+. . | 38 Forest Grove | . .
+. . | 41 Patton | . .
+. . | 52 Carlton | . .
+. . | 57 St. Joseph | . .
+. . | 60 McMinnville | . .
+. . | 64 Whiteson | . .
+. . | 66 Amity | . .
+. . | 72 McCoy | . .
+. . | 80 Derry | . .
+. . | 81 Gerlinger | . .
+. . | 85 Independence | . .
+. . | 93 Suver | . .
+. . | 96 Wellsdale | . .
+. . | 106 Corvallis | . .
+
+[table 151] Portland, Roseburg, Coos Bay
+at: 0.11 0.58 0.39 0.79
+date: 1947-12
+clock: Pacific
+text: (Rail tickets honored except to and from Bandon.)
+cols: Bus Bus@2 | 20 Bus@3
+kind Bus,Bus@2,Bus@3 = Bus
+kind 20 rows Eugene to Bandon = Bus
+AM AM | ^ LEAVE] [ARRIVE | PM PM
+*700 *700 | 0 Portland {+ ♁} | 950p 710p
+1048 1048 | 124 arr Eugene lve {+ ♁} | *550p *305p
+---
+*AM AM | ^ Bus. | PM PM
+♯1105 *1105 | 124 lve Eugene arr | 254p 254p
+130p 130p | 196 arr Roseburg lve {+ ♁} | *1245p *1245p
+PM PM | ^ Bus | PM PM
+*200p *200p | 0 lve Roseburg arr | 1221p 1221p
+215p 215p | 8 Coos Junction | 1207p 1207p
+404p 404p | 61 Myrtle Point | 1030 1030
+425p 425p | 70 Coquille | 1005 1005
+500p 500p | 89 Coos Bay {+} | *930 *930
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+---
+PM PM | ^ Bus. | AM AM
+*438p *438p | 0 lve Coquille arr | 833 833
+511p 511p | 18 Bandon | *800 *800
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 155] Brownsville-Tallman-Lebanon
+at: 0.39 0.66 0.58 0.79
+clock: Pacific
+cols: - | -
+. | 0 Brownsville | .
+. | 6 Plainview | .
+. | 12 Tallman | .
+. | 16 Lebanon | .
+
+[table 158] Portland-Albany-Corvallis
+at: 0.58 0.62 0.97 0.79
+date: 1947-10
+clock: Pacific
+text: Train between Portland and Albany; Bus between Albany and Corvallis. Bus-Rail tickets honored Albany and Corvallis.
+reads: down
+cols: | - - -
+kind #1,#2,#3 rows Albany (S.P.Sta.) lve to Corvallis (S.P.Sta.) = Bus
+| ^ | . AM PM
+| Portland {+} lve | . *815 *500p
+| Albany {+} arr | AM 1050 701p
+| Albany (S.P.Sta.) lve | *920 1055 715p
+| Corvallis (S.P.Sta.) {+} | 945 1125 745p
+| ^ ARRIVE | AM AM PM
+---
+| ^ [LEAVE | AM AM PM
+| Corvallis (S.P.Sta.) | *820 *1015 *600p
+| Albany (S.P.Sta.) arr | 845 1040 625p
+| Albany lve | 931 AM 715p
+| Portland | 1145 . 950p
+| ^ [ARRIVE | AM . PM
+
+[table 152] Portland, Newberg and McMinnville - Bus (to McMinnville)
+at: 0.11 0.79 0.79 0.87
+date: 1947-12
+clock: Pacific
+text: Bus. (Rail tickets honored.)
+reads: down
+cols: | 417 5 9 409 13 15 17 19 407 21 23 515 27 31 35 401 37 39 41
+kind 417,5,9,409,13,15,17,19,407,21,23,515,27,31,35,401,37,39,41 = Bus
+note 13 = ▲
+| ^ [LEAVE | AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM Night
+| Portland {+ ♁} | *700 *715 *800 *900 †915 *945 *1245p *145p *200p *245p *345p *400p *445p *545p *650p *700p *745p *945p *1200p
+| Newberg {+} | 740 807 850 940 1009 1037 139p 239p 240p 339p 441p 440p 542p 642p 742p 740p 839p 1039p 1254
+| Lafayette | 753 823 906 957 1025 . 155p . 253p . . 453p . . 758p 753p . . .
+| Dayton | . . . . . 1051 . 253p . 353p 458p . 556p 656p . . 853p 1053p 108
+| McMinnville {+ ♁} | 805 833 915 1005 1035 1105 205p 307p 305p 405p 509p 505p 610p 710p 808p 805p 907p 1107p 122
+| ^ [ARRIVE | AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM AM
+
+[table 152] McMinnville, Newberg and Portland - Bus (to Portland)
+at: 0.11 0.87 0.79 0.96
+date: 1947-12
+clock: Pacific
+text: Bus. (Rail tickets honored.)
+reads: down
+cols: | 541 6 10 14 16 412 402 18 20 22 410 24 30 26 518 34 38 408 40 400 42
+kind 541,6,10,14,16,412,402,18,20,22,410,24,30,26,518,34,38,408,40,400,42 = Bus
+| ^ [LEAVE | AM AM ▲ AM AM AM AM AM Noon PM PM PM PM PM PM PM PM PM PM PM PM
+| McMinnville | *540 *645 †745 *830 *1000 †1105 *1100 *1110 *1200 *1235p *335p *220p *345p *400p *450p *520p *615p *540p *715p *910p *930p
+| Dayton | . . 800 . . . . 1124 . . . . . 417p . . 629p . 729p . 944p
+| Lafayette | 552 656 . 841 1010 1112 1112 . 1210p 1245p 347p 230p 355p . 502p 530p . 552p . 922p .
+| Newberg | 605 714 816 900 1028 1125 1125 1140 1228p 103p 400p 248p 413p 435p 515p 548p 645p 605p 745p 935p 1000p
+| Portland | 645 810 910 950 1120 1205p 1205p 1230p 120p 155p 440p 340p 505p 525p 555p 640p 737p 645p 837p 1015p 1052p
+| ^ ARRIVE | AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM

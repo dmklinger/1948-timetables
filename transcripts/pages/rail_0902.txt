@@ -1,0 +1,235 @@
+format: 2
+page: rail_0902
+printed: 892
+kind: timetable
+company: Southern Pacific
+text: California Lines
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+f = Flag stop
+n = No stop at Lathrop station.
+s = Stops Sunday only.
+◗ = Stops on signal to receive revenue passengers for Berkeley or beyond or leave from Fresno or beyond.
+● = Via Bus.
++ = Coupon stations
+♁ = Telegraph stations.
+
+[note] P. S. T. = Pacific Standard time.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[note] Holidays indicated are: New Year's Day, Washington's Birthday, Decoration Day, Fourth of July, Labor Day, Thanksgiving and Christmas.
+
+[table 139] San Francisco-Crockett-Napa-Santa Rosa
+at: 0.10 0.17 0.41 0.47
+date: 1947-10-19
+clock: Pacific, California Daylight Saving
+cols: 248 52 | - 51
+kind - rows Crockett to Santa Rosa = Bus
+PM AM | ^ LV.] (Market St. Ferry.) [AR. | . PM
+*530p *800 | 0 San Francisco {+ ♁} | . 830p
+557p 825 | 4 Oakland Pier {+ ♁} ar | . 758p
+604p 832 | 6 Oakland (16th St.) {+ ♁} | . 751p
+613p 840 | 9 Berkeley (University Ave.) {+ ♁} | . 739p
+- 849 | 15 Richmond {+ ♁} | . 728p
+640p 912 | 29 arr Crockett lve | . 707p
+[Bus] [Bus] | ^ LEAVE] [ARRIVE | [Bus] [Bus]
+*715p *924 | 29 Crockett | *850 *655p
+727p 941 | 35 arr Vallejo (401 York St.) lve {+} | 833 642p
+730p 943 | 35 lve Vallejo (401 York St.) arr | 831 640p
+f- f- | 41 Napa Junction Road | f- f-
+755p 1010 | 48 Imola (Napa State Hospital) | 757 605p
+800p 1019 | 49 arr Napa lve {+} | 750 555p
+805p 1040 | 49 lve Napa arr | 740 550p
+824p 1102 | 59 Vineburg | 716 526p
+835p 1112 | 62 Sonoma | 710 520p
+840p 1117 | 64 El Verano | 658 511p
+f- f- | 64 Verano | f- f-
+848p 1121 | 65 Boyes Springs | 654 507p
+851p 1126 | 66 Agua Caliente | 647 500p
+856p 1130 | 69 Eldridge (Sonoma State Home) | f640 453p
+858p 1140 | 70 Glen Ellen | 635 448p
+908p f1152 | 72 Kenwood | f625 438p
+f- f- | 77 Cal. Pythian Home (Kearns) | f- f-
+930p 1215p | 85 Santa Rosa {+} | *600 *415p
+PM PM | ^ AR.] (5th and B Sts.) [LV. | AM PM
+
+[table 140] San Francisco, Oakland, Niles, San Jose, Stockton, Lodi, Galt and Sacramento
+at: 0.41 0.16 0.97 0.47
+date: 1947-10-19
+clock: Pacific, California Daylight Saving
+text: NOTE - See Table 135 - San Francisco and Sacramento, via Benicia Junction.
+cols: 74 Bus 53 250 Bus@2 59 | 54 73 Bus@3 255 60 Bus@4
+kind Bus,Bus@2,Bus@3,Bus@4 = Bus
+note 74,250,73,255 rows San Leandro to Niles = Via Newark. See Table 104.
+PM . . AM . . | ^ (Market Street Ferry.) | . AM . PM . .
+*800p . . *700 . . | 0 lve San Francisco arr {+ ♁} | . 950 . 650p . .
+828p . . 725 . . | 4 Oakland Pier ar {+ ♁} | . 920 . 625p . .
+842p . . 739 . . | 7 Oakland (First St.) {+} | . 905 . 610p . .
+850p . . 747 . . | 10 Fruitvale {+} | . 852 . 559p . .
+- . . - . . | 15 San Leandro {+ ♁} | . - . - . .
+- . . - . . | 18 Lorenzo {♁} | . - . - . .
+- . . - . . | 20 Hayward {+ ♁} | . - . - . .
+- . . - . . | 27 Decoto {♁} | . - . - . .
+- . . - . . | 29 Niles {+ ♁} | . - . - . .
+---
+950p PM . 845 AM . | 47 arr San Jose lve {+ ♁} | . *747 AM *505p . PM
+---
+PM *630p . AM *615 . | lve San Jose arr | . AM 1020 PM . 845p
+. . . . . . | 36 Sunol | . . . . . .
+. 715p . . 700 . | 41 Pleasanton {+} | . . 935 . . 755p
+. 733p . . 720 . | 47 Livermore {+} | . . 920 . . 740p
+. . . . . . | 55 Altamont | . . . . . .
+. 804p PM . 751 . | 71 arr Tracy lve {+ ♁} | AM . *846 . . *706p
+. PM *500p . AM . | 71 lve Tracy arr | 1105 . AM . . PM
+. . - . . *AM | 74 Banta | - . . . PM .
+. . 550p . . n638 | 82 Lathrop {♁} | 1050 . . . n926p .
+. . - . . - | 87 French Camp | - . . . - .
+. . 610p . . 710 | 91 Stockton {+ ♁} | 1000 . . . 912p .
+. . 628p . . 731 | 103 Lodi {+ ♁} | 930 . . . 840p .
+. . - . . - | 106 Acampo {♁} | - . . . - .
+. . 643p . . - | 112 Galt {♁} | 917 . . . - .
+. . - . . - | 120 McConnell | - . . . - .
+. . - . . - | 123 Elk Grove {♁} | - . . . - .
+. . - . . - | 129 Florin {♁} | - . . . - .
+. . - . . - | 133 Brighton {♁} | - . . . - .
+. . 730p . . 830 | 139 Sacramento {+ ♁} | *835 . . . *745p .
+. . PM . . AM | ^ ARRIVE] [LEAVE | AM . . . PM .
+
+[table 142] San Francisco, Oakland, Port Costa, Martinez, Tracy, Sacramento
+at: 0.10 0.47 0.65 0.70
+date: 1947-10-19
+clock: Pacific, California Daylight Saving
+text: NOTE - See Table 135 - San Francisco and Sacramento, via Benicia Junction.
+cols: 58 56 52 | 57 55 51
+PM AM AM | ^ (Market Street Ferry.) | AM PM PM
+*630p *1000 *800 | 0 lv San Francisco ar {+ ♁} | 850 720p 830p
+700p 1030 825 | 4 Oakland Pier ar {+ ♁} | 815 645p 758p
+709p 1038 832 | 6 Oakland (16th St.) {+ ♁} | 807 635p 751p
+720p 1047 840 | 9 Berkeley (University Ave.) {+ ♁} | 752 620p 739p
+732p 1057 849 | 15 Richmond {+ ♁} | 738 606p 728p
+758p 1126 912 | 29 Crockett {♁} | 710 541p 707p
+814p 1146 925 | 35 Martinez {+ ♁} | 653 523p 655p
+- 1153 - | 38 Avon {♁} | - 510p -
+- 1158 - | 41 Port Chicago {+ ♁} | - 504p -
+833p 1206p 940 | 49 Pittsburg {+ ♁} | 628 442p 635p
+- 1224p - | 54 Antioch {+ ♁} | - 430p -
+f857p 1240p - | 62 Brentwood {♁} | ◗- 417p -
+- 1252p - | 67 Byron {♁} | - 406p -
+- - - | 69 Byron Hot Springs | - - -
+- - - | 76 Bethany {♁} | - - -
+927p 115p 1016 | 82 arr Tracy lve {+ ♁} | *548 345p 600p
+●930p 135p ●1030 | 82 lve Tracy arr | AM 315p ●550p
+. 151p . | 93 arr Lathrop lve {♁} | . *255p .
+. PM . | 93 lve Lathrop arr | . PM .
+●1010p . ●1110 | 102 Stockton {+ ♁} | . . ●500p
+PM . AM | 150 Sacramento {+ ♁} | . . *PM
+. . . | ^ ARRIVE] [LEAVE | . . .
+
+[table 146] Santa Barbara, Ventura and Los Angeles
+at: 0.65 0.47 0.97 0.60
+date: 1948-02
+clock: Pacific, California Daylight Saving
+cols: Bus Bus@2 Bus@3 | Bus@4 Bus@5 Bus@6
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6 = Bus
+PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM
+*815p *500p *615 | Santa Barbara {+} | 1012 1255p 948p
+859p 544p 649 | Ventura {+} | 926 1209p 904p
+926p 611p 711 | Oxnard {+} | *859 1142 842p
+PM 654p 758 | Santa Paula {+} | AM 1123 804p
+. 712p 816 | Fillmore {+} | . 1103 744p
+. 805p 906 | Saugus | . 1010 654p
+. 829p 928 | San Fernando {+} | . 946 632p
+. 930p 1030 | Los Angeles {+} | . *845 *540p
+. PM AM | ^ ARRIVE] [LEAVE | . AM PM
+
+[table 143] Eureka, Crescent City, Coos Bay, Portland
+at: 0.10 0.70 0.41 0.89
+date: 1947-09
+clock: Pacific; the upper part (P. S. T.)
+cols: Bus 333-330 | Bus
+kind Bus rows Eureka to Coos Bay = Bus
+AM . | ^ LEAVE] (P. S. T.) [ARRIVE | PM
+*1000 . | Eureka | 351p
+101p . | 0 Crescent City | 1250p
+311p . | 66 Gold Beach | 1043
+411p . | 99 Port Orford | 932
+505p . | 126 Bandon | 835
+541p . | 144 Coquille | 800
+616p . | 163 Coos Bay | *720
+PM . | ^ ARRIVE] [LEAVE | AM
+---
+. [333-330] | ^ | [329-334]
+---
+. PM | ^ LEAVE] [ARRIVE | AM
+. *730p | 0 Coos Bay {+} | 700
+. 1230 | 121 arr Eugene lve {+} | 100
+. 300 | 121 lve Eugene arr | 1127p
+. 725 | 245 Portland {+} | *700p
+. AM | ^ ARRIVE] [LEAVE | PM
+
+[table 145] Mojave, Owenyo, Laws and Keeler
+at: 0.42 0.71 0.64 0.87
+clock: Pacific
+cols: | -
+note #1 rows Mojave to Owenyo = Freight Service only.
+| 0 Mojave | .
+| 23 Cantil | .
+| 49 Searles | .
+| 68 Inyokern | .
+| 77 Brown | .
+| 89 Little Lake | .
+| 114 Olancha | .
+| 140 Lone Pine | .
+| 144 Owenyo | .
+---
+| 144 Owenyo | .
+| 197 Laws | .
+---
+| 144 Owenyo | .
+| 161 Keeler | .
+
+[table 147] Harrington and Orland
+at: 0.65 0.61 0.97 0.71
+clock: Pacific
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Harrington | .
+. | 4 College City | .
+. | 13 Grimes | .
+. | 25 Colusa | .
+. | 38 Princeton | .
+. | 43 Codora | .
+. | 62 Hamilton | .
+. | 74 Orland | .
+
+[table 148] Chico and Stirling City
+at: 0.10 0.89 0.41 0.97
+clock: Pacific
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Chico | .
+. | 14 Paradise | .
+. | 19 Magalia | .
+. | 26 Doon | .
+. | 31 Stirling City | .
+
+[table 149] Sunset Railway
+at: 0.65 0.71 0.97 0.85
+clock: Pacific
+cols: - | -
+. | ^ LEAVE] [ARRIVE | .
+. | 0 Bakersfield | .
+. | 9.7 lve Gosford arr | .
+. | 12.7 Bannister | .
+. | 19.2 Conner | .
+. | 23.9 Millux | .
+. | 26.5 Levee | .
+. | 37.1 Pentland | .
+. | 39.3 Kerto | .
+. | 44.4 Lowry | .
+. | 45.8 arr Taft lve | .

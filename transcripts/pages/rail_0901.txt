@@ -1,0 +1,137 @@
+format: 2
+page: rail_0901
+printed: 891
+kind: timetable
+company: Southern Pacific
+text: California Lines
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+‡ = daily, except Saturday.
+§ = Sunday only.
+b = Stops on flag to receive pay passengers; also to leave pay passengers from Suisun-Fairfield and beyond.
+f = Flag stop.
+h = Stops on flag Tuesday and Saturday.
+k = Saturday only.
+o = Daily, except Sunday and holidays.
+s = Stops Sunday.
+t = Stops on signal to discharge revenue passengers from Ogden or beyond.
+v = Stops on signal to take revenue passengers for Woodland or beyond.
+x = Stops on signal to discharge revenue passengers from Portland or beyond.
+z = Stops on signal to take revenue passengers for Sparks or beyond.
+♮ = Daily; time shown is for Pacific Greyhound Station.
+■ = Pacific Greyhound Station.
+□ = Runs Sunday and holidays.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Holidays indicated are: New Year's Day, Washington's Birthday, Decoration Day, Fourth of July, Labor Day, Thanksgiving and Christmas.
+
+[table 135] LOCAL SERVICE - San Francisco, Crockett, Vallejo, Martinez, Benicia, Dixon, Davis and Sacramento (to Sacramento)
+at: 0.10 0.17 0.95 0.49
+date: 1948-03
+clock: Pacific, California Daylight Saving
+text: For additional service between San Francisco and Sacramento, see Table 15. NOTE - See Tables 140 and 142 between San Francisco and Sacramento, via Niles or Martinez.
+reads: down
+cols: | Bus 224 52 56 Bus@2 246 244 15 14 Bus@3 248 58 24 20 26
+kind Bus,Bus@2,Bus@3 = Bus
+| ^ (Market Street Ferry.) | . AM AM AM . PM PM . PM . PM PM PM PM PM
+| 0 San Francisco {+ rail-auto} lve | . *720 *800 *1000 . o130p □200p . *500p . *530p *630p *800p *900p *900p
+| 4 Oakland Pier {+} arr | . 740 820 1020 . 150p 220p . 520p . 550p 650p 820p 920p 920p
+| 4 Oakland Pier lve | . 747 825 1030 . 200p 225p . 530p . 557p 700p 835p 945p 955p
+| 6 Oakland (16th Street) {rail-auto +} | . 753 832 1038 . 208p 233p . 539p . 604p 709p 844p 955p 1006p
+| 9 Berkeley (University Ave.) {+} | . 801 840 1047 . 218p 242p . 549p . 613p 720p 854p 1007p 1018p
+| 15 Richmond {+} | . - 849 1057 . 229p 252p . - . - 732p 906p 1021p 1032p
+| 17 San Pablo | . - - - . - - . - . - - - - f-
+| 19 Giant | . - - - . - - . - . - - - - f-
+| 23 Pinole | . - - f1109 . 241p f303p . - . - - - - f1044p
+| 24 Hercules | . - - - . - - . - . - - - - f-
+| 25 Rodeo | . - - - . 243p - . - . - - - - f-
+| 26 Oleum | . - - - . 244p - . - . - - - - f-
+| 27 Tormey | . - - - . - - . - . - - - - f-
+| 28 Selby | . - - f- . 245p - . - . - - - - f-
+| 29 Crockett arr | AM 829 912 1126 PM 254p 313p . 619p PM 640p 758p 930p 1047p 1058p
+---
+| 0 Crockett (Bus.) lve | *800 . 924 . *100p o305p □340p . . *645p 715p . *945p . .
+| 5 Vallejo (401 York St.) (Bus.) {+} arr | 820 . 941 . 113p 322p 357p . . ■658p ■727p . ■958p . .
+---
+| 29 Crockett lve | AM 829 912 1126 PM 254p 313p . 619p PM 640p 758p 930p 1047p 1058p
+| 31 Port Costa | . - - 1132 . 259p f317p . - . - - - - 1102p
+| 35 Martinez {+} | . 838 923 1140 . 310p 326p . 633p . 650p 810p 945p 1102p 1115p
+| 43 Pierce | . - AM AM . - - . - . - PM - - f-
+| 45 Cygnus | . - . . . - - . - . - . - - f-
+| 46 Teal | . - . . . - - . - . - . - - f-
+| 52 Suisun-Fairfield {+} | . 900 . . . 344p 352p . - . 710p . 1010p 1125p 1141p
+| 55 Tolenas | . - . . . 357p - . - . - . - - f-
+| 63 Elmira | . - . . . - f404p . - . - . - v1136p f1155p
+| 71 Dixon {+} | . - . . . 415p f415p PM - . - . z1033p v1144p f1207
+| 79 Davis | . 930 . . . 438p 428p *625p 728p . 740p . 1054p 1200p 1230
+| 92 Sacramento {+} | . 950 . . . 500p 450p 645p PM . 800p . 1120p Night 1255
+| ^ ARRIVE | . AM . . . PM PM PM . . PM . PM . AM
+
+[table 135] LOCAL SERVICE - Sacramento to San Francisco
+at: 0.10 0.49 0.94 0.78
+date: 1948-03
+clock: Pacific, California Daylight Saving
+cols: | 19 57 23 247 Bus 13 Bus@2 16 229 243 55 Bus@3 223 51 245 241
+reads: down
+kind Bus,Bus@2,Bus@3 = Bus
+| ^ [LEAVE | . . AM AM . . . AM PM PM . . PM . PM PM
+| Sacramento | AM . *625 *720 . AM . *1130 o200p □210p . . *520p . □800p o800p
+| Davis | *630 . t643 736 . *1025 . 1150 220p 226p . . 535p . 825p 825p
+| Dixon | f640 . t653 - . - . AM 232p f235p . . - . 835p 836p
+| Elmira | - . - - . - . . 241p f244p . . - . - f844p
+| Tolenas | - . - - . - . . - - . . - . - -
+| Suisun-Fairfield | 701 . t716 804 . - . . 257p 256p . . 602p . 855p 858p
+| Teal | - . - - . - . . - - . . - . - h-
+| Cygnus | - . - - . - . . b- - . . - . - -
+| Pierce | - AM - - . - . . - - PM . - PM - -
+| Martinez | 726 *653 740 825 . 1112 . . 321p 317p *523p . 623p *655p 917p 922p
+| Port Costa | - - - 831 . - . . 327p f323p 530p . - - 923p 928p
+| Crockett arr | 740 710 758 - AM 1124 PM . 336p 328p 541p PM - 707p 930p 940p
+---
+| Vallejo (401 York St.) (Bus.) lv | . . *730 . *833 . *1235p . *230p *230p . *550p . ♮642p ■730p ■730p
+| Crockett (Bus.) arr | . . 750 . 850 . 1253p . 248p 248p . 610p . 655p 743p 743p
+---
+| Crockett lve | 740 710 758 - AM - PM . 336p 328p 541p PM - 707p 930p 940p
+| Selby | - - - - . - . . f- - - . - - - -
+| Tormey | - - - - . - . . - - - . - - - -
+| Oleum | - - - - . - . . f- - - . - - - -
+| Rodeo | - - - - . - . . f- - - . - - - -
+| Hercules | - - - - . - . . - - - . - - - -
+| Pinole | - - - - . - . . 346p - f551p . - - - -
+| Giant | - - - - . - . . - - - . - - - -
+| San Pablo | - - - - . - . . - - - . - - - -
+| Richmond | 806 738 828 - . - . . 403p 350p 606p . - 728p 953p 1005p
+| Berkeley (University Ave.) | 821 752 846 905 . 1156 . . 418p 401p 620p . 703p 739p 1005p 1020p
+| Oakland (16th Street) | 837 807 858 916 . 1210p . . 435p 412p 635p . 713p 751p 1017p 1035p
+| Oakland Pier arr | 845 815 905 923 . 1220p . . 445p 420p 645p . 720p 758p 1025p 1042p
+| Oakland Pier lve | 900 830 930 930 . 1230p . . 500p 430p 700p . 730p 810p 1030p 1050p
+| San Francisco arr | 920 850 950 950 . 1250p . . 520p 450p 720p . 750p 830p 1050p 1110p
+| ^ (Market Street Ferry.) | AM AM AM AM . PM . . PM PM PM . PM PM PM PM
+
+[table 137] San Francisco, St. Helena, Calistoga
+at: 0.10 0.80 0.54 0.96
+date: 1947-10-19
+clock: Pacific, California Daylight Saving
+cols: 248 52 | - 51
+kind - rows Crockett to Calistoga = Bus
+. . | ^ LVE.] (Market St. Ferry.) [ARR. | . .
+*530p{PM} *800{AM} | 0 San Francisco {+ ♁} | . 830p{PM}
+557p{»} 825{»} | 4 Oakland Pier {+ ♁} arr | . 758p{»}
+604p{»} 832{»} | 6 Oakland (16th St.) {+ ♁} | . 751p{»}
+613p{»} 840{»} | 9 Berkeley (University Ave.) {+ ♁} | . 739p{»}
+- 849{»} | 15 Richmond {+ ♁} | . 728p{»}
+640p{PM} 912{AM} | 29 arr Crockett lve | . 707p{PM}
+[Bus] [Bus] | ^ LEAVE] [ARRIVE | [Bus] [Bus]
+*715p{PM} *924{AM} | 29 Crockett | 850{AM} 655p{PM}
+730p{»} 943{»} | 35 Vallejo (401 York St.) {+} | 833{»} 642p{»}
+1040p{»} 1140{»} | 50 Napa {+} | 750{»} 555p{»}
+1058p{»} 1158{AM} | 59 Yountville | 717{»} 517p{»}
+1103p{»} 1203p{PM} | 62 Oakville | 712{»} 512p{»}
+1108p{»} 1208p{»} | 64 Rutherford | 707{»} 507p{»}
+1116p{»} 1216p{»} | 68 St. Helena | 659{»} 459p{»}
+1135p{PM} 1235p{PM} | 78 arr Calistoga lve | *640{AM} *440p{PM}
