@@ -48,6 +48,19 @@ def feeders(rows):
             if j>i and 0<=k<len(B) and not any(map(road,B[k][0])) and town(B[k][0][0 if end else -1])==town(B[i][0][end]): of|={r['line']:(n,B[n][1]) for n in range(i,j+1) for r in B[n][0]}
             i=j+1
     return of
+TRAIN=re.compile(r'(?i)\bby connecting train')
+def forks(rows,right):
+    """'ar Chicago 9:30 PM | ar Indianapolis 12:05' one below the other, and in the next column 7:30 PM and 5:15 PM: no train goes from the one to the other, they are the ends of two branches. In most of the columns, for from El Paso to Los Angeles it is almost a day -> the lines of the second branch"""
+    out={}; T=lambda r:{x['c']:x['min'] for x in r.get('cells',[]) if x['t']=='time' and x['c'] not in right}; runs=[[]]
+    for r in rows:
+        if r['type']=='stop' and T(r) and (not runs[-1] or runs[-1][-1]['stop'].get('at')==r['stop'].get('at')) and r['stop'].get('at'): runs[-1].append(r)
+        elif r['type']!='marks': runs.append([r] if r['type']=='stop' and T(r) and r['stop'].get('at') else [])
+    for l in runs:
+        for i in range(1,len(l)):
+            a,b=T(l[i-1]),T(l[i]); both=[(b[c]-a[c])%1440 for c in a if c in b]; back=[d for d in both if 1440-300<=d<1440-20]
+            if l[i]['stop']['at']=='ar' and len(both)>2 and 2*len(back)>=len(both) and any(d<720 for d in both) and plain_town(l[i-1]['stop']['name'])!=plain_town(l[i]['stop']['name']):
+                for r in l[i:]: out[r['line']]=(f"fork {i}",None)
+    return out
 def aside_rows(L,info):
     """a town by itself between two lines, off the way of the train: Excelsior Springs 6:45 | St. Joseph 10:15 | Kansas City 7:50. The train runs on from the row above it to the row below it, and the time between does not fit there: it is a connection. A town that stands in the column twice is where a branch begins (Navajas 4:30 | Cardenas 6:00 | Navajas 4:38 | Jaguey 6:00)"""
     T=[(r['line'],info[r['line']]['stretch'],x['min'],r['stop']['name'],bool(x.get('signs'))) for r,x in L if x and x['t']=='time' and r['type']=='stop' and not x.get('split')]; out=set()
@@ -248,7 +261,7 @@ def table(P,t,i,far):
         if r['type'] in('text','marks') and (z:=clock(r.get('text'))): zone=z
         if r['type']=='text' and re.search(r'(?i)\broute \d',r['text']): route+=1      # 'Route 2.': another coach than the one of Route 1 above it
         info[r['line']]=dict(said=words[-1] if words else None,route=route,by=by,block=block,zone=zone,stretch=stretch,group=city.get(r['line']))
-    sea=over_sea(rows); feed=feeders(rows)
+    sea=over_sea(rows); feed=feeders(rows) or forks(rows,set() if H.get('reads','').startswith('down') else {c for c,x in enumerate(t['columns']) if x.get('side')=='right'})
     other=apart(rows,means,{c for c,x in enumerate(t['columns']) if x.get('side')=='right'})
     n=len(t['columns']) or 1+max((c['c'] for r in rows for c in r.get('cells',[])),default=-1)
     for c in range(n):
@@ -297,6 +310,7 @@ def table(P,t,i,far):
             elif w:=next((m for m in ms if m.get('by')),None): way,firm=w['by'],w.get('firm'); mark=next(z for z,m in zip(x['signs'],ms) if m is w)      # another sign is another bus
             elif BUSROW.search(r['stop']['name']) : way='bus'
             elif r['line'] in sea: way,firm=sea[r['line']]
+            elif col_by=='bus' and any(m.get('connection') and not m.get('by') for m in ms) and any(TRAIN.search(t['uses'].get(z) or (own.get(z) or {}).get('text') or '') for z in x['signs']): pass      # 'By connecting train': the way to the bus is no part of it
             elif col_by: way=col_by
             elif num and not both and re.search(r'(?i)(?<![a-z])(?:bus|motor[_ ]?coach|coach[_ ]line)(?![a-z])',num): way='bus'      # '[Bus]' or '[Motor_Bus]' inside the column of a train: from here on it is one
             here_=' '.join(k for (a,b),k in part if a<=r['line']<=b)
@@ -351,6 +365,8 @@ def table(P,t,i,far):
                 a,b=(sum(map(len,z['segs'])) for z in (o,p))
                 if b<=a: p['link']='?'
                 elif not o['link']: o['link']='?'; p['back']=o['back']
+        for p in pieces:
+            if not p['by'] and re.fullmatch(r'(?i)\W*(thru[ _])?bus\W*(@\d+)?',p['number'] or ''): p['number']=None      # the train to a bus is not called Bus
         aside(pieces,info,t['title'])
         guest=lambda p:p['by'] in('bus','ship','air') and p['by']!=col_by      # what stands in the column of a train for its passengers
         main=[p for p in pieces if not p['by'] or p['by']==col_by]; first=next((p for p in main if p['days']),None)
