@@ -1,0 +1,190 @@
+format: 2
+page: rail_0871
+printed: 861
+kind: timetable, equipment
+company: Southern Pacific Lines
+text: Table 4—SUNSET ROUTE
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME.
+
+[signs]
+* = Daily.
+● = No train connection on Sunday; Sunday passengers use Auto Stages under optional honoring arrangements.
+Sun = Sunday (columns Ex)
+Su = Sunday (columns Ex)
+Mo = Monday (columns Ex)
+Tu = Tuesday (columns Ex)
+We = Wednesday (columns Ex)
+Th = Thursday (columns Ex)
+Fri = Friday (columns Ex)
+Sat = Saturday (columns Ex)
+
+[note] C.D.S.T.—California "Daylight Saving" time.
+
+[table 4-1] NEW ORLEANS, HOUSTON, SAN ANTONIO AND MEXICO CITY, VIA LAREDO. SAN ANTONIO, LAREDO, MEXICO CITY.
+at: 0.09 0.20 0.51 0.32
+cols: - - | - -
+days: Daily Daily | Daily Daily
+PM AM | ^ STATIONS. | AM PM
+1100p 1130 | 0 lve. New Orleans (So. Pac.) arr. | 730 415p
+910 755p | 363 arr. Houston (So. Pac.) {ditto} lve. | 940p 745
+945 810p | 363 lve. Houston (So. Pac.) {ditto} arr. | 835p 715
+315p 1245 | 573 arr. San Antonio (So. Pac.) {ditto} lve. | 255p 210
+---
+600p 830 | 0 lve. San Antonio, Tex. (Mo. Pac.) arr. | 805 710p
+1000p 100p | 153 arr. Laredo, Tex. (C.T.) (Mo. Pac.) {ditto} lve. | 340 245p
+---
+130 PM | 0 lve. Nuevo Laredo (M.T.) (Nat. Rys.) arr. | 815p PM
+850 . | 803 arr. Mexico City, Mex. (Nat. Rys.) {ditto} lve. | 400p .
+AM . | | PM .
+
+[table 4-2] "HUSTLER" AND "OWL"—HOUSTON, DALLAS AND FORT WORTH.
+at: 0.09 0.34 0.51 0.40
+cols: 17 15 | 16 18
+= "HUSTLER"—Streamlined between Houston and Dallas.
+*1130p{PM} *800{AM} | lve. Houston arr. | 205p{PM} 630{AM}
+655{AM} 150p{PM} | arr. Dallas lve. | *810{AM} 1130p{PM}
+800{AM} . | arr. Fort Worth lve. | . *1015p{PM}
+
+[table 4-3] STREAMLINED "SUNBEAM"—HOUSTON AND DALLAS.
+at: 0.09 0.40 0.51 0.45
+cols: 13 | 14
+*445p{PM} | lve. Houston arr. | 925p{PM}
+910p{PM} | arr. Dallas lve. | *500p{PM}
+
+[table 4-4] DALLAS AND GALVESTON.
+at: 0.09 0.45 0.51 0.50
+cols: 18-171 | 172-17
+*1130p{PM} | 0 lve. Dallas arr. | 655{AM}
+945{AM} | 321 arr. Galveston lve. | *545p{PM}
+
+[table 4-5] "BORDER LIMITED"—HOUSTON AND SAN ANTONIO AND CORPUS CHRISTI.
+at: 0.09 0.50 0.51 0.55
+cols: 303 | 304
+*940p{PM} | 0 lve. Houston arr. | 655{AM}
+500{AM} | 240 arr. Corpus Christi lve. | *1130p{PM}
+
+[table 4-6] "BORDER LIMITED"—HOUSTON AND SAN ANTONIO AND CORPUS CHRISTI.
+at: 0.09 0.55 0.51 0.59
+cols: 313-303 | 304-314
+*1015p{PM} | 0 lve. San Antonio arr. | 600{AM}
+500{AM} | 151 arr. Corpus Christi lve. | *1130p{PM}
+
+[table 4-7] "BORDER LIMITED"—HOUSTON AND BROWNSVILLE.
+at: 0.09 0.59 0.51 0.64
+cols: 303-313-315 | 312-314-304
+*940p{PM} | lve. Houston arr. | 655{AM}
+930{AM} | arr. Brownsville lve. | *650p{PM}
+
+[table 4-8] "BORDER LIMITED"—SAN ANTONIO AND BROWNSVILLE.
+at: 0.09 0.65 0.51 0.70
+cols: 313-315 | 312-314
+*1015p{PM} | lve. San Antonio arr. | 600{AM}
+930{AM} | arr. Brownsville lve. | *650p{PM}
+
+[table 4-9] HOUSTON-DALLAS-DENVER.
+at: 0.09 0.71 0.51 0.78
+cols: 13 15 | 16 18
+*445p{PM} *800{AM} | lve. Houston (S.P.) arr. | 205p{PM} 630{AM}
+910p{PM} 150p{PM} | arr. Dallas (S.P.) {ditto} lve. | *810{AM} 1130p{PM}
+---
+915p{PM} 200p{PM} | lve. Dallas (F.W.D.C.-C.S.) arr. | . 910p{PM}
+745p{PM} 635{AM} | arr. Colorado Springs (F.W.D.C.-C.S.) {ditto} lve. | . 905p{PM}
+940p{PM} 815{AM} | arr. Denver (F.W.D.C.-C.S.) {ditto} lve. | . *700p{PM}
+
+[table 4-10] BROWNSVILLE AND ST. LOUIS. (Via San Antonio and Dallas.)
+at: 0.09 0.78 0.51 0.87
+cols: 312-314-2 | 1-313-315
+note 312-314-2 = Northbound
+note 1-313-315 = Southbound
+*650p{PM} | lve. Brownsville arr. | 930{AM}
+600{AM} | arr. San Antonio lve. | *1015p{PM}
+---
+845{AM} | lve. San Antonio (M.-K.-T.) arr. | 535p{PM}
+415p{PM} | lve. Dallas (M.-K.-T.-Frisco Lines) arr. | 955{AM}
+830{AM} | arr. St. Louis (M.-K.-T.-Frisco Lines) {ditto} lve. | *530p{PM}
+
+[table 4-11] NATIONAL RAILWAYS OF MEXICO—PIEDRAS NEGRAS, SALTILLO, MEXICO CITY.
+at: 0.09 0.88 0.51 0.95
+clock: Mountain
+cols: - | -
+days: Daily | Daily
+830{AM} | 0 lve. Piedras Negras arr. | 620p{PM}
+501p{PM} | 238 arr. Paredon lve. | 1010{AM}
+515p{PM} | 238 lve. Paredon arr. | 957{AM}
+730p{PM} | 283 arr. Saltillo lve. | 820{AM}
+855p{PM} | 969 arr. Mexico City lve. | 810{AM}
+
+[table 4-12] NATIONAL RAILWAYS OF MEXICO—EL PASO, TORREON, MEXICO CITY.
+at: 0.51 0.48 0.93 0.59
+clock: Central
+cols: - | -
+days: Daily | Daily
+205p{PM} | lve. El Paso, Tex. arr. | 815{AM}
+420p{PM} | 0 lve. Ciudad Juarez, Mex. arr. | 715{AM}
+800p{PM} | 111 lve. Moctezuma lve. | 356{AM}
+1146p{PM} | 224 lve. Chihuahua lve. | 1205{AM}
+940{AM} | 518 lve. Torreon lve. | 145p{PM}
+1010p{PM} | 860 lve. Aguascalientes lve. | 215{AM}
+350{AM} | 1004 lve. Irapuato lve. | 900p{PM}
+626{AM} | 1070 lve. Queretaro lve. | 613p{PM}
+1255p{PM} | 1223 arr. Mexico City, Mex. lve. | 1150{AM}
+
+[table 4-13] LOS ANGELES TO NOGALES, MEXICO CITY.
+at: 0.51 0.59 0.93 0.72
+cols: | 6-378-10 Ex Ex@2 Ex@3 Ex@4 Ex@5 Ex@6 Ex@7
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+= (Southern Pacific.)
+| Lv. Los Angeles, Cal. (Cal.Day.Sav.T.) | 930p{PM} Sun Mo Tu We Th Fri Sat
+| Lve. Tucson, Ariz. (Mt. Std. T.) | 1115{AM} Mo Tu We Th Fri Sat ●Su
+| Arr. Nogales, Ariz. (M.T.) | 120p{PM} Mo Tu We Th Fri Sat ●Su
+= (South. Pac. of Mexico.)
+[note] MISPRINT? "Lve. Nogales, Ariz. (C.T.)" is so printed; the other Nogales lines say M.T.
+| Lve. Nogales, Ariz. (C.T.) | 200p{PM} Mo Tu We Th Fri Sat Sun
+| Arr. Guaymas, Mex. | 150{AM} Tu We Th Fri Sat Sun Mo
+| Arr. Mazatlan, Mex | 910p{PM} Tu We Th Fri Sat Sun Mo
+| Arr. Guadalajara, Mex. | 500p{PM} We Th Fri Sat Sun Mo Tu
+= (Nat'l Rys. of Mexico.)
+| Lve. Guadalajara, Mex. | 625p{PM} We Th Fri Sat Sun Mo Tu
+| Arr. Mexico City, Mex. | 825{AM} Th Fri Sat Sun Mo Tu We
+
+[table 4-14] MEXICO CITY TO NOGALES AND LOS ANGELES.
+at: 0.51 0.72 0.93 0.83
+cols: | 5-379-9 Ex Ex@2 Ex@3 Ex@4 Ex@5 Ex@6 Ex@7
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+= (Nat'l Rys. of Mexico.)
+| Lv. Mexico City, Mex. (M.T.) | 700p{PM} Sun Mo Tu We Th Fri Sat
+| Ar. Guadalajara, Mex. | 830{AM} Mo Tu We Th Fri Sat Sun
+= (South. Pac. of Mexico.)
+| Lv. Guadalajara, Mex. (M.T.) | 1140{AM} Mo Tu We Th Fri Sat Sun
+| Lv. Mazatlan, Mex | 455{AM} Tu We Th Fri Sat Sun Mo
+| Lv. Guaymas, Mex | 1130p{PM} Tu We Th Fri Sat Sun Mo
+| Ar. Nogales, Ariz. (M.T.) | 1140{AM} We Th Fri Sat Sun Mo Tu
+= (Southern Pacific.)
+| Lv. Nogales, Ariz. (M.T.) | 245p{PM} We Th Fri Sat ●Su Mo Tu
+| Arr. Tucson, Ariz. (M.T.) | 450p{PM} We Th Fri Sat ●Su Mo Tu
+| Ar. Los Angeles, Cal. (Cal.Day.Sav.T.) | 800{AM} Th Fri Sat Sun Mo Tu We
+
+[note] Regularly Assigned Cars are Air-Conditioned.
+
+[equipment] Train 27—Daily.
+Standard Sleeping Car | Shreveport to Houston | Sections, Drawing-room | open at 9 30 p.m.—occupancy at Houston until 8 00 a.m.
+Coaches | Shreveport to Houston | open at Shreveport 10 30 p.m.
+[equipment] Train 28—Daily.
+Standard Sleeping Car | Houston to Shreveport | Sections, Drawing-room | open at 9 30 p.m.—occupancy at Shreveport until 8 00 a.m.
+Coaches | Houston to Shreveport
+[equipment] Trains 301 and 302—Daily.
+Coach | Houston and San Antonio (via Victoria and Cuero)
+[equipment] Border Limited—Daily. Trains 303 and 304.
+Standard Sleeping Car | Houston and Corpus Christi | Sections, Drawing-room | occupancy at Corpus Christi and Houston until 8 00 a.m.—open at Corpus Christi at 9 30 p.m.
+Coaches | Houston and Corpus Christi | open at Corpus Christi 10 30 p.m.
+[equipment] Border Limited—Daily. Trains 303-313-315 and 312-314-304.
+Standard Sleeping Car | Houston and Brownsville | Sections, Drawing-room | occupancy at Houston until 8 00 a.m.
+Chair Car | Houston and Brownsville
+[equipment] Border Limited—Daily. Trains 313-315-303 and 304-312-314
+Standard Sleeping Car | San Antonio and Brownsville | Sections, Drawing-room | Open at San Antonio 9 30 p.m.
+Coach | San Antonio and Brownsville
+Coach | San Antonio and Corpus Christi | Open 10 30 p.m. at Corpus Christi
+[equipment] Trains 9 and 10—Daily. A C—Regularly Assigned Cars are Air-Conditioned.
+Standard Sleepers, A C | Nogales and Mexico City | Sections, Drawing-room, Compartment
+Coaches | Tucson, Nogales and Guadalajara
+Pullman Cafe Cars, A C | Nogales and Guadalajara | all meals en route served by The Pullman Company

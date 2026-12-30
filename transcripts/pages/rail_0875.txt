@@ -1,0 +1,299 @@
+format: 2
+page: rail_0875
+printed: 865
+kind: timetable
+company: Southern Pacific Lines
+text: SUNSET ROUTE
+text: GOLDEN STATE ROUTE
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+a = stops to leave revenue sleeping car passengers from Topeka and east and to receive Pullman passengers for Tucumcari and beyond
+d = stops to discharge revenue passengers from New Orleans and beyond and to take revenue passengers for Houston and beyond
+f = flag stop
+n = stops on flag to leave revenue passengers from Houston and beyond and take revenue passengers for beyond Rosenberg
+o = stops to take revenue passengers for El Paso and points beyond where this train is scheduled to stop
+p = stops to receive revenue passengers for Tucumcari and beyond and to leave from Kansas City and beyond
+v = via Wabash R.R.
+x = stops to discharge revenue passengers from San Antonio and points east where scheduled to stop and to take revenue passengers for El Paso and points west where scheduled to stop
+z = via Missouri Pacific R.R.
+♯ = Stops on flag to receive revenue passengers for Lafayette or beyond and to discharge revenue passengers from New Orleans or beyond.
+● = Stops on flag to take revenue passengers for San Antonio or beyond.
+♮ = Trains do not stop; for information only.
+‡ (printed like two dots over each other) = Stops to receive for Tucumcari or beyond and to discharge Pullman passengers from Topeka and east.
+■ = Daily, bus service via Texas Bus Lines between Houston and Galveston.
+Ψ = Stops on flag to take revenue passengers for Los Angeles or beyond, also to discharge revenue passengers from Kansas City or beyond.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+☽ = Note: No. 5 will stop at any station between Lafayette and Houston to discharge pay passengers from connecting lines at New Orleans; at any station New Orleans to Houston to take pay passengers destined to San Antonio or beyond; at any station Houston to San Antonio to take pay passengers destined west of San Antonio; at any station between Rosenberg and El Paso to leave pay passengers from Houston and beyond, and at any station between San Antonio and El Paso to receive and discharge pay passengers to and from any station.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Note ☽—No. 5 will stop at any station between Lafayette and Houston to discharge pay passengers from connecting lines at New Orleans; at any station New Orleans to Houston to take pay passengers destined to San Antonio or beyond; at any station Houston to San Antonio to take pay passengers destined west of San Antonio; at any station between Rosenberg and El Paso to leave pay passengers from Houston and beyond, and at any station between San Antonio and El Paso to receive and discharge pay passengers to and from any station.
+
+[table 7] SUNSET ROUTE—WESTBOUND—NEW ORLEANS TO HOUSTON, SAN ANTONIO, SANDERSON, VALENTINE, EL PASO.
+at: 0.10 0.18 0.39 0.71
+date: 1948-03
+clock: Central
+reads: down
+cols: | 7 1 3 5
+name 1 rows Eagle Lake to Kingsbury = Sunset Limited.
+name 3 rows Houston to Rosenberg = Acadian.
+note 5 rows Raceland Junction to Gibson = See Note ☽ Argonaut.
+| ...... | AM AM PM PM
+| 0 New Orleans (C.T.) lv. (Union Station) {+ ♁ rail-auto} | *935 *1130 *800p *1100p
+| 2 Carrollton Avenue | 944 1139 809p 1109p
+| 6 East Bridge Junction | ♮951 ♮1146 ♮816p ♮1116p
+| Mississippi River Bridge | . . . .
+| 11 West Bridge Junction | ♮1008 ♮1203p ♮833p ♮1135p
+| 24 Boutte {♁} | ♯1025 - - -
+| 32 Des Allemands {♁} | f1035 - - -
+| 40 Raceland Junction {♁} | 1048 - 914p -
+| 52 Lafourche | ♯- - - -
+| 55 Schriever {♁} | 1115 - 947p -
+| 65 Donner | ♯- - ♯- -
+| 66 Gibson {♁} | f1129 - ♯1001p -
+| 73 Boeuf | ♯- - ♯- -
+| 80 Morgan City {+ ♁} | 1155 - 1027p f105
+| 81 Berwick {♁} | 1207p - ♯1038p -
+| 87 Patterson {♁} | ♯1214p - - -
+| 96 Bayou Sale {♁} | d1225p - - -
+| 101 Franklin {+ ♁} | 1234p - 1108p f144
+| 105 Baldwin {♁} | ♯1240p - - -
+| 109 Adeline | d- - - -
+| 114 Jeanerette {+ ♁} | 1255p - f1127p -
+| 121 Olivier | d- - - -
+| 126 New Iberia {+} | 124p - 1153p 225
+| 128 Segura | d- - - -
+| 133 Cade {♁} | ♯133p - - -
+| 138 Broussard | ♯140p - ♯1208 -
+| 145 Lafayette {+} arr. | 155p o315p 1220 255
+| 145 Lafayette {♁} lve. | 205p o320p 1230 305
+| 160 Rayne {+ ♁} | 227p - f1250 -
+| 167 Crowley {+ ♁} | 238p - 104 345
+| 175 Midland {♁} | d248p - - -
+| 180 Mermentau {♁} | d254p - - -
+| 185 Jennings {+ ♁} | 302p - 134 412
+| 195 Welsh {+ ♁} | 316p - f148 -
+| 207 Iowa | d330p - - -
+| 219 Lake Charles {+ ♁} | 355p 448p 240 520
+| 229 Sulphur | 414p - - 538
+| 236 Edgerly | d424p - - -
+| 242 Vinton, La. {♁} | 435p - 316 -
+| 257 Orange, Tex. {+} | 509p - 356 632
+| 279 Beaumont {+} arr. | 550p 613p 440 710
+| 279 Beaumont {♁} lve. | 550p 613p 440 710
+| 299 Nome | f613p - 504 -
+| 308 Devers | f625p - 518 -
+| 321 Liberty {+ ♁} | 647p - 541 -
+| 327 Dayton {♁} | f656p - 552 -
+| 341 Crosby | f715p - 611 -
+| 363 Houston {+ ♁} arr. (Grand Central Sta.) | 750p 755p 650 910
+---
+| 420 Galveston {+ ♁} arr. | ■1100p ■1100p 945 ■1140
+---
+| Galveston lve. | *545p *545p AM ■650
+---
+| 363 Houston (G.C. Sta.) lve. | *1140p 810p . 945
+| 382 Missouri City | n1213 - . -
+| 389 Sugar Land {+ ♁} | f1222 - . ●1024
+| 397 Richmond | f1233 - . -
+| 400 Rosenberg {+ ♁} | 1243 - . 1043
+| 416 East Bernard | f104 - . -
+| 432 Eagle Lake {+ ♁} | 128 - . 1124
+| 448 Columbus {+} | 154 - . 1146
+| 451 Glidden {♁} | 200 - . -
+| 463 Weimar {+} | 218 - . 1209p
+| 471 Schulenburg {+ ♁} | 228 - . 1219p
+| 484 Flatonia {+ ♁} | 255 - . 1245p
+| 495 Waelder {+ ♁} | 318 - . 101p
+| 508 Harwood {♁} | 345 - . -
+| 517 Luling {+ ♁} | 403 - . 134p
+| 528 Kingsbury | 423 - . -
+| 538 Seguin {+ ♁} | 448 - . 210p
+| 549 Marion | 510 - . -
+| 557 Schertz | 530 - . -
+| 558 Randolph Field | 537 - . 242p
+| 573 San Antonio (C.T.) (So.Pac.Sta.) {+ ♁} | 615 1245 . 315p
+| ...... | AM AM . PM
+
+[table 7-2] SUNSET ROUTE—WESTBOUND—San Antonio to El Paso
+at: 0.39 0.18 0.62 0.69
+date: 1948-03
+clock: Central; El Paso Mountain
+reads: down
+cols: | 1 5
+name 1 rows Shumla to Dryden = Sunset Limited.
+note 5 rows Hacienda to Anacacho = Argonaut. See Note ☽
+text: {rail-auto} Rail-Auto Service available at this point.
+| (So. Pac. Sta.) [LEAVE | AM PM
+| 573 San Antonio (C.T.) {+ ♁} | *100 *345p
+| 590 Macdona | - -
+| 598 Lacoste {+ ♁} | - f425p
+| 605 Noonan | - -
+| 612 Dunlay | - f443p
+| 622 Hondo {+ ♁} | - 503p
+| 630 D'Hanis {+} | - f515p
+| 635 Seco | - -
+| 643 Sabinal {+ ♁} | - 533p
+| 648 Yucca | - -
+| 654 Knippa | - f549p
+| 660 Inge | - -
+| 665 Uvalde {+ ♁} | - 609p
+| 671 Hacienda | - -
+| 677 Obi | - -
+| 683 Cline | - f634p
+| 688 Odlaw | - -
+| 693 Pavo | - -
+| 697 Anacacho | - -
+| 705 Spofford {+ ♁} arr. | - 705p
+---
+| 705 Spofford lve. | . .
+| 741 Eagle Pass {+ ♁} arr. | . .
+---
+| 0 Eagle Pass lve. | . .
+| 36 Spofford arr. | . .
+---
+| 705 Spofford lve. | - 705p
+| 718 Pinto | - -
+| 723 Standart | - -
+| 728 Amanda | - -
+| 742 Del Rio {+ ♁} arr. | x425 755p
+| 742 Del Rio lve. | x435 815p
+| 751 McKees | - -
+| 757 Devil's River | - -
+| 763 Bullis | - -
+| 777 Comstock {♁} | - 918p
+| 791 High Bridge (Pecos River) | ♮543 ♮939p
+| 795 Shumla | - -
+| 807 Langtry {♁} | - f1003p
+| 822 Pumpville | - f1033p
+| 841 Malvado | - -
+| 851 Shaw | - -
+| 854 Dryden {♁} | - f1117p
+| 876 Sanderson {+ ♁} arr. | x740 1159p
+| 876 Sanderson lve. | x750 1220
+| 884 Emerson | - -
+| 892 Longfellow | - f1250
+| 901 Rosenfeld | - -
+| 911 Tesnus | - f122
+| 920 Haymond | - f133
+| 935 Marathon {+ ♁} | x914 158
+| 967 Alpine {+ ♁} | 1000 251
+| 979 Paisano (Summit) | - f325
+| 992 Marfa {+ ♁} | 1041 349
+| 1027 Valentine {+ ♁} arr. | 1225 435
+| 1027 Valentine lve. | 1230 450
+| 1055 Lobo | - f526
+| 1059 Fay | - -
+| 1073 Hot Wells | - f556
+| 1077 Torbert | - -
+| 1097 Sierra Blanca {+ ♁} | - 635
+| 1113 Small | - f706
+| 1118 Finlay | - f714
+| 1131 McNary | - f734
+| 1136 Fort Hancock | - 744
+| 1147 Polvo | - -
+| 1154 Tornillo | - f808
+| 1161 Fabens {♁} | - 820
+| 1167 Clint {+ ♁} | - 831
+| 1176 Ysleta (C.T.) {♁} | - 846
+| 1190 El Paso (M.T.) (Union Sta.) {+ ♁ rail-auto} | 210p 815
+| [ARRIVE | PM AM
+
+[table 8] GOLDEN STATE ROUTE—CHICAGO TO EL PASO.
+at: 0.62 0.18 0.95 0.74
+date: 1948-01
+clock: Central; from Tucumcari (M.T.) Mountain
+reads: down
+cols: | 39 3 43
+name 39 rows Pintado to Duran = Imperial.
+name 3 rows Memphis to Hawks = Streamliner Golden State. Extra Fare.
+| .... | AM PM PM
+| 0 Chicago (C.T.) (C.R.I.&P.) lve. | *1100 *1015p *620p
+| 183 Davenport (C.R.I.&P.) {ditto} lve. | 253p o147 1040p
+| 510 Kansas City (C.R.I.&P.) {ditto} arr. | 1015p 825 650
+---
+| .... | PM PM .
+| 0 Minneapolis (C.R.I.&P.) lve. | *1201p *730p .
+| 11 St. Paul (C.R.I.&P.) {ditto} lve. | 1225p 815p .
+| 271 Des Moines (C.R.I.&P.) {ditto} lve. | 503p 240 .
+| 501 Kansas City (C.R.I.&P.) {ditto} arr. | 915p 750 .
+---
+| .... | PM PM .
+| 0 St. Louis (Mo. Pac.) lve. | *400p *1150p .
+| 279 Kansas City (Mo. Pac.) {ditto} arr. | 900p 730 .
+---
+| .... | PM PM .
+| 0 St. Louis (Wabash) lve. | *400p *1159p .
+| 279 Kansas City (Wabash) {ditto} arr. | 900p 735 .
+---
+| .... | PM AM AM
+| 510 Kansas City (C.R.I.&P.) lve. | *1045p *840 *720
+| 578 Topeka (C.R.I.&P.) {ditto} lve. | 1210 950 850
+| 661 Herington (C.R.I.&P.) {ditto} lve. | 215 1130 1110
+| 707 McPherson (C.R.I.&P.) {ditto} lve. | ‡- p- 1235p
+| 736 Hutchinson (C.R.I.&P.) {ditto} lve. | 344 1250p 130p
+| 923 Liberal (C.R.I.&P.) {ditto} lve. | 745 410p 645p
+| 983 Texhoma (C.R.I.&P.) {ditto} lve. | - - 810p
+| 1035 Dalhart (C.R.I.&P.) {ditto} arr. | 1000 557p 930p
+| 1035 Dalhart (C.R.I.&P.) {ditto} lve. | 1005 601p 940p
+| 1128 Tucumcari (C.T.) (C.R.I.&P.) {ditto} arr. | 1150 745p 1220
+---
+| .... | . . PM
+| 0 Memphis (C.R.I.&P.) lve. | . . *915p
+| 133 Little Rock (C.R.I.&P.) {ditto} lve. | . . 115
+| 487 Oklahoma City (C.R.I.&P.) {ditto} lve. | . . 1212p
+| 513 El Reno (C.R.I.&P.) {ditto} lve. | . . 115p
+| 760 Amarillo (C.R.I.&P.) {ditto} lve. | . . 835p
+| 873 Tucumcari (C.T.) (C.R.I.&P.) {ditto} arr. | . . 1145p
+---
+| .... | PM . .
+| 0 Denver (C. & S.) lve. | *700p . .
+| 75 Colorado Spgs. (C. & S.) {ditto} lve. | 905p . .
+| 119 Pueblo (C. & S.) {ditto} lve. | 1020p . .
+| 213 Trinidad (C. & S.) {ditto} lve. | 140 . .
+| 384 Dalhart (C. & S.) {ditto} arr. | 800 . .
+| 384 Dalhart (C.R.I.&P.) lve. | 1005 . .
+| 477 Tucumcari (C.T.) (C.R.I.&P.) {ditto} arr. | 1150 . [43]
+---
+| [LEAVE | AM PM PM
+| 1128 Tucumcari (M.T.) (So. Pac.) {+ ♁} | *1105 *700p *1150p
+| 1133 Hargis | - - -
+| 1148 Montoya {♁} | - - 1222
+| 1154 Simmons | - - -
+| 1160 Newkirk {+} | - - 1242
+| 1171 Cuervo {+ ♁} | - - 1255
+| 1177 Los Tanos | - - -
+| 1180 Hawks | - - -
+| 1187 Santa Rosa {+ ♁} | - - 125
+| 1191 Pintado | - - -
+| 1196 Arabella | - - -
+| 1208 Pastura {♁} | - - 201
+| 1216 Winkle | - - -
+| 1229 Vaughn {+} | - - 245
+| 1238 Indiole | - - -
+| 1245 Duran {♁} | - - 308
+| 1256 Torrance {♁} | - - -
+| 1264 Corona {+} | - - 338
+| 1272 Gallinas | - - -
+| 1281 Tecolote | - - -
+| 1292 Ancho {+ ♁} | - - 415
+| 1315 Carrizozo {+ ♁} arr. | 242p 1006p 445
+| 1315 Carrizozo lve. | 250p 1011p 505
+| 1331 Oscura {♁} | - - -
+| 1343 Three Rivers {♁} | - - 542
+| 1352 Temporal | - - -
+| 1360 Tularosa {+ ♁} | - - 608
+| 1372 Alamogordo {+ ♁} | f347p - 635
+| 1383 Valmont | - - -
+| 1398 Paxton | - - -
+| 1404 Turquoise | - - -
+| 1410 Orogrande {+} | Ψ425p - f720
+| 1437 Newman | - - f759
+| 1446 Pancho | - - -
+| 1454 Fort Bliss | - - -
+| 1459 El Paso (M.T.) {+ ♁} | 525p 1235 830
+| [ARRIVE | PM AM AM

@@ -1,0 +1,228 @@
+format: 2
+page: rail_0872
+printed: 862
+kind: timetable, equipment
+company: Southern Pacific Lines
+text: Table 5—GOLDEN STATE ROUTE—Westbound
+text: TRAIN TIMES IN CALIFORNIA ARE "CALIFORNIA DAYLIGHT SAVING" TIME
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+a = stops to discharge revenue passengers from Phoenix and beyond—also entrain for Los Angeles or beyond
+d = stops on signal to discharge revenue passengers from Tucumari or beyond
+f = flag stop.
+▲ = Gateway to Hollywood, Beverly Hills, Santa Monica and Pasadena; taxi service available.
++ = Coupon stations
+♁ = Telegraph stations.
+★ = Regularly assigned cars are air-conditioned.
+Mo = Monday (columns Ex)
+Tu = Tuesday (columns Ex)
+We = Wednesday (columns Ex)
+Th = Thursday (columns Ex)
+Fr = Friday (columns Ex)
+Sa = Saturday (columns Ex)
+Su = Sunday (columns Ex)
+
+[note] C.D.S.T.—California "Daylight Saving" time. C. T.—Central time. M. T.—Mountain time. P. T.—Pacific time.
+[note] In the St. Louis-Kansas City rows of trains 3 and 39 two railroads' times stand side by side, under the number column and under the first example-day column (Mo. Pac. and Wabash); written here as two times in one cell; beside each is printed PM for the departure from St. Louis (bold) and AM (train 3) or PM (train 39) for the arrival at Kansas City.
+
+[table 5-3] Train 3—GOLDEN STATE. Extra Fare. Via R. I. and S. P. Chicago to El Paso, Los Angeles.
+at: 0.12 0.19 0.55 0.46
+reads: down
+cols: | 3 Ex Ex@2 Ex@3 Ex@4 Ex@5 Ex@6 Ex@7
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+| Lve. Chicago, Ill. (C.T.) (C.R.I.&P.) | 1015p{PM} Mo Tu We Th Fr Sa Su
+| Arr. Kansas City, Mo (C.R.I.&P.) {ditto} | 825{AM} Tu We Th Fr Sa Su Mo
+---
+|  | Mo._Pac./Wabash . . . . . . .
+| Lve. St. Louis, Mo | 1150p/1159p . . . . . . .
+| Arr. Kansas City, Mo | 730/735 . . . . . . .
+---
+| Lve. Minneapolis, Minn. (C.R.I.&P.) | 730p{PM} Mo Tu We Th Fr Sa Su
+| Lve. St. Paul, Minn. (C.R.I.&P.) {ditto} | 815p{PM} Mo Tu We Th Fr Sa Su
+| Arr. Kansas City, Mo (C.R.I.&P.) {ditto} | 750{AM} Tu We Th Fr Sa Su Mo
+---
+| Lve. Kansas City, Mo. (C.R.I.&P.) | 840{AM} Tu We Th Fr Sa Su Mo
+| Lve. Topeka, Kan (C.R.I.&P.) {ditto} | 950{AM} Tu We Th Fr Sa Su Mo
+| Lve. Dalhart, Tex. (C.R.I.&P.) {ditto} | 601p{PM} Tu We Th Fr Sa Su Mo
+| Arr. Tucumcari, N.M. (C.T.) (C.R.I.&P.) {ditto} | 745p{PM} Tu We Th Fr Sa Su Mo
+| Lve. Tucumcari, N.M. (M.T.) (S.P.) | 700p{PM} Tu We Th Fr Sa Su Mo
+| Arr. El Paso, Tex. (M.T.) (S.P.) {ditto} | 1235{AM} We Th Fr Sa Su Mo Tu
+| Lve. El Paso, Tex. (M.T.) (S.P.) {ditto} | 1255{AM} We Th Fr Sa Su Mo Tu
+| Arr. Douglas, Ariz. (S.P.) {ditto} | 440{AM} We Th Fr Sa Su Mo Tu
+| Arr. Bisbee Jn., Ariz. (S.P.) {ditto} | f510{AM} We Th Fr Sa Su Mo Tu
+---
+| Arr. Bisbee, Ariz. (Bus) (S.P.) | 535{AM} We Th Fr Sa Su Mo Tu
+| Lve. Bisbee, Ariz. (Bus) {ditto} (S.P.) {ditto} | 445{AM} We Th Fr Sa Su Mo Tu
+---
+| Arr. Tucson, Ariz (S.P.) | 700{AM} We Th Fr Sa Su Mo Tu
+| Arr. Phoenix, Ariz. (S.P.) {ditto} | 929{AM} We Th Fr Sa Su Mo Tu
+| Arr. Yuma, Ariz. (Mt.Std.time.) (S.P.) {ditto} | 1249p{PM} We Th Fr Sa Su Mo Tu
+| Lve. Yuma, Ariz. (Cal.Day.Sav.t.) (S.P.) | 1259p{PM} We Th Fr Sa Su Mo Tu
+| Arr. Indio, Cal. (S.P.) {ditto} | d302p{PM} We Th Fr Sa Su Mo Tu
+| Arr. Palm Springs, Cal. (S.P.) {ditto} | a336p{PM} We Th Fr Sa Su Mo Tu
+| Arr. Alhambra, Cal. (Pasadena Table 130) | 555p{PM} We Th Fr Sa Su Mo Tu
+| Arr. Los Angeles, Cal (S.P.) | 615p{PM} We Th Fr Sa Su Mo Tu
+---
+| Lve. Los Angeles, Cal. (S.P.) | 755p{PM} We Th Fr Sa Su Mo Tu
+| Arr. Glendale, Cal {▲} (S.P.) {ditto} | 815p{PM} We Th Fr Sa Su Mo Tu
+| Arr. Santa Barbara, Cal. (C.D.S.T.) (S.P.) {ditto} | 1045p{PM} We Th Fr Sa Su Mo Tu
+
+[table 5-39] No. 39—IMPERIAL. Via R. I. and S. P. Chicago, El Paso to Los Angeles.
+at: 0.12 0.46 0.55 0.63
+reads: down
+cols: | 39 Ex Ex@2 Ex@3 Ex@4 Ex@5 Ex@6 Ex@7
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+| Lve. Chicago, Ill. (C.T.) (C.R.I.&P.) | 1100{AM} Mo Tu We Th Fr Sa Su
+| Arr. Kansas City, Mo. (C.R.I.&P.) {ditto} | 1015p{PM} Mo Tu We Th Fr Sa Su
+---
+|  | Wabash/Mo._Pac. . . . . . . .
+| Lve. St. Louis, Mo | 400p/400p . . . . . . .
+| Arr. Kansas City, Mo | 900p/900p . . . . . . .
+---
+| Lve. Kansas City, Mo. (C.R.I.&P.) | 1045p{PM} Mo Tu We Th Fr Sa Su
+| Arr. Tucumcari, N.M. (C.T.) (C.R.I.&P.) {ditto} | 1150{AM} Tu We Th Fr Sa Su Mo
+| Lve. Tucumcari, N.M. (M.T.) (S.P.) | 1105{AM} Tu We Th Fr Sa Su Mo
+| Arr. El Paso, Tex. (S.P.) {ditto} | 525p{PM} Tu We Th Fr Sa Su Mo
+| Arr. Tucson, Ariz. (S.P.) {ditto} | 1245{AM} We Th Fr Sa Su Mo Tu
+| Arr. Phoenix, Ariz. (M.S.T.) (S.P.) {ditto} | 325{AM} We Th Fr Sa Su Mo Tu
+---
+| Arr. San Diego, Cal. (C.D.S.T.) (S D. & A.E.) | 415p{PM} We Th Fr Sa Su Mo Tu
+---
+| Arr. Calexico, Cal. (Cal.Day.S.T.) (S.P.) | 910{AM} We Th Fr Sa Su Mo Tu
+| Arr. El Centro, Cal. (S.P.) {ditto} | 933{AM} We Th Fr Sa Su Mo Tu
+| Lve. El Centro, Cal. (S.P.) {ditto} | 933{AM} We Th Fr Sa Su Mo Tu
+| Arr. Brawley, Cal. (S.P.) {ditto} | 952{AM} We Th Fr Sa Su Mo Tu
+| Arr. Los Angeles, Cal. (C.D.S.T.) (S.P.) {ditto} | 300p{PM} We Th Fr Sa Su Mo Tu
+
+[table 5-43] Train 43—PASSENGER. Via R. I. and S. P. Tucumcari to El Paso, Los Angeles.
+at: 0.12 0.63 0.55 0.85
+reads: down
+cols: | 43 Ex Ex@2 Ex@3 Ex@4 Ex@5 Ex@6 Ex@7
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7 = example day
+| Lve. Memphis, Tenn. (C.R.I.&P.) | 915p{PM} Mo Tu We Th Fr Sa Su
+| Lve. Little Rock, Ark. (C.R.I.&P.) {ditto} | 115{AM} Tu We Th Fr Sa Su Mo
+| Lve. Oklahoma City, Okla (C.R.I.&P.) {ditto} | 1212p{PM} Tu We Th Fr Sa Su Mo
+| Arr. Tucumcari, N.M. (C.T.) (C.R.I.&P.) {ditto} | 1145p{PM} Tu We Th Fr Sa Su Mo
+---
+| Lve. Tucumcari, N.M. (M.T.) (S.P.) | 1150p{PM} Tu We Th Fr Sa Su Mo
+| Arr. El Paso, Tex (M.T.) (S.P.) {ditto} | 830{AM} We Th Fr Sa Su Mo Tu
+| Lve. El Paso, Tex. (M.T.) (S.P.) {ditto} | 910{AM} We Th Fr Sa Su Mo Tu
+| Arr. Deming, N.M (S.P.) {ditto} | 1102{AM} We Th Fr Sa Su Mo Tu
+| Arr. Lordsburg, N.M. (S.P.) {ditto} | 1220p{PM} We Th Fr Sa Su Mo Tu
+| Arr. Bowie, Ariz. (S.P.) {ditto} | 142p{PM} We Th Fr Sa Su Mo Tu
+| Arr. Tucson, Ariz. (S.P.) {ditto} | 440p{PM} We Th Fr Sa Su Mo Tu
+| Arr. Phoenix, Ariz. (S.P.) {ditto} | 800p{PM} We Th Fr Sa Su Mo Tu
+| Lve. Phoenix, Ariz. (S.P.) {ditto} | 825p{PM} We Th Fr Sa Su Mo Tu
+| Arr. Yuma, Ariz (M.S.T.) (S.P.) {ditto} | 1255{AM} Th Fr Sa Su Mo Tu We
+| Lve. Yuma, Ariz. (C.D.S.T.) (S.P.) | 115{AM} Th Fr Sa Su Mo Tu We
+| Arr. Indio, Cal. (S.P.) {ditto} | 412{AM} Th Fr Sa Su Mo Tu We
+| Arr. Palm Springs, Cal. (S.P.) {ditto} | 510{AM} Th Fr Sa Su Mo Tu We
+| Arr. Alhambra, Cal. (Pasadena Table 130) | 751{AM} Th Fr Sa Su Mo Tu We
+| Arr. Los Angeles, Cal. (S.P.) | 810{AM} Th Fr Sa Su Mo Tu We
+---
+| Lve. Los Angeles, Cal. (S.P.) | 815{AM} Th Fr Sa Su Mo Tu We
+| Arr. Glendale, Cal {▲} (S.P.) {ditto} | 833{AM} Th Fr Sa Su Mo Tu We
+| Arr. Santa Barbara, Cal. (C.D.S.T.) (S.P.) {ditto} | 1030{AM} Th Fr Sa Su Mo Tu We
+
+[table 5a] NILAND, EL CENTRO AND CALEXICO.
+at: 0.55 0.61 0.97 0.68
+date: 1948-03
+clock: California Daylight Saving
+reads: down
+cols: | 358 Bus 452 362 40
+note 40 = Imperial.
+kind Bus = Bus
+= March, 1948. (Cal. Day. Sav. time.)
+| | AM PM . . .
+| 0 Lve. Niland {♁} | *430 *215p PM PM *818p{PM}
+| 32 Lve. El Centro {+ ♁} | 605 338p *445p *810p 904p{PM}
+| 41 Arr. Calexico {+} | 630 406p 500p 828p 920p{PM}
+| | AM PM PM PM .
+
+[table 5a-2] NILAND, EL CENTRO AND CALEXICO.
+at: 0.55 0.68 0.97 0.74
+date: 1948-03
+clock: California Daylight Saving
+reads: down
+cols: | 451 39 363 Bus 357
+note 39 = Imperial.
+kind Bus = Bus
+= (Cal. Daylight Saving time.)
+| | AM . AM AM PM
+| 0 Lve. Calexico | *730 *915{AM} *1032 *1159 *830p
+| 9 Lve. El Centro | 745 933{AM} 1045 1232p 915p
+| 41 Arr. Niland | AM . AM 200p 1030p
+| | . . . PM PM
+
+[table 5b] LOS ANGELES, EL CENTRO, CALEXICO.
+at: 0.55 0.75 0.97 0.855
+date: 1948-03
+clock: California Daylight Saving
+cols: 6-358 | 357-5
+= ★ Standard Sleeper and ★ Coach between Los Angeles and Calexico.
+= March, 1948. LEAVE] [ARRIVE
+*930p{PM} | Los Angeles (C.D.S.T.) {+ ♁} | 800{AM}
+= LEAVE] [ARRIVE
+*430{AM} | 0 Niland (Cal. Day. Sav. time.) {♁} | 1030p{PM}
+445{»} | 8 Calipatria {♁} | 1015p{»}
+- | 13 Rockwood | -
+520{»} | 18 Brawley {+ ♁} | 1000p{»}
+535{»} | 28 Imperial {+ ♁} | 925p{»}
+605{»} | 32 El Centro {+ ♁} | 915p{»}
+630{AM} | 41 arr. Calexico {+} lve. | *830p{PM}
+
+[table 5c] Daily Service between EL PASO, CAVERNS AND CARLSBAD. Motor Coach Service operated by Carlsbad Cavern Coaches.
+at: 0.48 0.86 0.98 0.955
+clock: Mountain
+cols: - - - - - | - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Bus
+PM PM AM AM AM | ^ LVE.] (Mountain time.) [ARR. | AM PM PM PM AM
+615p 1230p 830 830 145 | El Paso (Bus Depot) | 630 100p 730p 815p 100
+815p 230p 1030 1030 345 | lve. Salt Flats lve. | 430 1100 530p 615p 1100p
+930p 400p 1145 1145 500 | arr. White City, N. M. lve. | 310 945 415p 500p 1000p
+. . 1201p . . | arr. Caverns lve. | . . 400p . .
+. . 400p . . | lve. Caverns arr. | . . 1045 . .
+930p 400p 415p 1145 500 | lve. White City, N. M. arr. | 310 945 1030 500p 1000p
+1000p 430p 445p 1215p 530 | Carlsbad | 240 915 1000 430p 930p
+AM PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM
+
+[equipment] Train 3—STREAMLINER GOLDEN STATE. Extra Fare. Via R. I. and S. P.
+★ Full Lounge Car | Chicago to Los Angeles | Barber, Shower Bath | For Pullman passengers
+★ Standard Sleepers | New York to Los Angeles | Bedrooms, Compartments, Drawing-rooms | Note: Operates via Penna. No. 79 and N. Y. C. No. 59 alternate days. Consult agent.
+★ Standard Sleepers | Chicago to Los Angeles | Roomettes, Compartments, Drawing-rooms, Bedrooms, Sections
+★ Standard Sleepers | Chicago to Phoenix | Compartments, Drawing-rooms
+★ Standard Sleepers | St. Louis to Los Angeles | Sections, Roomettes, Bedrooms | via Missouri Pacific No. 9 to Kansas City. R.I.-S.P. No. 3
+★ Dining Car | Chicago to Los Angeles
+★ Coffee Shop Car | Chicago to Los Angeles
+★ Reclining Chair Cars | Chicago to Los Angeles | all seats in Chair Cars must be reserved in advance
+Tickets Honored | Ask agents
+[equipment] Train 39—IMPERIAL. Via R. I. and S. P.
+★ Full Lounge Car | Chicago to Los Angeles | For Pullman passengers
+★ Standard Sleepers | Chicago to Los Angeles | Sections, Drawing-room, Compartments
+★ Standard Sleepers | Chicago to Phoenix | Drawing-room, Compartments | Occupancy until 7 00 a.m.
+★ Standard Sleepers | Chicago to Tucson | Sections, Drawing-room, Compartments | Occupancy until 7 00 a.m.
+★ Standard Sleepers | Kansas City to Los Angeles | Sections, Compartments, Drawing-room
+★ Standard Sleepers | Chicago to San Diego | Sections, Drawing-room, Compartments | Via S. D. & A. E. from Yuma
+★ Tourist Cars | Chicago to Los Angeles
+★ Diner | Chicago to Los Angeles
+★ Chair Cars | Chicago to Los Angeles
+★ Chair Cars | Chicago to San Diego | Via S. D. & A. E. from Yuma
+Tickets Honored | Ask agents
+[equipment] Train 47—PASSENGER. Via S. P.
+★ Coach | El Paso to Los Angeles | For local passengers only
+Tickets Honored | All classes
+[equipment] Train 43—PASSENGER. Via R. I. and S. P.
+★ Lounge Car | El Paso to Los Angeles | For Pullman passengers
+★ Standard Sleepers | Memphis to Los Angeles | Section, Drawing-room, Compartment | On R. I. No. 111 to Tucumcari
+★ Standard Sleepers | St. Louis to Los Angeles | Section, Drawing-room, Compartments | M. P. & T. P. to El Paso
+★ Standard Sleepers | Tucson to Los Angeles | Section, Drawing-room
+★ Chair Cars | Memphis to Los Angeles | On R. I. No. 111 to Tucumcari
+★ Chair Cars | Oklahoma City to Los Angeles | On R. I. No. 111 to Tucumcari
+★ Chair Cars | Fort Worth to Los Angeles | On T. & P. to El Paso
+★ Diner | Carrizozo to Los Angeles
+★ News Agent Service | El Paso to Los Angeles | Sandwiches, Coffee, etc.
+Tickets Honored | All Classes
