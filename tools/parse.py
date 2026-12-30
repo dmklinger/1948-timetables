@@ -215,7 +215,8 @@ def table(P,t,i,far):
         halves=sum('dots' in x['split'] for r,x in L if x and x['t']=='time' and x.get('split'))>=3; pair=re.match(r'([^\W_]+)/([^\W_]+)(-.*)?$',num or '') if halves else None      # '119/173-375-3': two trains side by side in one column, New York 3:20 in its left half and Boston 11:00 PM in its right half, till both come together
         if pair: number=num=pair[1]+(pair[3] or '')
         # upwards the number of a lower train stands above its times: it is met after them
-        ahead=[x['text'] for r,x in L if x and x['t']=='head'] if up else []
+        whole=lambda n:number if number and '-' in number and n!=number and set(n.split('-'))<=set(number.split('@')[0].split('-')) else n      # a column headed 55-53, and [53] where the train takes its second number: one train, not two
+        ahead=[whole(x['text']) for r,x in L if x and x['t']=='head'] if up else []
         if up and ahead: num=ahead.pop(0)
         for r,x in L:
             if r['line'] in other: fresh=True
@@ -227,7 +228,7 @@ def table(P,t,i,far):
                 continue
             if x['t']=='head':
                 if up: num=ahead.pop(0) if ahead else number
-                else: num=x['text']
+                else: num=whole(x['text'])
                 gap=True; cur=None; continue
             if x['t'] in('dots',): gap=True; continue
             if x['t']=='sign' and r['type']=='stop' and any(means(s).get('stop') for s in x['signs']): flags.append(dict(stop=r['stop']['name'],stop_type='flag',time=None)); continue
