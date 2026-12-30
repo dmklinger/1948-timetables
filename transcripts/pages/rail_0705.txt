@@ -1,0 +1,287 @@
+format: 2
+page: rail_0705
+printed: 695
+kind: timetable
+company: St. Louis-San Francisco Railway Co.
+text: Frisco
+text: Serving the Southeast and Southwest
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+¶ = Daily, except Monday.
+f = Stops on signal to take on or let off passengers.
+● = Frisco Transportation Company Bus honors tickets reading via St. L.-S. F. Ry.
+□ = Monday, Wednesday and Friday.
+Ψ = Mixed train.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Bus Service between Kennett, Hayti and Caruthersville, see Table 26. (printed sideways right of the table)
+
+[table 23] St. Louis, Cape Girardeau, Kennett and Caruthersville
+at: 0.11 0.14 0.45 0.62
+date: 1947-05-01
+clock: Central
+cols: Bus 807-881 | 882-808 Bus@2
+text: See Note.
+kind Bus,Bus@2 = Bus
+kind 807-881,882-808 rows Brooks Junction to Hayti = motor car
+note 807-881 rows Brooks Junction to Hayti = NOTE--Rail Motor Service between Brooks Junction and Hayti. (printed sideways left of the table)
+. AM | ^ LEAVE] (C. T.) [ARRIVE | PM .
+. *848 | 0 St. Louis (Un. Sta.) {+ rail-auto} | 410p .
+. 1219p | 131.5 Cape Girardeau {+} | 1230p .
+. 122p | 155.1 ar Brooks Junc. {♁} lv | 1138 .
+. PM | ^ LEAVE] [ARRIVE | AM .
+. *130p | 155.1 Brooks Junction | 1125 .
+. 138p | 158.7 Vanduser {♁} | 1111 .
+. 143p | 160.7 Crowder | 1106 .
+. f- | 163.5 Tanner | f- .
+. f152p | 165.5 Salcedo | f1056 .
+. 201p | 168.8 Morehouse {♁} | 1050 .
+. 214p | 175.1 Canalou {♁} | 1038 .
+. 222p | 178.1 Charter Oak | 1030 .
+. f- | 179.7 Claud | f- .
+. 232p | 182.5 La Valle | 1020 .
+. f- | 185.0 Maulsby | f- .
+. 244p | 187.9 Parma {♁} | 1010 .
+. 253p | 192.0 Risco | 959 .
+. 300p | 195.0 Tallipoosa | 950 .
+. f- | 197.7 Hartzell | f- .
+. 316p | 201.9 Gideon {♁} | 936 .
+. 323p | 204.5 arr Clarkton {♁} lve | 928 .
+---
+. 323p | 204.5 lve Clarkton arr | 928 .
+. f331p | 208.3 McGuires | f917 .
+. f- | 209.3 Providence | f- .
+. 343p | 212.5 Malden {♁} | 909 .
+. f- | Providence | f- .
+. f400p | McGuires | f852 .
+. 414p | arr Clarkton lve | 838 .
+---
+. 414p | 204.5 lve Clarkton {♁} arr | 838 .
+. 423p | 208.4 arr Gibson lve | 830 .
+---
+. 423p | 208.4 lve Gibson arr | 830 .
+. 439p | 212.7 Campbell {♁} | 814 .
+. 449p | arr Gibson lve | 803 .
+---
+. 449p | 208.4 lve Gibson arr | 803 .
+. 455p | 211.0 Holcomb {♁} | 755 .
+. f502p | 214.9 Frisbee | f745 .
+. 507p | 216.2 White Oak | 742 .
+. f- | 218.4 Ipley | f- .
+AM . | ^ | . PM
+. 520p | 222.9 arr Kennett {+ ♁} lve | 726 .
+---
+*1040 528p | 222.9 lve Kennett arr | 717 155p
+. f- | 226.3 Mackeys | f- .
+. f- | 227.8 Kirk | f- .
+. f- | 229.2 Yama | f- .
+. 547p | 231.4 Bragg City {♁} | f700 .
+. 557p | 235.9 Pascola {♁} | 650 .
+1115 610p | 240.8 arr Hayti {+ ♁} lve | 640 110p
+1115 ●1115p | 240.8 lve Hayti arr | ●615 110p
+1125 ●1130p | 248.2 Caruthersville {+ ♁} | ●600 *100p
+AM PM | ^ ARRIVE] [LEAVE | *AM PM
+
+[table 24] Kennett and Leachville
+at: 0.11 0.62 0.45 0.79
+date: 1948-02-01
+cols: Bus | Bus@2
+kind Bus,Bus@2 = Bus
+●AM | ^ LEAVE] [ARRIVE | ●AM
+*550 | 0 Kennett {+ ♁} | 945
+605 | 9 Caruth | 930
+625 | 13 Senath {♁} | 925
+635 | Bucoda | .
+. | 17 Caruth | .
+. | 25 Hornersville | 850
+. | 29 Hollywood Junction | 835
+655 | 32 Arbyrd {♁} | 825
+710 | 35 Cardwell | .
+725 | 42 Boynton | 810
+740 | 44 Leachville {♁} | *800
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 25] Memphis and Pensacola
+at: 0.46 0.14 0.74 0.58
+date: 1947-12-01
+cols: 807 | 808
+. | ^ LEAVE] [ARRIVE | .
+*848{AM} | 0 St. Louis {+ ♁ rail-auto} | 410p{PM}
+555p{PM} | 305.4 arr Memphis {+ ♁} lve | 720{AM}
+---
+[107] | ^ LEAVE] [ARRIVE | [108]
+*645{AM} | 0 Springfield {+ ♁} | 555p{PM}
+440p{PM} | 282.6 arr Memphis {+ ♁} lve | 805{AM}
+---
+[223-207] | ^ LEAVE] [ARRIVE | [208-108]
+*610p{PM} | 0 Memphis {+ ♁ rail-auto} | 655{AM}
+1010p{»} | 128.4 ar Amory, Miss {+ ♁} lv | 335{»}
+1035p{»} | 128.4 lve Amory arr | 145{»}
+1055p{»} | 140.2 Aberdeen {+} | 120{»}
+f1110p{»} | 148.0 Hamilton {♁} | f105{»}
+1120p{»} | 154.1 Kolola Springs {♁} | 1255{»}
+1135p{PM} | 165.4 Columbus {+ ♁} | 1240{»}
+f1215{AM} | 178.0 Forreston, Miss {♁} | f1215{»}
+f1232{»} | 186.5 Pickensville, Ala. {♁} | f1201{AM}
+1249{»} | 197.2 Aliceville {♁} | 1143p{PM}
+f110{»} | 206.1 Ridge {♁} | f1127p{»}
+f120{»} | 212.0 West Greene {♁} | f1118p{»}
+f128{»} | 217.2 Mount Hebron {♁} | f1109p{»}
+141{»} | 225.3 Boligee {♁} | 1055p{»}
+f203{»} | 234.3 Thornhill {♁} | f1034p{»}
+f211{»} | 237.8 Forkland {♁} | f1028p{»}
+240{»} | 248.5 Demopolis {+ ♁} | 1004p{»}
+f301{»} | 262.3 Jefferson | f945p{»}
+315{»} | 266.6 Linden {♁} | 934p{»}
+348{»} | 281.5 Magnolia {♁} | 913p{»}
+409{»} | 291.3 Kimbrough {♁} | 843p{»}
+f435{»} | 303.7 Coy | f816p{»}
+453{»} | 310.6 Hybart {♁} | 800p{»}
+f512{»} | 321.9 Pryor {♁} | f741p{»}
+532{»} | 331.3 Fountain {♁} | 724p{»}
+f548{»} | 338.3 West Monroeville | f710p{»}
+f602{»} | 343.4 Mexia | f657p{»}
+611{»} | 347.7 Frisco City {♁} | 650p{»}
+f- | 352.1 Megargel | f-
+622{»} | 355.0 Goodway {♁} | 636p{»}
+f- | 360.1 Vocation | f-
+f639{»} | 364.1 Huxford | f620p{»}
+649{»} | 369.8 McCullough {♁} | 609p{»}
+f702{»} | 377.0 Freemanville | f556p{»}
+707{»} | 380.2 Atmore {♁} | 550p{»}
+f731{»} | 390.7 Walnut Hill | f528p{»}
+f742{»} | 398.0 McKinnon | f515p{»}
+f752{»} | 404.7 Barrineau Park {♁} | f505p{»}
+f806{»} | 411.9 Muscogee {♁} | f454p{»}
+f814{»} | 415.8 North Pensacola | f447p{»}
+845{AM} | 433.7 ar Pensacola {+ ♁ rail-auto} lv | *415p{PM}
+
+[table 27] Poplar Bluff, Kennett and Hayti
+at: 0.46 0.59 0.74 0.79
+date: 1948-02-01
+cols: Bus Bus@2 | Bus@3 Bus@4
+kind Bus,Bus@2,Bus@3,Bus@4 = Bus
+●PM ●AM | ^ LEAVE] [ARRIVE | ●AM ●PM
+*225p *800 | 0 Poplar Bluff {♁} | 1025 430p
+255p . | 18 Broseley | 955 400p
+315p 835 | 26 Qulin {♁} | 935 340p
+330p 850 | 33 Fagus {♁} | 920 325p
+345p 905 | 38 Pollard | 900 310p
+400p 925 | 44 Piggott {♁} | 845 255p
+420p 955 | 54 Carryville | 820 230p
+433p 1005 | 56 Nimmons | 805 220p
+455p 1035 | 66 arr Kennett {+ ♁} lve | 740 200p
+520p 1040 | 66 lve Kennett arr | 740 155p
+. . | Mackeys | . .
+. . | 78 Bragg City {♁} | . .
+. . | 81 Pascola {♁} | . .
+550p 1115 | 84 Hayti {+ ♁} | 710 110p
+600p 1125 | 90 Caruthersville {+ ♁} | *700 *100p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+[note] For Additional Bus Service between Kennett and Hayti, see Table 26.
+
+[table 26] Kennett and Caruthersville
+at: 0.11 0.79 0.74 0.89
+date: 1948-02-01
+cols: Bus Bus@2 Bus@3 Bus@4 Bus@5 | Bus@6 Bus@7 Bus@8 Bus@9 Bus@10
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9,Bus@10 = Bus
+● ● ● ● ● | ^ | ● ● ● ● ●
+PM PM PM AM AM | ^ LEAVE] [ARRIVE | AM AM AM PM PM
+*1030p *520p *135p *1040 *835 | 0 Kennett {+} | 525 740 1105 155p 420p
+. . 200p . 900 | 8.5 Bragg City | . . 1040 . 355p
+. . 225p . 925 | 13.0 Pascola | . . . . 330p
+1115p 550p 245p 1115 945 | 17.9 arr Hayti {+} lve | 455 710 1010 110p 310p
+1115p 550p 315p 1115 1010 | 17.9 lve Hayti arr | 440 710 950 110p 250p
+1130p 600p 330p 1125 1025 | 25.3 Caruthersville {+} | *420 *700 *935 *100p *235p
+PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM
+
+[table 28] Cuba and Salem
+at: 0.75 0.14 0.96 0.39
+date: 1947-05-01
+cols: 1241 | 1240
+kind 1241,1240 = mixed
+ΨAM | ^ LEAVE] [ARRIVE | ΨPM
+†630 | 0 Cuba {♁} | 1215p
+653 | 8.5 Steelville {♁} | 1130
+f720 | 16.4 Keysville | f1105
+f- | 19.5 Crooked Creek | f-
+735 | 21.0 Wesco | 1050
+750 | 24.4 Cooks | 1035
+f810 | 30.6 Bangert | f1015
+f825 | 35.3 Howes | f1000
+900 | 40.3 Salem {♁} | †945
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 29] Fort Gibson, Muskogee and Okmulgee
+at: 0.75 0.40 0.96 0.51
+cols: - | -
+note #1,#2 = See Note ▲. Note ▲--Service by Extras.
+. | ^ LEAVE] [ARRIVE | .
+. | 0 Fort Gibson {♁} | .
+. | 8.5 Muskogee {+ ♁} | .
+. | ^ ARRIVE] [LEAVE | .
+
+[table 29] Muskogee and Okmulgee
+at: 0.75 0.51 0.96 0.58
+date: 1947-05-01
+cols: 542 | 543
+kind 542,543 = mixed
+note 542 = Ψ542
+note 543 = Ψ543
+AM | ^ LEAVE] [ARRIVE | AM
+†1201 | 0 Muskogee {+} | 445
+- | 7.4 Crekola | -
+- | 10.4 Beland | -
+f1245 | 18.9 Boynton {♁} | f400
+- | 25.5 Eram | -
+f120 | 31.7 Morris {♁} | f335
+135 | 39.2 Okmulgee {+ ♁} | †315
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 30] Wilson Junc. and Wilson
+at: 0.75 0.58 0.96 0.70
+date: 1947-05-01
+cols: 849 | -
+kind 849 = mixed
+note #2 = No service northbound. (printed sideways)
+AM | ^ LEAVE] [ARRIVE | .
+†945 | 0 Wilson Junction | .
+f950 | 2.0 Lowden | .
+f- | 4.9 McFerrin | .
+f1020 | 12.6 Shippen | .
+f1040 | 13.0 Keiser {♁} | .
+f1100 | 17.6 Marie | .
+1155 | 21.5 Wilson {+ ♁} | .
+AM | ^ ARRIVE] [LEAVE | .
+
+[table 31] Marked Tree and Lepanto
+at: 0.75 0.70 0.96 0.80
+date: 1947-12-01
+cols: 265 | 264
+kind 265,264 = mixed
+AM | ^ LEAVE] [ARRIVE | AM
+□920 | 0 Marked Tree {+ ♁} | 1105
+930 | 2.3 Tyronza Junction | 1055
+1005 | 11.2 Lepanto {♁} | □1015
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 32] Enid and Avard
+at: 0.75 0.80 0.96 0.95
+date: 1947-06-15
+cols: 633 | 632
+kind 633,632 = mixed
+AM | ^ LEAVE] [ARRIVE | AM
+†500 | 0 Enid {+ ♁} | 1159
+f527 | 9.7 Carrier {♁} | f1115
+f552 | 17.9 Goltry {♁} | f1055
+f616 | 24.4 Helena {♁} | f1040
+f631 | 29.2 McWillie | f1025
+f655 | 35.6 Carmen {♁} | f959
+f724 | 43.7 Dacoma | f935
+f740 | 50.0 Hopeton | f920
+800 | 57.5 Avard {♁} | †900
+AM | ^ ARRIVE] [LEAVE | AM

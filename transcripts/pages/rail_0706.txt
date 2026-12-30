@@ -1,0 +1,303 @@
+format: 2
+page: rail_0706
+printed: 696
+kind: timetable
+company: St. Louis-San Francisco Railway Co.
+text: Frisco
+text: Serving the Southeast and Southwest
+
+[signs]
+* = Daily.
+a = Stops to let off revenue passengers from St. Louis.
+f = Stops on signal to take on or let off passengers.
+■ = Stops on signal to take on or let off revenue passengers.
+♯ = Train No. 4.
+♮ = Train No. 3.
+‖ = Meals.
+△ = Non-agency stations.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD--Central time.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[note] For additional schedules between Kansas City and Springfield, see Table 3. (printed sideways on both sides of table 34)
+
+[table 34] Kansas City and Springfield, via Belton and Bolivar
+at: 0.11 0.14 0.39 0.58
+date: 1947-11-23
+clock: Central
+cols: 21 | 20
+. | ^ LEAVE] [ARRIVE | .
+. | Kansas City {rail-auto} | .
+AM | ^ | PM
+*930 | 0 Union Station {+ ♁} | 535p
+945 | 6.0 Centropolis {♁} | 519p
+f952 | 8.7 Thirty-seventh St | f511p
+f1003 | 15.2 Dodson | f459p
+1006 | 17.2 Holmes | 456p
+1009 | 19.1 Jeffreys | 452p
+1018 | 21.8 Grandview {♁} | 447p
+1030 | 27.3 Belton {♁} | 435p
+f1037 | 31.9 Harrelson | f426p
+1044 | 35.8 Peculiar | 419p
+1100 | 44.4 Harrisonville {+ ♁} | 404p
+1117 | 50.9 East Lynne {♁} | 345p
+f1124 | 54.9 Gunn City | f338p
+1130 | 58.7 Latour | 333p
+f1140 | 64.4 Quick City | f324p
+1149 | 68.7 Blairstown {♁} | 317p
+f1158 | 74.0 Maurine | f306p
+f1206p | 78.6 Harvey | f259p
+‖1220p | 85.9 arr Clinton {+ ♁} lve | 245p
+1250p | 85.9 lve Clinton arr | ‖215p
+110p | 96.6 Brownington | 154p
+118p | 99.9 Deepwater | 146p
+- | 105.8 Chloe | -
+132p | 109.0 Lowry City {+} | 132p
+152p | 116.9 Osceola {+ ♁} | 115p
+f201p | 121.3 Vista | f1259p
+213p | 128.1 Gerster | 1249p
+225p | 133.8 Weaubleau {♁} | 1239p
+238p | 140.0 Flemington | 1227p
+f251p | 148.3 Cliquot | f1213p
+308p | 155.1 Bolivar {+ ♁} | 1202p
+- | 159.1 Karlin | -
+323p | 163.5 Morrisville | 1139
+329p | 165.4 Wishart | 1135
+f337p | 170.4 Graydon Springs | f1127
+347p | 174.4 Walnut Grove | 1121
+f351p | 177.0 Harold | f1115
+f355p | 179.4 Pearl | f1111
+403p | 184.2 Willard | 1104
+435p | 195.2 ar Springfield {+ ♁} lv | *1035
+♯630p | 195.2 lve Springfield arr | ♮500
+■749p | 252.6 Lebanon {+ ♁} | ■350
+920p | 315.3 Newburg {+ ♁} | 215
+■938p | 323.8 Rolla {+ ♁} | a145
+♯1215 | 434.5 St. Louis {+ ♁ rail-auto} | ♮‖1120p
+AM | ^ ARRIVE] [LEAVE | *PM
+
+[table 35] Hugo and Ardmore
+at: 0.39 0.14 0.67 0.40
+date: 1947-09-28
+clock: Central
+cols: 773 | 774-710-10
+. | 0 lve St. Louis {+ rail-auto} arr | 759{AM}
+. | 560.8 arr Hugo {+ ♁} lve | 148p{PM}
+---
+kind 773,774-710-10 = Rail Motor
+. | ^ LEAVE] [ARRIVE | .
+*220p{PM} | 0 Hugo {+ ♁} | 1225p{PM}
+f233p{»} | 6.8 Forney | f1210p{»}
+242p{»} | 11.3 Soper {♁} | 1201p{PM}
+f248p{»} | 14.0 Jasper | f1155{AM}
+305p{»} | 21.3 Boswell {♁} | 1142{»}
+f315p{»} | 26.5 Booth | f1131{»}
+325p{»} | 31.6 Bennington {♁} | 1122{»}
+337p{»} | 38.0 Bokchito {♁} | 1109{»}
+f348p{»} | 43.0 Blue | f1058{»}
+f353p{»} | 45.5 Pirtle | f1053{»}
+414p{»} | 52.1 Durant {+ ♁} | 1030{»}
+f426p{»} | 57.6 Kiersey | f1020{»}
+432p{»} | 60.2 Mead | 1014{»}
+442p{»} | 64.9 Lakeside {♁} | 1002{»}
+f504p{»} | 74.5 Kingston {♁} | f940{»}
+523p{»} | 81.7 Madill {+ ♁} | 925{»}
+f528p{»} | 83.1 Oakland | f916{»}
+f543p{»} | 90.0 Simpson | f903{»}
+f550p{»} | 93.3 Frisco Junction | f856{»}
+f553p{»} | 94.5 Durwood | f853{»}
+f603p{»} | 99.0 Provence | f844{»}
+620p{PM} | 105.9 arr Ardmore {+ ♁} lve | *830{AM}
+
+[table 36] Hugo and Hope
+at: 0.67 0.14 0.96 0.42
+date: 1947-09-28
+clock: Central
+cols: 774 | 773-710-10
+. | 0 lve St. Louis {+ rail-auto} arr | 759{AM}
+. | 560.8 arr Hugo {+ ♁} lve | 148p{PM}
+---
+kind 774,773-710-10 = Rail Motor
+. | ^ LEAVE] [ARRIVE | .
+*210p{PM} | 0 Hugo {+ ♁} | 1220p{PM}
+225p{»} | 8.8 Sawyer | 1159{AM}
+240p{»} | 15.6 Fort Towson {♁} | 1145{»}
+f249p{»} | 19.4 Swink | f1136{»}
+305p{»} | 25.7 Valliant | 1124{»}
+315p{»} | 30.6 Millerton | 1110{»}
+324p{»} | 35.0 Garvin {♁} | 1100{»}
+338p{»} | 43.5 Idabel {+ ♁} | 1044{»}
+f356p{»} | 50.8 Kulli | f1025{»}
+404p{»} | 54.8 Haworth {♁} | 1017{»}
+f413p{»} | 59.2 Bokhoma {♁} | 1008{»}
+f- | 61.0 America | f-
+427p{»} | 66.5 Arkinda | 955{»}
+440p{»} | 72.6 Foreman {♁} | 943{»}
+f- | 76.1 Pankov | f-
+453p{»} | 79.4 Arden | 929{»}
+515p{»} | 88.5 Ashdown {♁} | 913{»}
+f- | 96.8 Cole | f-
+f- | 98.5 Red Bluff | f-
+f538p{»} | 100.7 Orton | f848{»}
+f- | 103.2 Dave | f-
+549p{»} | 106.5 McNab | 837{»}
+f601p{»} | 112.4 Powers | f826{»}
+620p{PM} | 120.8 arr Hope {♁} lve | *810{AM}
+
+[table 37] Depew and Tidal
+at: 0.67 0.41 0.96 0.47
+cols: - | -
+text: FREIGHT SERVICE ONLY.
+note #1,#2 = FREIGHT SERVICE ONLY.
+. | 0 Depew | .
+. | 8.9 Shamrock | .
+. | 12.6 Tidal | .
+
+[table 38] Pratt City and Bessemer
+at: 0.67 0.48 0.96 0.55
+cols: - | -
+text: FREIGHT SERVICE ONLY.
+note #1,#2 = FREIGHT SERVICE ONLY.
+. | 0 Pratt City | .
+. | 1.2 Ensley | .
+. | 7.3 Woodward | .
+. | 10.8 Bessemer | .
+
+[table 39] Dora and Debardeleben
+at: 0.67 0.55 0.96 0.64
+cols: - | -
+text: FREIGHT SERVICE ONLY.
+note #1,#2 = FREIGHT SERVICE ONLY.
+. | 0 Dora | .
+. | 0.7 Bergens | .
+. | 4.4 Lorton | .
+. | 5.0 Sumiton | .
+. | 8.6 Drummond | .
+. | 9.6 Debardeleben | .
+
+[table 40] Arcadia and Cherryvale
+at: 0.11 0.59 0.39 0.76
+cols: - | -
+text: FREIGHT SERVICE ONLY.
+note #1,#2 = FREIGHT SERVICE ONLY.
+. | 0 Arcadia | .
+. | 3.2 Howe | .
+. | 5.8 Barber | .
+. | 7.6 Mulberry | .
+. | 13.7 Minden Mines | .
+. | 21.7 Pittsburg | .
+. | 26.0 Kramer | .
+. | 29.6 Wolfe | .
+. | 31.2 Cherokee | .
+. | 37.9 Monmouth | .
+. | 42.3 McCune | .
+. | 46.3 Strauss | .
+. | 51.9 Brownstone | .
+. | 56.5 Parsons | .
+. | 65.5 Dennis | .
+. | 75.2 Cherryvale | .
+
+[table 41] Rogers and Bentonville
+at: 0.39 0.40 0.67 0.47
+cols: - | -
+text: FREIGHT SERVICE ONLY.
+note #1,#2 = FREIGHT SERVICE ONLY.
+. | 0 Rogers | .
+. | 3.7 Apple Spur | .
+. | 6.5 Bentonville | .
+
+[table 42] Cherry Valley Junction and Cherry Valley
+at: 0.39 0.48 0.67 0.55
+cols: - | -
+text: FREIGHT SERVICE ONLY.
+note #1,#2 = FREIGHT SERVICE ONLY.
+. | 0 Cherry Valley Junc. | .
+. | 4.6 Elayer | .
+. | 6.0 Cherry Valley | .
+
+[table 43] Springfield and Ozark
+at: 0.39 0.55 0.67 0.63
+cols: - | -
+text: FREIGHT SERVICE ONLY.
+note #1,#2 = FREIGHT SERVICE ONLY.
+. | 0 Springfield | .
+. | 3.7 Langston | .
+. | 7.1 Galloway | .
+. | 13.7 Cassidy | .
+. | 18.1 Ozark | .
+
+[table 44] Scullin and Sulphur
+at: 0.39 0.64 0.67 0.69
+cols: - | -
+text: FREIGHT SERVICE ONLY.
+note #1,#2 = FREIGHT SERVICE ONLY.
+. | 0 Scullin | .
+. | 8.8 Sulphur | .
+
+[table 45] Jenson and Mansfield
+at: 0.11 0.76 0.39 0.84
+cols: - | -
+text: FREIGHT SERVICE ONLY.
+note #1,#2 = FREIGHT SERVICE ONLY.
+. | 0 Jenson | .
+. | 1.7 Hackett | .
+. | 9.4 Montreal | .
+. | 10.7 Midland | .
+. | 15.7 Huntington | .
+. | 18.6 Mansfield | .
+
+[table 46] Quapaw and Baxter Springs
+at: 0.39 0.71 0.67 0.79
+cols: - | -
+text: FREIGHT SERVICE ONLY.
+note #1,#2 = FREIGHT SERVICE ONLY.
+. | 0 Quapaw | .
+. | 2.6 Century | .
+. | 3.6 Cardin | .
+. | 5.1 Picher | .
+. | 8.2 South Hockerville | .
+. | 8.6 Hockerville | .
+. | 12.5 Baxter Springs | .
+
+[table 47] Tulsa-Dallas-Fort Worth
+at: 0.67 0.64 0.96 0.90
+date: 1947-09-20
+clock: Central
+cols: 507 | 508
+text: For complete schedule, see Table 16.
+note 507,508 = Note ⊡--Frisco trains Nos. 507 and 508 use Frisco station at Denison. Joint Frisco-Katy trains Nos. 1, 2, 7 and 8 use M-K-T station.
+. | ^ LEAVE] [ARRIVE | .
+*1100p{PM} | 0 Tulsa {+ ♁ rail-auto} | 725{AM}
+445{AM} | 261.7 arr Denison {+ ♁} lve | 120{»}
+= (St. Louis, San Francisco and Texas Ry.) (See Note ⊡)
+445{AM} | 212.9 lve Denison arr | 120{AM}
+510{»} | 222.1 arr Sherman {+ ♁} lve | 1255{»}
+515{»} | 222.1 Sherman | 1250{»}
+- | 228.6 Hilton {△} | -
+- | 234.1 Dorchester | -
+- | 241.2 Gunter | -
+- | 244.4 Marilee {△} | -
+551{»} | 250.0 Celina | 1211{AM}
+- | 256.1 Prosper | -
+608{»} | 261.2 Frisco | 1157p{PM}
+- | 267.1 Camey | -
+- | 271.2 Hebron | -
+- | 276.9 Carrollton | -
+- | 280.6 Gribble {△} | -
+- | 287.1 Irving | -
+700{»} | 295.9 arr Dallas {+ ♁} lve | 1100p{»}
+705{»} | 295.9 lve Dallas {rail-auto} arr | 1045p{»}
+815{AM} | 310.0 ar Ft. Worth (Union Station) {+ ♁ rail-auto} lv | *935p{PM}
+
+[table 48] Aurora and Miller
+at: 0.11 0.85 0.39 0.95
+cols: - | -
+text: FREIGHT SERVICE. SEE NOTE
+note #1,#2 = FREIGHT SERVICE. SEE NOTE
+. | 0 Aurora {+ ♁} | .
+. | 5.1 Elliott | .
+. | 11.6 Mount Vernon {♁} | .
+. | 20.4 Miller | .
+[note] NOTE--Freight train, carrying passengers, Aurora to Mt. Vernon and return, leaves Aurora, daily, except Sunday between 1 00 p.m. and 2 00 p.m.

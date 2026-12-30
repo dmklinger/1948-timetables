@@ -1,0 +1,58 @@
+format: 2
+page: rail_0707
+printed: 697
+kind: timetable
+company: Quanah, Acme & Pacific Railway
+text: Quanah, Acme & Pacific-Frisco "The Red Raven" (on the route map "Route of Transcontinental Traffic")
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+f = Flag stop.
+△ = Non-agency stations.
++ = Coupon stations.
+♁ = Telegraph stations.
+¹ = Connections with Fort Worth & Denver City Ry. and St. Louis-San Francisco Ry.
+² = Connections with Fort Worth & Denver City Ry.
+³ = Connections with Santa Fe Lines.
+
+[note] STANDARD--Central time.
+[note] EQUIPMENT TRAINS 9 AND 10.--Trains 9 and 10 carry Through Standard Sleepers between Oklahoma City and St. Louis.
+[note] Total Mileage operated, 130.
+[note] CONNECTIONS: 1 With Fort Worth & Denver City Ry. and St. Louis-San Francisco Ry. 2 With Fort Worth & Denver City Ry. 3 With Santa Fe Lines.
+[skipped] list of officers and traffic representatives; map of the Quanah Route and connecting lines; map "Route of Transcontinental Traffic"
+
+[table 1] Quanah, Acme & Pacific and Frisco Lines
+at: 0.11 0.77 0.65 0.94
+date: 1948-02
+clock: Central
+cols: 1 9-409 | 410-10 2
+. *617p{PM} | 0 lve St. Louis (Frisco Lines) arr | 759{AM} .
+. 900{AM} | 542 lve Oklahoma City (Frisco Lines) {ditto} arr | 420p{PM} .
+. 1021{AM} | 583 lve Chickasha (Frisco Lines) {ditto} arr | 300p{PM} .
+. 1225p{PM} | 633 lve Lawton (Frisco Lines) {ditto} arr | 115p{PM} .
+. 215p{PM} | 690 lve Altus (Frisco Lines) {ditto} arr | 1053{AM} .
+. - | 0 lve Red River arr | - .
+. 345p{PM} | 8.1 arr Quanah lve | *920{AM} .
+†510{AM} . | 8.1 lve Quanah {+ ♁ ¹} arr | . 200p{PM}
+535{»} . | 13.0 Acme {♁ ²} | . 140p{»}
+555{»} . | 23.5 Lazare {♁} | . 120p{»}
+f602{»} . | 27.3 Sommer {△} | . f113p{»}
+f615{»} . | 33.6 Baker {△} | . f100p{»}
+623{»} . | 37.4 Swearingen {♁} | . 1251p{»}
+f635{»} . | 44.1 Jacobs {△} | . f1239p{»}
+650{»} . | 50.2 Paducah {♁} | . 1229p{»}
+f715{»} . | 60.5 Narcisso {△} | . f1207p{PM}
+f745{»} . | 76.5 Russellville {△} | . f1136{AM}
+810{»} . | 87.2 Roaring Springs {♁} | . 1117{»}
+845{»} . | 103.0 Dougherty | . 1043{»}
+915{AM} . | 119.0 arr Floydada {³} lve | . †1015{AM}
+
+[table Matador] Matador Line
+at: 0.65 0.77 0.96 0.85
+cols: - | -
+note #1,#2 = Truck and Bus Service between Roaring Springs and Matador.
+. | 0 Matador | .
+. | 8 Roaring Springs | .
+. | 40 Floydada | .
+. | 87 Quanah | .

@@ -1,0 +1,231 @@
+format: 2
+page: rail_0701
+printed: 691
+kind: timetable
+company: St. Louis-San Francisco Railway Co.
+text: Serving the Southeast and Southwest. FRISCO
+text: Table 3-Kansas City, Memphis, Pensacola, Birmingham and the Southeast.
+
+[signs]
+* = Daily
+† = daily, xecept Sunday.
+b = Stops on signal to take on revenue passengers for Olathe and stations south.
+f = Stops on signal to take on or let off passengers.
+v = Stops on signal to take on revenue passengers only for Kansas City, St. Louis, Tulsa or beyond and to let off revenue passengers from Memphis and beyond.
+x = Stops on signal to let off revenue passengers from Kansas City, St. Louis, Joplin, Tulsa and beyond and to take on revenue passengers for Memphis and beyond.
+y = Stops on signal to let off revenue passengers from Memphis and beyond and to take on revenue passengers for Birmingham and beyond.
+z = Stops to let off revenue passengers from Birmingham and beyond and on signal to take on revenue passengers for Memphis and beyond.
+♮ = Via Tamiami Trail Tours Bus (connections made at Union Station, Tampa).
+■ = Stops on signal to take on or let off revenue passengers.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD-Central time.
+[note] Columns 21 and 20 carry the words "For complete schedule, see Table 34." from Hillsdale to Pilgrim.
+
+[table 3] Kansas City-Springfield-Memphis
+at: 0.11 0.15 0.55 0.935
+date: 1947-12-01
+clock: Central
+cols: 111-103 105 21 117 107 | 106 104-118 108 112 20
+name 105 rows Rosedale to Buck = Kansas City-Florida Special.
+name 106 rows Rosedale to Buck = Kansas City-Florida Special.
+name 117 rows Rosedale to Hillsdale = The Firefly.
+name 104-118 rows Rosedale to Hillsdale = The Firefly.
+name 107 rows Lockwood to Nichols = The Sunnyland.
+name 108 rows Lockwood to Nichols = The Sunnyland.
+note 21 rows Hillsdale to Pilgrim = For complete schedule, see Table 34.
+note 20 rows Hillsdale to Pilgrim = For complete schedule, see Table 34.
+PM PM AM AM . | ^ LEAVE] [ARRIVE | AM PM . AM PM
+*1100p *825p *930 *930 . | 0 Kansas City {+ ♁ rail-auto} | 800 800p . 740 535p
+b1107p - . - . | 3.2 Rosedale {♁} | - - . f726 .
+b1113p - . - . | 7.6 Merriam {♁} | - - . f716 .
+b1119p - . - . | 13.1 Lenexa {♁} | - - . f705 .
+1130p - . - . | 19.7 Olathe {♁} | - - . 654 .
+f1140p - . - . | 27.6 Ocheltree | - - . f639 .
+f1143p - . - . | 29.3 Spring Hill {♁} | - - . f636 .
+f1150p - - - . | 35.4 Hillsdale {♁} | - - . f626 -
+1208 ■919p - ■1025 . | 42.2 Paola {+ ♁} | 702 ■707p . 616 -
+- - - - . | 47.6 Henson {♁} | - - . - -
+f1222 - - - . | 53.4 Fontana {♁} | - - . f555 -
+1233 - - ■1048 . | 60.9 La Cygne {+ ♁} | - f642p . 544 -
+f1240 - - - . | 66.6 Boicourt {♁} | - - . f533 -
+1251 - - ■1103 . | 73.2 Pleasanton {+ ♁} | - ■627p . 526 -
+f101 - - - . | 81.1 Prescott {♁} | - - . f512 -
+f106 - - - . | 85.2 Fulton {♁} | - - . f502 -
+f112 - - - . | 91.0 Hammond {♁} | - - . f451 -
+130 1025p - 1133 . | 97.9 arr Fort Scott {+ ♁} lve | 550 555p . *437 -
+150 1035p - AM . | 97.9 lve Fort Scott arr | 540 530p . AM -
+206 - - . . | 108.4 Garland {♁} | - 510p . . -
+219 - - . . | 114.8 Arcadia {+ ♁} | - 500p . . -
+f224 - - . . | 118.3 Buck {♁} | - f452p . . -
+236 - - . . | 123.4 Liberal {+ ♁} | - 446p . . -
+248 - - . . | 131.0 Iantha {♁} | - 436p . . -
+305 1128p - . . | 138.0 Lamar {+ ♁} | 450 426p . . -
+313 - - . . | 143.7 Kenoma {♁} | - f416p . . -
+325 - - . . | 150.2 Golden City {+ ♁} | - 407p . . -
+340 - - . . | 157.9 Lockwood {+ ♁} | - 356p . . -
+356 - - . . | 165.5 Greenfield {+ ♁} | - 343p . . -
+f409 - - . . | 169.9 Pilgrim {♁} | - f333p . . -
+423 - . . . | 175.2 Everton {+ ♁} | - 327p . . .
+f428 - . . . | 178.2 Hill | - f321p . . .
+442 - . . . | 182.6 Ash Grove {+ ♁} | - 315p . . .
+455 - . . . | 189.0 Bois d'Arc {♁} | - 304p . . .
+f503 - . . . | 193.8 Elwood {♁} | - f257p . . .
+f510 - . . . | 197.6 Nichols {♁} | - f252p . . .
+520 1250 435p . AM | 201.3 arr Springfield {+ ♁} lve | 330 *245p PM . 1035
+AM 115 PM . *645 | 201.3 lve Springfield arr | 310 PM 555p . *AM
+. - . . f704 | 211.0 Turner {♁} | - . f534p . .
+. - . . 718 | 218.4 Rogersville {♁} | - . 524p . .
+. - . . f730 | 225.9 Fordland {♁} | - . f512p . .
+. - . . f738 | 230.9 Diggins | - . f503p . .
+. - . . 749 | 236.0 Seymour {♁} | - . 454p . .
+. x218 . . 815 | 248.3 Mansfield {+ ♁} | v154 . 431p . .
+. - . . f825 | 254.6 Macomb {♁} | - . f416p . .
+. - . . 835 | 259.6 Norwood {♁} | - . f407p . .
+. x255 . . 855 | 268.9 Mountain Grove {+ ♁} | v115 . 347p . .
+. - . . f902 | 273.0 Dunn | - . f339p . .
+. x309 . . 916 | 278.5 Cabool {+ ♁} | v100 . 330p . .
+. - . . - | 288.4 Sterling {♁} | - . - . .
+. ■338 . . 948 | 292.7 Willow Springs {+ ♁} | v1235 . 300p . .
+. - . . f959 | 297.7 Burnham {♁} | - . f246p . .
+. - . . f1009 | 302.8 Pomona | - . f236p . .
+. - . . f1016 | 305.5 Olden {♁} | - . f230p . .
+. 423 . . 1040 | 313.8 West Plains {+ ♁} | 1154p . 209p . .
+. - . . f1100 | 324.7 Brandsville {♁} | - . f153p . .
+. - . . 1110 | 330.2 Koshkonong {♁} | - . 144p . .
+. 512 . . ‖1145 | 339.3 Thayer {+ ♁} | 1115p . ‖125p . .
+. - . . 1150 | 341.8 Mammoth Spring {+ ♁} | - . 1255p . .
+. - . . 1213p | 357.8 Hardy {♁} | - . 1232p . .
+. - . . 1229p | 367.9 Williford {♁} | - . 1208p . .
+. - . . 1240p | 374.7 Ravenden {♁} | - . 1156 . .
+. - . . 1250p | 380.2 Imboden {♁} | - . 1145 . .
+. - . . 106p | 389.4 Black Rock {♁} | - . 1128 . .
+. - . . 112p | 391.7 Portia {♁} | - . 1120 . .
+. 648 . . 135p | 397.5 arr Hoxie {+ ♁} lve | 944p . 1110 . .
+. 648 . . 135p | 397.5 lve Hoxie arr | 944p . 1110 . .
+. - . . f148p | 405.6 Sedgwick {♁} | - . f1046 . .
+. - . . 157p | 411.6 Bono {♁} | - . 1035 . .
+. 725 . . 220p | 419.5 Jonesboro {+ ♁} | 910p . 1022 . .
+. - . . 228p | 423.2 Nettleton, Ark {♁} | - . 1006 . .
+. - . . f240p | 430.2 Bay {♁} | - . f955 . .
+. - . . 252p | 436.1 Truman {♁} | - . 943 . .
+. - . . 316p | 446.9 Marked Tree {+ ♁} | - . 922 . .
+. - . . 325p | 451.5 Tyronza {♁} | - . 910 . .
+. - . . - | 455.9 Deckerville {♁} | - . - . .
+. - . . f337p | 458.4 Gilmore | - . f856 . .
+. - . . 346p | 461.8 Turrell {♁} | - . 850 . .
+. - . . 355p | 466.1 Clarkdale {♁} | - . 841 . .
+. - . . 408p | 473.1 Marion | - . 829 . .
+. - . . - | 480.9 Bridge Junction {♁} | - . - . .
+. 900 . . 440p | 483.9 Memphis {+ ♁ rail-auto} | *735p . *805 . .
+. AM . . PM | ^ ARRIVE] LEAVE | PM . AM . .
+---
+. . . . 507p | 0 lv Memphis (Ill. Cent.) ar | 228p . 635 . .
+. . . . 1155p | 393.8 New Orleans | *800 . *830p . .
+. . . . PM | ^ ARRIVE] [LEAVE | AM . PM . .
+
+[table 3 second] Kansas City-Memphis-Birmingham-Florida
+at: 0.55 0.15 0.99 0.935
+date: 1947-12-01
+clock: Central; Atlanta and east of it Eastern
+cols: 107 107-223 105 | 106 108 224
+name 107 rows Forsythe to Mahon = The Sunnyland.
+name 105 rows Forsythe to Sherman = Kansas City-Florida Special.
+name 106 rows Forsythe to Sherman = Kansas City-Florida Special.
+name 108 rows Forsythe to Mahon = The Sunnyland.
+. . PM | ^ LEAVE] [ARRIVE | AM . .
+AM AM *825p | 0 Kansas City {+ ♁ rail-auto} | 800 PM .
+*645 *645 115 | 201.3 lve Springfield {+ ♁} arr | 310 555p .
+440p 440p 900 | 483.9 arr Memphis {+ ♁} lve | 735p 805 .
+PM PM AM | ^ LEAVE] [ARRIVE | PM AM AM
+*1040p *610p *925 | 483.9 Memphis {+ ♁ rail-auto} | 705p 655 955
+- f639p - | 492.7 Forsythe | - - f924
+- f646p - | 496.9 Capleville {♁} | - - f916
+- f- - | 499.6 Mineral Wells | - - f912
+- 657p - | 502.2 Olive Branch {♁} | - - 906
+- f706p - | 506.9 Miller {♁} | - - f857
+- 715p - | 512.4 Byhalia {♁} | - - 848
+- f- - | 516.8 Victoria | - - f-
+- f729p - | 520.1 Red Banks {♁} | - - f832
+- f- - | 523.9 Mahon | - - f-
+1153p 745p 1031 | 529.2 Holly Springs {+ ♁} | 552p 545 816
+- f755p - | 535.7 Waites {♁} | - - f805
+- 806p - | 542.1 Pott's Camp {♁} | - - 755
+- f- - | 544.3 Winborn | - - f-
+- 817p - | 549.3 Hickory Flat {♁} | - - 743
+- 827p - | 555.7 Myrtle {♁} | - - 733
+1247 850p 1123 | 563.5 New Albany {+ ♁} | 507p 458 720
+- f859p - | 569.2 Wallerville {♁} | - - f701
+- f907p - | 574.8 Blue Springs {♁} | - - f653
+- 913p - | 578.4 Sherman {♁} | - - 646
+- f919p - | 582.8 Belden | - - f639
+135 935p 1205p | 589.3 Tupelo {+ ♁} | 425p 413 630
+- f942p - | 593.1 Plantersville | - - f614
+- 952p - | 601.4 Nettleton, Miss {♁} | - - f604
+205 1010p 1233p | 612.3 arr Amory {+ ♁} lve | 345p 335 *550
+---
+. 1035p . | 612.3 lve Amory arr | . 145 AM
+. 845 . | 921.0 ar Pensacola {+ ♁ rail-auto} lv | . *415p .
+---
+220 AM 1243p | 612.3 lve Amory arr | 335p 320 .
+f235 . - | 621.6 Quincy {♁} | - f307 .
+f241 . - | 625.7 Greenwood Springs {♁} | - f257 .
+f249 . - | 629.9 Gatman {♁} | - f249 .
+258 . y114p | 635.9 Sulligent {+ ♁} | z304p 230 .
+f312 . - | 639.2 Crews {♁} | - f218 .
+f320 . - | 642.9 Beaverton {♁} | - f211 .
+335 . - | 649.5 Guin {♁} | - 159 .
+351 . ■139p | 656.5 Winfield {+ ♁} | ■238p 143 .
+f407 . - | 664.0 Bazemore | - f118 .
+f419 . - | 669.9 Eldridge {♁} | - f108 .
+433 . 210p | 675.9 Carbon Hill {+ ♁} | 210p 1255 .
+f438 . - | 679.1 Pocahontas {♁} | - f1245 .
+f447 . - | 683.9 Townley {♁} | - f1236 .
+512 . 238p | 694.9 Jasper {+ ♁} | 136p 1210 .
+528 . - | 702.6 Cordova {+ ♁} | - 1155p .
+- . - | 704.6 Benoit {♁} | - - .
+542 . - | 708.6 Dora {♁} | - 1139p .
+f553 . - | 713.6 Quinton | - f1126p .
+f600 . - | 716.0 Palos {♁} | - f1120p .
+f603 . - | 716.9 Maben | - f1116p .
+f608 . - | 718.4 Lindbergh {♁} | - f1113p .
+f621 . - | 723.2 Adamsville {♁} | - f1104p .
+- . - | 726.0 Oakwood | - - .
+f637 . - | 730.4 Pratt City {♁} | - - .
+700 . 405p | 737.0 Birmingham {+ ♁ rail-auto} | *1215p *1030p .
+AM . PM | ^ ARRIVE] [LEAVE | PM PM .
+---
+AM . PM | ^ LEAVE] [ARRIVE | AM PM .
+*725 . *420p | 0 Birmingham (C.T.) (So.Ry.) | 1140 825p .
+125p . 1010p | 167.6 ar Atlanta (E.T.) (So.Ry.) {ditto} lv | 745 *430p .
+PM . 1030p | 167.6 lv Atlanta (So.Ry.) {ditto} ar | 630 PM .
+. . 1240 | 255.1 ar Macon (So.Ry.) {ditto} lv | 400 . .
+. . 730 | 519.7 Jacksonville (So.Ry.) {ditto} | *900p . .
+AM . AM | ^ ARRIVE] [LEAVE | PM PM .
+---
+*730 . . | 0 lv Birm'gh'm (CT) (Seab) ar | 1045 930p .
+110p AM AM | 166.5 ar Atlanta (E.T.) (Seab) {ditto} lv | *750 *600p PM
+---
+PM *910 *820 | 0 lv Jacksonville (F.E.C.) ar | 835p PM 750p
+. 212p 201p | 299.0 ar W. Palm Beach (F.E.C.) {ditto} lv | 249p . 204p
+. 345p 340p | 366.0 ar Miami (F.E.C.) {ditto} lv | *115p . *1230p
+---
+. *955 *840 | 0 lv Jacksonville (Seab.) ar | 725p . 715
+. 345p 445p | 335.9 ar W. Palm Beach (Seab.) {ditto} lv | 1115 . 1100p
+. 525p 710p | 406.0 ar Miami (Seab.) {ditto} lv | *900 PM *900p
+---
+. *955 *840 | 0 lv Jacksonville (Seab.) ar | 335p 725p 630
+. 210p 140p | 210.7 ar Tampa (Seab.) {ditto} lv | 1105 *200p 1125p
+. 405p PM | 264.6 ar St. Petersburg (Seab.) {ditto} lv | *915 PM *845p
+. 440p . | 251.0 ar Sarasota (Seab.) {ditto} lv | *840 . ♮800p
+---
+. *1045p *1035 | 0 lv Jacksonville (A.C.L.) ar | 525p . 630
+. 700 420p | 238.0 ar Tampa (A.C.L.) {ditto} lv | *1140 . 1015p
+. 930 PM | 290.0 ar Sarasota (A.C.L.) {ditto} lv | ♮940 . *715p
+---
+. *1100p *1035 | 0 lv Jacksonville (A.C.L.) ar | 520p . 620
+. 750 415p | 274.0 St. Petersburg (A.C.L.) {ditto} | *1130 . *845p
+. AM PM | ^ ARRIVE] [LEAVE | AM . PM

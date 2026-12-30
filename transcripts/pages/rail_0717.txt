@@ -1,0 +1,154 @@
+format: 2
+page: rail_0717
+printed: 707
+kind: timetable
+company: Missouri-Kansas-Texas Lines
+text: Katy Lines
+text: See NOTE for permissive stops for Limited Trains on following page.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+a = Stops to discharge revenue passengers from St. Louis and beyond, and to receive for Dallas, Fort Worth, Wichita Falls and beyond.
+b = Stops to discharge revenue passengers from Dallas, Fort Worth, Wichita Falls and beyond, and to receive for St. Louis and beyond.
+f = Stops on signal only for revenue passengers.
+g = Stops to receive revenue passengers for Kansas City and discharge revenue passengers from south of Denison.
+h = Stops daily, except Sunday; on Sunday stops on flag to receive passengers destined St. Louis, Kansas City and beyond
+n = Stops to receive revenue passengers for Denison and south and discharge from Kansas City.
+q = No baggage checked for this train to or from points designated.
+u = Stops for revenue passengers to Muskogee and beyond.
+v = Stops to receive revenue passengers for Dallas, Fort Worth, Wichita Falls and beyond and discharge revenue passengers from Muskogee and north.
+y = Stops to leave revenue passengers from south of Waco and take revenue passengers for regular stops of Nos 24 and 4.
+z = Stops to discharge revenue passengers from north of Denison or west of Whitesboro; also to receive revenue passengers for Waco and beyond when advance arrangements are made.
+◈ (diamond with dot) = Stops for revenue passengers from north of Denison or west of Whitesboro.
+⊙ = Stops to discharge revenue passengers from Kansas City and from stations St. Louis to South Mound, inclusive.
+♭ = Stops to discharge revenue passengers from south of Muskogee and to receive revenue passengers for points South Mound to St. Louis, inclusive; also to receive revenue passengers for Kansas City.
+■ = Sleeper ready at 9 30 p.m.
+○ = Stops to discharge revenue passengers from north of Denison.
+✤ (trident-like mark) = Stops to take or leave revenue passengers destined to or from Dallas or beyond.
+# = Stops to pick up Kansas City and beyond revenue passengers and discharge revenue passengers from Fort Worth and south.
+▲ = No connecting service between Fort Worth and Waco.
+□ = Stops to discharge revenue passengers from north of Denison or from west of Whitesboro; also to receive revenue passengers for regular stops of Nos. 25 and 5 south of Fort Worth.
+♮ = Pullman cars may be occupied until 8 00 a.m.
+● = Through service by transfer at Fort Worth between The Bluebonnet and Texas Special.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+△ = ? not explained
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD—Central time.
+[note] For local time south of Waco, see page 708.
+
+[table 3] Parsons and Waco
+at: 0.11 0.15 0.70 0.95
+date: 1947-12
+clock: Central
+cols: 1 27 7 23-3 25 5 | 6 26 4-24 8 18-28 2
+name 1,2 = Texas Special. (printed sideways in the column)
+name 7,8 = The Bluebonnet. (printed sideways in the column; also "The Blue Bonnet")
+note 27,7 rows lve Muskogee to Waco = one column, a figure printed once for both
+note 25,5 rows lve Parsons to Waco = one column, a figure printed once for both
+note 6,26 rows arr Parsons to Waco = one column, a figure printed once for both
+note 8,18-28 rows arr Muskogee to Waco = one column, a figure printed once for both
+. . PM . . *PM | ^ LEAVE] [ARRIVE (December, 1947) | AM . . AM . .
+*530p{PM} . *215p . . ■1125p | St. Louis {+ ♁ rail-auto} | 730 . . 1140 . 830{AM}
+. PM . . AM . | ^ | . PM . . AM .
+- *935p - *1030p{PM} *920 . | lv Kansas City {+ rail-auto} ar | . 950p 755{AM} - 745 -
+---
+- 1220 - 210{AM} 1205p 1145 | 386.6 ar Parsons {+ ♁} lv | 735p 705p 510{AM} - 405 -
+- *1225 - *225{»} *1230p *1230p | 386.6 lve Parsons {+} arr | 650p 650p 505{»} - 350 -
+- - - f237{»} ⊙- ⊙- | 395.5 Labette {♁} | - - - - f335 -
+- - - 243{»} 1248p 1248p | 400.9 Oswego {+} | 620p 620p - - 328 -
+- - - 255{»} 102p 102p | 410.2 Chetopa {+ ♁} | 605p 605p - - 313 -
+- - - f308{»} ⊙- ⊙- | 421.4 Welch {♁} | ♭- ♭- - - f248 -
+- - - f315{»} f124p f124p | 426.6 Blue Jacket {♁} | f541p f541p - - f240 -
+- - - △- ⊙- ⊙- | 433.9 Montgomery | ♭- ♭- - - - -
+- n- - 335{»} 145p 145p | 439.0 Vinita {+ ♁} | 520p 520p g- - 220 -
+- - - f355{»} ⊙- ⊙- | 446.8 Big Cabin {♁} | ♭- ♭- - - f200 -
+- - - f405{»} ⊙- ⊙- | 454.4 Adair {♁} | ♭- ♭- - - f148 -
+- - - 420{»} 220p 220p | 463.6 Pryor {+ ♁} | 449p 449p - - 128 -
+- - - 433{»} ⊙- ⊙- | 472.2 Chouteau {♁} | ♭- ♭- - - f110 -
+- - - f443{»} ⊙- ⊙- | 477.7 Mazie {♁} | ♭- ♭- - - f102 -
+- - - 501{»} 252p 252p | 488.0 Wagoner {+ ♁} | 409p 409p - - 1249 -
+q330{AM} 235 210 530{»} 315p 315p | 503.6 ar Muskogee {+ ♁} lv | 350p 350p 255{»} 1225 1230 q1020p{PM}
+q345{»} 250 250 545{»} 330p 330p | 503.6 lve Muskogee arr | 330p 330p 245{»} 1210 1210 q1010p{»}
+- - - 603{»} ⊙- ⊙- | 517.1 Oktaha {♁} | 310p 310p - - - -
+- - - - - - | 520.8 Rentiesville | f- f- - - - -
+- - - 620{»} 359p 359p | 524.8 Checotah {+ ♁} | 258p 258p - - - -
+- - - 642{»} 417p 417p | 538.1 Eufaula {+ ♁} | 237p 237p - - - -
+- - - 658{»} ⊙- ⊙- | 547.2 Canadian {♁} | 223p 223p - - - -
+- - - - ⊙- ⊙- | 564.2 North McAlester | - - - - - -
+505{»} 409 409 ‖735{»} 501p 501p | 566.0 ar McAlester {+} lv | 150p 150p 130{AM} 1045p 1045p q848p{»}
+- - - 802{»} ⊙- ⊙- | 582.8 Kiowa {+ ♁} | 120p 120p - - - -
+- - - - - - | 598.4 Brain | - - - - - -
+- - - 830{»} ⊙- ⊙- | 602.6 Stringtown {♁} | 1251p 1251p - - - -
+- - - 843{»} 559p 559p | 609.6 Atoka {+ ♁} | 1240p 1240p - 953p 953p -
+- - - f853{»} ⊙- ⊙- | 615.0 Tushka | f1228p f1228p - - - -
+- - - f904{»} ⊙- ⊙- | 621.6 Caney | f1218p f1218p - - - -
+- - - 920{»} ⊙- ⊙- | 630.2 Caddo {+ ♁} | 1206p 1206p - - - -
+a- v- v- 937{»} 647p 647p | 641.4 Durant {+ ♁} | 1148 1148 g- 910p 910p b-
+- - - f957{»} ⊙- ⊙- | 653.2 Colbert, Okla. {♁} | f1124 f1124 - - - -
+710{AM} 605 605 ‖1015{AM} 725p 725p | 660.9 arr Denison {+} lve | *1110 *1110 *1145p{PM} *840p *840p *655p{PM}
+---
+*730 *620 *620 *1045{AM} *750p *750p | 0 lv Denison {+ ♁} ar | 1045 1045 1135p 820p 820p 640p
+- - - 1109{»} 815p 815p | 13.4 Bells {+ ♁} | 1023 1023 - u802p u802p -
+- - - 1122{»} z824p z824p | 20.5 Whitewright {+ ♁} | 1007 1007 - - - -
+- - - 1133{»} z832p z832p | 27.2 Trenton {+ ♁} | 956 956 - - - -
+- - - 1144{»} z840p z840p | 33.7 Leonard {+ ♁} | 946 946 - - - -
+- - - 1154{AM} z847p z847p | 40.4 Celeste {+ ♁} | 935 935 - - - -
+842 719 719 1214p{PM} 903p 903p | 52.1 Greenville {+ ♁} | 915 915 1033p 715p 715p 535p
+- - - 1229p{»} ◈- ◈- | 60.7 Caddo Mills {♁} | 855 855 - - - -
+- - - 1240p{»} z926p z926p | 69.4 Royse City {+ ♁} | 838 838 - - - -
+- - - f1245p{»} ◈- ◈- | 73.2 Fate {♁} | f833 f833 - - - -
+- - - 1253p{»} z935p z935p | 77.9 Rockwall {+ ♁} | 826 826 - - - -
+- - - f104p{»} ◈- ◈- | 85.6 Rowlett {♁} | f815 f815 - - - -
+- - - 114p{»} z959p z959p | 90.1 Garland {+ ♁} | 802 802 - - - -
+q947 q820 q820 q135p{»} q1020p q1020p | 102.4 Highland Park | q740 q740 q928p q610p q610p q425p
+955 830 830 ‖145p{»} 1030p 1030p | 106.3 ar Dallas {+ ♁ rail-auto} lv | 730 730 920p *600p *600p 415p
+. AM AM . . . | ^ | . . . PM PM .
+1005 . . 215p{»} 1100p 1100p | 106.3 lve Dallas arr | ♮700 ♮700 845p . . 400p
+- . . 235p{»} - - | 120.8 Lancaster {+ ♁} | - - f821p . . -
+- . . f- - - | 127.2 Red Oak {♁} | - - f- . . -
+- . . - - - | 130.4 Sterrett {♁} | - - - . . -
+- . . 310p{»} 1155p 1155p | 137.2 Waxahachie {+ ♁} | f612 f612 755p . . -
+- . . f323p{»} - - | 146.4 Forreston {♁} | - - f739p . . -
+- . . 333p{»} - - | 152.2 Italy {+ ♁} | - - f730p . . -
+- . . f343p{»} - - | 157.4 Milford {+ ♁} | - - f721p . . -
+- . . 408p{PM} ✤- ✤- | 172.4 ar Hillsboro {+ ♁} lv | ✤- ✤- 700p . . -
+---
+- . . 408p{PM} - - | 172.4 lve Hillsboro arr | - - 700p . . -
+- . . f422p{»} - - | 182.0 Abbott {♁} | - - - . . -
+- . . 432p{»} - - | 187.9 West {+ ♁} | - - f637p . . -
+1230p . . ‖500p{PM} 140 140 | 206.0 Waco {+ ♁} | *425 *425 *610p . . *135p
+PM . . . AM AM | ^ ARRIVE] [LEAVE | AM AM PM . . PM
+---
+AM AM AM . PM PM | ^ (Via Ft. Worth.) | AM AM PM . . PM
+*725 *620 *620 . *750p *750p | 660.9 lve Denison {+ ♁} arr | 1025 1025 1130p . . 630p
+f740 - - . f810p f810p | 669.6 Pottsboro {♁} | f1008 f1008 - . . -
+- - - . f820p f820p | 674.8 Hanger | - - - . . -
+f802 - - . f830p f830p | 681.9 Sadler {♁} | f946 f946 - . . -
+815 - - . 840p 840p | 685.7 Whitesboro {+ ♁} | 940 940 #- . . 545p
+- - - . □- □- | 692.0 Collinsville {♁} | f930 f930 - . . -
+- - - . □- □- | 698.6 Tioga {♁} | f920 f920 - . . -
+838 - - . □- □- | 704.0 Pilot Point {+ ♁} | 912 912 #- . . 513p
+- - - . □- □- | 710.9 Aubrey {♁} | f902 f902 - . . -
+902 745 745 . 927p 927p | 721.6 Denton {+ ♁} | 845 845 1005p . . 450p
+- - - . ○- ○- | 737.9 Roanoke {♁} | f821 f821 - . . -
+- - - . ○- ○- | 742.8 Keller {♁} | f811 f811 - . . -
+- - - . - - | Hodge | - - - . . -
+955 835 835 . 1030p 1030p | 757.4 ar Fort Worth {+ rail-auto} lv | 745 745 915p . . *400p
+---
+1010 ●1010 ●1010 . 1100p 1100p | 757.4 lve Fort Worth arr | ♮710 ♮710 840p . . PM
+- - - . f1131p f1131p | 771.2 Burleson {♁} | - - 809p . . ▲
+- - - . f1142p f1142p | 777.6 Egan {♁} | f619 f619 y- . . .
+f1055 f1055 f1055 . f1152p f1152p | 784.0 Alvarado {+ ♁} | f610 f610 y- . . .
+- - - . 1209 1209 | 793.3 Grand View {+ ♁} | 555 555 y- . . .
+- - - . 1222 1222 | 801.3 Itasca {+ ♁} | 540 540 y- . . .
+1135 ●1135 ●1135 . 1240 1240 | 811.9 ar Hillsboro {+ ♁} lv | 520 520 706p . . .
+---
+1135 ●1135 ●1135 . 1240 1240 | 811.9 lve Hillsboro arr | 520 520 706p . . .
+- - - . - - | 821.5 Abbott {♁} | - - f649p . . .
+- - - . f105 f105 | 827.4 West {+ ♁} | 454 454 f642p . . .
+1225p ●1225p ●1225p . 135 135 | 845.5 Waco {+ ♁} | *430 *430 *615p . . .
+PM PM PM . AM AM | ^ ARRIVE] [LEAVE | AM AM PM . . .

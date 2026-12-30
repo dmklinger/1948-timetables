@@ -107,6 +107,7 @@ def read(text,name):
     return P,bad
 
 def line(tab,n,l,bad,sign):
+    if re.match(r'^(note|name|kind) = ',l): bad.append((n,'no column named; what is said of the whole table is a line "text: ..."'))
     m=re.match(r'^(note|name|kind) (\S+(?:, ?\S+)*?)( rows .*?)? = (.*)$',l); k,c,v=l.partition(':')
     if m: tab['about'].append(dict(line=n,what=m[1],columns=re.split(r', ?',m[2]),**({'rows':m[3].strip()[5:]} if m[3] else {}),text=m[4]))
     elif c and k in TABLE and '|' not in k:

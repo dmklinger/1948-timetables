@@ -1,0 +1,253 @@
+format: 2
+page: rail_0681
+printed: 671
+kind: timetable, through, equipment
+company: Central of Georgia Railway
+text: Sleeping and Parlor Car Service
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+a = stops to leave passengers from east of Jonesboro and to take pay passengers
+b = stops on flag to take passengers for beyond Atlanta, via L. & N.
+f = flag stop
+i = stops to take passengers
+j = stops to leave passengers from Atlanta and beyond
+k = Saturday only
+m = stops to let off passengers from east of Macon
+n = stops on flag to take pay passengers for Atlanta and beyond
+p = train No. 107 will wait 10 minutes for connection from train No. 6
+r = sleepers open 9 30 p.m. (E.T.)
+t = stops on flag to pick up passengers for south of Albany on route of train
+u = stops to let off passengers from south of Albany
+v = train No. 5 will wait 30 minutes for connection from train No. 108
+x = stops on flag to take pay passengers for beyond Albany
+y = stops to take? for beyond Albany on route of train (line partly cut off in the scan)
+z = stops to leave passengers
+⊙ = Stops to let off passengers from north of Atlanta and to pick up passengers for Jacksonville and beyond
+♯ = Stops to leave from beyond Atlanta and to take on passengers destined to Albany, Ga., and beyond
+● = Stops to leave pay passengers from Atlanta and Macon
+□ = Stops to leave from Macon and beyond
+♮ = Flag stop for revenue passengers
+■ = Sleeper open for occupancy at 10 00 p.m. (E.T.)
+Ψ = May be occupied until 8 00 a.m. (E.T.)
+◗ = Stops to let off passengers from points south of Jacksonville and to pick up passengers for points north of Atlanta
+‖ = Meals
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations
+
+[table Sunchaser] The Sunchaser
+at: 0.09 0.11 0.51 0.32
+date: 1948-04-01
+cols: - | -
+text: Leaves Chicago and St. Louis April 2, 5, 8, 11, 14, 17, 20, 23, 26, 29, May 2, 5.
+text: Leaves Florida April 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, May 3, 6.
+note #1 = Last trip May 5. (printed sideways)
+note #2 = Last trip May 6. (printed sideways)
+900 | lve Chicago (Cent. Sta.) (C.T.) (I.C.) arr | 635p
+---
+1203p | lve St. Louis (C.T.) (I.C.) arr | 300p
+---
+1240 | arr Birmingham (C.T.) (I.C.) lve | 255
+1250 | lve Birmingham (C.T.) (C. of Ga.) arr | 245
+740 | arr Albany (E.T.) (C. of Ga.) {ditto} lve | 955p
+750 | lve Albany (E.T.) (A.C.L.) arr | 945p
+1145 | arr Jacksonville (E.T.) (A.C.L.) {ditto} lve | 545p
+---
+1215p | lve Jacksonville (E.T.) (F.E.C.) arr | 515p
+735p | arr Miami (E.T.) (F.E.C.) {ditto} lve | 955
+
+[equipment] The Sunchaser Equipment
+Sleeping Cars | Chicago-Miami | 3-Compt., 2 Drawing-room-Observation
+Sleeping Cars | Chicago-Miami | 8-Section, 1-Drawing-room, 2-Compt.
+Sleeping Cars | Chicago-Miami | 8-Section, 5-Double Bedroom (2 Cars)
+Sleeping Cars | Chicago-Miami | 6-Compts., 3-Drawing-room (2 Cars)
+Sleeping Cars | Chicago-Jacksonville | 12-Section, 1-Drawing-room
+Sleeping Cars | St. Louis-Miami | 8-Section, 1-Drawing-room, 2-Compts.
+Sleeping Cars | St. Louis-Miami | 10-Section, 1-Drawing-room, 2-Compts.
+Dining Car | Chicago-Jacksonville. Jacksonville-Miami.
+Reserved Seat Coaches | Chicago-Jacksonville. Chicago-Miami.
+
+[table Savannah-Chicago] Savannah, Ga., and Chicago, Ill.
+at: 0.09 0.32 0.51 0.39
+date: 1948-04-01
+cols: 3-9 | 10-4
+text: 10-Section Observation. AIR-CONDITIONED.
+r*1030p | lve Savannah (E.T.) (C. of Ga.) arr | 815
+750 | lve Columbus (E.T.) (C. of Ga.) {ditto} arr | 955p
+1125 | arr Birmingham (C.T.) (C. of Ga.) {ditto} lve | 430p
+715 | arr Chicago (C.T.) (Ill. Cent.) lve | *1010p
+
+[table Atlanta-Tampa] Atlanta-Macon-St. Petersburg-Tampa
+at: 0.52 0.11 0.93 0.26
+date: 1948-04-01
+clock: Eastern
+cols: - | -
+name #1 = The Southland
+name #2 = The Southland
+text: 12-Section Drawing-room Sleeper. 8-Section, 2 Compartment, Drawing-room Sleeper. (Via Albany and Thomasville.) AIR-CONDITIONED
+== (Central of Georgia.)
+*800p | lve Atlanta (Term. Sta.) (E.T.) arr | 900
+1015p | arr Macon (Term. Sta.) lve | 620
+100 | arr Albany lve | 355
+== (Atlantic Coast Line.)
+115 | lve Albany (E.T.) arr | 345
+255 | arr Thomasville lve | 205
+426 | arr Perry lve | 1225
+1015 | arr St. Petersburg lve | *645p
+== (Atlantic Coast Line.)
+925 | arr Tampa (E.T.) lve | *735p
+
+[table Atlanta-Miami] Atlanta-Macon-Jacksonville-Miami
+at: 0.52 0.26 0.93 0.39
+date: 1948-04-01
+clock: Eastern
+cols: 94 92 18 | 95 93 17
+text: Pullman Drawing-room Sleepers. Observation Car-10-Section to Jacksonville. AIR-CONDITIONED
+note 92,18 rows Jacksonville to Miami = printed once for both columns
+note 93,17 rows Jacksonville to Miami = printed once for both columns
+== (Central of Georgia.)
+. AM AM | ^ | . PM PM
+*905p *1045 *900 | lve Atlanta (Term. Sta.) (E.T.) arr | 800 535p 605p
+1145p 115p 1135 | lve Macon (Term. Sta.) arr | 453 305p 320p
+235 345p 225p | arr Albany lve | 210 1235p 1240p
+== (Atlantic Coast Line.)
+745 940p 940p | arr Jacksonville (E.T.) lve | 910p 730 730
+== (Florida East Coast.)
+345p 800 800 | arr Miami (E.T.) lve | *1230p *1000p *1000p
+
+[table 1] Atlanta, Macon and Savannah
+at: 0.09 0.39 0.66 0.94
+date: 1948-04-01
+clock: Eastern
+cols: 94 32 4 108 92 18 2 | 107 1 3 95 33 93 17
+name 94 = Dixie Flyer.
+name 95 = Dixie Flyer.
+name 32 = The Southland.
+name 33 = The Southland.
+name 92 = Dixie Limited.
+name 93 = Dixie Limited.
+name 18 = The Flamingo.
+name 17 = The Flamingo.
+name 108,107 = Nancy Hanks II
+note 108 = Nancy Hanks II New Diesel Powered Streamliner. (printed sideways, rows Forest Park to Macon (Vineville Sta.))
+note 107 = Nancy Hanks II New Diesel Powered Streamliner. (printed sideways, rows Forest Park to Lorane)
+note 108 rows Halcyondale to Central Junction = Seats reserved for white passengers.
+note 107 rows Halcyondale to Central Junction = Seats reserved for white passengers.
+PM PM PM PM AM AM AM | ^ (Term. Sta.) (E. T.) | PM PM AM AM AM PM PM
+*905p *800p *1110p *600p *1045 *900 *840 | 0 lve Atlanta {+ ♁} arr | 140p 500p 700 800 900 535p 605p
+- - - - - - - | 3.5 Fort McPherson {♁} | - f- - - - - -
+- - - - - - 855 | 6.0 East Point {♁} | - 421p - - - - -
+- - f1130p - - - 900 | 8.4 Hapeville {♁} | - 416p m- - - - -
+- - f1136p - - - f905 | 12.7 Forest Park {△} | - f409p m- - - - -
+---
+. . . . . . . | 14.0 Army Depot {♁} | . . . . . . .
+---
+- - f1140p - - - f909 | 16.4 Morrow | - f402p a- - - - -
+- - f1145p - - - 916 | 20.8 Jonesboro {♁} | - 357p a- - - - -
+- - - - - - f923 | 27.3 Lovejoy | - f348p - - - - -
+- - f1200p - - - 928 | 32.3 Hampton {♁} | - 342p f545 - - - -
+- - - - - - f932 | 35.6 Sunnyside {△} | - f336p f540 - - - -
+- - - - - - f938 | 41.2 Experiment {△} | - f330p m♮ - - - -
+1005p t- 1221 656p ⊙- f1001 948 | 42.6 Griffin {+ ♁} | 1243p 323p 530 630 u- ◗- 444p
+- - - - - - f957 | 48.7 Orchard Hill | - f311p - - - - -
+- - f1236 - - - 1004 | 54.1 Milner {♁} | - 306p f510 - - - -
+jx - 1245 717p - ♯1025 1015 | 60.6 Barnesville {+ ♁} | 1222p 257p 503 n□ - - 420p
+- - - - - - f1021 | 65.3 Goggins {△} | - f246p - - - - -
+- - - - - - f1027 | 71.0 Collier {△} | - f240p m- - - - -
+jx - 109 - - ♯1044 1038 | 76.8 Forsyth {+ ♁} | - 234p 442 n□ - - 401p
+- - - - - - f1044 | 81.8 Smarr {△} | - f224p m- - - - -
+- - - - - - f1052 | 88.0 Bolingbroke {△} | - 217p f427 - - - -
+- - - - - - f1056 | 90.9 Lorane {△} | - f214p m- - - - -
+- - z137 - - - z1103 | 99.9 Macon (Vineville Sta.) | - f- m- - - - -
+1130p 1015p 215 805p 105p 1125 1150 | 102.8 ar Macon lv | *1135 *155p *405 *503 *620 *315p *330p
+PM PM AM PM PM AM PM | ^ (Terminal Station.) | AM PM AM AM AM PM PM
+. . *245 *810p . . *1201p | 102.8 lve Macon {+} arr | 1130 145p 335 . . . .
+. . - - . . - | 112.2 Griswold {△} | - - - . . . .
+. . - - . . f1223p | 118.8 Lewiston {△} | - f113p - . . . .
+. . 320 - . . 1234p | 123.1 Gordon {+ ♁} | - 105p 259 . . . .
+. . 332 - . . 1245p | 132.0 McIntyre {♁} | - 1245p 241 . . . .
+. . 342 - . . 1255p | 138.8 Toomsboro {♁} | - 1232p 231 . . . .
+. . 355 - . . 108p | 147.2 Oconee {♁} | - 1217p 219 . . . .
+. . 425 915p . . 130p | 158.5 Tennille {+ ♁} | 1022 1159 204 . . . .
+. . 442 - . . 147p | 171.5 Davisboro {+ ♁} | - 1136 137 . . . .
+. . 457 - . . 201p | 182.4 Bartow {♁} | - 1120 121 . . . .
+. . 510 945p . . 210p | 186.8 Wadley {+ ♁} | 951 1113 113 . . . .
+. . 528 - . . 225p | 197.4 Midville {♁} | - 1055 1256 . . . .
+. . f538 - . [6] 234p | 203.6 Herndon | - 1045 f1246 . . [5] .
+. . - - . AM f239p | 206.9 Rogers {△} | - f1040 - . . PM .
+. . 601 1015p . *921 255p | 214.9 Millen {+ ♁} | p921 1030 1232 . . 1008p .
+---
+. . . v1015p . . . | 0 lve Millen arr | 915 . . . . . .
+. . . 1050p . . . | 20.8 Waynesboro {♁} | 845 . . . . . .
+. . . 1150p . . . | 53.9 arr Augusta {+ ♁} lve | *750 . . . . . .
+---
+. . - - . - - | 219.5 Paramore {△} | - - - . . - .
+. . - - . - f307p | 223.0 Scarboro {△} | - f1011 - . . - .
+. . f619 - . 946 314p | 227.3 Rocky Ford {+ ♁} | - 1005 f1203 . . 948p .
+. . ●- - . 956 f321p | 232.2 Ogeechee | - 956 - . . f941p .
+. . 640 1038p . 1005 330p | 236.4 Dover {♁} | 857 950 1151p . . 934p .
+. . - - . 1015 340p | 243.7 Halcyondale {△} | - 933 - . . f922p .
+. . f656 - . 1021 346p | 247.8 Oliver {♁} | - 927 f1135p . . 916p .
+. . f703 - . 1028 354p | 253.3 Egypt {♁} | - 918 f1128p . . 908p .
+. . - - . - f401p | 258.6 Tusculum {△} | - f910 - . . - .
+. . 719 - . 1042 410p | 263.4 Guyton {♁} | - 900 1115p . . 850p .
+. . - - . - 414p | 266.2 Pineora {△} | - 856 - . . - .
+. . - - . f1048 f417p | 267.6 Marlow {△} | - f853 - . . f843p .
+. . 736 - . 1059 430p | 276.7 Meldrim {♁} | - 840 1057p . . 830p .
+. . - - . f1106 f437p | 281.3 Bloomingdale {△} | - f832 - . . f823p .
+. . 750 - . 1111 f442p | 284.5 Pooler {△} | - f826 - . . 817p .
+. . - - . - - | 290.3 Central Junction {♁} | - - - . . - .
+. . 815 1140p . 1130 500p | 293.7 ar Savannah {+ ♁} lv | *800 *810 *1030p . . *800p .
+. . AM PM . AM PM | ^ (Eastern time.) | AM AM PM . . PM .
+[note] The line of print for Paramore (219.5) is half cut off by a break in the scan; the name and its sign and the dashes are read from the half that shows.
+[note] Columns 18 and 93 carry other trains from Herndon down: 18 becomes train 6 (Millen *9 21 AM to Savannah), 93 becomes train 5 (Savannah to Millen 10 08 PM).
+
+[table Panama City] Atlanta-Macon-Albany-Dothan-Panama City
+at: 0.65 0.39 0.93 0.50
+date: 1948-04-01
+cols: 4-7 | 8-3
+text: 12-Section Drawing-room Sleeper. AIR-CONDITIONED.
+== (Central of Georgia.)
+■ | ^ | Ψ
+*1110p | lv Atlanta (E.T.) ar | 700
+245 | lv Macon (E.T.) ar | 230
+705 | lv Albany (E.T.) ar | 1105p
+840 | ar Dothan (C.T.) lv | *730p
+== (A. & St. A. B. Ry.)
+[1] | ^ | [4]
+*850 | lv Dothan (C.T.) ar | 720p
+1055 | ar Panama City lv | *520p
+
+[table Atlanta-Savannah] Atlanta, Ga., and Savannah, Ga.
+at: 0.65 0.50 0.93 0.57
+date: 1948-04-01
+clock: Eastern
+cols: 4 108 | 107 3
+PM PM | ^ (Terminal Station.) | PM AM
+■*1110p *600p | lv Atlanta (E.T.) (C. of Ga.) ar | 140p Ψ700
+245 810p | lv Macon (E.T.) ar | 1130 335
+815 1140p | ar Savannah (E.T.) lv | *800 r*1030p
+AM PM | ^ | AM PM
+[note] Nos. 4 and 3-12-Sec. D. R. Sleeper and 10-Sec. 1 D. R. 2 Compt. Sleeper. AIR-CONDITIONED.
+[note] Nos. 108 and 107-Grill Lounge Car serving all meals.
+[note] Air-Conditioned Coaches with Reclining Seats on Trains 3 and 4 and 107 and 108 between Atlanta-Macon and Savannah.
+
+
+[note] Additional Mixed Trains-Leaves Macon *5 30 a.m., arrives Gordon 6 18 a.m. Leaves Gordon *9 35 p.m., arrives Macon 10 20 p.m.
+[table said] Macon-Gordon mixed
+from: note
+cols: -
+kind #1 = mixed
+*530 | lv Macon
+618 | ar Gordon
+
+[table said] Gordon-Macon mixed
+from: note
+cols: -
+kind #1 = mixed
+*935p | lv Gordon
+1020p | ar Macon

@@ -179,24 +179,26 @@
 {"line":188,"type":"table","id":"3","layout":"columns","title":"Fort Smith Branch. Bus Service.","head":[
 {"line":189,"key":"at","text":"0.55 0.54 0.99 0.66"},
 {"line":190,"key":"date","text":"1947-06-22"},
-{"line":191,"key":"clock","text":"Central"}],"signs":[],"columns":[{"head":"109","side":"right"},{"head":"103","side":"right"},{"head":"101","side":"right"},{"head":"115","side":"right"}],"about":[
-{"line":193,"what":"kind","columns":["#1","#2","#3","#4"],"text":"Bus"},
-{"line":194,"what":"note","columns":["109"],"text":"Connection to train 15"},
-{"line":195,"what":"note","columns":["103"],"text":"Connection to train 2"},
-{"line":196,"what":"note","columns":["101"],"text":"Connection to train 1"},
-{"line":197,"what":"note","columns":["115"],"text":"Connection to train 16"}],"rows":[
-{"line":198,"type":"stop","stop":{"miles":"0","at":"lv","name":"Fort Smith, Ark.","marks":["+","♁"]},"middle":"0 lve Fort Smith, Ark. {+ ♁}","bars":2,"cells":[{"c":0,"raw":"*505","t":"time","h":5,"m":5,"pm":false,"min":305,"signs":["*"]},{"c":1,"raw":"*1225p","t":"time","h":12,"m":25,"pm":true,"min":745,"signs":["*"]},{"c":2,"raw":"*325p","t":"time","h":3,"m":25,"pm":true,"min":925,"signs":["*"]},{"c":3,"raw":"*1050p","t":"time","h":10,"m":50,"pm":true,"min":1370,"signs":["*"]}]},
-{"line":199,"type":"stop","stop":{"miles":"18.0","at":"ar","name":"Spiro, Okla.","marks":["+","♁"]},"middle":"18.0 arr Spiro, Okla. {+ ♁}","bars":2,"cells":[{"c":0,"raw":"547","t":"time","h":5,"m":47,"pm":false,"min":347},{"c":1,"raw":"107p","t":"time","h":1,"m":7,"pm":true,"min":787},{"c":2,"raw":"407p","t":"time","h":4,"m":7,"pm":true,"min":967},{"c":3,"raw":"1137p","t":"time","h":11,"m":37,"pm":true,"min":1417}]}],"sides":2,"cols_line":192,"uses":{"*":"Daily.","+":"Coupon stations.","♁":"Telegraph stations."}},
-{"line":201,"type":"table","id":"3","layout":"columns","title":"Fort Smith Branch. Bus Service (Spiro to Fort Smith)","head":[
-{"line":202,"key":"at","text":"0.55 0.66 0.99 0.71"},
-{"line":203,"key":"date","text":"1947-06-22"},
-{"line":204,"key":"clock","text":"Central"}],"signs":[],"columns":[{"head":"106","side":"right"},{"head":"104","side":"right"},{"head":"102","side":"right"},{"head":"116","side":"right"}],"about":[
-{"line":206,"what":"kind","columns":["#1","#2","#3","#4"],"text":"Bus"},
-{"line":207,"what":"note","columns":["106"],"text":"Connection from train 15"},
-{"line":208,"what":"note","columns":["104"],"text":"Connection from train 2"},
-{"line":209,"what":"note","columns":["102"],"text":"Connection from train 1"},
-{"line":210,"what":"note","columns":["116"],"text":"Connection from train 16"}],"rows":[
-{"line":211,"type":"stop","stop":{"at":"lv","name":"Spiro, Okla."},"middle":"lve Spiro, Okla.","bars":2,"cells":[{"c":0,"raw":"*600","t":"time","h":6,"m":0,"pm":false,"min":360,"signs":["*"]},{"c":1,"raw":"*120p","t":"time","h":1,"m":20,"pm":true,"min":800,"signs":["*"]},{"c":2,"raw":"*420p","t":"time","h":4,"m":20,"pm":true,"min":980,"signs":["*"]},{"c":3,"raw":"*1150p","t":"time","h":11,"m":50,"pm":true,"min":1430,"signs":["*"]}]},
-{"line":212,"type":"stop","stop":{"at":"ar","name":"Fort Smith, Ark."},"middle":"arr Fort Smith, Ark.","bars":2,"cells":[{"c":0,"raw":"640","t":"time","h":6,"m":40,"pm":false,"min":400},{"c":1,"raw":"200p","t":"time","h":2,"m":0,"pm":true,"min":840},{"c":2,"raw":"500p","t":"time","h":5,"m":0,"pm":true,"min":1020},{"c":3,"raw":"1230","t":"time","h":12,"m":30,"pm":false,"min":30}]}],"sides":2,"cols_line":205,"uses":{"*":"Daily."}}],"notes":[
+{"line":191,"key":"clock","text":"Central"},
+{"line":192,"key":"reads","text":"down"}],"signs":[],"columns":[{"head":"109","side":"right"},{"head":"103","side":"right"},{"head":"101","side":"right"},{"head":"115","side":"right"}],"about":[
+{"line":194,"what":"kind","columns":["#1","#2","#3","#4"],"text":"Bus"},
+{"line":195,"what":"note","columns":["109"],"text":"Connection to train 15"},
+{"line":196,"what":"note","columns":["103"],"text":"Connection to train 2"},
+{"line":197,"what":"note","columns":["101"],"text":"Connection to train 1"},
+{"line":198,"what":"note","columns":["115"],"text":"Connection to train 16"}],"rows":[
+{"line":199,"type":"stop","stop":{"miles":"0","at":"lv","name":"Fort Smith, Ark.","marks":["+","♁"]},"middle":"0 lve Fort Smith, Ark. {+ ♁}","bars":2,"cells":[{"c":0,"raw":"*505","t":"time","h":5,"m":5,"pm":false,"min":305,"signs":["*"]},{"c":1,"raw":"*1225p","t":"time","h":12,"m":25,"pm":true,"min":745,"signs":["*"]},{"c":2,"raw":"*325p","t":"time","h":3,"m":25,"pm":true,"min":925,"signs":["*"]},{"c":3,"raw":"*1050p","t":"time","h":10,"m":50,"pm":true,"min":1370,"signs":["*"]}]},
+{"line":200,"type":"stop","stop":{"miles":"18.0","at":"ar","name":"Spiro, Okla.","marks":["+","♁"]},"middle":"18.0 arr Spiro, Okla. {+ ♁}","bars":2,"cells":[{"c":0,"raw":"547","t":"time","h":5,"m":47,"pm":false,"min":347},{"c":1,"raw":"107p","t":"time","h":1,"m":7,"pm":true,"min":787},{"c":2,"raw":"407p","t":"time","h":4,"m":7,"pm":true,"min":967},{"c":3,"raw":"1137p","t":"time","h":11,"m":37,"pm":true,"min":1417}]}],"sides":2,"cols_line":193,"uses":{"*":"Daily.","+":"Coupon stations.","♁":"Telegraph stations."}},
+{"line":202,"type":"table","id":"3","layout":"columns","title":"Fort Smith Branch. Bus Service (Spiro to Fort Smith)","head":[
+{"line":203,"key":"at","text":"0.55 0.66 0.99 0.71"},
+{"line":204,"key":"date","text":"1947-06-22"},
+{"line":205,"key":"clock","text":"Central"},
+{"line":206,"key":"reads","text":"down"}],"signs":[],"columns":[{"head":"106","side":"right"},{"head":"104","side":"right"},{"head":"102","side":"right"},{"head":"116","side":"right"}],"about":[
+{"line":208,"what":"kind","columns":["#1","#2","#3","#4"],"text":"Bus"},
+{"line":209,"what":"note","columns":["106"],"text":"Connection from train 15"},
+{"line":210,"what":"note","columns":["104"],"text":"Connection from train 2"},
+{"line":211,"what":"note","columns":["102"],"text":"Connection from train 1"},
+{"line":212,"what":"note","columns":["116"],"text":"Connection from train 16"}],"rows":[
+{"line":213,"type":"stop","stop":{"at":"lv","name":"Spiro, Okla."},"middle":"lve Spiro, Okla.","bars":2,"cells":[{"c":0,"raw":"*600","t":"time","h":6,"m":0,"pm":false,"min":360,"signs":["*"]},{"c":1,"raw":"*120p","t":"time","h":1,"m":20,"pm":true,"min":800,"signs":["*"]},{"c":2,"raw":"*420p","t":"time","h":4,"m":20,"pm":true,"min":980,"signs":["*"]},{"c":3,"raw":"*1150p","t":"time","h":11,"m":50,"pm":true,"min":1430,"signs":["*"]}]},
+{"line":214,"type":"stop","stop":{"at":"ar","name":"Fort Smith, Ark."},"middle":"arr Fort Smith, Ark.","bars":2,"cells":[{"c":0,"raw":"640","t":"time","h":6,"m":40,"pm":false,"min":400},{"c":1,"raw":"200p","t":"time","h":2,"m":0,"pm":true,"min":840},{"c":2,"raw":"500p","t":"time","h":5,"m":0,"pm":true,"min":1020},{"c":3,"raw":"1230","t":"time","h":12,"m":30,"pm":false,"min":30}]}],"sides":2,"cols_line":207,"uses":{"*":"Daily."}}],"notes":[
 {"line":26,"text":["Standard—Central time."],"table":-1}],"equipment":[],"fares":[],"skipped":[
 {"line":27,"text":["emblems of the heading"]}],"format":2,"signs_at":[8]}

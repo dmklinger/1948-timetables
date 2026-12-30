@@ -1,0 +1,146 @@
+format: 2
+page: rail_0714
+printed: 704
+kind: timetable, equipment
+company: Missouri-Kansas-Texas Lines
+text: Condensed Time-Tables—Southbound
+
+[signs]
+a = Pullman cars ready for occupancy at 9 30 p.m.
+b = Pullman cars open for advance occupancy.
+c = Pullman cars may be occupied until 8 00 a.m.
+d = Permissive stop; see specific tables.
+▲ = Transfer necessary to StLSW-CRI&P-GC&SF-Sou.Pac.
+■ = Change at Denison; southbound to Train 31.
+♮ = Change to Texas Special.
+‖ = Meal stop.
+↓ = arrow or line down the column: passes these rows.
+
+[table MKT-S] Condensed Time-Tables—Southbound. DAILY TO THE SOUTHWEST
+at: 0.11 0.125 0.79 0.59
+clock: Central
+reads: down
+cols: | 5 25 7 27 1-11 1-11@2 3-23 23 31
+name 5,25 = Katy Flyer.
+name 7,27 = The Bluebonnet
+name 1-11 = Texas Special
+name 3-23 = Katy Limited
+name 23 = The Sooner
+note 7 rows Sedalia to Vinita = The Bluebonnet (printed sideways over this stretch)
+note 1-11 rows Sedalia to Vinita = Texas Special (printed sideways over this stretch)
+note 5,25 = Where one figure is printed across the two columns it stands in both here.
+note 7,27 = Where one figure is printed across the two columns it stands in both here.
+note 25 rows Greenville to Waxahachie = Via Fort Worth
+note 1-11,1-11@2 = The column is split in two from Lve. Denison to Arr. Waco: 1-11 (left) via Dallas, 1-11@2 (right) via Fort Worth. A figure printed once across stands in both.
+note 1-11@2 rows Greenville to Waxahachie = Via Fort Worth
+note 5 rows Whitesboro to Hillsboro = Via Dallas
+note 7 rows Whitesboro to Hillsboro = Via Dallas
+note 1-11 rows Whitesboro to Hillsboro = Via Dallas
+note 3-23 rows Whitesboro to Hillsboro = Via Dallas
+| lv St. Louis (Union Station) | a1125p . 215p . 530p 530p . . .
+| ar Sedalia | 650 . - . - - . . .
+| ar Nevada | 941 . - . - - . . .
+| ar Fort Scott | 1021 . - . - - . . .
+| ar Parsons | 1145 . - . - - . . .
+---
+| lv Kansas City (Union Sta.) | ↓ 920 - 935p - - 1030p 1030p .
+| ar Moran | ↓ - - - - - 1257 1257 .
+| ar Parsons | ↓ 1205p - 1220 - - 210 210 .
+---
+| ar Coffeyville | 118p 118p - ↓ - - ↓ 318 .
+| ar Bartlesville | 216p 216p - ↓ - - ↓ 408 .
+| ar Cushing | 452p 452p - ↓ - - ↓ 616 .
+| ar Oklahoma City | 645p 645p - ↓ - - ↓ 750 .
+---
+| lv Parsons | 1230p 1230p - 1225 - - 225 . .
+| lv Vinita | 145p 145p - d- - - 335 . .
+| ar Muskogee {one brace with next row} | 315p 315p 210 235 330 330 530 . .
+| lv Muskogee | 330p 330p 250 250 345 345 545 . .
+| ar McAlester | 501p 501p 409 409 505 505 ‖735 . .
+| ar Atoka | 559p 559p - - - - 843 . .
+| ar Durant | 647p 647p d- d- d- d- 937 . .
+| ar Denison | 725p 725p 605 605 710 710 ‖1015 . .
+| lv Denison | 750p 750p 620 620 730 725 1045 . 745
+| ar Greenville | 903p ↓ 719 ↓ 842 ↓ 1214p . ↓
+| ar Highland Park | 1020p ↓ 820 ↓ 947 ↓ 135p . ↓
+| ar Dallas | 1030p ↓ 830 ↓ 955 ↓ ‖145p . ↓
+| lv Dallas Union Station | b1100p ↓ ♮1005 ↓ 1005 ↓ 215p . ↓
+| ar Waxahachie | 1155p ↓ - ↓ - ↓ 310p . ↓
+---
+| ar Whitesboro | ↓ 840p ↓ ↓ ↓ 815 ↓ . 830
+| ar Wichita Falls | ↓ . ↓ ■1130 ↓ ■1130 ↓ . 1130
+---
+| ar Denton | ↓ 927p ↓ 745 ↓ 902 ↓ . .
+| ar Fort Worth {▲} | ↓ 1030p ↓ 835 ↓ 955 ↓ . .
+| lv Fort Worth {▲} | ↓ b1100p ↓ ♮1010 ↓ 1010 ↓ . .
+| ar Hillsboro | ↓ 1240 ↓ 1135 ↓ 1135 408p . .
+---
+| ar Waco | 140 135 1230p 1225p 1230p 1225p ‖500p . .
+| lv Waco | 200 200 1240p 1240p 1240p 1240p 520p . .
+| ar Temple | 303 303 135p 135p 135p 135p 620p . .
+| ar Georgetown | 401 401 d- d- d- d- 725p . .
+| ar Austin | c455 c455 320p 320p 320p 320p 820p . .
+| ar San Marcos | 603 603 d- d- d- d- 934p . .
+| ar New Braunfels | 635 635 d- d- d- d- 1002p . .
+| ar San Antonio | 745 745 535p 535p 535p 535p 1110p . .
+---
+| lv Waco | 205 205 1245p 1245p 1245p 1245p . . .
+| ar Temple | 310 310 158p 158p 158p 158p . . .
+| ar Taylor | 404 404 259p 259p 259p 259p . . .
+| ar Smithville | 530 530 425p 425p 425p 425p . . .
+| ar Houston | 815 815 745p 745p 745p 745p . . .
+
+[note] Know Your Pullmans. All regularly assigned sleeping cars on Katy Lines are numbered. Car F-8, for example, is invariably a 10-section, 1 drawing-room, 2-compartment car operating on the Texas Special between St. Louis and Dallas. Reservations are made accordingly. On these pages sleeping car numbers are featured for your guidance. It is a good idea to check your reservations to be sure your space has been properly assigned.
+[note] For Explanation of Capacity of Sleepers, see following page.
+
+[equipment] Sleeping, Chair and Dining Cars—Southbound. No. 1-11. Texas Special.
+Lounge car | St. Louis to San Antonio via Dallas
+Sleeping car F-8 | St. Louis to Dallas | 10-1-2
+Sleeping car F-11 | New York to Dallas via St. Louis | 8-5 | on N. Y. C. No. 11 to St. Louis
+Sleeping car F-9 | New York to Fort Worth and Waco via St. Louis | 10-1-2 | on N. Y. C. No. 11 to St. Louis
+Sleeping car F-1 | New York to San Antonio via St. Louis and Dallas | 8-5 | on N. Y. C. No. 11 to St. Louis
+Sleeping car F-40 | Washington to San Antonio via St. Louis and Dallas | 10-1-2 | on B. & O. No. 3 to St. Louis
+Sleeping car F-41 | New York to San Antonio via St. Louis and Dallas | 8-5 | on Penna. No. 67 to St. Louis
+Sleeping car F-42 | St. Louis to San Antonio via Dallas | 12 Dr.
+Sleeping car 12 | Dallas to San Antonio | 12 Dr. | carried on No. 27-7, Kansas City to Dallas
+Dining car | St Louis to Springfield
+Dining car | Muskogee to San Antonio via Dallas
+Dining car | Denison to Waco via Fort Worth
+Chair cars | St. Louis to San Antonio via Dallas
+Chair cars | Denison to Houston via Fort Worth
+Chair cars | Fort Worth to San Antonio
+Chair cars | Denison to Wichita Falls | on No. 31 from Denison
+
+[equipment] No. 23-3. Katy Limited.
+Sleeping car 4 | Kansas City to San Antonio via Dallas | 12 Dr.
+Meals | Stops will be made at McAlester, Denison, Dallas and Waco.
+Chair cars | Kansas City to Oklahoma City
+Chair cars | Kansas City to San Antonio via Dallas
+
+[equipment] No. 23. The Sooner.
+Chair car | Kansas City to Oklahoma City
+
+[equipment] No. 5-25. Katy Flyer.
+Sleeping car 24 | St. Louis to Bartlesville | 12 Dr.
+Sleeping car 6 | Kansas City to San Antonio via Dallas | 12 Dr.
+Sleeping car 21 | Dallas to Austin | 12 Dr.
+Sleeping car 15 | Dallas to San Antonio | 12 Dr.
+Sleeping car 22 | Fort Worth to San Antonio | 12 Dr.
+Dining car | Parsons to Denison
+Dining car | Fort Worth to San Antonio
+Chair cars | St. Louis to Oklahoma City
+Chair cars | Kansas City to San Antonio via Dallas
+Chair cars | Denison to Houston via Fort Worth
+Chair cars | Fort Worth to San Antonio
+
+[equipment] No. 7-27. The Bluebonnet.
+Sleeping car F-34 | St. Louis to Dallas | 12 Dr.
+Sleeping car F-7 | St. Louis to Fort Worth | 12 Dr.
+Sleeping car 3 | Kansas City to Dallas | 12 Dr.
+Sleeping car 14 | Kansas City to Fort Worth | 10-1-2
+Sleeping car 12 | Kansas City to San Antonio via Dallas | 12 Dr. | carried on No. 1 from Dallas
+Dining car | St. Louis to Springfield
+Dining car | Denison to Dallas
+Chair cars | St. Louis to Dallas
+Chair cars | Kansas City to Dallas
+Chair cars | Denison to Fort Worth
