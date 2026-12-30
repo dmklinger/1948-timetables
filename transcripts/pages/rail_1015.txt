@@ -1,0 +1,149 @@
+format: 2
+page: rail_1015
+printed: 1005
+kind: timetable
+company: The Minneapolis & St. Louis Railway Company
+
+[signs]
+† = Daily, except Sunday
+a = Stop is made at this station.
+b = Tuesday, Thursday and Saturday.
+c = Monday, Wednesday and Friday.
+d = Friday only.
+f = Flag stop.
+k = Saturday only.
+þ = Mixed train.
+△ = Non-agency stations.
++ = Coupon stations.
+♁ = Telegraph stations.
+⊙ = Service between Corwith and St. Benedict for freight only. Irregular.
+
+[note] Standard: Central time.
+
+[table 7] Corwith Branch
+at: 0.11 0.10 0.42 0.41
+date: 1947-12-28
+clock: Central
+cols: 491 391 | 390 490
+kind 491,391,390,490 = mixed (þ printed before each train number)
+AM AM | ^ LEAVE] [ARRIVE | PM PM
+b830 c830 | 0 Hampton {+ ♁} | 400p 1245p
+a- a- | 8.5 Latimer {♁} | a- a-
+a- a- | 14.8 Alexander {♁} | a- a-
+1020 a- | 22.2 Belmond {♁} | a- b1115
+AM a- | 34.6 Kanawha {♁} | a- AM
+. 1210p | 44.1 Corwith {♁} | c1245p .
+. ⊙ | 50.7 arr St. Benedict {△} lve | ⊙ .
+
+[table 8] Story City Branch
+at: 0.43 0.11 0.67 0.42
+date: 1947-12-28
+clock: Central
+cols: 342 | 341
+kind 342,341 = mixed
+AM | ^ LEAVE] [ARRIVE | AM
+c830 | 0 Story City {+} | 800
+855 | 5.3 Roland | 730
+920 | 11.0 McCallsburg | 700
+950 | 15.9 Zearing | 630
+1015 | 21.5 St Anthony | 605
+1030 | 23.2 Clemons Grove | 550
+1045 | 26.9 Minerva {△} | 535
+1145 | 38.3 Marshalltown {+} | c500
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 9] Newton Branch
+at: 0.43 0.43 0.67 0.66
+date: 1947-12-28
+clock: Central
+cols: 372 | 371
+kind 372,371 = mixed
+AM | ^ LEAVE] [ARRIVE | AM
+c1015 | 0 Newton | 915
+1050 | 10.2 Killduff {△} | 845
+1110 | 13.7 Sully | 830
+- | 16.7 Lynnville | -
+1145 | 23.3 Taintor {△} | 800
+1215p | 30.2 arr New Sharon {+ ♁} lve | c740
+---
+110p | 42.3 Oskaloosa {+ ♁} | c710
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 10] Watertown-Leola
+at: 0.67 0.11 0.95 0.54
+date: 1947-12-28
+clock: Central
+cols: 215 115 | 116 216
+kind 215,115,116,216 = mixed
+. AM | ^ LEAVE] [ARRIVE | PM .
+. †645 | 0 Watertown {+ ♁} | 515p .
+. 725 | 15 Florence {♁} | 430p .
+. 750 | 23 Wallace {♁} | 400p .
+. 810 | 31 Bradley {♁} | 330p .
+. 830 | 39 Crocker {△} | 305p .
+. 855 | 49 Crandall {△} | 230p .
+. 930 | 56 Conde {♁} | 205p .
+. 950 | 64 Randolph {△} | 125p .
+. 1010 | 71 Stratford {♁} | 105p .
+Mix f1030 | 78 Nahon {△} | f1245p Mix
+PM 1120 | 85 ar Aberdeen {+ ♁} lv | †1230p AM
+d115p AM | 85 lv Aberdeen ar | PM 1000
+f140p . | 93 Richmond {△} | . f935
+210p . | 103 Wetonka | . 905
+245p . | 114 Leola {♁} | . k830
+PM . | ^ ARRIVE] [LEAVE | . AM
+
+[table 12] Laurel Branch
+at: 0.67 0.57 0.95 0.73
+date: 1947-12-28
+clock: Central
+cols: - | -
+note #1,#2 = Service Irregular. (printed sideways in the columns; no times)
+= A second column of miles, on the right, counts from Grinnell: Grinnell 0, Newburg 6.4, Laurel 15.7
+= LEAVE] [ARRIVE
+. | 0 Laurel {△} | .
+. | 9.3 Newburg | .
+. | 15.7 Grinnell {+} | .
+= ARRIVE] [LEAVE
+
+[table MC-N] Midland Continental Railroad, Northern Division
+at: 0.11 0.67 0.52 0.83
+date: 1947-11
+company: Midland Continental Railroad
+cols: - | -
+note #1,#2 = Passenger Service Irregular. (no times)
+= (Northern Division.)
+. | 0 Frazier | .
+. | 0.3 Wimbledon | .
+. | 9.6 Clementsville | .
+. | 13.9 Johnson | .
+. | 17.8 Hurning | .
+. | 21.7 Durkee | .
+. | 27.4 Jamestown Junc. | .
+. | 28.6 State Hospital | .
+. | 31.5 Jamestown | .
+
+[table MC-S] Midland Continental Railroad, Southern Division
+at: 0.53 0.67 0.95 0.83
+date: 1947-11
+company: Midland Continental Railroad
+cols: - | -
+note #1,#2 = Passenger Service Irregular. (no times)
+= (Southern Division.)
+. | 0 Jamestown | .
+. | 2.9 State Hospital | .
+. | 4.1 Jamestown Junc. | .
+. | 4.9 Homer | .
+. | 9.5 Kloze | .
+. | 14.7 Sydney | .
+. | 19.2 Millarton | .
+. | 27.1 Nortonville | .
+. | 32.7 Franklin | .
+. | 40.9 Edgeley | .
+
+[note] Midland Continental Railroad, "The Mid-Land Route". Connections: At Jamestown with Northern Pacific Ry. At Wimbledon with Minneapolis, St. Paul & Sault Ste. Marie R.R. (Soo Line). At Edgeley with Chicago, Milwaukee, St. Paul & Pacific R.R. and Northern Pacific Ry.
+[note] Manufacturers Railway Co. (General offices 2927 South Broadway, St. Louis 18, Mo.; March, 1948): This Company performs River Transfer Service between St. Louis, Mo., and East St. Louis, Ill., and Terminal and Switching Service in St. Louis, Mo. Has direct connection with the Alton and So. R.R. in East St. Louis, Ill., and through that line with the B. & O. R.R., C. B. & Q. R.R., C. & E.I. R.R., G. M. & O. R.R., I. C. R.R., I. Term. R.R., L. & M. Ry., L. & N. R.R., M. P. R.R., N. Y. C. Sys., N. Y. C. & St. L. R.R., Penn. R.R., St. L. & B. E. Ry., St. L. & O'F. Ry., St. L. & O. R.R., St. L. S. W. Ry., Southern Ry., Wabash R.R. (East). Has direct connection in St. Louis, Mo., with the M. P. R.R. and the Term. R.R. Ass'n of St. Louis, and through these connections all other lines entering St. Louis and East St. Louis are reached. Mileage, 36.7.
+[note] The St. Louis & O'Fallon Ry. Co. (General offices 2927 South Broadway, Saint Louis 18, Mo.; 2001 Bowman Ave., East Saint Louis, Ill.; March, 1948): This Company handles freight traffic only between the following points: East St. Louis Ill., French Village, Ill., Haydite, Ill., Falcoal, Ill., and Black Eagle, Ill., and has direct connection with the A. & S. Ry., Sou. (V. & C. Belt) Ry. and Term. R.R. Association Lines.
+[note] St. Louis & Troy R.R. Co. (March, 1948): Moscow, Mo. (1) to Troy, Mo. (5.2 miles). Freight service only. Connection (1) With Chicago, Burlington & Quincy R.R.
+[note] St. Francois County Railroad (Operated by Diesel Electric; March, 1948): De Lassus (1), Mo., to Farmington (3 miles), and Hurryville (2) (8 miles), freight service only. Connections: (1) With Missouri Pacific R.R. (2) With Missouri-Illinois R.R.
+[skipped] lists of officers and general agents
