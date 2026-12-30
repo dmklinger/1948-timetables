@@ -1,0 +1,159 @@
+format: 2
+page: rail_1095
+printed: 1085
+kind: timetable, equipment
+company: Northern Pacific; Yellowstone Park Line
+text: North Coast Limited
+text: All Regularly Assigned Passenger Equipment is Air-Conditioned
+text: All-Steel Trains
+
+[signs]
+a = Stops on flag to discharge passsengers from Missoula and east or to receive for Pasco and west where scheduled to stop.
+c = Stops on flag to discharge passengers from Pasco and west or to receive for Missoula and east where scheduled to stop.
+■ = Train service is available only during the Park season, June 18 to September 11.
+♮ = Connection daily, by bus.
+♯ = Connection daily, except Sunday, by bus.
+Ψ = Train ready for occupancy 10 00 p.m.
+● = Sleeping cars ready for occupancy 9 30 p.m.
+Sunday = Sunday (example day)
+Monday = Monday (example day)
+Tuesday = Tuesday (example day)
+Wednesday = Wednesday (example day)
+» = ditto (example day)
+
+[table North Coast Limited] No. 1 West, No. 2 East
+at: 0.24 0.135 0.80 0.43
+clock: Central; from Mandan Mountain; from Athol Pacific
+cols: Ex 1 | 2 Ex@2
+days: - Daily | Daily -
+kind Ex = example day
+kind Ex@2 = example day
+name 1 = North Coast Limited
+name 2 = North Coast Limited
+Sunday Ψ1100p | lv Chicago (C. B. & Q.) ar | 750 Wednesday
+Monday 840 | lv St. Paul (N. P. Ry.) ar | 1000p Tuesday
+» 915 | lv Minneapolis ar | 927p »
+---
+Monday 730 | lv Duluth (C. T.) ar | 1050p Tuesday
+» 745 | lv Superior ar | 1034p »
+---
+Monday 228p | ar Fargo ar | 411p Tuesday
+» 450p | ar Jamestown lv | 215p »
+» 705p | ar Bismarck lv | 1220p »
+» 630p | ar Mandan (M. T.) ar | 1055 »
+» 857p | ar Dickinson lv | 840 »
+» 1130p | ar Glendive lv | 610 »
+Tuesday 127 | ar Miles City lv | 418 »
+» 235 | ar Forsyth lv | 315 »
+» 500 | ar Billings lv | 100 »
+---
+Tuesday ♮915 | ar Red Lodge lv | ♮445p Monday
+---
+Tuesday ■1100 | ar Cody (Yellowstone Park) lv | ■745p Monday
+---
+Tuesday 750 | ar Livingston lv | 1035p Monday
+---
+Tuesday ■1030/♯1000 | ar Gardiner (Yellowstone Park) lv | ♯1130/■745p Monday
+Monday ■745p/♯1130 | lv Gardiner (Yellowstone Park) {ditto} ar | ♯1000/■1030 Tuesday
+---
+Tuesday 1145 | ar Helena lv | 620p Monday
+---
+Tuesday 1215p | ar Butte lv | 630p Monday
+» 305p | ar Missoula lv | 345p »
+» a741p | ar Athol (P. T.) lv | c926 »
+» 835p | ar Spokane lv | 840 »
+Wednesday 1213 | ar Pasco lv | 502 »
+---
+Wednesday 735 | ar Portland (S. P. & S.) lv | 845p Sunday
+---
+Wednesday 225 | ar Yakima lv | 310 Monday
+» 730 | ar Seattle lv | ●1030p Sunday
+» 730 | ar Tacoma lv | 1010p »
+
+[table Yellowstone from Chicago] Yellowstone Park Service from Chicago
+at: 0.11 0.81 0.53 0.94
+date: During Park Season, June 18 to September 11
+clock: Central; Mountain west of Mandan
+cols: Ex 1 | 2 Ex@2
+days: - Daily | Daily -
+kind Ex = example day
+kind Ex@2 = example day
+name 1 = North Coast Limited
+name 2 = North Coast Limited
+Sunday 1100p | lv Chicago (C. T.) ar | 750 Wednesday
+Monday 840 | lv St. Paul (C. T.) ar | 1000p Tuesday
+Monday 915 | lv Minneapolis ar | 927p Tuesday
+Tuesday 500 | ar Billings lv | 100 Tuesday
+---
+Tuesday 915 | ar Red Lodge lv | 445p Monday
+---
+Tuesday 1100 | ar Cody lv | 745p Monday
+---
+Tuesday 750 | ar Livingston lv | 1035p Monday
+---
+Tuesday 830 | lv Livingston ar | 945p Monday
+Tuesday 1030 | ar Gardiner Yellowstone Park) lv | 745p Monday
+
+[table Yellowstone from Pacific Coast] Yellowstone Service from Pacific Coast
+at: 0.53 0.82 0.96 0.94
+date: During Park Season, June 18 to September 11
+clock: Pacific; Mountain east of Athol
+cols: Ex 2 | 1 Ex@2
+days: - Daily | Daily -
+kind Ex = example day
+kind Ex@2 = example day
+Sunday 1030p | lv Seattle ar | 730 Tuesday
+Sunday 1010p | lv Tacoma ar | 730 Tuesday
+Sunday 845p | lv Portland (Via S. P. & S.) ar | 735 Tuesday
+Monday 840 | lv Spokane ar | 835p Monday
+Monday 620p | ar Butte lv | 1225p Monday
+Monday 640p | ar Helena lv | 1115 Monday
+Monday 1025p | ar Livingston lv | 800 Monday
+Tuesday 1030 | ar Gardiner (Yellowstone Park) lv | 745p Sunday
+
+[note] MISPRINT? Yellowstone Service from Pacific Coast, No. 2 (times as printed: Butte 6 20 PM, Helena 6 40 PM) does not agree with the main table (Helena 6 20 PM, Butte 6 30 PM).
+[note] MISPRINT? Yellowstone Service from Pacific Coast, No. 1 at Helena: printed lv 11 15 A M, while the main table has arr 11 45 A M.
+
+[equipment] No. 1, Daily
+note = At Chicago train ready for occupancy at 10 00 p.m.
+Buffet Lounge Car, Air-Conditioned | Chicago to Seattle | 3-Compartment, 1-Drawing-room, Buffet Lounge (B-22)
+Pullman Standard Sleeping Car, Air-Conditioned | Chicago to Seattle | 3-Compartment, 1-Drawing-room, Buffet Lounge (B-22)
+Pullman Standard Sleeping Car | Chicago to Seattle | 6-Bedrooms, 6-Section (B-21)
+Pullman Standard Sleeping Car | Chicago to Seattle | 10-Sec., 1-Compt., 1-D.R. (B-23)
+Pullman Standard Sleeping Car | Chicago to Portland | 10-Section, 1-Compt., 1-Drawing-room (B-19) | S. P. & S., Pasco to Portland
+Pullman Standard Sleeping Car | Chicago to Gardiner | 10-Sec., 2-Compt., 1-D.R. (B-30) | Daily, June 18 to September 9
+Pullman Standard Sleeping Car | Chicago to Cody | 10-Sec., 2-Compt., 1-D.R. (B-38) | Daily, June 18 to September 9
+Pullman Standard Sleeping Car | Gardiner to Seattle | 10-Sec., 1-Compt., 1 D.R. (Car 17) | Daily, June 20 to September 11
+Pullman Standard Sleeping Car | Chicago to Billings | 10-Section, 1-Compartment, 1-Drawing-room (B-29) | Occupancy at Billings until 8 00 a.m.
+Pullman Standard Sleeping Car | Spokane to Seattle | 10-Sec., 1-Compt., 1-D.R. (Car 11)
+Pullman Tourist Sleeping Car, Air-Conditioned | Chicago to Seattle | 14-Section (BN)
+Pullman Tourist Sleeping Car | Spokane to Portland | 14-Section (BR) | via N. P. Ry. to Pasco and S. P. & S.
+Diner-Lunch Car, Newest Air-Conditioned | Chicago to Seattle | Dining Section, a la carte service; also club breakfasts, $1.00 to $1.50. Table d'hote dinner $2.25. Special plate luncheons and dinners $1.35. Table d'hote luncheon $1.65. Lunch counter: soups, sandwiches, salads, desserts, breads, beverages. For breakfast, fruits and juices, cereals, eggs, toast, rolls, doughnuts, beverages. All a la carte.
+Coaches | Chicago to Seattle | Newest post-war cars. Form-fitting chair seats, some with foot rest, some with leg rests (in "Day-Nite" cars) for reclining full length. Well equipped dressing rooms, commodious smoking lounge. Thermostatically-controlled temperature, window for each pair of seats, individually beamed reading lights.
+Coaches | Chicago to Portland | same | via N. P Ry. to Pasco and S. P. & S.
+Modern Coach with Lounge | Duluth to Staples | Train 55
+Modern Coach with Lounge | Logan to Helena
+Coach-Buffet-Lounge | St. Paul to Seattle | Newest post-war cars, expressly for coach passengers. Upholstered chairs and settees seating 19 passengers in lounge section. Writing desk. Radio. Sandwiches and beverages.
+
+[equipment] No. 2, Daily
+Buffet Lounge Car, Air-Conditioned | Seattle to Chicago | 3-Compartment, 1-Drawing-room, Buffet-Lounge (N-67)
+Pullman Standard Sleeping Car, Air-Conditioned | Seattle to Chicago | 3-Compt., 1-Drawing-room, Buffet Lounge (N-67)
+Pullman Standard Sleeping Car | Seattle to Chicago | 6 Bedrooms, 6-Sections (N-66)
+Pullman Standard Sleeping Car | Seattle to Chicago | 10-Sec., 1-Compt., 1-D.R. (N-58)
+Pullman Standard Sleeping Car | Portland to Chicago | 10-Sec., 1-Compt., 1-Drawing-room (P-40) | via S. P. & S., Portland to Pasco
+Pullman Standard Sleeping Car | Seattle to Walla Walla | 12-Section, 1-Drawing-room (31) | On No. 347 Pasco to Walla Walla
+Pullman Standard Sleeping Car | Seattle to Spokane | 10-Sec., 1-Compt., 1-D.R. (Car 12)
+Pullman Standard Sleeping Car | Gardiner to Chicago | 10-Sec., 2-Compt., 1-D.R. (B-30) | Daily, June 20 to September 11
+Pullman Standard Sleeping Car | Cody to Chicago | 10-Sec., 2-Compt., 1-D.R. (B-38) | Daily, June 20 to September 11
+Pullman Standard Sleeping Car | Seattle to Gardiner | 10-Sec., 1-Compt., 1-D.R. (Car 18) | Daily, June 18 to September 9
+Pullman Standard Sleeping Car | Billings to Chicago | 10-Section, 1-Compartment, 1-Drawing-room (N-29) | Car ready at 9 30 p.m.
+Pullman Tourist Sleeping Car, Air-Conditioned | Seattle to Chicago | 14-Section (NB)
+Pullman Tourist Sleeping Car | Portland to Spokane | 14-Section (PN) | via S. P. & S. to Pasco and N. P. Ry.
+Northern Pacific Tourist Sleeping Car | Seattle to Yakima | Sections (S)
+note = At Seattle sleeping cars ready for occupancy 9 30 p.m.
+Diner-Lunch Car, Newest Air-Conditioned | Seattle to Chicago | Dining Section, a la carte service; also club breakfasts, $1.00 to $1.50. Table d'hote dinner $2.25. Special plate luncheons and dinners $1.35. Table d'hote luncheon $1.65. Lunch counter: soups, sandwiches, salads, desserts, breads, beverages. For breakfast, fruits and juices, cereals, eggs, toast, rolls, doughnuts, beverages. All a la carte.
+Coaches | Seattle to Chicago | Newest post-war cars. Form-fitting chair seats, some with foot rests, some with leg rests (in "Day-Nite" cars) for reclining full length. Well equipped dressing rooms, commodious smoking lounge. Thermostatically-controlled temperature, window for each pair of seats, individually beamed reading lights.
+Coaches | Portland to Chicago | same | via S. P. & S. to Pasco and N. P. Ry.
+Modern Coach with Lounge | Helena to Logan
+Modern Coach with Lounge | Staples to Duluth | on 56
+Coach-Buffet-Lounge | Seattle to St. Paul | Newest post-war cars, expressly for coach passengers. Upholstered chairs and settees seating 19 passengers in lounge section. Writing desk. Radio. Sandwiches and beverages.

@@ -1,0 +1,142 @@
+format: 2
+page: rail_1098
+printed: 1088
+kind: timetable
+company: Northern Pacific Railway; Yellowstone Park Line
+text: "Main Street of the Northwest"
+text: Main Line continued on following page.
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+a = Stops on flag to pick up passengers for west of Fargo
+b = Stops to let off passengers from west of Fargo.
+c = Stops on flag to pick up passengers for Twin Cities and east.
+d = Stops only to leave passengers from west of Little Falls.
+e = Stops on flag to let off passengers from Twin Cities and east.
+f = Stops on flag.
+n = Stops on flag to pick up passengers for west of Fargo, and to let off passengers from points east of Twin Cities.
+o = Stops to let off passengers from west of Fargo, and to pick up passengers for points east of the Twin Cities.
+x = Stops on flag to discharge revenue passengers from Fargo and east and pickup revenue passengers for Billings and west for points where train No. 1 is scheduled to stop.
+z = Stops on flag to discharge revenue passengers from Billings and west and to pick up revenue passengers for Fargo and east for points where train No. 2 is scheduled to stop.
+△ = Stops to receive and discharge passengers only.
+‖ = Meals
+Ⓣ = Pullman tickets sold at this station.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+◆ = An Air-Conditioned De Luxe Coach is operated through between St. Paul-Minneapolis and Grand Forks-Winnipeg on trains Nos. 7 and 8 and trains Nos. 13 and 14. See Table 14.
+
+[note] STOP-OVERS: Stop-overs on one-way tickets allowed at any point en route within thirty (30) days from date of sale.
+[note] Mountain Standard time is used by the Northern Pacific Railway Company between Mandan and North Dakota-Montana State Line Central Standard time (which is one hour in advance of Mountain Standard time) is the time adopted for use by the State of North Dakota between the same points.
+[note] STANDARDS: East of Mandan, Central time; between Mandan and Paradise, Mountain time; west of Paradise, Pacific time.
+
+[table 1] MAIN LINE TRAINS
+at: 0.11 0.14 0.83 0.93
+date: 1948-02-08
+clock: Central; Mountain from Mandan
+cols: 111 123 7-13 11 7 3 1 | 2 4 12 14-8 112 8 124
+name 1 = North Coast Limited. All Regularly Assigned Cars Air-Conditioned. (printed sideways beside the column)
+name 2 = North Coast Limited. All Regularly Assigned Cars Air-Conditioned. (printed sideways beside the column)
+note 7-13 rows Big Lake to Royalton = See Note ◆
+note 14-8 rows Randall to Philbrook = See Note ◆
+note 7-13 rows Hawley to North Almont = On No. 13 Manitoba Junction to Grand Forks and Winnipeg. See Table 14.
+note 14-8 rows Hawley to Windsor = From Winnipeg. See Table 14.
+kind 11 rows Muskoda to Fargo = mixed
+kind 112 rows Muskoda to Casselton = mixed
+kind 112 rows Driscoll to Mandan (C.T.) = mixed
+kind 123 rows Driscoll to Mandan (C.T.) = mixed
+= (Central time.)
+. . PM AM PM . . | ^ LEAVE] [ARRIVE | . . PM AM . AM .
+. . *1100p *900 *1100p *100p *1100p | - Chicago (C. B. & Q.) | 750 240p 240p 820 . 820 .
+. . AM PM AM . . | ^ (Central time.) | . . AM PM . PM .
+. . *842 *745p *842 *910p *840 | 0 lv St. Paul {+ Ⓣ ♁ rail-auto} ar | 1000p 745 730 1025p . *1025p .
+. . 917 825p 917 955p 915 | 11 lv Minneapolis {+ Ⓣ ♁ rail-auto} ar | 927p 710 655 952p . 952p .
+. . - f858p - - - | 29 Anoka {+ ♁} | - d634 613 - . - .
+. . - - - - - | 36 Dayton {♁} | - - - - . - .
+. . 1000 f912p 1000 - - | 40 Elk River {+ ♁} | - d614 f550 907p . 907p .
+. . - f925p - - - | 49 Big Lake {♁} | - d557 534 - . - .
+. . - f935p - - - | 57 Becker {♁} | - d542 519 - . - .
+. . - f944p - - - | 64 Clear Lake {+ ♁} | - d530 506 - . - .
+. . 1045 1001p 1045 1122p a1031 | 76 St. Cloud {+ Ⓣ ♁} | o804p 509 445 822p . 822p .
+. . - f1004p - - - | 77 Sauk Rapids {+ ♁} | - d504 439 - . - .
+. . - f1008p - - - | 80 Sartell {♁} | - d459 433 - . - .
+. . - f1021p - - - | 90 Rice {+ ♁} | - d442 412 - . - .
+. . - f1029p - - - | 97 Royalton {+ ♁} | - d431 400 - . - .
+. . 1124 1048p 1124 1209 a1110 | 107 Little Falls {+ Ⓣ ♁} | b729p 411 *340 737p . 737p .
+. . - PM - f1227 - | 118 Randall {+ ♁} | - 350 AM - . - .
+. . - . - f1234 - | 123 Cushing {+ ♁} | - 342 . - . - .
+. . - . - f1242 - | 129 Lincoln {♁} | - 332 . - . - .
+. . - . - f1251 - | 135 Philbrook {♁} | - 322 . - . - .
+. . 1209p . 1209p 105 1155 | 141 ar Staples {Ⓣ} lv | 647p 310 . 652p . 652p .
+---
+. . AM . . . . | ^ | . . . PM . PM .
+. . *730 . *730 *740p *730 | lv Duluth {+ Ⓣ ♁ rail-auto} ar | 1050p 800 . 1050p . 1050p .
+. . 745 . 745 752p 745 | lv Superior {+ Ⓣ ♁} ar | 1034p 744 . 1034p . 1034p .
+AM . 1140 . 1140 1240 1140 | ar Staples {Ⓣ} lv | 650p 320 . 650p PM 650p .
+---
+†600 . 1219p . 1219p 125 1202p | 141 lv Staples {+ ♁} ar | 642p 300 . 635p 555p 635p .
+610 . - . - - - | 148 Aldrich {+ ♁} | - f247 . - 541p - .
+620 . - . - f142 - | 152 Verndale {+ ♁} | - f240 . - 535p - .
+630 . 1242p . 1242p 156 a1224p | 159 Wadena {+ Ⓣ ♁} | b620p 228 . 611p †523p 611p .
+AM . - . - 204 - | 164 Bluffton {+ ♁} | - 213 . - PM - .
+. . e1257p . e1257p 218 - | 172 New York Mills {+ ♁} | - f149 . c551p . c551p .
+. . 110p . 110p 239 - | 182 Perham {+ Ⓣ ♁} | - 139 . 536p . 536p .
+. . - . - 259 - | 193 Frazee {+ ♁} | - f119 . - . - .
+. . 136p . 136p 321 n115p | 203 Detroit Lakes {+ Ⓣ ♁} | b533p 101 . 507p . 507p .
+. . - . - 337 - | 210 Audubon {♁} | - 1245 . - . - .
+. . - . - 354 - | 216 Lake Park {+ ♁} | - f1234 . - . - .
+. PM - . - 405 - | 222 Dale | - △- . - . - PM
+. *440p 203p . 218p - - | 224 Manitoba Junction {+ ♁} | - - . *438p . 438p 150p
+. 446p PM [137] e223p 415 - | 228 Hawley {+ ♁} | - f1213 . PM [138] c421p 138p
+. f456p . Mix. - - - | 234 Muskoda {♁} | - - . . Mix. - f129p
+. 510p . AM - 443 - | 242 Glyndon {+ ♁} | - 1147p . . PM - 116p
+. 522p . †655 - - - | 247 Dilworth {+ ♁} | - - . . 545p - 107p
+. 531p . - 255p 510 f225p | 251 Moorhead {+ Ⓣ ♁} | f421p 1122p . . - 349p 1258p
+. 535p . 720 258p 525 228p | 252 ar Fargo {+ Ⓣ} lv | 418p 1115p . . 530p *345p *1254p
+. PM . 720 PM 545 238p | 252 lv Fargo ar | 411p 1050p . . 530p PM PM
+. . . 733 . f555 - | 257 West Fargo {♁} | - 1034p . . f516p . .
+. . . 750 . f604 - | 264 Mapleton {+ ♁} | - f1023p . . 455p . .
+. . . 810 . 615 - | 272 Casselton {+ Ⓣ ♁} | - 1010p . . †440p . .
+. . . AM . 627 - | 278 Wheatland {+ ♁} | - 956p . . PM . .
+. . . . . 644 - | 288 Buffalo {+ ♁} | - 935p . . . . .
+. . . . . 654 - | 294 Tower City {+ ♁} | - 928p . . . . .
+. . . . . 707 - | 299 Oriska {+ ♁} | - 913p . . . . .
+. . . . . 728 359p | 310 ar Valley City {+ Ⓣ} lv | 258p 850p . . . . .
+. . . [143] . 740 359p | 310 lv Valley City {♁} ar | 258p 840p [144] . . . .
+. . . PM . - - | 314 Berea {♁} | - - AM . . . .
+. . . †333p . f801 - | 320 Sanborn {+ ♁} | - f822p 950 . . . .
+. . . 342p . f809 - | 326 Eckelson {+ ♁} | - f814p 944 . . . .
+. . . 356p . f820 - | 333 Spiritwood {♁} | - f804p 930 . . . .
+. . . 415p . 835 450p | 344 ar Jamestown {+ Ⓣ ♁} lv | 215p 745p †910 . . . .
+. . . PM . 850 455p | 344 lv Jamestown ar | 210p 730p AM . . . .
+. . . . . 905 - | 351 Eldridge {♁} | - 710p . . . . .
+. . . . . 920 - | 360 Windsor {♁} | - 659p . . . . .
+. . . . . 927 - | 364 Cleveland {♁} | - 651p . . . . .
+. . . . . 943 - | 373 Medina {+ ♁} | - 636p . . . . .
+. . . . . 956 - | 381 Crystal Springs {♁} | - 622p . . . . .
+. . . . . 1009 - | 389 Tappen {♁} | - 609p . . . . .
+. . . . . 1026 x600p | 394 Dawson {+ ♁} | z114p 600p . . . . .
+. [176] . . . 1044 612p | 402 Steele {+ ♁} | 104p 537p . . [175] . .
+. Mix. . . . 1102 - | 413 Driscoll {+ ♁} | - 517p . . Mix. . .
+. PM . . . 1112 - | 421 Sterling {♁} | - 507p . . AM . .
+. †430p . . . 1127 - | 427 McKenzie {+ ♁} | - 457p . . 1100 . .
+. 438p . . . f1137 - | 433 Burleigh {♁} | - f449p . . 1042 . .
+. 540p . . . 1210p 715p | 446 Bismarck {+ Ⓣ ♁} | 1220p 435p . . 1015 . .
+. 605p . . . 1230p 730p | 451 ar Mandan (C.T.) {+ Ⓣ ♁} lv | 1205p 415p . . †945 . .
+. PM . . . 1245p 740p | 451 lv Mandan (C.T.) {+ ♁} ar | 1155 355p . . AM . .
+. . . . . 1145 640p | 451 lv Mandan (M.T.) {+ ♁} ar | 1055 255p . . . . .
+. . . . . f1209p - | 467 Sweet Briar {♁} | - f226p . . . . .
+. . . . . 1219p - | 473 Judson {♁} | - 215p . . . . .
+. . . . . 1230p - | 479 New Salem {+ ♁} | - 204p . . . . .
+. . . . . 1239p - | 484 North Almont {♁} | - 154p . . . . .
+. . . . . - - | 490 Dengate | - - . . . . .
+. . . . . 104p 746p | 500 Glenullen {+ ♁} | 949 126p . . . . .
+. . . . . 127p - | 512 Hebron {♁} | - 101p . . . . .
+. . . . . f143p - | 521 Antelope | - f1243p . . . . .
+. . . . . 152p - | 527 Richardton {+ ♁} | - 1236p . . . . .
+. . . . . 203p - | 532 Taylor {+ ♁} | - 1226p . . . . .
+. . . . . 215p - | 540 Gladstone {♁} | - 1213p . . . . .
+. . . . . f227p - | 547 Lehigh {♁} | - f1203p . . . . .
+. . . . . 235p 857p | 552 ar Dickinson {+ Ⓣ ♁} lv | *840 *1155 . . . . .
+= (Mountain time.)

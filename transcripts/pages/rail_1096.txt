@@ -1,0 +1,235 @@
+format: 2
+page: rail_1096
+printed: 1086
+kind: timetable, equipment
+company: Northern Pacific Railway; Yellowstone Park Line
+text: "Main Street of the Northwest"
+
+[signs]
+* = Daily
+† = daily, except Sunday
+a = stops on flag to discharge passengers from Tacoma and beyond, or receive for Portland and beyond
+b = stops on flag to discharge from Portland and beyond or take for Tacoma and beyond
+f = stops on flag
+n = daily, but on Sunday and holidays arrives Oakland Pier 10 25 p.m., San Francisco 10 50 p.m.
+v = Pullman cars only, coach passengers leave Portland on S.P. train No. 13, 5 10 p.m.,arrive Oakland Pier 11 20 a.m., San Francisco 11 50 a.m.
+x = daily, via bus
+y = via bus Edgemont to Billings
+z = via Chicago, Burlington & Quincy R.R. St. Paul to Minneapolis.
+● = Connection made via Pasco.
+‡ (printed like two dots over each other) = Pullman cars only, coach passengers leave San Francisco on S.P. train No. 14, 4 00 p.m., Oakland Pier 4 30 p.m., arrive Portland 11 15 a.m.
+■ = During Park season only, June 18 to September 11.
+♯ = Connection daily, except Sunday, via bus.
+✤ (four-leaf ornament) = Stops to let off passengers from Twin Cities and to pick up passengers for Red River Branch.
+Sun = Sunday (example day)
+Sun. = Sunday (example day)
+Mon. = Monday (example day)
+Tue = Tuesday (example day)
+Wed. = Wednesday (example day)
+Thu = Thursday (example day)
+» = ditto (example day)
+
+[note] STOP-OVERS: Stop-overs on one-way tickets allowed at any point on route within thirty (30) days from date of sale.
+[note] A C = All regularly assigned cars are Air-Conditioned.
+[note] For Equipment of Trains 3 and 4, see following page.
+
+[table North Coast Limited] No. 43-3 The Adventureland, The Alaskan; No. 2-42 North Coast Limited, The Adventureland
+at: 0.09 0.18 0.57 0.445
+text: Via Chicago, Burlington & Quincy and Northern Pacific
+clock: Central; Mountain at Denver, Billings and west of Mandan; Pacific from Spokane
+cols: Ex 43-3 | 2-42 Ex@2 4-42 Ex@3
+days: - Daily | Daily - Daily -
+kind Ex = example day
+kind Ex@2 = example day
+kind Ex@3 = example day
+Sun. 1215p | lv St. Louis (C. T.) (Via Mexico.) ar | 736 Thu 736 Thu
+---
+Sun. 600p | lv Kansas City ar | 635p Wed. 635p Wed.
+---
+Sun. 742p | lv St. Joseph ar | 410p Wed. 410p Wed.
+Sun. 1105p | ar Lincoln ar | 700 Wed. 700 Wed.
+---
+Sun. 940p | lv Omaha ar | 845 Wed. 845 Wed.
+---
+Sun. 815p | lv Denver (M. T.) ar | 715 Wed. 715 Wed.
+---
+Mon. 845p | ar Billings (M. T.) lv | 800 Tue 800 Tue
+---
+Tue ■1100 | ar Cody (Yell. Park) lv | ■745p Mon. ■745p Mon.
+---
+Mon. 1135p | lv Billings (N.P.Ry.) ar | 1250 Tue 700p Mon.
+Tue 245 | ar Livingston lv | 1035p Mon. 410p »
+---
+Tue ■1030/♯1000 | ar Gardiner lv | ♯1130/■745p Mon. ♯1130 Mon.
+Mon. ■745p/♯1130 | lv Gardiner {ditto} (Yellowstone Pk.) ar | ♯1000/■1030 Tue . .
+---
+Tue 710 | ar Helena lv | 620p Mon. 1145 Mon.
+---
+Tue x730 | ar Butte lv | 630p Mon. x1115 Mon.
+---
+Tue 620p | ar Spokane (P. T.) lv | 840 Mon. 925p Sun.
+---
+Wed. 735 | ar Portland (S. P. & S. Ry.) lv | 845p Sun. ●900 Sun.
+---
+Tue 1035p | ar Pasco lv | 502 Mon. 430p Sun.
+Wed. 140 | ar Yakima lv | 310 » 200p »
+» 251 | lv Ellensburg lv | 200 » 1244p »
+» 715 | ar Seattle lv | 1030p Sun. 800 »
+» 730 | ar Tacoma lv | 1010p » 750 »
+
+[table Alaskan] Alaskan
+at: 0.09 0.475 0.51 0.75
+clock: Central; Mountain from Mandan; Pacific from Athol
+cols: Ex 3 | 4 Ex@2
+days: - Daily | Daily -
+kind Ex = example day
+kind Ex@2 = example day
+name 3 = Alaskan
+name 4 = Alaskan
+Sun. 100p | lv Chicago (C. B. & Q.) (C. T.) ar | 240p Wed.
+» 910p | lv St. Paul ar | 745 »
+» 955p | lv Minneapolis ar | 710 »
+---
+Sun. *740p | lv Duluth (C. T.) ar | 800 Wed.
+» 752p | lv Superior ar | 744 »
+---
+Mon. 125 | lv Staples ar | 300 Wed.
+» 525 | ar Fargo {✤} ar | 1050p Tue
+» 835 | ar Jamestown lv | 745p »
+» 1154 | ar Bismarck lv | 435p »
+» 1130 | ar Mandan (M. T.) ar | 255p »
+» 235p | ar Dickinson lv | 1155 »
+» 533p | ar Glendive lv | 840 »
+» 733p | ar Miles City lv | 1055p Mon.
+» 848p | ar Forsyth lv | 947p »
+» 1110p | ar Billings lv | 715p »
+Tue 245 | ar Livingston lv | 410p »
+---
+Tue 710 | ar Helena lv | 1145 Mon.
+---
+Tue x730 | ar Butte lv | x1115 Mon.
+---
+Tue 1115 | ar Missoula lv | 715 Mon.
+» 513p | ar Athol (Farragut) (P. T.) lv | 1046p Sun.
+Tue 620p | ar Spokane lv | 925p Sun.
+---
+Wed. 735 | ar Portland (via S. P. & S. Ry.) (P. T.) lv | ●900 Sun.
+---
+Tue 1035p | ar Pasco (via N. P. Ry.) (P. T.) lv | 430p Sun.
+Wed. 140 | ar Yakima (via N. P. Ry.) {ditto} lv | 200p »
+» 715 | ar Seattle lv | 800 »
+» 730 | ar Tacoma lv | 750 »
+
+[table Pacific] Seattle, Tacoma, Portland, California
+at: 0.09 0.755 0.51 0.90
+clock: Pacific
+cols: 402 458 408 460 | 457 407 459 401
+PM . PM AM | ^ LEAVE] [ARRIVE | . PM PM AM
+*1130p PM *1225p *820 | Seattle (King Street) | PM 410p 900p 645
+. *400p . . | lv Seattle (Union Sta.) ar | 200p . . .
+100 510p 119p 935 | lv Tacoma ar | 1235p 311p 750p 500
+253 628p 230p 1055 | lv Centralia lv | 1110 200p 637p 310
+305 637p a237p 1108 | lv Chehalis lv | 1058 b150p 627p 245
+435 730p 324p 1220p | lv Kelso-Longview lv | 956 105p 543p 130
+610 814p 408p 115p | lv Vancouver lv | 858 1222p 455p 1205
+645 845p 435p 150p | Portland | *830 *1201p *430p *1130p
+AM PM PM PM | ^ ARRIVE] [LEAVE | AM PM PM PM
+== Southern Pacific
+AM PM *PM . | ^ (Southern Pacific) | AM AM . PM
+*815 *950p v450p . | lv Portland ar | 740 ‡1130 . 950p
+745 n1042p v1050 . | ar Oakland Pier lv | 747 ‡535p . 845p
+820 n1110p v1120 . | ar San Francisco lv | *720 ‡500p . 800p
+750p 845 AM . | Los Angeles | *730p *PM . *825
+PM AM . . | ^ ARRIVE] LEAVE | PM . . AM
+
+[table Duluth] Duluth-Superior and North Pacific Coast
+at: 0.52 0.47 0.96 0.595
+clock: Central; Mountain at Butte and Helena; Pacific from Spokane
+cols: 57 55 | 56 58
+*740p *730 | lv Duluth ar | 1050p 800
+752p 745 | lv Superior ar | 1034p 744
+1134p 1044 | Brainerd | 734p 420
+125 1202p | lv Staples ar | 642p 300
+545 238p | Fargo | 418p 1115p
+x730 1215p | ar Butte (M. T.) lv | 630p x1115
+710 1145 | ar Helena (M. T.) lv | 620p 1145
+620p 835p | ar Spokane (P. T.) lv | 840 925p
+---
+735 735 | ar Portland (S. P. & S.) lv | *845p ●900
+---
+730 730 | ar Tacoma lv | *1010p *750
+715 730 | ar Seattle (P. T.) lv | *1030p *800
+
+[table Winnipeg] St. Paul-Minneapolis, Grand Forks and Winnipeg
+at: 0.52 0.60 0.96 0.70
+clock: Central
+cols: 7-13 | 14-8
+*842 | lv St. Paul ar | 1025p
+917 | lv Minneapolis ar | 952p
+1045 | St. Cloud | 822p
+1219p | Staples | 652p
+1242p | Wadena | 611p
+213p | Manitoba Junction | 438p
+357p | Crookston | 223p
+445p | East Grand Forks | 146p
+450p | Grand Forks | 135p
+727p | ar Pembina lv | 1055
+940p | ar Winnipeg lv | *850
+
+[table International Falls] St. Paul-Minneapolis and International Falls
+at: 0.52 0.705 0.96 0.80
+clock: Central
+cols: 11 7-31 | 12 32-8
+*745p †842 | lv St. Paul ar | 730 1025p
+825p 917 | lv Minneapolis ar | 655 952p
+1053p 1125 | lv Little Falls ar | 330 700p
+1225 1225p | lv Brainerd ar | 200 †600p
+336 . | ar Bemidji lv | 1040p .
+640 . | Big Falls | 804p .
+f642 . | Grand Falls | f801p .
+745 . | ar International Falls lv | *700p .
+
+[table Twin Cities-Duluth] Minneapolis-St. Paul-Duluth-Superior
+at: 0.52 0.805 0.96 0.90
+clock: Central
+cols: 66 20 62 24 62@2 | 61 23 63 19 65
+company: Northern Pacific; Great Northern; Soo Line
+note 66,62@2,61,65 = N. P.
+note 20,24,23,19 = G. N.
+note 62,63 = Soo.
+PM PM PM AM AM | ^ | PM AM PM PM AM
+*1120p *500p *100p *827 †720 | lv Minneapolis ar | z345p 1130 550p 730p 640
+1159p 430p 140p 800 835 | lv St. Paul ar | 1240p 1159 519p 800p 555
+540 745p 530p 1143 . | ar Superior lv | . 815 125p 445p 1206
+630 800p 550p 1158 1235p | ar Duluth lv | †845 *800 *100p *430p *1130p
+AM PM PM AM PM | ^ | AM AM PM PM PM
+[note] Through tickets issued for Northern Pacific trains will be honored on Great Northern and Soo Line trains and vice versa.
+
+[equipment] No. 43-3, The Adventureland-The Alaskan, Daily
+Pullman Standard Sleeping Car, A C | Kansas City to Alliance | 12-Section, 1 Drawing-room
+Pullman Standard Sleeping Car | Denver to Billings | Sec. and D.R. | on No. 29
+Pullman Standard Sleeping Car, A C | Billings to Spokane | 10-Sec., 1 D.R., 1 Compt. (9)
+Dining Car | St. Louis to Lincoln
+Dining Car | Lincoln to Billings
+Cafe Car, A C | Billings to Seattle
+Coaches, A C | St. Louis to Kansas City
+Coaches, A C | Kansas City to Billings
+Coaches | Logan to Butte
+Coaches, A C | Billings to Seattle | connecting car to Tacoma
+Coaches, A C | Pasco to Portland | via S. P. & S.
+
+[equipment] No. 2-42, North Coast Limited-The Adventureland, Daily
+Buffet Lounge Car, A C | Seattle to Billings | 3 Compartment, 1 Drawing-room, Buffet Lounge (N-67)
+Pullman Standard Sleeping Car, A C | Billings to Omaha | 12-Section, 1 Drawing-room
+Pullman Standard Sleeping Car, A C | Seattle to Billings (to Chicago) | 6 Bedrooms, 6-Section (N-66)
+Pullman Standard Sleeping Car, A C | Seattle to Billings | 3 Compartment, 1 Drawing-room, Buffet Lounge (N-67)
+Pullman Standard Sleeping Car, A C | Seattle to Billings | 10-Sec., 1 Cpt., 1 D.R. (N-58)
+Pullman Standard Sleeping Car, A C | Seattle to Spokane | 10-Sec., 1 Compt., 1 D. R. (Car 12)
+Pullman Standard Sleeping Car, A C | Portland to Billings | 10-Section, 1 Compartment, 1 Drawing-room (P-40)
+Pullman Tourist Sleeping Car, A C | Seattle to Billings | 14-Section (NB)
+Pullman Tourist Sleeping Car, A C | Portland to Spokane | 14-Section (PN) | via S. P. & S. Ry. to Pasco and N. P. Ry.
+Dining Car, A C | Seattle to Billings
+Dining Car | Billings to Lincoln
+Coaches, A C | Portland to Billings | via S. P. & S. and Pasco
+Coaches, A C | Seattle to Billings
+Coaches, A C | Billings to Lincoln-Kansas City-St. Louis
