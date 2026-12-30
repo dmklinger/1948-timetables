@@ -1,0 +1,163 @@
+format: 2
+page: rail_0423
+printed: 413
+kind: timetable
+company: Baltimore & Ohio Railroad
+text: B&O Linking 13 Great States with the Nation
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+b = Stops on signal to discharge passengers from St. Louis and to receive passengers for Cincinnati or stations east.
+c = Stops on signal to discharge passengers from Cincinnati and points east.
+e = Stops on signal to discharge passengers from St. Louis or west and receive passengers for Louisville, Cincinnati or east.
+f = Stops on signal to receive or discharge passengers.
+t = Regular stop daily, except Sunday. On Sunday stops on signal to discharge passengers from Cincinnati, Louisville and stations east and receive passengers for St. Louis.
+v = Stops on signal to discharge passengers from Cincinnati, Louisville and stations beyond and receive passengers for St. Louis.
+x = Stops on signal to discharge passengers from St. Louis or receive passengers for Cincinnati or Louisville.
+y = Stops on signal to discharge passengers from Washington, D.C., or beyond and to receive passengers for St. Louis.
+z = Stops on signal to discharge passengers from Washington, D.C., or east and receive passengers for points west of St. Louis.
+♮ = Stops on signal to discharge passengers from Washington, D.C., and beyond.
+♯ = Stops on signal Sunday to receive passengers for Cincinnati.
+● = Stops on signal to receive passengers for Washington, D.C., and east.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 47] Cincinnati, Louisville and St. Louis
+at: 0.09 0.17 0.71 0.95
+date: 1947-09-28
+clock: Eastern at Cincinnati to Columbia Park; Central from Lawrenceburg
+cols: 63 61 51 3 57 1 11 | 54 62 2 52 4 58 30 12
+name 3 = The Diplomat.
+name 4 = The Diplomat.
+name 1 = The National Limited.
+name 2 = The National Limited.
+PM PM AM AM AM AM AM | ^ (Eastern time.) (Union Terminal) | PM PM PM PM PM PM AM AM
+*640p †530p *930 *925 *735 *730 *1210 | lv 0 Cincinnati {+ rail-auto} ar | 1230p 230p 600p 920p 940p 1100p 825 750
+- - - - - - - | 0.7 Storrs | - - - - - - - -
+- f553p - - - - - | 9.6 Delhi {♁} | - f208p - - - - - -
+- f555p - - - - - | 11.0 Fern Bank | - f205p - - - - - -
+- f556p - - - - - | 12.2 Addyston | - f203p - - - - - -
+- f600p - - - - - | 14.2 North Bend {♁} | - f159p - - - - - -
+- f604p - - - - - | 17.4 Finney | - f153p - - - - - -
+- f605p - - - - - | 18.2 Columbia Park | - f151p - - - - - -
+= (Central time.)
+f611p 510p f901 z856 710 ♮701 f1143p | 21.2 Lawrenceburg {+} | 1053 1245p ●424p f743p ●802p 923p - 602
+f618p 516p - - 717 - f1151p | 24.9 Aurora {+} | 1045 1232p - - - f917p - 555
+- - - - - - - | 26.4 Cochran {♁} | - f1227p - - - - - -
+- 530p - - - - - | 33.0 Dillsboro {♁} | - 1217p - - - - - -
+- f536p - - - - - | 36.5 Cold Springs | - f1211p - - - - - -
+- 541p - - - - - | 39.2 Moore's Hill | - f1205p - - - - - -
+f642p 546p - - f744 - - | 41.7 Milan {♁} | f1022 1200 - - - f854p - -
+- f549p - - - - - | 44.3 Pierceville | - 1151 - - - - - -
+- f552p - - - - - | 46.5 Delaware | - f1147 - - - - - -
+f652p 600p - - f756 - - | 50.6 Osgood {♁} | f1011 1142 - - - ♯844p - -
+- f605p - - - - - | 54.2 Dabney | - f1134 - - - - - -
+- 609p - - - - - | 57.2 Holton {♁} | - f1130 - - - - - -
+- 614p - - - - - | 61.2 Nebraska | - f1124 - - - - - -
+- 618p - - - - - | 64.7 Butlerville {♁} | - f1118 - - - - - -
+- f621p - - - - - | 67.5 Oakdale | - f1112 - - - - - -
+718p 630p 1000 954 821 759 1253 | arr 71.3 North Vernon {+ ♁} lv | *938 1105 318p *633p 655p *820p 435 *453
+---
+850p 850p 1125 1125 1005 1005 740 | arr 128.9 Louisville {+ rail-auto} lv | *825 *825 *140p *515p *515p *700p *1135p *1135p
+PM †515p AM *825 AM AM *1135p | lv Louisville {♁} ar | AM AM 445p PM 850p PM 740 740
+---
+. 640p . 959 . 802 107 | lv 71.3 North Vernon ar | . 1050 308p . 650p . 423 447
+. f652p . - . - - | 77.9 Hayden {♁} | . f1037 - . - . - -
+. f656p . - . - - | 80.8 Fleming | . f1030 - . - . - -
+. 702p . 1013 . y816 126 | 86.3 Seymour {+ ♁} | . 1013 251p . 630p . 405 b428
+. 723p . - . - - | 96.9 Brownstown {♁} | . 958 - . - . - -
+. 729p . - . - - | 100.0 Vallonia {♁} | . f952 - . - . - -
+. 737p . - . - - | 104.5 Medora {♁} | . 946 - . - . - -
+. 745p . - . - - | 109.1 Sparksville | . f940 - . - . - -
+. 750p . - . - - | 112.1 Fort Ritner | . f935 - . - . - -
+. f757p . - . - - | 116.8 Tunnelton | . f930 - . - . - -
+. f803p . - . - - | 120.0 Rivervale | . f926 - . - . - -
+. 820p . 1104 . 900 222 | arr 125.5 Mitchell {+ ♁} lv | . 918 200p . 540p . 315 336
+---
+. . . AM . . . | ^ C.I.& L. Ry. Motor Coach | . . PM . . . . .
+. . . 1110 . . . | lv 125.5 Mitchell ar | . . 150p . . . . .
+. . . 1205p . . . | arr 148.3 French Lick lv | . . *1245p . . . . .
+---
+. . . AM . . . | ^ C.I.& L. Ry. Motor Coach | . . PM . . . . .
+. . . *1000 . . . | lv 0 French Lick ar | . . 300p . . . . .
+. . . 1055 . . . | arr 22.8 Mitchell lv | . . 205p . . . . .
+---
+. 820p . 1104 . 900 222 | lv 125.5 Mitchell ar | . 918 200p . 540p . 315 336
+. f828p . - . - - | 131.0 Georgia | . f906 - . - . - -
+. 836p . - . - - | 137.1 Huron {♁} | . f854 - . - . - -
+. f842p . - . - - | 140.5 Willow Valley | . f850 - . - . - -
+. 852p . - . - - | 146.1 Shoals {♁} | . 844 - . - . - -
+. 910p . - . - - | 154.6 Loogootee {+ ♁} | . 831 - . - . - -
+. 916p . - . - - | 159.1 Cannelburg | . 824 - . - . - -
+. 920p . - . - - | 161.6 Montgomery {♁} | . f820 - . - . - -
+. 935p . 1152 . 947 318 | 168.7 Washington {+ ♁} | . †810 110p . 452p . 215 237
+. PM . - . - - | 175.8 Wheatland {♁} | . AM - . - . - -
+. . . - . - - | 182.3 Fritchton | . . - . - . - -
+. . . 1217p . 1011 405 | 187.6 Vincennes {+ ♁} | . . 1244p . 426p . 140 158
+. . . t1228p . - f418 | 197.5 Lawrenceville {+ ♁} | . . e1228p . x407p . 112 -
+. . . - . - - | 201.5 Bridgeport {♁} | . . - . - . - -
+. . . - . - - | 207.3 Sumner {♁} | . . - . - . - -
+. . . - . - - | 213.1 Claremont {♁} | . . - . - . - -
+. . . t1255p . - f444 | 219.3 Olney {+ ♁} | . . e1206p . x344p . 1240 -
+. . . - . - - | 227.1 Noble {♁} | . . - . - . - -
+. . . - . - - | 234.2 Clay City {♁} | . . - . - . - -
+. . . t123p . - 515 | 241.6 Flora {+ ♁} | . . e1144 . 323p . 1210 -
+. . . - . - - | 246.1 Kenner's | . . - . - . - -
+. . . - . - - | 250.0 Xenia {♁} | . . - . - . - -
+. . . - . - - | 253.6 Greendale | . . - . - . - -
+. . . - . - - | 258.4 Iuka {♁} | . . - . - . - -
+. . . - . - - | 262.2 Bannister | . . - . - . - -
+. . . t147p . - v547 | 266.8 Salem {+ ♁} | . . e1120 . 254p . 1120p -
+. . . - . - v555 | 272.6 Odin {♁} | . . - . - . 1105p -
+. . . - . - - | 276.3 Sandoval {♁} | . . - . - . - -
+. . . - . - - | 280.3 Shattuc {♁} | . . - . - . - -
+. . . - . - - | 285.6 Huey | . . - . - . - -
+. . . - . - v615 | 289.8 Carlyle {♁} | . . - . - . 1042p -
+. . . - . - - | 293.4 Beckemeyer {♁} | . . - . - . - -
+. . . - . - - | 298.5 Breese {♁} | . . - . - . - -
+. . . - . - - | 302.7 Aviston | . . - . - . - -
+. . . - . - - | 306.9 Trenton {♁} | . . - . - . - -
+. . . - . - - | 310.6 Summerfield | . . - . - . - -
+. . . - . - - | 313.5 Lebanon {♁} | . . - . - . - -
+. . . - . - - | 319.3 O'Fallon {♁} | . . - . - . - -
+. . . - . - - | 322.6 Furman | . . - . - . - -
+. . . - . - - | 327.1 Caseyville | . . - . - . - -
+. . . 310p . c1240p 719 | 334.8 East St. Louis {+ ♁} | . . 1008 . 143p . 947p 1134p
+. . . 330p . 100p 740 | 338.1 St. Louis {+ ♁ rail-auto} | . . *955 . *130p . *930p *1120p
+. . . PM . PM AM | ^ ARRIVE] [LEAVE | . . AM . PM . PM PM
+
+[table 48] Grafton and Wheeling
+at: 0.72 0.17 0.95 0.68
+date: 1948-02
+clock: Eastern
+cols: 65 69-43 | 66 70-44
+PM AM | ^ LVE.] [ARR. | PM PM
+†400p *640 | 0 Grafton (E.T.) {+} | 240p 1055p
+f409p f649 | 6.1 Coffman | f225p -
+f414p f654 | 9.5 Hammond | f220p -
+- f656 | 11.1 Powell | f218p -
+f423p f703 | 14.4 Colfax | f211p -
+f430p f710 | 18.6 Kingmont | f204p f1018p
+445p 745 | 22.1 Fairmont {+} | †155p 1010p
+PM f756 | 27.4 Barrackville | PM -
+. 806 | 32.8 Farmington | . f912p
+. f814 | 36.6 Rachel | . -
+. 821 | 40.0 Mannington {+} | . 900p
+. f827 | 44.3 Metz | . -
+. f835 | 47.3 Glover Gap | . -
+. 844 | 51.8 Burton | . -
+. 848 | 53.9 Hundred | . f835p
+. 854 | 58.0 Littleton | . f827p
+. f907 | 64.3 Denver | . -
+. f913 | 66.4 Woodruff | . f822p
+. 936 | 71.8 Cameron {+} | . 800p
+. f941 | 73.8 Loudenville | . f754p
+. f948 | 76.4 Glen Easton | . f750p
+. f956 | 82.0 Roseby Rock | . f741p
+. f1001 | 85.0 Grave Creek | . f737p
+. 1018 | 88.8 Moundsville {+} | . 730p
+. 1033 | 95.4 Benwood Jn. | . 711p
+. 1045 | 99.8 Wheeling {+} | . *700p
+. AM | ^ ARR.] [LVE. | . PM

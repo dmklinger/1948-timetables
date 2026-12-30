@@ -1,0 +1,243 @@
+format: 2
+page: rail_0421
+printed: 411
+kind: timetable
+company: Baltimore & Ohio Railroad
+text: B&O Linking 13 Great States with the Nation
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Mon.
+§ = Sun. only.
+a = Stops to leave passengers from Washington, D.C., and east.
+b = Stops to discharge passengers from west of Parkersburg and receive for Washington and east.
+f = Stops on signal to receive or discharge passengers
+t = Stops Sundays and holidays to discharge passengers.
+# = Stops to leave passengers from Washington, D.C., and east and to take passengers for Cincinnati and west.
+▲ = Daily, connecting Limousine service between Fairmont and Clarksburg for Trains 1, 2, 75 and 76. Also Train 12 between Fairmont and Grafton.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Local Service East of Cumberland, see Table 3. For service west of Parkersburg, see Tables 42 and 47.
+
+[table 35] Cumberland, Parkersburg, Cincinnati, Louisville and St. Louis Line
+at: 0.10 0.15 0.70 0.76
+date: 1948-03
+clock: Eastern to Cincinnati; Central at Louisville and St. Louis
+cols: 3 1 11 75 23 | 4 30 76 12 24 2
+name 3 = The Diplomat.
+name 4 = The Diplomat.
+name 1 = The National Limited.
+name 2 = The National Limited.
+name 75 = "The Cincinnatian"
+name 76 = "The Cincinnatian"
+. . PM AM AM | ^ (Eastern time.) | . PM PM PM AM .
+. . *1203p *- *220 | lv 0 Cumberland {+ ♁} ar | . 1245p - 836p 240 .
+PM PM - - - | 5.9 Amcelle | AM f- - - - AM
+*- *- - - - | 9.2 McKenzie | - - - - - -
+- - - - - | 13.2 Rawlings {♁} | - f1219p - - - -
+- - - - - | 17.7 Dawson | - 1211p - - - -
+1142p 957p 1235p 1201p 254 | 23.3 Keyser {+ ♁} | 747 1204p 512p 802p 203 403
+- - 1244p - 308 | 28.3 Piedmont {+ ♁} | b736 1154 - 752p 152 -
+- - - - - | 30.3 Bloomington | - 1148 - - - -
+- - - - - | 34.3 Bond {♁} | - 1142 - - - -
+- - - - - | 36.1 Frankville {♁} | - f1136 - - - -
+- - - - - | 41.3 Swanton {♁} | - f1126 - - - -
+- - - - - | 45.1 Altamont {♁} | - f1118 - - - -
+- - - - - | 47.9 Deer Park {♁} | - 1110 - - - -
+- - 139p - - | 51.3 Mountain Lake Park {+ ♁} | - 1102 - - f104 -
+- a1057p 146p - 412 | 53.9 Oakland {+ ♁} | - 1056 - 706p 1259 -
+- - - - - | 59.3 Hutton | - f1044 - - - -
+- - - - - | 59.9 Corinth {♁} | - f1042 - - - -
+- - 205p - 438 | 63.7 Terra Alta {+ ♁} | - 1036 - 650p 1242 -
+- - - - - | 69.0 Rodemer | - f1018 - - - -
+- - - - - | 72.3 Amblersburg | - f1008 - - - -
+- - f226p - f500 | 75.4 M. & K. Junction | - 957 - 618p 1206 -
+- - - - - | 76.1 Rowlesburg {♁} | - 953 - - f1202 -
+- - - - - | 80.6 Blaser {♁} | - f944 - - - -
+- - 242p - f520 | 82.0 Tunnelton {+ ♁} | - 941 - f603p f1150p -
+- - - - - | 83.7 West End {♁} | - f936 - - - -
+- - - - - | 85.2 Austen | - f931 - - - -
+- - f256p - f534 | 88.9 Newburg {♁} | - 922 - f544p f1130p -
+- - - - - | 90.1 Independence | - f919 - - - -
+- - - - - | 91.5 Hardman {♁} | - f916 - - - -
+- - - - - | 96.1 Thornton {♁} | - f908 - - - -
+203 1223 *320p 213p 600 | arr 101.4 Grafton {▲ + ♁ ▲} lv | 520 857 258p 525p 1110p 122
+---
+. 200 †445p 400p . | arr Fairmont {+ ▲ ▲} lv | . . *100p *410p *1010p *1115p
+. *1115p †155p *100p . | lv Fairmont {▲ ▲} arr | . . 400p 620p PM 200
+---
+208 1228 *327p 218p 615 | lv 101.4 Grafton arr | 512 840 253p 517p 1105p 112
+- - - - - | 109.4 Simpson | - f808 - - - -
+- - - - - | 111.5 Flemington | - 801 - - - -
+- - - - - | 113.4 Rosemont | - f754 - - - -
+- - - - - | 119.0 Bridgeport {♁} | - 745 - - - -
+247 #105 410p 253p 703 | 124.1 Clarksburg {+ ▲ ▲} | 431 730 217p 441p 1027p 1228
+- - - - - | 128.2 Wilsonburg {♁} | - f657 - - - -
+- - - - - | 131.4 Wolf Summit {♁} | - f652 - - - -
+- - - - - | 135.5 Bristol | - f646 - - - -
+- - 433p - 725 | 137.5 Salem {+ ♁} | - 640 - 412p 958p -
+- - - - f733 | 143.1 Long Run {♁} | - f629 - - f948p -
+- - - - - | 148.3 Smithburg {♁} | - f620 - - - -
+- - 456p - 745 | 151.3 West Union | - 614 - 350p 935p -
+- - - - f750 | 154.3 Central | - f608 - - f930p -
+- - - - - | 158.6 Greenwood | - f558 - - - -
+- - - - - | 160.1 Toll Gate | - f554 - - - -
+- - 520p - 808 | 163.5 Pennsboro {+ ♁} | - 549 - 324p 915p -
+- - - - 818 | 168.8 Ellenboro {♁} | - 538 - - 904p -
+- - - - f828 | 173.6 Cornwallis {♁} | - 527 - - f853p -
+- - - - f834 | 176.2 Cairo | - 522 - - f849p -
+- - - - f839 | 178.3 Silver Run {♁} | - f517 - - f845p -
+- - - - f849 | 183.2 Petroleum {♁} | - 508 - - f836p -
+- - - - - | 186.2 Eaton | - f503 - - - -
+- - t613p - f900 | 190.6 Walker {♁} | - 457 - - f826p -
+- - - - f908 | 195.6 Kanawha | - f450 - - f816p -
+- - - - - | 198.5 Davisville | - f446 - - - -
+453 312 *637p 442p 925 | ar 204.8 Parkersburg (6th St.) {+ ♁} lv | *227 *420 *1230p *215p *800p *1024p
+---
+*457 *315 *650p *445p AM | lv 204.8 Parkersburg (E. T.) arr | 222 AM 1228p 208p PM 1021p
+910 715 1135p 830p . | arr 398.0 Cincinnati {+ rail-auto} lv | *1010p . *845 *905 . *620p
+= (Eastern time.)
+AM AM PM PM . | ^ | PM . AM AM . PM
+---
+*930 *735 . . . | lv 398.0 Cincinnati (E.T.) arr | 920p . . . . 600p
+1125 1005 . . . | ar 526.9 Louisville (C.T.) {+ rail-auto} lv | *515p . . . . *140p
+---
+*925 *730 *1210 . . | lv 398.0 Cincinnati (E.T.) arr | 940p . . 750p . 600p
+330p 100p 740 . . | arr 736.1 St. Louis {+ rail-auto} lv | *130p . . *1120p . *955
+= (Central time.)
+PM PM AM . . | ^ | PM . . PM . AM
+
+[table 37] Buckhannon and Pickens
+at: 0.34 0.76 0.69 0.96
+date: 1947-09-28
+clock: Eastern
+text: For number of table upon which each station is located, see General Index of Stations in back part of Guide. (printed sideways left of the table)
+text: Rail-Auto Service available at this point. (printed sideways right of the table)
+cols: 53 | 54
+PM | ^ LVE.] (E.T.) [ARR. | AM
+†140p | 0 Buckhannon {+ ♁} | 945
+f144p | 1.6 South Buckhannon | f934
+f147p | 2.6 Tennerton | f931
+f154p | 5.2 Hampton | f926
+f201p | 7.9 Sago | 917
+216p | 12.7 Ten Mile {♁} | 904
+f222p | 14.6 Imperial | f856
+f233p | 18.0 Alton | f848
+f237p | 19.6 Taylor and Gould | f845
+245p | 21.5 Alexander {♁} | 840
+300p | 24.6 Selbyville | f830
+f303p | 25.2 Newlon {♁} | f827
+f310p | 27.6 Craddock | f816
+f316p | 29.6 Arvondale | f811
+f319p | 30.4 Suncrest | f809
+f322p | 31.2 Silica | f807
+335p | 34.5 Pickens {♁} | †800
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 38] Grafton, Gassaway and Charleston
+at: 0.70 0.15 0.96 0.71
+date: 1947-09-28
+clock: Eastern
+cols: 35 | 36
+AM | ^ LEAVE] [ARRIVE | PM
+†925 | 0 Grafton (E.T.) {+ ♁} | 235p
+946 | 10.8 Pleasant Creek | 200p
+f949 | 12.8 Berryburg Junction | f155p
+f951 | 14.4 Meriden | f153p
+1005 | 15.9 Philippi {♁} | 148p
+f1011 | 19.8 Lillian | f133p
+f1015 | 21.2 Tygart Junction {♁} | f130p
+f1017 | 22.1 Carrollton | f126p
+f1025 | 25.4 Century Junction | f122p
+f1027 | 26.4 Boulder | f117p
+f1034 | 29.4 Murphy | f109p
+f1039 | 31.7 Peck's Run | f102p
+f1045 | 34.0 Fishing Camp | f1257p
+f1047 | 34.9 Post Mill | f1255p
+1053 | 37.8 Buckhannon {+ ♁} | 1250p
+f1117 | 43.0 Hampton | f1230p
+1127 | 47.0 Adrian {♁} | 1223p
+f1132 | 49.5 Abbott | f1218p
+1139 | 53.9 Frenchton {♁} | 1210p
+f1155 | 59.2 Crawford | f1155
+1201p | 60.4 Walkersville {♁} | 1148
+f1213p | 67.1 Chapman | f1136
+1220p | 70.7 Orlando | 1130
+f1222p | 71.7 Orlando Junction {♁} | f1126
+1238p | 74.7 Burnsville Junction | 1120
+---
+†110p | lv 0 Burnsville Junc. arr | 1105
+445p | arr 71.7 Richwood {+ ♁} lv | †740
+---
+f1254p | 77.6 Hyers | f1109
+100p | 79.5 Gilmer {♁} | 1105
+f103p | 81.1 Bower | f1100
+109p | 83.0 Copen {♁} | 1056
+f113p | 85.5 Arnette | f1052
+124p | 89.0 Exchange {♁} | 1042
+f127p | 90.8 Chapelle | f1038
+f130p | 92.5 Pembroke | f1034
+145p | 97.0 Gassaway {♁} | 1025
+f153p | 101.0 Shady Side | f1008
+203p | 105.5 Frametown {♁} | 958
+f210p | 109.5 Glendon | f949
+214p | 111.7 Strange Creek | 945
+220p | 115.0 Villa Nova | 939
+f226p | 118.0 Groves | f933
+236p | 125.1 Otter {♁} | 919
+256p | 136.8 Dundon {♁} | 858
+303p | 137.9 Clay {♁} | 850
+f309p | 141.4 Hartland | f844
+f315p | 144.3 Elkhurst | f838
+f318p | 145.9 Dorfee | f835
+f324p | 148.8 Shelton | f829
+f336p | 154.0 Marne | f816
+f342p | 156.9 Camp | f811
+347p | 161.2 Porters {♁} | 806
+353p | 164.3 Queen Shoals | 759
+406p | 168.4 Clendennin {♁} | 752
+f410p | 170.0 Reamer | f744
+414p | 171.7 Falling Rock {♁} | 740
+f418p | 174.0 Walgrove | f735
+422p | 175.5 Blue Creek {♁} | 732
+f428p | 178.6 Pinch | f724
+f440p | 184.5 Barlow | f713
+455p | 188.8 Charleston {+ ♁} | †705
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 39] Burnsville and Richwood
+at: 0.70 0.71 0.96 0.96
+date: 1947-09-28
+clock: Eastern
+cols: 65 | 62
+PM | ^ LEAVE] [ARRIVE | AM
+†110p | 0 Burnsville Junc. (E.T.) | 1105
+113p | 0.2 Burnsville {♁} | 1102
+f117p | 2.3 Coger | f1049
+f128p | 7.1 Rollyson | f1039
+141p | 8.7 Heaters {♁} | 1035
+f150p | 12.0 Shaversville | f1026
+f157p | 12.6 Flatwoods {♁} | 1023
+f203p | 15.0 Morrison | f1015
+211p | 18.0 Gillespie | 1007
+f216p | 20.2 Holly | f1002
+228p | 24.9 Centralia {♁} | 950
+f234p | 26.6 Camp Run | f944
+f238p | 28.0 Prestonia | f938
+258p | 33.5 Erbacon {♁} | 922
+f306p | 35.8 Wainville | f912
+f315p | 38.3 Arcola | f904
+f325p | 41.3 Halo | f854
+340p | 44.5 Cowen {♁} | 848
+400p | 53.1 Camden-on-Gauley {♁} | 826
+403p | 54.1 Allingdale {♁} | 821
+f417p | 60.7 Woodbine | f807
+f422p | 62.6 Curtin | f802
+f432p | 66.2 Holcomb | f755
+f437p | 68.5 Fenwick | f750
+f440p | 70.3 Dain | f745
+445p | 71.7 Richwood {+ ♁} | †740
+PM | ^ ARRIVE] [LEAVE | AM
