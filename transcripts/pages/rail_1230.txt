@@ -1,0 +1,137 @@
+format: 2
+page: rail_1230
+printed: 1220
+kind: timetable, ship
+company: Detroit & Cleveland Navigation Co.
+text: The Grand Fleet of the Great Lakes. D&C Lake Lines
+text: 7 Day - 4 Day - 3 Day Cruises on the Great Lakes by D & C
+text: Daily Service to Buffalo and Cleveland Either Direction
+text: All Ships Operate on Eastern Standard Time
+
+[signs]
+Saturday = Saturday (example day)
+Sunday = Sunday (example day)
+Monday = Monday (example day)
+Tuesday = Tuesday (example day)
+Wednesday = Wednesday (example day)
+Thursday = Thursday (example day)
+Friday = Friday (example day)
+
+[table -] Detroit and Cleveland Division. Daily Service During Summer Months (from Detroit)
+at: 0.11 0.385 0.53 0.415
+clock: Eastern Standard
+reads: down
+cols: | -
+kind #1 = ship
+name #1 = S.S. Eastern States
+note #1 = Daily. First sailing from Detroit June 25.
+| Lve. Detroit (Third Street Dock) | 100p
+| Arr. Cleveland (East Ninth Street Pier) | 830p
+
+[table -] Detroit and Cleveland Division. Daily Service During Summer Months (from Cleveland)
+at: 0.53 0.385 0.95 0.415
+clock: Eastern Standard
+reads: down
+cols: | -
+kind #1 = ship
+name #1 = S.S. Eastern States
+note #1 = Daily. First sailing from Cleveland June 25.
+| Lve. Cleveland (East Ninth Street Pier) | 1200p{Night}
+| Arr. Detroit (Third Street Dock) | 800
+
+[table -] Detroit and Buffalo Division. Daily Service During Summer Months (from Detroit)
+at: 0.11 0.455 0.53 0.485
+clock: Eastern Standard
+reads: down
+cols: | -
+kind #1 = ship
+name #1 = S.S. City of Detroit III and S.S. Greater Detroit
+note #1 = Daily. First sailing from Detroit May 27.
+| Lve. Detroit (Third Street Dock) | 530p
+| Arr. Buffalo (Main Street Dock) | 900
+
+[table -] Detroit and Buffalo Division. Daily Service During Summer Months (from Buffalo)
+at: 0.53 0.455 0.95 0.485
+clock: Eastern Standard
+reads: down
+cols: | -
+kind #1 = ship
+name #1 = S.S. City of Detroit III and S.S. Greater Detroit
+note #1 = Daily. First sailing from Buffalo May 28.
+| Lve. Buffalo (Main Street Dock) | 530p
+| Arr. Detroit (Third Street Dock) | 900
+
+[table -] 7-Day Cruises. Buffalo, Detroit, Mackinac Island, Chicago, Midland, Ont. (from Buffalo)
+at: 0.11 0.54 0.53 0.61
+clock: Eastern Standard
+reads: down
+cols: | Ex -
+kind Ex = example day
+kind #2 = ship
+name #2 = S.S. City of Cleveland III
+note #2 = First sailing from Buffalo June 26.
+| Lve. Buffalo | Saturday 930p
+| Arr. Detroit | Sunday 230p
+| Lve. Detroit | Sunday 730p
+| Arr. Mackinac Island | Monday 400p
+| Lve. Mackinac Island | Monday 500p
+| Arr. Chicago | Tuesday 200p
+
+[table -] 7-Day Cruises. Buffalo, Detroit, Mackinac Island, Chicago, Midland, Ont. (from Chicago)
+at: 0.53 0.54 0.95 0.61
+clock: Eastern Standard
+reads: down
+cols: | Ex -
+kind Ex = example day
+kind #2 = ship
+name #2 = S.S. City of Cleveland III
+note #2 = First sailing from Chicago June 29.
+| Lve. Chicago | Tuesday 730p
+| Arr. Mackinac Island | Wednesday 400p
+| Lve. Mackinac Island | Wednesday 1000p
+| Arr. Midland, Ont | Thursday 200p
+| Lve. Midland, Ont | Thursday 430p
+| Arr. Detroit | Friday 230p
+| Lve. Detroit | Friday 930p
+| Arr. Buffalo | Saturday 230p
+
+[table -] Mid-Week Cruises. Mackinac Island, Harbor Springs, Georgian Bay, Midland, Ont.
+at: 0.23 0.675 0.82 0.74
+clock: Eastern Standard
+reads: down
+cols: | Ex -
+kind Ex = example day
+kind #2 = ship
+name #2 = S.S. Western States
+note #2 = First sailing June 28.
+| Lve. Detroit (Foot of Third Street) | Monday 230p
+| Arr. Mackinac Island | Tuesday 1200{Noon}
+| Lve. Mackinac Island | Wednesday 130
+| Arr. Harbor Springs | Wednesday 700
+| Lve. Harbor Springs | Wednesday 1200{Noon}
+| Arr. Midland, Ont | Thursday 800
+| Lve. Midland, Ont | Thursday 1200{Noon}
+| Arr. Detroit (Foot of Third Street) | Friday 1030
+
+[table -] Week-End Cruises. Harbor Springs, Mackinac Island
+at: 0.23 0.80 0.82 0.855
+clock: Eastern Standard
+reads: down
+cols: | Ex -
+kind Ex = example day
+kind #2 = ship
+name #2 = S.S. Western States
+note #2 = First sailing June 25.
+| Lve. Detroit (Foot of Third Street) | Friday 700p
+| Arr. Harbor Springs | Saturday 730p
+| Lve. Harbor Springs | Sunday 130
+| Arr. Mackinac Island | Sunday 700
+| Lve. Mackinac Island | Sunday 1200{Noon}
+| Arr. Detroit (Foot of Third Street) | Monday 700
+
+[note] 7-Day Cruises: No meal served in Detroit or Chicago.
+[note] Railroad Tickets Accepted Optionally. Round-Trip Tickets will be honored for transportation in accordance with tariffs permitting this arrangement between Detroit, Mich., and Buffalo, N.Y., or Detroit, Mich., and Cleveland, O.
+[note] Landings subject to weather conditions. All time-tables subject to change without notice.
+[note] Docks: Buffalo - Foot of Main St.; Cleveland - Foot of East Ninth St.; Detroit - Foot of Third St.; Chicago - East End Navy Pier.
+[note] General Offices: Foot of Wayne Street, Detroit 26, Michigan. Agents: Foot of Main St., Buffalo 3, N.Y.; E. 9th St. Pier, Cleveland 14, O.; 33 West Washington Street, Chicago 2, Ill.; 7 South Dearborn Street, Room 700, Chicago 3, Ill.; 10 Rockefeller Plaza, New York 20, N.Y.
+[skipped] picture of a steamer; emblems; names of agents

@@ -1,0 +1,77 @@
+format: 2
+page: rail_1221
+printed: 1211
+kind: timetable
+company: Des Moines & Central Iowa Railroad
+text: Electric
+text: "The Des Moines and Central Iowa Lines"
+
+[signs]
+* = Daily
++ = Coupon stations
+† = Daily, except Sunday
+
+[skipped] map of the Des Moines and Central Iowa Lines; lists of officers
+[note] Operating, Traffic and Claim Matters should be addressed to H. A. BENJAMIN, Gen. Mgr. for Trustee, Des Moines, Iowa.
+
+[table BV] Beaver Valley Division, between Perry and Des Moines
+at: 0.11 0.46 0.53 0.64
+date: March, 1948
+clock: Central
+cols: 6 4 2 | 3 5 7
+kind 6,4,2,3,5,7 = electric
+PM AM AM | ^ LEAVE] (Central time.) [ARRIVE | AM PM PM
+*450p *850 *610 | 0 Perry {+} | 840 440p 725p
+459p 859 619 | 5.0 Gardiner | 829 429p 714p
+503p 903 623 | 8.1 Beaver Park | 824 424p 709p
+509p 909 629 | 11.3 Moran | 820 420p 705p
+513p 913 633 | 13.9 Chamberlin | 815 415p 700p
+519p 919 639 | 17.0 Granger {+} | 810 410p 655p
+524p 924 644 | 18.7 Miller | 805 405p 650p
+526p 926 646 | 19.7 Stowes | 803 403p 648p
+529p 929 649 | 22.3 Herrold {+} | 800 400p 645p
+532p 932 652 | 24.2 Camp Dodge | 755 355p 640p
+535p 935 655 | 26.3 Johnston | 751 351p 636p
+539p 939 659 | 28.6 Lovington | 747 347p 632p
+542p 942 702 | 29.8 Acme | 744 344p 629p
+545p 945 705 | 31.0 Beaver Valley Junction | 742 342p 627p
+600p 1000 720 | 34.7 Des Moines {+} | *730 *330p *615p
+PM AM AM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[note] Total miles operated 50.12. Freight handled in carload lots and less.
+[note] CONNECTIONS.—At Perry—With Minneapolis & St. Louis Ry. and Chicago Milwaukee, St. Paul and Pacific R.R. At Granger—With Chicago, Milwaukee, St. Paul and Pacific R.R. At Des Moines—With railroads diverging.
+[note] Additional Freight Stations—Highland Park, Ia. 2.4 miles; Flint Junction, Ia., 3.3 miles; Acme, Ia., 5 miles; Urbandale, Ia., 7 miles; Fort Des Moines, Ia., 5 miles. Distances shown are from Des Moines, Ia.
+
+[table Colfax] Colfax Division. (Operated for freight service only.)
+at: 0.71 0.46 0.96 0.59
+cols: -
+note #1 = Operated for freight service only.
+. | 0 Des Moines
+. | 3.4 Flint
+. | 5.1 Harris
+. | 7.4 Highland Transfer
+
+[note] Indiana Northern Railway Co. "The South Bend Gateway". General Offices—533 South Chapin Street, South Bend, Ind. Freight road at South Bend, Ind. Intermediate switching road between Pennsylvania R.R. and Grand Trunk Ry. System; also N. Y. C. R.R. and N. J. I. & I. R.R. Reaches M. C. R.R. and Chicago So. Shore & So. Bend R.R. through the N. Y. C. R.R. March, 1948.
+[note] Kansas City Public Service Co. Freight Traffic Department, General Offices—Kansas City 13, Mo (P. O. Box No. 3738.) This road performs carload switching service at Kansas City, Mo., between industries, team tracks and freight houses on its own rails and all lines diverging. This road also performs carload switching service at Dodson, Mo. Direct Physical Connections: Kansas City, Mo.—G. M. & O. R.R., Kansas City Southern Ry. Dodson, Mo.—Missouri Pacific R.R., St. Louis-San Francisco Ry. Mileage, 10 miles. March, 1948.
+[note] Fort Smith, Subiaco & Rock Island Railroad. Paris¹ to Scranton (13.6 miles). Irregular freight service. Connections.—¹ With Missouri Pacific R.R. March, 1948.
+[note] Springfield Terminal Railway Co. (Illinois). J. B. Duggan, Traffic Manager, 231 South La Salle Street, Chicago 4, Ill. Connecting with all lines at Springfield, Ill. March, 1948.
+
+[note] Waco, Beaumont, Trinity & Sabine Ry. Co. Train leaves Trinity¹ †10 01 a.m., arrives Livingston² 12 26 p.m. Returning leaves Livingston †1 01 p.m., arrives Trinity 3 23 p.m. Service between Trinity and Humble Rack "Kittrell" irregular. † Daily, except Sunday. Central time. March, 1948. Connections.—¹ With I. G. N. R.R. ² With S. P. Lines (T. & N. O.).
+
+[table said] Trinity-Livingston
+from: note
+company: Waco, Beaumont, Trinity & Sabine Ry. Co.
+date: March, 1948
+clock: Central
+cols: -
+†1001 | lv Trinity¹
+1226p | ar Livingston²
+
+[table said] Livingston-Trinity
+from: note
+company: Waco, Beaumont, Trinity & Sabine Ry. Co.
+date: March, 1948
+clock: Central
+cols: -
+†101p | lv Livingston
+323p | ar Trinity
