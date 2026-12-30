@@ -334,8 +334,15 @@ def table(P,t,i,far):
                 if best:=max(at,key=lambda z:z[0]) if max(z[0] for z in at)>0 else None: return best[1]
                 return next((n for (n,l) in names_ if not l),None)
             return at[0][1]
+        def heir(p):
+            """does a train with another number than the head of the column have its name as well? If it takes over in the town where the one above it came in, within the hour. No. 643 leaves Toledo at 7:05 below the Cleveland Limited, No. 57, which is in Cleveland at 7:40; and 421 to Columbus is not the Southwestern Limited"""
+            if p['by'] or not number or not p['number'] or not p['calls'] or set(re.split(r'[-/@]',p['number']))&set(re.split(r'[-/@]',number)): return True
+            if any(l and l[0]<=p['calls'][0]['line']<=l[1] for _,l in names_): return True
+            m=lambda q:int(q['time'][:2])*60+int(q['time'][3:]); i=next(k for k,o in enumerate(done) if o is p); meet=lambda a,b:a['calls'] and b['calls'] and plain_town(a['calls'][-1]['stop'])==plain_town(b['calls'][0]['stop']) and (m(b['calls'][0])-m(a['calls'][-1]))%1440<=60
+            return any(not o['by'] and o['number']!=p['number'] and (meet(o,p) if k<i else meet(p,o)) for k,o in enumerate(done) if k!=i)
         for p in done:
-            name=named(p)
+            name=named(p); over_it=None
+            if name and not heir(p): name,over_it=None,name
             for s in p['segs']:
                 off=0; prev=None; 
                 for q in s:
@@ -343,6 +350,7 @@ def table(P,t,i,far):
                     if off: q['day_offset']=off
             x=dict(number=None if guest(p) else p['number'],days=p['days'] or d or (first or {}).get('days'),days_printed=p['dp'] or col.get('days'),direction='up' if up else 'down',confidence='high' if sum(bool(q.get('uncertain')) for q in p['calls'])<=.1*len(p['calls']) else 'medium',segments=p['segs'],column=c,at=dict(table=i,column=c,lines=[p['calls'][0]['line'],p['calls'][-1]['line']]))
             if name and not guest(p): x.update({k:v for k,v in zip(('train_name','about'),train(name)) if v})
+            if over_it: x['name_of_column']=over_it
             if p['by']: x['mode']=p['by']
             if p['by']=='bus' and p.get('said'): x['said']=p['said']
             if p['firm'] and (w:=firm_of(p['firm'],base['operator'] or '')): x['operator']=w

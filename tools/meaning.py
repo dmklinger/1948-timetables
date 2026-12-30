@@ -38,7 +38,8 @@ def dated(m):
     return '' if any(date(y,mon,min(int(m[3]),[31,28,31,30,31,30,31,31,30,31,30,31][mon-1])).weekday()==day for y in(1947,1948)) else m[0]      # 'Friday, November 28' is one day of the year, not every Friday
 STOPS=r'(?:stops?|flag|will not stop|do(?:es)? not stop|denotes train stops)'
 KNOWN=None
-SHORTS={r'\bLtd\b\.?':'Limited',r'\bSan Fran\b\.?':'San Francisco',r'\bLos Ang\b\.?':'Los Angeles',r'\bExp\b\.?(?=$|[.,-]|\s)':'Express',r'\bSpl\b\.?':'Special'}
+SHORTS={r'\bLtd\b\.?':'Limited',r'\bSan Fran\b\.?':'San Francisco',r'\bLos Ang\b\.?':'Los Angeles',r'\bExp\b\.?(?=$|[.,-]|\s)':'Express',r'\bSpl\b\.?':'Special',r'\bAdv\.':'Advance',r'\bComm?\. (?=Vanderbilt)':'Commodore ',r'\bNew Orl\b\.?':'New Orleans',r'\bPan\. ':'Panama ',r'\bColo\. ':'Colorado ',r'\bFla\. ':'Florida ',r'^Nos?\. [\d-]+, ':'',r'\bK\. ?C\.(?=-| )':'Kansas City',r'(?<=Eagle) Streamliner(?=\.?$|\. )':'. Streamliner'}
+SAYS=re.compile(r"(?i)^(?:the )?(?:diesel|all[- ]coach|all[- ]pullman|all seats|reclining|stream-?lined|motor-?powered|last trip|coach streamliner|buffet|dining car|sleeping car|see note|steam to|streamliner beyond|daily)\b")      # 'Diesel-Powered between Valdosta and Cincinnati. Florida Sunbeam.': words about the train may stand before its name
 NOTRAIN=re.compile(r"(?i)^(st'?mliner|stream ?liner?(?:d)?( train)?( (?:from|to) .*)?|(pas\w*|mail|express|exp|baggage|and|mixed|motor|local|coach\w*|sleep\w*|daily|train|car|cars|only|limited|accommodation|freight|fht|[,.& ])+|[^a-z]*)$")
 def train(text):
     """The name printed over a column or beside it -> (name, what else stands there): 'The Tennessean. Streamlined Train. Diesel-Powered' -> ('Tennessean', 'Streamlined Train. Diesel-Powered'). One spelling for each train: no article, no capitals throughout, no full stop.
@@ -46,15 +47,18 @@ def train(text):
     global KNOWN
     if KNOWN is None:
         import json; from pathlib import Path; f=Path(__file__).resolve().parents[1]/'work/names.json'; KNOWN={letters(n):n for n in json.load(open(f,encoding='utf8'))['lexicon']} if f.exists() else {}; KNOWN.update(sanfranciscooverland='San Francisco Overland',fortysecondstexpress='Forty-Second Street Express',greenmountain=KNOWN.get('greenmountainflyer','Green Mountain Flyer'))
-    s=re.sub(r'\(printed[^)]*\)','',text or ''); s=re.sub(r'[^\w\s.,;:\'’&()/-]','',s); s=re.sub(r'\s+',' ',s).strip(' .,-'); whole=s; more=[]
+    s=re.sub(r'\(printed(?:[^()]|\([^()]*\))*\)','',text or ''); s=re.sub(r'\s*—\s*(?=(?:Coach|Stream|Diesel|All[- ]|Pullman|Motor))','. ',s); s=re.sub(r'\s*—\s*','-',s); s=re.sub(r'[^\w\s.,;:\'’&()/-]','',s); s=re.sub(r'\s+',' ',s).strip(' .,-'); whole=s; more=[]
     for a,b in SHORTS.items(): s=re.sub(a,b,s)
     s=re.sub(r'\b(St|Ste|Mt|Ft)\.',r'\1~',s); s=re.sub(r'\b([A-Z])\. ?(?=[A-Z]\b)',r'\1~',s); s=re.sub(r'(?<=~[A-Z])\.','~',s); s=re.sub(r'\bE\. (?=Lee)','E~ ',s)
-    if (m:=re.match(r'(?i)(stream ?liner?s?)\b[.,]?\s+(?!from|train)(?=\S)',s)): more.append(m[1]); s=s[m.end():]
+    if (m:=re.match(r'(?i)(?:the )?(stream ?liner?s?)\b[.,]?\s+(?!from|train)(?=\S)',s)): more.append(m[1]); s=s[m.end():]
     if (m:=re.search(r'\s*\(([^)]*)\)?',s)) : more.append(m[1]); s=s[:m.start()]+s[m.end():]
-    a,*b=re.split(r'\.(?:\s+|$)|,\s+(?=Extra|Daily|Non|All)|\s+(?=See Note\b)',s); more+=[x.strip() for x in b if x and x.strip()]
+    a,*b=re.split(r'\.(?:\s+|$)|,\s+(?=Extra|Daily|Non|All|Streamliner)|,?\s+(?=(?:Motor|Diesel)-Powered)|\s+(?=See Note\b)',s)
+    if SAYS.match(a): i=next((i for i,x in enumerate(b) if x and x.strip() and not SAYS.match(x)),None); a,b=(b[i],[a,*b[:i],*b[i+1:]]) if i is not None else ('',[a,*b])
+    more+=[x.strip() for x in b if x and x.strip()]
     if (m:=re.search(r'\s+(?:No\.?\s*)?\d{1,3}$|\s+Nos?$',a)) and not re.search(r'\b400$',a): more.append(m[0].strip()); a=a[:m.start()]
     a=a.replace('~','.').strip(' ,-;'); a=re.sub(r'(?i)^the\s+(?=[a-z]{3})','',a)
-    if NOTRAIN.match(a) or len(letters(a))<3: return None,whole
+    if (m:=re.match(r'(.+?)(?:,| from| to) ',a)) and letters(m[1]) in KNOWN: more.append(a[m.end():]); a=m[1]      # 'The Ambassador to Washington, D.C., and Baltimore'
+    if re.search(r'\w to [A-Z]',a) or NOTRAIN.match(a) or len(letters(a))<3: return None,whole
     if a.isupper() and not re.match(r'(?:[A-Z]\.){2}',a): a=' '.join(w[:1]+w[1:].lower() for w in a.split()); a=re.sub(r'(?<=.)\b(Of|The|De|And)\b',lambda m:m[0].lower(),a)
     if re.fullmatch(r'(?:[A-Z]\.? ?){2,}',a): a=' '.join(c+'.' for c in re.findall('[A-Z]',a))
     return KNOWN.get(letters(a),a),'. '.join(more).replace('~','.')
