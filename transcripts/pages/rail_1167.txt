@@ -1,0 +1,129 @@
+format: 2
+page: rail_1167
+printed: 1157
+kind: timetable
+company: Canadian Pacific Railway
+text: World's Greatest Travel System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = Wednesday and Saturday
+f = stops on signal
+h = stops to leave passengers
+k = Saturday only
+p = Monday, Wednesday and Friday
+t = Tuesday and Friday
+x = Tuesday, Thursday and Saturday
+y = Tuesday and Thursday
+z = flag stop to leave revenue passengers from Fort William and east and to take revenue passengers for Kenora and west
+■ = Stops to take passengers for advertised stops Ottawa and west
+⊙ = Runs via East Selkirk
+● = Stops to take or leave revenue passengers for or from points between Sudbury and Sault Ste. Marie and beyond, and for revenue passengers to and from Pembroke and east
+♮ = Stops on signal for revenue passengers to and from Sudbury, Port Arthur and beyond
+▲ = For freight traffic only
+□ = Daily, except Sunday and Monday
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+M = Mixed train (printed above the train number)
+
+[note] For Equipment of Trains, see pages 1155-1156.
+[note] Printed sideways in the margin: For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[note] Continued on following page.
+
+[table 1] Trans-Continental Route. Montreal, Ottawa, Toronto, Winnipeg, Banff, Vancouver
+at: 0.09 0.14 0.90 0.855
+date: 1948-02-29
+clock: Eastern to Fort William; Central west of Fort William
+cols: 103 201 857 203 205 101 205@2 1 7 3 | 8 4 2 858 102 206 202 204
+kind 201,203,205,205@2,206,202,204 = mixed
+name 7,3,8,4 = The Dominion
+. . . . . . . . PM . | ^ LVE.] (Eastern time.) [ARR. | AM . . . . . . .
+. . . . . . . *1015p *800p . | 0 Montreal {+ ‖ ♁} (Windsor Station) | 920 . 645 . . . . .
+. . . . . . . 1021p 807p . | 2.0 Westmount {♁} | 912 . 637 . . . . .
+. . . . . . . 1027p ■815p . | 4.7 Montreal West {+ ♁} | 905 . h630 . . . . .
+. . . . . . . 1245 1010p . | 111.4 ar Ottawa {+ ♁} lv | 705 . 415 . . . . .
+. . . . . . . 110 1025p . | 111.4 lv Ottawa {‖} ar | 650 . 345 . . . . .
+. . . . . . . 230 1128p . | 143.0 Carleton Place {♁} | 555 . 230 . . . . .
+. . . . . . . 350 1228 . | 184.7 Renfrew {+ ♁} | 446 . 120 . . . . .
+. . . . . . . 440 110 . | 219.4 ar Pembroke {+ ♁} lv | 406 . 1230 . . . . .
+. . . . . . . 550 155 . | 241.2 Chalk River {‖ ♁} | 335 . 1150p . . . . .
+. . . . . . . 611 - . | 256.2 Moor Lake {♁} | - . 1114p . . . . .
+. . . . . . . 626 - . | 265.4 Mackey {♁} | - . f1058p . . . . .
+. . . . . . . f632 - . | 269.2 Stonecliff | - . f1051p . . . . .
+. . . . . . . 712 - . | 292.1 Deux Rivieres {♁} | - . f1011p . . . . .
+. . . . . . . 742 338 . | 313.4 Mattawa {♁} | 128 . 935p . . . . .
+. . . . . . . 825 - . | 332.3 Rutherglen {♁} | - . 857p . . . . .
+. . . . . . . 836 - . | 339.5 Bonfield {♁} | - . 844p . . . . .
+. . PM . . . . 910 455 . | 358.9 ar North Bay {+ ♁} lv | 1225 . 810p AM . . . .
+. . †640p . . . . 930 505 . | 358.9 lv North Bay {‖} ar | 1215 . 750p 1045 . . . .
+. . 713p . . . . 1006 ●536 . | 382.3 Sturgeon Falls {♁} | ●1139p . 713p 1006 . . . .
+. . 734p . . . . 1028 - . | 392.8 Verner {♁} | - . 652p 946 . . . .
+. . 811p . . . . 1102 - . | 414.0 Markstay {♁} | - . 615p 913 . . . .
+. . 843p . . . . f1133 - . | 431.3 Romford {♁} | - . 545p 844 . . . .
+. . 900p . . . . 1150 650 . | 437.9 ar Sudbury {+ ‖ ♁} lv | 1025p . *530p †830 . . . .
+---
+. . PM . . . . [27] . . | ^ | . . [28] AM . . . .
+---
+. . . . . . . . . PM | ^ LEAVE] [ARRIVE | . AM . . . . . .
+. . . . . . . *1125p . *1055p | 0 Toronto {+ ‖} | . 700 640 . . . . .
+. . . . . . . 755 . 625 | 259.8 ar Sudbury {‖} lv | . *1140p *1015p . . . . .
+---
+. . . . . . . [1] [7] [3] | ^ LEAVE] [ARRIVE | [8] [4] [2] . . . . .
+. . . . . . . *1210p *740 *715 | 437.9 Sudbury {+ ♁} | 955p 1055p 510p . . . . .
+. . . . . . . 1236p - - | 450.2 Chelmsford {♁} | - - 440p . . . . .
+. . . . . . . 1245p - - | 455.1 Larchwood | - - 430p . . . . .
+. . . . . . . 140p 850 825 | 471.9 Cartier {‖ ♁} | 905p 1005p 405p . . . . .
+. . . . . . . 337p - - | 526.3 Biscotasing {♁} | - - 208p . . . . .
+. . . . . . . f437p - - | 558.1 Woman River {♁} | - - f111p . . . . .
+. . . . . . . 548p - - | 592.8 Nemegos {♁} | - - 1213p . . . . .
+. . . . . . . 640p 1225p 1159 | 608.3 Chapleau {‖ ♁} | 525p 625p 1145 . . . . .
+. . . . . . . 835p - f135p | 666.2 Missanabie {♁} | - f437p *938 . . . . .
+== (A. C. & H. B.)
+. . . . . . . p900 . . | 0 lv S. Ste. Marie ar | . . x815p . . . . .
+. . . . . . . p520p . . | 195.0 ar Franz lv | . . x1148 . . . . .
+---
+. . . . . . . *922p 234p 214p | 689.7 lv Franz ar | 258p 355p *853 . . . . .
+. . . . . . . 1100p 420p 355p | 738.2 ar White River lv | 140p 240p 740 . . . . .
+. . . . . . . 1115p 430p 405p | 738.2 lv White River {‖ ♁} ar | 130p 230p 725 . . . . .
+. . . . . . . f1227 - - | 777.9 Hemlo | - - f607 . . . . .
+. . . . . . . 1255 ♮549p - | 793.4 Heron Bay {♁} | ♮1210p - 540 . . . . .
+. . . . . . . 110 603p 538p | 801.2 Marathon | 1152 1255p 526 . . . . .
+. . . . . . . 136 - - | 812.6 Coldwell {♁} | - - 501 . . . . .
+. . . . . . . 230 - - | 837.8 Jack Fish {♁} | - - 410 . . . . .
+. . . . . . . 303 735p 710p | 848.4 Terrace Bay (Black) | 1025 1125 350 . . . . .
+. . . . . . . 345 810p 745p | 856.5 Schreiber {‖ ♁} | 1010 1110 330 . . . . .
+. . . . . . . f411 - - | 870.8 Rossport {♁} | - - 240 . . . . .
+. . . . . . . 530 945p 920p | 919.8 Nipigon {♁} | 820 920 121 . . . . .
+. . . . . . . f545 f1001p f936p | 924.8 Red Rock | f811 f911 f112 . . . . .
+. . . . . . . f607 - - | 937.0 Hurkett {♁} | - - f1251 . . . . .
+. . . . . . . f634 - - | 952.8 Pearl {♁} | - - f1226 . . . . .
+. . . . . . . 755 1140p 1110p | 985.0 Port Arthur {+ ♁} | 645 745 1120p . . . . .
+. . . . . . . 830 1205 1130p | 989.4 ar Ft. William lv | 630 730 1100p . . . . .
+= (Eastern time.)
+= (Central time.)
+. AM . . . . . . . . | ^ | . . . . . . PM .
+. p835 . . . . . 750 1125p 1050p | 989.4 lv Ft. William {‖ ♁} ar | 510 610 940p . . . 230p .
+. 950 . . . . . 830 - - | 1012.8 Kaministiquia {♁} | - - f856p . . . 105p .
+. 1240p . . . . . f949 - - | 1060.7 Savanne {♁} | - - f744p . . . 1030 .
+. 135p . . . . . 1010 z139 - | 1073.0 Upsala {♁} | - - 727p . . . 1005 .
+. 420p . AM . . . 1145 300 225 | 1136.6 ar Ignace {‖ ♁} lv | 150 250 605p . . . x700 PM
+. PM . x550 . . . 1200{Noon} 315 245 | 1136.6 lv Ignace ar | 135 235 550p . . . AM 300p
+. . . 1101 . . . 130p 437 407 | 1199.9 Dryden {♁} | 1210 110 409p . . . . 1230p
+. . . 1215p . . . 202p - - | 1216.6 Eagle River {♁} | - - 331p . . . . 940
+. . . 1245p . . . 225p - - | 1226.6 Vermilion Bay {♁} | - - 310p . . . . 820
+. . . 145p . . AM 315p - - | 1258.2 Hawk Lake | - - 223p . . PM . 705
+. . . 245p . . y800 410p 700 630 | 1282.8 Kenora {+ ‖ ♁} | 1005p 1100p 145p . . 300p . p600
+. . . PM . . 815 420p 710 640 | 1285.9 Keewatin {+ ♁} | 940p 1035p 120p . . 240p . AM
+. . . . . . 915 506p - - | 1314.1 Ingolf {♁} | - - 1228p . . 120p . .
+. . . . . . 1030 536p - - | 1334.9 Rennie {♁} | - - 1200{Noon} . . 1220p . .
+PM . . . PM AM 1140 605p 842 812 | 1354.9 Whitemouth {♁} | 758p 853p 1132 . PM 1015 . .
+§715p . . . t1230p □900 1210p 633p - - | 1370.6 Molson {♁} | - - 1105 . 630p 910 . .
+. . . . . . PM f646p - - | 1377.7 Lydiatt {♁} | - - 1051 . . 825 . .
+⊙ . . . ⊙ ⊙ . 704p - - | 1389.3 Hazelridge {♁} | - - 1032 . ⊙ 755 . .
+. . . . . . . 715p - - | 1395.2 Oakbank {♁} | - - 1023 . . 735 . .
+. . . . . . . . . . | 1398.8 Transcona {▲} | . . . . . . . .
+830p . . . 340p 1015 . 745p 1000 930 | 1408.5 Winnipeg {+ ‖ ♁} | *645p *740p *1000 . †515p a700 . .
+PM . . . PM AM . . AM AM | ^ ARR.] (Cent. time.) [LVE. | PM PM . . PM AM . .

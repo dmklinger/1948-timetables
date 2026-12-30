@@ -1,0 +1,259 @@
+format: 2
+page: rail_1164
+printed: 1154
+kind: timetable
+company: Canadian Pacific Railway
+text: World's Greatest Travel System
+text: Transcontinental Service. Montreal - Ottawa - Toronto - Winnipeg - Banff - Vancouver. Chicago - St. Paul - Minneapolis - Banff - Vancouver
+text: Condensed Schedules - Daily service, except as noted.
+
+[signs]
+† = Daily, except Sunday
+§ = Sunday only
+» = ditto (the day of the row above)
+C.T. = Central time
+E.T. = Eastern time
+M.T. = Mountain time
+P.T. = Pacific time
+Su = Sunday (example day)
+Mo = Monday (example day)
+Tu = Tuesday (example day)
+We = Wednesday (example day)
+Th = Thursday (example day)
+Fr = Friday (example day)
+Sa = Saturday (example day)
+
+[note] For Equipment of Transcontinental Trains, see page 1155.
+
+[table W] Westbound
+at: 0.11 0.18 0.52 0.86
+clock: E.T.; C.T., M.T., P.T. as marked at the stations
+cols: 3 Ex 7 Ex 1 Ex SD Ex
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+name 3,7 = The Dominion
+note 1 = Train 1
+name SD = Soo-Dominion
+note SD = Under the Chicago-Milwaukee-St. Paul rows the column prints: Convenient Train Service.
+. . [7] . [1] . . . | (Windsor Station.) {Montreal}
+. . PM . PM . . . | ^
+. . 800p Su 1015p Su . . | lv Montreal, Que. (E.T.)
+. . 1010p » 1245 Mo . . | ar Ottawa, Ont.
+. . 1025p » 110 » . . | lv Ottawa
+. . 145 Mo 535 » . . | ar Chalk River
+. . 455 » 910 » . . | ar North Bay
+. . 505 » 930 » . . | lv North Bay
+. . 650 » 1150 » . . | ar Sudbury
+---
+[3] . . . [27] . . . | ^
+PM . . . PM . . . | ^
+1055p Su . . 1125p Su . . | lv Toronto, Ont. (E.T.)
+245 Mo . . 335 Mo . . | ar Mac Tier
+625 » . . 755 » . . | ar Sudbury
+---
+AM . AM . [1] . . . | ^
+715 Mo 740 Mo 1210p Mo . . | lv Sudbury
+815 » 840 » 130p » . . | ar Cartier
+1145 » 1210p » 625p » . . | ar Chapleau
+355p » 420p » 1100p » . . | ar White River
+735p » 800p » 330 Tu . . | ar Schreiber
+1110p » 1140p » 755 » . . | ar Port Arthur
+1130p » 1205 Tu 830 » . . | ar Fort William (E.T.)
+1050p » 1125p Mo 750 » . . | lv Fort William (C.T.)
+225 Tu 300 Tu 1145 » . . | ar Ignace
+615 » 645 » 355p » . . | ar Kenora
+930 » 1000 » 745p » . . | ar Winnipeg, Man.
+---
+AM . AM . PM . . . | ^
+1030 Tu 1110 Tu 900p Tu . . | lv Winnipeg
+135p » 215p » 1240 We . . | ar Brandon
+150p » 230p » 100 » . . | lv Brandon
+520p » 555p » 510 » . . | ar Broadview, Sask. (C.T.)
+435p » 510p » 425 » . . | lv Broadview (M.T.)
+645p » 720p » 640 » . . | ar Regina
+---
+1155p Tu 1155p Tu †840 We . . | lv Regina
+650 We 650 We †330p » . . | ar Saskatoon
+825 » 825 » PM . . . | ar Prince Albert
+---
+705p Tu 740p Tu 705 We . . | lv Regina
+800p » 835p » 800 » . . | ar Moose Jaw (M.T.)
+---
+PM . PM . ↓ . . . | lv Chicago (C.&N.W.) (C.T.)
+↓ . ↓ . ↓ . . . | lv Milwaukee (C.&N.W.) {ditto}
+↓ . ↓ . ↓ . . . | ar St. Paul (C.&N.W.) {ditto}
+---
+↓ . ↓ . ↓ . [3] . | ^
+↓ . ↓ . ↓ . 935p Su | lv St. Paul (Soo.)
+↓ . ↓ . ↓ . 1025p » | lv Minneapolis (Soo.) {ditto}
+↓ . ↓ . ↓ . 220p Mo | ar Portal, N.D. (Soo.) {ditto} (C T.)
+---
+↓ . ↓ . ↓ . [13] . | ^
+↓ . ↓ . ↓ . 220p Mo | lv North Portal (M.T.)
+↓ . ↓ . ↓ . 730p » | ar Moose Jaw (M.T.)
+---
+PM . PM . AM . [3] . | ^
+835p Tu 910p Tu 845 We 835p Mo | lv Moose Jaw, Sask. (M.T.)
+1115p » 1150p » 1200 » 1115p » | ar Swift Current
+1130p » 1205 We 1220p » 1130p » | lv Swift Current
+320 We 400 » 450p » 320 Tu | ar Medicine Hat, Alta.
+340 » 420 » 510p » 340 » | lv Medicine Hat
+820 » 905 » 1020p » 820 » | ar Calgary
+---
+930 We 930 We 1145p We 930 Tu | lv Calgary
+400p » 400p » 625 Th 400p » | ar Edmonton
+---
+900 We 935 We 1115p We 900 Tu | lv Calgary
+1130 » 1205p » 145 Th 1130 » | ar Banff
+1140 » 1215p » 155 » 1140 » | lv Banff
+1235p » 110p » 250 » 1235p » | ar Lake Louise
+1235p » 110p » 250 » 1235p » | lv Lake Louise
+140p » 210p » 355 » 140p » | ar Field, B.C. (M.T.)
+1255p » 125p » 310 » 1255p » | lv Field (P.T.)
+235p » 300p » 430 » 235p » | ar Golden
+445p » 515p » 625 » 445p » | ar Glacier
+620p » 650p » 750 » 620p » | ar Revelstoke
+640p » 710p » 810 » 640p » | lv Revelstoke
+820p » 850p » 945 » 820p » | ar Sicamous
+835p » 905p » 955 » 835p » | lv Sicamous
+1145p » 1215 Th 100p » 1145p » | ar Kamloops
+1155p » 1225 » 115p » 1155p » | lv Kamloops
+425 Th 455 » 530p » 425 We | ar North Bend
+435 » 505 » 540p » 435 » | lv North Bend
+636 » 707 » 740p » 636 » | ar Agassiz
+845 Th 920 Th 1000p Th 845 We | ar Vancouver, B.C. (P.T.)
+AM . AM . PM . . . | ^
+
+[table W steamer] Canadian Pacific Steamer, Vancouver-Seattle
+at: 0.11 0.865 0.52 0.905
+clock: P.T.
+cols: Dom Ex 1 Ex SD Ex
+kind Dom,1,SD = ship
+kind Ex,Ex@2,Ex@3 = example day
+note Dom = The Dominion
+note SD = Soo-Dominion
+1030 Th . . 1030 We | lv Vancouver, B.C. (P.T.)
+930p » Night . 930p » | ar Seattle, Wash.
+[note] Train 1 column: the word Night stands on the Seattle row, above the 12 00 of the Victoria table below; no time is printed for Seattle in this column.
+
+[table W steamer 2] Canadian Pacific Steamer, Vancouver-Victoria
+at: 0.11 0.905 0.52 0.93
+clock: P.T.
+cols: Dom Ex 1 Ex SD Ex
+kind Dom,1,SD = ship
+kind Ex,Ex@2,Ex@3 = example day
+1030 Th 1200p Th 1030 We | lv Vancouver, B.C. (P.T.)
+330p » 700 Fr 330p » | ar Victoria, B.C.
+
+[table E steamer] Canadian Pacific Steamer, Seattle-Vancouver
+at: 0.52 0.18 0.95 0.21
+clock: P.T.
+cols: Dom Ex 2 Ex SD Ex
+kind Dom,2,SD = ship
+kind Ex,Ex@2,Ex@3 = example day
+750 Su . . 750 Su | lv Seattle, Wash. (P.T.)
+635p » . . 635p » | ar Vancouver, B.C.
+
+[table E steamer 2] Canadian Pacific Steamer, Victoria-Vancouver
+at: 0.52 0.21 0.95 0.235
+clock: P.T.
+cols: Dom Ex 2 Ex SD Ex
+kind Dom,2,SD = ship
+kind Ex,Ex@2,Ex@3 = example day
+135p Su 1200p{Night} Sa 135p Su | lv Victoria (P.T.)
+635p » 700 Su 635p » | ar Vancouver, B.C.
+
+[table E] Eastbound
+at: 0.52 0.235 0.95 0.93
+clock: P.T.; M.T., C.T., E.T. as marked at the stations
+cols: 8 4 Ex 2 Ex 8@2 Ex
+kind Ex,Ex@2,Ex@3 = example day
+name 8,4 = The Dominion
+note 2 = Train 2
+name 8@2 = Soo-Dominion
+note 8@2 = Under the St. Paul-Milwaukee-Chicago rows the column prints: Convenient Train Service.
+PM PM . . . . . | ^
+715p 745p Su 1030 Su 715p Su | lv Vancouver, B.C. (P.T.)
+922p 952p » 1248p » 922p » | lv Agassiz
+1115p 1145p » 255p » 1115p » | ar North Bend
+1125p 1155p » 305p » 1125p » | lv North Bend
+335 410 Mo 735p » 335 Mo | ar Kamloops
+350 425 » 745p » 350 » | lv Kamloops
+635 710 » 1105p » 635 » | ar Sicamous
+645 720 » 1115p » 645 » | lv Sicamous
+820 900 » 100 Mo 820 » | ar Revelstoke
+840 920 » 120 » 840 » | lv Revelstoke
+1015 1055 » 303 » 1015 » | lv Glacier
+1205p 1240p » 500 » 1205p » | lv Golden
+150p 230p » 650 » 150p » | ar Field, B.C. (P.T.)
+305p 345p » 805 » 305p » | lv Field, B.C. (M.T.)
+415p 455p » 910 » 415p » | ar Lake Louise
+415p 455p » 910 » 415p » | lv Lake Louise
+505p 545p » 1005 » 505p » | ar Banff
+515p 555p » 1015 » 515p » | lv Banff
+720p 805p » 1255p » 720p » | ar Calgary
+---
+1230p 1230p Mo 1155p Mo 1230p Mo | lv Edmonton
+650p 650p » 620 Tu 650p » | ar Calgary
+---
+800p 840p Mo 700 Tu 800p Mo | lv Calgary
+1210 1255 Tu 1205p » 1210 Tu | ar Medicine Hat
+1235 115 » 1230p » 1235 » | lv Medicine Hat
+415 455 » 440p » 415 » | ar Swift Current, Sask.
+430 510 » 455p » 430 » | lv Swift Current, Sask.
+640 720 » 805p » 640 » | ar Moose Jaw (M.T.)
+---
+AM AM . . . [14] . | ^
+↓ ↓ . . . 820 Tu | lv Moose Jaw (M.T.)
+↓ ↓ . . . 130p » | ar North Portal (M.T.)
+---
+↓ ↓ . . . [4] . | ^
+↓ ↓ . . . 320p Tu | lv Portal, N.D. (Soo) (C.T.)
+↓ ↓ . . . 630 We | ar Minneapolis (Soo) {ditto} (C.T.)
+↓ ↓ . . . 715 » | ar St. Paul (Soo) {ditto}
+---
+↓ ↓ . . . . . | lv St. Paul (C.&N.W.)
+↓ ↓ . . . . . | ar Milwaukee (C.&N.W.) {ditto}
+↓ ↓ . . . . . | ar Chicago (C.&N.W.) {ditto} (C.T.)
+---
+AM AM . . . . . | ^
+715 755 Tu 845p Tu . . | lv Moose Jaw, Sask. (M.T.)
+810 850 » 940p » . . | ar Regina
+---
+845p 845p Mo . . . . | lv Prince Albert
+1120p 1120p » †1155 Tu . . | lv Saskatoon
+510 510 Tu †615p » . . | ar Regina
+---
+830 910 Tu 1005p Tu . . | lv Regina
+1035 1115 » 1220 We . . | ar Broadview (M.T.)
+1150 1230p » 135 » . . | lv Broadview (C.T.)
+250p 330p » 520 » . . | ar Brandon, Man.
+305p 345p » 540 » . . | lv Brandon
+600p 645p » 900 » . . | ar Winnipeg
+---
+PM PM . . . . . | ^
+645p 740p Tu 1000 We . . | lv Winnipeg
+950p 1045p » 130p » . . | ar Kenora, Ont.
+135 235 We 550p » . . | ar Ignace
+510 610 » 940p » . . | ar Fort William (C.T.)
+630 730 » 1100p » . . | lv Fort William (E.T.)
+645 745 » 1120p » . . | ar Port Arthur
+1000 1100 » 320 Th . . | ar Schreiber
+130p 230p » 725 » . . | ar White River
+510p 610p » 1125 » . . | ar Chapleau
+855p 955p » 355p » . . | ar Cartier
+955p 1055p » 510p » . . | ar Sudbury
+---
+PM PM . [28] . . . | ^
+. 1140p We 1015p Th . . | lv Sudbury
+. 325 Th 235 Fr . . | ar Mac Tier
+. 700 » 640 » . . | ar Toronto, Ont. (E.T.)
+---
+PM AM . [2] . . . | ^
+1025p . We 530p Th . . | lv Sudbury, Ont. (E.T.)
+1215 . Th 750p » . . | ar North Bay
+1225 . » 810p » . . | lv North Bay
+325 . » 1140p » . . | ar Chalk River
+650 . » 345 Fr . . | ar Ottawa
+705 . » 415 » . . | lv Ottawa
+920 . Th 645 Fr . . | ar Montreal, Que (E.T.)
+AM . . . . . . | (Windsor Station.) {Montreal}
