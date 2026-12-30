@@ -1,0 +1,164 @@
+format: 2
+page: bus_0104
+printed: 100
+kind: timetable
+company: West Ridge System, Part of Greyhound Lines
+text: Tables 122-122B
+
+[signs]
+Bold face figures = P.M. times, others A.M. times.
+‖ = Lunch stop.
+# = Rest stop.
+◊ (small ring) = or ExS: Operate daily except Sundays and Holidays.
+§ = or SH: Sundays and Holidays only.
+FS = or ○: Fridays and Saturdays only.
+♦ = Interstate only, positively no Intrastate passengers carried between these points.
+⊙ = Change buses, stop-over permitted.
+C = Via cut-off.
+W = Via Derby.
+¶ = (10) Harmony Short Line.
+b = (13) Buffalo and Erie Coach Corp.
+† (pin with round head) = (14) West Ridge Transportation Co.
+‡ = (16) Ohio Greyhound Lines, Inc.
+♟ (drop-shaped pointer) = (23) Central Greyhound Lines, Inc. of New York.
+p = Passengers will be picked up and discharged at these points when seats are available.
+X = Express.
+f = ? not explained
+↓ = (arrow or line) passes, does not stop
+↑ = (arrow or line) passes, does not stop
+[note] (67)-Edwards Motor Transit Co., Inc. (84)-Sterling Stages, Inc. (21)-Central Greyhound Lines, Inc.
+
+[table 122] Erie-Meadville-Sandy Lake-Mercer-Butler-Pittsburgh
+at: 0.04 0.09 0.97 0.455
+date: 6-15-48
+clock: Standard (ST)
+company: (14)-Via West Ridge Transportation Co. (10)-Via Harmony Short Line
+text: SOUTHBOUND-READ DOWN; NORTHBOUND-READ UP; Run Numbers
+cols: - - - - - - - - - - - - | - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #1 rows McKean to Grove City = Via Titusville and Oil City (run 3091; printed sideways)
+note #24 rows McKean to Grove City = Via Oil City and Titusville (run 3090; printed sideways)
+note #4 = Express (Exp.), printed sideways along run 1275
+note #8 = Express (Exp.), printed sideways along run 1253
+note #12 = Express (Exp.), printed sideways along run 1233
+note #15 = Express (Exp.), printed sideways along run 1242
+note #19 = Express, printed sideways along run 1248
+note #22 = Express, printed sideways along run 1282
+PM PM PM PM AM AM AM AM AM AM AM AM | ^ | AM PM PM PM PM PM PM PM PM AM AM AM
+†1000p 600p 415p 200p 1159 1159 1000 ♟945 800 600 . . | lv Buffalo, N.Y. (13) ar | 1105 105p 105p 305p 505p 705p 705p 905p 1105p ♟1250 †435 †435
+↓ 650p ↓ 250p 1250p 1250p 1050 ↓ 850 650 . . | lv Angola ar | 1015 1215p 1215p 215p 415p 615p 615p 815p 1015p ↑ ↑ ↑
+1055p 712p 512p 312p 112p 112p 1112 1041 912 715 . . | lv Silver Creek ar | 953 1153 1153 153p 353p 553p 553p 753p 953p 1254 345 345
+1105p 730p 530p 330p 130p 130p 1130 1058 930 740 . . | lv Dunkirk ar | 935 1135 1135 135p 335p 535p 535p 735p 935p 1137p 335 335
+1115p 740p 540p 340p 140p 140p 1140 1104 940 750 . . | lv Fredonia ar | 925 1125 1125 125p 325p 525p 525p 725p 925p 1131p 325 325
+1140p 810p 610p 410p 210p 210p 1210p 1129 1010 820 . . | lv Westfield, N.Y. ar | 900 1100 1100 100p 300p 500p 500p 700p 900p 1105p 305 305
+†1220 905p 705p 505p 305p 305p 105p ♟1221p 1105 915 . . | ar Erie, Pa. (13) lv | 800 1000 1000 1159 200p 400p 400p 600p 800p ♟1013p †215 †215
+---
+[3091] [1491] [1283] [1275] [1471] [1267] [1159] [1253] [1251] [1243] [1431] [1233] | Run Numbers | [1432] [1440] [1242] [1448] [1254] [1262] [1248] [1270] [1180] [1282] [1296] [3090]
+---
+1235 930p 730p 530p 430p 330p 130p 1230p 1130 930 620 600 | lv Erie, Pa. Union Bus Term. (14) ar | 750 930 1000 1140 140p 340p 345p 540p 740p 925p 1140p 200
+1245 945p 745p ↓ 445p 345p 145p ↓ 1145 945 635 ↓ | lv Kearsarge lv | 731 911 ↑ 1124 124p 324p ↑ 524p 724p ↑ 1124p 150
+↓ 956p 756p X 456p 356p 156p X 1156 956 646 X | lv McKean lv | 721 901 ↑ 1114 114p 314p ↑ 514p 714p ↑ 1114p ↑
+↓ 1004p 804p ↓ 504p 404p 204p ↓ 1204p 1004 654 ↓ | lv McLane lv | 713 853 ↑ 1106 106p 306p ↑ 506p 706p ↑ 1106p ↑
+- 1014p 814p 605p 514p 414p 214p 105p 1214p 1014 704 635 | lv Edinboro lv | 705 845 925 1058 1258p 258p 310p 458p 658p 855p 1058p -
+- 1028p 828p 615p 528p 428p 228p 115p 1228p 1028 718 645 | lv Cambridge Springs lv | 650 830 915 1043 1243p 243p 300p 443p 643p 845p 1043p -
+- 1036p 836p ↓ 536p 436p 236p ↓ 1236p 1036 726 ↓ | lv Venango lv | 640 820 ↑ 1035 1235p 235p ↑ 435p 635p ↑ 1035p -
+- 1044p 844p ↓ 544p 444p 244p ↓ 1244p 1044 734 ↓ | lv Saegertown lv | 632 812 ↑ 1027 1227p 227p ↑ 427p 627p ↑ 1027p -
+- 1100p 900p 645p 600p 500p 300p 145p 100p 1100 750 715 | ar Meadville lv | 620 800 850 1015 1215p 215p 235p 415p 615p 815p 1015p -
+- . 905p 645p . 505p 305p 145p 105p 1105 . 715 | lv Meadville ar | . . 850 . 1210p 210p 235p 410p 610p 810p 1010p -
+- . 925p ↓ . 525p ↓ ↓ 125p ↓ . ↓ | lv Keystone Ord. lv | . . ↑ . ↑ 145p ↑ 345p ↑ ↑ 945p -
+- . 935p ↓ . 535p ↓ ↓ 135p ↓ . ↓ | lv Sheakleyville lv | . . ↑ . ↑ 135p ↑ 335p ↑ ↑ 935p -
+- . 945p ↓ . 545p ↓ ↓ 145p ↓ . ↓ | lv Fredonia Rd. lv | . . ↑ . ↑ 128p ↑ 328p ↑ ↑ 928p -
+- . ↓ ↓ . ↓ 325p ↓ ↓ 1125 . ↓ | lv Cochranton lv | . . ↑ . 1145 ↑ ↑ ↑ 545p ↑ ↑ -
+- . ↓ ↓ . ↓ 340p ↓ ↓ 1140 . ↓ | lv New Lebanon lv | . . ↑ . 1132 ↑ ↑ ↑ 532p ↑ ↑ -
+- . ↓ ↓ . ↓ 350p ↓ ↓ 1150 . ↓ | ar Sandy Lake (14) lv | . . ↑ . 1125 ↑ ↑ ↑ 525p ↑ ↑ -
+- . ↓ ↓ . ↓ 350p ↓ ↓ 1150 . ↓ | lv Sandy Lake (10) ar | . . ↑ . 1125 ↑ ↑ ↑ 525p ↑ ↑ -
+- . 1000p #735p . 600p ↓ #235p 200p ↓ . #805 | ar Mercer (14) lv | . . 805 . ↑ 115p 150p 315p ↑ 725p 915p -
+- . 1000p 745p . 600p ↓ 245p 200p ↓ . 815 | lv Mercer (10) ar | . . #755 . ↑ 115p #140p 315p ↑ #715p 915p -
+- . 1015p 800p . 615p 410p 300p 215p 1210p . 830 | lv Grove City lv | . . 740 . 1100 100p 125p 300p 500p 700p 900p -
+320 . ↓ 810p . ↓ ↓ 310p ↓ ↓ . 840 | lv Harrisville lv | . . 730 . ↑ ↑ 115p ↑ ↑ ↑ ↑ 1115p
+323 . ↓ 813p . ↓ ↓ 313p ↓ ↓ . 843 | lv Forestville lv | . . 727 . ↑ ↑ 112p ↑ ↑ ↑ ↑ 1110p
+↓ . 1030p ↓ . 630p #425p ↓ 230p #1225p . ↓ | ar Slippery Rock lv | . . ↑ . 1045 1245p ↑ 245p 445p 645p 845p ↑
+↓ . 1035p ↓ . 635p 435p ↓ 235p 1235p . ↓ | lv Slippery Rock ar | . . ↑ . #1030 #1230p X #230p #430p 645p #830p ↑
+340 . 1045p ↓ . 645p 445p ↓ 245p 1245p . ↓ | lv Stone House lv | . . ↑ . 1020 1220p ↑ 220p 420p ↑ 820p f
+345 . 1050p ↓ . 650p 450p ↓ 250p 1250p . ↓ | lv Unionville (Route 8) lv | . . ↑ . 1015 1215p ↑ 215p 415p ↑ 815p f
+400 . 1105p 840p . 705p 505p 340p 305p 105p . 910 | ar Butler lv | . . 700 . 1000 1159 1245p 200p 400p 620p 800p 1045p
+400 . 1110p 840p . 710p 510p 340p 310p 110p . 910 | lv Butler ar | . . 700 . 955 1155 1245p 155p 355p 620p 755p 1045p
+↓ . 1126p ↓ . 726p 526p ↓ 326p 126p . ↓ | lv Cooperstown lv | . . ↑ . 933 1133 ↑ 133p 333p ↑ 733p ↑
+425 . 1132p ↓ . 732p 532p ↓ 332p 132p . ↓ | lv Bakerstown (Route 8) lv | . . ↑ . 925 1125 ↑ 125p 325p ↑ 725p f
+↓ . 1140p ↓ . 740p 540p ↓ 340p 140p . ↓ | lv Wildwood lv | . . ↑ . 918 1118 ↑ 118p 318p ↑ 718p ↑
+↓ . 1145p ↓ . 745p 545p ↓ 345p 145p . ↓ | lv Allison Park (Route 8) lv | . . ↑ . 912 1112 ↑ 112p 312p ↑ 712p ↑
+450 . 1153p ↓ . 753p 553p ↓ 353p 153p . f | lv Etna lv | . . f . 905 1105 ↑ 105p 305p ↑ 705p f
+---
+↓ . ↓ ↓ . ↓ ↓ ↓ ↓ ↓ . ↓ | ar Pittsburgh, Pa. (10) Chestnut & Lockhart St. lv | . . ↑ . f f ↑ f f f f ↑
+500 . 1215 935p . 815p 615p 435p 415p 215p . 1005 | ar Greyhound Term. lv | . . 605 . 850 1050 1150 1250p 250p 525p 650p 945p
+. . 1210 930p . 810p 610p 430p . 210p . . | ar Harmony Short Line 210-10th Street lv | . . 600 . 845 1045 1145 1245p 245p 520p 645p 950p
+
+[table 122A] Erie-Union City-Corry-Warren-Kane
+at: 0.19 0.455 0.97 0.645
+date: 6-15-48
+clock: Standard (ST)
+company: (14)-Via West Ridge Transportation Company
+text: READ DOWN; READ UP; Run Numbers
+cols: 3091 2593 2581 2081 2073 2573 2661 2059 2645 2043 2633 4825 | 3090 2626 2034 2648 2054 2666 2070 2678 2082
+days: Dly SH SH SH Dly ◊ Dly Dly Dly Dly Dly ◊ | Dly ◊ ◊ Dly Dly Dly Dly Dly SH
+note 3091 = To Oil City, Pa. and Pittsburgh
+note 2081 = To Oil City, Pa.
+note 2073 = To Oil City, Pa.
+note 2059 = To Oil City, Pa.
+note 2043 = To Oil City, Pa.
+note 3090 = From Pittsburgh and Oil City, Pa.
+note 2034 = From Oil City, Pa.
+note 2054 = From Oil City, Pa.
+note 2070 = From Oil City, Pa.
+note 2082 = From Oil City, Pa.
+AM PM PM PM PM PM PM PM AM AM AM AM | ^ | AM AM AM PM PM PM PM PM PM
+1235 §1000p §800p §800p 445p ◊445p 130p 130p 945 945 700 . | lv Erie, Pa. (14) ar | 200 ◊855 ◊910 150p 245p 630p 630p 950p §940p
+1245 ↓ ↓ §815p 500p ↓ ↓ 140p ↓ 1000 ↓ . | lv Kearsarge lv | 150 ◊835 ↑ ↑ 230p ↑ 615p ↑ §925p
+100 §1030p §830p §835p 520p ◊515p 200p 200p 1015 1015 730 . | lv Waterford lv | 135 ◊820 ◊835 115p 215p 555p 555p 920p §910p
+115 §1050p §850p §850p 535p ◊535p 220p 215p 1035 1030 745 . | ar Union City lv | 120 ◊805 ◊820 100p 200p 535p 535p 900p §855p
+115 §1055p §855p §855p 540p ◊535p 220p 220p 1035 1035 745 . | lv Union City ar | 120 ◊805 ◊820 100p 200p 530p 535p 855p §855p
+. §1115p §915p . . ◊555p 240p . 1105 . 805 . | lv Corry lv | . ◊740 . 1235p . 505p . 830p .
+. §1120p §920p . . ◊600p 245p . 1111 . 813 . | lv Columbus lv | . ◊735 . 1227p . 457p . 822p .
+. §1130p §930p . . ◊610p 255p . 1120 . 820 . | lv Wrightsville lv | . ◊725 . 1220p . 450p . 815p .
+. §1140p §940p . . ◊620p 305p . 1132 . 830 . | lv Pittsfield lv | . ◊715 . 1210p . 440p . 804p .
+. §1155p §950p . . ◊630p 315p . 1145 . 835 . | lv Youngsville lv | . ◊709 . 1205p . 435p . 758p .
+. §1210 §955p . . ◊635p 320p . 1151 . 840 . | lv Irvineton lv | . ◊657 . 1157 . 427p . 750p .
+. . §1010p . . ◊650p 335p . 1210p . 855 . | ar Warren lv | . ◊645 . 1145 . 415p . 735p .
+. . . . . . 410p . 1230p . 900 . | lv Warren ar | . ◊640 . 1140 . 355p . 725p .
+. . . . . . 425p . 1245p . 907 . | lv Clarendon lv | . ◊628 . 1123 . 338p . 708p .
+. . . . . . 430p . 1251p . 914 . | lv Tiona lv | . ◊621 . 1115 . 330p . 701p .
+. . . . . . 435p . 1257p . 920 ◊515 | lv Sheffield lv | . ◊615 . 1110 . 325p . 655p .
+. . . . . . 442p . 115p . 935 ◊528 | lv Ludlow lv | . ◊602 . 1055 . 310p . 640p .
+. . . . . . 500p . 125p . 940 ◊535 | lv Wetmore lv | . ◊555 . 1050 . 305p . 635p .
+. . . . . . 510p . 135p . 955 ◊545 | ar Kane, Pa. (14) lv | . ◊545 . 1045 . 300p . 630p .
+
+[table 122B] Erie-Girard-Albion-Conneaut Lake-Meadville
+at: 0.19 0.645 0.97 0.805
+date: 6-15-48
+clock: Standard (ST)
+company: (14)-Via West Ridge Transportation Company
+text: READ DOWN; READ UP; Run Numbers
+cols: 290 182 270 1069 166 (21) 1031 (21)@2 534 | 225 229 539 1026 245 167 (21)@3 1068 (21)@4
+days: Dly Dly Dly Dly ◊ Dly Dly ◊ SH | ◊ Dly SH Dly Dly ◊ ◊ Dly Dly
+note (21),(21)@2,(21)@3,(21)@4 = (21)-Central Greyhound Lines, Inc.
+PM PM PM PM PM AM AM AM AM | ^ | AM AM AM AM PM PM PM PM PM
+915p 645p 415p 415p ◊305p 1115 800 ◊700 §630 | lv Erie, Pa. (14) ar | ◊650 755 §925 1140 1240p ◊430p ◊545p 625p 840p
+937p 707p 437p 435p ◊327p f 820 ◊f §650 | lv Westminster lv | ◊628 733 §905 1118 1218p ◊408p ◊f 605p f
+941p 711p 441p 439p ◊331p f 824 ◊f §653 | lv Asbury lv | ◊624 729 §902 1114 1214p ◊404p ◊f 601p f
+943p 713p 443p 440p ◊333p f 825 ◊f §654 | lv Swanville lv | ◊622 727 §901 1112 1212p ◊402p ◊f 600p f
+947p 717p 447p 444p ◊337p f 829 ◊f §657 | lv Fairview lv | ◊618 723 §858 1108 1208p ◊358p ◊f 556p f
+949p 719p 449p 446p ◊339p f 831 ◊f §659 | lv County Farm lv | ◊615 720 §856 1105 1205p ◊355p ◊f 554p f
+955p 725p 455p 450p ◊345p 1147 835 ◊732 §702 | lv Girard lv | ◊610 715 §853 1100 1159 ◊350p ◊508p 550p 808p
+. . . 500p . . 845 . . | lv Platea lv | . . . 1050 . . . 540p .
+. . . 510p . . 855 . . | lv Cranesville lv | . . . 1040 . . . 530p .
+. . . 512p . . 857 . . | lv Wellsburg lv | . . . 1038 . . . 528p .
+. . . 515p . . 900 . . | lv Albion lv | . . . 1035 . . . 525p .
+. . . 525p . . 910 . . | lv Springboro lv | . . . 1024 . . . 515p .
+. . . 531p . . 916 . . | lv Conneautville lv | . . . 1018 . . . 509p .
+. . . 541p . . 926 . . | lv Harmonsburg lv | . . . 1007 . . . 459p .
+. . . 548p . . 933 . . | lv Conneaut Lake Park lv | . . . 959 . . . 452p .
+. . . 555p . . 940 . . | lv Conneaut Lake lv | . . . 950 . . . 445p .
+. . . 610p . . 955 . . | ar Meadville, Pa. (14) lv | . . . 935 . . . 430p .
+[note] Empty places are printed as dashed lines.
+[note] MISPRINT? Table 122, run 1282 (read up) at Silver Creek: printed 12 54 light (AM), after 11 37 PM at Dunkirk and before 12 50 AM at Buffalo; surely 11 54 PM is meant.
+[note] Table 122: the Harmony Short Line line stands below the Greyhound Term. line but going down shows the time 5 minutes before it, as printed.

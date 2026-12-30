@@ -1,0 +1,178 @@
+format: 2
+page: bus_0102
+printed: 98
+kind: timetable
+company: Central Greyhound Lines
+text: Tables 118a-120
+
+[signs]
+♟ (drop-shaped pointer) = Coach stops at these points to pick up or discharge passengers on signal only
+◊ (small ring) = Operates daily except Sundays and Holidays.
+Exp = Express run.
+↓ = (arrow) passes, does not stop
+↑ = (arrow) passes, does not stop
+‖ = ? not explained
+# = ? not explained
+⊙ = ? not explained
+Dly = Daily (column head)
+
+[table 118a] Benton Harbor-St. Joseph-South Bend
+at: 0.05 0.08 0.49 0.29
+date: 6-15-48
+company: (21)-Via Central Greyhound Lines, Inc.
+text: READ DOWN; READ UP
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+PM AM AM AM AM PM | ^ | PM PM AM AM PM AM
+345p 1115 915 715 440 915p | lv Ludington, Mich. (21) ar | 350p 805p 125 125 . 910
+615p 145p 1130 930 700 1159p | lv Muskegon ar | 130p 530p 850p 850p . 630
+725p 410p 1240p 1040 810 110 | lv Holland ar | 1220p 320p 535p 535p 1120p 520
+825p 505p 135p 1135 905 205 | lv South Haven ar | 1125 225p 440p 640p 1025p 425
+915p 545p 225p 1225p 955 245 | ar Benton Harbor (21) lv | 1045 135p 350p 600p 945p 345
+---
+915p 545p 245p 1230p 1015 730 | lv Benton Harbor (21) ar | 1025 110p 340p 540p 855p 1210
+925p 555p 255p 1240p 1025 740 | lv St. Joseph lv | 1015 100p 330p 530p 845p 1159p
+940p 610p 310p 1255p 1040 755 | lv Scottdale {♟} lv | 1000 1245p 315p 515p 830p 1145p
+949p 619p 319p 104p 1049 804 | lv Immanuel College Rd. lv | 951 1236p 306p 506p 821p 1136p
+953p 623p 323p 108p 1053 808 | lv Berrien Springs lv | 947 1232p 302p 502p 817p 1132p
+1015p 645p 345p 130p 1115 830 | lv Niles, Mich. (ET) lv | 925 1210p 240p 440p 755p 1010p
+940p 610p 310p 1255p 1040 755 | ar South Bend, Ind (21) lv | 800 1045 115p 315p 630p 945p
+---
+. 610p 315p . 1101 820 | lv South Bend, Ind. (1) ar | 750 1035 . 230p 550p 840p
+. 850p 550p . 135p 1100 | ar Fort Wayne (1) lv | 520 800 . 1150 310p 600p
+---
+1030p 745p 415p 100p 1045 815 | lv South Bend (52) ar | . 1020 1240p 225p 625p 935p
+245 1135p 810p 445p 235p 1220p | ar Indianapolis (52) lv | . 630 830 1030 230p 530p
+---
+949p . 334p 119p . 919 | lv South Bend, Ind. (21) ar | 800 . 110p . 416p 800p
+240 . 840p 630p . 220p | ar Toledo, Ohio lv | 445 . 955 . 120p 445p
+605 . 1205 1015p . 545p | ar Cleveland, O. (21) lv | 130 . 630 . 915 115p
+
+[table 119] Detroit-Jackson-Battle Creek-Kalamazoo-Benton Harbor-St. Joseph
+at: 0.05 0.29 0.49 0.49
+date: 6-15-48
+clock: Standard Time
+text: THRU SERVICE-NO CHANGE OF COACH
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+PM PM AM AM AM AM | ^ | PM PM PM PM AM AM
+355p 1220p 1040 840 520 350 | lv Detroit, Mich. (2) ar | 1232p 451p 657p 1059p 1241 400
+428p 1253p ↓ Exp 555 415 | lv Dearborn lv | Exp ↑ Exp 1026p 1209 ↑
+504p 129p 1137 ↓ 619 439 | lv Ypsilanti lv | 1132 354p 557p 950p 1135p 302
+527p 152p 1200p ↓ 639 500 | lv Ann Arbor lv | 1119 331p 544p 927p 1112p 239
+628p 250p 109p ↓ 745 610 | ar Jackson lv | 1025 233p 450p 818p 1003p 140
+639p 301p 120p ↓ 756 610 | lv Jackson ar | 1020 222p 445p 807p 952p 129
+714p 336p 155p ↓ 831 645 | lv Albion lv | ↑ 147p ↑ 732p 917p 1255
+730p 358p 217p ↓ 853 707 | lv Marshall lv | Exp 125p Exp 710p 855p 1235
+802p 424p 243p 1157 919 733 | lv Battle Creek lv | 915 1259p 340p 644p 829p 1212
+902p 523p 342p 1237p 1004 832 | ar Kalamazoo (2) lv | 835 1210p 300p 545p 730p 1125p
+915p 545p 345p 100p 1035 835 | lv Kalamazoo (21) ar | 820 1159 250p 520p 720p 1105p
+1025p 655p 455p 210p 1145 945 | lv Watervliet lv | 710 1050 140p 410p 610p 955p
+1050p 720p 520p 235p 1210p 1010 | ar Benton Harbor lv | 645 1025 115p 345p 545p 930p
+1055p 730p 530p 245p 1220p 1020 | ar St. Joseph, Mich (21) lv | 635 1015 105p 335p 535p 920p
+[note] References: (2)-Great Lakes Greyhound Lines, Inc. (21)-Central Greyhound Lines, Inc. Exp-Express run.
+
+[table 119a] Detroit-Grand Rapids-Muskegon
+at: 0.05 0.49 0.49 0.675
+date: 6-15-48
+text: THRU SERVICE-NO CHANGE OF COACH
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+AM PM PM AM AM | ^ | PM PM PM PM AM
+100 610p 310p 1120 710 | lv Detroit, Mich. (2) ar | 1235p 240p 710p 1140p 535
+228 753p 453p ↓ 853 | Howell | 1052 1257p 527p 957p 402
+330 850p 550p 140p 950 | Lansing | 955 1201p 430p 900p 305
+510 1035p 735p 300p 1135 | ar Grand Rapids (2) lv | 810 1015 245p 715p 115
+515 1100p 745p 330p 1140 | lv Grand Rapids (21) ar | 805 1010 240p 710p 110
+↓ 1132p 817p ↓ 1212p | Coopersville | 733 938 ↑ ↑ ↑
+↓ 1143p 828p ↓ 1223p | Nunica | 722 927 ↑ ↑ ↑
+↓ ↓ 847p ↓ ↓ | Grand Haven | ↑ 908 ↑ ↑ ↑
+645 1215 920p 455p 1255p | ar Muskegon lv | 650 835 115p 535p 1145p
+720 1215 1135p 615p 200p | lv Muskegon {⊙} ar | 630 630 105p 305p 1105p
+752 1247 1207 702p 232p | Montague | 558 558 1233p 233p 1033p
+816 111 1231 726p 256p | Shelby | 534 534 1209p 209p 1009p
+828 123 1243 738p 308p | Hart | 522 522 1157 157p 957p
+910 205 125 820p 350p | ar Ludington, Mich. (21) lv | 440 440 1115 115p 915p
+[note] (2)-Great Lakes Greyhound Lines, Inc. (21)-Central Greyhound Lines, Inc
+
+[table 120] Chicago-Traverse City-Petoskey-Mackinaw City-Sault Ste. Marie
+at: 0.50 0.08 0.95 0.66
+date: 6-15-48
+text: THRU SERVICE-NO CHANGE OF COACH
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+AM AM AM | ^ | PM PM AM
+1015 615 115 | lv Chicago, Ill. (21) Union Bus Depot ar | 700p 845p 515
+1110 710 210 | lv Hammond, Ind. lv | 605p 750p 420
+1130 730 230 | lv Gary lv | 545p 730p 400
+1213p 813 333 | lv Michigan City, Ind. lv | 502p 647p 317
+245p 1045 535 | lv Benton Harbor, Mich. lv | 500p 645p 245
+325p 1125 625 | lv South Haven lv | 350p 535p 205
+420p 1220p 720 | lv Holland lv | 255p 440p 110
+458p 1258p 758 | lv Grand Haven lv | 217p 402p 1232
+‖530p ‖130p ‖830 | ar Muskegon lv | 145p 330p 1159p
+---
+445p 1140p 700 | lv Grand Rapids, Mich. ar | 240p 450p 110
+600p 1225p 825 | ar Muskegon lv | 115p 335p 1145p
+---
+615p 200p 900 | lv Muskegon ar | 105p 305p 1105p
+#820p ‖350p ‖1050 | ar Ludington lv | 1115 115p 915p
+830p 410p 1110 | lv Ludington ar | ‖1055 ‖1255p #855p
+841p 421p 1121 | lv Amber lv | 1044 1244p 844p
+845p 425p 1125 | lv Scottville lv | 1040 1240p 840p
+856p 436p 1136 | lv King's Corner lv | 1029 1229p 829p
+903p 443p 1143 | lv Pelton's Corner lv | 1022 1222p 822p
+922p 502p 1202p | lv Manistee lv | 1003 1203p 803p
+941p 521p 1221p | lv Norwalk lv | 944 1144 744p
+952p 532p 1232p | lv Bear Lake lv | 933 1133 733p
+1016p 556p 1256p | lv Benzonia lv | 909 1109 709p
+1021p 601p 101p | lv Beulah lv | 904 1104 704p
+1030p 610p 110p | lv Honor lv | 855 1055 655p
+1051p 631p 131p | lv Interlochen Jct. lv | 834 1034 634p
+1057p 637p 137p | lv Grawn lv | 828 1028 628p
+1110p #650p #150p | ar Traverse City lv | 815 1015 615p
+---
+. 805 1135p | lv Detroit (2) ar | . 621p 309
+. 900 1229 | lv Pontiac ar | . 526p 215
+. 957 132 | lv Flint ar | . 429p 112
+. 1106 239 | lv Saginaw ar | . 320p 1205
+. 1130 304 | lv Bay City ar | . 255p 1140p
+. 1244p 408 | lv Standish ar | . 140p 1040p
+. 247p 610 | lv Lake City ar | . 1143 833p
+. 420p 743 | ar Traverse City (2) lv | . 1005 700p
+---
+. 700p 200p | lv Traverse City ar | . #1005 #605p
+. 713p 213p | lv Acme lv | . 952 552p
+. 722p 222p | lv Yuba lv | . 943 543p
+. 732p 232p | lv Elk Rapids lv | . 933 533p
+. 737p 237p | lv Kewandin lv | . 928 528p
+. 755p 255p | lv Torch Lake lv | . 910 510p
+. 759p 259p | lv Eastport lv | . 906 506p
+. 808p 308p | lv Atwood lv | . 857 457p
+. 814p 314p | lv Norwood Corner lv | . 851 451p
+. 830p 330p | lv Charlevoix lv | . 835 435p
+. 848p 348p | lv Bayshore lv | . 817 417p
+. 900p 400p | ar Petoskey (21) lv | . 805 405p
+. 900p 400p | lv Petoskey (2) ar | . 805 405p
+. 905p 405p | lv Bayview lv | . 800 400p
+. 911p 411p | lv Conway lv | . 754 354p
+. 915p 415p | lv Oden lv | . 750 350p
+. 920p 420p | lv Alanson lv | . 745 345p
+. 926p 426p | lv Brutus lv | . 739 339p
+. 933p 433p | lv Pellston lv | . 732 332p
+. 943p 443p | lv Levering lv | . 722 322p
+. 951p 451p | lv Carp Lake lv | . 714 314p
+. #1005p 505p | ar Mackinaw City lv | . 700 300p
+. 1020p ⊙720p | lv Mackinaw City ar | . ⊙700 300p
+. 1030p 730p | lv Mich. State Ferry lv | . 600 200p
+. 1130p 830p | ar St. Ignace lv | . 545 140p
+. 1130p 830p | lv St. Ignace ar | . . #130p
+. 1142p 852p | lv Jct. U.S. 2 & M-134 lv | . . 118p
+. 1202 912p | lv Rudyard lv | . . 1258p
+. 1211 920p | lv Kinross lv | . . 1249p
+. 1223 931p | lv Dafters Corners lv | . . 1237p
+. 1250 957p | ar Sault Ste. Marie (2) lv | . . 1210p
+[note] MISPRINT? Table 120, second read-down column (6 15 from Chicago) at Grand Rapids: 11 40 is printed bold (PM) and 12 25 at Muskegon bold; surely 11 40 AM is meant, between 6 15 AM from Chicago and 12 25 PM at Muskegon.
+[note] The outer columns at both sides of table 120 are empty (dashes only). Empty places are printed as dashed lines.
+[note] Station numbers (1), (52) are printed beside stations in table 118a; they are not explained on this page.
+[note] MISPRINT? Table 118a, fourth read-up column: Holland printed 5 35 PM between 6 40 PM at South Haven and 8 50 PM at Muskegon (reading upward); surely 7 35 PM is meant.

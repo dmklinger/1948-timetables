@@ -1,0 +1,116 @@
+format: 2
+page: bus_0103
+printed: 99
+kind: timetable
+company: West Ridge System, Part of Greyhound Lines
+text: ALL TIMES SHOWN ARE STANDARD TIME-ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+text: Table 121
+
+[signs]
+¶ = (10) Harmony Short Line (explained on page 100; also printed as the run number heading four of the read-down and three of the read-up columns)
+p = Passengers will be picked up and discharged at these points when seats are available (explained on page 100; small letter between hour and minutes, written in front of the figure)
+b = (13) Buffalo and Erie Coach Corp. (explained on page 100)
+# = Rest stop. (explained on page 100)
+⊙ = Change buses, stop-over permitted. (explained on page 100)
+♦ = Interstate only, positively no Intrastate passengers carried between these points. (explained on page 100)
+‖ = Lunch stop. (explained on page 100)
+f = ? not explained
+↓ = (arrow or line) passes, does not stop
+↑ = (arrow or line) passes, does not stop
+↷ = (curved arrow) the column turns aside into the column to its right
+Dly = Daily (column head)
+
+[table 121] Pittsburgh-Butler-Oil City-Warren-Jamestown-Union City-Erie-Buffalo
+at: 0.04 0.12 0.96 0.72
+date: 6-15-48
+clock: Standard
+company: (14)-Via West Ridge Transportation Co., unless otherwise designated.
+text: READ DOWN; READ UP; Run Numbers
+cols: ¶ 3090 4270 4074 ¶@2 ¶@3 3036 4204 | ¶@4 ¶@5 1131 4245 ¶@6 4067 3055 4277 3091
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 4270 = Express (printed sideways down the column from below Cassadaga to Buffalo)
+note 3036 = Express (printed sideways, Greyhound Terminal to Franklin); Interstate Express (printed sideways, Jamestown to Buffalo)
+note 3055 = Express (printed sideways, Greyhound Terminal to Franklin); Interstate Express (printed sideways, Jamestown to Buffalo)
+note 3091 = Express (printed sideways between Harrisville and Franklin)
+note 4277 = Express (printed sideways between Fredonia and Buffalo and above Fredonia)
+note 1131 = Via Gowanda, N.Y.
+PM PM PM PM AM AM AM AM | ^ | AM AM AM PM PM PM PM PM AM
+¶950p 950p 520p ¶145p ¶1145 ¶745 . . | lv Pittsburgh, Pa. (14) H. S. L. Term., 210-10th ar | ¶940 ¶1010 . 235p ¶310p ¶810p . . .
+945p 945p 515p 150p 1150 750 800 130 | lv Greyhound Terminal ar | 945 1015 . 230p 315p 815p 730p 1115p 500
+f ↓ f f f f ↓ f | Chestnut & Lockhart St. | - - . - - - - - -
+1005p f f 205p 1205p 805 ↓ f | Etna | 923 953 . f 253p 753p ↑ f 450
+1025p f f 225p 1225p 825 ↓ f | Bakerstown | 902 932 . f 232p 732p ↑ f 425
+1100p 1045p 610p 300p 100p 900 p855 225 | Butler | 840 910 . 135p 210p 710p p630p 1020p 400
+1115p f 620p 315p 115p 915 ↓ 235 | Unionville | 825 845 . 125p 155p 655p ↑ 1010p 345
+1120p f 630p 320p 120p 920 ↓ 245 | Stone House | 820 840 . 115p 150p 650p ↑ 1000p 340
+1130p ↓ ↓ 330p 140p 940 ↓ ↓ | Slippery Rock | 810 ↑ . ↑ 140p 640p ↑ ↑ ↑
+↓ 1110p 639p ↓ ↓ ↓ ↓ 254 | Forestville | ↑ 828 . 106p ↑ ↑ ↑ 951p 323
+↓ 1115p 642p ↓ ↓ ↓ ↓ 257 | Harrisville | ↑ 825 . 103p ↑ ↑ ↑ 948p 320
+↓ ↓ 652p ↓ ↓ ↓ ↓ 307 | Barkeyville | ↑ 820 . 1253p ↑ ↑ ↑ 938p ↑
+↓ ↓ 702p ↓ ↓ ↓ ↓ 317 | Pearl | ↑ 818 . 1243p ↑ ↑ ↑ 928p ↑
+1145p ↓ ↓ 345p 155p 955 ↓ ↓ | Grove City | 745 ↑ . ↑ 115p 620p ↑ ↑ ↑
+↓ ↓ ↓ 410p ↓ 1020 ↓ ↓ | Stoneboro | 720 ↑ . ↑ ↑ 600p ↑ ↑ ↑
+1210 ↓ ↓ 415p 220p 1025 ↓ ↓ | Sandy Lake | 715 ↑ . ↑ 1255p 555p ↑ ↑ ↑
+1228 ↓ ↓ 433p 238p 1043 ↓ ↓ | Polk | 657 ↑ . ↑ 1237p 537p ↑ ↑ ↑
+1240 1150p 720p 445p 250p 1055 p1005 335 | Franklin | 645 750 . 1225p 1225p 525p p525p 910p 245
+1259 ↓ 730p 455p 300p 1105 - 345 | Reno | 635 740 . 1215p 1215p 515p ↑ 900p ↑
+¶105 1205 735p ¶500p ¶305p ¶1110 p1020 350 | ar Oil City (Union Term.) lv | ¶630 ¶735 . 1210p ¶1210p ¶510p p510p 855p 230
+. 1205 735p ⊙530p ⊙415p . p1020 350 | lv Oil City (Union Term.) ar | . . . 1210p ⊙1205p ⊙445p p510p 855p 230
+. ↓ #740p ↓ ↓ . p1025 #355 | ar Oil City (City Hotel) lv | . . . 1205p ↑ ↑ 505p 850p ↑
+. ↓ 755p ↓ ↓ . p1050 410 | lv Oil City (City Hotel) ar | . . . #1130 ↑ ↑ ‖435p #835p ↑
+. ↓ 825p 600p ↓ . p1120 ↓ | Tionesta | . . . 1059 ↑ 410p ↑ 809p ↑
+. ↓ 830p 610p ↓ . p1125 ↓ | East Hickory | . . . 1050 ↑ 400p ↑ 805p ↑
+. ↓ 845p 625p ↓ . p1140 ↓ | Tidioute | . . . 1035 ↑ 345p ↑ 750p ↑
+. ↓ ↓ ↓ ↓ . ↓ 430 | Pleasantville | . . . ↑ ↑ ↑ f ↑ ↑
+. ↓ ↓ ↓ ↓ . ↓ 450 | Grand Valley | . . . ↑ ↑ ↑ f ↑ ↑
+. ↓ ↓ ↓ ↓ . ↓ 505 | Garland | . . . ↑ ↑ ↑ f ↑ ↑
+. ↓ ↓ ↓ ↓ . ↓ 515 | Youngsville | . . . ↑ ↑ ↑ f ↑ ↑
+. ↓ 920p ⊙710p ↓ . 1215p 535 | ar Warren lv | . . . 1000 ↑ ⊙315p 320p 720p ↑
+. ↓ b920p b710p ↓ . 1215p b535 | lv Warren ar | . . . b955 ↑ b310p 320p 720p ↑
+. ↓ 935p 725p ↓ . ↓ 550 | Russell, Pa. | . . . 940 ↑ 255p ↑ ↑ ↑
+. ↓ 950p 740p ↓ . ↓ 605 | Frewsburg, N.Y. | . . ↷ 925 ↑ 240p ↑ ↑ ↑
+. ↓ 1005p 800p ↓ . ♦100p 625 | Jamestown | . . b905 910 ↑ 225p ♦235p 635p ↑
+. ↓ ↓ 825p ↓ . ↓ 645 | Sinclairville | . . ↑ 845 ↑ 110p ↑ ↑ ↑
+. ↓ ↓ 840p ↓ . ↓ 655 | Cassadaga | . . ↑ 835 ↑ 1255p ↑ ↑ ↑
+. 1225 ↓ ↓ 450p . ↓ ↓ | Titusville | . . ↑ ↑ 1130 ↑ ↑ ↑ 155
+. 1245 ↓ ↓ 508p . ↓ ↓ | Centerville | . . ↑ ↑ 1112 ↑ ↑ ↑ 145
+. 1255 ↓ ↓ 515p . ↓ ↓ | Riceville | . . ↑ ↑ 1105 ↑ ↑ ↑ 140
+. 100 ↓ ↓ 522p . ↓ ↓ | Canadohta Lake Jct. | . . ↑ ↑ 1058 ↑ ↑ ↑ 135
+. 120 ↓ ↓ 535p . ↓ ↓ | ar Union City lv | . . ↑ ↑ 1035 ↑ ↑ ↑ 115
+. 120 ↓ ↓ 535p . ↓ ↓ | lv Union City ar | . . ↑ ↑ 1030 ↑ ↑ ↑ 115
+. 135 ↓ ↓ 555p . ↓ ↓ | Waterford | . . ↑ ↑ 1015 ↑ ↑ ↑ 100
+. 150 ↓ ↓ 615p . ↓ ↓ | Kearsarge | . . ↑ ↑ 1000 ↑ ↑ ↑ 1245
+. #200 ↓ ↓ 630p . ↓ ↓ | ar Erie lv | . . ↑ ↑ 945 ↑ ↑ ↑ 1235
+. 215 ↓ ↓ . . ↓ ↓ | lv Erie ar | . . ↑ ↑ . ↑ ↑ ↑ #1220
+. 225 ↓ ↓ . . ↓ ↓ | Lawrence Park | . . ↑ ↑ . ↑ ↑ ↑ f
+. 230 ↓ ↓ . . ↓ ↓ | Harbor Creek | . . ↑ ↑ . ↑ ↑ ↑ 1210
+. 235 ↓ ↓ . . ↓ ↓ | Mooreheadville | . . ↑ ↑ . ↑ ↑ ↑ 1205
+. 245 ↓ ↓ . . ↓ ↓ | North East | . . ↑ ↑ . ↑ ↑ ↑ 1201
+. 250 ↓ ↓ . . ↓ ↓ | State Line, Pa.-N.Y. | . . ↑ ↑ . ↑ ↑ ↑ ♦1155p
+. ♦255 ↓ ↓ . . ↓ ↓ | Ripley | . . ↑ ↑ . ↑ ↑ ↑ ♦1150p
+. ♦305 ↓ ↓ . . ↓ ↓ | Westfield | . . ↑ ↑ . ↑ ↑ ↑ ♦1140p
+. ♦312 ↓ ↓ . . ↓ ↓ | Portland | . . ↑ ↑ . ↑ ↑ ↑ ♦1132p
+. ♦315 ↓ ↓ . . ↓ ↓ | Brocton | . . ↑ ↑ . ↑ ↑ ↑ ♦1130p
+. ♦320 ↓ ↓ . . ↓ ↓ | Lamberton | . . ↑ ↑ . ↑ ↑ ↑ ♦1120p
+. ♦325 f 855p . . ↓ 710 | ar Fredonia lv | . . ↑ 820 . 1240p ↑ ↑ ♦1115p
+. ♦325 ↓ 855p . . ↓ 710 | lv Fredonia ar | . . ↑ 820 . 1240p ↑ f ♦1115p
+. ♦335 f 905p . . ↓ 720 | Dunkirk | . . ↑ 814 . 1230p ↑ f ♦1105p
+. ↓ ↓ 915p . . ↓ ↓ | Sheridan-on-Lake | . . ↑ 805 . 1220p ↑ ↑ ↑
+. ♦345 f 923p . . ↓ 730 | Silver Creek | . . ↑ 757 . 1212p ↑ f ♦1055p
+. ↓ ↓ 927p . . ↓ ↓ | Hanford Bay | . . ↑ ↑ . 1207p ↑ ↑ ↑
+. ↓ ↓ 930p . . ↓ ↓ | Irving Jct. | . . ↑ ↑ . 1204p ↑ ↑ ↑
+. ↓ ↓ 937p . . ↓ ↓ | Farnham | . . ↑ ↑ . 1200p ↑ ↑ ↑
+. ↓ ↓ 941p . . ↓ ↓ | Block House | . . ↑ ↑ . 1154 ↑ ↑ ↑
+. ↓ ↓ 949p . . ↓ ↓ | Evans Center | . . ↑ ↑ . 1146 ↑ ↑ ↑
+. ↓ ↓ 950p . . ↓ ↓ | Jerusalem Cor. | . . ↑ ↑ . 1145 ↑ ↑ ↑
+. ↓ ↓ 1001p . . ↓ ↓ | Shaleton | . . ↑ ↑ . 1136 ↑ ↑ ↑
+. ↓ ↓ 1002p . . ↓ ↓ | Wanakah | . . ↑ ↑ . 1134 ↑ ↑ ↑
+. ↓ ↓ 1004p . . ↓ ↓ | Hamburg-on-Lake | . . ↑ ↑ . 1133 ↑ ↑ ↑
+. ↓ ↓ 1007p . . ↓ ↓ | Athol Springs | . . ↑ ↑ . 1131 ↑ ↑ ↑
+. ↓ ↓ 1009p . . ↓ ↓ | Bay View | . . ↑ ↑ . 1128 ↑ ↑ ↑
+. ♦425 ↓ 1015p . . ↓ 810 | Lackawana | . . 650 720 . 1120 ↑ ↑ ♦1015p
+. ♦445 1210p b1035p . . ♦305p b830 | ar Buffalo, N.Y. (14) lv | . . b630 b700 . b1100 ♦1230p b430p ♦1000p
+[note] MISPRINT? Run 4270 at Buffalo: 12 10 printed bold (PM); after Pittsburgh 5 20 PM it is surely 12 10 AM.
+[note] The outer columns at both sides of the table are empty (dashes only). Empty places are printed as dashed lines.
+[note] SEE FOLLOWING PAGES FOR ADDITIONAL WEST RIDGE SYSTEM SCHEDULES
+[note] In Pittsburgh the H. S. L. Term. line stands above the Greyhound Terminal line but shows the time 5 minutes after it going down (e.g. 9 45 Greyhound Terminal, 9 50 H. S. L. Term.) and 5 minutes before it going up, as printed.
