@@ -1,0 +1,249 @@
+format: 2
+page: rail_1148
+printed: 1138
+kind: timetable, ship
+company: Canadian National Railways
+text: Grand Trunk Railway System
+text: Canadian National Steamships, Pacific Coast Services
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+c = Monday and Thursday only
+d = Monday only
+e = Monday, Wednesday and Thursday
+f = flag stop
+h = Wednesday and Saturday
+k = Saturday only
+n = Tuesday and Friday
+t = Tuesday only
+u = Friday only
+v = Tuesday and Saturday
+x = Tuesday and Wednesday
+y = Tuesday and Thursday
+z = Monday, Tuesday and Saturday.
+● = Wednesday only.
+■ = Motor train.
+◊ = Freight service only.
++ = Coupon stations
+♁ = Telegraph stations.
+M = Mixed train.
+{rail-auto} = Rail-Auto Service available at this point.
+Mon. = Monday (example day)
+Tues. = Tuesday (example day)
+Wed. = Wednesday (example day)
+Thur. = Thursday (example day)
+Fri. = Friday (example day)
+Sat. = Saturday (example day)
+
+[table 224] Winnipeg-Pine Falls-Grand Beach-Victoria Beach
+at: 0.11 0.125 0.96 0.23
+date: 1948-02-29
+clock: Central
+cols: 218 222 | 217 221
+kind 218,222,217,221 = mixed
+AM AM | ^ LEAVE] (Cent. time.) [ARRIVE | PM PM
+c1030 †740 | 0 Winnipeg, Man {+ ♁ rail-auto} | 1255p 415p
+150p 950 | 51.6 arr Beaconia {♁} lve | 950 150p
+---
+. 1100 | 70.8 arr Pine Falls {+ ♁} lve | . †1250p
+---
+250p AM | 60.9 arr Grand Beach {♁} lve | - PM
+350p . | 70.4 Hillside Beach | 810 .
+410p . | 73.8 Victoria Beach, Man. {♁} | n800 .
+PM . | ^ ARRIVE] [LEAVE | AM .
+
+[table 225] North Battleford-St. Walburg-Frenchman Butte-Turtleford-Medstead-North Battleford
+at: 0.11 0.23 0.66 0.53
+date: 1948-02-29
+clock: Mountain
+cols: 113 119-121 291-285 107-109 106 288-290 80-282 | 120-122 286-292 114 103 110-108 281-79 100
+kind 291-285,288-290,286-292 = mixed
+kind 113,107-109,106,114,103,110-108 = motor car
+note 113 rows N. Battleford to Edam = From No. 103. (printed sideways)
+note 100 rows N. Battleford to Meota = To No. 106. (printed sideways)
+. PM AM AM . . . | ^ LVE.] (Mt. time.) [ARR. | PM PM PM . PM . .
+. u500p e940 z900 . . . | 0 N. Battleford {+ ♁} | 1205p b340p 400p . x740p . .
+. 534p 1033 933 . . . | 14.7 Prince {+ ♁} | 1131 235p 326p . 706p . .
+. 548p 1058 948 . . . | 21.0 Meota {+ ♁} | 1117 205p 312p . 652p . .
+PM . . . . . . | ^ | . . . . . . PM
+. 627p 1210p 1034 . . . | 38.7 Edam {+ ♁} | 1036 100p 231p . 611p . .
+●320p 713p 213p 1123 . . . | 55.9 Turtleford {♁} | 955 1123 150p . 530p . 150p
+357p 742p 300p 1200 . . . | 68.8 Spruce Lake {+ ♁} | 926 1025 121p . 501p . 121p
+417p 800p e330p z1220p . . . | 77.3 arr St. Walburg {♁} lve | 905 b950 k100p . x440p . d100p
+---
+PM . . . . . . | ^ | . . PM . . . PM
+. 840p c500p t110p . . . | 77.3 lve St. Walburg {+} arr | 835 v905 . . t420p . .
+= (double rule under column 114)
+. 852p c520p 121p . . . | 82.4 Spruce Lake Junction | 823 845 [M] . 408p . .
+. 1000p c710p t230p . . . | 110.6 Frenchman Butte {+ ♁} | u710 v700 [289-] . t255p . .
+. PM PM PM . . . | ^ ARRIVE] [LEAVE | AM AM . . PM . .
+= (double rule under columns 291-285 and 110-108)
+. . . . . . . | ^ | . . [287] . . . .
+---
+. . . . PM AM AM | ^ LEAVE] [ARRIVE | . . . PM . PM .
+. . . . d153p h700 u600 | 0 Turtleford {+ ♁} | . . 600p 317p . 1030p .
+. . . . 208p 720 617 | 6.0 Hartwell | . . 535p 302p . 1010p .
+. . . . 251p 820 656 | 23.4 Fairholme | . . 425p 225p . 926p .
+. . [■102] . 333p 930 736 | 41.1 Robinhood | . . 310p 148p . 844p .
+. . PM . 347p 945 750 | 46.9 ar Medstead {+ ♁} lv | . . 245p 135p . 830p .
+---
+. . u840p . . . 815 | 0 lve Medstead arr | . . . . . 750p .
+. . 852p . . . 830 | 4.7 Glenbush {+ ♁} | . . . . . 730p .
+. . 1013p . . . 1025 | 37.1 Prinham | . . . . [■101] 508p .
+. . 1040p . . . 1105 | 48.0 ar No. Battleford {+ ♁} lv | . . . . PM u430p .
+---
+. . PM . . . AM | ^ | . . . . . PM .
+. . . . 347p 1015 . | 0 lve Medstead arr | . . 150p 123p 720p . .
+. . . . 359p 1035 . | 4.7 Glenbush | . . 125p 111p 707p . .
+. . . . 433p 1125 . | 18.8 Rabbit Lake {+ ♁} | . . 1240p 1230p 626p . .
+. . . . 507p 1240p . | 33.0 Mayfair {+ ♁} | . . 1148 1152 548p . .
+. . . . 605p 215p . | 55.7 Speers {+ ♁} | . . 1030 1045 440p . .
+. . . . 644p 320p . | 76.8 Denholm {+ ♁} | . . 920 951 336p . .
+. . . . 715p 400p . | 91.2 No. Battleford {+ ♁} | . . y800 ●920 u305p . .
+. . . . PM PM . | ^ ARRIVE] [LEAVE | . . AM AM PM . .
+
+[table 226] Prince Albert-Shellbrook-Turtleford
+at: 0.66 0.23 0.96 0.33
+date: 1948-02-29
+clock: Mountain
+cols: 79 287 | 80 288
+kind 287,288 = mixed
+PM AM | ^ LVE.] (M.T.) [ARR. | AM PM
+u430p y715 | 0 Prince Albert, Sask. {+ ♁} | 1130 530p
+530p 845 | 28.7 lv Shellbrook {+ ♁} ar | 1030 410p
+725p 1220p | 78.4 Spiritwood {+ ♁} | 839 1200
+830p 245p | 103.7 Medstead {+ ♁} | 750 955
+1030p 600p | 150.6 Turtleford, Sask {+ ♁} | u600 h700
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 227] Kamloops Junction-Kelowna-Penticton
+at: 0.66 0.335 0.96 0.57
+date: 1948-02-29
+clock: Pacific
+cols: 2-194 | 193-3
+PM | ^ LEAVE] {rail-auto} [ARRIVE | AM
+‡715p | Vancouver, B.C. (P.T.) {+} | ¶845
+---
+†445 | 0 lv Kamloops Jn., B.C. {+} ar | -
+530 | 2.8 lve Kamloops {+ ♁} arr | †1010p
+559 | 14.5 Campbell Creek Jn. {♁} | 945p
+f714 | 37.8 Westwold | f840p
+735 | 47.3 Falkland {+} | 817p
+825 | 71.0 Armstrong {+ ♁} | 720p
+843 | 77.3 Larkin | 700p
+925 | 85.4 Vernon {+ ♁} | 640p
+f932 | 87.6 Lumby Junction | f615p
+---
+◊ | 8.0 Lavington | ◊
+◊ | 15.0 Lumby | ◊
+---
+1007 | 99.2 Oyama | 543p
+f1037 | 113.0 Rutland | f514p
+†1050 | 118.9 Kelowna, B.C. {+ ♁} | †500p
+AM | ^ ARRIVE] [LEAVE | PM
+---
+[Bus] | ^ Okanagan Service | [Bus]
+PM | ^ LEAVE] (P.T.) [ARRIVE | PM
+*1240p | 0 Kelowna | *335p
+135p | 16 Peachland | 230p
+205p | 29 Summerland {+ ♁} | 200p
+*235p | 37 Penticton, B.C. {+ ♁} | *130p
+PM | ^ ARRIVE] [LEAVE | PM
+kind 2-194 rows Kelowna to Penticton, B.C. = Bus
+kind 193-3 rows Kelowna to Penticton, B.C. = Bus
+
+[table 229] Alsask-Acadia Valley-Kindersley
+at: 0.11 0.54 0.38 0.73
+date: 1948-02-29
+clock: Mountain
+cols: 332 | 331
+kind 332,331 = mixed
+AM | ^ LEAVE] [ARRIVE | PM
+h800 | 0 Alsask, Sask. (M.T.) {+ ♁} | 435p
+845 | 12.6 arr Eyre lve | 330p
+---
+1010 | 36.9 arr Acadia Valley {+ ♁} | .
+h1145 | 36.9 lve Acadia Valley | .
+---
+115p | 12.6 lve Eyre arr | 330p
+150p | 18.5 Mantario {+ ♁} | 300p
+250p | 27.5 La Porte {+ ♁} | 145p
+350p | 33.9 Eatonia {+ ♁} | 1230p
+f420p | 38.7 Dankin | f1035
+445p | 44.1 arr Glidden {+ ♁} lve | 1010
+450p | 44.1 lve Glidden arr | 955
+605p | 61.6 Kindersley, Sask {+ ♁} | n900
+PM | ^ ARRIVE] LEAVE | AM
+
+[table 232] Prince Albert-Shellbrook-Big River
+at: 0.38 0.53 0.66 0.63
+date: 1948-02-29
+clock: Mountain
+cols: 345 271 | 346 272
+kind 345,271,346,272 = mixed
+PM PM | ^ LVE.] (Mt. time.) [ARR. | AM PM
+u400p y1235p | 0 Prince Albert {+ ♁} | 1110 1230p
+505p 209p | 28.7 lv Shellbrook {+ ♁} ar | 1005 1102
+555p 315p | 43.6 Canwood {+ ♁} | 916 1000
+648p 425p | 60.1 Debden {+ ♁} | 823 845
+810p 610p | 86.0 Big River, Sask. {+ ♁} | u700 h700
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 233] Cowichan Branch
+at: 0.38 0.63 0.66 0.73
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Victoria, B.C. | .
+. | 14.8 Metchosin | .
+. | 46.8 Shawnigan Beach | .
+. | 58.0 Deerholme | .
+---
+. | 65.3 Cowichan Bay | .
+---
+. | 66.6 Culchillum | .
+. | 72.9 Lake Cowichan | .
+. | 83.0 Youbou, B.C. | .
+
+[table 230] Biggar-Unity-Bodo
+at: 0.66 0.575 0.96 0.73
+date: 1948-02-29
+clock: Mountain
+cols: 311 | 312
+kind 311,312 = mixed
+= (Line Unity to Bodo under Construction Dept.)
+AM | ^ LVE.] (Mount. time.) [ARR. | PM
+u930 | 0 Biggar, Sask. {+} | 1245p
+140p | 57.9 lve Unity {+} arr | 915
+202p | 64.7 End Lake | 840
+223p | 69.9 Sunny Glen | 815
+250p | 72.8 Reward | 740
+315p | 79.4 Donegal | 715
+340p | 84.7 Salvador | 650
+405p | 90.0 Heart's Hill | 625
+445p | 98.0 Cactus Lake | 555
+510p | 103.3 Cosine, Sask | 535
+545p | 109.9 Bodo, Alta | k500
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table] S.S. Prince Rupert, Vancouver-Ketchikan
+at: 0.11 0.85 0.96 0.955
+company: Canadian National Steamships
+clock: Pacific
+cols: - Ex | - Ex@2
+kind #1,#3 = ship
+kind Ex,Ex@2 = example day
+name #1,#3 = S.S. "Prince Rupert" (Radar Equipped) (Weekly)
+= NORTHBOUND | SOUTHBOUND
+900p Mon. | lve Vancouver arr | 200p Sat.
+AM Tues. | lve Westview (Powell River) arr | 900 Sat.
+PM Tues. | lve Ocean Falls lve | PM Fri.
+1000 Wed. | arr Prince Rupert lve | 1115p Thur.
+---
+1200{Night} Wed. | lve Prince Rupert arr | 700p Thur.
+900 Thur. | arr Ketchikan lve | 1130 Thur.

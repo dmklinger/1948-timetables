@@ -1,0 +1,362 @@
+format: 2
+page: rail_1146
+printed: 1136
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+e = Wednesday and Friday
+f = flag stop
+h = Thursday only
+k = Saturday only
+l = Tuesday and Saturday
+n = Monday and Friday
+o = Monday and Wednesday
+p = Tuesday and Thursday
+r = Sunday, Tuesday and Thursday
+t = Wednesday only
+u = Friday only
+x = Tuesday only
+s = Wednesday, Friday and Sunday
+z = ? not explained
+● = Motor train; limited baggage accommodation.
+# = Thursday and Saturday.
+♮ = Monday only.
+▲ = Restaurant or lunch counter.
++ = Coupon stations
+♁ = Telegraph stations.
+M = Mixed train.
+
+[table 192] Regina-Melville-Yorkton-Canora-Kelvington-Swan River-Flin Flon
+at: 0.12 0.13 0.67 0.515
+date: 1948-02-29
+clock: Mountain from Regina to Melville; Central east of Melville (Winnipeg)
+cols: 251 249-243 256 31 63 61 65-M165 | 62 64 260 166-66 244 32 255
+kind 251,249-243,256,260,244,255 = mixed
+note 31 = To Saskatoon-Melfort, see Table 170. (printed sideways at the top of the column)
+note 63 = From Winnipeg, see Table 168. (printed sideways in the column)
+note 64 = To Winnipeg, see Table 168. (printed sideways in the column)
+note 32 = From Saskatoon-Melfort, see Table 170. (printed sideways in the column)
+. . . . . PM AM | ^ LVE.] (M.T.) [ARR. | PM . . PM . . .
+. . . . . b1210p a645 | 0 Regina, Sask. {+ ♁} | 230p . . 830p . . .
+. . . . . 112p 742 | 23.0 Edenwold {+ ♁} | 128p . . 725p . . .
+. . . . . 139p 808 | 34.2 Edgeley | 1259p . . 657p . . .
+. . . . . 212p 843 | 49.0 Ft. Qu'Appelle {+ ♁} | 1223p . . 621p . . .
+. . . . . 225p 856 | 53.4 Lebret {+ ♁} | 1210p . . 608p . . .
+. . . . . 248p 918 | 62.7 Balcarres {+ ♁} | 1148 . . 546p . . .
+. . . . . 331p 1001 | 83.2 Duff {+ ♁} | 1100 . . 503p . . .
+. . . . . 400p 1030 | 96.3 ar Melville (M.T.) {▲ ♁} lv | a1030 . . b435p . . .
+---
+. . . . . b1015 . | 0 lv Winnipeg (C.T.) {rail-auto} ar | a600p . . . . . .
+. . . . . b515p . | 279.3 ar Melville (C.T.) lv | a1110 . . . . . .
+. . AM AM . . . | ^ | . . PM . . PM PM
+---
+. . a630 b715 . b545p a1210p | 96.3 lv Melville (C.T.) {+} ar | 1045 . 505p 455p . 1120p 415p
+. . 720 - . 615p 1248p | 112.1 Otthon {+ ♁} | 1007 . 425p 417p . - 330p
+. AM . . . . . | ^ | . . . . PM . .
+. . 750 805 . 635p 115p | 122.5 ar Yorkton {+ ♁} lv | 945 . a355p 355p . 1025p b300p
+. †705 AM 825 . 700p 140p | 122.5 lv Yorkton arr | 930 . . 340p 850p 1000p .
+. . . . . . . | ^ | . . PM . . . PM
+= (double rules under columns 256 and 255)
+. 735 . - . 723p 203p | 133.4 Ebenezer {♁} | 900 . [M252] 319p 810p f937p .
+AM . . . . . . | ^ | . AM PM . . . .
+. †855 . 915 . 815p 255p | 152.7 arr Canora {+ ♁} lve | 820 . . 240p 715p 855p .
+. . . . PM . . | ^ | . . . . . . .
+b1130 b1030 [M] 1000 a1125p 935p 325p | 152.7 lve Canora arr | 755 b310 205p 225p 555p 805p .
+100p b1150 [270] 1043 b1220 1020p 425p | 174.8 ar Sturgis {+ ♁} lv | 700 230 1245p b125p a440p 725p [81]
+. AM PM . . . . | ^ | . . . PM PM . AM
+215p . . 1043 1220 1025p . | 174.8 lve Sturgis arr | 700 230 1200 . . 725p .
+. . . . . . PM | ^ | . . . . . . .
+530p . b440p 1200 150 b1155p . | 215.9 Reserve {+ ♁} | 520 b100 825 . . a610p 820
+725p . 600p . 250 z105 . | 246.5 ar Hudson Bay Jn. {+ ♁} lv | a415 a1150p a615 . . . u710
+PM . PM Noon . . . | ^ | . . . . . PM .
+---
+= (double rule under column 31)
+. . . . b320 z120 . | 246.5 lv Hudson Bay Jn. ar | 350 1100p . . . . .
+. . . . . . . | ^ | . . AM . . . AM
+. . . . 630 425 . | 334.8 arr The Pas {+} lve | 1245 730p . . . . .
+. . . . 700 500 . | 334.8 lve The Pas {♁} arr | a1230 645p . . . . .
+. . . . f739 f536 . | 352.5 Root Lake | f1145p f602p . . . . .
+. . . . 754 f549 . | 361.2 Wanless | f1130p f546p . . . . .
+. . . . f812 f603 . | 369.3 Atik | f1116p f530p . . . . .
+. . . . f832 f623 . | 380.0 Simonhouse | f1057p f508p . . . . .
+. . . . 850 640 . | 390.1 Cranberry Portage {+ ♁} | r1038p a450p . . . . .
+. . . . AM AM . | ^ ARRIVE] [LEAVE | PM PM . . . . .
+---
+. . . . AM . . | ^ LEAVE] [ARRIVE | . PM . . . . .
+. . . . b1000 . . | 390.1 Cranberry Portage | . 405p . . . . .
+. . . . f1121 . . | 413.9 Heming Lake | . f250p . . . . .
+. . . [M] 1215p . . | 432.4 Sherridon {+ ♁} | . a200p [M] . . . .
+. . . [357] PM . . | ^ ARRIVE] [LEAVE | . PM [358] . . . .
+---
+. . . PM AM AM . | ^ LEAVE] [ARRIVE | PM PM AM . . . .
+. . . a500p b900 z650 . | 390.1 Cranberry Portage | 1029p 441p 835 . . . .
+. . . f550p f935 f724 . | 405.0 Athapap | f958p 410p f753 . . . .
+. . . 730p 1040 825 . | 426.1 Flin Flon, Man. {+ ♁} | r900p a310p b630 . . . .
+. . . PM AM AM . | ^ ARRIVE] [LEAVE | PM PM AM . . . .
+
+[note] Additional Trains—Leaves Reserve u9 25 p.m., arrives Hudson Bay Junction 10 35 p.m. Leaves Hudson Bay Junction o8 00 a.m., arrives Reserve 9 20 a.m. Leaves Canora #3 20 p.m., arrives Yorkton 5 00 p.m. (printed sideways below columns 251 to 256)
+
+[table said] Reserve-Hudson Bay Junction
+from: note
+cols: -
+u925p | lv Reserve
+1035p | ar Hudson Bay Junction
+
+[table said] Hudson Bay Junction-Reserve
+from: note
+cols: -
+o800 | lv Hudson Bay Junction
+920 | ar Reserve
+
+[table said] Canora-Yorkton
+from: note
+cols: -
+#320p | lv Canora
+500p | ar Yorkton
+
+[table 193] Drumheller-Trefoil
+at: 0.12 0.52 0.39 0.62
+date: 1948-02-29
+clock: Mountain
+cols: - | -
+kind #1,#2 = mixed
+AM | ^ LEAVE] (M.T.) [ARRIVE | PM
+x820 | 0 Drumheller, Alta. {+ ♁} | 215p
+f830 | 4.5 Rosedale {+ ♁} | 150p
+850 | 8.7 Willow Creek | f130p
+915 | 13.6 arr East Coulee {+ ♁} lve | 115p
+1000 | 13.6 lve East Coulee arr | 1245p
+1030 | 21.6 Dorothy | 1213p
+1100 | 30.5 Trefoil, Alta | t1100
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 193a] Reserve-Crooked River-Arborfield
+at: 0.39 0.515 0.67 0.605
+date: 1948-02-29
+clock: Mountain
+cols: 72 269 | 270 71
+kind 269,270 = mixed
+. AM | ^ LVE.] (M.T.) [ARR. | PM .
+. o900 | 0 Reserve, Sask. {+} | b330p .
+PM . | ^ | . AM
+. 200p | 60.4 ar Crooked River {+} lv | b1000 .
+p746p 320p | 60.4 lv Crooked River {♁} ar | p846 535
+840p 455p | 81.6 Arborfield, Sask. {+ ♁} | p700 e445
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[note] Additional Trains—Leave Reserve u7 25, b11 10 a.m., arrive Crooked River 9 58 a.m., 1 45 p.m. Leave Crooked River a2 35, u6 05 p.m., arrive Reserve 4 55, 8 23 p.m.
+
+[table said] Reserve-Crooked River
+from: note
+cols: - -
+u725 b1110 | lv Reserve
+958 145p | ar Crooked River
+
+[table said] Crooked River-Reserve
+from: note
+cols: - -
+a235p u605p | lv Crooked River
+455p 823p | ar Reserve
+
+[table 194] Brandon-Hallboro-Neepawa
+at: 0.68 0.125 0.91 0.255
+date: 1948-02-29
+clock: Central
+cols: 231 | 232
+kind 231,232 = mixed
+AM | ^ LVE.] (C.T.) [ARR. | PM
+a900 | 0 Brandon, Man. {+ ♁} | 405p
+f918 | 4.9 Leon | f343p
+f939 | 12.8 Wytonville | f324p
+959 | 20.4 Onah | f300p
+1017 | 27.9 Brandon Junction | 245p
+1100 | 32.0 Carberry {+ ♁} | 225p
+1250p | 54.1 Hallboro {+ ♁} | 1250p
+f1257p | 56.2 Osprey | f1243p
+110p | 60.3 Neepawa, Man {+ ♁} | b1230p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[note] For Equipment of Trains, see pages 1107-1110. (printed sideways beside Table 194)
+
+[table 196] Watrous-Young-Saskatoon-Prince Albert
+at: 0.68 0.255 0.96 0.44
+date: 1948-02-29
+clock: Mountain
+cols: 10 273 | 274 9
+kind 273,274 = mixed
+. AM | ^ LVE.] (M.T.) [ARR. | PM .
+. l950 | 0 Watrous, Sask. {+ ▲ ♁} | 550p .
+. 1035 | 13.9 lve Young {+ ♁} arr | 510p .
+. 1235p | 38.6 Meacham {+ ♁} | 335p .
+PM . | ^ | . PM
+. 130p | 53.2 arr Totzke {+ ♁} lve | 235p .
+---
+†1215p . | 0 lve Saskatoon {+ ♁} arr | . 400p
+1245p . | 13.9 Warman {+ ♁} | . 333p
+205p . | 54.3 arr Totzke lve | . †158p
+---
+PM . | ^ | . PM
+. 235p | 53.2 lve Totzke arr | 125p .
+. 345p | 69.4 arr Cudworth {+ ♁} lve | 1155 .
+. 345p | 69.4 lve Cudworth arr | 1055 .
+. 440p | 80.9 Wakaw {+ ♁} | 1010 .
+. 520p | 90.9 Domremy {+ ♁} | 920 .
+. 545p | 97.0 Hoey {+ ♁} | 900 .
+. 610p | 100.9 St. Louis | 845 .
+. 740p | 125.9 Prince Albert, Sask. {+ ♁} | n715 .
+. PM | ^ ARRIVE] [LEAVE | AM .
+
+[table 199] Saskatoon-Tichfield-Beechy-Whitebear-Kindersley
+at: 0.66 0.44 0.93 0.87
+date: 1948-02-29
+clock: Mountain
+cols: 293 27-302 | 301-28 294
+kind 293,302,301,294 = mixed
+. AM | ^ LV.] (Mt. time.) [AR. | PM .
+. a935 | 0 Saskatoon, Sask. {+ ♁} | b245p .
+. f1000 | 7.7 Hawker | f219p .
+. 1020 | 17.4 Vanscoy {+ ♁} | 202p .
+. 1040 | 26.1 Delisle {+ ♁} | 145p .
+. 1105 | 35.5 Donavon {+ ♁} | 121p .
+. 1121 | 42.8 Swanson {♁} | 105p .
+. 1135 | 49.4 Ardath {+ ♁} | 1250p .
+. 1150 | 56.0 Conquest {+ ♁} | 1235p .
+. 1255p | 72.3 MacRorie {+ ♁} | 1155 .
+. 107p | 77.2 ar Tichfield {+ ♁} lv | b1120 .
+---
+. PM | ^ LEAVE] [ARRIVE | AM .
+. a130p | 0 Tichfield | 1035 .
+. 245p | 9.1 Dunblane {+ ♁} | 1010 .
+. 320p | 17.9 Birsay {+ ♁} | 930 .
+. 340p | 22.7 Tullis | 855 .
+. 425p | 28.9 Lucky Lake {+ ♁} | 835 .
+. 445p | 33.8 Dudley | f800 .
+. 510p | 38.0 Demaine {+ ♁} | 740 .
+. 545p | 44.1 Beechy, Sask. {+ ♁} | b710 .
+. PM | ^ ARRIVE] [LEAVE | AM .
+---
+. a123p | 77.2 lve Tichfield arr | b1110 .
+. 209p | 98.9 Dinsmore {+ ♁} | 1020 .
+. 229p | 107.9 Wiseton {+ ♁} | 957 .
+. 244p | 115.3 Forgan {+ ♁} | 940 .
+. 303p | 120.8 Hughton {+ ♁} | 927 .
+. 320p | 126.4 Elrose {+ ♁} | 913 .
+. 342p | 133.8 Wartime {+ ♁} | 855 .
+. 416p | 146.5 Plato {+ ♁} | 822 .
+. 435p | 153.4 Richlea {+ ♁} | 805 .
+. a455p | 160.9 arr Eston {+ ♁} lve | b745 .
+---
+. u525p | 0 lve Eston arr | k720 .
+. 640p | 22.2 Lacadena {+ ♁} | 610 .
+AM . | ^ | . PM
+. u710p | 34.3 ar Whitebear {+} lv | k545 .
+---
+. PM | ^ | AM .
+h800 . | 0 lve Whitebear arr | . 400p
+850 . | 22.2 Lacadena | . 300p
+1130 . | 34.3 arr Eston lve | . 1230p
+---
+1230p o525p | 160.9 lve Eston arr | p715 1130
+100p 540p | 167.5 Snipe Lake | 655 1055
+130p 555p | 174.2 Madison {+ ♁} | 640 1030
+200p 610p | 180.7 Glidden {+ ♁} | 625 1005
+320p o655p | 197.2 Kindersley, Sask. {+ ♁} | p545 t900
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[note] {rail-auto} Rail-Auto Service available at this point.
+
+[table 200] Regina-Radville-Northgate
+at: 0.12 0.62 0.39 0.83
+date: 1948-02-29
+clock: Mountain
+cols: 308 70 | 307 69
+kind 308,70,307,69 = mixed
+kind 70,69 = motor car
+. AM | ^ LVE.] (M.T.) [ARR. | . PM
+. †910 | 0 Regina, Sask. {+ ♁} | . 645p
+. 954 | 18.8 Estlin {+ ♁} | . 556p
+. 1008 | 25.6 Gray {♁} | . 542p
+. 1022 | 32.6 Riceton {+ ♁} | . 528p
+. 1046 | 45.0 Lewvan {+ ♁} | . 504p
+. 1058 | 51.1 Colfax {+ ♁} | . 452p
+. 1136 | 69.8 ar Talmage {+ ♁} lv | . 414p
+. 1215p | 83.6 ar Weyburn lv | . †340p
+---
+. 1230p | 0 lv Weyburn {♁} ar | . 330p
+. f1250p | 5.9 Union Jack | . f310p
+. f1257p | 9.3 Grassdale | . f303p
+. f110p | 15.8 Clearfield | . f250p
+. f118p | 20.1 Dandonneau | . f242p
+PM . | ^ | PM .
+. 130p | 25.5 ar Radville {+ ♁} lv | . †230p
+---
+. PM | ^ | . PM
+l1255p . | 0 lv Weyburn {+ ♁} ar | 135p .
+= (double rules under columns 70 and 69)
+215p . | 13.8 lve Talmage arr | 1230p .
+300p [M] | 26.9 Griffin {♁} | 1145 [M]
+340p [348] | 38.5 Huntoon | 1100 [347]
+. PM | ^ | . AM
+425p . | 50.7 Benson {+ ♁} | 1020 .
+510p ♮620p | 63.8 Lampman {+ ♁} | b930 835
+PM . | ^ | AM .
+. 835p | 102.1 Northgate, Sask. {+ ♁} | . x700
+. PM | ^ AR.] (Mt. time.) [LV. | . AM
+
+[table 195] Dauphin-Neepawa-Beulah
+at: 0.39 0.645 0.67 0.875
+date: 1948-02-29
+clock: Central
+cols: 229 16 | 230 15
+kind 229,230 = mixed
+note 16 rows Osprey to Beulah, Man. = To Winnipeg. (printed sideways)
+note 15 rows Osprey to Beulah, Man. = From Winnipeg. (printed sideways)
+. AM | ^ LVE.] (C.T.) [ARR. | . PM
+. b830 | 0 Dauphin, Man. {+ ▲ ♁} | . 540p
+. f840 | 5.7 Paulson | . f525p
+. 856 | 10.6 Ochre River {+ ♁} | . 509p
+. 910 | 20.9 Makinak {+ ♁} | . 458p
+. 925 | 29.3 Laurier {+ ♁} | . 443p
+. 940 | 37.8 McCreary {+ ♁} | . 427p
+. 942 | 38.9 McCreary Junc | . 425p
+. 955 | 44.3 Norgate | . 413p
+. 1008 | 48.4 Kelwood {+ ♁} | . 403p
+. 1022 | 54.7 Riding Mountain | . 349p
+. 1036 | 60.6 Birnie | . 336p
+. 1048 | 65.9 Eden {+ ♁} | . 324p
+. f1103 | 71.7 Rossburn Junc | . f310p
+PM . | ^ | PM .
+. 1115 | 76.3 ar Neepawa {+ ♁} lv | . a300p
+. AM | ^ | . PM
+n135p . | 76.3 lve Neepawa arr | 1205p .
+f148p . | 80.4 Osprey | f1152 .
+240p . | 82.5 Hallboro {+ ♁} | 1145 .
+429p . | 110.2 Rapid City {+ ♁} | 910 .
+555p . | 125.2 Cardale {+ ♁} | 815 .
+626p . | 134.6 McConnell {+ ♁} | 735 .
+722p . | 145.9 Decker {+ ♁} | 625 .
+745p . | 150.1 Isabella {+ ♁} | 607 .
+810p . | 157.1 Beulah, Man. {+ ♁} | l540 .
+PM . | ^ ARRIVE] LEAVE | AM .
+
+[table 201] North Battleford-Carruthers
+at: 0.12 0.83 0.39 0.945
+date: 1948-02-29
+clock: Mountain
+cols: 299 | 300
+kind 299,300 = mixed
+AM | ^ LVE.] (Mt. time.) [ARR. | PM
+h820 | 0 North Battleford, Sask. {+ ♁} | 605p
+835 | 6.1 Battleford Junction | 545p
+935 | 13.9 Battleford {+ ♁} | 510p
+1145 | 47.0 Cut Knife {♁} | 230p
+1240p | 59.9 arr Carruthers, Sask. {+ ♁} lve | h140p

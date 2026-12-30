@@ -1,0 +1,389 @@
+format: 2
+page: rail_1147
+printed: 1137
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+† = Daily, except Sunday
+‡ = daily, except Saturday
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+f = flag stop
+g = Monday and Thursday
+k = Saturday only
+p = Wednesday and Saturday
+r = Sunday, Tuesday and Thursday
+t = Tuesday only
+u = Friday only
+v = daily, except Tuesday and Saturday
+x = daily, except Sunday and Wednesday
+y = Tuesday and Thursday
+z = Tuesday and Friday.
+● = Wednesday only.
+♮ = Thursday and Saturday.
+⁑ (printed like two dots over each other) = Monday, Wednesday, Thursday and Friday.
+■ = Motor train.
+# = Monday only.
+▲ = Restaurant or lunch counter.
++ = Coupon stations
+♁ = Telegraph stations.
+M = Mixed train.
+{rail-auto} = Rail-Auto Service available at this point.
+§ = ? not explained
+
+[table 203] Edmonton-Beaver River-Heinsburg
+at: 0.11 0.125 0.42 0.325
+date: 1948-02-29
+clock: Mountain
+cols: 126 125 96 | 95 126@2 125@2
+. . ‡PM | ^ LVE.] (M.T.) ARR. | PM . .
+. . 1230p | 0 Edmonton {+ ▲ ♁ rail-auto} | 200p . .
+. . 1242p | 3.1 North Edmonton {+ ♁} | 145p . .
+. . 128p | 22.4 Gibbons {+ ♁} | 1257p . .
+. . 228p | 49.9 Radway {+ ♁} | 1203p . .
+. . 329p | 71.4 Smoky Lake {+ ♁} | 1122 . .
+. . 410p | 86.8 Bellis {+ ♁} | 1040 . .
+. . 432p | 96.6 Vilna {+ ♁} | 1020 . .
+. . 505p | 111.5 Ashmont {+ ♁} | 950 . .
+. †AM . | ^ | . PM .
+. . 520p | 115.3 arr Abilene lve | 940 . .
+---
+. 950 535p | 115.3 lve Abilene arr | 925 440p .
+. 1015 640p | 127.0 St. Paul {+ ♁} | 900 ‡415p .
+. AM 725p | 146.4 Elk Point {+ ♁} | 810 PM .
+PM . . | ^ | . . AM
+= (double rules under column 125 and column 126)
+. . 810p | 166.8 ar Heinsburg {+} lv | †730 . .
+---
+‡535p [160] PM | 115.3 lve Abilene arr | AM [159] 925
+715p PM . | 152.2 ar Bonnyville {+ ♁} lv | . AM †800
+PM . . | ^ | . . AM
+. a745p . | 152.2 lve Bonnyville arr | . 740 .
+. 803p . | 158.5 Fort Kent | . 725 .
+. 845p . | 172.8 arr Beaver River lve | . b645 .
+
+[table 204] Mirror-Red Deer-Rocky Mountain House-Brazeau
+at: 0.11 0.33 0.42 0.51
+date: 1948-02-29
+clock: Mountain
+cols: M319 | M320
+kind M319,M320 = mixed
+a900 | 0 Mirror, Alta. {+ ♁} | 415p
+914 | 6.3 Alix {+ ♁} | 400p
+945 | 17.9 Haynes {+ ♁} | 324p
+1045 | 44.4 Red Deer Junction | 210p
+---
+1150 | 52.8 arr Red Deer {+ ♁} lve | 105p
+1225p | lve Red Deer arr | 1215p
+---
+155p | 44.4 Red Deer Junction | 1127
+230p | 59.4 Sylvan Lake {+ ♁} | 1052
+305p | 73.0 Eckville {+ ♁} | 1013
+335p | 84.9 Leslieville {+ ♁} | 945
+410p | 99.1 Rocky Mt. House {+ ♁} | 905
+600p | 139.9 Saunders {+ ♁} | 723
+700p | 157.5 ar Brazeau, Alta. {+ ♁} lv | b635
+
+[table 205] Edmonton-Camrose-Alliance
+at: 0.11 0.51 0.42 0.71
+date: 1948-02-29
+clock: Mountain
+cols: 88 342 | 87 341
+kind 342,341 = mixed
+note 88 rows Bretona to Armena = Via Tofield. (printed sideways in the column)
+note 87 rows Bretona to Armena = Via Tofield. (printed sideways in the column)
+PM AM | ^ LV.] (Mt. time.) [AR. | AM PM
+z515p g900 | 0 Edmonton, Alta. {+ ▲ ♁ rail-auto} | 1140 315p
+527p 915 | 3.1 North Edmonton {+ ♁} | 1127 255p
+- 943 | 16.3 Bretona | - 215p
+- 958 | 23.5 Looma | - 145p
+- 1013 | 31.1 New Sarepta | - 115p
+- 1027 | 37.7 Hay Lake {+ ♁} | - 1250p
+. 1042 | 44.4 Armena | . 1207p
+---
+635p . | 0 Tofield {+ ♁} | 1020 .
+f648p . | 5.6 Bardo | f958 .
+703p . | 12.0 Kingman {+ ♁} | 943 .
+718p . | 18.4 Dinant | 928 .
+---
+741p 1115 | 54.6 arr Camrose {+ ♁} lve | 910 1130
+745p 1220p | 54.6 lve Camrose arr | 905 1010
+819p 135p | 71.4 Kelsey {+ ♁} | 832 915
+833p 205p | 77.2 Rosalind {+ ♁} | 819 855
+902p 305p | 89.7 Heisler {+ ♁} | 753 815
+922p 345p | 98.6 Forestburg {+ ♁} | 733 745
+940p 420p | 106.2 Galahad {+ ♁} | 717 725
+1000p 450p | 114.3 Alliance, Alberta {+ ♁} | z700 p700
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 207] Canora-Yorkton
+at: 0.11 0.705 0.42 0.78
+date: 1948-02-29
+clock: Central
+cols: M260 | M259
+kind M260,M259 = mixed
+a955 | 0 Canora, Sask. {+ ♁} | 240p
+1230p | 41.7 arr Wroxton {+ ♁} lve | 1200p{Noon}
+120p | 41.7 lve Wroxton arr | 1110
+300p | 69.3 ar Yorkton, Sask. {+ ♁} lv | ♮935
+
+[table 212] Biggar-Oban-No. Battleford
+at: 0.11 0.78 0.42 0.855
+date: 1948-02-29
+clock: Mountain
+cols: M379 | M380
+kind M379,M380 = mixed
+t230p | 0 Biggar, Sask. {+ ▲ ♁} | 140p
+255p | 8.6 Oban | 115p
+425p | 26.3 Cando {+ ♁} | f1205p
+645p | 57.0 Battleford {+ ♁} | 930
+740p | 70.9 ar No. Battleford {+ ♁} lv | ●815
+
+[table 208] Edmonton-Camrose-Mirror-Calgary
+at: 0.42 0.115 0.645 0.33
+date: 1948-02-29
+clock: Mountain
+cols: 14 | 13
+AM | ^ LV.] (Mt. time.) [AR. | PM
+a830 | 0 Edmonton, Alta. {+ ▲ ♁ rail-auto} | 835p
+842 | 3.1 North Edmonton {+} | 823p
+948 | 37.7 Hay Lake {+ ♁} | 716p
+1040 | 54.6 Camrose {+ ♁} | 645p
+f1052 | 60.2 Battle | f630p
+1118 | 69.5 New Norway {+ ♁} | 609p
+1137 | 77.0 Ferintosh {+ ♁} | 554p
+1209p | 90.7 Bashaw {+ ♁} | 526p
+1235p | 101.5 arr Mirror {+ ♁} lve | 505p
+1255p | 101.5 lve Mirror arr | 445p
+109p | 107.6 Alix {+ ♁} | 430p
+145p | 122.9 Delburne {+ ♁} | 350p
+159p | 129.4 Lousana | 335p
+221p | 139.3 Elnora {+ ♁} | 315p
+233p | 144.9 Huxley {+ ♁} | 303p
+249p | 152.0 Trochu {+ ♁} | 249p
+313p | 161.7 Three Hills {+ ♁} | 228p
+345p | 174.7 Swalwell {+ ♁} | 153p
+358p | 180.9 Grainger {♁} | 139p
+423p | 193.5 Beiseker {+ ♁} | 116p
+545p | 232.1 Calgary Alta. {+ ♁ rail-auto} | b1200
+PM | ^ ARRIVE] [LEAVE | Noon
+
+[note] Additional Trains—Lvs. Camrose for Mirror M b11 20 a.m. Lvs. Mirror for Camrose M a7 30 a.m.
+
+[table said] Camrose-Mirror
+from: note
+cols: -
+kind #1 = mixed
+b1120 | lv Camrose
+
+[table said] Mirror-Camrose
+from: note
+cols: -
+kind #1 = mixed
+a730 | lv Mirror
+
+[table 209] Edmonton-Camrose-Stettler-Calgary
+at: 0.42 0.36 0.645 0.59
+date: 1948-02-29
+clock: Mountain
+cols: 26 | 25
+AM | ^ LVE.] (Mt. time.) [ARR. | PM
+b830 | 0 Edmonton, Alta. {+ ▲ ♁ rail-auto} | 640p
+842 | 3.1 North Edmonton {+} | 626p
+907 | 16.3 Bretona | 558p
+920 | 23.4 Looma | 543p
+935 | 31.1 New Sarepta | 528p
+948 | 37.1 Hay Lake {+ ♁} | 513p
+1001 | 44.7 Armena | 458p
+1040 | 54.6 Camrose {+ ♁} | 440p
+f1052 | 60.2 Battle | f415p
+1127 | 73.0 Edberg {+ ♁} | 338p
+1151 | 81.9 Meeting Creek {+ ♁} | 315p
+1216p | 91.6 Donalda {+ ♁} | 251p
+1238p | 101.1 Red Willow {+ ♁} | 229p
+110p | 111.6 Stettler {+ ♁} | 207p
+127p | 116.5 Warden {+ ♁} | 152p
+205p | 132.8 arr Big Valley {+ ♁} lve | 115p
+230p | 132.8 lve Big Valley arr | 1250p
+246p | 140.6 Scollard {♁} | 1233p
+301p | 147.5 Rumsey {+ ♁} | 1218p
+315p | 153.6 Rowley {+ ♁} | 1203p
+347p | 168.7 Munson Junc {♁} | 1127
+415p | 180.7 Drumheller {+ ♁} | 1050
+720p | 265.2 Calgary, Alta. {+ ♁ rail-auto} | a745
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 217] Hanna-Warden-Mirror
+at: 0.42 0.59 0.645 0.70
+date: 1948-02-29
+clock: Mountain
+cols: 321 | 322
+kind 321,322 = mixed
+AM | ^ (Mountain time.) | PM
+a810 | 0 lv Hanna, Alta {+ ♁} ar | 525p
+910 | 18.8 Scapa | 420p
+955 | 29.1 Endiang {+ ♁} | 350p
+1245p | 63.8 arr Warden {+ ♁} lve | 140p
+200p | 63.8 lve Warden arr | 1215p
+320p | 86.4 Alix {+ ♁} | 1045
+340p | 92.7 Mirror, Alta {+ ♁} | b1000
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 218] Edmonton-Athabaska
+at: 0.42 0.705 0.645 0.855
+date: 1948-02-29
+clock: Mountain
+cols: 97 313 | 98 314
+kind 313,314 = mixed
+. . | ^ LEAVE] [ARRIVE | . .
+PM AM | ^ (Mountain time.) | AM PM
+z510p g915 | 0 Edmonton {+ ▲ ♁ rail-auto} | 1030 210p
+612p 1120 | 26.0 Morinville {+ ♁} | 919 1225p
+633p 1205p | 36.4 Legal {+ ♁} | 854 1145
+656p 1245p | 44.3 Vimy | 835 1100
+709p 125p | 50.1 Clyde {+ ♁} | 820 1030
+836p 430p | 90.3 Colinton {+ ♁} | 649 730
+910p 515p | 98.0 Athabaska, Alta {+ ♁} | z630 p700
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 210] Edmonton-Whitecourt
+at: 0.645 0.12 0.96 0.235
+date: 1948-02-29
+clock: Mountain
+cols: 93 | 94
+kind 93,94 = motor car
+PM | ^ LVE.] (Mt. time.) [ARR. | AM
+v550p | 0 Edmonton, Alta. {+ ▲ ♁ rail-auto} | 1130
+622p | 11.4 St. Albert {+ ♁} | 1058
+716p | 35.8 Onoway {+ ♁} | 1012
+837p | 68.9 Sangudo {+ ♁} | 856
+856p | 75.3 Rochfort Bridge {+ ♁} | 836
+912p | 80.7 Mayerthorpe {+ ♁} | 821
+927p | 86.2 Greencourt | 808
+1025p | 109.5 Whitecourt, Alta. {+ ♁} | x715
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 211] Biggar-Loverna-Hemaruka
+at: 0.645 0.235 0.96 0.36
+date: 1948-02-29
+clock: Mountain
+cols: 257 267 | 258 268
+kind 257,267,258,268 = mixed
+Noon . | ^ LVE.] (Mt. time.) [ARR. | PM .
+⁑1200p . | 0 Biggar, Sask. {+ ▲ ♁} | 135p .
+110p . | 19.5 Springwater {+ ♁} | 1215p .
+320p . | 48.0 Dodsland {+ ♁} | 945 .
+530p . | 79.5 Smiley {+ ♁} | 730 .
+. AM | ^ | . PM
+700p . | 104.5 ar Loverna, Sask {+ ♁} lv | b600 .
+PM . | ^ | AM .
+. u800 | 104.5 lve Loverna arr | . 430p
+. 945 | 127.1 New Brigden {+ ♁} | . 315p
+. 1025 | 135.2 Sedalia {+ ♁} | . 235p
+. 1200p | 153.0 Hemaruka, Alta {+ ♁} | . u120p
+. Noon | ^ ARRIVE] LEAVE | . PM
+
+[table 213] Edson-Luscar-Mountain Park
+at: 0.645 0.365 0.96 0.49
+date: 1948-02-29
+clock: Mountain
+cols: 179 317 | 180 318
+kind 317,318 = mixed
+PM PM | ^ (Mountain time.) | AM PM
+r630p a1250p | 0 lve Edson, Alta. {+ ▲ ♁} arr | 1135 400p
+650p 125p | 10.0 Bickerdike | 1115 330p
+807p 325p | 47.0 arr Coalspur {+ ♁} lve | 950 b115p
+---
+. PM | ^ | . PM
+820p . | 47.0 lve Coalspur arr | 940 .
+925p . | 69.0 Leyland {+ ♁} | 835 .
+---
+955p . | 74.1 arr Luscar lve | a810 .
+---
+1045p . | 71.0 Cadomin {+ ♁} | 715 .
+1110p . | 78.0 Mountain Park, Alta. {+ ♁} | a650 .
+PM . | ^ ARRIVE] [LEAVE | AM .
+
+[table 213a] Coalspur-Foothills
+at: 0.645 0.49 0.96 0.56
+date: 1948-02-29
+clock: Mountain
+cols: M317 | M318
+kind M317,M318 = mixed
+a345p | 0 Coalspur, Alta. {+ ♁} | 1245p
+f445p | 10 Sterco {+ ♁} | f1140
+515p | 13 ar Foothills, Alta. {♁} lv | b1100
+
+[table 214] Carrot River-Ridgedale-Melfort-Humboldt
+at: 0.645 0.56 0.96 0.68
+date: 1948-02-29
+clock: Mountain
+cols: 266 276 336 | 275 388
+kind 266,276,336,275,388 = mixed
+PM . AM | ^ LVE.] (Mt. time.) [ARR. | PM PM
+u1230p . ●400 | 0 Carrot River {+ ♁} | 510p 400p
+231p . 545 | 29.2 Ridgedale, Sask {+ ♁} | 320p 231p
+. AM . | ^ | . .
+410p . 730 | 54.0 arr Melfort {+ ♁} lve | 120p a120p
+PM . AM | ^ | . PM
+. p840 . | 54.0 lve Melfort arr | 1132 .
+. 930 . | 68.6 Pathlow {+ ♁} | 1035 .
+. 1010 . | 76.7 St. Brieux {+} | 1005 .
+. 1125 . | 93.8 Lake Lenore {+ ♁} | 855 .
+. 1225p . | 109.4 Humboldt, Sask {+ ♁} | y800 .
+. PM . | ^ ARRIVE] [LEAVE | AM .
+
+[note] Additional Trains—Leave Melfort u8 40 a.m., arrive Humboldt 11 40 a.m. Leave Melfort §1 20 a.m., arrive Carrot River 4 00 a.m. Leave Humboldt u4 00 p.m., arrive Melfort 7 10 p.m. Leave Carrot River #4 25 a.m., b12 45 p.m., arrive Melfort 6 40 a.m., 3 00 p.m.
+
+[table said] Melfort-Humboldt
+from: note
+cols: -
+u840 | lv Melfort
+1140 | ar Humboldt
+
+[table said] Melfort-Carrot River
+from: note
+cols: -
+§120 | lv Melfort
+400 | ar Carrot River
+
+[table said] Humboldt-Melfort
+from: note
+cols: -
+u400p | lv Humboldt
+710p | ar Melfort
+
+[table said] Carrot River-Melfort
+from: note
+cols: - -
+#425 b1245p | lv Carrot River
+640 300p | ar Melfort
+
+[table 215] Hanna-Wardlow
+at: 0.645 0.74 0.96 0.83
+date: 1948-02-29
+clock: Mountain
+cols: M328 | M327
+kind M328,M327 = mixed
+t815 | 0 Hanna, Alta {+ ♁} | 550p
+830 | 4.6 Medicine Hat Junc | 535p
+1010 | 30.2 Sunnynook {+ ♁} | 250p
+f1130 | 50.9 Cessford | f125p
+1155 | 58.3 ar Wardlow, Atla. lv | t100p
+
+[table 216] Vegreville-Camrose
+at: 0.11 0.855 0.34 0.945
+date: 1948-02-29
+clock: Mountain
+cols: 338 | 337
+kind 338,337 = mixed
+AM | ^ LVE.] (Mt. time.) [ARR. | PM
+b600 | 0 Vegreville, Alberta {+ ♁} | 520p
+730 | 23.9 Ryley {+} | 330p
+825 | 36.5 Roundhill {+ ♁} | 155p
+920 | 50.1 Camrose, Alberta {+ ♁} | a100p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[note] Table 219. Canadian National Ferry Service for Freight. Car barge service is provided for freight between Port Mann and the following points: ⊙Bamberton, ⊙Chemainus, ⊙James Island, ⊙Cowichan Bay, ⊙Ogden Point Dock and Victoria. ⊙ Carload freight only.

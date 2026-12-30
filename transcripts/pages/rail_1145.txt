@@ -1,0 +1,299 @@
+format: 2
+page: rail_1145
+printed: 1135
+kind: timetable
+company: Canadian National Railways
+text: Grand Trunk Railway System
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+a = Monday, Wednesday and Friday.
+b = Tuesday, Thursday and Saturday.
+c = Monday only.
+d = Tuesday only.
+e = Thursday and Saturday.
+f = Flag stop.
+h = Thursday only.
+i = Sunday, Tuesday and Thursday.
+k = Saturday only.
+o = Wednesday only.
+r = Tuesday and Thursday.
+x = Daily, except Saturday and Sunday.
+y = Tuesday and Saturday.
+z = Stops on signal for revenue passengers only.
+♮ = Friday only.
+⊡ = Autobus between Ranier and International Falls.
+■ = Motor train.
+# = Monday and Thursday.
+▲ = Restaurant or lunch counter.
++ = Coupon stations.
+♁ = Telegraph stations.
+M = Mixed train.
+
+[table 180] Winnipeg-Dauphin-Swan River-Prince Albert and North Battleford
+at: 0.11 0.12 0.40 0.645
+date: 1948-02-29
+clock: Central; Mountain from Hudson Bay Junction westward
+cols: 239 15 | 16 240
+kind 239,240 = mixed
+AM AM | ^ LEAVE] (C.T.) [ARRIVE | PM PM
+. a1035 | 0 Winnipeg, Man. {▲ + ♁ rail-auto} | b330p .
+. 1220p | 55.0 Portage la Prairie {+ ♁} | 143p .
+. 114p | 82.5 Muir {♁} | 1248p .
+. 226p | 109.6 Hallboro {+ ♁} | 1145 .
+. 300p | 115.8 Neepawa {+ ♁} | 1130 .
+. f310p | 120.4 Rossburn Junction | f1103 .
+. 324p | 126.2 Eden {+ ♁} | 1048 .
+. 336p | 131.5 Birnie {♁} | 1036 .
+. 349p | 137.4 Riding Mountain | 1022 .
+. 403p | 143.7 Kelwood {+ ♁} | 1008 .
+. 413p | 147.8 Norgate | 955 .
+. 427p | 154.3 McCreary {+ ♁} | 940 .
+. 443p | 162.8 Laurier {+ ♁} | 925 .
+. 458p | 171.2 Makinak {+ ♁} | 910 .
+. 509p | 181.5 Ochre River {+ ♁} | 856 .
+. f525p | 186.4 Paulson | f840 .
+AM . | ^ | . PM
+. 540p | 192.1 arr Dauphin {+ ♁} lv | 830 .
+b900 555p | 192.1 lv Dauphin ar | 815 140p
+930 617p | 200.4 Valley River | 749 110p
+955 637p | 208.0 Sifton {+ ♁} | 732 1250p
+1110 720p | 224.6 Ethelbert {+ ♁} | 657 1155
+330p 936p | 282.0 Minitonas {+ ♁} | 456 810
+405p 1000p | 293.3 arr Swan River {+ ♁} lv | 430 a730
+PM . | ^ | . AM
+= (double rule under column 239 and column 240)
+. 1020p | 293.3 lv Swan River ar | 410 .
+. 1046p | 303.0 Bowsman {+ ♁} | 346 .
+. 1111p | 314.7 Birch River {+ ♁} | 321 .
+. a1135p | 324.2 Novra | f259 .
+[■77-] b1232 | 343.7 Baden | f202 .
+[71-] 105 | 360.0 National Mills | 122 [Motor]
+[75] 114 | 363.2 Westgate, Man. | f114 [78]
+AM . | ^ | . AM
+. 230 | 394.3 ar Hudson Bay Jn. (C.T.) {+} lv | b1205 .
+c115 315 | 394.3 lv Hudson Bay Jn. (M.T.) {♁} ar | a1020p §635
+a535 535 | 453.5 Crooked River {+ ♁} | x746p 215
+607 607 | 467.1 Tisdale {+ ♁} | 713p 146
+618 618 | 472.7 Valparaiso {+ ♁} | 655p 130
+632 632 | 479.4 Star City {+ ♁} | 641p 116
+720 720 | 493.0 Melfort {+ ♁} | 615p 1250
+737 737 | 501.3 Beatty {+ ♁} | 533p 1230
+759 759 | 511.7 Kinistino {+ ♁} | 510p §1207
+812 812 | 517.8 Weldon {+ ♁} | 457p k1154p
+823 823 | 522.7 Brancepeth {+ ♁} | 446p 1143p
+838 838 | 529.9 Birch Hills {+ ♁} | 426p 1123p
+a935 b935 | 555.4 ar Prince Albert, Sask. {+} lv | x335p k1030p
+---
+PM AM | ^ LEAVE] [ARRIVE | PM [176]
+a1245p . | 555.4 Prince Albert {♁} | r305p 405p
+140p . | 584.1 Shellbrook {+ ♁} | 200p 256p
+155p . | 591.3 Parkside {+ ♁} | 140p 237p
+230p . | 605.1 Leask {+ ♁} | 109p 207p
+245p . | 612.1 Marcelin {+ ♁} | 1253p 152p
+305p . | 619.8 Blaine Lake {+ ♁} | 1235p 135p
+330p . | 629.3 Krydor {+ ♁} | 1157 112p
+405p . | 642.3 Hafford {+ ♁} | 1125 1240p
+430p . | 651.1 Speers {+ ♁} | 1104 1219p
+445p . | 657.8 Richard {+ ♁} | 1046 1201p
+500p . | 664.3 Lilac | 1032 1147
+520p . | 672.2 Denholm {+ ♁} | 1016 1131
+f535p . | 679.7 Brada | f958 f1113
+545p . | 686.6 North Battleford, Sask. {+ ♁} | r945 k1100
+PM . | ^ ARRIVE] [LEAVE | AM AM
+
+[note] Additional Trains—Leave Hudson Bay Junction ♮6 10 a.m., arrive Melfort 11 40 a.m. Leave Melfort ♮4 30 p.m., arrive Hudson Bay Junction 9 35 p.m. Leave Melfort M b4 20 p.m., arrive Prince Albert 7 05 p.m. Leave Prince Albert M a8 30 a.m., arrive Melfort 11 55 a.m. For additional service Winnipeg and Dauphin, see Table 168.
+
+[table said] Hudson Bay Junction-Melfort
+from: note
+cols: -
+♮610 | lv Hudson Bay Junction
+1140 | ar Melfort
+
+[table said] Melfort-Hudson Bay Junction
+from: note
+cols: -
+♮430p | lv Melfort
+935p | ar Hudson Bay Junction
+
+[table said] Melfort-Prince Albert
+from: note
+cols: -
+kind #1 = mixed
+b420p | lv Melfort
+705p | ar Prince Albert
+
+[table said] Prince Albert-Melfort
+from: note
+cols: -
+kind #1 = mixed
+a830 | lv Prince Albert
+1155 | ar Melfort
+
+[table 182] Sturgis-Kelvington
+at: 0.40 0.12 0.77 0.21
+date: 1948-02-29
+clock: Central
+cols: 247 243 | 248 244
+kind 247,243,248,244 = mixed
+PM PM | ^ LVE.] (C.T.) [ARR. | Noon PM
+a445p b140p | 0 Sturgis, Sask. | 1200 310p
+510p 215p | 6.3 Preeceville {+ ♁} | 1135 240p
+650p 420p | 34.0 Lintlaw {+ ♁} | 950 1230p
+735p 530p | 47.7 Kelvington, Sask {+ ♁} | b900 a1125
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 182a] Sturgis-Swan River
+at: 0.40 0.21 0.77 0.32
+date: 1948-02-29
+clock: Central
+cols: 65 248 | 247 66
+kind 248,247 = mixed
+PM PM | ^ LVE.] (C.T.) [ARR. | PM PM
+a455p b135p | 0 Sturgis, Sask | 320p 1255p
+517p 200p | 7.9 Stenen {+ ♁} | 235p 1233p
+551p 250p | 20.6 Norquay {+ ♁} | 130p 1200
+642p 405p | 39.4 Arran, Sask {+ ♁} | 1125 1108
+701p 440p | 46.9 Benito, Man. {+ ♁} | 1045 1049
+732p 540p | 59.3 Kenville {+ ♁} | 945 1018
+755p 615p | 67.5 Swan River, Man {+ ♁} | a900 b955
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 183] Hudson Bay Ry., The Pas-Churchill
+at: 0.40 0.32 0.77 0.45
+date: 1948-02-29
+clock: Central
+cols: M3 M1 | M2 M4
+kind M3,M1,M2,M4 = mixed
+AM PM | ^ LEAVE] (C.T.) [ARRIVE | AM PM
+h900 d230p | 0 The Pas, Man. {+ ♁} | ♮930 o200p
+h330p d800p | 136.4 ar Wabowden {+ ♁} lv | ♮400 o730
+♮1000 d845p | 136.4 lv Wabowden ar | h1145p c630p
+♮730p o545 | 326.1 arr Gillam {+ ♁} lv | h315p c900
+k830 o645 | 326.1 lv Gillam ar | h230p §500p
+k1225p o1000 | 412.0 arr Herchmer lv | h1122 §125p
+k430p o215p | 509.8 Churchill, Man {+ ♁} | h715 §900
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[equipment] The Pas-Churchill
+Nos. 1 and 2 | Buffet Parlor Car; 12 Sec. 1 D.R. Sleeping Car; Coaches
+Nos. 3 and 4 | Coaches only
+
+[table 184] Winnipeg-Morris-Somerset-Emerson-Sprague
+at: 0.40 0.45 0.96 0.66
+date: 1948-02-29
+clock: Central
+cols: 86 8 192 14 208 | 7 191 207 13 85
+kind 192,208,191,207 = mixed
+PM PM AM AM AM | ^ (Central time.) | AM PM PM PM AM
+♮520p *700p #1105 *850 a830 | 0 lv Winnipeg, Man. {+ ♁ rail-auto} ar | 900 230p 430p 940p 1030
+530p 710p 1125 900 920 | 2.7 Portage Junction {♁} | 850 205p 405p 930p 1020
+606p z740p 1220p z928 1013 | 23.1 Ste. Agathe {+ ♁} | z822 110p 311p z857p 940
+637p 807p 105p 956 1105 | 40.0 arr Morris {+ ♁} lv | 758 1215p 227p 828p 905
+---
+743p . 250p . . | 65.8 Roland {+ ♁} | . 1020 . . 805
+803p . 318p . . | 73.7 Rosebank {+ ♁} | . 950 . . 744
+818p . 350p . . | 79.6 Miami {+ ♁} | . 930 . . 730
+902p . 455p . . | 94.3 Altamont {+ ♁} | . 825 . . 646
+920p . 530p . . | 102.0 Somerset, Man {+ ♁} | . y800 . . ♮630
+PM . PM . . | ^ ARRIVE] [LEAVE | . AM . . AM
+---
+. 807p . 956 1105 | 40.0 lv Morris arr | 758 . 227p 828p .
+. 817p . z1006 1124 | 46.3 St. Jean Baptiste {+ ♁} | 746 . 207p z817p .
+. 831p . z1019 1144 | 55.5 Letellier {+ ♁} | 733 . 139p z803p .
+. 853p . 1035 1205p | 64.8 Emerson Junction {+ ♁} | 720 . 115p *750p .
+. 858p . AM 1220p | 66.1 arr Emerson {+ ♁} lv | *703 . 1205p PM .
+. PM . . 1255p | 66.1 lv Emerson arr | AM . 1135 . .
+. . . . 140p | 76.4 Ridgeville {+ ♁} | . . 1105 . .
+. . . . 445p | 126.7 Piney {+ ♁} | . . 850 . .
+. . . . 545p | 143.5 Sprague, Man. {+} | . . b800 . .
+. . . . PM | ^ ARRIVE] [LEAVE | . . AM . .
+note 8 rows Emerson to Sprague = G.N. Ry. Train. (printed sideways below Emerson)
+note 14 rows Emerson to Sprague = N.P. Ry. Train. (printed sideways below Emerson Junction)
+note 7 rows Emerson to Sprague = G.N. Ry. Train. (printed sideways below Emerson)
+note 13 rows Emerson to Sprague = N.P. Ry. Train. (printed sideways below Emerson Junction)
+[note] Printed sideways beside Table 184, with a car sign: {rail-auto} Rail-Auto Service available at this point.
+
+[table 187] Prince Albert-Paddockwood
+at: 0.11 0.69 0.51 0.75
+date: 1948-02-29
+clock: Mountain
+cols: M279 | M280
+kind M279,M280 = mixed
+h800 | 0 lv Prince Albert, Sask. (M.T.) {+} arr | 130p
+f840 | 8.4 White Star | 1250p
+f920 | 16.5 Henribourg | 1200p{Noon}
+1000 | 24.7 arr Paddockwood, Sask. lv | h1100
+
+[table 189] Winnipeg-Fort Frances-Duluth
+at: 0.11 0.745 0.51 0.945
+date: 1948-02-29
+clock: Central
+cols: 20 | 19
+†630p | 0 lv Winnipeg (C.T.) {+ ♁ rail-auto} ar | ¶945
+¶225 | 207.8 arr Ft. Frances {+ ♁} lv | ¶200
+---
+†500p | 0 lv Port Arthur, Ont. {+ ♁ rail-auto} ar | ¶1030
+†517p | 3.8 lv Ft. William {+ ♁ rail-auto} ar | 1015
+¶110 | 230.3 arr Ft. Frances {+ ♁} lv | ¶250
+---
+¶300 | 207.8 lv Fort Frances {+ ▲ ♁} arr | ¶135
+= (International Falls ⊡)
+330 | 210.6 Ranier, Minn {+ ♁} | 125
+- | 211.4 Falls Junction | -
+347 | 219.5 Ericsburg | 1248
+401 | 227.1 Ray {+ ♁} | 1234
+f427 | 242.0 Kinmount | f1209
+458 | 259.8 Orr {+ ♁} | 1137p
+509 | 265.8 Gheen {+} | 1124p
+528 | 275.8 Cook (Lake Vermilion) {+ ♁} | 1102p
+538 | 281.9 Angora {+ ♁} | 1052p
+625 | 303.0 Virginia {+ ♁} | 1010p
+f744 | 343.8 Taft {+ ♁} | f840p
+822 | 364.5 Harney {♁} | 802p
+848 | 376.3 West Duluth {+ ♁} | 733p
+¶905 | 380.6 ar Duluth, Minn. (C.T.) {+ ♁} lv | †715p
+
+[table 190] Winnipeg-Neepawa-Russell-Yorkton-Parkerview
+at: 0.51 0.69 0.96 0.945
+date: 1948-02-29
+clock: Central
+cols: 260 255 263 15-47 | 48-16 259 256 264
+kind 260,255,263,259,256,264 = mixed
+. . . AM | ^ LVE.] (Cent. time.) [ARR. | PM . . .
+. . . a1035 | 0 Winnipeg, Man {+ ▲ rail-auto} | 330p . . .
+. . . 1220p | 55.0 Portage la Prairie {+ ♁} | 143p . . .
+---
+. . . a320p | 115.8 lv Neepawa, Man {+ ♁} ar | 1055 . . .
+. . . 330p | 120.2 Rossburn Junction | 1043 . . .
+. . . 405p | 135.4 Bethany {♁} | 1008 . . .
+. . . 417p | 140.2 Clanwilliam {+ ♁} | 956 . . .
+. . . 449p | 151.0 Erickson {+ ♁} | 930 . . .
+. . . 526p | 165.7 Sandy Lake {+ ♁} | 858 . . .
+. . . 546p | 173.0 Elphinstone {+ ♁} | 843 . . .
+. . . 603p | 181.1 Menzie | 825 . . .
+. . . 618p | 185.7 Oakburn {+ ♁} | 814 . . .
+. . . 634p | 192.7 Vista | 759 . . .
+. . . 653p | 198.8 Rossburn {+ ♁} | 746 . . .
+. . . 710p | 204.1 Birdtail | 734 . . .
+. AM . . | ^ | . . PM .
+. . . 736p | 212.7 Angusville {+ ♁} | 715 . . .
+. b800 . 810p | 224.4 Russell {+ ♁} | b650 . 410p .
+. . . PM | ^ | AM . . .
+. 845 . . | 240.8 Shellmouth {+ ♁} | . . 305p .
+. 910 . . | 248.3 Dropmore, Man. | . . 225p .
+. 940 . . | 257.2 MacNutt, Sask. {+ ♁} | . . 150p .
+PM . . . | ^ | . AM . .
+. 1010 . . | 265.3 Calder {+ ♁} | . . 115p .
+a120p 1115 . . | 272.9 Wroxton {+ ♁} | . 1110 1240p .
+. . AM . | ^ | . . . PM
+300p 1250p . . | 300.5 arr Yorkton {+ ♁} lv | . e935 a930 .
+PM PM . . | ^ | . AM AM .
+. . d910 . | 300.5 lv Yorkton arr | . . . 245p
+. . 1005 . | 316.1 Willowbrook {+ ♁} | . . . 155p
+. . 1115 . | 338.4 Parkerview, Sask. | . . . d1230p
+. . AM . | ^ ARR.] (Cent. time.) [LVE. | . . . PM
