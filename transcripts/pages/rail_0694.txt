@@ -1,0 +1,92 @@
+format: 2
+page: rail_0694
+printed: 684
+kind: timetable
+company: Frisco (St. Louis-San Francisco Railway)
+text: Condensed Freight Schedules
+
+[note] Freight schedules. All trains shown run daily. The weekday after each time is that of an example journey.
+
+[table Saint Louis, to and from Southwest]
+at: 0.12 0.34 0.93 0.58
+date: 1948-02
+text: Headed: No. 35 and connections, No. 37 and connections, and so on for every column
+kind 35,37,31,33,32,34,38,30,536 = freight
+cols: 35 37 31 33 | 32 34 38 30 536
+130p{Mon} 730p{Mon} 900p{Mon} 1130p{Mon} | lv St. Louis ar | 700p{Tue} 845p{Tue} 230p{Tue} 400{Wed} 400{Wed}
+800p{Mon} 210{Tue} 400{Tue} 850{Tue} | ar Springfield lv | 1115{Tue} 945{Tue} 615{Tue} 645p{Tue} 645p{Tue}
+1045p{Mon} 335{Tue} 615{Tue} 1145{Tue} | ar Monett lv | 915{Tue} 700{Tue} 415{Tue} 445p{Tue} 445p{Tue}
+---
+930{Tue} 930{Tue} 930{Tue} . | ar Joplin lv | 300{Tue} . . . .
+---
+630{Tue} 830{Tue} 1130{Tue} 630p{Tue} | ar Tulsa lv | 200{Tue} . 915p{Mon} 1000{Tue} 1000{Tue}
+---
+. 930{Tue} 130p{Tue} 810p{Tue} | lv Tulsa ar | 1215{Tue} . 800p{Mon} 900{Tue} 630{Tue}
+. 345p{Tue} 930p{Tue} 400{Wed} | ar Sherman lv | . . 100p{Mon} 200{Tue} 1030p{Mon}
+. 800p{Tue} 230{Wed} 800{Wed} | ar Dallas lv | . . . 730p{Mon} .
+. 900p{Tue} 330{Wed} 900{Wed} | ar Ft. Worth lv | . . 830{Mon} 930p{Mon} .
+---
+. 130p{Tue} . 300{Wed} | ar Oklahoma City lv | 915p{Mon} . . 400{Tue} .
+. 500{Wed} . 500{Thu} | ar Quanah lv | . . . 500p{Mon} .
+---
+. . 720p{Tue} 720p{Tue} | lv Tulsa ar | 130{Tue} . 135p{Mon} . .
+. . 130{Wed} 130{Wed} | ar Enid lv | 630p{Mon} . 630{Mon} . .
+. . 800{Wed} 800{Wed} | ar Avard lv | 900{Mon} . . . .
+---
+1150p{Mon} . . 330p{Tue} | lv Monett ar | 600{Tue} . . . .
+600{Tue} . . 830p{Tue} | ar Ft. Smith lv | 930p{Mon} . . . .
+700p{Tue} . . . | ar Paris lv | 900{Mon} . . . .
+530p{Wed} . . 530p{Wed} | ar Hope lv | . . 920{Sun} . .
+---
+1205{Tue} . . 230p{Tue} | lv Monett ar | . 415{Tue} . 1230p{Tue} .
+645{Tue} . . 710p{Tue} | ar Cherryvale lv | . 830p{Mon} . 415{Tue} .
+730{Tue} . . 735p{Tue} | ar Neodesha lv | . 730p{Mon} . 300{Tue} .
+700p{Tue} . . 300{Wed} | ar Wichita lv | . 930{Mon} . 900p{Mon} .
+1100{Wed} . . 1100{Wed} | ar Ellsworth lv | . . . 200p{Mon} .
+
+[table Kansas City, to and from Southwest]
+at: 0.12 0.61 0.93 0.77
+text: Headed: No. 133 and connections, and so on for every column
+kind 133,137,139,138,132,130,536 = freight
+cols: 133 137 139 | 138 132 130 536
+940{Mon} 720p{Mon} 835p{Mon} | lv Kansas City ar | 900{Tue} 520p{Tue} 900p{Tue} 900p{Tue}
+1220p{Mon} 1000p{Mon} 1124p{Mon} | ar Ft. Scott lv | 450{Tue} 130p{Tue} 515p{Tue} 515p{Tue}
+---
+. 300{Tue} . | ar Joplin lv | . 930{Tue} . .
+---
+710p{Mon} . 700{Tue} | ar Tulsa lv | 915p{Mon} 200{Tue} 1000{Tue} 1000{Tue}
+---
+400{Tue} . 345p{Tue} | ar Sherman lv | 100p{Mon} . 200{Tue} 1030p{Mon}
+800{Tue} . 800p{Tue} | ar Dallas lv | . . 730p{Mon} .
+900{Tue} . 900p{Tue} | ar Ft. Worth lv | 830{Mon} . 930p{Mon} .
+---
+300{Tue} . 130p{Tue} | ar Oklahoma City lv | . 915p{Mon} 400{Tue} .
+. . 500{Wed} | ar Quanah lv | . . 500p{Mon} .
+---
+700p{Mon} . 1030{Tue} | ar Neodesha lv | 620p{Mon} 300{Tue} . .
+300{Tue} . 700p{Tue} | ar Wichita lv | 930{Mon} 900p{Mon} . .
+1100{Tue} . 1100{Wed} | ar Ellsworth lv | . 200p{Mon} . .
+---
+600{Tue} 830p{Tue} . | ar Ft. Smith lv | . 930p{Mon} . .
+
+[table Kansas City and St. Louis, to and from Southeast]
+at: 0.12 0.80 0.93 0.93
+text: Headed: No. 237 and conns., and so on; No. 131 First Sec. and conns., No. 131 Secd. Sec. and conns.
+note 131 = First Sec.
+note 131@2 = Secd. Sec.
+kind 237,835,131,131@2,135,136,134,238,832,834 = freight
+cols: 237 835 131 131@2 135 | 136 134 238 832 834
+. . 830p{Mo} 1130p{Mo} 932{Mo} | lv Kansas City ar | 520p{We} 400{We} . . .
+. . 400{Tu} 645{Tu} 500p{Mo} | ar Springfield lv | 915{We} 700p{Tu} . . .
+---
+. . 500{Tu} 730{Tu} 700p{Mo} | lv Springfield ar | 800{We} 600p{Tu} . . .
+. . 245p{Tu} 530p{Tu} 730{Tu} | ar Memphis lv | 830p{Tu} 545{Tu} . . .
+---
+. 830p{Mo} . . . | lv St. Louis ar | . . . 700{We} 1159p{Tu}
+. 650{Tu} . . . | ar Memphis lv | . . . 830p{Tu} 1000{Tu}
+---
+1000p{Mo} 830{Tu} 345p{Tu} 800p{Tu} 830{Tu} | lv Memphis ar | 610p{Tu} 445{Tu} 1115{Tu} 610p{Tu} 445{Tu}
+---
+1100p{Tu} 130{We} 1100p{We} 1100p{Tu} 130p{We} | ar Pensacola lv | 700p{Mo} . . 700p{Mo} .
+---
+1130{Tu} 730p{Tu} 300{We} 500{We} 730p{Tu} | ar Birmingham lv | 500{Tu} 700p{Mo} 930p{Mo} 500{Tu} 700p{Mo}
