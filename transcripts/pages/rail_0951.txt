@@ -1,0 +1,232 @@
+format: 2
+page: rail_0951
+printed: 941
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+text: New, fast daily train between Chicago and California. 48 3/4 hours to Los Angeles, 55 1/4 hours to San Francisco. THE GRAND CANYON. Non extra fare
+text: TABLE D. CHICAGO, KANSAS CITY AND CALIFORNIA
+
+[signs]
+f = Flag stop.
+♯ = Stops to receive revenue passengers for Barstow and beyond and discharge revenue passengers from Belen and beyond.
+♮ = Stops to receive revenue passengers for Belen and beyond and discharge revenue passengers from Barstow and beyond.
+● = Passengers from San Diego, Del Mar, Oceanside and Santa Ana destined Williams; also Belen and beyond who wish to use train No. 24 transfer from No. 73 at Fullerton 147 p.m. to train No. 24 leaving Fullerton 205 p.m.
+■ = Via train No. 60 San Francisco to Bakersfield, then train No. 24 Bakersfield to Barstow.
+√ = Via train No. 23 Barstow to Bakersfield, then train No. 61 Bakersfield to San Francisco—No. 23 arrives Bakersfield 10 50 a.m., No. 61 leaves Bakersfield 11 20 a.m.
+SuMoTuWeThFrSa = example day column "By Days": the day of the week at this station, for a start on each day of the week
+MoTuWeThFrSaSu = example day column "By Days", one day later
+TuWeThFrSaSuMo = example day column "By Days", two days later
+
+[table D-23] WEST—VIA CLOVIS AND BELEN. No. 23—The Grand Canyon—Non Extra Fare
+at: 0.10 0.24 0.51 0.54
+clock: Central to Clovis; Mountain from Clovis to Ash Fork; Pacific from Needles
+cols: | 23 Ex
+reads: down
+days: | Dly -
+kind Ex = example day
+| 0 lv Chicago (Cent. time) (A.T.&S.F.) | 1201p SuMoTuWeThFrSa
+| 451 ar Kansas City {ditto} | 915p SuMoTuWeThFrSa
+---
+| 451 lv Kansas City (A. T. & S. F.) | 945p SuMoTuWeThFrSa
+| 563 lv Emporia {ditto} | 1145p SuMoTuWeThFrSa
+| 636 lv Newton {ditto} | 110 MoTuWeThFrSaSu
+| 663 lv Wichita {ditto} | 205 MoTuWeThFrSaSu
+| 698 lv Wellington {ditto} | 320 MoTuWeThFrSaSu
+| 804 lv Waynoka {ditto} | 525 MoTuWeThFrSaSu
+| 913 lv Canadian (P. & S. F.) | 735 MoTuWeThFrSaSu
+| 1010 lv Amarillo {ditto} | 940 MoTuWeThFrSaSu
+| 1114 ar Clovis (Central time) (A.T.&S.F.) | 1140 MoTuWeThFrSaSu
+| 1114 lv Clovis (Mount. time) {ditto} | 1055 MoTuWeThFrSaSu
+| 1354 lv Belen {ditto} | 355p MoTuWeThFrSaSu
+| 1686 lv Flagstaff {ditto} | ♯1002p MoTuWeThFrSaSu
+| 1719 ar Williams {ditto} | 1100p MoTuWeThFrSaSu
+---
+| 1719 lv Williams (M. T.) (A. T. & S. F.) | 1120p MoTuWeThFrSaSu
+| 1742 ar Ash Fork (Mount. time) {ditto} | 1210 TuWeThFrSaSuMo
+| 1918 ar Needles (Pacific time) {ditto} | 235 TuWeThFrSaSuMo
+| 2086 ar Barstow {ditto} | 600 TuWeThFrSaSuMo
+| 2167 ar San Bernardino {ditto} | 840 TuWeThFrSaSuMo
+| 2177 ar Riverside {ditto} | 905 TuWeThFrSaSuMo
+| 2214 ar Fullerton {ditto} | f951 TuWeThFrSaSuMo
+| 2239 ar Los Angeles {ditto} | 1040 TuWeThFrSaSuMo
+
+[table D-STL-W] St. Louis to Kansas City (connections, printed within the Westbound table)
+at: 0.10 0.30 0.51 0.32
+clock: Central
+cols: | - - -
+reads: down
+note #1 = (Mo. Pac.)
+note #2 = (Wabash)
+note #3 = (GM&O-Burl.)
+| lv St. Louis | 400p 400p 1215p
+| ar Kansas City | 900p 900p 535p
+
+[table D-GC-W] Williams and Grand Canyon (printed within the Westbound table)
+at: 0.10 0.44 0.51 0.47
+clock: Mountain
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+| 0 lv Williams (A. T. & S. F.) | 415 TuWeThFrSaSuMo
+| 64 ar Grand Canyon {ditto} | 700 TuWeThFrSaSuMo
+---
+| 0 lv Grand Canyon (A. T. & S. F.) | 800p MoTuWeThFrSaSu
+| 64 ar Williams {ditto} | 1020p MoTuWeThFrSaSu
+
+[table D-CONN-W] CONNECTING TRAINS (Westbound)
+at: 0.10 0.55 0.51 0.74
+clock: as marked (C.T., M.T., P.T.)
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+| 0 lv Oklahoma City (C.T.) (A.T.&S.F.) | 915p SuMoTuWeThFrSa
+| 172 ar Wichita {ditto} | 140 MoTuWeThFrSaSu
+---
+| 0 lv Albuquerque (M. T.) (A.T.&S.F.) | 240p MoTuWeThFrSaSu
+| 30 ar Belen (Mount. time) {ditto} | 330p MoTuWeThFrSaSu
+---
+| 0 lv Belen (M. T.) (A. T. & S. F.) | 405p MoTuWeThFrSaSu
+| 30 ar Albuquerque (M. T.) {ditto} | 455p MoTuWeThFrSaSu
+---
+| 0 lv Ash Fork (M. T.) (A. T. & S. F.) | 100 TuWeThFrSaSuMo
+| 57 ar Prescott {ditto} | 300 TuWeThFrSaSuMo
+| 194 ar Phoenix (M. T.) {ditto} | 800 TuWeThFrSaSuMo
+---
+| 0 lv Barstow (P. T.) (A. T. & S. F.) | √620 TuWeThFrSaSuMo
+| 141 ar Bakersfield {ditto} | √1050 TuWeThFrSaSuMo
+| 461 ar San Francisco (P. T.) {ditto} | √525p TuWeThFrSaSuMo
+---
+| 0 lv Los Angeles (P.T.) (A. T. & S. F.) | 1145 TuWeThFrSaSuMo
+| 128 ar San Diego {ditto} | 230p TuWeThFrSaSuMo
+---
+<< Motor Coach
+| 0 lv Fullerton | 1000 TuWeThFrSaSuMo
+| 21 ar Long Beach | 1105 TuWeThFrSaSuMo
+>>
+
+[note] San Bernardino to Redlands: Lve. San Bernardino (A. T. & S. F.) 0, Arr. Redlands 9. Interstate revenue passengers to and from these points are transported via limousine without charge.
+
+[table D-24] EAST—VIA BELEN AND CLOVIS. No. 24—The Grand Canyon—Non Extra Fare
+at: 0.52 0.24 0.95 0.53
+clock: Pacific to Needles; Mountain from Ash Fork to Clovis; Central from Clovis
+cols: | 24 Ex
+reads: down
+days: | Dly -
+kind Ex = example day
+| 0 lv Los Angeles (P.T.) (A. T. & S. F.) | 130p SuMoTuWeThFrSa
+| 26 lv Fullerton {ditto} | 205p SuMoTuWeThFrSa
+| 62 lv Riverside {ditto} | 300p SuMoTuWeThFrSa
+| 72 lv San Bernardino {ditto} | 330p SuMoTuWeThFrSa
+| 153 lv Barstow {ditto} | 625p SuMoTuWeThFrSa
+| 330 lv Needles (P. T.) {ditto} | 915p SuMoTuWeThFrSa
+| 497 lv Ash Fork (M. T.) {ditto} | 220 MoTuWeThFrSaSu
+| 520 ar Williams (M. T.) {ditto} | 320 MoTuWeThFrSaSu
+---
+| 520 lv Williams (A. T. & S. F.) | 340 MoTuWeThFrSaSu
+| 554 lv Flagstaff {ditto} | ♮430 MoTuWeThFrSaSu
+| 885 ar Belen {ditto} | 1045 MoTuWeThFrSaSu
+| 1125 ar Clovis (Mount. time) {ditto} | 325p MoTuWeThFrSaSu
+| 1125 lv Clovis (Central time) {ditto} | 435p MoTuWeThFrSaSu
+| 1229 ar Amarillo (P. & S. F.) | 630p MoTuWeThFrSaSu
+| 1326 ar Canadian {ditto} | 828p MoTuWeThFrSaSu
+| 1435 ar Waynoka (A. T. & S. F.) | 1045p MoTuWeThFrSaSu
+| 1576 ar Wichita {ditto} | 205 TuWeThFrSaSuMo
+| 1603 ar Newton (C. T.) {ditto} | 300 TuWeThFrSaSuMo
+| 1676 ar Emporia {ditto} | 420 TuWeThFrSaSuMo
+| 1788 ar Kansas City {ditto} | 630 TuWeThFrSaSuMo
+---
+| 1788 lv Kansas City (A. T. & S. F.) | 700 TuWeThFrSaSuMo
+| 2239 ar Chicago (C. T.) {ditto} | 330p TuWeThFrSaSuMo
+
+[table D-GC-E] Williams and Grand Canyon (printed within the Eastbound table)
+at: 0.52 0.37 0.95 0.40
+clock: Mountain
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+| 520 lv Williams (A. T. & S. F.) | 415 MoTuWeThFrSaSu
+| 584 ar Grand Canyon {ditto} | 700 MoTuWeThFrSaSu
+---
+| 0 lv Grand Canyon (A. T. & S. F.) | 800p SuMoTuWeThFrSa
+| 64 ar Williams {ditto} | 1020p SuMoTuWeThFrSa
+
+[table D-STL-E] Kansas City to St. Louis (connections, printed within the Eastbound table)
+at: 0.52 0.49 0.95 0.52
+clock: Central
+cols: | - - -
+reads: down
+note #1 = (Wabash)
+note #2 = (GM&O-Burl.)
+note #3 = (Mo. Pac.)
+| lv Kansas City | 800 830 701
+| ar St. Louis | 100p 155p 1201p
+
+[table D-CONN-E] CONNECTING TRAINS (Eastbound)
+at: 0.52 0.55 0.95 0.74
+clock: as marked (C.T., M.T., P.T.)
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+| 0 lv San Francisco (P. T.) (A. T. & S. F.) | ■800 SuMoTuWeThFrSa
+| 320 lv Bakersfield {ditto} | ■220p SuMoTuWeThFrSa
+| 461 ar Barstow {ditto} | ■610p SuMoTuWeThFrSa
+---
+| 0 lv San Diego (P. T.) (A. T. & S. F.) | ●1145 SuMoTuWeThFrSa
+| 102 ar Fullerton {ditto} | ●147p SuMoTuWeThFrSa
+---
+<< Motor Coach
+| 0 lv Long Beach | 1230p SuMoTuWeThFrSa
+| 21 ar Fullerton | 135p SuMoTuWeThFrSa
+>>
+---
+<< Trailways
+| 0 lv Phoenix (M. T.) (S. F. Trailways) | 900p SuMoTuWeThFrSa
+| 114 lv Prescott {ditto} | 1236 MoTuWeThFrSaSu
+| 167 ar Flagstaff {ditto} | 339 MoTuWeThFrSaSu
+>>
+---
+| 0 lv Albuquerque (A. T. & S. F.) | 945 MoTuWeThFrSaSu
+| 30 ar Belen {ditto} | 1035 MoTuWeThFrSaSu
+---
+| 0 lv Belen (M. T.) (A. T. & S. F.) | 1105 MoTuWeThFrSaSu
+| 30 ar Albuquerque (M. T.) {ditto} | 1155 MoTuWeThFrSaSu
+---
+| 0 lv Wichita (C. T.) (A. T. & S. F.) | 255 TuWeThFrSaSuMo
+| 172 ar Oklahoma City {ditto} | 800 TuWeThFrSaSuMo
+
+[note] Redlands to San Bernardino: Lve. Redlands (A. T. & S. F.) 0, Arr. San Bernardino 9. Interstate revenue passengers to and from these points are transported via limousine without charge.
+
+[equipment] No. 23—Daily (The Grand Canyon). Non Extra Fare Train. Radio. Courier-Nurse.
+Lounge Car | Chicago to Los Angeles
+Sleeping Car | Chicago to Los Angeles | 10-Section, D.R., 2-Compts.
+Sleeping Car | Chicago to Los Angeles | 24 Duplex Roomettes—14-Sec.
+Sleeping Car | Chicago to Los Angeles | 8-Sec., 2-Compts., 2 D. B. R.
+Sleeping Car | Chicago to Los Angeles (via Grand Canyon) | 8-Section, Drawing-room 2-Compartments
+Sleeping Car | Oklahoma City to Los Angeles | 6 Roomettes, 6-Section, 4 Double Bedrooms | (On No. 28 to Wichita.)
+Sleeping Car | Kansas City to Denver | 10-Section, 2 Drawing-room | (On No. 9-90 from Newton.)
+Sleeping Car | Chicago to Oakland | 6 Roomettes, 6-Section, 4 Double Bedrooms | (On No. 61 from Bakersfield.)
+Sleeping Car | Barstow to Oakland | 10-Section, Drawing-room, 2 Compartments | (On No. 3 from Chicago.)
+Sleeping Car | Barstow to Oakland | 10-Section, 2 Drawing-room | (On No. 66-75-92-97-1 from Houston.)
+Dining Car | Chicago to Los Angeles. Barstow to Oakland.
+Santa Fe Parlor Lounge Car | Los Angeles to San Diego
+Chair Car | Chicago to Los Angeles (Free Reclining Seats.)
+Chair Car | Chicago to Oakland | (On No. 61 from Bakersfield.)
+
+[equipment] No. 24—Daily (The Grand Canyon). Non Extra Fare Train. Radio. Courier-Nurse
+Lounge Car | Los Angeles to Chicago
+Sleeping Car | Los Angeles to Chicago | 10-Section, D.R., 2-Compts.
+Sleeping Car | Los Angeles to Chicago | 24 Duplex Roomettes—14-Sec.
+Sleeping Car | Los Angeles to Chicago | 8-Sec., 2-Compts., 2 D. B. R.
+Sleeping Car | Los Angeles to Chicago (via Grand Canyon) | 8-Section, Drawing-room, 2-Compartments
+Sleeping Car | Los Angeles to Oklahoma City | 6 Roomettes, 6-Section, 4 Double Bedrooms | (On No. 27 from Wichita.)
+Sleeping Car | Oakland to Chicago | 6 Roomettes, 6-Section, 4 Double Bedrooms | (On No. 60 to Bakersfield.)
+Sleeping Car | Denver to Kansas City | 10-Sec., 2 D.R. | (101-10 to Newton.)
+Dining Car | Los Angeles to Chicago. Oakland to Barstow.
+Santa Fe Parlor Lounge Car | San Diego to Fullerton (connecting train)
+Chair Car | Los Angeles to Chicago (Free Reclining Seats.)
+Chair Car | Oakland to Chicago | (On No. 60 to Bakersfield.)

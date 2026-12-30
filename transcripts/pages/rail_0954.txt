@@ -1,0 +1,127 @@
+format: 2
+page: rail_0954
+printed: 944
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+text: TABLE G. CHICAGO, KANSAS CITY AND CALIFORNIA—VIA GRAND CANYON
+
+[signs]
+» = ditto mark: the same day as in the line above (columns Ex)
+● = Via bus.
+♮ = Passengers from Long Beach make connection with train No. 24 at Fullerton. Motor coach leaves Long Beach 12 30 p.m., arrives Fullerton 1 35 p.m. No. 24 leaves Fullerton 2 05 p.m.
+♯ = Motor coach. Passengers from train No. 23 for Long Beach transfer at Fullerton at 9 51 a.m. to motor coach, leaving Fullerton 10 00 a.m., arriving Long Beach 11 05 a.m.
+□ = Passengers from San Diego, Del Mar, Oceanside and Santa Ana destined Williams; also Belen and beyond who wish to use train No. 24 transfer from No. 73 at Fullerton 1 47 p.m. to train No. 24 leaving Fullerton 2 05 p.m.
+
+[table G] TABLE G. CHICAGO, KANSAS CITY AND CALIFORNIA—VIA GRAND CANYON
+at: 0.11 0.14 0.96 0.58
+clock: Central to Newton; Central to Clovis, then Mountain; Pacific from Seligman
+cols: 3 Ex 1 Ex@2 19 Ex@3 23 Ex@4 | 20 Ex@5 24 Ex@6 4 Ex@7 2 Ex@8
+days: Dly - Dly - Dly - Dly - | Dly - Dly - Dly - Dly -
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7,Ex@8 = example day
+note 19 rows Newton (A. T. & S. F.) to Belen = Extra Fare (printed sideways across these rows, where No. 19 does not run)
+note 20 rows Newton (A. T. & S. F.) to Belen = Extra Fare (printed sideways across these rows, where No. 20 does not run)
+PM . PM . . . . . | ^ | . . . . . . AM .
+1130p Sun 900p Sun 130p Sun 1201p Sun | 0 lv Chicago (C. T.) (A. T. & S. F.) ar | 1130 Tue 330p Tue 730 Wed 845 Wed
+1000 Mon 715 Mon 950p » 915p » | 451 ar Kansas City {ditto} lv | 255 » 700 » 900p Tue 1045p Tue
+1045 » 800 » 1015p » 945p » | 451 lv Kansas City {ditto} ar | 240 » 630 » 800p » 1015p »
+1220p » 925 » . . . . | 517 lv Topeka {ditto} ar | . . . . 550p » 840p »
+330p Mon 1205p Mon 135 Mon 1255 Mon | 636 ar Newton {ditto} lv | 1130p Mon 310 Tue 240p » 610p »
+---
+. . 1250p Mon . . 110 Mon | 636 lv Newton (A. T. & S. F.) ar | . . 300 Tue . . 520p Tue
+. . 145p » . . 205 » | 663 lv Wichita {ditto} ar | . . 205 » . . 425p »
+. . 1140p » . . 940 » | 1010 lv Amarillo (P. & S. F.) ar | . . 630p Mon . . 510 »
+. . 220 Tue . . 1140 » | 1114 ar Clovis (C. T.) (A. T. & S. F.) lv | . . 435p » . . 210 »
+. . 150 » . . 1055 » | 1114 lv Clovis (M. T.) {ditto} ar | . . 325p » . . 1230 »
+. . 745 » . . 340p » | 1354 ar Belen {ditto} lv | . . 1100 » . . 700p Mon
+---
+355p Mon . . 145 Mon . . | 636 lv Newton (C. T.) (A. T. & S. F.) ar | 1125p Mon . . 215p Tue . .
+815p » . . 415 » . . | 789 ar Dodge City (C. T.) {ditto} lv | 857p » . . 950 » . .
+725p » . . 320 » . . | 789 lv Dodge City (M. T.) {ditto} ar | 752p » . . 840 » . .
+1250 Tue . . 635 » . . | 992 lv La Junta {ditto} lv | 440p » . . 350 » . .
+1035 » . . 220p » . . | 1338 ar Albuquerque {ditto} lv | 850 » . . 630p Mon . .
+1050 » . . 230p » . . | 1338 lv Albuquerque {ditto} ar | 840 » . . 615p » . .
+210p » 1125 Tue 505p » 623p Mon | 1500 lv Gallup {ditto} lv | 602 » 810 Mon 255p » 355p Mon
+430p » 150p » 710p » 835p » | 1627 lv Winslow {ditto} lv | 357 » 555 » 1230p » 135p »
+655p » 450p » 915p » 1100p » | 1719 ar Williams {ditto} lv | 141 » 340 » 1010 » 1120 »
+---
+Bus . Bus . [14] . [14] . | ^ | [15] . [15] . Bus . Bus .
+●705p Tue ●705p Tue 415 Tue 415 Tue | 1719 lv Williams (A. T. & S. F.) ar | 1020p Sun 1020p Sun ●1000 Mon ●1000 Mon
+●905p » ●905p » 700 » 700 » | 1783 ar Grand Canyon {ditto} lv | 800p » 800p » ●800 » ●800 »
+---
+Bus . Bus . Bus . [15] . | ^ | [14] . [14] . Bus . Bus .
+●445p Tue ●800 Tue ●445p Mon 800p Mon | 0 lv Grand Canyon (A. T. & S. F.) ar | 700 Mon 700 Mon ●1220p Mon ●905p Mon
+●645p » ●1000 » ●645p » 1020p » | 64 ar Williams {ditto} lv | 415 » 415 » ●1020 » ●705p »
+---
+[3] . [1] . [19] . [23] . | ^ | [20] . [24] . [4] . [2] .
+655p Tue 450p Tue 915p Mon 1120p Mon | 1719 lv Williams (A. T. & S. F.) ar | 141 Mon 320 Mon 1010 Mon 1120 Mon
+750p » 545p » 1020p » 1210 Tue | 1742 lv Ash Fork {ditto} ar | 1227 » 220 » 910 » 1020 »
+840p » 640p » 1105p » 1250 » | 1770 ar Seligman (M. T.) {ditto} lv | 1148p Sun 138 » 825 » 935 »
+750p » 550p » 1014p » 1153p Mon | 1770 lv Seligman (P. T.) {ditto} ar | 1045p » 1235 » 715 » 830 »
+1100p » 920p » 110 Tue 245 Tue | 1919 lv Needles {ditto} ar | 718p » 905p Sun 258 » 400 »
+305 Wed 145 Wed 415 » 600 » | 2086 ar Barstow {ditto} lv | 435p » 625p » 1132p Sun 1240 »
+325 » 210 » 430 » 630 » | 2086 lv Barstow {ditto} ar | 428p » 555p » 1110p » 1220 »
+540 » 435 » 630 » 840 » | 2168 ar San Bernardino {ditto} lv | 218p » 330p » 855p » 1008p Sun
+713 » 640 » 755 » . . | 2218 ar Pasadena {ditto} lv | 100p » . . 730p » 843p »
+745 » 715 » 830 » 1040 Tue | 2227 ar Los Angeles {ditto} lv | 1230p » 130p Sun 700p » 815p »
+---
+720 Wed 720 Wed 820 Tue . . | 0 lv Pasadena (S. F. Trailways) ar | 1240p Sun . . 700p Sun 755p Sun
+835 » 835 » 935 » ♯1105 Tue | 27 ar Long Beach {ditto} lv | 1125 » ♮1230p Sun 545p » 640p »
+---
+[72] . [72] . [74] . [74] . | ^ | [71] . [73] . [77] . [77] .
+800 Wed 800 Wed 1145 Tue 1145 Tue | 0 lv Los Angeles (A. T. & S. F.) ar | 1045 Sun □- Sun 630p Sun 630p Sun
+1045 » 1045 » 230p » 230p » | 128 ar San Diego {ditto} lv | 800 » □1145 » 345p » 345p »
+---
+[23] . [23] . [23-61] . [23-61] . | ^ | . . [60-24] . [2] . [2] .
+620 Wed 620 Wed 620 Tue 620 Tue | 2086 lv Barstow (A. T. & S. F.) ar | . . 610p Sun 1050p Sun 1050p Sun
+830p » 830p » 525p » 525p » | 2547 ar San Francisco {ditto} lv | . . 800 » 930 » 930 »
+PM . PM . . . . . | ^ | . . . . . . AM .
+
+[note] Printed in the columns 3, 1 and 2 without AM/PM: PM is bold, AM light; the column heads say PM (top and bottom of 3 and 1) and AM (top and bottom of 2).
+[equipment] EQUIPMENT—AIR-CONDITIONED. No. 23—Daily. (The Grand Canyon.) Non extra fare train. Chicago to Williams. No. 14—Williams to Grand Canyon. No. 15—Grand Canyon to Williams. No. 23—Williams to Los Angeles.
+Lounge Car | Chicago to Williams. Williams to Los Angeles.
+Sleeping Car | Chicago to Los Angeles (via Grand Canyon) | 8-Section, Drawing-room, 2-Compartments
+Dining Car | Chicago to Williams. Williams to Los Angeles. Barstow to Oakland. (Fred Harvey service.)
+Chair Car | Chicago to Williams. Williams to Los Angeles. Williams to Oakland. (On No. 61 from Bakersfield.)
+[note] For other equipment Train 23, see Table D.
+
+[equipment] No. 19—Daily. (The Chief.) Extra fare train. Chicago to Williams. No. 14—Williams to Grand Canyon. No. 15—Grand Canyon to Williams. No. 19—Williams to Los Angeles.
+[note] For equipment Train 19, see Table B.
+
+[equipment] No. 1—Daily. (The Scout.) Non extra fare train. Chicago to Williams. Bus—Williams to Grand Canyon. Bus—Grand Canyon to Williams. No. 1—Williams to Los Angeles.
+Lounge Car | Chicago to Williams. Williams to Los Angeles.
+Sleeping Car | Chicago to Williams. Williams to Los Angeles | 8-Section, Drawing-room, 2-Compartments
+Dining Car | Chicago to Williams. Williams to Los Angeles. (Fred Harvey service.)
+Chair Cars | Chicago to Williams. Williams to Los Angeles and Barstow to Oakland.
+
+[equipment] No. 3—Daily. (California Limited.) Non extra fare train. Chicago to Williams. Bus—Williams to Grand Canyon. Bus—Grand Canyon to Williams. No. 3—Williams to Los Angeles.
+Lounge Car | Chicago to Williams. Williams to Los Angeles.
+Sleeping Car | Chicago and Denver to Williams. Williams to Los Angeles | 8-Section, Drawing-room, 2-Compartments
+Dining Car | Chicago to Williams. Williams to Los Angeles.
+Chair Car | Chicago and Denver to Williams. Williams to Los Angeles.
+[note] For other equipment Train 3, see Table F.
+
+[equipment] No. 24—Daily. (The Grand Canyon.) Non extra fare train. Los Angeles to Williams. No. 14—Williams to Grand Canyon. No. 15—Grand Canyon to Williams. No. 23—Williams to Chicago.
+[note] MISPRINT? "No. 23—Williams to Chicago" under No. 24.
+Lounge Car | Los Angeles to Williams. Williams to Chicago.
+Sleeping Car | Los Angeles to Chicago (via Grand Canyon) | 8-Section, Drawing-room, 2-Compartments
+Dining Car | Los Angeles to Williams. Williams to Chicago. (Fred Harvey service.)
+Chair Car | Los Angeles to Williams. Williams to Chicago. Oakland to Williams. (On No. 60 to Bakersfield.)
+[note] For other equipment Train 24, see Table D.
+
+[equipment] No. 4—Daily. (California Limited.) Non extra fare train. Los Angeles to Williams. Bus—Williams to Grand Canyon. Bus—Grand Canyon to Williams. No. 4—Williams to Chicago.
+Lounge Car | Los Angeles to Williams. Williams to Chicago.
+Sleeping Car | Los Angeles to Williams. Williams to Chicago | 10-Sec., Lounge; 6-Compartments, 3-Drawing-rooms
+Sleeping Car | Los Angeles to Williams. Williams to Denver | 8-Sec, D.R., 2-Compts. | (On No. 13-130 from La Junta.)
+Dining Car | Los Angeles-Williams-Chicago. (Fred Harvey service.)
+Chair Cars | Los Angeles to Williams. Williams to Chicago. Williams to Denver. (On No. 13-130 from La Junta.)
+[note] For other equipment of No. 4, see Table F.
+
+[equipment] No. 2—Daily. (The Scout.) Non extra fare train. Los Angeles to Williams. Bus—Williams to Grand Canyon. Bus—Grand Canyon to Williams. No. 2—Williams to Chicago.
+Lounge Car | Los Angeles-Williams-Chicago
+Sleeping Car | Los Angeles to Williams. Williams to Chicago | 8-Section, Drawing-room, 2-Compartments
+Dining Car | Los Angeles-Williams-Chicago. Oakland to Barstow. (Fred Harvey service.)
+Chair Cars | Los Angeles-Williams-Chicago. Oakland-Williams-Chgo.
+
+[equipment] No. 20—Daily. (The Chief.) Extra fare train. Los Angeles to Williams. No. 14—Williams to Grand Canyon. No. 15—Grand Canyon to Williams. No. 20—Williams to Chicago.
+[note] For equipment Train 20, see Table B.

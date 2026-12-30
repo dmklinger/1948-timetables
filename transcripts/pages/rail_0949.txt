@@ -1,0 +1,194 @@
+format: 2
+page: rail_0949
+printed: 939
+kind: timetable, through, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+text: COAST-TO-COAST SLEEPING CAR SERVICE. New York, Washington, Chicago, Kansas City and California, via The Santa Fe Chief
+text: Through Sleepers between New York and Los Angeles, via New York Central 20th Century Limited and Pennsylvania Railroad Broadway Limited East of Chicago—thence, via the Santa Fe Chief... Through Sleeper between Washington and Los Angeles, via Baltimore & Ohio Capitol Limited to Chicago, thence the Santa Fe Chief.
+
+[signs]
+♮ = Via train No. 23 Barstow to Bakersfield, then train No. 61 Bakersfield to San Francisco—No. 23 arrives Bakersfield 10 50 a.m., No. 61 leaves Bakersfield 11 20 a.m.
+■ = Stops to receive paying passengers for New Mexico, Arizona or California points where scheduled to stop, see note page 940.
+♯ = Gateway to Hollywood, Beverly Hills, Glendale and Santa Monica.
+SunMonTueWedThuFriSat = example day column "By Days": the day of the week at this station, for a start on each day of the week
+MonTueWedThuFriSatSun = example day column "By Days", one day later
+TueWedThuFriSatSunMon = example day column "By Days", two days later
+
+[note] See Rules on page 940.
+
+[table B-WB-EAST] TABLE B. WESTBOUND.
+at: 0.11 0.32 0.52 0.39
+clock: Eastern; Chicago Central
+cols: | - - - -
+reads: down
+= DAILY.
+note #1 = 20th Cent. Ltd. N.Y.C. Sys.
+note #2 = B'way Ltd. Penna. R.R.
+note #3 = Capitol Ltd. B.&O. R.R.
+| lv New York (E. T.) | 600p 600p . .
+| lv North Philadelphia | . 721p . .
+| lv Washington | . . 530p .
+| lv Pittsburgh (E. T.) | . 152 1220 .
+| ar Chicago (C. T.) | 900 900 815 .
+
+[table B-19] No. 19—THE CHIEF. Extra Fare. (Westbound)
+at: 0.11 0.39 0.52 0.61
+clock: Central to Newton; Mountain from Dodge City to Ash Fork; Pacific from Seligman
+cols: | 19 Ex
+reads: down
+days: | Dly -
+kind Ex = example day
+| 0 lv Chicago (C. T.) (A.T.&S.F.) | 130p SunMonTueWedThuFriSat
+| 451 ar Kansas City {ditto} | 950p SunMonTueWedThuFriSat
+---
+| 451 lv Kansas City (A. T. & S. F.) | 1015p SunMonTueWedThuFriSat
+| 563 lv Emporia {ditto} | ■1215 MonTueWedThuFriSatSun
+| 636 lv Newton (C. T.) {ditto} | 145 MonTueWedThuFriSatSun
+| 789 lv Dodge City (M.T.) {ditto} | 320 MonTueWedThuFriSatSun
+| 992 ar La Junta {ditto} | 625 MonTueWedThuFriSatSun
+| 1271 lv Lamy {ditto} | 107p MonTueWedThuFriSatSun
+| 1338 ar Albuquerque {ditto} | 220p MonTueWedThuFriSatSun
+| 1338 lv Albuquerque {ditto} | 230p MonTueWedThuFriSatSun
+| 1499 lv Gallup {ditto} | 505p MonTueWedThuFriSatSun
+| 1627 lv Winslow {ditto} | 710p MonTueWedThuFriSatSun
+| 1719 lv Williams {ditto} | 915p MonTueWedThuFriSatSun
+| 1742 ar Ash Fork (M.T.) {ditto} | 1005p MonTueWedThuFriSatSun
+| 1770 lv Seligman (P.T.) {ditto} | 1014p MonTueWedThuFriSatSun
+| 1919 lv Needles {ditto} | 110 TueWedThuFriSatSunMon
+| 2086 ar Barstow {ditto} | 415 TueWedThuFriSatSunMon
+| 2168 ar San Bernardino {ditto} | 630 TueWedThuFriSatSunMon
+| 2218 ar Pasadena (See Note ♯) {ditto} | 755 TueWedThuFriSatSunMon
+| 2227 ar Los Angeles {ditto} | 830 TueWedThuFriSatSunMon
+
+[table B-STL-W] St. Louis to Kansas City (connections, printed within the Westbound table)
+at: 0.11 0.43 0.52 0.46
+clock: Central
+cols: | - - -
+reads: down
+note #1 = (Mo. Pac.)
+note #2 = (Wabash)
+note #3 = (G. M. & O.-Burlington.)
+| lv St. Louis | 400p 400p 1215p
+| ar Kansas City | 900p 900p 535p
+
+[table B-CONN-W] CONNECTING TRAINS (Westbound)
+at: 0.11 0.61 0.52 0.70
+clock: Pacific; Ash Fork Mountain
+cols: | - Ex
+reads: down
+kind Ex = example day
+| 0 lv Ash Fork (A.T.& S.F.) | 100 TueWedThuFriSatSunMon
+| 194 ar Phoenix {ditto} | 800 TueWedThuFriSatSunMon
+---
+| 0 lv Barstow (A.T.& S.F.) | ♮620 TueWedThuFriSatSunMon
+| 461 ar San Francisco {ditto} | ♮525p TueWedThuFriSatSunMon
+---
+<< Motor Coach
+| 0 lv Pasadena | 820 TueWedThuFriSatSunMon
+| 35 ar Long Beach | 935 TueWedThuFriSatSunMon
+>>
+---
+| 0 lv Los Angeles (A. T. & S. F.) | 1145 TueWedThuFriSatSunMon
+| 128 ar San Diego {ditto} | 230p TueWedThuFriSatSunMon
+
+[table B-20] No. 20—THE CHIEF. Extra Fare. (Eastbound)
+at: 0.52 0.32 0.95 0.64
+clock: Pacific to Seligman; Mountain from Ash Fork to La Junta; Central from Dodge City
+cols: | 20 Ex
+reads: down
+days: | Dly -
+kind Ex = example day
+| 0 lv Los Angeles (P.T.) (A.T.&S.F.) | 1230p SunMonTueWedThuFriSat
+| 9 lv Pasadena (See Note ♯) {ditto} | 100p SunMonTueWedThuFriSat
+| 59 lv San Bernardino {ditto} | 218p SunMonTueWedThuFriSat
+| 141 lv Barstow {ditto} | 435p SunMonTueWedThuFriSat
+| 309 lv Needles {ditto} | 728p SunMonTueWedThuFriSat
+| 458 ar Seligman (P.T.) {ditto} | 1045p SunMonTueWedThuFriSat
+| 485 ar Ash Fork (M.T.) {ditto} | 1227 MonTueWedThuFriSatSun
+| 508 lv Williams {ditto} | 141 MonTueWedThuFriSatSun
+| 600 lv Winslow {ditto} | 357 MonTueWedThuFriSatSun
+| 728 lv Gallup {ditto} | 602 MonTueWedThuFriSatSun
+| 889 ar Albuquerque {ditto} | 840 MonTueWedThuFriSatSun
+| 889 lv Albuquerque {ditto} | 850 MonTueWedThuFriSatSun
+| 957 lv Lamy {ditto} | 1000 MonTueWedThuFriSatSun
+| 1236 lv La Junta (M.T.) {ditto} | 440p MonTueWedThuFriSatSun
+| 1438 lv Dodge City (C.T.) {ditto} | 857p MonTueWedThuFriSatSun
+| 1591 ar Newton {ditto} | 1125p MonTueWedThuFriSatSun
+| 1664 ar Emporia {ditto} | 1240 TueWedThuFriSatSunMon
+| 1776 ar Kansas City {ditto} | 240 TueWedThuFriSatSunMon
+| 1776 lv Kansas City (A. T. & S. F.) | 255 TueWedThuFriSatSunMon
+| 2227 ar Chicago (C. T.) {ditto} | 1130 TueWedThuFriSatSunMon
+
+[table B-STL-E] Kansas City to St. Louis (connections, printed within the Eastbound table)
+at: 0.52 0.59 0.95 0.62
+clock: Central
+cols: | - - -
+reads: down
+note #1 = (Mo. Pac.)
+note #2 = (Wabash)
+note #3 = (G. M. & O.-Burlington.)
+| lv Kansas City | 701 800 830
+| ar St. Louis | 1201p 100p 155p
+
+[table B-EB-EAST] East of Chicago (Eastbound)
+at: 0.52 0.64 0.95 0.71
+clock: Chicago Central; others Eastern
+cols: | - - - -
+reads: down
+= DAILY.
+note #1 = 20th Cent Ltd N.Y.C. Sys.
+note #2 = B'way Ltd. Penna. R.R.
+note #3 = Capitol Ltd. B.& O. R.R.
+| lv Chicago (C. T.) | 500p 430p 430p .
+| ar Pittsburgh (E. T.) | . 126 203 .
+| ar Washington | . . 855 .
+| ar North Philadelphia | . 804 . .
+| ar New York (E. T.) | 930 930 . .
+
+[table B-CONN-E] CONNECTING TRAINS (Eastbound)
+at: 0.52 0.64 0.95 0.70
+clock: Pacific; Ash Fork Mountain
+cols: | - Ex
+reads: down
+kind Ex = example day
+| 0 lv San Diego (A.T.& S.F.) | 800 SunMonTueWedThuFriSat
+| 128 ar Los Angeles {ditto} | 1045 SunMonTueWedThuFriSat
+---
+<< Motor Coach
+| 0 lv Long Beach | 1125 SunMonTueWedThuFriSat
+| 35 ar Pasadena | 1240p SunMonTueWedThuFriSat
+>>
+---
+| 0 lv Phoenix (A. T. & S. F.) | 500p SunMonTueWedThuFriSat
+| 194 ar Ash Fork {ditto} | 1130p SunMonTueWedThuFriSat
+
+[equipment] EQUIPMENT—Lightweight Streamlined Standard Sleeping Cars only. No. 19—Daily (The Chief). Completely Air-Conditioned.
+[note] No. 19: Valet, Maid-Barber Service, Men's and Women's Shower Bath and Radio, Maid-Manicure Service. Extra Fare from Chicago and Kansas City $10.00. (Federal Tax not included.)
+Baggage Lounge Car | Chicago to Los Angeles
+Sleeping Car | Chicago to Los Angeles | 17 Roomettes
+Sleeping Car | New York to Los Angeles | 2 D.R., 4 Compts., 4 Double Bedrooms and 10 Roomettes, 5 Double Bedrooms | (Via N. Y. C. Train 25 to Chicago.)
+Sleeping Car | New York to Los Angeles | 2 Drawing-rooms, 4 Compts., 4 Double Bedrooms | (Via P. R.R. Train 29 to Chicago.)
+Sleeping Car | Washington to Los Angeles | 6-Sections, 6 Roomettes, 4 Double Bedrooms | (Via B. & O. Train 5 to Chicago.)
+Sleeping Car | Chicago to Phoenix | 2 D.R., 4 Compts., 4 D.B.R. | (on No. 47 from Ash Fork)
+Club Lounge Car | Chicago to Los Angeles
+Dining Car | Chicago to Los Angeles (Fred Harvey Service.)
+Cafe-Lounge Car | Ash Fork to Phoenix (Fred Harvey Service.)
+Sleeping Car | Chicago to San Diego | 8-Sec., 2 Compts., 2 D. B.R. | (on No. 74 from Los Angeles)
+Observation Car | Chicago to Los Angeles | 4 D.R., 1 Double Bedroom
+Santa Fe Parlor-Lounge Car | Los Angeles to San Diego (on connecting train)
+
+[equipment] No. 20—Daily (The Chief). Completely Air-Conditioned.
+[note] No. 20: Valet, Maid-Barber Service, Men's and Women's Shower Bath and Radio, Maid-Manicure Service. Extra Fare to Kansas City and Chicago $10.00. (Federal Tax not included.)
+Baggage Lounge Car | Los Angeles to Chicago
+Sleeping Car | Los Angeles to Chicago | 17 Roomettes
+Sleeping Car | Los Angeles to New York | 2 D.R., 4 Compts., 4 Double Bedrooms and 10 Roomettes, 5 Double Bedrooms | (Via N. Y. C. Train 26 from Chicago.)
+Sleeping Car | Los Angeles to New York | 2 Drawing-rooms, 4 Compts., 4 Double Bedrooms | (Via Pennsylvania R.R. Train 28 from Chicago.)
+Sleeping Car | Los Angeles to Washington | 6-Sec., 6 Roomettes, 4 Dble. Bedrooms | (Via B. & O. train No. 6 from Chicago.)
+Sleeping Car | Phoenix to Chicago | 2 D.R., 4 Compts., 4 D.B.R. | (on No. 42 to Ash Fork)
+Club Lounge Car | Los Angeles to Chicago
+Dining Car | Los Angeles to Chicago (Fred Harvey Service.)
+Cafe-Lounge Car | Phoenix to Ash Fork (Fred Harvey Service.)
+Sleeping Car | San Diego to Chicago | 8-Sec., 2 Compts., 2 D. B.R. | (on No. 71 to Los Angeles)
+Observation Car | Los Angeles to Chicago | 4 D.R., 1 Double Bedroom
+Santa Fe Parlor-Lounge Car | San Diego to Los Angeles (on connecting train)

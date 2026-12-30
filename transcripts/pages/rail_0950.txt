@@ -1,0 +1,158 @@
+format: 2
+page: rail_0950
+printed: 940
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+text: CHICAGO, KANSAS CITY AND CALIFORNIA. TABLE C. EL CAPITAN—Extra Fare.
+
+[signs]
+♯ = Gateway to Hollywood, Beverly Hills, Glendale and Santa Monica.
+■ = Stops to discharge passengers from Albuquerque or beyond, destined south of Ash Fork.
+♮ = Stops to take passengers from Prescott and points south for Albuquerque or beyond.
+√ = Via train No. 23 Barstow to Bakersfield, then train No. 61 Bakersfield to San Francisco. No. 23 arrives Bakersfield 10 50 a.m. No. 61 leaves Bakersfield 11 20 a.m.
+SuMoTuWeThFrSa = example day column "By Days": the day of the week at this station, for a start on each day of the week
+MoTuWeThFrSaSu = example day column "By Days", one day later
+TuWeThFrSaSuMo = example day column "By Days", two days later
+
+[table C-21] WEST—VIA LA JUNTA AND ALBUQUERQUE. No. 21—EL CAPITAN.
+at: 0.12 0.16 0.53 0.39
+clock: Central to Dodge City; Mountain to Ash Fork; Pacific from Needles
+cols: | 21 Ex
+reads: down
+days: | Dly -
+kind Ex = example day
+| 0 lv Chicago (C.T.) (A. T. & S. F.) | 545p SuMoTuWeThFrSa
+| 451 ar Kansas City {ditto} | 1250 MoTuWeThFrSaSu
+---
+| 451 lv Kansas City (C.T.) (A.T.&S.F.) | 100 MoTuWeThFrSaSu
+| 789 ar Dodge City (C. T.) {ditto} | 558 MoTuWeThFrSaSu
+| 789 lv Dodge City (M. T.) {ditto} | 501 MoTuWeThFrSaSu
+| 992 ar La Junta {ditto} | 742 MoTuWeThFrSaSu
+| 1206 ar Las Vegas {ditto} | 1201p MoTuWeThFrSaSu
+| 1338 ar Albuquerque {ditto} | 310p MoTuWeThFrSaSu
+| 1338 lv Albuquerque {ditto} | 320p MoTuWeThFrSaSu
+| 1499 ar Gallup {ditto} | 552p MoTuWeThFrSaSu
+| 1627 ar Winslow {ditto} | 742p MoTuWeThFrSaSu
+| 1742 ar Ash Fork (M.T.) {ditto} | ■1030p MoTuWeThFrSaSu
+| 1919 lv Needles (P. T.) {ditto} | 1246 TuWeThFrSaSuMo
+| 2086 lv Barstow {ditto} | 345 TuWeThFrSaSuMo
+| 2168 lv San Bernardino {ditto} | 548 TuWeThFrSaSuMo
+| 2218 lv Pasadena (See Note ♯) {ditto} | 657 TuWeThFrSaSuMo
+| 2227 ar Los Angeles {ditto} | 730 TuWeThFrSaSuMo
+
+[table C-STL-W] St. Louis to Kansas City (connections, printed within the Westbound table)
+at: 0.12 0.23 0.53 0.27
+clock: Central
+cols: | - - - Ex
+reads: down
+kind Ex = example day
+note #1 = G.M.&O-Burl.
+note #2 = Wabash
+note #3 = Mo. Pac.
+| lv St. Louis | 1215p 400p 540p SuMoTuWeThFrSa
+| ar Kansas City | 535p 900p 1155p SuMoTuWeThFrSa
+
+[table C-CONN-W] CONNECTING TRAINS. (Westbound)
+at: 0.12 0.40 0.53 0.51
+clock: Pacific; Ash Fork to Phoenix Mountain
+cols: | - Ex
+reads: down
+kind Ex = example day
+| 0 lv Ash Fork (A. T. & S. F.) | 100 TuWeThFrSaSuMo
+| 57 ar Prescott {ditto} | 300 TuWeThFrSaSuMo
+| 194 ar Phoenix {ditto} | 800 TuWeThFrSaSuMo
+---
+| 0 lv Barstow (A. T. & S. F.) | 620 TuWeThFrSaSuMo
+| 141 ar Bakersfield {ditto} | √1050 TuWeThFrSaSuMo
+| 461 ar San Francisco {ditto} | √525p TuWeThFrSaSuMo
+---
+<< Motor Coach
+| 0 lv Pasadena | 720 TuWeThFrSaSuMo
+| 35 ar Long Beach | 835 TuWeThFrSaSuMo
+>>
+---
+| 0 lv Los Angeles (A. T. & S. F.) | 800 TuWeThFrSaSuMo
+| 128 ar San Diego {ditto} | 1045 TuWeThFrSaSuMo
+
+[table C-22] EAST—VIA ALBUQUERQUE AND LA JUNTA. No. 22—EL CAPITAN.
+at: 0.54 0.16 0.96 0.39
+clock: Pacific to Needles; Mountain from Ash Fork to Dodge City; Central from Dodge City
+cols: | 22 Ex
+reads: down
+days: | Dly -
+kind Ex = example day
+| 0 lv Los Angeles (P.T.) (A.T.&S.F.) | 130p SuMoTuWeThFrSa
+| 9 lv Pasadena (See Note ♯) {ditto} | 158p SuMoTuWeThFrSa
+| 59 lv San Bernardino {ditto} | 305p SuMoTuWeThFrSa
+| 141 lv Barstow {ditto} | 500p SuMoTuWeThFrSa
+| 309 lv Needles (P. T.) {ditto} | 740p SuMoTuWeThFrSa
+| 485 lv Ash Fork (M. T.) {ditto} | ♮1224 MoTuWeThFrSaSu
+| 600 lv Winslow {ditto} | 305 MoTuWeThFrSaSu
+| 728 lv Gallup {ditto} | 457 MoTuWeThFrSaSu
+| 889 ar Albuquerque {ditto} | 730 MoTuWeThFrSaSu
+| 889 lv Albuquerque {ditto} | 740 MoTuWeThFrSaSu
+| 1021 lv Las Vegas {ditto} | 1023 MoTuWeThFrSaSu
+| 1236 lv La Junta {ditto} | 245p MoTuWeThFrSaSu
+| 1438 ar Dodge City (M. T.) {ditto} | 520p MoTuWeThFrSaSu
+| 1438 lv Dodge City (C. T.) {ditto} | 623p MoTuWeThFrSaSu
+| 1776 ar Kansas City (C. T.) {ditto} | 1125p MoTuWeThFrSaSu
+---
+| 1776 lv Kansas City (A. T & S. F.) | 1140p MoTuWeThFrSaSu
+| 2227 ar Chicago (C. T.) {ditto} | 715 TuWeThFrSaSuMo
+
+[table C-STL-E] Kansas City to St. Louis (connections, printed within the Eastbound table)
+at: 0.54 0.34 0.96 0.37
+clock: Central
+cols: | - - Ex
+reads: down
+kind Ex = example day
+note #1 = Mo. Pac.
+note #2 = Wabash
+| lv Kansas City | 1145p 1155p MoTuWeThFrSaSu
+| ar St. Louis | 728 730 TuWeThFrSaSuMo
+
+[table C-CONN-E] CONNECTING TRAINS. (Eastbound)
+at: 0.54 0.39 0.96 0.51
+clock: Pacific; Ash Fork to Phoenix Mountain
+cols: | - Ex
+reads: down
+kind Ex = example day
+| 0 lv San Diego (A. T. & S. F.) | 800 SuMoTuWeThFrSa
+| 128 ar Los Angeles {ditto} | 1045 SuMoTuWeThFrSa
+---
+<< Motor Coach
+| 0 lv Long Beach | 1125 SuMoTuWeThFrSa
+| 35 ar Pasadena | 1240p SuMoTuWeThFrSa
+>>
+---
+| 0 lv San Francisco (A. T. & S. F.) | . .
+| 320 lv Bakersfield {ditto} | . .
+| 461 ar Barstow {ditto} | . .
+---
+| 0 lv Phoenix (A. T. & S. F.) | 500p SuMoTuWeThFrSa
+| 114 lv Prescott {ditto} | 940p SuMoTuWeThFrSa
+| 167 ar Ash Fork {ditto} | 1130p SuMoTuWeThFrSa
+
+[equipment] No. 21—Daily.—(El Capitan). Lightweight Streamlined Extra Fare Train. Completely Air-Conditioned.
+[note] No. 21: Chair Car Passengers only. All Seats Reserved. Radio. Courier-Nurse. Free drinking cups. Free porter service. Extra fare from Chicago—$5.00; from Kansas City—$3.75. (Federal tax not included.)
+Chair Cars | Chicago to Los Angeles | 44 reclining seats | Three Cars
+Lounge Car | Chicago to Los Angeles
+Lunch-Counter Diners (2) | Chicago to Los Angeles | Serving all meals. (Fred Harvey service.) Breakfast 85c. and up; Dinner $1.40 and up; Also a la carte service.
+Chair Cars | Chicago to Los Angeles | 44 reclining seats | Four Cars
+Chair Observation Car | Chicago to Los Angeles | 42 reclining seats
+
+[equipment] No. 22—Daily.—(El Capitan). Lightweight Streamlined Extra Fare Train. Completely Air-Conditioned.
+[note] No. 22: Chair Car Passengers only. All Seats Reserved. Radio. Courier-Nurse. Free drinking cups. Free porter service. Extra fare to Chicago—$5.00; to Kansas City—$3.75. (Federal tax not included.)
+Chair Cars | Los Angeles to Chicago | 44 reclining seats | Three Cars
+Lounge Car | Los Angeles to Chicago
+Lunch-Counter Diners (2) | Los Angeles to Chicago | Serving all meals. (Fred Harvey service.) Breakfast 85c. and up; Dinner $1.40 and up; Also a la carte service.
+Chair Cars | Los Angeles to Chicago | 44 reclining seats | Four Cars
+Chair Observation Car | Los Angeles to Chicago | 42 reclining seats
+
+[note] RULES FOR EL CAPITAN, TRAINS 21 AND 22. Extra fare of $5.00 is charged between Chicago and Los Angeles and $3.75 between Kansas City and Los Angeles. Proportionate extra fares will apply between other points at which Trains 21 and 22 stop to take on or discharge passengers. These trains will carry coach passengers between all regular scheduled stops excepting locally in Arizona. Baggage car space not available for handling corpses on El Capitan. Furlough fare tickets are not honored on El Capitan, Trains 21 and 22.
+[note] RULES FOR THE SUPER CHIEF, TRAINS 17 AND 18, AND FOR THE CHIEF, TRAINS 19 AND 20. Extra fare of $15.00 on The Super Chief and $10.00 on The Chief will be charged between Chicago or Kansas City and California points. Only first-class tickets will be honored. Proportionate extra fares will apply between other points at which these stop to take on or discharge passengers.
+[note] On Trains 17 and 18, THE SUPER CHIEF, no tickets will be honored except between Chicago and Kansas City and between Chicago or Kansas City and Albuquerque, Los Angeles, Pasadena, San Bernardino or Barstow:—Exception—when Pullman conductor, or agent at terminal has unsold space at train time passengers will be accommodated to or from La Junta. Trains 17 and 18 will also stop at Galesburg to receive or discharge passengers for or from Barstow San Bernardino, Pasadena or Los Angeles. Time shown at other intermediate stations is for information only.
+[note] On Train 19, THE CHIEF, westbound, advance reservations may be made from scheduled and conditional stops Hutchinson and east thereof to Lamy, Albuquerque, Williams, Ash Fork, Barstow and beyond, also from Lamy, Albuquerque and Williams to Barstow and scheduled stops beyond.
+[note] On Train 20, THE CHIEF, eastbound, advance reservations may be made from Monrovia, Pomona, Claremont and Upland to Albuquerque, Lamy and Hutchinson and from Albuquerque and Lamy to schedule stops Hutchinson and east.
+[note] Other travel may be carried only between intermediate points which are regular stops for these trains as indicated herein, provided Pullman conductor or agent at terminal has unsold Pullman space at train time which can be assigned to passenger through to destination.

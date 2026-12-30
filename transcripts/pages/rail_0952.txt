@@ -1,0 +1,262 @@
+format: 2
+page: rail_0952
+printed: 942
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+text: TABLE E. CHICAGO, KANSAS CITY AND CALIFORNIA.
+
+[signs]
+♯ = Gateway to Hollywood, Beverly Hills, Glendale and Santa Monica.
+♮ = Motor coach service; railroad tickets may be exchanged at Williams or Grand Canyon for motor coach tickets without additional charge.
+SunMonTueWedThuFriSat = example day column "By Days": the day of the week at this station, for a start on each day of the week
+MonTueWedThuFriSatSun = example day column "By Days", one day later
+TueWedThuFriSatSunMon = example day column "By Days", two days later
+WedThuFriSatSunMonTue = example day column "By Days", three days later
+
+[table E-1] WEST—VIA CLOVIS AND BELEN. No. 1—The Scout. Non Extra Fare Train.
+at: 0.12 0.16 0.55 0.46
+clock: Central to Clovis; Mountain from Clovis to Ash Fork; Pacific from Barstow
+cols: | 1 Ex
+reads: down
+days: | Dly -
+kind Ex = example day
+| 0 lv Chicago (C.T.) (A.T.&S.F.) | 900p SunMonTueWedThuFriSat
+| 451 ar Kansas City {ditto} | 715 MonTueWedThuFriSatSun
+---
+| 451 lv Kansas City (A.T.&S.F.) | 800 MonTueWedThuFriSatSun
+| 517 lv Topeka {ditto} | 925 MonTueWedThuFriSatSun
+| 651 lv Newton {ditto} | 1250p MonTueWedThuFriSatSun
+| 678 lv Wichita {ditto} | 205p MonTueWedThuFriSatSun
+| 713 lv Wellington {ditto} | 255p MonTueWedThuFriSatSun
+| 819 lv Waynoka {ditto} | 545p MonTueWedThuFriSatSun
+| 1025 lv Amarillo (P. & S. F.) | 1140p MonTueWedThuFriSatSun
+| 1129 ar Clovis (C. T.) (A.T.&S.F.) | 220 TueWedThuFriSatSunMon
+| 1129 lv Clovis (M. T.) {ditto} | 150 TueWedThuFriSatSunMon
+| 1369 ar Belen {ditto} | 745 TueWedThuFriSatSunMon
+---
+| 1700 ar Flagstaff (A. T. & S. F.) | 350p TueWedThuFriSatSunMon
+| 1734 ar Williams {ditto} | 450p TueWedThuFriSatSunMon
+---
+| 1734 lv Williams (A.T.&S.F.) | 450p TueWedThuFriSatSunMon
+| 1757 ar Ash Fork (M. T.) {ditto} | 545p TueWedThuFriSatSunMon
+| 2101 ar Barstow (P. T.) {ditto} | 145 WedThuFriSatSunMonTue
+| 2182 ar San Bernardino {ditto} | 435 WedThuFriSatSunMonTue
+| 2233 ar Pasadena (See Note ♯) {ditto} | 640 WedThuFriSatSunMonTue
+| 2242 ar Los Angeles {ditto} | 715 WedThuFriSatSunMonTue
+
+[table E-STL-W] St. Louis to Kansas City (connections, printed within the Westbound table)
+at: 0.12 0.22 0.55 0.25
+clock: Central
+cols: | - - -
+reads: down
+note #1 = (G. M. & O.-Burl.)
+note #2 = (Mo. Pac.)
+note #3 = (Wabash)
+| lv St. Louis | 1215 1150p 1159p
+| ar Kansas City | 740 730 735
+
+[table E-ALB-W] Albuquerque connections of No. 1 (printed within the Westbound table between Belen and Flagstaff)
+at: 0.12 0.35 0.55 0.37
+clock: Mountain
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+| 1399 ar Albuquerque (A.T.&S.F.) | 855 TueWedThuFriSatSunMon
+---
+| ..... lv Albuquerque (A.T.&S.F.) | 630 TueWedThuFriSatSunMon
+
+[table E-GC-W] Williams and Grand Canyon motor coach (printed within the Westbound table)
+at: 0.12 0.39 0.55 0.43
+clock: Mountain
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+<< Motor Coach
+| 1734 lv Williams | ♮705p TueWedThuFriSatSunMon
+| 1798 ar Grand Canyon | ♮905p TueWedThuFriSatSunMon
+>>
+---
+<< Motor Coach
+| 0 lv Grand Canyon | ♮800 TueWedThuFriSatSunMon
+| 64 ar Williams | ♮1000 TueWedThuFriSatSunMon
+>>
+
+[table E-CONN-W] CONNECTING TRAINS. (Westbound)
+at: 0.12 0.46 0.55 0.66
+clock: local
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+| 0 lv New Orleans (Mo.Pac.) | 945p SunMonTueWedThuFriSat
+---
+| 363 lv Houston (G. C. & S. F.) | 830 MonTueWedThuFriSatSun
+| 551 lv Temple {ditto} | 150p MonTueWedThuFriSatSun
+| 1018 ar Clovis (A. T. & S. F.) | 230 TueWedThuFriSatSunMon
+---
+| 0 lv Clovis (A. T. & S. F.) | 245 TueWedThuFriSatSunMon
+| 184 ar Carlsbad {ditto} | 815 TueWedThuFriSatSunMon
+---
+| 0 lv Carlsbad (A. T. & S. F.) | 700p MonTueWedThuFriSatSun
+| 184 ar Clovis {ditto} | 1220 TueWedThuFriSatSunMon
+---
+<< Trailways
+| 0 lv Flagstaff (S. F. Trailways.) | 545p TueWedThuFriSatSunMon
+| 194 ar Phoenix {ditto} | 1220 WedThuFriSatSunMonTue
+>>
+---
+| 0 lv Barstow (A. T. & S. F.) | 620 WedThuFriSatSunMonTue
+| 461 ar San Francisco {ditto} | 830p WedThuFriSatSunMonTue
+---
+<< Motor Coach
+| 0 lv Pasadena | 720 WedThuFriSatSunMonTue
+| 35 ar Long Beach | 835 WedThuFriSatSunMonTue
+>>
+---
+| 0 lv Los Angeles (A.T.&S.F.) | 800 WedThuFriSatSunMonTue
+| 128 ar San Diego {ditto} | 1045 WedThuFriSatSunMonTue
+
+[note] Lve. San Bernardino (A.T.&S.F.) 0, Arr. Riverside 10; Lve. San Bernardino (A.T.&S.F.) 0, Arr. Redlands 9: Interstate revenue passengers from train No. 1 are transported to Riverside or Redlands via limousine without charge upon application to San Bernardino ticket agent.
+
+[table E-2] EAST—VIA BELEN AND CLOVIS. No. 2—The Scout. Non Extra Fare Train.
+at: 0.55 0.16 0.97 0.46
+clock: Pacific to Barstow; Mountain from Ash Fork to Clovis; Central from Clovis
+cols: | 2 Ex
+reads: down
+days: | Dly -
+kind Ex = example day
+| 0 lv Los Angeles (P.T.) (A.T.&S.F.) | 815p SunMonTueWedThuFriSat
+| 9 lv Pasadena (See Note ♯) {ditto} | 843p SunMonTueWedThuFriSat
+| 59 lv San Bernardino {ditto} | 1008p SunMonTueWedThuFriSat
+| 141 lv Barstow {ditto} | 1240 MonTueWedThuFriSatSun
+| 485 lv Ash Fork (M. T.) {ditto} | 1020 MonTueWedThuFriSatSun
+| 508 ar Williams {ditto} | 1120 MonTueWedThuFriSatSun
+---
+| 508 lv Williams (A.T.&S.F.) | 1120 MonTueWedThuFriSatSun
+| 873 lv Belen {ditto} | 700p MonTueWedThuFriSatSun
+---
+| 1113 ar Clovis (M.T.) (A. T. & S. F.) | 1230 TueWedThuFriSatSunMon
+| 1113 lv Clovis (C. T.) {ditto} | 210 TueWedThuFriSatSunMon
+| 1216 ar Amarillo (P. & S. F.) | 530 TueWedThuFriSatSunMon
+| 1423 ar Waynoka (A. T. & S. F.) | 1135 TueWedThuFriSatSunMon
+| 1529 ar Wellington {ditto} | 255p TueWedThuFriSatSunMon
+| 1563 ar Wichita {ditto} | 425p TueWedThuFriSatSunMon
+| 1590 ar Newton {ditto} | 520p TueWedThuFriSatSunMon
+| 1725 ar Topeka {ditto} | 840p TueWedThuFriSatSunMon
+| 1791 ar Kansas City {ditto} | 1015p TueWedThuFriSatSunMon
+---
+| 1791 lv Kansas City (A.T.&S.F) | 1045p TueWedThuFriSatSunMon
+| 2242 ar Chicago (C.T.) {ditto} | 845 WedThuFriSatSunMonTue
+
+[table E-ALB-E] Albuquerque connections of No. 2 (printed within the Eastbound table between Belen and Clovis)
+at: 0.55 0.33 0.97 0.36
+clock: Mountain
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+| 903 ar Albuquerque (A.T.&S.F.) | 750p MonTueWedThuFriSatSun
+---
+| ..... lv Albuquerque (A.T.&S.F.) | 540p MonTueWedThuFriSatSun
+
+[table E-GC-E] Williams and Grand Canyon motor coach (printed within the Eastbound table)
+at: 0.55 0.26 0.97 0.31
+clock: Mountain
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+<< Motor Coach
+| 508 lv Williams | ♮705p MonTueWedThuFriSatSun
+| 572 ar Grand Canyon | ♮905p MonTueWedThuFriSatSun
+>>
+---
+<< Motor Coach
+| 0 lv Grand Canyon | ♮800 MonTueWedThuFriSatSun
+| 64 ar Williams | ♮1000 MonTueWedThuFriSatSun
+>>
+
+[table E-STL-E] Kansas City to St. Louis (connections, printed within the Eastbound table)
+at: 0.55 0.41 0.97 0.44
+clock: Central
+cols: | - - -
+reads: down
+note #1 = (G. M. & O.-Burl.)
+note #2 = (Wabash)
+note #3 = (Mo. Pac.)
+| lv Kansas City | 1100p 1155p 1145p
+| ar St. Louis | 736 730 728
+
+[table E-CONN-E] CONNECTING TRAINS. (Eastbound)
+at: 0.55 0.46 0.97 0.66
+clock: local
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+| 0 lv San Francisco (A.T.&S.F.) | 930 SunMonTueWedThuFriSat
+| 461 ar Barstow {ditto} | 1050p SunMonTueWedThuFriSat
+---
+| 0 lv San Diego (A.T.&S.F.) | 345p SunMonTueWedThuFriSat
+| 128 ar Los Angeles {ditto} | 630p SunMonTueWedThuFriSat
+---
+<< Motor Coach
+| 0 lv Long Beach | 640p SunMonTueWedThuFriSat
+| 35 ar Pasadena | 755p SunMonTueWedThuFriSat
+>>
+---
+<< Trailways
+| 0 lv Phoenix (S. F. Trailways.) | 1201 MonTueWedThuFriSatSun
+| 167 ar Ash Fork {ditto} | 446 MonTueWedThuFriSatSun
+>>
+---
+| 0 lv Clovis (A. T. & S. F.) | 145 TueWedThuFriSatSunMon
+| 467 ar Temple (G. C. & S. F.) | 140p TueWedThuFriSatSunMon
+| 655 ar Houston {ditto} | 650p TueWedThuFriSatSunMon
+---
+| 1018 ar New Orleans (Mo.Pac.) | 720 WedThuFriSatSunMonTue
+---
+| 0 lv Clovis (A.T.&S.F.) | 245 TueWedThuFriSatSunMon
+| 184 ar Carlsbad {ditto} | 815 TueWedThuFriSatSunMon
+---
+| 0 lv Carlsbad (A.T.&S.F.) | 700p MonTueWedThuFriSatSun
+| 184 ar Clovis {ditto} | 1220 TueWedThuFriSatSunMon
+
+[note] Lve. Redlands (A.T.&S.F.) 0, Arr. San Bernardino 9; Lve. Riverside (A.T.&S.F.) 0, Arr. San Bernardino 10: Interstate revenue passengers for train No. 2 are transported to San Bernardino via limousine without charge upon application to ticket agent at Riverside or Redlands.
+
+[equipment] No. 1—Daily (The Scout). Non Extra Fare Train. (Courier-Nurse. Radio. Free porter service and drinking cups.)
+Lounge Car | Chicago to Los Angeles
+Sleeping Car | Chicago to Kansas City | 24 Duplex Roomettes
+Sleeping Car | Chicago to Kansas City | 6-Sec., D.R., 4 D. B.R.
+Sleeping Car | Chicago to Kansas City | 8-Sec., D.R., 2 Compts.
+Sleeping Car | Chicago to Galveston | 10-Sec., D.R., 2 Compts. | (On No. 5 from Newton.)
+Sleeping Car | Chicago to Kansas City | 14-Section
+Sleeping Car | Chicago to Los Angeles | 8-Sec., D.R., 2 Compts.
+Sleeping Car | Chicago to Los Angeles | 10-Section
+Sleeping Car | Chicago to Los Angeles (via Carlsbad) (Carlsbad Caverns) | 8-Section, Drawing-room, 2 Compartments
+Sleeping Car | Houston to Los Angeles | 10-Section, Drawing-room, 2 Compartments | (On Nos. 66-75-92-97 to Clovis.)
+Sleeping Car | Houston to Oakland | 10-Section, 2 Drawing-room | (On Nos. 66-75-92-97 to Clovis).
+Dining Car | Chicago to Los Angeles (Serving all meals.) (Fred Harvey service.) Breakfast $1.15 up; Dinner $1.50 up. Also a la carte service.
+Dining Car | Barstow to Oakland (Train 23.) (Fred Harvey service.)
+Chair Car | Chicago to Los Angeles (for women and children only)
+Chair Cars | Chicago to Los Angeles (Free Reclining Seats.)
+Chair Cars | Chicago to Oakland | (On No. 23 from Barstow.) (Free Reclining Seats.)
+Chair Cars | Houston to Oakland | (On Nos. 66-75-92-97 to Clovis, on No. 23 from Barstow.)
+
+[equipment] No. 2—Daily (The Scout). Non Extra Fare Train. (Courier-Nurse. Radio. Free porter service and drinking cups.)
+Lounge Car | Los Angeles to Chicago
+Sleeping Car | Oakland to Chicago | 10-Section, Drawing-room, 2 Compartments | (On No. 4 from Barstow.)
+Sleeping Car | Oakland to Houston | 10-Section, 2 Drawing-room | (On Nos. 98-91-76-65 from Clovis.)
+Sleeping Car | Los Angeles to Houston | 10 Section, Drawing-room, 2 Compartments | (On Nos. 98-91-76-65 from Clovis.)
+Sleeping Car | Los Angeles to Chicago (via Carlsbad) (Carlsbad Caverns) | 8-Section, Drawing-room, 2 Compartments
+Sleeping Car | Los Angeles to Chicago | 8-Sec., D. R., 2 Compts.
+Sleeping Car | Los Angeles to Chicago | 10-Section
+Sleeping Car | Galveston to Chicago | 10-Sec., D.R., 2 Compts. | (On No. 6 to Newton.)
+Dining Car | Los Angeles to Chicago. Oakland to Barstow. (Serving all meals.) (Fred Harvey service.) Breakfast $1.15 up; Dinner $1.50 up. Also a la carte service.
+Chair Car | Los Angeles to Chicago (for women and children only)
+Chair Cars | Oakland to Chicago (Free Reclining Seats.)
+Chair Cars | Los Angeles to Chicago (Free Reclining Seats.)
+Chair Cars | Oakland to Houston | (On Nos. 98-91-76-65 from Clovis.)

@@ -1,0 +1,239 @@
+format: 2
+page: rail_0953
+printed: 943
+kind: timetable, equipment
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+text: TABLE F. CHICAGO, KANSAS CITY AND CALIFORNIA.
+
+[signs]
+♯ = Gateway to Hollywood, Beverly Hills, Glendale and Santa Monica.
+SunMonTueWedThuFriSat = example day column "By Days": the day of the week at this station, for a start on each day of the week
+MonTueWedThuFriSatSun = example day column "By Days", one day later
+TueWedThuFriSatSunMon = example day column "By Days", two days later
+WedThuFriSatSunMonTue = example day column "By Days", three days later
+
+[table F-3] WEST—VIA LA JUNTA AND ALBUQUERQUE. No. 3—California Limited. Non Extra Fare Train.
+at: 0.10 0.16 0.52 0.42
+clock: Central to Newton; Mountain from La Junta to Ash Fork; Pacific from Needles
+cols: | 3 Ex
+reads: down
+days: | Dly -
+kind Ex = example day
+| 0 lv Chicago (C.T.) (A. T. & S. F.) | 1130p SunMonTueWedThuFriSat
+| 451 ar Kansas City {ditto} | 1000 MonTueWedThuFriSatSun
+---
+| 451 lv Kansas City (A.T.&S.F.) | 1045 MonTueWedThuFriSatSun
+| 517 lv Topeka {ditto} | 1220p MonTueWedThuFriSatSun
+| 651 lv Newton (C.T.) {ditto} | 355p MonTueWedThuFriSatSun
+| 1007 lv La Junta (M.T.) {ditto} | 1250 TueWedThuFriSatSunMon
+| 1286 ar Lamy {ditto} | 847 TueWedThuFriSatSunMon
+| 1353 ar Albuquerque {ditto} | 1035 TueWedThuFriSatSunMon
+| 1734 ar Williams {ditto} | 655p TueWedThuFriSatSunMon
+---
+| 1734 lv Williams (A.T.&S.F.) | 655p TueWedThuFriSatSunMon
+| 1757 ar Ash Fork (M.T.) {ditto} | 750p TueWedThuFriSatSunMon
+| 1934 ar Needles (P. T.) {ditto} | 1050p TueWedThuFriSatSunMon
+| 2101 ar Barstow {ditto} | 305 WedThuFriSatSunMonTue
+| 2183 ar San Bernardino {ditto} | 540 WedThuFriSatSunMonTue
+| 2233 ar Pasadena (See Note ♯) {ditto} | 713 WedThuFriSatSunMonTue
+| 2242 ar Los Angeles (P.T.) {ditto} | 745 WedThuFriSatSunMonTue
+
+[table F-STL-W] St. Louis to Kansas City (connections, printed within the Westbound table)
+at: 0.10 0.22 0.52 0.32
+clock: Central
+cols: | - - -
+reads: down
+note #1 = (Mo. Pac.)
+note #2 = (C. B. & Q.-G. M. & O.)
+note #3 = (Wabash)
+| lv St. Louis | 1150p 1215 1159p
+| ar Kansas City | 730 740 735
+
+[table F-GC-W] Williams and Grand Canyon motor coach (printed within the Westbound table)
+at: 0.10 0.33 0.52 0.37
+clock: Mountain
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+<< Motor Coach
+| 0 lv Williams | 705p TueWedThuFriSatSunMon
+| 64 ar Grand Canyon | 905p TueWedThuFriSatSunMon
+>>
+---
+<< Motor Coach
+| 0 lv Grand Canyon | 445p TueWedThuFriSatSunMon
+| 64 ar Williams | 645p TueWedThuFriSatSunMon
+>>
+
+[table F-CONN-W] CONNECTING TRAINS (Westbound)
+at: 0.10 0.42 0.52 0.62
+clock: local
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+| 0 lv La Junta (A. T. & S. F.) | 330 TueWedThuFriSatSunMon
+| 64 ar Pueblo {ditto} | 445 TueWedThuFriSatSunMon
+| 108 ar Colorado Spgs. {ditto} | 600 TueWedThuFriSatSunMon
+| 183 ar Denver (U.D.) {ditto} | 750 TueWedThuFriSatSunMon
+---
+| 0 lv Denver (U.D.) (A.T.&S.F.) | 750p MonTueWedThuFriSatSun
+| 75 lv Colorado Spgs. {ditto} | 1000p MonTueWedThuFriSatSun
+| 119 lv Pueblo {ditto} | 1105p MonTueWedThuFriSatSun
+| 183 ar La Junta {ditto} | 1230 TueWedThuFriSatSunMon
+---
+<< Motor Coach
+| 0 lv Lamy | 900 TueWedThuFriSatSunMon
+| 18 ar Santa Fe | 945 TueWedThuFriSatSunMon
+>>
+---
+| 0 lv Albuquerque (A.T.&S.F.) | 1045p TueWedThuFriSatSunMon
+| 253 ar El Paso (P. & S. F.) | 700 WedThuFriSatSunMonTue
+---
+| 0 lv Ash Fork (A.T.& S.F.) | 100 WedThuFriSatSunMonTue
+| 194 ar Phoenix {ditto} | 800 WedThuFriSatSunMonTue
+---
+| 0 lv Barstow (A.T.& S.F.) | 620 WedThuFriSatSunMonTue
+| 461 ar San Francisco (P.T.) {ditto} | 830p WedThuFriSatSunMonTue
+---
+<< Motor Coach
+| 0 lv Pasadena | 720 WedThuFriSatSunMonTue
+| 35 ar Long Beach | 835 WedThuFriSatSunMonTue
+>>
+---
+| 0 lv Los Angeles (A.T.&S.F.) | 800 WedThuFriSatSunMonTue
+| 128 ar San Diego {ditto} | 1045 WedThuFriSatSunMonTue
+
+[table F-4] EAST—VIA ALBUQUERQUE AND LA JUNTA. No. 4—California Limited. Non Extra Fare Train.
+at: 0.52 0.16 0.95 0.42
+clock: Pacific to Needles; Mountain from Ash Fork to La Junta; Central from Newton
+cols: | 4 Ex
+reads: down
+days: | Dly -
+kind Ex = example day
+| 0 lv Los Angeles (P.T.) (A.T.&S.F.) | 700p SunMonTueWedThuFriSat
+| 9 lv Pasadena (See Note ♯) {ditto} | 730p SunMonTueWedThuFriSat
+| 59 lv San Bernardino {ditto} | 855p SunMonTueWedThuFriSat
+| 141 lv Barstow {ditto} | 1132p SunMonTueWedThuFriSat
+| 309 lv Needles (P.T.) {ditto} | 308 MonTueWedThuFriSatSun
+| 485 lv Ash Fork (M.T.) {ditto} | 910 MonTueWedThuFriSatSun
+| 508 ar Williams {ditto} | 1010 MonTueWedThuFriSatSun
+---
+| 508 lv Williams (A. T.& S.F.) | 1010 MonTueWedThuFriSatSun
+| 889 lv Albuquerque {ditto} | 630p MonTueWedThuFriSatSun
+| 956 lv Lamy {ditto} | 755p MonTueWedThuFriSatSun
+| 1236 ar La Junta (M.T.) {ditto} | 310 TueWedThuFriSatSunMon
+| 1591 ar Newton (C.T.) {ditto} | 215p TueWedThuFriSatSunMon
+| 1725 ar Topeka {ditto} | 550p TueWedThuFriSatSunMon
+| 1791 ar Kansas City {ditto} | 800p TueWedThuFriSatSunMon
+---
+| 1791 lv Kansas City (A.T.&S. F.) | 900p TueWedThuFriSatSunMon
+| 2242 ar Chicago (C.T.) {ditto} | 730 WedThuFriSatSunMonTue
+
+[table F-GC-E] Williams and Grand Canyon motor coach (printed within the Eastbound table)
+at: 0.52 0.26 0.95 0.31
+clock: Mountain
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+<< Motor Coach
+| 508 lv Williams | 1020 MonTueWedThuFriSatSun
+| 572 ar Gd. Canyon | 1220p MonTueWedThuFriSatSun
+>>
+---
+<< Motor Coach
+| 0 lv Gd. Canyon | 800 MonTueWedThuFriSatSun
+| 64 ar Williams | 1000 MonTueWedThuFriSatSun
+>>
+
+[table F-STL-E] Kansas City to St. Louis (connections, printed within the Eastbound table)
+at: 0.52 0.37 0.95 0.40
+clock: Central
+cols: | - - -
+reads: down
+note #1 = (Mo. Pac.)
+note #2 = (Wabash)
+note #3 = (G. M. & O.-Burl.)
+| lv Kansas City | 1145p 1155p 1100p
+| ar St. Louis | 728 730 736
+
+[table F-CONN-E] CONNECTING TRAINS (Eastbound)
+at: 0.52 0.42 0.95 0.62
+clock: local
+cols: | - Ex
+reads: down
+days: | - -
+kind Ex = example day
+| 0 lv San Francisco (P.T.) (A.T.&S.F.) | 930 SunMonTueWedThuFriSat
+| 461 ar Barstow {ditto} | 1050p SunMonTueWedThuFriSat
+---
+| 0 lv San Diego (A.T.&S.F.) | 345p SunMonTueWedThuFriSat
+| 128 ar Los Angeles {ditto} | 630p SunMonTueWedThuFriSat
+---
+<< Motor Coach
+| 0 lv Long Beach | 545p SunMonTueWedThuFriSat
+| 35 ar Pasadena | 700p SunMonTueWedThuFriSat
+>>
+---
+| 0 lv Phoenix (A. T. & S. F.) | 500p SunMonTueWedThuFriSat
+| 167 ar Ash Fork {ditto} | 1130p SunMonTueWedThuFriSat
+---
+| 0 lv El Paso (P. & S. F.) | 1110p SunMonTueWedThuFriSat
+| 253 ar Albuquerque (A.T.&S.F.) | 715 MonTueWedThuFriSatSun
+---
+<< Motor Coach
+| 0 lv Santa Fe | 700p MonTueWedThuFriSatSun
+| 18 ar Lamy | 745p MonTueWedThuFriSatSun
+>>
+---
+| 0 lv Denver (U.D.) (A.T.&S.F.) | 750p MonTueWedThuFriSatSun
+| 75 lv Colorado Spgs. {ditto} | 1000p MonTueWedThuFriSatSun
+| 119 lv Pueblo {ditto} | 1105p MonTueWedThuFriSatSun
+| 183 ar La Junta {ditto} | 1230 TueWedThuFriSatSunMon
+---
+| 0 lv La Junta (A.T.&S.F.) | 330 TueWedThuFriSatSunMon
+| 64 ar Pueblo {ditto} | 445 TueWedThuFriSatSunMon
+| 108 ar Colorado Spgs. {ditto} | 600 TueWedThuFriSatSunMon
+| 183 ar Denver (U.D.) {ditto} | 750 TueWedThuFriSatSunMon
+
+[equipment] No. 3—Daily. (California Limited.) Non Extra Fare Train.
+Lounge Car | Chicago to Los Angeles | Radio
+Sleeping Car | Chicago to Los Angeles | 10-Section, Lounge
+Sleeping Car | Chicago to Los Angeles | 6-Compartments, 3 Drawing-rooms
+Sleeping Car | Chicago to Los Angeles | 8-Section, Drawing-room, 2-Compartments
+Sleeping Car | Chicago to Oakland | 10-Section, Drawing-room, 2-Compartments | (on No. 23 from Barstow)
+Sleeping Car | Dodge City to Denver | 12-Section, Drawing-room | (on No. 13-130 from La Junta)
+Sleeping Car | Denver to Los Angeles | 8-Section, Drawing-room, 2 Compartments | (on No. 141-14 to La Junta)
+Sleeping Car | Denver to Phoenix | 10-Section, 2 Drawing-rooms | (on No. 141-14 to La Junta; on No. 47 from Ash Fork)
+Sleeping Car | Phoenix to Los Angeles | 10-Section, 2 Drawing-rooms | (on No. 170-117 to Cadiz)
+Dining Car | Chicago to Los Angeles (Fred Harvey service)
+Dining Car | Barstow to Oakland (on connecting train) (Fred Harvey service)
+Santa Fe Parlor-Lounge Car | Los Angeles to San Diego (on connecting train)
+Chair Cars | Chicago to Los Angeles (Free reclining seats.)
+Chair Cars | Denver to Los Angeles | (on No. 141-14 to La Junta) (Free reclining seats.)
+Smoker-Chair Car | Chicago to Denver
+Smoker-Chair Car | Barstow to Oakland
+
+[equipment] No. 4—Daily. (California Limited.) Non Extra Fare Train.
+Lounge Car | Los Angeles to Chicago | Radio
+Sleeping Car | Los Angeles to Chicago | 10-Section, Lounge
+Sleeping Car | Los Angeles to Chicago | 6-Compartments, 3 D.R.
+Sleeping Car | Los Angeles to Chicago | 8-Section, D.R., 2-Compts.
+Sleeping Car | Los Angeles to Denver | 8-Section, Drawing-room, 2 Compartments | (on No. 13-130 from La Junta)
+Sleeping Car | Los Angeles to Phoenix | 10-Section, 2 Drawing-room | (on No. 118-181 from Cadiz)
+Sleeping Car | Oakland to Chicago | 10-Sec., D.R., 2-Compt. | (on No. 2 to Barstow)
+Sleeping Car | Phoenix to Denver | 10-Section, 2 Drawing-room | (on No. 42 to Ash Fork; on No. 13-130 from La Junta)
+Sleeping Car | Denver to Dodge City | 12-Section, Drawing-room | (on No. 141-14 to La Junta)
+Sleeping Car | Kansas City to Chicago | 24 Duplex Roomettes; 8-Section, Drawing-room, 2 Compartments
+Sleeping Car | Tulsa to Chicago | 8-Section, 2 Compartments, 2 Double Bedrooms | (on No. 48 to Kansas City)
+Dining Car | Los Angeles to Chicago (Fred Harvey service)
+Dining Car | Oakland to Barstow (on connecting train) (Fred Harvey service)
+Santa Fe Parlor-Lounge Car | San Diego to Los Angeles (on connecting train)
+Chair Cars | Los Angeles to Chicago (free reclining seats)
+Chair Cars | Los Angeles to Denver | (on No. 13-130 from La Junta) (free reclining seats)
+Smoker Chair Car | Denver to Chicago
+Smoker Chair Car | Oakland to Barstow
+
