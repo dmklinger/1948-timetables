@@ -28,15 +28,21 @@ def group(text,P,t):
     for s in re.findall(r'(?i)note\W*([^\w\s])|^([^\w\s])$',text) if not by else ():      # "See Note ◆": what the note with that sign says
         z=s[0] or s[1]; m=next((m for x in [t['uses'].get(z) or '',*(x['text'] for x in P['signs']+t['signs'] if x['sign']==z),*(' '.join(n['text']) for Q in (P,*beside(P,(t['uses'].get(z) or '')+text+' '.join(x['text'] for x in P['signs']+t['signs'] if x['sign']==z)+' '.join(' '.join(n['text']) for n in P['notes'] if z in n['text'][0][:12]))) for n in Q['notes'] if re.match(rf'(?i)\W*(?:note\W*)?{re.escape(z)}',n['text'][0]))] if (m:=meaning(re.sub(r'(?i)^note\W*','',x))).get('by')),{}); by=m.get('by')
     return by,(m.get('firm') or re.sub(r'(?i)^via ','',text)) if by else None
+CORNER=re.compile(r"(?i)^(?:([A-Z][a-z]+(?: [A-Z][a-z]+)?), )?(?:\S+ ave(?:nue)?\b\.? ?(?:at|and|&) ?(?:w\S*|e\S*)? ?\d+\w* st(?:reet)?\b|[\w ]+ center term|[\w ]+ st\.? ferry\b)")      # '8th Ave.& W. 41st St.', 'New York, Rockefeller Center Terminal', 'Chambers St. Ferry': a place in a town, not a town
 def cities(rows):
     """the town whose stations these rows are: 'NEW YORK' heads the hotels and stations of Route 1 to Route 5. Within a brace it holds for all of it, wherever it stands; elsewhere for what follows, up to the next line across"""
     name=lambda s:(m[0].strip(' .').title() if (m:=re.match(r'(?:[A-Z][A-Za-z]+[. ]*){1,3}$',re.sub(r'(?i)\{[^}]*\}|\([^)]*\)|\broute \d+|^\W*(?:lve?|arr?)\b\.?|\b(?:lve?|arr?|arrive|leave)\b\W*$','',s).strip(' .').replace('  ',' '))) and not re.search(r'(?i)\b(arrive|leave|via|service|only|daily|line|branch|time|route|division|rail|bus)\b',s.replace('rail-auto','')) or m and 'oute' in s else None)
-    o={}; brace=[]; now=None; soft=False
+    o={}; brace=[]; now=None; soft=False; last=None
     def over(t):      # 'LVE.] (East. time.) [ARR. + Pittsburgh', and under it '(P. & L. E. Station)', '(B. & O. Station)'
         w=re.sub(r'\{[^}]*\}|\([^)]*\)|(?i:\b(?:leave|arrive|lve?|arr?)\b)|[^A-Za-z .]',' ',t).strip(' .'); return re.sub(r'\s+',' ',w) if re.fullmatch(r'[A-Z][a-z]+\.?(?:\s+[A-Z][a-z]+){0,2}',w) else None
     for k,r in enumerate(rows):
         if r['type'] in('marks','text') and not brace and (b:=next((x['stop']['name'] for x in rows[k+1:k+3] if x['type']=='stop'),'')) and re.fullmatch(r'\W*\([^()]*\)\W*',re.sub(r'\{[^}]*\}','',b)) and over(r.get('text') or '') and not name(r['text']): now=over(r['text']); soft=True; continue
         if soft and not(r['type']=='stop' and re.match(r'\W*\(',re.sub(r'\{[^}]*\}','',r['stop']['name']))): soft=False; now=None      # only for the stations in brackets right below it
+        if r['type']=='stop':
+            w=re.sub(r'\{[^}]*\}','',r['stop']['name']).strip(); m=re.match(r'([A-Z][a-z]+(?: [A-Z][a-z]+)?) \([^()]*(?:\b(?:ferry|sta|station|term|terminal)\b)[^()]*\)',w,re.I)
+            if (c:=CORNER.match(w)): last=c[1] or last
+            else: last=m[1] if m else None      # 'New York (Chambers St. Ferry)', and under it the corners where the coach stops
+        elif r['type'] in('block','text') and (h:=name(re.sub(r'[—–-]+',' ',r['text']))): last=h
         if r['type']=='open': brace.append([None,[]])
         elif r['type']=='close' and brace:
             n,l=brace.pop(); o.update({x:n for x in l if n})
@@ -45,7 +51,7 @@ def cities(rows):
             n=name(r['text'])
             if brace: brace[-1][0]=brace[-1][0] or n
             elif n or r['type']=='block': now=n
-        elif r['type']=='stop': o[r['line']]=now; brace and brace[-1][1].append(r['line'])
+        elif r['type']=='stop': o[r['line']]=now or (last if CORNER.match(re.sub(r'\{[^}]*\}','',r['stop']['name']).strip()) else None); brace and brace[-1][1].append(r['line'])
     return o
 plain_town=lambda n:re.sub(r'[^a-z]','',re.sub(r'\([^)]*\)|\{[^}]*\}','',n.lower()))
 def in_title(s):
@@ -115,7 +121,7 @@ def to_the_train(trips,stops):
         after=sorted((q for q in T if (q['line']-c[-1]['line'])*way>0),key=lambda q:(q['line']-c[-1]['line'])*way); before=sorted((q for q in T if (q['line']-c[0]['line'])*way<0),key=lambda q:-(q['line']-c[0]['line'])*way)
         named=lambda l:next((q for q in l if told(q,said)),l[0] if l else None); on,off=named(after),named(before)
         if on and (kinds!={'arrive'} or not off) and (at(on)-at(c[-1]))%1440<=180: x['segments'][-1].append(dict(keep(on),type='arrive',joint=True))
-        elif off and (at(c[0])-at(off))%1440<=90: x['segments'][0].insert(0,dict(keep(off),type='depart',joint=True))
+        elif off and (at(c[0])-at(off))%1440<=180: x['segments'][0].insert(0,dict(keep(off),type='depart',joint=True))
     for x in trips:
         w=x.get('meets'); c=[q for s in x['segments'] for q in s]; said=x.pop('said',None) or ''
         if x.get('mode')!='bus' or type(w) is not int or len({town(q) for q in c})>1: continue
