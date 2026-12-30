@@ -1,0 +1,121 @@
+format: 2
+page: rail_0967
+printed: 957
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily.
+f = Flag stop.
+n = Stops to discharge paying passengers from Gallup and beyond and to receive paying passengers for Trinidad and beyond.
+q = Stops to discharge paying passengers, and receive paying passengers for Kansas City and beyond
+t = Stops to receive paying passengers for Pueblo and beyond or discharge paying passengers from Dodge City and beyond.
+u = Stops to receive paying passengers for beyond La Junta and discharge paying passengers from Albuquerque and beyond.
+x = Stops to discharge paying passengers from Trinidad or beyond and to receive paying passengers for Gallup or beyond.
+y = Stops to discharge paying passengers from Pueblo or beyond and to receive paying passengers for Dodge City or beyond.
+z = Stops to receive or discharge paying passengers.
+v = Stops to receive paying passengers for La Junta and beyond.
+♯ = Stops to receive paying passengers for Dodge City and beyond or discharge paying passengers from beyond La Junta.
+Ψ = Stops to receive paying passengers for Raton or beyond and to discharge paying passengers from La Junta and beyond.
+♮ = Operating stop only.
+● = Fred Harvey meal stop.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] The superscript numbers after station names are table numbers.
+
+[table 3] Dodge City, La Junta and Albuquerque
+at: 0.11 0.14 0.95 0.83
+date: 1948-02-29
+clock: Central to Dodge City; Mountain west of Dodge City
+cols: 3 127 17 21 23-9 19 | 128 22 20 10-24 18 4
+name 3,4 = California Limited. Non Extra Fare Train. (printed sideways in these columns)
+name 17,18 = The Super Chief. Extra Fare Train. Lightweight Streamlined Standard Sleeping Cars only. For restrictions, see Note page 940.
+name 21,22 = El Capitan. Lightweight Streamlined Extra Fare Train. Chair Cars only. For restrictions, see Note page 940.
+name 19 = The Chief. Extra Fare Train. Lightweight Streamlined Standard Sleeping Cars only. See Note regarding restrictions, page 940.
+name 20 = The Chief. Extra Fare Train. Lightweight Streamlined Standard Sleeping Cars only. See Note for restrictions, page 940.
+name 23-9,10-24 = Centennial State. (printed sideways below La Junta, where the rows are dotted or blank)
+PM . PM PM PM PM | ^ (Central time.) | . AM AM . PM AM
+*1130p . *700p *545p *1201p *130p | 0 lve. Chicago {+ ♁ rail-auto} arr. | . 715 1130 330p 145p 730
+AM PM AM AM PM PM | ^ LEAVE] [ARRIVE | AM PM AM PM AM PM
+*1045 *1030p *215 *100 *945p *1015p | 451.1 Kansas City {+ ♁ rail-auto} | 915 1125p 240 630 555 800p
+815p ●925 ♮717 558 550 415 | 789.3 Dodge City {+ ♁} | *750p *623p *857p 1035p ♮1258 *950
+PM AM AM AM AM AM | ^ ARRIVE] (C. T.) [LEAVE | PM PM PM PM *AM AM
+---
+PM AM *AM AM AM AM | ^ (Mountain time.) LEAVE] [ARRIVE | PM PM PM PM PM AM
+*725p *845 ♮620 *501 *455 *320 | 789.3 Dodge City²,⁴⁰ {+ ♁} | ●630p 520p 752p 930p ♮1155p 840
+- - - - - - | 794.4 Sears {♁} | - - - - - -
+- f857 - - - - | 798.2 Howell {♁} | f616p - - - - -
+750p 911 - - - - | 808.0 Cimarron {♁} | 606p - - - - f806
+- 919 - - - - | 814.1 Ingalls {♁} | 556p - - - - -
+- f928 - - - - | 820.8 Charleston | f547p - - - - -
+- 935 - - - - | 826.9 Pierceville {♁} | 538p - - - - -
+825p 954 - - 555 - | 839.2 Garden City ⁸² {+ ♁} | 520p - - 825p - 720
+- 1015 - - - - | 853.8 Deerfield {♁} | 455p - - - - ♯-
+f853p 1024 - - - - | 861.1 Lakin {♁} | 445p - - - - f636
+- f1032 - - - - | 868.4 Hartland {♁} | f431p - - - - -
+- 1045 - - - - | 879.0 Kendall {♁} | 417p - - - - -
+927p 1100 - - 647 - | 890.7 arr. Syracuse {+ ♁} lve. | 403p - - 725p - 552
+932p 1105 - - 652 - | 890.7 lve. Syracuse arr. | 355p - - 720p - 547
+- 1125 - - - - | 905.6 Coolidge {♁} | 335p - - - - -
+956p 1134 - - t- - | 911.7 Holly⁴² {+ ♁} | 328p - - y- - 522
+- z1143 - - - - | 918.3 Barton | - - - - - -
+- 114? - - - - | 922.1 Granada {♁} | 317p - - - - -
+- z1205p - - - - | 933.7 Clucas {♁} | - - - - - -
+1045p 1213p - - 746 - | 939.1 Lamar⁴³ {+ ♁} | 300p - - 625p - 450
+- f1224p - - - - | 947.2 Prowers {♁} | f249p - - - - -
+- 1238p - - - - | 958.0 Caddoa {♁} | 236p - - - - -
+- z1247p - - - - | 963.6 Hilton {♁} | - - - - - -
+1148p 1259p - - f822 - | 972.8 Las Animas⁴²,⁹⁶ {+ ♁} | 218p - - f543p - 412
+- z106p - - - - | 977.9 Riverdale {♁} | - - - - - -
+1220 125p 857 742 845 625 | 991.7 ar. La Junta⁹,⁴²,⁹⁶ {+} lv. | *155p 245p 440p *520p 920p 350
+1250 PM 902 747 AM 635 | 991.7 lve. La Junta {♁} arr. | PM 240p 430p PM 915p 310
+f115 . - - . - | 1009.2 Timpas {♁} | . - - . - -
+f149 . - - . - | 1037.0 Thatcher {♁} | . - - . - -
+- . - - . - | 1046.1 Tyrone {♁} | . - - . - -
+- . - - . - | 1055.3 Earl {♁} | . - - . - -
+- . - - . - | 1069.1 El Moro | . - - . - -
+245 . - Ψ905 . 805 | 1073.5 Trinidad {+ ♁} | . q120p 255p . - 115
+- . - - . - | 1078.6 Starkville {♁} | . - - . - -
+- . - - . - | 1088.5 Wootton {♁} | . - - . - -
+- . - - . - | 1089.5 Lynn {♁} | . - - . - -
+350 . ♮1119 1004 . 910 | 1096.3 Raton {+ ♁} | . 1223p 155p . ♮648p 1210
+- . - - . - | 1099.1 Dillon {♁} | . - - . - -
+- . - - . - | 1101.2 Otero | . - - . - -
+- . - - . - | 1107.8 Hebron | . - - . - -
+f422 . - - . - | 1122.5 Maxwell {♁} | . - - . - -
+f428 . - - . - | 1127.5 French | . - - . - -
+442 . - - . - | 1135.9 Springer {♁} | . - - . - f1120p
+f457 . - - . - | 1146.7 Colmor {♁} | . - - . - -
+- . - - . - | 1151.0 Nolan | . - - . - -
+518 . - - . - | 1162.0 Wagon Mound {♁} | . - - . - u-
+- . - - . - | 1166.9 Bond | . - - . - -
+- . - - . - | 1172.0 Optimo {♁} | . - - . - -
+f542 . - - . - | 1179.0 Shoemaker {♁} | . - - . - -
+f552 . - - . - | 1186.4 Watrous {♁} | . - - . - -
+620 . ♮117p 1201p . 1105 | 1206.3 arr. Las Vegas {+ ♁} lve. | . 1023 1147 . ♮459p 1000p
+625 . ♮120p 1204p . 1110 | 1206.3 lve. Las Vegas arr. | . 1020 1142 . ♮456p 950p
+f659 . - - . - | 1224.8 Chapelle {♁} | . - - . - -
+f718 . - - . - | 1235.4 Ribera {♁} | . - - . - -
+- . - - . - | 1239.4 Sands | . - - . - -
+f736 . - - . - | 1242.8 Ilfeld {♁} | . - - . - -
+f755 . - - . - | 1251.6 Rowe {♁} | . - - . - -
+816 . - x- . f1244p | 1260.8 Glorieta {♁} | . - f1022 . - -
+- . - - . - | 1265.4 Canyoncito {♁} | . - - . - -
+847 . - x150p . 107p | 1270.5 arr. Lamy⁴⁷ {♁} lve. | . n847 1000 . - 755p
+---
+945 . . 240p . 200p | 1288.6 ar Santa Fe⁴⁷ {+ rail-auto} lv | . 745 900 . . 700p
+745 . . 1250p . 1201p | 1288.6 lv. Santa Fe {Motor coach service} ar. | . 945 1055 . . 850p
+---
+847 . - x150p . 107p | 1270.5 lve. Lamy arr. | . n847 1000 . - 755p
+- . - - . - | 1279.0 Kennedy {♁} | . - - . - -
+f912 . - - . - | 1287.5 Los Cerrillos {♁} | . - - . - v-
+- . - - . - | 1289.2 Waldo | . - - . - -
+- . - - . - | 1295.3 Rosario | . - - . - -
+f935 . - - . - | 1301.1 Domingo {♁} | . - - . - -
+1005 . - - . - | 1321.8 Bernalillo {♁} | . - - . - -
+- . - - . - | 1330.4 Alameda | . - - . - -
+1035 . 420p 310p . 220p | 1338.1 Albuquerque⁴,⁷,¹⁰ {+ ♁} | . *740 *850 . *210p *630p
+AM . PM PM . PM | ^ arr. (Mountain time.) lve. | . AM AM . PM PM

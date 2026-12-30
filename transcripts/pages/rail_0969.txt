@@ -1,0 +1,238 @@
+format: 2
+page: rail_0969
+printed: 959
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily
+† = daily, except Sunday
+f = flag stop
+g = stops to take revenue passengers for beyond Bakersfield
+o = daily motor train
+p = stops to leave revenue passengers from Bakersfield and beyond
+r = stops to discharge revenue passengers from east of Barstow or west of Bakersfield
+t = stops to discharge paying passengers from Arizona and California points
+x = bus service
+y = stops to discharge revenue passengers from Stockton and beyond.
+Ψ = Stops to take revenue passengers for Santa Ana, Los Angeles and beyond.
+v = Stops to discharge revenue passengers from Los Angeles or Santa Ana.
+◊ (diamond with a dot) = Stops to discharge paying passengers from beyond Seligman.
+⊡ = Stops to receive paying passengers for Belen and beyond.
+□ = Passengers from San Diego, Del Mar, Oceanside and Santa Ana destined Williams; also Belen and beyond who wish to use train No. 24 transfer from No. 73 at Fullerton 1 47 p.m. to train No. 24 leaving Fullerton 2 05 p.m.
+z = Stops to discharge paying passengers from Belen and beyond and to receive paying passengers for Amarillo and beyond.
+♯ = Stops to receive revenue passengers for beyond Albuquerque or Belen and to discharge revenue passengers from beyond Bakersfield.
+♮ = Stops to discharge revenue passengers from Amarillo and beyond.
+■ = Stops to discharge revenue passengers from Stockton; also Richmond and beyond.
+● = Fred Harvey meal stop.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] The superscript numbers after station names are table numbers.
+[note] SAN FRANCISCO-OAKLAND TERMINALS. Santa Fe passenger trains, westbound, operate into Oakland Station (40th St. and San Pablo Ave.) thence by motor coach to new Santa Fe Passenger Terminal (44 4th St., just off Market St.) San Francisco, eastbound, service is via motor coach San Francisco to Oakland, thence train. Stop is made at Berkeley Station (University Ave. and West St.) both westbound and eastbound.
+
+[table 5] Barstow, Los Angeles, Bakersfield and San Francisco
+at: 0.14 0.12 0.56 0.70
+date: 1948-02-29
+clock: Pacific
+cols: 7 - 23 23@2 | 24 2 -@2 -@3
+name 23 = The Grand Canyon.
+name -,23@2 rows Shafter to San Francisco = Golden Gate. Lightweight Streamlined Train. Non Extra Fare Train.
+name 24,-@2 rows Shafter to San Francisco = Golden Gate. Lightweight Streamlined Train. Non Extra Fare Train.
+note 7 = Numbers above the columns are those of the upper part; from Bakersfield the row of numbers below gives the train of each column.
+PM . AM AM | ^ (Pacific time.) | PM PM . .
+*500p . *620 *620 | 2086.4 lv. Barstow⁴,⁷,¹² {+ ♁} ar. | 610p 1050p . .
+- . - - | 2096.6 Hinkley {♁} | - f1032p . .
+- . - - | 2119.6 Kramer | - p- . .
+610p . g◊ g◊ | 2137.4 Muroc | ♯- 940p . .
+700p . 820 820 | 2157.8 Mojave {+ ♁} | 440p 910p . .
+920p . 1050 1050 | 2227.4 ar. Bakersfield {+} lv. | 220p 645p . .
+---
+<< Bus
+Bus Bus Bus Bus | | Bus Bus Bus Bus
+PM PM AM AM | ^ LVE.] (Bus Sta.) [ARR. | PM PM AM AM
+*540p *1215p *755 *755 | lv Los Angeles {+ rail-auto} ar | 525p 1030p 340 1145
+917p 335p 1115 1115 | arr. Bakersfield lve. | *210p *705p *1215 *800
+>>
+---
+[7] [63] [23] [61] | | [60] [2] [62] [6]
+*935p *345p *1125 *1120 | 2227.4 lv. Bakersfield⁶⁹ {rail-auto} ar. | 205p 630p 1205 730
+1000p - 1150 - | 2245.2 Shafter {+} | - 557p y- 658
+1012p - 1201p - | 2252.7 Wasco {+ ♁} | - 545p y- 643
+- - p- - | 2264.2 Kernell | - - - -
+f1035p - p- - | 2271.7 Allensworth {♁} | - - - f619
+f1047p - p- - | 2281.8 Angiola {♁} | - - - -
+1059p - 1240p - | 2290.6 Corcoran⁶⁵ {+ ♁} | - 500p y- 555
+- - p- - | 2299.8 Guernsey {♁} | - - - -
+1128p 455p 110p 1230p | 2307.6 Hanford {+ ♁} | 1245p 430p 1041p 530
+- - p- - | 2313.0 Shirley | - - - -
+f1141p - 124p - | 2315.7 Laton⁶⁷ {♁} | - f410p - f510
+- - p- - | 2330.8 Oleander {♁} | - - - -
+1206 - p- - | 2334.9 Calwa⁶⁵ | - 347p - -
+1212 527p 156p 102p | 2337.8 arr. Fresno⁶⁵ {+ ♁} lve. | 1205p 340p 1007p 440
+1230 530p 205p 105p | 2337.8 lve. Fresno {rail-auto} arr. | 1202p 330p 1005p 425
+- - p- - | 2345.4 Figarden | - - - -
+- - p- - | 2353.7 Trigo | - - - -
+f102 - p- - | 2359.3 Madera {+ ♁} | - g■ - f352
+- - p- - | 2365.8 Kismet {♁} | - - - -
+- - p- - | 2370.0 Sharon {♁} | - - - -
+f127 - f310p - | 2381.2 LeGrand {♁} | - 228p - f325
+- - p- - | 2387.0 Planada {♁} | - - - -
+145 629p 330p 204p | 2395.8 Merced {+ ♁} | 1108 204p 909p 304
+- - p- - | 2402.0 Cuba | - - - -
+f223 - p- - | 2419.3 Denair {+ ♁} | - f128p - f223
+f235 - 410p - | 2425.5 Hughson {+ ♁} | - 118p - 214
+f240 - f415p - | 2428.9 Empire {+ ♁} | - f108p - f204
+300 - 430p - | 2436.0 Riverbank {+ ♁} | - 100p - 155
+f308 - f438p - | 2441.3 Escalon {+ ♁} | - f1247p - f142
+- - p- - | 2446.7 Avena | - - - -
+- - p- - | 2452.2 Burnham | - - - -
+345 731p 510p 307p | 2461.1 Stockton {+ ♁} | 1012 1220p 810p 115
+f357 - p- - | 2469.0 Holt {♁} | - f1201p - f1247
+f405 - p- - | 2474.5 Middle River {♁} | - f1154 - f1238
+- - p- - | 2476.5 Orwood {♁} | - - - -
+f419 - p- - | 2482.7 Knightsen {♁} | - f1143 - f1226
+f425 - p- - | 2485.8 Oakley | - f1138 - f1221
+438 - 605p - | 2491.8 Antioch {+ ♁} | - 1129 - 1212
+f445 - 614p - | 2495.5 Pittsburg {+ ♁} | - 1121 - 1203
+f500 - f629p - | 2503.3 Port Chicago {+ ♁} | - 1110 - 1152p
+- - p- - | 2508.8 Vine Hill | - - - -
+- - p- - | 2510.5 Muir | - - - -
+- - p- - | 2513.1 Glen Frazer {♁} | - - - -
+- - p- - | 2515.0 Christie | - - - -
+f539 844p f711p 418p | 2521.2 Pinole {♁} | 900 1039 700p 1120p
+- - p- - | 2527.5 San Pablo {♁} | - - - -
+600 856p 730p 430p | 2529.3 Richmond {+ ♁} | 850 1025 650p 1105p
+620 915p 750p 450p | 2537.3 Berkeley {+ ♁} | 832 1005 632p 1045p
+630 925p 800p 500p | 2540.2 ar. Oakland {+ ♁ rail-auto} lv. | *822 *955 *622p *1035p
+Bus Bus Bus Bus | (40th & San Pablo Ave.) | Bus Bus Bus Bus
+*640 *930p *810p *505p | 2540.2 lve. Oakland arr. | 820 950 620p 1020p
+700 950p 830p 525p | 2547.2 San Francisco {+ ♁ rail-auto} | *800 *930 *600p *1000p
+AM PM PM PM | ^ ARRIVE] [LEAVE | AM AM PM PM
+
+[table 7] Chicago and California (Via Amarillo and Belen.)
+at: 0.57 0.13 0.90 0.90
+date: 1948-04-04
+clock: Central to Clovis; Mountain west of Clovis; Pacific at Barstow and west
+cols: 1 23 | 2 24
+PM PM | ^ LEAVE] [ARRIVE | AM PM
+*900p *1201p | 0 Chicago (C.T.) {+ ♁ rail-auto} | 845 330p
+800 945p | 451.1 lv. Kansas City {+ ♁ rail-auto} ar. | 1015p 630
+1205p 1255 | 636.2 arr. Newton²,⁷² lve. | 610p 310
+1250p 110 | 636.2 lve. Newton {+ ♁} arr. | 520p 300
+145p 205 | 663.4 lv. Wichita²³,²⁸,²⁹,⁷²,⁹¹ {+ ♁} ar. | 425p 205
+205p ⊡- | 679.0 lv. Mulvane²³,⁷²,⁹¹ {+ ♁} ar. | 355p t-
+245p 310 | 697.5 arr. Wellington⁵²,⁹¹ {+} lve. | 305p 110
+---
+255p 320 | 697.5 lve. Wellington arr. | 255p 100
+- - | 712.7 Milan {♁} | f224p -
+- - | 717.8 Argonia {+ ♁} | - -
+- - | 725.1 Danville {♁} | f205p -
+345p - | 732.4 Harper³⁰,⁹¹ {+ ♁} | 155p -
+402p - | 744.2 Attica³⁵,⁹¹ {+ ♁} | 131p -
+- - | 758.4 Hazelton⁹¹ {+ ♁} | f110p -
+431p 431 | 765.5 Kiowa⁴⁶,⁹¹ {+ ♁} | 101p 1144p
+f443p - | 775.0 Capron {♁} | f1243p -
+503p 455 | 783.3 Alva {+ ♁} | 1230p 1120p
+f521p - | 794.3 Avard | f1209p -
+540p 520 | 804.1 arr. Waynoka³¹ {+} lve. | 1150 1050p
+545p 525 | 804.1 lve. Waynoka {♁} arr. | 1135 1045p
+f601p - | 814.4 Belva | f1112 -
+f608p - | 819.8 Quinlan | f1102 -
+f618p - | 825.7 Curtis {♁} | f1051 -
+f628p - | 829.6 Mooreland | f1041 -
+655p 615 | 840.2 Woodward {+ ♁} | 1022 1001p
+f716p - | 855.7 Fargo {♁} | f953 -
+728p - | 864.1 Gage {♁} | 943 -
+750p 652 | 871.8 Shattuck {+ ♁} | 928 919p
+= Oklahoma-Texas State Line (P.&S.F.)
+812p - | 886.1 Higgins {+ ♁} | 902 -
+f829p - | 901.4 Glazier {+ ♁} | f839 -
+845p 735 | 912.5 arr. Canadian {+ ♁} lve. | 820 828p
+845p 735 | 912.5 lve. Canadian arr. | 820 828p
+- - | 922.8 Mendota | - -
+925p - | 934.3 Miami {+ ♁} | 730 -
+952p 821 | 956.3 Pampa {+ ♁} | 702 742p
+f1022p - | 963.3 Kingsmill | f630 -
+1030p - | 970.2 White Deer {+ ♁} | 621 -
+1046p - | 983.4 Panhandle {+ ♁} | 605 -
+1120p 930 | 1010.4 arr. Amarillo {+ ♁ rail-auto} lve. | 530 640p
+1140p 940 | 1010.4 lve. Amarillo arr. | 510 630p
+1210 - | 1027.8 Canyon {+ ♁} | 442 -
+f1225 - | 1037.9 Umbarger | f421 -
+- - | 1044.0 Dawn | f411 -
+1256 1036 | 1056.9 Hereford {+ ♁} | 352 541p
+- - | 1065.2 Summerfield | - -
+- - | 1072.1 Black | f325 -
+f125 - | 1079.2 Friona {+ ♁} | 315 -
+f143 - | 1091.5 Bovina {+ ♁} | f253 -
+204 - | 1104.8 Farwell-Texico {+ ♁} | 235 -
+= N.M.-Texas Line (A.T.&S.F.)
+220 1140 | 1114.1 arr. Clovis⁹²,⁹³ (C.T.) {+ ♁} lve. | 210 435p
+150 1055 | 1114.1 lve. Clovis (Mt. time.) arr. | 1230 325p
+- - | 1119.6 Gallaher | - -
+- - | 1125.0 Grier | - -
+- - | 1130.3 St. Vrain | - -
+227 - | 1138.2 Melrose {+ ♁} | 1152p -
+- - | 1155.9 Tolar {♁} | - -
+f253 - | 1160.2 Taiban {♁} | f1121p -
+- - | 1167.5 La Lande {♁} | - -
+313 ⊡♮ | 1174.2 Fort Sumner {+ ♁} | 1102p z-
+- - | 1187.7 Ricardo {♁} | - -
+f353 - | 1201.3 Yeso {♁} | f1030p -
+- - | 1213.5 Buchanan {♁} | - -
+- - | 1226.4 Duoro {♁} | - -
+450 ⊡♮ | 1244.9 Vaughn {+ ♁} | 940p z-
+f522 - | 1261.2 Encino {♁} | f915p -
+- - | 1272.9 Pedernal {♁} | - -
+- - | 1286.2 Lucy {♁} | - -
+614 - | 1299.5 Willard⁴⁴ {+ ♁} | f832p -
+638 ⊡♮ | 1313.1 Mountainair {+ ♁} | 815p z-
+- - | 1319.6 Abo | - -
+- - | 1326.3 Scholle {♁} | - -
+745 340p | 1353.9 ar. Belen⁴,¹⁰ (Mt. time.) {+ ♁} lv. | *700p *1100
+---
+o805 o405p | 1353.9 lve. Belen arr. | 630p 1035
+855 455p | 1384.1 arr. Albuquerque³,⁴,¹⁰ lve. | o540p o945
+---
+o630 o240p | 0.0 lve. Albuquerque {+ ♁} arr. | 750p 1155
+720 330p | 30.2 arr. Belen lve. | o700p o1105
+---
+*800 *355p | 1353.9 lve. Belen arr. | 645p 1045
+450p 1100p | 1718.9 arr. Williams⁴,¹¹,⁵⁵ {+ ♁} lve. | *1120 *340
+---
+x905p 700 | 1783.2 ar. Grand Canyon⁴,⁵⁵ {+ ♁} lv. | x*800 *800p
+x800 800p | 1783.2 lve. Grand Canyon arr. | x905p 700
+---
+145 600 | 2085.9 arr. Barstow (P.T.) {+ ♁} lve. | *1240 *625p
+715 1040 | 2226.4 ar. Los Angeles (P.T.) {+ rail-auto} lv. | *815p *130p
+---
+620 620 | 2085.9 lve. Barstow (P.T.) {+ ♁} arr. | 1050p 610p
+830p 525p | 2546.7 San Francisco (P.T.) {+ ♁ rail-auto} | *930 *800
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 6] Los Angeles and San Diego.-Surf Line.
+at: 0.11 0.72 0.57 0.90
+date: 1948-02-29
+clock: Pacific
+cols: 78 76 74 72 70 | 71 73 75 77 79
+name 78,76,74,72,71,73,77,79 = San Diegan
+PM PM AM AM AM | ^ LVE.] (Pac. time.) [ARR. | AM PM PM PM PM
+*730p *330p *1145 *800 *1230 | 0 Los Angeles {+ ♁ rail-auto} | 1045 230p 600p 630p 1000p
+- - - r- 109 | 25.6 Fullerton⁶⁴ {+ ♁} | - □147p 508p - -
+- - - - 119 | 28.3 Anaheim⁶⁴ {+ ♁} | - - 456p - -
+- - - - 130 | 33.2 Orange⁶⁴ {+ ♁} | - - 450p - -
+812p 412p 1227p 842 143 | 36.1 Santa Ana {+ ♁} | 945 132p 440p 533p 857p
+- - - - f208 | 48.6 El Toro {♁} | - - f410p - -
+- - - - f220 | 57.7 San Juan Capistrano {♁} | - - f351p - -
+- - - - f235 | 64.2 San Clemente {♁} | - - f338p - -
+- - - - - | 79.1 Las Flores | - - - - -
+910p 506p 122p 937 322 | 86.6 Oceanside⁵⁹,⁶¹ {+ ♁} | 850 1238p 305p 434p 810p
+- - - - f347 | 98.5 Encinitas {+ ♁} | - - f240p - -
+v- v- v- v- f405 | 104.5 Del Mar {+} | Ψ- Ψ- f228p Ψ- Ψ-
+- - - - f437 | 113.4 Linda Vista | - - f212p - -
+1015p 615p 230p 1045 515 | 127.9 ar. San Diego {+ ♁ rail-auto} lv. | *800 *1145 *145p *345p *715p
+. . . . . | 133.5 National City {♁} | . . . . .
+PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM

@@ -1,0 +1,346 @@
+format: 2
+page: rail_0971
+printed: 961
+kind: timetable
+company: Santa Fe
+text: Automatic Block Signals or Train Control
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+c = Tuesday, Thursday and Saturday
+f = flag stop.
+■ = Mixed train.
+▲ = Motor.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] The superscript numbers after station names are table numbers.
+
+[table 11] Flagstaff, Williams, Ash Fork and Phoenix
+at: 0.11 0.125 0.69 0.37
+date: 1948-02-29
+clock: Mountain
+cols: Bus Bus@2 Bus@3 Bus@4 Bus@5 47 | 42 Bus@6 Bus@7 Bus@8 Bus@9 Bus@10 Bus@11
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@7,Bus@8,Bus@9,Bus@10,Bus@11 = Bus
+kind Bus@6 rows Ash Fork to Prescott = Bus
+note Bus@6 = This column is a bus between Ash Fork and Prescott; below the rule it is train No. 170. A double rule in it stands at Skull Valley.
+[note] For train service between Flagstaff and Ash Fork, see Table 4.
+PM PM PM AM AM . | ^ (Mountain time.) | . . AM PM PM AM AM
+*1115p *545p *220p *930 *645 . | lve. Flagstaff⁴ arr. | . . 605 344p 1120p 1215 339
+1253 723p . 1108 . . | Clarkdale⁵⁷ {+} | . . . 206p . 1040p 201
+. . 305p . 730 . | Williams⁴,⁷,⁵⁵ {+} | . . 519 . 1030p . .
+. . 338p . 803 AM | arr. Ash Fork lve. | PM AM 446 . 955p . .
+---
+. . 338p . 805 *100 | 0 lve. Ash Fork⁴ {+ ♁} arr. | 1130p 850 446 . 945p . .
+. . . . . f146 | 21.3 Drake⁵⁷ {♁} | f1046p 813 . . . . .
+. . . . . f209 | 33.6 Del Rio {♁} | f1024p . . . . . .
+. . . . . f244 | 51.0 Entro⁵⁶ {♁} | f950p . . . . . .
+216 845p 458p 1231p 925 300 | 57.1 arr. Prescott⁴,⁵⁶ {+} lve. | 940p *710 326 1241p 830p 920p 1236
+226 850p 508p 100p 935 310 | 57.1 lve. Prescott {♁} arr. | 935p AM 316 1211p 820p 910p 1226
+. . . . . 421 | 80.6 Skull Valley {♁} | 828p . . . . . .
+. . . . . 435 | 86.8 Kirkland {♁} | 809p [170] . . . . .
+. . . . . 507 | 101.5 Hillside {♁} | 740p PM . . . . .
+. . . . . - | 134.9 Matthie¹² | - 822p . . . . .
+412 1042p 654p 246p 1121 621 | 139.6 arr. Wickenburg¹² {+} lve. | 630p 812p 130 1025 640p 730p 1040p
+415 1052p 654p 256p 1131 621 | 139.6 lve. Wickenburg {♁} arr. | 630p 812p 120 1015 615p 730p 1030p
+. . . . . 645 | 150.3 Castle Hot Springs {+ ♁} | 610p f752p . . . . .
+. . . . . f653 | 157.6 Wittmann {♁} | f601p - . . . . .
+. . . . . f707 | 169.1 Beardsley | f546p - . . . . .
+. . . . . f717 | 176.7 Marinette | f537p - . . . . .
+511 1150p 747p 354p 1229p 722 | 179.9 Peoria {+ ♁} | 530p 715p 1227 917 517p 632p 932p
+521 1201 754p 404p 1239p 732 | 184.2 Glendale {+ ♁} | 522p 706p 1220 907 507p 622p 922p
+540 1220 815p 430p 100p 800 | 193.7 Phoenix⁴,¹² {+ ♁} | *500p *645p *1201 *845 *445p *600p *900p
+AM AM PM PM PM AM | ^ ARRIVE] [LEAVE | PM PM AM AM PM PM PM
+
+[note] Table 11—Additional Train: No. 181 leaves Matthie *7 30 a.m., arrives Phoenix 9 10 a.m.
+[table said] Matthie-Phoenix
+from: note
+cols: 181
+*730 | lv Matthie
+910 | ar Phoenix
+
+[note] Additional Buses: Leave Flagstaff for Wickenburg *4 35, *11 46 a.m., *8 25 p.m. Leaves Ash Fork for Prescott *10 30 a.m. Leave Wickenburg for Flagstaff *4 25, *10 00 a.m., *10 50 p.m.
+[table said] Flagstaff-Wickenburg
+from: note
+cols: - - -
+kind #1,#2,#3 = Bus
+*435 *1146 *825p | lv Flagstaff
+. . . | ar Wickenburg
+
+[table said] Ash Fork-Prescott
+from: note
+cols: -
+kind #1 = Bus
+*1030 | lv Ash Fork
+. | ar Prescott
+
+[table said] Wickenburg-Flagstaff
+from: note
+cols: - - -
+kind #1,#2,#3 = Bus
+*425 *1000 *1050p | lv Wickenburg
+. . . | ar Flagstaff
+
+[table 12] Matthie, Parker and Cadiz
+at: 0.69 0.14 0.96 0.37
+date: 1948-02-29
+clock: Mountain to Parker; Pacific west of Parker
+cols: 170-117 | 118-181
+*645p | 0 lve. Phoenix {+ ♁ rail-auto} arr. | 910
+812p | 54.1 arr. Wickenburg {+ ♁} lve. | 740
+812p | 54.1 lv. Wickenburg¹¹ ar. | 740
+825p | 58.8 lve. Matthie¹¹ lve. | 730
+f835p | 65.0 Divide | f722
+f846p | 73.3 Forepaugh | f712
+857p | 81.0 Aguila | 702
+f908p | 89.9 Golden | f651
+f925p | 103.6 Wenden | f634
+934p | 108.8 Salome {♁} | 627
+f948p | 119.1 Vicksburg {♁} | f603
+1013p | 138.7 Bouse {♁} | 534
+1050p | 164.6 arr. Parker (M.time) {+} lve. | 500
+955p | 164.6 lve. Parker (P.time) {♁} arr. | 355
+f1019p | 178.9 Vidal | f327
+1048p | 199.3 Rice⁶⁸ | 255
+f1122p | 223.0 Milligan | f215
+1215 | 249.3 arr. Cadiz⁴ lve. | *130
+---
+745 | 499.3 ar. Los Angeles {+ ♁ rail-auto} lv. | *700p
+---
+620 | 347.0 lve. Barstow {+ ♁} arr. | 1050p
+830p | 807.9 San Francisco. {+ ♁ rail-auto} | *930
+
+[table 13] Streator and Pekin
+at: 0.11 0.39 0.39 0.52
+date: 1948-04-04
+clock: Central
+cols: ▲13 | ▲14
+PM | ^ LEAVE] (C.T.) [ARRIVE | PM
+†135p | 0 Chicago {+} | 1210p
+---
+†400p | 89.6 lve. Streator¹ {+} arr. | 915
+412p | 95.8 Ancona¹ {♁} | 905
+416p | 98.3 Long Point {♁} | 858
+425p | 102.9 Dana {♁} | 850
+436p | 108.8 Minonk {+ ♁} | 842
+446p | 114.8 Benson {♁} | 831
+455p | 120.3 Roanoke {♁} | 823
+510p | 126.9 Eureka {♁} | 808
+525p | 133.8 Washington {♁} | 753
+f533p | 139.2 Crandall {♁} | f743
+540p | 141.5 Morton {♁} | 738
+600p | 153.5 Pekin {+} | †700
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 14] Henrietta and St. Joseph
+at: 0.11 0.52 0.39 0.645
+date: 1948-04-04
+clock: Central
+cols: 43 | 44
+■AM | ^ LVE.] (Central time.) [ARR. | ■PM
+†830 | 0 Henrietta¹ {+ ♁} | 805p
+930 | 5.1 Richmond {+ ♁} | 753p
+1000 | 13.6 Rayville {♁} | f733p
+f1035 | 24.8 Lawson {♁} | f706p
+1110 | 35.7 Lathrop {♁} | f639p
+f- | 38.9 Wexford | f-
+1210p | 43.8 Plattsburg {+ ♁} | f617p
+f- | 46.9 Scearces | f-
+1235p | 52.9 Gower {♁} | f555p
+100p | 61.8 Agency {♁} | f535p
+110p | 65.2 B. C. Jct. | f525p
+f120p | 68.6 Ajax | f517p
+145p | 73.1 St. Joseph¹⁵ (U. D.) {+ ♁} | †500p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 15] St. Joseph and Topeka
+at: 0.11 0.645 0.39 0.775
+date: 1948-04-04
+clock: Central
+cols: ▲57 | ▲58
+AM | ^ LVE.] (Central time.) [ARR. | PM
+*745 | 0 St. Joseph¹⁴ {+ ♁} | 600p
+759 | 2.8 South St. Joseph | 542p
+827 | 20.4 Winthrop | 517p
+835 | 20.8 lve. Atchison (U.D.) {+ ♁} arr. | 515p
+f850 | 27.3 Parnell | f456p
+f853 | 29.6 Hawthorne | f452p
+858 | 31.6 Cummings | 448p
+910 | 37.6 Nortonville {+ ♁} | 439p
+925 | 46.8 Valley Falls {+ ♁} | 422p
+940 | 55.7 Rock Creek {♁} | 409p
+947 | 60.2 Meriden {♁} | 401p
+1005 | 71.4 Topeka² {+} | *340p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 16] Kansas City and Leavenworth
+at: 0.11 0.775 0.39 0.875
+date: 1948-04-04
+clock: Central
+cols: 63 | 64
+■AM | ^ LVE.] (Central time.) [ARR. | ■PM
+†705 | 0 Kansas City, Kan. (Arg. Sta.) {+ ♁} | 415p
+---
+†800 | 8.9 lve. Holliday²,⁸ {♁} arr. | 330p
+815 | 12.7 Wilder {♁} | 310p
+830 | 14.2 Bonner Springs {♁} | 300p
+f900 | 24.5 East Fairmount {♁} | f205p
+930 | 29.4 Lansing {♁} | 150p
+940 | 31.2 Wadsworth {+ ♁} | 120p
+1010 | 34.7 Leavenworth {+ ♁} | †100p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 17] Emporia-Virgil-Moline
+at: 0.39 0.39 0.65 0.57
+date: 1948-04-04
+clock: Central
+cols: 97 96 | 95
+. ■AM | ^ LVE.] (Cent. time.) [ARR. | ■PM
+. *730 | 0 Emporia²,²⁵,²⁶ {+ ♁} | 430p
+. 810 | 10.9 Olpe {♁} | 350p
+■ 840 | 20.2 Madison {+ ♁} | 315p
+PM - | 23.8 M. D. Jct. | 250p
+---
+*210p . | 0 lve. Virgil {♁} arr. | 200p
+f230p . | 5.4 Hilltop {♁} | f145p
+250p . | 10.0 arr. M. D. Jct. lve. | *120p
+---
+PM - | 23.8 M. D. Jct. | 120p
+. 910 | 32.9 Hamilton {♁} | 1255p
+. f930 | 39.8 Utopia | f1220p
+. 945 | 47.4 Eureka {+ ♁} | 1155
+. 1005 | 56.6 Climax | 1105
+. 1045 | 63.7 Severy {+ ♁} | 1045
+. f1100 | 69.4 Fiat | f1020
+. 1120 | 76.3 Howard {+ ♁} | 1000
+. 1140 | 84.4 Moline²³ {+ ♁} | *930
+. AM | ^ ARRIVE] [LEAVE | AM
+
+[table 18] Fredonia and Chanute
+at: 0.39 0.575 0.65 0.645
+date: 1948-04-04
+clock: Central
+cols: ▲64 | ▲63
+AM | ^ LVE.] (Cent. time.) [ARR. | AM
+†645 | 0 Fredonia {+ ♁} | 640
+658 | 8.4 Benedict {♁} | 615
+f704 | 13.4 Rest | f608
+f710 | 17.6 Vilas {♁} | f600
+725 | 25.9 Chanute⁸,¹⁹ {+ ♁} | †545
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 19] Chanute and Pittsburg
+at: 0.39 0.645 0.65 0.73
+date: 1948-04-04
+clock: Central
+cols: ▲57 | ▲58
+AM | ^ LVE.] (Central time.) [ARR. | AM
+†730 | 0 Chanute⁸,¹⁸ {+ ♁} | 1050
+753 | 11.1 Shaw {♁} | 1030
+801 | 15.5 Erie {+ ♁} | 1023
+816 | 25.9 Walnut {+ ♁} | 1007
+828 | 33.0 Brazilton | 957
+840 | 40.8 Girard {+ ♁} | 945
+856 | 50.2 Frontenac {♁} | 930
+910 | 54.1 Pittsburg {+ ♁} | †915
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 20] Ottawa and Gridley
+at: 0.39 0.73 0.65 0.81
+date: 1948-04-04
+clock: Central
+cols: 79 | 80
+■AM | ^ LVE.] (Central time.) [ARR. | ■PM
+†935 | 0 Ottawa²,⁸,²² {+ ♁} | 510p
+1030 | 16.6 Williamsburg {+ ♁} | 415p
+1045 | 22.8 Agricola {♁} | 355p
+1101 | 27.0 Waverly {+ ♁} | 340p
+1130 | 37.3 Sharpe | 300p
+1215p | 45.6 Burlington {+ ♁} | 235p
+1245p | 56.0 Gridley {+ ♁} | †200p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 21] Burlingame and Alma
+at: 0.39 0.81 0.65 0.875
+date: 1948-04-04
+clock: Central
+cols: ■95 | ■96
+AM | ^ LVE.] (Central time.) [ARR. | PM
+†1115 | 0 Burlingame² {+ ♁} | 435p
+1135 | 8.5 Harveyville | 415p
+1215p | 18.1 Eskridge {+ ♁} | 345p
+1245p | 25.5 Hessdale | 320p
+125p | 33.8 Alma {♁} | †300p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 22] Lawrence and Ottawa
+at: 0.66 0.40 0.95 0.50
+date: 1948-04-04
+clock: Central
+cols: 73 | 74
+■PM | ^ LVE.] (Cent. time.) [ARR. | ■AM
+c400p | 0 Lawrence² {+ ♁} | 1100
+420p | 6.5 Sibleyville | 1040
+430p | 9.7 Vinland {♁} | 1030
+455p | 15.4 Baldwin {+ ♁} | 1015
+520p | 26.2 Ottawa Junc.²,⁸ | 950
+525p | 27.1 Ottawa²,⁸,²⁰ {+ ♁} | a945
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 23] Coffeyville and Wichita
+at: 0.64 0.51 0.95 0.76
+date: 1948-04-04
+clock: Central
+cols: 74 ▲114-13-14 | ▲13-14-113 73
+■PM AM | ^ LVE.] (Central time.) [ARR. | PM ■AM
+*730p *1000 | 0 Coffeyville⁸ {+ ♁} | 845p 330
+750p 1012 | 8.3 Liberty {♁} | 822p -
+805p 1025 | 16.6 arr. Cherryvale {♁} lve. | 810p *250
+PM 1033 | 16.6 lve. Cherryvale⁸ {+} arr. | 805p AM
+. 1050 | 26.3 Independence⁸ {+ ♁} | 745p .
+. 1107 | 39.0 Elk City {+ ♁} | 722p .
+. f1115 | 45.4 Oak Valley | 710p .
+. 1122 | 50.7 Longton {♁} | 701p .
+. 1131 | 56.5 Elk Falls {♁} | 652p .
+. 1142 | 63.2 Moline {+ ♁} | 641p .
+. 1155 | 71.6 Grenola {+ ♁} | 626p .
+. f1211p | 78.0 Grand Summit {♁} | f613p .
+. 1222p | 86.3 Cambridge {♁} | 557p .
+. 1233p | 91.6 Burden {+ ♁} | 547p .
+. f1246p | 99.5 New Salem | 535p .
+. 100p | 107.9 Winfield²⁵,⁷² (Main St.) {+} | 520p .
+. f117p | 120.7 Udall⁷² {+ ♁} | f456p .
+. 137p | 130.7 Mulvane⁷,⁷²,⁹¹ {+ ♁} | f441p .
+. f142p | 135.6 Derby | f431p .
+. 200p | 146.3 Wichita⁷,²⁸,²⁹,⁷²,⁹¹ {+ ♁} | *415p .
+. PM | ^ ARRIVE] [LEAVE | PM .
+
+[table 25] Emporia and Winfield
+at: 0.64 0.76 0.95 0.875
+date: 1948-04-04
+clock: Central
+cols: ▲25 | ▲26
+AM | ^ (Central time.) | PM
+*1110 | 0 lve. Emporia²,¹⁷,²⁶ {+} arr. | 700p
+f1123 | 8.1 Plymouth | f650p
+f1127 | 11.3 Saffordville² | f645p
+f1130 | 13.3 Ellinor | f642p
+1136 | 17.7 Gladstone | f635p
+1145 | 24.0 Bazar | 626p
+1155 | 32.3 Matfield Green | 615p
+1208p | 42.1 Cassoday | 601p
+f1214p | 46.3 Aikman | f555p
+f1224p | 54.0 Chelsea | f543p
+1248p | 62.2 El Dorado {+} | 531p
+f1253p | 65.5 Vanora | f516p
+107p | 73.5 Augusta {+} | 508p
+f115p | 79.9 Gordon | f458p
+122p | 84.8 Douglass {+} | 451p
+f130p | 90.4 Rock | 441p
+f140p | 96.6 Akron | f434p
+155p | 105.0 Winfield²³,⁷² {+} | *420p
+PM | ^ ARRIVE] [LEAVE | PM
