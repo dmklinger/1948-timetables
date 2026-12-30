@@ -1,0 +1,240 @@
+format: 2
+page: rail_0781
+printed: 771
+kind: timetable
+company: Rio Grande
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+a = Stops daily, except Sunday.
+f = Flag stop.
+● = Daily bus service via Rio Grande Trailways.
+♮ = Sunday only, via Rio Grande Trailways.
+■ = Daily, except Sunday, via Rio Grande Trailways.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+
+[note] STANDARD - Mountain time.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 20] Denver & Ogden Line, via Marshall Pass
+at: 0.11 0.13 0.45 0.50
+date: 1948-01
+clock: Mountain
+text: AM and PM are printed beside the times
+cols: 15 | 16
+note 15 = 15-Bus
+note 16 = Bus-16
+kind 15 rows Pueblo to Grand Junction = Bus
+kind 16 rows Grand Junction to Pueblo = Bus
+*730p | 0 lve Denver arr {+ ♁} {elev 5280} | 715
+945p | 74.9 Colorado Springs {+ ♁} {elev 5989} | 505
+●1230 | 119.4 Pueblo {+ ♁} {elev 4668} | 350
+. | (Rio Grande Trailways.) | .
+<< Narrow Gauge Lines.
+●405 | 215.1 lve Salida arr {+ ♁} {elev 7090} | ●1035p
+f● | 220.1 Poncha Junction {elev 7480} | f●
+. | 226.0 Mears Junction {♁} {elev 8431} | .
+. | 228.3 Shirley {elev 8669} | .
+. | 234.0 Gray's {elev 9673} | .
+. | 240.7 Marshall Pass {♁} {elev 10856} | .
+. | 248.5 Chester {elev 9412} | .
+f● | 257.2 Sargent {♁} {elev 8477} | f●
+. | 265.5 Crookton {elev 8168} | .
+. | 269.0 Doyle {♁} {elev 8062} | .
+f● | 276.8 Parlin {♁} {elev 7952} | f●
+●605 | 288.6 arr Gunnison lve {+ ♁} {elev 7683} | ●835p
+●635 | 288.6 lve Gunnison arr {elev 7683} | ●805p
+. | 300.1 Kezar {elev 7434} | .
+. | 307.2 Cebolla {elev 7354} | .
+f● | 314.0 Sapinero {♁} {elev 7255} | f●
+. | 320.9 Curecanti {elev 7075} | .
+f● | 329.0 Cimarron {♁} {elev 6905} | f●
+. | 334.6 Cerro Summit {♁} {elev 7968} | .
+. | 341.3 Cedar Creek {♁} {elev 6752} | .
+●840 | 351.5 Montrose {+ ♁} {elev 5811} | ●600p
+>>
+●907 | 362.2 Olathe {+ ♁} {elev 5365} | ●532p
+●925 | 372.8 Delta {+ ♁} {elev 4980} | ●515p
+---
+●925 | 0 lve Delta arr {+ ♁} {elev 4980} | ●315p
+●943 | 8.0 Austin {elev 5070} | ●259p
+. | 19.8 Rogers Mesa {elev 5443} | .
+●1038 | 24.9 Hotchkiss {+ ♁} {elev 5369} | ●229p
+●1105 | 33.1 Paonia {+ ♁} {elev 5674} | ●205p
+●1147 | 42.5 arr Somerset lve {♁} {elev 6065} | ●115p
+---
+. | 384.8 Escalante {elev 4845} | .
+. | 397.7 Bridgeport {elev 4755} | .
+. | 408.0 Kahnah {elev 4683} | .
+. | 411.8 Whitewater {♁} {elev 4665} | .
+. | 417.2 Unaweep {elev 4636} | .
+●1030 | 424.2 arr Grand Junction lve {+ ♁} {elev 4583} | ●410p
+*705 | 719.7 arr Salt Lake City lve {+} {elev 4224} | 850p
+*850 | 756.6 arr Ogden lve {+} {elev 4293} | *710p
+
+[table 21] Crested Butte Branch
+at: 0.11 0.515 0.45 0.57
+date: 1947-04
+clock: Mountain
+text: AM and PM are printed beside the times
+cols: Bus Bus@2 | Bus@3 Bus@4
+kind Bus,Bus@2,Bus@3,Bus@4 = Bus
+■1030 ♮715 | 0 lve Gunnison arr {+ ♁} | ♮950 ■505p
+■1105 ♮745 | 10.8 Almont | ♮920 ■435p
+■1125 ♮800 | 16.0 Jack's Cabin | ♮905 ■415p
+■1155 ♮830 | 27.7 Crested Butte {+ ♁} | ♮835 ■345p
+. AM | ^ ARRIVE] [LEAVE | AM .
+
+[table 22] Baldwin Branch]
+at: 0.11 0.575 0.45 0.62
+cols: - |
+. | 0 Gunnison
+. | 15.4 Castleton
+
+[table 24] Utah Lines. Park City Branch]
+at: 0.46 0.14 0.69 0.23
+cols: - |
+. | Salt Lake City
+. | 0 Roper
+. | 2.7 Sugar House
+. | 7.6 Le Grand
+. | 8.0 Cement Quarry
+
+[table 25] Provo Canyon Branch]
+at: 0.46 0.24 0.69 0.38
+note #1 rows Smoot to Vivian Park = Freight Service only.
+cols: - |
+. | 0 Provo
+. | 0.9 Smoot
+. | 5.6 Caryhurst
+. | 9.1 Nunn's
+. | 10.4 Upper Falls
+. | 11.6 Vivian Park
+. | 17.9 Wallsburg
+. | 21.5 Charleston
+. | 25.5 Heber
+
+[table 26] Tintic Branch
+at: 0.46 0.39 0.69 0.54
+cols: - | -
+note #1,#2 rows Provo to Eureka = Freight Service only.
+. | 0 Ogden | .
+. | 36.9 Salt Lake City | .
+. | 80.8 arr Provo lve | .
+---
+. | 0 lve Provo arr | .
+. | 7.5 Springville | .
+. | 13.2 Spanish Fork | .
+. | 21.5 Payson | .
+. | 27.8 Santaquin | .
+. | 35.4 Goshen | .
+. | 39.1 Elberta | .
+. | 51.1 Dividend | .
+. | 55.4 Eureka | .
+
+[table 29] Sunnyside Branch]
+at: 0.46 0.55 0.69 0.62
+cols: - |
+. | 0 Mounds
+. | 6 Banning
+. | 13 Columbia Junction
+. | 14 Dragerton
+. | 18 Sunnyside
+
+[table 27] Marysvale Branch
+at: 0.69 0.14 0.94 0.40
+date: 1947-06-08
+clock: Mountain
+cols: 12 | 11
+AM | ^ LEAVE] [ARRIVE | PM
+*130 | Salt Lake City {+} | 730p
+*352 | 0 lve Thistle arr {+ ♁} | 525p
+f410 | 7.7 Pines | f504p
+f427 | 14.8 Indianola | 449p
+f447 | 23.3 Hill Top | f431p
+f456 | 27.2 Milburn | f422p
+f459 | 28.5 Oak Creek | f419p
+508 | 32.0 Fairview {♁} | 411p
+526 | 38.6 Mount Pleasant {+ ♁} | 355p
+540 | 44.1 Spring City {♁} | 341p
+606 | 53.4 Ephraim {+ ♁} | 320p
+625 | 60.8 arr Manti lve {+ ♁} | 303p
+625 | 60.8 lve Manti arr | 303p
+638 | 66.3 Sterling | a246p
+654 | 72.9 Gunnison | 232p
+708 | 79.2 Axtell | a218p
+715 | 82.6 Redmond | a210p
+727 | 86.4 Salina {+} | 202p
+738 | 91.6 Aurora | a149p
+752 | 96.3 Sigurd | 140p
+f801 | 100.1 Kema | a132p
+815 | 103.7 Richfield {+} | 124p
+837 | 111.7 Elsinore {+} | 105p
+848 | 116.5 Joseph | a1252p
+f900 | 120.6 Sevier | 1243p
+935 | 132.2 Marysvale {+} | *1215p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 28] Moroni Spur
+at: 0.69 0.42 0.94 0.52
+date: 1948-03
+clock: Mountain
+cols: Bus | Bus@2
+kind Bus,Bus@2 = Bus
+AM | ^ LEAVE] [ARRIVE | PM
+●1043 | 0 Manti {+} | ●717p
+●1054 | 7.4 Ephraim {+} | ●706p
+f● | 15.3 Chester | f●
+●1140 | 18.7 Moroni | ●620p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 30] Pleasant Valley Branch]
+at: 0.69 0.525 0.94 0.61
+cols: - |
+. | 0 Colton
+. | 9.0 Hale
+. | 15.1 Scofield
+. | 21.0 Clear Creek
+
+[table 31] Bingham-Garfield Branches]
+at: 0.69 0.62 0.94 0.72
+cols: - |
+. | 0 Midvale
+. | 5.0 Welby
+. | 0 Welby
+. | 6.0 Kearns
+. | 15.1 Garfield
+. | 5.0 Welby
+. | 14.1 Bingham
+
+[table GW] The Great Western Railway
+at: 0.11 0.79 0.52 0.875
+company: The Great Western Railway
+date: 1948-03
+clock: Mountain
+cols: - | -
+note #1,#2 = Mixed Train Service.
+1 = With Chic. Burl. & Quincy R.R. and C. & S. Ry. (connection)
+2 = With C. & S. Ry. (connection)
+3 = With C. & S. Ry. (connection)
+4 = With Union Pacific R.R. (connection)
+. | 0 lve Longmont arr {1} | .
+. | 7.9 Mead | .
+. | 17.6 Johnstown | .
+. | 22.5 arr Officer lve | .
+---
+. | 29.0 Loveland {2} | .
+---
+. | 22.5 lve Officer arr | .
+. | 23.3 Kelim | .
+. | 28.0 Windsor {3} | .
+. | 33.9 Severance | .
+. | 41.8 arr Eaton lve {4} | .
+[note] Connections. - 1 With Chic. Burl. & Quincy R.R. and C. & S. Ry. 2 With C. & S. Ry. 3 With C. & S. Ry. 4 and 5 With Union Pacific R.R.
+[note] Welty Branch. - Johnstown to Welty (6.2 miles), Intermittent Freight Service. Elm Branch. - Milliken (5) to Elm (4.6 miles), Intermittent Freight Service. Milliken Branch. - Johnstown to Milliken (5) (2.7 miles), Intermittent Freight Service.
+[note] Great Western Railway: General Offices - Sugar Building, Denver, Colo. Superintendent and Master Mechanic, Loveland, Colo. STANDARD - Mountain time.
+[note] The Oakland Terminal Railway (March, 1948): Direct connections at Oakland, Calif., with Atchison, Topeka & Santa Fe Railway Co., Sacramento Northern Ry. and Southern Pacific Co., and with the Western Pacific R.R. through the Southern Pacific Co.
+[skipped] officers of the Great Western and Oakland Terminal railways

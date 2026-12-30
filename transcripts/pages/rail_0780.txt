@@ -1,0 +1,276 @@
+format: 2
+page: rail_0780
+printed: 770
+kind: timetable
+company: Rio Grande
+
+[signs]
+* = Daily
+† = daily, except Sunday
+a = Thursday only
+c = Monday, Wednesday and Friday
+d = Tuesday, Thursday and Saturday
+e = Wednesday, Friday and Sunday
+f = flag stop
+g = Stops on flag to pick up pay passengers for south and west of Pueblo
+j = stops on flag to leave pay passengers from south and west of Pueblo
+w = stops to pick up or discharge pay passengers from or to points where train is scheduled to stop.
+● = Daily service via Rio Grande Trailways.
+■ = Daily, except Sunday, via Rio Grande Trailways.
+⊡ = Stops to discharge pay passengers from Salt Lake City.
+♯ = Stops on flag to pick up or discharge pay passengers.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[note] STANDARD - Mountain time.
+
+[table 3] Denver, Alamosa, Durango and Silverton Line
+at: 0.11 0.12 0.52 0.62
+date: 1947-11-27
+clock: Mountain
+cols: Bus 461 15-115-215 | 216-116-16 462 Bus@2
+kind Bus,Bus@2 = Bus
+kind 461,462 = Mixed
+note Bus,Bus@2 = Daily Service via Rio Grande Trailways.
+. . PM | ^ LEAVE] [ARRIVE | AM . .
+. . *730p | 0 Denver {+ ♁} {elev 5280} | 715 . .
+. . 749p | 10.3 Littleton {+ ♁} {elev 5372} | f650 . .
+. . ♯823p | 32.5 Castle Rock {♁} {elev 6218} | 617 . .
+. . f857p | 52.1 Palmer Lake {+ ♁} {elev 7237} | f547 . .
+. . g- | 55.9 Monument {♁} {elev 6972} | j540 . .
+. . 945p | 74.9 Colorado Springs {+ ♁} {elev 5989} | 505 . .
+. . 1050p | 119.4 arr Pueblo lve {+ ♁} {elev 4668} | 350 . .
+. . 1125p | 119.4 lve Pueblo arr {elev 4668} | 245 . .
+. . f1137p | 121.4 Minnequa {♁} {elev 4822} | f215 . .
+. . - | 122.9 Southern Junction {♁} {elev 4830} | - . .
+. . f1158p | 133.6 Marnel {♁} {elev 5130} | f152 . .
+. . f1213 | 142.0 Cedarwood {♁} {elev 5606} | f139 . .
+. . f1225 | 149.6 Mustang | f125 . .
+. . f1232 | 153.4 Lascar {♁} {elev 5698} | f117 . .
+. . f1250 | 164.2 Sandy {elev 6007} | f1257 . .
+. . 100 | 170.4 Walsenburg {+ ♁} {elev 6187} | 1245 . .
+. . 145 | 185.5 La Veta {+ ♁} {elev 7024} | 1215 . .
+. . f201 | 190.1 Francisco {elev 7480} | f1201 . .
+. . f207 | 191.4 Occidental | f1156p . .
+. . f227 | 197.1 Codo {elev 8523} | f1137p . .
+. . 245 | 202.4 Fir (La Veta Pass) {♁} {elev 9242} | 1119p . .
+. . f307 | 209.8 Sierra {elev 8415} | f1052p . .
+. . f323 | 216.3 Mortimer {elev 8104} | f1035p . .
+. . 340 | 222.9 Fort Garland {+ ♁} {elev 7936} | 1023p . .
+. . 355 | 227.6 Blanca {+} {elev 7751} | 1013p . .
+. . f412 | 235.0 Baldy {elev 7619} | f1000p . .
+. . f432 | 243.7 Hays {elev 7537} | f947p . .
+AM . 445 | 246.9 arr Alamosa lve {+} {elev 7546} | 940p . PM
+<< Narrow Gauge Lines.
+●730 . 700 | 246.9 lve Alamosa arr {elev 7546} | ‖830p . ●810p
+. . f710 | 252.2 Henry {elev 7558} | f819p . .
+. . f715 | 255.1 Estrella | f814p . .
+. . 730 | 261.4 La Jara {+ ♁} {elev 7609} | 759p . .
+. . f737 | 264.5 Bountiful | f749p . .
+. . 745 | 268.5 Romeo {+} {elev 7736} | 742p . .
+. . 805 | 275.5 Antonito {+ ♁} {elev 7888} | 725p . .
+. . f831 | 286.0 Lava {elev 8468} | f655p . .
+. . f852 | 294.6 Big Horn {elev 9022} | f635p . .
+. . f909 | 301.3 Sublette {elev 9276} | f615p . .
+. . 922 | 305.7 Toltec {elev 9465} | 601p . .
+. . f945 | 313.6 Osier {♁} {elev 9637} | f535p . .
+. . f1003 | 317.3 Los Pinos {elev 9637} | f518p . .
+. . 1020 | 325.8 Cumbres {♁} {elev 10015} | 502p . .
+. . f1039 | 330.7 Cresco {elev 9193} | f439p . .
+. . f1056 | 335.2 Lobato {elev 8303} | f419p . .
+. . 1115 | 339.3 Chama {+ ♁} {elev 7863} | 405p . .
+. . f1126 | 344.4 Willow Creek {elev 7742} | f344p . .
+. . f1159 | 358.7 Monero {♁} {elev 7252} | f304p . .
+. . f1210p | 362.2 Amargo {elev 7009} | f253p . .
+. . 1218p | 364.8 Lumberton {♁} {elev 6856} | 247p . .
+. . 1227p | 368.6 Dulce {elev 6779} | 236p . .
+. . f1240p | 372.9 Navajo {elev 6588} | f223p . .
+. . f103p | 381.9 Juanita {elev 6341} | f159p . .
+. . 121p | 385.6 Gato {♁} {elev 6271} | 149p . .
+. . f135p | 390.4 Carracas {elev 6173} | f135p . .
+. . 156p | 398.8 Arboles {elev 6013} | 113p . .
+. . f215p | 405.9 Allison {elev 6222} | f1256p . .
+. . f235p | 414.1 La Boca {elev 6177} | f1237p . .
+. . 253p | 420.9 Ignacio {+ ♁} {elev 6437} | 1222p . .
+. . f323p | 432.5 Florida {elev 6717} | f1153 . .
+●1210p AM 405p | 446.7 arr Durango lve {+ ♁} {elev 6520} | *1115 PM ●330p
+PM a915 PM | 446.7 lve Durango arr {elev 6520} | AM 435p PM
+. f950 . | 455.9 Trimble {elev 6578} | . f401p .
+. 957 . | 457.7 Hermosa {elev 6645} | . 354p .
+. 1026 . | 464.3 Rockwood {elev 7367} | . 328p .
+. f1140 . | 477.5 Needleton {elev 8141} | . f210p .
+. f1214p . | 485.7 Elk Park {elev 8883} | . f140p .
+. 1240p . | 491.9 Silverton {+ ♁} {elev 9300} | . a115p .
+>>
+. PM . | ^ ARRIVE] [LEAVE | . PM .
+
+[table 5] Manitou Branch
+at: 0.11 0.625 0.52 0.66
+cols: #1 | #2
+note #1,#2 = Freight Service only.
+. | 0 Colorado Springs | .
+. | 2.72 Colorado City | .
+
+[table 6] Aspen Branch
+at: 0.11 0.66 0.32 0.75
+cols: #1 |
+note #1 = Freight Service only.
+. | 0 Glenwood Springs
+. | 7.8 Cattle Creek
+. | 12.9 Carbondale
+. | 19.3 Leon
+. | 21.9 Emma
+. | 32.8 Woody Creek
+. | 41.2 Aspen
+
+[table 7] Farmington Branch
+at: 0.32 0.66 0.52 0.75
+cols: | #1
+note #1 = Freight Service only.
+| 0 Durango | .
+| 10.7 Bondad | .
+| 29.2 Cedar Hill | .
+| 35.1 Aztec | .
+| 40.8 Flora Vista | .
+| 50.0 Farmington | .
+
+[table 9] Creede Branch
+at: 0.11 0.755 0.52 0.875
+date: 1947-03
+clock: Mountain
+text: (Rio Grande Trailways.)
+cols: Bus Bus@2 | Bus@3 Bus@4
+kind Bus,Bus@2,Bus@3,Bus@4 = Bus
+AM AM | ^ | PM PM
+●800 ●730 | 0 lve Alamosa arr {+} | ●710p ●810p
+●840 ●805 | 17.3 Monte Vista {+ ♁} | ●640p ●745p
+●925 ●827 | 31.1 Del Norte {+ ♁} | ●610p ●713p
+●1050 AM | 60.4 Wagon Wheel Gap | ●445p PM
+●1130 . | 69.0 Creede {+ ♁} | ●425p .
+AM . | ^ ARRIVE] [LEAVE | PM .
+
+[table 4] Denver and Craig
+at: 0.53 0.125 0.90 0.505
+date: 1947-11
+clock: Mountain
+cols: 23 9 | 10 24
+note 9 = No. 9 (AM and PM printed beside the times, " for ditto)
+note 10 = No. 10
+PM . | ^ LEAVE] [ARRIVE | . AM
+c820p *850 | 0 Denver {+ ♁} {elev 5280} | 255p e620
+f838p f903 | 4 Zuni {elev 5211} | f238p -
+- f908 | 7 Ralston {elev 5258} | f234p -
+- f918 | 12 Leyden Junction {elev 5617} | f227p -
+f935p f948 | 24 Plainview {elev 6782} | f156p 455
+- f1005 | 31 Crescent {elev 7441} | f138p -
+1019p 1025 | 37 Pine Cliff {elev 7966} | 122p 412
+1033p 1038 | 42 Rollinsville {♁} {elev 8367} | 110p 357
+f1048p f1050 | 47 Tolland {elev 8886} | f100p f345
+1056p 1057 | 50 East Portal {elev 9192} | 1254p 335
+. . | (Moffat Tunnel) | . .
+1116p 1112 | 57 Winter Park {♁} {elev 9058} | 1238p 315
+1132p 1124 | 62 Fraser {♁} {elev 8561} | 1224p 250
+c1140p 1132 | 66 Tabernash {♁} {elev 8318} | 1216p 240
+d1206 1155 | 76 Granby {♁} {elev 7937} | 1155 210
+- f1158 | 80 Drowsy Water {elev 7790} | f1143 -
+1230 1207p | 86 Sulphur Springs {♁} {elev 7662} | 1135 135
+. . | (Byers Canon) | . .
+- 1217p | 91 Parshall {elev 7589} | 1121 -
+121 1236p | 103 Kremmling {♁} {elev 7322} | 1105 e1255
+- f1239p | 106 Gore {elev 7322} | f1058 -
+f200 105p | 117 Radium {elev 6858} | 1032 f1220
+- f121p | 126 State Bridge {elev 6728} | f1015 -
+235 129p | 129 Orestod {♁} {elev 6710} | 1010 1150p
+f253 144p | 134 McCoy {♁} {elev 7228} | 951 f1120p
+- f207p | 143 Volcano {elev 7807} | f929 -
+- f227p | 150 Egeria {elev 8123} | f909 -
+f351 232p | 153 Toponas {elev 8264} | 904 f1023p
+413 251p | 162 Yampa {♁} {elev 7882} | 850 1000p
+445 310p | 168 Phippsburg {♁} {elev 7413} | 835 935p
+505 325p | 171 Oak Creek {♁} {elev 7397} | 820 918p
+f507 f327p | 172 Oak Hills {elev 7372} | f818 f917p
+516 334p | 175 Haybro {elev 7169} | 811 f910p
+f530 f348p | 184 Sidney {elev 6823} | f756 f853p
+601 413p | 191 Steamboat Springs {♁} {elev 6682} | 745 840p
+f611 f421p | 198 Brookston {elev 6529} | f728 f818p
+619 426p | 201 Milner {elev 6480} | 723 f812p
+f629 f434p | 206 Bear River {elev 6425} | f715 f802p
+640 442p | 208 Mt. Harris {♁} {elev 6413} | 712 758p
+700 455p | 215 Hayden {♁} {elev 6328} | 700 743p
+f710 f503p | 219 Cary Ranch {elev 6278} | f650 f734p
+745 540p | 231 Craig {♁} {elev 6174} | *630 d715p
+AM . | ^ ARRIVE] [LEAVE | . PM
+
+[table 8] Alamosa Branch
+at: 0.53 0.51 0.90 0.655
+date: 1947-11
+clock: Mountain
+text: AM and PM are printed beside the times, " for ditto
+cols: Bus | Bus@2
+kind Bus,Bus@2 = Bus
+. | 0 lve Salida arr {+} | ■1250p
+. | 28 Villa Grove | ■1205p
+■335p | 34 Mineral Hot Spgs. | ■930
+■405p | 46 Moffat | ■855
+■450p | 64 Hooper | ■810
+■505p | 70 Mosca | ■750
+■540p | 84 arr Alamosa lve {+} | ■715
+---
+●630p | 0 lve Salida arr {+} | ●1250p
+●715p | 28 Villa Grove | ●1205p
+f● | 34 Mineral Hot Spgs. | f●
+●740p | 48 Saguache | ●1140
+●815p | 75 Center | ●1105
+●907p | 91 Del Norte {+} | ●1013
+●845p | 105 Monte Vista {+} | ●1045
+●910p | 123 arr Alamosa lve {+} | ●1010
+[note] MISPRINT? Table 8, lower block: Del Norte 9 07 p.m. stands before Monte Vista 8 45 p.m. (down), and Del Norte 10 13 a.m. before Monte Vista 10 45 a.m.
+
+[table 12] Ouray Branch
+at: 0.53 0.66 0.945 0.79
+date: 1947-10
+clock: Mountain
+text: AM and PM are printed beside the times
+cols: Bus 19-320 | 319-20 Bus@2
+kind Bus,Bus@2 = Bus
+. *805p | 0 lve Denver arr {+ ♁} | *720 .
+. . | (Via Moffat Tunnel Route) | . .
+. 112 | 129.3 Bond {♁} | 233 .
+. 310 | 185.0 Glenwood Springs {+ ♁} | 1210 .
+. 640 | 274.5 arr Grand Junction lve {+ ♁} | 850p .
+. 710 | 274.5 lve Grand Junction arr | ‖835p ●700p
+. 903 | 325.9 Delta {+ ♁} | 645p ●600p
+. 927 | 336.5 Olathe {+ ♁} | 620p ●537p
+. 950 | 347.2 arr Montrose lve {+ ♁} | *600p ●520p
+<< Narrow Gauge Lines.
+●1010 . | 347.2 lve Montrose arr | . ●510p
+. . | Uncompahgre | . .
+●1033 . | 359.2 Colona | . ●447p
+●1100 . | 371.2 Ridgway {+ ♁} | . ●420p
+●1120 . | 381.2 arr Ouray lve {+ ♁} | . ●400p
+>>
+
+[table 13] North Fork Branch
+at: 0.53 0.80 0.89 0.92
+date: 1946-06
+clock: Mountain
+text: AM and PM are printed beside the times
+cols: 19-320 | 319-20
+*805p | 0 lve Denver arr {+ ♁} | *720
+. | (Via Moffat Tunnel Route.) | .
+112 | 129.3 Bond {♁} | 233
+310 | 185.0 Glenwood Springs {+ ♁} | 1210
+640 | 274.5 arr Grand Junction lve | 850p
+---
+*710 | 274.5 lve Grand Junc. arr {+ ♁} | ‖835p
+903 | 325.9 arr Delta lve | *645p
+●925 | 325.9 lve Delta arr {+ ♁} | ●315p
+●943 | 333.9 Austin | ●259p
+●1038 | 350.8 Hotchkiss {+ ♁} | ●229p
+●1105 | 359.0 Paonia {+ ♁} | ●205p
+●1147 | 368.4 arr Somerset lve {♁} | ●115p
+
+[note] Table 14 - Rouse Branch. - Monson to Rouse (2.0 miles).
+[note] Table 15 - Goshen Valley Branch. - Pearl to Dividend (6.5 miles).
+[note] Table 17 - Loma Branch. - Walsenburg to Alamo No. 2 (18.0 miles).

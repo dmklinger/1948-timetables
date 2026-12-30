@@ -1,0 +1,220 @@
+format: 2
+page: rail_0779
+printed: 769
+kind: timetable
+company: Rio Grande
+
+[signs]
+* = Daily
+† = daily, except Sunday
+a = stops to discharge through pay passengers received from connections at Denver, Colorado Springs or Pueblo holding tickets destined to or permitting stop-overs at such points
+b = stops on flag to take pay passengers for points east of Pueblo on Missouri Pacific
+d = stops on flag to leave pay passengers received from western connections at Provo, Salt Lake City or Ogden holding tickets destined to or permitting stop-overs at such points
+e = stops, on flag to pick up pay passengers for points east of Grand Junction
+f = flag stop
+g = stops to pick up pay passengers for points east of Thistle
+h = stops on flag to take pay passengers for points south or west of Pueblo
+j = stops on flag to discharge pay passengers from points south and west of Pueblo
+m = stops on flag to discharge pay passengers received from connections at Pueblo
+p = stops on flag to pick up for Denver or beyond
+r = stops to discharge pay passengers from Denver, Colorado Springs or Pueblo
+t = stops on flag to pick up pay passengers destined to Salida and points east where scheduled to stop
+u = stops on flag to receive pay passengers for points west of Grand Junction
+v = stops on flag to pick up or discharge pay passengers ticketed through to or from connections
+x = stops on flag to discharge pay passengers received from connections and to pick up passengers ticketed through to points on or via C. B. & Q.
+y = stops on flag to discharge pay passengers from points west of Grand Junction
+Ψ = Stops to take or leave pay passengers for or from Denver.
+⊙ = Stops to discharge pay passengers received from connections or pick up for Western Pacific.
+♯ = Stops on flag to pick up or discharge pay passengers.
+□ = Stops to discharge pay passengers.
+● = Daily bus service via Rio Grande Trailways.
+√ = Stops to discharge pay passengers from Grand Junction and points west.
+♮ = Stops on signal for pay passengers to or from points where train is scheduled to stop.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+U = Union Station
+D = D. & R. G. W. Station
+A = A. T. & S. Fe Station
+▲ = see Note ▲ under table 2
+
+[table 1] Royal Gorge Route. Denver, Colorado Springs, Pueblo, Salt Lake City and Ogden
+at: 0.09 0.17 0.52 0.945
+date: 1948-01
+clock: Mountain
+text: For Condensed Schedules and Equipment, see preceding page.
+text: NOTE - Between Denver and Pueblo passengers will take trains at stations indicated in this table as follows: U, Union Station; D, D. & R. G. W. Station; A, A. T. & S. Fe Station. (U, D, A in braces beside a station: the letter for the columns at the left, then for those at the right)
+text: Trains Nos. 1 and 2 stop 10 minutes in the Royal Gorge. (printed sideways in column 3 below Pueblo)
+cols: 3 15 1 | 2 16 4
+name 1,2 = The Royal Gorge.
+kind 15 rows Pueblo to Grand Jn. = Bus
+kind 16 rows Grand Jn. to Pueblo = Bus
+note 15 rows Pueblo to Grand Jn. = Rio Grande Trailways Pueblo to Grand Junction.
+note 16 rows Grand Jn. to Pueblo = Rio Grande Trailways Grand Junction to Pueblo.
+PM PM AM | ^ LVE.] (Mount. time.) [ARR. | PM AM AM
+*410p *730p *850 | 0 Denver {+ ♁ U U} {elev 5280} | *630p *715 925
+ab 749p 908 | 10.3 Littleton {+ ♁ D A} {elev 5372} | 608p f650 m-
+ab h- 922 | 20.7 Louviers {D A} {elev 5675} | . . .
+ab ♯810p a- | 24.5 Sedalia {♁ D A} {elev 5835} | d√ f628 m-
+ab ♯823p 939 | 32.5 Castle Rock {♁ A D} {elev 6235} | d√ 617 m-
+ab ♯840p a- | 43.0 Larkspur {♁ A D} {elev 6713} | d√ 601 m-
+ab h- a- | 46.9 Greenland {A D} {elev 6905} | . . .
+ab f857p a- | 51.9 Palmer Lake {+ ♁ U U} {elev 7237} | d√ f547 m-
+ab h- a- | 55.9 Monument {♁ D A} {elev 6972} | d√ j- m-
+ab h- a- | 61.9 Husted {♁} {elev 6596} | d√ j- m-
+550p 930p 1042 | 74.9 ar Colorado Spgs. lv {D A} {elev 5989} | 435p 505 745
+550p 945p 1047 | 74.9 lv Colo. Spgs. ar {+ ♁ D A} {elev 5989} | 430p 500 745
+ab h- a- | 87.9 Fountain {♁ A D} {elev 5546} | d√ 438 m-
+640p 1050p ‖1145 | 119.4 arr Pueblo lve {+ ♁ U U} {elev 4668} | 330p 350 *655
+. ●1230 1205p | 119.4 lve Pueblo arr {elev 4668} | 310p ●145 .
+. f● au | 134.6 Swallows {♁} {elev 4887} | dy f● .
+. . au | 139.6 Hobson {♁} {elev 4952} | dy . .
+. ●203 au | 145.8 Portland {♁} {elev 5051} | f233p ●1237 .
+. ●213 1252p | 151.9 Florence {+ ♁} {elev 5199} | 225p ●1227 .
+. ●233 114p | 160.0 Canon City {+ ♁} {elev 5344} | 213p ●1207 .
+. . 128p | arr Royal Gorge lve {one brace with the two rows below} {elev 5494} | 156p . .
+. . . | 164.8 Grand Canon of the | . . .
+. . 138p | lve Arkansas arr {elev 5494} | 146p . .
+. f● au | 171.2 Parkdale {♁} {elev 5800} | dy f● .
+. ●311 211p | 184.1 Texas Creek {♁} {elev 6210} | 110p ●1129p .
+. ●320 au | 191.7 Cotopaxi {♁} {elev 6385} | dy ●1120p .
+. ●355 300p | 215.1 arr Salida lve {+ ♁} {elev 7050} | 1220p ●1045p .
+. ●505 310p | 215.1 lve Salida arr {elev 7050} | 1205p ●945p .
+. . uv | 222.2 Brown Canon {♁} {elev 7324} | vy . .
+. ●536 uv | 232.8 Nathrop {♁} {elev 7696} | vy ●913p .
+. ●553 353p | 240.3 Buena Vista {+ ♁} {elev 7968} | 1125 ●901p .
+. ●621 uv | 257.3 Yale {♁} {elev 8943} | vy ●828p .
+. ●650 453p | 271.0 arr Malta lve {♁} {elev 9580} | 1045 ●804p .
+---
+. ●700 ●535p | 275.8 arr Leadville lve {+ ♁} {elev 10200} | ●1005 ●753p .
+. ●730 ●415p | 275.8 lve Leadville arr {elev 10200} | ●1125 ●723p .
+---
+. f● 523p | 281.0 Tennessee Pass {♁} {elev 10240} | 1023 f● .
+. f● f545p | 288.7 Pando {♁} {elev 9209} | f956 f● .
+. ●828 uv | 293.9 Red Cliff {♁} {elev 8608} | vy ●630p .
+. . . | Eagle River Canon | . . .
+. ●900 635p | 302.0 Minturn {+ ♁} {elev 7825} | 920 ●602p .
+. ●913 uv | 308.0 Avon {♁} {elev 7465} | vy ●534p .
+. ●937 uv | 319.1 Wolcott {+ ♁} {elev 6975} | vy ●508p .
+. ●957 711p | 329.0 Eagle {♁} {elev 6598} | f822 ●448p .
+. ●1017 uv | 335.8 Gypsum {♁} {elev 6325} | vy ●428p .
+. . uv | 341.9 Dotsero {♁} {elev 6155} | vy . .
+. . . | Canon of Colorado River {elev 5869} | . . .
+. ●1145 805p | 360.1 Glenwood Springs {+ ♁} {elev 5758} | 730 ●345p .
+. ●1214p uv | 372.7 New Castle {+ ♁} {elev 5562} | vy ●302p .
+. ●1231p uv | 379.5 Silt {elev 5441} | vy ●245p .
+. ●1255p 843p | 386.6 Rifle {+ ♁} {elev 5310} | 645 ●229p .
+. ●132p uv | 404.0 Grand Valley {+ ♁} {elev 5104} | vy ●142p .
+. ●159p uv | 416.6 DeBeque {+ ♁} {elev 4945} | vy ●115p .
+. ●243p ruv | 437.2 Palisade {+ ♁} {elev 4739} | tvy ●1226p .
+. ●255p uv | 442.7 Clifton {elev 4713} | vy ●1210p .
+. ●315p 1005p | 449.6 arr Grand Jn. lve {+ ♁} {elev 4583} | 525 ●1145 .
+. . 1025p | 449.6 lve Grand Jn. arr {elev 4583} | 510 . .
+. . 1041p | 460.5 Fruita {+ ♁} {elev 4510} | 443 . .
+. . f1048p | 465.6 Loma {♁} {elev 4525} | f434 . .
+. . f1052p | 468.9 Mack {+ ♁} {elev 4540} | 428 . .
+. . f1120p | 488.4 Westwater {♁} {elev 4340} | 402 . .
+. . f1145p | 504.4 Cisco {+ ♁} {elev 4375} | 340 . .
+. . 1220 | 528.1 Thompson {♁} {elev 5160} | 310 . .
+. . 106 | 555.2 Green River {+ ♁} {elev 4080} | 223 . .
+. . f144 | 581.4 Woodside {♁} {elev 4645} | 144 . .
+. . f219 | 603.2 Mounds {♁} {elev 5442} | f116 . .
+. . 244 | 619.1 Price {+ ♁} {elev 5546} | 1257 . .
+. . 320 | 626.5 Helper {+ ♁} {elev 5840} | 1235 . .
+. . v□ | 628.8 Utah Railway Junc. {elev 5996} | ev . .
+. . v♯ | 630.3 Castle Gate {♁} {elev 6120} | f1213 . .
+. . f408 | 644.5 Colton {♁} {elev 7170} | f1141p . .
+. [11] f423 | 651.5 Soldier Summit {♁} {elev 7440} | f1130p [12] .
+. . f444 | 661.0 Gilluly {♁} {elev 6529} | f1108p . .
+. *530p 524 | 680.9 Thistle {+ ♁} {elev 5033} | 1028p 347 .
+. 554p f546 | 695.8 Springville {+ ♁} {elev 4555} | f958p 319 .
+. 608p 558 | 701.2 Provo {+ ♁} {elev 4512} | 951p 304 .
+. f620p v□ | 707.2 Geneva | egv f243 .
+. 631p v□ | 713.7 American Fork {+ ♁} {elev 4563} | egv 231 .
+. f637p v□ | 717.0 Lehi {♁} {elev 4550} | egv 224 .
+. f654p v□ | 728.6 Riverton {♁} {elev 4408} | egv f205 .
+. 704p f638 | 734.5 Midvale {♁} {elev 4365} | egv 155 .
+. f710p v□ | 738.4 Murray {♁} {elev 4310} | egv f145 .
+. f718p v□ | 742.5 Roper {elev 4320} | egv f138 .
+. 730p 705 | 745.1 ar Salt Lake City lv {+ ♁} {elev 4224} | 850p *130 .
+. . 735 | 745.1 lve Salt Lake City arr {elev 4224} | 825p . .
+. . f751 | 750.9 North Salt Lake {elev 4260} | f807p . .
+. . f807 | 760.6 Farmington {elev 4231} | f751p . .
+. . f813 | 764.4 Kaysville {elev 4262} | f745p . .
+. . f818 | 767.2 Layton {♁} {elev 4329} | f740p . .
+. . f825 | 770.8 Clearfield | f733p . .
+. . 850 | 782.0 Ogden {+ ♁} {elev 4293} | *710p . .
+. . AM | ^ ARRIVE] [LEAVE | PM . .
+
+[table 2] Moffat Tunnel Route. Denver, Bond (Orestod), Dotsero, Glenwood Springs, Grand Junction, Salt Lake City and Ogden
+at: 0.53 0.17 0.95 0.72
+date: 1947-11
+clock: Mountain
+cols: 19 7 5-1 | 8 6 20
+name 19,20 = The Mountaineer.
+name 7,8 = The Prospector. Diesel Powered.
+name 5-1,6 = Exposition Flyer. Diesel Powered.
+PM . PM | ^ LVE.] (Mount. time.) [ARR. | AM AM AM
+*805p *530p *200p | 0 Denver {+ U U} {elev 5280} | *815 *1150 *720
+- - - | 49.6 arr East Portal lve {elev 9192} | - - -
+SeeNote▲ SeeNote▲ . | (Moffat Tunnel.) | SeeNote▲ SeeNote▲ SeeNote▲
+- - - | 56.9 lve Winter Park arr {elev 9058} | - - -
+- - - | 75.5 Granby {elev 7937} | - - -
+1257 950p 650p | 129.3 arr Bond lve {♁} {elev 6710} | 350 718 233
+. . . | (Orestod.) | . . .
+= NOTE ▲ (see below)
+112 957p 700p | 129.3 lve Bond arr {elev 6710} | 343 708 223
+f121 - ⊙- | 134.9 Glen {elev 6630} | - x- f208
+136 - ⊙- | 144.6 Burns {elev 6502} | - x- 153
+f144 - ⊙- | 148.8 Sylvan {elev 6451} | - x- f144
+f159 - ⊙- | 157.7 Sweetwater {elev 6317} | - x- f118
+216 - ⊙Ψ | 166.8 Dotsero {♁} {elev 6155} | - px 1255
+f236 - ⊙- | 175.4 Shoshone {elev 6119} | - x- f1235
+. . . | Canon of Colorado River {elev 5869} | . . .
+310 1122p 830p | 185.0 Glenwood Springs {+ ♁} {elev 5758} | 206 535 1210
+355 - ⊙- | 197.6 New Castle {+ ♁} {elev 5562} | - x- 1127p
+410 - ⊙- | 204.4 Silt {♁} {elev 5441} | - x- 1110p
+435 Ψ- ⊙Ψ | 211.5 Rifle {+ ♁} {elev 5310} | p- px 1055p
+505 - ⊙- | 228.9 Grand Valley {+ ♁} {elev 5104} | - x- 1016p
+523 - ⊙- | 241.5 De Beque {+ ♁} {elev 4945} | - x- 952p
+610 - ⊙- | 261.9 Palisade {+ ♁} {elev 4739} | - x- 917p
+625 - ⊙- | 267.4 Clifton {♁} {elev 4713} | - x- 902p
+640 110 1050p | 274.5 ar Grand Junction lv {+ ♁} {elev 4583} | 1215 335 850p
+---
+710 . . | 274.5 lv Grand Junction ar {+ ♁} {elev 4583} | . . ‖835p
+903 . . | 325.9 Delta {+ ♁} {elev 4980} | . . 645p
+927 . . | 336.5 Olathe {+ ♁} {elev 5365} | . . 620p
+950 . . | 347.2 arr Montrose lve {+ ♁} {elev 5811} | . . *600p
+---
+. 120 1100p | 274.5 lve Grand Junction arr {elev 4583} | 1205 325 .
+. - ⊙- | 285.4 Fruita {+ ♁} {elev 4510} | p- x- .
+. - ⊙- | 293.8 Mack {+ ♁} {elev 4540} | p- x- .
+. - ⊙- | 313.3 Westwater, Utah {elev 4340} | p- x- .
+. - ⊙- | 329.3 Cisco {+ ♁} {elev 4375} | p- x- .
+. - ⊙- | 353.0 Thompson {♁} {elev 5160} | p- x- .
+. - ⊙- | 380.1 Green River {+ ♁} {elev 4080} | p- x- .
+. - ⊙- | 428.1 Mounds {♁} {elev 5442} | p- x- .
+. 437 ⊙Ψ | 444.0 Price {+ ♁} {elev 5546} | 849p px .
+. 457 345 | 451.4 Helper {+ ♁} {elev 5840} | 837p 1130p .
+. - ⊙- | 453.7 Utah Railway Junction {elev 5996} | p- x- .
+. - ⊙- | 455.2 Castle Gate {elev 6120} | p- x- .
+. - ⊙- | 469.4 Colton {elev 7170} | p- x- .
+. - ⊙- | 476.3 Soldier Summit {♁} {elev 7440} | p- x- .
+. - ⊙- | 505.8 Thistle {+ ♁} {elev 5033} | p- x- .
+. - ⊙- | 520.7 Springville {+ ♁} {elev 4555} | p- x- .
+. 719 621 | 526.1 Provo {+ ♁} {elev 4512} | 622p 856p .
+. - ⊙- | 538.6 American Fork {+ ♁} {elev 4563} | p- x- .
+. - ⊙- | 541.9 Lehi {♁} {elev 4550} | p- x- .
+. - ⊙- | 559.4 Midvale {♁} {elev 4365} | p- x- .
+. 815 725 | 570.0 ar Salt Lake City lv {+ ♁} {elev 4224} | *530p *800p .
+. . 735 | 570.0 lve Salt Lake City arr {elev 4224} | . . .
+. . f751 | 577.8 North Salt Lake {♁} | . . .
+. . f756 | 580.5 Woods Cross {elev 4259} | . . .
+. . f807 | 587.5 Farmington {elev 4231} | . . .
+. . f813 | 591.3 Kaysville {elev 4262} | . . .
+. . f818 | 594.1 Layton {♁} {elev 4329} | . . .
+. . 850 | 606.9 Ogden {+ ♁} {elev 4293} | . . .
+. . AM | ^ ARRIVE] [LEAVE | . . .
+
+[note] Leadville is printed as a side trip from Malta: the rows "arr Leadville" and "lve Leadville" go back in time as printed.
+[note] NOTE ▲ - Trains 5 and 6 will pick up or discharge passengers at Granby who hold tickets good for through travel between Denver and Bond or beyond. In addition tickets reading between Granby and Bond or points beyond will be honored on Trains 5 and 6 from or to Granby when passengers are making a continuous trip between Granby and any point west of Bond where these trains have a scheduled stop.
