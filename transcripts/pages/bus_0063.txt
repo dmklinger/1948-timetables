@@ -1,0 +1,208 @@
+format: 2
+page: bus_0063
+printed: 59
+kind: timetable
+company: Pennsylvania Greyhound Lines
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+text: Tables 39-44
+
+[signs]
+# = Rest stop (Comfort Station).
+‖ = Meal stop.
+f = Flag stop.
+▲ = Agency stations to which baggage may be checked.
+♠ (printed like a small pendant diamond) = This coach will stop on flag to pick up or discharge passengers between Pittsburgh and Beaver Falls, Pa., subject to restrictions shown above.
+X = Express.
+‡ (printed like two dots one over the other) = On Wednesday only, this trip will operate via Wayland, N.Y., missing Hornell, N.Y.
+T = Through Coach New York to and from Richmond.
+● = ? not explained (beside Elmira)
+(3) = Atlantic Grey. Lines, Inc.
+(23) = Central Grey. Lines, Inc. of New York.
+(26) = ? not explained on this page
+(30) = Pennsylvania Greyhound Lines, Inc. (Eastern Division).
+(31) = Pennsylvania Greyhound Lines (Western Division).
+(40) = Via Gray Coach Lines, Ltd.
+(62) = Florida Grey. Lines.
+(67) = Via Edwards Motor Transit.
+(83) = Richmond Grey. Lines, Inc.
+↓ = arrow or arrow line with "Express" printed in the column: the bus runs through without a time
+↑ = the same in a column read upwards
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+
+[table 39] Buffalo-Elmira-Williamsport-Sunbury-Harrisburg-Baltimore-Washington
+at: 0.04 0.08 0.34 0.62
+date: 6-15-48
+clock: Eastern standard
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ DOWN ... UP | PM AM
+110p . | lv Toronto, Ont. {(40)} ar | . 1155
+425p . | ar Buffalo, N.Y. {(40)} lv | . 800
+---
+445p 815 | lv Buffalo, N.Y. {(23)} ar | 1045p 530
+605p 925 | Batavia | 935p 420
+652p 1012 | Mt. Morris | 848p 333
+718p 1038 | Dansville | 822p 309
+748p 1108 | Hornell | 752p ‡237
+#821p ‖1141 | ar Grey. Post House lv | 719p 159
+836p 1211p | lv Grey. Post House ar | ‖649p #149
+842p 1217p | Bath | 643p 143
+917p 1252p | Corning | 608p 108
+947p 122p | ar Elmira {(23)} lv | 538p 1238
+1030p 200p | lv Elmira {● (67)} ar | 525p 1235
+f f | Seeley Creek, N.Y. | f f
+f f | Millerton, Pa. | f f
+1115p 245p | Tioga | 440p 1150p
+1132p 302p | Mansfield | 423p 1133p
+f f | Canoe Camp | f f
+f f | Covington | f f
+1147p 317p | Blossburg | 408p 1118p
+f f | Liberty | f f
+f f | Buttonwood | f f
+f f | Steam Valley | f f
+1232 402p | Trout Run | 320p 1030p
+f f | Poweys | f f
+f f | Cogan Station | f f
+f f | Hepburnville | f f
+f f | Bridge No. 3 | f f
+#100 ‖430p | ar Williamsport lv | 255p 1005p
+125 500p | lv Williamsport ar | #240p #955p
+145 ↓ | Muncy | ↑ ↑
+155 f | Montgomery | f f
+204 f | Dewart | f f
+207 529p | Watsontown | 211p 926p
+215 538p | Milton | 202p 917p
+225 548p | Lewisburg | 152p 907p
+↓ f | Northumberland | f f
+245 610p | Sunbury {(67) (30)} | 130p 845p
+↓ ↓ | Shamokin Dam | f f
+↓ ↓ | Hummel's Wharf | f f
+f ↓ | Selinsgrove | f f
+↓ ↓ | Port Treverton | f f
+↓ ↓ | McKees Half Falls | f f
+f ↓ | Liverpool | f f
+↓ ↓ | New Buffalo | f f
+↓ ↓ | Amity Hall | f f
+↓ ↓ | Clarks Ferry | f f
+↓ 633p | Herndon | ↑ ↑
+↓ 646p | Dalmatia | ↑ ↑
+↓ 704p | Millersburg | ↑ ↑
+↓ 715p | Halifax | ↑ ↑
+↓ f | Speeceville | ↑ ↑
+↓ 739p | Dauphin | ↑ ↑
+↓ f | Rockville | ↑ ↑
+#415 #755p | ar Harrisburg lv | 1200p 715p
+430 810p | lv Harrisburg ar | ‖1130 ‖645p
+510 858p | York, Pa. | 1050 600p
+645 1035p | Baltimore, Md. | 915 420p
+800 1155p | ar Washington, D.C. {(30)} lv | 800 300p
+---
+900 1159p | lv Washington, D.C. {(83)} ar | 650 250p
+1205p 305 | ar Richmond, Va. lv | 345 1145
+350p 640 | ar Norfolk, Va. {(83)} lv | 1159p 730
+---
+900 130 | lv Washington, D.C. {(83)} ar | 750 250p
+1205p 435 | ar Richmond, Va. {(83) (3)} lv | 445 1145
+210 832p | ar Charleston, S.C. lv | ↑ 900p
+1007 430 | ar Jacksonville, Fla. {(3) (62)} lv | 830 1245p
+925p 330p | ar Miami, Fla. lv | 1000p 200
+. 415p | ar Miami Beach, Fla. {(62)} lv | 915p .
+[note] Through Coaches operated between Elmira, N.Y. and Washington, D.C.
+[note] RESTRICTIONS: BUFFALO-WASHINGTON TABLE. Buffalo-Elmira—Intrastate passengers will be carried between Batavia, N.Y. and Corning, N.Y. and all intermediate points, except that no passengers will be carried from Mt. Morris, N.Y. to Dansville, N.Y. or vice versa. Elmira-Sunbury—No passengers will be transported locally between the following points: Williamsport and one-quarter mile east of Montoursville; Muncy and Milton as terminal points; and vice versa. Scranton-Sunbury-Washington—No privilege is granted to transport passengers locally within the municipal limits of the cities of Wilkes-Barre, Sunbury and Harrisburg, nor locally between Scranton-Hunlock Creek or intermediate points. Berwick-Danville; Sunbury-Northumberland; Rockville-Harrisburg; Harrisburg-New Cumberland; Towson-Baltimore; and between intermediate points in any of these restricted zones.
+
+[table 40] Pittsburgh-Youngstown-Akron-Toledo-Detroit
+at: 0.33 0.06 0.98 0.31
+date: 6-15-48
+clock: Eastern standard
+cols: - - - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+note #1,#4,#5,#7,#10,#12,#14,#16 = ♠
+note #2,#3,#6,#8,#9,#11,#13,#15 = Express (printed sideways in parts of the column)
+AM AM PM PM PM AM AM AM | ^ READ DOWN ... READ UP | PM PM PM PM AM AM AM AM
+300 100 1030p 830p 1245p 1230p 715 700 | lv Grey. Term., Lib. at Grant. {▲ Pittsburgh, Pa. (31)} ar | 425p 645p 655p 1159p 1255 630 640 1159
+324 ↓ ↓ 857p 112p ↓ 742 ↓ | Emsworth | ↑ 618p ↑ 1133p ↑ 603 ↑ 1133
+336 ↓ ↓ 909p 124p ↓ 754 ↓ | Sewickley {▲} | ↑ 606p ↑ 1121p ↑ 551 ↑ 1121
+347 ↓ ↓ 920p 135p ↓ 805 ↓ | Ambridge {▲} | ↑ 554p ↑ 1109p ↑ 539 ↑ 1109
+353 ↓ ↓ 928p 143p ↓ 813 ↓ | Aliquippa | ↑ 546p ↑ 1101p ↑ 531 ↑ 1101
+404 ↓ ↓ 940p 155p ↓ 825 ↓ | Monaca {▲} | ↑ 535p ↑ 1050p ↑ 520 ↑ 1050
+407 ↓ ↓ 943p 158p ↓ 828 ↓ | Rochester {▲} | ↑ 532p ↑ 1047p ↑ 517 ↑ 1047
+415 ↓ ↓ 951p 206p ↓ 836 ↓ | New Brighton {▲} | ↑ 524p ↑ 1039p ↑ 509 ↑ 1039
+419 ↓ ↓ 955p 210p ↓ 840 ↓ | Beaver Falls {▲} | ↑ 520p ↑ 1035p ↑ 505 ↑ 1035
+437 ↓ ↓ 1013p 228p ↓ 858 ↓ | Darlington, Pa. {▲} | ↑ 502p ↑ 1017p ↑ 447 ↑ 1017
+452 ↓ ↓ 1028p 243p ↓ 913 ↓ | East Palestine, Ohio {▲} | ↑ 447p ↑ 1002p ↑ 432 ↑ 1002
+↓ 243 1213 ↓ ↓ 213p ↓ 843 | Columbiana {▲} | 242p ↑ 512p ↑ 1112p ↑ 457 ↑
+↓ 300 1230 ↓ ↓ 230p ↓ 900 | Salem {▲} | 225p ↑ 455p ↑ 1055p ↑ 440 ↑
+539 ↓ ↓ 1114p 329p ↓ 959 ↓ | Youngstown {▲} | ↑ 401p ↑ 916p ↑ 346 ↑ 916
+f ↓ ↓ f f ↓ f ↓ | Lake Milton | ↑ f ↑ f ↑ f ↑ f
+628 ↓ ↓ 1203 418p ↓ 1048 ↓ | Edinburg | ↑ 312p ↑ 827p ↑ 257 ↑ 827
+f ↓ ↓ f f ↓ f ↓ | Tallmadge | ↑ f ↑ f ↑ f ↑ f
+‖705 #405 #135 #1240 ‖455p #335p ‖1125 #1005 | ar Akron {▲} lv | 120p 235p 350p 750p 950p 220 335 750
+735 420 150 1255 525p 350p 1155 1020 | lv Akron {▲} ar | ‖1250p #220p #335p ‖720p #935p #205 #320 ‖720
+812 ↓ ↓ 132 602p ↓ 1232p ↓ | Medina {▲} | ↑ 143p 258p 643p 858p 128 ↑ 643
+845 ↓ ↓ 205 635p ↓ 105p ↓ | Wellington {▲} | ↑ 110p ↑ 610p ↑ 1255 ↑ 610
+925 ↓ ↓ 245 715p ↓ 145p ↓ | Norwalk {▲} | ↑ 1230p ↑ 530p ↑ 1215 ↑ 530
+934 ↓ ↓ 254 724p ↓ 154p ↓ | Monroeville {▲} | ↑ 1221p ↑ 521p ↑ 1206 ↑ 521
+947 ↓ ↓ 307 737p ↓ 207p ↓ | Bellevue {▲} | ↑ 1208p ↑ 508p ↑ 1153p ↑ 508
+1001 ↓ ↓ 321 751p ↓ 221p ↓ | Clyde {▲} | ↑ 1154 ↑ 454p ↑ 1139p ↑ 454
+#1012 ‖642 #412 #332 #802p #612p #232p ‖1242p | ar Rainbow Gardens {▲} lv | 1025 1143 110p 443p 710p 1128p 1255 443
+1027 712 427 347 817p 642p 247p 112p | lv Rainbow Gardens {▲} ar | #1010 ‖1113 ‖1240p #428p ‖640p #1113p #1240 #428
+1031 ↓ ↓ 351 821p ↓ 251p ↓ | Fremont {▲} | ↑ 1109 ↑ 424p ↑ 1109p ↑ 424
+1057 ↓ ↓ 417 847p ↓ 317p ↓ | Elmore {▲} | ↑ 1043 ↑ 358p ↑ 1043p ↑ 358
+1134 810 525 454 924p 740p 354p 210p | lv Toledo, Ohio {▲} lv | 910 1006 1140 321p 540p 1006p 1140p 321
+1213p ↓ ↓ 533 1003p ↓ 433p ↓ | Monroe Jct., Mich. | ↑ 927 ↑ 242p ↑ 927p ↑ 242
+1237p ↓ ↓ 557 1027p ↓ 457p ↓ | Flat Rock | ↑ 903 ↑ 218p ↑ 903p ↑ 218
+125p 955 710 645 1115p 925p 545p 355p | ar Detroit, Mich. Wash. Blvd. at Grand River Ave. {▲ (31)} lv | 730 815 1000 130p 400p 815p 1000p 130
+[note] Printed down the station column from Pittsburgh to Toledo: Intrastate—See Restrictions
+[note] Restrictions—No passengers may be picked up and discharged within one individual zone; Pittsburgh-Emsworth; Sewickley-Ambridge: Ambridge-Beaver Falls; New Brighton-Penn-Ohio State Line: Ambridge-Aliquippa; Aliquippa-Rochester; Monaca-Beaver Falls; no passengers may be carried whose origin is Aliquippa and whose final destination is a point between Aliquippa and Pittsburgh, including Pittsburgh; East Palestine-Youngstown; Youngstown-Akron; Norwalk-Toledo. Passengers may, however, board coaches in one zone and be discharged in another zone.
+
+[table 44] LIMITED SERVICE (Seats Reserved Thru to Miami) New York-Richmond-Jacksonville-Miami
+at: 0.63 0.39 0.98 0.79
+date: 6-15-48
+clock: Eastern standard
+cols: - - | - -
+days: Dly Dly | Dly Dly
+AM PM | ^ READ DOWN ... READ UP | AM PM
+1105 1130p | lv Boston, Mass. {(26)} ar | 830 830p
+710p 635 | ar New York, N.Y. {(26)} lv | 1201 1100
+---
+815p 740 | lv Capitol Grey. Term. {New York, N.Y. (30)} ar | 1130p 1035
+835p 800 | lv Penn. Grey. Term. {New York, N.Y.} ar | 1115p 1020
+#1005p #915 | ar Greyhound Post House lv | 1000p 905
+1015p 925 | lv Greyhound Post House ar | #950p #855
+1145p 1055 | ar Philadelphia, Pa. lv | 820p 725
+1150p 1100 | lv Philadelphia, Pa. ar | 815p 720
+#120 #1230p | ar Greyhound Post House lv | 645p 550
+130 1240p | lv Greyhound Post House ar | ‖625p ‖530
+305 215p | ar Baltimore, Md. lv | 450p 355
+310 220p | lv Baltimore, Md. ar | 445p 350
+425 335p | ar Washington, D.C. {(30)} lv | 330p 235
+445 350p | lv Washington, D.C. {(83)} ar | 310p 215
+‖725 ‖630p | ar Richmond, Va. {(83)} lv | 1230p 1135p
+800 700p | lv Richmond, Va. {(3)} ar | ‖1200p #1120p
+#1000 #900p | ar South Hill, Va. lv | 1000 920p
+1010 915p | lv South Hill, Va. ar | #945 #905p
+‖1210p #1115p | ar Raleigh, N.C. lv | 745 705p
+1240p 1130p | lv Raleigh, N.C. ar | ‖715 ‖635p
+#240p #130 | ar Raeford, N.C. lv | 515 435p
+250p 140 | lv Raeford, N.C. ar | #505 #425p
+#525p #415 | ar Sumter, S.C. lv | 230 150p
+535p 425 | lv Sumter, S.C. ar | #220 #140p
+‖725p ‖615 | ar Walterboro, S.C. lv | 1230 1150
+755p 645 | lv Walterboro, S.C. ar | #1220 ‖1120
+#940p #830 | ar Savannah, Ga. lv | 1035p 935
+950p 845 | lv Savannah, Ga. ar | #1025p #925
+#130 ‖1225p | ar Jacksonville, Fla. {(3)} lv | 645p 545
+200 100p | lv Jacksonville, Fla. {(62)} ar | ‖615p ‖515
+255 155p | ar St. Augustine lv | 520p 415
+#408 #308p | ar Daytona Beach lv | 405p 255
+420 320p | lv Daytona Beach ar | #354p #244
+f f | lv Cocoa lv | f ↑
+f ‖548p | lv Melbourne lv | ‖150p ↑
+↓ 650p | ar Fort Pierce lv | 1226p 1150p
+↓ 650p | lv Fort Pierce ar | 1226p #1139p
+#859 #814p | ar West Palm Beach lv | 1105 1015p
+910 825p | lv West Palm Beach ar | #1054 #1004p
+f f | lv Fort Lauderdale lv | f f
+f f | lv Hollywood lv | f f
+1115 1015p | ar Miami, Fla. {(62)} lv | 900 800p
