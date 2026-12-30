@@ -5,7 +5,7 @@ They were read by eye, so nothing that repairs a scan is let near them: no junk 
   - a bus or a connecting train with two times or more is a trip of its own
   - one with a single time (Jackson Avenue 8:21, change at Jersey City) says when its passengers leave or arrive: it stays in the column of the train that it meets, in the place where it is printed
 SINGLES keeps count of these, so that nothing goes unseen."""
-import json
+import json,re
 from collections import Counter
 from pathlib import Path
 import clocks; from printed_names import taken
@@ -15,6 +15,10 @@ def names(): return {p.stem for p in IN.glob('*.json') if has(p.stem)}
 def large(P): return lambda n:P.key(n) in P.MAJ or P.key(n) in LARGE
 LARGE=set('richmond washington newark baltimore dallas houston cleveland cincinnati detroit indianapolis louisville memphis denver'.split())
 def known(P,b): return lambda n:(k:=P.key(P.split_state(P.wide(n))[0])) in P.BY[2]['bus' if b=='bus_' else 'rail'] or k in P.BY[2]['bus'] or k in P.BY[2]['rail']
+PLACES={(p,re.sub(r'\W+',' ',n).strip().lower()):to for l in (R/'tools/places_on_page.txt').read_text(encoding='utf8').splitlines() if l.strip() and l[0]!='#' for p,n,to in [l.split(' | ')]}
+def placed(page,table,*names):
+    """the place that places_on_page.txt has for a town of this page: 'Louisville' on p. 684 is the one in Georgia"""
+    return next((to for n in names if n for p in(f'{page}/{table}',page) if (to:=PLACES.get((p,re.sub(r'\W+',' ',re.sub(r'\{[^}]*\}|\([^)]*(?:time|T\.)\)','',n)).strip().lower())))),None)
 def freight(x):
     """a train that takes no passengers: it stays in data/parsed, and the site, which is for travellers, does not show it. A mixed train is none"""
     C=[c for s in x['segments'] for c in s]; return bool(C) and all(c.get('kind')=='freight' for c in C)      # not by a note 'Freight Service only', which often holds for the end of the line alone (Summit Park to Thiells)
@@ -35,6 +39,9 @@ def load(n,P=None):
                     if part.get('bus'): c['by']='bus'
                     c['stop']=part['town'] or full_
                     if part.get('station'): c['housed']=f"{part['town']} ({part['station']})"
+                    if to:=placed(n[5:],t.get('table'),full_,part['town']):
+                        m=re.fullmatch(r'(.*?, [A-Z]{2})(?: \((.*)\))?',to); c['stop']=m[1]; st['placed']+=1
+                        if m[2]: c['housed']=f"{m[1].split(',')[0]} ({m[2]})"
                 if x.get('mode') in('bus','ferry') and not c.get('by'): c['by']=x['mode']
                 if x.get('mode')=='ship': c['by']='ferry'      # the site has one word for what goes on water, till the ships get their own (Step 2)
             x['_i']=i; x['_host']=w if type(w) is int and w!=i else None; new[i]=x; out.append(x)
