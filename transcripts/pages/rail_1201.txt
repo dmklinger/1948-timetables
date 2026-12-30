@@ -1,0 +1,168 @@
+format: 2
+page: rail_1201
+printed: 1191
+kind: timetable
+company: Chicago South Shore and South Bend Railroad
+text: South Shore Line. Operated by Electricity.
+text: All Trains operated on Central Standard time.
+text: All Motor Coaches between Grand Beach and Benton Harbor operated on Eastern Standard time.
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+§ = Sunday only.
+a = daily, except Sunday and holidays.
+b = stops on signal to receive or discharge revenue passengers.
+c = stops on signal Sunday only, also holidays.
+e = stops on signal to discharge revenue passengers daily, except Saturday, Sunday and holidays.
+f = stops on signal.
+h = stops on signal Saturday only to receive revenue passengers.
+i = stops daily, except Sunday and holidays.
+o = stops on signal to discharge revenue passengers Saturday only.
+p = stops on signal daily, except Sunday and holidays.
+q = Stops on signal to discharge revenue passengers from Michigan City and scheduled stops east.
+r = stops on signal to receive or discharge passengers Sunday and holidays only.
+u = stops on signal to receive revenue passengers daily, except Sunday and holidays.
+v = stops on signal to discharge revenue passengers Saturday, Sunday and holidays.
+w = stops to receive or discharge on Sunday only, also holidays.
+x = stops daily, except Saturday, Sunday and holidays.
+Ψ = Stops on signal to discharge revenue passengers.
+♯ = Stops on signal to receive revenue passengers.
+● = Carries baggage car.
+
+[note] NOTE: Sunday schedules operated on Thanksgiving Day, December 25 and January 1.
+[note] Frequent additional local service operated between Chicago, Gary and Tremont.
+[note] Additional Trains: Leaves Gary for Tremont a655 p.m. Leaves Michigan City for South Bend *520 a.m.
+
+[table said] Gary-Tremont
+from: note
+cols: -
+a655p | lv Gary
+. | Tremont
+
+[table said] Michigan City-South Bend
+from: note
+cols: -
+*520 | lv Michigan City
+. | South Bend
+
+[note] Additional Motor Coach: Leaves Michigan City (C.S.T.) †635 a.m., arrives Benton Harbor (E.S.T.) 900 a.m.
+
+[table said] Michigan City-Benton Harbor
+from: note
+cols: -
+kind #1 = Bus
+†635 | lv Michigan City (C.S.T.)
+900 | ar Benton Harbor (E.S.T.)
+
+[table 1] Chicago to Michigan City, Benton Harbor and South Bend
+at: 0.09 0.13 0.95 0.51
+date: 1947-09-28
+clock: Central Standard; Motor Coaches Grand Beach to Benton Harbor Eastern Standard
+reads: down
+cols: | 3 7 9 11 13 15 17 19 21 23 25 27 203 29 31 33 35 37 39 41 1
+| ^ (Central Standard time.) | ● ● . ● ● ● ● ● ● ● ● ● ● . ● ● ● ● . . .
+| ^ Chicago— [LEAVE | AM AM AM AM AM AM AM Noon PM PM PM PM PM PM PM PM PM PM PM PM AM
+| 0 lv Randolph Street {I.C.R.R.} | *230 *555 *700 *800 *900 *1000 *1100 *1200p *100p *200p *300p *400p a509p *519p *600p *700p *800p *900p *1000p *1120p *1220
+| 0 lv Van Buren St. {ditto: lv, I.C.R.R.} | 232 557 702 802 902 1002 1102 1201p 102p 202p 302p 402p 511p 521p 602p 702p 802p 902p 1002p 1122p 1222
+| 0 lv Roosevelt Rd. (Central Sta.) | 234 559 704 804 904 1004 1104 1204p 104p 204p 304p 404p 513p 523p 604p 704p 804p 904p 1004p 1124p 1224
+| 6 lv Hyde Park (53d Street) | 241 606 711 811 911 1011 1111 1211p 111p 211p 311p 411p 520p - 611p 711p 811p 911p 1011p 1131p 1231
+| 7 lv Woodlawn (63d Street) | 243 608 713 813 913 1013 1113 1213p 113p 213p 313p 413p 522p 532p 613p 713p 813p 913p 1013p 1133p 1233
+---
+| 14 lv Kensington | *250 *616 *721 *821 *921 *1021 *1121 *1221p *121p *221p *321p *421p a530p w- *621p *721p *821p *921p *1021p *1141p *1241
+| 17 Ford City | - r- - - - - - - - - - - - - - - - - - - -
+| 19 Hegewisch | 256 623 728 828 - - - - - - - - 536p - - - x828p x928p x1028p i1146p 1246
+| 19 Burnham | - - - - - - - - - - - - - - - - - - - - -
+| 21 Hammond | 300 628 732 832 932 1032 1132 1232p 132p 232p 332p 432p 540p w- 632p 732p 832p 932p 1032p 1150p 1250
+| 23 East Chicago | 305 633 737 837 937 1037 1137 1237p 137p 237p 337p 437p 546p w- 637p 737p 837p 937p 1037p 1155p 1255
+| 24 Calumet | 310 638 742 842 942 1042 1142 1242p 142p 242p 342p 442p 551p - 642p 742p 842p 942p 1042p 1159p 1259
+| 25 Cudahy | - f640 - - - - - - - - - - - - - - - - - - -
+| 31 Gary | 320 648 752 852 952 1052 1152 1252p 152p 252p 352p 452p 607p 606p 654p 752p 852p 952p 1052p 1212 112
+| 35 Miller | f325 f653 f757 r- f957 - f1157 - Ψ- o- - - f613p - r- f757p - p957p Ψ- Ψ- f117
+| 39 Ogden Dunes | Ψ- f658 f802 r- Ψ- - Ψ- - o- Ψ- - - f619p - r- f802p f902p f1002p f1102p f1222 Ψ-
+| 40 Wilson | - f701 - r- f1004 r- - - f204p o- o- - f621p - r- f804p f904p p1004p Ψ- f1224 f124
+| 45 Dune Acres (Mineral Springs) | - b706 - r- v- f1109 - - o- b309p o- - f626p - r- f809p - Ψ- Ψ- Ψ- -
+| 46 Port Chester | - f707 Ψ- Ψ- r- - - - - - Ψ- - f627p - r- - - - - - -
+| 47 Tremont (The Dunes) | f338 f709 f812 f912 f1012 f1112 f1212p f112p f212p f312p f412p ♯512p f630p - r♯ f812p f912p f1012p f1112p f1230 f130
+| 56 ar Michigan City | *357 726 828 928 1028 1128 1228p 128p 228p 328p 428p 528p 650p 634p 728p 828p 928p 1028p 1128p 1245 143
+---
+<< Motor Coach Division.
+| lv Michigan City (C.S.T.) | †505 735 835 935 1035 1135 1235p 135p 235p 335p 435p 535p PM 635p 735p 835p 935p 1035p . . .
+| Grand Beach (E.S.T.) | 623 853 953 1053 1153 1253p 153p 253p 353p 453p 553p 653p . 753p 853p 953p 1053p 1153p . . .
+| New Buffalo | 629 859 959 1059 1159 1259p 159p 259p 359p 459p 559p 659p . 759p 859p 959p 1059p 1159p . . .
+| Union Pier | 636 906 1006 1106 1206p 106p 206p 306p 406p 506p 606p 706p . 806p 906p 1006p 1106p 1206 . . .
+| Lakeside | 640 910 1010 1110 1210p 110p 210p 310p 410p 510p 610p 710p . 810p 910p 1010p 1110p 1210 . . .
+| Sawyer Highland | 646 916 1016 1116 1216p 116p 216p 316p 416p 516p 616p 716p . 816p 916p 1016p 1116p 1216 . . .
+| Bridgman | 654 924 1024 1124 1224p 124p 224p 324p 424p 524p 624p 724p . 824p 924p 1024p 1124p 1224 . . .
+| Stevensville | 703 933 1033 1133 1233p 133p 233p 333p 433p 533p 633p 733p . 833p 933p 1033p 1133p 1233 . . .
+| St. Joseph | 720 950 1050 1150 1250p 150p 250p 350p 450p 550p 650p 750p . 850p 950p 1050p 1150p 1250 . . .
+| ar Benton Harbor (E.S.T.) | †730 1000 1100 1200 100p 200p 300p 400p 500p 600p 700p 800p . 900p 1000p 1100p 1200p 100 . . .
+>>
+---
+| 56 lv Michigan City (C.S.T.) | *357 726 828 928 1028 1128 1228p 128p 228p 328p 428p 528p . 634p 728p 828p 928p 1028p 1128p 1245 143
+| 68 Smith | - f742 - - - - - - o- - - f544p . - f744p - - - - - -
+| 74 Lake Park | - f754 - f955 - f1155 - f155p - b355p f455p - . - f756p - f955p - f1151p f105 f205
+| 75 Hudson Lake | - f756 f856 - f1056 - f1256p f156p f256p f356p - f552p . - f757p f856p f956p f1052p f1152p f106 f206
+| 76 New Carlisle | f425 f759 f859 f959 f1059 f1159 f1259p f159p f259p f359p f459p f557p . - f759p f859p f959p f1054p f1154p f108 f208
+| 83 Lydick | f431 f805 - f1005 f1105 - f105p - f305p - f505p - . - f805p - - f1102p - f115 -
+| 84 Chain O'Lakes | - f806 b906 - - b1206p - b206p - b406p - b608p . - f806p - b1006p - b1203 b116 b215
+| 88 Bendix Drive | b- f810 f910 b- b- b- b- b- b- b- b- b- . - f810p b- b- b- b- b- b-
+| 90 South Bend | *445 820 920 1020 1120 1220p 120p 220p 320p 420p 520p 620p . 718p 820p 920p 1020p 1120p 1220 130 230
+| ^ (Cent. Standard time.) [ARR. | AM AM AM AM AM PM PM PM PM PM PM PM . PM PM PM PM PM AM AM AM
+
+[table 2] South Bend and Benton Harbor to Michigan City and Chicago
+at: 0.09 0.51 0.95 0.87
+date: 1947-09-28
+clock: Central Standard; Motor Coaches Benton Harbor to Grand Beach Eastern Standard
+reads: down
+cols: | 602 6 8 X108 X202 10 12 14 16 18 20 22 24 26 28 30 32 34 36 38 40 42 44
+note 8,X108 rows Gary to Chicago = one figure printed once across both columns
+note X202,10 rows Gary to Chicago = one figure printed once across both columns
+note 602 = below the South Bend part the number 4 is printed in this column (at the row Grand Beach), above its AM mark
+| ^ STATIONS (Cent. Standard time.) [LVE. | AM . ●AM . . AM ●AM ●AM ●AM AM ●AM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM PM ●PM ●PM Night
+| lv South Bend | *236 . *555 . . *645 *730 *830 *930 *1030 *1130 *1230p *130p *230p *330p *430p *530p *630p *730p *830p *930p *1100p *1200p
+| Bendix Drive | f244 . ♯- . . - ♯- ♯- ♯- ♯- ♯- ♯- ♯- ♯- ♯- ♯- f539p ♯- ♯- ♯- ♯- ♯- ♯-
+| Chain O'Lakes | f248 . b- . . - b- c- b- - b- c- b- - - b- f544p - - b- - b- -
+| Lydick | f249 . f608 . . - e- f844 - - - f1244p - f244p - f444p f546p f644p f744p - f944p f1115p f1215
+| New Carlisle | f256 . f614 . . - f750 f851 f951 f1051 f1151 f1251p f151p f251p f351p f451p f557p f651p f751p f851p f951p f1121p f1221
+| Hudson Lake | f257 . f615 . . - f751 f852 - f1052 - f1252p - f252p - f452p f559p f653p f752p - f952p f1122p f1222
+| Lake Park | f259 . f617 . . - f754 f855 - - f1155 - f155p - f355p - f601p b655p - b855p f955p f1124p f1224
+| Smith | f305 . f623 . . - - - - - - - - - - - f607p - - - - - -
+| ar Michigan City (C.S.T.) | AM . *644 . . *726 817 917 1017 1117 1217p 117p 217p 317p 417p 517p 623p 717p 817p 917p 1017p 1146p 1245
+---
+<< Motor Coach Division.
+| lv Benton Harbor (E.S.T.) | . . †610 . . †650 *740 *840 *940 *1040 *1140 *1240p *140p *240p *340p *440p *540p *640p *740p *840p *940p *1105p .
+| St. Joseph | . . 620 . . 700 750 850 950 1050 1150 1250p 150p 250p 350p 450p 550p 650p 750p 850p 950p 1115p .
+| Stevensville | . . 637 . . 717 807 907 1007 1107 1207p 107p 207p 307p 407p 507p 607p 707p 807p 907p 1007p 1132p .
+| Bridgman | . . 646 . . 726 816 916 1016 1116 1216p 116p 216p 316p 416p 516p 616p 716p 816p 916p 1016p 1141p .
+| Sawyer Highland | . . 654 . . 734 824 924 1024 1124 1224p 124p 224p 324p 424p 524p 624p 724p 824p 924p 1024p 1149p .
+| Lakeside | . . 700 . . 740 830 930 1030 1130 1230p 130p 230p 330p 430p 530p 630p 730p 830p 930p 1030p 1155p .
+| Union Pier | . . 704 . . 744 834 934 1034 1134 1234p 134p 234p 334p 434p 534p 634p 734p 834p 934p 1034p 1159p .
+| New Buffalo | . . 711 . . 751 841 941 1041 1141 1241p 141p 241p 341p 441p 541p 641p 741p 841p 941p 1041p 1206 .
+| Grand Beach (E.S.T.) | [4] . 717 . ●. 757 847 947 1047 1147 1247p 147p 247p 347p 447p 547p 647p 747p 847p 947p 1047p 1212 .
+| ar Michigan City (C.S.T.) | AM AM †635 . AM †715 805 905 1005 1105 1205p 105p 205p 305p 405p 505p 605p 705p 805p 905p 1005p 1130p .
+>>
+---
+| lv Michigan City (C.S.T.) | *445 *541 *644 AM a708 *726 817 917 1017 1117 1217p 117p 217p 317p 417p 517p 623p 717p 817p 917p 1017p 1146p 1245
+| Tremont (The Dunes) | f458 f553 c- a650 f723 c- f830 f930 f1031 f1130 f1230p f130p f230p f330p f430p f530p f639p f730p f830p f930p f1030p f1158p f1258
+| Port Chester | f500 f- c- f652 f726 - - - - - - - - - q- - q- h- - f- - - -
+| Dune Acres (Mineral Springs) | f501 f556 c- f654 f728 - ♯- - ♯- - f1233p - - - - - q- - - - f1032p - f100
+| Wilson | f506 f600 c- f658 f734 - f836 - - f1136 - - f236p f336p c- - q- c- f836p f936p f1036p f1204 f104
+| Ogden Dunes | f509 f604 c- f702 f738 - ♯- ♯- - f1139 - - ♯- - ♯- - q- - ♯- - - ♯- f107
+| Miller | f514 f610 c- f707 f743 - - f943 f1043 - - f143p - - c- - q- f743p c- c- - f1211 f111
+| Gary | 520 615 717 717 755 755 850 950 1050 1150 1250p 150p 250p 350p 450p 550p 700p 750p 850p 950p 1050p 1217 117
+| Cudahy | f526 c- - - - - - - - - - - - - - - - - - - u- - -
+| Calumet | 528 624 725 725 - - 858 958 1058 1158 1258p 158p 258p 358p 500p 600p 707p 758p 858p 958p 1058p 1226 126
+| East Chicago | 533 631 730 730 w- w- 904 1004 1104 1204p 104p 204p 304p 404p 507p 607p 712p 804p 904p 1004p 1104p 1231 130
+| Hammond | 538 636 735 735 w- w- 910 1010 1110 1210p 110p 210p 310p 410p 514p 614p 717p 810p 910p 1010p 1110p 1236 135
+| Burnham | f540 c- - - - - - - - - - - - - - - - - - - - - -
+| Hegewisch | 543 640 w- w- - - - - - - - - - 415p - - x721p x813p x913p x1013p i1113p 1241 138
+| Ford City | f544 c- - - - - - - - - - - - - - - - - - - u- - -
+| ar Kensington | 551 651 746 746 821 821 921 1021 1121 1221p 121p 221p 321p 425p 527p 627p 730p 821p 921p 1021p 1121p 1249 144
+---
+| lv Woodlawn (63d St.) {I.C.R.R.} | 600 700 758 758 830 830 930 1030 1130 1230p 130p 230p 330p 434p 536p 636p 739p 830p 930p 1030p 1130p 1256 151
+| lv Hyde Park (53d Street) {ditto: lv, I.C.R.R.} | 603 703 801 801 833 833 933 1033 1133 1233p 133p 233p 333p 437p 539p 639p 742p 833p 933p 1033p 1133p 1259 154
+| lv Roosevelt Rd. (Central Sta.) | 610 710 808 808 840 840 940 1040 1140 1240p 140p 240p 340p 444p 546p 646p 749p 840p 940p 1040p 1140p 106 201
+| lv Van Buren Street | 612 712 810 810 842 842 942 1042 1142 1242p 142p 242p 342p 446p 548p 648p 751p 842p 942p 1042p 1142p 108 203
+| lv Randolph Street | 614 714 812 812 844 844 944 1044 1144 1244p 144p 244p 344p 448p 550p 650p 753p 844p 944p 1044p 1144p 110 205
+| ^ Chicago. (C.S.T.) [ARRIVE | AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM AM AM

@@ -1,0 +1,77 @@
+format: 2
+page: rail_1204
+printed: 1194
+kind: timetable, equipment
+company: Illinois Terminal Railroad Company
+text: Central Terminal Building - 710 North 12th Blvd., St. Louis 1, Mo.
+text: De Luxe Passenger Service
+
+[signs]
+* = Daily
+b = stops on signal to discharge passengers from Peoria, Morton and points east of Mackinaw Junction and to receive passengers for Springfield and points beyond where scheduled to make regular or flag stops.
+f = stops only on signal or notice to agent to receive passengers or notice to conductor to discharge passengers.
++ = Coupon stations.
+★ = Regularly assigned cars Air-Conditioned.
+⊡ = Connection for Madison, Venice, East St. Louis, Wood River, Alton, Elsah, Chautauqua and Grafton. No baggage checked.
+
+[skipped] officers and traffic representatives with their addresses; emblem
+
+[note] Air-Conditioned Reserved Seat Coaches: On Capitol and Illmo limiteds and trains Nos. 91 and 94 between Peoria-Lincoln-Springfield-Carlinville-St. Louis. Comfortable chairs, Observation, a la carte dining service.
+[note] All Reserved Seat Coaches operated on Illinois Terminal are company owned and require Illinois Terminal Reserved Seat Coach tickets. Moderate seat charge, rail tickets of any class honored.
+[note] Central Standard time.
+[note] All trains will stop on signal at East Washington Street, East Peoria; Halleck Avenue, Edwardsville; North Market Street and Mullanphy Street, St. Louis, to receive or discharge passengers.
+[note] No. 94 will stop only on signal to receive passengers or on notice to conductor to discharge passengers at non-agency stations, and other places designated by signs between Granite City (21st Street) and Mackinaw Junction, Ill.
+[note] Local trains will stop only on signal to receive passengers or notice to conductor to discharge passengers at non-agency stations, and other places designated by signs EXCEPT no stops will be made by any train between Granite City (21st St.) and North Market Street, St. Louis, Mo.
+
+[table 1] Peoria, Springfield, Carlinville, Staunton and St. Louis
+at: 0.11 0.56 0.95 0.93
+date: 1947-09-28
+clock: Central
+cols: 89 99 97 95 93 91 31 | 90 92 94 96 30 98 88
+kind 89,99,31,90,30,88 = Local
+kind 97,95,93,91,92,94,96 = Limited
+kind 98 = Local
+note 89,99,97,95,93,91,31 = header: 89 Loc., 99 Loc., 97 ★ Ltd., 95 ★ Ltd., 93 ★ Ltd., 91 ★ Ltd., 31 Loc.
+note 90,92,94,96,30,98,88 = header: 90 Loc., 92 ★ Ltd., 94 ★ Ltd., 96 ★ Ltd., 30 Loc., 98 ★ Loc., 88 Loc.
+note 97,95,93,91,92,94,96,98 = ★
+name 97,96 = The Capitol Limited
+name 93,92 = The Illmo Limited
+PM PM PM PM AM AM . | ^ LEAVE] [ARRIVE | AM PM PM PM . PM AM
+*1145p *710p *430p *130p *1100 *740 . | 0 Peoria {+} | 925 115p 540p 845p . 1140p 530
+1204 730p 448p 148p 1118 756 . | 9.1 Morton | 906 1256p 520p 827p . 1117p 511
+f1211 f736p f454p - - - . | 14.2 Allentown | f859 - - - . f1109p f504
+1215 740p 458p 158p 1128 806 . | 16.0 arr Mackinaw Jn. lve | 855 1246p 509p 818p . 1105p 500
+---
+PM PM PM AM AM AM . | ^ LEAVE] [ARRIVE | AM PM PM PM . AM AM
+*1013p *645p *330p *1155 *845 *535 . | 0 Bloomington {+} | 1130 300p 625p 1030p . 107 825
+1052p 721p 410p 1230p 922 616 . | 21.0 Mackinaw Junction | *1048 *220p *546p *946p . *1235 *745
+PM PM PM PM AM AM . | ^ ARRIVE] [LEAVE | AM PM PM PM . AM AM
+---
+1215 740p 458p 158p 1128 806 . | 16.0 lve Mackinaw Jn. arr | 855 1246p 509p 818p . 1105p 500
+f1225 f752p f509p f207p f1137 b815 . | 23.9 Mindale | f843 f1236p f458p f809p . f1054p f447
+f1237 f807p f521p f218p f1146 b823 . | 33.5 Union | f832 f1227p f447p f759p . f1042p f435
+1250 820p 534p 231p 1159 834 . | 43.4 Lincoln {+} | 814 1214p 433p 746p . 1027p 420
+f101 f831p f545p f241p f1213p - . | 50.5 Broadwell | f802 f1204p f423p - . f1015p f410
+f105 f836p f550p f247p f1218p b848 . | 54.2 Elkhart | 757 f1159 f418p f731p . f1009p f402
+f113 f844p f558p f255p f1225p b855 . | 60.0 Williamsville | 747 f1151 f410p f723p . f958p f351
+f119 f849p - - - - . | 65.1 Sherman | f741 - f404p - . f951p f344
+130 901p 613p 311p 1242p 912 AM | 71.7 arr Springfield {+} lve | 730 1135 355p 707p PM 940p 330
+420 905p 616p 314p 1245p 915 *740 | 71.7 lve Springfield arr | 727 1132 352p 704p 825p 935p 318
+431 916p 629p 325p 1256p 925 751 | 75.1 Harvard Park | 715 1120 340p 652p 813p 922p 307
+f442 f928p f641p f338p f106p - f802 | 82.9 Chatham | 704 f1109 f329p - f802p f909p f254
+f451 f937p f650p f347p f114p f940 809 | 88.9 Auburn | 654 f1102 321p f634p 754p f901p f245
+f456 f940p f653p f350p f117p - f812 | 93.3 Thayer | f646 f1056 f314p - f747p f854p f238
+502 947p 700p 358p 124p 949 821 | 95.9 Virden | 643 1053 311p 624p 744p 851p 234
+f510 953p 705p 405p 130p 954 829 | 99.7 Girard | 637 1046 304p 618p 737p 844p f227
+f517 f959p f711p f410p f135p - 835 | 103.5 Nilwood | 631 f1040 f259p - f731p f838p f220
+533 1014p 727p 422p 149p 1010 849 | 112.7 Carlinville {+} | 618 1029 248p 603p 716p 827p 200
+556 1033p 746p 440p 206p 1026 912 | 124.9 Gillespie {+} | 556 1008 230p 547p 658p 811p 135
+f602 f1038p f751p f445p f210p f1030 917 | 127.2 Benld {+} | 547 f1003 f225p f542p f653p f806p f129
+f606 f1040p f753p f447p f213p - f920 | 128.2 Sawyerville | f543 f1001 f223p - f650p f803p f126
+617 1048p 801p 455p 221p 1038 933 | 133.1 Staunton | 534 953 214p 533p 642p 753p 116
+f629 f1057p f812p f503p f229p - 948 | 139.3 Worden | 519 f943 f203p - f631p f742p f103
+f635 f1102p f817p f508p f234p - f954 | 142.5 Hamel | f513 f938 f158p - f626p f737p f1256
+654 1114p 829p 522p 246p 1102 1007 | 151.5 Edwardsville | 456 926 146p 506p 613p 724p 1242
+718 1134p 848p 540p 305p 1121 1030 | 164.6 Granite City {⊡} | 430 908 128p 448p 553p 703p 1215
+745 1155p 910p 600p 325p 1140 1050 | 171.9 St. Louis {+} | *410 *850 *110p *430p *535p *645p *1155p
+AM PM PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM PM PM

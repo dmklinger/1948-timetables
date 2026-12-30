@@ -1,0 +1,162 @@
+format: 2
+page: rail_1205
+printed: 1195
+kind: timetable
+company: Illinois Terminal Railroad Company
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+f = stops only on signal or notice to agent to receive passengers or on notice to conductor to discharge passengers.
+● = Limited train.
+■ = Connects at North Junction, Decatur, with No. 40 for Clinton, Bloomington and Peoria.
++ = Coupon stations.
+★ = Regularly assigned cars are Air-conditioned.
+
+[note] Central Standard time.
+[note] Local trains will stop only on signal to receive passengers or notice to conductor to discharge passengers at non-agency stations, and other places designated by signs.
+[note] Through tickets to points on and via the Illinois Terminal Railroad Company may be sold by all inter-line ticket agents.
+[note] Baggage may be checked through from point of origin to points on and via the Illinois Terminal Railroad Company.
+[note] Fast freight to all points: Illinois Terminal Railroad Company is a trunk line carrier, serving shippers in the St. Louis and east side industrial zone with trans-river and terminal facilities, and affording through freight handling by direct line haul to Central, Northern and Eastern Illinois; and interchange rates and connections with all railroads to and from all points.
+[note] Industrial Department, Illinois Terminal Railroad Company, 710 North Twelfth Boulevard, St. Louis 1, Mo.
+
+[table 2] Springfield, Decatur, Champaign, Urbana and Danville
+at: 0.11 0.11 0.95 0.39
+date: 1945-04-20
+clock: Central
+cols: 78 76 74 72 70 68 66 | 69 71 73 75 77 79 81
+kind 78,76,74,72,70,68,66,69,71,73,75,77,79,81 = Local
+note 74,72,70,75,77,79 = ★
+PM PM PM AM AM . AM | ^ LEAVE] [ARRIVE | AM AM AM PM PM PM .
+*830p *405p *100p *1000 *730 . *130 | 0 Springfield {+} | 400 835 1050 255p 555p 900p .
+842p 417p 112p 1012 742 . f140 | 5.6 Riverton | f349 822 1037 242p 542p 847p .
+f850p f425p f119p f1019 f749 . f147 | 10.4 Dawson | f342 f814 f1030 f235p f533p f838p .
+854p 430p 124p 1024 754 . f150 | 13.0 Buffalo | f338 810 1026 230p 530p 835p .
+f858p f434p f129p f1029 f759 . f154 | 16.2 Lanesville | f334 f806 f1020 f226p f526p f831p .
+906p 443p 135p 1035 806 . f200 | 21.8 Illiopolis | f328 758 1013 218p 518p 823p .
+f910p f450p f140p f1040 f812 . f204 | 25.8 Niantic | f323 f753 f1008 f213p f514p f819p .
+f919p f458p f148p f1048 f819 . f209 | 30.3 Harristown | f318 f746 f1001 f206p f506p f811p .
+933p 513p 203p 1103 833 . 230 | 37.1 Decatur {+} | 307 ■735 950 152p 455p 800p .
+f952p f534p f222p f1121 f851 . f247 | 47.5 Oakley | f247 f709 f925 f127p f432p f739p .
+957p 540p 228p 1126 857 . f251 | 51.6 Cerro Gordo | f242 704 920 122p 427p 734p .
+f1004p f547p f235p f1132 f903 . f257 | 55.8 Milmine | f235 f657 f913 f115p f420p f727p .
+1011p 554p 242p 1139 910 . f304 | 60.2 Bement | f229 649 905 107p 412p 720p .
+1021p 604p 252p 1149 920 . 314 | 67.2 Monticello | 219 636 855 1257p 402p 709p .
+f1030p f615p f301p f1158 f930 . f323 | 73.0 White Heath | f212 f628 f847 f1248p f353p f700p .
+f1038p f623p f309p f1206p f938 . f330 | 78.1 Seymour | f206 f621 f840 f1241p f346p f653p .
+f1043p f628p f314p f1211p f942 . f334 | 80.6 Bondville | f202 f616 f835 f1236p f341p f648p .
+1055p 640p 328p 1223p 954 AM 345 | 88.0 arr Champaign {+} lve | *150 605 822 1223p 328p 636p PM
+1055p 640p 328p 1223p 954 *555 AM | 88.0 lve Champaign arr | AM 540 822 1223p 328p 636p 1005p
+1102p 647p 333p 1228p 959 600 . | 90.1 Urbana {+} | . 531 817 1217p 322p 630p 958p
+f1121p 706p 349p 1246p 1016 617 . | 98.9 St. Joseph | . f514 801 1201p 306p 613p 941p
+f1124p f709p f352p f1250p f1019 f620 . | 100.4 Glover | . f511 f758 f1158 f303p f610p f938p
+f1129p f714p f357p f1254p f1024 f625 . | 103.5 Ogden | . f506 f753 f1153 f258p f605p f933p
+f1136p f721p f404p f102p f1031 f632 . | 107.5 Fithian | . f457 f744 f1144 f249p f556p f924p
+f1138p f723p f406p f104p f1033 f634 . | 109.4 Muncie | . f455 f742 f1142 f246p f553p f921p
+f1142p f727p f410p f107p f1037 f637 . | 111.4 Bronson | . f451 f738 f1138 f243p f549p f918p
+f1145p f730p f413p f110p f1040 f640 . | 113.0 Oakwood | . f448 f736 f1136 f241p f547p f916p
+1205 750p 435p 130p 1100 700 . | 121.4 Danville {+} | . *430 *720 *1120 *225p *530p *900p
+AM PM PM PM AM AM . | ^ ARRIVE] [LEAVE | . AM AM AM PM PM PM
+
+[table 3] Peoria, Bloomington, Clinton, Decatur
+at: 0.11 0.39 0.74 0.61
+date: 1941-04-27
+clock: Central
+cols: 105 45 43 103 41 39 | 38 40 102 42 44 104
+kind 105,45,43,103,41,39,38,40,102,42,44,104 = Local
+PM PM PM AM AM AM | ^ LEAVE [ARRIVE | AM AM PM PM PM PM
+*915p *515p *150p *1015 *715 *1205 | 0 Peoria {+} | 655 955 105p 450p 755p 1125p
+935p 535p 209p 1035 735 1224 | 9.1 Morton | 630 934 1243p 422p 734p 1104p
+f942p f542p f216p f1043 f741 f1231 | 14.2 Allentown | f620 f926 f1235p f414p f725p f1056p
+946p 546p 220p 1048 745 1235 | 16.0 arr Mackinaw Jn. lve | 616 922 1230p 410p 721p 1052p
+---
+*707p *355p *1135 *730 *330 *940p | 0 lve Springfield {+} arr | 912 1242p 311p 613p 901p 130
+818p 509p 1246p 855 500 1105p | 55.7 arr Mackinaw Jn. lve | 806 1128 158p 458p 740p 1215
+---
+946p 546p 220p 1048 745 1235 | 16.0 lve Mackinaw Jn. arr | 616 922 1230p 410p 721p 1052p
+949p 548p 222p 1052 747 1237 | 16.7 Mackinaw | 612 920 1228p 407p 719p 1049p
+f954p f554p f227p f1058 f753 f1243 | 20.5 Lilly | f605 f914 f1223p f401p f713p f1043p
+1002p 602p 234p 1106 801 1250 | 26.4 Danvers | 556 906 1215p 351p 705p 1036p
+1030p 625p 300p 1130 825 107 | 37.0 arr Bloomington {+} lve | 535 845 1155 330p 645p 1013p
+1030p 625p 302p 1130 825 116 | 37.0 lve Bloomington arr | 526 842 1150 326p 642p 1004p
+f1045p f645p f320p f1149 f844 f128 | 44.9 Randolph | f515 f824 f1130 f310p f624p f948p
+f1050p 651p 326p 1155 850 f134 | 49.1 Heyworth | f510 819 1124 304p 618p f943p
+f1059p 702p 337p 1205p 900 f143 | 55.6 Wapella | f501 808 1114 254p 606p f933p
+1108p 713p 347p 1215p 910 152 | 60.4 Clinton | 452 758 1104 244p 555p 924p
+f1121p 726p 401p 1228p 923 f203 | 68.6 Maroa | f441 744 1051 230p 541p f912p
+f1127p f732p f407p f1235p f930 f208 | 72.6 Emery | f435 f737 f1045 f223p f533p f906p
+f1133p f738p f412p f1239p f934 f212 | 74.9 Forsyth | f431 f732 f1041 f218p f528p f901p
+1145p 750p 425p 1255p 948 225 | 82.3 Decatur {+} | *420 *720 *1030 *205p *515p *850p
+PM PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM PM
+
+[table 4 departures] St. Louis to Alton
+at: 0.74 0.39 0.93 0.61
+date: 1947-09-28
+clock: Central
+text: Limited and Local Trains between St. Louis, Mo., and Alton, Ill. (24 miles). No baggage service.
+cols: -
+*1245 | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*530 | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*650 | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+●*810 | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*910 | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+●*1015 | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*1110 | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*1215p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+●*115p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*210p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+●*315p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*415p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+●†510p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*515p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*615p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*715p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*815p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*930p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*1030p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+*1130p | lv St. Louis (710 North 12th Blvd) {via Granite City, for Alton}
+
+[table 4 departures] Alton to St. Louis
+at: 0.74 0.39 0.93 0.61
+date: 1947-09-28
+clock: Central
+text: Limited and Local Trains between St. Louis, Mo., and Alton, Ill. (24 miles). No baggage service.
+cols: -
+*1230 | lv Alton
+*550 | lv Alton
+●†635 | lv Alton
+●*700 | lv Alton
+●*800 | lv Alton
+●*910 | lv Alton
+*1010 | lv Alton
+*1110 | lv Alton
+●*1215p | lv Alton
+*110p | lv Alton
+●*215p | lv Alton
+*310p | lv Alton
+*410p | lv Alton
+*515p | lv Alton
+*615p | lv Alton
+*710p | lv Alton
+*810p | lv Alton
+*915p | lv Alton
+*1030p | lv Alton
+*1130p | lv Alton
+
+[note] Frequent connecting Motor Coach Service between Granite City and East St. Louis.
+
+[note] Table 5, Alton & Eastern Division: Trains (Rail Motor Bus) leave Grafton for Chautauqua, Elsah and Alton (14.9 miles) at 820, 1050 a.m. and 525 p.m. Leave Alton for Elsah, Chautauqua and Grafton at 715, 930 a.m. and 410 p.m. All trains daily. Baggage checked. September 28, 1947.
+
+[table said] Grafton-Alton
+from: note
+cols: - - -
+kind #1,#2,#3 = Rail Motor Bus
+*820 *1050 *525p | lv Grafton
+. . . | Alton
+
+[table said] Alton-Grafton
+from: note
+cols: - - -
+kind #1,#2,#3 = Rail Motor Bus
+*715 *930 *410p | lv Alton
+. . . | Grafton
