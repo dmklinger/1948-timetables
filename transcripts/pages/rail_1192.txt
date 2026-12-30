@@ -1,0 +1,303 @@
+format: 2
+page: rail_1192
+printed: 1182
+kind: timetable
+company: National Railways of Mexico
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+b = daily, except Thursday
+k = Saturday only
+♮ = Tuesday, Thursday and Saturday
+♯ = Mon., Wed., Fri., Sat.
+● = Mixed train
+Ψ (trident) = Wed., Fri., and Sun.
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+═ = double rule across a column: the figures of that train end or begin there
+» = ditto of the A M or P M above
+
+[note] STANDARD-Central time.
+
+[table 5] Irapuato, Leon and Lagos
+at: 0.11 0.11 0.54 0.19
+date: 1948-02
+clock: Central
+cols: 81 | 82
+AM | ^ LVE.] [ARR. | PM
+*750 | 75 + Irapuato {‖} {km 0} | 415p
+833 | 57 Silao {km 30} | 335p
+916 | 37 Leon {+} {km 63} | 245p
+1030 | 0 arr. Lagos lve. {km 123} | *130p
+
+[table 6] Silao and Guanajuato
+at: 0.11 0.19 0.54 0.25
+date: 1943-11
+clock: Central
+cols: 243 241 239 | 238 240 242
+●PM ●PM ●PM | ^ LVE.] [ARR. | ●AM ●PM ●PM
+*945p *555p *1210p | 17 Silao {km 0} | 1150 525p 925p
+1030p 640p 1255p | 0 Guanajuato {+} {km 24} | *1110 *445p *845p
+PM PM PM | ^ ARR.] [LVE. | AM PM PM
+
+[table 7] Irapuato, Salamanca and Empalme Escobedo
+at: 0.11 0.25 0.54 0.37
+date: 1937-07
+clock: Central
+cols: 12 | 11
+*620{AM} | 50 lve. Irapuato {+ ‖} arr. {km 0} | 320p{PM}
+633{»} | 44 Chico {km 10} | 304p{»}
+703{»} | 37 Salamanca {km 21} | 250p{PM}
+723{»} | 28 Molino Sarabia {km 35} | 1111{AM}
+745{»} | 21 Cortazar {km 47} | 1049{»}
+755{»} | 16 Crespo {km 54} | 1036{»}
+817{»} | 11 Celaya {km 62} | 1025{»}
+827{»} | 8 Santa Rita {km 67} | 1002{»}
+840{»} | 4 San Juan de la Vega {km 74} | 951{»}
+846{»} | 1 Soria {km 78} | 944{»}
+850{AM} | 0 ar. Empalme Escobedo {‖} lv. {km 80} | *940{AM}
+
+[table 8] Queretaro and Irapuato
+at: 0.11 0.37 0.54 0.43
+date: 1946-08
+clock: Central
+cols: 21 | 22
+*720{AM} | 66 arr. Queretaro {+} arr. {km 0} | 710p{PM}
+820{AM} | 38 Celaya {km 46} | 600p{»}
+1215p{PM} | 13 Salamanca {km 87} | 502p{»}
+1240p{PM} | 0 arr. Irapuato {+} lve. {km 108} | *435p{PM}
+
+[table 9] Jimenez and Rosario
+at: 0.11 0.43 0.54 0.53
+date: 1944-02
+clock: Central
+cols: 289 295 293 291 | 290 294 292 296
+PM . . AM | ^ LEAVE] [ARRIVE | AM . PM .
+*130p . . *520 | 97 Jimenez {‖ ♁} {km 0} | 1050 . 635p .
+420p . . 835 | 41 lve. Parral {+ ♁} lve. {km 90} | 850 . 407p .
+455p PM AM 915 | 30 arr. Adrian lve. {km 108} | 800 AM 305p PM
+---
+458p ♮205p ♮918 . | 5 lve. Adrian {♁} arr. {km 0} | 755 1012 . 300p
+515p 225p 938 . | 0 ar. Santa Barbara {♁} lv. {km 8} | *745 ♮948 . ♮245p
+---
+PM PM AM 1015 | 30 lve. Adrian {♁} arr. {km 108} | AM AM 200p PM
+. . . 1145 | 0 arr. Rosario {‖} lve. {km 155} | . . *1225p .
+
+[table 10] Acambaro and Empalme Escobedo
+at: 0.11 0.53 0.54 0.61
+date: 1947-09
+clock: Central
+cols: 36 38 | 35 37
+*750p{PM} *1015{AM} | 53 lve. Acambaro arr. {km 0} | 615{AM} 605p{PM}
+829p{»} 1122{AM} | 36 arr. Salvatierra lve. {km 29} | 534{»} 519p{»}
+940p{»} 1227p{PM} | 12 arr. Celaya (Nac.) lve. {km 71} | 429{»} 355p{»}
+1020p{»} 127p{»} | 4 arr. San Juan de la Vega {km 80} | 339{»} 255p{»}
+1030p{PM} 140p{PM} | 0 ar. Emp. Escobedo lv. {km 86} | *330{AM} *240p{PM}
+
+[table 11] Mexico City, San Luis Potosi and Tampico
+at: 0.11 0.61 0.54 0.735
+date: 1948-02
+clock: Central
+cols: 3-405 1-403 | 404-4 406-2
+*745{AM} *400p{PM} | lv. Mexico (Buenavista) {+} ar. | *840p{PM} 850{AM}
+855p{PM} 400{AM} | arr. San Luis Potosi {+} lve. | 725{AM} 820p{PM}
+930p{PM} 735{AM} | 276 lve. San Luis Potosi arr. {km 0} | 705{AM} 740p{PM}
+*103{AM} *1035{AM} | 196 arr. San Bartolo lve. {km 131} | *343{AM} *340p{PM}
+---
+. †1215p{PM} | arr. Rio Verde {♁} lve. {km 173} | . †130p{PM}
+. †900{AM} | 221 lve. Rio Verde arr. | . †505p{PM}
+---
+*103{AM} *1035{AM} | 195 lve. San Bartolo arr. {km 131} | *343{AM} *340p{PM}
+225{AM} 1150{AM} | 159 arr. Cardenas lve. {km 189} | 225{AM} 215p{PM}
+255{AM} 1215p{PM} | 159 lve. Cardenas arr. {km 189} | 200{AM} 150p{PM}
+456{AM} 155p{PM} | 128 arr. Tamasopo lve. {km 239} | 1210{AM} 1140{AM}
+506{AM} 200p{PM} | 128 lve. Tamasopo arr. {km 239} | 1200p{Night} 1130{AM}
+712{AM} 343p{PM} | 87 arr. Valles lve. {km 304} | 1000p{PM} 918{AM}
+815{AM} 435p{PM} | 71 Las Palmas lve. {km 331} | 906p{PM} 815{AM}
+845{AM} 458p{PM} | 66 Tamuin {km 339} | 844p{PM} 750{AM}
+1015{AM} 625p{PM} | 21 Ebano {km 389} | 726p{PM} 628{AM}
+*1200{Noon} *750p{PM} | 0 arr. Tampico {+} lve. {km 444} | *600p{PM} *445{AM}
+
+[table 12] Tehuantepec National Railway
+at: 0.11 0.735 0.54 0.84
+date: 1937-01
+clock: Central
+cols: 202 252 | 251 201
+. *600{AM} | 188 lve. Coatzacoalcos {♁} arr. {km 0} | 545p{PM} .
+. 708{»} | 169 Hibueras {km 30.0} | 431p{»} .
+. 912{»} | 134 Juile {♁} {km 86.4} | 222p{»} .
+PM 1020{»} | 109 arr. Jesus Carranza {♁} lve. {km 125.9} | 110p{»} AM
+*800p 1050{AM} | 109 lve. Jesus Carranza arr. {km 125.9} | 1242p{PM} 435
+1030p 130p{PM} | 62 arr. Matias Romero {♁} lve. {km 203.1} | 1000{AM} 155
+1050p 200p{»} | 62 lve. Matias Romero arr. {km 203.1} | 930{»} 135
+1235 350p{»} | 30 arr. Ixtepec {♁} lve. {km 255.4} | 745{»} *1150p
+AM 420p{»} | 30 lve. Ixtepec arr. {km 255.4} | 715{»} PM
+. 550p{PM} | 0 arr. Salina Cruz {♁} lve. {km 303.2} | *600{AM} .
+
+[table 16] Penjamo and Ajuno
+at: 0.11 0.85 0.43 0.90
+date: 1938-09
+clock: Central
+cols: 311 | 312
+*640{AM} | 85 lve. Penjamo arr. {km 0} | 515p{PM}
+739{»} | 76 Villachuato {km 30} | 424p{»}
+837{»} | 49 Panindicuaro {km 57} | 315p{»}
+941{»} | 36 Zacapu {km 78} | 221p{»}
+1145{AM} | 0 arr. Ajuno lve. {km 136} | *1230p{PM}
+
+[table 17] Yurecuaro and Los Reyes
+at: 0.11 0.90 0.43 0.955
+date: 1936-03
+clock: Central
+cols: 314 | 313
+*100p{PM} | 86 lve. Yurecuaro {♁} arr. {km 0} | 945{AM}
+239p{»} | 60 Zamora {♁} {km 42} | 826{»}
+530p{»} | 13 Tinguindin {♁} {km 119} | 515{»}
+615p{PM} | 0 arr. Los Reyes lve. {km 138} | *415{AM}
+
+[table 13] Mexico, El Oro, Acambaro and Uruapan
+at: 0.54 0.11 0.975 0.39
+date: 1947-09
+clock: Central
+text: Narrow Gauge between Mexico City and Acambaro
+cols: 42 33-3 31 29 | 32 30 4-34 41
+. PM AM AM | ^ LEAVE] ARRIVE | PM PM AM .
+. *445p *1020 *715 | 178 Mexico (Buenavista) {+ ♁} {km 0} | 610p 755p 1125 .
+. 632p 1206p 846 | 152 Salazar {♁} {km 42} | 437p 635p 954 .
+. 725p 100p 930 | 133 arr. Toluca {♁} lve. {km 73} | 330p 540p 845 .
+. 735p 120p 940 | 133 lve. Toluca arr. {km 73} | 315p 530p 835 .
+. 900p 247p 1054 | 94 arr. Flor de Maria {♁} lve. {km 134} | 143p 410p 708 .
+. 945p 331p 1131 | 76 arr. Tultenango {‖ ♁} lve. {km 164} | 1258p 331p 625 .
+---
+. 950p . . | 7 lve. Tultenango arr. {km 0} | . . 610 .
+. 1015p . . | 0 arr. El Oro lve. {km 10} | . . *555 .
+---
+. PM 345p 1136 | 76 lve. Tultenango arr. {km 164} | 1248p 325p AM .
+. ═ 434p . | 57 arr. Agua Buena lve. {km 194} | 1155 . ═ .
+---
+= Traffic suspended. (printed across columns 33-3, 31, 29 and 32, 30, 4-34, with braces)
+. . . . | 9 lve. Agua Buena arr. {km 0} | . . . .
+. . . . | 0 arr. Tepuxtepec lve. {km 14} | . . . .
+---
+PM . 520p 1257p | 39 arr. Maravatio {‖} lve. {km 224} | 1058 156p . AM
+---
+*200p . . . | 56 lve. Maravatio {♁} arr. {km 0} | . . . 1025
+334p . . . | 27 arr La Junta lve. {km 47} | . . . 852
+---
+348p . . . | 30 Angangueo {km 51} | . . . 842
+---
+358p . . . | 27 lve. La Junta arr. {km 47} | . . . 828
+510p . . . | 0 arr. Zitacuaro {♁} lve. {km 90} | . . . *705
+---
+PM [35] 530p 117p | 39 lve. Maravatio {♁} arr. {km 224} | 1038 150p [36] AM
+. AM 700p 240p | 0 arr. Acambaro lve. {km 286} | *855 1223p PM .
+---
+. *725 PM 300p | 139 lve. Acambaro {♁} arr. {km 0} | AM 1158 720p .
+. 925 . 445p | 85 arr. Morelia {+ ♁} lve. {km 87} | . 1010 510p .
+. 1105 . 616p | 47 arr. Patzcuaro {‖} lve. {km 148} | . 840 330p .
+. 1206p . 654p | 36 lve. Ajuno arr. {km 166} | . 752 240p .
+. 141p . 821p | 4 lve. Caltzontzin arr. {km 218} | . 614 1252p .
+. 150p . 830p | 0 arr. Uruapan {♁} lve. {km 224} | . *605 *1240p .
+
+[table 13a] Uruapan-Caltzontzin-Apatzingan
+at: 0.54 0.39 0.975 0.46
+date: 1947-09
+clock: Central
+cols: 201 | 202
+b330p{PM} | 82 lve. Uruapan arr. {km 0} | 1124{AM}
+342p{»} | 79 Caltzontzin {km 5} | 1115{»}
+420p{»} | 67 Ziracuaretiro {km 23} | 1030{»}
+554p{»} | 39 Nuevo Urecho {km 68} | 826{»}
+715p{»} | 18 Cussi {km 103} | 700{»}
+810p{PM} | 0 arr. Apatzingan lve. {km 131} | b600{AM}
+
+[note] Table 14-Veracruz to Alvarado Railway. Veracruz to Alvarado (44 miles). Trains and Motor Cars leave Veracruz *6 55, *9 20 a.m, *1 00, *7 00 p.m., arrive Alvarado 8 45 a.m., 12 00 noon, 2 45, 8 45 p.m. Returning, leave Alvarado *6 00, *11 00 a.m., *2 05, *4 00 p.m., arrive Veracruz 7 45, a.m., 12 45, 4 40, 5 45 p.m.
+
+[table said] Veracruz-Alvarado (Table 14)
+from: note
+cols: - - - -
+*655 *920 *100p *700p | lv Veracruz
+845 1200 245p 845p | ar Alvarado
+
+[table said] Alvarado-Veracruz (Table 14)
+from: note
+cols: - - - -
+*600 *1100 *205p *400p | lv Alvarado
+745 1245p 440p 545p | ar Veracruz
+
+[table 15] Mexico City, Irapuato, Guadalajara, Colima and Manzanillo
+at: 0.54 0.54 0.975 0.77
+date: 1948-03
+clock: Central
+text: Through Pullman Sleepers and Dining Cars daily between Mexico City and Guadalajara.
+cols: 11 313-334 9-94 5-302 | 301-6 93-10 312 12
+PM . AM PM | ^ LEAVE] [ARRIVE | AM PM . AM
+*750p . *705 *700p | 381 Mexico (Buenavista) {+} {km 0} | 825 *1105p . 930
+943p . 911 853p | 332 Tula {‖} {km 80} | - 906p . -
+1229 . 1155 1134p | 263 arr. San Juan del Rio {‖} lve. {km 191} | - 609p . -
+1234 . 1205p 1139p | 263 lve. San Juan del Rio arr. {km 191} | - 559p . -
+143 . 113p 1245 | 228 arr. Queretaro {+} lve. {km 246} | 223 439p . 325
+153 . 138p 1255 | 228 lve. Queretaro arr. {km 246} | 215 429p . 315
+211 . 202p 113 | 217 Mariscala {km 264} | 153 408p . 256
+302 . 252p 154 | 200 Celaya {km 292} | 117 325p . 222
+351 . 351p 246 | 175 Salamanca {km 333} | 1223 213p . 123
+415 . 415p 310 | 162 arr. Irapuato {+ ‖} lve. {km 353} | 1155p 140p PM 1255
+445 . 445p 340 | 162 lve. Irapuato arr. {km 353} | 1125p 105p 700p 1225
+537 . 549p 434 | 131 Penjamo {km 403} | 1029p 1206p *545p 1129p
+618 . 642p 515 | 105 La Piedad {km 445} | 944p 1113 PM 1044p
+653 AM 723p 550 | 83 arr. Yurecuaro {‖} lve. {km 479} | 857p 1012 ═ 952p
+659 *1105 743p 555 | 83 lve. Yurecuaro arr. {km 479} | 851p 948 . 946p
+728 1154 822p 622 | 66 La Barca {km 506} | 824p 917 . 919p
+800 1250p 905p 653 | 50 Ocotlan {km 533} | 758p 839 . 850p
+851 204p 1005p 741 | 21 La Capilla {km 580} | 704p 719 [333] 754p
+940 255p *1055p 830 | 0 arr. Guadalajara {+} lve. {km 613} | 625p *630 AM *715p
+AM 435p ♮1130p 920 | 222 lve. Guadalajara arr. {km 0} | 505p Ψ500 1150 PM
+. 700p - 1117 | 166 Zacoalco {km 91} | 256p - 904 .
+. 824p - 1227p | 137 Sayula {km 136} | 155p - 743 .
+. 920p 337 135p | 120 Ciudad Guzman {‖} {km 164} | 110p 103 *650 .
+. PM - 214p | 103 Tuxpan {km 192} | 1201p - AM .
+. . 602 400p | 60 arr. Colima {‖} lve. {km 261} | 1005 942p . .
+. . - 555p | 20 Cuyutlan {km 325} | 750 - . .
+. . ♮840 635p | 0 arr. Manzanillo lve. {km 356} | *715 Ψ715p . .
+[note] Table 15: Additional Trains-Leaves Irapuato for Penjamo *5 00 a.m Leaves Guadalajara for Yurecuaro *9 00 a.m.
+
+[table said] Irapuato-Penjamo (Table 15 additional train)
+from: note
+cols: -
+*500 | lv Irapuato
+. | Penjamo
+
+[table said] Guadalajara-Yurecuaro (Table 15 additional train)
+from: note
+cols: -
+*900 | lv Guadalajara
+. | Yurecuaro
+
+[table 18] Ocotlan and Atotonilco
+at: 0.54 0.81 0.975 0.855
+date: 1946-08
+clock: Central
+cols: 317 315 | 316 318
+*915p{PM} *1110{AM} | 22 lve. Ocotlan arr. {km 0} | 640{AM} 820p{PM}
+1020p{PM} 1220p{PM} | 0 arr. Atotonilco lve. {km 35} | *535{AM} *710p{PM}
+
+[table 19] Guadalajara and Ameca
+at: 0.54 0.855 0.975 0.915
+date: 1946-08
+clock: Central
+cols: 305 307 | 306 308
+*320p{PM} *910{AM} | 56 lve. Guadalajara {+} arr. {km 0} | 1035{AM} 440p{PM}
+426p{»} 1029{»} | 31 Orendain {km 41} | 923{»} 300p{»}
+510p{PM} 1136{AM} | 13 La Vega {♁} {km 70} | *835{AM} 150p{»}
+. 1220p{PM} | 0 arr. Ameca lve. {km 90} | . *100p{PM}
+
+[table 20] La Vega and San Marcos
+at: 0.54 0.915 0.975 0.95
+date: 1946-08
+clock: Central
+cols: 319 | 320
+*530p{PM} | 13 lve. La Vega arr. {km 0} | 825{AM}
+730p{PM} | 0 ar. San Marcos lv. {km 21} | *645{AM}

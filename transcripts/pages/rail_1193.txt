@@ -1,0 +1,282 @@
+format: 2
+page: rail_1193
+printed: 1183
+kind: timetable
+company: National Railways of Mexico
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+b = Monday, Wednesday and Friday
+k = Saturday only
+z = Friday only
+■ = Tuesday, Thursday and Saturday
+● = Mixed
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+═ = double rule across a column: the figures of that train end or begin there
+» = ditto of the A M or P M above
+
+[note] STANDARD-Central time.
+
+[table 21] Mexico City, Iguala and Balsas
+at: 0.09 0.11 0.51 0.195
+date: 1947-04
+clock: Central
+cols: 45 | 46 46-48
+*742{AM} | 182 lv. Mexico (Buenavista) {+} ar. {km 0} | 545p{PM} 835p{PM}
+1030{AM} | 135 Tres Cumbres {km 75} | 321p{PM} 621p{PM}
+1140{AM} | 108 arr. Cuernavaca lve. {km 120} | 130p{PM} 430p{PM}
+1205p{PM} | 108 lve. Cuernavaca arr. {km 120} | 110p{PM} 110p{PM}
+202p{PM} | 70 Puente de Ixtla {km 181} | 1110{AM} 1110{AM}
+340p{PM} | 35 arr. Iguala lve. {km 238} | 915{AM} 915{AM}
+400p{PM} | 35 lve. Iguala arr. {km 238} | 850{AM} 850{AM}
+540p{PM} | 0 arr. Balsas lve. {km 293} | †715{AM} §715{AM}
+
+[table 22] Torreon and Monterrey
+at: 0.09 0.20 0.51 0.355
+date: 1946-09
+clock: Central
+cols: 506 273-504 263 | 503-274 264 505
+kind 273-504,503-274 = Mixed
+. . ●AM | ^ LEAVE] [ARRIVE | . ●PM .
+. *540p *815 | 231 Torreon {+ ‖} {km 0} | 855 340p .
+. 600p 830 | 228 Gomez Palacio {km 6} | 840 325p .
+. 651p 925 | 213 Gregorio Garcia {km 31} | 741 220p .
+. 805p 1045 | 190 arr. San Pedro {‖ ♁} lve. {km 69} | 628 *1255p .
+---
+. . AM | 9 lve. San Pedro arr. {km 0} | . PM .
+. . . | 0 arr. Algodonales lve. {km 13} | . . .
+---
+. 825p . | 190 lve. San Pedro arr. {km 69} | 618 . .
+[Mix.] 1030p . | 142 Madero {km 140} | 424 . [Mix]
+PM 1235 . | 93 arr. Hipolito {‖} lve. {km 229} | 215 . PM
+*250p 105 . | 93 lve. Hipolito arr. {km 229} | 145 . 1240p
+445p 300 . | 54 arr. Paredon {‖} lve. {km 294} | 1137p . 1023
+520p 335 . | 54 lve. Paredon arr. {km 294} | 1112p . 946
+815p 630 . | 0 Monterrey {+} {km 384} | *830p . *645
+PM AM . | ^ ARRIVE] [LEAVE | ●AM . AM
+kind 506,505 rows Madero to Monterrey = Mixed
+
+[table 23] Saltillo and Torreon
+at: 0.09 0.36 0.51 0.43
+date: 1947-09
+clock: Central
+cols: 278 | 277
+*735{AM} | 187 lve. Saltillo {+ ♁} arr. {km 0} | 235p{PM}
+925{»} | 149 General Cepeda {♁} {km 60} | 1259p{PM}
+1126{»} | 92 arr. Parras {♁} lve. {km 152} | 1055{AM}
+1146{AM} | 92 lve. Parras arr. {km 152} | 1035{»}
+143p{PM} | 36 Hornos {♁} {km 243} | 834{»}
+255p{PM} | 0 arr. Torreon {+ ♁} lve. {km 300} | *720{AM}
+
+[table 24] Torreon, San Pedro and Tlahualilo
+at: 0.09 0.43 0.51 0.55
+date: 1943-09
+clock: Central
+cols: 267 | 268
+●AM | ^ LEAVE] [ARRIVE | ●PM
+*650 | 0 Torreon {+} {km 0} | 235p
+740 | 16 Matamoros {km 25} | 155p
+825 | 25 Coyote {km 41} | 105p
+- | 32 arr. Emp. Dto. San Pedro lve. {km 51} | -
+---
+852 | 33 arr. Gregorio Garcia lve. {km 52} | 1230p
+---
+- | 32 lve. Emp. Dto. San Pedro arr. {km 51} | -
+926 | 41 Arcinas {km 66} | 1154
+943 | 46 Horizonte {km 73} | 1140
+1015 | 58 arr. Tlahualilo lve. {km 93} | *1105
+
+[table 25] Mexico City, Tulancingo, Honey and Beristain
+at: 0.09 0.55 0.51 0.70
+date: 1947-09
+clock: Central
+cols: 63 79 61 | 64 62 80 82
+PM . AM | ^ LEAVE] [ARRIVE | AM PM . .
+*505p . *725 | 0 Mexico (Buenavista) {+} {km 0} | 1145 640p . .
+538p . 800 | 13 Lecheria {km 21} | 1111 606p . .
+638p . 854 | 39 arr. El Rey lve. {km 62} | 1015 510p . .
+640p . 856 | 39 lve. El Rey arr. {km 62} | 1014 509p . .
+720p . 934 | 55 arr. Tepa lve. {km 88} | 940 435p . .
+735p . 949 | 55 lve. Tepa arr. {km 88} | 925 410p . .
+847p AM 1102 | 84 arr. Ventoquipa lve. {km 135} | *810 *255p AM PM
+---
+855p *1115 . | 0 lve. Ventoquipa arr. {km 0} | 803 . 1100 231p
+908p 1140 . | 5 Tulancingo {km 9} | 749 . 1045 216p
+. . . | 22 Apulco {km 35} | . . *640 .
+---
+1000p 1232p . | 14 Honey {km 22} | *650 . AM *105p
+---
+PM PM 1213p | 105 Beristain {km 169} | AM *135p . PM
+. . PM | ^ ARRIVE] [LEAVE | . PM . .
+[note] Table 25: Additional Train-Lvs. Ventoquipa *2 55 p.m., arr. Apulco 3 55 p.m.
+
+[table said] Ventoquipa-Apulco (Table 25 additional train)
+from: note
+cols: -
+*255p | lv Ventoquipa
+355p | ar Apulco
+
+[table 26] San Lorenzo, San Agustin and Pachuca
+at: 0.09 0.73 0.51 0.81
+date: 1948-02
+clock: Central
+cols: 275 73 | 74 276
+. . | ^ LEAVE] [ARRIVE | . .
+*245p{PM} . | 43 San Lorenzo {km 0} | . 215p{PM}
+444p{»} AM | 19 San Agustin {km 38} | AM 1240p{»}
+515p{»} *950 | 16 Tepa {km 44} | 920 1215p{PM}
+605p{PM} 1035 | 0 Pachuca {+} {km 70} | *835 *1055{AM}
+. AM | ^ ARRIVE] [LEAVE | AM .
+
+[table 33] Mexico City and Veracruz (Short Line)
+at: 0.09 0.82 0.51 0.945
+date: 1948-02-01
+clock: Central
+cols: 102 104 | 103 101
+text: Sleeping Cars on trains Nos. 101 and 102 between Mexico City and Veracruz.
+*740p{PM} *800{AM} | 0 lve. Mexico arr. {km 0} | 800p{PM} 730{AM}
+811p{»} 831{»} | 13 Lecheria {km 21} | 731p{»} 701{»}
+1003p{PM} 1023{AM} | 75 San Lorenzo {‖} {km 120} | 545p{»} 515{»}
+1225{AM} 1245p{PM} | 147 arr. Oriental {‖} lve. {km 236} | 320p{»} 255{»}
+1235{»} 105p{»} | 147 lve. Oriental arr. {km 236} | 300p{»} 245{»}
+142{»} 208p{»} | 177 Perote {km 284} | 206p{PM} 149{AM}
+350{»} 415p{»} | 224 arr. Jalapa {+ ‖} lve. {km 360} | 1130{AM} 1120p{PM}
+410{»} 435p{»} | 224 lve. Jalapa arr. {km 360} | 1110{»} 1111p{»}
+552{»} 626p{»} | 258 El Carrizal {km 415} | 908{»} 912p{»}
+639{»} 726p{»} | 278 Cardel {km 447} | 805{»} 816p{»}
+740{AM} 830p{PM} | 306 arr. Veracruz lve. {km 492} | *700{AM} *710p{PM}
+
+[table 27] Veracruz, Cordoba, Tierra Blanca, Jesus Carranza, Ixtepec and Suchiate
+at: 0.50 0.125 0.94 0.405
+date: 1948-02
+clock: Central; Suchiate printed (M.T.)
+cols: 216 220 202-204 | 203-201 215 221
+*630p{PM} . *945{AM} | 287 lve. Veracruz arr. {km 0} | 425p{PM} 920{AM} .
+823p{»} . 1119{AM} | 254 Piedras Negras {km 53} | 239p{»} 732{»} .
+955p{PM} . 1235p{PM} | 226 arr. Tierra Blanca lve. {km 98} | 100p{PM} *600{AM} .
+---
+═ . *900{AM} | 58 lve. Cordoba arr. {km 0} | 605p{PM} ═ .
+. . 1007{»} | 41 Omealca {km 28} | 451p{»} . .
+. . 1129{AM} | 20 Acatlan {km 61} | 325p{»} . .
+. . 1225p{PM} | 0 arr. Tierra Blanca lve. {km 93} | 225p{PM} . .
+---
+. . 105p{PM} | 226 lve. Tierra Blanca arr. {km 98} | 1230p{PM} . .
+. . 210p{»} | 200 arr. Tres Valles lve. {km 139} | 1130{AM} . .
+. . - | 192 Emp. Dist. Sebastopol {km 152} | - . .
+. . 448p{»} | 136 arr. Rodriguez Clara lve. {km 242} | 815{»} . .
+. . 503p{»} | 136 lve. Rodriguez Clara arr. {km 242} | 755{»} . .
+[252] . 730p{PM} | 81 arr. Jesus Carranza lve. {km 331} | *515{AM} [251] .
+---
+*1050{AM} . *800p{PM} | 81 lve. Jesus Carranza arr. {km 331} | 435{AM} 1242p{PM} .
+130p{PM} . 1030p{»} | 33 arr. Matias Romero {♁} lve. {km 408} | 155{»} 1000{AM} .
+200p{PM} . 1050p{PM} | 33 lve. Matias Romero arr. {km 408} | 135{AM} 930{»} .
+350p{PM} . 1235{AM} | 0 arr. Ixtepec {♁} lve. {km 461} | *1150p{PM} *745{AM} .
+---
+[262] . . | ^ LEAVE] [ARRIVE | . [261] .
+*735 . *110{AM} | 286 Ixtepec {km 0} | 1120p{PM} 245p .
+826 . 150{»} | 274 Juchitan {km 19} | 1043p{»} 155p .
+912 . 226{»} | 262 Union Hidalgo {km 39} | 1006p{»} 1246p .
+215p . 550{»} | 190 Arriaga {km 154} | 652p{»} 842 .
+300p . 630{»} | 176 arr. Tonala lve. {km 177} | 610p{»} *735 .
+PM [220] 710{»} | 176 lve. Tonala arr. {km 177} | 530p{»} AM [221]
+. AM 1115{»} | 92 arr. Mapastepec lve. {km 313} | 100p{»} . PM
+. *750 1140{AM} | 92 lve. Mapastepec arr. {km 313} | 1240p{PM} . 555p
+. 852 110p{PM} | 73 Acapetahua {km 343} | 1121{AM} . 457p
+. 1110 430p{»} | 26 arr. Tapachula lve. {km 419} | 810{AM} . *245p
+. AM 505p{»} | 26 lve. Tapachula arr. {km 419} | 745{AM} . PM
+. . 630p{PM} | 0 arr. Suchiate (M.T.) lve. {km 460} | *630{AM} . .
+
+[table 28] Piedras Negras, Monclova and Mexico City
+at: 0.50 0.405 0.94 0.56
+date: 1946-04-01
+clock: Central
+cols: 702-4 | 3-701
+. | ^ LEAVE] [ARRIVE | .
+*830{AM} | 283 Piedras Negras {‖} {km 0} | 620p{PM}
+945{AM} | 250 Allende {km 52} | 515p{PM}
+1105{AM} | 210 arr. Sabinas {‖} lve. {km 117} | 350p{PM}
+1115{AM} | 210 lve. Sabinas arr. {km 117} | 340p{PM}
+1143{AM} | 194 arr. Barroteran lve. {km 144} | 314p{PM}
+1153{AM} | 194 lve. Barroteran arr. {km 144} | 307p{PM}
+146p{PM} | 135 arr. Monclova {‖} lve. {km 238} | 123p{PM}
+206p{PM} | 135 lve. Monclova arr. {km 238} | 103p{PM}
+429p{PM} | 72 lve. Reata lve. {km 341} | 1050{AM}
+501p{PM} | 45 arr. Paredon {‖} lve. {km 369} | 1010{AM}
+515p{PM} | 45 lve. Paredon arr. {km 369} | 957{AM}
+705p{PM} | 36 Ramos Arizpe {km 427} | 842{AM}
+730p{PM} | 0 arr. Saltillo {+} lve. {km 441} | 820{AM}
+1015p{PM} | lve. Saltillo arr. {km 441} | 610{AM}
+840p{PM} | arr. Mexico City {+} lve. {km 1356} | *745{AM}
+
+[table 29] Allende and San Carlos
+at: 0.50 0.56 0.94 0.60
+date: 1940-07
+clock: Central
+cols: 713 | 714
+kind 713,714 = Mixed
+†525p{PM} | 50 lve. Allende arr. {km 0} | 915{AM}
+750p{PM} | 0 arr. San Carlos lve. {km 79} | †650{AM}
+
+[table 30] Monclova, Cuatro Cienegas and El Oro
+at: 0.50 0.605 0.94 0.695
+date: 1938-09
+clock: Central
+cols: 733 731 | 732 734
+z655{AM} *225p{PM} | 144 lve. Monclova {‖} arr. {km 0} | 1220p{PM} 1250p{PM}
+733{»} 303p{»} | 133 Nadadores {♁} {km 19} | 1135{AM} 1205p{PM}
+857{»} 427p{»} | 112 Boquillas {♁} {km 52} | 1002{»} 1032{AM}
+930{»} 500p{PM} | 101 arr. Cuatro Cienegas {♁} lve. {km 69} | *930{AM} 1000{»}
+955{AM} . | 101 lve. Cuatro Cienegas arr. {km 69} | . 935{»}
+1241p{PM} . | 57 Zacatosa {km 140} | . 716{»}
+315p{PM} . | 0 arr. El Oro lve. {km 228} | . k425{AM}
+
+[table 31] Barroteran and Muzquiz
+at: 0.50 0.70 0.94 0.755
+date: 1941-11
+clock: Central
+cols: 710 708 | 707 709
+kind 710,708,707,709 = Mixed
+*330p{PM} *1155{AM} | 25 lve. Barroteran {♁} arr. {km 0} | 1115{AM} 300p{PM}
+353p{»} 1215p{PM} | 20 Las Esperanzas {♁} {km 11} | 1058{»} 243p{»}
+449p{»} 1258p{»} | 5 Palau {km 32} | 1003{»} 200p{»}
+515p{PM} 120p{PM} | 0 arr. Muzquiz lve. {km 41} | *930{AM} *140p{PM}
+
+[note] Table 32-Sabinas to Rosita. (10 miles.) (Traffic suspended.)
+
+[table 34] Torreon, Durango and Tepehuanes
+at: 0.50 0.775 0.94 0.875
+date: 1946-08
+clock: Central
+cols: 621 608 | 607 622
+kind 621,622 = Mixed
+. *315p{PM} | 158 lve. Torreon {+} arr. {km 0} | 1200{Noon} .
+. 457p{PM} | 105 arr. Pedricena lve. {km 80} | 1018{AM} .
+---
+. . | 0 arr. Velardena lve. {km 90} | . .
+---
+. 505p{PM} | 105 lve. Pedricena arr. {km 80} | 1010{AM} .
+. 709p{»} | 54 Ignacio Allende {km 164} | 827{»} .
+[Mixed.] 900p{PM} | 0 arr. Durango {+ ♁} lve. {km 253} | *630{AM} [Mixed.]
+---
+b730{AM} . | 136 lve. Durango arr. {km 0} | . 145p{PM}
+1035{AM} . | 77 Guatimape {‖} {km 96} | . 1045{AM}
+104p{PM} . | 32 Santiago Papasquiaro {km 167} | . 816{AM}
+235p{PM} . | 0 arr. Tepehuanes lve. {km 218} | . ■640{AM}
+
+[table 35] Mexico City and Pachuca
+at: 0.50 0.875 0.94 0.955
+date: 1948-02
+clock: Central
+cols: 271 | 272
+AM | ^ LEAVE] [ARRIVE | PM
+*1025 | 61 Mexico (Buenavista) {+} {km 0} | 550p
+1118 | 48 Lecheria {km 21} | 513p
+1255p | 22 El Rey {km 62} | 357p
+135p | 7 La Soledad {km 87} | 320p
+155p | 0 Pachuca {+} {km 98} | *300p
+PM | ^ ARRIVE] [LEAVE | PM
