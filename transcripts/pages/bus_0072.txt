@@ -1,0 +1,124 @@
+format: 2
+page: bus_0072
+printed: 68
+kind: timetable
+company: New England Greyhound Lines, Inc.
+text: Boston - Providence - Worcester - Springfield - Hartford - Middletown - New Haven - New York
+text: ALL TIMES SHOWN ARE STANDARD TIME-ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+f = ? not explained
+# = Rest stop. (explained on page 71)
+‖ = Meal stop. (explained on page 71)
+▲ = ? not explained
+♦(25) = ♦ Interstate, positively no intrastate passengers carried; (25) = Boston and Maine Transportation Co. (explained on page 71)
+♦(26) = ♦ Interstate, positively no intrastate passengers carried; (26) = New England Greyhound Liines, Inc. (explained on page 71)
+
+[table 65] Boston - New York
+at: 0.13 0.10 0.89 0.95
+date: 1948-06-15
+clock: Eastern standard
+reads: down
+cols: | 3609 5229 5333 4025 3453 3331 4133 4237 3637 3741 4037 4143 3345 4045 4149 5529 3653 4157 3457 4265 3669 4173 3377 3685 4285 5561 3789 4081 4189 4001 3393 4095
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 4133 rows Derry to Stoneham = Via Vermont Transit
+note 4285 rows Derry to Stoneham = Via Vermont Transit
+note 4095 rows Derry to Stoneham = Via Vermont Transit
+note 3637 rows Dedham to Pawtucket, R.I. = Via Quincy
+note 3685 rows Dedham to Pawtucket, R.I. = Via Quincy
+note 3453 rows Wollaston to Rehoboth = From Providence, R.I.
+note 3741 rows Wollaston to Rehoboth = From Providence, R.I.
+note 3789 rows Wollaston to Rehoboth = From Providence, R.I.
+note 3609 rows Watertown, Mass. to Framington Center = Via Middletown
+note 3637 rows Watertown, Mass. to Framington Center = Via Middletown
+note 3741 rows Watertown, Mass. to Framington Center = Via Middletown
+note 3653 rows Watertown, Mass. to Framington Center = Via Middletown
+note 3669 rows Watertown, Mass. to Framington Center = Via Middletown
+note 3685 rows Watertown, Mass. to Framington Center = Via Middletown
+note 3789 rows Watertown, Mass. to Framington Center = Via Middletown
+note 5529 rows South Easton to Framington Center = Thru Coach from Burlington, Vt.
+note 5561 rows South Easton to Framington Center = Thru Coach from Burlington, Vt.
+note 4001 rows Swampscott to Chelsea = Thru Coach
+name 4001 = Paul Revere Express
+name 4095 = Express
+| ^ Run Numbers | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| Lv Manchester, N.H. {▲ ♦(25)} | . . . . . . 454 . . . 700 . . . . . . . . . . . . . 504p . . . . 900p . 924p
+| Lv Derry | . - - . . . - . . . 723 . . . . . . . . . . . . . - . . . . 923p . -
+| Lv Salem, N.H. | . - - . . . - . . . 737 . . . . . . . . . . . . . - . . . . 937p . -
+| Lv Lawrence, Mass. | . - - . . . - . . . 750 . . . . . . . . . . . . . - . . . . 950p . -
+| Lv Andover | . - - . . . - . . . 800 . . . . . . . . . . . . . - . . . . 1000p . -
+| Lv Reading | . - - . . . - . . . 815 . . . . . . . . . . . . . - . . . . 1015p . -
+| Lv Stoneham | . - - . . . - . . . 825 . . . . . . . . . . . . . - . . . . 1025p . -
+| Ar Boston, Mass. {▲ ♦(25)} | . - - . . . 655 . . . 850 . . . . . . . . . . . . . 710p . . . . - . 1105p
+---
+| Lv Salem {▲ ♦(26)} | . - - . . . . . . . . 750 . . . . . . . . . . . . . . . . 745p . . .
+| Lv Swampscott | . - - . . . . . . . . f . . . . . . . . . . . . . . . . f . . .
+| Lv Lynn {▲} | . - - . . . . . . . . 805 . . . . . . . . . . . . . . . . 800p . . .
+| Lv Revere | . - - . . . . . . . . 817 . . . . . . . . . . . . . . . . 812p . . .
+| Lv Chelsea | . - - . . . . . . . . 828 . . . . . . . . . . . . . . . . 823p . . .
+| Ar Boston (60 Park Square) {▲} | . - - . . . . . . . . 850 . . . . . . . . . . . . . . . . 845p 1050p . .
+---
+| Lv Boston (60 Park Square) {▲} | 130 - - 600 . 630 700 800 800 . 900 900 1000 1100 1105 - 1201p 100p 200p 300p 400p 500p 600p 800p 800p - . 900p 900p 1059p 1000p 1130p
+| Lv Dedham {▲} | - - - - . 655 - - - . - - 1025 - - - 1225p - 225p - 425p - 625p - - - . - - - 1020p -
+| Lv Norwood {▲} | - - - - . 703 - - - . - - 1033 - - - 1233p - 233p - 433p - 633p - - - . - - - 1027p -
+| Lv Walpole | - - - - . f - - - . - - f - - - f - f - f - f - - - . - - - f -
+| Lv Wrentham | - - - - . 722 - - - . - - 1052 - - - 1252p - 243p - 452p - 652p - - - . - - - 1045p -
+| Lv Wampum | - - - - . f - - - . - - f - - - f - f - f - f - - - . - - - f -
+| Lv North Attleboro {▲} | 221 - - - . 734 - - - . - - 1104 - - - 104p - 258p - 504p - 704p - - - . - - - 1055p -
+| Lv State Line, Mass.-R.I. | 231 - - - . 746 - - - . - - 1116 - - - 116p - 315p - 516p - 716p - - - . - - - 1105p -
+| Lv Pawtucket, R.I. {▲} | 234 - - - . 749 - - - . - - 1119 - - - 119p - - - 519p - 719p - - - . - - - 1108p -
+| Lv Wollaston | - - - - . - - - 829 . - - - - - - - - - - - - - 823p - - . - - - - -
+| Lv Quincy {▲} | - - - - . - - - 832 . - - - - - - - - - - - - - 826p - - . - - - - -
+| Lv Braintree {▲} | - - - - . - - - 837 . - - - - - - - - - - - - - 830p - - . - - - - -
+| Lv South Braintree | - - - - . - - - f . - - - - - - - - - - - - - f - - . - - - - -
+| Lv Holbrook | - - - - . - - - f . - - - - - - - - - - - - - f - - . - - - - -
+| Lv Brockton {▲} | - - - - . - - - 856 . - - - - - - - - - - - - - 847p - - . - - - - -
+| Lv South Easton | - - - - . - - - f . - - - - - - - - - - - - - f - - . - - - - -
+| Lv North Raynham | - - - - . - - - f . - - - - - - - - - - - - - f - - . - - - - -
+| Lv Taunton {▲} | - - - - . - - - 923 . - - - - - - - - - - - - - 913p - - . - - - - -
+| Lv Westville | - - - - . - - - f . - - - - - - - - - - - - - f - - . - - - - -
+| Lv Rehoboth | - - - - . - - - f . - - - - - - - - - - - - - f - - . - - - - -
+| Ar Providence, R.I. {▲} | 245 - - - . 800 - - 958 . - - 1130 - - - 130p - 329p - 530p - 730p 944p - - . - - - 1119p -
+| Lv Providence, R.I. {▲} | 245 - - - 800 800 - - 1000 1030 - - 1130 - - - 130p - 330p - 530p - 730p 945p - - 1000p - - - 1120p -
+| Lv Natick | - - - - f f - - - - - - f - - - - - f - - - f - - - - - - - - -
+| Lv Arctic {▲} | - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 1139p -
+| Lv Crompton | - - - - 820 820 - - - - - - 1150 - - - - - 350p - - - 750p - - - - - - - 1142p -
+| Lv Wyoming | - - - - 846 846 - - - - - - 1216p - - - - - 415p - - - 815p - - - - - - - 1208 -
+| Lv Hope Valley | - - - - f f - - - - - - f - - - - - f - - - f - - - - - - - f -
+| Ar Hopkinton {▲} | - - - - ‖856 ‖856 - - - - - - #1226p - - - - - ‖427p - - - #825p - - - - - - - #1218 -
+| Lv Greyhound Post House {▲} | - - - - 921 921 - - - - - - 1236p - - - - - 452p - - - 835p - - - - - - - 1228 -
+| Ar Westerly {▲} | - - - - 932 932 - - - - - - 1247p - - - - - 503p - - - 846p - - - - - - - 1239 -
+| Lv Westerly {▲} | - - - - 932 932 - - - - - - 1247p - - - - - 503p - - - 846p - - - - - - - 1239 -
+| Lv State Line, R.I.-Conn. | - - - - 933 933 - - - - - - 1248p - - - - - 504p - - - 847p - - - - - - - 1240 -
+| Lv Stonington, Conn. | - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+| Lv Mystic {▲} | - - - - 951 951 - - - - - - 106p - - - - - 522p - - - 905p - - - - - - - 1258 -
+| Lv Fort Hill | - - - - f f - - - - - - f - - - - - f - - - f - - - - - - - f -
+| Lv Old Mystic | - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+| Lv Groton | - - - - f f - - - - - - f - - - - - f - - - f - - - - - - - f -
+| Lv New London {▲} | - - - - 1010 1010 - - - - - - 125p - - - - - 541p - - - 924p - - - - - - - 117 -
+| Lv Waterford | - - - - f f - - - - - - f - - - - - f - - - f - - - - - - - f -
+| Lv East Lyme | - - - - f f - - - - - - f - - - - - f - - - f - - - - - - - f -
+| Lv Old Lyme | - - - - f f - - - - - - f - - - - - f - - - f - - - - - - - f -
+| Lv Saybrook {▲} | - - - - 1046 1046 - - - - - - 201p - - - - - 617p - - - 1000p - - - - - - - 153 -
+| Lv Westbrook | - - - - 1054 1054 - - - - - - 209p - - - - - 625p - - - 1008p - - - - - - - 201 -
+| Lv Clinton {▲} | - - - - 1102 1102 - - - - - - 217p - - - - - 634p - - - 1016p - - - - - - - 209 -
+| Lv Madison {▲} | - - - - 1109 1109 - - - - - - 224p - - - - - 641p - - - 1023p - - - - - - - 216 -
+| Lv Guilford | - - - - f f - - - - - - f - - - - - f - - - f - - - - - - - f -
+| Lv Bradford {▲} | - - - - 1134 1134 - - - - - - 249p - - - - - 706p - - - 1048p - - - - - - - 241 -
+| Lv East Haven, Conn. | - - - - f f - - - - - - f - - - - - f - - - f - - - - - - - f -
+| Lv Watertown, Mass. {▲} | - - - - - - 721 - - - - - - - 1125 - - - - - - 521p - - 820p - - - - - - -
+| Lv Waltham {▲} | - - - - - - 728 - - - - - - - 1132 - - - - - - 528p - - 825p - - - - - - -
+| Lv Weston | - - - - - - f - - - - - - - f - - - - - - f - - f - - - - - - -
+| Lv Wayland | - - - - - - f - - - - - - - f - - - - - - f - - f - - - - - - -
+| Lv Marlboro {▲} | - - - - - - 757 - - - - - - - 1201p - - - - - - 557p - - 854p - - - - - - -
+| Lv Northboro | - - - - - - f - - - - - - - f - - - - - - f - - f - - - - - - -
+| Lv Shrewsbury | - - - - - - f - - - - - - - f - - - - - - f - - f - - - - - - -
+| Lv Brookline | - - - - - - - f - - - f - - - - - f - f - - - - - - - - f - - -
+| Lv Newton Highlands | - - - - - - - f - - - f - - - - - f - f - - - - - - - - f - - -
+| Lv Wellesley Hills | - - - - - - - f - - - f - - - - - f - f - - - - - - - - f - - -
+| Lv Framington Center | - - - - - - - 836 - - - 936 - - - - - 136p - 338p - - - - - - - - 934p - - -
+| Lv Worchester {▲} | - - - 710 - - 824 910 - - 1010 1009 - 1210p 1228p - - 209p - 415p - 624p - - 921p - - 1010p 1007p - - -
+| Ar Auburn {▲} | - - - #725 - - #839 - - - #1025 #1024 - #1225p #1243p - - #224p - - - #639p - - #936p - - #1025p #1020p #1207 - #1238
+
+[note] CONTINUED ON FOLLOWING PAGE
+[note] The table prints a dashed line where a bus does not run (. here) and a solid line, mostly with arrow head or tail, where it passes without stopping or runs by another way (- here). The lines of the via Middletown, From Providence and Thru Coach columns continue to the next page.

@@ -1,0 +1,140 @@
+format: 2
+page: bus_0077
+printed: 73
+kind: timetable
+company: Central Greyhound Lines
+text: Thru Service-No Change of Coach-New York-Chicago
+text: ALL TIMES SHOWN ARE STANDARD TIME-ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+▲ = Incoming coaches stop at these stations upon request only. (explained on page 72; also printed between hour and minutes)
+# = Rest stop. (explained on page 72)
+‖ = Meal stop. (explained on page 72)
+f = Flag stop. (explained on page 72)
+= = Coach does not operate into Rolling Prairie but stops upon request on U.S. Highway 20 at out-skirts of Rolling Prairie. (explained on page 72)
+c = Time shown and connections made at 7834 Stony Island Ave., Chicago, Ill. (explained on page 72)
+V = This trip operates via Valparaiso, Ind. (explained on page 72)
+♦ (a mark like a diamond with a stem) = No passengers carried locally between these points. (explained on page 72)
+(17) = Illinois Greyhound Lines, Inc. (explained on page 72)
+(21) = Central Greyhound Lines, Inc. (explained on page 72)
+(50) = Overland Greyhound Lines. (explained on page 72)
+(66) = Northland Greyhound Lines. (explained on page 72)
+(70) = Pacific Greyhound Lines, Inc. (explained on page 72)
+(88) = Southwestern Greyhound Lines, Inc. (explained on page 72)
+(106) = Northwest Greyhound Lines. (explained on page 72)
+
+[table 76] New York - Chicago (Cleveland - Chicago, with connections beyond)
+at: 0.26 0.04 0.84 0.95
+date: 1948-06-15
+clock: Eastern to the Ohio-Indiana State Line, Central from it
+cols: 1578 1554 1552 1542 1540 1530 1528 1508 1592 | 1505 1529 1531 1539 1551 1553 1575 1577 1591
+note 1552 = This trip will operate from June 16 to Sept. 13, inclusive. Express
+note 1540 = This trip will operate from June 15 to Sept. 12, inclusive. Express
+note 1528 = This trip will operate from June 15 to Sept. 12, inclusive. Express
+note 1529 = This trip will operate from June 15 to Sept. 12, inclusive. Express
+note 1551 = This trip will operate from June 15 to Sept. 12, inclusive. Express
+note 1575 = This trip will operate from June 15 to Sept. 12, inclusive. Express
+note 1592 rows Lakewood-Coulter's Drug to Port Clinton = Express
+note 1591 rows Assumption to Angola, Ind. = Express
+note 1578 rows Elyria to Genoa Jct. = Via Sandusky
+note 1554 rows Elyria to Genoa Jct. = Via Sandusky
+note 1530 rows Elyria to Genoa Jct. = Via Sandusky
+note 1508 rows Elyria to Genoa Jct. = Via Sandusky
+note 1531 rows Elyria to Genoa Jct. = Via Sandusky
+note 1539 rows Elyria to Genoa Jct. = Via Sandusky
+note 1553 rows Elyria to Genoa Jct. = Via Sandusky
+note 1577 rows Elyria to Genoa Jct. = Via Sandusky
+note 1591 rows Elyria to Genoa Jct. = Via Sandusky
+note 1542 rows Monroeville to Genoa Jct. = Via Norwalk and Sandusky
+note 1505 rows Lorain to Camp Perry Entrance (S.R. 2) = Via Norwalk
+700p 110p 110p . 915 . 630 130 130 | lv Cleveland, Ohio {♦ (21)} ar | 1250p 405p 630p 945p 1240 . 550 . .
+1245 625p 625p . 230p . 1220p 635 635 | ar Detroit, Mich. {(21)} lv | 700 1015 1240p 400p 700p . 1245 . .
+---
+700p 115p 1145 915 915 630 630 130 1115p | lv Grey. Dpt., 1465 Chester {▲ (21)} ar | ‖1230p ‖545p ‖625p #1015p #1205 1230 ‖605 630 #905
+719p 134p - 934 - 649 - f - | lv Lakewood-Coulter's Drug lv | f - f f - f - f f
+- - - 1003 - - - - - | lv Elyria {▲} lv | 1142 - - - - - - - -
+- - - 1018 - - - - - | lv Oberlin {▲} lv | 1127 - - - - - - - -
+- - - 1038 - - - - - | lv Wakeman lv | 1108 - - - - - - - -
+- - - 1058 - - - - - | lv Norwalk {▲} lv | 1049 - - - - - - - -
+- - - - - - - - - | lv Monroeville lv | 1041 - - - - - - - -
+- - - - - - - - - | lv Bellevue lv | 1028 - - - - - - - -
+- - - - - - - - - | lv Clyde lv | 1016 - - - - - - - -
+- - - - - - #845 - - | ar Rainbow Gardens {▲} lv | 1006 - - - - - - - -
+- - - - - - 856 - - | lv Rainbow Gardens {▲} ar | #955 - - - - - - - -
+- - - - - - f - - | lv Fremont {▲} lv | 952 - - - - - - - -
+- - - - - - - - - | lv Elmore lv | f - - - - - - - -
+- - - - - - - - - | lv Genoa Jct. {▲} lv | f - - - - - - - -
+751p 208p - - - 722 - 220 - | lv Lorain {▲} lv | - - 531p 923p - 1138p - 538 813
+809p 226p - - - 739 - 236 - | lv Vermillion {▲} lv | - - 513p 906p - 1121p - 521 757
+828p 245p - - - 757 - 253 - | lv Huron {▲} lv | - - 454p 847p - 1102p - 502 740
+844p 302p - 1129 - 814 - 308 - | lv Sandusky {▲} lv | - 400p 437p 830p 1020p 1045p 420 445 725
+851p 310p - 1136 - 821 - 314 - | lv Venice lv | - - 429p 823p - 1038p - 439 719
+911p 331p - 1156 - 841 - 333 - | lv Port Clinton {▲} lv | - - 408p 803p - 1018p - 420 700
+#914p #334p #153p ‖1159 ‖1121 #844 - #336 #123 | ar Rainbow Inn lv | - 332p 405p 800p 952p 1015p 352 417 657
+925p 345p 204p 1220p 1148 855 - 347 134 | lv Rainbow Inn ar | - #317p #350p ‖730p #937p #1004p #337 #402 #637
+f f - f - f - f - | lv Camp Perry Entrance (S.R. 2) lv | - - f f - f - f f
+1025p 445p 300p 120p 1245p 955 950 445 230 | ar Toledo {▲} lv | 900 220p 250p 630p 840p 904p 240 305 540
+1025p 445p 300p 120p 1245p 955 950 445 230 | lv Toledo {▲} ar | 900 220p 250p 630p 840p 904p 240 305 540
+f f - f - f - f - | lv Assumption {▲} lv | f - f f - f - f -
+f f - f - f - f - | lv Oakshade {▲} lv | f - f f - f - f -
+1127p 547p - 222p - 1057 - 547 - | lv Fayette {▲} lv | 757 - 148p 528p - 802p - 203 -
+1136p 556p - 231p - 1106 - 556 - | lv Alvordton {▲} lv | 748 - 139p 519p - 753p - 154 -
+f f - f - f - f - | lv Greyhound {▲} lv | f - f f - f - f -
+f f - f - f - f - | lv Columbia {▲} lv | f - f f - f - f -
+1206 626p - 301p - 1136 - 626 - | lv State Line, Ohio-Ind. {(ET)} lv | 718 - 109p 449p - 723p - 124 -
+1106p 526p - 201p - 1036 - 526 - | lv State Line, Ohio-Ind. {(CT)} lv | 618 - 1209p 349p - 623p - 1224 -
+1121p 541p - 216p - 1051 - 541 - | lv Angola, Ind. {▲} lv | 603 - 1155 334p - 608p - 1209 -
+#1124p ‖544p ‖357p #219p #142p ‖1054 ‖1047 ‖544 #327 | ar Chateau {▲} lv | 600 1120 1151 331p 540p 605p 1140p 1206 240
+1139p 614p 427p 230p 153p 1124 1112 614 338 | lv Chateau {▲} ar | ‖530 ‖1055 ‖1126 ‖305p ‖510p ‖535p #1125p #1155p #225
+1208 643p - 259p - 1153 - 643 - | lv La Grange lv | 459 - 1057 236p - 506p - 1126p -
+f f - f - f - f - | lv Shipshewana Jct. lv | f - f f - f - f -
+1230 705p - 321p - 1215p - 705 - | lv Middlebury Jct. lv | 437 - 1035 214p - 444p - 1104p -
+1250 725p - 341p - 1235p - 725 - | lv Elkhart lv | 417 - 1015 154p - 424p - 1044p -
+111 749p - 405p - 1259p - 749 - | lv Mishawaka lv | 356 - 951 130p - 400p - 1021p -
+120 800p f 416p f 110p f 800 f | lv South Bend {▲} lv | 348 919 940 119p 334p 351p 949p 1011p 1249
+f f - f - f - f - | lv Wileyville Jct. U.S. 20-2 {▲} lv | f - f 1251p - f - f -
+= = - = - = - = - | lv Rolling Prairie Jct. lv | = - = V - = - = -
+#208 #848p - ‖504p - #158p - #848 - | ar Michigan City {▲} lv | 256 - 852 V - 301p - 922p -
+219 859p - 529p - 209p - 859 - | lv Michigan City {▲} ar | #245 - #841 V - #250p - #911p -
+257 937p f 607p f 247p f 937 f | lv Gary {▲} lv | 205 755 803 1105 210p 210p 825p 833p 1125p
+317 957p - 627p - 307p - 957 - | lv Hammond {▲} lv | 143 - 743 1043 - 148p - 813p -
+▲342 ▲1022p - ▲652p - ▲332p - ▲1022 - | ar Chicago, Ill., 92nd & So. Chicago Ave. {(21)} lv | 117 - 718 1018 - 118p - 748p 1047p
+▲348 ▲1028p ▲758p ▲658p ▲528p ▲338p ▲243p ▲1028 ▲708 | ar Chicago, 7834 Stony Island Ave. lv | 112 712 712 1012 112p 112p 742p 742p 1042p
+355 1035p 805p 705p 535p 345p 250p 1035 715 | ar Chicago, Grey. Dpt., 6302 Stony Island lv | 105 705 705 1005 105p 105p 735p 735p 1035p
+415 1055p 825p 725p 555p 405p 310p 1055 735 | ar Chicago, Union Bus Depot, 1157 So. Wabash Ave. {▲} | 1245 645 645 945 1245p 1245p 715p 715p 1015p
+. . . . . . . . . | Chicago, Grey. Depot, 170 No. State St. {▲} lv | 1220 620 620 920 1220p 1220p 650p 650p 950p
+---
+700 1220 1230 745p 745p 500p 500p 1230p 1230p | lv Chicago, Ill. {(66)} ar | 1215 615 615 615 1145 1145 600p 600p 935p
+530p 1115 1115 615 615 330 330 1115p 1115p | ar St. Paul, Minn. lv | 145p 800p 800p 800p 115 115 730 730 820
+600p 1145 1145 645 645 400 400 1145p 1145p | ar Minneapolis, Minn. lv | 115p 730p 730p 730p 1245 1245 700 700 740
+1159p 630p 630p 105p 105p 1040 1040 630 630 | ar Fargo, N. Dak. lv | 700 1245p 1245p 1245p 630p 630p 1215 1215 1215
+930 530 530 1135p 1135p 620p 620p 350p 350p | ar Spokane, Wash. {(106)} lv | 645p 1230 1230 1230 600 600 1030 1030 1030
+620p 1240p 1240p 940 940 540 540 1159p 1159p | ar Seattle, Wash. {(106)} lv | 945 415p 415p 415p 930p 930p 1245 1245 1245
+1110p 640p 640p 120p 120p 1135 1135 520 520 | ar Portland, Ore. {(106)} lv | 1245 1215p 1215p 1215p 500p 500p 500p 500p 500p
+---
+645 c1112p 930p 800p 630p 445p 445p c1057 c712 | lv Chicago, Ill. {(17)} ar | 1230 615 615 930 1159 1159 700p 700p c1014p
+245p 740 615 420 410 120 120 815p 440p | ar St. Louis, Mo. {(17)} lv | 500p 1045p 1045p 1245 240 240 1015 1015 115p
+---
+645 1230 930p 800p 630p 445p 445p c1057 800 | lv Chicago, Ill. {(17)} ar | 1230 615 615 915 1159 1159 700p 700p c1014p
+1146p 420p 402p 109p 109p 913 913 435 1207 | ar Kansas City, Mo. {(88)} lv | 825 135p 135p 615p 645p 645p 115 115 115
+545p 1001 1001 653 653 311 311 311 545p | ar Denver, Colo. {(88)} lv | 1030 430p 430p 1030p 1030p 1030p 545 545 545
+1010p 355p 355p 355p 355p 740 740 740 1010p | ar Los Angeles, Cal. {(70)} lv | . 830 830 300p 300p 300p 700p 700p 700p
+100p 600 600 600 600 1015p 1015p 1015p 100p | ar San Francisco, Cal. {(70)} lv | . 545p 545p 1145p 1145p 1145p 320 320 320
+---
+645 c1112p 930p 800p 630p 445p 445p c1057 c712 | lv Chicago, Ill. {(17)} ar | 1230 615 615 930 1159 1159 700p 700p c1014p
+539 1152p 1152p 659p 659p 407p 407p 1119 706 | ar Tulsa, Okla. {(88)} lv | 230 500 500 945 1230p 1230p 900p 900p 1145p
+357p 946 946 411 411 210 210 957p 514p | ar Dallas, Texas {(88)} lv | 415p 730p 730p 1159p 110 110 1055 1055 145p
+400 745p 745p 220p 220p 740 740 405 400 | ar Los Angeles, Cal. {(70)} lv | 1130p 830 830 830 300p 300p 900p 900p 1130p
+655p 1030 1030 415 415 1015p 1015p 655p 655p | ar San Francisco, Cal. {(70)} lv | 845 545p 545p 545p 1145p 1145p 545 545 845
+---
+500 1230 900p 900p 900p 500p 500p 1230p 830 | lv Chicago, Ill. {(50)} ar | 957p 615 615 925 925 925 540p 540p 910p
+940p 425p 1002 1002 1002 927 927 142 1007p | ar Omaha, Neb. lv | 820 300p 300p 815p 815p 815p 130 130 345
+245p 1015 515 515 515 515 515 755p 245p | ar Denver, Colo. lv | 1120 815p 815p 1030p 1030p 1030p 345 345 800
+1035p 740p 1115 1115 1115 1115 1115 140 1035p | lv Salt Lake City, Utah {(50) (70)} lv | 630 915 915 530p 530p 530p 800p 800p 1110p
+635p 415p 700 700 700 700 700 925p 635p | ar Los Angeles, Cal. {(50)} lv | 800 1030 1030 600p 600p 600p 900p 900p 1030p
+1115p 550p 1020 1020 1020 1020 1020 1115p 1115p | ar San Francisco, Cal. {(70)} lv | 925 925 925 720p 720p 720p 930p 930p 1155p
+525 830p 1133 1133 1133 1133 1133 525 525 | ar Portland, Ore. {(50)} lv | 1159p 700 700 700 700 700 200p 200p 700p
+
+[note] All incoming buses discharge passengers at Union Bus Depot, 1157 South Wabash Ave.
+[note] RESTRICTIONS. New York-Cleveland Division: Interstate passengers will be carried between all points with the exception that no passengers will be carried between New York City and Newark, N.J. and points intermediate, or vice versa on trips operated via the Lincoln Tunnel between New York City and New Jersey. Intrastate passengers will be carried as follows: Within the State of New Jersey passengers will be carried from all points between N.Y.-N.J. State Line and the westerly boundary of Netcong, N.J. to all points west of the westerly boundary of Netcong, N.J. and vice versa. Within the State of Pennsylvania intrastate passengers will be carried between all points with the following exceptions, no passengers will be carried whose entire ride is within any of the following zones: Portland-Stroudsburg; Tobyhanna-Scranton; and Scranton-Falls City. Passengers may, however, be picked up in one zone and be discharged in another zone. Within the State of Ohio, east of Cleveland, intrastate passengers will be carried between Cleveland and the Ohio-Pennsylvania State Line and all points intermediate. Cleveland-Chicago Division: Interstate passengers will be carried between all points. Intrastate passengers will be carried as follows: Within the State of Ohio intrastate passengers will be carried between Cleveland and Norwalk and all points intermediate; and between Sandusky and the Ohio-Indiana State Line and all points intermediate with the following exceptions. No passengers will be carried whose origin is Toledo and whose destination is Sandusky or Booth or Bono or vice versa. Within the State of Indiana intrastate passengers will be carried between all points, except that no passengers will be carried whose entire ride is from Hammond to Gary or vice versa.
+[note] The columns on the left are read down, those on the right are read up.

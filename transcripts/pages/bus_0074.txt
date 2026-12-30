@@ -1,0 +1,122 @@
+format: 2
+page: bus_0074
+printed: 70
+kind: timetable
+company: New England Greyhound Lines, Inc.
+text: New York - New Haven - Middletown - Hartford - Springfield - Worcester - Providence - Boston
+text: ALL TIMES SHOWN ARE STANDARD TIME-ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+f = ? not explained
+# = Rest stop. (explained on page 71)
+‖ = Meal stop. (explained on page 71)
+▲ = ? not explained
+♦ (26) = ♦ Interstate, positively no intrastate passengers carried; (26) = New England Greyhound Liines, Inc. (explained on page 71)
+(104) = Vermont Transit Co. (explained on page 71; stands beside Northampton and Springfield)
+
+[table 65] New York - Boston
+at: 0.13 0.10 0.89 0.95
+date: 1948-06-15
+clock: Eastern standard
+reads: down
+cols: | 3304 4110 3616 4120 4026 3332 4132 4032 3626 5536 4142 4040 3346 4250 4048 4154 3752 3658 4162 3666 4164 4274 5272 3476 3382 4180 4190 3788 3694 4002 4092 5594
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 3304 rows Springfield to Palmer = Shore Line Route
+note 3332 rows Springfield to Palmer = Shore Line Route
+note 3346 rows Springfield to Palmer = Shore Line Route
+note 3476 rows Springfield to Palmer = Shore Line Route
+note 3382 rows Springfield to Palmer = Shore Line Route
+note 4132 rows Manchester to Crystal Lake = Via Air Line Highway
+note 4250 rows Manchester to Crystal Lake = Via Air Line Highway
+note 4002 rows New Rochelle to Port Chester = No Stops
+note 4092 rows New Rochelle to Port Chester = No Stops
+note 4092 rows North Windham to South Killingly = Paul Revere
+name 4026 = Express
+name 4032 = Express
+name 4040 = Express
+name 4048 = Express
+name 4002 = Express
+name 4092 = Express
+| ^ Run Numbers | PM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+= New York, N.Y. ♦ (26) Lv
+| Lv Penn. Grey. Term. {▲} | 1140p 110 240 340 610 610 640 740 740 840 840 940 940 1040 1140 1140 1240p 1240p 140p 240p 340p 440p 540p 640p 640p 740p 840p 940p 940p 1040p 1040p 1110p
+| Lv Capitol Grey. Term. {▲} | 1200 130 300 400 630 630 700 800 800 900 900 1000 1000 1059 1159 1159 100p 100p 200p 300p 400p 500p 600p 700p 700p 800p 900p 1000p 1000p 1059p 1059p 1130p
+| Lv 181st & Amsterdam {▲} | - - - - - 655 - - - - - - - 1130 - - - - - 325p 430p - - - 725p - - - - - - -
+| Lv 1375 Jerome Avenue {▲} | 1220 150 320 420 - - 725 - 825 925 925 - 1025 - - 1225p 125p 125p 225p - - 525p 625p 725p - 820p 920p 1025p 1025p - - 1150p
+| Lv 187th & Grand Concourse {▲} | 1225 155 325 425 - - 735 - 835 935 935 - 1035 - - 1235p 135p 135p 235p - - 535p 635p 735p - 825p 925p 1030p 1030p - - 1155p
+| Lv New Rochelle {▲} | 1240 209 340 439 - - 752 - 853 951 951 - 1053 - - 1252p 153p 153p 252p - - 552p 652p 753p - 840p 940p 1045p 1045p - - 1210
+| Lv Yonkers {▲} | - - - - - 715 - - - - - - - 1151 - - - - - 347p 451p - - - 747p - - - - - - -
+| Lv White Plains {▲} | - - - - - 742 - - - - - - - 1219p - - - - - 415p 519p - - - 815p - - - - - - -
+| Lv Port Chester {▲} | 1255 225 356 455 - 758 810 - 911 1007 1007 - 1111 1236p - 110p 211p 211p 310p 432p 536p 610p 710p 811p 830p 856p 956p 1100p 1100p - - -
+| Lv State Line, N.Y.-Conn. | 1257 227 358 457 730 801 813 900 914 1010 1010 1100 1114 1239p 100p 113p 214p 214p 313p 435p 539p 613p 713p 814p 833p 859p 959p 1103p 1103p 1155p 1150p 126
+| Lv Greenwich, Conn. {▲} | 101 231 402 501 - 805 817 - 918 1014 1014 - 1118 1243p - 117p 218p 218p 317p 439p 543p 617p 717p 818p 837p 903p 1003p 1107p 1107p - - -
+| Lv Stamford {▲} | 114 244 415 514 - 818 830 - 931 1027 1027 - 1131 1256p - 130p 231p 231p 330p 452p 556p 630p 730p 831p 850p 916p 1016p 1120p 1120p - - -
+| Lv Darien | 124 254 425 524 - 828 840 - 941 1037 1037 - 1141 106p - 140p 241p 241p 340p 502p 606p 640p 740p 841p 900p 926p 1026p 1130p 1130p - - -
+| Lv Norwalk {▲} | 133 303 434 534 - 837 849 - 950 1040 1046 - 1150 115p - 149p 250p 250p 349p 511p 615p 649p 749p 850p 909p 935p 1035p 1139p 1139p - - -
+| Lv Westport {▲} | 140 310 441 540 - 844 856 - 957 1053 1053 - 1157 122p - 156p 257p 257p 356p 518p 622p 656p 756p 857p 916p 942p 1042p 1146p 1146p - - -
+| Ar Greyhound Post House {▲} | #146 #316 #447 #546 #820 #850 #902 #950 #1003 #1059 #1059 #1150 ‖1203p #128p #150p #202p #303p #303p #402p ‖524p #628p #702p #802p #903p #922p #948p #1048p #1152p #1152p #1244 #1239 #215
+| Lv Greens Farms {▲} | 156 326 457 556 830 900 912 1000 1018 1109 1109 1201p 1228p 138p 200p 212p 318p 318p 412p 554p 638p 712p 812p 918p 937p 958p 1058p 1207 1207 1254 1249 225
+| Lv Fairfield {▲} | 201 331 502 601 - 905 917 - 1023 1114 1114 - 1233p 143p - 217p 323p 323p 417p 559p 643p 717p 817p 923p 942p 1003p 1103p 1212 1212 - - -
+| Lv Bridgeport {▲} | 214 344 515 614 - 918 930 - 1036 1127 1127 - 1246p 156p - 230p 336p 336p 430p 612p 656p 730p 830p 936p 955p 1016p 1116p 1225 1225 - - -
+| Lv Bridgeport {▲} | 214 344 518 617 - 921 933 - 1039 1130 1130 - 1249p 159p - 233p 339p 339p 433p 615p 659p 733p 833p 939p 958p 1016p 1116p 1225 1225 - - -
+| Lv Milford {▲} | - - 537 - - 940 952 - - - - - - - - - - - - 634p - - - - - 1035p - - - - - -
+| Lv New Haven {▲} | 251 421 558 657 925 1001 1013 1055 1119 1210p 1210p 1255p 129p 239p 255p 313p 419p 419p 513p 655p 739p 813p 913p 1014p 1038p 1053p 1153p 102 102 149 - 315
+| Lv Northford | - - f - - - - - f - - - - - - f f f - f f - - - - - - f f - - -
+| Lv Durham Center | - - f - - - - - f - - - - - - f f f - f f - - - - - - f f - - -
+| Lv Middletown (43 Main St.) {▲} | - - 646 - - - - - 1207p - - - - - - 401p 507p 507p - 743p 826p - - - - - - 150 150 - - -
+| Lv Middletown (724 Main St.) {▲} | - - 652 - - - - - 1213p - - - - - - 407p 513p 513p - 749p 832p - - - - - - 153 153 - - -
+| Lv Portland | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv Cobalt | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv E. Hampton | - - 710 - - - - - 1231p - - - - - - - 531p 531p - 807p - - - - - - - 211 211 - - -
+| Lv Pocotopaug | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv Marlboro | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv Hebron | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv Columbia | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Ar Greyhound Post House | - - #745 - - - - - ‖106p - - - - - - - ‖606p ‖606p - #842p - - - - - - - #246 #246 - - -
+| Lv (Shell Chateau) | - - 800 - - - - - 131p - - - - - - - 631p 631p - 857p - - - - - - - 301 301 - - -
+| Lv Williamantic (L. S. Ter.) {▲} | - - 802 - - - - - 133p - - - - - - - 633p 633p - 859p - - - - - - - 303 303 - - -
+| Lv North Windham | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv Hampton | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv Brooklyn | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv Danielson {▲} | - - 839 - - - - - 210p - - - - - - - 710p 710p - 936p - - - - - - - 340 340 - - -
+| Lv South Killingly | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv State Line, Conn.-R.I. | - - 850 - - - - - 221p - - - - - - - 721p 721p - 947p - - - - - - - 351 351 - - -
+| Lv Hopkins Mills, R.I. | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv North Scituate, R.I. | - - f - - - - - f - - - - - - - f f - f - - - - - - - f f - - -
+| Lv Cromwell, Conn. | - - - - - - - - - - - - - - - f - - - - f - - - - - - - - - - -
+| Lv North Cromwell | - - - - - - - - - - - - - - - f - - - - f - - - - - - - - - - -
+| Lv Rocky Hill | - - - - - - - - - - - - - - - f - - - - f - - - - - - - - - - -
+| Lv Wethersfield | - - - - - - - - - - - - - - - f - - - - f - - - - - - - - - - -
+| Lv North Haven | - f - f - - f - - - f - - f - - - - f - - f - - - f f - - - - -
+| Lv Wallingford {▲} | - 452 - 728 - - 1044 - - 1241p f - - 310p - - - - 544p - - 844p f - - f f - - - - f
+| Lv Meriden {▲} | - 506 - 742 - - 1058 - - 1255p - - - 324p - - - - 558p - - 858p - - - - - - - - - -
+| Lv New Britain {▲} | - 530 - 806 - - 1122 - - 119p - - - 348p - - - - 622p - - 922p - - - - - - - - - -
+| Lv Hartford (Grey. Term.) {▲} | - 558 - 834 1041 - 1150 1211p - 147p 126p 211p - 416p 411p 444p - - 650p - 920p 950p 1050p - - 1206 106 - - 302 - 423
+| Lv Windsor {▲} | - - - - - - 1206p - - 203p - - - 432p - - - - - - - 1006p - - - - - - - - - 439
+| Lv Windsor Locks | - - - - - - f - - f - - - f - - - - - - - f - - - - - - - - - f
+| Lv State Line, Conn.-Mass. | - - - - - - 1232p - - 229p - - - 458p - - - - - - - 1032p - - - - - - - - - 455
+| Lv Agawam Center, Mass. | - - - - - - f - - f - - - f - - - - - - - f - - - - - - - - - f
+| Ar Springfield {▲} | - - - - - - ‖1244p - - 241p - - - ‖510p - - - - - - - 1045p - - - - - - - - - 505
+| Lv Springfield {▲ (104)} | - - - - - - 104p - - 315p - - - 535p - - - - - - - - - - - - - - - - - 520
+| Ar Chicopee | - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+| Ar Willimansett | - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+| Ar Holyoke | - - - - - - - - - 335p - - - - - - - - - - - - - - - - - - - - - 535
+| Ar Northampton {(104)} | - - - - - - - - - 355p - - - - - - - - - - - - - - - - - - - - - 555
+| Lv North Wilbraham | - - - - - - f - - - - - - f - - - - - - - - - - - - - - - - - -
+| Lv Palmer {▲} | - - - - - - 135p - - - - - - 606p - - - - - - - - - - - - - - - - - -
+| Lv Brimfield | - - - - - - f - - - - - - f - - - - - - - - - - - - - - - - - -
+| Lv East Brimfield | - - - - - - f - - - - - - f - - - - - - - - - - - - - - - - - -
+| Lv Fishdale, Mass. | - - - - - - f - - - - - - f - - - - - - - - - - - - - - - - - -
+| Lv East Hartford, Conn. | - f - f - - - - - - f - - - - f - - f - f - - - - - f - - - - -
+| Lv Wapping | - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+| Lv Manchester {▲} | - 622 - 858 - - - - - - 150p - - - - 508p - - 714p - 954p - - - - f 130 - - - - -
+| Lv Talcottville | - f - f - - - - - - f - - - - f - - f - f - - - - f f - - - - -
+| Lv Rockville {▲} | - - - 915 - - - - - - - - - - - 524p - - - - - - - - - - - - - - - -
+| Lv Vernon Center | - f - - - - - - - - f - - - - - - - f - f - - - - - f - - - - -
+| Lv Crystal Lake | - f - - - - - - - - - - - - - - - - f - - - - - - - - - - - - -
+| Lv W. Stafford | - f - - - - - - - - - - - - - - - - f - - - - - - - - - - - - -
+| Lv Stafford Springs {▲} | - 701 - - - - - - - - - - - - - - - - 753p - - - - - - - - - - - - -
+| Lv Tolland | - - - 924 - - - - - - 213p - - - - 534p - - - - f - - - - f 153 - - 345 - -
+
+[note] CONTINUED ON FOLLOWING PAGE
+[note] A solid line, mostly with arrow head or tail, is where a bus passes without stopping or runs by another way (- here). Run 4110 at Wallingford: the figure is poorly printed, read 4 52.
