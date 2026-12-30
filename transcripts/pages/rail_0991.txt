@@ -1,0 +1,160 @@
+format: 2
+page: rail_0991
+printed: 981
+kind: timetable
+company: The Milwaukee Road
+text: Now! Double Daily Service between Chicago and the Pacific Northcoast
+
+[signs]
+* = Daily
+† = daily, except Sunday
+§ = Sunday only
+f = stops on signal to take or leave passengers
+g = stops Sunday only to take passengers for Chicago
+k = Saturday only
+m = stops to leave revenue passengers from points between Woodruff-Minocqua and New Lisbon
+n = stops to leave revenue passengers from Chicago, Milwaukee, Madison or beyond
+o = stops to take revenue passengers for Milwaukee and Chicago
+u = stops to leave passengers from beyond Milwaukee
+v = stops to leave revenue passengers from Twin Cities and beyond
+y = stops to leave revenue passengers from Aberdeen and west
+● = Stops to take revenue passengers for St. Paul and beyond.
+♮ = Stops on signal to take passengers
+⊙ = Stops to take revenue passengers for Milwaukee or beyond.
+□ = Stops to leave revenue passengers from Mobridge or beyond.
+b (printed like a b or þ) = Stops to take revenue passengers for points beyond New Lisbon.
+Ψ = Stops to leave revenue passengers from La Crosse or beyond, also from points north of New Lisbon.
+√ = Connecting bus service; leaves Portage *3 38 p.m., arrives Wisconsin Dells 4 08 p.m. Milwaukee Road tickets honored.
+◊ = Connecting bus service; leaves Wisconsin Dells *11 02 a.m., arrives Portage 11 39 a.m. Milwaukee Road tickets honored.
+♯ = Stops to leave revenue passengers from Madison or beyond.
+‡ (printed like two dots one above the other) = Stops to leave passengers from Milwaukee or beyond.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For equipment of trains, see pages 976-980.
+[note] Box beside the table: For complete schedules of all trains between Chicago and Milwaukee, see Table 24.
+[note] Box beside the table: Improved Service, Faster Schedules between Chicago and Madison, Wis. See Tables 16-17.
+[note] Box beside the table: For service west of St. Paul-Minneapolis, see Tables 2 and 3.
+[note] Column 57, printed as text only: Fast Mail and Express train-lvs. Chicago daily 9 00 p.m.; stops at Milwaukee, Portage, New Lisbon, Camp Douglas, Sparta, La Crosse, Winona, Red Wing, arr. St. Paul 5 40 a.m., Minneapolis 6 15 a.m. Does not carry passengers or baggage.
+
+[table said] Chicago-Minneapolis (column 57, mail and express, no passengers or baggage)
+from: note
+cols: 57
+*900p | lv Chicago
+540 | ar St. Paul
+615 | ar Minneapolis
+
+[table said] Connecting bus Portage-Wisconsin Dells
+from: note
+cols: -
+kind #1 = Bus
+*338p | lv Portage
+408p | ar Wisconsin Dells
+
+[table said] Connecting bus Wisconsin Dells-Portage
+from: note
+cols: -
+kind #1 = Bus
+*1102 | lv Wisconsin Dells
+1139 | ar Portage
+
+[table 1] Chicago-Milwaukee-St. Paul-Minneapolis-Gallatin Gateway (Yellowstone Park)-Butte-Spokane-Seattle-Tacoma
+at: 0.10 0.18 0.95 0.79
+date: 1948-03
+clock: Central
+text: (Union Station.) Continued on following page.
+cols: 17 17@2 3-103 1 15 101 5 55 | 16 6 118 14 100 122-22 56 18 4 56@2
+name 17 = The Tomahawk.
+note 17 rows New Lisbon to Minneapolis = See Table 21.
+name 17@2 = The Columbian.
+name 3-103 = The Minnesota Marquette.
+note 3-103 = Via Janesville, Madison, Calmar, Austin, Owatonna, Faribault, Northfield, see Table 14.
+name 1 = The Pioneer Limited.
+name 15 = The Olympian Hiawatha.
+name 101 = The Afternoon Hiawatha.
+note 101 = Does not carry checked baggage or dogs.
+name 5 = The Morning Hiawatha.
+name 16 = The Olympian Hiawatha.
+name 6 = The Morning Hiawatha.
+name 118 = The Minnesota Marquette.
+note 118 = Via Northfield, Faribault, Owatonna, Austin, Calmar, Madison, Janesville, see Table 14.
+name 100 = The Afternoon Hiawatha.
+note 100 = Does not carry checked baggage or dogs.
+name 122-22 = The Sioux.
+note 122-22 = Via Northfield, Faribault, Owatonna, Austin, Calmar, Madison, Janesville, see Table 14.
+name 56 = Fast Mail.
+name 18 = The Columbian.
+name 4 = The Pioneer Limited.
+name 56@2 = The Tomahawk.
+note 56@2 rows Camp Douglas to West Salem = See Table 21.
+PM PM PM PM PM PM AM AM | ^ (Central time.) | PM PM PM PM PM AM AM AM AM AM
+*1115p *1115p *1030p *1015p *330p *100p *1030 *130 | 0 lv Chicago {+ ♁ rail-auto} ar | 145p 240p 750p 940p 715p 850 630 845 800 630
+- - - - - - - - | 3 Western Avenue {♁} | - - - - - 840 620 - v749 620
+b- b- - - - - - - | 24 Deerfield {+} | - - - ‡904p - ♯814 u547 v803 - u547
+- - . - - - - - | 62 Sturtevant {♁} | - - . 830p - . u512 - - u512
+1245 1245 . 1145p 445p 215p 1145 305 | 85 ar Milwaukee {+ ♁ rail-auto} lv | 1230p 125p . 805p 600p . 445 705 610 445
+---
+[17] [17] . [1] [15] [101] [5] [55] | | [16] [6] . [58] [100] . [56] [18] [4] [56]
+AM AM . PM PM PM AM AM | ^ LEAVE] [ARRIVE | PM PM . PM PM . AM AM AM AM
+*1255 *1255 . *1155p *445p *215p *1152 *325 | 85 Milwaukee {+ ♁ rail-auto} | 1225p 120p . 740p 555p . 432 655 600 432
+- - . - - - - - | 90 Wauwatosa {♁} | - - . m- - . - y- - -
+- - . - - - - - | 95 Elm Grove | - - . m- - . - y- - -
+- - . - - - - - | 99 Brookfield {♁} | - - . m- - . - y- - -
+- - . - - - - - | 102 Duplainville | - - . m- - . - y- - -
+- - . - - - - f352 | 105 Pewaukee {♁} | - - . m- - . - y- - -
+- - . - - - - - | 110 Hartland | - - . m- - . - y- - -
+- - . - - - - f401 | 113 Nashotah | - - . m- - . - y- - -
+- - . - - - - - | 115 Okauchee | - - . m- - . - - - -
+- - . 1235 - - 1228p 415 | 118 Oconomowoc {+ ♁} | - - . 650p - . - gv - -
+- - . - - - - - | 124 Ixonia {♁} | - - . m- - . - y- - -
+- - . 1252 - - 1244p 450 | 131 Watertown {+ ♁} | - - . 630p 510p . 338 549 - 338
+- - . - - - - - | 135 Richwood | - - . f619p - . - y- - -
+- - . - - - - 505 | 141 Reeseville {+ ♁} | - - . f612p - . - y- - -
+- - . - - - - 514 | 146 Astico | - - . f604p - . - y- - -
+211 211 . - - - 104p 528 | 150 Columbus {+ ♁} | - 1220p . 559p - . m- ov - m-
+- - . - - - - 535 | 153 Fall River {♁} | - - . f550p - . - y- - -
+- - . - - - - 544 | 159 Doylestown {♁} | - - . f543p - . - y- - -
+- - . - - - - 553 | 164 Rio {♁} | - - . f536p - . - y- - -
+- - . - - - - 601 | 169 Wyocena | - - . f528p - . - y- - -
+242 242 . 147 605p 332p 130p 614 | 178 ar Portage {+} lv | 1102 1156 . 515p 432p . 248 456 415 248
+---
+*1030p *1030p . *1030p *200p *200p . . | lv Madison {+ rail-auto} ar | . . . . *605p . . *805 . .
+---
+252 252 . 158 607p 334p 135p 630 | 178 lv Portage {+ ♁} ar | 1100 1154 . 505p 430p . 239 446 408 239
+- - . n● - √- 150p 656 | 195 Wisconsin Dells {+ ♁} | - ◊- . 446p - . Ψ⊙ y- - m⊙
+- - . - - - - 707 | 203 Lyndon {♁} | - - . 433p - . - y- - -
+- - . n238 - - 207p 725 | 214 Mauston {+ ♁} | - - . 418p - . - y- - -
+343 343 . 257 - 411p 224p 743 | 221 ar New Lisbon {+} lv | - - . 405p 357p . 153 405 - *153
+AM 343 . 257 - 411p 224p 743 | 221 lv New Lisbon {♁} ar | - - . 325p 357p . 153 405 - AM
+. - . - - - - 755 | 227 Camp Douglas {+ ♁} | - - . 314p - . 134 y- - .
+. - . - - - - 804 | 233 Oakdale {♁} | - - . - - . - y- - .
+. - . 323 - - 242p 820 | 240 Tomah {+ ♁} | - - . 259p - . 118 y- - .
+. - . - - - - 827 | 243 Tunnel City {♁} | - - . f251p - . - y- - .
+. - . - - - - 837 | 249 Camp McCoy {+} | - - . 240p - . - y- - .
+. - . 401 - - 307p 854 | 256 Sparta {+ ♁} | - 1055 . 228p - . 1252 325 - .
+. - . - - - - 903 | 263 Rockland | - - . - - . - y- - .
+. - . - - - - 910 | 266 Bangor {♁} | - - . 212p - . - y- - .
+. - . - - - - 920 | 271 West Salem {+ ♁} | - - . 205p - . - y- - .
+. 450 . 440 728p 500p 332p 935 | 281 ar La Crosse {+ ♁} lv | 940 1033 . 153p 308p . 1222 255 225 .
+. 500 . 450 733p 505p 337p 945 | 281 lv La Crosse ar | 935 1028 . 143p 303p . 1210 245 220 .
+. - . - - - - - | 283 Bridge Switch | - - . - - . - - - .
+. - . - - - - ♮955 | 288 Dresbach | - - . f126p - . - - - .
+. - . - - - - 1001 | 290 Dakota {♁} | - - . f122p - . - - - .
+. - . - - - - ♮1011 | 299 Lamoille | - - . f111p - . - - - .
+. - . - - - - ♮1016 | 303 Homer {♁} | - - . f104p - . - - - .
+. 542 . - - 534p 409p 1026 | 308 Winona {+ ♁} | - 959 . 1257p 234p . 1134p 201 141 .
+. - . - - - - 1037 | 314 Minnesota City {♁} | - - . 1243p - . - - - .
+. - . - - - - 1047 | 324 Minneiska | - - . f1230p - . - - - .
+. - . - - - - 1053 | 327 Weaver {♁} | - - . 1225p - . - - - .
+. - . - - - - 1103 | 334 Kellogg {♁} | - - . 1217p - . - - - .
+. - . 609 - - 441p 1115 | 340 Wabasha {+ ♁} | - - . 1209p - . 1050p □- - .
+. 630 . - - - 455p 1132 | 353 Lake City {+ ♁} | - - . 1152 - . 1034p v- - .
+. - . - - - - 1140 | 359 Frontenac | - - . 1144 - . - - - .
+. 655 . - - 632p 515p 1157 | 370 Red Wing {+ ♁ rail-auto} | - 903 . 1131 138p . 1013p 1251 - .
+. 720 . - - - 535p 1223p | 390 Hastings {+ ♁} | - - . 1105 - . 946p □- - .
+. . . . - . . . | 397 Langdon | - - . - - . - - - .
+. - - - - - - - | 402 Newport | - - - - - - - - - .
+. 800 1010 740 945p 715p 605p 100p | 410 ar St. Paul {+ ♁ rail-auto} lv | 730 825 900 1040 100p 745p 920p 1201 1159p .
+. 850 1050 820 1015p 745p 645p 145p | 421 Minneapolis {+ ♁ rail-auto} | *700 *750 *820 *1000 *1230p *700p *840p *1100p *1110p .
+. AM AM AM PM PM PM PM | ^ ARRIVE] [LEAVE | AM AM AM AM PM PM PM PM PM .

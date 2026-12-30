@@ -1,0 +1,201 @@
+format: 2
+page: rail_0994
+printed: 984
+kind: timetable
+company: Chicago, Milwaukee, St. Paul and Pacific R.R.
+text: Route of The Midwest Hiawatha and The Arrow
+
+[signs]
+* = Daily
+† = daily, except Sun.
+‡ = daily, except Sat.
+§ = Sun. only.
+a = Stops to leave revenue passengers from Chicago and to take revenue passengers for Dubuque, Marion and beyond.
+b = Stops to take revenue passengers for Savanna and beyond
+c = Stops to leave revenue passengers from beyond Madrid and to take revenue passengers for Marion and beyond.
+d = Stops only to take passengers.
+e = Stops only to take or leave revenue passengers.
+f = Stops on signal to take or leave passengers.
+g = Daily, except Saturday and Sunday.
+h = Stops to leave revenue passengers from Savanna and beyond and to take revenue passengers for Marion and beyond.
+i = Stops to leave revenue passengers from Dubuque, Marion and beyond and to take revenue passengers for Chicago.
+k = Saturday only.
+n = Stops to take revenue passengers for Savanna and beyond and to leave revenue passengers from Madrid and beyond.
+o = Stops to leave from Chicago or Western Ave., or take for Elgin.
+p = Stops to leave revenue passengers from beyond Manilla and to take revenue passengers for beyond Madrid.
+q = Stops to leave revenue passengers from Savanna and beyond also to leave from Hampshire.
+r = Stops to leave revenue passengers from Marion and beyond and to take revenue passsengers for beyond Madrid.
+s = Stops Sunday.
+t = Stops Saturday only to leave passengers from Chicago or Western Ave., or take for Elgin.
+v = Stops to leave revenue passengers from beyond Madrid and to take revenue passengers for beyond Manilla.
+x = Connection made via Sabula.
+y = Stops to leave revenue passengers from Savanna and beyond.
+z = Connection made at Green Island.
+Ψ = Stops to leave passengers from Chicago or Western Avenue.
+♮ = Stops on signal to take passengers for Western Ave. or Chicago.
+◆ = Connection made by bus.
+● = Connects with No. 35 See Table 15.
+■ = Daily connection made via Green Island.
+♯ = Stops to leave revenue passengers from Savanna and beyond and to take revenue passengers for beyond Madrid.
+□ = Stops to leave revenue passengers from beyond Madrid and to take revenue passengers for beyond Green Island.
+▲ = Passengers traveling to Woodward, Iowa, will use trains at South Woodward to and from Madrid where connection is made with main line trains. See Table 46.
+: = Stops on signal Sunday only.
+⊡ = Holiday Train Service-On New Year's Day, Memorial Day, Fourth of July, Labor Day, Thanksgiving and Christmas trains will be operated on Sunday schedules.
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Standard-Central time.
+[note] For complete service between Chicago and Sioux City, see Table 4.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[note] For equipment of trains, see pages 976-980.
+
+[table 6] Chicago-Des Moines-Sioux City-Sioux Falls-Council Bluffs-Omaha
+at: 0.32 0.145 0.65 0.93
+date: 1948-02-22
+clock: Central
+text: (Union Station.)
+cols: 107 107@2 103 | 102 108 108@2
+name 107 = The Arrow.
+name 107@2 rows Green Island to Marion = The Southwest Limited.
+note 107@2 = To Kansas City, see Table 8.
+note 107@2 rows Atkins to Omaha = For connections at Herndon and for complete service between Herndon and Des Moines, see Table 38.
+name 103 = The Midwest Hiawatha.
+name 102 = The Midwest Hiawatha.
+name 108 rows Green Island to Marion = The Southwest Limited.
+note 108 = From Kansas City, see Table 8.
+note 108 rows Atkins to Omaha = For complete service between Madrid and De Moines, see Table 46.
+name 108@2 = The Arrow.
+kind 107,107@2,103,102,108,108@2 rows Rockford to Rockford = Bus
+PM PM PM | ^ (Central time.) | PM AM AM
+*625p *625p *1250p | 0 lv Chicago {+ ♁ rail-auto} ar | 910p 910 910
+- - - | 3 Western Avenue {♁} | - - -
+d716p d716p b130p | 37 Elgin {+ ♁} | y821p q810 q810
+- - - | 45 Pingree Grove {♁} | - - -
+737p 737p - | 51 Hampshire {♁} | - 747 747
+- - - | 55 New Lebanon | - - -
+f748p f748p - | 59 Genoa {+ ♁} | - f732 f732
+- - - | 63 Kingston {♁} | - - -
+f758p f758p - | 68 Kirkland {♁} | - f721 f721
+- - - | 75 Monroe Center {♁} | - - -
+822p 822p 209p | 80 ar Davis Junc. {♁} lv | 744p 705 705
+---
+855p 855p 240p | 92 ar Rockford (Bus) lv | *700p *625 *625
+*740p *740p *130p | lv Rockford {+} (Bus {ditto}) ar | 815p 735 735
+---
+822p 822p 209p | 80 lv Davis Junc. ar | 744p 705 705
+- - - | 85 Stillman Valley {♁} | - - -
+f835p f835p - | 89 Byron {+ ♁} | - f639 f639
+f845p f845p - | 97 Leaf River {+ ♁} | - f629 f629
+f857p f857p - | 107 Forreston {♁} | - f617 f617
+- - - | 117 Kittredge | - - -
+918p 918p - | 120 Lanark {+ ♁} | - 602 602
+931p 931p a253p | 128 Mt. Carroll {+ ♁} | i651p 550 550
+950p 950p 310p | 138 ar Savanna {+ ♁} lv | *639p 528 528
+---
+*515p *515p . | 0 lv Milwaukee {+ rail-auto} ar | . 930 930
+930p 930p . | 157 ar Savanna lv | . *525 *525
+---
+PM PM 430p | 185 ar Dubuque {+} lv | *505p AM AM
+*710p *710p ■210p | lv Dubuque ar | ■708p x600 z600
+---
+1020p 1015p 318p | 138 lv Savanna ar | 632p 445 500
+- PM - | 141 Sabula {♁} | - *436 -
+- . 336p | 153 Green Island {♁} | 612p AM ●436
+---
+. . . | 161 Preston {+ ♁} | . . .
+---
+1107p . 356p | 173 Delmar {+ ♁} | 553p . 405
+- . - | 180 Elwood {♁} | - . -
+h1118p . - | 185 Lost Nation {♁} | - . -
+1130p . - | 192 Oxford Junc. {♁} | - . 337
+- . - | 198 Hale | - . -
+h1142p . - | 202 Olin {♁} | - . n327
+- . - | 208 Morley {♁} | - . -
+- . - | 214 Martelle {♁} | - . -
+- . - | 219 Paralta {♁} | - . -
+1214 . 445p | 227 ar Marion {+ ♁} lv | 508p . 304
+---
+. . ◆ | 233 ar Cedar Rapids lv | ◆ . .
+. . ◆ | lv Cedar Rapids {+} ar | ◆ . .
+---
+1226 . 445p | 227 lv Marion ar | 508p . 252
+♯1243 . - | 242 Atkins | - . □236
+- . - | 247 Newhall {♁} | - . -
+♯1257 . - | 254 Van Horne | - . □225
+♯102 . - | 259 Keystone {♁} | - . □219
+- . - | 265 Elberon | - . -
+- . - | 269 Vining | - . -
+142 . 533p | 281 Tama {+ ♁} | 417p . 147
+- . - | 293 Pickering | - . -
+♯200 . - | 296 Ferguson {♁} | - . -
+- . - | 301 Haverhill | - . -
+- . - | 308 Melbourne {♁} | - . □116
+- . - | 313 Rhodes {♁} | - . -
+r230 . - | 320 Collins | - . c102
+r235 . - | 325 Maxwell {+ ♁} | - . □1256
+♯243 . - | 332 Cambridge {♁} | - . -
+- . - | 336 Huxley | - . -
+- . - | 340 Slater {♁} | - . -
+309 . 633p | 347 ar Madrid {+ ♁} lv | 316p . 1232
+---
+435 . 735p | 381 ar Des Moines {rail-auto} lv | *205p . *1050p
+*1050p . *525p | lv Des Moines {+} ar | 410p . 435
+---
+327 . 633p | 347 lv Madrid ar | 316p . 1215
+▲ . ▲ | 352 Woodward {+ ♁} | ▲ . ▲
+- . - | 357 Bouton {♁} | - . -
+358 . 653p | 362 Perry {+ ♁} | 253p . 1153p
+- . - | 368 Dawson | - . -
+- . - | 372 Jamaica | - . -
+- . - | 374 Herndon {♁} | - . 1129p
+- . - | 379 Bagley | - . -
+v428 . - | 385 Bayard | - . -
+437 . - | 392 Coon Rapids {+ ♁} | - . 1108p
+- . - | 406 Templeton | - . p1050p
+506 . - | 412 Manning {+ ♁} | - . 1039p
+523 . 746p | 423 ar Manilla {+ ♁} lv | 159p . 1020p
+---
+825 . 1008p | 513 ar Sioux City {+ rail-auto} lv | *1140 . *710p
+1115 . 1225 | 604 ar Sioux Falls {+} lv | *925 . *440p
+---
+555 . 756p | 423 lv Manilla ar | 152p . 950p
+606 . - | 431 Defiance | - . f928p
+616 . - | 436 Earling {♁} | - . f922p
+625 . - | 441 Panama | - . f915p
+633 . - | 447 Portsmouth | - . f907p
+641 . - | 453 Persia | - . f900p
+659 . - | 463 Neola {+ ♁} | - . 849p
+729 . 856p | 484 ar Council Bluffs {+ ♁} lv | 1254p . 826p
+739 . - | 485 ar U. P. Transfer {♁} lv | - . -
+800 . 920p | 488 Omaha {+ ♁ rail-auto} | *1240p . *810p
+AM . PM | ^ ARRIVE] [LEAVE | PM . PM
+
+[table 7] Chicago-Mont Clare-Bensenville-Roselle-Elgin
+at: 0.66 0.145 0.93 0.93
+date: 1948-03-01
+clock: Central
+text: (Union Station.) See Note ⊡
+cols: 257 255 253 233 231 229 227 225 223 221 219 217 215 211 251 209 205 259 | 204 206 210 212 214 216 218 220 224 226 228 242 246 250 258
+PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM | ^ LVE.] (C.T.) [ARR. | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM
+*915p †735p †630p g550p *527p g518p g512p g510p †433p †340p k210p k124p k115p *1255p k1252p *913 †645 *1210 | 0 lv Chicago {+ ♁ rail-auto} ar | 633 718 747 757 808 811 830 841 930 1020 1235p 315p 550p 753p 1045p
+923p 743p 638p 558p 535p 526p 520p 518p 441p 348p 218p 132p 123p 103p 100p 921 653 1218 | 3 Western Avenue {♁} | 623 708 737 746 758 801 820 831 920 1010 1225p 305p 540p 743p 1035p
+928p 750p 644p 604p 541p - - - 447p 354p 225p 138p - 108p - 926 658 1224 | 5 Hermosa | 618 702 731 738 751 - 815 - 915 1004 1218p 300p 535p 735p 1029p
+932p 753p 647p 607p 545p - - - 450p 357p 229p 141p - 111p - 929 701 1227 | 6 Cragin | 615 659 727 735 746 - 812 - 913 1001 1215p 255p 531p 733p 1026p
+934p f755p 649p 609p 547p - - - 452p 359p f231p 143p - 113p - 931 f702 f1229 | 7 Hanson Park | 613 657 724 733 743 - 809 - 911 959 1214p 252p 528p f731p f1024p
+940p 801p 655p 616p 555p 539p - - 459p 405p 237p 149p - 118p - 938 712 1235 | 10 Mont Clare | 607 651 717 727 736 - 802 - 905 953 1208p 246p 523p 726p 1018p
+943p 803p 657p 618p 558p 541p - - 502p 407p 240p 152p - 121p - 940 715 1237 | 11 Elmwood Park | 604 648 714 724 733 - 759 - 903 950 1206p 244p 520p 724p 1016p
+946p 806p 700p 621p 602p 545p - - 506p 410p 244p 155p - 123p - 943 718 1240 | 12 River Grove | 602 645 710 721 729 - 755 - 901 947 1204p 242p 518p 720p 1014p
+949p 809p 703p 624p 606p 549p 536p - 510p 413p 251p 158p - 127p - 947 724 1243 | 13 Franklin Park {♁} | 558 641 707 717 725 - 752 - 858 944 1201p 239p 513p 717p 1010p
+951p 812p 705p - e608p 553p - - 513p 416p 254p 200p - 129p - 949 728 1245 | 14 Mannheim | 556 639 705 714 722 - - - 855 941 1157 236p 511p 715p 1008p
+959p 817p 712p 629p 615p 559p 544p - 518p 428p 301p 205p 144p 136p 121p 956 742 1251 | 17 Bensenville {♁} | 550 633 700 709 716 739 †745 810 849 936 1151 230p 506p 709p 1000p
+f1002p f821p 716p 632p 618p PM 547p - 522p f431p f303p PM 148p f140p 125p 1000 745 f1255 | 19 Wooddale | 546 629 655 704 712 734 AM 807 f844 931 1146 226p 501p 703p f955p
+1006p 825p 719p 636p 622p . 551p - 526p 434p 306p . 151p 144p 130p 1004 749 1259 | 21 Itasca {♁} | 543 625 650 700 - 730 . 803 841 928 1142 222p 458p 700p 952p
+1010p 829p 722p - f625p . o554p - t529p f438p f309p . - 147p f133p 1007 753 102 | 23 Medinah | f540 621 s647 - f707 - . 758 f838 923 1139 f219p 455p 657p f949p
+1013p 832p 725p 641p 628p . 558p - 532p 442p 312p . 156p 150p 137p 1011 756 105 | 25 Roselle {♁} | 537 618 645 655 - 725 . 755 836 921 1136 216p 452p 654p 946p
+1019p f838p 732p - 635p . 604p - 538p 448p Ψ317p . f200p 156p 143p 1017 803 112 | 29 Ontarioville {♁} | 531 612 639 - 659 - . ♮749 829 915 1130 210p 445p 648p 940p
+1022p 841p 736p 648p 638p . 608p - 541p 451p 322p . 204p 159p 146p 1020 807 115 | 30 Bartlett {♁} | 528 609 636 647 - 716 . 745 826 912 1127 207p 442p 645p 937p
+1026p f845p 739p - - . Ψ612p - t545p f455p - . - f204p - f1024 f811 f119 | 33 Spaulding {♁} | - - - - - - . - 822 f907 1122 f202p f437p 641p f933p
+1035p 855p 750p 701p 650p . 623p 603p 555p 505p 335p . 219p 214p 157p 1033 820 130 | 37 Elgin {+ ♁} | †515 †558 *625 †637 †647 †705 . †735 §815 †900 *1115 *155p †430p *633p †925p
+PM PM PM PM PM . PM PM PM PM PM . PM PM PM AM AM AM | ^ ARRIVE] [LEAVE | AM AM AM AM AM AM . AM AM AM AM PM PM PM PM

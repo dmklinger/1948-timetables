@@ -1,0 +1,214 @@
+format: 2
+page: rail_0995
+printed: 985
+kind: timetable
+company: The Milwaukee Road
+text: Route of The Southwest Limited
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+f = stops on signal to take or leave passengers
+k = Saturday only
+n = stops to leave revenue passengers from Chicago or Milwaukee
+r = stops to take passengers for beyond Savanna and to leave from Beloit or beyond
+u = stops for passengers from stations that are schedule stops between Kansas City and Davenport, also for passengers north and east of Sabula
+v = stops only to take passengers
+x = stops to leave passengers from Savanna and beyond, also for passengers to stations that are schedule stops between Davenport and Kansas City
+y = stops to discharge passengers from Chicago, St. Paul, Milwaukee or beyond.
+● = Stops to leave revenue passengers from Savanna and beyond.
+♯ = Stops to leave from Freeport and beyond and to take for beyond Savanna.
+√ = Stops to leave passengers from beyond Savanna or take passengers for Beloit or beyond.
+Ψ = Stops to take passengers for Freeport and beyond, also to leave passengers from beyond Savanna.
+⊡ = Motor car.
+♮ = Stops to take revenue passengers for Chicago or Milwaukee
+□ = Connects with No. 35; see Table 15.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Standard-Central time.
+[note] For equipment of trains, see pages 976-980.
+
+[table 8] Chicago-Savanna-Davenport-Ottumwa-Excelsior Springs-Kansas City
+at: 0.12 0.15 0.47 0.855
+date: 1948-02-22
+clock: Central
+text: (Union Station.)
+cols: 3 107-25 | 26-108 8
+kind 3,8 = Motor
+name 107-25 rows Nahant to Rutledge = The Southwest Limited.
+name 26-108 rows Nahant to Rutledge = The Southwest Limited.
+. PM | ^ (Central time.) | AM .
+. *625p | 0 lv Chicago {+ ♁ rail-auto} ar | 910 .
+. - | 3 Western Avenue {♁} | - .
+. v716p | 37 Elgin {+ ♁} | ●810 .
+. 822p | 80 Davis Junction {♁} | 705 .
+. 918p | 120 Lanark {+} | 602 .
+. 931p | 128 Mount Carroll {+} | 550 .
+. 950p | 138 ar Savanna {+ ♁} lv | 528 .
+---
+. *515p | lv Milwaukee {+ rail-auto} ar | 930 .
+---
+. 1015p | 138 lv Savanna {+ ♁} ar | 445 .
+. - | 141 Sabula {♁} | □436 .
+. - | 147 Elk River Junction | - .
+. - | 155 Lyons {♁} | - .
+. 1058p | 158 Clinton (Un. Sta.) {+ rail-auto} | 400 .
+. x1106p | 163 Camanche | u342 .
+. x1120p | 173 Princeton | u330 .
+. x1127p | 179 Le Claire | u323 .
+. - | 184 Pleasant Valley | - .
+. y1141p | 190 Bettendorf | - .
+AM 1151p | 193 ar Davenport {+} lv | 305 PM
+†735 1201 | 193 lv Davenport {rail-auto} ar | 255 710p
+748 - | 197 Nahant | - f655p
+f756 - | 201 Linwood | - f649p
+- - | 202 Buffalo | - -
+f808 - | 207 Montpelier | - f638p
+- - | 213 Fairport | - f629p
+840 1230 | 221 Muscatine {+ ♁} | 215 617p
+900 - | 229 Ardon {♁} | - 558p
+907 - | 233 Cranston | - f551p
+915 - | 238 Cone {♁} | - 542p
+f922 - | 242 Gladwin | - f534p
+934 - | 248 Haskins {♁} | - 526p
+948 112 | 256 Washington {+ ♁} | 112 514p
+f1000 - | 262 Titus | - f500p
+f1005 - | 265 Wellston | - f454p
+1014 - | 271 Rubio {♁} | - 443p
+1023 - | 274 Richland {+ ♁} | - 437p
+1040 - | 282 Linby {♁} | - 425p
+1053 - | 289 Farson {♁} | - 414p
+f1112 - | 298 Rutledge {♁} | - f359p
+1121 232 | 301 Ottumwa, Sherman St. | 1218 350p
+1128 . | 302 ar Ottumwa {+} lv {one brace with Jefferson St.} | . 340p
+1140 . | lv Jefferson St. ar | . 322p
+1146 242 | 301 Ottumwa, Sherman St. | 1208 316p
+f1202p - | 308 Bidwell | - f303p
+1217p - | 315 Blakesburg {+ ♁} | - 254p
+f1229p - | 321 Brompton | - f244p
+1240p - | 326 Moravia {+ ♁} | - 236p
+1251p - | 334 Rathbun | - 225p
+100p 332 | 338 Mystic {+ ♁} | 1112p 220p
+115p - | 344 Jerome | - 209p
+125p 348 | 350 Seymour {+ ♁} | 1055p 200p
+147p - | 358 Sewal {+ ♁} | - 147p
+159p - | 366 Powersville {♁} | - 132p
+210p - | 372 Lucerne {+ ♁} | - 121p
+222p - | 379 Newtown {♁} | - 105p
+231p 425 | 384 Harris {+ ♁} | 1015p 100p
+243p - | 391 Osgood {♁} | - 1247p
+253p - | 397 Galt {+ ♁} | - 1236p
+307p - | 405 Laredo {♁} | - 1222p
+319p - | 412 Chula {♁} | - 1207p
+f325p - | 416 Sturges | - f1201p
+338p 522 | 422 Chillicothe {+ ♁} | 924p 1150
+352p - | 432 Dawn {♁} | - 1123
+400p - | 436 Ludlow {♁} | - 1115
+414p 543 | 442 Braymer {+ ♁} | 853p 1103
+432p - | 450 Cowgill {+ ♁} | - 1051
+446p - | 456 Polo {+ ♁} | - 1041
+458p - | 463 Elmira {♁} | - 1028
+510p - | 469 Lawson {+ ♁} | - 1018
+525p 631 | 475 Excelsior Spgs {+ ♁} | 807p 1005
+f533p - | 480 Moseby {♁} | - f950
+f540p - | 483 Stockdale | - f944
+549p - | 488 Liberty {+ ♁} | - 933
+- - | 493 Birmingham {♁} | - -
+640p 730 | 504 Kansas City {+ ♁ rail-auto} {ar.(Union Station).lv.} | *725p †900
+PM AM | ^ | PM AM
+[note] See Table 9 for connections at Savanna for and from Milwaukee and intermediate stations.
+
+[table 9] Milwaukee-Beloit-Savanna-Kansas City-Des Moines-Omaha-Sioux City-Sioux Falls
+at: 0.48 0.15 0.91 0.575
+date: 1948-02-22
+clock: Central
+text: (Union Station.)
+cols: 270-27 210-21 25 | 26 36-361 20-201
+name 25 rows Burlington to Dakota = The Southwest Limited.
+name 26 rows Burlington to Dakota = The Southwest Limited.
+kind 270-27,210-21,25,26 rows Racine to Sturtevant = Bus
+AM AM . | ^ (Central time.) | . PM PM
+§920 †845 *515p | 0 lv Milwaukee {+ ♁ rail-auto} ar | 930 810p 810p
+950 925 545p | 23 ar Sturtevant {♁} lv | 900 737p 737p
+---
+§820 †820 *500p | 0 lv Racine (Bus) {+} ar | 950 . .
+850 850 530p | 7 ar Sturtevant (Bus {ditto}) lv | 920 . .
+---
+§953 †928 *547p | 23 lv Sturtevant {♁} ar | 857 735p 735p
+1003 939 n558p | 31 Union Grove {♁} | ♮844 721p 721p
+1008 943 - | 34 Kansasville {♁} | - 716p 716p
+1021 1001 613p | 43 Burlington {+ ♁} | 827 703p 703p
+f1026 1006 - | 47 Lyons {♁} | - f655p f655p
+f1030 f1010 - | 49 Springfield {♁} | - f650p f650p
+1039 1024 638p | 57 Elkhorn {+ ♁} | 806 638p 638p
+1045 1031 645p | 62 Delavan {+ ♁} | 758 622p 622p
+1050 1041 - | 66 Darien {♁} | - 613p 613p
+1105 1105 - | 68 Bardwell | - 609p 609p
+1114 1114 - | 75 Clinton Junc. {♁} | - 601p 601p
+1131 1131 730p | 85 Beloit {+ ♁} | 723 548p §548p
+AM 1137 - | 88 Rockton {♁} | - 531p PM
+. 1147 - | 94 Shirland {♁} | - 522p .
+. 1158 - | 101 Durand {+ ♁} | - 513p .
+. 1205p - | 106 Davis {♁} | - 506p .
+. 1210p - | 109 Rock City | - 501p .
+. 1217p - | 112 Dakota {♁} | - 455p .
+. 1235p 828p | 120 Freeport {+} | 627 †445p .
+. PM - | 127 Florence {♁} | - PM .
+. . f850p | 133 Shannon {♁} | f559 . .
+. . - | 135 Kittredge | - . .
+. . r905p | 139 Lanark {+ ♁} | √551 . .
+. . ♯914p | 146 Mt. Carroll {+ ♁} | Ψ542 . .
+. . 930p | 157 ar Savanna {+ ♁} lv | 525 . .
+---
+. . 1020p | 157 lv Savanna ar | 500 . .
+. . 435 | 400 Des Moines {+ rail-auto} | *1050p . .
+. . 800 | 507 Omaha {+} | *810p . .
+. . 825 | 532 ar Sioux City {+ rail-auto} lv | *710p . .
+. . 1115 | 622 ar Sioux Falls {+} lv | *440p . .
+---
+. . 1015p | 157 lv Savanna ar | 445 . .
+. . 1201 | 212 Davenport {+ rail-auto} | 305 . .
+. . 242 | 320 Ottumwa {+} | 1218 . .
+. . 522 | 441 Chillicothe {+} | 924p . .
+. . 631 | 494 Excelsior Springs {+} | 807p . .
+. . 730 | 523 Kansas City {+ ♁ rail-auto} {ar.(Union Station.)lv.} | *725p . .
+[note] See Table 6 for complete service west of Savanna.
+
+[table 10] Cedar Rapids-Ottumwa-Excelsior Springs-Kansas City
+at: 0.48 0.58 0.82 0.83
+date: 1948-02-22
+clock: Central
+cols: 197 103-3 | 8-108
+kind 197 = Mixed
+Mix. ⊡ | ^ | ⊡
+AM AM | ^ LEAVE] (Central time.) [ARRIVE | PM
+†330 †745 | 0 Cedar Rapids {+ ♁ rail-auto} | 655p
+f400 f807 | 9 Fairfax | f632p
+f410 816 | 12 Walford | 624p
+f440 830 | 19 Amana | 611p
+f454 844 | 26 South Amana | 558p
+f505 852 | 29 Conroy {♁} | 551p
+615 909 | 34 Williamsburg {+ ♁} | 539p
+f630 921 | 40 Parnell {♁} | 528p
+f710 934 | 46 North English {♁} | 514p
+f730 954 | 54 Webster | 459p
+815 1010 | 62 Sigourney {+ ♁} | 444p
+f830 1025 | 68 Hayesville | 430p
+f850 1044 | 77 Hedrick {♁} | 415p
+f920 1053 | 81 Highland | 405p
+f944 f1105 | 86 Rutledge {♁} | f355p
+1000 1112 | 89 ar Ottumwa, Sherman St. {+} lv | 345p
+AM 1119 | 90 ar Ottumwa, Jefferson St. {+} lv | 330p
+. 1140 | 90 lv Ottumwa, Jefferson St. ar | 322p
+. 1146 | 89 lv Ottumwa, Sherman St. ar | 316p
+. 125p | 138 Seymour {+ ♁} | 200p
+. 253p | 185 Galt {+ ♁} | 1236p
+. 338p | 210 Chillicothe {+ ♁} | 1150
+. 525p | 263 Excelsior Springs {+ ♁} | 1005
+. 640p | 296 Kansas City {+ ♁ rail-auto} {(Union Station.)} | †900
+. PM | ^ ARR.] [LVE. | AM
