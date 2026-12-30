@@ -1,0 +1,61 @@
+format: 2
+page: rail_1210
+printed: 1200
+kind: timetable, stations
+company: Southern Iowa Railway Company
+
+[signs]
+† = Daily, except Sunday.
+
+[skipped] lists of officers; map of the Southern Iowa Railway Co. and connections; advertisement for freight routing
+
+[note] Southern Iowa Railway TRACK CONNECTIONS. At Albia, Ia.—With Wabash R.R. and M. & St L. Ry. At Moravia, Ia.—With Wabash R.R. At Trask, Ia.—With C. M. St. P. & Pac. R.R. At Centerville, Ia.—With C. B & Q. R.R. and C. R. I. & P. Ry.
+[note] Route your freight to Centerville, Albia and Moravia over the S. Ia. Ry. Co. Fast through service from all points in the United States. Rates same as other lines. Freight terminals on paved streets in the heart of the business sections.
+
+[table Southern Iowa] Southern Iowa Railway, stations
+at: 0.80 0.48 0.95 0.64
+date: 1948-03
+clock: -
+cols: | -
+note #1 = Freight Service only. (printed sideways)
+| 4.7 Appanoose | .
+| 0 Centerville | .
+| 4.7 Dennis | .
+| 6.4 Rosebrook | .
+| 9.7 Maine | .
+| 10.0 Trask | .
+| 11.6 Meadows | .
+| 13.3 Moravia | .
+| 15.5 Wayside | .
+| 18.3 Hilton | .
+| 19.9 Selection | .
+| 21.9 So. Number Three | .
+| 23.6 Rizerville | .
+| 24.6 Albia (M. & St. L. and Wabash) | .
+| 25.5 Albia (C. B. & Q.) | .
+
+[note] The Toledo, Angola & Western Railway Company (October, 1947), General Office—Toledo, O. Operated for Carload Freight service only between Vulcan (Toledo), Hickok and Silica, O. (10.5 miles). Connections with all Toledo Trunk Lines at Vulcan (Toledo) thru the Toledo Terminal Railroad, except New York Central, which has direct connection at Vulcan.
+
+[note] Tama & Toledo Railroad (March, 1948), General Office—Security Building, Cedar Rapids, Ia. Operates Freight and Express Service between Toledo, Ia., and Tama, Ia. Through Freight billing with Chicago, Milwaukee, St Paul & Pacific R.R., Chicago & North Western Ry. Miles operated 3½ miles.
+
+[note] Craig Mountain Railway (March, 1948). Winchester, Idaho, to Craig Junction, Idaho (5.9 miles). Operated for freight service only. Connections.—At Craig Junction—With Camas Prairie R.R., Northern Pacific and Union Pacific R.R.
+
+[note] Manchester and Oneida Railway (January 18, 1948). Trains leave Manchester †8 25 a.m., †12 10, †4 00 p.m., arrive Oneida¹ (8.14 miles), 9 05 a.m., 12 35, 4 30 p.m. Returning, leave Oneida †9 20 a.m., †12 45, †4 30 p.m., arrive Manchester 9 45 a.m. 1 05, 4 55 p.m. †Daily, except Sunday. Connections.—¹With Chicago, Milwaukee, St. Paul & Pacific R.R. and Chicago Great Western Ry. Central time.
+
+[table said] Manchester-Oneida
+from: note
+company: Manchester and Oneida Railway
+date: 1948-01-18
+clock: Central
+cols: - - -
+†825 †1210p †400p | lv Manchester
+905 1235p 430p | 8.14 ar Oneida ¹
+
+[table said] Oneida-Manchester
+from: note
+company: Manchester and Oneida Railway
+date: 1948-01-18
+clock: Central
+cols: - - -
+†920 †1245p †430p | lv Oneida ¹
+945 105p 455p | ar Manchester
