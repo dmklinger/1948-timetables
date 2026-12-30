@@ -1,0 +1,83 @@
+format: 2
+page: rail_0655
+printed: 645
+kind: timetable
+company: Chicago & Illinois Midland Railway Company
+text: General Offices: Springfield, Ill. Chicago Office: 140 South Dearborn Street, Chicago 3, Ill.
+
+[signs]
+* = Daily.
+f = Flag stop.
++ = Coupon stations.
+♁ = Telegraph stations.
+▲ = Freight service only is available between Peoria and Pekin.
+
+[note] STANDARD - Central time.
+[note] Note ▲ - Freight service only is available between Peoria and Pekin.
+[note] Avoid heavily congested Terminals to expedite movement of your freight. Route via Chicago and Illinois Midland Railway through Peoria-Springfield-Taylorville Gateways. Modern power and equipment guarantee fast and dependable service.
+[note] Connections and Junction Points: Atchison, Topeka & Santa Fe Ry., Pekin. Baltimore & Ohio R.R., Springfield, Taylorville. Chicago & Northwestern Ry., Barr, Peoria. Chicago, Burlington & Quincy R.R., Peoria. Chicago, Rock Island & Pacific R.R., Peoria. Cleveland, Cincinnati, Chicago & St. Louis Ry., Pekin, Peoria. Gulf, Mobile & Ohio R.R., Auburn, Pekin, Peoria, Petersburg, Springfield. Illinois Central R.R., Cimic, Havana, Pekin, Peoria, Springfield. Illinois Terminal R.R. System, Peoria, Springfield. Minneapolis & St. Louis Ry., Peoria. New York Central System, Pekin, Peoria. New York, Chicago & St. Louis R.R., Peoria. Peoria & Pekin Union Ry., Pekin, Peoria. Peoria Terminal Co., Pekin, Peoria. Pennsylvania R.R., Peoria. Springfield Terminal Ry., Springfield. Toledo, Peoria & Western R.R., Peoria. Wabash Railroad, Springfield, Taylorville.
+[skipped] list of officers; traffic department; agencies
+
+[table CIM] Peoria, Pekin and Springfield
+at: 0.51 0.19 0.91 0.59
+date: 1947-10
+clock: Central
+cols: 7 5 | 6 8
+note 7,5,6,8 = See Note ▲ (printed across the rows Peoria to Pekin). AM and PM are printed beside the times.
+~ | 0 Peoria | ~
+~ | 9.3 Pekin | ~
+~ | ^ LEAVE] [ARRIVE | ~
+*330p *930 | 9.3 Pekin {+ ♁} | 920 320p
+- - | 10.7 Crescent | - -
+f344p f944 | 11.7 Powerton | f914 f314p
+f346p f946 | 13.1 Stoehrs | f912 f312p
+f352p f952 | 18.2 Parkland | f906 f306p
+356p 956 | 21.2 Manito {+ ♁} | 901 301p
+f400p f1000 | 24.0 Union | f856 f256p
+404p 1004 | 25.9 Forest City {+ ♁} | 853 253p
+f408p f1008 | 28.8 Bishop | f848 f248p
+413p 1013 | 32.0 Topeka {+ ♁} | 843 243p
+f418p f1018 | 35.2 Eckard | f838 f238p
+f420p f1020 | 36.1 Cimco Farm | f836 f236p
+f428p f1028 | 37.8 Quiver | f828 f228p
+434p 1034 | 40.2 arr Havana {+ ♁} lve | 824 224p
+434p 1034 | 40.2 lve Havana arr | 824 224p
+f440p f1040 | 44.2 Kelsey | f813 f213p
+f442p f1042 | 46.0 Long Branch | f811 f211p
+f445p f1045 | 48.8 Conover | f807 f207p
+448p 1048 | 50.7 Kilbourne {+ ♁} | 804 204p
+455p 1055 | 54.9 Oakford {+ ♁} | 757 157p
+502p 1102 | 58.6 Atterbury {♁} | 750 150p
+f507p f1107 | 62.3 Hill Top | f744 f144p
+512p 1112 | 64.4 Petersburg {+ ♁} | 739 139p
+f519p f1119 | 68.4 Tice | f728 f128p
+526p 1126 | 72.7 Athens {+ ♁} | 721 121p
+f529p f1129 | 74.5 Barr {♁} | f718 f118p
+532p 1132 | 76.0 Cantrall {♁} | 715 115p
+f537p f1137 | 79.6 Andrew | f709 f109p
+- - | Shops {♁} | - -
+545p 1145 | 85.2 ar Springfield {+ ♁} lv | *700 *100p
+
+[table CIM2] Springfield-Cimic
+at: 0.51 0.59 0.91 0.64
+clock: Central
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Springfield (Via I. C. R.R.) | .
+. | 15.98 Cimic | .
+
+[table CIM3] Compro-Taylorville
+at: 0.51 0.64 0.91 0.81
+clock: Central
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Compro | .
+. | 4.2 Auburn | .
+. | 5.7 Beechley | .
+. | 7.5 Cimic | .
+. | 11.5 Pawnee | .
+. | 16.3 Sicily | .
+. | 18.5 Humphrey | .
+. | 20.5 Kincaid | .
+. | 23.8 Callaway | .
+. | 28.4 Taylorville | .

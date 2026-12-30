@@ -1,0 +1,85 @@
+format: 2
+page: rail_0657
+printed: 647
+kind: timetable
+company: Waterloo, Cedar Falls & Northern Railroad
+
+[signs]
+* = Daily.
+⊡ = Freight service only between Aladdin and Waterloo, and between Cedar Falls and Normal.
+
+[note] STANDARD - Central time.
+[note] AM and PM are printed beside the times (ditto marks repeat them).
+[note] Total Mileage, 140.
+[note] Matters pertaining to freight claims should be addressed to Traffic Manager. Matters pertaining to car accounts should be addressed to Superintendent.
+[note] CONNECTIONS. At Waterloo Cedar Falls and Waverly: with Chicago Great Western Ry., Illinois Central R.R. and Chicago, Rock Island & Pacific R.R. At La Porte City and Center Point: with Chicago, Rock Island & Pacific R.R. At Cedar Rapids: with Chicago, Milwaukee, St. Paul & Pacific R.R., Chicago & North Western Ry., Chicago, Rock Island & Pacific R.R., Illinois Central R.R. and Cedar Rapids and Iowa City Ry.
+[note] This company owns and operates the only freight belt railway in the city of Waterloo and vicinity, reaching all the important manufacturing plants and connecting with all trunk lines; has many fine factory sites and offers special advantages to parties desiring to locate.
+[skipped] list of officers; map of the line and connections
+
+[table WCF1] Waterloo, La Porte City Vinton, Cedar Rapids
+at: 0.09 0.58 0.62 0.72
+date: 1948-03
+clock: Central
+reads: down
+cols: | - 4 - 18 20
+kind #1,#3 = Bus
+| Aladdin {⊡} | . . . . .
+| 0 lve Waterloo {Bus_mile_0} | *650 *945 *130p *355p *640p
+| Washburn {Bus_mile_7.48} | 704 . 144p . .
+| 8.72 Gilbertville | . 1012 . 422p 707p
+| 16.46 La Porte City {Bus_mile_15.49} | 715 1025 155p 435p 720p
+| Vinton {Bus_mile_34.63} | 740 . 220p . .
+| 26.48 Brandon | . 1045 . 455p 740p
+| 32.63 Cheney | . 1056 . 506p 751p
+| 35.89 Urbana | . 1101 . 511p 756p
+| 41.64 Center Point | . 1111 . 521p 806p
+| 47.76 Lafayette | . 1121 . 531p 816p
+| 53.22 Robins | . 1131 . 541p 826p
+| 58.45 Shaver | . - . - -
+| 59.28 arr Cedar Rapids {Bus_mile_68.87} | 855 1145 335p 555p 840p
+
+[table WCF2] Cedar Rapids, Vinton, La Porte City, Waterloo
+at: 0.09 0.72 0.62 0.85
+date: 1948-03
+clock: Central
+reads: down
+cols: | - 15 - 19 21
+kind #1,#3 = Bus
+| 0 lve Cedar Rapids {Bus_mile_0} | *910 *120p *355p *625p *1005p
+| .83 Shaver | . - . - -
+| 6.06 Robins | . 135p . 640p 1020p
+| 11.52 Lafayette | . 145p . 650p 1030p
+| 17.64 Center Point | . 154p . 659p 1039p
+| 23.39 Urbana | . 204p . 709p 1049p
+| 26.65 Cheney | . 209p . 714p 1054p
+| 32.80 Brandon | . 220p . 725p 1105p
+| Vinton {Bus_mile_34.24} | 1040 . 525p . .
+| 42.82 La Porte City {Bus_mile_53.38} | 1105 240p 550p 745p 1125p
+| 50.56 Gilbertville | . 253p . 758p 1138p
+| Washburn {Bus_mile_61.39} | 1116 . 601p . .
+| 59.28 arr Waterloo {Bus_mile_68.87} | 1130 320p 615p 825p 1205
+| Aladdin {⊡} | . . . . .
+
+[table WCF3] Waterloo and Waverly
+at: 0.62 0.59 0.94 0.68
+date: 1948-03
+clock: Central
+cols: 37 35 | 36 38
+. AM | ^ LEAVE] [ARRIVE | AM .
+*115p *840 | 0 Waterloo | 1145 400p
+137p 902 | 5.85 County | 1125 340p
+142p 907 | 7.88 Farmer | 1120 335p
+155p 920 | 13.32 Denver | 1107 322p
+206p 931 | 18.43 Rust | 1055 310p
+220p 945 | 22.09 Waverly | *1045 *300p
+. AM | ^ ARRIVE] [LEAVE | AM .
+
+[table WCF4] Waterloo and Cedar Falls
+at: 0.09 0.86 0.94 0.91
+date: 1948-03
+clock: Central
+cols: | -
+[note] Bus and Street Car service between Waterloo and Cedar Falls. Frequent Bus service is provided from 5 30 a.m. until 1 00 next a.m., daily. One route via Highway 218. One route via Rainbow Drive through Cedar Heights. Street car service providing three round trips daily in the a.m., three in the p.m.
+| Waterloo | .
+| Cedar Falls | .
+| Normal {⊡} | .
