@@ -1,0 +1,248 @@
+format: 2
+page: rail_1003
+printed: 993
+kind: timetable
+company: The Milwaukee Road
+text: Travel Light - Check Your Surplus Luggage.
+text: Branch Lines in Montana and North Dakota.
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+f = stops on signal to take or leave passengers
+■ = Mixed train
+◇ = Freight service only
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+
+[note] Box advertisement: The Pioneer Limited between Chicago, Milwaukee, St. Paul, Minneapolis. Leaves late, Arrives early.
+
+[note] See Table 2 for connections at Harlowton.
+[table 54] Harlowton-Lewistown-Great Falls-Agawam
+at: 0.08 0.155 0.51 0.52
+date: 1948-02-22
+clock: Mountain
+cols: 403 195 117 | 118 196 404
+kind 403,195,196,404 = freight
+kind 117,118 = motor car
+note 117 rows Manchester to Fairfield = Motor. (printed sideways; no times)
+note 118 rows Manchester to Fairfield = Motor. (printed sideways; no times)
+. . AM | ^ (Mountain time.) | PM . .
+. . *715 | 0 lve. Harlowton {+ ♁} arr. | 1130p . .
+. . f730 | 8 Wright | f1104p . .
+. . f742 | 15 Oka | f1052p . .
+. . f754 | 22 Judith Gap {♁} | f1038p . .
+. . 804 | 27 Garneill | 1025p . .
+. . 818 | 34 Straw {+ ♁} | 1010p . .
+. . f828 | 39 Sipple | f958p . .
+. [195] 837 | 44 Moore {+ ♁} | 949p . .
+. Fht. f854 | 53 Glengarry | f931p Fht. .
+. AM 915 | 63 ar. Lewistown, Mont. {+ ♁} lv. | 910p PM .
+. ‡1000 925 | 63 lve. Lewistown, Mont. arr. | 900p 100p .
+. - f935 | 69 McDonnell | f842p - .
+. f1030 939 | 70 Hanover | f838p f1235p .
+. f1050 f948 | 75 Amherst | f828p f1215p .
+. - f953 | 78 Ware | f822p - .
+. f1110 959 | 81 Danvers | 816p f1150 .
+. - f1017 | 90 Hoosac | f758p - .
+. 1201p 1031 | 96 Denton {+} | 746p 1105 .
+. f1225p 1043 | 102 Coffee Creek {+} | 734p f1043 .
+. - f1052 | 107 Arrow Creek | f726p - .
+. - f1112 | 118 Pownal | f701p - .
+. 150p 1136 | 130 Square Butte | 641p 900 .
+. 210p 1150 | 137 Geraldine {+} | 630p 825 .
+. f230p 1209p | 149 Montague | 603p f745 .
+. f250p 1224p | 158 Shonkin | 552p f715 .
+. - f1237p | 165 Big Sag | f541p - .
+. f325p 1244p | 169 Highwood {+} | 535p 630 .
+[403] f345p 1258p | 176 Waltham | 523p f610 .
+Fht. - f123p | 186 Salem | f459p - Fht
+AM 444p f146p | 196 Falls Yard | f444p †500 PM
+†900 PM 200p | 199 Great Falls {+ ♁ rail-auto} | *435p AM 350p
+- . PM | 207 Manchester | PM . -
+- . . | 212 Vaughn | . . -
+f955 . . | 219 Dracut | . . f300p
+f1015 . . | 224 Ashuelot | . . f245p
+1045 . . | 234 Fairfield | . . 220p
+1110 . . | 244 Eastham Junction | . . 140p
+1145 . . | 252 Choteau {+} | . . 115p
+1205p . . | 258 Farmington | . . 1255p
+1225p . . | 265 Agawam {♁} | . . 1235p
+PM . . | ^ ARRIVE] [LEAVE | . . †PM
+
+[note] See Table 54 for connections at Lewistown.
+[table 55] Lewistown-Hilger-Winifred
+at: 0.52 0.16 0.93 0.355
+date: 1948-02-22
+clock: Mountain
+cols: - | -
+kind #1,#2 = Bus
+†1100 | 0 lv. Lewistown {+ ♁} (M.T.) ar. | 430p
+. | 6 Baxter | .
+1135 | 11 Brooks | 410p
+1200{Noon} | 17 Hilger | 345p
+. | 22 Roy Junction | .
+1230p | 27 Moulton | 320p
+1250p | 30 Christina | 310p
+110p | 37 Suffolk | 250p
+130p | 44 arr. Winifred {♁} lve. | †230p
+
+[note] See Table 54 for connections at Lewistown.
+[table 56] Lewistown-Roy
+at: 0.52 0.36 0.93 0.47
+date: 1948-02-22
+clock: Mountain
+cols: - | -
+kind #1,#2 = Bus
+†1030 | 0 lv. Lewistown {+ ♁} (M.T.) ar. | 400p
+1105 | 11 Brooks | 330p
+1130 | 17 Hilger | 310p
+1210p | 30 Armells | 240p
+1235p | 38 Fergus | 215p
+100p | 44 arr. Roy {♁} lve. | †200p
+
+[note] See Table 54 for connections at Lewistown.
+[table 57] Lewistown-Winnett
+at: 0.52 0.47 0.93 0.61
+date: 1948-02-22
+clock: Mountain
+cols: ■292 | ■291
+kind 292,291 = mixed
+†945 | 0 lv. Lewistown {+ ♁} (M.T.) ar. | 500p
+f1005 | 9 Dunlap | f431p
+1050 | 10 Heath | 420p
+f1100 | 13 Orange | f340p
+f1115 | 15 Piper | f331p
+1131 | 21 Forest Grove | 315p
+1150 | 29 Becket | 255p
+1210p | 36 Grass Range {+ ♁} | 240p
+1235p | 47 Teigen | 215p
+100p | 59 arr. Winnett {+ ♁} lve. | †150p
+
+[table 58] Three Forks-Bozeman Hot Springs-Bozeman
+at: 0.52 0.61 0.93 0.755
+date: 1948-02-22
+clock: Mountain
+cols: ■593 | ■592
+kind 593,592 = mixed
+†200 | 0 lv. Three Forks {+} (M.T.) ar. | 1245
+238 | 12 Manhattan | 1208
+330 | 27 Bozeman Hot Spgs. | f1050p
+f338 | 30 Blackwood | f1040p
+f343 | 31 Potter | f1035p
+f349 | 32 Balmont | f1025p
+f352 | 34 Matthews | f1020p
+f358 | 35 Patterson | f1015p
+415 | 39 arr. Bozeman {+ ♁} lve. | ‡1000p
+. | 63 Menard {◇} | .
+
+[note] See Table 2 for connections at Ortonville.
+[table 59] Ortonville-Fargo
+at: 0.08 0.53 0.51 0.735
+date: 1948-02-22
+clock: Central
+cols: 463 | 464
+kind 463,464 = mixed
+Mixed. | ^ LEAVE] (Cent. time.) [ARRIVE | Mixed.
+†945 | 0 Ortonville {+ ♁} | 230p
+1030 | 13 Clinton {♁} | 145p
+1100 | 20 Graceville {+ ♁} | 100p
+f1115 | 26 Collis | f1230p
+1130 | 31 Dumont {♁} | 1210p
+1220p | 38 Wheaton {♁} | 1150
+100p | 47 White Rock, S.D. {♁} | 1052
+f115p | 51 Blackmer, N.D. | f1040
+135p | 57 Fairmount {♁} | 1025
+f155p | 63 Tyler | f945
+245p | 71 Wahpeton {♁} | 915
+345p | 85 Abercrombie {♁} | 815
+f400p | 90 Enloe | f803
+430p | 95 Christine {♁} | 750
+f440p | 98 Lithia | f735
+500p | 102 Hickson {♁} | 725
+520p | 107 Wild Rice | 710
+630p | 117 arr. Fargo {+ ♁} lve. | †645
+
+[note] See Note ▲. NOTE ▲ - Bus operated during Yellowstone Park season. (bus columns are blank)
+[note] Steam service is provided in either direction between Three Forks and Gallatin Gateway in connection with the OLYMPIAN HIAWATHA or COLUMBIAN trains whenever required for the handling of special equipment or for a number of passengers exceeding the seating capacity of the busses.
+[table 60] Three Forks-Gallatin Gateway (Yellowstone)
+at: 0.52 0.755 0.93 0.895
+date: 1948-02-22
+clock: Mountain
+cols: - - - 593 | 592 - - -
+kind #1,#2,#3,#5,#6,#7 = Bus
+kind 593,592 = mixed
+. . . ■AM | ^ (Mountain time.) | ■AM . . .
+. . . †200 | 0 lve. Three Forks {+} arr. | 1245 . . .
+. . . f215 | 4 Carpenter | f1230 . . .
+. . . f222 | 6 Logan | f1224 . . .
+. . . 238 | 12 Manhattan | 1208 . . .
+. . . f251 | 16 Camp Creek | f1136p . . .
+. . . f254 | 17 Belgrade Junction | - . . .
+. . . f303 | 20 Holland | f1115p . . .
+. . . f315 | 24 West Gallatin | f1105p . . .
+. . . 330 | 27 arr. Bozeman Hot Spgs. lve. | f1050p . . .
+. . . AM | 27 lve. Bozeman Hot Spgs. arr. | ‡PM . . .
+. . . . | 30 Atkins | . . . .
+. . . . | 32 Gallatin Gateway | . . . .
+. . . . | ^ ARRIVE] [LEAVE | . . . .
+
+[note] Table 60a has no times printed.
+[table 60a] Belgrade Junction-Belgrade
+at: 0.52 0.895 0.93 0.93
+date: 1948-02-22
+clock: Mountain
+cols: - | -
+. | 0 lve. Belgrade Junction (M.T.) arr. | .
+. | 5 arr. Belgrade lve. | .
+
+[table 61] McLaughlin-New England
+at: 0.08 0.735 0.51 0.94
+date: 1948-02-22
+clock: Mountain
+cols: 305 | 306
+†100p | 0 lv. McLaughlin {+ ♁} ar. | 1210p
+f120p | 9 Maple Leaf | f1150
+140p | 17 Selfridge | 1130
+f205p | 27 Chadwick | f1105
+222p | 35 Shields {♁} | 1050
+242p | 44 Freda | f1030
+257p | 51 Raleigh {♁} | 1015
+320p | 61 Brisbane | 950
+335p | 68 Leith {♁} | 935
+359p | 79 Elgin | f911
+415p | 84 New Leipzig {♁} | 859
+432p | 91 Bentley {♁} | 844
+f445p | 97 Watrous | f830
+505p | 104 Mott {+ ♁} | 815
+530p | 116 Regent {+ ♁} | 745
+600p | 126 Havelock | 720
+620p | 134 arr. New England {+ ♁} lve. | †700
+
+[note] See Table 2 for connections at Roscoe.
+[table 62] Roscoe-Linton
+at: 0.52 0.93 0.93 0.975
+date: 1948-02-22
+clock: Central
+cols: ■805 | ■806
+kind 805,806 = mixed
+†900 | 0 lve. Roscoe (C.T.) arr. | 115p
+940 | 11 Hosmer | 1250p
+1010 | 18 Hillsview | 1220p
+1110 | 26 Eureka | 1150
+1135 | 37 Greenway | 1030
+1150 | 38 Madra, S.D. | 1020
+1210p | 45 Zeeland, N.D. | 1000
+1250p | 54 Hague | 920
+130p | 65 Strasburg | 835
+200p | 75 arr. Linton lve. | †800
+
+[table 62a] Bonner Junction-Cottonwood
+at: 0.52 0.905 0.93 0.95
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Bonner Junction | .
+. | 26 Sunset | .
+. | 40 Cottonwood | .

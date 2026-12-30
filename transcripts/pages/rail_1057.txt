@@ -1,0 +1,234 @@
+format: 2
+page: rail_1057
+printed: 1047
+kind: timetable, equipment
+company: Minneapolis, St. Paul & Sault Ste. Marie Railroad
+text: Condensed Time and Train Equipment - Continued
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+§ = Sunday only.
+a = will handle passengers at Lake Villa when stop is made at coal shed
+b = stops on flag to take passengers for Superior or Duluth and beyond
+c = flag stop Sunday - regular stop week-days
+d = stops to leave passengers from Chicago and beyond
+e = C. & N. W. Station, Canal and Madison Streets
+f = stops on flag
+g = stops on signal to take or leave passengers for or from Milwaukee, Chicago, Duluth and Superior and beyond
+h = stops on flag to take passengers for Chicago and beyond
+i = C. & N. W. Station 8th Street and Ogden Avenue
+j = C. & N. W. Station, South 5th Avenue West
+k = Saturday only
+l = will stop on flag to receive passengers for Chicago between May 30 and September 3
+n = Lake Front Station, foot of Wisconsin Avenue
+o = stops on flag to take passengers for Milwaukee, Chicago and beyond
+p = Grand Central Station, Harrison and Wells
+t = Soo Line Station, Winter Street and Ogden Avenue
+u = regular stop May 1 to November 1 - flag stop November 1 to May 1
+v = Soo Line Station, Superior Street and 6th Avenue, West
+x = will stop to let off passengers from Duluth, Superior and beyond and from stations north of Owen and north of Spencer
+y = will stop to leave passengers from Chicago between May 30 and September 3.
+z = See table No. 16 for trains between Neenah and Menasha - connection is also made by auto-bus.
+‡ (printed like a colon, two dots) = Stops on flag to take or leave passengers for or from Spencer and beyond.
+● = Stops on flag to take or leave passengers for or from Twin Cities and beyond.
+þ = Arrives G. N. Ry. Station in Minneapolis.
+⊡ = Stops on flag to take passengers for Chicago and beyond and to leave passengers from points north or west of Spencer.
+√ = Stops to discharge revenue passengers from Eau Claire and beyond.
+♯ = Motor bus service between Gladstone and Escanaba.
++ = Coupon stations
+♁ = Telegraph stations.
+▲ = Frequent bus service between Eau Claire and Chippewa Falls.
+■ = Service from and to Milwaukee is via Kenosha Motor Coach Lines - Electric between Milwaukee and Waukesha.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD - Central time.
+
+[table CDS] CHICAGO-MILWAUKEE-DULUTH-SUPERIOR
+at: 0.11 0.18 0.52 0.32
+clock: Central
+cols: 511 17 405-513 | 512-514 18 510-406
+company: Chicago and North Western (columns 511, 405-513, 512-514, 510-406); Soo Line (columns 17, 18)
+= Daily Service. (Central time.)
+note 511 = C. & N.W. 511
+note 17 = Soo 17
+note 405-513 = C. & N.W. 405-513
+note 512-514 = C. & N.W. 512-514
+note 18 = Soo 18
+note 510-406 = C. & N.W. 510-406
+PM PM PM | ^ LEAVE] [ARRIVE | AM AM AM
+e630p p550p e1100p | Chicago | e630 p745 e815
+---
+n722p ■800p n100 | lv Milwaukee ar | n545 ■600 n545
+---
+950p . . | lv Madison ar | 305 . .
+---
+. . 1254p | ar Hayward lv | 430p . .
+---
+. 543 . | ar Stone Lake lv | . 810p .
+. g601 . | ar Stanbery lv | . g753p .
+- u626 951 | ar Gordon lv | 637p u730p -
+√625 f639 1002 | ar Solon Springs lv | 622p f718p -
+i725 t733 i1110 | ar Superior lv | i520p t625p i835p
+j745 v810 j1130 | Duluth | j500p v600p j815p
+AM AM AM | ^ ARRIVE] [LEAVE | PM PM PM
+
+[note] Tickets issued for Soo Line trains will be honored on Chicago and North Western Line trains and vice versa. For optional honoring arrangements, see Table 4.
+[equipment] Soo Line - Trains Nos. 17 and 18. Daily
+Standard 8-Section Dining-Lounge-Sleeper (AIR-CONDITIONED) | Chicago and Duluth
+Coaches (AIR-CONDITIONED) | Chicago and Duluth
+
+[table CMTA] CHICAGO-MILWAUKEE-TWIN CITIES AND ASHLAND
+at: 0.11 0.40 0.52 0.53
+clock: Central
+cols: 17-5 1 | 6-18 2
+= (Grand Central Station.)
+*550p *115 | lv Chicago (C. T.) ar | 745 950p
+850p 450 | lv Waukesha ar | 444 628p
+---
+■800p . | lv Milwaukee ar | ■600 ■724p
+---
+1016p 635 | Fond du Lac | 323 457p
+1108p 730 | Oshkosh | 233 410p
+1139p 759 | Neenah | 210 345p
+125 1015 | Stevens Point | 1237 205p
+220 1110 | Marshfield | 1138p 103p
+---
+815 . | ar Ashland lv | 600p .
+---
+725 400p | ar St. Paul lv | *635p *830
+805 þ455p | ar Minneapolis lv | *555p *735
+
+[equipment] Trains Nos. 1, 2, 17-5 and 6-18. Daily.
+Standard Drawing-room Sleeper (AIR-CONDITIONED) | Chicago and Twin Cities | Nos. 17-5, 6-18
+Standard 8-Section, 2-Compartment, 1-D.R. Sleeper (AIR-CONDITIONED) | Chicago and Ashland | Nos. 17-5, 6-18
+Dining-Lounge Car (AIR-CONDITIONED) | Chicago and Owen | Nos. 17-5, 6-18
+Coaches (AIR-CONDITIONED) | Chicago-Twin Cities and Ashland | Nos. 17-5, 6-18
+Coach-Cafe (AIR-CONDITIONED) | Chicago-St. Paul | Nos. 1-2
+
+[table CMSSM] CHICAGO-MILWAUKEE-SAULT STE. MARIE. (The Milwaukee Rd. between Chicago and Pembine.)
+at: 0.11 0.64 0.52 0.76
+clock: Central
+cols: 9-8 | 7-2
+= (Union Station.)
+*740p | lv Chicago (C.T.) (Mlw. Rd.) ar | 650
+915p | lv Milwaukee ar {ditto} | 455
+1212 | lv Green Bay (Washington St) ar {ditto} | 140
+325 | ar Pembine lv {ditto} | 1040p
+522 | lv Pembine (Soo Line) ar | 1010p
+♯700 | lv Gladstone lv {ditto} | ♯845p
+1025 | lv Trout Lake lv {ditto} | 518p
+1145 | ar Sault Ste. Marie lv {ditto} | *350p
+
+[equipment] Chicago-Milwaukee-Sault Ste. Marie
+Through 12-Section Drawing-room Sleeper (AIR-CONDITIONED) | between Chicago and Sault Ste. Marie
+Diner | between Chicago and Milwaukee, Pembine and Sault Ste. Marie (AIR-CONDITIONED)
+Coaches | between Chicago and Pembine, Pembine and Sault Ste. Marie
+
+[table 1] CHICAGO-ST. PAUL-MINNEAPOLIS.
+at: 0.53 0.13 0.89 0.93
+date: 1948-02-01
+clock: Central
+cols: 17 17-5 1 | 2 6-18 18
+= (Central time.)
+= (Grand Central Station.)
+PM PM AM | ^ | PM AM AM
+*550p *550p *115 | 0 lv Chicago {+ ♁ rail-auto} ar | 950p 745 745
+616p 616p 147 | 10.9 lv Forest Park {+ ♁} lv | 916p 706 706
+628p 628p 159 | 17.0 Schiller Park {♁} | 903p 655 655
+- - f- | 20.2 Orchard Place {♁} | f- - x-
+- - f209 | 22.8 Des Plaines | f854p - x645
+‡647p ‡647p 218 | 29.9 Wheeling {♁} | 846p ‡636 ‡636
+- - 231 | 34.4 Prairie View {♁} | c839p - x629
+- - 242 | 40.0 Mundelein {+ ♁} | 827p - x622
+- - 253 | 45.5 Gray's Lake {♁} | 816p - x616
+a718p a718p 309 | 51.0 Lake Villa {♁} | 806p 609 609
+726p 726p 320 | 55.3 Antioch, Ill. {+ ♁} | 750p 556 556
+- - f326 | 58.3 Trevor, Wis. {+ ♁} | f744p - x550
+y736p y736p f330 | 61.1 Silver Lake {♁} | c736p l- lx
+758p 758p 356 | 72.7 Burlington {+ ♁} | 719p 533 533
+- - 405 | 77.7 Honey Creek | - - x524
+- - - | 80.6 Midway | - - x521
+- - - | 82.7 Lake Beulah | - - x-
+bd bd 423 | 86.2 Mukwonago {+} | 656p ⊡- ⊡-
+832p 832p 439 | 97.7 ar Waukesha {+} lv | 639p 459 459
+---
+= (Kenosha Motor Coach Lines - Electric.)
+PM PM . | ^ | PM AM AM
+*800p *800p . | 0 lv Milwaukee ar | 724p 600 600
+833p 833p . | 17 ar Waukesha lv | *652p *527 *527
+PM PM . | ^ | PM AM AM
+---
+850p 850p 450 | 97.7 lv Waukesha {♁} ar | 628p 444 444
+- - f506 | 106.6 Sussex {+ ♁} | f615p - x433
+- - f513 | 110.8 Colgate | f609p - x428
+- - - | 117.7 Rugby Junction {♁} | - - x421
+bd● bd● 531 | 122.6 Slinger {♁} | 551p h● hx
+- - 542 | 129.5 Allenton {♁} | 543p - x407
+- - - | 134.3 Marsh | 536p - x402
+- - f554 | 138.3 Theresa {♁} | 531p - x358
+- - 602 | 142.8 Lomira {+ ♁} | 524p - x353
+- - f609 | 147.1 Byron {+ ♁} | - - x347
+1016p 1016p 635 | 156.1 Fond du Lac {+ ♁} | 457p 323 323
+- - - | 164.0 Van Dyne | - - x250
+1108p 1108p 730 | 174.3 Oshkosh {+ ♁ rail-auto} | 410p 233 233
+- - f739 | 178.3 Winnebago {♁} | f357p - x222
+1139p 1139p 759 | 186.4 lv Neenah {+ ♁} lv | 345p 210 210
+---
+z- z- z- | 188.4 lv Menasha {+} lv | z- z- z-
+---
+- - 821 | 199.4 Dale | 322p - x145
+- - 833 | 207.3 Fremont {♁} | 311p - x136
+- - 847 | 213.4 Weyauwega {+ ♁} | 301p - x127
+1231 1231 901 | 220.8 Waupaca {+ ♁} | 249p 118 118
+- - 913 | 227.4 Sheridan {♁} | f236p - x106
+- - 924 | 233.6 Amherst {♁} | 228p - x1258
+- - 929 | 235.3 Amherst Junction {+} | 224p - x1256
+- - 940 | 241.6 Custer | 215p - x1248
+- - f946 | 243.8 Stockton {♁} | f212p - x1245
+115 115 955 | 249.2 ar Stevens Point {+ ♁} lv | 205p 1237 1237
+125 125 1015 | 249.2 lv Stevens Point ar | 150p 1222 1222
+145 145 1032 | 260.2 Junction City {+ ♁} | 133p 1203 1203
+- - 1040 | 264.6 Milladore {♁} | 128p - -
+- - f1045 | 267.7 Sherry | f123p - -
+- - 1052 | 272.5 Auburndale {♁} | 116p - -
+- - f1059 | 277.1 Hewitt | f109p - -
+220 220 1110 | 281.1 Marshfield {+ ♁} | 103p 1138p 1138p
+231 231 1122 | 289.8 ar Spencer {+ ♁} lv | 1247p 1117p 1117p
+255 255 1135 | 289.8 lv Spencer ar | 1240p 1055p 1055p
+- - f1145 | 297.0 Riplinger {♁} | 1231p - -
+319 319 1201p | 308.6 ar Owen {+ ♁} lv | 1215p 1030p 1030p
+---
+AM . . | ^ | . . PM
+733 . . | 461.9 ar Superior {+} lv | . . 625p
+810 . . | 469.1 ar Duluth {+ rail-auto} lv | . . *600p
+AM . . | ^ | . . PM
+---
+. 345 1208p | 308.6 lv Owen ar | 1208p 1010p .
+. - 1213p | 310.5 Withee {+ ♁} | 1205p - .
+. f401 1225p | 320.5 Thorpe {+ ♁} | 1153 953p .
+. 410 1235p | 327.2 Stanley {+ ♁} | 1143 942p .
+. - 1244p | 332.6 Boyd {♁} | 1133 - .
+. - 1255p | 338.7 Cadott {♁} | 1125 - .
+. 450 112p | 350.7 ar Chippewa Falls {+} lv | 1110 908p .
+---
+. ▲ ▲ | Eau Claire | ▲ ▲ .
+= (Freight Service only.)
+= (See Note ▲)
+---
+. 450 112p | 350.7 lv Chippewa Falls {♁} ar | 1110 908p .
+. - f135p | 362.1 Albertville | f1045 - .
+. 525 145p | 369.0 Colfax {+ ♁} | 1036 833p .
+. - 158p | 379.4 Wheeler {+ ♁} | 1021 - .
+. f547 208p | 386.2 Boyceville {+ ♁} | 1012 f810p .
+. 554 216p | 391.1 Glenwood-Downing {+ ♁} | 1004 803p .
+. - 228p | 399.3 Emerald Station {+ ♁} | 953 - .
+. - 236p | 404.4 Cylon {♁} | 946 - .
+. - f242p | 408.3 Jewett | f940 - .
+. 627 253p | 413.5 New Richmond {+ ♁} | 934 735p .
+. - 304p | 421.2 Somerset, Wis {♁} | 921 - .
+. - 338p | 440.2 North St. Paul {♁} | 852 o654p .
+. - f343p | 443.0 Gloster {♁} | f846 - .
+. 725 400p | 448.7 ar St. Paul {+ ♁ rail-auto} lv | *830 *635p .
+. 805 þ455p | 459.6 Minneapolis {+ ♁ rail-auto} {Milwaukee Rd. Sta.} | *735 *555p .
+. AM PM | ^ ARRIVE] [LEAVE | AM PM .

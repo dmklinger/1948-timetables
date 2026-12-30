@@ -1,0 +1,174 @@
+format: 2
+page: rail_1058
+printed: 1048
+kind: timetable
+company: Minneapolis, St. Paul & Sault Ste. Marie Railroad
+text: Lines West of St Paul and Minneapolis
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+f = Stops on flag.
+s = Stops Sunday only.
+x = Stops to let off passengers from Twin Cities or beyond.
+y = Stops to leave revenue passengers from Thief River Falls and points north and west.
+z = Regular stop week-days; flag stop Sunday.
+⊡ = Trains arrive at and depart from Milwaukee Rd. station, Third Avenue South and Washington.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] STANDARD - Central time.
+[note] DEPOTS. Chicago: Grand Central Station, South Wells and Harrison Streets. St. Paul: Union Station, foot of Sibley Street. Minneapolis: Milwaukee Rd. Station, 3d and Washington Avenues, South. Duluth: Superior Street and 6th Avenue, West. Superior: Corner Winter Street and Ogden Avenue. Winnipeg: Main Street and Higgins Avenue.
+
+[table 2] TWIN CITIES TO POINTS IN MINNESOTA AND NORTH DAKOTA.
+at: 0.11 0.17 0.59 0.82
+date: 1947-09-07
+clock: Central
+cols: 107 3 109 105 | 106 110 108 4
+= (Central time.)
+. PM PM AM | ^ LEAVE] [ARRIVE | PM AM . AM
+. *935p *800p †740 | 0 St. Paul {+ ♁ rail-auto} | 620p 800 . 715
+. 1025p 840p 835 | 10.9 lv Minneapolis {+ ⊡ ♁ rail-auto} ar | 515p 722 . 630
+. - - 917 | 27.9 Hamel | f422p - . -
+. - - 928 | 33.7 Loretto {+ ♁} | 412p - . -
+. - - 936 | 38.9 Rockford {♁} | 400p - . -
+. 1133p - 950 | 48.9 Buffalo {+ ♁} | 340p y624 . -
+. - - 1003 | 56.8 Maple Lake {+ ♁} | 324p y614 . -
+. - - 1013 | 63.1 Annandale {+ ♁} | 310p y607 . -
+. 1205 1013p 1025 | 68.0 South Haven {+ ♁} | 257p - . -
+. - - 1035 | 73.2 Kimball {+ ♁} | 249p - . -
+. - - 1044 | 78.6 Watkins {+ ♁} | 240p - . -
+. - - 1055 | 85.5 Eden Valley {+ ♁} | 231p y537 . -
+. - 1049p 1109 | 94.8 Paynesville {+ ♁} | 217p y526 . 420
+. - - 1122 | 101.7 Regal {♁} | f202p - . -
+. - - 1128 | 105.7 Georgeville | f157p - . -
+. - - 1133 | 109.9 Belgrade {+ ♁} | 151p y508 . -
+. - - 1142 | 116.7 Brooten {+ ♁} | 140p y500 . f351
+. - - 1155 | 124.5 Sedan | 128p - . -
+. ‖130 ‖1132p ‖1205p | 132.6 ar Glenwood {+ ♁} lv | 115p *440 . 330
+. 145 . 1225p | 132.6 lv Glenwood ar | ‖1255p . . ‖315
+. . PM . | ^ | . AM . .
+. - . 1239p | 141.5 Lowry {♁} | 1239p . . -
+. - . 1249p | 147.2 Farwell {+ ♁} | 1227p . . -
+. - . 1257p | 151.6 Kensington {+ ♁} | 1219p . . -
+. - . 107p | 157.4 Hoffman {+ ♁} | 1210p . . -
+. - . 119p | 164.9 Barrett {+ ♁} | 1158 . . -
+. 245 . 132p | 171.8 Elbow Lake {+ ♁} | 1145 . . 210
+. - . 144p | 178.6 Wendell {+ ♁} | 1137 . . -
+. - . 159p | 188.7 Nashua {+ ♁} | 1122 . . -
+. - . 210p | 195.6 Tenney, Minn. {♁} | 1111 . . -
+. 325 . 218p | 202.9 Fairmount, N.D. {+ ♁} | 1100 . . 125
+. 405 . 245p | 217.1 Hankinson {+ ♁} | 1035 . . 1255
+. - . 258p | 224.8 Mantador {♁} | 1018 . . -
+. 433 . 313p | 235.1 Wyndmere {+ ♁} | 1003 . . 1219
+. - . 329p | 247.0 McLeod {♁} | 946 . . -
+. - . f341p | 256.6 Venlo | f933 . . -
+. - . f346p | 260.4 Anselm | f928 . . -
+. AM . . | ^ | . . PM .
+. ‖525 . 400p | 268.8 ar Enderlin {+ ♁} lv | †915 . . 1130p
+†645 555 . . | 268.8 lv Enderlin ar | . . 325p ‖1105p
+. . . PM | ^ | AM . . .
+f656 - . . | 276.8 Lucca {♁} | . . 310p -
+707 - . . | 282.0 Fingal {+ ♁} | . . 300p -
+f716 - . . | 287.7 Cuba {♁} | . . 250p -
+740 650 . . | 298.7 Valley City {+ ♁} | . . 230p 1018p
+800 - . . | 312.4 Rogers {+ ♁} | . . 213p -
+810 - . . | 318.3 Leal {+ ♁} | . . 202p -
+822 - . . | 326.5 Wimbledon {+ ♁} | . . 150p -
+832 - . . | 332.7 Courtenay {+ ♁} | . . 139p -
+844 750 . . | 342.3 Kensal {+ ♁} | . . 125p -
+905 - . . | 355.3 Bordulac {+ ♁} | . . 105p -
+920 830 . . | 364.0 Carrington {+ ♁} | . . 1250p 855p
+f933 - . . | 371.6 Lemert | . . f1235p -
+945 - . . | 379.1 Cathay {+ ♁} | . . 1224p -
+955 - . . | 384.8 Emrick {♁} | . . 1215p -
+1007 908 . . | 391.4 Fessenden {+ ♁} | . . 1205p 815p
+1017 - . . | 397.8 Manfred {♁} | . . 1154 -
+1030 930 . . | 408.0 ar Harvey {+ ♁} lv | . . 1140 750p
+1045 945 . . | 408.0 lv Harvey ar | . . 1120 735p
+1100 - . . | 417.2 Martin {+ ♁} | . . 1100 -
+1112 1008 . . | 424.4 Anamoose {+ ♁} | . . 1049 712p
+1140 1020 . . | 431.1 Drake {+ ♁} | . . 1038 700p
+1153 - . . | 439.0 Balfour {+ ♁} | . . 1006 -
+1205p - . . | 448.4 Bergen {+ ♁} | . . 952 -
+1212p - . . | 454.2 Voltaire {♁} | . . 943 -
+1225p 1105 . . | 459.3 Velva {+ ♁} | . . 932 608p
+1235p - . . | 465.3 Sawyer {+ ♁} | . . 923 -
+f1244p - . . | 471.5 Logan | . . f914 -
+100p 1155 . . | 480.5 Minot {+ ♁} | . . †900 525p
+PM . . . | ^ | . . AM .
+. z1207p . . | 488.1 Burlington {+ ♁} | . . . z515p
+. z1222p . . | 498.1 Foxholm {+ ♁} | . . . z502p
+. z1236p . . | 506.5 Carpio {+ ♁} | . . . z451p
+. z1251p . . | 515.8 Donnybrook {♁} | . . . z438p
+. 115p . . | 530.4 Kenmare {+ ♁} | . . . 420p
+. 137p . . | 542.5 Bowbells {+ ♁} | . . . 358p
+. 150p . . | 552.0 Flaxton {+ ♁} | . . . 344p
+. 220p . . | 561.8 Portal {+ ♁} | . . . *320p
+. PM . . | ^ ARRIVE] [LEAVE | . . . PM
+
+[table 3] ST. PAUL-MINNEAPOLIS TO WINNIPEG.
+at: 0.60 0.17 0.97 0.65
+date: 1947-07
+clock: Central
+cols: 65 105-71 109 | 110 54-106 64
+= (Central time.)
+. AM PM | ^ | AM PM .
+. †740 *800p | 0 lv St. Paul {+ ♁ rail-auto} ar | 800 620p .
+. 835 840p | 10.9 lv Minneapolis {+ ⊡ ♁ rail-auto} ar | 722 515p .
+. 917 - | 27.9 Hamel | - f422p .
+. 950 - | 48.9 Buffalo {+ ♁} | y624 340p .
+. 1003 - | 56.8 Maple Lake {+ ♁} | y614 324p .
+. 1013 - | 63.1 Annandale {+ ♁} | y607 310p .
+. 1025 1013p | 68.0 South Haven {+ ♁} | - 257p .
+. 1044 - | 78.6 Watkins {+ ♁} | - 240p .
+. 1055 - | 85.5 Eden Valley {+ ♁} | y537 231p .
+. 1109 1049p | 94.8 Paynesville {+ ♁} | y526 217p .
+. 1133 - | 109.9 Belgrade {+ ♁} | y508 151p .
+. 1142 - | 116.7 Brooten {+ ♁} | y500 140p .
+. ‖1205p ‖1132p | 132.6 ar Glenwood {+} lv | 440 115p .
+. 500p 1142p | 132.6 lv Glenwood {♁} ar | ‖430 ‖1140 .
+. f523p - | 142.6 Forada {+ ♁} | - 1110 .
+. f533p 1208 | 149.2 Alexandria {+ ♁} | 406 1055 .
+. 545p 1218 | 156.3 Carlos {♁} | - 1010 .
+. 553p - | 161.6 Miltona {♁} | - 1000 .
+. f606p 1237 | 169.1 Parker's Prairie {+ ♁} | 337 935 .
+. f616p - | 175.8 Almora | - 910 .
+. f628p 1255 | 182.6 Henning {+ ♁} | 318 850 .
+. 655p - | 191.7 Ottertail {+ ♁} | - 825 .
+. 709p - | 198.5 Richville | - 810 .
+. 718p - | 204.1 Dent {♁} | - 800 .
+. 733p - | 213.2 Vergas {♁} | - 735 .
+. 803p 157 | 226.1 Detroit Lakes (Detroit) {+ ♁} | 221 710 .
+. f815p - | 233.6 Westbury | - 610 .
+. f825p - | 238.1 Callaway {+ ♁} | 157 600 .
+. f837p - | 246.8 Ogema {+ ♁} | 143 541 .
+. f846p x232 | 252.4 Waubun {+ ♁} | 134 525 .
+. 900p 243 | 261.6 ar Mahnomen {+ ♁} lv | 122 †500 .
+. . 256 | 261.6 lv Mahnomen ar | 108 . .
+. PM . | ^ | . AM .
+. . 308 | 270.2 Bejou {♁} | 1256 . .
+. . 318 | 276.8 Winger {+ ♁} | 1245 . .
+. . 335 | 286.1 Erskine {+ ♁} | 1231 . .
+PM . . | ^ | . . AM
+. . 349 | 296.1 Brooks {+ ♁} | 1214 . .
+†430p . 400 | 303.1 Plummer {+ ♁} | 1203 . 817
+445p . - | 311.1 Hazel | - . 806
+500p . 420 | 318.8 ar Thief River Falls {+ ♁} lv | 1140p . †755
+. . 440 | 318.8 lv Thief River Falls ar | 1120p . .
+PM . . | ^ | . . AM
+. . 505 | 336.7 Newfolden {♁} | 1050p . .
+. . 521 | 347.4 Strandquist {+ ♁} | 1035p . .
+. . 530 | 354.3 Karlstad {+ ♁} | 1025p . .
+. . 540 | 361.3 Halma {+ ♁} | 1015p . .
+. . 559 | 367.3 Lake Bronson {+ ♁} | 955p . .
+. . 615 | 378.0 Lancaster {+ ♁} | 940p . .
+. . 626 | 385.6 Orleans {+ ♁} | 928p . .
+. . 645 | 398.9 ar Noyes {+ ♁} lv | *910p . .
+. . 720 | 399.0 Emerson (Can. P. Ry.) {+} | 855p . .
+. . 915 | 464.0 Winnipeg (Can. P. Ry.) {+} {ditto} | *655p . .
+. . AM | ^ ARRIVE] (C.T.) [LEAVE | PM . .

@@ -1,0 +1,43 @@
+{"schema":1,"page":"rail_1056","scan":"work/pages/rail_1056.jpeg","book":"Official Guide of the Railways, April 1948","head":[
+{"line":1,"key":"format","text":"2"},
+{"line":2,"key":"page","text":"rail_1056"},
+{"line":3,"key":"printed","text":"1046"},
+{"line":4,"key":"kind","text":"timetable, equipment"},
+{"line":5,"key":"company","text":"Soo Line"},
+{"line":6,"key":"text","text":"The Mountaineer between Chicago and the North Pacific Coast through the Canadian Rockies"}],"signs":[
+{"line":9,"sign":"»","text":"ditto (the day above)"},
+{"line":10,"sign":"Sat","text":"Saturday (example day)"},
+{"line":11,"sign":"Mon","text":"Monday (example day)"},
+{"line":12,"sign":"Tue","text":"Tuesday (example day)"},
+{"line":13,"sign":"Wed","text":"Wednesday (example day)"},
+{"line":14,"sign":"Thu","text":"Thursday (example day)"}],"tables":[
+{"line":16,"type":"table","id":"Mountaineer","layout":"columns","title":"The Mountaineer, Chicago and the North Pacific Coast","head":[
+{"line":17,"key":"at","text":"0.32 0.77 0.73 0.90"},
+{"line":18,"key":"date","text":"June 29 to September 3"},
+{"line":19,"key":"clock","text":"Central (C.T.); Mountain (M.T.) west of Minneapolis through Field; Pacific (P.T.) at Vancouver and Seattle"}],"signs":[],"columns":[{"head":"Ex","side":"left"},{"head":"-","side":"left"},{"head":"-","side":"right"},{"head":"Ex","side":"right"}],"about":[
+{"line":21,"what":"kind","columns":["Ex"],"text":"example day"},
+{"line":22,"what":"name","columns":["#2","#3"],"text":"The Mountaineer"}],"rows":[
+{"line":23,"type":"text","text":"From CHICAGO June 29 to Sept. 3."},
+{"line":24,"type":"text","text":"From VANCOUVER July 2 to Sept. 1."},
+{"line":25,"type":"stop","stop":{"at":"lv","name":"Chicago (C. T.) (C. & N. W.)","at_right":"ar"},"middle":"lv Chicago (C. T.) (C. & N. W.) ar","bars":2,"cells":[{"c":0,"raw":"Sat","t":"sign","signs":["Sat"]},{"c":1,"raw":"1230p","t":"time","h":12,"m":30,"pm":true,"min":750},{"c":2,"raw":"305p","t":"time","h":3,"m":5,"pm":true,"min":905},{"c":3,"raw":"Sat","t":"sign","signs":["Sat"]}]},
+{"line":26,"type":"stop","stop":{"at":"lv","name":"Milwaukee","at_right":"ar","ditto":true},"middle":"lv Milwaukee ar {ditto}","bars":2,"cells":[{"c":0,"raw":"»","t":"sign","signs":["»"]},{"c":1,"raw":"200p","t":"time","h":2,"m":0,"pm":true,"min":840},{"c":2,"raw":"115p","t":"time","h":1,"m":15,"pm":true,"min":795},{"c":3,"raw":"»","t":"sign","signs":["»"]}]},
+{"line":27,"type":"stop","stop":{"at":"lv","name":"St. Paul (Soo Line)","at_right":"ar"},"middle":"lv St. Paul (Soo Line) ar","bars":2,"cells":[{"c":0,"raw":"»","t":"sign","signs":["»"]},{"c":1,"raw":"935p","t":"time","h":9,"m":35,"pm":true,"min":1295},{"c":2,"raw":"640","t":"time","h":6,"m":40,"pm":false,"min":400},{"c":3,"raw":"»","t":"sign","signs":["»"]}]},
+{"line":28,"type":"stop","stop":{"at":"lv","name":"Minneapolis (C. T.)","at_right":"ar"},"middle":"lv Minneapolis (C. T.) ar","bars":2,"cells":[{"c":0,"raw":"»","t":"sign","signs":["»"]},{"c":1,"raw":"1025p","t":"time","h":10,"m":25,"pm":true,"min":1345},{"c":2,"raw":"555","t":"time","h":5,"m":55,"pm":false,"min":355},{"c":3,"raw":"»","t":"sign","signs":["»"]}]},
+{"line":29,"type":"stop","stop":{"at":"ar","name":"Calgary (M. T.) (Can. Pac.)","at_right":"lv"},"middle":"ar Calgary (M. T.) (Can. Pac.) lv","bars":2,"cells":[{"c":0,"raw":"Mon","t":"sign","signs":["Mon"]},{"c":1,"raw":"720","t":"time","h":7,"m":20,"pm":false,"min":440},{"c":2,"raw":"715p","t":"time","h":7,"m":15,"pm":true,"min":1155},{"c":3,"raw":"Thu","t":"sign","signs":["Thu"]}]},
+{"line":30,"type":"stop","stop":{"at":"ar","name":"Banff","at_right":"lv"},"middle":"ar Banff lv","bars":2,"cells":[{"c":0,"raw":"»","t":"sign","signs":["»"]},{"c":1,"raw":"1015","t":"time","h":10,"m":15,"pm":false,"min":615},{"c":2,"raw":"445p","t":"time","h":4,"m":45,"pm":true,"min":1005},{"c":3,"raw":"»","t":"sign","signs":["»"]}]},
+{"line":31,"type":"stop","stop":{"at":"ar","name":"Lake Louise","at_right":"lv"},"middle":"ar Lake Louise lv","bars":2,"cells":[{"c":0,"raw":"»","t":"sign","signs":["»"]},{"c":1,"raw":"1135","t":"time","h":11,"m":35,"pm":false,"min":695},{"c":2,"raw":"335p","t":"time","h":3,"m":35,"pm":true,"min":935},{"c":3,"raw":"»","t":"sign","signs":["»"]}]},
+{"line":32,"type":"stop","stop":{"at":"ar","name":"Field (M. T.)","at_right":"lv"},"middle":"ar Field (M. T.) lv","bars":2,"cells":[{"c":0,"raw":"»","t":"sign","signs":["»"]},{"c":1,"raw":"100p","t":"time","h":1,"m":0,"pm":true,"min":780},{"c":2,"raw":"210p","t":"time","h":2,"m":10,"pm":true,"min":850},{"c":3,"raw":"»","t":"sign","signs":["»"]}]},
+{"line":33,"type":"stop","stop":{"at":"ar","name":"Vancouver (P. T.)","at_right":"lv"},"middle":"ar Vancouver (P. T.) lv","bars":2,"cells":[{"c":0,"raw":"Tue","t":"sign","signs":["Tue"]},{"c":1,"raw":"825","t":"time","h":8,"m":25,"pm":false,"min":505},{"c":2,"raw":"645p","t":"time","h":6,"m":45,"pm":true,"min":1125},{"c":3,"raw":"Wed","t":"sign","signs":["Wed"]}]},
+{"line":34,"type":"stop","stop":{"at":"ar","name":"Victoria (C. P. S.S.)","at_right":"lv"},"middle":"ar Victoria (C. P. S.S.) lv","bars":2,"cells":[{"c":0,"raw":"»","t":"sign","signs":["»"]},{"c":1,"raw":"330p","t":"time","h":3,"m":30,"pm":true,"min":930},{"c":2,"raw":"115p","t":"time","h":1,"m":15,"pm":true,"min":795},{"c":3,"raw":"»","t":"sign","signs":["»"]}]},
+{"line":35,"type":"stop","stop":{"at":"ar","name":"Seattle (P. T.)","at_right":"lv"},"middle":"ar Seattle (P. T.) lv","bars":2,"cells":[{"c":0,"raw":"»","t":"sign","signs":["»"]},{"c":1,"raw":"930p","t":"time","h":9,"m":30,"pm":true,"min":1290},{"c":2,"raw":"830","t":"time","h":8,"m":30,"pm":false,"min":510},{"c":3,"raw":"»","t":"sign","signs":["»"]}]}],"sides":2,"cols_line":20,"uses":{"Mon":"Monday (example day)","Sat":"Saturday (example day)","Thu":"Thursday (example day)","Tue":"Tuesday (example day)","Wed":"Wednesday (example day)","»":"ditto (the day above)"}}],"notes":[
+{"line":37,"text":["The Mountaineer: Daily June 29 to September 3. Via Chicago and Northwestern Ry. Chicago-St. Paul. Soo Line St. Paul-Portal. Canadian Pacific Ry. Portal-Vancouver. Connecting with C. P. S.S. Line to and from Victoria and Seattle (ship)."],"table":0},
+{"line":45,"text":["For Reservations from Chicago apply to W. C. Lodge, Manager, Reservation Bureau, C. & N. W. Ry., 500 W. Madison Street, Chicago 6, Ill."],"table":0},
+{"line":46,"text":["For Reservations from St. Paul or Minneapolis apply to A. T. Erickson, G. P. A., Soo Line, Minneapolis 2, Minn."],"table":0},
+{"line":47,"text":["C.T. = Central time; M.T. = Mountain time; P.T. = Pacific time."],"table":0},
+{"line":48,"text":["For \"SOO-DOMINION\" ALL YEAR SERVICE (except June 29 to September 3) see page 1045."],"table":0}],"equipment":[
+{"line":38,"title":"The Mountaineer","rows":[
+{"line":39,"cells":["Standard Drawing-room, Compartment, Bedroom and Section Sleepers and Tourist Sleeping Cars","Between Chicago and Vancouver"]},
+{"line":40,"cells":["Standard Drawing-room, Compartment and Section Sleepers and Tourist Sleeping Cars","From and to St. Paul-Minneapolis"]},
+{"line":41,"cells":["Coaches","Chicago-St. Paul; St. Paul-Vancouver"]},
+{"line":42,"cells":["Dining Car Service","Chicago-Vancouver"]},
+{"line":43,"cells":["Open-top Observation Cars","through the Mountains"]}],"table":0}],"fares":[],"skipped":[],"format":2,"signs_at":[8]}

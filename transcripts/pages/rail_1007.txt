@@ -1,0 +1,126 @@
+format: 2
+page: rail_1007
+printed: 997
+kind: timetable, stations
+company: Copper Range Railroad Company; White Sulphur Springs & Yellowstone Park Railway Co.; Marinette, Tomahawk & Western Railroad Company; Mason City and Clear Lake Railroad
+text: "The Copper Country Route"
+
+[signs]
+♁ = Telegraph station.
+
+[skipped] map of the Copper Range Railroad and its connections; lists of officers of the four companies
+
+[note] Copper Range: General Offices - Houghton, Mich.
+[note] Copper Range Connections: 1 With Duluth, South Shore & Atlantic Ry. and Mineral Range R.R. 2 With Chicago, Milwaukee, St. Paul and Pacific R.R.
+
+[table CR] Copper Range Railroad
+at: 0.48 0.23 0.96 0.475
+date: 1948-03
+company: Copper Range Railroad Company
+cols: - - | - - -
+note #1,#2 rows Salmon Trout to Freda = Operated for Freight Service only.
+note #3,#4 rows Salmon Trout to Freda = Operated for Freight Service only.
+. . | 0 Gay | . . .
+. . | 16.9 Calumet Junction | . . .
+. . | 18.8 Laurium | . . .
+. . | 18.9 Calumet | . . .
+. . | 21.3 Lake Linden | . . .
+---
+. . | 31.0 Senter | . . .
+---
+. . | 28.2 Dollar Bay | . . .
+. . | 31.6 Hancock | . . .
+. . | 32.0 Houghton1 {♁} | . . .
+. . | 37.0 Atlantic | . . .
+. . | 38.5 Mill Mine | . . .
+---
+. . | 43.9 Salmon Trout | . . .
+. . | 46.9 Stanwood | . . .
+. . | 48.1 Edgemere | . . .
+. . | 48.5 Beacon Hill | . . .
+. . | 49.2 Freda | . . .
+---
+. . | 39.6 South Range | . . .
+. . | 39.7 Baltic | . . .
+. . | 42.5 Painesdale | . . .
+. . | 48.8 Toivola | . . .
+. . | 50.7 Stonington | . . .
+. . | 53.1 Donken | . . .
+. . | 57.4 Twin Lakes | . . .
+. . | 58.2 Lake Roland | . . .
+. . | 60.5 Winona | . . .
+. . | 71.5 Lake Mine | . . .
+. . | 74.1 McKeever2 {♁} | . . .
+
+[note] White Sulphur Springs & Yellowstone Park: General Offices - White Sulphur Springs, Mont. (President: 29 Broadway, New York; Treasurer: Union Station Bldg, Chicago 6.)
+[note] STANDARD - Mountain time.
+[note] Connection. - At Ringling - With Chic. Mil. St. Paul & Pac. R.R.
+
+[table WSS] White Sulphur Springs-Ringling
+at: 0.11 0.73 0.51 0.89
+date: 1948-03
+clock: Mountain
+company: White Sulphur Springs & Yellowstone Park Railway Co.
+cols: 3 1 | 2 4
+† = Daily, except Sunday
+f = stops on signal
+k = Saturday only.
+▲ = Motor coach.
+♁ = Telegraph stations.
+▲ ▲ | ^ LEAVE] [ARRIVE | ▲ ▲
+k600p †620 | 0 White Sulphur Springs {♁} (return Mls 22.8) | 820 740p
+- f635 | 5.7 Catlin (return Mls 17.1) | f808 -
+- f638 | 7.3 Calkins (return Mls 15.5) | f805 -
+- f653 | 14.4 St. Charles (return Mls 8.4) | f752 -
+- f700 | 18.1 Dorsey (return Mls 4.7) | f746 -
+645p 720 | 22.8 arr. Ringling {♁} lve. (return Mls 0) | †735 k655p
+---
+. 1144 | 153 arr. Butte lve. (C. M. St. P. & P.) | 723p .
+---
+. 458 | 295 arr. Miles City lve. (C. M. St. P. & P.) | 1245 .
+---
+. 1035p | 994 arr. Minneapolis lve. | 915 .
+. 1125p | 1004 arr. St. Paul lve. (C. M. St. P. & P.) | 800 .
+
+[note] Marinette, Tomahawk & Western: General Office - Tomahawk, Wisconsin. March, 1948. Main Line Division. - From Tomahawk1 to Kings (3.6 miles). Tomahawk1 to Wisconsin Dam (6 miles). Operated for freight service only.
+[note] Soo Division. - From Tomahawk1 to Bradley2 (5.4 miles). Operated for freight service only.
+[note] CONNECTIONS. 1 With Chicago, Milwaukee, St. Paul & Pacific R.R. 2 With Minneapolis St. Paul & Sault Ste. Marie R.R.
+
+[note] Mason City and Clear Lake Railroad (Operated by Electricity for Freight - Passenger Service by Bus.) General Offices - Mason City, Ia.
+[note] Mason City Connections. - 1 With C. M. St. P. & P. R.R., M. & St L. Ry. C. G. W. Ry., C. & N. W. Ry. and C. R. I. & P. R.R.
+
+[table MCCL] Mason City-Clear Lake
+at: 0.52 0.78 0.96 0.86
+date: 1948-03
+clock: Central
+company: Mason City and Clear Lake Railroad
+reads: down
+cols: | 1 7 9 11 15 17 19 23 25
+* = Daily
+a = daily, except Sunday and holidays
+b = daily, except Saturday, Sunday and holidays.
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9 = Bus
+| ^ (C.T.) LEAVE | AM AM AM PM PM PM PM PM PM
+| 0 Mason City1 | *710 *900 *1045 *100p a215p *400p *505p *620p *910p
+| 2.5 Clear Lake Jn. | 717 907 1052 107p 222p 407p 512p 627p 917p
+| 5.5 Emery | 723 913 1058 113p 228p 413p 518p 633p 923p
+| 10.5 arr. Clear Lake | 731 921 1106 121p 236p 421p 526p 641p 931p
+| ^ | AM AM AM PM PM PM PM PM PM
+
+[table MCCL2] Clear Lake-Mason City
+at: 0.52 0.86 0.96 0.93
+date: 1948-03
+clock: Central
+company: Mason City and Clear Lake Railroad
+reads: down
+cols: | 2 6 8 10 14 16 18 20 24 26
+* = Daily
+a = daily, except Sunday and holidays
+b = daily, except Saturday, Sunday and holidays.
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Bus
+| ^ LEAVE | AM AM AM AM PM PM PM PM PM PM
+| Clear Lake | *640 *750 *1000 *1120 a145p *315p b400p *430p *550p *815p
+| Emery | 648 758 1008 1128 153p 323p 416p 438p 558p 823p
+| Clear Lake Jn. | 654 804 1014 1134 159p 329p 422p 444p 604p 829p
+| arr. Mason City | 701 811 1025 1141 206p 336p 429p 451p 611p 836p
+| ^ | AM AM AM AM PM PM PM PM PM PM

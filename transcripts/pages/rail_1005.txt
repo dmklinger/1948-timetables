@@ -1,0 +1,274 @@
+format: 2
+page: rail_1005
+printed: 995
+kind: timetable
+company: The Milwaukee Road
+text: Courteous and Efficient Employees at Your Service Always
+text: Branch Lines in Washington and Wisconsin
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+c = Tuesday, Thursday and Saturday.
+f = Stops on signal to take or leave passengers.
+z = Monday only.
+♮ = Monday, Wednesday and Friday
+♯ = Mixed train.
+◇ = Freight service only.
+● = Arrives 8 40 a.m.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[note] See Table 85. (printed sideways beside Table 90)
+
+[table 80] Seattle-Port Angeles
+at: 0.09 0.17 0.44 0.29
+date: 1948-02-22
+clock: Pacific
+text: Rail tickets not honored on busses.
+cols: - - - - | - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+PM PM PM AM | ^ (Pacific time.) (8th and Stewart) | PM PM PM PM
+*620p *215p *1215p *800 | lve. Seattle {+ ♁} arr. | 1210p 425p 625p 1025p
+825p 420p 220p 1005 | Port Ludlow | 1015 230p 430p 835p
+---
+910p 505p 305p 1050 | ar. Port Townsend lv. | 915 130p 330p 740p
+---
+940p 523p 323p 1117 | Sequim {♁} | 900 120p 320p 715p
+1010p 555p 355p 1155 | ar Port Angeles {+ ♁} lv. | *815 *1245p *245p *635p
+PM PM PM AM | ^ | AM PM PM PM
+. . . . | Disque {◇} | . . . .
+
+[table 81] Bellingham-Lynden-Glacier
+at: 0.09 0.29 0.44 0.395
+cols: - - | - -
+note #1,#2,#3,#4 = Freight Service only.
+. . | 0 Bellingham | . .
+. . | 13 Goshen | . .
+. . | 17 Strandell | . .
+. . | 19 Hampton | . .
+. . | 25 Lynden | . .
+---
+. . | 25 Sumas | . .
+. . | 47 Glacier | . .
+
+[table 82] Tacoma-Cosmopolis-Hoquiam
+at: 0.44 0.17 0.73 0.375
+cols: - - | - -
+note #1,#2,#3,#4 = Freight Service only.
+. . | 0 Tacoma | . .
+. . | 3 Hillsdale | . .
+. . | 11 Frederickson | . .
+. . | 14 Loveland | . .
+. . | 19 Greendale | . .
+. . | 27 McKenna | . .
+. . | 34 Rainier | . .
+. . | 42 Offutt Lake | . .
+. . | 48 Maytown | . .
+. . | 58 Rochester | . .
+. . | 60 Helsing Junction | . .
+. . | 61 Independence | . .
+. . | 69 Cedarville | . .
+. . | 78 Saginaw | . .
+. . | 80 South Elma | . .
+. . | 90 South Montesano | . .
+. . | 92 Melbourne | . .
+. . | 99 Cosmopolis | . .
+. . | 101 Aberdeen | . .
+. . | 105 Hoquiam | . .
+
+[table 83] Cedar Falls-Enumclaw
+at: 0.09 0.40 0.44 0.51
+cols: - - - | - - -
+note #1,#2,#3,#4,#5,#6 = Freight Service only.
+. . . | 0 Cedar Falls | . . .
+. . . | 4 Bagley Junction | . . .
+. . . | 6 Selleck | . . .
+. . . | 11 Palmer | . . .
+. . . | 12 Bayne | . . .
+. . . | 14 Cumberland | . . .
+. . . | 15 Naco | . . .
+. . . | 17 Veazie | . . .
+. . . | 22 Enumclaw | . . .
+
+[table 84] Maytown-Chehalis-Raymond (Coast Division)
+at: 0.73 0.175 0.95 0.375
+date: 1948-02-22
+clock: Pacific
+cols: 963 | 964
+kind 963,964 = mixed
+. | ^ (Pacific time.) LEAVE] [ARRIVE | .
+. | 0 Maytown {♁} | .
+Mix. | 8 Essex | Mix.
+PM | 14 Centralia {+ ♁} | PM
+†430p | 17 Chehalis {+ ♁} | 320p
+. | 35 Dryad | .
+f545p | 36 Doty | f150p
+f600p | 42 Hilda | f130p
+f630p | 50 MacPhail | f100p
+f650p | 53 Sutico | f1245p
+f700p | 55 Firdale | f1230p
+f734p | 62 Willapa | f1210p
+755p | 66 Raymond {+ ♁} | †1201p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 85] Chicago-Milwaukee-Ripon-Berlin-Oshkosh
+at: 0.44 0.38 0.95 0.64
+date: 1948-02-22
+clock: Central
+cols: 737 733 23-35 23-37 55-31 | 30-10 36-14 8 738
+. . . PM AM | ^ (Central time.) (Union Station.) | . PM PM .
+. . †350p §350p †130 | 0 lve. Chicago {+ ♁} arr. | 1130 940p 1150p .
+. . . PM AM | ^ LEAVE] [ARRIVE | . PM PM .
+. . †535p §520p †655 | 85 Milwaukee {+ ♁} | 945 742p 1020p .
+. . 545p - 705 | 90 North Avenue {+} | 932 728p - .
+. . 552p - 712 | 93 North Milwaukee {♁} | 926 722p - .
+. . 602p - 723 | 100 Granville {♁} | f915 710p - .
+. . f611p - 734 | 105 Germantown {♁} | f908 659p - .
+. . - - 741 | 110 Richfield {♁} | - f651p - .
+. . - - f745 | 112 Rugby Junction | - - - .
+. . 630p 609p 752 | 117 Slinger {♁} | 850 638p 931p .
+. . 638p 617p 758 | 122 Hartford {+ ♁} | 840 623p 923p .
+. . - - 813 | 126 Rubicon {♁} | - f613p - .
+. . f701p - 822 | 131 Woodland {♁} | 822 606p - .
+. . 707p - 832 | 132 Iron Ridge {♁} | 818 603p 907p .
+. . 725p 643p 852 | 139 Horicon {+ ♁} | 805 552p 856p .
+. . f733p - 858 | 144 Burnett {♁} | - 532p - .
+. . - - f905 | 149 Atwater | - f524p - .
+♯ ♯ 757p 706p 918 | 154 Waupun {+ ♁} | 738 516p 832p ♯
+AM AM 809p 716p 930 | 161 Brandon {♁} | 725 459p 822p PM
+♮1000 c815 828p 727p 950 | 169 Ripon {+ ♁} | 710 446p 811p 210p
+1025 ●1140 - - 1005 | 175 Rush Lake {♁} | - 425p - 135p
+1045 1201p 855p 750p 1020 | 182 Berlin {+ ♁} | †640 †415p §750p †115p
+AM PM . PM AM | ^ ARRIVE] [LEAVE | . PM PM PM
+
+[table 85a] Ripon-Oshkosh
+at: 0.44 0.605 0.95 0.64
+date: 1948-02-22
+cols: - - - - - | - - - -
+note #3,#4,#5 = Freight Service only.
+note #6,#7 = Freight Service only.
+. . . . . | 169 Ripon | . . . .
+. . . . . | 176 Pickett | . . . .
+. . . . . | 179 Fisk | . . . .
+. . . . . | 188 Oshkosh | . . . .
+
+[note] Printed sideways beside the table: Rail tickets not honored on busses.
+[table 86] Tacoma-Ashford-Morton
+at: 0.09 0.52 0.44 0.825
+date: 1948-02-22
+clock: Pacific
+cols: - - | - -
+kind #1,#2,#3,#4 = Bus
+PM PM | ^ (Pacific time.) | AM PM
+*500p *200p | 0 lve. Tacoma {+ ♁} arr. | 1025 815p
+◇- ◇- | 3 Hillsdale {♁} | ◇- ◇-
+◇- ◇- | 7 Allison | ◇- ◇-
+◇- ◇- | 11 Frederickson {♁} | ◇- ◇-
+◇- ◇- | 18 Thrift | ◇- ◇-
+◇- ◇- | 21 Tanwax | ◇- ◇-
+◇- ◇- | 23 Kapowsin {♁} | ◇- ◇-
+◇- ◇- | 32 arr. Eatonville Junc. lve. | ◇- ◇-
+---
+◇- ◇- | 0 lve. Eatonville Junc. arr. | ◇- ◇-
+615p 315p | 1 Eatonville {♁} | 910 700p
+◇- ◇- | 5 arr. LaGrande lve. | 855 ◇-
+---
+◇- ◇- | 32 lve. Eatonville Junc. arr. | ◇- ◇-
+◇- ◇- | 39 New Reliance | ◇- ◇-
+650p 350p | 44 arr. Elbe lve. | ◇- 630p
+---
+◇- ◇- | 0 lve. Elbe arr. | ◇- ◇-
+◇- ◇- | 6 arr. Alder lve. | 845 ◇-
+---
+◇- ◇- | 44 lve. Elbe arr. | 835 ◇-
+◇- ◇- | 47 arr. Park Junction lve. | ◇- ◇-
+---
+◇- ◇- | 0 lve. Park Junction arr. | ◇- ◇-
+705p ◇- | 3 National | 820 ◇-
+710p ◇- | 5 arr. Ashford {♁} lve. {Mt. Rainier Park Sta.} | *815 ◇-
+PM . | ^ | AM .
+---
+◇- ◇- | 47 lve. Park Junction arr. | ◇- ◇-
+700p 400p | 51 Mineral {♁} | 820 615p
+◇- ◇- | 55 Divide | ◇- ◇-
+740p 425p | 64 Morton {♁} | *750 *545p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 87] Iron Ridge-Fond du Lac
+at: 0.09 0.825 0.44 0.955
+date: 1948-02-22
+clock: Central
+cols: - 23-35 55-31 | 30-10 36-14 8
+kind #1 = Bus
+kind 23-35,55-31,30-10,36-14,8 rows Iron Ridge to Fond du Lac = Bus
+. PM AM | ^ (Central time.) (Union Station.) | AM PM PM
+. †350p †130 | 0 lve. Chicago {+ ♁} arr. | 1130 940p 1150p
+. †535p 655 | 85 lve. Milwaukee {+ ♁} arr. | 945 742p 1020p
+PM Bus. Bus. | ^ | Bus. Bus. Bus.
+§910p †710p †835 | 132 lve. Iron Ridge {♁} arr. | 810 550p 905p
+925p 730p 900 | 139 Mayville {♁} | 745 525p 845p
+940p 750p 920 | 145 Knowles | 725 500p 830p
+945p 755p 925 | 148 Brownsville | 718 453p 825p
+950p 758p 928 | 150 South Byron | 715 450p 820p
+1020p 835p 1005 | 160 Fond du Lac {♁} | †645 †415p §755p
+PM PM AM | ^ ARRIVE] [LEAVE | AM PM PM
+
+[note] NOTE: A and B buses operated by Hiawatha Stage Line. Milwaukee Road tickets not honored.
+[note] A - Connects at Portage with train No. 101 The Afternoon Hiawatha.
+[note] B - Connects at Portage with train No. 6 The Morning Hiawatha.
+[table 88] Horicon-Portage
+at: 0.44 0.66 0.73 0.83
+date: 1948-02-22
+clock: Central
+cols: - 531 | 536 -
+kind #1,#4 = Bus
+kind 531,536 = mixed
+note #1 = A
+note #4 = B
+. ♯AM | ^ (Central time.) (Union Station.) | ♯PM .
+. †130 | 0 lve. Chicago {+ ♁} arr. | 940p .
+. 655 | 85 lve. Milwaukee {+ ♁} arr. | 742p .
+. †855 | 139 lve. Horicon {+ ♁} arr. | 515p .
+. 901 | 142 Minnesota Junction | 500p .
+PM 905 | 144 Rolling Prairie | 450p PM
+---
+*155p . | lv. Beaver Dam {+} (Hotel Rogers) ar. | . 116p
+---
+159p 915 | 148 Beaver Dam (Junc.) | 440p f113p
+213p 1000 | 155 Fox Lake | 340p 1257p
+225p 1030 | 159 Randolph {♁} | 300p 1244p
+236p 1050 | 165 Cambria {♁} | 230p 1233p
+258p 1115 | 174 Pardeeville {♁} | 200p 1215p
+315p 1146? | 183 Portage {+ ♁} | †130p *1156
+PM AM | ^ ARRIVE] [LEAVE | PM AM
+
+[table 89] Ripon-Winneconne
+at: 0.73 0.66 0.95 0.80
+date: 1948-02-22
+clock: Central
+cols: 835 | 834
+kind 835,834 = mixed
+♯ | ^ (Central time.) | ♯
+AM | ^ LEAVE] [ARRIVE | PM
+c815 | Ripon {+ ♁} | 210p
+840 | arr. Rush Lake lve. | 135p
+845 | 0 lve. Rush Lake {♁} arr. | 1130
+900 | 5 Waukau | 1105
+925 | 9 Omro | 1045
+950 | 15 Winneconne {♁} | c1030
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 90] Brandon-Markesan
+at: 0.44 0.87 0.73 0.955
+date: 1948-02-22
+clock: Central
+cols: 633 | 636
+kind 633,636 = mixed
+Mixed. | ^ (Central time.) | Mixed.
+♮950 | 0 lve. Brandon {♁} arr. | 1215p
+1005 | 5 Fairwater | 1155
+1030 | 12 arr. Markesan {♁} lve. | ♮1130

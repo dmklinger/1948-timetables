@@ -1,0 +1,238 @@
+format: 2
+page: rail_1006
+printed: 996
+kind: timetable
+company: Chicago, Milwaukee, St. Paul and Pacific R.R.
+text: The Milwaukee Road is the Shortest Route - Chicago to Seattle-Tacoma
+text: Branch Lines in Wisconsin
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+¶ = Daily, except Monday.
+§ = Sunday only
+a = Monday, Wednesday and Friday.
+e = Monday, Wednesday and Saturday only.
+f = Stops on signal to take or leave passengers.
+n = Tuesday only.
+◇ = Mixed train.
+▲ = Motor.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[note] STANDARD - Central time.
+[note] Advertisement: THE MILWAUKEE ROAD now offers double daily service, the Diesel operated Olympian Hiawatha and The Columbian (formerly The Olympian) electrically operated for 656 mountain miles. Chicago - Milwaukee - Twin Cities - Butte - Spokane - Seattle - Tacoma.
+[skipped] emblem of the heading
+
+[note] See Table 85 for connections at Granville.
+
+[table 91] Granville-North Lake
+at: 0.11 0.16 0.54 0.27
+date: 1948-02-22
+clock: Central
+cols: ◇333 | ◇332
+kind 333,332 = mixed
+. | ^ LEAVE] [ARRIVE | .
+a700 | 0 Granville {♁} | 1150
+730 | 4 Menomonee Falls {♁} | 1135
+745 | 8 Lannon {♁} | 1115
+830 | 11 Sussex | 1055
+845 | 12 West Sussex | 1040
+930 | 17 Merton {♁} | 1015
+945 | 20 North Lake {♁} | a1000
+. | ^ ARRIVE] [LEAVE | .
+
+[note] See Table 1 for connections at Portage.
+
+[table 92] Madison-Portage
+at: 0.11 0.275 0.54 0.405
+date: 1948-02-22
+clock: Central
+cols: 711 701 | 718 700
+kind 711,701,718,700 = motor
+▲ ▲ | ^ | ▲ ▲
+PM PM | ^ LEAVE] [ARRIVE | AM PM
+*1030p *200p | 0 Madison {+ ♁} | 805 605p
+1035p 207p | 1 Franklin Street {+} | 755 557p
+f1045p f217p | 5 Darwin | f741 f545p
+1054p 228p | 12 Windsor | 729 -
+1058p 232p | 13 DeForest {♁} | 726 526p
+1103p 236p | 16 Morrisonville {♁} | 720 522p
+1112p 245p | 20 Arlington {♁} | 713 515p
+1120p 252p | 25 Poynette {♁} | 703 506p
+1145p 315p | 37 Portage {+ ♁} | *640 *445p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[note] For connections at Wabasha see Table 1.
+
+[table 93] Wabasha-Chippewa Falls
+at: 0.54 0.16 0.97 0.30
+date: 1948-02-22
+clock: Central
+cols: 555 ◇561 | 506 ◇550
+kind 561,550 = mixed
+kind 555,506 = mixed
+. AM | ^ LEAVE] [ARRIVE | . PM
+◇ †200 | 0 Wabasha, Minn. {+} | ◇ 800p
+AM f215 | 4 Trevino, Wis {♁} | AM f715p
+†1145 305 | 19 Durand {♁} | 950 635p
+1205p 320 | 25 Red Cedar | †930 600p
+PM 345 | 30 Meridean | AM 546p
+. 405 | 37 Caryville | . 529p
+. f425 | 43 Porter's Mills | . f513p
+. 500 | 48 Eau Claire {♁} | . †500p
+. AM | 60 Chippewa Falls {♁} | . PM
+. . | ^ ARRIVE] [LEAVE | . .
+
+[note] See Table 1 for connections at Sparta.
+
+[table 94] Sparta-Viroqua-Chaseburg
+at: 0.11 0.405 0.54 0.545
+date: 1948-02-22
+clock: Central
+cols: 955 655 | 958 658
+kind 955,655,958,658 = mixed
+◇AM ◇AM | ^ LEAVE] [ARRIVE | ◇PM ◇PM
+a1000 †900 | 0 Sparta {+ ♁} | 250p 315p
+- f908 | 6 Leon | - f300p
+- 925 | 12 Melvina {♁} | - 245p
+- 955 | 19 Cashton {♁} | - 230p
+- f1005 | 22 Newry | - f215p
+. 1035 | 27 arr. Westby {♁} lve. | . 200p
+. 1115 | 35 arr. Viroqua {+ ♁} lve. | . †145p
+---
+1120 AM | 0 lv. Westby Junction arr. | 145p PM
+1150 . | 10 Coon Valley | 115p .
+1210p . | 16 Chaseburg | a1250p .
+PM . | ^ ARRIVE] [LEAVE | PM .
+
+[table 95] Red Cedar-Menomonie
+at: 0.54 0.31 0.97 0.39
+date: 1948-02-22
+clock: Central
+cols: ◇557 | ◇508
+kind 557,508 = mixed
+†1205p | 0 lve. Red Cedar arr. | 930
+f1220p | 3 Dunnville | f915
+1240p | 8 Downsville | 900
+115p | 17 arr. Menomonie {♁} lve. | †835
+
+[note] See Table 19 for connections at Brodhead.
+
+[table 98] Brodhead-New Glarus
+at: 0.11 0.545 0.54 0.605
+date: 1948-02-22
+clock: Central
+cols: ◇591 | ◇506
+kind 591,506 = mixed
+†830 | 0 lve. Brodhead {+ ♁} arr. | 215p
+910 | 7 Albany {♁} | 155p
+955 | 16 Monticello {♁} | 125p
+1020 | 23 arr. New Glarus {♁} lve. | †100p
+
+[note] See Table 19 for connections at Calamine.
+
+[table 100] Calamine-Platteville
+at: 0.11 0.61 0.54 0.675
+date: 1948-02-22
+clock: Central
+cols: 721 767 | 766 706
+kind 721,767,766,706 = mixed
+◇ ◇ | ^ LEAVE] [ARRIVE | ◇ ◇
+†245p AM | 0 Calamine {♁} | AM 145p
+310p n1155 | 10 Belmont {♁} | 1055 115p
+340p 1220p | 17 Platteville {+ ♁} | n1030 †1250p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[note] See Table 19 for connections at Gratiot.
+
+[table 102] Gratiot-Shullsburg
+at: 0.11 0.68 0.54 0.745
+date: 1948-02-22
+clock: Central
+cols: 665 | 666
+kind 665,666 = mixed
+Mixed. | ^ LEAVE] [ARRIVE | Mixed.
+a830 | 0 Gratiot {♁} | 1016
+856 | 6 Dunbarton | 951
+917 | 11 Shullsburg {♁} | a930
+. | ^ ARRIVE] [LEAVE | .
+
+[table 103] Stiles Junction-Oconto
+at: 0.54 0.38 0.97 0.43
+date: 1948-02-22
+cols: - - - | - - -
+note #1,#2,#3,#4,#5,#6 = Freight Service only.
+. . . | ^ LEAVE] [ARRIVE | . . .
+. . . | 0 Stiles Junction | . . .
+. . . | 8.5 arr. Oconto lve. | . . .
+
+[table 105] Coleman-Crivitz-Menominee
+at: 0.54 0.445 0.97 0.55
+date: 1948-02-22
+clock: Central
+cols: - 469 | 464 474 -
+kind #1,#5 = Bus
+kind 469,464,474 = mixed
+*541p . | lv. Coleman {+} ar. | . . 400p
+551p Mixed. | Pound | Mixed. Mixed. 355p
+. *1135 | 0 lve. Crivitz {+} arr. | 230 715 .
+. 1159 | 6 Loomis | - f700 .
+. 1220p | 12 Porterfield | - f635 .
+625p 1250p | 20 Marinette {+ ♁} | - 600 320p
+630p 105p | 22 Menominee {+ ♁} | §100 †545 *255p
+. . | ^ ARRIVE] [LEAVE | . . .
+
+[table 104] Babcock-Pittsville
+at: 0.11 0.745 0.51 0.815
+date: 1948-02-22
+clock: Central
+cols: 491 | 492
+kind 491,492 = mixed
+Mixed. | ^ LEAVE] [ARRIVE | Mixed.
+e1255p | 0 Babcock {♁} | 205p
+110p | 5 Dexterville | 150p
+125p | 10 Pittsville {♁} | e135p
+. | ^ ARRIVE] [LEAVE | .
+
+[note] See Table 21 for connections at Babcock.
+
+[table 106] Mazomanie-Sauk City-Prairie du Sac
+at: 0.54 0.555 0.97 0.66
+date: 1948-02-22
+cols: - - - - | - - - - -
+note #1,#2,#3,#4,#5,#6,#7,#8,#9 = Freight Service only.
+. . . . | ^ LEAVE] [ARRIVE | . . . . .
+. . . . | 0 Mazomanie | . . . . .
+. . . . | 9 Sauk City-Prairie du Sac | . . . . .
+. . . . | ^ ARRIVE] [LEAVE | . . . . .
+. . . . | Merrimac | . . . . .
+. . . . | 9 (Sauk City-Prairie du Sac, Badger Ordnance Works) | . . . . .
+
+[table 107] Hilbert-Appleton
+at: 0.54 0.66 0.97 0.745
+date: 1948-02-22
+clock: Central
+cols: 269 | 274
+kind 269,274 = mixed
+Mixed. | ^ LEAVE] [ARRIVE | Mixed.
+†545 | 0 Hilbert {+ ♁} | 630p
+f600 | 4 St. John | -
+f610 | 6 Sherwood {♁} | f607p
+700 | 16 Menasha {♁} | 540p
+730 | 20 Appleton {+ ♁} | †500p
+. | ^ ARRIVE] [LEAVE | .
+
+[table 109] Lone Rock-Richland Center
+at: 0.51 0.745 0.97 0.815
+date: 1948-02-22
+clock: Central
+cols: - - 395 333 - | - 396 318 - -
+kind #1,#2,#5,#6,#9,#10 = Bus
+kind 395,333,396,318 = mixed
+PM PM ◇ ◇ AM | ^ LEAVE] [ARRIVE | AM ◇ ◇ PM PM
+*1115p *355p †315p †1203p †740 | 0 Lone Rock {+ ♁} | 735 950 245p 330p 1055p
+1124p 405p f330p f1218p 750 | 6 Gotham | 718 f935 f230p 318p 1038p
+. . 340p 1228p . | 10 Twin Bluffs | . 925 215p . .
+1144p 425p 355p 1248p 810 | 16 Richland Center {+ ♁} | †700 †910 †200p *300p *1020p
+PM PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM

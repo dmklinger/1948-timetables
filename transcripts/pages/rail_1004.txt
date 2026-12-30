@@ -1,0 +1,344 @@
+format: 2
+page: rail_1004
+printed: 994
+kind: timetable
+company: Chicago, Milwaukee, St. Paul and Pacific R.R.
+text: The Arrow - overnight between Chicago-Des Moines-Omaha-Sioux City-Sioux Falls
+text: Branch Lines in South Dakota and Washington
+
+[signs]
+* = Daily
+† = daily, except Sunday
+¶ = daily, except Monday
+§ = Sunday only
+a = Tuesday, Thursday and Saturday
+c = Monday Wednesday and Friday
+d = Tuesday and Saturday
+f = stops on signal to take or leave passengers
+k = Saturday only
+▲ = Motor
+■ = Mixed train
+♮ (printed like a barred h) = Friday only
+‖ = Meals
++ = Coupon stations
+♁ = Telegraph stations
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+[skipped] emblem; box advertisement "This is a Tree Country, Keep Washington Green"
+
+[table 63] Andover-Brampton
+at: 0.11 0.165 0.40 0.255
+date: 1948-02-22
+clock: Central
+cols: ■605 | ■606
+kind 605,606 = mixed
+†830 | 0 lv. Andover {+ ♁} (C.T.) ar. | 300p
+900 | 7 Pierpont | 240p
+935 | 15 Langford {♁} | 205p
+957 | 22 Spain | 125p
+1050 | 28 Britton {+ ♁} | 110p
+1120 | 38 Newark {♁} | 1159
+1135 | 43 arr. Brampton lve. | †1145
+
+[table 64] Roscoe-Orient
+at: 0.40 0.16 0.69 0.245
+date: 1948-02-22
+clock: Central
+cols: 972 | 971
+kind 972,971 = mixed
+Mixed. | ^ LEAVE] (C.T.) [ARRIVE | Mixed.
+d210p | 0 Roscoe {♁} | 645p
+f245p | 12 Loyalton {♁} | f610p
+f310p | 20 Norbeck | f540p
+- | 23 Millard | -
+400p | 32 Faulkton {♁} | 510p
+425p | 41 arr. Orient {♁} lve. | d440p
+
+[table 65] Aberdeen-Edgeley
+at: 0.68 0.165 0.97 0.30
+date: 1948-02-22
+clock: Central
+cols: 705 | 706
+kind 705,706 = mixed
+Mixed. | ^ (Central time.) | Mixed.
+†815 | 0 lve. Aberdeen {+ ♁} arr. | 430p
+f835 | 8 Gage | f407p
+850 | 13 Westport {♁} | 352p
+907 | 19 Barnard | 336p
+930 | 26 Frederick {♁} | 314p
+f948 | 32 Winship | f255p
+1015 | 37 Ellendale {+ ♁} | 241p
+f1031 | 42 Duane | f219p
+1048 | 49 Monango Crossing | 203p
+1055 | 50 Monango {♁} | 158p
+f1113 | 57 Potts | f138p
+1130 | 64 arr. Edgeley {♁} lve. | †120p
+
+[table 66] Marion Junction-Menno
+at: 0.11 0.255 0.41 0.32
+date: 1948-02-22
+clock: Central
+cols: 465 | 466
+kind 465,466 = mixed
+Mix. | ^ (Central time.) | Mix.
+c930p | 0 lve. Marion Junc. {♁} arr. | 1210
+1002p | 10 Freeman {♁} | 1135p
+1040p | 21 Menno {♁} | c1100p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 66a] Tyndall-Springfield
+at: 0.11 0.32 0.41 0.39
+date: 1948-02-22
+clock: Central
+cols: 497 | 498
+kind 497,498 = mixed
+AM | ^ (Central time.) | AM
+c800 | 0 lve. Tyndall {♁} arr. | 950
+820 | 7 Kingsburg | 925
+835 | 12 Springfield {♁} | c900
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 67] Mobridge-Trail City-Faith
+at: 0.40 0.245 0.69 0.55
+date: 1948-02-22
+clock: Mountain
+cols: 205 405 | 406 206
+kind 205,206 = mixed
+kind 405,406 = motor
+Mix. ▲ | ^ (Mountain time.) | ▲ Mix.
+AM AM | ^ LEAVE] [ARRIVE | AM PM
+c1130 a1030 | 0 Mobridge {+ ♁} | 1130 345p
+f1210p f1058 | 13 Snake Creek | f1103 f301p
+1235p 1130 | 26 arr. Trail City lve. | 1036 220p
+110p 215p | 26 lv. Trail City {♁} ar. | 1033 135p
+f135p f235p | 33 Du Charme | f1013 f110p
+f155p f250p | 39 Promise | f959 f1250p
+f215p f305p | 46 Virginia | f943 f1230p
+255p 330p | 56 La Plant | 923 1201p
+f325p 353p | 66 Ridgeview | f901 f1122
+f345p f411p | 74 Thatcher | f843 f1101
+f410p 433p | 83 Parade | f823 f1038
+445p 450p | 90 Eagle Butte {♁} | 807 1020
+515p 512p | 100 Lantry | 743 935
+545p 535p | 109 Dupree {♁} | 721 905
+610p 555p | 118 Red Elm | 659 835
+650p 625p | 132 Faith {♁} | c630 a800
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 68] Aberdeen-Sioux Falls, via Mitchell and Canton
+at: 0.68 0.30 0.97 0.42
+date: 1948-02-22
+clock: Central
+cols: 108-98-303 | 132-11-115 22-3-123
+AM | ^ LVE.] (Central time.) [ARR. | PM PM
+*730 | Aberdeen {+ ♁} | 315p 1045p
+1225p | arr. Mitchell {+ ♁} lve. | 1230p 700p
+1245p | lve. Mitchell arr. | 1215p 655p
+355p | arr. Canton {+ ♁} lve. | 1005 445p
+520p | lve. Canton arr. | 955 440p
+555p | Sioux Falls {+ ♁} | *925 †405p
+PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 69] Mobridge-Isabel
+at: 0.11 0.39 0.41 0.51
+date: 1948-02-22
+clock: Mountain
+cols: 105 405 | 408-206 106
+kind 105,106 = mixed
+kind 405 = motor
+Mix. ▲ | ^ (Mountain time.) | . Mix.
+AM AM | ^ LEAVE] [ARRIVE | PM PM
+c1030 a1030 | 0 Mobridge {+ ♁} | 345p 405p
+1040 1040 | 4 Moreau Junction | 330p 355p
+1135 1130 | 26 Trail City {♁} | 220p 305p
+1201p 1150 | 36 Glencross | 155p 235p
+1220p 1210p | 44 Timber Lake {♁} | 138p 215p
+1250p 1235p | 54 Firesteel | 115p 140p
+115p 1255p | 62 Isabel {♁} | a1255p c120p
+PM PM | ^ ARRIVE] [LEAVE | PM PM
+
+[table 70] Tripp-Stickney
+at: 0.40 0.55 0.69 0.62
+date: 1948-02-22
+clock: Central
+cols: 203 | 208
+kind 203,208 = mixed
+Mixed. | ^ (Central time.) | Mixed
+†730 | 0 lve. Tripp {+ ♁} arr. | 115p
+815 | 11 Delmont {♁} | 1245p
+900 | 20 Armour {+ ♁} | 1215p
+945 | 29 Corsica {♁} | 1140
+1030 | 41 arr. Stickney {♁} lve. | †1100
+
+[table 71] Milbank-Sisseton
+at: 0.68 0.42 0.97 0.51
+date: 1948-02-22
+clock: Central
+cols: 505 | 516
+kind 505,516 = mixed
+Mix. | ^ (Central time.) | Mix.
+AM | ^ LEAVE] [ARRIVE | PM
+†1000 | 0 Milbank {+ ♁} | 345p
+1030 | 10 Corona | 255p
+1105 | 17 Wilmot | 230p
+1135 | 27 Peever | 200p
+1215p | 37 Sisseton {♁} | †130p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 72] Yankton-Platte
+at: 0.11 0.51 0.41 0.695
+date: 1948-02-22
+clock: Central
+cols: 503 597 | 598 508
+kind 503,508 = motor
+kind 597,598 = mixed
+▲ ■AM | ^ (Central time.) | ■PM ▲
+†515p †615 | 0 lve. Yankton {+ ♁} arr. | 200p 225p
+530p 630 | 6 Napa | 145p 216p
+556p 705 | 16 Tabor {♁} | 100p 150p
+622p 735 | 27 arr. Tyndall {♁} lve. | 1220p 130p
+622p 1000 | 27 lve. Tyndall arr. | 1220p 130p
+650p 1045 | 38 Avon {♁} | 1140 106p
+727p 1145 | 52 Wagner {+ ♁} | 1020 1231p
+803p 101p | 66 Lake Andes {+ ♁} | 900 1201p
+827p 155p | 76 Geddes {♁} | 830 1136
+900p 235p | 88 Platte {♁} | †745 †1105
+PM PM | ^ ARRIVE] [LEAVE | AM AM
+
+[table 73] Sioux Falls-Egan
+at: 0.40 0.62 0.69 0.695
+date: 1948-02-22
+clock: Central
+cols: 315 395 | 396 316
+kind 315,316 = motor
+kind 395,396 = mixed
+. . | ^ (Central time.) | . .
+▲ Mix. | 0 lv. Sioux City {+ ♁} ar. | Mix. ▲
+AM AM | 70 lve. Canton {+ ♁} arr. | PM PM
+†850 †830 | 91 lv. Sioux Falls {+ ♁} ar. | 445p 955p
+---
+902 f850 | 98 lve. Renner arr. | 420p 942p
+916 930 | 106 Baltic {♁} | 401p 928p
+932? 1000 | 111 Dell Rapids {♁} | 345p 920p
+944 1155 | 118 Trent {♁} | 320p †905p
+AM 1215p | 125 Egan {♁} | †250p PM
+. PM | ^ ARRIVE] [LEAVE | PM .
+
+[table 74] Plummer Junc.-Marengo
+at: 0.69 0.51 0.97 0.68
+cols: | - -
+note #1,#2 = Freight Service only.
+| 0 Plummer Junction | . .
+| 1 Plummer | . .
+| 8 Mowry | . .
+| 16 Tekoa, Wash | . .
+| 23 Seabury | . .
+| 29 Pandora | . .
+| 35 Rosalia | . .
+| 40 Squaw Canyon | . .
+| 44 Malden | . .
+| 48 Pine City | . .
+| 50 Kenova | . .
+| 56 Rock Lake | . .
+| 61 Lavista | . .
+| 63 Ewan | . .
+| 74 Revere | . .
+| 78 Paxton | . .
+| 89 Marengo | . .
+
+[table 75] Spokane-Metaline Falls
+at: 0.11 0.62 0.50 0.89
+cols: - - - - - - | -
+note #1,#2,#3,#4,#5,#6,#7 = Freight Service only.
+. . . . . . | 0 Spokane | .
+. . . . . . | 7 Dishman | .
+. . . . . . | 12 Greenacres | .
+. . . . . . | 18 Spokane Bridge | .
+. . . . . . | 22 McGuires | .
+---
+. . . . . . | 32 Coeur D'Alene | .
+---
+. . . . . . | 23 Grand Junction | .
+. . . . . . | 30 Rathdrum | .
+. . . . . . | 34 Twin Lakes | .
+. . . . . . | 37 Seasons | .
+. . . . . . | 41 Jenida | .
+. . . . . . | 44 Spirit Lake | .
+. . . . . . | 51 Blanchard | .
+. . . . . . | 57 Tweedie | .
+. . . . . . | 66 Newport | .
+. . . . . . | 71 Sullivan | .
+. . . . . . | 78 Dalkena | .
+. . . . . . | 83 Usk | .
+. . . . . . | 85 Cusick | .
+. . . . . . | 91 Locke | .
+. . . . . . | 95 Jared | .
+. . . . . . | 100 Ruby | .
+. . . . . . | 104 Blueslide | .
+. . . . . . | 108 Lost Creek | .
+. . . . . . | 113 Tiger | .
+. . . . . . | 117 Ione | .
+. . . . . . | 128 Metaline Falls | .
+
+[table 76] Warden-Marcellus
+at: 0.50 0.62 0.69 0.74
+date: 1948-02-22
+clock: Pacific
+cols: 315 | 316
+kind 315,316 = mixed
+■AM | ^ (Pacific time.) | ■PM
+♮700 | 0 lve. Warden arr. | 130p
+725 | 8 arr. Tiflis lve. | 1250p
+725 | 8 lve. Tiflis arr. | 1250p
+f755 | 16 Ruff | f1220p
+f815 | 22 Moody | f1155
+f835 | 27 Batum | f1135
+f850 | 31 Lauer | f1120
+f915 | 38 Schoonover | f1055
+f935 | 42 Packard | f1035
+955 | 47 Marcellus | ♮1015
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table 77] Othello-Moses Lake
+at: 0.50 0.74 0.69 0.835
+date: 1948-02-22
+clock: Pacific
+cols: 303 | 304
+kind 303,304 = mixed
+■ | 0 lve. Othello {+ ♁} arr. | ■
+PM | 13 arr. Warden lve. | PM
+†230p | 13 lve. Warden arr. | 830p
+255p | 21 arr. Tiflis lve. | 750p
+f330p | 33 Goodrich | f710p
+400p | 37 Moses Lake {♁} | †700p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 78] Beverly-Hanford
+at: 0.50 0.835 0.69 0.895
+cols: | -
+note #1 = Freight Service only.
+| 0 Beverly | .
+| 1 Beverly Junction | .
+| 5 Levering | .
+| 16 Priest Rapids | .
+| 21 Hanford | .
+
+[table 79] Cedar Falls-Everett
+at: 0.69 0.68 0.97 0.82
+cols: - | - -
+note #2,#3 = Freight Service only.
+= See Note ⊡
+. | 0 Cedar Falls | . .
+. | 6 Tanner | . .
+. | 8 North Bend | . .
+. | 11 Snoqualmie Falls | . .
+. | 12 Tokul | . .
+. | 17 Fall City | . .
+. | 22 Carnation | . .
+. | 31 Duvall | . .
+. | 37 High Rock | . .
+. | 41 Monroe | . .
+. | 48 Snohomish | . .
+. | 55 Everett | . .
+
+[note] NOTE ⊡ - Passengers holding tickets reading via The Milwaukee Road to Everett, Wash., will be carried to Seattle where tickets will be exchanged at the Depot ticket office for tickets reading via the North Coast Bus Line Seattle to Everett.
