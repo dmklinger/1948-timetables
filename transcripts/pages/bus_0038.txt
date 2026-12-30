@@ -1,0 +1,169 @@
+format: 2
+page: bus_0038
+printed: 34
+kind: timetable
+company: Pennsylvannia Greyhound Lines
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+⊙ = Change buses.
+★ = Intrastate—See Restrictions.
+♦ = Interstate passengers only will be handled.
+# = Rest stop.
+‖ = Lunch stop.
+f = Flag stop.
+△ = Via Ohio Greyhound Lines.
+▲ = Agency stations to which baggage may be checked.
+♟ (a bell or drop shaped sign) = Through coach to and from Philadelphia via Pennsylvania Turnpike.
+† = Daily except Sunday.
+§ = Sun. only, this run will operate via Reading, Pa. between Harrisburg and Allentown on Sundays only.
+• = On Sundays this trip will operate 15 minutes later between Allentown, Pa. and New York City.
+= (printed as two short bars) = Service temporarily discontinued account road condition.
+(26) = New England Greyhound Lines, Inc.
+(198) = Via Public Service Co-ordinated Transport.
+(31) = Pennsylvania Greyhound Lines (Western Division).
+(183) = Johnson Motor Coach Lines.
+(223) = Fullington Auto Bus Co.
+(30) = ? not explained
+↓ (arrow) = ? not explained (the bus passes)
+
+[note] Reference Marks for Tables 5, 5a and 6. A.M. figures, light face type. P.M. figures, bold face type.
+[note] Table 5 is printed sideways, the two directions side by side. Columns with the sideways words "Through Coach Philadelphia-Pittsburgh" (or "Pittsburgh-Philadelphia") have a long arrow from the Indiantown Gap rows to New York (or from New York to Indiantown Gap).
+
+[table 5] Pittsburgh-Harrisburg-New York—Via the Pennsylvania Turnpike
+at: 0.02 0.43 0.69 0.82
+date: 1948-06-15
+clock: Eastern
+reads: down
+cols: | - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ | AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM
+| lv Cleveland, Ohio {(31)} | 140 140 140 . . 800 800 △1130 200p 200p △330p △530p 800p 800p 800p
+| ar Pittsburgh, Pa. {(31)} | 640 640 640 . . 1230p 1230p △405p 630p 630p △805p 1005p 1230 1230 1230
+---
+| lv Detroit, Mich. {(31)} | 1000p 1000p 1000p . . 130 130 730 1000 1000 . . 130p 400p 400p
+| lv Akron, Ohio | 335 335 335 . . 750 750 120p 350p 350p . . 750p 950p 950p
+| ar Pittsburgh, Pa. {(31)} | 640 640 640 . . 1159 1159 425p 655p 655p . . 1201 1255 1255
+---
+| lv Pittsburgh, Pa. ▲Grey. Term., Liberty Ave. at Grant St. {★ (30)} | 715 730 800 1000 1000 100p 200p 520p 745p 845p 900p 1115p 135 145 230
+| lv ▲E. Liberty (PRR Dpt) | 730 745 815 1015 1015 115p 215p 535p 800p 900p 915p 1130p 150 200 245
+| ▲Wilkinsburg | 740 755 825 1025 1025 125p 225p 545p 810p 910p 925p 1140p 200 210 255
+| ▲E. McKeesport | 753 808 838 1038 1038 138p 238p 558p 823p 923p 938p 1153p 213 223 308
+| Irwin Interchange | 806 821 851 1051 1051 151p 251p 611p 836p 936p 951p 1206 226 236 321
+| ▲Somerset | 905 920 ↓ 1150 ↓ 250p ↓ ↓ 935p ↓ 1050p 105 325 335 ↓
+| New Baltimore | f f f f f f f f f f f f f f f
+| ar ▲Bedford | ↓ 1017 ↓ ↓ ‖1233p ↓ ↓ ↓ ↓ ↓ #1147p ↓ ↓ #432 ↓
+| lv ▲Bedford | ↓ 1032 ↓ ↓ 103p ↓ ↓ ↓ ↓ ↓ 1202 ↓ ↓ 447 ↓
+| ar Midway {‖} | #957 ↓ 1028 1242p ↓ #342p #428p #748p #1027p 1113p ↓ 157 #417 ↓ #458
+| lv Midway | 1012 ↓ 1043 112p ↓ 357p 443p 803p 1042p 1128p ↓ 212 432 ↓ 513
+| Carlisle Interchange | 1140 1209p 1211p 240p 240p 525p 611p 931p 1210 1256 139 340 600 624 641
+| ▲Carlisle | 1144 1213p ↓ 244p 244p 529p ↓ 935p 1214 ↓ 143 344 604 628 ↓
+| ar ▲Harrisburg {‖ ★} | 1221p 1250p 1246p #321p #321p ‖606p ‖646p #1012p #1251 #131 #220 #421 ‖641 ‖705 ‖716
+| lv ▲Harrisburg {★} | 1251p 120p 116p 336p 336p 636p 716p 1027p 106 146 235 436 711 735 746
+| Indiantown Gap Military Reserv. {=} | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ = ↓ ↓
+| Harper Tavern {=} | = ↓ ↓ ↓ ↓ = ↓ ↓ = ↓ ↓ ↓ ↓ ↓ ↓
+| ▲Jonestown {=} | = ↓ ↓ ↓ ↓ = ↓ ↓ = ↓ ↓ ↓ ↓ ↓ ↓
+| ▲Fredericksburg {=} | = ↓ ↓ ↓ ↓ = ↓ ↓ = ↓ ↓ ↓ = ↓ ↓
+| Bethel | 152p ↓ ↓ f ↓ 737p ↓ f 207 ↓ ↓ f 815 ↓ ↓
+| ▲Strausstown | 203p ↓ ↓ f ↓ 748p ↓ f 218 ↓ ↓ f 826 ↓ ↓
+| ▲Shartlesville | 211p ↓ ↓ f ↓ 756p ↓ f 226 ↓ ↓ f 834 ↓ ↓
+| ▲Hamburg | 225p ↓ f 505p ↓ 810p f 1156p 240 f ↓ 605 848 ↓ f
+| Lenhartsville | 235p ↓ ↓ f ↓ 820p ↓ f 250 ↓ ↓ f 858 ↓ ↓
+| Fogelsville | 304p ↓ ↓ f ↓ 849p ↓ f 319 ↓ ↓ f 927 ↓ ↓
+| ▲Allentown | 325p ↓ ↓ 559p ↓ 910p ↓ 1250 340 ↓ ↓ 659 948 ↓ ↓
+| ▲Bethlehem | 342p ↓ ↓ 616p ↓ 927p ↓ 107 357 ↓ ↓ 716 1005 ↓ ↓
+| ar ▲Easton, Pa. {★} | #405p ↓ #356p ‖639p ↓ #950p #956p #130 #420 #426 ↓ ‖739 #1028 ↓ #1026
+| lv ▲Easton, Pa. {♦} | 420p ↓ 411p 709p ↓ 1005p 1011p 145 435 441 ↓ 809 1043 ↓ 1041
+| Phillipsburg, N.J. | 422p ↓ ↓ f ↓ 1007p ↓ f 437 ↓ ↓ f 1045 ↓ ↓
+| Bloomsburg | 435p ↓ ↓ f ↓ 1020p ↓ f 450 ↓ ↓ f 1058 ↓ ↓
+| ▲Clinton | 455p ↓ ↓ f ↓ 1040p ↓ f 510 ↓ ↓ f 1118 ↓ ↓
+| ▲Somerville | 524p ↓ ↓ 809p ↓ 1109p ↓ 245 539 ↓ ↓ 909 1147 ↓ ↓
+| N. Plainfield | 546p ↓ ↓ 831p ↓ 1131p ↓ 307 601 ↓ ↓ 931 1209p ↓ ↓
+| Scotch Plains | 555p ↓ ↓ f ↓ 1138p ↓ f 608 ↓ ↓ f 1216p ↓ ↓
+| Mountainside | 558p ↓ ↓ f ↓ 1143p ↓ f 613 ↓ ↓ f 1221p ↓ ↓
+| Union | 608p ↓ ↓ f ↓ 1153p ↓ f 623 ↓ ↓ f 1231p ↓ ↓
+| Hillside | 611p ↓ ↓ f ↓ 1156p ↓ f 626 ↓ ↓ f 1234p ↓ ↓
+| ▲Newark (Grey. Term.) | 618p ↓ 556p 903p ↓ 1203 1156p 339 633 626 ↓ 1003 1241p ↓ 1226p
+| ▲Jersey City, N.J. | 638p ↓ ↓ ↓ ↓ 1223 ↓ ↓ 653 ↓ ↓ ↓ 101p ↓ ↓
+| ar New York, N.Y. ▲Penn. Grey. Term. {♦ (30)} | 658p ↓ 621p 928p ↓ 1243 1221 404 713 651 ↓ 1028 121p ↓ 1251p
+| ar New York, N.Y. ▲Capitol Grey. Term. {♦ (30)} | 718p ↓ 641p 948p ↓ 103 1241 424 733 711 ↓ 1048 141p ↓ 111p
+---
+| lv New York, N.Y. {(26)} | 800p . 800p 1100p . 130 130 630 800 800 . 1159 200p . 200p
+| ar Boston, Mass. {(26)} | 335 . 335 600 . 950 950 105p 330p 330p . 730p 1025p . 1025p
+note #2 rows Indiantown Gap to Capitol Grey. Term. = Through Coach Philadelphia-Pittsburgh
+note #5 rows Indiantown Gap to Capitol Grey. Term. = Through Coach Philadelphia-Pittsburgh
+note #11 rows Indiantown Gap to Capitol Grey. Term. = Through Coach Philadelphia-Pittsburgh
+note #14 rows Indiantown Gap to Capitol Grey. Term. = Through Coach Philadelphia-Pittsburgh
+[note] Braces beside the stations: "Intrastate—See Restrictions" from Bedford to Shartlesville; "Interstate Only" from Phillipsburg to Hillside.
+
+[table 5] New York-Harrisburg-Pittsburgh—Via the Pennsylvania Turnpike
+at: 0.02 0.05 0.69 0.43
+date: 1948-06-15
+clock: Eastern
+reads: down
+cols: | - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ | AM PM PM PM PM AM PM PM AM AM AM AM AM PM PM
+| lv Boston, Mass. {(26)} | . 900p 1130p 1130p . 130 . . 600 800 900 . 1100 100p 300p
+| ar New York, N.Y. {(26)} | . 450 635 635 . 935 . . 125p 425p 510p . 625p 905p 1140p
+---
+| lv New York, N.Y. ▲Capital Grey. Term. {♦ (30)} | ↓ 545 730 830 ↓ 1115 1230p ↓ 315p 500p 615p ↓ 730p 1015p 1245
+| lv New York, N.Y. ▲Penn. Grey. Term. {♦ (30)} | ↓ 605 750 850 ↓ 1135 1250p ↓ 335p 520p 635p ↓ 750p 1035p 105
+| lv ▲Jersey City, N.J. | ↓ ↓ 810 ↓ ↓ ↓ 110p ↓ ↓ 540p ↓ ↓ ↓ 1055p ↓
+| ▲Newark (Grey. Term.) | ↓ 630 830 915 ↓ 1201p 130p ↓ 400p 600p 700p ↓ 815p 1115p 130
+| ▲Newark, Public Service Term. | ↓ 635 835 920 ↓ 1205p 135p ↓ 405p 605p 705p ↓ 820p 1120p ↓
+| Hillside | ↓ ↓ 842 f ↓ ↓ 142p ↓ ↓ 612p ↓ ↓ ↓ 1127p ↓
+| Union | ↓ ↓ 845 f ↓ ↓ 145p ↓ ↓ 615p ↓ ↓ ↓ 1130p ↓
+| Mountainside | ↓ ↓ 855 f ↓ ↓ 155p ↓ ↓ 625p ↓ ↓ ↓ 1140p ↓
+| Scotch Plains | ↓ ↓ 900 f ↓ ↓ 200p ↓ ↓ 630p ↓ ↓ ↓ 1145p ↓
+| N. Plainfield | ↓ ↓ 907 952 ↓ ↓ 207p ↓ ↓ 637p ↓ ↓ ↓ 1152p ↓
+| ▲Somerville | ↓ ↓ 929 1014 ↓ ↓ 229p ↓ ↓ 659p ↓ ↓ ↓ 1214 ↓
+| ▲Clinton | ↓ ↓ 959 f ↓ ↓ 259p ↓ ↓ 729p ↓ ↓ ↓ 1244 ↓
+| Bloomsbury | ↓ ↓ 1019 f ↓ ↓ 319p ↓ ↓ 749p ↓ ↓ ↓ 104 ↓
+| Phillipsburg, N.J. | ↓ ↓ 1032 f ↓ ↓ 332p ↓ ↓ 802p ↓ ↓ ↓ 117 ↓
+| ar ▲Easton, Pa. {♦ #} | ↓ #820 1034 ‖1114 ↓ #150p #334p ↓ ‖550p #804p #850p ↓ #1005p #119 #315
+| lv ▲Easton, Pa. {★} | ↓ 835 1049 1144 ↓ 205p 349p ↓ 620p 819p 905p ↓ 1020p 134 330
+| ▲Bethlehem | ↓ 858 1112 1207p ↓ ↓ 412p ↓ 643p 842p ↓ ↓ ↓ 157 353
+| ▲Allentown | ↓ 915 1129 1224p ↓ ↓ 429p ↓ 700p 859p ↓ ↓ ↓ 214 410
+| Fogelsville | ↓ ↓ 1150 f ↓ ↓ 450p ↓ f 920p ↓ ↓ ↓ f f
+| Lenhartsville | ↓ ↓ 1219p f ↓ ↓ 519p ↓ f 949p ↓ ↓ ↓ f f
+| ▲Hamburg | ↓ ↓ 1229p 118p ↓ ↓ 529p ↓ 754p 959p ↓ ↓ ↓ 308 f
+| ▲Shartlesville | ↓ ↓ 1243p f ↓ ↓ 543p ↓ f 1013p ↓ ↓ ↓ f f
+| ▲Strausstown | ↓ ↓ 1251p f ↓ ↓ 551p ↓ f 1021p ↓ ↓ ↓ f f
+| Bethel | ↓ ↓ 102p f ↓ ↓ 602p ↓ f 1032p ↓ ↓ ↓ f f
+| ▲Fredericksburg {=} | ↓ ↓ = ↓ ↓ ↓ = ↓ ↓ = ↓ ↓ ↓ ↓ ↓
+| ▲Jonestown {=} | ↓ ↓ = ↓ ↓ ↓ = ↓ ↓ = ↓ ↓ ↓ ↓ ↓
+| Harper Tavern {=} | ↓ ↓ = ↓ ↓ ↓ = ↓ ↓ = ↓ ↓ ↓ ↓ ↓
+| Indiantown Gap Military Reserv. | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| ar ▲Harrisburg {‖ ★} | 1100 1128 ‖203p #247p #420p #445p ‖703p #910p #923p 1133p 1145p #1250 #100 #437 #623
+| lv ▲Harrisburg {# ★} | 1130 1159 233p 302p 435p 515p 733p 925p 938p 1148p 1159p 105 115 507 653
+| Carlisle | 1207p ↓ 310p ↓ 512p ↓ 810p ↓ 1015p 1225 ↓ 142 ↓ 544 730
+| Carlisle Interchange | 1211p 1235p 314p 337p 516p 550p 814p 1000p 1019p 1229 1235 146 150 548 734
+| ar Midway | ↓ #203p #442p ‖505p ↓ #718p #942p ↓ #1147p #157 #203 ↓ #318 #716 #902
+| lv Midway | ↓ 218p 457p 535p ↓ 733p 957p ↓ 1202 212 218 ↓ 333 731 917
+| ar ▲Bedford | #148p ↓ ↓ ↓ ‖653p ↓ ↓ #1137p ↓ ↓ ↓ #323 ↓ ↓ ↓
+| lv ▲Bedford | 203p ↓ ↓ ↓ 723p ↓ ↓ 1152p ↓ ↓ ↓ 338 ↓ ↓ ↓
+| New Baltimore | f f f f f f f f f f f f f f f
+| ▲Somerset | 300p ↓ 549p ↓ 820p ↓ 1049p 1249 ↓ 304 ↓ ↓ ↓ 823 ↓
+| Irwin Interchange | 359p 355p 648p 712p 919p 910p 1148p 148 139 403 355 520 510 922 1054
+| ▲E. McKeesport | 412p 408p 701p 725p 932p 923p 1201 201 152 416 408 533 523 935 1107
+| ▲Wilkinsburg (PRR Dpt) | 425p 421p 714p 738p 945p 936p 1214 214 205 429 421 546 536 948 1120
+| ar Pittsburgh., E. Liberty ▲P. R. R. Depot | 435p 431p 724p 748p 955p 946p 1224 224 215 439 431 556 546 958 1130
+| ar Pittsburgh. ▲Grey. Term. Liberty Ave.-Grant St. {★ (30)} | 450p 446p 739p 803p 1010p 1001p 1239 239 230 454 446 611 601 1013 1145
+---
+| lv Pittsburgh, Pa. {(31)} | . . 830p 830p 1030p 1030p 100 300 300 . . 700 700 . 1230p
+| ar Akron, Ohio | . . 1240 1240 135 135 405 705 705 . . 1005 1005 . 335p
+| ar Detroit, Mich. {(31)} | . . 645 645 710 710 955 125p 125p . . 355p 355p . 925p
+---
+| lv Pittsburgh, Pa. {(31)} | △515p △515p 830p 830p . 115 115 . . . . 745 745 △1115 1245p
+| ar Cleveland, Ohio {(31)} | △945p △945p 100 100 . 615 615 . . . . 1215p 1215p △350p 515p
+note #1 rows Capital Grey. Term. to Indiantown Gap = Through Coach Pittsburgh-Philadelphia
+note #5 rows Capital Grey. Term. to Indiantown Gap = Through Coach Pittsburgh-Philadelphia
+note #8 rows Capital Grey. Term. to Indiantown Gap = Through Coach Pittsburgh-Philadelphia
+note #12 rows Capital Grey. Term. to Indiantown Gap = Through Coach Pittsburgh-Philadelphia
+[note] Braces beside the stations: "Interstate Only" from Newark to Clinton; "Intrastate—See Restrictions" from Hamburg to Midway.
+
+[note] No passengers may be picked up and discharged within one individual zone; Pittsburgh-Wilkinsburg-Boro Line; Harrisburg-Harper Tavern; Fogelsville (Lehigh County)-Allentown; Allentown-Penn.-N.J. State Line; passengers may, however, be transported from points west of Harrisburg to points in the zone between Harrisburg and the Penn.-N.J. State Line via Hamburg and vice versa; passengers may, however, board coaches in one zone and be discharged in another zone. Interstate passengers only will be transported to or from the zone between Harrisburg and the Penn.-N.J. State Line via Reading, Pa.
+[note] Lincoln Tunnel—No traffic may be transported via the Lincoln Tunnel which originates at New York, N.Y. and is destined to Newark or Jersey City, N. J. or points between or vice versa.
+[note] (Via The Pennsylvania Turnpike)—No passengers will be transported on any trip or trips in either direction locally in the zone between Somerset and Irwin or from any points in the zon from Somerset to Irwin to any points in the zone between Irwin and Pittsburgh; between points in the zone between Irwin and E. McKeesport; between points in the zone between E. McKeesport and Pittsburgh or between Harrisburg and Camp Hill. No passengers will be carried to or from Somerset or Somerset Interchange, who originates at or are destined to points west of Pittsburgh.
+[note] RESTRICTIONS FOR TABLE 6: No passengers may be picked up and discharged within one individual zone: Pittsburgh-Wilkinsburg-Boro Line; Mundy's Corner-Ebensburg; Duncansville-Hollidaysburg; Hollidaysburg-Tyrone; State College-Lewistown; Lewistown-Mexico; Rockville-Harrisburg; Harrisburg-New Cumberland; Columbia-Coatsville; Coatsville-Downingtown; Malvern-Strafford; Strafford-Philadelphia. Passengers may, however, board coaches in one zone and be discharged in another zone. Note: All Jersey City trips operate via Holland Tunnel, all others via Lincoln Tunnel.

@@ -1,0 +1,206 @@
+format: 2
+page: bus_0040
+printed: 36
+kind: timetable
+company: Pennsylvania Greyhound Lines
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+★ = Intrastate—Local passengers may be carried.
+♦ = Interstate only—that is, passengers picked up in one state and discharged in another state, or picked up and discharged in same state but passing through another state enroute.
+■ = It is necessary to obtain Seat Reservations on all trips out of Philadelphia, Pa.
+f = Flag stop.
+‖ = Meal stop.
+# = Rest stop. (Comfort Station)
+⊙ = Change Buses, Stop-Over Permitted.
+♟ (a bell or drop shaped sign) = Via Virginia Ferry Corp., between Cape Charles and Little Creek.
+▲ = Agency stations to which baggage may be checked.
+(30) = Pennsylvania Greyhound Lines, Inc. (Eastern Division).
+(33) = Pennsylvania Greyhound Lines of Virginia, Inc.
+(223) = Fullington Auto Bus Co.
+(31) = ? not explained
+(183) = Johnston Motor Coach Lines.
+↓ (arrow) = ? not explained (the bus passes)
+
+[note] AM—Figures, Light Face Type. PM—Figures, Heavy Face Type.
+
+[table 7] Pittsburgh-State College-Sunbury-Wilkes-Barre-Scranton
+at: 0.04 0.09 0.50 0.815
+date: 1948-06-15
+clock: Eastern
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+★ ★ ★ ★ | ^ READ DOWN READ UP | ★ ★ ★ ★
+PM PM AM AM | ^ | AM AM PM PM
+800p 200p 800 140 | lv Cleveland, Ohio {(31)} ar | 100 615 1215p 515p
+1230 630p 1230p 640 | ar Pittsburgh, Pa. {(31)} lv | 830p 115 745 1245p
+---
+400p 1000 130 1000p | lv Detroit, Mich. {(31)} ar | 645 955 355p 925p
+1255 655p 1159 640 | ar Pittsburgh, Pa. {(31)} lv | 830p 100 700 1230p
+---
+300 1100p 530p 1115 | lv St. Louis, Mo. {(31)} ar | 440p 855p 100 600
+1050p 630p 120p 650 | ar Pittsburgh, Pa. {(31)} lv | 840p 100 710 1240p
+---
+945 100 1000p 1245p | lv Chicago, Ill. {(31)} ar | 1155 530p 845p 435
+113 430p 115p 633 | ar Pittsburgh, Pa. {(31)} lv | 835p 115 700 100p
+---
+125 730p 140p 745 | lv Pittsburgh, Pa. Greyhound Terminal ▲Liberty Ave. at Grant St. {(30)} ar | 727p 1152p 612 1157
+140 745p 155p 800 | lv ▲E. Liberty (P.R.R. Dept.) ar | 712p 1137p 557 1142
+150 755p 205p 810 | lv ▲Wilkinsburg (P.R.R. Dept.) lv | 702p 1127p 547 1132
+210 815p 225p 830 | lv ▲Murrysville lv | 642p 1107p 527 1112
+217 822p 232p 837 | lv ▲Export lv | 635p 1100p 520 1105
+223 828p 238p 843 | lv ▲Delmont lv | 629p 1054p 514 1059
+239 844p 254p 859 | lv ▲New Alexandria lv | 613p 1038p 458 1043
+258 903p 313p 918 | lv ▲Blairsville lv | 554p 1019p 439 1024
+324 929p 339p 944 | lv ▲Armagh lv | 528p 953p 413 958
+345 950p 400p 1005 | lv Mundys Corners lv | 507p 932p 352 937
+358 1003p 413p 1018 | lv ▲Ebensburg lv | 454p 919p 339 924
+414 1019p 429p 1034 | lv ▲Cresson lv | 438p 903p 323 908
+419 1024p 434p 1039 | lv Cresson Ridge (State San.) lv | 433p 858p 318 903
+#434 #1039p #449p #1054 | ar ▲Duncansville lv | 418p 843p 303 848
+449 1054p 504p 1109 | lv ▲Duncansville ar | #403p #828p #248 #833
+454 1059p 509p 1114 | lv ▲Hollidaysburg lv | 358p 823p 243 828
+510 1115p 525p 1130 | lv ▲Altoona (P.R.R. Depot) lv | 342p 807p 227 812
+540 1145p 555p 1200p | ar ▲Tyrone lv | 312p 737p 157 742
+---
+. . 720p 1200p | lv Tyrone {(223)} ar | 140p 640p . .
+. . 810p 1250p | ar Phillipsburg lv | 1245p 545p . .
+. . 900p 140p | ar Clearfield {(223)} lv | 1200p 500p . .
+---
+540 1145p 555p 1200p | lv ▲Tyrone ar | 312p 737p 157 742
+605 1210 620p 1225p | lv Port Matilda lv | 247p 712p 132 717
+‖629 #1234 ‖644p ‖1249p | ar ▲State College (Post House) lv | 223p 648p 108 653
+---
+700 110 715p 125p | lv State College, Pa. {(30)} ar | 100p 550p 1240 535
+950 400 1005p 415p | ar Harrisburg lv | 1010 300p 950p 245
+1005 . . 425p | lv Harrisburg ar | . 234p 934p 1250
+229p . . 829p | ar Philadelphia {(30)} lv | . 1030 530p 930p
+---
+700 110 715p 125p | lv State College, Pa. {(30)} ar | 100p 550p 1240 535
+950 400 1005p 415p | ar Harrisburg lv | 1010 300p 950p 245
+1251p 436 1027p 636p | lv Harrisburg ar | 623 247p 923p 100
+405p 739 130 950p | ar Easton lv | 330 1144 620p 1020p
+718p 1048 424 103 | ar New York, N.Y. {(30)} lv | 1245 830 315p 730p
+---
+700 . 715p 105p | lv State College, Pa. {(183)} ar | 1225p 550p 1030p 650
+730 . 745p 135p | ar Bellefonte lv | 1155 510p 1000p 610
+840 . 850p 245p | ar Lock Haven lv | 1050 410p 900p .
+910 . 920p 315p | ar Jersey Shore lv | 1020 335p 815p .
+945 . 950p 400p | ar Williamsport {(183)} lv | 945 300p 745p .
+---
+659 1249 714p 119p | lv ▲State College (Post House) ar | #208p ‖618p #1253 ‖623
+714 104 729p 134p | lv ▲Pleasant Gap lv | 153p 503p 1238 608
+723 113 738p 143p | lv ▲Center Hall lv | 144p 554p 1229 559
+f f f f | lv Old Fort lv | f f f f
+749 139 804p 209p | lv ▲Millheim lv | 118p 528p 1203 533
+f f f f | lv Woodward lv | f f f f
+816 206 831p 236p | lv Laurelton State Village lv | 1251p 501p 1136p 506
+822 212 837p 242p | lv ▲Hartleton lv | 1245p 455p 1130p 500
+833 223 848p 253p | lv ▲Mifflinburg lv | 1234p 444p 1119p 449
+850 240 905p 310p | lv ▲Lewisburg lv | 1217p 427p 1102p 432
+906 256 921p 326p | lv ▲Northumberland lv | 1201p 411p 1046p 416
+#914 #304 #929p #334p | ar ▲Sunbury lv | 1153 403p 1038p 408
+929 319 944p 349p | lv ▲Sunbury ar | ‖1123 #348p #1023p #353
+937 327 952p 357p | lv ▲Northumberland lv | 1115 340p 1015p 345
+957 347 1012p 417p | lv ▲Danville lv | 1055 320p 955p 325
+1014 404 1029p 434p | lv ▲Bloomsburg lv | 1038 303p 938p 308
+1037 427 1052p 457p | lv ▲Berwick lv | 1015 240p 915p 245
+1056 446 1111p 516p | lv ▲Shickshinny lv | 956 221p 856p 226
+1113 503 1128p 533p | lv ▲West Nanticoke lv | 939 204p 839p 209
+1122 512 1137p 542p | lv ▲Plymouth lv | 930 155p 830p 200
+1131 521 1146p 551p | lv Kingston lv | 921 146p 821p 151
+1137 527 1152p 557p | lv ▲Wilkes-Barre lv | 915 140p 815p 145
+1158 548 1213 618p | lv ▲Pittston lv | 854 119p 754p 124
+1206p 556 1221 626p | lv Avoca lv | 846 111p 746p 116
+1222p 612 1237 642p | ar ▲Scranton, Pa. {(30)} lv | 830 1255p 730p 100
+[note] (30)—Via Pennsylvania Greyhound Lines, Inc. (Eastern Division)
+[note] (183)—Johnston Motor Coach Lines.
+[note] Braces "Intrastate" beside the stations from Greyhound Terminal to Hartleton, and from Mifflinburg to Scranton.
+[note] MISPRINT? table 7, column read up second from the left (AM), Pleasant Gap: printed 5 03 bold, surely meant 6 03, between Center Hall 5 54 and State College 6 18.
+[note] RESTRICTIONS FOR TABLE NO. 7. SCRANTON-PITTSBURGH—No right, power or privilege is granted to transport passengers on any trip or trips locally in either direction between Scranton-Hunlock Creek or intermediate points; East Lewisburg-Lewisburg; Sunbury-Northumberland; Hollidaysburg-Duncansville; Pleasant Gap-State College; Tyrone-Hollidaysburg; Mundy's Corners-Ebensburg; Pittsburgh-Boro Line and intermediate points in any of these restricted zones, provided, however, that no local passengers shall be carried in either direction between Danville and Berwick, and that only one stop will be made in Sunbury, Danville, Bloomsburg and Berwick.
+
+[table 8] New York-Cape Charles-Norfolk
+at: 0.51 0.09 0.97 0.815
+date: 1948-06-15
+clock: Eastern
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ READ DOWN READ UP | PM AM AM AM
+740p 225p 750 435 | lv New York, N.Y. (ET) ▲Capitol Greyhound Term. {(30)} ar | 852p 1247 434 845
+800p 245p 810 450 | lv New York, N.Y. ▲Pennsylvania Grey. Term. {(30)} ar | 837p 1232 419 825
+↓ 305p ↓ 510 | lv ▲Jersey City, N.J. lv | ↑ 1212 ↑ ↑
+830p 325p 840 530 | lv ▲Newark (P.R.R. Station) lv | 807p 1152p 349 755
+835p 330p 845 ↓ | lv ▲Newark (Pub. Serv. Term.) lv | ↑ ↑ ↑ ↑
+↓ ↓ 900 ↓ | lv ▲Elizabeth lv | 752p ↑ 334 ↑
+↓ ↓ f ↓ | lv Rahway lv | f ↑ f ↑
+↓ ↓ 927 ↓ | lv Metuchen lv | 725p ↑ 309 ↑
+↓ ↓ 936 ↓ | lv Highland Park lv | 716p ↑ 300 ↑
+↓ ↓ 940 ↓ | lv ▲New Brunswick (Camp Kilmer) lv | 712p ↑ 256 ↑
+#935p #430p ↓ #630 | ar ▲Deans (Greyhound) lv | ↑ 1052p ↑ 655
+945p 440p ↓ 640 | lv ▲Deans (Post House) ar | ↑ #1042p ↑ #645
+↓ ↓ 952 ↓ | lv Franklin Park lv | 700p ↑ 245 ↑
+↓ ↓ #1001 ↓ | ar ▲Kingston (Greyhound) lv | 651p ↑ 237 ↑
+↓ ↓ 1011 ↓ | lv ▲Kingston (Post House) ar | #641p ↑ 237 ↑
+↓ ↓ 1021 ↓ | lv ▲Princeton lv | 631p ↑ 227 ↑
+↓ ↓ 1033 ↓ | lv Lawrenceville lv | 619p ↑ 217 ↑
+1020p 515p 1045 715 | lv ▲Trenton (Perry St. Term.) lv | 607p 1007p 207 610
+↓ 557p 1127 757 | lv Philadelphia, Pa. Oxford Circle lv | 525p 925p 125 ↑
+↓ 607p 1137 807 | lv ▲Broad St. & Erie Ave. lv | 515p 915p 115 ↑
+1120p 622p 1152 822 | ar ▲Broad St. Sta. (P.R.R.) {■} lv | ⊙455p ⊙855p ⊙100 510
+1130p ⊙715p ⊙100p ⊙830 | lv Broad St. Sta. (P.R.R.) {■} ar | 352p 822p 1252 505
+1150p 735p 120p 850 | lv ▲Upper Darby lv | 332p 802p 1232 449
+1202 747p 132p 902 | lv ▲Darby lv | 320p 750p 1220 441
+1220 805p 150p 920 | lv ▲Chester lv | 302p 732p 1202 427
+1228 813p 158p 928 | lv ▲Marcus Hook lv | 254p 724p 1154p 419
+1248 833p 218p 948 | lv ▲Wilmington, Del. (Grey.Term.) lv | 234p 704p 1134p 401
+#108 #853p #238p #1008 | ar State Road lv | 214p 644p 1114p 344
+118 903p 248p 1018 | lv State Road ar | #204p #634p #1104p #334
+131 916p 301p 1031 | lv St. Georges lv | 151p 621p 1051p 321
+144 929p 314p 1044 | lv Odessa lv | 138p 608p 1038p 308
+155 940p 325p 1055 | lv Blackbird lv | 127p 557p 1027p 257
+205 950p 335p 1105 | lv ▲Smyrna lv | 117p 547p 1017p 247
+225 1010p 355p 1125 | lv ▲Dover lv | 1257p 527p 957p 227
+232 1017p 402p 1132 | lv ▲Camden lv | 1250p 520p 950p 220
+f f f f | lv Woodside lv | f f f f
+f f f f | lv Canterbury lv | f f f f
+246 1031p 416p 1146 | lv Felton lv | 1236p 506p 936p 206
+256 1041p 426p 1156 | lv ▲Harrington lv | 1226p 456p 926p 156
+f f f f | lv Farmington lv | f f f f
+311 1056p 441p 1211p | lv Greenwood lv | 1211p 441p 911p 141
+319 1104p 449p 1219p | lv ▲Bridgeville lv | 1203p 433p 903p 133
+332 1117p 502p 1232p | lv ▲Seaford lv | 1150 420p 850p 120
+343 1128p 513p 1243p | lv ▲Laurel lv | 1139 409p 839p 109
+355 1140p 525p 1255p | lv ▲Delmar, Del.-Md. lv | 1127 357p 827p 1257
+‖404 ‖1153p ‖538p ‖108p | ar ▲Salisbury lv | 1114 344p 814p 1244
+428 1213 558p 128p | lv ▲Salisbury ar | ‖1054 ‖324p ‖754p ‖1224
+f f f f | lv Loretta lv | f f f f
+451 1236 621p 151p | lv ▲Princess Anne lv | 1031 301p 731p 1201
+501 1246 631p 201p | lv Westover Jct. lv | 1021 251p 721p 1151p
+f f f f | lv Costen lv | f f f f
+515 100 645p 215p | lv ▲Pocomoke City lv | 1007 237p 707p 1137p
+f f f f | lv ▲New Church, Va. {♦ (30) (33)} lv | f f f f
+532 117 702p 232p | lv ▲Oak Hall (T's Corner) lv | 950 220p 650p 1120p
+539 124 709p 239p | lv ▲Temperanceville lv | 943 213p 643p 1113p
+f f f f | lv Mappsville lv | f f f f
+549 134 719p 249p | lv ▲Nelsonia lv | 933 203p 633p 1103p
+603 148 733p 303p | lv ▲Accomac lv | 919 149p 619p 1049p
+f f f f | lv Tasley lv | f f f f
+609 154 739p 309p | lv ▲Onley lv | 913 143p 613p 1043p
+f f f f | lv ▲Melfa lv | f f f f
+f f f f | lv Keller lv | f f f f
+622 207 752p 322p | lv ▲Painter lv | 900 130p 600p 1030p
+f f f f | lv Belle-Haven lv | f f f f
+629 214 759p 329p | lv ▲Exmore lv | 853 123p 553p 1023p
+f f f f | lv Nassawadox lv | f f f f
+f f f f | lv Wierwood lv | f f f f
+f f f f | lv Bird's Nest lv | f f f f
+f f f f | lv Machipongo lv | f f f f
+652 237 822p 352p | lv ▲Eastville lv | 830 100p 530p 1000p
+700 245 830p 400p | lv Cheriton lv | 822 1252p 522p 952p
+707 252 837p 407p | ar ▲Cape Charles lv | 815 1245p 515p 945p
+715 300 845p 415p | lv ▲Cape Charles {♟} ar | 815 1245p 515p 945p
+900 445 1030p 600p | ar Little Creek {♦ ♟} lv | 630 1100 330p 800p
+905 450 1035p 605p | lv Little Creek {★} ar | 625 1055 325p 755p
+930 515 1100p 630p | ar ▲Norfolk (ET) {(33) ★} lv | 555 1025 255p 725p
+[note] ♟ at Cape Charles and Little Creek: Via Virginia Ferry Corp., between Cape Charles and Little Creek.
+kind #1,#2,#3,#4,#5,#6,#7,#8 rows Cape Charles to Little Creek = ship
