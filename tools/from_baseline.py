@@ -15,12 +15,16 @@ def names(): return {p.stem for p in IN.glob('*.json') if has(p.stem)}
 def large(P): return lambda n:P.key(n) in P.MAJ or P.key(n) in LARGE
 LARGE=set('richmond washington newark baltimore dallas houston cleveland cincinnati detroit indianapolis louisville memphis denver'.split())
 def known(P,b): return lambda n:(k:=P.key(P.split_state(P.wide(n))[0])) in P.BY[2]['bus' if b=='bus_' else 'rail'] or k in P.BY[2]['bus'] or k in P.BY[2]['rail']
+def freight(x):
+    """a train that takes no passengers: it stays in data/parsed, and the site, which is for travellers, does not show it. A mixed train is none"""
+    C=[c for s in x['segments'] for c in s]; return bool(C) and all(c.get('kind')=='freight' for c in C)      # not by a note 'Freight Service only', which often holds for the end of the line alone (Summit Park to Thiells)
 def load(n,P=None):
     d=json.loads((IN/f'{n}.json').read_text(encoding='utf8')); st=Counter()
     F={x['operator'] for t in d['tables'] for x in t['trips'] if x.get('operator')}; full={f:max((g for g in F if g.startswith(f)),key=len) for f in F}      # 'Reading Transportation' and 'Reading Transportation Co.' on one page
     for t in d['tables']:
         out=[]; new={}
         for i,x in enumerate(t['trips']):
+            if freight(x): st['freight']+=1; continue
             x=dict(x); calls=[c for s in x['segments'] for c in s]; w=x.get('meets',x.get('branch')); host=new.get(w) if type(w) is int and w!=i else None
             for c in calls:
                 if P:
