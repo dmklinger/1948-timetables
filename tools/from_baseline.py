@@ -50,8 +50,12 @@ def clock_heading(t,book):
     """what the heading of the table says of its clock, for clocks.py: 'Eastern Daylight Saving Time' over a table of buses, and '(Pacific time.)' over Jasper to Prince Rupert, where Jasper, Geikie and Decoigne are in Alberta. A railroad table says it with one word, and so it holds only where nothing else in the table names another zone"""
     s=t.get('clock_text') or ''
     if book!='rail': v=clocks.heading([s]); t.update({'clock':v} if v else {}); return
-    if not(m:=ONLY.fullmatch(s.strip(' .()'))): return
-    z=clocks.ZONES[m[1][0].lower()]; C=[c for x in t['trips'] for g in x['segments'] for c in g]
+    m=ONLY.fullmatch(s.strip(' .()')); top=m and m[1].title(); C=[c for x in t['trips'] for g in x['segments'] for c in g]
+    if len({(c.get('zone') or top or '').split(' ')[0] for c in C}-{''})>1:      # '(Mountain time.)' on a line of its own between the towns: all that stands below it goes by that clock
+        for c in C:
+            if (w:=c.get('zone') or top) and not clocks.of(c['stop']): c['line_clock']=(clocks.ZONES[w[0].lower()]-('daylight' in w.lower()),'daylight' in w.lower())
+    if not m: return
+    z=clocks.ZONES[m[1][0].lower()]
     if all(k is None or k==(z,False) for k in {clocks.of(c['stop']) for c in C}) and all(clocks.ZONES.get(c['zone'][0].lower())==z for c in C if c.get('zone')): t['heading_zone']=z
 def load(n,P=None):
     d=json.loads((IN/f'{n}.json').read_text(encoding='utf8')); st=Counter()
@@ -67,7 +71,7 @@ def load(n,P=None):
             w=x.get('meets',x.get('branch')); host=new.get(w) if type(w) is int and w!=i else None
             for c in calls:
                 if P:
-                    part=taken(c['stop'],large(P),known(P,n[:4]),c.pop('group',None)); k=clocks.of(c['stop']); full_=c['stop']
+                    part=taken(c['stop'],large(P),known(P,n[:4]),c.pop('group',None)); k=clocks.of(c['stop']) or c.pop('line_clock',None); full_=c['stop']
                     if k: c['clock']=k
                     if part.get('road'): c['road']=part['road']
                     if part.get('bus'): c['by']='bus'

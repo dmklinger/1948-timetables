@@ -50,6 +50,17 @@ def behind(k,st):
     "what the clock printed behind a town's name (of) says there -> [standard time of or None for the town's own, daylight time?] or None"
     u=None if not k or st not in HOME else [None,k[1]] if k[0]=='own' else [3 if st in WEST else 1,True] if k[0]=='c?' else [k[0]+k[1],k[1]]
     return u if not u or u[0] is None or abs(u[0]-HOME[st])<2 else None      # misread, or the time of another town
+def turning(q,own):
+    """'Broadview (Central time) 5:20, Broadview (Mountain time) 4:35, Grenfell 4:57, Regina 7:05': where a town stands twice with two clocks the clock is changed for all that follows, up to the next town that names one, and what comes before goes by the first, whatever the rest of their state keeps -> {number of the stop: clock}"""
+    out={}; town=lambda c:re.sub(r'\W+','',re.sub(r'\(.*?\)','',c['stop'])).lower(); fits=lambda u,c:u[0] is not None and abs(u[0]-HOME[c['state']])<2
+    for i in range(len(q)-1):
+        a,b=own[i],own[i+1]
+        if not a or not b or a[0] is None or b[0] is None or a[0]==b[0] or a[1]!=b[1] or town(q[i])!=town(q[i+1]): continue
+        for way,u,r in((1,b,range(i+2,len(q))),(-1,a,range(i-1,-1,-1))):
+            for j in r:
+                if own[j] or not fits(u,q[j]): break
+                out.setdefault(j,u)
+    return out
 def printed(tables):
     """Writes down for every stop the clock it is printed by, where the pages say so: c['told']=[standard time of, daylight time?, and 1 where only the heading names the time zone]. Behind the name of a town, which holds for the stops of that state up to the next such
     name; in the heading of the table; on the page. The railroads print standard time where nothing else is said. A bus table that says nothing goes by the clock of those that print the same buses (twins), or else by that
@@ -68,8 +79,9 @@ def printed(tables):
                 k=c.pop('clock',None); u=behind(k,c['state']); u=u and tuple(u)
                 if u is None and pg=='CA' and c['state']=='CA' and not k: u=(3,True)
                 own.append(u)
+            held=turning(q,own)
             for i,c in enumerate(q):
-                u=own[i]; z=HOME[c['state']]; over=False
+                u=own[i] or held.get(i); z=HOME[c['state']]; over=False
                 if u is None:
                     a=next((j for j in range(i-1,-1,-1) if own[j]),None); b=next((j for j in range(i+1,len(q)) if own[j]),None)
                     if a is not None and b is not None and own[a]==own[b] and b-a<8 and (mins(q[b])-mins(q[a]))%1440<=240 and c['state'] in(q[a]['state'],q[b]['state']): u=own[a]      # Verdi and Reno, between Truckee and Sparks
