@@ -61,6 +61,8 @@ def read(text,name):
     for n,l in L:      # the signs first: which letters are signs is known only when all are read
         if m:=re.match(r'^format:\s*(\d+)',l): fmt=int(m[1])
     P['format']=fmt; mine=lambda: sorted({s['sign'] for s in P['signs']+(tab['signs'] if tab else [])},key=len,reverse=True)
+    def fits(l):      # as many cells as the table has columns on that side
+        p=(' '+re.sub(r'\{[^}]*\}','',l)+' ').split(' | '); k=[sum(c['side']==d for c in tab['columns']) for d in('left','right')]; return bool(tab['columns']) and 1<len(p)<=3 and not re.search(r'[A-Za-z]{3}',p[0]+' '+(p[2] if len(p)>2 else '')) and len(p[0].split())==k[0] and (len(p[2].split()) if len(p)>2 else 0)==k[1]
     def sign(l,to):
         k,_,v=l.partition(' = '); m=re.match(r'^(\S+?)(?: \((.*)\))?$',k)
         to.append(dict(line=0,sign=m[1] if m else k,**({'looks':m[2]} if m and m[2] else {}),text=v)); return to[-1]
@@ -77,6 +79,7 @@ def read(text,name):
             elif here=='signs': P.setdefault('signs_at',[]).append(n)
             if here!='signs' and h[2] and here not in('table','train'): bad.append((n,f'[{here}] takes no name'))
             continue
+        if here in('note','signs') and tab and (fits(l) or re.match(r'^(---|==)',l)): here=tab['type']      # a note or the signs stood in the middle of the table, and here it goes on
         if here=='head':
             k,c,v=l.partition(':')
             if c and k in HEAD: P['head'].append(dict(line=n,key=k,text=v.strip()))
@@ -89,6 +92,7 @@ def read(text,name):
         elif here in('equipment','fares'): last['rows'].append(dict(line=n,cells=[x.strip() for x in l.split('|')]))
         else: line(tab,n,l,bad,sign)
     for t in P['tables']:
+        if not t['rows'] and t['columns'] and any(c['head']!='-' for c in t['columns']): bad.append((t['line'],'a table with columns and no rows: '+(t['title'] or t['id'])[:60]))
         tab=t; k=mine(); 
         for r in t['rows']:
             for c in r.get('cells',[]):
