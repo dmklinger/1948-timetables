@@ -1,0 +1,166 @@
+format: 2
+page: bus_0053
+printed: 49
+kind: timetable
+company: Pennsylvania Greyhound Lines
+text: All times shown are standard time—add one hour for daylight saving time
+text: Tables 31-31a
+
+[signs]
+♦ = Interstate. No local passengers will be carried.
+▲ = Agency stations to which baggage may be checked.
+ø = No persons will be transported on these trips whose entire ride is within the State of Illinois.
+★ = Intrastate. Local passengers may be handled.
+‖ = Lunch stop.
+# = Rest stop.
+⊙ (circle with a dot, in the hour figures) = Change buses.
+(15) = Via Great Lakes Greyhound Lines.
+♟ (small bus sign) = Mo. Kansas and Okla. Coach Lines.
+(21) = Via Central Greyhound Lines.
+(27) = Dixie Greyhound Lines, Inc.
+(70) = Via Pacific Greyhound Lines.
+(86) = Southeastern Greyhound Lines, Inc.
+(88) = Via Southwestern Greyhound Lines.
+(94) = Teche Greyhound Lines.
+(ET) = Eastern Time.
+(CT) = Central Time.
+(MT) = Mountain Time.
+(PT) = Pacific Time.
+‡ (sign like a double bus) = Through Express coach, Detroit-Memphis.
+● = Through Express coach, Detroit-St. Louis.
+f = Flag stop.
+
+[table 31] DETROIT-INDIANAPOLIS-ST. LOUIS
+at: 0.06 0.09 0.96 0.63
+date: 1948-06-15
+clock: Eastern Standard Time at Detroit and to Antwerp; Central from Antwerp (CT)
+text: Left of the stations read down, right of them read up
+text: Intrastate. See Restrictions (printed sideways beside Toledo to Antwerp)
+cols: - - - - - - - - - - - - | - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #2,#3,#4,#6,#8 rows Waterville to Antwerp = Express
+note #2,#4,#6 rows Roanoke to Elwood = Express
+note #3,#8 rows Jonesboro Road to Noblesville = Detroit-Memphis
+note #1 rows Jonesboro Road to Noblesville = Via Elwood
+note #11 rows Waterville to Antwerp = Via Short Way Lines
+note #15,#17,#19,#21,#23 rows Waterville to Antwerp = Express
+note #15,#24 rows Jonesboro Road to Noblesville = Express. Via Ind. No. 37
+note #17,#23 rows Jonesboro Road to Noblesville = Memphis-Detroit
+note #22 rows Jonesboro Road to Noblesville = Express
+PM ●PM ‡PM ●PM PM ●PM PM ‡AM AM AM AM AM | ^ | PM PM PM PM ‡PM AM ●AM AM AM ●AM ‡AM ●PM
+1155p 1015p 900p 615p 415p 215p 1215p 1015 815 630 . 200 | lv Grey. Depot, Wash. & Gr., Detroit, Mich. {♦ (ET) (31)} lv | 330p 630p 740p 1035p 1115p 230 315 . 710 935 1105 1245p
+↓ ↓ ↓ ↓ 500p ↓ 100p ↓ 900 715 . ↓ | lv Flat Rock lv | ↑ 545p ↑ 950p ↑ 145 ↑ . ↑ ↑ ↑ 1200p
+↓ ↓ ↓ ↓ 524p ↓ 124p ↓ 924 739 . ↓ | lv Monroe Jct. lv | ↑ 521p ↑ 926p ↑ 121 ↑ . ↑ ↑ ↑ 1136
+137 1157p 1042p 757p 600p 357p 200p 1157 1000 815 . 342 | ar Toledo, Ohio {▲ ♦} lv | 145p 445p 555p 850p 933p 1245 130 . 528 753 923 1100
+---
+. 700p 700p . 115p . 915 630 630 . 130 1115p | lv Cleveland {(21)} ar | 545p 945p 1015p 1230 . . 550 . 905 1230p . 325p
+. 1025p 1025p . 445p . 1245p 950 950 . 445 230 | ar Toledo {(21)} lv | 220p 545p 630p 904p . . 230 . 540 900 . 1159
+---
+137 1157p 1042p 757p 600p 357p 200p 1157 1000 815 630 342 | lv Toledo, Ohio {★} ar | 145p 445p 555p 850p 933p 1245 130 . 528 753 923 1100
+f #1217 #1102p #817p #622p #417p #222p ‖1217p #1022 #835 ↓ f | ar Maumee lv | 123p 423p 533p 828p 913p 1223 118 . 508 733 903 1038
+f 1232 1117p 832p 647p 432p 237p 1247p 1037 850 ↓ f | lv Maumee ar | ‖1253p #408p #518p #813p #858p #1208 #103 . #453 ‖703 ‖833 #1023
+f ↓ ↓ ↓ 657p ↓ 247p ↓ 1047 900 ↓ f | lv Waterville lv | ↑ 358p ↑ 803p ↑ 1158p ↑ . ↑ ↑ ↑ 1013
+f ↓ ↓ ↓ 714p ↓ 304p ↓ 1104 917 ↓ f | lv Grand Rapids Jct. lv | ↑ 341p ↑ 746p ↑ 1141p ↑ . ↑ ↑ ↑ 956
+↓ ↓ ↓ ↓ 716p ↓ ↓ ↓ ↓ 919 ↓ ↓ | lv Grand Rapids {▲} lv | ↑ ↑ ↑ 743p ↑ ↑ ↑ . ↑ 633 ↑ 953
+f ↓ ↓ ↓ 719p ↓ 304p ↓ 1104 922 ↓ f | lv Grand Rapids Jct. lv | ↑ 341p ↑ 741p ↑ 1141p ↑ . ↑ f ↑ 951
+f ↓ ↓ ↓ 744p ↓ 329p ↓ 1129 947 ↓ f | lv Napoleon {▲} lv | f 316p ↑ 716p ↑ 1116p ↑ . ↑ f ↑ 926
+f ↓ ↓ ↓ 758p ↓ 343p ↓ 1143 1001 ↓ f | lv Florida lv | ↑ 302p ↑ 702p ↑ 1102p ↑ . ↑ f ↑ 912
+f ↓ ↓ ↓ f ↓ f ↓ f f ↓ f | lv Independence lv | ↑ f ↑ f ↑ f ↑ . ↑ f ↑ f
+f ↓ ↓ ↓ 815p ↓ 400p ↓ 1200p 1018 ↓ f | lv Defiance {▲} lv | 1145 245p ↑ 645p ↑ 1045p ↑ . ↑ f ↑ 855
+f ↓ ↓ ↓ 839p ↓ 424p ↓ 1224p 1042 ↓ f | lv Cecil Cross Road lv | ↑ 221p ↑ 621p ↑ 1021p ↑ . ↑ f ↑ 831
+f ↓ ↓ ↓ 854p ↓ 439p ↓ 1239p 1057 ↓ f | lv Antwerp {▲ (ET)} lv | f 206p ↑ 606p ↑ 1006p ↑ . ↑ f ↑ 816
+f ↓ ↓ ↓ 754p ↓ 339p ↓ 1139 957 ↓ f | lv Antwerp {▲ (CT)} lv | f 106p ↑ 506p ↑ 906p ↑ . ↑ f ↑ 716
+#325 #200 #1245 #1000p #835p ‖600p ‖420p #215p ‖1220p #1038 845 ‖530 | ar Fort Wayne, Ind. {▲} lv | 925 1225p 150p 425p 530p 825p 935p . 125 335 505 635
+340 215 100 1015p 850p 630p 450p 230p 1250p 1050 ⊙850 600 | lv Fort Wayne, Ind. {▲} ar | #910 ‖1155 ‖120p ‖355p ‖500p ‖755p #920p 1220 #110 #320 #450 ‖605
+↓ ↓ f ↓ 917p ↓ 517p ↓ 117p 1117 917 ↓ | lv Roanoke {▲} lv | 844 1128 1253p 328p ↑ 728p 853p f 1243 ↑ ↑ f
+↓ ↓ ↓ 1055p 933p 710p 533p ↓ 133p 1133 933 640 | lv Huntington {▲} lv | 828 1112 1237p 312p 420p 712p 837p 1140p 1227 240 ↑ 525
+↓ ↓ ↓ ↓ 952p ↓ 552p ↓ 152p 1152 952 ↓ | lv Mt. Etna lv | 810 1053 1218p 253p ↑ 653p 818p f 1208 ↑ ↑ ↑
+458 333 218 1133p #1016p 748p #616p 348p #216p 1216p #1016 718 | ar Marion {▲} lv | 747 1029 1154 229p 342p 629p 754p 1102p 1144p 202 332 447
+458 333 218 1133p 1026p 748p 626p 348p 226p 1216p 1026 718 | lv Marion {▲} ar | 747 #1019 1154 #219p 342p #619p 754p 1102p #1134p 202 332 447
+↓ ↓ ↓ ↓ 1037p ↓ 637p ↓ 237p ↓ 1037 ↓ | lv Jonesboro Road lv | ↑ 1008 ↑ 208p ↑ 608p ↑ ↑ 1123p ↑ ↑ ↑
+↓ ↓ ↓ ↓ 1045p ↓ 645p ↓ 245p ↓ 1045 ↓ | lv Fairmount Road, Ill. lv | ↑ 1000 ↑ 200p ↑ 600p ↑ ↑ 1115p ↑ ↑ ↑
+↓ ↓ ↓ ↓ 1104p ↓ 704p ↓ 304p ↓ 1104 ↓ | lv Alexandria {▲} lv | ↑ 941 ↑ 141p ↑ 541p ↑ ↑ 1056p ↑ ↑ ↑
+↓ ↓ ↓ ↓ 1125p ↓ 725p ↓ 325p ↓ 1125 ↓ | lv Anderson {▲} lv | ↑ 920 ↑ 120p ↑ 520p ↑ ↑ 1035p ↑ ↑ ↑
+↓ ↓ ↓ ↓ 1143p ↓ 743p ↓ 343p ↓ 1143 ↓ | Pendleton {▲} | ↑ 902 ↑ 102p ↑ 502p ↑ ↑ 1017p ↑ ↑ ↑
+↓ ↓ ↓ ↓ 1157p ↓ 757p ↓ 357p ↓ 1157 ↓ | lv Fortville {▲} lv | ↑ 848 ↑ 1248p ↑ 448p ↑ ↑ 1003p ↑ ↑ ↑
+↓ ↓ ↓ ↓ 1205 ↓ 805p ↓ 405p ↓ 1205p ↓ | lv McCordsville lv | ↑ 840 ↑ 1240p ↑ 440p ↑ ↑ 955p ↑ ↑ ↑
+↓ ↓ ↓ ↓ 1210 ↓ 810p ↓ 410p ↓ 1210p ↓ | lv Oaklandon {▲} lv | ↑ 835 ↑ 1235p ↑ 435p ↑ ↑ 950p ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ 821p ↓ ↓ ↓ ↓ ↓ 751 | lv Elwood {▲} lv | ↑ ↑ 1114 ↑ ↑ ↑ 714p ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | lv Noblesville lv | ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+645 ‖520 405 #120 1245 #935p 845p 535p 445p 205p 1245p 905 | ar Indianapolis {▲} lv | ⊙600 ⊙800 ⊙1000 ⊙1200p ⊙155p ⊙400p 600p ⊙915p 915p 1215 ⊙145 300
+⊙910 550 ⊙430 135 ⊙130 950p ⊙935p ⊙630p ⊙630p ⊙205p ⊙115p ⊙910 | lv Indianapolis {▲} ar | 530 730 945 1200p 100p 300p ‖530p 800p 800p #1200 1240 #230
+1100 ø740 657 ø325 320 ø1140p 1125p 820p 820p 355p 342p 1100 | lv Terre Haute {▲} lv | 340 540 755 900 1110 100p ø340p 610p 610p ø1010p 1048p ø1240
+↓ ↓ 725 ↓ ↓ ↓ ↓ ↓ ↓ ↓ 410p ↓ | lv Marshall {▲} lv | ↑ ↑ 730 . 1043 . ↑ ↑ ↑ ↑ 1005p ↑
+‖1245p ø925 #849 ø510 ‖505 ø125 #110 #1005p #1005p ‖540p ‖534p ‖1245p | ar Effingham {▲} lv | 155 355 610 . 925 . ø155p 425p 425p ø825p 841p ø1055p
+115p ø940 904 ø540 535 ø140 125 1020p 1020p 610p 604p 115p | lv Effingham {▲} ar | #140 #340 ‖540 . #910 . ø140p #410p #410p ø810p #826p ø1040p
+205p ↓ 959 ↓ 630 ↓ ↓ 1100p 1110p ↓ 659p 205p | lv Vandalia {▲} lv | ↑ ↑ ↑ . 820 . ø1250p ↑ ↑ ↑ 731p ø950p
+↓ ↓ 1135 ↓ 805 ↓ ↓ ↓ ↓ ↓ 835p ↓ | lv Collinsville {▲} lv | ↑ ↑ ↑ . ↑ . ↑ ↑ ↑ ↑ 555p ↑
+355p ø1220p 1159 ø820 830 ø420 405 100 100 850p 900p 355p | ar St. Louis, Mo. {▲ ★ (31)} lv | 1100p 100 300 . 630 . ø1100 130p 130p ø530p 530p ø800p
+---
+415p 130p 130p 930 930 500 500 150 150 945p 945p 415p | lv St. Louis, Mo. {(CT) (88)} ar | ♟1015p 1229 220 . ♟540 . 1002 100p 100p 423p 423p 654p
+539 320 320 1152p 1152p 659p 659p 407p 407p 1119 1119 539 | ar Tulsa lv | ♟820 1000 1230p . ♟330p . 900p 1145p 1145p 215 215 500
+♟1100 840 840 ♟500 ♟500 1155p 1155p 855p 855p 410p 410p ♟1100 | ar Oklahoma City lv | ♟415 545 730 . ♟1015 . 405p 635p 635p 930p 930p 1220
+. 436p 436p 1240p 1240p 718 718 413 413 1218 1218 . | ar Amarillo lv | . . 1205 . . . 800 1015 1015 140p 140p 430p
+. 1205 1205 925p 925p 258p 258p 1125 1125 731 731 . | ar Albuquerque, N.M. {(70) (88)} lv | . . 230p . . . 1000p 1245 1245 . . 700
+. 1010 1010 745p 745p 220p 220p 740 740 405 405 . | ar Los Angeles, Cal. {(PT) (70)} lv | . . 300p . . . 900p 1130p 1130p . . 830
+---
+515p 1235p 1235p 1000 1000 500 500 140 140 900p 1140p 515p | lv St. Louis, Mo. {(CT) (88)} ar | 949p 1230 237 . 554 . 915 . . 440p 440p 659p
+1218 847p 847p 617p 617p 109p 109p 923 923 435 718 1218 | ar Kansas City, Mo. lv | 135p 525p 645p . 1015p . 115 . . 825 825 1045
+545p 218p 218p . . 653 653 311 311 . . 545p | ar Denver, Colo. {(MT)} lv | 430p ↑ 1030p . 100 . 545 . . . . ↑
+134 . . . . 814p 814p 1129 1129 . . 134 | ar Albuquerque, N.M. {(70) (88)} lv | 1230 200p 645 . 545p . 545p . . . . 645
+1010p . . . . 745p 745p 740 740 . . 1010p | ar Los Angeles, Cal. {(PT) (70)} lv | 1130p 300p 830 . 700p . 700p . . . . 800
+---
+415p 130p 130p 930 930 500 500 150 150 945p 945p 415p | lv St. Louis, Mo. {(CT) (88)} ar | ♟1015p 1229 220 . ♟540 . 1002 100p 100p 423p 423p 654p
+539 320 320 1152p 1152p 649p 649p 407p 407p 1119 1119 539 | ar Tulsa, Okla. lv | ♟820 1000 1230p . ♟330p . 900p 1145p 1145p 215 215 500
+357p 128p 128p 946 946 430 430 210 210 942p 942p 357p | ar Dallas, Tex. lv | . 1159p 110 . 500 . 1100 145p 145p 415p 415p 730p
+1051 512 512 435 435 829p 829p 750p 750p 105p 105p 1051 | ar El Paso, Tex. {(MT) (88) (70)} lv | . 530 545 . 1130 . 400p 800p 800p 800p 800p .
+935 150 150 150 150 515p 515p 515p 515p 930 930 935 | ar Los Angeles, Cal. {(PT) (70)} lv | . 700 600 . 100p . 300p 930p 930p 930p 930p .
+---
+715 715 420 245 . 1115p . 605p 515p . 115p 915 | lv Indianapolis, Ind. {(CT) (16)} ar | 510 . 910 1150 125p 350p . 750p 750p 1010p 130 130
+1240p 1240p 930 915 . 515 . 1100p 1145p . 745p 345p | ar Evansville, Ind. {(CT) (16) (27)} lv | 1100p . 245 625 830 545 . 125p 125p 430p 835p 835p
+945p 945p 505p 505p . 400p . 615 935 . . 1229 | ar Memphis, Tenn. {(27) (94)} lv | 1230p . 600p . 100 1245 . 300 300 700 100p 100p
+1235p 1235p 635 635 . 635 . 700p 1130p . . 1235p | ar New Orleans, La. {(94)} lv | 100 . 100 . 1100 1100 . . . 800p 100 100
+---
+700 700 500 300 100 1000p 900p 600p 500p 300p 100p 1000 | lv Indianapolis, Ind. {(CT) (31)} ar | 545 755 1000 1055 1255p 255p 455p 855p 855p 1155p 1255 200
+1100 1100 855 655 455 155 1255 955p 900p 700p 500p 155p | ar Louisville, Ky. {(CT) (31) (86)} lv | 245 400 600 700 900 1100 100p 500p 500p 800p 900p 1000p
+458p 458p 254p 1244p 1105 845 634 435 225 1234 1045p 758p | ar Nashville, Tenn. {(86)} lv | 900p 1015p 1230 130 . 400 710 1045 1045 100p 100p 330p
+
+[note] Restrictions: No passengers will be transported whose entire ride is between Maumee and Toledo or intermediate points, or between Indianapolis and Elwood and intermediate points. Interstate passengers only may be carried to or from New Haven, Ind.
+
+[table 31A] Through Express Service DETROIT-MEMPHIS
+at: 0.03 0.64 0.42 0.82
+date: 1948-03-15
+clock: Standard Time; Eastern to Maumee, Central from Ft. Wayne
+text: Printed sideways. Left of the stations read down, right of them read up
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM AM
+900p 1015 | lv Detroit {(ET) (31)} ar | 1115p 1105
+1042p 1157 | lv Toledo, Ohio lv | 933p 923
+1102p 1217p | ar Maumee {‖ #} lv | 913p 903
+1117p 1247p | lv Maumee {(ET)} ar | #858p ‖833
+1245 #215p | ar Ft. Wayne, Ind. {# (CT)} lv | 530p 505
+100 230p | lv Ft. Wayne, Ind. ar | ‖500p #450
+#405 ‖535p | ar Indianapolis {(31)} lv | 155p 145
+420 605p | lv Indianapolis {(16)} ar | ‖125p #130
+545 730p | lv Bloomington lv | 1200p 1205
+‖705 #850p | ar Loogootee lv | 1040 1045p
+735 905p | lv Loogootee {#} ar | 1025 1030p
+800 930p | lv Washington lv | 1000 1005p
+#930 1100p | ar Evansville {# (16)} lv | 830 835p
+945 1115p | lv Evansville {(27)} ar | ‖800 #820p
+1115 1245 | lv Marion, Ky. lv | 630 650p
+1215p #145 | ar Paducah {‖} lv | 530 550p
+1245p 155 | lv Paducah ar | #520 ‖520p
+130p 240 | lv Mayfield lv | 435 435p
+205p 315 | lv Fulton lv | 400 400p
+220p 330 | lv Union City, Tenn. lv | 345 345p
+#310p #420 | ar Dyersburg lv | 255 255p
+320p 430 | lv Dyersburg ar | #245 #245p
+505p 615 | ar Memphis {(CT) (27)} lv | 100 100p
+---
+615p 700 | lv Memphis, Tenn. {(27)} ar | 1215 1230p
+1245 1225p | ar Jackson, Miss. {(27)} lv | 545p 700
+---
+100 1245p | lv Jackson, Miss. {(94)} ar | 515p 635
+635 700p | ar New Orleans, La. {(94)} lv | 1100 100

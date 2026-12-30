@@ -1,0 +1,127 @@
+format: 2
+page: bus_0052
+printed: 48
+kind: timetable
+company: Pennsylvania Greyhound Lines
+text: All times shown are standard time—add one hour for daylight saving time (printed SGOWN for SHOWN)
+text: Table 15
+text: With Connections to and from Washington, Atlantic City, Buffalo and Syracuse
+
+[signs]
+M = Public Service Interstate Transp. Co's. connections made at Broad St. Sta., Philadelphia, Pa. and Quaker City Bus Company's connection made at 1311 Arch St., Philadelphia, Pa.
+✤ = Time shown and connections made at Broad St. Sta., Philadelphia, Pa.
+(23) = Central Greyhound Lines, Inc. of New York.
+□ = Central Greyhound Lines, Inc. of New York.
+(198) = Public Service Interstate Transp. Co. Baggage may not be checked via this company.
+§ = Public Service Interstate Transp. Co. Baggage may not be checked via this company.
+♟ (small bus sign) = Reservations must be made in advance on all departures out of Philadelphia.
+★ = Intrastate service—See Restrictions above.
+A = Through coaches Philadelphia to and from Syracuse, N.Y.
+ø (small bus sign crossed by a stroke) = Pennsylvania Greyhound.
+Sun = Sunday only.
+▲ = Agency stations to which baggage may be checked.
+SH = Sundays and Holidays only.
+(99) = Quaker City Bus Co.
+⊛ (small circled star) = Intrastate passengers only will be handled on these trips.
+# = Rest stop—Comfort station.
+‖ = Meal stop.
+f = Flag stop.
+(30) = Pennsylvania Greyhound Lines.
+
+[table 15] PHILADELPHIA-WILKES-BARRE-SCRANTON
+at: 0.03 0.12 0.96 0.71
+date: 1948-06-15
+clock: Eastern Standard Time
+text: (30)—Via Pennsylvania Greyhound, Inc. (Eastern Division)
+text: Left of the stations read down, right of them read up
+text: Local Service with Restrictions (printed sideways beside the stations, Jenkintown region to Stroudsburg)
+cols: 5802 7190 5880 7178 6104 7166 5868 6170 5856 7154 6146 5838 7132 5834 | 6131 7131 5833 5839 6155 7153 5855 5861 6177 7175 5877 6195 5885 7101 7113
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly SH Dly Dly Dly
+note 6104,6170,6146 = Through Coach from New York City to Wilkes-Barre
+note 6131,6155,6177,6195 = Through Coach from Wilkes-Barre to New York City
+note 6195 = Sundays and Holidays only
+note 7190,7178,7166,7154,7132 rows Fernridge to Blakeslee = Via Saylorsburg and Wilkes-Barre
+note 7131,7153,7175,7101,7113 rows Fernridge to Blakeslee = Via Wilkes-Barre and Saylorsburg
+PM PM PM PM PM AM AM PM AM AM AM AM AM AM | ^ Run Numbers (EST) | AM PM PM PM PM PM PM AM PM AM AM AM AM AM PM
+. A . . . . ⊛ . . A . . A . | ^ | . . . . . A . ⊛ . A . . . . A
+530p 330p 100p 100p . 1000 1000 . 730 730 . 330 130 130 | lv Washington, D.C. {(30)} ar | . 515p 515p 740p . 1045p 1045p 1245 . 400 400 . 600 945 1230p
+1005p 846p 535p 535p . 245p 245p . 1205p 1205p . 841 635 635 | ar Philadelphia, Pa. {★ (30)} lv | . 1201p 1201p 255p . 530p 530p 730p . 1125p 1125p . 125 430 755
+---
+800p 600p 400p 300p . 100p 100p . 1000 900 . . . . | lv Atlantic City, N.J. {(99) (198)} ar | . 118p 218p 418p . 718p 718p 918p . 118 118 . . . 1018
+1018p 818p 618p 518p . 318p 318p . 1218p 1118 . . . . | ar Philadelphia, Pa. {M (99) (198)} lv | . 1103 1203p 203p . 503p 503p 703p . 1103p 1103p . . . 803
+---
+1100p 900p 630p 620p . 400p 330p . 1230p 1220p . 915 650 645 | lv Broad St. Station {▲ ★ ♟ (30), Philadelphia, Pa.} ar | . 1057 1130 130p . 432p 430p 625p . 1017p 1015p . 100 342 712
+1115p 920p 650p 640p . 420p 350p . 1250p 1240p . 935 710 705 | lv Grey. Dpt. (Bd. & Erie) {Philadelphia, Pa.} ar | . 1042 1115 115p . 417p 415p 610p . 1002p 1000p . 1245 327 657
+f f f f . f f . f f . f f f | Jenkintown | . f f f . f f f . f f . f f f
+1134p 942p 712p 702p . 442p 412p . 112p 102p . 957 732 727 | Willow Grove {▲} | . 1020 1053 1253p . 355p 353p 548p . 940p 938p . 1223 305 635
+f f f f . f f . f f . f f f | Horsham | . f f f . f f f . f f . f f f
+f f f f . f f . f f . f f f | Neshaminy | . f f f . f f f . f f . f f f
+f f f f . f f . f f . f f f | Edison | . f f f . f f f . f f . f f f
+1156p 1004p 734p 724p . 504p 434p . 134p 124p . 1019 754 749 | Doylestown {▲} | . 958 1031 1231p . 333p 331p 526p . 918p 916p . 1201 243 613
+f f f f . f f . f f . f f f | Dyerstown | . f f f . f f f . f f . f f f
+f f f f . f f . f f . f f f | Danboro | . f f f . f f f . f f . f f f
+f f f f . f f . f f . f f f | Plumsteadville | . f f f . f f f . f f . f f f
+f f f f . f f . f f . f f f | Pipersville | . f f f . f f f . f f . f f f
+f f f f . f f . f f . f f f | Ottsville | . f f f . f f f . f f . f f f
+f f f f . f f . f f . f f f | Ferndale | . f f f . f f f . f f . f f f
+f f f f . f f . f f . f f f | Kintnersville | . f f f . f f f . f f . f f f
+f f f f . f f . f f . f f f | Riegelsville | . f f f . f f f . f f . f f f
+f f f f . f f . f f . f f f | Raubsville | . f f f . f f f . f f . f f f
+#1248 #1056p #826p #816p . #556p #526p . #226p #216p . #1111 #846 #841 | ar Easton (Greyhound Post House) {▲} lv | . 906 939 1139 . 241p 239p 434p . 826p 824p . 1109p 151 521
+1258 1106p 836p 826p . 606p 536p . 236p 226p . 1121 856 851 | lv Easton (Greyhound Post House) {▲ #} ar | . #856 #929 1129 . #231p #229p #424p . #816p #814p . 1059p #141 #511
+↓ f ↓ f . f ↓ . ↓ f . ↓ f ↓ | Stockertown | . f ↑ ↑ . f ↑ ↑ . f ↑ . ↑ f f
+↓ f ↓ f . f ↓ . ↓ f . ↓ f ↓ | Belfast | . f ↑ ↑ . f ↑ ↑ . f ↑ . ↑ f f
+↓ 1131p ↓ 851p . 631p ↓ . ↓ 251p . ↓ 921 ↓ | Wind Gap | . 831 ↑ ↑ . 206p ↑ ↑ . 751p ↑ . ↑ 116 446
+↓ 1139p ↓ 859p . 639p ↓ . ↓ 259p . ↓ 929 ↓ | Saylorsburg | . 823 ↑ ↑ . 158p ↑ ↑ . 743p ↑ . ↑ 108 438
+↓ f ↓ f . f ↓ . ↓ f . ↓ f ↓ | Broadheadville | . f ↑ ↑ . f ↑ ↑ . f ↑ . ↑ f f
+↓ 1151p ↓ 911p . 651p ↓ . ↓ 311p . ↓ 941 ↓ | Effort | . 811 ↑ ↑ . 146p ↑ ↑ . 731p ↑ . ↑ 1256 426
+↓ f ↓ f . f ↓ . ↓ f . ↓ f ↓ | Fernridge | . f ↑ ↑ . f ↑ ↑ . f ↑ . ↑ f f
+f ↓ f ↓ . ↓ f . f ↓ . f ↓ f | Sandts Eddy | . ↑ f f . ↑ f f . ↑ f . f ↑ ↑
+111 ↓ 849p ↓ . ↓ 549p . 249p ↓ . 1134 ↓ 904 | Martins Creek | . ↑ 916 1116 . ↑ 216p 411p . ↑ 801p . 1046p ↑ ↑
+f ↓ f ↓ . ↓ f . f ↓ . f ↓ f | Church Hill | . ↑ f f . ↑ f f . ↑ f . f ↑ ↑
+f ↓ f ↓ . ↓ f . f ↓ . f ↓ f | Mount Pleasant | . ↑ f f . ↑ f f . ↑ f . f ↑ ↑
+120 ↓ 858p ↓ . ↓ 558p . 258p ↓ . 1143 ↓ 913 | Richmond | . ↑ 907 1107 . ↑ 207p 402p . ↑ 752p . 1037p ↑ ↑
+f ↓ f ↓ . ↓ f . f ↓ . f ↓ f | Stone Church | . ↑ f f . ↑ f f . ↑ f . f ↑ ↑
+f ↓ f ↓ . ↓ f . f ↓ . f ↓ f | Mount Bethel | . ↑ f f . ↑ f f . ↑ f . f ↑ ↑
+130 ↓ 908p ↓ . ↓ 608p . 308p ↓ . 1153 ↓ 923 | Portland {▲} | . ↑ 857 1057 . ↑ 157p 352p . ↑ 742p . 1027p ↑ ↑
+f ↓ f ↓ . ↓ f . f ↓ . f ↓ f | Slateford | . ↑ f f . ↑ f f . ↑ f . f ↑ ↑
+138 ↓ 916p ↓ . ↓ 616p . 316p ↓ . 1201p ↓ 931 | Delaware Water Gap | . ↑ 849 1049 . ↑ 149p 344p . ↑ 734p . 1019p ↑ ↑
+145 ↓ 923p ↓ . ↓ ↓ . 323p ↓ . ↓ ↓ 938 | E. Stroudsburg {▲} | . ↑ 842 ↑ . ↑ 142p ↑ . ↑ 727p . 1012p ↑ ↑
+151 ↓ 929p ↓ □810p ↓ 623p □329p 329p ↓ □1027 1208p ↓ 944 | Stroudsburg {▲} | □820 ↑ 836 1042 □156p ↑ 136p 337p □735p ↑ 721p □1205 1006p ↑ ↑
+↓ ↓ ↓ ↓ ↓ ↓ 629p ↓ ↓ ↓ ↓ 1214p ↓ ↓ | E. Stroudsburg {▲} | ↑ ↑ ↑ 1036 ↑ ↑ ↑ 331p ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ f ↓ ↓ | Analomink | ↑ ↑ ↑ f ↑ ↑ ↑ f ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ ↓ 644p ↓ ↓ ↓ ↓ 1229p ↓ ↓ | Henryville | ↑ ↑ ↑ 1021 ↑ ↑ ↑ 316p ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ ↓ 647p ↓ ↓ ↓ ↓ 1232p ↓ ↓ | Paradise Falls | ↑ ↑ ↑ 1018 ↑ ↑ ↑ 313p ↑ ↑ ↑ ↑ ↑ ↑ ↑
+159 ↓ 937p ↓ 817p ↓ ↓ 336p 337p ↓ 1034 ↓ ↓ 952 | Bartonsville {▲} | 813 ↑ 828 ↑ 149p ↑ 128p ↑ 728p ↑ 713p f 958p ↑ ↑
+f ↓ f ↓ 821p ↓ ↓ 340p f ↓ 1038 ↓ ↓ f | Tannersville | 809 ↑ f ↑ 145p ↑ f ↑ 724p ↑ f f f ↑ ↑
+f ↓ f ↓ f ↓ ↓ f f ↓ f ↓ ↓ f | Scotrun | f ↑ f ↑ f ↑ f ↑ f ↑ f f f ↑ ↑
+210 ↓ 948p ↓ 828p ↓ ↓ 347p 348p ↓ 1045 ↓ ↓ 1003 | Swiftwater {▲} | 802 ↑ 817 ↑ 138p ↑ 117p ↑ 717p ↑ 702p 1147p 947p ↑ ↑
+f ↓ f ↓ ↓ ↓ 653p ↓ f ↓ ↓ 1238p ↓ f | Pocono Haven Hotel | ↑ ↑ f 1012 ↑ ↑ f 307p ↑ ↑ f ↑ f ↑ ↑
+214 ↓ 952p ↓ ↓ ↓ ↓ ↓ 352p ↓ ↓ ↓ ↓ 1007 | Mt. Pocono (Agency) {▲} | ↑ ↑ 813 ↑ ↑ ↑ 113p ↑ ↑ ↑ 658p ↑ 943p ↑ ↑
+223 ↓ 1001p ↓ ↓ ↓ 701p ↓ 401p ↓ ↓ 1246p ↓ 1016 | Tobyhanna {▲} | ↑ ↑ 804 1004 ↑ ↑ 104p 259p ↑ ↑ 649p ↑ 934p ↑ ↑
+240 ↓ 1018p ↓ ↓ ↓ 718p ↓ 418p ↓ ↓ 103p ↓ 1033 | Daleville {▲} | ↑ ↑ 747 947 ↑ ↑ 1247p 242p ↑ ↑ 632p ↑ 917p ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ | Pocono Summit | f ↑ ↑ ↑ f ↑ ↑ ↑ f ↑ ↑ f ↑ ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ | Pocono Crest (Lutherland) | f ↑ ↑ ↑ f ↑ ↑ ↑ f ↑ ↑ f ↑ ↑ ↑
+↓ ↓ ↓ ↓ 841p ↓ ↓ 404p ↓ ↓ 1100 ↓ ↓ ↓ | Pocono Pines | 749 ↑ ↑ ↑ 125p ↑ ↑ ↑ 704p ↑ ↑ 1134p ↑ ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ | Naomi Pines | f ↑ ↑ ↑ f ↑ ↑ ↑ f ↑ ↑ f ↑ ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ | Wagners | f ↑ ↑ ↑ f ↑ ↑ ↑ f ↑ ↑ f ↑ ↑ ↑
+↓ 1214 ↓ 934p f 714p ↓ f ↓ 334p f ↓ 1004 ↓ | Blakeslee | f 748 ↑ ↑ f 123p ↑ ↑ f 708p ↑ f ↑ 1233 403
+↓ f ↓ f f f ↓ f ↓ f f ↓ f ↓ | Stoddartsville | f f ↑ ↑ f f ↑ ↑ f f ↑ f ↑ f f
+↓ 1233 ↓ 953p f 733p ↓ f ↓ 353p f ↓ 1023 ↓ | Bear Creek | f 729 ↑ ↑ f 104p ↑ ↑ f 649p ↑ f ↑ 1214 344
+↓ 1252 ↓ 1012p ø930p 752p ↓ ø455p ↓ ‖412p ø1155 ↓ ‖1042 ↓ | ar Wilkes-Barre {▲} lv | ø700 710 ↑ ↑ ø1230p 1245p ↑ ↑ ø615p 630p ↑ ø1045p ↑ 1155p 325
+↓ 1252 ↓ 1012p . . ↓ . ↓ 445p . ↓ 1110 ↓ | lv Wilkes-Barre {▲ ‖} ar | . . ↑ ↑ . 1215p ↑ ↑ . ‖605p ↑ . ↑ 1155p 325
+↓ 110 ↓ 1030p . . ↓ . ↓ ↓ . ↓ ↓ ↓ | Pittston {▲} | . . ↑ ↑ . ↑ ↑ ↑ . ↑ ↑ . ↑ 1137p 307
+257 #132 1035p 1052p . . 735p . ‖435p ↓ . 120p ↓ ‖1050 | ar Scranton, Pa. {▲ ★ (30)} lv | . . 730 930 . ↑ 1230p 225p . ↑ 615p . 900p 1115p 245
+---
+350 150 1240 1240 . . 800p . 510p ↓ . 200p ↓ 1125 | lv Scranton, Pa. {(23)} ar | . . 720 925 . ↑ 1159 ‖205p . ↑ 550p . 750p 915p #230
+610 410 300 300 . . 1040p . 730p 720p . 420p 145p 145p | ar Binghamton, N.Y. lv | . . 500 715 . 940 940 1155 . 330p 330p . 530p 655p 1210
+840 635 525 525 . . . . 955p 955p . 645p 410p 410p | ar Syracuse, N.Y. lv | . . 235 . . 715 715 915 . 100p 100p . 300p 410p 945p
+1115 845 845 845 . . . . 1155p 250 . 955p 810p 810p | ar Rochester, N.Y. {(23)} lv | . . 1115p . . 405 405 700 . 1100 1100 . 1100 215p 715p
+---
+545 240 . . . . 855p . . . . ‖155p . . | lv Scranton, Pa. {(23)} ar | . . 605 . . . 1035 . . . 505p . . 905p 130
+235p 1130 . . . . 530 . . . . 1045p . . | ar Buffalo, N.Y. {(23)} lv | . . 930p . . . 115 . . . 815 . . 1215p 445p
+---
+530 . 1140p 1140p . . 825p . 620p . . . . 1125 | lv Scranton, Pa. {(23)} ar | . . 720 . . . 1045 135p . . . . 705p 1005p 155
+630p . 1115 1115 . . 845 . 600 . . . . 1045p | ar Cleveland, O. {(23)} lv | . . 700p . . . 1045p 1245 . . . . 645 930 100p
+
+[note] Restrictions—No passengers will be picked up and discharged between points entirely in any of the following zones: Philadelphia-Doylestown, (except that passengers may be carried from the city of Philadelphia to the city of Doylestown and vice versa); Easton-Jct. 611 and Concrete Highway leading to Riverton and Martins Creek Tobyhanna-Scranton; Easton-Windgap; Blakeslee-Wilkes-Barre; Wilkes-Barre-Scranton; Mount Pocono-Wilkes-Barre. Passengers may, however, board the coach in one zone and be discharged in another. No passengers will be carried locally in the Cities of Scranton, Easton and Philadelphia.

@@ -1,0 +1,173 @@
+format: 2
+page: bus_0050
+printed: 46
+kind: timetable
+company: Pennsylvania Greyhound Lines
+text: All times shown are standard time—add one hour for daylight saving time
+text: Tables 12-13
+
+[signs]
+‖ = Lunch stop.
+# = Rest stop.
+f = Flag stop.
+■ = It is necessary to obtain seat reservations on all trips out of Philadelphia.
+(83) = Via Richmond Greyhound Lines, Inc.
+‡ (sign like a double bus) = Via State Route 26.
+ø (small bus sign crossed by a stroke) = Via Lincoln Highway.
+EXP = Express Service.
+LTD = Limited Service, reservation necessary.
+♦ = Interstate service only. See restrictions.
+⧗ (crossed sign like an X) = Thru Coach, Richmond to and from New York City.
+⊡ (printed as a bold letter Z) = Through coach Norfolk-New York via Cape Charles.
+▲ = Agency stations to which baggage may be checked.
+NB = ? not explained
+
+[table 12] WASHINGTON-BALTIMORE-PHILADELPHIA-NEW YORK
+at: 0.03 0.09 0.96 0.59
+date: 1948-06-15
+clock: Eastern Standard Time
+reads: down
+cols: - - - - - - - - - - - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #1 rows Overlea to Abingdon = Via Wilmington
+note #3 rows Overlea to Abingdon = Via Wilmington
+note #5 rows Overlea to Abingdon = Via Wilmington
+note #6 rows Overlea to Abingdon = Via Wilmington
+note #8 rows Overlea to Abingdon = Via Wilmington
+note #10 rows Overlea to Abingdon = Via Wilmington
+note #12 rows Overlea to Abingdon = Via Wilmington
+note #13 rows Overlea to Abingdon = Via Wilmington
+note #15 rows Overlea to Abingdon = Via Wilmington
+note #18 rows Overlea to Abingdon = Via Wilmington
+note #19 rows Overlea to Abingdon = Via Wilmington
+note #21 rows Overlea to Abingdon = Via Wilmington
+note #22 rows Overlea to Abingdon = Via Wilmington
+note #23 rows Overlea to Abingdon = Via Wilmington
+note #27 rows Overlea to Abingdon = Via Wilmington
+note #4 rows Aberdeen to Darby = Via Conowingo
+note #9 rows Aberdeen to Darby = Via Conowingo
+note #16 rows Aberdeen to Darby = Via Conowingo
+note #3 rows Lawrenceville to Elizabeth = Via S.R. 26
+note #5 rows Lawrenceville to Elizabeth = Via S.R. 26
+note #8 rows Lawrenceville to Elizabeth = Via S.R. 26
+note #10 rows Lawrenceville to Elizabeth = Via S.R. 26
+note #15 rows Lawrenceville to Elizabeth = Via S.R. 26
+note #18 rows Lawrenceville to Elizabeth = Via S.R. 26
+note #21 rows Lawrenceville to Elizabeth = Via S.R. 26
+note #26 rows Lawrenceville to Elizabeth = Via S.R. 26
+name #2 = The Yankee Limited
+note #2 = The Yankee Limited. Reservations only. Limited.
+kind #2 = Limited
+name #17 = The Miami-New York Limited
+note #17 = The Miami-New York Limited. Reservations only. Limited.
+kind #17 = Limited
+note #7 = Express Washington-New York City
+note #14 = Express Washington-New York City
+note #20 = Express Washington-New York City
+note #25 = Express Washington-New York City
+note #11 = Express Atlanta-New York City
+note #24 = Express Atlanta-New York City
+note #12 rows Lawrenceville to Elizabeth = Express
+note #26 = Through Coach Norfolk, Va. to New York
+øPM ‡⧗PM ‡PM øPM ‡PM øAM ‡PM ‡PM øAM ‡AM ‡⧗AM ‡AM øAM ‡AM ‡PM øAM ‡⧗PM ‡AM øPM ‡AM ‡AM ‡PM PM ‡⧗PM ‡PM ‡⊡AM PM | ^
+. LTD . . . . EXP . . . EXP . . EXP . . LTD . . EXP . . NB EXP EXP . NB | ^
+530p . 730p 900p 930p . 1159p 1159p . 115 . . . 430 . 700 . 730 . 930 1100 100p 130p . 500p . 500p | lv Norfolk, Va. {(83)}
+945p 1135p 1145p 1245 145 . 345 345 445 ↓ 700 615 745 845 . 1045 1230p 1145 . 145p 245p 425p 545p 700p 825p . 825p | Richmond, Va.
+1250 215 250 350 450 . 650 650 750 900 940 930 1050 1150 . 150p 310p 250p . 450p 600p 705p 850p 940p 1105p . 1105p | ar Washington, D.C. {(83)}
+---
+130 235 330 430 530 630 730 730 830 930 1000 1030 1130 100p 130p 230p 330p 330p 430p 530p 630p 730p 930p 1000p 1130p . 1215 | lv Washington, D.C. {▲}
+148 ↓ 348 448 550 650 ↓ 750 850 950 ↓ 1050 1150 ↓ 150p 250p ↓ 350p 450p ↓ 650p 750p 950p ↓ ↓ . 1233 | Hyattsville {▲}
+153 ↓ 353 453 555 655 ↓ 755 855 955 ↓ 1055 1155 ↓ 155p 255p ↓ 355p 455p ↓ 655p 755p 955p ↓ ↓ . 1238 | College Park {▲}
+210 ↓ 410 510 614 714 ↓ 814 914 1014 ↓ 1114 1214p ↓ 214p 314p ↓ 414p 514p ↓ 714p 814p 1014p ↓ ↓ . 1255 | Laurel {▲}
+229 ↓ 429 529 633 733 ↓ 833 933 1033 ↓ 1133 1233p ↓ 233p 333p ↓ 433p 533p ↓ 733p 833p 1033p ↓ ↓ . 114 | Elkridge {▲}
+250 350 450 550 655 755 845 855 955 1055 1115 1155 1255p 215p 255p 355p 445p 455p 555p 645p 755p 855p 1055p 1115p 1245 . 135 | ar Greyhound Bus Depot, Baltimore, Md. {▲}
+255 355 455 555 700 800 850 900 1000 1100 1120 1200p 100p 220p 300p 400p 450p 500p 600p 650p 800p 900p 1100p 1120p 1250 . 140 | lv Greyhound Bus Depot, Baltimore, Md. {▲}
+↓ ↓ ↓ 614 ↓ ↓ ↓ ↓ 1019 ↓ ↓ ↓ ↓ ↓ ↓ 419p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ f . ↓ | Overlea
+↓ ↓ ↓ 643 ↓ ↓ ↓ ↓ 1048 ↓ ↓ ↓ ↓ ↓ ↓ 448p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ f . ↓ | Belair {▲}
+↓ ↓ ↓ 711 ↓ ↓ ↓ ↓ 1116 ↓ ↓ ↓ ↓ ↓ ↓ 516p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ f . ↓ | Conowingo
+↓ ↓ ↓ 725 ↓ ↓ ↓ ↓ 1130 ↓ ↓ ↓ ↓ ↓ ↓ 530p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ f . ↓ | Rising Sun
+↓ ‖530 ↓ #737 ↓ ↓ #1025 ↓ #1142 ↓ ‖1255p ↓ ↓ #355p ↓ #542p ‖625p ↓ ↓ #825p ↓ ↓ ↓ #1255 #225 . ↓ | ar Greyhound Post House {▲}
+↓ 550 ↓ 747 ↓ ↓ 1035 ↓ 1152 ↓ 115p ↓ ↓ 405p ↓ 552p 645p ↓ ↓ 835p ↓ ↓ ↓ 105 235 . ↓ | lv Greyhound Post House {▲}
+↓ ↓ ↓ 751 ↓ ↓ ↓ ↓ 1156 ↓ ↓ ↓ ↓ ↓ ↓ 556p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 239 . ↓ | Oxford {▲}
+↓ ↓ ↓ 757 ↓ ↓ ↓ ↓ 1202p ↓ ↓ ↓ ↓ ↓ ↓ 602p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ | Lincoln University
+↓ ↓ ↓ 807 ↓ ↓ ↓ ↓ 1212p ↓ ↓ ↓ ↓ ↓ ↓ 612p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ | West Grove {▲}
+↓ ↓ ↓ 812 ↓ ↓ ↓ ↓ 1217p ↓ ↓ ↓ ↓ ↓ ↓ 617p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ | Avondale {▲}
+↓ ↓ ↓ 820 ↓ ↓ ↓ ↓ 1225p ↓ ↓ ↓ ↓ ↓ ↓ 625p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ | Kennett Square {▲}
+↓ ↓ ↓ 825 ↓ ↓ ↓ ↓ 1230p ↓ ↓ ↓ ↓ ↓ ↓ 630p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ | Longwood
+↓ ↓ ↓ 839 ↓ ↓ ↓ ↓ 1244p ↓ ↓ ↓ ↓ ↓ ↓ 644p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ | Concordville
+↓ ↓ ↓ 852 ↓ ↓ ↓ ↓ 1257p ↓ ↓ ↓ ↓ ↓ ↓ 657p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ | Media
+↓ ↓ ↓ f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ | Clifton Heights
+↓ ↓ ↓ 905 ↓ ↓ ↓ ↓ 110p ↓ ↓ ↓ ↓ ↓ ↓ 710p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ | Lansdowne
+↓ ↓ ↓ ↓ 741 ↓ ↓ ↓ ↓ 1141 ↓ ↓ ↓ ↓ 341p ↓ ↓ ↓ ↓ ↓ 841p ↓ ↓ ↓ ↓ . ↓ | Abingdon
+350 ↓ 550 ↓ 755 855 ↓ 955 ↓ 1155 ↓ 1255p 155p ↓ 355p ↓ ↓ 555p 655p ↓ 855p 955p 1155p ↓ ↓ . 235 | Aberdeen {▲}
+#355 ↓ #555 ↓ #800 900 ↓ #1000 ↓ #1200p ↓ #100p #200p ↓ #400p ↓ ↓ #600p #700p ↓ #900p #1000p #1200 ↓ ↓ . #240 | ar Greyhound Post House {▲}
+405 ↓ 605 ↓ 810 910 ↓ 1010 ↓ 1210p ↓ 110p 210p ↓ 410p ↓ ↓ 610p 710p ↓ 910p 1010p 1210 ↓ ↓ . 250 | lv Greyhound Post House {▲}
+410 ↓ 610 ↓ 815 915 ↓ 1015 ↓ 1215p ↓ 115p 215p ↓ 415p ↓ ↓ 615p 715p ↓ 915p 1015p 1215 ↓ ↓ . 255 | Havre De Grace {▲}
+415 ↓ 615 ↓ 820 920 ↓ 1020 ↓ 1220p ↓ 120p 220p ↓ 420p ↓ ↓ 620p 720p ↓ 920p 1020p 1220 ↓ ↓ . 300 | Perryville {▲}
+431 ↓ 631 ↓ 836 936 ↓ 1036 ↓ 1236p ↓ 136p 236p ↓ 436p ↓ ↓ 636p 736p ↓ 936p 1036p 1236 ↓ ↓ . 314 | Northeast {▲}
+443 ↓ 643 ↓ 848 948 ↓ 1048 ↓ 1248p ↓ 148p 248p ↓ 448p ↓ ↓ 648p 748p ↓ 948p 1048p 1248 ↓ ↓ . 325 | Elkton {▲}
+452 ↓ 652 ↓ 857 957 ↓ 1057 ↓ 1257p ↓ 157p 257p ↓ 457p ↓ ↓ 657p 757p ↓ 957p 1057p 1257 ↓ ↓ . 333 | Glasgow, Md.
+519 ↓ 721 ↓ 926 1026 ↓ 1126 ↓ 126p ↓ 226p 326p ↓ 526p ↓ ↓ 726p 826p ↓ 1026p 1126p 126 ↓ ↓ . 400 | Wilmington, Del. {▲}
+537 ↓ 741 ↓ 946 1046 ↓ 1146 ↓ 146p ↓ 246p 346p ↓ 546p ↓ ↓ 746p 846p ↓ 1046p 1146p 146 ↓ ↓ . 418 | Marcus Hook {▲}
+545 ↓ 751 ↓ 956 1056 ↓ 1156 ↓ 156p ↓ 256p 356p ↓ 556p ↓ ↓ 756p 856p ↓ 1056p 1156p 154 ↓ ↓ . 426 | Chester {▲}
+603 ↓ 809 ↓ 1014 1114 ↓ 1214p ↓ 214p ↓ 314p 414p ↓ 614p ↓ ↓ 814p 914p ↓ 1114p 1214 208 ↓ ↓ . 439 | Darby {▲}
+615 ↓ 821 911 1026 1126 ↓ 1226p 116p 226p ↓ 326p 426p ↓ 626p 716p ↓ 826p 926p ↓ 1126p 1226 218 ↓ ↓ . 447 | Upper Darby {▲}
+635 720 841 931 1046 1146 1205p 1246p 136p 246p 245p 346p 446p 535p 646p 736p 815p 846p 946p 1005p 1146p 1246 238 235 405 505 507 | ar Phila. Broad St. Sta. P.R.R. {▲ ■}
+645 725 850 940 1055 1155 1210p 1255p 145p 255p 250p 355p 455p 540p 655p 745p 820p 855p 955p 1010p 1155p 100 245 240 410 510 515 | Broad St. Sta. P.R.R. {■}
+705 ↓ 910 1000 1115 1215p ↓ 115p 205p 315p ↓ 415p 515p ↓ 715p 805p ↓ 915p 1015p ↓ 1210 115 300 ↓ ↓ ↓ 530 | Broad St. & Erie Ave.
+715 ↓ 920 1010 1125 1225p ↓ 125p 215p 325p ↓ 425p 525p ↓ 725p 815p ↓ 925p 1025p ↓ 1220 125 310 ↓ ↓ ↓ 540 | Oxford Circle (Texaco St.)
+739 ↓ 944 1034 1149 1249p ↓ 149p 239p 349p ↓ 449p 549p ↓ 749p 839p ↓ 949p 1049p ↓ 1244 149 334 ↓ ↓ . 604 | South Langhorne, Pa.
+757 ↓ 1002 1052 1207p 107p ↓ 207p 257p 407p ↓ 507p 607p ↓ 807p 857p ↓ 1007p 1107p ↓ 102 207 352 ↓ ↓ 610 622 | Trenton, N.J. (Perry St. Ter.) {▲ ♦}
+↓ #855 #1037 ↓ #1242p ↓ 140p #242p ↓ #442p #420p #542p ↓ #710p #842p ↓ #950p #1042p ↓ 1140p #137 ↓ #427 #410 #540 #645 #657 | ar Deans Greyhound Post House {▲}
+↓ 905 1047 ↓ 1252p ↓ 150p 252p ↓ 452p 430p 552p ↓ 720p 852p ↓ 1000p 1052p ↓ 1150p 147 ↓ 437 420 550 655 707 | lv Deans Greyhound Post House {▲}
+809 ↓ ↓ 1104 ↓ 119p ↓ ↓ 309p ↓ ↓ ↓ 619p ↓ ↓ 909p ↓ ↓ 1119p ↓ ↓ 217 ↓ ↓ ↓ ↓ ↓ | Lawrenceville
+821 ↓ ↓ 1116 ↓ 131p ↓ ↓ 321p ↓ ↓ ↓ 631p ↓ ↓ 921p ↓ ↓ 1131p ↓ ↓ 227 ↓ ↓ ↓ ↓ ↓ | Princeton {▲}
+#831 ↓ ↓ #1126 ↓ #141p ↓ ↓ #331p ↓ ↓ ↓ #641p ↓ ↓ #931p ↓ ↓ #1141p ↓ ↓ 237 ↓ ↓ ↓ ↓ ↓ | Kingston (Greyhound) {▲}
+841 ↓ ↓ 1136 ↓ 151p ↓ ↓ 341p ↓ ↓ ↓ 651p ↓ ↓ 941p ↓ ↓ 1151p ↓ ↓ 237 ↓ ↓ ↓ ↓ ↓ | Kingston Post House {▲}
+850 ↓ ↓ 1145 ↓ 200p ↓ ↓ 350p ↓ ↓ ↓ 700p ↓ ↓ 950p ↓ ↓ 1200 ↓ ↓ 245 ↓ ↓ ↓ ↓ ↓ | Franklin Park
+902 ↓ ↓ 1157 ↓ 212p ↓ ↓ 402p ↓ ↓ ↓ 712p ↓ ↓ 1002p ↓ ↓ 1212 ↓ ↓ 256 453 ↓ ↓ ↓ 723 | New Brunswick (Camp Kilmer) {▲}
+906 ↓ ↓ 1201p ↓ 216p ↓ ↓ 406p ↓ ↓ ↓ 716p ↓ ↓ 1006p ↓ ↓ 1216 ↓ ↓ 300 457 ↓ ↓ ↓ 727 | Highland Park
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 500 ↓ ↓ ↓ 730 | New Brunswick Jct.
+915 ↓ ↓ 1210p ↓ 225p ↓ ↓ 415p ↓ ↓ ↓ 725p ↓ ↓ 1015p ↓ ↓ 1225 ↓ ↓ 309 ↓ ↓ ↓ ↓ ↓ | Metuchen
+f ↓ ↓ f ↓ f ↓ ↓ f ↓ ↓ ↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ f ↓ ↓ ↓ ↓ ↓ | Rahway
+942 ↓ ↓ 1237p ↓ 252p ↓ ↓ 442p ↓ ↓ ↓ 752p ↓ ↓ 1042p ↓ ↓ 1252 ↓ ↓ 334 ↓ ↓ ↓ ↓ ↓ | Elizabeth {▲}
+957 ↓ 1147 1252p 152p 307p 250p 352p 457p 552p 530p 652p 807p 820p 952p 1057p ↓ 1152p 107 1250 247 349 547 520 650 755 817 | Newark (P. R.R. Station) {▲}
+↓ ↓ 1207p ↓ 212p ↓ ↓ 412p ↓ 612p ↓ ↓ ↓ ↓ 1012p ↓ ↓ 1212 ↓ ↓ 307 ↓ 607 ↓ ↓ ↓ 837 | Jersey City, N.J. {▲}
+1027 1020 1227p 122p 232p 337p 320p 432p 527p 632p 600p 722p 837p 850p 1032p 1127p 1115p 1232 137 120 327 419 627 550 720 825 857 | Pennsylvania Grey. Term., New York City, N.Y. {▲}
+1042 1035 1242p 137p 247p 352p 335p 447p 542p 647p 615p 737p 852p 905p 1047p 1142p 1130p 1247 152 135 342 434 642 605 735 845 912 | ar Capitol Grey. Term., New York City, N.Y. {▲}
+
+[note] Restrictions for Table 12: No local passengers will be carried between Morrisville, Pa.-Philadelphia, Pa.; Bradshaw, Md.-Baltimore, Md.; College Park, Md.-Md.-D.C. Line, or intermediate points in any of these zones. No passengers may be carried locally between the Penn.-Md. State Line and Baltimore or intermediate points on U.S. Highway No. 1. No local passengers will be carried between the Pa.-Del. State Line and Darby, inclusive or intermediate points. No local passengers will be carried from the territory between the Pa.-Del. State Line and Darby, Pa. to the city of Philadelphia, or vice versa, except passengers originating in said territory and destined to the West Philadelphia and Broad Street Stations of the Pennsylvania Railroad Company as a transfer point for continuous journey to some point or place on lines of the Pennsylvania Railroad Company or the Pennsylvania Greyhound Lines, Inc. and vice versa. No local passengers will be carried between Jersey City, N.J.-Trenton, N.J. or intermediate points.
+
+[table 13] PHILADELPHIA-DOYLESTOWN-EASTON
+at: 0.27 0.61 0.96 0.81
+date: 1948-06-15
+clock: Eastern Standard Time
+cols: - - - - - - - - | - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Sun Sun Dly Sun
+text: Left of the stations read down, right of them read up
+PM PM PM PM PM AM AM AM | ^ Philadelphia, Pa. | AM AM PM PM PM PM PM PM PM AM
+1100p 725p 440p 300p 120p 1110 830 625 | lv Broad St. Station {▲} ar | 742 1007 1207p 222p 407p 607p 707p 837p 937p 1207
+1115p 745p 500p 320p 140p 1130 850 645 | lv Broad & Erie Ave. {▲} ar | 727 952 1152 207p 352p 552p 652p 822p 922p 1152p
+---
+f 751p 506p 326p 146p 1136 856 651 | lv Broad & Olney Ave. ar | 721 946 1146 201p 346p 546p 646p 816p 916p 1146p
+f 757p 512p 332p 152p 1142 902 657 | York Rd. & City Line | 715 940 1140 155p 340p 540p 640p 810p 910p 1140p
+f 803p 518p 338p 158p 1148 908 703 | Jenkintown | 709 934 1134 149p 334p 534p 634p 804p 904p 1134p
+1134p 810p 525p 345p 205p 1155 915 710 | Willow Grove {▲} | 702 927 1127 142p 327p 527p 627p 757p 857p 1127p
+1156p 834p 549p 409p 229p 1219p 939 734 | ar Doylestown {▲} lv | 638 903 1103 118p 303p 503p 603p 733p 833p 1103p
+---
+1156p 834p 549p 409p 229p 1219p 939 734 | lv Doylestown {▲} ar | 638 903 1103 118p 303p 503p 603p 733p 833p 1103p
+f 840p 555p 415p 235p 1225p 945 740 | Danboro X Roads | 632 857 1057 112p 257p 457p 557p 727p 827p 1057p
+f 845p 600p 420p 240p 1230p 950 745 | Plumsteadville | 627 852 1052 107p 252p 452p 552p 722p 822p 1052p
+f 851p 606p 426p 246p 1236p 956 751 | Pipersville | 621 846 1046 101p 246p 446p 546p 716p 816p 1046p
+f f f f f f f f | Camp Hofnung | f f f f f f f f f f
+---
+f 858p 613p 433p 253p 1243p 1003 758 | Ottsville | 614 839 1039 1254p 239p 439p 539p 709p 809p 1039p
+f 905p 620p 440p 300p 1250p 1010 805 | Revere | 607 832 1032 1247p 232p 432p 532p 702p 802p 1032p
+f 908p 623p 443p 303p 1253p 1013 808 | Ferndale | 604 829 1029 1244p 229p 429p 529p 659p 759p 1029p
+f 912p 627p 447p 307p 1257p 1017 812 | Kintnersville | 600 825 1025 1240p 225p 425p 525p 655p 755p 1025p
+---
+f 918p 633p 453p 313p 103p 1023 818 | Riegelsville | 554 819 1019 1234p 219p 419p 519p 649p 749p 1019p
+f 925p 640p 500p 320p 110p 1030 825 | Raubsville | 547 812 1012 1227p 212p 412p 512p 642p 742p 1012p
+1248 937p 652p 512p 332p 122p 1042 837 | ar Easton {▲} lv | 535 800 1000 1215p 200p 400p 500p 630p 730p 1000p
+
+[note] § or Sun—Sunday only. Restrictions—No local passengers will be carried whose whole ride is in the zone between Philadelphia and Doylestown except that passengers may be carried from the city of Philadelphia to the city of Doylestown, and vice versa. ▲—Agency stations to which baggage may be checked. A.M. figures, light face type. P.M. figures, bold face type. f—Flag stop.

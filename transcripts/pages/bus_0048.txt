@@ -1,0 +1,206 @@
+format: 2
+page: bus_0048
+printed: 44
+kind: timetable
+company: Pennsylvania Greyhound Lines
+text: All times shown are standard time—add one hour for daylight saving time
+text: Table 11b
+
+[signs]
+‖ = Meal stop.
+f = Flag stop.
+# = Rest stop.
+▲ = Agency stations to which baggage may be checked.
+T = Thru coach Chicago to and from Louisville.
+⊙ (circle with a dot, in the hour figures) = Change buses.
+△ = Incoming coaches stop on request.
+♟ (small bus sign before AM or PM at the head of a column) = Via U.S. 31 between Indianapolis and Whiteland, Ind.
+★ = Intrastate. Local passengers may be carried.
+(31) = Via Pennsylvania Grey. Lines.
+(66) = Northland Greyhound Lines.
+(86) = Southeastern Greyhound Lines.
+
+[table 11b] CHICAGO-INDIANAPOLIS-LOUISVILLE
+at: 0.12 0.05 0.49 0.97
+date: 1948-06-15
+clock: Central
+cols: - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+♟AM ♟PM ♟PM ♟AM ♟AM ♟AM AM ♟AM ♟AM ♟AM PM ♟PM | ^
+. . 730p . . 1245 . 1245 700 740 . 115p | lv Minneapolis, Minn. {(66)}
+. . 615 . . 1159 . 425p 600p 935p . 1215 | ar Chicago, Ill. {(66)}
+---
+1235 . . 600 730 930 1130 145p 330p 700p 705p 1015p | lv Milwaukee, Wis. {(66)}
+315 . . 915 1010 1210p 210p 425p 620p 940p 1025p 1245 | ar Chicago, Ill. {(66)}
+---
+T . T . T . T . T . T . | ^ Chicago, Ill. {★ (CT) (31)}
+. 520 700 915 1115 115p 315p 500p 735p 950p 1120p 150 | Grey. Dpt., 170 N. State {▲} {Chicago}
+400 545 725 940 1140 140p 340p 525p 800p 1015p 1145p 215 | lv Union Bus Depot, 1157 S. Wabash Ave. {▲} {Chicago}
+420 605 745 1000 1200p 200p 400p 545p 820p 1035p 1205 235 | lv Greyhound Depot, 6302 Stony Island Ave. {▲} {Chicago}
+426 611 751 1006 1206p 206p 406p 551p 826p 1041p 1211 241 | lv 7834 Stony Island Ave. {▲} {Chicago}
+430 615 755 1010 1210p 210p 410p 555p 830p 1045p 1215 245 | lv 92nd & So. Chicago Ave. {▲} {Chicago}
+450 640 820 1040 1240p 240p 440p 625p 859p 1115p 1245 315 | Hammond, Ind. {▲}
+↓ ↓ 845 ↓ 105p ↓ ↓ 650p ↓ ↓ 110 ↓ | Gary {▲}
+↓ ↓ 915 ↓ 135p ↓ ↓ 720p ↓ ↓ 140 ↓ | Crown Point {▲}
+↓ ↓ ↓ 1057 ↓ ↓ 457p ↓ ↓ ↓ ↓ ↓ | Dyer {▲}
+515 705 ↓ 1106 ↓ 305p 506p ↓ 924p 1140p ↓ 340 | St. John {▲}
+523 713 ↓ 1114 ↓ 313p 514p ↓ 932p 1148p ↓ 348 | Cook {▲}
+↓ 719 924 1120 144p 319p 520p 729p 938p ↓ 149 ↓ | Cedar Lake {▲}
+↓ 729 934 1130 154p 329p 530p 739p 948p ↓ 159 ↓ | Lowell {▲}
+546 747 952 1148 212p 347p 548p 757p 1006p 1211 217 411 | Schneider {▲}
+552 753 958 1154 218p 353p 554p 803p 1012p 1217 223 417 | Lake Village {▲}
+614 815 1020 1216p 240p 415p 616p 825p 1034p 1239 245 439 | Morocco {▲}
+623 824 1029 1225p 249p 424p 625p 834p 1043p 1248 254 f | Ade {▲}
+635 835 1040 1236p 300p 435p 636p 845p 1054p 1259 305 500 | Kentland {▲}
+‖637 ‖837 ‖1042 ‖1238p #302p ‖437p ‖638p #847p #1056p #101 #307 #502 | ar Greyhound Post House {▲}
+707 907 1111 107p 319p 507p 707p 907p 1111p 116 322 519 | lv Greyhound Post House {▲}
+717 917 1121 117p 329p 517p 717p 917p 1121p 126 332 529 | Earl Park {▲}
+728 928 1132 128p 340p 528p 728p 928p 1132p 137 343 540 | Fowler {▲}
+744 944 ↓ 144p ↓ 544p 744p 944p ↓ ↓ ↓ 556 | Oxford {▲}
+749 949 1149 149p 357p 549p 749p 949p 1149p 154 400 601 | Templeton {▲}
+800 1000 1200p 200p 408p 600p 800p 1000p 1200 205 411 612 | Otterbein {▲}
+807 1007 1207p 207p 415p 607p 807p 1007p 1207 212 418 619 | Montmorenci {▲}
+821 1021 1221p 221p 429p 621p 821p 1021p 1221 226 432 633 | West Lafayette {▲}
+827 1027 1227p 227p 435p 627p 827p 1027p 1227 232 438 639 | Lafayette {▲}
+↓ ↓ ↓ ↓ 457p ↓ ↓ ↓ ↓ ↓ f 701 | Monroe
+↓ ↓ ↓ ↓ 510p ↓ ↓ ↓ ↓ ↓ f 714 | Colfax Road
+↓ ↓ ↓ ↓ 521p ↓ ↓ ↓ ↓ ↓ ↓ 725 | Thorntown {▲}
+840 1040 1240p 240p ↓ 640p 840p 1040p 1240 235 ↓ ↓ | Dayton
+850 1050 1250p 250p ↓ 650p 850p 1050p 1250 245 ↓ ↓ | Mulberry {▲}
+909 1109 109p 309p ↓ 709p 909p 1109p 109 304 ↓ ↓ | Frankfort {▲}
+924 1124 124p 324p ↓ 724p 924p 1124p 124 319 ↓ ↓ | Mechanicsburg
+938 1138 138p 338p 538p 738p 938p 1138p 138 333 538 742 | Lebanon {▲}
+957 1157 157p 357p 557p 757p 957p 1157p 157 352 557 801 | Royalton
+1003 1203p 203p 403p 603p 803p 1003p 1203 203 358 603 807 | Traders Point
+1015 1215p 215p 415p 615p 815p 1015p 1215 215 410 615 819 | Flackville
+‖1030 1230p #230p 430p ‖630p 830p #1030p 1230 #230 425 ‖630 834 | ar Indianapolis {▲ ★}
+---
+1100 ⊙100p 300p ⊙500p 700p ⊙900p 1100p ⊙100 300 ⊙500 700 ⊙900 | lv Indianapolis {▲ ★}
+↓ ↓ ↓ ↓ ↓ ↓ 1123p ↓ ↓ ↓ 723 ↓ | Greenwood {▲}
+1131 131p 331p 531p 731p 931p 1131p 131 331 531 731 931 | Whiteland
+1140 140p 340p 540p 740p 940p 1140p 140 340 540 740 940 | Franklin {▲}
+1149 149p 349p 549p 749p 949p 1149p 149 349 549 749 949 | Amity
+f f f f f f f f f f f f | Camp Atterbury
+1200p 200p 400p 600p 800p 1000p 1200 200 400 600 800 1000 | Edinburg {▲}
+f f f f f f f f f f f f | Taylorsville
+1220p 220p 420p 620p 820p 1020p 1220 220 420 620 820 1020 | Columbus {▲}
+f f f f f f f f f f f f | Garden City
+1228p 228p 428p 628p 828p 1028p 1228 228 428 628 828 1028 | Walesboro
+1233p 233p 433p 633p 833p 1033p 1233 233 433 633 833 1033 | Waynesville
+1240p 240p 440p 640p 840p 1040p 1240 240 440 640 840 1040 | Jonesville
+1253p 253p 453p 653p 853p 1053p 1253 253 453 653 853 1053 | Seymour {▲}
+#100p #300p #500p #700p #900p #1100p #100 #300 #500 #700 #900 #1100 | ar Grey. Post House
+115p 315p 515p 715p 915p 1115p 115 315 515 715 915 1115 | lv Grey. Post House
+128p 328p 528p 728p 928p 1128p 128 328 528 728 928 1128 | Uniontown
+134p 334p 534p 734p 934p 1134p 134 334 534 734 934 1134 | Crothersville {▲}
+141p 341p 541p 741p 941p 1141p 141 341 541 741 941 1141 | Austin {▲}
+149p 349p 549p 749p 949p 1149p 149 349 549 749 949 1149 | Scottsburg {▲}
+159p 359p 559p 759p 959p 1159p 159 359 559 759 959 1159 | Underwood {▲}
+207p 407p 607p 807p 1007p 1207 207 407 607 807 1007 1207p | Henryville {▲}
+214p 414p 614p 814p 1014p 1214 214 414 614 814 1014 1214p | Memphis
+223p 423p 623p 823p 1023p 1223 223 423 623 823 1023 1223p | Speeds {▲}
+225p 425p 625p 825p 1025p 1225 225 425 625 825 1025 1225p | Sellersburg {▲}
+232p 432p 632p 832p 1032p 1232 232 432 632 832 1032 1232p | Cementville
+↓ ↓ ↓ ↓ ↓ 1240 240 440 640 840 ↓ ↓ | Claysburg
+↓ ↓ ↓ ↓ ↓ 1243 243 443 643 843 ↓ ↓ | Jeffersonville {▲}
+242p 442p 642p 842p 1042p ↓ ↓ ↓ ↓ ↓ 1042 1242p | New Albany, Ind. {▲}
+300p 500p 700p 900p 1100p 1255 255 455 655 855 1100 100p | ar Louisville, Ky. {▲ (CT) ★ (31)}
+---
+315p 515p 715p 915p 1115p 115 315 515 715 915 1115 115p | lv Louisville, Ky. {(86)}
+900p 1045p 1234 225 435 634 845 1105 1244p 254p 458p 658p | ar Nashville, Tenn. {(86)}
+---
+400p 700p 800p 1000p 1201 115 . 500 715 900 1201p 215p | lv Louisville, Ky. {(86)}
+645p 945p 1052p 1238 235 350 . 742 1000 1145 245p 500p | ar Lexington, Ky. {(86)}
+
+[table 11b] LOUISVILLE-INDIANAPOLIS-CHICAGO
+at: 0.49 0.05 0.85 0.97
+date: 1948-06-15
+clock: Central
+cols: - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #11 = Express (printed sideways in the column, on a line running from Louisville to Indianapolis)
+♟AM ♟AM ♟AM AM ♟AM ♟PM PM ♟PM PM ♟PM ♟PM ♟PM | ^
+215 430 645 830 1045 1215p 300p 500p 530p 730p 1035p . | lv Lexington, Ky. {(86)}
+445 708 939 1115 130p 300p 545p 754p 815p 1008p 110 . | ar Louisville {(86)}
+---
+. 130 400 600 800 930 1045 100p 330p 545p 900p 1015p | lv Nashville, Tenn. {(86)}
+. 648 939 1136 135p 325p 440p 647p 908p 1108p 215 328 | ar Louisville, Ky. {(86)}
+---
+. T . T . T . T . T T T | ^
+600 800 1000 1201p 200p 400p 600p 800p 1000p 1201 245 400 | lv Louisville, Ky. {▲ ★ (CT) (31)}
+618 818 1018 1218p 218p ↓ 618p ↓ 1018p ↓ ↓ ↓ | New Albany {▲}
+↓ ↓ ↓ ↓ ↓ 412p ↓ 812p ↓ 1212 ↓ 412 | Jeffersonville {▲}
+↓ ↓ ↓ ↓ ↓ 415p ↓ 815p ↓ 1215 ↓ 415 | Claysburg
+628 828 1028 1228p 228p 423p 628p 823p 1028p 1223 ↓ 423 | Cementville
+635 835 1035 1235p 235p 430p 635p 830p 1035p 1230 ↓ 430 | Sellersburg {▲}
+637 837 1037 1237p 237p 432p 637p 832p 1037p 1232 ↓ 432 | Speeds {▲}
+646 846 1046 1246p 246p 441p 646p 841p 1046p 1241 ↓ 441 | Memphis
+653 853 1053 1253p 253p 448p 653p 848p 1053p 1248 ↓ 448 | Henryville {▲}
+701 901 1101 101p 301p 456p 701p 856p 1101p 1256 ↓ 456 | Underwood {▲}
+711 911 1111 111p 311p 506p 711p 906p 1111p 106 ↓ 506 | Scottsburg {▲}
+719 919 1119 119p 319p 514p 719p 914p 1119p 114 ↓ 514 | Austin {▲}
+726 926 1126 126p 326p 521p 726p 921p 1126p 121 ↓ 521 | Crothersville {▲}
+732 932 1132 132p 332p 527p 732p 927p 1132p 127 ↓ 527 | Uniontown
+#745 #945 1145 #145p #345p #540p #745p #940p 1145p #140 ↓ #540 | ar Grey. Post House
+800 1000 1200p 200p 400p 555p 800p 955p 1200 155 ↓ 555 | lv Grey. Post House
+807 1007 1207p 207p 407p 602p 807p 1002p 1207 202 ↓ 602 | Seymour {▲}
+820 1020 1220p 220p 420p 615p 820p 1015p 1220 215 ↓ 615 | Jonesville
+827 1027 1227p 227p 427p 622p 827p 1022p 1227 222 ↓ 622 | Waynesville
+832 1032 1232p 232p 432p 627p 832p 1027p 1232 227 ↓ 627 | Walesboro
+f f f f f f f f f f ↓ f | Garden City
+840 1040 1240p 240p 440p 635p 840p 1035p 1240 235 ↓ 635 | Columbus {▲}
+f f f f f f f f f f ↓ f | Taylorsville
+900 1100 100p 300p 500p 655p 900p 1055p 100 255 ↓ 655 | Edinburg {▲}
+f f f f f f f f f f ↓ f | Camp Atterbury
+911 1111 111p 311p 511p 706p 911p 1106p 111 306 ↓ 706 | Amity
+920 1120 120p 320p 520p 715p 920p 1115p 120 315 ↓ 715 | Franklin {▲}
+929 1129 129p 329p 529p 724p 929p 1124p 129 324 ↓ 724 | Whiteland
+↓ ↓ ↓ 337p ↓ ↓ 937p ↓ 137 ↓ ↓ ↓ | Greenwood {▲}
+1000 ‖1200p 200p #400p 600p ‖755p 1000p #1155p 200 #355 ‖545 ‖755 | ar Indianapolis, Ind. {▲ ★}
+---
+⊙1025 1225p ⊙225p 425p ⊙625p 825p ⊙1025p 1225 ⊙225 425 625 825 | lv Indianapolis, Ind. {▲ ★}
+1040 1240p 240p 440p 640p 840p 1040p 1240 240 440 640 840 | Flackville
+1052 1252p 252p 452p 652p 852p 1052p 1252 252 452 652 852 | Traders Point
+1058 1258p 258p 458p 658p 858p 1058p 1258 258 458 658 858 | Royalton
+1117 117p 317p 517p 717p 917p 1117p 117 317 517 717 917 | Lebanon {▲}
+↓ 131p 331p 531p 731p 931p 1131p 131 331 531 731 931 | Mechanicsburg
+↓ 146p 346p 546p 746p 946p 1146p 146 346 546 746 946 | Frankfort {▲}
+↓ 205p 405p 605p 805p 1005p 1205 205 405 605 805 1005 | Mulberry {▲}
+↓ 215p 415p 615p 815p 1015p 1215 215 415 615 815 1015 | Dayton
+1134 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Thornton {▲}
+1145 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Colfax Road
+1158 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Monroe
+1220p 228p 428p 628p 828p 1028p 1228 228 428 628 828 1028 | Lafayette {▲}
+1226p 234p 434p 634p 834p 1034p 1234 234 434 634 834 1034 | West Lafayette {▲}
+1240p 248p 448p 648p 848p 1048p 1248 248 445 648 848 1048 | Montmorenci {▲}
+1247p 255p 455p 655p 855p 1055p 1255 255 455 655 855 1055 | Otterbein {▲}
+1258p 306p 506p 706p 906p 1106p 106 306 506 706 906 1106 | Templeton {▲}
+103p ↓ 511p 711p ↓ 1111p ↓ ↓ ↓ 711 ↓ 1111 | Oxford {▲}
+119p 323p 527p 727p 923p 1127p 123 323 523 727 923 1127 | Fowler {▲}
+130p 334p 538p 738p 934p 1138p 134 334 534 738 934 1138 | Earl Park {▲}
+‖140p #344p ‖548p ‖748p #944p #1148p #144 #344 #544 ‖748 #944 ‖1148 | ar Greyhound Post House {▲}
+210p 359p 618p 818p 959p 1203 159 359 614 818 959 1218p | lv Greyhound Post House {▲}
+212p 401p 620p 820p 1001p 1205 201 401 616 820 1001 1220p | Kentland {▲}
+223p 412p 631p 831p 1012p 1216 212 412 627 831 1012 1231p | Ade {▲}
+232p 421p 640p 840p 1021p 1225 221 421 636 840 1021 1240p | Morocco {▲}
+254p 443p 702p 902p 1043p 1247 243 443 658 902 1043 102p | Lake Village {▲}
+300p 449p 708p 908p 1049p 1253 249 449 704 908 1049 108p | Schneider {▲}
+318p 507p 726p 926p 1107p 111 ↓ 507 722 926 1107 126p | Lowell {▲}
+328p 517p 736p 936p 1117p 121 ↓ 517 732 936 1117 136p | Cedar Lake {▲}
+334p ↓ 742p 942p 1123p ↓ 312 ↓ 738 942 1123 ↓ | Cook {▲}
+342p ↓ 750p 950p 1131p ↓ 320 ↓ 746 950 1131 ↓ | St. John {▲}
+351p ↓ ↓ ↓ ↓ ↓ ↓ ↓ 755 959 ↓ ↓ | Dyer {▲}
+↓ 526p ↓ ↓ ↓ 130 ↓ 526 ↓ ↓ ↓ 145p | Crown Point {▲}
+↓ 556p ↓ ↓ ↓ 200 ↓ 556 ↓ ↓ ↓ 215p | Gary {▲}
+408p 621p 815p 1015p 1156p 225 345 621 812 1016 1156 240p | Hammond {▲}
+= Chicago, Ill. ★ (CT) (31) Ar
+438p 651p 844p 1045p 1225 250 415 651 842 1046 1226p 310p | ar 92nd & So. Chicago Ave. {▲ △} {Chicago}
+442p 655p 848p 1049p 1229 254 421 655 846 1050 1230p 314p | ar 7834 Stony Island Ave. {▲ △} {Chicago}
+448p 701p 854p 1055p 1235 300 425 701 852 1056 1236p 320p | ar Greyhound Depot, 6302 Stony Island Ave. {▲ △} {Chicago}
+510p 720p 915p 1115p 1255 320 445 720 910 1115 1255p 340p | ar Union Bus Depot, 1157 So. Wabash Ave. {▲} {Chicago}
+---
+530p 930p 930p 115 115 500 500 800 930 1230p 240p 430p | lv Chicago, Ill. {(66)}
+930p 1245 1245 340 340 740 740 1115 1210p 345p 520p 710p | ar Milwaukee, Wis. {(66)}
+---
+640p 745p . 1230 . . 700 . . 1230p . . | lv Chicago, Ill. {(66)}
+1000 645 . 1145 . . 600p . . 1130p . . | ar Minneapolis Minn. {(66)}
