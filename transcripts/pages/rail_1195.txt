@@ -1,0 +1,148 @@
+format: 2
+page: rail_1195
+printed: 1185
+kind: timetable
+company: Mexican Railway
+text: Vera Cruz Route
+text: The Electrified Line—Standard Gauge between Mexico City, Vera Cruz, Pachuca, Puebla
+
+[signs]
+* = Daily
+f = flag stop only.
+‖ = Meals.
++ = Coupon stations
+♁ = Telegraph stations.
+
+[note] STANDARD—Central time.
+[note] OFFICES: At Plazuela Buenavista, Mexico, D.F. P. O. Box 68, Bis.
+[skipped] list of officers
+
+[table Main] Mexico, Apizaco, Orizaba and Vera Cruz
+at: 0.08 0.24 0.52 0.57
+date: 1948-02-10
+clock: Central
+cols: 5 3 1 | 2 4 6
+note 3 rows Huamantla to Nogales = Column 3 ends at Apizaco (double rule below); from Nogales down it is headed 7 (train 7 from Orizaba).
+note 4 rows Huamantla to Nogales = Column 4 begins at Apizaco (double rule below the AM mark); from Nogales down it is headed 8 (train 8 to Orizaba).
+note 5,3,1,2,4,6 rows Esperanza to Paso del Macho = Electrically operated (printed sideways in a brace beside the stations Esperanza to Paso del Macho)
+PM PM AM | ^ LEAVE] [ARRIVE | PM AM AM
+*925p *401p *730 | 0 Mexico (Buenavista) {+ ‖ ♁} {kms 425} | 650p 1105 815
+- f432p f801 | 14 San Cristobal {♁} {kms 403} | f610p f1028 -
+f1009p 445p 814 | 21 Tépexpan {♁} {kms 393} | 558p 1016 f727
+f1023p 500p 830 | 28 Teotihuacan {♁} {kms 380} | 543p 1002 f712
+f1036p 513p 845 | 35 Otumba {♁} {kms 370} | 531p 951 f700
+f1046p 523p 855 | 38 La Palma {♁} {kms 364} | 523p 944 f652
+1057p 534p 909 | 42 Ometusco {♁} {kms 358} | 515p 937 645
+f1109p 547p 922 | 48 Irolo {♁} {kms 348} | 458p 922 f629
+1129p 607p 943 | 58 Apam {♁} {kms 332} | 440p 906 611
+- 627p 1003 | 70 Soltepec {♁} {kms 316} | 416p 845 -
+- f643p 1021 | 77 Guadalupe {♁} {kms 301} | 355p 828 -
+f1209 651p 1030 | 80 Munoz {♁} {kms 296} | 348p 822 f519
+1220 702p 1041 | 87 arr Apizaco {‖ ♁} {kms 286} lve | 330p *807 501
+1230 PM 1055 | 87 lv Apizaco {kms 286} arr | 318p AM 447
+---
+f106 . 1134 | 103 Huamantla {♁} {kms 261} | 246p . f415
+128 . 1157 | 113 San Marcos {♁} {kms 243} | 221p . 350
+f147 . 1218p | 125 Rinconada {♁} {kms 225} | 155p . f324
+f213 . 1245p | 137 San Andres {♁} {kms 205} | 131p . f300
+253 . 135p | 152 Esperanza {‖ ♁} {kms 180} | 1259p . 228
+f303 . 146p | 155 Boca del Monte {♁} {kms 174} | 1229p . -
+- . - | 160 Alta Luz {♁} {kms 166} | - . -
+f353 . 239p | 169 Maltrata {♁} {kms 153} | 1133 . f113
+f424 [7] 312p | 177 Nogales {♁} {kms 140} | 1100 [8] f1240
+437 AM 326p | 182 arr Orizaba {+ ‖ ♁} {kms 133} lve | 1047 PM 1227
+447 *735 336p | 182 lv Orizaba {kms 133} arr | 1037 615p 1217
+f520 813 410p | 193 Fortin {♁} {kms 115} | 1004 538p f1144p
+542 837 432p | 198 Cordoba {+ ♁} {kms 107} | 949 519p 1129p
+f550 847 441p | 201 Penuela {♁} {kms 103} | 931 459p f1108p
+f557 857 449p | 203 Paraje Nuevo {♁} {kms 98} | 924 449p f1101p
+616 930 510p | 210 Atoyac {♁} {kms 87} | 906 405p f1043p
+639 953 533p | 216 Paso del Macho {‖ ♁} {kms 77} | 848 343p 1025p
+f654 1012 550p | 224 Camaron {♁} {kms 64} | 824 308p f1001p
+722 1045 619p | 238 Soledad {♁} {kms 43} | 751 224p 928p
+736 1102 634p | 245 Purga {♁} {kms 32} | 736 158p f913p
+f755 f1125 f653p | 254 Tejeria {♁} {kms 16} | f716 f131p f854p
+820 1155 720p | 264 Vera Cruz {♁} {kms 0} | *650 *101p *830p
+AM AM PM | ^ ARRIVE LEAVE | AM PM PM
+
+[table Puebla] Puebla Branch
+at: 0.52 0.26 0.92 0.375
+date: 1948-02-10
+clock: Central
+cols: 51 3 57 55 53 | 52 4 54 56 58
+PM PM . AM . | ^ LEAVE] [ARRIVE | AM AM . PM .
+*925p *401p AM *730 PM | Mexico (Buenavista) | 815 1105 PM 650p AM
+. . *650 . *830p | lv Vera Cruz ar | . . 720p . 820
+*1230 *707p *340p *1055 *501 | 0 lv Apizaco {‖ ♁} ar | 425 802 1005 250p 1155p
+f1244 f719p f354p f1109 f515 | 4 San Manuel | f410 f749 f950 f235p f1140p
+f1250 f725p 402p 1115 f521 | 7 Santa Cruz {♁} | f403 f743 942 228p f1133p
+f104 734p 419p 1129 f535 | 11 Santa Ana {♁} | f352 735 929 217p f1122p
+f124 f748p 442p 1149 f555 | 18 Zacatelco {♁} | f328 f719 858 153p f1058p
+f135 f756p 455p 1200 f605 | 22 Panzacola {♁} | f315 f710 845 140p f1045p
+155 810p 515p 1220p 625 | 29 Puebla {+ ♁} | *255 *655 *825 *120p *1025p
+AM PM PM PM AM | ^ ARRIVE] [LEAVE | AM AM AM PM PM
+
+[table Zacatlan] Zacatlan Branch
+at: 0.52 0.38 0.72 0.485
+date: 1948-02-10
+clock: Central
+cols: 42 | 41
+AM | ^ LEAVE] [ARRIVE | PM
+*1035 | 0 Munoz {♁} {kms 53} | 335p
+1059 | 7 San Luis {♁} {kms 42} | 309p
+f1147 | 19 Aserradero {kms 24} | f220p
+f1232p | 30 Atlamaxac {kms 6} | f124p
+1245p | 33 Chignahuapan {♁} {kms 0} | *110p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table Huajuapam] Huajuapam Branch
+at: 0.72 0.38 0.92 0.485
+date: 1948-02-10
+clock: Central
+cols: 61 | 62
+AM | ^ LEAVE] [ARRIVE | PM
+*630 | 0 San Marcos {♁} {kms 90} | 159p
+f654 | 7 Martinez Andrade {♁} {kms 78} | f140p
+743 | 21 Acatzingo {♁} {kms 56} | 1235p
+808 | 28 Rosendo Marquez {♁} {kms 46} | 1201p
+944 | 56 Ixcaquixtla {♁} {kms 0} | *1010
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table Pachuca] Pachuca Branch
+at: 0.52 0.49 0.92 0.57
+date: 1948-02-10
+clock: Central
+cols: 24 22 | 21 23
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+*540p *940 | 0 Ometusco {♁} {kms 46} | 850 450p
+f601p f1001 | 8 Venta de Cruz {kms 33} | f825 f425p
+616p 1016 | 11 Zempoala {♁} {kms 28} | 815 415p
+650p f1050 | 22 San Jose {kms 10} | f733 f333p
+710p 1110 | 29 Pachuca {+ ♁} {kms 0} | *715 *315p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[table Huatusco] Huatusco Branch
+at: 0.52 0.58 0.92 0.66
+date: 1948-02-10
+clock: Central
+cols: 74 72 | 71 73
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+*519p *515 | 0 Cordoba {♁} {kms 32} | 917 921p
+534p 530 | 2 San Antonio {♁} {kms 29} | 907 911p
+f622p f618 | 11 Monte Blanco {kms 15} | f826 f830p
+f700p f656 | 16 Tomatlan {kms 7} | f758 f802p
+721p 717 | 20 Coscomatepec {♁} {kms 0} | *737 *741p
+PM AM | ^ ARRIVE] [LEAVE | AM PM
+
+[note] THROUGH CAR SERVICES. This Railway operates its own Standard Sleeping Cars (10-Sections and Drawing-room) and Reclining-Chair Observation Cars. These cars are equipped with broiler service for meals; service a la carte and table d'hote.
+[note] Trains 1 and 2 carry Reclining-Chair Saloon-Observation-Dining Cars between Mexico and Vera Cruz—daylight service over "The Rail Trip of a Thousand Wonders."
+[note] Trains 5 and 6 carry Drawing-room Sleeping Cars between Mexico City, Orizaba, Cordoba and Vera Cruz.
+[note] Through Standard First-class Coaches in trains Nos. 1 and 2, 5 and 6 between Mexico and Vera Cruz.
+[note] Connections.—At City of Mexico—With National Rys. of Mexico. At Pachuca—With National Rys. of Mexico. At Irolo—With National Rys. of Mexico. At Puebla—With National Rys. of Mexico. At Cordoba—With National Rys. of Mexico. At Esperanza—With National Rys. of Mexico. At Rosendo Marquez—With National Rys. of Mexico. At San Marcos—With National Rys. of Mexico. At Vera Cruz—With National Rys. of Mexico and all steamship lines, including the lines named below. ◆
+[note] ◆ Steamship Connections at Vera Cruz—Foreign Freight and Passenger Traffic
+[note] NEW YORK and VERA CRUZ—New York & Cuba Mail S.S. Co.—Apply for information regarding sailings.
+[note] NEW ORLEANS and VERA CRUZ—Apply for information regarding sailings.
+[note] TEXAS PORTS and VERA CRUZ—Apply for information regarding sailings.
+[note] EUROPEAN PORTS and VERA CRUZ—Apply for information regarding sailings.
+[note] EUROPEAN TRANS-SHIPMENTS via NEW YORK—In connection with New York & Cuba Mail S. S. Co. to Vera Cruz; apply for sailings.
+[note] Mexico City Round-Trip Rail-Water Circle Tours. Fares for All-Year and Winter Tourist Tickets. Sales of these popular tours, one way via overland rail lines and in the other direction via New York or New Orleans and Vera Cruz, have been discontinued until such time when the steamship services are resumed.

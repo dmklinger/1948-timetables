@@ -1,0 +1,138 @@
+format: 2
+page: rail_1199
+printed: 1189
+kind: timetable, map
+company: Chicago North Shore & Milwaukee Railway
+
+[signs]
+★ = Electroliner—via Skokie Valley Route
+† = daily, except Sunday
+‡ = daily, except Saturday
+§ = Sunday only
+a = stops to discharge passengers from Howard Street and points south
+c = arrives Edison Court Station
+k = Saturday only
+v = via Skokie Valley Route
+D = Parlor-Dining car daily, except Sunday.
+■ = Daily, except Saturday and Sunday.
+Ψ = Saturday and Sunday only.
+♮ = Change at Lake Bluff (Skokie Valley Route) for Libertyville-Mundelein Branch trains.
+
+[note] Service Daily unless otherwise noted. Central Standard time.
+[note] North Shore "Eastline" buses to and from downtown Waukegan make connections with all trains at 10th Street. Free transfers are issued for Waukegan passengers.
+
+[table W1 across] Chicago-Waukegan. Northbound (left half)
+at: 0.11 0.15 0.30 0.49
+clock: Central
+cols: Leave 223 South Wabash | Arrive Fort Sheridan | Arrive Great Lakes | Arrive 10th St., Waukegan
+AM | AM | AM | AM
+†445 | 559 | 613 | 621
+§515 | 629 | 643 | 651
+v†530 | . | 626 | c636
+†545 | 659 | 713 | 721
+v§605 | . | 710 | c718
+615 | 729 | 743 | 751
+†645 | 800 | 814 | 822
+vD700 | . | 757 | c806
+715 | 830 | 844 | 852
+†745 | 900 | 914 | 922
+★v805 | . | . | c905
+815 | 930 | 944 | 952
+†845 | 1000 | 1014 | 1022
+v900 | . | 957 | c1006
+915 | 1029 | 1043 | 1051
+v1000 | . | 1056 | c1106
+1015 | 1129 | 1143 | 1151
+★v■1100 | . | . | c1201p
+vΨ1105 | . | 1201p | c1211p
+1115 | 1229p | 1243p | 1251p
+vD1200 | . | 1256p | c106p
+1215p | 129p | 143p | 151p
+v100p | . | 156p | c206p
+115p | 229p | 243p | 251p
+145p | 259p | 313p | 321p
+★v‡200p | . | . | c301p
+vk205p | . | 301p | c311p
+215p | 329p | 343p | 351p
+245p | 359p | 413p | 421p
+v300p | . | 356p | c406p
+PM | PM | PM | PM
+
+[table W2 across] Chicago-Waukegan. Northbound (right half)
+at: 0.30 0.15 0.50 0.49
+clock: Central
+cols: Leave 223 South Wabash | Arrive Fort Sheridan | Arrive Great Lakes | Arrive 10th St., Waukegan
+PM | PM | PM | PM
+315p | 429p | 443p | 451p
+■341p | 459p | 513p | .
+Ψ345p | 459p | 513p | 521p
+v400p | . | 456p | c506p
+Ψ415p | 529p | 543p | 551p
+■420p | 533p | 547p | 555p
+Ψ445p | 559p | 613p | 621p
+■455p | 612p | 626p | 634p
+v503p | . | 603p | c612p
+v■513p | . | 623p | c634p
+515p | 634p | 649p | 656p
+v■539p | . | 649p | c659p
+Ψ545p | 659p | 713p | 721p
+■549p | 707p | 721p | 729p
+vD603p | . | 702p | c711p
+615p | 731p | 745p | 753p
+645p | 801p | 815p | 823p
+v700p | . | 758p | c807p
+715p | 829p | 843p | 851p
+★v†800p | . | . | c901p
+v§805p | . | 901p | c911p
+815p | 929p | 943p | 951p
+v900p | . | 956p | c1006p
+915p | 1029p | 1043p | 1051p
+1015p | 1129p | 1143p | 1150p
+v1030p | . | 1135p | c1145p
+1115p | 1229 | 1243 | 1250
+v1200p | . | 1256 | c106
+1215 | 129 | 143 | 149
+115 | 229 | 243 | 249
+AM | AM | AM | AM
+
+[table LM across] Chicago-Libertyville-Mundelein. Skokie Valley Route—Northbound
+at: 0.11 0.55 0.50 0.905
+clock: Central
+cols: Leave 223 South Wabash | Arrive Skokie (Dempster Street) | Arrive Glenayre (Glenview) | Arrive Northfield | Arrive Libertyville | Arrive Mundelein
+†530{AM} | 605{AM} | . | . | . | .
+♮§605{»} | 640{»} | 644{AM} | 647{AM} | 757{AM} | 803{AM}
+†620{»} | 655{»} | 659{AM} | 702{AM} | 728{AM} | 732{AM}
+D700{»} | 737{»} | . | . | . | .
+810{»} | 846{»} | 850{AM} | 853{AM} | 920{AM} | 924{AM}
+900{»} | 936{»} | . | . | . | .
+1000{»} | 1035{»} | . | . | . | .
+Ψ1105{»} | 1140{»} | . | . | . | .
+1120{AM} | 1154{AM} | 1158{AM} | 1201p{PM} | 1229p{PM} | 1233p{PM}
+D1200{Noon} | 1235p{PM} | . | . | . | .
+100p{PM} | 135p{»} | . | . | . | .
+k110p{»} | 145p{»} | 149p{PM} | 152p{PM} | 220p{PM} | 224p{PM}
+♮k205p{»} | 240p{»} | . | . | 331p{PM} | 337p{PM}
+240p{»} | 315p{»} | 319p{PM} | 322p{PM} | 352p{PM} | 357p{PM}
+300p{»} | 335p{»} | . | . | . | .
+400p{»} | 435p{»} | . | . | . | .
+†410p{»} | 445p{»} | 449p{PM} | 453p{PM} | 522p{PM} | 527p{PM}
+■440p{»} | 517p{»} | 521p{PM} | 525p{PM} | 554p{PM} | 559p{PM}
+503p{»} | 541p{»} | . | . | . | .
+■513p{»} | 552p{»} | 557p{PM} | 600p{PM} | 621p{PM} | 626p{PM}
+Ψ513p{»} | 552p{»} | 556p{PM} | 559p{PM} | 627p{PM} | 632p{PM}
+■539p{»} | 617p{»} | 622p{PM} | 625p{PM} | 643p{PM} | 648p{PM}
+D603p{»} | 641p{»} | . | . | . | .
+†609p{»} | 646p{»} | 650p{PM} | 653p{PM} | 722p{PM} | 727p{PM}
+♮700p{»} | 737p{»} | . | . | 809p{PM} | 815p{PM}
+♮§805p{»} | 840p{»} | . | . | 931p{PM} | 937p{PM}
+840p{»} | 915p{»} | 919p{PM} | 922p{PM} | 952p{PM} | 956p{PM}
+♮900p{»} | 934p{»} | . | . | 1053p{PM} | 1059p{PM}
+♮1030p{PM} | 1105p{PM} | a1109p{PM} | a1112p{PM} | 1203{AM} | 1208{AM}
+1200p{Night} | 1235{AM} | . | . | . | .
+1204{AM} | 1237{AM} | 1241{AM} | 1243{AM} | 109{AM} | 113{AM}
+
+[note] THE SHORE LINE ROUTE offers frequent north and southbound schedules serving, in addition to points shown above, Evanston, Wilmette, Kenilworth, Winnetka, Glencoe, Highland Park, Highwood, Lake Forest, Lake Bluff and North Chicago.
+[note] THE SKOKIE VALLEY ROUTE provides southbound service of equal frequency. In addition to the points shown above it serves the west sections of all Shore Line suburbs, Deerfield and Northbrook.
+[note] FAST INTERMEDIATE CARRIER FOR CARLOAD FREIGHT. Reference to the map will show how shippers can route through carload freight via the C.N.S. & M.Ry. as an intermediate carrier to avoid Chicago switching district congestion.
+[note] INTERLINE TICKETS-BAGGAGE CHECKS are issued and honored to and from principal North Shore Line stations.
+[skipped] map of the North Shore Line (Chicago to Milwaukee, Shore Line and Skokie Valley Route, Mundelein branch)
