@@ -1,0 +1,142 @@
+format: 2
+page: rail_0923
+printed: 913
+kind: timetable, fares
+company: Rock Island Lines
+text: Route of the Rockets
+text: CHICAGO, ST. LOUIS, TWIN CITIES, DES MOINES, EXCELSIOR SPRINGS, KANSAS CITY, MEMPHIS, EL PASO, PHOENIX AND CALIFORNIA.
+
+[signs]
+◆ = see Note ◆: New York to Los Angeles through sleeping cars
+a = Stops to receive pay Pullman passengers for El Paso and beyond
+b = stops to discharge revenue passengers from El Paso and beyond
+c = stops to receive pay coach passengers for California points
+d = stops to discharge pay passengers from Phoenix or beyond
+f = stops on signal or notice to conductor
+i = connecting bus service
+x = stops to receive passengers for Los Angeles and west, also to discharge pay passengers from Kansas City or beyond
+y = stops to discharge paying passengers from Chicago and Englewood and to receive pay passengers for Kansas City and beyond
+z = connecting service from El Paso on Southern Pacific train No. 5.
+■ = Stops to discharge pay passengers from Calexico, El Centro and Brawley.
+SuMoTuWeThFrSa = Sunday to Saturday (example days)
+MoTuWeThFrSaSu = Monday to Sunday (example days)
+TuWeThFrSaSuMo = Tuesday to Monday (example days)
+WeThFrSaSuMoTu = Wednesday to Tuesday (example days)
+SuMoTuWeTuFrSa = Sunday to Saturday (example days), with Tu printed where Th belongs
+
+[note] NOTE ◆—NEW YORK to LOS ANGELES Through Sleeping Cars. NEW YORK CENTRAL Sleeping Car No. 5903 will leave New York April 1, and alternate days thereafter. PENNSYLVANIA R.R. Sleeping Car No. 89 will leave New York April 2, and alternate days thereafter.
+[note] For Equipment, see pages 911-912.
+[note] COAST TO COAST SLEEPING CAR. This Trans-Continental all-room sleeping car is operated daily between New York and Los Angeles. East of Chicago it is handled on alternate days via the NewYorkCentral and Pennsylvania Railroad. Between Chicago and Los Angeles daily on the faster streamlined "Golden State." Extra Fare.
+[note] MISPRINT? The example days of No. 39 at Davenport, So. Washington and Trenton read SuMoTuWeTuFrSa (Tu for Th).
+
+[fares] EXTRA FARE—Special Service Charges on the "Golden State." Rates shown are for adults . . . half of adult service charges for children 5 years of age and under 12. No charge for children under 5 when accompanied by parent or guardian. From Chicago or Kansas City. Federal Tax additional.
+To | El Paso | Douglas | Tucson | Phoenix | Palm Springs | Los Angeles
+In Coaches | $2.00 | $2.25 | $2.50 | $2.75 | $3.25 | $3.50
+In Sleeping Cars | 6.00 | 6.00 | 6.00 | 6.00 | 9.50 | 10.00
+
+[table A] TABLE A WESTBOUND, New York-Chicago connections of the Golden State
+at: 0.10 0.17 0.48 0.22
+clock: New York Eastern; Chicago Central
+reads: down
+cols: | 59 79
+name 59,79 = Golden State (Extra Fare)
+note 59 = N.Y.C. No. 59 (See Note ◆)
+note 79 = P. R.R. No. 79 (See Note ◆)
+| lv New York (E. T.) | 1130p 1125p
+| ar Chicago (C. T.) | 330p 340p
+
+[table A] TABLE A WESTBOUND
+at: 0.10 0.22 0.82 0.885
+clock: Central to Tucumcari; Mountain from Tucumcari (Southern Pacific) to Yuma; Pacific from El Centro and Indio
+reads: down
+cols: | 3 Ex 39 Ex@2 43 Ex@3
+days: | Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3 = example day
+name 3,Ex = Golden State (Extra Fare)
+name 39,Ex@2 = The Imperial
+name 43,Ex@3 = Southwest Express
+| (La Salle St. Station.) | . . . . . .
+| 0 lv Chicago (C. T.) | 1015p SuMoTuWeThFrSa 1100 SuMoTuWeThFrSa 620p SuMoTuWeThFrSa
+| 6 lv Englewood | 1025p SuMoTuWeThFrSa 1112 SuMoTuWeThFrSa 633p SuMoTuWeThFrSa
+---
+| lv Peoria | i815p SuMoTuWeThFrSa i905 SuMoTuWeThFrSa . .
+---
+| 114 lv Bureau | ac1213 MoTuWeThFrSaSu 113p SuMoTuWeThFrSa 842p SuMoTuWeThFrSa
+| 181 lv Rock Island | 140 MoTuWeThFrSaSu 245p SuMoTuWeThFrSa 1030p SuMoTuWeThFrSa
+| 183 lv Davenport | a147 MoTuWeThFrSaSu 253p SuMoTuWeTuFrSa 1040p SuMoTuWeThFrSa
+| 248 lv So. Washington | - . y413p SuMoTuWeTuFrSa 1217 MoTuWeThFrSaSu
+| 414 lv Trenton | - . 748p SuMoTuWeTuFrSa 425 MoTuWeThFrSaSu
+| 480 ar Excelsior Springs | - . - . 544 MoTuWeThFrSaSu
+| 510 ar Kansas City | 825 MoTuWeThFrSaSu 1015p SuMoTuWeThFrSa 650 MoTuWeThFrSaSu
+---
+| | [Mo._Pac._No._9] . . . . .
+| 0 lv St. Louis | 1150p SuMoTuWeThFrSa . . . .
+| 300 ar Kansas City | 730 MoTuWeThFrSaSu . . . .
+---
+| | [15] . [507] . . .
+| 0 lv Minneapolis | 730p SuMoTuWeThFrSa 1201p SuMoTuWeThFrSa . .
+| 11 lv St. Paul | 815p SuMoTuWeThFrSa 1225p SuMoTuWeThFrSa . .
+| 270 lv Des Moines | 240 MoTuWeThFrSaSu 503p SuMoTuWeThFrSa . .
+| 493 ar Kansas City | 750 MoTuWeThFrSaSu 915p SuMoTuWeThFrSa . .
+---
+| | [3] . [39] . [43] .
+| 510 lv Kansas City | 840 MoTuWeThFrSaSu 1045p SuMoTuWeThFrSa 720 MoTuWeThFrSaSu
+| 579 lv Topeka | 950 MoTuWeThFrSaSu 1210 MoTuWeThFrSaSu 850 MoTuWeThFrSaSu
+| 611 lv McFarland | - . - . 948 MoTuWeThFrSaSu
+| 661 lv Herington | 1130 MoTuWeThFrSaSu 215 MoTuWeThFrSaSu 1110 MoTuWeThFrSaSu
+| 735 lv Hutchinson | 1250p MoTuWeThFrSaSu 344 MoTuWeThFrSaSu 130p MoTuWeThFrSaSu
+| 787 lv Pratt | 200p MoTuWeThFrSaSu 510 MoTuWeThFrSaSu 305p MoTuWeThFrSaSu
+| 919 lv Liberal | 410p MoTuWeThFrSaSu 745 MoTuWeThFrSaSu 645p MoTuWeThFrSaSu
+| 1030 lv Dalhart | 601p MoTuWeThFrSaSu 1005 MoTuWeThFrSaSu 940p MoTuWeThFrSaSu
+| 1124 ar Tucumcari (C. T.) | 745p MoTuWeThFrSaSu 1150 MoTuWeThFrSaSu 1220 TuWeThFrSaSuMo
+---
+| | . . . . [111] .
+| 0 lv Memphis | . . . . 915p SuMoTuWeThFrSa
+| 133 lv Little Rock | . . . . 115 MoTuWeThFrSaSu
+| 487 lv Oklahoma City | . . . . 1212p MoTuWeThFrSaSu
+| 513 lv El Reno | . . . . 115p MoTuWeThFrSaSu
+| 761 lv Amarillo | . . . . 835p MoTuWeThFrSaSu
+| 874 ar Tucumcari (C. T.) | . . . . 1145p MoTuWeThFrSaSu
+---
+== Southern Pacific.
+| (Southern Pacific.) | [3] . [39] . [43] .
+| 1124 lv Tucumcari (M. T.) | 700p MoTuWeThFrSaSu 1105 MoTuWeThFrSaSu 1150p MoTuWeThFrSaSu
+| 1368 ar Alamogordo | - . f347p MoTuWeThFrSaSu 635 TuWeThFrSaSuMo
+| 1455 ar El Paso | 1235 TuWeThFrSaSuMo 525p MoTuWeThFrSaSu 830 TuWeThFrSaSuMo
+| 1455 lv El Paso | 1255 TuWeThFrSaSuMo 545p MoTuWeThFrSaSu z850 TuWeThFrSaSuMo
+| 1673 ar Douglas | 440 TuWeThFrSaSuMo 1010p MoTuWeThFrSaSu z140p TuWeThFrSaSuMo
+| 1795 ar Tucson | 700 TuWeThFrSaSuMo 1245 TuWeThFrSaSuMo z455p TuWeThFrSaSuMo
+---
+| 1455 lv El Paso (M. T.) | . . . . 910 TuWeThFrSaSuMo
+| 1543 ar Deming | . . . . 1102 TuWeThFrSaSuMo
+| 1604 ar Lordsburg | . . . . 1220p TuWeThFrSaSuMo
+| 1767 ar Tucson | . . . . 440p TuWeThFrSaSuMo
+---
+| 1795 lv Tucson | 710 TuWeThFrSaSuMo 100 TuWeThFrSaSuMo 505p TuWeThFrSaSuMo
+| 1893 ar Chandler | x847 TuWeThFrSaSuMo b236 TuWeThFrSaSuMo 705p TuWeThFrSaSuMo
+| 1916 ar Phoenix | 929 TuWeThFrSaSuMo 325 TuWeThFrSaSuMo 800p TuWeThFrSaSuMo
+| 2089 ar Yuma (M. T.) | 1249p TuWeThFrSaSuMo 715 TuWeThFrSaSuMo 1255 WeThFrSaSuMoTu
+---
+| 0 lv El Centro (P.T.) (S.D.&A.E.) | . . 950 TuWeThFrSaSuMo . .
+| 148 ar San Diego | . . 315p TuWeThFrSaSuMo . .
+---
+| 2150 lv Calexico (P. T.) | . . 815 TuWeThFrSaSuMo . .
+| 2159 ar El Centro | . . 833 TuWeThFrSaSuMo . .
+| 2173 ar Brawley | . . 852 TuWeThFrSaSuMo . .
+---
+| 2211 ar Indio (P. T.) | 202p TuWeThFrSaSuMo 1020 TuWeThFrSaSuMo 312 WeThFrSaSuMoTu
+| 2239 ar Palm Springs | d236p TuWeThFrSaSuMo b■ TuWeThFrSaSuMo 410 WeThFrSaSuMoTu
+| 2283 ar Colton | b351p TuWeThFrSaSuMo 1215p TuWeThFrSaSuMo 535 WeThFrSaSuMoTu
+| 2334 ar Alhambra (Pasadena) | 455p TuWeThFrSaSuMo 135p TuWeThFrSaSuMo 651 WeThFrSaSuMoTu
+| 2340 ar Los Angeles (P. T.) | 515p TuWeThFrSaSuMo 200p TuWeThFrSaSuMo 710 WeThFrSaSuMoTu
+---
+| (So. Pac. Coast Line Conn.) | [75] . [69] . [99] .
+| 0 lv Los Angeles (P. T.) | 800p TuWeThFrSaSuMo 655p TuWeThFrSaSuMo 715 WeThFrSaSuMoTu
+| 104 ar Santa Barbara | 1037p TuWeThFrSaSuMo 945p TuWeThFrSaSuMo 930 WeThFrSaSuMoTu
+| 475 ar San Francisco | 800 WeThFrSaSuMoTu 745 WeThFrSaSuMoTu 500p WeThFrSaSuMoTu
+---
+| (So. Pac. Valley Line Conn.) | . . [57] . [51] .
+| 0 lv Los Angeles (P. T.) | . . 450p TuWeThFrSaSuMo 725 WeThFrSaSuMoTu
+| 277 ar Fresno | . . 135 WeThFrSaSuMoTu 220p WeThFrSaSuMoTu
+| 476 ar Oakland (Pier) | . . 715 WeThFrSaSuMoTu 658p WeThFrSaSuMoTu
+| 484 ar San Francisco | . . 750 WeThFrSaSuMoTu 730p WeThFrSaSuMoTu

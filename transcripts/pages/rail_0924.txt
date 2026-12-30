@@ -1,0 +1,141 @@
+format: 2
+page: rail_0924
+printed: 914
+kind: timetable
+company: Rock Island Lines
+text: Route of the Golden State
+text: CALIFORNIA, PHOENIX, EL PASO, MEMPHIS, KANSAS CITY, EXCELSIOR SPRINGS, DES MOINES, TWIN CITIES, ST. LOUIS AND CHICAGO
+
+[signs]
+⊡ = see Note ⊡: Los Angeles to New York through sleeping cars
+a = Stops to discharge pay coach passengers from California points.
+b = Stops to discharge pay Pullman passengers from El Paso or beyond.
+c = Stops to receive revenue passengers for Tucumcari or beyond.
+f = Stops on signal or notice to conductor.
+g = Stops to discharge pay passengers from Muscatine or beyond.
+i = Connecting bus service.
+n = Stops to receive pay passengers for El Paso or beyond.
+x = Stops to receive pay passengers for Tucumcari or beyond and to discharge pay passengers from Los Angeles and beyond.
+y = Stops to discharge pay passengers from Kansas City and beyond and to take pay passengers for Englewood or Chicago.
+z = Stops to discharge revenue passengers from Kansas City or beyond.
+■ = Stops to receive pay passengers for Brawley, El Centro and Calexico.
+♯ = Stops on signal to discharge revenue passengers from Los Angeles or beyond.
+SaSuMoTuWeThFr = Saturday to Friday (example days)
+SuMoTuWeThFrSa = Sunday to Saturday (example days)
+MoTuWeThFrSaSu = Monday to Sunday (example days)
+TuWeThFrSaSuMo = Tuesday to Monday (example days)
+WeThFrSaSuMoTu = Wednesday to Tuesday (example days)
+WeThFrSuSuMoTu = Wednesday to Tuesday (example days), with Su printed where Sa belongs
+
+[note] NOTE ⊡—LOS ANGELES to NEW YORK Through Sleeping Cars. NEW YORK CENTRAL Sleeping Car No. 42 will leave Los Angeles April 1, and alternate days thereafter. PENNSYLVANIA R.R. Sleeping Car No. 43 will leave Los Angeles April 2, and alternate days thereafter.
+[note] PILLOWS for coach passengers are available on the GOLDEN STATE and IMPERIAL also on the ROCKY MOUNTAIN ROCKET, CHOCTAW ROCKET and TWIN STAR ROCKET (between Kansas City and Dallas.) A charge of 25c. will be made for this service for each 12 hours or fraction thereof.
+[note] CARLSBAD CAVERNS National Park. Nature's most wonderful underground spectacle. A one-day Motor Side Trip direct from El Paso Union Station. Leave El Paso 8 30 a.m. Return to El Paso 7 30 p.m. All-Expense Tour including transportation, Government entrance fee, and lunch is only $9.50, plus tax $1.13, total $10.63. An enjoyable stop-over on the GOLDEN STATE ROUTE
+[note] MISPRINT? No. 44 at Trenton reads WeThFrSuSuMoTu (Su for Sa).
+[note] A small mark, explained nowhere, stands between 3 40 and PM of No. 4 at Dalhart (perhaps a blemish).
+
+[table said] Carlsbad Caverns motor side trip
+from: note
+cols: -
+kind #1 = Motor
+830 | lv El Paso Union Station
+730p | ar El Paso
+
+[table B] TABLE B EASTBOUND
+at: 0.11 0.15 0.83 0.82
+clock: Pacific to El Centro and Indio (Southern Pacific); Mountain from Yuma to Tucumcari; Central from Tucumcari
+reads: down
+cols: | 4 Ex 40 Ex@2 44 Ex@3
+days: | Daily - Daily - Daily -
+kind Ex,Ex@2,Ex@3 = example day
+name 4,Ex = Golden State (Extra Fare)
+name 40,Ex@2 = The Imperial
+name 44,Ex@3 = Southwest Express
+== So. Pac. Valley Line Connections.
+| (So. Pac. Valley Line Connections.) | [58] . [58] . . .
+| 0 lv San Francisco (P. T.) | 530p SaSuMoTuWeThFr 530p SaSuMoTuWeThFr . .
+| 8 lv Oakland (Pier) | 600p SaSuMoTuWeThFr 600p SaSuMoTuWeThFr . .
+| 207 lv Fresno | 1155p SaSuMoTuWeThFr 1155p SaSuMoTuWeThFr . .
+| 484 ar Los Angeles | 810 SuMoTuWeThFrSa 810 SuMoTuWeThFrSa . .
+---
+| (So. Pac. Coast Line Connections.) | [76] . [76] . [98] .
+| 0 lv San Francisco (P. T.) | 800p SaSuMoTuWeThFr 800p SaSuMoTuWeThFr 715 SuMoTuWeThFrSa
+| 371 lv Santa Barbara | 510 SuMoTuWeThFrSa 510 SuMoTuWeThFrSa 242p SuMoTuWeThFrSa
+| 475 ar Los Angeles | 800 SuMoTuWeThFrSa 800 SuMoTuWeThFrSa 500p SuMoTuWeThFrSa
+---
+| (Southern Pacific.) | [4] . [40] . [44] .
+| 0 lv Los Angeles (P. T.) | 1230p SuMoTuWeThFrSa 245p SuMoTuWeThFrSa 810p SuMoTuWeThFrSa
+| 6 lv Alhambra (Pasadena) | 1248p SuMoTuWeThFrSa 302p SuMoTuWeThFrSa 831p SuMoTuWeThFrSa
+| 57 lv Colton | n151p SuMoTuWeThFrSa 420p SuMoTuWeThFrSa 1000p SuMoTuWeThFrSa
+| 101 lv Palm Springs | n300p SuMoTuWeThFrSa n■♯ SuMoTuWeThFrSa 1125p SuMoTuWeThFrSa
+| 129 lv Indio (P. T.) | c329p SuMoTuWeThFrSa 613p SuMoTuWeThFrSa 1210 MoTuWeThFrSaSu
+---
+| 205 lv Brawley (P. T.) | . . 743p SuMoTuWeThFrSa . .
+| 214 lv El Centro | . . 804p SuMoTuWeThFrSa . .
+| 223 lv Calexico | . . 822p SuMoTuWeThFrSa . .
+---
+| 0 lv San Diego (P.T.) (S.D. & A.E.) | . . 200p SuMoTuWeThFrSa . .
+| 148 ar El Centro (S.D. & A.E.) {ditto} | . . 709p SuMoTuWeThFrSa . .
+---
+| 251 lv Yuma (M. T.) (So. Pac.) | 644p SuMoTuWeThFrSa 1115p SuMoTuWeThFrSa 405 MoTuWeThFrSaSu
+| 424 lv Phoenix | 1003p SuMoTuWeThFrSa 310 MoTuWeThFrSaSu 815 MoTuWeThFrSaSu
+| 447 lv Chandler | x1040p SuMoTuWeThFrSa - . 913 MoTuWeThFrSaSu
+| 545 ar Tucson | 1218 MoTuWeThFrSaSu 530 MoTuWeThFrSaSu 1110 MoTuWeThFrSaSu
+| 545 lv Tucson | 1228 MoTuWeThFrSaSu 540 MoTuWeThFrSaSu 1130 MoTuWeThFrSaSu
+| 667 lv Douglas | 305 MoTuWeThFrSaSu 828 MoTuWeThFrSaSu 300p MoTuWeThFrSaSu
+| 886 ar El Paso | 650 MoTuWeThFrSaSu 100p MoTuWeThFrSaSu 745p MoTuWeThFrSaSu
+| 886 lv El Paso | 710 MoTuWeThFrSaSu 120p MoTuWeThFrSaSu 835p MoTuWeThFrSaSu
+| 972 lv Alamogordo | - . f257p MoTuWeThFrSaSu 1040p MoTuWeThFrSaSu
+| 1217 ar Tucumcari (M. T.) | 1259p MoTuWeThFrSaSu 745p MoTuWeThFrSaSu 515 TuWeThFrSaSuMo
+---
+| (Rock Island Lines.) | . . . . [112] .
+| 1217 lv Tucumcari (C.T.) | . . . . 650 TuWeThFrSaSuMo
+| 1330 ar Amarillo | . . . . 935 TuWeThFrSaSuMo
+| 1578 ar El Reno | . . . . 420p TuWeThFrSaSuMo
+| 1604 ar Oklahoma City | . . . . 513p TuWeThFrSaSuMo
+| 1958 ar Little Rock | . . . . 340 WeThFrSaSuMoTu
+| 2091 ar Memphis | . . . . 815 WeThFrSaSuMoTu
+---
+| (Rock Island Lines.) | [4] . [40] . [44] .
+| 1217 lv Tucumcari (C. T.) | 205p MoTuWeThFrSaSu 855p MoTuWeThFrSaSu 640 TuWeThFrSaSuMo
+| 1311 ar Dalhart | 340p MoTuWeThFrSaSu 1035p MoTuWeThFrSaSu 835 TuWeThFrSaSuMo
+| 1422 ar Liberal | 525p MoTuWeThFrSaSu 1228 TuWeThFrSaSuMo 1120 TuWeThFrSaSuMo
+| 1555 ar Pratt | 735p MoTuWeThFrSaSu 243 TuWeThFrSaSuMo 225p TuWeThFrSaSuMo
+| 1606 ar Hutchinson | 837p MoTuWeThFrSaSu 344 TuWeThFrSaSuMo 405p TuWeThFrSaSuMo
+| 1680 ar Herington | 1005p MoTuWeThFrSaSu 520 TuWeThFrSaSuMo 610p TuWeThFrSaSuMo
+| 1730 ar McFarland | - . - . 735p TuWeThFrSaSuMo
+| 1762 ar Topeka | 1135p MoTuWeThFrSaSu 700 TuWeThFrSaSuMo 820p TuWeThFrSaSuMo
+| 1831 ar Kansas City | 1255 TuWeThFrSaSuMo 825 TuWeThFrSaSuMo 950p TuWeThFrSaSuMo
+---
+| | [508] . [508] . [16] .
+| 1831 lv Kansas City | 900 TuWeThFrSaSuMo 900 TuWeThFrSaSuMo 1145p TuWeThFrSaSuMo
+| 2054 ar Des Moines | 101p TuWeThFrSaSuMo 101p TuWeThFrSaSuMo 630 WeThFrSaSuMoTu
+| 2313 ar St. Paul | 545p TuWeThFrSaSuMo 545p TuWeThFrSaSuMo 140p WeThFrSaSuMoTu
+| 2324 ar Minneapolis | 615p TuWeThFrSaSuMo 615p TuWeThFrSaSuMo 230p WeThFrSaSuMoTu
+---
+| | [20] . . . . .
+| 0 lv Kansas City (Mo. Pac.) | 120 TuWeThFrSaSuMo . . . .
+| 300 ar St. Louis (Mo. Pac.) | 805 TuWeThFrSaSuMo . . . .
+---
+| | [4] . [40] . [44] .
+| 1831 lv Kansas City | 110 TuWeThFrSaSuMo 850 TuWeThFrSaSuMo 1020p TuWeThFrSaSuMo
+| 1862 lv Excelsior Springs | - . - . 1109p TuWeThFrSaSuMo
+| 1927 ar Trenton | - . 1100 TuWeThFrSaSuMo 1230 WeThFrSuSuMoTu
+| 2093 ar So. Washington | - . y212p TuWeThFrSaSuMo 417 WeThFrSaSuMoTu
+| 2158 ar Davenport | b750 TuWeThFrSaSuMo 340p TuWeThFrSaSuMo 555 WeThFrSaSuMoTu
+| 2160 ar Rock Island | 800 TuWeThFrSaSuMo 400p TuWeThFrSaSuMo 615 WeThFrSaSuMoTu
+| 2227 ar Bureau | ab923 TuWeThFrSaSuMo z527p TuWeThFrSaSuMo g749 WeThFrSaSuMoTu
+---
+| 2274 ar Peoria | i215p TuWeThFrSaSuMo . . . .
+---
+| 2335 ar Englewood | 1115 TuWeThFrSaSuMo 733p TuWeThFrSaSuMo 1016 WeThFrSaSuMoTu
+| 2341 ar Chicago (C. T.) (La Salle St. Station). | 1130 TuWeThFrSaSuMo 745p TuWeThFrSaSuMo 1030 WeThFrSaSuMoTu
+
+[table B] TABLE B EASTBOUND, Chicago-New York connections
+at: 0.11 0.82 0.48 0.86
+clock: Chicago Central; New York Eastern
+reads: down
+cols: | 68 48
+note 68 = N. Y. C. No. 68 (See Note ⊡)
+note 48 = Penn. R.R. No. 48 (See Note ⊡)
+| lv Chicago (C. T.) | 400p 330p
+| ar New York (E. T.) | 925 925
