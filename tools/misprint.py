@@ -12,11 +12,12 @@ def amend(L,key,head,c):
     out=list(L)
     for k,train,at,what,why in ROWS:
         if k!=key or ' > ' not in what or train not in(head,f'#{c+1}'): continue
-        old,to=what.split(' > ')
+        old,to=what.split(' > '); hit=lambda r,x:x and x['t']=='time' and r['type']=='stop' and r['stop']['name'].startswith(at.lstrip('*')) and x['min']==minute(old)
+        if not any(hit(r,x) for r,x in L): continue      # another column: then the entry is reported as found on no page
         for i,(r,x) in enumerate(out):
             if not x or x['t']!='time' or r['type']!='stop': continue
             if at[0]=='*': v=x['min']+720 if 60<=x['min']<720 else None
-            else: v=minute(to) if r['stop']['name'].startswith(at) and x['min']==minute(old) else None
+            else: v=minute(to) if hit(r,x) else None
             if v is not None: out[i]=(r,dict(x,min=v,misprint=why)); UNUSED.discard((k,train,at,what))
     return out
 def notes():
