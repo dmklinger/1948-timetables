@@ -1,0 +1,279 @@
+format: 2
+page: rail_1116
+printed: 1106
+kind: timetable
+company: Canadian National Railways; Grand Trunk Railway System
+text: Canadian National
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+d = on Sunday arrives 11 07 p.m.
+e = daily, but on Monday arrives 9 00 a.m.
+g = daily, but on Sunday arrives 7 15 p.m.
+h = through train does not run via Buffalo—connection made at Depew
+i = connection made between North Philadelphia Station and North Broad Street Station
+k = Saturday only
+n = daily, on Saturday leaves 7 00 p.m.
+p = on Sunday and holidays arrives 10 56 a.m.
+t = daily—Sunday leaves 3 33 a.m.
+v = Pool trains operating to and from Windsor Station, Montreal
+x = stops for passengers to or from St. Albans and beyond
+y = daily, except Sunday and Monday
+z = daily—on Sunday leaves 11 10 a.m.
+□ = Daily, except Sunday, via motor train; limited baggage accommodation.
+
+[table E] Quebec-Montreal-Ottawa-New York-Washington. Via C. N. Rys. to East Alburgh; C. V. Ry. to Windsor; B. & M. R.R. to Springfield; N. Y. N. H. & H. to New York; Penn. R.R. to Washington.
+at: 0.11 0.12 0.52 0.41
+clock: Eastern
+cols: 20 | 21
+name 20 = The Washingtonian
+name 21 = The Montrealer
+y815 | lve La Malbaie (C. N. Rys.) arr | †700p
+y820 | lve Pointe au Pic (Murray Bay) (C. N. Rys.) {ditto} arr | †645p
+v*200p | lve Quebec, Que. (Palais Sta.) (C. N. Rys.) {ditto} arr | v*145p
+---
+*430p | lve Ottawa, Ont (C. N. Rys.) arr | *1245p
+---
+*840p | 0 lve Montreal, Que. (Cent. Sta.) (C. N. Rys.) arr | *900
+x925p | 23.2 arr St. Johns (St. Jean) lve | 810
+950p | 40.3 arr Cantic, Que lve | 744
+1040p | 65.7 arr St. Albans, Vt (C. V. Ry.) lve | 648
+---
+*1050p | 98.4 lve Burlington, Vt. (Bus) (C. V. Ry.) arr | 635
+---
+130 | 182.9 arr White River Junc., Vt (C. V. Ry.) lve | 403
+145 | 182.9 lve White River Junc., Vt arr | 353
+315 | 245.8 arr Brattleboro, Vt (B. & M. R.R.) lve | 211
+445 | 306.1 arr Springfield, Mass lve | 1240
+459 | 306.1 lve Springfield, Mass (N.Y.N.H.&H.) arr | 1223
+531 | 331.9 arr Hartford, Conn lve | 1138p
+623 | 368.1 arr New Haven lve | 1037p
+810 | 442.3 arr New York, N.Y. (Penna. Sta.) lve | 845p
+835 | 442.3 lve New York, N.Y. (Penna. Sta.) (Penna. R.R.) arr | 820p
+850 | 453.3 arr Newark, N.J lve | 803p
+940 | 501.4 arr Trenton, N.J lve | 716p
+1011 | 529.2 arr North Philadelphia, Pa lve | 648p
+1020 | arr Philadelphia (Pa. Sta.) (30th St.) lve | 638p
+1059 | 561.4 arr Wilmington, Del lve | 604p
+1220p | 629.8 arr Baltimore, Md lve | 457p
+110p | 669.9 arr Washington, D.C lve | *410p
+
+[table F] Toronto-Philadelphia-Washington-New York
+at: 0.52 0.12 0.96 0.41
+clock: Eastern
+cols: 89-90-8 | 7-93-94
+name 89-90-8,7-93-94 = The Maple Leaf
+*730p | 0 lve Toronto, Ont (C. N. Rys.) arr | 855
+741p | 3.5 lve Sunnyside arr | 844
+835p | 39.3 lve Hamilton arr | 755
+918p | 71.2 arr St. Catharines lve | 709
+940p | 82.4 arr Niagara Falls, Ont lve | 645
+950p | 83.0 arr Suspension Bridge, N.Y lve | *630
+---
+*1000p | 0 lve Suspension Bridge, N.Y (L. V. R.R.) arr | 618
+1010p | 1.8 arr Niagara Falls, N.Y lve | 611
+1125p | 35.1 arr Buffalo, N.Y lve | h450
+---
+h1040p | 0 lve Buffalo, N.Y (L. V. R.R.) arr | 540
+1241 | 103.1 arr Geneva, N.Y lve | 341
+215 | 176.6 arr Sayre, Pa lve | 210
+412 | 271.6 arr Wilkes-Barre lve | 1203
+550 | 324.9 arr Mauch Chunk lve | 1021p
+636 | 354.3 arr Allentown lve | 936p
+648 | 359.0 arr Bethlehem lve | *924p
+---
+905 | arr Wayne Junction (Reading) lve | 731p
+917 | arr Philadelphia, Pa lve | *720p
+---
+p1200p | arr Atlantic City, N.J | i435p
+= (Penna.-Reading Seashore Lines.)
+---
+1058 | arr Baltimore, Md (B. & O. R.R.) lve | 423p
+1150 | arr Washington, D.C lve | *345p
+---
+*718 | 370.6 arr Easton, Pa (L. V. R.R.) lve | 854p
+849 | 436.2 arr Newark, N.J. (Penna. Sta.) lve | 721p
+907 | 446.6 arr Jersey City, N.J. (Penna. Sta., Exchange Pl.) lve | 653p
+*905 | 447.6 arr New York (Penna. Sta.) lve | *705p
+
+[table G] Halifax-Sydney-Saint John-Montreal (to Montreal)
+at: 0.11 0.42 0.52 0.62
+clock: Atlantic (A.T.) and Eastern (E.T.), as marked at each station
+reads: down
+cols: | 3 59 1
+| 0 Lve Halifax, N.S (A.T.) | *800 *815 †310p
+| 64.0 Arr Truro (A.T.) {ditto} | 930 950 455p
+---
+| Lve Sydney (A.T.) | n930p n930p †630
+| Lve New Glasgow (A.T.) {ditto} | t700 t700 †243p
+---
+| 64.0 Lve Truro (A.T.) | *945 *1005 †515p
+---
+| Lve Charlottetown, P.E.I (A.T.) | †700 †700 .
+| Lve Summerside (A.T.) {ditto} | †715 †715 .
+| Lve Tignish (A.T.) {ditto} | . . .
+---
+| 150.7 Lve Sackville, N.B (A.T.) | *1205p *1248p †821p
+| 188.7 Arr Moncton (A.T.) {ditto} | 105p 200p 940p
+---
+| Lve Saint John (A.T.) | †1020 z1020 †515p
+---
+| 188.7 Lve Moncton (A.T.) | *120p *220p †1000p
+| 375.6 Lve Campbellton (E.T.) | 535p 645p ¶235
+| 388.4 Lve Matapedia (E.T.) {ditto} | 603p 713p ¶315
+---
+| Lve Metis Beach (C.&G.T.Ry.) (E.T.) | □730p □730p .
+---
+| 481.0 Lve Mont Joli (E.T.) | *900p *1020p *640
+| 564.4 Lve Riviere du Loup (E.T.) {ditto} | 1135p 110 955
+| 679.2 Lve Levis (E.T.) {ditto} | 250 430 120p
+| 840.0 Arr Montreal (Central Station.) (E.T.) {ditto} | *720 *845 *640p
+
+[table G] Montreal-Saint John-Sydney-Halifax (from Montreal)
+at: 0.52 0.42 0.96 0.62
+clock: Atlantic (A.T.) and Eastern (E.T.), as marked at each station
+reads: down
+cols: | 2 4 60
+= A. T.—Atlantic time. E. T.—Eastern time.
+| 0 Lve Montreal (Central Station.) (E.T.) | *1130 *800p *815p
+| 160.8 Arr Levis (E.T.) {ditto} | 425p 1135p 1215
+| 275.6 Lve Riviere du Loup (E.T.) {ditto} | 815p 305 350
+| 359.0 Arr Mont Joli (E.T.) {ditto} | *1115p *505 *605
+---
+| Arr Metis Beach (C.&G.T.Ry.) (E.T.) | . □720 □720
+---
+| 451.6 Arr Matapedia (E.T.) | †238 *757 *910
+| 464.4 Arr Campbellton, N B (E.T.) | †315 825 945
+| 651.3 Arr Moncton (A.T.) | †1000 *230p *410p
+---
+| 740.7 Arr Saint John (A.T.) | †120p g535p *715p
+---
+| 651.3 Lve Moncton (A.T.) | †1030 *245p *430p
+| 689.3 Arr Sackville (A.T.) {ditto} | †1140 *345p *530p
+---
+| Arr Charlottetown, P.E.I (A.T.) | †610p . .
+| Arr Summerside (A.T.) {ditto} | †550p . .
+| Arr Tignish (A.T.) {ditto} | †930p . .
+---
+| 776.0 Arr Truro (A.T.) | †350p *605p *825p
+---
+| Arr New Glasgow (A.T.) | †1000p d1000p *1107p
+| Arr Sydney (A.T.) {ditto} | ¶715 e715 *900
+---
+| 776.0 Lve Truro (A.T.) | †415p *620p *845p
+| 840.0 Arr Halifax (A.T.) {ditto} | †600p *750p *1030p
+
+[note] Niagara, St. Catharines & Toronto Railway. (Electric Lines in Niagara Peninsula). J. F. Pringle, Vice-President, Toronto, Ont.; W. E. Robinson, General Supt., Toronto, Ont.
+
+[table TWP] Thorold, Welland-Port Colborne
+at: 0.11 0.66 0.65 0.75
+date: 1948-02-29
+clock: Eastern
+company: Niagara, St. Catharines & Toronto Railway
+cols: - - - - | - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8 = electric
+note #1 = And daily from Thorold every hour 9 02 a.m. to 10 02 p.m. (printed sideways left of this column)
+note #8 = And daily from Port Colborne every hour 9 00 a.m. to 10 00 p.m. (printed sideways right of this column)
+PM AM AM AM | ^ (Eastern time.) | AM AM AM AM
+*1136p *802 702? †602 | 0 lve Thorold, Ont arr | 651 751 851 1222
+1154p 820 720 620 | 7.0 Fonthill | 634 734 834 1207
+1203 832 732 632 | 11.3 Welland | 624 724 824 1151p
+1213 843 743 643 | 14.4 Dainsville | 611 711 811 1141p
+1219 850 750 650 | 17.7 Humberstone | 604 704 804 1134p
+1223 854 754 654 | 18.6 Port Colborne, Ont (C. N. R. Depot) | †600 †700 *800 *1130p
+AM AM AM AM | ^ ARR.] [LVE. | AM AM AM PM
+[note] The sign and hour of the departure 7 02 from Thorold (third column) are broken in print; the right-hand column beside it from Port Colborne is †7 00.
+
+[table said] And daily from Thorold every hour 9 02 a.m. to 10 02 p.m.
+from: note
+clock: Eastern
+cols: - -
+kind #1,#2 = electric
+note #1 = Then every hour until
+902 1002p | lve Thorold, Ont
+
+[table said] And daily from Port Colborne every hour 9 00 a.m. to 10 00 p.m.
+from: note
+clock: Eastern
+cols: - -
+kind #1,#2 = electric
+note #1 = Then every hour until
+900 1000p | lve Port Colborne, Ont
+
+[table SCNF] St. Catharines-Niagara Falls. Via Merritton and Thorold.
+at: 0.11 0.76 0.52 0.855
+date: 1948-02-29
+clock: Eastern
+company: Niagara, St. Catharines & Toronto Railway
+cols: - - | - -
+kind #1,#2,#3,#4 = electric
+note #1 = And daily from St. Catharines, every hour 8 05 a.m. to 12 05 a.m. (printed sideways left of the columns)
+note #4 = And daily from Niagara Falls, N.Y., every hour 8 00 a.m. to 1 00 a.m. (printed sideways right of the columns)
+AM AM | ^ (Eastern time.) | AM AM
+*705 †605 | 0 lv St. Catharines, Ont ar | 644 801
+712 612 | 3.4 Merritton | 633 741
+718 618 | 4.8 Thorold | 626 735
+732 632 | 12.2 Niagara Falls (Bridge and Victoria) | 607 715
+744 644 | 13.1 Niagara Falls, Ont. (Un. Bus Term.) | †600 708
+752 652 | 13.6 Niagara Falls, N.Y | . †700
+AM AM | ^ ARRIVE] [LEAVE | . AM
+[note] At Niagara Falls, N.Y. the first right-hand column has the mark AM where the row of times stands: its trip begins at Niagara Falls, Ont.
+
+[table said] And daily from St. Catharines, every hour 8 05 a.m. to 12 05 a.m.
+from: note
+clock: Eastern
+cols: - -
+kind #1,#2 = electric
+note #1 = Then every hour until
+805 1205 | lv St. Catharines, Ont
+
+[table said] And daily from Niagara Falls, N.Y., every hour 8 00 a.m. to 1 00 a.m.
+from: note
+clock: Eastern
+cols: - -
+kind #1,#2 = electric
+note #1 = Then every hour until
+800 100 | lv Niagara Falls, N.Y
+
+[note] St. Catharines-Port Dalhousie. Cars leave St. Catharines Term. daily, except Sunday, 5 35, 5 50, 6 28, 6 52, 7 22, 7 52, 8 22, 8 52, 9 25 a.m., and every 30 minutes until 11 55 p.m.; Sunday 7 52, 8 22, 8 52, 9 25 a.m., and every 30 minutes until 11 55 p.m.
+[table said] St. Catharines-Port Dalhousie
+from: note
+clock: Eastern
+cols: - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = electric car
+note #9 = Then every 30 minutes until
+†535 †550 †628 †652 †722 †752 †822 †852 †925 †1155p | lv St. Catharines Term.
+
+[table said] St. Catharines-Port Dalhousie, Sunday
+from: note
+clock: Eastern
+cols: - - - - -
+kind #1,#2,#3,#4,#5 = electric car
+note #4 = Then every 30 minutes until
+§752 §822 §852 §925 §1155p | lv St. Catharines Term.
+
+[note] Cars leave Port Dalhousie (Lakeside Park) daily, except Sunday, 6 05, 6 25, 7 00, 7 30, 8 00, 8 30, 9 00, 9 32 a.m., and every 30 minutes until 12 32 a.m.; Sunday 8 30, 9 00, 9 32 a.m. and every 30 minutes until 12 32 a.m. Eastern time.
+[table said] Port Dalhousie-St. Catharines
+from: note
+clock: Eastern
+cols: - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9 = electric car
+note #8 = Then every 30 minutes until
+†605 †625 †700 †730 †800 †830 †900 †932 †1232 | lv Port Dalhousie (Lakeside Park)
+
+[table said] Port Dalhousie-St. Catharines, Sunday
+from: note
+clock: Eastern
+cols: - - - -
+kind #1,#2,#3,#4 = electric car
+note #3 = Then every 30 minutes until
+§830 §900 §932 §1232 | lv Port Dalhousie (Lakeside Park)
+
+[note] Canadian National Steamer Service. Toronto-Port Dalhousie (32 miles). The table (Leave/Arrive Toronto, Port Dalhousie) is printed with no times.
+[note] Ontario Car Ferry Service between Cobourg, Ont., and Genesee Docks (Port of Rochester). R. B. Teakle, Manager, Montreal, P.Q. Subject to change without notice.
+[note] Ferries operate in Freight Service during the Winter months without definite schedule. Approximate sailing times may be secured from C. N. Rys. agent at Coburg and B. & O. R.R. agents at Rochester or Genesee Dock, N. Y.
+[note] (Eastern time.) (Ontario Car Ferry Co. S.S. "Ontario.") lve Genesee Docks, N.Y, arr Cobourg, Ont; the table is printed with no times.
