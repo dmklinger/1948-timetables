@@ -1,0 +1,191 @@
+format: 2
+page: rail_0572
+printed: 562
+kind: timetable, through, equipment
+company: Georgia Railroad
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+a = Stops to leave revenue passengers from Atlanta and to pick up revenue passengers for Augusta and beyond.
+b = Stops to leave revenue passengers from Augusta and to pick up revenue passengers for Atlanta and beyond.
+f = Flag stop.
+▲ = Train No. 3 will be held at Augusta one hour for A. C. L. No. 55 when passengers are reported.
+♮ (a sign like a natural) = Via bus between Charleston Station and Charleston (City Market).
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[note] For Map and List of Officers, see pages 558-559.
+[note] Standard: Eastern time.
+
+[table] Main Line
+at: 0.11 0.11 0.53 0.47
+date: 1947-04-27
+clock: Eastern
+cols: 1 3 | 2 4
+. ▲ | ^ LEAVE] [ARRIVE | . .
+*1215p *200 | 0 Augusta {+ ♁} | 240p 200
+f1235p - | 10 Belair | f215p -
+1245p b232 | 15 Grovetown {+ ♁} | 205p a127
+f1253p - | 21 Berzelia | f157p -
+- - | 23 Campania | - -
+100p - | 25 Harlem {♁} | 150p -
+107p - | 29 Dearing {♁} | 142p -
+f112p - | 33 Boneville | f135p -
+125p 316 | 37 Thomson {♁} | 125p 1250
+f133p - | 43 Mesena | f112p -
+145p 332 | 47 ar Camak {♁} lv | 105p 1235
+145p 332 | 47 lv Camak ar | 105p 1235
+153p - | 50 Norwood {♁} | 1252p -
+- - | 53 Wallace | - -
+210p 351 | 58 Barnett {♁} | 1240p -
+220p f400 | 64 Crawfordville {♁} | 1226p f1207
+f230p - | 70 Robinson | f1216p -
+243p 422 | 76 Union Point {+ ♁} | 1210p 1150p
+253p 432 | 83 Greensboro {♁} | 1156 1134p
+f304p - | 90 Carey | f1143 -
+f307p - | 92 Swords | f1139 -
+316p f452 | 96 Buckhead {♁} | 1131 f1110p
+330p 504 | 103 Madison {+ ♁} | 1120 1100p
+345p f520 | 112 Rutledge {♁} | 1103 f1045p
+400p 535 | 119 Social Circle {+ ♁} | 1052 1035p
+f407p - | 125 Alcovy | f1038 -
+420p 555 | 130 Covington {+ ♁} | 1030 1015p
+f425p - | 133 Almon | f1017 -
+437p - | 140 Conyers {♁} | 1006 956p
+449p - | 146 Lithonia {♁} | 955 946p
+f455p - | 150 Redan | f947 -
+504p - | 155 Stone Mountain {♁} | 938 -
+f512p - | 160 Clarkston | f928 -
+f516p - | 162 Scottdale {♁} | f924 -
+522p 650 | 165 Decatur {+ ♁} | 918 918p
+545p 710 | 171 Atlanta {+ ♁} | *900 *900p
+. . | ^ ARRIVE] [LEAVE | . .
+
+[table] Monroe Branch
+at: 0.11 0.48 0.53 0.56
+clock: Eastern
+cols: - - | - -
+note #1,#2,#3,#4 = For Freight Service only between Social Circle and Monroe.
+. . | 0 Social Circle | . .
+. . | 10.5 Monroe | . .
+
+[table] Macon Division
+at: 0.53 0.11 0.95 0.30
+date: 1947-04-27
+clock: Eastern
+cols: 31 | 30
+kind 31,30 = Mixed
+. | ^ LEAVE] [ARRIVE | .
+*150p | 0 Camak {♁} | 1010
+200p | 4 Warrenton {♁} | 955
+220p | 13 Mayfield {♁} | 935
+f235p | 20 Culverton {♁} | f920
+f240p | 21 Granite Hill | f910
+250p | 24 Sparta {+ ♁} | 905
+f306p | 32 Devereux {♁} | 845
+f315p | 36 Carrs | f835
+340p | 45 Milledgeville {+ ♁} | 815
+f347p | 48 Blandy | f750
+- | 54 Browns | -
+407p | 58 Haddock {♁} | 730
+f419p | 64 James | f719
+f429p | 69 Postell | f710
+f440p | 74 Mogul | f700
+500p | 78 Macon {+ ♁} | *645
+. | ^ ARRIVE] [LEAVE | .
+
+[table] Washington Division
+at: 0.53 0.31 0.95 0.42
+date: 1947-04-27
+clock: Eastern
+cols: 45 43 41 | 40 42 44
+kind 45,43,41,40,42,44 = Mixed
+PM PM AM | ^ | AM PM PM
+*220p *1240p *900 | 0 lv Barnett {♁} ar | 840 1230p 210p
+f232p 1250p 912 | 4 Sharon {♁} | 828 1218p f156p
+f238p f1256p f918 | 7 Hillman | f822 f1212p f150p
+f243p f101p f923 | 10 Ficklin | f817 f1207p f145p
+f247p f105p f927 | 11 Little River | f813 f1203p f141p
+300p 120p 940 | 18 Washington {+ ♁} | *800 *1150 *130p
+PM PM AM | ^ ARRIVE] [LEAVE | AM AM PM
+
+[table] Athens Division
+at: 0.53 0.43 0.95 0.55
+date: 1947-04-27
+clock: Eastern
+cols: 51 | 50
+kind 51,50 = Mixed
+†545 | 0 lv Union Point {+ ♁} ar | 1230p
+f557 | 5 Woodville {♁} | 1130
+f602 | 7 Bairdstown | f1107
+f617 | 13 Maxeys | f1055
+f623 | 16 Stephens | f1042
+f631 | 19 Hutchings | f1030
+645 | 22 Crawford {♁} | 1015
+f700 | 26 Arnoldsville | f1000
+f710 | 31 Dunlap | f950
+f720 | 32 Winterville | f945
+800 | 39 Athens {+ ♁} | †930
+. | ^ ARRIVE] [LEAVE | .
+
+[table through] Condensed Schedule, Trains 2 and 1
+at: 0.11 0.60 0.53 0.73
+clock: Eastern
+cols: 2 | 1
+*900 | lv Atlanta (Georgia R.R.) ar | 545p
+240p | ar Augusta {ditto} lv | 1215p
+---
+*330p | lv Augusta (Southern Ry.) ar | 1210p
+815p | ar Charleston {ditto} lv | *800
+---
+*320p | lv Augusta (A. C. L. R.R.) ar | 1130
+548p | ar Orangeburg {ditto} lv | 855
+710p | ar Sumter {ditto} lv | 735
+840p | ar Florence {ditto} lv | 605
+1100p | ar Fayetteville {ditto} lv | 340
+1240 | ar Wilson {ditto} lv | 204
+415 | ar Richmond {ditto} lv | 1040p
+710 | ar Washington (R. F. & P. R.R.) lv | 750p
+1130 | ar New York (Penna. R.R.) lv | *305p
+
+[note] Equipment: Through AIR-CONDITIONED Sleeper between Augusta, Ga., and New York. AIR-CONDITIONED Coaches between Augusta, Ga., and New York. Dining Car service Augusta, Ga., and New York.
+
+[table through 2] Through Car Service, Atlanta and Augusta
+at: 0.53 0.60 0.95 0.65
+clock: Eastern
+cols: 2 | 1
+*900 | lv Atlanta (Georgia R.R.) ar | 545p
+240p | ar Augusta {ditto} lv | *1215p
+
+[note] Trains Nos. 1 and 2: 12-Section Drawing-room Sleeper between Atlanta and Augusta, used as parlor car. AIR-CONDITIONED.
+
+[table through 3] Through Car Service, Atlanta and Augusta
+at: 0.53 0.69 0.95 0.73
+clock: Eastern
+cols: 4 | 3
+*900p | lv Atlanta (Georgia R.R.) ar | 710
+200 | ar Augusta {ditto} lv | *200
+
+[note] Trains Nos. 4 and 3: 12-Section Drawing-room Sleeper between Atlanta and Augusta. AIR-CONDITIONED. Sleepers open for occupancy at Augusta at 10 00 p.m. (E.T.). Passengers may remain in car at Atlanta until 8 00 a.m. (E.T.) and at Augusta until 8 30 a.m. (E.T.).
+
+[table through 4] Atlanta, Wilmington and Charleston
+at: 0.53 0.78 0.95 0.89
+clock: Eastern
+cols: 4 | 3
+*900p | lv Atlanta (Georgia R.R.) ar | 710
+200 | ar Augusta {ditto} lv | 200
+500 | ar Orangeburg (A. C. L. R.R.) lv | 1045p
+620 | ar Sumter {ditto} lv | 925p
+---
+650 | lv Sumter (A. C. L. R.R.) ar | 855p
+800 | ar Lanes {ditto} lv | 720p
+910 | ar Charleston (Station) {ditto} lv | *555p
+♮947 | ar Charleston (City Market) {ditto} lv | ♮505p
+---
+755 | ar Florence (A. C. L. R.R.) lv | 735p
+850 | lv Florence {ditto} ar | 645p
+1230p | ar Wilmington {ditto} lv | *325p
+
+[note] Trains Nos. 4 and 3: 10-Section, Drawing-room, 2-Compartment Sleeper between Atlanta and Wilmington. AIR-CONDITIONED. 12-Section, Drawing-room, Sleeper between Atlanta and Charleston. AIR-CONDITIONED. All of these sleepers may be occupied at Atlanta until 8 00 a.m. (E.T.).

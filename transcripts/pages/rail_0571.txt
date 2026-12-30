@@ -1,0 +1,109 @@
+format: 2
+page: rail_0571
+printed: 561
+kind: timetable, equipment
+company: Atlanta and West Point Rail Road Company; The Western Railway of Alabama
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+a = Stops to leave pay passengers from Atlanta or take pay passengers for Montgomery or beyond.
+f = Flag stop.
+o = Stops to take pay passengers for Atlanta or beyond.
+v = Stops to let off pay passengers from Montgomery and beyond and to pick up pay passengers for Atlanta and beyond.
+x = Stops to leave pay passengers from Atlanta and beyond and to pick up pay passengers for Montgomery and beyond.
+z = Stops to leave pay passengers from Montgomery.
+△ = Non-agency stations.
++ = Coupon stations.
+♁ = Telegraph stations.
+
+[table] Atlanta and West Point Rail Road - The Western Railway of Alabama
+at: 0.11 0.10 0.95 0.50
+date: 1947-12-01
+clock: Eastern to West Point; Central beyond
+cols: 99 33 31 37 35 | 34 38 32 36 6
+note 99 = Through Pullman Cars from A. & W. P. No. 33 will be handled beyond Montgomery in L. & N. No. 99. The Pan-American.
+name 33,31 = Piedmont Limited. (printed sideways between columns 33 and 31)
+note 33,31 = Pullman-Coaches.
+name 37 = The Crescent.
+note 37 = Pullman-Coaches.
+note 35 = Coaches.
+name 34 = Piedmont Limited.
+note 34 = Pullman-Coaches.
+name 38 = The Crescent.
+note 38 = Pullman-Coaches.
+note 36 = Pullman-Coaches.
+name 6 = Streamlined Coach Train.
+== (Atl. & West Point R.R.)
+. *715p *1255p *855 *715 | 0 lv Atlanta {+ ♁} (E.T.) ar | 830 115p 525p 1240 .
+. - 112p - 730 | 6 East Point {♁} | - - f500p - .
+. - 120p - 734 | 9 College Park {♁} | - - 451p 1215 .
+. - f128p - - | 12 Red Oak | - - f445p - .
+. - f134p - - | 16 Stonewall | - - f437p - .
+. - f137p - - | 17 Union City | - - f435p - .
+. - 142p - 750 | 18 Fairburn {♁} | - - 432p - .
+. - 154p - 800 | 25 Palmetto {♁} | - - 420p - .
+. - f205p - - | 33 Madras | - - f406p - .
+. 816p 220p 955 822 | 39 Newnan {+ ♁} | 720 1210p 355p 1130p .
+. - 231p - 833 | 45 Moreland {♁} | - - 340p - .
+. - f- - - | 46 St. Charles | - - f- - .
+. a833p 241p - 843 | 51 Grantville {♁} | v657 - 330p f1102p .
+. a842p 252p - 854 | 58 Hogansville {♁} | v646 - 316p 1050p .
+. - f305p - - | 64 Louise | - - f305p - .
+. 902p 320p 1035 914 | 71 La Grange {+ ♁} | 628 1120 250p 1029p .
+. - f332p - - | 80 Gabbettville | - - f235p - .
+. 926p 350p 1055 940 | 87 ar West Point {+ ♁} lv | 606 1055 223p 1003p .
+== (West. Ry. of Alabama)
+. 926p 350p 1055 940 | 87 lv West Point (E. T.) ar | 606 1055 223p 1003p .
+= (Central time.)
+. - f- - - | 88 Lanett | - - f- - .
+. - 308p - f856 | 98 Cusseta | - - 1256p - .
+. 904p 335p 1030 920 | 109 Opelika {+ ♁} | 433 920 1239p 822p .
+. 916p 355p x1041 935 | 116 Auburn {+ ♁} | v415 v900 1217p 802p .
+. - 405p - f945 | 123 Loachapoka | - - 1207p z752p .
+. - 415p - 955 | 129 Notasulga {♁} | - - 1157 743p .
+. 945p 428p 1110 1010 | 136 Chehaw {+ ♁} | o345 v830 1145 730p .
+. - f- - - | 139 Cloughs | - - f- - .
+. - f- - - | 141 Franklin | - - f- x- .
+. - f438p - - | 143 Baldwin Farms | - - f1133 - .
+. - f- - - | 145 Hornady {△} | - - f- - .
+. - 448p - 1033 | 148 Milstead {+ ♁} | - - 1125 712p .
+. - 457p - f1042 | 152 Shorter's | - - 1107 f702p .
+. - f- - - | 154 Tysonville | - - f- - .
+. - f508p - - | 161 Mount Meigs {△} | - - f1055 - .
+. - f- - - | 163 Cook's {♁} | - - f- - .
+. - f518p - - | 168 Madison {△} | - - f1044 - .
+. - 526p - - | 172 Boylston {♁} | - - 1037 - .
+. 1045p 540p 1205p 1130 | 175 ar Montgomery {+ ♁} lv | *255 *740 *1030 *630p .
+== (Louisv. & Nashv. R.R.)
+1115p 1130p 1130p 1225p 1225p | 175 lv Montgomery ar | 230 715 715 600p 604p
+---
+610 610 610 510p 510p | 337 ar Pensacola lv | 925p 925p 925p 130p 130p
+---
+345 505 505 435p 435p | 354 ar Mobile lv | 930p 245 245 110p 233p
+745 915 915 855p 855p | 493 ar New Orleans lv | *500p *1045p *1045p *845 *1120
+
+[table] Western Railway of Alabama - Selma Division
+at: 0.11 0.515 0.95 0.64
+date: 1947-12-01
+clock: Central
+cols: 39 41 | 40 42
+kind 39,41,40,42 = Mixed
+PM PM | ^ LVE.] (Central time.) [ARR. | AM PM
+*730p *1240p | 175 Montgomery {+ ♁} | 1000 550p
+f755p f105p | 183 Stone's {△} | f935 f523p
+f805p f115p | 188 Manack | f923 f512p
+f808p f118p | 189 Burkeville | f919 f509p
+f- f- | 191 Robinson's | - f-
+820p 130p | 194 Lowndesboro {♁} | 909 459p
+830p 142p | 200 Whitehall | f856 446p
+842p 155p | 206 Benton {♁} | f843 433p
+f854p 210p | 212 Tyler | f831 421p
+f- f- | 220 Felix Spur | f- f-
+930p 240p | 225 Selma {+ ♁} | *800 *350p
+PM PM | ^ ARRIVE [LEAVE | AM PM
+
+[note] Only one coupon is required, to read "The West Point Route-A. & W. P. R.R., The W. Ry. of Ala."
+[note] The Tuskegee Railroad Company. From Chehaw to Tuskegee, Ala. (6 miles). Operated only for Freight, Mail and Express Service. Connection: At Chehaw, with Western Railway of Alabama.
+[note] Connections: At Atlanta, with lines diverging. At Newnan, with Central of Georgia Ry. At La Grange, with Atlantic Coast Line R.R. At West Point, with Chattahoochee Valley Ry. At Opelika, with Central of Georgia Ry. At Chehaw, with Tuskegee R.R. At Milstead, with Birmingham & Southeastern R.R. At Montgomery, with lines diverging. At Selma, with Southern Ry. and Louisville & Nashville R.R.
+[skipped] list of officers of the Tuskegee Railroad
