@@ -234,7 +234,7 @@ def table(P,t,i,far):
     rows=t['rows']; city=cities(rows); by=None; info={}; stack=[]; words=[]; route=stretch=0; block=None; zone=None
     for r in rows:      # what holds for each row: the brace it is in, the block it belongs to, the clock
         stretch+=r['type'] in('rule','block','close')
-        if r['type']=='open': by=group(r['text'],P,t); stack.append(by); words.append(r['text']); route+=1
+        if r['type']=='open': by=group(r['text'],P,t); stack.append(by); words.append(r['text']); route+=not re.match(r'(?i)\W*(?:narrow gauge|through|main) ',r['text'] or '')
         elif r['type']=='close': stack and stack.pop(); words and words.pop(); by=stack[-1] if stack else None
         elif r['type']=='block': block=re.sub(r'(?i)^via ','',r['text'])
         if r['type'] in('text','marks') and (z:=clock(r.get('text'))): zone=z
