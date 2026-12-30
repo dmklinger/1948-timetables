@@ -1,0 +1,133 @@
+format: 2
+page: rail_0437
+printed: 427
+kind: timetable
+company: Elgin, Joliet and Eastern Railway Company
+text: General Offices - 208 South La Salle Street, Chicago 4, Ill.
+text: Freight Service Only.
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+▲ = Station for Great Lakes Naval Training Station.
+♁ = Telegraph stations.
+◆ = Note ◆—Additional trains stop as business warrants.
+
+[note] STANDARD—Central time.
+[note] In addition scheduled extra trains are operated as traffic requires.
+[note] Total Mileage, 391.
+[note] THE Elgin, Joliet and Eastern Railway Company, having direct and convenient interchange with all lines entering Chicago, dispatches its traffic to connect with the through trains of its connections, facilitating the prompt arrival of freight at destination. Further requests for information on service, rates, industrial sites, etc., are invited and will be accorded our prompt attention.
+[skipped] list of officers with telephone
+
+[table JD] JOLIET DIVISION.
+at: 0.08 0.43 0.67 0.80
+date: 1947-12
+clock: Central
+cols: 12 10 44 6 32 4 42 | 3 31 43 5 9 11 41
+kind 12,10,44,6,32,4,42,3,31,43,5,9,11,41 = freight
+PM PM . AM . AM . | ^ LEAVE] [ARRIVE | AM . . PM PM AM .
+*815p *100p . *945 . *330 . | 0 Waukegan {♁} | 745 . . 400p 745p 1230 .
+830p 110p . 1000 . 345 . | 3.60 North Chicago {▲} | 720 . . 340p 725p 1210 .
+835p 115p . 1005 . 350 . | 5.99 Upton {♁} | 715 . . 335p 720p 1205 .
+845p 200p . 1015 . 400 . | 7.51 Rondout {♁} | 710 . . 330p 715p 1201 .
+900p 215p . 1030 . 415 . | 12.81 Leithton {♁} | 640 . . 310p 655p 1140p .
+- - . - . - . | 16.23 Gilmer | - . . - - - .
+920p 235p . 1050 . 435 . | 19.86 Lake Zurich {♁} | 625 . . 255p 640p 1125p .
+930p 245p . 1100 . 445 . | 23.77 Barrington {♁} | 615 . . 245p 630p 1115p .
+945p 300p . 1115 . 500 . | 29.25 Sutton | 600 . . 230p 615p 1100p .
+1000p 315p . 1130 . 515 . | 35.45 Spaulding {♁} | 545 . . 215p 600p 1045p .
+- - . - . - . | 37.63 Munger (Note ◆) | - . . - - - .
+1010p 325p . 1140 . 525 . | 39.53 Wayne | 530 . . 200p 545p 1030p .
+- - . - . - . | 42.30 Ingalton {♁} | - . . - - - .
+1025p 335p . 1150 . 535 . | 43.79 West Chicago {♁} | 520 . . 150p 535p 1020p .
+1035p 345p . 1159 . 545 . | 48.11 Warrenhurst | 510 . . 140p 525p 1010p .
+- - . - . - . | 50.31 Electric Junction | - . . - - - .
+1040p 350p . 1205p . 550 . | 50.89 Eola {♁} | 505 . . 135p 520p 1005p .
+1050p 400p . 1215p AM 600 . | 54.16 Frontenac | 455 AM . 125p 510p 955p .
+1100p 410p . 1225p †810 610 . | 60.15 Normantown {♁} | 440 555 . 110p 455p 940p .
+1105p 415p . 1230p 820 615 . | 63.18 Walker {♁} | 430 540 . 100p 445p 930p .
+- - . - - - . | 63.66 Plainfield {♁} | - - . - - - .
+1115p 425p . 1240p 835 645 . | 67.06 Coynes | 420 520 . 1250p 435p 920p .
+- - . - - - . | 69.62 Rockdale Junc | - - . - - - .
+---
+. . . . . . . | 76.08 Rockdale | . . . . . . .
+---
+. . . . . . . | 75.44 Joliet | . . . . . . .
+---
+1145p 500p PM 115p 905 700 AM | 73.08 arr East Joliet lv | *400 †500 AM *1230p 415p 900p PM
+PM PM *900p 600p AM 1100 *805 | 73.08 lv East Joliet {♁} ar | AM AM 1015 PM 415 135p 1110p
+. . 920p 620p . 1120 825 | 81.30 Brisbane {♁} | . . 950 . 350 110p 1045p
+. . 940p 640p . 1140 845 | 87.12 Frankfort {♁} | . . 935 . 335 1255p 1030p
+. . 955p 655p . 1155 900 | 94.68 Matteson {♁} | . . 920 . 315 1240p 1015p
+. . 1005p 705p . 1205p 910 | 97.98 Chicago Heights {♁} | . . 910 . 305 1230p 1005p
+. . 1020p 720p . 1220p 925 | 104.37 Dyer {♁} | . . 855 . 250 1215p 950p
+. . 1030p 730p . 1230p 935 | 106.89 Hartsdale {♁} | . . 845 . 240 1205p 940p
+. . 1040p 740p . 1240p 945 | 109.28 Griffith {♁} | . . *835 . 230 1155 *930p
+. . PM 830p . 130p AM | 118.79 Hobart {♁} | . . AM . 200 1120 PM
+. . . 855p . 155p . | 125.18 McCool {♁} | . . . . 120 1020 .
+. . . 910p . 210p . | 126.55 Crocker {♁} | . . . . 110 1010 .
+. . . 930p . 230p . | 129.78 Porter {♁} | . . . . *100 *1000 .
+. . . PM . PM . | ^ ARRIVE] [LEAVE | . . . . AM AM .
+
+[table AN] Joliet Division. Aurora and Normantown.
+at: 0.68 0.44 0.93 0.54
+date: 1947-12
+clock: Central
+cols: 32 | 31
+kind 32,31 = freight
+AM | ^ LEAVE] [ARRIVE | AM
+†730 | 0 Aurora {♁} | 645
+759 | 6.40 Wolfs | 605
+810 | 9.55 Normantown {♁} | †555
+AM | ^ ARRIVE] [LEAVE | AM
+
+[table WD] Walker and Dell Abbey.
+at: 0.68 0.55 0.93 0.65
+clock: Central
+cols: - | -
+. | 0 Walker | .
+. | 4.11 Caton Farm | .
+. | 11.55 Minooka | .
+. | 17.74 Divine | .
+. | 21.31 Dell Abbey | .
+
+[table GSC] Gary Division.
+at: 0.68 0.65 0.93 0.72
+clock: Central
+cols: - | -
+. | 0 South Chicago | .
+. | 4.51 Whiting (Lake Front) | .
+. | 6.66 Indiana Harbor | .
+. | 9.66 Buffington | .
+. | 12.37 Gary (Kirk Yard) | .
+
+[table SW] Shearson and Whiting.
+at: 0.68 0.72 0.93 0.77
+clock: Central
+cols: - | -
+. | 0 lv Shearson ar | .
+. | 3.56 ar Whiting {♁} lv | .
+
+[table GG] Griffith and Gary.
+at: 0.08 0.80 0.51 0.89
+date: 1947-12
+clock: Central
+cols: 44 42 | 43 41
+kind 44,42,43,41 = freight
+. . | ^ LEAVE] [ARRIVE | . .
+*1040p{PM} *945{AM} | 0 Griffith {♁} | 835{AM} 930p{PM}
+- - | 3.55 Van Loon {♁} | - -
+1050p{»} 955{»} | 5.55 Ivanhoe | 820{»} 915p{»}
+- - | 6.66 Cavanaugh | - -
+1115p{PM} 1015{AM} | 10.33 Gary (Kirk Yard) {♁} | *805{AM} *900p{PM}
+. . | ^ ARRIVE] [LEAVE | . .
+
+[table CSC] Cavanaugh and South Chicago.
+at: 0.08 0.89 0.51 0.95
+clock: Central
+cols: - - | - -
+. . | 0 Cavanaugh | . .
+. . | 2.02 Shearson | . .
+. . | 2.99 East Chicago | . .
+. . | 5.27 Hammond | . .
+. . | 12.70 Ninety-eighth St. (South Chicago.) | . .
