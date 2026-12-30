@@ -1,0 +1,214 @@
+format: 2
+page: bus_0114
+printed: 110
+kind: timetable
+company: Illinois Greyhound Lines
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+
+[signs]
+■ = Time shown and connection made at 7834 Stony Island, Chicago, Ill.
+♦ (drop-shaped mark) = Time shown and connection made at Hammond, Ind.
+(17) = Illinois Greyhound Lines, Inc.
+(21) = Central Greyhound Lines, Inc.
+(27) = Dixie Greyhound Lines, Inc.
+(94) = Teche Greyhound Lines, Inc.
+Z = Passengers will not be picked up or discharged at Grenada, Miss.
+● = Incoming Coaches stop at this station upon request only.
+‖ = Lunch stop.
+# = Rest stop.
+f = Flag stop.
+P = Passengers will be carried to and from these points when seats are available.
+▲ = ? not explained
+⊙ (small ringed mark between hour and minutes) = ? not explained
+
+[table 140] Detroit—St. Louis
+at: 0.04 0.08 0.48 0.27
+date: 1948-06-15
+clock: Standard time
+reads: down
+cols: | - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #8,#11 = Exp. (printed sideways in the column)
+| ^ | AM AM AM AM AM AM PM PM PM PM PM PM
+| lv Detroit, Mich. (21) {▲} | 400 730 900 1145 1145 1145 245p 400p 415p 1015p 1159p 1159p
+| Elkhart, Ind. {▲} | 753 ↓ 103p 339p ↓ 339p ↓ ↓ 818p ↓ ↓ 332
+| Mishawaka, Ind. {▲} | 817 ↓ 127p 403p ↓ 403p ↓ ↓ 842p ↓ ↓ 354
+| Ann Arbor, Mich. {▲} | ↓ 843 ↓ ↓ 101p ↓ 401p ↓ ↓ 1129p ↓ ↓
+| So. Bend, Ind. {▲} | 828 ↓ 138p 414p ↓ 414p ↓ ↓ 853p ↓ ↓ 402
+| Gary {▲} | 1011 133p 321p 649p 605p 649p 905p f 1038p 404 f 544
+| Hammond, Ind. {▲} | 1032 152p 342p 712p 627p 712p 927p ↓ 1100p 423 ↓ 603
+| ar Chicago, Ill. (21) {▲} | 1130 ■222p 440p ♦712p 725p 810p 1025p 1030p 1155p 515 630 ■631
+| lv Chicago, Ill. (17) {▲} | 1215p ■227p 445p ♦725p 800p 930p 1045p 1045p 1215 645 645 ■712
+| Hammond, Ind. {▲} | ↓ ↓ ↓ 725p ↓ ↓ ↓ ↓ ↓ ↓ ↓ 740
+| Bloomington, Ill. {▲} | 438p ↓ 901p ↓ 1158p 152 ↓ ↓ ↓ 1108 ↓ ↓
+| Springfield {▲} | 651p ↓ ⊙1055p ↓ 142 336 ↓ 350 ↓ 121p 1215p ↓
+| Kankakee {▲} | ↓ 352p ↓ 850p ↓ ↓ 1232 ↓ 202 ↓ ↓ 906
+| Champaign {▲} | ↓ 620p ↓ 1109p ↓ ↓ 240 ↓ 410 ↓ ↓ 1126
+| Mattoon {▲} | ↓ 735p ↓ 1222 ↓ ↓ 351 ↓ 521 ↓ ↓ 1237p
+| Effingham {▲} | ↓ 840p ↓ 117 ↓ ↓ 450 ↓ 630 ↓ ↓ 146p
+| ar St. Louis, Mo. (17) {▲} | 935p 1135p 120 410 420 615 740 615 920 410p 245p 440p
+
+[table 140] St. Louis—Detroit
+at: 0.49 0.08 0.97 0.27
+date: 1948-06-15
+clock: Standard time
+reads: down
+cols: | - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #8,#11 = Express (printed sideways in the column; "Exp" in the upper part)
+| ^ | AM AM AM AM PM PM PM PM PM PM PM PM AM AM
+| lv St. Louis, Mo. (17) {▲} | 615 615 745 1015 1225p 115p 315p 500p 500p 830p 1045p 1045p 1245 240
+| Effingham, Ill. {▲} | ↓ 920 1110 ↓ ↓ 421p ↓ ↓ 801p ↓ ↓ 151 ↓ 555
+| Mattoon {▲} | ↓ 1003 1153 ↓ ↓ 504p ↓ ↓ 845p ↓ ↓ 235 ↓ 639
+| Champaign {▲} | ↓ 1115 105p ↓ ↓ 616p ↓ ↓ 957p ↓ ↓ 345 ↓ 750
+| Kankakee {▲} | ↓ 148p 320p ↓ ↓ 849p ↓ ↓ 1214 ↓ ↓ 556 ↓ 1011
+| Springfield {▲} | 906 ↓ ↓ 125p 326p ↓ 630p 736p ↓ 1121p 121 ↓ 331 ↓
+| Bloomington {▲} | 1051 ↓ ↓ 310p 509p ↓ 803p ↓ ↓ 1254 ↓ ↓ 503 ↓
+| Hammond, Ind. {▲} | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 135 ↓ ↓ 718 ↓ ↓
+| ar Chicago, Ill. (17) {▲} | 320p ■314p 510p 700p 935p ■1014p 1159p 1230 ♦135 450 615 ♦718 930 1159
+| lv Chicago, Ill. (21) {▲} | 330p ■357p 715p 715p 1015p ■1042p 1245 1245 ♦143 645 645 ♦743 1015 1230p
+| Hammond, Ind. {▲} | 427p 427p 813p 813p 1112p 1112p 143 ↓ 143 743 ↓ 743 1113 128p
+| Gary {▲} | 448p 448p 835p 835p 1134p 1134p 205 ↓ 205 805 ↓ 805 1135 150p
+| So. Bend, Ind. {▲} | ↓ ↓ 1036p 1036p ↓ ↓ 349 ↓ 349 949 ↓ 949 119p 334p
+| Ann Arbor, Mich. {▲} | 1153p 1153p ↓ ↓ 624 624 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Mishawaka, Ind. {▲} | ↓ ↓ 1057p 1057p ↓ ↓ 357 ↓ 357 1000 ↓ 1000 130p 345p
+| Elkhart {▲} | ↓ ↓ 1119p 1119p ↓ ↓ 419 ↓ 419 1024 ↓ 1024 154p 409p
+| ar Detroit, Mich. (21) {▲} | 110 110 500 500 745 745 955 915 955 420p 315p 420p 750p 1005p
+
+[table 141] Freeport—Dixon—Peoria—Springfield—St. Louis
+at: 0.04 0.28 0.43 0.78
+date: 1948-06-15
+clock: Standard time
+cols: - - | - -
+days: Dly Dly | Dly Dly
+note #1 = Express (printed sideways in the column, rows Springfield to St. Louis)
+PM AM | ^ READ DOWN / READ UP | PM PM
+415p 830 | lv Freeport, Ill. (17) ar | 345p 1025p
+440p 854 | lv Forreston lv | 318p 958p
+459p 914 | lv Polo lv | 259p 938p
+520p 935 | ar Dixon lv | 235p 915p
+---
+1245 730p | lv Minneapolis, Minn. (66) ar | 645 1145
+130p 245 | lv Madison, Wis. ar | 710p 105
+355p 710 | lv Rockford, Ill. (50) (66) ar | 350p 1030p
+515p 830 | ar Dixon, Ill. (50) lv | 230p 910p
+---
+520p 936 | lv Dixon ar | 230p 900p
+545p 1001 | lv Sterling lv | 208p 838p
+546p 1003 | lv Rock Falls lv | 206p 836p
+607p 1024 | lv Deer Grove lv | 147p 817p
+623p 1042 | lv Manlius lv | 131p 801p
+#640p 1100 | ar Sheffield lv | 115p 745p
+650p 1105 | lv Sheffield ar | 105p #725p
+659p 1115 | lv Buda lv | 1255p 715p
+713p 1132 | lv Bradford lv | 1238p 658p
+724p 1144 | lv Campgrove lv | 1226p 646p
+735p 1155 | lv Lawn Ridge lv | 1215p 635p
+742p 1202p | lv Edelstein lv | 1208p 628p
+#810p 1230p | ar Peoria lv | 1140 600p
+⊙825p 100p | lv Peoria ar | #1120 ‖535p
+833p 108p | lv East Peoria lv | 1111 526p
+854p 129p | lv Pekin lv | 1052 507p
+908p 143p | lv South Pekin lv | 1038 453p
+919p 154p | lv Green Valley lv | 1025 440p
+921p 156p | lv Delavan Jct. lv | 1020 435p
+927p 202p | lv San Jose Jct. lv | 1014 429p
+928p 203p | lv Allen lv | 1013 428p
+943p 218p | ar Mason City lv | 958 413p
+944p 219p | lv Mason City ar | 957 412p
+1001p 236p | lv Greenview lv | 937 352p
+1009p 244p | lv Petersburg Jct. lv | 927 342p
+1016p 251p | lv Athens lv | 921 336p
+1023p 258p | lv Centrall lv | 915 330p
+1045p 320p | ar Springfield lv | 900 315p
+---
+. 445p | lv Springfield (27) ar | . 150p
+. 820p | ar Pyramid lv | . 1010
+. 1159p | ar Evansville lv | . 630
+. 1250 | ar Paducah (27) lv | . 600
+---
+. 530p | lv Springfield (117) ar | . 1230p
+. 1020p | ar Carbondale lv | . 745
+. 1230 | ar Cape Girardeau (117) lv | . 600
+---
+1055p 335p | lv Springfield {●} ar | 855 315p
+↓ ↓ | lv Farmersville lv | 821 237p
+↓ ↓ | lv Litchfield lv | 753 208p
+↓ ↓ | lv Mount Olive lv | 738 153p
+↓ 405p | lv Auburn lv | ↑ ↑
+↓ 412p | lv Thayer lv | ↑ ↑
+↓ 416p | lv Virden lv | ↑ ↑
+↓ 424p | lv Girard lv | ↑ ↑
+↓ 452p | lv Carlinville lv | ↑ ↑
+↓ 514p | lv Gillespie lv | ↑ ↑
+↓ 520p | lv Benld lv | ↑ ↑
+↓ 534p | lv Staunton lv | 728 143p
+↓ 604p | lv Edwardsville lv | 658 111p
+↓ 622p | lv Collinsville lv | 640 1251p
+↓ 642p | lv East St. Louis, Ill. lv | 620 1230p
+120 645p | ar St. Louis, Mo. (17) lv | 615 1225p
+
+[table 142] Chicago—Effingham—Paducah—Memphis—Jackson—New Orleans
+at: 0.43 0.28 0.97 0.73
+date: 1948-06-15
+clock: Standard time
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+note #2,#4,#5,#7 = Express (printed sideways beside these columns, which are held by a long brace from Chicago to New Orleans)
+PM PM PM AM | ^ READ DOWN / READ UP | AM PM PM AM
+= Chicago, Ill. (17). All Coaches Terminate at Union Bus Terminal 1157 So. Wabash Ave.
+1150p 735p 135p 820 | lv Chicago, Ill., Grey. Depot, 170 N. State | . . . .
+1215 800p 200p 845 | lv Union Ter. 12th & Wabash ar | 1010 740p 1100p 155
+1235 820p 220p 905 | lv 6302 Stony Island Ave. ar | 950 720p 1040p 135
+1242 827p 227p 912 | lv 7834 Stony Island Ave. {●} ar | ●945 ●715p ●1035p ●130
+104 849p 249p 935 | Harvey | f ↑ f ↑
+137 922p 325p 1008 | Peotone | 849 616p 935p 1239
+146 932p 336p 1018 | Manteno | 840 607p 926p 1230
+202 948p 352p 1034 | Kankakee | 825 552p 910p 1214
+225 1012p 418p 1057 | Clifton | f 528p 847p 1151p
+243 1032p 439p 1116 | Gilman | f 509p 829p 1153p
+#245 #1034p #441p #1118 | ar Grey. Post House lv | 743 507p 827p 1131p
+256 1045p 452p 1129 | lv Grey. Post House ar | ‖718 #456p #816p #1120p
+300 1050p 457p 1134 | Onarga | 714 452p 812p 1116p
+312 1103p 511p 1147 | Buckley | 702 440p 800p 1104p
+326 1119p 528p 1202p | Paxton | 648 426p 746p 1049p
+342 1136p 547p 1219p | Rantoul (Chanute Field) | 632 410p 730p 1033p
+403 1158p 611p 1241p | Urbana | 611 345p 705p 1007p
+405 1200 615p 1245p | Champaign (U. of I. Drug) | 608 341p 701p 1003p
+410 1205 620p 1250p | Champaign, Union Bus Depot | 604 335p 655p 957p
+424 1219 635p 105p | Tolono | 550 320p 641p 943p
+458 1253 711p 141p | Arcola | 516 245p 606p 908p
+521 116 735p 205p | Mattoon | 453 223p 544p 845p
+542 137 758p 227p | Neoga | 432 202p 523p 824p
+‖605 #200 ‖820p ‖250p | ar Effingham, Grey. Post House (17) lv | 410 140p 500p ⊙801p
+700 215 845p 310p | lv Effingham, Grey. Post House (27) ar | #355 ‖110p ‖440p #730p
+810 319 955p 428p | Salem | 253 1155 330p 625p
+845 349 1030p 455p | Mt. Vernon | 225 1125 300p 550p
+#935 #435 #1120p #545p | ar West Frankfort lv | 140 1035 205p 455p
+945 445 1130p 555p | lv West Frankfort ar | #130 #1025 #155p #442p
+1010 505 1155p 620p | Marion | 110 1000 130p 415p
+1115 ↓ 100 725p | Metropolis | ↑ 855 1225p 310p
+‖1140 ‖630 ‖125 ‖750p | ar Paducah, Ky. lv | 1145p 830 1205p 245p
+1215p 700 145 810p | lv Paducah ar | #1120p ‖755 ‖1135 ‖225p
+100p ↓ 223 855p | Mayfield | ↑ 712 1050 140p
+140p 810 305 935p | Fulton | 1000p 630 1015 105p
+200p 830 320 955p | Union City, Tenn. | 945p 605 1000 1245p
+#253p #925 #413 #1050p | ar Dyersburg lv | 855p 512 905 1145
+303p 935 423 1100p | lv Dyersburg ar | #845p #502 #855 #1135
+‖510p ‖1130 ‖625 ‖100 | ar Memphis lv | 700p 300 700 930
+615p 1215p 700 130 | lv Memphis ar | ‖620p ‖1215 ‖630 .
+↓ #220p ↓ #320 | ar Grenada, Miss. {Z} lv | 410p ↑ 425 .
+↓ 235p ↓ 330 | lv Grenada {Z} ar | #355p ↑ #410 .
+#1005p ↓ 1000 ↓ | ar Greenwood lv | ↑ 830p ↑ .
+1015p ↓ 1010 ↓ | lv Greenwood ar | ↑ #820p ↑ .
+1245 ‖450p #1225p #555 | ar Jackson (27) lv | 145p 545p 155 .
+100 520p 1245p 630 | lv Jackson (94) ar | ‖115p ‖515p #140 .
+302 739p 304p #839 | ar Dixie Springs lv | 1055 255p 1138p .
+302 750p 315p 850 | lv Dixie Springs ar | 1044 244p 1127p .
+314 805p 330p 905 | McComb | 1030 230p 1111p .
+#449 #944p #509p #1044 | ar Hammond, La. lv | 850 1250p 950p .
+500 955p 520p 1055 | lv Hammond ar | #839 #1239p #939p .
+635 1130p 700p 1235p | ar New Orleans, La. (94) lv | 700 1100 800p .
+
+[note] Table 142: braces run down columns 2 and 4 on the left and columns 1 and 3 on the right, from Chicago to New Orleans.
+[note] MISPRINT? Table 142, fourth column read up (right side), Gilman: printed 11 53 PM between Post House 11 31 PM and Clifton 11 51 PM; surely meant about 11 33 PM.

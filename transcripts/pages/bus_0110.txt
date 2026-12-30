@@ -1,0 +1,132 @@
+format: 2
+page: bus_0110
+printed: 106
+kind: timetable
+company: Illinois Greyhound Lines
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+text: Table 130
+
+[signs]
+‖ (printed as an upright open box) = Lunch stop.
+# = Rest stop.
+f = Flag stop.
+⊙ = Change buses. Stop-over permitted.
+(17) = Illinois Greyhound Lines.
+(48) = Illini-Swallow Lines.
+(87) = Santa Fe Trailways.
+(146) = Peoria-Rockford Bus Line.
+(204) = Jacksonville Bus Lines.
+a = Will hold for connection.
+★ = Interstate and Intrastate. Local passengers may be carried.
+A = All incoming buses terminate at Union Bus Depot, 1157 S. Wabash.
+FS = Friday and Saturday
+○ = Friday and Saturday
+SS = Saturday and Sunday.
+● = Saturday and Sunday.
+
+[note] Restrictions: No Intrastate passengers carried between Chicago and Yorkville and intermediate points or vice versa.
+[note] ADDITIONAL ILLINOIS GREYHOUND SCHEDULES ON FOLLOWING PAGE
+[skipped] map of Illinois Greyhound Lines and connecting carriers; greyhound ornaments; empty outer columns of the table
+
+[table 130] Chicago-Peoria via Oak Park-La Grange-Aurora-Ottawa-Streator
+at: 0.56 0.08 0.97 0.81
+date: 1948-06-15
+clock: Standard time
+company: Illinois Greyhound Lines
+cols: - - | - -
+days: ★Dly ★Dly | ★Dly ★Dly
+PM AM | ^ (17)-Via Illinois Greyhound Lines. READ DOWN, READ UP | PM PM
+= Chicago, Ill., Un. Bus Depot
+1245p 715 | lv 1157 S. Wabash Ave. {= Chicago Un. Bus Depot} ar | 1210p 1135p
+1251p 721 | lv 170 N. State St. | 1204p 1129p
+112p 742 | lv 4354 W. Madison St. | 1143 1108p
+114p 744 | lv Gibbs Depot | . .
+122p 752 | lv Oak Park, 266 W. Lake St. ar | 1133 1058p
+f f | lv River Forest lv | f f
+127p 757 | lv Maywood lv | 1128 1053p
+129p 759 | lv Melrose Park lv | 1126 1051p
+f f | lv Bellwood lv | f f
+f f | lv Westchester lv | f f
+f f | lv La Grange Park lv | f f
+142p 812 | lv La Grange lv | 1113 1038p
+f f | lv Western Springs lv | f f
+147p 817 | lv Hinsdale lv | 1108 1033p
+152p 822 | lv Westmont lv | 1103 1028p
+155p 825 | lv Downers Grove lv | 1100 1025p
+f f | lv Lisle lv | f f
+210p 840 | lv Naperville lv | 1045 1010p
+226p 856 | lv Aurora lv | 1029 954p
+f f | lv Oswego lv | f f
+f f | lv Bristol lv | f f
+244p 914 | lv Yorkville lv | 1011 936p
+256p - | lv Kentland lv | - 924p
+302p - | lv Lisbon lv | - 918p
+321p - | lv Serena lv | - 859p
+#342p #1002 | ar Ottawa lv | 923 838p
+---
+1210p 713 | lv Peru (87) ar | 1030 1125p
+1220p 725 | lv La Salle ar | 1020 1114p
+1235p 740 | lv Utica ar | 1005 -
+1255p 802 | ar Ottawa (87) lv | 945 1040p
+---
+352p 1012 | lv Ottawa ar | #913 #828p
+404p 1024 | lv Grand Ridge lv | 901 816p
+416p 1036 | lv Streator lv | 849 804p
+438p 1058 | ar Wenona lv | a827 742p
+---
+732p 1228p | lv Wenona (146) ar | 827 640p
+817p 104p | ar El Paso lv | 750 601p
+850p 140p | ar Bloomington (146) lv | 715 525p
+---
+901p 140p | lv Bloomington (17) ar | 531 509p
+1042p 324p | ar Springfield (17) lv | 357 326p
+---
+945p 340p | lv Bloomington (48) ar | . 506p
+1114p 514p | ar Decatur (48) lv | . 345p
+---
+950p 220p | lv Bloomington (48) ar | . 445p
+1120p 350p | ar Champaign (48) lv | . 315p
+---
+. 835 | lv Kankakee (87) ar | . .
+. 925 | lv Dwight ar | . .
+. 1028 | ar Wenona (87) lv | . .
+---
+438p 1058 | lv Wenona ar | 827 742p
+448p 1108 | lv Toluca Corners lv | 817 732p
+456p 1116 | lv Varna Junction lv | 809 724p
+510p 1130 | lv Lacon lv | 755 710p
+512p 1132 | lv Sparland lv | 753 708p
+f f | lv N. Chillicothe lv | f f
+526p 1144 | lv Chillicothe lv | 741 656p
+528p 1148 | lv Rome lv | 737 652p
+536p 1156 | lv Mossville lv | 729 644p
+543p 1203p | lv Peoria Heights lv | 722 637p
+550p 1210p | ar Peoria (17) lv | 715 630p
+---
+647p 1250p | lv Peoria (87) ar | 640 617p
+740p 153p | ar Canton lv | 545 525p
+1043p 455p | ar Quincy (87) lv | 300 230p
+---
+. 1245p | lv Peoria (204) ar | 640 600p
+. 315p | ar Jacksonville lv | 405 315p
+. 625p | ar St. Louis (204) lv | 105 1155
+---
+825p 100p | lv Peoria {⊙} (17) ar | . 535p
+833p 108p | lv East Peoria lv | . 526p
+854p 129p | lv Pekin lv | . 507p
+908p 143p | lv South Pekin lv | . 453p
+944p 219p | lv Mason City lv | . 413p
+1001p 236p | lv Greenview lv | . 352p
+1016p 251p | lv Athens lv | . 336p
+#1045p #320p | ar Springfield lv | . 315p
+1055p 335p | lv Springfield {⊙} ar | . 315p
+- - | lv Litchfield lv | . 208p
+- - | lv Mt. Olive lv | . 153p
+- 424p | lv Girard lv | . -
+- 452p | lv Carlinville lv | . -
+- 534p | lv Staunton lv | . 143p
+- 604p | lv Edwardsville lv | . 111p
+- 622p | lv Collinsville lv | . 1251p
+- 642p | lv East St. Louis, Ill. lv | . 1230p
+120 645p | ar St. Louis, Mo. (17) lv | . 1225p
+note #1 rows Litchfield to East St. Louis, Ill. = Express

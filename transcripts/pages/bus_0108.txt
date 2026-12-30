@@ -1,0 +1,122 @@
+format: 2
+page: bus_0108
+printed: 104
+kind: timetable
+company: Buffalo & Erie Coach Corp.
+text: Part of Greyhound Lines
+text: ALL TIMES SHOWN ARE STANDARD TIME—ADD ONE HOUR FOR DAYLIGHT SAVING TIME
+text: Tables 126a-128
+
+[signs]
+‖ (printed as an upright open box) = Lunch stop.
+# = Rest stop.
+ExS = Operates daily except Sundays and Holidays.
+◇ = Operates daily except Sundays and Holidays.
+SH = Operates Sundays and Holidays only.
+§ = Operates Sundays and Holidays only.
+FS = Operates Fridays and Saturdays only.
+○ = Operates Fridays and Saturdays only.
+♦ = Interstate only, positively no Intrastate passengers carried between these points.
+⊙ = Change buses, stop-over permitted.
+C = Via Cut-off.
+W = Via Derby.
+¶ = Harmony Short Line. (also printed (10))
+b = Buffalo & Erie Coach Corp. (also printed (13))
+(13) = Buffalo & Erie Coach Corp.
+⚲ (printed like a ball on a stem) = West Ridge Transportation Co. (also printed (14))
+⁑ (printed like two dots on a stem) = Ohio Greyhound Lines, Inc. (also printed (16))
+▲ (printed like a small pointed pin) = Central Greyhound Lines, Inc. of New York. (also printed (23))
+(67) = Edwards Motor Transit Co., Inc.
+(84) = Sterling Stages, Inc.
+p = Passengers will be picked up and discharged when seats are available.
+ø = Daily except Saturday, Sunday and Holidays.
+t = By connecting bus from Conneaut Lake.
+□ = Saturdays, Sundays and Holidays only.
+
+[table 126a] Buffalo-Hamburg-Eden-North Collins-Gowanda-Perrysburg-Dayton
+at: 0.03 0.10 0.96 0.355
+date: 1948-06-15
+clock: Standard time
+company: Buffalo & Erie Coach Corp.
+cols: 1589 1681 1277 1473 1571 1671 1469 1371 1463 1163 1651 1551 1145 1541 1637 1131 | 1428 1430 1530 1332 1130 1634 1540 1238 1554 1654 1260 1668 1180 1686
+days: Dly Dly Dly ◇ ◇ Dly ◇ ◇ Dly Dly Dly SH ◇ Dly Dly Dly | ◇ ◇ Dly ◇ ◇ Dly ◇ Dly Dly Dly Dly Dly Dly Dly
+note 1473,1469 rows Hamburg Town Park to Amsdell Rd. = Camp Road
+note 1541 rows Hamburg Town Park to Amsdell Rd. = Camp Road
+note 1430,1530,1554,1180 rows Hamburg Town Park to Amsdell Rd. = Camp Road
+PM PM PM PM PM PM PM PM PM PM AM AM AM AM AM AM | ^ (13)-Via Buffalo & Erie Coach Corp. SOUTHBOUND-READ DOWN, NORTHBOUND-READ UP | AM AM AM AM AM AM AM AM PM PM PM PM PM PM
+1000p 730p 600p ◇510p ◇420p 420p ◇420p ◇420p 230p 230p 1140 §1130 ◇1000 900 745 630 | lv Buffalo (13) ar | ◇630 ◇725 725 ◇725 ◇810 950 ◇955 1155 140p 320p 500p 710p 900p 1110p
+1020p 750p 620p ◇530p ◇440p 440p ◇440p ◇440p 250p 250p 1200p §1150 ◇1020 920 805 650 | lv Lackawanna lv | ◇610 ◇705 705 ◇705 ◇750 930 ◇935 1135 120p 300p 440p 650p 840p 1050p
+- - - ◇535p - - ◇445p - 255p - - - - 925 - - | lv Woodlawn lv | - ◇700 700 - - - ◇930 - 115p - - - 835p -
+- - - ◇537p - - ◇447p - 257p - - - - 927 - - | lv Bay View lv | - ◇658 658 - - - ◇928 - 113p - - - 833p -
+- - - ◇540p - - ◇450p - 300p - - - - 930 - - | lv Athol Springs lv | - ◇655 655 - - - ◇925 - 110p - - - 830p -
+- - - - - - - - 302p - - - - - - - | lv Hamburg Town Park lv | - - - - - - ◇923 - - - - - - -
+- - - - - - - - 303p - - - - - - - | lv Mt. Vernon lv | - - - - - - ◇922 - - - - - - -
+- - - - - - - - 304p - - - - - - - | lv Wanakah lv | - - - - - - ◇921 - - - - - - -
+- - - - - - - - 305p - - - - - - - | lv Amsdell Rd. lv | - - - - - - ◇920 - - - - - - -
+- 805p 635p ◇545p - 455p ◇455p ◇455p 308p - 1215p - ◇1035 935 820 705 | lv Hamburg lv | ◇555 ◇650 650 - - - ◇917 1120 105p 245p 425p - 825p 1036p
+- 809p 639p ◇549p - 459p - ◇459p 312p - 1219p - ◇1039 939 824 709 | lv Eden Valley lv | ◇551 - 646 - - - ◇913 1116 101p 241p 421p - 821p 1031p
+1038p - - - ◇458p - - - - 309p - §1208p - - - - | lv No. Evans Bridge lv | - - - ◇647 ◇732 912 - - - - - 632p - -
+1041p - - - ◇501p - - - - 313p - §1211p - - - - | lv Derby Road lv | - - - ◇644 ◇729 909 - - - - - 629p - -
+1044p 814p 644p ◇554p ◇504p 504p - ◇504p 317p 317p 1224p §1214p ◇1044 944 829 714 | lv Eden lv | ◇546 - 641 ◇641 ◇726 906 ◇907 1111 1256p 236p 416p 626p 816p 1026p
+1052p 822p 652p ◇602p ◇512p 512p - ◇512p 325p 325p 1232p §1222p ◇1052 952 837 722 | lv North Collins lv | ◇538 - 633 ◇633 ◇718 858 ◇858 1103 1248p 228p 408p 618p 808p 1018p
+1057p 827p 657p ◇607p ◇517p 517p - . 330p 330p 1237p §1227p ◇1057 957 842 727 | lv Lawtons lv | ◇533 - 628 . ◇713 853 ◇853 1058 1243p 223p 403p 613p 803p 1013p
+- - - - - - ◇511p . - - - - - - - - | lv Langford lv | - ◇634 - . - - - - - - - - - -
+- - - - - - ◇515p . - - - - - - - - | lv Marshfield lv | - ◇630 - . - - - - - - - - - -
+- - - - - - ◇519p . - - - - - - - - | lv Collins Ctr. lv | - ◇626 - . - - - - - - - - - -
+1100p 830p 700p ◇610p ◇520p 520p ◇520p . 333p 333p 1240p §1230p ◇1100 1000 845 730 | lv Collins Jct. lv | ◇530 ◇625 625 . ◇710 850 ◇850 1055 1240p 220p 400p 610p 800p 1010p
+1101p 831p 701p ◇611p ◇521p 521p ◇521p . 334p 334p 1241p §1231p ◇1101 1001 846 731 | lv State Hospital lv | ◇529 ◇624 624 . ◇709 849 ◇849 1054 1239p 219p 359p 609p 759p 1009p
+1110p 840p 710p ◇620p ◇530p 530p ◇530p . 343p 343p 1250p §1240p ◇1110 1010 855 745 | lv Gowanda lv | ◇520 ◇615 615 . ◇700 840 ◇840 1045 1230p 210p 350p 600p 750p 1000p
+1120p - - . ◇540p - . . . - - §1250p - 1025 - - | lv Perrysburg lv | . . 605 . - - ◇832 - 1220p - 335p - - -
+1125p - - . ◇545p - . . . - - . - 1030 - - | lv J. N. Adams lv | . . 600 . - - ◇830 - 1215p - . - - -
+. 850p 723p . . 539p . . . 353p 1258p . ◇1123 . 908 752 | ar Dayton, N.Y. (13) lv | . . . . ◇643 830 . 1028 . 200p . 550p 733p 950p
+
+[table 127] Olean-Bradford
+at: 0.03 0.37 0.96 0.50
+date: 1948-06-15
+clock: Standard time
+company: Buffalo & Erie Coach Corp.
+cols: 1681 2285 1671 2273 2072 2267 1651 2060 2253 1637 2038 2233 | 1634 2238 2041 1654 2049 2260 1668 2272 2069 2278 1686 2290
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM PM PM PM PM AM AM AM | ^ (13)-Via Buffalo & Erie Coach Corp. SOUTHBOUND-READ DOWN, NORTHBOUND-READ UP | AM AM AM PM PM PM PM PM PM PM PM PM
+. 820p . 515p 420p 320p . 130p 1230p . 805 700 | lv Olean, N.Y (13) ar | . 900 1035 . 125p 225p . 515p 610p 715p . 1020p
+. 832p . 527p 432p 332p ↓ 142p 1242p . 817 712 | lv Allegany lv | . 845 1023 . 109p 213p . 500p 558p 700p . 1004p
+. 848p . 542p 448p 348p ↓ 157p 1258p . 833 728 | ar Bradford Jct. lv | . 833 1007 ↑ 1258p 157p . 448p 542p 645p . 952p
+952p 848p 645p 542p . 348p 157p . 1258p 1007 . 728 | lv Bradford Jct. ar | 728 833 . 1258p . 157p 448p 448p . 645p 848p 952p
+1004p 859p 700p 553p . 359p 209p . 109p 1019 . 739 | lv Limestone lv | 716 821 . 1246p . 146p 436p 436p . 631p 836p 941p
+- - - - . - - . - - . - | lv Rock City lv | - - . - . - - - . - - -
+- - - - . - - . - - . - | lv Knapp Creek, N.Y. lv | - - . - . - - - . - - -
+- - - - . - - . - - . - | lv Derrick City, Pa. lv | - - . - . - - - . - - -
+1020p 915p 715p 610p . 415p 225p . 125p 1035 . 755 | ar Bradford, Pa. (13) lv | 700 805 . 1230p . 130p 420p 420p . 615p 820p 925p
+[note] Table 127: in column 1651 a curved arrow beside Allegany and Bradford Jct. leads down into the 1 57 at Bradford Jct. (the bus comes in from another road, see table 128). In column 1654 a curved arrow at Bradford Jct. leads to column 2049 (12 58). Empty places are printed as dashed lines.
+
+[table 128] Buffalo-Gowanda-Salamanca-Bradford
+at: 0.03 0.54 0.49 0.75
+date: 1948-06-15
+clock: Standard time
+company: Buffalo & Erie Coach Corp.
+cols: 1681 1671 1651 1637 | 1634 1654 1668 1686
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ (13)-Via Buffalo & Erie Coach Corp. DOWN, UP | AM PM PM PM
+730p 420p 1140 745 | lv Buffalo, N.Y. (13) ar | 950 320p 710p 1110p
+750p 440p 1200p 805 | lv Lackawanna ar | 930 300p 650p 1050p
+805p 455p 1215p 820 | lv Hamburg lv | - 245p - 1036p
+814p 504p 1224p 829 | lv Eden lv | 906 236p 626p 1026p
+822p 512p 1232p 837 | lv North Collins lv | 858 228p 618p 1018p
+840p 530p 1250p 855 | lv Gowanda lv | 840 210p 600p 1000p
+850p 539p 1258p 908 | lv Dayton lv | 830 200p 550p 950p
+856p 551p 104p 910 | lv Wesley lv | 824 154p 544p 943p
+907p 602p 115p 915 | lv Cattaraugus lv | 813 143p 533p 933p
+920p 615p 128p 940 | lv Little Valley lv | 800 130p 520p 920p
+925p 620p 133p 945 | lv Elkdale lv | 755 125p 515p 915p
+933p 628p 140p 950 | lv Salamanca lv | 745 115p 505p 905p
+952p 645p 157p 1007 | ar Bradford Jct. lv | 728 1258p 448p 848p
+---
+952p 645p 157p 1007 | lv Bradford Jct., N.Y. {⊙} ar | 728 1258p 448p 848p
+1004p 700p 213p 1023 | lv Allegany, N.Y. lv | 712 1242p 432p 832p
+1020p 715p 225p 1035 | ar Olean, N.Y. lv | 700 1230p 420p 820p
+---
+952p 645p 157p 1007 | lv Bradford, Jct., N.Y. ar | 728 1258p 448p 848p
+1004p 700p 209p 1019 | lv Limestone, N.Y. lv | 716 1246p 436p 836p
+1020p 715p 225p 1035 | ar Bradford, Pa. (13) lv | 700 1230p 420p 820p
+[note] Table 128, column 1681 at Bradford, Pa.: the leading figure of 10 20 does not show (printed " 0 20").
+[skipped] greyhound ornaments
