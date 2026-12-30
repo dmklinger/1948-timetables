@@ -1,0 +1,218 @@
+format: 2
+page: rail_0548
+printed: 538
+kind: timetable, equipment
+company: Louisville & Nashville Railroad
+text: Chicago, Detroit, Cleveland, Cincinnati, Louisville and Knoxville, Atlanta and Florida.
+text: Air-conditioned cars are generally assigned principal through main line trains.
+
+[signs]
+* = Daily
+a = sleepers open 9 30 p.m.
+b = sleepers open 10 00 p.m.
+c = sleeper from Cincinnati occupied until 8 00 a.m. (E.T.)
+d = sleeper for Cincinnati open 9 30 p.m. (E.T.)
+t = via Tamiami Trail Tours bus (connections made at Union Station, Tampa)
+v = sleepers occupied until 8 00 a.m. (C.T.)
+z = sleepers occupied until 7 30 a.m.
+♮ = Individual reclining seats.
+△ = In Nos. 21 and 24 between Louisville and Corbin.
+▲ = See West Coast service via Perry, Fla.
+
+[note] C. T.—Central time. E. T.—Eastern time.
+[note] For schedules, dates of operation and equipment of the South Wind, see page 536; for the Florida Arrow, see page 535.
+[note] Times are printed with A M and P M after each figure.
+
+[table SB] SOUTHBOUND.
+at: 0.12 0.135 0.545 0.685
+clock: Central and Eastern as printed at the stations (C.T. / E.T.)
+reads: down
+cols: | 33 17 29
+name 33 = The Southland
+name 17 = The Flamingo
+== (Pennsylvania Railroad.)
+| 0 Lve. Chicago (C. T.) | b*1130p . .
+== (Wabash Railroad.)
+| Lve. Detroit (E. T.) | b*1159p . .
+== (Pennsylvania Railroad.)
+| 148 Lve. Fort Wayne (C. T.) | *227 . .
+| 313 Arr. Cincinnati (E. T.) | 730 . .
+---
+| 0 Lve. Cleveland (E. T.) | *945p . .
+| 38 Lve. Akron (E. T.) | 1100p . .
+| 170 Lve. Columbus (E. T.) | 400 . .
+| 295 Arr. Cincinnati (E. T.) | 725 . .
+---
+== (Louisville & Nashville.)
+| 0 Lve. Cincinnati (E. T.) | *800 *800p *915
+| 81 Lve. Paris (C. T.) | 845 859p 1055
+---
+| Lve. Lexington (C. T.) | 745 805p 745
+---
+| 98 Lve. Winchester (C. T.) | 906 932p 1130
+| 188 Arr. Corbin (E. T.) | 1210p 1259 345p
+---
+| 0 Lve. Louisville (C. T.) | . *645p *845
+| 172 Arr. Corbin (E. T.) | . 1245 325p
+---
+| 293 Arr. Knoxville (E. T.) | 300p c400 830p
+| 490 Arr. Atlanta (E. T.) (Un. Sta.) | 730p 830 .
+---
+== (Central of Georgia Ry.)
+| 490 Lve. Atlanta (E. T.) (Term. Sta.) | *905p *900 .
+| 593 Arr. Macon (Terminal Sta.) | 1130p 1125 .
+| 699 Arr. Albany (E. T.) | 235 225p .
+== (Atlantic Coast Line R.R.)
+| 699 Lve. Albany (E. T.) | 245 420p .
+| 886 Arr. Jacksonville (E. T.) | 745 940p .
+---
+== (Florida East Coast Ry.)
+| 886 Lve. Jacksonville (E. T.) | *910 *1100p .
+| 923 Arr. St. Augustine | 943 1139p .
+| 996 Arr. Daytona Beach | 1040 1257 .
+| 1185 Arr. West Palm Beach | 212p 547 .
+| 1227 Arr. Fort Lauderdale | 307p 705 .
+| 1234 Arr. Hollywood | 319p 725 .
+| 1252 Arr. Miami | 345p 800 .
+---
+== (Atlantic Coast Line R.R.)
+| 0 Lve. Jacksonville (E. T.) | *1035 *1045p .
+| 147 Arr. Orlando | 200p z317 .
+| 207 Arr. Lakeland | 326p 535 .
+| 238 Arr. Tampa | ▲ 700 .
+| 291 Arr. Sarasota | ▲ 930 .
+| 319 Arr. Fort Myers | ▲ 1020 .
+---
+| 0 Lve. Jacksonville (E. T.) | ▲ *1100p .
+| 274 Arr. St. Petersburg | ▲ 750 .
+---
+== (Via Perry, Fla.)
+== (Central of Georgia Ry.)
+| 490 Lve. Atlanta (E. T.) (Term. Sta.) | *800p . .
+| 593 Arr. Macon (Term. Sta.) | 1015p . .
+| 699 Arr. Albany (E. T.) | 100 . .
+== (Atlantic Coast Line R.R.)
+| 699 Lve. Albany (E. T.) | 115 . .
+| 757 Arr. Thomasville | 255 . .
+| 1045 Arr. St. Petersburg | 1015 . .
+---
+| 1013 Arr. Tampa | 925 . .
+| 1065 Arr. Sarasota (Bus) | t1235p . .
+| 1146 Arr. Fort Myers (Bus) | t620p . .
+
+[table NB] NORTHBOUND.
+at: 0.545 0.135 0.97 0.685
+clock: Eastern and Central as printed at the stations (E.T. / C.T.)
+reads: down
+cols: | 32 18 30
+name 32 = The Southland
+name 18 = The Flamingo
+== (Florida East Coast Ry.)
+| 0 Lve. Miami (E. T.) | *1230p *1000p .
+| 18 Lve. Hollywood | 1252p 1026p .
+| 25 Lve. Fort Lauderdale | 104p 1041p .
+| 67 Lve. West Palm Beach | 204p 1152p .
+| 256 Lve. Daytona Beach | 606p 438 .
+| 329 Lve. St. Augustine | 703p 546 .
+| 366 Arr. Jacksonville (E. T.) | 750p 635 .
+---
+== (Atlantic Coast Line R.R.)
+| 0 Lve. St. Petersburg (E. T.) | ▲ *845p .
+| 274 Arr. Jacksonville (E. T.) | ▲ 620 .
+---
+| Lve. Fort Myers (E. T.) | ▲ *600p .
+| 0 Lve. Sarasota | ▲ 715p .
+| 53 Lve. Tampa | ▲ 1015p .
+| 84 Lve. Lakeland | *1226p 1120p .
+| 144 Lve. Orlando | 145p a100 .
+| 291 Arr. Jacksonville (E. T.) | 525p 630 .
+---
+| 366 Lve. Jacksonville (E. T.) | *910p *730 .
+| 553 Arr. Albany (E. T.) | 200 1230p .
+== (Central of Georgia Ry.)
+| 553 Lve. Albany (E. T.) | 210 1240p .
+| 659 Lve. Macon | 503 330p .
+| 762 Arr. Atlanta (E. T.) (Term. Sta.) | 800 605p .
+---
+== (Via Perry, Fla.)
+== (Atlantic Coast Line R.R.)
+| 0 Lve. Fort Myers (E. T.) (Bus) | t*100p ↓ .
+| 81 Lve. Sarasota (E. T.) (Bus) | t*515p ↓ .
+| 133 Lve. Tampa (E. T.) | *735p ↓ .
+---
+| 0 Lve. St. Petersburg (E. T.) | *645p ↓ .
+| 389 Lve. Thomasville (E. T.) | 205 ↓ .
+| 447 Arr. Albany (E. T.) | 345 ↓ .
+== (Central of Georgia Ry.)
+| 447 Lve. Albany (E. T.) | 355 ↓ .
+| 553 Lve. Macon (E. T.) | 620 ↓ .
+| 656 Arr. Atlanta (E. T.) (Term. Sta.) | 900 ↓ .
+---
+== (Louisville & Nashville.)
+| 762 Lve. Atlanta (E. T.) (Un. Sta.) | *945 *650p .
+| 959 Lve. Knoxville (E. T.) | 205p d1145p *530
+---
+| 0 Lve. Corbin (E. T.) | 515p 315 .
+| 172 Arr. Louisville (C. T.) | 935p v655 .
+---
+| 1064 Lve. Corbin (E. T.) | 510p 254 1010
+| 1154 Arr. Winchester (C. T.) | 623p 429 1238p
+---
+| Arr. Lexington (C. T.) | 750p 708 .
+---
+| 1170 Arr. Paris (C. T.) | 646p 457 115p
+| 1252 Arr. Cincinnati (E. T.) | 945p 800 455p
+---
+== (Pennsylvania Railroad.)
+| 0 Lve. Cincinnati (E. T.) | *1120p . .
+| 125 Arr. Columbus (E. T.) | 210 . .
+| 257 Arr. Akron (E. T.) | 658 . .
+| 295 Arr. Cleveland (E. T.) | 830 . .
+---
+| 0 Lve. Cincinnati (E. T.) | *1140p . .
+| 165 Arr. Fort Wayne (C. T.) | 250 . .
+== (Wabash Railroad.)
+| Arr. Detroit (E. T.) | 830 . .
+== (Pennsylvania Railroad.)
+| 313 Arr. Chicago (C. T.) | 700 . .
+
+[equipment] Nos. 17 and 18—The Flamingo (Daily.)
+Sleeper [L-68, A-69] | Cincinnati-Jacksonville | 10-Section. (Obs.)
+Sleeper [27, 28] | Cincinnati-Atlanta | 12-Section, 1-Drawing-room
+Sleeper [9, 8] | Cincinnati-Knoxville | 12-Section, 1-Drawing-room
+Sleeper [21, 22] | Louisville-Atlanta | 12-Section, 1-Drawing-room △
+Sleeper [69, 70] | Louisville-Harlan, Ky. | 12-Sec., 1-D.R. △ (Leaves Louisville Sun., Tues., Thurs.; leave Harlan Mon., Wed., Fri.)
+Sleeper [S, S] | Jacksonville-Miami | 10 Sec., 2-Compt., 1-D.R.
+Sleeper [H-121, A-18] | Jacksonville-Fort Myers | 10-Sec., 2-Compt., 1-D.R.
+Sleeper [H-123, A-10] | Jacksonville-Tampa-Sarasota | 12-Sec., 1-Drawing-room
+Sleeper [H-122, A-17] | Jacksonville-St. Petersburg | 10-Sec., 1-Compt., 1-D.R.
+Diner Service | Etowah-Jacksonville
+Coaches ♮ | Cincinnati-Jacksonville
+Coach Service | Between all other points
+
+[equipment] No. 32—The Southland. (Daily.)
+Sleeper [A-70] | Jacksonville-Chicago | 12-Sec., 1-Drawing-room ▲
+Sleeper [F-304] | Miami-Chicago | 10-Sec., 2-D.R. ▲
+Sleeper [A-67] | Tampa-Chicago | 8-Section (Lounge-Buffet) ▲
+Sleeper [A-100] | St. Petersburg-Detroit (from Tampa, effective May 15) | 10-Section, 2-Drawing-room ▲
+Sleeper [A-302] | Tampa-Chicago | 8-Sec., 2-Compt., 1-D.R. ▲ (Leaves Tampa April 3, 6, 9, 12, 15, 18, 21, 24, 27, daily thereafter)
+Sleeper [A-4] | Tampa-Atlanta | Drawing-room ▲
+Sleeper [A-303] | St. Petersburg-Chicago | 8-Sec., 2-Compt., 1-D.R. ▲ (Leaves St. Petersburg April 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, and daily thereafter.)
+Diners | Miami-Jacksonville. St. Petersburg-Thomasville. ▲ Macon-Cincinnati.
+Coaches ♮ | Miami-Jacksonville. Jacksonville-Cincinnati. St. Petersburg-Cincinnati. ▲ Tampa-Cincinnati. ▲ Cincinnati-Chicago.
+
+[equipment] No. 33—The Southland. (Daily.)
+Sleeper [R-301] | Chicago-Jacksonville | 12-Sec., 1-Drawing-room
+Sleeper [R-304] | Chicago-Miami | 10-Sec., 2-D.R.
+Sleeper [2001] | Chicago-Tampa | 8-Section (Lounge-Buffet) ▲
+Sleeper [R-302] | Chicago-St. Petersburg | 8-Section, 2-Compt., 1-D.R. ▲ (Leaves Chicago April 2, 3, 5, 6, 8, 9, 11, 12, 14, 15, 17, 18, 20, 21, 23, 24, and daily thereafter.)
+Sleeper [R-303] | Chicago-Tampa | 8-Sec., 2-Compt., 1-D.R. ▲ (Leaves Chicago April 1, 4, 7, 10, 13, 16, 19, 22, 25, and daily thereafter.)
+Sleeper [2000] | Detroit-St. Petersburg (to Tampa, effective May 13) | 10-Section, 2-Drawing-room ▲
+Sleeper [10] | Atlanta-Tampa | Drawing-room ▲
+Diners | Cincinnati-Macon. Thomasville-St. Petersburg. ▲ Jacksonville-Miami.
+Coaches ♮ | Chicago-Cincinnati. Cincinnati-Jacksonville. Cincinnati-Tampa. ▲ Cincinnati-St. Petersburg. ▲ Jacksonville-Miami.
+
+[equipment] Nos. 29 and 30—Daily.
+Coaches | Cincinnati-Knoxville. Louisville-Corbin (southbound).
+
+[skipped] emblems of the heading

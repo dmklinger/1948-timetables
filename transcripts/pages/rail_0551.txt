@@ -1,0 +1,156 @@
+format: 2
+page: rail_0551
+printed: 541
+kind: timetable
+company: Louisville & Nashville Railroad
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only.
+a = Stops to leave pay passengers from Decatur, Nashville and scheduled stops beyond Nashville, also to take pay passengers for Birmingham, Montgomery or points beyond.
+b = Stops to leave pay passengers from Birmingham, Montgomery, or points beyond, also to take pay passengers for Decatur, Nashville or scheduled stops beyond Nashville.
+c = Stops to let off revenue passengers from Montgomery and beyond, or Pensacola and beyond.
+e = Stops to take pay passengers for Washington, D.C., or beyond, via Atlanta, when advance arrangements have been made for train to stop.
+f = Stops on signal.
+g = Stops to take or leave revenue passengers for or from New Orleans, Mobile and beyond.
+h = Stops to leave pay passengers from Washington, D.C., and beyond, via Atlanta.
+i = Stops to leave or take pay passengers from or to Montgomery, Mobile or beyond.
+k = Saturday only.
+o = Stops to pick up revenue passengers for Birmingham and beyond; will not handle baggage from Greenville.
+p = Stops to leave pay passengers from Montgomery, Pensacola or beyond and to take revenue passengers for New Orleans.
+q = Stops to leave or take pay passengers from or to Montgomery, Mobile, Pensacola or beyond.
+r = Stops Saturday only to leave revenue passengers from New Orleans.
+t = Stops to leave pay passengers from Atlanta and beyond.
+v = Stops to leave revenue passengers from New Orleans and to take revenue passengers for Mobile and beyond when advance arrangements have been made for train to stop.
+w = Stops Sunday only to let off revenue passengers from New Orleans.
+y = Stops to let off revenue passengers from New Orleans and to pick up revenue passengers for Montgomery, Pensacola or beyond.
+z = Stops to leave revenue passengers from New Orleans.
+● = Stops to take revenue passengers for scheduled stops of Piedmont Limited on West Point Route or for Atlanta and beyond.
+♮ = Stops to let off pay passengers from beyond Montgomery or from Pensacola and beyond.
+: = Stops to let off revenue passengers from Birmingham and beyond; will not handle baggage to Greenville.
+Ψ = Stops to leave revenue passengers from scheduled stops of Piedmont Limited on West Point Route and from Atlanta and beyond; also on Sunday at Pass Christian to take pay passengers for New Orleans.
+■ = Stops to take pay passengers for Atlanta and beyond.
+⊙ = No. 33 has coach service only Montgomery to New Orleans; sleepers from New York, Washington and Atlanta arriving Montgomery in West Point No. 33, 10 45 p.m., carried in No. 99 Montgomery to New Orleans.
+▲ = Stops on Saturday to take or leave passengers.
+‖ = Meals.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 8] Cincinnati, Louisville and New Orleans Line—Continued
+at: 0.09 0.11 0.76 0.89
+date: 1948-02-01
+clock: Central; the first Cincinnati Union Terminal row Eastern
+cols: 9 15 37 33 3 1 5 7 99 | 98 2 4 6 8 34 38 16 10
+name 9,10 = The Florida Arrow.
+name 15,16 = The South Wind—Coach Streamliner.
+name 37,38 = The Crescent.
+name 33,34 = Piedmont Limited.
+name 1,4 = The Azalean.
+name 5,6 = The Humming Bird.
+name 99,98 = The Pan-American.
+note 9 = All Seats Reserved. Operates every third day. For dates operated, see page 535.
+note 10 = All Seats Reserved. Operates every third day. For dates operated, see page 535.
+note 15 = Operates every third day. For dates operated, see page 536. Advance reservations necessary.
+note 16 = Operates every third day. For dates operated, see page 536. Advance reservations necessary.
+note 33 = Coach service only Montgomery to New Orleans. See Note ⊙.
+note 5 = Coach Streamliner. All Seats Reserved. No checked baggage. Diesel Powered.
+note 6 = Coach Streamliner. All Seats Reserved. No checked baggage. Diesel Powered.
+kind 15,16,5,6 = streamliner
+kind 5,6 = Diesel
+. . . . . . . . . | lv Cincinnati {rail-auto} ar | . . . . . . . . .
+. . . . PM PM PM AM AM | ^ (Eastern time.) | PM AM PM AM PM . . . .
+. . . . *1050p *650p *245p *955 *900 | 0 Union Terminal | 1005p 715 1205p 730 500p . . . .
+. . . . PM PM PM AM AM | ^ (Central time.) | PM AM AM AM PM . . . .
+. . . . *950p *550p *145p *855 *800 | 0 Union Terminal | 905p 615 1105 630 400p . . . .
+PM PM . . AM PM PM PM AM | ^ (Central time) | PM AM AM AM PM . . PM PM
+255p 201p . . *150 *935p *450p *130p *1125 | 114 lv Louisville {+ rail-auto} ar | 525p 130 715 329 1220p . . 455p 1235p
+717p 537p . . ‖835 225 822p 1025p 355p | 301 lv Nashville {+ rail-auto} ar | 1240p ‖720p 155 1150p 610 . . 110p 810
+- - . . *1250p *512 f1025p *245 *619p | 421 lve Decatur {+ ♁} arr | 1011 315p 1115p f944p 200 . . - -
+- - . . 119p f535 - 322 - | 434 Hartselle {+ ♁} | - 233p f1044p - 107 . . - -
+- - . . 127p - - f329 - | 440 Falkville | - 221p - - f1256 . . - -
+- - . . f135p - - - - | 444 Wilhites {♁} | - f211p - - - . . - -
+- - . . 204p 607 - 410 a707p | 454 Cullman {+ ♁} | b920 153p 1020p - 1235 . . - -
+- - . . 215p - - 422 - | 463 Hanceville | - 126p - - f1209 . . - -
+- - . . 227p - - 438 - | 467 Garden City {♁} | - 122p - - f1205 . . - -
+- - . . f240p - - f448 - | 474 Blount Springs {♁} | - f109p - - f1157p . . - -
+- - . . f - - f - | 477 Hayden | - f - - f . . - -
+- - . . 258p - - f505 - | 482 Trafford {♁} | - 1252p - - f1142p . . - -
+- - . . f308p - - f514 - | 488 Monmouth {♁} | - f1240p - - f1132p . . - -
+- - . . f332p - - - - | 503 Boyles | - f1218p - - - . . - -
+1135p 923p . . 345p 720 1202 550 815p | 506 arr Birmingham {+ ♁} lve | 815 1210p 910p 803p *1105p . . 922 350
+1145p 930p . . 405p 745 1209 AM 835p | 506 lve Birmingham {rail-auto} arr | 755 ‖1150 845p 756p PM . . 915 340
+- - . . f412p - - . - | 509 Magella | - f1139 - - . . . - -
+- - . . f419p - - . - | 513 Oxmoor | - f1129 - - . . . - -
+- - . . f429p - - . - | 519 Parkwood | - f1119 - - . . . - -
+- - . . 439p f809 - . - | 524 Helena {♁} | - 1109 - - . . . - -
+- - . . f501p - - . - | 533 Longview | - f1035 - - . . . - -
+- - . . 518p 838 - . - | 540 Calera {+ ♁} | - 1022 754p - . . . - -
+- - . . f525p - - . - | 544 Minooka | - f1009 - - . . . - -
+- - . . 537p - - . - | 551 Jemison {♁} | - 1000 - - . . . - -
+- - . . f553p - - . - | 559 Lomax | - f946 - - . . . - -
+- - . . 601p 908 - . - | 562 Clanton {♁} | - 941 722p - . . . - -
+- - . . 618p - - . - | 572 Verbena {♁} | - 913 - - . . . - -
+- - . . f624p - - . - | 575 Mountain Creek {♁} | - f903 - - . . . - -
+- - . . 654p f939 - . - | 585 Deatsville {♁} | - 845 - - . . . - -
+- - . . f700p - - . - | 588 Speigener | - f839 - - . . . - -
+- - . . 710p f950 - . - | 592 Elmore {♁} | - 830 - - . . . - -
+- - . . f715p - - . - | 595 Coosada {♁} | - f819 - - . . . - -
+- - . . f718p - - [7] - | 597 Prattville Junction | - f815 - - [8] . . - -
+155 1130p PM PM 735p 1010 200 AM 1045p | 604 arr Montgomery {+ ♁} lve | 555 *800 630p 611p PM AM AM 725 140
+AM PM *1225p *1130p PM 1035 207 *345 1115p | 604 lve Montgomery {rail-auto} arr | 535 AM 600p 604p 500p 230 715 AM AM
+---
+. . - - . - - 402 - | 613 McGehees {♁} | - . - - 440p - - . .
+. . - - . - - f410 - | 620 Tyson {♁} | - . - - f430p - - . .
+. . - - . - - 419 - | 624 Letohatchie {♁} | - . - - 420p - - . .
+. . - - . - - 428 - | 631 Calhoun {♁} | - . - - 405p - - . .
+. . - - . - - 438 - | 636 Fort Deposit {♁} | - . - - 355p - - . .
+. . - - . - - f448 - | 641 Searcy | - . - - f345p - - . .
+. . i120p 1231 . 1135 - 510 :1214 | 648 Greenville {+ ♁} | o420 . 451p - 335p 120 i615 . .
+. . - - . - - 520 - | 656 Bolling {♁} | - . - - 305p - - . .
+. . - - . - - f - | 660 Chapman {♁} | - . - - f - - . .
+. . - q1255 . 1155 - 555 - | 663 Georgiana {+ ♁} | - . 431p - 250p q1255 - . .
+. . - - . - - 605 - | 670 Garland {♁} | - . - - 230p - - . .
+. . - - . - - f - | 679 Owassa | - . - - f - - . .
+. . i159p q125 . 1223p - 635 - | 684 Evergreen {+ ♁} | - . 403p - 159p q1220 ■525 . .
+. . - - . - - 650 - | 695 Castleberry {♁} | - . - - 143p - - . .
+. . - - . - - f700 - | 702 Kirkland | - . - - f133p - - . .
+. . h223p q153 . 1250p - 707 - | 709 Brewton {+ ♁} | - . 333p - 125p q1152p - . .
+. . - - . - - f - | 717 Pollard | - . - - f - - . .
+. . 245p 230 . 115p 413 750 150 | 722 arr Flomaton {+} lve | 247 . 310p 355p 1255p 1130p 440 . .
+. . 255p 250 . 130p 413 800 205 | 722 lve Flomaton {♁} arr | 232 . 255p 355p 1235p 1115p 420 . .
+. . - - . ♮- - f - | 732 Canoe | - . - - f - - . .
+. . - 320 . 155p - 825 - | 737 Atmore {+ ♁} | - . 233p - 1201p 1050p - . .
+. . - - . ♮208p - f842 - | 745 Perdido | - . - - 1140 - - . .
+. . - - . - - f848 - | 750 Dyas | - . - - f1130 - - . .
+. . i345p 400 . 228p - 908 - | 758 Bay Minette {+ ♁} | - . 205p - 1120 1023p ■337 [14] [10]
+. . 435p 505 . 325p 534 1005 345 | 782 arr Mobile {+ rail-auto} lve | 100 . 110p 233p *1015 930p 245 PM PM
+. . 450p 520 . 340p 544 1025 400 | 782 lve Mobile {♁} arr | 1245 . 1255p 223p AM 915p 230 735p 845p
+---
+. . - - . - - f1040 - | 788 Navco {♁} | - . - - . - - f710p f820p
+. . - - . ♮359p - f1052 - | 795 Theodore {♁} | - . - - . - - f700p f810p
+. . - - . ♮405p - f1103 - | 801 St. Elmo {♁} | - . - - . - - 648p 800p
+. . - - . f412p - f1114 - | 807 Grand Bay {♁} | - . - - . - - 638p 750p
+. . 534p f609 . 431p g625 1156 p444 | 822 Pascagoula {+ ♁} | f1150p . 1156 g140p . f812p 138 617p 720p
+. . - - [9] - - 1205p - | 825 Gautier {♁} | - . - - [12] - - f604p f705p
+. . - - AM - - f1215p - | 832 Fontainebleau {♁} | - . - - PM - - f546p f655p
+. . - 635 †605 454p - 1230p - | 838 Ocean Springs {+ ♁} | 1125p . 1131 - 750p 746p - 537p 645p
+. . 604p 650 617 506p g653 1250p c516 | 842 Biloxi {+ ♁} | 1115p . 1120 g113p 740p w● 105 527p 630p
+. . h613p Ψ703 f625 p515p - f112p c525 | 848 Edgewater Park {+ ♁} | v1103p . y1105 - f730p - e1254 f505p f606p
+. . - - f629 - - 119p - | 851 Mississippi City | - . - - f725p - - f500p f601p
+. . 621p 711 633 523p g707 125p c534 | 855 Gulfport {+ ♁} | 1052p . 1055 g1258p 720p f716p 1245 454p 556p
+. . - - 639 - - 140p - | 859 Long Beach {♁} | v1044p . - - f715p - - 444p 548p
+. . - Ψ725 647 540p - 150p - | 864 Pass Christian {+ ♁} | f1037p . 1040 - 708p ●702p - 436p 540p
+. . - - f652 - - f155p - | 867 Henderson's Point | - . - - f702p - - f430p f530p
+. . 650p 738 704 600p - 215p 600 | 870 Bay St. Louis {+ ♁} | 1023p . 1025 - 650p 630p 1218 415p 515p
+. . - - 714 ♮610p - f225p - | 874 Waveland {♁} | z1014p . z1016 - 641p - - 350p 456p
+. . - - - - - f234p - | 877 Lakeshore {♁} | - . - - - - - f339p f449p
+. . - - - - - - - | 883 Claiborne | - . - - ▲- - - f328p f441p
+. . - - f - - f - | 886 English Lookout | r- . - - ▲- - - f f
+. . - - f745 - - f306p - | 892 Rigolets {♁} | r- . z946 - ▲- - - f306p f425p
+. . - - f751 - - f318p - | 896 Lake Catherine {♁} | r- . z937 - ▲- - - f255p f416p
+. . - - f801 - - f330p - | 903 Chef Menteur {♁} | r- . - - ▲- - - f242p f406p
+. . 855p 915 840 750p 900 430p 745 | 922 New Orleans {+ ♁ rail-auto; Canal St.} | *850p . *845 *1120 †515p *500p *1045p k200p ‡325p
+. . PM AM AM PM AM PM AM | ^ ARR.] [LVE. | PM . AM AM PM PM PM PM PM
