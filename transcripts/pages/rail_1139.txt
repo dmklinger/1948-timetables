@@ -1,0 +1,135 @@
+format: 2
+page: rail_1139
+printed: 1129
+kind: timetable
+company: Canadian National
+text: Canadian National Railways; Grand Trunk Railway System
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+a = Monday, Wednesday and Friday.
+b = Tuesday, Thursday and Saturday.
+d = Monday and Friday.
+f = Stops on signal.
+k = Saturday only.
+n = Stops on signal Tuesday and Saturday.
+o = Tuesday and Saturday.
+p = Daily, except Sunday and Monday.
+x = Stops on signal Monday and Friday.
+□ = Stops on signal Monday only.
+■ = Stops only to take passengers for Washago and west.
+▲ = Restaurant or lunch counter.
++ = Coupon stations.
+♁ = Telegraph stations.
+{rail-auto} = Rail-Auto Service available at this point.
+⊡ = Note: Frequent bus service Midland and Penetang, through tickets not issued, rail tickets are not honored.
+◊ = Note: Taxi transfer arrangements from Washago to Orillia for passengers off southbound train No. 4.
+
+[note] For Equipment of Trains, see pages 1107-1110.
+
+[table 126] Toronto-Orillia-Midland-Muskoka Wharf-Huntsville-Algonquin Park-North Bay-Timmins-Cochrane
+at: 0.12 0.11 0.97 0.805
+date: 1948-02-29
+clock: Eastern
+cols: 47 3 49 45 41 | 46 50 42 44 148
+note 49 rows Newmarket to Oro = Via Beaverton, see Table 122. (printed sideways down the column)
+note 50 rows Newmarket to Oro = Via Beaverton, see Table 122. (printed sideways down the column)
+note 3 rows Muskoka Wharf to North Bay = The Continental Limited—To Winnipeg and west, see Table 122. (printed sideways down the column, to the foot of the table)
+name 3 = The Continental Limited
+note 49 rows Algonquin Park to North Bay = The Northland to Timmins. (printed sideways)
+note 50 rows Scotia to North Bay = The Northland from Timmins. (printed sideways)
+name 49,50 = The Northland
+. . . . AM | ^ (Eastern time.) | . . . . .
+PM PM AM AM †450 | lve Buffalo (L. V.) arr | PM PM PM . .
+*530p *530p ‡850 †850 . | lve Buffalo (N. Y. C.) (Cent. Term) arr | 100p 700p 700p . .
+*628p *628p ‡956 †956 †611 | lve Niagara Falls, N.Y arr | 1201p 550p 550p . .
+---
+PM PM PM PM AM | ^ LEAVE] (Union Station.) [ARRIVE | AM AM AM PM PM
+*1130p *1100p ‡605p †550p †910 | 0 Toronto, Ont. {+ ▲ ♁ rail-auto} | 700 810 1045 †655p 945p
+1139p ■1111p . 559p 920 | 2.4 Parkdale {+ ♁} | 650 . 1036 645p 934p
+1148p ■1121p . 608p 930 | 5.2 St. Clair Avenue {+ ♁} | 640 . 1027 635p 923p
+- - . 626p - | 14.3 Concord {+ ♁} | - . 1015 616p -
+- - . 635p 953 | 18.3 Maple {+ ♁} | - . 1010 607p f900p
+- - . 645p 1004 | 22.7 King {+ ♁} | - . 1004 558p f852p
+f1231 - . 700p 1019 | 30.0 Aurora {+ ♁} | f559 . 948 543p 839p
+- - . 710p 1028 | 34.1 Newmarket {+ ♁} | f553 . 939 534p 830p
+- - . 724p 1040 | 41.5 Bradford {+ ♁} | - . 926 519p 817p
+- - . 737p 1051 | 49.0 Gilford | - . 913 506p f805p
+- - . 743p 1058 | 51.8 Lefroy {+ ♁} | - . 908 501p 800p
+- - . f753p 1107 | 57.5 Craigvale {♁} | - . f859 451p -
+120 ■1248 . 802p 1120 | 63.0 arr Allandale {+ ▲ ♁} lve | 510 . p850 †440p 742p
+---
+. . . 920p 1242p | 94.4 arr Collingwood {+ ♁} lve | . . p735 †304p 620p
+. . . †1005p †130p | 115.2 arr Meaford {+ ♁} lve | . . p645 †215p §530p
+---
+. . . . †135p | 102.1 arr Penetang (See Note ⊡) {+ ♁} lve | . . . . .
+---
+. . . . 1210p | arr Camp Borden {+ ♁} lve | . . . . .
+---
+130 ■1255 . †812p †1135 | 63.0 lve Allandale {▲ ♁} arr | 458 . 840 424p 732p
+134 ■100 . 817p 1138 | 64.1 Barrie {+ ♁} | 453 . 837 420p 729p
+- - . 828p 1151 | 69.7 Shanty Bay | - . 827 409p f718p
+- - . 837p 1158 | 74.2 Oro | - . 820 402p 712p
+- - . 843p 1205p | 77.9 Hawkestone {♁} | □430 . 814 355p 707p
+- - . f- f- | 84.2 Orillia Institute | - . f- f- -
+206 ■132 . 900p 1217p | 86.3 arr Orillia {+ ♁} lve | 414 . 800 340p 653p
+---
+. . . 1005p 135p | 118.9 arr Midland {+ ♁} lve | . . p655 †230p §550p
+. . . PM PM | 119.0 arr Midland Dock lve | . . AM . PM
+---
+213 ■132 . . †1222p | 86.3 lve Orillia arr | 414 . . 334p .
+- - . . f1227p | 88.5 Atherley {♁} | f408 . . - .
+f227 - . . 1236p | 93.7 Longford {+ ♁} | f400 . . 321p .
+239 152 842p . †1248p | 98.8 arr Washago (See Note ◊) {+ ♁} lve | 350 541 . †306p .
+---
+. 358 . . a250p | 159.9 arr Parry Sound {+ ♁} lve | . . . b1205p .
+---
+- AM - . †1254p | 100.4 Severn {♁} | - - . †301p .
+---
+. . . . . | 112.7 arr Muskoka Wharf {+ ♁} lve | . . . . .
+. . . . . | 112.7 lve Muskoka Wharf arr | . . . . .
+---
+. . . . . | lve Muskoka Wharf (Stmr.) {♁} arr | . . . . .
+. . . . . | arr Beaumaris (Stmr.) {ditto} lve | . . . . .
+. . . . . | arr Port Carling (Stmr.) {ditto} lve | . . . . .
+. . . . . | arr Wigwassan (Stmr.) {ditto} lve | . . . . .
+. . . . . | arr Royal Muskoka (Stmr.) {ditto} lve | . . . . .
+---
+303 . 907p . †123p | 112.2 arr Gravenhurst {+ ▲ ♁} lve | 322 516 . 240p .
+315 . 914p . 140p | 112.2 lve Gravenhurst arr | 258 511 . 230p .
+340 . 931p . 156p | 122.1 Bracebridge {+ ♁} | 237 453 . 214p .
+f413 . - . 221p | 135.4 Utterson {+ ♁} | f207 - . 152p .
+---
+443 . ‡1012p . 241p | 146.2 arr Huntsville {+ ♁} lve | *145 †418 . †132p .
+---
+. . . . . | lve Huntsville Dock (Stmr.) arr | . . . . .
+. . . . . | arr Britannia (Stmr.) {ditto} lve | . . . . .
+. . . . . | arr Bigwin Inn (Stmr.) {ditto} lve | . . . . .
+. . . . . | arr Dorset (Stmr.) {ditto} lve | . . . . .
+---
+- . - . †256p | 155.6 Novar {+ ♁} | - - . 114p .
+f512 . - . †305p | 161.2 arr Scotia {+ ♁} lve | f113 - . †104p .
+---
+. . . . x607p | 198.5 arr Joe Lake lve | . . . n942 .
+---
+. . . . d640p | 206.2 arr Algonquin Park {+ ♁} lve | . . . o920 .
+---
+f*512 . - . †305p | 161.2 lve Scotia {♁} arr | f113 - . †104p .
+f516 . - . 310p | 163.0 Emsdale {+ ♁} | f108 - . 1259p .
+- . - . 317p | 167.0 Katrine | - - . 1251p .
+532 . - . 326p | 171.4 Burk's Falls {+ ♁} | 1252 - . 1243p .
+555 . - . 347p | 183.2 Sundridge {+ ♁} | 1227 - . 1222p .
+606 . - . 359p | 188.8 South River {+ ♁} | 1214 - . 1212p .
+632 . - . 423p | 200.2 Trout Creek {+ ♁} | 1143p - . 1149 .
+647 . - . 437p | 207.8 Powassan {+ ♁} | 1128p - . 1137 .
+710 . - . 456p | 219.7 Callander {+ ♁} | 1102p - . 1118 .
+730 . †1235 . 515p | 228.0 arr North Bay, Ont {+ ▲ ♁} lve | *1045p †210 . †1100 .
+---
+800 . 105 . PM | 0 lve North Bay {+} (O. N. Ry.) arr | *1015p †155 . AM .
+450p . 940 . . | 258.8 arr Timmins {+} (O. N. Ry.) lve | *115p ‡530p . . .
+445p . †935 . . | 253.6 arr Cochrane, Ont. {+ ▲} (O. N. Ry.) lve | *115p ‡530p . . .
+PM . AM . . | ^ | PM PM . . .

@@ -1,0 +1,307 @@
+format: 2
+page: rail_1142
+printed: 1132
+kind: timetable
+company: Canadian National
+text: Canadian National Railways; Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday
+‡ = daily, except Saturday
+¶ = daily, except Monday
+§ = Sunday only
+a = Monday, Wednesday and Friday
+b = Tuesday, Thursday and Saturday
+f = flag stop
+k = Saturday only
+l = Tuesday and Saturday
+n = Tuesday and Thursday
+p = Monday and Friday
+v = Tuesday only
+x = Monday only
+z = Wednesday only
+▲ = Restaurant or lunch counter.
++ = Coupon stations
+♁ = Telegraph stations.
+M = Mixed train.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] For Equipment of Trains, see pages 1107-1110.
+
+[table 152] Durand-Greenville
+at: 0.11 0.135 0.38 0.3
+date: 1948-02-29
+clock: Eastern
+cols: 41 | 42
+kind 41,42 = Mixed
+AM | ^ LEAVE] [ARRIVE | PM
+a730 | 0 Durand, Mich. {+ ▲ ♁} | 100p
+800 | 11.55 Owosso {+ ♁} | 1235p
+900 | 32.73 Ashley {♁} | 1150
+f909 | 37.21 Ola | f1140
+913 | 39.17 Pompei {♁} | 1135
+930 | 43.21 Perrinton {♁} | 1125
+935 | 44.75 Middleton {♁} | 1115
+1130 | 51.66 Carson City {♁} | 1100
+1155 | 55.16 Butternut | 1045
+1205p | 57.66 Vickeryville {♁} | 1005
+1225p | 63.45 Sheridan {♁} | 950
+f1235p | 67.87 Millers | f935
+f1240p | 70.51 Eureka Place | f925
+1250p | 73.11 Greenville, Mich. {+ ♁} | b915
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 153] Pontiac-Caseville
+at: 0.11 0.3 0.38 0.465
+date: 1948-02-29
+clock: Eastern
+cols: 49 | 52
+kind 49,52 = Mixed
+AM | ^ LVE.] (Eastern time.) [ARR. | PM
+a800 | 0 Pontiac, Mich. {+ ♁} | 145p
+830 | 13.92 Oxford {+ ♁} | 115p
+900 | 27.28 Dryden {♁} | 1205p
+920 | 33.57 Imlay City {+ ♁} | 1145
+1000 | 39.30 Lum {♁} | 1112
+1040 | 48.62 North Branch {♁} | 1050
+1050 | 54.74 Clifford {♁} | 1020
+1105 | 61.65 Kingston {+ ♁} | 1005
+1115 | 64.85 Wilmot {♁} | 955
+1123 | 68.56 Deford {♁} | 945
+1200 | 74.35 Cass City {+ ♁} | 930
+1220p | 80.01 Gagetown {♁} | 900
+1240p | 84.84 Owendale {♁} | 840
+f1245p | 86.90 Linkville | f835
+105p | 91.75 Pigeon {♁} | 825
+130p | 99.39 Caseville, Mich. {♁} | b800
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 154] Cass City-Bad Axe
+at: 0.11 0.465 0.38 0.505
+cols: -
+note #1 = Freight Service only.
+. | 0 Cass City
+. | 18.58 Bad Axe
+
+[table 155] Montreal-Toronto-Longlac-Port Arthur-Fort William-Fort Frances-Winnipeg
+at: 0.38 0.135 0.86 0.505
+date: 1948-02-29
+clock: Eastern; west of Port Arthur Central
+cols: 205 203 19 1-79 3-79 | 80-4 80-2 204 206
+kind 205,203,204,206 = Mixed
+note 19 rows Conmee to Flanders = From Duluth. (printed sideways in the column)
+note 80-2 rows Conmee to Kawene = To Duluth. (printed sideways in the column)
+. . . . PM | ^ LEAVE] (Eastern time.) [ARRIVE | AM . . .
+. . . PM *1100p | 0 Toronto, Ont. {+ ♁ rail-auto} | *710 AM . .
+---
+. . . *820p . | 0 lv Montreal, Que. (Cent. Sta.) {+ ♁} ar | . *900 . .
+---
+. . . *810p *810p | 673.1 lve Longlac {+ ▲ ♁} lve | *1105 *1004 . .
+. . . 305 *305 | 870.7 arr Port Arthur (E. T.) lve | *215 *215 . .
+. . . AM AM | ^ | AM AM . .
+= PRINCE ARTHUR HOTEL. 110 Rooms. Continental Plan. Open all year
+. . . . [33-19] | | [20-34] . . .
+---
+. AM . . PM | ^ (Central time.) | AM . PM .
+. a820 . . †500p | 0 lv Port Arthur, Ont. {+ ♁ rail-auto} ar | ¶1030 . 310p .
+. 840 . . 517p | 3.9 Fort William {+ ♁ rail-auto} | 1015 . 250p .
+. f848 . . f523p | 5.7 West Fort William {♁} | f1001 . f238p .
+. 950 . . 557p | 23.0 Kakabeka Falls {+ ♁} | 931 . 150p .
+. 1030 . . f625p | 36.1 Conmee {♁} | f907 . 115p .
+. 130p . . 802p | 81.3 Kashabowie {+ ♁} | 743 . 1110 .
+. - . . f840p | 101.8 Owakonze | f706 . - .
+. f240p . . 848p | 105.4 Quetico | 659 . f955 .
+AM 335p . . 920p | 120.9 Kawene {+ ♁} | 629 . f915 PM
+b745 430p . . 1015p | 141.8 Atikokan {+ ▲ ♁} | 550 . b800 440p
+845 PM . . 1055p | 164.4 Flanders {+ ♁} | 457 [20] AM 320p
+950 . AM . †1144p | 189.7 Mine Centre {+ ♁} | 407 AM . 202p
+1122 . ¶130 . ¶104 | 229.7 Duluth Junction | 253 ¶305 . 1205p
+1220p . 200 . 200 | 230.7 Fort Frances {+ ▲ ♁} | 250 300 . 1200
+123p . 240 . 240 | 251.0 Emo {+ ♁} | 139 139 . 1005
+143p . 256 . 256 | 257.8 Barwick {+ ♁} | 121 121 . 930
+310p . 355 . 355 | 285.3 arr Rainy River, Ont. {+ ▲ ♁} lve | 1220 1220 . a800
+PM . 410 . 410 | 285.3 lve Rainy River, Ont. arr | ¶1205 ¶1205 . AM
+. [M] 427 . 427 | 286.9 Baudette, Minn. {+ ♁} | †1200p †1200p [M] .
+. [129] 549 . 549 | 323.3 Warroad, Minn. {+ ♁} | 1037p 1037p [130] .
+. AM f607 . f607 | 333.8 Middlebro, Manitoba | f1010p f1010p PM .
+. x635 635 . 635 | 342.9 Sprague {+ ♁} | 954p 954p 600p .
+. 810 810 . 810 | 391.1 Marchand {+ ♁} | 811p 811p 330p .
+. 833 833 . 833 | 403.5 Giroux {+ ♁} | 745p 745p 255p .
+. 846 846 . 846 | 411.4 Ste. Anne {+ ♁} | 731p 731p 235p .
+. 938 938 . 938 | 437.0 St. Boniface {+ ♁} | 640p 640p 115p .
+. 945 945 . ¶945 | 438.6 ar Winnipeg, Man. {+ ▲ ♁ rail-auto} lv | †630p †630p §100p .
+. AM AM . AM | ^ | PM PM PM .
+= THE FORT GARRY HOTEL. 260 Rooms. European Plan. Open all year.
+
+[table 156] Port Arthur-Sioux Lookout
+at: 0.11 0.515 0.42 0.67
+date: 1948-02-29
+clock: Central
+cols: 57 | 58
+PM | ^ LVE.] (Cent. time.) [ARR. | PM
+a1230p | 0 Port Arthur {+ ♁ rail-auto} | 745p
+1247p | 3.9 lv Fort William {+ ♁ rail-auto} ar | 729p
+127p | 23.0 Kakabeka Falls {+ ♁} | 644p
+f233p | 52.6 Griff | f544p
+f244p | 58.3 Horne | f531p
+259p | 64.7 Raith {♁} | 516p
+417p | 106.9 Graham | 353p
+509p | 128.8 Quorn {♁} | 302p
+f709p | 185.2 Zarn {♁} | f104p
+731p | 195.6 Superior Junc. {♁} | 1244p
+745p | 202.0 Sioux Lookout {+ ▲ ♁} | b1230p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 157] Winnipeg-Steep Rock-Gypsumville
+at: 0.11 0.67 0.37 0.845
+date: 1948-02-29
+clock: Central
+cols: 21 | 22
+PM | ^ LEAVE] (Cent. time.) [ARRIVE | PM
+b1210p | 0 Winnipeg, Man. {+ ▲ ♁ rail-auto} | 130p
+1236p | 6.9 Westside | 104p
+115p | 24.7 Grosse Isle {+ ♁} | 1228p
+232p | 57.7 St. Laurent {♁} | 1116
+250p | 65.2 Oak Point | 1100
+325p | 78.4 Lundar {+ ♁} | 1031
+400p | 90.7 Eriksdale {+ ♁} | 1003
+416p | 98.9 Mulvihill {♁} | 946
+604p | 134.2 arr Steep Rock Jn. lve | 823
+---
+619p | 140.1 arr Faulkner lve | 811
+634p | 146.3 arr Steep Rock {+ ♁} lve | 758
+b644p | 146.3 lve Steep Rock arr | 748
+707p | 140.1 lve Faulkner lve | a723
+---
+b722p | 134.2 lve Steep Rock Jn. arr | 711
+845p | 161.2 Gypsumville, Man. {+ ♁} | a600
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 158] Winnipeg-Inwood-Hodgson
+at: 0.11 0.845 0.37 0.945
+date: 1948-02-29
+clock: Central
+cols: 219 | 220
+kind 219,220 = Mixed
+AM | ^ LVE.] (Cent. time.) [ARR. | AM
+a1040 | 0 Winnipeg, Man. {+ ▲ ♁ rail-auto} | 1130
+1130 | 6.9 Westside (P'tge Ave.) | 1050
+1214p | 24.7 Grosse Isle {+ ♁} | 955
+140p | 55.6 Inwood {+ ♁} | 830
+420p | 105.8 Hodgson, Man. {+ ♁} | b545
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 159] Saskatoon-Melfort-Carrot River
+at: 0.41 0.515 0.73 0.67
+date: 1948-02-29
+clock: Mountain
+cols: 68 56 32-388 | 336-55 387-31
+kind 336-55 = Mixed
+PM PM AM | ^ (Mountain time.) | . PM
+k810p n110p a800 | 0 lve Saskatoon {+ ▲ ♁} arr | 1145 830p
+840p 134p 829 | 13.7 Warman {+ ♁} | 1116 800p
+906p 158p 853 | 26.4 Aberdeen {+ ♁} | 1051 727p
+930p 222p 920 | 37.7 Smuts | 1026 701p
+957p 251p 955 | 51.2 Carpenter | 955 630p
+1023p 321p 1023 | 61.4 Wakaw {+ ♁} | 936 609p
+1103p 403p 1104 | 80.9 Tarnopol | 855 523p
+1152p 455p 1154 | 103.5 Ethelton {+ ♁} | 806 430p
+1225 525p 1225p | 118.3 arr Melfort {+ ♁} lve | a735 400p
+120 PM 120p | 118.3 lve Melfort arr | z730 300p
+230 . 231p | 143.1 Ridgedale {+ ♁} | 545 155p
+400 . 400p | 172.3 Carrot River, Sask {+ ♁} | z400 b1245p
+AM . PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 161a] Belmont-Deloraine
+at: 0.74 0.515 0.95 0.615
+date: 1948-02-29
+clock: Central
+cols: 235 | 236
+kind 235,236 = Mixed
+PM | ^ LEAVE] (C. T.) [ARRIVE | AM
+x145p | 0 Belmont, Man. {+ ♁} | 1155
+220p | 9.8 Baldur {+ ♁} | 1125
+330p | 15.8 Greenway {+ ♁} | 1110
+540p | 44.9 Holmfield {+} | 825
+1000p | 95.9 Deloraine, Man. {+ ♁} | v505
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 162] Peebles-Handsworth
+at: 0.74 0.615 0.95 0.67
+cols: -
+. | 0 Peebles
+. | 22.3 Handsworth
+
+[note] Table 162, Peebles-Handsworth: Freight with coach operates Tuesday in each direction, carries passengers.
+
+[table 160] Saskatoon-Dalmeny-Carlton
+at: 0.36 0.675 0.62 0.805
+date: 1948-02-29
+clock: Mountain
+cols: 295 | 296
+kind 295,296 = Mixed
+AM | ^ LVE.] (Mt. time.) [ARR. | PM
+v700 | 0 Saskatoon, Sask. {+ ▲ ♁} | 430p
+- | 8.4 Clark's Crossing | -
+735 | 13.6 arr Warman {+ ♁} lve | 355p
+815 | 22.4 Dalmeny {+ ♁} | 320p
+1030 | 50.4 Laird {+ ♁} | 1245p
+1115 | 58.5 Carlton, Sask. | v1210p
+AM | ^ ARRIVE] [LEAVE | PM
+
+[table 161] Portage la Prairie-Alonsa
+at: 0.36 0.81 0.62 0.945
+date: 1948-02-29
+clock: Central
+cols: 223 | 224
+kind 223,224 = Mixed
+PM | ^ LVE.] (Cent. time.) [ARR. | PM
+p100p | 0 Portage la Prairie, Man {+ ♁} | 1210p
+113p | 3.9 Alpha | 1150
+122p | 7.0 Townline | 1135
+135p | 10.0 Oakland | 1120
+145p | 12.8 Fulton | 1059
+200p | 16.8 Longburn | 1048
+213p | 21.9 Cawdor | 1035
+242p | 31.5 Lakeland | 1005
+310p | 39.6 Langruth {+} | 943
+f332p | 47.9 Embury | 913
+400p | 54.0 Amaranth {+ ♁} | 855
+435p | 64.4 Harcus | 820
+505p | 71.2 Alonsa, Man {+} | l800
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 163] Belmont-Brandon
+at: 0.63 0.675 0.95 0.76
+date: 1948-02-29
+clock: Central
+cols: 237 | 238
+kind 237,238 = Mixed
+PM | ^ LVE.] (Cent. time.) [ARR. | AM
+n1240p | 0 Belmont, Man. {+ ♁} | 925
+150p | 18.0 Wawansea {+ ♁} | 836
+345p | 43.2 Brandon, Man. {+ ♁} | p700
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 165] North Regina-Mawer-Main Centre
+at: 0.63 0.765 0.95 0.925
+date: 1948-02-29
+clock: Mountain
+cols: 261 | 262
+kind 261,262 = Mixed
+AM | ^ LEAVE] (M. T.) [ARRIVE | PM
+x500 | 0 North Regina, Sask. | 540p
+1100 | 91.0 lve Mawer {+} arr | 1130
+1119 | 97.4 Kettlehut | 1101
+1137 | 102.7 Thunder Creek | 1043
+1156 | 107.9 Halvorgate | 1024
+1214p | 113.7 Aquadell | 1006
+1229p | 117.0 Calderbank | 951
+1251p | 124.0 Glen Kerr | 929
+111p | 129.1 Teakle | 909
+130p | 133.8 Gouldtown | 850
+200p | 140.2 Main Centre, Sask. | v830
+PM | ^ ARRIVE] [LEAVE | AM
+
+[note] Table 165: Line Mawer to Main Centre operated by Construction Department.

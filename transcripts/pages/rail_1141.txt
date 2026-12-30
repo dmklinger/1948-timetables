@@ -1,0 +1,248 @@
+format: 2
+page: rail_1141
+printed: 1131
+kind: timetable
+company: Canadian National
+text: Canadian National Railways; Grand Trunk Railway System
+
+[signs]
+* = Daily
+† = daily, except Sunday.
+‡ = Daily, except Saturday.
+§ = Sunday only
+c = Stops to leave passengers from Chicago.
+d = Stops to leave from Durand and west.
+f = Flag stop.
+k = Saturday only.
+# = Daily, except Saturday and Sunday.
+● = Motor train; limited baggage accommodation.
+⊙ = Will not run New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day or Christmas Day; should any of these holidays fall on Sunday these trains will not be operated on the day observed as the holiday in lieu of Sunday.
+♮ = Frequent bus service to and from St. George.
+◗ (half moon) = No checked baggage carried between Detroit and Pontiac or Durand.
+▲ = Restaurant or lunch counter
+△ = Non-agency stations
++ = Coupon stations
+♁ = Telegraph stations.
+M = Mixed train.
+{rail-auto} = Rail-Auto Service available at this point.
+
+[table 143] Hamilton-Guelph-Palmerston-Owen Sound
+at: 0.17 0.125 0.59 0.515
+date: 1948-02-29
+clock: Eastern
+cols: 339 175 173 | 172 174 340
+kind 339,340 = Mixed
+. . AM | ^ LVE.] (East. time.) [ARR. | . PM .
+. . †635 | 0 Hamilton {+ ▲ ♁ rail-auto} | . 810p .
+. . 649 | 6.7 Dundas {+ ♁} | . f757p .
+. . 657 | 11.6 Copetown {♁} | . f751p .
+. . 705 | 16.0 Lynden {♁} | . 744p .
+. . 710 | 19.2 arr Harrisburg {♁} lve | . 735p .
+. . 717 | 21.2 St. George {+ ♁} | . 731p .
+---
+. . ♮- | lve Brantford {+ ♁} arr | . ♮- .
+---
+. . 727 | 23.1 lve Harrisburg {♁} arr | . 725p .
+. . 739 | 29.2 Branchton {♁} | . 715p .
+. . 753 | 34.9 Galt {+ ♁} | . 705p .
+. . 805 | 39.0 Preston {+ ♁} | . 650p .
+. . 815 | 42.3 Hespeler {+ ♁} | . 641p .
+. PM 840 | 51.0 arr Guelph {+ ♁} lve | AM 615p .
+---
+. †535p †725 | 0 lv Toronto {+ ▲ ♁ rail-auto} ar | 1100 730p .
+. 710p 905 | 48.8 arr Guelph lve | 927 610p .
+---
+. †720p †920 | 51.0 lve Guelph {♁ rail-auto} arr | 919 558p .
+. 745p 946 | 65.7 Elora {+ ♁} | 859 533p .
+. 755p 955 | 68.3 Fergus {+ ♁} | 854 525p .
+. 805p 1006 | 74.5 Alma {+ ♁} | 844 510p .
+. f815p f1015 | 80.0 Goldstone {♁} | f837 f500p .
+. 822p 1022 | 83.6 Drayton {+ ♁} | 831 453p .
+. 833p 1030 | 87.8 Moorefield {+ ♁} | 823 443p .
+. 845p 1043 | 94.8 Palmerston, Ont. {+ ♁} | †810 †430p .
+. PM AM | ^ ARRIVE] [LEAVE | AM PM .
+---
+. †625p †610 | 0 lve London {+ ▲ ♁ rail-auto} arr | 1140 705p .
+. 845p 900 | 69.4 arr Palmerston, Ont. lve | †820 †433p .
+---
+. †900p †1100 | 94.8 lve Palmerston, Ont. {+ ♁} arr | 800 412p .
+. 910p 1110 | 100.6 Harriston {+ ♁} | 751 401p .
+. 928p 1130 | 110.5 Ayton {+ ♁} | 732 335p .
+. 936p 1138 | 114.5 Neustadt {+ ♁} | 724 325p .
+. 950p 1156 | 120.8 Hanover {+ ♁} | 710 311p .
+. 1004p 1210p | 127.1 Elmwood {+ ♁} | 656 257p .
+. 1013p 1221p | 131.6 Chesley {+ ♁} | 647 248p .
+. 1035p 1246p | 144.4 Tara {+ ♁} | 625 223p .
+. f1045p 1256p | 149.4 Allenford {+ ♁} | 613 209p .
+PM f1054p 105p | 154.0 arr Parkhead {+ ♁} lve | 604 159p AM
+†303p f1054p 115p | 154.0 lve Parkhead arr | 604 149p 1015
+f312p 1100p 121p | 156.6 Shallow Lake {♁} | 558 144p f1009
+340p 1120p 145p | 166.3 Owen Sound, Ont. {+ ♁} | †540 †125p †945
+PM PM PM | ^ ARRIVE] [LEAVE | AM PM AM
+
+[table 145] Palmerston-Southampton
+at: 0.59 0.125 0.96 0.355
+date: 1948-02-29
+clock: Eastern
+cols: 179 329 | 178 330
+kind 329,330 = Mixed
+PM AM | ^ LVE.] (East. time.) [ARR. | AM PM
+†910p †1110 | 0 Palmerston {+ ▲ ♁} | 750 345p
+920p 1120 | 5.7 Harriston {+ ♁} | 738 334p
+933p 1135 | 12.4 Clifford {+ ♁} | 722 316p
+948p 1152 | 21.2 Mildmay {♁} | 707 256p
+1001p 1217p | 27.0 Walkerton {+ ♁} | 655 243p
+1015p 1234p | 34.5 Cargill {+ ♁} | 639 214p
+f1019p 1237p | 35.7 Pinkerton | 635 209p
+1032p 1251p | 42.2 Paisley {+ ♁} | 624 154p
+1100p 123p | 55.1 Port Elgin {+ ♁} | 559 123p
+1110p 135p | 59.2 Southampton {+ ♁} | †550 †105p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 146] Durand-Bay City
+at: 0.59 0.355 0.96 0.505
+date: 1948-02-29
+clock: Eastern; Chicago Central
+cols: 39 | 38
+kind 39,38 = Mixed
+⊙ | ^ (Eastern time.) | ⊙
+PM | ^ LEAVE] [ARRIVE | PM
+†140p | Detroit {▲ rail-auto} | 550p
+---
+AM | ^ (Central time.) | PM
+†940 | lve Chicago {+ ▲ ♁} arr | 810p
+---
+PM | ^ LVE.] (E. T.) [ARR. | PM
+†415p | 0 Durand, Mich. {+ ▲ ♁} | 225p
+430p | 6.28 Lennon {♁} | 210p
+445p | 12.87 Flushing {+ ♁} | 150p
+455p | 17.11 Brent Creek {♁} | 128p
+505p | 21.15 Montrose {+ ♁} | 118p
+555p | 40.09 Saginaw {+ ♁} | 1230p
+645p | 53.20 Bay City {+ ♁} | †1145
+PM | ^ ARRIVE] [LEAVE | AM
+
+[table 148] Detroit-Port Huron
+at: 0.59 0.505 0.96 0.515
+date: 1948-02-29
+clock: Eastern
+cols: 34 | 35
+note 34 = ● Motor train; limited baggage accommodation.
+note 35 = ● Motor train; limited baggage accommodation.
+PM | ^ LVE.] (East. time.) [ARR. | PM
+†315p | 0 Detroit {+ ▲ ♁ rail-auto} | 920p
+325p | 4.13 Milwaukee Jn. {+ ♁} | 910p
+350p | 16.04 Fraser {♁} | f844p
+405p | 21.53 Mount Clemens {+ ♁} | 835p
+f411p | 26.17 Chesterfield {♁} | f819p
+420p | 31.77 New Haven {+ ♁} | 812p
+430p | 37.48 Richmond {+ ♁} | 805p
+450p | 48.17 Smith's Creek {♁} | f745p
+510p | 56.97 Port Huron (Tunnel) {+ ▲ ♁} | †730p
+PM | ^ ARRIVE] [LEAVE | PM
+
+[table 149] Jackson-Richmond
+at: 0.11 0.52 0.36 0.74
+date: 1948-02-29
+clock: Eastern
+cols: 46 | 47
+kind 46,47 = Mixed
+⊙ | ^ (Eastern time.) | ⊙
+AM | ^ LEAVE] [ARRIVE | AM
+†1000 | 0 Jackson, Mich. {♁} | 920
+f1005 | 1.54 M. C. R. Crossing | f915
+1045 | 13.00 Munith {♁} | 840
+1110 | 18.28 Stockbridge {♁} | 824
+1130 | 23.44 Gregory {♁} | 808
+1155 | 30.97 Pinckney {♁} | 745
+1220p | 36.05 Lakeland {♁} | 730
+105p | 46.92 South Lyon {♁} | 700
+130p | 50.78 New Hudson {♁} | 650
+200p | 55.21 Wixom {♁} | 634
+215p | 58.33 Walled Lake {♁} | 627
+240p | 65.96 Orchard Lake {♁} | 612
+315p | 71.46 arr Pontiac {+ ♁} lve | †600
+[⊙44] | | [⊙45]
+†815 | 71.46 lve Pontiac arr | 245p
+920 | 87.90 Rochester {♁} | 150p
+935 | 94.33 Washington {♁} | 115p
+1010 | 100.10 Romeo {♁} | 100p
+1030 | 106.93 Armada {♁} | 1235p
+1100 | 114.21 Richmond, Mich. {+ ♁} | 1215p
+AM | ^ ARRIVE] [LEAVE | †PM
+
+[table 150] Detroit-Grand Rapids-Muskegon-Grand Haven
+at: 0.36 0.515 0.96 0.79
+date: 1948-02-29
+clock: Eastern
+cols: 57 79 27 19 21 23 | 22 28 128 74 54 56
+. ◗⊙ ◗ . . ◗ | ^ (Eastern time.) | ◗ . . ◗⊙ . .
+PM PM PM PM PM PM | ^ LEAVE] [ARRIVE | AM AM AM AM AM PM
+*1115p †610p #520p †445p *140p k1230p | 0 Detroit {+ ▲ ♁ rail-auto} | 740 810 825 840 930 550p
+1125p 619p 530p 455p 149p 1239p | 4.13 Milwaukee Junction {+ ♁} | 729 759 810 829 919 538p
+- 623p 536p 500p f153p 1243p | 6.58 Highland Park {+ ♁} | 724 f754 c802 824 f911 f531p
+- 631p 545p 507p - 1251p | 10.89 Ferndale | 715 745 - 815 f905 d526p
+1140p 635p 551p 515p 205p 1255p | 12.95 Royal Oak {+ ♁} | 710 740 754 812 902 523p
+1150p 645p 602p 525p 212p 105p | 17.75 Birmingham {+ ♁} | 700 730 748 804 848 517p
+1215 700p 630p 555p 230p 125p | 26.34 Pontiac {+ ♁} | 645 715 735 †750 830 505p
+- PM - f602p - - | 31.14 Drayton Plains {♁} | f615 - - AM 800 -
+- . - f605p - - | 33.29 Waterford {+ ♁} | f611 - - . 756 -
+- . - 609p - - | 35.23 Clarkston {+ ♁} | f606 - - . 752 -
+- . - f618p - - | 41.45 Davisburg {♁} | f557 - - . 743 -
+1240 . 655p 627p 258p 155p | 46.49 Holly {+ ♁} | 549 f648 f701 . 735 430p
+1247 . 702p 635p 305p 202p | 50.74 Fenton {+ ♁} | 540 f642 f655 . 726 423p
+- . - 641p - - | 55.29 Linden {+ ♁} | f533 - - . 718 -
+- . - 650p - - | 62.63 Gaines {+ ♁} | f524 - - . 708 -
+*110 . 725p 700p 330p 225p | 66.97 arr Durand {+ ▲ ♁} lve | 515 †615 §625 . †700 400p
+†220 . PM PM 355p PM | 66.97 lve Durand arr | 500 AM AM . AM 320p
+- . . . - . | 70.15 Vernon {+ ♁} | - . . . . -
+- . . . - . | 75.52 Corunna {+ ♁} | - . . . . -
+238 . . . 411p . | 78.52 Owosso {+ ♁} | 435 . . . . 302p
+252 . . . 425p . | 88.78 Ovid {+ ♁} | - . . . . 243p
+- . . . - . | 91.49 Shepardsville {♁} | - . . . . -
+305 . . . 436p . | 98.13 St. Johns {+ ♁} | 355 . . . . 230p
+- . . . - . | 112.79 Pewamo {♁} | - . . . . -
+336 . . . 507p . | 124.16 Ionia {+ ♁} | 317 . . . . 155p
+- . . . - [M] | 132.47 Saranac {+ ♁} | - [M] . . . -
+- . . . - [51] | 139.38 Lowell {+ ♁} | - [50] . . . -
+- . . . - [⊙] | 148.01 Ada {♁} | - [⊙] . . . -
+425 . . . 600p AM | 159.72 arr Grand Rapids {+ ♁} lve | 230 PM . . . 105p
+430 . . . 605p †1000 | 159.72 lve Grand Rapids arr | 100 400p . . . 100p
+†545 . . . 715p . | 197.30 arr Muskegon Heights; Muskegon {+ ♁, one line of times} lve | †1201 . . . . *1205p
+---
+AM . . . PM 1040 | 175.60 Coopersville {+ ♁} | AM 330p . . . PM
+. . . . . 1100 | 189.37 Spring Lake {+ ♁} | . f304p . . . .
+. . . . . 1130 | 191.32 Grand Haven, Mich. {+ ♁} | . †300p . . . .
+. . . . . AM | ^ ARRIVE] [LEAVE | . PM . . . .
+---
+= Muskegon / Milwaukee, Wis. (Car Ferry Service.): See Service below.
+
+[note] MUSKEGON-MILWAUKEE CAR FERRY SERVICE. All sailings subject to cancellation without notice. Ferries leave Milwaukee 8 00 a.m., 2 00, 7 30 and 11 00 p.m. (C. T.) daily. Ferries leave Muskegon 5 00, 11 00 a.m. 4 00 and 11 00 p.m. (E. T.) daily. Limited passenger accommodations. Six and one-half hours across the Lake. No motor vehicles carried.
+
+[table said] Car ferry Milwaukee to Muskegon
+from: note
+clock: Central
+cols: - - - -
+kind #1,#2,#3,#4 = Ship
+*800 *200p *730p *1100p | lv Milwaukee
+
+[table said] Car ferry Muskegon to Milwaukee
+from: note
+clock: Eastern
+cols: - - - -
+kind #1,#2,#3,#4 = Ship
+*500 *1100 *400p *1100p | lv Muskegon
+
+[table 151] St. Thomas-Glencoe-Alvinston
+at: 0.11 0.74 0.36 0.85
+cols: -
+note #1 rows St. Thomas to Glencoe = Freight Service only.
+note #1 rows Glencoe to Alvinston = Freight and Express Service only.
+. | 0 St. Thomas, Ont.
+. | 4.5 Paynes
+. | 12.3 Lawrence
+. | 27.7 Glencoe
+---
+. | 27.7 Glencoe
+. | 33.5 Shields
+. | 38.6 Alvinston

@@ -1,0 +1,231 @@
+format: 2
+page: rail_1140
+printed: 1130
+kind: timetable
+company: Canadian National
+text: Canadian National Railways; Grand Trunk Railway System
+
+[signs]
+* = Daily.
+† = Daily, except Sunday.
+‡ = Daily, except Saturday.
+¶ = Daily, except Monday.
+§ = Sunday only.
+d = Daily, except Saturday and Sunday.
+e = Daily, except Sunday and Monday.
+f = Flag stop.
+k = Saturday only.
+y = Stops to leave passengers from Windsor, Sarnia and west, or to take for Toronto and east.
+■ = Motor train; limited baggage accommodation.
+♮ = Monday only.
+▲ = Restaurant or lunch counter.
+△ = Non-agency stations.
++ = Coupon stations.
+♁ = Telegraph stations.
+M = Mixed train.
+{rail-auto} = Rail-Auto Service available at this point.
+◆ = NOTE: Baggage will not be checked from, to or via Lucan Crossing.
+
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 127] Toronto-Guelph-Kitchener-Stratford-London-Goderich-Sarnia. Toronto-Stratford-London.
+at: 0.11 0.125 0.755 0.45
+date: 1948-02-29
+clock: Eastern
+cols: 39 139 37 175 11 111 137 29 27 | 10 28 172 34 36 138 40
+. . AM AM . . PM PM PM | LEAVE] + Montreal, Que. (E.T.) [ARRIVE | PM . . AM AM AM AM
+PM PM †915 †915 . . k1100p ‡1100p ‡1100p | (Central Station.) | 545p . . ¶630 ¶630 ♮730 730
+†330p §330p . . . . . . . | (Windsor Station.) | . . . . . . .
+---
+PM PM PM PM PM PM AM AM AM | ^ LEAVE] [ARRIVE | AM AM AM PM PM PM PM
+†1155p §1045p †605p †535p d500p k110p §830 †755 †725 | 0 Toronto, Ont. {+ ▲ ♁ rail-auto} | 800 1000 1100 †730p 830p §930p 1100p
+¶1205 1055p 615p 544p 510p 120p 840 805 735 | 2.4 Parkdale {+ ♁} | 751 953 1052 720p 821p 920p 1052p
+1215 1105p 622p 552p 518p 130p 848 813 745 | 5.0 West Toronto {+ ♁} | 742 945 1045 712p 812p 912p 1045p
+f1223 1113p 630p 559p 527p 139p f856 - 752 | 8.6 Weston {+ ♁} | 732 - 1035 - 804p 902p -
+f1233 1125p 641p - - 151p f905 - 805 | 15.3 Malton {+ ♁} | 719 - 1023 - 755p 855p -
+1246 1136p 655p 619p 547p 205p 916 838 818 | 21.3 Brampton {+ ♁} | 709 922 1014 - 745p 846p 1023p
+103 §1153p 717p 637p 557p 221p f930 850 833 | 29.3 Georgetown {+ ♁} | 656 - 1002 637p 723p 831p 1011p
+- - - - - - - - - | 32.5 Limehouse | - - 953 - f712p f824p -
+117 ♮1209 730p 648p - 236p f943 - 844 | 35.6 Acton {+ ♁} | 644 - 948 - 708p 819p -
+f125 - f740p - - 246p f951 - f852 | 41.2 Rockwood {+ ♁} | - - 937 - 658p 807p -
+142 1233 755p 710p 636p 300p 1005 927 905 | 48.8 arr Guelph {+ ♁} lve | 625 841 †927 610p †648p 759p 945p
+142 1233 755p PM 636p 300p 1005 937 AM | 48.8 lve Guelph {rail-auto} arr | 625 841 AM 603p PM 759p 945p
+- - f812p . - f318p f1021 - . | 58.4 Breslau {♁} | - 820 . 546p . f739p -
+214 104 831p . 704p 330p 1030 1005 . | 62.7 Kitchener {+ ♁ rail-auto} | 600 812 . 540p . 732p 920p
+f224 - f842p . - f342p f1042 1015 . | 69.2 Petersburg {+ ♁} | - 754 . 527p . 718p -
+f228 f118 849p . - 348p f1046 1018 . | 72.5 Baden {+ ♁} | - 745 . 520p . 709p -
+f231 f121 858p . - 354p f1049 1021 . | 75.0 New Hamburg {+ ♁} | y538 742 . 516p . 706p -
+f239 - f911p . - f406p f1058 - . | 82.1 Shakespeare {+ ♁} | - 731 . 506p . 655p -
+250 140 925p . 740p 418p 1110 1038 . | 88.6 Stratford {+ ▲ ♁} | †520 †720 . †455p . §645p *840p
+AM AM PM [171] PM PM AM AM . | ^ ARRIVE] [LEAVE | AM AM . PM [170] PM PM
+---
+. . . PM . . . . . | ^ | . [168] . . PM . .
+300 145 . †600p 745p 423p . 1045 . | 88.6 lve Stratford arr | 512 715 . . 728p . 835p
+- - . - - - . - . | 98.8 St. Marys Junction {♁} | - f656 . . - . -
+f317 203 . 621p 801p 443p . 1103 . | 99.7 St. Marys {+} | 453 653 . . 707p . 816p
+- - . 630p - 453p . - . | 105.7 Kellys | - 641 . . f654p . -
+- - . 642p - 500p . 1118 . | 110.7 Thorndale {+ ♁} | - 630 . . 642p . -
+- - . 654p - 510p . 1129 . | 118.5 Pottersburg | - - . . 634p . -
+¶350 ♮235 . 705p 840p 520p . 1140 . | 121.4 London {+ ▲ ♁ rail-auto} | †420 †610 . . †625p . *745p
+AM AM . PM PM PM . AM . | ^ ARRIVE] [LEAVE | AM AM . . PM . PM
+
+[table 127] Stratford-Goderich.
+at: 0.11 0.45 0.53 0.555
+date: 1948-02-29
+clock: Eastern
+cols: 37 35 | 28 34
+PM AM | ^ LEAVE] [ARRIVE | AM PM
+†935p †1045 | 0 Stratford {+ ▲ ♁} | 710 440p
+f947p 1057 | 5.1 Sebringville {+ ♁} | 657 427p
+958p 1112 | 13.2 Mitchell {+ ♁} | 642 412p
+1009p 1122 | 18.3 Dublin {+ ♁} | 631 400p
+1021p 1136 | 24.8 Seaforth {+ ♁} | 620 346p
+1035p 1150 | 33.1 Clinton {+ ♁} | 605 325p
+1100p 1220p | 45.9 Goderich, Ont. {+ ♁} | †540 †300p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 127] Stratford-Sarnia.
+at: 0.11 0.56 0.53 0.69
+date: 1948-02-29
+clock: Eastern
+cols: 601 | 600
+note 601 = ■ Motor train; limited baggage accommodation.
+note 600 = ■ Motor train; limited baggage accommodation.
+AM | ^ LEAVE] [ARRIVE | PM
+†825 | 0 Stratford {+ ▲ ♁} | 445p
+845 | 10.2 St. Marys Junction | 417p
+905 | 19.5 Granton {+ ♁} | 403p
+918 | 25.4 Lucan {+ ♁} | 351p
+f924 | 27.6 Lucan Crossing {◆ △} | f345p
+935 | 32.5 Ailsa Craig {+ ♁} | 335p
+951 | 40.2 Parkhill {+ ♁} | 320p
+1010 | 48.9 Thedford {+ ♁} | 303p
+1030 | 57.7 Forest {+ ♁} | 245p
+1050 | 66.9 Camlachie {+ ♁} | 227p
+1120 | 81.1 Sarnia, Ont. {+ ♁} | †200p
+AM | ^ ARR.] (East. time) [LVE. | PM
+
+[table 128] Palmerston-Durham.
+at: 0.53 0.45 0.96 0.525
+date: 1948-02-29
+clock: Eastern
+cols: 333 | 334
+kind 333,334 = Mixed
+. | ^ LEAVE] (E. T.) [ARRIVE | .
+†1125{AM} | 0 Palmerston, Ont. {+ ▲} | 405p{PM}
+1220p{PM} | 11.6 Mount Forest {+} | 330p{PM}
+1253p{PM} | 17.8 Holstein {+} | 258p{PM}
+125p{PM} | 26.7 Durham, Ont. {+} | †225p{PM}
+. | ^ ARRIVE] [LEAVE | .
+
+[note] Table 129, Whitby-Brooklin-Port Perry. Service by truck (daily, except Sunday) for the pick-up and delivery of L. C. L. Freight and Express at Whitby, Brooklin and Port Perry. C. N. Express Motor Truck Service between Oshawa, Port Perry and Brooklin.
+
+[table 130] Galt-Kitchener-Elmira.
+at: 0.53 0.57 0.96 0.645
+cols: -
+note #1 = Freight Service only. Passenger Service between Kitchener and Elmira by bus.
+. | 0 Galt
+. | 4.0 Blair
+. | 6.0 Doon
+. | 12.9 Kitchener
+. | 14.6 Waterloo
+. | 20.5 St. Jacobs
+. | 24.6 Elmira, Ont.
+
+[table 131] Hickson-Woodstock.
+at: 0.53 0.65 0.96 0.69
+cols: -
+note #1 = Freight Service only.
+. | 0 Hickson, Ont.
+. | 8.8 Woodstock, Ont.
+
+[table 136] Allandale-Penetang.
+at: 0.11 0.69 0.44 0.82
+date: 1948-02-29
+clock: Eastern
+cols: 397 | 398
+kind 397,398 = Mixed
+†910{AM} | lve Toronto {▲ + rail-auto} arr | .
+---
+†1135{AM} | 0 lve Allandale {+ ▲ ♁} arr | 600p{PM}
+1150{AM} | 5.5 Colwell, Ont. {♁} | 545p{»}
+1215p{PM} | 13.2 Minessing {+} | 523p{»}
+1235p{»} | 19.2 Phelpston {♁} | 500p{»}
+1248p{»} | 23.8 Elmvale {+ ♁} | 448p{»}
+f1254p{»} | 25.7 Saurin | f438p{»}
+104p{»} | 29.4 Wyevale {♁} | 429p{»}
+135p{PM} | 39.1 ar Penetang, Ont. {+ ♁} lv | †400p{PM}
+
+[table 140] Stratford and Palmerston.
+at: 0.11 0.82 0.44 0.945
+date: 1948-02-29
+clock: Eastern
+cols: 170 168 | 169 171
+PM AM | ^ LVE.] (East. time.) [ARR. | AM PM
+†625p †610 | 0 London, Ont. {+ ♁ rail-auto} | 1140 705p
+728p 715 | 32.8 arr Stratford lve | 1045 600p
+---
+†735p †737 | 0 lv Stratford, Ont {+ ♁} ar | 935 548p
+755p 802 | 11.6 Brunner {♁} | 913 526p
+801p 807 | 14.5 Milverton {+ ♁} | 905 520p
+805p 814 | 16.9 Newton {+ ♁} | 900 514p
+f817p 826 | 23.6 Britton | 848 502p
+827p 837 | 28.0 Listowel {+ ♁} | 837 451p
+f833p 843 | 31.1 Gowanstown {♁} | 832 443p
+845p 900 | 36.9 ar Palmerston {+ ♁} lv | †820 †433p
+---
+1120p 145p | 108.3 Owen Sound, Ont. {+} | †540 †125p
+PM PM | ^ ARRIVE] [LEAVE | AM PM
+
+[table 137] Allandale-Collingwood-Meaford.
+at: 0.43 0.69 0.79 0.83
+date: 1948-02-29
+clock: Eastern
+cols: 63 61 | 60 396 62 160
+kind 396 = Mixed
+PM AM | ^ LVE.] (E. T.) [ARR. | AM PM PM PM
+†550p †910 | Toronto {▲ + ♁ rail-auto} | 1045 655p 655p 945p
+---
+PM AM | ^ LEAVE] [ARRIVE | AM PM PM PM
+†815p †1135 | 0 Allandale, Ont. {+ ▲ ♁} | 835 135p 410p 720p
+825p 1144 | 5.5 Colwell {♁} | 825 122p 359p 710p
+835p 1155 | 10.3 Angus {+ ♁} | 815 110p 350p 700p
+---
+. 1210p | arr Camp Borden {+} lve | . †100p . .
+---
+846p 1206p | 15.7 New Lowell {♁} | 806 PM 335p 651p
+900p 1220p | 22.8 Stayner {+ ♁} | 753 . 322p 638p
+920p 1242p | 31.4 Collingwood {+ ♁} | 735 . 304p 620p
+947p 110p | 44.0 Thornbury {+ ♁} | 704 . 235p 549p
+1005p 130p | 52.2 Meaford, Ont. {+ ♁} | e645 . †215p §530p
+PM PM | ^ ARRIVE] [LEAVE | AM . PM PM
+
+[table 138] Parkhead-Wiarton.
+at: 0.43 0.83 0.79 0.945
+date: 1948-02-29
+clock: Eastern
+cols: 337 341 | 336 338
+kind 337,341,336,338 = Mixed
+PM AM | ^ LVE.] (E. T.) [ARR. | PM PM
+†150p †1025 | 0 Parkhead, Ont. {+ ♁} | 1255p 301p
+158p f1030 | 2.4 Hepworth {♁} | f1246p 253p
+208p f1044 | 5.5 Clavering | f1236p f243p
+220p 1055 | 10.0 ar Wiarton, Ont. {+ ♁} lv | †1225p †230p
+PM AM | ^ | PM PM
+
+[table 141] Stevensville-Jarvis.
+at: 0.78 0.69 0.96 0.79
+cols: -
+note #1 = Freight Service only.
+. | 0 Stevensville
+. | 9.4 Welland Junc.
+. | 34.6 Canfield Junc.
+. | 40.8 Cayuga
+. | 54.4 Jarvis, Ont.
+
+[table 142] Zephyr-Sutton.
+at: 0.78 0.79 0.96 0.85
+cols: -
+note #1 = Freight Service only.
+. | 0 Zephyr, Ont
+. | 8.9 Sutton, Ont
