@@ -1,0 +1,165 @@
+format: 2
+page: bus_0184
+printed: 180
+kind: timetable
+company: Southeastern Greyhound Lines
+text: Tables 284-293; All Times Shown Are Standard Time
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+f = Flag stop. Stops to pick up and discharge passengers.
+X = Daily except Saturdays and Sundays.
+ExS = Daily except Sundays.
+Sat. = Saturdays only.
+SS = Saturdays and Sundays only.
+# = Rest stop.
+‖ = Meal stop.
+(93) = Kentucky-Virginia Stages.
+(96) = Hazard-Jenkins Bus Line.
+
+[table 284] Lexington-West Liberty-Paintsville-Pikeville
+at: 0.04 0.08 0.45 0.63
+date: 1947-05-01
+clock: Central (CT); Eastern from Salyersville (ET)
+cols: - - - - - | - - - -
+days: Dly Dly X Dly Dly | X Dly Dly Dly
+AM PM PM PM AM | ^ DN / UP | AM AM PM PM
+. 500p 330p 1201p 700 | 0 lv Lexington, Ky. {▲} (CT) ar | 730 1115 430p 910p
+. 535p 430p 1235p 735 | 18 Winchester {▲} | 645 1040 355p 835p
+. 610p 500p 110p 810 | 34 Mt. Sterling {▲} | 615 1005 320p 800p
+. 621p 512p 122p 822 | 40 Camargo {▲} | 602 952 307p 749p
+. 625p 516p 126p 826 | 42 Jeffersonville | 558 948 303p 745p
+. 650p 545p 155p 855 | 56 Frenchburg {▲} | 530 920 235p 720p
+. f . f f | 61 Meriba | . f f f
+. 706p . 213p 913 | 65 Wellington | . 902 217p 704p
+. 715p . 223p 923 | 70 Ezel | . 852 207p 655p
+. f . f f | 78 Grassy Creek | . f f f
+. 742p . 255p 955 | 86 ar West Liberty {▲} lv | . 820 135p 628p
+. 757p . 310p 1010 | 86 lv West Liberty {▲} ar | . 805 120p 613p
+. f . f f | 95 White Oak | . f f f
+. 821p . 335p 1035 | 99 Bloomington | . 740 1255p 549p
+. f . f f | 103 Elsie | . f f f
+. 837p . 355p 1055 | 109 Salyersville {▲} (CT) | . 720 1235p 533p
+. 937p . 455p 1155 | 109 Salyersville {▲} (ET) | . 820 135p 633p
+. f . f f | 114 Falcon | . f f f
+. 952p . 511p 1211p | 118 Oil Springs | . 803 118p 618p
+. f . f f | 125 Staffordsville | . f f f
+. 1010p . 530p 1230p | 128 ar Paintsville {▲} lv | . 745 100p 600p
+---
+550 1015p . 545p 1235p | 0 lv Paintsville (93) ar | . 740 1155 450p
+625 1045p . 615p 110p | 14 Prestonsburg | . 710 1125 415p
+645 1105p . 635p 130p | 23 Allen | . 645 1105 355p
+735 1150p . 720p 220p | 44 ar Pikeville (93) (ET) lv | . 550 1010 305p
+
+[table 291] Lexington-Hazard-Jenkins
+at: 0.46 0.08 0.96 0.65
+date: 1948-01-28
+clock: Central (CT); Jenkins Eastern (ET)
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+PM PM PM AM AM | ^ READ DOWN / READ UP | AM PM PM PM PM
+1130p 630p 1230p 830 245 | 0 lv Lexington, Ky. {▲} (CT) ar | 1020 150p 425p 750p 1150p
+1200 705p 105p 905 315 | 18 Winchester {▲} | 945 115p 350p 715p 1115p
+1237 742p 142p 942 352 | 37 Clay City {▲} | 908 1238p 313p 638p 1038p
+1247 752p 152p 952 402 | 42 Stanton {▲} | 858 1228p 303p 628p 1028p
+1259 804p 204p 1004 414 | 48 Bowen {▲} | 846 1216p 251p 616p 1016p
+111 816p 216p 1016 426 | 54 Slade | 834 1204p 239p 604p 1004p
+127 832p 232p 1032 442 | 63 Pine Ridge | 817 1147 222p 547p 947p
+135 840p 240p 1040 450 | 67 ar Campton {▲} lv | 810 1140 215p 540p 940p
+135 855p 255p 1040 450 | 67 lv Campton {▲} ar | 755 1125 215p 525p 940p
+145 905p 305p 1050 500 | 72 Stillwater | 745 1115 205p 515p 930p
+203 923p 323p 1108 518 | 81 Wilhurst {▲} | 727 1057 147p 457p 912p
+230 950p 350p 1135 545 | 95 ar Jackson {▲} lv | 700 1030 120p 430p 845p
+230 950p 350p 1150 600 | 95 lv Jackson {▲} ar | 700 1030 100p 430p 830p
+236 956p 356p 1156 606 | 98 Quicksand | 654 1024 1254p 424p 824p
+252 1012p 412p 1212p 622 | 105 Lost Creek | 638 1008 1238p 408p 808p
+312 1032p 432p 1232p 642 | 116 Buckhorn | 618 948 1218p 348p 748p
+342 1102p 502p 102p 712 | 131 Dwarf {▲} | 548 918 1148 318p 718p
+352 1112p 512p 112p 722 | 136 Duane {▲} | 538 908 1138 308p 708p
+400 1120p 520p 120p 730 | 140 ar Hazard {▲} (CT) lv | 530 900 1130 300p 700p
+---
+530 . 530p 300p 815 | 0 lv Hazard {▲} (96) (CT) ar | . 825 1110 210p 525p
+655 . 655p 425p 940 | 37 Whitesburg | . 700 945 1245p 400p
+900 . 855p 625p 1140 | 55 ar Jenkins (96) (ET) lv | . 700 945 1245p 400p
+
+[table 290] Knoxville-Rockwood-Oak Ridge-Crossville-Sparta-McMinnville-Nashville
+at: 0.03 0.32 0.96 0.625
+date: 1947-09-28
+cols: - - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS | Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM PM PM AM AM AM AM AM AM AM AM AM | ^ READ DOWN / READ UP | AM AM AM PM PM PM PM PM PM . PM PM PM AM AM AM
+1130p 900p 630p 500p 400p 215p 100p 1130 1030 900 745 630 500 315 1245 . | lv Knoxville, Tenn. {▲} ar | 640 850 1130 125p 220p 450p 635p 759p 840p . 1010p 1159p 1155p 210 410 550
+1140p 910p 640p ↓ 410p 225p 110p ↓ 1040 910 ↓ 640 510 325 ↓ . | Bearden | 629 836 1119 ↑ 209p 429p 624p ↑ 829p . 1000p ↑ 1145p 159 359 ↑
+1154p 924p 654p ↓ 426p 241p 126p ↓ 1056 926 ↓ 654 526 339 ↓ . | Farragut | 616 820 1104 ↑ 154p 424p 609p ↑ 814p . 946p ↑ 1131p 146 346 ↑
+1214 944p 714p ↓ 448p 303p 148p ↓ 1118 948 ↓ 714 548 359 ↓ . | Oral | 556 759 1042 ↑ 132p 402p 547p ↑ 752p . 927p ↑ 1112p 126 326 ↑
+1221 951p 721p ↓ 455p 310p 155p ↓ 1125 955 ↓ 721 555 406 ↓ . | Midway | 549 752 1035 ↑ 125p 355p 540p ↑ 745p . 921p ↑ 1106p 119 319 ↑
+1230 1000p 730p ↓ 505p 320p 205p ↓ 1135 1005 ↓ 730 605 415 ↓ . | Kingston {▲} | 540 743 1025 ↑ 115p 345p 530p ↑ 735p . 912p ↑ 1057p 110 310 ↑
+↓ ↓ ↓ 540p ↓ ↓ ↓ 1210p ↓ ↓ 825 ↓ ↓ ↓ 125 . | Clinton {▲} | ↑ ↑ ↑ 1245p ↑ ↑ ↑ 720p ↑ . ↑ 1120p ↑ ↑ ↑ 510
+↓ ↓ ↓ 605p ↓ ↓ ↓ 1230p ↓ ↓ 845 ↓ ↓ ↓ 145 . | Oak Ridge {▲} | ↑ ↑ ↑ 1225p ↑ ↑ ↑ 700p ↑ . ↑ 1100p ↑ ↑ ↑ 450
+↓ ↓ ↓ 625p ↓ ↓ ↓ 1250p ↓ ↓ 905 ↓ ↓ ↓ 205 . | Oliver Springs | ↑ ↑ ↑ 1205p ↑ ↑ ↑ 643p ↑ . ↑ 1042p ↑ ↑ ↑ 430
+↓ ↓ ↓ 650p ↓ ↓ ↓ 115p ↓ ↓ 930 ↓ ↓ ↓ 230 . | Harriman {▲} | ↑ ↑ ↑ 1140 ↑ ↑ ↑ 620p ↑ . ↑ 1018p ↑ ↑ ↑ 405
+1239 1009p 739p 700p 514p 329p 214p 125p 1144 1014 940 739 614 423 239 . | Harriman X Rds. | 530 734 1015 1130 105p 335p 520p 610p 725p . 904p 1009p 1049p 100 300 355
+1252 1022p 752p 715p 527p 345p 227p 140p 1157 1027 955 752 627 437 252 . | ar Rockwood {▲} lv | 515 720 1000 1115 1250p 320p 505p 555p 710p . 850p 955p 1035p 1245 245 340
+1255 1025p 755p 720p 530p 345p 230p 140p 1159 1030 1000 755 630 439 255 . | lv Rockwood {▲} ar | 515 715 955 1115 1248p 315p 503p 555p 708p . 850p 955p 1035p 1245 245 340
+105 1035p 805p 730p 540p 355p 240p 150p 1210p 1040 1010 805 640 449 303 . | Westel | 507 705 945 1105 1239p 309p 454p 547p 659p . 842p 947p 1027p 1237 237 332
+115 1045p 815p 740p 550p 405p 250p 200p 1220p 1050 1020 815 650 458 311 . | Ozone | 459 656 936 1056 1231p 301p 446p 539p 651p . 834p 939p 1019p 1229 229 324
+122 1052p 822p 747p 557p 412p 257p 207p 1227p 1057 1027 822 657 504 317 . | Crab Orchard | 452 649 929 1049 1224p 254p 439p 532p 644p . 827p 932p 1012p 1222 222 317
+131 1101p 831p 756p 606p 421p 306p 216p 1236p 1106 1036 831 707 512 327 . | Dorton | 443 639 919 1039 1214p 244p 429p 523p 634p . 818p 923p 1003p 1213 213 308
+140 1110p 840p 805p 615p 430p 315p 225p 1245p 1115 1045 840 715 521 335 . | lv Crossville {▲} lv | 435 630 910 1030 1205p 235p 420p 515p 625p . 810p 915p 955p 1205 205 300
+155 1125p 855p 820p 640p 445p 330p 250p 110p 1140 1100 855 740 535 350 . | lv Crossville {▲} ar | 415 605 855 1010 1140 220p 355p 500p 600p . 755p 855p 940p 1150p 145 245
+204 1134p 904p 829p 649p 454p 339p 259p 119p 1149 1108 904 749 543 359 . | Pomona | 406 556 846 1001 1131 211p 346p 451p 551p . 746p 846p 931p 1141p 136 236
+212 1142p 912p 837p 657p 502p 347p 307p 127p 1157 1116 912 757 551 407 . | Pleasant Hill | 358 548 838 953 1123 203p 338p 443p 543p . 737p 838p 923p 1133p 128 228
+226 1156p 926p 851p 711p 516p 401p 321p 141p 1211p 1128 926 811 603 421 . | De Rossett | 344 535 825 939 1109 149p 324p 329p 529p . 724p 824p 909p 1119p 114 215
+231 1201 931p 856p 716p 521p 406p 326p 146p 1216p 1133 931 816 608 426 . | Bon Air | 339 530 820 934 1104 144p 319p 424p 524p . 719p 819p 904p 1114p 109 210
+245 1215 945p 910p 730p 535p 420p 340p 200p 1230p 1145 945 830 620 440 . | Sparta {▲} | 325 515 805 920 1050 130p 305p 410p 510p . 705p 805p 850p 1100p 1255 155
+257 1227 957p 922p 742p 547p 432p 352p 212p 1242p 1157 957 842 631 452 . | Doyle {▲} | 312 502 752 907 1037 117p 252p 354p 457p . 652p 752p 837p 1047p 1242 142
+304 1234 1004p 929p 749p 554p 439p 359p 219p 1249p 1204p 1004 849 637 459 . | Quebec | 305 455 745 900 1030 110p 245p 347p 450p . 645p 745p 830p 1040p 1235 135
+312 1242 1012p 937p 757p 602p 447p 407p 227p 1257p 1212p 1012 856 644 507 . | Rock Island {▲} | 258 448 738 853 1023 103p 238p 339p 443p . 638p 738p 823p 1033p 1228 128
+315 1245 1015p 940p 800p 605p 450p 410p 230p 100p 1215p 1015 859 647 510 . | Campaign | 254 444 734 849 1019 1259p 234p 335p 439p . 634p 734p 819p 1029p 1224 124
+335? 105 1035p 1000p 820p 625p 510p 430p 250p 120p 1235p 1035 918 705 530 . | ar McMinnville {▲} lv | 235 425 715 830 1000 1240p 215p 315p 420p . 615p 715p 800p 1010p 1205 105
+345 115 1045p 1010p 835p 640p 535p 445p 305p 135p 1255p 1055 930 725 555 530 | lv McMinnville {▲} ar | 225 420 650 815 945 1215p 200p 300p 405p 520p 600p 700p 750p 955p 1155p 102
+359 129 1059p 1024p 849p 655p 550p 500p 320p 150p 110p 1110 945 739 610 545 | Centertown | 212 407 637 759 930 1159 144p 244p 349p 506p 545p 645p 737p 942p 1142p 1249
+408 138 1108p 1033p 858p 659p 559p 509p 329p 159p 119p 1119 954 748 619 554 | Leona | 203 358 628 751 921 1151 136p 236p 341p 457p 536p 636p 728p 933p 1133p 1240
+416 146 1116p 1041p 906p 713p 608p 518p 338p 208p 128p 1128 1003 756 628 603 | Woodbury {▲} | 154 349 619 740 910 1140 125p 225p 330p 448p 525p 625p 719p 924p 1124p 1232
+427 157 1127p 1052p 917p 725p 620p 530p 350p 220p 140p 1140 1015 807 640 615 | Readyville | 143 338 608 729 859 1129 114p 214p 317p 436p 514p 614p 708p 913p 1113p 1222
+433 203 1136p 1101p 923p 732p 627p 537p 357p 227p 147p 1147 1022 813 647 622 | Kittrell | 137 332 602 723 853 1123 108p 208p 310p 429p 508p 608p 702p 907p 1107p 1216
+445 215 1145p 1110p 935p 745p 640p 550p 410p 240p 159p 1155 1035 825 700 640 | Murfreesboro {▲} | 125 320 550 710 840 1110 1255p 155p 255p 416p 455p 555p 650p 855p 1055p 1205
+504 234 1204 1129p 954p 814p 659p 619p 429p 259p 216p 1214p 1054 844 719 715 | Smyrna {▲} | 106 303 533 651 821 1051 1236p 136p 236p 356p 436p 536p 633p 836p 1036p 1148p
+524 254 1224 1149p 1014p 834p 719p 639p 449p 319p 233p 1234p 1114 904 739 730 | Una | 1245 245 515 630 800 1030 1215p 115p 215p 338p 415p 515p 615p 815p 1015p 1130p
+540 310 1240 1205 1030p 840p 735p 645p 505p 335p 250p 1250p 1130 920 755 750 | ar Nashville, Tenn. {▲} lv | 1230 230 500 615 745 1015 1200p 100p 200p 315p 400p 500p 600p 800p 1000p 1115p
+[note] MISPRINT? table 290, eighth column read up (PM), De Rossett: printed 329 between 443 above... going up 424 and 451; 429 is surely meant.
+[note] table 290, first column, McMinnville departure: the figure is damaged in print (325 or 335).
+
+[table 293] Cincinnati-Falmouth-Cynthiana-Paris-Lexington
+at: 0.03 0.63 0.95 0.80
+date: 1947-08-01
+clock: Eastern (ET) to Falmouth; Central (CT) from Antioch
+▬ (heavy bar) = a trip ends here and a new one begins below
+← = curved arrow: the trip goes on in the column to the left
+note 3 = From Carlisle (printed sideways down the column)
+note 4,5 = From Maysville (printed sideways down the column)
+note 9 = From Maysville (printed sideways down the column)
+note #1 = To Carlisle (printed sideways down the column)
+note #4,#6,#10 = To Maysville (printed sideways down the column)
+cols: - - - - - - - - - - - | - - - - - - - - - - - -
+days: Dly Dly ExS Dly Dly Dly Sun Dly Dly ExS ExS | ExS Dly Dly Dly Dly Dly X Dly Sat. Dly Dly SS
+PM PM PM PM PM AM AM AM AM AM AM | ^ READ DOWN / READ UP | AM AM AM AM PM PM PM PM PM PM PM PM
+545p 545p . . . 1100 . 730 . . 600 | lv Cincinnati, O. {▲} (ET) ar | 719 720 1055 . 330p . . 755p . . . .
+553p 553p . . . 1108 . 738 . . 608 | Covington, Ky. {▲} | 711 712 1047 . 322p . . 747p . . . .
+618p ↓ . . . 1133 . ↓ . . 633 | Independence | 646 ↑ 1022 . ↑ . . 722p . . . .
+624p ↓ . . . 1139 . ↓ . . 639 | Nicholson | 640 ↑ 1016 . ↑ . . 716p . . . .
+640p ↓ . . . 1155 . ↓ . . . | Fiskburg | . ↑ 1000 . ↑ . . 700p . . . .
+↓ 600p . . . ↓ . 745 . . . | Newport Ky. | . 705 ↑ . 315p . . ↑ . . . .
+↓ 607p . . . ↓ . 752 . . . | Ft. Thomas | . 658 ↑ . 308p . . ↑ . . . .
+↓ 620p . . . ↓ . 805 . . . | Alexandria | . 645 ↑ . 255p . . ↑ . . . .
+↓ 630p . . . ↓ . 815 . . . | Claryville | . 635 ↑ . 245p . . ↑ . . . .
+↓ 640p . . . ↓ . 825 . . . | Grants Lick {▲} | . 625 ↑ . 235p . . ↑ . . . .
+↓ 655p . . . ↓ . 840 . . . | Butler {▲} | . 610 ↑ . 220p . . ↑ . . . .
+659p 705p . . . 1214p . 850 . . . | Greenwood | . 600 941 . 210p . . 641p . . . .
+705p 710p . . . 1220p . 855 . . . | Bethel | . 555 935 . 205p . . 635p . . . .
+#715p 720p . . . #1230p . 905 . . ▬ | ar Falmouth {▲} (ET) lv | . 545 925 . 155p . . 625p . . . .
+726p ← . . . 1241p . 916 . . ExS | lv Falmouth {▲} (ET) ar | ▬ . #914 . 144p . . #614p . . . .
+643p . . . . 1158 . 833 . . AM | Antioch (CT) | ExS . 757 . 1227p . . 457p . . . .
+700p . . . . 1215p 1015 850 . . 600 | Cynthiana {▲} | AM . 740 . 1210p . . 440p . . 655p 1010p
+735p . 555p 455p 105p 1250p 1050 925 945 710 640 | Paris {▲} | 435 . 705 825 1135 1255p 355p 410p 455p 455p 620p 935p
+810p . 630p 530p 145p 125p 1125 1000 925 750 715 | ar Lexington Ky. {▲} (CT) lv | 400 . 630 745 1100 1215p 315p 330p 415p 415p 545p 900p
