@@ -1,0 +1,180 @@
+format: 2
+page: bus_0537
+printed: 533
+kind: timetable
+company: Short Way Lines
+text: J. E. Brown, General Manager, Somerset, Ky.
+text: Central Time
+
+[signs]
+Dly = Daily
+ExS = Daily except Sunday. No interline tickets accepted.
+k = Saturday only.
+X = Service between Albany, Ky. and Wolf Creek Dam temporarily discontinued.
+f = flag stop ? not explained
+▲ (small triangle before a station name) = ? not explained
+▬ = heavy black bar in a column
+(1) = Hazard-Jenkins Line (table 3280); Southeastern Greyhound Lines (table 3282)
+(2) = Central Trailways (table 3282)
+
+[note] A. M. time (12 00 midnight to 11 59 noon) is shown in light face type. P. M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[skipped] Map of Short Way Lines (with connecting carriers)
+
+[table 3282] Louisville-Bardstown-Somerset-Sparta-Knoxville Division
+at: 0.51 0.09 0.96 0.325
+date: 1948-06-17
+clock: Central
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+note #1,#2,#3,#4,#5,#6,#7,#8 = (1)-Southeastern Greyhound Lines. (2)-Central Trailways. (printed sideways beside the table)
+PM PM PM AM | ^ READ DOWN / READ UP | AM AM AM PM
+. 1230p . . | 0 lv Louisville, Ky. {(1)} ar | . 1159 . .
+. 150p . . | 38 ar Bardstown {(1)} lv | . 1040 . .
+---
+. 200p . . | 0 lv Bardstown {▲} ar | . 1035 . .
+. 225p . . | 17 Loretto | . 1010 . .
+. 245p . . | 24 Saint Mary's | . 950 . .
+. 255p . . | 28 lv Lebanon {▲} ar | . 940 . .
+. 315p . . | 37 Bradfordsville | . 920 . .
+. 355p . . | 58 Liberty {▲} | . 840 . .
+. 505p . . | 92 ar Somerset {▲} lv | . 730 . .
+545p . 200p 545 | 92 lv Somerset {▲} ar | 720 . 1010 515p
+605p . 220p 605 | 101 Burnside {▲} | 705 . 950 455p
+620p . ↓ ↓ | 107 Sloans Valley | 650 . ↑ ↑
+710p . 300p 650 | 122 Monticello {▲} | 600 . 910 415p
+. . 345p 735 | 146 Albany {▲} | . . 820 330p
+. . 353p 743 | 153 ar Wheel Cafe, Ky. lv | . . 812 322p
+. . 408p 753 | 152 lv Wheel Cafe, Ky. ar | . . 757 257p
+. . 410p 755 | 153 Static, Tenn. | . . 755 255p
+. . 420p 805 | 159 Byrdstown {▲} | . . 745 245p
+. . 510p 900 | 181 Livingston {▲} | . . 650 150p
+. . 600p 950 | 201 ar Cookeville {▲} ar | . . 600 100p
+. . 635p ↓ | 219 ar Sparta, Tenn. {▲} lv | . . 525 ↑
+---
+. . 930p 1020 | 0 lv Cookeville {(2)} lv | . . 230 1225p
+. . 1145p 1250p | 83 ar Nashville, Tenn. {(2)} lv | . . 1215 950
+---
+. . 800p 300p | lv Cookeville, Tenn. {(2)} ar | . . 410 1020
+. . 1245 700p | ar Knoxville, Tenn. {(2)} lv | . . 115 720
+
+[table 3280] Hazard-Somerset-Glasgow-Jamestown Division
+at: 0.04 0.33 0.57 0.53
+date: 1948-06-17
+clock: Central
+cols: - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+= (1)-Hazard-Jenkins Line. k-Saturday only.
+PM PM PM PM AM AM AM | ^ READ DOWN / READ UP | AM AM AM PM PM PM PM
+530p . 100p . 845 . . | 0 lv Hazard, Ky. {(1)} ar | 745 1130 . 430p . . .
+630p . 205p . 950 . . | 24 Hyden, Ky. {(1)} | 645 1025 . 320p . . .
+---
+550p 355p 305p 1200p 1045 730 . | 56 lv Manchester, Ky. {▲} ar | 730 920 1145 215p 355p 530p .
+630p 450p 350p 1245p 1125 815 . | 79 ar London {▲} lv | 645 835 1100 130p 310p 445p .
+. . 400p . 1130 630 . | 79 lv London {▲} ar | . 835 . 125p . 655p .
+. . 510p . 1240p 740 . | 112 ar Somerset {▲} lv | ▬ 730 . 1220p . 550p .
+. . 530p . 110p 900 k530 | 112 lv Somerset {▲} ar | k730 725 . 1125 . 545p .
+. . 635p . 215p 1005 k630 | 142 ar Russell Springs {▲} | k630 615 . 1020 . 445p .
+. . 645p . ↓ 1015 605 | 147 Jamestown, Ky. {▲} | ▬ 605 . ↑ . 435p 645p
+. . . . 215p 1030 700 | 142 lv Russell Springs {▲} ar | . . . 1020 . 425p 615p
+. . . . 235p 1055 725 | 156 Columbia {▲} | . . . 955 ▬ 400p 550p
+. . . . 325p 1145 805 | 179 Edmonton {▲} | . . . 905 . 315p 510p
+. . . . 405p 1220p 845 | 198 ar Glasgow {▲} lv | . . . 825 [Dly_AM] 240p 430p
+. . . . 520p 120p 1030 | 198 lv Glasgow {▲} ar | . . . 745 1020 215p .
+. . . . 640p 255p 1150 | 236 Burkesville | . . . 620 900 1255p .
+. . . . . 330p . | 253 Albany | . . . . 818 . .
+. . . . . 338p . | 258 ar Rainbow Inn, Ky. lv | . . . . 810 . .
+. . . . . 403p . | 258 lv Rainbow Inn, Ky. ar | . . . . 747 . .
+. . . . . 405p . | 259 Static, Tenn. | . . . . 745 . .
+. . . . . 455p . | 278 ar Jamestown, Tenn. {▲} lv | . . . . 700 . .
+
+[table 3283] Mt. Vernon, Ky.-Oneida, Tenn. Division
+at: 0.58 0.325 0.96 0.44
+date: 1948-06-17
+clock: Central
+cols: - - | - -
+days: ExS ExS | ExS ExS
+PM AM | ^ DOWN / UP | AM PM
+115p . | 0 lv Mt. Vernon, Ky. {▲} ar | 1105 .
+130p . | 7 Brodhead {▲} | 1050 .
+145p 630 | 14 lv Quail ar | 1030 615p
+205p 655 | 20 Bandy | 1010 555p
+245p 735 | 35 ar Somerset {▲} lv | 935 520p
+435p 1030 | 35 lv Somerset {▲} ar | 855 225p
+455p 1050 | 44 Burnside {▲} | 835 205p
+545p 1140 | 68 Whitley City {▲} | 745 115p
+550p 1145 | 70 Stearns {▲} | 740 110p
+600p 1155 | 75 Pine Knot, Ky. | 730 100p
+615p 1210p | 82 Winfield, Tenn. | 715 1245p
+630p 1225p | 88 ar Oneida, Tenn. {▲} lv | 700 1230p
+
+[table 3284] Danville-Glasgow Division
+at: 0.58 0.44 0.96 0.54
+date: 1948-06-17
+clock: Central
+cols: - | -
+days: Dly | Dly
+AM | ^ READ DOWN / READ UP | PM
+800 | 0 lv Danville, Ky. ar | 420p
+820 | 9 Perryville | 400p
+850 | 26 Springfield | 330p
+905 | 35 Lebanon | 315p
+945 | 54 Campbellsville | 235p
+1005 | 64 Greensburg | 215p
+1055 | 89 Edmonton | 125p
+1135 | 108 ar Glasgow, Ky. lv | 1245p
+
+[table 3281] Albany-Russell Springs-Liberty-McKinney-Danville
+at: 0.04 0.53 0.49 0.67
+date: 1948-06-17
+clock: Central
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+= X-Service between Albany, Ky. and Wolf Creek Dam temporarily discontinued.
+PM AM AM | ^ READ DOWN / READ UP | AM PM PM
+. . . | 0 Albany, Ky. {X} | . . .
+. . . | 20 Wolf Creek Dam {X} | . . .
+---
+. . 605 | 32 lv Jamestown, Ky. ar | . . 645p
+. . 635 | 37 Russell Springs | . . 630p
+. . 700 | 49 Dunnville | . . 610p
+230p 1030 720 | 60 lv Liberty ar | 1025 105p 550p
+245p ↓ 735 | 67 Yosemite | 1010 ↑ 535p
+250p ↓ 740 | 68 Middleburg | 1005 ↑ 530p
+300p ↓ 750 | 73 Mt. Salem | 955 ↑ 515p
+310p ↓ 800 | 77 McKinney | 945 ↑ 510p
+320p ↓ 810 | 80 Turnerville | 935 ↑ 500p
+↓ 1045 ↓ | Kidds Store | ↑ 1250p ↑
+330p 1055 820 | 85 Houstonville | 925 1240p 450p
+355p 1120 845 | 99 ar Danville lv | 900 1215p 425p
+
+[table 3285] Glasgow-Horse Cave Division
+at: 0.51 0.545 0.96 0.61
+date: 1948-06-17
+clock: Central
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+PM PM PM AM AM AM | ^ READ DOWN / READ UP | AM AM PM PM PM PM
+525p 315p 110p 1115 910 645 | 0 lv Glasgow, Ky. {▲} ar | 755 1030 110p 235p 435p 650p
+555p 345p 140p 1145 940 715 | 12 Cave City {▲} | 725 1000 1240p 205p 405p 620p
+600p 350p 145p 1150 945 720 | 16 ar Horse Cave, Ky. {▲} lv | 720 955 1235p 200p 400p 615p
+
+[table 3286] Bowling Green-Leitchfield
+at: 0.04 0.69 0.49 0.82
+date: 1948-02-28
+clock: Central
+company: Bales Bus Lines
+cols: - - | - -
+days: ExS ExS | ExS ExS
+= H. P. Bales, Manager, Bowling Green, Ky.
+note #1,#2,#3,#4 = ExS-Daily except Sunday. No interline tickets accepted.
+PM AM | ^ READ DOWN / READ UP | AM PM
+230p 700 | lv Bowling Green, Ky. {Greyhound Bus Sta.} ar | 1020 600p
+f f | Chalybeate | f f
+f f | Rhoda | f f
+315p 745 | Brownsville | 930 510p
+f f | Lindseyville | f f
+330p 800 | Sweden | 915 455p
+f f | Bee Spring | f f
+f f | Annetta | f f
+f f | Meredith | f f
+410p 840 | ar Leitchfield, Ky. lv | 840 415p

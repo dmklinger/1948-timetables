@@ -1,0 +1,173 @@
+format: 2
+page: bus_0538
+printed: 534
+kind: timetable
+company: Central Alabama Coaches
+text: E. G. Guthrie, Owner, 1001 Broad St., Selma, Ala.
+text: Central Standard Time
+
+[signs]
+Dly = Daily
+ExS = Daily except Sunday.
+Sun = Sunday
+▲ (small triangle before a station name) = Agency stations to which baggage may be checked.
+# = ? not explained
+(1) = Southeastern Greyhound Line (table 3302); Short Way Lines (table 3308)
+(2) = Capital Motor Lines
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[note] Warning! It is dangerous to ignore foot notes and reference marks.
+
+[table 3300] Tuscaloosa-Greensboro-Selma-Montgomery
+at: 0.04 0.085 0.45 0.25
+date: 1948-05-20
+clock: Central Standard
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM PM AM | ^ DOWN / UP | AM AM PM PM
+600p . 1230p 600 | lv Tuscaloosa, Ala. {▲} ar | 900 . 220p 820p
+620p . 1250p 620 | Hull | 840 . 200p 800p
+630p . 100p 630 | Moundville | 830 . 142p 742p
+642p . 112p 642 | Havana Jct. | 815 . 130p 730p
+647p . 117p 647 | Martin's Store | 810 . 125p 725p
+↓ 230p ↓ ↓ | Eutaw {▲} | ↑ 1030 ↑ ↑
+700p 305p 130p 700 | Akron | 800 950 115p 715p
+710p 320p 140p 710 | Wedgeworth | 750 935 105p 705p
+715p 330p 150p 720 | Sawyerville | 745 930 100p 700p
+725p 335p 155p 725 | Melton | 740 920 1250p 650p
+735p 350p 205p 735 | Greensboro {▲} | 730 910 1240p 640p
+815p 430p 245p 815 | Marion {▲} | 650 830 1200p 600p
+830p 445p 300p 830 | Sprott | 635 810 1145 545p
+840p 455p 310p 840 | Fuller's Store | 630 800 1135 535p
+850p 505p 320p 850 | Felix | 625 750 1125 525p
+915p 530p 345p 915 | ar Selma, Ala. {▲} lv | 600 730 1100 500p
+---
+1030p 1030p 428p 1007 | lv Selma, Ala. {(2)} ar | . 715 1055 437p
+1145p 1145p 530p 1130 | ar Montgomery, Ala. {(2)} lv | . 600 910 315p
+
+[table 3302] Selma-Luverne-Troy-Dothan
+at: 0.45 0.095 0.71 0.25
+date: 1948-03-20
+clock: Central Standard
+cols: - - | - -
+days: Dly Dly | Dly Dly
+= (1)-Southeastern Greyhound Line
+PM AM | ^ DOWN / UP | AM PM
+200p 630 | lv Selma, Ala. ar | 1025 600p
+230p 710 | Richmond | 945 520p
+240p 720 | Ackerville | 935 500p
+305p ↓ | Camden {#} | 905 ↑
+330p 735 | Oak Hill | 825 445p
+345p 750 | Pine Apple | 810 430p
+350p 800 | Awin {#} | 800 420p
+430p 850 | Greenville | 720 345p
+515p 940 | Rutledge | 630 250p
+525p 950 | Luverne {#} | 625 245p
+610p 1030 | ar Troy {#} lv | 545 200p
+---
+730p 1030 | lv Troy {(1)} ar | 503 112p
+927p 1227p | ar Dothan, Ala. {(1)} lv | 315 1110
+
+[table 3301] Butler-Linden-Selma-Montgomery
+at: 0.04 0.25 0.45 0.42
+date: 1948-05-20
+clock: Central Standard
+cols: - - | - -
+days: Dly Dly | Dly Dly
+note #1,#2,#3,#4 = (2)-Capital Motor Lines. ▲-Agency stations to which baggage may be checked. (printed sideways beside the table)
+PM AM | ^ DOWN / UP | PM AM
+100p 630 | lv Butler, Ala. {▲} ar | 805p 1100
+135p 700 | Nanafalia | 735p 1020
+200p 730 | Myrtlewood | 710p 955
+225p 800 | Linden {▲} | 645p 930
+250p 830 | Thomaston {▲} | 620p 905
+300p 835 | Consul | 605p 855
+↓ ↓ | Sweetwater {▲} | ↑ ↑
+↓ ↓ | Dixon Mills | ↑ ↑
+↓ ↓ | Magnolia | ↑ ↑
+↓ ↓ | Lamison | ↑ ↑
+↓ ↓ | Flatwood | ↑ ↑
+↓ ↓ | Catherine | ↑ ↑
+310p 850 | Gastonburg | 545p 840
+320p 855 | Alberta | 540p 830
+340p 905 | Safford | 530p 820
+400p 920 | Orrville {▲} | 515p 800
+425p 950 | ar Selma {▲} lv | 445p 730
+---
+428p 1007 | lv Selma {(2)} ar | 437p 715
+550p 1130 | ar Montgomery, Ala. {(2)} lv | 315p 600
+
+[table 3305] Jenkins-Whitesburg-Hazard
+at: 0.04 0.465 0.96 0.575
+date: 1948-05-04
+clock: Standard; Jenkins Eastern, Neon to Hazard Central
+company: Hazard-Jenkins Line, Inc.
+cols: - - - - - - - - - - | - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+= T. A. Prather, General Manager, Hazard, Ky.
+= All Times Shown Are Standard Time
+PM PM PM PM PM AM AM AM AM AM | ^ READ DOWN / READ UP | AM AM AM PM PM PM PM PM PM PM
+700p 530p 400p 300p 200p 1245p 1100 945 900 700 | lv Jenkins, Ky. {▲ (ET)} ar | 900 1055 1140 120p 225p 340p 525p 625p 725p 855p
+625p 430p 325p 230p 125p 1210p 1030 910 830 625 | Neon {(CT)} | 725 925 1010 1155 1255p 210p 355p 455p 555p 725p
+635p 440p 335p 240p 135p 1220p 1040 920 840 635 | Millstone | 715 915 1000 1145 1245p 200p 345p 445p 545p 715p
+655p 525p 355p 255p 155p 1240p 1055 940 855 655 | ar Whitesburg {▲} lv | 700 900 945 1140 1230p 145p 330p 430p 530p 705p
+700p . 400p . 200p 1245p . 945 . 700 | lv Whitesburg {▲} ar | 655 . 940 1125 . 140p . 425p . 655p
+715p . 415p . 215p 100p . 1000 . 715 | Blackey Road | 640 . 925 1110 . 125p . 410p . 640p
+735p . 435p . 235p 120p . 1020 . 735 | Fraz. Store | 620 . 905 1050 . 105p . 350p . 620p
+800p . 500p . 300p 145p . 1045 . 800 | Vicco | 555 . 840 1025 . 1240p . 325p . 555p
+815p . 515p . 315p 200p . 1100 . 815 | Jeff | 540 . 825 1010 . 1225p . 310p . 540p
+825p . 525p . 325p 210p . 1110 . 825 | ar Hazard, Ky. {▲ (CT)} lv | 530 . 815 1000 . 1215p . 300p . 530p
+[note] MISPRINT? table 3305, sixth column read down is headed AM but its figures (12 45 to 2 10) are printed bold (PM), and stand between the 11 00 a.m. and 2 00 p.m. columns.
+
+[table 3306] Hazard-Buckhorn Division
+at: 0.04 0.575 0.50 0.67
+date: 1948-05-04
+clock: Standard, Central
+company: Hazard-Jenkins Line, Inc.
+cols: - - - - - - | - - - - - -
+days: Sun ExS ExS Dly ExS ExS | Dly ExS ExS ExS ExS Sun
+PM PM AM AM AM AM | ^ READ DOWN / READ UP | AM PM PM PM PM PM
+300p 100p 1100 700 600 . | lv Buckhorn, Ky. ar | 1100 1220p 400p 600p . 800p
+330p 130p 1130 730 630 500 | Chavies | 1030 1200p 330p 530p 700p 730p
+350p 150p 1150 750 650 520 | Krypton | 1010 1140 310p 510p 640p 710p
+410p 210p 1210p 810 710 540 | Busy | 950 1120 250p 450p 620p 650p
+440p 240p 1240p 840 740 605 | Combs | 920 1050 220p 420p 550p 620p
+500p 300p 100p 900 800 625 | ar Hazard, Ky. {▲} lv | 900 1030 200p 400p 530p 600p
+
+[table 3307] Hazard-Whitesburg Division
+at: 0.49 0.575 0.96 0.67
+date: 1948-05-04
+clock: Standard, Central
+company: Hazard-Jenkins Line, Inc.
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ READ DOWN / READ UP | AM PM PM PM
+330p 100p 900 600 | lv Whitesburg, Ky. {▲} ar | 835 1220p 320p 520p
+355p 125p 925 625 | Blackey Road | 810 1155 255p 455p
+415p 145p 945 645 | Carbon Glo. | 750 1135 235p 435p
+420p 150p 950 650 | Blackey | 745 1130 230p 430p
+440p 210p 1010 710 | Leatherwood | 725 1110 210p 410p
+500p 230p 1030 730 | Viper | 705 1050 150p 350p
+505p 235p 1035 735 | Jeff | 700 1045 145p 345p
+520p 250p 1050 750 | ar Hazard, Ky. {▲} lv | 645 1030 130p 330p
+
+[table 3308] Hazard-Hyden-Manchester-Glasgow
+at: 0.04 0.68 0.73 0.81
+date: 1948-05-04
+clock: Standard, Central
+company: Hazard-Jenkins Line, Inc.
+cols: - - - - - - | - - - - - -
+days: Dly ExS Dly ExS Dly ExS | Dly ExS Dly ExS Dly ExS
+= (1)-Short Way Lines. Dly-Daily. ExS-Daily except Sunday.
+PM PM PM AM AM AM | ^ READ DOWN / READ UP | AM AM AM PM PM PM
+530p 300p 100p 1100 845 700 | lv Hazard, Ky. {(CT)} ar | 745 945 1130 215p 420p 515p
+545p 315p 115p 1115 900 715 | Combs | 730 930 1120 200p 405p 500p
+550p 320p 120p 1120 905 720 | Cold Harbor | 725 925 1115 155p 400p 455p
+610p 340p 140p 1140 925 740 | Wooten | 705 905 1055 135p 340p 435p
+630p 400p 200p 1200p 945 800 | ar Hyden, Ky. lv | 645 845 1035 115p 320p 415p
+. . 300p . 1045 . | Manchester {(1)} | . . 930 . 215p .
+. . 345p . 1130 . | ar London {(1)} lv | . . 840 . 130p .
+. . 400p . 1130 . | lv London {(1)} ar | . . 840 . 125p .
+. . 510p . 1240p . | ar Somerset {(1)} lv | . . 730 . 1220p .
+. . . . 110p . | lv Somerset {(1)} ar | . . . . 1125 .
+. . . . 405p . | ar Glasgow, Ky. {(CT) (1)} lv | . . . . 820 .
