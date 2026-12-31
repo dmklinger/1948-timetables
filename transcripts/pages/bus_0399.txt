@@ -1,0 +1,132 @@
+format: 2
+page: bus_0399
+printed: 395
+kind: timetable
+company: Short Way Lines
+text: 4 Round Trips Daily Grand Rapids - Flint. Short Way Lines serves Flint best!
+text: 5 Round Trips Daily Monroe - Flint, via Dundee and Ann Arbor
+
+[signs]
+Dly = Daily
+ExS = Daily except Sunday
+FSS = ? not explained (printed F S S over the column)
+♦ (diamond between hour and minutes) = ? not explained
+● (small circled mark beside a station or between hour and minutes) = ? not explained
+§ (small sign between hour and minutes) = ? not explained
+
+[note] For thru service Toledo - Flint see first Short Way Lines table in this issue.
+
+[table 1455] Grand Rapids - Ionia - St. Johns - Flint
+at: 0.03 0.32 0.39 0.57
+date: 1948-06-16
+cols: 178 1357 1355 1353 1351 | 1350 1352 1354 1356
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM AM | ^ READ DOWN / Run Numbers / READ UP | PM PM AM AM
+. 140p 1015 . . | lv Traverse City (177) ar | 435p 835p 145 .
+. 325p 1201p . . | lv Cadillac ar | 250p 650p 1155p .
+. 415p 1250p ♦700 . | lv Reed City ar | 200p 600p 1105p .
+. 440p 115p ♦725 . | lv Big Rapids ar | 135p 535p 1040p .
+. 515p 150p ♦800 . | lv Howard City ar | 1258p 458p 1005p .
+. 630p 305p ♦915 . | ar Grand Rapids {●} lv | 1145 345p 900p .
+---
+345p 115p 1115 . 440 | lv Ludington (21) ar | 350p 820p 125 125
+730p 335p 115p 835 650 | lv Muskegon ar | 1255p 455p 920p 1105p
+845p 520p 240p 1010 805 | ar Grand Rapids {●} lv | 1140 330p 745p 930p
+---
+945p 645p 310p 1030 805 | lv Gr. Rapids (85) (131) ar | 1010 310p 630p 930p
+1005p 705p 330p 1050 820 | Ada | 955 250p 615p 910p
+1020p 720p 345p 1105 835 | Lowell | 940 235p 600p 855p
+1031p ↓ ↓ ↓ 846 | Saranac | ↑ ↑ ↑ 844p
+1032p 730p 355p 1115 847 | Saranac Jct. | 930 225p 550p 843p
+1045p 745p 410p 1130 900 | ar Ionia lv | 915 210p 535p 830p
+. 745p 410p 1130 900 | lv Ionia ar | 915 210p 535p 830p
+. 755p 420p 1140 910 | Muir | 905 200p 525p 820p
+. 805p 429p 1150 920 | Pewamo | 855 151p 515p 810p
+. 815p 438p 1200p 930 | Fowler | 845 142p 505p 800p
+. 830p 450p 1215p 945 | ar St. Johns lv | 830 130p 450p 745p
+. 830p 450p 1215p 945 | lv St. Johns ar | 830 129p 449p 745p
+. 845p 505p 1230p 1000 | Ovid Jct. | 815 115p 435p 730p
+. 900p 520p 1245p 1015 | Owosso | 800 100p 415p 715p
+. 945p 605p 130p 1100 | ar Flint lv | 710 1215p 330p 630p
+
+[table 1455] Connections at Ionia
+at: 0.03 0.57 0.39 0.64
+date: 1948-06-16
+cols: 178 1357 1355 1353 1351 | 1350 1352 1354 1356
+1125p . . 1205p . | lv Ionia {●} (158) ar | . 210p . .
+1149p . . 1229p . | Sheridan | . 150p . .
+1200 . . 1240p . | Staunton | . 139p . .
+1219 . . 1259p . | Six Lakes | . 120p . .
+157 . . 237p . | Lake City | . 1142 . .
+257 . . 337p . | Kalkaska | . 1040 . .
+413 . . 453p . | East Jordan | . 924 . .
+437 . . 517p . | ar Charlevoix (158) lv | . 900 . .
+
+[table 1455] Connections at St. Johns
+at: 0.03 0.64 0.39 0.74
+date: 1948-06-16
+cols: 178 1357 1355 1353 1351 | 1350 1352 1354 1356
+. 840p 550p 1215p 945 | lv St. Johns {●} (158) ar | 830 1249p 449p 720p
+. 935p 700p 110p 1046 | Alma | 729 1154 354p 609p
+. 1012p 728p 147p 1123 | Mt. Pleasant | 652 1117 317p 532p
+. 1139p 755p 214p 1150 | Clare | 625 1050 250p 505p
+. . . 314p 101p | Prudenville | . . 145p 401p
+. . . 403p . | Grayling | . . 1246p .
+. . . 446p . | Gaylord | . . 1203p .
+. . . 552p . | Petoskey | . . 1103 .
+. . . 655p . | Mackinaw City | . . 1000 .
+. . . 830p . | St. Ignace | . . 845 .
+. . . 957p . | ar Sault Ste. Marie lv | . . 720 .
+
+[table 1455] Connections at Owosso
+at: 0.03 0.74 0.39 0.78
+date: 1948-06-16
+cols: 178 1357 1355 1353 1351 | 1350 1352 1354 1356
+. 900p 700p 1245p 1030 | lv Owosso {●} (131) ar | 800 1245p 415p 700p
+. 1030p 830p 215p 1200p | ar Saginaw (131) lv | 630 1115 245p 530p
+. §1130p 855p 245p 1230p | ar Bay City (131) (158) lv | 600 §1045 215p 500p
+
+[table 1455] Connections at Flint
+at: 0.03 0.78 0.39 0.82
+date: 1948-06-16
+cols: 178 1357 1355 1353 1351 | 1350 1352 1354 1356
+. . 640p . 1110 | lv Flint {●} (158) ar | . 1100 . 620p
+. . 718p . 1148 | ar Lapeer lv | . 1012 . 532p
+. . 740p . 1209p | ar Imlay City lv | . 951 . 511p
+. . 840p . 110p | ar Port Huron lv | . 900 . 420p
+
+[table 1457] Monroe - Dundee - Flint
+at: 0.41 0.59 0.95 0.83
+date: 1948-06-16
+cols: 299 285 297 295 287 293 291 289 | 288 290 292 286 294 296 284 298
+days: FSS FSS Dly Dly Dly Dly Dly ExS | ExS Dly Dly Dly Dly Dly FSS FSS
+PM PM PM PM PM PM AM AM | ^ READ DOWN / Run Numbers / READ UP | AM AM AM PM PM PM PM PM
+1000p 800p 615p 430p 200p 1220p 935 750 | lv Monroe, Mich. (85) ar | 745 900 1115 130p 345p 530p 755p 945p
+1020p 820p 635p 450p 220p 1240p 955 810 | Ida Corners | 725 840 1055 110p 325p 510p 735p 925p
+1030p 830p 645p 500p 230p 1250p 1005 820 | ar Dundee, Mich. {●} lv | 715 830 1045 100p 315p 500p 725p 915p
+---
+1050p . 655p 510p 240p 1255p 1020 825 | lv Dundee, Mich. {●} ar | . 805 1030 1250p 300p 441p 710p 900p
+1108p . 713p 531p 258p 113p 1038 843 | Milan | . 752 1011 1232p 247p 423p 657p 847p
+1130p . 735p 555p 320p 135p 1100 905 | Ypsilanti | . 730 950 1210p 225p 402p 635p 825p
+1150p . 800p 620p 345p 200p 1120 930 | ar Ann Arbor (85) lv | . 710 930 1145 200p 345p 610p 805p
+---
+1250 . 907p 722p 400p . 1200p 953 | lv Ann Arbor {●} (158) ar | . . 719 1119 1206p 331p 544p 746p
+148 . 1016p 820p 508p . 109p 1047 | ar Jackson lv | . . 610 1025 1108 233p 450p 648p
+234 . 1102p . 555p . 155p 1120 | ar Albion lv | . . . 952 1022 147p 417p 602p
+322 . 1150p . 643p . 243p 1157 | ar Battle Creek lv | . . . 915 934 1259p 340p 514p
+421 . 1249 . 742p . 342p 1237p | ar Kalamazoo lv | . . . 835 835 1210p 300p 415p
+---
+1150p . 805p 620p 350p ●200p 1125 ●930 | lv Ann Arbor (85) ar | . 705 ♦910 ●1145 155p ●344p 605p ●755p
+●1218 . ●836p ●656p ●423p ↓ ●1156 ↓ | Brighton {●} (85) (158) | . ●637 ↑ ↑ ●124p ↑ ●534p ↑
+325 . 1010p 850p 550p ●410p 140p ●1140 | ar Lansing (85) (158) lv | . 520 ♦700 ●935 1200p ●135p 330p ●545p
+510 . . 1035p 735p ●630p 300p ●145p | ar Grand Rapids lv | . . . 730 1015 ●1130 105p 350p
+645 . . 1215 920p 920p 455p 455p | ar Muskegon lv | . . . . 835 1000 1125 .
+---
+1150p . 805p 620p 350p 205p 1125 930 | lv Ann Arbor (85) ar | . 705 925 1140 155p 340p 605p 755p
+1218 . 836p 656p 423p 236p 1156 1006 | ar Brighton lv | . 637 854 1108 124p 309p 534p 722p
+1250 . 910p 730p 500p 310p 1230p 1044 | ar Fenton lv | . 605 820 1030 1250p 235p 500p 645p
+120 . 940p 800p 530p 340p 100p 1110 | ar Flint (85) lv | . ●535 750 ●1000 ●1220p 205p ●430p ●615p
+---
+●132 . 945p ●816p ●542p 345p ●103p ●1111 | lv Flint (158) ar | . 526 745 928 1218p 200p 429p 543p
+239 . 1100p 927p 651p 500p 214p 1226p | lv Saginaw ar | . 429 633 824 1109 1254p 325p 439p
+304 . 1130p 955p 720p 530p 242p 1254p | ar bay City, Mich. lv | . 400 600 800 1045 1230p 255p 415p

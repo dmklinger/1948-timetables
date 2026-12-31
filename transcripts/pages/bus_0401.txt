@@ -1,0 +1,205 @@
+format: 2
+page: bus_0401
+printed: 397
+kind: timetable
+company: Indian Trails
+text: All times shown are standard time - add one hour for daylight saving time
+
+[signs]
+● = Via Great Lakes Greyhound
+⊙ = Central Greyhound Lines
+D = Via Durand
+G = Via Swan Creek Road and Gun Plant
+x = Short Way Lines
+▬ = heavy black bar in a column: ends one bus, the one beyond it is another
+(1) = Indian Trails
+(2) = Great Lakes Greyhound Lines (via)
+(3) = Short Way Lines
+(4) = Indiana Motor Bus Co.
+(7) = Central Greyhound Lines
+(9) = North Star Lines
+(ET) = Eastern Time
+(CT) = Central Time
+(EST) = Eastern Standard Time
+(CST) = Central Standard Time
+(ST) = ? not explained
+Dly = Daily
+
+[table 1482] Flint - Owosso - Lansing - Battle Creek - Kalamazoo
+at: 0.04 0.11 0.95 0.285
+date: 1948-05-20
+clock: Eastern
+cols: 15 51 64 59 9 23 66 57 62 55 19 71 53 17 | 18 54 56 61 72 63 10 58 6 24 67 50 70 52
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 15,9,23,19,17,18,56,10,6,24 = D Via Durand
+AM PM PM PM PM PM PM PM PM PM PM AM AM AM | ^ Run Numbers | AM AM AM AM PM PM PM PM PM PM PM PM PM PM
+1200 1000p 630p 605p 605p 605p 330p 330p 1215p 1215p 1200p 955 710 515 | lv Flint, Mich. (1) ar | 700 820 1100 1100 110p 130p 300p 350p 500p 555p 605p 750p 950p 1150p
+1220 ↓ ↓ ↓ 625p 625p ↓ ↓ ↓ ↓ 1220p ↓ ↓ 530 | Swartz Creek | 640 ↑ 1040 ↑ ↑ ↑ 240p ↑ 440p 535p ↑ ↑ ↑ ↑
+1240 ↓ ↓ ↓ 645p 640p ↓ ↓ ↓ ↓ 1240p ↓ ↓ 545 | Durand | 620 ↑ 1020 ↑ ↑ ↑ 220p ↑ 420p 520p ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ 655p ↓ ↓ ↓ ↓ ↓ ↓ ↓ 600 | Bancroft | ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ 505p ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ 705p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Morrice | ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ 455p ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 610 | Morrice Jct. | ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ 710p ↓ ↓ ↓ ↓ ↓ ↓ ↓ 615 | Perry | ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ 450p ↑ ↑ ↑ ↑
+1245 ↓ ↓ ↓ 650p ↓ ↓ ↓ ↓ ↓ 1245p ↓ ↓ ↓ | Vernon Jct. | 615 ↑ 1015 ↑ ↑ ↑ 215p ↑ 415p ↑ ↑ ↑ ↑ ↑
+100 1100p 715p 700p 705p ↓ 415p 430p 100p 100p 100p 1045 800 ↓ | ar Owosso lv | 600 730 1000 1015 1225p 1245p 200p 300p 400p ↑ 520p 700p 900p 1100p
+. 1115p . 722p . 712p . 445p . 115p . 1100 822 617 | Perry Jct. | . 705 940 . 1210p . . 240p . 448p . 630p 840p 1040p
+. 1145p . 750p . 740p . 515p . 145p . 1125 855 640 | East Lansing | . 635 910 . 1140 . . 210p . 420p . 605p 810p 1010p
+. 1200 . 800p . 745p . 530p . 200p . 1140 910 650 | Lansing | . 625 900 . 1130 . . 200p . 410p . 555p 800p 1000p
+. 1220 . 825p . . . 550p . 220p . 1200p 930 710 | Potterville Jct. | . 600 835 . 1105 . . 140p . . . 535p 740p 930p
+. 1235 . 840p . . . 605p . 235p . 1215p 945 725 | Charlotte | . 545 820 . 1055 . . 125p . . . 520p 725p 915p
+. 1255 . 900p . . . 625p . 255p . 1235p 1005 745 | Bellevue | . 525 755 . 1035 . . 105p . . . 500p 705p 855p
+. 120 . 925p . . . 650p . 325p . 100p 1030 810 | Battle Creek | . 505 735 . 1010 . . 1240p . . . 435p 640p 830p
+. 205 . 1020p . . . 735p . 410p . 140p 1115 855 | ar Kalamazoo, Mich. (1) lv | . 415 650 . 920 . . 1155 . . . 350p 540p 735p
+
+[table 1482A] Owosso - Saginaw - Bay City
+at: 0.04 0.29 0.62 0.395
+date: 1948-05-20
+clock: Eastern
+cols: 36 46 44 34 42 40 48 32 | 49 47 39 41 33 43 37 35
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+note 42,32,33,35 = G Via Swan Creek Road and Gun Plant
+PM PM PM PM PM AM AM AM | ^ Run Numbers | AM AM PM PM PM PM PM AM
+1100p 900p 700p 300p 1245p 1030 800 600 | lv Owosso, Mich. (1) ar | 800 1030 1245p 415p 530p 700p 1055p 155
+1120p 920p 720p 320p 105p 1050 820 620 | Oakley | 740 1010 1225p 355p 510p 640p 1035p 140
+1130p 930p 730p 330p 115p 1100 830 630 | Chesaning | 730 1000 1215p 345p 500p 630p 1025p 130
+1145p 945p 745p 345p 130p 1115 845 645 | St. Charles | 715 945 1200p 330p 445p 615p 1010p 115
+1230 1030p 830p 430p 215p 1200p 930 730 | ar Saginaw (1) lv | 630 900 1115 245p 400p 530p 925p 1230
+---
+1230 ●1158p 830p 430p 215p 1200p ●952 ●833 | lv Saginaw (1) ar | 630 ●824 ●1109 245p 400p 530p 925p ●1208
+1255 ●1225 855p 455p 245p 1230p ●1020 ●858 | ar Bay City, Mich. (1) lv | 600 ●800 ●1045 215p 330p 500p 900p ●1140p
+[note] No passengers carried whose entire ride is between Saginaw and Bay City, Mich.
+
+[table 1485] Grand Rapids - Kalamazoo - South Bend - Indianapolis
+at: 0.63 0.30 0.96 0.40
+date: 1948-05-20
+cols: - - - - | - - -
+days: Dly Dly Dly Dly | Dly Dly Dly
+AM PM AM AM | ^ READ DOWN / READ UP | PM PM AM
+. 545p 1010 . | lv Grand Rapids, Mich. (2) ar | 130p 925p 915
+. 710p 1135 . | ar Kalamazoo, Mich. (2) lv | 1205p 800p 750
+---
+225 800p 1140 650 | lv Kalamazoo (EST) (1) ar | 1130 710p 630
+325 900p 1240p 745 | ar So. Bend, Ind. (CST) (1) lv | 835 410p 340
+---
+500 1030p 115p 945 | lv South Bend (ST) (4) ar | 445 355p 225
+855 250 635p 155p | ar Indianapolis (ST) (4) lv | 100 1200p 1000p
+
+[table 1483] Bay City - Saginaw - Flint - Owosso - Ionia - Grand Rapids - Clare - Muskegon - Ludington - Holland - Big Rapids
+at: 0.04 0.405 0.50 0.69
+date: 1948-05-20
+clock: Eastern
+cols: 64 66 62 60 | 61 63 67 65
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ Run Numbers | PM PM PM PM
+500p 215p 1045 600 | lv Bay City, Mich. (1) ar | 1230p 245p 855p ●1130p
+530p 245p 1115 630 | ar Saginaw (1) lv | 1200p 215p 830p ●1100p
+---
+530p 245p 1115 630 | lv Saginaw (1) ar | 1200p 215p 830p 1030p
+700p 415p 1245p 800 | ar Owosso (1) lv | 1030 1245p 700p 900p
+---
+630p 330p 1215p 710 | lv Flint (1) (3) ar | 1100 130p 605p 945p
+715p 415p 100p 800 | Owosso | 1015 1245p 520p 900p
+730p 435p 115p 815 | Ovid Jct. | 1000 1230p 505p 845p
+745p 449p 130p 830 | St. Johns | 945 1215p 449p 830p
+800p 505p 142p 845 | Fowler | 930 1200p 438p 815p
+810p 515p 151p 855 | Pewamo | 920 1150 429p 805p
+820p 525p 200p 905 | Muir | 910 1140 420p 755p
+830p 535p 210p 915 | Ionia | 900 1130 410p 745p
+845p 550p 225p 930 | Saranac Jct. | 845 1115 335p 730p
+855p 600p 235p 940 | Lowell | 835 1105 345p 720p
+910p 615p 250p 955 | Ada | 820 1050 330p 705p
+930p 630p 310p 1010 | ar Grand Rapids (1) (3) lv | 800 1030 310p 645p
+---
+930p 745p 330p 1140 | lv Grand Rapids (7) ar | . 1010 240p 520p
+1105p 920p 445p 1255p | Muskegon (7) | . 835 115p 345p
+125 125 820p 350p | ar Ludington (7) lv | . 440 1115 115p
+---
+. 900p 345p 1145 | lv Grand Rapids (9) ar | . 915 305p 630p
+. 1040p 530p 130p | ar Big Rapids (9) | . 725 115p 440p
+. 145 835p 435p | ar Traverse City (9) lv | . . 1015 140p
+---
+800p 510p 1135 905 | lv Lansing (2) ar | 910 129p 529p 800p
+840p 550p 1215p 945 | St. Johns | 830 1249p 449p 720p
+935p 651p 110p 1046 | Alma | 729 1154 354p 609p
+1012p 728p 147p 1123 | Mt. Pleasant | 652 1117 317p 532p
+1039p 755p 214p 1150 | ar Clare, Mich. (2) lv | 625 1050 250p 505p
+---
+945p 630p 315p 1045 | lv Grand Rapids (7) ar | . 1015 215p 630p
+1040p? 725p 410p 1140 | ar Holland (7) lv | . 920 120p 535p
+[note] MISPRINT? Table 1483, No. 64 at Holland: printed "0 40" (bold), surely meant 10 40 PM (the first figure is missing).
+[note] MISPRINT? Table 1483, No. 67 at Saranac Jct.: printed 3 35 between Ada 3 30 and Lowell 3 45 read upwards, which is out of order (3 55 would fit).
+
+[table 1487] Bay City - Saginaw - Flint - Owosso - Lansing - Battle Creek - Kalamazoo - South Bend - Indianapolis
+at: 0.50 0.405 0.96 0.665
+date: 1948-05-20
+clock: Eastern; Central from State Line, Ind.
+cols: - - - - | - - -
+days: Dly Dly Dly Dly | Dly Dly Dly
+PM PM AM AM | ^ READ DOWN / READ UP | PM AM PM
+900p 215p 600 . | lv Bay City, Mich. (ET) (2) ar | 455p 1255 1230p
+925p 245p 630 . | lv Saginaw (1) (2) ar | 430p 1230 1200p
+---
+1000p 330p 710 . | lv Flint ar | 350p 1150p 1100
+1100p 430p 800 . | lv Owosso ar | 300p 1100p 1000
+1110p 440p 815 . | Pittsburg Jct. | 250p 1050p 950
+1115p 445p 822 . | Perry Jct. | 240p 1040p 940
+1145p 515p 855 . | E. Lansing | 210p 1010p 910
+1200 530p 910 . | Lansing | 200p 1000p 900
+1220 550p 930 . | Potterville Jct. | 140p 930p 835
+1235 605p 945 . | Charlotte | 125p 915p 820
+1255 625p 1005 . | Bellevue | 105p 855p 755
+120 650p 1030 . | Battle Creek | 1240p 830p 735
+205 735p 1115 ▬ | ar Kalamazoo lv | 1155 735p 650
+225 800p 1140 650 | lv Kalamazoo ar | 1130 710p 620
+235 810p 1150 700 | Oshtemo | 1120 655p 620
+255 830p 1210p 715 | Paw Paw | 1105 640p 605
+300 835p 1215p 720 | Teapot Dome | 1100 635p 600
+310 845p 1225p 730 | Decatur | 1050 625p 550
+335 910p 1250p 755 | Dowagiac | 1025 600p 525
+400 935p 115p 820 | Niles, Mich. | 1000 535p 500
+408 943p 123p 828 | State Line, Mich. (ET) | 952 527p 457
+308 843p 1223p 728 | State Line, Ind. (CT) | 852 427p 357
+325 900p 1240p 745 | ar South Bend, Ind. (1) lv | 835 410p 340
+---
+500 1030p 115p 945 | lv South Bend, Ind. (CST) (4) ar | 445 355p 225
+855 250 635p 155p | ar Indianapolis, Ind. (CST) (4) lv | 100 1200p 1000p
+[note] A bracket joins the arriving times and places of Saginaw, Flint and Owosso in the columns read up.
+
+[table 1484] Bay City - Flint - Saginaw - Owosso - Lansing - Jackson
+at: 0.04 0.695 0.525 0.815
+date: 1948-05-20
+cols: - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+PM PM PM AM AM AM AM | ^ READ DOWN / READ UP | PM PM PM PM PM PM AM
+900p 500p 215p 1045 ●800 600 ●331 | lv Bay City, Mich. (2) ar | 1230p 245p 455p ●803p 855p ●1130p 1255
+925p 530p 245p 1115 900 630 ●400 | lv Saginaw (1) ar | 1200p 215p 430p ●735p 830p 1030p 1230
+1055p 700p 415p ↓ 1030 800 ↓ | ar Owosso lv | 1030 1245p 300p ↑ 700p 900p 1100p
+---
+1000p 605p 330p 1215p 955 710 515 | lv Flint ar | 1100 110p 350p 555p 750p 950p 1150p
+1100p 700p 430p 100p 1045 800 ↓ | lv Owosso ar | 1000 1225p 300p ↑ 700p 900p 1100p
+1200 800p 530p 200p 1140 910 650 | ar Lansing (1) lv | 900 1130 200p 410p 555p 800p 1000p
+---
+. x800p 535p 250p 1200p x940 730 | lv Lansing (2) ar | x855 1025 x1135 230p 530p 645p 945p
+. x915p 650p 405p 115p x1055 845 | ar Jackson, Mich. (2) lv | x745 910 x1025 115p 415p 530p 830p
+
+[table 1488] Bay City - Saginaw - Flint - Owosso - Lansing - Battle Creek - Benton Harbor - St. Joseph
+at: 0.53 0.67 0.96 0.815
+date: 1948-05-20
+cols: - - - | - - - - -
+days: Dly Dly Dly | Dly Dly Dly Dly Dly
+PM AM AM | ^ READ DOWN / READ UP | AM PM PM PM AM
+215p 1045 600 | lv Bay City, Mich. (1) ar | 1000 245p 855p ●1130p 1255
+245p 1115 630 | lv Saginaw (1) ar | 930 215p 830p 1030p 1230
+330p 1215p 710 | lv Flint ar | 820 110p 750p 950p 1150p
+430p 100p 800 | lv Owosso ar | 730 1225p 700p 900p 1100p
+530p 200p 910 | Lansing | 625 1130 555p 800p 1000p
+650p 325p 1030 | Battle Creek | 505 1010 435p 640p 830p
+735p 410p 1115 | ar Kalamazoo (1) lv | 415 920 350p 540p 735p
+---
+⊙915p 430p ⊙100p | lv Kalamazoo ar | 355 ⊙820 330p ⊙520p ⊙720p
+⊙1004p 510p ⊙149p | Lawrence | 315 ⊙731 250p ⊙431p ⊙631p
+⊙1015p 520p ⊙200p | Hartford | 305 ⊙720 240p ⊙420p ⊙620p
+⊙1025p 530p ⊙210p | Watervliet | 255 ⊙710 230p ⊙410p ⊙610p
+⊙1030p 535p ⊙215p | Coloma | 250 ⊙705 225p ⊙405p ⊙605p
+⊙1050p 550p ⊙235p | Benton Harbor | 235 ⊙645 210p ⊙345p ⊙545p
+⊙1055p 555p ⊙245p | ar St. Joseph, Mich. lv | 230 ⊙635 205p ⊙335p ⊙535p

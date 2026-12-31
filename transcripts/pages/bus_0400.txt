@@ -1,0 +1,130 @@
+format: 2
+page: bus_0400
+printed: 396
+kind: timetable
+company: Indian Trails (Indian Trails, Inc.)
+text: Chicago direct to Benton Harbor - South Bend - Kalamazoo - Battle Creek - Lansing - Owosso - Flint - Saginaw - Bay City
+text: Frequent Schedules - Liberal Stop-over Privileges
+text: All times shown are standard time - add one hour for daylight saving time
+
+[signs]
+● = Via Great Lakes Greyhound
+(1) = Indian Trails
+(2) = Great Lakes Greyhound
+△ = No local passengers carried between Kalamazoo, Paw Paw and Teapot Dome. However, through passengers destined to or from these points to other points on the Indian Trails may be carried.
+(CT) = Central Time
+(ET) = Eastern Time
+(EST) = Eastern Standard Time
+X = Interstate only
+Dly = Daily
+Sun = Sunday only
+Fri = ? not explained (Friday)
+D = Via Durand
+# = Run 17 will go via Fort Custer on Monday only.
+f = ? not explained
+▬ = heavy black bar in a column: ends one bus, the one beyond it is another
+
+[note] W. E. Taylor, Manager, 109 E. Comstock St., Owosso, Mich.
+[note] Restrictions: No local passengers will be carried between Kalamazoo and Grand Beach via U.S. 12. however, through passengers destined to or from these points to Battle Creek or points east and north on Indian Trails Line will be carried. No local passengers will be carried whose entire ride is between Flint-Saginaw-Bay City on U.S. No. 10.
+[note] The bracket from State Line (CT) to Flint is labelled "Intrastae" (misprint for Intrastate); the one from New Buffalo to Tea Pot Dome "Intrastate - See Restrictions".
+
+[table 1481] Chicago - Benton Harbor - South Bend - Kalamazoo - Battle Creek - Lansing - Owosso - Flint - Saginaw - Bay City
+at: 0.04 0.13 0.97 0.69
+date: 1948-06-16
+clock: Central (CT) at Chicago and in Indiana; Eastern (EST) in Michigan
+cols: 72 56 54 52 70 50 50@2 24 58 | 83 17 53 71 55 57 23 23@2 59 59@2 51
+days: Dly Dly Dly Dly Dly Fri Dly Dly Dly | Dly Dly Dly Dly Dly Dly Sun Dly Sun Dly Dly
+note #1,#2,#3,#4,#5,#6,#7,#8,#9 = Northbound - read down
+note #10,#11,#12,#13,#14,#15,#16,#17,#18,#19,#20 = Southbound - read up
+AM AM PM PM PM PM AM PM AM | ^ Run Numbers | AM AM PM PM PM AM PM PM PM PM AM
+. D . . . . . D . | Chicago, Ill. (1) (CT) | . D . . . . . D . . .
+. 1225 955p 1240p . . 925 . 510 | lv Greyhound Depot, 170 N. State St. ar | . . . . . . . . . . .
+. 1245 1015p 100p . . 945 . 530 | lv Union Bus Depot, 12th & Wabash {X} ar | 1055 . 350p . 800p 1210 . . . . 630
+. 100 1035p 120p . . 1005 . 550 | lv Greyhound Depot, 6302 Stony Island {X} ar | 1030 . 325p . 735p 1145p . . . . 610
+. 110 1045p 130p . . 1015 . 555 | lv 7834 Stony Island {X} ar | 1020 . 315p . 725p 1135p . . . . 600
+. 135 1115p 200p . . 1045 . 625 | Hammond, Ind. {X} | 955 . 250p . 715p 1110p . . . . 535
+. 155 1135p 220p . . 1105 . 645 | Gary {X} | 935 . 230p . 645p 1050p . . . . 515
+. 235 1215 300p . . 1145 . 725 | ar Michigan City, Ind. {X} lv | 855 . 150p . 605p 1015p . . . . 435
+. 250 1230 310p . . 1205p . 740 | lv Michigan City, Ind. {X} ar | 840 . 135p . 555p 955p . . . . 420
+. ↓ 1240 ↓ . . 1215p . ↓ | Grand Beach, Mich. | ↑ . ↑ . 545p ↑ . . . . ↑
+<< Intrastate - See Restrictions
+. ↓ 1245 ↓ . . 1220p . ↓ | New Buffalo (CT) | ↑ . ↑ . 540p ↑ . . . . ↑
+. ↓ 145 ↓ . . 120p . ↓ | New Buffalo (ET) | ↑ . ↑ . 640p ↑ . . . . ↑
+. ↓ 150 ↓ . . 125p . ↓ | Union Pier | ↑ . ↑ . 635p ↑ . . . . ↑
+. ↓ 155 ↓ . . 130p . ↓ | Lakeside | ↑ . ↑ . 630p ↑ . . . . ↑
+. ↓ 200 ↓ . . 135p . ↓ | Harbert | ↑ . ↑ . 625p ↑ . . . . ↑
+. ↓ 205 ↓ . . 140p . ↓ | Sawyer | ↑ . ↑ . 620p ↑ . . . . ↑
+. ↓ 210 ↓ . . 145p . ↓ | Bridgman | ↑ . ↑ . 615p ↑ . . . . ↑
+. ↓ 215 ↓ . . 150p . ↓ | Stevensville | ↑ . ↑ . 610p ↑ . . . . ↑
+. ↓ 230 ↓ . . 205p . ↓ | St. Joseph | ↑ . ↑ . 555p ↑ . . . . ↑
+. ↓ 235 ↓ . . 210p . ↓ | Benton Harbor | ↑ . ↑ . 550p ↑ . . . . ↑
+. ↓ 250 ↓ . . 225p . ↓ | Coloma | ↑ . ↑ . 535p ↑ . . . . ↑
+. ↓ 255 ↓ . . 230p . ↓ | Watervliet | ↑ . ↑ . 530p ↑ . . . . ↑
+. ↓ 305 ↓ . . 240p . ↓ | Hartford | ↑ . ↑ . 520p ↑ . . . . ↑
+. ↓ 315 ↓ . . 250p . ↓ | Lawrence | ↑ . ↑ . 510p ↑ . . . . ↑
+. ↓ 325 ↓ . . 300p . ↓ | Tea Pot Dome, Mich. | ↑ . ↑ . 500p ↑ . . . . ↑
+>>
+---
+. 250 ↓ 310p . . ↓ . 740 | lv Michigan City, Ind. {X} ar | 840 . 135p . ↑ 955p . . . . 420
+. f ↓ f . . ↓ . f | Rolling Prairie {X} | f . f . ↑ f . . . . f
+. f ↓ f . . ↓ . f | New Carlisle {X} | f . f . ↑ f . . . . f
+. 340 ↓ 410p . . ↓ . 835 | South Bend, Ind. {X} | 745 . 1240p . ↑ 900p . . . . 325
+<< Intrastate
+. 357 ↓ 427p . . ↓ . 852 | State Line, Ind.-Mich. (CT) | 728 . 1223p . ↑ 843p . . . . 308
+. 457 ↓ 527p . . ↓ . 952 | State Line, Ind.-Mich. (EST) | 828 . 123p . ↑ 943p . . . . 408
+. 500 ↓ 535p . . ↓ . 1000 | Niles, Mich. | 820 . 115p . ↑ 935p . . . . 400
+. f ↓ f . . ↓ . f | Summerville | f . f . ↑ f . . . . f
+. f ↓ f . . ↓ . f | Pokagon | f . f . ↑ f . . . . f
+. 525 ↓ 600p . . ↓ . 1025 | Dowagiac | 755 . 1250p . ↑ 910p . . . . 335
+. 550 ↓ 625p . . ↓ . 1050 | Decatur | 730 . 1225p . ↑ 845p . . . . 310
+. 600 325 635p . . 300p . 1100 | Tea Pot Dome {△} | 720 . 1215p . 500p 835p . . . . 300
+. 605 330 640p . . 305p . 1105 | Paw Paw {△} | 715 . 1210p . 455p 830p . . . . 255
+. 620 345 655p . . 320p . 1120 | Oshtemo {△} | 700 . 1150 . 440p 810p . . . . 235
+▬ 630 355 710p ▬ . 330p . 1130 | ar Kalamazoo {△} lv | 650 ▬ 1140 ▬ 430p 800p . . ▬ ▬ 225
+920 650 415 735p 540p . 350p . 1155 | lv Kalamazoo ar | ▬ 855 1115 140p 410p 735p . . 1020p 1020p 205
+930 700 425 745p 550p . 400p . 1205p | Comstock | . 840 1100 130p 355p 720p . . 1005p 1005p 150
+940 710 435 755p 600p . 405p . 1215p | Galesburg | . 835 1050 120p 345p 710p . . 955p 955p 140
+↓ ↓ ↓ ↓ 615p . ↓ . ↓ | Fort Custer | . # ↑ ↑ ↑ ↑ . . 940p 940p ↑
+1010 735 505 830p 640p . 435p . 1240p | Battle Creek | . 810 1030 100p 325p 650p . . 925p 925p 120
+1035 755 525 855p 705p . 500p . 105p | Bellevue | . 745 1005 1235p 255p 625p . . 900p 900p 1255
+1055 820 545 915p 725p . 520p . 125p | Charlotte | . 725 945 1215p 235p 605p . . 840p 840p 1235
+1105 835 600 930p 740p ▬ 535p ▬ 140p | Potterville Jct. | . 710 930 1200p 220p 550p ▬ ▬ 825p 825p 1220
+1130 900 625 1000p 800p 555p 555p 410p 200p | Lansing | . 650 910 1140 200p 530p 730p 745p 800p 800p 1200
+1140 910 635 1010p 810p 605p 605p 420p 210p | East Lansing | . 640 850 1125 145p 515p 720p 740p 750p ↑ 1145p
+1210p 940 705 1040p 840p 630p 630p 448p 240p | Perry Jct. | . 617 822 1100 115p 445p 650p 712p 722p ↑ 1115p
+↓ ↓ 708 ↓ ↓ ↓ 633p 450p ↓ | Perry | . 615 820 ↑ ↑ ↑ ↑ 710p 720p ↑ ↑
+↓ ↓ ↓ ↓ ↓ 635p ↓ ↓ ↓ | Morrice Jct. | . 610 ↑ ↑ ↑ ↑ 645p ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ ↓ ↓ 455p ↓ | Morrice | . ↑ ↑ ↑ ↑ ↑ ↑ 705p ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ 640p ↓ ↓ ↓ | Bancroft Jct. | . ↑ ↑ ↑ ↑ ↑ 640p ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ ↓ ↓ 505p ↓ | Bancroft | . ↑ ↑ ↑ ↑ ↑ ↑ 655p ↑ ↑ ↑
+1215p 950 720 1050p 850p ↓ 645p ↓ 250p | Pittsburg Corners | . 600 810 1055 110p 440p ↑ ↑ 710p ↑ 1110p
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | St. Johns Jct. | . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ 730p ↑
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Ovid Jct. | . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ 715p ↑
+1225p 1000 730 1100p 900p ↓ 700p ↓ 300p | Owosso | . ↑ 800 1045 100p 430p ↑ ↑ 700p 700p 1100p
+↓ 1015 ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Vernon Jct. | . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ 1020 ↓ ↓ ↓ ↓ ↓ 520p ↓ | Durand | . 545 ↑ ↑ ↑ ↑ ↑ 640p ↑ ↑ ↑
+↓ ↓ ↓ ↓ ↓ 655p ↓ ↓ ↓ | Lennon | . ↑ ↑ ↑ ↑ ↑ 625p ↑ ↑ ↑ ↑
+↓ 1040 ↓ ↓ ↓ ↓ ↓ 535p ↓ | Swartz Creek | . 530 ↑ ↑ ↑ ↑ ↑ 625p ↑ ↑ ↑
+110p 1100 820 1150p 950p Via_M13 750p 555p 350p | ar Flint (1) lv | . 515 710 955 1215p 330p Via_M13 605p 605p 605p 1000p
+>>
+↓ ↓ 835 ↓ ↓ ↓ ↓ ●631p ↓ | Mount Morris | . ●444 ↑ ↑ 1200p ↑ ↑ ●523p ↑ ↑ ↑
+↓ ↓ 900 ↓ ↓ ↓ ↓ ●715p ↓ | Bridgeport | . ●412 ↑ ↑ 1135 ↑ ↑ ●448p ↑ ↑ ↑
+↓ ↓ 920 ↓ ↓ 750p ↓ ●735p ↓ | Saginaw | . ●400 ↑ ↑ 1115 ↑ 530p ●439p ↑ ↑ ↑
+↓ ↓ 950 ↓ ↓ ●839p ↓ ●803p ↓ | Bay City (1) | . ●331 ↑ ↑ 1045 ↑ ●445p ●415p ↑ ↑ ↑
+---
+1245p 1030 800 1100p 900p . 700p . 300p | lv Owosso (1) ar | . . 800 1030 1245p 415p . . 700p 700p 1055p
+215p 1200p 930 1230 1030p . 830p . 430p | ar Saginaw (1) lv | . . 630 900 1115 245p . . 530p 530p 925p
+245p 1230p . 1255 ●1055p . 855p . 455p | ar Bay City, Mich. (1) lv | . . 600 ●800 . 215p . . 500p 500p 900p
+
+[table 1481A] Owosso - Flint - Pontiac - Detroit
+at: 0.05 0.735 0.96 0.815
+date: 1948-05-20
+cols: - - - - - - - - - - - - - | - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM PM PM PM PM AM AM AM AM | ^ READ DOWN / READ UP | AM AM AM PM PM PM PM PM PM PM AM
+1100p 900p 700p 520p 400p 300p 200p 1245p 1225p 1015 1000 730 600 | lv Owosso, Mich. (1) ar | 800 930 1045 100p 100p 430p 415p 700p 715p 1100p 100
+1150p 950p 750p 605p 500p 350p 300p 130p 110p 1100 1100 820 700 | ar Flint (1) lv | 710 830 955 1200p 1215p 330p 330p 605p 630p 1000p 1200
+---
+1201 1015p 814p 629p 528p 429p 301p 144p 122p 1144 1144 916 811 | lv Flint (2) ar | 257 717 929 1112 1206p 326p 326p 542p 611p 913p 1141p
+102 1116p 937p 741p 625p 526p 405p 248p 226p 1248p 1248p 1030 918 | Pontiac (2) | 154 614 817 1015 1102 222p 222p 451p 507p 809p 1052p
+205 1210 1046p 848p 720p 621p 514p 355p 333p 155p 155p 1137 1018 | ar Detroit, Mich. (2) lv | 100 520 710 920 955 115p 115p 345p 400p 700p 1000p

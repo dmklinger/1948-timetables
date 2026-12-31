@@ -1,0 +1,196 @@
+format: 2
+page: bus_0402
+printed: 398
+kind: timetable
+company: Indian Trails
+text: All times shown are standard time - add one hour for daylight saving time
+
+[signs]
+ExS = Daily except Sunday
+Dly = Daily
+‡ (two dots one over the other) = Fridays, Saturdays and Sundays
+◊ = Daily except Sundays and holidays
+SH = Sundays and Holidays only
+(1) = Indian Trails, Inc.
+(2) = Great Lakes Greyhound Lines
+(3) = Short Way Lines
+(5) = Indiana Motor Bus
+(7) = Central Greyhound Lines
+(10) = Central Michigan Bus Line
+(11) = Yellow Bus Line
+(ET) = Eastern Time
+(CT) = Central Time
+(EST) = Eastern Standard Time
+
+[note] Additional Indian Trails Schedules on following page.
+[skipped] route map of Owosso, Flint, Saginaw, Bay City, Reese, Vassar, Cairo, Cass City, Bad Axe, Port Hope, Port Austin, Caseville, Pigeon, Sebewaing, Unionville
+
+[table 1489] Port Austin - Bad Axe - Pigeon - Caro - Saginaw - Chicago - Mt. Pleasant - Detroit
+at: 0.04 0.095 0.50 0.515
+date: 1948-01-18
+clock: Eastern (EST)
+cols: 109 119 117 115 105 - | 108 106 - 116 106@2 112 110
+days: ‡ Dly ‡ ExS ExS ExS | ExS ExS ExS Dly ExS ‡ ‡
+PM PM PM AM AM AM | ^ NORTH-DOWN / Run Numbers / SOUTH-UP | AM PM PM PM PM PM PM
+. . . . 725 . | lv Harbor Beach ar | . 530p . . 530p . .
+. . . . 755 . | ar Bad Axe lv | . 500p 530p . 500p . .
+---
+. . . . ↓ . | Kinde | . ↑ 515p . ↑ . .
+. . . . ↓ . | lv Port Austin ar | . ↑ 505p . ↑ . .
+---
+500p 500p 1230p 900 755 700 | lv Bad Axe ar | 855 500p ↑ 430p ↑ 945p 1030p
+↓ 515p ↓ ↓ 815 ↓ | Elkton | 835 440p ↑ ↑ . ↑ 1015p
+↓ 530p ↓ ↓ 830 ↓ | Pigeon | 820 430p ↑ ↑ . ↑ 1005p
+↓ ↓ ↓ ↓ ↓ 805 | Caseville | 805 ↑ 445p ↑ . ↑ 950p
+↓ 545p ↓ ↓ 845 ↓ | Bay Port | 750 410p ↑ ↑ . ↑ 935p
+↓ 600p ↓ ↓ 905 ↓ | Sebewaing | 730 350p ↑ ↑ . ↑ 915p
+↓ ↓ ↓ ↓ ↓ 845 | Owendale | ↑ ↑ 415p ↑ . ↑ ↑
+↓ ↓ ↓ ↓ ↓ 900 | Gagetown | ↑ ↑ 355p ↑ . ↑ ↑
+↓ ↓ ↓ ↓ ↓ 910 | Ashmore | ↑ ↑ 340p ↑ . ↑ ↑
+↓ 615p ↓ ↓ 920 920 | Unionville | 715 330p 330p ↑ . ↑ 900p
+↓ 630p ↓ ↓ 935 935 | Akron | 700 315p 315p ↑ . ↑ 845p
+↓ 645p ↓ ↓ 950 950 | Fairgrove | 645 305p 305p ↑ . ↑ 835p
+↓ 655p ↓ ↓ 1000 1000 | Gilford | 635 250p 250p ↑ . ↑ 825p
+520p ↓ 1250p 920 ↓ ↓ | Greenleaf | ↑ ↑ ↑ 410p . 925p ↑
+535p ↓ 105p 935 ↓ ↓ | Cass City | ↑ ↑ ↑ 355p . 910p ↑
+545p ↓ 115p 945 ↓ ↓ | Elmwood | ↑ ↑ ↑ 345p . 900p ↑
+550p ↓ 120p 950 ↓ ↓ | Ellington | ↑ ↑ ↑ 340p . 855p ↑
+600p ↓ 130p 1000 ↓ ↓ | Caro | ↑ ↑ ↑ 330p . 845p ↑
+605p ↓ 135p 1005 ↓ ↓ | Wahjamego | ↑ ↑ ↑ 325p . 840p ↑
+610p ↓ 140p 1010 ↓ ↓ | Watrousville | ↑ ↑ ↑ 315p . 830p ↑
+615p ↓ 145p 1015 ↓ ↓ | Carrs Crossing | ↑ ↑ ↑ 310p . 825p ↑
+620p 700p 150p 1020 1010 1010 | Yeagerville | 630 240p 240p 305p . 820p 820p
+625p 705p 155p 1025 1020 1020 | Reese | 625 230p 230p 255p . 810p 810p
+630p 710p 200p 1030 1025 1025 | Arthur | 620 220p 220p 250p . 805p 805p
+700p 730p 230p 1100 1045 1045 | ar Saginaw lv | 600 200p 200p 230p . 745p 745p
+---
+925p 925p 530p 1115 1115 1115 | lv Saginaw (1) ar | . 1200p 1200p 215p . 430p 430p
+1100p 1100p 700p 100p 100p 100p | Owosso | . 1030 1030 1245p . 300p 300p
+1200 1200 800p 200p 200p 200p | Lansing | . 900 900 1130 . 200p 200p
+225 225 1020p 430p 430p 430p | Kalamazoo (ET) | . 650 650 920 . 1155 1155
+325 325 . ↓ ↓ ↓ | South Bend (CT) | . 340 340 . . 835 835
+630 630 . 800p 800p 800p | ar Chicago, Ill. (1) lv | . 1245 1245 . . 530 530
+---
+730p . 448p . . . | lv Saginaw (10) ar | . 125p 125p . . 730p 730p
+900p . 605p . . . | ar Alma (10) lv | . 1154 1154 . . 609p 609p
+---
+730p 1035 235p 315p 1100 1100 | lv Saginaw (11) ar | . 1040 920 220p . 720p 720p
+820p 1210 415p 410p 1150 1150 | Midland | . 950 830 130p . 630p 630p
+↓ ↓ ↓ 510p ↓ ↓ | Clare | . 620 ↑ ↑ . ↑ 510p
+915p 120 515p 540p 1245p 1245p | ar Mt. Pleasant (11) lv | . . 630 1245p . 540p .
+---
+754p 754p 325p 1109 1109 1109 | lv Saginaw (2) ar | 401 130p 130p 214p . 735p 735p
+858p 858p 429p 1218p 1218p 1218p | Flint | 257 1206p 1206p 103p . 611p 611p
+955p 955p 526p 115p 115p 115p | Pontiac | 154 1102 1102 1154 . 507p 507p
+1050p 1050p 621p 210p 210p 210p | ar Detroit, Mich. (2) lv | 100 955 955 1045 . 400p 400p
+[note] No. 106 (second column of that number, read up): at the row Bad Axe (of the block beginning lv Bad Axe) a bent arrow leads from the first 106 column into this one, which then runs up by Kinde and Port Austin to Bad Axe 5 00 and Harbor Beach 5 30.
+
+[table 1490] Bay City - Saginaw - Port Huron - Flint - Lansing - Hastings - Kalamazoo - Benton Harbor - South Bend
+at: 0.05 0.52 0.50 0.815
+date: 1948-05-20
+cols: - - - | - -
+days: Dly Dly Dly | Dly Dly
+PM AM AM | ^ DOWN / UP | PM AM
+. 900 . | lv Port Huron, Mich. (2) ar | 840p .
+. 1100 . | ar Flint, Mich. (2) lv | 640p .
+---
+. 1030 . | lv Bay City, Mich. (1) ar | 455p 1255
+. 1100 . | Saginaw | 430p 1230
+. ↓ . | ar Owosso, Mich. (1) lv | 300p 1100p
+---
+. 1215p . | lv Flint, Mich. (1) ar | 350p 1150p
+. 100p . | Owosso | 300p 1100p
+. 200p . | ar Lansing, Mich. (1) lv | 200p 1000p
+---
+605p . 515 | lv Flint, Mich. ar | 555p .
+745p . 650 | ar Lansing, Mich. lv | 410p .
+---
+. [29] [27] | Run Numbers | [26] [28]
+. 300p 745 | lv Lansing, Mich. (3) ar | 125p 905p
+. 320p 805 | Grand Ledge | 100p 835p
+. 335p 820 | Mulliken | 1245p 820p
+. 345p 830 | Sunfield | 1235p 810p
+. 400p 845 | Lake Odessa | 1220p 755p
+. 410p 855 | Woodland | 1210p 745p
+. 435p 915 | Hastings | 1150 725p
+. 500p 940 | Delton | 1120 655p
+. 515p 1000 | Richland | 1105 635p
+. 540p 1025 | ar Kalamazoo, Mich. (3) lv | 1045 615p
+---
+. 915p 1035 | lv Kalamazoo, Mich. (7) ar | 820 520p
+. 1055p 1220p | ar Benton Harbor (7) lv | 635 335p
+---
+. . 145p | lv Kalamazoo, Mich. (5) ar | 750 500p
+. . 230p | Three Rivers | 705 310p
+. . 405p | ar South Bend, Ind. (5) lv | 530 135p
+
+[table 1491] Bad Axe - Caseville - Bay City - Chicago - Detroit
+at: 0.51 0.29 0.96 0.54
+date: 1948-01-12
+cols: - 101 | 102 -
+days: ExS ExS | ExS ExS
+AM AM | ^ READ DOWN / Run Numbers / READ UP | PM PM
+755 700 | lv Bad Axe, Mich. (1) ar | 530p 500p
+↓ 720 | Kinde | 515p ↑
+↓ 735 | Port Austin | 505p ↑
+↓ 805 | Caseville | 445p ↑
+815 ↓ | Elkton | ↑ ↑
+830 830 | Pigeon | ↑ ↑
+↓ 845 | Owendale | 415p ↑
+↓ 900 | Gagetown | 355p ↑
+↓ 910 | Ashmore | 340p ↑
+845 ↓ | Bay Port | ↑ ↑
+905 ↓ | Sebewaing | ↑ ↑
+920 920 | Unionville | 330p 330p
+935 935 | Wisner | 320p 320p
+940 940 | Quanicassee | 310p 310p
+1000 1000 | ar Bay City, Mich. (1) lv | 250p 250p
+---
+1045 1045 | lv Bay City, Mich. (1) ar | 245p 245p
+1115 1115 | Saginaw | 215p 215p
+100p 100p | Owosso | 1225p 1225p
+200p 200p | Lansing | 1130 1130
+410p 410p | Kalamazoo, Mich. | 920 920
+↓ ↓ | South Bend, Ind. | . .
+800p 800p | ar Chicago, Ill. (1) lv | . .
+---
+1000 1000 | lv Bay City, Mich. (2) ar | 242p 242p
+1028 1028 | Saginaw | 214p 214p
+1144 1144 | Flint | 103p 103p
+1248p 1248p | Pontiac | 1154 1154
+155p 155p | ar Detroit, Mich. (2) lv | 1045 1045
+
+[table 1492] Sebewaing - Flint - Chicago - Detroit - Toledo
+at: 0.51 0.56 0.96 0.815
+date: 1948-01-12
+cols: 77 75 | 76 78 78@2
+days: Dly ◊ | ◊ ◊ SH
+PM AM | ^ READ DOWN / Run Numbers / READ UP | PM PM PM
+400p 730 | lv Sebewaing, Mich. (1) ar | 350p 915p 1015p
+410p 740 | Unionville | 340p 905p 1005p
+430p 800 | Caro | 320p 845p 945p
+440p 810 | Wahjamega | 310p 835p 935p
+445p 815 | Watrousville | 305p 830p 930p
+450p 820 | Carrs Crossing | 300p 825p 925p
+455p 825 | Vassar | 255p 815p 915p
+505p 835 | Millington | 240p 800p 900p
+510p 840 | County Line | 235p 755p 855p
+520p 850 | Otisville | 225p 745p 845p
+530p 900 | Richfield | 220p 735p 835p
+540p 910 | Davison | 210p 725p 825p
+600p 940 | ar Flint, Mich. (1) lv | 145p 700p 800p
+---
+605p 955 | lv Flint, Mich. (1) ar | 110p 350p 750p
+700p 1045 | Owosso | 1225p 300p 700p
+800p 1140 | Lansing | 1130 200p 555p
+1020p 140p | Kalamazoo, Mich. | 920 1155 350p
+. . | South Bend, Ind. | . 835 ↑
+. . | ar Chicago, Ill. (1) lv | . 530 945
+---
+629p 1028 | lv Flint, Mich. (2) ar | 1258p 655p 745p
+741p 1125 | Pontiac | 1154 537p 622p
+848p 1220p | ar Detroit, Mich. (2) lv | 1045 430p 515p
+---
+615p 1000 | lv Flint, Mich. (3) ar | 100p 530p 800p
+755p 1140 | Ann Arbor | 1125 345p 620p
+955p 145p | ar Toledo, Ohio (3) lv | 930 145p 415p
