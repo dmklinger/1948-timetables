@@ -92,7 +92,7 @@ def printed(tables):
                     else:
                         o={own[j] for j in(a,b) if j is not None and q[j]['state']==c['state'] and own[j][0] in(None,z)}
                         if len(o)==1 and (a is None or b is None or own[a]==own[b] or not(q[a]['state']==q[b]['state']==c['state'])): u=o.pop()
-                if u is None and h and (h[0] is None or abs(h[0]-z)<2): u=tuple(h); over=True
+                if u is None and h and (h[0] is None or abs(h[0]-z)<2) and not(h[0] is None and not h[1] and c['state'] in LAW and any(o['state'] not in LAW for o in q)): u=tuple(h); over=True      # 'Standard Time' over Cleveland to San Francisco: at the far end stand the minutes that the tables of California print, by their own clock
                 if u is None and (v:=t.get('heading_zone')) is not None and abs(v-z)==1: u=(v,False); over=True      # '(Pacific time.)' over Jasper, Geikie and Decoigne in Alberta
                 if u is None and pg in('daylight','standard'): u=(None,pg=='daylight')
                 if u: c['told']=[*u,1] if over and u[0] is not None else list(u); w=said.setdefault((rail,t['operator'],c['state']),{}); w[u[1]]=w.get(u[1],0)+1
