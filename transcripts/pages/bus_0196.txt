@@ -1,0 +1,142 @@
+format: 2
+page: bus_0196
+printed: 192
+kind: timetable
+company: Pacific Greyhound Lines
+text: SAN FRANCISCO-SACRAMENTO-FRESNO-LOS ANGELES-Via San Joaquin Valley Route
+text: Run Numbers
+text: Schedule continued on following page
+
+[signs]
+Dly = Daily
+‖ = Meal stop.
+# = Rest stop.
+f = Flag stop.
+▲ = ? not explained
+b = ? not explained
+L = ? not explained (stands in place of a time)
+Q = ? not explained (stands in place of a time)
+↓ = arrow printed down the column
+↩ = arrow turning into the next column on the left (110 into 315)
+↷ = arrow curving in from the column on the left
+
+[table 309] San Francisco-Sacramento-Fresno-Los Angeles, Via San Joaquin Valley Route
+at: 0.03 0.08 0.96 0.68
+date: 1948-06-15
+reads: down
+cols: | 313 128 122 126 182 106 130 190 341 204 184 146 315 110 254 252 186 142 150 162 138 246 158 118 120
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 313 rows San Francisco (5th St.) to San Joaquin Br. = From Stockton and Sacramento (printed sideways in this column)
+note 128 rows San Francisco (5th St.) to San Joaquin Br. = From Stockton and Sacramento (printed sideways in this column)
+note 182 rows San Francisco (5th St.) to San Joaquin Br. = From Sacramento (printed sideways in this column)
+note 190 rows San Francisco (5th St.) to San Joaquin Br. = From Sacramento (printed sideways in this column)
+note 341 rows San Francisco (5th St.) to San Joaquin Br. = From Sacramento (printed sideways in this column)
+note 315 rows San Francisco (5th St.) to San Joaquin Br. = From Sacramento (printed sideways in this column)
+note 110 rows San Francisco (5th St.) to San Joaquin Br. = From Sacramento (printed sideways in this column)
+note 186 rows San Francisco (5th St.) to San Joaquin Br. = From Sacramento (printed sideways in this column)
+note 162 rows San Francisco (5th St.) to San Joaquin Br. = From Sacramento (printed sideways in this column)
+note 158 rows San Francisco (5th St.) to Tracy = From Sacramento (printed sideways in this column)
+| ^ | AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Portland, Ore. | 700 900 . . . 700 . . 1201p . 1201p 215p 215p 215p . 1201p . . 215p . . . . 215p .
+| ar Sacramento, Calif. | 443 443 . . . 443 . . 1015 . 1015 1120 1120 1120 . 1015 . . 1120 . . . . 1120 .
+---
+| lv Sacramento | 500 615 615 . 800 800 . . 1030 900 1030 1135 1135 1135 . 1220p 1220p . - 215p . . . 340p .
+| Elk Grove | 527 642 642 . 817 817 . . 1057 930 1057 1205p 1205p 1205p . 1250p 1250p . - 245p . . . 410p .
+| Galt | 543 658 658 . 843 843 . . 1113 946 1113 1221p 1221p 1221p . 136p 136p . - 301p . . . 426p .
+| Lodi | 600 715 715 . 900 900 . . 1130 1003 1130 1238p 1238p 1238p . 153p 153p . - 318p . . . 443p .
+| Stockton | 635 750 750 . 935 935 . . 1205p 1040 1205p 115p 115p 115p . 225p 225p . - 355p . . . 520p .
+| Manteca | 703 818 818 . 1004 1004 . . 1234p 1109 1234p 144p 144p 144p . 254p 254p . - 424p . . . 548p .
+| ar Modesto | 730 845 845 . 1031 1031 . . 100p 1135 100p 211p 211p 211p . 321p 321p . - 451p . . . 615p .
+---
+| lv San Francisco (5th St.) {▲} | ↓ ↓ 545 645 ↓ 745 745 ↓ ↓ 845 945 1045 ↓ ↓ . 1145 ↓ 1245p 1245p ↓ 145p . ↓ 245p 315p
+| ar Oakland {▲} | ↓ ↓ 610 710 ↓ 810 810 ↓ ↓ 910 1010 1110 ↓ ↓ . 1210p ↓ 110p 110p ↓ 210p . ↓ 310p 340p
+| lv Oakland {▲} | ↓ ↓ 615 715 ↓ 815 815 ↓ ↓ 915 1015 1115 ↓ ↓ . 1215p ↓ 115p 115p ↓ 215p . ↓ 315p 345p
+| Fruitvale {▲} | ↓ ↓ 631 731 ↓ L 831 ↓ ↓ 931 1031 1131 ↓ ↓ . 1231p ↓ L 131p ↓ 231p . ↓ 331p 401p
+| San Leandro {▲} | ↓ ↓ 647 747 ↓ - 847 ↓ ↓ 947 1047 1147 ↓ ↓ . 1247p ↓ - 147p ↓ 247p . ↓ 347p 417p
+| Castro Valley | ↓ ↓ - - ↓ L - ↓ ↓ - - - ↓ ↓ . L ↓ L - ↓ - . ↓ - -
+| Hayward {▲} | ↓ ↓ 700 800 ↓ - 900 ↓ ↓ 1000 1100 1200p ↓ ↓ . 100p ↓ - 200p ↓ 300p . ↓ 400p 430p
+| No. Hayward | ↓ ↓ 704 804 ↓ L 904 ↓ ↓ 1004 1104 1204p ↓ ↓ . 104p ↓ L 204p ↓ 304p . ↓ 404p 434p
+| Dublin | ↓ ↓ 714 814 ↓ L 914 ↓ ↓ 1014 1114 1214p ↓ ↓ . 114p ↓ L 214p ↓ 314p . ↓ 414p 444p
+| Pleasanton {▲} | ↓ ↓ - - ↓ - 930 ↓ ↓ - - 1230p ↓ ↓ . - ↓ - - ↓ - . ↓ - 459p
+| West Livermore | ↓ ↓ f f ↓ L - ↓ ↓ f f - ↓ ↓ . f ↓ L - ↓ f . ↓ f -
+| ar Livermore {▲} | ↓ ↓ 728 828 ↓ - 945 ↓ ↓ 1028 1128 1245p ↓ ↓ . 130p ↓ - 228p ↓ 330p . ↓ 430p 514p
+---
+| lv San Jose {▲} | ↓ ↓ 605 ↓ ↓ ↓ 845 ↓ ↓ ↓ 1035 ↓ ↓ ↓ . ↓ ↓ ↓ 115p ↓ ↓ . ↓ 400p ↓
+| Pleasanton {▲} | ↓ ↓ 655 ↓ ↓ ↓ 935 ↓ ↓ ↓ 1125 ↓ ↓ ↓ . ↓ ↓ ↓ 205p ↓ ↓ . ↓ 450p ↓
+| ar Livermore {▲} | ↓ ↓ 713 ↓ ↓ ↓ 953 ↓ ↓ ↓ 1143 ↓ ↓ ↓ . ↓ ↓ ↓ 223p ↓ ↓ . ↓ 508p ↓
+| ar Tracy {▲} | ↓ ↓ 744 ↓ ↓ ↓ 1024 ↓ ↓ ↓ 1214p ↓ ↓ ↓ . ↓ ↓ ↓ 254p ↓ ↓ . ↓ 539p ↓
+---
+| lv Livermore {▲} | ↓ ↓ 729 829 ↓ - 946 ↓ ↓ 1029 1129 1246p ↓ ↓ . 131p ↓ - 229p ↓ 331p . ↓ 431p 515p
+| ar Tracy {▲} | ↓ ↓ #800 #900 ↓ L #1017 ↓ ↓ #1100 #1201p ‖116p ↓ ↓ . #202p ↓ L 300p ↓ #402p . ↓ #502p #545p
+| lv Tracy {▲} | ↓ ↓ 811 910 ↓ L 1028 ↓ ↓ 1112 1235p 150p ↓ ↓ . 215p ↓ L 310p ↓ 415p . ↓ 545p 615p
+| San Joaquin Br. | ↓ ↓ 822 f ↓ Q 1039 ↓ ↓ 1123 1246p 201p ↓ ↓ . 226p ↓ Q 330p ↓ 426p . 547p 556p 626p
+| Manteca {▲} | 702 817 831 930 1003 Q 1048 1107 1233p 1132 1255p 210p 143p 142p . 235p 252p Q 338p 423p 435p . 548p 605p 635p
+| Manteca {▲} | 703 818 832 935 1004 Q 1049 1109 1234p 1133 1256p 211p 144p 144p . 236p 254p Q 338p 424p 436p . 558p 606p 636p
+| Ripon {▲} | 713 828 842 945 1014 Q 1059 1119 1244p 1143 106p 221p 154p 154p . 246p 304p Q 348p 434p 446p . 603p 616p 646p
+| Salida | 710 833 849 950 1019 Q 1104 1124 1249p 1148 111p 226p 159p 159p . 251p 309p Q 353p 459p 451p . 615p 621p 651p
+| ar Modesto {▲} | 730 #845 #859 #1002 #1031 #1020 #1116 #1135 #100p #1201p #123p #238p #211p 211p . #303p #321p #320p #405p #451p ‖503p . . #633p #703p
+| lv Modesto {▲} | 810 900 920 1015 1045 1035 1130 1205p 130p 1235p 135p 255p 255p ↩ . 325p 340p 330p 420p 505p 545p 545p . 645p 715p
+| Ceres | f818 908 928 1023 1053 L 1138 1213p 133p 1243p 143p 303p 303p . . 333p 348p L 428p 513p 553p 553p . 653p 723p
+| Turlock {▲} | 839 929 949 1044 1110 L 1159 1234p 159p 104p 204p 324p 324p . . 354p 409p L 449p 534p 614p 613p . 714p 744p
+| Livingston {▲} | 857 947 1007 1102 1132 L 1217p 1252p 217p 122p 222p 342p 342p . . 412p 427p L 507p 552p 632p . . 732p 802p
+| Atwater {▲} | 906 956 1016 1111 1141 L 1226p 101p 226p 131p 231p 351p 351p . . 421p 436p L 516p 601p 641p . . 741p 811p
+| ar Merced {▲} | #920 #1010 #1030 1125 #1155 L #1240p #115p #240p #145p #245p #405p #405p . . #435p #450p L #530p #615p #655p . . #755p #825p
+| lv Merced {▲} | 930 1020 1040 1135 1205p L 1250p 125p 250p 155p 255p 415p 415p . . 445p 505p L 540p 625p 705p . . 805p 835p
+| Athlone | 944 1034 1054 1149 1219p L 104p 139p 304p 209p 309p 429p 429p . . 459p 514p L 554p 639p 719p . . 819p 849p
+| Chowchilla {▲} | 955 1045 1105 1159 1219p L 115p 149p 314p 220p 320p 439p 439p . . 510p 525p L 605p 649p 730p . . 830p 900p
+| Madera {▲} | 1020 1110 1130 1225p 1255p L 140p 215p 340p 245p 345p 505p 505p . . 535p 550p L 630p 715p 755p . . 855p 925p
+| Herndon {▲} | 1036 1126 1146 1241p 111p L 156p 231p 356p 301p 401p 521p 521p . . 551p 606p L 646p 731p 811p . . 911p 941p
+| ar Fresno {▲} | 1055 ‖1145 ‖1205p ‖100p ‖130p ‖1245p ‖215p #250p #415p #320p #420p #540p #540p . . ‖610p ‖625p ‖540p ‖705p ‖750p #830p . . #930p #1000p
+| lv Fresno {▲} | 1110 1215p 1240p 135p 210p 120p 245p 305p 430p 335p 435p 620p 620p . 515p 650p 655p 620p 745p 830p 845p . . 945p 1020p
+| Fowler {▲} | 1128 1233p 1258p 153p 228p L 303p 323p 448p 353p 453p 638p 638p . 533p 708p 713p L 803p 848p 903p . . 1003p 1038p
+| Selma {▲} | 1139 1244p 109p 204p 239p L 314p 334p 459p 404p 504p 649p 649p . 544p 719p 724p L 814p 859p 914p . . 1014p 1049p
+| Kingsburg {▲} | 1148 1253p 118p 213p 248p L 323p 343p 508p 413p 513p 658p 658p . 553p 728p 733p L 823p 908p 923p . . 1023p 1058p
+| ar Visalia Airport {▲} | 1210p 115p 140p 235p 310p L 345p 405p 530p 435p 535p 720p 720p . 615p 750p 755p L 845p 930p 945p . . 1045p 1120p
+---
+| lv Visalia Airport {▲} | 1210p ↓ 140p 240p ↓ ↓ ↓ ↓ 535p 435p ↓ ↓ ↓ . ↓ 750p - ↓ 850p ↓ 945p . . ↓ 1120p
+| ar Visalia {▲} | 1225p ↓ 155p 255p ↓ ↓ ↓ ↓ 540p 450p ↓ ↓ ↓ . ↓ 805p - ↓ 905p ↓ 1000p . . ↓ 1135p
+---
+| lv Visalia {▲} | 1230p ↓ 200p 220p ↓ ↓ ↓ ↓ 450p 455p ↓ ↓ ↓ . ↓ 815p - ↓ 820p ↓ 1005p . . ↓ 1140p
+| ar Visalia Airport {▲} | - ↓ ↓ 235p ↓ ↓ ↓ ↓ 505p ↓ ↓ ↓ ↓ . ↓ ↓ - ↓ 835p ↓ ↓ . . ↓ ↓
+---
+| lv Visalia Airport {▲} | - 120p ↓ 240p 315p L 350p 405p 535p ↓ 540p 725p 725p . 620p ↓ 755p L 850p 935p ↓ . . 1045p ↓
+| ar Tulare {▲} | #1250p #135p #220p #255p #330p L #405p 420p #550p #515p 555p #740p #740p . 635p #835p #810p L #905p #950p #1025p . . #1100p #1159p
+| lv Tulare {▲} | 101p 145p 230p 305p 340p L 415p 430p 600p 525p 605p 750p 750p . . 845p 820p L 915p 1000p 1035p . . 1110p 1210
+| Tipton {▲} | 117p 202p 247p 322p 357p L 432p 447p 617p 542p 622p 807p 807p . . 902p 837p L 932p 1017p 1052p . . 1127p 1227
+| Pixley {▲} | 129p 214p 259p 334p 409p L 444p 459p 629p 554p 634p 819p 819p . . 914p 849p L 944p 1029p 1104p . . 1139p 1239
+| Delano {▲} | 152p 237p 322p 357p 432p L 507p 522p 652p 617p 657p 842p 842p . . 937p 912p L 1007p 1052p 1127p . . 1202 102
+| McFarland {▲} | 201p 246p 331p 406p 441p L 516p 531p 701p 626p ‖706p 851p 851p . . 946p 921p L 1016p 1101p 1135p . . 1211 111
+| Famosa {▲} | 213p 252p 343p 412p 453p L 502p 543p 713p 638p 718p 903p 903p . . 958p 933p L 1028p 1113p 1148p . . 1223 123
+| ar Bakersfield {▲} | 245p #330p #415p #450p #525p #345p #600p 615p ‖745p ‖710p ‖750p ‖935p ‖935p . . #1030p #1005p #845p #1100p #1145p #1220 . . #1255 #155
+| lv Bakersfield {▲} | 315p 345p 425p 500p 535p 355p 630p . 815p 740p 820p 945p 945p . . 1040p 1015p 855p 1110p 1155p 1230 . . 105 205
+| Greenfield Cor. {▲} | 332p 402p 442p 517p 552p L 647p . 830p 755p 835p 1000p 1000p . . 1055p 1030p L 1125p 1210 1245 . . 120 220
+| Lebec {▲} | 419p 449p 529p 604p 639p L 734p . 917p 842p 922p 1047p 1047p . . 1142p 1117p L 1212 1257 132 . . 207 307
+| Gorman's {▲} | 437p 507p 615p 645p 720p 511p 755p . 935p 900p 940p 1105p 1105p . . 1201 1135p 1011p 1230 115 150 . . 225 325
+| Castaic Jct. {▲} | 531p 601p 709p 739p 814p L 849p . 1029p 954p 1034p 1159p 1159p . . 1254 1229 L 124 209 244 . . 319 419
+| San Fernando {▲} {b} | 556p 626p 745p 805p 840p L 915p . 1055p 1020p 1100p 1225 1225 . . 120 1255 L 150 235 308 . . 343 443
+| Burbank {▲} {b} | ↓ ↓ ↓ 830p - ↓ ↓ . ↓ 1045p ↓ 1250 ↓ . . ↓ ↓ L ↓ 259 ↓ . . 407 ↓
+| Glendale {▲} {b} | ↓ ↓ ↓ 845p - ↓ ↓ . ↓ 1100p ↓ 105 ↓ . . ↓ ↓ 1150p ↓ 310 ↓ . . 420 ↓
+| No. Hollywood {▲} {b} | 615p 645p 812p ↓ 856p L 934p . 1114p ↓ 1119p ↓ 1242 . . 137 112 ↓ 207 ↓ 325 . . ↓ 500
+| Hollywood {▲} {b} | 633p 703p 830p ↓ 914p 655p 952p . 1132p ↓ 1137p ↓ 1257 . . 152 127 ↓ 222 ↓ 340 . . ↓ 520
+| ar Los Angeles, Calif. {▲} {b} | 705p 735p 905p 915p 945p 715p 1025p . 1201 1125p 1205 130 125 . . 220 155 1215 250 335 410 . . 445 545
+
+[table 309A] Niland-El Centro-Calexico
+at: 0.03 0.70 0.96 0.79
+date: 1948-06-15
+reads: down
+cols: | c1 c2 c3 c4 c5 c6 c7 c8 c9 c10 c11 c12 c13 c14 c15 c16 c17 c18 c19 c20 c21 c22 c23 c24 c25 c26 c27 c28
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ | AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM
+| lv Niland, Calif. | . . . . . . 1000 . . . . . 215p . . . 510p . . . . 800p . . . . . .
+| Calipatria | . . . . . . 1020 . . . . . 231p . . . 530p . . . . 816p . . . . . .
+| Brawley {▲} | . 541 615 720 705 922 1035 1132 . 100p 1240p 208p 302p 300p 400p 507p 545p 550p 657p 726p . 847p 932p 1040p 1155p 1226 . 220
+| Imperial | . 556 630 735 720 943 1056 1153 . 121p 1255p 224p 320p 315p 421p 528p 606p 606p 718p 741p . 908p 948p 1101p 1211 1243 . 235
+| El Centro {▲} | . 610 643 745 730 952 1105 1202p . 130p 107p 235p 332p 325p 430p 537p 615p 618p 727p 755p ↷ 917p 1000p 1110p 1223 1255 . 248
+| El Centro {▲} | 530 645 715 750 900 1000 1110 1210p 1255p 140p 140p 245p 333p 415p 435p 545p 620p 645p 730p 805p 835p 930p 1010p 1115p 1235 105 145 300
+| Heber {▲} | 542 657 727 802 912 1012 1122 1222p 107p 152p 152p 257p 353p 427p 447p 557p 632p 657p 742p 817p 847p 942p 1022p 1127p 1247 117 157 312
+| ar Calexico, Calif. {▲} | 555 710 740 815 925 1025 1135 1235p 120p 205p 205p 310p 410p 440p 500p 610p 645p 710p 755p 830p 900p 955p 1035p 1140p 100 130 210 325
+
+[note] MISPRINT? Table 309, run 204: headed PM, but its first times (9 00 at Sacramento, 8 45 at San Francisco) are in light (AM) figures; kept as printed.
+[note] MISPRINT? Table 309, run 162: printed 4 59 at Salida before 4 #51 at Modesto.
+[note] MISPRINT? Table 309, run 313: printed 7 10 at Salida after 7 13 at Ripon.
+[note] MISPRINT? Table 309, run 130: printed 5 02 at Famosa after 5 16 at McFarland.
