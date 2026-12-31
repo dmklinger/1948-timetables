@@ -1,0 +1,147 @@
+format: 2
+page: bus_0529
+printed: 525
+kind: timetable
+company: Cherokee Motor Coach Lines
+text: Cherokee Motor Coach Lines, Central Standard Time. J. B. Le Van, General Manager. 316 East 11th St., Chattanooga, 2, Tenn.
+text: Tables 3070-3073
+
+[signs]
+ExS = Daily except Sunday
+ESs = Daily except Saturday and Sunday
+▲ = Agency stations
+C = Crescent Stages, Inc.
+⊙ (circle with a cross) = Change buses
+ø (stroked diamond) = Makes loop thru Old Washington
+□ = Originates and terminates at K-25
+# = Rest stop
+
+[skipped] map of Cherokee Motor Coach, Crescent Stages and connecting carriers lines
+
+[table 3070] Huntsville-New Market-Huntland-Winchester-Tullahoma-Shelbyville-Nashville
+at: 0.55 0.09 0.97 0.36
+date: 1947-09-10
+clock: Central
+cols: 15 18 13 11 16 | 10 12 17 14 19
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+text: C = Crescent Stages, Inc.
+500p 200p 1115 900 600 | lv Huntsville, Ala. {▲} ar | 745 1020 1145 315p 700p
+515p 215p 1130 915 615 | Chase Road | 730 1005 1130 300p 645p
+516p 216p 1131 916 616 | Bell Factory | 724 959 1124 254p 639p
+520p 220p 1135 920 620 | Deposit | 718 953 1118 248p 633p
+535p 235p 1150 935 635 | New Market {▲} | 710 945 1110 240p 625p
+537p 237p 1152 . 637 | Hillsboro | 705 . 1105 235p 620p
+538p 238p 1153 . 638 | Plevna | 700 . 1100 230p 615p
+540p 240p 1155 . 640 | Oakley Rd., Ala. | 655 . 1055 225p 610p
+545p 245p 1201p . 645 | Elora, Tenn. {▲} | 653 . 1053 223p 608p
+550p 250p 1205p . 650 | Greasy Cave Rd. | 647 . 1047 217p 602p
+557p 257p 1207p . 657 | Huntland {▲} | 640 . 1040 210p 555p
+601p 301p 1211p . 701 | Salem | 635 . 1035 205p 550p
+605p 305p 1215p . 705 | Maxwell Road | 630 . 1030 200p 545p
+610p 310p 1220p . 710 | Belvidere | 625 . 1025 155p 540p
+630p ⊙330p ⊙1245p . 730 | ar Winchester, Tenn. {▲} lv | 615 . 1015 145p 530p
+630p 330p 145p . 730 | lv Winchester, Tenn. {▲} ar | 615 . 1010 ⊙115p ⊙520p
+↓ 345p 200p . 745 | Estill Springs {▲} | 600 . ↑ 100p 505p
+645p ↓ ↓ . ↓ | Winchester Springs | ↑ . 950 ↑ ↑
+⊙705p 400p 215p . 800 | Tullahoma {▲} | 545 . 935 1245p 450p
+820p 405p 220p . ↓ | Northern Field | . . ↑ 1235p ↑
+↓ ↓ ↓ . 815 | Raus & Singleton | . . 915 ↑ 430p
+845p 430p 245p . 840 | ar Shelbyville, Tenn. {▲} lv | . . 900 1215p 415p
+---
+845p 430p 245p . . | lv Shelbyville, Tenn. {▲} ar | . . 730 1215p .
+930p 515p 330p . . | Lewisburg {▲} | . . 645 1115 .
+. 600p 415p . . | Pulaski {▲} | . . 600 1030 .
+. 600p 415p . . | ar Columbia, Tenn. {▲} lv | . . 600 1030 .
+---
+. 430p 245p . 840 | lv Shelbyville, Tenn. {C} ar | . . 840 1210p 410p
+. 610p 425p . 1020 | ar Nashville, Tenn. {C} lv | . . 700 1030 230p
+
+[table 3071] Chattanooga-Dayton-Spring City-Rockwood-Harriman-Oliver Springs-Oak Ridge-Knoxville
+at: 0.05 0.37 0.97 0.60
+date: 1948-02-03
+clock: Central; from Rockwood Eastern
+cols: 50 49 48 47 46 45 44 43 42 41 40 39 38 37 36 | 21 - 22 23 24 25 26 27 28 29 30 31 32 33 34 35
+days: Dly ESs Dly ExS Dly ExS Dly ESs Dly Dly Dly ExS Dly ExS Dly | ExS ExS ExS Dly ExS Dly Dly ESs Dly ExS Dly ExS Dly Dly ESs Dly
+note #17 = Exp (printed sideways in the column between No. 21 and No. 22, at Lupton City and Daisy)
+note 39 = ø Makes loop thru Old Washington
+1130p . 830p 530p 530p 430p 300p 130p 100p 1030 730 . 500 . 200 | lv Chattanooga, Tenn. {▲} ar | . 535 715 815 1015 1100 100p 230p 300p 445p 445p . 700p 900p . 1045p
+1140p . 840p 540p 540p 440p 310p 140p 110p 1040 740 . 510 . 210 | Red Bank | . . 700 750 1000 1045 1245p ↑ 245p 430p 430p . 645p 845p . 1030p
+↓ 1005p ↓ ↓ ↓ ↓ ↓ 205p ↓ ↓ ↓ 605 ↓ . ↓ | Lupton City | 555 - ↑ ↑ ↑ ↑ ↑ 155p ↑ ↑ ↑ . ↑ ↑ 955p ↑
+1159p 1030p 900p 600p 600p 500p 330p 230p 130p 1100 800 630 530 . 230 | Daisy {▲} | 515 - 650 740 950 1035 1235p 115p 235p 420p 420p . 635p 835p 915p 1020p
+1210 1040p 910p 610p ↓ 510p 340p 240p 140p 1110 810 640 ↓ . ↓ | Soddy {▲} | 500 500 640 ↑ 940 ↑ ↑ 105p ↑ 410p ↑ . ↑ ↑ 905p ↑
+1215 1045p 915p 615p 610p 515p 345p 245p 145p 1115 815 645 535 . 235 | Soddy Lake | 457 . 635 730 935 1025 1225p 100p 225p 405p 410p . 625p 825p 900p 1010p
+1225 1055p 920p 625p 615p 525p 350p 255p 150p 1120 820 655 540 . 240 | Bakewell {▲} | 450 . 625 725 925 1020 1220p 1250p 220p 355p 405p . 620p 820p 850p 1005p
+1230 1100p 925p 630p 620p 530p 355p 300p 155p 1125 825 700 545 . 245 | Sale Creek {▲} | 445 . 620 720 920 1015 1215p 1245p 215p 350p 400p . 615p 815p 845p 1000p
+1235 1105p 930p 635p 625p 535p 400p 305p 200p 1130 830 705 550 . 250 | Graysville Rd. | 440 . 615 715 915 1010 1210p 1240p 210p 340p 355p . 610p 810p 840p 955p
+1245 1110p 940p 640p ↓ 540p ↓ 310p 205p 1135 835 710 555 . ↓ | Graysville {▲} | 435 . 610 710 910 ↑ ↑ 1235p ↑ 340p ↑ . ↑ ↑ 835p ↑
+1255 1120p 950p 650p 630p 550p 410p 320p 215p 1145 845 ø720 605 . 300 | ar Dayton {▲} lv | 425 . 600 700 900 1000 1201p 1225p 200p 330p 345p 515p 600p 800p ø825p 945p
+. . 950p . 630p . 410p . 215p 1145 845 . 605 420 300 | lv Dayton {▲} ar | . . . 700 . 1000 1159 . 200p . 345p 454p 600p 800p . 945p
+. . 1011p . 651p . 431p . 236p 1206p 906 . 626 441 321 | Penine | . . . 639 . 939 1139 . 139p . 324p 445p 539p 739p . 924p
+. . 1020p . 700p . 440p . 245p 1215p 915 . 635 450 330 | ar Spring City {▲} lv | . . . 630 . 930 1130 . 130p . 315p 445p 530p 730p . 915p
+. . 1020p . 715p . 440p . 245p 1230p 930 . 650 450 330 | lv Spring City {▲} ar | . . . 625 . 915 1115 . 115p . 310p 430p 515p 715p . 915p
+. . 1035p . 730p . 455p . 300p 1245p 945 . 705 505 345 | Roddy | . . . 610 . 900 1100 . 100p . 255p 425p 500p 700p . 900p
+. . 1040p . 735p . 500p . 320p 1250p 950 . 710 510 350 | Glen Alice {(CT)} | . . . 605 . 855 1055 . 1255p . 250p 515p 455p 655p . 855p
+. . 1150p . 845p . 610p . 415p 200p 1100 . 820 620 500 | Rockwood {▲} {(ET)} | . . . 655 . 945 1145 . 145p . 340p 445p 545p 745p . 945p
+. . 1201 . ↓ . 620p . ↓ 215p 1115 . ↓ 630 515 | Harriman X Rds. | . . . 640 . ↑ 1130 . ↑ . 330p ↑ 530p ↑ . 930p
+. . 1215 . 915p . 635p . 440p 230p 1130 . 845 ↓ 530 | Harriman {▲} | . . . 630 . 915 1115 . 115p . 315p □400p 515p 715p . 915p
+. . 100 . 1000p . 715p . 530p 315p 1215p . 930 □730 615 | ar Oak Ridge {▲} lv | . . . 545 . 835 1035 . 1235p . 235p . 435p 635p . 835p
+. . 100 . 1015p . 730p . 545p 330p 1230p . 945 . 630 | lv Oak Ridge {▲} ar | . . . 545 . 830 1030 . 1230p . 230p . 430p 630p . 830p
+. . 110 . 1025p . 740p . 555p 340p 1240p . 955 . 640 | Solway | . . . 525 . 810 1010 . 1210p . 210p . 410p 610p . 810p
+. . 145 . 1100p . 815p . 630p 415p 115p . 1015 . 715 | ar Knoxville, Tenn. {▲} {(ET)} lv | . . . 500 . 745 945 . 1145 . 145p . 345p 545p . 745p
+
+[note] All Knoxville and Chattanooga schedules will go and come thru Graysville on Sundays.
+[note] MISPRINT? Table 3071, No. 31 (read up), Glen Alice (CT): printed 5 15 PM between Rockwood 4 45 PM (ET) below and Roddy 4 25 PM above; 4 15 PM is probably meant.
+
+[table 3072] Chattanooga-Monteagle-Sewanee-Cowan-Winchester-Tullahoma-Shelbyville-Lewisburg-Columbia-Shelbyville-Nashville
+at: 0.05 0.61 0.60 0.80
+date: 1948-01-26
+clock: Central
+cols: 4 9 1 13 10 - 7 5 | 3 6 12 8 11 2 14
+days: Dly Dly Dly Dly Dly Dly ExS ExS | Dly ExS Dly Dly Dly Dly Dly
+515p . 1230p . . . . . | lv Chattanooga, Tenn. {▲} ar | 1015 . . . . 1015p .
+600p . 115p . . . . . | Jasper {▲} | 930 . . . . 945p .
+#730p . #245p . . . . . | ar Monteagle {▲} lv | 815 . . . . 805p .
+745p 430p 300p 100p 830 . . . | lv Monteagle {▲} ar | #805 . 1040 155p 610p #755p .
+750p 435p 305p 105p 835 . . . | St. Andrews | 800 . 1035 150p 605p 750p .
+755p 440p 310p 115p 840 . . . | Sewanee-U. of South | 755 . 1030 145p 600p 745p .
+810p 455p 330p 125p 855 . . . | Cowan {▲} | 735 . 1010 125p 540p 725p .
+820p 505p 340p 135p 905 . . . | ar Winchester {▲} lv | 725 . 1000 115p 530p 715p .
+825p 515p 340p 140p 910 730 . . | lv Winchester {▲} ar | 715 . 1000 115p 530p 715p 915p
+840p 530p 355p 155p 925 745 . . | Estill Springs | 700 . 945 100p 515p 700p 900p
+855p 545p 410p 210p 940 800 . . | Tullahoma {▲} | 645 . 930 1245p 500p 645p 845p
+930p 620p 440p 240p 1010 840 . . | Shelbyville {▲} | 615 . 850 1215p 415p 615p 815p
+. 700p 510p 325p 1055 . . . | ar Lewisburg {▲} lv | . . . 1130 330p 530p 730p
+. . 515p 330p 1100 . 845 645 | lv Lewisburg {▲} ar | . 815 . 1130 330p 515p 730p
+. . 600p 415p 1145 . 830 730 | ar Columbia {▲} lv | . 730 . 1045 245p 430p 645p
+---
+. 630p 430p 245p 1020 840 . . | lv Shelbyville {C} ar | . . 840 1210p 410p 610p 810p
+. 810p 610p 425p 1159 1020 . . | ar Nashville {C} lv | . . 700 1030 230p 430p 630p
+
+[note] Table 3072: a brace joins the rows Shelbyville, Lewisburg and Columbia and runs on to the C (Crescent Stages) of lv Shelbyville, ar Nashville.
+[note] MISPRINT? Table 3072, No. 7: printed lv Lewisburg 8 45 AM, ar Columbia 8 30 AM, which goes back in time.
+
+[table 3073] McMinnville-Pelham-Winchester-Tullahoma-Fayetteville
+at: 0.59 0.61 0.97 0.80
+date: 1947-09-10
+clock: Central
+cols: 46 41 40 | 45 42 43
+days: Dly Dly Dly | Dly Dly Dly
+. . 630 | lv McMinnville, Tenn. ar | . . 645p
+. . 650 | Viola | . . 625p
+. . 710 | Hillsboro | . . 600p
+1230p . 730 | Pelham | 1230p . 545p
+1235p . 735 | Alto | 1220p . 535p
+1240p . 740 | Oak Grove | 1215p . 530p
+1250p . 750 | Dechard | 1205p . 520p
+100p . 800 | ar Winchester lv | 1201p . 515p
+---
+. 900 . | lv Winchester ar | . 450p .
+. 915 . | Winchester Springs | . 435p .
+. 935 . | Tullahoma | . 415p .
+. 945 . | Lynchburg Road | . 405p .
+. 955 . | Flat Creek Road | . 355p .
+. 1005 . | Lynchburg | . 345p .
+. 1015 . | Mulberry | . 330p .
+. 1035 . | ar Fayetteville, Tenn. lv | . 315p .
+
+[skipped] empty column left of No. 46 in table 3073

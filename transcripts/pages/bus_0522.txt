@@ -1,0 +1,184 @@
+format: 2
+page: bus_0522
+printed: 518
+kind: timetable
+company: Norfolk Southern Bus Corporation
+text: E. M. Fletcher, Vice President & General Manager; Fred W. Greene, Ass't. General Manager; 520 Park Avenue, Norfolk, 4, Va.
+
+[signs]
+(1) = Via Seashore Transportation Co.
+■ = Through bus. No change between Norfolk and Wilmington.
+○ = Saturday and Sunday only.
+ExS = Daily except Sunday.
+Sat. = Saturday only.
+Sun = Sunday only.
+▲ = Agency stations.
+Mon = Mondays only.
+° (small circle between hour and minutes) = Mondays only. (the guide: "Mon. or °—Mondays only.")
+↷ (arrow hooked over, standing above the first time of a column) = ? not explained
+↳ (arrow bent to the right, at the foot of a column) = ? not explained (on to the next column)
+f = ? not explained (flag stop)
+
+[table 2981] Norfolk-Portsmouth-Elizabeth City-Edenton-Plymouth-Williamston-Washington-Wilmington
+at: 0.04 0.10 0.62 0.38
+date: 1948-03-15
+cols: 301 303 551 503 305 307 553 309 555 513 311 313 315 557 517 317 319
+days: Dly Dly Dly Dly Dly Dly ○ Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly
+note 303,307,315,317 = ■ Through bus. No change between Norfolk and Wilmington.
+AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM | ^ READ DOWN
+700 700 . . 1015 1015 . 120p . . 230p 515p 515p . . 615p 930p | lv Norfolk, Va. {▲} | 
+- 720 . . - 1035 . 140p . . - - 535p . . - - | Portsmouth {▲} | 
+- 735 . . - 1050 . 155p . . - - 550p . . - - | Deep Creek, Va. | 
+- 802 . . - 1117 . 222p . . - - 617p . . - - | South Mills, N.C. | 
+f - . . f - . - . . f f - . . f f | South Norfolk, Va. | 
+f - . . f - . - . . f f - . . f f | Great Bridge | 
+f - . . f - . - . . f f - . . 650p f | Hickory, Va. | 
+745 - . . 1100 - . - . . 315p 600p - . . . 1015p | Moyock, N.C. {▲} | 
+800 - . . 1115 - . - . . 330p 615p - . . . 1030p | Sligo {▲} | 
+825 825 . . 1140 1140 . 245p . . 355p 640p 640p . . . 1055p | ar Elizabeth City {▲} | 
+↳ 830 . . ↳ 1145 . 250p . . 400p ↳ 645p . . . 1100p | lv Elizabeth City {▲} | 
+. 902 . . . 1217p . 322p . . 432p . 717p . . . 1132p | Hertford {▲} | 
+. 925 ↷ . . 1240p ↷ 345p ↷ . 455p . 740p ↷ . . 1155p | ar Edenton {▲} | 
+. 935 935 . . 1255p 1255p 355p 355p . 505p . 750p 750p . . 1155p | lv Edenton {▲} | 
+. 955 - . . 115p - 415p - . 525p . 810p - . . 1215 | Merry Hill {▲} | 
+. 1010 - . . 130p - 430p - . 540p . 825p - . . 1230 | Windsor {▲} | 
+. 1035 - . . 155p - 455p - . 605p . 850p - . . 1255 | ar Williamston {▲} | 
+. 1040 - . . 200p - 500p - . 610p . 855p - . . 1255 | lv Williamston {▲} | 
+. - 955 ↷ . - 115p - 415p ↷ - . - 810p ↷ . - | ar Pea Ridge | 
+. - 955 1000 . - 115p - 415p 415p - . - 810p 815p . - | lv Pea Ridge | 
+. - - f . - f - - f - . - - f . - | ar Creswell | 
+. - - 1030 . - 145p - - 445p - . - - 845p . - | ar Columbia {▲} | 
+. - f . . - . - f . - . - f . . - | Roper | 
+. - 1025 . . - . - 445p . - . - 840p . . - | Plymouth {▲} | 
+. - f . . - . - f . - . - . . . - | Bowen | 
+. 1115 1125 . . 235p . 535p 545p . 645p . 930p . . . 130 | ar Washington, N.C. {▲} | 
+---
+. 1135 1135 . . 240p . . . . °700p . 940p . . . °135 | lv Washington {▲} (1) | 
+. 1245p 1245p . . 340p . . . . °800p . 1040p . . . °236 | ar New Bern {▲} (1) | 
+. 155p 155p . . 450p . . . . °910p . 1150p . . . °345 | ar Jacksonville {▲} (1) | 
+. 330p 330p . . 625p . . . . °1045p . 120 . . . . | ar Wilmington {▲} (1) | 
+
+[table 2981] Wilmington-Washington-Williamston-Plymouth-Edenton-Elizabeth City-Portsmouth-Norfolk
+at: 0.04 0.39 0.62 0.67
+date: 1948-03-15
+cols: 302 502 304 306 508 552 308 310 510 554 312 314 316 514 556 318 320 322 324
+days: Dly Dly Dly Dly Dly Dly Dly Dly ○ ○ Dly Dly ExS Dly Dly Dly Dly Dly Sun
+note 308,312,322 = ■ Through bus. No change between Norfolk and Wilmington.
+AM AM AM AM AM AM AM PM PM AM AM PM PM PM PM PM PM PM PM | ^ READ DOWN
+. . . . . 630 630 . . 1030 1030 . . . °1230p °1230p 300p 600p 715p | lv Wilmington, N.C. {▲} (1) | 
+. . . . . 805 805 . . 1205p 1205p . . . °200p °200p 430p 730p 900p | lv Jacksonville {▲} (1) | 
+. . . . . 915 915 . . 115p 115p . . . °310p °310p 540p 840p 1015p | lv New Bern {▲} (1) | 
+. . . . . 1015 1015 . . 215p 215p . . . °410p °410p 645p 940p 1120p | ar Washington {▲} (1) | 
+---
+. . . 720 . 1030 1030 . . 225p 225p . . . 415p 415p 700p 945p 1135p | lv Washington {▲} | 
+. . . - . f - . . f - . . . f - - - - | Bowen | 
+. . 630 - . 1130 - . . 325p - . . . 515p - - - - | Plymouth {▲} | 
+. . f - . f - . . f - . . . f - - - - | Roper | 
+. 630 - - 1130 - - . 320p - - . . 515p - - - - - | lv Columbia {▲} | 
+. f - - f - - . f - - . . f - - - - - | lv Creswell | 
+. 700 700 - 1159 1201p - . 350p 355p - . . 545p 545p - - - - | ar Pea Ridge | 
+. ↳ 700 - ↳ 1201p - . ↳ 355p - . . ↳ 545p - - - - | lv Pea Ridge | 
+. . - 755 . - 1105 . . - 300p . . . - 450p 735p 1020p 1210 | ar Williamston {▲} | 
+. . - 800 . - 1115 . . - 310p . . . - 455p 740p 1025p 1210 | lv Williamston {▲} | 
+. . - 825 . - 1140 . . - 335p . . . - 520p 805p 1050p 1235 | Windsor {▲} | 
+. . - 840 . - 1155 . . - 350p . . . - 535p 820p 1105p 1250 | Merry Hill {▲} | 
+. . 725 900 . 1220p 1215p . . 415p 410p . . . 605p 555p 840p 1125p 110 | ar Edenton {▲} | 
+. . 730 910 . ↳ 1225p . . ↳ 420p . . . ↳ 605p 845p 1130p 110 | lv Edenton {▲} | 
+. . 753 933 . . 1248p . . . 443p . . . . 628p 908p 1153p 133 | Hertford {▲} | 
+. . 825 1005 . . 120p . . . 515p ↷ . . . 700p 940p 1225 205 | ar Elizabeth City {▲} | 
+710 . 830 1010 . . 125p 125p . . 520p 520p . . . 705p 945p 1225 205 | lv Elizabeth City {▲} | 
+735 . - 1035 . . - 150p . . - 545p . . . - 1010p - - | Sligo {▲} | 
+750 . - 1050 . . - 205p . . - 500p . . . - 1025p - - | Moyock, N.C. {▲} | 
+f . - f . . - f . . - f 650p . . - f - - | Hickory, Va. | 
+f . - f . . - f . . - f f . . - f - - | Great Bridge | 
+f . - f . . - f . . - f f . . - f - - | South Norfolk, Va. | 
+- . 853 - . . 148p - . . 543p - - . . 728p - 1248 228 | South Mills, N.C. | 
+- . 920 - . . 215p - . . 610p - - . . 755p - 115 255 | Deep Creek, Va. | 
+- . 935 - . . 230p - . . 625p - - . . 810p - 130 310 | Portsmouth {▲} | 
+835 . 955 1135 . . 250p 250p . . 645p 645p 720p . . 830p 1110p 150 330 | ar Norfolk, Va. {▲} | 
+[note] MISPRINT? table 2981, run 314: Moyock printed 5 00 after Sligo 5 45 and before Norfolk 6 45; surely meant 6 00.
+
+[table 2982] Williamston-Columbia (Eastbound)
+at: 0.04 0.67 0.50 0.79
+date: 1948-03-15
+cols: 304 501 503 505 553 507 554 509 556 511 513 515 517
+days: Dly Sat. Dly Dly ○ Dly ○ Dly Dly Dly Dly Sat. Sat.
+AM AM AM AM PM PM PM PM PM PM PM PM PM | ^ READ DOWN
+. 715 . 1110 . 235p . . . 625p . 1015p . | lv Williamston, N.C. {▲} | 
+. f . f . f . . . f . f . | Jamesville | 
+. 800 . 1155 . 315p ↷ . . 710p ↷ 1100p ↷ | ar Plymouth {▲} | 
+630 . . 1200p . . 325p . 515p . 745p . 1100p | lv Plymouth {▲} | 
+f . . f . . f . f . f . f | Roper | 
+700 . 1000 1230p 115p . 355p 415p 545p . 815p . 1130p | Pea Ridge | 
+. . f f f . . f . . f . f | Creswell | 
+. . 1030 100p 145p . . 445p . . 845p . 1159p | ar Columbia, N.C. {▲} | 
+
+[table 2982] Columbia-Williamston (Westbound)
+at: 0.51 0.67 0.97 0.79
+date: 1948-03-15
+cols: 502 504 506 551 508 510 512 555 514 516 557 518 520
+days: Dly Sat. Dly Dly Dly ○ Dly Dly Dly Dly Dly Sat. Sat.
+AM AM AM AM AM PM PM PM PM PM PM PM PM | ^ READ DOWN
+630 . 845 . 1130 320p . . 515p . . 1000p . | lv Columbia, N.C. {▲} | 
+f . f . f f . . f . . f . | Creswell | 
+700 . 915 955 1159 350p . 415p 545p . 810p 1030p . | Pea Ridge | 
+. . f f . . . f f . f f . | Roper | 
+. . 945 1025 . . . 445p 610p . 840p 1100p ↷ | ar Plymouth {▲} | 
+. 810 955 . . . 410p . . 745p . . 1100p | lv Plymouth {▲} | 
+. f f . . . f . . f . . f | Jamesville | 
+. 855 1040 . . . 455p . . 830p . . 1145p | ar Williamston, N.C. {▲} | 
+
+[table 2983] Edenton-Ahoskie-Murfreesboro (printed sideways)
+at: 0.63 0.10 0.79 0.38
+date: 1948-03-15
+cols: 594 592 589 588 586 | 587 590 591 593 595
+days: Sat. Sat. Sat. Dly Dly | Dly Sat. Dly Sat. Sat.
+PM PM PM AM AM | ^ DOWN / UP | PM PM PM PM PM
+. . . . 745 | lv Edenton, N.C. {▲} ar | . . . . 1140p
+. 550p . . 810 | Merry Hill {▲} | . . 510p . 1120p
+930p 610p . . 830 | Colerain | . . 445p 830p 1100p
+f f . . f | Powellsville | . . f f f
+1000p 640p 1245p 900 900 | Ahoskie | 1230p 200p 415p 800p 1030p
+. . f f . | Powellsville | f f . . .
+. . 115p 930 . | Colerain | 1201p 130p . . .
+. . . 1010 . | Winton | 1120 . . . .
+. . . 1030 . | ar Murfreesboro, N.C. lv | 1100 . . . .
+
+[table 2984 departures] Bus Connections with Cape Charles Ferry
+at: 0.80 0.10 0.97 0.26
+cols: - -
+555 450{Mon} | departures
+700 735 | departures
+830 905 | departures
+1000 1035 | departures
+1130 1205p | departures
+100p 135p | departures
+255p 305p | departures
+400p 435p | departures
+530p 605p | departures
+700p 735p | departures
+830p 905p | departures
+1000p 1035p | departures
+. 1205 | departures
+note #1 = Lv Norfolk (▲)
+note #2 = Lv Little Creek
+
+[table 2985] Suffolk-Elizabeth City-Edenton
+at: 0.63 0.39 0.97 0.52
+date: 1948-03-15
+cols: 455 453 451 | 452 454 456
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ DOWN / UP | AM PM PM
+335p 1135 720 | lv Suffolk, Va. {▲} ar | 1115 325p 750p
+f f f | Corapeake, N.C. | f f f
+415p 1215p 800 | Sunbury | 1035 245p 705p
+f - f | Gliden | f - f
+f - f | Valhalla | f - f
+505p - 900 | ar Edenton {▲} lv | 935 - 605p
+. f . | Jordan's Store | . f .
+. f . | Temple's Service Station | . f .
+. f . | Pasquotank | . f .
+. f . | Davis Station | . f .
+. 115p . | ar Elizabeth City, Va. {▲} lv | . 145p .
+
+[note] 2986. Schedules Between Norfolk and Virginia Beach. (Interline ticket information available at ▲Norfolk and ▲Virginia Beach) "Every Hour on The Hour" 6:00 a.m. through 12:00 midnight
