@@ -1,0 +1,305 @@
+format: 2
+page: bus_0368
+printed: 364
+kind: timetable
+company: Illinois Highway Transportation Co.
+text: "Over the Short Routes"
+text: 910-12-14 S. Adams Street, Peoria, 2, Ill.
+text: Tables 1214-1220b
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+◊ = Daily except Sundays and Holidays.
+X = No passengers carried whose point of origin is Peoria and destination Lincoln or Decatur and vice versa.
+x = Will hold for connections.
+(1) = Illinois Highway Transportation Co.
+(2) = Illinois Greyhound Lines.
+(4) = Illinois Transit Lines.
+(5) = Cumberland Coaches.
+(6) = Carbondale-Harrisburg Coach Lines.
+(7) = Burlington Trailways.
+(12) = Deluxe Trailways.
+(13) = Peoria Rockford Bus Co.
+(15) = Southeastern Greyhound Lines.
+(17) = Florida Greyhound Lines.
+↶ = ? not explained (curved arrow drawn from the column to the right down into this column)
+⤻ = ? not explained (curved arrow drawn in the column, down and up again towards the column to the right, read upwards)
+
+[skipped] name of the general manager
+
+[table 1214] Peoria-Lincoln-Decatur
+at: 0.04 0.10 0.335 0.265
+date: 1948-06-21
+clock: Central Standard Time
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+text: Down; Up
+PM PM AM | ^ | AM PM PM
+500p 210p 1000 | lv Peoria (Bus Dpt.) ar {▲ X} | 1140 455p 1040p
+505p 215p 1005 | E. Peoria | 1130 445p 1030p
+510p 220p 1010 | Creve Coeur | 1125 440p 1025p
+525p 235p 1025 | Pekin {▲} | 1110 425p 1010p
+535p 248p 1038 | So. Pekin Jct. | 1055 410p 955p
+550p 308p 1058 | Green Valley | 1050 405p 950p
+600p 320p 1100 | Delavan {▲} | 1035 350p 935p
+615p 331p 1121 | Emden Jct. | 1020 335p 920p
+617p 333p 1123 | Hartsburg | 1015 330p 915p
+635p 350p 1140 | Lincoln {▲ X} | 959 315p 859p
+638p 353p 1142 | Maple Grove | 952 307p 852p
+650p 405p 1153 | Mt. Pulaski {▲} | 940 255p 840p
+705p 420p 1207p | Latham {▲} | 925 240p 825p
+715p 430p 1217p | Warrensburg {▲} | 915 230p 815p
+740p 448p 1235p | ar Decatur, Ill. lv {▲ X} Union Bus Depot | 900 215p 800p
+
+[table 1217] Peoria-Decatur-Pana-Taylorville-St. Louis
+at: 0.345 0.11 0.68 0.265
+date: 1948-06-21
+cols: - - - - | - - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+text: Read Down; Read Up
+PM PM AM AM | ^ | AM PM PM PM PM
+500p 210p 1000 . | lv Peoria, Ill. ar {▲ (1)} | 1140 . 455p 1040p .
+525p 235p 1025 . | Pekin {▲ (1)} | 1110 . 425p 1010p .
+635p 350p 1140 . | Lincoln {▲ (1)} | 959 . 315p 859p .
+740p 448p 1235p . | ar Decatur lv {▲ (1)} | 900 . 215p 800p .
+---
+525p 215p 1215p . | lv Bloomington ar {(1)} | 1005 145p 506p 836p .
+615p 305p 105p ◊545 | Clinton {(1)} | 915 1255p 425p 755p 1155p
+655p 344p 144p ◊630 | ar Decatur lv {(1)} | ◊835 1215p 345p 715p 1115p
+---
+920p 535p 150p 750 | lv Decatur ar {(12)} | 623 1115 140p 530p 1025p
+1012p 630p ↓ 845 | Pana {(12)} | ↑ ↑ 1245p ↑ 930p
+1101p 725p ↓ 935 | Hillsboro {(12)} | ↑ ↑ 1150 ↑ 835p
+↓ ↓ 234p ↓ | Taylorville {(12)} | 538 1032 ↑ 445p ↑
+1115p 740p 330p 950 | Litchfield {(12)} | 443 935 1135 350p 820p
+↓ 905p 455p ↓ | Alton, Ill. {(12)} | 320 808 ↑ 225p ↑
+1245 935p 540p 1145 | ar St. Louis, Mo. lv {(12)} | 240 725 945 140p 630p
+
+[table 1218] Peoria-Pekin-Lincoln-Decatur-Effingham-W. Frankfort-Evansville
+at: 0.69 0.10 0.97 0.285
+date: 1948-06-21
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+text: Down; Up
+PM AM AM | ^ | AM PM PM
+500p 1000 . | lv Peoria, Ill. ar {▲ (1)} | 1140 455p 1040p
+525p 1025 . | Pekin {▲ (1)} | 1110 425p 1010p
+635p 1140 . | Lincoln {▲ (1)} | 959 315p 859p
+740p 1235p . | ar Decatur lv {▲ (1)} | 900 215p 800p
+---
+525p 1215p 725 | lv Bloomington ar {(1)} | 1005 506p 836p
+615p 105p 815 | Clinton {(1)} | 915 425p 755p
+655p 144p 855 | ar Decatur lv {(1)} | ◊835 345p 715p
+---
+745p 305p 915 | lv Decatur ar {(6)} | 835 215p 625p
+835p 355p 1005 | Shelbyville {(6)} | 731 128p 531p
+930p 457p 1100 | Effingham {(6)} | 630 1232p 435p
+. 604p 1214p | Flora {(6)} | . 1135 323p
+. 647p 1257p | Fairfield {(6)} | . 1052 240p
+. 735p 145p | Carmi {(6)} | . 957 155p
+. 935p 350p | West Frankfort {(6)} | . 831 ↑
+. 1025p 445p | Carbondale {(6)} | . 740 1045
+. 1149p 554p | Marion {(6)} | . ↑ 1134
+. 1230 253p | Harrisburg, Ill. {(6)} | . 700 1215p
+. 900p 305p | ar Evansville, Ind. lv {(6)} | . 700 1230p
+
+[table 1215] Peoria-East Peoria-Creve Coeur-Pekin
+at: 0.04 0.265 0.505 0.345
+date: 1948-06-21
+clock: Central Standard Time
+[note] Lv Peoria Bus Depot (127 N. Jefferson St.) weekdays 6 00 a.m. and 6 30 a.m., then every 20 minutes to 6 30 p.m., then every 30 minutes to 12 00 midnight. Sundays and Holidays 6 05 a.m., 7 05 a.m., then every 30 minutes until 12 00 midnight.
+[note] Lv Pekin Bus Depot (Arcade Bldg.), weekdays 5 50 a.m. and every 20 minutes to 6 30 p.m., then every 30 minutes to 12 00 midnight. Sundays and Holidays 7 00 a.m. and 8 00 a.m., then every 30 minutes until 12 00 midnight.
+
+[table said] Peoria to Pekin, weekdays
+from: note
+cols: - - - -
+note #2 = Then every 20 minutes until
+note #3 = Then every 30 minutes until
+600 630 630p 1200 | lv Peoria Bus Depot (127 N. Jefferson St.)
+
+[table said] Peoria to Pekin, Sundays and Holidays
+from: note
+cols: - - -
+note #2 = Then every 30 minutes until
+605 705 1200 | lv Peoria Bus Depot (127 N. Jefferson St.)
+
+[table said] Pekin to Peoria, weekdays
+from: note
+cols: - - -
+note #1 = Then every 20 minutes until
+note #2 = Then every 30 minutes until
+550 630p 1200 | lv Pekin Bus Depot (Arcade Bldg.)
+
+[table said] Pekin to Peoria, Sundays and Holidays
+from: note
+cols: - - -
+note #2 = Then every 30 minutes until
+700 800 1200 | lv Pekin Bus Depot (Arcade Bldg.)
+
+[table 1216] Omaha-Des Moines-Davenport-Galesburg-Peoria-Decatur-Evansville-Chattanooga-Miami
+at: 0.04 0.345 0.505 0.645
+date: 1948-06-21
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+text: Read Down; Read Up
+AM PM AM AM AM | ^ | AM AM AM PM PM
+120 . 1259 . . | lv Omaha, Nebr. ar {(7)} | 550 . 705 . .
+715 . ↓ . . | Des Moines, Ia. {(7)} | 1135p . ↑ . .
+1010 . 725 . . | Ottumwa {(7)} | 844p . 1259 . .
+1255p . 945 . . | Burlington, Ia. {(7)} | 600p . 1054p . .
+225p . 1110 830 . | Galesburg, Ill. {(7)} | 430p . 923p . .
+405p . 1240p 1000 . | ar Peoria, Ill. lv {(7)} | 300p . 745p . .
+---
+110p . 915 500 . | lv Davenport, Ia. ar {(2)} | 320p . 835p 905p .
+115p . 920 505 . | Rock Island, Ill. {(2)} | 315p . 830p 900p .
+130p . 940 520 . | Moline {(2)} | 300p . 815p 845p .
+245p . 1102 ↓ . | Kewanee {(2)} | 145p . ↑ 735p .
+↓ . ↓ ◊725 . | Galesburg {(2)} | ↑ . ◊655p ↑ .
+420p . 1240p ◊850 . | ar Peoria, Ill. lv {(2)} | 1201p . ◊535p 600p .
+---
+500p . 210p 1000 . | lv Peoria, Ill. ar {▲ (1)} | 1140 . 455p . 1040p
+525p . 235p 1025 . | Pekin {▲ (1)} | 1110 . 425p ⤻ 1010p
+635p . 350p 1140 . | Lincoln {▲ (1)} | 959 . 315p . 859p
+740p . 448p 1235p . | ar Decatur, Ill. lv {▲ (1)} | 900 . 215p . 800p
+---
+. 525p 215p 1215p 725 | lv Bloomington, Ill. ar {▲ (1)} | 1005 1145 506p 836p ↑
+. 621p 305p 105p 815 | Clinton {▲ (1)} | 915 1055 425p 755p ↑
+↶ 655p 344p 144p 855 | ar Decatur, Ill. lv {▲ (1)} | ◊835 1015 345p 715p ↑
+---
+830p . 540p x145p 915 | lv Decatur ar {(4)} | 830 1005 210p 715p 625p
+- . 710p 315p 1050 | ar Mattoon lv {(4)} | 650 835 1245p 543p -
+- . 736p 340p 1112 | Charleston {(4)} | 620 810 1220p 521p -
+- . 840p 445p 1220p | Paris, Ill. {(4)} | . 705 1115 415p -
+- . 925p 530p 105p | ar Terre Haute, Ind. {(4)} | . 620 1030 330p -
+---
+- . . 445p 145p | lv Mattoon ar {(5)} | . . 1150 500p -
+- . . 643p 343p | Olney {(5)} | . . 942 300p -
+905 . . 900p 600p | ar Evansville, Ind. lv {(5)} | . . 725 1245p 1230p
+---
+930 . . 1230 700p | lv Evansville, Ind. ar {(15)} | . . 535 1038 .
+312p . . 535 1159p | ar Nashville, Tenn. {(15)} | . . 1230 515 .
+1015p . . 1030 445 | Chattanooga, Tenn. {(15)} | . . 800p 1230 .
+359 . . 429p 1022 | Atlanta, Ga. {(15)} | . . 430p 900p .
+800 . . 745p 142p | Macon, Ga. {(15)} | . . 100p 515p .
+434p . . 415 1000p | Jacksonville, Fla. {(15)} | . . . 845 .
+305 . . 330p 910 | ar Miami, Fla. lv {(17)} | . . . 1100p .
+note #1,#10 rows Mattoon to Evansville, Ind. = Via C. & H. No. 6 (printed sideways)
+
+[table 1216a] Rockford-La Salle-Bloomington-Decatur
+at: 0.04 0.645 0.505 0.745
+date: 1948-06-21
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+text: Read Down; Read Up
+PM PM PM AM AM | ^ | AM PM PM PM AM
+900p 445p 1230p 950 600 | lv Rockford, Ill. ar {(13)} | 1115 405p 645p 930p 215
+945p 530p 115p 1035 645 | Rochelle {(13)} | 1030 319p 600p 845p 135
+920p 525p 110p ↓ ↓ | Dixon {(13)} | 1038 335p ↑ 900p ↑
+1111p 655p 240p 1155 811 | La Salle {(13)} | 904 148p 430p 719p 1209
+100 850p 430p 140p 1000 | ar Bloomington lv {(13)} | 715 1150 240p 525p 1020p
+---
+725 945p 525p 340p 1005 | lv Bloomington ar {(1)} | 715 1145 145p 506p 836p
+815 1030p 605p 430p 1055 | Clinton {(1)} | 630 1055 1255p 425p 755p
+859 1114p 645p 514p 1139 | ar Decatur, Ill. lv {(1)} | . 1015 1215p 345p 715p
+
+[table 1219] Chicago-Aurora-Ottawa-Streator-Peoria-Lincoln-Decatur
+at: 0.51 0.42 0.73 0.565
+date: 1948-06-21
+cols: - | -
+days: Dly | Dly
+text: Dn; Up
+AM | ^ | PM
+715 | lv Chicago ar {(2)} | 1135p
+856 | Aurora {(2)} | 954p
+1012 | Ottawa {(2)} | 838p
+1036 | Streator {(2)} | 804p
+1210p | ar Peoria lv {(2)} | 630p
+---
+210p | lv Peoria ar {▲} | 455p
+235p | Pekin {▲} | 425p
+350p | Lincoln {▲} | 315p
+448p | ar Decatur lv {▲} | 215p
+
+[table 1220] Freeport-Peoria-Decatur
+at: 0.735 0.42 0.97 0.565
+date: 1948-06-21
+cols: - | - -
+days: Dly | Dly Dly
+text: Dn; Up
+[note] x = Will hold for connection.
+AM | ^ | PM PM
+830 | lv Freeport, Ill. ar {(2)} | 345p 1025p
+936 | Dixon {(2)} | 230p 900p
+1001 | Sterling {(2)} | 208p 838p
+1230p | ar Peoria lv {(2)} | x1140 600p
+---
+210p | lv Peoria ar {▲} | 1140 455p
+235p | Pekin {▲} | 1110 425p
+350p | Lincoln {▲} | 959 315p
+448p | ar Decatur, Ill. lv {▲} | 900 215p
+
+[table 1220a] Bloomington-Clinton-Decatur
+at: 0.51 0.565 0.97 0.71
+date: 1948-06-21
+cols: | - - - - - - - -
+days: | ◊ Dly Dly Dly Dly ■ Dly Dly
+text: Read Down
+reads: down
+* = Daily.
+■ = Friday and Saturday only.
+| ^ | AM AM AM PM PM AM PM PM
+| Bloomington, Ill. lv | . 725 1030 1215p 215p 345p 525p 945p
+| Hendrix | . 738 1043 1228p 228p 358p 538p 958p
+| Randolph | . 742 1047 1232p 232p 402p 542p 1002p
+| Heyworth | . 753 1058 1243p 243p 413p 553p 1013p
+| Wapella | . 805 1110 1255p 255p 425p 605p 1025p
+| Clinton | 545 815 1120 105p 305p 435p 615p 1035p
+| Ospur | 552 821 1126 111p 311p 441p 621p 1041p
+| Maroa | 600 828 1133 118p 318p 448p 628p 1048p
+| Emery | 607 835 1140 125p 325p 455p 635p 1055p
+| Forsyth | 615 842 1147 132p 332p 502p 642p 1102p
+| Maryland Heights | 619 845 1150 135p 335p 505p 645p 1105p
+| Decatur, Ill. ar | 630 855 1159 144p 344p 515p 655p 1115p
+
+[table 1220a] Decatur-Clinton-Bloomington
+at: 0.51 0.71 0.97 0.805
+date: 1948-06-21
+cols: | - - - - - - - - -
+days: | Dly ◊ Dly Dly Dly ■ ◊ Dly Dly
+text: Read Down
+reads: down
+* = Daily.
+■ = Friday and Saturday only.
+| ^ | AM AM AM PM PM PM PM PM PM
+| Decatur, Ill. lv | . 835 1015 1215p 215p 345p 515p 715p 1115p
+| Maryland Heights | . 845 1025 1225p 225p 355p 525p 725p 1125p
+| Forsyth | . 848 1028 1228p 228p 358p 528p 728p 1128p
+| Emery | . 855 1035 1235p 235p 405p 535p 735p 1135p
+| Maroa | . 902 1042 1242p 242p 412p 542p 742p 1142p
+| Ospur | . 909 1049 1249p 249p 419p 549p 749p 1149p
+| Clinton | 630 *915 1055 1255p 255p 425p 555p 755p 1155p
+| Wapella | 640 *925 1105 105p 305p 433p . 803p .
+| Heyworth | 652 *937 1117 117p 317p 443p . 813p .
+| Randolph | 702 *948 1128 128p 328p 456p . 826p .
+| Hendrix | 705 *952 1132 132p 332p 458p . 828p .
+| Bloomington, Ill. ar | 715 *1005 1145 145p 345p 506p . 830p .
+
+[table 1220b] Chicago-Pontiac-Bloomington-Decatur
+at: 0.51 0.805 0.97 0.885
+date: 1948-06-21
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+text: Read Down; Read Up
+PM PM AM AM AM | ^ | PM PM PM PM AM
+445p 1215p 930 800 100 | lv Chicago, Ill. ar {(2)} | 320p 425p 630p 935p 440
+556p 150p 1040 910 210 | Joliet {(2)} | 145p 315p 520p 803p ↑
+704p 254p 1144 1015 310 | Dwight {(2)} | 1242p 212p 417p 700p 236
+757p 336p 1240p 1111 350 | Pontiac {(2)} | 1148 123p 337p 611p 156
+901p 438p 140p 1212p 448 | ar Bloomington lv {(2)} | 1051 1226p 240p 509p 1254
+---
+945p 525p 340p 1215p 725 | lv Bloomington ar {(1)} | 1003 1150 150p 506p 920p
+1030p 605p 430p 105p 815 | Clinton {(1)} | 920 1100 100p 425p 830p
+1114p 645p 514p 149p 859 | ar Decatur, Ill. lv {(1)} | ◊835 1015 1215p 345p 745p
+
+[note] MISPRINT? Table 1220a Bloomington-Decatur, column marked ■ (Friday and Saturday only): the head says AM, the figures are printed bold (PM), 3 45 to 5 15, between the 2 15 PM and 5 25 PM buses.
+[note] As printed in table 1216a, the time at Dixon is earlier than that at Rochelle in the 9 00 PM, 4 45 PM and 12 30 PM buses from Rockford (9 20, 5 25, 1 10).

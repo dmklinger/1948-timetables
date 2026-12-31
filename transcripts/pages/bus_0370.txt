@@ -1,0 +1,127 @@
+format: 2
+page: bus_0370
+printed: 366
+kind: timetable
+company: Illini-Swallow Lines
+text: Illini-Swallow, Gen. Office 118-120 S. Walnut, Champaign, Ill.
+
+[signs]
+(1) = Swallow Coach Lines.
+(2) = Illini Coach Co.
+(3) = Pennsylvania Greyhound.
+(4) = Burlington Trailways.
+(5) = Illinois Greyhound Lines, Inc.
+(7) = Overland Greyhound.
+♟ = C. B. & Q. R.R.
+▲ = Interline ticket office.
+♦ = No local service between Hillery Road and Danville.
+# = Rest stop.
+‖ = Meal stop.
+● = Change buses.
+△ = No local service between Bloomington and Mackinaw.
+○ = No local service between East Peoria and Peoria.
+◊ = Daily except Sundays and Holidays.
+▬ = heavy black bar inside a column; another bus begins there.
+↶ = ? not explained (curved arrow drawn from the column to the right down into this column)
+↷ = ? not explained (curved arrow drawn from this column into the column to the right, read upwards)
+
+[table 1221] Indianapolis-Danville-Champaign-Bloomington-Pekin-Peoria
+at: 0.04 0.085 0.96 0.855
+date: 1948-04-25
+cols: 126 108-24 106-8 128-22 104-14 20 102-6 130-16 18 | 125 101-23 19 103-5 - 105-15 25 107-7 17 127-9
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: Read Down; Read Up
+PM PM PM AM AM AM AM AM AM | ^ | AM PM PM PM PM PM AM AM AM AM
+630p 630p 300p 1150 930 . 715 530 100 | lv New York, N. Y. ar {(3)} | 1027 447p . 707p . 927p . 436 . 608
+745 730 300 1235 1000p . 800p 530p 100p | lv Pittsburgh, Pa. ar {(3)} | 1050p 355 . 553 . 945 . 415p . 605p
+537p 407p 1152 952 ↓ . 507 152 1037p | lv Dayton, Ohio lv {(3)} | ↑ 748p . 913p . 113 . 653 . 938
+800p 605p 150p 1215p 810 . 730 350 100 | ar Indianapolis, Ind. lv {(3)} | 1010 320p . 435p . 835p . 200 . 525
+---
+700p 300p 1100 900 700 500 . 100 1030p | lv Cincinnati, Ohio ar {(3)} | 355p 555p . 955p . 155 355 555 . 750
+955p 555p 155p 1155 955 755 . 355 1230 | ar Indianapolis, Ind. lv {(3)} | 1100 100p . 500p . 900p 1100p 100 . 350
+---
+600p 200p 1000 900 600 400 245 1201 1000p | lv Louisville, Ky. ar {(3)} | 155p 500p 700p 900p . 1255 255 455 655 855
+1000p 600p 200p 1255p 1000 755 545 355 200 | ar Indianapolis, Ind. lv {(3)} | 1000 100p 300p 500p . 900p 1100p 100 300 500
+---
+[126] [108-24] [106-8] [128-22] [104-14] [20] [102-6] [130-16] [18] | ^ Run Numbers | [125] [101-23] [19] [103-5] . [105-15] [25] [107-7] [17] [127-9]
+1000p 615p 215p . 1045 . 735 400 . | 0 lv Indianapolis, Ind. ar {▲ ● (1)} | 940 1205p . 420p . 815p . 1125p . 320
+1022p 637p ↓ . 1107 . 757 422 . | 8 Girl's School | 918 ↑ . 358p . 753p . 1103p . 258
+1024p 639p ↓ . 1109 . 759 424 . | 10 Clermont {▲} | 916 ↑ . 356p . 751p . 1101p . 256
+1033p 648p ↓ . 1118 . 808 433 . | 15 Brownsburg {▲} | 907 ↑ . 347p . 742p . 1052p . 247
+1038p 653p ↓ . 1123 . 813 438 . | 18 Pittsboro {▲} | 902 ↑ . 342p . 737p . 1047p . 242
+1047p 702p ↓ . 1132 . 822 447 . | 23 Lizton {▲} | 853 ↑ . 333p . 728p . 1038p . 233
+1056p 711p ↓ . 1141 . 831 456 . | 28 Jamestown {▲} | 844 ↑ . 324p . 719p . 1029p . 224
+1105p 720p ↓ . 1150 . 840 505 . | 33 New Ross {▲} | 835 ↑ . 315p . 710p . 1020p . 215
+1115p 730p ↓ . 1200p . 850 515 . | 39 Mace | 825 ↑ . 305p . 700p . 1010p . 205
+↓ ↓ 300p . ↓ . ↓ ↓ . | 27 Lebanon {▲} | ↑ 1120 . ↑ . ↑ . ↑ . ↑
+↓ ↓ 314p . ↓ . ↓ ↓ . | 35 Dover | ↑ 1105 . ↑ . ↑ . ↑ . ↑
+↓ ↓ 321p . ↓ . ↓ ↓ . | 39 Shannondale | ↑ 1058 . ↑ . ↑ . ↑ . ↑
+↓ ↓ 333p . ↓ . ↓ ↓ . | 46 Smartsburg | ↑ 1047 . ↑ . ↑ . ↑ . ↑
+1125p 740p 340p . 1210p . 900 525 . | 45 Crawfordsville {▲} | 815 1040 . 255p . 650p . 1000p . 155
+1137p 755p 355p . 1225p . 915 537 . | 54 Waynetown {▲} | 800 1025 . 240p . 635p . 945p . 140
+1148p 808p 408p . 1238p . 928 548 . | 62 Hillsboro {▲} | 747 1012 . 227p . 622p . 932p . 127
+1153p 813p 413p . 1243p . 933 553 . | 65 Jct. 34 & 41 Sunny Inn | 742 1007 . 222p . 617p . 927p . 122
+1200 815p 415p . 1245p . 935 555 . | 66 ar Veedersburg lv {▲} | 740 1005 . 220p . 615p . 925p . 120
+1210 825p 425p . 1255p . 945 600 . | 66 lv Veedersburg ar {▲} | 735 955 . 210p . 605p . 915p . 120
+1223 838p 438p . 108p . 958 610 . | 73 Covington, Ind. {▲} | 721 941 . 156p . 551p . 901p . 106
+1245 900p 500p ▬ 130p . 1020 630 . | 86 ar Danville, Ill. lv {▲} | 700 920 . 135p . 530p . 840p . 1245
+1250 905p 505p 415p 135p . 1025 635 . | 86 lv Danville, Ill. ar {▲ ♦} | 655 915 . 130p 500p 525p . 835p . 1240
+100 915p 515p 425p 145p . 1035 645 . | 89 Hillery Road {♦} | 645 904 . 119p 450p 514p . 824p . 1229
+110 925p 525p 435p 155p . 1045 655 . | 94 Oakwood {▲} | 635 853 . 108p 440p 503p . 813p . 1218
+119 934p 534p ▬ 204p . 1054 704 . | 99 Muncie | 626 844 . 1259p . 454p . 804p . 1209
+121 936p 536p . 206p . 1056 706 . | 100 Fithian | 624 842 . 1257p . 452p . 802p . 1207
+124 939p 539p . 209p . 1059 709 . | 102 Jct. 150 & 49 | 620 839 . 1254p . 449p . 759p . 1204
+129 945p 545p . 215p . 1105 715 . | 105 Ogden {▲} | 615 834 . 1249p . 444p . 754p . 1159p
+137 954p 554p . 224p . 1114 724 . | 110 St. Joseph {▲} | 606 825 . 1240p . 435p . 745p . 1150p
+143 1000p 600p . 230p . 1120 730 . | 114 Mayview | 559 819 . 1234p . 429p . 739p . 1144p
+151 1010p 610p . 240p . 1130 740 . | 120 Urbana {▲} | 550 810 . 1225p . 420p . 730p . 1135p
+155 1015p 615p . 245p . 1135 745 . | 121 Campus Bus Sta. (U. of Ill.) {▲} | 547 805 . 1220p . 415p . 725p . 1133p
+200 #1020p ‖620p . 250p . ‖1140 ‖750 . | 122 ar Union Bus Station, Champaign, Ill. lv {▲ (1)} | 545 800 . 1215p . 410p . 720p . 1130p
+= Champaign, Ill. {▲}
+. 1030p 700p . 315p . 1210p 810 . | 122 lv Union Bus Station, Champaign, Ill. ar {▲ (2)} {br-100} | . ‖745 . ‖1145 . #350p . ‖655p . #1120p
+. 1050p 720p . 335p . 1230p 830 . | 133 Mahomet {▲} {br-89} | . 725 . 1125 . 330p . 635p . 1100p
+. 1059p 729p . 344p . 1239p 839 . | 139 Mansfield {▲} {br-83} | . 716 . 1116 . 321p . 626p . 1051p
+. 1106p 736p . 351p . 1246p 846 . | 143 Harris {br-79} | . 709 . 1109 . 314p . 619p . 1044p
+. 1113p 743p . 358p . 1253p 853 . | 146 Farmer City {▲} {br-76} | . 704 . 1104 . 309p . 614p . 1039p
+. 1118p 748p . 403p . 1258p 858 . | 149 Watkins {br-73} | . 658 . 1058 . 303p . 608p . 1033p
+. 1121p 751p . 406p . 101p 901 . | 151 Empire {br-71} | . 655 . 1055 . 300p . 605p . 1030p
+. 1131p 801p . 416p . 111p 911 . | 156 Le Roy {▲} {br-66} | . 646 . 1046 . 251p . 556p . 1021p
+. 1136p 806p . 421p . 116p 916 . | 159 Woods {br-63} | . 639 . 1039 . 244p . 549p . 1014p
+. 1143p 813p . 428p . 123p 923 . | 163 Downs {br-59} | . 632 . 1032 . 237p . 542p . 1007p
+. 1146p 816p . 431p . 126p 926 . | 165 Gillum {br-57} | . 629 . 1029 . 234p . 539p . 1004p
+. 1200 830p ↶ 445p ↶ 140p 940 . | 172 ar Bloomington lv {▲} {br-50} | . 615 ↷ 1015 . 220p ↷ 525p ↷ 950p
+. 1205 840p 535p 450p 145p 145p 950 715 | 172 lv Bloomington ar {▲ △} {br-50} | . 610 1015 1010 . 215p 520p 520p 935p 945p
+. 1223 858p ↓ 508p ↓ 203p 1008 ↓ | 184 Carlock {▲} | . 552 ↑ 952 . 157p ↑ 502p ↑ 927p
+. 1230 905p ↓ 515p ↓ 210p 1015 ↓ | 189 Congerville | . 545 ↑ 945 . 150p ↑ 455p ↑ 920p
+. 1233 908p ↓ 518p ↓ 213p 1018 ↓ | 191 Mackinaw Dells | . 542 ↑ 942 . 147p ↑ 452p ↑ 917p
+. 1235 910p ↓ 520p ↓ 215p 1020 ↓ | 192 Angus Sale Barn | . 540 ↑ 940 . 145p ↑ 450p ↑ 915p
+. 1235 910p ↓ 520p ↓ 215p 1020 ↓ | 193 Goodfield {▲} | . 540 ↑ 940 . 145p ↑ 450p ↑ 915p
+. 1238 913p ↓ 523p ↓ 218p 1022 ↓ | 196 Deer Creek {▲} | . 537 ↑ 937 . 142p ↑ 447p ↑ 912p
+. 1253 928p ↓ 538p ↓ 233p 1037 ↓ | 204 Morton {▲} | . 522 ↑ 922 . 127p ↑ 432p ↑ 857p
+. 1258 933p ↓ 543p ↓ 238p 1042 ↓ | 207 Gardenia {▲} | . 517 ↑ 917 . 122p ↑ 427p ↑ 852p
+. 100 935p ↓ 545p ↓ 240p 1044 ↓ | 208 Pleasant Hill | . 515 ↑ 915 . 120p ↑ 425p ↑ 850p
+. 102 937p ↓ 547p ↓ 242p 1046 ↓ | 209 Cloverdale | . 513 ↑ 913 . 118p ↑ 423p ↑ 848p
+. 104 939p ↓ 549p ↓ 244p 1048 ↓ | 210 Hwy. Village No. 2 & 3 | . 511 ↑ 911 . 116p ↑ 421p ↑ 846p
+. 105 940p ↓ 550p ↓ 245p 1050 ↓ | 211 Hwy. Village No. 1 | . 510 ↑ 910 . 115p ↑ 420p ↑ 845p
+. 105 940p ↓ 550p ↓ 245p 1050 ↓ | 211 Zone City Limits | . 510 ↑ 910 . 115p ↑ 420p ↑ 845p
+. ↓ ↓ 543p ↓ 153p ↓ ↓ 723 | 177 Twin Groves {△} | . ↑ 1007 ↑ . ↑ 511p ↑ 926p ↑
+. ↓ ↓ 554p ↓ 204p ↓ ↓ 734 | 185 Danvers Jct. {△} | . ↑ 956 ↑ . ↑ 500p ↑ 915p ↑
+. ↓ ↓ 600p ↓ 210p ↓ ↓ 740 | 189 Woodruff {△} | . ↑ 950 ↑ . ↑ 454p ↑ 909p ↑
+. ↓ ↓ 602p ↓ 212p ↓ ↓ 742 | 190 Lilly {△} | . ↑ 948 ↑ . ↑ 452p ↑ 907p ↑
+. ↓ ↓ 609p ↓ 219p ↓ ↓ 749 | 195 Mackinaw {△} | . ↑ 941 ↑ . ↑ 445p ↑ 900p ↑
+. ↓ ↓ 612p ↓ 222p ↓ ↓ 752 | 197 Menert | . ↑ 938 ↑ . ↑ 443p ↑ 858p ↑
+. ↓ ↓ 620p ↓ 230p ↓ ↓ 800 | 202 Tremont {▲} | . ↑ 930 ↑ . ↑ 435p ↑ 850p ↑
+. ↓ ↓ 625p ↓ 235p ↓ ↓ 805 | 205 Leslie | . ↑ 925 ↑ . ↑ 430p ↑ 845p ↑
+. ↓ ↓ 635p ↓ 245p ↓ ↓ 815 | 212 Pekin {▲} | . ↑ 915 ↑ . ↑ 420p ↑ 835p ↑
+. 107 942p 652p 552p 302p 247p 1052 832 | 219 East Peoria {○} {br-212} | . 508 858 908 . 113p 403p 418p 818p 843p
+. 115 950p 700p 600p 310p 255p 1100 840 | 222 ar Peoria, Ill. lv {● ○ (2)} {br-214} | . 500 850 900 . 105p 355p 410p 810p 835p
+---
+. 700 . 830p 600p ◊535p 335p 1201p . | lv Peoria, Ill. ar {(5)} | . 1050p ◊850 ◊850 . 1030 1245p 420p . 810p
+. 1020 . 1120p 905p 820p 655p 320p . | ar Davenport, Ia. lv {(5) (7)} | . 730p 500 500 . 715 915 1126 . 211p
+. 510p . 725 445 . 1230 1230 . | ar Des Moines, Ia. lv {(7)} | . 1245p 951p 915p . . . ↑ . 830
+. 940p . 1155 927 . 455 455 . | ar Omaha, Nebr. lv {(7)} | . . 530p 530p . . . 130 . 400
+---
+. 130 . 745p 745p . 300p 300p 1020 | lv Peoria, Ill. ar {(4)} | . 925p . 800 . 1240p . 405p . .
+. 300 . 923p 923p . 430p 430p 1200p | ar Galesburg, Ill. ar {(4)} | . 755p . 630 . 1110 . 225p . .
+. 905 . ↓ ↓ . 1135p 1135p 710p | ar Des Moines, Ia. ar {(4)} | . 1255p . 1215 . ↑ . 715 . .
+. 230p . 705 705 . 535 535 1235 | ar Omaha, Nebr. lv {(4)} | . 800 . 730p . 1259 . . . .
