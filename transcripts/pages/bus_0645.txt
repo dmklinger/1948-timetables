@@ -1,0 +1,264 @@
+format: 2
+page: bus_0645
+printed: 641
+kind: timetable
+company: Baygent Coaches
+text: Tables 4462-4480
+
+[note] West Texas Transp. Co.: Johnnie Aaron, General Manager, Eastland, Texas.
+[note] Sun Valley Bus Lines, Inc.: W. B. Tanner, Vice President, 600 E. Jefferson, Phoenix, Arizona.
+[note] Glacier Transportation Co.: Steel and Sons, Owner, 801 Central Ave., Great Falls, Montana.
+[note] Aberdeen Valley Stages: Chester Hylton, Owner, Phone 3260, 201 W. Bonneville, Pocatello, Idaho.
+[note] Thompson Falls-Hot Springs-Missoula Stages: E. E. Robinson, Operator, Missoula, Montana.
+[skipped] map of Thompson Falls Hot Springs Missoula Stages
+
+[table 4462] Pecos-Ft. Davis-Marfa-Alpine-Presidio
+at: 0.04 0.075 0.49 0.185
+date: 1948-06-15
+company: Baygent Coaches
+cols: - - - | - - -
+days: - Dly Dly | Dly Dly -
+[signs]
+f = flag stop (not explained on the page)
+[note] Three columns of one way fares stand right of the table; they are given in braces beside the station as {fare_1/2/3}, - where blank.
+. PM AM | ^ READ DOWN / READ UP / TARIFF | PM PM .
+. 145p 730 | lv Pecos, Tex. ar | 125p 740p .
+. f f | lv Saragosa lv | f f .
+. 245p 825 | lv Balmorhea lv | 1230p 645p .
+. 345p 925 | lv Ft. Davis lv | 1130 545p .
+. ↓ 1005 | ar Alpine lv | ↑ 505p .
+. ↓ 1005 | lv Alpine ar | ↑ 500p .
+. 415p 1050 | ar Marfa lv | 1055 415p .
+---
+. 630p 100p | lv Marfa {fare_.00/1.50/-} ar | 1015 415p .
+. 729p 159p | lv Shafter {fare_1.00/.50/-} lv | 916 316p .
+. 800p 230p | ar Presido, Tex. {fare_1.50/.00/-} lv | 845 245p .
+
+[table 4468] Rotan-Sweetwater-San Angelo-San Antonio
+at: 0.04 0.23 0.49 0.31
+date: 1947-07-01
+company: West Texas Transp. Co.
+cols: - - - | - -
+days: - Dly Dly | Dly Dly
+[signs]
+(2) = T. N. M. & O. Coaches.
+(5) = Kerrville Bus Co.
+[note] Three columns of one way fares stand right of the table; they are given in braces beside the station as {fare_1/2/3}, - where blank.
+. PM AM | ^ READ DOWN / UP / TARIFF | AM PM
+. 510p 900 | Rotan, Tex. {fare_.00/.25/.75} | 830 440p
+. 530p 925 | Roby {fare_.25/.00/.50} | 810 420p
+. 610p 1000 | Sweetwater {fare_.75/.50/.00} | 730 340p
+---
+. . 205p | Sweetwater {(2)} {fare_.75/.50/-} | 249 324p
+. . 350p | San Angelo {(2)} {fare_2.25/2.00/-} | 110 145p
+. . 1055p | San Antonio, Tex. {(5)} {fare_6.35/6.10/-} | 705p 700
+
+[table 4469] Phoenix-Tucson Division
+at: 0.04 0.345 0.49 0.44
+date: 1947-11-25
+company: Sun Valley Bus Lines, Inc.
+cols: - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM AM AM AM | ^ READ DOWN / READ UP | AM PM PM PM PM PM PM
+830p 600p 330p 130p 1130 930 730 | lv Phoenix, Ariz. ar | 1045 1245p 245p 445p 645p 915p 1145p
+844p 614p 344p 144p 1144 944 744 | Tempe | 1031 1231p 231p 431p 631p 901p 1131p
+856p 626p 356p 156p 1156 956 756 | Mesa | 1021 1221p 221p 421p 621p 851p 1121p
+909p 639p 409p 209p 1209p 1009 809 | Chandler | 1010 1210p 210p 410p 610p 840p 1110p
+935p 706p 435p 235p 1235p 1035 835 | Sacaton | 943 1143 143p 343p 543p 813p 1043p
+1003p 734p 503p 303p 103p 1103 903 | Coolidge | 917 1117 117p 317p 517p 747p 1017p
+1020p 752p 520p 320p 120p 1120 920 | Florence | 900 1100 100p 300p 500p 730p 1000p
+1105p 838p 605p 405p 205p 1205p 1005 | Oracle Jct. | 809 1009 1209p 209p 409p 639p 909p
+1145p 915p 645p 445p 245p 1245p 1045 | ar Tucson, Ariz. lv | 730 930 1130 130p 330p 600p 830p
+
+[table 4470] Dallas-San Antonio-El Paso-Phoenix-Las Vegas-Salt Lake-Portland
+at: 0.04 0.45 0.265 0.79
+date: 1947-11-01
+company: Sun Valley Bus Lines, Inc.
+cols: - - | - -
+days: Dly Dly | Dly Dly
+[signs]
+(2) = Pacific Greyhound.
+(3) = Overland Greyhound.
+(4) = Las Vegas-Tonopah-Reno Stage Lines.
+(5) = Kerrville Bus Co.
+(6) = Burlington Trailways.
+(7) = Southwestern Greyhound.
+# = Rest stop.
+AM PM | ^ DOWN / UP | AM PM
+715 1230p | lv Houston, Tex. ar | 710 1153p
+---
+200p 755p | lv San Antonio {(2)} ar | 1125p 515p
+---
+300p 340 | lv Dallas {(7)} ar | 213 621p
+1000p 927 | ar Abilene {(7)} ar | 728p 1132
+117 100p | ar Big Spring {(7)} ar | 413p 828
+1035 1050p | ar El Paso, Tex. {(2)} ar | 447 853p
+752p 800 | ar Globe, Ariz. {(2)} ar | 847p 1127
+---
+630p 730 | lv Tucson {(2)} lv | 940p 1041
+---
+1049p 1057 | ar Phoenix {(2)} lv | 550p 830
+---
+1115p 1115 | lv Phoenix ar | 525p 720
+1235 1235p | Wickenburg, {#} | 405p 605
+200 200p | Salome | 305p 505
+230 230p | Bouse | 205p 405
+325 325p | Parker, Ariz. {#} | 135p 335
+330 330p | Earp, Calif. | 130p 330
+410 410p | Needles, Calif. {#} | 1050 1250
+525 525p | Searchlight, Nev. | 925 1125p
+615 615p | Railroad Pass | 830 1030p
+650 650p | ar Las Vegas lv | 800 1000p
+---
+700 700p | lv Las Vegas {(4)} ar | 800 715p
+650p 610 | ar Reno {(4)} lv | 900p 730
+345 200p | ar San Francisco {(2)} {(6)} lv | 1201p 1005p
+1030p 425p | ar Portland, Ore. {(2)} lv | 1030p 145
+545 1205p | ar Seattle, Wash. {(2)} lv | 500p 800p
+---
+800 730p | lv Las Vegas, Nev {(3)} ar | 701 852p
+945p 830 | ar Salt Lake City {(3)} lv | 830p 930
+---
+1159p 350p | lv Spokane, Wash {(3)} ar | 215p 800p
+1155p 1133 | ar Portland, Ore. {(3)} lv | 200p 300
+640 640p | ar Seattle, Wash. {(3)} lv | 800 600p
+---
+715 700p | lv Las Vegas, Nev {(6)} ar | 430 930p
+830p 640 | ar Salt Lake City {(6)} lv | 600p 1045
+
+[table 4471] Phoenix-Tucson-Ray-Winkleman Division
+at: 0.265 0.45 0.49 0.61
+date: 1948-01-18
+company: Sun Valley Bus Lines, Inc.
+cols: - | -
+days: Dly | Dly
+PM | ^ DN / UP | PM
+330p | lv Phoenix, Ariz. ar | 1245p
+344p | Tempe | 1231p
+356p | Mesa | 1221p
+409p | Chandler | 1210p
+436p | Sacaton | 1143
+504p | Coolidge | 1117
+522p | ar Florence lv | 1100
+---
+330p | lv Tucson ar | 1245p
+501p | ar Florence lv | 1120
+---
+530p | lv Florence ar | 1045
+655p | Kelvin | 900
+720p | Ray | 855
+735p | Sonora | 840
+820p | Hayden | 745
+830p | ar Winkleman, Ariz. lv | 730
+
+[note] Sun Valley Bus Lines: Hourly service between Phoenix, Chandler and Williams Field, Ariz. every hour between 5 30 a.m. and 12 30 a.m.
+[note] Direct connections at Phoenix for all Southeastern points. Direct connection at Las Vegas for all Northwestern points. Shortest and only direct route between Las Vegas, Nevada and Phoenix, Arizona. All new 37 passenger, air conditioned, radio equipped buses. All paved non mountainous highway.
+
+[table 4475] Glacier Park-Great Falls-Livingston
+at: 0.50 0.125 0.73 0.445
+date: 1948-05-01
+company: Glacier Transportation Co.
+clock: Mountain
+cols: - | -
+days: Dly | Dly
+text: (MST)
+[signs]
+f = flag stop (not explained on the page)
+[note] White Sulpher Springs is printed on two lines as "Ar White / Lv Sulpher Springs".
+PM | ^ DN / UP | PM
+120p | lv Glacier Park, Mont. ar | 1201p
+145p | Browning | 1140
+245p | Dupuyer | 1035
+305p | Pendroy | 1010
+315p | Bynum | 955
+335p | ar Choteau lv | 935
+345p | lv Choteau ar | 925
+410p | Fairfield | 900
+510p | ar Great Falls lv | 810
+. | lv Great Falls lv | 800
+215p | lv Great Falls ar | 335p
+225p | Belt | 305p
+f | Armington | f
+f | Riceville | f
+345p | Monarch | 220p
+425p | Neihart | 145p
+f | ar Forest Green lv | 115p
+f | lv Forest Green ar | 1240p
+545p | ar White Sulpher Springs lv | 1210p
+555p | lv White Sulpher Springs ar | 1200p
+f | Ringling | f
+705p | Wilsall | 1100
+720p | Clyde Park | 1040
+755p | ar Livingston lv | 1005
+
+[note] Connections made at Livingston with Northern Pacific Railway; at Belt with Northland Greyhound buses going east; at Great Falls with Northland Greyhound buses going north and south; at Great Falls with Intermountain Bus going to Havre; at White Sulpher Springs with Canyon Transportation Co. ■—Intermountain Bus Depot. ▲—Greyhound Depot.
+
+[table 4475A] Great Falls-Augusta-Great Falls
+at: 0.73 0.125 0.955 0.33
+date: 1948-05-01
+company: Glacier Transportation Co.
+cols: - | -
+days: Dly | Dly
+[signs]
+f = flag stop (not explained on the page)
+AM | ^ DN / UP | PM
+= Great Falls, Mont.
+730 | lv Greyhound Depot ar | 855p
+735 | lv Intermountain Depot ar | .
+f | Vaughn | f
+830 | Fairfield | 805p
+855 | ar Choteau lv | 740p
+900 | lv Choteau ar | 730p
+940 | Augusta | 655p
+1010 | Simms | 625p
+1020 | lv Fort Shaw | 615p
+1030 | Sun River | 610p
+f | Vaughn | f
+= Great Falls, Mont
+1105 | ar Greyhound Depot lv | 530p
+. | Intermountain Depot lv | 520p
+
+[table 4476] Pocatello-Aberdeen
+at: 0.73 0.54 0.955 0.71
+date: 1947-05-01
+company: Aberdeen Valley Stages
+clock: Mountain
+cols: - - | - -
+days: Dly Sun | Dly Sun
+text: Mountain Standard Time
+[note] One column of O.W. fares stands right of the table; it is given in braces beside the station.
+PM AM | ^ DOWN / UP | AM PM
+415p 800 | lv Pocatello {fare .00} ar | 1055 745p
+500p 840 | AmericanFalls {fare .55} | 1015 700p
+545p 915 | Aberdeen {fare 1.10} | 930 635p
+605p 935 | Grand View {fare 1.10} | 915 605p
+615p . | Sterling {fare 1.10} | 900 .
+635p 945 | Springfield {fare 1.10} | 840 600p
+650p 1000 | Pingree {fare 1.00} | 820 545p
+700p 1010 | Rockford Cor. {fare .85} | 805 535p
+705p 1015 | Thomas {fare .80} | 800 530p
+720p 1020 | Riverside {fare .70} | 750 520p
+730p 1035 | Blackfoot {fare .55} | 730 500p
+830p 1110 | ar Pocatello {fare .55} lv | 645 415p
+
+[note] Pocatello to Riverside via American Falls Bridge $1.50. The bus does not go to Sterling on Sunday.
+
+[table 4480] Missoula-Thompson Falls
+at: 0.50 0.69 0.955 0.775
+date: 1946-08-10
+company: Thompson Falls-Hot Springs-Missoula Stages
+cols: - - - | - - -
+days: - - Dly | Dly - -
+text: The Only Direct Route to Montana's Famous Health Resort
+[note] Fares right of the table are given in braces beside the station as {fare_O.W./R.T.}.
+. . PM | ^ READ DOWN / READ UP / TARIFF | AM . .
+. . 630p | lv Missoula, Mont. {fare_.00/.00} ar | 1110 . .
+. . 745p | Dixon {fare_1.00/1.80} | 1000 . .
+. . 815p | Perma {fare_1.35/2.45} | 925 . .
+. . 900p | ar Hot Springs {fare_1.80/3.25} lv | 840 . .
+. . 915p | lv Hot Springs {fare_1.80/3.25} ar | 825 . .
+. . 1000p | Plains {fare_1.80/3.25} | 745 . .
+. . 1045p | ar Thompson Falls, Mont. {fare_2.35/4.25} lv | 700 . .
+
+[note] Note: Through tickets to these points not to be sold Interstate. Sell interstate tickets to Missoula only.
+[note] Direct connections with Northwest Greyhound Lines for Helena, Butte and points East, and Spokane, Seattle, Portland and all coast points.
