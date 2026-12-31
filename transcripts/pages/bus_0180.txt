@@ -47,8 +47,8 @@ AM PM PM AM AM PM PM PM AM PM PM | ^ SOUTHBOUND-READ DOWN] [NORTHBOUND-READ UP |
 905p 630p . 410p 145p 1150 839 839 545 . 230 | 65 lv Madisonville {▲} ar | 332 . ▬ 823 1026 1200p 200p 510p 630p 900p 1206
 914p 640p . 420p 154p 1159 849 849 555 . 238 | 69 lv Earlington {▲} lv | 323 . . 813 1016 1150 150p 500p 620p 850p 1158p
 924p 651p . 431p 205p 1210p 900 900 606 . 249 | 76 lv Nortonville {▲} lv | 312 . ▬ 802 1005 1138 138p 448p 608p 838p 1147p
-942p 710p . 450p 224p 1229p 918 918 624 . 306 | 87 lv Crofton {▲} lv | 254 . . 744 945 1118 118p 428p 548p 818p 1130p
-1003p 733p . #513p 247p #1252p 939 939 645 . 325 | 100 ar Hopkinsville {▲} lv | 235 225 . 722 922 1055 1255p 405p 525p 755p 1107p
+942p 710p . 450p 224p 1229p 918 918 624 . 306 | 87 lv Crofton {▲} lv | 254 [Dly_AM] . 744 945 1118 118p 428p 548p 818p 1130p
+1003p 733p . #513p 247p #1252p 939 939 645 . 325 | 100 ar Hopkinsville {▲} lv | 235 225 [ExS_AM] 722 922 1055 1255p 405p 525p 755p 1107p
 1003p 735p . 515p 253p 100p 940 940 647 . 325 | 100 lv Hopkinsville {▲} ar | 233 205 714 722 920 1050 1250p 350p 520p #750p 1107p
 ↓ ↓ . 540p ↓ ↓ ↓ 1005 ↓ . ↓ | lv Camp Campbell, Ky. {▲} lv | ↑ 131 644 656 ↑ ↑ ↑ ↑ ↑ ↑ 1037p
 ↓ ↓ . 600p ↓ ↓ ↓ 1025 ↓ . ↓ | lv Clarksville, Tenn. {▲} lv | ↑ ↑ 619 635 ↑ ↑ ↑ ↑ ↑ ↑ 1015p
@@ -107,7 +107,7 @@ PM PM PM PM PM AM PM PM AM . AM AM AM AM AM | ^ READ DOWN] [READ UP | AM AM PM P
 844p . . 544p 344p 1251p . . 1016 . . . . . . | 99 lv Greenhill, Ala. {▲} lv | 731 . 1046 116p . 432p . 714p . . . . . .
 854p ▬ ▬ 554p 354p 101p . . 1026 . . . . . . | 105 lv Happy Hollow lv | 721 . 1036 106p ▬ 422p . 703p . . . . ▬ .
 901p . . 601p 401p 108p . . 1033 . . . . . . | 109 lv St. Florian lv | 714 . 1029 1259p . 415p . 656p . . . . . .
-915p . . 615p 415p 122p . . 1047 . . . . . . | 115 ar Florence {▲} lv | 700 . 1015 1245p . 400p . 645p . . . . . .
+915p [Dly_PM] [ExS_PM] 615p 415p 122p . . 1047 . . . . . . | 115 ar Florence {▲} lv | 700 . 1015 1245p [ExS_AM] 400p . 645p . . . . [Dly_AM] .
 . 700p 415p ▬ 430p 330p 1201p . 1100 . 1000 715 630 500 . | 115 lv Florence {▲} ar | . 939 1000 ▬ 800 239p 539p 614p 739p 1014p 939p . 109 .
 . 710p 425p . 437p 340p 1211p . 1107 . 1010 725 637 510 . | 119 lv Sheffield {▲} lv | . 929 948 . 748 229p 529p 607p 729p 1007p 929p . 1259 .
 . 715p 430p . 444p 345p 1216p . 1114 . 1015 730 644 515 . | 121 lv Tuscumbia {▲} lv | . 924 943 . 743 224p 524p 600p 724p 1000p 924p . 1254 .
@@ -120,8 +120,8 @@ PM PM PM PM PM AM PM PM AM . AM AM AM AM AM | ^ READ DOWN] [READ UP | AM AM PM P
 . . . . 657p . . . 147p . . . 857 . . | 195 lv Winfield {▲} ar | . . 718 . . . . 348p . 748p . . . .
 . . . . 726p . . . 213p . . . 926 . . | 213 lv Fayette {▲} lv | . . 648 . . . . 319p . 719p . . . .
 . . . . 745p . . . 230p . . . 945 . . | lv Bankston lv | . . 630 . . . . 300p . 700p . . . .
-. . . . 840p . . . 325p . ▬ . 1040 . . | 258 lv Northport lv | . . 535 ▬ ▬ . . 205p . 605p . . . .
-. . . . 845p . ▬ . #330p . . . 1045 . . | 259 ar Tuscaloosa {▲} lv | . . 530 . . . . 200p . 600p . . . .
+. . . . 840p . ▬ . 325p . ▬ . 1040 . . | 258 lv Northport lv | . . 535 ▬ ▬ . . 205p . 605p . . . .
+. . . . 845p . [Dly_PM] . #330p . [Dly_PM] . 1045 . . | 259 ar Tuscaloosa {▲} lv | . . 530 . [Dly_PM] . . 200p . 600p . . . .
 . . . . 900p . 545p . 400p . 100p . 1100 . 700 | 259 lv Tuscaloosa {▲} ar | . . ‖455 915 1202p . . ‖126p . ‖526p . 1015p . .
 . . . . 928p . 615p . 430p . 130p . 1130 . 730 | 276 lv Moundville {▲} lv | . . 425 845 1133 . . 1256p . 456p . 945p . .
 . . . . 1000p . 650p . 505p . 205p . 1205p . 805 | 298 lv Greensboro {▲} lv | . . 353 810 1058 . . 1221p . 421p . 913p . .
@@ -135,7 +135,7 @@ PM PM PM PM PM AM PM PM AM . AM AM AM AM AM | ^ READ DOWN] [READ UP | AM AM PM P
 . . . . f . f . f . ↓ . f . f | 329 lv Prairieville lv | . . f f ↑ . . f . f . f . .
 . ▬ ▬ ▬ 1100p ▬ 741p ▬ #600p ▬ ↓ . 100p ▬ 900 | 338 ar Demopolis {▲} lv | ▬ . 300 710 ↑ ▬ ▬ 1125 ▬ 325p ▬ 820p ▬ .
 . . . . 1111p . 741p . 615p . ↓ . 115p . 915 | 338 lv Demopolis {▲} ar | . . 255 710 ↑ . . #1110 . #310p . 805p . .
-. . . . 1131p . 804p . 640p . ↓ . 140p . 940 | 355 lv Linden {▲} lv | . . 230 645 ↑ . . 1045 . 245p . 745p . .
+. [ExS_AM] [Dly_AM] [Dly_AM] 1131p [Dly_PM] 804p [Dly_PM] 640p [Dly_PM] ↓ . 140p [Dly_PM] 940 | 355 lv Linden {▲} lv | [ExS_PM] . 230 645 ↑ . . 1045 . 245p . 745p [Dly_PM] [Dly_AM]
 . 700 458 911 1216 1148p 847p 847p 725p 408p 405p . 225p 1228p 1025 | 384 lv Thomasville {▲} lv | 745p . 146 600 900 513 854 1000 1120 200p 500p 700p 930p 1205
 . 727 518 931 1236 1208 . 907p 745p 428p . . 245p 1248p 1045 | 402 lv Grove Hill {▲} lv | 725p . 125 . ▬ 453 834 940 1100 140p 440p 640p 910p 1145p
 . 734 523 936 1241 1213 . 912p 750p 433p . . 250p 1253p 1050 | 405 ar Adell's lv | 720p . 120 . . 448 829 935 1055 135p 435p 635p 905p 1140p
