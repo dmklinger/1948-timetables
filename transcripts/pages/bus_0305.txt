@@ -1,0 +1,128 @@
+format: 2
+page: bus_0305
+printed: 301
+kind: timetable
+company: Overland Greyhound Lines
+text: Tables 734-740
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+# = Rest stop.
+f = Flag stop.
+
+[table 734] Omaha, Nebr.-Lincoln, Nebr.
+at: 0.04 0.09 0.62 0.21
+date: 1945-10-01
+clock: Central
+cols: B 357 B@2 355 B@3 353 B@4 351 | 350 B@5 352 B@6 354 B@7 B@8 356
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+B = Burlington Transportation Co.
+PM PM PM PM PM PM AM AM | ^ READ DOWN / Run Numbers / READ UP | AM AM PM PM PM PM PM PM
+845p 730p 545p 400p 145p 1201p 945 800 | lv Omaha, 18th & Farnam ar | 1000 1159 200p 400p 600p 800p 1100p 1159p
+900p 715p 600p 345p 200p 1145 1000 745 | lv Omaha, Burlington ar | . 1205p . 405p . 805p 1105p .
+932p 802p 632p 432p 232p 1232p 1032 832 | Millard | 924 1124 124p 324p 524p 724p 1024p 1124p
+948p 818p 648p 448p 248p 1248p 1048 848 | Gretna | 908 1108 108p 308p 508p 708p 1008p 1108p
+1004p 834p 704p 504p 304p 104p 1104 904 | Ashland | 852 1052 1252p 252p 452p 652p 952p 1052p
+1015p 845p 715p 515p 315p 115p 1115 915 | Greenwood | 841 1041 1241p 241p 441p 641p 941p 1041p
+1024p 854p 724p 524p 324p 124p 1124 924 | Waverly | 832 1032 1232p 232p 432p 632p 932p 1032p
+1036p 906p 736p 536p 336p 136p 1136 936 | Havelock | 820 1020 1220p 220p 420p 620p 920p 1020p
+f f f f f f f f | University Place | f f f f f f f f
+1100p 930p 800p 600p 400p 200p 1159 1000 | ar Lincoln, (13 & M Sts.) lv | 800 1000 1201p 200p 400p 600p 900p 1000p
+[note] As printed, the second line (Omaha, Burlington) is later than the first in the B columns and earlier in columns 357, 355, 353 and 351 reading down.
+
+[table 735] Omaha-Harlan-Des Moines
+at: 0.66 0.08 0.94 0.26
+date: 1946-11-04
+clock: Central
+company: Via Davis Bus Line
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+‖ = Meal stop.
+E = See table 642 for additional service.
+PM AM AM | ^ DOWN / UP | AM PM PM
+530p 1030 . | lv Omaha, Neb. {▲} ar | 950 450p .
+550p 1050 . | lv Council Bluffs {▲} ar | 930 433p .
+620p 1120 . | Underwood {▲} | 900 410p .
+630p 1130 . | Neola {▲} | 850 400p .
+640p 1140 . | Minden | 840 350p .
+700p 1200p . | Avoca {▲} | 820 330p .
+725p ‖1225p . | ar Harlan {▲ #} lv | 800 310p .
+. 100p 730 | lv Harlan {▲ #} ar | . 250p 835p
+. 124p 754 | Kimballton | . 225p 808p
+. 141p 810 | Hamlin | . 206p 750p
+. 149p 818 | lv Audubon {▲} lv | . 158p 742p
+. 157p 826 | Hamlin | . 150p 734p
+. 230p 858 | Guthrie Center {▲} | . 114p 657p
+. 238p 908 | Panora {▲} | . 102p 642p
+. 323p 948 | Adel {▲} {E} | . 1228p 559p
+. 336p 959 | Waukee {▲} {E} | . 1215p 545p
+. 405p 1030 | ar Des Moines {▲} {E} lv | . 1145 515p
+
+[table 736] Lincoln-Fremont
+at: 0.16 0.21 0.49 0.34
+date: 1945-10-01
+clock: Central
+cols: E E@2 390 C | C@2 E@3 391 E@4
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+HS = Highway stop.
+C = Capitol Stages.
+E = Elkhorn Valley Stages.
+[note] The sign is printed H S in the columns and H.S. in the explanation.
+PM PM PM AM | ^ READ DOWN / Run Numbers / READ UP | PM PM PM PM
+1110p 545p 400p 730 | lv Lincoln, Nebr. {▲} ar | 1215p 445p 820p 925p
+↓ ↓ ↓ f | Havelock | f ↑ ↑ ↑
+HS HS 427p HS | Davey | HS HS 753p HS
+1142p 620p 440p 810 | Ceresco {▲} | 1140 405p 740p 855p
+1150p HS 452p 820 | Swedeburg | 1130 HS 728p HS
+1200 640p 500p 830 | Wahoo {▲} | 1115 340p 720p 825p
+↓ ↓ 512p HS | Colon | HS ↑ 708p ↑
+↓ ↓ 527p HS | Cedar Bluffs | HS ↑ 653p ↑
+1240 725p 545p 915 | ar Fremont, Nebr. {▲} lv | 1030 300p 635p 745p
+
+[table 740] Kansas City-Lawrence-Topeka-Manhattan-Salina
+at: 0.04 0.34 0.96 0.62
+date: 1948-06-15
+clock: Central
+cols: SG SG@2 409 407 SG@3 SF SG@4 SG@5 403 405 SF@2 401 SG@6 SG@7 SG@8 SF@3 | SG@9 400 SG@10 SG@11 SF@4 SG@12 424 402 SF@5 404 SG@13 SG@14 SG@15 SF@6 SG@16 412
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+SG = Southwestern Greyhound Lines, Inc.
+SF = Santa Fe Trail Transp. Co. (SF or ‡)
+H.S. = Highway stop.
+[note] Note 1—Southwestern Greyhound Lines and Interstate Transit Lines tickets between Kansas City and Denver and common intermediate points, will be good for transportation on buses of either company.
+[note] Note 2—Intrastate tickets of Southwestern Greyhound Lines, Interstate Transit Lines or Santa Fe Trail Transp. Co., between common points in the States of Colorado, Kansas and New Mexico, will be good for transportation on buses of either Southwestern Greyhound Lines, Interstate Transit Lines or Santa Fe Trail Transp. Co. at option of passenger.
+[note] (CT)—Central Time. (MT)—Mountain Time.
+[note] MISPRINT? Column 412 at Salina: printed 11 44 in light type (AM), surely meant 11 44 PM, before Abilene 12 18 and Junction City 12 52.
+AM AM PM PM PM PM AM PM PM PM PM PM AM AM AM AM | ^ READ DOWN / Run Numbers / READ UP | AM AM AM PM PM PM PM PM PM PM PM PM PM PM AM AM
+= Kansas City, Mo.
+1245 1230 915p 815p 530p . 500 445p 300p 130p . 1201p 1015 945 845 . | lv 917 McGee St. ar | 1000 1010 1150 317p . 500p 600p 655p . 740p 903p 931p 1044p . 103 525
+- - - - - 530p - - - - 1230p - - - - 605 | lv 11th & McGee St. ar | - ↑ - - 205p - ↑ ↑ 750p ↑ - - - 1115p - ↑
+1258 1243 930p 825p 543p 542p 513 458p 310p 145p 1243p 1210p 1028 958 858 617 | Kansas City, Kans. | 947 1000 1137 303p 153p 447p 545p 645p 738p 730p 850p 918p 1031p 1104p 1250 511
+↓ ↓ ↓ 836p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ | Queens Gardens | ↑ ↑ ↑ f ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ 847p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ | White Church | ↑ ↑ ↑ f ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ 853p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ | Maywood | ↑ ↑ ↑ f ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+f f f ↓ f ↓ f f 320p f ↓ 1220p f f ↓ ↓ | Phillips Store | f 950 f ↑ f f f 635p f 720p f f f f f f
+f f f ↓ f ↓ f f 329p f ↓ 1229p f f ↓ ↓ | Shady Rest | f f f ↑ f f f 626p f 711p f f f f f f
+f f f ↓ f ↓ f f 337p f ↓ 1237p f f ↓ ↓ | Jct. Hiway 107 & 40 | f 941 f ↑ f f f 618p f 703p f f f f f f
+122 107 f 859p 609p 607p 540 525p 344p f 107p 1244p 1055 1025 924 641 | Victory Jct. | 920 926 1110 237p 127p 420p f 611p 712p 656p 823p 851p 1005p f 1224 f
+140 125 1017p 915p 630p 630p 600 545p 400p 231p 126p 100p 1115 1045 945 702 | Tonganoxie | 900 910 1050 216p 107p 400p 459p 555p 652p 640p 803p 831p 944p 1018p 1203 424
+f f f 924p f 637p f f 409p f 133p 109p f f f 708 | Reno | f 901 f f f f f 546p f 631p f f f f f f
+202 147 1041p 940p 656p 654p 625 610p 425p 255p 149p 125p 1140 1110 1011 724 | ar Lawrence lv | 835 845 1025 150p 100p 335p 435p 530p 630p 615p 738p 806p 918p 957p 1138p 400
+202 147 1041p 940p 656p 657p 625 610p 425p 255p 152p 125p 1140 1110 1011 727 | lv Lawrence ar | 835 845 1025 150p 1245p 335p 435p 530p 625p 615p 738p 806p 918p 954p 1138p 400
+↓ ↓ ↓ ↓ ↓ 721p ↓ ↓ ↓ ↓ 217p ↓ ↓ ↓ 1036 750 | Big Springs | ↑ ↑ ↑ ↑ 1240p ↑ ↑ ↑ f ↑ ↑ ↑ 853p f ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ | Tecumseh | ↑ ↑ ↑ ↑ f ↑ ↑ ↑ ↑ ↑ ↑ ↑ f ↑ ↑ ↑
+f f f 954p ↓ ↓ f f 439p f ↓ 139p f f ↓ ↓ | Williamstown (H.S. ¼) | f 831 f f ↑ f f 516p ↑ 601p f f ↑ ↑ f f
+f f 1101p 1000p 720p ↓ f f 445p 322p ↓ 145p f f ↓ ↓ | Perry | f 825 f 127p ↑ f 408p 510p ↑ 555p f f ↑ ↑ f 340
+f f f f f ↓ f f f f ↓ f f f ↓ ↓ | Newman | f f f f ↑ f f f ↑ f f f ↑ ↑ f f
+f f f 1013p 731p ↓ f f 458p f ↓ 158p f f ↓ ↓ | Grantville (H.S. ½) | f 812 f 116p ↑ f f 457p ↑ 542p f f ↑ ↑ f f
+250 235 1126p 1025p 747p 739p 717 702p 510p 350p #237p 210p 1232p 1202p 1059 #808 | ar Topeka lv | 743 800 933 100p 1155 243p 340p 445p 540p 530p 646p 714p 830p 912p 1046p 315
+300 245 1136p . . 749p 727 712p . 400p 248p . 102p 1212p . 818 | lv Topeka ar | 733 . 923 . 1129 233p 330p . 525p . 616p 644p . 902p 1036p 305
+f f 1206 . . 820p f f . 432p 320p . f f . 848 | Rossville | f . f . 1059 f 258p . 454p . f f . 830p f 235
+340 325 1218 . . 832p 809 754p . 445p 333p . 144p 1254p . 859 | St. Mary | 651 . 841 . 1047 151p 245p . 442p . 534p 602p . 817p 951p 223
+359 344 1238 . . 851p 829 814p . 506p 351p . 204p 114p . 919 | ar Wamego lv | 631 . 821 . 1028 131p 224p . 423p . 514p 542p . 756p 930p 203
+359 344 1238 . . 851p 829 814p . 506p 354p . 204p 114p . 919 | lv Wamego ar | 631 . 821 . 1028 131p 224p . 421p . 514p 542p . 756p 930p 203
+423 408 #100 . . 914p 854 839p . #530p 418p . 229p 139p . 943 | ar Manhattan lv | 606 . 756 . 1005 106p 200p . 356p . 449p 518p . 732p 904p 141
+433 418 110 . . 924p 904 849p . 600p 429p . 239p 209p . 953 | lv Manhattan ar | 537 . 746 . 955 1241p 149p . 346p . 439p 507p . 700p 854p 131
+458 443 140 . . 952p 934 919p . 630p 457p . 309p 239p . 1023 | Ft. Riley | 506 . 716 . 928 1211p 119p . 320p . 409p 437p . 631p 827p 101
+505 450 149 . . 1006p 943 928p . 639p 512p . 318p 248p . 1038 | Junction City | 457 . 707 . 917 1202p 110p . 307p . 400p 428p . 618p 820p 1252
+545 530 223 . . 1044p 1023 1008p . 718p 553p . 358p 328p . 1120 | Abilene | 417 . 627 . 837 1122 1231p . 229p . 320p 348p . 541p 740p 1218
+625 610 257 . . 1121p 1103 1048p . 757p 630p . 438p 408p . 1158 | ar Salina, Kans. lv | 337 . 547 . 800 1042 1152 . 150p . 240p 308p . 502p 700p 1144
