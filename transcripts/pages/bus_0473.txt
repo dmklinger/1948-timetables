@@ -1,0 +1,257 @@
+format: 2
+page: bus_0473
+printed: 469
+kind: timetable
+company: New England Transportation Co.
+text: Tables 2447-2454
+text: South Station, Boston, 10, Mass.; New Haven, Conn.
+
+[signs]
+a = On Sat., Sun. and Hol., runs five minutes later.
+h = Holidays only.
+‡ = Daily except Saturday, Sunday and Holidays.
+R = Arrow Line.
+g = Operates via West Side route.
+d = Operates via West Side route on Sat., Sun. & Hol.
+◊ (small diamond) = Daily except Sundays and Holidays.
+* = Daily.
+Dly = Daily.
+Sun = Sunday only.
+■ = Sundays and Holidays.
+SH = Sundays and Holidays.
+Sat. = Saturday only.
+x = Will wait 10 minutes for train #59.
+ExS = Except Sunday.
+□ = Saturdays, Sundays and Holidays.
+▲ = Agency stations to which baggage may be checked.
+✤ = Daily except Saturday.
+b = Connecting lines.
+○ (small ring) = Fridays, Saturdays, Sundays and Holidays
+
+[note] All schedules are shown in EASTERN STANDARD TIME
+[note] Additional New England Transportation Co. Schedules Shown on Following Pages
+[skipped] officers of the company
+
+[table 2447] Providence-Hartford
+at: 0.03 0.11 0.49 0.175
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - -
+days: | ◊ ◊ Sun ExS *R ✤ Dly Dly *R Sat. Dly SH Dly
+| ^ READ DOWN | AM AM AM AM AM AM AM PM PM PM PM PM PM
+| lv Providence, R.I. {▲} | . . . . 800 . 1130 . 200p . 515p . 800p
+| Danielson, Conn. | . . . . 852 . 1222p . 252p . 607p . 852p
+| Willimantic (Main St.) | 534 646 746 851 932 1151 102p 236p 332p 545p 647p 720p 932p
+| ar Hartford, Conn. {▲} | 640 754 854 959 1036 1259p 201p 336p 436p 645p 746p 820p 1031p
+
+[table 2447] Hartford-Providence
+at: 0.03 0.18 0.49 0.245
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - - - -
+days: | Dly Dly *R ◊ Hol Sun Dly ‡ ◊ *R ■ Sat Dly ExS Sun
+| ^ READ DOWN | AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Hartford, Conn. {▲} | 815 1020 1130 1245p 105p 115p 230p 300p 416p 500p 515p 655p 800p 930p 1005p
+| Willimantic (Main St.) | 914 1127 1229p 145p 205p 222p 329p 400p 522p 559p 615p 755p 859p 1039p 1114p
+| Danielson, Conn. | 954 . 109p . . . 409p . . 639p . . 939p . .
+| ar Providence, R.I. | 1046 . 201p . . . 501p . . 731p . . 1031p . .
+
+[table 2447A] Providence-Fall River-New Bedford (Co-ordinated with Union St. Ry.)
+at: 0.03 0.25 0.49 0.31
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - -
+days: | Dly Dly ◊ Dly Dly Dly Dly ‡ Dly Dly Dly Dly Dly
+note #5 = Then every 30 min. until
+note #9 = Then every 30 min. until
+| ^ READ DOWN | AM AM AM AM AM PM PM PM PM PM PM PM AM
+| lv Providence {▲} | 455 545 615 645 715 345p a410p 425p 445p 915p 950p 1015p 1115p
+| Fall River {▲} | 540 630 b700 730 800 430p 500p 509p 530p 1000p 1030p 1100p 1155p
+| ar New Bedford | 615 705 b740 800 835 505p 535p . 605p 1035p . 1135p .
+[note] MISPRINT? Table 2447A, last column (leaving Providence 1115): headed AM, but the figures are printed bold (PM), 11 15 to 11 55 at night.
+
+[table 2447A] New Bedford-Fall River-Providence
+at: 0.03 0.31 0.49 0.355
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - - - - -
+days: | Dly ◊ ■ ◊ SH ◊ Dly ◊ ■ ◊ Dly Dly Dly Dly Dly Dly
+note #11 = Then every 30 min. until
+| ^ READ DOWN | AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM
+| lv New Bedford | ○415 b440 . . b540 b540 610 630 640 b640 710 810p . 910p b940p 1045p
+| Fall River {▲} | 450 520 545 555 615 625 a640 705 715 725 745 845p 900p 945p 1015p 1120p
+| ar Providence {▲} | 530 600 625 640 655 705 a720 750 755 805 825 925p 940p 1025p 1055p .
+
+[table 2448] Winsted-Waterbury
+at: 0.03 0.355 0.49 0.415
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - -
+days: | ExS ◊ Sun ExS Sun ExS Dly Dly Dly Dly Dly
+| ^ READ DOWN | AM AM AM AM AM AM AM PM PM PM PM
+| lv Winsted, Conn. (Sta.) | 433 635 640 810 921 1003 1100 1255p 215p 420p 900p
+| Torrington | 458 700 705 838 946 1031 1125 120p 243p 445p 925p
+| ar Waterbury | 547 . 755 928 1036 1116 1215p 210p 333p 535p 1014p
+
+[table 2448] Waterbury-Winsted
+at: 0.03 0.415 0.49 0.475
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - -
+days: | ◊ ExS Dly Dly Dly Dly Dly Dly Dly
+| ^ READ DOWN | AM AM AM AM PM PM PM PM PM
+| lv Waterbury | . 630 814 1033 1220p 315p 415p 735p 1050p
+| Torrington | 710 720 903 1123 110p 405p 505p 825p 1140p
+| ar Winsted, Conn. (Sta.) | 735 745 931 1148 135p 430p 530p 850p 1205
+
+[table 2449] New Haven-Hartford
+at: 0.05 0.475 0.49 0.535
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - -
+days: | ExS Dly Dly Dly Dly Dly Dly SH
+note #2 = Then hourly until
+| ^ READ DOWN | AM AM PM PM PM PM PM PM
+| lv New Haven, Conn. {▲} | 555 715 515p 615p 715p 820p 915p 1035p
+| Meriden | 655 815 615p 715p 815p 920p 1015p 1135p
+| ar Hartford, Conn. (Sta.) {▲} | . 855 655p □755p 855p . 1055p 1215
+
+[table 2449] Hartford-New Haven
+at: 0.05 0.535 0.49 0.585
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - -
+days: | ExS Dly Dly □ ‡ Dly Dly Dly SH
+note #2 = Then hourly until
+| ^ READ DOWN | AM AM PM PM PM PM PM PM PM
+| lv Hartford, Conn. {▲} | . 720 520p 620p . 720p . 920p 1020p
+| Meriden | 700 800 600p 700p 715p 800p 930p 1000p 1100p
+| ar New Haven, Conn. (Sta) {▲} | 800 900 700p 800p 815p 900p 1030p 1100p 1200
+
+[table 2452] Hartford-Torrington-Winsted
+at: 0.50 0.105 0.96 0.195
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - -
+days: | ExS ExS ◊ Sun ◊ Dly ◊ Dly Dly Dly ○ Dly Dly
+| ^ READ DOWN | AM AM AM AM AM PM PM PM PM PM PM PM PM
+| lv Hartford, Conn. {▲} | 700 713 820 830 1015 1215p 220p 235p 427p 432p 615p 735p 1035p
+| ar Canton | 733 746 853 903 1048 1248p 253p 308p 505p 505p 648p 808p 1108p
+---
+| Collinsville | 738 . 858 ■911 1053 1254p 258p ■314p 510p 510p 654p ‡813p 1114p
+| ar Torrington {▲} | 812 . 932 ■945 1127p 128p 332p ■348p 544p 544p 728p ‡847p 1148p
+---
+| New Hartford | . 802 . 919 1104 104p . 324p 521p . 704p . 1124p
+| ar Winsted, Conn. {▲} | . 818 . 935 1117 117p . 337p 537p . 717p . 1137p
+
+[note] MISPRINT? Table 2452 Hartford-Winsted, fifth column (◊, leaving Hartford 1015): at Torrington 1127 is printed bold (PM); 11 27 AM is surely meant (it leaves Collinsville at 10 53 AM).
+
+[table 2452] Winsted-Torrington-Hartford
+at: 0.50 0.20 0.96 0.295
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - - -
+days: | ExS ExS ◊ Dly Dly ◊ Dly Dly ◊ Dly SH Dly Dly Dly
+| ^ READ DOWN | AM AM AM AM AM AM PM PM PM PM PM PM PM PM
+| lv Winsted, Conn. {▲} | . 554 . 820 958 . 1220p 200p . . . 620p . 930p
+| New Hartford | . 610 . 833 1011 . 1233p 213p . . . 633p . 943p
+---
+| lv Torrington {▲} | 546 . 820 . 947 1145 ■1208p ■149p 228p 425p 605p □609p 920p .
+| Collinsville | 620 . 854 . 1021 1219p ■1242p ■223p 302p 459p 639p □643p 954p .
+---
+| lv Canton | 625 625 859 851 1027 1224p 1249p 229p 307p 504p 644p 649p □959p 959p
+| ar Hartford, Conn. {▲} | 658 708 932 924 1100 1257p 122p 302p 340p 537p 717p 722p □1032p 1032p
+
+[table 2453] South Norwalk-Danbury
+at: 0.50 0.305 0.96 0.38
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - -
+days: | ‡ Sat. Sun ExS ExS Sun ExS Sun ExS
+| ^ READ DOWN | AM AM AM AM PM PM PM PM PM
+| lv So. Norwalk (Sta.) | 610 619 1039 1130 1252p 231p 330p 608p x809p
+| Norwalk | 618 627 1048 1139 100p 239p 338p 616p 817p
+| Wilton | 633 642 1103 1154 115p 254p 353p 631p 832p
+| Georgetown | 645 654 1115 1206p 127p 306p 405p 643p 844p
+| ar Danbury, Conn. | 726 735 1156 1247p 208p 336p 446p 724p 925p
+
+[table 2453] Danbury-South Norwalk
+at: 0.50 0.385 0.96 0.46
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - -
+days: | Sun ‡ Sat. ExS Dly Sun ExS ExS
+| ^ READ DOWN | AM AM AM AM PM PM PM PM
+| lv Danbury, Conn. | 622 650 725 1035 100p 400p 420p 650p
+| Georgetown | 702 730 805 1115 128p 428p 500p 718p
+| Wilton | 714 742 817 1127 140p 440p 512p 730p
+| Norwalk | 729 757 832 1142 155p 455p 527p 745p
+| ar So. Norwalk, Conn. | 739 807 842 1152 205p 505p 537p 755p
+
+[table 2454] New Haven-Waterbury
+at: 0.50 0.47 0.96 0.525
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - -
+days: | ◊ ExS Dly Dly Dly Dly Dly Dly ○ Dly Dly
+note #3 = Then hourly until
+| ^ READ DOWN | AM AM AM PM PM PM PM PM PM PM PM
+| lv New Haven, Conn. | 610 710 810 110p 210p 310p 410p 510p 620p 725p 945p
+| ar Waterbury, Conn. | 713 813 913 213p 313p 413p 513p 613p 723p 828p 1048p
+
+[table 2454] Waterbury-New Haven
+at: 0.50 0.53 0.96 0.585
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - -
+days: | ◊ ExS Dly Dly Dly ○ Dly
+note #3 = Then hourly until
+| ^ READ DOWN | AM AM AM PM PM PM PM
+| lv Waterbury, Conn. | 600 709 809 509p 613p 719p 835p
+| ar New Haven, Conn. | 703 812 912 612p 716p 822p 938p
+
+[table 2450] Hartford-Springfield
+at: 0.03 0.59 0.96 0.665
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - - -
+days: | ◊ ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ◊ Dly Dly Dly Dly Dly □
+| ^ READ DOWN | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Hartford, Conn. 77 Un. Pl. {▲} | 445 600 700 805 900 1000 1100 1200p 100p 210p 300p 410p 500p 500p 600p 700p 800p 905p 1015p 1100p
+| Windsor | ↓ 617 717 822 ↓ 1017 ↓ 1217p ↓ 227p ↓ 427p ↓ 517p 617p ↓ 817p ↓ 1032p 1117p
+| Windsor Locks | ↓ 630 730 835 ↓ 1030 ↓ 1230p ↓ 240p ↓ 440p ↓ 530p 630p ↓ 830p ↓ 1045p 1130p
+| Warehouse Point | 520 ↓ ↓ ↓ 935 ↓ 1135 ↓ 135p ↓ 335p ↓ 535p ↓ ↓ 735p ↓ 940p ↓ ↓
+| Thompsonville, Conn. | 535 ↓ 748 ↓ 950 ↓ 1150p ↓ 150p ↓ 350p ↓ 550p ↓ ↓ 750p 848p 955p 1103p ↓
+| ar Springfield, Mass. {▲} | 557 705 810 910 1012 1105 1212p 105p 212p 315p 412p 515p 612p 605p 705p 812p 910p 1017p 1125p 1205
+
+[note] MISPRINT? Table 2450 Hartford-Springfield, seventh column (leaving Hartford 1100 AM): at Thompsonville 1150 is printed bold (PM); 11 50 AM is surely meant (Warehouse Point 11 35 AM, Springfield 12 12 PM).
+
+[table 2450] Springfield-Hartford
+at: 0.03 0.665 0.96 0.75
+date: 1948-04-25
+clock: Eastern Standard
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - - - -
+days: | ◊ ExS ◊ Dly Dly Dly Dly Dly Dly Dly □ ‡ Dly Dly Dly Dly Dly Dly Dly Dly □
+| ^ READ DOWN | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Springfield, Mass. {▲} | 416 600 645 730 830 930 1030 1130 1230p 130p 230p 245p 330p 430p 530p 630p 730p 830p g930p 1030p 1130p
+| Thompsonville, Conn. | 436 622 707 ↓ 852 ↓ 1052 ↓ 1252p ↓ 252p 307p ↓ 452p ↓ 652p ‡752p 852p ↓ 1052p 1152p
+| Warehouse Point | 451 ↓ ↓ ↓ 907 ↓ 1107 ↓ 107p ↓ 307p 322p ↓ 507p ↓ 707p ↓ 907p ↓ ↓ ↓
+| Windsor Locks | 457 640 725 805 ↓ 1005 ↓ 1205p ↓ 205p ↓ ↓ 405p ↓ 605p ↓ d810p ↓ 1005p 1110p ↓
+| Windsor | 510 653 738 818 ↓ 1018 ↓ 1218p ↓ 218p ↓ ↓ 418p ↓ 618p ↓ d823p ↓ 1018p 1123p 1223
+| ar Hartford, Conn. 77 Un. Pl. {▲} | 527 710 755 835 942 1035 1142 1235p 142p 235p 342p 357p 435p 542p 635p 742p d840p 942p 1035p 1140p 1240
