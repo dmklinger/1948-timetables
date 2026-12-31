@@ -1,0 +1,211 @@
+format: 2
+page: bus_0513
+printed: 509
+kind: timetable
+company: West Virginia Transportation Co.
+text: Subsidiary of the Baltimore and Ohio Railroad Company
+text: F. E. Baldwin, Mgr., Clarksburg, W. Va.  J. F. Whittington, Passenger Traffic Manager, Baltimore, Md.
+
+[signs]
+† = Daily except Sunday.
+# = Rest and lunch stop.
+⁑ = Bus 404 and 415 will not be represented into Clay daily
+‡ = Baltimore and Ohio R.R.
+X = Blue Ridge Lines.
+Z = Atlantic Greyhound Lines (via Spencer).
+Q = Through trips between Morgantown and Charleston will not run unto Clendenin, but will pick up and discharge passengers at end of Clendenin bridge on west side of Elk River.
+■ = Atlantic Greyhound Lines
+f = Flag Stop.
+n = Not served by trains.
+* = Daily
+▬ = heavy black bar in a column: one bus ends there, the times below are another
+
+[table 2745] Morgantown-Grafton-Clarksburg-Sutton-Charleston (rail connections from New York)
+at: 0.03 0.10 0.53 0.35
+date: 1948-03-18
+cols: 11 75 23 1 | 76 12 24 2
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+kind 11,75,23,1,76,12,24,2 = Train
+note [text] = Blank places within a train's run are printed with dashes.
+PM PM PM PM | ^ | PM AM PM PM
+. . . . | Lv New York, N.Y. {‡} Ar | . . . .
+1145p 1145p 438p 145p | Liberty St. {‡} | . 650 1130 1220p
+230 230 637p 342p | Lv Philadelphia {‡} Ar | . 403 928 1023
+300 300 702p 407p | Lv Wilmington Ar | . 328 858 952
+545 705 825p 525p | Lv Baltimore, Md. {‡} Ar | 908p 145 738 838
+640 800 1000p 630p | Lv Washington, D.C. {‡} Ar | 815p 1159p 615 740
+847 923 1207 804p | Lv Martinsburg, W.Va. {‡} Ar | 651p 1025p 431 600
+1048 - 158 - | Lv Cumberland, Md. Ar | - 836p 225 -
+220p 113p 542 1223 | Ar Grafton {‡} Lv | 258p 525p 1055p 122
+314p 153p 645 105 | Ar Clarksburg {‡} Lv | 217p 441p 1012p 1228
+
+[table 2745 Pittsburgh] Pittsburgh-Uniontown-Morgantown (Blue Ridge Lines)
+at: 0.03 0.35 0.53 0.40
+date: 1948-03-18
+company: Blue Ridge Lines
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+PM PM AM AM AM | ^ | AM PM PM PM AM
+630p 215p 930 700 100 | Lv Pittsburgh, Pa. {X} Ar | 1050 250p 750p 925p 905
+815p 400p 1115 845 240 | Lv Uniontown, Pa. {X} Ar | #905 #105p 605p ↑ 720
+920p 505p 1220p 950 340 | Ar Morgantown {X} Lv | 800 1201p 500p 755p 615
+
+[table 2745 buses] Morgantown-Charleston
+at: 0.03 0.40 0.53 0.58
+date: 1948-03-18
+cols: 417 415 35 811 - 409 405 | 800 806 - 404 - 812 820
+days: Dly Dly ExS Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM AM AM AM | ^ | AM PM PM PM PM PM AM
+945p 530p . 145p . 1015 600 | Lv Morgantown Ar | 745 1135 . 450p . 730p 115
+1035p 625p . 245p . 1105 650 | Ar Grafton Lv | 645 1045 . 350p . 630p 1225
+1035p 625p . 245p . 1105 650 | Lv Grafton Ar | 645 1045 . 350p . 630p 1225
+1120p 715p . 330p . 1201p 730 | Ar Clarksburg Lv | 600 940 . 300p . 515p 1135p
+▬ 730p . 350p 930 1215p 740 | Lv Clarksburg Ar | ▬ 930 1240p 255p 630p ▬ 1125p
+[2] 825p . 445p 1025 105p 835 | Weston | [9] 840 1145 200p 535p [36] 1035p
+. 940p . ↓ ↓ 220p 952 | Flatwoods | . 725 ↑ 1243p ↑ . 920p
+[Dly_AM] 952p . ↓ ↓ 232p 1007 | Ar Sutton Lv | [ExS_PM] 712 ↑ 1228p ↑ [ExS_AM] 907p
+600 1002p . Z Z 240p 1022 | Lv Sutton Ar | 515p 712 Z 1213p Z . 837p
+615 1014p 145p ↓ ↓ 252p 1034 | Gassaway | 500p 700 ↑ 1201p ↑ 1025 825p
+730 ⁑ 303p ↓ ↓ 357p - | Clay | 345p . ↑ - ↑ 850 ⁑
+820 1157p 406p 815p 155p 447p 1226p | Clendenin {Q} | 255p . 816 1019 201p 752 640p
+915 1240 455p 900p 241p 540p 115p | Ar Charleston W. Va. Lv | 200p . 730 930 115p 705 600p
+
+[note] Connections at Charleston for Huntington, Beckley, Bluefield and all points south. Connection at Weston with buses to and from Buckhannon, Phillipi and Elkins.
+[note] MISPRINT? Run 806 of Table 2745 is headed PM but its times are printed light (AM).
+
+[table 2748] Morgantown-Grafton-Clarksburg-Parkersburg
+at: 0.04 0.55 0.50 0.77
+date: 1947-09-28
+cols: 817 813 415 811 407 405 | 800 806 810 812 820 816
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+PM PM PM PM AM AM | ^ | AM PM PM PM PM AM
+945p . 530p 145p 1015 600 | Lv Morgantown, W. Va Ar | 745 1230p 450p 730p 1250 115
+1015p . 555p 215p 1040 f | Brown's Chapel | 715 1200p 420p 700p . 1250
+1035p . 625p 245p 1105 650 | Ar Grafton Lv | 645 1130 350p 630p . 1225
+1035p . 625p 245p 1105 650 | Lv Grafton Ar | 645 1130 350p 630p 1200 1225
+1050p . 640p 300p 1120 700 | Pruntytown | 635 1115 335p . . 1210
+f . f 305p 1125 f | Valley Inn | 630 1110 f . . 1150p
+1110p . 700p 320p 1145 f | Bridgeport | 615 1050 315p 530p 1125p 1135p
+1120p . 715p 330p 1201p 730 | Ar Clarksburg Lv | 600 1040 300p 515p 1115p 1115p
+. 545p 715p . 1245p 730 | Lv Clarksburg Ar | . 1040 255p . 700p 900p
+. 625p 753p . 123p 808 | Salem | . 1007 222p . 625p 822p
+. . 826p . 156p 841 | West Union | . 934 149p . . 749p
+. . 900p . #232p 917 | Pennsboro | . #908 #123p . . #723p
+. . 914p . 246p 931 | Ellenboro | . 844 1259p . . 659p
+. . 929p . 259p 944 | Harrisville | . 831 1246p . . 646p
+. . 951p . 321p 1006 | Cairo | . 809 1224p . . 624p
+. . 1045p . 415p 1100 | Ar Parkersburg, Va. Lv | . 715 1130 . . 530p
+
+[note] Footnotes of Table 2748: Daily except Sunday; Daily; Rest Stop.
+
+[table 2749] Grafton-Fairmont-Clarksburg-Wheeling
+at: 0.04 0.77 0.50 0.82
+date: 1947-09-28
+cols: 107 65 105 103 43 | 106 108 40 44
+days: Dly ExS Dly Dly Dly | Dly Dly Dly Dly
+kind 65,43,44 = Train
+PM PM PM AM AM | ^ | PM PM PM PM
+530p 305p 1235p 730 630 | Lv Grafton, W.Va. Ar | 1210p 440p 950p 1040p
+540p n 1250p 740 n | Pruntytown | 1155 425p . n
+620p 350p 130p 820 720 | Ar Fairmont Lv | 1110 340p 900p 1000p
+---
+530p 225p 1245p 730 . | Lv Clarksburg Ar | 1159 430p 945p .
+545p 315p 100p 745 . | Bridgeport | 1145 415p 930p .
+620p 325p 135p 820 . | Ar Fairmont Lv | 1110 340p 855p .
+---
+625p . 140p 825 745 | Lv Fairmont Ar | 1105 335p 850p 935p
+640p . 155p 840 806 | Farmington | 1050 320p 835p 912p
+655p . 210p 855 821 | Mannington | 1035 305p 820p 900p
+737p . 252p 937 854 | Littleton | 953 223p 738p 827p
+825p . 340p 1025 936 | Cameron | 905 135p 650p 800p
+850p . 405p 1050 n | Pleasant Valley | 840 110p 625p n
+855p . 410p 1055 n | Lime Stone | 835 105p 620p n
+915p . 430p 1115 1018 | Moundsville | 815 1245p 600p 730p
+930p . 445p 1130 . | McMechen | 800 1230p 545p .
+935p . 450p 1135 1033 | Benwood Jct. | 755 1225p 540p 711p
+945p . 500p 1145 1045 | Ar Wheeling, W. Va. Lv | 745 1215p 530p 700p
+
+[table 2750] Wheeling-Parkersburg-Charleston-Huntington
+at: 0.54 0.11 0.95 0.22
+date: 1947-09-28
+cols: 609 607 605 603 | 600 604 606 608
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM PM AM | ^ | AM PM PM PM
+800p 430p 1250p 700 | Lv Wheeling, W. Va. Ar | 1025 230p 725p 1100p
+810p 440p 100p 710 | Benwood | 1015 220p 715p 1050p
+815p 445p 105p 715 | McMechen | 1010 215p 710p 1045p
+827p 457p 117p 727 | Moundsville | 956 201p 656p 1033p
+916p 547p 207p 816 | New Martinsville | 906 111p 606p 941p
+#932p #613p #233p #842 | Paden City | #852 #1257p #552p #927p
+942p 623p 243p 852 | Sistersville | 832 1237p 532p 917p
+1018p 657p 317p 927 | St Marys | 758 1203p 458p 843p
+1100p 740p 400p 1010 | Ar Parkersburg Lv | 715 1120 415p 800p
+
+[table 2750 Charleston] Parkersburg-Charleston (Atlantic Greyhound Lines)
+at: 0.54 0.22 0.95 0.25
+date: 1947-09-28
+cols: - - - | - - - -
+days: Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM | ^ | AM AM PM PM
+■1145p ■600p ■1030 | Lv Parkersburg Ar | 636 ■1046 ■301p ■750p
+■206 ■831p ■101p | Ar Charleston Lv | 415 ■815 ■1230p ■520p
+
+[table 2750 Huntington] Parkersburg-Huntington (Atlantic Greyhound Lines)
+at: 0.54 0.26 0.95 0.29
+date: 1947-09-28
+cols: - - | - - -
+days: Dly Dly | Dly Dly Dly
+PM AM | ^ | AM PM PM
+■640p ■1040 | Lv Parkersburg Ar | ■1105 ■217p ■732p
+■957p ■157p | Ar Huntington, W. Va. Lv | ■745 1100 ■415p
+
+[table 2752] Clarksburg-Lumberport-Wallace-Jacksonburg-Pine Grove-New Martinsville
+at: 0.54 0.30 0.95 0.41
+date: 1947-09-28
+cols: 706 704 702 700 | 701 703 705 707
+days: Dly Dly ExS Dly | ExS Dly Dly Dly
+PM PM AM AM | ^ | AM PM PM PM
+530p 230p . 615 | Lv Clarksburg, W. Va. Ar | 945 1159 500p 900p
+615p 310p 800 655 | Lumberport | 900 1115 415p 815p
+635p 325p 820 710 | Brown | 840 1055 355p 755p
+645p 335p 830 720 | Wallace | 830 1045 345p 745p
+705p 355p . 740 | Smithfield | . 1025 330p 725p
+720p 410p . 755 | Jacksonburg | . 1010 315p 710p
+735p 425p . 810 | Pine Grove | . 955 300p 655p
+820p 510p . 855 | Ar New Martinsville, W. Va Lv | . 915 215p 615p
+
+[note] Connections at New Martinsville for and from Parkersburg and Wheeling. Connections at Clarksburg for Charleston, Fairmont, Grafton, Morgantown, Philippi, Buckhannon and Elkins.
+[note] MISPRINT? Run 703 of Table 2752 is headed PM but its times are printed light (AM).
+
+[table 2753] Sutton-Glenville-Grantsville-Parkersburg
+at: 0.54 0.44 0.95 0.55
+date: 1947-09-28
+cols: 502 500 | 501 503
+days: Dly Dly | Dly Dly
+PM AM | ^ | AM PM
+145p 630 | Lv Sutton, W. Va. Ar | 1015 930p
+210p 655 | Napier | 950 905p
+225p 710 | Burnsville | 930 850p
+235p 720 | Gilmer Station | 920 840p
+305p 745 | Glenville | 855 815p
+340p 820 | Stumptown | 820 740p
+410p 850 | Grantsville | 755 715p
+450p 935 | Smithville | 710 625p
+f f | Cisco | f f
+600p 1045 | Ar Parkersburg, W. Va. Lv | 600 515p
+
+[note] Connections at Napier with through buses operating between Charleston, Clarksburg and Morgantown. Connections at Parkersburg to and from Charleston, Huntington and Wheeling.
+
+[table 2754] Philippi-Grafton
+at: 0.54 0.56 0.95 0.64
+date: 1947-09-28
+cols: - 5 3 1 | 2 4 6 -
+days: Dly Sat. Dly Dly | Dly Dly Sat. Dly
+PM PM PM AM | ^ | PM PM PM AM
+. 800p 300p 800 | Lv Philippi, W. Va. Ar | 110p 630p 1030p .
+655p 830p 330p 840 | Flemington | 1240p 555p 1000p 1215
+↓ ↓ 400p 910 | Ar Grafton Lv | 1210p 500p ↑ ↑
+730p 900p 400p 920 | Ar Clarksburg, W. Va. Lv | 1201p 515p 930p 1145p
+
+[note] Connections at Grafton for Fairmont, Morganton, Wheeling, Canton, Akron, Cleveland and Columbus. Connections at Clarksburg for New Martinsville, Parkersburg, Charleston and points South.
+[note] MISPRINT? Table 2754: No. 3 shows 400 PM both at Grafton and Clarksburg; No. 4 shows 515 PM at Clarksburg and 500 PM at Grafton reading up (arrival earlier than departure).
