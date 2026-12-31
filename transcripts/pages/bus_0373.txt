@@ -1,0 +1,175 @@
+format: 2
+page: bus_0373
+printed: 369
+kind: timetable
+company: Hines Coach Lines; Muncie-Kokomo Coach Lines
+text: 311 W. Taylor St., Kokomo, Ind.
+text: Central Daylight Saving Time
+text: Tables 1236-1245
+
+[signs]
+SSH = Saturdays, Sundays and Holidays only.
+Sat. = Saturday only.
+Dly = Daily.
+(1) = Indiana Motor Bus Co.
+(2) = Pennsylvania Greyhound Lines.
+A = A.B.C. Coach.
+▲ = ? not explained
+f = ? not explained
+↓ = ? not explained (arrow: passes)
+
+[skipped] map of Hines Coach Lines and Muncie-Kokomo Coach Line with connecting carriers; names of manager and traffic supervisor
+
+[table 1236] La Fayette-Kokomo-Marion
+at: 0.04 0.11 0.49 0.27
+date: 1948-04-09
+clock: Central Daylight Saving
+cols: 11 7 5 3 1 | 4 6 8 10 12 55
+days: SSH Dly Dly Dly Dly | Dly Dly Dly Dly SSH SSH
+715p 415p 100p 845 . | Lv ▲La Fayette, Ind. Ar | 1115 245p 645p . 855p .
+730p 430p 115p 900 . | Monitor | 1100 230p 630p . 840p .
+735p 435p 120p 905 . | Pettit | 1055 225p 625p . 835p .
+740p 440p 125p 910 . | Edna Mills | 1050 220p 620p . 830p .
+745p 445p 130p 915 . | Rossville | 1045 215p 615p . 825p .
+750p 450p 135p 920 . | Sedalia | 1040 210p 610p . 820p .
+755p 455p 140p 925 . | Gettingsville | 1035 205p 605p . 815p .
+800p 500p 145p 930 . | Middlefork | 1030 200p 600p . 810p .
+805p 505p 150p 935 . | Burlington | 1025 155p 555p . 805p .
+830p 530p 215p 1000 730 | ▲Kokomo | 1000 130p 530p 740p 740p 1120p
+850p 550p 235p 1020 750 | Greentown | 940 110p 510p 720p 720p 1100p
+905p 605p 250p 1035 805 | Swayzee | 925 1255p 455p 705p 705p 1045p
+f f f f f | Herbst Road | f f f f f f
+930p 630p 315p 1100 830 | Ar ▲Marion, Ind. Lv | 900 1230p 430p 640p 640p 1020p
+
+[table 1237] Frankfort-Kokomo
+at: 0.04 0.275 0.49 0.385
+date: 1948-04-09
+clock: Central Daylight Saving
+cols: 54 17 15 13 | 14 16 18 53
+days: SSH Dly Dly Dly | Dly Dly Dly SSH
+715p 415p 1235p 835 | Lv ▲Frankfort, Ind. Ar | 1110 310p 640p 940p
+730p 430p 1250p 850 | Boyleston | 1055 255p 625p 925p
+735p 435p 1255p 855 | Michigantown | 1050 250p 620p 920p
+745p 445p 105p 905 | Forest | 1040 240p 610p 910p
+755p 455p 115p 915 | Russiaville | 1030 230p 600p 900p
+800p 500p 120p 920 | New London | 1025 225p 555p 855p
+805p 505p 125p 925 | West Middleton | 1020 220p 550p 850p
+810p 510p 130p 930 | Alto | 1015 215p 545p 845p
+825p 525p 145p 945 | Ar ▲Kokomo, Ind. Lv | 1000 200p 530p 830p
+
+[table 1238] Logansport-Kokomo-Elwood-Muncie
+at: 0.04 0.39 0.49 0.545
+date: 1948-04-09
+clock: Central Daylight Saving
+cols: 29 30 27 25 23 21 19 | 20 22 24 26 28 31
+days: SSH Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly SSH
+745p 745p 630p 445p 130p 915 . | Lv ▲Logansport, Ind. Ar | 800 1045 130p 615p 740p .
+805p 805p 650p 505p 150p 935 . | Walton | 740 1025 110p 555p 720p .
+810p 810p 655p 510p 155p 940 . | Lincoln | 735 1020 105p 550p 715p .
+815p 815p 700p 515p 200p 945 . | Galveston | 730 1015 100p 545p 710p .
+830p 830p 715p 530p 215p 1000 700 | ▲Kokomo | 715 1000 1245p 530p 655p 1230
+905p . . 605p 250p 1035 735 | Tipton | . 925 1210p 455p 620p 1155p
+915p . . 615p 300p 1045 745 | Hobbs | . 915 1200p 445p 610p 1145p
+925p . . 625p 310p 1055 755 | Elwood | . 905 1150 435p 600p 1135p
+f . . f f f f | Dundee Road | . f f f f f
+f . . f f f f | Orestes Road | . f f f f f
+945p . . 645p 330p 1115 815 | ▲Alexandria | . 845 1130 415p 540p 1115p
+1025p . . 725p 410p 1155 855 | Ar ▲Muncie, Ind. Lv | . 805 1050 335p 500p 1035p
+---
+. . . 720p 510p 1210p 920 | Lv Muncie, Ind. {A} Ar | . 705 1025 200p 420p 900p
+. . . 800p ↓ 1250p 1000 | Ar New Castle {A} Lv | . 615 945 110p 340p 820p
+. . . 900p 630p 205p 1115 | Ar Richmond, Ind. {A} Lv | . . 845 1210p 240p 720p
+
+[table 1239] Marion-Anderson
+at: 0.04 0.55 0.49 0.64
+date: 1948-04-09
+clock: Central Daylight Saving
+reads: down
+cols: | 32 34 36 38 64 50 42 44 52
+days: | Dly Dly Dly Dly Dly Dly Dly Dly SSH
+| ▲Marion, Ind. Lv | . 715 1015 100p . 230p 545p 700p .
+| Jonesboro | . 730 1030 115p . 245p 600p 715p .
+| ▲Fairmount | . 745 1045 130p . 300p 615p 730p .
+| ▲Summitville | . 800 1100 . . 315p 630p 745p .
+| ▲Alexandria | 600 815 1115 . 200p 330p 645p 800p 945p
+| ▲Anderson, Ind. Ar | 625 840 1140 . 225p 355p 710p . 1010p
+
+[table 1239] Anderson-Marion
+at: 0.04 0.64 0.49 0.73
+date: 1948-04-09
+clock: Central Daylight Saving
+reads: down
+cols: | 33 35 37 51 65 39 43 45 49
+days: | Dly Dly Dly Dly Dly Dly Dly Dly SSH
+| ▲Anderson, Ind. Lv | . 725 1100 1145 . 350p 515p 730p 1050p
+| Alexandria | 600 750 1130 1210p . 415p 540p 755p 1115p
+| ▲Summitville | ↓ 805 1145 . . 430p 555p . .
+| ▲Fairmount | 630 820 1200p . 130p 445p 610p . .
+| ▲Jonesboro | 645 835 1215p . 145p 500p 625p . .
+| ▲Marion, Ind. Ar | 700 850 1230p . 200p 515p 640p . .
+
+[table 1240] Lafayette-Kokomo-Marion-Ft. Wayne-Detroit
+at: 0.04 0.73 0.49 0.815
+clock: Central Daylight Saving
+cols: - - - - - | - - - - - -
+days: SSH Dly Dly Dly Dly | Dly Dly Dly Dly SSH SSH
+715p 415p 100p 845 . | Lv ▲Lafayette, Ind. Ar | 1115 245p 645p . 855p .
+830p 530p 215p 1000 730 | Lv ▲Kokomo Lv | 1000 130p 530p 740p 740p 1120p
+930p 630p 315p 1100 830 | Ar ▲Marion Lv | 900 1230p 430p 640p 640p 1020p
+944p 744p 344p 1144 944 | Lv ▲Marion {(2)} Ar | 816 1216p 416p 616p 616p 1016p
+1110p 910p 510p 110p 1110 | Ar Ft. Wayne, Ind. {(2)} Lv | 650 1050 250p 450p 450p 850p
+730 345 1145p 730p 545p | Ar Detroit, Mich. {(2)} Lv | . . 1025 1215p 1215p 415p
+
+[table 1241] Muncie-Kokomo-Logansport-So. Bend-Michigan City
+at: 0.51 0.465 0.96 0.55
+date: 1948-04-09
+clock: Central Daylight Saving
+cols: - - - - - | - - - - - -
+days: SSH Dly Dly Dly Dly | Dly Dly Dly Dly Dly SSH
+1035p 500p 335p 805 . | Lv Muncie, Ind. Ar | 855 1155 410p 725p . 1025p
+1230 655p 630p 1000 715 | Lv Kokomo Ar | 700 1000 215p 500p 715p 830p
+↓ 740p ↓ ↓ 800 | Ar Logansport Lv | . 915 130p ↑ 630p ↑
+↓ 800p ↓ ↓ 820 | Lv Logansport {(1)} Ar | . 810 1205p ↑ 620p ↑
+305 1005p 915p 1245p 1025 | Ar South Bend {(1)} Lv | . 600 1045 215p 430p 515p
+. 1010p . . 1100 | Ar Michigan City, Ind. {(1)} Lv | . 545 945 . 345p .
+
+[table 1242] Muncie-Anderson-Kokomo-Lafayette
+at: 0.51 0.55 0.96 0.62
+clock: Central Daylight Saving
+cols: - - - - | - - - -
+days: SSH Dly Dly Dly | Dly Dly Dly SSH
+500p 335p 1050 805 | Lv ▲Muncie, Ind. Ar | 1155 410p 725p 1025p
+515p 350p 1100 825 | Lv ▲Anderson Lv | 1115 355p 715p 1015p
+655p 530p 1245p 1000 | Ar ▲Kokomo Lv | 1000 215p 530p 830p
+740p 530p 130p 1000 | Lv ▲Kokomo Ar | 1000 215p 530p 830p
+855p 645p 245p 1115 | Ar ▲Lafayette, Ind. Lv | 845 100p 415p 715p
+
+[table 1243] Kokomo-Windfall
+at: 0.51 0.62 0.96 0.69
+date: 1948-04-09
+clock: Central Daylight Saving
+cols: 62 60 58 56 | 57 59 61 63
+days: Sat. Dly Sat. Dly | Dly Sat. Dly Sat.
+915p 545p 1100 715 | Lv ▲Kokomo, Ind. Ar | 835 105p 705p 1035p
+930p 600p 1115 730 | Center | 820 1250p 650p 1020p
+935p 605p 1120 735 | Hemlock | 815 1245p 645p 1015p
+f f f f | Jct. 26-213 | f f f f
+950p 620p 1135 750 | Ar ▲Windfall, Ind. Lv | 800 1230p 630p 1000p
+
+[table 1244] Marion-Kokomo-Logansport
+at: 0.51 0.69 0.96 0.75
+clock: Central Daylight Saving
+cols: - - - - | - - - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly Dly SSH
+640p 430p 900 . | Lv ▲Marion, Ind. Ar | 830 1100 315p 630p . 930p
+740p 530p 1000 715 | ▲Kokomo | 730 1000 215p 530p 715p 830p
+. 615p 1045 800 | Ar ▲Logansport, Ind. Lv | . 915 130p 445p 630p 745p
+
+[table 1245] Marion-Alexandria-Muncie
+at: 0.51 0.75 0.96 0.81
+clock: Central Daylight Saving
+cols: - - - - | - - -
+days: Dly Dly Dly Dly | Dly Dly Dly
+545p 225p 1015 715 | Lv ▲Marion, Ind. Ar | 1230p 515p 640p
+645p 325p 1115 815 | ▲Alexandria | 1130 415p 540p
+725p 410p 1155 855 | Ar ▲Muncie, Ind. Lv | 1050 335p 500p

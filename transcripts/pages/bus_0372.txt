@@ -1,0 +1,201 @@
+format: 2
+page: bus_0372
+printed: 368
+kind: timetable
+company: Illini-Swallow Lines
+text: American Stages, Inc., 520 So. New York St., Indianapolis, Ind.
+text: Tables 1230-1233
+
+[signs]
+▲ = ? not explained
+⊙ (circled dot) = ? not explained
+(1) = ? not explained
+(2) = ? not explained
+(3) = ? not explained
+(5) = ? not explained
+(6) = Illinois Transit Lines.
+(11) = Peoria-Rockford Bus Co
+(13) = Jacksonville Trailways.
+(22) = Indiana Motor Bus.
+(23) = Indianapolis and Southeastern Trailways.
+(27) = Bloomington-Spencer-Greencastle Bus Lines.
+(29) = Northland Greyhound Lines.
+(30) = Illinois Highway Transportation Co.
+(13)(6) = (13) Jacksonville Trailways. (6) Illinois Transit Lines.
+↓ = ? not explained (arrow: passes)
+
+[table 1230] Crawfordsville-Indianapolis
+at: 0.03 0.135 0.49 0.27
+date: 1948-04-25
+reads: down
+cols: | 301 303 305 307 125 309 311 103 313 315 105 107 127
+days: | ° ° ° Dly Dly Dly Dly Dly Dly † Dly Dly Dly
+° = Daily except Sundays and Holidays.
+† = Daily except Saturdays, Sundays and Holidays.
+| 0 ▲Crawfordsville Lv | 355 455 . 640 815 940 1150 255p 220p . 650p 1000p 155
+| 6 Mace | 405 505 . 650 825 950 1200p 305p 230p . 700p 1010p 205
+| 12 ▲New Ross | 415 515 . 700 835 1000 1210p 315p 239p . 710p 1020p 215
+| 17 ▲Jamestown | 424 524 . 709 844 1009 1219p 324p 249p . 719p 1029p 224
+| 22 ▲Lizton | 433 533 . 718 853 1018 1228p 333p 258p . 728p 1038p 233
+| 27 ▲Pittsboro | 442 542 630 727 902 1027 1237p 342p 306p . 737p 1047p 242
+| 30 ▲Brownsburg | 447 547 635 732 907 1032 1242p 347p 311p 435p 742p 1052p 247
+| 35 ▲Clermont | 456 556 644 741 916 1041 1251p 356p 320p 444p 751p 1101p 256
+| 37 Girl's School | 458 558 648 743 918 1043 1253p 358p 322p 446p 753p 1103p 258
+| 45 ▲Indianapolis Ar | 520 620 710 805 940 1100 115p 420p 345p 505p 815p 1125p 320
+
+[table 1230] Indianapolis-Crawfordsville
+at: 0.03 0.27 0.49 0.355
+date: 1948-04-25
+reads: down
+cols: | 130 302 102 306 308 310 312 314 316 108 126
+days: | Dly ° Dly Dly Dly Dly Dly † Dly Dly Dly
+° = Daily except Sundays and Holidays.
+† = Daily except Saturdays, Sundays and Holidays.
+| 0 ▲Indianapolis Lv | 400 540 735 945 1200p 215p 315p 400p 430p 615p 1000p
+| 8 Girl's School | 422 602 757 1007 1222p 237p 337p 422p 452p 637p 1022p
+| 10 ▲Clermont | 424 604 759 1009 1224p 239p 339p 424p 454p 639p 1024p
+| 15 ▲Brownsburg | 433 613 808 1018 1233p 248p 348p 433p 506p 648p 1033p
+| 18 ▲Pittsboro | 438 618 813 1023 1239p 254p 354p . 509p 653p 1038p
+| 23 ▲Lizton | 447 . 822 1032 1248p 303p 403p . 518p 702p 1047p
+| 28 ▲Jamestown | 456 . 831 1041 1257p 312p 412p . 527p 711p 1056p
+| 33 ▲New Ross | 505 . 840 1050 106p 321p 421p . 536p 720p 1105p
+| 39 Mace | 515 . 850 1100 115p 330p 430p . 545p 730p 1115p
+| 45 ▲Crawfordsville Ar | 525 . 900 1110 125p 340p 440p . 555p 740p 1125p
+
+[table 1231] Lincoln-Hopedale-Morton-Peoria-St. Louis-Springfield-Decatur
+at: 0.03 0.375 0.49 0.67
+date: 1948-04-25
+cols: 84 82 80 | 81 83 85
+days: Dly Dly Dly | Dly Dly Dly
+▫ (small square) = No local passengers handled between Lincoln and Delavan Jct.
+° = No local passengers carried between Peoria and East Peoria.
+text: Intrastate Service Only
+1230p 630 1245 | Lv St. Louis, Mo. {(5)} Ar | 245p 645p 1100p
+326p 906 331 | Lv Springfield, Ill. Ar | 1251p 324p 800p
+415p 959 415 | Ar Lincoln, Ill. {(5)} Lv | 1202p 234p 711p
+---
+215p 900 . | Lv Decatur, Ill. {(30)} Ar | 1235p 448p .
+315p 959 . | Ar Lincoln, Ill. {(30)} Lv | 1140 350p .
+---
+[84] [82] [80] | Run Numbers | [81] [83] [85]
+420p 1145 800 | 0 Lv ▲Lincoln, Ill. {⊙} {▫} {(2)} Ar {Mls_up:45} | 1117 230p 720p
+428p 1153 808 | 6 Hartsburg {▫} {Mls_up:39} | 1109 222p 712p
+431p 1156 811 | 8 Emden Road {▫} {Mls_up:37} | 1106 219p 709p
+434p 1159 814 | 10 Junction 119 & 121 {▫} {Mls_up:35} | 1103 216p 706p
+442p 1207p 822 | 15 Delavan Jct. {▫} {Mls_up:30} | 1055 208p 658p
+447p 1212p 827 | 18 Hopedale Jct. {Mls_up:27} | 1050 203p 653p
+451p 1216p 831 | 20 Lv ▲Hopedale Lv {Mls_up:25} | 1047 159p 649p
+455p 1220p 835 | 22 Hopedale Jct. {Mls_up:23} | 1043 155p 645p
+501p 1226p 841 | 26 Dillon Road {Mls_up:19} | 1037 149p 639p
+505p 1230p 845 | 29 Tremont Jct. Rt. 9 &121 {Mls_up:16} | 1033 145p 635p
+510p 1235p 850 | 32 Allentown Road {Mls_up:13} | 1028 140p 630p
+513p 1238p 853 | 34 Jct. Routes 98 & 121 {Mls_up:11} | 1025 137p 627p
+515p 1240p 855 | 35 Lv ▲Morton Lv {Mls_up:10} | 1023 135p 625p
+520p 1245p 900 | 38 Gardenia {Mls_up:7} | 1018 130p 620p
+523p 1248p 903 | 39 Pleasant Hill {Mls_up:6} | 1016 127p 617p
+525p 1250p 905 | 40 Cloverdale {Mls_up:5} | 1014 125p 615p
+527p 1252p 907 | 41 Hwy. Village No. 2 & 3 {Mls_up:4} | 1012 123p 613p
+529p 1254p 909 | 42 Hwy. Village No. 1 {Mls_up:3} | 1010 121p 611p
+529p 1254p 909 | 42 Zone City Limits {Mls_up:3} | 1010 121p 611p
+532p 1257p 912 | 43 East Peoria {°} {Mls_up:2} | 1008 118p 608p
+540p 105p 920 | 45 Ar ▲Peoria, Ill. {⊙} {°} {(2)} Lv {Mls_up:0} | 1000 110p 600p
+---
+600p . 1140 | Lv Peoria, Ill. {⊙} {(5)} Ar | . 1230p .
+745p . 115p | Sheffield | . 1105 .
+838p . 208p | Sterling | . 1001 .
+915p . 235p | Dixon | . 936 .
+1025p . 345p | Ar Freeport, Ill. {(5)} Lv | . 830 .
+
+[table 1231A] Bloomington-La Salle-Dixon-Rockford-Minneapolis
+at: 0.03 0.69 0.49 0.815
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+text: Connections at Bloomington, Ill.
+1020p 525p 240p 1150 715 | Lv Bloomington, Ill. {(11)} Ar | 1000 140p 430p 850p 100
+1135p 640p 355p 108p 827 | Wenona | 845 1228p 312p 732p 1148p
+1220 730p 442p 200p 915 | La Salle | 811 1155 240p 655p 1111p
+1250 800p 515p 230p 945 | Mendota | 730 1125 210p 626p 1030p
+135 845p 600p 315p 1030 | Rochelle | 645 1035 115p 530p 945p
+↓ 900p ↓ 335p 1038 | Dixon | ↑ ↑ 110p 525p 920p
+215 930p 645p 405p 1115 | Ar Rockford, Ill. {(11)} Lv | 600 950 1230p 445p 900p
+355 1035p 650p 430p 1120 | Lv Rockford, Ill. {(29)} Ar | 205 800 1145 245p 655p
+605 105 930p 705p 145p | Madison, Wis. | 1145p 535 935 1210p 440p
+310p 1000 550 . . | Ar Minneapolis, Minn. {(29)} Lv | 230p 845p 100 . 740
+
+[table 1232] Indianapolis-Decatur-Champaign-Monticello-Decatur
+at: 0.5 0.11 0.97 0.485
+date: 1948-04-25
+cols: - - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+. 215p . 1045 735 400 | Lv ▲Indianapolis, Ind. {⊙} {(1)} Ar | 1205p 420p 815p 1125p 320
+. 340p . 1210p 900 525 | ▲Crawfordsville | 1040 255p 650p 1000p 155
+. 415p . 1245p 935 555 | ▲Veedersburg | 955 210p 605p 915p 120
+. 438p . 108p 958 610 | ▲Covington, Ind. | 941 156p 551p 901p 106
+. 500p . 130p 1020 630 | ▲Danville, Ill. | 915 130p 525p 835p 1240
+. 610p . 240p 1130 740 | ▲Urbana | 810 1225p 420p 730p 1135p
+. 620p . 250p 1140 750 | Ar ▲Champaign, Ill. {⊙} {(1)} Lv | 800 1215p 410p 720p 1130p
+---
+. 750p 515p 315p 1210p 800 | Lv Champaign, Ill. {(5)} Ar | 750 1215p 355p 725p 1125p
+. 830p 555p ↓ 1250p 840 | Monticello | 710 1135 ↑ 635p 1051p
+. 925p 650p 440p 145p 935 | Ar Decatur, Ill. {(5)} Lv | 615 1040 220p 545p 1000p
+---
+. . 715p 525p 210p 1005 | Lv Decatur, Ill. {(6)} Ar | . 1030 145p 540p 1000p
+. . 830p 640p 325p 1120 | Springfield {(13)(6)} | . 915 1230p 425p 845p
+. . 935p 935p 650p 120p | Jacksonville {(13)} | . 645 925 315p 715p
+. . . . 920p 350p | Ar Quincy {(13)} Lv | . . 700 1245p 445p
+= PEORIA-BLOOMINGTON-CLINTON-DECATUR
+835p 410p 105p 900 900 500 | Lv Peoria, Ill. {(2)} Ar | . 255p 255p 700p 115
+945p 520p 215p 1010 1010 610 | Ar Bloomington {(2)} Lv | . 145p 145p 535p 1205
+---
+945p 525p 340p 1215p 1005 725 | Lv Bloomington {(30)} Ar | 1003 1150 150p 506p 920p
+1030p 605p 430p 105p 1055 815 | Clinton | 920 1100 100p 425p 830p
+1114p 645p 514p 149p 1139 859 | Ar Decatur, Ill. {(30)} Lv | 835 1015 1215p 345p 745p
+
+[table 1233] Lafayette-Linden-Crawfordsville-Parkersburg-Greencastle
+at: 0.55 0.29 0.95 0.815
+date: 1948-04-25
+cols: 253 263 251 | 252 262 254 264
+days: Dly Dly Dly | Dly Dly Dly Dly
+‡ (printed like two dots over each other) = No local passengers carried Crawfordsville to New Market Road
+915 700 150 | Lv Chicago, Ill. {(3)} Ar | 1255p 510p 915p .
+1039 820 315 | Hammond, Ind. | 1156 408p 815p .
+↓ 845 ↓ | Gary, Ind. | ↑ ↑ ↑ .
+1235p 1040 500 | Kentland, Ind. | 1001 212p 620p .
+227p 1227p 635 | Ar Lafayette, Ind. {(3)} Lv | 828 1220p 428p .
+---
+200p 915 . | South Bend {(22)} | 1120 510p 725p .
+245p 1000 . | Plymouth | 1030 425p 640p .
+340p 1130 . | Peru | 935 305p 555p .
+415p 1200p . | Logansport | 905 235p 520p .
+450p 1235p . | Delphi | 830 200p 445p .
+520p 105p . | Ar Lafayette, Ind. {(22)} Lv | 800 130p 415p .
+---
+330p 920 . | Lv Michigan City {(23)} Ar | 320p 815p 1110p .
+420p 1020 . | Valparaiso | 1200p 521p 1016p .
+536p 1200p . | Monon | 1029 347p 842p .
+607p 1215p . | Reynolds | 1017 335p 830p .
+655p 1255p . | Ar Lafayette, Ind. {(23)} Lv | 935 250p 745p .
+---
+[253] [263] [251] | Run Numbers | [252] [262] [254] [264]
+400p 1230p 735 | 0 Lv ▲Lafayette, Ind {⊙} {(1} Ar {Mls_up:56} | 730 1055 355p .
+420p 1250p 755 | 12 Romney {Mls_up:44} | 710 1035 335p .
+428p 1258p 803 | 16 ▲Linden {Mls_up:39} | 702 1027 327p .
+445p 115p 820 | 27 Ar ▲Crawfordsville Lv {Mls_up:29} | 645 1010 310p .
+445p 115p 820 | 27 Lv ▲Crawfordsville {‡} Ar {Mls_up:29} | . 1010 310p 635p
+447p 117p 822 | 28 Jct. Route 43 & 47 {‡} {Mls_up:28} | . 1008 308p 633p
+454p 124p 829 | 32 Airport Road {‡} {Mls_up:24} | . 1001 301p 626p
+456p 126p 831 | 33 New Market Rd. {‡} {Mls_up:23} | . 959 259p 624p
+459p 129p 834 | 36 Jct. Routes 43 & 234 {Mls_up:20} | . 956 256p 621p
+502p 132p 837 | 37 Lapland {Mls_up:19} | . 953 253p 618p
+505p 135p 840 | 39 ▲Parkersburg {Mls_up:17} | . 950 250p 615p
+508p 138p 843 | 41 Raccoon {Mls_up:15} | . 947 247p 612p
+515p 145p 850 | 44 ▲Fincastle {Mls_up:12} | . 940 240p 605p
+520p 150p 855 | 47 ▲Jct. Route 36 & 43 {Mls_up:9} | . 935 235p 600p
+527p 157p 902 | 51 Brick Chapel {Mls_up:5} | . 928 228p 553p
+535p 205p 910 | 56 Ar ▲Greencastle {⊙} {(1)} Lv {Mls_up:0} | . 920 220p 545p
+---
+540p 220p 920 | Lv Greencastle {(27)} Ar | . 840 215p 540p
+630p 315p 1015 | Spencer | . 750 130p 450p
+700p 350p 1050 | Ar Bloomington {(27)} Lv | . 710 1250p 410p
+
+[note] Reference Marks (printed at the foot of the right half of the page) are given under [signs] and under the tables that use them.
