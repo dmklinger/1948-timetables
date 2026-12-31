@@ -1,0 +1,84 @@
+format: 2
+page: bus_0545
+printed: 541
+kind: timetable, ship, fares
+company: LaPorte Bus Lines
+text: Havana Cuba "Paris of the Caribbean" via P & O Steamship "Florida"
+text: Overnight Sailings - Miami to Havana. The Peninsular & Occidental S.S. Company
+
+[skipped] picture of the ship; "U. S. Savings Bonds are a Safe Investment"
+
+[note] Extra sailing from Miami Wednesday, July 21, 6 00 p.m.
+[note] General Offices: 601 Florida National Bank Building, Jacksonville 1, Florida. Miami Office, Municipal Pier No. 2. Havana Office, Centro Gallego, Prado 456.
+
+[note] Leaves Miami (EST) 6 00 PM Monday-Friday, arrives Havana (EST) 8 00 AM Tuesday-Saturday.
+[table said] Miami-Havana, steamship "Florida"
+from: note
+company: The Peninsular & Occidental S.S. Company
+cols: -
+days: Monday-Friday
+kind #1 = Ship
+600p | lv Miami (EST)
+800 | ar Havana (EST)
+
+[note] Leaves Havana (EST) 6 00 PM Thursday-Sunday, arrives Miami (EST) 8 30 AM Friday-Monday.
+[table said] Havana-Miami, steamship "Florida"
+from: note
+company: The Peninsular & Occidental S.S. Company
+cols: -
+days: Thursday-Sunday
+kind #1 = Ship
+600p | lv Havana (EST)
+830 | ar Miami (EST)
+
+[fares] Fares, Including Meals and Berth at Sea
+ | One Way | Round Trip 6 Mo. Limit
+Adult Fares | $28.00 (A) | $46.00 (B)
+Children, 5 years of age and under 12 | 14.00 (C) | 23.00 (D)
+Children, 2 years of age and under 5 | 7.00 (E) | 11.50 (F)
+Suite with private bath | 10.00 | 20.00
+Suite without private bath | 7.50 | 15.00
+Air-Conditioned Staterooms | 5.00 | 10.00
+Tourist Automobile (minimum 2 adult passage tickets required) | 70.00 * | 90.00 *
+[note] All fares and suite charges subject to 15% U.S. Transportation Tax. Cuban Maritime Tax, (A) 28c; (B) 23c; (C) 14c; (D) 12c; (E) 7c; (F) 6c. *Wharfage and handling charges in Miami and Havana are in addition to these rates.
+
+[table 3435] New Iberia-Abbeville-Lake Charles
+at: 0.51 0.09 0.96 0.18
+date: 5-1-48
+cols: -#1 -#2 -#3 | -#4 -#5 -#6
+days: Dly Dly Dly | Dly Dly Dly
+Dly = Daily.
+PM AM AM | ^ | PM AM PM
+330p 1040 805 | lv New Iberia, La. ar | 1200p 950 700p
+415p 1130 900 | lv Abbeville lv | 1130 900 625p
+440p . 915 | lv Kaplan lv | 1110 . 600p
+510p . 945 | lv Gueydan lv | 1035 . 530p
+540p . 1015 | lv Lake Arthur lv | 1000 . 500p
+610p . 1050 | lv Hayes lv | 920 . 425p
+620p . 1100 | lv Bell City lv | 910 . 415p
+630p . 1115 | lv Holmwood lv | 850 . 400p
+700p . 1200p | ar Lake Charles, La. lv | 820 . 330p
+
+[table 3436] New Iberia-Lafayette via St. Martinville
+at: 0.51 0.19 0.96 0.27
+date: 5-1-48
+cols: -#1 -#2 -#3 | -#4 -#5 -#6
+days: Dly Dly Dly | Dly Dly Dly
+Dly = Daily.
+PM AM AM | ^ | AM PM PM
+400p 1040 630 | lv New Iberia, La. ar | 850 330p 650p
+420p 1100 650 | lv St. Martinville lv | 830 305p 630p
+445p 1115 710 | lv Parks lv | 815 250p 605p
+505p 1130 730 | lv Breaux Bridge lv | 800 225p 550p
+525p 1150 745 | ar Lafayette, La. lv | 740 200p 530p
+
+[table 3436A] Lafayette-Maurice-Abbeville
+at: 0.51 0.27 0.96 0.33
+date: 5-1-48
+cols: -#1 -#2 -#3 | -#4 -#5 -#6
+days: Dly Dly Dly | Dly Dly Dly
+Dly = Daily.
+PM PM AM | ^ | AM PM PM
+500p 215p 800 | lv Lafayette, La. ar | 735 1245p 410p
+525p 245p 825 | lv Maurice lv | 710 1220p 350p
+555p 300p 850 | ar Abbeville, La. lv | 650 1200p 330p
