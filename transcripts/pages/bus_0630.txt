@@ -1,0 +1,66 @@
+format: 2
+page: bus_0630
+printed: 626
+kind: timetable
+company: Kerrville Bus Company, Inc.
+text: Tables 4133-4133a
+text: Additional Kerrville Bus Company, Inc. Schedules on Following Pages.
+
+[signs]
+▲ = ? not explained
+f = ? not explained
+
+[skipped] map of Kerrville Bus Company, Inc. and connecting carriers
+
+[table 4133] Austin-Giddings-Bryan-College Station
+at: 0.04 0.565 0.50 0.74
+date: 1948-06-15
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+[note] Under Read Up two columns of O.W. fare stand right of the table; they are given in braces beside the station, in the printed order.
+PM PM AM | ^ READ DOWN | READ UP | PM PM PM
+515p 100p 930 | lv Austin, Tex. {▲} {fare .00} {fare 2.00} ar | 1210p 435p 825p
+605p ↓ 1020 | Bastrop {▲} {fare .60} {fare 1.60} | ↑ 345p 735p
+↓ 122p ↓ | Manor {▲} {fare .30} {fare 1.95} | 1147 ↑ ↑
+↓ 140p ↓ | Elgin {▲} {fare .50} {fare 1.65} | 1130 ↑ ↑
+↓ f ↓ | McDade {fare .70} {fare 1.45} | f ↑ ↑
+f f f | Paige {fare .95} {fare 1.25} | f f f
+645p 230p 1055 | ar Giddings {▲} {fare 1.15} {fare 1.05} lv | 1040 305p 655p
+655p 240p 1105 | lv Giddings {▲} {fare 1.15} {fare 1.05} ar | 1030 255p 645p
+f f f | Lincoln Rd. | f f f
+f f f | Old Dime Box {fare 1.45} {fare .75} | f f f
+723p 308p 1133 | New Dime Box | 1002 227p 617p
+f f f | Hogg School {fare 1.50} {fare .70} | f f f
+f f f | Deanville Rd. | f f f
+750p 335p 1159 | Caldwell {▲} {fare 1.75} {fare .45} | 935 200p 550p
+f f f | Avalon {fare 1.95} {fare .25} | f f f
+827p 412p 1237p | Bryan {▲} {fare 2.00} {fare .00} | 858 123p 513p
+840p 425p 1250p | ar College Sta., Tex. {fare 2.10} lv | 845 110p 500p
+
+[table 4133A] Austin-San Antonio-Fredericksburg-Eden-Ballinger-Big Springs
+at: 0.50 0.565 0.96 0.745
+date: 1948-06-15
+cols: - - | - - -
+days: Dly Dly | Dly Dly Dly
+[note] Under Tariff six columns of O.W. fare stand right of the table; they are given in braces beside the station, in the printed order (- = blank or arrow).
+[note] A brace beside the station names joins ar Fredericksburg (from Austin) with lv Fredericksburg, over the rows lv San Antonio and ar Fredericksburg; another joins ar Eden with the lv Eden below ar Ballinger, over the rows lv Eden to ar Ballinger.
+AM AM | ^ DOWN | READ UP | AM PM AM
+1030 630 | lv Austin, Tex. {▲} {fare .00} {fare -} {fare 1.70} {fare 2.95} {fare 4.25} {fare 3.20} ar | . 845p 1255
+1235p 835 | ar Fredericksburg {▲} {fare 1.70} {fare -} {fare .00} {fare 1.25} {fare 2.85} {fare 2.05} lv | . 640p 1050p
+---
+1030 720 | lv San Antonio {▲} {fare -} {fare .00} {fare 1.40} {fare 2.40} {fare 4.25} {fare 3.75} ar | . 900p 1245
+1225p ↓ | ar Fredericksburg {▲} {fare -} {fare 1.40} {fare .00} {fare 1.25} {fare 2.85} {fare 2.05} lv | . 700p 1050p
+---
+1235p ↓ | lv Fredericksburg {▲} {fare 1.70} {fare 1.40} {fare .00} {fare 1.25} {fare 2.85} {fare 2.05} ar | . 635p 1045p
+115p ↓ | Harper {▲} {fare 2.20} {fare 1.90} {fare .50} {fare .80} {fare 2.80} {fare 1.55} | . ↑ 1007p
+215p 1040 | ar Junction {▲} {fare 2.95} {fare 2.40} {fare 1.25} {fare .00} {fare 2.05} {fare .80} lv | . ↑ 915p
+215p 1040 | lv Junction {▲} {fare 2.95} {fare 2.40} {fare 1.25} {fare .00} {fare 2.05} {fare .80} ar | 835 ↑ 915p
+303p 1128 | Menard {▲} {fare 3.75} {fare 3.20} {fare 2.05} {fare .80} {fare 1.25} {fare .00} | 747 ↑ 827p
+335p 1159 | ar Eden {▲} {fare 3.80} {fare 3.50} {fare 2.10} {fare 1.30} {fare .75} {fare .50} lv | 715 355p 755p
+↓ 1201p | lv Eden {▲} {fare 3.80} {fare 3.50} {fare 2.10} {fare 1.30} {fare .75} {fare .50} ar | ↑ 345p ↑
+↓ 1226p | Paint Rock {▲} {fare 4.25} {fare 3.95} {fare 2.55} {fare 1.75} {fare .35} {fare .95} | ↑ 310p ↑
+↓ 1256p | ar Ballinger {▲} {fare 4.25} {fare 4.25} {fare 2.85} {fare 2.05} {fare .00} {fare 1.25} lv | ↑ 240p ↑
+---
+340p 1225p | lv Eden {▲} {fare 3.80} {fare 3.50} {fare 2.10} {fare 1.30} {fare .00} {fare .50} ar | 715 355p 755p
+445p 125p | ar San Angelo {▲} {fare 4.70} {fare 4.35} {fare 3.00} {fare 2.15} {fare .90} {fare 1.40} lv | 615 250p 650p
+725p 355p | ar Big Springs, Tex. {▲} {fare 6.45} {fare 6.15} {fare 4.75} {fare 3.95} {fare 2.65} {fare 3.20} lv | 345 1230p 400p

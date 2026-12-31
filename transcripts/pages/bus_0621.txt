@@ -1,0 +1,217 @@
+format: 2
+page: bus_0621
+printed: 617
+kind: timetable
+company: Jordan Bus Company, Inc.
+
+[signs]
+▲ = Agency station to which baggage may be checked.
+
+[table 4115B] Ada-Tishomingo-Ardmore
+at: 0.04 0.09 0.505 0.228
+date: 3-19-48
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+x = Makes connections at Russett with Durant bus from Madill for Ada.
+c = Makes connections at Russett with Durant bus to Madill from Ada.
+PM PM PM AM | ^ | PM PM PM PM
+550p 330p 1250p 935 | lv Ada, Okla. ar {▲} | 1215p 325p 545p 820p
+630p 355p 115p 1000 | Fittstown | 1150 300p 520p 755p
+645p 410p 130p 1015 | Pontotoc | 1135 245p 505p 740p
+650p 415p 140p 1020 | Connersville | 1130 240p 500p 735p
+700p 435p 205p 1045 | ar Tishomingo lv {▲} | 1105 215p 435p 710p
+---
+700p 440p 215p 1045 | lv Tishomingo ar {▲} | 1105 215p 435p 705p
+↓ 450p 220p 1050 | Ravia | 1055 205p 427p 700p
+720p c500p ↓ c1120 | Madill | x1020 x150p 410p x640p
+↓ 500p 230p 1058 | Russett | 1050 200p 420p 650p
+740p 510p 240p 1105 | Mannsville | 1040 145p 410p 640p
+750p 520p 250p 1115 | Durwood | 1030 135p 400p 630p
+805p 535p 300p 1130 | ar Ardmore, Okla. lv {▲} | 1015 120p 345p 620p
+
+[fares] Table 4115B tariff
+Station | OW fare | OW fare | OW fare
+Ada | .00 | .80 | 1.35
+Fittstown | .25 | .65 | 1.25
+Pontotoc | .45 | .40 | 1.95
+Connersville | .50 | .35 | 1.00
+ar Tishomingo | .80 | .00 | .65
+lv Tishomingo | .80 | .00 | .65
+Ravia | .90 | .25 | .55
+Madill | 1.05 | .35 | .55
+Russett | 1.00 | .25 | .45
+Mannsville | 1.25 | .30 | .35
+Durwood | 1.35 | .40 | .25
+Ardmore | 1.35 | .65 | .00
+
+[table 4116A] Wichita Falls-Duncan
+at: 0.505 0.09 0.97 0.155
+date: 3-19-48
+cols: - - - | - - - -
+days: Dly Dly Dly | Dly Dly Dly Dly
+[note] Printed sideways beside the table: (1)-Okla. Transp.
+(1) = Okla. Transp.
+PM PM AM | ^ | AM PM PM PM
+335p 1250p 545 | lv Wichita Falls, Tex. ar | 1125 240p 535p 1040p
+435p 150p 650 | ar Waurika, Okla. lv | 1030 140p 435p 935p
+---
+500p 310p 700 | lv Waurika, Okla. (1) ar | 1030 135p 435p 827p
+540p 350p 740 | ar Duncan, Okla. (1) lv | 950 1255p 355p 745p
+
+[table 4116] Durant-Oklahoma City
+at: 0.04 0.226 0.49 0.44
+date: 3-19-48
+text: Through buses-No changes
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+[note] Printed sideways in a column of its own at the right, beside the rows Ada to Oklahoma City: M-4 05 Via Madill
+PM PM AM AM AM | ^ | AM PM PM PM PM
+350p 120p 1015 . 610 | lv Durant, Okla. ar | 1155 305p 530p 755p .
+402p 135p 1025 . 617 | Cobb | 1140 245p 515p 744p .
+408p 145p 1035 . 623 | Brown | 1130 240p 510p 738p .
+415p 150p 1040 . 628 | Nida | 1120 235p 500p 730p .
+420p 200p 1055 . 650 | Milburn | 1105 225p 450p 720p .
+430p 210p 1105 . 705 | ar Tishomingo lv | 1050 215p 435p 705p .
+---
+435p 215p 1105 . . | lv Tishomingo ar | 1045 205p 435p 700p .
+500p 240p 1130 . . | Connersville | 1020 140p 415p 635p .
+505p 245p 1135 . . | Pontotoc | 1015 130p 410p 630p .
+520p 300p 1150 . . | Fittstown | 1000 115p 355p 615p .
+545p 325p 1215p . . | ar Ada lv | 935 1250p 330p 550p .
+---
+610p 325p 1230p 700 . | lv Ada ar | 930 1245p . 545p 830p
+648p 401p 106p 736 . | Byers | 852 1206p . 506p 753p
+705p 418p 123p 753 . | Rosedale | 835 1149 . 449p 736p
+718p 431p 136p 806 . | Wayne | 822 1136 . 436p 723p
+732p 444p 150p 820 . | Purcell | 808 1123 . 423p 710p
+735p 447p 153p 823 . | Lexington | 805 1120 . 420p 707p
+750p 502p 208p 828 . | Noble | 750 1105 . 405p 652p
+800p 512p 218p 848 . | ar Norman lv | 740 1055 . 355p 642p
+802p 512p 220p 850 . | lv Norman ar | 736 1051 . 351p 640p
+826p 535p 245p 915 . | Country Club Airport | 712 1027 . 327p 617p
+840p 550p 300p 930 . | ar Oklahoma City, Okla. lv | 700 1015 . 315p 605p
+
+[table 4117] Childress-Wichita Falls-Dallas-Abilene-San Angelo-Sonora-McCamey
+at: 0.505 0.16 0.97 0.44
+company: Sun-Set Stages
+text: W. L. Murphy, Mgr.; Abilene, Texas
+date: 7-1-48
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+(2) = Abilene Northern Coaches.
+(3) = Southwest Coaches.
+(4) = Southwestern Greyhound Lines.
+(5) = Oilfield Bus Lines.
+[note] Kerrville Sta.-Kerrville Bus Station. Con. Sta.-Continental Trailways Station.
+PM AM AM AM AM PM | ^ | PM PM PM AM AM AM
+540p 700 . 700 . . | lv Childress (2) ar | 130p . 630p 1200 1200 .
+1000p 1120 . 1120 . . | ar Abilene (2) lv | 900 . 230p 730p 730p .
+---
+540p 215p 1140 . 435 . | lv Wichita Falls (3) ar | 1201p . 600p . 1100p .
+940p 555p 340p . 815 . | ar Abilene (3) lv | 800 . 215p . 715p .
+---
+200p 1130 . 530 245 1015p | lv Dallas (4) ar | 305p 609p . 1007p 1247 352
+300p 1230p . 630 345 1115p | lv Ft. Worth (4) ar | 205p 509p . 907p 1152p 252
+651p 525p . 1020 758 305 | ar Abilene (4) lv | 919 1230p . 526p 718p 1111p
+---
+1000p 600p 355p 100p 900 550 | lv Abilene ar | 800 1140 215p 425p 715p 1045p
+1030p 630p ↓ 130p 930 ↓ | Tuscola | 755 1110 145p 355p ↑ 1020p
+1035p 635p ↓ 135p 935 ↓ | Ovalo | 730 1105 140p 350p ↑ 1015p
+1050p 650p ↓ 150p 950 ↓ | Bradshaw | 715 1050 125p 335p ↑ 1000p
+1105p 705p ↓ 205p 1005 ↓ | Winters | 700 1010 105p 320p ↑ 945p
+1135p 735p ↓ 235p 1035 ↓ | ar Ballinger lv | 630 1000 1235p 250p ↑ 915p
+1140p 740p ↓ 240p 1040 ↓ | lv Ballinger ar | 625 955 1230p 245p ↑ 910p
+1155p 755p ↓ 255p 1055 ↓ | Rowena | 610 940 1215p 230p ↑ 855p
+1210 810p ↓ 310p 1110 ↓ | lv Miles lv | 600 930 1205p 215p ↑ 845p
+---
+↓ ↓ 420p ↓ ↓ 615 | lv Camp Barkeley | ↑ ↑ ↑ ↑ 655p ↑
+↓ ↓ 425p ↓ ↓ 620 | View | ↑ ↑ ↑ ↑ 650p ↑
+↓ ↓ 455p ↓ ↓ 650 | Happy Valley | ↑ ↑ ↑ ↑ 625p ↑
+↓ ↓ 500p ↓ ↓ 655 | Wingate Road | ↑ ↑ ↑ ↑ 615p ↑
+↓ ↓ 525p ↓ ↓ 720 | Bronte | ↑ ↑ ↑ ↑ 540p ↑
+↓ ↓ 545p ↓ ↓ 740 | Robert Lee lv | ↑ ↑ ↑ ↑ 520p ↑
+1240 840p 635p 340p 1140 825 | ar San Angelo lv | 530 900 1135 145p 430p 815p
+---
+. 1015p . 400p . 930 | lv San Angelo (5) ar | . 830 . 125p . 815p
+. 1201 . 545p . 1115 | ar Sonora (5) lv | . 645 . 1140 . 630p
+---
+1240 . . 514p 1201p 830 | lv San Angelo (5) ar | . 845 1115 . 340p 815p
+339 . . 830p 330p 1145 | ar McCamey (5) lv | . 530 800 . 1230p 500p
+
+[table 4118] Kingman-Boulder City-Las Vegas-Reno
+at: 0.04 0.56 0.49 0.715
+company: Phoenix-Kingman & Boulder City Stages
+text: The Boulder Dam Line. Daily Stage Service and Special Tours to Boulder Dam, Lake Mead and Boulder City, Nevada. Ask about our All-Expense Tours. Arthur Black, General Manager, P. O. Box 230, Kingman, Arizona. Main Office Phone, Blue 200
+date: 6-1-48
+clock: Standard; Pacific (PT)
+cols: - - | - -
+days: Dly Dly | Dly Dly
+[note] All Times Shown Are Standard Time
+(3) = Overland Greyhound Line.
+(4) = Las Vegas-Tonopah-Reno Stage Line.
+MT = Mountain Time.
+PT = Pacific Time.
+PM AM | ^ | PM AM
+855p 920 | lv Kingman, Ariz. (PT) ar {▲} | 500p 115
+925p 950 | Chloride Jct. | 430p 1240
+↓ 1000 | Chloride | 415p ↑
+↓ 1045 | Boulder Inn, Ariz. | 315p ↑
+1020p 1130 | Boulder Dam, Ariz.-Nev. and Lake Mead | 245p 1125p
+1055p 1205p | ar Boulder City, Nev. (PT) lv {▲} | 220p 1100p
+= Above service crosses right over the top of Boulder Dam
+1100p 1215p | lv Boulder City (3) (PT) ar {▲} | 215p 1055p
+1140p 310p | ar Las Vegas (3) (PT) lv {▲} | 130p 1015p
+---
+. 700p | lv Las Vegas (4) (PT) ar {▲} | 955 1015p
+. 730 | ar Reno, Nev. (4) (PT) lv {▲} | 900p 730
+
+[fares] Table 4118 tariff
+Station | O.W. fare | R.T. fare | O.W. fare | R.T. fare
+Kingman | .00 | .00 | 2.75 | 4.95
+Chloride Jct. | .65 | 1.20 | 2.10 | 3.80
+Chloride | .70 | 1.30 | 2.20 | 4.00
+Boulder Inn | 1.45 | 2.65 | 1.30 | 2.35
+Boulder Dam | 2.75 | 4.95 | .35 | .65
+Boulder City | 2.75 | 4.95 | .00 | .00
+
+[table 4118A] Kingman-Phoenix Short Cut
+at: 0.195 0.745 0.49 0.822
+company: Phoenix-Kingman & Boulder City Stages
+date: 3-4-48
+text: Once a week service
+cols: - | -
+days: Sat. | Sun
+♁ = No local passengers transported between Wickenburg and Phoenix.
+AM | ^ DN UP | PM
+400 | lv Kingman, Ariz. PT ar | 100p
+600 | Wikieup PT | 1100
+1100 | Wickenburg MT | 700
+100p | ar Phoenix, Ariz. MT lv {▲} | 500
+
+[fares] Table 4118A tariff
+Station | OW fare | R.T. fare | OW fare | R.T. fare
+Kingman | .00 | .00 | 5.55 | 10.00
+Wikieup | 1.55 | 2.80 | 4.00 | 7.20
+Wickenburg | 4.50 | 8.10 | - | -
+Phoenix | 5.55 | 10.00 | .00 | .00
+
+[table 4118B] Kingman-Davis Dam-Bullhead City
+at: 0.505 0.745 0.97 0.822
+company: Phoenix-Kingman & Boulder City Stages
+date: 1-21-48
+cols: - - - - | - - - -
+days: Dly ExS ExS ExS | ExS ExS ExS Dly
+ExS = Daily except Sunday.
+‡ = Via Oatman, Ariz.
+[note] The head of the columns on the right is printed RAED UP.
+PM PM AM AM | ^ | AM PM PM AM
+‡1000p 230p 940 540 | lv Kingman, Ariz. (PT) ar | 815 ‡100p 515p 1245
+‡1100p 330p 1035 630 | ar Davis Dam, Ariz. (PT) lv | 715 ↑ 415p 1145p
+. . 1050 . | ar Bullhead City, Ariz. lv | . ‡1100 . .
+
+[fares] Table 4118B tariff
+Station | O.W. fare | R.T. fare
+Kingman | .00 | .00
+Davis Dam | 1.00 | 1.80
+
+[skipped] emblem of the Boulder Dam Line; map of the Boulder Dam Line (Las Vegas, Boulder City, Boulder Dam, Davis Dam, Chloride, Kingman, connecting Greyhound Lines, Santa Fe Trailways and Santa Fe Railroad)

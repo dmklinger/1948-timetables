@@ -1,0 +1,232 @@
+format: 2
+page: bus_0622
+printed: 618
+kind: timetable
+company: Valley Transportation Co.
+
+[signs]
+f = ? not explained
+
+[table 4119] Albuquerque-Hot Springs-Hatch-Deming-Phoenix
+at: 0.04 0.10 0.50 0.27
+text: Charles R. Fuqua, Owner and Manager; Hatch, New Mexico. Interstate and Intrastate
+date: 7-1-48
+cols: - - | - -
+days: Dly Dly | Dly Dly
+C = Santa Fe Trailways.
+V = Valley Transportation Co. and Geronimo Lines.
+P = Pacific Grey-hound Lines.
+Z = Parrish Stage Lines.
+AM PM | ^ | PM PM
+755 1159p | lv Albuquerque, N.M. ar {C} | 335p 1138p
+1135 345 | ar Hot Springs, N.M. lv {C} | 1150 755p
+---
+1135 645 | lv Hot Springs, N.M. ar {V} | 1120 715p
+1232p 740 | ar Hatch lv {V} | 1020 615p
+115p 745 | lv Hatch ar {V} | 1020 605p
+230p 900 | ar Deming, N.M. lv {V} | 905 445p
+---
+410p 908 | lv Deming, N.M. ar {P} | 842 442p
+522p 1020 | ar Lordsburg, N.M. lv {P} | 730 330p
+825p . | ar Douglas, Ariz. lv {P} | . 1255p
+1008p 220p | ar Tucson lv {P} | 325 1140
+1214 600p | ar Phoenix, Ariz. lv {P} | 1220 730
+---
+650p 1010 | lv Deming, N.M. ar {Z} | 725 355p
+735p 1055 | ar Hurley, N.M. lv {Z} | 640 310p
+815p 1135 | ar Silver City, N.M. lv {Z} | 600 230p
+
+[fares] Table 4119 tariff
+Station | O.W. fare | O.W. fare
+Albuquerque | - | 4.95
+ar Hot Springs (C) | - | 2.00
+lv Hot Springs (V) | .00 | 2.00
+ar Hatch | .80 | 1.20
+lv Hatch | .80 | 1.20
+Deming | 2.00 | .00
+lv Deming (P) | 2.00 | -
+Lordsburg | 3.20 | -
+Douglas | 5.25 | -
+Tucson | 6.55 | -
+Phoenix | 8.35 | -
+lv Deming (Z) | 2.00 | -
+Hurley | 3.25 | -
+Silver City | 3.75 | -
+
+[table 4119A] Abilene-Aspermont-Childress
+at: 0.04 0.29 0.50 0.42
+company: Abilene Northern Coaches
+text: Geo. W. Page, Owner; 112 Cedar Street, Abilene, Texas
+date: 11-6-47
+clock: Central Standard
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+X = No local passengers carried.
+PM PM AM | ^ | AM PM PM
+730p 230p 900 | lv Abilene, Texas ar | 1120 625p 1000p
+805p 305p 935 | Anson | 1045 555p 925p
+840p 340p 1010 | Hamlin | 1010 530p 850p
+920p 410p 1040 | ar Aspermont lv | 930 500p 820p
+920p 410p 1040 | lv Aspermont ar | 930 500p 820p
+1010p 500p 1130 | ar Guthrie lv | 845 410p 730p
+1010p 505p 1140 | Guthrie | 830 400p 720p
+1100p 545p 1230p | Paducah | 750 310p 630p
+1200 630p 130p | ar Childress, Texas lv | 700 220p 540p
+
+[fares] Table 4119A tariff (empty place is -; X = no local passengers carried)
+Station | OW fare | OW fare | OW fare | OW fare | OW fare | OW fare
+Abilene | .00 | 3.00 | 2.40 | 1.80 | .80 | -
+Anson | X | 2.55 | 1.95 | 1.35 | .35 | .00
+Hamlin | .80 | 2.40 | 1.60 | 1.00 | .00 | .35
+ar Aspermont | 1.15 | 1.85 | 1.25 | .65 | .35 | .70
+lv Aspermont | 1.15 | 1.85 | 1.25 | .65 | .35 | .70
+ar Guthrie | 1.80 | 1.20 | .60 | .00 | 1.00 | 1.35
+Guthrie | 1.80 | 1.20 | .60 | .00 | 1.00 | 1.35
+Paducah | 2.40 | .60 | .00 | .60 | 1.60 | 1.95
+Childress | 3.00 | .00 | .60 | 1.20 | 2.40 | 2.55
+
+[table 4120A] Douglas-Fort Huachuca-Tucson-Nogales
+at: 0.04 0.43 0.50 0.56
+company: Nogales-Bisbee Stage Co.
+text: T. Morgan, Owner; Nogales, Ariz.
+date: 1-27-48
+clock: Mountain Standard
+cols: - - | - -
+days: Dly Dly | Dly Dly
+[note] The head of the first column down is printed "Dly Ar" (surely AM).
+AM PM | ^ | PM PM
+900 400p | lv Douglas, Ariz. ar | 115p 815p
+940 440p | Bisbee | 1225p 725p
+1115 615p | ar Ft. Huachuca lv | 1100 600p
+---
+. . | lv Ft. Huachuca ar | . .
+. . | ar Tucson lv | . .
+---
+1115 615p | lv Ft. Huachuca ar | 1045 600p
+100p 800p | ar Nogales, Ariz. lv | 900 400p
+
+[table 4120B] Socorro-Carrizoza-Ft. Stanton-Roswell-Artesia-Logo Hills-Lovington-Hobbs
+at: 0.04 0.57 0.50 0.83
+company: Geronimo Lines Co.
+text: Socorro, New Mexico
+date: 4-10-48
+cols: - | -
+days: Dly | Dly
+‖ = Meal stops.
+AM | ^ | PM
+1030 | lv Socorro ar | 220p
+1045 | San Antonio | 205p
+f | Carthage | f
+f | White Store | f
+f | Bingham Jct. | f
+f | Adobe | f
+‖1210p | ar Carrizozo lv | 1250p
+1230p | lv Carrizozo ar | ‖1230p
+100p | Capitan | 1200p
+110p | Ft. Stanton | 1150
+120p | Lincoln | 1140
+135p | Hondo | 1125
+155p | Riverside | 1105
+235p | ar Roswell lv | 1025
+245p | lv Roswell ar | 1015
+310p | Dexter | 950
+320p | Hagerman | 940
+335p | Lake Arthur | 925
+350p | Artesia | 910
+420p | Loco Hills | 840
+435p | Maljamar | 825
+520p | Lovington | 750
+540p | Air Base | 730
+550p | ar Hobbs lv | 720
+
+[fares] Table 4120B tariff
+Station | OW fare | OW fare | OW fare | OW fare | OW fare
+Socorro | .00 | 1.55 | 3.40 | 4.25 | 5.75
+San Antonio | .20 | 1.35 | 3.15 | 4.05 | 5.30
+Carthage | .55 | .85 | 2.70 | 3.60 | 4.90
+White Store | .85 | .70 | 2.60 | 3.45 | 4.75
+Bingham Jct. | .95 | .65 | 2.50 | 3.50 | 4.80
+Adobe | .95 | .65 | 2.50 | 3.45 | 4.75
+ar Carrizozo | 1.55 | .00 | 1.90 | 2.85 | 4.15
+lv Carrizozo | 1.55 | .00 | 1.90 | 2.85 | 4.15
+Capitan | 2.00 | .40 | 1.50 | 2.45 | 3.75
+Ft. Stanton | 2.15 | .50 | 1.40 | 2.35 | 3.65
+Lincoln | 2.35 | .85 | 1.15 | 2.10 | 3.40
+Hondo | 2.50 | 1.00 | .95 | 1.85 | 3.25
+Riverside | 2.80 | 1.30 | .70 | 1.60 | 3.00
+ar Roswell | 3.40 | 1.90 | .00 | .90 | 2.40
+lv Roswell | 3.40 | 1.90 | .00 | .90 | 2.40
+Dexter | 3.75 | 2.35 | .35 | .55 | 2.25
+Hagerman | 3.90 | 2.50 | .50 | .40 | 2.10
+Lake Arthur | 4.05 | 2.65 | .65 | .25 | 1.95
+Artesia | 4.25 | 2.85 | .90 | .00 | 1.70
+Loco Hills | 4.80 | 3.50 | 1.50 | .60 | 1.15
+Maljamar | 5.00 | 3.65 | 1.80 | .90 | .95
+Lovington | 5.30 | 3.75 | 1.95 | 1.25 | .45
+Air Base | 5.50 | 3.95 | 2.15 | 1.45 | .25
+Hobbs | 5.75 | 4.15 | 2.40 | 1.70 | .00
+
+[skipped] map of White Mountain Lines (Holbrook, Winslow, Snowflake, Taylor, Show Low, Shumway, Concho, St. Johns, Springerville, Eagar, McNary, Whiteriver, Ft. Apache, Seneca, Globe, Miami; connecting carriers)
+
+[table 4121] Holbrook-Globe-Phoenix Division
+at: 0.51 0.43 0.97 0.605
+company: White Mountain Lines
+text: Howard H. Morgan, Jr., General Manager; Holbrook, Arizona
+date: 11-1-47
+clock: Central Standard
+cols: 3 | 4
+days: Dly | Dly
+[note] The numbers over the columns are Run Numbers.
+PM | ^ | PM
+230p | 0 lv Holbrook, Ariz. ar | 525p
+305p | 27 lv Snowflake lv | 450p
+315p | 31 lv Taylor lv | 442p
+323p | 35 lv Shumway lv | 432p
+345p | 47 ar Show Low lv | 415p
+---
+135p | 0 lv Springerville ar | 615p
+345p | 47 ar Show Low lv | 415p
+---
+415p | 47 lv Show Low ar | 345p
+430p | 56 lv Forestdale lv | 325p
+455p | 74 lv Carrizo lv | 255p
+530p | 97 lv Salt River lv | 210p
+545p | 103 ar Seneca lv | 200p
+600p | 103 lv Seneca ar | 145p
+710p | 140 ar Globe lv | 1230p
+---
+802p | lv Globe (Via P.G.L.) ar | 1127
+1054p | ar Phoenix, Ariz. lv | 835
+
+[table 4121A] Springerville-Show Low Division
+at: 0.51 0.62 0.97 0.72
+company: White Mountain Lines
+date: 11-1-47
+clock: Central Standard
+cols: 13 | 14
+days: Dly | Dly
+PM | ^ | PM
+135p | 0 lv Springerville, Ariz. ar | 615p
+140p | 3 lv Eagar lv | 610p
+145p | 6 lv Springerville lv | 605p
+230p | 35 ar St. Johns lv | 520p
+240p | 35 lv St. Johns ar | 520p
+300p | 50 lv Concho lv | 500p
+345p | 80 ar Show Low, Ariz. lv | 415p
+
+[table 4121B] Show Low-McNary-Ft. Apache Division
+at: 0.51 0.73 0.97 0.83
+company: White Mountain Lines
+date: 11-1-47
+clock: Central Standard
+cols: 23 21 | 22 24
+days: Dly Dly | Dly Dly
+PM AM | ^ | AM PM
+415p 1000 | 0 lv Show Low, Ariz. ar | 945 345p
+437p 1022 | 10 lv Lakeside lv | 930 330p
+445p 1030 | 13 lv Pinetop lv | 922 322p
+505p 1045 | 20 ar McNary lv | 905 305p
+505p 1045 | 20 lv McNary ar | 905 305p
+555p 1135 | 43 ar Whiteriver lv | 800 200p
+555p 1135 | 43 lv Whiteriver ar | 625 1205p
+610p 1150 | 48 ar Ft. Apache, Ariz. lv | 610 1150

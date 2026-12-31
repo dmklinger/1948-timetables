@@ -1,0 +1,267 @@
+format: 2
+page: bus_0619
+printed: 615
+kind: timetable
+company: Arrow Coach Lines
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+▲ = Agency station.
+f = ? not explained
+(2) = Southwestern Greyhound Lines.
+(4) = Kerrville Bus Company.
+(6) = Continental Trailways.
+U = Union Bus Line.
+♁ (printed like a small keyhole) = Intrastate only.
+
+[skipped] map of Parrish Stage Lines (route Lordsburg-Silver City-Hot Springs, Silver City-Deming-Las Cruces-El Paso, places of interest)
+
+[table 4088] Waco-Gatesville-Lampasas
+at: 0.04 0.09 0.50 0.19
+date: 6-15-48
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ | AM AM PM
+830p 115p 630 | lv Waco, Texas ar | 735 845 330p
+900p 145p 700 | McGregor | 705 815 300p
+915p 200p . | Oglesby | . 800 245p
+940p 225p . | ar Gatesville lv | . 735 220p
+945p 230p . | lv Gatesville ar | . 730 210p
+f f . | Pidcoke | . f f
+1025p 310p . | Copperas Cove | . 650 130p
+f f . | Kempner | . f f
+1055p 340p . | ar Lampasas, Texas lv | . 620 100p
+
+[table 4088A] San Antonio-Austin-Brownwood-Abilene
+at: 0.04 0.19 0.50 0.28
+date: 7-1-48
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+PM PM AM AM PM | ^ | PM PM PM AM AM
+245p 1225p 725 110 1030p | lv San Antonio, Tex. (2) ar | 121p 520p 1040p 351 745
+450p 230p 930 315 1235 | ar Austin (2) lv | 1116 336p 835p 146 540
+---
+600p 235p 1000 700 1240 | lv Austin ar | 1110 300p 820p 100 355
+1005p 630p 220p 1100 410 | ar Brownwood lv | 700 1045 410p 900p 1225
+1010p 640p 230p 1105 415 | lv Brownwood ar | 650 1040 400p 850p 1220
+1210 830p 420p 1250p 610 | ar Abilene, Texas lv | 500 850 210p 700p 1030p
+
+[table 4089] San Antonio-Lampasas-Brownwood-Abilene
+at: 0.04 0.28 0.50 0.365
+date: 7-1-48
+cols: - - | -
+days: Dly Dly | Dly
+PM AM | ^ | PM
+130p 615 | lv San Antonio, Tex. {U} ar | 350p
+435p 915 | ar Lampasas {U} lv | 1230p
+---
+445p 915 | lv Lampasas ar | 1230p
+630p 1100 | ar Brownwood lv | 1045
+640p 1105 | lv Brownwood ar | 1040
+830p 1250p | ar Abilene, Tex. lv | 850
+
+[table 4089A] Houston-Austin-Brownwood-San Angelo
+at: 0.04 0.37 0.50 0.455
+date: 7-1-48
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+[note] MISPRINT? Table 4089A, third column down (from Houston 12 30 AM), Austin lv: printed 1 00 light, surely meant 10 00 AM as in table 4088A (Austin lv 10 00, Brownwood ar 2 20 PM).
+PM AM AM AM PM | ^ | PM PM AM AM PM
+100p 1005 1230 1230 700p | lv Houston, Tex. (4) ar | 525p 830p 125 550 1215p
+555p 155p 530 530 1159p | ar Austin (4) lv | 1230p 340p 845p 105 545
+---
+600p 235p 100 700 1240 | lv Austin ar | 1110 300p 820p 100 355
+1005p 630p 220p 1100 410 | ar Brownwood lv | 700 1045 410p 900p 1225
+---
+. 645p 235p 1129 416 | lv Brownwood (6) ar | . 946 244p 635p 1203
+. 925p 514p 212p 645 | ar San Angelo, Tex. (6) lv | . 710 1205p 355p 915p
+
+[table 4090] San Antonio-Brady-Brownwood-Ft. Worth
+at: 0.04 0.455 0.50 0.55
+date: 7-1-48
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ | PM PM AM
+645p 1030 700 | lv San Antonio, Tex. (4) ar | 505p 900p 1245
+1020p 235p 1050 | ar Brady (4) lv | 110p 450p 900p
+---
+1025p 245p 1115 | lv Brady {♁} ar | 1030 350p 755p
+1135p 355p 1225p | ar Brownwood {♁} lv | 920 240p 645p
+---
+1208 700p 1250p | lv Brownwood (6) ar | . 225p 619p
+318 1020p 417p | ar Ft. Worth, Tex. (6) lv | . 1045 255p
+
+[table 4091] Houston-Waco-Brownwood-San Angelo
+at: 0.04 0.55 0.50 0.645
+date: 7-1-48
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM AM AM AM | ^ | PM PM AM AM
+1225p 725 525 110 | lv Houston, Tex. (2) ar | 445p 800p 150 735
+535p 1235p 1035 620 | ar Waco (2) lv | 1135 251p 840p 240
+---
+600p 305p 1100 745 | lv Waco ar | 1015 215p 720p 1210
+925p 625p 215p 1100 | ar Brownwood lv | 700 1050 410p 900p
+---
+925p 645p 235p 1129 | lv Brownwood (6) ar | . 946 244p 635p
+1205 925p 514p 212p | ar San Angelo, Tex. (6) lv | . 710 1205p 355p
+
+[table 4091A] Ft. Stockton-Grandfalls-Monahans
+at: 0.04 0.665 0.50 0.775
+company: Stockton-Monahans Bus Line
+text: W. R. Moore & Marcus Fury, Owners; Ft. Stockton, Texas
+date: 6-20-48
+clock: Central Standard
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM PM
+510p 610 | lv Fort Stockton, Tex. ar {▲} | 125p 850p
+600p 700 | Imperial {▲} | 1235p 800p
+620p 720 | Grandfalls {▲} | 1215p 740p
+f f | Royalty {▲} | f f
+650p 750 | ar Monahans, Texas lv {▲} | 1145 710p
+
+[fares] Table 4091A tariff
+Station | O.W. fare | O.W. fare | O.W. fare
+lv Fort Stockton, Tex. ar | .00 | 1.00 | 1.50
+Imperial | .75 | - | .75
+Grandfalls | 1.00 | .00 | .50
+Royalty | 1.05 | .25 | .45
+ar Monahans, Texas lv | 1.50 | .50 | .00
+
+[table 4092] Silver City-Ft. Bayard-Central-Hurley-Deming-Las Cruces, N. Mex.-El Paso, Tex.
+at: 0.51 0.27 0.96 0.51
+company: Parrish Stage Lines
+text: Fred A. Parrish, Manager; Silver City, New Mex.
+date: 6-15-48
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+[note] Printed sideways beside the table: Agency stations to which baggage may be checked. Round trip-Double one-way fare less 10 per cent.
+PM AM AM | ^ | AM PM AM
+230p 1000 600 | 0 lv Silver City, N. Mex. ar {▲} | 1135 815p 1215
+250p 1020 620 | 9 Ft. Bayard | 1115 755p 1155p
+255p 1025 625 | 10 Central {▲} | 1110 750p 1150p
+300p 1030 630 | 12 Bayard | 1105 745p 1145p
+310p 1040 640 | 17 Hurley {▲} | 1055 735p 1135p
+f f f | 33 Faywood Jct. | f f f
+355p 1125 725 | 57 ar Deming lv {▲} | 1010 650p 1050p
+405p 1135 735 | 57 lv Deming ar {▲} | 1000 640p 1040p
+f f f | 78 Akela | f f f
+440p 1210p 810 | 82 Cambray | 925 605p 1005p
+f f f | 111 Fair Acres | f f f
+525p 1255p 855 | 116 ar Las Cruces lv {▲} | 840 525p 920p
+530p 100p 900 | 116 lv Las Cruces ar {▲} | 830 515p 915p
+534p 104p 904 | 119 State College | 826 511p 911p
+536p 106p 906 | 119 Mesills Park {▲} | 824 509p 909p
+f f f | 121 Ft. Fillmore | f f f
+f f f | 123 Brazito | f f f
+548p 118p 918 | 125 Mesquite | 811 456p 856p
+554p 124p 924 | 129 Vado | 805 450p 850p
+601p 131p 931 | 133 Berino | 759 444p 844p
+610p 140p 940 | 140 Anthony, N. Mex. {▲} | 750 435p 835p
+610p 140p 940 | 140 La Tuna, Tex. {▲} | 750 435p 835p
+f f f | 143 Vinton | f f f
+620p 150p 950 | 146 Canutillo | 740 425p 825p
+f f f | 150 White Spur | f f f
+645p 215p 1015 | 160 ar El Paso, Tex. lv {▲} | 715 400p 800p
+
+[fares] Table 4092 tariff (an arrow or empty place is -)
+Station | OW fare | OW fare | OW fare | OW fare
+0 lv Silver City, N. Mex. ar | .00 | 1.75 | 3.75 | 2.95
+9 Ft. Bayard | .50 | 1.50 | 3.50 | 2.70
+10 Central | .50 | 1.50 | 3.50 | 2.70
+12 Bayard | .50 | 1.50 | 3.50 | 2.70
+17 Hurley | .75 | 1.25 | 3.25 | 2.45
+33 Faywood Jct. | 1.00 | 1.00 | 3.00 | 2.20
+57 ar Deming lv | 1.75 | .00 | 2.00 | 1.20
+57 lv Deming ar | 1.75 | .00 | 2.00 | 1.20
+78 Akela | 2.25 | .50 | 1.75 | .75
+82 Cambray | 2.30 | .55 | 1.60 | .70
+111 Fair Acres | 2.90 | 1.15 | 1.00 | .10
+116 ar Las Cruces lv | 2.95 | 1.20 | .90 | .00
+116 lv Las Cruces ar | 2.95 | 1.20 | .90 | .00
+119 State College | 3.00 | 1.25 | .85 | .10
+119 Mesills Park | .85
+121 Ft. Fillmore | .80
+123 Brazito | .70
+125 Mesquite | .65
+129 Vado | .60
+133 Berino | .50
+140 Anthony, N. Mex. | .40
+140 La Tuna, Tex. | 3.55 | 1.80 | - | .55
+143 Vinton | 2.55 | 1.80 | - | .60
+146 Canutillo | 3.60 | 1.85 | - | .65
+150 White Spur | 3.75 | 2.00 | - | .90
+160 ar El Paso, Tex. lv | 3.75 | 2.00 | .00 | .90
+
+[table 4093] Lordsburg-Silver City-Santa Rita-Hillsboro-Hot Springs
+at: 0.51 0.51 0.96 0.68
+company: Parrish Stage Lines
+date: 6-15-48
+cols: - - | - -
+days: Dly Dly | Dly Dly
+[note] Printed sideways beside the table: Direct connections at Lordsburg to all Pacific Coast points. At Hot Springs to all North, Northeast and Western points. #-Rest stop.
+PM AM | ^ | PM AM
+330p 715 | 0 lv Lordsburg, N. Mex. ar {▲} | 500p 1255
+420p 805 | 29 White Signal | 410p 1205
+428p 813 | 35 Tyrone Jct. | 402p 1157p
+440p 825 | 45 ar Silver City lv {▲} | 350p 1145p
+450p 835 | 45 lv Silver City ar {▲} | 340p 1135p
+510p 855 | 54 Ft. Bayard | 320p 1115p
+515p 900 | 55 Central {▲} | 315p 1110p
+520p 905 | 58 Bayard {▲} | 310p 1105p
+525p 910 | 60 Vanadium | 305p 1100p
+535p 920 | 63 ar Santa Rita lv {▲} | 255p 1050p
+535p 920 | 63 lv Santa Rita ar {▲} | 245p 1045p
+550p 935 | 70 San Lorenzo Jct. | 230p 1030p
+655p 1040 | 95 Kingston | 130p 930p
+710p 1055 | 105 ar Hillsboro lv | 115p 915p
+715p 1105 | 105 lv Hillsboro ar | 115p 915p
+725p 1115 | 112 Gold Dust | 105p 905p
+740p 1130 | 125 Jct. U. S. Highway 85 | 1250p 850p
+800p 1150 | 139 ar Hot Springs, N. Mex. lv {▲} | 1230p 830p
+
+[fares] Table 4093 tariff
+Station | OW fare | OW fare | OW fare | OW fare
+0 lv Lordsburg, N. Mex. ar | .00 | 1.75 | 4.25 | 2.50
+29 White Signal | 1.00 | 1.00 | 4.00 | 1.75
+35 Tyrone Jct. | 1.30 | .60 | 3.75 | 1.50
+45 ar Silver City lv | 1.75 | .00 | 3.25 | .75
+45 lv Silver City ar | 1.75 | .00 | 3.25 | .75
+54 Ft. Bayard | 2.00 | .50 | 3.00 | .50
+55 Central | 2.00 | .50 | 3.00 | .50
+58 Bayard | 2.25 | .50 | 2.90 | .40
+60 Vanadium | 2.30 | .60 | 2.75 | .25
+63 ar Santa Rita lv | 2.50 | .75 | 2.75 | .00
+63 lv Santa Rita ar | 2.50 | .75 | 2.75 | .00
+70 San Lorenzo Jct. | 2.75 | 1.00 | 2.10 | .35
+95 Kingston | 3.50 | 2.00 | 1.25 | 1.50
+105 ar Hillsboro lv | 3.60 | 2.15 | 1.15 | 1.65
+105 lv Hillsboro ar | 3.60 | 2.15 | 1.15 | 1.65
+112 Gold Dust | 3.75 | 2.25 | 1.00 | 1.75
+139 ar Hot Springs, N. Mex. lv | 4.25 | 3.25 | .00 | 2.75
+
+[table 4094] Tucson-Nogales (Southbound)
+at: 0.51 0.68 0.96 0.755
+company: Citizen Auto Stage Co.
+text: Tom Morgan, Pres.; Nogales, Ariz.
+date: 5-29-48
+reads: down
+cols: - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+[note] SOUTHBOUND-READ DOWN
+AM AM AM AM AM PM PM PM PM PM PM PM PM AM | ^
+645 800 900 1000 1100 1205p 100p 200p 345p 510p 620p 830p 1030p 1230 | lv Tucson, Ariz. {▲}
+830 945 1045 1145 1245p 145p 245p 345p 530p 655p 805p 1015p 1215 215 | ar Nogales, Ariz. {▲}
+
+[table 4094] Nogales-Tucson (Northbound)
+at: 0.51 0.755 0.96 0.79
+company: Citizen Auto Stage Co.
+date: 5-29-48
+reads: down
+cols: - - - - - - - - - - - - - -
+[note] NORTHBOUND
+[note] No passenger picked up or dropped off between 18th St. and Greyhound Terminal in Tucson. Stops made in Nogales, Banks Bridge, Potrero and Court Streets.
+AM AM AM AM PM PM PM PM PM PM PM PM PM AM | ^
+645 830 930 1030 1201p 130p 300p 345p 430p 515p 620p 830p 1030p 1230 | lv Nogales, Ariz. {▲}
+830 1015 1115 1215p 145p 315p 445p 530p 615p 645p 805p 1015p 1215 215 | ar Tucson, Ariz. {▲}
