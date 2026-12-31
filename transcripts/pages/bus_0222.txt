@@ -1,0 +1,138 @@
+format: 2
+page: bus_0222
+printed: 218
+kind: timetable
+company: Northland Greyhound Lines
+text: All Times Shown Are Standard Time
+text: Tables 440-441
+
+[signs]
+‖ = Meal stop.
+# = Rest stop.
+⧗ (small signal lamp) = Signal system.
+† = Except Sunday.
+▫ = Bus does not operate between Eau Claire and Marshfield or between Marshfield and Eau Claire on Sunday mornings.
+§ = ? not explained (on the page the sentence "Operates between Abbotsford and Wausau on Sunday mornings." follows the other signs, with no sign visible before it)
+f = ? not explained
+▲ = ? not explained (small triangle before the names of some stations)
+o- (pin sign before the sideways line at table 441) = See index for connecting schedules.
+
+[note] For complete local service between Minneapolis and Eau Claire, see table No. 438.
+[note] For complete local service between Duluth and Stevens Point, see table No. 433.
+[note] Operates between Abbotsford and Wausau on Sunday mornings.
+[note] See index for connecting schedules.
+
+[table 440] Twin Cities-Stevens Point-Fond du Lac-Milwaukee-Chicago
+at: 0.04 0.09 0.95 0.64
+date: 1948-06-15
+reads: left side down, right side up
+cols: 1005 201 425 231 211 211@2 423 1003 221 421 | 1012 202 1006 212 #15 424 422 426 1004 222
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #15 = no run number printed
+note 1012 rows Minneapolis, Minn. to Lynn = To Duluth
+AM AM PM PM AM AM AM PM PM AM | ^ | PM PM AM PM AM PM PM PM AM AM
+. 1000 . . . 1245 . . 920p . | lv Minneapolis, Minn. {▲} ar | . 1110p . . 645 . . . . 1000
+. 1035 . . . 115 . . 955p . | lv St. Paul, Minn. {▲} lv | . 1030p . . 615 . . . . 925
+. 1255p . . . 315 . . 1215 . | ar Eau Claire, Wis. {▲} lv | . 810p . . 415 . . . . 700
+. 110p . . . 430 . . #1230 . | lv Eau Claire, Wis. {▲} ar | . 750p . . 1240 . . . . ▫630
+. 145p . . . 503 . . ▫103 . | lv Augusta lv | . 705p . . 1205 . . . . ▫555
+. 200p . . . 516 . . ▫116 . | lv Fairchild {⧗} lv | . 650p . . 1150p . . . . ▫540
+. #240p . . . 550 . . ▫150 . | lv Neillsville lv | . ‖620p . . #1120p . . . . ▫510
+. 255p . . . 605 . . ▫205 . | lv Granton lv | . 503p . . 1043p . . . . ▫453
+. 300p . . . 610 . . ▫210 . | lv Lynn lv | . 528p . . 1038p . . . . ▫448
+. 330p . . . 640 . . ▫245 . | lv Marshfield lv | 1230p 500p . . 1010p . . . . ▫420
+. 348p . . . 658 . . 302 . | lv Auburndale lv | 1209p 439p . . 949p . . . . 359
+. 357p . . . 707 . . 310 . | lv Blenker lv | 1159 430p . . 940p . . . . 350
+. 403p . . . 713 . . 316 . | lv Milladore lv | 1155 425p . . 935p . . . . 345
+. 410p . . . 720 . . 322 . | lv Junction City lv | 1148 418p . . 920p . . . . 338
+. 430p . . . 740 . . 340 . | ar Stevens Point, Wis. {▲} lv | 1130 400p . . 910p . . . . 320
+---
+835 740 . . . . . 810p . . | lv Duluth, Minn. ar | 650p ↑ 1240 . . . . . 1115 ↑
+1045 945 . . . . . 1025p . . | lv Ashland, Wis. lv | 455p ↑ 1050p . . . . . 915 ↑
+250p ↓ . . . . . 210 . . | lv Abbotsford, Wis. lv | 120p ↑ ↑ . . . . . 530 ↑
+↓ 1050 . . . . . ↓ . . | lv Ironwood, Mich. lv | ↑ ↑ 945p . . . . . ↑ ↑
+↓ 125p . . . . . ↓ . . | lv Rhinelander, Wis. lv | ↑ ↑ 735p . . . . . ↑ ↑
+↓ 330p . 1235p . 710 . ↓ §250 . | lv Wausau lv | 1230p ↑ 535p . 1005p . . §410 ↑ ↑
+430p 435p . 140p . 810 . 340 §350 . | ar Stevens Point lv | 1125 ↑ 415p . 905p . . §320 320 ↑
+---
+500p 500p . 140p 945 815 . 400 400 . | lv Stevens Point ar | 1120 340p 350p 715p 900p . . . 300 240
+510p ↓ . ↓ ↓ f . 410 ↓ . | lv Plover {⧗} lv | ↑ ↑ 335p ↑ f . . . 250 ↑
+537p ↓ . ↓ ↓ 852 . 437 ↓ . | lv Plainfield {⧗} lv | ↑ ↑ 313p ↑ 822p . . . 223 ↑
+559p ↓ . ↓ ↓ 914 . 459 ↓ . | lv Wautoma lv | ↑ ↑ 251p ↑ 804p . . . 201 ↑
+615p ↓ . ↓ ↓ 930 . 515 ↓ . | lv Red Granite lv | ↑ ↑ 235p ↑ 748p . . . 145 ↑
+635p ↓ . ↓ ↓ 950 . 535 ↓ . | ar Berlin lv | ↑ ↑ 215p ↑ 730p . . . 125 ↑
+655p ↓ . ↓ ↓ 1005 . 535 ↓ . | lv Berlin ar | ↑ ↑ ‖150p ↑ 710p . . . 125 ↑
+716p ↓ . ↓ ↓ 1023 . 553 ↓ . | lv Green Lake lv | ↑ ↑ 128p ↑ 650p . . . 106 ↑
+726p ↓ . ↓ ↓ 1033 . 603 ↓ . | lv Ripon lv | ↑ ↑ 116p ↑ 640p . . . 1256 ↑
+742p ↓ . ↓ ↓ 1049 . 619 ↓ . | lv Brandon lv | ↑ ↑ 1258p ↑ 625p . . . 1240 ↑
+757p ↓ . ↓ ↓ 1104 . 634 ↓ . | lv Waupun {▲} lv | ↑ ↑ 1240p ↑ 610p . . . 1225 ↑
+815p ↓ . ↓ ↓ 1122 . 652 ↓ . | lv Burnett lv | ↑ ↑ 1222p ↑ 552p . . . 1207 ↑
+821p ↓ . ↓ ↓ 1128 . 658 ↓ . | lv Minnesota Jct. lv | ↑ ↑ 1215p ↑ 545p . . . 1201 ↑
+827p ↓ . ↓ ↓ 1135 . ‖735 ↓ . | lv Horicon lv | ↑ ↑ 1209p ↑ 539p . . . ‖1154p ↑
+↓ f . f f ↓ . ↓ f . | lv Nelsonville lv | f f ↑ ↑ ↑ . . . ↑ f
+↓ 527p . 207p 1012 ↓ . ↓ 429 . | lv Amherst lv | 1051 310p ↑ 645p ↑ . . . ↑ 210
+↓ 545p . 225p 1030 ↓ . ↓ 449 . | lv Waupaca {▲} lv | 1032 250p ↑ 626p ↑ . . . ↑ 151
+↓ 558p . 238p 1043 ↓ . ↓ 503 . | lv Weyauwega lv | 1015 230p ↑ 611p ↑ . . . ↑ 137
+↓ 608p . 248p 1053 ↓ . ↓ 513 . | lv Fremont lv | 1006 219p ↑ 601p ↑ . . . ↑ 127
+↓ 626p . 306p 1111 ↓ . ↓ 531 . | lv Winchester lv | 951 202p ↑ 543p ↑ . . . ↑ 109
+↓ 635p . 315p 1120 ↓ . ↓ 540 . | lv Butte des Morts lv | 942 152p ↑ 533p ↑ . . . ↑ 100
+↓ 655p 915p 335p #1220p ↓ 915 ↓ ‖625 . | lv Oshkosh {▲} lv | 925 135p ↑ #515p ↑ . 815p 1100p ↑ #1245
+↓ 710p 930p f 1235p ↓ 930 ↓ 640 . | lv Vandyne lv | ↑ 115p ↑ 435p ↑ . 755p ↑ ↑ 1210
+↓ 730p 950p 410p 100p ↓ 950 ↓ 700 . | ar Fond du Lac {▲} lv | 850 100p ↑ 415p ↑ . 740p 1025p ↑ 1155p
+↓ 755p 950p 430p 100p ↓ 1000 ↓ 700 †700 | lv Fond du Lac {▲} ar | 840 1230p ↑ 410p ↑ 740p 740p 1010p ↑ 1155p
+↓ ↓ 1004p 444p ↓ ↓ 1014 ↓ 714 ↓ | lv Eden lv | ↑ 1212p ↑ ↑ ↑ 723p ↑ ↑ ↑ 1138p
+↓ ↓ 1014p 454p ↓ ↓ 1024 ↓ 724 ↓ | lv Waucousta lv | ↑ 1202p ↑ ↑ ↑ 713p ↑ ↑ ↑ 1128p
+↓ ↓ 1020p 500p ↓ ↓ 1032 ↓ 733 ↓ | lv Campbellsport lv | ↑ 1153 ↑ ↑ ↑ 704p ↑ ↑ ↑ 1119p
+↓ ↓ 1032p 514p ↓ ↓ 1044 ↓ 745 ↓ | lv Kewaskum lv | ↑ 1141 ↑ ↑ ↑ 652p ↑ ↑ ↑ 1107p
+↓ ↓ 1041p 523p ↓ ↓ 1053 ↓ 754 ↓ | lv Barton lv | ↑ 1133 ↑ ↑ ↑ 643p ↑ ↑ ↑ 1058p
+↓ ↓ 1045p 527p ↓ ↓ 1057 ↓ 757 ↓ | lv West Bend lv | ↑ 1130 ↑ ↑ ↑ 640p ↑ ↑ ↑ 1055p
+↓ ↓ f f ↓ ↓ f ↓ f ↓ | lv Goldendale lv | ↑ ↑ ↑ ↑ ↑ f ↑ ↑ ↑ f
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | lv Germantown lv | ↑ f ↑ ↑ ↑ ↑ f ↑ ↑ ↑
+↓ 810p ↓ ↓ 116p ↓ ↓ ↓ ↓ f | lv Byron lv | f ↑ ↑ f ↑ ↑ f f ↑ ↑
+↓ 817p ↓ ↓ 123p ↓ ↓ ↓ ↓ †720 | lv Lomira lv | 813 ↑ ↑ 345p ↑ ↑ 708p 940p ↑ ↑
+↓ 825p ↓ ↓ 131p ↓ ↓ ↓ ↓ †727 | lv Theresa {⧗} lv | 805 ↑ ↑ 337p ↑ ↑ 700p 932p ↑ ↑
+↓ 834p ↓ ↓ 140p ↓ ↓ ↓ ↓ †735 | lv Nenno {⧗} lv | 757 ↑ ↑ 328p ↑ ↑ 633p 924p ↑ ↑
+847p 838p ↓ ↓ 144p 1155 ↓ 755 ↓ †738 | lv Addison {⧗} lv | 754 ↑ 1149 325p 522p ↑ 650p 921p 1115p ↑
+f ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ | lv St. Lawrence lv | ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ 853p ↓ ↓ 159p 1210p ↓ ↓ ↓ †753 | lv Hartford lv | 739 ↑ 1134 310p 508p ↑ 637p 908p 1100p ↑
+901p 901p ↓ ↓ 207p 1218p ↓ 807 ↓ †805 | lv Slinger {⧗} lv | 727 ↑ 1124 257p 457p ↑ 625p 856p 1049p ↑
+912p 912p ↓ ↓ 218p 1230p ↓ 818 ↓ †816 | lv Richfield lv | 716 ↑ 1113 246p 447p ↑ 615p 845p 1038p ↑
+925p 925p 1115p 600p 230p 1245p 1130 830 830 †827 | lv Menomonee Falls lv | 705 ↑ 1100 235p 435p 605p 605p 835p 1025p 1025p
+1005p 1005p 1150p 645p 310p 125p 1210p 910 910 †910 | ar Milwaukee, Wis. {▲} lv | 630 1020 1020 200p 400p 530p 530p 800p 945p 945p
+1015p 1015p 1235 700p 330p 145p . 930 930 . | lv Milwaukee, Wis. {▲} ar | . 955 955 140p 330p 520p 520p 710p 920p 920p
+1205 1205 235 900p 535p 345p . 1130 1130 . | lv Evanston, Ill. {▲} lv | . 800 800 1125 140p 325p 325p 510p 720p 720p
+f f f f f f . f f . | lv 4535 Broadway lv | . 745 745 1110 125p 310p 310p 455p 705p 705p
+1235 1235 305 930p 610p 415p . 1201p 1201p . | lv 170 N. State lv | . 727 727 1052 107p 247p 247p 440p 647p 647p
+1245 1245 315 940p 620p 425p . 1210p 1210p . | ar Chicago, Ill. {▲} lv | . 720 720 1045 100p 240p 240p 430p 640p 640p
+
+[table 441] Milwaukee-Chicago
+at: 0.04 0.65 0.95 0.89
+date: 1948-06-15
+reads: left side down, right side up
+cols: - - - - - - - - - - - - - | - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #1,#2,#4,#5,#6,#8,#11,#12 rows Cudahy to Glenview = Express Trip
+note #14,#15,#16,#18,#19,#21,#22,#23,#25 rows Cudahy to Glenview = Express Trip
+AM PM PM PM PM PM PM PM AM AM AM AM AM | ^ | AM AM AM AM PM PM PM PM PM PM PM PM AM
+1235 1015p 705p 700p 545p 330p 315p 145p 1130 915 930 730 600 | lv Milwaukee, Wis. {⧗} ar | 340 740 955 1140 1210p 140p 345p 340p 520p 710p 930p 920p 1245
+1245 1025p ↓ 710p 555p 340p ↓ 155p 1140 ↓ 940 740 ↓ | Boulevard Cafe | f f f ↑ f f ↑ f f f ↑ f ↑
+- - 725p - - - 335p - ↓ 935 - - 618 | Cudahy | - - - 1110 - - 315p - - - 910p - 1219
+- - 730p - - - 340p - ↓ 942 - - 624 | South Milwaukee | - - - 1105 - - 310p - - - 900p - 1214
+- - 800p - - - 410p - ↓ 1010 - - 650 | Racine | - - - 1040 - - 245p - - - 835p - 1150p
+- - 820p - - - 430p - ↓ 1030 - - 710 | Kenosha, Wis. | - - - 1020 - - 225p - - - 810p - 1130p
+- - 835p - - - #455p - ↓ 1045 - - #735 | Zion, Ill. | - - - #1005 - - #210p - - - #750p - 1115p
+- - 855p - - - 510p - ↓ 1100 - - 750 | Waukegan | - - - 935 - - 140p - - - 725p - 1055p
+- - f - - - f - ↓ f - - f | Waukegan Cor. | - - - f - - f - - - f - f
+- - ↓ - - - 527p - ↓ 1117 - - ↓ | Everett | - - - 912 - - ↑ - - - 700p - ↑
+- - ↓ - - - 532p - ↓ 1122 - - ↓ | Deerfield | - - - 911 - - ↑ - - - 656p - ↑
+- - ↓ - - - 536p - ↓ 1125 - - ↓ | Northbrook | - - - 907 - - ↑ - - - 652p - ↑
+- - ↓ - - - 538p - ↓ 1128 - - ↓ | Techny | - - - 904 - - ↑ - - - 649p - ↑
+- - ↓ - - - 541p - ↓ 1131 - - ↓ | Glenview | - - - 900 - - ↑ - - - 645p - ↑
+235 1205 945p 900p 745p 530p 605p 345p 130p 1155 1130 930 835 | Evanston {⧗} | 150 540 800 840 1010 1140 1250p 140p 320p 510p 625p 720p 1010p
+f f f f f f f f f f f f f | 1535 Broadway | 135 525 745 823 955 1125 1235p 125p 305p 455p 605p 705p 953p
+305 1235 1015p 930p 815p 600p 635p 415p 200p 1230p 1201p 1000 905 | 170 N. State St. | 122 507 727 807 957 1107 1217p 107p 247p 440p 540p 647p 937p
+315 1245 1025p 940p 825p 610p 645p 425p 210p 1240p 1210p 1010 915 | ar Chicago, Ill., U.B.D. lv | 115 500 720 800 930 1100 1210p 100p 240p 430p 530p 640p 930p
+
+[note] MISPRINT? Table 440, run 422 (read up) at Nenno: printed 6 33 between 6 50 at Addison and 7 00 at Theresa; 6 53 surely meant.
+[note] MISPRINT? Table 440, run 202 (read up): Marshfield 5 00, Lynn 5 28, Granton 5 03, Neillsville 6 20 are printed so; the time at Granton is earlier than at Lynn and cannot be right.
+[note] MISPRINT? Table 441, the read-up trip leaving Chicago 9 30 a.m.: 170 N. State St. printed 9 57, after 9 55 at 1535 Broadway; 9 37 surely meant.

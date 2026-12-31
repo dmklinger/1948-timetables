@@ -1,0 +1,116 @@
+format: 2
+page: bus_0224
+printed: 220
+kind: timetable
+company: Northland Greyhound Lines
+text: All Times Shown Are Standard Time
+text: Table 444-445
+
+[signs]
+† = Except Sunday.
+§ = Sunday only.
+‡ = Monday only.
+⧗ (small signal lamp beside a station) = Signal system. Notify agent if you wish to board bus.
+▲ = Agency stations to which baggage may be checked.
+° = Sundays and Holidays.
+# = ? not explained
+f = ? not explained
+↶ = curved arrow from one column into the next: the trip goes on in that column (not explained on the page)
+↷ = the same curved arrow, turned the other way
+
+[table 444] Green Bay-Fond du Lac-Milwaukee-Chicago
+at: 0.04 0.12 0.95 0.45
+date: 1948-02-02
+clock: Central
+reads: left side down, right side up
+cols: - - - - - - - - - - - - | - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM PM AM AM AM AM AM AM | ^ | AM AM PM PM PM AM PM PM PM PM AM PM AM PM
+. 720p . 500p . 135p 1020 720 550 . . . | lv Green Bay, Wis. {▲} ar | 920 . 1220p . 320p . . 635p . 1005p 1245 . . .
+. 732p . 512p . 147p 1035 735 602 . . . | lv E. De Pere {▲} lv | 903 . 1202p . 303p . . 618p . 948p 1233 . . .
+. 735p . 515p . 150p 1038 738 605 . . . | lv W. De Pere {▲} lv | 900 . 1159 . 300p . . 615p . 945p 1230 . . .
+. 755p . 540p . 210p 1105 805 625 . . . | lv Kaukauna {▲} lv | 840 . 1140 . 240p . . 555p . 925p 1210 . . .
+. 800p . 545p . 215p 1110 810 630 . . . | lv Little Chute lv | 835 . 1135 . 235p . . 550p . 920p 1205 . . .
+. 803p . 548p . 218p 1113 813 633 . . . | lv Kimberly {▲} lv | 833 . 1133 . 233p . . 548p . 918p 1203 . . .
+. 815p . 600p . 230p 1125 825 645 . . . | lv Appleton {▲} lv | 825 . 1125 . 225p . . 540p . 910p 1155p . . .
+. 830p . 615p . 245p 1140 840 700 . . . | lv Menasha {▲} lv | 810 . 1110 . 210p . . 525p . 850p 1135p . . .
+. 835p . 620p . 250p 1145 845 705 . . . | lv Neenah {▲} lv | 805 . 1105 . 205p . . 520p . 845p 1130p . . .
+. 853p . 633p . 308p 1203p 903 723 . . . | lv State Hospital lv | 747 . 1047 . 147p . . 502p ↷ 827p 1112p . . .
+915p #915p 655p 655p 335p 320p 1215p 915 735 . 625 . | lv Oshkosh {▲} lv | 735 925 1035 135p 135p . 450p 450p 815p 815p 1100p . 1225 .
+930p ↓ ↓ 710p ↓ 335p 1230p ↓ 750 . ↓ . | lv County Line lv | ↑ 905 ↑ ↑ 115p . ↑ 430p 755p ↑ 1040p . ↑ .
+↓ 930p 710p ↓ 350p ↓ ↓ 930 ↓ . 640 . | lv Vandyne lv | 715 ↑ 1015 115p ↑ . 430p ↑ ↑ 755p ↑ . 1210 .
+950p 950p 730p 735p 410p 400p 1250p 950 810 . 700 . | ar Fond du Lac {▲} lv | 700 850 1000 100p 100p . 415p 415p 740p 740p 1025p . 1155p .
+. 950p 755p ↶ 430p ↶ 100p 1000 . †700 700 . | lv Fond du Lac {▲} ar | . 840 . 1230p ↶ . 410p ↶ 740p 740p 1010p . 1155p .
+. 1004p ↓ . 444p . ↓ 1014 . ↓ 714 . | lv Eden lv | . ↑ . 1212p . . ↑ . ↑ 723p ↑ . 1138p .
+. 1014p ↓ . 454p . ↓ 1024 . ↓ 724 . | lv Waucousta lv | . ↑ . 1202p . . ↑ . ↑ 713p ↑ . 1128p .
+. 1020p ↓ . 500p . ↓ 1032 . ↓ 733 . | lv Campbellsport lv | . ↑ . 1153 . . ↑ . ↑ 704p ↑ . 1119p .
+. 1032p ↓ . 514p . ↓ 1044 . ↓ 745 . | lv Kewaskum lv | . ↑ . 1141 . . ↑ . ↑ 652p ↑ . 1107p .
+. 1041p ↓ . 523p . ↓ 1053 . ↓ 754 . | lv Barton lv | . ↑ . 1133 . . ↑ . ↑ 643p ↑ . 1058p .
+. 1045p ↓ . 527p . ↓ 1057 . ↓ 757 . | lv West Bend lv | . ↑ . 1130 . . ↑ . ↑ 640p ↑ . 1055p .
+. f ↓ . f . ↓ f . ↓ f . | lv Goldendale lv | . ↑ . ↑ . . ↑ . ↑ f ↑ . f .
+. ↓ ↓ . ↓ . ↓ ↓ . ↓ ↓ . | lv Germantown lv | . ↑ . f . . ↑ . ↑ ↑ ↑ . ↑ .
+. ↓ 810p . ↓ . 116p ↓ . f ↓ . | lv Byron lv | . f . ↑ . . f . f ↑ f . ↑ .
+. ↓ 817p . ↓ . 123p ↓ . †720 ↓ . | lv Lomira lv | . 813 . ↑ . . 345p . 708p ↑ 940p . ↑ .
+. ↓ 825p . ↓ . 131p ↓ . †727 ↓ . | lv Theresa {⧗} lv | . 805 . ↑ . . 337p . 700p ↑ 932p . ↑ .
+. ↓ 834p . ↓ . 140p ↓ . †735 ↓ . | lv Nenno {⧗} lv | . 757 . ↑ . . 328p . 633p ↑ 924p . ↑ .
+. ↓ 838p . ↓ . 144p ↓ . †738 ↓ . | lv Addison {⧗} lv | . 754 . ↑ . 1149 325p 522p 650p ↑ 921p 1115p ↑ .
+. ↓ ↓ . ↓ . ↓ ↓ . ↓ ↓ . | lv St. Lawrence lv | . ↑ . ↑ . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ .
+. ↓ 853p . ↓ . 159p ↓ . †753 ↓ . | lv Hartford lv | . 739 . ↑ . 1134 310p 508p 637p ↑ 908p 1100p ↑ .
+. ↓ 901p . ↓ . 207p ↓ . †805 ↓ . | lv Slinger {⧗} lv | . 727 . ↑ . 1124 257p 457p 625p ↑ 856p 1049p ↑ .
+. ↓ 912p . ↓ . 218p ↓ . †816 ↓ . | lv Richfield lv | . 716 . ↑ . 1113 246p 447p 615p ↑ 845p 1038p ↑ .
+. 1115p 925p . 600p . 230p 1130 . †827 830 . | lv Menomonee Falls lv | . 705 . ↑ . 1100 235p 435p 605p 610p 835p 1025p 1025p .
+. 1150p 1005p . 645p . 310p 1210p . †910 910 . | ar Milwaukee {▲} lv | . 630 . 1020 . 1020 200p 400p 530p 530p 800p 945p 945p .
+. 1235 1015p . 700p 545p 330p 145p . 930 930 730 | lv Milwaukee {▲} ar | . . . 955 . 955 140p 330p ↶ 520p 710p 920p 920p 1159p
+. f 1025p . 710p 555p 340p 155p . 940 940 740 | lv Boulevard Cafe, Wis. lv | . . . f . f f f . f f f f f
+. f 1205 . 900p 725p 530p 345p . 1130 1130 930 | lv Evanston, Ill. {▲} lv | . . . 800 . 800 1140 140p . 325p 510p 720p 720p 1010p
+. 235 f . f f f f . f f f | lv 4535 Broadway lv | . . . 745 . 745 1125 125p . 310p 455p 705p 705p 955p
+. 305 f . 930p 815p 600p 415p . 1201p 1201p 1000 | lv 170 N. State lv | . . . 727 . 727 1107 107p . 247p 440p 647p 647p 937p
+. 315 1245 . 940p 825p 610p 425p . 1210p 1210p 1010 | ar Chicago, Ill. {▲} (UBD) lv | . . . 720 . 720 1100 100p . 240p 430p 640p 640p .
+
+[table 445] Green Bay-Fond du Lac-Madison-Dubuque
+at: 0.04 0.46 0.95 0.77
+date: 1948-06-15
+clock: Central
+reads: left side down, right side up
+cols: 3221 3207 3209 3247 3205 3245 3203 3211 3201 3209@2 3241 | 3222 3202 3242 3204 3206 3244 3208 3210 3246 3232 3248 3234
+days: Dly Dly Sun Dly Dly Dly Dly ExS Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 3209 rows Vandyne to Sun Prairie = No Local Stops
+note 3211 rows Vandyne to Sun Prairie = Express Trip (printed sideways down the column, "Express" below the line of Madison)
+note 3210 rows Vandyne to Sun Prairie = Express Trip (printed sideways up the column, "Express" below the line of Madison)
+PM PM PM PM PM PM AM AM AM AM AM | ^ | AM PM AM PM PM PM PM PM PM PM AM AM
+720p 505p 600p . 135p . 1020 1045 720 550 . | lv Green Bay, Wis. {▲} ar | 855 1220p . 320p 635p . 1005p 500p . 1245 . .
+732p 517p 612p . 147p . 1035 1057 735 602 . | lv E. De Pere {▲} lv | 840 1202p . 303p 618p . 948p 445p . 1233 . .
+735p 520p 615p . 150p . 1038 1100 738 605 . | lv W. De Pere {▲} lv | 838 1159 . 300p 615p . 945p 442p . 1230 . .
+755p 540p ↓ . 210p . 1105 ↓ 805 625 . | lv Kaukauna {▲} lv | 820 1140 . 240p 555p . 925p ↑ . 1210 . .
+800p 545p ↓ . 215p . 1110 ↓ 810 630 . | lv Little Chute lv | 815 1135 . 235p 550p . 920p ↑ . 1205 . .
+803p 548p ↓ . 218p . 1113 ↓ 813 633 . | lv Kimberly {▲} lv | 813 1133 . 233p 548p . 918p ↑ . 1203 . .
+815p 600p 655p . 230p . 1125 1140 825 645 . | lv Appleton {▲} lv | 805 1125 . 225p 540p . 910p 415p . 1155p . .
+830p 615p ↓ . 245p . 1140 ↓ 840 700 . | lv Menasha {▲} lv | 750 1110 . 210p 525p . 850p ↑ . 1135p . .
+835p 620p ↓ . 250p . 1145 ↓ 845 705 . | lv Neenah {▲} lv | 745 1105 . 205p 520p . 845p ↑ . 1130p . .
+853p 633p ↓ . 308p . 1203p ↓ 903 723 . | lv State Hospital lv | 727 1047 . 147p 502p . 827p ↑ . 1112p . .
+915p 655p 730p . 320p . 1215p 1215p 915 735 . | lv Oshkosh {▲} lv | 715 1035 . 135p 450p . 815p 340p . 1100p . .
+↓ ↓ 750p . ↓ . ↓ 1225p ↓ ↓ . | lv Rosendale lv | ↑ ↑ . ↑ ↑ . ↑ 315p . ↑ . .
+930p 710p ↓ . 335p . 1230p ↓ ↓ 750 . | lv County Line lv | ↑ ↑ . 115p ↑ . ↑ ↑ . 1040p . .
+↓ ↓ ↓ . ↓ . ↓ ↓ 930 ↓ . | lv Vandyne lv | 700 1015 . ↑ 430p . 755p - . ↑ . .
+950p 735p - . 400p . 1250p - 950 810 . | ar Fond du Lac {▲} lv | 645 1000 . 100p 415p . 740p - . 1025p . .
+950p 735p - . 415p . 100p - 1000 815 . | lv Fond du Lac {▲} ar | . 950 . 1250p 405p . 725p - . 1015p . 100
+1005p 750p - . 430p . 115p - 1015 830 . | lv Lamartine lv | . 930 . 1230p 345p . 705p - . 955p . 1240
+1023p 810p - . 450p . 135p - 1035 850 . | lv Waupun {▲} lv | . 915 . 1215p 330p . 650p - . 940p . 1225
+1045p 835p - . 515p . 200p - 1100 915 . | lv Beaver Dam {▲} lv | . 850 . 1150 305p . 625p - . 915p . 1203
+1103p 855p - . 535p . 220p - 1120 935 . | lv Columbus {▲} lv | . 830 . 1130 245p . 605p - . 855p . 1145p
+1120p 915p - . 555p . 240p - 1140 955 . | lv Sun Prairie {▲} lv | . 805 . 1105 220p . 540p - . 830p . 1123p
+1145p 945p 920p . 625p . 310p 200p 1210p 1025 . | ar Madison {▲} lv | . 740 . 1040 155p . 515p 145p . 805p . 1100p
+. . . 845p . 515p . . 1230p . 915 | lv Madison {▲} ar | . . 1005 . . 350p . . 750p . 1225 .
+. . . 900p . 535p . . 1250p . 933 | lv Verona lv | . . 945 . . 330p . . 730p . 1208 .
+. . . 920p . 555p . . 110p . 951 | lv Mount Horeb {▲} lv | . . 925 . . 310p . . 710p . 1148p .
+. . . 928p . 605p . . 120p . 1001 | lv Blue Mounds {▲} lv | . . 915 . . 300p . . 700p . 1140p .
+. . . 933p . 610p . . 125p . 1006 | lv Barneveld {▲} lv | . . 910 . . 255p . . 655p . 1135p .
+. . . 941p . 620p . . 135p . 1015 | lv Ridgeway {▲} lv | . . 900 . . 245p . . 645p . 1127p .
+. . . 958p . 640p . . 155p . 1033 | lv Dodgeville {▲} lv | . . 840 . . 225p . . 625p . 1110p .
+. . . 1013p . 655p . . 210p . 1048 | lv Mineral Point {▲} lv | . . 825 . . 210p . . 610p . 1055p .
+. . . 1033p . 720p . . 235p . 1111 | lv Belmont {▲} lv | . . 800 . . 145p . . 545p . 1035p .
+. . . 1046p . 735p . . 250p . 1125 | lv Platteville {▲} lv | . . 745 . . 130p . . 530p . 1022p .
+. . . 1103p . 755p . . 310p . 1145 | lv Dickeyville {▲} lv | . . 725 . . 110p . . 510p . 1005p .
+. . . 1108p . 800p . . 315p . 1150 | lv Kieler, Wis. lv | . . 720 . . 105p . . 505p . 1000p .
+. . . 1130p . 820p . . 335p . 1215p | ar Dubuque, Iowa lv | . . 700 . . 1245p . . 445p . 940p .
+[note] MISPRINT? Table 444, the column read up with Nenno 6 33 p.m.: printed between Addison 6 50 p.m. and Theresa 7 00 p.m.; 6 53 p.m. surely meant.

@@ -1,0 +1,122 @@
+format: 2
+page: bus_0220
+printed: 216
+kind: timetable
+company: Northland Greyhound Lines
+text: All Times Shown Are Standard Time
+text: Table 435
+
+[signs]
+§ = Sunday only.
+‡ = Monday morning only.
+f = Stops on signal.
+⧗ (small signal lamp beside a station) = Signal light system. Notify agent on duty if you wish to board bus.
+♦ = Only interstate passengers carried from and to Dundee and Gilberts.
+↷ = curved arrow printed at the foot of a column: the trip goes on in the next column (not explained on the page)
+▲ = ? not explained (small triangle before the names of some stations)
+
+[table 435] Chicago-Rockford-Madison
+at: 0.06 0.09 0.91 0.43
+date: 1948-06-15
+reads: down
+cols: | 1002 320 322 502 336 132 302 304 306 504 308 310 338 312 506 314 332 334
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Sun
+note 336 rows Pingree Grove to Cherry Valley = Via Genoa
+note 338 rows Pingree Grove to Cherry Valley = Via Genoa
+| ^ | AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM
+| Chicago, Ill. (U. B. D.) {▲} lv | 100 . . 530 600 715 800 930 1115 1230p 215p 315p 430p 500p 615p 715p 830p §1000p
+| 170 N. State St. lv | 110 . . 528 608 723 810 941 1126 1240p 226p 325p 440p 510p 625p 725p 840p §1010p
+| 4354 W. Madison lv | 125 . . 558 ↓ 740 830 1003 1148 103p 248p 350p ↓ 545p 648p 745p 900p §1030p
+| Gibbs Depot lv | f . . 601 ↓ 743 833 1006 1151 106p 251p 355p ↓ 548p 651p 748p 903p §f
+| Oak Park {▲} lv | 137 . . 610 ↓ 800 842 1015 1201p 115p 300p 405p ↓ 602p 701p 757p 912p §1042p
+| Dundee lv | ↓ . . ↓ ↓ ♦830 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Gilberts lv | ↓ . . ↓ ↓ ♦834 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Maywood {⧗} lv | f . . 617 ↓ ↓ 847 1023 1208p 123p 308p 415p ↓ 610p 709p 805p 920p §1047p
+| Melrose Park {⧗} lv | f . . 620 ↓ ↓ 850 1027 1212p 127p 312p 418p ↓ 613p 713p 808p 923p §1050p
+| Elmhurst {⧗} lv | f . . 627 ↓ ↓ 857 1033 1218p 133p 318p 425p ↓ 616p 719p 814p 929p §1057p
+| Addison {⧗} lv | f . . 631 ↓ ↓ 901 1039 1224p 139p 324p 432p ↓ 622p 725p 820p 935p ‡1101p
+| Bloomingdale {⧗} lv | f . . 639 ↓ ↓ 909 1047 1232p 147p 332p 443p ↓ 630p 733p 828p 943p ‡1109p
+| Ontarioville {⧗} lv | f . . f ↓ ↓ f f f f f f ↓ f f f f ‡f
+| Elgin {▲} lv | 225 . . 700 725 ↓ 930 1110 1255p 210p 355p 505p 610p 655p 755p 850p 1005p ‡1130p
+| Pingree Grove lv | f . . f - ↓ f f f f f f - f f f f ‡f
+| Stark Station {⧗} ar | f . . 715 - ↓ f f f 225p f f - f 815p f f ‡f
+| Stark Station lv | f . . 730 - ↓ f f f 240p f f - f 830p f f ‡f
+| Harmony {⧗} lv | f . . f - ↓ f f f f f f - f f f f ‡f
+| Coral {⧗} lv | f . . f - ↓ f f f f f f - f f f f ‡f
+| Marengo lv | 255 . . 749 - 918 1010 1147 132p 259p 432p 540p - 730p 849p 930p 1040p ‡1210
+| Garden Prairie {⧗} lv | f . . 759 - ↓ 1020 1157 142p 309p 442p 550p - 740p 859p 940p 1050p ‡f
+| Belvidere {▲} lv | 315 . . 809 - 938 1030 1207p 152p 319p 452p 600p - 750p 909p 950p 1100p ‡1230
+| Cherry Valley {⧗} lv | ↓ . . 819 - ↓ 1040 ↓ ↓ 329p ↓ 610p - ↓ ↓ 1000p 1110p ↓
+| Rockford {▲} ar | 340 . . 900 900 1000 1105 1235p 220p 415p 520p 635p 745p 820p 945p 1025p 1135p ‡1255
+---
+| Rockford {▲} lv | 355 600 715 935 . 1010 1120 100p 240p 430p 540p 650p . 830p . 1035p . .
+| Roscoe {⧗} lv | ↓ ↓ 735 ↓ . ↓ ↓ 120p ↓ ↓ 600p 710p . ↓ . 1055p . .
+| Rockton, Ill. {⧗} lv | f f 740 955 . 1030 1140 127p 301p 500p 607p 717p . 851p . 1102p . .
+| Beloit, Wis. lv | 425 630 755 1005 . 1040 1150 140p 315p 515p 620p 730p . 905p . 1115p . .
+| Burwood Park lv | f f f f . f f f f f f f . f . f . .
+| Janesville {▲} lv | 450 700 822 1035 . 1110 1220p 210p 345p 545p 650p 800p . 935p . 1144p . .
+| Milton lv | ↓ ↓ 837 ↓ . ↓ ↓ 225p ↓ ↓ ↓ 815p . ↓ . 1158p . .
+| Milton Jct. lv | ↓ ↓ 840 ↓ . ↓ ↓ 228p ↓ ↓ ↓ 818p . ↓ . 1201 . .
+| Edgerton {▲} lv | 510 ↓ 855 1055 . ↓ 1240p 243p ↓ 610p ↓ 833p . ↓ . 1211 . .
+| Albion {⧗} lv | f ↓ f f . ↓ f f ↓ f ↓ f . ↓ . f . .
+| Stoughton {▲} lv | 530 ↓ 920 1118 . ↓ 100p 305p ↓ 630p ↓ 855p . ↓ . 1230 . .
+| McFarland Cor. lv | f ↓ ↓ ↓ . ↓ f ↓ ↓ f ↓ ↓ . ↓ . ↓ . .
+| Leyden lv | ↓ ↓ ↓ ↓ . f ↓ ↓ f ↓ f ↓ . f . ↓ . .
+| Evansville lv | ↓ 730 ↓ ↓ . 1140 ↓ ↓ 415p ↓ 720p ↓ . 1005p . ↓ . .
+| Oregon {⧗} lv | ↓ 748 935 1133 . 1159 ↓ 320p 435p ↓ 738p 910p . 1025p . 1243 . .
+| Madison, Wis. {▲} ar | 605 810 1000 1155 . 1220p 135p 345p 500p 710p 800p 930p . 1050p . 105 . .
+
+[table 435] Madison-Rockford-Chicago
+at: 0.06 0.44 0.91 0.77
+date: 1948-06-15
+reads: down
+cols: | 107 331 337 333 301 321 303 305 307 323 503 309 131 325 327 335 1001
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Sun Dly
+note 337 rows Cherry Valley to Pingree Grove = Via Genoa
+note 323 rows Cherry Valley to Pingree Grove = Via Genoa
+note 131 rows Coral to Maywood = Limited
+note 503 rows Rockford = a curved arrow from column 323 into column 503 is printed in the row of the arrival at Rockford
+| ^ | PM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM
+| Madison, Wisc. {▲} lv | 1145p 245 . . 600 715 925 1040 1210p 130p . 315p 440p 545p 830p . 1030p
+| Oregon {⧗} lv | ↓ 305 . . 620 ↓ 947 ↓ 1230p ↓ . 340p ↓ 605p 850p . 1050p
+| Evansville lv | ↓ 330 . . ↓ ↓ 1005 ↓ ↓ ↓ . 405p ↓ ↓ 910p . ↓
+| Leyden lv | ↓ f . . ↓ ↓ f ↓ ↓ ↓ . f f ↓ ↓ . ↓
+| McFarland Corner lv | f ↓ . . ↓ f ↓ f ↓ f . ↓ 508p ↓ ↓ . ↓
+| Stoughton {▲} lv | 1220 ↓ . . 635 745 ↓ 1112 1245p 200p . ↓ f 620p ↓ . 1105p
+| Albion {⧗} lv | f ↓ . . f f ↓ f f f . ↓ 525p f ↓ . f
+| Edgerton {▲} lv | 1235 ↓ . . 655 805 ↓ 1135 105p 220p . ↓ ↓ 640p ↓ . 1125p
+| Milton Junction lv | ↓ ↓ . . 710 ↓ ↓ ↓ 120p ↓ . ↓ ↓ 655p ↓ . 1140p
+| Milton lv | ↓ ↓ . . 713 ↓ ↓ ↓ 123p ↓ . ↓ ↓ 658p ↓ . 1143p
+| Janesville {▲} lv | 1255 400 . . 728 825 1035 1159 138p 245p . 435p 550p 713p 940p . 1158p
+| Burwood Park lv | f f . . f f f f f f . f f f f . f
+| Beloit, Wisc. lv | 120 430 . . 758 850 1105 1225p 212p 310p . 505p 620p 743p 1005p . 1225
+| Rockton, Ill. {⧗} lv | 125 435 . . 805 900 1112 1235p 220p 320p . 515p 627p 750p 1012p . 1230
+| Roscoe {⧗} lv | ↓ ↓ . . 812 ↓ 1118 ↓ ↓ 327p . 520p ↓ ↓ 1019p . ↓
+| Rockford {▲} ar | 155 505 . . 835 925 1155 100p 245p 345p ↷ 550p 655p 815p 1040p . 1250
+---
+| Rockford {▲} lv | 205 505 600 730 845 1000 1205p 115p 300p 400p 400p 605p 715p 845p . §1045p 100
+| Cherry Valley {⧗} lv | ↓ 520 ↓ ↓ 905 ↓ 1225p ↓ ↓ ↓ 420p 630p ↓ 905p . ↓ ↓
+| Belvidere {▲} lv | 230 537 ↓ 800 915 1030 1235p 140p 325p - 432p 642p 737p 917p . §1110p 125
+| Garden Prairie {⧗} lv | f 547 - 810 925 1040 1245p 150p 335p - 442p 651p ↓ 926p . f f
+| Marengo lv | 245 557 - 820 935 1050 1255p 200p 345p - 452p 701p 757p 936p . §1130p 145
+| Coral {⧗} lv | f f - f f f f f f - f f - f . §f f
+| Harmony {⧗} lv | f f - f f f f f f - f f - f . §f f
+| Stark Station {⧗} ar | f f - f f f f f f - 510p f - 955p . §f f
+| Stark Station lv | f f - f f f f f f - 525p f - 1010p . §f f
+| Pingree Grove lv | f f - f f f f f f - f f - f . §f f
+| Elgin {▲} lv | 315 635 735 900 1015 1130 135p 240p 425p 540p 550p 740p - 1035p . ‡1205 220
+| Ontarioville {⧗} lv | ↓ f ↓ f f f f f f ↓ f f - f . ‡f f
+| Bloomingdale {⧗} lv | ↓ 655 ↓ 920 1035 1150 155p 302p 445p ↓ 612p 759p - 1053p . ‡1225 240
+| Addison {⧗} lv | ↓ 703 ↓ 928 1043 1158 203p 310p 453p ↓ 620p 807p - 1101p . ‡1233 248
+| Elmhurst {⧗} lv | ↓ 707 ↓ 932 1047 1202p 207p 314p 457p ↓ 624p 811p - 1104p . ‡1237 252
+| Melrose Park {⧗} lv | ↓ 714 ↓ 939 1054 1209p 214p 320p 503p ↓ 630p 817p - 1110p . ‡1244 259
+| Maywood {⧗} lv | ↓ 716 ↓ 941 1056 1211p 216p 322p 505p ↓ 632p 820p - 1112p . ‡1246 301
+| Gilberts lv | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ♦821p ↓ . ↓ ↓
+| Dundee ar | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ♦825p ↓ . ↓ ↓
+| Oak Park {▲} lv | 400 720 ↓ 945 1100 1215p 220p 325p 508p ↓ 635p 823p ↓ 1115p . ‡1250 305
+| 4354 W. Madison lv | f 730 ↓ 955 1110 1225p 230p 335p 518p ↓ 645p 833p ↓ 1125p . ‡f f
+| 170 N. State St. lv | 435 755 850 1020 1135 1245p 255p 400p 545p 650p 705p 855p 950p 1145p . ‡120 335
+| Chicago, Ill. (U. B. D.) {▲} ar | 445 805 900 1030 1145 1255p 305p 410p 555p 700p 715p 905p 1000p 1155p . ‡130 345
+
+[note] Sun or § = Sunday only (foot of the lower table).
+[note] MISPRINT? Table 435, run 502: Chicago (U. B. D.) printed 5 30, 170 N. State St. 5 28, earlier than the terminal; 5 38 surely meant.

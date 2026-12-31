@@ -1,0 +1,122 @@
+format: 2
+page: bus_0223
+printed: 219
+kind: timetable
+company: Northland Greyhound Lines
+text: All Times Shown Are Standard Time
+text: Table 443
+
+[signs]
+B = These trips do not go into Mosinee.
+# = Rest stop.
+‖ = Meal stop.
+§ = ? not explained
+f = ? not explained
+⧗ (small signal lamp beside a station) = ? not explained on this page
+▲ = ? not explained (small triangle before the names of some stations)
+↶ = curved arrow from one column into the next: the trip goes on in that column (not explained on the page)
+↷ = the same curved arrow, turned the other way
+
+[note] For complete service between Milwaukee-Waupun-Stevens Point, see table 440.
+
+[table 443] Duluth-Ashland-Ironwood-Stevens Point-Madison-Chicago
+at: 0.05 0.11 0.95 0.75
+date: 1948-06-15
+reads: left side down, right side up
+cols: 1201 1203 1205 1005 1001 1033 1031 1021 1003 221 | 1012 1002 1006 1032 1022 1034 1004 222 1202 1204 1206
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 1201 rows Van Buskirk, Wis. to Milwaukee, Wis. = Via Iron Mountain and Green Bay. See table 445.
+note 1203 rows Van Buskirk, Wis. to Milwaukee, Wis. = Via Iron Mountain and Green Bay. See table 445.
+note 1205 rows Van Buskirk, Wis. to Rhinelander = To St. Ignace
+note 1031 rows Duluth, Minn. to Spencer = From Minneapolis. See table 440.
+note 1032 rows Duluth, Minn. to Spencer = To Minneapolis. See table 440.
+note 1034 rows Duluth, Minn. to Spencer = To Minneapolis. See table 440.
+note 222 rows Duluth, Minn. to Wausau = To Minneapolis. See Table 440.
+note 1202 rows Van Buskirk, Wis. to Milwaukee, Wis. = Via Green Bay and Iron Mountain. See table 445.
+note 1204 rows Van Buskirk, Wis. to Milwaukee, Wis. = Via Green Bay and Iron Mountain. See table 445
+AM PM PM AM AM PM AM AM PM AM | ^ | PM PM AM PM PM PM AM AM AM PM PM
+100 500p 210p 835 740 . . . 810p . | lv Duluth, Minn. {▲} ar | . 650p 1240 . . . 1115 . 910 625p 955p
+120 520p 230p 855 800 . . . 830p . | lv Superior, Wis. {▲} lv | . 630p 1220 . . . 1055 . 850 605p 935p
+134 533p 244p 907 812 . . . 843p . | lv Allouez {⧗} lv | . 618p 1209 . . . 1043 . 833 553p 923p
+137 536p 247p 910 815 . . . 846p . | lv Itasca {⧗} lv | . 615p 1206 . . . 1040 . 825 550p 920p
+153 549p 302p 923 828 . . . 859p . | lv Amnicon Falls {⧗} lv | . 603p 1154p . . . 1027 . 823 537p 908p
+158 553p 306p 926 831 . . . 903p . | lv Wentworth {⧗} lv | . 559p 1151p . . . 1023 . 819 533p 904p
+202 556p 310p 929 834 . . . 906p . | lv Poplar {⧗} lv | . 556p 1148p . . . 1019 . 816 529p 901p
+208 601p 316p 934 839 . . . 911p . | lv Maple {⧗} lv | . 551p 1143p . . . 1014 . 811 524p 856p
+221 612p 328p 943 848 . . . 922p . | lv Brule {⧗} lv | . 542p 1134p . . . 1004 . 802 514p 847p
+234 623p 340p 953 858 . . . 933p . | lv Iron River {▲} lv | . 532p 1125p . . . 954 . 752 504p 837p
+250 637p 355p 1006 911 . . . 947p . | lv Ino {⧗} lv | . 517p 1111p . . . 938 . 737 448p 822p
+320 705p 425p 1030 935 . . . #1015p . | ar Ashland {▲} lv | . 455p 1050p . . . 915 . 715 425p 800p
+320 730p 425p 1045 945 . . . 1025p . | lv Ashland {▲} ar | . 445p 1040p . . . 900 . 715 415p 800p
+↓ ↓ ↓ 1105 ↓ . . . 1045p . | lv Marengo {⧗} lv | . 425p ↑ . . . 840 . ↑ ↑ ↑
+↓ ↓ ↓ 1121 ↓ . . . 1100p . | lv Mellen {⧗} lv | . 410p ↑ . . . 825 . ↑ ↑ ↑
+↓ ↓ ↓ 1147 ↓ . . . 1125p . | lv Glidden {▲ ⧗} lv | . 345p ↑ . . . 800 . ↑ ↑ ↑
+↓ ↓ ↓ 1159 ↓ . . . 1138p . | lv Butternut {⧗} lv | . 332p ↑ . . . 747 . ↑ ↑ ↑
+↓ ↓ ↓ 1213p ↓ . . . 1149p . | lv Park Falls {⧗} lv | . 320p ↑ . . . 735 . ↑ ↑ ↑
+↓ ↓ ↓ 1220p ↓ . . . 1158p . | lv Fifield {⧗} lv | . 312p ↑ . . . 725 . ↑ ↑ ↑
+↓ ↓ ↓ 1240p ↓ . . . 1220 . | ar Phillips lv | . 250p ↑ . . . 705 . ↑ ↑ ↑
+↓ ↓ ↓ 105p ↓ . . . 1230 . | lv Phillips ar | . 240p ↑ . . . 655 . ↑ ↑ ↑
+↓ ↓ ↓ 125p ↓ . . . 1250 . | lv Prentice {⧗} lv | . 220p ↑ . . . 635 . ↑ ↑ ↑
+↓ ↓ ↓ 135p ↓ . . . 100 . | lv Ogema {⧗} lv | . 210p ↑ . . . 625 . ↑ ↑ ↑
+↓ ↓ ↓ 145p ↓ . . . 109 . | lv Westboro {▲ ⧗} lv | . 200p ↑ . . . 615 . ↑ ↑ ↑
+↓ ↓ ↓ 150p ↓ . . . 115 . | lv Chelsea lv | . 155p ↑ . . . 610 . ↑ ↑ ↑
+↓ ↓ ↓ 215p ↓ . . . 132 . | lv Medford {▲} lv | . 138p ↑ . . . 553 . ↑ ↑ ↑
+↓ ↓ ↓ 218p ↓ . . . 135 . | lv Little Black lv | . 135p ↑ . . . 550 . ↑ ↑ ↑
+↓ ↓ ↓ 220p ↓ . . . 140 . | lv Stetsonville {⧗} lv | . 132p ↑ . . . 545 . ↑ ↑ ↑
+↓ ↓ ↓ 235p ↓ . . . #155 . | ar Abbotsford {▲} lv | . 120p ↑ . . . 530 . ↑ ↑ ↑
+↓ ↓ ↓ 250p ↓ . . . 210 . | lv Abbotsford {▲} ar | . 105p ↑ . . . 505 . ↑ ↑ ↑
+↓ ↓ ↓ 255p ↓ . . . 215 . | lv Colby lv | . 101p ↑ . . . 453 . ↑ ↑ ↑
+↓ ↓ ↓ 300p ↓ . . . 220 . | lv Unity lv | . 1255p ↑ . . . 445 . ↑ ↑ ↑
+↓ ↓ ↓ 310p ↓ . . . 230 . | lv Spencer lv | . 1245p ↑ . . . 435 . ↑ ↑ ↑
+↓ ↓ ↓ 330p ↓ . 640 . 245 . | lv Marshfield lv | . 1230p ↑ 500p . 1010p 420 . ↑ ↑ ↑
+↓ ↓ ↓ 348p ↓ . 658 . 302 . | lv Auburndale lv | . 1209p ↑ 439p . 949p 359 . ↑ ↑ ↑
+↓ ↓ ↓ 357p ↓ . 707 . 310 . | lv Blenker lv | . 1159 ↑ 430p . 940p 350 . ↑ ↑ ↑
+↓ ↓ ↓ 403p ↓ . 713 . 316 . | lv Milladore lv | . 1155 ↑ 425p . 935p 345 . ↑ ↑ ↑
+↓ ↓ ↓ 410p ↓ . 720 . 322 . | lv Junction City lv | . 1148 ↑ 418p . 928p 338 . ↑ ↑ ↑
+440 820p 530p ↓ 1035 . ↓ . ↓ . | lv Hurley, Wis. lv | . ↑ 950p ↑ . ↑ ↑ . 620 320p 705p
+455 830p 540p ↓ 1050 . ↓ . ↓ . | lv Ironwood, Mich. lv | . ↑ 945p ↑ . ↑ ↑ . 615 315p 700p
+- - . ↓ f . ↓ . ↓ . | lv Van Buskirk, Wis. {⧗} lv | . ↑ f ↑ . ↑ ↑ . - - .
+- - . ↓ 1120 . ↓ . ↓ . | lv Mercer lv | . ↑ 915p ↑ . ↑ ↑ . - - .
+- - . ↓ 1125 . ↓ . ↓ . | lv Manitowish lv | . ↑ 910p ↑ . ↑ ↑ . - - .
+- - . ↓ 1135 . ↓ . ↓ . | lv Rest Lake {⧗} lv | . ↑ 900p ↑ . ↑ ↑ . - - .
+- - . ↓ 1203p . ↓ . ↓ . | lv Woodruff lv | . ↑ 830p ↑ . ↑ ↑ . - - .
+- - . ↓ 1208p . ↓ . ↓ . | lv Minocqua lv | . ↑ 825p ↑ . ↑ ↑ . - - .
+- - . ↓ 1226p . ↓ . ↓ . | lv Lake Tomahawk lv | . ↑ 807p ↑ . ↑ ↑ . - - .
+- - . ↓ 1236p . ↓ . ↓ . | lv McNaughton lv | . ↑ 755p ↑ . ↑ ↑ . - - .
+- - . ↓ #125p . ↓ . ↓ . | lv Rhinelander lv | . ↑ #735p ↑ . ↑ ↑ . - - .
+- - . ↓ 212p . ↓ . ↓ . | lv Tomahawk lv | . ↑ 630p ↑ . ↑ ↑ . - - .
+- - . ↓ f . ↓ . ↓ . | lv Gilbert {⧗} lv | . ↑ f ↑ . ↑ ↑ . - - .
+- - . ↓ 224p . ↓ . ↓ . | lv Irma lv | . ↑ 610p ↑ . ↑ ↑ . - - .
+- - . ↓ 242p . ↓ 645 ↓ . | lv Merrill lv | . ↑ 555p ↑ 1030p ↑ ↑ . - - .
+- - . ↓ 330p . ↓ 710 ↓ . | ar Wausau lv | . ↑ 525p ↑ 1005p ↑ ↑ . - - .
+- - . ↓ 330p 1235p ↓ 710 ↓ §250 | lv Wausau ar | 1230p ↑ 525p ↑ 1005p ↑ ↑ §410 - - .
+- - . ↓ f f ↓ f ↓ f | lv Rothschild lv | f ↑ f ↑ f ↑ ↑ f - - .
+- - . ↓ 350p 1255p ↓ 730 ↓ B | lv Mosinee lv | 1159 ↑ 450p ↑ 935p ↑ ↑ B - - .
+- - . ↓ f f ↓ f ↓ f | lv Knowlton lv | f ↑ f ↑ f ↑ ↑ f - - .
+- - . 430p 435p 140p ‖740 810 #340 §350 | ar Stevens Point {▲} lv | 1125 1130 415p 400p 905p 910p 320 §320 - - .
+- - . 500p 500p 145p 815 815 400 ↶ | lv Stevens Point {▲} ar | ↶ #1100 350p #345p 900p #900p #300 ↷ - - .
+- - . 510p 510p 155p 825 f 410 . | lv Plover {⧗} lv | . 1047 335p f f 847p 250 . - - .
+- - . 537p 537p 222p 850 852 437 . | lv Plainfield {⧗} lv | . 1022 313p 307p 822p 822p 223 . - - .
+- - . 547p ↓ 232p 902 ↓ ↓ . | lv Hancock lv | . 1010 ↑ 255p ↑ 810p ↑ . - - .
+- - . 558p ↓ 243p 913 ↓ ↓ . | lv Coloma {⧗} lv | . 956 ↑ 241p ↑ 756p ↑ . - - .
+- - . 613p ↓ 258p 928 ↓ ↓ . | lv Westfield lv | . 938 ↑ 223p ↑ 738p ↑ . - - .
+- - . 623p ↓ 303p 938 ↓ ↓ . | lv Montello Cor. lv | . 928 ↑ 213p ↑ 728p ↑ . - - .
+- - . 626p ↓ 311p 941 ↓ ↓ . | lv Packwaukee Cor. lv | . 925 ↑ 210p ↑ 725p ↑ . - - .
+- - . 632p ↓ 317p 947 ↓ ↓ . | lv Endeavor {⧗} lv | . 918 ↑ 203p ↑ 718p ↑ . - - .
+- - . 650p ↓ #350p #1020 ↓ ↓ . | lv Portage lv | . #900 ↑ #145p ↑ #700p ↑ . - - .
+- - . 708p ↓ 408p 1038 ↓ ↓ . | lv Poynette lv | . 831 ↑ 116p ↑ 636p ↑ . - - .
+- - . 719p ↓ 419p 1049 ↓ ↓ . | lv Leeds {⧗} lv | . 820 ↑ 105p ↑ 625p ↑ . - - .
+- - . f ↓ f f ↓ ↓ . | lv De Forest lv | . f ↑ f ↑ f ↑ . - - .
+- - . 800p ↓ 500p 1130 ↓ ↓ . | ar Madison {▲} lv | . 745 ↑ 1230p ↑ 545p ↑ . - - .
+- - . 820p ↓ 515p 1220p ↓ ↓ . | lv Madison {▲} ar | . 540 ↑ #1215p ↑ ‖505p ↑ . - - .
+- - . ↓ 559p ↓ ↓ 914 459 . | lv Wautoma lv | . ↑ 251p ↑ 804p ↑ 201 . - - .
+- - . ↓ ‖655p ↓ ↓ 1005 535 . | lv Berlin lv | . ↑ #215p ↑ ‖730p ↑ 125 . - - .
+- - . ↓ 757p ↓ ↓ 1104 634 . | lv Waupun lv | . ↑ 1240p ↑ 610p ↑ #1225 . - - .
+520p 700 . ↓ 1000p ↓ ↓ 125p #910 . | ar Milwaukee, Wis. {▲} lv | . ↑ 1020 ↑ 400p ↑ 945p . 610p 345p .
+545p 730 . ↓ 1015p ↓ ↓ 145p 930 . | lv Milwaukee, Wis. {▲} ar | . ↑ 955 ↑ 330p ↑ #920p . 520p 330p .
+745p 930 . ↓ 1205 ↓ 425p 345p 1130 . | lv Evanston, Ill. {▲} lv | . ↑ 800 ↑ 140p 1255p 720p . 320p 150p .
+f f . ↓ f ↓ f f f . | lv 4535 Broadway lv | . ↑ 745 ↑ 125p 1240p 705p . 305p 135p .
+815p 1000 . ↓ 1235 1005p 515p 415p 1201p . | lv 170 N. State lv | . 110 727 723 107p 1220p 647p . 247p 122p .
+825p 1010 . 1215 1245 1015p 525p 425p 1210p . | ar Chicago, Ill. {▲} lv | . 100 720 715 100p 1210p 640p . 240p 115p .
+
+[note] MISPRINT? Table 443, run 1204 (read up): the times Chicago 1 15 to Milwaukee 3 45 are printed heavy (PM) although the trip reaches Hurley at 3 15 p.m. and Duluth at 6 25 p.m.; 1 15 a.m. to 3 45 a.m. surely meant.

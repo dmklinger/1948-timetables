@@ -1,0 +1,128 @@
+format: 2
+page: bus_0221
+printed: 217
+kind: timetable
+company: Northland Greyhound Lines
+text: Table 438
+
+[signs]
+‖ = Meal stop.
+# = Rest stop.
+a = These trips do not go into Camp Douglas.
+d = These trips do not go into Baldwin.
+♦ = Friday and Saturday.
+▬ = heavy black bar across a column: one bus ends, another begins below it
+° = Friday, Saturday, Sunday and Holidays
+▫ = Bus does not operate on Sunday morning between Eau Claire and Fairchild.
+f = ? not explained
+⧗ (small signal lamp beside a station) = ? not explained on this page
+▲ = ? not explained (small triangle before the names of some stations)
+↶ = curved arrow at the head of a column's end: the trip goes on in the next column (not explained on the page)
+
+[table 438] Twin Cities-Eau Claire-Madison-Lake Geneva-Chicago
+at: 0.12 0.05 0.87 0.96
+date: 1948-06-15
+reads: left side down, right side up
+cols: 161 221 119 703 105 199 117 911 701 201 103 113 141 101 115 181 183 | 114 196 102 #4 704 116 104 202 142 112 222 182 118 122 186
+days: Dly Dly Dly Dly Dly Dly Dly ♦ Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly ♦ Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 911 = ♦ (Friday and Saturday)
+note #4 = no run number printed; ♦ (Friday and Saturday)
+note 161 rows Hudson, Wis. to Tomah = Via Winona. See table 426
+note 221 rows Humbird to Tomah = To Milwaukee
+note 119 rows Fall Creek to Madison = Twin Cities to Chicago Limited
+note 703 rows La Crosse to Madison = To Stevens Point see Table 440
+note 117 rows Fall Creek to Madison = Twin Cities to Chicago Limited
+note 201 rows Humbird to Madison = Via Milwaukee. See table 459
+note 113 rows Fall Creek to Madison = Twin Cities to Chicago Limited
+note 115 rows Fall Creek to Madison = Limited
+note 115 rows Genoa City, Wis. to 170 N. State St. = Twin Cities to Chicago
+note 114 rows Fall Creek to Madison = Chicago to Twin Cities Limited
+note 116 rows Fall Creek to Madison = Chicago to Twin Cities Limited
+note 202 rows Humbird to Madison = From Milwaukee see Table 440
+note 112 rows Fall Creek to Madison = Chicago to Twin Cities Limited
+note 118 rows Fall Creek to Madison = Chicago to Twin Cities Limited
+note 122 rows Fall Creek to Madison = Chicago to Twin Cities Limited
+PM PM PM PM PM PM PM PM PM AM AM AM AM AM AM AM AM | ^ | AM PM PM PM PM PM PM PM PM PM AM PM AM AM AM
+545p 920p 730p 530p 230p . 115p ♦500p 1245p 1000 740 700 . . 1245 . . | lv Minneapolis, Minn. {▲} ar | 1145 200p 310p . 725p 600p 930p 1110p . 1130p 1000 . 645 400 .
+620p 955p 800p 610p 310p . 145p ♦535p 125p 1035 820 730 . . 115 . . | lv St. Paul, Minn. {▲} lv | 1115 125p 235p ♦605p 650p 530p 850p 1030p . 1115p 925 . 615 ↑ .
+- 1030p ↓ 645p 345p . ↓ . 200p 1110 855 ↓ . . f . . | lv Hudson, Wis. lv | ↑ 1255p 200p ♦535p 615p ↑ 823p 1000p . ↑ 853 . ↑ ↑ .
+- 1046p ↓ 701p 401p . ↓ . 216p 1126 911 ↓ . . f . . | lv Roberts Cor. {⧗} lv | ↑ 1238p 143p . 558p ↑ 805p 944p . ↑ 835 . ↑ ↑ .
+- 1055p ↓ 710p 410p . ↓ . 225p 1135 920 ↓ . . f . . | lv Hammond lv | ↑ 1230p 135p . 549p ↑ 756p 935p . ↑ 826 . ↑ ↑ .
+- 1101p ↓ 717p 417p . ↓ . 232p 1141 927 ↓ . . d . . | lv Baldwin lv | ↑ 1224p 129p . 542p ↑ 749p 929p . ↑ 819 . ↑ ↑ .
+- 1108p ↓ 725p 425p . ↓ . 240p 1148 935 ↓ . . f . . | lv Woodville Cor. {⧗} lv | ↑ 1216p 121p . 534p ↑ 741p 921p . ↑ 811 . ↑ ↑ .
+- ↓ ↓ 727p ↓ . ↓ . ↓ ↓ ↓ ↓ . . ↓ . . | lv Woodville lv | ↑ ↑ ↑ . 533p ↑ ↑ ↑ . ↑ ↑ . ↑ ↑ .
+- 1113p ↓ 735p 431p . ↓ . 244p 1153 941 ↓ . . f . . | lv Hersey {⧗} lv | ↑ 1210p 115p . 525p ↑ 735p 915p . ↑ 805 . ↑ ↑ .
+- 1116p ↓ 739p 435p . ↓ . 246p 1156 945 ↓ . . f . . | lv Wilson {⧗} lv | ↑ 1207p 112p . 522p ↑ 732p 912p . ↑ 802 . ↑ ↑ .
+- 1122p ↓ 745p 441p . ↓ . 252p 1202p 951 ↓ . . f . . | lv Knapp {⧗} lv | ↑ 1159 105p . 515p ↑ 725p 905p . ↑ 755 . ↑ ↑ .
+- 1138p ↓ 800p 456p . ↓ . 310p 1217p 1006 ↓ . . f . . | lv Menomonie {⧗} lv | ↑ 1145 1250p . 500p ↑ 710p 850p . ↑ 740 . ↑ ↑ .
+- 1155p ↓ 818p 513p . ↓ . f 1234p 1023 ↓ . . f . . | lv Elk Mound {⧗} lv | ↑ 1125 1230p . 440p ↑ 650p 830p . ↑ 720 . ↑ ↑ .
+- 1215 955p 840p 535p . 340p . 350p 1255p 1045 925 . . 315 . . | ar Eau Claire {▲} lv | 900 1105 1210p . 420p 330p 630p 810p . 900p 700 . 410 120 .
+- ▫1230 1010p . 600p . 355p . . 110p 1110 940 640 . 330 . . | lv Eau Claire {▲} ar | 845 . 1140 . . 315p 605p 750p 1040p 845p ▫630 . 355 105 .
+- ▫1250 - . 620p . - . . 130p 1130 - 700 . - . . | lv Fall Creek lv | - . 1119 . . - 544p 720p 1019p - ▫614 . - - .
+- ▫103 - . 635p . - . . 145p 1145 - 715 . - . . | lv Augusta lv | - . 1104 . . - 529p 705p 1004p - ▫555 . - - .
+- ▫116 - . 650p . - . . 200p 1159 - 730 . - . . | lv Fairchild lv | - . 1049 . . - 514p 650p 949p - ▫510 . - - .
+- . - . 701p . - . . - 1210p - 741 . - . . | lv Humbird lv | - . 1036 . . - 501p . 936p - . . - - .
+- . - . 710p . - ▬ . - 1219p - 750 . - . . | lv Merrillan lv | - ▬ 1026 ▬ . - 451p . 926p - . . - - .
+- . - . 726p . - [153] . - 1235p - 805 . - . . | lv Black River Falls lv | - [162] 1010 [154] . - 435p . 910p - . . - - .
+- . - . f . - . . - f - f . - . . | lv Millston lv | - . f . . - f . f - . . - - .
+- . - . 810p . - [Dly_PM] . - 120p - 850 . - . . | ar Tomah lv | - [Dly_AM] 930 [Dly_PM] . - 355p . 830p - . . - - .
+---
+1030p . - . 650p . - 530p . - 1205p - 730 . - . . | lv La Crosse ar | - 845 1045 320p . - 520p . 945p - . . - - .
+1050p . - . 710p . - 550p . - 1225p - 750 . - . . | lv West Salem lv | - 825 1025 300p . - 500p . 925p - . . - - .
+1100p . - . 720p . - 600p . - ↓ - 800 . - . . | lv Bangor lv | - 815 1015 250p . - 450p . 915p - ▬ . - - .
+↓ . - . 728p . - 608p . - ↓ - 808 . - . . | lv Rockland lv | - 805 1005 ↑ . - 440p . ↑ - [106] . - - .
+1120p . - . 740p . - 620p . - 1250p - 820 . - . . | lv Sparta lv | - 755 955 230p . - 430p . 855p - . . - - .
+1150p . - . 810p . - 650p . - 120p - 850 . - . . | ar Tomah lv | - 730 930 205p . - 405p . 830p - [Dly_AM] . - - .
+---
+1150p . - . 810p . - 650p . - 120p - 850 625 - . . | lv Tomah ar | - 730 930 205p . - 355p . 830p - 1245 . - - .
+1205 . - . a825p . - 708p . - a138p - 908 a637 - . . | lv Camp Douglas lv | - a706 a906 141p . - a331p . 810p - a1230 . - - .
+1212 . - . 832p . - 715p . - 146p - 916 645 - . . | lv New Lisbon lv | - 658 858 133p . - 323p . 803p - 1223 . - - .
+1230 . # . 845p . ‖ 730p . - 200p ‖ 930 700 600 . . | ar Mauston lv | 630 645 845 120p . ‖ 310p . 750p ‖630p 1210 . # # .
+. . # . 905p . ‖ 740p . - 215p ‖ 940 700 630 . . | lv Mauston ar | 600 ↶ 830 110p . ‖ 255p . 740p ‖600p 1159p . # # .
+. . - . 920p . - 756p . - 230p - 956 715 - . . | lv Lyndon {⧗} lv | - . 808 1248p . - 233p . 718p - 1140p . - - .
+. . - . 935p . - 813p . - 245p - 1013 730 - . . | lv Wisconsin Dells lv | - . 754 1234p . - 219p . 704p - 1127p . - - .
+. . - . 942p . - 820p . - 252p - 1020 737 - . . | lv Lake Delton {⧗} lv | - . 743 1223p . - 208p . 653p - 1117p . - - .
+. . - . 1000p . - 838p . - 310p - 1038 755 - . . | lv Baraboo lv | - . 728 1208p . - 153p . 638p - 1105p . - - .
+. . - . f . - f . - f - f f - . . | lv Badger Ord. Plt. lv | - . f f . - f . f - f . - - .
+. . - . 1025p . - 905p . - 335p - 1103 820 - . . | lv Prairie du Sac lv | - . 703 1143 . - 128p . 613p - 1040p . - - .
+. . - . 1030p . - 909p . ▬ 340p - 1108 825 - . . | lv Sauk City lv | - . 700 1140 . - 125p . 610p - 1037p . - - .
+. . - . f . - f . . f - f f - . . | lv Middleton {⧗} lv | - . f f . - f . f - f . - - .
+. . 220 . 1115p . 820p 950p . [Dly_PM] 425p 205p 1150 910 805 . . | ar Madison lv | 430 . 620 1100 . 1055 1245p . 530p 425p 1000p . 1155p 905p .
+---
+. . 245 . 1145p . 830p 1030p . 450p 440p 315p 1210p 925 - . . | lv Madison ar | ↑ . 605 1000 . 1000 1220p . 500p 345p 930p . 1050p - .
+. . 400 . 1255 . 940p 1158p . 525p 550p 435p 138p 1035 - . . | lv Janesville lv | ↑ . 450 822 . 822 1110 . 345p 210p 800p . 935p - .
+. . 430 . 120 . 1005p 1225 . 543p 620p 505p 212p 1105 - . . | lv Beloit, Wis. lv | ↑ ▬ 425 755 ▬ 755 1040 . 315p 140p 730p . 905p - .
+. . 505 . 205 . 1040p 1250 . 558p 655p 550p 300p 1205p - . . | lv Rockford, Ill. lv | ↑ [196] 355 715 [198] 715 1010 . 240p 100p 650p . 830p - .
+. . 635 . 315 . . 220 . f ↓ 740p 425p 135p - . . | lv Elgin lv | ↑ . 225 . . . ↑ . 1255p 1110 505p . 655p - .
+. . 905 . 445 . . 345 . 630p 1000p 905p 555p 305p - . . | ar Chicago, Ill. lv | ↑ [Dly_AM] 100 . [Dly_PM] . 715 . 1115 930 330p . 500p - .
+---
+. . 220 . 1145p 900p 820p . . . 450p 205p 1220p 925 805 600 . | lv Madison, Wis. ar | 430 925 540 . 345p 1055 1215p . 505p 425p 905p 1225 1155p 905p .
+. . ↓ . 1220 930p ↓ . . . 525p ↓ 1255p 1000 - 635 . | lv Cambridge lv | f 855 505 . 310p - 1135 ▬ 425p - 830p 1150p ↑ - .
+. . ↓ . 1238 958p ↓ . ▬ . 543p ↓ 113p 1018 - 653 . | lv Fort Atkinson lv | ↑ 827 442 . 252p - 1115 [184] 408p - 812p 1132p ↑ - .
+. . ↓ . 1253 1015p ↓ . . . 558p ↓ 128p 1033 - 708 . | lv Whitewater lv | ↑ 810 427 . 235p - 1059 . 353p - 755p 1115p ↑ - .
+. . ↓ . f f ↓ . [Dly_PM] . ↓ ↓ f ↓ - f . | lv La Grange {⧗} lv | f f f . f - ↑ [Dly_PM] ↑ - f f ↑ - .
+. . ↓ . 122 1045p ↓ . 405p . ↓ ↓ 205p ↓ - 740 . | lv Elkhorn lv | f 740 400 . 205p - ↑ 1225p ↑ - 725p 1045p ↑ - .
+. . ↓ . f . ↓ . f . ↓ ↓ f ↓ - f . | lv Lake Como lv | ↑ . f . . - ↑ ↑ ↑ - f f ↑ - .
+. . ↓ . ↓ . ↓ . ↓ . 623p ↓ ↓ 1058 - ↓ 510 | lv Delavan lv | ↑ . ↑ . . - 1031 ↑ 326p - ↑ ↑ 1028p? - 100
+. . # . 140 . # . 430p . 645p # 225p 1120 # 800 530 | ar Lake Geneva {▲} lv | # . 345 . . # 1010 1205p 305p # 705p 1025p 1010p # 1240
+. . # . 155 . # . 430p . 705p # 240p 1140 # 810 530 | lv Lake Geneva {▲} ar | # . 330 . . # 955 1205p 255p # 655p 1015p 945p # 1240
+. . ↓ . 210 . ↓ . 445p . 720p ↓ 255p 1155 - 825 545 | lv Genoa City, Wis. lv | f . f . . - 940 1149 240p - 640p 1000p ↑ - 1225
+. . ↓ . 215 . ↓ . 450p . 725p ↓ 300p 1159 - 830 550 | lv Richmond, Ill. {⧗} lv | f . 312 . . - 936 1145 236p - 636p 956p ↑ - 1221
+. . ↓ . 229 . ↓ . 505p . 740p ↓ 315p 1215p - 845 605 | lv McHenry {⧗} lv | f . 258 . . - 921 1140 221p - 621p 941p ↑ - 1206
+. . ↓ . 236 . ↓ . 512p . 747p ↓ 322p 1222p - 852 612 | lv Volo lv | f . 251 . . - 912 1131 212p - 612p 932p ↑ - 1157p
+. . ↓ . 244 . ↓ . 520p . 755p ↓ 330p 1230p - 900 620 | lv Wauconda {⧗} lv | f . 243 . . - 904 1123 204p - 604p 924p ↑ - 1149p
+. . ↓ . 253 . ↓ . 529p . 804p ↓ 339p 1239p - 909 629 | lv Lake Zurich {⧗} lv | ↑ . 235 . . - 855 1115 155p - 555p 915p ↑ - 1140p
+. . ↓ . f . ↓ . f . f ↓ f f - f f | lv Mt. Prospect lv | f . f . . - f f f - f f ↑ - f
+. . ↓ . 315 . ↓ . 555p . 830p ↓ 405p 105p - 935 655 | lv Des Plaines lv | f . 210 . . - 830 1050 130p - 530p 850p ↑ - 1115p
+. . ↓ . ↓ . ↓ . ↓ . ↓ ↓ f f - ↓ f | lv Morton Grove lv | ↑ . f . . - ↑ f f - ↑ f ↑ - ↑
+. . ↓ . ↓ . ↓ . ↓ . ↓ ↓ 425p 125p - ↓ 715 | lv Evanston {▲} (How. St.) lv | ↑ . 145 . . - ↑ 1015 1255p - ↑ 815p ↑ - ↑
+. . ↓ . ↓ . ↓ . ↓ . ↓ ↓ f f - ↓ f | lv 4535 Broadway lv | ↑ . 130 . . - ↑ 1000 1240p - ↑ 800p ↑ - ↑
+. . ↓ . ↓ . ↓ . ↓ . 847p ↓ ↓ ↓ - 952 ↓ | lv Melrose Park {⧗} lv | ↑ . ↑ . . - 803 ↑ ↑ - 458p ↑ ↑ - ↑
+. . ↓ . 332 . ↓ . 612p . 850p ↓ ↓ ↓ - 955 ↓ | lv Maywood {⧗} lv | ↑ . ↑ . . - 759 ↑ ↑ - 453p ↑ ↑ - 1048p
+. . ↓ . 335 . ↓ . 615p . 900p ↓ ↓ ↓ - 1005 ↓ | lv Oak Park {▲ ⧗} lv | ↑ . ↑ . . - 754 ↑ ↑ - 447p ↑ ↑ - 1044p
+. . ↓ . 345 . ↓ . 625p . ↓ ↓ ↓ ↓ - ↓ ↓ | lv Gibbs Depot lv | ↑ . ↑ . . - 745 ↑ ↑ - 436p ↑ ↑ - 1030p
+. . ↓ . 355 . ↓ . 635p . 910p ↓ ↓ ↓ - 1015 ↓ | lv 4354 Madison lv | ↑ . ↑ . . - 740 ↑ ↑ - 430p ↑ ↑ - 1025p
+. . ↓ . 415 . ↓ . 655p . 930p ↓ 515p 210p - 1035 800 | lv 170 N. State St. lv | 1237 . 101 . . 707 723 937 1220p 1237p 410p 737p ↑ 500p 1007p
+. . 615 . 425 . 1215 . 705p . 935p 600p 525p 220p 1159 1045 810 | ar Chicago, Ill. (U.B.D.) {▲} lv | 1230 . 100 . . 700 715 900 1210p 1230p 400p 730p 745p 450p 1000p
+
+
