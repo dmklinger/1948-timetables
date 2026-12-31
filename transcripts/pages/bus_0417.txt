@@ -1,0 +1,110 @@
+format: 2
+page: bus_0417
+printed: 413
+kind: timetable
+company: Lake Shore System
+text: Tables 1773-1776
+
+[signs]
+Dly = Daily. (explained on page 412)
+○ = Daily except Sundays and Holidays. (explained on page 412)
+A = Daily except Saturdays, Sundays and Holidays. (explained on page 412)
+F = Fridays, Saturdays, Sundays and Holidays only. (explained on page 412)
+(1) = Lake Shore System. (explained on page 412)
+
+[table 1773] Columbus-Reynoldsburg-Hebron (Eastbound - read down)
+at: 0.04 0.10 0.49 0.185
+date: 6-18-48
+clock: Eastern Standard Time
+cols: - - - - - - - - - - - - - - - - -
+days: ○ ○ Dly ○ ○ Dly ○ ○ Dly Dly Dly ○ ○ Dly Dly Dly F
+AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM |
+520 625 700 735 845 915 930 1030 1115 115p 315p 430p 515p 545p 745p 945p 1130p | Columbus (1) lv
+535 640 715 750 900 930 945 1045 1130 130p 330p 445p 530p 600p 800p 1000p 1145p | Whitehall
+540 645 720 755 905 935 950 1050 1135 135p 335p 450p 535p 605p 805p 1005p 1150p | Shady Lane
+548 653 727 803 913 942 958 1058 1142 142p 342p 458p 542p 612p 812p 1012p 1157p | Reynoldsburg ar
+. . 737 . . 952 . . 1152 152p 352p . 552p 622p 822p 1022p 1207 | Etna
+. . 744 . . 959 . . 1159 159p 359p . 559p 629p 829p 1029p 1214 | Kirkersville
+. . 755 . . 1010 . . 1210p 210p 410p . 610p 640p 840p 1040p 1225 | Hebron (1) ar
+
+[table 1773] Hebron-Reynoldsburg-Columbus (Westbound - read down)
+at: 0.04 0.19 0.49 0.28
+date: 6-18-48
+clock: Eastern Standard Time
+cols: - - - - - - - - - - - - - - - - -
+days: ○ ○ ○ Dly ○ Dly ○ Dly Dly ○ Dly ○ ○ Dly Dly Dly F
+AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM AM |
+. 615 . 745 . 945 . 1200p 200p . 400p . . 600p 830p 1030p 1225 | Hebron (1) lv
+. 624 . 754 . 954 . 1209p 209p . 409p . . 609p 839p 1039p 1234 | Kirkersville
+. 631 . 801 . 1001 . 1216p 216p . 416p . . 616p 846p 1046p 1241 | Etna
+550 640 700 810 915 1010 1110 1225p 225p 345p 425p 500p 615p 625p 855p 1055p 1250 | Reynoldsburg lv
+557 647 707 817 922 1017 1117 1232p 232p 352p 432p 507p 622p 632p 902p 1102p 1257 | Shady Lane
+603 653 713 823 928 1023 1123 1238p 238p 358p 438p 513p 628p 638p 908p 1108p 103 | Whitehall
+620 710 730 840 945 1040 1140 1255p 255p 415p 455p 530p 645p 655p 925p 1125p 120 | Columbus (1) ar
+
+[table 1774] Columbus-James Road-Airport-Fairport-Gahanna (read down)
+at: 0.04 0.29 0.49 0.37
+date: 5-15-48
+clock: Eastern Standard Time
+cols: - - - - - - - - - - - - - - - - -
+days: ○ ○ A ○ A ○ A ○ Dly A ○ A ○ ○ Dly Dly Dly
+AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM |
+700 720 720 830 920 1015 1120 1230p 315p 315p 400p 415p 445p 515p 615p 900p 1130p | Columbus lv
+715 735 735 845 935 1030 1135 1245p 330p 330p 415p 430p 500p 530p 630p 915p 1145p | James Road
+718 . . 848 . 1033 . 1248p 333p 333p . 433p 503p 533p 633p 918p 1148p | Fairport
+. 745 745 . 945 . 1145 . . 335p 420p 435p . 535p . . . | Airport
+. 748 . . . . . . . . 425p . . 540p . . . | Wonderland
+. 755 . . . . . . . . 430p . . 545p . . . | Gahanna ar
+
+[table 1774] Gahanna-Fairport-Airport-James Road-Columbus (read down)
+at: 0.04 0.38 0.49 0.46
+date: 5-15-48
+clock: Eastern Standard Time
+cols: - - - - - - - - - - - - - - - - -
+days: ○ Dly A ○ ○ A ○ A ○ ○ A ○ A Dly ○ Dly Dly
+AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM |
+. . . 800 . . . . . . . 430p . . 545p . . | Gahanna lv
+. . . 805 . . . . . . . 435p . . 550p . . | Wonderland
+. . 745 808 . 945 . 1145 . . 335p 438p 440p . 553p . . | Airport
+619 724 750 . 934 950 1049 1150 134p 334p . . . 534p . 819p 1104p | Fairport
+622 727 753 814 937 953 1052 1153 137p 337p 340p 448p 450p 537p 558p 822p 1107p | James Road
+640 745 815 830 955 1015 1110 1215p 155p 355p 400p 505p 510p 555p 615p 840p 1125p | Columbus ar
+
+[table 1775] Newark-Buckeye Lake (Southbound - read down)
+at: 0.04 0.475 0.49 0.535
+date: 5-15-48
+clock: Eastern Standard Time
+cols: - - - - - - - - - - - - - - - - - -
+days: Dly ○ Dly ○ Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM AM |
+530 630 700 800 840 1055 1201p 1245p 230p 310p 350p 505p 600p 700p 800p 930p 1030p 1201 | Newark lv
+545 645 712 815 852 1110 1212p 100p 245p 322p 405p 520p 612p 715p 815p 945p 1045p 1215 | Alcoa
+554 654 720 824 900 1119 1220p 109p 254p 330p 414p 529p 620p 724p 824p 954p 1054p 1224 | Hebron
+600 700 725 830 905 1125 1225p 115p 300p 335p 420p 535p 625p 730p 830p 1000p 1100p 1230 | Buckeye Lake ar
+
+[table 1775] Buckeye Lake-Newark (Northbound - read down)
+at: 0.04 0.55 0.49 0.61
+date: 5-15-48
+clock: Eastern Standard Time
+cols: - - - - - - - - - - - - - - - - - -
+days: Dly ○ ○ Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM AM |
+600 700 830 920 1055 1125 145p 230p 300p 430p 520p 600p 730p 810p 845p 1000p 1100p 100 | Buckeye Lake lv
+606 706 836 925 1100 1131 151p 235p 306p 435p 525p 606p 736p 815p 851p 1006p 1106p 106 | Hebron
+615 715 845 933 1108 1140 200p 243p 315p 445p 533p 615p 745p 823p 900p 1015p 1115p 115 | Alcoa
+630 730 900 945 1120 1155 215p 255p 330p 500p 545p 630p 800p 835p 915p 1030p 1130p 130 | Newark ar
+
+[table 1776] Newark-Heath and Central City
+at: 0.04 0.62 0.49 0.69
+clock: Eastern Standard Time
+cols: - -
+750 450p | lv Newark (1)
+802 502p | Dodson
+805 505p | Air Port
+810 510p | Heath
+815 515p | Central City
+830 530p | ar Newark (1)
+
+[note] 1776: no days and no AM or PM printed over the columns (bold or light type only).
+[note] The following operating companies: Lake Shore Coach Co.; Fairlick Stages, Inc.; Newark Transit, Inc.; Arcodel System (The Muskingum Valley Tr. Co., Capitol Stages, Inc.); The Zanesville and Marietta Transp. Co. are now doing business as "Lake Shore System".
+[skipped] 1948 calendar

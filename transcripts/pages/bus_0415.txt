@@ -1,0 +1,165 @@
+format: 2
+page: bus_0415
+printed: 411
+kind: timetable
+company: Lake Shore System
+text: Tables 1760-1762
+
+[signs]
+● = Daily (explained on page 412, reference marks)
+○ = Daily except Sundays and Holidays. (explained on page 412, reference marks)
+B = Via Bellevue. (explained on page 412)
+SH = Sundays and Holidays only. (explained on page 412)
+▲ = Agency stations. (explained on page 412)
+A = Daily except Saturdays, Sundays and Holidays. (explained on page 412)
+▬ = heavy black bar in a column: the bus above ends, another begins below
+(1) = Lake Shore System. (explained on page 412)
+(6) = Penn. Greyhound. (explained on page 412)
+(9) = Sheridan Stages. (explained on page 412)
+
+[table 1760] Cleveland-Lorain-Sandusky-Norwalk-Bellevue-Clyde-Fremont-Toledo
+at: 0.03 0.07 0.98 0.28
+date: 5-15-48
+clock: Eastern Daylight Saving Time
+cols: - - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - - -
+days: Dly Dly Dly ○ SH Dly Dly Dly Dly Dly Dly Dly Dly ○ ○ ○ | ○ Dly ○ Dly ○ Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly SH
+AM PM PM PM PM PM PM PM PM PM AM AM AM AM AM AM | ^ READ DOWN, READ UP | AM AM AM AM AM AM PM PM PM PM PM PM PM AM PM AM
+1230 1130p 1035p . . 745p 545p 530p 335p 100p 1135 935 735 . . 600 | lv Cleveland, Ohio (1) {▲} ar | 550 700 815 840 ●950 1155 155p 355p 530p 800p . . 1010p 1210 . .
+1251 1151p 1056p . . 806p 606p 551p 356p 121p 1156 956 756 . . 621 | Rocky River Bridge {▲} | 526 636 751 816 ●926 1131 131p 331p 506p 736p . . 946p 1146p . .
+132 1232 1137p . . 847p 647p 640p 437p 202p 1237p 1037 837 630 . 700 | Lorain {▲} | 450 600 705 730 ●843 1053 1253p 253p 423p 653p 720p . 903p 1103p . .
+. . 1157p . . 907p 707p 700p 457p 222p 1257p 1057 857 650 . . | Vermilion {▲} | . . 643 . ●823 1033 1233p 233p 403p 633p 700p . 843p 1043p . .
+. . 1214 . . 924p 724p . 514p 239p 114p 1114 914 704 . . | ar Ceylon Junction {▲} lv | . . 626 . ●806 1016 1216p 216p 346p 616p . . 826p 1026p . .
+---
+▬ . 1214 1026p . 924p 724p . 514p 239p 114p 1114 914 704 . ▬ | lv Ceylon Junction {▲} ar | . . 626 . ●806 1016 1216p 216p 346p 616p . . 826p 1026p . .
+. . 1221 1033p . 931p 731p . 521p 246p 121p 1121 921 711 . . | Huron {▲} | . . 619 . ●759 1009 1209p 209p 339p 609p . . 819p 1019p . .
+[Dly_AM] . 1240 1052p . 950p 750p . 540p 305p 140p 1140 940 730 . [○_AM] | ar Sandusky {▲} lv | . . 600 . ●740 950 1150 150p 320p 550p . . 800p 1000p . .
+830 . . . 1000p . 800p . 550p 315p 150p 1150 950 ●740 . 500 | lv Sandusky {▲} ar | . . . . 730 940 1140 140p 310p 540p . . 750p 950p 1140p 115
+843 . . . 1013p . 813p . 603p 328p 203p 1203p 1003 ●753 . 613 | Castalia {▲} | . . . . 717 927 1126 127p 257p 526p . . 737p 937p 1127p 101
+B . . . 1034p . B . B 349p B B 1024 B . B | ar Clyde {▲} lv | . . . . B B 1105 B B 505p . . B B B 1240
+---
+↓ . . . ↓ 924p 724p . 514p 239p 114p 1114 914 ↓ . ↓ | lv Ceylon Junction {▲} ar | . . . . 805 1015 1214p 215p 344p 614p . . 824p 1024p ↑ ↑
+↓ . . . ↓ 931p 734p . 524p 247p 124p 1124 922 ↓ [○_AM] ↓ | Berlin Heights {▲} | . . . . 755 1005 1205p 205p 335p 605p . . 815p 1015p ↑ ↑
+↓ . . . ↓ 947p 756p . 546p 305p 144p 1146 940 ↓ 610 ↓ | Norwalk {▲} | . . . . 732 942 1147 144p 312p 547p . . 752p 952p ↑ ↑
+↓ . . . ↓ 956p 809p . 559p 315p 159p 1159 950 ↓ 618 ↓ | Monroeville {▲} | . . . . 720 930 1137 130p 300p 537p . . 740p 940p ↑ ↑
+903 . . . ↓ 1012p 831p . 621p 332p 221p 1221p 1007 ●811 632 632 | Bellevue {▲} | . . . . 659 909 1119 109p 239p 519p . . 719p 919p 1109p ↑
+▬ . . . ↓ 1025p 845p . 635p 347p 235p 1235p 1022 ●825 648 ▬ | ar Clyde {▲} lv | ▬ . . . ●645 855 1105 1255p 225p 505p . ▬ 705p 905p 1055p ↑
+---
+. . . . 1034p 1025p 845p . 635p 349p 235p 1235p 1024 ●825 648 [Dly_AM] | lv Clyde {▲} ar | [SH_AM] . . . 645 855 1105 1255p 225p 505p ▬ . 705p 905p 1055p 1240
+[○_PM] . . . 1050p 1039p 900p . 650p 405p 250p 1250p 1040 ●840 ●705 615 | Fremont {▲} | 125 . . . 630 840 1050 1240p 210p 450p . [○_PM] 650p 850p 1040p ●1225
+638p . . . 1117p . 927p . 717p 432p 317p 117p 1107 ●907 ●730 640 | Woodville {▲} | 1258 . . . . 813 1023 1213p 143p 423p [○_PM] 638p 623p 823p 1013p ●1158p
+[48] . . . 1129p . 939p . 729p 444p 329p 129p 1119 ●919 ●742 652 | Genoa {▲} | 1246 . . . . 801 1011 1201p 131p 411p 504p 628p 611p 811p 1001p ●1146p
+716p . . . 1200 . 1010p . 800p 515p 400p 200p 1150 ●950 ●820 720 | ar Toledo, Ohio (1) {▲} lv | 1215 . . . . 730 940 1130 100p 340p 430p 600p 540p 740p 930p ●1115p
+
+[note] No Interstate Passengers Carried (Table 1760).
+[note] MISPRINT? Table 1760, first column at Genoa: only 48 is printed, the hour is missing; meant 6 48 PM (between 6 38 and 7 16). The cell is written [48].
+[note] Table 1760: arrows drawn through the rows (↓ on the left, ↑ on the right) show the bus running through without a time.
+[note] Additional service between Cleveland and Lorain-7○30, 8○30, 9○30, 10●30, 11○30 a.m.; 12●30, 1●30, 2●30, 3○30, 4○30, 5○00, 5○10, 5○20, 5○25, 5●30, 6○00, 6○15, 6○30, 7○30, 8●30, 9●30, 10●30 p.m. Leave Lorain-6○10, 6○20, 6○35, 6○55, 7○15, 7●30, 7○35, 7○40, 9●45, 10●45, 11●45 a.m.; 12●45, 1●45, 2○45, 3●45, 4●05, 4○45, 5●45, 7●45, 8○00, 9●45 p.m.
+[note] 1761 LORAIN-ELYRIA Via Pearl Ave. (1), 5-15-48, Daylight Saving Time: Leave Lorain daily. Bus leaves Elyria daily.
+[note] 1761 LORAIN-ELYRIA Via Penfield Jct. (1), 5-15-48, Daylight Saving Time: Leave Lorain daily. Bus leaves Elyria daily.
+
+[table said] Additional service, Cleveland to Lorain
+from: note
+cols: - - - - - - - - - - - - - - - - - - - - - -
+○730 ○830 ○930 ●1030 ○1130 ●1230p ●130p ●230p ○330p ○430p ○500p ○510p ○520p ○525p ●530p ○600p ○615p ○630p ○730p ●830p ●930p ●1030p | lv Cleveland
+
+[table said] Additional service, leave Lorain
+from: note
+cols: - - - - - - - - - - - - - - - - - - - - -
+○610 ○620 ○635 ○655 ○715 ●730 ○735 ○740 ●945 ●1045 ●1145 ●1245p ●145p ○245p ●345p ●405p ○445p ●545p ●745p ○800p ●945p | lv Lorain
+
+[table said] 1761 Lorain-Elyria via Pearl Ave.
+from: note
+cols: - - - - - - - - - - - - - - - - - - - - - -
+530 ○615 705 ○745 830 ○905 1000 ○1045 1130 ○1215p 105p ○145p 230p ○315p 400p ○445p 530p ○615p 705p 830p 930p 1115p | lv Lorain
+
+[table said] 1761 Elyria-Lorain via Pearl Ave.
+from: note
+cols: - - - - - - - - - - - - - - - - - - - - -
+615 ○700 745 ○830 915 ○1000 1045 ○1130 1215p ○100p 145p ○230p 315p ○400p 445p ○530p 615p ○700p 915p 1005p 1200 | lv Elyria
+
+[table said] 1761 Lorain-Elyria via Penfield Jct.
+from: note
+cols: - - - - - - - - - - -
+620 800 930 1105 1230p 200p 330p 500p 630p 800p 1020p | lv Lorain
+
+[table said] 1761 Elyria-Lorain via Penfield Jct.
+from: note
+cols: - - - - - - - - - - - -
+715 845 1015 1145 115p 245p 415p 545p 715p 845p 1110p 1200 | lv Elyria
+
+[table 1762] Sandusky-Norwalk-Willard-Mansfield-Mt. Vernon-Newark-Lancaster-Zanesville-Marietta
+at: 0.04 0.36 0.97 0.81
+date: 6-15-48
+clock: Eastern Standard Time (EST). All times shown are Standard Time - add one hour for Daylight Saving Time
+cols: - - - - - - - - - - - - - - | - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ○ ○ A Dly | A ○ ○ Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 13 = From Shelby on Saturday.
+note #15 = To Shelby on Saturday.
+PM PM PM PM PM PM AM PM AM AM AM AM AM AM | ^ READ DOWN, READ UP | AM AM AM AM PM PM PM PM PM PM PM PM PM
+. 520p . . . 135p 1120 . . 735 . . . . | lv Sandusky, Ohio (1) ar | . . . 1130 . . 330p 450p . . . 1005p .
+. 531p . . . 146p 1131 . . 746 . . . . | lv Bogart lv | . . . 1118 . . 318p 438p . . . 953p .
+. 545p . . . 200p 1145 . . 800 . . . . | lv Milan lv | . . . 1104 . . 304p 424p . . . 939p .
+. 554p . . . 209p 1154 . . 809 . . . . | ar Norwalk (1) lv | . . . 1056 . . 256p 416p . . . 931p .
+---
+. 340p . . . 1130 940 . . . . . . . | lv Toledo (1) ar | . . . 200p . . 515p 800p . . . 1200 .
+. 450p . . . 1240p 1050 . . 630 . . . . | lv Fremont ar | . . . 1250p . . 405p 650p . . . 1039p .
+. 547p . . . 144p 1147 . . 732 . . . . | ar Norwalk lv | . . . 1146 . . 305p 546p . . . 947p .
+---
+. . . . . 1237p 1037 . . . . . . . | lv Lorain ar | . . . 1253p . . 423p 653p . . . 1103p .
+. . . . . 144p 1146 . . . . . . . | ar Norwalk (1) lv | . . . 1147 . . 312p 547p . . . 952p .
+---
+. 557p . . . 212p 1157 . . 812 . . . . | lv Norwalk (1) ar | . . . 1053 . . 253p 413p . . . 928p .
+. 609p . . . 224p 1209p . . 824 . . . . | lv Peru lv | . . . 1041 . . 241p 401p . . . 916p .
+. 632p . . . 247p 1232p . . 847 . . . . | lv Willard lv | . . . 1018 . . 218p 338p . . . 853p .
+. 639p . . . 254p 1239p . . 854 . . . . | lv New Haven lv | . . . 1010 . . 210p 330p . . . 845p .
+. 644p . . . 259p 1244p . . 859 . . . . | lv Plymouth lv | . . . 1005 . . 205p 325p . . . 840p .
+. 658p . . 340p 313p 1258p . . 913 . . 635 . | lv Supply Depot lv | 635 . . 951 . . 151p 311p 340p . . 826p .
+1040p 700p 625p 450p 345p 315p 100p 1250p 1035 915 845 740 640 . | lv Shelby lv | 630 739 844 949 1030 1239p 149p 309p 335p 449p 625p 824p 1039p
+1052p 714p 639p 504p 359p 329p 114p 104p 1049 929 859 754 653 . | lv Spring Mill lv | 615 724 829 934 1018 1224p 134p 254p 319p 435p 609p 809p 1024p
+1105p 730p 655p 520p 415p 345p 130p 119p 1105 945 915 810 705 . | ar Mansfield (1) lv | 600 710 815 920 1005 1210p 120p 240p 305p 420p 555p 755p 1010p
+---
+. 515p . 300p . 130p 1030 . 830 730 . . . . | lv Cleveland (6) ar | . . . 1205p . 215p . 505p . . 855p 1015p 1215
+. 621p . 406p . 236p 1138 . . 836 . . . . | lv Medina ar | . . . 1059 . 109p . 354p . . 749p 909p 1109p
+. 745p . 530p . 400p 100p . 1030 1000 . . . . | ar Mansfield (6) lv | . . . 935 . 1145 . 230p . . 625p 745p 945p
+---
+. 745p . 535p . 400p 145p . 1115 1000 . . . 700 | lv Mansfield (1) ar | . . . 855 . 1144 109p 229p . . 548p 744p 944p
+. 754p . 544p . 409p 154p . 1124 1009 . . . 709 | lv Possum Run lv | . . . 843 . 1134 1259p 219p . . 538p 734p 934p
+. 806p . 555p . 421p 206p . 1136 1021 . . . 720 | lv Belleville lv | . . . 833 . 1122 1247p 207p . . 526p 722p 922p
+. 817p . 606p . 432p 217p . 1147 1032 . . . 731 | lv Palmyra lv | . . . 822 . 1111 1236p 156p . . 515p 711p 911p
+. 825p . 613p . 440p 225p . 1155 1040 . . . 738 | lv Frederickstown lv | . . . 814 . 1103 1228p 148p . . 507p 703p 903p
+. 840p . 626p . 455p 240p . 1210p 1055 . . . 752 | ar Mt. Vernon (1) lv | . . . 800 . 1049 1214p 134p . . 453p 649p 849p
+---
+. 430p . 300p . 1245p 1100 . . 715 . . . . | lv Cleveland (6) ar | . . . 1150 . . 345p 505p . . 840p 1010p .
+. 545p . 330p . 200p 1145 . 915 800 . . . . | lv Akron (6) ar | . . . 1125 . 145p 310p 430p . . 810p 945p 1145p
+. 433p . 400p . 225p 1103 . . 830 . . . . | lv Canton (6) ar | . . . 1050 . 120p 314p 615p . . . 919p .
+. 720p . 505p . 335p 115p . 1050 935 . . . . | lv Wooster (6) ar | . . . 950 . 1210p 135p 255p . . 635p 810p 1010p
+. 841p . 626p . 456p 236p . 1211p 1056 . . . . | ar Mt. Vernon (6) lv | . . . 833 . 1049 1214p 134p . . 514p 649p 849p
+---
+. 841p . 626p . 456p 236p . 1211p 1056 . . . . | lv Mt. Vernon (6) ar | . . . 833 . 1049 1214p 134p . . 514p 649p 849p
+. 1015p . 800p . 630p 410p . 145p 1230p . . . . | ar Columbus (6) lv | . . . 705 . 915 1014 1159 . . 340p 515p 715p
+. 215 . 1159p . 1030p 825p . 545p 430p . . . . | ar Cincinnati (6) lv | . . . 330 . 515 645 800 . . 1145 115p 315p
+---
+. 845p . 630p . 510p 245p . 1215p 1100 . . . 754 | lv Mt. Vernon (1) ar | . . . 755 . 1045 1210p 130p . . 450p 640p 845p
+. 908p . 653p . 533p 308p . 1238p 1123 . . . 814 | lv Utica lv | . . . 732 . 1022 1147 107p . . 427p 617p 822p
+. 917p . 702p . 542p 317p . 1247p 1132 . . . 823 | lv St. Louisville lv | . . . 723 . 1013 1138 1258p . . 418p 608p 813p
+. 923p . 708p . 548p 323p . 1253p 1138 . . . 829 | lv Vanatta lv | . . . 717 . 1007 1132 1252p . . 412p 602p 807p
+. 935p . 720p . 559p 335p . 105p 1150 . . . 840 | ar Newark (1) lv | . . . 705 . 955 1120 1240p . . 400p 550p 755p
+---
+. . . . . 600p 340p . . 1201p . . . 840 | lv Newark (1) ar | . . . . . 955 1115 . . . 215p 550p 755p
+. . . . . 700p 440p . . 100p . . . 940 | ar Zanesville (1) lv | . . . . . 900 1015 . . . 115p 450p 700p
+---
+. . . . . 930p 515p . . 115p . . . . | lv Zanesville (1) ar | . . . . . 855 855 . . . 110p . 510p
+. . . . . 1020p 605p . . 205p . . . . | ar McConnellsville lv | . . . . . 805 805 . . . 1220p . 420p
+. . . . . 1125p 710p . . 310p . . . . | ar Marietta (1) lv | . . . . . 700 700 . . . 1115 . 315p
+---
+. . . . . 600p . 310p . 1201p . . . 840 | lv Newark (1) ar | . . . . . 945 1120 . . . 255p 545p .
+. . . . . 625p . 335p . 1225p . . . 905 | ar Buckeye Lake lv | . . . . . 920 1055 . . . 230p 520p .
+. . . . . 715p . 425p . 115p . . . 955 | ar Lancaster (1) lv | . . . . . 830 1005 . . . 140p 430p .
+---
+. . . . . 625p 355p . . . . . . 1000 | lv Newark (9) ar | . . . . . 955 . . . . 212p . 615p
+. . . . . 733p 505p . . . . . . 1105 | ar New Lexington, Ohio (9) lv | . . . . . 850 . . . . 100p . 510p
+
+[note] Positively No Interstate Passengers Carried (Table 1762).
+[note] Table 1762 prints empty places as dashed lines; the outermost empty columns of the table are left out.
+[note] MISPRINT Table 1762, last stop Marietta (1): printed "Lv" on the left side; it is the arrival (Ar), written so here.
+[note] MISPRINT Table 1762, fifth column on the right: "PM" stands in the head, but all its times (10 05, 10 18, 10 30) are printed light: AM.
