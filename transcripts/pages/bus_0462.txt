@@ -1,0 +1,379 @@
+format: 2
+page: bus_0462
+printed: 458
+kind: timetable
+company: Schaut's Bus Lines; Genesee Bus Lines; Inter City Transportation Co., Inc.; Fonda, Johnstown & Gloversville Railroad Co.; Hudson Transportation Co.
+text: Tables 2330-2339
+
+[signs]
+▲ = Interline ticket office; Agency stations to which baggage may be checked.
+Dly = Daily
+Sun = Sunday only.
+ExS = Daily except Sunday.
+
+[note] Schaut's Bus Lines, Vera J. Schaut, Owner, St. Marys, Pa. No baggage checked on Schaut's Bus Lines.
+[note] Genesee Bus Lines, 599 Main St., East Aurora, N.Y.
+[note] Inter City Transportation Co., Inc., Theo J. Richmond, President, 733 Madison Ave., Paterson, N.J.
+[note] Fonda, Johnstown & Gloversville Railroad Co., F. A. Moore, Gen. Passenger Agent, Gloversville, N.Y.
+[note] Hudson Transportation Co., F. J. Keenan, General Manager, Glens Falls, N.Y.
+[skipped] map of Inter City Transportation Co. (New York City via Lincoln Tunnel to Paterson; via George Washington Bridge to Midland Park)
+
+[table 2330] Renovo-Lock Haven-Williamsport
+at: 0.04 0.08 0.50 0.19
+company: Schaut's Bus Lines
+date: 4-25-48
+clock: Eastern Daylight Saving Time
+cols: - - - - | - - - -
+days: Sun_‡ ◊ ◊ ◊ | ◊ ◊ ◊ Sun
+◊ = Daily except Sundays and Holidays.
+‡ = ? not explained
+PM PM PM AM | ^ READ DOWN] [READ UP | AM PM PM PM
+700p 700p 1230p 730 | lv Renovo, Pa. ar | 1100 530p 945p 945p
+710p 710p 1240p 740 | ar North Bend lv | 1050 520p 935p 935p
+715p 715p 1245p 745 | ar Hyner lv | 1045 515p 925p 925p
+730p 730p 100p 800 | ar Glen Union lv | 1030 500p 915p 915p
+800p 800p 130p 830 | ar Lock Haven lv | 1000 430p 845p 845p
+---
+850p 850p 230p 940 | lv Lock Haven ar | 910 410p 845p 845p
+920p 920p 300p 1010 | ar Jersey Shore lv | 840 335p 815p 815p
+950p 950p 340p 1030 | ar Williamsport, Pa. lv | 810 300p 745p 745p
+
+[table 2331] LOCAL RUNS St. Mary's-Emporium
+at: 0.04 0.19 0.27 0.26
+company: Schaut's Bus Lines
+date: 4-25-48
+clock: Eastern Daylight Saving Time
+reads: down
+cols: | - -
+days: | ExS Sun
+| ^ | AM PM
+| lv St. Mary's, Pa. | 600 540p
+| ar Emporium, Pa. | 645 620p
+
+[table 2331] LOCAL RUNS Emporium-St. Mary's
+at: 0.04 0.26 0.27 0.33
+company: Schaut's Bus Lines
+date: 4-25-48
+clock: Eastern Daylight Saving Time
+reads: down
+cols: | - -
+days: | ExS Sun
+| ^ | PM PM
+| lv Emporium, Pa. | 400p 620p
+| ar St. Mary's, Pa. | 440p 700p
+
+[table 2332] St. Mary's-Kane-Smethport-Olean
+at: 0.27 0.19 0.50 0.33
+company: Schaut's Bus Lines
+date: 4-25-48
+clock: Eastern Daylight Saving Time
+cols: - - | - -
+days: Sun ◊ | Sun ◊
+◊ = Daily except Sundays and Holidays.
+AM AM | ^ DOWN] [UP | PM PM
+1050 900 | lv St. Mary's, Pa. ar | 725p 825p
+1105 915 | ar Kersey ar | 710p 810p
+1115 925 | ar Ridgway ar | 700p 800p
+1135 945 | ar Johnsonburg ar | 640p 740p
+1150 1000 | ar Wilcox ar | 625p 725p
+1210p 1020 | ar Kane lv | 605p 705p
+1215p 1025 | lv Kane ar | 600p 700p
+1240p 1050 | ar Mt Jewett ar | 540p 640p
+1250p 1100 | ar Hazel Hurst ar | 530p 630p
+110p 1120 | ar Smethport ar | 510p 610p
+120p 1130 | ar Farmers Valley ar | 500p 600p
+135p 1145 | ar Eldred, Pa. ar | 445p 545p
+150p 1200p | ar Portville, N.Y. ar | 430p 530p
+205p 1215p | ar Olean, N.Y. lv | 415p 515p
+
+[table 2333] Wellsville-Perry-East Aurora-Buffalo
+at: 0.05 0.41 0.33 0.62
+company: Genesee Bus Lines
+date: 4-27-47
+clock: Eastern Daylight Saving Time
+cols: - - - | - - - -
+days: ■ ◊ ◊ | ♦ Sat. ◊ ■
+■ = Sundays and Holidays only.
+◊ = Except Sundays and Hol.
+# = Rest stop.
+♦ = Except Saturdays, Sundays and Holidays.
+X = Via Greyhound Lines between Buffalo and East Aurora, N.Y.
+[note] Bus stops any place in route on signal.
+[note] MISPRINT? Table 2333, first column read down: East Aurora leave printed 6 45 (p.m.) after arriving 7 15; meant a time between 7 15 and Marilla 7 24, probably 7 15.
+PM PM AM | ^ DOWN] [READ UP | PM PM PM PM
+400p . 730 | lv ▲Wellsville, N.Y. | . . . .
+~ | ar Fassett Hotel {Wellsville} | . . 935p 1010p
+409p . 739 | Scio | . . 924p 1000p
+420p . 750 | ▲Belmont | . . 915p 951p
+432p . 802 | Angelica Junction | . . 907p 943p
+438p . 808 | Belfast | . . 903p 939p
+451p . 821 | Houghton | . . 846p 922p
+501p . 831 | Fillmore | . . 838p 914p
+516p . 847 | Letchworth Park | . . 826p 902p
+526p . 856 | Castile | . . 816p 852p
+535p . 905 | Silver Lake Stop | . . 805p 841p
+540p . 910 | ar ▲Perry lv | . . 800p 836p
+550p 350p 920 | lv ▲Perry {#} ar | 1215p 320p 750p 826p
+605p 405p 935 | Silver Springs | 1205p 310p 737p 813p
+612p 412p 942 | Rock Glen | 1157 302p 730p 806p
+620p 420p 950 | ▲Warsaw | 1150 255p 718p 754p
+640p 438p 1010 | Varysburg | 1131 236p 659p 735p
+710p 458p 1030 | Wales Center | 1107 212p 636p 712p
+715p 505p 1040 | ar ▲East Aurora lv | 1100 205p 630p 700p
+645p 510p . | lv ▲East Aurora {X} ar | 1050 150p . .
+724p ↓ 1044 | Marilla {X} | ↑ ↑ 625p 700p
+815p 605p 1135 | ar ▲Buffalo, N.Y. {X} | . . . .
+~ | 672 Main St. lv | 1000 115p 530p 610p
+
+[table 2334] North Java-East Aurora-Buffalo (printed sideways)
+at: 0.33 0.41 0.50 0.62
+company: Genesee Bus Lines
+date: 4-27-47
+clock: Eastern Daylight Saving Time
+cols: - | - -
+days: ◊ | ◊ ◊
+◊ = Except Sundays and Hol.
+X = Via Greyhound Lines between Buffalo and East Aurora, N.Y.
+[note] Connections made with Greyhound Bus Lines, Inc. for North, South, East and West.
+AM | ^ DOWN] [UP | AM PM
+1006 | lv No. Java, N.Y. ar | 1006 710p
+1016 | Java Center | 958 703p
+1021 | Java Village | 953 656p
+1024 | Strykersville | 950 653p
+1036 | Wales Center | 937 636p
+1046 | ar East Aurora lv | 930 630p
+. | lv East Aurora {X} ar | 930 .
+1135 | ar Buffalo, N.Y. {X} | . .
+~ | 672 Main St. lv | 830 530p
+
+[note] Table 2336, Eastern Standard Time, 5-7-46, New York-Ridgewood-Passaic-Paterson. Operates 15 minute service daily except Sunday from 6 40 a.m. until 1 00 a.m.; then 1 30, 2 30 and 3 30 a.m. from Midtown Bus Terminal, between New York, N.Y. and Weehawken, Union City, North Bergen, Secaucus, Carlstadt, East Rutherford, Rutherford, Passaic, Clifton and Paterson, N.J. Leaves Paterson Terminal, 195 Market St., for New York City at 5 15, 5 45, 6 00, 6 15, 6 30, 6 45, 7 00 a.m. and every 20 minutes until 3 00 p.m., then every 15 minutes until 11 00 p.m., then 11 30 p.m., 12 00, 1 15, 2 15 a.m.
+
+[table said] 2336 New York-Paterson
+company: Inter City Transportation Co., Inc.
+from: note
+clock: Eastern Standard Time
+cols: - - - - -
+days: ExS ExS ExS ExS ExS
+kind #1,#2,#3,#4,#5 = Bus
+note #1 = Then every 15 minutes until
+640 100 130 230 330 | lv Midtown Bus Terminal, New York
+
+[table said] 2336 Paterson-New York
+company: Inter City Transportation Co., Inc.
+from: note
+clock: Eastern Standard Time
+cols: - - - - - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14 = Bus
+note #7 = Then every 20 minutes until
+note #8 = Then every 15 minutes until
+515 545 600 615 630 645 700 300p 1100p 1130p 1200 115 215 . | lv Paterson Terminal, 195 Market St.
+
+[note] Ridgewood Division: Leaves Midtown Bus Terminal, New York City, at 8 50 a.m. and every hour until 12 00 midnight, via George Washington Bridge. Leaves Ridgewood, N.J. at 7 20 a.m. and every hour until 10 30 p.m. via George Washington Bridge to New York. Operates through uptown New York via George Washington Bridge along Route 4 to Fort Lee, Englewood, Teaneck, North Hackensack, Paramus, Arcola, Radburn, Fair Lawn, Glen Rock, Ridgewood and Midland Park.
+
+[table said] 2336 Ridgewood Division, New York-Ridgewood
+company: Inter City Transportation Co., Inc.
+from: note
+clock: Eastern Standard Time
+cols: - -
+kind #1,#2 = Bus
+note #1 = Then every hour until
+850 1200 | lv Midtown Bus Terminal, New York
+
+[table said] 2336 Ridgewood Division, Ridgewood-New York
+company: Inter City Transportation Co., Inc.
+from: note
+clock: Eastern Standard Time
+cols: - -
+kind #1,#2 = Bus
+note #1 = Then every hour until
+720 1030p | lv Ridgewood, N.J.
+
+[note] Bridge Division: Leaves Paterson Terminal, 195 Market St., Week Days: at 5 15, 5 45, 6 15 a.m. and every 15 minutes until 9 15 a.m., thereafter every half hour until 4 15 p.m., then every 15 minutes until 6 15 p.m., then every half hour until 9 15 p.m., thereafter 10 15 and 11 20 p.m. Sundays and Holidays: 7 15, 8 15 a.m., then half hour service until 11 20 p.m. Leaves Inter-City Terminal, 167th St. and St. Nichols Ave., N.Y.C. Week Days: 6 05, 6 40, 7 15 a.m., then every 15 minutes until 9 45 a.m., then every half hour until 4 40 p.m., then every 15 minutes until 7 10 p.m., thereafter every half hour until 10 10 p.m., then 11 10 p.m. and 12 15 a.m. Sundays and Holidays: 8 15 and 9 10 a.m., then half hour service until 12 15 a.m. No change in route.
+
+[table said] 2336 Bridge Division, Paterson, Week Days
+company: Inter City Transportation Co., Inc.
+from: note
+clock: Eastern Standard Time
+cols: - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9 = Bus
+note #3 = Then every 15 minutes until
+note #4 = Then every half hour until
+note #5 = Then every 15 minutes until
+note #6 = Then every half hour until
+515 545 615 915 415p 615p 915p 1015p 1120p | lv Paterson Terminal, 195 Market St.
+
+[table said] 2336 Bridge Division, Paterson, Sundays and Holidays
+company: Inter City Transportation Co., Inc.
+from: note
+clock: Eastern Standard Time
+cols: - - -
+kind #1,#2,#3 = Bus
+note #2 = Then every half hour until
+715 815 1120p | lv Paterson Terminal, 195 Market St.
+
+[table said] 2336 Bridge Division, New York, Week Days
+company: Inter City Transportation Co., Inc.
+from: note
+clock: Eastern Standard Time
+cols: - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9 = Bus
+note #3 = Then every 15 minutes until
+note #4 = Then every half hour until
+note #5 = Then every 15 minutes until
+note #6 = Then every half hour until
+605 640 715 945 440p 710p 1010p 1110p 1215 | lv Inter-City Terminal, 167th St. and St. Nichols Ave.
+
+[table said] 2336 Bridge Division, New York, Sundays and Holidays
+company: Inter City Transportation Co., Inc.
+from: note
+clock: Eastern Standard Time
+cols: - - -
+kind #1,#2,#3 = Bus
+note #2 = Then every half hour until
+815 910 1215 | lv Inter-City Terminal, 167th St. and St. Nichols Ave.
+
+[note] Table 2338, Eastern Standard Time, 4-25-48. Motor Coach service between Schenectady, Amsterdam, Fonda, Johnstown and Gloversville. Leave Schenectady for Amsterdam, ▲Fonda, ▲Johnstown and Gloversville at ♦6*35, 7†00, ♦7◊40, 8*10 and hourly thru 9*10 p.m. then ♦10*10, 11*20 p.m. ♦12k10 and 12*35 a.m. Returning leave Gloversville at 4†50, 5*40, 6◊30, 7*20 a.m. and hourly thru 5*20 p.m., then 7*20 thru 10*20, p.m. Leave Amsterdam at 5*55, 6◊30, 7†00, 2♟30, 3♟05, 7*15, 11†00 p.m. Arrive Schenectady 6*30, 7◊05, 7†40 a.m., 3◊50, 8*00, 11†45 p.m. Leave Amsterdam 6*45 a.m. Arrive Gloversville 7*40 a.m.
+[note] Additional connections at Fonda with N.Y.C. R.R. Trains. Leave Gloversville 7†20, and 11*35 p.m. Running time 30 minutes. Returning leave Fonda 5*35, 8*20 p.m. and 1*10 a.m.
+[note] Leave Gloversville for Mayfield, Sacandaga Park and Northville 6†10, 8*40, 11*40 a.m.; 3ø00, 9*05 p.m. Returning leave Northville 7†00, 9*30 a.m.; 12*30, 3ø50, 6*00 p.m. Running time 40 minutes.
+[note] Leave Gloversville for Broadalbin 7‡30, 11†55 a.m.; 4†45 p.m. Returning leave Broadalbin 8‡30 a.m.; 12†50, 5†20 p.m. Running time 30 minutes.
+
+[table said] 2338 Leave Schenectady
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9 = Motor Coach
+* = Daily.
+† = Daily except Sundays.
+◊ = Daily except Sundays and Holidays.
+♦ = Terminates at Amsterdam.
+k = Saturday only.
+note #4 = Then hourly until
+♦*635 †700 ♦◊740 *810 *910p ♦*1010p *1120p ♦k1210 *1235 | lv Schenectady
+
+[table said] 2338 Leave Gloversville for Schenectady
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7 = Motor Coach
+* = Daily.
+† = Daily except Sundays.
+◊ = Daily except Sundays and Holidays.
+note #4 = Then hourly until
+note #6 = Then hourly until
+†450 *540 ◊630 *720 *520p *720p *1020p | lv Gloversville
+
+[table said] 2338 Leave Amsterdam
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7 = Motor Coach
+* = Daily.
+† = Daily except Sundays.
+◊ = Daily except Sundays and Holidays.
+♟ = Except Sat., Sun. and Holidays.
+*555 ◊630 †700 ♟230p ♟305p *715p †1100p | lv Amsterdam
+
+[table said] 2338 Arrive Schenectady
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: - - - - - -
+kind #1,#2,#3,#4,#5,#6 = Motor Coach
+* = Daily.
+† = Daily except Sundays.
+◊ = Daily except Sundays and Holidays.
+*630 ◊705 †740 ◊350p *800p †1145p | ar Schenectady
+
+[table said] 2338 Amsterdam-Gloversville
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: -
+kind #1 = Motor Coach
+* = Daily.
+*645 | lv Amsterdam
+*740 | ar Gloversville
+
+[table said] 2338 Gloversville-Fonda, connections with N.Y.C. R.R. trains
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: - -
+* = Daily.
+† = Daily except Sundays.
+†720p *1135p | lv Gloversville
+
+[table said] 2338 Fonda-Gloversville, connections with N.Y.C. R.R. trains
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: - - -
+* = Daily.
+*535p *820p *110 | lv Fonda
+
+[table said] 2338 Gloversville-Northville
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: - - - - -
+* = Daily.
+† = Daily except Sundays.
+ø = Fridays and Saturdays only.
+†610 *840 *1140 ø300p *905p | lv Gloversville
+
+[table said] 2338 Northville-Gloversville
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: - - - - -
+* = Daily.
+† = Daily except Sundays.
+ø = Fridays and Saturdays only.
+†700 *930 *1230p ø350p *600p | lv Northville
+
+[table said] 2338 Gloversville-Broadalbin
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: - - -
+† = Daily except Sundays.
+‡ = Mixed train does not run on Sunday.
+‡730 †1155 †445p | lv Gloversville
+
+[table said] 2338 Broadalbin-Gloversville
+company: Fonda, Johnstown & Gloversville Railroad Co.
+from: note
+clock: Eastern Standard Time
+cols: - - -
+† = Daily except Sundays.
+‡ = Mixed train does not run on Sunday.
+‡830 †1250p †520p | lv Broadalbin
+
+[table 2339] Albany-Schenectady-Saratoga-Wilton-Glens Falls
+at: 0.04 0.69 0.97 0.80
+company: Hudson Transportation Co.
+date: 6-16-48
+clock: Daylight Saving Time
+cols: - - - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - - - -
+days: Dly Sun Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly ◊ | Dly_♦ ◊ Dly_■ Dly_■ Dly_♦ Dly_♦ Dly_■ Dly Dly_■ Dly_■ Dly_♦ Dly_■ SH_♦ Dly_■ Dly_♦ Dly SH
+◊ = Daily except Sundays and Holidays.
+ExS = Daily except Sunday.
+Sun = Sunday only.
+SH = Sundays and Holidays only.
+♦ = Operates through to Schenectady.
+■ = Operates through to Albany.
+[note] Table 2339: Connects at Albany and Schenectady for points East, South and West. Connects at Glens Falls for Hudson Falls, Fort Edward, Lake George, Warrensburg.
+[note] MISPRINT? Table 2339 at Saratoga, the SH column read up in the evening (6 45 p.m. from Glens Falls): printed 8 25, meant 7 25, between 7 05 and Round Lake 7 42.
+PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM AM AM | ^ READ DOWN] [READ UP | AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM AM
+~ | lv ▲Albany, N.Y. ar | ~
+. . 955p 740p . 530p . . 320p . 105p . 1150 900 . 730 . | Plaza & Grey | . 805 945 1140 . . 135p . 450p 635p . 835p . 1050p . . 1210
+. . 1000p 745p . 535p . . 330p . 110p . 1155 905 . 735 . | Union Station | . 800 935 1135 . . 130p . 440p 625p . 830p . 1045p . . 1205
+. 1005p . . 720p 540p 510p 335p . . 110p 1210p 1210p 910 810 745 . | lv ▲Schenectady ar | 740 . 930 . 1150 1235p 125p 325p 430p . 700p . 820p 1040p 1040p . .
+. 1035p 1035p 820p 750p 610p 535p 400p 400p . 140p 1230p 1230p 935 840 815 . | lv Clifton Park ar | 710 735 900 1100 1120 1205p 1255p 255p 405p 550p 630p 750p 750p 1010p 1010p . 1125p
+. 1043p 1043p 828p 758p 618p 543p 408p 408p . 148p 1238p 1238p 943 848 823 . | ar Round Lake lv | 702 727 852 1052 1112 1157 1247p 247p 357p 542p 622p 742p 742p 1002p 1002p . 1117p
+1100p 1050p 1055p 845p 815p 635p 600p 430p 430p 320p 210p 1255p 100p 1000 905 840 710 | ar ▲Saratoga | 645 710 835 1035 1055 1140 1230p 230p 340p 525p 605p 725p 825p 945p 945p 1050p 1100p
+1118p . . 900p 830p 650p . 450p 450p 340p 230p 110p 120p 1020 920 855 730 | ar Wilton lv | 630 650 822 1020 1040 . 1215p 215p 320p 510p 550p 705p 705p 930p 930p 1030p .
+1140p . . 920p 850p 710p . 510p 510p 400p 250p 130p 140p 1040 940 915 750 | ar ▲Glens Falls lv | 615 630 800 1000 1020 . 1155 155p 300p 450p 535p 645p 645p 910p 910p 1010p .

@@ -1,0 +1,147 @@
+format: 2
+page: bus_0455
+printed: 451
+kind: timetable
+company: Blue and White Lines, Inc.; Woodstock-Kingston Bus Corp.; Pine Hill-Kingston Bus Corp.
+text: Tables 2212-2221
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+Dly = Daily
+ExS = Daily except Sunday.
+Sun = Sunday only.
+
+[skipped] 1948 calendar
+
+[table 2212] Altoona-Patton-Hastings-Barnesboro-Carrolltown
+at: 0.03 0.09 0.49 0.27
+company: Blue and White Lines, Inc.
+date: 7-16-48
+cols: - - - - - - - - - | - - - - - - -
+▬ = heavy black bar: one bus ends, another begins
+days: Dly Dly Dly Dly Dly Dly Sun ExS ExS | ExS ExS Sun Dly Dly Dly Dly
+PM PM PM PM AM AM AM AM AM | ^ READ DOWN] [READ UP | AM AM AM PM PM PM PM
+1100p 745p 330p . 1105 830 700 700 . | lv ▲Altoona, Pa ar | . 1000 1015 245p 330p 630p 1115p
+1110p 800p 340p . 1120 845 715 715 . | Buckhorn | . 945 1000 230p 315p 615p 1100p
+1115p 805p 355p . 1125 850 720 720 . | Coupon Rd. | . 940 955 225p 310p 610p 1055p
+1120p 810p 400p . 1130 855 725 725 . | Ashville | . 935 950 220p 300p 600p 1050p
+1130p 820p 410p . 1140 905 735 735 . | Chest Spgs. | . 925 940 215p 250p 550p 1040p
+1140p 830p 420p . 1155 915 750 750 . | ▲Patton | . 910 930 205p 240p 540p 1030p
+↓ 840p 425p . 1205p ↓ 800 ↓ . | St. Boniface | . 900 920 155p 230p 525p 1020p
+1200 ↓ ↓ . ↓ 925 ↓ 810 . | ▲Carrolltown | . ↑ ↑ ↑ ↑ ↑ ↑
+1205 ↓ ↓ . ↓ 930 ↓ ↓ . | St. Benedict | . ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ . ↓ ↓ ↓ 825 . | Bakerton | . ↑ ↑ ↑ ↑ ↑ ↑
+1210 ↓ ↓ . ↓ 935 ↓ 835 . | Spangler | . ↑ ↑ ↑ ↑ ↑ ↑
+↓ 845p 430p . 1210p ↓ 805 ↓ . | ▲Hastings | . 855 915 150p 225p 520p 1015p
+1215 900p 445p . 1225p 940 820 840 . | ar ▲Barnesboro lv | . 840 905 135p 210p 505p 1000p
+---
+~ | ^ | . . . . ▬ . .
+. 900p 445p 200p 1225p . 820 . 800 | lv ▲Barnesboro ar | 955 . 905 135p 345p 505p 1000p
+. 905p 450p 205p 1230p . 825 . 805 | ▲Spangler | 950 . 900 130p 340p 500p 955p
+. 915p . 215p 1240p . ↓ . 815 | St. Benedict | ↑ . ↑ ↑ 330p . 945p
+. ↓ . ↓ ↓ . 835 . ↓ | Bakerton | 940 . 850 120p ↑ . ↑
+. 920p . 220p 1245p . 840 . 820 | ▲Carrolltown | 935 . 845 115p 325p . 940p
+. . . 240p . . . . 840 | ar ▲Ebensburg lv | 915 . . . 305p . .
+
+[table 2220] Kingston-West Hurley-Woodstock-Willow
+at: 0.51 0.12 0.96 0.26
+company: Woodstock-Kingston Bus Corp.
+date: 6-1-48
+clock: Daylight Saving Time
+reads: down
+cols: 830 4 6 8 10
+days: ExS Dly Dly Dly ■
+■ = Friday and Saturday only.
+AM PM PM PM PM | ^ Run Numbers; READ DOWN
+. . 240p . . | lv ▲Kingston Point, N.Y.
+= Kingston, N.Y.
+830 1235p 245p 520p 815p | Trailways Terminal
+840 1250p 250p 525p 840p | Central Terminal
+845 100p 300p 535p 850p | Uptown Terminal
+855 110p 310p 540p 900p | Stony Hollow
+900 115p 315p 545p 905p | West Hurley
+902 118p 320p 548p 910p | Maverick Road
+905 120p 325p 550p 915p | Woodstock
+910 125p 330p 555p 920p | Bearsville
+915 128p 335p 600p 925p | Shady
+920 133p 340p 605p 930p | Lake Hill
+925 138p 350p 610p 935p | ar Willow, N.Y.
+
+[fares] Table 2220 TARIFF from Kingston: station | OW fare | R.T fare
+Trailways Terminal | .00 | .00
+Stony Hollow | .25 | .45
+West Hurley | .30 | .55
+Maverick Road | .45 | .80
+Woodstock | .50 | .90
+Bearsville | .60 | 1.10
+Shady | .70 | 1.25
+Lake Hill | .80 | 1.45
+Willow, N.Y. | 1.00 | 1.80
+
+[note] Table 2220, Kingston to Willow: Above trips connect with buses from New York City.
+
+[table 2220] Willow-Lake Hill-Bearsville-Woodstock-Kingston
+at: 0.51 0.265 0.96 0.41
+company: Woodstock-Kingston Bus Corp.
+date: 6-1-48
+clock: Daylight Saving Time
+reads: down
+cols: 700 900 1 3 500 800
+days: ExS Dly Dly Dly Dly_‡ Sun_‡
+‡ = First trip June 13th.
+AM AM AM PM PM PM | ^ Run Numbers; READ DOWN
+740 1000 . 355p 605p . | lv Willow, N.Y.
+745 1005 . 400p 610p . | Lake Hill
+750 1010 . 405p 615p . | Shady
+752 1015 1140 410p 620p 800p | Bearsville
+755 1020 1145 415p 625p 810p | Woodstock
+757 1025 1150 417p 627p 812p | Maverick Road
+800 1030 1155 420p 630p 815p | West Hurley
+805 1033 1200p 423p 633p 820p | Stony Hollow
+= Kingston, N.Y.
+810 1040 1210p 430p 640p 830p | Uptown Terminal
+820 1045 1220p 440p 645p 840p | Central Terminal
+825 1102 1225p 502p 702p 845p | Trailways Terminal
+. . 1240p . . . | ar Kingston Point, N.Y.
+
+[note] Table 2220, Willow to Kingston: Connections with buses and trains to New York City. Connecting carriers: Central Greyhound Lines, Adirondack Transit Line, Mountain View Coach Lines, West Shore Railroad and Hudson River Day Line.
+
+[table 2221] Kingston-Fleischmanns-Margaretville
+at: 0.51 0.45 0.96 0.69
+company: Pine Hill-Kingston Bus Corp.
+text: Kingston, N.Y.
+date: 6-1-48
+clock: Daylight Saving Time
+cols: - - - - - - - | - - - - -
+days: ‡ Dly Dly Dly Dly ExS Dly_b | ExS Dly_b Dly_A Dly Dly_T
+x = Mt. Tremper passengers discharged at intersection Routes 28 and 212.
+♦ = Denotes connections at Margaretville to or from Roxbury, Stamford, Delhi and Oneonta.
+A = Runs direct to Hudson River Day Line Pier.
+b = No Roxbury, Stamford, Delhi and Oneonta connections on Sunday.
+T = First trip June 13th.
+‡ = Friday and Saturday only.
+ExS = Daily except Sunday.
+▲ = Agency stations to which baggage may be checked.
+PM PM PM PM AM AM AM | ^ READ DOWN] [READ UP | AM AM PM PM PM
+. . 240p . . . . | lv Kingston Point ar | . . 1235p . .
+= ▲Kingston, N.Y.
+840p 520p 245p ♦1235p ♦1150 830 ♦640 | lv Trlwys. Term. ar | 825 1102 1215p 502p 702p
+900p 525p 250p 1250p 1200p 840 645 | lv Central Terminal ar | 820 1045 1210p 440p 645p
+905p 535p 300p 100p 1205p 845 650 | lv Uptown Terminal ar | 810 1040 1200p 430p 640p
+912p . . . . 855 . | Stony Hollow | . 1033 . 423p 633p
+915p 545p 310p 110p 1215p 900 705 | West Hurley | 800 1030 1150 420p 630p
+920p 550p 315p 115p 1220p . 710 | Glenford | 755 1025 1145 415p 625p
+930p 600p 325p 125p 1230p . 720 | Ashokan | 750 1017 1137 407p 617p
+932p 602p 327p 127p 1232p . 722 | Shokan | 747 1015 1135 405p 615p
+940p 607p 335p 135p 1240p . 727 | Boiceville | 742 1005 1125 357p 607p
+942p 610p 337p 137p 1242p . 730 | Cold Brook | 740 1000 1120 355p 605p
+947p 615p 342p 142p 1247p x930 735 | Mt. Tremper | 735 955 1115 350p 600p
+955p 620p 350p 150p 1255p 935 740 | ▲Phoenicia | 730 950 1110 345p 555p
+1005p 630p 400p 200p 105p . 750 | Allaben | 722 940 1100 335p 545p
+1010p 635p 405p 205p 110p . 755 | Shandaken | 720 935 1055 330p 540p
+1015p 640p 410p 210p 115p . 800 | Big Indian | 715 930 1050 325p 535p
+1020p 645p 415p 215p 120p . 805 | Pine Hill | 710 925 1045 320p 530p
+1030p 655p 425p 225p 130p . 815 | Highmount | 705 920 1035 310p 520p
+1035p 700p 430p 230p 135p . 820 | Fleischmanns | 700 915 1030 305p 515p
+1045p 710p 440p 240p 145p . 830 | Arkville | 650 905 1020 255p 505p
+1050p 715p 445p 245p 150p . 835 | ar Margaretville, N.Y. lv | 645 ♦900 1015 ♦250p 500p
