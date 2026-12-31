@@ -1,0 +1,192 @@
+format: 2
+page: bus_0352
+printed: 348
+kind: timetable
+company: Sioux Lines, Inc.
+text: 413 Iowa St., Sioux City 12, Iowa. Central Standard Time
+
+[signs]
+f = Flag stop.
+(2) = No authority to handle local passengers between Spirit Lake and Estherville.
+C = Connecting carriers.
+(3) = No authority to handle local passengers between Humboldt and Fort Dodge.
+(4) = No authority to handle local passengers between Sioux Falls and Rowena.
+HS = Hawkeye Stages.
+ABL = Algona Bus Line.
+■ = Highway stop.
+◊ = Daily except Sundays and Holidays.
+▬ = heavy black bar in a column: the bus of that column ends there.
+
+[note] A.M. time is shown in Light Face Type. P.M. time is shown in Bold Face Type.
+[skipped] map of the Sioux Lines routes
+
+[table 993] Sioux City-Sheldon-Spencer-Spirit Lake-Estherville
+at: 0.04 0.09 0.36 0.33
+date: 1948-04-27
+clock: Central
+cols: 2 6 | 1 5
+days: Dly Dly | Dly Dly
+= Run Numbers
+PM AM | ^ DOWN / UP | PM PM
+230p 800 | lv Omaha, Nebr. ar {C} | 330p .
+520p 1050 | ar Sioux City, Ia. lv {C} | 1240p .
+---
+530p 115p | lv Sioux City, Ia. ar | 1045 930p
+f f | Hinton | f f
+630p 148p | Merrill | 1012 858p
+615p 200p | LeMars | 1000 845p
+f f | Struble | f f
+f f | Maurice | f f
+650p 235p | Orange City | 926 811p
+700p 245p | Alton | 916 801p
+715p 300p | Hospers | 901 746p
+730p 315p | Sheldon | 846 731p
+750p 335p | Sanborn | 824 709p
+809p 354p | ar Hartley lv | 805 650p
+819p 405p | lv Hartley ar | 805 640p
+836p 421p | Everly | 748 623p
+856p 440p | Spencer | 727 602p
+f f | Fostoria | f f
+916p 500p | Milford | 707 542p
+923p 507p | Arnolds Park | 700 535p
+f f | Okoboji | f f
+930p 525p | Spirit Lake {(2)} | 650 525p
+. f | Superior {(2)} | . f
+. 550p | ar Estherville, Ia. lv {(2)} | . 455p
+[note] MISPRINT? Table 993, run 2: printed Merrill 6 30 and Le Mars 6 15 P.M.; Merrill lies before Le Mars, so one of the two is wrong (6 00 at Merrill is likely meant, after 5 30 from Sioux City).
+
+[table 993A] Sioux Falls-Spirit Lake-Fort Dodge
+at: 0.04 0.35 0.36 0.65
+date: 1948-04-27
+clock: Central
+cols: - 206 - | - 205 -
+days: Dly Dly Dly | Dly Dly Dly
+kind #1,#3,#4,#6 = Hawkeye Stages above the bar; Algona Bus Line below ABL in #3 and #6
+= Run Numbers
+PM PM AM | ^ DOWN / UP | AM PM PM
+530p 230p 830 | lv Sioux Falls, S.D. ar {(4)} | 1055 825p 1030p
+f f f | E. Sioux Falls {(4)} | f f f
+f f f | Rowena, S.D. {(4)} | f f f
+558p 255p 857 | Larchwood, Ia. | 1025 756p 958p
+608p 307p 907 | Lester | 1015 738p 945p
+621p 322p 920 | Rock Rapids | 1003 725p 930p
+645p 347p 945 | Little Rock | 937 700p 906p
+700p 404p 1003 | Sibley | 921 643p 849p
+▬ f ▬ | Allendorf Jct. | ▬ f ▬
+. 427p . | Ocheyedan | . 620p .
+. 442p . | Harris | . 608p .
+. 458p . | Lake Park | . 555p .
+. 525p . | Spirit Lake {(2)} | . 525p .
+---
+. 602p . | Spencer | . 440p .
+---
+. f [ABL] | Superior {(2)} | . f [ABL]
+. 550p 805 | Estherville {(2)} | . 455p 830p
+. f 817 | Wallingford | . f 817p
+. 612p 832 | Graettinger | . 410p 805p
+. 635p 856 | Emmetsburg | . 350p 742p
+. f 918 | Mallard | . f 720p
+. 712p 933 | Havelock | . 318p 705p
+. 725p 953 | Pocahontas | . 305p 645p
+. 745p ↓ | Gilmore City | . 245p ↑
+. 805p ↓ | Humboldt {(3)} | . 225p ↑
+. f ↓ | Badger Corner {(3)} | . f ↑
+= Fort Dodge, Ia. (3)
+. 845p 1125 | ar Sioux Line Depot {Fort Dodge, Ia.} lv | . 150p 503p
+. 850p 1125 | ar Union Depot {Fort Dodge, Ia.} lv | . 155p 500p
+---
+. 900p 100p | lv Fort Dodge ar {C} | . 1145 425p
+. 1040p ↓ | Boone {C} | . ↑ 225p
+. 1050p 250p | Ames {C} | . 955 245p
+. 1145p 355p | ar Des Moines, Ia. lv {C} | . 845 130p
+[note] MISPRINT? Table 993A, last up column: printed Ames 2 45 and Boone 2 25, though the bus comes from Des Moines by way of Ames to Boone.
+
+[table 993B] Sioux Falls-Cherokee-Storm Lake-Des Moines
+at: 0.04 0.66 0.36 0.79
+date: 1948-04-27
+clock: Central
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ DOWN / UP | PM PM
+230p 945 | lv Sioux Falls, S.D. ar {C} | 200p 845p
+445p 1155 | ar Le Mars, Ia. lv {C} | 1145 630p
+---
+450p 1255p | lv Le Mars ar | 1110 455p
+610p 210p | Cherokee | 950 335p
+655p 255p | Storm Lake | 910 255p
+845p 440p | ar Fort Dodge lv | 715 100p
+---
+900p 445p | lv Fort Dodge ar {C} | . 1145
+1040p ↓ | Boone {C} | . ↑
+1050p 635p | Ames {C} | . 955
+1145p 740p | ar Des Moines, Ia. lv {C} | . 845
+
+[table 994] Sioux City-Sergeant Bluff-Army Air Base-Municipal Airport
+at: 0.37 0.39 0.96 0.46
+date: 1948-04-27
+clock: Central
+cols: - - - - - - - - - - | - - - - - - - - - -
+days: Dly Dly ◊ Dly ◊ Dly Dly ◊ Dly ◊ | ◊ Dly ◊ Dly ◊ Dly Dly ◊ Dly Dly
+PM PM PM PM PM PM PM AM AM AM | ^ READ DOWN / READ UP | AM AM AM PM PM PM PM PM PM AM
+1130p 900p 730p 600p 445p 300p 100p 1100 930 715 | lv Sioux City, Ia. ar | 830 1030 1159 230p 430p 545p 730p 900p 1130p 1230
+1150p 920p 750p 620p 505p 320p 120p 1120 950 735 | ar Sergeant Bluff lv | 810 1010 1140 210p 410p 525p 710p 840p 1110p 1210
+1155p 925p 755p 625p 510p 325p 125p 1125 955 740 | ar Army Air Base lv | 805 1005 1135 205p 405p 520p 705p 835p 1105p 1205
+1159p 930p 800p 630p 515p 330p 130p 1130 1000 745 | ar Municipal Airport lv | 800 1000 1130 200p 400p 515p 700p 830p 1100p 1201
+
+[table 995] Sioux City-Le Mars
+at: 0.37 0.46 0.96 0.53
+date: 1948-04-27
+clock: Central
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+PM PM PM PM AM | ^ READ DOWN / READ UP | AM AM PM PM PM
+530p 405p 115p 1205p 800 | lv Sioux City, Ia. ar | 1045 1155 540p 930p 1005p
+f f f f f | Hinton | f f f f f
+603p 438p 148p 1238p 833 | Merrill | 1012 1122 507p 858p 932p
+615p 450p 200p 1250p 845 | ar Le Mars, Ia. lv | 1000 1110 455p 845p 920p
+
+[table 996] Sioux City-Fort Dodge
+at: 0.37 0.53 0.81 0.79
+date: 1948-04-27
+clock: Central
+cols: - 14 12 - - 10 | 11 - 13 - - 15
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+kind #1,#4,#5,#8,#10,#11 = Algona Bus Line
+note #1 = Via Early
+note #5 = Via Odebolt
+note #8 = Via Early
+note #10 = Via Odebolt
+= Run Numbers
+PM PM AM AM AM AM | ^ READ DOWN / READ UP | PM PM PM PM PM PM
+. . 800 . . 145 | lv Omaha, Nebr. ar {C} | 330p . 1100p . . .
+. . 1050 . . 435 | ar Sioux City, Ia. lv {C} | 1240p . 810p . . .
+---
+= Sioux City, Ia.
+410p ↓ ↓ . 800 ↓ | lv Union Depot {Sioux City, Ia.} ar | ↑ 350p ↑ 915p . ↑
+- 405p 1205p . - 800 | lv Burlington Depot {Sioux City, Ia.} ar | 1155 - 540p - . 1005p
+- f f . - f | Hinton | f - f - . f
+- 438p 1238p . - 833 | Merrill | 1122 - 507p - . 932p
+- 450p 1250p . - 845 | LeMars | 1110 - 455p - . 920p
+- 510p 110p . - 905 | Remsen | 1048 - 433p - . 858p
+- 528p 128p . - 923 | Marcus | 1030 - 415p - . 840p
+- 543p 143p . - 938 | Cleghorn | 1015 - 400p - . 825p
+- 556p ■ . - 951 | Meriden | 1002 - 347p - . 812p
+- 610p 205p . - 1005 | Cherokee | 950 - 335p - . 800p
+- 625p 220p . - 1020 | Aurelia | 935 - 320p - . 745p
+- 640p 235p . - 1035 | Alta | 920 - 305p - . 730p
+- 655p 250p . - 1050 | Storm Lake | 910 - 255p - . 720p
+- 717p 312p . - 1112 | Newell | 843 - 228p - . 653p
+- 734p 329p . - 1129 | Fonda | 826 - 211p - . 636p
+- 756p 351p 1033 - 1151 | Pomeroy | 804 - 149p - 602p 614p
+- 811p 406p 1053 - 1206p | Manson | 749 - 134p - 542p 559p
+- f f 1108 - f | Barnum Corner | f - f - 525p f
+= Fort Dodge, Ia.
+830p 845p 430p 1125 1240p 1230p | ar Sioux Lines Depot {Fort Dodge, Ia.} lv | 715 1153 100p 443p 503p 525p
+830p 850p 435p 1125 1240p 1235p | ar Union Depot {Fort Dodge, Ia.} lv | 705 1150 1250p 440p 500p 515p
+---
+900p ← 445p → 100p ← | lv Fort Dodge ar {C} | . 1145 ↑ ↑ 425p ↑
+1040p . ↓ . ↓ . | Boone {C} | . ↑ . . 225p .
+1050p . 635p . 250p . | Ames {C} | . 955 . . 235p .
+1145p . 740p . 355p . | ar Des Moines, Ia. lv {C} | . 845 . . 130p .
+[note] The curved arrows in the Fort Dodge to Des Moines part lead into the neighbouring column: down, from run 14 into the ABL column left of it (9 00), from the ABL column right of run 12 into the next ABL column (1 00), and from run 10 into that ABL column; up, into run 13 from the ABL column left of it, into the Via Odebolt ABL column from the ABL column right of it, and into run 15 from the ABL column left of it.
+[note] MISPRINT? Table 996, up ABL column from Des Moines: printed Ames 2 35 and Boone 2 25, though the bus comes by way of Ames to Boone.

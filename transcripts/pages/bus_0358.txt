@@ -1,0 +1,203 @@
+format: 2
+page: bus_0358
+printed: 354
+kind: timetable
+text: Tables 1041-1050
+
+[signs]
+
+[note] A. M. time (12 00 midnight to 11 59 noon) is shown in light face type. P. M. time (12 00 noon to 11 59 night) is shown in bold face type.
+
+[table 1041] Winner-Bonesteel-Sioux City-O'Neill-Grand Island-Lincoln-Omaha
+at: 0.04 0.13 0.50 0.33
+date: 1-10-47
+clock: Central Standard
+company: The Velder Bus Line (E. J. Velder, O'Neill, Nebr.); Paulsen Bus Line (Gus Paulsen, Bonesteel, S. Dak.)
+cols: - - | - -
+days: Dly Dly | Dly Dly
+(1) = United Motor Ways.
+(3) = Palace City Lines.
+(4) = Inter City Bus.
+(5) = Red Ball Bus Lines.
+(6) = Swanson Bus Lines.
+a = Chicago Northwestern Railroad.
+b = Burlington Transportation Co.
+PM AM | ^ | PM PM
+400p 615 | lv Winner, S. Dak. {fare .00} {fare 1.75} ar | 1220p 800p
+420p 630 | Colome {fare .25} {fare 1.50} | 1200p 745p
+440p 645 | Dallas {fare .50} {fare 1.25} | 1145 730p
+500p 700 | Gregory {fare .75} {fare 1.00} | 1130 715p
+515p 715 | Burke {fare 1.00} {fare .75} | 1115 700p
+530p 730 | Herrick {fare 1.25} {fare .50} | 1100 645p
+545p 745 | St. Charles {fare 1.50} {fare .25} | 1045 630p
+600p 800 | ar Bonesteel, S. Dak. {fare 1.75} {fare .00} lv | 1030 615p
+---
+↓ 830 | lv Bonesteel, S. Dak. {(3)} ar | ↑ 530p
+↓ 1155 | Mitchell {(3)} | ↑ 130p
+↓ 200p | Sioux Falls {(3)} | ↑ 930
+↓ 135p | Huron {(5)} | ↑ 1000
+↓ 415p | Aberdeen {(6)} | ↑ 700
+↓ 215p | Yankton, S. Dak. {(4)} | ↑ .
+↓ 735p | ar Sioux City, Ia. {(4)} lv | ↑ .
+---
+630p . | lv Bonesteel, S. Dak. {fare .00} {fare 1.75} ar | 1000 .
+645p . | Fairfax, S. Dak. {fare .25} {fare 1.50} | 945 .
+710p . | Butte, Nebr. {fare .50} {fare 1.25} | 925 .
+730p . | Spencer {fare .75} {fare 1.00} | 900 .
+830p . | ar O'Neill, Nebr. {fare 1.75} {fare .00} lv | 800 .
+---
+a1229 . | lv O'Neill, Nebr. {(1)} ar | . a730
+a630 b710p | ar Omaha {(1)} lv | b745 a115
+[note] In table 1041 the first up column is headed PM, but below 12 20 and 12 00 (bold) its figures are printed in light face (11 45 at Gregory down to 10 30 at Bonesteel, 10 00 to 8 00 below, and b7 45 at Omaha). Two further down columns at the left are empty.
+
+[table 1042] Hammond-Chicago Heights-Joliet
+at: 0.51 0.05 0.97 0.21
+date: 3-14-47
+clock: Central Standard
+company: Gold Star Line (George Olthoff, Jr., Treas., South Holland, Ill.)
+reads: down
+cols: | - - - - - - - - - - - - -
+days: | ◊ ◊ Dly Dly Dly Dly ◊ Dly □ Dly Dly Dly Dly
+◊ = Daily except Sundays and Holidays.
+□ = Daily except Saturdays, Sundays and Holidays.
+▲ = Interline ticket office.
+| ^ READ DOWN | AM AM AM AM PM PM PM PM PM PM PM PM PM
+= Hammond, Ind. {▲}
+| lv Grey. Depot {Hammond} | . . 750 1000 1200p 200p . 400p 500p 600p 750p 1000p 1140p
+| lv Trlwy's Depot {Hammond} | . . 755 1005 1205p 205p . 405p 505p 605p 755p 1005p 1145p
+| Dolton, Ill. | . . 805 1015 1215p 215p . 415p 515p 615p 805p 1015p 1200
+| South Holland | . . 810 1020 1220p 220p . 420p 520p 620p 810p 1020p 1205
+| Thornton | 625 . 815 1025 1225p 225p 325p 425p 525p 625p 815p 1025p 1210
+| Glenwood | 630 . 820 1030 1230p 230p 330p 430p 530p 630p 820p 1030p 1215
+| Chicago Heights {▲} | 640 740 830 1040 1240p 240p 340p 440p 540p 640p 830p 1040p 1225
+| Matteson | 650 750 840 1050 1250p 250p 350p 450p 550p 650p 840p 1050p 1235
+| Lincoln Estates | 700 800 850 1100 100p 300p 400p 500p 600p 700p 850p 1100p 1245
+| Frankfort | 710 810 900 1110 110p 310p 410p 510p 610p 710p 900p 1110p 1255
+| New Lenox | 725 825 915 1125 125p 325p 425p 525p . 725p 915p 1125p .
+| ar Joliet, Ill. {▲} | 740 840 930 1140 140p 340p 440p 540p . 740p 930p 1140p .
+
+[table 1042] Joliet-Chicago Heights-Hammond
+at: 0.51 0.21 0.97 0.36
+date: 3-14-47
+clock: Central Standard
+company: Gold Star Line
+reads: down
+cols: | - - - - - - - - - - - -
+days: | ◊ Dly ◊ Dly Dly Dly Dly ◊ Dly Dly Dly Dly
+◊ = Daily except Sundays and Holidays.
+▲ = Interline ticket office.
+| ^ READ DOWN | AM AM AM AM PM PM PM PM PM PM PM PM
+= Joliet, Ill. {▲}
+| lv Grey. Depot {Joliet} | 640 800 900 1000 1200p 200p 400p 500p 600p 800p 1000p 1140p
+| lv Trlwy's Depot {Joliet} | 645 805 905 1005 1205p 205p 405p 505p 605p 805p 1005p 1145p
+| New Lenox | 700 820 920 1020 1220p 220p 420p 520p 620p 820p 1020p 1205
+| Frankfort | 715 835 935 1035 1235p 235p 435p 535p 635p 835p 1035p 1220
+| Lincoln Estates | 720 840 940 1040 1240p 240p 440p 540p 640p 840p 1040p .
+| Matteson | 730 850 950 1050 1250p 250p 450p 550p 650p 850p 1050p .
+| Chicago Heights {▲} | 740 900 1000 1100 100p 300p 500p 600p 700p 900p 1100p .
+| Glenwood | . 910 1010 1110 110p 310p 510p 610p 710p 910p 1110p .
+| Thornton | . 915 1015 1115 115p 315p 515p 615p 715p 915p 1115p .
+| South Holland | . 920 . 1120 120p 320p 520p . 720p 920p 1120p .
+| Dolton, Ill. | . 925 . 1125 125p 325p 525p . 725p 925p 1125p .
+| ar Hammond, Ind. {▲} | . 940 . 1140 140p 340p 540p . 740p 940p 1140p .
+
+[table 1047] Stevens Point-Wisconsin Rapids-Marshfield
+at: 0.51 0.37 0.97 0.49
+date: 12-1-47
+clock: CST
+company: Central Valley Bus Lines, Inc. (300½ Portage St., Stevens Point, Wisconsin; Norbert J. Soik and Vernon F. Jakusz, Owners)
+cols: - - - - - - | - - - - - -
+days: Dly SH Dly Dly ◊ ◊ | ◊ ◊ SH Dly Dly Dly
+◊ = Daily except Sundays and Holidays.
+SH = ? not explained
+PM PM PM PM AM AM | ^ | AM PM PM PM PM PM
+850p 350p 340p 120p 815 645 | lv Stevens Point {fare_OW=.80} {fare_RT=1.25} {fare_OW=.00} ar | 810 1245p 345p 500p 615p 1010p
+900p 400p 350p 130p 830 700 | Plover {fare_OW=.55} {fare_OW=.25} | 800 1230p 330p 450p 600p 1000p
+930p 430p 420p 200p 855 725 | ar Wisc. Rapids {fare_OW=.00} {fare_RT=.00} {fare_OW=.80} lv | 730 1200p 300p 420p 530p 930p
+. . . ◊200p 900 . | lv Wisc. Rapids {fare_OW=.00} {fare_RT=.00} {fare_OW=.80} ar | . 1155 . . ◊435p .
+. . . ◊235p 940 . | Pittsville {fare_OW=.50} {fare_OW=1.00} | . 1120 . . ◊400p .
+. . . ◊310p 1015 . | ar Marshfield {fare_OW=1.00} {fare_RT=1.50} {fare_OW=1.00} lv | . 1045 . . ◊330p .
+
+[note] Table 1048: Belleville-E. St. Louis-St. Louis, 2-2-48, Belleville-St. Louis Coach Co. (J. W. Bedwell, Traffic Manager, 31 Public Square, Belleville, Ill.), Central Standard Time. Running time 42 minutes.
+[note] ▲ Belleville and ▲ St. Louis carry the sign of table 1050: Agency stations to which baggage may be checked.
+[note] WESTBOUND, Daily (Except Saturday and Sunday): Leaves ▲Belleville, Ill. 4 20 a.m., 5 00, 5 20, 5 40, 5 50, 6 00, 6 20, 6 30, 6 40, 6 47, 6 54, 7 00, 7 07, 7 14, 7 21, 7 28, 7 34, 7 40, 7 47, 7 54, 8 00 a.m. and every 10 minutes until 3 00 p.m., then 3 06 p.m. and every 6 minutes until 5 00 p.m., then every 10 minutes until 7 00 p.m., then every 20 minutes until 1 00 a.m., then 1 50, 2 40, and 3 40 a.m.
+[table said] Belleville-St. Louis, westbound
+from: note
+cols: - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+days: Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun
+▲ = Agency stations to which baggage may be checked.
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15,#16,#17,#18,#19,#20,#21,#22,#23,#24,#25,#26,#27,#28,#29 = Bus
+note #21 = Then every 10 minutes until
+note #23 = Then every 6 minutes until
+note #24 = Then every 10 minutes until
+note #25 = Then every 20 minutes until
+420 500 520 540 550 600 620 630 640 647 654 700 707 714 721 728 734 740 747 754 800 300p 306p 500p 700p 100 150 240 340 | lv Belleville, Ill. {▲}
+[note] WESTBOUND, Saturday: Leave ▲Belleville, Ill. 4 20 a.m., 5 00, 5 20, 5 40, 6 00, 6 20, 6 40 and every 10 minutes until 12 00 a.m., then 12 15, 12 30, 12 45, 1 00, 1 20, 1 40, 2 00, 2 30, 3 00, 3 40 a.m.
+[table said] Belleville-St. Louis, westbound
+from: note
+cols: - - - - - - - - - - - - - - - - - -
+days: Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat
+▲ = Agency stations to which baggage may be checked.
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15,#16,#17,#18 = Bus
+note #7 = Then every 10 minutes until
+420 500 520 540 600 620 640 1200 1215 1230 1245 100 120 140 200 230 300 340 | lv Belleville, Ill. {▲}
+[note] WESTBOUND, Sunday: Leave ▲Belleville, Ill. 4 20, 5 00, 5 20, then every 20 minutes until 2 00 p.m., then 2 10, 2 20 and every 10 minutes until 1 00 a.m., then 1 20, 1 40, 2 00, 2 30, 3 00, 3 40 a.m.
+[table said] Belleville-St. Louis, westbound
+from: note
+cols: - - - - - - - - - - - - -
+days: Sun Sun Sun Sun Sun Sun Sun Sun Sun Sun Sun Sun Sun
+▲ = Agency stations to which baggage may be checked.
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13 = Bus
+note #3 = Then every 20 minutes until
+note #6 = Then every 10 minutes until
+420 500 520 200p 210p 220p 100 120 140 200 230 300 340 | lv Belleville, Ill. {▲}
+[note] EASTBOUND, Daily (Except Saturday and Sunday): Leave ▲St. Louis, Mo. 5 05 a.m., 5 40, 6 10, 6 30, 6 40, 6 50, 7 10, 7 20, 7 30, 7 37, 7 44, 7 50, 7 57, 8 04, 8 11, 8 18, 8 24, 8 30, 8 37, 8 44, 8 50 a.m. and every 10 minutes until 3 50 p.m., then 3 56 p.m. and every 6 minutes until 6 50 p.m., then 7 00 p.m., 7 10 p.m., 7 20 p.m., then every 20 minutes until 1 10 a.m., then 1 50, 3 40, and 4 30 a.m
+[table said] St. Louis-Belleville, eastbound
+from: note
+cols: - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+days: Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun Daily_exc_Sat_and_Sun
+▲ = Agency stations to which baggage may be checked.
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15,#16,#17,#18,#19,#20,#21,#22,#23,#24,#25,#26,#27,#28,#29,#30,#31 = Bus
+note #21 = Then every 10 minutes until
+note #23 = Then every 6 minutes until
+note #27 = Then every 20 minutes until
+505 540 610 630 640 650 710 720 730 737 744 750 757 804 811 818 824 830 837 844 850 350p 356p 650p 700p 710p 720p 110 150 340 430 | lv St. Louis, Mo. {▲}
+[note] EASTBOUND, Saturday: Leave ▲St. Louis 5 05 a.m., 5 40, 6 10, 6 30, 6 50, 7 10, 7 30 and every 10 minutes until 1 05 a.m., then 1 20, 1 35, 1 50, 2 10, 2 30, 2 50, 3 10, 3 50, 4 30 a.m.
+[table said] St. Louis-Belleville, eastbound
+from: note
+cols: - - - - - - - - - - - - - - - - -
+days: Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat Sat
+▲ = Agency stations to which baggage may be checked.
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15,#16,#17 = Bus
+note #7 = Then every 10 minutes until
+505 540 610 630 650 710 730 105 120 135 150 210 230 250 310 350 430 | lv St. Louis, Mo. {▲}
+[note] EASTBOUND, Sunday: Leave ▲St. Louis 5 00, 5 50, then every 20 minutes until 2 50 p.m., 3 00 p.m., 3 10, then every 10 minutes until 1 50 a.m., 2 10, 2 30, 2 50, 3 10, 3 50, 4 30 a.m.
+[table said] St. Louis-Belleville, eastbound
+from: note
+cols: - - - - - - - - - - - -
+days: Sun Sun Sun Sun Sun Sun Sun Sun Sun Sun Sun Sun
+▲ = Agency stations to which baggage may be checked.
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12 = Bus
+note #2 = Then every 20 minutes until
+note #5 = Then every 10 minutes until
+500 550 250p 300p 310p 150 210 230 250 310 350 430 | lv St. Louis, Mo. {▲}
+
+[note] Table 1049, St. Louis-Belleville-Scott Field: Leave St. Louis, Mo. to ▲Belleville every ten minutes. Leave ▲Belleville to Scott Field every fifteen minutes.
+
+[table 1050] St. Louis-Sparta
+at: 0.51 0.62 0.97 0.72
+date: 2-2-48
+clock: Central Standard
+company: Belleville-St. Louis Coach Co.
+cols: - - - - | - - - -
+days: Dly Sun Dly Dly | Dly Dly Sun Dly
+▲ = Agency stations to which baggage may be checked.
+PM PM PM AM | ^ READ DOWN / READ UP | AM PM PM PM
+535p . 245p 1000 | lv St. Louis, Mo. {fare .00} ar | 945 215p 720p 915p
+555p . 305p 1020 | East St. Louis, Ill. {fare .00} | 930 200p 715p 910p
+625p 410p 330p 1050 | Belleville {▲} {fare .30} | 905 135p 650p 845p
+640p 425p 350p 1105 | Freeburg {fare .55} | 850 120p 635p 830p
+655p 440p 405p 1120 | New Athens {fare .77} | 835 105p 620p 815p
+703p 448p 413p 1128 | Lenzburg {fare .83} | 827 1257p 612p 807p
+711p 456p 421p 1136 | Marissa {fare .94} | 819 1249p 604p 759p
+725p 510p 435p 1150 | ar Sparta, Ill. {fare 1.10} lv | 800 1230p 545p 740p

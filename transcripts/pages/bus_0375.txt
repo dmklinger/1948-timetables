@@ -1,0 +1,83 @@
+format: 2
+page: bus_0375
+printed: 371
+kind: timetable
+company: Tree City Lines
+text: Rushville-Greensburg-Shelbyville-Columbus
+
+[signs]
+◊ = Daily except Sundays and Holidays.
+SH = Sundays and Holidays.
+♦ = Direct connections to all points shown.
+X = Leave Columbus via factory district on weekdays.
+■ = Local. Carries mail.
+Dly = Daily
+
+[note] Holidays referred to are: Thanksgiving Day, Christmas Day, New Years Day, Decoration Day, July 4th and Labor Day.
+[note] A. M. time (12 00 midnight to 11 59 noon) is shown in light face type. P. M. time (12 00 noon to 11 59 night) is shown in bold face type.
+
+[table 1263] Rushville-Greensburg-Shelbyville-Columbus
+at: 0.03 0.11 0.96 0.29
+date: 1948-04-25
+clock: Standard Time
+text: Read down | Run Numbers | Read up
+cols: 125 123 121 119 117 115 113 111 109 107 105 103 101 | 102 104 106 108 110 112 114 116 118 120 122 124 126 128 130
+days: SH SH ◊ SH Dly Dly Dly ◊ Dly SH SH ◊ ◊ | ◊ SH ◊ ◊ SH SH Dly SH ◊ Dly SH Dly SH Dly ◊
+♦ ♦ ■ ♦ ♦ ♦ ♦ ■ ♦ ♦ ♦ ♦ ♦ | ^ | ♦ ♦ ■ ♦ ♦ ♦ ♦ ♦ ■ ♦X ♦ ♦X ♦ ♦ ♦
+PM PM PM PM PM PM PM AM AM AM AM AM AM | ^ | AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM
+1005p 650p . . 350p 140p 140p 900 900 900 . . . | lv Rushville, Ind. ar | 505 745 900 900 900 900 140p 140p . . 535p . 535p . 800p
+1020p ↓ . . 405p 155p ↓ 915 ↓ 915 . . . | Milroy | 445 730 845 ↑ 845 ↑ 125p ↑ . . ↑ . 520p . 745p
+1025p ↓ . . 410p 200p ↓ 920 ↓ 920 . . . | Williamstown | 440 725 840 ↑ 840 ↑ 120p ↑ . . ↑ . 515p . 740p
+1030p ↓ . . 415p 205p ↓ 925 ↓ 925 . . . | Sandusky | 435 720 835 ↑ 835 ↑ 115p ↑ . . ↑ . 510p . 735p
+1040p ↓ . . 425p 215p ↓ 940 ↓ 935 . . . | Greensburg | 425 710 825 ↑ 825 ↑ 105p ↑ . . ↑ . 500p . 725p
+. ↓ 400p 425p ↓ 215p ↓ 945 ↓ 935 620 . 550 | Greensburg | . . 825 ↑ 825 ↑ 105p ↑ 235p . ↑ 500p . 725p 725p
+. ↓ 425p 440p ↓ ↓ ↓ 1010 ↓ ↓ 640 . 610 | Burney | . . 800 ↑ ↑ ↑ ↑ ↑ 205p . ↑ 440p . 705p 705p
+. ↓ 440p 450p 240p ↓ ↓ 1025 ↓ 1005 655 . 617 | Hartsville | . . 745 ↑ 755 ↑ 1235p ↑ 150p . ↑ 430p . 655p 655p
+. ↓ ↓ 503p 248p ↓ ↓ ↓ ↓ 1012 700 . 620 | Newbern | . . ↑ ↑ 745 ↑ 1227p ↑ ↑ . ↑ 422p . ↑ ↑
+. 705p ↓ ↓ . ↓ 155p ↓ 915 ↓ ↓ . ↓ | Homer | . . ↑ 845 ↑ 845 ↑ 125p ↑ . 520p ↑ . ↑ ↑
+. 710p ↓ ↓ . ↓ 200p ↓ 920 ↓ ↓ . ↓ | Manilla | . . ↑ 840 ↑ 840 ↑ 120p ↑ . 515p ↑ . ↑ ↑
+. 715p ↓ ↓ . ↓ 205p ↓ 925 ↓ ↓ . ↓ | Rays Crossing | . . ↑ 835 ↑ 835 ↑ 115p ↑ . 510p ↑ . ↑ ↑
+. 735p ↓ ↓ . ↓ 215p ↓ 935 ↓ ↓ 540 ↓ | Shelbyville | . . ↑ 825 ↑ 825 ↑ 105p ↑ 500p 500p ↑ . ↑ ↑
+. . ↓ ↓ . ↓ 225p ↓ 945 ↓ ↓ 550 ↓ | Wilson | . . ↑ 815 ↑ . ↑ 1255p ↑ 445p . ↑ . ↑ ↑
+. . ↓ ↓ . ↓ 235p ↓ 955 ↓ ↓ 555 ↓ | Norristown | . . ↑ 805 ↑ . ↑ 1245p ↑ 440p . ↑ . ↑ ↑
+. . 455p ↓ . ↓ 245p 1045 1005 ↓ ↓ 610 ↓ | Hope | . . 730 755 ↑ . ↑ 1235p 135p 430p . ↑ . 645p 645p
+. . 507p 506p . 256p 256p 1056 1017 1017 702 622 622 | Jct. 9 & 46 | . . 718 743 743 . 1223p 1223p 123p 418p . 418p . 633p 633p
+. . 510p 510p . 300p 300p 1100 1020 1020 705 625 625 | Petersville | . . 715 740 740 . 1220p 1220p 120p 415p . 415p . 630p 630p
+. . 525p 525p . 315p 315p 1115 1035 1035 720 640 640 | ar Columbus Ind. lv | . . 700 725 725 . 1205p 1205p 105p 400p . 400p . 615p 615p
+[note] MISPRINT? Table 1263, run 117: Hartsville printed 2 40 and Newbern 2 48 (bold), after 4 25 at Greensburg; surely 4 40 and 4 48 meant.
+
+[table 1263A] Connersville-New Castle-Rushville
+at: 0.04 0.31 0.49 0.40
+date: 1948-04-25
+clock: Central Standard (CST)
+cols: 209 207 205 203 201 | 202 204 206 208 210 212
+days: SH Dly Dly Dly Dly | ◊ SH Dly Dly Dly SH
+PM PM PM PM AM | ^ | AM AM AM AM PM PM
+615p . 315p 105p 825 | lv Connersville, Ind. ar | 540 820 . 935 215p 610p
+635p . 335p 125p 845 | Glenwood | 520 800 . 915 155p 550p
+↓ 1255p ↓ ↓ ↓ | New Castle | ↑ ↑ 945 ↑ ↑ ↑
+↓ 110p ↓ ↓ ↓ | Spiceland | ↑ ↑ 930 ↑ ↑ ↑
+↓ 115p ↓ ↓ ↓ | Dunreith | ↑ ↑ 925 ↑ ↑ ↑
+650p 140p 350p 140p 900 | ar Rushville, Ind. lv | 505 745 900 900 140p 535p
+
+[table 1264] Hamilton-Brookville-Rushville
+at: 0.50 0.31 0.95 0.45
+date: 1948-04-25
+clock: Eastern Standard (EST) at Hamilton; Central Standard (CST) from Scipio
+cols: 307 305 303 301 | 302 304 306 308 310
+days: SH Dly Dly Dly | ◊ SH Dly Dly SH
+PM PM PM AM | ^ | AM AM AM PM PM
+915p 430p 1250p 805 | lv Hamilton, O. (EST) ar | 635 805 1150 425p 825p
+932p 447p 107p 822 | Millville | 618 748 1133 407p 803p
+850p 405p 1225p 740 | Scipio, Ohio (CST) | 500 630 1015 251p 645p
+857p 412p 1232p 748 | Mt. Carmel, Ind. | 453 623 1008 244p 638p
+904p 419p 1239p 754 | Palestine | 446 616 1001 238p 631p
+915p 430p 1250p 805 | Brookville | 435 605 950 230p 625p
+---
+930p . 105p 820 | Metamora | . . 935 215p 610p
+945p . 120p 835 | Andersonville | . . 920 200p 555p
+955p . 130p 845 | New Salem | . . 910 150p 545p
+1005p . 140p 900 | ar Rushville, Ind. lv | . . 900 140p 535p
+
+[note] Suburban Lines, Inc., 610 Illinois Bldg., Indianapolis, Ind., Table 1265: Frequent service Indianapolis to Greenwood, Franklin and Zionsville, Ind. No interstate tickets accepted.
+[skipped] advertisement for Savings Bonds
