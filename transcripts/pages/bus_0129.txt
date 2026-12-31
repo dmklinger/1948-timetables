@@ -1,0 +1,195 @@
+format: 2
+page: bus_0129
+printed: 125
+kind: timetable
+company: Great Lakes Greyhound Lines, Inc.
+text: Table 154a
+
+[signs]
+° = Daily except Sundays and holidays.
+SH = Sundays and holidays only.
+§ = Sundays and holidays only.
+(21) = Central Greyhound Lines.
+★ = Through service-Detroit-Kalamazoo-St. Joseph.
+● = Through service-Detroit-Kalamazoo-Grand Rapids.
+x = Vets Administration.
+Dly = Daily.
+* = Daily.
+▲ = Agency stations to which baggage may be checked.
+# = ? not explained
+‖ = ? not explained
+▬ = ? not explained (heavy bar: the run above ends; a new column head follows)
+↓ = arrow line or the word Express: runs without a time shown here
+
+[table 154a] Benton Harbor-Grand Rapids-Kalamazoo-Detroit
+at: 0.04 0.09 0.50 0.61
+date: 6-16-48
+reads: down
+text: READ DOWN; Run Numbers
+cols: | 6319 5527 5535 5535a 5935 6841 5559 5953 5565 5959 5571 6871 6077 6885
+days: | ° Dly Dly Dly Dly Dly Dly Dly ° Dly Dly Dly Dly Dly
+note 5535 = Express (printed sideways in the column)
+note 5559 = Express (printed sideways in the column)
+note 6885 = Via Ecorse Road (printed sideways in the column)
+| ^ | . . ★ . ● ★ ★ ● . ● ★ ★ . ★
+| ^ | AM AM AM AM AM AM PM AM PM PM PM PM PM PM
+| lv Grand Haven (21) | . . . . . 908 . 1158 . . . 303p . 633p
+| ar Grand Rapids (21) | . . . . . 1010 . 100p . . . 405p . 735p
+---
+| lv Muskegon (21) | . . . . 650 845 . 1125 . 115p . 335p 600p 730p
+| ar Grand Rapids (21) | . . . . 805 1010 . 100p . 240p . 450p 735p 845p
+---
+| lv Holland (21) | . . . . 720 °900 . . . 1240p . . 505p 725p
+| ar Grand Rapids (21) | . . . . 815 °955 . . . 135p . . 600p 820p
+---
+| lv Grand Rapids | . . . . 840 1010 . 110p . 300p . 545p 745p 930p
+| lv Moline | . . . . 909 1039 . 139p . 329p . 614p 814p 959p
+| lv Wayland | . . . . 915 1045 . 145p . 335p . 620p 820p 1005p
+| lv Bradley | . . . . 919 1049 . 149p . 339p . 624p 824p 1009p
+| lv Shelbyville | . . . . 923 1053 . 153p . 343p . 628p 828p 1013p
+| lv Martin | . . . . 931 1101 . 201p . 351p . 636p 836p 1021p
+| lv Plainwell | . . . . 942 1112 . 212p . 402p . 647p 847p 1032p
+| ar Kalamazoo {#} {‖} | . . . . 1005 1135 . ‖235p . #425p . ‖710p #910p 1055p
+---
+| lv St. Joseph (21) | . . 635 . . 1015 105p . . . 335p 530p . 920p
+| lv Benton Harbor | . . 645 . . 1025 115p . . . 345p 545p . 930p
+| lv Coloma | . . 705 . . 1045 135p . . . 405p 606p . 950p
+| lv Watervliet | . . 710 . . 1050 140p . . . 410p 610p . 955p
+| lv Hartford | . . 720 . . 1100 150p . . . 420p 620p . 1005p
+| lv Lawrence | . . 731 . . 1111 201p . . . 431p 631p . 1016p
+| lv Tea Pot Dome | . . 739 . . 1119 209p . . . 439p 639p . 1024p
+| lv Paw Paw City | . . 746 . . 1126 216p . . . 446p 646p . 1031p
+| lv Oshtemo | . . 806 . . 1146 236p . . . 506p 706p . 1051p
+| ar Kalamazoo (21) | . . #820 . . 1159 #250p . . . ‖520p #720p . 1105p
+---
+| Run Numbers | . . . . . [5549] . . . . . [5577] . [5593]
+---
+| lv Kalamazoo | 500 645 835 835 1020 1210p 300p 300p 415p 445p 545p 730p 915p 1125p
+| lv Comstock | 510 655 ↓ 845 1030 1220p ↓ 310p 425p 455p 555p 740p 925p 1135p
+| lv Galesburg | 519 704 ↓ 854 1039 1229p ↓ 319p 434p 504p 604p 749p 934p 1143p
+| lv Augusta | 528 713 ↓ 903 1048 1238p ↓ 328p 443p 513p 613p 758p 943p 1151p
+| lv Fort Custer {x} | 538 723 ↓ 913 1058 ↓ ↓ 338p 453p 523p 623p 808p 953p 1157p
+| lv Battle Creek | 559 744 915 934 1119 1259p 340p 359p 514p 544p 644p 829p 1014p 1212
+| lv Marshall | ▬ 810 ↓ 1000 1145 125p ↓ 425p 540p 610p 710p 855p . 1235
+| lv Albion | [5725] 832 952 1022 1207p 147p 417p 447p 602p 632p 732p 917p . 1255
+| lv Parma | ° 848 ↓ 1038 1223p 203p ↓ 503p 618p 648p 748p 933p . 110
+| ar Jackson {#} | AM #907 1020 1057 1242p #222p #445p #522p 637p #707p #807p #952p . #129
+| lv Jackson | 610 918 1025 1108 1253p 233p 450p 533p 648p 718p 818p 1003p . 140
+| lv Gillette Lake Road | ↓ 929 ↓ 1119 ↓ 244p ↓ ↓ 659p 729p ↓ ↓ . 151
+| lv Race Road | ↓ 933 ↓ 1123 ↓ 248p ↓ ↓ 703p 733p ↓ ↓ . 155
+| lv Leoni | 626 ↓ ↓ ↓ 109p ↓ ↓ 549p ↓ ↓ 834p 1019p . ↓
+| lv Grass Lake | 631 ↓ ↓ ↓ 114p ↓ ↓ 554p ↓ ↓ 839p 1024p . ↓
+| lv Sylvan Lake Road | 648 948 ↓ 1138 131p 303p ↓ 611p 718p 748p 856p 1041p . 210
+| lv Jct. New U.S.12-M92 | ↓ ↓ ↓ 1142 ↓ 307p ↓ ↓ 722p 752p ↓ ↓ . 214
+| lv Chelsea | 653 953 ↓ ↓ 136p ↓ ↓ 616p ↓ ↓ 901p 1046p . ↓
+| lv Lima Center | 700 1000 ↓ 1147 143p 312p ↓ 623p 727p 757p 908p 1053p . 220
+| ar Ann Arbor | 719 1019 1119 1206p 202p 331p 544p 642p 746p 816p 927p 1112p . 239
+| lv Ann Arbor | 720 1019 1119 1206p 202p 331p 544p 642p 757p 816p 927p 1112p . 239
+| lv Platte Road | 731 1030 ↓ 1217p 213p 342p ↓ 653p 758p 827p 938p 1123p . 250
+| lv Pittsfield & Wash. | 732 1031 ↓ 1218p 214p 343p ↓ 654p 809p 828p 939p 1124p . 251
+| lv Ypsilanti | 743 1042 1132 1229p 225p 354p 557p 705p ↓ 839p 950p 1135p . 302
+| lv Ecorse & Mich. Ave. | ↓ 1046 ↓ 1233p 229p 358p ↓ 709p ↓ ↓ ↓ ↓ . 306
+| lv Air Terminal Road | ↓ 1050 ↓ 1237p 233p 402p ↓ 713p ↓ ↓ ↓ ↓ . ↓
+| lv Belleville Road | ↓ 1056 ↓ 1243p 239p 408p ↓ 719p ↓ ↓ ↓ ↓ . ↓
+| lv Romulus | ↓ 1101 ↓ 1248p 244p 413p ↓ 724p ↓ ↓ ↓ ↓ . ↓
+| lv Wayne Road | ↓ 1103 ↓ 1250p 246p 415p ↓ 726p ↓ ↓ ↓ ↓ . ↓
+| lv Middlebelt Road | ↓ 1106 ↓ 1253p 249p 418p ↓ 729p ↓ ↓ ↓ ↓ . ↓
+| lv Telegraph Road | ↓ 1111 ↓ 1258p 254p 423p ↓ 734p ↓ ↓ ↓ ↓ . ↓
+| lv Willow Run | 751 ↓ ↓ ↓ ↓ ↓ ↓ ↓ 817p 847p ↓ 1143p . 310
+| lv Denton | 754 ↓ ↓ ↓ ↓ ↓ ↓ ↓ 820p 850p 1001p 1146p . via_Ecorse_Road
+| lv Sheldon | 758 ↓ ↓ ↓ ↓ ↓ ↓ ↓ 824p 854p 1005p 1150p . -
+| lv Wayne | 807 ↓ ↓ ↓ ↓ ↓ ↓ ↓ 833p 903p 1014p 1158p . -
+| lv Eloise | 810 ↓ ↓ ↓ ↓ ↓ ↓ ↓ 836p 906p 1017p 1201 . -
+| lv Dearborn | 819 ↓ ↓ ↓ ↓ ↓ ↓ ↓ 845p 915p 1026p 1209 . -
+| lv Wyoming Avenue | 834 1121 ↓ 108p 304p 433p ↓ 744p 900p 930p 1041p 1223 . -
+| ar Detroit, Mich. | 852 1139 1232p 126p 322p 451p 657p 802p 918p 948p 1059p 1241 . 400
+
+[table 154a] Detroit-Kalamazoo-Grand Rapids-Benton Harbor
+at: 0.50 0.09 0.98 0.61
+date: 6-16-48
+reads: down
+text: READ DOWN; Run Numbers
+cols: | 6324 5516 5522 5926 5936 5536 5544 5550 5560 5564 5568 5772 5580 5594
+days: | ° Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ° Dly Dly
+note 5536 = Express (printed sideways in the column)
+| ^ | . ★ ★ ● ● ★ ★ ★ ● ★ . . . .
+| ^ | AM AM AM AM AM AM AM PM PM PM PM PM PM PM
+| lv Detroit | . 350 520 630 835 840 1040 1220p 240p 355p 440p 550p 735p 1130p
+| lv Wyoming Avenue | . 402 532 648 853 ↓ 1058 1238p 258p 413p 458p 608p 753p 1148p
+| lv Dearborn | . 415 555 ↓ 908 ↓ ↓ 1253p ↓ 428p ↓ 623p 808p ↓
+| lv Eloise | . 423 553 ↓ 917 ↓ ↓ 102p ↓ 437p ↓ 632p 817p ↓
+| lv Wayne | . 426 556 ↓ 920 ↓ ↓ 105p ↓ 440p ↓ 635p 820p ↓
+| lv Sheldon | . 434 604 ↓ 929 ↓ ↓ 114p ↓ 449p ↓ 644p 829p ↓
+| lv Denton | . 438 608 ↓ 933 ↓ ↓ 118p ↓ 453p ↓ 648p 833p ↓
+| lv Willow Run | . 441 611 ↓ 936 ↓ ↓ 121p ↓ 456p ↓ 651p ↓ ↓
+| lv Telegraph Road | . ↓ ↓ 658 ↓ ↓ 1108 ↓ 308p ↓ 508p ↓ ↓ 1158p
+| lv Middlebelt Road | . ↓ ↓ 703 ↓ ↓ 1113 ↓ 313p ↓ 513p ↓ ↓ 1203
+| lv Wayne Road | . ↓ ↓ 706 ↓ ↓ 1116 ↓ 316p ↓ 516p ↓ ↓ 1206
+| lv Romulus | . ↓ ↓ 708 ↓ ↓ 1118 ↓ 318p ↓ 518p ↓ ↓ 1208
+| lv Belleville Road | . ↓ ↓ 713 ↓ ↓ 1123 ↓ 323p ↓ 523p ↓ ↓ 1213
+| lv Air Terminal Road | . ↓ ↓ 719 ↓ ↓ 1129 ↓ 329p ↓ 529p ↓ ↓ 1219
+| lv Ecorse & Michigan | . ↓ ↓ 723 ↓ ↓ 1133 ↓ 333p ↓ 533p ↓ ↓ 1223
+| lv Ypsilanti | . 450 619 727 944 940 1137 129p 337p 504p 537p 659p 844p 1227
+| lv Pittsfield & Wash. | . 455 628 738 955 ↓ 1148 140p 348p 515p 548p 710p 855p 1238
+| lv Platte Road | . 456 629 739 956 ↓ 1149 141p 349p 516p 549p 711p 856p 1239
+| ar Ann Arbor | . 503 639 750 1007 953 1200p 152p 400p 527p 600p 722p 907p 1250
+| lv Ann Arbor | . 503 639 750 1007 953 1200p 152p 400p 527p 600p 722p 907p 1250
+| lv Lima Center | . 521 657 809 1026 ↓ 1219p 211p 419p 546p 619p 741p 926p 109
+| lv Chelsea | . ↓ 704 816 ↓ ↓ 1226p ↓ 426p 553p ↓ ↓ 933p ↓
+| lv Jct. New US 12 M92 | . 526 ↓ ↓ 1031 ↓ ↓ 216p ↓ ↓ 624p 746p ↓ 114
+| lv Sylvan Road | . 530 709 821 1035 ↓ 1231p 220p 431p 558p 628p 750p 938p 118
+| lv Grass Lake | . ↓ 725 838 ↓ ↓ 1248p ↓ 448p ↓ 645p ↓ 955p ↓
+| lv Leoni | . ↓ 730 843 ↓ ↓ 1253p ↓ 453p ↓ 650p ↓ 1000p ↓
+| lv Race Road | . 544 ↓ ↓ 1050 ↓ ↓ 235p ↓ 613p ↓ 805p ↓ 133
+| lv Gillette Lake Road | . 548 ↓ ↓ 1054 ↓ ↓ 239p ↓ 617p ↓ 809p ↓ 137
+| ar Jackson {#} | . #559 #745 #858 1105 1147 #109p #250p #508p #628p #705p 820p 1016p #148
+| lv Jackson | . 610 756 909 1116 1152 120p 301p 519p 639p 716p . 1027p 159
+| lv Parma | . 628 825 929 1134 ↓ 139p 320p 539p 658p 735p . 1045p 218
+| lv Albion | . 645 831 945 1151 1120 155p 336p 555p 714p 751p . 1102p 234
+| lv Marshall | . 707 853 1007 1213p ↓ 217p 358p 617p 730p 813p . 1124p 256
+| lv Battle Creek | 600 733 919 1033 1239p 1157 243p 424p 643p 802p 839p . 1150p 322
+| lv Fort Custer {x} | 615 754 ↓ 1054 100p ↓ 304p 445p 704p 823p 900p . 1211 343
+| lv Augusta | 631 804 939 1104 110p ↓ 314p 455p 714p 833p 910p . 1221 353
+| lv Galesburg | 640 813 948 1113 119p ↓ 323p 504p 723p 842p 919p . 1230 402
+| lv Comstock | 649 822 957 1122 128p ↓ 332p 513p 732p 851p 928p . 1239 411
+| ar Kalamazoo {#} | 659 832 1004 1132 #138p 1237p 342p #523p #742p #902p 938p . 1249 421
+---
+| lv Kalamazoo (21) | §835 835 1035 . . 100p 345p 545p . 915p . . . .
+| lv Oshtemo | §849 849 1049 . . 114p 359p 559p . 929p . . . .
+| lv Paw Paw City | §909 909 1109 . . 134p 419p 619p . 949p . . . .
+| lv Tea Pot Dome | §914 914 1114 . . 141p 426p 626p . 956p . . . .
+| lv Lawrence | §924 924 1121 . . 149p 434p 634p . 1004p . . . .
+| lv Hartford | §935 935 1131 . . 200p 445p 645p . 1015p . . . .
+| lv Watervliet | §945 945 1141 . . 210p 455p 655p . 1025p . . . .
+| lv Coloma | §949 949 1151 . . 214p 459p 659p . 1029p . . . .
+| lv Benton Harbor | 1010 1010 1210p . . 235p 520p 720p . 1050p . . . .
+| lv St. Joseph (21) | 1020 1025 1220p . . 245p 525p 730p . 1055p . . . .
+---
+| Run Numbers | [6832] . [6842] . . . [6864] [6872] . . . . . .
+---
+| lv Kalamazoo | *750 . 1015 1205p 155p . 400p 600p 800p . . . . .
+| lv Plainwell | *813 . 1038 1228p 218p . 423p 623p 823p . . . . .
+| lv Martin | *824 . 1049 1239p 229p . 434p 634p 834p . . . . .
+| lv Shelbyville | *832 . 1057 1247p 237p . 442p 642p 842p . . . . .
+| lv Bradley | *836 . 1101 1251p 241p . 446p 646p 846p . . . . .
+| lv Wayland | *840 . 1105 1255p 245p . 450p 650p 850p . . . . .
+| lv Moline | *846 . 1111 101p 251p . 456p 656p 856p . . . . .
+| ar Grand Rapids | *915 . 1140 130p 320p . 525p 725p 925p . . . . .
+---
+| lv Grand Rapids (21) | 1000 . 1145 215p 400p . 615p . 1215 . . . . .
+| ar Holland (21) | 1055 . 1240p 310p 455p . 710p . 110 . . . . .
+---
+| lv Grand Rapids (21) | . . 1140 130p 335p . 545p . 930p . . . . .
+| ar Muskegon (21) | . . 1255p 305p 455p . 720p . 1105p . . . . .
+---
+| lv Grand Rapids (21) | . . . 130p . . 535p 745p . . . . . .
+| ar Grand Haven (21) | . . . 232p . . 647p 847p . . . . . .
+
+[note] MISPRINT? No. 5522, Dearborn: printed 555, between Wyoming Avenue 532 and Eloise 553; surely 545.
+[note] MISPRINT? No. 5536, Jackson: printed 1147 and 1152, after Ann Arbor 953 and before Albion 1120, Battle Creek 1157; surely 1047 and 1052.
+
+[note] LOCATION AND TELEPHONE NUMBERS OF TERMINALS
+[note] Detroit: Great Lakes Greyhound Term., Wash. Blvd. and Grand River, Phone Cadillac 9000. Toledo: Greyhound Terminal, 420 Jefferson Ave., Adams 3151. Ann Arbor: 116 West Huron St., Ann Arbor 2-5511. Jackson: Great Lakes Greyhound Bus Station, 275 W. Cortland St., Jackson 6149. Lansing: 112-118 South Grand Ave., Lansing 20674. Grand Rapids: 55 Oak St., S.W., Phone 6-1707.
+[note] Flint: Great Lakes Greyhound Bus Station, 524 North Saginaw St., Flint 21114-21115. Port Huron: Great Lakes Greyhound Bus Station, 402 Huron St., Port Huron 7151. Saginaw: Great Lakes Greyhound Bus Station, 200 No. Baum St., Phone 3-5454. Bay City: 1010 Saginaw St., Phone 6589. Battle Creek: Great Lakes Greyhound Lines Station, 15 Stone Arcade, Phone 4253. Kalamazoo: 318 West Michigan Ave., Phone 3-2501.
+[note] Lexington: H. Q. M. Cut Rate Drug Store, Phone 26. Harbor Beach: Lee Terwilliger, Hotel Wilson, Phone 2481.
+[skipped] route map of Muskegon, Grand Rapids, Kalamazoo, Benton Harbor, Ft. Custer, Battle Creek, Lansing, Jackson, Ann Arbor, Detroit

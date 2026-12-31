@@ -1,0 +1,155 @@
+format: 2
+page: bus_0127
+printed: 123
+kind: timetable
+company: Great Lakes Greyhound Lines, Inc. of Indiana
+text: Tables 153d-153e
+text: Buy United States Savings Bonds
+
+[signs]
+⊙ = Change buses.
+(3) = Atlantic Greyhound Lines.
+(30) = Pennsylvania Greyhound Lines.
+(200) = Charlestown Bus Lines.
+(16) = Great Lakes Greyhound Lines, Inc. of Indiana.
+(12) = ? not explained
+(27) = ? not explained
+‖ = ? not explained
+# = ? not explained
+° = ? not explained (small ring or diamond in the column heads)
+SH = ? not explained
+♦ = Restriction: No local passengers carried whose entire ride is between Cincinnati and Sharon Woods.
+
+[table 153d] Cincinnati-Madison-Paoli-Huntington-Columbus-Cleveland-Chillicothe-Washington, D.C.-Evansville
+at: 0.04 0.07 0.50 0.60
+date: 6-15-48
+clock: Eastern to Rising Sun (EST); Central from Aberdeen (CST)
+text: READ DOWN, READ UP; Run Numbers
+cols: 2416 2550 2434 | 2527 2435 2153
+days: Dly Dly Dly | Dly Dly Dly
+AM AM AM | ^ | PM AM AM
+800 415 1245 | lv Charleston, W. Va. (3) ar | 720p 130 705
+1000 600 235 | lv Huntington, W. Va. ar | 521p 1131p 516
+1037 640 315 | lv Ashland, Ky. ar | 444p 1054p 439
+1050 653 328 | lv Ironton, Ohio ar | 431p 1041p 426
+1220p 830 435 | lv Portsmouth ar | 300p 930p 315
+340p 1150 735 | ar Cincinnati, O. lv | 1145 615p 1215
+---
+515 . 1115p | lv Cleveland (30) ar | 855p 535 620
+1050 715 430 | lv Columbus ar | 310p 1155p 145
+215p 1040 755 | ar Cincinnati, O. lv | 1145 830p 1045p
+---
+640 250 1150p | lv Detroit, Mich. (16) ar | 853p 442 755
+833 442 130 | lv Toledo, O. ar | 700p 249 615
+355p 1155 750 | ar Cincinnati, O. lv | 1140 740p 1150p
+---
+1130p 700p 130p | lv Washington, D.C. (12) ar | 525 950 330p
+935 535 1231 | lv Parkersburg, W. Va. ar | 650p 1142p 431
+1240p 840 335 | lv Chillicothe, O. ar | 350p 850p 129
+320p 1130 620 | ar Cincinnati, O. lv | 100p 615p 1045p
+---
+201p 1001 601 | lv Dayton, O. ar | 134p 934p 134
+227p 1027 627 | Centerville | 108p 908p 108
+239p 1039 639 | Ridgeville | 1256p 856p 1256
+250p 1050 650 | Lebanon | 1245p 845p 1245
+304p 1104 704 | Mason | 1231p 831p 1231
+319p 1119 719 | Sharonville | 1216p 816p 1216
+326p 1126 726 | Reading | 1209p 809p 1209
+330p 1130 730 | Roselawn | 1205p 805p 1205
+⊙355p ⊙1155 ⊙755 | ar Cincinnati lv | ⊙1140 ⊙740p ⊙1140p
+---
+415p 1215p 815 | lv Cincinnati ar | 1130 605p 1020p
+446p 1246p 846 | Addyston | 1100 531p 946p
+451p 1251p 851 | Cleves | 1055 526p 941p
+458p 1258p 858 | Elizabethtown, O. | 1048 519p 934p
+509p 109p 909 | Lawrenceburg, Ind. | 1037 508p 923p
+517p 117p 917 | Aurora | 1029 500p 915p
+534p 134p 934 | Rising Sun (EST) | 1012 443p 858p
+452p 1252p 852 | Aberdeen (CST) | 853 324p 739p
+456p 1256p 856 | East Enterprise | 850 321p 736p
+511p 111p 911 | Mt. Sterling | 835 306p 721p
+519p 119p 919 | Vevay | 827 258p 713p
+534p 134p 934 | Lamb | 812 243p 658p
+544p 144p 944 | Brooksburg | 802 233p 648p
+600p 200p 1000 | ar Madison lv | 746 217p 632p
+---
+600p 215p . | lv Madison (200) ar | . 130p 600p
+730p 315p . | lv Charlestown lv | . 1230p 430p
+800p 345p . | ar Jeffersonville lv | . 1200p 400p
+---
+600p 200p 1000 | lv Madison ar | 746 217p 632p
+612p 212p 1012 | Hanover | 735 207p 620p
+627p 227p 1027 | Blocher Jct. | 720 152p 605p
+628p 228p 1028 | Morgan Trail Pk. | 719 151p 604p
+‖641p ‖241p #1041 | ar Scottsburg lv | 706 139p 551p
+711p 311p 1056 | lv Scottsburg ar | #651 #129p #536p
+720p 320p 1105 | Wash. & Scott Co. Line | 640 119p 525p
+735p 335p 1120 | Canton | 625 104p 510p
+742p 342p 1127 | Salem | 618 1258p 503p
+758p 358p 1143 | Livonia | 602 1242p 447p
+802p 402p 1147 | Millersburg | 558 1237p 443p
+815p 415p 1159 | ar Paoli lv {⊙} | 545 1225p 430p
+854p 454p 1254p | lv Paoli ar | 531 1211p 411p
+1145p 745p 345p | ar Evansville, Ind. lv | 245 925 125p
+---
+100 . . | lv Evansville, Ind. (27) ar | 215 920 100p
+355 . . | ar Paducah, Ky. lv | 1115p 600 945
+935 . . | ar Memphis, Tenn. lv | 600p 1245 300
+
+[note] Restriction: No local passengers carried whose entire ride is between Cincinnati and Elizabethtown.
+
+[table 153e] Columbus-London-Xenia-Cincinnati
+at: 0.50 0.09 0.97 0.275
+date: 6-15-48
+reads: down
+text: READ DOWN; Run Numbers
+cols: | 6125 5529 1633 1647 1661 6061 6065 6011 1679
+days: | Dly ° ° Dly ° SH ° ° SH
+| ^ | AM AM AM AM PM PM PM PM PM
+| lv Columbus, O. | . . 815 1135 330p 330p 420p 545p 735p
+| New Rome | . . 835 1155 350p 350p 440p 605p 755p
+| Alton | . . 838 1158 353p 353p 443p 608p 758p
+| W. Jefferson | . . 845 1205p 400p 400p 450p 615p 805p
+| London | . . 902 1222p 417p 417p 507p 632p 822p
+| South Charleston | . . 920 1240p 435p 435p 525p 650p 840p
+| Selma | . . 928 1248p 443p 443p 533p 658p 848p
+| Cedarville | 613 730 938 1258p 453p 453p 543p 708p 858p
+| Wilberforce | 621 738 946 106p 501p 501p 551p 716p 906p
+| Xenia | 630 747 955 115p 510p 510p 600p 725p 920p
+| Spring Valley | 645 805 1010 130p 525p . . . 935p
+| Mt. Holly | 653 . 1018 138p 533p . . . 943p
+| Waynesville | 701 . 1026 146p 541p . . . 951p
+| Lebanon | 720 . 1045 205p 600p . . . 1010p
+| Mason | 734 . 1059 219p 614p . . . 1024p
+| Sharonville {♦} | 749 . 1114 234p 629p . . . 1039p
+| Reading {♦} | 756 . 1121 241p 636p . . . 1046p
+| Roselawn {♦} | 800 . 1125 245p 640p . . . 1050p
+| ar Cincinnati, O. {♦} | 825 . 1150 310p 705p . . . 1115p
+
+[table 153e] Cincinnati-Xenia-London-Columbus
+at: 0.50 0.31 0.97 0.50
+date: 6-15-48
+reads: down
+text: READ DOWN; Run Numbers
+cols: | 6028 6234 6034 1638 1650 6162 2764 1678
+days: | ° ° ° Dly Dly Dly ° Dly
+| ^ | AM AM AM AM PM PM PM PM
+| lv Cincinnati, O. {♦} | . . . 925 1210p 330p . 725p
+| Roselawn {♦} | . . . 950 1235p 355p . 750p
+| Reading {♦} | . . . 954 1239p 359p . 754p
+| Sharonville {♦} | . . . 1001 1246p 406p . 801p
+| Mason | . . . 1016 101p 421p . 816p
+| Lebanon | . . . 1030 115p 435p . 830p
+| Waynesville | . . . 1049 134p 454p . 849p
+| Mt. Holly | . . . 1057 142p 502p . 857p
+| Spring Valley | . 805 . 1105 150p 510p . 905p
+| Xenia | 650 820 820 1120 205p 525p 610p 920p
+| Wilberforce | 659 829 829 1129 214p 534p 618p 929p
+| Cedarville | 707 837 837 1137 222p 542p 627p 937p
+| Selma | 717 847 847 1147 232p . . 947p
+| South Charleston | 725 855 855 1155 240p . . 955p
+| London | 743 913 913 1213p 258p . . 1013p
+| West Jefferson | 800 930 930 1230p 315p . . 1030p
+| Alton | 807 937 937 1237p 322p . . 1037p
+| New Rome | 810 940 940 1240p 325p . . 1040p
+| ar Columbus, O. | 830 1000 1000 100p 345p . . 1100p
