@@ -1,0 +1,164 @@
+format: 2
+page: bus_0491
+printed: 487
+kind: timetable, map
+company: Red Star Motor Coaches, Inc.
+text: Tables 2559-2562
+
+[signs]
+ExS = Daily except Sunday.
+⧗ (two knobs on a bar) = Eastern Standard Time.
+P = Pennsylvania Railroad.
+■ = Operates between Ocean City, Md. and Rehoboth Beach, Del. Fridays, Saturdays and Sundays.
+# = Rest stop.
+(S) = Snyder's News Agency.
+* = Operates Saturday, Sunday and Monday only.
+
+[note] For Information On Schedule Between Fairbank, Md., Claiborne, Md. and Easton, Md. Please Consult Your LOCAL RED STAR AGENT.
+[skipped] map of Red Star Motor Coaches (Red Star lines, connecting carriers, joint service)
+
+[table 2559] Salisbury-Queenstown-Chestertown-Elkton-Baltimore-New York
+at: 0.04 0.075 0.44 0.325
+date: 1948-06-15
+clock: Eastern (DST); times marked ⧗ Eastern Standard Time
+cols: - - - | - - -
+days: Dly ExS Dly | Dly ExS Dly
+PM PM AM | ^ | AM PM PM
+600p . 800 | lv Baltimore, Md. (Red Star Term.) ar | 1110 . 815p
+515p . 715 | lv Washington, D.C., Grey. Term. ar | 1200p . 905p
+625p . 825 | lv Annapolis, Md., Grey. Term. ar | 1050 . 755p
+700p . 900 | lv Sandy Point Wharf ar | 1025 . 730p
+746p . 946 | ar Queenstown, Md. lv | 922 . 622p
+---
+425p . 725 | lv Salisbury, Red Star Term. ar | 1150 . 950p
+525p . 825 | lv Cambridge, Red Star Term. ar | 1050 . 850p
+555p . 855 | lv Easton, Red Star Term. ar | 1020 . 820p
+622p . 922 | ar Queenstown, Md. lv | 946 . 746p
+---
+746p . 946 | lv Queenstown, Md. ar | 920 . 620p
+802p . 1002 | Centerville | 904 . 604p
+817p . 1017 | Church Hill | 849 . 549p
+831p . 1031 | ar Chestertown, Md. lv | 835 . 535p
+---
+[136] [134] [132] | Run Numbers | [131] [133] [135]
+. 1200p . | lv Chestertown, Md. ar | . 311p .
+. 1213p . | Kennedyville | . 258p .
+. 1219p . | Locust Grove | . 253p .
+. 1224p . | Galena | . 248p .
+. 1227p . | Georgetown | . 245p .
+. 1232p . | Cecilton | . 240p .
+. 1257p . | Chesapeake City | . 215p .
+. 125p . | ar Elkton, Md. P.R.R. Sta. lv | . 135p .
+---
+. . . | ar Baltimore, Md. P.R.R. Sta. {P} lv | . ⧗1143 .
+. . . | ar Washington, D.C. P.R.R. Sta. {P} lv | . ⧗1100 .
+. ⧗1248p . | ar Wilmington, Del. P.R.R. Sta. {P} lv | . . .
+. ⧗121p . | ar Philadelphia, Pa. P.R.R. Sta. {P} lv | . . .
+. ⧗300p . | ar New York, N.Y. P.R.R. Sta. {P} lv | . . .
+[note] Printed sideways in the lower columns: ExS-Daily except Sunday (column 136); ⧗-Eastern Standard Time (column 132); P-Pennsylvania Railroad (column 135).
+
+[table 2560] Philadelphia-Ocean City
+at: 0.04 0.325 0.44 0.605
+date: 1948-06-15
+clock: Eastern (DST)
+cols: - - - - - | - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM PM AM AM | ^ | AM PM PM PM
+645p 445p 1230p 1030 730 | lv Philadelphia, Pa., Un. T., 13th & Filbert Sts. ar | 1150 315p 750p 1130p
+706p 508p 1250p 1050 750 | Philadelphia, 69th St. Terminal | 1129 255p 730p 1113p
+718p 520p 102p 1102 802 | Darby | 1117 243p 718p 1102p
+735p 537p 119p 1119 819 | Chester | 1100 226p 701p 1046p
+744p 546p 128p 1128 828 | Marcus Hook, Pa. | 1050 216p 651p 1036p
+---
+[144] [90] [40] . . | Run Numbers | [93] [41] [145] .
+804p 606p 148p 1146 846 | ar Wilmington (R.S. Term.), Penn. R.R. Station lv | 1031 157p 632p 1019p
+809p 611p 153p 1151 851 | lv Wilmington, Penn. R.R. Station ar | 1026 152p 627p 1014p
+---
+819p 621p 203p 1201p 901 | Hare's Corner, Del. | 1016 142p 617p 1004p
+825p 627p 209p 1207p 907 | Tybutt's Corner | 1010 136p 611p 958p
+841p 644p ↓ 1224p 924 | Odessa | 953 119p 554p 941p
+↓ ↓ 217p ↓ ↓ | Kirkwood | ↑ ↑ ↑ ↑
+↓ ↓ 222p ↓ ↓ | Summit Bridge | ↑ ↑ ↑ ↑
+↓ ↓ 225p ↓ ↓ | Mt. Pleasant | ↑ ↑ ↑ ↑
+847p 650p 232p 1230p 930 | Middletown | 947 113p 548p 935p
+853p 656p 238p 1236p 936 | Townsend | 940 106p 541p 928p
+857p 700p 242p 1240p 940 | Blackbird | 936 102p 537p 924p
+907p 710p 252p 1250p 950 | ar Smyrna {#} lv | 926 1252p 527p 914p
+---
+917p 720p 302p 100p 1000 | lv Smyrna {#} ar | 916 1242p 517p 904p
+927p 732p 314p 112p 1012 | Cheswold | 904 1230p 505p 852p
+937p 742p 324p 122p 1022 | Dover | 854 1220p 455p 842p
+944p 749p 331p 129p 1029 | Camden | 847 1213p 448p 835p
+955p 801p 344p 141p 1041 | Felton | 833 1159 434p 821p
+1005p 813p 356p 153p 1053 | ar Harrington, Del. lv | 822 1148 423p 810p
+---
+1005p 813p 400p 200p 1100 | lv Harrington, Del. ar | 817 1146 421p 800p
+1020p 828p 415p 215p 1115 | Milford | 755 1128 403p 743p
+1040p 848p 435p 235p 1135 | Milton | 733 1107 342p 722p
+1102p 910p 457p 257p 1157 | Lewes | 710 1045 320p 700p
+1117p 925p 512p 312p 1212p | ar Rehoboth Beach {(S)} lv | 655 1030 305p 645p
+---
+■1117p . 517p ■317p 1217p | lv Rehoboth Beach, Del. ar | . 1020 *255p ■635p
+1140p . 544p 344p 1244p | Bethany Beach, Del. | . 953 *228p 608p
+1148p . 552p 352p 1252p | Fenwick Island, Md. | . 945 *220p 600p
+■1203 . 607p ■407p 107p | ar Ocean City (R.S. Term) lv | . 930 *205p ■545p
+[note] Printed sideways beside the table: ■-Operates between Ocean City, Md. and Rehoboth Beach, Del. Fridays, Saturdays and Sundays. #-Rest stop. (S)-Snyder's News Agency. *-Operates Saturday, Sunday and Monday only.
+
+[table 2561] Delmar, Del.-Laurel-Seaford-Harrington, Del.-Annapolis, Md.-Baltimore, Md.-Washington, D.C.
+at: 0.09 0.615 0.43 0.81
+date: 1948-06-15
+clock: Eastern (DST)
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM PM
+315p 710 | lv Salisbury, Md. ar | 1200p 300p
+328p 723 | Delmar, Del. | 1147 247p
+340p 735 | Laurel | 1135 235p
+351p 746 | Seaford | 1124 224p
+404p 759 | Bridgeville | 1112 212p
+410p 806 | Greenwood | 1106 200p
+423p 822 | ar Harrington, Del. lv | 1053 153p
+---
+523p 822 | lv Harrington, Del. ar | 1053 153p
+551p 850 | Denton, Md. | 1021 121p
+601p 900 | Hillsboro | 1010 110p
+603p 902 | Queen Anne | 1008 108p
+615p 914 | Wye Mills | 956 1256p
+700p 1000 | Matapeake | 925 1225p
+725p 1025 | ar Sandy Point Wharf lv | 900 1200p
+---
+755p 1050 | ar Annapolis, Md. lv | 825 1125
+---
+815p 1110 | ar Baltimore, Md. lv | 800 1100
+---
+905p 1200p | ar Washington, D.C. {C} lv | 715 1000
+[note] C-Capitol Greyhound. (printed sideways beside the table)
+
+[table 2562] Annapolis, Md.-Sandy Point, Md.
+at: 0.46 0.525 0.96 0.625
+date: 1948-06-17
+clock: Eastern (DST)
+reads: down
+cols: | 60 42 128 91 142 76 78 117 130
+days: | ExS Dly Dly Dly Dly Dly ExS Dly Dly
+■ = Connections for Eastern Shore points. For information ask driver or ticket agent.
+✤ = Via New Highway.
+| ^ | AM AM AM PM PM PM PM PM PM
+| ^ | . ■ ■ ■ . ■ . ■ .
+| lv Annapolis, Md., Greyhound Terminal | 730 825 1125 125p 230p 425p 535p 625p 925p
+| St. Margarets | 740 ✤ ✤ ✤ 240p 432p 545p ✤ 935p
+| ar Sandy Point, Md., Ferry Wharf | 755 850 1155 150p 255p 455p 600p 650p 950p
+| ^ | AM AM AM PM PM PM PM PM PM
+
+[table 2562] Sandy Point, Md.-Annapolis, Md.
+at: 0.46 0.63 0.96 0.70
+date: 1948-06-17
+clock: Eastern (DST)
+reads: down
+cols: | 61 4 143 88 97 103 81 45 116 129
+days: | ExS Dly Dly Dly Dly Dly ExS Dly Dly Dly
+✤ = Via New Highway.
+| ^ | AM AM PM PM PM PM PM PM PM PM
+| lv Sandy Point, Md. (Ferry Wharf) | 830 1025 1230p 130p 330p 500p 630p 730p 1030p 1030p
+| St. Margarets | 838 ✤ 1238p ✤ 338p ✤ 638p ✤ ✤ ✤
+| ar Annapolis, Md. (Grey. Term.) | 855 1050 1255p 150p 355p 525p 655p 755p 1055p 1055p

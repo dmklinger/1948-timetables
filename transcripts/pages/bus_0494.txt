@@ -1,0 +1,227 @@
+format: 2
+page: bus_0494
+printed: 490
+kind: timetable
+company: The Western Ontario Motorways, Ltd.
+text: L. Mercer, Managing Director. 152 Horton St., London, Ontario
+text: Eastern Standard Time
+text: INTERNATIONAL BAGGAGE REGULATIONS: (Refer to Page 30 for Important Customs Regulations.)
+
+[note] See following page for additional service.
+
+[table 2600] OWEN SOUND-KINCARDINE-WINGHAM-GODERICH-CLINTON-LONDON
+at: 0.05 0.095 0.49 0.405
+date: 4-6-48
+clock: Eastern Standard
+x = Does not operate into Centralia.
+◊ = Daily except Sundays and Holidays.
+• = Operates on day following Holiday.
+SM = Sat. and Mon.
+A = Fridays, Saturdays, Sundays and Holidays only.
+Sat. = Saturdays only.
+○ = not explained under this table (table 2601 on this page: Sundays and Holidays only)
+* = not explained under this table (table 2601 on this page: Daily)
+# = not explained under this table (table 2600 London-Owen Sound: Rest stop)
+SH = not explained under this table (table 2601 on this page: Sundays and Holidays only)
+cols: 1 3 5 7 9 9@2 9@3 11 11@2 13
+days: SM Dly Sat. ◊ ◊ ◊ Dly A SH Dly
+text: Connections at Owen Sound for Wiarton, Tobermory, Meaford, Barrie and Sauble Beach.
+AM AM AM AM PM PM PM PM PM PM | ^ READ DOWN
+. . 915 . 115p 115p ○345p 515p 515p . | lv Owen Sound, Ont.
+. . 940 . 140p 140p ○410p 540p 540p . | Allenford
+. . 1000 . 200p 200p ○430p 600p 600p . | Southampton
+. . 1010 . 210p 210p ○440p 610p 610p . | Port Elgin
+---
+. . . . . 210p . . 610p . | lv Port Elgin
+. . . . . 225p . . 625p . | Underwood
+. . . . . 235p . . 635p . | Tiverton
+. . . . . 250p . . 650p . | ar Kincardine
+---
+. 635 . . . *250p 250p . 650p . | lv Kincardine
+. 655 . . . *315p 315p . 715p . | Ripley
+. 705 . . . *325p 325p . 725p . | Holyrood
+. 715 . . . *335p 335p . 735p . | Lucknow
+. #735 . . . *400p #400p . #800p . | ar Wingham
+---
+. 740 . 1210p . 410p 410p . 810p . | lv Wingham
+. 750 . 1220p . 420p 420p . 820p . | Belgrave
+. 755 . 1225p . 425p 425p . 825p . | Blythe
+. 805 . 1235p . 435p 435p . 835p . | Londesboro
+. 815 . 1245p . 445p 445p . 845p . | ar Clinton
+---
+•700 745 . 1215p . 415p 415p . 815p 815p | lv Goderich
+•725 810 . 1240p . 440p 440p . 840p 840p | ar Clinton
+---
+•725 820 . 1250p . 450p 450p . 850p 850p | lv Clinton
+•735 830 . 100p . 500p 500p . 900p 900p | Brucefield
+•740 835 . 105p . 505p 505p . 905p 905p | Kippen
+•745 840 . 110p . 510p 510p . 910p 910p | Hensall
+•800 855 . 125p . 525p 525p . 925p 925p | Exeter
+x•810 905 . 135p . x535p x535p . 935p 935p | Centralia
+•823 920 . 150p . 550p 550p . 950p 950p | Lucan
+•826 925 . 155p . 555p 555p . 955p 955p | Elginfield
+•850 950 . 220p . 620p 620p . 1020p 1020p | ar London, Ont.
+
+[table 2600] LONDON-CLINTON-GODERICH-WINGHAM-KINCARDINE-OWEN SOUND
+at: 0.50 0.095 0.96 0.405
+date: 4-6-48
+clock: Eastern Standard
+x = Does not operate into Centralia.
+◊ = Daily except Sundays and Holidays.
+# = Rest stop.
+‖ = Meal stop.
+♟ = Friday, Sunday and Holiday only.
+FS = Friday and Saturday only.
+○ = not explained under this table (table 2601 on this page: Sundays and Holidays only)
+SH = not explained under this table (table 2601 on this page: Sundays and Holidays only)
+cols: 4 6 8 8@2 28 10 10@2 12 14
+days: Sat. Dly Dly ◊ FS Dly SH Dly ♟
+text: Connections at Owen Sound for Wiarton, Tobermory, Meaford, Barrie, Sauble Beach.
+[note] MISPRINT? Column 8 (◊) is headed AM, but its figures are printed bold (PM): 1 30 from London and on.
+AM AM PM AM PM PM PM PM PM | ^ READ DOWN
+. 930 130p 130p . 530p 530p 730p 1030p | lv London, Ont.
+. 955 155p 155p . 555p 555p 755p 1055p | Elginfield
+. 1000 200p 200p . 600p 600p 800p 1100p | Lucan
+. x1015 x215p x215p . x615p x615p 815p 1115p | Centralia
+. 1025 225p 225p . 625p 625p 825p 1125p | Exeter
+. 1040 240p 240p . 640p 640p 840p 1140p | Hensall
+. 1045 245p 245p . 645p 645p 845p 1145p | Kippen
+. 1050 250p 250p . 650p 650p 850p 1150p | Brucefield
+. 1100 300p 300p . ‖700p 700p 900p 1200 | ar Clinton
+---
+. 1110 310p 310p . 710p 710p 910p 1200 | lv Clinton
+. 1135 335p 335p . 735p 735p 935p 1225 | ar Goderich
+---
+. 1105 305p 305p . . 705p 905p . | lv Clinton
+. 1115 315p 315p . . 715p 915p . | Londesboro
+. 1120 320p 320p . . 720p 920p . | Blyth
+. 1130 330p 330p . . 730p 930p . | Belgrave
+. #1140 340p #340p . . #740p #940p . | ar Wingham
+---
+. ○1150 . 350p . . 750p 950p . | lv Wingham
+. ○1215p . 415p . . 815p 1015p . | Lucknow
+. ○1225p . 425p . . 825p 1025p . | Holyrood
+. ○1235p . 435p . . 835p 1035p . | Ripley
+. ○100p . 500p . . 900p 1100p . | ar Kincardine
+---
+. . . 500p . . 900p . . | lv Kincardine
+. . . 515p . . 915p . . | Tiverton
+. . . 525p . . 925p . . | Underwood
+. . . 540p . . 940p . . | ar Port Elgin
+---
+1040 . . 540p 740p . 940p . ○1125p | lv Port Elgin
+1050 . . 550p 750p . 950p . ○1135p | Southampton
+1110 . . 610p 810p . 1010p . ○1155p | Allenford
+1135 . . 635p 835p . 1035p . ○1225 | ar Owen Sound
+
+[table 2601] LONDON-MITCHELL-PALMERSTON-WALKERTON-HANOVER-SOUTHAMPTON-OWEN SOUND
+at: 0.05 0.41 0.49 0.77
+date: 4-6-48
+clock: Eastern Standard
+Dly = Daily.
+* = Daily.
+◊ = Daily except Sundays and Holidays.
+□ = Saturdays, Sundays and Holidays only.
+SH = Sundays and Holidays only.
+○ = Sundays and Holidays only.
+Sun = Sunday only.
+§ = Sunday only.
+♦ = Fridays, Saturdays, Sundays and Holidays.
+ø = Friday only.
+cols: 24 22 20 18 26 16 | 15 25 17 53 19 21 23
+days: SH ◊ Sat. Sat. SH ◊ | ◊ SH Sat. Sat. ◊ □ SH
+[note] Connections at Mitchell for Seaforth, Stratford and Clinton, table 2603.
+[note] Connections at Listowel for Kitchener, table 2601a. See table 2602 for complete Guelph-Southampton service.
+PM PM PM PM PM AM | ^ READ DOWN / READ UP | AM PM PM PM PM PM PM
+705p 505p . 105p . . | lv London, Ont. ar | 1030 . . . . 850p .
+720p 520p . 120p . . | Adelaide St. | 1015 . . . . 835p .
+725p 525p . 125p . . | Fanshaw | 1010 . . . . 830p .
+730p 530p . 130p . . | Ballymote | 1005 . . . . 825p .
+735p 535p . 135p . . | Bryanston | 955 . . . . 815p .
+740p 540p . 140p . . | Edgewood | 945 . . . . 805p .
+745p 545p . 145p . . | Granton | 940 . . . . 800p .
+755p 555p . 155p . . | Woodham | 930 . . . . 750p .
+800p 600p . 200p . . | Kirkton | 925 . . . . 745p .
+825p 625p . 225p . . | ar Mitchell lv | 910 . . . . 730p .
+---
+. . . . . . | lv Stratford ar | 930 . . . . 755p .
+. . . . . . | ar Mitchell lv | 905 . . . . 730p .
+---
+830p 630p . 230p . . | lv Mitchell ar | 905 . . . . 725p .
+850p 650p . 250p . . | Monkton | 850 . . . . 710p .
+900p 700p . 300p . . | Atwood | 840 . . . . 700p .
+910p 710p . 310p . . | ar Listowel lv | 830 . . . . 650p .
+---
+910p 710p 410p 310p 110p 745 | lv Listowel ar | 830 150p 400p . 750p 650p 950p
+920p 720p 420p 320p 120p 755 | Gowanstown | 820 140p 350p . 740p 640p 940p
+930p 730p 430p 330p 130p 805 | ar Palmerston lv | 810 130p 340p . 730p 630p 930p
+---
+815p 615p . 215p . . | lv Guelph ar | 940 . . 550p . ♦750p .
+930p 730p . 330p . . | ar Palmerston lv | 820 . . 430p . ♦630p .
+---
+935p 735p . 335p . . | lv Palmerston ar | 810 . . . . 630p .
+950p 750p . 350p . . | Harriston | 800 . . . . 615p .
+1005p 805p . 405p . . | Clifford | 745 . . . . 600p .
+1020p 820p . 420p . . | Mildmay | 735 . . . . 545p .
+1035p 835p . 435p . . | ar Walkerton lv | 725 . . . . 530p .
+---
+1050p 850p . 450p . . | ar Hanover ar | 710 . . . . 515p .
+1110p ø910p . . . . | Paisley | §700 . . . . ○505p .
+1125p ø925p . . . . | Port Elgin | §635 . . . . ○440p .
+1140p ø940p . . . . | Southampton | §625 . . . . ○430p .
+1225 . . . . . | ar Owen Sound, Ont lv | . . . . . ○345p .
+
+[table 2601a] KITCHENER-LISTOWEL-WINGHAM-KINCARDINE-OWEN SOUND
+at: 0.50 0.41 0.96 0.745
+date: 4-6-48
+clock: Eastern Standard
+✤ = Daily except Saturdays, Sundays and Holidays.
+a = Waits for London, Mitchell connections at Highways 23 & 86 Saturdays, Sundays and Holidays.
+b = Does not operate into Crosshill.
+○ = not explained under this table (table 2601 on this page: Sundays and Holidays only)
+◊ = not explained under this table (table 2601 on this page: Daily except Sundays and Holidays)
+* = not explained under this table (table 2601 on this page: Daily)
+SH = not explained under this table (table 2601 on this page: Sundays and Holidays only)
+cols: 48 46 44 42 | 41 43 45 47 47@2
+days: Dly SH ✤ Sat. | ◊ ✤ SH SH Sat.
+[note] MISPRINT? Column 43 (read up) is printed Linwood 2 05, Crosshill 1 55: the clock goes back going up. Columns 45 (2 55 then 2b45) and 46 (5b07 then 5 00) likewise, at the Crosshill time marked b.
+PM PM PM PM | ^ READ DOWN / READ UP | AM PM PM PM PM
+715p 415p 115p 115p | lv Kitchener, Ont. ar | 1010 250p 340p 630p 630p
+725p 425p 125p 125p | Waterloo | 1000 240p 330p 620p 620p
+735p 435p 135p 135p | Wagners Corners | 950 230p 320p 610p 610p
+740p 440p 140p 140p | Heidelberg | 945 225p 315p 605p 605p
+745p 445p 145p 145p | St. Clements | 940 220p 310p 600p 600p
+755p b507p 155p 155p | Crosshill | 930 155p b245p 550p 550p
+800p 500p 205p ↓ | Linwood | ↑ 205p 255p ↑ ↑
+805p 515p . 205p | Millbank | 920 . 240p 540p 540p
+810p 520p . 210p | Newton | 915 . 235p 535p 535p
+820p 530p . 220p | Milverton | 905 . 225p 525p 525p
+833p 543p . 233p | Donegal | 851 . 211p 511p 511p
+840p 550p . 240p | Newry | 844 . 204p 504p 504p
+843p 553p . 243p | Atwood | 840 . 200p 500p 500p
+855p 605p . 255p | ar Listowel lv | 830 . 150p 450p 450p
+---
+○910p 610p . 310p | lv Listowel ar | 830 . 150p . 400p
+○930p 630p . 330p | Palmerston | 810 . 130p . 340p
+○1035p . . 435p | Walkerton | 725 . . . .
+○1050p . . 450p | ar Hanover lv | 710 . . . .
+---
+a900p . . a300p | lv Listowel ar | 830 . . 450p 450p
+912p . . 312p | Molesworth | 818 . . 438p 438p
+925p . . 325p | Gorrie | 805 . . 425p 425p
+930p . . 330p | Wroxeter | 800 . . 420p 420p
+940p . . 340p | Bluevale | 750 . . 410p 410p
+950p . . 350p | ar Wingham lv | 740 . . 400p 400p
+---
+950p . . 350p | lv Wingham ar | *735 . . 400p 400p
+1015p . . 415p | Lucknow | *715 . . 335p 335p
+1035p . . 435p | Ripley | *655 . . 315p 315p
+1100p . . 500p | ar Kincardine lv | *635 . . 250p 250p
+---
+. . . 500p | lv Kincardine ar | . . . . 250p
+. . . 515p | Tiverton | . . . . 235p
+. . . 525p | Underwood | . . . . 225p
+. . . 540p | Port Elgin | . . . . 210p
+. . . 550p | Southampton | . . . . 200p
+. . . 615p | Allenford | . . . . 140p
+. . . 635p | ar Owen Sound, Ont. lv | . . . . 115p

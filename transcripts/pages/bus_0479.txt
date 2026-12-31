@@ -1,0 +1,219 @@
+format: 2
+page: bus_0479
+printed: 475
+kind: timetable
+company: Maine Central Transportation Co.
+text: E. D. Westcott, General Manager; 222 St. John St., Portland 4, Maine
+text: Eastern Time
+
+[signs]
+f = ? not explained (flag stop)
+# = Rest stop.
+Z = Connection via Ellsworth.
+(1) = Boston & Maine Transportation Co.
+(3) = Macks Bus Line.
+(5) = Provincial Transport Co.
+♟ (pear-shaped sign) = ? not explained
+c = ? not explained
+▬ = heavy black bar in a column: one bus ends and another begins
+
+[skipped] Map of Maine Central Bus Lines (legend: Maine Central - Trail Buses, connecting lines, boat lines)
+
+[table 2469] St. Stephen-Bangor
+at: 0.52 0.09 0.74 0.69
+date: 6-25-48
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ DOWN UP | PM PM
+400p 900 | lv St. Stephen, NB. ar | 1245p 1105p
+415p 930 | Calais, Me. | 1240p 1100p
+427p 942 | Red Beach | 1220p 1040p
+434p 949 | Robbinston | 1213p 1033p
+442p 957 | North Perry | 1205p 1025p
+c430p 945 | Eastport (Quoddy) {♟} | 1210p 1030p
+450p 1005 | Perry | 1155 1015p
+458p 1013 | Pembroke | 1147 1007p
+510p 1025 | Dennysville | 1135 955p
+525p 1040 | Whiting | 1120 940p
+547p 1102 | East Machias | 1058 918p
+610p 1125 | Machias | 1050 910p
+625p 1150 | Jonesboro | 1025 840p
+640p 1205p | Columbia Falls | 1010 825p
+645p 1215p | Harrington | 1000 815p
+655p 1225p | Cherryfield | 950 805p
+707p 1247p | Millbridge | 940 755p
+716p 1236p | Steuben | 930 745p
+725p 1255p | Gouldsboro | 920 735p
+730p 100p | W. Gouldsboro | 915 730p
+733p 103p | Ashville | 913 728p
+737p 107p | E. Sullivan, P.O. | 911 726p
+742p 112p | Sullivan | 909 724p
+746p 116p | West Sullivan | 904 719p
+749p 119p | Hancock | 902 717p
+754p 124p | Franklin Road | 855 710p
+- - | lv Bar Harbor ar | - -
+805p 135p | Ellsworth | 845 700p
+809p 139p | Ellsworth Falls | 835 640p
+815p 144p | North Ellsworth | 830 635p
+830p 159p | Lucerne | 825 630p
+835p 204p | East Holden | 820 625p
+840p 209p | Holden | 816 621p
+- - | ar Bangor (Un. Sta.) lv | 805 610p
+900p 225p | ar Bangor Bus Ter. lv | 800 605p
+---
+1030p 300p | lv Bangor, Me. ar | 715 Z
+240 745p | ar Portland, Me. lv | 300 200p
+---
+300 800p | lv Portland, Me. (1) ar | 235 130p
+600 1130p | ar Boston, Mass. (1) lv | 1115p 1000
+
+[table 2470] Montreal-Colebrook-Berlin-Rumford-Portland
+at: 0.74 0.09 0.97 0.72
+date: 6-25-48
+cols: - - | - -
+days: Dly Dly | Dly Dly
+AM AM | ^ DOWN UP | PM PM
+700 . | lv Montreal, P.Q. (5) ar | 920p .
+605 . | lv Quebec City (5) ar | 918p .
+1130 . | lv Sherbrooke (5) ar | 400p .
+130p . | ar Canaan, Vt. (5) lv | 200p .
+---
+200p . | lv Canaan, Vt. ar | 115p .
+215p . | W. Stewartstown | 100p .
+230p 555 | lv Colebrook, N.H. ar | 1245p 920p
+f f | Columbia Bridge | f f
+245p 610 | North Stratford | 1230p 905p
+302p 627 | Stratford | 1213p 848p
+313p 638 | Groveton | 1203p 838p
+324p 649 | Stark | 1151 826p
+330p 655 | Percy | 1145 820p
+340p 705 | West Milan | 1135 810p
+415p #735 | Berlin | 1058 #742p
+426p 746 | Gorham | 1046 731p
+436p 756 | Shelburne, N.H. | 1036 721p
+445p 805 | Gilead, Me. | 1027 712p
+455p 815 | West Bethel | 1017 702p
+502p 821 | ar Bethel lv | 1010 655p
+---
+415p 730 | lv Rumford (3) ar | 1100 745p
+505p 820 | ar Bethel (3) lv | 1010 655p
+---
+510p 825 | lv Bethel ar | 1005 650p
+520p 835 | Locke's Mills | 955 640p
+526p 841 | Bryant's Pond | 949 634p
+537p 852 | Trap Corner | 937 622p
+541p 856 | West Paris | 933 618p
+600p 914 | ar South Paris lv | 915 600p
+---
+605p 915 | lv South Paris ar | 910 555p
+610p 920 | Norway | 905 550p
+625p 940 | Welchville | 850 535p
+640p 950 | Mechanic Falls | 840 625p
+655p 1005 | ar Lewiston lv | 820 505p
+---
+605p 920 | lv South Paris ar | 907 550p
+612p 927 | Norway | 902 542p
+621p 936 | Welchville | 852 532p
+632p 947 | Poland | 842 522p
+637p 952 | Poland Spring | 837 517p
+649p 1004 | Dry Mills | 825 505p
+655p 1010 | Gray | 820 500p
+712p 1027 | West Falmouth | 805 443p
+730p 1045 | ar Portland, Me. lv | 745 420p
+---
+800p 1200p | lv Portland, Me. (1) ar | 235 330p
+1130p 330p | ar Boston, Mass. (1) lv | 1115p 1145
+
+[table 2468] White Mountains-North Conway-Bridgton-Portland
+at: 0.04 0.72 0.50 0.99
+date: 6-25-48
+text: Standard Time
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly ExS Dly Dly | ExS Dly Dly Dly Dly Dly
+PM PM PM AM AM AM | ^ READ DOWN READ UP | AM AM PM PM PM PM
+. 130p . . . . | lv Twin Mountain, N.H. ar | . 1140 . . . .
+. 143p . . . . | Fabyan | . 1127 . . . .
+. 145p . . . . | Bretton Woods | . 1125 . . . .
+. 150p . . . . | Crawfords | . 1120 . . . .
+. 230p . . . . | Bartlett | . 1040 . . . .
+. f . . . . | Glen | . f . . . .
+. f . . . ▬ | Intervale | . f . . ▬ .
+. 255p . . . 520 | North Conway | . 1015 . . 700p .
+. 315p . . . 530 | Conway | . 955 . . 651p .
+. 323p . . . 536 | Center Conway, N.H. | . 947 . . 645p .
+. 330p . . . 545 | Fryeburg, Me. | . 940 . . 636p .
+. ↓ . . . 559 | E. Brownfield | . ↑ . . 618p .
+. ↓ . . . 611 | Denmark | . ↑ . . 606p .
+. ↓ . . . 625 | Hiram | . ↑ . . 552p .
+. ↓ . . . 630 | West Baldwin | . ↑ . . 546p .
+. ↓ . . . 636 | Cornish | . ↑ . . 540p .
+. ↓ . . . 655 | East Baldwin | . ↑ . . 526p .
+. ↓ . . . 657 | Steep Falls | . ↑ . . 524p .
+. ↓ . . . 722 | Standish | . ↑ . . 509p .
+. ↓ . . . 717 | Sebago Lake | . ↑ . . 505p .
+. ↓ . . . 731 | West Gorham | . ↑ . . 450p .
+. ↓ . . . 734 | Gorham | . ↑ . . 447p .
+▬ ↓ ▬ ▬ ▬ 741 | Westbrook | ▬ ↑ ▬ ▬ 440p ▬
+600p 410p 145p 1000 800 ↓ | Harrison | 750 900 135p 550p ↑ 720p
+603p 402p 148p 1003 803 ↓ | No. Bridgton | 747 904 132p 547p ↑ 717p
+610p 355p 155p 1010 810 ↓ | Bridgton (C. Hotel) | 740 915 125p 540p ↑ 710p
+630p 435p 215p 1030 830 ↓ | Naples | 720 835 205p 520p ↑ 650p
+640p 445p 225p 1040 840 ↓ | South Casco | 707 822 1252p 507p ↑ 637p
+647p 552p 232p 1047 847 ↓ | Raymond | 701 816 1246p 501p ↑ 631p
+658p 503p 243p 1058 858 ↓ | North Windham | 650 805 1235p 450p ↑ 620p
+704p 509p 249p 1104 904 ↓ | Foster's Corner | 644 759 1229p 444p ↑ 614p
+714p 519p 259p 1114 914 ↓ | Highland Lake | 634 749 1219p 434p ↑ 604p
+f f f f f ↓ | Prides Corner | 630 745 1215p 430p ↑ 600p
+740p 540p 325p 1140 940 755 | ar Portland, Me. (Un. Sta.) lv | 615 730 1200p 415p 420p 545p
+---
+800p 600p 330p 1200p 945 900 | lv Portland, Me. (1) ar | . . 1115 330p 330p 530p
+1130p 950p 720p 330p 1245p 1250p | ar Boston, Mass. (1) lv | . . 730 1145 1145 145p
+
+[table 2470A] Portland-Jackman-Quebec City
+at: 0.51 0.73 0.97 0.99
+date: 6-25-48
+clock: Eastern
+cols: - | -
+days: Dly | Dly
+AM | ^ READ DOWN READ UP | PM
+730 | lv Portland, Me. (Union Sta.) ar | 730p
+845 | Lewistown | 620p
+945 | Augusta | 515p
+1030 | ar Waterville lv | 435p
+1040 | lv Waterville ar | 425p
+1047 | Fairfield | 415p
+f | Shawmut | f
+f | Good Will Farm | f
+f | Hinckley | f
+1120 | Skowhegan | 340p
+1130 | Lakewood | 330p
+- | Norridgewock | -
+1145 | Madison | 315p
+1147 | Anson | 311p
+1158 | North Anson | 300p
+f | Embden | f
+1210p | Solon | 248p
+1230p | ar Bingham ar | 230p
+1255p | lv Bingham lv | 225p
+127p | Carratunk | 153p
+143p | The Forks | 137p
+215p | Lake Parlin | 105p
+235p | ar Jackman lv | 1245p
+235p | lv Jackman ar | 1215p
+310p | International Boundary {Quebec Central Transp. Co.} | 1120
+340p | Armstrong P.O. {Quebec Central Transp. Co.} | 1100
+410p | St. Come {Quebec Central Transp. Co.} | 1035
+435p | St. Georges {Quebec Central Transp. Co.} | 1015
+443p | Beauceville {Quebec Central Transp. Co.} | 953
+510p | St. Joseph {Quebec Central Transp. Co.} | 935
+#525p | Vallee Jct. {Quebec Central Transp. Co.} | 925
+550p | Scotts Jct. {Quebec Central Transp. Co.} | 900
+- | Quebec City, P. Q. | -
+650p | ar Old Homestead Hotel lv | 810
+655p | ar Palais Sta. lv | 800
+
+[note] MISPRINT? Table 2469, second down column: Millbridge printed 12 47, Steuben 12 36.
+[note] MISPRINT? Table 2470, second up column: Mechanic Falls printed 6 25 PM, between Welchville 5 35 and Lewiston 5 05 (read upwards).
+[note] MISPRINT? Table 2468, second down column: Raymond printed 5 52 PM, between South Casco 4 45 and North Windham 5 03. Harrison 4 10, No. Bridgton 4 02, Bridgton 3 55, Naples 4 35 are printed so.
+[note] MISPRINT? Table 2468, third up column: Naples printed 2 05 PM, between South Casco 12 52 and Bridgton 1 25.
+[note] MISPRINT? Table 2468, sixth down column: Standish printed 7 22, Sebago Lake 7 17.
