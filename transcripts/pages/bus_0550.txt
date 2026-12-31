@@ -1,0 +1,195 @@
+format: 2
+page: bus_0550
+printed: 546
+kind: timetable
+company: Carolina-Tennessee Coach Company
+text: (Owned and Operated by Parkway Bus Company, Inc.)
+text: E. O. Woodie, President. North Wilkesboro, N.C.
+text: All Times Shown Are Standard Time
+
+[signs]
+† = Daily except Sunday.
+Dly = Daily.
+Sat. = Saturday only.
+Sun = Sunday only.
+SS = Daily except Saturday and Sunday. (as printed under table 3463; the footnote of table 3464 says Saturday and Sunday only)
+* = On Sunday only waits for bus from Mount Airy, arriving at Elkin at 4 30 p.m.
+▲ = ? not explained (before station names in table 3464)
+f = ? not explained
+
+[skipped] map of the Carolina-Tennessee Coach Co. and connecting carriers
+
+[table 3460] Piper's Gap-Galax-Sparta-Laurel Springs-West Jefferson
+at: 0.03 0.10 0.40 0.215
+date: 1948-07-12
+cols: - - | - - -
+days: Sat Dly | Sat Dly Dly
+AM AM | ^ | AM PM PM
+1105 . | lv Piper's Gap, Tenn. ar | 1105 . .
+1115 . | Jct. 97-89, Va. | 1045 . .
+1135 . | ar Galax lv | 1035 . .
+105p . | lv Galax ar | 1035 . .
+125p . | Jct. 18-89 | 1015 . .
+215p . | ar Sparta lv | 925 . .
+220p 715 | lv Sparta ar | 925 . 725p
+300p 745 | ar Laurel Springs lv | 855 . 655p
+. 745 | lv Laurel Springs ar | . 1210p .
+. 800 | New River | . 1155 .
+. 815 | ar West Jefferson, N.C. lv | . 1140 .
+
+[table 3460A] Galax-Mount Airy-Greensboro-Winston-Salem
+at: 0.03 0.22 0.40 0.34
+date: 1948-06-20
+cols: - - | - -
+days: Dly Dly | Dly Dly
+A = Atlantic Greyhound Corp.
+♠ (a small spade-like mark) = Via Winston-Salem.
+PM AM | ^ | PM PM
+310p 640 | lv Galax, Va. ar | 105p 620p
+f f | Low Gap, Va. | f f
+415p 745 | ar Mount Airy, N.C. lv | 1205p 510p
+---
+500p 745 | lv Mount Airy, N.C. {A} ar | 1150 ♠
+725p 1010 | ar Greensboro, N.C. {A} lv | 925 215p
+---
+455p 850 | lv Mount Airy, N.C. {A} ar | 1205p 454p
+515p 910 | Pilot Mt. {A} | 1145 434p
+600p 959 | ar Winston-Salem, N.C. {A} lv | 1100 345p
+
+[table 3461] Bristol-Mt. City-Johnson City-Elizabethton-W. Jefferson-No. Wilkesboro-Winston-Salem
+at: 0.03 0.35 0.54 0.69
+date: 1948-07-12
+cols: - - - | - - -
+days: Dly - Dly | Dly - Dly
+VL = Via Laurel Springs.
+QC = Queen City Coach.
+YC = Yellow Coach.
+[note] Beside the rows Johnson City to Mountain City, with a brace: See table 3466 for Complete Service
+PM . AM | ^ | AM . PM
+240p . 420 | lv Bristol, Tenn. ar | 1159 . 1055p
+340p . QC | Shady Valley | 1100 . ↑
+420p . ↓ | ar Mountain City lv | 1050 . YC
+---
+245p . 500 | lv Johnson City ar | 1245p . 1015p
+300p . 515 | Elizabethton | 1230p . 1000p
+315p . 525 | Braemer | 1212p . 940p
+320p . 527 | Carden's Bluff | 1207p . 935p
+335p . 530 | Fish Springs | 1202p . 931p
+340p . 540 | Piercetown | 1157 . 922p
+345p . 550 | Cobb's Creek | 1142 . 858p
+350p . 600 | Doeville | 1138 . 850p
+420p . 620 | ar Mountain City lv | 1130 . 840p
+---
+420p . 620 | lv Mountain City ar | 1050 . 840p
+430p . 627 | Shouns | 1040 . 830p
+445p . 641 | Trade, Tenn. | 1030 . 820p
+503p . 658 | Southland, N.C. | 1010 . 800p
+513p . 707 | Creston | 950 . 740p
+533p ▬ 726 | Warrensville | 935 . 725p
+540p . 742 | Smithport | 920 . 710p
+545p [Dly_AM] 750 | ar W. Jefferson lv | 910 . 700p
+545p 1140 800 | lv W. Jefferson ar | 910 . 700p
+550p 1145 805 | Jefferson | 855 . 655p
+600p 1155 815 | New River | 850 . 645p
+620p ↓ 832 | Glendale Spgs. | 845 . 640p
+625p VL 837 | Miller's Store | 838 . 632p
+628p ↓ 843 | Wilbar | 830 ▬ 625p
+643p ↓ 858 | Millers Creek | 810 . 605p
+655p 100p 915 | ar North Wilkesboro lv | 800 [Dly_PM] 555p
+655p 100p 920 | lv North Wilkesboro ar | 759 215p 555p
+710p 115p 935 | Hunting Creek | 745 200p 545p
+728p 148p 945 | Jct. 115 & 901 | 735 147p 520p
+735p 155p 955 | Union Grove | 720 140p 510p
+800p 200p 1025 | Mocksville | 705 115p 500p
+825p 232p 1052 | Reeds X Roads | 635 1243p 435p
+835p 240p 1100 | ar Lexington lv | 625 1235p 425p
+840p 240p 1100 | lv Lexington ar | 625 1235p 420p
+850p 250p 1110 | Masseytown | 620 1225p 405p
+900p 300p 1120 | Reedy Creek | 610 1215p 355p
+925p 320p 1145 | ar Winston-Salem, N.C. lv | 550 1155 335p
+
+[table 3462] Salisbury-Winston-Salem
+at: 0.03 0.70 0.54 0.81
+date: 1948-07-12
+cols: - - - - - - | - - - - - -
+days: SS Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly SS
+[note] The sign SS of this table has no footnote of its own; the page explains it twice differently (under table 3463: Daily except Saturday and Sunday; under table 3464: Saturday and Sunday only).
+[note] MISPRINT? Table 3462, fourth column read up: Winston-Salem lv printed 3 55 PM after Advent Church 3 50 (reading up); 3 35 PM is surely meant (table 3461 has lv Winston-Salem 3 35, Reedy Creek 3 55).
+PM PM PM PM AM AM | ^ | AM AM PM PM PM PM
+815p . . 1250p . 745 | lv Salisbury, N.C. ar | . 1145 . . 640p 1135p
+820p . . 1259p . 750 | Spencer | . 1140 . . 635p 1130p
+827p . . 103p . 755 | Jct. 29-150 | . 1130 . . 625p 1125p
+840p . . 107p . 805 | Churchland | . 1120 . . 615p 1115p
+845p . . 112p . 815 | Tyro | . 1115 . . 610p 1110p
+855p 825p 232p 130p 1052 825 | Reeds X Roads | 635 1105 1243p 435p 600p 1100p
+905p 835p 240p 140p 1100 835 | Lexington | 625 1050 1225p 420p 550p 1050p
+915p ↓ ↓ ↓ ↓ 845 | Reeds X Roads | ↑ 1040 ↓ ↑ 540p 1040p
+925p 900p 300p 157p 1120 855 | Reedy Creek | 610 1030 1215p 355p 530p 1030p
+935p 910p 310p 205p 1130 905 | Advent Church | 605 1015 1205p 350p 515p 1015p
+950p 925p 320p 215p 1145 920 | ar Winston-Salem, N.C. lv | 550 1000 1155 355p 500p 1000p
+
+[table 3463] North Wilkesboro-Roaring River-Ronda-Elkin
+at: 0.55 0.35 0.96 0.475
+date: 1948-07-12
+reads: down
+cols: - - - - - - -
+days: † † Dly Dly † † Dly
+AM AM AM PM PM PM PM |
+635 910 1155 220p 350p 540p 1045p | lv North Wilkesboro, N.C.
+638 913 1200p 222p 352p 542p 1048p | City Limits
+640 915 1205p 225p 355p 545p 1050p | County Home
+642 917 1208p 228p 357p 547p 1052p | J. H. Shore Ser. Sta.
+645 922 1211p 231p 400p 550p 1055p | Queens Terminal
+647 925 1213p 233p 402p 552p 1057p | Valencia Club
+650 928 1215p 235p 405p 555p 1100p | Shell Service Station
+655 933 1218p 239p 415p 600p 1105p | Shoemaker's Garage
+700 940 1220p 242p 420p 605p 1110p | Day's Place
+705 945 1222p 245p 422p 610p 1115p | Roaring River
+715 950 1233p 300p 428p 615p 1120p | Ronda
+730 1005 1245p 315p 440p 630p 1140p | ar Elkin, N.C.
+
+[table 3463] Elkin-Ronda-Roaring River-North Wilkesboro
+at: 0.55 0.48 0.96 0.625
+date: 1948-07-12
+reads: down
+cols: - - - - - - -
+days: Dly † † Dly Dly † †
+AM AM AM PM PM PM PM |
+1215 815 1010 1245p *415p 540p 630p | lv Elkin, N.C.
+1230 828 1022 1257p 430p 552p 645p | Ronda
+1240 838 1024 110p 440p 557p 655p | Roaring River
+1245 843 1034 115p 445p 602p 700p | Day's Place
+1249 845 1037 120p 449p 605p 705p | Shoemakers Garage
+1253 849 1042 123p 453p 608p 708p | Shell Service Station
+1255 851 1045 126p 455p 611p 710p | Valencia Club
+1258 853 1047 129p 458p 613p 712p | Queens Terminal
+101 855 1050 132p 501p 616p 715p | J. H. Shore Ser. Sta.
+103 858 1052 135p 503p 618p 717p | County Home
+105 900 1054 140p 505p 623p 720p | City Limits
+115 910 1100 145p 515p 630p 725p | ar North Wilkesboro, N.C.
+
+[table 3464] Galax-Mount Airy-Elkin-Mocksville-Salisbury
+at: 0.55 0.63 0.96 0.81
+date: 1948-06-20
+cols: - - - - - | - - - - -
+days: SS Dly Dly Dly Dly | Dly Dly Dly Dly SS
+SS = Saturday and Sunday only.
+PM PM PM AM AM | ^ | PM PM PM PM PM
+. 310p . 640 . | lv Galax, Va. {▲} ar | 105p . 620p . .
+. f . f . | Jct. 18 & 89, N.C. | f . f . .
+. f . f . | Low Gap | f . f . .
+. 415p . 745 . | ar Mt. Airy {▲} lv | 1200p . 510p . .
+. 420p . 745 . | lv Mt. Airy {▲} ar | 1155 . 500p . .
+. 445p . 805 . | Dobson | 1135 . 435p . .
+. 520p . 843 . | ar Elkin {▲} lv | 1100 . 400p . .
+. 530p . 843 . | lv Elkin {▲} ar | 1055 . 350p . .
+. 545p . 900 . | Boonville | 1040 . 335p . .
+. 600p . 915 . | ar Yadkinville lv | 1025 . 320p . .
+. 600p . 915 . | lv Yadkinville ar | 1025 . 320p . .
+. 635p . 945 . | ar Mocksville {▲} lv | 950 . 245p . .
+730p 635p 110p 950 700 | lv Mocksville {▲} ar | 950 1255p 245p 730p 1035p
+740p 650p 125p 1000 710 | Cooleemee {▲} | 935 1245p 235p 720p 1025p
+f ↓ f ↓ f | Woodleaf | ↑ ↑ f f ↑
+↓ f ↓ f ↓ | South River | f f ↑ ↑ f
+f f f f f | Franklin | f f f f f
+810p 720p 150p 1035 745 | ar Salisbury, N.C. {▲} lv | 910 1205p 205p 645p 1000p
