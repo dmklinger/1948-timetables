@@ -1,0 +1,216 @@
+format: 2
+page: bus_0533
+printed: 529
+kind: timetable
+company: Black Brothers Lines; Interurban Transit Lines, Inc.; Russellville-Scottsville Bus Line; Fraley Bus Lines; Welborn Bus Lines; Engelhard-Washington Bus Line; Mountain Bus Line
+text: Tables 3181-3191
+
+[table 3181] BARBOURVILLE-MANCHESTER
+at: 0.05 0.085 0.51 0.22
+company: Black Brothers Lines
+date: 1948-01-07
+# = Rest stop.
+⊙ = Change buses.
+■ = Connections at Hyden for Hazard.
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ READ DOWN / READ UP | AM AM PM PM
+415p 140p 1035 715 | lv Barbourville, Ky. ar | 700 955 120p 405p
+425p 150p 1045 725 | Cannon Bridge | 650 945 110p 355p
+435p 200p 1055 735 | Girdler | 640 935 100p 345p
+445p 210p 1105 745 | Fount | 630 925 1250p 335p
+450p 215p 1110 750 | Haven | 625 915 1245p 330p
+455p 225p 1120 800 | Johnsee | 615 905 1235p 320p
+505p 235p 1130 810 | Hacker School | 610 900 1225p 310p
+515p 245p 1140 820 | ar Manchester, Ky. {# ⊙} lv | 600 850 1215p 300p
+---
+800p 605p 200p 1050 | ar Richmond lv | 350 645 925 1210p
+---
+750p 600p 110p 1000 | ar Hyden {■} lv | 520 725 1030 1220p
+---
+. 720p 235p 1120 | ar Harlan lv | . 600 910 1100
+
+[table 3182] LONDON-CORBIN
+at: 0.515 0.085 0.97 0.16
+company: Black Brothers Lines
+date: 1948-05-10
+cols: - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+PM PM PM AM AM AM AM | ^ READ DOWN / READ UP | AM AM AM PM PM PM PM
+500p 320p 150p 1145 1000 845 500 | lv London, Ky. ar | 645 950 1115 120p 315p 430p 605p
+505p 330p 200p 1150 1010 855 510 | Fariston | 635 940 1105 110p 305p 420p 555p
+515p 335p 205p 1200p 1015 900 515 | Lily | 630 935 1100 105p 300p 415p 550p
+530p 355p 220p 1215p 1030 915 530 | ar Corbin, Ky. lv | 615 920 1045 1250p 245p 400p 535p
+
+[table 3183] ATLANTA-ATLANTA A.S.F. DEPOT-ATLANTA ORDNANCE DEPOT
+at: 0.05 0.228 0.51 0.305
+company: Interurban Transit Lines, Inc.
+date: 1948-06-17
+clock: Eastern Standard
+cols: -
+text: 81 Cain St., N.W., Atlanta, Ga.
+[note] Frequent bus service between Atlanta and Atlanta Ordnance Depot and Atlanta Army Service Forces Depot, Conley, Ga. (39 schedules daily). Buses leave from Greyhound Bus Depot. Running time 40 minutes-Fare 20c. No Interline tickets accepted.
+
+[table 3184] OWENSBORO-RUSSELLVILLE-SCOTTSVILLE
+at: 0.05 0.37 0.51 0.465
+company: Russellville-Scottsville Bus Line
+date: 1945-12-01
+clock: Central Standard
+text: James T. Fuqua, Owner, Box 391, Russellville, Ky.
+B = Bowling Green-Hopkinsville Bus Co.
+* = No interline tickets accepted.
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ READ DOWN / READ UP | PM PM
+1220p . | lv Owensboro, Ky. {B} ar | 550p 935p
+255p . | ar Russellville {B} lv | 320p 710p
+---
+220p . | lv Hopkinsville {B} ar | 1240p 740p
+320p . | ar Russellville {B} lv | 1140 640p
+---
+325p 715 | lv Russellville {*} {fare .00,1.20} ar | 1045 640p
+340p 735 | Middletown {fare .35,.85} | 1030 625p
+355p 750 | Franklin {fare .55,.65} | 1015 610p
+427p 823 | Alonzo {fare .85,.30} | 944 534p
+455p 845 | ar Scottsville, Ky. {fare 1.20,.00} lv | 915 505p
+
+[table 3185] MAYSVILLE-FLEMINGSBURG-MOREHEAD-CANNEL CITY-CAMPTON
+at: 0.05 0.515 0.51 0.635
+company: Fraley Bus Lines
+date: 1947-06-01
+clock: Standard
+text: L. H. Fraley, Gen. Mgr., Morehead, Ky.
+▲ = Agency stations to which baggage may be checked.
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ READ DOWN / READ UP | AM PM PM
+300p 935 . | lv Maysville, Ky. {▲} {fare .00,2.40} ar | 930 235p .
+350p 1010 . | Flemingsburg {▲} {fare .55,2.15} | 850 150p .
+440p 1110 . | ar Morehead {▲} {fare 1.25,1.75} lv | 800 100p .
+450p 1115 500 | lv Morehead {▲} {fare 1.25,1.75} ar | 755 1245p 645p
+555p 1230p 555 | ar Sandy Hook {fare 1.70,1.30} lv | 645 1125 545p
+555p 1230p 555 | lv Sandy Hook {fare 1.70,1.30} ar | 645 1115 545p
+615p 1255p 615 | Wrigley {fare 1.85,1.10} | 625 1050 520p
+635p 115p 635 | ar West Liberty {▲} {fare 2.00,.90} lv | 610 1025 500p
+645p 115p 635 | lv West Liberty {▲} {fare 2.00,.90} ar | 610 1015 450p
+710p 150p 705 | Cannel City {fare 2.20,.60} | 545 945 420p
+735p 220p 735 | Hazel Green {fare 2.30,.30} | 520 920 355p
+755p 245p 800 | ar Campton, Ky. {▲} {fare 2.40,.00} lv | 500 900 330p
+
+[table 3186] GREENVILLE-PICKENS-WESTMINSTER
+at: 0.05 0.68 0.51 0.79
+company: Welborn Bus Lines
+date: 1948-01-15
+clock: Eastern Standard
+text: Norman Welborn, Mgr., Liberty 7, S.C.
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+note #2 = Saluda Dam Rd. to Easley
+note #3 = Via Hwy. 183 & 6 Mile
+note #5 = Saluda Dam Rd. to Easley
+note #7 = Via Hwy. 183 & 6 Mile
+note #9 = Saluda Dam Rd. to Easley
+note #11 = Saluda Dam Rd. to Easley
+PM PM PM PM AM AM | ^ READ DOWN / READ UP | AM AM AM AM PM PM
+530p 515p 400p 115p 1100 930 | lv Greenville, S.C. ar | 910 840 840 1100 200p 430p
+600p 545p 430p 145p 1130 1000 | Easley | 845 810 810 1030 130p 405p
+↓ 600p 445p 200p 1145 1015 | Pickens | 830 ↑ 755 1015 115p 350p
+610p 610p - 215p . 1030 | Liberty | - 800 740 1000 . 340p
+620p . - 225p . 1040 | Norris | - 750 . 950 . 330p
+625p . - 230p . 1045 | Central | - 745 . 945 . 325p
+635p . - 240p . 1055 | Clemson | - 735 . 935 . 315p
+650p . - 255p . 1110 | Seneca | - 720 . 920 . 300p
+↓ . 545p 310p . 1140 | Walhalla | 730 ↑ . ↑ . 230p
+705p . 600p 325p . 1125 | ar Westminster, S.C. lv | 715 700 . 900 . 245p
+[note] MISPRINT? Table 3186, sixth column read down: printed 1140 AM at Walhalla and 1125 AM at Westminster, the later station with the earlier time.
+[note] MISPRINT? Table 3186, sixth column read up: printed 230 PM at Walhalla and 245 PM at Westminster, the later station of the journey with the earlier time.
+
+[table 3187] WASHINGTON-ENGELHARD
+at: 0.515 0.28 0.97 0.385
+company: Engelhard-Washington Bus Line
+date: 1947-09-20
+clock: Eastern Standard
+text: Mrs. S. M. Gibbs, Owner, Engelhard, N.C.
+▲ = Agency stations.
+cols: - - | - -
+days: Dly Dly | Dly Dly
+[note] Connections at Washington with Carolina Trailways, Norfolk and Southern and Seashore Transp.
+PM PM | ^ READ DOWN / READ UP | AM PM
+530p 1200p | lv Washington, N.C. {▲} {fare .00,1.65} ar | 1015 415p
+545p 1215p | Inter. 91 & 92 {fare .25,1.40} | 1000 355p
+600p 1230p | Yeatesville {fare .40,1.25} | 920 335p
+620p 105p | Pantego {fare .55,1.10} | 905 305p
+630p 115p | Belhaven {▲} {fare .65,1.05} | 900 300p
+700p 145p | Scranton {fare 1.00,.70} | 815 220p
+730p 210p | Swan Quarter {fare 1.15,.50} | 755 200p
+800p 245p | New Holland {fare 1.40,.25} | 730 130p
+830p 315p | Lake Landing {fare 1.55,.25} | 715 125p
+845p 330p | ar Engelhard, N.C. {▲} {fare 1.65,.00} lv | 700 115p
+
+[table 3188] BELHAVEN-WASHINGTON
+at: 0.515 0.39 0.97 0.49
+company: Engelhard-Washington Bus Line
+date: 1947-09-20
+clock: Eastern Standard
+▲ = Agency stations.
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ READ DOWN / READ UP | PM PM
+400p 800 | lv Belhaven, N.C. {▲} {fare .00,.65} ar | 130p 1030p
+415p 810 | Sidney X Road {fare .25,.60} | 115p 1015p
+425p 825 | Ransomville {fare .25,.55} | 100p 1005p
+435p 830 | Gaylord's {fare .25,.45} | 1245p 955p
+445p 845 | Bayview {fare .35,.40} | 1240p 950p
+500p 900 | Bath {▲} {fare .40,.35} | 1230p 945p
+505p 905 | White Post {fare .45,.30} | 1220p 935p
+510p 910 | Midway Station {fare .50,.25} | 1215p 930p
+515p 915 | Douglas X Road {fare .55,.25} | 1210p 925p
+530p 930 | ar Washington, N.C. {▲} {fare .65,.00} lv | 1200p 915p
+
+[table 3190] GALAX-INDEPENDENCE-MARION
+at: 0.515 0.505 0.97 0.67
+company: Mountain Bus Line
+date: 1948-06-17
+clock: Eastern Standard (EST)
+text: W. R. Beaver, Owner, Marion, Virginia
+▲ = ? not explained
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM AM | ^ READ DOWN / READ UP | AM AM PM PM PM PM
+850p . 500p 200p 1230p 830 | lv Galax, Va. {▲} ar | 825 1135 145p 230p . 845p
+905p 540p 515p 215p 1245p 845 | Riverside Camp | 815 1120 130p 215p 540p 830p
+920p ↓ 525p ↓ 100p ↓ | ar Fries {▲} lv | 800 ↑ 115p ↑ 530p ↑
+. 600p . 235p . 905 | ar Independence {▲} lv | . 1100 . 155p . 815p
+. 610p . 245p . 915 | Bridle Creek | . 1045 . 145p . 800p
+. 615p . 250p . 920 | Parson's Serv. Station | . 1040 . 140p . 755p
+. 620p . 255p . 925 | Fox Creek | . 1035 . 135p . 750p
+. 625p . 305p . 935 | Mouth of Wilson {▲} | . 1025 . 130p . 740p
+. 630p . 310p . 940 | Volney | . 1015 . 125p . 730p
+. 635p . 315p . 945 | Grant | . 1005 . 120p . 720p
+. 640p . 325p . 955 | Troutdale {▲} | . 955 . 115p . 700p
+. 655p . 340p . 1005 | Sugar Grove | . 935 . 1255p . 650p
+. 710p . 355p . 1025 | Attoway | . 920 . 1240p . 640p
+. 715p . 400p . 1030 | ar Marion, Va. {▲} lv | . 910 . 1230p . 635p
+
+[table 3191] THREE WAY SERVICE STATION-SALTVILLE-MARION
+at: 0.515 0.675 0.97 0.81
+company: Mountain Bus Line
+date: 1948-06-17
+clock: Eastern Standard
+ExS = Daily except Sunday.
+○ (small raised circle) = Saturday and Sunday.
+cols: - - - - | - - - - -
+days: Dly Dly ○ ExS | ExS ○ ○ Dly Dly
+PM PM AM AM | ^ READ DOWN / READ UP | AM PM PM PM PM
+. 125p 945 730 | lv Three Way Serv. Sta., Va. ar | 1115 120p 530p 630p .
+615p 135p 955 740 | lv Broadford | 1105 115p 525p 620p 1030p
+620p 140p 1000 745 | North Holston | 1100 110p 520p 615p 1025p
+625p 145p 1005 750 | McCrady | 1055 105p 515p 610p 1020p
+630p 150p 1010 755 | ar Saltville lv | 1050 100p 510p 605p 1015p
+. 155p 1015 800 | lv Saltville ar | 1045 1255p 505p 600p .
+. 200p 1020 805 | Plasterco | 1040 1250p 500p 555p .
+. 205p 1025 810 | Quarry | 1035 1245p 455p 550p .
+. 215p 1035 820 | Lions Gap | 1025 1235p 450p 540p .
+. 225p 1045 830 | Chilhowie | 1015 1225p 445p 525p .
+. 230p 1050 835 | Seven Mile Ford | 1010 1220p 440p 520p .
+. 235p 1100 845 | ar Marion, Va. lv | 1000 1210p 430p 510p .
