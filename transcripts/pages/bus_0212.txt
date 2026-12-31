@@ -1,0 +1,177 @@
+format: 2
+page: bus_0212
+printed: 208
+kind: timetable
+company: Pacific Greyhound Lines
+
+[signs]
+◇ = Daily except Sundays and Holidays. (explained on page 207)
+S H = Sunday and Holidays. (SH; on table 344 explained on page 207 as Sundays and Holidays only)
+‡ = on table 344: Except Saturday, Sunday and Holidays (explained on page 207); on table 360: Daily except Saturdays, Sundays and Holidays.
+● = All schedules except these marked ● will make stop in San Francisco at Second and Folsom Streets, both inbound and outbound. (explained on page 207)
+♟ (small pawn or bell) = on table 344: Connecting schedules. (explained on page 207)
+f = Flag stop. (explained on page 207)
+OC = On call. (explained on page 207)
+# (between hour and minutes) = ? not explained
+▲ (before a station) = ? not explained
+↓ (long arrow down a column) = ? not explained
+↑ (long arrow up a column) = ? not explained
+↷ (bent arrow) = ? not explained
+↶ (bent arrow) = ? not explained
+
+[table 344] Stockton-Byron-Brentwood-Antioch-Pittsburg-Port Chicago-Martinez-Concord-Walnut Creek-Lafayette-Berkeley-Oakland-San Francisco
+at: 0.04 0.07 0.96 0.55
+date: 6-15-48
+reads: down
+cols: | 3783 3785 3787 3701 3703 3705 3707 3709 3711 3791 3713 3717 3715 3721 3719 3789 3723 3725 3727 3729 3731 3737 3793 3733 3735 3739 3689 3741 310 3795
+days: | Dly Dly Dly Dly ◇ Dly ◇ ◇ ‡ S_H ◇ ◇ S_H ◇ ◇ Dly Dly Dly Dly Dly Dly ◇ Dly S_H Dly Dly ◇ Dly Dly Dly
+note 3701,3727,3731,3739,310 = Via Willow Pass (printed sideways)
+note 3737 = At Pittsburg a bent arrow leads from this column to column 3731, Pittsburg 9 20
+note 3733 = At Walnut Creek a bent arrow leads from this column to column 3735, 10 29
+note 3703,3709,3717 = A bent arrow at Concord arrival leads into this column from the column before
+note 3711 = A bent arrow at Walnut Creek arrival leads into this column from the column before
+| ^ | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM ●AM AM AM AM AM AM AM ●AM AM AM AM AM AM PM ●AM
+| lv Los Angeles, Cal. {▲} | . . . . . . . . . . . . . . . . . . . . . . . . . . . . 930p .
+| lv Bakersfield {▲} | . . . . . . . . . . . . . . . . . . . . . . . . . . . . 120 .
+| lv Fresno {▲} | . . . . . . . . . . . . . . . . . . . . . . . . . . . . 445 .
+| ar Stockton {▲} | . . . . . . . . . . . . . . . . . . . . . . . . . . . . 850 .
+---
+| Run Numbers | . . . . . . . . . . . . . . . . . . . . . . . . . . . . [573] .
+---
+| lv Lodi | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+| lv Stockton {▲} | . . . . . . . . . . . . . . . . . . . . . . . . . . . . 935 .
+| lv Holt Junction | . . . . . . . . . . . . . . . . . . . . . . . . . . . . 950 .
+| lv Borden Junction | . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1007 .
+---
+| lv Byron | . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1011 .
+| lv Marsh Creek Park | . . . . . . . . . . . . . . . . . . . . . . . . . . . . ↓ .
+| lv Clayton | . . . . . . . . . . . . . . . . . . . . . . . . . . . . ↓ .
+---
+| lv Brentwood {▲} | . . . . . . . . . . . . . . . . . . . . . 830 . . . . . . 1028 .
+| lv Oakley {▲} | . . . . . . . . . . . . . . . . . . . . . 841 . . . . . . 1038 .
+| ar Antioch {▲} | . . . . . . . . . . . . . . . . . . . . . 855 . . . . . . #1052 .
+| lv Antioch {▲} | 1201 . . 520 . . 600 . . 610 . . . . . 700 . . 805 . . 900 900 . . 1005 . . 1100 1100
+---
+| lv Camp Stoneman | . 100 . . . . . . . . . . . . . . . . . . . . . . 930 . . 1030 . .
+---
+| ar Pittsburg {▲} | 1210 110 . 530 . . 610 . . 620 . . . . . 710 . . 815 . . 910 910 . 940 1015 . 1040 1110 1110
+---
+| lv Pittsburg {▲} | 1215 115 145 535 . 600 615 . . 625 645 . 655 . . 715 715 745 820 845 920 ↶ 915 . 945 1020 . 1045 1115 1115
+| lv Bella Vista {▲} | 1220 120 150 540 . 605 620 . . 630 650 . 700 . . 720 720 750 825 850 925 . 920 . 950 1025 . 1050 1120 1120
+| lv Nichols | 1225 125 155 ↓ . 610 625 . . 635 655 . 705 . . 725 725 755 ↓ 855 ↓ . 925 . 955 ↓ . 1055 ↓ 1125
+| ar Pt. Chicago {▲} | 1230 130 200 ↓ . 615 630 . . 640 700 . 710 . . 730 730 800 ↓ 900 ↓ . 930 . 1000 ↓ . 1100 ↓ 1130
+---
+| lv Pt. Chicago {▲} | ↓ ↓ ↓ ↓ . ↓ ↓ . . ↓ ↓ . ↓ . . 731 ↓ ↓ ↓ ↓ ↓ . 931 . ↓ ↓ . ↓ ↓ 1131
+| lv Avon | ↓ ↓ ↓ ↓ . ↓ ↓ . . ↓ ↓ . ↓ . . 739 ↓ ↓ ↓ ↓ ↓ . 939 . ↓ ↓ . ↓ ↓ 1139
+| lv Shell Refinery | ↓ ↓ ↓ ↓ . ↓ ↓ . . ↓ ↓ . ↓ . . f ↓ ↓ ↓ ↓ ↓ . f . ↓ ↓ . ↓ ↓ f
+| ar Martinez {▲} | ↓ ↓ ↓ ↓ . ↓ ↓ . . ↓ ↓ . ↓ . . 751 ↓ ↓ ↓ ↓ ↓ . 951 . ↓ ↓ . ↓ ↓ 1151
+| lv Martinez {▲} | ↓ ↓ ↓ ↓ . ↓ ↓ . . ↓ ↓ . ↓ . 705 753 ↓ ↓ ↓ ↓ ↓ . 953 . ↓ ↓ 1105 ↓ ↓ 1153
+| lv Pinole {▲} | ↓ ↓ ↓ ↓ . ↓ ↓ . . ↓ ↓ . ↓ . ↓ 821 ↓ ↓ ↓ ↓ ↓ . 1021 . ↓ ↓ ↓ ↓ ↓ 1221p
+| lv Richmond (23rd & McDon) {▲} | ↓ ↓ ↓ ↓ . ↓ ↓ . . ↓ ↓ . ↓ . ↓ 837 ↓ ↓ ↓ ↓ ↓ . 1035 . ↓ ↓ ↓ ↓ ↓ 1235p
+| lv El Cerrito {▲} | ↓ ↓ ↓ ↓ . ↓ ↓ . . ↓ ↓ . ↓ . ↓ ♟f ↓ ↓ ↓ ↓ ↓ . ♟f . ↓ ↓ ↓ ↓ ↓ ♟f
+| lv Albany {▲} | ↓ ↓ ↓ ↓ . ↓ ↓ . . ↓ ↓ . ↓ . ↓ ♟911 ↓ ↓ ↓ ↓ ↓ . ♟1106 . ↓ ↓ ↓ ↓ ↓ ♟106p
+| lv West Berkeley | ↓ ↓ ↓ ↓ . ↓ ↓ . . ↓ ↓ . ↓ . ↓ ♟915 ↓ ↓ ↓ ↓ ↓ . ♟1110 . ↓ ↓ ↓ ↓ ↓ ♟110p
+---
+| lv Pt. Chicago {▲} | 1231 131 201 ↓ . 616 631 . . 641 701 . 711 . ↓ ↓ 731 801 ↓ 901 ↓ . ↓ . 1001 ↓ ↓ 1101 ↓ ↓
+| lv Clyde | 1236 136 206 ↓ . 621 636 . . 646 706 . 716 . ↓ ↓ 736 806 ↓ 906 ↓ . ↓ . 1006 ↓ ↓ 1106 ↓ ↓
+| ar Concord {▲} | 1242 142 212 556 ↷ 627 642 ↷ . 652 712 ↷ 722 . ↓ ↓ 742 812 842 912 942 . ↓ . 1012 1042 ↓ 1112 1142 ↓
+---
+| lv Concord {▲} | 1245 145 215 600 615 630 645 645 . 655 715 715 725 . ↓ ↓ 745 815 845 915 945 . ↓ . 1015 1045 ↓ 1115 1145 ↓
+| lv Monument | 1251 151 221 606 621 636 651 651 . 701 721 721 731 . ↓ ↓ 751 821 851 921 951 . ↓ . 1021 1051 ↓ 1121 1151 ↓
+---
+| lv Danville | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ 705 ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ 1005 ↓ ↓ ↓ ↓ ↓ ↓
+| lv Alamo | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ 710 ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ 1010 ↓ ↓ ↓ ↓ ↓ ↓
+---
+| ar Walnut Creek {▲} | 1257 157 227 612 627 642 657 657 ↷ 707 727 727 737 727 ↓ ↓ 757 827 857 927 957 . ↓ 1024 1027 1057 ↓ 1127 1157 ↓
+---
+| lv Walnut Creek {▲} | 1259 159 229 614 629 644 659 659 659 709 729 729 739 729 ↓ ↓ 759 829 859 929 959 . ↓ ↷ 1029 1059 ↓ 1129 1159 ↓
+| lv Saranap | . . . . OC . . . . . . . . . ↓ ↓ . . . . . . ↓ . . . ↓ . . ↓
+| lv Acalanes Jct. | 103 203 233 618 633 648 703 703 703 713 733 733 743 733 728 ↓ 803 833 903 933 1003 . ↓ . 1033 1103 1128 1133 1203p ↓
+| lv Lafayette {▲} | 106 206 236 621 636 651 706 706 706 716 736 736 746 736 736 ↓ 806 836 906 936 1006 . ↓ . 1036 1106 1130 1136 1206p ↓
+| lv Orinda Corners | 114 214 244 629 644 659 714 714 714 724 744 744 754 744 744 ↓ 814 844 914 944 1014 . ↓ . 1044 1114 . 1144 1214p ↓
+| lv East Portal | 119 219 249 634 649 704 719 719 719 729 749 749 759 749 749 ↓ 819 849 919 949 1019 . ↓ . 1049 1119 . 1149 1219p ↓
+| ar Berkeley {▲} | . . . . . . . . . . . . . . 806 ↓ . . . . . . ↓ . . . . . . ↓
+---
+| lv Berkeley {▲} | . . . . . . . . . . . . . . 807 ♟920 . . . . . . ♟1115 . . . . . . ♟115p
+= Oakland, Cal.
+| lv College & Broadway {Oakland, Cal.} | f f f f f f f f f f f f f f . . f f f f f . . . f f . f f .
+| lv 38th & Broadway {Oakland, Cal.} | f f f f 700 f 728 f 728 f 758 758 f f . . f f f f f . . . f f . f f .
+| lv 20th & Broadway {Oakland, Cal.} | f f f f . f . f . f . . f f . . f f f f f . . . . f . f f .
+| ar Oakland Depot {▲} | 135 235 305 650 . 720 . 735 . 745 . . 815 805 822 ♟935 835 905 935 1005 1035 . ♟1130 . 1105 1135 . 1205p 1235p ♟130p
+---
+| lv Oakland Depot {▲} | 140 240 310 655 . 725 . 740 . 750 . . 820 . . . 840 910 940 1010 1040 . . . 1110 1140 . 1210p 1240p .
+| ar San Francisco (7th St.) {▲} | 205 305 335 720 725 750 755 805 755 815 825 825 845 . . 915 905 935 1005 1035 1105 . 1110 . 1135 1205p . 1235p 105p 110p
+| ar San Francisco (5th St.) {▲} | . . . . . . . . . . . . . . . . . . . . . . . . . . . . 115p .
+
+[table 359] San Francisco-Santa Cruz-Watsonville
+at: 0.03 0.55 0.43 0.76
+date: 6-15-48
+reads: down, up on the right
+cols: 282 274 278 272 270 276 | 275 271 273 279 277 2931
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+E = Bayshore Hwy., Brewster Ave. and Redwood City Depot.
+⁑ = 7th St. Depot.
+♟ = South San Francisco.
+PM PM PM PM AM AM | ^ Run Nos. | AM AM PM PM PM PM
+830p 530p 215p 1230p 1045 730 | lv San Francisco {⁑ = 7th Depot} ar | 955 1155 155p 450p 815p 1105p
+855p 555p 240p 1255p 1110 755 | lv San Francisco {♟ = South San Francisco} ar | 930 1130 130p 425p 750p 1049p
+E E E E E E | San Mateo | E E E E E E
+935p 620p 305p 118p 1135 820 | Redwood City | 907 1107 107p 402p 727p 1017p
+952p 637p 322p 137p 1152 837 | Palo Alto | 850 1050 1250p 345p 710p 1000p
+↓ 649p 334p 149p ↓ 849 | Mt. View | 834 1034 1234p ↑ 655p ↑
+↓ 654p 339p 154p ↓ 854 | Sunnyvale | 829 1029 1229p ↑ 650p ↑
+1018p 703p 348p 203p 1218p 903 | Cupertino | 820 1020 1220p 316p 641p 931p
+1027p 712p 357p 212p 1227p 912 | Saratoga | 811 1011 1211p 307p 632p 922p
+1036p 721p #406p #221p 1236p #921 | Los Gatos {#} | #753 953 1153 258p 613p 913p
+1115p 800p 445p 300p 115p 1005 | Camp Evers | 725 925 1125 220p 545p 835p
+1121p 805p 451p 306p 121p 1011 | Mt. Hermon | 718 908 1118 213p 538p 829p
+1125p 808p 455p 310p 125p 1015 | Felton | 714 904 1114 209p 534p 826p
+1130p 815p 500p 315p 130p 1015 | ar Santa Cruz {▲} lv | 710 910 1110 205p 530p 820p
+---
+1135p 915p 510p 320p . 1025 | lv Santa Cruz ar | . 850 1015 . 520p 803p
+1150p 930p 522p 335p . 1040 | Soquel | . 835 1000 . 505p 749p
+1205 945p 539p 350p . 1055 | Aptos | . 820 945 . 457p 741p
+1225 1005p 605p 410p . 1115 | ar Watsonville lv | . 800 926 . 437p 720p
+
+[table 360] San Francisco-Stinson Beach-Bolinas
+at: 0.43 0.55 0.96 0.80
+date: 6-15-48
+reads: down, up on the right
+cols: 2074 2842 2844 2846 2840 2850 | 2841 2021 2843 2845 2951 2847 2849
+days: ‡ Dly Dly S_H Dly S_H | ExS ⁑ Dly Dly S_H S_H Sun
+□ = On call to discharge passengers.
+△ = On call when agent at Stinson Beach notified 15 minutes before departure of schedule from Bolinas.
+♟ = Via connecting schedule. Connection made at Marin City for San Francisco.
+S H = Sunday and Holidays.
+‡ = Daily except Saturdays, Sundays and Holidays.
+⁑ = Daily except Sundays and Holidays.
+ExS = Daily except Sundays.
+PM PM PM AM AM AM | ^ Run Numbers | AM AM AM PM PM PM PM
+. 510p 115p 1140 815 725 | lv San Francisco, Cal. (7th St.) ar | 755 . 1146 450p 450p 740p 850p
+500p . . . . . | lv San Francisco (Sansome St.) ar | . 800 . . . . .
+520p 530p 135p 1200p 835 745 | lv Toll Plaza lv | 735 740 1126 430p 430p 720p 830p
+. . . . 840 . | lv Prospect Ave. lv | 730 . . . . 715p 825p
+529p 539p 144p 1209p . 754 | lv Sausalito lv | . 730 1117 421p 421p . .
+537p 545p 150p 1215p 850 800 | ar Marin City lv | 725 725 1111 415p 415p 710p 820p
+---
+↷ 546p 154p 1216p 851 801 | lv Marin City ar | 722 ↶ 1107 413p 414p 707p 817p
+. 548p 156p 1218p 853 803 | lv Tamalpais Valley lv | 720 . 1104 411p 412p 705p 815p
+. 558p 206p 1228p 903 813 | lv Dias Ranch lv | 710 . 1057 401p 402p 655p 805p
+. ↓ f f ↓ ↓ | lv Green Gulch lv | ↑ . f ↑ f ↑ ↑
+. ↓ 221p 1243p ↓ ↓ | lv Muir Beach lv | ↑ . 1042 ↑ 347p ↑ ↑
+. ↓ 236p 1258p ↓ ↓ | lv Steep Ravine lv | ↑ . 1027 ↑ 332p ↑ ↑
+. 607p ↓ ↓ 912 822 | lv Ridge Ave. lv | 701 . ↑ 352p ↑ 646p 756p
+. 609p ↓ ↓ 914 824 | lv Alpine Lodge lv | 659 . ↑ 350p ↑ 644p 754p
+. 619p ↓ ↓ 924 834 | lv Boot Jack lv | 649 . ↑ 340p ↑ 634p 744p
+. 622p ↓ ↓ 927 837 | lv Pan Toll lv | 646 . ↑ 337p ↑ 631p 741p
+. 626p ↓ ↓ 931 841 | lv White Gate Ranch lv | 642 . ↑ 333p ↑ 627p 737p
+. 632p 241p 103p 937 847 | ar Stinson Beach lv | 636 . 1022 327p 327p 621p 731p
+---
+. 633p 242p 104p 938 . | lv Stinson Beach ar | 635 . 1020 325p . 620p 730p
+. 641p 250p 112p 946 . | lv McKennan lv | 627 . 1013 318p . 612p 722p
+. 648p 256p 121p 955 . | ar Bolinas lv | 620 . 1005 310p . 605p 715p
+. □ □ □ □ . | ar R. C. A. Wireless Station lv | △ . △ △ . △ △
+note 2074 = A bent arrow at Marin City leads from this column to column 2842
+note 2021 = A bent arrow at Marin City leads into this column
+
+[note] MISPRINT? Table 359, No. 271 at Santa Cruz: printed 910 AM (read up), before Felton 904; meant 900 AM.
