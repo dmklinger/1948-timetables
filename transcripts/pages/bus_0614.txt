@@ -1,0 +1,202 @@
+format: 2
+page: bus_0614
+printed: 610
+kind: timetable
+company: T.N.M. & O. Coaches, Inc.; Grimes Motor Coaches
+
+[signs]
+x = Southwestern Greyhound Lines.
+(15) = Baygent Coaches.
+(1) = Central Texas Bus Lines.
+(2) = Southwestern Greyhound Lines.
+■ = ? not explained
+▲ = ? not explained
+♟ = ? not explained
+W = Wednesday only.
+↶ = ? not explained (curved arrow at Malone)
+f = ? not explained
+
+[note] Grimes Motor Coaches. Fred O. Grimes & Fred Grimes, Jr., Owners. P. O. Box 544, Hillsboro, Texas.
+[note] Lubbock-Post-Stamford-Eastland Division. Thru Buses-Lubbock-Eastland-Waco.
+
+[table 4061] Amarillo-Odessa-Marfa
+at: 0.05 0.12 0.49 0.29
+date: 6-15-48
+cols: 2 12 8 | 15 17 11
+days: Dly Dly Dly | Dly Dly Dly
+text: (x)—Southwestern Greyhound Lines. (15)—Baygent Coaches. (printed sideways left of the table)
+AM PM AM | ^ READ DOWN / READ UP | AM PM PM
+230 450p 1010 | lv Amarillo, Texas {▲} {fare .00} {fareb 5.25} ar | 110 105p 800p
+■300 ↓ 1145 | Canyon {▲} {fare .35} {fareb 4.95} | ■1228 1233p ■730p
+420 635p 1215p | Plainview {▲} {fare 1.40} {fareb 3.85} | 1102p 1110 615p
+525 735p 125p | ar Lubbock {▲} lv | 1000p 1000 515p
+---
+[701] [705] [703] | Run Numbers | [706] [702] [704]
+---
+630 840p 200p | lv Lubbock {▲} {fare 2.40} {fareb 2.85} ar | 955p 950 445p
+730 940p 300p | ar Brownfield {▲} {fare 3.20} {fareb 2.05} lv | 900p 855 350p
+815 1025p 345p | Seagraves {▲} {fare 3.70} {fareb 1.60} | 820p 815 310p
+840 1050p 410p | ar Seminole {▲} {fare 4.00} {fareb 1.25} lv | 755p 750 245p
+930 1135p 500p | Andrews {▲} {fare 4.60} {fareb .70} | 700p 700 200p
+1020 1220 550p | ar Odessa {▲} {fare 5.25} {fareb .00} lv | 615p 615 118p
+---
+1029 120 557p | lv Odessa {▲} {x} {fare 5.25} ar | 519p 400 106p
+1117 206 645p | ar Monahans {fare 5.95} lv | 433p 314 ↑
+1208p 252 736p | ar Pecos {x} {fare 6.95} lv | 347p 228 1137
+---
+1100 . 700p | lv Odessa {▲} {(15)} {fare 5.25} ar | 525p . 1050
+1144 . 744p | ar Crane {fare 5.85} lv | 435p . 1000
+1215p . 820p | ar McCamey {fare 6.25} lv | 400p . 925
+130p . 935p | ar Fort Stockton {fare 7.15} lv | 245p . 815
+300p . 1105p | ar Alpine {fare 8.55} lv | 115p . 645
+345p . 1150p | ar Marfa {(15)} {fare 9.05} lv | 1230p . 600
+
+[table 4062] Amarillo-Lubbock-Eastland-Waco
+at: 0.05 0.33 0.49 0.72
+date: 6-15-48
+cols: 12 8 4 16 | 17 11 15 1
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+note 12 rows Happy to Abernathy = Limited
+note 11 rows Happy to Abernathy = Limited
+PM AM AM PM | ^ READ DOWN / READ UP | PM PM AM AM
+440p 1000 615 930p | lv Amarillo, Tex. ar | 105p 800p 100 505
+- 1045 658 1010p | Canyon | 1233p 730p 1228 435
+- 1108 720 1033p | Happy | 1210p - 1205 410
+- 1132 745 1055p | Tulia | 1145 - 1140p 345
+635p 1215p 825 1130p | Plainview | 1110 615p 1102p 315
+- 1232p 843 1147p | Hale Center | 1053 - 1045p f
+- 1255p 905 1210 | Abernathy | 1030 - 1025p f
+735p 125p 935 1240 | ar Lubbock lv | 1000 515p 1000p 215
+---
+[1007] [1005] [1003] [1001] | Run Numbers | [1002] [1004] [1006] [1008]
+---
+800p 200p 1000 100 | lv Lubbock ar | 935 505p 950p 215
+↓ 225p 1025 125 | Slaton | ↑ 440p 925p 150
+↓ 240p 1040 140 | Southland | ↑ 425p 910p 135
+835p . . . | Wilson | 900 . . .
+910p 300p 1100 200 | ar Post lv | 825 405p 850p 115
+915p 300p 1100 200 | lv Post ar | 820 405p 850p 115
+1000p 350p 1150 250 | Clairmont | 730 315p 800p 1225
+1040p 430p 1230p 330 | Rotan | 650 235p 720p 1145p
+1055p 445p ↓ ↓ | Roby | 635 220p ↑ 1130p
+f f ↓ ↓ | McCauley | f f ↑ f
+1125p 515p 100p 400 | Hamlin | 605 150p 650p 1100p
+1155p 545p 130p 430 | ar Stamford lv | 535 120p 620p 1030p
+1155p 550p 135p 430 | lv Stamford ar | 530 120p 615p 1030p
+f f f f | Avoca | f f f f
+1220 615p 200p 455 | Lueders | 505 1255p 550p 1005p
+1250 645p 230p 520 | ar Albany lv | 435 1225p 520p 935p
+1255 710p 245p 535 | lv Albany ar | 425 1210p 510p 925p
+f f f f | Sedwick | f f f f
+115 730p 305p 555 | Moran | 405 1150 450p 905p
+155 810p 345p 635 | Cisco | 325 1110 410p 825p
+210 830p 400p 650 | ar Eastland lv | 310 1054 353p 810p
+---
+215 850p 410p 700 | lv Eastland {(1)} ar | 240 1044 330p 800p
+300 940p 500p 755 | ar De Leon {(1)} lv | 200 950 235p 705p
+325 1005p 525p 820 | ar Dublin {(1)} lv | 135 927 210p 640p
+↓ 1020p 545p 850 | ar Stephenville {(1)} lv | 115 908 130p 615p
+350 1050p 620p 920 | ar Hico {(1)} lv | 1245 839 100p 540p
+440 1140p 710p 1010 | ar Meridian {(1)} lv | 1159p 754 1210p 450p
+550 1245 815p 1115 | ar Waco {(1)} lv | 1045p 640 1050 345p
+---
+212 850p 405p 656 | lv Eastland {(2)} ar | 307 1054 353p .
+227 905p 420p 711 | ar Ranger {(2)} lv | 252 1039 338p .
+352 1030p 545p ↓ | ar Mineral Wells {(2)} lv | 127 914 213p .
+433 1100p 626p 835 | ar Weatherford {(2)} lv | 1246 817 132p .
+520 1147p 713p 922 | ar Ft. Worth {(2)} lv | 1159p 730 1245p .
+635 1247 828p 1028 | ar Dallas {(2)} lv | 1045p 615 1130 .
+---
+. 1137p . 759 | lv Albany {(2)} ar | 1236 1146 . 716p
+. 1209 . 831 | ar Breckenridge {(2)} lv | 1204 1114 . 644p
+. 130 . 952 | ar Mineral Wells {(2)} lv | 1043p 953 . 523p
+. 247 . 1120 | ar Ft. Worth {(2)} lv | 915p 825 . 355p
+. 402 . 1235p | ar Dallas, Tex. {(2)} lv | 800p 715 . 240p
+
+[table 4064] Italy-Frost-Mertens-Irene-Malone-Penelope-Leroy-Waco
+at: 0.51 0.11 0.97 0.43
+date: 1-1-48
+company: Grimes Motor Coaches
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+text: (1)—Hillsboro and Mexia Bus Line (closed doors between Waco and Elm Mott).
+text: Arrows beside the station names lead from Ar Malone and the Italy block to Lv Malone, and from the Waco block to Malone of the Mexia block.
+PM AM AM | ^ READ DOWN / READ UP | PM PM PM
+400p 850 750 | lv Hillsboro, Tex. {(1)} {fare .00} {fareb 1.00} {farec .50} ar | 100p 736p 808p
+418p 908 808 | lv Bynum {(1)} {fare .20} {fareb .80} {farec .30} lv | 1245p 718p 750p
+438p 927 815 | ar Malone {↶} {(1)} {fare .35} {fareb .65} {farec .15} lv | 1230p 658p 732p
+---
+327p . ↓ | lv Italy {fare .00} {fareb 1.05} {farec .50} ar | 146p . ↑
+347p . ↓ | Frost {fare .35} {fareb 1.05} {farec .45} | 123p . ↑
+358p . ↓ | Mertens {fare .35} {fareb 1.05} {farec .35} | 112p . ↑
+418p . ↓ | Irene {fare .45} {fareb .95} {farec .25} | 1246p . ↑
+438p 826 ↓ | lv Malone {↶} {fare .55} {fareb .75} {farec .00} lv | 1230p . 732p
+456p 850 . | Penelope {fare .60} {fareb .70} {farec .25} | 1210p . 712p
+508p 902 . | Byrome {fare .70} {fareb .65} {farec .35} | 1158 . 700p
+517p 911 . | Hoen {fare .90} {fareb .60} {farec .45} | 1149 . 651p
+526p 920 . | Leroy {fare .90} {fareb .40} {farec .55} | 1140 . 642p
+539p 933 . | Elm Mott {fare 1.05} {fareb .11} {farec .75} | 1127 . 629p
+545p 939 . | Lakeview {fare 1.05} {fareb .11} {farec .75} | 1121 . 623p
+558p 958 . | ar Waco {fare 1.05} {fareb .00} {farec .75} lv | 1058 . 600p
+---
+438p 927 . | lv Malone {↶} {(1)} {fare .35} {fareb .65} {farec .15} ar | 1230p 658p .
+556p 945 . | Hubbard {(1)} {fare .50} {fareb .50} {farec .00} | 1218p 640p .
+508p 957 . | Munger {(1)} {fare .60} {fareb .40} {farec .10} | 1205p 628p .
+515p 1007 . | Coolidge {(1)} {fare .75} {fareb .11} {farec .25} | 1155 618p .
+530p 1019 . | Tehuacana {(1)} {fare .85} {fareb .11} {farec .35} | 1145 606p .
+546p 1034 . | ar Mexia, Tex. {(1)} {fare 1.00} {fareb .00} {farec .50} lv | 1135 555p .
+[note] MISPRINT? Tables 4064 and 4065, Hubbard, afternoon column: printed 5 56 between Malone 4 38 and Munger 5 08; 4 56 is surely meant.
+
+[table 4065] Hillsboro-Malone-Hubbard-Coolidge-Mexia
+at: 0.51 0.42 0.97 0.57
+date: 1-1-48
+company: Grimes Motor Coaches (Hillsboro-Mexia Bus Line)
+cols: - - | - -
+days: Dly Dly | Dly Dly
+text: ▲—Agency stations to which baggage may be checked. ♟—No local passengers carried between Coolidge and Mexia.
+PM AM | ^ READ DOWN / READ UP | PM PM
+400p 850 | lv Hillsboro, Tex. {▲} {fare .00} {fareb 1.00} {farec .50} ar | 100p 736p
+418p 908 | Bynum {▲} {fare .20} {fareb .80} {farec .30} | 1245p 718p
+438p 927 | Malone {▲} {fare .35} {fareb .65} {farec .15} | 1230p 658p
+556p 945 | Hubbard {▲} {fare .50} {fareb .50} {farec .00} | 1218p 640p
+508p 957 | Munger {fare .60} {fareb .40} {farec .10} | 1205p 628p
+515p 1007 | Coolidge {▲} {♟} {fare .75} {♟} {farec .25} | 1155 618p
+530p 1019 | Tehuacana {♟} {fare .85} {♟} {farec .35} | 1145 606p
+546p 1034 | ar Mexia, Tex. {▲} {♟} {fare 1.00} {fareb .00} {farec .50} lv | 1135 555p
+
+[table 4066] Brownwood-Hamilton-Meridian-Hillsboro
+at: 0.51 0.56 0.97 0.70
+date: 1-1-48
+company: Grimes Motor Coaches
+cols: - - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+text: Closed doors will be operated between Zephyr and Brownwood.
+PM PM PM PM PM AM | ^ READ DOWN / READ UP | AM PM PM PM PM
+. 420p . . . . | lv Brownwood, Tex. {fare 2.60} {fareb .00} {farec 1.10} ar | . 256p . . .
+. 450p . . . . | Zephyr {fare 2.50} {fareb .25} {farec 1.00} | . 235p . . .
+. 515p . . . . | Priddy {fare 2.20} {fareb .60} {farec .60} | . 218p . . .
+. 527p . . . . | Indian Gap {fare 2.05} {fareb .75} {farec .45} | . 150p . . .
+. 530p . . . . | Pottsville {fare 1.90} {fareb 1.05} {farec .35} | . 144p . . .
+. 600p . . 630 . | Hamilton {fare 1.60} {fareb 1.20} {farec .00} | . 120p . . .
+. . . . 727 . | Cransfills Gap {fare 1.05} {fareb 1.55} {farec .60} | . 1230p . . .
+. . . . 804 . | Meridian {fare .85} {fareb 1.80} {farec .80} | . 1210p . . .
+616p . 400p 100p 907 730 | Whitney {fare .30} {fareb 2.30} {farec 1.30} | 735 1100 105p 356p 616p
+631p . 415p 120p 922 740 | Peoria {fare .25} {fareb 2.35} {farec 1.35} | 715 1045 1250p 341p 601p
+646p . 430p 130p 937 756 | ar Hillsboro, Tex. {fare .00} {fareb 2.60} {farec 1.60} lv | 700 1030 1235p 326p 556p
+[note] MISPRINT? Table 4066, fifth column read down (headed PM): 6 30 to 9 37 printed light; whether AM or PM is meant is not clear (Hamilton 6 30 follows the 6 00 PM arrival of the second column).
+
+[table 4067] Hillsboro-Whitney Dam-Aquilla-Waco
+at: 0.51 0.69 0.97 0.82
+date: 1-1-48
+company: Grimes Motor Coaches
+cols: - | -
+days: W | W
+text: Schedule to be run each Wednesday. W—Wednesday only. Closed doors will be operated between West and Waco.
+AM | ^ READ DOWN / UP | PM
+850 | lv Hillsboro {fare .00} {fareb 1.05} {farec .30} {fared .45} ar | 530p
+905 | lv Peoria {fare .25} {fareb .85} {farec .25} {fared .30} ar | 515p
+920 | lv Whitney {fare .30} {fareb .75} {farec .00} {fared .25} ar | 500p
+940 | lv Whitney Dam {fare .45} {fareb .65} {farec .25} {fared .00} ar | 440p
+1030 | lv Aquilla {fare .65} {fareb .65} {farec .40} {fared .40} ar | 350p
+1050 | lv West {fare .85} {fareb .11} {farec .65} {fared .45} ar | 330p
+1120 | ar Waco, Tex. {fare 1.05} {fareb .00} {farec .75} {fared .65} lv | 300p

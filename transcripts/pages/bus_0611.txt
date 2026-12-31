@@ -1,0 +1,156 @@
+format: 2
+page: bus_0611
+printed: 607
+kind: timetable
+company: T.-N. M. & O. Coaches, Inc.
+text: Standard Time
+text: Thru Air-Conditioned Buses - Oklahoma City-El Paso
+text: 4 Fast Direct Schedules -- Daily Via Wichita Falls and Lubbock
+text: Oklahoma City - West Coast Via Carlsbad Caverns
+
+[signs]
+(5) = Via Mid-Continent Coaches, Inc.
+♟ = Via Jordan Bus Co.
+P = Via Pacific Greyhound Lines.
+C = Carlsbad Cavern Coaches.
+(6) = Baum Bus Lines.
+‡ = M. K. & O. Trailways.
+x = Southwestern Geryhound.
+■ = Oklahoma Transp. Co.
+(CT) = Central Time.
+(MT) = Mountain Time.
+(PDST) = Pacific Time.
+▲ = ? not explained
+f = ? not explained
+
+[table 4052] Vernon-Carlsbad-El Paso
+at: 0.04 0.19 0.50 0.59
+date: 6-15-48
+clock: Standard; Central to Seminole; Mountain from Hobbs; Pacific at Los Angeles (PDST)
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ READ DOWN / READ UP | PM PM PM
+1230p 615 . | lv Oklahoma City {(5)} ar | 545p 1105p .
+200p 740 . | Chickasha {(5)} | 415p 940p .
+315p 900 . | Ft. Sill {(5)} | 252p 820p .
+335p 915 . | Lawton, Okla. {(5)} | 235p 810p .
+450p 1045 . | Frederick, Okla. {(5)} | 115p ↑ .
+535p 1140 . | ar Vernon, Tex. {(5)} lv | 1230p 535p .
+---
+720 900p 1050 | lv De Queen, Ark. {(6)} ar | . 700 715p
+815 950p 1155 | Broken Bow, Okla. {(6)} | . 605 623p
+840 1015p 1225p | ar Idabel {(6)} lv | . 545 600p
+---
+905 1050p 1230p | lv Idabel {♟} ar | 1045p 515 555p
+1015 1155p 145p | ar Hugo {♟} lv | 935p 405 445p
+1150 125 320p | ar Durant {♟} lv | 800p 230 310p
+125p 255 455p | ar Ardmore {♟} lv | 625p 100 130p
+400p 1000 800p | Comanche {♟} | 350p 910p 1140
+535p 1135 925p | Frederick, Okla. {♟} | 225p 740p 950
+620p 1220p 1010p | ar Vernon, Tex. {♟} lv | 140p 700p 900
+---
+[806] [804] [802] | Run Numbers | [801] [803] [805]
+---
+635p 100p 710 | lv Vernon {▲} {fare .00} {fareb 3.60} {farec 2.60} ar | 1145p 520p 1125p
+f f f | Lockett {fare .15} {fareb 3.45} {farec 2.45} | f f f
+700p 130p 735 | Thalia {▲} {fare .40} {fareb 3.20} {farec 2.20} | 1115 450p 1050p
+715p 145p 750 | Crowell {▲} {fare .60} {fareb 3.00} {farec 2.00} | 1100 435p 1040p
+805p 235p 845 | ar Paducah {▲} {fare 1.35} {fareb 2.25} {farec 1.30} lv | 1015 345p 955p
+805p 235p 848 | lv Paducah {▲} {fare 1.35} {fareb 2.25} {farec 1.30} ar | 1013 343p 953p
+848p 315p 930 | ar Matador {▲} {fare 2.00} {fareb 1.65} {farec .65} lv | 930 300p 910p
+900p 325p 941 | lv Matador {▲} {fare 2.00} {fareb 1.65} {farec .65} ar | 923 250p 858p
+945p 415p 1025 | ar Floydada {▲} {fare 2.60} {fareb 1.00} {farec .00} lv | 840 205p 815p
+945p 420p 1030 | lv Floydada {▲} {fare 2.60} {fareb 1.00} {farec .00} ar | 835 155p 815p
+↓ ↓ 1105 | Petersburg {fare 3.10} {fareb .75} {farec .50} | ↑ ↑ 750p
+f f ↓ | Cone {fare 2.85} {fareb .80} {farec .25} | f f ↑
+1015p 450p ↓ | ar Ralls {▲} {fare 3.10} {fareb .55} {farec .50} lv | 805 120p ↑
+1015p 450p ↓ | lv Ralls {▲} {fare 3.10} {fareb .55} {farec .50} ar | 805 120p ↑
+1028p 503p ↓ | Lorenzo {▲} {fare 3.25} {fareb .40} {farec .65} | 750 105p ↑
+1040p 515p 1135 | Idalou {▲} {fare 3.45} {fareb .25} {farec .85} | 735 1250p 720p
+1100p 535p 1155 | ar Lubbock {▲} {fare 3.60} {fareb .00} {farec 1.00} lv | 715 1230p 700p
+---
+[307] [305] [303] | Run Numbers | [308] [302] [304]
+---
+1135p 545p 1230p | lv Lubbock {▲} {fare 3.60} {fareb .00} {farec 1.00} ar | 500 955 605p
+1235 645p 130p | Brownfield {▲} {fare 4.40} {fareb .80} {farec 1.80} | 400 900 505p
+110 720p 205p | Seagraves {▲} {fare 4.90} {fareb 1.30} {farec 2.30} | 325 825 430p
+135 745p 230p | ar Seminole {▲} {fare 5.20} {fareb 1.10} {farec 2.60} lv | 300 800 405p
+135 745p 235p | lv Seminole, Tex. {▲} {(CT)} {fare 5.20} {fareb 1.60} {farec 2.60} ar | 300 745 400p
+115 730p 215p | ar Hobbs, N.M. {▲} {(MT)} {fare 5.60} {fareb 2.20} {farec 3.20} lv | 115 600 220p
+120 735p 225p | lv Hobbs {▲} {fare 5.60} {fareb 2.20} {farec 3.20} ar | 105 550 210p
+245 900p 355p | ar Carlsbad {▲} {fare 7.05} {fareb 3.65} {farec 4.65} lv | 1140p 425 1245p
+---
+255 915p 415p | lv Carlsbad, N.M. {C} ar | 1130p 415 1215p
+645 1245 800p | ar El Paso, Tex. {C} lv | 745p 1230 830
+---
+730 115 900p | lv El Paso, Tex. {(MT)} {P} ar | 735p 1150p 450
+620 1225 615p | ar Los Angeles {(PDST)} {P} lv | 1030p 100 800
+
+[table 4053] Oklahoma City-El Paso-Los Angeles
+at: 0.51 0.20 0.96 0.61
+date: 6-15-48
+clock: Standard; Central to Seminole; Mountain from Hobbs; Pacific at Los Angeles (PDST)
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ READ DOWN / READ UP | AM AM PM AM
+x945p x600p x930 x500 | lv St. Louis, Mo. ar | ‡540 x1002 x423p x1229
+x452 x130 x528p x1227p | Springfield, Mo. | ‡1032p x243 x825 x442p
+x711 x330 x744p x242p | Joplin, Mo. | ‡803p x1244 x557 x227p
+x1215p x800 ‡100 x800p | Tulsa, Okla. | x240p x755p x125 x940
+x410p x1155 ‡445 x1155p | ar Oklanoma City lv | x1045 x400p x930p x545
+---
+505p 130p 715 110 | lv Oklahoma City {■} ar | 1005 310p 815p 500
+630p 250p 840 220 | lv Chickasha {■} ar | 847 145p 650p 352
+810p 425p 1015 410 | lv Lawton, Okla. {■} ar | 719 1210p 510p 150
+940p 550p 1145 530 | ar Wichita Falls, Tex. {■} lv | 600 1045 345p 1230
+---
+[208] [206] [204] [202] | Run Numbers | [207] [201] [203] [205]
+---
+1105p 605p 1210p 600 | lv Wichita Falls, Tex. {fare .00} {fareb 4.40} {farec 7.30} ar | 550 1030 330p 1215
+1125p 625p 1230p 620 | Holliday {fare .30} {fareb 4.10} {farec 7.30} | 535 1010 310p 1153p
+1135p 635p 1240p 630 | Mankins {fare .40} {fareb 4.00} {farec 7.30} | 525 1000 300p 1144p
+1145p 645p 1250p 640 | Dundee {fare .55} {fareb 3.85} {farec 7.30} | 515 950 250p 1135p
+1210 715p 120p 710 | ar Seymour {fare 1.00} {fareb 3.40} {farec 7.05} lv | 450 920 220p 1105p
+1225 730p 125p 725 | lv Seymour {fare 1.00} {fareb 3.40} {farec 7.05} | 448 915 215p 1100p
+1238 743p 138p 738 | Red Springs {fare 1.25} {fareb 3.05} {farec 6.70} | 435 902 202p 1048p
+f f f f | Vera {fare 1.50} {fareb 2.90} {farec 6.55} | f f f f
+110 813p 210p 810 | lv Benjamin {fare 1.70} {fareb 2.70} {farec 6.35} ar | 403 830 130p 1018p
+155 855p 253p 853 | Guthrie {fare 2.40} {fareb 2.00} {farec 5.65} | 320 745 1245p 935p
+240 936p 335p 940 | ar Dickens {fare 3.10} {fareb 1.35} {farec 5.00} lv | 240 705 1205p 855p
+240 940p 347p 950 | lv Dickens {fare 3.10} {fareb 1.35} {farec 5.00} ar | 240 650 1150 844p
+f f f f | McAdoo Jct. {fare 3.50} {fareb 1.05} {farec 4.70} | f f f f
+315 1012p 422p 1025 | Crosbyton {fare 3.75} {fareb .80} {farec 4.45} | 208 620 1120 813p
+330 1024p 435p 1040 | Ralls {fare 4.00} {fareb .55} {farec 4.20} | 155 607 1107 800p
+342 1036p 447p 1052 | Lorenzo {fare 4.25} {fareb .40} {farec 4.05} | 144 554 1054 747p
+354 1047p 458p 1104 | Idalou {fare 4.30} {fareb .25} {farec 3.90} | 132 542 1042 735p
+410 1105p 515p 1120 | ar Lubbock {fare 4.40} {fareb .00} {farec 3.65} lv | 115 525 1025 715p
+---
+[301] [307] [305] [303] | Run Numbers | [306] [308] [302] [304]
+---
+545 1135p 545p 1230p | lv Lubbock {fare 4.40} {fareb .00} {farec 3.65} ar | 1250 500 955 605p
+f f f f | Wolforth {fare 4.65} {fareb .25} {farec 3.45} | f f f f
+615 1205 617p 102p | Ropesville {fare 4.85} {fareb .45} {farec 3.20} | 1220 425 925 533p
+625 1215 627p 112p | Meadow {fare 5.00} {fareb .60} {farec 3.05} | 1210 415 915 523p
+640 1235 645p 130p | ar Brownfield {fare 5.20} {fareb .80} {farec 2.85} lv | 1155p 400 900 505p
+640 1235 645p 130p | lv Brownfield {fare 5.20} {fareb .80} {farec 2.85} ar | 1155p 400 900 505p
+f f f f | Wellman {fare 5.25} {fareb 1.05} {farec 2.65} | f f f f
+715 110 720p 205p | Seagraves {fare 5.25} {fareb 1.30} {farec 2.35} | 1125p 325 825 430p
+740 135 745p 230p | ar Seminole {fare 5.25} {fareb 1.60} {farec 2.05} lv | 1100p 300 800 405p
+750 135 745p 235p | lv Seminole, Tex. {(CT)} {fare 5.25} {fareb 1.60} {farec 2.05} ar | 1055p 300 745 400p
+730 115 730p 215p | ar Hobbs, N.M. {(MT)} {fare 5.85} {fareb 2.20} {farec 1.45} lv | 915p 115 600 220p
+740 120 735p 225p | lv Hobbs {fare 5.85} {fareb 2.20} {farec 1.45} ar | 910p 105 550 210p
+905 245 900p 355p | ar Carlsbad {fare 7.30} {fareb 3.65} {farec .00} lv | 745p 1140p 425 1245p
+---
+915 255 915p 415p | lv Carlsbad {C} ar | 730p 1130p 415 1215p
+945 325 945p 445p | ar Whites City {C} lv | 700p 1100p 345 1145
+1045 ↓ ↓ ↓ | ar Carlsbad Caverns {C} lv | ↑ ↑ ↑ 1201p
+100p 645 1245 800p | ar El Paso, Tex. {(MT)} {C} lv | 345p 745p 1230 830
+---
+130p 730 115 900p | lv El Paso, Tex. {(MT)} {P} ar | 320p 735p 1150p 450
+1008p 348p 913 508 | ar Tucson, Ariz. {(MT)} {P} lv | 720 1140 335p 955p
+1214 740p 1255p 744 | ar Phoenix, Ariz. {(MT)} {P} lv | 305 905 1215p 625p
+1030 620 1225 615p | ar Los Angeles {(PDST)} {P} lv | 400p 1030p 100 800
+
+[note] MISPRINT? Table 4053, column 304 read up: Carlsbad Caverns printed 12 01 (bold) below Whites City 11 45; the order of the stations and these two figures do not agree in time.
+
+[skipped] route map: Oklahoma City, Vernon, Wichita Falls, Lubbock, Carlsbad Caverns, El Paso, Phoenix

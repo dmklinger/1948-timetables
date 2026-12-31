@@ -1,0 +1,165 @@
+format: 2
+page: bus_0612
+printed: 608
+kind: timetable
+company: T. N. M. & O. Coaches, Inc.
+
+[signs]
+x = Southwestern Greyhound Lines.
+(8) = Via Kerrville Bus Co.
+(12) = Via Panhandle Trailways.
+(a) = Connecting carriers.
+(4) = New Mexico Transp. Co.
+P = Pacific Grey. Lines.
+S = Santa Fe Trailways.
+(1) = Continental Trailways.
+● = Continental Trailways.
+(D) = Denver-Colorado Springs-Pueblo Motor Way, Inc.
+■ = Highway Stop Only.
+(16) = Via Union Bus Lines.
+♟ = Connections made at Big Springs.
+▲ = ? not explained
+↷ = ? not explained (curved stroke before the time)
+f = ? not explained
+
+[table 4054] Denver-Amarillo-Lubbock-San Angelo-Fredericksburg-Austin
+at: 0.25 0.07 0.97 0.64
+date: 6-15-48
+cols: - - - - - - - - - | - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: ■—Stops at station on highway only. ♟—Connections made at Big Springs. (16)—Via Union Bus Lines. (printed sideways in column 9 up)
+PM PM PM PM AM AM PM AM PM | ^ READ DOWN / READ UP | PM PM PM PM PM PM AM AM PM
+240p . . . 830 . . . . | lv Liberal, Kan. {(12)} ar | 105p . . . 1159p . . . .
+↓ . . . ↓ . . . 600p | lv Guymon {(12)} ar | ↑ . . . ↑ . . . 430p
+↓ . 310p . 1135 830 . 340 ↓ | lv Pampa, Tex. {(12)} ar | 930 . 440p 650p ↑ 1110p . 530 ↑
+600p . 310p . 1140 ↓ . 345 945p | lv Borger {(12)} ar | 950 . 440p ↑ 840p ↑ 125 520 100p
+720p . 440p . 100p 1000 . 500 1115p | ar Amarillo, Tex. {(12)} lv | 830 . 310p 525p 720p 945p 1155p 400 1135
+---
+730 . . . 1100p . 630p . 100p | lv Denver, Colo. {x} ar | 733p 1153p . . . 646 . 1253p .
+1038 . . . 208 . 938p . 408p | lv Pueblo {x} ar | 425p 845p . . . 338 . 945 .
+203p . . . 545 . 115 . 800p | lv Raton, N. Mex. {x} ar | 1218p 518p . . . 1218 . 614 .
+817p . . . 1213p . 714 . 159 | ar Amarillo, Texas {x} lv | 815 115p . . . 815p . 215 .
+---
+800 . . . 1100p . 515p 230p ↓ | lv Denver, Colo. {(D)} ar | 1145p ↑ . 430 . . . 115p 425p
+1140 . . . 155 . 835p 615p ↓ | lv Pueblo {S} {(D)} ar | 815p ↑ . 115 . . . 955 100p
+315p . . . 500 . 1155p 945p ↓ | lv Lamar, Colo. {S} {(1)} ar | 410p ↑ . 947p . . . 605 925p
+935p . . . 1125 . 550 340 ↓ | ar Amarillo {(1)} lv | 1210p ↑ . 550p . . . 205 510
+---
+[16] [14] [12] [18] [10] [8] [6] [4] [2] | Run Numbers | [3] [17] [5] [7] [9] [11] [13] [15] [1]
+---
+930p 645p 450p 240p 115p 1010 718 625 230 | lv Amarillo (Grey. Sta.) {▲} {fare 6.30} {fareb 4.80} {farec .00} {fared 2.40} ar | 755 105p 245p 425p 705p 800p 1025p 110 515
+940p 635p 440p 230p 100p 1000 705 615 220 | lv Trailways Station {fare 6.30} {fareb 4.80} {farec .00} {fared 2.40} ar | 800 115p 235p 415p 715p 810p 1015p 100 505
+1010p 710p ↓ 310p 145p 1040 ↓ 655 ■300 | ar Canyon {▲} {fare 6.00} {fareb 4.50} {farec .35} {fared 2.10} lv | 725 1235p ■205p 345p 635p ■730p 947p 1230 ■435
+1010p 710p - 315p 150p 1045 - 658 ■300 | lv Canyon {▲} {fare 6.00} {fareb 4.50} {farec .35} {fared 2.10} ar | 723 1233p ■205p 340p 630p ■730p 945p 1228 ■435
+1033p 735p - 340p 215p 1108 - 720 323 | Happy {▲} {fare 5.60} {fareb 4.10} {farec .70} {fared 1.70} | 700 1210p - 317p 607p - 923p 1205 410
+1055p 803p - 403p 238p 1130 - 743 345 | ar Tulia {▲} {fare 5.30} {fareb 3.80} {farec 1.00} {fared 1.40} lv | 635 1145 - 252p 542p - 900p 1142p 345
+1055p 805p - 405p 240p 1132 - 745 345 | lv Tulia {▲} {fare 5.30} {fareb 3.80} {farec 1.00} {fared 1.40} ar | 635 1145 - 250p 540p - 900p 1140p 345
+1108p 818p - 418p 253p 1145 - 758 358 | Kress {▲} {fare 5.10} {fareb 3.60} {farec 1.25} {fared 1.20} | f 1132 - 237p 527p - 847p 1127p f
+1125p 837p 630p 435p 310p 1202p 858 815 415 | ar Plainview {▲} {fare 4.90} {fareb 3.40} {farec 1.40} {fared 1.00} lv | 605 1115 1255p 220p 510p 620p 830p 1110p 315
+1130p 845p 635p 440p 320p 1215p 900 825 420 | lv Plainview {▲} {fare 4.90} {fareb 3.40} {farec 1.40} {fared 1.00} ar | 600 1110 1250p 210p 500p 615p 825p 1102p 315
+1147p 905p ↓ 457p 337p 1232p ↓ 843 437 | Hale Center {▲} {fare 4.65} {fareb 3.15} {farec 1.65} {fared .75} | f 1053 ↑ 153p 443p ↑ 808p 1045p f
+1210 930p ↓ 520p 400p 1255p ↓ 905 500 | Abernathy {▲} {fare 4.30} {fareb 2.80} {farec 2.00} {fared .40} | f 1030 ↑ 130p 420p ↑ 745p 1025p f
+f f ↓ f f f ↓ f f | Monroe {fare 4.15} {fareb 2.65} {farec 2.20} {fared .25} | f f ↑ f f ↑ f f f
+1240 1000p 735p 545p 430p 125p 1000 935 ↷525 | ar Lubbock {▲} {fare 3.90} {fareb 2.40} {farec 2.40} {fared .00} lv | 500 1000 1150 100p 350p 515p 715p 1000p ↷215
+---
+[101] . [107] [111] . [105] [103] [113] [109] | Run Numbers | [102] [114] [104] . . [110] [106] [108] [112]
+---
+100 . 815p 615p . 200p 1005 630 540 | lv Lubbock {▲} {fare 3.90} {fareb 2.40} {farec 2.40} {fared .00} ar | 455 725 1110 . . 500p 625p 950p 1235
+125 . 840p 640p . 225p 1030 655 605 | Slaton {▲} {fare 3.60} {fareb 2.10} {farec 2.70} {fared .30} | 430 700 1040 . . 435p 600p 925p 1210
+140 . 855p 655p . 240p 1045 . 620 | Southland {▲} {fare 3.50} {fareb 2.00} {farec 2.85} {fared .45} | 415 . 1025 . . 420p 545p 900p 1155p
+200 . 915p 715p . 300p 1105 . 640 | Post {▲} {fare 3.10} {fareb 1.60} {farec 3.20} {fared .80} | 355 . 1010 . . 400p 525p 850p 1135p
+218 . 933p 733p . 318p 1123 . 658 | Justiceburg {fare 2.80} {fareb 1.30} {farec 3.50} {fared 1.10} | 337 . 952 . . 342p 507p 832p 1117p
+236 . 951p 751p . 336p 1141 . 716 | Dermott {fare 2.50} {fareb 1.00} {farec 3.90} {fared 1.50} | 319 . 934 . . 324p 449p 814p 1059p
+250 . 1005p 805p . 350p 1155 . 730 | ar Snyder {▲} {fare 2.25} {fareb .75} {farec 4.05} {fared 1.65} lv | 305 . 920 . . 310p 435p 800p 1045p
+255 . 1015p 815p . 400p 1201p . 735 | lv Snyder {▲} {fare 2.25} {fareb .75} {farec 4.05} {fared 1.65} ar | 302 . 912 . . 302p 427p 752p 1037p
+312 . 1032p 832p . 417p 1217p . 752 | Hermleigh {▲} {fare 2.00} {fareb .50} {farec 4.30} {fared 1.90} | 245 . 855 . . 245p 410p 735p 1020p
+321 . 1041p 841p . 426p 1227p . 801 | Inadale {fare 1.90} {fareb .40} {farec 4.45} {fared 2.05} | 236 . 846 . . 236p 401p 726p 1011p
+334 . 1054p 854p . 439p 1240p . 814 | Roscoe {▲} {fare 1.75} {fareb .25} {farec 4.60} {fared 2.20} | 223 . 833 . . 223p 348p 713p 958p
+347 . 1107p 907p . 452p 1253p . 827 | ar Sweetwater {▲} {fare 1.50} {fareb .00} {farec 4.80} {fared 2.40} lv | 210 . 820 . . 210p 335p 700p 945p
+355 . 1120p . . 500p 105p . . | lv Sweetwater {▲} {fare 1.50} {fareb .00} {farec 4.80} {fared 2.40} ar | 200 . 810 . . . 325p 640p .
+432 . 1157p . . 537p 142p . . | Blackwell {▲} {fare .95} {fareb .60} {farec 5.40} {fared 3.00} | 123 . 733 . . . 248p 603p .
+451 . 1216 . . 556p 201p . . | Bronte {▲} {fare .65} {fareb .90} {farec 5.70} {fared 3.30} | 104 . 714 . . . 229p 544p .
+501 . 1226 . . 606p 211p . . | Tennison {fare .45} {fareb 1.10} {farec 5.90} {fared 3.50} | 1254 . 704 . . . 219p 534p .
+535 . 100 . . 640p 245p . . | ar San Angelo, Tex. {▲} {fare .00} {fareb 1.50} {farec 6.30} {fared 3.90} lv | 1220 . 630 . . . 145p 500p .
+---
+↓ . 800p . . ↓ 1230p . ↷530 | lv Lubbock {▲} ar | ↑ . 1140 . . . 700p ↑ ↷210
+↓ . 845p . . ↓ 115p . 615 | Tahoka | ↑ . 1055 . . . 615p ↑ 128
+↓ . 905p . . ↓ 135p . 635 | O'Donnell | ↑ . 1030 . . . 555p ↑ 110
+↓ . 930p . . ↓ 200p . 700 | Lamesa | ↑ . 950 . . . 519p ↑ 1240
+↓ . 1010p . . ↓ 245p . 740 | Ackerly | ↑ . 920 . . . 450p ↑ 1210
+↓ . 1055p . . ↓ 335p . 820 | ar Big Spring {▲} lv | ↑ . 840 . . . 410p ↑ 1130p
+↓ . . . . ↓ . . 915 | lv Big Spring ar | ↑ . . . . . . ↑ 1130p
+↓ . . . . ↓ . . 1130 | ar San Angelo lv | ↑ . . . . . . ↑ 925p
+---
+615 . 120 . . 650p 250p . . | lv San Angelo, Tex. {(8)} ar | 1215 . 610 . . . 125p 445p 850p
+800 . 310 . . 845p 445p . ♟1240p | ar Brady {(8)} lv | 1025p . 420 . . . 1110 250p 655p
+↓ . ↓ . . ↓ ↓ . ↓ | ar Kerrville {(8)} lv | ↑ . ↑ . . . ↑ ↑ ↑
+955 . 505 . . 1045p 635p . 255p | ar Fredericksburg {(8)} lv | 845p . 230 . . . 905 1250p 440p
+---
+1000 . 510 . . 1050p 700p . 305p | lv Fredericksburg {(8)} ar | 840p . 230 . . . 855 1225p 430p
+1155 . 700 . . 1245 900p . 505p | ar San Antonio {(8)} lv | 645p . 1240 . . . 700 1030 230p
+---
+1000 . . . . 1050p 640p . 310p | lv Fredericksburg {(8)} ar | 840p . . . . . 835 1235p 400p
+1210p . . . . 1255 845p . 515p | ar Austin {(8)} lv | 630p . . . . . 630 1030 155p
+---
+1215p . x830 ●815 . x200 . ●540p ●530p | lv San Antonio {(a)} ar | ●430p x558p x1237 ●921p . . ●509 1232p x220p
+438p . x1253p 1202p . x608 . 1000p ●914p | ar Corpus Christi, Tex. {(a)} lv | 1245p x135p x820p ●548p . . ●100 ●845 x1005
+---
+200p . 830 . . 530 1230 . 545p | lv San Antonio, Tex. {(16)} ar | 450p . 945p 955p . . 545 530 115p
+510p . 1135 . . 840 340 . 850p | ar Alice {(16)} lv | 140p . 645p 715p . . 240 230 1000
+735p . 220p . . 1105 610 . ↓ | ar Edinburg {(16)} lv | 1045 . 415p ↑ . . ↑ 1140p 740
+800p . 250p . . 1125 630 . ↓ | ar McAllen {(16)} lv | 1020 . 350p ↑ . . ↑ 1115p 720
+915p . 415p . . 1245p 745 . 1159p | ar Harlingen {(16)} lv | 855 . 225p 340p . . 1055p 955p 625
+1010p . 515p . . 140p 840 . . | ar Brownsville, Tex. {(16)} lv | 800 . 130p 245p . . 1000p 900p 530
+
+[note] MISPRINT? Table 4054, run 1 read up: Lamar, Colo. 9 25 printed bold (PM) between Amarillo 5 10 and Pueblo 1 00 (PM); 9 25 AM is surely meant.
+
+[table 4055] Amarillo-Sweetwater-Abilene
+at: 0.03 0.64 0.49 0.80
+date: 6-15-48
+cols: 16 12 18 8 6 2 | 11 13 15 1 3 5
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+PM PM PM AM AM AM | ^ READ DOWN / READ UP | PM PM AM AM AM PM
+930p 440p 230p 1000 705 220 | lv Amarillo {▲} {fare .00} {fareb 2.40} ar | 800p 1015p 100 505 755 235p
+1010p ↓ 315p 1045 ↓ ■300 | Canyon {▲} {fare .35} {fareb 2.10} | ■730p 945p 1228 ■435 723 ■205p
+1125p 630p 435p 1202p 858 415 | ar Plainview {▲} {fare 1.40} {fareb 1.00} lv | 620p 830p 1110p 315 605 1255p
+1130p 635p 440p 1215p 900 420 | lv Plainview {▲} {fare 1.40} {fareb 1.00} ar | 615p 825p 1102p 315 600 1250p
+1240 735p 545p 125p 1000 525 | ar Lubbock {▲} {fare 2.40} {fareb .00} lv | 515p 715p 1000p 215 500 1150
+---
+[101] [107] [111] [105] [103] [109] | Run Numbers | [110] [106] [108] [112] [102] [104]
+---
+100 815p 615p 200p 1005 540 | lv Lubbock {▲} {fare 2.40} {fareb .00} ar | 500p 625p 950p 1235 455 1110
+255 1015p 815p 400p 1201p 735 | lv Snyder {▲} {fare 4.05} {fareb 1.65} ar | 302p 427p 752p 1037p 302 912
+347 1107p 907p 452p 1253p 827 | ar Sweetwater {▲} {fare 4.80} {fareb 2.40} lv | 210p 335p 700p 945p 210 820
+---
+353 1119p 922p 540p 1255p . | lv Sweetwater {x} ar | 204p . 656p 936p 117 617
+454 1220 1023p 648p 203p . | ar Abilene, Tex. {x} lv | 1256p . 555p 835p 1216 509
+
+[table 4056] Lubbock-Dickens-Spur-Stamford
+at: 0.49 0.64 0.97 0.80
+date: 6-15-48
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ DOWN / UP | AM PM
+1230p 745 | lv Lubbock, Texas {▲} {fare .00} {fareb 1.35} {farec 1.45} {fared 2.60} {faree 2.90} ar | 1135 500p
+1250p 805 | Idalou {▲} {fare .25} {fareb 1.15} {farec 1.25} {fared 2.40} {faree 2.90} | 1117 440p
+105p 820 | Lorenzo {▲} {fare .40} {fareb .95} {farec 1.10} {fared 2.25} {faree 2.85} | 1105 425p
+120p 835 | Ralls {▲} {fare .55} {fareb .75} {farec .90} {fared 2.05} {faree 2.70} | 1050 410p
+135p 850 | Crosbyton {▲} {fare .80} {fareb .60} {farec .70} {fared 1.85} {faree 2.50} | 1035 355p
+205p 924 | ar Dickens {▲} {fare 1.35} {fareb .00} {farec .25} {fared 1.35} {faree 2.00} lv | 1000 315p
+---
+[1504] [1502] | Run Numbers | [1501] [1503]
+---
+225p 945 | lv Dickens {▲} {fare 1.35} {fareb .00} {farec .25} {fared 1.35} {faree 2.00} ar | 935 215p
+240p 1000 | ar Spur {▲} {fare 1.45} {fareb .25} {farec .00} {fared 1.15} {faree 1.80} lv | 920 200p
+245p . | lv Spur {▲} {fare 1.45} {fareb .25} {farec .00} {fared 1.15} {faree 1.80} ar | 915 .
+305p . | Girard {▲} {fare 1.75} {fareb .50} {farec .30} {fared .85} {faree 1.50} | 850 .
+320p . | Jayton {▲} {fare 1.95} {fareb .70} {farec .50} {fared .65} {faree 1.30} | 835 .
+330p . | Peacock {fare 2.25} {fareb 1.00} {farec .80} {fared .35} {faree 1.00} | 825 .
+345p . | Swenson {fare 2.40} {fareb 1.20} {farec 1.00} {fared .25} {faree .80} | 815 .
+357p . | ar Aspermont {▲} {fare 2.60} {fareb 1.35} {farec 1.15} {fared .00} {faree .65} lv | 800 .
+402p . | lv Aspermont {▲} {fare 2.60} {fareb 1.35} {farec 1.15} {fared .00} {faree .65} ar | 755 .
+430p . | Sagerton {fare 2.90} {fareb 1.70} {farec 1.50} {fared .35} {faree .30} | 734 .
+450p . | ar Stamford, Texas {▲} {fare 2.90} {fareb 2.05} {farec 1.80} {fared .65} {faree .00} lv | 710 .
+
+[skipped] route map: Denver, Pueblo, Amarillo, Lubbock, San Angelo, San Antonio
