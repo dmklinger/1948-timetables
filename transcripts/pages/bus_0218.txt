@@ -1,0 +1,197 @@
+format: 2
+page: bus_0218
+printed: 214
+kind: timetable
+company: Northland Greyhound Lines
+text: All Times Shown Are Standard Time
+
+[signs]
+R = No local passengers carried between Escanaba and Rapid River (printed "Escanba").
+G = Via Great Lakes Greyhound.
+(CT) = ? not explained (beside Thompson; Central time)
+(ET) = ? not explained (beside Manistique; Eastern time)
+f = ? not explained (no time; flag stop)
+# = ? not explained (inside some times in table 425)
+‖ = ? not explained (inside some times in table 425)
+• = No local passengers carried between La Crosse and Viroqua on these trips.
+♦ = Signal system. Notify agent if you wish to board bus. (drawn as a signal lamp)
+E = Operates via Reformatory.
+B = Does not operate into Robbinsdale.
+ExS = Daily except Sunday
+† = Daily except Sunday
+Sun = Sunday only
+§ = Sunday only
+▲ = Agency stations to which baggage may be checked.
+■ = Thru Schedule.
+‡ = Connection made at Minneapolis.
+
+[table 425] Duluth-Iron Mountain-Escanaba-St. Ignace
+at: 0.04 0.11 0.49 0.56
+date: 1948-02-02
+clock: standard time; Eastern and Central as marked (CT) (ET)
+cols: - - 1203 1205 - 1201 | 1202 1204 1206 - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+
+835 810p 500p 210p 740 100 | lv Duluth, Minn. ar | 910 625p 955p 1125 1240
+855 830p 520p 230p 800 120 | lv Superior, Wis. lv | 853 605p 938p 1105 1220
+955 930p 620p 340p 835 230 | lv Iron River lv | 752 504p 837p 955 1125p
+1030 1015p ‖705p 425p 935 320 | ar Ashland lv | 715 425p 800p 915 1050p
+1045 1025p 730p 425p 945 320 | lv Ashland ar | 715 415p 800p ↑ 1040p
+↓ ↓ 745p 442p 1001 337 | lv Odanah lv | 657 357p 742p ↑ 1025p
+↓ ↓ 759p 456p 1013 351 | lv Birch lv | 645 345p 730p ↑ 1015p
+↓ ↓ 803p 501p 1018 356 | lv Cedar lv | 640 340p 725p ↑ 1011p
+↓ ↓ 808p 507p 1023 402 | lv Saxon Cor. lv | 635 335p 720p ↑ 1006p
+↓ ↓ 820p 520p 1035 420 | lv Hurley lv | 620 320p 705p ↑ 950p
+↓ ↓ 830p 530p 1050 425 | ar Ironwood, Mich. lv | 615 315p 700p ↑ 945p
+↓ ↓ 830p #540p 1050 #440 | lv Ironwood ar | ‖540 315p ‖640p ↑ ↑
+↓ ↓ 845p 555p ↓ 455 | lv Bessemer lv | 522 257p 622p ↑ ↑
+↓ ↓ 857p 607p ↓ 507 | lv Wakefield lv | 510 245p 610p ↑ ↑
+↓ ↓ 917p 632p ↓ 532 | lv Marenisco lv | 450 225p 545p ↑ ↑
+↓ ↓ 957p 712p ↓ 617 | lv Watersmeet lv | 410 #135p 500p ↑ ↑
+↓ ↓ #1040p ‖800p ↓ ‖710 | ar Iron River lv | 330 1255p 420p ↑ ↑
+↓ ↓ 1050p 820p ↓ 755 | lv Iron River ar | 330 1255p 420p ↑ ↑
+↓ ↓ 1117p 848p ↓ 823 | lv Crystal Falls lv | 303 1229p 350p ↑ ↑
+↓ ↓ 1140p 913p ↓ 848 | lv Florence lv | 239 1204p 325p ↑ ↑
+↓ ↓ 1150p 923p ↓ 858 | lv Spread Eagle lv | 229 1154 315p ↑ ↑
+↓ ↓ 1210 940p ↓ 915 | ar Iron Mountain lv | 215 1140 300p ↑ ↑
+↓ ↓ 1210 940p ↓ 915 | lv Iron Mountain ar | 215 ‖1120 #245p ↑ ↑
+↓ ↓ 1220 950p ↓ 925 | lv Quinnesec lv | 202 1107 232p ↑ ↑
+↓ ↓ 1229 959p ↓ 934 | lv Norway lv | 153 1058 223p ↑ ↑
+↓ ↓ 1234 1004p ↓ 939 | lv Vulcan lv | 148 1053 218p ↑ ↑
+↓ ↓ 1239 1009p ↓ 944 | lv Loretto lv | 143 1048 213p ↑ ↑
+↓ ↓ 1257 1029p ↓ 1004 | lv Hermansville lv | 123 1028 153p ↑ ↑
+↓ ↓ #110 1040p ↓ #1015 | ar Powers lv | 115 1020 145p ↑ ↑
+---
+↓ ↓ 120 ↓ ↓ 1025 | lv Powers, Mich. ar | ↑ 1010 ↑ ↑ ↑
+↓ ↓ 220 ↓ ↓ 1129 | lv Menominee lv | ↑ 900 ↑ ↑ ↑
+↓ ↓ 400 ↓ ↓ 140p | lv Green Bay, Wis. lv | ↑ 725 ↑ ↑ ↑
+1055p 930 730 ↓ 1015p 545p | lv Milwaukee lv | ↑ 345 ↑ 945p 1020
+1245 1210p 1010 ↓ 1245 825p | ar Chicago, Ill. lv | ↑ 115 ↑ 640p 720
+---
+. . 115 1040p . 1035 | lv Powers, Mich. ar | #105 1010 145p . .
+. . 125 1050p . 1045 | lv Bark River lv | 1245 950 120p . .
+. . 145 1125p . 1115 | lv Escanaba R lv | 1230 935 105p . .
+. . . 1140p . 1130 | lv Gladstone R lv | 1210 . 1235p . .
+. . . 1155p . ‖1145 | ar Rapid River R lv | 1201 . 1225p . .
+. . . 1235 . 1230p | lv Rapid River ar | 1145p . 1145 . .
+. . . 1245 . 1242p | lv Ensign lv | 1122p . 1122 . .
+. . . 1256 . 1254p | lv Nahma Jct. lv | 1114p . 1114 . .
+. . . 120 . 120p | lv Thompson (CT) lv | 1050p . 1050 . .
+. . . 231 . 233p | lv Manistique (ET) lv | 1140p . 1140 . .
+. . . 250 . 255p | lv Gulliver lv | 1122p . 1122 . .
+. . . 304 . 309p | lv Blaney Park lv | 1110p . 1110 . .
+. . . 320 . 326p | lv Gould City lv | 1053p . 1053 . .
+. . . 328 . 335p | lv Engadine lv | 1043p . 1043 . .
+. . . 340 . 347p | lv Naubinway lv | 1030p . 1030 . .
+. . . 400 . 409p | lv Epoefette lv | 1010p . 1010 . .
+. . . 500 . 500p | ar St. Ignace lv | 930p . 930 . .
+---
+. . . 545p . 545p | lv St. Ignace G ar | 830p . 830 . .
+. . . 407 . 425 | lv Detroit G lv | 1010 . 1030p . .
+---
+. . . 830p . 830p | lv St. Ignace G lv | 837p . 847 . .
+. . . 957p . 947p | ar Sault Ste. Marie, Mich G lv | 710p . 710 . .
+
+[table 426] Twin Cities-Winona-La Crosse-Madison-Chicago
+at: 0.50 0.11 0.95 0.59
+date: 1948-02-02
+clock: Central
+cols: 109 153 107 131 151 | 110 120 154 132 152
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+
+545p . 230p 700 . | lv Minneapolis, Minn. ar | 1150 400p . 1030p .
+620p . 310p 735 . | lv St. Paul lv | 1110 325p . 955p .
+630p . 320p 745 . | lv South St. Paul ♦ lv | 1055 308p . 943p .
+f . f f . | lv Inver Grove lv | f f . f .
+701p . 351p 816 . | lv Hastings lv | 1026 241p . 917p .
+f . f f . | lv Miesville ♦ lv | f f . f .
+f . f f . | lv Welch Road lv | f f . f .
+746p . 436p 901 . | lv Red Wing lv | 941 201p . 832p .
+801p . 451p 916 . | lv Frontenac ♦ lv | 924 144p . 815p .
+812p . 502p 925 . | ar Lake City lv | 915 135p . 806p .
+822p . 512p 935 . | lv Lake City ar | 905 125p . 756p .
+834p . 524p 947 . | lv Reads Landing ♦ lv | 845 105p . 740p .
+844p . 534p 957 . | lv Wabasha lv | 841 101p . 735p .
+854p . 540p 1007 . | lv Kellogg lv | 831 1251p . 726p .
+904p . 550p 1017 . | lv Weaver lv | 821 1241p . 716p .
+909p . 555p 1022 . | lv Minneiska ♦ lv | 816 1236p . 711p .
+922p . 608p 1035 . | lv Minnesota City lv | 803 1223p . 658p .
+940p . 630p 1050 . | ar Winona lv | 750 1210p . 645p .
+---
+↓ . 145p 700 . | lv Mankato ar | ↑ 420p . 1010p .
+↓ . 230p 745 . | lv Waseca lv | ↑ 330p . 925p .
+↓ . 310p 810 . | lv Owatonna lv | ↑ 305p . 905p .
+↓ . 430p 930 . | lv Rochester lv | ↑ 150p . 800p .
+↓ . 600p 1045 . | ar Winona lv | ↑ 1210p . 640p .
+---
+940p . 650p 1110 . | lv Winona ar | 750 1140 . 625p .
+953p . 703p 1123 . | lv Homer ♦ lv | 734 1124 . 609p .
+959p . 709p 1129 . | lv Lamoille lv | 728 1118 . 603p .
+1009p . 719p 1139 . | lv Dakota ♦ lv | 718 1108 . 553p .
+1012p . 722p 1142 . | lv Dresbach ♦ lv | 715 1105 . 550p .
+1019p . 729p 1149 . | lv La Crescent lv | 708 1058 . 543p .
+1030p . 745p 1205p . | ar La Crosse, Wis. lv | 700 1050 . 535p .
+. 530p 745p •1205p 730 | lv La Crosse ar | . 1050 320p •510p 1130p
+. ↓ 820p •1235p 800 | lv Coon Valley ♦ lv | . 1004 ↑ •440p 1103p
+. ↓ 838p •1253p 818 | lv Westby lv | . 948 ↑ •424p 1048p
+. ↓ 851p •108p 832 | lv Viroqua lv | . 935 ↑ •410p 1035p
+. ↓ 911p 130p 852 | lv Readstown ♦ lv | . 915 ↑ 350p 1015p
+. ↓ 950p 210p 930 | ar Richland Center lv | . 840 ↑ 315p 940p
+. ↓ 1000p 225p 940 | lv Richland Center ar | . 825 ↑ 300p 930p
+. ↓ 1001p 235p 949 | lv Sextonville lv | . f ↑ 247p 915p
+. ↓ 1013p 241p 955 | lv Gotham lv | . 809 ↑ 241p 909p
+. ↓ 1030p 303p 1015 | lv Spring Green lv | . 749 ↑ 221p 849p
+. ↓ 1045p 318p 1030 | lv Arena lv | . 734 ↑ 206p 835p
+. ↓ 1055p 328p 1041 | lv Mazomanie lv | . 724 ↑ 156p 825p
+. ↓ 1100p 335p 1048 | lv Black Earth lv | . 717 ↑ 149p 819p
+. ↓ 1107p 343p 1056 | lv Cross Plains lv | . 710 ↑ 142p 813p
+. f f f f | lv Middleton lv | . f f f f
+. 950p 1135p 415p 1125 | ar Madison lv | . 645 1100 115p 745p
+---
+. 1030p 1145p 440p 1210p | lv Madison ar | . 605 1000 1220p 705p
+. 1158p 1255 550p 138p | lv Janesville lv | . 450 822 1110 545p
+. 1225 120 620p 212p | lv Beloit, Wis. lv | . 425 755 1040 515p
+. 100 205 715p 300p | lv Rockford, Ill. lv | . 355 715 1010 430p
+. 220 315 ↓ 425p | lv Elgin lv | . 225 . ↑ 210p
+. 345 445 1000p 555p | ar Chicago, Ill. lv | . 100 . 715 1230p
+---
+. . . 450p 1220p | lv Madison, Wis. ar | . . . 1215p 505p
+. . . 543p 113p | lv Fort Atkinson lv | . . . 1115 408p
+. . . 558p 128p | lv Whitewater lv | . . . 1059 353p
+. . . 705p 240p | lv Lake Geneva, Wis. lv | . . . 1010 305p
+. . . 935p 525p | ar Chicago, Ill. lv | . . . 715 1210p
+
+[table 427] Twin Cities-Elk River-St. Cloud
+at: 0.035 0.64 0.95 0.77
+date: 1948-02-02
+clock: Central
+cols: 2922 2124 2108 2106 2912 2122 2004 2104 2102 2002 2110 2902 | 2907 2921 2121 2001 2901 2107 2911 2123 2003 2141 2105 2223 2005 2109 2925
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly Sun Dly Dly Dly
+
+♦730p ‡600p ‡415p ■315p ♦205p ‡125p ‡1215p ■1105 ■935 . . . | lv {▲}St. Paul, Minn. ar | . ■1100 ■1155 ■110p ‡140p ■200p ■430p ‡545p ■600p ‡720p ■815p . . . .
+830p 700p 515p 410p 300p 200p 120p 1201p 1030 800 700 1230 | lv {▲}Minneapolis, Minn. ar | 615 1015 †1110 1225p 1250p 200p 345p 445p 515p 650p 730p §945p 1040p 1150p 1215
+845p 715p 533p 428p 315p 215p 138p 1217p 1045 818 715 B | lv Robbinsdale lv | f f f f f f f f f f f f f f f
+855p 725p 545p 440p 325p 225p 150p 1227p 1055 829 725 f | lv Osseo lv | 550 950 †1045 1159 1224p 134p 314p 414p 448p 624p 704p §914p 1018p 1125p 1150p
+904p 734p 553p 449p 334p 234p 159p 1236p 1104 836 734 f | lv Champlin lv | 544 942 †1036 1151 1213p 126p 306p 400p 441p 616p 656p §906p 1006p 1115p 1143p
+905p 735p 555p 450p 335p 235p 202p 1238p 1105 837 735 f | lv Anoka lv | 543 941 †1035 1150 1210p 125p 305p 405p 440p 615p 655p §905p 1005p 1117p 1142p
+f f f f f f f f f f f f | lv Dayton Port lv | f f f f f f f f f f f f f f f
+920p 750p 609p 505p 350p 250p 220p 1252p 1120 855 749 115 | lv Elk River lv | 530 925 †1020 1135 1155 110p 250p 350p 425p 600p 640p §850p 950p 1103p 1128p
+934p 804p 622p 519p 404p 304p . 105p 1134 . 801 f | lv Big Lake ♦ lv | 516 910 †1005 . 1142 1257p 237p 337p . 547p 627p §837p . 1051p 1116p
+f ↓ f f f f . f f . f f | lv Salida lv | f f ↑ . f f f f . f f f . f f
+944p ↓ 632p 529p 414p 314p . 114p 1144 . 811 f | lv Becker ♦ lv | 506 900 ↑ . 1132 1247p 227p 327p . 537p 617p §827p . 1041p 1106p
+952p ↓ 641p 534p 423p 323p . 123p 1153 . 820 f | lv Clear Lake ♦ lv | 457 850 ↑ . 1123 1238p 218p 318p . 528p 608p §818p . 1032p 1057p
+f ↓ f f f f . f f . f f | lv Cable lv | f f ↑ . f f f f . f f f . f f
+f ↓ f f f f . f E . f f | lv Reformatory lv | f f ↑ . f f f E . f f f . f f
+1010p 855p 700p 600p 445p 345p . 140p 1215p . 840 205 | ar {▲}St. Cloud, Minn. lv | 440 830 †920 . 1105 1220p 200p 300p . 510p 550p §800p . 1015p 1040p
+
+[note]
+Misprint? table 427: run 2123 leaves Champlin 4 00 and Anoka 4 05 (reading up), and run 2109 Champlin 11 15, Anoka 11 17; both are as printed.
+printed heads, left to right: down AM, PM, PM, PM, AM, AM; up AM, PM, PM, AM, AM.
+"See Table 443" is printed sideways in columns that run via that table; "Via Wausau" sideways in the last up column.
+rows Powers to Chicago carry "See table 443" in the station column.
+printed heads, left to right: down PM, PM, PM, AM, AM; up AM, PM, PM, PM, PM.
+runs 153 and 154 have "Via Tomah See table 438" printed sideways. Run 131 has an arrow at Elgin, run 132 an arrow at Elgin.
+rows Mankato to Winona carry "See table 457" in the station column.
+printed heads, left to right: down PM for 2922-2122, AM for 2004-2902 (run 2004 prints bold PM times under AM); up AM, AM, AM, PM from 2001 to 2109, AM for 2925.
+the run numbers are printed in a row between the St. Paul and Minneapolis lines.
+the sign in the St. Paul times 7 30 (run 2922) and 2 05 (run 2912) is drawn as the signal lamp, not as the doubled connection sign; the sign in 1 40 (run 2901) is unclear (read as the connection sign).

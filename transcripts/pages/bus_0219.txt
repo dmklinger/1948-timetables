@@ -1,0 +1,268 @@
+format: 2
+page: bus_0219
+printed: 215
+kind: timetable
+company: Northland Greyhound Lines
+
+[signs]
+f = ? not explained (no time; flag stop)
+• = No local passengers carried between Calumet and Houghton.
+X = No local passengers carried between Ishpeming and Marquette.
+x = See table 425.
+G = Great Lakes Greyhound.
+‡ = See table 433 (table 428); See Index for connecting schedules (table 429).
+# = No passengers carried locally between Chicago and Junction 72 & 58 (table 429). Inside times in tables 428 and 433 it is not explained.
+§ = No passengers carried locally between Rockford and Jct. 72 and 51 (table 429); Sunday only (table 432).
+‖ = ? not explained (inside some times in table 433)
+Sun = Sunday only
+† = Daily except Sunday
+ExS = Daily except Sunday
+▲ = ? not explained on this page (on page 214: agency stations to which baggage may be checked)
+(ET) = ? not explained (Eastern time)
+(EST) = ? not explained (Eastern standard time)
+(CT) = ? not explained (Central time)
+
+[table 428] Calumet-Rapid River-St. Ignace-Detroit
+at: 0.14 0.05 0.35 0.64
+date: 1948-02-02
+clock: Eastern at Calumet (ET), Central from Keweenaw Bay (CT), Eastern from St. Ignace south (EST)
+cols: 1223 1225 1221 | 1222 1226 1224
+days: Dly Dly Dly | Dly Dly Dly
+
+720p 300p 720 | lv {▲}Calumet, Mich. (ET) • ar | 620 125p 640p
+724p ↓ 724 | lv Lauruim • lv | 616 ↑ 635p
+730p 310p 730 | lv Lake Linden • lv | 609 110p 626p
+734p ↓ 734 | lv Hubbell • lv | 605 ↑ 622p
+743p ↓ 743 | lv Dollar Bay • lv | 556 ↑ 612p
+750p 330p 751 | lv {▲}Hancock • lv | 550 1255p 605p
+755p 335p 755 | lv {▲}Houghton lv | 540 1250p 600p
+809p ↓ 809 | lv Chassel lv | 520 ↑ 545p
+730p ↓ 730 | lv Keweenaw Bay (CT) lv | 403 ↑ 425p
+742p 310p 742 | lv Baraga lv | 355 1105 415p
+752p ↓ 752 | lv L'Anse lv | 345 ↑ 405p
+828p ↓ 828 | lv Nestoria lv | 310 ↑ 330p
+f ↓ f | lv Three Lakes lv | f ↑ f
+#848p ↓ 838 | lv Michigamme lv | 256 ↑ 322p
+858p ↓ 848 | lv Champion lv | 243 ↑ 258p
+913p 415p 853 | ar {▲}Humboldt lv | 235 1000 255p
+913p 435p 853 | lv {▲}Humboldt ar | 235 940 255p
+930p ↓ #930 | lv Ishpeming lv | 215 ↑ 225p
+940p ↓ 940 | lv Negaunee lv | 205 ↑ 215p
+1010p 525p 1010 | lv {▲}Marquette X lv | 145 855 150p
+f ↓ f | lv Harvey lv | f ↑ f
+1035p ↓ 1035 | lv Yalmer lv | 113 ↑ 120p
+1100p ↓ 1100 | lv Trenary lv | 1256 ↑ 1256p
+1135p 635p 1135 | ar {▲}Rapid River lv | 1225 745 1225p
+---
+1235 650p 1230p | lv Rapid River, Mich. x ar | 1145p 725 1145
+231 840p 233p | lv Manistique x lv | 1140p 720 1140
+500 1035p 500p | ar St. Ignace (CT) x lv | 930p 530 930
+---
+545 1045p 545p | lv St. Ignace (EST) G ar | 830p 530 830
+700 1159p 700p | lv Mackinaw lv | 720p 420 820
+839 138 839p | lv Gaylord lv | 437p 217 612
+1231p 510 1236 | lv Bay City lv | 115p 1045p 239
+235p 712 306 | lv Pontiac lv | 1045 838p 1222
+340p 800 401 | ar Detroit G lv | 950 750p 1130p
+---
+1201 . 1225p | lv Rapid River x ar | 1155p . 1145
+1230 . 105p | lv Escanaba x lv | 1125p . 1115
+105 . 145p | ar Powers x lv | 1040p . 1035
+---
+115 . 145p | lv Powers ar | 1040p . 1015
+215 . 300p | lv Iron Mountain lv | 940p . 915
+910 . 955p | ar Duluth, Minn. lv | 210p . 100
+---
+115 . . | lv Powers, Mich. ‡ ar | 1020p . 1010
+400 . . | lv Green Bay, Wis. ‡ lv | 715p . 725
+730 . . | lv Milwaukee ‡ lv | 200p . 345
+1010 . . | ar Chicago, Ill. ‡ lv | 1100 . 115
+
+[table 429] Chicago-Genoa-Rockford
+at: 0.14 0.64 0.35 0.95
+date: 1948-04-25
+cols: 338 336 | 337 339
+days: Dly Dly | Dly Dly
+
+430p 600 | lv Chicago, Ill., U.B.D. ‡ # ar | 900 700p
+440p 608 | lv 170 N. State St. # lv | 853 653p
+f f | lv Addison & Cicero (4800) # lv | f f
+f f | lv Addison & Central (5500) # lv | f f
+530p 648 | lv Addison & Narragansett # lv | 813 616p
+531p 649 | lv Chicago State Hospital # lv | 812 615p
+f f | lv Higgens & Harlem (7200) # lv | f f
+543p 701 | lv Higgens & Manheim Road (Douglas Airport) # lv | 800 605p
+f f | lv Jct. 72 & 56 # lv | f f
+610p 725 | lv Elgin lv | 735 540p
+f f | lv Udina lv | f f
+f f | lv Pingree Grove lv | f f
+f f | lv Jct. 72 & 20 lv | f f
+635p 750 | lv Hampshire lv | 713 513p
+650p 805 | lv Genoa lv | 659 459p
+656p 809 | lv Kingston lv | 655 455p
+704p 815 | lv Kirkland lv | 649 449p
+710p 821 | lv Fairdale lv | 643 443p
+715p 829 | lv Monroe Center lv | 635 435p
+f f | lv Jct. 72 & 51 § lv | f f
+f f | lv New Milford § lv | f f
+745p 900 | ar Rockford, Ill. § lv | 600 400p
+
+[table 430] Calumet-Marquette-Green Bay-Chicago
+at: 0.36 0.05 0.57 0.53
+date: 1948-02-02
+cols: - - 1231 | 1232 - -
+days: Dly Dly Dly | Dly Dly Dly
+
+145 150p 800 | lv {▲}Marquette, Mich. ar | 255 1013 1013p
+205 215p 825 | lv Negaunee lv | 233 945 945p
+215 225p 835 | lv Ishpeming lv | 215 935 935p
+235 255p 900 | ar {▲}Humboldt lv | 155 913 913p
+---
+. . 720 | lv {▲}Calumet ar | 620 . .
+. . 751 | lv Hancock lv | 550 . .
+. . 755 | lv Houghton lv | 540 . .
+. . 853 | ar Humboldt lv | 235 . .
+---
+. . 900 | lv Humboldt ar | 155 . .
+. . 914 | lv Republic lv | 143 . .
+. . 929 | lv Witch Lake lv | 131 . .
+. . 946 | lv Channing lv | 120 . .
+. . 952 | lv Sagola lv | 115 . .
+. . 1002 | lv Randville lv | 107 . .
+. . 1025 | ar Iron Mountain lv | 1250 . .
+---
+. . 1140 | lv Iron Mountain lv | 1240 . .
+. . 1255p | lv Iron River lv | 1120p . .
+. . 315p | lv Ironwood, Mich. lv | 835p . .
+. . 620p | ar Duluth, Minn. lv | 500p . .
+---
+. . 1035 | lv Iron Mountain, Mich. ar | 1240 . .
+. . 1044 | lv Niagara, Wis. lv | 1230 . .
+. . 1102 | lv Pembine lv | 1212 . .
+. . 1118 | lv Amberg lv | 1157p . .
+. . 1135 | lv Wausaukee lv | 1143p . .
+. . 1144 | lv Middle Inlet lv | 1135p . .
+. . 1151 | lv Crivitz lv | 1129p . .
+. . 1205p | lv Pound lv | 1116p . .
+. . 1211p | lv Coleman lv | 1110p . .
+. . 1225p | lv Lena lv | 1056p . .
+. . 1233p | lv Stiles lv | 1047p . .
+. . 1239p | lv Abrams lv | 1040p . .
+. . f | lv Duck Creek lv | f . .
+. . 115p | ar {▲}Green Bay, Wis. lv | 1005p . .
+---
+. . 140p | lv {▲}Green Bay ar | 950p . .
+. . 545p | lv {▲}Milwaukee, Wis. lv | 610p . .
+. . 825p | ar {▲}Chicago, Ill. lv | 240p . .
+
+[table 431] Eau Claire-La Crosse
+at: 0.36 0.56 0.57 0.79
+date: 1948-02-02
+clock: Central
+cols: 803 801 | 802 804
+days: Dly Dly | Dly Dly
+
+500p 800 | lv Eau Claire, Wis. ar | 150p 800p
+f f | lv Brackett lv | f f
+f f | lv Foster lv | f f
+538p 838 | lv Osseo lv | 108p 718p
+555p 855 | lv Pigeon Falls lv | 1250p 700p
+607p 907 | lv Whitehall lv | 1239p 649p
+621p 921 | lv Blair lv | 1224p 634p
+f f | lv Beech's Corner lv | f f
+636p 936 | lv Ettrick lv | 1207p 617p
+f f | lv Frenchville lv | f f
+650p 950 | lv Galesville lv | 1154 604p
+705p 1005 | lv Holman lv | 1136 543p
+f f | lv Midway lv | f f
+f f | lv Onalaska lv | f f
+740p 1040 | ar La Crosse, Wis. lv | 1110 520p
+
+[table 432] Twin Cities-Ellsworth
+at: 0.44 0.80 0.75 0.95
+date: 1948-02-02
+clock: Central
+cols: 609 607 605 603 601 | 602 604 606 608
+days: Sun Sun ExS ExS ExS | ExS ExS ExS Sun
+
+§815p §530p †530p †1245p †950 | lv Minneapolis ar | †940 †200p . .
+§920p §645p †610p †125p †1025 | lv St. Paul lv | †905 †125p †600p §915p
+§1000p §715p †645p †200p †1055 | lv Hudson, Wis. lv | †835 †1255p †530p §840p
+§f §f †f †f †f | lv Glover lv | †f †f †f §f
+§1020p §735p †705p †220p †1115 | lv River Falls lv | †815 †1235p †510p §820p
+§f §f †f †f †f | lv Beldenville lv | †f †f †f §f
+§1040p §755p †725p †240p †1135 | lv Ellsworth lv | †755 †1215p †450p §800p
+§1045p †757p †730p †245p †1140 | ar East Ellsworth lv | †750 †1210p †445p §757p
+
+[table 433] St. Ignace-Calumet-Duluth-Chicago
+at: 0.57 0.04 0.83 0.67
+date: 1948-02-02
+cols: - - - 1213 - 1211 | 1214 - - 1216
+days: Sun ExS Dly Dly Dly Dly | Dly Dly Dly Dly
+
+. . . 930p . . | lv St. Ignace, Mich. ar | 500p . . 500
+. . . 1145p . . | ar Rapid River lv | 1230p . . 1235
+---
+. . . 720p . . | lv Calumet ar | 640p . . 620
+. . . 1013p . . | lv Marquette lv | 150p . . 145
+. . . 1135p . . | ar Rapid River lv | 1225p . . 1225
+---
+. . . 1201 . . | lv Rapid River ar | 1145 . . 1155p
+. . . 1230 . 935 | lv Escanaba lv | 1115 . . 1125p
+. . . 105 . 1010 | ar Powers lv | 1035 . . 1040p
+---
+. . . 500p . 100 | lv Duluth, Minn. ar | 620p . 910 910
+. . . 1210 . 915 | lv Iron Mt, Mich lv | 1140 . 115 215
+. . . 110 . 1015 | ar Powers lv | 1020 . ↑ 115
+---
+. . . 120 . 1025 | lv Powers, Mich. ar | 1010 . ↑ 1020p
+. . . f . 1034 | lv Nadeau lv | f . ↑ 1010p
+. . . 130 . 1037 | lv Carney lv | 950 . ↑ 1007p
+. . . f . 1041 | lv Bagley lv | f . ↑ 1003p
+. . . f . 1045 | lv Talbot lv | f . ↑ 959p
+. . . f . 1051 | lv Daggett lv | 935 . ↑ 953p
+. . . 155 . 1056 | lv Stephenson lv | 930 . ↑ 948p
+. . . f . 1101 | lv Ingalls lv | 925 . ↑ 943p
+. . . 200 . 1108 | lv Wallace lv | 920 . ↑ 936p
+. . . f . 1113 | lv Carbondale lv | 915 . ↑ 931p
+. . . f . f | lv Birch Creek lv | f . ↑ f
+. . . 220 835 1129 | lv Menominee, Mich. lv | 900 650p ↑ #915p
+. . . 225 845 1136 | lv Marinette, Wis. lv | 852 643p ↑ 855p
+. . . f 855 1149 | lv Peshtigo lv | 835 633p ↑ 841p
+. . . 300 918 1214p | lv Oconto lv | 817 610p ↑ 816p
+. . . f 927 1223p | lv Pensaukee lv | 807 601p ↑ 807p
+. . . f 933 1230p | lv Brookside lv | 800 555p ↑ 800p
+. . . 315 938 1235p | lv Abrams lv | 755 550p 1040p 755p
+. . . f f f | lv Duck Creek, Wis. lv | f f f f
+. . . ‖345 1010 ‖115p | ar Green Bay, Wis. lv | 725 515p 1005p 715p
+---
+. . . 550 1020 135p | lv Green Bay ar | ↑ 320p 1005p 625p
+. . . 645 1125 230p | lv Appleton lv | ↑ 255p 910p 540p
+. . . 735 1215p 320p | lv Oshkosh lv | ↑ 135p 815p 450p
+. . . 815 100p 415p | lv Fond du Lac lv | ↑ 100p 740p 415p
+. . . 1025 310p 625p | ar Madison lv | ↑ 1040 515p 155p
+---
+600p 800 940p 400 1035 140p | lv Green Bay ar | 655 450p #920p 1140
+↓ 812 ↓ 412 ↓ 152p | lv De Pere lv | 638 ↑ 905p 1125
+↓ 825 ↓ 425 ↓ 205p | lv Greenleaf lv | 625 ↑ 853p 1113
+↓ 846 ↓ f ↓ 226p | lv Hilbert lv | 606 ↑ 833p 1053
+↓ 857 1035p 450 1120 237p | lv Chilton lv | 555 400p 822p 1042
+↓ 906 ↓ 500 ↓ 246p | lv New Holstein lv | 545 ↑ 813p 1033
+↓ 913 ↓ 507 ↓ 253p | lv Kiel lv | 538 ↑ 806p 1026
+↓ 926 ↓ 517 ↓ 306p | lv Elkhart Lake lv | 526 ↑ 753p 1013
+↓ f ↓ f ↓ f | lv Rocky Knoll lv | f ↑ f f
+↓ 950 1055p 525 1150 330p | lv Plymouth lv | 515 330p #740p 1000
+↓ 1001 ↓ 537 ↓ 341p | lv Waldo lv | 500 ↑ 718p 938
+↓ 1006 ↓ 540 ↓ 346p | lv Adell Cor. lv | f ↑ 712p 932
+↓ 1016 ↓ 545 ↓ 356p | lv Random Lake Cor. lv | f ↑ 705p 925
+↓ 1020 ↓ 550 ↓ 400p | lv Fredonia Cor. lv | f ↑ 658p 918
+↓ 1030 ↓ 600 ↓ 410p | lv Saukville lv | 435 ↑ 650p 910
+840p 1120 1220 ‖700 115p ‖500p | ar Milwaukee lv | 345 210p 600p 820
+1015p 1130 1235 730 145p 545p | lv Milwaukee ar | #340 140p ‖520p 740
+1245 210p 315 1010 425p 825p | ar Chicago, Ill. lv | 115 1045 240p 500
+
+[note]
+Table 432: run 607 prints a dagger (daily except Sunday) at East Ellsworth 7 57 in a Sunday column. Misprint? (run 608 prints the Sunday sign there).
+Table 430: the unnumbered columns are down AM, PM; up AM, PM. Rows Calumet to Humboldt carry "See Table 423" (printed so), Iron Mountain to Duluth "See Table 425", Green Bay to Chicago "See Table 433".
+Table 433: rows Calumet to Rapid River "See table 428", Duluth to Powers "See table 425", Green Bay to Madison "See Table 445". Run numbers 1213, 1211, 1214, 1216 are printed in a row between Powers (ar) and Powers, Mich. "Limited Sun. only" is printed sideways in the Sunday column, "Express" sideways in the express columns. Column heads, left to right: down PM, AM, PM, PM, AM, AM; up PM, PM, AM, AM.
+Table 428: "Express" is printed sideways in runs 1225 and 1226.
