@@ -1,0 +1,178 @@
+format: 2
+page: bus_0528
+printed: 524
+kind: timetable
+company: Cumberland Coach Lines; Conley Bus Lines; Northeast Alabama Bus Co., Inc.
+text: Tables 3015-3023
+text: Cumberland Coach Lines, Paul Saylor, Manager, Cumberland, Kentucky (Eastern Standard Time)
+text: Conley Bus Lines, Luther Conley, Owner, Paintsville, Ky.
+text: Northeast Alabama Bus Co., Inc., Fort Payne, Ala.
+
+[signs]
+▲ = Agency station to which baggage may be checked.
+♟ = Indicates through runs between Big Stone, Va. and Whitesburg, Ky.
+ExS = Daily except Sunday.
+
+[table 3015] Harlan-Cumberland-Whitesburg-Appalachia-Big Stone
+at: 0.04 0.11 0.95 0.20
+date: 1948-04-07
+clock: Eastern Standard Time
+cols: - - - - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: Buses between Cumberland, Benham and Lynch, Ky., every 10 minutes.
+PM PM PM PM PM PM PM PM PM PM PM AM AM AM AM AM AM AM | ^ READ DOWN / READ UP | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM
+1130p 1030p 900p 730p 605p . . 425p 310p 145p 1215p 1030 . 930 815 . 550 . | lv Harlan, Ky. {▲} ar | 530 550 630 730 930 1030 . 1210p 145p 310p 415p . 605p . 800p . 1030p
+1230 1130p 1000p 830p 700p . . 525p 410p 235p 115p 1130 . 1030 905 . 640 . | ar Cumberland {▲} lv | 430 500 530 640 830 930 . 1120 1245p 210p 315p . 515p . 700p . 930p
+. . . . 700p 700p ♟500p . . 235p 235p ♟1130 1130 . ♟905 905 645 545 | lv Cumberland {▲} ar | . . . . 815 905 1115 1120 . . 230p 215p 500p 525p 700p 925p 930p
+. . . . 800p ↓ 600p . . 350p ↓ 1245p ↓ . 1010 ↓ 750 ↓ | ar Whitesburg {▲} lv | . . . . ↑ 800 1010 ↑ . . 130p ↑ ↑ 410p 600p ↑ 825p
+. . . . . 710p . . . . 245p . 1140 . . 915 . 555 | lv Benham lv | . . . . 805 . . 1110 . . . 205p 450p . . 915p .
+. . . . . 715p . . . . 255p . 1145 . . 920 . 600 | lv Lynch, Ky. lv | . . . . 755 . . 1105 . . . 155p 440p . . 910p .
+. . . . . 750p . . . . 335p . 1230p . . 955 . 645 | lv Appalachia, Va. {▲} lv | . . . . 710 . . 1020 . . . 110p 355p . . 820p .
+. . . . . 810p . . . . 345p . 1240p . . 1000 . 655 | ar Big Stone, Va. {▲} lv | . . . . ♟700 . . ♟1010 . . . 100p ♟345p . . 810p .
+
+[table 3016] Hazard-Whitesburg-Cumberland-Appalachia-Big Stone-Gate City-Bristol
+at: 0.04 0.22 0.50 0.38
+date: 1948-04-07
+clock: Central Hazard to Whitesburg (CT); Eastern from Whitesburg (ET)
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+text: (1)-Hazard-Jenkin Line. (2)-Cumberland Coach Lines. (3)-Tri-State Coach Corporation.
+PM AM AM AM | ^ READ DOWN / READ UP | AM PM PM PM
+300p 1030 745 530 | lv Hazard, Ky. {(CT)(1)} ar | 1110 110p 525p 825p
+425p 1230p 910 655 | ar Whitesburg {(CT)(1)} lv | 945 1145 400p 700p
+600p 130p 1010 800 | lv Whitesburg {(ET)(2)} ar | 1010 1245p 350p 600p
+700p 230p 1120 905 | ar Cumberland {(2)} lv | 905 1130 245p 500p
+700p 235p 1130 905 | lv Cumberland {(2)} ar | 815 1120 215p 500p
+710p 245p 1140 915 | lv Benham {(2)} lv | 805 1110 205p 450p
+715p 255p 1145 920 | lv Lynch, Ky. {(2)} lv | 755 1105 155p 440p
+750p 335p 1230p 955 | lv Appalachia, Va. {(3)} lv | 710 1020 110p 355p
+810p 345p 1240p 1000 | ar Big Stone {(3)} lv | 700 1010 100p 345p
+810p 455p 1240p 1005 | lv Big Stone {(3)} ar | 630 945 1245p 330p
+915p 555p 135p 1115 | lv Gate City {(3)} lv | 530 845 1150 225p
+1015p 700p 300p 1220p | ar Bristol, Va. {(ET)(3)} lv | 430 745 1045 130p
+
+[table 3017] Jackson-Salyersville-Paintsville-Inez-Kermit-Logan (Conley Bus Lines)
+at: 0.50 0.26 0.95 0.35
+date: 1947-10-15
+clock: Central at Jackson (CT); Eastern from Salyersville (ET)
+cols: - - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly ExS Dly Dly Dly | ExS Dly Dly Dly Dly Dly Dly
+text: Connections at: Jackson, Ky. with Southeastern Greyhound and Black Bros. Paintsville with Southeastern Greyhound and Kentucky Va. Stages. Kermit, W. Va. with Logan Williamson Bus Co. Logan, W. Va. with Logan Williamson Bus Co. and Consolidated Bus Lines.
+PM PM PM AM AM AM AM AM | ^ READ DOWN / READ UP | AM AM PM PM PM PM PM
+430p . . . 930 . . . | lv Jackson, Ky. {CT} ar | 800 . . 400p . . .
+630p . . . 1115 . . . | ar Salyersville {(ET)} lv | 730 . . 330p . . .
+. 400p . 1115 . . 730 . | lv Salyersville ar | . 1050 . 330p . 610p .
+. 440p . 1150 . . 810 . | ar Paintsville lv | . 1015 . 255p . 530p .
+. 500p 115p . . 1015 . 630 | lv Paintsville ar | . 930 100p . 430p . 800p
+. 605p 220p . . 1120 . 735 | Inez, Ky. | . 825 1155 . 325p . 655p
+. 630p 245p . . 1145 . 800 | Kermit, W. Va. | . 800 1130 . 300p . 630p
+. 800p 415p . . 115p . 930 | ar Logan, W. Va. lv | . 630 1000 . 130p . 500p
+
+[table 3018] Albertville-Geraldine-Rainsville-Fort Payne
+at: 0.04 0.42 0.49 0.54
+date: 1948-04-18
+clock: ?
+cols: - - - - | - - - -
+days: Dly Dly ExS Dly | ExS Dly Dly Dly
+PM PM AM AM | ^ READ DOWN / READ UP | AM AM PM PM
+338p 115p 915 715 | lv Albertville, Ala. ar | 820 1045 330p 645p
+355p 133p 933 733 | Howard | 804 1028 313p 628p
+401p 140p 940 740 | Smith Store | 758 1022 307p 622p
+408p 148p 948 749 | Geraldine | 749 1014 259p 614p
+422p 202p 1002 802 | Tenbroeck X Road | 745 959 244p 559p
+426p 205p 1005 805 | Moores X Road | 742 956 241p 556p
+431p 213p 1013 813 | Fyffe | 726 951 236p 551p
+436p 220p 1020 820 | Lands Garage | 720 945 230p 545p
+441p 224p 1024 824 | Rainsville | 716 941 226p 541p
+447p 230p 1030 830 | Chavies | 710 935 220p 535p
+500p 245p 1045 845 | ar Fort Payne, Ala. lv | 650 915 200p 515p
+
+[table 3019] Centre-Collinsville-Crossville-Albertville
+at: 0.04 0.54 0.49 0.66
+date: 1948-04-18
+clock: ?
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ READ DOWN / READ UP | AM PM PM
+316p 1000 . | lv Centre, Ala. ar | 910 240p .
+336p 1025 . | Sand Rock | 845 251p .
+356p 1050 . | ar Collinsville lv | 820 150p .
+400p 1115 . | lv Collinsville ar | 820 146p .
+414p 1129 . | Dawson | 810 132p .
+426p 1137 . | Crossville | 802 118p .
+440p . . | Geraldine | 749 100p .
+455p . 630 | Crossville | 736 1243p 605p
+508p 1144 642 | Kilpatrick | 723 1233p 550p
+526p 1200p 700 | ar Albertville, Ala. lv | 705 1215p 530p
+[note] MISPRINT? Table 3019 read up, the P M column at Sand Rock: printed 2 51, after 2 40 at Centre the times go back; a time between 1 50 and 2 40 is surely meant.
+
+[table 3020] Fort Payne-Henagar-Dutton-Section-Scottsboro
+at: 0.04 0.66 0.49 0.77
+date: 1948-04-18
+clock: ?
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ READ DOWN / READ UP | AM AM PM PM
+540p 230p 700 . | lv Fort Payne, Ala. ar | 620 1030 440p .
+↓ ↓ ↓ . | Rainesville | 545 ↑ ↑ .
+620p 310p 740 . | Sylvania | 530 940 400p .
+640p 330p 800 500 | Henagar | 500 920 340p 710p
+. ↓ 820 520 | Rosalie | . 900 320p 650p
+. 350p ↓ ↓ | Dean's Chapel | . ↑ ↑ ↑
+. ↓ 855 610 | Pisgah | . 850 255p 630p
+. 410p 935 635 | Dutton | . 815 230p 555p
+. 435p 955 700 | Section | . 750 200p 540p
+. 500p 1015 720 | ar Scottsboro, Ala. lv | . 730 130p 520p
+
+[table 3021] Fort Payne-Scottsboro-Guntersville
+at: 0.50 0.42 0.95 0.54
+date: 1948-04-18
+clock: ?
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ READ DOWN / READ UP | AM AM PM PM
+420p 100p 917 600 | lv Fort Payne, Ala. ar | 835 1045 350p 635p
+440p 120p 937 620 | Chavies | 822 1026 331p 616p
+450p 130p 945 630 | Rainesville | 815 1018 323p 608p
+502p 143p 953 642 | Duncans Xrd. | 800 1005 310p 600p
+510p 205p 1008 700 | Section | 745 950 255p 545p
+530p 225p 1028 720 | ar Scottsboro lv | 720 925 230p 520p
+535p 240p 1035 730 | lv Scottsboro ar | 710 920 220p 500p
+545p 250p 1045 733 | Woodall's | 656 908 208p 448p
+603p 308p 1104 755 | Preston | 642 855 155p 435p
+613p 322p 1114 807 | Columbus City | 633 843 143p 423p
+625p 335p 1135 820 | ar Guntersville, Ala. lv | 615 830 130p 410p
+
+[table 3022] Fort Payne-Mentone-Summerville
+at: 0.50 0.54 0.95 0.64
+date: 1948-04-18
+clock: Central to the Ala.-Ga. Line (CT); Eastern from Cloudland (ET)
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ READ DOWN / READ UP | AM PM PM
+300p 1000 615 | lv Fort Payne, Ala. {(CT)} ar | 905 1250p 545p
+320p 1020 635 | Hammondville {(CT)} | 845 1230p 525p
+325p 1025 640 | Valley Head {(CT)} | 840 1225p 520p
+335p 1035 650 | Mentone {(CT)} | 830 1215p 510p
+345p 1045 700 | Ala.-Ga. Line {(CT)} | 820 1205p 500p
+455p 1155 810 | Cloudland, Ga. {(ET)} | 910 1255p 550p
+505p 1205p 820 | Menlo {(ET)} | 900 1245p 540p
+520p 1220p 835 | ar Summerville, Ga. {(ET)} lv | 845 1230p 525p
+
+[table 3023] Ider-Hawkins Bldg.-Carden's-Fort Payne
+at: 0.50 0.65 0.95 0.76
+date: 1948-04-18
+clock: ?
+cols: - | -
+days: ExS | ExS
+text: ExS-Daily except Sunday.
+AM | ^ READ DOWN / READ UP | PM
+500 | lv Ider, Ala. ar | 450p
+↓ | Henagar | 430p
+520 | Henagar X Road | ↑
+↓ | Sylvania | 410p
+530 | Sylvania X Road | ↑
+↓ | Rainsville | 355p
+545 | Hawkins Bldg. | ↑
+600 | Carden's Store | ↑
+615 | ar Fort Payne, Ala. lv | 330p
