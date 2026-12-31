@@ -1,0 +1,163 @@
+format: 2
+page: bus_0275
+printed: 271
+kind: timetable
+company: Florida Greyhound Lines, Inc.
+text: Table 570-577. All Times Shown Are Standard Time
+text: Miami to Havana. Daily Service by Bus and Air Via Key West. Round trip fare $25.95.
+
+[signs]
+ExS = ? not explained on this page
+# = ? not explained on this page
+▲ = ? not explained on this page
+
+[note] Empty places are printed as dashed lines; they are written here as not running (.).
+[skipped] map "Bus Routes. Regular schedules and daily service. Florida Motor Lines / Connecting lines"
+
+[table 570] Gainesville-Suwannee River
+at: 0.51 0.085 0.745 0.175
+date: 1948-03-16
+cols: 275 273 | 274 276
+days: Dly Dly | Dly Dly
+PM PM | ^ DOWN / Run Numbers / UP | PM PM
+600p 1230p | 0 lv Gainesville {▲} ar {miles 44} | 303p 950p
+636p 106p | 21 lv Newberry {▲} lv {miles 23} | 229p 914p
+652p 122p | 32 lv Trenton {▲} lv {miles 12} | 213p 858p
+704p 134p | 40 lv Suwannee Riv. {▲} lv {miles 4} | 201p 846p
+710p 140p | 44 ar Old Town {▲} lv {miles 0} | 155p 840p
+
+[table 571] Cedar Key-Gainesville-Palatka-St. Augustine
+at: 0.51 0.18 0.745 0.345
+date: 1948-03-16
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ DOWN / UP | PM PM
+115p 730 | lv Cedar Key, Fla. {▲} ar | 100p 830p
+152p 757 | Otter Creek {▲} | 1223p 753p
+↓ 815 | Chiefland {▲} | ↑ 733p
+211p 835 | Bronson {▲} | 1204p 711p
+232p 853 | Williston {▲} | 1143 ↑
+251p 910 | Archer {▲} | 1124 654p
+#314p #935 | ar Gainesville {▲} lv | 1100 630p
+325p 940 | lv Gainesville {▲ #} ar | 1040 #619p
+355p 1005 | Hawthorne {▲} | 1010 550p
+406p 1015 | Jct. Hwys. 20&315 | 957 538p
+416p 1025 | Interlachen {▲} | 949 529p
+#439p #1055 | ar Palatka {▲} lv | 925 505p
+450p 1105 | lv Palatka {▲} ar | 920 #450p
+510p 1120 | Hastings {▲} | 901 431p
+545p 1159 | ar St. Augustine {▲} lv | 830 400p
+
+[table 572] Homosassa-Inverness-Leesburg-Eustis-Umatilla-Deland-Daytona Beach
+at: 0.745 0.085 0.965 0.30
+date: 1948-03-16
+cols: 581 | 582
+days: Dly | Dly
+AM | ^ DOWN / Run Numbers / UP | PM
+830 | 0 lv Homosassa {▲} ar {miles 117} | 830p
+838 | 4 Homosassa Spgs. {miles 113} | 820p
+845 | 11 Crystal River {▲} {miles 106} | 807p
+900 | 19 Lecanto {miles 98} | 752p
+#915 | 29 ar Inverness {▲} lv {miles 88} | 735p
+930 | 29 lv Inverness {▲} ar {miles 88} | #724p
+1011 | 50 Wildwood {▲} {miles 67} | 650p
+1025 | 60 Leesburg {▲} {miles 57} | 630p
+1050 | 71 Tavares {▲} {miles 46} | 605p
+1100 | 77 Mount Dora {▲} {miles 40} | 555p
+#1110 | 83 ar Eustis {▲} lv {miles 34} | 545p
+1125 | 83 lv Eustis {▲} ar {miles 34} | #530p
+1135 | 89 lv Umatilla {▲} ar {miles 28} | 520p
+#1225p | 117 ar Deland {▲} lv {miles 0} | 430p
+1235p | lv Deland {▲} ar | #415p
+110p | ar Daytona Beach {▲} lv | 340p
+
+[table 573] Miami to Havana. Daily Service by Bus and Air Via Key West
+at: 0.51 0.40 0.965 0.51
+date: 1948-03-16
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+note (FGL) = Via Florida Greyhound Lines, Inc.
+note (AVQ) = Via Aerovias "Q", S.A.
+AM AM AM | ^ READ DOWN / READ UP | PM PM PM
+1000 800 . | lv Miami, Fla. {▲} (FGL) ar | 315p 715p 915p
+215p 1215p . | ar Key West, Fla. {▲} (FGL) lv | 1100 300p 500p
+---
+415p 200p 1015 | lv Key West, Fla. {▲} (AVQ) ar | 945 130p 400p
+500p 245p 1100 | ar Havana, Cuba {▲} (AVQ) lv | 900 1245p 315p
+
+[note] "Whenever possible, passengers should be scheduled to reach Miami the evening before the date of departure for Cuba. Reservations should be made at the Greyhound Terminal immediately on arrival."
+
+[table 574] Miami-Coral Gables-Goulds-Homestead
+at: 0.05 0.51 0.965 0.625
+date: 1948-03-16
+cols: 339 343 329 331 327 325 341 323 321 319 317 315 313 333 311 | 312 334 314 336 338 316 318 320 322 330 342 332 326 340
+days: Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly | Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly
+PM PM PM PM PM PM PM PM PM AM AM AM AM AM AM | ^ READ DOWN / Run Numbers / READ UP | AM AM AM AM AM AM PM PM PM PM PM PM PM AM
+1000p 700p 615p 530p 500p 500p 400p 300p 100p 1100 900 800 600 550 . | lv Miami, Fla. {▲} ar | 720 720 805 835 915 1015 1215p 215p 415p 615p 635p 715p 830p 1215
+1015p 715p 630p 545p 515p 515p 415p 315p 115p 1115 915 815 610 600 . | Coral Gables {▲} | 702 702 745 815 855 955 1155 155p 355p 555p 620p 655p 810p 1155p
+1017p 717p 632p 547p 517p 517p 417p 317p 117p 1117 917 817 612 602 . | Coconut Gr. Jct. {▲} | 659 659 742 812 852 952 1152 152p 352p 552p 617p 652p 807p 1152p
+1027p 727p 642p 557p 527p 527p 427p 327p 127p 1127 927 827 620 610 . | Kendall | 648 648 731 801 841 941 1141 141p 341p 541p 606p 641p 756p 1141p
+1028p 728p 643p 558p 528p 528p 428p 328p 128p 1128 928 828 621 611 . | Rare Bird Farm | 647 647 730 800 840 940 1140 140p 340p 540p 605p 640p 755p 1140p
+1035p 735p 650p 605p 535p 535p 435p 335p 135p 1135 935 835 628 618 . | Perrine {▲} | 638 638 721 751 831 931 1131 131p 331p 531p 556p 631p 746p 1131p
+1039p 739p 654p 609p 539p 539p 439p 339p 139p 1139 939 839 632 622 . | Peters | 636 636 719 749 829 929 1129 129p 329p 529p 554p 629p 744p 1129p
+1045p 745p 700p 615p . 545p 445p 345p 145p 1145 945 845 638 630 . | Goulds {▲} | 632 632 715 745 825 925 1125 125p 325p 525p 550p 625p 740p 1125p
+1050p 750p 705p 620p . 550p 450p 350p 150p 1150 950 850 643 . . | Princeton {▲} | 627 . 710 740 820 920 1120 120p 320p 520p . 620p 735p 1120p
+1105p 805p 720p 635p . 605p 505p 405p 205p 1205p 1005 905 700 . 605 | ar Homestead {▲} lv | 615 . 700 730 810 910 1110 110p 310p 510p . 610p 725p 1110p
+. . 722p . . . . . . . . . . . 607 | ar Florida City lv | 610 . . . . . . . . . . . 722p .
+
+[table 575] Ocala-Inverness-Lakeland
+at: 0.05 0.625 0.46 0.805
+date: 1948-03-16
+cols: 591 | 592
+days: Dly | Dly
+AM | ^ READ DOWN / Run Numbers / READ UP | PM
+830 | 0 lv Ocala, Fla. {▲} ar {miles 146} | 825p
+901 | 20 Juliette {miles 126} | .
+909 | 47 Dunnellon {▲} {miles 121} | 744p
+929 | 37 Hernando {▲} {miles 109} | 724p
+#948 | 43 ar Inverness {▲} lv {miles 103} | 715p
+1000 | 43 lv Inverness {▲} ar {miles 103} | #705p
+1010 | 50 Floral City {▲} {miles 96} | 655p
+1035 | 65 Bushnell {▲} {miles 81} | 630p
+1050 | 80 Webster {miles 66} | 604p
+1107 | 89 Riverland {miles 57} | 547p
+1114 | 91 Richloam {miles 55} | 543p
+1126 | 97 Lacoochee {miles 49} | 532p
+1135 | 98 Trillacoochee {▲} {miles 48} | 529p
+1140 | 99 Trilby {miles 47} | 526p
+#1201p | 106 Dade City {▲} {miles 40} | #515p
+1217p | 116 Zephyrhills {▲} {miles 30} | 449p
+1225p | 121 Lumberton {miles 25} | 441p
+1250p | 137 Kathleen {miles 9} | 416p
+100p | 143 Griffin {miles 5} | 409p
+110p | 146 ar Lakeland, Fla. {▲} lv {miles 0} | 400p
+
+[note] MISPRINT? Table 575, left miles: Dunnellon is printed 47, before Hernando 37; the right miles column (121) gives 25.
+
+[table 576] Lake City-Starke-St. Augustine
+at: 0.46 0.625 0.965 0.71
+date: 1948-03-16
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly ExS | Dly Dly ExS Dly Dly
+AM PM AM AM AM | ^ READ DOWN / READ UP | AM PM PM PM AM
+. 310p 1100 . . | lv Lake City, Fla. {▲} ar | . 240p . 905p .
+. 319p ↓ . . | Ellisville | . ↑ . 846p .
+. 325p ↓ . . | Providence | . ↑ . 841p .
+. 343p 1140 . . | Lake Butler {▲} | . 156p . 826p .
+. 355p ↓ . . | Raiford | . ↑ . 816p .
+. #415p #1205p . . | ar Starke {▲} lv | . 130p . 800p .
+. 420p 1210p . 600 | lv Starke {▲} ar | . #120p 550p #750p .
+. 430p 1220p . 610 | Kingsley | . 110p 540p 740p .
+. 435p 1225p . 615 | Camp Blanding | . 105p 535p 735p .
+1255 505p 100p 715 650 | Green Cove Springs {▲} | 715 1230p 500p 700p 1250
+140 550p 145p 800 . | ar St. Augustine, Fla. {▲} lv | 630 1145 . 615p 1205
+
+[table 577] Ocala-Dunnellon
+at: 0.46 0.71 0.965 0.80
+date: 1948-03-16
+cols: 127 409 107 125 591 | 410 102 416 592
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM PM PM AM | ^ READ DOWN / Run Numbers / READ UP | AM PM PM PM
+1025p 550p 425p 205p 830 | lv Ocala, Fla. {▲} ar | 825 247p 428p 825p
+↓ 612p ↓ ↓ 901 | lv Juliette lv | 752 ↑ 356p ↑
+1101p 620p 504p 244p 909 | ar Dunnellon, Fla. {▲} lv | 745 207p 348p 744p

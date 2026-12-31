@@ -1,0 +1,309 @@
+format: 2
+page: bus_0273
+printed: 269
+kind: timetable
+company: Western Canadian Greyhound Lines, Ltd.
+text: Tables 557-565
+
+[signs]
+# = ? not explained on this page (page 268 of the same company: Rest stop)
+‖ = ? not explained on this page (page 268 of the same company: Lunch stop)
+f = ? not explained on this page (page 268 of the same company: Flag stop)
+X = ? not explained on this page (page 268 of the same company: No local service — through service to from points beyond)
+▲ = ? not explained on this page (page 268 of the same company: Agency)
+
+[note] Empty places are printed as dashed lines; they are written here as not running (.).
+
+[table 557] Calgary-Banff-Cranbrook
+at: 0.04 0.07 0.27 0.37
+date: 1948-06-15
+clock: (MT) and (PT) printed at Mt. Eisenhower Ld. and B. C. Boundary
+cols: - | -
+days: Dly | Dly
+AM | ^ DN / UP | PM
+700 | lv Calgary, Alta. {▲} ar | 920p
+940 | ar Banff {▲} lv | 630p
+---
+[115] | . | [168]
+---
+1015 | lv Banff {▲ X} ar | 600p
+1053 | Johnson Canyon {X} | 521p
+1105 | Mt. Eisenhower Jct. {X} | 511p
+1117 | Mt. Eisenhower Ld. (MT) | 450p
+1027 | B. C. Boundary (PT) | 341p
+‖1040 | ar Marble Canyon, B.C. lv | 326p
+1105 | lv Marble Canyon, B.C. ar | #316p
+1111 | Numa Valley | 309p
+1126 | Hawk Creek | 253p
+1137 | Vermilion Camp | 240p
+1207p | Kootenay Crossing | 211p
+1220p | Ray's Station | 200p
+#105p | ar Radium Hot Springs {▲} lv | 100p
+120p | lv Radium Hot Springs {▲} ar | ‖1238p
+121p | Kootenay Pk. W. Gate {X} | 1237p
+124p | Golden Highway Jct. {X} | 1233p
+136p | Invermere {X} | 1217p
+142p | Windermere Jct. {X} | 1209p
+203p | Fairmont Hot Spgs. {X} | 1143
+208p | Dutch Creek {X} | 1138
+#217p | ar Columbia Lake Stn. {X} lv | 1129
+227p | lv Columbia Lake Stn. {X} ar | #1119
+242p | Canal Flat {X} | 1102
+247p | Moore's Ser. Sta. {X} | 1056
+310p | Skookumchuk {X} | 1028
+331p | Crook's Jct. {X} | 1007
+339p | Airport {X} | 959
+#402p | ar Kimberley {▲ X} lv | 937
+407p | lv Kimberley {▲ X} ar | #927
+415p | Marysville {X} | 918
+428p | Perry Creek Jct. {X} | 903
+445p | ar Cranbrook, B.C. {▲ X} lv | 845
+
+[table 558] Spokane-Seattle-Portland-San Francisco-Los Angeles-San Diego
+at: 0.27 0.07 0.575 0.43
+date: 1948-06-25
+cols: - - | - -
+days: Dly Dly | Dly Dly
+note (106) = Northwest Greyhound Lines.
+note (65) = North Coast Transportation Co.
+note (9) = Pacific Greyhound Lines.
+PM AM | ^ DOWN / UP | AM PM
+430p 1215 | lv Spokane, Wash. (106) ar | 940 1150p
+900p 525 | ar Ellensburg, Wash. lv | 410 745p
+1159p 940 | ar Seattle, Wash. (106) lv | 1245 415p
+---
+630p 700 | lv Vancouver, B.C. (65) ar | 1210p 1240
+1135p 1155 | ar Seattle, Wash. (65) lv | 645 745p
+---
+700 100p | lv Seattle, Wash. (65) ar | 1050p 550p
+150p 630p | ar Portland, Ore. (65) lv | 400p 1100
+---
+1215 600p | lv Spokane, Wash. (106) ar | 520 1130p
+655 1120p | lv Yakima, Wash. lv | 1120p 640p
+715 1145p | lv Yakima, Wash. lv | 1105p 610p
+120p 530 | ar Portland, Ore. (106) lv | 500p 1215p
+= Via Pacific Highway
+215p 700 | lv Portland, Ore. (9) ar | 330p 1055
+902p 130p | ar Roseburg, Ore. lv | 830 410
+913p 200p | lv Roseburg, Ore. ar | 819 359
+1224 525p | ar Medford, Ore. lv | 442 1245
+1240 555p | lv Medford, Ore. ar | 420 1230
+417 932p | lv Weed, Calif. lv | 257 1115p
+135p 506 | lv Oakland, Calif. lv | 540p 115p
+200p 625 | ar San Francisco lv | 510p 1245p
+745p 645 | lv San Francisco ar | 325p 1230p
+640 905p | ar Los Angeles lv | 1245 1045p
+700 930p | lv Los Angeles ar | 1133p 850p
+1107 132 | ar San Diego (9) lv | 730p 500p
+= Via Oregon Coast and Redwood Highway
+700p 700 | lv Portland, Ore. (9) ar | 915p 1105
+1035p 1040 | ar Newport, Ore. lv | 540p 730
+1046p 1051 | lv Newport, Ore. ar | 509p 700
+1120 1159p | ar Eureka, Calif. lv | 655 855p
+1201p 1230 | lv Eureka, Calif. ar | 640 835p
+526p 555 | ar Ukiah lv | 1230 253p
+600p 605 | lv Ukiah ar | 1230 243p
+940p 1010 | ar San Francisco lv | 830p 1030
+1125p 1030 | lv San Francisco ar | 820p 1020
+135p 130 | ar Los Angeles lv | 600 815p
+200p 230 | lv Los Angeles ar | 533 803p
+602p 632 | ar San Diego, Calif. (9) lv | 130 400p
+
+[table 562] Winnipeg-Minneapolis-Chicago-New York-Toronto-Montreal
+at: 0.575 0.07 0.965 0.375
+date: 1948-06-25
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+note (2) = Northland Greyhound Lines.
+note (3) = Central Greyhound Lines.
+note (4) = Eastern Canadian Greyhound Lines.
+note (5) = Colonial Coach Lines.
+note (6) = Pennsylvania Greyhound Lines.
+AM AM PM PM | ^ READ DOWN / READ UP | AM PM AM PM
+1140 645 310p 1145p | lv Winnipeg, Man. (2) ar | 645 230p 1245 800p
+↓ ↓ 1045p 620 | ar Fargo, N.D. lv | 1220 715 ↑ ↑
+↓ ↓ 1215 700 | lv Fargo, N.D. ar | 1159p 630 ↑ ↑
+1215 650p 615 1215p | ar Minneapolis, Minn. lv | 645p 1230 100p 700
+1245 730p 700 115p | lv Minneapolis, Minn. ar | 600p 1145p 1145 645
+805 220 205p 820p | ar Madison, Wisc. lv | 1055 425p 445 1140p
+805 245 315p 830p | lv Madison, Wisc. ar | 1055 425p 445 1140p
+1145 615 600p 1215 | ar Chicago, Ill. (2) lv | 700 1230p 1230 745p
+---
+1230p 645 715p 1245 | lv Chicago, Ill. (3) ar | 630 1130 1030p 705p
+1005p 315p 500 915 | ar Detroit, Mich. (3) lv | 1159p 400 400p 1145
+1100p 510p 645 1100 | lv Detroit, Mich. (4) ar | 959p 322 249p 654
+654 1244 154p 609p | ar Toronto, Ont. (4) lv | 125p 735p 645 1115p
+730 . . 730p | lv Toronto, Ont. (5) ar | . 650p 600 1035p
+525p . . 640 | ar Montreal, Que. (5) lv | . 730 700p 1130
+---
+1245p 645 715p 1245 | lv Chicago, Ill. (3) ar | 415 1055 1055p 555p
+840p 220p 240 900 | ar Toledo, O. lv | 1025p 445 445p 1245p
+840p 220p 240 900 | lv Toledo, O. ar | 1025p 445 445p 1245p
+1205 545p 605 1230p | ar Cleveland, O. lv | 700p 130 115p 915
+1245 615p 645 100p | lv Cleveland, O. ar | 630p 100 1245p 845
+135p 540 705p 155 | ar Scranton, Pa. lv | 530 1220p 1159p 825p
+205p 610 735p 220 | lv Scranton, Pa. ar | 500 1150 1135p 755p
+650p 1025 1159p 630 | ar New York, N.Y. (3) lv | 1245 715 700p 315p
+---
+1245p 945 615p 100 | lv Chicago, Ill. (6) ar | 630 1159 845p 425p
+610p 217p 1053p 525 | ar Fort Wayne, Ind. lv | 203 718 348p 1150
+640p 247p 1108p 555 | lv Fort Wayne, Ind. ar | 148 648 333p 1120
+633 113 940 430p | ar Pittsburgh, Pa. lv | 530p 1030p 700 255
+715 230 1000 520p | lv Pittsburgh, Pa. ar | 446p 1001p 601 230
+1221p 716 321p 1012p | ar Harrisburg, Pa. lv | 1159 515p 115 938p
+1251p 746 336p 1027p | lv Harrisburg, Pa. ar | 1128 445p 100 923p
+658p 1251p 928p 424 | ar New York, N.Y. (6) lv | 605 1135 750p 335p
+
+[table 559] Calgary-Hanna-Oyen
+at: 0.04 0.43 0.34 0.70
+date: 1948-06-01
+cols: - 136 134 | 133 135 -
+days: Dly Dly Dly | Dly Dly Dly
+note (41) = ? not explained on this page
+PM PM AM | ^ DOWN / Run Numbers / UP | PM AM PM
+. 500p 730 | lv Calgary, Alta. {▲} ar | 1130p 1145 .
+. 515p 745 | Hubalta | 1115p 1130 .
+. 527p 757 | Chestermere Lake | 1103p 1118 .
+. f539p f809 | Langdon Jct. | f1051p f1106 .
+. 549p 819 | Dalroy Jct. | 1041p 1056 .
+. f601p f831 | Keoma Jct. ½ N. | f1029p f1044 .
+. #615p #845 | ar Irricana {▲} lv | 1015p 1030 .
+. 625p 855 | lv Irricana {▲} ar | #1005p #1020 .
+. 639p 909 | Beiseker {▲} | 951p 1006 .
+. 658p 928 | Biebricks Ser. Sta. {▲} | 932p 947 .
+. 710p 940 | ar Central Ser. Sta. lv | 920p 935 .
+---
+920p 715p 945 | lv Central Ser. Sta. (41) ar | 910p 930 700p
+950p 745p 1015 | ar Carbon (41) lv | 840p 900 630p
+---
+. 715p 945 | lv Central Ser. Sta. ar | 915p 930 .
+. 722p 952 | Humboldt School | 908p 923 .
+. 735p 1005 | Kerby School | 855p 910 .
+. 745p 1015 | Anderson's Jct. | 845p 900 .
+. #800p #1030 | ar Drumheller {▲} lv | 830p 845 .
+. 810p 1040 | lv Drumheller {▲} ar | #815p #835 .
+. 830p 1100 | Munson {▲} | 756p 816 .
+. 844p 1114 | Morrin Jct. 3 N. {▲} | 742p 802 .
+. 859p 1129 | Michichi Jct. | 726p 746 .
+. 912p 1142 | Delia {▲} | 714p 734 .
+. 928p 1158 | Craigmyle {▲} | 658p 718 .
+. 946p 1216p | Watt Jct. ½ N. | 640p 700 .
+. 1000p ‖1230p | ar Hanna, Alta. {▲} lv | 625p 645 .
+. . 1255p | lv Hanna, Alta. {▲} ar | 605p . .
+. . f120p | Richdale {▲} | f541p . .
+. . f131p | Stanmore | f530p . .
+. . 145p | Scotfield | 515p . .
+. . 155p | Youngstown {▲} | 505p . .
+. . 220p | Chinook {▲} | 440p . .
+. . 230p | Cereal {▲} | 430p . .
+. . 300p | ar Oyen, Alta. {▲} lv | 400p . .
+
+[table 561] Penticton-Vernon-Revelstoke
+at: 0.35 0.43 0.575 0.66
+date: 1948-06-01
+cols: 222 | 221
+days: Dly | Dly
+PM | ^ DOWN / Run Numbers / UP | PM
+1201p | lv Penticton, B.C. {▲} ar | 245p
+#315p | ar Vernon {▲} lv | 1120
+345p | lv Vernon {▲} ar | #1100
+403p | Five Mile | 1042
+410p | Larkin | 1035
+415p | Twelve Mile | 1030
+425p | Armstrong {▲} | 1020
+431p | Landsdowne | 1014
+#445p | ar Enderby {▲} lv | 1000
+455p | lv Enderby {▲} ar | #955
+513p | Grindrod {▲} | 938
+521p | Mara | 931
+544p | Swansea | 909
+#600p | ar Sicamous {▲} lv | 855
+615p | lv Sicamous {▲} ar | #845
+626p | Solsqua | 834
+632p | Cambie | 828
+645p | Malakwa | 815
+654p | Craigellachie | 806
+705p | Taft | 755
+716p | Nineteen Mile | 744
+729p | Three Valley | 731
+740p | Clan William | 720
+752p | Boulder | 708
+800p | ar Revelstoke, B.C. {▲} lv | 700
+
+[table 561A] Penticton-Vernon-Salmon Arm
+at: 0.35 0.66 0.575 0.80
+date: 1948-06-01
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ DOWN / UP | PM PM
+330p 730 | lv Penticton, B.C. {▲} ar | 1240p 1010p
+#645p #1040 | ar Vernon, B.C. {▲} lv | 930 700p
+---
+[220] [218] | . | [217] [219]
+---
+700p 1050 | lv Vernon, B.C. {▲} ar | #905 #640p
+713p 1103 | Five Mile | 852 624p
+720p 1109 | Larkin | 845 618p
+725p 1113 | Twelve Mile | 840 613p
+735p 1122 | Armstrong {▲} | 830 603p
+743p 1128 | Lansdowne | 822 555p
+757p 1141 | Enderby {▲} | 808 540p
+809p 1152 | Broadway Jct. | 756 528p
+816p 1158 | Deep Creek Jct. | 749 520p
+828p 1209p | Larch Hill Jct. | 737 508p
+835p 1215p | ar Salmon Arm, B.C. {▲} lv | 730 500p
+
+[table 564] Kamloops-Vernon-Penticton
+at: 0.66 0.40 0.965 0.58
+date: 1948-06-01
+cols: 177 181 175 | 182 178 176
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ DOWN / Run Numbers / UP | AM PM PM
+700p 145p 900 | lv Kamloops, B.C. {▲} ar | 1045 830p 315p
+711p 156p 912 | Skelly's Ranch | 1032 817p 304p
+724p 209p 927 | Barnhartvale | 1017 802p 251p
+728p 213p 932 | Barn Flats | 1012 757p 247p
+743p 228p 949 | Holmwood | 955 740p 232p
+750p 235p 957 | Duck Meadows | 947 732p 225p
+806p 251p 1014 | Monte Lake {▲} | 930 715p 209p
+#815p #300p #1025 | ar Westwold {▲} lv | 920 705p 200p
+825p 310p 1030 | lv Westwold {▲} ar | #915 #700p #150p
+835p 320p 1042 | Rocky Point | 903 648p 140p
+847p 332p 1055 | Falkland {▲} | 850 635p 128p
+859p 344p 1108 | Sweetsbridge | 837 622p 116p
+909p 354p 1120 | Swebb's Bridge | 825 610p 106p
+919p 404p 1132 | O'Keefe Siding | 813 558p 1256p
+927p 412p 1141 | O'Keefe Ranch | 804 549p 1248p
+931p 416p 1146 | Swan Lake | 759 544p 1244p
+945p #430p ‖1159 | ar Vernon {▲} lv | 745 530p 1230p
+. 450p 100p | lv Vernon {▲} ar | . #450p #1215p
+. 810p 440p | ar Penticton, B.C. {▲} lv | . 130p 900
+
+[table 565] Calgary-Waterton Lakes
+at: 0.66 0.60 0.965 0.80
+date: 1948-06-15
+cols: 117 | 118
+days: Dly | Dly
+PM | ^ DOWN / Run Numbers / UP | PM
+1230p | lv Calgary, Alta. {▲} ar | 115p
+1246p | Midnapore | 100p
+f100p | De Winton Jct. 1 W. | f1246p
+112p | Okotoks {▲} | 1234p
+f123p | Aldersyde Jct. ½ E. | f1224p
+#135p | ar High River {▲} lv | 1212p
+145p | lv High River {▲} ar | #1207p
+f203p | Cayley {▲} | f1150
+218p | Nanton {▲} | 1136
+233p | Parkland Jct. 1 E. | 1122
+248p | Stavely {▲} | 1108
+304p | Claresholm {▲} | 1053
+317p | Woodhouse | 1041
+324p | Gramum Jct. 1 E. {▲} | 1034
+#350p | ar MacLeod {▲} lv | 1010
+400p | lv MacLeod {▲} ar | #1000
+418p | Peigan Jct. | 942
+437p | Brocket | 923
+f451p | Pincher | f909
+456p | Pincher Creek {▲} | 904
+527p | Twin Butte | 833
+600p | ar Waterton Lakes {▲} lv | 800
