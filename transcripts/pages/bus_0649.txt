@@ -1,0 +1,129 @@
+format: 2
+page: bus_0649
+printed: 645
+kind: timetable, map
+company: Northwestern Stage Lines, Inc.; Scenic Stages
+text: Tables 4586-4588
+
+[note] Northwestern Stage Lines, Inc.: Harold A. Craig, 1121 Grove St., Boise, Idaho; George Taylor, 828 D. St., Lewiston, Idaho.
+[note] All Times Shown Are Standard Time.
+[note] Map of Northwestern Stage Lines and Scenic Stages: Northwestern Stage Line Spokane, Spangle, Rosalia, Thornton, Colfax, Pullman, Moscow, Bovill, Lewiston, Grangeville, Riggins, New Meadows, Mc Call, Cascade, Banks, Boise, Council, Cambridge, Weiser; Scenic Stages Spalding, Craigmont, Kamiah, Kooskia to Grangeville, and Boise-Emmett; connecting lines to Copeland, Farragut Naval Base, Couer d'Alene, Wallace and Missoula, Orofino, Nez Perce, Seattle and Northwest, Portland, Bend, Payette, Caldwell, Nampa, Mountain Home, Twin Falls, Burley, Rupert, American Falls, Pocatello, Idaho Falls, Yellowstone National Park, Winnemucca, Reno, San Francisco, Wells, Ogden and Salt Lake City, Logan.
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+
+[table 4586] Grangeville-Lewiston
+at: 0.03 0.53 0.48 0.67
+date: 1948-05-11
+clock: Standard time as shown; zone not named for the table
+company: Northwestern Stage Lines, Inc.
+cols: 5 | 6
+days: Dly | Dly
+# = Rest stop.
+[note] The column numbers are Run Numbers.
+840 | lv Grangeville, Idaho ar | 905p
+925 | Sites | 825p
+935 | Kooskia | 815p
+1000 | Kamiah | 750p
+#1035 | ar Nezperce lv | 715p
+1040 | lv Nezperce ar | #705p
+1110 | Craigmont | 635p
+1125 | Winchester | 620p
+1201p | Culdesac | 535p
+1215p | Lapwai | 515p
+1223p | Spaulding | 507p
+1245p | ar Lewiston lv | 445p
+
+[table 4587] Salt Lake City-Pocatello-Boise-Cascade-McCall-New Meadows-Weiser-Grangeville-Spokane
+at: 0.49 0.10 0.96 0.58
+date: 1948-05-11
+clock: Standard time as shown; Riggins given in both Mountain and Pacific
+company: Northwestern Stage Lines, Inc.
+cols: - - - | - - - -
+days: Dly Dly Dly | Dly Dly Dly Dly
+♦ (printed like a drop, a small dot above a larger one) = Overland Greyhound Lines.
+✤ = Pacific Greyhound Lines.
+‡ (printed as two dots joined, one over the other) = Boise Winnemucca Stages.
+§ = Pacific Trailways.
+# = Rest stop.
+‖ = Meal Stop.
+▲ = ? not explained
+♦950p ♦230 §930p | lv Salt Lake City, Utah ar | ♦1130 ♦430 §540 .
+♦1100p ♦345 §1045p | Ogden, Utah | ♦1030 ♦319 §425 .
+♦1159p ↓ ↓ | Pocatello, Ida. | ↑ ↑ ↑ .
+♦320 ♦825 §240 | Burley | ♦529 ♦1100p §1231 .
+♦430 ♦940 §400 | Twin Falls | ♦524 ♦950p §1100p .
+♦814 ♦150p §750 | ar Boise, Ida. lv | ♦1240 ♦530p §700p .
+---
+↓ . 740 | lv San Francisco, Cal. {✤} ar | . 525p . .
+↓ . 1110 | Sacramento, Cal. {✤} | . 200p . .
+↓ . 420p | Reno, Nev. {✤} | . 850 . .
+↓ . 945p | Winnemucca {‡} | . 420 . .
+↓ . 530p | ar Boise, Ida. {‡} lv | . 1030p . .
+---
+↓ 115p 645 | lv Caldwell, Ida. {♦} ar | 1235p 233 §550p 620p
+↓ 135p 705 | Nampa {♦} | 1215p 245 §530p 559p
+↓ 220p 745 | ar Boise, Ida. {♦} lv | 1130 135 §445p 515p
+---
+↓ . 625p | lv Bend, Ore. {§} ar | . 1200p . .
+↓ . 1025p | Burns, Ore. {§} | . 850 . .
+↓ . 445 | ar Boise, Ida. {§} lv | . 345 . .
+---
+[3] . [1] | ^ Run Numbers | . [2] [4] .
+300p . 815 | lv Boise {▲} ar | . 1020p 425p .
+350p . 905 | Horseshoe Bend | . 930p 335p .
+#410p . #925 | ar Banks lv | . 910p 315p .
+420p . 935 | lv Banks ar | . #900p #310p .
+455p . 1010 | Smith's Ferry | . 830p 235p .
+525p . 1040 | ar Cascade {▲} lv | . 800p 205p .
+525p . 1045 | lv Cascade {▲} ar | . 755p 205p .
+550p . 1110 | Donnelly | . 730p 140p .
+610p . 1130 | ar McCall {▲} lv | . 715p 115p .
+615p . 1135 | lv McCall {▲} ar | . 710p 110p .
+635p . ‖1200p | ar New Meadows {▲} lv | . 645p 1245p .
+---
+. [4] ↓ | ^ Run Numbers | . ↑ [3] .
+. 930 ↓ | lv Weiser {▲} ar | . ↑ 910p .
+. 1015 ↓ | Midvale {▲} | . ↑ 820p .
+. 1030 ↓ | Cambridge {▲} | . ↑ 815p .
+. 1105 ↓ | Mesa Orchards | . ↑ 750p .
+. 1120 ↓ | Council {▲} | . ↑ 735p .
+. 1155 ↓ | Tamarack | . ↑ 705p .
+. ‖1210p ↓ | ar New Meadows lv | . ↑ 650p .
+---
+. . [1] | ^ Run Numbers | . [2] . .
+. . 1230p | lv New Meadows {▲} ar | . ‖620p . .
+. . 105p | Polock | . 540p . .
+. . 120p | ar Riggins (M.S.T.) lv | . 525p . .
+. . 1220p | lv Riggins (P.S.T.) ar | . #415p . .
+. . 1235p | Lucille | . 400p . .
+. . 1250p | Slate Creek | . 345p . .
+. . #110p | ar Whitebird lv | . 325p . .
+. . 120p | lv Whitebird ar | . 325p . .
+. . #210p | ar Grangeville lv | . 235p . .
+---
+. . 300p | lv Grangeville {♦} ar | . 205p . .
+. . 358p | Craigmont {♦} | . 107p . .
+. . 545p | ar Lewiston, Ida. {♦} lv | . 1130 . .
+. . 615p | lv Lewiston, Ida. {♦} ar | . 1102 . .
+. . 722p | Pullman, Wash. {♦} | . 932 . .
+. . 700p | Moscow, Ida. {♦} | . 949 . .
+. . 950p | ar Spokane, Wash. {♦} lv | . 700 . .
+[note] A curved arrow leads from the foot of the Run 4 column (arriving New Meadows 12 10 PM from Weiser) into the Run 1 column (leaving New Meadows 12 30): passengers or run continue there.
+[note] A curved arrow leads from the Run 2 column at New Meadows (6 20 PM) up into the Run 3 column (leaving New Meadows 6 50 PM for Weiser).
+[note] MISPRINT? Table 4587, down, Winnemucca-Boise: arrival Boise 5 30 is printed bold (PM) after leaving Winnemucca 9 45 PM; surely 5 30 A M.
+[note] MISPRINT? Table 4587, up, Boise-Caldwell: Boise 1 35, Nampa 2 45, Caldwell 2 33 AM; Nampa 2 45 is after Caldwell 2 33, probably 2 15 is meant.
+[note] MISPRINT? Table 4587, down: Pullman 7 22, then Moscow 7 00 PM; the Moscow time is earlier than Pullman.
+
+[table 4588] Boise-Eagle-Star-Emmett
+at: 0.50 0.60 0.73 0.71
+date: 1947-10-17
+clock: Mountain
+company: Scenic Stages
+cols: - - | - -
+days: Dly Dly | Dly Dly
+▲ = ? not explained
+[note] Scenic Stages, Harold Craig, Owner, 3709 Kootenai, Boise, Ida. Mountain Time.
+400p 800 | lv Boise, Ida. {▲} {fare .00} ar | 1045 645p
+420p 820 | Eagle {▲} {fare .35} | 1025 625p
+440p 840 | Star {▲} {fare .50} | 1005 605p
+515p 915 | ar Emmett, Ida. {▲} {fare 1.00} lv | 930 530p
+[note] Connections at Boise with Union Pacific Stages east and west.
