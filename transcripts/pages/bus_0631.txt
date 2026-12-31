@@ -1,0 +1,264 @@
+format: 2
+page: bus_0631
+printed: 627
+kind: timetable
+company: Kerrville Bus Company, Inc.
+text: Hal Peterson, President. Kerrville, Texas
+text: Laredo-Corpus Christi-New Orleans-Lake Charles-San Antonio-Kerrville-Pecos-El Paso-Los Angeles-Roswell-Santa Fe
+text: Tables 4134-4137
+
+[signs]
+Dly = Daily
+f = Flag stop.
+▲ = ? not explained
+(1) = Southwestern Greyhound.
+(3) = Continental Trailways.
+(4) = New Mexico Transportation Co.
+(5) = Pacific Greyhound.
+(8) = Teche Greyhound Lines.
+↳ = curved arrow: the bus goes over into the next column (see note under table 4135)
+⤴ = curved arrow: the bus comes over from the column beside it (see note under table 4135)
+
+[table 4134] Laredo-Corpus Christi-New Orleans-San Antonio-Kerrville-Pecos-El Paso-Los Angeles-Santa Fe
+at: 0.03 0.11 0.96 0.48
+date: 6-15-48
+cols: - - - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM AM AM AM AM AM | ^ READ DOWN / READ UP | PM PM PM PM PM AM AM AM
+200p 1201p 1201p 730 730 730 200 200 | lv Laredo, Tex. {(1)} ar | 1245p 415p 415p 655p 1000p 100 100 615
+615p 415p 415p 1145 1145 1145 615 615 | ar San Antonio {(1)} lv | 830 1201p 1201p 245p 545p 845p 845p 200
+---
+135p 135p 1005 1005 730 730 100 100 | lv Corpus Christi {(1)} ar | 1253p 438p 438p 738p 1000p 1240 1240 608
+558p 558p 220p 220p 1152 1152 509 509 | ar San Antonio {(1)} lv | 830 1215p 1215p 315p 540p 830p 830p 200
+---
+1100p 930p 930p 630p 630p 230p 1030 1030 | lv New Orleans {(8)} ar | 650 650 830 140p 140p 320p 1020p 1020p
+620 455 455 215 215 1040p 705p 705p | ar Lake Charles {(8)} lv | 1125p 1125p 1250 530 530 705 205p 205p
+650 510 510 230 230 1055p 720p 720p | lv Lake Charles {(1)} ar | 1110p 1110p 1235 514 514 645 135p 135p
+1155 1030 1030 715 715 400 1225 1225 | ar Houston {(1)} lv | 605p 605p 730p 1215 1215 200 830 830
+1230p 1030 1030 745 745 500 1245 1245 | lv Houston {(1)} ar | 533p 533p 710p 1153p 1153p 110 700 700
+640p 512p 512p 145p 145p 1123 630 630 | ar San Antonio {(1)} lv | 1100 1100 100p 530p 530p 715p 115 115
+---
+800p 600p 530p 230p 145p 1220p 830 720 | lv San Antonio, Tex. {▲} ar | 815 1050 1159 200p 445p 630p 745p 1130p
+f ↓ f f ↓ f ↓ f | Leon Springs | f f ↑ f f ↑ f ↑
+850p ↓ 625p 325p ↓ 115p ↓ 815 | Boerne {▲} | 720 1000 ↑ 105p 350p ↑ 650p ↑
+915p ↓ 655p 355p ↓ 145p ↓ 845 | Comfort {▲} | 650 935 ↑ 1235p 320p ↑ 620p ↑
+930p ↓ 710p 410p ↓ 200p ↓ 900 | Center Point | 635 920 ↑ 1220p 305p ↑ 605p ↑
+945p ↓ 725p 425p ↓ 215p ↓ 915 | Legion | 620 905 ↑ 1205p 250p ↑ 550p ↑
+↓ 720p ↓ ↓ 305p ↓ 950 ↓ | Bandera | ↑ ↑ 1040 ↑ ↑ 510p ↑ 1010p
+1000p 820p 730p 430p 405p 220p 1050 920 | ar Kerrville {▲} lv | 615 900 940 1201p 245p 410p 545p 910p
+1010p . . 440p . . . 930 | lv Kerrville {▲} ar | . 850 . . 235p . . 900p
+f . . f . . . f | Ingram | . f . . f . . f
+f . . f . . . f | Mountain Home | . f . . f . . f
+f . . f . . . f | Midway | . f . . f . . f
+f . . f . . . f | Segovia Road | . f . . f . . f
+1120p . . 550p . . . 1040 | ar Junction {▲} lv | . 730 . . 125p . . 750p
+1120p . . 615p . . . 1050 | lv Junction {▲} ar | . 700 . . 125p . . 720p
+f . . f . . . f | Roosevelt | . f . . f . . f
+f . . f . . . f | Camp Allison | . f . . f . . f
+1245 . . 740p . . . 1215p | ar Sonora {▲} lv | . 525 . . 1159 . . 555p
+1255 . . 750p . . . 1245p | lv Sonora {▲} ar | . 515 . . 1135 . . 545p
+145 . . 840p . . . 135p | Ozona {▲} | . 425 . . 1045 . . 455p
+245 . . 940p . . . 235p | Sheffield {▲} | . 325 . . 945 . . 355p
+310 . . ↓ . . . 300p | ar Iraan {▲} lv | . 300 . . ↑ . . 330p
+310 . . ↓ . . . 310p | lv Iraan {▲} ar | . 300 . . ↑ . . 320p
+400 . . ↓ . . . 400p | McCamey {▲} | . 210 . . ↑ . . 230p
+500 . . 1115p . . . 510p | ar Ft. Stockton {▲} lv | . 110 . . 810 . . 130p
+510 . . 1125p . . . 525p | lv Ft. Stockton {▲} ar | . 110 . . 810 . . 120p
+620 . . 1235 . . . 645p | ar Pecos {▲} lv | . 1201 . . 700 . . 1210p
+---
+700 . . 1242 . . . 806p | lv Pecos {(1)} ar | . 1153p . . 653 . . 1138
+1051 . . 435 . . . 1159p | ar El Paso, Tex. {(1)} lv | . 600p . . 100 . . 545
+1115 . . 550 . . . 100 | lv El Paso, Tex. {(5)} ar | . 512p . . 1215 . . 525
+1035 . . 250 . . . 1225 | ar Los Angeles, Cal. {(5)} lv | . 630p . . 100 . . 700
+---
+1245p . . 405 . . . 745p | lv Pecos, Tex. {(4)} ar | . 605p . . 355 . . 1205p
+415p . . 720 . . . 1110p | ar Roswell, N.M. {(4)} lv | . 1245p . . 1100p . . 645
+430p . . 735 . . . 1135p | lv Roswell, N.M. {(4)} ar | . 1215p . . 1030p . . .
+950p . . 110p . . . 445 | ar Albuquerque {(4)} lv | . 700 . . 500p . . .
+1010p . . 1205p . . . 405 | ar Santa Fe, N.M. {(4)} lv | . 745 . . 445p . . .
+[note] Table 4134: empty places are printed as dashed lines. The arrows are printed as long arrows or arrow heads where the bus passes. The column left of the first column of times is empty.
+[note] Table 4134: Albuquerque and Santa Fe are both printed with Ar (read down) and Lv (read up), so the times of one row do not follow on the other.
+
+[fares] Tariff, table 4134, four columns O.W. fare
+San Antonio, Tex. | .00 | 7.85 | 1.35 | 3.65
+Leon Springs | .40 | 7.75 | .90 | 3.25
+Boerne | .65 | 7.55 | .70 | 3.05
+Comfort | .95 | 7.20 | .40 | 2.70
+Center Point | 1.10 | 7.05 | .25 | 2.55
+Legion | 1.30 | 6.90 | .25 | 2.40
+ar Kerrville | 1.30 | 6.85 | .00 | 2.35
+lv Kerrville | 1.30 | 6.85 | .00 | 2.35
+Ingram | 1.45 | 6.75 | .25 | 2.25
+Mountain Home | 1.70 | 6.45 | .40 | 1.95
+Segovia Road | 2.20 | 6.00 | .90 | 1.50
+ar Junction | 2.40 | 5.75 | 1.10 | 1.25
+lv Junction | 2.40 | 5.75 | 1.10 | 1.25
+Roosevelt | 2.80 | 5.40 | 1.50 | .90
+Camp Allison | 3.05 | 5.20 | 1.75 | .70
+ar Sonora | 3.65 | 4.50 | 2.35 | .00
+lv Sonora | 3.65 | 4.50 | 2.35 | .00
+Ozona | 4.40 | 3.95 | 3.10 | .75
+Sheffield | 5.30 | 3.00 | 4.00 | 1.65
+lv Iraan | 5.65 | 2.70 | 4.35 | 2.00
+McCamey | 6.15 | 2.10 | 4.85 | 2.50
+ar Ft. Stockton | 7.05 | 1.20 | 5.75 | 3.40
+ar Pecos | 7.85 | .00 | 6.85 | 4.50
+lv Pecos (1) | 7.85 | .00 | 6.85 | 4.50
+ar El Paso (1) | 11.65 | 4.00 | 10.85 | 8.50
+lv El Paso (5) | 11.65 | 4.00 | 10.85 | 8.50
+Los Angeles | 27.25 | 19.25 | 26.10 | 23.75
+lv Pecos (4) | 7.85 | .00 | 6.85 | 4.50
+ar Roswell | 11.40 | 3.60 | 10.00 | 8.10
+lv Roswell | 11.40 | 3.60 | 10.00 | 8.10
+Albuquerque | 14.40 | 7.15 | 13.20 | 11.65
+Santa Fe | 14.40 | 7.15 | 13.20 | 11.65
+
+[table 4135] Austin-La Grange-Cuero-Kenedy
+at: 0.03 0.51 0.49 0.68
+date: 6-15-48
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM PM AM | ^ READ DOWN / READ UP | PM PM PM PM
+630p 145p 1230p 600 | lv Austin, Tex. {▲} ar | 240p 555p 1035p 1159p
+f ↓ f ↓ | Garfield | ↑ f ↑ f
+720p ↓ 120p ↓ | Bastrop {▲} | ↑ 507p ↑ 1102p
+742p ↓ 142p ↓ | Smithville {▲} | ↑ 445p ↑ 1040p
+f ↓ f ↓ | Kirtley | ↑ f ↑ f
+f ↓ f ↓ | West Point | ↑ f ↑ f
+f ↓ f ↓ | Plum | ↑ f ↑ f
+815p ↓ 212p ↓ | ar La Grange {▲} lv | ↑ 412p ↑ 1008p
+. ↓ 245p ↓ | lv La Grange {▲} ar | ↑ 230p ↑ .
+. ↓ 315p ↓ | ar Schulenburg {▲} lv | ↑ 200p ↑ .
+. ↓ 338p ↓ | lv Schulenburg {▲} ar | ↑ 150p ↑ .
+. ↓ 405p ↓ | Hallettsville {▲} | ↑ 120p ↑ .
+. 430p 432p 835 | Yoakum {▲} | 1152 1250p 750p .
+. 500p 500p 900 | ar Cuero {▲} lv | 1125 1220p 725p .
+. ↳ 500p 900 | lv Cuero {▲} ar | 1125 ⤴ 725p .
+. . 528p 927 | Yorktown {▲} | 1057 . 655p .
+. . 539p 940 | Nordheim | 1045 . 644p .
+. . 552p 953 | Runge | 1032 . 631p .
+. . 610p 1010 | ar Kenedy, Tex. {▲} lv | 1015 . 615p .
+[note] Table 4135: at Cuero a curved arrow leads from the second column read down (arrives 5 00 PM) into the third column (leaves 5 00 PM). In read up a curved arrow leads from the first column (arrives Cuero 11 25) into the second column (leaves Cuero 12 20 PM).
+
+[fares] Tariff, table 4135, five columns OW fare
+Austin | .00 | 1.20 | 1.55 | 2.10 | 2.70
+Garfield | .30 | .95 | 1.30 | 2.10 | 2.70
+Bastrop | .60 | .65 | 1.00 | 2.00 | 2.70
+Smithville | .90 | .35 | .70 | 1.70 | 2.50
+ar La Grange | 1.20 | .00 | .35 | 1.35 | 2.15
+lv La Grange | 1.20 | .00 | .35 | 1.35 | 2.15
+ar Schulenburg | 1.55 | .35 | .00 | 1.00 | 1.80
+lv Schulenburg | 1.55 | .35 | .00 | 1.00 | 1.80
+Hallettsville | 1.80 | .70 | .35 | .65 | 1.50
+Yoakum | 1.80 | 1.05 | .70 | .35 | 1.15
+ar Cuero | 2.10 | 1.35 | 1.00 | .00 | .85
+lv Cuero | 2.10 | 1.35 | 1.00 | .00 | .85
+Yorktown | 2.50 | 1.70 | 1.30 | .35 | .50
+Nordheim | 2.65 | 1.85 | 1.50 | .50 | .35
+Runge | 2.70 | 1.95 | 1.60 | .60 | .25
+Kenedy | 2.70 | 2.15 | 1.80 | .85 | .00
+
+[table 4136] San Antonio-Bandera-Kerrville
+at: 0.03 0.70 0.49 0.81
+date: 6-15-48
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ READ DOWN / READ UP | AM PM PM
+600p 145p 830 | lv San Antonio, Tex. ar | 1159 630p 1130p
+620p 205p 850 | Leon Valley | 1139 610p 1110p
+631p 216p 901 | Helotes | 1129 559p 1059p
+644p 229p 914 | Geronimo | 1116 546p 1046p
+701p 246p 931 | Pipe Creek | 1057 529p 1029p
+720p 305p 950 | Bandera | 1040 510p 1010p
+735p 320p 1005 | Medina City | 1025 455p 955p
+820p 405p 1050 | ar Kerrville, Tex. lv | 940 410p 910p
+
+[fares] Tariff, table 4136, three columns O.W. fare
+San Antonio | .00 | .95 | 1.30
+Leon Valley | .25 | .75 | 1.30
+Helotes | .35 | .60 | 1.30
+Geronimo | .50 | .45 | 1.20
+Pipe Creek | .75 | .25 | .95
+Bandera | .95 | .00 | .75
+Medina City | 1.20 | .30 | .50
+Kerrville | 1.30 | .75 | .00
+
+[table 4137] Austin-Gonzales-Victoria-Corpus Christi
+at: 0.50 0.48 0.96 0.80
+date: 2-22-48
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ READ DOWN / READ UP | AM PM PM PM
+555p 145p 925 600 | lv Austin, Texas {▲} ar | 1100 240p 610p 1035p
+↓ f f f | Pilots Knob Rd. | f ↑ f f
+f ↓ ↓ ↓ | Creedmoor | ↑ f ↑ ↑
+f f f f | Mendoza | f f f f
+645p 235p 1015 645 | Lockhart {▲} | 1010 145p 515p 945p
+710p 300p 1040 710 | ar Luling {▲} lv | 940 120p 450p 920p
+710p 310p 1040 710 | lv Luling {▲} ar | 930 120p 450p 920p
+745p 345p 1115 745 | ar Gonzales {▲} lv | 855 1245p 415p 845p
+750p 345p 1125 745 | lv Gonzales {▲} ar | 855 1235p 405p 840p
+815p ↓ ↓ 815 | Shiner | ↑ 1205p ↑ 810p
+↓ f f ↓ | Hochheim | f ↑ f ↑
+835p 430p 1215p 835 | Yoakum {▲} | 815 1152 315p 755p
+905p 500p 1245p 900 | Cuero {▲} | 750 1125 245p 720p
+f f f f | Thomaston | f f f f
+f f f f | Nursery | f f f f
+950p 545p 130p 945 | ar Victoria {▲} lv | 705 1035 200p 635p
+---
+1005p 621p 132p 1030 | lv Victoria {(3)} ar | 524 1035 121p 447p
+1044p 700p 211p 1109 | Edna | 439 951 1245p 411p
+1128p 742p 256p 1153 | El Campo | 400 910 1203p 329p
+1153p 809p 321p 1225p | ar Wharton {(3)} lv | 339 846 1138 306p
+---
+1041p 715p 316p 1037 | lv Victoria {(3)} ar | 307 914 132p 621p
+1142p 818p 418p 1139 | Refugio | 200 805 1213p 502p
+1153p 830p 430p 1152 | Woodsboro | 150 753 1202p 451p
+1219 857p 457p 1219p | Sinton | 122 724 1134 423p
+1232 910p 510p 1232p | Odem | 108 710 1120 409p
+110 950p 550p 112p | ar Corpus Christi {(3)} lv | 1230 630 1040 330p
+---
+. 610p 310p 1150 | lv Victoria {(3)} ar | . . 155p 510p
+. 710p 440p 1250p | ar Port Lavaca lv | . . 105p 410p
+. 923p 536p 1253p | lv Port Lavaca ar | . . 1257p 407p
+. 950p 604p 122p | Tivoli | . . 1232p 339p
+. 1033p 648p 205p | Rockport | . . 1151 256p
+. 1055p 710p 228p | Aransas Pass | . . 1131 235p
+. 1107p 722p 240p | Ingleside | . . 1119 221p
+. 1117p 732p 250p | Gregory | . . 1107 210p
+. 1124p 739p 257p | Portland | . . 1100 203p
+. 1140p 755p 315p | ar Corpus Christi, Tex. {(3)} lv | . . 1045 145p
+
+[fares] Tariff, table 4137, four columns OW fare
+Austin | .00 | 4.00 | 2.70 | 2.10
+Pilots Knob Rd. | .30 | 4.00 | 2.45 | 1.90
+Mendoza | .45 | 4.00 | 2.30 | 1.70
+Lockhart | .60 | 4.00 | 2.10 | 1.55
+ar Luling | .90 | 3.75 | 1.80 | 1.20
+ar Gonzales | 1.30 | 3.35 | 1.40 | .85
+lv Gonzales | 1.30 | 3.35 | 1.40 | .85
+Hochheim | 1.65 | 3.00 | 1.05 | .50
+Yoakum | 1.80 | 2.85 | .90 | .35
+Cuero | 2.10 | 2.55 | .60 | .00
+ar Victoria | 2.70 | 1.95 | .00 | .60
+lv Victoria (Wharton) | 2.70 | ↑ | .00 | .60
+Edna | 3.20 | ↑ | .50 | 1.10
+El Campo | 3.70 | ↑ | 1.00 | 1.60
+Wharton | 4.00 | ↑ | 1.30 | 1.90
+lv Victoria (Corpus Christi) | 2.70 | 1.95 | .00 | .60
+Refugio | 3.60 | 1.05 | .90 | 1.50
+Woodsboro | 3.70 | .95 | 1.00 | 1.60
+Sinton | 3.85 | .55 | 1.40 | 2.00
+Odem | 4.00 | .45 | 1.50 | 2.10
+Corpus Christi | 4.00 | .00 | 1.95 | 2.55
+[fares] Tariff, table 4137 Victoria-Port Lavaca-Corpus Christi, two columns OW fare
+Victoria | .00 | .60
+ar Port Lavaca | .60 | .00
+lv Port Lavaca | .60 | .00
+Tivoli | .90 | .40
+Rockport | 1.55 | 1.05
+Aransas Pass | 1.75 | 1.25
+Ingleside | 1.85 | 1.35
+Gregory | 1.95 | 1.45
+Portland | 1.95 | 1.55
+Corpus Christi | 1.95 | 1.65
