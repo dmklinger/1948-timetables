@@ -1,0 +1,118 @@
+format: 2
+page: bus_0574
+printed: 570
+kind: timetable, map
+company: Delta Coaches, Inc.
+text: Table 3667
+text: The Delta Line. "Friendly Service"
+[skipped] Map of Delta Coaches, Inc. and connecting lines (Mississippi)
+
+[signs]
+▲ = Agency station.
+■ = ? not explained
+(2) = ? not explained
+(4) = ? not explained
+(5) = ? not explained
+(6) = ? not explained
+
+[table 3667] Aberdeen-Grenada-Greenwood-Belzoni
+at: 0.51 0.34 0.95 0.59
+date: 6-24-48
+company: Delta Coaches, Inc.
+cols: 1003 1001 | 1002 1004
+days: Dly Dly | Dly Dly
+PM AM | ^ READ DOWN / READ UP | PM PM
+1230p . | lv Columbus, Miss. ar {(2) (4)} | 224p .
+153p . | ar Aberdeen lv {(2) (4)} | 132p .
+---
+1220p . | lv Tupelo ar {(4)} | 204p .
+132p . | ar Aberdeen, Miss. lv {(4)} | 1256p .
+= <-- Run Numbers -->  (1003, 1001 | 1002, 1004)
+210p . | 0 lv Aberdeen, Miss. ar {▲ ■} | 1205p .
+224p . | 7 Ferguson Plant | 1151 .
+229p . | 10 ar Gibson lv {▲} | 1145 .
+229p . | 10 lv Gibson ar {▲} | 1145 .
+242p . | 17 Trebloc | 1132 .
+251p . | 23 Houlka Creek | 1121 .
+300p . | 29 ar Houston lv {▲ (5)} | 1110 .
+305p 710 | 29 lv Houston ar {▲ (5)} | 1105 750p
+314p 721 | 35 Pyland | 1055 740p
+320p 728 | 39 Vardaman {▲} | 1047 732p
+325p 733 | 42 Hollis Switch | 1042 727p
+331p 740 | 46 Derma | 1035 720p
+333p 745 | 47 Calhoun City {▲} | 1032 717p
+341p 756 | 53 Big Creek | 1020 701p
+357p 820 | 66 Graysport | 956 641p
+405p 832 | 72 Rose's Place | 944 629p
+415p 845 | 79 ar Grenada lv {▲ ■ (6)} | 930 615p
+---
+425p 905 | lv Grenada ar {(2)} | 910 600p
+505p 945 | ar Winona lv {(2)} | 830 520p
+609p 1049 | ar Durant lv {(2)} | 724 417p
+708p 1148 | ar Canton lv {(2)} | 624 317p
+753p 1235p | ar Jackson, Miss. lv {(2)} | 540 230p
+
+[fares] TARIFF of table 3667: station | OW fare | OW fare
+Columbus, Miss. - Aberdeen | .55 | 2.36
+Tupelo - Aberdeen | .75 | 2.55
+Aberdeen, Miss. | .00 | 1.80
+Ferguson Plant | .25 | 1.60
+Gibson | .25 | 1.55
+Gibson | .25 | 1.55
+Trebloc | .40 | 1.40
+Houlka Creek | .50 | 1.25
+Houston | .65 | 1.10
+Houston | .65 | 1.10
+Pyland | .80 | 1.00
+Vardaman | .90 | .90
+Hollis Switch | .95 | .85
+Derma | 1.05 | .75
+Calhoun City | 1.05 | .70
+Big Creek | 1.20 | .60
+Graysport | 1.50 | .30
+Rose's Place | 1.60 | .25
+Grenada | 1.80 | .00
+
+[table 3667A] Vicksburg-Utica-Hazlehurst
+at: 0.54 0.595 0.95 0.775
+date: 2-15-48
+company: Delta Coaches, Inc.
+cols: 1101 1103 | 1102 1104
+days: Dly Dly | Dly Dly
+♮ (printed as two short bars) = Service temporarily discontinued because of road condition.
+X = No interstate passengers handled between Utica, Hazlehurst and intermediate points.
+PM AM | ^ READ DOWN / UP | AM PM
+♮ ♮ | 0 lv Vicksburg, Miss. ar {▲} | ♮ ♮
+♮ ♮ | 5 Beechwood | ♮ ♮
+♮ ♮ | 9 Warners | ♮ ♮
+♮ ♮ | 13 Polks | ♮ ♮
+♮ ♮ | 16 Newmans | ♮ ♮
+♮ ♮ | 19 Betigheimer | ♮ ♮
+♮ ♮ | 22 Gravel Hill | ♮ ♮
+♮ ♮ | 28 ar Utica lv {▲} | ♮ ♮
+. ♮ | 28 lv Utica ar {▲ X} | . ♮
+. ♮ | 32 Utica Institute | . ♮
+. ♮ | 37 Strong's | . ♮
+. ♮ | 41 Dentville | . ♮
+. ♮ | 43 Turkey Creek | . ♮
+. ♮ | 47 Tabernacle | . ♮
+. ♮ | 52 Rainbow Inn | . ♮
+. ♮ | 53 ar Hazlehurst, Miss. lv {▲ X} | . ♮
+
+[fares] TARIFF of table 3667A: station | O.W. fare | O.W. fare | O.W. fare
+Vicksburg, Miss. | .00 | .70 | 1.35
+Beechwood | .25 | .60 | 1.20
+Warners | .25 | .50 | 1.10
+Polks | .30 | .40 | 1.00
+Newmans | .40 | .30 | .95
+Betigheimer | .50 | .25 | .85
+Gravel Hill | .55 | .25 | .80
+Utica | .70 | .00 | .65
+Utica | .70 | .00 | .65
+Utica Institute | .80 | .25 | .55
+Strong's | .90 | .25 | .40
+Dentville | 1.00 | .30 | .30
+Turkey Creek | 1.10 | .40 | .25
+Tabernacle | 1.20 | .50 | .25
+Rainbow Inn | 1.30 | .60 | .25
+Hazlehurst, Miss. | 1.35 | .65 | .00
