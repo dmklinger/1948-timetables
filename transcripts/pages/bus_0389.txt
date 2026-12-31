@@ -1,0 +1,133 @@
+format: 2
+page: bus_0389
+printed: 385
+kind: timetable, map
+company: A. B. C. Coach Lines
+text: A. B. C. Coach Lines (Incorporated); Table 1391 (head of the page)
+
+[signs]
+◊ = Daily except Sundays and Holidays. (explained on page 384)
+‡ = Combination of Ohio Bus Line Company and Hamilton Oxford Bus Line Connection made at Oxford (explained on page 384)
+(1) = Central Greyhound. (explained on page 384)
+(2) = Ohio Bus Lines. (explained on page 384)
+(3) = Pennsylvania Greyhound Lines. (explained on page 384)
+(10) = Southeastern Grey. (explained on page 384)
+(CST) = Central Standard Time - add one hour for Daylight Saving Time. (explained on page 384)
+(EST) = Eastern Standard Time. (explained on page 384)
+▬ = heavy black bar in a column (another bus begins there)
+
+[skipped] map of routes of ABC Coach Lines and connecting carriers
+
+[table 1391] RICHMOND-FORT WAYNE-SOUTH BEND
+at: 0.03 0.06 0.49 0.43
+date: 1948-06-02
+text: Run Numbers, READ DOWN
+cols: 2 2D 4 6 8 12F 12 16 18
+days: Dly ◊ Dly Dly Dly ◊ Dly ◊ Dly
+AM AM AM AM AM PM PM PM PM | ^
+. . . 715 . . 145p . 555p | Hamilton, Ohio ‡ (EST) Lv
+. . . 820 . . 220p . 705p | Richmond, Ind. ‡ (CST) Ar
+---
+. . . ◊745 1100 . 115p 347p 640p | Dayton, Ohio (2) (3) (EST) Lv
+. . . ◊805 1120 . 135p 355p 700p | Richmond, Ind. (2) (3) (CST) Ar
+---
+. . 700 300 500 . 845 . 100p | Jacksonville, Fla. (10) (EST) Lv
+. . 650p 600p 915p . 1215 . 315 | Chattanooga, Tenn. (CST) Lv
+. . 240 230 600 . 900 . 1230p | Lexington, Ky. (CST) Lv
+. . 605 615 954 . 1254p . 424p | Cincinnati, Ohio (10) (EST) Ar
+---
+. . . 700 1000 . 100p . 545p | Cincinnati, Ohio (2) (EST) Lv
+. . . 818 ↓ . 220p . 703p | Oxford, Ohio (2) (EST) Lv
+. . . 748 ↓ . 148p . 633p | Liberty, Ind. (2) (CST) Lv
+. . . 820 1115 . 220p . 705p | Richmond, Ind. (2) (CST) Ar
+---
+. . 550 830 1135 . 240p 430p 715p | Richmond, Ind. (CST) Lv
+. . 607 847 1153 . 300p 448p 731p | Fountain City
+. . 619 859 1205p . 312p 500p 741p | Lynn
+. . 630 910 1220p . 325p 520p 755p | Winchester
+. . 705 940 1250p . 400p ▬ 830p | Portland Ar
+. . 715 950 110p . 400p . 840p | Portland Lv
+. . 726 1001 121p . 412p . 851p | Bryant
+. . 733 1008 128p . 420p . 859p | Geneva
+. . 741 1016 136p . 429p . 908p | Berne
+. ▬ 753 1028 148p . 440p . 919p | Monroe
+. 600 803 1038 158p . 452p . 930p | Decatur
+▬ 645 845 1120 240p . 530p . 1010p | Fort Wayne Ar
+520 ▬ 855 1150 310p 445p 600p . ▬ | Fort Wayne Lv
+550 . 925 1222p 342p 520p 632p . . | Churubusco
+601 . 936 1233p 353p . 643p . . | Merriam
+608 . 943 1240p 400p . 650p . . | Wolf Lake
+616 . 951 1249p 409p . 659p . . | Kimmell
+624 . 959 1258p 418p . 708p . . | Ligonier
+642 . 1018 118p 438p . 728p . . | Benton
+653 . 1030 130p 450p . 740p . . | Goshen
+716 . 1052 152p 512p . 802p . . | Elkhart
+738 . 1118 218p 538p . 828p . . | Mishawaka
+750 . 1130 230p 550p . 840p . . | South Bend, Ind. (CST) Ar
+---
+. . . . . . . . . | Ligonier, Ind. (CST) Lv
+. . . . . . . . . | Kalamazoo, Mich. (EST) Ar
+---
+800 . 1045 315p 630p . 945p . . | South Bend, Ind. (1) (CST) Lv
+1015 . 100p 530p 845p . 1159p . . | St. Joseph, Mich. (1) (EST) Ar
+1025 . 110p 540p 855p . 1210 . . | Benton Harbor, Mich. (1) (EST) Ar
+---
+828 . 1135 414p 853p . 853p . . | South Bend, Ind. (1) (CST) Lv
+1130 . 320p 810p 1155p . 1155p . . | Chicago, Ill. (1) (CST) Ar
+
+[table 1391] SOUTH BEND-FORT WAYNE-RICHMOND
+at: 0.03 0.43 0.49 0.81
+date: 1948-06-02
+text: Run Numbers, READ DOWN
+cols: 1-R 1 3 5 9 13 13D 17 17D
+days: ◊ Dly Dly Dly Dly Dly ◊ Dly Dly
+AM AM AM AM AM AM PM PM PM | ^
+. . 1245 300 645 945 . 1230p . | Chicago, Ill. (CST) (1) Lv
+. . 349 602 949 119p . 334p . | South Bend, Ind. (CST) (1) Ar
+---
+. . . 730 1015 245p . 545p . | Benton Harbor, Mich. (EST) (1) Lv
+. . . 740 1025 255p . 555p . | St. Joseph, Mich. (EST) (1) Lv
+. . . 755 1040 310p . 610p . | South Bend, Ind. (CST) (1) Ar
+---
+. . . . . . . . . | Kalamazoo, Mich. (EST) Lv
+. . . . . . . . . | Ligonier, Ind. (CST) Ar
+---
+. . 530 820 1200p 315p . 610p . | South Bend, Ind. (CST) Lv
+. . 541 832 1212p 327p . 622p . | Mishawaka
+. . 605 858 1238p 353p . 648p . | Elkhart
+. . 625 920 100p 415p . 710p . | Goshen
+. . 635 932 110p 427p . 722p . | Benton
+. . 655 952 130p 447p . 742p . | Ligonier
+. . 703 1001 139p 456p . 751p . | Kimmell
+. . 711 1010 147p 505p . 800p . | Wolf Lake
+. . 718 1017 154p 512p . 807p . | Merriam
+. . 729 1028 204p 523p . 818p . | Churubusco
+. . 800 1100 235p 550p . 850p . | Fort Wayne Ar
+. 550 810 1120 245p 610p 445p . 850p | Fort Wayne Lv
+. 625 850 1200p 325p 650p 530p . 930p | Decatur
+. ↓ 900 1212p 335p 700p . . . | Monroe
+. 645 912 1225p 347p 712p . . . | Berne
+. 652 920 1233p 355p 720p . . . | Geneva
+. 658 927 1240p 402p 727p . . . | Bryant
+. 710 940 1250p 415p 740p . . . | Portland Ar
+600 715 950 105p 415p 745p . . . | Portland Lv
+630 745 1020 135p 445p 815p . . . | Winchester
+644 756 1034 149p 459p 829p . . . | Lynn
+654 808 1044 159p 509p 839p . . . | Fountain City
+710 825 1100 215p 525p 855p . . . | Richmond, Ind. (CST) Ar
+---
+. 830 1130 230p 535p 905p . . . | Richmond, Ind. (CST) (2) Lv
+. 902 ↓ 302p 607p 937p . . . | Liberty, Ind. (CST) (2) Ar
+. 1030 ↓ 430p 737p 1107p . . . | Oxford, Ohio (EST) (2) Ar
+. 1150 315p 550p 855p 1225 . . . | Cincinnati, Ohio (EST) (2) Ar
+---
+. 1245p 430p 1045p 1045p 230 . . . | Cincinnati, Ohio (EST) (10) Lv
+. 239p 555p 1210 1210 355 . . . | Lexington, Ky. (CST) Ar
+. 1142p 200 745 745 1145 . . . | Chattanooga, Tenn. (CST) Ar
+. 434p 455p 148 148 125 . . . | Jacksonville, Fla. (EST) (10) Ar
+---
+. 840 1130 300p 530p 900p . . . | Richmond, Ind. (CST) (2) (3) Lv
+. 1100 150p 520p 750p 1120p . . . | Dayton, Ohio (EST) (2) (3) Ar
+---
+. 830 . 230p 535p ◊905p . . . | Richmond, Ind. (CST) ‡ Lv
+. 1105 . 505p 905p ◊1205 . . . | Hamilton, Ohio (EST) ‡ Ar

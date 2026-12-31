@@ -1,0 +1,181 @@
+format: 2
+page: bus_0388
+printed: 384
+kind: timetable
+company: A. B. C. Coach Lines
+text: A.B.C. Coach Lines Inc. (Incorporated). 446 Utility Building, 116 E. Wayne St., Ft. Wayne 2, Ind.
+text: Tables 1386-1390a (head of the page)
+
+[signs]
+Dly = Daily.
+f = Flag stop.
+◊ = Daily except Sundays and Holidays.
+(A) = For detailed schedule, Winchester-Muncie, see table 1388.
+(B) = For detailed schedule Portland-Muncie, see table 1389.
+(CST) = Central Standard Time - add one hour for Daylight Saving Time.
+(EST) = Eastern Standard Time.
+(1) = Central Greyhound.
+(2) = Ohio Bus Lines. (also ■)
+(3) = Pennsylvania Greyhound Lines.
+(8) = Peoples Rapid Transit Lines.
+(10) = Southeastern Grey.
+(16) = Great Lakes Greyhound Lines of Indiana.
+ExS = Daily except Sunday (also †)
+SH = Sundays and Holidays only. (also c)
+c = Sundays and Holidays only.
+▲ = Agency stations to which baggage may be checked.
+SS = Saturdays and Sundays only. (also printed as a small ring)
+‡ = Combination of Ohio Bus Line Company and Hamilton Oxford Bus Line Connection made at Oxford
+FSS = Friday, Saturday and Sunday only.
+(a) = Will pick up or discharge passengers at south edge of town.
+(b) = Will pick up and discharge passengers at Jct. 27 & 118.
+Sat. = Saturdays only. (also k)
+k = Saturdays only.
+▬ = heavy black bar printed in column 412 at Lapel (another bus begins there).
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+
+[table 1386] MUNCIE-NOBLESVILLE-INDIANAPOLIS
+at: 0.04 0.10 0.73 0.31
+date: 1948-06-02
+clock: Central Standard Time (CST); add one hour for Daylight Saving Time
+text: READ DOWN, READ UP, Run Numbers
+cols: 419 417 415 413 411 409 407 405 401 | 402 404 408 410 412 414 416 420 422
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly ◊ Dly Dly Dly Dly
+PM PM PM PM PM AM AM AM AM | ^ | AM PM PM PM PM PM PM PM PM
+715p 520p 200p . 1200p . 850 ◊655 . | lv Winchester, Ind. ar {▲} (A) (CST) | 845 1200p 155p ◊405p . 655p k920p . .
+800p 605p 245p . 1250p . 940 ◊745 . | ar Muncie lv {▲} (A) (CST) | 800 1110 110p ◊315p . 610p k830p . .
+---
+. 435p 245p 1215p . 1015 815 ◊630 . | lv Portland ar {▲} (B) (CST) | . ◊1130 225p 425p ◊530p . 745p . .
+. 550p 400p 130p . 1130 930 ◊745 . | ar Muncie lv {▲} (B) (CST) | . ◊1015 110p 310p ◊415p . 635p . .
+---
+815p 615p 410p 140p 100p 1145 1000 800 500 | lv Muncie, Ind. ar {▲} (CST) | 745 945 1245p 245p . 545p 630p 900p 1130p
+828p 628p 423p 153p 113p 1158 1013 813 513 | Yorktown {▲} | 732 932 1232p 232p . 532p 617p 847p 1117p
+837p 637p 432p 202p 122p 1207p 1022 822 522 | Daleville {▲} | 723 923 1223p 223p . 523p 608p 838p 1108p
+840p 640p 435p 205p 125p 1210p 1025 825 525 | Chesterfield | 720 920 1220p 220p . 520p 605p 835p 1105p
+853p 653p 448p 218p 138p 1223p 1038 838 538 | Anderson {▲} | 707 907 1207p 207p . 507p 552p 822p 1052p
+913p 713p 508p 238p 158p 1243p 1058 858 558 | Lapel {▲} | 647 847 1147 147p ▬ 447p 532p 802p 1032p
+930p 730p 525p 255p 215p 100p 1115 915 615 | Noblesville {▲} | 630 830 1130 130p 400p 430p 515p 745p 1015p
+940p 740p 535p 305p 225p 110p 1125 925 625 | Ben Hur | 620 820 1120 120p 350p 420p 505p 735p 1005p
+945p 745p 540p 310p 230p 115p 1130 930 630 | Allisonville | 615 815 1115 115p 345p 415p 500p 730p 1000p
+951p 751p 546p 316p 236p 121p 1136 936 636 | Rolling Ridge | 609 809 1109 109p 339p 409p 454p 724p 954p
+1015p 815p 610p 340p 300p 145p 1200p 1000 700 | ar Indianapolis, Ind. lv {▲} (CST) | 545 745 1045 1245p 315p 345p 430p 700p 930p
+---
+1130p 815p 630p 430p 430p 205p 115p 115p 855 | lv Indianapolis ar (3) (CST) | 530 730 945 1100 100p 300p 415p 530p 800p
+120 1017p 820p 620p 620p 355p 327p 327p 1107 | ar Terre Haute, Ind. lv (3) | 340 540 755 900 1110 100p 203p 340p 610p
+600 340 100 1100p 1100p 850p 900p 900p 440p | ar St. Louis, Mo. lv (3) | 1100p 100 300 . 630 . 830 1100 130p
+---
+1100p 900p 700p 400p 300p 200p 100p 1000 700 | lv Indianapolis, Ind. ar (3) | 545 545 1000 1200p 255p . 400p 655p 855p
+255 1255 1100p 755p 700p 555p 500p 155p 1100 | ar Louisville, Ky. lv (3) | 245 245 600 800 1100 . 1201p 300p 500p
+---
+1115p 1115p 615p . 515p . 1215p 1215p 715 | lv Indianapolis, Ind. ar (16) | 510 . 910 1150 125p . 325p . 850p
+515 515 1140p . 1145p . 540p 540p 1240p | ar Evansville, Ind. lv (16) | 1100p . 245 625 830 . 945 . 125p
+
+[table 1387] MUNCIE-NEW CASTLE-MT. PLEASANT-RICHMOND
+at: 0.04 0.32 0.97 0.55
+date: 1948-06-02
+text: READ DOWN, READ UP, Run Numbers
+cols: 323 319 315 515 313 509 311 309 305 503 303 301 | 304 504 306 308 310 312 314 516 316 318 320 324
+days: Sat. Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Sat. Dly
+PM PM PM PM PM PM PM PM AM AM AM AM | ^ | AM AM AM AM PM PM PM PM PM PM PM AM
+note 515,509,503,504,516 = Via U.S. 35
+note 323 rows lv Richmond, Ind. to Cincinnati, Ohio = An arrow leads from the Richmond arrival of 319 into column 323 and down to the Dayton connection below.
+830p 720p 420p 410p 240p 105p 110p 1220p 940 ? 545 530 | lv Muncie, Ind. ar {▲} (CST) | 730 745 1010 1105 105p 400p 410p 535p 600p 855p 1010p 1235
+852p ↓ 442p - ↓ - 132p ↓ ↓ - 607 ↓ | Cowan | 706 - ↑ 1043 ↑ 338p ↑ - ↑ ↑ ↑ ↑
+858p ↓ 448p - ↓ - 138p ↓ ↓ - 613 ↓ | Oakville | 702 - ↑ 1037 ↑ 332p ↑ - ↑ ↑ ↑ ↑
+904p 744p 454p - 304p - 144p 1244p 1004 - 619 554 | Springport | 656 - 946 1031 1241p 326p 346p - 536p 831p 946p 1211
+908p 748p 458p - 308p - 148p 1248p 1008 - 623 558 | Mt. Summit | 652 - 942 1027 1237p 322p 342p - 532p 827p 942p 1207
+920p 800p 510p - 320p - 205p 100p 1020 - 635 610 | New Castle {▲} | 640 - 930 1015 1225p 310p 330p - 520p 815p 930p 1155p
+. 824p 534p - 344p - . 124p 1044 - . 634 | Hagerstown {▲} | . - 906 951 1201p . 306p - 456p 751p . 1131p
+. 838p 548p - 358p - . 138p 1058 - . 648 | Greensfork {▲} | . - 852 937 1147 . 252p - 442p 737p . 1117p
+. ↓ ↓ 430p ↓ 125p . ↓ ↓ 650 . ↓ | Mt. Pleasant | . 725 ↑ ↑ ↑ . ↑ 515p ↑ ↑ . ↑
+. ↓ ↓ 436p ↓ 131p . ↓ ↓ 656 . ↓ | Blountsville | . 719 ↑ ↑ ↑ . ↑ 509p ↑ ↑ . ↑
+. ↓ ↓ 444p ↓ 139p . ↓ ↓ 704 . ↓ | Losantville | . 711 ↑ ↑ ↑ . ↑ 501p ↑ ↑ . ↑
+. ↓ ↓ 454p ↓ 149p . ↓ ↓ 714 . ↓ | Economy | . 701 ↑ ↑ ↑ . ↑ 451p ↑ ↑ . ↑
+. ↓ ↓ 502p ↓ 157p . ↓ ↓ 722 . ↓ | Williamsburg | . 653 ↑ ↑ ↑ . ↑ 443p ↑ ↑ . ↑
+. ↓ ↓ 507p ↓ 202p . ↓ ↓ 727 . ↓ | Webster Rd. | . 648 ↑ ↑ ↑ . ↑ 438p ↑ ↑ . ↑
+. 900p 610p 525p 420p 220p . 200p 1120 745 . 710 | ar Richmond, Ind. lv {▲} (CST) | . 630 830 915 1125 . 230p 420p 420p 715p . 1055p
+---
+↓ 905p 710p 535p 535p 230p . 230p 1130 830 . 830 | lv Richmond, Ind. ar (2) (CST) | . . 820 820 1115 . 220p 220p 220p 705p . 1035p
+↓ 937p ↓ 607p 607p 302p . 302p ↓ 902 . 902 | Liberty, Ind. (2) (CST) | . . 748 748 ↑ . 148p 148p 148p 633p . 1003p
+↓ 1107p ↓ 737p 737p 430p . 430p ↓ 1030 . 1030 | Oxford, Ohio (2) (EST) | . . 818 818 ↑ . 220p 220p 220p 703p . 1033p
+↓ 1225 1015p 855p 855p 550p . 550p 315p 1150 . 1150 | ar Cincinnati, Ohio lv (2) (EST) | . . 700 700 1000 . 100p 100p 100p 545p . 915p
+---
+c900p 1045p 650p 530p . 300p 200p 320p 1150 800 . 840 | lv Richmond, Ind. ar (2) (3) (CST) | . 605 ◊805 . 1020 1120 155p 355p . 715p 700p 925p
+c1120p ↓ 908p 750p . 520p 420p 528p 158p 1008 . 1100 | Dayton, Ohio (2) (3) (EST) | . 547 ◊745 . 1002 1100 ↑ 347p . ↑ 640p 917p
+. 245 1115p . . . . 800p 430p 1210p . . | Columbus, Ohio (3) (CST) | . 340 . . 755 . 1155 130p . 515p . 700p
+. 905 615 . . . . 205 1050p 630p . . | ar Pittsburg, Pa. lv (3) (EST) | . 840p . . 100 . 535 710 . 1100 . 1240p
+---
+. ◊905p . 535p . 230p . . . . . 830 | lv Richmond, Ind. ar ‡ (CST) | . . 820 . . . 220p 220p . 705p . 1035p
+. ◊1205 . 905p . 505p . . . . . 1105 | ar Hamilton, O. lv ‡ (EST) | . . 715 . . . 145p 145p . 555p . 945p
+[note] MISPRINT? Columbus, Ohio is marked (CST) among Eastern Standard Time stations.
+[note] Run 503: the minutes of the 6 3? departure from Muncie are damaged in the scan; what can be read is 6 3 and one lost figure.
+
+[table 1388] MUNCIE-WINCHESTER
+at: 0.04 0.55 0.73 0.63
+date: 1948-06-02
+clock: Central Standard Time (CST)
+text: READ DOWN, READ UP, Run Numbers
+cols: 125 121 119 117 115 113 109 105 103 | 102 106 108 112 116 118 120 124
+days: Sat. Dly ◊ Dly ◊ Dly Dly Dly ◊ | ◊ ◊ Dly Dly Dly ◊ Dly Dly
+PM PM PM PM PM PM AM AM AM | ^ | AM AM AM PM PM PM PM PM
+830p 610p 515p 415p 315p 110p 1110 800 545 | lv Muncie, Ind. ar {▲} (CST) | 515 745 940 1250p 245p 505p 605p 800p
+845p 625p 530p 430p 330p 125p 1128 815 600 | Selma {▲} | 500 730 925 1235p 230p 450p 550p 745p
+853p 632p 537p 438p 338p 132p 1133 822 607 | Parker {▲} | 453 722 917 1227p 223p 442p 543p 738p
+902p 640p . 447p 347p 140p 1142 830 615 | Farmland {▲} | 445 713 908 1218p 215p 433p 535p 730p
+920p 655p . 505p 405p 155p 1200p 845 630 | ar Winchester, Ind. lv {▲} | 430 655 850 1200p 200p 415p 520p 715p
+[note] See table 1391 for connections at Winchester for Lynn, Fountain City and Richmond
+
+[table 1389] FORT WAYNE-PORTLAND-MUNCIE
+at: 0.04 0.65 0.50 0.80
+date: 1948-06-02
+clock: Central Standard Time (CST)
+text: READ DOWN, READ UP, Run Numbers
+cols: 211 209 205 207 203 201 | 204 - 208 212 214 216 218
+days: Dly Dly Dly Dly Dly ◊ | Dly Dly Dly Dly Dly ◊ Dly
+PM AM PM AM AM AM | ^ | AM AM AM PM PM PM PM
+note - = An arrow leads from this column's Muncie arrival into column 208.
+245p 1120 . 810 550 . | lv Fort Wayne, Ind. ar {▲} | 845 . 240p 530p . . 1010p
+325p 1200p . 850 625 . | Decatur {▲} | 803 . 158p 452p . . 930p
+335p 1212p . 900 ↓ . | Monroe {▲} | 753 . 148p 440p . . 919p
+347p 1225p . 912 645 . | Berne {▲} | 741 . 136p 429p . . 908p
+355p 1233p . 920 652 . | Geneva {▲} | 733 . 128p 420p . . 859p
+402p 1240p . 927 658 . | Bryant {▲} | 726 . 121p 412p . . 851p
+415p 1250p . 940 710 . | ar Portland lv {▲} | 715 . 110p 400p . . 840p
+---
+435p 245p 1215p ◊1015 815 ◊630 | lv Portland ar {▲} | 715 . ◊1130 225p 425p ◊530p 745p
+500p 310p 1240p ◊1040 840 ◊655 | Red Key {▲} | 650 . ◊1105 200p 400p ◊505p 720p
+510p 320p 1250p ◊1050 850 ◊705 | Dunkirk {▲} | 640 . ◊1055 150p 350p ◊455p 710p
+522p 332p 102p ◊1102 902 ◊717 | Albany {▲} | 625 . ◊1043 130p 338p ◊443p 700p
+550p 400p 130p ◊1130 930 ◊745 | ar Muncie lv {▲} | 600 . ◊1015 110p 310p ◊415p 635p
+615p 410p 140p 1145 1000 800 | lv Muncie ar {▲} | . 745 945 1245p 245p 545p 630p
+653p 448p 218p 1223p 1038 838 | Anderson {▲} | . 707 907 1207p 207p 507p 552p
+815p 610p 340p 145p 1200p 1000 | ar Indianapolis, lv {▲} | . 545 745 1045 1245p 345p 430p
+
+[table 1390] ELWOOD-INDIANAPOLIS
+at: 0.51 0.64 0.97 0.71
+date: 1948-06-02
+clock: Central Standard Time (CST)
+text: READ DOWN, READ UP, Run Numbers
+cols: 17-E 13-E 7-E 1-E | 2-E 10-E 16-E 20-E
+days: SH Dly ◊ Dly | Dly ◊ Dly SH
+PM PM AM AM | ^ | AM PM PM PM
+635p 240p 1035 620 | lv Elwood, Ind. ar {▲} | 955 210p 555p 955p
+715p 320p 1115 700 | Noblesville {▲} | 915 130p 515p 915p
+800p 405p 1200p 745 | ar Indianapolis, Ind. lv {▲} | 830 1245p 430p 830p
+
+[table 1390A] NAPPANEE-BREMEN-SOUTH BEND
+at: 0.51 0.72 0.97 0.80
+date: 1948-06-28
+text: ●-No interstate rights.
+text: READ DOWN, READ UP, Run Numbers
+● = No interstate rights.
+cols: 8B 4B 2B | 3B 7B 9B
+days: ◊ ◊ ◊ | ◊ ◊ ◊
+PM AM AM | ^ | AM PM PM
+330p 910 . | lv Nappanee, Ind. ar | 900 330p .
+345p 920 600 | lv Bremen, Ind. ar {▲ ●} | 850 315p 530p
+358p 933 613 | Wyatt {●} | 837 302p 517p
+405p 940 620 | Woodland {●} | 830 255p 510p
+419p 955 634 | Mishawaka {●} | 811 241p 456p
+430p 1010 645 | ar South Bend, Ind. lv {▲ ●} | 800 230p 445p
