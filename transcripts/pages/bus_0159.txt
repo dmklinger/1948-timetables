@@ -1,0 +1,150 @@
+format: 2
+page: bus_0159
+printed: 155
+kind: timetable
+company: Dixie Greyhound Lines, Inc.
+text: Detroit, Mich.-Indianapolis, Ind.-Evansville, Ind.
+text: Chicago-Effingham, Ill.-Paducah, Ky.-Memphis, Tenn.-Jackson, Miss.-New Orleans, La.; Evansville, Ind.-Paducah, Ky.-Memphis, Tenn.
+text: Tables 223-224. Southbound-read down, northbound-read up
+
+[signs]
+⊙ = Change buses.
+Z = See table No. 223 above for service Indianapolis and Detroit.
+# = Rest Stop.
+‖ = Meal Stop.
+▲ = Agency Stations to which baggage may be checked.
+f = Flag Stop.
+a = Run 2314.
+b = Run 2340.
+c = Run 2329.
+X = See Table No. 224 below for service from Evansville to Memphis and points South.
+(94) = Illinois Greyhound Lines.
+(67) = Dixie Greyhound Lines.
+(189) = Teche Greyhound Lines.
+(137) = Great Lakes Grey.
+(149) = Pennsylvania Greyhound Lines.
+↓ = arrow or line printed in the column: passes without time
+↑ = arrow or line printed in the column, read up: passes without time
+
+[note] Express buses will pick up and discharge passengers only at points where times are shown.
+[note] UBT = Union Bus Terminal.
+
+[note] MISPRINT? Table 223, station column: the first two lines and the last are printed "Ar" on the left where the column is read down (Detroit should be Lv).
+
+[table 223] Detroit, Mich.-Indianapolis, Ind.-Evansville, Ind.
+at: 0.04 0.08 0.96 0.14
+date: 1948-06-15
+cols: - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM PM PM PM AM | ^ SOUTHBOUND-READ DOWN / NORTHBOUND-READ UP | AM PM AM AM AM PM AM PM
+1015 200 1015p 900p 215p 1015 | ar Detroit, Mich. (149) ar | 230 1115p 710 935 1105 330p 1105 740p
+535p 905 520 405 935p 535p | ar Indianapolis, Ind. (149) lv | 400p 155p 915p 1215 145 600 145 1000
+605p 915 615 420 1115p 605p | lv Indianapolis, Ind. (137) ar | 325p 125p 750p 1010p 130 510 130 910
+1100p 345p 1230p 930 515 1100p | ar Evansville, Ind. (137) lv {X} | 945 830 125p 430p 835p 1100p 835p 245
+
+[table 224] Chicago-Effingham, Ill.-Paducah, Ky.
+at: 0.04 0.15 0.96 0.46
+date: 1948-06-15
+clock: Central Standard
+cols: 2361 2329 2309 2383 | 2314 2330 2340 2378
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+name 2309 = Gulf Coast Express. No Extra Fare
+name 2330 = Express. No Extra Fare
+name 2378 = Great Lakes Express. No Extra Fare
+AM AM PM PM | ^ SOUTHBOUND-READ DOWN / NORTHBOUND-READ UP | PM PM AM AM
+845 1215 800p 200p | lv Chicago, Ill. U.B.T. (94) ar | 740p 1100p 155 1010
+905 1235 820p 220p | lv 6302 Stoney Island Ave. ar | 720p 1040p 135 950
+912 1242 827p 227p | lv 7834 Stoney Island Ave. ar | 715p 1035p 130 945
+#1118 #245 #1034p #441p | ar Gilman (Greyhound) lv | 507p 827p 1131p 743
+1129 256 1045p 452p | lv Gilman (Post House) ar | #456p #816p #1120p ‖718
+‖250p ‖605 #200 ‖820p | ar Effingham (94) lv | 140p 500p 801p 410
+= Effingham-Paducah
+= <-- Run Numbers -->
+310p 700 215 845p | lv Effingham, Ill. {▲} ar | ‖110p ‖440p #730p 355
+f f ↓ f | Jct. U.S. 45 & Ill. 37 | f ↑ f ↑
+f f - f | Watson | f - f -
+f f - f | Mason | f - f -
+f f - f | Edgewood | f - f -
+f f - f | Laclede | f - f -
+355p 745 - 930p | Farina {▲} | 1225p 355p 648p -
+405p 755 - 940p | Kinmundy {▲} | 1215p 345p 640p -
+f f - f | Alma | f ↑ f -
+428p 810 319 955p | Salem {▲} | 1155 330p 625p 253
+f f - f | Dix | f - f -
+f f - f | Idlewood | f - f -
+455p 845 349 1030p | Mt. Vernon {▲} | 1125 300p 550p 225
+f f - f | Bonnie | f - f -
+f f - f | Ina | f - f -
+f f - f | Whittington Jct. | f - f -
+530p 920 420 1105p | Benton {▲} | 1050 220p 515p -
+#545p #935 #435 #1120p | ar West Frankfort {▲} lv | 1035 205p 455p 140
+555p 945 445 1130p | lv West Frankfort {▲} ar | #1025 #155p #442p #130
+605p 955 455 1140p | Johnston City {▲} | 1015 145p 430p ↑
+↓ f ↓ f | Herrin Jct. | f ↑ f -
+620p 1010 505 1155p | Marion {▲} | 1000 130p 415p 110
+640p 1030 - 1215 | Goreville {▲} | 940 110p 355p -
+↓ f - f | Buncombe | f - f -
+↓ f - f | West Vienna | f ↑ f -
+700p 1050 - 1235 | Vienna {▲} | 920 1250p 335p -
+725p 1115 - 100 | Metropolis {▲} | 855 1225p 310p -
+740p 1130 - 115 | Brookport, Ill. {▲} | 840 1210p 255p ↑
+‖750p ‖1140 ‖630 ‖125 | ar Paducah, Ky. {▲} lv | 830 1205p 245p 1145p
+
+[note] A vertical line printed between the parts of table 224 carries the column of run 2361 into the New Orleans Express column, the Gulf Coast Express (2309) into the Gulf Coast column, and northbound the Chicago Express column into run 2330 and the Great Lakes Express column into run 2378, all at Paducah.
+[note] MISPRINT? Table 224, run 2270: headed "Dly AM" but its figures are printed bold (PM), and it follows the 4 45 PM arrival at Memphis; surely PM.
+
+[table 224] Evansville, Ind.-Paducah, Ky.-Memphis, Tenn.
+at: 0.04 0.46 0.96 0.84
+date: 1948-06-15
+clock: Central Standard
+cols: 2093 2473 - 2065 2051 2437 2039 2029 2249 2129 -@2 2005 2383 | 2004 2006 2440 - 2030 2462 2052 2054 2162 2270 2074 -@2
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+name 2093,2039,2006,2054 = Express. No Extra Fare
+name - = New Orleans Express (read down), Chicago Express (read up). No Extra Fare. No Reservation Necessary
+name -@2 = Gulf Coast Express. See Note (read down); Great Lakes Express. See Note (read up). No Extra Fare. No Reservation Necessary
+note - rows Paducah (Post House) to Memphis = New Orleans Express southbound continues run 2361; Chicago Express northbound continues into run 2330
+= <-- Run Numbers -->
+1115p 600p . 400p 1245p 900 945 700 . . . 100 . | lv Evansville, Ind. {▲ Z} ar | 920 800 100p . 400p 615p 930p 820p . . 215 .
+↓ 625p . 425p 110p 925 ↓ 725 . . . 125 . | Henderson, Ky. {▲} | 850 ↑ 1235p . 335p 548p 905p ↑ . . 150 .
+- 640p . 445p 125p 940 - 740 . . . 140 . | Corydon {▲} | 830 - 1215p . 320p 528p 850p - . . 130 .
+- 650p . 455p 135p 950 - 750 . . . 150 . | Waverly | 815 - 1205p . 310p 518p 840p - . . 115 .
+- f . f f f - f . . . f . | St. Vincent Jct. | f - f . f f - - . . f .
+- 705p . 505p 145p 1000 - 800 . . . 200 . | Morganfield {▲} | 805 - 1155 . 300p 508p 830p - . . 105 .
+- #720p . 520p #200p #1015 - #815 . . . 215 . | ar Sturgis {▲} lv | 745 - 1135 . 245p 450p 815p - . . 1245 .
+- 730p . 530p 210p 1025 - 825 . . . 215 . | lv Sturgis {▲} ar | #735 - #1125 . #235p #440p #805p - . . 1245 .
+- 740p . 540p 220p 1035 - 835 . . . 225 . | Sullivan {▲} | 725 - 1115 . 225p 430p 755p - . . 1240 .
+1245 810p . 600p 240p 1055 1115 855 . . . 245 . | Marion {▲} | 705 630 1055 . 205p 410p 735p 650p . . 1220 .
+↓ 825p . 620p 300p 1115 ↓ 915 . . . 305 . | Salem {▲} | 645 ↑ 1035 . 145p 350p 715p ↑ . . 1159p .
+- 835p . 630p 310p 1125 - 925 . . . 315 . | Burna {▲} | 635 - 1025 . 135p 340p 705p - . . 1150p .
+- 850p . 640p 325p 1140 - 940 . . . 330 . | Smithland {▲} | 625 - 1010 . 120p 325p 650p - . . 1140p .
+#145 915p . ‖715p ‖350p ⊙1205p ‖1215p ‖1005 . . . #355 . | ar Paducah (Greyhound) {▲} lv | 600 530 ⊙945 . 1255p ⊙300p 625p 550p . . 1115p .
+---
+155 . 810p 740p 420p c1215p 1245p 1035 . 700 700 410 145 | lv Paducah (Post House) {▲} ar | ‖535 #520 a755 ‖1135 ‖1225p b‖225p ‖555p ‖520p 835p . #1100p ‖1120p
+240 . 855p 825p 503p 100p 125p 1118 . 743 - 453 223 | Mayfield {▲} | 458 435 712 1050 1142 140p 512p 435p 752p . 1016p ↑
+↓ . 913p 843p 521p 118p ↓ 1136 . 801 - 510 241 | Wingo {▲} | 440 ↑ 654 ↑ 1124 124p 454p ↑ 734p . 958p -
+↓ . 926p 856p 532p 131p ↓ 1147 . 812 - 521 252 | Water Valley {▲} | 430 ↑ 643 ↑ 1113 113p 443p ↑ 723p . 947p -
+315 . 935p 905p 545p 140p 155p 1159 . 825 810 534 305 | Fulton, Ky. {▲} | 420 400 630 1015 1100 105p 430p 400p 710p . 935p 1000p
+330 . 955p 925p 610p 200p 210p 1225p . #850 830 559 320 | ar Union City, Tenn. {▲} lv | 400 345 605 1000 1035 1245p 405p 345p 645p . 915p 945p
+330 . 955p 925p 610p 200p 210p 1225p . 900 830 559 320 | lv Union City, Tenn. {▲} ar | 400 345 605 1000 1035 1245p 405p 345p #635p . 915p 945p
+↓ . 1010p 940p 630p 215p ↓ 1245p . 915 - 619 335 | Troy {▲} | 340 ↑ 550 - 1015 1230p 345p ↑ 615p . 855p -
+- . 1020p 950p 639p 225p - 1254p . 925 - 628 345 | Obion {▲} | 332 - 540 - 1006 1220p 336p - 606p . 847p -
+- . 1025p 955p 648p 230p - 103p . 930 - 637 350 | Trimble {▲} | 324 - 535 - 957 1215p 327p - 557p . 839p -
+- . 1038p 1008p 658p 242p - 113p . 945 - 647 402 | Newbern {▲} | 314 - 523 915 947 1159 317p - 547p . 829p -
+#420 . #1050p #1020p #713p #253p #300p #128p . #1000 #925 #702 #413 | ar Dyersburg {▲} lv | 300 255 512 905 932 1145 302p 255p 532p . 815p 855p
+430 . 1100p 1030p 723p 303p 310p 138p 1201p 1010 935 712 423 | lv Dyersburg {▲} ar | #250 #245 #502 #855 #922 #1135 #252p #245p #522p 720p #805p #845p
+↓ . 1113p 1043p 745p 318p ↓ 200p 1220p 1028 - 734 438 | Halls {▲} | 238 ↑ 447 830 900 1117 230p ↑ 500p 700p 748p ↑
+- . 1118p 1048p 750p 323p - 205p 1225p 1033 - 739 443 | Gates {▲} | 223 - 442 ↑ 855 1112 225p - 455p 655p 743p -
+- . f f f f - f f f - f f | Curve | f - f - f f f - f f f -
+- . 1133p 1103p 808p 338p - 223p 1243p 1048 - 757 458 | Ripley {▲} | 205 - 427 815 837 1057 207p - 437p 637p 725p -
+- . 1138p 1108p 816p 345p - 231p 1251p 1055 - 805 503 | Henning {▲} | 157 - 422 - 829 1050 159p - 429p 629p 717p -
+- . 1153p 1123p 833p 400p - 248p 108p 1110 - 822 518 | Covington {▲} | 145 - 407 755 812 1035 142p - 412p 612p 705p -
+- . 1206 1136p 847p 410p - 302p 122p 1120 - 836 531 | Brighton Jct. {▲} | 131 - 354 - 758 1025 128p - 358p 558p 646p -
+- . 1213 1143p 855p 415p - 310p 130p 1125 - 844 538 | Crosstown {▲} | 123 - 347 - 750 1020 120p - 350p 550p 638p -
+- . 1228 1157p 905p 430p - 320p 140p 1135 - 854 553 | Millington Jct. {▲} | 115 - 332 - 740 1010 110p - 340p 540p 630p -
+- . f f f f - f f f - f f | Woodstock Jct. | f - f - f f f - f f f -
+615 . 100 1229 945p c510p 505p 400p 220p 1215p 1130 935 625 | ar Memphis, Tenn. {▲} lv | 1245 100 a300 700 700 b930 1230p 100p 300p 500p 600p 700p
+---
+700 . 130 130 . 615p 615p 430p 430p 1215p 1215p . 700 | lv Memphis, Tenn. (67) ar | 1215 1215 . 630 630 835 1230p 1230p 1230p 445p 445p 620p
+1225p . 555 555 . 1245 1245 1155p 1155p 450p 450p . 1225p | ar Jackson, Miss. (67) lv | 545p 545p . 155 155 155 700 700 700 1000 1000 145p
+1245p . 630 630 . 100 100 100 100 520p 520p . 1245p | lv Jackson, Miss. (189) ar | 515p 515p . 140 140 140 635 635 635 . . 115p
+700p . 1235p 1235p . 635 635 635 635 1130p 1130p . 700p | ar New Orleans, La. (189) lv | 1100 1100 . 800p 800p 800p 100 100 100 . . 700

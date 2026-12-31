@@ -1,0 +1,197 @@
+format: 2
+page: bus_0158
+printed: 154
+kind: timetable
+company: Dixie Greyhound Lines, Inc.
+text: St. Louis-Memphis-Tupelo-Birmingham-Atlanta-Charlotte-Montgomery-Jacksonville-Memphis-Tupelo-Columbus
+text: Memphis-Collierville; Memphis-Brownsville-Paris, Tenn.; Jackson-Dyersburg-Tiptonville, Tenn.
+text: Tables 221-222b
+
+[signs]
+f = Flag stop.
+# = Rest stop.
+‖ = Meal stop.
+▲ = Agency stations to which baggage may be checked.
+(11) = Atlantic Greyhound Lines.
+(176) = Southeastern Greyhound Lines.
+(67) = Dixie Greyhound Lines.
+B = Picks up for Birmingham and beyond.
+↓ = arrow printed in the column: passes without time
+↑ = arrow printed in the column, read up: passes without time
+
+[note] Numbers shown after towns, such as (1.7), indicate distance in miles from highway stop to town.
+
+[table 221] St. Louis-Memphis-Tupelo-Birmingham-Atlanta-Charlotte-Montgomery-Jacksonville-Memphis-Tupelo-Columbus
+at: 0.14 0.07 0.66 0.90
+date: 1948-06-15
+clock: Standard
+cols: 5073 5075 5267 5061 5053 5045 5037 5029 5021 5329 5005 5007 | 5008 5226 5026 5036 5040 5044 5052 5062 5366 5070 5088 5096
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+name 5075,5040 = Magnolia Express. No Extra Fare
+name 5007,5008 = Poinciana Express. No Extra Fare
+note 5075 rows Tupelo to Tupelo = No Reservations Necessary
+note 5075 rows Winfield to Jasper = No Local Stops
+note 5040 rows Tupelo to Tupelo = No Reservations Necessary
+note 5040 rows Winfield to Birmingham = No Local Stops
+note 5007 rows Tupelo to Winfield = No Reservations Necessary
+note 5008 rows Memphis to Holly Springs = No Reservations Necessary
+note 5008 rows Tupelo to Winfield = No Local Stops
+AM AM PM PM AM AM PM PM PM AM PM PM | ^ READ DOWN / READ UP | PM PM AM AM AM AM AM PM PM AM PM PM
+615 615 . . 130 . 1030p 800p 530p . 330p 330p | lv St. Louis, Mo. (67) ar | 525p 1115p 1255 1255 1255 425 655 . . 1125 305p 550p
+515p 515p . . 1155 . 850 630 405 . 1212 1212 | ar Memphis (67) lv | 830 1230p 400p 400p 400p 600p 830p . . 100 430 700
+= <-- Run Numbers -->
+600p 600p 430p 300p 100p 1100 900 700 500 . 100 100 | lv Memphis, Tenn. {▲} ar | 735 1100 1249p 345p 340p 550p 735p 1020p . 1220 415 650
+f ↓ f f f f f f f . f ↓ | Oakville, Tenn. | - f f f ↑ f f f . f f f
+f - f f f f f f f . f - | Capleville | - f f f - f f f . f f f
+f - f f f f f f f . f - | Mineral Wells Jct., Miss. | - f f f - f f f . f f f
+640p - 510p 340p 140p 1140 940 740 540 . 137 - | Olive Branch {▲} | - 1020 1210p 305p - 510p 655p 940p . 1144p 349 610
+f - f f f f f f f . f - | Miller | - f f f - f f f . f f f
+654p - 525p 354p 154p 1154 954 754 554 . 150 - | Byhalia | - 1005 1156 251p - 456p 640p 925p . 1130p 335 556
+f - f f f f f f f . f - | Victoria | - f f f - f f f . f f f
+f - f f f f f f f . f - | Mahon Jct. | - f f f - f f f . f f f
+#710p - 545p #414p #214p 1214p #1014 #814 614 . #210 - | ar Holly Springs {▲ ‖} lv | 635 945 1138 231p - 436p 620p 905p . 1110p 313 536
+720p - 545p 424p 224p 1244p 1024 824 614 . 220 - | lv Holly Springs {▲} ar | 635 #935 1138 #221p - #426p #610p #855p . #1100p 313 #526
+f - f f f f f f f . f - | Waits | ↑ f f f - f f f . f f f
+737p - 606p 442p 242p 102p 1042 842 632 . 240 - | Potts Camp {▲} | ↑ 913 1120 203p - 408p 548p 833p . 1042p 255 508
+f - f f f f f f f . f - | Winborn | ↑ f f f - f f f . f f f
+748p - 617p 448p 253p 113p 1053 853 643 . 249 - | Hickory Flat Jct. | ↑ 903 1112 152p - 357p 538p 823p . 1031p 245 457
+756p ↓ 627p 455p 301p 121p 1101 901 651 . 258 - | Myrtle Jct. {▲} | ↑ 853 1104 144p ↑ 349p 528p 813p . 1023p 237 449
+807p #735p #640p 512p 312p 132p 1112 912 #702 . 310 - | ar New Albany {▲} lv | 555 840 1053 133p 155p 338p 515p 800p . 1013p 226 438
+807p 745p 655p 512p 312p 132p 1112 914 712 . 310 - | lv New Albany {▲} ar | #545 840 #1043 133p #145p 338p 515p 800p . 1013p 226 438
+f ↓ f f f f f f f . f - | Blue Spring Jct. (1.7) | ↑ f f f ↑ f f f . f f f
+827p ↓ 719p 532p 332p 152p 1132 934 732 . 330 ↓ | Sherman Jct. | ↑ 818 1023 113p ↑ 318p 453p 738p . 953p 208 418
+f ↓ f f f f f f f . f ↓ | Belden Jct. | ↑ f f f ↑ f f f . f f f
+#845p 820p #735p ‖550p #350p #210p ‖1150 #952 750 . #345 #310 | ar Tupelo {▲} lv | 515 800 1005 1255p 110p 300p 435p 720p . 935p 153 400
+---
+↓ ↓ 740p ↓ ↓ ↓ ↓ ↓ ↓ . ↓ ↓ | lv Tupelo {▲} ar | ↑ #750 ↑ ↑ - ↑ ↑ ↑ . ↑ ↑ ↑
+↓ - 749p ↓ ↓ ↓ ↓ ↓ ↓ . ↓ - | Verona | ↑ 741 ↑ ↑ - ↑ ↑ ↑ . ↑ ↑ ↑
+↓ - 758p ↓ ↓ ↓ ↓ ↓ ↓ . ↓ - | Shannon Jct. | ↑ 732 ↑ ↑ - ↑ ↑ ↑ . ↑ ↑ ↑
+↓ - 807p ↓ ↓ ↓ ↓ ↓ ↓ . ↓ - | Nettleton {▲} | ↑ 723 ↑ ↑ - ↑ ↑ ↑ . ↑ ↑ ↑
+↓ - 820p ↓ ↓ ↓ ↓ ↓ ↓ . ↓ - | Wren | ↑ 709 ↑ ↑ - ↑ ↑ ↑ . ↑ ↑ ↑
+↓ - 845p ↓ ↓ ↓ ↓ ↓ ↓ . ↓ - | Aberdeen {▲} | ↑ 648 ↑ ↑ - ↑ ↑ ↑ . ↑ ↑ ↑
+↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ . ↓ ↓ | Hamilton Jct. | ↑ f ↑ ↑ - ↑ ↑ ↑ . ↑ ↑ ↑
+↓ ↓ 930p ↓ ↓ ↓ ↓ ↓ ↓ . ↓ ↓ | ar Columbus {▲} lv | ↑ 600 ↑ ↑ - ↑ ↑ ↑ . ↑ ↑ ↑
+---
+855p 820p . 615p 400p 220p 1215p 1002 750 . 355 320 | lv Tupelo {▲} ar | 515 . 1005 ‖1235p 110p #250p #425p #710p . #925p #143 #350
+f - . f f f f f f . f - | Mooreville | ↑ . f f ↑ f f f . f f f
+f - . f f f f f f . f - | Dorsey Jct. | - . f f ↑ f f f . f f f
+930p - . 645p 430p 250p 1245p 1032 820 . 426 - | Fulton {▲} | - . 935 1205p ↑ 220p 355p 640p . 850p 113 310
+f - . f f f f f f . f - | Clay | - . f f ↑ f f f . f f f
+945p - . 700p 440p 300p 1255p 1042 830 . 442 - | Tremont, Miss. | - . 920 1150 ↑ 205p 345p 630p . 835p 1259 305
+f - . f f f f f f . f - | Bexar, Ala. | - . f f ↑ f f f . f f f
+1005p - . 720p 505p 325p 120p 1107 855 700 503 - | Hamilton {▲} | - . 900 1130 1210p 145p 320p 605p 655p 815p 1236 245
+f - . f f f f f f f f - | Pikeville | - . f f ↑ f f f f f f f
+1025p ↓ . 740p 525p 345p 140p 1127 915 720 524 ↓ | Guin {▲} | ↑ . 840 1110 ↑ 125p 300p 545p 635p 755p 1214 225
+#1035p #945p . #750p #535p #355p #150p 1137 #925 730 #535 #445 | ar Winfield {▲ ‖} lv | 350 . 830 1100 1145 115p 250p 535p 625p 745p 1204 215
+1045p 955p . 800p 545p 405p 200p 1205p 935 730 545 455 | lv Winfield {▲} ar | #340 . #820 #1050 #1120 ‖1250p #240p ‖510p #615p #735p #1154p #205
+f - . f f f f f f f f - | Texas | ↑ . f f ↑ f f f f f f f
+1105p - . 820p 605p 425p 220p 1225p 955 751 605 - | Eldridge {▲} | - . 800 1030 - 1230p 221p 451p 553p 715p 1135p 145
+f - . f f f f f f f f - | Kansas | - . f f - f f f f f f f
+1117p - . 832p 617p 437p 232p 1237p 1007 801 616 - | Carbon Hill {▲} | - . 748 1018 - 1218p 211p 441p 543p 703p 1124p 133
+f - . f f f f f f f f - | Chisca | - . f f - f f f f f f f
+f - . f f f f f f f f - | Cedrom | - . f f - f f f f f f f
+1132p ↓ . 847p 632p 452p 247p 1252p 1022 813 629 - | Townley {▲} | - . 733 1003 - 1203p 159p 429p 530p 648p 1111p 118
+f ↓ . f f f f f f f f - | Hillard | - . f f - f f f f f f f
+1150p fB . 905p 650p 510p 305p 110p 1040 830 645 545 | ar Jasper {▲} lv | - . 715 945 - 1145 145p 415p 515p 630p 1055p 100
+1150p fB . 905p 650p 510p 305p 110p 1040 830 645 545 | lv Jasper {▲} ar | - . 715 945 - 1145 145p 415p 515p 630p 1055p 100
+1219 ↓ . 934p 719p 539p 334p 139p 1109 902 715 ↓ | Sumiton {▲} | - . 646 916 - 1111 117p 346p 446p 601p 1026p 1231
+1228 ↓ . 943p 728p 548p 343p 148p 1118 911 725 ↓ | Sayre Jct. | - . 637 907 - 1107 108p 337p 437p 552p 1021p 1222
+1239 ↓ . 954p 739p 559p 354p 159p 1129 922 737 ↓ | Graysville {▲} | - . 626 856 - 1056 1257p 326p 426p 541p 1011p 1211
+1244 ↓ . 959p 744p 604p 359p 204p 1134 927 743 ↓ | Adamsville | - . 621 851 - 1051 1252p 321p 421p 536p 1006p 1206
+105 1150p . 1020p 805p 625p 420p 225p 1155 950 805 650 | ar Birmingham {▲} lv | 145 . 600 830 930 1030 1230p 300p 400p 515p 945p 1145p
+---
+215 1245 . 1130p 900p 700p 700p 315p 1245p 1130 1130 800 | lv Birmingham, Ala (176) ar | 115 . 600 745 915 1015 1130 1245p 245p 400p 945p 1030p
+745 600 . 500 230 1230 1230 830p 630p 445p 445p 115p | ar Atlanta, Ga. (176) lv | 1000p . 235 415 600 630 745 930 1100 1215p 630p 645p
+---
+900 645 . 645p 230 200 200 1130p 700p 700p 700p 200p | lv Atlanta, Ga. (11) ar | 900p . 231 231 . . 705 905 905 1150 500p 635p
+635p 424p . 424p 1153 920 920 753 315 315 315 935p | ar Charlotte, N.C. (11) lv | 1120 . 500p 500p . . 1035p 1215 1215 240 715 920
+---
+800 645 . 645 500 1245 1245 930p 930p 615p 615p 200p | lv Atlanta, Ga. (176) ar | 934p . 200 200 534 600 600 827 1049 1212p 557p 557p
+1100 945 . 942 800 345 345 1219 1219 901p 901p 500p | ar Macon, Ga. (176) lv | 700p . 1100p 1100p 300 300 300 530 800 915 300p 300p
+819p 530p . 545p 434p 1219p 1219p 838 838 446 446 1245 | ar Jacksonville, Fla. (176) lv | 1015 . 300p 300p 730p 730p 730p 900p 1115p 1245 700 700
+---
+215 1245 . 1115p 845p 715p 430p 230p 1230p 1230p 935 800 | lv Birmingham, Ala (176) ar | 140 . 510 757 757 1000 1207p 220p 400p 400p 840p 1140p
+515 342 . 212 1150p 1010p 800p 530p 330p 330p 1235p 1100 | ar Montgomery, Ala (176) lv | 1045p . 220 440 440p 700 905 1100 100p 100p 515p 840p
+900 710 . 526 305 120 1120p 915p 700p 700p 415p 241p | ar Dothan, Ala. (176) lv | 715p . 1110p 130 130 315 500 715 910 910 130p 510p
+135p 1201p . 1030 800 620 435 230 1159p 1159p 900p 715p | ar Tallahassee, Fla. (176) lv | 415p . 810p 1045p 1045p 1225 210 355 606 606 1025 210p
+747p 540p . 410p 155p 1217p 1015 755 525 525 225 1255 | ar Jacksonville, Fla. (176) lv | 1030 . 245p 500p 500p 715p 900p 1100p 100 100 500 845
+
+[note] MISPRINT? No. 5061 at Atlanta: departure for Charlotte printed 6 45 bold (P M), after arriving 5 00 A M and with Charlotte at 4 24 P M; surely 6 45 A M
+[note] MISPRINT? No. 5040 at Montgomery: printed 4 40 bold (P M), between Dothan 1 30 A M and Birmingham 7 57 A M (read up); surely 4 40 A M
+
+[table 222] Memphis-Collierville
+at: 0.68 0.06 0.89 0.21
+date: 1946-08-01
+clock: Central Standard
+cols: 4371 4353 4339 | 4328 4350 4364
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ READ DOWN / READ UP | AM PM PM
+545p 115p 930 | lv Memphis, Tenn. {▲} ar | 745 115p 445p
+610p 140p 955 | White | 720 1250p 420p
+615p 145p 1000 | Ridgeway | 715 1245p 415p
+620p 150p 1005 | Germantown {▲} | 710 1240p 410p
+630p 200p 1015 | Forest Hill {▲} | 700 1230p 400p
+635p 205p 1020 | Bailey | 655 1225p 355p
+645p 215p 1030 | ar Collierville, Tenn. {▲} lv | 645 1215p 345p
+
+[table 222A] Memphis-Brownsville-Paris, Tenn.
+at: 0.68 0.22 0.89 0.55
+date: 1948-02-18
+clock: Central Standard
+cols: 3762 3031 | 3735 3052
+days: Dly Dly | Dly Dly
+f = Flag stop.
+s = Shorty's Bus Line-Intrastate only.
+PM AM | ^ DOWN / UP | PM PM
+300p 730 | lv Memphis {▲} ar | 1245p 740p
+#443p 913 | ar Brownsville {▲} lv | 1105 605p
+---
+455p s930 | lv Brownsville {▲} ar | #1055 s550p
+f f | Allens Station | f f
+f f | Jones Station | f f
+525p 1000 | ar Bells {▲} lv | 1035 520p
+525p 1000 | lv Bells {▲} ar | 1035 #510p
+f f | Fruitvale | f f
+f f | Gadsden | f f
+550p 1025 | Humboldt {▲} | 1010 445p
+f f | Gibson | f f
+610p #1045 | ar Milan {▲} lv | 950 415p
+615p 1100 | lv Milan {▲} ar | 945 415p
+f f | Atwood | f f
+630p 1117 | Trezevant {▲} | 930 358p
+f f | Jarrell | f f
+645p 1135 | McKenzie {▲} | 915 340p
+702p 1159 | Henry Jct. {▲} | 858 318p
+f f | Routon Jct. | f f
+715p s1220p | ar Paris, Tenn. {▲} lv | 845 s300p
+
+[table 222B] Jackson-Dyersburg-Tiptonville, Tenn.
+at: 0.67 0.56 0.89 0.86
+date: 1947-02-15
+clock: Central Standard
+cols: 2772 2754 2742 - | 2727 2741 2761 -@2
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+(67) = Dixie Greyhound Lines.
+(713) = Shorty's Bus Line.
+PM AM AM AM | ^ DOWN / UP | PM PM PM PM
+100p 700 345 . | lv Nashville {▲} (67) ar | 310p 440p 955p .
+420p 1130 730 . | ar Jackson {▲} (67) lv | 1010 100p 540p .
+= <-- Run Numbers -->
+530p 100p 1000 . | lv Jackson {▲} ar | 810 1200p 500p .
+610p 140p 1040 . | Bells {▲} | 732 1120 420p .
+625p 155p 1055 . | Alamo {▲} | 721 1105 405p .
+635p 205p 1105 . | Maury City {▲} | 710 1055 355p .
+640p 210p 1110 . | Friendship | 658 1050 350p .
+650p 220p 1120 . | Tigrett | 653 1040 340p .
+705p 235p 1135 . | Four Points | 637 1025 325p .
+715p 245p 1145 . | ar Dyersburg {▲} lv | 630 1015 315p .
+---
+500p . 930 300 | lv Memphis {▲} (67) ar | . 1215p 510p 1159p
+720p . 1135 502 | ar Dyersburg {▲} (67) lv | . 1010 303p 1000p
+---
+730p . 1201p 730 | lv Dyersburg {▲} (713) ar | . 1000 ‖245p 930p
+750p . 1220p 750 | Bogota | . 940 225p 910p
+800p . 1230p 800 | Broadmore | . 930 215p 900p
+810p . 1240p 810 | Ridgely | . 920 205p 850p
+820p . 1250p 820 | Wynnburg | . 910 155p 840p
+830p . 100p 830 | ar Tiptonville (713) lv | . 900 145p 830p

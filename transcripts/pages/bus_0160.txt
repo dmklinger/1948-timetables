@@ -1,0 +1,131 @@
+format: 2
+page: bus_0160
+printed: 156
+kind: timetable
+company: Dixie Greyhound Lines, Inc.
+text: St. Louis-Evansville-Memphis-Clarksdale-Greenwood-Indianola Jct.-Jackson-New Orleans
+text: Table 225
+
+[signs]
+(189) = Teche Greyhound Lines.
+‖ = Meal stop.
+# = Rest stop.
+f = Flag stop.
+▲ = Agency stations to which baggage may be checked.
+Z = No passengers picked up or discharged between Memphis, Tenn. and Jackson, Miss.
+(67) = Via Dixie Greyhound Lines.
+✤ = For additional service between Memphis, Tenn. and Jackson, Miss., see table 230.
+a = Run 6659.
+c = Run 6631.
+d = Run 6629.
+★ = Passengers discharged at Yazoo City Jct., Miss., does not operate into town.
+⊙ = ? not explained
+↓ = arrow or line printed in the column: passes without time
+↑ = arrow or line printed in the column, read up: passes without time
+↩ = curved arrow: the column continues in the column it points to
+↪ = curved arrow: the column continues in the column it points to
+
+[note] Numbers shown after towns such as (1.1) indicates distance in miles from highway stop to town.
+
+[table 225] St. Louis-Evansville-Memphis-Clarksdale-Greenwood-Indianola Jct.-Jackson-New Orleans
+at: 0.04 0.10 0.96 0.72
+date: 1948-06-01
+clock: Central Standard
+cols: 6073 6067 6053 7051 6149 7041 6037 6029 6031 7021 7021@2 6729 6007 6107 | 6108 6008 7228 6028 7030 6030 6634 6638 6042 6052 6656 6156 6062 6770 6072
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+name 6149 = Gulf Coast Express. See table 230. No Extra Fare
+name 6107 = New Orleans Express. See table 230. No Extra Fare
+name 6108 = Chicago Express. See table 230. No Extra Fare
+name 6156 = Great Lakes Express. See table 230. No Extra Fare
+name 6031,6028 = Express Via Greenwood. No Extra Fare
+note 6067,6053,6029,7021,6007,6008,6030,6638,6052,6062 rows Clarksdale to Indianola Jct. = Via Indianola Jct.
+note 6073,7051,6037,7021@2,6634,6042,6656,6072 rows Eden Jct. to Yazoo City = Via Greenwood
+note 7041 = To Vicksburg See Table 231
+note 7228 = From Greenville See table 231
+note 7030 = From Vicksburg See table 231
+note 6729 = From Greenville See table 226b
+note 6770 = To Greenville See table 226b
+AM AM AM AM AM PM PM PM PM PM PM AM PM PM | ^ READ DOWN / READ UP | PM PM PM PM PM AM PM PM AM AM PM AM PM PM AM
+815 . 130 130 130 1030p 1030p 800p 800p 530p 530p . 330p 330p | lv St. Louis, Mo. (67) ar | 550p 815p 1115p 1115p . 1225 . . 425 655 . 655 . . 1125
+500p . 1155 1155 1155 850 850 630 630 405 405 . 1212 1212 | ar Memphis, Tenn. (67) lv | 700 930 1230p 1230p . 400p . . 600p 830p . 830p . . 100
+---
+900 700 100 100 100 100 . 1115p 1115p . . . 400p 400p | lv Evansville, Ind. (67) ar | 400p 615p 930p 820p . . . . 215 . . . . . 800
+510p 400p 935 935 935 935 . 615 615 . . . 1229 1229 | ar Memphis, Tenn. (67) lv | 700 930 1230p 100p . . . . 600p . . . . . 100
+= <-- Run Numbers -->
+615p 430p 1230p 1230p 1215p 1000 900 700 700 500 500 . 130 130 | lv Memphis, Tenn. {▲ ✤} ar | 630 835 1050 1230p 150p 300p . . 445p 800p . 620p 1040p . 1215
+f f f f ↓ f f f ↓ f f . f ↓ | Walls Jct., Miss. | ↑ f f ↑ f f . . f f . ↑ f . f
+f f f f ↓ f f f - f f . f ↓ | Lake Cormorant Jct. (1.1) | - f f - f f . . f f . Z f . f
+700p 515p 115p 115p Z 1045 945 745 - 542 542 . 212 Z | Robinsonville Jct. {▲} | - 753 1005 - 105p 215p . . 400p 715p . - 955p . 1130p
+f f f f - f f f - f f . f - | Hollywood Jct. | - f f - f f . . f f . - f . f
+715p 530p 130p 130p - 1100 1000 800 - 554 554 . 224 - | Tunica Jct. {▲} | - 741 950 - 1250p 200p . . 345p 701p . - 940p . 1115p
+f f f f - f f f - f f . f - | Evansville Jct. | - f f - f f . . f f . - f . f
+f f f f - f f f - f f . f - | Clayton Jct. (1.1) | - f f - f f . . f f . - f . f
+f f f f - f f f - f f . f - | Maud Jct. (1.6) | - f f - f f . . f f . - f . f
+735p 550p 150p 150p - 1120 1020 820 - 611 611 . 241 - | Dundee Jct. (1.9) {▲} | - 724 930 - 1230p 140p . . 325p 642p . - 920p . 1055p
+f f f f - f f f - f f . f - | Lula Jct. (1.6) | - f f - f f . . f f . - f . f
+745p 600p 200p 200p - 1130 1030 830 - 620 620 . 248 - | Rich Jct. (1.4) {▲} | - 717 920 - 1220p 130p . . 315p 633p . - 910p . 1045p
+750p 605p 205p 205p - 1135 1035 835 - 624 624 . 251 - | Jonestown Jct. (3.3) {▲} | - 714 915 - 1215p 125p . . 310p 629p . - 905p . 1040p
+f f f f - f f f ↓ f f . f - | Lyon Jct. | - f f ↑ f f . . f f . - f . f
+#815p a#630p #230p #230p - 1159 ‖1100 #900 #835 ⊙650 ⊙650 . #315 - | ar Clarksdale (Post House) {▲} lv | - 650 850 1050 1150 100p ↩ ↪ 245p 605p ↩ - 840p . 1015p
+830p 645p 245p a250p - . 1130 920 845 d700 c700 . 330 - | lv Clarksdale (Post House) {▲} ar | - #635 . #1040 . ‖1230p ‖1220p #230p ‖215p ‖545p #555p - #830p . #1005p
+f f f f - . f f - f f . f - | Claremont, Jct. | - f . - . f f f f f f - f . f
+f f f f - . f f - f f . f - | Mattson Jct. | - f . - . f f f f f f - f . f
+f f f f - . f f - f f . f - | Dublin Jct. | - f . - . f f f f f f - f . f
+855p 710p 310p 315p - . 1155 945 - 725 725 . 351 - | Tutwiler Jct. {▲} | - 614 . - . 1205p 1155 205p 150p 520p 525p - 805p . 935p
+905p ↓ ↓ 325p - . 1205p ↓ - ↓ 735 . ↓ - | Sumner Jct. | - ↑ . - . ↑ 1150 ↑ 145p ↑ 515p - ↑ . 925p
+910p - - 330p - . 1210p - - - 740 . - - | Webb Jct. {▲} | - - . - . - 1145 - 140p - 510p - - . 920p
+f - - f - . f - - - f . - - | Albin | - - . - . - f - f - f - - . f
+f - - f - . f - - - f . - - | Glendora Jct. | - - . - . - f - f - f - - . f
+930p - - 350p - . 1230p - - - 755 . - - | Minter City Jct. | - - . - . - 1125 - 120p - 445p - - . 900p
+f - - f - . f - - - f . - - | Sunnyside Jct. | - - . - . - f - f - f - - . f
+f - - f - . f - - - f . - - | Shellmound Jct. | - - . - . - f - f - f - - . f
+#1005p - - #420p - . #100p - #1000 - #840 . - - | ar Greenwood {▲} lv | - - . 925 . - 1055 - 1250p - 415p - - . 830p
+1015p - - 430p - . 110p - 1010 - 850 . - - | lv Greenwood {▲} ar | - - . #915 . - 1045 - 1240p - #405p - - . #820p
+f - - f - . f - ↓ - f . - - | Sidon Jct. | - - . ↑ . - f - f - f - - . f
+1040p - - 455p - . 135p - ↓ - 915 . - - | Cruger Jct. {▲} | - - . ↑ . - 1020 - 1215p - 340p - - . 755p
+1055p - - 510p - . 150p - 1045 - 930 . - - | Tchula {▲} | - - . 840 . - 1005 - 1159 - 325p - - . 740p
+f - - f - . f - - - f . - - | Mileston | - - . - . - f - f - f - - . f
+f - - f - . f - - - f . - - | Good Hope | - - . - . - f - f - f - - . f
+f - - f - . f - - - f . - - | Thornton | - - . - . - f - f - f - - . f
+1120p ↓ ↓ 530p - . 215p ↓ - ↓ 1000 . ↓ - | Eden Jct. {▲} | - ↑ . - . ↑ 940 ↑ 1135 ↑ 255p - ↑ . 715p
+↓ 720p 320p ↓ - . ↓ 950 - 735 ↓ . 401 - | Rome | - 604 . - . 1155 ↑ 155p ↑ 510p ↑ - 755p . ↑
+- 725p 325p - - . - 955 - 740 - . 405 - | Parchman | - 600 . - . 1150 - 150p - 505p - - 750p . -
+- f f - - . - f - f - . f - | Whitney Jct. | - f . - . f - f - f - - f . -
+- 735p 335p - - . - 1010 - 750 - . 415 - | Drew Jct. {▲} | - 550 . - . 1135 - 140p - 455p - - 740p . -
+- 745p 345p - - . - 1025 - 800 - . 425 - | Ruleville {▲} | - 540 . - . 1120 - 130p - 445p - - 730p . -
+- f f - - . - f - f - . f - | Doddsville Jct. | - f . - . f - f - f - - f . -
+- f f - - . - f - f - . f - | Blaine Jct. | - f . - . f - f - f - - f . -
+- 810p 410p - - . - 1050 - 825 - . 446 - | Sunflower {▲} | - 519 . - . 1055 - 105p - 420p - - 705p . -
+- #825p #425p - - . - #1110 - #840 - . #458 - | ar Indianola Jct. (1.2) (Post House) {▲} lv | - 507 . - . 1040 - 1250p - 405p - - 650p . -
+- 835p 435p - - . - 1120 - 850 - . 508 - | lv Indianola Jct. (Post House) ar | - 507 . - . 1040 - 1250p - 405p - - 650p . -
+- f f - - . - f - f - . f - | Baird Jct. (3.4) | - f . - . f - f - f - - f . -
+- 852p 452p - - . - 1135 - 907 - . 521 - | Moorhead {▲} | - 455 . - . 1025 - 1232p - 347p - - 632p . -
+- f f - - . - f - f - . f - | Baird Jct. (3.4) | - f . - . f - f - f - - f . -
+- 910p 510p - - . - 1155 - 925 - #740 533 - | ar Indianola Jct. (1.2) (Post House) {▲} lv | - 442 . - . 1005 - 1215p - 330p - - 615p 800p -
+- 910p 510p - - . - 1155 - 925 - 750 533 - | lv Indianola Jct. (Post House) {▲} ar | - #432 . - . #955 - ‖1150 - #320p - - #605p #750p -
+- 925p 525p - - . - 1210p - 940 - 805 546 - | Inverness {▲} | - 419 . - . 940 - 1135 - 305p - - 550p 735p -
+- 935p 535p - - . - 1220p - 950 - 815 555 - | Isola {▲} | - 410 . - . 930 - 1125 - 255p - - 540p 725p -
+- 955p 555p - - . - 1240p - 1010 - 835 610 - | Belzoni {▲} | - 355 . - . 910 - 1105 - 235p - - 520p 705p -
+- f f - - . - f - f - f f - | Silver City Jct. | - f . - . f - f - f - - f f -
+- 1010p 610p - - . - 1255p - 1025 - 850 626 - | Midnight {▲} | - 339 . - . 850 - 1050 - 220p - - 505p 650p -
+↓ 1020p 620p ↓ - . ↓ 105p - 1035 ↓ 900 635 - | Louise {▲} | - 330 . - . 840 ↑ 1040 ↑ 210p ↑ - 455p 640p ↑
+1135p 1045p 645p 550p - . 235p 130p ★ 1100 1020 925 700 - | ar Yazoo City {▲} ar | - 305 . 800 . 815 915 1015 1115 145p 235p - 430p 615p 700p
+1135p 1045p 650p 555p - . 240p 135p - 1105 1025 930 705 - | lv Yazoo City {▲} lv | - 305 . 800 . 810 910 1010 1110 140p 230p - 425p 610p 655p
+1159p 1110p? 715p 620p - . 310p 205p - 1130 1050 955 730 - | Bentonia {▲} | - 240 . - . 745 845 945 1045 115p 205p - 400p 545p 630p
+1210 1120p 725p 630p - . 320p 215p - 1140 1100 1005 741 - | Flora {▲} | - 229 . - . 735 835 935 1035 105p 155p - 350p 535p 620p
+f f f f - . f f - f f f f - | Pocahontas | - f . - . f f f f f f ↑ f f f
+1245 1155p 800p a705p 450p . 355p 250p 1225p d1215p c1135 1040 815 555 | ar Jackson {▲ ✤} lv | 155 155 . 700 . 700 800 900 1000 1230p 120p 145p 315p 500p 545p
+---
+100 ↩ 815p ↩ 520p . 520p 300p 1245p 1245p 1245p 1245p 900 630 | lv Jackson (189) ar | 140 140 . 635 . ↪ 635 . 905 1225p 115p 115p . 330p 515p
+233 . 951p . 706p . 706p 446p 231p 231p 231p 231p 1046 806 | Brookhaven | 1207 1207 . 502 . . 502 . 719 1039 1129 1129 . 144p 329p
+325 . 1050p . 805p . 805p 555p 330p 330p 320p 330p 1145 905 | McComb, Miss. | 1125p 1125p . 420 . . 420 . 630 950 1040 1040 . 1255p 240p
+359 . 1124p . 841p . 841p 631p 406p 406p 406p 406p 1221p 941 | Kentwood, La. | 1040p 1040p . 335 . . 335 . . 904 954 954 . 1154 154p
+421 . 1146p . 912p . 912p 702p 437p 437p 437p 437p 1252p 1012 | Amite | 1018p 1018p . 313 . . 313 . . 833 923 923 . 1123 123p
+#449 . 1214 . 944p . 944p 734p 509p 509p 509p 509p 125p 1044 | ar Hammond lv | 950p 950p . 245 . . 245 . . 800 850 850 . 1050 1250p
+---
+635 . ↓ . 1045p . 1045p 1045p 515p 515p 515p 515p 130p 1130 | lv Hammond ar | 905p 905p . ↑ . . ↑ . . 735 735 735 . 1020 1225p
+755 . ↓ . 1205 . 1205 1205 635p 635p 635p 635p 255p 1250p | ar Baton Rouge lv | 745p 745p . ↑ . . ↑ . . 610 610 610 . 900 1100
+---
+500 . 1225 . 955p . 955p 745p 520p 520p 520p 520p 155p 1055 | lv Hammond ar | 939p 939p . 234 . . 234 . . . 839 839 . 1039 1239p
+550 . 115 . 1045p . 1045p 840p 615p 615p 615p 615p 250p 1150 | Laplace | 845p 845p . 145 . . 145 . . . 745 745 . 945 1145
+635 . 200 . 1130p . 1130p 925p 700p 700p 700p 700p 335p 1235p | ar New Orleans, La. (189) lv | 800p 800p . 100 . . 100 . . . 700 700 . 900 1100

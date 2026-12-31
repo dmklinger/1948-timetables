@@ -1,0 +1,199 @@
+format: 2
+page: bus_0157
+printed: 153
+kind: timetable
+company: Dixie Greyhound Lines, Inc.
+text: St. Louis-Cape Girardeau-Sikeston, Mo.-Memphis, Tenn.-New Orleans, La.-Birmingham, Ala.
+text: Chicago-Springfield-Pyramid-Cairo, Ill.
+text: Nashville-Huntingdon-Union City, Tenn.-Paducah, Ky.
+text: Tables 219-220a
+
+[signs]
+f = Flag stop.
+# = Rest stop.
+‖ = Meal stop.
+▲ = Agency stations to which baggage may be checked.
+X = For additional service between Memphis and Turrell, see table No. 230a.
+S = Pick up for St. Louis and beyond only.
+M = Pick up for Memphis and beyond only.
+(189) = Teche Greyhound Lines.
+(67) = Dixie Greyhound Lines.
+(184) = Southwestern Greyhound Lines
+↓ = arrow printed in the column: passes without time
+↑ = arrow printed in the column, read up: passes without time
+
+[table 219] St. Louis-Cape Girardeau-Sikeston, Mo.-Memphis, Tenn.-New Orleans, La.-Birmingham, Ala.
+at: 0.13 0.05 0.69 0.93
+date: 1948-06-16
+clock: Central Standard
+cols: 1091 1081 1071 1063 1051 1039 1033 1025 1637 1335 1007 1233 | 1006 1020 1030 1036 1040 1052 1252 1662 1066 1370 1074 1084
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+name 1063,1036 = Poinciana Express. No Extra Fare
+name 1033,1066 = Magnolia Express. No Extra Fare
+note 1637 = Sikeston-Memphis Local
+note 1335 = Caruthersville-Memphis Local
+note 1233 = Blytheville-Memphis Local
+note 1252 = Memphis-Blytheville Local
+note 1662 = Memphis-Sikeston Local
+note 1370 = Memphis-Caruthersville Local
+PM AM AM AM AM AM PM PM AM AM PM AM | ^ READ DOWN / READ UP | PM PM AM AM AM AM PM PM AM PM PM PM
+135p 1045 825 630 115 115 1015p 1015p . . 525p . | lv Kansas City, Mo. (184) ar | 847p 1146p 435 435 435 718 . . 923 . 109p 402p
+949p 659p 440p 248p 915 915 554 554 . . 1230 . | ar St. Louis, Mo. (184) lv | 1235p 330p 900p 900p 900p 1140p . . 140 . 500 745
+= <-- Run Numbers -->
+1030p 800p 530p 330p 1230p 930 815 615 . . 130 . | lv St. Louis, Mo. {▲} ar | 1125 305p 550p 525p 815p 1115p . . 1255 . 425 655
+f f f ↓ f f ↓ f . . f . | lv Mehlville ar | f f f ↑ f f . . ↑ . f f
+f f f ↓ f f ↓ f . . f . | Mattese | f f f ↑ f f . . ↑ . f f
+1110p 839p 611p ↓ 110p 1010 ↓ 655 . . 210 . | Meramac | 1044 225p 509p ↑ 734p 1034p . . ↑ . 344 614
+f f f - f f - f . . f . | Arnold | f f f - f f . . - . f f
+f f f - f f - f . . f . | Beck Jct. | f f f - f f . . - . f f
+f f f - f f - f . . f . | Montebello | f f f - f f . . - . f f
+f f f - f f - f . . f . | Imperial | f f f - f f . . - . f f
+1121p 853p 627p - 123p 1025 - 710 . . 221 . | Barnhart | 1028 212p 453p - 718p 1018p . . - . 328 558
+f f f - f f - f . . f . | Herculaneum Jct. | f f f - f f . . - . f f
+1132p 909p 644p - 139p 1040 - 725 . . 232 . | Golden Rule Tavern | 1016 156p 441p - 706p 1006p . . - . 316 546
+1133p 910p 645p - 140p 1041 - 726 . . 233 . | Festus-CrystalCityJct. | 1015 155p 440p - 705p 1005p . . - . 315 545
+1144p 924p 659p - 154p 1052 - 737 . . 244 . | Summit Park | 1004 141p 429p - 654p 954p . . - . 304 534
+f f f - f f - f . . f . | DeSoto Jct. | f f f - f f . . - . f f
+f f f - f f - f . . f . | Valles Mine Jct. | f f f - f f . . - . f f
+f f f ↓ f f ↓ f . . f . | Bonne Terre Jct. | f f f ↑ f f . . ↑ . f f
+1219 959p 732p ↓ 227p 1128 ↓ 813 . . 319 . | Desloge Jct. {▲} | 928 108p 353p ↑ 618p 918p . . ↑ . 228 458
+#1224 #1005p #737p ‖509p #232p ‖1133 #954 #818 . . #324 . | ar Flat River {▲ ‖} lv | 923 103p 348p 338p 613p 913p . . 1108p . 223 453
+1234 1012p 747p 529p 242p 1159 1004 834 . . 334 . | lv Post House {▲} ar | #913 1238p #334p #328p #603p #903p . . #1058p . #213 #443
+1246 1022p 759p - 252p 1212p ↓ 846 . . 346 . | Farmington {▲} | 903 1226p 324p ↑ 553p 853p . . ↑ . 203 433
+f f f - f f ↓ f . . f . | Fredericktown Jct. | f f f ↑ f f . . ↑ . f f
+116 1052p 829p - 322p 1242p ↓ 916 . . 416 . | Fredericktown {▲} | 833 1156 254p ↑ 523p 823p . . ↑ . 133 403
+f f f - f f ↓ f . . f . | Fredericktown Jct. | f f f ↑ f f . . ↑ . f f
+141 1122p 854p - 352p 110p ↓ 944 . . 441 . | Patton Jct. {▲} | 803 1131 224p ↑ 453p 753p . . ↑ . 103 330
+f f f - f f ↓ f . . f . | Millersville | f f f ↑ f f . . ↑ . f f
+209 1154p 929p ↓ 425p 140p ↓ 1014 . . 509 . | Jackson {▲} | 730 1056 151p ↑ 420p 720p . . ↑ . 1230 300
+#231 #1215 #950p 720p #445p #200p 1155 #1034 . . #531 . | ar Cape Girardeau {▲} lv | 710 1035 131p 156p 400p 700p . . 926p . 1210 240
+241 1225 1000p 720p 455p 210p 1155 1044 . . 541 . | lv Cape Girardeau {▲} ar | #700 1025 #121p 156p #350p ‖635p . . 926p . #1159p #230
+f f f ↓ f f ↓ f . . f . | Ancell Jct. | f f f f f f . . ↑ . f f
+f f f ↓ f f ↓ f . . f . | Kelso Jct. | f f f f f f . . ↑ . f f
+305 1251 1025p ↓ 520p 235p ↓ 1112 . . 605 . | Benton {▲} | 635 1000 1256p ↑ 325p 610p . . ↑ . 1136p 206
+f f f ↓ f f ↓ f . . f . | Morley Jct. | f f f ↑ f f . . ↑ . f f
+f f f ↓ f f ↓ f . . f . | McMullen Jct. | f f f ↑ f f . . ↑ . f f
+328 117 1050p 810p 547p 300p 1245p 1135 920 . 628 . | lv Sikeston {▲} ar | 610 935 1230p 106p 300p 545p . 755p 836p . 1115p 145
+f f f ↓ f f ↓ f f . f . | Matthews Jct. | f f f ↑ f f . f ↑ . f f
+#403 ‖147 1120p #840p ‖622p #335p ‖115p ‖1209p 950 . ‖703 . | lv New Madrid Jct. {▲} lv | 540 905 1155 1236p 225p 510p . 725p 806p . 1040p 110
+413 210 1150p 850p 650p 345p 135p 1240p 950 . 735 . | lv Post House {▲ ‖} ar | ‖510 ‖845 1130 ‖1206p ‖200p #500p . 725p ‖736p . #1030p #100
+f f f ↓ f f ↓ f f . f . | Lilbourn Jct. | f f f ↑ f f . f ↑ . f f
+f f f ↓ f f ↓ f f . f . | Malden Jct. | f f f ↑ f f . f ↑ . f f
+427 221 1201 ↓ 704p 359p ↓ 1254p 1004 . 749 . | Marston {▲} | 459 831 1116 ↑ 146p 446p . 710p ↑ . 1016p 1246
+f f f ↓ f f ↓ f f . f . | Conran Jct. | f f f ↑ f f . f ↑ . f f
+438 233 1213 f 716p 410p Mf 105p 1015 . 800 . | Portageville {▲} | 448 820 1005 Sf 135p 435p . 700p ↑ . 1005p 1235
+459 258 1238 ↓ 741p 431p ↓ 126p 1036 . 821 . | Hayti {▲} | 427 759 1044 ↑ 114p 414p . 640p ↑ . 944p 1214
+513 308 1248 ↓ 753p 443p ↓ 138p 1048 835 835 . | Caruthersville {▲} | 417 745 1032 1113 102p 402p . 625p 643p 835p 932p 1202
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . | Hayti {▲} | ↑ ↑ ↑ ↑ ↑ ↑ . ↑ ↑ 825p ↑ ↑
+f f f f f f Mf f f f f . | Caruthersville Jct. | f f f ↑ f f . f ↑ f f f
+538 335 115 f 820p 510p ↓ 205p 1115 900 900 . | Steele {▲} | 350 720 1005 ↑ 1235p 335p . 600p ↑ 800p 905p 1135p
+543 339 119 ↓ 826p 515p ↓ 210p 1120 905 905 . | Holland Jct., Mo. {▲} | 346 715 1000 ↑ 1230p 330p . 555p ↑ 755p 900p 1130p
+f f f ↓ f f ↓ f f f f . | Yarboro Jct., Ark. | f f f ↑ f f . f ↑ f f f
+‖603 #355 #135 1000p #850p #535p #245p #230p #1140 #925 #925 . | ar Blytheville {▲ #} lv | 330 655 940 1029 1210p 310p . 540p 559p 735p 840p 1110p
+630 405 145 1010p 900p 545p 255p 245p 1150 935 935 805 | lv Blytheville {▲} ar | #320 #645 #930 #1019 #1159 #300p 300p #530p #549p 725p #830p #1100p
+f f f ↓ f f ↓ f f f f f | Burdette | f f f ↑ f f f f ↑ f f f
+654 432 212 ↓ 925p 610p ↓ 310p 1215p 959 959 829 | Luxora Jct. {▲} | 255 619 905 ↑ 1135 235p 235p 505p ↑ 700p 805p 1035p
+705 445 225 1037p 935p 620p ↓ 320p 1225p 1010 1010 840 | Osceola {▲} | 242 607 855 953 1125 225p 225p 455p 523p 650p 755p 1025p
+f f f ↓ f f - f f f f f | Grider | f f f - f f f f - f f f
+f f f ↓ f f - f f f f f | Driver | f f f - f f f f - f f f
+722 502 242 - 957p 642p - 342p 1247p 1027 1027 857 | Wilson {▲} | 225 550 833 - 1103 203p 203p 433p - 633p 733p 1003p
+f f f - f f - f f f f f | Bassett | f f f - f f f f - f f f
+737 517 255 - 1013p 658p - 358p 103p 1042 1042 912 | Joiner {▲} | 210 538 817 - 1047 147p 147p 423p - 617p 717p 947p
+f f f - f f - f f f f f | Frenchmans Bayou | f f f - f f f f - f f f
+f f f - f f - f f f f f | Stacy | f f f - f f f f - f f f
+755 535 310 - 1033p 718p - 418p 123p 1100 1100 930 | Turrell {▲ X} | 155 524 757 - 1027 127p 127p 355p - 557p 657p 927p
+f f f - f f - f f f f f | Clarkedale | f f f - f f f f - f f f
+806 546 321 ↓ 1045p 730p - 430p 135p 1111 1111 941 | Jericho | 145 513 745 - 1015 115p 115p 345p - 545p 645p 915p
+814 554 329 ↓ 1055p 740p ↓ 440p 145p 1119 1119 949 | Marion {▲} | 135 505 735 - 1005 105p 105p 335p - 535p 635p 905p
+824 604 339 1145p 1105p 750p 435p 450p 155p 1129 1129 959 | W. Memphis, Ark. {▲} | 125 455 725 855 955 1255p 1255p 325p 425p 525p 625p 855p
+850 630 405 1212 1130p 815p 500p 515p 220p 1155 1155 1025 | ar Memphis, Tenn. {X} lv | 100 430 700 830 930 1230p 1230p 300p 400p 500p 600p 830p
+---
+900 800 500 130 130 . 615p 615p 430p 1215p 1215p 1215p | lv Memphis, Tenn. (67) ar | 1215 . 630 630 835 1230p 1230p . . 445p 445p 620p
+355p 1225p 1135 555 555 . 1245 1245 1155p 450p 450p 450p | ar Jackson, Miss. (67) lv | 545p . 155 155 155 700 700 . . 1000 1000 145p
+520p 1245p 1245p 630 630 . 100 100 100 529p 520p 520p | lv Jackson, Miss. (189) ar | 515p . 140 140 140 635 635 . . . . 115p
+1130p 700p 700p 1235p 1235p . 635 635 635 1130p 1130p 1130p | ar New Orleans, La. (189) lv | 1100 . 800p 800p 800p 100 100 . . . . 700
+---
+900 700 500 100 100 . 600p 600p 300p 100p 100p 1100 | lv Memphis, Tenn. (67) {▲} ar | 1220 415 650 735 735 . . 1249p 340p . 550p 735p
+420p 225p 1155 650 650 . 1150p 1150 1020p 805p 805p 625p | ar Birmingham, Ala. (67) {▲} lv | 515p 945p 1145p 145 145 . . 600 930 . 1030 1230p
+
+[note] MISPRINT? No. 1025 at Birmingham: printed 11 50 light (A M), meant 11 50 PM, after leaving Memphis 6 00 PM (No. 1033 beside it has 11 50 bold)
+[note] MISPRINT? No. 1030 at Portageville: printed 10 05, between Marston 11 16 and Hayti 10 44 (read up); surely meant 11 05
+
+[table 220] Chicago-Springfield-Pyramid-Cairo, Ill.
+at: 0.69 0.04 0.87 0.66
+date: 1948-05-01
+clock: Central Standard
+cols: 132-67 133-67 132-43 | 133-34 132-42 132-68
+days: Dly Dly Dly | Dly Dly Dly
+(94) = Illinois Greyhound Lines.
+X = Connections at Vandalia with Illinois Grey. for Chicago, Ill. Also connections with Pennsylvania Grey. for Indianapolis, Columbus, Pittsburgh and New York City.
+C = Connections at Sandoval with Capitol Grey. for Cincinnati, Parkersburg, Winchester, Washington, Baltimore, Philadelphia and New York City.
+y = Schedules expire Sept 30, 1948.
+# = Rest stop.
+AM AM AM | ^ READ DOWN / READ UP | PM PM AM
+1130 1130 500 | lv Davenport (94) ar | 600p 835p 130
+100p 100p 730 | lv Peoria, Ill. ar | 330p 535p 1050p
+425p 425p 955 | ar Springfield (94) lv | 110p 315p 830p
+---
+930 930 1230 | lv Chicago (94) ar | 700p 935p 225
+324p 324p 852 | ar Springfield {▲ 94} lv | 125p 326p 856p
+= <-- Run Numbers -->
+445p y430p 1030 | lv Springfield {▲} ar | y1005 150p 815p
+f f f | Rochester | f f f
+f f f | Berry | f f f
+f f f | Breckenridge | f f f
+510p 500p 1052 | Edinburg {▲} | 935 120p 752p
+f f f | Sharpsburg | f f f
+525p 515p 1112 | Taylorville {▲} | 920 105p 735p
+f f f | Velma | f f f
+f f f | Owaneco | f f f
+f f f | Millersville | f f f
+550p 545p 1140 | Pana {▲} | 850 1235p 705p
+f f f | Oconee Jct. | f f f
+615p 615p 1205p | Ramsey {▲} | 820 1205p 635p
+#635p y635p #1230p | ar Vandalia {▲} lv | y800 1145 620p
+645p . 1240p | lv Vandalia {▲ X} ar | . #1135 #610p
+f . f | Shobonier | . f f
+f . f | Vernon | . f f
+710p . 100p | Patoka {▲} | . 1110 545p
+720p . 115p | Sandoval {▲ C} | . 1055 530p
+740p . 130p | Centralia {▲} | . 1040 515p
+f . f | Wamac | . f f
+f . f | Irvington | . f f
+f . f | Richview | . f f
+815p . 155p | Ashley | . 1013 450p
+820p . 200p | ar Pyramid {▲} lv | . 1010 445p
+---
+845p . 215p | lv Pyramid {▲} ar | . 955 435p
+920p . 250p | ar Du Quoin {▲} lv | . 920 355p
+---
+920p . 250p | lv Du Quoin {▲} ar | . 855 300p
+1210 . 553p | ar Cairo, Ill. {▲} lv | . 615 1201p
+
+[table 220A] Nashville-Huntingdon-Union City, Tenn.-Paducah, Ky.
+at: 0.69 0.66 0.87 0.89
+date: 1946-02-15
+clock: Central Standard
+cols: 3566 | 3539
+days: Dly | Dly
+f = Flag stop.
+X = For additional service between Union City, Tenn.-Paducah, Ky., see Table No. 224.
+♟ = For complete service between Nashville-Huntingdon, Tenn., see Table No. 226.
+⊙ = Change buses.
+▲ = Agency stations to which baggage may be checked.
+PM | ^ DN / UP | PM
+1255p | lv Nashville, Tenn. {▲ ♟} ar | 310p
+405p | ar Huntingdon {▲ ⊙ ♟} lv | 1137
+---
+415p | lv Huntingdon {▲} ar | 1125
+435p | McKenzie {▲} | 1105
+455p | Gleason | 1045
+510p | Dresden {▲} | 1030
+f | Ralston Jct. | f
+525p | Martin {▲} | 1015
+f | Gardner Jct. | f
+f | Terrell Jct. | f
+550p | ar Union City, Tenn. {▲ ⊙} lv | 950
+---
+645p | lv Union City, Tenn. {▲ X} ar | 850
+835p | ar Paducah, Ky. {▲ X} lv | 700
