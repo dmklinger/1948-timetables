@@ -1,0 +1,228 @@
+format: 2
+page: bus_0147
+printed: 143
+kind: timetable
+company: Southwestern Greyhound Lines, Inc.
+text: All Times Shown Are Standard Time
+
+[signs]
+f = Flag stop.
+(CT) = Central Time.
+(MT) = Mountain Time.
+(CDST) = California Daylight Saving Time.
+(CST) = Central Standard Time.
+♟ (a drop shaped mark) = Missouri, Kansas and Oklahoma Trailways.
+(30) = Pennsylvania Greyhound Lines.
+(94) = Illinois Greyhound Lines.
+(140) = Pacific Greyhound Lines.
+(7) = Transportes Del Norte.
+(861) = Union Bus Lines.
+(15) = Capitol Greyhound Lines.
+▲ = Agency stations to which baggage may be checked.
+
+[table 187] Chicago-St. Louis-Tulsa-Dallas-El Paso-Los Angeles
+at: 0.04 0.10 0.58 0.66
+date: 6-15-48
+clock: Standard time; California Daylight Saving Time where marked
+cols: - - - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+note #4 rows Sapulpa to Edmond = Via Oklahoma City
+note #16 rows Sapulpa to Richardson, Texas = Via Oklahoma City
+note #1,#2,#3,#5,#6,#7,#8 rows Depew, Okla. to Denton = Via McAlester
+note #9,#10,#11,#12,#13,#14,#15 rows Depew, Okla. to Denton = Via McAlester
+AM PM PM PM PM AM AM AM | ^ READ DOWN / READ UP | PM PM PM PM AM AM AM AM
+1245 1015p 730p 615p 315p 830 1115 545 | lv New York, N.Y. {(30)} ar | 111p 718p 641p 948p 1241 424 711 1048
+130p 1100 710 535 300 840p 1030p 535p | lv Pittsburgh, Pa. ar | 205 615 650 905 120p 420p 825p 1050p
+830 405 100 1100p 850p 440p 355p 1159 | ar St. Louis, Mo. {(30)} lv | 630 830 1100 130p 530p 800p 100 300
+---
+. . 125p 925 . 425 . 1155p | lv New York, N.Y. {(30)} ar | 615p . 152 342 . 1042 . .
+. . 1130p 700p . 130p . 830 | lv Washington, DC {(15)} ar | 950 . 335p 615p . 105 . .
+. . 135 1045p . 450p . 1220p | ar St. Louis, Mo. {(15)} lv | 600 . 1015 115p . 715p . .
+---
+1215 630p . 200p 1030 645 . 1215 | lv Chicago, Ill. {(94)} ar | 340p 510p . 1040p 225 . . 1159
+630 117 . 840p 522p 146p . 630 | lv Effingham, Ill. ar | 904 1040 . 410p 750p . . 530
+920 410 . 1135p 815p 440p . 920 | ar St. Louis, Mo. lv | 615 745 . 115p 500p . . 240
+---
+↓ 800p 445p 200p 1215p ↓ 630 ↓ | lv Chicago, Ill. ar | 320p ↑ 700p 1159p 1230 450 930 ↑
+↓ 142 1055p 801p 651p ↓ 106p ↓ | lv Springfield ar | 855 ↑ 100p 600p 725p 1110p 320 ↑
+↓ 420 120 1045p 935p ↓ 358p ↓ | ar St. Louis, Mo. {(94)} lv | 615 ↑ 1015 315p 500p 830p 1245 ↑
+---
+930 500 150 ♟1159p 945p 600p 415p 130p | lv St. Louis, Mo. {▲} ar | ♟540 710 1002 100p 423p 654p 1229 220
+458p 1202p 844 ♟630 422 100 1138p 858p | Springfield {▲} | ♟1032p 1201 243 526 825 1115 442p 654p
+733p 232p 1129 ♟900 641 319 147 1126p | Joplin, Mo. {▲} | ♟803p 953p 1244 327 557 859 227p 438p
+951p 449p 206p ♟1120 918 514 348 128 | Vinita, Okla. {▲} | ♟530p 735p 1050p 126 356 641 1150 220p
+1152p 649p 407p ♟145p 1119 706 539 320 | ar Tulsa, Okla. {▲} lv | ♟330p 545p 900p 1145p 215 500 1000 1230p
+---
+100 730p 500p ♟215p 1230p 755 630 435 | lv Tulsa {▲} ar | 235p 449p 800p 1104p 124 408 848 1125
+130 800p 530p ↓ 100p 825 700 505 | Sapulpa {▲} | 205p 419p 730p 1034p 1254 338 818 ↑
+f f f ↓ f f f f | Kiefer | f f f f f f f ↑
+f f f ↓ f f f f | Mounds {▲} | f f f f f f f ↑
+f f f ↓ f f f f | Beggs {▲} | f f f f f f f ↑
+218 851p 621p ↓ 151p 916 751 553 | ar Okmulgee {▲} lv | 114p 328p 639p 943p 1206 250 727 ↑
+229 901p 651p ↓ 202p 926 802 604 | lv Okmulgee {▲} ar | 1244p 318p 629p 933p 1156p 245 657 ↑
+f f f ↓ f f f f | Schulter | f f f f f f f ↑
+250 924p 714p ↓ 225p 949 825 625 | Henryetta {▲} | 1221p 255p 606p 910p 1135p 224 636 ↑
+f f f ↓ f f f f | Pharoah | f f f f f f f ↑
+310 947p 737p ↓ 248p 1012 848 645 | Weleetka {▲} | 1158 232p 543p 847p 1115p 204 616 ↑
+323 1002p 752p ↓ 303p 1027 903 658 | Watumka {▲} | 1143 217p 528p 832p 1102p 151 603 ↑
+f f f ↓ f f f f | Hornetown | f f f f f f f ↑
+349 1031p 821p ↓ 332p 1056 932 725 | Calvin {▲} | 1114 148p 459p 803p 1033p 125 537 ↑
+f f f ↓ f f f f | Stuart | f f f f f f f ↑
+431 1118p 908p ↓ 419p 1143 1019 814 | ar McAlester {▲} lv | 1027 101p 412p 716p 946p 1243 455 ↑
+431 1128p 919p ↓ 430p 1153 1030 825 | lv McAlester {▲} ar | 1016 1236p 401p 706p 936p 1233 444 ↑
+f f f ↓ f f f f | Savanna {▲} | f f f f f f f ↑
+457 1154p 946p ↓ 457p 1220p 1057 852 | Kiowa {▲} | 949 1209p 334p 639p 909p 1207 418 ↑
+f f f ↓ f f f f | Chockie | f f f f f f f ↑
+f f f ↓ f f f f | Stringtown | f f f f f f f ↑
+537 1234 1028p ↓ 539p 102p 1139 934 | ar Atoka {▲} lv | 907 1127 252p 557p 827p 1127p 338 ↑
+548 1244 1039p ↓ 610p 127p 1209p 945 | lv Atoka {▲} ar | 856 1117 242p 532p 817p 1117p 327 ↑
+f f f ↓ f f f f | Caney Jct. {▲} | f f f f f f f ↑
+618 114 1112p ↓ 643p 200p 1242p 1018 | Caddo {▲} | 823 1044 209p 459p 744p 1049p 257 ↑
+635 131 1129p ↓ 702p 219p 101p 1037 | Durant {▲} | 804 1025 150p 440p 725p 1025p 240 ↑
+f f f ↓ f f f f | Colbert, Okla. {▲} | f f f f f f f ↑
+704 200 1158p ↓ 735p 252p 134p 1110 | ar Denison, Tex. {▲} lv | 731 952 117p 407p 652p 952p 211 ↑
+734 210 1209 ↓ 745p 302p 145p 1121 | lv Denison {▲} ar | 701 942 107p 357p 627p 942p 200 ↑
+752 225 1224 ↓ 803p 320p 203p 1139 | lv Sherman {▲} lv | 646 924 1249p 339p 609p 924p 145 ↑
+f f f ↓ f f f f | Howe | f f f f f f f ↑
+f f f ↓ f f f f | Van Alstyne | f f f f f f f ↑
+842 311 110 ↓ 853p 410p 253p 1229p | McKinney {▲} | 600 834 1159 249p 519p 834p 1259 ↑
+f f f ↓ f f f f | Plano | f f f f f f f ↑
+f f f ↓ f f f f | Richardson, Texas | f f f f f f f ↑
+---
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Depew, Okla. {▲} | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 958
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Stroud {▲} | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 939
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | ar Chandler {▲} lv | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 915
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | lv Chandler {▲} ar | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 904
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Arcadia {▲} | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 813
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Edmond {▲} | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 758
+↓ ↓ ↓ ♟609p ↓ ↓ ↓ ↓ | ar Oklahoma City {▲} lv | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 730
+---
+↓ ↓ ↓ 700p ↓ ↓ ↓ ↓ | lv Oklahoma City {▲} ar | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 700
+↓ ↓ ↓ 734p ↓ ↓ ↓ ↓ | Norman | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 626
+↓ ↓ ↓ 838p ↓ ↓ ↓ ↓ | ar Pauls Valley lv | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 522
+↓ ↓ ↓ 848p ↓ ↓ ↓ ↓ | lv Pauls Valley ar | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 512
+↓ ↓ ↓ 959p ↓ ↓ ↓ ↓ | Ardmore {▲} | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 401
+↓ ↓ ↓ 1106p ↓ ↓ ↓ ↓ | ar Gainesville, Tex. lv | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 254
+↓ ↓ ↓ 1106p ↓ ↓ ↓ ↓ | lv Gainesville, Tex. ar | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 254
+↓ ↓ ↓ 1150p ↓ ↓ ↓ ↓ | Denton | ↑ ↑ ↑ ↑ ↑ ↑ ↑ 210
+946 411 210 1250 957p 514p 357p 133p | ar Dallas {▲} lv | 500 730 1055 145p 415p 730p 1159p 110
+---
+1130 530 245 245 1015p 600p 600p 200p | lv Dallas {▲} ar | 352 635 1028 1232p 305p 609p 1007p 1247
+1230p 630 345 345 1115p 700p 700p 300p | ar Ft. Worth {▲} lv | 252 535 933 1132 205p 509p 907p 1152p
+525p 1020 758 758 305 1156p 1156p 651p | ar Abilene {▲} lv | 1111p 1240 524 751 910 1230p 526p 718p
+850p 102p 1132 1132 542 310 310 948p | ar Big Spring {▲} lv | 834p 926p 159 504 550 . 239p 344p
+357 ↓ 712p 712p ↓ 1014 1014 ↓ | McNary (MT) | ↑ 222p 638p ↑ 1053p . ↑ 823
+435 829p 750p 750p 105p 1051 1051 512 | ar El Paso, Tex. {▲} lv | 1130 1145 400p 800p 815p . 530 545
+---
+550 900p 900p 900p 130p 1115 1115 550 | lv El Paso, Tex. {(140)} ar | 1057 1057 320p 735p 735p . 450 450
+120p 445 445 445 925p 713p 713p 120p | ar Tucson, Ariz. lv | 325 325 720 1140 1140 . 955p 955p
+429p 744 744 744 1214 1112p 1112p 429p | ar Phoenix lv | 1220 1220 305 905 905 . 625p 625p
+1025p 130p 130p 130p 555 320 320 1025p | ar El Centro, Cal (CDST) lv | 835p 835p 1115p 300 300 . 140p 140p
+855p 1205p 1205p 1205p 425 348 348 855p | ar Blythe (MT) | 810p 810p 1040p 430 430 . 205p 205p
+150 455p 455p 455p 955 ↓ ↓ 150 | ar San Diego (CDST) | 500p 500p 730p ↑ ↑ . ↑ ↑
+250 615p 615p 615p 1030 1030 1030 250 | ar Los Angeles lv | 200p 200p 400p 1030p 1030p . 800 800
+635p 640 640 640 140 140 140 635p | ar S. Francisco (CDST) lv | 1145p 1145 1245 645 645 . 745p 745p
+
+[table 191] Denver-Raton-Amarillo-Oklahoma City-Ft. Worth-Dallas-Tulsa
+at: 0.58 0.09 0.97 0.36
+date: 6-15-48
+clock: Standard time
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM PM | ^ READ DOWN / READ UP | PM PM PM AM
+630p 100p 730 1100p | lv Denver, Colo. {▲} ar | 1253p 733p 1153p 646
+f f f f | Palmer Lake | f f f f
+825p 255p 925 1255 | Colorado Springs {▲} | 1058 538p 958p 451
+928p 358p 1028 158 | ar Pueblo {▲} lv | 955 435p 855p 348
+938p 408p 1038 208 | lv Pueblo {▲} ar | 945 425p 845p 338
+1051p 521p 1151 321 | Walsenburg {▲} | 832 312p 732p 225
+1117p 547p 1217p 347 | Aquilar {▲} | 806 246p 706p 159
+1148p 618p 1248p 418 | Trinidad, Col. {▲} | 735 215p 635p 128
+1238 708p 138p 508 | ar Raton, N. Mex. {▲} lv | 645 125p 545p 1238
+---
+115 800p 203p 545 | lv Raton, N. Mex. {▲} ar | 614 1218p 518p 1218
+153 838p 241p 623 | Capulin {▲} | 536 1140 440p 1140p
+205 850p 253p 635 | Des Moines {▲} | 524 1128 428p 1128p
+f f f f | Grenville | f f f f
+f f f f | Mt. Dora | f f f f
+305 950p 353p 735 | ar Clayton, N. Mex. {▲} lv | 424 1028 328p 1028p
+310 955p 358p 805 | lv Clayton, N. Mex. {▲} ar | 419 1023 323p 1023p
+326 1011p 414p 821 | ar Texline, Tex. {▲} (MT) lv | 403 1007 307p 1007p
+426 1111p 514p 921 | lv Texline, Tex. {▲} (CT) ar | 503 1107 407p 1107p
+511 1156p 559p 1006 | ar Dalhart {▲} lv | 418 1022 322p 1022p
+521 1206 624p 1016 | lv Dalhart {▲} ar | 408 1012 312p 1012p
+f f f f | Hartley {▲} | f f f f
+611 1256 714p 1106 | Dumas {▲} | 318 922 222p 922p
+714 159 817p 1213p | ar Amarillo, Tex. {▲} lv | 215 815 115p 815p
+---
+800 330 830p 140p | lv Amarillo, Tex. {▲} ar | 208 718 1240p 747p
+340p 1120 325 910p | ar Oklahoma City {▲} lv | 700p 1230 530 1230p
+---
+400p 1201p ♟400 930p | lv Oklahoma City {▲} ar | ♟609p 1155p ♟445 1155
+755p 356p ♟745 125 | ar Tulsa, Okla. {▲} lv | ♟215p 800p ♟100 800
+900p 545p ♟820 215 | lv Tulsa, Okla. {▲} ar | ♟145p 649p 1152p 706
+1002 710 ♟1015p 423p | ar St. Louis, Mo. {▲} lv | ♟1159p 500 930 600p
+[note] Note 1-Southwestern Greyhound Lines and Missouri, Kansas and Oklahoma Coach Lines tickets, between St. Louis and Oklahoma City and common intermediate points, will be good for transportation on buses of either company, at option of passenger.
+
+[table 192] Mt. Pleasant-Tyler-Lufkin
+at: 0.58 0.40 0.97 0.64
+date: 6-15-48
+clock: Standard time
+cols: - - - - - | - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly
+PM AM PM PM AM | ^ READ DOWN / READ UP | AM AM PM PM
+430 115 815p 530p . | lv Memphis, Tenn. {▲} ar | 1234 412 . 1223p
+318p 1147 645 409 . | ar Texarkana, Texas {▲} lv | 155p 549p . 141
+---
+343p 1217p 715 439 . | lv Texarkana, Texas {▲} ar | 125p 519p 1054p 111
+532p 212p 910 632 . | ar Mt. Pleasant {▲} lv | 1137 331p 907p 1124p
+---
+600p 245p 1000 800 . | lv Mt. Pleasant {▲} ar | 1129 304p 741p 1041p
+620p 305p 1020 820 . | Pittsburg {▲} | 1109 244p 721p 1021p
+651p 336p 1051 851 . | Gilmer {▲} | 1038 213p 650p 950p
+716p 401p 1116 916 . | ar Gladewater {▲} lv | 1013 148p 625p 925p
+716p 401p 1116 916 . | lv Gladewater {▲} ar | 1013 148p 625p 925p
+↓ ↓ 1141 941 . | Winona | ↑ ↑ 600p 900p
+759p 444p 1211p 1011 . | ar Tyler {▲} lv | 930 105p 530p 830p
+---
+845p 515p 100p 1030 . | lv Tyler {▲} ar | ↑ 1119 459p 754p
+1231 910p 455p 225p . | ar Waco {▲} lv | ↑ 715 100p 400p
+---
+240 1040p 510p 251p . | lv Waco {▲} ar | ↑ 621 1236p 345p
+745 351 1040p 816p . | ar San Antonio {▲} lv | ↑ 110 725 1015
+---
+. 545p 100p 1040 700 | lv Tyler {▲} ar | 925 1255p 514p 744p
+. 613p 128p 1108 728 | Bullard {▲} | 846 1226p 446p 716p
+. 621p 136p 1116 736 | Mt. Selman | 838 1218p 438p 708p
+. 635p 150p 1130 750 | Jacksonville {▲} | 824 1204p 424p 654p
+. 700p 215p 1155 815 | ar Rusk {▲} lv | 759 1139 359p 629p
+. 700p 215p 1155 815 | lv Rusk {▲} ar | 759 1139 359p 629p
+. 720p 235p 1215p 835 | Alto {▲} | 739 1119 339p 609p
+. 739p 254p 1234p 854 | Forest Jct. | 720 1100 320p 550p
+. 744p 259p 1239p 859 | Wells {▲} | 715 1055 315p 545p
+. 814p 329p 109p 934 | ar Lufkin, Texas {▲} lv | 645 1025 245p 515p
+
+[table 194] Tyler-Corsicana-Waco-Austin-San Antonio
+at: 0.58 0.65 0.97 0.82
+date: 6-15-48
+clock: Standard time
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+PM PM PM AM AM | ^ READ DOWN / READ UP | AM PM PM PM PM
+845p 515p 100p 1030 700 | lv Tyler, Texas {▲} ar | 1119 314p 459p 754p 1024p
+905p 535p 120p 1050 720 | Chandler | 1055 250p 435p 732p 1003p
+918p 548p 133p 1103 733 | Brownsboro {▲} | 1041 236p 421p 719p 950p
+931p 601p 146p 1116 746 | Murchinson | 1027 222p 407p 706p 937p
+945p 616p 201p 1131 800 | Athens {▲} | 1011 207p 352p 651p 922p
+1000p 631p 216p 1146 815 | Malakoff {▲} | 956 151p 336p 636p 907p
+1010p 641p 226p 1156 825 | Trinidad {▲} | 945 140p 325p 625p 857p
+1024p 655p 240p 1210p 839 | Kerens {▲} | 931 126p 311p 611p 843p
+1048p 720p 305p 1235p 906 | ar Corsicana {▲} lv | 906 101p 246p 546p 818p
+1059p 735p 320p 1250p 917 | lv Corsicana {▲} ar | 855 1250p 235p 535p 807p
+1132p 808p 353p 123p 952 | Dawson {▲} | 822 1217p 202p 502p 734p
+1142p 818p 403p 133p 1002 | Hubbard {▲} | 807 1207p 152p 452p 724p
+1156p 833p 418p 148p 1017 | Mt. Calm {▲} | 752 1152 137p 437p 709p
+1231 910p 455p 225p 1057 | ar Waco {▲} lv | 715 1115 100p 400p 630p
+---
+240 1040p 510p 251p 1135 | lv Waco {▲} ar | 621 1036 1236p 345p 536p
+745 351 1040p 816p 446p | ar San Antonio, Tex {▲} lv | 110 525 725 1015 1225p

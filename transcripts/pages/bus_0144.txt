@@ -1,0 +1,110 @@
+format: 2
+page: bus_0144
+printed: 140
+kind: timetable
+company: Southwestern Greyhound Lines, Inc.
+
+[signs]
+f = Flag stop. (explained on page 141)
+♟ (a drop shaped mark between hour and minutes) = Overland Greyhound Lines. (explained on page 141)
+■ = For complete service between Kansas City, Topeka and Salina, see table 180. (explained on page 141)
+▲ = Agency stations to which baggage may be checked. (explained on page 141)
+(94) = Illinois Greyhound Lines, Inc. (explained on page 141)
+(CT) = Central Time. (explained on page 141)
+(MT) = Mountain Time. (explained on page 141)
+
+[note] (Continued on next page)
+
+[table 179] Chicago-St. Louis-Kansas City-Denver-Albuquerque-Los Angeles
+at: 0.19 0.07 0.86 0.94
+date: 6-15-48
+clock: Standard time; Central, Mountain from Ellis west
+cols: - - - - - - - - - - - | - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #3,#6,#9 rows Ellsworth to Raton, N. Mex. = Via Hutchinson and Garden City
+note #12,#16,#19 rows Ellsworth to Raton, N. Mex. = Via Garden City and Hutchinson
+PM AM AM PM AM AM AM PM PM PM PM | ^ READ DOWN / READ UP | AM AM AM PM AM PM PM PM PM AM
+. 800 800 . 1230 1230 1230 . 445p 445p . | lv Chicago, Ill. {(94)} ar | 215 . 915 130p 915 . . 130p . .
+. 430p 430p . 845 845 845 . 144 144 . | ar Louisiana, Mo. {(94)} lv | 623p . 115 500 115 . . 500 . .
+. 445p 445p . 855 855 855 . 155 155 . | lv Louisiana ar | 553p . 115 450 115 . . 450 . .
+. 1207 1207 . 420p 420p 420p . 913 913 . | ar Kansas City, Mo. lv | 1030 . 615p 1000p 615p . . 1000p . .
+---
+. 645 645 . 1045p 1045p 1045p 800p 445p 445p 200p | lv Chicago, Ill. {(94)} ar | 450 930 1159 320p 930 700p 1159p 320p 700p 615
+. 440p 245p . 740 740 740 420 120 120 1135p | ar St. Louis, Mo. {(94)} lv | 830p 1245 240 615 1245 1015 315p 615 1015 1045p
+---
+. 515p 330p 1235p 745 745 745 500 140 140 1140p | lv St. Louis, Mo. ar | 659p 1138p 237 554 1230 915 248p 554 915 956p
+. 1218 1146p 847p 402p 402p 402p 109p 923 923 718 | ar Kansas City, Mo. lv | 1045 320p 645p 1015p 525p 115 630 1015p 115 115p
+---
+. 1245 1230 ♟915p 530p 500p 445p ♟130p 1015 945 845 | lv Kansas City, Mo. 917 McGee {▲ ■} ar | 1000 317p ♟600p 903p 500p 103 ♟525 931p 1044p 1150
+. 1258 1243 ♟930p 543p 513p 458p ♟145p 1028 958 858 | Kansas City, Kans. {▲ ■} | 947 303p ♟545p 850p 447p 1250 ♟511 918p 1031p 1137
+. 140 125 ♟1017p 630p 600p 545p ♟231p 1115 1045 945 | Tonganoxie {▲ ■} | 900 216p ♟459p 803p 400p 1203 ♟424 831p 944p 1050
+. 202 147 ♟1041p 656p 625p 610p ♟255p 1140 1110 1011 | ar Lawrence {▲ ■} lv | 835 150p ♟435p 738p 335p 1138p ♟400 806p 918p 1025
+. 202 147 ♟1041p 656p 625p 610p ♟255p 1140 1110 1011 | lv Lawrence {▲ ■} ar | 835 150p ♟435p 738p 335p 1138p ♟400 806p 918p 1025
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ f | Tecumseh {■} | ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ f ↑
+. f f ♟1101p 720p f f ♟322p f f ↓ | Perry {■} | f 127p ♟408p f f f ♟340 f ↑ f
+. 250 235 ♟1126p 747p 717p 702p ♟350p 1232p 1202p 1059 | ar Topeka {▲ ■} lv | 743 100p ♟340p 646p 243p 1046p ♟315 714p 830p 933
+. 300 245 ♟1136p . 727p 712p ♟400p 102p 1212p . | lv Topeka {▲ ■} ar | 733 . ♟330p 616p 233p 1036p ♟305 644p . 923
+. 340 325 ♟1218 . 809p 754p ♟445p 144p 1254p . | St. Mary {▲ ■} | 651 . ♟245p 534p 151p 951p ♟223 602p . 841
+. 359 344 ♟1238 . 829p 814p ♟506p 204p 114p . | ar Wamego {▲ ■} lv | 631 . ♟224p 514p 131p 930p ♟203 542p . 821
+. 359 344 ♟1238 . 829p 814p ♟506p 204p 114p . | lv Wamego {▲ ■} ar | 631 . ♟224p 514p 131p 930p ♟203 542p . 821
+. 423 408 ♟100 . 854p 839p ♟530p 229p 139p . | ar Manhattan {▲ ■} lv | 606 . ♟200p 449p 106p 904p ♟141 518p . 756
+. 433 418 ♟110 . 904p 849p ♟600p 239p 209p . | lv Manhattan {▲ ■} ar | 536 . ♟149p 439p 1241p 854p ♟131 507p . 746
+. 458 443 ♟140 . 934p 919p ♟630p 309p 239p . | Ft. Riley {■} | 506 . ♟119p 409p 1211p 827p ♟101 437p . 716
+. 505 450 ♟149 . 943p 928p ♟639p 318p 248p . | Junction City {▲ ■} | 457 . ♟110p 400p 1202p 820p ♟1252 428p . 707
+. 545 530 ♟223 . 1023p 1008p ♟718p 358p 328p . | Abilene {▲ ■} | 417 . ♟1231p 320p 1122 740p ♟1218 348p . 627
+. 625 610 ♟257 . 1103p 1048p ♟757p 438p 408p . | ar Salina {▲ ■} lv | 337 . ♟1152 240p 1042 700p ♟1144p 308p . 547
+---
+. 655 ↓ ♟307 . ↓ 1108p ♟807p ↓ 438p . | lv Salina {▲} ar | ↑ . ♟1122 210p ↑ 630p ♟1134p ↑ . 517
+. 748 ↓ ♟401 . ↓ 1201 ♟901p ↓ 531p . | Ellsworth {▲} | ↑ . ♟1028 116p ↑ 537p ♟1040p ↑ . 424
+. 812 ↓ ♟425 . ↓ 1225 ♟925p ↓ 555p . | lv Wilson {▲} lv | ↑ . ♟1004 1251p ↑ 512p ♟1016p ↑ . 359
+. 846 ↓ ♟459 . ↓ 1259 ♟1000p ↓ 629p . | Russell {▲} | ↑ . ♟930 1217p ↑ 438p ♟942p ↑ . 326
+. 927 ↓ ♟538 . ↓ 140 ♟1039p ↓ 710p . | Hays {▲} | ↑ . ♟851 1136 ↑ 357p ♟903p ↑ . 245
+. 948 ↓ ♟559 . ↓ 201 ♟1100p ↓ 731p . | ar Ellis {▲} (CT) lv | ↑ . ♟830 1115 ↑ 336p ♟842p ↑ . 224
+. 858 ↓ ♟535 . ↓ 111 ♟1030p ↓ 701p . | lv Ellis {▲} (MT) ar | ↑ . ♟653 1005 ↑ 226p ♟712p ↑ . 114
+. 926 ↓ ♟600 . ↓ 139 ♟1055p ↓ 729p . | Wakeeney {▲} | ↑ . ♟623 937 ↑ 158p ♟647p ↑ . 1246
+. 944 ↓ ♟617 . ↓ 157 ♟1112p ↓ 747p . | ar Collyer lv | ↑ . ♟604 918 ↑ 140p ♟630p ↑ . 1228
+. 944 ↓ ♟617 . ↓ 157 ♟1112p ↓ 747p . | lv Collyer ar | ↑ . ♟604 918 ↑ 140p ♟630p ↑ . 1228
+. 954 ↓ ♟626 . ↓ 206 ♟1121p ↓ 757p . | Quinter {▲} | ↑ . ♟554 908 ↑ 130p ♟621p ↑ . 1219
+. 1012 ↓ ♟645 . ↓ 224 ♟1140p ↓ 815p . | Grainfield {▲} | ↑ . ♟533 850 ↑ 112p ♟602p ↑ . 1201
+. 1025 ↓ ♟657 . ↓ 236 ♟1152p ↓ 828p . | Grinnell | ↑ . ♟520 837 ↑ 1259p ♟550p ↑ . 1149p
+. 1042 ↓ ♟724 . ↓ 253 ♟1219 ↓ 845p . | Oakley {▲} | ↑ . ♟501 820 ↑ 1242p ♟533p ↑ . 1132p
+. 1122 ↓ ↓ . ↓ 333 ↓ ↓ 925p . | ar Colby {▲} lv | ↑ . ↑ 740 ↑ 1202p ↑ ↑ . 1052p
+. 1152 ↓ ↓ . ↓ 348 ↓ ↓ 940p . | lv Colby {▲} ar | ↑ . ↑ 710 ↑ 1132 ↑ ↑ . 1037p
+. 1247p ↓ ↓ . ↓ 443 ↓ ↓ 1033p . | Goodland {▲} | ↑ . ↑ 616 ↑ 1040 ↑ ↑ . 945p
+. 113p ↓ ↓ . ↓ 509 ↓ ↓ 1057p . | Kanorado, Kans. | ↑ . ↑ 551 ↑ 1015 ↑ ↑ . 920p
+. 132p ↓ ↓ . ↓ 528 ↓ ↓ 1115p . | ar Burlington {▲} lv | ↑ . ↑ 532 ↑ 957 ↑ ↑ . 902p
+. 142p ↓ ↓ . ↓ 538 ↓ ↓ 1115p . | lv Burlington {▲} ar | ↑ . ↑ 522 ↑ 947 ↑ ↑ . 852p
+. 209p ↓ ↓ . ↓ 605 ↓ ↓ 1140p . | Stratton {▲} | ↑ . ↑ 455 ↑ 922 ↑ ↑ . 827p
+. 228p ↓ ↓ . ↓ 624 ↓ ↓ 1159p . | Seibert {▲} | ↑ . ↑ 433 ↑ 903 ↑ ↑ . 808p
+. 243p ↓ ↓ . ↓ 639 ↓ ↓ 1214 . | Flagler {▲} | ↑ . ↑ 417 ↑ 848 ↑ ↑ . 753p
+. 259p ↓ ↓ . ↓ 655 ↓ ↓ 1230 . | Arriba {▲} | ↑ . ↑ 400 ↑ 832 ↑ ↑ . 737p
+. 316p ↓ ↓ . ↓ 712 ↓ ↓ 1246 . | ar Genoa Tower {▲} lv | ↑ . ↑ 342 ↑ 816 ↑ ↑ . 721p
+. 326p ↓ ↓ . ↓ 742 ↓ ↓ 1256 . | lv Genoa Tower {▲} ar | ↑ . ↑ 332 ↑ 806 ↑ ↑ . 651p
+. 339p ↓ ♟1155 . ↓ 755 ♟430 ↓ 109 . | ar Simon {▲} lv | ↑ . ♟1243 318 ↑ 752 ♟1252p ↑ . 637p
+. 339p ↓ ♟1155 . ↓ 755 ♟430 ↓ 109 . | lv Simon {▲} ar | ↑ . ♟1243 318 ↑ 752 ♟1252p ↑ . 637p
+. 423p ↓ ♟1245p . ↓ 839 ♟520 ↓ 153 . | Deertrail {▲} | ↑ . ♟1155p 229 ↑ 708 ♟1202p ↑ . 553p
+. 439p ↓ ♟104p . ↓ 855 ♟539 ↓ 209 . | Byers {▲} | ↑ . ♟1138p 212 ↑ 652 ♟1143 ↑ . 537p
+. 447p ↓ ♟112p . ↓ 903 ♟547 ↓ 217 . | Strasburg {▲} | ↑ . ♟1131p 203 ↑ 644 ♟1135 ↑ . 529p
+. 545p ↓ ♟218p . ↓ 1001 ♟653 ↓ 311 . | ar Denver {▲} lv | ↑ . ♟1030p 100 ↑ 545 ♟1030 ↑ . 430p
+---
+1100p 630p ↓ . . ↓ 100p 730 ↓ . . | lv Denver {▲} ar | ↑ . 733p 1153p ↑ . 646 ↑ . 1253p
+1255 825p ↓ . . ↓ 255p 925 ↓ . . | Colorado Springs {▲} | ↑ . 538p 958p ↑ . 451 ↑ . 1058
+158 928p ↓ . . ↓ 358p 1028 ↓ . . | ar Pueblo {▲} lv | ↑ . 435p 855p ↑ . 348 ↑ . 955
+208 938p ↓ . . ↓ 408p 1038 ↓ . . | lv Pueblo {▲} ar | ↑ . 425p 845p ↑ . 338 ↑ . 945
+321 1051p ↓ . . ↓ 521p 1151 ↓ . . | Walsenburg {▲} | ↑ . 312p 732p ↑ . 225 ↑ . 832
+347 1117p ↓ . . ↓ 547p 1217p ↓ . . | Aguilar {▲} | ↑ . 246p 706p ↑ . 159 ↑ . 806
+418 1148p ↓ . . ↓ 618p 1248p ↓ . . | ar Trinidad, Colo. {▲} lv | ↑ . 215p 635p ↑ . 128 ↑ . 735
+418 1148p ↓ . . ↓ 618p 1248p ↓ . . | lv Trinidad, Colo. {▲} ar | ↑ . 215p 635p ↑ . 128 ↑ . 735
+508 1238 ↓ . . ↓ 708p 138p ↓ . . | ar Raton, N. Mex. {▲} lv | ↑ . 125p 545p ↑ . 1238 ↑ . 645
+---
+↓ ↓ 640 . . 1123p ↓ ↓ 508p . . | lv Salina, Kans. {▲} ar | 307 . ↑ ↑ 1022 . ↑ 238p . ↑
+↓ ↓ 712 . . 1153p ↓ ↓ 540p . . | Lindsborg {▲} | 237 . ↑ ↑ 950 . ↑ 206p . ↑
+↓ ↓ 736 . . 1215 ↓ ↓ 604p . . | McPherson {▲} | 215 . ↑ ↑ 926 . ↑ 142p . ↑
+↓ ↓ 833 . . 106 ↓ ↓ 701p . . | ar Hutchinson {▲} lv | 124 . ↑ ↑ 829 . ↑ 1245p . ↑
+↓ ↓ 843 . . 116 ↓ ↓ 711p . . | lv Hutchinson {▲} ar | 114 . ↑ ↑ 759 . ↑ 1215p . ↑
+↓ ↓ 928 . . 201 ↓ ↓ 756p . . | Sylvia {▲} | 1229 . ↑ ↑ 714 . ↑ 1130 . ↑
+↓ ↓ 943 . . 216 ↓ ↓ 811p . . | Stafford {▲} | 1214 . ↑ ↑ 659 . ↑ 1115 . ↑
+↓ ↓ 955 . . 228 ↓ ↓ 823p . . | ar St. John Jct. {▲} lv | 1202 . ↑ ↑ 647 . ↑ 1103 . ↑
+↓ ↓ 955 . . 228 ↓ ↓ 823p . . | lv St. John Jct. {▲} ar | 1202 . ↑ ↑ 647 . ↑ 1103 . ↑
+↓ ↓ 1049 . . 322 ↓ ↓ 917p . . | Kinsley {▲} | 1108p . ↑ ↑ 553 . ↑ 1009 . ↑
+↓ ↓ 1140 . . 413 ↓ ↓ 1008p . . | ar Dodge City, Kans. {▲} (CT) lv | 1017p . ↑ ↑ 502 . ↑ 918 . ↑
