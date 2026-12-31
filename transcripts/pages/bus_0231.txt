@@ -1,0 +1,213 @@
+format: 2
+page: bus_0231
+printed: 227
+kind: timetable
+company: Northland Greyhound Lines
+text: Tables 463-466a
+text: All Times Shown Are Standard Time
+
+[signs]
+■ = Thru schedule.
+† = Daily except Sunday. (ExS or †)
+§ = Sunday only.
+* = Connection made at Minneapolis.
+‡ = Connection made at Minneapolis.
+‖ = Meal stop.
+◆ = These trips do not go into Wayzata.
+♟ = Signal station.
+★ = No local passengers carried between Ortonville and Milbank.
+° = Daily except Saturday and Sunday.
+▲ = Agency stations to which baggage may be checked.
+SS = Saturday and Sunday.
+FS = Friday and Sunday only.
+# = ? not explained
+B = Does not go into Robbinsdale.
+f = ? not explained (flag stop)
+
+[table 463] Twin Cities-Isle-Grand Rapids-Hibbing
+at: 0.04 0.06 0.55 0.37
+date: 1948-06-15
+clock: Central
+cols: 2022 2006 2004 2052 2002 2041 2902 | 2907 2021 2001 2003 2051 2005 2042
+days: Dly Dly Dly Dly Dly Dly Dly | Dly ExS Dly Dly Dly Dly Dly
+name 2052 = From Bemidji
+name 2041 = From Deer River; Via Short Cut
+name 2902 = To Brainerd and Bemidji
+name 2907 = From Bemidji and Brainerd
+name 2051 = To Bemidji
+name 2042 = To Deer River
+note 2022,2006,2004,2052,2002,2041,2902,2907,2021,2001,2003,2051,2005,2042 = Column header shows the AM or PM of its first figure.
+[note] "Dly AM" is printed inside column 2902 (rows Keewatin and Hibbing), with no heavy bar; the times below it, from Hibbing, are under that head.
+[note] The footnote "B-Does not go into Robbinsdale" stands under this table; no B was seen in it.
+*415p ■415p *1220p . . . . | lv St. Paul, Minn. ar | . ■1100 *110p ■610p . . .
+515p 515p 135p . 800 . 1245 | lv Minneapolis ar | 615 ■1015 1225p 530p . 1045p .
+533p 533p 153p . 818 . ↓ | lv Robbinsdale lv | f f f f . f .
+545p 545p 205p . 829 . f | lv Osseo lv | 550 ■952 1159 503p . 1019p .
+553p 553p 213p . 835 . f | lv Champlin lv | 544 ■942 1151 456p . 1011p .
+555p 555p 215p . 837 . f | lv Anoka lv | 543 ■941 1150 455p . 1010p .
+610p 610p 230p . 855 . 130 | lv Elk River lv | 530 ■925 1135 440p . 955p .
+623p 623p 245p . 909 . 143 | lv Zimmerman lv | 515 †910 1122 427p . 942p .
+635p 635p 300p . 925 . 156 | lv Princeton lv | 504 †855 1110 415p . 930p .
+f f f . f . f | lv Pease Road lv | f f f f . f .
+655p 655p 320p . 945 . 214 | ar Milaca lv | 446 †835 1050 355p . 910p .
+655p 710p 335p . 1000 . 214 | lv Milaca ar | 446 †835 1035 340p . 900p .
+f f f . f . f | lv Page lv | f f f f . f .
+725p 740p 405p . 1030 . 242 | lv Onamia lv | 418 †800 1005 310p . 830p .
+731p ↓ ↓ . ↓ . ↓ | lv Cove lv | ↑ †751 ↑ ↑ . §820p .
+732p ↓ ↓ . ↓ . ↓ | lv Bayview lv | ↑ †750 ↑ ↑ . §819p .
+738p ↓ ↓ . ↓ . ↓ | lv Wahkon lv | ↑ †745 ↑ ↑ . §814p .
+745p ↓ ↓ . ↓ . ↓ | ar Isle lv | ↑ †740 ↑ ↑ . §810p .
+. 754p 419p . 1043 . f | lv Vineland lv | f . f 248p . 810p .
+. 755p 420p . 1044 . f | lv Indian Trdg. Post lv | f . 940 247p . 809p .
+. 810p 435p . 1058 . 310 | lv Garrison lv | 348 . 928 233p . 755p .
+. f f . f . . | lv Nichols lv | . . f f . f .
+. 840p 510p . 1130 . . | ar Aitkin lv | . . 900 205p . 725p .
+. 840p 525p . 1150 . . | lv Aitkin ar | . . 900 205p . 715p .
+. 920p 610p . 1235p . . | lv Hill City lv | . . 815 110p . 630p .
+. #955p 640p 440p 110p 713 . | lv Grand Rapids lv | . . #750 1245p 230p 605p 853p
+. 1007p 655p 455p 125p 729 . | lv Coleraine lv | . . 722 1208p 218p 541p 832p
+. 1010p 658p 458p 128p 732 . | lv Bovey lv | . . 719 1205p 215p 538p 829p
+. ↓ 703p 503p 133p 737 . | lv Taconite lv | . . 715 1201p 211p ↑ 825p
+. 1025p 712p 512p 142p 746 . | lv Marble lv | . . 707 1153 203p 528p 816p
+. 1030p 717p 517p 147p 751 . | lv Calumet lv | . . 703 1149 159p 524p 812p
+. 1044p 731p 531p 201p 805 . | lv Nashwauk lv | . . 649 1135 145p 510p 758p
+. 1052p 739p 539p 209p 813 . | lv Keewatin lv | . . 640 1126 136p 501p 746p
+. 1110p 800p 600p 230p 835 [Dly_AM] | ar Hibbing lv | . . 625 1110 110p 445p 730p
+---
+. . 830p 610p 305p †850 850 | lv Hibbing ar | . . . 1100 110p 700p 720p
+. . 845p 625p 320p †905 905 | lv Chisholm lv | . . . 1045 1251p 641p 705p
+. . 857p 637p 332p - 917 | lv Buhl lv | . . . 1034 1240p 630p ↑
+. . 912p 652p 347p - 933 | lv Mountain Iron lv | . . . 1018 1224p 614p ↑
+. . 930p 710p 405p - 1000 | lv Virginia lv | . . . 1005 1210p 600p ↑
+. . 945p 730p 420p - 1015 | lv Eveleth lv | . . . 950 1155 535p ↑
+. . 1105p 905p 600p 1100 1145 | ar Duluth lv | . . . 815 1015 400p 500p
+
+[table 466] Twin Cities-Madison-Ortonville-Morris
+at: 0.04 0.38 0.72 0.82
+date: 1948-02-02
+clock: Central
+cols: - - - - - - - - - - | - - - - - - - - - - - -
+days: ExS ° Dly FS Dly Dly Dly Dly Dly Dly | ExS Dly Dly ExS Dly Dly Dly Sun Sun Dly ExS ExS
+name #3 = Via Watertown
+name #6 = Via Olivia. See table 467.
+name #13 = Via Olivia. See table 467.
+name #20 = Via Watertown
+note #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15,#16,#17,#18,#19,#20,#21,#22 = Column header shows the AM or PM of its first figure.
+. . ■1210p *805p ■600p *515p ■400p *1210p 1115 . | lv St. Paul {♟} ar | . ■1155 *1225p ■120p *550p . ‡920p . . ■720p . .
+620p 445p 120p 900p 700p 615p 500p 130p 1215p 900 | lv Minneapolis {♟} lv | 925 1110 1145 1240p 510p 620p 825p 1045p 1045p 645p 732 805
+650p ◆513p - 925p 725p - 525p 155p ↓ 920 | lv Wayzata lv | ◆ ◆ - ◆ ◆ ◆ ◆ ◆ ◆ - ◆700 ◆733
+655p 520p - 931p 730p - 530p 200p 1240p 925 | lv Long Lake lv | 858 1043 - 1213p 443p f 758p 1018p 1018p - 654 727
+. . - 938p 739p - 539p 209p 1247p 933 | lv Maple Plain lv | 851 1036 - 1206p 436p 543p 751p 1011p 1011p - 645 .
+. . - 948p 749p - 549p 219p 1257p 943 | lv Delano lv | 841 1026 - 1156 426p 534p 741p 1001p 1001p - . .
+. . - 958p 800p - 600p 230p 107p 953 | lv Montrose lv | 830 1015 - 1145 415p 524p 730p 950p 950p - . .
+. . - 1003p 805p - 605p 235p 111p 958 | lv Waverly lv | 825 1010 - 1140 410p 519p 725p 945p 945p - . .
+. . - 1010p 810p - 610p 240p 116p 1003 | lv Howard Lake lv | 820 1005 - 1135 405p 514p 720p 940p 940p - . .
+. . - 1020p 820p - 620p 250p 125p 1013 | lv Cokato lv | 811 956 - 1126 356p 505p 711p 931p 931p - . .
+. . - 1028p 831p - 631p 301p 135p 1023 | lv Dassel lv | 801 946 - 1116 346p 455p 701p 921p 921p - . .
+. . - 1036p 839p - 639p 309p f f | lv Darwin lv | 754 939 - 1109 339p f 654p 914p 914p - . .
+. . - 1045p 850p - 650p 320p 150p 1045 | ar Litchfield lv | 745 930 - 1100 330p 440p 645p 905p 905p - . .
+. . - 1045p 905p - 715p 335p 205p 1100 | lv Litchfield ar | 745 915 - 1045 315p 425p 630p 850p 850p - . .
+. . - 1057p 917p - 727p 347p 217p 1112 | lv Grove City lv | 728 858 - 1028 258p f 613p 833p 833p - . .
+. . - 1105p 924p - 737p 354p 225p 1120 | lv Atwater lv | 720 850 - 1020 250p ↑ 605p 825p 825p - . .
+. . - 1115p 936p - 749p 406p f 1130 | lv Kandiyohi lv | 709 839 - 1009 239p f 554p 814p 814p - . .
+. . - 1125p 950p - 805p 420p 250p 1145 | lv Willmar {♟} lv | 700 830 - 1000 230p 345p 545p 805p 805p - . .
+. . - . ↓ - ↓ ↓ ↓ f | lv Priam lv | . ↑ - ↑ ↑ ↑ f ↑ ↑ - . .
+. . - . ↓ - ↓ ↓ ↓ 1202p | lv Raymond lv | . ↑ - ↑ ↑ ↑ 521p ↑ ↑ - . .
+. . - . ↓ - ↓ ↓ ↓ 1217p | lv Clara City lv | . ↑ - ↑ ↑ ↑ 510p ↑ ↑ - . .
+. . - . ↓ 1005p ↓ ↓ ↓ 1245p | lv Montevideo {♟} lv | . ↑ 750 ↑ ↑ ↑ 445p ↑ ↑ - . .
+. . - . ↓ 1030p ↓ ↓ ↓ 111p | lv Dawson lv | . ↑ 720 ↑ ↑ ↑ 417p ↑ ↑ - . .
+. . - . ↓ 1050p ↓ ↓ ↓ 130p | lv Madison {♟} lv | . ↑ 700 ↑ ↑ ↑ 400p ↑ ↑ - . .
+. . - . 959p . 814p 429p f . | lv Pennock lv | . †815 . 942 210p f . 750p 750p - . .
+. . - . 1010p . 825p 440p f . | lv Kerkhoven lv | . †805 . 932 200p f . 740p 740p - . .
+. . - . 1016p . 831p 446p f . | lv Murdock lv | . †759 . 926 154p f . 734p 734p - . .
+. . - . 1022p . 837p 452p f . | lv De Graff lv | . †753 . 920 148p f . 728p 728p - . .
+. . - . 1035p . 850p 505p 330p . | lv Benson lv | . †743 . 910 138p 300p . 718p 718p - . .
+. . - . ↓ . 909p ↓ 345p . | lv Danvers lv | . ↑ . 848 ↑ f . ↑ 656p - . .
+. . - . ↓ . 923p ↓ 358p . | lv Holloway lv | . ↑ . 836 ↑ f . ↑ 644p - . .
+. . - . ↓ . 935p ↓ 410p . | lv Appleton lv | . ↑ . 828 ↑ 228p . ↑ 636p - . .
+. . - . ↓ . 945p ↓ f . | lv Correll lv | . ↑ . 815 ↑ f . ↑ 623p - . .
+. . - . ↓ . f ↓ f . | lv Odessa Cor. lv | . ↑ . f ↑ f . ↑ f - . .
+. . - . ↓ . 1005p ↓ ‖505p . | lv Ortonville {♟ ★} lv | . ↑ . 755 ↑ 200p . ↑ 600p - . .
+. . - . ↓ . . ↓ 510p . | lv Big Stone City {★} lv | . ↑ . . ↑ f . ↑ . - . .
+. . - . ↓ . . ↓ 530p . | lv Milbank {♟ ★} lv | . ↑ . . ↑ 118p . ↑ . - . .
+. . - . ↓ . . ↓ f . | lv Twin Brooks Cor. lv | . ↑ . . ↑ f . ↑ . - . .
+. . - . ↓ . . ↓ f . | lv Marvin Cor. lv | . ↑ . . ↑ f . ↑ . - . .
+. . - . ↓ . . ↓ f . | lv Summit lv | . ↑ . . ↑ f . ↑ . - . .
+. . 840p . ↓ . . ↓ f . | lv Ortley Cor. lv | . ↑ . . ↑ f . ↑ . 1104 . .
+. . 850p . ↓ . . ↓ 620p . | lv Waubay lv | . ↑ . . ↑ 1228p . ↑ . 1055 . .
+. . 910p . ↓ . . ↓ 635p . | lv Webster lv | . ↑ . . ↑ 1213p . ↑ . 1035 . .
+. . 925p . ↓ . . ↓ f . | lv Holmquist Cor. lv | . ↑ . . ↑ f . ↑ . 1020 . .
+. . 930p . ↓ . . ↓ 654p . | lv Bristol lv | . ↑ . . ↑ 1154 . ↑ . 1015 . .
+. . 945p . ↓ . . ↓ f . | lv Andover lv | . ↑ . . ↑ 1126 . ↑ . 958 . .
+. . 1000p . ↓ . . ↓ 724p . | lv Groton lv | . ↑ . . ↑ 1100 . ↑ . 945 . .
+. . 1030p . ↓ . . ↓ 750p . | ar Aberdeen {♟} lv | . ↑ . . ↑ . . ↑ . 915 . .
+. . . . 1044p . . 514p . . | lv Clontarf lv | . †730 . . 125p . . 705p . . . .
+. . . . 1059p . . 529p . . | lv Hancock lv | . †718 . . 113p . . 653p . . . .
+. . . . 1115p . . 545p . . | lv Morris {♟} lv | . †705 . . 100p . . 640p . . . .
+. . . . . . . 615p . . | lv Barrett lv | . . . . 1212p . . . . . . .
+. . . . . . . 627p . . | lv Elbow Lake {♟} lv | . . . . 1203p . . . . . . .
+. . . . . . . 655p . . | ar Fergus Falls lv | . . . . 1130 . . . . . . .
+---
+. . . . . . . 815p . . | lv Fergus Falls {♟} ar | . . . . 1035 . . . . . . .
+. . . . . . . 935p . . | ar Fargo, N.D. {c} lv | . . . . 915 . . . . . . .
+
+[table 465] Duluth-Grand Marais-Port Arthur
+at: 0.55 0.06 0.96 0.37
+date: 1948-06-15
+clock: Central
+cols: 1448 1446 1422 1444 1402 1442 | 1441 1421 1443 1445 1401 1447
+days: SS Dly Dly Dly Dly ExS | ExS Dly Dly Dly Dly SS
+(1) = Via International Transit Limited.
+ET = ? not explained (printed beside Pigeon River and Port Arthur; Eastern time)
+note 1448,1446,1422,1444,1402,1442,1441,1421,1443,1445,1401,1447 = Column header shows the AM or PM of its first figure.
+1130p 815p 615p 200p 100p 1100 | lv Duluth, Minn. ar | 925 1110 110p 355p 550p 1055p
+1145p 830p 639p 224p 124p 1124 | lv Lakewood lv | 858 1043 1243p 328p 523p 1028p
+1152p 845p 645p 230p 130p 1130 | lv French River lv | 851 1036 1236p 321p 516p 1021p
+1157p 849p 649p 234p 134p 1134 | lv Palmers lv | 847 1032 1232p 317p 512p 1017p
+1202 853p 653p 238p 138p 1138 | lv Knife River lv | 843 1028 1228p 313p 508p 1013p
+1207 857p 657p 242p 142p 1142 | lv Larsmont lv | 839 1024 1224p 309p 504p 1009p
+1220 910p 710p 255p 155p 1155 | lv Two Harbors lv | 830 1015 1215p 300p 500p 1000p
+. . 717p . 202p . | lv Stewart River lv | . 1006 . . 446p .
+. . 724p . 209p . | lv Encampment River lv | . 1000 . . 440p .
+. . 735p . 220p . | lv Gooseberry River lv | . 950 . . 430p .
+. . 741p . 226p . | lv Split Rock lv | . 945 . . 425p .
+. . 746p . 231p . | lv Kings Landing lv | . 941 . . 421p .
+. . 750p . 235p . | lv Beaver Bay lv | . 937 . . 417p .
+. . #809p . #254p . | lv Illgen City lv | . #925 . . #405p .
+. . 820p . 305p . | lv Little Marias lv | . 907 . . 347p .
+. . 823p . 308p . | lv Manitou River lv | . 904 . . 344p .
+. . 827p . 312p . | lv Caribou River lv | . 900 . . 340p .
+. . 839p . 324p . | lv Two Island River lv | . 848 . . 328p .
+. . 842p . 327p . | lv Schroeder lv | . 845 . . 325p .
+. . 847p . 332p . | lv Tofte lv | . 840 . . 320p .
+. . 856p . 341p . | lv Lutsen lv | . 831 . . 311p .
+. . 910p . 355p . | lv Cascade lv | . 817 . . 257p .
+. . 930p . 415p . | ar Grand Marais lv | . 800 . . 240p .
+. . . . 425p . | lv Grand Marais ar | . . . . 224p .
+. . . . 449p . | lv Naniboujou lv | . . . . 200p .
+. . . . 459p . | lv Hovland lv | . . . . 150p .
+. . . . 504p . | lv Big Bay lv | . . . . 145p .
+. . . . 520p . | lv Mineral Center lv | . . . . 129p .
+. . . . 535p . | ar Pigeon River, Minn. ar | . . . . 115p .
+---
+. . . . 700p . | lv Pigeon River, Minn. (1) {ET} ar | . . . . 130p .
+. . . . 845p . | lv Fort William, Ont. (1) lv | . . . . 1145 .
+. . . . 900p . | ar Port Arthur, Ont. (1) {ET} lv | . . . . 1100 .
+
+[table 466a] Duluth-Cloquet
+at: 0.72 0.38 0.92 0.68
+date: 1948-06-15
+clock: Central
+cols: 1313 1311 1309 1307 1305 1303 1301 1315 1315@2 | 1302 1304 1306 1308 1310 1312 1314 1316
+days: Dly Dly Dly Dly Dly Dly Dly Dly ExS | ExS Dly Dly Dly Dly Dly Dly Dly
+note 1313,1311,1309,1307,1305,1303,1301,1315,1315@2,1302,1304,1306,1308,1310,1312,1314,1316 = Column header shows the AM or PM of its first figure.
+[note] Column 1316 is headed PM but its figures are printed light (1245 at Duluth to 1201 at Cloquet).
+[note] MISPRINT? Column 1303 is printed light after noon (1208, 1215, 1216, 1225 below 1159).
+1100p 725p 530p 330p 130p 1130 930 700 640 | lv Duluth, Minn. {▲} ar | 920 1120 120p 320p 530p 720p 915p 1245
+1105p 730p 535p 335p 135p 1135 935 705 645 | lv Garfield Cafe lv | 915 1115 115p 315p 525p 715p 910p 1240
+1113p 738p 543p 343p 143p 1143 943 710 650 | lv Webber Ph. (56 W) lv | 910 1110 110p 310p 520p 710p 905p 1235
+1130p 755p 600p 400p 200p 1159 1000 ↓ ↓ | lv Nopeming lv | 855 1055 1255p 255p 505p 655p 850p ↑
+1135p 803p 608p 408p 208p 1208 1008 f f | lv Esko Cor. lv | 847 1047 1247p 247p 457p 647p 842p 1215
+1145p 810p 615p 415p 215p 1215 1015 740 715 | lv Cloquet Tsfr. lv | 840 1040 1240p 240p 450p 640p 835p 1209
+1146p 811p 616p 416p 216p 1216 1016 §740 716 | lv Scanlon lv | 839 1039 1239p 239p 449p 639p 834p 1208
+1155p 820p 625p 425p 225p 1225 1025 §745 725 | ar Cloquet, Minn. {▲} lv | 830 1030 1230p 230p 440p 630p 825p 1201

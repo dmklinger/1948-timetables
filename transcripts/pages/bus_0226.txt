@@ -1,0 +1,182 @@
+format: 2
+page: bus_0226
+printed: 222
+kind: timetable
+company: Northland Greyhound Lines
+text: Tables 447-450
+text: All Times Shown Are Standard Time
+
+[signs]
+f = ? not explained (flag stop)
+
+[table 447] Chicago-Minneapolis-Alexandria-Fargo
+at: 0.04 0.10 0.96 0.40
+date: 1948-06-15
+clock: Standard
+cols: 2920 2908 2928 - 2926 2924 2922 - 2902 | 2907 2921 2923 2901 2107 2925 - 2927 2903 2103 2925 -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+* = Connections made at Minneapolis.
+° = Does not operate into Rothsay.
+♟ = Signal system.
+■ = Limited Service.
+t = Thru schedules.
+▬ = heavy black bar in a column: one bus ends and another begins below it.
+▲ = ? not explained
+note 2920,2928,2926,2924,2922,2902 = Column header shows the AM or PM of its first figure.
+name 2908 = Minneapolis to Fargo Limited. No local stops
+name #4 = To Bemidji
+name #8 = Minneapolis to Fargo Limited. No local stops
+note 2902 = Express Trip
+note 2907 = Express Trip
+name 2901 = Fargo to Minneapolis Limited. No local stops
+name 2107 = From Bemidji
+name 2903 = Fargo to Minneapolis Limited. No local stops
+name #21 = Fargo to Minneapolis Limited. No local stops
+[note] In column #4 (To Bemidji), below the heavy bar, the bus at Elbow Lake has an arrow leading into the column of 2926 at Fergus Falls.
+[note] In the column after the first 2925 on the up side, "12 03" stands at Elbow Lake, with an arrow leading to it from the column of 2925 at Fergus Falls.
+. ■700 . . . 1230 450p ■745p 1230p | lv Chicago, Ill. {▲} ar | 600p . 1215 ■1215 . . . 615 ■615 . ■1159 ■1159
+. ■600p . . . 1145 ■400 *645 1130p | ar Minneapolis {▲} lv | 700 . 115p ■115p . . . 730p ■730p . 1245 ■1215
+---
+. 645p *415p *415p *205p *1105 . 750 . | lv Saint Paul, Minn. {▲} ar | . *1100 *120p *105p *240p *430p . *720p . *815p . .
+830p - 515p 515p 300p 1201p 700 - 1230 | lv Minneapolis {▲} ar | 615 1015 1245p 1215p 205p 345p . 650p 600p 730p 1215 1145p
+1010p - 700p 700p 445p 140p 840 - 205 | ar St. Cloud {▲} lv | 440 830 1105 - 1220p 200p . 510p - 550p 1040p -
+1020p - 710p 710p 500p 150p 850 - 205 | lv St. Cloud {▲} ar | 440 820 1055 - 1150 150p . 500p - 535p 1030p -
+1035p - 725p 725p 515p 205p 905 - 220 | St. Joseph {▲} | 425 804 1040 - 1134 135p . 445p - 519p 1015p -
+1046p - 736p 736p 526p 216p 916 - 230 | Avon {♟} | 415 753 1029 - 1123 124p . 434p - 508p 1004p -
+1055p - 745p 745p 535p 225p 925 - 239 | Albany {♟} | 406 744 1020 - 1114 115p . 425p - 459p 955p -
+1104p - 754p 754p 544p 234p 934 - 248 | Freeport {♟} | 357 734 1011 - 1104 106p . 416p - 449p 946p -
+1112p - 802p 802p 552p 242p 942 - 255 | Melrose {♟} | 350 726 1003 - 1056 1258p . 408p - 441p 938p -
+1127p - 820p 820p 607p 300p 957 - 310 | ar Sauk Centre {▲} lv | 335 710 948 - 1040 1243p . 353p - 425p 923p -
+1127p - 820p ▬ 607p 300p 957 - 310 | lv Sauk Centre {▲} ar | 335 710 948 - . 1243p . 353p - . 923p -
+1140p - 833p . 620p 313p 1010 - 322 | West Union {♟} | 323 656 935 - . 1230p . 340p - . 910p -
+1148p - 841p . 628p 321p 1018 - 330 | Osakis {♟} | 315 648 927 - . 1222p . 332p - . 902p -
+f - f . f f f - f | Nelson Rd. | f f f - . f . f - . f -
+1205 - 900p . 645p 340p 1035 - 345 | ar Alexandria {▲} lv | 300 630 910 - . 1205p . 315p - . 845p -
+. - 910p . 705p 355p 1045 - 400 | lv Alexandria {▲} ar | 245 . 900 - . 1145 . 305p - . 835p -
+. - 921p . 716p 407p 1057 - 411 | Garfield {♟} | 234 . 849 - . 1135 . 253p - . 824p -
+. - 929p . 724p 416p 1106 - 419 | Brandon {♟} | 226 . 841 - . 1127 . 244p - . 816p -
+. - 936p . 732p 424p 1114 - 426 | Evansville | 219 . 834 - . 1120 . 236p - . 809p -
+. - 945p [Dly_PM] - 434p 1124 - 435 | Erdahl | 210 . 825 - . - . 226p - . 800p -
+. - 955p 627p - 445p 1135 - 445 | lv Elbow Lake lv | 200 . 815 - . - 1203p 215p - . 750p -
+. - - . 738p - - - - | Melby Cor. | - . - - . 1113 . - - . - -
+. - - . 746p - - - - | Ashby | - . - - . 1106 . - - . - -
+. - - . 856p - - - - | Dalton | - . - - . 1055 . - - . - -
+. - 1025p . 815p 515p 1205p - 515 | lv Fergus Falls {▲} lv | 130 . 745 - . 1035 . 145p - . 720p -
+. - 1039p . 830p 531p 1221p - 530 | Carlisle | 113 . 730 - . 1020 . 130p - . 705p -
+. - 1050p . 841p 542p 1232p - °539 | Rothsay {♟} | °104 . 720 - . 1010 . 120p - . 655p -
+. - 1057p . 850p 552p 1242p - 547 | Lawndale | 1256 . 711 - . 1000 . 110p - . 645p -
+. - 1106p . 859p 602p 1252p - 556 | Barnesville | 1247 . 702 - . 951 . 101p - . 636p -
+. - 1114p . 908p 612p 102p - 604 | Baker | 1239 . 654 - . 942 . 1252p - . 627p -
+. - 1122p . 917p 621p 111p - 612 | Sabin {♟} | 1232 . 647 - . 933 . 1243p - . 618p -
+. - 1135p . 930p 635p 125p - 625 | lv Moorhead lv | 1220 . 635 - . 920 . 1230p - . 605p -
+. 1159p 1145p . 935p 640p 130p 105p 630 | ar Fargo, N.D. {▲} lv | 1215 . 630 700 . 915 . 1225p 1245p . 600p 630p
+[note] MISPRINT? 2926 at Dalton: printed 8 56 PM, between Ashby 7 46 and Fergus Falls 8 15; surely 7 56 PM.
+
+[table 448] Butte-Helena-Great Falls-Edmonton
+at: 0.04 0.41 0.50 0.79
+date: 1948-05-24
+clock: Standard
+cols: 3026 - - 3022 - | - - 3023 - 3025
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+G = Trips operated by Northland Greyhound Lines.
+I = Trips operated by Intermountain Lines.
+GI = Trips operated alternately by Greyhound and Intermountain.
+(2) = Via Alberta-Montana Bus Line.
+(3) = Via Western Canadian Grey. Lines.
+† = Except Sunday.
+# = ? not explained
+G I I G I | ^ Run Numbers | I I G I G
+= Butte, Mont.
+605p 1210p 800 615 105 | lv Greyhound Depot ar | 520 1201p 300p 710p 1130p
+615p 1201p 750 605 1255 | lv Intermountain Dpt. ar | 530 1210p 310p 720p 1140p
+f f f f f | lv Elk Park lv | f f f f f
+700p 1255p 840 655 150 | lv Basin lv | 436 1115 215p 626p 1045p
+717p 112p 855 710 207 | lv Boulder lv | 419 1058 158p 609p 1028p
+742p 137p 917 732 232 | lv Jefferson lv | 354 1033 133p 544p 1003p
+750p 145p 925 740 240 | lv Alhambra lv | 346 1025 125p 536p 955p
+f f f f f | lv Clancy Road lv | f f f f f
+#815p #210p 950 #800 #305 | ar Helena lv | 325 1000 100p 515p 930p
+830p 225p . 810 320 | lv Helena ar | #310 . #1220p #500p #915p
+#920p #315p . #900 410 | ar Wolf Creek lv | 220 . 1130 410p 825p
+925p 320p . 905 410 | lv Wolf Creek ar | 220 . #1125 #405p #820p
+f f . f f | lv Craig X Road lv | f . f f f
+1020p 410p . 950 505 | lv Cascade lv | 130 . 1030 310p 725p
+f f . f f | Ulm | f . f f f
+= Great Falls, Mont.
+1115p 450p . 1040 550 | ar Intermountain Dpt. lv | 1250 . 945 215p 640p
+1105p 500p . 1030 600 | ar Greyhound Depot lv | 1250 . 940 225p 630p
+---
+. [3042] . . . | ^ Run Numbers | . . [3041] . .
+= Great Falls, Mont.
+. 600p . . . | lv Greyhound Depot ar | . . 925 . .
+. ↓ 215p 1045 830 | lv Intermountain Dpt. ar | 915p . ↑ 145p 600p
+. f f f f | lv Vaughn lv | f . f f f
+. f f f f | lv Power Junction lv | f . f f f
+. 655p 310p 1140 925 | lv Dutton lv | 820p . 830 1255p 505p
+. 720p 335p 1205p 950 | lv Brady lv | 755p . 805 1230p 440p
+. 740p 355p 1225p 1010 | lv Conrad lv | 735p . 745 1210p 420p
+. 815p 435p #100p 1050 | ar Shelby lv | 655p . 705 1130 340p
+. 820p . 105p . | lv Shelby ar | . . #655 . #325p
+. f . f . | lv Four Cor. lv | . . f . f
+. 905p . 145p . | lv Sunburst lv | . . 615 . 245p
+. 920p . 200p . | ar Sweet Grass lv | . . 600 . 230p
+---
+800 . . 230p . | lv Coutts, Alta. lv | . . . 730p 200p
+1000 . . 430p . | ar Lethbridge {(2)} lv | . . . 530p 1201p
+1100 . . 445p . | lv Lethbridge {(3)} ar | . . . . 1150
+. . . 545p . | ar Mac Leod lv | . . . . 1050
+. . . 600p . | lv Mac Leod lv | . . . . 1040
+335p . . 920p . | ar Calgary lv | . . . . 730
+430p . . 1210 . | lv Calgary ar | . . . . 610
+1015p . . 610 . | ar Edmonton {(3)} lv | . . . . 1215
+
+[table 450] Twin Cities-Siren-Rice Lake
+at: 0.50 0.41 0.96 0.80
+date: 1948-06-15
+clock: Central
+cols: 1104 1114 903 901 1112 1102 905 | 1111 1101 902 906 904 1113 1103 908
+days: Sun Sun Sun ExS ExS ExS Dly | ExS ExS ExS Sun Sun Sun Sun ExS
+ExS = Daily except Sunday.
+† = Daily except Sunday.
+Sun = Sunday only.
+§ = Sunday only.
+# = ? not explained
+▲ = ? not explained
+note 1114 = Operates Via Short Cut
+note 1112 = Operates Via Short Cut
+note 1111 = Operates Via Short Cut
+note 1113 = Operates Via Short Cut
+. §840p §645p †530p †540p †510p 1230p | lv Minneapolis, Minn. {▲} ar | 1025 †1100 †1135 850p §910p §820p . †950p
+§850p - §725p †610p - †550p 110p | lv St. Paul, Minn. {▲} lv | - †1025 †1100 815p §835p - §815p †915p
+- - §800p †645p - - - | lv Hudson, Wis. lv | - - †1025 - §800p - - -
+- - §818p †703p - - - | lv Roberts Cor. lv | - - †1007 - §743p - - -
+- - §836p †721p - - - | lv New Richmond lv | - - †949 - §725p - - -
+- - §846p †731p - - - | lv Star Prairie lv | - - †939 - §712p - - -
+- - †856p †741p - - - | lv Deer Park lv | - - †927 - §702p - - -
+- - #§923p #†808p - - - | lv Amery, Wis. lv | - - #†915 - #§642p - - -
+§912p - - - - †613p 131p | lv White Bear, Minn. lv | - †f - - - - §f †f
+§921p - - - - †623p 141p | lv Hugo lv | - †947 - 740p - - §740p †840p
+- §f - - †f - - | lv New Brighton lv | †f - - - - §f - -
+- §918p - - †622p - - | lv Lino lv | †943 - - - - §736p - -
+§933p §933p - - †637p †637p 151p | lv Forest Lake. {▲} lv | †933 †933 - 726p - §726p §726p †826p
+§937p §937p - - †641p †641p 156p | lv Wyoming Cor. lv | †925 †925 - 718p - §718p §718p †818p
+§949p §949p - - †653p †653p 206p | lv Chisago City lv | †918 †918 - 710p - §710p §710p †810p
+§955p §955p - - †659p †659p 211p | lv Lindstrom lv | †912 †912 - 704p - §704p §704p †804p
+§959p §959p - - †703p †703p 215p | lv Center City lv | †908 †908 - 700p - §700p §700p †800p
+§f §f - - †f †f f | lv Shafer Road lv | †f †f - f - §f §f †f
+§1014p §1014p - - †718p †718p 238p | lv Taylors Falls, Minn. lv | †853 †853 - 645p - §645p §645p †745p
+§1017p §1017p - - †721p †721p 241p | lv St. Croix Falls, Wis. lv | †850 †850 - 640p - §640p §640p †740p
+§1032p . - - . †736p - | lv Centuria lv | . †834 - - - . §624p -
+§1041p . - - . †747p - | lv Milltown lv | . †823 - - - . §613p -
+§1048p . - - . †754p - | lv Luck lv | . †816 - - - . §606p -
+§1101p . - - . †807p - | lv Frederic {▲} lv | . †803 - - - . §553p -
+§1118p . - - . †814p - | lv Lewis lv | . †754 - - - . §544p -
+§1130p . - - . †825p - | lv Siren {▲} lv | . †745 - - - . §535p -
+. . §f †f . . f | lv Range lv | . . †f f §f . . †f
+. . §945p †833p . . 320p | lv Turtle Lake lv | . . †837 607p §607p . . †707p
+. . §954p †842p . . 329p | lv Almena lv | . . †828 558p §558p . . †658p
+. . §f †f . . f | lv Poskin lv | . . †f f §f . . †f
+. . §1009p †859p . . 346p | lv Barron lv | . . †811 541p §541p . . †641p
+. . §1019p †908p . . 355p | lv Cameron lv | . . †802 532p §532p . . †632p
+. . §1030p †920p . . 405p | ar Rice Lake, Wis. {▲} lv | . . †750 520p §520p . . †620p
+[note] MISPRINT? 903 (Sunday only) at Deer Park is printed with † (except Sunday); surely §.
