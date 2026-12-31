@@ -1,0 +1,145 @@
+format: 2
+page: bus_0287
+printed: 283
+kind: timetable
+company: Ohio Greyhound Lines, Inc.
+text: All time shown is Standard Time add one hour for Daylight Saving Time.
+text: Tables 622-626
+
+[signs]
+▲ = Interline ticket office (tables 622).
+T = Through Coach Cleveland to and from Pittsburgh.
+◊ = Daily except Sundays and Holidays.
+⊙ = Change buses.
+♦ = Interstate passengers only will be carried between New Castle and Pittsburgh.
+♀ (pin-shaped sign) = Ohio Greyhound Lines.
+(16) = Ohio Greyhound Lines.
+(4) = Harmony Short Line.
+# = ? not explained
+f = ? flag stop, not explained
+
+[note] Additional Valley Greyhound Lines, Inc. Schedules on Following Page.
+
+[table 622] Youngstown-New Bedford-New Castle
+at: 0.05 0.10 0.77 0.285
+date: 1948-05-25
+clock: EST
+cols: - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM PM AM PM PM PM PM PM PM PM PM PM | ^ READ DOWN
+. . . . . T♀ . T♀ . . . . T♀ . T♀ . . | ^
+. . . 730 . 930 . 1130 . 130p . . 330p . 530p 730p 930p | lv Cleveland, Ohio Greyhound Terminal
+. 500 700 920 1100 1120 100p 120p 200p 320p 400p 500p 520p 700p 720p 920p 1115p | lv Warren
+. 517 717 934 1117 ↓ 117p ↓ 217p 334p 417p 517p ↓ 717p ↓ 934p ↓ | lv Niles
+. 532 732 946 1132 1138 132p 138p 232p 346p 432p 532p 538p 732p 738p 946p 1133p | lv Girard
+. ⊙550 ⊙750 ⊙1000 ⊙1150 #1150 ⊙150p #150p ⊙250p ⊙400p ⊙450p ⊙550p #550p ⊙750p #750p ⊙1000p #1145p | ar Youngstown
+---
+. . . 800 1015 1015 1215p 1215p . 215p . 415p 415p 615p 615p . 1015p | lv Akron
+. . . 940 1145 1145 145p 145p . 345p . 555p 555p 745p 745p . 1145p | ar Youngstown
+---
+500 600 800 1000 1201p 1205p 200p 205p ◊300p 400p ◊515p 600p 605p 800p 805p 1000p 1201 | lv Youngstown, Ohio {▲}
+512 612 812 1012 1212p ↓ 212p ↓ ◊312p 412p ◊527p 612p ↓ 812p ↓ 1012p 1212 | lv Coitsville, Ohio
+519 619 819 1019 1219p ↓ 219p ↓ ◊319p 419p ◊534p 619p ↓ 819p ↓ 1019p 1219 | lv New Bedford, Pa. {▲}
+532 632 832 1032 1232p ↓ 232p ↓ ◊332p 432p ◊547p 632p ↓ 832p ↓ 1032p 1232 | Harbor
+545 645 845 1045 1245p 1235p 245p 235p ◊345p 445p ◊600p 645p 635p 845p 835p 1045p 1245 | ar New Castle, Pa. {▲}
+---
+. ⊙705 ⊙955 ⊙1145 ⊙155p ♦1235p . ♦235p ⊙405p . . ⊙655p ♦635p ⊙900p 835p ⊙1130p . | lv New Castle, Pa. (4)
+. 740 1030 1220p 230p ↓ . ↓ 440p . . 730p ↓ 935p ↓ 1155p . | ar Ellwood City
+. ↓ ↓ ↓ ↓ f . f ↓ . . ↓ f ↓ f ↓ . | ar Portersville
+. 800 1050 1240p 250p f . f 500p . . 750p f 955p f 1212 . | ar Zelienople
+. 905 1155 145p 355p ♦205p . ♦405p 605p . . 855p ♦805p 1100p ♦1005p 110 . | ar Pittsburgh, Pa. Greyhound Terminal (4)
+
+[table 622] New Castle-New Bedford-Youngstown
+at: 0.05 0.29 0.77 0.485
+date: 1948-05-25
+clock: EST
+cols: - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM AM | ^ READ DOWN
+. . . ♀ . ♀ . . . ♀ . . ♀ . . . . | ^
+. . . T . T . . . T . . T . . . . | ^
+. . 550 ♦915 735 ♦1115 935 1135 135p ♦315p . 325p ♦515p . 505p 835p . | lv Pittsburgh, Pa. (4) Greyhound Terminal
+. . 650 f 835 f 1035 1235p 235p f . 425p f . 605p 935p . | lv Zelienople
+. . ↓ f ↓ ↓ ↓ ↓ ↓ f . ↓ f . ↓ ↓ . | lv Portersville
+. . 710 ↓ 855 f 1055 1255p 255p ↓ . 445p ↓ . 625p 955p . | ar Elwood City
+. . ⊙745 ♦1045 ⊙930 ♦1245p ⊙1130 ⊙130p ⊙330p ♦445p . ⊙520p ♦645p . ⊙700p ⊙1030p . | ar New Castle (4)
+---
+545 645 845 1045 1045 1245p 1245p 245p ◊345p 445p 445p ◊600p 645p 645p 845p 1045p 1245 | lv New Castle, Pa. {▲}
+558 658 858 ↓ 1058 ↓ 1258p 258p ◊358p ↓ 458p ◊613p ↓ 658p 858p 1058p 1258 | lv Harbor
+611 711 911 ↓ 1111 ↓ 111p 311p ◊411p ↓ 511p ◊626p ↓ 711p 911p 1111p 111 | lv New Bedford, Pa. {▲}
+618 718 918 ↓ 1118 ↓ 118p 318p ◊418p ↓ 518p ◊633p ↓ 718p 918p 1118p 118 | lv Coitsville, Ohio
+⊙630 ⊙730 ⊙930 #1115 ⊙1130 #115p ⊙130p ⊙330p ⊙430p #515p ⊙530p ⊙645p #715p ⊙730p ⊙930p ⊙1130p 130 | ar Youngstown {▲}
+---
+. 730 1000 1201p 1201p 200p 200p 400p . 600p 600p . 800p 800p . . . | lv Youngstown, Ohio
+. 900 1140 130p 130p 330p 330p 530p . 740p 740p . 930p 930p . . . | ar Akron
+---
+630 800 930 1130 1130 130p 130p 330p 430p 530p 530p 700p 730p 730p 930p 1201 . | lv Yoyngstown
+642 814 948 1144 1148 144p 148p 344p 448p 544p 544p 718p 744p 748p 944p 1218 . | lv Girard
+↓ 826 1003 ↓ 1203p ↓ 203p 356p 503p ↓ 556p 733p ↓ 803p 956p 1233 . | lv Niles
+700 840 1020 1200p 1220p 200p 220p 410p 520p 600p 610p 750p 800p 820p 1010p 1250 . | ar Warren
+850 1030 . 150p . 350p . 600p . 750p 800p . 945p . 1155p . . | ar Cleveland, Ohio Greyhound Terminal
+
+[table 625] Columbus-McArthur-Wellston-Jackson-Oak Hill-Portsmouth
+at: 0.05 0.54 0.50 0.72
+company: Valley Greyhound Lines, Inc.
+date: 1948-06-15
+clock: EST
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+▲ = Agency stations to which baggage may be checked.
+PM PM PM AM AM AM | ^ READ DOWN / READ UP | PM PM PM PM PM AM
+845p 500p 1201p 900 . . | lv Columbus, O. {▲} ar | 1235p 340p 840p 1130p . .
+955p 610p 110p 1010 . . | ar Lancaster {▲} lv | 1125 230p 730p 1030p . .
+---
+1030p 650p 150p 1045 . . | ar Logan {▲} lv | 1050 155p 655p 1000p . .
+---
+1030p 655p 155p 1050 . . | lv Logan {▲} ar | 1045 150p 650p 1000p . .
+1114p 743p 241p 1135 . . | McArthur | 952 1254p 558p 910p . .
+1122p 752p 250p 1145 . . | Dundas | 946 1247p 550p 900p . .
+1131p 800p 300p 1155 . . | Hamden | 940 1238p 544p 853p . .
+1140p 810p 310p 1205p . . | ar Wellston {▲} lv | 930 1230p 535p 845p . .
+---
+1140p 810p 315p 1205p 720 . | lv Wellston {▲} ar | 930 1230p 535p 845p . 1230
+1205 835p 340p 1230p 745 . | ar Jackson {▲} lv | 900 1201p 510p 820p . 1205
+---
+. 835p 340p 1230p 745 . | lv Jackson {▲} ar | 900 1201p 510p 820p . .
+. 905p 410p 110p 815 530 | ar Oak Hill {▲} lv | 830 1130 440p 750p 1215 .
+. 920p 425p 126p 830 545 | Firebrick ar | 815 1115 425p 735p 1200 .
+. 940p 445p 145p 845 600 | So. Webster | 800 1100 410p 720p 1145p .
+. 947p 452p 141p 852 607 | Scioto Furnace | 750 1050 355p 710p 1135p .
+. 1000p 505p 205p 905 622 | Slocum | 738 1038 343p 658p 1123p .
+. 1008p 513p 213p 912 630 | Sciotoville | 731 1031 336p 651p 1116p .
+. 1015p 520p 220p 919 637 | New Boston | 725 1025 330p 645p 1110p .
+. 1030p 535p 235p 930 650 | ar Portsmouth, O. {▲} lv | 715 1015 320p 635p 1100p .
+[note] MISPRINT? Table 625 third column read down at Scioto Furnace: printed 1 41 between So. Webster 1 45 and Slocum 2 05; probably 1 51 is meant.
+
+[table 626] Columbus-Athens-Marietta-Pittsburgh
+at: 0.52 0.53 0.97 0.72
+company: Valley Greyhound Lines, Inc.
+date: 1948-06-15
+clock: Eastern
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+G = Via Atlantic Grey. Lines.
+▲ = Agency stations to which baggage may be checked.
+PM AM AM AM | ^ READ DOWN / READ UP | AM PM PM PM
+230p 1100 645 320 | lv Columbus, O. {▲} (ET) ar | 1145 510p 925p 1130p
+340p 1205p 755 415 | Lancaster {▲} | 1035 405p 820p 1030p
+415p 1240p 830 440 | Logan {▲} | 1000 330p 745p 1000p
+445p 110p 900 505 | Nelsonville {▲} | 930 300p 715p 930p
+515p 140p 930 530 | ar Athens {▲} lv | 900 230p 645p 900p
+---
+520p 215p 930 535 | lv Athens {▲} ar | 855 225p 640p 850p
+550p 240p 955 605 | Amesville | 830 155p 610p 830p
+600p 255p 1005 615 | Sharpsburg | 820 145p 600p 810p
+610p 305p 1015 625 | Bartlett | 810 135p 550p 800p
+621p 315p 1025 635 | Layman | 800 125p 539p 750p
+628p 325p 1030 640 | Barlow | 755 120p 532p 745p
+635p 330p 1040 650 | Fleming | 745 110p 525p 735p
+655p 350p 1100 710 | ar Marietta {▲} lv | 725 1255p 505p 715p
+---
+835p 355p 1150 745 | lv Marietta {G} ar | 410 1255p 455p .
+1100p 645p 235p 1035 | Bridgeport {G} | 150 1015 210p .
+1105p 650p 240p 1040 | ar Wheeling {G} lv | 130 955 150p .
+1213 835p 400p 1205p | lv Washington, Pa. {G} lv | 1225 845 1240p .
+105 930p 455p 100p | ar Pittsburgh, Pa. {G} lv | 1130p 750 1145 .

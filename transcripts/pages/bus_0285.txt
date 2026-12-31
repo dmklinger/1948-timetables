@@ -1,0 +1,210 @@
+format: 2
+page: bus_0285
+printed: 281
+kind: timetable
+company: Ohio Greyhound Lines, Inc.
+text: All Time Shown is Standard-Add one hour for Daylight Saving Time
+text: Tables 613-616
+text: Eastern Standard Time
+
+[signs]
+★ = No Intrastate passengers carried between Cleveland and Youngstown.
+(5) = Pennsylvania Greyhound Lines.
+PG = Pennsylvania Greyhound Lines.
+(16) = Ohio Greyhound Lines.
+OG = Ohio Greyhound Lines.
+↷ = curved arrow, not explained: it leads from this column into the next one.
+(18) = Central Greyhound Lines.
+h = Harmony Short Line.
+♠ (drop-shaped sign) = Blue Ridge Lines.
+⊙ = Change buses.
+● = Baggage checking agency.
+▲ = Interline ticket office.
+♦ = Interstate passengers only carried between New Castle and Pittsburgh.
+(7) = ? not explained
+# = ? not explained
+z = ? not explained
+f = ? flag stop, not explained
+
+[note] The upper part of table 613 is labelled READ UP and the lower READ DOWN; the times of both run downwards.
+[note] MISPRINT? Table 613 lower part, tenth column: headed PM but New York 12 45 is printed light (as in the eighth column); surely AM is meant for it.
+
+[table 613] Cleveland-Warren-Youngstown-New Castle-Pittsburgh-Wheeling
+at: 0.04 0.09 0.77 0.445
+date: 1948-07-01
+clock: EST
+reads: down
+cols: - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #16 rows Youngstown to Pittsburgh = For Interstate passengers only.
+AM PM PM PM AM PM AM AM AM PM PM AM AM PM AM PM | ^
+. 700p 700p 1015p . . 100 100 . . . 645 645 . 945 1245p | lv Chicago, Ill. (18)
+. 615 615 905 . . 1245p 1245p . . . 630p 630p . 1015p 1230 | ar Cleveland, Ohio (18)
+---
+. 1245 1245 . . . 700 700 1015 . . 1245p 1245p . 400p 700p | lv Detroit, Mich. (18)
+. 625 625 . . . 1250p 1250p 325p . . 630p 630p . 945p 1240 | ar Cleveland, Ohio (18)
+---
+. . PG OG OG . . PG OG OG . . PG . . PG | Cleveland, Ohio (16)
+. 730 800 930 1130 . 130p 200p 330p 530p 530p 730p 800p 930p 1201 ★140 | lv 1465 Chester Ave. {▲}
+. 750 815 950 1150 . 150p 215p 350p 550p 550p 750p 815p 945p 1215 ★155 | lv E. 107th & Euclid {▲}
+. 805 ↓ 1005 1205p . 205p ↓ 405p 605p 605p 805p ↓ 1000p 1230 f | lv Warrensville Center
+. 822 ↓ 1022 1222p . 222p ↓ 422p 622p 622p 822p ↓ 1017p 1247 ★221 | lv Chagrin Falls {▲}
+. 835 ↓ 1035 1235p . 235p ↓ 435p 635p 635p 835p ↓ 1030p 100 f | lv Auburn Center
+. 837 ↓ 1037 1237p . 237p ↓ 437p 637p 637p 837p ↓ 1032p 102 f | lv Auburn Corners
+. 844 ↓ 1044 1244p . 244p ↓ 444p 644p 644p 844p ↓ 1039p 109 f | lv Welshfield
+. 851 ↓ 1051 1251p . 251p ↓ 451p 651p 651p 851p ↓ 1046p 116 ★252 | lv Parkman {▲}
+. 904 ↓ 1104 104p . 304p ↓ 504p 704p 704p 904p ↓ 1059p 129 f | lv Southington
+. 920 ↓ 1120 120p . 320p ↓ 520p 720p 720p 920p ↓ 1115p 145 ★321 | ar Warren, Ohio {▲}
+---
+. 920 ↓ 1125 145p . 345p ↓ 540p 745p 745p 945p ↓ z1125p . . | lv Warren, Ohio (7)
+. 1000 ↓ 1205p 225p . 425p ↓ 615p 825p 825p 1025p ↓ z1205 . . | ar Sharon, Pa. (7)
+---
+700 920 ↓ 1120 120p . 320p ↓ 520p 720p 720p 920p ↓ 1115p 145 ★321 | lv Warren, Ohio {▲}
+717 934 ↓ ↓ ↓ . 334p ↓ ↓ ↓ 734p 934p ↓ ↓ 157 ↓ | lv Niles {▲}
+732 946 ↓ 1138 138p ↷ 346p ↓ 538p 738p 746p 946p ↓ 1133p 208 ★337 | lv Girard {▲}
+⊙750 #1000 ↓ #1150 #150p ↓ #400p ↓ #550p #750p #800p ⊙1000p ↓ ⊙1145p 220 #346 | ar Youngstown, Ohio {▲}
+---
+. 800 ↓ 1015 1215p . 215p ↓ 415p 615p 615p . ↓ 1015p . . | lv Akron
+. 940 ↓ 1145 145p . 345p ↓ 555p 745p 745p . ↓ 1145p . . | ar Youngstown
+---
+800 1015 ↓ 1205p 205p ⊙215p 415p ↓ 605p 805p 815p 1000p ↓ 1201 . 401 | lv Youngstown, Ohio {▲}
+845 1100 1006 ↓ ↓ ↓ 500p 406p ↓ ↓ 900p ↓ 1006p ↓ . ↓ | lv Salem {▲}
+906 1121 1024 ↓ ↓ ↓ 521p 424p ↓ ↓ 921p ↓ 1024p ↓ . ↓ | lv Lisbon {▲}
+940 1155 1055 ↓ ↓ 330p 555p 455p ↓ ↓ 955p ↓ 1055p ↓ . ↓ | ar East Liverpool {▲}
+1050 105p ↓ ↓ ↓ 440p 705p ↓ ↓ ↓ 1105p ↓ ↓ ↓ . ↓ | ar Steubenville, Ohio {▲}
+1140 155p ↓ ↓ ↓ 530p 755p ↓ ↓ ↓ 1155p ↓ ↓ ↓ . ↓ | ar Wheeling, W. Va. {▲}
+---
+. . ↓ ♦1235p ♦235p . . ↓ ♦635p ♦835p . 1045p ↓ 1245 . ↓ | lv New Castle, Pa. {▲}
+. . ↓ ↓ ↓ . . ↓ ↓ ↓ . . ↓ . . ↓ | lv Elwood City {▲}
+. . ↓ f f . . ↓ f f . . ↓ . . ↓ | lv Portersville
+. . ↓ f f . . ↓ f f . . ↓ . . ↓ | lv Zelienople {▲}
+. . 1230p ♦205p ♦405p . . 630p ♦805p ♦1005p . . 1230 . . 640 | ar Pittsburgh, Pa. Greyhound Terminal (16)
+---
+. . 200p ♠330p 510p . . 740p . ♠1115p . . 145 . . 745 | lv Pittsburgh, Pa. (5)
+. . 945p ♠1255 1240 . . 310 . ♠915 . . 1040 . . 440p | ar Baltimore, Md.
+. . 1100p ♠1255 155 . . 425 . ♠925 . . 1205p . . 603p | ar Washington, D.C. (5)
+---
+. . 145p . 730p . . 730p 730p 145 . . 145 . . 730 | lv Pittsburgh, Pa. (5)
+. . 129 . 659 . . 659 555 1055 . . 1055 . . 440p | ar Philadelphia, Pa. (5)
+---
+. . 200p . 520p . . 845p 845p 1115p . . 230 . . 800 | lv Pittsburgh, Pa. (5)
+. . 646p . 1012p . . 131 131 421 . . 716 . . 1246p | ar Harrisburg, Pa.
+. . 1241 . 424 . . 711 711 1048 . . 111p . . 641p | ar New York, N.Y. (5)
+
+[table 613] Wheeling-Pittsburgh-New Castle-Youngstown-Warren-Cleveland
+at: 0.04 0.455 0.75 0.81
+date: 1948-07-01
+clock: EST
+cols: - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #16 rows Zelienople to Salem = For Interstate passengers only.
+AM AM AM PM PM AM PM AM PM PM PM AM PM AM PM PM | ^
+. . . 730p 730p . 1015p 1245 . 1245 . 545 . 730 . 1230p | lv New York, N.Y. (5)
+. . . 115 115 . 507 653 . 653 . 1159 . 115p . 733p | lv Harrisburg, Pa.
+. . . 601 601 . 1013 1145 . 1145 . 446p . 739p . 1239 | ar Pittsburgh, Pa. (5)
+---
+. . . 930p 930p . . 1205 . 1205 . 740 . 800 . 100p | lv Philadelphia, Pa. (5)
+. . . 611 611 . . 1149 . 1149 . 450p . 744p . 1010p | ar Pittsburgh, Pa. (5)
+---
+. . . 930p ♠1115p . . 120 . 120 . 750 . 915 . 125p | lv Washington, D.C. (5)
+. . . 1045p ♠1115p . . 240 . 240 . 905 . 1040 . 250p | lv Baltimore, Md.
+. . . 613 ♠845 . . 1135 . 1135 . 448p . 735p . 1145p | ar Pittsburgh, Pa. (5)
+---
+. . . PG OG . OG PG . OG . OG . PG . PG | Pittsburgh, Pa. (16)
+. . . 745 ♦915 . ♦1115 1245p . ♦315p . ♦515p . 830p . 115 | lv Greyhound Term. {▲}
+. . . ↓ f . f ↓ . f . f . ↓ . ↓ | lv Zelienople {▲}
+. . . ↓ f . ↓ ↓ . f . f . ↓ . ↓ | lv Portersville
+. . . ↓ ↓ . f ↓ . ↓ . ↓ . ↓ . ↓ | lv Ellwood City {▲}
+545 645 . ↓ ♦1045 . ♦1245p ↓ 245p ♦445p . ♦645p . ↓ . ↓ | ar New Castle {▲}
+---
+↓ ↓ 605 ↓ ↓ 935 ↓ ↓ ↓ ↓ 135p ↓ 535p ↓ 820p ↓ | lv Wheeling, W. Va. {▲}
+↓ ↓ 655 ↓ ↓ 1025 ↓ ↓ ↓ ↓ 225p ↓ 625p ↓ 910p ↓ | lv Steubenville, Ohio {▲}
+↓ ↓ 805 920 ↓ 1135 ↓ 220p ↓ ↓ 335p ↓ 735p 1005p 1020p ↓ | lv East Liverpool {▲}
+↓ ↓ 839 951 ↓ 1209p ↓ 251p ↓ ↓ 409p ↓ 809p 1036p 1054p ↓ | lv Lisbon {▲}
+↓ ↓ 900 1009 ↓ 1230p ↓ 309p ↓ ↓ 430p ↓ 830p 1054p 1115p ↓ | lv Salem {▲}
+⊙630 ⊙730 #945 ↓ #1115 ⊙115p #115p ↓ ⊙330p #515p #515p #715p #915p ↓ 1201 #354 | ar Youngstown, Ohio {▲}
+---
+. 730 1000 ↓ 1201p . 200p ↓ 400p 600p 600p 800p . ↓ . . | lv Youngstown, Ohio (16)
+. 900 1140 ↓ 130p . 330p ↓ 530p 740p 740p 930p . ↓ . . | ar Akron, Ohio (16)
+---
+630 800 1000 ↓ 1130 ↷ 130p ↓ 330p 530p 530p 730p 930p ↓ ⊙1201 ★409 | lv Youngstown {▲}
+644 814 1014 ↓ 1144 . 144p ↓ 344p 544p 544p 744p 944p ↓ 1218 ★418 | lv Girard {▲}
+↓ 826 1026 ↓ ↓ . ↓ ↓ 356p ↓ 556p ↓ 956p ↓ 1233 ↓ | lv Niles {▲}
+700 840 1040 ↓ 1200p . 200p ↓ 410p 600p 610p 800p 1010p ↓ 1250 ★434 | ar Warren, Ohio {▲}
+---
+. 700 1000 ↓ . . 100p ↓ 300p 500p 500p 700p 900p ↓ . . | lv Sharon, Pa. (7)
+. 740 1040 ↓ . . 140p ↓ 340p 535p 535p 740p 940p ↓ . . | ar Warren, Ohio (7)
+---
+700 840 1040 ↓ 1200p . 200p ↓ 410p 600p 610p 800p 1010p ↓ . ★434 | lv Warren, Ohio {▲}
+716 856 1056 ↓ 1216p . 216p ↓ 426p 616p 626p 816p 1026p ↓ . f | lv Southington
+729 909 1109 ↓ 1229p . 229p ↓ 439p 629p 639p 829p 1039p ↓ . ★503 | lv Parkman {▲}
+736 916 1116 ↓ 1236p . 236p ↓ 446p 636p 646p 836p 1046p ↓ . f | lv Welshfield
+743 923 1123 ↓ 1243p . 243p ↓ 453p 643p 653p 843p 1053p ↓ . f | lv Auburn Corners
+745 925 1125 ↓ 1245p . 245p ↓ 455p 645p 655p 845p 1055p ↓ . f | lv Auburn Center
+758 938 1138 ↓ 1258p . 258p ↓ 508p 658p 708p 858p 1108p ↓ . ★534 | lv Chagrin Falls {▲}
+815 955 1155 ↓ 115p . 315p ↓ 525p 715p 725p 915p 1125p ↓ . f | lv Warrensville Center
+830 1010 1210p 1201p 130p . 330p 500p 540p 730p 740p 930p 1140p 1245 . ★600 | ar E. 107th & Euclid {▲}
+850 1030 1230p 1215p 150p . 350p 515p 600p 750p 800p 945p 1155p 100 . ★615 | ar 1465 Chester Ave. {▲} (16)
+---
+915 110p 110p 110p 415p . 415p 700p 700p . . 130 130 130 . 630 | lv Cleveland, Ohio (18)
+230p 700p 700p 700p 1005p . 1005p 1245 1245 . . 705 705 705 . 1220p | ar Detroit, Mich. (18)
+---
+915 115p 115p 115p . . . 700p 700p . . 1030p 130 130 . 630 | lv Cleveland, Ohio (18)
+710p 1055p 1055p 1055p . . . 415 415 . . 725 1055 1055 . 405p | ar Chicago, Ill. (18)
+
+[table 616] Youngstown-Girard-Niles-Warren, Week Day Service
+at: 0.81 0.45 0.90 0.81
+date: 1948-05-25
+clock: EST
+cols: - - - - - - - - - - - -
+note #6 = Every 15 minutes until
+note #7 = Every half hour until
+note #8 = Every 15 minutes until
+note #9 = Every half hour until
+AM AM AM AM AM AM AM PM PM PM PM AM | ^
+330 400 415 430 445 500 700 1230p 500p 1030p 1115p 1201 | lv Youngstown, Ohio (16) {▲}
+348 418 433 448 503 518 718 1248p 518p 1048p 1133p 1218 | lv Girard {▲}
+403 433 448 503 518 533 733 103p 533p 1103p 1148p 1233 | lv Niles {▲}
+420 450 505 520 535 550 750 120p 550p 1120p 1205 1250 | ar Warren (16) {▲}
+
+[table 616] Youngstown-Girard-Niles-Warren, Sunday and Holiday Service
+at: 0.81 0.09 0.90 0.45
+date: 1948-05-25
+clock: EST
+cols: - - - - - - - -
+note #3 = Every hour until
+note #4 = Every half hour until
+AM AM AM AM AM PM AM AM | ^
+400 425 500 800 1030p 1115p 1201 1245 | lv Youngstown, Ohio (16) {▲}
+418 443 518 818 1048p 1133p 1218 103 | lv Girard {▲}
+433 . 533 833 1103p 1148p 1233 118 | lv Niles {▲}
+450 . 550 850 1120p 1205 1250 135 | ar Warren (16) {▲}
+[note] MISPRINT? Table 616 Sunday, Youngstown to Warren: the column 10 30 to 11 20 is headed AM but printed bold; surely PM is meant.
+
+[table 616] Warren-Niles-Girard-Youngstown, Week Day Service
+at: 0.90 0.45 0.96 0.81
+date: 1948-05-25
+clock: EST
+cols: - - - - - - - - - - - -
+note #6 = Every 15 minutes until
+note #7 = Every half hour until
+note #8 = Every 15 minutes until
+note #9 = Every half hour until
+AM AM AM AM AM AM AM PM PM PM AM AM | ^
+430 500 515 530 545 600 800 130p 600p 1130p 1205 1250 | lv Warren, Ohio (16) {▲}
+447 517 532 547 602 617 817 147p 617p 1147p 1222 107 | lv Niles {▲}
+502 532 547 602 617 632 832 202p 632p 1202 1237 122 | lv Girard {▲}
+520 550 605 620 635 650 850 220p 650p 1220 1255 140 | ar Youngstown (16) {▲}
+
+[table 616] Warren-Niles-Girard-Youngstown, Sunday and Holiday Service
+at: 0.90 0.09 0.96 0.45
+date: 1948-05-25
+clock: EST
+cols: - - - - - - -
+note #3 = Every hour until
+note #4 = Every half hour until
+AM AM AM AM PM AM AM | ^
+. 500 600 900 1130p 1205 1250 | lv Warren, Ohio (16) {▲}
+. 517 617 917 1147p 1222 107 | lv Niles {▲}
+445 532 632 932 1202 1237 122 | lv Girard {▲}
+500 550 650 950 1220 1255 140 | ar Youngstown (16) {▲}
