@@ -1,0 +1,180 @@
+format: 2
+page: bus_0164
+printed: 160
+kind: timetable
+company: Dixie Greyhound Lines, Inc.
+text: Tables 232-232c
+
+[signs]
+f = Flag stop.
+# = Rest stop.
+‖ = Meal stop.
+▲ = Agency stations to which baggage may be checked.
+
+[table 232] St. Louis, Mo.-Cairo, Ill.-Paducah, Ky.
+at: 0.155 0.05 0.56 0.575
+date: 5-1-48
+clock: Central (CST)
+r = Coach leaving Cairo 6 10 a.m. for St. Louis makes connection at Du Quoin at 9 20 a.m. with coach for Springfield.
+♦ = Receives connection from Pyramid-Springfield. See table 220.
+a = Connection at 4 00 p.m. for Pyramid-Springfield schedule. See table 220.
+T = Between Cairo, Ill. and Wickliffe, Ky. service is not authorized at intermediate points.
+x = These schedules expire September 30, 1948.
+y = These schedules expire October 19, 1948.
+cols: 160-77 123-67 160-49 161-63 123-43 160-29 161-33 122-03 | 122-08 123-26 160-22 123-50 160-44 123-62 161-54 160-68 161-74
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 123-67,123-43 = To Marion, Ill. See Table 1170
+note 122-03,122-08 = Via Marion. See Table 1170
+note 123-26,123-50,123-62 = From Marion, Ill. See Table 1170
+PM PM PM PM AM AM AM AM | ^ Run Numbers | AM AM AM PM PM PM PM PM PM
+700p y445p 1225p . y1045 715 . x1245 | lv St. Louis, Mo. {▲} ar | x715 y1015 1120 y400p 520p y715p . 1045p .
+710p 455p 1235p . 1055 725 . 1255 | E. St. Louis, Ill. {▲} | 705 1005 1110 350p 510p 705p . 1034p .
+740p 525p 105p . 1125 750 . 125 | Belleville {▲} | 635 935 1040 320p 440p 635p . 1004p .
+f f f . f f . f | Freeburg | f f f f f f . f .
+f f f . f f . f | New Athens | f f f f f f . f .
+f f f . f f . f | Lenzburg Jct. | f f f f f f . f .
+817p 600p 145p . 1159 825 . 200 | Marissa {▲} | 555 900 1000 245p 403p 600p . 928p .
+825p 608p 153p . 1208p 832 . 208 | Tilden {▲} | 547 852 953 237p 355p 552p . 920p .
+832p 615p 200p . 1215p 840 . 215 | Coulterville {▲} | 540 845 945 230p 348p 545p . 913p .
+837p 621p 206p . 1221p 846 . 221 | Swanwick Jct. {▲} | 534 839 939 224p 343p 539p . 908p .
+#850p #635p #220p . #1235p #905 . #235 | ar Pinckneyville {▲} lv | 520 825 925 210p 330p 525p . 855p .
+900p 645p 230p . 1245p 915 . 245 | lv Pinckneyville {▲} ar | #510 #815 #915 #200p #320p #515p . #845p .
+f - - . - - . - | Pyatts | - - f - - - . - .
+- f f . f f . f | Sunfield | f f - f f f . f .
+- f f . f f . f | St. Johns | f f - f f f . f .
+♦920p y705p ♦250p . y105p 935 . 305 | DuQuoin {▲} | 450 y755 r855 y140p a300p y455p . 825p .
+f . f . . f . . | Pyatts Y | . . f . f . . f .
+f . f . . f . . | Vergennes | . . f . f . . f .
+955p . 325p . . 1015 . . | Murphysboro {▲} | . . 820 . 225p . . 750p .
+#1015p . #345p . . #1035 . . | ar Carbondale {▲} lv | . . 800 . 205p . . 730p .
+1025p . 355p . . 1045 . . | lv Carbondale {▲} ar | . . #750 . #152p . . #720p .
+1050p . 425p . . 1110 . . | Cobden {▲} | . . 725 . 122p . . 655p .
+1100p . 435p . . 1120 . . | Anna {▲} | . . 715 . 110p . . 645p .
+1120p . 453p . . 1137 . . | Dongola {▲} | . . 700 . 1255p . . 630p .
+1130p . 505p . . 1148 . . | Ullin | . . 650 . 1245p . . 620p .
+f . f . . f . . | Pulaski | . . f . f . . f .
+1140p . 517p . . 1159 . . | Villa Ridge | . . 640 . 1232p . . 610p .
+1145p . 523p . . 1205p . . | Mounds {▲} | . . 635 . 1225p . . 605p .
+1153p . 533p . . 1210p . . | Mound City {▲} | . . 625 . 1218p . . 600p .
+1210 . 553p . . 1230p . . | ar Cairo, Ill. {▲} lv | . . 610 . 1201p . . 545p .
+1215 . 553p 330p . 1235p 800 . | lv Cairo, Ill. {▲ T} ar | . . 605 . 1155 . 215p 540p 715p
+1225 . 605p 340p . 1250p 810 . | Wickliffe, Ky. {▲ T} | . . 555 . 1140 . 205p 530p 705p
+1240 . 618p 352p . 100p 822 . | Barlow {▲} | . . 545 . 1130 . 153p 515p 653p
+1250 . 628p 402p . 110p 832 . | La Center {▲} | . . 535 . 1120 . 143p 505p 643p
+1255 . 633p 412p . 115p 842 . | Kevil | . . 530 . 1115 . 133p 500p 633p
+f . f - . f - . | Future City | . . f . f . - f -
+- . - 415p . - 845 . | Woodville | . . - . - . 130p - 630p
+- . - 423p . - 853 . | Heath | . . - . - . 122p - 622p
+- . - 426p . - 856 . | Grahamville | . . - . - . 119p - 616p
+f . f f . f f . | Maxon | . . f . f . f f f
+125 . 700p 445p . 145p 915 x630 | ar Paducah, Ky. {▲} lv | x130 . 500 . 1045 . 100p 430p 600p
+[note] In column 161-74 the figure at Woodville is printed with its last digit out of line (6 3 0).
+
+[table 232A] Memphis, Tenn.-Jonesboro, Ark.
+at: 0.19 0.59 0.51 0.82
+date: 6-14-47
+clock: Central Standard Time
+X = For additional service between Memphis and Turrell see Table No. 219.
+cols: 8572 8562 8554 8542 8530 | 8529 8537 8549 8561 8569
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+PM PM PM AM AM | ^ Run Numbers | AM AM PM PM PM
+530p 300p 100p 1000 700 | lv Memphis, Tenn. {▲ X} ar | 925 1125 225p 525p 740p
+555p 325p 125p 1025 725 | W. Memphis, Ark. {▲} | 900 1100 200p 500p 715p
+606p 336p 136p 1036 736 | Marion {▲} | 849 1049 149p 449p 704p
+617p 347p 147p 1047 747 | Jericho | 838 1038 138p 438p 653p
+f f f f f | Clarkedale | f f f f f
+630p 400p 200p 1100 800 | Turrell {▲ X} | 825 1025 125p 425p 640p
+636p 406p 206p 1106 806 | Gilmore {▲} | 819 1019 119p 419p 634p
+650p 420p 220p 1120 820 | Tyronza {▲} | 805 1005 105p 405p 620p
+700p 430p 230p 1130 830 | Marked Tree {▲} | 755 955 1255p 355p 610p
+709p 439p 239p 1139 839 | Harrisburg Corner {▲} | 746 946 1246p 346p 601p
+725p 455p 255p 1155 855 | Trumann {▲} | 730 930 1230p 330p 545p
+734p 504p 304p 1204p 904 | Bay Jct. {▲} | 721 921 1221p 321p 536p
+745p 515p 315p 1215p 915 | Nettleton {▲} | 710 910 1210p 310p 525p
+755p 525p 325p 1225p 925 | ar Jonesboro, Ark. {▲} lv | 700 900 1201p 300p 515p
+
+[table 232B] Memphis-Clarksdale-Greenville-Vicksburg
+at: 0.565 0.06 0.895 0.68
+date: 6-1-48
+clock: Central (CST)
+* = For additional service between Memphis, Tenn. and Clarksdale, Miss. see table No. 225.
+(194) = Southern Bus Line.
+= Numbers shown after towns, such as (2.1), indicate distance in miles from Highway stop to town.
+cols: 7267 7051 7041 6029 7021 7929 | 7228 7030 6042 7054 7962 7072
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+note 6029 = The run number is 7337 from Clarksdale.
+note 6042 = The run number is 7340 to Clarksdale.
+PM PM AM AM AM AM | ^ Run Numbers | AM PM PM PM PM AM
+430p 1230p 1000 700 500 . | lv Memphis, Tenn. {▲ *} ar | 1050 150p 445p 800p . 1225
+f f f f f . | Walls Jct., Miss. | f f f f . f
+f f f f f . | Lk. Cormorant Jct. 1.1 | f f f f . f
+515p 115p 1045 745 542 . | Robinsonville Jct. {▲} | 1005 105p 400p 715p . 1143p
+f f f f f . | Hollywood Jct. | f f f f . f
+530p 130p 1100 800 554 . | Tunica Jct. {▲} | 950 1250p 345p 701p . 1131p
+f f f f f . | Evansville Jct. | f f f f . f
+f f f f f . | Clayton Jct. (1.1) | f f f f . f
+f f f f f . | Maude Jct. (1.6) | f f f f . f
+550p 150p 1120 820 611 . | Dundee Jct. (1.9) {▲} | 930 1230p 325p 642p . 1114p
+f f f f f . | Lula Jct. (1.6) | f f f f . f
+600p 200p 1130 830 620 . | Rich Jct. (1.4) {▲} | 920 1220p 315p 633p . 1105p
+605p 205p 1135 835 624 . | Jonestown Jct. (3.3 {▲} | 915 1215p 310p 629p . 1101p
+f f f f f . | Lyon Jct. | f f f f . f
+#630p #230p ‖1159 #900 #650 . | ar Clarksdale {▲ *} lv | 850 1150 245p 605p . 1035p
+---
+- - - [7337] - . | Run Numbers | - - [7340] - . -
+645p 245p 1230p 915 700 . | lv Clarksdale {▲} ar | #840 #1140 #230p ‖540p . #1025p
+f f f f f . | Davenport Jct. (2.1) | f f f f . f
+655p 255p 1240p 925 710 . | Bobo Jct. | 830 1130 220p 530p . 1015p
+700p 300p 1245p 930 715 . | Alligator Jct. | 825 1125 215p 525p . 1010p
+705p 305p 1250p 935 720 . | Duncan Jct. | 820 1120 210p 520p . 1005p
+f f f f f . | Hushpuckenna Jct. | f f f f . f
+715p 315p 100p 945 730 . | Shelby {▲} | 810 1110 200p 510p . 955p
+f f f f f . | Wyandotte Jct, | f f f f . f
+725p 325p 110p 955 740 . | Mound Bayou {▲} | 800 1100 150p 500p . 945p
+730p 330p 115p 1000 745 . | Merigold {▲} | 755 1055 145p 455p . 940p
+f f f f f . | Renova Jct. | f f f f . f
+740p 340p 125p 1010 755 . | Cleveland {▲} | 745 1045 135p 445p . 930p
+745p 345p 130p 1015 800 . | Boyle Jct. {▲} | 740 1040 130p 440p . 925p
+755p 355p 140p 1025 810 . | Shaw {▲} | 730 1030 120p 430p . 915p
+f f f f f . | Choctaw Jct. | f f f f . f
+805p 405p 150p 1035 820 . | Helm | 720 1020 110p 420p . 905p
+815p 415p 200p 1045 830 . | Elizabeth | 710 1010 100p 410p . 855p
+820p 420p 205p 1050 835 . | lv Leland {▲} lv | 705 1005 1255p 405p . 850p
+840p #440p #225p ‖1110 #855 . | ar Greenville {▲} lv | 645 945 1235p 345p . 830p
+. 450p 235p 1140 905 700 | lv Greenville {▲} ar | . #935 ‖1205p #335p 535p #820p
+. 510p 255p 1201p 925 720 | lv Leland {▲} lv | . 915 1145 315p 515p 800p
+. f f f f f | Burdette | . f f f f f
+. 530p 315p 1220p 945 740 | Arcola {▲} | . 855 1125 255p 455p 740p
+. 540p 325p 1230p 955 750 | Hollandale {▲} | . 845 1115 245p 445p 730p
+. f f f f f | Percy | . f f f f f
+. 600p 345p 1250p 1015 810 | Nitta Yuma | . 825 1055 225p 425p 710p
+. 605p 350p 1255p 1020 815 | lv Anguilla {▲} | . 820 1050 220p 420p 705p
+. 615p 400p 105p 1030 825 | Rolling Fork {▲} | . 810 1040 210p 410p 655p
+. 630p 415p 120p 1045 840 | Cary {▲} | . 755 1025 155p 355p 640p
+. f f f f f | Blanton | . f f f f f
+. 640p 425p 130p 1055 850 | Onward {▲} | . 745 1015 145p 345p 630p
+. 650p 435p 140p 1105 900 | Valley Park {▲} | . 735 1005 135p 335p 620p
+. 710p 455p 200p 1125 920 | Redwood | . 715 945 115p 315p 600p
+. 725p 510p 215p 1140 935 | ar Vicksburg, Miss. {▲} lv | . 700 930 100p 300p 545p
+---
+. 810p . 440p 125p 125p | lv Vicksburg (194) ar | 1010p . 855 1255p 140p 1255p
+. 1010p . 655p 340p 340p | ar Natchez, Miss. (194) lv | 810p . 635 1050 1120 1050
+
+[table 232C] St. Louis-Paducah-Nashville
+at: 0.565 0.69 0.86 0.87
+date: 5-1-48
+(67) = Dixie Greyhound Lines.
+(796) = West Kentucky Stages.
+(176) = Southeastern Greyhound Lines.
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ | AM PM PM
+1210p 715 1245 | lv St. Louis, Mo. (67) ar | 715 640p 1045p
+620p 145p 630 | ar Paducah, Ky. (67) lv | 130 1230p 430p
+705p 300p 630 | lv Paducah, Ky. (796) ar | 1135p 1225p 430p
+820p 425p 750 | ar Murray (796) lv | 1015p 1100 305p
+1000p 605p 940 | ar Hopkinsville, Ky. (796) lv | 830p 910 125p
+1005p 610p 945 | lv Hopkinsville, Ky. (796) ar | 825p 900 120p
+1055p 705p 1040 | ar Clarksville, Tenn. (796) lv | 730p 800 1230p
+- 830p 1100 | lv Clarksville, Tenn. (176) ar | 640p 750 1220p
+1159p 950p 1220p | ar Nashville, Tenn. (176) lv | 515p 630 1100

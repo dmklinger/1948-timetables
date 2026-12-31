@@ -1,0 +1,87 @@
+format: 2
+page: bus_0166
+printed: 162
+kind: timetable
+company: Greyhound
+text: 2 Luxury Limiteds between Jacksonville & Houston via New Orleans
+text: "America's Finest Bus Service"
+
+[signs]
+▲ = ? not explained
+# = ? not explained
+‖ = ? not explained
+
+[note] Check these Extra Features: No local stops. Hours saved. All seats reserved. Finest modern coaches with air conditioning and thermostatically controlled heat. Rest room with running water. Buffet service. Steward service. Free pillows.
+[note] Convenient Limited connections Miami, Tampa and St. Petersburg.
+[skipped] drawings
+
+[table 233] Bayou Limited
+at: 0.08 0.41 0.37 0.655
+clock: Eastern (ET) and Central (CT), marked at each station
+cols: - | -
+days: Daily | Daily
+name #1,#2 = Bayou Limited
+AM | ^ | PM
+== Florida Greyhound Lines
+1000 | lv Miami, Fla. {(ET)} ar | 1020p
+1250p | lv W. Palm Beach, Fla. {(ET)} ar | 814p
+610p | lv Daytona Beach, Fla. {(ET)} ar | 308p
+825p | ar Jacksonville, Fla. {(ET)} lv | 100p
+== Florida Greyhound Lines
+500p | lv St. Petersburg, Fla. {(ET)} ar | 605p
+600p | lv Tampa, Fla. {(ET)} ar | 509p
+1020p | ar Lake City, Fla. {(ET)} lv | 1100
+== Southeastern Greyhound Lines
+900p | lv Jacksonville, Fla. {▲ (ET)} ar | 1159
+1027p | ar Lake City, Fla. {▲ (ET)} lv | 1033
+1032p | lv Lake City, Fla. {▲ (ET)} ar | 1028
+107 | ar Tallahassee, Fla. {▲ (CT)} lv | 753
+107 | lv Tallahassee, Fla. {▲ (CT)} ar | ‖723
+#150 | ar Marianna, Fla. {▲ (CT)} lv | 440
+205 | lv Marianna, Fla. {▲ (CT)} ar | #425
+‖520 | ar Pensacola, Fla. {▲ (CT)} lv | 100
+550 | lv Pensacola, Fla. {▲ (CT)} ar | #1250
+720 | lv Mobile, Ala. {▲ (CT)} lv | 1120p
+1125 | ar New Orleans, La. {▲ (CT)} lv | 715p
+== Teche Greyhound Lines
+1230p | lv New Orleans, La. {(CT)} ar | ‖600p
+‖600p | ar Lake Charles, La. {(CT)} lv | 1230p
+630p | lv Lake Charles, La. {(CT)} ar | ‖1159
+805p | lv Beaumont, Tex. {(CT)} lv | 1025
+1015p | ar Houston, Tex. {(CT)} lv | 815
+
+[table 234] Suwannee Limited
+at: 0.66 0.41 0.97 0.655
+clock: Eastern (ET) and Central (CT), marked at each station
+cols: - | -
+days: Daily | Daily
+name #1,#2 = Suwannee Limited
+PM | ^ | AM
+== Florida Greyhound Lines
+1100p | lv Miami, Fla. {(ET)} ar | 1045
+105 | lv W. Palm Beach, Fla. {(ET)} ar | 829
+535 | lv Daytona Beach, Fla. {(ET)} ar | 339
+815 | ar Jacksonville, Fla. {(ET)} lv | 130
+== Florida Greyhound Lines
+1201 | lv St. Petersburg, Fla. {(ET)} ar | 600
+100 | lv Tampa, Fla. {(ET)} ar | 515
+640 | ar Lake City, Fla. {(ET)} lv | 1115p
+== Southeastern Greyhound Lines
+845 | lv Jacksonville, Fla. {▲ (ET)} ar | 1235
+1012 | ar Lake City, Fla. {▲ (ET)} lv | 1108p
+1017 | lv Lake City, Fla. {▲ (ET)} ar | 1103p
+1111 | lv Suwannee River, Fla. {▲ (ET)} lv | 1009p
+‖1252p | ar Tallahassee, Fla. {▲ (CT)} lv | 828p
+122p | lv Tallahassee, Fla. {▲ (CT)} ar | 828p
+#205p | ar Marianna, Fla. {▲ (CT)} lv | 545p
+220p | lv Marianna, Fla. {▲ (CT)} ar | ‖525p
+‖535p | ar Pensacola, Fla. {▲ (CT)} lv | 210p
+605p | lv Pensacola, Fla. {▲ (CT)} ar | ‖150p
+735p | lv Mobile, Ala. {▲ (CT)} lv | 1220p
+#1140p | ar New Orleans, La. {▲ (CT)} lv | 815
+== Teche Greyhound Lines
+1230 | lv New Orleans, La. {(CT)} ar | ‖625
+‖550 | ar Lake Charles, La. {(CT)} lv | 100
+620 | lv Lake Charles, La. {(CT)} ar | 100
+755 | lv Beaumont, Tex. {(CT)} lv | 1125p
+1005 | ar Houston, Texas {(CT)} lv | 915p
