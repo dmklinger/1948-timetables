@@ -1,0 +1,129 @@
+format: 2
+page: bus_0476
+printed: 472
+kind: timetable
+company: Boston & Maine Transportation Co. / Maine Central Transportation Co.
+text: Serving Northern New England
+
+[signs]
+♦ (long diamond) = No local passengers handled between these points.
+▲ (small mark before a station, small square in the key) = Interline ticket office.
+S = S. M. T. (Eastern) Limited.
+ExS = Daily except Sunday.
+† = Daily except Sunday.
+s = Staples Motor Coaches.
+‖ = Lunch stop.
+# = Rest stop.
+♟ (diamond on a foot) = Will not run Saturdays, Sundays and Holidays, Newburyport to Portsmouth.
+E = ? not explained
+
+[table 2462] Boston-Portland-Lewiston-Rockland-Bangor-St. Stephen
+at: 0.03 0.14 0.96 0.81
+date: 1948-06-25
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly Dly Dly
+note #10 rows Portsmouth, N.H. to Portland, Me. = Via Maine Turnpike
+note #12 rows Portsmouth, N.H. to Portland, Me. = Ar Hampton Beach 2 35 p.m.
+note #8 rows Elsworth to Ellsworth = An arrow with a hook at both ends runs from beside Elsworth down to beside Ellsworth and points at column #9 in both rows.
+| ^ | AM PM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM
+<< Boston and Maine Transp. Co.
+| lv Boston, Mass. (Park Square) {▲ ♦} | . 1115p . . 630 730 745 845 945 1015 1045 1145 1145 1245p 145p 245p 400p 600p 800p
+| lv Boston, Mass. (No. Station) {▲ ♦} | . 1128p . . 643 743 757 858 958 1027 1058 1158 1158 1258p 158p 258p 415p 613p 812p
+| Everett {♦} | . 1142p . . 658 758 812 913 1013 1041 1113 1213p 1213p 113p 213p 313p 430p 628p 827p
+| Malden {♦} | . 1147p . . 703 803 817 918 1018 1046 1118 1218p 1218p 118p 218p 318p 440p 633p 832p
+| Saugus {♦} | . 1151p . . 708 808 . 923 1023 . 1123 1223p 1223p 123p 223p 323p 445p 638p 837p
+| Lynnfield | . 1158p . . 715 815 828 930 1030 1057 1130 1230p 1230p 130p 230p 330p 455p 645p 844p
+| West Peabody | . 1203 . . 723 823 . 938 1038 . 1138 1238p 1238p 138p 238p 338p 503p 653p 851p
+| Danvers X Road | . 1208 . . 730 830 842 945 1045 1111 1145 1245p 1245p 145p 245p 345p 510p 700p 856p
+| Topsfield | . 1214 . . 735 835 . 950 1050 . 1150 1250p 1250p 150p 250p 350p 515p 705p 901p
+| Ipswich | . 1219 . . 739 839 . 954 1054 . 1154 1254p 1254p 154p 254p 354p 519p 709p 903p
+| Rowley | . 1222 . . 742 842 . 957 1057 . 1157 1257p 1257p 157p 257p 357p 522p 712p 907p
+| Newbury | . 1227 . . 746 846 . 1001 1101 . 1201p 101p 101p 201p 301p 401p 526p 716p 909p
+| Newburyport | . 1233 ♟700 . 751 851 . 1005 1106 . 1206p 106p 106p 206p 306p 406p 531p 721p 914p
+| Salisbury, Mass. | . 1237 ♟704 . 755 855 . 1010 1110 . 1210p 110p 110p 210p 310p 410p 535p 725p 919p
+| Hampton, N.H. | . 1249 ♟717 . 808 908 918 1023 1123 1147 1223p . 123p 223p 323p 423p 548p 738p 933p
+| ar Portsmouth, N.H. (R.R. Sta.) {▲} | . 106 ♟735 . 827 927 . 1042 1142 - 1242p . 142p 242p 342p 442p 610p 757p 952p
+| lv Portsmouth, N.H. (R.R. Sta.) {▲} | . 111 737 . 837 937 . 1052 1152 - 1252p . 152p 252p 352p 452p 625p 807p 1002p
+| York Cor., Me. | . 124 755 . 855 955 . 1110 1210p - 110p . 210p 310p 410p 510p 643p 824p 1019p
+| York Village and Harbor | . . 757 . . . 1012 1112 . - . . . 312p . . . . .
+| York Beach | . . 807 . . . 1022 1122 . - . . . 322p . . . . .
+| Cape Neddick | . 129 812 . 900 1000 E 1126 1215p - 115p . 215p 326p 415p 515p 648p 829p 1024p
+| Ogunquit | . 135 819 . 907 1007 E 1132 1222p - 122p . 222p 332p 422p 522p 654p 835p 1030p
+| Moody P.O. | . 139 824 . 912 1012 E 1136 1227p - 127p . 227p 336p 427p 527p 659p 840p 1035p
+| Wells Corner | . 143 829 . 917 1017 E 1140 1232p - 132p . 232p 340p 432p 532p 703p 843p 1038p
+| Kennebunk | . 150 834 . 927 1027 E 1149 1242p - 142p . 242p 349p 442p 542p 712p 852p 1047p
+| Biddeford | . 204 849 . 943 1043 E 1204p 1258p - 158p . 258p 404p 458p 558p 728p 908p 1108p
+| Saco | . 206 852 . 945 1045 E 1207p 102p - 202p . 302p 407p 502p 602p 730p 910p 1110p
+| Old Orchard Beach | . . . . 955 . . 1217p . - 212p . 312p 417p . 612p . 920p 1120p
+| ar Portland, Me. {▲} | . 235 920 . 1025 1115 1130 1245p 130p 125p 245p . 345p 445p 530p 635p 755p 950p 1145p
+>>
+---
+<< Maine Central Transp. Co.
+| lv Portland, Me. {▲} | 700 300 . 915 . 1115 1200p . 130p . 315p . 415p . 545p . 815p 1000p .
+| W. Falmouth | 720 315 . 935 . 1135 1220p . 150p . 335p . 440p . 605p . 835p 1018p .
+| Cumberland | 728 320 . 943 . 1143 1228p . 158p . 343p . 448p . 613p . 843p 1025p .
+| Gray | 740 330 . 955 . 1155 1240p . 210p . 355p . 500p . 625p . 855p 1036p .
+| Upper Gloucester | 752 340 . 1007 . 1207p 1252p . 222p . 407p . 512p . 637p . 907p 1047p .
+| Danville | 756 344 . 1011 . 1211p 1256p . 226p . 411p . 516p . 641p . 911p 1050p .
+| Auburn | 805 353 . 1020 . 1220p 105p . 235p . 420p . 525p . 650p . 920p 1058p .
+| Lewiston {▲} | 825 405 . 1040 . 1225p 115p . 245p . 440p . 530p . 655p . 930p 1105p .
+| Greene | 840 E . 1055 . . 140p . 311p . 457p . 550p . . . 950p . .
+| Monmouth Center | . . . 1108 . . . . . . 510p . . . . . . . .
+| No. Monmouth | 855 435 . 1115 . . 155p . 327p . 517p . 605p . . . 1005p . .
+| Winthrop | 905 445 . 1125 . . 205p . 337p . 527p . 615p . . . 1015p . .
+| Manchester | 915 455 . 1135 . . 215p . 347p . 537p . 625p . . . 1025p . .
+| Augusta {▲} | 925 505 . 1145 . . 225p . 405p . 552p . 625p . . . 1035p . .
+| Vassalboro | 943 522 . 1203p . . 243p . 425p . 610p . 653p . . . 1053p . .
+| Winslow | 951 529 . 1211p . . 251p . 433p . 618p . 701p . . . 1101p . .
+| Waterville {▲} | #1015 545 . 1220p . . #315p . 445p . 630p . 710p . . . 1110p . .
+| Fairfield | 1022 552 . . . . 322p . . . . . 727p . . . . . .
+| Benton | 1026 556 . . . . 326p . . . . . 731p . . . . . .
+| Clinton | 1032 602 . . . . 332p . . . . . 737p . . . . . .
+| Burnham | 1038 608 . . . . 338p . . . . . 743p . . . . . .
+| Pittsfield | 1051 621 . . . . 351p . . . . . 756p . . . . . .
+| Newport | 1103 636 . . . . 403p . . . . . 808p . . . . . .
+| East Newport | 1107 639 . . . . 407p . . . . . 812p . . . . . .
+| Etna | 1118 649 . . . . 418p . . . . . 823p . . . . . .
+| Carmel | 1122 653 . . . . 422p . . . . . 827p . . . . . .
+| Hermon | 1132 703 . . . . 432p . . . . . 837p . . . . . .
+| Bangor, Me. {▲} | 1145 715 . . . . 445p . . . . . 850p . . . . . .
+>>
+---
+<< Maine Central Transp. Co.
+| ar Portland, Me. {▲} | . 300 . . . . 1201p . 200p . . . . . 545p . . . .
+| Freeport | . 333 . . . . E . ↓ . . . . . 625p . . . .
+| Brunswick | . 350 . . . . 100p . 300p . . . . . 645p . . . .
+| Bath | . 405 . . . . 120p . 320p . . . . . 705p . . . .
+| Wicasset | . 425 . . . . 140p . 340p . . . . . 725p . . . .
+| Newcastle | . 439 . . . . 155p . 355p . . . . . 736p . . . .
+| Damariscotta | . 440 . . . . 156p . 356p . . . . . 737p . . . .
+| Nobleboro | . 447 . . . . 204p . 404p . . . . . 744p . . . .
+| Waldoboro | . 457 . . . . 213p . 413p . . . . . 752p . . . .
+| Warren | . 506 . . . . 230p . ‖440p . . . . . 801p . . . .
+| Thomaston | . 514 . . . . 237p . 447p . . . . . 808p . . . .
+| Rockland {▲} | . #530 . . . . 245p . 500p . . . . . #820p . . . .
+| Camden | . 545 . . . . 300p . 515p . . . . . 835p . . . .
+| Lincolnville Beach | . 557 . . . . 309p . 524p . . . . . 844p . . . .
+| Belfast | . 615 . . . . 325p . 544p . . . . . 900p . . . .
+| Searsport | . 625 . . . . 337p . 555p . . . . . . . . . .
+| Stockton Springs | . 632 . . . . 345p . 603p . . . . . . . . . .
+| Sandy Point | . ↓ . . . . 350p . 608p . . . . . . . . . .
+| Bucksport | . ↓ . . . . 400p → 620p . . . . . . . . . .
+| Elsworth {▲} | . ↓ . . . . 430p ↓ 650p . . . . . . . . . .
+| Bar Harbor | . ↓ . . . . 500p ↓ . . . . . . . . . . .
+| Winterport | . 645 . . . . . ↓ 625p . . . . . . . . . .
+| ar Bangor {▲} | . 715 . . . . . ↓ 645p . . . . . . . . . .
+>>
+---
+| lv Bangor | s1200p 800 . . . . s530p ↓ 605p . . . . . . . . . .
+| Ellsworth | s100p 845 . . . . s620p → 700p . . . . . . . . . .
+| Bar Harbor | s140p ↓ . . . . s700p . ↓ . . . . . . . . . .
+| Machias | . #1050 . . . . . . #910p . . . . . . . . . .
+| Eastport, Me. | . 1210p . . . . . . 1030p . . . . . . . . . .
+| ar St. Stephen, N.B. | . 1245p . . . . . . 1105p . . . . . . . . . .
+---
+| lv St. Stephen, N.B. {S} | . 135p . . . . . . 110 . . . . . . . . . .
+| ar St. John, N.B. {S} | . 430p . . . . . . 415 . . . . . . . . . .
+
+[note] MISPRINT? Column #12 (ExS, leaving Park Square 11 45 AM): it passes Salisbury at 1 10 PM and is printed to arrive at Hampton Beach at 2 35 p.m.; 1 35 may be meant.

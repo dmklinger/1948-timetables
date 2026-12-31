@@ -1,0 +1,246 @@
+format: 2
+page: bus_0498
+printed: 494
+kind: timetable
+company: Gray Coach Lines, Ltd.
+text: INTERNATIONAL BAGGAGE REGULATIONS: (Refer to Page 30 for Important Customs Regulations.)
+text: Tables 2678-2680
+
+[signs]
+◊ = Daily except Sundays and Holidays.
+Dly = Daily
+Sat. = Saturday only.
+SH = Sundays and Holidays.
+
+[note] The tables fill the places where a bus does not run with dashed lines.
+
+[table 2678] TORONTO-BRAMPTON-GUELPH-KITCHENER-STRATFORD-LONDON
+at: 0.04 0.07 0.49 0.43
+date: 1948-04-25
+clock: Eastern Daylight Saving
+reads: down
+cols: | - - - - - - - - - - - -
+(1) = Via Eastern Canadian Greyhound Lines.
+SH = Sundays and Holidays only.
+# = Rest stop.
+days: | Dly Dly Dly Dly SH ◊ Dly SH ◊ SH Dly Dly
+| ^ | AM AM AM PM PM PM PM PM PM PM PM PM
+| lv Toronto, Ont., Bay at Dundas | . 845 1045 100p 320p 320p 540p 645p 730p 815p 935p 1110p
+| Toronto, Ont., Bloor at Jane | . 913 1113 128p 343p 343p 608p 713p 758p 843p 1003p 1138p
+| Islington | . 920 1120 135p 355p 355p 615p 720p 805p 850p 1010p 1145p
+| Summerville | . 926 1126 141p 401p 401p 621p 726p 811p 856p 1016p 1151p
+| Dixie | . 931 1131 146p 406p 406p 626p 731p 816p 901p 1021p 1156p
+| Cooksville | . 935 1135 150p 410p 410p 630p 735p 820p 905p 1025p 1200
+| Brampton | . 955 1155 210p 430p 430p 650p 755p 840p 925p 1045p 1220
+| Norval | . 1011 1211p 226p 446p 446p 706p 811p 856p . 1101p .
+| Georgetown | . 1020 1220p 235p 455p 455p 715p 820p 905p . 1110p .
+| Acton | . 1038 1235p 250p 513p 513p 733p 838p 923p . 1128p .
+| Rockwood | . 1052 1252p 307p 527p 527p 747p 852p 937p . 1142p .
+| ar Guelph | . #1110 #110p #325p #545p #545p #805p #910p 955p . 1201 .
+---
+| lv Guelph | 815 1120 120p 335p 555p 555p 815p 920p 955p . 1201 .
+| Jct. High No. 6 & 7 | 822 1127 127p 342p 602p 602p 822p 927p 1002p . 1207 .
+| Breslau | 840 1145 145p 400p 620p 620p 840p 945p 1020p . 1225 .
+| ar Kitchener | 850 1155 155p 410p 630p 630p 850p 955p 1030p . 1235 .
+---
+| lv Kitchener | 850 1155 155p 410p 630p 630p 850p 955p . . . .
+| Petersburg | 856 1211p 211p 426p 646p 646p 906p 1011p . . . .
+| Baden | 904 1219p 219p 434p 654p 654p 914p 1019p . . . .
+| New Hamburg | 922 1227p 227p 442p 702p 702p 922p 1027p . . . .
+| Shakespeare | 938 1243p 243p 458p 718p 718p 938p 1043p . . . .
+| ar Stratford | 955 100p 300p 515p 735p 735p 955p 1100p . . . .
+---
+| lv Stratford | 955 100p . 515p . 735p 955p 1100p . . . .
+| Halfway | 1008 112p . 527p . 747p 1007p 1112p . . . .
+| St. Mary's | 1021 126p . 541p . 801p 1021p 1126p . . . .
+| Rannoch | 1026 131p . 546p . 806p 1026p 1131p . . . .
+| Prospect Hill | 1034 139p . 554p . 814p 1034p 1139p . . . .
+| Elginfield | 1048 153p . 608p . 828p 1048p 1153p . . . .
+| Birr | 1054 159p . 614p . 834p 1054p 1159p . . . .
+| Ilderton Rd. | 1058 203p . 618p . 838p 1058p 1203 . . . .
+| Jct. High. 4 & 22 | 1105 210p . 625p . 845p 1105p 1210 . . . .
+| ar London | 1120 225p . 640p . 900p 1120p 1225 . . . .
+---
+| lv London {(1)} | 1150 350p . 700p . . 240 240 . . . .
+| Thamesville {(1)} | 116p 516p . 826p . . 406 406 . . . .
+| Chatham {(1)} | 148p 548p . 858p . . 433 433 . . . .
+| Tilbury {(1)} | 215p 615p . 925p . . 500 500 . . . .
+| Maidstone {(1)} | . 656p . 1006p . . . . . . . .
+| Windsor, Ont. {(1)} | 318p 719p . 1029p . . 603 603 . . . .
+| ar Detroit, Mich. {(1)} | 348p 749p . 1059p . . 633 633 . . . .
+
+[table 2678] LONDON-STRATFORD-KITCHENER-GUELPH-BRAMPTON-TORONTO
+at: 0.04 0.43 0.49 0.78
+date: 1948-04-25
+clock: Eastern Daylight Saving
+reads: down
+cols: | - - - - - - - - - - - - -
+(1) = Via Eastern Canadian Greyhound Lines.
+SH = Sundays and Holidays only.
+# = Rest stop.
+days: | ◊ SH ◊ SH Dly Dly Dly Dly Dly Dly Sat. SH Dly
+| ^ | AM AM AM AM AM PM PM AM PM PM PM PM PM
+| lv Detroit, Mich. {(1)} | . . . . . 1200 . 745 . 1200p . . 545p
+| Windsor, Ont. {(1)} | . . . . . 1230 . 815 . 1230p . . 615p
+| Maidstone {(1)} | . . . . . 1253 . . . 1253p . . 638p
+| Tilbury {(1)} | . . . . . 134 . 918 . 134p . . 719p
+| Chatham {(1)} | . . . . . 201 . 950 . 206p . . 751p
+| Thamesville {(1)} | . . . . . 228 . 1017 . 233p . . 818p
+| ar London {(1)} | . . . . . 354 . 1143 . 359p . . 944p
+---
+| lv London | . . . . . 805 . 100p . 520p . . 945p
+| Jct. High. 4 & 22 | . . . . . 819 . 114p . 534p . . 959p
+| Ilderton Rd. | . . . . . 826 . 121p . 541p . . 1006p
+| Birr | . . . . . 830 . 125p . 545p . . 1010p
+| Elginfield | . . . . . 837 . 132p . 552p . . 1017p
+| Prospect Hill | . . . . . 851 . 146p . 606p . . 1031p
+| Rannoch | . . . . . 900 . 155p . 615p . . 1040p
+| St. Mary's | . . . . . 905 . 200p . 620p . . 1045p
+| Halfway | . . . . . 919 . 214p . 634p . . 1059p
+| ar Stratford | . . . . . 930 . 225p . 645p . . 1110p
+---
+| lv Stratford | . . 700 . . 930 . 225p 405p 645p . 850p 1110p
+| Shakespeare | . . 716 . . 946 . 241p 421p 701p . 906p 1126p
+| New Hamburg | . . 732 . . 1002 . 257p 437p 717p . 922p 1142p
+| Baden | . . 740 . . 1010 . 305p 445p 725p . 930p 1150p
+| Petersburg | . . 748 . . 1018 . 313p 453p 733p . 938p 1158p
+| ar Kitchener | . . 805 . . 1035 . 330p 510p 750p . 955p 1215
+---
+| lv Kitchener | . . 805 805 . 1035 100p 330p 510p 750p 1005p 955p 1215
+| Breslau | . . 813 813 . 1045 110p 340p 520p 800p 1015p 1005p 1225
+| Jct. High. 6 & 7 | . . 833 833 . 1103 128p 355p 538p 818p 1033p 1023p 1243
+| ar Guelph | . . #840 #840 . #1110 135p #405p #545p #825p 1040p #1030p 1250
+---
+| lv Guelph | 600 715 845 845 . 1120 135p 415p 555p 835p 1040p 1040p .
+| Rockwood | 617 732 902 902 . 1137 152p 432p 612p 852p 1057p 1057p .
+| Acton | 631 746 916 916 . 1151 206p 446p 626p 906p 1111p 1111p .
+| Georgetown | 649 804 934 934 . 1209p 224p 504p 644p 924p 1129p 1129p .
+| Norval | 658 813 943 943 . 1218p 233p 515p 653p 933p 1138p 1138p .
+| Brampton | 715 830 1000 1000 1115 1235p 250p 530p 710p 950p 1155p 1155p .
+| Cooksville | 735 850 1020 1020 1135 1255p 310p 550p 730p 1010p 1215 1215 .
+| Dixie | 739 854 1024 1024 1139 1259p 314p 554p 734p 1014p 1219 1219 .
+| Summerville | 744 859 1029 1029 1144 104p 319p 559p 739p 1019p 1224 1224 .
+| Islington | 749 904 1034 1034 1149 109p 324p 603p 744p 1023p 1229 1229 .
+| Toronto, Ont., Bloor at Jane | 756 911 1041 1041 1156 116p 331p 611p 751p 1031p 1236 1236 .
+| ar Toronto, Ont., Bay at Dundas | 825 940 1110 1110 1225p 145p 400p 640p 820p 1100p 105 105 .
+
+[table 2679] TORONTO-COOKSVILLE-ERINDALE-HAMILTON
+at: 0.50 0.07 0.94 0.24
+date: 1948-04-25
+clock: Eastern Daylight Saving
+text: READ DOWN on the left, READ UP on the right
+cols: - - - - | - - - -
+days: Dly Sat. SH ◊ | ◊ SH Sat. Dly
+◊ = Daily except Sundays and Holidays.
+SH = Sundays and Holidays.
+Sat. = Saturday only.
+PM PM AM AM | ^ | AM AM PM PM
+515p 115p 810 630 | Toronto, Ont., Bay at Dundas {lv down, ar up} | 825 1050 340p 705p
+530p 130p 825 645 | Sunnyside | 810 1035 325p 650p
+538p 138p 833 653 | Mimico | 802 1027 317p 642p
+541p 141p 836 656 | New Toronto | 759 1024 314p 639p
+545p 145p 846 700 | Long Branch | 755 1020 310p 635p
+553p 153p 848 708 | Port Credit | 747 1012 302p 627p
+556p 156p 851 711 | Cloverleaf | 744 1009 259p 624p
+558p 158p 853 713 | Cooksville | 742 1007 257p 622p
+606p 206p 901 721 | Erindale | 734 959 249p 614p
+618p 218p 913 733 | Trafalgar | 722 947 237p 602p
+627p 227p 922 742 | Palermo | 713 938 228p 553p
+631p 231p 926 746 | Tansley | 709 934 224p 549p
+638p 238p 933 753 | Nelson | 702 927 217p 542p
+646p 246p 941 801 | Waterdown | 654 919 209p 534p
+650p 250p 945 805 | Clappison's Cors. | 650 915 205p 530p
+705p 305p 1000 820 | Hamilton, Ont. {ar down, lv up} | 635 900 150p 515p
+[note] Table 2679: Coaches routed from Bay at Dundas via University Ave., Queen St. and Lake Shore Highway to Port Credit, via Centre Rd., to Cooksville and via Dundas Highway to Hamilton.
+
+[table 2680] TORONTO-AURORA-NEWMARKET-SUTTON-BEAVERTON
+at: 0.50 0.24 0.94 0.51
+date: 1948-04-25
+clock: Eastern Daylight Saving
+text: READ DOWN
+reads: down
+cols: | - - - - - - - - - - - - -
+◊ = Daily except Sunday and Holidays.
+A = Saturdays, Sundays and Holidays.
+C = Daily except Saturdays, Sundays and Holidays.
+‡ (printed like a double dagger) = Fridays, Saturdays, Sundays and Holidays.
+SH = Sundays and Holidays.
+days: | ◊ Dly Dly Dly Dly A C ◊ Dly Dly ‡ Dly Dly
+| ^ | AM AM AM AM PM PM PM PM PM PM PM PM PM
+| lv Toronto, Ont., Bay at Dundas | 700 810 930 1100 140p 140p 305p 305p 525p 650p 745p 1020p 1130p
+| Toronto, Ont., N. Toronto Term. | 725 835 955 1125 205p 205p 330p 330p 550p 715p 810p 1045p 1150p
+| Lansing | 730 840 1000 1130 210p 210p 335p 335p 555p 720p 815p 1050p 1155p
+| Thornhill | 738 848 1008 1138 218p 218p 343p 343p 603p 728p 823p 1058p 1203
+| Langstaff | 740 850 1010 1140 220p 220p 345p 345p 605p 730p 825p 1100p 1205
+| Richmond Hill | 746 856 1016 1146 226p 226p 351p 351p 611p 736p 831p 1106p 1211
+| Elgin Mills | 749 859 1019 1149 229p 229p 354p 354p 614p 739p 834p 1109p 1213
+| Summit Golf Club | 753 903 1023 1153 233p 233p 358p 358p 618p 743p 838p 1113p 1217
+| Oak Ridges | 757 907 1027 1157 237p 237p 402p 402p 622p 747p 842p 1117p 1221
+| Aurora | 804 914 1034 1204p 244p 244p 409p 409p 629p 754p 849p 1124p 1228
+| St. Andrews College | 806 916 1036 1206p 246p 246p 411p 411p 631p 756p 851p 1126p 1230
+| Eagle Ave. | 810 925 1040 1210p 255p 255p 415p 415p 635p 800p 855p 1130p 1235
+| ar Newmarket | 815 930 1045 1215p 300p 300p 420p 420p 640p 805p 900p 1135p 1240
+---
+| lv Newmarket | . 930 . . . 300p 420p . . 805p . . .
+| Sharon | . 939 . . . 309p 429p . . 814p . . .
+| Queensville | . 946 . . . 316p 436p . . 821p . . .
+| Ravenshoe Road | . 954 . . . 324p 444p . . 829p . . .
+| Keswick | . 1001 . . . 331p 451p . . 836p . . .
+| Orchard Beach | . 1005 . . . 335p 455p . . 840p . . .
+| Roche's Point | . 1010 . . . 340p 500p . . 845p . . .
+| Island Grove | . 1019 . . . 349p 509p . . 854p . . .
+| Willow Beach | . 1028 . . . 358p 518p . . 903p . . .
+| Jackson's Point | . 1039 . . . 409p 529p . . 914p . . .
+| ar Sutton | . 1045 . . . 415p 535p . . 920p . . .
+| Virginia | . 1056 . . . 426p 546p . . . . . .
+| Pefferlaw | . 1109 . . . 439p 559p . . . . . .
+| Wilfrid | . 1112 . . . 442p 602p . . . . . .
+| Port Bolster | . 1118 . . . 448p 608p . . . . . .
+| Maple Beach | . 1123 . . . 453p 613p . . . . . .
+| ar Beaverton, Ont. | . 1135 . . . 505p 625p . . . . . .
+
+[table 2680] BEAVERTON-SUTTON-NEWMARKET-AURORA-TORONTO
+at: 0.50 0.51 0.94 0.81
+date: 1948-04-25
+clock: Eastern Daylight Saving
+text: READ DOWN
+reads: down
+cols: | - - - - - - - - - - -
+◊ = Daily except Sunday and Holidays.
+A = Saturdays, Sundays and Holidays.
+C = Daily except Saturdays, Sundays and Holidays.
+‡ (printed like a double dagger) = Fridays, Saturdays, Sundays and Holidays.
+SH = Sundays and Holidays.
+days: | ◊ ◊ SH Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ | AM AM AM AM PM PM PM PM PM PM PM
+| lv Beaverton | . . . . . . . 305p . 645p .
+| Maple Beach | . . . . . . . 318p . 658p .
+| Port Bolster | . . . . . . . 323p . 703p .
+| Wilfrid | . . . . . . . 329p . 709p .
+| Pefferlaw | . . . . . . . 332p . 712p .
+| Virginia | . . . . . . . 345p . 725p .
+| ar Sutton | . 700 800 . . . . 355p . 735p .
+| Jackson's Point | . 705 805 . . . . 401p . 741p .
+| Willow Beach | . 715 815 . . . . 412p . 752p .
+| Island Grove | . 726 826 . . . . 421p . 801p .
+| Roche's Point | . 735 835 . . . . 430p . 810p .
+| Orchard Beach | . 740 840 . . . . 435p . 815p .
+| Keswick | . 746 846 . . . . 439p . 819p .
+| Ravenshoe Road | . 751 851 . . . . 446p . 826p .
+| Queensville | . 801 859 . . . . 454p . 834p .
+| Sharon | . 810 906 . . . . 501p . 841p .
+| ar Newmarket | . 820 915 . . . . 510p . 850p .
+---
+| lv Newmarket | 655 820 915 950 1215p 200p 425p 510p 750p 850p 1035p
+| Eagle Ave. | 700 825 925 1000 1220p 210p 430p 515p 800p 855p 1040p
+| St. Andrews College | 707 832 932 1005 1227p 215p 435p 522p 805p 902p 1044p
+| Aurora | 710 835 935 1008 1230p 218p 438p 525p 808p 905p 1046p
+| Oak Ridges | 717 842 942 1015 1237p 225p 445p 532p 815p 912p 1053p
+| Summit Golf Club | 721 846 946 1019 1241p 229p 449p 536p 819p 916p 1057p
+| Elgin Mills | 725 850 950 1023 1245p 233p 453p 540p 823p 920p 1101p
+| Richmond Hill | 728 853 953 1026 1248p 236p 456p 543p 826p 923p 1104p
+| Langstaff | 734 859 959 1032 1254p 242p 502p 549p 832p 929p 1110p
+| Thornhill | 736 901 1001 1034 1256p 244p 504p 551p 834p 931p 1112p
+| Lansing | 745 910 1010 1043 105p 253p 513p 600p 843p 940p 1120p
+| Toronto, Ont., N. Toronto Term. | 750 915 1015 1050 110p 300p 520p 605p 850p 945p 1129p
+| ar Toronto, Ont., Bay at Dundas | 815 940 1040 1115 135p 325p 545p 630p 915p 1010p 1150p

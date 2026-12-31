@@ -1,0 +1,235 @@
+format: 2
+page: bus_0484
+printed: 480
+kind: timetable
+company: Vermont Transit Company
+text: Tables 2490-2495. Route of The Mountaineer
+
+[signs]
+a = Operates 15 minutes earlier on Sundays.
+† = Daily except Sundays.
+(23) = Via Central Greyhound Lines.
+b = Via Central Greyhound Lines.
+(16) = Greenwood Bus Lines.
+c = New England Greyhound Lines.
+♦ = Interstate passengers only may be picked up or discharged at this station.
+★ = Both intrastate and interstate passengers may be picked up and discharged at this station.
+▲ = Agency stations to which baggage may be checked.
+# = Rest stop.
+‖ = Lunch stop.
+* = Daily.
+f = Flag stop. (explained on page 478)
+X = Via Morrisville and Hardwick.
+q = Leave Barre 9 10 a.m. Sundays and Holidays.
+▼ (a pointing-down drop over a dot) = Adirondack Trailways.
+g = Operates from Plattsburg to Ausable Chasm from July 1, to Sept. 6, inclusive.
+W = July 2 thru Sept. 6, inclusive.
+Y = June 15 to Sept. 12, inclusive.
+Z = June 16 to Sept. 13, inclusive.
+° = Daily except Sundays and Holidays. (explained on page 478)
+■ = Sundays and Holidays only. (explained on page 478)
+
+[note] Eastern Standard Time.
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+
+[table 2490] Burlington - Montpelier - White Mountains - Portland, Via Barre and Woodsville
+at: 0.04 0.14 0.50 0.47
+date: 1948-06-15
+clock: Eastern Standard Time
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+note #3 = This trip operates from July 2 to September 6
+note #6 = This trip operates from July 2 to September 6
+AM AM AM | ^ | PM PM PM
+700 . . | lv Montreal, Que. {▲ ★ (23)} ar | 945p . .
+754 . . | St. Johns, Que. {▲ ★ (23)} | 853p . .
+1025 . . | ar Burlington, Vt. {▲ ♦ (23)} lv | 630p . .
+---
+1055 830 615 | lv Burlington, Vt. {▲ ★} ar | 545p 615p 1035p
+1120 855 640 | Richmond {▲} | 515p 545p 1010p
+f f f | Jonesville {▲} | f 540p f
+1145 920 705 | Waterbury {▲} | 455p 525p 950p
+1155 930 715 | Middlesex | 440p 510p 940p
+1210p 945 730 | ar Montpelier {▲} lv | 430p 500p 930p
+↓ ↓ 755 | ar Barre {▲} lv | ↑ 440p 910p
+↓ ↓ 755 | lv Barre {▲ ★} ar | ↑ 435p 900p
+↓ ↓ 845 | So. Ryegate {♦} | ↑ 345p ↑
+Y W f | Wells River, Vt. | Z 332p ↑
+↓ ↓ 905 | Woodsville, N.H. {▲ ★} | ↑ 330p ↑
+↓ ↓ f | Bath | ↑ 322p ↑
+↓ ↓ 928 | Lisbon, N.H. {▲} | ↑ 310p ↑
+130p 1100 ↓ | St. Johnsbury, Vt. | 310p ↑ 850p
+. ‖1145 945 | ar Littleton, N.H. {▲} lv | 210p 250p 705p
+. 1205p 945 | lv Littleton, N.H. {▲} ar | 210p ‖240p #655p
+. 1215p 955 | Bethlehem {▲} | 155p 225p 640p
+. 1230p 1010 | Twin Mountain | 130p 210p 625p
+. f f | Fabyan | f f f
+. 1245p 1025 | Bretton Woods {▲} | 125p 155p 610p
+. 1250p 1030 | Crawford House | 120p 150p 605p
+. 125p 1105 | Bartlett {▲} | 1240p 110p 525p
+. f f | Glen {▲} | f f f
+. f f | Intervale | f f f
+. 145p 1125 | No. Conway {▲} | 1220p 1250p 505p
+. ‖148p ‖1128 | ar Airport Restaurant lv | 1215p 1245p 500p
+. 200p 1155 | lv Airport Restaurant ar | ‖1150 #1225p ‖440p
+. 210p 1205p | Conway {▲} | 1140 1215p 430p
+. 215p 1210p | Center Conway, N.H. {★} | 1132 1207p 422p
+. 225p 1220p | Fryeburg, Me. {▲ ♦} | 1125 1200p 415p
+. 250p 1245p | Bridgeton {▲} | 1100 1135 350p
+. 310p 105p | Naples {▲} | 1040 1115 330p
+. f f | Raymond | f f f
+. 400p 155p | ar Portland, Me. {▲ ♦}: Greyhound Terminal {■} lv | 950 1025 240p
+. 410p 205p | ar Portland, Me. {▲ ♦}: B. & M. Terminal {■} lv | 940 1015 230p
+. . . | ar Old Orchard Beach, Mo. {■} lv | 900 . .
+
+[table 2491] Burlington - Cambridge Jct. - Morrisville - Newport
+at: 0.04 0.49 0.50 0.67
+date: 1948-06-15
+clock: Eastern Standard Time
+cols: - - | - -
+days: Dly Dly | Dly Dly
+note #1,#2,#3,#4 rows lv New York to ar Burlington = See Table 2480
+AM PM | ^ | PM AM
+. b700p | lv New York, N.Y. (Cap. Ter.) {♦} ar | 1030p b955
+1015 ↓ | lv Pittsfield, Mass. {♦} ar | 430p .
+1015 b100 | lv Albany, N.Y. {♦} ar | 240p b348
+140p 507 | lv Rutland, Vt. ar | 1110 b1237
+350p b715 | ar Burlington {▲ ★} lv | 900 b1040p
+---
+455p 800 | lv Burlington {▲ ★} ar | 845 645p
+505p 810 | Winooski | 835 635p
+f f | Ft. Ethan Allen | f f
+515p 820 | Essex Jct. | 825 625p
+528p 833 | Jericho | 812 612p
+534p 839 | Underhill {▲} | 806 606p
+654p 859 | Cambridge | 746 546p
+600p 905 | Jeffersonville {▲} | 740 540p
+602p 907 | Cambridge Jct. | 738 538p
+620p 925 | Johnson {▲} | 720 520p
+632p 937 | No. Hyde Park | 709 509p
+640p 945 | Eden | 700 500p
+700p 1005 | Lowell | 640 440p
+713p 1021 | Troy | 622 422p
+740p 1045 | ar Newport, Vt. {▲ ★} lv | 600 400p
+
+[note] 2492 Burlington-Winooski-Fort Ethan Allen-Essex Jct. 6-15-48 (EST). Frequent Service 3 30 a.m. to 10 10 p.m. Running time thirty minutes.
+[note] 2493 Barre-Montpelier. 6-15-48 (EST). Frequent Service 8 00 a.m. to 9 10 p.m. Running time twenty-five minutes (printed "twenty-fiv").
+
+[table 2493A] Burlington - Grand Isle Ferry - Plattsburg - Ausable Chasm
+at: 0.51 0.14 0.97 0.23
+date: 1948-06-15
+clock: Eastern Standard Time
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+[note] MISPRINT? Column #6 at Winooski: printed "9 30" between South Hero 9 00 and Burlington 10 40, probably 10 30.
+PM AM AM | ^ | AM PM PM
+625p 1130 645 | lv Burlington, Vt. ar | 1010 510p 1040p
+635p 1140 655 | Winooski | 1000 500p 930p
+f f f | Chimney Corners | f f f
+710p 1220p 730 | South Hero | 925 425p 900p
+720p 1230p 740 | ar Grand Isle Ferry Dock ar | 915 415p 850p
+740p 1235p 805 | ar Cumberland Head Dock ar | 850 350p 825p
+755p 110p 820 | ar Plattsburg, N.Y. lv | 835 335p 810p
+. g115p . | lv Plattsburg, N.Y. ar | . g330p .
+. g145p . | ar Ausable Chasm, N.Y. lv | . g300p .
+
+[table 2494] Rutland - Randolph - Montpelier - Barre
+at: 0.51 0.23 0.89 0.54
+date: 1948-06-15
+clock: Eastern Standard Time
+cols: - - - - | - - -
+days: Dly Dly Dly Dly | Dly Dly Dly
+[note] MISPRINT? Column #7 (right, Dly AM) at Pico: printed "6 00" between North Sherburne 6 50 and Mendon f / Rutland 7 20, surely 7 00.
+AM AM PM AM | ^ | PM PM AM
+c700 . 1150p . | lv New York City, N.Y. {♦} ar | 1030p . b340
+110p 1015 ↓ . | lv Pittsfield, Mass. {♦} ar | 430p 735p ↑
+215p 1015 645 . | lv Albany, N.Y. {♦} ar | 240p 730p 1025p
+245p 1145 800 . | lv Bennington, Vt. {★} ar | 120p 605p 910p
+430p 130p 945 . | ar Rutland, Vt. {★} lv | 1135 420p 730p
+---
+500p 200p 950 . | lv Rutland, Vt. {★} ar | 1120 400p 720p
+f f f . | Mendon {★} | f f f
+525p 225p 1010 . | Pico (Long Trail Lodge) {★} | 1100 340p 600p
+534p 234p 1019 . | North Sherburne {★} | 1050 330p 650p
+543p 243p 1028 . | Pittsfield {★} | 1040 320p 640p
+549p 249p 1034 . | Stockbridge {★} | 1033 313p 633p
+559p 259p 1044 . | Gaysville {★} | 1023 303p 623p
+611p 311p 1056 . | Bethel (Whitney's) {★} | 1010 250p 610p
+625p 325p 1110 . | Randolph (The Spot) {★} | 955 235p 556p
+635p 335p 1120 . | East Braintree {★} | 945 225p 548p
+647p 347p 1132 . | East Roxbury {★} | 932 212p 536p
+657p 353p 1138 . | So. Northfield {★} | 926 206p 530p
+700p 400p 1145 . | Northfield {★} | 920 200p 525p
+705p 405p 1150 . | Northfield Falls {★} | 915 155p 520p
+710p 410p 1155 . | Riverton {★} | 910 150p 515p
+720p 420p 1205p . | ar Montpelier, Vt. {★} lv | 900 140p 505p
+---
+930p 500p 1215p . | lv Montpelier, Vt. {★} ar | . 150p 425p
+950p 525p 1240p . | lv Waterbury, Vt. {★} lv | . 105p 335p
+1035p 615p 130p . | ar Burlington, Vt. {★} lv | . 1215p 245p
+---
+. 645p †120p . | lv Montpelier, Vt. {(16) ★} ar | . †1220p a530p
+. 745p †220p . | ar Hardwick, Vt. {(16) ★} lv | . †1120 a430p
+. 910p †350p . | ar Newport, Vt. {(16) ★} lv | . †950 a300p
+---
+. 430p 1215p 735 | lv Montpelier, Vt. {★} ar | 850 130p 430p
+. 550p 135p 855 | ar St. Johnsbury, Vt. {★} lv | 730 1215p 310p
+---
+720p 430p 1205p 735 | lv Montpelier, Vt. {★} ar | q900 130p 500p
+740p 455p ↓ 755 | ar Barre, Vt. {★} lv | q840 110p 440p
+. . ↓ 905 | ar Woodsville, N.H. {★} lv | . . 330p
+. . 235p 945 | ar Littleton, N.H. {★} lv | . . 250p
+. . 630p 205p | ar Portland, Me. {♦} lv | . . 1015
+. . 700p . | ar Old Orchard Beach, Me. lv | . . 900
+[fares] Table 2494, O.W. fare (first column from Rutland, second to Montpelier)
+Rutland | .00 | 2.00
+Mendon | .25 | 1.90
+Pico (Long Trail Lodge) | .40 | 1.70
+North Sherburne | .50 | 1.55
+Pittsfield | .60 | 1.40
+Stockbridge | .70 | 1.30
+Gaysville | .90 | 1.15
+Bethel (Whitney's) | 1.15 | .90
+Randolph (The Spot) | 1.30 | .75
+East Braintree | 1.35 | .65
+East Roxbury | 1.55 | .45
+So. Northfield | 1.65 | .35
+Northfield | 1.70 | .30
+Northfield Falls | 1.75 | .25
+Riverton | 1.90 | .25
+Montpelier | 2.00 | .00
+[fares] Table 2494, O.W. fare beside the lower blocks
+St. Johnsbury block: Montpelier 2.00 | St. Johnsbury 2.95
+Montpelier 2.00 | Barre 2.15 | Woodsville 3.50 | Littleton 3.60 | Portland 7.15
+
+[table 2495] Burlington - Montpelier - St. Johnsbury
+at: 0.51 0.55 0.97 0.78
+date: 1948-06-15
+clock: Eastern Standard Time
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly ° ■ Dly Dly
+text: (See table 2492 for additional service)
+PM PM AM AM AM | ^ | AM AM PM PM PM
+455p 245p 1030 800 615 | lv Burlington, Vt. {▲ ★} ar | 845 1045 335p 545p 645p
+↓ 335p 1105 ↓ 705 | lv Waterbury {▲} ar | ↑ 955 245p 455p ↑
+↓ 400p 1130 ↓ 730 | ar Montpelier {▲} lv | ↑ 930 220p 430p ↑
+↓ 430p 1215p ↓ 735 | lv Montpelier {▲} ar | ↑ 850 130p 430p ↑
+X 410p 1140 X 710 | lv Barre {▲} ar | X 925 155p 455p X
+↓ 445p 1230p ↓ 750 | E. Montpelier | ↑ 835 115p 415p ↑
+↓ 450p 1235p ↓ 755 | Plainfield {▲} | ↑ 830 110p 410p ↑
+↓ 505p 1250p ↓ 810 | Marshfield {▲} | ↑ 815 1255p 355p ↑
+515p ↓ ↓ 820 ↓ | Essex Jct. | 825 ↑ ↑ ↑ 625p
+620p ↓ ↓ 925 ↓ | Johnson {▲} | 720 ↑ ↑ ↑ 520p
+628p ↓ ↓ 933 ↓ | Hyde Park {▲} | 712 ↑ ↑ ↑ 512p
+634p ↓ ↓ 939 ↓ | Morrisville {▲} | 706 ↑ ↑ ↑ 506p
+705p ↓ ↓ 1010 ↓ | Hardwick {▲} | 635 ↑ ↑ ↑ 435p
+730p 525p 110p 1035 830 | West Danville {▲} | 605 755 1235p 335p 405p
+735p 530p 115p 1040 835 | Danville {▲} | 600 750 1230p 330p 400p
+755p 545p 130p 1059 855 | ar St. Johnsbury, Vt. {▲ ♦} lv | 545 730 1210p 210p 345p
+---
+. . 145p 1145 . | lv St. Johnsbury, Vt. {▲ ★} ar | . . . ↑ 250p
+. . 225p 1235p . | ar Littleton, N.H. lv | . . . 250p 210p
+. . 630p 435p . | ar Portland, Me. {♦} lv | . . . 1015 950
+. . 700p . . | ar Old Orchard Beach {♦} lv | . . . . 900
+
+[note] MISPRINT? Table 2491, column #1 at Cambridge: printed "6 54" between Underhill 5 34 and Jeffersonville 6 00, surely 5 54.
