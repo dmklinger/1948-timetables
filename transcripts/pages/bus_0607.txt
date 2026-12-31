@@ -1,0 +1,70 @@
+format: 2
+page: bus_0607
+printed: 603
+kind: timetable, map
+company: Carlsbad Cavern Coaches
+text: Dale Resler, Manager. 212 San Francisco St. El Paso, Tex.
+text: 37 Passenger Air-Conditioned Buses on All Schedules. Through Buses, El Paso-Oklahoma City, No Changes
+text: Los Angeles-El Paso-Carlsbad Caverns-Carlsbad-Lubbock-Wichita Falls-Oklahoma City-Amarillo
+
+[signs]
+(MT) = Mountain Time.
+(CT) = Central Time.
+(2) = Pacific Greyhound.
+(3) = T.N.M. & O. Coaches.
+(4) = New Mexico Transportation Co.
+(5) = Oklahoma Transportation Co.
+(6) = Southwestern Trailways.
+↓ = passes down the column without a time (arrow)
+↑ = passes up the column without a time (arrow)
+
+[table 4040] Los Angeles-El Paso-Carlsbad Caverns-Carlsbad-Lubbock-Wichita Falls-Oklahoma City-Amarillo
+at: 0.04 0.14 0.49 0.42
+date: 1948-02-17
+clock: Mountain Standard Time; Central as marked (CT)
+text: Read Down | Read Up. Tariff columns at the right: OW fare | OW fare
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+PM PM AM AM AM | ^ | PM PM AM PM PM
+150p 600p 115 930 930 | lv Los Angeles, Calif. (2) ar | 645p 1159p 455 1205p .
+1159 530p 116 812 812 | ar El Paso, Texas (2) lv | 1000p 130 630 130p .
+---
+1230p 615p 145 830 830 | lv El Paso, Texas {fare .00,3.35} ar | 815p 100 615 100p 730p
+230p 815p 345 1030 1030 | lv Salt Flat, Texas {fare 1.80,1.60} lv | 615p 1100p 430 1100 530p
+400p 930p 500 1145 1145 | ar Whites City, N.M. {fare 3.00,.75} lv | 500p 1000p 310 945 415p
+↓ ↓ ↓ ↓ 1201p | ar Caverns {fare 4.15,1.25} lv | ↑ ↑ ↑ ↑ 400p
+↓ ↓ ↓ ↓ 400p | lv Caverns {fare 4.15,1.25} ar | ↑ ↑ ↑ ↑ 1045
+400p 930p 500 1145 415p | lv Whites City, N.M. ar | 500p 1000p 310 945 1030
+430p 1000p 530 1215p 445p | ar Carlsbad, N.M. {fare 2.35,.00} lv | 430p 930p 240 915 1000
+---
+445p 1020p 545 1245p 445p | lv Carlsbad, N.M. (3) ar | 410p 915p 230 905 .
+625p 1159p 720 225p 625p | lv Hobbs, N.M. (MT) (3) lv | 240p 750p 105 740 .
+815p 140 905 420p 815p | lv Seminole, Tex. (CT) (3) lv | 250p 800p 120 750 .
+915p 240 1010 525p 915p | lv Brownfield (3) lv | 145p 700p 1220 640 .
+1015p 340 1105 620p 1015p | ar Lubbock, Tex. (3) lv | 1245p 600p 1120p 545 .
+---
+1145p 420 1145 715p 1145p | lv Lubbock, Texas (3) ar | 1120 515p 1100p 410 .
+445 935 445p 1215 445 | ar Wichita Falls, Tex. (3) lv | 600 1210p 605p 1050p .
+600 1005 505p 1230 600 | lv Wichita Falls, Tex. (5) ar | 530 1145 550p 940p .
+720 1135 625p 150 720 | lv Lawton, Okla. (5) lv | 410 1015 425p 810p .
+850 105p 808p 352 850 | lv Chickasha (5) lv | 220 840 250p 630p .
+1005 225p 930p 500 1005 | ar Oklahoma City (5) lv | 110 715 130p 505p .
+---
+1100p 345 1150 725p 1100p | lv Lubbock, Tex. (3) ar | 1240p 500p 1000p 435 .
+1210 500 1255p 835p 1210 | lv Plainview (3) lv | 1140 345p 845p 325 .
+200 700 235p 1038p 200 | ar Amarillo (3) lv | 1010 130p 645p 130 .
+---
+. 745 1230p 635p . | lv Lubbock (3) ar | 1145 535p . 320 .
+. 140p 655p 1100p . | lv Vernon, Texas (3) lv | 700 100p . 1115p .
+. 610p 1100p . . | ar Oklahoma City, Okla. (6) lv | . 615 . 1230p .
+---
+540p 600 600 325p 540p | lv Carlsbad, N.M. (4) ar | 430p 715p 120 910 .
+640p 655 655 425p 640p | lv Artesia (4) lv | 330p 615p 1220 810 .
+755p 805 805 540p 755p | ar Roswell (4) lv | 215p 510p 1115p 700 .
+---
+450p 120 930 450p 450p | lv Carlsbad, N.M. (4) ar | 310p 915p 915p 555 .
+750p 415 1230p 750p 750p | ar Pecos, Texas (4) lv | 200p 805p 805p 445 .
+
+[note] Advertisement beside the table: Bus Passengers Who Are Routed Through El Paso, Texas May Include This Delightful Trip to Carlsbad Caverns National Park for Only $2 Additional (For Transportation Plus Tax).
+[note] The Gray Line: Daily Sightseeing Tours of El Paso and Juarez.
+[skipped] map "Bus Route Carlsbad Caverns National Park"

@@ -1,0 +1,252 @@
+format: 2
+page: bus_0609
+printed: 605
+kind: timetable
+company: T.-N. M. & O. Coaches, Inc.
+text: The Carlsbad Cavern Route. Birmingham-Lubbock-Los Angeles
+text: C. M. Owens, Traffic Manager. Jess C. Levens, Vice Pres. and Gen. Mgr. 1215 13th Street, Lubbock, Texas
+
+[signs]
+a = Arkansas Motor Coaches.
+(1) = Missouri Pacific Trailways. (as explained under table 4041)
+(2) = Southern Trailways.
+(3) = Dixie Trailways.
+(4) = New Mexico Transp. Co.
+P = Pacific Grey. (table 4044: Pacific Greyhound Lines.)
+(MT) = ? Mountain time, not explained on this page
+(CT) = ? Central time, not explained on this page
+PDST = ? not explained
+▲ = ? not explained
+f = ? not explained
+↓ = passes down the column without a time (arrow)
+↑ = passes up the column without a time (arrow)
+
+[table 4041] Birmingham-Lubbock-Los Angeles
+at: 0.04 0.11 0.51 0.57
+date: 1948-06-25
+text: Read Down | Read Up. Tariff columns at the right: four OW fare columns
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+AM PM PM PM | ^ | AM AM PM AM
+. a1115p a445p a145p | lv Memphis, Tenn. (1) ar | 445 1130 715p a250
+715 a330 a915p a520p | lv Little Rock, Ark. (1) ar | 1150p 655 215p 900p
+710 a530 a1110p a655p | lv Hot Springs, Ark. (1) ar | 1220 500 320p 935p
+1155 a855 a230 1015p | ar Texarkana, U.S. (1) lv | 715p 135 930 415p
+---
+↓ ↓ ↓ . | lv Birmingham, Ala (2) ar | ↑ ↑ 345 ↑
+↓ ↓ ↓ . | lv Tuscaloosa, Ala. (2) ar | ↑ ↑ 200 ↑
+↓ ↓ ↓ 600 | lv Columbus, Miss. (2) ar | ↑ ↑ 1159p ↑
+↓ ↓ ↓ 923 | lv Greenwood (2) ar | ↑ ↑ 838p ↑
+↓ ↓ ↓ 1125 | lv Greenville, Miss. (2) ar | ↑ ↑ 635p ↑
+↓ ↓ ↓ 300p | lv El Dorado, Ark. (2) ar | ↑ ↑ 300p ↑
+↓ ↓ ↓ 620p | ar Texarkana, U.S. (2) lv | ↑ ↑ 1135 ↑
+---
+140p 930 300 1020p | lv Texarkana, U.S. (3) ar | 700p 115 855 400p
+445p 1230p 540 100 | lv Paris, Texas (3) ar | 415p 1045p 600 1211p
+600p 145p 652 201 | lv Bonham (3) ar | 306p 935p 455 1059
+650p 241p 800 240 | lv Sherman (3) ar | 215p 850p 415 950
+715p 305p 825 305 | lv Whitesboro (3) ar | 150p 825p 350 925
+800p 335p 900 335 | lv Gainesville (3) ar | 120p 745p 315 845
+1005p 540p 1110 535 | ar Wichita Falls, Tex. (3) lv | 1115 540p 115 645
+---
+[208] [206] [204] [202] | Run Numbers | [201] [203] [205] [207]
+---
+1105p 605p 1210p 600 | lv Wichita Falls, Tex. ar {fare .00,1.00,4.40,5.95} | 1030 330p 1215 550
+1125p 625p 1230p 620 | Holliday {fare .30,.80,4.10,5.85} | 1010 310p 1153p 535
+1135p 635p 1240p 630 | Mankins {fare .40,.65,4.00,5.70} | 1000 300p 1144p 525
+1145p 645p 1250p 640 | Dundee {fare .55,.55,3.85,5.60} | 950 250p 1135p 515
+1210 715p 120p 710 | ar Seymour lv {fare 1.00,.00,3.40,5.20} | 920 220p 1105p 450
+1225 730p 125p 725 | lv Seymour ar {fare 1.00,.00,3.40,5.20} | 915 215p 1100p 448
+1238 743p 138p 738 | Red Spring {fare 1.25,.25,3.05,4.80} | 902 202p 1048p 435
+f f f f | Vera {fare 1.50,.50,2.90,4.65} | f f f f
+110 813p 210p 810 | lv Benjamin ar {fare 1.70,.70,2.70,4.50} | 830 130p 1018p 403
+155 855p 253p 853 | Guthrie {fare 2.40,1.40,2.00,3.80} | 745 1245p 935p 320
+240 936p 335p 935 | ar Dickens lv {fare 3.10,2.05,1.35,3.15} | 705 1205p 855p 240
+240 940p 347p 950 | lv Dickens ar {fare 3.10,2.05,1.35,3.15} | 650 1150 844p 240
+f f f f | McAdoo Jct. {fare 3.50,2.35,1.05,2.90} | f f f f
+315 1012p 422p 1025 | Crosbyton {fare 3.75,2.60,.80,2.65} | 620 1120 813p 208
+330 1024p 435p 1040 | Ralls {fare 4.00,2.80,.55,2.40} | 607 1107 800p 155
+342 1036p 447p 1052 | Lorenzo {fare 4.25,3.00,.40,2.40} | 554 1054 747p 144
+354 1047p 458p 1104 | Idalou {fare 4.30,3.20,.25,2.25} | 542 1042 735p 132
+410 1105p 515p 1120 | ar Lubbock lv {fare 4.40,3.40,.00,2.00} | 525 1025 715p 115
+---
+[501] . [505] [503] | Run Numbers | . [502] [504] [506]
+---
+510 . 610p 1205p | lv Lubbock ar {fare 4.40,3.40,.00,2.00} | . 1120p 605p 1220
+530 . 630p 1225p | Shallowater {fare 4.65,3.65,.25,1.75} | . 1159 545p 1159p
+550 . 650p 1245p | Anton {fare 4.90,3.90,.50,1.50} | . 1145 530p 1145p
+610 . 710p 103p | ar Littlefield lv {fare 5.15,4.15,.75,1.30} | . 1125 510p 1125p
+615 . 715p 115p | lv Littlefield ar {fare 5.15,4.15,.75,1.30} | . 1120 500p 1115p
+630 . 730p 130p | Amherst {fare 5.30,4.30,.90,1.15} | . 1105 445p 1100p
+645 . 745p 145p | ar Sudan lv {fare 5.35,4.45,1.05,1.00} | . 1050 430p 1045p
+645 . 745p 145p | lv Sudan ar {fare 5.35,4.45,1.05,1.00} | . 1050 430p 1045p
+710 . 810p 210p | Muleshoe {fare 5.35,4.80,1.40,.60} | . 1025 405p 1020p
+745 . 845p 245p | Farewell, Tex. (CT) {fare 5.75,5.20,1.80,.20} | . 950 330p 945p
+700 . 800p 200p | ar Clovis, N.M. (MT) lv {fare 5.95,5.20,2.00,.00} | . 835 215p 830p
+---
+910 . 800p 345p | lv Clovis, N.M. (4) ar | . 835 1215p 740p
+1145 . 1045p 630p | ar Roswell, N.M. (4) lv | . 600 940 500p
+---
+700 . 1100p 405p | lv Clovis, N.M. (4) ar | . 345 . 415p
+1205p . 405 1010p | ar Santa Fe (4) lv | . ↑ . 745
+1159 . 445 940p | ar Albuquerque (4) lv | . 1000p . 1030
+312p . 910 112 | ar Gallup, N.M. P (MT) lv | . 610p . 643
+840 . 500 845p | ar Los Angeles P PDST lv | . 1000p . 1100
+
+[table 4042] Clovis-Hobbs-Monahans
+at: 0.04 0.59 0.51 0.81
+date: 1948-06-15
+text: Read Down | Read Up. Mls. Three O.W. fare columns at the right. Run Numbers 1606 | 1605 stand above the columns
+cols: 1606 - | 1605 -
+days: Dly Dly | Dly Dly
+text: Sideways at the left of the lower part: (1)-West Texas Transp. Co.
+AM AM | ^ | PM PM
+1000 . | 0 lv Clovis, N. Mex. {▲} ar {fare .00,4.00,2.60} | 645p .
+1025 . | 18 ar Portales {▲} lv {fare .40,3.65,2.25} | 615p .
+1030 . | 18 lv Portales {▲} ar {fare .40,3.65,2.25} | 610p .
+1100 . | 36 Dora {fare .75,3.65,1.85} | 540p .
+f . | 46 Pep {fare .95,3.60,1.60} | f .
+f . | 58 Milensand {fare 1.20,3.35,1.40} | f .
+f . | 68 Crossroads {fare 1.40,3.15,1.20} | f .
+1220p . | 86 ar Tatum {▲} lv {fare 1.75,2.80,.85} | 420p .
+---
+. . | lv Roswell (1) ar | . .
+. . | ar Tatum (1) lv | . .
+---
+1235p . | 86 lv Tatum {▲} ar {fare 1.75,2.80,.85} | 410p .
+110p . | 106 ar Lovington {▲} lv {fare 2.15,2.40,.45} | 335p .
+145p . | 126 ar Hobbs {▲} lv {fare 2.60,2.00,.00} | 300p .
+---
+[1603] [1601] | Run Numbers | [1602] [1604]
+---
+230p 745 | 126 lv Hobbs {▲} ar {fare 2.60,2.00,.00} | 900p 215p
+300p 815 | 147 ar Eunice {▲} lv {fare 3.05,1.55,.45} | 830p 145p
+305p 820 | 147 lv Eunice {▲} ar {fare 3.05,1.55,.45} | 825p 140p
+345p 900 | 171 Jal, N. Mex. (MT) {▲} {fare 3.50,1.10,.90} | 745p 100p
+f f | Cheyenne, Texas (CT) {fare 3.70,.90,1.10} | f f
+520p 1035 | 191 ar Kermit {▲} lv {fare 3.80,.70,1.30} | 810p 125p
+525p 1040 | 191 lv Kermit {▲} ar {fare 3.80,.70,1.30} | 805p 120p
+550p 1105 | 200 Wink {▲} {fare 4.00,.50,1.50} | 740p 1255p
+630p 1145 | 224 ar Monahans, Texas {▲} lv {fare 4.00,.00,2.00} | 700p 1215p
+
+[table 4043] Clovis-Muleshoe-Plainview-Floydada-Vernon
+at: 0.51 0.09 0.97 0.34
+date: 1948-06-15
+text: Down | Up. Four O.W. fare columns at the right
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM PM | ^ | PM PM PM
+. . 1140p | lv Clovis, N.M. (MT) {▲} ar {fare .60,5.00,1.90,.00} | . 1020p .
+. . 1255 | Farwell, Tex. {▲} {fare .40,4.80,1.70,.20} | . 1105p .
+. . 130 | ar Muleshoe (CT) {▲} lv {fare .00,4.40,1.30,.60} | . 1030p .
+---
+. . [1401] | Run Numbers | . [1402] .
+---
+. . 600 | lv Muleshoe {▲} ar {fare .00,4.40,1.30,.60} | . 700p .
+. . 627 | Earth {▲} {fare .40,4.05,.90,1.00} | . 628p .
+. . 636 | Springlake {fare .60,3.85,.70,1.20} | . 619p .
+. . 653 | Olton {▲} {fare .80,3.65,.50,1.40} | . 602p .
+. . 730 | ar Plainview {▲} lv {fare 1.30,3.15,.00,1.90} | . 525p .
+---
+. [8] [2] | Run Numbers | [17] [9] .
+---
+. 1010 230 | lv Amarillo {▲} ar {fare .00,,1.40,} | 105p 705p .
+. 1045 300 | Canyon {▲} {fare .35,,1.10,} | 1233p 630p .
+. 1132 345 | Tulia {▲} {fare 1.00,,.40,} | 1145 540p .
+. 1202p 415 | ar Plainview {▲} lv {fare 1.40,,.00,} | 1115 510p .
+---
+. [1404] [1401] | Run Numbers | [1403] [1402] .
+---
+. 115p 745 | lv Plainview {▲} ar {fare 1.30,3.15,.00,1.90} | 1110 505p .
+. 143p 813 | Lockney {fare 1.65,2.95,.35,2.25} | 1042 437p .
+. 200p 830 | ar Floydada {▲} lv {fare 1.85,2.60,.55,2.40} | 1025 420p .
+---
+[805] [803] [801] | Run Numbers | [802] [804] [806]
+---
+815p 205p 840 | lv Floydada {▲} ar {fare 1.85,2.60,.55,2.40} | 1025 415p 945p
+858p 250p 923 | ar Matador {▲} lv {fare 2.50,2.00,1.20,3.05} | 941 326p 900p
+910p 300p 930 | lv Matador {▲} ar {fare 3.50,2.00,1.20,3.05} | 930 315p 848p
+953p 343p 1013 | ar Paducah {▲} lv {fare 3.10,1.35,1.80,3.65} | 848 235p 805p
+955p 345p 1015 | lv Paducah {▲} ar {fare 3.10,1.35,1.80,3.65} | 845 235p 805p
+1040p 435p 1100 | Crowell {fare 3.85,.60,2.55,4.40} | 750 145p 715p
+1050p 450p 1115 | Thalia {▲} {fare 4.05,.40,2.75,4.65} | 735 130p 700p
+f f f | Lockett {fare 4.30,.15,3.00,4.90} | f f f
+1125p 520p 1145 | ar Vernon, Texas {▲} lv {fare 4.40,.00,3.15,5.00} | 710 100p 635p
+
+[table 4044] Vernon-Lubbock-Clovis-Los Angeles
+at: 0.51 0.34 0.97 0.655
+date: 1948-06-25
+text: Read Down | Read Up. Three OW fare columns at the right. Run Numbers stand above the columns
+text: Sideways at the left: P-Pacific Greyhound Lines. (4)-New Mexico Transp. Co.
+cols: 806 804 802 | 801 803 805
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ | AM PM PM
+635p 100p 710 | lv Vernon, Texas {▲} ar {fare .00,3.60,5.00} | 1145 520p 1125p
+700p 130p 735 | Thalia {▲} {fare .40,3.20,4.65} | 1115 450p 1050p
+715p 145p 750 | Crowell {▲} {fare .60,3.00,4.40} | 1100 435p 1040p
+805p 235p 845 | ar Paducah {▲} lv {fare 1.35,2.25,3.65} | 1015 345p 955p
+805p 235p 848 | lv Paducah {▲} ar {fare 1.35,2.25,3.65} | 1013 343p 953p
+848p 315p 930 | ar Matador {▲} lv {fare 2.00,1.65,3.05} | 930 300p 910p
+900p 326p 941 | lv Matador {▲} ar {fare 2.00,1.65,3.05} | 923 250p 858p
+945p 415p 1025 | ar Floydada {▲} lv {fare 2.60,1.00,2.40} | 840 205p 815p
+945p 420p 1030 | lv Floydada {▲} ar {fare 2.60,1.00,2.40} | 835 155p 815p
+↓ ↓ 1105 | Petersburg {fare 3.10,.75,2.75} | ↑ ↑ 750p
+1015p 450p ↓ | ar Ralls {▲} lv {fare 3.10,.55,2.40} | 805 120p ↑
+1015p 450p ↓ | lv Ralls {▲} ar {fare 3.10,.55,2.40} | 805 120p ↑
+1028p 503p ↓ | Lorenzo {▲} {fare 3.25,.40,2.40} | 750 105p ↑
+1040p 515p 1135 | Idalou {▲} {fare 3.45,.25,2.25} | 735 1250p 720p
+1100p 535p 1155 | ar Lubbock {▲} lv {fare 3.60,.00,2.00} | 715 1230p 700p
+---
+[501] [505] [503] | Run Numbers | [506] [502] [504]
+---
+510 610p 1205p | lv Lubbock {▲} ar {fare 3.60,.00,2.00} | 1220 1220p 605p
+530 630p 1225p | Shallowater {fare 3.85,.25,1.75} | 1159p 1159 545p
+550 650p 1245p | Anton {▲} {fare 4.10,.50,1.50} | 1145p 1145 530p
+610 710p 103p | ar Littlefield {▲} lv {fare 4.35,.75,1.30} | 1125p 1125 510p
+615 715p 115p | lv Littlefield {▲} ar {fare 4.35,.75,1.30} | 1115p 1120 500p
+630 730p 130p | Amherst {▲} {fare 4.40,.90,1.15} | 1100p 1105 445p
+645 745p 145p | ar Sudan {▲} lv {fare 4.40,1.05,1.00} | 1045p 1050 430p
+645 745p 145p | lv Sudan {▲} ar {fare 4.40,1.05,1.00} | 1045p 1050 430p
+710 810p 210p | Muleshoe {▲} {fare 4.40,1.40,.60} | 1020p 1025 405p
+745 845p 245p | Farewell, Tex. (CT) {▲} {fare 4.80,1.80,.20} | 945p 950 330p
+700 800p 200p | ar Clovis, N.M. (MT) {▲} lv {fare 5.00,2.00,.00} | 830p 835 215p
+---
+910 800p 345p | lv Clovis (4) ar | 740p 835 1215p
+1145 1045p 630p | ar Roswell (4) lv | 500p 600 940
+---
+700 1100p 405p | lv Clovis (4) ar | 415p 1100p .
+1205p 405 1010p | ar Santa Fe (4) lv | 745 445p .
+---
+700 1100p 405p | lv Clovis (4) ar | 415p 345 .
+1159 445 940p | ar Albuquerque (4) lv | 1030 1000p .
+1201p 530 1000p? | lv Albuquerque P ar | 1000 920p .
+312p 910 112 | ar Gallup, N.M. (MT) P lv | 643 610p .
+840 500 845 | ar Los Angeles, Cal. PDST P lv | 1100 1000p .
+
+[note] MISPRINT? Table 4044, run 503 (third column read down), Los Angeles: printed light 845 (AM), surely 845 PM as table 4041 prints it in bold; the print there is faint.
+[note] Table 4044, run 503: a heavier black rule stands above 405 at Lv Clovis of the Albuquerque block, in that column only. Albuquerque lv (P) 10 00 in that column is damaged in print.
+
+[table 4045] Hereford-Littlefield-Brownfield-Lamesa
+at: 0.51 0.655 0.97 0.815
+date: 1948-06-25
+text: Read Down | Read Up. Mls. on both sides of the stations (the right ones in braces). Four O.W. fare columns at the right
+cols: 1202 | 1201
+days: Dly | Dly
+PM | ^ | PM
+310p | 0 lv Hereford, Tex. ar {mls 150} {fare .00,1.50,3.25,2.55} | 300p
+340p | 20 Dimmitt {mls 130} {fare .40,1.10,2.85,2.15} | 230p
+415p | 40 Springlake {mls 110} {fare .80,.75,2.45,1.75} | 155p
+425p | 46 Earth {fare 1.00,.65,2.35,1.65} | 145p
+450p | 62 Amherst {fare 1.35,.25,2.00,1.30} | 120p
+505p | 71 ar Littlefield lv {mls 87} {fare 1.50,.00,1.75,1.05} | 105p
+520p | 71 lv Littlefield ar {mls 87} {fare 1.50,.00,1.75,1.05} | 1235p
+545p | 84 Whitharral {mls 74} {fare 1.75,.30,1.50,.80} | 1210p
+600p | 92 Levelland {mls 66} {fare 1.95,.45,1.35,.60} | 1155
+645p | 122 Brownfield {mls 36} {fare 2.55,1.05,.75,.00} | 1105
+718p | 142 Welch {mls 16} {fare 2.95,1.45,35,.40} | 1032
+730p | 149 Lou {mls 9} {fare 3.10,1.60,.20,.55} | 1020
+745p | 158 ar Lamesa, Tex. lv {mls 0} {fare 3.25,1.75,.00,.75} | 1005
+---
+940p | lv Lamesa, Tex. ar | 950
+1010p | Ackerly | 920
+1055p | ar Big Springs, Tex. lv | 840

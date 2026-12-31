@@ -1,0 +1,235 @@
+format: 2
+page: bus_0610
+printed: 606
+kind: timetable, map
+company: T.-N. M. & O. Coaches, Inc.
+text: Standard Time
+
+[signs]
+▲ = ? not explained
+f = ? not explained
+↓ = passes down the column without a time (arrow)
+↑ = passes up the column without a time (arrow)
+
+[table 4048] Oklahoma City-Wichita Falls-Lubbock-Odessa-Marfa
+at: 0.04 0.08 0.495 0.48
+date: 1948-06-15
+text: Read Down | Read Up. Tariff columns at the right: four OW fare columns
+■ = Oklahoma Trans. Co.
+(I) = Southwestern Greyhound Lines.
+(x) = Baygent Coaches.
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ | AM PM PM AM
+505p 130p 715 110 | lv Oklahoma City, Okla. {■} ar | 1005 310p 815p 500
+630p 250p 840 220 | lv Chickasha {■} ar | 847 145p 650p 352
+810p 425p 1015 410 | lv Lawton {■} ar | 719 1210p 510p 150
+745p 355p 950 318 | lv Duncan {■} ar | 740 1155 540p 249
+940p 550p 1145 530 | ar Wichita Falls, Tex. {■} lv | 600 1045 345p 1230
+---
+[208] [206] [204] [202] | Run Numbers | [207] [201] [203] [205]
+---
+1105p 605p 1210p 600 | lv Wichita Falls, Tex. ar {fare .00,4.40,5.25,1.00} | 550 1030 330p 1215
+1125p 625p 1230p 620 | Holliday {fare .30,4.10,5.25,.80} | 535 1010 310p 1153p
+1135p 635p 1240p 630 | Mankins {fare .40,4.00,5.25,.65} | 525 1000 300p 1144p
+1145p 645p 1250p 640 | Dundee {fare .55,3.85,5.25,.50} | 515 950 250p 1135p
+1210 715p 120p 710 | ar Seymour lv {fare 1.00,3.40,5.00,.00} | 450 920 220p 1105p
+1225 730p 125p 725 | lv Seymour ar {fare 1.00,3.40,5.00,.00} | 448 915 215p 1100p
+1238 743p 138p 738 | Red Springs {fare 1.25,3.05,5.00,.25} | 435 902 202p 1048p
+f f f f | Vera {fare 1.50,2.90,5.00,.50} | f f f f
+110 813p 210p 810 | lv Benjamin ar {fare 1.70,2.70,5.00,.70} | 403 803 130p 1018p
+155 855p 253p 853 | Guthrie {fare 2.40,2.00,4.85,1.40} | 320 745 1245p 935p
+240 936p 335p 940 | ar Dickens lv {fare 3.10,1.35,4.20,2.05} | 240 705 1205p 855p
+240 940p 347p 950 | lv Dickens ar {fare 3.10,1.35,4.20,2.05} | 240 650 1155 844p
+f f f f | Mc Adoo Jct. {fare 3.50,1.05,3.90,2.35} | f f f f
+315 1012p 422p 1025 | Crosbyton {fare 3.75,.80,3.65,2.60} | 208 620 1120 813p
+330 1024p 435p 1040 | Ralls {fare 4.00,.55,3.40,2.80} | 155 607 1107 800p
+342 1036p 447p 1052 | Lorenzo {fare 4.25,.40,3.25,3.00} | 144 554 1054 747p
+354 1047p 458p 1104 | Idalou {fare 4.30,.25,3.10,3.20} | 132 542 1042 735p
+410 1105p 515p 1120 | ar Lubbock lv {fare 4.40,.00,2.85,3.40} | 115 525 1025 715p
+---
+[701] . [705] [703] | Run Numbers | [706] . [702] [704]
+---
+630 . 840p 200p | lv Lubbock ar {fare 4.40,.00,2.85,3.40} | 955p . 950 445p
+f . f f | Wolforth {fare 4.65,.25,2.60,3.70} | f . f f
+700 . 910p 230p | Ropesville {fare 4.85,.45,2.40,3.85} | 928p . 923 418p
+710 . 920p 240p | Meadow {fare 5.00,.60,2.30,4.00} | 918p . 913 408p
+730 . 940p 300p | ar Brownfield lv {fare 5.20,.80,2.05,4.20} | 900p . 855 350p
+735 . 945p 305p | lv Brownfield ar {fare 5.20,.80,2.05,4.20} | 855p . 850 345p
+f . f f | Wellman {fare 5.25,1.05,1.85,4.45} | f . f f
+815 . 1025p 345p | Seagraves {fare 5.25,1.30,1.60,4.70} | 820p . 815 310p
+840 . 1050p 410p | ar Seminole lv {fare 5.25,1.60,1.25,5.00} | 755p . 750 245p
+850 . 1100p 420p | lv Seminole ar {fare 5.25,1.60,1.25,5.00} | 745p . 745 235p
+930 . 1135p 500p | Andrews {fare 5.25,2.20,.70,5.00} | 700p . 700 200p
+1020 . 1220 550p | ar Odessa lv {fare 5.25,2.85,.00,5.00} | 615p . 615 118p
+---
+1029 . 120 557p | lv Odessa (I) ar {fare 5.25,2.85,,5.00} | 519p . 400 106p
+1117 . 206 645p | ar Monahans (I) lv {fare 5.95,3.55,,5.70} | 433p . 314 ↑
+1208p . 252 736p | ar Pecos, Texas (I) lv {fare 6.65,4.25,,6.40} | 347p . 228 1137
+---
+1100 . . 700p | lv Odessa (x) ar | 525p . . 1050
+1144 . . 744p | ar Crane (x) lv | 435p . . 1000
+1215p . . 820p | ar Mc Camey (x) lv | 400p . . 925
+130p . . 935p | ar Ft. Stockton (x) lv | 245p . . 815
+300p . . 1105p | ar Alpine (x) lv | 115p . . 645
+345p . . 1150p | ar Marfa, Texas (x) lv | 1230p . . 600
+
+[table 4049] Amarillo-Lubbock-Carlsbad-El Paso
+at: 0.505 0.08 0.965 0.255
+date: 1948-06-15
+text: Read Down | Read Up. Tariff columns at the right: three OW fare columns. Run Numbers stand above the columns
+■ = Stops at station on highway only.
+C = Carlsbad Cavern Coaches.
+(MT) = ? Mountain time, not explained on this page
+(CT) = ? Central time, not explained on this page
+cols: 14 18 6 2 | 3 17 13 1
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM PM | ^ | AM PM PM AM
+645p 240p 718 230 | lv Amarillo, Tex. {▲} ar {fare .00,2.40,5.45} | 755 105p 1025p 515
+710p 315p ↓ ■300 | Canyon {▲} {fare .35,2.10,5.25} | 723 1233p 945p ■435
+845p 440p 900 420 | Plainview {▲} {fare 1.40,1.00,4.65} | 600 1110 825p 315
+1000p 545p 1000 505 | ar Lubbock {▲} lv {fare 2.40,.00,3.65} | 500 1000 715p 215
+---
+[307] [305] [303] [301] | Run Numbers | [308] [302] [304] [306]
+---
+1135p 545p 1230p 545 | lv Lubbock {▲} ar {fare 2.40,.00,3.65} | 500 955 605p 1250
+1235 645p 130p 640 | ar Brownfield {▲} lv {fare 3.20,.80,2.85} | 400 900 505p 1155p
+1235 645p 130p 640 | lv Brownfield {▲} ar {fare 3.20,.80,2.85} | 400 900 505p 1155p
+110 720p 205p 715 | Seagraves, Tex. (CT) {▲} {fare 3.70,1.30,2.35} | 325 825 430p 1125p
+115 730p 215p 730 | ar Hobbs, N.M. (MT) {▲} lv {fare 4.60,2.20,1.45} | 115 600 220p 915p
+120 735p 225p 740 | lv Hobbs {▲} ar {fare 4.60,2.20,1.45} | 105 550 210p 910p
+245 900p 355p 905 | ar Carlsbad, N.M. {▲} lv {fare 5.45,3.65,.00} | 1140p 425 1245p 745p
+---
+255 915p 415p 915 | lv Carlsbad, N.M. (MT) C ar | 1130p 415 1215p 730p
+645 1245 800p 100p | ar El Paso, Tex. (MT) C lv | 745p 1230 830p 345p
+
+[note] MISPRINT? Table 4049, run 2 (fourth column read down): headed PM, but its figures are printed light from Amarillo 2 30 to Carlsbad 9 15 and bold at El Paso 1 00, so the head is surely AM (table 4043 prints the same run 2 30 light).
+
+[table 4050] Odessa-Seminole-Hobbs-Carlsbad
+at: 0.505 0.255 0.965 0.36
+date: 1947-06-15
+text: Down | Up. Two O.W. fare columns at the right. Run Numbers stand above the columns
+(MT) = ? Mountain time, not explained on this page
+(CT) = ? Central time, not explained on this page
+cols: - 706 704 702 | 703 705 - 701
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+AM PM PM AM | ^ | PM PM AM AM
+. 615p 118p 615 | lv Odessa, Texas {▲} ar {fare .00,1.80} | 550p 1220 . 1020
+. 700p 200p 700 | Andrews {▲} {fare .70,1.15} | 500p 1135p . 930
+. 745p 235p 745 | ar Seminole, Texas (CT) {▲} lv {fare 1.25,.60} | 420p 1100p . 850
+---
+[301] [307] [305] [303] | Run Numbers | [302] [304] [306] [308]
+---
+545 1135p 545p 1230p | lv Seminole, Texas (CT) {▲} ar {fare 1.25,.60} | 955 605p 1250 500
+730 115 730p 215p | ar Hobbs, N. Mex. (MT) {▲} lv {fare 1.80,.00} | 600 220p 915p 115
+---
+740 120 735p 225p | lv Hobbs, N. Mex. (MT) {▲} ar {fare 1.80,.00} | 550 210p 910p 105
+905 245 900p 355p | ar Carlsbad, N. Mex. {▲} lv {fare 3.25,1.45} | 425 1245p 745p 1140p
+
+[table 4051] Lubbock-Levelland-Sundown-Morton
+at: 0.505 0.36 0.965 0.465
+date: 1948-06-15
+text: Down | Up. Three O. W. fare columns at the right. Run Numbers stand above the columns
+cols: 905 903 901 | 902 904 906
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ | AM PM PM
+645p 145p 730 | lv Lubbock, Texas {▲} ar {fare .00,1.50,1.10} | 1025 455p 925p
+715p 210p 755 | Smyer {fare .50,1.00,.60} | 1000 430p 900p
+735p 230p 815 | ar Levelland {▲} lv {fare .75,.75,.35} | 940 410p 840p
+---
+740p ↓ ↓ | lv Levelland {▲} ar {fare .75,.75,.35} | ↑ ↑ 835p
+800p ↓ ↓ | ar Sundown {▲} lv {fare 1.10,1.10,.00} | ↑ ↑ 815p
+---
+. 235p 820 | lv Levelland {▲} ar {fare .75,.75,.00} | 935 405p .
+. 255p 840 | Whiteface {fare 1.25,.35,.50} | 915 345p .
+. 310p 855 | ar Morton, Texas {▲} lv {fare 1.50,.00,.70} | 900 330p .
+
+[table 4051A] Hobbs-Lamesa-Albany-Eastland
+at: 0.505 0.465 0.73 0.81
+date: 1948-06-15
+text: DN | UP. Run Numbers 1607 | 1608
+C = Carlsbad Cavern Coaches.
+(1) = Central Texas Bus Lines.
+(3) = Southwestern Greyhound Lines.
+(4) = Kerrville Bus Company.
+(MT) = ? Mountain time, not explained on this page
+(CT) = ? Central time, not explained on this page
+cols: - | -
+days: Dly | Dly
+AM | ^ | AM
+1230 | lv El Paso, Tex. C (MT) ar | 645
+415 | ar Carlsbad C lv | 255
+425 | lv Carlsbad ar | 245
+550 | ar Hobbs lv | 120
+---
+[1607] | Run Numbers | [1608]
+---
+700 | lv Hobbs (MT) ar | 1045p
+845 | ar Seminole (CT) lv | 1100p
+850 | lv Seminole ar | 1050p
+1000 | Lamesa | 940p
+1050 | Gail | 855p
+1145 | ar Snyder lv | 800p
+1201p | lv Snyder ar | 750p
+1250p | Roby | 700p
+140p | Anson | 610p
+240p | ar Albany lv | 510p
+---
+245p | lv Albany ar | 510p
+f | Sedwick | f
+305p | Moran | 450p
+345p | Cisco | 410p
+400p | ar Eastland lv | 353p
+---
+410p | lv Eastland (1) ar | 330p
+525p | Dublin (1) | 210p
+545p | Stephenville (1) | 130p
+710p | Meridian (1) | 1210p
+815p | ar Waco (1) lv | 1100
+---
+405p | lv Eastland (3) ar | 353p
+420p | Ranger (3) | 338p
+545p | Mineral Wells (3) | 213p
+713p | ar Fort Worth (3) lv | 1245p
+828p | ar Dallas (3) lv | 1130
+---
+1201p | lv Snyder ar | 752p
+1253p | ar Sweetwater lv | 700p
+245p | ar San Angelo lv | 500p
+900p | ar San Antonio, Tex. (4) lv | 1030
+
+[table 4051B] Brownfield-Tahoka-Post Division
+at: 0.725 0.485 0.965 0.73
+text: Down | Up. Run Numbers stand above the columns
+(1) = Central Texas Bus Lines.
+(2) = Kerrville Bus Company.
+cols: 1103 1101 | 1102 1104
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM PM
+130p 930 | lv Brownfield, Tex ar | 1210p 530p
+215p 1015 | lv Tahoka lv | 1135 445p
+250p 1050 | ar Post lv | 1100 410p
+---
+300p 1100 | lv Post ar | 820 405p
+350p 1150 | ar Clairmont lv | 730 315p
+430p 1230p | ar Rotan lv | 650 235p
+445p ↓ | ar Roby lv | 635 220p
+515p 100p | ar Hamlin lv | 605 150p
+545p 130p | ar Stamford lv | 535 120p
+615p 200p | ar Lueders lv | 505 1255p
+645p 230p | ar Albany lv | 435 1225p
+730p 305p | ar Moran lv | 405 1150
+810p 345p | ar Cisco lv | 325 1110
+830p 400p | ar Eastland lv | 310 1054
+---
+850p 410p | lv Eastland (1) ar | 300 1044
+1020p 545p | Stephenville (1) | 124 908
+1245 815p | ar Waco, Tex. (1) lv | 1100p 640
+---
+300p 1105 | lv Post ar | 1010 400p
+350p 1155 | ar Snyder lv | 920 310p
+452p 1253p | ar Sweetwater lv | 820 210p
+640p 245p | ar San Angelo lv | 630 .
+1245 900p | ar San Antonio (2) lv | 1240 .
+
+[skipped] map of the lines: Oklahoma City-Chickasha-Lawton-Wichita Falls or Vernon-Lubbock, Amarillo-Plainview-Lubbock-Seminole-Hobbs-Carlsbad-El Paso
