@@ -1,0 +1,118 @@
+format: 2
+page: bus_0255
+printed: 251
+kind: timetable
+company: Atlantic Greyhound Lines
+
+[signs]
+▲ = explained on page 235
+# = explained on page 235
+‖ = explained on page 235
+⊕ = explained on page 235
+↓ ↑ = explained on page 235
+φ = Through bus between Atlanic and Richmond. (printed so)
+* = Through bus between Atlantic and Norfolk.
+(B) = explained on page 235
+↶ = curved arrow, explained on page 235
+╭ = corner of a line turning down into the column from the right, explained on page 235
+↰ = curved arrow pointing left, explained on page 235
+↳ = curved arrow pointing right, explained on page 235
+↲ = curved arrow pointing left (read down), explained on page 235
+⤴ = U-shaped arrow turning up into the column from the right, explained on page 235
+
+[note] FOR EXPLANATION OF REFERENCE MARKS SEE PAGE 235.
+[note] A sign of running greyhounds borders the page at head and foot.
+
+[table 519] Portland-Boston-New York-Richmond-Norfolk-Charlotte-Raleigh-Atlanta-Birmingham-New Orleans
+at: 0.12 0.11 0.89 0.88
+date: 1948-03-01
+clock: Eastern Standard time (EST)
+cols: - - - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+name #10 = New York-Atlanta Express. Reservations necessary
+name #28 = Atlanta-New York Express. Reservations necessary
+PM PM PM PM PM AM PM PM AM AM AM AM PM AM PM AM AM | ^ | AM AM AM PM AM AM AM PM AM AM AM PM AM PM PM AM
+835p . 835p 200p 200p 1030 1215p . 1030 930 . . . . . . . | Lv Portland, Me. {(20)} Ar | 345 . . . . . . . 1105 1105 . 100p . 415p 915p .
+#1140p . #1140p ‖515p ‖515p #135p ‖320p . #135p #1245p . . . . . . . | Ar Boston, Mass. {(20)} Lv | 1245 . . . . . . . 800 800 . 945 . 100p 600p .
+1159p . 1159p 700p 700p 200p 400p . 200p 100p 1000 . . 1000 . . 230 | Lv Boston, Mass. {(21)} Ar | #903p . 1250 . 1250 . 450 . 525 ‖525 450 #930 ‖1050 100p #430p .
+‖705 . ‖705 #305 #305 #1005p #1240 . #1005p #935p ‖610p . . #610p . . #1030 | Ar New York, N.Y. {(21)} Lv | 100p . 400p . 400p . 800p . 1000p 1000p 800p 100 230 500 800 .
+925 . 750 435 355 1155p 1245 . 1155p 1005p 700p . . 625p 125p . 1120 | Lv New York, N.Y. {(3)} Ar | #1242p . #335p . #335p . #647p . 852p #905p ‖600p #1247 #135 #434 ‖735 .
+130p . 1201p 830 725 335 430 . 335 125 1110p . . 1005p 530p . 330p | Lv Philadelphia, Pa. Ar | 841 . 1205p . 1205p . 246p . 446p 535p 245p 846p 1005p 1236 355 .
+510p . 350p 1220p 1045 655 820 . 655 445 240 . . 125 920p . 720p | Lv Baltimore, Md. Ar | 450 . 845 . 845 . 1055 . 1255p 215p 1115 455p 645p 855p 1245 .
+‖635p . ‖515p #145p ‖1201p ‖810 #945 . ‖810 ‖600 #400 . . #240 #1045p . #845p | Ar Washington, D.C. {(3)} Lv | 330 ↶ 730 . 730 . 930 . 1130 100p 1000 330p 530p 730p 1130p .
+700p . 600p 200p 100p 900 1100 . 900 630 430 . . 300 1100p . 930p | Lv Washington, D.C. {(4)} Ar | #250 #150 ‖650 . ‖650 . 930 . #1050 ‖1150 #940 #250p ‖450p ‖650p #1050p .
+#1005p . #905p ‖505p #405p ‖1205p #205p . ‖1205p #910 #735 . . ‖605 #205 . #1235 | Ar Richmond, Va. {(4)} Lv | 1145p 1045p 345 . 345 . 615 . 745 845 700 1145 145p 345p 745p .
+---
+1030p . φ930p φ600p φ430p 1250p 220p . ⊕1230p φ930 750 . . φ630 230 . φ1245 | Lv Richmond, Va. {▲} Ar | #1052p #1033p #310 . #217 . ‖539 . #733 ‖753 ‖623 ‖1100 ‖118p 340p #731p .
+↓ . #139 ↓ #909p ↓ ‖642p . #452p #152p ↓ . . #1100 ‖629 . #455 | Ar Danville, Va. {▲} Lv | ↑ 605p 1100p . ↑ . 125 . ↑ 337 235 640 855 ↑ 250p .
+↓ . 150 ↓ 925p ↓ 720p . 503p 205p ↓ . . 1110 700 . 505 | Lv Danville, Va. {▲, #} Ar | ↑ ‖529p 1048p . ↑ . #111 . ↑ #326 #214 #611 #844 ↑ #239p .
+↓ . 306 ↓ 1045p ↓ ⊕854p . 627p 317p ↓ . . 1234p ↓ . 623 | Ar Greensboro, N.C. {▲} Lv | ↑ 405p 930p . ↑ . 1155p . ↑ 210 102 455 720 ↑ ↑ .
+↓ . 310 ↓ 1045p ↓ ↓ . 630p 317p ↓ . . 1240p ↓ . 630 | Lv Greensboro, N.C. {▲} Ar | ↑ 356p 926p . ↑ . 1152p . ↑ 209 102 452 716 ↑ ↑ .
+↓ . #402 ↓ #1139p ↓ #929p ╭ ‖726p #404p ↓ . ╭ ‖136p ⊕909 ╭ ‖726 | Ar Winston-Salem, N.C. {▲} Lv | ↑ 300p 830p ↰ ↑ . 1100p ↰ ↑ 115 1215 400 620 ↑ 1230p .
+#102 . ↓ (B) ↓ #307p ↓ ↓ ↓ ↓ (B) . ↓ ↓ ↓ ↓ ↓ | Ar South Hill, Va. {▲} Lv | (B) ↑ ↑ ↑ 1200 . . ↑ 516 ↑ ↑ ↑ ↑ 123p ↑ .
+---
+945p 945p 600p 600p 300p 1145 1145 ↓ ↓ ↓ ↓ *730 ↓ ↓ ↓ ↓ 1145p | Lv Norfolk, Va. {▲} Ar | 1123p 1123p ↑ ↑ ↑ 610 . ↑ 938 938 ↑ ↑ ↑ 506p 928p .
+⊕108 #108 #923p #923p ‖633p ⊕318p #318p ↓ ↓ ↓ ↓ #1100 ↓ ↓ ↓ ↓ #308 | Ar South Hill {▲} Lv | 750p 750p ↑ ↑ ↑ 247 . ↑ ⊕600 600 ↑ ↑ ↑ φ123p 555p .
+↓ 120 933p 933p 703p ↓ 330p ↓ ↓ ↓ ↓ 1110 ↓ ↓ ↓ ↓ 320 | Lv South Hill {▲} Ar | ‖720p ⊕746p ↑ ↑ ↑ #237 . ↑ ↑ ‖536 ↑ ↑ ↑ ↑ ‖525p .
+↓ #321 1145p ↓ #916p ↓ ‖544p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ #521 | Ar Danville, Va. {▲} Lv | ↑ 535p ↑ ↑ ↑ 1236 . ↑ ↑ 335 ↑ ↑ ↑ ↑ 304p .
+↓ 335 1118p ↓ 930p ↓ 615p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 535 | Lv Danville, Va. {▲} Ar | ↑ φ529p ↑ ↑ ↑ #1221 . ↑ ↑ #321 ↑ ↑ ↑ ↑ #254p .
+↓ 451 104 ↓ 1051p ↓ 739p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 655 | Ar Greensboro, N.C. {▲} Lv | ↑ 405p ↑ ↑ ↑ 1105p . ↑ ↑ 205 ↑ ↑ ↑ ↑ 130p .
+↓ 455 105 ↓ 1055p ↓ 745p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 700 | Lv Greensboro, N.C. {▲} Ar | ↑ 356p ↑ ↑ ↑ 1104p . ↑ ↑ 202 ↑ ↑ ↑ ↑ 126p .
+↓ #549 ⊕157 ↓ ⊕1047p ↓ ⊕841p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ‖756 | Ar Winston-Salem, N.C. {▲} Lv | ↑ 300p ↑ ↑ ↑ 1010p ↰ ↑ ↑ ⊕110 ↑ ↑ ↑ ↑ ⊕1230p ↰
+---
+↓ 605 415 ↓ 1210 ↓ 945p 800p ⊕730p 415p ↓ ↓ 205p ⊕205p 930 800 ⊕830 | Lv Winston-Salem {▲, #} Ar | ↑ #240p ‖756p φ730p ↑ ⊕953p 1000p ⊕953p ↑ #1259 1155p #339 ‖544 ↑ ‖1200p ⊕1030
+↓ ‖728 ‖528 ↓ 123 ↓ 1058p ↓ 853p ↓ ↓ ↓ ↓ 328p 1053 ↓ 953 | Ar Statesville {▲} Lv | ↑ 117p ↑ 607p ↑ 830p ↑ 830p ↑ 1146p ↑ 226 431 ↑ ↑ 910
+↓ 755 555 (B) 124 ↓ 1058p ↓ 855p ↓ ↓ ↓ ↓ 330p 1055 ↓ 955 | Lv Statesville {▲} Ar | ↑ 117p ↑ 607p ↑ 827p ↑ 827p ↑ 1146p ↑ 226 431 ↑ ↑ 910
+↓ #907 707 ↓ #230 ↓ ⊕1204 ↓ #1007p ‖620p ↓ ↓ ↓ #442p ⊕1207p ↓ #1107 | Ar Charlotte, N.C. {▲} Lv | ↑ 1205p ↑ 455p ↑ 715p ↑ 715p ↑ 1040p 950p 120 325 ↑ ↑ 800
+---
+↓ 920 715 ↓ 240 ↓ 1215 ↓ 1020p 650p ↓ ↓ ↓ 500p 245p ↓ 1120 | Lv Charlotte, N.C. {▲} Ar | ↑ #1153 ↑ #439p ↑ ‖635p ↑ ⊕714p ↑ #1030p #935p #110 #315 ↑ ↑ 753
+↓ 1129 952 ↓ 437 ↓ 210 #144 #1215 840p ↓ ↓ 805p ‖733p 505p ‖147p ‖142p | Ar Spartanburg, S.C. {▲, #} Lv | ↑ 920 135p 152p ↑ 420p 355p 505p ↑ 800p 735p 1105p 115 ↑ 610 535
+↓ 1210p 957 ↓ 440 ↓ 210 200 1230 840p ↓ ↓ 805p 805p 510p 215p 210p | Lv Spartanburg, S.C. {▲} Ar | ↑ 915 130p 147p ↑ 415p 350p 500p ↑ 755p ‖700p #1055p 110 ↑ ‖540 535
+↓ #110p ‖1059 ↓ ‖540 ↓ ⊕305 #255 #125 #925p ↓ ↓ #905p ⊕905p ‖610p #315p ⊕312p | Ar Greenville, S.C. {▲} Lv | ↑ 815 1230p ⊕1245p ↑ 315p 250p ⊕400p ↑ 655p 615p 1000p 1215 ↑ 445 ⊕440
+↓ 130p 1130 ↓ 620 ↓ ↳ 320 140 940p ↓ ↓ 920p ↲ 640p 330p ↲ | Lv Greenville, S.C. {▲} Ar | ↑ ‖729 ⤴ ‖1200p ↑ ⊕220p ⤴ 333p ↑ ‖623p 610p #943p #1204 ↑ ⤴ 429
+↓ ↓ #303p ↓ #956 ↓ . ‖652 ‖509 #1220 ↓ ↓ 1249 . #1013p #706p . | Ar Gainesville, Ga. {▲} Lv | ↑ 413 . 830 ↑ 1048 . ↑ ↑ 250p 330p 550p 850p ↑ . 115
+↓ ↓ 320p ↓ 1010 ↓ . 725 525 1230 ↓ ↓ 100 . 1023p 720p . | Lv Gainesville, Ga. {▲} Ar | ↑ #401 . #820 ↑ #1038 . ↑ ↑ #240p #320p #540p #840p ↑ . #105
+---
+117 ↓ ↓ ↓ ↓ 320p . ↓ ↓ ↓ ↓ ↓ ↓ . ↓ ↓ . | Lv South Hill, Va. {▲} Ar | ↑ ↑ . ↑ #1145p ↑ . ↑ #505 ↑ ↑ ↑ ↑ #1250p . ↑
+#332 ↓ ↓ #1212 ↓ ⊕541p . ↓ ↓ ↓ ⊕135p ‖130p ↓ . ↓ ↓ . | Ar Raleigh, N.C. {▲} Lv | 500p ↑ . ↑ 930p ↑ . ↑ 245 ↑ ↑ ↑ ↑ 1030 . ↑
+400 ↓ ↓ 1230 ↓ 630p . ↓ ↓ ↓ ↳ 215p ↓ . ↓ ↓ . | Lv Raleigh, N.C. {▲} Ar | #433p ↑ . ↑ ⊕913p ↑ . ↑ #220 ↑ ↑ ↑ ↑ #1008 . ↑
+535 ↓ ↓ 206 ↓ 809p . ↓ ↓ ↓ . 354p ↓ . ↓ ↓ . | Fayetteville {▲} | 255p ↑ . ↑ 735p ↑ . ↑ 1244 ↑ ↑ ↑ ↑ 830 . ↑
+‖609 ↓ ↓ #240 ↓ #844p . ↓ ↓ ↓ . #429p ↓ . ↓ ↓ . | Ar Raeford, N.C. {▲} Lv | 220p ↑ . ↑ 700p ↑ . ↑ 1210 ↑ ↑ ↑ ↑ 755 . ↑
+640 ↓ ↓ 255 ↓ 855p . ↓ ↓ ↓ . 440p ↓ . ↓ ↓ . | Lv Raeford, N.C. {▲} Ar | ‖140p ↑ . ↑ ‖628p ↑ . ↑ #1158p ↑ ↑ ↑ ↑ ‖719 . ↑
+749 ↓ ↓ 358 ↓ 1004p . ↓ ↓ ↓ . 549p ↓ . ↓ ↓ . | Ar Bennettsville, S.C. {▲} Lv | 1231p ↑ . ↑ 519p ↑ . ↑ 1055p ↑ ↑ ↑ ↑ 610 . ↑
+749 ↓ ↓ 358 ↓ 1004p . ↓ ↓ ↓ . 549p ↓ . ↓ ↓ . | Lv Bennettsville, S.C. {▲} Ar | 1231p ↑ . ↑ 519p ↑ . ↑ #1040p ↑ ↑ ↑ ↑ 610 . ↑
+815 ↓ ↓ 423 ↓ 1029p . ↓ ↓ ↓ . ↓ ↓ . ↓ ↓ . | Cheraw {▲} | 1205p ↑ . ↑ ↑ ↑ . ↑ 1015p ↑ ↑ ↑ ↑ 545 . ↑
+#945 ↓ ↓ #552 ↓ #1158p . ↓ ↓ ↓ . #738p ↓ . ↓ ↓ . | Ar Camden {▲} Lv | 1020 ↑ . ↑ 330p ↑ . ↑ 845p ↑ ↑ ↑ ↑ 405 . ↑
+955 ↓ ↓ 605 ↓ 1210 . ↓ ↓ ↓ . 750p ↓ . ↓ ↓ . | Lv Camden {▲} Ar | 1020 ↑ . ↑ 330p ↑ . ↑ 840p ↑ ↑ ↑ ↑ 405 . ↑
+#1050 ↓ ↓ ‖700 ↓ #100 . ↓ ↓ ↓ . #845p ↓ . ↓ ↓ . | Ar Columbia {▲} Lv | 925 ↑ . ↑ 235p ↑ . ↑ 745p ↑ ↑ ↑ ↑ 315 . ↑
+1110 ↓ ↓ 730 ↓ 140 . ↓ ↓ ↓ . 900p ↓ . ↓ ↓ . | Lv Columbia {▲} Ar | ‖855 ↑ . ↑ #216p ↑ . ↑ ‖700p ↑ ↑ ↑ ↑ #244 . ↑
+#121p ↓ ↓ #941 ↓ #339 . ↓ ↓ ↓ . ↓ ↓ . ↓ ↓ . | Ar Greenwood {▲} Lv | ↑ ↑ . ↑ 1205p ↑ . ↑ 449p ↑ ↑ ↑ ↑ 1245 . ↑
+136p ↓ ↓ 952 ↓ 350 . ↓ ↓ ↓ . ↓ ↓ . ↓ ↓ . | Lv Greenwood {▲} Ar | ↑ ↑ . ↑ ‖1137 ↑ . ↑ #436p ↑ ↑ ↑ ↑ #1229 . ↑
+---
+↓ 228p ↓ ↓ ↓ ↓ . ↓ ↓ ↓ . ↓ ↓ . ↓ ↓ . | Ar Anderson, S.C. {▲} Lv | ↑ ↑ . ↑ ↑ ↑ . 235p ↑ ↑ ↑ ↑ ↑ ↑ . ↑
+↓ 228p ↓ ↓ ↓ ↓ . ↓ ↓ ↓ . ↓ ↓ . ↓ ↓ . | Lv Anderson, S.C. {▲} Ar | ↑ ↑ . ↑ ↑ ↑ . 235p ↑ ↑ ↑ ↑ ↑ ↑ . ↑
+#357p #413p ↓ ‖1213p ↓ #611 . ↓ ↓ ↓ . #112 ↓ . ↓ ↓ . | Ar Athens, Ga. {▲} Lv | 430 ↑ . ↑ 916 ↑ . 1250p 215p ↑ ↑ ↑ ↑ 1015p . ↑
+410p 428p ↓ 1245p ↓ 625 . ↓ ↓ ↓ . 125 ↓ . ↓ ↓ . | Lv Athens, Ga. {▲, ‖} Ar | #420 ↑ . ↑ #905 ↑ . 1020p #205p ↑ ↑ ↑ ↑ #1005p . ↑
+‖615p ‖633p 500p #250p ‖1150 ‖830 . #905 ‖705 145 . #330 #231 . 1158p #900p . | Ar Atlanta, Ga. {▲} Lv | *215 230 . φ645 700 900 . 1015 φ1200p φ100p φ200p φ400p φ700p φ800p . φ1130p
+---
+730p 730p 500p 315p 1159 830 . 1000 830 . . ↓ ↓ . 1159p ↓ . | Lv Atlanta {(11)} Ar | #200 #230 . ‖520 ‖520 ↑ . . 1155 . ‖120p #255p ‖510p ‖710p . #1100p
+1115p 1115p 850p 710p 355p 1220p . 150p 1220p . . ↓ ↓ . 335 ↓ . | Ar Columbus {(11)} Lv | 1000p 1000p . 145 145 ↑ . . 800 . 930 1115 115p 315p . 700p
+---
+630p 645p 630p 300p 1245p 930 . 930 745 . . 400 400 . ↓ 1130p . | Lv Atlanta, Ga. {(8)} Ar | #100 #100 . ‖529 ‖529 ‖722 . . ‖1053 . ‖100p ↑ 657p ‖657p . #952p
+930p 1055p 930p 615p 500p 1245p . 1245p 1201 . . 800 800 . ↓ 310 . | Ar Birmingham, Ala. {(8)} Lv | 700p 700p . 1130p 1130p 130 . . 430 . 800 ↑ 1245p 1245p . 330p
+---
+835p 835p . 415p 100p 1000 . 1000 745 . . 410 410 . 1159p . . | Lv Atlanta, Ga. {(11)} Ar | #200 #200 . ‖420 ‖420 840 . . . . . ‖235p #650p ‖650p . #1100p
+105 105 . 925p 555p 315p . 315p 1240p . . 905 905 . 425 . . | Ar Montgomery, Ala. | 720p 720p . 950p 950p 205 . . . . . 740 1135 1135 . 350p
+503 503 . 131 1026p 730p . 730p 511p . . 121p 121p . 856 . . | Ar Flomaton {(11)} Lv | 249p 249p . 534p 534p 954p . . . . . 324 719 719 . 1114
+---
+530 530 . ↓ ↓ 745p . 745p 525p . . 135p 135p . ↓ . . | Lv Flomaton, Ala. {(11)} Ar | 220p 220p . 520p 520p 920p . . . . . ↑ ↑ ↑ . 1105
+630 630 . ↓ ↓ 905p . 905p 645p . . 255p 255p . ↓ . . | Ar Pensacola, Fla. {(11)} Lv | 100p 100p . 400p 400p 800p . . . . . ↑ ↑ ↑ . 945
+---
+514 514 . 142 1037p . . . 522p . . 147p 147p . 907 . . | Lv Flomaton, Ala. Ar | 238p 238p . 508p 508p 943p . . . . . 313 653 653 . 1103
+655 655 . 325 1220 . . . 710p . . 335p 335p . 1055 . . | Ar Mobile, Ala. Lv | 1250p 1250p . 320p 320p 755p . . . . . 130 510 510 . 915
+1235p 1235p . 845 520 . . . 1250 . . 905p 905p . 440p . . | Ar New Orleans {(11)} Lv | 705 705 . 950 950 210p . . . . . 800p 1159p 1159p . 340
+[note] MISPRINT? Table 519, 3rd column read down (Dly PM): Lv Danville 11 18 is printed earlier than Ar Danville 11 45; kept as printed.
+[note] MISPRINT? Table 519, 8th column read up (Dly PM): Lv Athens is printed 10 20 bold after Lv Atlanta 10 15 light; kept as printed.
+[note] Table 519, 6th column read down (Dly AM), Ar Atlanta: the sign in 8‖30 is printed like the letter b.
+[note] MISPRINT? Table 519, 5th column read down (Dly PM): Ar Winston-Salem 10⊕47 is printed earlier than Lv Greensboro 10 55; kept as printed.
+[note] MISPRINT? Table 519, 9th column read down (Dly AM): Ar Birmingham 12 01 is printed light after Lv Atlanta 7 45; 12 01 PM would be expected.
