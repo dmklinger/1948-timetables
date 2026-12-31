@@ -1,0 +1,209 @@
+format: 2
+page: bus_0328
+printed: 324
+kind: timetable
+company: Swanson Bus Lines
+text: C. O. Swanson, President; C. D Nellis, Traffic Manager; Aberdeen, South Dakota; Central Standard Time
+
+[signs]
+(1) = Swanson Bus Line.
+(2) = Rapid City Lines.
+(3) = Black Hills Line.
+(4) = Jack Rabbit Lines.
+(5) = Northwest Greyhound.
+(6) = Intermountain Transportation Co.
+(7) = Overland Greyhound.
+(8) = Inter-City Bus Lines.
+(9) = Center Service Bus Lines.
+(10) = Capitol Stages.
+(11) = Interstate Transit Lines.
+A = Arrow Coach Lines.
+B = Burlington.
+G = Northland Greyhound.
+H = Via Hot Springs.
+O = Via Oakes.
+♟ = Temporarily discontinued account road conditions.
+ITL = ? not explained (Interstate Transit Lines is mark (11))
+f = ? not explained
+
+[note] A. M. time (12 00 midnight to 11 59 noon) is shown in light face type. P. M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[skipped] map of Swanson Bus Lines and connecting lines (Northland Greyhound, Palace City, Jack Rabbit, Rapid City, Black Hill Lines)
+
+[table 879] Aberdeen-Ellendale-Edgeley-Jamestown
+at: 0.04 0.11 0.265 0.245
+date: 1948-06-01
+clock: Central
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM PM | ^ 879 | PM AM
+445p 1115p | lv Aberdeen, S.D. ar | 1230p 1230
+f f | Gage | f f
+510p 1140p | Westport | 1205p 1205
+525p 1155p | Barnard | 1150 1150p
+535p 1205 | Frederick | 1135 1135p
+f f | Winship, S.D. | f f
+600p 1230 | Ellendale, N.D. | 1120 1120p
+620p 1250 | Monango | 1055 1055p
+645p 115 | Edgeley | 1040 1040p
+700p 130 | Nortonville Cor. | 1015 1015p
+720p 150 | Millarton Cor. | 1000 1000p
+800p 230 | ar Jamestown, S.D lv | 950 950p
+
+[note] MISPRINT? Table 879: the last station is printed "Jamestown, S.D", meant Jamestown, N.D.
+
+[table 879A] Aberdeen-Ellendale-Oakes-Valley City
+at: 0.27 0.11 0.50 0.245
+date: 1948-05-01
+clock: Central
+cols: - | -
+days: Dly | Dly
+note #1,#2 = Service Temporarily Discontinued
+AM | ^ 879A | PM
+. | lv Aberdeen, S.D. ar | .
+. | Gage | .
+. | Westport | .
+. | Barnard | .
+. | Frederick | .
+. | Winship, S.D. | .
+. | Ellendale, N.D. | .
+. | Silverleaf | .
+. | Guelph | .
+. | Ludden | .
+. | Oakes | .
+. | Verona | .
+. | No. La Moure Store | .
+. | Hastings Cor. | .
+. | ar Valley City, N.D. lv | .
+
+[table 879B] Watertown-Redfield-Huron
+at: 0.04 0.255 0.265 0.405
+date: 1948-05-01
+clock: Central
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM PM | ^ 879B | AM PM
+750p 1201p | lv Watertown, S.D. ar | 1145 500p
+800p 1225p | Henry | 1120 435p
+f f | Elrod Cor. | f f
+830p 1250p | Clark | 1045 400p
+f f | Raymond | f f
+900p 120p | Doland | 1025 340p
+925p 135p | Frankfort | 1000 315p
+930p 200p | ar Redfield lv | 945 300p
+940p 200p | lv Redfield ar | 930 300p
+f f | Tulare | 910 240p
+f f | Bonilla | 855 f
+1035p 245p | Wolsey Cor. | 845 215p
+1040p 250p | Wolsey | 835 210p
+1055p 310p | ar Huron, S.D. lv | 800 145p
+
+[table 879C] Aberdeen-Redfield-Watertown
+at: 0.27 0.255 0.50 0.405
+date: 1948-05-01
+clock: Central
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ 879C | PM PM
+1245p 700 | lv Aberdeen, S.D. ar | 415p 1030p
+f f | Warner Cor. | f f
+f 725 | Mellette Cor. | 340p 1005p
+f f | Ashton Cor. | f f
+200p 755 | ar Redfield lv | 300p 940p
+300p 945 | lv Redfield ar | 200p 930p
+315p 1000 | Frankfort | 135p 925p
+340p 1025 | Doland | 120p 900p
+f f | Raymond | f f
+400p 1045 | Clark | 1250p 830p
+f f | Elrod Cor. | f f
+435p 1120 | Henry | 1225p 800p
+500p 1145 | ar Watertown, S.D. lv | 1201p 750p
+
+[table 880] Aberdeen-Herried
+at: 0.04 0.42 0.50 0.51
+date: 1948-06-01
+clock: Central
+cols: - | - -
+days: Dly | Dly Sun
+PM | ^ 880 | AM AM
+500p | lv Aberdeen, S.D. {fare_.00/3.20} ar | 1015 1115
+610p | Leola {fare_1.30/1.90} | 900 1030
+650p | Newtown {fare_2.00/1.20} | 825 955
+725p | Eureka {fare_2.40/.85} | 800 930
+805p | Mound City {fare_3.10/.25} | 720 850
+815p | ar Herried, S.D. {fare_3.20/.00} lv | 700 830
+
+[table 881] Aberdeen-Redfield-Huron
+at: 0.04 0.525 0.50 0.645
+date: 1948-05-01
+clock: Central
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ 881 | AM PM PM
+830p 1245p 645 | lv Aberdeen, S.D. ar | 1040 415p 1030p
+f f f | Warner Cor. | f f f
+900p 115p 715 | Mellette Cor. | 1005 340p 1005p
+f f f | Ashton Cor. | f f f
+940p 200p 745 | ar Redfield lv | 935 300p 940p
+940p 200p 745 | lv Redfield ar | 930 300p 925p
+f 220p f | Tulare | 910 240p 905p
+f f f | Bonilla | 855 f f
+1035p 240p 845 | Wolsey Cor. | 845 215p 840p
+1040p 245p 850 | Wolsey | 835 210p 835p
+1055p 310p 925 | ar Huron, S.D. lv | 800 145p 810p
+
+[table 881A] Fargo-Valley City-Jamestown-Aberdeen-Watertown-Huron-Mitchell-Sioux Falls-Yankton-Norfolk-Omaha
+at: 0.50 0.42 0.97 0.815
+date: 1948-05-01
+clock: Central
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ 881A | PM PM AM
+. 715p 715 | lv Fargo, N.D. ar | 1210p 1130p .
+. ↓ ↓ | Jamestown | ↑ ↑ .
+. 843p 841 | lv Valley City ar | 1037 1020p .
+. 950p 950 | lv Jamestown {(1)} ar | 230 800p .
+. 1000p 1000 | Millarton Cor. | 150 f .
+. 1015p 1015 | Nortonville Cor. | 130 f .
+. 1040p 1040 | Edgeley | 115 645p .
+. 1055p 1055 | Monango | 1250 615p .
+. 1120p 1120 | Ellendale, N.D. | 1230 600p .
+. 1135p 1135 | Frederick, S.D. | 1205 535p .
+. 1150p 1150 | Barnard | 1155p 525p .
+. 1205 1205p | Westport | 1140p 510p .
+. 1230 1230p | ar Aberdeen {(1)} lv | 1115p 445p .
+---
+830p 645 100p | lv Aberdeen {(1)} ar | 1030p 415p 1040
+f f f | Warner Cor. | f f f
+900p 715 115p | Mellette Cor. | 1005p 340p 1005
+f f f | Ashton Cor. | f f f
+940p 745 200p | ar Redfield {(1)} lv | 940p 300p 935
+---
+. 945 300p | lv Redfield {(1)} ar | . 200p 930
+. 1145 510p | ar Watertown {(1)} lv | . 1201p 740
+---
+940p 745 200p | lv Redfield {(1)} ar | 925p 300p 930
+f f f | Tulare | 905p 240p 910
+f f f | Bonilla | f f 855
+1035p 845 245p | ar Wolsey Cor. lv | 840p 215p 845
+1040p 850 250p | Wolsey | 835p 210p 835
+1055p 925 310p | ar Huron, S.D. {(1)} lv | 810p 145p 800
+---
+. 930 520p | lv Huron, S.D. {(4)} ar | 730p 1105 .
+. 1130 720p | lv Brookings lv | 535p 910 .
+. 1255p 900p | ar Sioux Falls {(4)} lv | 400p 730 .
+---
+. 930 445p | lv Huron, S.D. {(4)} ar | 805p 145p .
+. 1105 640p | lv Mitchell lv | 640p 1215p .
+. 115p 835p | ar Sioux Falls {(4)} lv | 430p 1000 .
+---
+. 930 . | lv Huron, S.D. {(4)} ar | 805p . .
+. 1155 . | lv Mitchell {(4)} | 640p . .
+. 215p . | Yankton, S.D. {(4)} | 345p . .
+. 455p . | Norfolk, Nebr. {(8)} | 1240p . .
+. 715p . | Columbus {(9)} | 1000 . .
+. 1040p . | ar Lincoln, Nebr. {(10)} | . . .
+---
+A ITL ITL | ^ | ITL ITL A
+915p 100p 530p | lv Sioux Falls, S.D. ar | 335p 920 200p
+1215 320p 750p | ar Sioux City, Ia. lv | 115p 700 1100
+340 715p 1145p | ar Omaha, Nebr. lv | 930 145 800

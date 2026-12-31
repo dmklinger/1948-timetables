@@ -1,0 +1,255 @@
+format: 2
+page: bus_0290
+printed: 286
+kind: timetable
+company: Northwest Greyhound Lines, Inc.
+text: International Baggage Regulations: refer to pages 30 for important customs regulations
+text: All Times Shown are Standard Time
+
+[signs]
+Dly = Daily.
+SH = Sundays and Holidays only.
+▲ = Agency stations to which baggage may be checked.
+# = ? not explained (rest stop)
+‖ = ? not explained (lunch stop)
+f = Flag stop.
+↓ = ? not explained (arrow: passes without stopping)
+↑ = ? not explained (arrow: passes without stopping)
+PT = ? not explained (Pacific time)
+MT = ? not explained (Mountain time)
+CT = ? not explained (Central time)
+
+
+[table 637] Seattle-Yakima-Wenatchee-Coulee Dam
+at: 0.04 0.12 0.50 0.28
+date: 1948-06-23
+clock: Standard time, as printed
+cols: - - | - -
+days: Dly Dly | Dly Dly
+AM AM | ^ READ DOWN / READ UP | PM AM
+1245 1230p | lv ▲Seattle, Wash. ar | 555p 540
+140 150p | lv ▲Yakima ar | 500p 500
+410 300p | lv ▲Ellensburg ar | 245p 225
+815 615p | lv ▲Wenatchee ar | 225p 1120p
+↓ 730p | lv ▲Ephrata ar | 1235p ↑
+1010 820p | Coulee Dam Jct. | 1138 923p
+↓ ↓ | ▲Almira | ↑ ↑
+1100 910p | ar Coulee Dam, Wash. lv | 1045 830p
+
+[note] MISPRINT? Table 637, second column read down: headed A M, but all its times are printed bold (P M), 12 30 to 9 10.
+
+[table 637A] Spokane-Coulee Dam
+at: 0.04 0.28 0.50 0.37
+date: 1948-06-23
+clock: Standard time, as printed
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ READ DOWN / READ UP | PM PM PM
+545p 1000 800 | lv ▲Spokane, Wash. ar | 150p 540p 1159p
+720p 1135 935 | ar ▲Wilbur ar | 1215p 405p 1025p
+740p 1155 953 | ar ▲Almira lv | 1158 348p 1008p
+↓ ↓ ↓ | Coulee Dam Jct. | ↑ ↑ ↑
+820p 1240p 1038 | ar ▲Coulee Dam, Wash. lv | 1110 300p 920p
+
+[table 638] Portland-Vancouver-Yakima-Spokane
+at: 0.04 0.37 0.50 0.79
+date: 1948-06-23
+clock: Standard time; the columns marked X in Daylight Saving Time
+cols: - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+X = Daylight Saving Time.
+△ = No local service.
+AM XPM PM PM AM | ^ READ DOWN / READ UP | XAM PM XPM PM PM AM
+1245 515p 500p 1215p 700 | lv ▲Portland, Ore. △ ar | 1035 120p 605p 640p 1110p 530
+115 550p 530p 1245p 730 | Vancouver, Wash. △ | 1010 1255p 540p 615p 1045p 506
+125 600p f 1255p 741 | Ellsworth | 957 1245p 527p 605p 1035p 458
+130 605p f 100p 747 | Fishers | 951 1240p 521p 600p 1030p 453
+140 617p 555p 110p 800 | ▲Camas | 940 1230p 510p 550p 1020p 443
+148 625p 603p 117p 810 | ar ▲Washougal lv | 930 1220p 500p 540p 1010p 435
+159 636p f 129p 821 | Mt. Pleasant | 917 1209p X 529p 1001p 425
+209 646p f 139p 831 | Prindle | 906 1158 . 519p 415p 415
+226 705p 641p 156p 849 | ▲No. Bonneville | 845 1140 . 500p 934p 358
+233 715p 648p 203p 857 | ar ▲Stevenson lv | 835 1131 . 452p 925p 350
+f 720p f f f | Carson Jct. | 826 f . f f f
+↓ ↓ ↓ ↓ ↓ | St. Martins Spgs. | ↑ ↑ . ↑ ↑ ↑
+300 749p f 230p 925 | Underwood | 756 1104 . 425p 859p 324
+#305 755p #720p #235p #930 | ar Binger lv | 750 1100 . 420p 855p 320
+---
+↓ 800p ↓ ↓ ↓ | ar White Salmon lv | 745 ↑ . ↑ ↑ ↑
+---
+315 X 740p 245p 940 | lv Binger ar | X #1045 . #405p #845p #305
+330 . 800p 305p 1000 | Lyle, Wash. | . 1025 . 345p 825p 245
+↓ . 740p 245p 940 | lv The Dalles, Ore. ar | . 1040 . 400p 840p ↑
+---
+#430 . #900p #405p ‖1103 | ar ▲Goldendale, Wash. lv | . #925 . #245p #725p 135
+552 . 1023p 528p 1248p | ar ▲Toppenish lv | . 800 . 120p 600p 1225
+---
+610 . 1125p 610p 145p | lv ▲Toppenish ar | . 742 . 1235p 545p 1022p
+650 . 1200 655p 230p | ▲Sunnyside | . 700 . 1150 505p 945p
+705 . 1212 710p 245p | ▲Grandview | . 643 . 1130 445p 928p
+720 . 1225 725p 300p | ar ▲Prosser lv | . 630 . 1115 430p 915p
+---
+↓ . ↓ ↓ ↓ | Buena | . 745 . f f 1212
+608 . f f f | ▲Wapato | . 740 . 1255p 540p ↑
+612 . 1045p 550p 115p | Donald | . 733 . 1248p 533p 1201
+‖630 . #1105p ‖610p 135p | ar ▲Yakima lv | . 715 . 1230p 515p 1145p
+700 140 1120p 640p 150p | lv ▲Yakima ar | 500 #655 500p ‖1155 #500p 1120p
+755 235 1215 735p 245p | ar ▲Ellensburg lv | 405 600 405p 1100 405p 1025p
+800 410 1225 745p 305p | lv ▲Ellensburg ar | 225 ‖525 #245p 1045 #325p #1010p
+. 620 . ↓ 545p | ar ▲Wenatchee lv | 1215 1215 1215p ↑ 1215p ↑
+940 555 207 ↓ 440p | ar ▲Ephrata ar | ↑ 342 1235p 905 1235p ↑
+↓ ↓ ↓ ↓ 910p | ar ▲Coulee Dam lv | 830p ↑ 1045 ↑ 1045 ↑
+100p 940 520 1150p 830p | ar ▲Spokane, Wash. lv | . 1215 . 545 1045 600p
+
+[note] MISPRINT? Table 638, fifth column read up: Prindle printed 4 15 P M between No. Bonneville 9 34 and Mt. Pleasant 10 01.
+
+[table 638A] Seattle-Port Angeles-Forks-Neah Bay
+at: 0.04 0.60 0.50 0.81
+date: 1948-06-23
+clock: Daylight Saving Time (DST)
+cols: - - - - - - | - - - - - -
+days: SH Dly Dly Dly Dly Dly | Dly Dly Dly Dly SH Dly
+♦ = On call service.
+△ = No local service.
+note #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12 = DST
+PM PM PM PM PM AM | ^ READ DOWN / READ UP | AM AM PM PM PM PM
+915p 620p 415p 315p 115p 845 | 0 lv ▲Seattle, Wash. ar | 955 1125 235p 720p 825p 1020p
+1000p 700p 500p 400p 150p 930 | 16 Edmonds | 920 1050 200p 645p 750p 945p
+---
+1115p 820p 620p 520p 310p 1050 | 33 lv Port Ludlow ar | 800 930 1245p 530p 630p 830p
+1133p 835p 635p 535p 325p 1105 | 43 Chimacum △ | 730 850 1205p 450p 605p 755p
+1145p 850p 650p 550p 350p 1120 | 47 Four Corners | 725 840 1155 440p 555p 745p
+1155p 905p 705p 605p 400p 1135 | 54 ar ▲Port Townsend lv | 715 830 1145 430p 545p 735p
+---
+. 820p . 520p 310p 1050 | 54 lv Port Ludlow ar | . 930 1245p 530p . 830p
+. 903p . 548p 338p 1117 | 53 Maynard | . 845 1205p 450p . 740p
+. 918p . 607p 357p 1140 | 64 Blyn | . 827 1145 430p . 722p
+. 935p . 623p 413p 1202p | 72 Sequim | . 815 1135 420p . 710p
+. ♦ . . . 1213p | 76 Carlsborg | . 757 . . . 657p
+. 1005p . 655p 445p 1240p | 88 ar Port Angeles lv | . 730 1100 345p . 630p
+---
+. . . . . 245p | 88 lv ▲Port Angeles ar | . . 1020 . . .
+. . . . . 310p | 103 Lake Sutherland | . . 955 . . .
+. . . . . 325p | 108 Lake Current | . . 940 . . .
+. . . . . 330p | 115 Ovington Road | . . 930 . . .
+---
+. . . . . 430p | 146 ar ▲Forks lv | . . 830 . . .
+---
+. . . . . 200p | 88 lv ▲Port Angeles ar | . . 1055 . . .
+. . . . . 400p | 141 Clallam Bay △ | . . 900 . . .
+. . . . . 500p | 163 ar Neah Bay, Wash. lv | . . 800 . . .
+
+[table 639] Seattle-Spokane-Calgary-Edmonton
+at: 0.50 0.12 0.96 0.47
+date: 1948-06-23
+clock: Pacific; Mountain from Macleod to Regina; Central at Winnipeg
+cols: - - - - | - - -
+days: Dly Dly Dly Dly | Dly Dly Dly
+X = Western Canadian Greyhound Lines.
+⤶ = ? not explained (curved arrow leading from this column into the one to the left, at Spokane)
+PM AM AM AM | ^ READ DOWN / READ UP | PM PM AM
+415p 945 730 1245 | lv ▲Seattle, Wash. (PT) ar | 1110p 1159p 940
+615p 1215p 1215p 1215 | lv ▲Wenatchee, Wash. ar | 545p 1120p 330p
+1215p 1245 1245 500p | lv ▲Portland, Ore. ar | 530 530 120p
+640p 700 1040 1120p | lv ▲Yakima, Wash. ar | 1120p 1120p 715
+745p 115p 1159 410 | lv ▲Ellensburg ar | ↑ 900p 525
+1150p 540p 515p 940 | ar ▲Spokane, Wash. lv | 100p 430p 1215
+115 600p ⤶ 1045 | 0 lv ▲Spokane, Wash. ar | 1150 350p 1145p
+210 705p . ↓ | 34 ar ▲Coeur d'Alene, Ida. lv | 1055 250p ↑
+---
+↓ ↓ . 1205p | 48 ar ▲Newport lv | ↑ ↑ 1035p
+---
+#335 #825p . ‖115p | 79 ▲Sandpoint | #940 #145p #945p
+f f . 136p | 91 Samuels | f 118p 915p
+410 900p . 151p | 102 Naples | 850 103p 900p
+‖430 920p . 210p | 113 ar ▲Bonner's Ferry lv | ‖830 ‖1245p #840p
+555 1015p . 305p | 145 ar ▲Eastport, Ida. lv | 715 1130 730p
+---
+630 1100p . 345p | 147 lv Kingsgate, B.C. {X} ar | 505 1100 ‖645p
+‖815 1249 . 534p | 214 ar Cranbrook {X} ar | 326 918 #453p
+#1100 305 . 750p | 227 ar Fernie, B.C. (PT) {X} ar | 110 623 216p
+450p 820 . 125 | 395 ar Macleod, Alta. (MT) {X} lv | 1005p 328 1115
+---
+600p 840 . 200 | 395 lv Macleod, Alta. {X} ar | 935p 305 1050
+920p 1159 . 530 | 500 ar Calgary {X} lv | 615p 1145p 730
+1215 140p . 730 | 500 lv Calgary {X} ar | 155p 715p 610
+610 725p . 115p | 700 ar Edmonton {X} lv | 730 105p 1215
+---
+620p 845 . 145 | 395 lv Macleod {X} ar | 945p 245 1045
+#720p #945 . #245 | 428 ar Lethbridge {X} lv | 845p 150 945
+‖1045p 130p . ‖605 | 538 ar Medicine Hat, Alta. {X} lv | 510p 1035p 625
+355 ‖635p . ‖1118 | 693 Swift Current, Sask. {X} | 1220p 525p 120
+#740 1035p . #315p | 814 Moose Jaw {X} | 820 140p 930p
+900 #1155p . 440p | 860 ar Regina, Sask. (MT) {X} lv | 700 1201p 800p
+. 220p . . | 1262 ar Winnipeg, Man. (CT) {X} lv | 430p . .
+
+[table 640] Seattle-Portland-Yakima-Wenatchee-Spokane-Butte-St. Louis
+at: 0.50 0.47 0.96 0.81
+date: 1948-06-23
+clock: Standard time; Mountain from Kellogg
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+S = Southwestern Greyhound Lines.
+U = Intermountain Transp. Lines.
+N = Northland Greyhound Lines.
+B = Burlington Transp. Co.
+♦ = No local service in Montana.
+* = Connections at Laurel.
+I = Overland Greyhound Lines.
+X = Western Canadian Greyhound Lines.
+E = Express service, stops only when seats are available.
+L = Limited service.
+AM PM PM AM | ^ READ DOWN / READ UP | PM AM PM PM
+1245 930p 415p 945 | lv ▲Seattle, Wash. ar | 1159p 940 1240p 620p
+. 1215 615p 1215p | lv ▲Wenatchee ar | . 620 . 545p
+. 500p 1215p . | lv ▲Portland, Ore. ar | . 120p 640p 1110p
+140 1120p 640p 1040 | lv ▲Yakima, Wash. ar | 1025p 655 ‖1155 #500p
+410 1255 745p 115p | lv ▲Ellensburg ar | #900p ‖525 #940 #325p
+‖940 ‖500 1150p ‖540p | ar ▲Spokane, Wash. lv | 430p 1215 530 1045
+---
+1030 600 1245 645p | lv ▲Spokane, Wash. ar | #350p #1100p ‖450 #930
+1130 655 140 745p | ▲Coeur d'Alene, Ida. (PT) | E 1000p 355 E
+‖215p 900 #400 1000p | ▲Kellogg (MT) | 245p 945p 340 820
+235p #930 420 1020p | ar ▲Wallace lv | #225p #925p 310 #800
+300p 955 436 1039p | ▲Mullan, Ida. | 156p 856p 253 733
+345p 1112 L 1144p | De Borgia, Mont. | E 811p 144 E
+420p 1137 L 1210 | ▲St. Regis | ‖1245p #745p f E
+443p 1157 621 1230 | ▲Superior | 1153 658p 1258 525
+530p 1243p 705 112 | ▲Alberton | 1110 614p 1214 445
+#615p ‖130p ‖750 #155 | ▲Missoula | 1030 530p 1130p 405
+‖1010p ‖505p ‖1145 ‖525 | ar ▲Butte, Mont. lv | 700 130p 745p 1245
+---
+1250 745p 325p 755 | lv Butte, Mont. {U} ar | 540 1120 245p 1030p
+605 1255 900p 130p | ar Idaho Falls, Ida. {U} lv | 1230 600 900 445p
+1242p 655 325 845p | ar Ogden, Utah {I} lv | 620p 1140p 210 1010
+---
+200p 825 440 1000p | ar Salt Lake City {I} lv | 500p 1030p 100 900
+---
+135p 805 335 1050p | lv Ogden, Utah {I} ar | 620p 855p . 730
+150 830p 435p 1120 | Cheyenne, Wyo. {I} lv | 545 800 1140 715p
+515 1155p 755p 245p | ar Denver, Colo. {I} lv | 1030p 400 800 300p
+1030 100 1030p 430p | lv Denver, Colo. {I} ar | 630p 311 653 218p
+525 926p 600p 1223p | Kansas City, Mo. {I} lv | 1230 945 130p 915p
+258p 535 238 954p | ar St. Louis, Mo. {S} lv | 515p 1140p 500 1235p
+---
+1100p 545p 1230p 615 | lv Butte, Mont. {N} ar | ‖605 ‖1240p ‖655p ‖1155p
+‖455 #1150p ‖630p ‖1220p | ar Billings {N} lv | 1159p 630 1245p 545p
+---
+700 200 800p 1225p | lv Billings {♦ B} ar | 515p 400 1055 515p
+720 220 820p ↓ | Laurel, Mont. {♦ B} | 455p 340 906 455p
+840 340 940p ↓ | ar Deaver, Wyo. {B} lv | 335p 220 900 335p
+---
+120p . 1125p ↓ | ar Cody, Wyo. {B} lv | 145p . 730 145p
+. . 835p ↓ | lv Cody, Wyo. {B} ar | 515p . . 515p
+---
+855 400 955p ↓ | lv Deaver {B} ar | 320p 210 . 320p
+1203p 703 105 ↓ | ar Thermopolis {B} lv | 1210p 1100p . 1210p
+355p 1045 425 ↓ | ar Casper {B} lv | 815 735p . 815
+415p 1130 440 ↓ | lv Casper {B} ar | 740 636p . 740
+855p 420p 910 234 | ar Cheyenne, Wyo. {B} lv | 330 215p . 330
+900p 500p 1015 335 | lv Cheyenne, Wyo. {B} ar | 250 1255p . 250
+1150p 755p 110p 605 | ar Denver, Colo. {B} lv | 1201 1000 . 1201
+---
+100 1030p 430p 1030 | lv Denver, Colo. {S} ar | 630p 653 . 630p
+926p 600p 1223p 525 | ar Kansas City, Mo. {S} lv | 1230 130p . 1230
+535 238 954p 258p | ar St. Louis, Mo. {S} lv | 515p 500 . 515p

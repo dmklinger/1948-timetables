@@ -1,0 +1,225 @@
+format: 2
+page: bus_0288
+printed: 284
+kind: timetable
+company: Valley Greyhound Lines, Inc.
+text: Eastern Standard Time
+text: 198 South High Street, Columbus, 15, Ohio
+
+[signs]
+Dly = Daily.
+◊ = Daily except Sundays and Holidays.
+○ = Via Ashville Sundays and Holidays.
+SH = Sundays and Holidays only.
+Sat = Sat. only.
+% = Trips through Rockbridge.
+▲ = ? not explained
+↓ = ? not explained (arrow: passes without stopping)
+
+[note] Holidays: New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas.
+[note] The places where the bus does not run or has ended are printed as dashed lines.
+
+
+[table 627] Columbus-Athens-Pomeroy
+at: 0.035 0.09 0.965 0.25
+date: 1948-06-15
+clock: Eastern
+reads: down
+cols: - - - - - - - - - - - - - - - - - - - - - -
+days: Dly ◊ Dly Dly Dly Dly Dly Dly Dly Sat Dly Dly Dly ◊ Dly ◊ Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM AM | ^ READ DOWN
+320 600 . 645 800 900 945 1100 1201p 100p 130p 230p 330p 430p 500p 515p 530p 615p 740p 845p 1015p 1215 | lv ▲Columbus, Ohio
+345 630 . 718 ↓ 932 1013 ↓ 1232p 132p 158p 302p 402p 502p 532p 550p ↓ 647p 812p 917p 1047p 1247 | Groveport
+350 . . 725 835 940 1020 1135 1240p 140p 205p 310p 410p 510p 540p . 605p 655p 820p 925p 1055p 1255 | Canal Winchester
+358 . . 735 845 950 1030 1145 1250p 150p 215p 320p 420p . 550p . 615p 705p 830p 935p 1105p 105 | Carroll
+415 . . 755 905 1010 1050 1205p 110p 210p 235p 340p 440p . 610p . 635p 725p 850p 955p 1125p 125 | ar ▲Lancaster
+---
+415 . . 755 905 1010 1050 1205p 110p . 235p 340p 440p . 610p . 635p . 850p 955p . 125 | lv ▲Lancaster
+↓ . . ↓ ↓ ↓ ↓ ↓ 125p . ↓ ↓ ↓ . 626p . ↓ . ↓ ↓ . ↓ | Sugar Grove
+429 . . 817 925 1030 1110 1225p 135p . 255p 400p 500p . 635p . 655p . 910p 1015p . 145 | Rockbridge
+432 . . 823 930 1035 1115 1230p 140p . 300p 405p 505p . 640p . 700p . 915p 1020p . 150 | Enterprise
+440 . . 830 940 1045 1125 1240p 150p . 310p 415p 515p . 650p . 710p . 925p 1030p . 200 | ▲Logan
+452 . . 845 955 . 1140 1255p . . 325p 430p 530p . . . 725p . 940p 1045p . 215 | Haydenville
+505 . . 900 1010 . 1155 110p . . 340p 445p 545p . . . 740p . 955p 1100p . 230 | ar ▲Nelsonville
+---
+505 . 715 900 1010 . 1155 110p . . 340p 445p 545p . . . 740p . 955p 1100p . 230 | lv ▲Nelsonville
+520 . 733 918 1028 . 1213p 128p . . 358p 503p 603p . . . 758p . 1013p 1118p . 248 | Chauncey
+530 . 745 930 1040 . 1225p 140p . . 410p 515p 615p . . . 810p . 1025p 1130p . 300 | ar ▲Athens
+---
+. . . 930 1040 . . 140p . . . . 615p . . . . . 1025p . . . | lv ▲Athens
+. . . 948 1100 . . 158p . . . . 633p . . . . . 1043p . . . | Jerseyville
+. . . 1020 1130 . . 230p . . . . 705p . . . . . 1115p . . . | ar ▲Pomeroy
+
+[table 627] Pomeroy-Athens-Columbus
+at: 0.035 0.25 0.965 0.415
+date: 1948-06-15
+clock: Eastern
+reads: down
+cols: - - - - - - - - - - - - - - - - - - - - - -
+days: ◊ ◊ Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ◊ SH Dly ◊ Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM | ^ READ DOWN
+. . . . 650 . . . 1100 . 1240p . . . 300p . . . . . 810p . | lv ▲Pomeroy, Ohio
+. . . . 722 . . . 1132 . 112p . . . 332p . . . . . 842p . | Jerseyville
+. . . . 745 . . . 1150 . 130p . . . 350p . . . . . 900p . | ▲Athens
+---
+. . 550 650 745 900 . 1045 1150 . 130p 230p . . 350p . 510p . 645p . 900p 1130p | lv Athens
+. . 602 702 757 912 . 1057 1202p . 142p 242p . . 402p . 522p . 657p . 912p 1142p | Chauncey
+. . 620 720 815 930 . 1115 1220p . 200p 300p . . 420p . 540p . 715p . 930p 1159p | ar ▲Nelsonville
+---
+. . 625 720 815 930 . 1115 1220p . 200p 300p . . 420p . 540p . 715p . 930p . | lv ▲Nelsonville
+. . 640 735 830 945 . 1130 1235p . 215p 315p . . 435p . 555p . 730p . 945p . | Haydenville
+. . 655 750 845 1000 1050 1145 1250p 155p 230p 330p . . 450p . 610p 655p 745p . 1000p . | ▲Logan
+. . 703 758 853 1008 1058 1153 1258p 203p 238p 338p . . 458p . 618p 703p 753p . 1006p . | Enterprise
+. . 708 803 858 1013 1103 1158 103p 208p 243p 343p . . 503p . 623p 708p 758p . 1010p . | Rockbridge
+. . 713 808 ↓ 1018 ↓ ↓ ↓ ↓ ↓ ↓ . . ↓ . 632p ↓ ↓ . ↓ . | Sugar Grove
+. . 730 825 920 1035 1125 1220p 125p 230p 305p 405p . . 525p . 645p 730p 820p . 1030p . | ar ▲Lancaster
+---
+625 . 730 825 920 1035 1125 1220p 125p 230p 305p 405p . 445p 525p . 645p 730p 820p 900p 1030p . | lv ▲Lancaster
+646 . 750 845 940 1055 1145 1240p 145p 250p 325p 425p . 505p 545p . 705p 750p 840p 920p 1047p . | Carroll
+700 . 800 855 950 1105 1155 1250p 155p 300p 335p 435p 510p 515p 555p . 715p 800p 850p 930p 1056p . | Canal Winchester
+↓ 653 807 903 ↓ 1112 1203p ↓ 202p 328p 342p ↓ 517p 522p ↓ 615p 722p 808p ↓ 938p 1101p . | Groveport
+730 730 840 935 1025 1145 1235p 125p 235p 340p 415p 510p 550p 555p 630p 650p 755p 840p 925p 1010p 1130p . | ar ▲Columbus, Ohio
+
+[skipped] two empty columns at the right of table 627 (Pomeroy-Columbus), the second headed ◊ AM without times
+
+[table 628] Columbus-Chillicothe
+at: 0.035 0.415 0.66 0.53
+date: 1948-06-15
+clock: Eastern
+reads: down
+cols: - - - - - - - - - - - - - - - - -
+days: ◊ ◊ ◊ Dly ◊ SH ◊ Dly Dly Dly Dly ◊ Dly Dly Dly Dly Dly
+AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM AM | ^ READ DOWN
+520 625 725 755 930 950 1100 1230p 200p 315p 415p 515p 515p 615p 815p 1000p 1215 | lv ▲Columbus, O.
+554 655 ↓ 832 1007 1027 1135 106p ↓ 352p 453p ↓ 553p 652p 853p 1035p 1257 | S. Bloomfield
+557 ↓ 802 835 ↓ 1031 1139 ↓ 238p ↓ 456p 558p ↓ 655p ↓ 1038p 1254 | Ashville
+601 700 . 840 1010 1035 1144 110p 245p 355p 501p . 600p 700p 900p 1045p 105 | Little Walnut
+610 710 . 850 1020 1045 1155 120p 255p 405p 510p . 610p 710p 910p 1055p 115 | ar ▲Circleville
+. 730 . 910 ↓ ↓ ↓ 140p ↓ 425p ↓ . 630p ↓ ↓ . 135 | Kingston
+. 735 . 915 ↓ ↓ ↓ 145p ↓ 430p ↓ . 635p ↓ ↓ . 140 | Kinnikinnick
+. ↓ . ↓ 1033 1058 1208p ↓ 308p ↓ 523p . ↓ 723p 923p . ↓ | Nash Corner
+. ↓ . ↓ 1040 1105 1215p ↓ 315p ↓ 530p . ↓ 730p 930p . ↓ | Riverview Park
+. 741 . 921 1046 1111 1221p 151p 321p 436p 536p . 641p 736p 936p . 146 | Hopetown
+. 750 . 930 1055 1120 1230p 200p 330p 445p 545p . 650p 745p 945p . 155 | ar ▲Chillicothe, O.
+
+[note] MISPRINT? Table 628, the last column read down (leaving Columbus 12 15 A M): S. Bloomfield 12 57, Ashville 12 54, Little Walnut 1 05; one of the first two is wrong.
+
+[table 628] Chillicothe-Columbus
+at: 0.035 0.53 0.66 0.645
+date: 1948-06-15
+clock: Eastern
+reads: down
+cols: - - - - - - - - - - - - - - - - - -
+days: ◊ ◊ Dly○ ◊ ◊ Dly Dly ◊ SH ◊ SH Dly Dly ◊ Dly Dly Dly Dly
+AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM | ^ READ DOWN
+. . 600 700 . 810 945 1115 1130 1245p . 220p 415p . 515p 630p 815p 1030p | lv ▲Chillicothe, O.
+. . 609 709 . 819 954 1124 1139 1255p . 229p 424p . 524p 639p 824p 1039p | Hopetown
+. . 615 ↓ . 825 ↓ 1130 1145 100p . ↓ 430p . ↓ ↓ 830p ↓ | Riverview Park
+. . 622 ↓ . 828 ↓ 1137 1152 107p . ↓ 437p . ↓ ↓ 837p ↓ | Nash Corner
+. . ↓ 715 . ↓ 1000 ↓ ↓ ↓ . 235p ↓ . 530p 645p ↓ 1045p | Kinnikinnick
+. . ↓ 720 . ↓ 1005 ↓ ↓ ↓ . 240p ↓ . 535p 650p ↓ 1050p | Kingston
+520 615 635 740 . 845 1025 1150 1205p 120p 120p 300p 450p . 555p 710p 850p 1110p | ar ▲Circleville
+528 624 645 750 . 855 1035 1200p 1215p 130p 130p 310p 500p . 605p 720p 900p 1120p | Little Walnut
+534 632 ↓ ↓ 805 859 1039 ↓ ↓ 135p 135p 314p ↓ 600p 610p ↓ 905p 1125p | Ashville
+531 ↓ 652 757 ↓ 902 1042 1207p 1222p 140p 140p 317p 507p ↓ 613p 724p 910p 1128p | So. Bloomfield
+615 715 730 835 850 940 1120 1245p 100p 220p 220p 355p 545p 645p 650p 800p 950p 1205 | ar ▲Columbus, O.
+
+[note] In table 628 read up the sign ○ (via Ashville Sundays and Holidays) stands beside AM at the head of the third column.
+[note] MISPRINT? Table 628 read up, first column (leaving Circleville 5 20 A M): Ashville 5 34 is followed by So. Bloomfield 5 31.
+
+[table 628A] Logan-New Lexington
+at: 0.035 0.645 0.49 0.70
+date: 1948-06-15
+clock: Eastern
+company: Elite Motor Bus Co.
+cols: - - - - - | - - - - -
+days: ♦ Dly Dly Dly # | Dly Dly Dly Dly ♦
+note #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = via Elite Motor Bus Co.
+♦ = Saturdays and days preceding Holidays.
+# = Daily except Sun. and Hol.
+[note] Table 628A, one-way fares (OW fare) from the upper terminus: read down, New Straitsville .50, New Lexington 1.00, Logan .00; read up, Logan 1.00, New Straitsville .50, New Lexington .00.
+PM PM PM AM AM | ^ DOWN / UP | AM AM PM PM PM
+600p 400p 1200p 910 700 | lv ▲Logan, Ohio ar | 900 1115 215p 615p 815p
+630p 430p 1230p 940 730 | New Straitsville | 830 1045 145p 545p 745p
+700p 500p 100p 1010 800 | ar New Lexington, Ohio lv | 800 1015 115p 515p 715p
+
+[table 629] Columbus-Buckeye Lake
+at: 0.035 0.70 0.49 0.81
+date: 1948-06-15
+clock: Eastern
+cols: 384 382 380 378 376 374 | 377 379 381 383 385 387
+days: Dly ♦ Dly □ Dly Dly | Dly Dly Dly □ Dly ♦
+□ = Saturdays, Sundays and Holidays.
+♦ = Fridays, Saturdays, Sundays and Hol.
+[note] The column numbers are headed Run Numbers.
+PM PM PM PM PM AM | ^ READ DOWN / READ UP | AM PM PM PM PM PM
+845p 700p 515p 230p 100p 900 | lv Columbus, Ohio ar | 825 1210p 410p 525p 825p 1155p
+910p 725p 545p 255p 125p 925 | Brice | 755 1145 345p 500p 800p 1130p
+925p 740p 600p 310p 140p 940 | Pickerington | 740 1130 330p 445p 745p 1115p
+937p 752p 612p 322p 152p 952 | Basil | 727 1118 318p 433p 733p 1103p
+940p 755p 615p 325p 155p 955 | Baltimore | 725 1115 315p 430p 730p 1100p
+950p 905p 625p 335p 205p 1005 | Thurston | 717 1105 305p 420p 720p 1050p
+1000p 815p 635p 345p 215p 1015 | Millersport | 708 1055 255p 410p 710p 1040p
+1010p 825p 645p 355p 225p 1025 | ar Buckeye Lake, Ohio lv | 700 1045 245p 400p 700p 1030p
+
+[note] MISPRINT? Table 629, run 382 at Thurston: printed 9 05 between Baltimore 7 55 and Millersport 8 15; 8 05 is surely meant.
+
+[table 630] Columbus-Pomeroy-Point Pleasant
+at: 0.665 0.42 0.97 0.55
+date: 1948-06-15
+clock: Eastern
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+G = Via Atlantic Greyhound Lines.
+PM AM AM | ^ DOWN / UP | PM PM PM
+330p 1100 800 | lv ▲Columbus, O. (ET) ar | 235p 630p 1130p
+440p 1205p 905 | lv ▲Lancaster ar | 125p 525p 1030p
+515p 1240p 940 | ▲Logan | 1250p 450p 1000p
+545p 110p 1010 | ▲Nelsonville | 1220p 420p 930p
+615p 140p 1040 | ▲Athens | 1150 350p 900p
+705p 230p 1130 | ar ▲Pomeroy, O. (ET) lv | 1100 300p 810p
+---
+750p 255p 1150 | lv Pomeroy, O. G (ET) ar | 955 112p 622p
+820p 325p 1220p | ar Pt. Pleasant, W. Va. lv | 912 1222p 542p
+842p 347p 1252p | ar Gallipolis, O. lv | 900 1210p 530p
+957p 502p 207p | ar Huntington G lv | 745 1055 415p
+
+[table 631] Lancaster-Washington C.H.
+at: 0.665 0.555 0.97 0.685
+date: 1948-06-15
+clock: Eastern
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ DOWN / UP | PM PM PM
+340p 110p 755 | lv Lancaster ar | 1250p 300p 540p
+350p 120p 805 | Delmont | 1240p 250p 530p
+400p 130p 815 | Amanda | 1230p 240p 520p
+420p 145p 835 | Stoutsville | 1215p 223p 505p
+440p 200p 855 | ar Circleville lv | 1200p 205p 450p
+---
+. . 900 | lv Circleville ar | 1200p . .
+. . 910 | Kinder Hook Rd. | 1150 . .
+. . 920 | Williamsport | 1140 . .
+. . 930 | Atlanta Rd. | 1130 . .
+. . 940 | New Holland | 1120 . .
+. . 1000 | ar Washington C. H. lv | 1100 . .
+
+[table 632] Columbus-Parkersburg-Winchester-Washington, D.C.
+at: 0.49 0.68 0.97 0.81
+date: 1948-06-15
+clock: Eastern
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+G = Via Capitol Greyhound Lines.
+AM PM PM AM AM | ^ READ DOWN / READ UP | AM AM PM PM PM
+1215 740p 230p 945 320 | lv ▲Columbus, O. (ET) ar | 840 935 125p 500p 1130p
+125 850p 340p 1050 415 | ▲Lancaster | 730 825 1220p 405p 1030p
+200 925p 415p 1125 440 | ▲Logan | 655 750 1145 330p 1000p
+230 955p 445p 1155 505 | ▲Nelsonville | 620 720 1115 300p 930p
+300 1025p 515p 1225p 530 | ar ▲Athens, O. (ET) lv | 550 650 1045 230p 900p
+---
+319 1039p 542p 1240p 538 | lv Athens, O. (ET) G ar | 141 646 1044 220p 851p
+431 1142p 650p 152p 645 | Parkersburg, W. Va. G | 1231 535 935 110p 740p
+714 222 1000p 500p 955 | Clarksburg G | 940p 245 700 955 435p
+1245p 730 312 1037p 348p | Winchester, Va. G | 352p 922p 145 417 1052
+330p 950 525 105 615p | ar Washington, D.C. (ET) G lv | 130p 700p 1130p 200 830
