@@ -49,7 +49,7 @@ ONLY=re.compile(r'(?i)(eastern|central|mountain|pacific|atlantic)( standard)?( t
 def clock_heading(t,book):
     """what the heading of the table says of its clock, for clocks.py: 'Eastern Daylight Saving Time' over a table of buses, and '(Pacific time.)' over Jasper to Prince Rupert, where Jasper, Geikie and Decoigne are in Alberta. One that names two zones, 'Eastern to Maumee, Central from Ft. Wayne', leaves each town its own. A railroad table says it with one word, and so it holds only where nothing else in the table names another zone"""
     s=t.get('clock_text') or ''
-    if book!='rail': v=clocks.heading([s]); v=[None,bool(clocks.DL.search(s))] if len({w[0].lower() for w in clocks.WORD.findall(s)})>1 else v; t.update({'clock':v} if v else {}); return
+    if book!='rail': v=clocks.told(s); t.update({'clock':v} if v else {}); return
     m=ONLY.fullmatch(s.strip(' .()')); top=m and m[1].title(); C=[c for x in t['trips'] for g in x['segments'] for c in g]
     if len({(c.get('zone') or top or '').split(' ')[0] for c in C}-{'','?'})>1:      # '(Mountain time.)' on a line of its own between the towns: all that stands below it goes by that clock
         for c in C:

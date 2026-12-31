@@ -36,6 +36,15 @@ def heading(lines,signs=True):
     for s in lines:
         if not LEGEND.search(s) and (m:=STD.search(s)): return [ZONES[m[1][0].lower()],False]
     return None
+def told(s):
+    """what the clock line of a transcribed bus table says of all of it, in whatever words it was written down: "Eastern (EST)", "Standard; Central and Mountain", "CDST", "Standard time; San Francisco in Daylight Saving Time" -> as heading().
+    The first clause is the rule and the others are exceptions, which stand beside the towns too. "Central" alone names no more than the zone: whether that is daylight time the other tables tell"""
+    if re.match(r'(?i)\W*(not |as printed|\?)',s) and not re.search(r'(?i)all times shown',s): return None
+    l=[c for c in re.split(r'[;.](?=\s)',s) if c.strip() and not ADD.search(c)]; first=l[0] if l else ''
+    d=bool(DL.search(first) or re.search(r'(?i)\bdaylight\b|\b[ECMP]?DS?T\b',first)); n=bool(re.search(r'(?i)\bstandard\b|\b[ECMP]?\.?S\.?T\b',first))
+    if d==n or d and re.match(r'(?i)\W*cal',first): return None      # both, "as marked beside the stations", or nothing said
+    z={w[0].lower() for c in l for w in WORD.findall(c)}|{w.lower() for c in l for w in re.findall(r'\b([ECMPA])D?S?T\b',c)}
+    return [ZONES[z.pop()] if len(z)==1 else None,d]
 def page(lines):
     """what is said for a whole page: 'CA' (California on daylight time), 'daylight', 'standard'"""
     t=[s for s in lines if len(s)<140]; j=' '.join(t)

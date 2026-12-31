@@ -1514,7 +1514,7 @@ def abroad(A,G,key,miles,BIG):
                 if len(got)<2 or miss and (len(miss)>1 or len(got)<4) or any(names[i] not in has and names[i] in BIG and BIG[names[i]][1]==q[i][1][1] for i in known if i in new): lone+=1; continue
                 z=sorted(new); d=sum(miles(new[a][1],new[b][1]) for a,b in zip(z,z[1:])); m=q[z[-1]][0]-q[z[0]][0]
                 if d<2 or not(8<=60*d/max(1,m)<=(65 if mode=='train' else 50)): lone+=1; continue
-                show[f'{mode} {pg}',q[known[0]][1][0],q[known[0]][1][1],new[known[0]][0]]+=1
+                show[f'{mode} {pg}',q[known[0]][1][0],q[known[0]][1][1],new.get(known[0],('-',))[0]]+=1      # a town that the page has nowhere else loses its place
                 for i,(s,x,w) in new.items(): q[i][1]=(w or (q[i][1][0] if isinstance(q[i][1],tuple) else q[i][1]),s,x)
                 for i in known:
                     if i not in new: q[i][1]=q[i][1][0]
