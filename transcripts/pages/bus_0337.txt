@@ -1,0 +1,283 @@
+format: 2
+page: bus_0337
+printed: 333
+kind: timetable
+company: Interstate Transportation Co.
+text: J. M. Harty, Gen. Mgr. Bismarck, N.D.
+text: Central Standard Time
+
+[signs]
+X = Connecting Lines.
+▲ = Agency stations to which baggage may be checked.
+† = Daily except Sunday.
+§ = Sunday only.
+ExS = Daily except Sunday.
+Sun = Sunday only.
+Dly = Daily
+f = Flag stop.
+# = Rest stop.
+
+[note] The page heading carries "Tables 950-951b".
+[skipped] map of the Northern Transportation Company (Russell's Guide Co.)
+
+[table 950] Bismarck-Minot-Williston-Portal-Crosby
+at: 0.04 0.07 0.50 0.675
+date: 1948-05-21
+clock: Central
+cols: - - - - | - - - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+note #3 = Dashes fill every empty place of this table; a dash is written here only where a column runs on above and below the row.
+PM AM AM AM | ^ READ DOWN / READ UP | PM PM PM AM AM PM
+600p 800 1000 200 | lv Los Angeles, Calif. {X} ar | 232p 723p . 115 945 .
+1130 500p 900p 1100p | Seattle, Wash. {X} | 240p 1205 . 955 550p .
+615 1145 1100p 515 | Butte, Mont. {X} | 625p 605 . 1240p 1155p .
+125 635 615p 1215p | ar Bismarck, N.D. {X} lv | 1245 1245p . 725p 610 .
+---
+100 700 715p 100p | lv Chicago, Ill. {X} ar | 1159p 1130 . 545p 615 .
+115p 645p 745 1230 | Minneapolis, Minn. {X} | 1215p 1145p . 615 600p .
+715p 1230 145p 715 | Fargo, N.D. {X} | 620 550p . 1150p 1210p .
+1215 515 645p 1210p | ar Bismarck, N.D. {X} lv | 140 1250p . 655p 715 .
+---
+. 645 650p 1240p | lv Bismarck, N.D. {▲} ar | 1240 1230p . . 610p .
+. 720 730p 115p | Wilton | 1205 1155 . . 537p .
+. 740 750p 150p | Washburn | 1145p 1135 . . 518p .
+. - - - | Mercer | - - . 330p - .
+. - - - | Turtle Lake | - - . 305p - .
+. 800 810p 200p | Underwood | 1120p 1110 . 240p 445p 810p
+. 805 815p 205p | Gateway | 1115p 1102 205p 235p 442p 805p
+. 815 825p 215p | Dakota City | - - 155p 225p - 750p
+. 815 825p 215p | Sitka | - - 155p 225p - 750p
+. 815 825p 215p | Big Bend | - - 155p 225p - 750p
+. 815 825p 215p | Silver City | - - 155p 225p - 750p
+. 820 835p 220p | Riverdale | - - 150p 220p - 745p
+. - 820p 212p | Coleharbor | 1110p 1057 - - 437p .
+. - 835p 225p | Garrison Cr. | 1055p 1045 - - 425p .
+900p 840 900p - | Garrison | 1040p - 125p 125p - .
+910p 850 835p 225p | Garrison Cr. | 1030p 1045 . 115p 425p .
+925p 905 850p 240p | Max | 1015p 1030 . 100p 410p .
+950p 930 915p 300p | So. Prairie | 950p 1006 . 1230p 345p .
+1015p 945 930p 320p | ar Minot, N.D. {▲} lv | 935p 950 . 1215p 330p .
+---
+. 1010 . 410p | lv Minot, N.D. {▲ X} ar | 935p 300 . . . .
+. . . 920p | Jamestown {X} | . 950 . . . .
+. 330p . . | Grand Forks, N.D. {X} | 620p . . . . .
+. 445p . . | Crookston, Minn. {X} | 245p . . . . .
+. 700p . . | Bemidji {X} | 1230p . . . . .
+. 1140p . . | ar Duluth, Minn. {X} lv | 800 . . . . .
+---
+. . 945p . | lv Minot, N.D. {▲} ar | . . . 945 . .
+. . 1006p . | Des Lacs | . . . 923 . .
+. . 1012p . | Lone Tree | . . . 917 . .
+. . 1020p . | Berthold | . . . 910 . .
+. . 1035p . | Tagus Cr. | . . . 858 . .
+. . 1045p . | Blairsdell Cr. | . . . 845 . .
+. . 1055p . | Palermo | . . . 835 . .
+. . 1110p . | Stanley | . . . 825 . .
+. . 1120p . | Ross | . . . 815 . .
+. . 1128p . | Manitou Cr. | . . . 808 . .
+. . 1138p . | White Earth Cr. | . . . 758 . .
+. . 1153p . | Tioga | . . . 741 . .
+. . 1206 . | Temple Cr. | . . . 730 . .
+. . 1217 . | Ray | . . . 718 . .
+. . 1228 . | Wheelock | . . . 709 . .
+. . 1235 . | Epping | . . . 700 . .
+. . 100 . | ar Williston, N.D. {▲} lv | . . . 630 . .
+---
+. . 115 . | lv Williston, N.D. {X} ar | . . . 610 . .
+. . 245 . | Wolf Point, Mont. {X} | . . . 245 . .
+. . 405 . | Glasgow {X} | . . . 120 . .
+. . 140p . | Great Falls, Mont. {X} | . . . 600p . .
+. . 720p . | Spokane, Wash. {X} | . . . 1201p . .
+. . 950 . | ar Seattle, Wash. {X} lv | . . . 345p . .
+---
+. §600p †330p . | lv Minot, N.D. {▲} ar | †1130 §500p . . . .
+. §610p †345p . | Burlington | †1120 §450p . . . .
+. §625p †400p . | Foxholm | †1015 §435p . . . .
+. §635p †415p . | Carpio | †1035 §425p . . . .
+. §650p †430p . | Donnybrook | †1015 §400p . . . .
+. §715p †455p . | Kenmare | †945 §345p . . . .
+. §730p †515p . | Bowbells | †920 §330p . . . .
+. §745p †535p . | Flaxton | †850 §315p . . . .
+. §805p †600p . | ar Portal, N.D. {▲} lv | †830 §255p . . . .
+. §815p †610p . | Lignite | †820 §245p . . . .
+. §830p †625p . | Columbus | †805 §230p . . . .
+. §837p †632p . | Larson Corner | †757 §223p . . . .
+. §843p †640p . | Noonan | †750 §217p . . . .
+. §900p †700p . | ar Crosby, N.D. lv | †730 §200p . . . .
+---
+. . 730 . | lv Portal, Sask. {X} ar | 1130p . . . . .
+. . 830 . | Estevan {X} | 1030p . . . . .
+. . 928 . | Weyburn {X} | 740p . . . . .
+. . 1201p . | Regina {X} | 500p . . . . .
+. . 300p . | ar Moose Jaw {X} lv | 120p . . . . .
+[note] MISPRINT? Table 950, the columns read up: Foxholm †1015 between Burlington †1120 and Carpio †1035 (first column right side); surely another figure (about 1050) is meant.
+
+[table 950A] Minot-Sanish
+at: 0.04 0.68 0.27 0.825
+date: 1948-05-21
+clock: Central
+company: B. & B. Bus Lines
+cols: - | - -
+days: Dly | ExS Sun
+PM | ^ DOWN / UP | AM PM
+415p | lv Minot, N.D. ar | 1015 330p
+435p | So. Prairie | 1000 310p
+515p | Sitch Service | 915 230p
+530p | Ryder | 900 215p
+550p | Makoti | 845 200p
+610p | Plaza | 825 145p
+635p | Parshall | 800 115p
+700p | Van Hook | 735 1250p
+715p | ar Sanish, N.D. lv | 715 1230p
+
+[table 950B] Bismarck-Killdeer
+at: 0.27 0.68 0.50 0.825
+date: 1948-05-21
+clock: Central at Bismarck (CT); Mountain from Mandan (MT)
+cols: - | - -
+days: Dly | ExS Sun
+PM | ^ DN / UP | AM PM
+645p | 0 lv Bismarck, ND (CT) ar | 1130 600p
+605p | 6 Mandan (MT) | 1015 445p
+700p | 44 Center | 925 355p
+725p | 60 Stanton | 900 330p
+750p | 74 Hazen | 840 310p
+805p | 84 Beulah | 825 255p
+820p | 93 Zap | 810 240p
+835p | 103 Golden Valley | 800 230p
+845p | 110 Dodge | 750 220p
+900p | 120 Halliday | 735 205p
+910p | 126 Werner Cr. | 727 157p
+925p | 136 Dunn Center | 712 142p
+940p | 144 ar Killdeer, N.D. lv | 700 130p
+
+[table 950C] Bismarck-Pierre
+at: 0.51 0.07 0.73 0.315
+date: 1948-05-21
+clock: Central
+company: Central Bus Lines
+cols: - | -
+days: Dly | Dly
+PM | ^ DN / UP | PM
+1230p | lv Bismarck, N.D. {▲} ar | 140p
+1254p | Menoken | 115p
+106p | McKenzie | 100p
+120p | Sterling | 1245p
+140p | Moffit | 1225p
+208p | Hazelton | 1155
+225p | Temvik | 1135
+245p | Linton | 1115
+308p | Strasburg | 1050
+327p | Hull, N.D. | 1030
+400p | Herried, S.D. | 1010
+415p | Mound City | 955
+445p | ar Selby lv | 923
+500p | lv Selby ar | 850
+530p | Lowry | 820
+610p | Gettysburg | 735
+630p | Gorman Cr. | 715
+640p | Agar | 700
+650p | Onida | 640
+740p | ar Pierre, S.D. {▲} lv | 540
+---
+555p | lv Pierre, S.D. {X} ar | 538
+1020p | Rapid City {X} | 1201
+---
+1242 | Gettysburg {X} | 745
+700 | Rapid City {X} | 1030p
+815 | Cheyenne {X} | 145p
+1150p | ar Denver, Colo. {X} lv | 1000
+
+[table 951] Minot-Rolla
+at: 0.74 0.07 0.96 0.33
+date: 1948-05-21
+clock: Central
+company: Manitoba Border Bus Line
+cols: - - | - - -
+days: Dly Dly | ExS Sun Dly
+PM AM | ^ DOWN / UP | PM PM PM
+500p . | lv Minot, N.D. ar | 1215p 430p .
+525p . | Glenburn Cr. | 1140 405p .
+540p . | Forfar | 1130 350p .
+552p . | Lansford | 1110 338p .
+617p . | Mohall | 1035 313p .
+633p . | Mohall Cor. | 1019 257p .
+645p . | Maxbass Cor. | 1007 245p .
+710p . | ar Westhope lv | 940 220p .
+720p . | lv Westhope ar | 930 210p .
+730p . | Landa Cor. | 920 200p .
+740p . | Roth | 910 150p .
+751p . | Souris | 859 139p .
+803p . | Carbury | 847 127p .
+820p 845 | Bottineau | 830 110p 1030p
+855p 920 | Dunseith | 752 1235p 1010p
+920p 950 | Belcourt | 725 1210p 935p
+930p 1000 | ar Rolla, N.D. lv | 715 1201p 925p
+[note] Charles O'Hearne, Owner-Operator.
+
+[table 951A] Minneapolis-Duluth-Virginia-International Falls
+at: 0.50 0.485 0.775 0.745
+date: 1948-05-08
+clock: Central
+company: Northern Transportation Co.
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+AM PM AM | ^ DOWN / UP | PM PM AM
+== Northland Greyhound Lines
+. 1230p 1030 | lv Minneapolis, Minn ar | 500p 315p 1230
+. 1120 1110 | lv St. Paul ar | 420p ↑ 1159p
+. 240p 145p | Hinckley | 205p 100p 1010p
+815 ↓ 400p | Duluth | 1145 ↑ 800p
+950 535p 535p | lv Eveleth lv | 1015 1015 600p
+1005 550p 550p | ar Virginia lv | 1000 1000 545p
+== Northern Transportation Co.
+1025 . 615p | lv Virginia ar {fare .00} | 950 . 530p
+f . f | Sand Lake {fare .25} | f . f
+f . f | Idington {fare .35} | f . f
+f . f | Angora Road {fare .40} | f . f
+1100 . 650p | Cook {▲} {fare .55} | 905 . 450p
+1115 . 705p | Gheen Road {▲} {fare .75} | 850 . 435p
+1125 . 715p | ar Orr {▲ #} {fare .90} lv | 840 . 425p
+1145 . 730p | lv Orr {▲ #} {fare .90} ar | 830 . 415p
+1150 . 735p | Cusson {fare .95} | 820 . 405p
+1200p . 745p | Ash Lake {fare 1.15} | 810 . 355p
+1215p . 800p | Kinmount {fare 1.25} | 800 . 345p
+1225p . 810p | Kabetogama LkRd. {fare 1.50} | 750 . 335p
+1235p . 820p | Ray {fare 1.60} | 740 . 325p
+1245p . 830p | Ericksburg {fare 1.75} | 730 . 315p
+100p . 845p | ar International Falls, Minn. {▲} {fare 1.95} lv | 715 . 300p
+== Via Inter. Transit Lines
+300p . . | lv Ft. Frances, Ont ar | . . 115p
+625p . . | Sioux Narrows | . . 955
+745p . . | ar Kenora, Ont. lv | . . 830
+[note] # = Rest stop. f = Flag stop. The OW fare column (one way, from Virginia) is given beside the station names.
+[note] MISPRINT? Table 951A, second column read down (Dly PM): St. Paul printed 1120 between Minneapolis 1230 PM and Hinckley 2 40 PM; surely 1 10 or 1 20 PM is meant.
+
+[table 951B] Minneapolis-Bemidji-International Falls
+at: 0.785 0.485 0.96 0.705
+date: 1948-05-08
+clock: Central
+company: Northern Transportation Co.
+cols: - | -
+days: Dly | Dly
+AM | ^ DN / UP | PM
+== Northland Greyhound Lines
+1030 | lv Minneapolis ar | 730p
+1240p | St. Cloud | 550p
+230p | Brainerd | 350p
+520p | ar Bemidji lv | 1235p
+== Via Northern Transp. Co.
+530p | lv Bemidji ar {fare .00} | 1145
+f | Farley {fare .20} | f
+600p | Tenstrike {fare .30} | 1115
+605p | Hines {fare .35} | 1110
+610p | Blackduck {▲} {fare .50} | 1105
+635p | ar Northome {▲ #} {fare .85} lv | 1035
+650p | Mizpah {▲} {fare .95} | 1020
+700p | Gemmell {fare 1.00} | 1015
+715p | Margie {fare 1.25} | 1000
+730p | Big Falls {▲} {fare 1.45} | 945
+800p | Little Fork {▲} {fare 1.85} | 915
+830p | ar Internat'l Falls {▲} {fare 2.20} lv | 845
+[note] R. T. fare 180% of one way fare. f = Flag stop. # = Rest stop. ▲ = Agency stations to which baggage may be checked.
+[note] Northern Transportation Co., Box 154, International Falls, Minn.
