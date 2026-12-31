@@ -1,0 +1,151 @@
+format: 2
+page: bus_0597
+printed: 593
+kind: timetable, map
+company: Great Southern Coaches, Inc.
+text: Tables 3965-3968
+
+[signs]
+▲ = Agency stations.
+f = Flag stop.
+Dly = Daily
+Sat. = Saturday only
+= = Service suspended account road construction (table 3965A)
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[note] Printed in the map: NOTE: Service operated through, without change, between Jonesboro and St. Louis under lease agreement with St. Louis Cape Bus Line.
+[skipped] map of Great Southern Coaches, Inc., St. Louis Cape Bus Line and connecting carriers
+
+[table 3965] Hoxie-Paragould-Lake City-Lepanto
+at: 0.05 0.375 0.515 0.65
+date: 3-24-48
+% = Service between these points operates Saturdays only.
+X = No local traffic handled between these points.
+cols: 204 202 702 | 201 203 703
+days: Sat. Sat. Dly | Sat. Sat. Dly
+PM AM AM | ^ DOWN] [UP | AM PM PM
+. . 730 | 0 lv Hoxie, Ark. {▲} {fares_.00_1.60_.70} ar | . . 640p
+. . 732 | 1 Walnut Ridge {▲} {fares_.15_1.60_.65} | . . 638p
+. . f | 6 Pierce {fares_.15_1.60_.55} | . . f
+. . f | 10 Cache River {fares_.20_1.55_.50} | . . f
+. . f | 13 Boling Grocery {fares_.30_1.50_.40} | . . f
+. . 758 | 14 Light {▲} {fares_.35_1.45_.40} | . . 612p
+. . f | 18 Halley's Store {fares_.40_1.40_.30} | . . f
+. . f | 21 Gregory's Store {fares_.50_1.30_.20} | . . f
+. . f | 23 Gatlin's Place {fares_.50_1.30_.20} | . . f
+. . f | 25 Shiloh Church {fares_.55_1.20_.15} | . . f
+. . f | 26 Center Hill {fares_.60_1.20_.15} | . . f
+. . 830 | 30 ar Paragould {▲} {fares_.70_1.10_.00} lv | . . 540p
+505p 910 . | 30 lv Paragould {▲} {%} {fares_.70_1.10_.00} ar | 859 404p .
+f f . | 33 Twin Oaks {%} {fares_.75_1.05_.20} | f f .
+f f . | 36 Eight Mile {%} {fares_.80_.95_.20} | f f .
+f f . | 38 McDaniel Store {%} {fares_.85_.95_.20} | f f .
+f f . | 39 Schugtown {%} {fares_.90_.90_.20} | f f .
+536p 941 . | 43 Dixie {▲} {%} {fares_.95_.80_.30} | 828 333p .
+541p 946 . | 45 McGaughey {▲} {%} {fares_1.00_.75_.35} | 823 328p .
+544p 949 . | 46 Lester {▲} {%} {fares_1.05_.75_.40} | 820 325p .
+554p 959 . | 50 ar Southland {▲} {%} {fares_1.10_.65_.45} lv | 810 315p .
+. 959 . | 50 lv Southland {▲} {%} {fares_1.10_.65_.45} ar | . 315p .
+. f . | 52 Lake City {X} {%} {fares_1.15_.60_.50} | . f .
+. 1018 . | 58 Black Oak {X} {%} {fares_1.30_.50_.60} | . 256p .
+. f . | 61 Mangrum {%} {fares_1.35_.40_.70} | . f .
+. f . | 65 Central High {%} {fares_1.45_.35_.75} | . f .
+. 1037 . | 66 Caraway {%} {fares_1.50_.30_.80} | . 237p .
+. f . | 69 Long's Store {%} {fares_1.55_.25_.90} | . f .
+. f . | 73 Rivervale {%} {fares_1.60_.15_.95} | . f .
+. f . | 75 Weem's Plantation {%} {fares_1.60_.15_1.00} | . f .
+. 1108 . | 79 ar Lepanto, Ark. {▲} {%} {fares_1.60_.00_1.10} lv | . 206p .
+
+[table 3965A] Osceola-Lepanto-Marked Tree-Waldenburg-Newport
+at: 0.515 0.085 0.965 0.425
+date: 5-22-48
+ø = Service between these points shown on Jonesboro-Newport table.
+cols: 203 101 | 202 104
+days: Dly Dly | Dly Dly
+PM AM | ^ READ DOWN] [READ UP | PM PM
+345p 900 | 0 lv Osceola, Ark. {▲} {fares_.00_2.05_.80} ar | 158p 640p
+f f | 3 Jct. Hwy. 40 & 181 {fares_.15_2.00_.75} | f f
+f f | 5 Cottonwood Cor. {fares_.15_1.95_.70} | f f
+f f | 7 Wright's Store {fares_.20_1.90_.65} | f f
+405p 920 | 10 Keiser {▲} {fares_.25_1.90_.65} | 138p 623p
+f f | 14 Moss Grocery {fares_.25_1.85_.55} | f f
+421p 936 | 18 Laney Gin {▲} {fares_.35_1.75_.50} | 122p 607p
+f f | 20 Three Way Inn {fares_.40} | f f
+429p 944 | 22 Etowah {▲} {fares_.40_1.75_.50} | 114p 559p
+f f | 24 Three Way Inn {fares_1.70_.45} | f f
+437p 952 | 26 West Ridge {▲} {fares_.40_1.65_.40} | 106p 551p
+f f | 30 Jernigan School {fares_.50_1.60_.35} | f f
+451p 1006 | 33 ar Lepanto {▲} {fares_.55_1.50_.25} lv | 1252p 537p
+451p 1006 | 33 lv Lepanto {▲} {fares_.55_1.50_.25} ar | 1252p 537p
+f f | 37 Gumbo Corner {fares_.65_1.45_.20} | f f
+f f | 39 Leatherwood Bridge {fares_.70_1.50_.15} | f f
+513p 1028 | 44 ar Marked Tree {▲} {fares_.80_1.30_.00} lv | 1230p 515p
+. = | 44 lv Marked Tree {▲} {fares_.80_1.30_.00} ar | = .
+. = | 49 Harrisburg Cor. {▲} {fares_.95_1.15_.15} | = .
+. = | 53 Old Weona Road {fares_1.00_1.10_.20} | = .
+. = | 55 Weona {▲} {fares_1.05_1.05_.25} | = .
+. = | 55 Four Way Inn {fares_1.05_1.05_.25} | = .
+. = | 57 Lander's Store {fares_1.10_1.00_.30} | = .
+. = | 60 Whitaker's Store {fares_1.15_.95_.40} | = .
+. = | 64 Harrisburg {▲} {fares_1.25_.85_.45} | = .
+. = | 65 Shorty's Service Sta. {fares_1.30_.80_.50} | = .
+. = | 68 Mayenfield {fares_1.35_.75_.55} | = .
+. = | 72 Bornhoft {fares_1.45_.65_.65} | = .
+. = | 74 Redman {fares_1.50_.60_.70} | = .
+. ø | 77 Waldenburg {▲} {fares_1.55_.55_.75} | ø .
+. ø | 81 Henson Store {▲} {fares_1.65_.45_.85} | ø .
+. ø | 84 Howard Store {▲} {fares_1.70_.40_.90} | ø .
+. ø | 87 Amagon {▲} {fares_1.75_.30_.95} | ø .
+. ø | 89 Cache River Bridge | ø .
+. ø | 91 Johnstown School {fares_1.85_.20_1.10} | ø .
+. ø | 93 Swearinger {fares_1.90_.20_1.10} | ø .
+. ø | 95 Murphy's Store {fares_1.95_.15_1.15} | ø .
+. ø | 99 Jct. Hwy. 14 & 67 {fares_2.05_.15_1.25} | ø .
+. ø | 101 ar Newport, Ark. {▲} {fares_2.05_.00_1.30} lv | ø .
+
+[table 3966] Claryville-Perryville-Marble Hill-Lutesville-Advance-Cape Girardeau
+at: 0.515 0.44 0.965 0.65
+date: 1-20-48
+X = ? not explained under this table (under table 3965: No local traffic handled between these points.)
+text: Intrastate (printed sideways on a brace holding Claryville to Advance)
+cols: 801 | 802
+days: Dly | Dly
+AM | ^ READ DOWN] [UP | AM
+202p | 0 lv Claryville, Mo. {▲} {fares_1.60_.00} ar | 1246p
+210p | 4 McBride {▲} {fares_1.50_.15} | 1238p
+f | 6 Sereno {fares_1.45_.15} | f
+224p | 11 Perryville {▲} {fares_1.30_.30} | 1224p
+f | 15 Friendly Valley {fares_1.20_.40} | f
+f | 21 Yount Jct. {fares_1.05_.55} | f
+f | 24 Echo Valley Ranch {fares_1.00_.60} | f
+f | 25 Whitewater Creek {fares_.95_.65} | f
+300p | 29 Patton Jct. {fares_.85_.75} | 1148
+304p | 31 Patton {▲} {fares_.80_.80} | 1144
+f | 33 Spring Lake {fares_.75_.85} | f
+316p | 37 Trentham {▲} {fares_.65_.96} | 1132
+f | 41 Bessville Jct. {fares_.55_1.00} | f
+336p | 47 Marble Hill {fares_.40_1.25} | 1112
+338p | 48 Lutesville {▲} {X} {fares_.40_1.20} | 1110
+f | 50 Jct. Hwy. 51 and N. {X} {fares_.35_1.25} | f
+356p | 57 Zalma Jct. {▲} {X} {fares_.15_1.45} | 1052
+f | 60 Diversion Channel {fares_.15_1.50} | f
+408p | 63 ar Advance, Mo. {▲} {fares_.00_1.60} lv | 1040
+410p | 63 lv Advance, Mo. {▲} ar | 1030
+500p | 91 ar Cape Girardeau, Mo. {▲} lv | 940
+[note] MISPRINT? Table 3966, No. 801: the head says AM, the times 2 02 to 5 00 are printed bold (PM).
+
+[table 3968] Doniphan-Poplar Bluff, Mo.
+at: 0.74 0.65 0.965 0.79
+date: 7-15-46
+company: Burford Bus Line
+text: Central Standard Time
+text: E. K. Burford, Owner, Doniphan, Mo.
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ DOWN] [UP | AM PM PM
+445p 540 1100 | lv Doniphan ar | 805 710p 200p
+505p 600 1120 | Flatwoods Road | 745 651p 141p
+514p 609 1129 | Fairdealing | 736 642p 132p
+525p 620 1140 | Jct 67 and 14 | 725 630p 120p
+550p 645 1200p | ar Poplar Bluff lv | 700 605p 100p
+[note] Burford Bus Line: No Interline Tickets Accepted.
