@@ -1,0 +1,124 @@
+format: 2
+page: bus_0299
+printed: 295
+kind: timetable
+company: Overland Greyhound Lines
+text: Union Pacific Stages - Interstate Transit Lines - Chicago and North Western Stages
+text: The Overland Route - from Chicago to the West Coast
+
+[signs]
+# = Rest stop.
+‖ = Meal stop.
+f = Flag stop.
+(MT) = Mountain Time.
+H.S. = Highway stop. Number indicates distance in miles from highway stop.
+■ = No tickets may be honored whose origin and destination are between these points.
+▲ = ? not explained
+X = Bus service between Ashton and West Yellowstone is operated only between June 15th and September 15th, inclusive.
+(PDST) = Pacific Daylight Saving Time
+
+[table 651] Salt Lake City-Reno-San Francisco (Via Pacific Greyhound Lines)
+at: 0.05 0.12 0.97 0.27
+date: 6-23-48
+clock: Mountain at Salt Lake City; Pacific Daylight Saving from Wells westward
+text: (PDST)-Pacific Daylight Saving Time. (MT)-Mountain Time.
+text: two empty columns at the right
+cols: - - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM AM AM AM | ^ | AM AM PM PM PM PM AM
+1100p 900p 530p 145p 1215p 935 730 215 | lv Salt Lake City, Utah (MT) ar | 600 1100 110p 415p 635p 850p 100
+313 113 943p 558p 428p 213p 1143 613 | ar Wells, Nev. (PDST) lv | 156 747 857 1144 241p 417p 859p
+424 224 1045p 709p 539p 339 1254p 724 | ar Elko lv | 1246 511 745 1033 130p 306p 748p
+613 413 1243 929p 759p 518p 309p 944 | ar Battle Mountain lv | 1051p 317 527 839 1114 117p 539p
+727 537 157 1042p 912p 632p 423p 1058 | ar Winnemucca lv | 937p 203 413 725 1000 1143 425p
+927 657 327 1212 1042p 832p 553p 1228p | ar Lovelock lv | 807p 1233 243 525 830 1013 255p
+1137 937 537 222 1252 1042p 803p 258p | ar Reno lv | 527p 1025p 1235 315 550 803 1225p
+1201p 1000 555 240 110 1100p 845p 315p | lv Reno ar | 510p 1010p 1215 300 550 720 1208p
+100p 1055 638 335 205 1155p 940p 410p | ar Truckee, Nev. lv | 425p 925p 1130p 215 435 635 1125
+255p 1225p 850 505 335 135 1120p 620p | ar Colfax, Cal. lv | 240p 740p 945p 1220 250 440 905
+340p 135p 935 607 417 217 1158p 700p | ar Auburn lv | 136p 636p 900p 1141p 211 401 826
+445p 245p 1040 710 520 315 100 805p | ar Sacramento lv | 1220p 525p 720p 1040p 110 300 725
+626p 420p 1220p 850 700 510 235 945p | ar Vallejo lv | 1055 345p 540p 900p 1120p 130 545
+655p 450p 1250p 920 730 545 305 1015p | ar Richmond lv | 1010 305p 500p 820p 1040p 1255 507
+725p 520p 120p 950 800 615 335 1045p | ar Oakland lv | 940 225p 430p 750p 1010p 1225 440
+755p 550p 150p 1020 830 645 400 1115p | ar San Francisco, Cal. (PDST) lv | 955 155p 400p 800p 930p 1155p 400
+[note] MISPRINT? Table 651, 9 35 AM bus from Salt Lake City, at Elko: printed 3 39 in light figures (AM), surely 3 39 PM, between 2 13 PM at Wells and 5 18 PM at Battle Mountain.
+
+[table 652] Salt Lake City-Ogden-Logan-Pocatello-Idaho Falls-Ashton
+at: 0.05 0.27 0.97 0.80
+date: 5-1-48
+clock: Mountain
+text: Run Numbers
+cols: 737 731 733 729 727 755 735 723 725 753 751 721 | 720 724 726 728 750 730 732 752 722 754 734 736
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM PM AM AM AM AM AM AM | ^ Mountain Time | AM PM PM PM PM PM PM PM AM PM AM AM
+1030p 530p 500p 230p 1201p . 1030 900 730 . . 100 | lv ▲ Salt Lake City, Utah {■} (MT) ar | 1110 200p 455p 505p . 945p 1015p . 1205 . 540 830
+1044p 546p 514p 246p 1216p . 1044 914 744 . . 114 | lv Bountiful {■} lv | 1054 144p 439p 449p . 929p 959p . 1149p . 524 814
+1048p 550p 518p 250p 1220p . 1048 918 748 . . 118 | lv Centerville {■} lv | 1050 140p 435p 445p . 925p 955p . 1145p . 520 810
+1055p 558p 525p 258p 1228p . 1055 925 755 . . 125 | lv Farmington {■} lv | 1043 132p 427p 437p . 918p 947p . 1138p . 513 803
+1102p 606p 532p 306p 1236p . 1102 932 802 . . 132 | lv Kaysville {■} lv | 1036 124p 419p 429p . 911p 939p . 1131p . 506 756
+1106p 610p 536p 310p 1240p . 1106 936 806 . . 136 | lv Layton {■} lv | 1032 117p 415p 425p . 907p 932p . 1127p . 502 752
+1114p 618p 544p 318p 1248p . 1114 944 814 . . 144 | lv Clearfield {■} lv | 1025 112p 407p 417p . 900p 927p . 1120p . 455 745
+1116p 621p 547p 321p 1251p . 1117 947 817 . . 147 | lv Roy {■} lv | 1022 109p 404p 414p . 857p 924p . 1117p . 452 742
+#1130p #635p #600p #335p #105p . #1130 #1000 #830 . . #200 | ar ▲ Ogden {■} lv | 1010 1255p 350p 400p . 845p 910p . 1105p . 440 730
+1140p 645p 620p 345p 115p . 1140 1010 840 . . 210 | lv ▲ Ogden ar | #958 #1242p #340p #350p . #840p #900p . #1053p . #430 #717
+f f f f f . f f f . . f | lv Hot Springs lv | f f f f . f f . f . f f
+1204 711p 646p 411p 140p . 1204p 1034 904 . . 231 | lv Willard lv | 930 1218p 313p 323p . 813p 833p . 1029p . 403 653
+1210 718p 653p 418p 148p . 1210p 1040 910 . . 238 | lv Perry lv | 923 1212p 307p 317p . 807p 827p . 1023p . 359 647
+1216 725p 659p 425p 155p . 1216p 1046 916 . . 245 | ar ▲ Brigham lv | 916 1205p 300p 310p . 800p 820p . 1016p . 352 640
+---
+1232 742p ↓ 442p 212p . 1232p 1102 ↓ . . 300 | lv ▲ Honeyville lv | 900 ↑ 245p 253p . 743p 758p . ↑ . 337 625
+1240 751p ↓ 451p 221p . 1240p 1110 ↓ . . 309 | lv Deweyville lv | 852 ↑ 236p 244p . 734p 754p . ↑ . 328 617
+1246 758p ↓ 458p 228p . 1246p 1116 ↓ . . 316 | lv Collinston lv | 846 ↑ 229p 237p . 727p 747p . ↑ . 321 611
+#112 #825p ↓ #525p #255p . #112p #1142 ↓ . . #340 | ar ▲ Logan lv | 820 ↑ 205p 210p . 700p 720p . ↑ . 257 545
+120 830p ↓ 530p 305p . 120p 1210p ↓ . . 350 | lv ▲ Logan ar | #815 ↑ #148p ‖140p . #652p ‖643p . ↑ . #247 ‖517
+132 840p ↓ 540p 317p . 132p 1221p ↓ . . 400 | lv ▲ Smithfield lv | 801 ↑ 135p 128p . 645p 631p . ↑ . 240 510
+142 850p ↓ 550p 327p . . 1231p ↓ . . 410 | lv ▲ Richmond, Utah lv | 751 ↑ . 119p . 635p 621p . ↑ . 230 500
+154 858p ↓ 558p 339p . . 1242p ↓ . . 418 | lv ▲ Franklin, Idaho lv | 742 ↑ . 110p . 627p 612p . ↑ . 222 452
+206 910p ↓ 610p 351p . . 1254p ↓ . . 430 | lv ▲ Preston lv | 730 ↑ . 1258p . 615p 600p . ↑ . 210 440
+f . ↓ . ↓ . . f ↓ . . f | lv ▲ Swan Lake lv | . ↑ . ↑ . . f . ↑ . f f
+↓ . ↓ . 403p . . ↓ ↓ . . ↓ | lv Dayton lv | . ↑ . 1246p . . ↑ . ↑ . ↑ ↑
+↓ . ↓ . 410p . . ↓ ↓ . . ↓ | lv Clifton lv | . ↑ . 1238p . . ↑ . ↑ . ↑ ↑
+↓ . ↓ . 419p . . ↓ ↓ . . ↓ | lv Oxford lv | . ↑ . 1229p . . ↑ . ↑ . ↑ ↑
+246 . ↓ . 440p . . 130p ↓ . . 510 | ar ▲ Downey, Idaho lv | . ↑ . 1208p . . 520p . ↑ . 130 400
+---
+↓ . 659p . ↓ . . ↓ 916 . . ↓ | lv ▲ Brigham, Utah ar | . 1205p . ↑ . . ↑ . 1016p . ↑ ↑
+↓ . 710p . ↓ . . ↓ 927 . . ↓ | lv ▲ Corine lv | . 1154 . ↑ . . ↑ . 1007p . ↑ ↑
+↓ . 717p . ↓ . . ↓ 934 . . ↓ | lv ▲ Bear River City lv | . 1145 . ↑ . . ↑ . 958p . ↑ ↑
+↓ . 731p . ↓ . . ↓ 948 . . ↓ | lv ▲ Tremonton lv | . 1133 . ↑ . . ↑ . 946p . ↑ ↑
+↓ . 736p . ↓ . . ↓ 953 . . ↓ | lv ▲ Garland lv | . 1128 . ↑ . . ↑ . 941p . ↑ ↑
+↓ . 743p . ↓ . . ↓ 1000 . . ↓ | lv Riverside lv | . 1121 . ↑ . . ↑ . 935p . ↑ ↑
+↓ . 754p . ↓ . . ↓ 1011 . . ↓ | lv ▲ Plymouth lv | . 1110 . ↑ . . ↑ . 925p . ↑ ↑
+↓ . 807p . ↓ . . ↓ 1024 . . ↓ | lv Portage, Utah (H.S. 2) lv | . 1057 . ↑ . . ↑ . 912p . ↑ ↑
+↓ . 831p . ↓ . . ↓ 1048 . . ↓ | lv ▲ Malad City, Idaho lv | . 1035 . ↑ . . ↑ . 850p . ↑ ↑
+↓ . #901p . ↓ . . ↓ 1118 . . ↓ | ar ▲ Downey lv | . 1005 . ↑ . . ↑ . 815p . ↑ ↑
+---
+246 . 911p . 440p . . 130p 1128 . . 510 | lv ▲ Downey ar | . #955 . 1208p . . 520p . 815p . 130 400
+304 . 929p . 458p . . 148p 1144 . . 528 | lv ▲ Arimo lv | . 937 . 1151 . . 503p . 759p . 114 344
+316 . 941p . 510p . . 200p 1154 . . 540 | lv ▲ McCammon lv | . 925 . 1139 . . 452p . 750p . 105 335
+330 . 956p . 525p . . 215p 1208p . . 558 | lv Inkom lv | . 907 . 1121 . . 435p . 737p . 1252 322
+#348 . #1015p . ‖545p . . #230p 1230p . . ‖620 | ar ▲ Pocatello lv | . 845 . 1100 . . 415p . 715p . 1230 300
+405 . 1040p . 620p 515p . 300p 1240p 1100 930 700 | lv ▲ Pocatello ar | . ‖800 . #1025 1245p . #345p 350p #700p 930p #1210 #245
+427 . 1102p . 644p 538p . 322p 103p 1123 953 724 | lv ▲ Fort Hall lv | . 738 . 1003 1223p . 323p 328p 638p 908p 1148p 223
+448 . 1123p . 706p 559p . 343p 124p 1144 1014 746 | lv ▲ Blackfoot lv | . 717 . 942 1202p . 302p 407p 617p 847p 1127p 202
+510 . 1145p . 728p 621p . 405p 146p 1206p 1036 808 | lv ▲ Firth lv | . 655 . 920 1140 . 240p 245p 555p 825p 1105p 140
+520 . 1155p . 739p 629p . 415p 154p 1214p 1044 819 | lv ▲ Shelley lv | . 645 . 910 1130 . 230p 235p 545p 815p 1055p 130
+535 . 1210 . #755p 645p . #430p 210p #1230p 1100 #835 | ar ▲ Idaho Falls lv | . 630 . 855 1115 . 215p 220p 530p 800p 1040p 115
+. . . . 805p . . 445p . 1240p . 855 | lv ▲ Idaho Falls ar | . . . #840 . . #155p . #525p . #1025p .
+. . . . 820p . . 504p . 1259p . 914 | lv ▲ Ucon lv | . . . 820 . . 136p . 506p . 1005p .
+. . . . 830p . . 516p . 111p . 926 | lv ▲ Rigby lv | . . . 807 . . 124p . 454p . 952p .
+. . . . 835p . . 526p . 121p . 936 | lv Lorenz lv | . . . 757 . . 104p . 444p . 942p .
+. . . . 840p . . 531p . 126p . 941 | lv Thornton lv | . . . 752 . . 1259p . 439p . 937p .
+. . . . 853p . . 543p . 138p . 953 | lv ▲ Rexburg lv | . . . 741 . . 1252p . 427p . 926p .
+. . . . 859p . . 553p . 148p . 1003 | lv ▲ Sugar lv | . . . 735 . . 1241p . 417p . 920p .
+. . . . 915p . . 609p . 205p . 1019 | lv ▲ St. Anthony lv | . . . 723 . . 1225p . 400p . 908p .
+. . . . 923p . . 621p . . . 1031 | lv Chester lv | . . . 713 . . 1214p . . . 858p .
+. . . . 935p . . 640p . . . 1050 | ar ▲ Ashton, Idaho (MT) lv | . . . 700 . . 1201p . . . 845p .
+---
+. . . . . . . . . . . 1120 | lv ▲ Ashton, Idaho {X} ar | . . . . . . . . . . 825p .
+. . . . . . . . . . . 1220p | lv Pond's Lodge {X} ar | . . . . . . . . . . 725p .
+. . . . . . . . . . . 1235p | ar Mack's Inn {X} lv | . . . . . . . . . . 710p .
+. . . . . . . . . . . 1245p | lv Mack's Inn {X} ar | . . . . . . . . . . 700p .
+. . . . . . . . . . . 130p | ar West Yellowstone, Mont. {X} lv | . . . . . . . . . . 615p .
+[note] MISPRINT? Table 652, run 752 at Blackfoot: printed 4 07 PM, surely 3 07 PM, between 3 28 at Fort Hall and 2 45 at Firth (read up).
+[note] MISPRINT? Table 651, read up: two buses are printed leaving San Francisco after they are at Oakland: 9 55 (light) with Oakland 9 40, and 8 00 PM with Oakland 7 50 PM. The other columns leave San Francisco 30 to 40 minutes before Oakland; which figure is wrong cannot be told.

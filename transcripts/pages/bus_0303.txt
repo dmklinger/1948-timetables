@@ -1,0 +1,255 @@
+format: 2
+page: bus_0303
+printed: 299
+kind: timetable
+company: Overland Greyhound Lines
+text: Union Pacific Stages - Interstate Transit Lines - Chicago and North Western Stages
+text: The Overland Route - from Chicago to the West Coast
+text: Local Schedules in Iowa. Standard Time
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+f = Flag stop.
+(H.S.) = Highway stop.
+# = ? not explained on this page
+
+[table 680] Des Moines-Ames
+at: 0.05 0.13 0.51 0.26
+date: 2-5-47
+clock: Central
+text: Run Numbers
+JT = Jefferson Transportation Co.
+■ = Mail.
+cols: | JT JT@2 701 201 703 JT@3 203 705 707 205 JT@4
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+reads: down
+note 201 = ■ Mail
+note 203 = ■ Mail
+| ^ | AM AM AM AM PM PM PM PM PM PM PM
+| lv ▲ Des Moines, Ia. (5th & Grand) | 215 740 845 945 130p 245p 330p 540p 800p 830p 1100p
+| lv Des Moines (C. & N.W. Depot) | ↓ ↓ ↓ 950 ↓ ↓ 335p ↓ ↓ ↓ ↓
+| Marquisville | f f 900 1005 145p f 350p 555p 820p 850p f
+| Carney | f f 905 1010 150p f 355p 600p 824p 854p f
+| ▲ Ankeny | 240 805 909 1014 154p 317p 359p 604p 828p 858p 1125p
+| Alleman | f f 917 1022 202p f 407p 612p 837p 907p f
+| ▲ Huxley | 255 818 925 1030 210p 333p 415p 620p 845p 915p 1135p
+| Midvale | f f 929 1034 214p f 419p 624p 849p 919p f
+| ar Ames, Ia. (C. & N.W. Depot) | ↓ ↓ ↓ 1050 ↓ ↓ 435p ↓ ↓ 940p ↓
+| ar ▲ Ames, Ia. (Sheldon Munn Hotel) | 315 850 945 1055 230p 355p 445p 640p 905p 935p 1205
+
+[table 680] Ames-Des Moines
+at: 0.05 0.26 0.51 0.40
+date: 2-5-47
+clock: Central
+text: Run Numbers
+JT = Jefferson Transportation Co.
+■ = Mail.
+cols: | JT 200 JT@2 700 202 702 JT@3 704 204 JT@4 706
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+reads: down
+note 202 = ■ Mail
+note 204 = ■ Mail
+| ^ | AM AM AM AM PM PM PM PM PM PM PM
+| lv ▲ Ames, Ia. (Sheldon Munn Hotel) | 455 830 940 1040 1225p 255p 355p 640p 705p 1010p 1055p
+| lv Ames, Ia. (C. & N.W. Depot) | ↓ ↓ ↓ ↓ 1230p ↓ ↓ ↓ 710p ↓ ↓
+| Midvale | f 842 f 1055 1246p 310p f 655p 728p f 1110p
+| ▲ Huxley | 508 847 952 1059 1250p 314p 415p 659p 730p 1029p 1114p
+| Alleman | f 856 f 1107 1258p 322p f 707p 738p f 1122p
+| ▲ Ankeny | 524 906 1010 1115 107p 330p 430p 716p 747p 1044p 1130p
+| Carney | f 910 f 1119 111p 334p f 720p 751p f 1134p
+| Marquisville | f 915 f 1124 115p 339p f 725p 755p f 1139p
+| ar Des Moines (C. & N.W. Depot) | ↓ ↓ ↓ ↓ 135p ↓ ↓ ↓ 815p ↓ ↓
+| ar ▲ Des Moines, Ia. (5th & Grand) | 545 930 1040 1140 140p 355p 455p 740p 820p 1110p 1150p
+
+[table 681] Des Moines-Marshalltown-Waterloo-Cedar Falls
+at: 0.05 0.40 0.51 0.63
+date: 6-1-47
+clock: Central
+text: Run Numbers; two empty columns at each side
+(B) = No local service between Waterloo and Cedar Falls.
+cols: 605 603 601 | 600 602 604
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ Central Time | AM PM PM
+700p 1230p 845 | lv ▲ Des Moines, Iowa ar | 1025 710p 1040p
+728p 100p 915 | ▲ Bondurant | 955 640p 1010p
+743p 115p 930 | Mingo (H.S.) | 938 623p 953p
+758p 130p 945 | Rhodes (H.S.) | 923 608p 938p
+803p #135p 950 | ▲ Melbourne | 916 600p 930p
+#835p #208p #1023 | ar ▲ Marshalltown lv | 847 532p 902p
+[104] ↓ [120] | Run Numbers | [125] [107] ↑
+715p ↓ 920 | lv ▲ Ames (Sheldon Munn Hotel) ar | #1040 650p ↑
+731p ↓ 936 | ▲ Nevada | 1024 634p ↑
+745p ↓ 950 | ▲ Colo | 1010 620p ↑
+758p ↓ 1003 | ▲ State Center | 957 607p ↑
+825p ↓ 1030 | ar ▲ Marshalltown lv | 930 540p ↑
+[605] [603] [601] | Run Numbers | [600] [602] [604]
+848p 218p 1033 | lv ▲ Marshalltown ar | #837 #522p #852p
+907p 237p 1052 | ▲ Le Grand | 818 500p 830p
+918p 248p 1103 | ▲ Montour | 807 450p 820p
+936p 306p 1121 | ▲ Tama | 749 434p 804p
+944p 315p 1129 | ▲ Toledo | 741 426p 756p
+1013p 343p 1157 | ▲ Traer | 707 352p 722p
+1035p 405p 1220p | ▲ Hudson | 640 325p 655p
+1100p 430p 1245p | ar ▲ Waterloo {(B)} lv | 625 310p 640p
+1100p 430p 1245p | lv ▲ Waterloo {(B)} ar | 625 310p 640p
+1130p 500p 115p | ar ▲ Cedar Falls, Iowa {(B)} lv | 555 240p 610p
+
+[table 685] Des Moines-Oskaloosa-Ottumwa
+at: 0.52 0.13 0.97 0.30
+date: 7-1-46
+clock: Central
+text: Run Numbers
+cols: 806 804 802 800 | 801 803 805 807
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM PM AM | ^ Central Time | AM PM PM PM
+830p 530p 1230p 800 | lv ▲ Des Moines, Ia. (505 Grand Ave.) ar | 1045 315p 715p 1140p
+840p 545p 1245p 815 | Rising Sun Corner | 1025 255p 655p 1122p
+845p 550p 1250p 825 | Ivy | 1020 247p 650p 1118p
+858p 555p 1255p 830 | Polkville (H.S.) | 1010 240p 645p 1112p
+905p 605p 105p 838 | ▲ Prairie City | 1002 230p 635p 1105p
+916p 620p 120p 850 | ▲ Monroe | 946 215p 620p 1050p
+926p 625p 130p 857 | Otley | 937 205p 610p 1043p
+#940p #645p #144p #910 | ar ▲ Pella lv | 927 155p 600p 1035p
+950p 655p 149p 915 | lv ▲ Pella ar | #922 #150p #550p #1025p
+1002p 710p 200p 926 | Leighton (H.S.) | 915 130p 535p 1005p
+1020p 725p 220p 950 | ▲ Oskaloosa | 850 120p 520p 950p
+1032p 735p 230p 1003 | ▲ Cedar | 827 100p 500p 935p
+1040p 745p 240p 1015 | ▲ Fremont | 820 1250p 450p 925p
+1046p 752p 250p 1021 | Hedrick (H.S.) | 816 1245p 445p 919p
+1115p 815p 315p 1045 | ar ▲ Ottumwa, Iowa lv | 800 1230p 430p 900p
+
+[table 686] Des Moines-Newton-Grinnell-Cedar Rapids
+at: 0.52 0.30 0.97 0.47
+date: 6-15-48
+clock: Central
+text: Run Numbers; two empty columns at the right
+ExS = ? not explained on this page
+cols: | 18 20 526 24 4 530 522 6 8
+days: | Dly Dly ExS Dly Dly Dly ExS Dly Dly
+reads: down
+| ^ | AM AM PM PM PM PM PM PM PM
+| lv Des Moines, Ia. | 601 800 1245p 1250p 420p 430p 500p 740p 1000p
+| Altoona | 621 821 110p 111p 440p 455p 525p 800p 1020p
+| Mitchellville | ↓ 833 125p 123p ↓ 510p 540p ↓ ↓
+| Colfax | 641 843 135p 135p 500p 520p 550p 819p 1039p
+| Newton | 657 859 155p 155p 516p ↓ 627p 834p 1054p
+| Kellogg | ↓ ↓ . ↓ ↓ 540p 640p ↓ ↓
+| ar Grinnell | #729 #931 . #227p #548p #620p 650p #904p #1124p
+| lv Grinnell | 739 941 . 237p 558p 630p . 914p 1134p
+| Grinnell Jct. | 750 952 . 248p 609p 640p . 925p 1145p
+| Brooklyn | 802 1004 . 300p 621p 653p . 937p 1155p
+| Victor | 817 1019 . 315p 636p 703p . 950p 1210
+| Ladora | 827 1029 . 325p 646p 713p . 1000p 1218
+| Marengo | 837 1049 . 340p ↓ 723p . ↓ ↓
+| Homestead | 900 1102 . 407p 714p 738p . 1025p 1245
+| Amana | . . . . . 745p . . .
+| Walford | . . . . . 750p . . .
+| Fairfax | . . . . . 800p . . .
+| ar Cedar Rapids, Ia. | . . . . . 815p . . .
+
+[table 686] Cedar Rapids-Grinnell-Newton-Des Moines
+at: 0.52 0.47 0.97 0.64
+date: 6-15-48
+clock: Central
+text: Run Numbers; two empty columns at the right
+ExS = ? not explained on this page
+cols: | 19 21 529 25 525 531 5 7 11
+days: | Dly Dly ExS Dly ExS Dly Dly Dly Dly
+reads: down
+| ^ | AM AM AM AM PM AM PM PM PM
+| lv Cedar Rapids, Ia. | . . . . . 1145 . . .
+| Fairfax | . . . . . 1201p . . .
+| Walford | . . . . . 1210p . . .
+| Amana | . . . . . 1215p . . .
+| Homestead | 146 . . 846 . 1225p 210p 546p 924p
+| Marengo | ↓ . . 909 . 1243p ↓ 609p 947p
+| Ladora | 219 . . 919 . 1253p 242p 619p 957p
+| Victor | 229 . . 929 . 103p 252p 629p 1007p
+| Brooklyn | 244 546 . 944 . 118p 307p 644p 1022p
+| Grinnell Jct. | 256 556 . 956 . 130p 319p 656p 1034p
+| ar Grinnell | #307 #607 . #1007 . #141p #330p 707p #1045p
+| lv Grinnell | 317 615 800 1017 . 151p 340p 710p 1055p
+| Kellogg | ↓ ↓ 823 ↓ . ↓ ↓ ↓ ↓
+| Newton | 349 646 840 1049 200p 227p 412p 742p 1127p
+| Colfax | 405 701 900 1105 220p 245p 428p 758p 1143p
+| Mitchellville | ↓ ↓ 910 1115 230p ↓ 438p 808p ↓
+| Altoona | 425 720 925 1127 245p 305p 450p 819p 1203
+| ar Des Moines, Ia. | 445 740 950 1155 310p 328p 510p 840p 1230
+
+[table 682] Dubuque, Ia.-Monticello-Anamosa-Cedar Rapids, Ia.
+at: 0.05 0.63 0.34 0.80
+date: 2-5-47
+clock: Central
+text: Run Numbers
+■ = No tickets may be honored whose origin and destination are between these points.
+E = See table 683 for additional service.
+cols: 405 403 401 | 400 402 404
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ | PM PM PM
+625p 1255p 900 | lv ▲ Dubuque {E} ar | 1220p 615p 935p
+635p 105p 910 | Key West {E} | 1210p 605p 925p
+640p 110p 915 | Ballyclough | 1205p 600p 920p
+645p 115p 920 | Monastery Road | 1200p 555p 915p
+655p 125p 930 | Fillmore Church | 1150 545p 905p
+700p 130p 935 | Fillmore Station | 1145 540p 900p
+710p 140p 945 | ▲ Cascade | 1135 530p 850p
+730p 200p 1005 | ▲ Monticello | 1115 510p 830p
+740p 210p 1015 | Langworthy | 1105 500p 820p
+750p 220p 1025 | ▲ Anamosa | 1055 450p 810p
+800p 230p 1035 | Fairview | 1045 440p 800p
+810p 240p 1045 | ▲ Springville | 1035 430p 750p
+825p 255p 1100 | ▲ Marion {■} | 1015 415p 730p
+840p 310p 1115 | ar ▲ Cedar Rapids {■} lv | 1000 400p 715p
+
+[table 683] Dubuque-Maquoketa-De Witt-Davenport
+at: 0.35 0.64 0.62 0.81
+date: 2-5-47
+clock: Central
+text: Run Numbers
+D = See table 682 for additional service.
+cols: 503 501 | 500 502
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM AM
+330p 800 | lv ▲ Dubuque, Ia. {D} ar | 1245p 815p
+340p 810 | Key West {D} | 1235p 805p
+f f | Buncombe | f f
+400p 830 | ▲ Zwingle | 1215p 745p
+410p 840 | Otter Creek | 1205p 735p
+420p 850 | Fulton | 1155 725p
+425p 855 | Hurstville | 1150 720p
+430p 900 | ▲ Maquoketa | 1145 715p
+455p 925 | Welton | 1120 650p
+505p 935 | ar ▲ De Witt lv | 1110 640p
+505p 935 | lv ▲ De Witt ar | 1110 640p
+f f | Gamble | f f
+530p 1000 | Mount Joy | 1040 610p
+545p 1015 | ar Davenport, Ia. lv | 1030 600p
+[note] MISPRINT? Table 683, run 502: the column is headed AM but its figures (6 00 to 8 15) are all printed in bold (PM).
+
+[table 687] Des Moines-Indianola
+at: 0.64 0.65 0.97 0.71
+date: 10-1-45
+clock: Central
+text: Run Numbers
+cols: 902 900 904 | 901 903 905
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ Central Time | AM PM PM
+530p 1201p 800 | lv ▲ Des Moines, Ia. ar | 1140 450p 655p
+610p 1240p 840 | ar ▲ Indianola, Ia. lv | 1100 410p 615p
+
+[table 688] Des Moines-Boone
+at: 0.64 0.71 0.97 0.81
+date: 2-5-47
+clock: Central
+text: Run Numbers
+cols: 103 101 | 100 102
+days: Dly Dly | Dly Dly
+PM PM | ^ | AM PM
+= Des Moines, Ia.
+515p 1215p | lv ▲ 505 Grand Ave. ar | 950 500p
+535p 1235p | Saylorville | 930 440p
+552p 1252p | ▲ Polk City | 913 423p
+610p 110p | ▲ Madrid | 855 405p
+620p 120p | ▲ Luther | 845 355p
+645p 145p | ar ▲ Boone, Ia. lv | 820 330p
+[note] MISPRINT? Table 680, run 205: printed 9 40 PM at Ames (C. & N.W. Depot) and 9 35 PM at Ames (Sheldon Munn Hotel), the next stop.
