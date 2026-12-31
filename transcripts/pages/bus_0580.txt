@@ -1,0 +1,272 @@
+format: 2
+page: bus_0580
+printed: 576
+kind: timetable
+company: Gulf Transport Co.
+text: Ride the Rebeliners
+text: Tables 3683-3692a
+
+[signs]
+f = Flag stop.
+# = Rest stop.
+‖ = Meal stop.
+▲ = Agency stations to which baggage may be checked.
+Dly = Daily.
+◊ = Daily except Sundays and Holidays.
+SH = Sundays and Holidays only.
+fhy = Passengers must flag bus on highway.
+c = Operated by Avera Bus Line. All intrastate tickets reading via Gulf Transport Company between Pascagoula, Moss Point and points north of Lucedale will be honored on these schedules.
+♦ = No local passengers handled between points marked thus.
+X = Through schedule between St. Louis and Mobile via Cairo, Union City, Jackson, Tenn., Louisville and Laurel.
+A = Through schedule between St. Louis and Steeleville.
+C = Through schedule between St. Louis and Murphysboro via Sparta and Steeleville.
+= = Service temporarily discontinued account of road conditions.
+▬ = heavy black bar in a column: one bus ends, another begins
+↓ = arrow printed down the column (passes these rows)
+↑ = arrow printed up the column (passes these rows)
+
+[note] (1)-Dixie Greyhound Lines. (2)-Southern Bus Lines. (3)-Teche Greyhound Lines. (5)-Illinois Greyhound Lines. (7)-Southwestern Greyhound Lines. (8)-Southeastern Greyhound. (9)-Florida Greyhound Lines. (10)-Tamiami Trailways. (11)-Burlington Trailways. (12)-Jefferson Transp. (13)-Pennsylvania Greyhound. (15)-Capitol Motor Lines. (17)-Santa Fe Trailways. (19)-Missouri Pacific Trailways. (20)-American Buslines. (21)-Deluxe Trailways. (22)-G. M. & O. R.R. (23)-Modern Trailways.
+[note] GO GULF. Route via "The Rebeliners" To (tables 3691A, 3692, 3692A).
+[note] Empty places are printed as dashed lines.
+
+[table 3683] Hattiesburg-Mobile
+at: 0.04 0.11 0.38 0.31
+date: 3-15-48
+cols: 45 43 41 | 40 42 44
+days: Dly Dly Dly | Dly Dly Dly
+kind 45,43,41,40,42,44 = Bus
+note 45 = See table for 3682 additional service (printed sideways beside the rows Beaumont to Mobile)
+PM PM AM | ^ READ DOWN / READ UP | AM PM PM
+= Hattiesburg, Miss.
+545p 230p 900 | 0 lv Grey. Bus Term. {▲} ar | 1100 300p 800p
+547p 232p 902 | 0 lv Trailways Depot ar | 1058 258p 758p
+f f f | 20 Mahned | f f f
+625p 310p 935 | 23 New Augusta {▲} | 1020 223p 725p
+635p 321p 946 | 30 Beaumont {▲} | 1008 213p 712p
+645p 331p 957 | 37 McLain {▲} | 957 202p 702p
+f f f | 53 Bexley Road | f f f
+#710p #356p #1025 | 59 ar Lucedale {▲} lv | 930 135p 635p
+---
+735p ↓ c1145 | 59 lv Lucedale {▲} ar | c920 125p c510p
+853p ↓ c100p? | 104 ar Moss Point {▲} ar | c810 1207p c400p?
+900p ↓ c110p? | 107 ar Pascagoula {▲} lv | c800 1201p c350p
+---
+720p 406p? 1035 | 59 lv Lucedale {▲} ar | #920 #125p #625p
+f f f | 66 Latonia Road, Miss. | f f f
+750p 435p 1103 | 75 Wilmer, Ala. {▲} | 850 1258p 558p
+f f f | 79 Fairview | f f f
+800p 445p 1113 | 82 Semmes {▲} | 840 1248p 548p
+817p 502p 1137 | 94 Crichton {▲} | 823 1224p 524p
+825p 518p? 1145 | 98 ar Mobile, Ala. {▲} lv | 815 1215p 515p
+
+[table 3683A] Philadelphia-Meridian
+at: 0.04 0.30 0.38 0.40
+date: 3-15-48
+cols: 411 415 | 414 412
+days: Dly Dly | Dly Dly
+kind 411,415,414,412 = Bus
+PM AM | ^ DOWN / READ UP | PM PM
+215p 850 | 0 lv Philadelphia {▲} ar | 1210p 625p
+f f | 6 Indian School | f f
+f f | 13 House | f f
+f f | 23 Collinsville | f f
+f f | 33 Nellieburg | f f
+340p 1015 | 41 ar Meridian, Miss. {▲} lv | 1045 500p
+
+[table 3684] Livingston-York-Butler-Mobile
+at: 0.04 0.39 0.38 0.66
+date: 12-19-47
+cols: 65 63 61 | 60 64 62
+days: Dly Dly Dly | Dly Dly Dly
+kind 65,63,61,60,64,62 = Bus
+PM AM PM | ^ READ DOWN / READ UP | PM PM AM
+200p 700 1015p | lv Birmingham, Ala. (3) ar | 255p 1025p 210
+353p 853 1206 | lv Tuscaloosa ar | 102p 837p 1223
+525p 1025 134 | ar Livingston lv | 1130 705p 1055p
+545p 1045 153 | ar York, Ala. (3) lv | 1110 645p 1035p
+= Run Numbers 65 63 61 | 60 64 62
+540p ↓ ↓ | 0 lv Livingston, Ala. {▲ ♦} ar | 1055 ↑ ↑
+552p 1130 625 | 10 York {▲ ♦} | 1040 615p 955p
+f f f | 14 Bellamy Road | f f f
+621p 1202p 655 | 35 Jachin {▲} | 1007 545p 925p
+#635p 1218p #711 | 46 ar Butler {▲} lv | 950 528p 910p
+---
+530p 1115 ↓ | lv Meridian {▲} ar | 1105 ↑ ↑
+635p 1220p ↓ | ar Butler {▲} lv | 955 ↑ ↑
+---
+645p 1235p 721 | 46 lv Butler {▲} ar | #945 ‖508p #857p
+705p 1258p 744 | 57 Toxey {▲} | 923 446p 836p
+709p 103p 749 | 59 Gilbertown {▲} | 920 442p 832p
+721p 115p 802 | 68 Silas {▲} | 908 429p 822p
+f f f | 72 Cullomberg | f f f
+736p 130p 817 | 78 Millry {▲} | 853 414p 808p
+f f f | 85 Yarbo | f f f
+756p 151p 839 | 92 Chatom {▲} | 833 352p 749p
+806p 201p 849 | 99 Tibbie {▲} | 823 342p 739p
+820p 216p 905 | 110 Deer Park {▲} | 808 327p 725p
+835p 231p 920 | 121 ar Citronelle {▲} lv | 753 310p 710p
+840p 236p 925 | 121 lv Citronelle {▲} ar | 748 305p 705p
+f f f | 128 Gulfcrest | f f f
+859p 256p 946 | 134 Chunchula {▲} | 729 245p 645p
+f f f | 138 Oak Grove Jct. | f f f
+f f f | 147 Eight Mile | f f f
+920p 325p 1015 | 151 Prichard {▲} | 657 214p 615p
+935p 340p 1030 | 155 ar Mobile, Ala. {▲} lv | 645 200p 600p
+
+[table 3686] Kosciusko-Forest-Laurel-Pascagoula-Mobile
+at: 0.38 0.11 0.62 0.38
+date: 3-15-48
+cols: 215 | 212
+days: Dly | Dly
+kind 215,212 = Bus
+AM | ^ DOWN / UP | PM
+745 | 0 lv Kosciusko {▲} ar | 745p
+f | 10 Dossville | f
+f | 13 Singleton School | f
+f | 22 Indian School | f
+825 | 24 ar Carthage {▲} lv | 708p
+825 | 24 lv Carthage {▲} ar | 708p
+f | 30 Ellis School | f
+f | 33 Estes Mills Road | f
+842 | 35 Walnut Grove {▲} | 652p
+855 | 42 Harpersville {▲} | 640p
+f | 45 Hillsboro Road | f
+#909 | 51 ar Forest {▲} lv | 625p
+920 | 51 lv Forest {▲} ar | #605p
+934 | 60 Homewood {▲} | 550p
+f | 64 Lorena | f
+f | 66 Lemon | f
+1000 | 76 Raleigh {▲} | 525p
+1012 | 84 Sylvarena | 510p
+1023 | 91 Bay Springs {▲} | 458p
+1037 | 100 Stringer {▲} | 444p
+f | 106 Mossville Road | f
+f | 110 Shady Grove | f
+1100 | 115 ar Laurel {▲} | 420p
+---
+1125 | 115 lv Laurel {▲} ar | 405p
+300p? | 235 ar Pascagoula {▲} lv | 1201p
+220p | ar Mobile, Ala. {▲} lv | 115p
+[note] The miles of Mobile in table 3686 are smeared and cannot be read.
+
+[table 3688] Lucedale-Pascagoula
+at: 0.38 0.38 0.62 0.51
+date: 3-15-48
+cols: 111 115 | 112 116
+days: Dly Dly | Dly Dly
+kind 111,115,112,116 = Bus
+PM PM | ^ DOWN / UP | PM PM
+735p 135p | 0 lv Lucedale, Miss. {▲} ar | 125p 715p
+f f | 5 Cook's Corner | f f
+f f | 10 Hataway's Store | f f
+754p 154p | 11 Agricola | 105p 657p
+f f | 15 Movella | f f
+f f | 18 Harleston | f f
+818p 218p | 25 Hurley {▲} | 1242p 638p
+f f | 29 Big Point | f f
+850p 250p | 43 Escatawpa | 1210p 604p
+853p 253p | 45 Moss Point {▲} | 1207p 601p
+900p 300p | 48 ar Pascagoula {▲} lv | 1201p 555p
+
+[table 3689] Meridian-Butler-Mobile
+at: 0.38 0.51 0.62 0.66
+date: 12-19-47
+cols: 405 401 | 402 404
+days: Dly Dly | Dly Dly
+kind 405,401,402,404 = Bus
+PM AM | ^ DOWN / UP | AM PM
+530p 1115 | 0 lv Meridian, Miss. {▲} ar | 1105 405p
+f f | 10 Vimville | f f
+601p 1145 | 16 Whynot, Miss. {▲} | 1032 335p
+611p 1156 | 23 Yantley, Ala. {▲} | 1021 325p
+617p 1202p | 27 Pushmataha {▲} | 1015 319p
+625p 1210p | 31 Lisman {▲} | 1007 311p
+635p 1220p | 39 ar Butler, Ala. {▲} lv | 955 300p
+---
+645p 1235p | 39 lv Butler, Ala. {▲} ar | 945 .
+935p 340p | ar Mobile, Ala. {▲} lv | 645 .
+
+[table 3691] Jackson, Miss.-Tylertown-Bogalusa
+at: 0.62 0.11 0.96 0.42
+date: 12-1-47
+cols: 603 601 701 | 702 602 604 802
+days: Dly Dly Dly | Dly Dly Dly Dly
+kind 603,601,701,702,602,604,802 = Bus
+PM AM PM | ^ READ DOWN / READ UP | AM PM PM PM
+. . 400p | 0 lv Jackson, Miss. {▲} ar | 1105 . . .
+. . 445p | 27 Crystal Springs {▲} | 1020 . . .
+. . f | 29 Carr's Store | f . . .
+. . f | 33 Gatesville Road | f . . .
+. . 510p | 38 Hopewell {▲} | 955 . . .
+. . 527p | 45 Georgetown {▲} | 938 . . .
+. . 533p | 47 Steen's Store | 930 . . .
+. . 557p | 59 Rockport {▲} | 908 . . .
+. . 612p | 65 Oma {▲} | 853 . . .
+. . 627p | 72 Wanilla | 838 . . .
+. . #642p | 80 ar Monticello {▲} lv | 823 . . .
+. . 647p | 80 lv Monticello {▲} ar | #813 . . .
+. . 702p | 89 A. Smith Store {▲} | 758 . . .
+. . 707p | 92 Divide | 753 . . .
+. . 709p | 93 Renfro's Store {▲} | 751 . . .
+. . 730p | 98 Sartinsville {▲} | 735 . . .
+. . f | 99 Mannings X | f . . .
+. . f | 106 Salem | f . . .
+. . 755p | 115 ar Tylertown {▲} lv | 705 . . .
+330p 715 ▬ | 115 lv Tylertown {▲} ar | . 125p 915p .
+f f . | 118 Lexie, Miss. | . f f .
+351p 736 [801] | 125 Warnerton, La. {▲} | . 104p 855p .
+402p 747 . | 130 Clifton {▲} | . 1253p 846p .
+415p 800 [Dly_AM] | 136 ar Franklinton {▲} lv | . 1240p 835p .
+---
+415p 800 710 | 136 lv Franklinton {▲} ar | . 1240p 835p 925p
+f f ↓ | 147 Sheridan | . f f ↑
+↓ ↓ 726 | Enon | . ↑ ↑ 905p
+↓ ↓ 744 | Isabel Road | . ↑ ↑ 848p
+↓ ↓ 802 | Sun | . ↑ ↑ 831p
+↓ ↓ 813 | Rio | . ↑ ↑ 821p
+455p 843 843 | 157 ar Bogalusa WEB Sta. {▲} lv | . 1201p 758p 758p
+. 840 840 | 157 ar Bogalusa GMO Dpt {▲} lv | . . 755p 755p
+---
+. 900 900 | lv Bogalusa {▲} (22) ar | . . 750p 750p
+. 1059 1059 | ar New Orleans (22) lv | . . 600p 600p
+
+[table 3691A] Memphis-Meridian-Mobile
+at: 0.04 0.71 0.35 0.81
+cols: #1 #2 #3 | #4 #5 #6
+days: Dly Dly Dly | Dly Dly Dly
+kind #1,#2,#3,#4,#5,#6 = Bus
+AM PM AM | ^ DOWN / UP | AM PM AM
+100 430p 730 | lv Memphis, Tenn. (1) ar | 1100 705p 1220
+310 650p 942 | ar New Albany, Miss. (1) lv | 840 445p 1013p
+---
+500 655p 950 | lv New Albany, Miss. ar | 830 425p 1007p
+1015 ↓ 340p | ar Meridian lv | ↑ 1045 500p
+220p 300 745p | ar Mobile, Ala. lv | 1215 700 115p
+= For Complete Schedules See Table No. 3682
+
+[table 3692] St. Louis-Mobile
+at: 0.36 0.71 0.64 0.81
+cols: #1 #2 | #3 #4
+days: Dly Dly | Dly Dly
+kind #1,#2,#3,#4 = Bus
+PM AM | ^ DOWN / UP | AM PM
+645p 800 | lv St. Louis, Mo. ar | 845 850p
+1118p 1240p | ar Cairo, Ill. lv | 400 335p
+220 355p | ar Jackson, Tenn. lv | 100 1201p
+1105 1220 | ar Laurel, Miss. lv | 420p 255
+220p 300 | ar Mobile, Ala. lv | 115p 1215
+= For Complete Schedules See Table No. 3682
+
+[table 3692A] Birmingham-Tuscaloosa-Mobile
+at: 0.65 0.71 0.96 0.81
+cols: #1 #2 #3 | #4 #5 #6
+days: Dly Dly Dly | Dly Dly Dly
+kind #1,#2,#3,#4,#5,#6 = Bus
+PM AM PM | ^ DOWN / UP | PM PM AM
+200p 700 1015p | lv Birmingham, Ala. (3) ar | 255p 1025p 210
+353p 853 1206 | lv Tuscaloosa ar | 102p 837p 1223
+545p 1045 153 | ar York (3) lv | 1110 645p 1035p
+---
+552p 1130 625 | lv York ar | 1040 615p 955p
+935p 340p 1030 | ar Mobile, Ala. lv | 645 200p 600p
+= For Complete Schedules See Table No. 3684
