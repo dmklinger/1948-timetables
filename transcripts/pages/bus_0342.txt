@@ -1,0 +1,200 @@
+format: 2
+page: bus_0342
+printed: 338
+kind: timetable
+company: Badger Coaches, Inc.; Cherry Transit Lines; Badger Bus Lines, Inc.; Wisconsin Northern Transportation Co.; Oelwein-Waterloo Bus Line
+text: Tables 974d-976a
+
+[table 974d] MADISON—LAKE MILLS—MILWAUKEE. Madison to Milwaukee 99 minutes
+at: 0.05 0.09 0.50 0.22
+date: 1948-06-15
+company: Badger Coaches, Inc., 1313 Regent Street, Madison, Wisconsin
+reads: down
+cols: - - - - - - -
+days: Dly Dly Dly Dly Dly A Dly
+X = No Interstate passengers may be picked up or discharged at points marked X.
+♦ = Highway stops only.
+■ = Highway stops only except Fri., Sat. and Sun.
+A = These trips operated on Friday, Saturday, Sunday, Holidays and days preceding Holidays.
+f = ? (at Johnson Creek, at the fX points and in the Delafield row; not explained on this table)
+AM AM PM PM PM PM PM | ^
+730 1000 1230p ♦300p 530p 800p 1030p | lv Madison, Wis. {fare .00}
+♦745 ♦1015 ♦1245p ♦315p ♦545p ♦815p ♦1045p | Cottage Grove {f X} {fare .25}
+750 ♦1020 1250p ♦320p 550p ♦820p 1050p | Deerfield {f X} {fare .35}
+800 ♦1030 100p ♦330p 600p ♦830p 1100p | Lake Mills {fare .50}
+810 ♦1040 ♦110p ♦340p 610p ♦840p ■1110p | Johnson Creek {f} {fare .65}
+815 1045 115p 345p 615p 845p 1115p | Farmington Cor. {f X} {fare .80}
+820 1050 120p 350p 620p 850p 1120p | Concord Cor. {f X} {fare .90}
+825 1055 125p 355p 625p 855p 1125p | Indian Mound {f X} {fare 1.00}
+825 1055 125p 355p 625p 855p 1125p | Summit {f X} {fare 1.05}
+f - f - f - f | Delafield {fare 1.10}
+909 1139 209p 439p 709p 939p 1209 | ar Milwaukee {fare 1.55}
+
+[table 974d] MILWAUKEE—LAKE MILLS—MADISON. Milwaukee to Madison 99 minutes
+at: 0.05 0.22 0.50 0.34
+date: 1948-06-15
+company: Badger Coaches, Inc.
+reads: down
+cols: - - - - - - -
+days: Dly Dly Dly Dly Dly A Dly
+X = No Interstate passengers may be picked up or discharged at points marked X.
+♦ = Highway stops only.
+■ = Highway stops only except Fri., Sat. and Sun.
+A = These trips operated on Friday, Saturday, Sunday, Holidays and days preceding Holidays.
+f = ? (at Johnson Creek, at the fX points and in the Delafield row; not explained on this table)
+AM AM PM PM PM PM PM | ^
+730 1000 1230p 300p 530p 800p 1030p | lv Milwaukee {fare .00}
+f - f - f - f | Delafield {fare .50}
+815 1045 115p 345p 615p 845p 1115p | Summit {f X} {fare .50}
+815 1045 115p 345p 615p 845p 1115p | Indian Mound {f X} {fare .60}
+820 1050 120p 350p 620p 850p 1120p | Concord Cor. {f X} {fare .70}
+825 1055 125p 355p 625p 855p 1125p | Farmington Cor. {f X} {fare .80}
+830 ♦1100 ♦130p ♦400p 630p ♦900p ■1130p | Johnson Creek {f} {fare .95}
+840 ♦1110 140p ♦410p 640p ♦910p 1140p | Lake Mills {fare 1.05}
+850 ♦1120 150p ♦420p 650p ♦920p ♦1150p | Deerfield {f X} {fare 1.25}
+♦855 ♦1125 ♦155p ♦425p ♦655p ♦925p ♦1155p | Cottage Grove {f X} {fare 1.40}
+909 1139 209p 439p 709p 939p 1209 | ar Madison {fare 1.55}
+
+[note] 974d: No local passengers picked up or discharged at Delafield.
+[note] 974d: In the Delafield row the columns without f are filled with a dashed line.
+
+[table 975] MADISON—MONROE—FREEPORT
+at: 0.05 0.40 0.50 0.56
+date: 1948-04-05
+clock: Central (CST)
+company: Badger Bus Lines, Inc., H. E. Meier, Pres.; L. J. Ogilvie, Traffic Mgr., 1313 Regent Street, Madison, 5, Wis.
+cols: - - - - | - - -
+days: Sun Dly Dly Dly | Dly Dly Dly
+PM PM PM AM | ^ | AM PM PM
+800p 530p 1245p 745 | lv Madison, Wis. ar {fare_.00_.00_1.50_2.70} | 940 1220p 735p
+825p 555p 110p 805 | Verona {fare_.25_.45_1.50_2.70} | 915 1155 710p
+830p 600p 115p 810 | Paoli {fare_.35_.65_1.40_2.55} | 910 1150 705p
+835p 605p 120p 815 | Basco {fare_.35_.65_1.40_2.55} | 905 1145 700p
+840p 610p 125p 820 | Belleville {fare_.50_.90_1.30_2.35} | 900 1140 655p
+900p 625p 140p 835 | New Glarus {fare_.70_1.30_1.05_1.90} | 845 1125 635p
+. 635p 150p 845 | Monticello {fare_.85_1.55_.90_1.65} | 835 1115 625p
+. 700p 210p 905 | Monroe {fare_1.10_2.00_.65_1.20} | 815 1055 605p
+. 710p 225p 915 | Clarno Corners, Wis. {fare_1.25_2.25_.50_.90} | 805 1045 555p
+. 715p 230p 920 | Oneco, Ill. {fare_1.35_2.45_.40_.75} | 800 1040 550p
+. 720p 235p 925 | Orangeville {fare_1.40_2.55_.35_.65} | 755 1035 545p
+. 730p 245p 930 | Cedarville {fare_1.50_2.70_.25_.45} | 750 1030 540p
+. 740p 255p 945 | ar Freeport, Ill. lv {fare_1.50_2.70_.00_.00} | 740 1020 530p
+
+[note] 975: Connections at Freeport for Peoria, Springfield, St. Louis, Chicago, Dixon, Ill. and Dubuque, Iowa. At Madison for Green Bay, Milwaukee, Oshkosh, Stevens Point, Watertown and other Wisconsin points; Chicago and intermediate points, also Minneapolis and Minnesota points. Sun—Sunday only. Baggage liability $25.00.
+
+[table 975a] MADISON—NEW GLARUS—DARLINGTON
+at: 0.05 0.56 0.50 0.65
+date: 1948-04-05
+company: Via Badger Bus Lines, Inc.
+cols: - - - - | - - -
+days: Sun ExS Sat. Dly | Dly Sat. Dly
+PM PM PM AM | ^ | AM PM PM
+800p 530p 1245p 745 | lv Madison, Wis. ar {fare_.00_.00_1.50_2.70} | 940 1220p 735p
+900p 625p 140p 835 | ar New Glarus lv {fare_.70_1.30_.95_1.75} | 845 1125 635p
+900p 650p 145p 845 | lv New Glarus ar {fare_.70_1.30_.95_1.75} | 835 1125 625p
+920p 710p 205p 905 | Blanchardville {fare_1.05_1.80_.60_1.10} | 810 1100 600p
+935p 725p 220p 920 | Argyle {fare_1.25_2.25_.40_.75} | 755 1045 545p
+950p 740p 235p 935 | Lamont {fare_1.45_2.65_.25_.45} | 740 1030 530p
+1005p 755p 250p 950 | ar Darlington, Wis. lv {fare_1.50_2.70_.00_.00} | 725 1015 515p
+
+[note] 975a: Sideways beside the table: Sat.—Saturday only.
+
+[table 975b] OELWEIN—WATERLOO
+at: 0.05 0.69 0.50 0.79
+date: 1948-05-05
+clock: Central Standard Time
+company: Oelwein-Waterloo Bus Line, George R. Dewees, Owner, Oelwein, Ia.
+cols: - - - - - - | - - - - -
+days: ExS Sun Sat. ExS Sat. Dly | Dly Sat. ExS Sun ExS
+ExS = Daily except Sunday.
+Dly = Daily.
+Sun = Sunday only.
+Sat. = Saturday only.
+PM PM PM PM AM AM | ^ | AM PM PM PM AM
+900p 730p 230p 100p 1000 500 | lv Oelwein, Ia. ar | 845 145p 655p 1030p 1245
+915p 745p 245p 115p 1015 515 | Hazleton | 830 130p 640p 1015p 1230
+930p 805p 305p 135p 1030 535 | Independence | 810 110p 620p 955p 1210
+1000p 830p 325p 200p 1100 600 | Jesup | 750 1250p 550p 935p 1150p
+1030p 905p 355p 230p 1130 635 | ar Waterloo, Ia. lv | 720 1220p 520p 905p 1120p
+
+[note] 975b: Connects with buses for Cedar Rapids, Mason City, Fort Dodge and Des Moines; also I. C. Land O'Corn Train. No local tickets between Independence and Waterloo and Jesup and Waterloo (except commuters).
+
+[table 976] STURGEON BAY—ALGOMA—GREEN BAY
+at: 0.51 0.09 0.97 0.29
+date: 1948-06-15
+company: Cherry Transit Lines, Irwin C. Holschuh, Mgr., 860 Shawano Ave., Green Bay, Wisconsin
+cols: 11 9 7 5 3 1 | 2 4 6 8 10 12
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+♦ = Bus No. 7 will deliver passengers to the C. M. S. P. & P. Depot, that wish to take the southbound “Chippewa” to Milwaukee and Chicago, due to leave at 5 20 p.m.
+■ = Bus No. 10 daily, will meet the C. M. S. P. & P. “Chippewa” from Chicago due at 4 40 p.m.
+f = All stations marked with “f” are flag stations.
+Dly = Daily including Sundays.
+ExS = Daily except Sundays.
+note 7 = ♦ (printed beside the run number)
+note 10 = ■ (printed beside the run number)
+PM PM PM PM AM AM | ^ Run Numbers | AM AM PM PM PM PM
+1015p 700p 240p 215p 935 700 | lv Sturgeon Bay, Wis. ar | 800 1050 215p 510p 635p 1000p
+1020p 705p 250p 220p 940 705 | Sawyer {f} | 750 1045 205p 455p 630p 955p
+1035p 715p 255p - 955 - | Brussells {f} | 735 - 150p 440p - -
+1045p 725p 305p - 1005 - | Dykesville {f} | 725 - 140p 430p - -
+1055p 735p 315p - 1015 - | Bay Settlement {f} | 715 - 130p 420p - -
+- - - 255p - 720 | Maplewood {f} | - 1030 - - 615p 940p
+- - - 240p - 730 | Forestville {f} | - 1025 - - 610p 930p
+- - - 250p - 740 | Algoma | - 1015 - - 555p 920p
+- - - 300p - 750 | Rio Creek {f} | - 1000 - - 545p 910p
+- - - 310p - 800 | Casco | - 955 - - 540p 900p
+- - - 320p - 810 | Luxemburg | - 945 - - 530p 850p
+- - - 330p - 820 | New Franken {f} | - 935 - - 520p 840p
+1110p 755p 345p 345p 1035 835 | ar Green Bay, Wis. (Bus Sta) lv | 705 920 110p 400p 505p 825p
+1115p 800p 355p 400p 1045 845 | ar C. & N. W. Depot lv | 700 910 100p 355p 445p 820p
+
+[note] 976: All buses leave and arrive from C. & N. W. R.R. Station in Green Bay, Wis. (Ticket Office Union Bus Sta.) All buses leave and arrive at Carmen Hotel, Sturgeon Bay, Wis. (Ticket Office Carmen Hotel).
+[note] 975 and 975a: the fares beside the stations {fare_a_b_c_d} are O.W. and R.T. from the first station, then O.W. and R.T. from the last.
+[note] 976a: fares in the same order.
+[note] 976: Arrows in the columns mark places the bus passes.
+[note] MISPRINT? Table 976, run 5: Maplewood is printed 2 55 P M, before Forestville 2 40; surely meant about 2 35, between Sawyer 2 20 and Forestville 2 40.
+
+[table 976a] EAU CLAIRE—TREGO—SUPERIOR
+at: 0.51 0.34 0.97 0.62
+date: 1948-05-06
+clock: Central (CST)
+company: Wisconsin Northern Transportation Co., A. E. Berg, Manager, Rice Lake, Wis.
+text: Passenger and Mail Service
+cols: - - - - | - - - -
+days: Dly Dly Dly ExS | Dly Dly ExS Dly
+▲ = Agency stations to which baggage may be checked.
+f = ? not explained (flag stop)
+PM PM PM AM | ^ | AM PM PM PM
+800p 540p 150p . | lv Eau Claire, Wis. ar {▲} {fare_.00_.00_3.05_5.50} | 1000 315p . 720p
+825p 605p 215p . | Chippewa Falls {▲} {fare_.25_.45_2.85_5.15} | 935 248p . 655p
+f f f . | Eagleton {fare_.40_.75_2.65_4.80} | f f . f
+850p 630p 240p . | Bloomer {▲} {fare_.55_1.00_2.50_4.50} | 910 223p . 630p
+905p 645p 255p . | New Auburn {▲} {fare_.70_1.30_2.20_4.00} | 855 208p . 615p
+920p 700p 310p . | Chetek {▲} {fare_.90_1.65_2.10_3.80} | 840 153p . 600p
+935p 715p 325p . | Cameron {▲} {fare_1.05_1.85_2.00_3.60} | 825 138p . 545p
+950p 730p 340p . | ar Rice Lake lv {▲} {fare_1.15_2.10_1.90_3.45} | 810 123p . 530p
+. . 340p 600 | lv Rice Lake ar {▲} {fare_1.15_2.10_1.90_3.45} | . 123p 520p .
+. . f f | Haugen {fare_1.35_2.45_1.70_3.10} | . f f .
+. . f f | Sarona {fare_1.50_2.70_1.55_2.80} | . f 457p .
+. . 420p 650 | ar Spooner lv {▲} {fare_1.60_2.90_1.40_2.55} | . 1230p 431p .
+. . 440p 650 | lv Spooner ar {▲} {fare_1.60_2.90_1.40_2.55} | . 1215p 431p .
+. . 453p 703 | Trego {▲} {fare_1.80_3.25_1.30_2.35} | . 1202p 415p .
+. . - 712 | Earl {fare_1.85_3.35_1.40_2.55} | . - - .
+. . - 721 | Springbrook {fare_1.95_3.55_1.50_2.70} | . - - .
+. . - 751 | Hayward {▲} {fare_2.10_3.80_1.50_2.70} | . - - .
+. . f - | Lampson {fare_1.95_3.55_1.40_2.55} | . f 359p .
+. . 520p 834 | Minong {▲} {fare_1.95_3.55_1.00_1.80} | . 1134 336p .
+. . f f | Wascott {fare_2.25_4.05_1.00_1.80} | . f 323p .
+. . 542p 855 | Gordon {▲} {fare_2.25_4.05_.75_1.35} | . 1112 310p .
+. . 554p 912 | Solon Springs {▲} {fare_2.45_4.45_.65_1.20} | . 1103 249p .
+. . f 927 | Bennett {fare_2.55_4.60_.50_.90} | . f 231p .
+. . f 936 | Hawthorne {fare_2.65_4.80_.40_.70} | . f 221p .
+. . 624p 945 | Middle River {fare_2.70_4.90_.35_.60} | . 1033 211p .
+. . f f | Rockmont {fare_2.75_4.95_.35_.55} | . f f .
+. . f f | Amnicon Falls {fare_2.80_5.05_.35_.55} | . f f .
+. . 630p 954 | Morrison's Cor. {fare_2.80_5.05_.25_.45} | . 1025 201p .
+. . f 1000 | Parkland {fare_2.90_5.25_.30_.40} | . f 153p .
+. . f 1004 | Itasca {fare_2.95_5.35_.25_.35} | . f f .
+. . f 1008 | Allouez {fare_3.00_5.40_.25_.30} | . f f .
+. . 645p 1012 | East End {fare_3.00_5.40_.25_.30} | . 1007 138p .
+. . 655p 1020 | ar Superior, Wis. lv {▲} {fare_3.05_5.50_.00_.00} | . 1000 130p .
