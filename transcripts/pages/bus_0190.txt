@@ -1,0 +1,232 @@
+format: 2
+page: bus_0190
+printed: 186
+kind: timetable
+company: Pacific Greyhound Lines
+
+[note] Page heading: Tables 302-305.
+
+[signs]
+▲ = Interline ticket office.
+♟ (small drop-like figure) = in table 302: Via Yountville and St. Helena. In table 305: Via connecting schedules.
+■ = Via Cobb, Hobergs, Adams Springs, Salminas, Lower Lake Jct., Kelseyville, Finley and Lakeport.
+△ = Operates via Clear Lake Highlands, Austin's Resort and Lucerne.
+= = Service suspended during winter months.
+# = Rest stop.
+‖ = Meal stop.
+f = Flag stop.
+N = North Coast Transportation.
+ExW = Daily except Wednesday.
+L = ? not explained
+
+[table 302] Calistoga-Middletown and Lake County Resorts
+at: 0.03 0.05 0.28 0.22
+date: 1948-06-15
+cols: - | - -
+days: Dly | Dly Dly
+AM | ^ | PM PM
+1035 | lv San Francisco (7th) ar | 1242p 125p
+1235p | ar Napa lv | 1045 1140
+---
+1240p | lv Napa {♟} ar | 1035 1135
+‖135p | ar Calistoga {♟} lv | 940 1040
+---
+200p | lv Calistoga ar | 935 1030
+#240p | ar Middletown lv | 855 950
+---
+250p | lv Middletown {■} ar | 845 ↑
+500p | ar Upper Lake {■} lv | 700 ↑
+---
+. | lv Middletown ar | . 940
+. | ar Lower Lake lv | . 845
+---
+. | lv Lower Lake ar | . .
+. | ar Upper Lake lv | . .
+---
+. | lv Upper Lake ar | . .
+. | ar Ukiah, Calif. lv | . .
+
+[table 303] Medford-Crescent City
+at: 0.03 0.29 0.28 0.40
+date: 1948-06-15
+cols: - | -
+days: Dly | Dly
+note - rows Idlewild Calif, to Idlewild Calif, = MISPRINT? the up column has 3 13 here between 2 15 and 2 55
+AM | ^ | PM
+850 | lv Medford, Oreg. ar | 525p
+1000 | lv Grants Pass, Oreg. {▲} ar | #405p
+1016 | Wilderville | 338p
+1036 | Selma | 321p
+1046 | Kerby | 311p
+1101 | Caves Jct. | 255p
+1252p | Idlewild Calif, | 313p
+150p | ar Crescent City, Calif. lv | 215p
+
+[table 303A] Fresno-Coalinga
+at: 0.03 0.41 0.28 0.49
+date: 1948-06-15
+cols: - - | - -
+days: . Dly | Dly .
+. PM | ^ | AM .
+. 615p | lv Fresno, Calif. ar | 850 .
+. 645p | Caruthers | 820 .
+. 700p | Riverdale | 808 .
+. 708p | Lanare | 757 .
+. 750p | Oil King School | 715 .
+. 805p | ar Coalinga, Calif. lv | 700 .
+
+[table 304] Truckee-Tahoe City
+at: 0.03 0.50 0.28 0.57
+date: 1948-06-15
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM PM
+650p 725 | lv Truckee, Cal. {▲} ar | 535p 1000p
+725p 800 | Tahoe Tavern | 500p 925p
+730p 805 | ar Tahoe City, Cal. lv | 455p 920p
+
+[table 304A] Oroville-Quincy-Portola
+at: 0.03 0.58 0.28 0.79
+date: 1948-06-15
+cols: - | -
+days: Dly | Dly
+text: ExW = Daily except Wednesday (printed sideways left of the down column).
+PM | ^ | PM
+300p | lv 0 Oroville ar | 130p
+340p | 23 Plumas Trail | 1252p
+347p | 27 Pulga Bridge | 1244p
+407p | 39 Storrie | 1219p
+424p | 49 Belden | 1211p
+434p | 54 Rich Bar | 1202p
+446p | 60 Virgilia | 1151
+458p | 67 Paxton | 1140
+502p | 69 Keddie Jct. | 1136
+#542p | ar 79 Quincy lv | 1057
+555p | lv 79 Quincy {△ #} ar | 1050
+f | 85 Massac Jct. {△} | f
+613p | 89 Spg. Garden {△} | 1032
+f | 93 Sloat Jct. {△} | f
+635p | 101 Feather River Inn {△} | 1010
+639p | 102 Blairsden {△} | 1006
+f | Delleker {△} | f
+700p | ar 113 Portola {△} lv | 945
+
+[table 305] San Francisco-Oakland-Davis Jct.-Marysville-Palermo-Oroville-Chico-Redding-Portland
+at: 0.29 0.05 0.96 0.79
+date: 1948-05-26
+reads: down
+cols: | 318 342 316 326 306 374 310 300 378 328 312 157 376 324 302 308 350 320 304 764
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: Read down. The figures at the column heads and in the rows Run Numbers are run numbers. See Restrictions is printed on a brace beside the stations Sacramento to Chico.
+text: Restrictions: No passengers, baggage or express shall be transported locally between Chico and Sacramento and intermediate points of U.S. 99-E. nor between San Francisco, Oakland and Sacramento on the one hand and the territory along, between and including Wheatland and Roseville on the other via this route.
+note 378 = At Chico an arrow runs from this column into column 328.
+note 328 = At Redding an arrow runs from this column into column 312.
+note 324 = At Redding an arrow runs from this column into column 302.
+note 350 = At Chico an arrow runs from this column into column 320.
+note 320 = At Redding an arrow runs from this column into column 304.
+note 342 rows Yolo to Yolo = MISPRINT? printed 6 14, earlier than 6 25 at Woodland
+| ^ | AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM
+| San Francisco (5th St.) {▲} Lv | 1201 . . 700 700 745 . 915 1150 . 1245p . 435p . 510p 510p 650p . 815p 930p
+| San Francisco (7th St.) {▲} Lv | - . . - - 755 . - - . - . 445p . - - 700p . - 940p
+| Oakland, Cal. {▲} Ar | 1225 . . 725 725 820 . 940 1215p . 110p . - . 535p 535p 725p . 840p -
+| Oakland, Cal. {▲} Lv | 1230 . . 730 730 825 . 945 1220p . 115p . ♟425p . 540p 540p 730p . 845p 1010p
+---
+| Berkeley {▲} | - . . ♟700 - ♟830 . 1000 1240p . - . - . 555p 555p ♟730p . - -
+---
+| West Berkeley | 1245 . . 740 740 840 . 1003 1245p . 130p . ♟440p . 558p 558p 745p . 900p ↓
+| Albany {▲} | 1249 . . 744 744 844 . 1008 1249p . 134p . ♟444p . 603p 603p 749p . 904p ↓
+| Richmond (S. Pab.&McD.) {▲} Lv | 102 . . 757 757 857 . 1020 1258p . 147p . ♟500p . 615p 615p 802p . 917p ↓
+| Richmond (23rd & McD.) {▲} Lv | 105 . . 800 800 900 . 1024 101p . 150p . 520p . 619p 619p 805p . 920p 1040p
+| Pinole {▲} | 121 . . 811 811 916 . 1038 115p . 205p . L . 633p 633p 821p . 935p L
+| Rodeo {▲} | 126 . . 816 816 921 . 1044 121p . 211p . L . 639p 639p 826p . 941p L
+| Vallejo {▲} Ar | 140 . . 830 830 935 . 1100 135p . 225p . 550p . 655p 655p 840p . 955p 1110p
+---
+| Vallejo {▲} Lv | 150 . . 835 835 945 . 1105 145p . 235p . 600p . 705p 705p 850p . 1005p 1120p
+| Fairfield {▲} | 210 . . 902 902 1012 . 1132 212p . 302p . 630p . 732p 732p 917p . 1035p 1150p
+| Vacaville {▲} | 230 . . 915 915 1015 . 1144 224p . 314p . - . 744p 753p 929p . 1045p 1201
+| Dixon {▲} | 243 . . 930 ↓ 1040 . 1200p 240p . 330p . - . 800p ↓ 945p . - 1220
+| Davis Depot {▲} | - . . - ↓ 1055 . - - . - . - . - ↓ 1000p . - 1235
+| Milk Farm | f . . f ↓ f . f 243p . f . L . f ↓ f . f f
+| Davis Jct. {▲} Ar | 253 . . 945 ↓ 1100 . 1215p 255p . 345p . L . 815p ↓ 1005p . 1110p ↓
+| Davis Jct. {▲} Lv | 253 . . 945 ↓ 1100 . 1215p 255p . 345p . L . 815p ↓ 1005p . 1110p ↓
+| Woodland {▲} {#} Ar | #308 . . #1000 ↓ #1115 . ‖1230p #310p . #400p . #715p . #830p ↓ #1020p . #1125p ↓
+---
+| Run Numbers | [3141] [342] . [3147] ↓ [3135] . [3137] [3139] . [3129] [157] [3145] . [681] ↓ [681] . [695] ↓
+---
+| Sacramento {▲} Lv | 215 545 . 845 ↓ 1030 . 1201p 145p . 315p 425p 630p . 740p ↓ 740p . 1045p ↓
+| Woodland {▲} Ar | 300 620 . 925 ↓ 1110 . 1240p 225p . 355p 505p 710p . 820p ↓ 820p . 1130p ↓
+---
+| Run Numbers | [318] . . [326] ↓ [374] . [300] [378] . [312] . [376] . [302] ↓ [350] . [304] ↓
+---
+| Woodland {▲} Lv | 320 625 . 1010 ↓ 1130 . 105p 315p . 410p 550p 725p . 840p ↓ 1030p . 1140p ↓
+| Knights Landing | ↓ ↓ . ↓ ↓ 1147 . ↓ 332p . ↓ ↓ 742p . ↓ ↓ 1047p . ↓ ↓
+| Robbins | ↓ ↓ . ↓ ↓ 1154 . ↓ 339p . ↓ ↓ 749p . ↓ ↓ 1054p . ↓ ↓
+| Tudor Road | ↓ ↓ . ↓ ↓ 1209p . ↓ 354p . ↓ ↓ 804p . ↓ ↓ 1109p . ↓ ↓
+| Oswald | ↓ ↓ . ↓ ↓ 1216p . ↓ 401p . ↓ ↓ 811p . ↓ ↓ 1116p . ↓ ↓
+| Yuba City {▲} | ↓ ↓ . ↓ ↓ 1224p . ↓ 410p . ↓ ↓ 820p . ↓ ↓ 1125p . ↓ ↓
+| Marysville {▲} {#} Ar | ↓ ↓ . ↓ ↓ 1230p . ↓ #415p . ↓ ↓ #825p . ↓ ↓ #1130p . ↓ ↓
+---
+| Sacramento {▲} Ar | ↓ ↓ . ↓ ↓ ↓ . ↓ ↓ . ↓ ↓ ↓ . ↓ ↓ ↓ . ↓ 1255
+---
+| Run Numbers | ↓ ↓ [316] ↓ ↓ ↓ [310] ↓ ↓ [328] ↓ ↓ ↓ [324] ↓ ↓ ↓ [320] ↓ [322]
+---
+| Sacramento {▲} Lv | ↓ ↓ 815 ↓ ↓ ↓ 1050 ↓ ↓ 250p ↓ ↓ ↓ 710p ↓ ↓ ↓ 1020p ↓ 135
+| Roseville {▲} | ↓ ↓ 852 ↓ ↓ ↓ 1127 ↓ ↓ 327p ↓ ↓ ↓ 745p ↓ ↓ ↓ 1051p ↓ 206
+| Lincoln | ↓ ↓ 909 ↓ ↓ ↓ 1144 ↓ ↓ 344p ↓ ↓ ↓ 800p ↓ ↓ ↓ 1106p ↓ 221
+| Sheridan | ↓ ↓ 920 ↓ ↓ ↓ 1155 ↓ ↓ 355p ↓ ↓ ↓ 811p ↓ ↓ ↓ 1117p ↓ 232
+| Wheatland {▲} | ↓ ↓ 926 ↓ ↓ ↓ 1201p ↓ ↓ 401p ↓ ↓ ↓ 817p ↓ ↓ ↓ 1123p ↓ 238
+| Marysville {▲} {#} Ar | ↓ ↓ #945 ↓ ↓ ↓ ‖1220p ↓ ↓ #420p ↓ ↓ ↓ #835p ↓ ↓ ↓ 1140p ↓ #255
+| Marysville {▲} Lv | ↓ ↓ 955 ↓ ↓ 1245p 100p ↓ 425p 430p ↓ ↓ 840p 845p ↓ ↓ 1140p 1150p ↓ 305
+| Yuba City {▲} | ↓ ↓ 1000 ↓ ↓ 1250p 105p ↓ 430p 435p ↓ ↓ 845p 850p ↓ ↓ 1145p 1155p ↓ 310
+| Live Oak {▲} | ↓ ↓ 1015 ↓ ↓ 105p 120p ↓ 445p 450p ↓ ↓ 900p 905p ↓ ↓ 1200 1210 ↓ 325
+| Gridley {▲} Ar | ↓ ↓ 1026 ↓ ↓ 116p 131p ↓ 456p 501p ↓ ↓ 911p 916p ↓ ↓ 1210 1220 ↓ 336
+| Gridley {▲} Lv | ↓ ↓ 1026 ↓ ↓ 116p 131p ↓ 456p 501p ↓ ↓ 911p 916p ↓ ↓ 1210 1220 ↓ 336
+| East Gridley | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Honcut Road | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Robinson's Corner | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Palermo Road | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Palermo | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+---
+| Run Numbers | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+---
+| Biggs {▲} | ↓ ↓ 1033 ↓ ↓ 123p 138p ↓ 503p 508p ↓ ↓ 917p - ↓ ↓ 1217 - ↓ -
+| Biggs Road | ↓ ↓ f ↓ ↓ f f ↓ f f ↓ ↓ f f ↓ ↓ f f ↓ f
+| Richvale | ↓ ↓ - ↓ ↓ - - ↓ - - ↓ ↓ - - ↓ ↓ - - ↓ -
+| Oroville Wye | ↓ ↓ 1043 ↓ ↓ 133p 148p ↓ 514p 519p ↓ ↓ 927p 927p ↓ ↓ 1227 1231 ↓ 348
+---
+| Oroville {▲} Ar | ↓ ↓ 1054 ↓ ↓ 145p 200p ↓ 525p 530p ↓ ↓ 938p 938p ↓ ↓ 1238 1242 ↓ 358
+| Oroville {▲} Lv | ↓ ↓ 1100 ↓ ↓ 150p 205p ↓ 530p 535p ↓ ↓ 940p 940p ↓ ↓ 1240 1245 ↓ 400
+| Durham Road | ↓ ↓ f ↓ ↓ f f ↓ f f ↓ ↓ f f ↓ ↓ f f ↓ f
+---
+| Oroville Wye | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Richvale | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Nelson | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Durham | ↓ ↓ 1126 ↓ ↓ 216p - ↓ 556p - ↓ ↓ - 1006p ↓ ↓ - 113 ↓ 428
+| Chico {▲} {#} Ar | ↓ ↓ 1140 ↓ ↓ 235p #235p ↓ 610p #615p ↓ ↓ 1015p 1020p ↓ ↓ 115 #125 ↓ #440
+---
+| Chico {▲} Lv | ↓ ↓ 1155 ↓ ↓ . 250p ↓ . 625p ↓ ↓ . 1030p ↓ ↓ . 135 ↓ 450
+| Vina Jct. | ↓ ↓ 1220p ↓ ↓ . 315p ↓ . 650p ↓ ↓ . 1053p ↓ ↓ . 157 ↓ 514
+| Los Molinos {▲} | ↓ ↓ 1230p ↓ ↓ . 315p ↓ . 700p ↓ ↓ . 1101p ↓ ↓ . 204 ↓ 523
+| Dairyville {▲} | ↓ ↓ f ↓ ↓ . f ↓ . f ↓ ↓ . f ↓ ↓ . f ↓ f
+---
+| Yolo | 328 614 ↓ 1019 1027 . ↓ 114p . ↓ 419p 559p . ↓ 848p ↓ . ↓ 1148p ↓
+| Zamora | 336 623 ↓ 1028 1040 . ↓ 123p . ↓ 428p 608p . ↓ 856p ↓ . ↓ 1156p ↓
+| Dunnigan | 345 632 ↓ 1037 1052 . ↓ 132p . ↓ 437p 617p . ↓ 905p ↓ . ↓ 1205 ↓
+| Arbuckle {▲} | 358 645 ↓ 1050 1104 . ↓ 145p . ↓ 450p 630p . ↓ 918p 905p . ↓ 1218 ↓
+| Williams {▲} | 410 657 ↓ 1102 1125 . ↓ 157p . ↓ 502p 642p . ↓ 930p 918p . ↓ 1230 ↓
+| Maxwell {▲} | 422 709 ↓ 1114 1155 . ↓ 209p . ↓ 514p 654p . ↓ 942p 930p . ↓ 1242 ↓
+| Willows {▲} {#} Ar | #445 #753 ↓ ‖1135 1205p . ↓ #235p . ↓ ‖538p #718p . ↓ 1005p 942p . ↓ #105 ↓
+| Willows {▲} Lv | 455 805 ↓ 1205p 1217p . ↓ 245p . ↓ 615p 728p . ↓ 1015p 1015p . ↓ 115 ↓
+| Artois {▲} | 505 815 ↓ 1215p 1234p . ↓ 255p . ↓ 625p 738p . ↓ 1025p 1025p . ↓ 125 ↓
+| Orland {▲} | 517 827 ↓ 1227p 103p . ↓ 307p . ↓ 637p 750p . ↓ 1036p 1036p . ↓ 137 ↓
+| Corning {▲} | 534 844 ↓ 1244p 155p . ↓ 324p . ↓ 654p 807p . ↓ 1053p 1053p . ↓ 154 ↓
+| Red Bluff {▲} | 603 915 1255p 113p . . 350p 351p . 725p 725p 836p . 1122p 1122p 1122p . 222 223 545
+| Redding, Cal. {▲} {#} Ar | ‖650 1005 145p #205p . . #445p #445p . 815p #815p 925p . 1210 1210 1210 . #310 #310 #635
+| Redding, Cal. {▲} Lv | 720 1025 225p 225p . . 500p 500p . . 840p . . . 1230 . . . 325 720
+| Klamath Falls, Ore. {▲} | 1051 - 635p - . . 900p - . . - . . . - . . . - -
+| Medford {▲} | - #255p - #710p . . - #930p . . 1245 . . . #442 . . . 757 1120
+| Portland, Ore. {▲} Ar | 825p 1250 325 435 . . 550 715 . . 1055 . . . 330p . . . 600p 945p
+---
+| Portland, Ore. {N} Lv | . . . 600 . . 600 800 . . 1200p . . . 400p . . . 730p 1200
+| Seattle, Wash. {N} Ar | . . . 1250p . . 1135 250p . . 650p . . . 1050p . . . 210 545
+| Vancouver, B.C. {N} Ar | . . . 840p . . 610p 840p . . 1240 . . . . . . . . 1210p

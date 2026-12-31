@@ -1,0 +1,117 @@
+format: 2
+page: bus_0201
+printed: 197
+kind: timetable
+company: Pacific Greyhound Lines
+text: Table 314
+
+[signs]
+▲ = Interline ticket office.
+f = Flag stop.
+‖ = Meal stop.
+# = Rest stop.
+L = ? not explained
+♦ = No passengers handled out of 5th St. Depot unless destined to points beyond Antioch.
+♣ = No passengers handled out of 5th St. Depot unless destined to points beyond Concord.
+● = Schedule originates S. P. Station.
+X = Via Westside San Joaquin Valley.
+S H = ? not explained
+
+[table 314] SAN FRANCISCO-LIVERMORE-STOCKTON-LODI-SACRAMENTO
+at: 0.12 0.06 0.87 0.50
+date: 6-15-48
+reads: down
+cols: - 122 154 126 570 856 130 204 572 786 788 184 584 146 252 166 792 150 576 138 168 118 794 120 144 170 152 198 580 178 796 610 134 174 148 582 - 248 172 114 136 156 176 124 112 |
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly SH Dly Dly Dly Dly Dly Dly Dly Dly Dly |
+note 570 rows Fruitvale to Stockton = Via Pinole and Pittsburg (printed sideways with an arrow)
+note 572 rows Fruitvale to Stockton = Via Walnut Creek and Concord (printed sideways with an arrow)
+note 584 rows Fruitvale to Stockton = Via Walnut Creek and Concord (printed sideways with an arrow)
+note 576 rows Fruitvale to Stockton = Via Walnut Creek and Concord (printed sideways with an arrow)
+note 580 rows Fruitvale to Stockton = Via Walnut Creek and Concord (printed sideways with an arrow)
+note 582 rows Fruitvale to Stockton = Via Walnut Creek and Concord (printed sideways with an arrow)
+note 178 rows lv Stockton to ar Sacramento = X, Via Westside San Joaquin Valley (upward arrow)
+. . . . ♦ . . . ♣ . . . . . . . . . ♦ . . . . . . . . . ♣ . . . . . . . . . . . . . . . . | ^
+AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM |
+. 545 600 645 . 625 745 845 850 . . 945 1000 1045 1145 1201p . 1245p 130p 145p 145p 245p . 315p 345p 345p 445p 500p 530p 545p . . 645p 700p 745p 750p . 845p 930p 945p 1045p 1145p 1245 245 420 | lv San Francisco 5th {▲}
+. . . . 730 . . . 900 . . . 1010 . . . . . 140p . . . . . . . . . 540p . . . . . . 800p . . . . . . . . . | lv San Francisco 7th {▲}
+. 610 625 710 . 650 810 910 925 . . 1010 1035 1110 1210p 1225p . 110p 205p 210p 210p 310p . 340p 410p 410p 510p 525p 605p 610p . . 710p 725p 810p 825p . 910p 955p 1010p 1110p 1210 110 310 445 | ar Oakland {▲}
+---
+. 615 630 715 ♣715 655 815 915 930 . . 1015 1040 1115 1215p 1230p . 115p 210p 215p 215p 315p . 345p 415p 415p 515p 530p 610p 615p . . 715p 730p 815p 830p . 915p 1000p 1015p 1115p 1215 115 315 450 | lv Oakland {▲}
+. 631 646 731 - 711 831 931 - . . 1031 - 1131 1231p 1246p . 131p - 231p 231p 331p . 401p 431p 431p 531p 546p - 631p . . 731p 746p 831p - . 931p 1015p 1029p 1129p 1229 129 329 L | Fruitvale {▲}
+. 647 702 747 - 727 847 947 - . . 1047 - 1147 1247p 102p . 147p - 247p 247p 347p . 417p 447p 447p 547p 602p - 647p . . 747p 802p 847p - . 947p 1029p 1043p 1143p 1243 . 343 L | San Leandro {▲}
+. . . . - . . . - . . . - . . . . . - . . . . . . . . . - . . . . . . - . . . . . . 147 . . | Castro Valley
+. 700 715 800 - 740 900 1000 - . . 1100 - 1200p 100p 115p . 200p - 300p 300p 400p . 430p 500p 500p 600p 615p - 700p . . 800p 815p 900p - . 1000p 1040p 1054p 1153p 1253 . 354 L | Hayward {▲}
+. 704 719 804 - 744 904 1004 - . . 1104 - 1204p 104p 119p . 204p - 304p 304p 404p . 434p 504p 504p 604p 619p - 704p . . 804p 819p 904p - . 1004p 1044p 1058p 1156p 1256 150 358 L | North Hayward
+. f f f - f f f - . . f - f f f . f - f f f . f f f f f - f . . f f f - . f f f f f f f ↓ | Palomares Canyon
+. 714 729 814 - 754 914 1014 - . . 1114 - 1214p 114p 129p . 214p - 314p 314p 414p . 444p 514p 514p 614p 639p - 714p . . 814p 829p 914p - . 1014p 1054p 1108p 1204 104 200 408 ↓ | Dublin
+. f f f - f f f - . . f - f f f . f - f f f . f f f f f - f . . f f f - . f f f f f f f ↓ | Santa Rita
+. . 745 . - 809 930 . - . . . - 1230p . 145p . . - . 329p . . 459p . 525p . 644p - . . . 829p 844p . - . . 1109p . 1218 118 . . ↓ | Pleasanton {▲}
+. f f f - . . f - . . f - . f f . f - f . f . . f . f . - f . . . f f - . f . f f . f . ↓ | West Livermore
+. 728 800 828 - 824 945 1028 - . . 1128 - 1245p 130p 200p . 228p - 330p 344p 430p . 514p 530p 540p 630p 659p - 730p . . 844p 859p . - . 1030p 1124p . 1231 131 216 424 ↓ | ar Livermore {▲}
+[790] . . . - . . . - . [788] . - . . . [792] . - . . . [794] . . . . . - . [796] . . . . - [798] . . . . . . . . | Run Numbers
+605 . . . - . . . - 1035 845 . - . . . 115p . - . . . 400p . . . . . - . 700p . . . . - 915p . . . . . . . ↓ | lv San Jose
+624 . . . - . . . - 1050 900 . - . . . 130p . - . . . 415p . . . . . - . 715p . . . . - 930p . . . . . . . ↓ | Milpitas
+655 . . . - . . . - 1125 935 . - . . . 205p . - . . . 450p . . . . . - . 750p . . . . - 1005p . . . . . . . ↓ | Pleasanton {▲}
+710 . . . - . . . - 1140 950 . - . . . 220p . - . . . 505p . . . . . - . 805p . . . . - 1020p . . . . . . . ↓ | ar Livermore {▲}
+713 729 801 829 - 825 946 1029 - 1143 953 1129 - 1246p 131p 201p 223p 229p - 331p 345p 431p 501p 515p 531p 541p 631p 700p - 731p 808p . 845p 900p . - 1023p 1031p 1124p . 1231 131 217 425 ↓ | lv Livermore {▲}
+f f f f - . f f - f f f - f f f f f - f f f f f f f f f - f f . f f f - f f f f f f f f L | Mountain House
+#744 800 830 900 - 855 1017 1100 - ‖1214p 1024 ‖1201p - ‖116p #202p #230p 254p 300p - 402p 415p 502p 539p ‖545p ‖602p #610p 702p 731p - 802p 839p . 915p 930p #957p - 1054p 1101p 1155p 1154p #101 201 #248 455 615 | ar Tracy {▲}
+. . . . - [608] . . - . . . - . . . . . - . . . . . . . . . - . . [610] . . . - . . . . . . . . . | Run Numbers
+755 811 840 910 - 1030 1028 1112 - 1225p 1035 1235p - 150p 215p 240p 305p 310p - 415p 425p 545p 550p 615p 640p 620p 735p 740p - 815p 850p 930p 925p 940p 1010p - 1105p 1111p 1205 1205 106 206 253 503 617 | lv Tracy {▲}
+830 . 910 . 1110 1110 . . 1140 100p 1110 . 133p . . 310p 340p . 510p . 455p . 625p . . 650p . 810p 900p ↑ 925p 1010p . 1010p . 1135p 1140p . 1235 . . . . . . | ar Stockton {▲}
+. . . . . [788] . . [111] . . . . . . . . . [794] . . . . . . [181] . [320] [796] ↑ . [185] . ← . [322] . . [193] . . . . . . | Run Numbers
+840 . . . 1120 1120 . . 1210p 110p 1120 . . . . 340p 350p . 635p . 515p . 635p . . 715p . 820p 935p ↑ 935p 1020p . . . 1155p 1155p . 205 . . . . . . | lv Stockton {▲}
+911 . . . 1147 1148 . . 1237p 137p 1148 . . . . 410p 417p . 702p . 545p . 702p . . 742p . 847p 1002p ↑ 1002p 1047p . . . 1220 1220 . 230 . . . . . . | Lodi {▲}
+927 . . . . 1211p . . 1254p 154p 1211p . . . . . 434p . 719p . . . 719p . . 759p . 904p 1019p ↑ 1019p 1104p . . . 1237 1237 . 247 . . . . . . | Galt {▲}
+1010 . . . . 1255p . . 140p 240p 1255p . . . . . 520p . 805p . . . 805p . . 845p . 950p 1105p ↑ 1105p 1150p . . . 120 120 . 330 . . . . . . | ar Sacramento {▲}
+
+[table 314#2] SACRAMENTO-LODI-STOCKTON-LIVERMORE-SAN FRANCISCO
+at: 0.12 0.50 0.87 0.95
+date: 6-15-48
+reads: down
+cols: - - - - - - - - - 179 791 205 - - 182 793 190 163 139 799 583 783 165 - 162 - 158 - 195 - - 183 789 - 577 - - - - 123 797 - - |
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly SH Dly Dly SH Dly Dly Dly Dly Dly Dly Dly Dly |
+note 182 rows Galt to Fruitvale = Via Pittsburgh, Concord and Walnut Creek (printed sideways with an arrow)
+note 190 rows Galt to Fruitvale = Via Concord and Walnut Creek (printed sideways with an arrow)
+note 583 rows Galt to Fruitvale = Via Pittsburg and Pinole (printed sideways with an arrow)
+note 579 rows Galt to Fruitvale = Via Pittsburgh and Pinole (printed sideways with an arrow)
+. . . . . . . . . . . . . ● . . . . . . . . . . . . . ● . . . . . . . . . . . . . . . | ^
+AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM |
+. . . . . . . . . . 620 . . . 800 830 900 . . 1100 . 130p . . 215p . 340p . . . . . 510p . . . . . . . 830p . . | lv Sacramento, Cal. {▲}
+. . . . . . . . . . 706 . . . 843 916 946 . . 1146 . 217p . . 301p . 426p . . . . . 556p . . . . . . . 917p . . | Galt {▲}
+. . . . . . . . . . 723 830 . . 900 933 1003 . . 1203p → 235p 150p . 318p . 443p . 450p . . 515p 613p . 700p . . . . . 930p . . | Lodi {▲}
+. . . . . . . . . . 750 900 . . 930 1003 1030 . . 1230p → #300p 220p . 345p . 510p . 520p . . 545p 640p . 730p . . . . . 955p . . | ar Stockton {▲}
+---
+[115] [153] [149] [145] [155] [129] [133] [199] [131] [179] . . [135] [607] [573] . [571] [163] [139] . . . [165] [137] [167] [121] [795] [609] . [611] [125] . . [127] . [113] [579] [171] [151] . . [189] [247] | Run Numbers
+. . . . . . . 700 . . #800 #910 . 930 935 1010 1050 1140 . 1240p 100p 310p 230p . 400p . 520p 500p 530p . . 600p 650p . 735p . 735p 840p . . 1005p 1040p . | lv Stockton {▲}
+113 213 303 348 448 518 633 730 738 841 #834 #940 943 1010 - 1049 - 1210p 1158 119p - 349p 300p 358p 430p 508p 559p 550p 600p 103p 603p 630p 729p #733p 805p #853p - #910p #938p 1038p 1044p 1110p 1118p | ar Tracy {▲}
+---
+. . . . . . . . . . . . . . - . - . . . - . . . . . . . . . . . . . . . - . . . . . . | Run Numbers
+123 223 313 358 458 528 643 740 748 851 844 953 953 . - 1059 - 1220p 1235p 129p - 405p 310p 408p 440p 518p 609p . 610p 133p 633p 640p 739p 743p 815p 903p - 920p 948p 1048p 1054p 1120p 1128p | lv Tracy {▲}
+f f f f f f f f f f f f f . - f - f f f - f f f f f f . f f f f f f f f - f f f f f 1159p | Mountain House
+. 254 . 429 529 559 714 811 819 922 915 1024 1024 . - 1130 - 1253p 106p 200p - 438p 341p 439p 511p 549p 640p . 643p 204p 704p 713p 810p 814p 846p 934p - 951p 1019p 1119p 1124p 1151p . | ar Livermore {▲}
+. . . . . . . . . . 916 . . . - 1131 - . . 201p - 440p . . . . 641p . . . . . 811p . . . - . . . 1125p . . | lv Livermore {▲}
+. . . . . . . . . . 931 . . . - 1146 - . . 216p - 456p . . . . 656p . . . . . 826p . . . - . . . 1140p . . | Pleasanton {▲}
+. . . . . . . . . . 1102 . . . - 1221p - . . 252p - 534p . . . . 731p . . . . . 857p . . . - . . . 1211 . . | Milpitas {▲}
+. . . . . . . . . . 1020 . . . - 1235p - . . 305p - 550p . . . . 745p . . . . . 910p . . . - . . . 1225 . . | ar San Jose {▲}
+---
+. . . . . . . . . . . . . . - [161] - . . . - [173] . . . . . . . [177] . . . . . . - . . . . . . | Run Numbers
+. 255 . 430 530 600 715 812 820 923 . 1025 1025 . - 1135 - 1255p 107p . - 315p 342p 440p 512p 550p . . 644p 205p 705p 714p . 815p 847p 935p - 952p 1020p 1120p . 1152p 1200 | lv Livermore {▲}
+f f f f f f . f . . . f f . - f - f f . - f f f . . . . f f . f . . f f - f f f . . f | West Livermore
+. . . . . . 730 827 835 938 . 1040 1040 . - 1150 - 110p 112p . - 330p 357p . 527p 605p . . 659p . 720p . . 830p . . - 1007p . . . . . | Pleaston {▲}
+f f f f f f f f f f . f f . - f - f f . - f f f . f . . f f f f . f f f - f f f . f f | Santa Rita
+203 311 353 446 546 616 745 842 850 953 . 1055 1055 . - 1205p - 122p 136p . - 345p 412p 456p 542p 620p . . 720p 221p 735p 730p . 845p 903p 951p - 1022p 1036p 1136p . 1208 1216 | Dublin
+f f f f f f f f f f . f f . - f - f f . - f f f . f . . f f f f . f f f - f f f . f f | Palomares Canyon
+213 321 403 456 556 626 755 852 900 1003 . 1105 1105 . - 1215p - 132p 147p . - 355p 422p 506p 552p 630p . . 731p 231p 745p 740p . 855p 913p 1001p - 1032p 1046p 1146p . 1218 1226 | North Hayward
+217 325 407 500 600 630 759 856 904 1007 . 1108 1108 . - 1219p - 136p 150p . - 359p 426p 510p 556p 634p . . 735p 235p 749p 744p . 859p 917p 1005p - 1036p 1050p 1150p . 1222 1230 | Hayward {▲}
+. . . . . . . . . . . . . . - . - . . . - . . . . f . . . . . . . . . . - . . . . . . | Castro Valley
+228 336 418 511 611 641 812 909 917 1022 . 1121 1121 . - 1234p - 149p 206p . - 414p 441p 525p 611p 647p . . 746p 250p 802p 757p . 911p 929p 1016p - 1047p 1101p 1201 . 1233 1241 | San Leandro {▲}
+242 350 432 525 625 655 828 925 933 1043 . 1142 1142 . - 1255p - 211p 227p . - 435p 502p 546p 632p 705p . . 800p 311p 820p 815p . 931p 947p 1030p - 1101p 1115p 1215 . 1247 1255 | Fruitvale {▲}
+256 404 446 539 639 709 844 940 949 1102 . 1158 1158 . 1235p 115p 100p 226p 246p . ♣430p 455p 522p 606p 652p 725p . . 815p 331p 840p 835p . 951p 1007p 1044p 1105p 1116p 1119p 1230 . 100 110 | ar Oakland {▲}
+---
+300 410 450 545 645 710 850 945 950 1105 . 1205p 1205p . 1240p 120p 105p 230p 250p . . 500p 530p 610p 700p 730p . . 820p 335p 845p 840p . 955p 1015p 1050p . 1120p 1125p 1235 . 105 115 | lv Oakland {▲}
+. . . . . . . . . . . . . . 105p 145p 130p . . . 445p . . . . . . . . . . . . . . . . . . . . . . | ar San Francisco, 7th S
+325 435 515 610 710 735 915 1010 1015 1130 . 1230p 1230p . 115p . 140p 255p 315p . 455p 525p 555p 635p 725p 755p . . 845p 400p 910p 905p . 1020p 1040p 1115p . 1145p 1150p 100 . 130 140 | ar San Francisco, 5th S
+
+[note] MISPRINT? Table 314 southbound, run 791: Milpitas 11 02 AM stands before San Jose 10 20 AM, after Pleasanton 9 31; perhaps meant 10 02.
+[note] MISPRINT? Table 314 northbound, run 794: arrives Livermore 5 05 PM and leaves 5 01 PM, as printed.
