@@ -1,0 +1,303 @@
+format: 2
+page: bus_0423
+printed: 419
+kind: timetable
+company: The Valley Motor Transit Co.
+text: Tables 1890-1899a
+
+[signs]
+* = Daily.
+▲ = Agency stations, checked baggage not handled.
+† = Except Sunday.
+ExS = Except Sunday.
+
+[note] The Valley Motor Transit Co., H. R. Frederick, Gen. Mgr., East Liverpool, Ohio. Eastern Standard Time.
+[note] "Interline Tickets are not accepted."
+[skipped] map of the Valley Motor Transit Company (East Liverpool, Chester, Newell, Wellsville, Empire, Toronto, Steubenville, Midland, Beaver)
+
+[table 1890] Steubenville-East Liverpool-Beaver
+at: 0.03 0.09 0.72 0.19
+date: 9-28-47
+clock: Eastern Standard Time
+reads: down
+cols: - - - - - - - - - - - - - -
+days: Dly Dly Dly ExS Dly ExS Dly ExS Dly ExS Dly Dly Dly Dly
+note #11 = and every hour at the same time until
+AM AM AM AM AM AM AM AM AM AM AM PM PM PM | ^ READ DOWN
+. . 340 410 440 510 540 610 640 710 740 840p 940p 1040p | lv Steubenville, O. {▲}
+. . 407 437 507 537 607 637 707 737 807 907p 1007p 1107p | Toronto Station {▲}
+. . 418 448 518 548 618 648 718 748 818 918p 1018p 1118p | Empire
+345 . 445 *515 545 *615 645 *715 745 *815 845 945p 1045p 1145p | Wellsville
+400 430 500 *530 600 *630 700 *730 800 *830 900 1000p 1100p 1200 | East Liverpool, O. {▲}
+426 456 526 *556 626 *656 726 *756 826 *856 926 1026p 1126p . | Midland, Pa. {▲}
+455 . 555 . 655 . 755 . 855 . 955 1055p 1155p . | ar Beaver, Pa. {▲}
+
+[table 1890] Beaver-East Liverpool-Steubenville
+at: 0.03 0.19 0.72 0.27
+date: 9-28-47
+clock: Eastern Standard Time
+reads: down
+cols: - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #10 = and every hour at the same time until
+AM AM AM AM AM AM AM AM AM AM PM PM PM AM | ^ READ DOWN
+. . . . . 505 . 605 . 705 905p 1005p 1105p 1205 | lv Beaver, Pa. {▲}
+. . . . 500 530 600 630 700 730 930p 1030p 1130p 1230 | Midland, Pa. {▲}
+. 400 430 500 530 600 630 700 730 800 1000p 1100p 1200 100 | East Liverpool, O. {▲}
+. 415 445 515 545 615 645 715 745 815 1015p 1115p 1215 . | Wellsville
+. 442 †512 542 †612 642 †712 742 †812 842 1042p 1142p . . | Empire
+430 453 †523 553 †623 653 †723 753 †823 853 1053p 1153p . . | Toronto Station {▲}
+500 520 †550 620 †650 720 †750 820 †850 920 1120p 1220 . . | ar Steubenville, O. {▲}
+
+[table 1895 departures] Milford-Cincinnati, Weekdays
+at: 0.03 0.32 0.19 0.46
+company: Cincinnati Street Railway
+date: 4-5-48
+clock: Eastern Standard Time
+cols: - - | - -
+k = Saturdays only.
+= Lv Cin'ti. (left), Lv Milford (right)
+AM PM | ^ | AM PM
+526 321p | lv Cin'ti.; Milford | 543 k350p
+600 355p | lv Cin'ti.; Milford | 618 420p
+629 445p | lv Cin'ti.; Milford | 652 450p
+710 515p | lv Cin'ti.; Milford | 724 550p
+750 549p | lv Cin'ti.; Milford | 806 619p
+955 636p | lv Cin'ti.; Milford | 903 650p
+1141 830p | lv Cin'ti.; Milford | 1049 744p
+132p 1030p | lv Cin'ti.; Milford | 1240p 944p
+k250p . | lv Cin'ti.; Milford | 229p 1119p
+
+[table 1895 departures] Milford-Cincinnati, Sundays
+at: 0.03 0.46 0.19 0.52
+company: Cincinnati Street Railway
+date: 4-5-48
+clock: Eastern Standard Time
+cols: - - | - -
+= Lv Cin'ti. (left), Lv Milford (right)
+AM PM | ^ | AM PM
+700 430p | lv Cin'ti.; Milford | 755 539p
+841 631p | lv Cin'ti.; Milford | 953 738p
+1039 830p | lv Cin'ti.; Milford | 1139 944p
+1231p 1030p | lv Cin'ti.; Milford | 138p 1119p
+230p . | lv Cin'ti.; Milford | 338p .
+
+[table 1895 departures] Hamlet-Amelia-Cincinnati, Weekdays
+at: 0.19 0.32 0.34 0.45
+company: Cincinnati Street Railway
+date: 4-5-48
+clock: Eastern Standard Time
+cols: - - | - -
+k = Saturdays only.
+= Lv Cin'ti. (left), Lv Hamlet (right)
+AM PM | ^ | AM PM
+505 235p | lv Cin'ti.; Hamlet | 600 339p
+610 320p | lv Cin'ti.; Hamlet | 705 424p
+715 435p | lv Cin'ti.; Hamlet | 810 540p
+805 520p | lv Cin'ti.; Hamlet | 904 625p
+910 636p | lv Cin'ti.; Hamlet | 1024 748p
+1120 840p | lv Cin'ti.; Hamlet | 1220p 938p
+k1240p 1030p | lv Cin'ti.; Hamlet | k139p 1128p
+
+[table 1895 departures] Hamlet-Amelia-Cincinnati, Sundays
+at: 0.19 0.45 0.34 0.50
+company: Cincinnati Street Railway
+date: 4-5-48
+clock: Eastern Standard Time
+cols: - - | - -
+= Lv Cin'ti. (left), Lv Hamlet (right)
+AM PM | ^ | AM PM
+830 430p | lv Cin'ti.; Hamlet | 934 540p
+1030 636p | lv Cin'ti.; Hamlet | 1134 748p
+1230p 840p | lv Cin'ti.; Hamlet | 134p 938p
+230p 1030p | lv Cin'ti.; Hamlet | 334p 1128p
+
+[table 1895 departures] Loveland-Norwood, Weekdays
+at: 0.34 0.32 0.49 0.44
+company: Cincinnati Street Railway
+date: 4-5-48
+clock: Eastern Standard Time
+cols: - - | - -
+= Lv Norwood (left), Lv Loveland (right)
+AM PM | ^ | AM PM
+451 220p | lv Norwood; Loveland | 532 320p
+549 330p | lv Norwood; Loveland | 630 430p
+630 420p | lv Norwood; Loveland | 720 530p
+735 525p | lv Norwood; Loveland | 825 630p
+840 630p | lv Norwood; Loveland | 935 730p
+1030 840p | lv Norwood; Loveland | 1130 930p
+1225p 1030p | lv Norwood; Loveland | 125p 1120p
+
+[table 1895 departures] Loveland-Norwood, Sundays
+at: 0.34 0.44 0.49 0.48
+company: Cincinnati Street Railway
+date: 4-5-48
+clock: Eastern Standard Time
+cols: - - | - -
+= Lv Norwood (left), Lv Loveland (right)
+AM PM | ^ | AM PM
+720 410p | lv Norwood; Loveland | 810 500p
+910 840p | lv Norwood; Loveland | 1000 930p
+1220p 1030p | lv Norwood; Loveland | 115p 1120p
+
+[note] Table 1895, Cincinnati Street Railway. Gen. Office, 804 Dixie Terminal Bldg., Cincinnati 2, Ohio. J. B. Stewart, Jr., Gen. Mgr.
+[note] Milford-Cincinnati: Running time one way 46 to 60 minutes. Also serves Fairfax, Mariemont, Plainville and Terrace Park.
+[note] Hamlet-Amelia-Cincinnati: Running time one way 52 to 62 minutes. Also serves Amelia, Withamsville, Tobasco, Cherry Grove and Forestville.
+[note] Loveland-Norwood: Running time one way 45 or 55 minutes. Also serves Remington and Maderia. From downtown Cincinnati take street car to Norwood or Oakley to connect with Loveland bus. All times Eastern Standard Time.
+[note] The Cincinnati Street Railway serves by local street railway and motor coach lines not only the above named places but also the following Cities, Towns and Villages: Arlington Heights, Blue Ash, Bridgetown, Cheviot, Deer Park, Elmwood Place, Glendale, Kenwood, Lockland, Madison Place, Montgomery, Reading, Rossmoyne, St. Bernard, Silverton, Wyoming.
+
+[table 1896] Danville-Mt. Vernon-Mt. Gilead-Marion
+at: 0.04 0.64 0.49 0.81
+company: Servais Transit
+date: 4-23-48
+clock: Eastern Standard Time
+cols: - - - - - | - - - - -
+days: Dly ExS Dly ExS Dly | Dly ExS ExS Dly Dly
+ExS = Daily except Sunday.
+Sun = Sunday only.
+* = Daily.
+PM PM PM AM AM | ^ READ DOWN / READ UP | AM PM PM PM PM
+635p . 1230p *907 . | lv Danville, Ohio ar | 902 1219p . 633p .
+641p . 1236p *914 . | lv Millwood lv | 855 1212p . 627p .
+647p . 1242p *921 . | lv Howard lv | 848 1205p . 621p .
+657p . 1249p *928 . | lv Monroe Mills lv | 841 1158 . 615p .
+700p . 1254p *932 . | lv Jct. 308-36 lv | 836 1153 . 610p .
+706p 500p 1259p *937 . | lv Gambier lv | 830 1147 445p 603p .
+712p 507p 104p *942 . | lv Jct. 308-36 lv | 823 1140 438p 555p .
+724p 520p 120p *954 . | ar Mt. Vernon, Ohio lv | 813 1130 425p 545p .
+---
+. *445p . 1117 710 | lv Mt. Vernon, Ohio ar | . *1015 220p . 835p
+. *500p . 1132 725 | lv Fredericktown lv | . *1003 205p . 810p
+. *515p . 1140 730 | lv Lucerne lv | . *953 200p . 805p
+. *520p . 1142 735 | lv Chesterville lv | . *948 150p . 800p
+. *530p . 1152 745 | lv White HallXing lv | . *938 140p . 750p
+. *535p . 1207p 755 | lv Mt. Gilead lv | . *930 130p . 740p
+. *540p . 1212p 800 | lv Edison lv | . *924 120p . 735p
+. *548p . 1217p 805 | lv Denmark lv | . *913 115p . 730p
+. *553p . 1222p 815 | lv Claridon lv | . *903 110p . 720p
+. *559p . 1227p 820 | lv Jct. 95-98 lv | . *858 105p . 715p
+. *615p . 1245p 840 | ar Marion, Ohio lv | . *850 1250p . 705p
+
+[note] Servais Transit, Roger P. Servais, Owner, 1043 Mechanic St., Mt. Vernon, Ohio.
+
+[table 1897] Steubenville-Smithfield-Dillonvale-Martins Ferry
+at: 0.50 0.33 0.96 0.42
+company: Smithfield-Adena Bus Co.
+date: 4-29-48
+clock: Eastern Daylight Saving Time
+cols: - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly | ExS Dly Dly Dly Dly Dly Dly
+▲ = Agency stations.
+† = Daily except Sunday.
+ExS = Daily except Sunday.
+PM PM PM PM AM AM AM | ^ READ DOWN / READ UP | AM AM PM PM PM PM AM
+1105p 815p 615p 300p 1150 815 . | lv Steubenville, O. {▲} ar | 845 1015 140p 435p 755p 1115p .
+1155p 900p 710p 350p 1245p 925 645 | Smithfield | 755 925 1245p 345p 700p 1025p 1230
+1215 1000p 735p 415p 110p 950 705 | Dillonvale | 735 900 1220p 320p 635p 950p 1210
+. 1010p 745p 425p 120p 1000 718 | Mt. Pleasant | . 850 1210p 310p 625p 940p 1200
+. 1050p 825p 505p 200p 1040 800 | ar Martin's Ferry, O. lv | . 810 1130 230p 545p 900p 1120p
+
+[note] Table 1897, Additional Service: Leaves Smithfield for Steubenville 6 30, 7 35 a.m.; 2 45, 6 00, 10 30 p.m.. Leaves Steubenville for Smithfield 7 05, 9†45 a.m.; 4 05, 5 10 p.m., and 12 05 a.m. Running time between Smithfield and Steubenville 40 minutes.
+
+[table said] Smithfield-Steubenville
+from: note
+company: Smithfield-Adena Bus Co.
+clock: Eastern Daylight Saving Time
+cols: - - - - -
+630 735 245p 600p 1030p | lv Smithfield
+. . . . . | ar Steubenville
+
+[table said] Steubenville-Smithfield
+from: note
+company: Smithfield-Adena Bus Co.
+clock: Eastern Daylight Saving Time
+cols: - - - - -
+† = Daily except Sunday.
+705 †945 405p 510p 1205 | lv Steubenville
+. . . . . | ar Smithfield
+
+[note] Smithfield-Adena Bus Co., Smithfield, Ohio.
+
+[table 1898] Smithfield-Piney Fork-Adena-Cadiz
+at: 0.50 0.43 0.96 0.50
+company: Smithfield-Adena Bus Co.
+date: 4-29-48
+clock: Eastern Daylight Saving Time
+cols: - - - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly ExS Dly ExS | ExS Dly Dly Dly Dly Dly
+▲ = Agency stations.
+ExS = Daily except Sunday.
+PM PM PM PM PM AM AM AM | ^ READ DOWN / READ UP | AM AM PM PM PM PM
+1250 900p 710p 345p 1245p 1030 925 805 | lv Smithfield, O. ar | 750 920 1235p 335p 700p 1025p
+105 915p 725p 400p 100p 1045 940 820 | Piney Fork | 735 905 1220p 320p 645p .
+125 935p 745p 420p 120p 1105 1000 840 | Adena | . 845 1155 255p 606p 940p
+. . . 445p 145p . 1025 . | ar Cadiz, Ohio {▲} lv | . . 1130 230p 540p .
+
+[table 1899] Smithfield-Scio-Uhrichsville
+at: 0.50 0.50 0.96 0.585
+company: Smithfield-Adena Bus Co.
+date: 4-29-48
+clock: Eastern Daylight Saving Time
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+▲ = Agency stations to which baggage may be checked.
+PM PM AM | ^ READ DOWN / READ UP | AM PM PM
+715p 345p 930 | lv Smithfield, Ohio ar | 920 320p 710p
+735p 405p 950 | Hopedale | 900 300p 650p
+755p 425p 1010 | Jewett | 840 240p 630p
+815p 445p 1035 | Scio | 820 220p 610p
+. 500p 1050 | Bowerston | . 205p 555p
+. 525p 1115 | ar Uhrichsville, Ohio {▲} lv | . 140p 530p
+
+[table 1899a] Steubenville-Cadiz
+at: 0.50 0.59 0.96 0.70
+company: Smithfield-Adena Bus Co.
+date: 4-29-48
+clock: Eastern Daylight Saving Time
+reads: down
+cols: - - - - - - - - - -
+days: ◊ Dly ◊ ◊ ◊ Dly ‡ ♟ Dly Dly
+◊ = Daily except Sundays and Holidays.
+‡ = Will not run on Sat.
+♟ (a drop or bulb on a stem) = Will run only when stores are open in the evenings.
+▲ = Agency stations to which baggage may be checked.
+Dly = Daily.
+AM AM PM PM PM PM PM PM PM AM | ^ READ DOWN
+900 915 100p 200p 435p 530p 830p 930p 1115p 1235 | lv Steubenville, Ohio {▲}
+910 ↓ 110p 210p 445p 540p 840p 940p ↓ ↓ | Rainbow Garden
+912 ↓ 112p 212p 447p 542p 842p 942p 1145p 108 | Country Club
+915 930 115p 215p 450p 545p 845p 945p 1150p 113 | Wintersville
+917 932 117p 217p 452p 547p 847p 947p 1152p 117 | West Park
+920 935 120p 220p 455p 550p 850p 950p 1155p 120 | Two Ridge Road
+930 ↓ 130p ↓ . ↓ . ↓ . . | Bantam Ridge
+. 940 . 225p . 555p . 955p . . | Reeds Mills
+. 943 . 228p . 558p . 958p . . | Green Acres
+. 950 . 235p . 605p . 1005p . . | Bloomfield
+. 1000 . 245p . 615p . 1015p . . | Hopedale
+. 1020 . 305p . 635p . 1035p . . | ar Cadiz, Ohio {▲}
+
+[table 1899a] Cadiz-Steubenville
+at: 0.50 0.70 0.96 0.815
+company: Smithfield-Adena Bus Co.
+date: 4-29-48
+clock: Eastern Daylight Saving Time
+reads: down
+cols: - - - - - - - - - -
+days: Dly ◊ ◊ Dly ◊ ◊ Dly Dly ♟ Dly
+◊ = Daily except Sundays and Holidays.
+♟ (a drop or bulb on a stem) = Will run only when stores are open in the evenings.
+▲ = Agency stations to which baggage may be checked.
+Dly = Daily.
+AM AM AM AM PM PM PM PM PM AM | ^ READ DOWN
+. . . 1030 . 315p . 705p 1100p . | lv Cadiz, Ohio {▲}
+. 745 . 1050 . 335p . 725p 1120p . | Hopedale
+. 755 . 1100 . 345p . 735p 1130p . | Bloomfield
+. 805 . 1110 . 350p . 740p 1140p . | Green Acres
+. 810 . 1115 . 355p . 745p 1145p . | Reeds Mills
+. ↓ 930 ↓ 130p ↓ . ↓ ↓ . | Bantam Ridge
+600 815 945 1120 145p 400p 500p 750p 1150p 1200 | Two Ridge Road
+602 817 947 1122 147p 402p 502p 752p 1152p 1203 | West Park
+605 820 950 1125 150p 405p 505p 755p 1155p 1205 | Wintersville
+610 825 955 1130 155p ↓ ↓ 800p 1200 1210 | Country Club
+↓ 827 957 1132 ↓ ↓ ↓ 802p 1202 1212 | Rainbow Garden
+640 835 1005 1140 225p 420p 520p 810p 1210 1220 | ar Steubenville, Ohio {▲}
