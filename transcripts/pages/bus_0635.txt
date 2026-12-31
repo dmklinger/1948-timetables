@@ -1,0 +1,228 @@
+format: 2
+page: bus_0635
+printed: 631
+kind: timetable
+company: Geronimo Lines, Inc.
+text: D. E. Rodriguez, Traffic Manager. 203½ West Gold Avenue, Albuquerque, New Mexico
+text: Tables 4147-4150
+
+[signs]
+Dly = Daily
+f = Flag stop.
+‡ (printed like two dots joined, over the column of Run 18 and before the note) = Schedule 18 effective July 2, 1948.
+# = ? not explained
+‖ = ? not explained
+(2) = explained under each table
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+
+[table 4147] Albuquerque-Socorro-Hatch-Hot Springs-Las Cruces-El Paso
+at: 0.03 0.09 0.73 0.43
+date: 7-1-48
+(2) = Pacific Greyhound Lines.
+cols: 17 11 13 9 1 3 7 | 8 12 2 16 18 10 4
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly‡ Dly Dly
+text: Run Numbers. READ DOWN left, READ UP right.
+note 18 = ‡ Schedule 18 effective July 2, 1948.
+note #1 = Four columns of one way fares stand right of the table; they are kept here as {fare_a/b/c/d} beside the stations.
+PM PM PM AM AM AM AM | ^ | AM AM PM PM ‡PM AM PM
+315p 645p 545p 1135 800 730 1215 | lv Albuquerque, N. Mex. ar {fare_.00/4.00/1.50/.60} | 650 1030 400p 600p 945p 1215 830p
+335p 700p 600p 1155 815 745 1230 | Pajarito {fare_.15/3.95/1.40/.50} | 635 1015 345p 545p 930p 1155p 810p
+340p 705p 605p 1159 820 750 1235 | Los Padillas {fare_.20/3.90/1.40/.45} | 630 1010 335p 535p 920p 1150p 805p
+345p 710p 610p 1205p 825 755 1240 | Isleta {fare_.25/3.80/1.30/.40} | 624 1000 325p 530p 915p 1145p 800p
+350p ↓ 620p 1210p ↓ 805 1245 | Peralta {fare_.35/3.75/1.20/.30} | 614 955 320p 525p 910p 1140p 755p
+400p 715p 630p 1220p 830 815 1250 | Los Lunas {fare_.40/3.65/1.10/.20} | 605 945 315p 520p 905p 1130p 745p
+↓ f ↓ ↓ f ↓ f | Los Chavez | f ↑ ↑ ↑ f f ↑
+405p ↓ 640p 1225p ↓ 825 ↓ | Valencia {fare_.45/3.65/1.10/.20} | 557 935 305p 510p ↑ ↑ 735p
+415p ↓ 645p 1235p ↓ 830 ↓ | Tome {fare_.50/3.65/1.10/.20} | 553 930 255p 505p ↑ ↑ 730p
+420p ↓ 650p 1240p ↓ 835 ↓ | Adelino {fare_.60/3.65/1.05/.15} | 549 925 250p 500p ↑ ↑ 725p
+430p 735p 700p 100p 850 845 105 | ar Belen lv {fare_.60/3.50/.90/.00} | 535 915 240p 450p 850p 1115p 715p
+430p 735p . 100p 850 . 105 | lv Belen ar {fare_.60/3.50/.90/.00} | 535 . 240p 450p 850p 1115p .
+f f . f f . f | Jarales {fare_.70/3.50/.85/.10} | f . f f f f .
+440p 745p . 110p 900 . 115 | Bosque {fare_.75/3.40/.80/.15} | 525 . 225p 440p 840p 1105p .
+f f . f f . f | Sabinal {fare_.80/3.35/.70/.25} | f . f f f - .
+f f . f f . f | Abeytas {fare_.90/3.30/.60/.30} | f . f f f - .
+450p 755p . 120p 910 . 125 | Bernardo {fare_1.00/3.25/.50/.40} | 515 . 215p 430p 835p 1055p .
+500p 805p . 130p 925 . 140 | San Acacia {fare_1.25/3.15/.30/.55} | 505 . 210p 425p 830p 1050p .
+510p 810p . 135p 935 . 145 | Polvadera {fare_1.30/3.10/.20/.65} | 500 . 205p 420p 825p 1045p .
+520p 820p . 145p 940 . 150 | Lemitar {fare_1.40/3.05/.15/.75} | 455 . 200p 415p 820p 1040p .
+#530p #835p . #200p #950 . 205 | ar Socorro lv {fare_1.50/3.00/.00/.90} | 445 . #150p #405p #810p #1030p .
+#540p #845p . #210p #1000 . 210 | lv Socorro ar {fare_1.50/3.00/.00/.90} | 440 . #140p #355p #800p #1025p .
+f f . f f . f | Luis Lopez Cor. | f . f f f f .
+600p 900p . 225p 1015 . 225 | San Antonio | 428 . 120p 335p 740p 1010p .
+f f . f f . f | San Marcial Jct. | f . f f f f .
+f f . f f . f | Walnut Springs | f . f f f f .
+f f . f f . f | Alamo Station | f . f f f f .
+720p 1020p . 350p ‖1135 . 350 | ar Hot Springs lv {fare_3.10/1.60/1.60/2.50} | #315 . ‖1201p #215p ‖620p ‖855p .
+750p 1030p . 400p ‖1201p . 400 | lv Hot Springs ar {fare_3.10/1.60/1.60/2.50} | #305 . ‖1125 #205p ‖550p ‖825p .
+f f . f f . f | Las Palomas | f . f f f f .
+f f . f f . f | Caballo Jct. | f . f f f f .
+815p 1055p . 425p 1225p . 425 | Arrey | 240 . 1055 135p 520p 755p .
+820p 1100p . 430p 1230p . 430 | Derry | 235 . 1050 130p 515p 750p .
+825p 1105p . 435p 1235p . 435 | Garfield | 230 . 1045 125p 510p 745p .
+830p 1110p . 450p 1250p . 450 | Hatch {fare_3.75/.80/-/-} | 215 . 1030 110p 455p 730p .
+830p 1110p . 450p 1250p . 450 | Hatch {fare_3.75/.80/2.35/3.25} | 215 . 1030 110p 455p 730p .
+f f . f f . f | Rodey | f . f f f f .
+900p 1140p . 520p 115p . 515 | Radium Springs | 150 . 1005 1245p 430p 705p .
+f f . f f . f | Hill Jct. | f . f f f f .
+f f . f f . f | Dona Jct. | f . f f f f .
+925p 1201 . 540p 140p . 540 | ar Las Cruces lv {fare_4.00/.90/3.00/3.50} | 130 . 945 1225p 410p 645p .
+---
+930p 1210 . 545p 145p . 545 | lv Las Cruces {(2)} ar {fare_4.00/.90/3.00/3.50} | 120 . 940 1215p 400p 635p .
+1045p 120 . 700p 300p . 700 | ar El Paso, Texas {(2)} lv {fare_4.90/.00/3.90/4.40} | 1210 . 830 1100 245p 520p .
+
+[table 4148A] Albuquerque-Mountainair
+at: 0.74 0.11 0.97 0.30
+company: Manzano Stage Line
+date: 7-1-48
+text: J. E. Fullerton, Owner. Albuquerque, N.M.
+cols: - | -
+days: Dly | Dly
+PM | ^ DN / UP | AM
+400p | lv Albuquerque, 1st at Central, Tel. 27059 ar {fare_.00/2.63} | 1100
+435p | Cedro {fare_.81/1.82} | 1025
+501p | Escabosa {fare_1.15/1.42} | 959
+524p | Chilili {fare_1.55/1.20} | 936
+601p | Tajique {fare_1.75/.89} | 859
+612p | Torreon {fare_1.97/.81} | 848
+630p | Manzano {fare_2.18/.54} | 830
+646p | Punta de Aqua {fare_2.35/.26} | 814
+700p | ar Mountainair lv {fare_2.63/.00} | 800
+
+[note] Houston-Goose Creek Division. Interstate Tickets Accepted. Daily. Buses leave Houston for Baytown and Goose Creek on the hour from 6 00 a.m. through 8 00 p.m. Additional schedules 5 30 a.m., 6 30 a.m., 7 30 a.m., 10 30 a.m., 4 30 p.m., 5 30 p.m., 6 30 p.m., 9 30 p.m., 10 50 p.m., 12 30 a.m.
+[note] Express buses daily except Sunday 7 50 a.m., 2 45 p.m., 4 35 p.m., 5 55 p.m.
+[table said] Houston-Baytown-Goose Creek, buses
+from: note
+company: Bayshore Bus Lines, Inc.
+date: 12-10-47
+clock: Central Standard Time
+cols: - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS ExS ExS ExS
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15,#16 = Bus
+note #1 = Then every hour on the hour until
+note #13,#14,#15,#16 = Express
+600 800p 530 630 730 1030 430p 530p 630p 930p 1050p 1230 750 245p 435p 555p | lv Houston
+
+[note] Buses leave Goose Creek and Baytown for Houston on the hour from 6 00 a.m. through 8 00 p.m. Additional schedules 5 20 a.m., 5 45 a.m., 6 25 a.m., 7 30 a.m., 5 30 p.m., 9 30 p.m., 11 00 p.m., 12 20 a.m.
+[note] Express buses daily except Sunday 6 35 a.m., 7 30 a.m., 9 20 a.m., 10 20 a.m., 2 30 p.m., 4 30 p.m.
+[table said] Goose Creek-Baytown-Houston, buses
+from: note
+company: Bayshore Bus Lines, Inc.
+date: 12-10-47
+clock: Central Standard Time
+cols: - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS ExS ExS ExS ExS ExS
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10,#11,#12,#13,#14,#15,#16 = Bus
+note #1 = Then every hour on the hour until
+note #11,#12,#13,#14,#15,#16 = Express
+600 800p 520 545 625 730 530p 930p 1100p 1220 635 730 920 1020 230p 430p | lv Goose Creek and Baytown
+
+[note] One hour and ten minutes running time between Houston and Goose Creek. Fares One Way-Goose Creek and Baytown .75c. Round Trip-180% One Way Fare.
+
+[table 4147B] Liberty-Dayton-Goose Creek
+at: 0.05 0.56 0.50 0.64
+company: Bayshore Bus Lines, Inc.
+date: 2-10-47
+clock: Central Standard Time
+text: Webb Greer, Pres. Goose Creek, Texas
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ READ DOWN / READ UP | AM PM PM
+800p 415p 1000 | lv Liberty, Tex. ar {fare_.75/.00} | 955 330p 715p
+810p 425p 1020 | Dayton {fare_.65/.00} | 945 320p 705p
+835p 500p 1045 | Mt. Belview {fare_.30/.45} | 915 250p 640p
+850p 520p 1105 | Cedar Bayou {fare_.15/.55} | 855 230p 620p
+900p 530p 1115 | ar Goose Creek, Tex. lv {fare_.00/.75} | 845 220p 610p
+
+[table 4148] Houston-Austin-Burnet-Llano-Eastland
+at: 0.05 0.65 0.50 0.81
+company: Capital City Coaches, Inc.
+date: 4-5-48
+text: P. Journeay, President. Austin, Texas
+(2) = Kerrville Bus Co.
+(3) = Beaumont-Port Arthur Bus Line.
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ READ DOWN / READ UP | PM PM
+100p 545 | lv Houston, Tex. {(2)} ar {fare_-/4.90} | 600p 1120p
+600p 1030 | ar Austin, Tex. {(2)} lv {fare_-/1.90} | 100p 630p
+---
+610p 1215p | lv Austin, Tex. ar {fare_.00/1.90} | 1045 525p
+640p 1240p | Round Rock {fare_.35/1.55} | 1010 500p
+700p 1259p | Georgetown {fare_.55/1.35} | 950 440p
+725p 120p | Liberty Hill {fare_.85/1.05} | 925 415p
+745p 140p | Bertram {fare_1.10/.80} | 905 355p
+805p 200p | ar Burnet lv {fare_1.30/.60} | 845 335p
+805p 200p | lv Burnet ar {fare_1.30/.60} | 845 335p
+825p 220p | Buchanan Dam {fare_1.50/.40} | 825 320p
+855p 250p | ar Llano, Tex. lv {fare_1.90/.00} | 800 250p
+---
+. 405p | lv Llano, Tex. {(3)} ar {fare_1.90} | . 225p
+. 740p | ar Eastland, Tex. {(3)} lv {fare_3.90} | . 1100
+
+[table 4149] Socorro-Roswell
+at: 0.51 0.48 0.74 0.64
+company: Roswell-Carrizozo Stage Line
+date: 11-21-47
+text: W. R. Golston, Owner. Roswell, N. M.
+cols: - | -
+days: Dly | Dly
+AM | ^ DN / UP | PM
+605 | lv Socorro, N.M. ar {fare_.00/5.00} | 745p
+625 | San Antonio {fare_-/4.80} | 720p
+635 | San Pedro {fare_.25/4.80} | 710p
+655 | Carthage {fare_.65/4.35} | 640p
+720 | Bingham {fare_1.10/3.90} | 615p
+725 | White Store {fare_1.20/3.80} | 610p
+815 | ar Carrizozo lv {fare_2.20/2.80} | 530p
+830 | lv Carrizozo ar {fare_2.20/2.80} | 515p
+845 | Nogal Jct. {fare_2.45/2.55} | 455p
+910 | Capitan {fare_2.80/2.20} | 440p
+925 | Ft. Stanton {fare_3.00/2.00} | 425p
+945 | Lincoln {fare_3.30/1.70} | 405p
+1015 | Hondo {fare_3.60/1.40} | 345p
+1025 | Tinnie {fare_3.75/1.25} | 335p
+1040 | Picacho {fare_3.85/1.15} | 320p
+1100 | Riverside {fare_4.15/.85} | 300p
+1201p | ar Roswell, N.M. lv {fare_5.00/.00} | 200p
+
+[table 4149A] Roswell-Brownfield-Lubbock
+at: 0.74 0.48 0.96 0.58
+company: Roswell-Carrizozo Stage Line
+date: 11-21-47
+clock: Mountain (MT) and Central (CT) as marked beside the towns
+(2) = T.N.M. and O. Coaches.
+cols: - | -
+days: Dly | Dly
+PM | ^ DN / UP | PM
+1245p | Roswell, N.M. MT {fare_.00/4.00} | 1115
+230p | Tatum, N.M. MT {fare_1.55/3.30} | 955
+435p | Plains, Tex. CT {fare_2.35/1.65} | 945
+525p | Brownfield CT {fare_3.20/.80} | 905
+---
+525p | Brownfield {(2)} {fare_3.20/.80} | 800
+625p | Lubbock, Tex. {(2)} {fare_4.00/.00} | 700
+[note] MISPRINT? Table 4149A, the column read up is headed PM but its five figures 11 15, 9 55, 9 45, 9 05, 8 00 and 7 00 are printed light; surely meant PM, as the heading says.
+
+[table 4150] Las Cruces-El Paso
+at: 0.51 0.65 0.96 0.81
+company: Country Club Bus Lines
+date: 6-15-48
+text: E. P. Sanderson, Owner. El Paso, Texas
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ READ DOWN / READ UP | AM PM PM
+500p 115p 700 | lv Las Cruces, N.M. ar {fare_.00/.90} | 1045 445p 815p
+505p 120p 705 | Mesilla {fare_.10/.90} | 1040 440p 810p
+518p 135p 720 | Santo Tomas {fare_.20/.80} | 1025 425p 755p
+523p 145p 730 | San Miguel {fare_.25/.75} | 1015 415p 745p
+530p 155p 740 | La Mesa {fare_.30/.70} | 1005 405p 735p
+535p 200p 745 | Bridges Store {fare_.40/.65} | 1000 400p 730p
+540p 205p 750 | Liberty School {fare_.50/.60} | 955 355p 725p
+545p 210p 755 | Chamberino {fare_.55/.55} | 950 350p 720p
+550p 220p 805 | Valley High {fare_.60/.50} | 940 340p 710p
+555p 225p 810 | La Union, N.M. {fare_.65/.45} | 935 335p 705p
+557p 227p 812 | Tex.-N.M. Line {fare_.70/.40} | 933 333p 703p
+600p 230p 815 | Aladdin Club, Tex. {fare_.70/.40} | 930 330p 700p
+605p 235p 820 | Border Gin {fare_.75/.30} | 925 325p 655p
+630p 300p 845 | ar El Paso, Tex. lv {fare_.90/.00} | 900 300p 630p

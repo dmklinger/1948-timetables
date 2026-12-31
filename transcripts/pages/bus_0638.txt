@@ -1,0 +1,88 @@
+format: 2
+page: bus_0638
+printed: 634
+kind: timetable, map
+company: Denco Bus Lines, Inc.
+text: W. A. Culver, President. General Office: 122 East 12th St., Ada, Oklahoma. G. C. Hastings, Vice President
+text: Short All Paved Route. Oklahoma City to Southeast
+text: Table 4188
+
+[signs]
+Dly = Daily
+Sat. = Saturday only.
+k = Saturday only.
+f = ? not explained (flag stop)
+□ = Friday, Saturday and Sunday only.
+✤ = Second section operates thru Konawa.
+‡ (like two dots joined, upright) = Dixie Motor Coaches.
+♦ (small black bucket-like mark) = Southwestern Greyhound Lines.
+■ = Santa Fe Trailways.
+◊ (small diamond with a line through it) = Oklahoma Transportation Co.
+(2) = Jordan Bus Co.
+(3) = Connecting Lines.
+(4) = Nance Bus Lines.
+↩ = curved arrow to the left: the bus goes over into the column on the left
+↪ = curved arrow to the right: the bus goes over into the column on the right
+↱ = upper end of a line with an arrow head into the neighbouring column, which carries that column from Atoka past the branch rows (see notes)
+↳ = lower end of that line
+↰ = upper end of a line with an arrow head into the column on the left (see notes)
+↲ = lower end of that line with an arrow head
+┘ = curved line without arrow head at Lv Ada in column 15, towards column 3
+┌ = curved line without arrow head at Sulphur in column 15, coming from column 21
+
+[skipped] map of Denco Bus Lines, Union Transp. Co. (broken line: Ada-Holdenville, Wewoka-Okemah-Henryetta-Okmulgee-Tulsa) and connecting carriers; picture of a bus
+
+[table 4188] Oklahoma City-Norman-Seminole-Ada-Ardmore-Atoka-Dallas
+at: 0.04 0.45 0.96 0.73
+date: 6-15-48
+cols: 11A 11 19 9 17-25 7 5 23 15A 3 15 21 1 | 2 2A 14 16-22 4 6 8 16A 30 24 10 18 26 12
+days: □ Dly Dly Dly Dly Dly Dly Dly Sat Dly Dly Dly Dly | Dly Sat Dly Dly Dly Dly Dly Sat Dly Dly Dly Dly Dly Dly
+text: Run Numbers. READ DOWN left, READ UP right.
+note 11A = Friday, Saturday and Sunday Only (also printed sideways down the column).
+note 15A = Saturday Only (printed sideways down the column).
+note 2A = Saturday Only (printed sideways down the column). The line in this column from the Dallas rows up to Atoka has its arrow head into column 2: the bus from Dallas goes over into column 2 at Atoka.
+note 16A = Saturday Only (printed sideways down the column). The line in this column from the Dallas rows up to Atoka has its arrow head into column 8: the bus from Dallas goes over into column 8 at Atoka.
+note 17-25 = The line in this column from Atoka to Atoka, Okla. has arrow heads into column 7.
+note 23 = The line in this column from Atoka to Atoka, Okla. has arrow heads into column 5.
+note 21 = The line in this column from Atoka to Atoka, Okla. has arrow heads into column 1.
+note 18 = The line beside this column from Atoka to Atoka, Okla. has arrow heads into column 10.
+note 19 = At Lv Ada an arrow goes over into column 11.
+note 24 = At Ada an arrow goes over into column 10.
+note 26 = At Ada an arrow goes over into column 12.
+PM PM PM PM PM PM AM PM AM AM AM AM AM | ^ | AM AM AM AM PM PM PM PM PM PM PM PM PM PM
+800p 600p . 400p . 215p 1030 . . 800 . . 600 | lv Oklahoma City, Okla. ar | 945 945 . . 110p 230p 430p . . . 645p . . 1055p
+830p 635p . 435p . 250p 1105 . . 835 . . 635 | Norman | 910 ↑ . . 1235p 155p 355p . . . 610p . . 1020p
+900p 700p . 500p . 315p 1130 . . 900 . . 700 | lv Shawnee ar | 845 ↑ . . 1210p 130p 345p . . . 540p . . 955p
+915p 715p . 515p . 330p 1145 . . 915 . . 715 | Tecumseh | 830 835 . . 1155 115p 315p . . . 525p . . 940p
+940p 740p . 540p . 355p 1205p . . 940 . . 740 | Pearson | 805 ↑ . . 1130 1255p 250p . . . 500p . . 920p
+950p 750p . 550p . 405p 1215p . . 950 . . 750 | Asher | 755 ↑ . . 1120 1245p 240p . . . 450p . . 910p
+↓ ↓ 730p ↓ 345p ↓ ↓ . 1145 ↓ 850 . ↓ | lv Seminole ar | ↑ ↑ 840 1145 ↑ ↑ ↑ 310p . . ↑ 710p . ↑
+↓ ↓ 745p ↓ 400p ↓ ↓ . 1201p ↓ 905 . ↓ | Bowlegs | ↑ ↑ 825 1130 ↑ ↑ ↑ 255p . . ↑ 650p . ↑
+↓ ↓ 750p ↓ 405p ↓ ↓ . 1205p ↓ 910 . ↓ | Wolf | ↑ ↑ 820 1125 ↑ ↑ ↑ 250p . . ↑ 645p . ↑
+1000p 800p 805p 605p 425p ✤ 1230p . 1220p 1000 930 . ↓ | Konawa | 740 ↑ 800 1105 1105 ↑ 225p 230p . . 435p 625p . 855p
+1030p 825p 830p 630p 455p 440p 100p . 1245p 1025 1000 . 820 | ar Ada lv | 715 745 730 1035 1040 1205p 200p 200p . ↪ 405p 600p ↪ 830p
+. 835p ↩ 640p 545p 450p 110p 1245p . 1040 ┘ 800 825 | lv Ada ar | 715 . . 1035 1025 1145 150p . . 340p 405p . 820p 825p
+. ↓ . ↓ 615p ↓ ↓ 115p . ↓ . 825 ↓ | Roff | ↑ . . 1010 ↑ ↑ ↑ . . 315p ↑ . 755p ↑
+. ↓ . ↓ 640p ↓ ↓ 140p . ↓ ┌ 850 ↓ | Sulphur | ↑ . . 950 ↑ ↑ ↑ . 250p 255p ↑ . 730p ↑
+. ↓ . ↓ 655p ↓ ↓ 200p . ↓ 910 ↓ ↓ | Davis | ↑ . . 935 ↑ ↑ ↑ . ↑ 240p ↑ . 710p ↑
+. ↓ . ↓ ◊740p ↓ ↓ ◊335p . ↓ ◊1010 945 ↓ | ar Ardmore lv | ↑ . . ◊850 ↑ ↑ ↑ . 150p ◊135p ↑ . ◊630p ↑
+. 900p . 705p . 515p 135p . . 1105 . . 850 | Stonewall | 650 . . . 1000 1115 125p . . . 340p . . 800p
+. 910p . 712p . 525p 148p . . 1112 . . f | Tupelo | 643 . . . 950 1105 118p . . . 330p . . 750p
+. 920p . 725p . 535p 200p . . 1125 . . 905 | Centrahoma | 635 . . . 940 1055 105p . . . 320p . . 740p
+. 935p . 740p . 545p 215p . . 1140 . . 920 | Coalgate | 620 . . . 925 1040 1250p . . . 305p . . 725p
+. 945p . 748p . 553p 223p . . 1148 . . 928 | Lehigh | 612 . . . 915 1032 1242p . . . 255p . . 712p
+. 1000p . 800p ↱ 605p 235p ↰ . 1201p . ↱ 940 | ar Atoka lv | 600 ↰ . . 900 1020 1230p ↰ . . 245p ↰ . 700p
+---
+. ↓ . ↓ . 640p 310p . . ↓ . . 1125 | lv Atoka {(2)} ar | ↑ . . . ↑ 925 ↑ . . . 130p . . 445p
+. ↓ . ↓ . 745p 410p . . ↓ . . 1235p | ar Antlers {(2)} lv | ↑ . . . ↑ 820 ↑ . . . 1225p . . 340p
+. ↓ . ↓ . 825p 440p . . ↓ . . 115p | ar Hugo {(2)} lv | ↑ . . . ↑ 740 ↑ . . . 1145 . . 300p
+. ↓ . ↓ . 1045p 555p . . ↓ . . 255p | ar Idabel {(2)} lv | ↑ . . . ↑ 615 ↑ . . . 905 . . 1230p
+---
+. ↓ . ↓ . 940p 505p . . ↓ . . 200p | lv Hugo, Okla. {(4)} ar | ↑ . . . ↑ 715 ↑ . . . 955 . . 140p
+. ↓ . ↓ . 1035p 600p . . ↓ . . 255p | ar Paris, Tex. {(4)} lv | ↑ . . . ↑ 620 ↑ . . . 900 . . 1245p
+---
+. ♦1039p . ■845p ↳ ♦610p ■306p ↲ . ♦1209p . ↳ ♦945 | lv Atoka, Okla. {(3)} ar | ■503 ♦327 . . ♦856 . ■1224p ♦1117 . . ♦242p ↲ . ♦532p
+. ♦1129p . ■944p . ♦702p ■355p . . ♦101p . . ♦1037 | ar Durant, Okla. {(3)} lv | ■414 ♦240 . . ♦804 . ■1135 ♦1025 . . ♦150p . . ♦440p
+. ♦1158p . ‡1016p . ♦745p ‡434p . . ♦145p . . ♦1121 | ar Dennison, Tex. {(3)} lv | ‡332 ♦211 . . ♦721 . ‡1050 ♦956 . . ♦117p . . ♦407p
+. ♦1224 . ‡1032p . ♦803p ‡450p . . ♦203p . . ♦1139 | ar Sherman {(3)} lv | ‡316 ♦145 . . ♦646 . ‡1030 ♦924 . . ♦1249p . . ♦339p
+. ♦210 . ‡1215 . ♦1027p ‡645p . . ♦357p . . ♦133p | ar Dallas, Tex. {(3)} lv | ‡130 ♦1159p . . ♦500 . ‡830 ♦730 . . ♦1055 . . ♦145p
