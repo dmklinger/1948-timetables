@@ -1,0 +1,219 @@
+format: 2
+page: bus_0333
+printed: 329
+kind: timetable
+company: Cornhusker Bus Lines; Beaver Bus Line; North Central Bus Lines; Tri-City Transportation Co., Inc.
+text: Tables 913a 916a
+
+[signs]
+ExS = Daily except Sunday.
+† = Daily except Sunday.
+§ = Sunday only.
+‡ (printed like a mark of two dots, one over the other) = Friday and Saturday only.
+■ = Friday, Saturday and Sunday only.
+f = Denotes flag stop.
+● (printed between hour and minutes) = Change bus.
+
+[note] A. M. time (12 00 midnight to 11 59 noon) is shown in light face type. P. M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[note] Cornhusker Bus Lines, Address 428 Central Ave., Fort Dodge, Iowa. Central Standard Time.
+[note] Beaver Bus Line, V. L. Nelson, Manager, Albion, Nebraska.
+[note] North Central Bus Lines, W. F. Paus, Owner, Route No. 4, Chippewa Falls, Wis. Central Standard Time.
+[note] Tri-City Transportation Co., Inc., I. J. Hudson, Jr., President, Mound City, Ill. Central Standard Time.
+[skipped] map of Cornhusker Bus Lines and connecting carriers
+
+[table 913a] Fort Dodge-Des Moines
+at: 0.04 0.41 0.50 0.56
+date: 1947-08-01
+clock: Central
+company: Cornhusker Bus Lines
+cols: - - | - -
+days: Dly Dly | Dly Dly
+↓ (a double-feathered arrow) = Via Des Moines and Northwest Iowa Bus Line.
+[note] Tariff: five columns of one-way (OW) fares; the figures are under [fares].
+PM AM | ^ DOWN 913a UP | AM PM
+430p 800 | lv Fort Dodge, Iowa ar | 1145 815p
+449p 819 | Coalville | 1126 756p
+451p 821 | Kalo | 1124 754p
+458p 828 | Otho | 1117 747p
+521p 851 | Lehigh | 1054 724p
+541p 911 | Dayton | 1034 654p
+556p 926 | Boxholm | 1019 649p
+624p 954 | Ogden | 954 624p
+658p 1028? | Perry | 920 550p
+716p 1046 | Minburn | 859 529p
+735p 1105 | Adel {↓} | 840 510p
+745p 1115 | Waukee Cor. {↓} | 830 500p
+805p 1135 | Clive {↓} | 810 440p
+815p 1145 | ar Des Moines, Iowa {↓} lv | 800 440p
+[note] At Perry the AM column is printed "1", a dot, "28" (broken type).
+
+[fares] Tariff of table 913a, the columns in the order printed (blank = nothing printed)
+Fort Dodge, Iowa |  | .80 | 1.20 | 1.45 | 1.80
+Coalville | .15 | .80 | 1.20 | 1.45 | 1.80
+Kalo | .20 | .80 | 1.20 | 1.45 | 1.80
+Otho | .25 | .80 | 1.10 | 1.40 | 1.80
+Lehigh | .40 | .60 | .95 | 1.25 | 1.75
+Dayton | .55 | .45 | .80 | 1.05 | 1.55
+Boxholm | .55 | .30 | .65 | .90 | 1.35
+Ogden | .80 |  | .40 | .65 | 1.15
+Perry | 1.20 | .40 |  | .35 | .85
+Minburn | 1.25 | .45 | .15 | .20 | .65
+Adel | 1.45 | .65 | .35 |  | .50
+Waukee Cor. | 1.65 | .85 | .20 | .20 | .40
+Clive | 1.80 | 1.15 | .50 | .50 | .15
+Des Moines, Iowa | 1.80 | 1.15 |  | .50 | 
+
+[table 914a] Neligh-Albion-Columbus
+at: 0.50 0.09 0.97 0.20
+date: 1948-01-16
+clock: Central
+company: Beaver Bus Line
+cols: - - | - -
+days: Dly Dly | Dly Dly
+[note] Sideways text in the first column at the left: Direct connections to and from Omaha and Lincoln.
+[note] Tariff: two columns of O.W. fares; the figures are under [fares].
+PM AM | ^ READ DOWN 914a READ UP | PM PM
+. 700 | lv Neligh, Nebr. ar | . 1110p
+. 725 | Elgin | . 1050p
+. 740 | Petersburg | . 1035p
+. 755 | Loretto | . 1020p
+600p 815 | Albion | 150p 1005p
+620p 835 | St. Edward | 130p 945p
+645p 900 | Genoa | 105p 915p
+700p 915 | Monroe | 1250p 900p
+720p 935 | ar Columbus, Nebr. lv | 1230p 840p
+
+[fares] Tariff of table 914a, the columns in the order printed (blank = nothing printed)
+Neligh, Nebr. | .00 | 2.00
+Elgin | .35 | 1.70
+Petersburg | .60 | 1.45
+Loretto | .75 | 1.25
+Albion | .90 | 1.10
+St. Edward | 1.20 | .80
+Genoa | 1.50 | .50
+Monroe | 1.65 | .35
+Columbus, Nebr. | 2.00 | .00
+
+[table 916] Eau Claire-Ladysmith-Park Falls-Prentice
+at: 0.50 0.235 0.97 0.485
+date: 1948-05-17
+clock: Central
+company: North Central Bus Lines
+cols: - - - | - - -
+days: Dly Dly ‡ | ExS Dly ■
+[note] Tariff: three pairs of one way (OW) and round trip (R T) fares; the figures are under [fares].
+[note] MISPRINT? The column ExS at the right is headed PM but its figures are printed light (AM); they are kept as AM.
+PM PM PM | ^ DOWN 916 UP | PM PM PM
+800p 420p 145p | lv Eau Claire, Wis. ar | 1100 330p 700p
+830p 450p 215p | Chippewa Falls | 1030 305p 635p
+855p §515p ↓ | Cadott | ↑ 240p 610p
+910p §530p ↓ | Crescent | ↑ 220p 555p
+↓ †515p 240p | Jim Falls | 1005 ↑ ↑
+920p 540p 305p | Cornell | 940 210p 545p
+930p 550p 315p | Holcombe | 930 200p 530p
+940p 600p 325p | Wilson Store | 920 150p 520p
+1000p 620p 345p | ar Ladysmith lv | 900 130p 500p
+<< brace
+1010p 635p . | lv Ladysmith ar | 845 1255p §445p
+1025p 650p . | Bruce | 830 1240p §430p
+1055p 720p . | Exeland | 800 1210p §400p
+1115p 740p . | Radisson | 740 1155 §340p
+1125p 750p . | Ojibwa | 730 1145 §330p
+1135p 800p . | Winter | 720 1135 §320p
+. 820p . | Loretta | . 1115 .
+. 825p . | Draper | . 1110 .
+. 905p . | Fifield | . 1030 .
+. 915p . | ar Park Falls lv | . 1020 .
+---
+. 635p . | lv Ladysmith ar | 855 §125p .
+. 645p . | Tony | 845 §115p .
+>>
+. 655p . | Glen Flora | 835 §105p .
+. 707p . | Ingram | 823 §1253p .
+. 720p . | Hawkins | 810 §1240p .
+. 735p . | Kennan | 755 §1225p .
+. 740p . | Catawaba | 750 §1220p .
+. 800p . | ar Prentice lv | 730 §1201p .
+
+[fares] Tariff of table 916, the columns in the order printed (blank = nothing printed)
+Eau Claire, Wis. | .00 | .00 | 2.95 | 5.35 | 2.20 | 4.00
+Chippewa Falls | .25 | .45 | 2.75 | 4.95 | 1.90 | 3.35
+Cadott |  |  | ?.50 | 4.50 | 1.65 | 2.90
+Crescent | .70 | 1.30 | 2.30 | 4.15 | 1.45 | 2.55
+Cornell | .80 | 1.45 | 2.20 | 4.00 | 1.35 | 2.35
+Holcombe | .95 | 1.65 | 2.05 | 3.70 | 1.20 | 2.10
+Wilson Store | 1.10 | 1.85 | 1.95 | 3.55 | 1.10 | 1.95
+Ladysmith | 1.35 | 2.35 | 1.70 | 3.10 | .85 | 1.50
+Ladysmith | 1.35 | 2.35 | 1.70 | 3.10 | ↑ | ↑
+Bruce | 1.45 | 2.50 | 1.60 | 2.90 | ↑ | ↑
+Exeland | 1.70 | 2.80 | 1.30 | 2.35 | ↑ | ↑
+Radisson | 1.85 | 3.20 | 1.15 | 2.10 | ↑ | ↑
+Ojibwa | 1.90 | 3.30 | 1.00 | 1.80 | ↑ | ↑
+Winter | 2.00 | 3.50 | .95 | 1.75 | ↑ | ↑
+Loretta | 2.45 | 4.45 | .65 | 1.20 | ↑ | ↑
+Draper | 2.45 | 4.45 | .60 | 1.10 | ↑ | ↑
+Fifield | 2.90 | 5.25 |  |  | ↑ | ↑
+Park Falls | 2.95 | 5.35 | .00 | .00 | ↑ | ↑
+Ladysmith | 1.35 | 2.35 |  |  | .85 | 1.50
+Tony | 1.50 | 2.60 |  |  | .75 | 1.30
+Glen Flora | 1.55 | 2.70 |  |  | .70 | 1.25
+Ingram | 1.65 | 2.85 |  |  | .60 | 1.05
+Hawkins | 1.75 | 3.05 |  |  | .45 | .80
+Kennan | 1.90 | 3.30 |  |  | .30 | .55
+Catawaba | 1.95 | 3.40 |  |  | .25 | .45
+Prentice | 2.20 | 4.00 |  |  | .00 | .00
+
+[table 916a] Metropolis-Vienna-Karnak-Mound City-Cairo
+at: 0.04 0.595 0.96 0.80
+date: 1947-12-05
+clock: Central
+company: Tri-City Transportation Co., Inc.
+cols: 26 24 22 20 18 16 14 12 10 8 6 | 5 7 9 11 13 15 17 19 21
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+↓ (a double-feathered arrow beside a station) = Denotes no local service between these points.
+[note] The numbers above the columns are Run Numbers.
+[note] Run 22 at Karnak: a curved arrow leads from 6 15 PM into the column of run 20 (leaving Karnak 7 45 PM).
+[note] Tariff: three pairs of OW and R.T fares; the figures are under [fares].
+PM PM PM PM PM PM AM PM AM AM AM | ^ READ DOWN 916a READ UP | AM AM AM PM PM PM PM PM PM
+1145p 700p 530p . 230p 300p 1100 . 900 825 . | lv Metropolis, Ill. ar | . 820 850 . 1225p 415p . 700p 1130p
+↓ 730p ↓ . 250p ↓ ↓ . 920 ↓ . | ar Joppa {f} lv | . ↑ 830 . ↑ ↑ . ↑ ↑
+1200 . 540p . . 310p 1110 . . 835 . | Choat {f} | . 800 . . 1205p 400p . 640p 1120p
+1210 . 550p . . 320p 1120 . . 845 . | Mermet {f} | . 755 . . 1155 355p . 630p 1110p
+1215 . 600p . . 330p 1130 . . 850 . | Boaz {f} | . 750 . . 1150 350p . 625p 1100p
+↓ . ↓ 710p . ↓ ↓ 1230p . ↓ . | Vienna | . ↑ . 1220p ↑ ↑ 650p ↑ ↑
+↓ . ↓ 720p . ↓ ↓ 1240p . ↓ . | W. Vienna {f} | . ↑ . 1210p ↑ ↑ 640p ↑ ↑
+↓ . ↓ 730p . ↓ ↓ 1250p . ↓ . | Cypress {f} | . ↑ . 1200p ↑ ↑ 630p ↑ ↑
+↓ . ↓ 735p . ↓ ↓ 1255p . ↓ . | White Hill {f} | . ↑ . 1150 ↑ ↑ 625p ↑ ↑
+1225 . 615p 745p . ●340p 1140 ●105p . 900 . | ar Karnak lv | . 741 . ●1140 1141 340p ●615p 616p 1046p
+1226 . → 745p . 340p . 105p . 901 635 | lv Karnak ar | 635 740 . 1140 . 340p 615p . 1045p
+1235 . . 755p . 350p . 115p . 910 645 | Grand Chain {f} | 625 725 . 1130 . 330p 605p . 1035p
+1240 . . 800p . 355p . 120p . 915 650 | Levings {f} | 620 720 . 1125 . 320p 600p . 1030p
+1245 . . 805p . 400p . 130p . 920 655 | Olmsted | 615 715 . 1120 . 315p 555p . 1020p
+1250 . . 810p . 410p . 140p . 930 700 | America Jct. {f} | 610 710 . 1110 . 310p 545p . 1015p
+↓ . . 825p . 420p . 150p . 940 715 | Mounds | 600 700 . 1100 . 300p 535p . 1000p
+100 . . 835p . 435p . 200p . 950 724 | Mound City | 550 650 . 1050 . 250p 525p . 950p
+105 . . 840p . 440p . 205p . 955 733 | Urbandale {f} | 545 645 . 1045 . 245p 520p . 945p
+110 . . 845p . 445p . 210p . 1000 737 | Future City {f} | 540 640 . 1040 . 240p 515p . 940p
+115 . . 850p . 450p . 215p . 1005 742 | Cairo, 34th St. {↓ f} | 535 635 . 1035 . 235p 510p . 935p
+125 . . 855p . 500p . 220p . 1010 745 | ar Cairo, Ill., 8th St. {↓ f} lv | 530 630 . 1030 . 230p 505p . 930p
+[fares] Tariff of table 916a, the columns in the order printed (blank = nothing printed)
+Metropolis, Ill. | .00 | .00 | .80 | 1.45 | .50 | .90
+Joppa | .25 | .45 | .70 | 1.30 | .30 | .55
+Boaz | .40 | .75 | .50 | .90 | .10 | .20
+Vienna | .90 | 1.65 | .00 | .00 | .30 | .55
+W. Vienna | .80 | 1.45 | .10 | .20 | .30 | .55
+Cypress | .70 | 1.30 | .20 | .35 | .20 | .35
+White Hill | .60 | 1.10 | .30 | .55 | .10 | .20
+Karnak | .50 | .90 | .30 | .55 | .00 | .00
+Karnak | .50 | .90 | .30 | .55 | .00 | .00
+Grand Chain | .60 | 1.10 | .40 | .75 | .10 | .20
+Levings | .70 | 1.30 | .50 | .90 | .20 | .35
+Olmsted | .80 | 1.45 | .60 | 1.10 | .30 | .55
+America Jct. | 1.00 | 1.80 | .70 | 1.30 | .30 | .55
+Mounds | 1.00 | 1.80 | .80 | 1.45 | .40 | .75
+Mound City | 1.00 | 1.80 | .80 | 1.45 | .40 | .75
+Urbandale | 1.00 | 1.80 | .90 | 1.65 | .60 | 1.10
+Future City | 1.00 | 1.80 | .90 | 1.65 | .60 | 1.10
+Cairo, 34th St. | 1.00 | 1.80 | 1.00 | 1.80 | .60 | 1.10
+Cairo, Ill., 8th St. | 1.00 | 1.80 | 1.00 | 1.80 | .60 | 1.10
+
