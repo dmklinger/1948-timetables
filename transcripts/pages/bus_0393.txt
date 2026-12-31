@@ -1,0 +1,79 @@
+format: 2
+page: bus_0393
+printed: 389
+kind: timetable
+company: Short Way Lines
+text: Direct Thru Service To The "Nation's Playground" Michigan
+text: Toledo-Flint via Ypsilanti and Ann Arbor, Thru Service
+text: Toledo-Gr. Rapids via Adrian, Jackson, Lansing, Thru Service
+text: Toledo to Northern Michigan, The "Short Way" Via Ann Arbor-Flint. 8 Round Trips Daily... No Change of Buses!
+
+[signs]
+f = Flag stop (not explained on the page).
+‡ (printed like two dots joined by a short stroke, above run numbers) = ? not explained
+○ (small circle between hour and minutes) = ? not explained
+
+[note] Advertisement at the right: Here's New Thru Service Toledo-Bay City. Joint operation by Short Way Lines & Greyhound Lines. 3 Round Trips Daily via Flint & Saginaw.
+[note] Advertisement at the right: 8 Round Trips Daily Toledo-Flint via Ypsilanti & Ann Arbor.
+[skipped] drawings of bathers and buses; emblems
+
+[table 1426] Toledo-Ypsilanti-Ann Arbor-Brighton-Flint
+at: 0.01 0.44 0.70 0.81
+date: 6-16-48
+clock: Eastern (EST)
+text: Showing connections to and from Gaylord-Mackinaw City-Sault Ste. Marie and Alpena
+cols: 265 263 261 259 257 255 253 251 | 250 252 268 256 258 260 262 264 266
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Sun
+note 263,257,251,252,258,264 = ‡ printed over the run number
+note 259 rows Mt. Morris to Bridgeport = Express
+note 268,256,258,260,262,264,266 rows Mt. Morris to Bridgeport = Express
+note 266 rows Hartland to Lake Fenton = Via Holly
+PM PM PM PM PM AM AM AM | ^ | AM AM PM PM PM PM PM PM AM
+1000p 600p 415p 145p 1201p 930 730 600 | lv Toledo, Ohio (EST) (85) ar | 900 1120 145p 355p 535p 805p 955p 1140p 1210
+1020p 625p 440p 210p 1225p 950 755 620 | Temperance, Mich. | 835 1100 120p 330p 510p 740p 930p 1120p 1145p
+1036p 641p 456p 226p 1241p 1006 811 635 | Ida | 819 1044 104p 314p 455p 724p 914p 1105p 1129p
+1050p 655p 510p 240p 1255p 1020 825 649 | Dundee | 805 1030 1250p 300p 441p 710p 900p 1051p 1115p
+↓ ↓ 520p ↓ ↓ ↓ ↓ ↓ | Azalia | ↑ ↑ 1241p ↑ ↑ ↑ ↑ ↑ ↑
+1108p 713p 531p 258p 113p 1038 843 707 | Milan | 752 1011 1232p 247p 423p 657p 847p 1033p 1102p
+f f f f f f f f | Ypsilanti State Hospital Rd. | f f f f f f f f f
+1130p 735p 555p 320p 135p 1100 905 728 | Ypsilanti | 730 950 1210p 225p 402p 635p 825p 1012p 1040p
+1150p 800p 620p 345p 200p 1120 930 745 | ar Ann Arbor lv | 710 930 1145 200p 345p 610p 805p 955p 1020p
+1150p 805p 620p 350p 205p 1125 935 750 | lv Ann Arbor ar | 705 925 1140 155p 340p 605p 755p 950p 1017p
+f f f f f f f f | Horseshoe Lake | f f f f f f f f f
+1207 823p 643p 409p 223p 1143 953 808 | Whitmore Lake | 648 907 1121 137p 322p 547p 736p 933p 1004p
+1218 836p 656p 423p 236p 1156 1006 821 | Brighton | 637 854 1108 124p 309p 534p 722p 922p 949p
+1233 852p 712p 442p 252p 1202p 1022 837 | Hartland | 622 838 1049 108p 253p 518p 704p 907p -
+1250 910p 730p 500p 310p 1230p 1044 855 | Fenton | 605 820 1030 1250p 235p 500p 645p 850p -
+f f f f f f f f | Lake Fenton | f f f f f f f f -
+120 940p 800p 530p 340p 100p 1110 925 | ar Flint (EST) (85) lv | ○535 750 ○1000 ○1220p 205p ○430p ○615p 820p ○815p
+○132 945p ○816p ○542p 345p ○103p ○1111 930 | lv Flint (EST) (158) ar | 526 745 928 1218p 200p 429p 543p 815p 815p
+146 1005p 836p - 405p 123p 1131 950 | Mt. Morris | 513 724 - - - - - - -
+154 1013p 844p - 413p 131p 1139 958 | Pine Run | 506 716 - - - - - - -
+↓ ↓ ↓ - ↓ ↓ ↓ ↓ | Frankenmuth | ↑ ↑ - - - - - - -
+↓ ↓ ↓ - ↓ ↓ ↓ ↓ | Birch Run | ↑ ↑ - - - - - - -
+220 1040p 912p - 440p 159p 1206p 1025 | Bridgeport | 441 648 - - - - - - -
+239 1100p 927p 651p 500p 214p 1226p 1045 | ar Saginaw lv | 429 633 824 1109 1254p 325p 439p 709p 709p
+304 1130p 955p 720p 530p 242p 1254p 1115 | ar Bay City (158) lv | ○400 ○600 800 ○1045 ○1230p 255p ○415p 645p 645p
+---
+304 ○1225 ○1045p 720p . ○345p 1254p ○1130 | lv Bay City (158) ar | 331 510 . 1045 1226p 255p 355p . .
+336 1257 1127p 752p . 417p 126p 1202p | Pinconning | 259 ↑ . 1014 ↑ 223p 323p . .
+353 110 1130p 805p . 430p 139p 1219p | ar Standish lv | 246 425 . 1001 1141 210p 310p . .
+---
+408 222 1140p . . . 209p 1244p | lv Standish (158) ar | 221 415 . . 1116 140p 241p . .
+445 259 1236 . . . 246p 121p | West Branch | 144 ↑ . . ↑ 103p 204p . .
+514 328 105 . . . 315p 150p | Prudenville | 115 ↑ . . ↑ 1234p 135p . .
+. 351 109 . . . 338p . | Roscommon | 1247 246 . . 947 . 107p . .
+. 416 ↓ . . . 403p . | Grayling | ↑ ↑ . . ↑ . 1242p . .
+. 459 217 . . . 446p . | ar Gaylord lv | 1139p 138 . . 839 . 1159 . .
+. 459 217 . . . 452p . | lv Gaylord ar | 1139p 138 . . 839 . 1159 . .
+. 553 ↓ . . . 610p . | Topinabee | 1045p ↑ . . ↑ . 1105 . .
+. 606 ↓ . . . 552p . | Petoskey | ↑ ↑ . . ↑ . 1103 . .
+. 638 356 . . . 655p . | Mackinaw | 1000p 1159p . . 700 . 1020 . .
+. 830 530 . . . 830p . | St. Ignace | 845p 1045p . . 545 . 845 . .
+. 957 . . . . 957p . | ar Sault Ste. Marie, Mich. lv | 710p . . . . . 720 . .
+---
+. 125 . 830p . 455p . 1224p | lv Standish (158) ar | 251 . . 946 . . 302p . .
+. 224 . 929p . 554p . 119p | East Tawas | 152 . . 850 . . 203p . .
+. ↓ . 1033p . ↓ . 220p | Lincoln | ↑ . . 744 . . ↑ . .
+. 401 . 1118p . 728p . 302p | ar Alpena, Mich. (158) lv | 1215 . . 700 . . 1226p . .
+[note] MISPRINT? Table 1426, run 253, Topinabee: printed 6 10 PM and Petoskey 5 52 PM; one of them is wrong (probably Topinabee meant 5 10, between Gaylord 4 52 and Petoskey 5 52).
