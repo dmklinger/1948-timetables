@@ -1,0 +1,128 @@
+format: 2
+page: bus_0295
+printed: 291
+kind: timetable
+company: Overland Greyhound Lines
+text: Union Pacific Stages . Interstate Transit Lines . Chicago and North Western Stages
+text: The Overland Route - from Chicago to the West Coast
+
+[signs]
+C = See table 730 for local service.
+D = See table 647 for local service.
+f = Flag stop.
+‖ = Meal stop.
+# = Rest stop.
+CT = Central Time.
+MT = Mountain Time.
+PT = Pacific Time.
+PDST = Pacific Daylight Saving Time.
+P = Pacific Greyhound Lines.
+▲ = Agency stations to which baggage may be checked.
+HS = (H. S.) Highway stop. Number or fraction indicates distance in miles from highway stop to town.
+■ = No local passengers Salt Lake City-Ogden.
+• = Express runs will not pick up or discharge passengers at points between Chicago and Salt Lake City.
+
+[table 646] Salt Lake City-Cheyenne-Denver-Omaha
+at: 0.04 0.12 0.89 0.81
+date: 1948-06-15
+clock: Mountain to North Platte; Central from North Platte; Pacific in California and Oregon
+text: Read Down. Run Numbers 646
+cols: 24 2 4 302 6 304 8 10 12 306 14 18 20 22
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 2,10,12 = Express (printed sideways down the column)
+AM AM AM AM AM PM PM PM PM PM PM PM PM PM | ^
+1230 800 800 . 1030 . 200p 400p 600p . 600p 900p 1030p . | lv Los Angeles, Cal. (PT) {printed in italics}
+1145p 547 547 . 830 . 1145 145p 440p . 440p 700p 850p . | ar Salt Lake City, Utah (MT) {printed in italics}
+---
+400 955 955 . . . 155p 400p 800p . 800p 930p 1155p . | lv San Francisco, Cal. (P) (PDST) {printed in italics}
+100 600 600 . . . 1100 110p 415p . 415p 655p 850p . | ar Salt Lake City, Utah (P) (MT) {printed in italics}
+---
+215 •630 630 . 915 . 1230p •230p •530p . 530p 800p 945p 1110p | lv Salt Lake City, Utah (MT) {▲}
+#315 ↓ #730 . #1015 . #130p ↓ ↓ . #630p ↓ #1045p ↓ | ar Ogden, Utah {■ ▲}
+---
+1159p . 300 . 700 . . . . . 200p . 700p . | lv Portland, Ore. (PT) {printed in italics}
+319 . 604 . 1018 . . . . . 509p . 1004p . | ar Ogden, Utah {printed in italics}
+---
+335 ↓ 745 . 1040 . 135p ↓ ↓ . 650p ↓ 1105p ↓ | lv Ogden, Utah {■ ▲}
+408 ↓ 818 . 1113 . 208p ↓ ↓ . 723p 855p 1138p 1205 | Peterson {▲}
+419 ↓ 829 . 1124 . 219p ↓ ↓ . 734p 906p 1149p 1216 | Morgan {▲}
+431 ↓ 841 . 1136 . 231p ↓ ↓ . 746p 918p 1201 1225 | Devil's Slide
+444 ↓ 854 . 1149 . 244p ↓ ↓ . 759p 931p 1214 1238 | Echo City, Utah {▲}
+‖540 #855 #950 . ‖1245p . #340p #455p #755p . #855p #1025p #106 #130 | ar Evanston, Wyo. {▲}
+610 905 1000 . 115p . 345p 505p 805p . 905p 1035p 116 140 | lv Evanston, Wyo. {▲}
+708 ↓ 1058 . 213p . 443p ↓ ↓ . 1003p 1133p 211 235 | Ft. Bridger {▲}
+717 ↓ 1107 . 222p . 452p ↓ ↓ . 1012p 1142p 220 244 | Lyman {▲}
+752 ↓ 1142 . 257p . 527p ↓ ↓ . 1047p 1217 255 319 | Granger (H. S. 1) {▲}
+831 ↓ 1221p . 336p . 607p ↓ ↓ . 1126p 1256 334 358 | Green River {▲}
+#852 ‖1147 ‖1242p . #356p . ‖627p ‖747p #1047p . #1147p #117 #354 #418 | ar Rock Springs {▲}
+907 1217p 117p . 411p . 655p 817p 1057p . 1202 132 407 425 | lv Rock Springs {▲}
+1008 ↓ 218p . 512p . 756p ↓ ↓ . 103 233 508 526 | Table Rock
+1039 ↓ 249p . 543p . 827p ↓ ↓ . 134 304 539 557 | Wamsutter {▲}
+‖1132 241p #342p . ‖635p . #920p #1041p #121 . #227 #357 ‖632 ‖650 | ar Rawlins {▲}
+1202p 246p 352p . 705p . 925p 1046p 126 . 232 407 703 721 | lv Rawlins {▲}
+1212p ↓ 402p . 715p . 935p ↓ ↓ . 242 417 713 731 | Sinclair {▲}
+1233p ↓ 423p . 736p . 956p ↓ ↓ . 303 438 734 752 | Walcott (H. S. ¼) {▲}
+100p ↓ 450p . 803p . 1023p ↓ ↓ . 330 505 801 819 | Hanna {▲}
+130p ↓ 520p . 833p . 1053p ↓ ↓ . 400 535 831 849 | Medicine Bow {▲}
+155p ↓ 545p . 858p . 1118p ↓ ↓ . 425 600 856 914 | Rock River {▲}
+220p ↓ 610p . 923p . 1143p ↓ ↓ . 450 625 921 939 | Bosler {▲}
+#255p 522p #645p . #958p . #1218 #122 #402 . #525 #700 #956 #1014 | ar Laramie {▲}
+305p 527p 655p . 1008p . 1223 127 407 . 535 710 1006 1024 | lv Laramie {▲}
+‖435p ‖643p ‖815p . 1135p . 150 #243 ‖523 . ‖705 ‖830 ‖1135 1145 | ar Cheyenne, Wyo. {▲}
+---
+510p . 910p . 230 . 230 . . . 730 1145 1145 1145 | lv Cheyenne, Wyo. D {▲} {printed in italics}
+755p . 1155p . 515 . 515 . . . 1015 245p 245p 245p | ar Denver, Colo. D {▲} {printed in italics}
+---
+1120 . 300p . 815p . 1030p . . . 345 345 800 . | lv Denver, Colo. D {▲} {printed in italics}
+200p . 600p . 1100p . 115 . . . 630 630 1100 . | ar Cheyenne, Wyo. D {▲} {printed in italics}
+---
+515p 713p 845p . 1150p . 210 305 553 . 735 915 1215p . | lv Cheyenne, Wyo. {▲}
+613p ↓ 943p . 1248 . 308 ↓ ↓ . 833 1013 113p . | Pine Bluffs, Wyo. {▲}
+628p ↓ 958p . 103 . 323 ↓ ↓ . 848 1028 128p . | Bushnell, Nebr. {▲}
+645p ↓ 1015p . 120 . 340 ↓ ↓ . 905 1045 145p . | Kimball {▲}
+658p ↓ 1028p . 133 . 353 ↓ ↓ . 918 1058 158p . | Dix {▲}
+711p ↓ 1041p . 146 . 406 ↓ ↓ . 931 1111 211p . | Potter
+#738p #929p #1108p . #213 . 433 ‖521 #709 . #958 ‖1138 #238p . | ar Sidney {▲}
+748p 939p 1118p . 218 . 433 551 719 . 1008 1208p 248p . | lv Sidney {▲}
+758p ↓ 1128p . 228 . 443 ↓ ↓ . 1018 1218p 258p . | Colton
+803p ↓ 1133p . 233 . 448 ↓ ↓ . 1024 1224p 304p . | Sunol {▲}
+812p ↓ 1142p . 242 . 457 ↓ ↓ . 1033 1233p 313p . | Lodge Pole {▲}
+826p ↓ 1156p . 256 . 511 ↓ ↓ . 1047 1247p 327p . | Chappell {▲}
+856p ↓ 1226 . 325 . 541 ↓ ↓ . 1122 122p 402p . | Big Springs (H. S. 2)
+906p ↓ 1236 . 335 . 551 ↓ ↓ . 1133 133p 414p . | Brule
+920p ↓ 1250 . 349 . 605 ↓ ↓ . 1147 147p 428p . | Ogallala {▲}
+929p ↓ 1259 . 358 . 614 ↓ ↓ . 1157 157p 438p . | Roscoe {▲}
+946p ↓ 116 . 415 . 631 ↓ ↓ . 1215p 215p 456p . | Paxton {▲}
+1003p ↓ 133 . 432 . 648 ↓ ↓ . 1233p 233p 514p . | Sutherland {▲}
+#1030p #1209 #158 . #502 . ‖715 #831 ‖1059 . ‖103p #258p ‖543p . | ar North Platte (MT) {▲}
+1140p 119 315 . 617 . 845 941 1229p . 233p 418p 713p . | lv North Platte (CT) {▲}
+1201 ↓ 335 . 637 . 905 ↓ ↓ . 253p 438p 733p . | Maxwell {▲}
+1214 ↓ 349 . 651 . 919 ↓ ↓ . 307p 452p 747p . | Brady Island {▲}
+1233 ↓ 408 . 710 . 938 ↓ ↓ . 326p 511p 806p . | Gothenburg {▲}
+1249 ↓ 424 . 726 . 954 ↓ ↓ . 342p 527p 822p . | Cozad {▲}
+110 ↓ 445 . 747 . 1015 ↓ ↓ . 403p 548p 843p . | Lexington {▲}
+127 ↓ 502 . 804 . 1032 ↓ ↓ . 420p 605p 900p . | Overton {▲}
+140 ↓ 515 . 817 . 1045 ↓ ↓ . 433p 618p 913p . | Elm Creek {▲}
+#203 ↓ #538 . ‖840 . #1108 ‖1149 #237p . #456p ‖641p #946p . | ar Kearney {▲}
+211 ↓ 548 . 910 . 1118 1225p 247p . 506p 711p 946p . | lv Kearney {▲}
+231 ↓ 608 . 930 . 1138 ↓ ↓ . 526p 731p 1006p . | Gibbon {▲}
+240 ↓ 617 . 939 . 1147 ↓ ↓ . 535p 740p 1015p . | Shelton {▲}
+251 ↓ 628 . 950 . 1158 ↓ ↓ . 546p 751p 1026p . | Wood River {▲}
+#314 #423 ‖651 . #1013 . ‖1220p #121p #343p . ‖609p #814p #1049p . | ar Grand Island {▲}
+325 433 721 . 1023 . 1250p 131p 353p . 639p 830p 1059p . | lv Grand Island {▲}
+345 ↓ 738 . 1040 . 110p ↓ ↓ . 659p 850p 1119p . | Chapman {▲}
+358 ↓ 755 . 1053 . 123p ↓ ↓ . 711p 903p 1132p . | Central City {▲}
+415 ↓ 812 . 1105 . 140p ↓ ↓ . 728p 920p 1149p . | Clarks {▲}
+432 ↓ 829 . 1121 . 157p ↓ ↓ . 745p 937p 1206 . | Silver Creek {▲}
+447 ↓ 844 . 1136 . 212p ↓ ↓ . 800p 952p 1221 . | Duncan {▲}
+501 ↓ 900 915 1150 . 226p ↓ ↓ . 814p 1006p 1235 . | Columbus C {▲}
+526 ↓ 925 940 1215p . 251p ↓ ↓ . 839p 1031p 100 . | Schuyler C {▲}
+546 ↓ 945 1000 1235p . 311p ↓ ↓ . 859p 1051p 120 . | North Bend C {▲}
+556 ↓ 955 1010 1245p . 321p ↓ ↓ . 909p 1100p 130 . | Ames C {▲}
+#612 ↓ #1010 #1025 #101p . #337p ↓ ↓ . #925p #1117p #146 . | ar Fremont C {▲}
+622 ↓ 1020 1031 110p 300p 345p ↓ ↓ 730p 935p 1127p 156 . | lv Fremont C {▲}
+642 ↓ 1040 1057 130p 325p 405p ↓ ↓ 756p 955p 1147p 216 . | Valley C {▲}
+725 •750 1120 1145 210p 405p 445p •449p •710p 845p 1040p 1230 300 . | ar Omaha, Neb. C (CT) {▲}
+---
+820 820 1201p 1201p 300p 530p 530p 530p 815p 1130p 1130p 130 330 . | lv Omaha, Neb. {printed in italics}
+1225 957p 400 400 615 925 925 617 925 430p 430p 540p 800p . | ar Chicago, Ill. {printed in italics}
