@@ -1,0 +1,72 @@
+format: 2
+page: bus_0560
+printed: 556
+kind: timetable
+company: Georgia-Tennessee Coaches, Inc.
+text: Tables 3569-3570
+text: J. H. Graham, General Manager; Box 207, Dalton, Georgia
+
+[signs]
+ExS = Daily except Sunday.
+† = Daily except Sunday.
+Sun = Sunday only.
+Dly = Daily.
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[skipped] map of Georgia-Tennessee Coaches, Inc. and connecting lines (company routes: Dalton to Chattanooga, Lafayette, Cleveland, Valley Point, and via Chatsworth and Ellijay to Dahlonega); advertisement for United States Savings Bonds and Stamps
+
+[table 3569] CHATTANOOGA, TENN.-DALTON, GA.
+at: 0.07 0.10 0.65 0.20
+date: 1948-05-14
+clock: Eastern (EST)
+reads: down
+cols: | - - - - - - - - - - - -
+days: | ExS ExS ExS Dly Dly Dly Dly ExS Dly Dly Dly Dly
+| station | AM AM AM AM PM PM PM PM PM PM PM PM
+| Chattanooga, Tenn. lv | 715 815 945 1045 115p 315p 400p 430p 515p 615p 730p 1130p
+| Rossville, Ga. | 730 830 1000 1100 130p 330p 415p 445p 530p 630p 745p 1145p
+| Ft. Oglethorpe | 740 840 1010 1110 140p 340p 425p 455p 540p 640p 755p 1155p
+| Boynton | 745 845 1015 1115 145p 345p 430p 500p 545p 645p 800p 1159p
+| Ringgold | 800 900 1030 1130 200p 400p 445p 515p 600p 700p 815p 1215
+| Tunnel Hill | 815 915 1045 1145 215p 415p 500p 530p 615p 715p 830p 1230
+| Rocky Face | 820 920 1050 1150 220p 420p 505p 535p 620p 720p 835p 1235
+| ar Dalton | 830 930 1100 1159 230p 430p 515p 545p 630p 730p 845p 1245
+
+[table 3569] DALTON, GA.-CHATTANOOGA, TENN.
+at: 0.07 0.21 0.65 0.32
+date: 1948-05-14
+clock: Eastern (EST)
+reads: down
+cols: | - - - - - - - - - - - -
+days: | ExS ExS ExS Dly Dly Dly Dly ExS Dly Dly Dly Dly
+| station | AM AM AM AM AM AM AM PM PM PM PM PM
+| Dalton lv | 500 530 620 900 1030 1130 100p 145p 330p 445p 525p 900p
+| Rocky Face | 510 540 630 910 1040 1140 110p 155p 340p 455p 535p 910p
+| Tunnel Hill | 515 545 635 915 1045 1145 115p 200p 345p 500p 540p 915p
+| Ringgold | 530 600 650 930 1100 1159 130p 215p 400p 515p 555p 930p
+| Boynton | 545 615 705 945 1115 1215p 145p 230p 415p 530p 610p 945p
+| Ft. Oglethorpe | 555 625 715 950 1120 1220p 150p 235p 420p 535p 615p 950p
+| Rossiville, Ga. | 600 630 720 1000 1130 1230p 200p 245p 430p 545p 625p 1000p
+| ar Chattanooga, Tenn. | 615 645 730 1015 1145 1245p 215p 300p 445p 600p 640p 1015p
+[note] MISPRINT? Table 3569 Dalton-Chattanooga: the seventh column is headed Dly AM, but its times 1 00 to 2 15 are printed bold (PM).
+
+[table 3569A] DALTON, GA.-LAFAYETTE, GA.
+at: 0.07 0.33 0.37 0.40
+date: 1948-05-14
+cols: - | - -
+days: Dly | ExS Sun
+PM | ^ | AM PM
+530p | lv Dalton, Ga. ar | 730 430p
+600p | lv Villanow lv | 700 405p
+645p | ar Lafayette, Ga. lv | 615 330p
+
+[table 3570] DALTON, GA.-CLEVELAND, TENN.
+at: 0.37 0.34 0.65 0.40
+date: 1947-02-22
+cols: - - | - - -
+days: Dly Dly | ExS Sun Dly
+PM AM | ^ | AM AM PM
+530p 1130 | lv Dalton, Ga. ar | 715 1100 500p
+545p 1145 | Varnell Rd. | 700 1040 430p
+555p 1155 | Cohutta, Ga. | 650 1030 420p
+630p 1230p | ar Cleveland, Tenn. lv | 615 1000 345p
