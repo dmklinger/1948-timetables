@@ -1,0 +1,135 @@
+format: 2
+page: bus_0168
+printed: 164
+kind: timetable
+company: Southeastern Greyhound Lines
+text: Tables 238-239
+
+[signs]
+† = Daily except Sunday, except Sundays and Holidays.
+◊ = Daily.
+Dly = Daily
+ExS = ? printed as a column head, not explained on this page
+Sun = Sunday
+‡ = Daily except Saturday and Sunday. (explained on page 167)
+⁑ (printed like two dots one over the other, joined) = Indicates through coach between Chicago and Jacksonville. (explained on page 165)
+♟ (printed like a small pawn or bell) = Indicates through coach between Cincinnati and Jacksonville. (explained on page 165)
+% = Indicates through coach between Detroit and Jacksonville. (explained on page 165)
+‖ = Lunch stop. (explained on page 167)
+# = Rest stop. (explained on page 167)
+■ = Daily except Saturdays, Sundays and Holidays. (explained on page 167)
+▲ (small triangle before a station) = Agency stations to which baggage may be checked. (explained on page 167)
+♦ (diamond beside a station) = No local passengers carried. (explained on page 167)
+▬ = a heavy black bar printed in the cell: the trip above it in this column ends here (not explained)
+(C) = Operates via Calhoun. (explained on page 167)
+
+[table 238] Detroit-Cincinnati
+at: 0.13 0.04 0.54 0.17
+date: 1948-05-26
+clock: All times shown are Standard Time; ET
+cols: - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM PM PM PM PM PM PM PM PM PM PM | ^ READ DOWN
+250 640 840 1040 1240p 1250p 230p 230p 440p 630p 630p 900p 1110p 1150p | lv Detroit, Mich. (30) {ET}
+442 833 1033 1233p 220p 243p 410p 423p 633p 810p 823p 1053p 103 130 | lv Toledo, Ohio
+↓ ↓ 120p ↓ 441p 530p 631p ↓ 920p 1031p ↓ 128 334 346 | lv Lima
+945 201p 401p 601p 651p 815p 841p 1001p 1201 1241 141 401 538 601 | lv Dayton
+1155 355p 555p 755p 840p 1009p 1030p 1155p 145 230 325 545 755 750 | ar Cincinnati, Ohio (30) {ET}
+
+[table 238A] Cleveland-Cincinnati
+at: 0.55 0.04 0.88 0.17
+date: 1948-05-26
+clock: ET
+cols: - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM PM PM PM PM PM PM | ^ READ DOWN
+. . 515 730 830 1130 130p 300p 515p 630p 915p 1115p | lv Cleveland, O. (72) {ET}
+. . 545 800 915 1145 200p 330p 545p ↓ 1000p 1145p | lv Akron
+. . 720 935 1050 120p 335p 505p 720p ↓ 1135p 120 | lv Wooster
+715 920 1050 105p 220p 500p 705p 835p 1050p ↓ 250 430 | lv Columbus
+822 1027 1157 212p 327p 607p 812p 942p 1157p ↓ 357 537 | lv Washington, C.H.
+1040 1245p 215p 430p 545p 825p 1030p 1159p 215 200 615 755 | ar Cincinnati, O. (72) {ET}
+
+[table 239] Chicago-Indianapolis-Cincinnati-Lexington-Somerset-Chattanooga-Atlanta-Jacksonville-Miami-Tampa-St. Petersburg
+at: 0.13 0.19 0.88 0.97
+date: 1948-05-26
+clock: as printed beside the places (CT, ET)
+cols: - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly ◊ Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ◊ Dly Dly Dly Dly Dly Dly Dly Dly Dly
+name 5 = Sun King Limited (printed down the column; "(C)" below Chattanooga)
+name 12 = Sun Chief Limited (printed down the column; "(C)" below Chattanooga)
+name 23 = Sun Bow Limited (printed down the column)
+name 30 = Sunshiner Limited (printed down the column; "(C)" below Chattanooga)
+AM ♟AM AM AM %PM PM PM ♟PM AM PM ♟AM ⁑PM ⁑PM AM PM AM PM ♟PM PM PM ♟AM AM ♟AM PM ♟PM PM PM AM AM ⁑PM ♟PM PM AM | ^ READ DOWN
+1140 1140 . . 140p 340p . 340p . 525p . 1015p 800p . 1015p . 1145p . . . 215 400 400 . . . . 545 725 1245p . . 940 | 0 lv Chicago, Ill. (72) {CT}
+700p 700p . . 900p 1100p . 1100p . 100 . 335 300 . 500 . 700 . . . 900 1100 1100 . . . . 100p 300p 620p . . 500p | 192 lv Indianapolis (72) {CT}
+1155p 1155p . . 155 355 . 355 . 555 . 735 745 . 955 . 1155 . . . 155p 355p 355p . . . . 555p 755p 1020p . . 955p | 307 ar Cincinnati, O. (72) {CT}
+---
+1245 1245 1245 1245 230 400 . 430 500 630 715 830 845 845 1000 1100 1201p 1245p 100p 200p 300p 400p 430p 430p 500p 515p 530p 600p 800p 1045p 915p 800p 1030p | 0 lv Cincinnati, O. {▲ ♦ ET}
+1253 1254 1254 1254 - 409 . 439 509 639 724 - 854 853 1009 1109 1208p 1254p 109p 209p 309p 409p - 438p 509p 524p 539p 609p 809p - 924p 808p 1039p | 2 Covington, Ky. {▲ ♦}
+↓ 111 111 111 - 426 . 456 526 656 742 - 912 ↓ 1027 1127 ↓ 112p 127p 227p 327p 427p - ↓ 527p 542p 557p 627p 827p - 941p ↓ 1055p | 9 Erlanger, Ky. {♦}
+↓ 115 115 115 - 430 . 500 530 700 746 - 916 ↓ 1031 1131 ↓ 116p 131p 231p 331p 431p - ↓ 531p 546p 601p 631p 831p - 945p ↓ 1100p | 11 Florence {▲ ♦}
+131 131 131 131 - 446 . 516 546 716 803 - 933 933 1048 1148 1248p 133p 148p 248p 348p 448p - 518p 548p 603p 618p 648p 848p - 1001p 848p 1116p | 21 Walton {▲}
+142 142 142 142 - 457 . 527 557 727 815 - 945 945 1100 1200p 100p 135p 200p 300p 400p 500p - 530p 600p 615p 630p 700p 900p - 1012p 900p 1127p | 28 Crittenden {▲}
+147 147 147 147 - 502 . 532 602 732 821 - 951 951 1106 1206p 106p 141p 206p 306p 406p 506p - 536p 606p 621p 636p 706p 906p - 1017p 906p 1132p | 31 Sherman {▲}
+153 153 153 153 - 508 . 538 608 738 827 - 957 957 1112 1212p 112p 147p 212p 312p 412p 512p - 542p 612p 627p 642p 712p 912p - 1023p 912p 1138p | 35 Dry Ridge {▲}
+200 200 200 200 - 515 . 545 615 745 834 - 1004 1004 1119 1219p 119p 154p 219p 319p 419p 519p - 549p 619p 634p 649p 719p 919p - 1030p 919p 1145p | 39 Williamstown {▲}
+202 202 202 202 - 517 . 547 ▬ 747 836 - 1006 1006 1121 1221p 121p 156p 221p 321p 421p 521p - . 621p 636p 651p 721p 921p - 1032p 921p 1147p | ar Half Way House
+213 213 213 213 - 528 . 558 . 758 847 - 1017 1017 1132 1232p 132p 207p 232p 332p 432p 532p - . 632p 647p ▬ 732p 932p - 1043p 932p 1158p | lv Half Way House {ET}
+130 130 130 130 - 445 . 515 . 715 806 - 936 936 1051 1151 1251p 136p 151p 251p 351p 451p - . 551p 606p . 651p 851p - 1000p 851p 1115p | 50 Corinth {▲ CT}
+205 205 205 205 - 520 . 550 . 750 841 - 1011 1011 1126 1226p 126p 211p 226p 326p 426p 526p - . 626p 641p . 726p 926p - 1035p 926p 1150p | 72 Georgetown {▲}
+230 230 230 230 355 545 . 615 . 818 909 955 1039 1039 1154 1254p 154p 239p 254p 354p 454p 554p 555p . 654p 709p . 754p 954p 1210 1100p 954p 1215 | 84 ar Lexington {▲}
+---
+245 245 . . 400 . . 630 . . 930 1000 1100 . . . 245p 300p †345p . 515p . 630p . 715p . . . . 1215 1115p 1115p . | 84 lv Lexington {▲}
+322 318 . . - . . 703 ▬ . 1003 - 1133 . . . 322p 333p †423p . 548p . - . 748p . . . . - 1148p 1148p . | 104 Brooklyn Bridge
+334 328 . . - . . 713 Dly . 1013 - 1143 . . . 334p 343p †435p . 558p . - . 758p . . . . - 1158p 1158p . | 110 Shakertown
+348 340 . . - . . 725 AM . 1025 - 1155 . . . 348p 355p †450p . 610p . - . 810p . . . . - 1210 1210 . | 117 Harrodsburg {▲}
+408 357 . . - . . 742 1045 . 1042 - 1212p . . . 410p 412p †515p . 627p . - . 827p . . . . - 1227 1227 . | 126 Danville {▲}
+↓ ↓ . . - . . ↓ 1110 . ↓ - ↓ . . . 435p ↓ ↓ . ↓ . - . ↓ . . . . - ↓ 1252 . | Lancaster {▲}
+428 413 . . - ▬ . 758 1130 . 1058 - 1228p . . . 453p 428p †537p . 643p . - . 843p . . . . - 1243 110 . | 137 Stanford {▲}
+437 422 . . - ■ . 807 . . 1107 - 1237p . . . 502p 437p . . 652p . - . 852p . . . . - 1252 119 . | 142 Halls Gap {▲}
+453 438 . . - AM . 823 . . 1123 - 1253p . . . 518p 453p . . 708p . - . 908p . . . . - 108 135 . | 152 Waynesburg {▲}
+500 445 . . - 705 . 830 . . 1130 - 100p . . . 525p 500p . . 715p . - . 915p . . . . - 115 142 . | 156 Eubanks {▲}
+514 459 . . - 720 . 844 . . 1144 - 114p . . . 539p 514p . . 729p . - . 929p . . . . - 129 156 . | 164 Pulaski
+518 503 . . - 724 . 848 . . 1148 - 118p . . . 543p 518p . . 733p . - . 933p . . . . - 133 200 . | 166 Science Hall {▲}
+530 515 . . - 738 . 900 . . 1200p - 130p . . . 555p 530p . . 745p . - . 945p . . . . - 145 212 . | 173 Somerset {▲}
+. 520 . . ‖615 . . 905 . . 1205p ‖1215p 135p . . . ▬ 535p . . 750p . #845p . 950p . . . . #230 150 . . | 176 ar Greyhound Inn
+. 550 . . 645 . . 930 . . 1235p 1245p 205p . . . . 600p . . 820p . 900p . 1020p . . . . 245 220 . . | 176 lv Greyhound Inn
+. 601 . . - . . 941 . . 1246p - 216p . . . . 611p . . 831p . - . 1031p . . . . - 231 . . | 182 Burnside {▲}
+. 627 . . - . . 1007 . . 112p - 242p . . . . 637p . . 857p . - . 1057p . . . . - 257 . . | 196 Cumberland Falls Sta.
+. 646 . . - . . 1026 . . 131p - 301p . . . . 656p . . 916p . - . 1116p . . . . - 316 . . | 206 Whitley City {▲}
+. 651 . . - . . 1031 . . 136p - 306p . . . . 701p . . 921p . - . 1121p . . . . - 321 . . | 208 Stearns {▲}
+. 700 . . - . . 1040 . . 145p - 315p . . . . 710p . . 930p . - . 1130p . . . . - 330 . . | 213 Pine Knot, Ky. {▲}
+. 713 . . - . . 1053 . . 158p - 328p . . . . 723p . . 943p . - . 1143p . . . . - 343 . . | 220 Winfield, Tenn.
+. 725 . . - . . 1105 . . 210p - 340p . . . . 735p . . 955p . - . 1155p . . . . - 355 . . | 226 Oneida {▲}
+. 741 . . - . . 1121 . . 226p - 356p . . . . 751p . . 1011p . - . 1211 . . . . - 411 . . | 235 ar The Glass House
+. 756 . . - . . 1136 . . 241p - 411p . . . . 802p . . 1011p . - . 1211 . . . . - 411 . . | 235 lv The Glass House
+. 812 . . - . . 1152 . . 257p - 427p . . . . 818p . . 1027p . - . 1227 . . . . - 427 . . | 244 Glenmary
+. 826 . . - . . 1206p . . 311p - 441p . . . . 832p . . 1041p . - . 1241 . . . . - 441 . . | 251 Sunbright {▲ CT}
+. 950 . . - . . 130p . . 435p - 605p . . . . 956p . . 1205 . - . 205 . . . . - 605 . . | 263 Wartburg {▲ ET}
+. 1017 . . - . . 157p . . 502p - 632p . . . . 1023p . . 1229 . - . 229 . . . . - 629 . . | 275 Oakdale Jct.
+. 1027 . . - . . 207p . . 512p - 642p . . . . 1033p . . 1237 . - . 237 . . . . - 637 . . | 279 Harriman {▲}
+. 1037 . . - . . 217p . . 522p - 652p . . . . 1043p . . 1246 . - . 246 . . . . - 646 . . | 284 Harriman X Rds. {ET}
+. 1054 . . - . . 234p . . 539p - 709p . . . . 1059p . . 102 . - . 302 . . . . - 702 . . | 292 Rockwood {▲ ET}
+. 1102 . . - . . 242p . . 547p - 713p . . . . 1103p . . 104 . - . 304 . . . . - 704 . . | 293 ar Peggy Ann {ET}
+. 1117 . ▬ - ▬ . 257p ▬ . 602p - 742p ▬ ▬ . . 1114p . ▬ 120 ▬ - ▬ 320 ▬ ▬ . ▬ - 734 . ▬ | 293 lv Peggy Ann {ET}
+. 1057 . ExS - ExS . 237p ExS . 542p - 722p Dly Dly . . 1052p . Dly 1257 Dly - ExS 257 Dly Dly . ‡ - 714 . Dly | 325 Dayton {▲ CT}
+. 1154 . PM 1145 PM . 330p PM . 635p 545p 815p PM PM . . 1142p . AM 148 AM 200 AM 348 AM AM . AM ‖745 811 . AM | 362 ar Chattanooga {▲ CT}
+---
+1201p 1230p 115p 200p 1215p 400p 300p 345p 415p 500p 700p 615p 830p 600p 1030p . . 1145p . 1245 230 500 215 700 400 630 715 . 400 815 830 930 1045 | 362 lv Chattanooga {▲ CT}
+109p ↓ 224p ↓ - 509p 409p ↓ ↓ 609p 809p - ↓ ↓ 1139p . . ↓ . 154 ↓ ↓ - 809 509 739 ↓ . 508 - 939 ↓ 1154 | 367 Rossville, Ga. {▲ ET}
+147p ↓ 302p ↓ - 547p 447p ↓ ↓ 647p 847p - ↓ ↓ 1217 . . ↓ ▬ 232 ↓ ↓ - 847 547 817 ↓ ▬ 545 - 1017 ↓ 1232p | 388 La Fayette {▲}
+208p ↓ 323p ↓ - 608p 508p ↓ ↓ 708p 908p - ↓ ↓ 1238 . . ↓ ExS 253 ↓ ↓ - 908 608 838 ↓ Sun . - 1038 ↓ 1253p | 400 Trion {▲}
+217p ↓ 332p ↓ - 617p 517p ↓ ↓ 717p 917p - ↓ ↓ 1247 . . ↓ AM 302 ↓ ↓ - 917 617 847 ↓ AM . - 1047 ↓ 102p | Summerville {▲}
+300p ↓ 415p ↓ - ▬ 600p ↓ ↓ 800p 1000p - ↓ ↓ 130 . . ↓ 630 345 ↓ ↓ - ▬ 700 930 ↓ 1030 . - 1130 ↓ 145p | Rome {▲}
+↓ 230p ↓ 400p - . ↓ 545p 615p ↓ ↓ - 1030p 800p ↓ . . 143 ↓ ↓ 428 700 - . ↓ ↓ 915 ↓ . - ↓ 1130 ↓ | 395 Dalton {▲}
+↓ 306p ↓ ▬ - . ↓ 621p . ↓ ↓ - 1106p 836p ↓ . . 218 ↓ ↓ 503 736 - . ↓ ↓ 951 ↓ . - ↓ 1206p ↓ | 415 Calhoun {▲}
+#336p #344p 451p . - . #636p ‖659p . ‖836p #1036p - #1144p 914p #206 . . 256 706 #421 #541 ‖814 - . ‖736 1006 #1029 1106 . - 1206p ‖1244p ‖221p | 437 ar Peggy Ann
+347p 355p 451p . - . 647p 729p . 906p 1047p - 1159p 914p 221 . . 256 706 432 556 844 - . 806 1006 1044 1106 . - 1236p 114p 251p | 437 lv Peggy Ann
+358p 406p 512p . - . 658p 740p . 917p 1058p - 1210 925p 232 . . 306 717 443 606 855 - . 817 1017 1055 1117 . - 1247p 125p 302p | 442 Cartersville {▲}
+421p 429p 535p . - ▬ 721p 803p . 940p 1121p - 1233 948p 255 ▬ ▬ 327 740 506 627 918 - ▬ 840 1040 1118 1140 ▬ - 110p 148p 325p | 453 Acworth {▲}
+446p 454p 600p . - ‡ 746p 828p . 1005p 1146p - 1258 1013p 320 ‡ ‡ 351 805 531 651 943 - Dly 905 1105 1143 1205p Dly - 135p 213p 350p | 465 Marietta {▲}
+‖525p ‖533p ‖639p . #428p PM ‖825p #907p . #1044p #1225 #1028p #137 #1052p #359 PM PM ‖427 844 ‖610 ‖727 #1022 ‖628 AM #944 ‖1144 ‖1222p 1244p PM ‖1228p #214p #252p #429p | 484 ar Atlanta {▲ ET}
+
+[note] Table 239: an empty place is printed with a dashed line (the bus does not run there); arrows and the lines of the sideways names mean that it passes. A 34th column headed "Dly PM" holds no times; down it is printed: "†-Daily except Sunday, except Sundays and Holidays. ◊-Daily."
+[note] A heavy bar, and below it a new day word and AM or PM (Dly AM, ExS PM, ‡ PM, Sun AM), stand inside a column: another trip is printed under the first in the same column. Columns also hold separate trips without a bar (a blank stretch of dashes between them).

@@ -1,0 +1,72 @@
+format: 2
+page: bus_0167
+printed: 163
+kind: timetable
+company: Greyhound
+text: 4 Luxury Limiteds to Florida
+text: Florida Sunshiner; Florida Sun Chief; Florida Sun King; Florida Sun Bowl
+text: America's Finest Bus Service
+
+[signs]
+S = Indicates Local.
+L = Indicates Limited.
+E = Indicates Express.
+(1) = Pennsylvania Greyhound.
+(2) = Great Lakes Greyhound.
+(3) = Florida Greyhound.
+
+[note] These Extra Features on all 4 Limiteds: Hours Saved; All Seats Reserved; No Local Stops; Steward Service; Free Pillows; Rest Rooms with Running Water; Buffet Service; All New Limited Buses with Air-Conditioning.
+[note] The clock of each place is printed beside it: CT = Central time, ET = Eastern time.
+[note] The round emblem of the fourth limited reads "Florida Sun Bowl"; the table heads it "Sun Bow Limited".
+[skipped] pictures and emblems
+
+[table 235] Chicago, Indianapolis, Detroit, Cleveland, Cincinnati, Atlanta, Florida
+at: 0.22 0.31 0.71 0.63
+clock: as printed beside each place (CT, ET)
+cols: - - - - | - - - -
+name #1,#7 = Sun Bow Limited
+name #2,#6 = Sun-shiner Limited
+name #3,#5 = Sun King Limited
+name #4,#8 = Sun Chief Limited
+S400 L1245p S140p L1015p | lv Chicago, Ill. {(1), CT} ar | S1115 L220p S1115p L520
+1030 550p 830p 320 | ar Indianapolis, Ind. {CT} lv | 425 915 425p 1215
+1100 620p 900p 335 | lv Indianapolis, Ind. {CT} ar | 355 900 355p 1201
+S355p L1020p S155 L735 | ar Cincinnati, Ohio {(1), ET} lv | S100 L700 S100p L1000p
+---
+S640 E230p L645p E1201 | lv Detroit, Mich. {(2), ET} ar | L930 E335p S1100p E755
+833 410p 825p 141 | lv Toledo, Ohio {ET} ar | 750 155p 907p 615
+919 450p 905p 221 | ar Green Gables, Ohio {ET} lv | 715 115p 821p 535
+939 510p 905p 241 | lv Green Gables, Ohio {ET} ar | 650 1250p 801p 510
+143p 830p 1229 601 | ar Dayton, Ohio {ET} lv | 330 930 350p 150
+201p 841p 1229 611 | lv Dayton, Ohio {ET} ar | 314 914 334p 134
+S355p E1030p L215 E800 | ar Cincinnati, Ohio {(2), ET} lv | L130 E730 S140p E1150p
+---
+E830 S130p E630p S1115p | lv Cleveland, Ohio {(1), ET} ar | S920 S345p E900p E620
+1235p 635p 1030p 405 | ar Columbus, Ohio {ET} lv | 430 1040 445p 200
+105p 705p 1100p 430 | lv Columbus, Ohio {ET} ar | 400 1010 415p 145
+E405p S1030p E200 S755 | ar Cincinnati, Ohio {(1), ET} lv | S100 S645 E115p E1045p
+---
+L430p L1045p L230 L830 | lv Cincinnati, Ohio {ET} ar | L1240 L605 L1250p L910p
+555p 1210 355 955 | ar Lexington, Ky. {CT} lv | 915p 240 925 545p
+630p 1215 400 1000 | lv Lexington, Ky. {CT} ar | 900p 235 920 515p
+845p 230 615 1215p | ar Greyhound Inn, Ky. {CT} lv | 645p 1220 705 300p
+900p 245 645 1245p | lv Greyhound Inn, Ky. {CT} ar | 615p 1150p 635 245p
+200 745 1145 545p | ar Chattanooga, Tenn. {CT} lv | 115p 650p 135 945
+215 815 1215p 615p | lv Chattanooga, Tenn. {CT} ar | 1243p 643p 128 928
+628 1228p 428p 1028p | ar Atlanta, Ga. {ET} lv | 1030 400p 1115p 715
+700 100p 440p 1040p | lv Atlanta, Ga. {ET} ar | 1013 347p 1058p 628
+928 332p 708p 108 | ar Macon, Ga. {ET} lv | 745 115p 830p 400
+940 345p 740p 115 | lv Macon, Ga. {ET} ar | 715 1245p 823p 353
+323p ↓ ↓ 638 | ar Lake City, Fla. {ET} lv | ↑ ↑ 230p 1030p
+325p ↓ ↓ 700 | lv Lake City, Fla. {ET} ar | ↑ ↑ 215p 1015p
+L455p L1000p L125 L830 | ar Jacksonville, Fla. {ET} lv | L130 L700 L1245p L845p
+---
+S500p L1100p L200 S900 | lv Jacksonville, Fla. {(3), ET} ar | L100 L615 S1210p L815p
+S305 L815 L1115 S735p | ar Miami, Fla. {(3), ET} lv | L345p L900p S200 L1100
+---
+. S1100p S300 . | lv Jacksonville, Fla. {(3), ET} ar | S1210 S520 . .
+. S649 S1054 . | ar Tampa, Fla. {(3), ET} lv | S400p S930p . .
+---
+L330p . . L715 | lv Lake City, Fla. {(3), ET} ar | . . L215p L1020p
+L755p . . L1140 | ar Tampa, Fla. {ET} lv | . . L945 L600p
+L850p . . L1235p | ar St. Petersburg, Fla. {(3), ET} lv | . . L845 L500p

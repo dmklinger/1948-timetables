@@ -1,0 +1,126 @@
+format: 2
+page: bus_0170
+printed: 166
+kind: timetable
+company: Southeastern Greyhound Lines
+text: Table 239. Read down
+text: (Return Trip on Previous Page)
+
+[signs]
+♟ (printed like a small pawn or bell) = Indicates through coach between Cincinnati and Jacksonville. (explained on page 165)
+⁑ (printed like two dots one over the other, joined) = Indicates through coach between Chicago and Jacksonville. (explained on page 165)
+% = Indicates through coach between Detroit and Jacksonville. (explained on page 165)
+Dly = Daily
+ExS = ? printed as a column head, not explained on this page
+‖ = Lunch stop. (explained on page 167)
+# = Rest stop. (explained on page 167)
+▲ (small triangle before a station) = Agency stations to which baggage may be checked. (explained on page 167)
+▬ = a heavy black bar printed in the cell: the trip above it in this column ends here (not explained)
+(J) = Operates via Jackson. (explained on page 167)
+(G) = Operates via Griffin. (explained on page 167)
+
+[table 239] St. Petersburg-Tampa-Jacksonville-Atlanta-Chattanooga-Somerset-Lexington-Cincinnati-Indianapolis-Chicago
+at: 0.12 0.03 0.86 0.96
+date: 1948-05-26
+clock: Eastern (ET)
+cols: - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly ExS Dly Dly Dly Dly Dly Dly
+name 8 = Sunshiner Limited (printed down the column; "(G)" below Macon)
+name 13 = Poinciana Express
+name 18 = Sun Bow Limited (printed down the column)
+name 24 rows Jacksonville to Dinsmore = Magnolia Express
+name 25 = Sun Chief Limited (printed down the column; "(J)" below Macon)
+name 30 = Sun King Limited (printed down the column; "(J)" below Macon)
+PM AM ♟PM AM AM ♟PM PM ⁑PM AM PM AM ♟AM AM PM PM ♟AM PM ♟AM PM ♟PM PM ♟AM AM AM ⁑AM AM AM AM ♟AM %PM ♟PM AM PM | ^ READ DOWN
+200p . 400p . . 800p . . . . . 1201 . . . 400 . . . . . . . 800 1100 . . . . 300p 1201p . . | 0 lv St. Petersburg, Fla. (37)
+300p . 500p . . 900p . . . . . 100 . . . 500 . . . . . . . 900 1201p . . . . 400p 100p . . | 22 Tampa
+700p . 845p . . 1230 . . . . . 410 . . . 830 . . . . . . . 1245p 330p . . . . 745p 430p . . | 127 Orlando
+100 . 110 . . 450 . . . . . 835 . . . 100p . . . . . . . 515p 810p . . . . 1210 910p . . | 279 ar Jacksonville, Fla. (37)
+---
+930 . 830 . . 130p 1201p 130p . . . . . . . 1000p 1145p . . 1145p . . . 100? . . . 830 700 . . . . | 0 lv Miami, Fla. (93) (37)
+1215p . ↓ . . ↓ 230p ↓ . . . . . . . ↓ ↓ . . ↓ . . . 315 . . . ↓ 930 . . . . | 69 West Palm Beach
+500p . ↓ . . ↓ 730p ↓ . . . . . . . ↓ ↓ . . ↓ . . . 758 . . . ↓ 230p . . . . | 24 Lake Wales
+↓ . 100p . . 600p ↓ 600p . . . . . . . 200 345 . . 345 . 730 . ↓ . . . 100p ↓ . 1000 . . | Ft. Myers
+↓ . 255p . . 800p ↓ 800p . . . . . . . 415 550 . . 550 . 940 . ↓ . . . 255p ↓ . 1150 . . | Sarasota
+714p . 435p . . 945p 934p 945p . . . . . . . 550 730 . . 730 . 1120 . 959 . . . 435p 444p . 125p . . | 311 ar Tampa, Fla. (93) (37)
+---
+700p . 600p . . 1201 945p 945p . . . . . . . 600 . 845 . 645 . 1130 . 1000 500p . . . 500p 430p 200p . . | 0 lv St. Petersburg, Fla. (37)
+800p . 700p . . 100 1035p 1035p . . . . . . . 700 . 945 . 745 . 1230p . 1100 600p . . . 600p 530p 300p . . | 22 Tampa
+1201 . 1020p . . 410 100 100 . . . . . . . 940 . ↓ . 1050 . 415p . 220p ↓ . . . ↓ 900p ↓ . . | 131 Ocala
+245 . ↓ . . 650 ↓ ↓ . . . . . . . ↓ . 215p . ↓ . 700p . ↓ 1020p . . . 1020p ↓ ↓ . . | Lake City
+↓ . 125 . . ↓ 330 330 . . . . . . . 1230p . . . 140p . ↓ . 530p ↓ . . . ↓ 1205 910p . . | 241 ar Jacksonville, Fla. (37)
+---
+900 . 1100 . . 100p 330p 300p . . . 500p . . 700p . . . . 1100p . . . . . . . . . . 700 . . | 0 lv Key West, Fla. (37)
+115p . 315p . . 515p 715p 715p . . . 915p . . 1115p . . . . 315 . . . . . . . . . . 1030 . . | 173 ar Miami, Fla. (37)
+---
+200p . 400p . . 600p 900p 900p . . . 1000p . . 1201 200 200 200 . 400 . 600 . 900 1100 . . . 1000 345p 1201p . . | 0 lv Miami, Fla. (37)
+430p . 630p . . 830p 1105p 1105p . . . 1220 . . 220 420 420 420 . 620 . 830 . 1105 105p . . . 1250p 550p 230p . . | 69 W. Palm Beach
+1230 . 230 . . 415 615 615 . . . 805 . . 1000 1210p 1210p 1210p . 215p . 430p . 615p 815p . . . 825p 100 1030p . . | 359 ar Jacksonville, Fla. (37)
+---
+1245 . 300 . . 500 700 700 . . . 845 1015 . 1030 100p 100p 1245p . 300p . 500p . 730p 845p . . . 900p 130 1115p . . | 0 lv Jacksonville, Fla. {▲}
+117 . ↓ . . 532 ↓ - . . . 917 ↓ . ↓ ↓ 132p ↓ . ↓ . 532p . - ↓ . . . 932p - ↓ . . | 19 Baldwin {▲}
+225 . ↓ . . ‖640 ↓ - . . . #1025 1145 . ↓ ↓ #240p #215p . ↓ . ‖640p . - #1015p . . . #1040p - ↓ . . | 60 ar Lake City {▲}
+230 . ↓ . . 705 ↓ - . . . 1040 1215p . ↓ ↓ 255p 230p . ↓ . 710p . - 1030p . . . 1055p - ↓ . . | 60 lv Lake City {▲}
+251 . ↓ . . 725 ↓ - . . . 1101 ↓ . ↓ ↓ 316p - . ↓ . 730p . - - . . . 1116p - ↓ . . | 73 White Springs {▲}
+320 . ↓ . . 753 ↓ - . . . 1130 ↓ . ↓ ↓ 345p - . ↓ . 758p . - - . . . 1145p - ↓ . . | 90 Jasper, Fla. {▲}
+413 . ↓ . . 845 ↓ - . . . 1223p 150p . ↓ ↓ 438p - . ↓ . 850p . - - . . . 1238 - ↓ . . | 122 Valdosta, Ga. {▲}
+453 . ↓ . . 924 ↓ - . . . 103p 228p . ↓ ↓ 518p - . ↓ . 930p . - - . . . 118 - ↓ . . | 146 Adel {▲}
+‖531 . ↓ . . 1000 ↓ - . . . ‖141p 303p . ↓ ↓ ‖556p - . ↓ . #1008p . - - . . . 156 - ↓ . . | 169 ar Tifton {▲ #}
+556 . ↓ . . 1015 ↓ - . . . 211p 318p . ↓ ↓ 626p - . ↓ . 1022p . - - . . . 156 - ↓ . . | 169 lv Tifton {▲}
+625 . ↓ . . 1044 ↓ - . . . 240p ↓ . ↓ ↓ 655p - . ↓ . 1051p . - - . . . 225 - ↓ . . | 186 Sycamore {▲}
+630 . ↓ . . 1049 ↓ - . . . 245p 350p . ↓ ↓ 700p - . ↓ . 1056p . - - . . . 230 - ↓ . . | 189 Ashburn {▲}
+703 . ↓ . . 1122 ↓ - . . . 318p 422p . ↓ ↓ 733p - . ↓ . 1129p . - - . . . 303 - ↓ . . | 209 Cordele {▲}
+718 . ↓ . . 1137 ↓ - . . . 333p - . ↓ ↓ 748p - . ↓ . 1144p . - - . . . 318 - ↓ . . | 218 Vienna {▲}
+739 . ↓ . . 1158 ↓ - . . . 354p - . ↓ ↓ 809p - . ↓ . 1205 . - - . . . 339 - ↓ . . | 231 Unadilla, Ga. {▲}
+↓ . ↓ . . ↓ 717 - . . . ↓ - . ↓ ↓ ↓ - . ↓ . ↓ . 747p - . . . ↓ - ↓ . . | Dinsmore, Fla.
+↓ . 334 . . ↓ 734 - . . . ↓ - . 1104 134p ↓ - . 334p . ↓ . 804p - . . . ↓ - 1149p . . | Callahan, Fla. {▲}
+↓ . 410 . . ↓ 810 - . . . ↓ - . 1140 210p ↓ - . 410p . ↓ . 840p - . . . ↓ - 1225 . . | Folkston, Ga. {▲}
+↓ . 508 . . ↓ 908 - . . . ↓ - . 1238p 308p ↓ - . 508p . ↓ . 938p - . . . ↓ - 138 . . | Waycross {▲}
+↓ . ‖553 . . ↓ #953 - . . . ↓ - . ‖123p 353p ↓ - . ‖553p . ↓ . 1023p - . . . ↓ - 223 . . | ar Alma {▲}
+↓ . 623 . . ↓ 1008 - . . . ↓ - . 153p 408p ↓ - . 623p . ↓ . 1038p - . . . ↓ - 223 . . | lv Alma {▲}
+↓ . ↓ . . ↓ ↓ - . . . ↓ - . 222p ↓ ↓ - . 652p . ↓ . ↓ - . . . ↓ - 252 . . | Baxley {▲}
+↓ . ↓ . . ↓ ↓ - . . . ↓ - . 248p ↓ ↓ - . 718p . ↓ . ↓ - . . . ↓ - #318 . . | ar Hazlehurst {▲}
+↓ . ↓ . . ↓ ↓ - . . . ↓ - . 248p ↓ ↓ - . 718p . ↓ . ↓ - . . . ↓ - 333 . . | lv Hazlehurst {▲}
+↓ . ↓ 815 . ↓ ↓ - . . . ↓ - . 327p ↓ ↓ - . 757p . ↓ . ↓ - . . . ↓ - 412 . . | McRae {▲}
+↓ . ↓ 848 . ↓ ↓ - . . . ↓ - . 400p ↓ ↓ - . 830p . ↓ . ↓ - . . . ↓ - 445 . . | ar Eastman {▲}
+↓ . ↓ 848 . ↓ ↓ - . . . ↓ - . 400p ↓ ↓ - . 830p . ↓ . ↓ - . . . ↓ - 445 . . | lv Eastman {▲}
+↓ . 640 ↓ . ↓ 1025 - . . . ↓ - . ↓ 425p ↓ - . ↓ . ↓ . 1055p - . . . ↓ - ↓ . . | Nicholls {▲}
+↓ . 701 ↓ . ↓ 1047 - . . . ↓ - . ↓ 446p ↓ - . ↓ . ↓ . 1116p - . . . ↓ - ↓ . . | Douglas {▲}
+↓ . 741 ↓ . ↓ 1126 - . . . ↓ - . ↓ 526p ↓ - . ↓ . ↓ . ↓ - . . . ↓ - ↓ . . | Ocilla {▲}
+↓ . 756 ↓ . ↓ 1141 - . . . ↓ - . ↓ 541p ↓ - . ↓ . ↓ . 1208 - . . . ↓ - ↓ . . | Fitzgerald {▲}
+↓ . 833 ↓ . ↓ 1218p - . . . ↓ - . ↓ 618p ↓ - . ↓ . ↓ . ↓ - . . . ↓ - ↓ . . | Abbeville {▲}
+↓ . #911 919 . ↓ 1256p - . . . ↓ - . #431p ‖656p ↓ - . #901p . ↓ . #116 - . . . ↓ - ↓ . . | ar Hawkinsville {▲ ‖}
+↓ . 926 926 . ↓ 126p - . . . ↓ - . 446p 726p ↓ - . 916p . ↓ . 118 - . . . ↓ - ↓ . . | lv Hawkinsville {▲}
+↓ . ↓ 942 . ↓ 142p - . . . ↓ - . 502p ↓ ↓ - . 932p . ↓ . 133 - . . . ↓ - 514 . . | Cochran {▲}
+↓ . ↓ 1013 . ↓ 213p - . . . ↓ - . 533p ↓ ↓ - . 1003p . ↓ . ↓ - . . . ↓ - 545 . . | Bullard
+806 . 1001 ↓ . 1225p ↓ - . . . 421p 521p . ↓ 801p 836p - . ↓ . 1232 . ↓ - . . . 406 - ↓ . . | 247 Perry {▲}
+#853 . #1048 1045 . ‖112p #245p ‖1245p . . . #508p 603p . ‖605p #848p #923p 823p . #1035p . #119 . 232 #353 . . . 453 ‖715 ‖617 . . | 275 ar Macon {▲ #}
+---
+↓ . ↓ . 715 ↓ ↓ - 1030 . . ↓ ↓ 100p ↓ ↓ ↓ - 415p ↓ 545p ↓ . ↓ - . . 1130p ↓ - ↓ . . | 0 lv Savannah, Ga. {▲}
+↓ . ↓ . 842 ↓ ↓ - 1157 . . ↓ ↓ 227p ↓ ↓ ↓ - 542p ↓ 712p ↓ . ↓ - . . 1257 ↓ - ↓ . . | 52 Statesboro {▲}
+↓ . ↓ . 915 ↓ ↓ - ↓ . . ↓ ↓ 300p ↓ ↓ ↓ - 615p ↓ ↓ ↓ . ↓ - . . 130 ↓ - ↓ . . | 72 Metter {▲}
+↓ . ↓ . ↓ ↓ ↓ - 1217p . . ↓ ↓ ↓ ↓ ↓ ↓ - . ↓ 732p ↓ . ↓ - . . ↓ ↓ - ↓ . . | Portal {▲}
+↓ . ↓ . 940 ↓ ↓ - 1238p . . ↓ ↓ 325p ↓ ↓ ↓ - . ↓ 753p ↓ . ↓ - . . 155 ↓ - ↓ . . | 87 Graymont Summit {▲}
+↓ ▬ ↓ . 958 ↓ ↓ - ‖1256p . . ↓ ↓ 343p ↓ ↓ ↓ - . ↓ #811p ↓ . ↓ - . . #213 ↓ - ↓ . . | 98 ar Swainsboro {▲}
+↓ Dly ↓ . 959 ↓ ↓ - 126p . . ↓ ↓ 344p ↓ ↓ ↓ - . ↓ 826p ↓ . ↓ - . . 228 ↓ - ↓ . . | 98 lv Swainsboro {▲}
+↓ AM ↓ . 1026 ↓ ↓ - 153p . . ↓ ↓ 411p ↓ ↓ ↓ - . ↓ 853p ↓ . ↓ - . . 255 ↓ - ↓ . . | 114 Adrian {▲}
+↓ 815 ↓ ▬ 1059 ↓ ↓ - 226p . . ↓ ↓ 444p ↓ ↓ ↓ - . ↓ 926p ↓ . ↓ - . . 328 ↓ - ↓ . . | 134 Dublin {▲}
+↓ 905 ↓ Dly 1149 ↓ ↓ - 316p . . ↓ ↓ 534p ↓ ↓ ↓ - . ↓ 1016p ↓ . ↓ - . . 418 ↓ - ↓ . . | 164 Jeffersonville {▲}
+↓ #944 ↓ PM ‖1228p ↓ ↓ - #355p . . ↓ ↓ ‖613p ↓ ↓ ↓ - . ↓ #1055p ↓ . ↓ - . . ‖457 ↓ - ↓ . . | 187 ar Macon, Ga. {▲ #}
+---
+915 1000 1100 1201p 100p 200p 300p 115p 415p . . 530p 700p 615p 700p 900p 1000p 830p . 1100p . 130 . 300 430 . . 530 530 745 700 800 . | 275 lv Macon, Ga. {▲}
+959 1044 1144 1244p 144p 244p 344p - 459p . . 614p ↓ 659p 744p 944p 1044p - . 1144p . 214 . ↓ - . . 614 614 - 744 844 . | 300 Forsyth {▲}
+1019 ↓ 1204p ↓ 204p ↓ 404p - ↓ . . 634p ↓ ↓ 804p ↓ 1104p - . ↓ ▬ 234 . ↓ - . ▬ ↓ 634 - 804 ↓ . | Blount {▲}
+1027 ↓ 1212p ↓ 212p ↓ 412p - ↓ . . 642p ↓ ↓ 812p ↓ 1112p - . ↓ ExS 242 . ↓ - . ExS ↓ 642 - 812 ↓ . | Indian Springs {▲}
+#1038 ↓ 1223p ↓ #223p ↓ #423p - ↓ . . #653p ↓ ↓ #823p ↓ #1123p - . ↓ AM 253 . ↓ - . AM ↓ #653 - 823 ↓ . | ar Jackson {▲}
+1049 ↓ 1234p ↓ 234p ↓ 434p - ↓ . . 704p ↓ ↓ 834p ↓ 1134p - . ↓ 600 253 . ↓ - . 700 ↓ 704 - 823 ↓ . | lv Jackson {▲}
+1100 ↓ 1245p ↓ 245p ↓ 445p - ↓ . . 715p ↓ ↓ 845p ↓ 1145p - . ↓ 613 304 . ↓ - . 711 ↓ 715 - 834 ↓ . | Jenkinsburg {▲}
+1107 ↓ 1252p ↓ 252p ↓ 452p - ↓ . . 722p ↓ ↓ 852p ↓ 1152p - . ↓ 621 311 . ↓ - . 718 ↓ 722 - 841 ↓ . | Locust Grove {▲}
+1121 ↓ 106p ↓ 306p ↓ 506p - ↓ . . 736p ↓ ↓ 906p ↓ 1206 - . ↓ 638 325 . ↓ - . 732 ↓ 736 - 855 ↓ . | McDonough, Ga. {▲}
+1137 ↓ 122p ↓ 322p ↓ 522p - ↓ . . 752p ↓ ↓ 922p ↓ 1222 - . ↓ 657 341 ▬ ↓ - . 748 ↓ 752 - 911 ↓ . | Stockbridge {▲}
+↓ 1106 ↓ 106p ↓ 306p ↓ - 521p . . ↓ ↓ 721p ↓ 1006p ↓ - . 1206 ↓ ↓ ExS ↓ - . ↓ 636 ↓ - ↓ 906 . | 314 Barnesville {▲}
+↓ #1132 ↓ 132p ↓ #332p ↓ - #547p . . ↓ 827p 747p ↓ #1032p ↓ - . #1232 ↓ ↓ AM #427 - . ↓ #702 ↓ - ↓ 932 . | 330 ar Griffin {▲ #}
+
+[note] Table 239: an empty place is printed with a dashed line (the bus does not run there); arrows and the lines of the sideways names mean that it passes.
+[note] A heavy bar with a new day word and AM or PM below it (Dly AM, Dly PM, ExS AM) stands inside a column: another trip is printed under the first in the same column.
+[note] Miami to Tampa, column 24: the figure at Miami is damaged in the print; 1 00 or 11 00.

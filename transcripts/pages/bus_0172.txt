@@ -1,0 +1,134 @@
+format: 2
+page: bus_0172
+printed: 168
+kind: timetable
+company: Southeastern Greyhound Lines
+text: All Times Shown Are Standard Time
+text: Tables 240-242
+
+[signs]
+⁑ (printed like two dots one over the other, joined) = Through coach between Louisville and Jacksonville.
+♟ (printed like a drop with a round foot) = Through coach between Louisville and Tallahassee.
+= = Service temporarily discontinued due to hihgway construction.
+▲ (small triangle before a station) = ? not explained on this page
+f = ? not explained on this page
+† (printed between hour and minutes) = ? not explained on this page
+← (a curved arrow) = ? see note
+▬ = a heavy black bar printed in the cell: the trip above it in this column ends here (not explained)
+ExS = ? printed as a column head, not explained on this page
+Dly = Daily
+Sun = ? printed as a column head, not explained on this page
+
+[table 240] Toronto-Cincinnati-Louisville
+at: 0.14 0.04 0.50 0.19
+date: 1948-05-26
+clock: Eastern (ET); Central (CT) where marked
+cols: - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM AM AM PM AM AM PM AM PM AM AM PM AM | ^ READ DOWN
+125p . . 945p . . . 745 . 1045 645 . 1045 | lv Toronto, Ont. (97) {ET}
+959p . . 533 . . . 348p . 649p 248p . 649p | ar Detroit, Mich. (97)
+1201 . 250 640 840 1040 1240p 1250p 230p 230p 630p 630p 900p | lv Detroit, Mich. (30)
+141 . 442 833 1033 1233p 220p 243p 410p 423p 810p 823p 1053p | lv Toledo, Ohio
+611 801 1001 201p 401p 601p 651p 815p 841p 1001p 1241 141 401 | lv Dayton
+800 955 1155 355p 555p 755p 840p 1009p 1030p 1155p 230 325 545 | ar Cincinnati, Ohio
+830 1030 1230p 430p 630p 830p 910p 1030p 1100p 1230 300 400 630 | lv Cincinnati, Ohio {ET}
+1040 1240p 240p 640p 840p 1040p 1100p 1230 1250 230 500 600 840 | ar Louisville, Ky. (30) {CT}
+
+[table 241] Cleveland-Cincinnati-Louisville
+at: 0.50 0.04 0.87 0.19
+date: 1948-05-26
+clock: Eastern (ET); Central (CT) where marked
+cols: - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM PM PM PM PM PM PM PM PM | ^ READ DOWN
+. . 515 830 . 1130 . 130p . 300p 515p 630p 915p 1115p | lv Cleveland, O. (72) {ET}
+. . 545 800 915 1145 . 200p . 330p 545p ↓ 1000p 1145p | lv Akron
+715 920 1050 105p 220p 500p . 705p . 835p 1050p 1100p 250 430 | lv Columbus
+822 1027 1157 212p 327p 607p . 812p . 942p 1157p ↓ 357 537 | lv Washington, C.H.
+1040 1245p 215p 405p 545p 825p . 1030p . 1159p 215 200 615 755 | ar Cincinnati, O. (72)
+1030 1230p 230p 430p 630p 830p 910p 1030p 1100p 1230 300 400 630 830 | lv Cincinnati, O. (30) {ET}
+1240p 240p 440p 640p 840p 1040p 1100p 1230 1250 230 500 600 840 1040 | ar Louisville, Ky. (30) {CT}
+
+[table 242] Chicago-Indianapolis-Louisville-Nashville-Birmingham-Montgomery-Dothan-Jacksonville-Miami-Tampa-St. Petersburg
+at: 0.14 0.21 0.87 0.96
+date: 1948-05-26
+clock: Central (CT)
+cols: - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+days: ExS ExS Dly Dly ExS Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly Dly
+PM PM ⁑PM PM PM ♟PM PM ⁑PM AM PM AM AM ⁑PM ♟AM AM AM AM PM ♟AM ⁑AM PM ♟AM AM AM ⁑AM PM AM ♟PM | ^ READ DOWN
+. . 340p . . 525p . 800p . 1015p . . 1145p . 215 . 400 . 545 725 . 940 . . 1140 . 1140 140p | lv Chicago, Ill. (72) {CT}
+. . 1100p . . 100 . 300 . 500 . . 700 800 900 1000 1100 . 100p 300p 200p 500p . . 700p . 800p 900p | lv Indianapolis, Ind.
+. . 255 . . 455 . 655 . 855 . . 1100 1155 100p 155p 300p . 500p 700p 555p 900p . . 1100p . 1155p 1255 | ar Louisville, Ky. (72) {CT}
+---
+. . 315 . . 515 . 715 815 915 1030 . 1115 1215p 115p 215p 315p 330p 515p 715p 615p 915p . . 1115p . 1215 115 | 0 lv Louisville, Ky. {▲}
+. . 351 . . 551 . 755 855 955 1110 . 1155 1255p 155p 255p 355p 410p 555p 751p 651p 951p . . 1151p . 1251 151 | 21 West Point {▲}
+. . 401 . . 601 . 805 905 1005 1120 . 1205p 105p 205p 305p 405p 420p 605p 801p 701p 1001p . . 1201 . 101 201 | Muldraugh {▲}
+. . 403 . . 603 . 807 907 1007 1122 . 1207p 107p 207p 307p 407p 422p 607p 803p 703p 1003p . . 1203 . 103 203 | 29 Tip Top
+. . 410 . . 610 . ↓ 915 ↓ 1130 . 1215p 115p 215p 315p 415p 430p 615p 810p 710p 1010p . . 1210 . 110 210 | 32 Fort Knox
+. . 435 . . 640 . 832 942 1032 1157 . 1242p 142p 242p 342p 442p 500p 640p 835p 735p 1035p . . 1235 . 135 235 | 47 Elizabethtown
+. . 452 . . 657 . 849 959 1049 1214p . 1259p 159p 259p 359p 459p 520p 657p 852p 752p 1052p . . 1252 . 152 252 | 58 ar Taylors Halfway House
+. . 503 . . 722 . 900 1014 1100 1239p . 114p 214p 314p 414p 510p 520p 722p 907p 807p 1103p . . 103 . 203 303 | 58 lv Taylors Halfway House
+. . f . . f . f f f f . f f f f f f f f f f . . f . f f | 60 Sonora X Roads
+. . 512 . . 731 . 909 1023 1109 1248p . 123p 223p 323p 423p 519p 530p 731p 916p 816p 1112p . . 112 . 212 312 | 64 Upton
+. . 521 . . 741 . 919 1033 1119 1258p . 133p 233p 333p 438p 529p 540p 740p 925p 825p 1121p . . 121 . 221 321 | 70 Bonnieville
+. . 533 . . 753 . 931 1045 1131 110p . 145p 245p 345p 445p 541p 553p 752p 937p 837p 1133p . . 133 . 233 333 | 78 Munfordville
+. . 545 . . 806 . 944 1058 1144 123p . 158p 258p 358p 458p 554p 606p 804p 949p 849p 1145p . . 145 . 245 345 | 86 Horse Cave {▲}
+. . 551 . . 813 . 951 1105 1151 130p . 205p 305p 405p 505p 601p 613p 810p 955p 855p 1151p . . 151 . 251 351 | 90 Cave City {▲}
+. . 601 . . 824 . 1002 1116 1202p 141p . 216p 316p 416p 516p 612p . 820p 1005p 905p 1201 . . 201 . 301 401 | 97 Park City {▲}
+. . 636 . . 903 . 1041 1155 1241p 220p . 255p 355p 455p 555p 651p . 855p 1040p 940p 1236 . . 236 . 336 436 | 121 ar Bowling Green {▲}
+. . 700 . . 917 . 1056 1210p 106p 235p . 310p 410p 510p 610p 715p . 906p 1055p 955p 1247 . . 251 . 351 451 | 121 lv Bowling Green {▲}
+. . 730 . . 952 . 1131 1245p 141p 310p . 345p 445p 545p 645p 750p . 936p 1125p 1025p 117 . . 321 . 421 521 | 142 Franklin, Ky. {▲}
+. . 741 . . 1003 . 1142 1256p 152p 321p . 356p 456p 556p 656p 801p . 946p 1135p 1035p 127 . . 331 . 431 532 | 149 Mitchell, Tenn.
+. . 801 . . 1022 . 1202p 116p 212p 341p . 416p 516p 616p 716p 820p . 1005p 1154p 1054p 146 . . 350 . 450 552 | 161 Whitehouse {▲}
+. . 818 . . 1040 . 1219p 133p 229p 358p . 433p 533p 633p 733p 837p . 1021p 1210 1110p 202 . . 410 . 510 609 | 173 Goodlettsville {▲}
+. . 845 . . 1105 . 1244p 158p 254p 423p . 458p 558p 658p 758p 900p . 1045p 1234 1134p 225 . . 435 . 535 634 | 186 ar Nashville {▲}
+---
+. . 900 . . 1145 . 130p 345p 330p 430p . 530p . 730p . 915p . 1100p 1245 ← 235 . . 500 . . 715 | 186 lv Nashville {▲}
+. . 915 . . 1200p . 145p 400p 345p 445p . 545p . 745p . 930p . 1115p 100 . 249 . . 515 . . 730 | 195 Brentwood
+. . 930 . . 1215p . 200p 415p 400p 500p . 600p . 800p . 945p . 1130p 115 . 303 . . 530 . . 745 | 204 Franklin
+. . 950 . . 1235p . 220p 435p 420p 520p . 620p . 820p . 1005p . 1150p 135 . 321 . . 550 . . 805 | 217 Spring Hill {▲}
+. . f . . f . f 442p f 527p . f . f . f . f f . f . . f . . f | 221 Neapolis
+. . 1010 . . 1255p . 240p 455p 440p 540p . 640p . 838p . 1023p . 1208 153 . 339 . . 610 . . 825 | 228 ar Columbia {▲}
+. . 1025 . . 110p . 255p ▬ 455p . . 700p . 853p . 1038p . 1223 208 . 350 . . 625 . . 835 | 228 lv Columbia {▲}
+. . = . . = . = . = . . = . = . = . = = . = . . = . . = | 236 McCains
+. . = . . = . = . = . . = . = . = . = = . = . . = . . = | 246 Waco {▲}
+. . 1135 . ▬ 220p . 405p ▬ 605p . . 810p . 1000p ▬ 1145p . 130 315 . 457 . ▬ 735 . ▬ 945 | 259 Pulaski {▲}
+. . 1157 . ExS 242p . 427p Sun 627p . . 832p . 1022p Dly 1207 . 152 337 . 519 . ExS 757 . Dly 1007 | 275 Elkton, Tenn. {▲}
+. . 1206p . PM 251p ▬ 436p PM 636p . . 841p . 1031p PM 1216 . 201 346 . 528 . AM 806 . AM 1016 | 280 Ardmore, Ala. {▲}
+. . 1234p . 320p 319p ExS 504p 504p 704p . . 909p . 1058p 1120p 1243 . 228 413 . 555 . 720 834 . 945 1044 | 299 Athens {▲}
+. . 1259p . 350p 344p PM 529p 529p 729p . . 934p . 1120p 1150p 108 . 253 438 . 619 . 750 859 . 1010 1109 | 313 ar Decatur {▲}
+. . 125p . . 359p 410p 550p 550p 745p . . 950p . 1135p . 123 . 308 453 . 639 . 810 915 . 1012 1124 | 313 lv Decatur {▲}
+. . 145p ▬ ▬ 419p 433p 610p 610p 805p . . 1010p . 1153p . 141 . 326 511 ▬ 659 ▬ 833 935 . 1032 1144 | 326 Hartselle {▲}
+. . 155p Dly ExS 429p 442p 620p 620p 815p . . 1020p . 1203 . 151 . 326 521 Dly 709 Dly 842 945 . 1042 1154 | 331 Falkville {▲}
+. . f PM PM f 503p f f f . . f . f . f . f f AM f AM 903 f . f f | 339 Longview
+. . 225p 225p 459p 459p 514p 650p 650p 845p . . 1048p . 1230 . 221 . 406 551 †510 739 914 914 1015 . 1112 1224p | 348 Cullman {▲}
+. . 242p 242p 516p 516p . 707p 707p 902p . . 1105p . 1246 . 238 . 423 608 †527 756 934 ▬ 1032 . 1129 1241p | 358 Hanceville {▲}
+. . 247p 247p 521p 521p . 712p 712p 907p . . 1110p . 1251 . 243 . 428 613 †532 801 939 . 1037 . 1134 1246p | 361 Garden City {▲}
+. . f 257p 531p f . f f f . . f . f . f . f f †542 f 951 . f . f f | 368 Blount Springs
+. . 312p 312p 546p 546p . 737p 737p 932p . . 1133p . 114 . 306 . 450 635 †554 824 1008 . 1102 . 1159 111p | 368 Warrior {▲}
+. . f 319p 553p f . f f f . . f . f . f . f f †601 f 1016 . f . f f | 383 Morris
+. . f 333p 608p f . f f f . . f . f . f . f f †615 f 1031 . f . f f | 391 Gardendale
+. . 355p 355p 630p 630p . 815p 815p 1015p . . 1213 . 144 . 343 . 530 715 †635 904 1051 . 1146 . 1243p 200p | 401 ar Birmingham {▲}
+---
+. 430p 430p 530p . 730p . 845p . 1115p . . 1245 . 215 . 415 . 600 800 845 930 . . 1230p 1230p 145p 230p | 401 lv Birmingham {▲}
+. f f f . f . f . f . . f . f . f . f f f f . . f f f f | 420 Pelham
+. 520p 520p 620p . 815p . 930p . 1200 . . 130 . 300 . 500 . 645 845 930 1015 . . 115p 115p 230p 316p | 423 Alabaster {▲}
+. 540p 540p 640p . 834p . 949p . 1219 . . 149 . 319 . 519 . 704 904 950 1034 . . 134p 134p 249p 334p | 435 Calera {▲}
+. ↓ ↓ f . ↓ . f . ↓ . . ↓ . ↓ . ↓ . f ↓ f ↓ . . ↓ f f ↓ | Wessington
+. f f ↓ . f . ↓ . f . . f . f . f . ↓ f ↓ f . . f ↓ ↓ f | 439 Clear Creek
+. 556p 556p 658p . 849p . 1007p . 1234 . . 204 . 334 . 534 . 722 919 1009 1149 . . 149p 152p 309p 347p | 445 Jemison {▲}
+. . 602p 704p . 854p . 1013p . 1240 . . 210 . 340 . 540 ▬ 728 925 1015 1055 . . 155p 158p 316p 355p | 449 ar Thorsby {▲}
+. . 632p 704p . 909p . 1028p . 1255 . . 225 . 355 . 555 Dly 743 940 1030 1110 . . 210p 210p 331p 410p | 449 lv Thorsby {▲}
+. . f f . f . f . f . . f . f . f AM f f f f . . f f f f | 453 Lomax
+▬ ▬ 643p 715p . 919p . 1038p . 105 . . 235 . 405 ▬ 605 605 753 951 1041 1121 ▬ . 221p 221p 342p 420p | 456 Clanton {▲}
+ExS ExS 658p ▬ . 934p . 1053p . 120 . . 250 . 420 ExS 620 620 808 1006 1057 1136 ExS . 236p 236p 359p 436p | 466 Verbena {▲}
+PM PM 703p . . 938p . 1057p . 124 . . 254 . 424 AM 624 624 812 1010 1102 1140 AM . 240p 240p 404p 441p | 469 Mountain Creek {▲}
+
+[note] Table 242: headed "SOUTHBOUND-READ DOWN". The mile column is headed Mls.
+[note] Table 242, Louisville to Elizabethtown: bracket with "See table 261".
+[note] Table 242: the curved arrow stands at Nashville (leaving) in column 21 and points to column 20: it runs from column 21's Nashville arrival (11 34 PM) to column 20's departure (12 45).
+[note] Table 242: a heavy bar with a new day word and AM or PM below it stands inside a column: another trip is printed under the first in the same column.
+[note] Table 242: printed sideways right of column 28: the lines on the sign = and on the two through coaches.
+[note] MISPRINT? Table 242, column 22: Jemison is printed 11 49, meant 10 49, between Calera 10 34 and Thorsby 10 55.
+[note] Tables 240, 241 and 242: wholly dashed columns printed at the right (two in table 240, one in each of the others) are left out here.
