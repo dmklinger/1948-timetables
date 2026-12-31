@@ -1,0 +1,332 @@
+format: 2
+page: bus_0428
+printed: 424
+kind: timetable
+company: United Motor Stage Co.
+text: Tables 1983-1995a
+text: C. W. Morrison, President. South 5th St., Zanesville, Ohio.
+
+[signs]
+* = Daily.
+ExS = Daily except Sunday.
+Sat. = Saturday.
+§ = Sun. only.
+■ = Daily to Crooksville Sun. night to Corning.
+▲ = Interline ticket office.
+◊ = Daily except Sun. and Hol.
+♟ (flatiron-shaped mark) = Sun. and Hol. only.
+△ = ? not explained (small open triangle in table 1990, surely meant ◊)
+
+[note] CONNECTIONS: At Zanesville for Marietta, Caldwell, Woodsfield, Cambridge, Wheeling, W. Va., Coshocton, Canton, Akron, Cleveland, Steubenville, Columbus, Newark, Pittsburgh. At New Lexington for Lancaster, Logan, Newark, Columbus. At Lancaster for Circleville, Washington C.H., Cincinnati, Logan, Chillicothe, Columbus. At Corning for Glouster, Nelsonville, Athens, Pomery.
+[skipped] map of the United Motor Stage Co. and Glouster-Athens Auto Bus Line and connecting lines
+
+[table 1983] ZANESVILLE-NEW LEXINGTON-CORNING
+at: 0.05 0.10 0.49 0.185
+date: 12-15-47
+clock: E.S.T.
+cols: - - - - - - - - - - - - - - -
+days: ExS Dly Dly Dly Dly Sat. Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM | ^
+345 600 700 800 1000 1100 1200p 200p 300p 400p 500p 600p 700p 930p 1130p | lv Zanesville, O. {▲}
+↓ 616 716 816 1016 1116 1216p 216p 316p 416p 516p 616p 716p 946p 1146p | Moxahala Park
+↓ 632 732 832 1032 1132 1232p 232p 332p 432p 532p 632p 732p 1002p 1202 | Roseville {▲}
+↓ 640 740 840 1040 1140 1240p 240p 340p 440p 540p 640p 740p 1010p 1210 | Crooksville {▲}
+↓ 657 757 857 1057 . 1257p 257p . 457p 557p 657p ■757p . . | Moores Jct.
+---
+500 715 ↓ 915 ↓ . 115p ↓ . 515p ↓ 715p ↓ . . | ar New Lexington {▲}
+---
+530 . 820 . 1120 . . 320p . . 620p . ■820p . . | lv Corning, Ohio
+
+[table 1983] CORNING-NEW LEXINGTON-ZANESVILLE
+at: 0.05 0.19 0.49 0.28
+date: 12-15-47
+clock: E.S.T.
+cols: - - - - - - - - - - - - - - -
+days: ExS Dly Dly Dly Dly Dly Sat. Dly Dly Dly Dly Dly Dly Sun Dly
+AM AM AM AM AM AM PM PM PM PM PM PM PM PM AM | ^
+530 . . 820 . 1120 . . 320p . . 620p . 820p . | lv Corning, Ohio
+---
+500 . 730 ↓ 930 ↓ . 130p ↓ . 530p ↓ 730p ↓ . | lv New Lexington {▲}
+---
+545 . 745 845 945 1145 . 145p 345p . 545p 645p 745p 845p . | Moores Jct.
+600 700 800 900 1000 1200p 100p 200p 400p 500p 600p 700p 800p *1015p 1210 | Crooksville {▲}
+610 710 810 910 1010 1210p 110p 210p 410p 510p 610p 710p 810p *1025p 1220 | Roseville {▲}
+629 729 829 929 1029 1229p 129p 229p 429p 529p 629p 729p 829p *1044p 1239 | Moxahala Park
+645 745 845 945 1045 1245p 145p 245p 445p 545p 645p 745p 845p *1100p 1255 | ar Zanesville, O. {▲}
+
+[table 1984] NEW LEXINGTON-CORNING
+at: 0.05 0.28 0.49 0.335
+date: 12-15-47
+clock: E.S.T.
+cols: - - - - - | - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM PM AM AM | ^ | AM PM PM PM
+730p 530p 130p 930 730 | lv New Lexington, O. {▲} ar | 915 115p 515p 715p
+745p 545p 145p 945 745 | ar Moores Jct. lv | 857 1257p 457p 639p
+§820p 602p 220p 1020 820 | ar Corning, Ohio lv | 820 1120 320p 620p
+
+[table 1985] ZANESVILLE-LANCASTER
+at: 0.05 0.335 0.49 0.405
+date: 12-15-47
+clock: E.S.T.
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ | AM PM PM
+515p 115p 915 | lv Zanesville, Ohio {▲} ar | 830 100p 500p
+538p 138p 938 | White Cottage | 810 1240p 440p
+545p 150p 950 | Fultonham | 800 1230p 430p
+601p 206p 1006 | Somerset | 744 1214p 414p
+645p 245p 1045 | ar Lancaster, Ohio {▲} lv | 700 1130 330p
+
+[note] Glouster-Athens Auto Bus Co. Earl E. Johnson, Owner, Trimble, Ohio.
+
+[table 1987] CORNING-GLOUCESTER-ATHENS
+at: 0.05 0.71 0.49 0.79
+company: Glouster-Athens Auto Bus Co.
+date: 4-8-48
+clock: Eastern Standard Time
+○ = Saturday and Sunday only.
+cols: - - - - - - - - - | - - - - - - - -
+days: Sun Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Sun ○ ○
+PM PM PM PM AM AM AM AM AM | ^ | AM AM AM PM PM PM PM PM
+820p 620p 320p . 1120 . 820 . . | lv Corning, O. ar | 800 . 1120 320p 615p 820p . .
+845p 645p 345p 145p 1145 945 845 645 545 | lv Gloucester ar | 740 855 1055 255p 555p 755p 950p 1050p
+910p 710p 410p 210p 1210p 1010 910 710 610 | Chauncey | 705 825 1025 225p 525p 725p 925p 1025p
+930p 730p 430p 230p 1230p 1030 930 730 630 | ar Athens, O. lv | 645 800 1000 200p 500p 700p 900p 1000p
+[note] Checked baggage not handled.
+
+[note] Warren-Newton Falls Transp. Co. W. C. Liber, President, Newton Falls, Ohio.
+[note] Table 1990. WARREN, OHIO-NEWTON FALLS-LEAVITTSBURG, OHIO. Eastern Standard Time. 2-10-47. ◊ = Daily except Sun. and Hol. ♟ (flatiron-shaped mark) = Sun. and Hol. only. ▲ = Agency stations (printed before Warren in the heading). △ (small open triangle, printed in some times of the first list) is not explained, surely meant ◊.
+[note] Leave Warren for Leavittsburg 5△50, 6 20, 6△50, 7 20, 7△50, 8 20, 8△50, 9 20, 10 20, 11 20 a.m., 12 20 p.m., 1 20, 2 20, 2△50, 3 20, 3◊50, 4 20, 4◊50, 5 20, 5◊50, 6 20, 6◊50, 7 20 and hourly to 12 20 a.m.
+[table said] Warren-Leavittsburg
+at: 0.51 0.11 0.96 0.14
+from: note
+company: Warren-Newton Falls Transp. Co.
+clock: Eastern Standard Time
+cols: -
+△550 | lv Warren {▲}
+620 | Warren
+△650 | Warren
+720 | Warren
+△750 | Warren
+820 | Warren
+△850 | Warren
+920 | Warren
+1020 | Warren
+1120 | Warren
+1220p | Warren
+120p | Warren
+220p | Warren
+△250p | Warren
+320p | Warren
+◊350p | Warren
+420p | Warren
+◊450p | Warren
+520p | Warren
+◊550p | Warren
+620p | Warren
+◊650p | Warren
+720p | Warren
+1220 | Warren
+[note] Leave Leavittsburg for Warren 5◊23, 6 03, 6◊33, 7 03, 7◊33, 8 03, 8◊33, 9 03, 10 03, 11 03 a.m., 12 03 p.m., 1 03, 2 03, 2◊33, 3 03, 3◊33, 4 03, 4◊33, 5 03, 5◊33, 6 03, 6◊33, 7 03, 8 03, 9 03, 10 03, 11 03, 11 33 p.m., 12 03 a.m.
+[table said] Leavittsburg-Warren
+at: 0.51 0.14 0.96 0.165
+from: note
+company: Warren-Newton Falls Transp. Co.
+clock: Eastern Standard Time
+cols: -
+◊523 | lv Leavittsburg
+603 | Leavittsburg
+◊633 | Leavittsburg
+703 | Leavittsburg
+◊733 | Leavittsburg
+803 | Leavittsburg
+◊833 | Leavittsburg
+903 | Leavittsburg
+1003 | Leavittsburg
+1103 | Leavittsburg
+1203p | Leavittsburg
+103p | Leavittsburg
+203p | Leavittsburg
+◊233p | Leavittsburg
+303p | Leavittsburg
+◊333p | Leavittsburg
+403p | Leavittsburg
+◊433p | Leavittsburg
+503p | Leavittsburg
+◊533p | Leavittsburg
+603p | Leavittsburg
+◊633p | Leavittsburg
+703p | Leavittsburg
+803p | Leavittsburg
+903p | Leavittsburg
+1003p | Leavittsburg
+1103p | Leavittsburg
+1133p | Leavittsburg
+1203 | Leavittsburg
+[note] Leave Warren for Newton Falls 5◊50, 6 20, 7 20, 8 20, 8◊50, 9 20, 10◊20, 11 20 a.m., 12◊20, 1 20, 2◊20, 3 20, 4 20, 5 20, 6 20, 6◊50, 7 20, 8 20, 9 20, 10 20, 11 20 p.m., 12 20, a.m.
+[table said] Warren-Newton Falls
+at: 0.51 0.165 0.96 0.185
+from: note
+company: Warren-Newton Falls Transp. Co.
+clock: Eastern Standard Time
+cols: -
+◊550 | lv Warren {▲}
+620 | Warren
+720 | Warren
+820 | Warren
+◊850 | Warren
+920 | Warren
+◊1020 | Warren
+1120 | Warren
+◊1220p | Warren
+120p | Warren
+◊220p | Warren
+320p | Warren
+420p | Warren
+520p | Warren
+620p | Warren
+◊650p | Warren
+720p | Warren
+820p | Warren
+920p | Warren
+1020p | Warren
+1120p | Warren
+1220 | Warren
+[note] Leaves Newton Falls for Warren 5◊10, 5 45, 6◊15, 6♟45, 7◊15, 7♟45, 8◊15, 8 45, 9 45, 10◊45, 11 45 a.m., 12◊45, 1 45, 2◊15, 2◊45, 3 45, 4 45, 5 45, 6 45, 7 45, 8 45, 9 45, 10 45, 11 45 p.m.
+[table said] Newton Falls-Warren
+at: 0.51 0.185 0.96 0.205
+from: note
+company: Warren-Newton Falls Transp. Co.
+clock: Eastern Standard Time
+cols: -
+◊510 | lv Newton Falls
+545 | Newton Falls
+◊615 | Newton Falls
+♟645 | Newton Falls
+◊715 | Newton Falls
+♟745 | Newton Falls
+◊815 | Newton Falls
+845 | Newton Falls
+945 | Newton Falls
+◊1045 | Newton Falls
+1145 | Newton Falls
+◊1245p | Newton Falls
+145p | Newton Falls
+◊215p | Newton Falls
+◊245p | Newton Falls
+345p | Newton Falls
+445p | Newton Falls
+545p | Newton Falls
+645p | Newton Falls
+745p | Newton Falls
+845p | Newton Falls
+945p | Newton Falls
+1045p | Newton Falls
+1145p | Newton Falls
+[note] Leaves Leavittsburg for Newton Falls 6◊03, 6 30, 7 30, 8 30, 9◊03, 9 30, 10◊30, 11 30 a.m., 12◊30, 1 30, 2◊30, 3 30, 4 30, 5 30, 6 30, 7◊00, 7 30, 8 30, 9 30, 10 30, 11 30, p.m., 12 30 a.m.
+[table said] Leavittsburg-Newton Falls
+at: 0.51 0.205 0.96 0.23
+from: note
+company: Warren-Newton Falls Transp. Co.
+clock: Eastern Standard Time
+cols: -
+◊603 | lv Leavittsburg
+630 | Leavittsburg
+730 | Leavittsburg
+830 | Leavittsburg
+◊903 | Leavittsburg
+930 | Leavittsburg
+◊1030 | Leavittsburg
+1130 | Leavittsburg
+◊1230p | Leavittsburg
+130p | Leavittsburg
+◊230p | Leavittsburg
+330p | Leavittsburg
+430p | Leavittsburg
+530p | Leavittsburg
+630p | Leavittsburg
+◊700p | Leavittsburg
+730p | Leavittsburg
+830p | Leavittsburg
+930p | Leavittsburg
+1030p | Leavittsburg
+1130p | Leavittsburg
+1230 | Leavittsburg
+
+[note] Galion-Mansfield Transit Co. C. W. Edler, Manager, 200 Harding Way West, Galion, Ohio.
+
+[table 1994] MANSFIELD-GALION-BUCYRUS-MARION
+at: 0.51 0.29 0.96 0.39
+company: Galion-Mansfield Transit Co.
+date: 1-31-48
+clock: Eastern Standard Time
+◊ = Daily except Sun. and Hol.
+* = Daily.
+cols: - - - - - - - | - - - - - - -
+days: Sat. Dly ◊ ◊ Dly Dly ◊ | ◊ Dly Dly ◊ ◊ Dly Sat.
+PM PM PM PM PM AM AM | ^ | AM AM PM PM PM PM PM
+1010p 735p 515p 425p 125p 1025 810 | lv Mansfield, O. ar | 805 1015 115p 400p 510p 720p 1005p
+1025p 750p 530p 440p 140p 1040 825 | Ontario | 747 957 1257p 342p 452p 702p 942p
+1045p 810p 550p 500p 200p 1100 845 | ar Galion lv | 730 940 1240p 325p 435p 645p 925p
+---
+. 810p *550p . ◊200p 1100 *845 | lv Galion ar | . 940 1240p 325p . 645p *925p
+. 825p *615p . ◊225p 1125 *910 | ar Bucyrus lv | . 915 1215p 300p . 620p *900p
+---
+. . . 500p . ◊1100 . | lv Galion ar | . . ◊1240p . . ◊645p .
+. . . 510p . ◊1110 . | Iberia | . . ◊1225p . . ◊630p .
+. . . 525p . ◊1125 . | Caledonia | . . ◊1210p . . ◊615p .
+. . . 545p . ◊1145 . | ar Marion, Ohio lv | . . ◊1155 . . ◊600p .
+
+[note] Cambridge & Southern Transit Co. W. A. McLeod, Owner, 850 Wheeling Ave., Cambridge, Ohio.
+
+[table 1995] CAMBRIDGE-PLEASANT CITY, SOUTHBOUND
+at: 0.51 0.46 0.96 0.525
+company: Cambridge & Southern Transit Co.
+date: 9-8-47
+clock: Eastern Standard Time
+◊ = Daily except Sundays and Holidays.
+SH = Sundays and Holidays only.
+cols: - - - - - - - - - - - - - -
+days: ◊ ◊ ◊ ◊ ◊ ◊ ◊ ◊ ◊ SH SH SH SH SH
+AM AM PM PM PM PM PM PM PM AM PM PM PM PM | ^
+805 905 1205p 205p 405p 505p 605p 805p 1005p 800 1200p 200p 400p 600p | lv Cambridge, O.
+825 925 1225p 225p 425p 525p 625p 825p 1025p 830 1220p 225p 425p 625p | Byesville
+. 935 . . . . 635p 835p 1035p . . . . 635p | Derwent
+. 940 . . . . 640p 840p 1040p 900 . . . 640p | Buffalo
+. 1015 1240p . 440p 540p 655p 855p 1055p 915 1230p . 440p 655p | ar Pleasant City, O.
+
+[table 1995] PLEASANT CITY-CAMBRIDGE, NORTHBOUND
+at: 0.51 0.525 0.96 0.585
+company: Cambridge & Southern Transit Co.
+date: 9-8-47
+clock: Eastern Standard Time
+cols: - - - - - - - - - - - - - -
+days: ◊ ◊ ◊ ◊ ◊ ◊ ◊ ◊ ◊ SH SH SH SH SH
+. 1015 1240p . 440p 540p 655p 855p 1055p 915 1230p . 440p 655p | lv Pleasant City, O.
+. . 100p . 515p 555p . . . . 1255p . 515p . | Buffalo
+. . 105p . 520p 550p . . . . 1240p . 450p . | Derwent
+830 1030 115p 230p 530p . 710p 910p 1110p 930 110p 230p 530p 710p | Byesville
+850 1050 135p 250p 550p . 750p 930p 1130p 950 130p 250p 550p 730p | ar Cambridge, O.
+[note] MISPRINT? Table 1995 northbound: the SH 12 30 column prints Derwent 12 40 after Buffalo 12 55, the SH 4 40 column prints Derwent 4 50 after Buffalo 5 15, and the 5 40 column prints Derwent 5 50 after Buffalo 5 55; the seventh column prints Cambridge 7 50 where the other columns take 20 minutes from Byesville (7 30).
+[note] Special bus to Byesville only Saturdays. Every hour on the hour from 10 00 a.m. to 12 00 a.m. Special bus to Byesville only Sundays. Every hour on the hour from 7 00 p.m. to 12 00 a.m.
+
+[table 1995a] CAMBRIDGE-SENECAVILLE LAKE
+at: 0.51 0.61 0.96 0.71
+company: Cambridge & Southern Transit Co.
+date: 9-8-47
+clock: Eastern Standard Time
+■ = 5 30 a.m. bus does not run on Sundays
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+PM PM PM AM AM ■AM | ^ | AM AM PM PM PM PM
+930p 410p 100p 1030 800 530 | lv Cambridge, Ohio ar | 635 945 1215p 200p 645p 1040p
+935p 420p 110p 1040 810 540 | Four Mile Hill | 625 935 1205p 150p 635p 1035p
+937p 422p 112p 1042 812 542 | Mineral Siding | 623 933 1203p 148p 633p 1032p
+940p 425p 115p 1045 815 545 | Kipling | 620 930 1200p 145p 630p 1030p
+945p 430p 120p 1050 820 550 | Kings Mine | 615 925 1155 140p 625p 1025p
+950p 435p 125p 1055 925 555 | Lore City | 610 920 1150 135p 620p 1020p
+955p 445p 130p 1100 835 600 | Senecaville | 600 910 1140 130p 610p 1010p
+1000p 455p . 1105 845 . | ar Senecaville Lake, O. lv | . 900 1130 . 600p 1000p
+[note] Buses run to Cambridge State Hospital at 6 30 a.m., 2 30 p.m. and 10 45 p.m Return from there on the half hour. Senecaville Lake Bus runs only in May, June, July and August.
+[note] MISPRINT? Table 1995a, the 8 00 a.m. column: Lore City printed 9 25, surely meant 8 25 (between 8 20 and 8 35).

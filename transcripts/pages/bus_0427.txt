@@ -1,0 +1,215 @@
+format: 2
+page: bus_0427
+printed: 423
+kind: timetable
+company: Buckeye Stages, Inc.
+text: Tables 1924-1933
+text: H. O. Howbert, Pres. 120 E. Tiffin St., Fostoria, Ohio. Don Bucher, Mgr.
+
+[signs]
+a = Great Lakes Greyhound Lines.
+L.S.C. = Lake Shore Coach.
+
+[table 1924] TOLEDO-PEMBERVILLE-BRADNER-FOSTORIA
+at: 0.03 0.11 0.49 0.21
+date: 6-15-48
+clock: Eastern Daylight Standard Time
+cols: - - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+PM PM PM PM AM AM AM | ^ | AM PM PM PM PM PM
+a1038p 845p 445p 1245p 845 a810 a553 | lv Toledo, O. ar | 835 1235p 435p 835p a936p a150
+↓ 905p 505p 105p 905 ↓ ↓ | Moline | 815 1215p 415p 815p ↑ ↑
+↓ 913p 513p 113p 913 ↓ ↓ | Stony Ridge | 807 1207p 407p 807p ↑ ↑
+↓ 923p 523p 123p 923 ↓ ↓ | Luckey | 757 1157 357p 757p ↑ ↑
+↓ 935p 535p 135p 935 ↓ ↓ | Pemberville | 745 1145 345p 745p ↑ ↑
+↓ 949p 549p 149p 949 ↓ ↓ | Bradner | 731 1131 331p 731p ↑ ↑
+↓ 955p 555p 155p 955 ↓ ↓ | Wayne | 725 1125 325p 725p ↑ ↑
+↓ 1005p 605p 205p 1005 ↓ ↓ | Rising Sun | 715 1115 315p 715p ↑ ↑
+a1150p 1020p 620p 220p 1020 a925 a705 | ar Fostoria, O. lv | 700 1100 300p 700p a824p a1059p
+
+[table 1925] SANDUSKY-TIFFIN-FOSTORIA-FREMONT-FINDLAY-OTTAWA-LIMA
+at: 0.03 0.215 0.49 0.415
+date: 6-15-48
+clock: Eastern Daylight Standard Time
+cols: - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM PM PM PM PM | ^
+. . 635 835 1035 1200p 235p 445p 645p | lv Cleveland, O. (Via L.S.C.)
+. . 737 937 1137 102p 337p 547p 747p | Lorain
+. . 840 1040 1240p 205p 440p 650p 850p | ar Sandusky
+---
+. . 840 ↓ 100p ↓ 500p ↓ 915p | lv Sandusky
+. . 910 ↓ 130p ↓ 530p ↓ 945p | Bellevue
+. . 935 ↓ 155p ↓ 555p ↓ 1010p | Republic
+. . 1000 ↓ 215p ↓ 615p ↓ 1030p | Tiffin
+. . 1015 ↓ 230p ↓ 630p ↓ 1045p | Bascom
+. . 1030 ↓ 245p ↓ 645p ↓ 1100p | ar Fostoria
+---
+. 950 . 1155 ↓ 455p ↓ 845p ↓ | lv Fremont
+. 1015 . 1220p ↓ 520p ↓ 910p ↓ | Bettsville
+. 1040 . 1245p ↓ 545p ↓ 935p ↓ | ar Fostoria
+---
+645 . 1045 1245p 245p 545p 645p 935p 1100p | lv Fostoria
+657 . 1057 1257p 257p 557p 657p 947p 1112p | Arcadia
+715 . 1115 115p 315p 615p 715p 1005p 1130p | ar Findlay
+715 . 1115 a214p 315p a634p a819p 1015p a1234 | lv Findlay
+743 . 1143 ↓ 343p a701p ↓ 1043p ↓ | Gilboa Rd.
+755 . 1155 ↓ 355p a713p ↓ 1055p ↓ | Ottawa
+813 . 1213p ↓ 413p a729p ↓ 1113p ↓ | Columbus Grove
+825 . 1225p ↓ 425p a741p ↓ 1125p ↓ | Cairo
+840 . 1240p a302p 440p a757p a920p 1140p a128 | ar Lima, O.
+
+[table 1925] LIMA-OTTAWA-FINDLAY-FREMONT-FOSTORIA-TIFFIN-SANDUSKY
+at: 0.03 0.42 0.49 0.63
+date: 6-15-48
+clock: Eastern Daylight Standard Time
+cols: - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM PM PM PM PM PM | ^
+. 645 . 900 a1043 145p a453p 545p a838p . | lv Lima, O.
+. 700 . 915 a1058 200p ↓ 600p ↓ . | Cairo
+. 712 . 927 a1110 212p ↓ 612p ↓ . | Columbus Grove
+. 730 . 945 a1128 230p ↓ 630p ↓ . | Ottawa
+. 742 . 957 a1140 242p ↓ 642p ↓ . | Gilboa Rd.
+. 810 . 1025 a1206p 310p a613p 710p a958p . | ar Findlay
+. 810 . 1025 225p 325p 625p 721p 1010p 1140p | lv Findlay
+. 828 . 1043 243p 343p 643p 738p 1028p 1158p | Arcadia
+. 840 . 1055 255p 355p 655p 750p 1040p 1210 | ar Fostoria
+---
+. 840 1055 ↓ ↓ 355p ↓ 750p . . | lv Fostoria
+. 905 1120 ↓ ↓ 420p ↓ 815p . . | Bettsville
+. 930 1145 ↓ ↓ 445p ↓ 840p . . | ar Fremont
+---
+650 ↓ . 1055 255p ↓ 655p . . . | lv Fostoria
+705 ↓ . 1110 310p ↓ 710p . . . | Bascom
+720 ↓ . 1125 325p ↓ 725p . . . | Tiffin
+740 ↓ . 1145 345p ↓ 745p . . . | Republic
+805 ↓ . 1210p 410p ↓ 810p . . . | Bellevue
+835 ↓ . 1240p 440p ↓ 840p . . . | ar Sandusky
+---
+850 1050 . 1250p 450p 700p 900p . . . | lv Sandusky (Via L.S.C.)
+953 1153 . 153p 553p 803p 1003p . . . | Lorain
+1055 1255p . 255p 700p 910p 1110p . . . | ar Cleveland, O.
+
+[note] Tiffin-Fremont-Fostoria Bus Lines. R. C. Linker, Manager, Tiffin, Ohio.
+
+[table 1926] FREMONT-TIFFIN-FOSTORIA
+at: 0.03 0.64 0.49 0.78
+company: Tiffin-Fremont-Fostoria Bus Lines
+date: 6-3-48
+clock: Eastern Daylight Time
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+PM PM PM AM AM | ^ | AM PM PM PM PM
+940p 450p 1250p 855 . | lv Fremont, Ohio ar | 850 1235p 425p 935p .
+↓ 505p ↓ 910 . | Green Springs | 835 ↑ 410p ↑ .
+955p ↓ 105p ↓ . | Old Fort | ↑ 1220p ↑ 915p .
+1000p ↓ 110p ↓ . | Ft. Seneca | ↑ 1215p ↑ 910p .
+1015p 530p 130p 935 . | ar Tiffin lv | 810 1200p 345p 855p .
+1030p 550p 150p 950 645 | lv Tiffin ar | 750 1055 335p 700p 1135p
+1045p 605p 205p 1005 700 | Bascom | 735 1040 325p 645p 1120p
+1100p 620p 220p 1020 715 | ar Fostoria, Ohio lv | 720 1025 310p 630p 1105p
+
+[note] Columbus-Marysville Bus Co. F. E. Davis, President, 566 W. Rich St., Columbus 8, Ohio. Positively No Interstate Passengers Carried.
+[note] The small triangle printed before Columbus, Dublin, Plain City, Marysville, Bellefontaine and Kenton in Tables 1930-1932 is not explained on the page.
+
+[table 1930] COLUMBUS-BELLEFONTAINE DIVISION
+at: 0.50 0.105 0.95 0.27
+company: Columbus-Marysville Bus Co.
+date: 10-8-47
+clock: East. Stand. Time
+♟ (flatiron-shaped mark) = Saturdays, Sundays and Holidays and days before Holidays.
+▲ = ? not explained
+cols: - - - - | - - - -
+days: ♟ Dly Dly Dly | Dly Dly Dly ♟
+AM PM PM AM | ^ | AM PM PM PM
+830p 530p 130p 730 | lv Columbus, Ohio {▲} ar | 925 100p 615p 1110p
+900p 600p 200p 800 | Hayden Falls | 855 1230p 545p 1040p
+905p 605p 205p 805 | Dublin {▲} | 850 1225p 540p 1035p
+912p 612p 212p 812 | Halls Corners | 843 1218p 527p 1028p
+915p 615p ↓ 815 | Kileville | 840 ↑ ↑ 1025p
+923p 623p ↓ 823 | Plain City {▲} | 832 ↑ ↑ 1017p
+930p 630p 220p 830 | New California | 825 1210p 520p 1010p
+950p 650p 240p 850 | Marysville {▲} | 805 1150 505p 950p
+959p 659p 249p 859 | Pottersburg | 756 1141 456p 941p
+1011p 711p 301p 911 | Middleburg Road | 744 1129 444p 929p
+1015p 715p 305p 915 | East Liberty | 740 1125 440p 925p
+1027p 727p 317p 927 | Zanesfield | 728 1113 428p 913p
+1040p 740p 330p 940 | ar Bellefontaine, O. {▲} lv | 715 1100 415p 900p
+---
+. 957p 347p 947 | lv Bellefontaine ar | . 943 318p 718p
+. 1023p 413p 1013 | Russell's Point | . 917 252p 652p
+. 1115p 505p 1105 | ar Lima lv | . 825 200p 600p
+[note] Connections at Bellefontaine for Lakeview, Russell's Point, Lima.
+[note] (1) = Great Lakes Grey. of Ind.
+[note] MISPRINT? Table 1930, first column read down (♟): headed AM, but the figures are printed bold (PM), and the column read up with the same sign is PM; surely meant PM.
+
+[table 1931] COLUMBUS-KENTON DIVISION
+at: 0.50 0.275 0.95 0.455
+company: Columbus-Marysville Bus Co.
+date: 10-8-47
+clock: East. Stand. Time
+▲ = ? not explained
+(1) = Great Lakes Grey. of Ind.
+(2) = Via Findlay-Fremont Bus Co.
+(3) = Penn. Grey.
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+AM PM AM | ^ | PM PM PM
+630p 230p 1130 | lv Columbus, Ohio {▲} ar | 1220p 430p 805p
+700p 300p 1200p | Hayden Falls | 1150 400p 735p
+705p 305p 1205p | Dublin {▲} | 1145 355p 730p
+712p 312p 1212p | Halls Corners | 1138 348p 723p
+715p 315p 1215p | Kileville | 1135 345p 720p
+723p 323p 1223p | Plain City {▲} | 1127 337p 712p
+730p 330p 1230p | New California | 1120 330p 705p
+750p 350p 1250p | Marysville {▲} | 1100 310p 645p
+808p 408p 108p | Broadway Road | 1042 252p 627p
+812p 412p 112p | Summersville | 1038 248p 623p
+820p 420p 120p | Byhalia | 1030 240p 615p
+832p 432p 132p | Mt. Victory | 1018 228p 603p
+850p 450p 150p | ar Kenton {▲} lv | 1000 210p 545p
+---
+950p . 245p | ar Lima {(3)} lv | . 953 408p
+---
+1025p . 425p | lv Kenton {(1)} ar | 710 1115 518p
+1111p . 514p | Findlay {(1)} | 621 1026 429p
+1245 . 645p | Fostoria {(2)} | . 940 340p
+. . 935p | ar Sandusky, O. {(2)} lv | . . 155p
+[note] MISPRINT? Table 1931, first column read down: headed AM, but the figures down to Findlay are printed bold (PM) and Fostoria 12 45 is light (after midnight); surely meant PM.
+
+[table 1932] COLUMBUS-PLAIN CITY-MARYSVILLE-MARION
+at: 0.50 0.465 0.95 0.575
+company: Columbus-Marysville Bus Co.
+date: 10-8-47
+clock: East. Stand. Time
+♟ (flatiron-shaped mark) = Saturdays, Sundays and Holidays and days before Holidays.
+◊ = Daily except Sundays and Holidays.
+▲ = ? not explained
+cols: - - - - - - - - | - - - - - - - -
+days: ♟ Dly Dly ◊ Dly Dly Dly Dly | ◊ Dly Dly Dly Dly Dly Dly ♟
+PM PM PM PM PM PM AM AM | ^ | AM AM PM PM PM PM PM PM
+830p 630p 530p 530p 230p 130p 1130 730 | lv Columbus, O. {▲} ar | 747 925 1220p 100p 430p 615p 805p 1110p
+900p 700p 600p 600p 300p 200p 1200p 800 | Hayden Falls | 717 855 1150 1230p 400p 545p 735p 1040p
+905p 705p 605p 605p 305p 205p 1205p 805 | Dublin {▲} | 712 850 1145 1225p 355p 540p 730p 1035p
+912p 712p 612p 613p 312p 212p 1212p 812 | ar Halls Corners lv | 705 843 1138 1218p 348p 527p 723p 1028p
+915p 715p 615p ↓ 315p ↓ 1215p 815 | lv Kileville ar | 702 840 1135 ↑ 345p ↑ 720p 1025p
+923p 723p 623p ↓ 323p ↓ 1223p 823 | Plain City {▲} | 657 832 1127 ↑ 337p ↑ 712p 1017p
+930p 730p 630p 620p 330p 220p 1230p 830 | New California | 652 825 1120 1210p 330p 520p 705p 1010p
+950p 750p 650p 640p 350p 240p 1250p 850 | ar Marysville, O. {▲} lv | 635 805 1100 1150 310p 505p 645p 950p
+
+[table 1933] MARYSVILLE-MARION DIVISION
+at: 0.50 0.58 0.95 0.665
+company: Columbus-Marysville Bus Co.
+date: 10-8-47
+clock: East. Stand. Time
+cols: - - | - -
+days: Dly Dly | Dly Dly
+AM AM | ^ | AM PM
+350p 850 | lv Marysville, Ohio ar | 1140 630p
+410p 910 | Pharisburg | 1120 610p
+415p 915 | Magnetic Springs | 1115 605p
+427p 927 | Richwood | 1103 553p
+435p 935 | Junction 47 & 4 | 1055 545p
+500p 1000 | ar Marion, Ohio lv | 1030 520p
+[note] MISPRINT? Table 1933, first column read down: headed AM, but the figures are printed bold (PM); surely meant PM.
