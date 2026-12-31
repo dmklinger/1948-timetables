@@ -99,12 +99,12 @@ def meaning(text):
         d=days(re.split(r'[;.](?= )',t)[0])
         if d and (DAYW.search(l) or 'daily' in l or 'holiday' in l or 'week' in l): o['days']=d
     elif (m:=re.match(r'(?:runs|operates) (.*)',l)) and (d:=days(m[1])): o['days']=d
-    if o.get('by')=='bus' and (m:=re.search(r'(?:via|by|on) (?:the )?((?:[A-Z][\w.&\'’-]*\.? ?|and |of )+(?:Co\.|Company|Lines?|Coach(?:es)?|Greyhound|Trailways|Transit|Bus|Stages?)(?: (?:Lines?|Co\.|Company))?)|^((?:[A-Z][\w.&\'’-]*\.? ?|and |of )+?)(?: ?(?:motor coach|bus))\b',t)): o['firm']=(m[1] or m[2]).strip()
+    if o.get('by')=='bus' and (m:=re.search(r'\b(?:via|by|on) (?:the )?((?:[A-Z][\w.&\'’-]*\.? ?|and |of )+(?:Co\.|Company|Lines?|Coach(?:es)?|Greyhound|Trailways|Transit|Bus|Stages?)(?: (?:Lines?|Co\.|Company))?)|^((?:[A-Z][\w.&\'’-]*\.? ?|and |of )+?)(?: ?(?:motor coach|bus))\b',t)): o['firm']=(m[1] or m[2]).strip()
     return {k:v for k,v in o.items() if v is not None}
 def firm(text,owner=''):
     """The company in the words over a bus: 'Via Tamiami Trail Tours' -> 'Tamiami Trail Tours'. None where they name none ('Motor Coach (see Note)') or only the railroad itself ('Reading' on a page of the Reading Railway System)"""
     t=re.sub(r'\s*\((?:see|note)[^)]*\)|^\W*(?:via|by|on)\b\s*(?:the )?|^\(\d+\) *','',text or '',flags=re.I).strip(); t=re.sub(r'(?i)\s+(?:motor ?coach(?:es)?|bus) service\b.*|\s+direct (?:to|from)\b.*','',t).strip(' ,;:')
-    if re.fullmatch(r'(?i)\W*(?:(?:motor|coach(?:es)?|bus(?:es)?|daily|via|by|on|service|connection|connecting|sundays?|only|except|and|holidays?|see|note|week-?days?)\b\W*)*',t): return None
+    if re.fullmatch(r'(?i)\W*(?:(?:motor|coach(?:es)?|bus(?:es)?|daily|via|by|on|service|connection|connecting|sundays?|only|except|and|holidays?|see|note|week-?days?|through|change|co|company|lines?)\b\W*)*',t): return None      # nor 'Bus Co.', a scrap of 'Pittsburgh-Weirton Bus Co.'
     k=lambda v:re.sub(r'^the|[^a-z]','',v.lower().replace('&','and')); return None if owner and k(owner).startswith(k(t)) else t
 if __name__=='__main__':
     import glob,json,sys; from collections import Counter; from pathlib import Path

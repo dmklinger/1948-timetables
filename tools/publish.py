@@ -160,12 +160,19 @@ def resolve(names,mode,no,pr=None,sure=None):
 BIG={key(x) for x in 'Chicago,New York,Los Angeles,Denver,Philadelphia,Pittsburgh,Detroit,St. Louis,Cleveland,Boston,San Francisco,Baltimore,Cincinnati,Minneapolis,Milwaukee,New Orleans,Seattle,Dallas,Houston,San Antonio,Fort Worth,Omaha,Indianapolis,Los Angeles,Memphis,Atlanta,Buffalo,Toronto,Montreal,Kansas City,Salt Lake City,Oklahoma City,Tulsa,Oakland,Sacramento,Spokane,Tacoma,Birmingham,Chattanooga,Knoxville'.split(',')}
 PRIOR={}
 OPW=re.compile(r'(?i)coach|\blines?\b|stages?\b|trailways|greyhound|\bbus|transit|transport|\binc\b|\bltd|system|railway|company|\bco\b')
+STATE=r'(?:N\. ?[YJHCD]\.?|S\. ?[CD]\.?|W\. ?Va\.?|R\. ?I\.?|New (?:York|Jersey)|West Virginia|Pa\.?|Mass\.?|Ont\.?|Ill\.?|Ia\.?|Iowa|Mo\.?|Ark\.?|Wis(?:\.|consin)?|Oregon|Kansas|Ohio|Kans?\.?|Tex(?:\.|as)?)'
+ADDRESS=[re.compile(r) for r in (r'\s*\([^()]*(?:\d{2,}[^()]*,|Owner|Prop\.|President|Mgr)[^()]*\)',r'[,;.]\s+(?:R\. ?F\. ?D\.|\d{2,}½? (?!Bus|Island)).*$',r'[,;.]\s+[^,;()]+, (?:Owner|President|Pres\.|Prop\.|(?:Gen\. |Traffic )?(?:Mgr\.|Manager))(?!\w).*$',r', [A-Z][\w .]+, '+STATE+r'$')]
+def no_address(c):
+    "'Cayuga Omnibus Corporation, 41 Osborne Street, Auburn, N.Y.', 'Route 80 Short Way; G. W. Horrell, Owner, Saltsburg, Pa.': the name alone"
+    for _ in 1,2:
+        for r in ADDRESS: c=r.sub('',c)
+    return c
 def bus_op(t,mast,eye=False):
     """eye: from a transcript. Its name was read by eye and is no scrap, so one that the index of the guide lacks stays as printed: 'Harmony Short Line', 'S M T (Eastern) Limited'; without the address in brackets, which made it too long to be found"""
     if eye and t.get('operator_from')!='index':
-        b=bus_op(t,mast)
-        if b[0]: return b
-        c=t.get('operator') or mast or ''; c=re.sub(r'(?i)\s*\((?=[^()]*(?:\d|street|\bst\b|manager|mgr|pres|lines\)))[^()]*\)|\s+and connections\W*$','',c).strip(' .;')
+        c=no_address(t.get('operator') or mast or ''); b=bus_op(dict(t,operator=c),None)
+        if b[0] and ';' not in b[0]: return b
+        c=re.sub(r'(?i)\s*\((?=[^()]*(?:\d|street|\bst\b|manager|mgr|pres|lines\)))[^()]*\)|\s+and connections\W*$','',c).strip(' .;')
         if not c or re.search(r'(?i)schedules?\b|connecting|^(?:[A-Z]\. ?)+$',c+('.' if re.search(r'\b[A-Z]$',c) else '')): return None,None
         w=bus_op(dict(t,operator=c),None); return w if w[0] else (re.sub(r'\s*;\s*',' / ',c),'heading_unlisted')
     if t.get('operator_from')=='index': return t['operator'],'index'
