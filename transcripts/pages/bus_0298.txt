@@ -1,0 +1,130 @@
+format: 2
+page: bus_0298
+printed: 294
+kind: timetable
+company: Overland Greyhound Lines
+
+[signs]
+# = Rest stop.
+‖ = Meal stop.
+MT = Mountain Time.
+PT = Pacific Time.
+G = See table 664 for additional service.
+T = For additional service see table 652.
+U = Via Umatilla.
+Y = See table 663 for additional service between Umatilla and Portland.
+Z = For local service see table 666.
+▲ = Agency stations to which baggage may be checked.
+■ = No local passengers Salt Lake City—Ogden.
+f = ? not explained
+
+[note] Empty places are printed as dashed lines.
+[note] MISPRINT? Table 650, run 320 (read up): Hansen 4 28 and Murtaugh 4 22 (departing Kimberly 4 22); the time at Murtaugh goes back and one of the two is surely wrong.
+
+[note] MISPRINT? Table 650, run 321: Multnomah Falls departure is printed 4 23 between arrival 3 18 and Corbett 3 50; probably 3 23.
+[note] MISPRINT? Table 650, run 306 (read up): North Powder 5 22 and, after it, Union departure 5 27 as printed; the time goes back.
+
+[table 650] Salt Lake City-Ogden-Boise-Portland
+at: 0.03 0.07 0.96 0.79
+date: 6-15-48
+clock: Mountain to Huntington; Pacific from Huntington west
+cols: 941 953 303 325 321 311 307 | 304 306 314 320 940 952 324
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+PM AM PM PM PM AM AM | ^ READ DOWN / READ UP, Run Numbers | AM AM PM PM AM PM AM
+. . 950p 530p 145p 900 300 | lv Salt Lake City, Utah (MT) {▲ T ■} ar | 714 1130 630p 1125p . . 430
+. . #1050p #630p #245p #1000 #400 | ar Ogden {▲ T ■} lv | 614 1030 530p 1025p . . 330
+---
+. . 800 545 150 930p 223p | lv Cheyenne, Wyo. ar | 815p 1135p 705 1135 . . 435p
+. . 855p 620p 240p 1010 359 | ar Ogden, Utah lv | 745 1040 650p 1105p . . 335
+---
+. . 1100p 650p 300p 1020 415 | lv Ogden {▲ T} ar | #604 #1018 #509p #1004p . . #319
+. . 1124p 714p 324p 1044 439 | Willard {▲ T} | 540 954 445p 940p . . 255
+. . 1135p 725p 335p 1055 450 | Brigham {▲ T} | 529 943 434p 929p . . 244
+. . 1146p 736p 346p 1106 500 | Corinne {▲ T} | 518 932 423p 918p . . 233
+. . 1155p 745p 355p 1115 509 | Bear River City {▲ T} | 509 923 414p 909p . . 224
+. . 1207 757p 407p 1127 520 | Tremonton {▲ T} | 457 911 402p 857p . . 212
+. . 107 #857p #507p #1227p 617 | ar Snowville {▲} lv | 358 811 302p 757p . . 112
+. . 107 907p 517p 1237p 617 | lv Snowville {▲} ar | 358 #801 #252p #747p . . 112
+. . 146 946p 556p 116p 655 | Strevell, Ida. {▲} | 320 722 213p 708p . . 1233
+. . 218 1017p 627p 147p 724 | Malta {▲} | 250 651 142p 637p . . 1202
+. . 256 1055p 705p 225p 801 | Declo {▲} | 213 613 104p 559p . . 1124p
+. . #310 #1109p ‖719p ‖239p ‖814 | ar Burley {▲} lv | 200 559 1250p 545p . . 1110p
+---
+. 1030 100 . 530p . . | lv Pocatello {▲ Z} ar | . 805 245p . . 1030p .
+. 1230p 300 . 735p . . | ar Burley {▲ Z} lv | . 600 1240p . . 825p .
+---
+. 100p 320 1120p 750p 309p 845 | lv Burley {▲} ar | #145 ‖529 ‖1220p ‖510p . 815p #1100p
+. 130p 350 1150p 820p 339p 913 | Murtaugh {▲} | 117 501 1152 422p . 747p 1032p
+. 144p 404 1204 834p 353p 927 | Hansen {▲} | 103 447 1138 428p . 733p 1018p
+. 150p 410 1210 840p 359p 933 | Kimberly {▲} | 1257 441 1132 422p . 727p 1012p
+. #205p #425 #1225 #855p #414p #948 | ar Twin Falls {▲} lv | 1245 429 1120 410p . 715p 1000p
+. 215p 430 1235 905p 424p 958 | lv Twin Falls {▲} ar | #1240 424 #1110 #400p . ‖655p #950p
+. ↓ ↓ 1258 ↓ 447p 1021 | Jerome {▲} | 1217 ↑ 1047 ↑ . 632p ↑
+. ↓ ↓ 120 ↓ 509p 1043 | Wendell {▲} | 1155p ↑ 1025 ↑ . 610p ↑
+. ↓ ↓ 140 ↓ 529p 1103 | Gooding {▲} | 1135p ↑ 1005 ↑ . 550p ↑
+. 233p 448 ↓ 923p ↓ ↓ | Filer {▲} | ↑ 406 ↑ 342p . ↑ 932p
+. 248p 503 ↓ 938p ↓ ↓ | Buhl {▲} | ↑ 351 ↑ 327p . ↑ 917p
+. 326p 541 ↓ 1016p ↓ ↓ | Hagerman {▲} | ↑ 313 ↑ 249p . ↑ 839p
+. 342p 557 202 1032p 551p 1125 | Bliss {▲} | 1113p 257 943 233p . 528p 823p
+. 403p 618 223 1053p 612p 1146 | King Hill {▲} | 1045p 229 915 205p . 500p 755p
+. #412p #627 #232 #1102p #621p ‖1154 | ar Glenn's Ferry {▲} lv | 1035p 219 905 155p . 450p 745p
+. 422p 632 242 1112p 631p 1224p | lv Glenn's Ferry {▲} ar | #1024p 219 #854 #144p . #439p ‖709p
+. 436p 646 256 1126p 645p 1236p | Hammett {▲} | 1009p 205 839 129p . 424p 654p
+. 505p 715 325 1155p 714p 100p | Mountain Home {▲} | 945p 140 815 105p . 400p 630p
+. 605p ‖814 #425 #1255 ‖814p #200p | ar Boise {▲} lv | 845p 1240 715 1205p . 300p 530p
+505p . 855 515 135 854p 240p | lv Boise {▲ G} ar | ‖805p #1201 ‖630 ‖1125 1115 . #440p
+527p . 915 535 155 914p 300p | Meridian {▲ G} | 745p 1140p 610 1105 1052 . 420p
+549p . 934 554 214 925p 319p | Nampa {▲ G} | 726p 1121p 551 1046 1033 . 401p
+610p . 953 613 233 944p 338p | Caldwell {▲ G} | 705p 1102p 532 1027 1015 . 342p
+652p . 1035 ↓ 315 ↓ 415p | New Plymouth {▲} | 625p ↑ 450 945 ↑ . 300p
+704p . 1047 ↓ 327 ↓ 427p | Fruitland {▲} | 613p ↑ 438 933 ↑ . 248p
+↓ . ↓ f ↓ f ↓ | Notus | ↑ f ↑ ↑ f . ↑
+↓ . ↓ 636 ↓ 1017p ↓ | Parma | ↑ 1035p ↑ ↑ 952 . ↑
+↓ . ↓ 651 ↓ 1032p ↓ | Nyssa, Ore. | ↑ 1020p ↑ ↑ 937 . ↑
+712p . 1055 715 335 1052p 435p | Ontario, Ore. {▲} | 605p 1000p 430 925 917 . 240p
+722p . 1105 725 345 1102p 445p | Payette, Idaho {▲} | 551p 946p 416 911 905 . 226p
+750p . #1130 ‖750 #410 #1121p #510p | ar Weiser {▲} lv | 530p 925p 355 850 845 . 205p
+. . 1140 820 420 1131p 520p | lv Weiser {▲} ar | 518p #914p #345 ‖820 . . ‖135p
+. . 1217p 857 457 1208 552p | ar Huntington, Ore. {▲} (MT) lv | 441p 837p 308 743 . . 1258p
+. . 1117 757 357 1108p 452p | lv Huntington, Ore. {▲} (PT) ar | 341p 737p 208 643 . . 1158
+. . 1149 829 429 1140p 524p | Durkee {▲} | 310p 706p 137 612 . . 1127
+. . #1226p #906 #506 #1217 #601p | ar Baker {▲} lv | 234p 630p 101 536 . . 1051
+. . 1236p 916 516 1227 611p | lv Baker {▲} ar | #224p #621p #1256 531 . . #1041
+. . 1252p 932 532 1243 627p | Haines {▲} | 207p 604p 1239 514 . . 1024
+. . 104p 944 544 1255 639p | North Powder {▲} | 155p 522p 1227 502 . . 1012
+. . ‖129p #1009 ‖609 #120 ‖704p | ar Union {▲} lv | 130p 527p 1202 437 . . 947
+. . 159p 1019 639 130 740p | lv Union {▲} ar | ‖1257p ‖457p #1157p #432 . . #937
+. . 229p 1049 709 200 810p | La Grande {▲} | 1232p 432p 1132p 407 . . 912
+. . #409p ‖1229p #849 #340 #950p | ar Pendleton {▲} lv | 1052 252p 952p 227 . . 732
+---
+. . 500p 200p 900 U . | lv Pendleton {▲} ar | 1005 220p 905p U . . .
+. . 632p 335p 1032 U . | ar Walla Walla {▲} lv | 830 1252p 732p U . . .
+. . 1125p U955p 335p 1150 . | ar Spokane, Wash. {▲} lv | . 730 215p 800p . . .
+---
+. . 425p 100p 905 400 1015p | lv Pendleton, Ore. {▲} ar | #1032 #232p #932p #207 . . ‖702
+. . 503p 138p 943 438 1053p | Echo {▲} | 954 154p 854p 129 . . 624
+. . 509p 144p 949 444 1059p | Stanfield {▲} | 948 148p 848p 123 . . 618
+. . 518p 153p 958 453 1108p | Hermiston {▲} | 939 139p 839p 114 . . 609
+. . #530p #205p 1010 #505 #1120p | ar Umatilla {▲} lv | 927 127p 827p 102 . . 557
+. . 535p 215p 1020 510 1130p | lv Umatilla {▲ Y} ar | #917 #122p #817p #1257 . . #552
+. . 545p 225p 1030 520 1140p | Irrigon {▲ Y} | 907 112p 807p 1247 . . 542
+. . 603p 243p 1048 538 1158p | Boardman {▲ Y} | 849 1254p 749p 1229 . . 524
+. . 625p 305p 1110 600 1220 | Heppner Jct. {Y} | 827 1232p 727p 1207 . . 502
+. . ‖643p #323p #1128 ‖618 #1238 | ar Arlington {▲ Y} lv | 809 1214p 709p 1149p . . 444
+. . 710p 328p 1138 648 1243 | lv Arlington {▲ Y} ar | #804 ‖1144 #704p #1144p . . #439
+. . 752p 410p 1220p 730 125 | Rufus {▲ Y} | 722 1102 622p 1102p . . 357
+. . 757p 415p 1225p 735 130 | lv Biggs Jct. {Y} lv | 712 1053 613p 1053p . . 348
+. . 806p 424p 1234p 744 139 | Miller {▲ Y} | 708 1048 608p 1048p . . 343
+. . 812p 430p 1240p 750 145 | Celilo {Y} | 702 1042 602p 1042p . . 337
+. . #830p ‖448p ‖1258p #808 #203 | ar The Dalles {▲ Y} lv | 644 1024 544p 1024p . . 319
+. . 840p 515p 125p 818 213 | lv The Dalles {▲ Y} ar | ‖614 #1014 ‖514p #1014p . . #314
+. . 859p 534p 144p 837 232 | Rowena {▲ Y} | 555 955 455p 955p . . 255
+. . 914p 549p 159p 852 247 | Mosier {▲ Y} | 540 940 440p 940p . . 240
+. . 928p 603p 213p 906 301 | Hood River {Y} | 526 926 426p 926p . . 226
+. . 1013p 648p 258p 951 346 | Cascade Locks {▲ Y} | 441 841 341p 841p . . 141
+. . 1020p 655p 305p 958 353 | Bonneville {▲ Y} | 434 834 334p 834p . . 134
+. . #1033p #708p #318p #1011 #406 | ar Multnomah Falls {Y} lv | 416 816 316p 816p . . 116
+. . 1038p 713p 423p 1016 411 | lv Multnomah Falls {Y} ar | #411 #811 #311p #811p . . #111
+. . 1105p 740p 350p 1043 438 | Corbett {▲ Y} | 349 749 249p 749p . . 1249
+. . 1109p 744p 354p 1047 442 | Springdale {▲ Y} | 345 745 245p 745p . . 1245
+. . 1155p 830p 440p 1133 525 | ar Portland, Ore. {▲} (PT) {Y} lv | 300 700 200p 700p . . 1159p

@@ -1,0 +1,113 @@
+format: 2
+page: bus_0296
+printed: 292
+kind: timetable
+company: Overland Greyhound Lines
+text: Union Pacific Stages - Interstate Transit Lines - Chicago and North Western Stages
+text: The Overland Route - From Chicago to the West Coast
+
+[signs]
+# = Rest stop.
+‖ = Meal stop.
+CT = Central Time.
+MT = Mountain Time.
+SG = Southwestern Greyhound Lines.
+▲ = Agency stations to which baggage may be checked.
+f = Flag stop.
+A = No local tickets will be honored where origin and destination are between Denver and Greeley or intermediate points.
+B = See table 646 for additional service.
+E = See table 740 for additional service.
+
+[note] In the columns with arrows the arrow runs from below Oakly to above Limon (from Monument to Hugo).
+[note] Empty places are printed as dashed lines.
+
+[table 647] St. Louis-Kansas City-Denver-Cheyenne-Salt Lake City
+at: 0.04 0.14 0.96 0.75
+date: 6-15-48
+clock: Central east of Ellis; Mountain from Ellis west
+cols: - - - 409 407 - 403 405 401 - | - 412 400 - - - 402 424 404 -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #2,#6,#10 = SG (printed at the head of the column): Southwestern Greyhound Lines
+note #11,#15,#20 = SG (printed at the head of the column): Southwestern Greyhound Lines
+PM PM PM PM PM AM PM AM PM AM | ^ READ DOWN / READ UP, Run Numbers | AM PM PM AM PM PM PM AM PM AM
+. 515p . 1230p . 745 . 500 . 140 | lv St. Louis, Mo. {▲} (CT) {SG} ar | 915 258p 659p . 956p . . 237 . 554
+. 1218 . 909p . 402p . 109p . 923 | ar Kansas City, Mo. {▲} {SG} lv | 115 650 1045 . 115p . . 645p . 1015p
+---
+. 1245 . 915p 815p 445p 300p 130p 1201p 945 | lv Kansas City, Mo. (917 McGee St.) {▲ E} ar | 103 525 1010 . 1150 . 655p 600p 740p 903p
+. 1258 . 930p 825p 458p 310p 145p 1210p 958 | lv Kansas City, Kan. {▲ E} lv | 1250 511 1000 . 1137 . 645p 545p 730p 850p
+. 140 . 1017p 915p 545p 400p 231p 100p 1045 | Tonganoxie {▲ E} | 1203 424 910 . 1050 . 555p 459p 640p 803p
+. 202 . 1041p 940p 610p 425p 255p 125p 1110 | Lawrence {▲ E} | 1138p 400 845 . 1025 . 530p 435p 615p 738p
+. f . 1101p 1000p f 445p 322p 145p f | Perry {▲ E} | f 340 825 . f . 510p 408p 555p f
+. 250 . #1126p 1025p #702p 510p #350p 210p #1202p | ar Topeka {▲ E} lv | 1046p 315 800 . 933 . 445p 340p 530p 646p
+. 300 . 1136p . 712p . 400p . 1212p | lv Topeka {▲ E} ar | 1036p #305 . . 923 . . #330p . ‖616p
+. f . 1206 . f . 432p . f | Rossville {E} | f 235 . . f . . 258p . f
+. 340 . 1218 . 754p . 445p . 1254p | St. Mary {▲ E} | 951p 223 . . 841 . . 245p . 534p
+. 359 . 1238 . 814p . 506p . 114p | Wamego {▲ E} | 930p 203 . . 821 . . 224p . 514p
+. f . 1248 . f . 517p . f | St. George {E} | f 153 . . f . . 213p . f
+. 423 . #100 . #839p . ‖530p . ‖139p | ar Manhattan {▲ E} lv | 904p 141 . . 756 . . 200p . 449p
+. 433 . 110 . 849p . 600p . 209p | lv Manhattan {▲ E} ar | 854p #131 . . ‖746 . . #149p . #439p
+. 458 . 140 . 919p . 630p . 239p | Fort Riley {E} | 827p 101 . . 716 . . 119p . 409p
+. 505 . 149 . 928p . 639p . 248p | Junction City {▲ E} | 820p 1252 . . 707 . . 110p . 400p
+. f . 206 . f . 657p . f | Chapman {▲ E} | f 1235 . . f . . 1251p . f
+. 545 . 223 . 1008p . 718p . 328p | Abilene {▲ E} | 740p 1218 . . 627 . . 1231p . 320p
+. f . 235 . f . 732p . f | Solomon {▲ E} | f 1206 . . f . . 1217p . f
+. 625 . #257 . #1048p . #757p . #408p | ar Salina {▲ E} lv | 700p 1144p . . 547 . . 1152 . 240p
+. 655 . 307 . 1108p . 807p . 438p | lv Salina {▲} ar | 630p #1134p . . #517 . . ‖1122 . 210p
+. 748 . 401 . 1201 . 901p . 531p | lv Ellsworth {▲} lv | 537p 1040p . . 424 . . 1028 . 116p
+. 812 . 425 . 1225 . 925p . 555p | Wilson {▲} | 512p 1016p . . 359 . . 1004 . 1251p
+. f . 435 . f . 935p . f | Dorrance | f 1006p . . f . . 954 . f
+. 846 . 459 . 1259 . 1000p . 629p | Russell {▲} | 438p 942p . . 326 . . 930 . 1217p
+. f . 512 . f . 1013p . f | Gorham {▲} | f 929p . . f . . 917 . f
+. f . 516 . f . 1017p . f | Walker | f 925p . . f . . 913 . f
+. f . 522 . f . 1023p . f | Victoria {▲} | f 919p . . f . . 907 . f
+. 927 . 538 . 140 . 1039p . 710p | Hays {▲} | 357p 903p . . 245 . . 851 . 1136
+. 948 . ‖559 . 201 . #1100p . ‖731p | ar Ellis {▲} (CT) lv | 336p 842p . . 224 . . 830 . 1115
+. 858 . 535 . 111 . 1030p . 701p | lv Ellis {▲} (MT) ar | 226p ‖712p . . #114 . . ‖653 . #1005
+. f . 548 . f . 1043p . f | Ogallah {▲} | f 659p . . f . . 636 . f
+. 926 . 600 . 139 . 1055p . 729p | Wakeeney {▲} | 158p 647p . . 1246 . . 623 . 937
+. 944 . 617 . 157 . 1112p . 747p | Collyer | 140p 630p . . 1228 . . 604 . 918
+. 954 . 626 . 206 . 1121p . 757p | Quinter | 130p 621p . . 1219 . . 554 . 908
+. f . 636 . f . 1131p . f | Buffalo Park | f 611p . . f . . 543 . f
+. 1012 . 645 . 224 . 1140p . 815p | Grainfield | 112p 602p . . 1201 . . 533 . 850
+. 1025 . 657 . 236 . 1152p . 828p | Grinnell | 1259p 550p . . 1149p . . 520 . 837
+. 1042 . #714 . 253 . #1209 . 845p | ar Oakly {▲} lv | 1242p 533p . . 1132p . . 501 . 820
+. 1042 . 724 . 253 . 1219 . 845p | lv Oakly {▲} ar | 1242p #523p . . 1132p . . #451 . 820
+. ↓ . 737 . ↓ . 1232 . ↓ | Monument | ↑ 510p . . ↑ . . 438 . ↑
+. ↓ . 754 . ↓ . 1249 . ↓ | Winona | ↑ 443p . . ↑ . . 421 . ↑
+. ↓ . 823 . ↓ . 118 . ↓ | Wallace | ↑ 424p . . ↑ . . 352 . ↑
+. ↓ . 835 . ↓ . 130 . ↓ | lv Sharon Springs {▲} ar | ↑ 412p . . ↑ . . 340 . ↑
+. ↓ . 851 . ↓ . 146 . ↓ | Weskan, Kan. | ↑ 356p . . ↑ . . 322 . ↑
+. ↓ . 907 . ↓ . 202 . ↓ | Arapahoe, Colo. | ↑ 340p . . ↑ . . 306 . ↑
+. ↓ . #920 . ↓ . #215 . ↓ | ar Cheyenne Wells {▲} lv | ↑ 327p . . ↑ . . 253 . ↑
+. ↓ . 930 . ↓ . 225 . ↓ | lv Cheyenne Wells {▲} ar | ↑ #317p . . ↑ . . #243 . ↑
+. ↓ . 1003 . ↓ . 258 . ↓ | Kit Carson {▲} | ↑ 244p . . ↑ . . 210 . ↑
+. ↓ . 1011 . ↓ . 306 . ↓ | Sorrento | ↑ 236p . . ↑ . . 203 . ↑
+. ↓ . 1019 . ↓ . 314 . ↓ | Wild Horse | ↑ 228p . . ↑ . . 156 . ↑
+. ↓ . ‖1103 . ↓ . #358 . ↓ | ar Hugo {▲} lv | ↑ 144p . . ↑ . . 114 . ↑
+. ↓ . 1133 . ↓ . 408 . ↓ | lv Hugo {▲} ar | ↑ ‖114p . . ↑ . . #104 . ↑
+. 339p . 1155 . 755 . 430 . 109 | lv Limon {▲} lv | 752 1252p . . 637p . . 1243 . 318
+. f . 1226p . f . 501 . f | Agate {▲} | f 1221p . . f . . 1212 . f
+. 423p . 1245p . 839 . 520 . 153 | Deer Trail {▲} | 708 1202p . . 553p . . 1155p . 229
+. 439p . 104p . 855 . 539 . 209 | Byers {▲} | 652 1143 . . 537p . . 1138p . 212
+. 447p . 112p . 903 . 547 . 217 | Strasburg {▲} | 644 1135 . . 529p . . 1131p . 203
+. 455p . 123p . 911 . 558 . 225 | Bennett {▲} | 636 1124 . . 521p . . 1121p . 154
+. f . 140p . f . 615 . f | Watkins {▲} | f 1107 . . f . . 1106p . f
+. 545p . 218p . 1001 . 653 . 311 | ar Denver, Colo. {▲} lv | 545 1030 . . 430p . . 1030p . 100
+---
+[521] [519] [515] [511] . [507] . [505] . [503] | ^ Run Numbers | [508] [514] . [518] [524] [520] . [522] . [504]
+1030p 815p 500p 300p . 1120 . 800 . 345 | lv Denver, Colo. {▲} ar | 515 1015 . 1025 245p 330p . 755p . 1155p
+1105p 850p 537p 337p . 1155 . 837 . 420 | Brighton | 440 940 . 950 208p 255p . 720p . 1120p
+1116p 901p 549p 349p . 1206p . 849 . 431 | Fort Lupton | 428 928 . 938 156p 241p . 708p . 1108p
+1130p 915p 604p 404p . 1220p . 904 . 445 | Platteville | 412 912 . 922 141p 226p . 652p . 1052p
+1137p 922p 613p 413p . 1227p . 913 . 452 | Gilcrest | 404 904 . 914 132p 217p . 644p . 1044p
+1146p 931p 624p 424p . 1236p . 924 . 501 | La Salle | 355 855 . 905 121p 206p . 635p . 1035p
+1155p 940p 636p 436p . 1245p . 936 . 510 | Greeley {A} | 345 845 . 855 109p 154p . 625p . 1025p
+1208 953p 651p 451p . 1258p . 951 . 523 | Eaton {A} | 332 832 . 842 1254p 139p . 612p . 1012p
+1215 1000p 658p 458p . 105p . 958 . 530 | Ault {A} | 325 825 . 835 1247p 132p . 605p . 1005p
+1222 1007p 705p 505p . 112p . 1005 . 537 | Pierce {A} | 318 818 . 828 1240p 125p . 558p . 958p
+1229 1015p 713p 513p . 120p . 1013 . 545 | Nunn, Colo. {A} | 310 810 . 820 1232p 117p . 550p . 950p
+115 1100p 800p 600p . 200p . 1100 . 630 | ar Cheyenne, Wyo. {▲ A} lv | 230 730 . 740 1145 1230p . 510p . 910p
+---
+150 1215 930p 715p . 323p . 1145 . 800 | lv Cheyenne, Wyo. {▲ B} ar | 150 705 . 705 1135 1145 . 435p . 815p
+240p ↓ 1010 731 . 359 . ↓ . 855p | ar Ogden, Utah {▲ B} lv | 135p 650p . 650p 1105p ↑ . 335 . 745
+400p 110p 1125 845 . 515 . 1250 . 1015p | ar Salt Lake City, Utah (MT) {▲ B} lv | 1230p 530p . 530p 945p 1110p . 215 . 630
