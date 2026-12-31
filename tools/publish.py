@@ -160,7 +160,14 @@ def resolve(names,mode,no,pr=None,sure=None):
 BIG={key(x) for x in 'Chicago,New York,Los Angeles,Denver,Philadelphia,Pittsburgh,Detroit,St. Louis,Cleveland,Boston,San Francisco,Baltimore,Cincinnati,Minneapolis,Milwaukee,New Orleans,Seattle,Dallas,Houston,San Antonio,Fort Worth,Omaha,Indianapolis,Los Angeles,Memphis,Atlanta,Buffalo,Toronto,Montreal,Kansas City,Salt Lake City,Oklahoma City,Tulsa,Oakland,Sacramento,Spokane,Tacoma,Birmingham,Chattanooga,Knoxville'.split(',')}
 PRIOR={}
 OPW=re.compile(r'(?i)coach|\blines?\b|stages?\b|trailways|greyhound|\bbus|transit|transport|\binc\b|\bltd|system|railway|company|\bco\b')
-def bus_op(t,mast):
+def bus_op(t,mast,eye=False):
+    """eye: from a transcript. Its name was read by eye and is no scrap, so one that the index of the guide lacks stays as printed: 'Harmony Short Line', 'S M T (Eastern) Limited'; without the address in brackets, which made it too long to be found"""
+    if eye and t.get('operator_from')!='index':
+        b=bus_op(t,mast)
+        if b[0]: return b
+        c=t.get('operator') or mast or ''; c=re.sub(r'(?i)\s*\((?=[^()]*(?:\d|street|\bst\b|manager|mgr|pres|lines\)))[^()]*\)|\s+and connections\W*$','',c).strip(' .;')
+        if not c or re.search(r'(?i)schedules?\b|connecting|^(?:[A-Z]\. ?)+$',c+('.' if re.search(r'\b[A-Z]$',c) else '')): return None,None
+        w=bus_op(dict(t,operator=c),None); return w if w[0] else (re.sub(r'\s*;\s*',' / ',c),'heading_unlisted')
     if t.get('operator_from')=='index': return t['operator'],'index'
     for c in (t.get('operator'),mast):
         if not c or re.fullmatch(r'(?i)\W*(national\W*)?trailways(\W*system)?\W*|\W*trailways\W.*(ave|okla|peace).*|.*(coaches? no change|new air-cond|thru (air|coach)|connecting bus|greyhound inn).*|\W*bus ?terminal\W*|\W*bus company\W*',c) or '|' in c or not OPW.search(c) or len(c)>60 or re.match(r'^\W*(\(|lv|ar)\b',c,re.I): continue
@@ -480,7 +487,7 @@ def one(p):
         few=poor and not timetable(t) and shuttle(t)
         if base: poor=few=False
         if poor and not few and not timetable(t): st['junk_tables']+=1; st['J',t['id'],' | '.join(names[:5])]+=0; st['junk_trips']+=len(t['trips']); continue
-        if mode=='bus': op,of=bus_op(t,d['masthead'])
+        if mode=='bus': op,of=bus_op(t,d['masthead'],d.get('source')=='baseline')
         else:
             op=RO[bisect.bisect([a for a,_ in RO],pg)-1][1]; of='page_range'
             nx=bisect.bisect([a for a,_ in RO],pg); short=nx>=len(RO) or RO[nx][0]-RO[nx-1][0]<=2; lh=re.sub(r'\s+',' ',t.get('local_heading') or '')
