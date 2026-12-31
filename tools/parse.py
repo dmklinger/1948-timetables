@@ -76,6 +76,21 @@ def group(text,P,t):
         z=s[0] or s[1]; m=next((m for x in [t['uses'].get(z) or '',*(x['text'] for x in P['signs']+t['signs'] if x['sign']==z),*(' '.join(n['text']) for Q in (P,*beside(P,(t['uses'].get(z) or '')+text+' '.join(x['text'] for x in P['signs']+t['signs'] if x['sign']==z)+' '.join(' '.join(n['text']) for n in P['notes'] if z in n['text'][0][:12]))) for n in Q['notes'] if re.match(rf'(?i)\W*(?:note\W*)?{re.escape(z)}',n['text'][0]))] if (m:=meaning(re.sub(r'(?i)^note\W*','',x))).get('by')),{}); by=m.get('by')
     return by,(m.get('firm') or re.sub(r'(?i)^via ','',text)) if by else None
 CORNER=re.compile(r"(?i)^(?:([A-Z][a-z]+(?: [A-Z][a-z]+)?), )?(?:\S+ ave(?:nue)?\b\.? ?(?:at|and|&) ?(?:w\S*|e\S*)? ?\d+\w* st(?:reet)?\b|[\w ]+ center term|[\w ]+ st\.? ferry\b)")      # '8th Ave.& W. 41st St.', 'New York, Rockefeller Center Terminal', 'Chambers St. Ferry': a place in a town, not a town
+DEPOT=re.compile(r"(?i)^\W*(?=.*\b(?:dep\w{0,2}|dpt|term|terminal|sta|station|house)\b)(?:(?:grey(?:hound)?|gray|trlwy\W?s|trailways|nat\W?l|natl|national|union|un|bus|central|cent|penna?|pennsylvania|cap|capitol|railroad|r\.? ?r|m\. ?c|post|public|serv?(?:ice)?|campus)\b[\s.']*)*(?:dep\w{0,2}|dpt|term|terminal|sta|station|house)\b\.?\W*(?:\W\d+ .*)?$")
+CITY_LINE=re.compile(r"^\W*([A-Z][A-Za-z.' ]{2,}?), ?((?:[A-Z]\. ?){2,}|[A-Z][A-Za-z ]{1,12}\.?)\W*(?:\(?\d*\)?)\W*$")
+HOUSED=[]
+def depots(rows,page=''):
+    """'Hammond, Ind.' on a line without times and below it 'Grey. Depot' and 'Trlwy's Depot': each is a station in that town, 'Hammond, Ind. (Grey. Depot)', not one in the town of the next row."""
+    now=None; out=[]
+    for r in rows:
+        if r['type'] in('text','block'): m=CITY_LINE.match(re.sub(r'\{[^}]*\}','',r['text'] or '')); now=f'{m[1].strip()}, {m[2].strip()}' if m else None
+        elif r['type']=='stop':
+            n=re.sub(r'\{[^}]*\}','',r['stop']['name']).strip()
+            if DEPOT.match(n) and now: HOUSED.append((page,now,n)); r=dict(r,stop=dict(r['stop'],name=f"{now} ({re.sub(r' *[(]([^()]*)[)]',r', \1',n).strip(' ()')})"))
+            elif not DEPOT.match(n): now=None
+        elif r['type']!='marks': now=None
+        out.append(r)
+    return out
 def cities(rows):
     """the town whose stations these rows are: 'NEW YORK' heads the hotels and stations of Route 1 to Route 5. Within a brace it holds for all of it, wherever it stands; elsewhere for what follows, up to the next line across"""
     name=lambda s:(m[0].strip(' .').title() if (m:=re.match(r'(?:[A-Z][A-Za-z]+[. ]*){1,3}$',re.sub(r'(?i)\{[^}]*\}|\([^)]*\)|\broute \d+|^\W*(?:lve?|arr?)\b\.?|\b(?:lve?|arr?|arrive|leave)\b\W*$','',s).strip(' .').replace('  ',' '))) and not re.search(r'(?i)\b(arrive|leave|via|service|only|daily|line|branch|time|route|division|rail|bus)\b',s.replace('rail-auto','')) or m and 'oute' in s else None)
@@ -278,7 +293,7 @@ def table(P,t,i,far):
         return [a for key in ('all',f'#{c+1}',h if n==1 else None,f'{h}@{n}') if key and key!='-' for a in about.get(key,()) if a['what']==k]
     if t['layout']=='across': return base|dict(trips=across(t,means,of),stops=[c['head'] for c in t['columns'][1:]])
     if t['layout']=='departures': base['departures']=True
-    rows=t['rows']; city=cities(rows); by=None; info={}; stack=[]; words=[]; route=stretch=0; block=None; zone=before=None
+    rows=t['rows']=depots(t['rows'],P['page']); city=cities(rows); by=None; info={}; stack=[]; words=[]; route=stretch=0; block=None; zone=before=None
     for r in rows:      # what holds for each row: the brace it is in, the block it belongs to, the clock
         stretch+=r['type'] in('rule','block','close')
         if r['type']=='open': by=group(r['text'],P,t); stack.append(by); words.append(r['text']); route+=not re.match(r'(?i)\W*(?:narrow gauge|through|main) ',r['text'] or '')
