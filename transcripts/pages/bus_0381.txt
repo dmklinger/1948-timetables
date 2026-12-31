@@ -1,0 +1,183 @@
+format: 2
+page: bus_0381
+printed: 377
+kind: timetable
+company: Indiana Motor Bus Company
+text: Tables 1320-1322. See Following Page for Additional Indiana Motor Bus Schedules
+text: Ride The ... Michiana Flyers Between Indianapolis and South Bend. DeLuxe Limited Buses. No Local Stops. Reserved Seats
+
+[signs]
+Dly = Daily
+f = Flag stop. (explained on page 378)
+(2) = Service Great Lakes Greyhound Lines. (explained on page 378)
+P = Makes connections at Peru. (explained on page 378)
+CDST = Central Daylight Saving Time
+EST = Eastern Standard Time
+
+[note] General Information on the Michiana Flyers: All seats of the Michiana Flyers will be reserved for which there will be an extra charge. Each trip will be sold to the capacity of the bus but no particular seat on the bus will be guaranteed. Reservations may be made at the Company's principal ticket offices served by the Flyers. Any reservation will be honored until 15 minutes prior to leaving time at which time if ticket has not been purchased the reservation cannot be held.
+
+[table 1320] Indianapolis-Kokomo-Peru-Logansport-South Bend-Kalamazoo
+at: 0.04 0.11 0.59 0.43
+date: 1948-06-10
+clock: Central Daylight Saving Time; Eastern at Three Rivers and beyond
+cols: A1 B1 J1 T1 D1 E1 W2 S1 X3 C3 G1 X2 B3 F1 J3 T3
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: Run Numbers
+note W2 rows Broadripple to Perrysburg = Thru Coach to Kalamazoo, Mich. (printed sideways)
+note C3 rows Broadripple to Perrysburg = Thru Coach to Kalamazoo, Mich. (printed sideways)
+name X2 = Limited Michiana Flyer
+AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM | ^
+200 . . . 630 830 1030 1200p 100p 230p 300p 515p 530p 615p 815p 1100p | lv Indianapolis (CDST)
+↓ . . . 715 ↓ 1120 ↓ 150p 320p ↓ ↓ 620p ↓ 905p ↓ | Kirklin
+↓ . . . 730 ↓ 1135 ↓ 205p 335p ↓ - 635p ↓ 920p ↓ | Michigantown
+↓ . . . 745 ↓ 1150 ↓ 220p 350p ↓ - 650p ↓ 935p ↓ | Burlington
+↓ . . . 753 ↓ 1158 ↓ 228p 358p ↓ - 658p ↓ 943p ↓ | Carroll
+↓ . . . 758 ↓ 1203p ↓ 233p 403p ↓ - 703p ↓ 948p ↓ | Deer Creek
+f . . . ↓ 850 - 1220p ↓ - 320p - ↓ 635p ↓ 1120p | Broadripple
+f . . . ↓ 900 - 1230p ↓ - 330p - ↓ 645p ↓ 1130p | Carmel
+f . . . ↓ 905 - 1237p ↓ - 336p - ↓ 651p ↓ 1135p | Westfield
+320 . . . ↓ 955 - 130p ↓ - 425p - ↓ 740p ↓ 1220 | ar Kokomo
+320 . . . ↓ 1005 - 130p ↓ - 435p - ↓ 745p ↓ 1220 | lv Kokomo
+350 . . . ↓ 1040 - 205p ↓ - 505p - ↓ 820p ↓ 1250 | ar Peru
+350 . . . ↓ 1040 - 210p ↓ - 510p - ↓ 830p ↓ 1250 | lv Peru
+f . . . ↓ 1050 - 220p ↓ - 520p - ↓ 840p ↓ ↓ | Mexico
+f . . . ↓ f - f ↓ - f - ↓ f ↓ ↓ | Perrysburg
+↓ . . . 810 ↓ 1220p ↓ 245p 420p ↓ 655p 720p ↓ 1000p 120 | ar Logansport
+↓ . . . 820 ↓ 1230p ↓ 255p 430p ↓ 705p 740p ↓ 1010p 130 | lv Logansport
+↓ . . . 845 ↓ 1255p ↓ 320p 455p ↓ ↓ 805p ↓ 1030p 155 | Fulton
+425 . . . 900 1120 110p 250p 335p 510p 550p 740p 820p 910p 1045p 210 | Rochester
+445 . . . 917 1137 130p 310p 355p 530p 610p ↓ 840p 930p 1102p 227 | Argos
+500 . . . 930 1150 145p 325p 410p 545p 625p 810p 855p 945p 1115p 240 | ar Plymouth
+500 545 750 930 930 1150 145p 325p 410p 545p 625p 810p 855p 945p 1115p 240 | lv Plymouth
+515 600 805 945 945 1205p 200p 340p 425p 600p 640p ↓ 910p 1000p 1130p 255 | La Paz
+523 608 813 953 953 1213p 208p 348p 433p 608p 648p ↓ 918p 1008p 1138p 303 | Lakeville
+545 630 835 1020 1020 1235p 230p 410p 455p 630p 710p 850p 940p 1030p 1200 325 | ar South Bend (CDST)
+---
+. 630 835 1020 . . 235p . . 635p . . . . . . | lv South Bend (CDST)
+. 645 850 1035 . . 250p . . 650p . . . . . . | lv Mishawaka, Ind.
+. 710 915 1100 . . 315p . . 715p . . . . . . | lv Elkhart, Ind. (CDST)
+. 805 1010 1155 . . 410p . . 810p . . . . . . | lv Three Rivers, Mich (EST)
+. 850 1055 1240p . . 500p . . 900p . . . . . . | ar Kalamazoo, Mich. (EST)
+---
+. 1015 1205p 155p . . 600p . . . . . . . . . | lv Kalamazoo, Mich. (2) (EST)
+. 1140 130p 320p . . 725p . . . . . . . . . | ar Grand Rapids (2) (EST)
+---
+. 1020 1210p 300p . . 545p . . 915p 1125p . . . . . | lv Kalamazoo (2) (EST)
+. 1119 1259p 359p . . 644p . . 1014p 1212 . . . . . | ar Battle Creek (2)
+. 1242p 222p 522p . . 807p . . . 129 . . . . . | ar Jackson, Mich. (2) (EST)
+
+[table 1320] Kalamazoo-South Bend-Logansport-Peru-Kokomo-Indianapolis
+at: 0.04 0.44 0.59 0.82
+date: 1948-06-10
+clock: Central Daylight Saving Time; Eastern at Three Rivers and beyond
+cols: W1 A2 X1 C2 D2 B2 E2 J2 S2 X4 T2 W3 G2 C4 F2
+days: - - - - - Dly - Dly - - Dly Dly - Dly -
+text: Run Numbers
+note B2 rows South Bend to Broadripple = Thru Coach (heading of the column below South Bend)
+note J2 rows South Bend to Broadripple = Thru Coach (heading of the column below South Bend)
+note T2 rows South Bend to Broadripple = Thru Coach (heading of the column below South Bend)
+name X1 = Limited Michiana Flyer
+name X4 = Limited Michiana Flyer
+. . . . . AM . AM . . AM PM . PM . | ^
+. . . . . 610 . 909 . . 1116 301p . 639p . | lv Jackson, Mich. (2) (EST)
+. . . . . 738 . 1033 . . 1239p 424p . 802p . | lv Battle Creek (2)
+. . . . . 832 . 1132 . . 138p 523p . 902p . | ar Kalamazoo (2) (EST)
+---
+. . . . . . . 1010 . . 110p 300p . 745p . | lv Grand Rapids (2) (EST)
+. . . . . . . 1135 . . 235p 425p . 910p . | ar Kalamazoo, Mich. (2) (EST)
+---
+. . . . . [B2] . [J2] . . [T2] [W3] . [C4] . | Run Numbers
+. . . . . AM . AM . . PM PM . PM . | ^
+. . . . . 930 . 1155 . . 245p 530p . 915p . | lv Kalamazoo, Mich. (EST)
+. . . . . 1015 . 1240p . . 330p 615p . 1000p . | lv Three Rivers, Mich. (EST)
+. . . . . 1110 . 127p . . 425p 707p . 1052p . | lv Elkhart, Ind. (CDST)
+. . . . . 1135 . 150p . . 450p 730p . 1115p . | lv Mishawaka, Ind.
+. . . . . 1150 . 210p . . 505p 745p . 1130p . | ar South Bend (CDST)
+---
+[W1] [A2] [X1] [C2] [D2] . [E2] . [S2] [X4] . . [G2] . [F2] | Run Numbers
+AM AM AM AM AM . PM . PM PM . . PM . PM | ^
+. 600 800 815 1045 1200p 100p 215p 430p 510p 515p 745p 745p 1130p 1130p | lv South Bend (CDST)
+. 620 ↓ 840 1110 1220p 120p 240p 455p ↓ 540p 810p 810p 1150p 1150p | Lakeville
+. 628 ↓ 848 1118 1228p 128p 248p 503p ↓ 548p 818p 818p 1158p 1158p | La Paz
+. 645 840 900 1130 1245p 145p 300p 515p 550p 600p 830p 830p 1215 1215 | ar Plymouth
+600 645 840 905 1135 1245p 145p 305p 520p 550p 605p . 835p . 1215 | lv Plymouth
+615 700 ↓ 920 1150 100p 200p 320p 535p ↓ 620p . 850p . 1228 | Argos
+635 720 910 940 1210p 120p 220p 340p 555p 615p 640p . 910p . 1245 | Rochester
+↓ 735 ↓ ↓ 1225p ↓ 230p ↓ 610p ↓ ↓ . 925p . 100 | Fulton
+↓ 800 945 ↓ 1250p ↓ 300p ↓ 635p 650p ↓ . 950p . 125 | ar Logansport
+↓ 810 955 ↓ 110p ↓ 310p ↓ 645p 700p ↓ . 1000p . 135 | lv Logansport
+f ↓ ↓ f ↓ f ↓ f ↓ ↓ f . ↓ . ↓ | Perrysburg
+710 ↓ - 1010 ↓ 145p ↓ 410p ↓ - 710p . ↓ . ↓ | Mexico
+720 ↓ - 1020 ↓ 155p ↓ 420p ↓ - 720p . ↓ . 205 | ar Peru
+720 ↓ - 1030 ↓ 155p ↓ 430p ↓ - 730p . ↓ . 205 | lv Peru
+755 ↓ - 1105 ↓ 230p ↓ 505p ↓ - 805p . ↓ . 235 | ar Kokomo
+800 ↓ - 1105 ↓ 240p ↓ 510p ↓ - 805p . ↓ . 235 | lv Kokomo
+845 ↓ - 1155 ↓ 330p ↓ 600p ↓ - 855p . ↓ . f | Westfield
+855 ↓ - 1201p ↓ 337p ↓ 607p ↓ - 902p . ↓ . f | Carmel
+905 ↓ - 1210p ↓ 345p ↓ 615p ↓ - 910p . ↓ . f | Broadripple
+↓ 825 - ↓ 125p ↓ 325p ↓ 700p - ↓ . 1015p . ↓ | Deer Creek
+↓ 830 - ↓ 130p ↓ 330p ↓ 705p - ↓ . 1020p . ↓ | Carroll
+↓ 838 - ↓ 138p ↓ 338p ↓ 713p - ↓ . 1028p . ↓ | Burlington
+↓ 853 - ↓ 153p ↓ 353p ↓ 728p - ↓ . 1043p . ↓ | Michigantown
+↓ 907 ↓ ↓ 207p ↓ 407p ↓ 742p ↓ ↓ . 1057p . ↓ | Kirklin
+930 955 1125 1230p 255p 410p 455p 635p 840p 835p 930p . 1145p . 350 | ar Indianapolis (CDST)
+
+[table 1321] Goshen-Warsaw-Peru-Indianapolis
+at: 0.59 0.53 0.96 0.68
+date: 1948-06-10
+clock: Central Daylight Saving Time
+cols: 406 404 402 | 401 403 405
+days: Dly Dly Dly | Dly Dly Dly
+text: Run Numbers
+PM PM AM | ^ | AM PM PM
+815p 200p 800 | lv Goshen, Ind. (CDST) ar | 745 100p 800p
+f f f | Waterford Mills | f f f
+825p 210p 810 | New Paris | 730 1245p 745p
+835p 220p 820 | Milford | 720 1235p 735p
+845p 230p 830 | Leesburg | 710 1225p 725p
+900p 245p 845 | Warsaw | 700 1215p 715p
+. 300p 900 | Palestine | . 1155 655p
+. 310p 910 | Mentone | . 1145 645p
+. 330p 930 | Akron | . 1125 625p
+. 340p 940 | Gilead | . 1115 615p
+. 355p 955 | Chili | . 1100 600p
+. 405p 1005 | ar Peru lv | . 1045 545p
+---
+. 420p 1020 | lv Peru ar | . 1040 510p
+. 455p 1055 | ar Kokomo lv | . 1005 435p
+. 500p 1100 | lv Kokomo ar | . 955 425p
+. 550p 1145 | Westfield | . 906 336p
+. 556p 1151 | Carmel | . 900 330p
+. 605p 1200p | Broadripple | . 850 320p
+. 625p 1220p | ar Indianapolis, Ind. CDST lv | . 830 300p
+
+[table 1322] Fort Wayne-Lafayette
+at: 0.59 0.69 0.96 0.82
+date: 1948-06-10
+clock: Central Daylight Saving Time
+cols: L6 L4 L2 L9 L7 | L1 L3 L8 L5 L10
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+text: Run Numbers
+PM PM PM PM AM | ^ | AM PM PM PM PM
+730p 515p 245p 1245p 830 | lv Ft. Wayne, Ind. ar | 1030 1235p 410p 650p 935p
+800p 545p 315p 115p 855 | Zanesville | 1000 1205p 340p 620p 905p
+810p 555p 325p 125p 905 | Markle | 950 1155 330p 610p 855p
+825p 610p 340p 140p 920 | Huntington | 935 1140 315p 555p 840p
+f f f f f | Andrews Corners | f f f f f
+f f f f f | La Gro | f f f f f
+900p 645p 415p 215p 955 | Wabash | 900 1105 240p 520p 805p
+925p 710p 440p 240p 1020 | ar Peru lv | 835 1040 215p 455p 740p
+925p 715p 440p 240p 1030 | lv Peru ar | 835 1035 205p 455p 735p
+955p 745p 510p 310p 1100 | ar Logansport lv | 805 1005 135p 425p 705p
+---
+745p 515p 215p 100p 815 | lv South Bend ar | 1020 1235p 410p 630p 940p
+835p 605p 305p 145p 905 | Plymouth | 930 1150 325p 545p 855p
+910p 640p 340p 220p 940 | Rochester | 900 1120 250p 510p 820p
+950p P P 300p P | ar Logansport lv | 820 P P 430p 740p
+---
+1000p 745p 515p 315p 1100 | lv Logansport ar | 805 1000 135p 420p 705p
+1015p 800p 530p 330p 1115 | Burrows | 750 945 120p 405p 650p
+1022p 807p 537p 337p 1122 | Rockfield | 743 938 113p 358p 643p
+1035p 820p 550p 350p 1135 | Delphi | 730 925 100p 345p 630p
+1045p 830p 600p 400p 1145 | Americus | 720 915 1250p 335p 620p
+1105p 850p 620p 420p 1205p | ar Lafayette, Ind. lv | 700 900 1230p 315p 600p

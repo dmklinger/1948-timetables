@@ -1,0 +1,178 @@
+format: 2
+page: bus_0382
+printed: 378
+kind: timetable
+company: Indiana Motor Bus Company
+text: Tables 1323-1326. Thru Service To Michigan Vacationland Between Indianapolis and Kalamazoo, Michigan (Connections To All Michigan Points)
+
+[signs]
+Dly = Daily.
+Sun = Sunday only.
+SS = Saturday and Sunday only.
+○ (printed as a small raised ring) = Daily except Sundays and Holidays.
+f = Flag stop.
+(CST) = Central Standard Time.
+(CDST) = Central Daylight Saving Time.
+(EST) = Eastern Standard Time.
+S = Service of Chicago South Shore and South Bend R.R.
+P = Makes connections at Peru.
+ExS = Daily except Sundays.
+(1) = Service Pennsylvania Greyhound Lines.
+(2) = Service Great Lakes Greyhound Lines.
+
+[table 1323] Kalamazoo-South Bend-Indianapolis
+at: 0.04 0.15 0.50 0.36
+date: 1948-06-10
+clock: Central Daylight Saving Time; Eastern at Kalamazoo to Mottville
+cols: B2 J2 T2 W3 C4
+days: Dly Dly Dly Dly Dly
+text: Run Numbers
+T = Thru Coach
+AM AM PM PM PM | ^
+930 1155 245p 530p 915p | lv Kalamazoo, Mich. (EST)
+945 1210p 300p 545p 930p | Portage Center
+955 1220p 310p 555p 940p | Schoolcraft
+1015 1240p 330p 615p 1000p | Three Rivers
+1030 1252p 345p 630p 1015p | Constantine
+1036 1258p 351p 636p 1021p | White Pigeon Jct.
+1041 103p 356p 641p 1026p | Mottville, Mich. (EST)
+1053 112p 408p 652p 1037p | Bristol, Ind. (CDST)
+1110 127p 425p 707p 1052p | Elkhart
+f f f f f | Osceola
+1135 150p 450p 730p 1115p | Mishawaka
+1150 210p 505p 745p 1130p | ar South Bend, Ind. (CDST)
+---
+1200p 215p 515p 745p 1130p | lv South Bend, Ind. (CDST)
+1245p 300p 600p 830p 1215 | Plymouth
+T T T 950p 125 | Logansport
+155p 430p 720p ↓ 205 | Peru
+230p 505p 805p ↓ 235 | Kokomo
+410p 635p 930p 1145p 350 | ar Indianapolis, Ind. (CDST)
+
+[table 1323] Indianapolis-South Bend-Kalamazoo
+at: 0.51 0.15 0.96 0.36
+date: 1948-06-10
+clock: Central Daylight Saving Time; Eastern at Mottville to Kalamazoo
+cols: A1 J1 T1 W2 C3
+days: Dly Dly Dly Dly Dly
+text: Run Numbers
+T = Thru Coach
+AM AM AM AM PM | ^
+200 . 630 1030 230p | lv Indianapolis, Ind. (CDST)
+320 . ↓ T T | Kokomo
+350 . ↓ ↓ ↓ | Peru
+↓ . 820 1230p 430p | Logansport
+500 750 930 145p 545p | Plymouth
+545 835 1020 230p 630p | ar South Bend, Ind. (CDST)
+---
+630 835 1020 235p 635p | lv South Bend, Ind. (CDST)
+645 850 1035 250p 650p | Mishawaka
+f f f f f | Osceola
+710 915 1100 315p 715p | Elkhart
+727 932 1117 332p 732p | Bristol, Ind. (CDST)
+739 944 1129 344p 744p | Mottville, Mich. (EST)
+744 949 1134 349p 749p | White Pigeon Jct.
+750 955 1139 354p 754p | Constantine
+805 1010 1155 410p 810p | Three Rivers
+825 1030 1215p 430p 830p | Schoolcraft
+835 1040 1225p 440p 840p | Portage Center
+850 1055 1240p 500p 900p | ar Kalamazoo, Mich. (EST)
+
+[table 1324] Indianapolis-Logansport-Michigan City
+at: 0.04 0.38 0.50 0.63
+date: 1948-06-10
+clock: Central Daylight Saving Time
+cols: B3 C3 W2 D1 | A2 D2 S2 G2
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+text: Run Numbers
+PM PM AM AM | ^ | AM PM PM PM
+530p 230p 1030 630 | lv Indianapolis, Ind. ar | 950 255p 840p 1135p
+620p 320p 1120? 715 | Kirklin | 902 147p 717p 1047p
+635p 335p 1135 730 | Michigantown | 848 133p 703p 1033p
+650p 350p 1150 745 | Burlington | 833 118p 648p 1018p
+720p 420p 1220p 810 | ar Logansport, Ind. lv | 805 110p 645p 950p
+---
+[V4] [N1] [V2] [M2] | Run Numbers | [M1] [V1] [V3] [N2]
+PM PM PM AM | ^ | AM PM PM PM
+750p 430p 1230p 820 | lv Logansport, Ind. ar | 800 1205p 605p 950p
+813p 453p 1253p 843 | Royal Center | 735 1141 541p 927p
+820p 500p 100p 850 | Thornhope | 728 1134 534p 920p
+825p 505p 105p 855 | Star City | 724 1130 530p 916p
+835p 515p 115p 905 | Winamac | 714 1120 520p 906p
+843p 523p 123p 913 | Beardstown | 706 1112 512p 858p
+851p 531p 131p 921 | Bass Lake | 658 1104 504p 850p
+859p 543p 143p 933 | Knox | 650 1056 456p 840p
+910p 551p 151p 941 | Midway Junction | 640 1045 445p 830p
+f f f f | Kingsford Heights | f f f f
+f f f f | Kingsbury Ord. Plant | f f f f
+f f f 1000 | Kingsbury | f 1026 426p f
+940p 620p 220p 1010 | La Porte | 610 1015 415p 800p
+1010p 650p 250p 1040 | ar Michigan City, Ind. lv | 545 945 345p 730p
+---
+Dly Dly Dly Dly | ^ | Dly Dly Dly Dly
+1017p 717p 317p 1117 | lv Michigan City, Ind. {S} ar | 357 928 328p 728p
+1050p 750p 350p 1150 | Gary {S} | 320 852 252p 652p
+1110p 810p 410p 1210p | Hammond, Ind. {S} | 300 832 232p 632p
+1144p 844p 448p 1244p | ar Chicago, Ill. {S} lv | 230 800 200p 600p
+
+[table 1325] Fort Wayne-North Manchester-Winamac
+at: 0.51 0.41 0.96 0.63
+date: 1948-06-10
+clock: Central Daylight Saving Time
+cols: H6 H8 H4 H2 | H1 H3 H7 H5
+days: Dly ExS Dly ExS | ExS Dly Sun Dly
+text: Run Numbers
+PM AM AM AM | ^ | AM AM PM PM
+530p . 1045 800 | lv Fort Wayne, Ind. ar | 705 1015 . 515p
+610p . 1125 840 | South Whitley | 625 935 . 435p
+615p . 1130 845 | Collamer | 620 930 . 430p
+625p . 1140 855 | Liberty Mills Road | 610 920 . 420p
+635p . 1150 905 | ar North Manchester lv | 600 910 . 410p
+. 1150 . . | lv North Manchester ar | . . 410p .
+. 1210p . . | Disko | . . 350p .
+. 1215p . . | Akron | . . 345p .
+. 1224p . . | Athens | . . 336p .
+. 1228p . . | Lake Manitou | . . 332p .
+. 1233p . . | ar Rochester, Ind. lv | . . 327p .
+---
+. 110p . . | lv Rochester, Ind. ar | . . 220p .
+. 145p . . | Plymouth | . . 145p .
+. 230p . . | ar South Bend, Ind. lv | . . 100p .
+---
+. 120p . . | lv Rochester, Ind. ar | . . 250p .
+. 410p . . | ar Indianapolis, Ind. lv | . . 1200p .
+---
+. 1235p . . | lv Rochester, Ind. ar | . . 325p .
+. 1255p . . | Kewanna Road | . . 305p .
+. 110p . . | ar Winamac, Ind. lv | . . 250p .
+---
+. 115p . . | lv Winamac, Ind. ar | . . 1120 .
+. 143p . . | Knox | . . 1056 .
+. 220p . . | La Porte | . . 1015 .
+. 250p . . | ar Michigan City, Ind. lv | . . 945 .
+
+[table 1326] Plymouth-South Bend Local Schedule
+at: 0.25 0.64 0.96 0.71
+date: 1948-06-10
+clock: Central Daylight Saving Time
+cols: A1 101 B1 103 C1 105 J1 107 T1 109 E1 111 W2 113 201 301 S1 115 X3 203 205 C3 G1 B3 F1 J3 T3
+days: Dly ○ Dly ○ Dly ○ Dly ○ Dly ○ Dly ○ Dly ○ ○ ○ Dly ○ Dly Dly ○ Dly Dly Dly Dly Dly Dly
+text: Run Numbers
+AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM | ^
+500 545 545 . 650 . 750 . 930 . 1150 . 145p . 230p 315p 325p . 410p 420p . 545p 625p 855p 945p 1115p 240 | lv Plymouth, Ind.
+515 600 600 . 705 . 805 . 945 . 1205p . 200p . 245p 330p 340p . 425p 435p . 600p 640p 910p 1000p 1130p 255 | Lapaz
+523 608 608 710 713 810 813 950 953 1125 1213p 145p 208p 250p 253p 338p 348p 415p 433p 443p 540p 608p 648p 918p 1008p 1138p 303 | Lakeville
+545 635 630 735 735 835 835 1015 1020 1150 1235p 210p 230p 315p 315p 400p 410p 440p 455p 505p 605p 630p 710p 940p 1030p 1200 325 | ar South Bend, Ind.
+
+[table 1326] South Bend-Plymouth Local Schedule
+at: 0.25 0.73 0.96 0.81
+date: 1948-06-10
+clock: Central Daylight Saving Time
+cols: A2 102 104 C2 106 108 D2 B2 110 E2 112 J2 114 202 302 S2 204 116 T2 206 G2 W3 X5 B4 F2 C4 J4 T4
+days: Dly ○ ○ Dly ○ ○ Dly Dly ○ Dly ○ Dly ○ ○ ○ Dly ○ ○ Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: Run Numbers
+AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM | ^
+600 640 740 815 900 1040 1045 1200p 1200p 100p 215p 215p 320p 330p 415p 430p 510p 510p 515p 610p 745p 745p 900p 945p 1130p 1130p 1215 330 | lv South Bend, Ind.
+620 705 805 840 925 1105 1110 1220p 1225p 120p 240p 240p 345p 355p 440p 445p 535p 535p 540p 635p 810p 810p 925p 1010p 1150p 1150p 1235 350 | Lakeville
+628 . . 848 . . 1118 1228p . 128p . 248p . 403p 448p 503p . 543p 548p 643p 818p 818p 933p 1018p 1158p 1158p 1243 358 | Lapaz
+645 . . 900 . . 1130 1245p . 145p . 300p . 415p 500p 515p . 600p 600p 655p 830p 830p 945p 1030p 1215 1215 100 415 | ar Plymouth, Ind.

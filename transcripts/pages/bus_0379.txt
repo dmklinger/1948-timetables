@@ -1,0 +1,224 @@
+format: 2
+page: bus_0379
+printed: 375
+kind: timetable
+company: Blue Bird Lines, Inc.; Southern Bus Lines; Seymour-Salem Lines; Middlebury Bus Line; Dare Bus Lines, Inc.
+text: Tables 1313-1319
+
+[signs]
+Dly = Daily.
+ExS = Daily except Sunday.
+SH = Sundays and Holidays only.
+
+[table 1313] Terre Haute-Jasonville-Linton-Washington
+at: 0.03 0.10 0.49 0.28
+date: 1948-06-16
+clock: Central Standard Time
+company: Blue Bird Lines, Inc.
+text: Americo Argenta, Mgr. 1418 Main Street, Vincennes, Ind.
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+X = To Cincinnati.
+(15) = Capitol Greyhound Lines.
+[note] Sideways in an empty column at the left: X-To Cincinnati. (15)-Capitol Greyhound Lines.
+PM PM PM AM | ^ | AM PM PM PM
+630p 400p 1200p 800 | lv Terre Haute, Ind. (CST) ar | 1010 145p 615p 910p
+650p 420p 1220p 820 | Riley | 950 125p 555p 850p
+700p 430p 1230p 830 | Blackhawk | 940 115p 545p 840p
+712p 442p 1242p 842 | Lewis | 928 103p 533p 828p
+722p 452p 1252p 852 | Coalmont | 918 1253p 523p 818p
+730p 500p 100p 900 | Jasonville | 910 1245p 515p 810p
+738p 508p 108p 908 | Midland | 902 1237p 507p 802p
+750p 525p 120p 920 | Linton | 850 1225p 455p 750p
+803p 543p 133p 933 | Switz City | 837 1212p 442p 737p
+817p 550p 147p 947 | Newberry | 823 1158 428p 723p
+827p 600p 157p 957 | Elnora | 813 1148 418p 713p
+837p 610p 207p 1007 | Plainville | 803 1138 408p 703p
+855p 628p 225p 1025 | ar Washington (CST) lv | 745 1120 350p 645p
+---
+948p 628p 347p 1106 | lv Washington (15) ar | 631 1107 227p 628p
+1013p 653p 412p 1130 | ar Loogootee lv | 603 1042 202p 602p
+1025p 705p 423p 1141 | ar Shoals lv | 550 1030 150p 550p
+1107p 817p ↓ 1242p | ar French Lick lv | 453 953 1253p 453p
+1242 952p X 217p | ar New Albany, Ind. lv | 318 818 1118 318p
+100 1010p ↓ 240p | ar Louisville, Ky. (15) (CST) lv | 300 800 1100 300p
+
+[table 1314] Terre Haute-Worthington
+at: 0.03 0.30 0.49 0.41
+date: 1948-06-16
+clock: Central Standard Time
+company: Southern Bus Lines
+text: R. F. Johnston, Owner. 310 S. Main Street, Linton, Ind.
+cols: - - | - -
+days: Dly ExS | ExS Dly
+PM AM | ^ | AM AM
+520p 800 | lv Terre Haute, Ind. ar | 740 1135
+600p 840 | Ashboro | 700 1055
+615p 855 | Clay City | 645 1040
+635p 915 | Coal City | 625 1020
+655p 935 | ar Worthington, Ind. lv | 605 1000
+
+[table 1315] Salem-Seymour-Indianapolis
+at: 0.03 0.43 0.49 0.62
+date: 1948-03-12
+clock: Central (C.S.T.)
+company: Seymour-Salem Lines
+text: Robert B. Sosh, Owner. 309 N. Main St., Salem, Ind.
+cols: - - - - - - - - | - - - - - -
+days: SH ○ ○ ○ Dly SH ○ ○ | ○ Dly Dly ○ ○ Dly
+○ = Daily except Sundays and Holidays.
+♟ = Pennsylvania Greyhound.
+(C.S.T.) = Central Standard Time.
+PM PM PM PM AM AM AM AM | ^ | AM AM PM PM PM PM
+540p . . 240p 1140 740 . 530 | lv Salem ar | . 1000 200p . . 800p
+620p 610p 450p 320p 1220p 820 . 610 | Vallonia | . 925 125p 445p 605p 725p
+630p 620p 500p 330p 1230p 830 730 620 | Brownstown | 720 915 115p 435p 555p 715p
+650p 640p 520p 350p 1250p 850 750 640 | ar Seymour lv | 700 855 1255p 415p 535p 655p
+---
+715p 715p 602p 407p 102p 902 807 . | lv Seymour ar {♟} | 653 853 1253p 353p 453p 653p
+855p 855p 755p 600p 255p 1055 1000 . | ar Indianapolis lv {♟} | 500 700 1100 200p 300p 500p
+
+[table 1316] Goshen-Topeka
+at: 0.03 0.65 0.49 0.82
+clock: ? not printed
+company: Middlebury Bus Line
+text: B. A. Shoup, Proprietor. Middlebury, Ind.
+cols: - - - - - | - - - - - -
+days: Dly ○ ExS Sun ExS | ExS Sun ExS ○ ○ Sun
+○ = Except Sun. & Hol. (printed sideways in an empty column at the left)
+PM PM AM AM AM | ^ | AM AM AM PM PM PM
+530p 155p 1125 830 640 | lv Goshen, Ind. ar | 610 800 1005 130p 500p 500p
+600p 230p 1200p 900 720 | Middlebury | 540 730 935 100p 430p 430p
+. 250p . . 745 | Shipshewana | . . 915 . 415p .
+. 330p . . 825 | ar Topeka, Ind. lv | . . 835 . 350p .
+
+[table 1317] Richmond-Cambridge City-New Castle-Anderson
+at: 0.50 0.10 0.96 0.41
+date: 1948-01-01
+clock: Central Daylight Saving Time
+company: Dare Bus Lines, Inc.
+text: Ralph Dare, President. 17 So. 6th St., Richmond, Ind.
+cols: - - - - - - - - - - - - - - -
+days: ♟ Dly ExS Dly Dly Dly Dly Sat Dly ExS Dly SH Dly ■ Sat.
+♟ = Daily except Saturdays, Sundays and Holidays.
+ExS = Daily except Sundays and Holidays.
+Sat = Saturday only.
+■ = Saturdays, Sundays and Holidays only.
+AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM | ^
+. 545 640 900 1030 1245p 230p 310p 410p 510p 600p 730p 830p 830p 1030p | lv Richmond, Ind.
+. 557 652 912 1042 1257p 242p 322p 422p 522p 612p 742p 842p 842p 1042p | Centerville
+. 602 657 917 1047 102p 247p 327p 427p 527p 617p 747p 847p 847p 1047p | Hisers
+. 606 701 921 1051 106p 251p 331p 431p 531p 621p 751p 851p 851p 1051p | Pennville
+. 610 705 925 1055 110p 255p 335p 435p 535p 625p 755p 855p 855p 1055p | E. Germantown
+. 615 710 930 1100 115p 300p 340p 440p 540p 630p 800p 900p 900p 1100p | ar Cambridge City
+---
+. 615 . 935 . 120p 300p . 445p . 635p . . 900p . | lv Cambridge City
+. 619 . 939 . 124p 304p . 449p . 639p . . 904p . | Dublin
+. 627 . 949 . 134p 314p . 459p . 649p . . 914p . | New Lisbon
+. 640 . 1005 . 150p 330p . 515p . 705p . . 930p . | New Castle
+. ↓ . 1020 . 205p 345p . 530p . 720p . . 945p . | Cadiz
+. 652 . ↓ . ↓ ↓ . ↓ . ↓ . . ↓ . | Mt. Summit
+. 657 . ↓ . ↓ ↓ . ↓ . ↓ . . ↓ . | Sulphur Springs
+. 704 . ↓ . ↓ ↓ . ↓ . ↓ . . ↓ . | Honey Creek
+600 715 . 1035 . 220p 400p . 545p . 735p . . 1000p . | Middletown
+635 745 . 1100 . 245p 425p . 610p . 800p . . 1025p . | ar Anderson, Ind.
+
+[table 1317] Anderson-New Castle-Cambridge City-Richmond
+at: 0.50 0.41 0.96 0.62
+date: 1948-01-01
+clock: Central Daylight Saving Time
+company: Dare Bus Lines, Inc.
+cols: - - - - - - - - - - - - - -
+days: ExS Dly Dly Dly Sat. Dly ‡ ExS Dly Dly ♟ Dly Sat. ■
+♟ = Daily except Saturdays, Sundays and Holidays.
+‡ (printed like two dots joined by a stroke) = Daily except Saturdays and Sundays.
+ExS = Daily except Sundays and Holidays.
+Sat. = Saturday only.
+■ = Saturdays, Sundays and Holidays only.
+AM AM PM AM PM PM PM PM PM PM PM PM PM PM | ^
+. 800 . 1145 . 305p 410p . 510p 630p . 830p . 1100p | lv Anderson, Ind.
+. 825 . 1210p . 335p 445p . 540p 655p . 855p . 1125p | Middletown
+. ↓ . ↓ . ↓ . . 551p ↓ . ↓ . ↓ | Honey Creek
+. ↓ . ↓ . ↓ . . 558p ↓ . ↓ . ↓ | Sulphur Springs
+. ↓ . ↓ . ↓ . . 603p ↓ . ↓ . ↓ | Mt. Summit
+. 840 . 1225p . 350p . . ↓ 710p . 910p . 1140p | Cadiz
+. 855 . 1240p . 405p . . 615p 725p . 925p . 1155p | New Castle
+. 911 . 1255p . 420p . . 630p 740p . 940p . 1210 | New Lisbon
+. 920 . 105p . 430p . . 640p 750p . 950p . 1220 | Dublin
+. 925 . 110p . 435p . . 645p 755p . 955p . 1225 | ar Cambridge City
+---
+710 930 1210p 115p 340p 440p . 540p 645p 800p 900p 955p 1100p 1225 | lv Cambridge City
+714 934 1215p 120p 345p 445p . 545p 650p 806p 905p 1000p 1105p 1230 | E. Germantown
+718 938 1219p 124p 349p 449p . 549p 654p 809p 909p 1004p 1109p 1234 | Pennville
+722 942 1223p 128p 353p 453p . 553p 658p 813p 913p 1008p 1113p 1238 | Hisers
+727 948 1228p 133p 358p 458p . 558p 703p 818p 918p 1013p 1118p 1243 | Centerville
+740 1000 1240p 145p 410p 510p . 610p 715p 830p 930p 1025p 1130p 1255 | ar Richmond, Ind.
+
+[table 1318] Connersville-Cambridge City-New Castle-Anderson
+at: 0.50 0.62 0.96 0.73
+date: 1948-01-01
+clock: Central Daylight Saving Time
+company: Dare Bus Lines, Inc.
+cols: - - - - - -
+days: Dly Dly Dly Dly Dly SH
+AM AM PM PM PM PM | ^
+905 1145 1250p 415p 605p 835p | lv Connersville, Ind.
+925 1205p 110p 435p 625p 855p | Milton
+930 1210p 115p 440p 630p 900p | ar Cambridge City
+---
+935 . 120p 445p 635p 900p | lv Cambridge City
+939 . 124p 449p 639p 904p | Dublin
+949 . 134p 459p 649p 914p | New Lisbon
+1005 . 150p 515p 705p 930p | New Castle
+1020 . 205p 530p 720p 945p | Cadiz
+1035 . 220p 545p 735p 1000p | Middletown
+1100 . 245p 610p 800p 1025p | ar Anderson, Ind.
+
+[table 1318] Anderson-New Castle-Cambridge City-Connersville
+at: 0.50 0.73 0.96 0.84
+date: 1948-01-01
+clock: Central Daylight Saving Time
+company: Dare Bus Lines, Inc.
+cols: - - - - - -
+days: Dly Dly Dly Dly Dly SH
+AM AM AM PM PM PM | ^
+800 . 1145 305p 510p 630p | lv Anderson, Ind.
+825 . 1210p 335p 540p 655p | Middletown
+840 . 1225p 350p ↓ 710p | Cadiz
+855 . 1240p 405p 615p 725p | New Castle
+911 . 1255p 420p 630p 740p | New Lisbon
+920 . 105p 430p 640p 750p | Dublin
+925 . 110p 435p 645p 755p | ar Cambridge City
+---
+930 1100 115p 440p 645p 800p | lv Cambridge City
+935 1105 120p 445p 650p 805p | Milton
+955 1125 140p 505p 710p 825p | ar Connersville, Ind.
+
+[table 1319] Richmond-Connersville
+at: 0.50 0.84 0.96 0.89
+date: 1948-01-01
+clock: Central Daylight Saving Time
+company: Dare Bus Lines, Inc.
+cols: - - - - - - -
+days: Dly Dly Dly Dly Dly Dly SH
+AM AM AM PM PM PM PM | ^
+800 900 1030 1245p 410p 600p 730p | lv Richmond, Ind.
+825 ↓ ↓ ↓ ↓ ↓ ↓ | Liberty
+↓ 930 1100 115p 440p 645p 800p | lv Cambridge City
+↓ 935 1105 120p 445p 650p 805p | Milton
+845 955 1125 140p 505p 710p 825p | ar Connersville, Ind.
+
+[table 1319] Connersville-Richmond
+at: 0.50 0.89 0.96 0.95
+date: 1948-01-01
+clock: Central Daylight Saving Time
+company: Dare Bus Lines, Inc.
+cols: - - - - - - -
+days: Dly Dly Dly Dly Dly Dly SH
+SS = Saturday and Sunday only.
+AM AM PM PM PM PM PM | ^
+905 1145 1250p 415p 605p 730p 835p | lv Connersville, Ind.
+925 1205p 110p 435p 625p ↓ 855p | Milton
+930 1210p 115p 440p 645p ↓ 900p | lv Cambridge City
+↓ ↓ ↓ ↓ ↓ 750p ↓ | Liberty
+1000 1240p 145p 510p 715p 815p 930p | ar Richmond, Ind.
