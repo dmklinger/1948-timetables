@@ -1,0 +1,180 @@
+format: 2
+page: bus_0191
+printed: 187
+kind: timetable
+company: Pacific Greyhound Lines
+text: PORTLAND-REDDING-CHICO-OROVILLE-PALERMO-MARYSVILLE-DAVIS JCT.-OAKLAND-SAN FRANCISCO
+
+[signs]
+Dly = Daily
+SH = ? not explained (printed S H in the place of Dly over run 359)
+▲ = ? not explained
+# = ? not explained (stands beside station names and in times)
+‖ = ? not explained (stands in times)
+N = ? not explained (beside Vancouver, Seattle, Portland)
+L = ? not explained (stands in place of a time)
+☗ = Stops at 2nd and Harrison Sts.
+‡ = ? not explained (two dots over each other, before run numbers 773, 399)
+↷ = curved arrow: the column begins here
+↓ = arrow printed down the column
+f = ? not explained (flag stop)
+↶ = curved arrow: the column begins here (186 column, run 158)
+
+[table 305] Portland-Redding-Chico-Oroville-Palermo-Marysville-Davis Jct.-Oakland-San Francisco
+at: 0.03 0.11 0.75 0.82
+date: 1948-06-15
+reads: down
+cols: | 301 313 341 3341 303 373 315 186 377 375 319 305 317 307 309 321 311 355 323 359 325
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly SH Dly
+note 186 rows Davis Jct. to West Berkeley = To Los Angeles (printed sideways down the column)
+note 313 rows Davis Jct. to San Francisco (5th St.) = ☗-Stops at 2nd and Harrison Sts. (printed sideways in this column)
+| ^ | PM PM PM AM AM AM AM AM AM PM PM AM AM AM AM PM PM PM PM PM PM
+| lv Vancouver, B.C. {N} | 630p 630p . . . . . . . . . 700 900 1100 1100 . 100p . . . .
+| lv Seattle, Wash. {N} | 1215 1215 . . 1000 . . 800 . . . 100p 200p 500p 500p . 700p . . . .
+| ar Portland, Ore. {N} | 640 640 . . 330p . . 130p . . . 630p 850p 1030p 1030p . 130 . . . .
+---
+| lv Portland, Ore. {▲} | 900 700 1201p . 400p . . 215p . . . 730p 900p 1100p 1130p . 145 . . . .
+| Medford {▲ #} | ↓ #555p 1028p . ↓ . . 1240 . . . 535 725 - #935 . 1215p . . . .
+| Klamath Falls {▲} | ‖625p - - . 120 . . - . . . - - 823 - . - . . . .
+| ar Redding, Cal. {▲ #} | 1124p 1129p 415 ↷ #618 . . ‖614 . . ↷ 1138 101p ‖123p ‖333p ↷ ‖600p . . . .
+| lv Redding, Cal. {▲} | 1155p 1155p 435 435 655 . 655 655 . . 1201p 1201p 155p 155p 355p 355p 630p . 630p . 155p
+| Red Bluff {▲} | 1246 1246 522 ↓ 746 . 746 744 . . 1249p 1251p 246p 246p 446p 446p 721p . 721p . 246p
+| Corning {▲} | 113 ↓ ↓ ↓ 813 . 813 ↓ . . ↓ 118p ↓ 313p 513p ↓ 748p . ↓ . 313p
+| Orland {▲} | 130 ↓ ↓ ↓ 830 . 830 ↓ . . ↓ 135p ↓ 330p 530p ↓ 805p . ↓ . 330p
+| Artois {▲} | 142 ↓ ↓ ↓ 842 . 842 ↓ . . ↓ 147p ↓ 342p 542p ↓ 817p . ↓ . 342p
+| ar Willows {▲ #} | 152 ↓ ↓ ↓ #852 . #852 ↓ . . ↓ ‖157p ↓ #352p #552p ↓ #827p . ↓ . 352p
+| lv Willows {▲} | 202 ↓ ↓ ↓ 902 . 902 ↓ . . ↓ 230p ↓ 402p 602p ↓ 837p . ↓ . 402p
+| Maxwell {▲} | 225 ↓ ↓ ↓ 926 . 926 ↓ . . ↓ 254p ↓ 426p 626p ↓ 901p . ↓ . 426p
+| Williams {▲} | 237 ↓ ↓ ↓ 938 . 938 ↓ . . ↓ 306p ↓ 438p 638p ↓ 913p . ↓ . 438p
+| Arbuckle {▲} | 249 ↓ ↓ ↓ 950 . 950 ↓ . . ↓ 318p ↓ 450p 650p ↓ 925p . ↓ . 450p
+| Dunnigan | 302 ↓ ↓ ↓ 1003 . 1003 ↓ . . ↓ 331p ↓ 503p 703p ↓ 938p . ↓ . 503p
+| Zamora | 311 ↓ ↓ ↓ ↓ . 1012 ↓ . . ↓ 340p ↓ 512p 712p ↓ 947p . ↓ . ↓
+| ar Yolo | 319 ↓ ↓ ↓ ↓ . 1021 ↓ . . ↓ 349p ↓ 521p 721p ↓ 956p . ↓ . ↓
+---
+| lv Dairyville {▲} | ↓ f f f ↓ . ↓ f . . f ↓ f ↓ ↓ f ↓ . f . ↓
+| Los Molinos {▲} | ↓ 105 543 543 ↓ . ↓ 807 . . 112p ↓ 307p ↓ ↓ 407p ↓ . 742p . ↓
+| Vina Jct. | ↓ 113 553 553 ↓ . ↓ 817 . . 122p ↓ 317p ↓ ↓ 517p ↓ . 752p . ↓
+| ar Chico {▲ #} | ↓ #136 617 617 ↓ . ↓ #842 . . #147p ↓ #342p ↓ ↓ #542p ↓ . #817p . ↓
+---
+| lv Chico {▲} | ↓ 147 622 622 ↓ 845 ↓ 853 1100 215p 157p ↓ 353p ↓ ↓ 553p ↓ 615p 828p 828p ↓
+| Durham | ↓ ↓ 636 636 ↓ 858 ↓ 907 1115 230p 211p ↓ 407p ↓ ↓ 607p ↓ 630p 842p 842p ↓
+| Nelson | ↓ ↓ ↓ ↓ ↓ ↓ ↓ 918 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Richvale | ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| ar Oroville Wye | ↓ ↓ ↓ ↓ ↓ ↓ ↓ 928 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+---
+| lv Durham Road | ↓ 202 643 643 ↓ 904 ↓ - 1121 236p 217p ↓ 414p ↓ ↓ 614p ↓ 636p 849p 849p ↓
+| ar Oroville {▲} | ↓ 220 703 703 ↓ 923 ↓ 940 1141 256p 235p ↓ 433p ↓ ↓ 633p ↓ 656p 908p 908p ↓
+| lv Oroville {▲} | ↓ 222 708 708 ↓ 926 ↓ 945 1146 301p 240p ↓ 438p ↓ ↓ 638p ↓ 701p 913p 913p ↓
+---
+| lv Oroville Wye | ↓ 232 719 719 ↓ 937 ↓ ↓ 1157 312p 251p ↓ 449p ↓ ↓ 649p ↓ 712p 924p 924p ↓
+| Richvale | ↓ - - - ↓ - ↓ ↓ - - - ↓ - ↓ ↓ - ↓ - - - ↓
+| Biggs Road | ↓ 239 726 726 ↓ 944 ↓ ↓ 1204p 319p 258p ↓ 456p ↓ ↓ 656p ↓ 719p 931p f ↓
+| ar Biggs {▲} | ↓ ↓ 730 730 ↓ 947 ↓ ↓ 1207p 322p ↓ ↓ 459p ↓ ↓ - ↓ 722p 934p 934p ↓
+---
+| lv Palermo | ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Palermo Road | ↓ ↓ ↓ ↓ ↓ ↓ ↓ 1002 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Robinson's Corner | ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Honcut Road | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| East Gridley | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| ar Gridley {▲} | ↓ 243 737 737 ↓ 954 ↓ ↓ 1214p 329p 303p ↓ 506p ↓ ↓ 701p ↓ 729p 941p 941p ↓
+| lv Gridley {▲} | ↓ 243 737 737 ↓ 954 ↓ ↓ 1214p 329p 303p ↓ 506p ↓ ↓ 701p ↓ 729p 941p 941p ↓
+| Live Oak {▲} | ↓ 253 748 748 ↓ 1005 ↓ ↓ 1226p 341p 315p ↓ 518p ↓ ↓ 713p ↓ 741p 953p 953p ↓
+| Yuba City {▲} | ↓ 308 803 803 ↓ 1020 ↓ ↓ 1240p 355p 329p ↓ 532p ↓ ↓ 727p ↓ 755p 1007p 1007p ↓
+| ar Marysville {▲ #} | ↓ #313 ‖808 ‖808 ↓ #1025 ↓ 1025 ‖1245p #400p ‖335p ↓ ‖537p ↓ ↓ ‖732p ↓ #800p 1012p 1012p ↓
+| lv Marysville {▲} | ↓ 323 845 ↓ ↓ ↓ ↓ 1035 ↓ ↓ 415p ↓ 615p ↓ ↓ 815p ↓ ↓ 1025p 1025p ↓
+| Wheatland {▲} | ↓ 340 904 ↓ ↓ ↓ ↓ 1054 ↓ ↓ 434p ↓ 634p ↓ ↓ 834p ↓ ↓ 1043p 1043p ↓
+| Sheridan | ↓ 346 910 ↓ ↓ ↓ ↓ 1100 ↓ ↓ 440p ↓ 640p ↓ ↓ 840p ↓ ↓ 1049p 1049p ↓
+| Lincoln | ↓ 357 921 ↓ ↓ ↓ ↓ 1111 ↓ ↓ 451p ↓ 651p ↓ ↓ 851p ↓ ↓ 1100p 1100p ↓
+| Roseville {▲} | ↓ 412 938 ↓ ↓ ↓ ↓ 1128 ↓ ↓ 508p ↓ 708p ↓ ↓ 908p ↓ ↓ 1115p 1115p ↓
+| ar Sacramento {▲ #} | ↓ #443 #1015 ↓ ↓ ↓ ↓ 1205p ↓ ↓ 545p ↓ #745p ↓ ↓ #945p ↓ ↓ 1150p 1150p ↓
+| Run Numbers | ↓ . [757] ↓ ↓ ↓ ↓ . ↓ ↓ . ↓ [‡773] ↓ ↓ . ↓ ↓ [‡399] . ↓
+| lv Sacramento {▲} | ↓ . 1055 ↓ ↓ ↓ ↓ . ↓ ↓ . ↓ 802p ↓ ↓ . ↓ ↓ 110 1210 ↓
+| lv Marysville {▲} | ↓ . ↓ 845 ↓ 1035 ↓ . 115p 415p . ↓ ↓ ↓ ↓ . ↓ 815p ↓ ↓ ↓
+| Yuba City {▲} | ↓ . ↓ 850 ↓ 1040 ↓ . 120p 420p . ↓ ↓ ↓ ↓ . ↓ 820p ↓ ↓ ↓
+| Oswald | ↓ . ↓ 858 ↓ 1048 ↓ . 128p 428p . ↓ ↓ ↓ ↓ . ↓ 828p ↓ ↓ ↓
+| Tudor Road | ↓ . ↓ 905 ↓ 1055 ↓ . 135p 435p . ↓ ↓ ↓ ↓ . ↓ 835p ↓ ↓ ↓
+| Robbins | ↓ . ↓ 920 ↓ 1110 ↓ . 150p 450p . ↓ ↓ ↓ ↓ . ↓ 850p ↓ ↓ ↓
+| Knights Landing | ↓ . ↓ 927 ↓ 1117 ↓ . 157p 457p . ↓ ↓ ↓ ↓ . ↓ 857p ↓ ↓ ↓
+| ar Woodland {▲ #} | #327 . ↓ #944 ↓ 1135 #1030 ↶ 214p #514p . #358p ↓ #530p ‖730p . 1005p #914p ↓ ↓ ↓
+| Run Numbers | [694] . ↓ [684] ↓ [162] . [158] ↓ [3140] . [3146] ↓ [3140] [3134] . [682] [682] ↓ ↓ ↓
+| lv Woodland {▲} | 340 . ↓ 950 ↓ 1135 1045 240p ↓ 600p . 410p ↓ 600p 745p . 1020p 1020p ↓ ↓ ↓
+| ar Sacramento {▲} | 420 . ↓ 1035 ↓ 1215p 1120 320p ↓ 645p . 450p ↓ 645p 825p . 1100p 1100p ↓ ↓ ↓
+| Run Numbers | [301] . ↓ [3341] ↓ [373] . . . [375] . [305] ↓ [307] [309] . [311] [355] ↓ ↓ ↓
+| lv Woodland {▲} | 340 . ↓ 955 ↓ 1155 . . 225p 525p . 415p ↓ 545p 815p . 1020p 925p ↓ ↓ ↓
+| ar Davis Jct. {▲} | 355 . ↓ L ↓ 1210p . . 240p 540p . 430p ↓ 600p 830p . 1035p 940p ↓ ↓ ↓
+| lv Davis Jct. {▲} | 355 . ↓ L ↓ 1210p . . 240p 540p . 430p ↓ 600p 830p . 1035p 940p ↓ ↓ ↓
+| Milk Farm | f . ↓ ↓ ↓ f . . f f . f ↓ f f . f f f f ↓
+| Davis Depot {▲} | - . ↓ ↓ ↓ - . . - 545p . - ↓ - - . - 945p 139 - ↓
+| Dixon {▲} | 405 . ↓ ↓ ↓ 1208p . . 253p 600p . 443p ↓ 615p - . 1044p 1000p 158 1239 ↓
+| Vacaville {▲} | 418 . ↓ ↓ 1115 1230p . . 310p 616p . 500p ↓ 631p 901p . 1100p 1016p 209 1258 616p
+| Fairfield {▲} | 428 . 1142 1045 1127 100p . . 321p 628p . 512p 907p 643p 912p . 1112p 1028p 209 109 628p
+| ar Vallejo {▲} | 448 . 1212p 1115 1155 130p . . 348p #655p . 540p 937p 710p 935p . 1140p 1055p 240 140 655p
+| lv Vallejo {▲} | 455 . 1220p 1125 1205p 140p . . 400p 705p . 550p 945p 720p 945p . 1150p 1105p 250 150 705p
+| Rodeo {▲} | 509 . L L 1219p L . . 413p 719p . 603p L 734p 959p . 1204 1119p 304 204 719p
+| Pinole {▲} | 514 . L L 1225p L . . 414p 725p . 611p L 740p 1005p . 1210 1125p 309 209 725p
+| Richmond (23rd & McD) {▲} | 525 . 1250p - 1240p 200p . . 437p 740p . 627p 1015p 755p 1020p . 1225 1140p 320 220 740p
+| Richmond (S. Pab.&McD) {▲} | 528 . ↓ L 1243p 210p . . 440p ☗750p . 630p L 758p 1023p . 1228 1143p - 223 743p
+| Albany {▲} | 541 . ↓ ↓ 1256p - . . 454p ☗806p . 644p L 811p 1036p . 1241 1156p - 236 756p
+| West Berkeley | 545 . ↓ ↓ 100p ☗245p . . 500p ☗810p . 649p - 815p 1040p . 1245 1200 - 240 800p
+| Berkeley {▲} | - . ☗120p ↓ ☗145p 240p . . - - . ☗645p - - - . - - - - -
+| ar Oakland {▲} | 555 . - ↓ 115p 245p . . 515p ☗825p . 705p 1045p 830p 1055p . 100 1215 - 250 815p
+| lv Oakland {▲} | 600 . 125p ↓ 120p - . . 520p - . 710p - 835p 1100p . 105 1220 ↓ 255 820p
+| ar San Francisco (7th St.) {▲} | - . - ↓ - 310p . . - - . - 1050p - - . - - ↓ - -
+| ar San Francisco (5th St.) {▲} | 625 . 150p 1220p 145p . . . 545p 815p . 735p 1115p 900p 1125p . 130 1245 355 320 845p
+[note] Brace beside the stations from Chico (Lv) to Sacramento (Ar): See Restrictions.
+[note] The row "Run Numbers" above Palermo has only an arrow to the right, no numbers.
+[note] MISPRINT? Table 305, run 321 at Los Molinos: printed 4 07 between 4 46 at Red Bluff and 5 17 at Vina Jct.; surely 5 07.
+[note] MISPRINT? Table 305, run 373 at Dixon: printed 12 08 PM after 12 10 at Davis Jct.; surely later than 12 10.
+
+[table 305A] San Diego-El Centro
+at: 0.76 0.34 0.95 0.82
+date: 1948-06-15
+cols: - - - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+E = Express Schedule.
+△ = No passengers, baggage or express handled locally.
+# = ? not explained
+‖ = ? not explained
+▲ = ? not explained
+PM PM PM PM PM PM AM AM | ^ | AM AM PM PM PM PM PM AM
+1015p 730p 500p 500p 200p 1245p 845 845 | lv San Dirgo, Calif. {▲ △} ar | #805 #955 1230p 455p 755p 940p 940p #150
+1043p 800p 530p E 232p 113p E 913 | La Mesa {▲ △} | 737 927 1202p 427p 727p 906p 906p 122
+1050p 810p 540p E 241p 120p E 920 | El Cajon {△} | 730 920 1155 420p 720p 857p 857p 115
+1125p 845p 615p E 322p 155p E 955 | Bohemia | 655 845 1120 345p 645p 823p 823p 1240
+1134p 854p 625p E 334p 204p E 1004 | Pine Valley {▲} | 646 826 1111 336p 636p 814p 814p 1231
+1137p 857p 630p E 339p 207p E 1007 | Laguna Jct. | 643 833 1108 333p 633p 803p 803p 1228
+1210 930p 705p #655p 420p 240p 1040 1049 | ar Jacumba {▲} | 610 800 1035 300p 600p 727p 727p 1155p
+1225 945p 715p 710p 430p 255p 1055 1055 | lv Jacumba | #555 #750 #1025 #250p #550p #717p #717p #1145p
+1255 1015p 745p E 510p 325p E 1125 | Coyote Wells | 525 720 955 220p 520p 644p 644p 1115p
+105 1025p 755p E 520p 335p E 1135 | Plaster City | 515 710 945 210p 510p 634p 634p 1105p
+116 1040p 810p E 535p 346p E 1146 | Seeley | 504 659 934 159p 459p 620p 620p 1054p
+#130 #1055p 825p 815p 550p #400p ‖1159 #1159 | ar El Centro, Calif. lv | 450 645 920 145p 445p 605p 605p 1040p
+[note] MISPRINT? "San Dirgo" for San Diego.
+[note] MISPRINT? Table 305A, second column read up, Laguna Jct.: printed 8 33 at Laguna Jct., above 8 26 at Pine Valley in an upward column, so later than the next station.
+
+[table 306] San Diego-San Ysidro (Port of Entry) Service
+at: 0.76 0.08 0.95 0.32
+date: 1948-06-15
+[note] Schedules from San Diego to San Ysidro (Port of Entry) operate 5 00 a.m. and 5 15 a.m then every 12 minutes between 5 36 a.m. and 12 01 p.m.; 10 minutes between 12 10 p.m. and 7 00 p.m.; 12 minutes between 7 12 p.m. and 9 00 p.m.; 15 minutes between 9 00 p.m. and 12 45 a.m.
+[note] Schedules from San Ysidro (Port of Entry) to San Diego, 5 45 a.m. and 6 00 a.m. then every 12 minutes between 6 24 a.m. and 12 36 p.m.; 10 minutes between 12 45 p.m. and 7 35 p.m.; 12 minutes between 7 48 p.m. and 9 48 p.m.; 15 minutes between 10 00 p.m.and1 30 a.m.
+[note] Running Time between San Diego and San Ysidro (Port of Entry) is 40 minutes.
+
+[table said] San Diego-San Ysidro, buses
+from: note
+cols: - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9 = Bus
+note #3 = Then every 12 minutes until
+note #5 = Then every 10 minutes until
+note #7 = Then every 12 minutes until
+note #8 = Then every 15 minutes until
+500 515 536 1201p 1210p 700p 712p 900p 1245 | lv San Diego
+
+[table said] San Ysidro-San Diego, buses
+from: note
+cols: - - - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8,#9,#10 = Bus
+note #3 = Then every 12 minutes until
+note #5 = Then every 10 minutes until
+note #7 = Then every 12 minutes until
+note #9 = Then every 15 minutes until
+545 600 624 1236p 1245p 735p 748p 948p 1000p 130 | lv San Ysidro (Port of Entry)

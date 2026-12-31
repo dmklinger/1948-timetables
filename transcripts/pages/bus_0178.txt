@@ -1,0 +1,145 @@
+format: 2
+page: bus_0178
+printed: 174
+kind: timetable
+company: Southeastern Greyhound Lines
+text: Tables 249-254
+text: All Times Shown Are Standard Time
+
+[signs]
+♟ = Through schedule between Charleston and Louisville.
+(3) = Atlantic Greyhound Lines.
+* = Atlantic Greyhound Lines.
+(73) = Pennsylvania Greyhound Lines.
+% = Daily except Saturday and Sunday.
+X = Operates via Avon; no local passengers carried between Lexington and Avon.
+ExS = Daily except Sundays.
+f = Flag stop-will stop to pick up or discharge passengers.
+▲ = Agency stations to which baggage may be checked.
+▬ (heavy bar across a column) = ? not explained
+
+[table 249] New York-Washington-Charleston
+at: 0.14 0.07 0.89 0.165
+date: 1948-05-26
+clock: Eastern
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM AM AM PM | ^ READ DOWN] [READ UP | AM PM AM AM
+125p 625 1245 815p | lv New York (ET) (73) ar | 940 447p 152 642
+1045p 345p 945 425 | ar Washington (73) lv | 130 730 430p 930p
+1050p 500p 1000 425 | lv Washington (3) ar | 1245 700 400p 850p
+500 1215 502p 1102 | ar Lexington (3) lv | 715p 1235 850 255p
+500 100 530p 1145 | lv Lexington (3) ar | 707p 1207 807 245p
+1205p 725 1210 658p | ar Charleston (ET) (3) lv | 1215p 530p 140 745
+
+[table 250] Charleston-Huntington-Ashland-Lexington-Louisville
+at: 0.13 0.20 0.89 0.65
+date: 1948-05-26
+clock: Eastern to Ashland; Central from Ashland
+cols: - - - - - - - - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly % Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #4 = A heavy bar beside Morehead.
+note #6 = A heavy bar beside Morehead.
+note #18 = Heavy bars beside Olive Hill and Farmers, then "ExS AM" printed above the Mt. Sterling time.
+note #24 = A heavy bar beside Morehead.
+note #28 = A heavy bar beside Morehead.
+note #42 = A heavy bar between the Lexington arrival and departure.
+PM PM PM PM ♟PM AM PM PM PM PM ♟AM PM PM PM AM AM AM AM AM ♟AM AM ♟PM | ^ READ DOWN] [READ UP | ♟AM PM ♟PM AM PM PM PM PM PM PM PM PM PM PM ♟AM PM PM PM PM PM ♟AM AM
+. . *315p *200p 100p *1100 . . . . 825 . . . . *415 . . . 100 . 825p | lv Charleston (ET) ar | 1125 *250p 425p . *720p *835p . *935p . . . . . . 125 . . . . . 710 .
+. . *505p *350p 230p *1250p . . . . 950 . . . . *550 . . . 225 . 950p | ar Huntington {▲} (ET) lv | 1000 *100p 300p . *530p *645p . *745p . . . . . . 1200 . . . . . 545 .
+. . *520p *400p 245p *100p . . . . 1000 . . . . *600 . . . 235 . 1010p | lv Huntington {▲} (ET) ar | 940 *1245p 244p . *521p *630p . *732p . . . . . . 1149p . . . . . 529 .
+. . *540p *420p 305p ↓ . . . . 1020 . . . . *620 . . . 255 . 1030p | Kenova, W.Va. (ET) | 920 *1225p 224p . ↑ *610p . ↑ . . . . . . 1129p . . . . . 509 .
+. . *545p *425p 310p ↓ . . . . 1025 . . . . *625 . . . 300 . 1035p | Catlettsburg, Ky. | 915 *1220p 219p . ↑ *605p . ↑ . . . . . . 1124p . . . . . 504 .
+. . *600p *440p 325p *137p . . . . 1040 . . . . *640 . . . 315 . 1050p | ar Ashland, Ky. {▲} (ET) lv | 900 *1200p 204p . *444p *550p . *655p . . . . . . 1109p . . . . . 449 .
+. . 635p 545p 330p 215p . . . . 1045 . . . . 645 . 430 . 315 . 1100p | lv Ashland {▲} (ET) ar | 830 1055 159p . 415p 530p . 650p . . . . . . 1102p . . . . . 443 .
+. . 535p 445p 230p 115p . . . . 945 . . . . 545 . 330 . 215 . 1000p | lv Ashland {▲} (CT) ar | 730 955 1259p . 315p 430p . 550p . . . . . . 1002p . . . . . 343 .
+. . f f f f . . . . f . . . . f . f . f . f | Cannonsburg | f f f . f f . f . . . . . . f . . . . . f .
+. . 630p 540p 325p 210p . . . . 1040 . . . . 640 . 420 . 310 . 1052p | Grayson {▲} | 634 900 1204p . 219p 335p . 455p . . . . . . 907p . . . . . 249 .
+. . 705p 615p 400p 245p . . . . 1115 . . . . 715 . ▬ . 345 . 1122p | Olive Hill {▲} | 559 824 1129 . 144p 300p . 420p . . . . . . 834p . . . . . 214 .
+. . 744p 654p 439p ▬ . . . . 1154 . . . . 754 . . . 421 . 1157p | ar Morehead {▲} lv | 520 745 1050 . 105p ▬ . 341p . . . . . . 755p . . . . . 135 .
+. . 759p ▬ 454p . . . . . 1224p . . . . 809 . . 500 421 . 1157p | lv Morehead {▲} ar | 520 ▬ 1035 . 1235p . . 330p . . . 520p . . 729p . . . . . 135 .
+. . 815p . 510p . . . . . 1240p . . . . 825 . ▬ 516 435 . 1209 | Farmers {▲} | 504 . 1019 . 1219p . . 314p . . . 504p . . 714p . . . . . 119 .
+. . 823p . 518p . . . . . 1248p . . . . 833 . . 524 442 . 1215 | Salt Lick {▲} | 456 . 1011 . 1211p . . 306p . . . 456p . . 707p . . . . . 111 .
+. . 841p . 536p . . . . . 106p . . . . 851 . . 542 459 . 1231 | Owingsville {▲} | 438 . 953 . 1153 . . 248p . . . 438p . . 650p . . . . . 1253 .
+. . 909p 800p 604p . 320p . . . 135p . . . 1005 919 . 615 615 524 . 1254 | Mt. Sterling {▲} | 410 810 925 . 1125 110p . 220p . . . 410p 500p 610p 625p . . . . . 1225 .
+1115p 715p 945p 835p 640p 550p 355p 350p . . 210p 115p . . 1040 955 945 645 645 556 . 126 | Winchester {▲} | 335 735 850 905 1050 1235p 155p 145p . . . 335p 430p 535p 550p 550p 705p . . 1201 1150p 315
+f f f f f f f f . . f f . . f f f X f f . f | Old Pine Grove | f f f f f f f f . . . f X f f f f . . f f f
+1150p 750p 1020p 910p 715p 620p 430p 425p . . 245p 150p . . 1115 1030 1020 730 720 630 . 200 | ar Lexington {▲} (CT) lv | 300 700 815 830 1015 1201p 1230p 110p . . . 300p 330p 500p 515p 515p 630p . . 1130p 1115p 245
+---
+1245 . 1035p 930p 730p 530p 500p 400p 320p 320p 300p 215p 115p . 1215p 1045 930 830 745 645 430 215 | lv Lexington {▲} (CT) ar | 235 350 742 845 1000 1054 1145 100p . 115p 145p 245p . 345p 500p 554p 700p 745p 815p 945p 1052p 1221
+↓ . ↓ ↓ ↓ ↓ 525p ↓ 345p ↓ ↓ 240p ↓ . ↓ ↓ 955 ↓ ↓ 710 ↓ ↓ | Georgetown {▲} | ↑ ↑ ↑ 820 ↑ 1029 ↑ ↑ . 1250p ↑ ↑ . ↑ ↑ 529p ↑ ↑ ↑ ↑ 1027p ↑
+↓ . ↓ ↓ ↓ ↓ f ↓ f ↓ ↓ f ↓ . ↓ ↓ f ↓ ↓ f ↓ ↓ | White Sulphur | ↑ ↑ ↑ f ↑ f ↑ ↑ . f ↑ ↑ . ↑ ↑ f ↑ ↑ ↑ ↑ f ↑
+↓ . ↓ ↓ ↓ ↓ f ↓ f ↓ ↓ f ↓ . ↓ ↓ f ↓ ↓ f ↓ ↓ | Forks of Elkhorn | ↑ ↑ ↑ f ↑ f ↑ ↑ . f ↑ ↑ . ↑ ↑ f ↑ ↑ ↑ ↑ f ↑
+f . f f f f ↓ f ↓ f f ↓ f . f f ↓ f f ↓ f f | Ft. Springs | f f f ↑ f ↑ f f . ↑ f f . f f ↑ f f f f ↑ f
+108 . 1058p 953p 754p 554p ↓ 424p ↓ 344p 324p ↓ 139p . 1239p 1109 ↓ 854 809 ↓ 453 238 | Versailles {▲} | 212 327 718 ↑ 936 ↑ 1121 1236p . ↑ 121p 221p . 321p 436p ↑ 636p 721p 751p 920p ↑ 1158p
+f . f f f f ↓ f ↓ f f ↓ f . f f ↓ f f ↓ f f | McKees X Rds. | f f f ↑ f ↑ f f . ↑ f f . f f ↑ f f f f ↑ f
+f . f f f f ↓ f ↓ f f ↓ f . f f ↓ f f ↓ f f | Jett | f f f ↑ f ↑ f f . ↑ f f . f f ↑ f f f f ↑ f
+133 1234 1123p 1019p 822p 622p 601p 452p 421p 412p 352p 316p 207p 113p 107p 1137 1031 922 837 746 518 303 | Frankfort {▲} | 147 302 650 745 908 953 1053 1208p 1208p 1215p 1253p 153p 232p 253p 408p 453p 608p 653p 723p 853p 953p 1133p
+f f f f f f f f . . f f f f f f f f f f f f | Graefenburg | f f f . f f f f f . f f f f f f f f f f f f
+158 1259 1148p 1044p 847p 648p 627p 518p . . 418p 342p 233p 138p 133p 1203p 1057 948 903 812 543 328 | ar The Colonel lv | 122 237 623 . 842 927 1027 1142 1142 . 1227p 127p 207p 227p 342p 427p 542p 627p 657p 827p 927p 1107p
+209 110 1203 1059p 902p 703p 642p 533p . . 433p 357p 248p 150p 148p 1218p 1112 1003 918 827 558 339 | lv The Colonel ar | 107 222 608 . 827 912 1012 1127 1127 . 1212p 112p 156p 212p 327p 412p 526p 612p 642p 812p 912p 1052p
+219 120 1213 1109p 912p 714p 653p 544p . . 444p 408p 259p 201p 159p 1229p 1123 1014 929 838 608 349 | Shelbyville {▲} | 1257 212 558 . 816 901 1001 1116 1116 . 1201p 101p 145p 201p 316p 401p 516p 601p 631p 801p 901p 1042p
+232 133 1226 1122p 925p 728p 707p 558p . . 458p 422p 313p 214p 213p 1243p 1137 1028 943 852 621 402 | Simpsonville | 1244 159 544 . 801 847 947 1102 1102 . 1147 1247p 132p 147p 302p 347p 502p 547p 617p 747p 847p 1029p
+241 143 1236 1131p 934p 738p 717p 608p . . 508p 432p 323p 224p 223p 1253p 1147 1038 953 902 631 411 | Eastwood {▲} | 1234 149 535 . 752 837 937 1052 1052 . 1137 1237p 122p 137p 252p 337p 452p 537p 607p 737p 837p 1019p
+248 150 1243 1138p 941p 745p 724p 615p . . 515p 439p 330p 231p 230p 100p 1155 1045 1000 909 638 418 | Middletown {▲} | 1227 142 528 . 745 830 930 1045 1045 . 1130 1230p 115p 130p 245p 330p 445p 530p 600p 730p 830p 1012p
+258 200 1253 1148p 951p 755p 734p 625p . . 525p 449p 340p 241p 240p 110p 1205p 1055 1010 919 648 428 | St. Matthews {▲} | 1217 132 518 . 735 820 920 1035 1035 . 1120 1220p 105p 120p 235p 320p 435p 520p 550p 720p 820p 1002p
+315 217 110 1205 1008p 815p 754p 645p . . 545p 509p 400p 300p 300p 130p 1225p 1115 1030 939 708 445 | ar Louisville {▲} (CT) lv | 1201 115 500 . 715 800 900 1015 1015 . 1100 1201p 1245p 100p 215p 300p 415p 500p 530p 700p 800p 945p
+
+[table 252] Louisville-Owensboro-Henderson-Evansville
+at: 0.13 0.67 0.56 0.96
+date: 1948-05-26
+cols: - - - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM AM AM AM AM AM | ^ READ DOWN] [READ UP | AM AM PM AM PM PM PM AM
+530p 100p . 1100 730 . . 115 | 0 lv Louisville, Ky. {▲} ar | 735 . 1235p . 440p 648p . 1239
+f f . f f . . f | 5 St. Helens | f . f . f f . f
+610p 140p . 1140 810 . . 151 | 21 West Point {▲} | 654 . 1154 . 400p 608p . 1159p
+620p 150p . 1150 820 . . 201 | 27 Muldraugh Station {▲} | 644 . 1144 . 350p 557p . 1149p
+622p 152p . 1152 822 . . 203 | 29 Tip-Top | 642 . 1142 . 348p 555p . 1147p
+f f . f f . . f | 32 Grahamton | f . f . f f . f
+652p 222p . 1224p 854 . . 231 | 46 Brandenburg {▲} | 612 . 1112 . 318p 525p . 1119p
+712p 242p . 1244p 914 . . 249 | 57 Irvington {▲} | 554 . 1052 . 258p 505p . 1101p
+735p 305p . 107p 937 . . 311 | 70 Harned {▲} | 532 . 1029 . 235p 442p . 1039p
+744p 314p . 116p 946 . . 318 | 74 ar Hardinsburg {▲} lv | 525 . 1020 . 226p 435p . 1032p
+759p 329p . 131p 1001 . . 318 | 74 lv Hardinsburg {▲} ar | 510 . 1005 . 215p 420p . 1017p
+821p 351p . 153p 1023 . . 339 | 86 Cloverport {▲} | 449 . 943 . 153p 358p . 956p
+839p 409p . 211p 1041 . . 356 | 96 Hawesville {▲} | 432 . 925 . 135p 340p . 939p
+857p 427p . 229p 1059 . . 413 | 106 Lewisport {▲} | 415 . 907 . 117p 322p . 922p
+f f . f f . . f | 114 Maceo | f . f . f f . f
+929p 500p . 300p 1130 . . 442 | 124 ar Owensboro {▲} lv | 345 . 835 . 1245p 250p . 850p
+934p 505p 505p 305p 1135 1100 800 453 | 124 lv Owensboro {▲} ar | 343 750 833 1050 1243p 248p 450p 848p
+f f f f f f f f | 132 Stanley | f f f f f f f f
+1000p 533p 533p 323p 1203p 1128 828 519 | 139 Reed {▲} | 317 720 805 1020 1215p 220p 420p 820p
+1022p 558p 558p 358p 1228p 1153 853 541 | 153 ar Henderson, Ky. {▲} lv | 255 655 740 955 1150 155p 355p 755p
+1025p 600p 600p 400p 1230p 1155 855 541 | 153 lv Henderson, Ky. {▲} ar | 254 654 739 954 1149 154p 354p 754p
+1050p 625p 625p 425p 1255p 1220p 920 606 | 164 ar Evansville, Ind. {▲} lv | 230 630 715 930 1125 130p 330p 730p
+
+[table 254] Louisville-St. Croix-Tell City-Lynnville-Evansville
+at: 0.58 0.68 0.87 0.96
+date: 1946-08-14
+clock: Central
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ READ DOWN] [READ UP | PM PM PM
+515p 1045 730 | lv Louisville, Ky. {▲} (CT) ar | 230p 600p 1030p
+537p 1107 752 | New Albany, Ind. {▲} | 208p 538p 1008p
+559p 1129 814 | Lanesville | 146p 516p 946p
+615p 1145 830 | Corydon {▲} | 130p 500p 930p
+641p 1211p 856 | ar Leavenworth {▲} lv | 104p 434p 904p
+656p 1226p 911 | lv Leavenworth {▲} ar | 1249p 419p 849p
+712p 1242p 927 | Sulphur | 1233p 403p 833p
+725p 1255p 940 | St. Croix {▲} | 1220p 350p 820p
+748p ↓ 1003 | Leopold Rd. | 1157 327p ↑
+808p ↓ 1023 | Cannelton {▲} | 1137 307p ↑
+815p ↓ 1030 | Tell City {▲} | 1130 300p ↑
+820p ↓ 1035 | Troy {▲} | 1125 255p ↑
+842p ↓ 1057 | Grand View {▲} | 1103 233p ↑
+851p ↓ 1106 | Rockport {▲} | 1054 224p ↑
+915p ↓ 1130 | Yankeetown | 1030 200p ↑
+f ↓ f | Newburgh | f f ↑
+↓ 101p ↓ | Uniontown | ↑ ↑ 814p
+↓ 118p ↓ | St. Meinrad {▲} | ↑ ↑ 757p
+↓ 133p ↓ | Dale {▲} | ↑ ↑ 742p
+↓ 202p ↓ | Lynnville {▲} | ↑ ↑ 713p
+↓ 227p ↓ | Daylight | ↑ ↑ 648p
+945p 245p 1159 | ar Evansville, Ind. {▲} (CT) lv | 1000 130p 630p

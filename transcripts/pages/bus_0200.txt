@@ -1,0 +1,143 @@
+format: 2
+page: bus_0200
+printed: 196
+kind: timetable
+company: Pacific Greyhound Lines
+text: Table 311-312
+
+[signs]
+▲ = Interline ticket office.
+f = Flag stop.
+‖ = Meal stop.
+# = Rest stop.
+† = Via connecting schedule.
+SS = Saturday and Sunday only.
+♣ = Arrives Sebastopol at 2 06 A.M.
+x = Friday, Saturday, Sunday and Holidays.
+S = Saturday, Sunday and Holidays.
+◇ = ? not explained
+
+[note] Restrictions applying in Los Angeles-San Diego Route: No passengers, baggage or express shall be transported locally between Los Angeles, Long Beach and Newport Beach, and intermediate points with the exception that local service may be rendered between Long Beach and intermediate points. No passengers, baggage or express shall be transported locally between Los Angeles and Santa Ana and intermediate points.
+
+[table 311] LOS ANGELES-LONG BEACH-SANTA ANA-SAN DIEGO
+at: 0.12 0.04 0.88 0.40
+date: 6-15-48
+reads: down
+cols: 3674 3670 3668 3608 3632 3632@2 1484 3602 3606 3610 3612 3614 3616 3604 3618 3620 1416 3624 3626 3628 3630 1446 3634 3636 3644 3676 3640 708 3642 3650 3648 3670@2 3654 3656 3652 3658 3660
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly SS Dly SS Dly Dly Dly Dly
+note 1484 rows Huntington Park to Laguna Beach = Via Santa Ana (printed sideways with an arrow)
+note 3620 rows Huntington Park to Laguna Beach = Via Santa Ana (printed sideways with an arrow)
+note 3676 rows Huntington Park to Laguna Beach = Via Santa Ana (printed sideways with an arrow)
+AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM | ^ READ DOWN
+130 230 500 530 630 700 730 800 830 900 930 1000 1030 1100 1130 1201p 1230p 100p 130p 200p 230p 300p 330p 400p 430p 500p 500p 530p 600p 630p 700p 730p 800p 830p 930p 1030p 1130p | lv Los Angeles, Calif. {▲}
+↓ ↓ ↓ ↓ ↓ ↓ 821 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 1252p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 551p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Fullerton {▲}
+↓ ↓ ↓ ↓ ↓ ↓ 830 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 101p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 600p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Anaheim {▲}
+↓ ↓ ↓ ↓ ↓ ↓ 847 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 116p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 617p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Santa Ana {▲}
+↓ ↓ ↓ ↓ ↓ ↓ 923 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 152p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 653p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | San Juan Capistrano
+155 255 525 555 655 730 - 830 900 925 955 1025 1055 1125 1155 - 1255p 125p 155p 225p 255p 325p 355p 430p 500p - 530p 600p 630p 655p 725p 755p 825p 855p 955p 1055p 1155p | Huntington Park {▲}
+205 305 535 605 705 740 - 840 910 935 1005 1035 1105 1135 1205p - 105p 135p 205p 235p 305p 335p 405p 440p 510p - 540p 610p 640p 705p 735p 805p 835p 905p 1005p 1105p 1205 | Lynwood
+231 331 601 631 731 806 - 906 936 1001 1031 1101 1131 1201p 1231p - 131p 201p 231p 301p 331p 401p 431p 506p 536p - 606p 636p 706p 731p 801p 831p 901p 931p 1031p 1131p 1231 | ar Long Beach {▲}
+---
+↓ ↓ ↓ ↓ . ↓ - 709 . ↓ 814 909 . ↓ . - . . . 109p . . . 309p . - ↓ . 509p . ↓ . 709p . . 909p ↓ | lv Santa Monica {▲}
+↓ ↓ ↓ ↓ 626 ↓ - 756 826 ↓ 856 956 1026 ↓ 1126 - 1226p 1256p 126p 156p 226p 256p 326p 356p 426p - ↓ 526p 556p 626p ↓ 726p 756p 826p 926p 956p ↓ | Redondo Beach
+↓ ↓ ↓ ↓ †706 ↓ - †836 †906 ↓ †938 †1036 †1106 ↓ †1206p - . †136p †206p †236p †306p †336p †406p †436p †506p - ↓ †606p †636p †706p ↓ †806p †836p †906p †1006p †1036p ↓ | San Pedro
+↓ ↓ ↓ ↓ 718 ↓ - 848 918 ↓ 1010 1048 1118 ↓ 1218p - 118p 148p 218p 248p 318p 348p 418p 448p 518p - ↓ 618p 648p 718p ↓ 818p 848p 918p 1018p 1048p ↓ | ar Long Beach {▲}
+---
+236 336 606 636 736 811 - 911 946 1006 1036 1106 1136 1206p 1236p - 136p 206p 236p 306p 336p 406p 436p 511p 541p - 611p 641p 711p 736p 806p 836p 906p 936p 1036p 1136p 1236 | lv Long Beach {▲}
+302 402 632 702 802 837 - 937 1007 1032 1102 1132 1202p 1232p 102p - 202p 232p 302p 332p 402p 432p 502p 537p 607p - 637p 707p 737p 802p 832p 902p 932p 1002p 1102p 1202 102 | Huntington Beach Jct.
+309 409 639 709 809 844 - 944 1014 1039 1109 1139 1209p 1239p 109p - 209p 239p 309p 339p 409p 439p 509p 544p 614p - 644p 714p 744p 809p 839p 909p 939p 1009p 1109p 1209 109 | Newport Beach Jct.
+310 410 640 710 810 845 - 945 1015 1040 1110 1140 1210p 1240p 111p - 211p 241p 311p 341p 415p 441p 511p 546p 615p - 645p 715p 745p 810p 840p 910p 940p 1010p 1110p 1210 110 | Arches
+329 429 659 729 829 904 - 1004 1034 1059 1129 1159 1229p 1259p 129p - 229p 259p 329p 359p 434p 459p 529p 604p 634p - 704p 734p 804p 829p 859p 929p 959p 1029p 1129p 1229 129 | Laguna Beach {▲}
+#344 #444 #714 #744 #844 #919 #931 1019 1049 1114 #1144 #1214p #1244p #114p 144p #200p #244p #314p #344p #414p #449p #514p #544p #619p #649p #701p #719p #749p #819p #844p #914p #944p 1014p 1044p #1144p #1244 #144 | ar Doheny Palisades {#}
+---
+354 454 724 754 854 929 941 1029 1059 1124 1154 1229p 1259p 129p 159p 210p 254p 324p 354p 424p 459p 524p 554p 629p 659p 711p 729p 759p 829p 854p 924p 954p 1024p 1054p 1154p 1254 154 | lv Doheny Palisades
+f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f | San Onofro
+432 532 802 832 932 1007 1019 1107 1137 1202p 1232p 107p 137p 207p 237p 248p 332p 402p 432p 502p 537p 602p 632p 707p 737p 749p 807p 837p 907p 932p 1002p 1032p 1102p 1132p 1232 132 232 | Oceanside {▲}
+437 537 807 837 937 1012 1024 1112 1142 1207p 1237p 112p 142p 212p 242p 253p 337p 407p 437p 507p 542p 607p 637p 712p 742p 754p 812p 842p 912p 937p 1007p 1037p 1107p 1137p 1237 137 237 | Carlsbad
+f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f | Solano Beach {▲}
+458 558 828 858 958 1033 1045 1133 1203p 1228p 1258p 133p 203p 233p 303p 314p 358p 428p 458p 528p 603p 628p 658p 733p 803p 815p 833p 903p 933p 958p 1028p 1058p 1128p 1158p 1258 158 258 | Del Mar {▲}
+f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f | Camp Callen
+507 607 837 907 1007 1042 1054 1142 1212p 1237p 107p 142p 212p 242p 312p 323p 407p 437p 507p 537p 612p 637p 707p 742p 812p 824p 842p 912p 942p 1007p 1037p 1107p 1137p 1207 107 207 307 | La Jolla Jct. {▲}
+f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f | Rose Canyon Jct.
+532 632 902 932 1032? 1107 1134 1207p 1237p 102p 147p 207p 237p 307p 352p 348p 432p 502p 547p 602p 637p 702p 747p 807p 837p 849p 907p 952p 1007p 1032p 1102p 1132p 1202 1232 132 232 332 | ar San Diego, Calif. {▲}
+
+[table 311] SAN DIEGO-SANTA ANA-LONG BEACH-LOS ANGELES
+at: 0.12 0.40 0.88 0.77
+date: 6-15-48
+reads: down
+cols: 1483 3601 3671 3673 3605 3603 3609 3607 3619 3611 3615 707 3677 1433 3621 3623 3625 3627 3629 3645 3633 3631 3635 3637 3639 3641 3679 3643 3675 3647 1445 3651 3653 709 1441 3667 3659 3661
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly SS Dly SS Dly Dly Dly Dly Dly Dly
+note 3605 rows Laguna Beach to Huntington Park = Via Santa Ana (printed sideways with an arrow)
+note 3627 rows Laguna Beach to Huntington Park = Via Santa Ana (printed sideways with an arrow)
+note 3679 rows Laguna Beach to Huntington Park = Via Santa Ana (printed sideways with an arrow)
+AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM | ^ READ DOWN
+230 . 500 530 600 630 700 715 800 830 900 915 1000 1030 1100 1115 1201p 1215p 100p 130p 200p 215p 300p 330p 400p 415p 500p 500p 530p 600p 615p 700p 730p 830p 930p 1030p 1130p 130 | lv San Diego, Calif. {▲}
+f . f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f | Rose Canyon Jct.
+256 . 526 556 626 656 726 756 826 856 926 956 1026 1056 1126 1156 1226p 1256p 126p 156p 226p 256p 326p 356p 426p 456p 526p 526p 556p 626p 656p 726p 756p 856p 956p 1056p 1156p 156 | La Jolla Jct. {▲}
+f . f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f | Camp Callan
+305 . 535 605 635 705 735 805 835 905 935 1005 1035 1105 1135 1205p 1235p 105p 135p 205p 235p 305p 335p 405p 435p 505p 535p 535p 605p 635p 705p 735p 805p 905p 1005p 1105p 1205 205 | Del Mar
+f . f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f | Solano Beach {▲}
+326 . 556 626 656 726 756 826 856 926 956 1026 1056 1126 1156 1226p 1256p 126p 156p 226p 256p 326p 356p 426p 456p 526p 556p 556p 626p 656p 726p 756p 826p 926p 1026p 1126p 1226 226 | Carlsbad
+331 . 601 631 701 731 801 831 901 931 1001 1031 1101 1131 1201p 1231p 101p 131p 201p 231p 301p 331p 401p 431p 501p 531p 601p 601p 631p 701p 731p 801p 831p 931p 1031p 1131p 1231 231 | Oceanside
+f . f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f | San Onofro {▲}
+#409 . #639 #709 #739 #809 #839 #909 #939 1009 #1039 #1109 1139 1209p 1239p #109p #139p #209p #239p #309p #339p #409p #439p #509p #539p #609p #639p #639p #709p #739p #809p #839p #909p 1009p 1109p 1209 #109 #309 | ar Doheny Palisades {#}
+---
+419 . 649 719 749 819 849 919 949 1019 1049 1119 1149 1224p 1254p 124p 154p 219p 249p 319p 349p 419p 449p 519p 549p 619p 649p 649p 719p 749p 819p 849p 919p 1019p 1119p 1219 119 319 | lv Doheny Palisades
+434 . 704 734 - 834 904 934 1004 1034 1104 1134 1204p 1239p 109p 139p 209p - 304p 334p 404p 434p 504p 534p 604p 634p - 704p 734p 804p 834p 904p 934p 1034p 1134p 1234 134 334 | Laguna Beach {▲}
+453 . 723 753 - 853 923 953 1023 1053 1123 1153 1223p 1258p 128p 158p 228p - 323p 353p 423p 453p 523p 553p 623p 653p - 723p 753p 823p 853p 923p 953p 1053p 1153p 1253 153 353 | Arches
+454 . 724 754 - 854 924 954 1024 1100 1124 1154 1224p 1259p 129p 159p 229p - 324p 354p 424p 454p 524p 554p 624p 654p - 724p 754p 824p 854p 924p 954p 1054p 1154p 1254 154 354 | Newport Beach Jct.
+501 . 731 801 - 901 931 1001 1031 1107 1131 1201p 1231p 106p 136p 206p 236p - 331p 401p 431p 501p 531p 601p 631p 701p - 731p 801p 831p 901p 931p 1001p 1101p 1201 101 201 401 | Huntington Beach
+527 . 757 827 - 927 957 1027 1057 1133 1157 1227p 1257p 132p 202p 232p 302p - 357p 427p 457p 527p 557p 627p 657p 727p - 757p 827p 857p 927p 957p 1027p 1127p 1227 127 227 427 | ar Long Beach {▲}
+---
+630 . ↓ 830 - 930 1030 1100 1130 ↓ 1200p ↓ 100p 200p 230p 300p 330p - ↓ 430p 500p ↓ ↓ 630p 700p ↓ - ↓ 830p 900p ↓ 1000p ↓ ↓ ↓ ↓ ↓ ↓ | lv Long Beach {▲}
+†642 . ↓ †842 - †942 †1042 †1136 †1142 ↓ †1212p ↓ †112p †212p †242p †312p †342p - ↓ †442p †512p ↓ ↓ . . ↓ - ↓ †842p †912p ↓ †942p ↓ ↓ ↓ ↓ ↓ ↓ | San Pedro
+722 . ↓ 922 - 1022 1122 1154 1222p ↓ 1252p ↓ 154p 252p 322p 354p 422p - ↓ 522p 554p ↓ ↓ 746p 754p ↓ - ↓ 922p 954p ↓ 1052p ↓ ↓ ↓ ↓ ↓ ↓ | Redondo Beach
+. . ↓ . - . . 1239p . ↓ . ↓ 239p . . 439p . - ↓ . 639p ↓ ↓ 826p 839p ↓ - ↓ . 1039p ↓ . ↓ ↓ ↓ ↓ ↓ ↓ | ar Santa Monica {▲}
+---
+532 630 802 832 - 932 1002 1032 1102 1138 1202p 1232p 102p 137p 207p 237p 307p - 402p 432p 502p 532p 602p 632p 702p 732p - 802p 832p 902p 932p 1002p 1032p 1132p 1232 132 232 432 | lv Long Beach {▲}
+558 656 828 858 - 958 1028 1058 1128 1204p 1228p 1258p 128p 203p 233p 303p 333p - 428p 458p 528p 558p 628p 658p 728p 758p - 828p 858p 928p 958p 1028p 1058p 1158p 1258 158 258 458 | Lynwood
+608 706 838 908 - 1008 1038 1108 1138 1214p 1238p 108p 138p 213p 243p 313p 343p - 438p 508p 538p 603p 638p 708p 738p 803p - 838p 908p 938p 1003p 1038p 1108p 1208 108 208 308 508 | Huntington Park {▲}
+↓ ↓ ↓ ↓ 757 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 227p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 657p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | San Juan Capistrano
+↓ ↓ ↓ ↓ 833 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 303p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 733p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Santa Ana {▲}
+↓ ↓ ↓ ↓ 850 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 320p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 750p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Anaheim {▲}
+↓ ↓ ↓ ↓ 859 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 329p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 759p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Fullerton {▲}
+633 736 908 933 950 1033 1103 1133 1203p 1239p 103p 133p 203p 238p 308p 338p 413p 420p 508p 538p 608p 638p 708p 738p 803p 833p 850p 903p 933p 1003p 1033p 1103p 1133p 1233 133 233 333 533 | ar Los Angeles, Calif. {▲}
+
+[table 311A] SAN FRANCISCO-GUERNEVILLE-MONTE RIO
+at: 0.12 0.80 0.70 0.95
+date: 5-26-48
+cols: - - - - - - - - - - - - | - - - - - - - - - - - -
+days: Dly S Dly Dly Dly Dly x x Dly Dly Dly ♣ | Dly ◇ Dly Dly Dly Dly x x Dly Dly Dly S
+PM PM PM PM PM AM AM AM AM AM AM AM | ^ READ DOWN / READ UP | AM AM AM AM PM PM PM PM PM PM AM AM
+615p 415p 345p 315p 115p 1145 1115 900 815 645 545 1215 | lv San Francisco (7th) ar | 455 1012 1027 1112 142p 312p 312p 552p 612p 812p 112 250
+700p 500p 430p 400p 200p 1230p 1200p 945 900 730 630 100 | San Rafael | 408 930 945 1030 100p 230p 230p 510p 530p 730p 1230 205
+↓ 612p 542p 512p 312p 142p ↓ ↓ 1012 842 742 222 | ar Santa Rosa lv | 300 815 ↑ 915 1145 115p ↑ ↑ 514p 615p 1115p 105
+---
+↓ 645p 615p 520p 320p 150p ↓ ↓ 1015 850 750 ↓ | lv Santa Rosa ar | 220 740 ↑ 850 1140 100p ↑ ↑ 410p 605p 1105p 100
+806p 705p 635p 540p 340p 209p 110p 1058 1037 910 . 206 | Sebastopol | 206 718 830 830 1120 1240p 105p 350p 350p 545p 1045p 1245
+857p 752p . 627p 427p ↓ 158p 1143 1128 957 . . | Guerneville | . . . 746 1036 1156 1216p 306p 306p 501p 1001p 1204
+↓ ↓ . ↓ ↓ 231p ↓ ↓ ↓ ↓ . . | Occidental | . . . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ . 649p ↓ 238p ↓ ↓ ↓ ↓ . . | Camp Meeker | . . . ↑ ↑ ↑ ↑ ↑ 238p ↑ ↑ ↑
+910p 805p . 640p 440p 250p 210p 1155 1140 1010 . . | ar Monte Rio lv | . . . 730 1020 1140 1201p 250p 250p 445p 945p 1150p
+
+[table 312] SACRAMENTO-MARYSVILLE-COLUSA
+at: 0.70 0.80 0.88 0.96
+date: 6-15-48
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ DOWN / UP | AM PM PM
+710p 250p 1050? | lv Sacramento {▲} ar | 1015 545p 945p
+835p 420p 1220p | ar Marysville {▲} lv | 845 415p 815p
+---
+845p 530p? 1250p | lv Marysville {▲} ar | 840 405p 800p
+850p ? 1255p | Yuba City {▲} | 835 400p 750p
+908p 603p? 112p | Sutter | 817 342p 737p
+f f . | Tarke | f f f
+930p 625p 135p | Meridian {▲} | 755 320p 715p
+f f . | Sycamore Jct. | f f f
+945p 640p? 150p | ar Colusa, Cal. {▲} lv | 740 305p 700p
+
+[note] MISPRINT? Table 311A, fourth column read down: Camp Meeker 6 49 and then Monte Rio 6 40.
+[note] MISPRINT? Table 311A, the two right-hand columns read up are headed AM, but their bold figures from 9 45 (and 11 50) are PM.
+[note] MISPRINT? Table 311, No. 3651: leaves Long Beach 10 00 PM and is at San Pedro 9 42 PM (between Long Beach 10 00 and Redondo Beach 10 52).
+[note] Table 312, third column read down: the print is faded; Sacramento shows 0 50 with the first figure gone. Second column: the last figures of Marysville 5 3?, Yuba City 4??, Sutter 6?3 and Colusa 64? are faded.

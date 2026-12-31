@@ -1,0 +1,127 @@
+format: 2
+page: bus_0215
+printed: 211
+kind: timetable
+company: Pacific Greyhound Lines
+text: Tables 375-385
+
+[signs]
+# = ? not explained (inside times)
+‖ = ? not explained (inside times)
+♦ (two dots joined, like a small dumb-bell) = Via June Lake Loop.
+(PST) = Pacific Standard Time.
+(PDST) = Pacific Daylight Savings Time.
+▲ = ? not explained (printed before station names)
+ExS = Daily except Sunday.
+Sun = Sunday only.
+
+[table 375] Los Angeles-Portland
+at: 0.04 0.07 0.72 0.38
+date: 1948-06-15
+clock: Pacific; see (PST) and (PDST) beside stations
+cols: 3307 3305 3303 3301 | 3310 3306 3308 3304 3302
+days: Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+note 3305 = ♦ Via June Lake Loop. (sign at the head of the column)
+text: printed sideways on the page
+PM PM PM AM | ^ READ DOWN / Run Numbers / READ UP | AM PM PM PM AM
+745p 745p 230p 930 | lv Los Angeles, Calif. ar | 1145 205p 615p 910p 140
+817p 817p 302p 1002 | lv Hollywood lv | 1115 137p 545p 840p 110
+836p 836p 321p 1021 | lv No. Hollywood lv | 1056 118p 526p 821p 1251
+855p 855p 340p 1040 | lv San Fernando lv | 1037 100p 507p 802p 1232
+914p 914p 359p 1059 | lv Newhall lv | 1018 1242p 448p 743p 1213
+919p 919p 404p 1104 | lv Saugus lv | 1013 1237p 443p 738p 1208
+#932p #932p #417p 1117 | ar Andres lv | 1000 1225p 430p 725p 1155p
+---
+945p 945p 450p 1150 | lv Andres ar | #937 #1210p #417p #712p #1142p
+1013p 1013p 518p 1218p | lv Acton Jct. lv | 909 1143 349p 644p 1114p
+1029p 1029p 534p 1234p | lv Palmdale lv | 853 1128 333p 628p 1058p
+1043p 1043p 550p 1250p | lv Lancaster lv | 837 1112 317p 612p 1042p
+#1118p #1118p ‖630p #125p | ar Mojave lv | 800 1035 240p 535p 1005p
+1130p 1130p 715p 135p | lv Mojave ar | ‖725 #1020 #203p #520p #923p
+---
+1235 ↓ 820p 240p | ar Inyokern ar | 620 915 1258p 415p 818p
+1250 ↓ 835p 250p | ar N. O. T. S. lv | 605 900 1243p 400p 803p
+. ↓ 838p 258p | lv N. O. T. S. ar | 603 . 1240p . 800p
+. ↓ 853p 313p | lv Inyokern lv | 548 . 1228p . 748p
+---
+. 1230 . . | lv Homestead ar | . . . . .
+. #1255 #921p #341p | ar Littlelake lv | 520 . 1200p . 720p
+. 125 931p 351p | lv Littlelake ar | #500 . #1150 . #710p
+. 155 1001p 421p | lv Olancha lv | 430 . 1120 . 640p
+. 225 1031p 451p | ar Lone Pine lv | 400 . 1050 . 610p
+---
+. 229 1031p 452p | lv Lone Pine ar | 358 . 1048 . 608p
+. 251 1053p 515p | lv Independence lv | 336 . 1026 . 546p
+. 324 1126p 548p | lv Big Pine lv | 303 . 953 . 513p
+. #347 #1149p ‖611p | ar Bishop lv | 240 . 930 . 450p
+. 400 1201 645p | lv Bishop ar | #210 . ‖840 . #430p
+. 434 1234 719p | lv Rock Creek lv | 144 . 804 . 354p
+. 456 1256 741p | lv Casa Diablo lv | 112 . 742 . 332p
+. 523 123 808p | lv June Lake Jct. lv | 1245 . 715 . 305p
+. ‖618 #138 #823p | ar Leevining lv | 1230 . 700 . 210p
+. 705 153 838p | lv Leevining ar | #1217 . #647 . ‖130p
+. 735 223 918p | lv Bridgeport lv | 1137p . 607 . 1250p
+. #828 316 1011p | ar Coleville lv | 1044p . 514 . 1157
+. 845 316 1011p | lv Coleville ar | 1044p . 514 . 1157
+. 931 402 1057p | lv Gardnerville lv | #958p . #428 . #1113
+. 934 415 1100p | lv Minden lv | 945p . 415 . 1100
+. 957 428 #1123p | ar Carson City lv | 932p . 402 . 1047
+. 957 428 1133p | lv Carson City ar | 932p . 402 . 1047
+. 1045 ‖515 #1210 | ar Reno lv | 845p . 315 . 1000
+---
+. . 730 1230 | lv Reno ar | #800p . #250 . .
+. . #940 240 | ar Susanville lv | 550p . 1240 . .
+. . 955 255 | lv Susanville ar | #536p . #1226 . .
+. . 1117 417 | lv Ravendale lv | 417p . 1104p . .
+. . 1152 452 | lv Madeline lv | 340p . 1030p . .
+. . 1212p 512 | lv Likely lv | 320p . 1010p . .
+. . ‖1242p ‖542 | ar Alturas lv | 250p . 940p . .
+. . 130p 630 | lv Alturas ar | ‖206p . #906p . .
+. . 155p 655 | lv Canby lv | 141p . 841p . .
+. . 253p 753 | ar Stronghold lv | 1243p . 743p . .
+. . 253p 753 | lv Stronghold, Cal. ar | 1243p . 743p . .
+. . 301p 801 | lv Tule Lake (PDST) lv | 1235p . 735p . .
+. . 235p #735 | ar Klamath Falls (PST) lv | 1100 . 600p . .
+---
+. . 250p 750 | lv Klamath Falls ar | #1045 . ‖519p . .
+. . ‖545p #1022 | lv Cresdell Lodge lv | ‖825 . #300p . .
+. . #810p ‖105p | lv Eugene lv | #535 . ‖1245p . .
+. . #1010p #300p | lv Salem lv | #326 . #1031 . .
+. . 1140p 420p | ar Portland, Ore. (PST) lv | 145 . 900 . .
+[note] Table 375: Tule Lake is marked (PDST), Klamath Falls (PST). Homestead is served by run 3305 only.
+[note] Table 375, run 3306 up at Palmdale and Lancaster (1128, 1112): the hour 11 is printed bold, the minutes light; taken as a.m.
+
+[table 380] Fresno-Parlier-Reedley-Dinuba-Visalia-Tulare
+at: 0.73 0.08 0.97 0.38
+date: 1948-06-15
+clock: Pacific
+cols: 622 626 616 624 628 | 621 623 627 629 625 615
+days: ExS Dly Dly Dly ExS | ExS ExS Sun Dly ExS Dly
+text: printed sideways on the page
+PM PM AM AM AM | ^ READ DOWN / Run Numbers / READ UP | AM AM AM AM PM PM
+545p 440p 1120 925 700 | lv Fresno, Cal. {▲} ar | 840 920 1120 1120 110p 535p
+603p 458p 1138 943 718 | lv Fowler {▲} lv | 822 902 1102 1102 1252p 517p
+612p 507p 1147 952 727 | ar Selma {▲} lv | 813 853 1053 1054 1243p 507p
+---
+614p 509p 1149 954 729 | lv Selma {▲} ar | 812 ↑ 1052 1052 1242p 507p
+622p 517p 1202p 1002 737 | Parlier {▲} | 754 ↑ 1034 1034 1224p 449p
+634p 529p 1214p 1014 749 | Reedley {▲} | 742 ↑ 1022 1022 1212p 437p
+644p 539p 1230p 1024 801 | ar Dinuba {▲} lv | 730 ↑ 1010 1010 1201p 425p
+---
+. 545p 1235p . 803 | lv Dinuba {▲} ar | . ↑ 1007 1007 . 422p
+. 557p 1247p . 815 | Orosi | . ↑ 956 956 . 411p
+. 601p 1251p . 819 | Cutler | . ↑ 952 952 . 407p
+. 616p 106p . 831 | Yettem | . ↑ 939 939 . 354p
+. 625p 115p . 840 | ar Visalia {▲} lv | . 805 930 930 . 345p
+. 650p . . . | ar Tulare, Cal. {▲} lv | . 740 905 . . .
+
+[note] 385. SHASTA DAM and SHASTA LAKE in the Shasta-Cascade Wonderland. Tours operate twice daily, May 15th to Sept. 30th, from Redding Greyhound Station 9:00 a.m. and 12:30 p.m., returning 12:30 p.m. and 4:30 p.m. Fare $4.50 plus tax, includes Bus to and from Shasta Dam and 40-mile Cruise on Shasta Lake. Shasta Lake Gray Lines, Redding, California. (Large advertisement.)
+
+[table said] 385 Redding-Shasta Dam and Shasta Lake tours
+from: note
+at: 0.05 0.40 0.96 0.80
+company: Shasta Lake Gray Lines
+cols: - -
+kind #1,#2 = Bus
+900 1230p | lv Redding Greyhound Station
+1230p 430p | ar Redding Greyhound Station {returning}

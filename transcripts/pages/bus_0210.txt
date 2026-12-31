@@ -1,0 +1,162 @@
+format: 2
+page: bus_0210
+printed: 206
+kind: timetable
+company: Pacific Greyhound Lines
+
+[signs]
+◇ (diamond, in the place of Dly at the head of a column) = ? not explained
+S H (in the place of Dly, column 3710) = ? not explained
+● (before AM or PM at the head of a column) = ? not explained
+♟ (small pawn or bell, between hour and minutes or before f) = ? not explained
+f = ? not explained
+# (between hour and minutes) = ? not explained
+OC (in column 3720 at Saranap) = ? not explained
+▲ (before a station) = ? not explained
+↓ (long arrow down a column) = ? not explained
+↷ (bent arrow) = ? not explained
+↑ (long arrow up a column) = ? not explained
+
+[table 344] San Francisco-Oakland-Berkeley-Lafayette-Walnut Creek-Concord-Martinez-Port Chicago-Pittsburg-Antioch-Brentwood-Byron-Stockton
+at: 0.03 0.10 0.95 0.56
+date: 6-15-48
+reads: down
+cols: | 3700 3784 3702 3704 3706 570 3688 3708 3710 3712 572 3714 3788 3716 584 3718 3720 3690 3790 3722 3724 3726 3792 576 3728 3692 3730 3732 3734 3794 3736 3698
+days: | Dly ◇ Dly Dly Dly Dly ◇ Dly S_H Dly Dly Dly Dly Dly Dly Dly Dly ◇ Dly Dly Dly Dly Dly Dly Dly ◇ Dly Dly Dly Dly Dly Dly
+note 3712,572,584,576,3732 = Via Willow Pass (printed sideways)
+note 3724 = (long arrow only)
+note 3728 = Via Donovan Road (printed sideways)
+note 3794 = A bent arrow leads from 5 43 at Antioch to column 3698, 5 51 and after
+| ^ | AM AM AM AM AM ●AM AM AM AM AM AM AM ●AM AM AM AM AM PM ●AM PM PM PM ●PM PM PM PM PM PM PM ●PM PM PM
+| lv San Francisco (5th St.) {▲} | . . . . . . . . . . 850 . . . 1000 . . . . . . . . 130p . . . . . . . .
+| lv San Francisco (7th St.) {▲} | 540 . 610 640 710 730 . 810 . 840 900 910 935 940 1010 1040 1110 . 1135 1210p 1240p 110p 130p 140p 140p . 210p 240p 310p 330p 340p .
+| ar Oakland Depot {▲} | 605 . 635 705 735 . . 835 . 905 925 935 . 1005 1035 1105 1135 . . 1235p 105p 135p . 205p 205p . 235p 305p 335p . 405p .
+| lv Oakland Depot {▲} | 610 550 640 710 740 ♟715 840 840 . 910 930 940 ♟915 1010 1040 1110 1140 . ♟1115 1240p 110p 140p ♟115p 210p 210p . 240p 310p 340p ♟315p 410p .
+= Oakland
+| lv 20th & Broadway {Oakland} | f ↓ f f f ↓ f f . f f f ↓ f f f f . ↓ f f f ↓ f f . f f f ↓ f .
+| lv 38th & Broadway {Oakland} | f ↓ f f f ↓ f f . f f f ↓ f f f f . ↓ f f f ↓ f f . f f f ↓ f .
+| lv College & Broadway {Oakland} | f ↓ f f f ↓ f f . f f f ↓ f f f f . ↓ f f f ↓ f f . f f f ↓ f .
+| ar Berkeley {▲} | . ↓ . . . ↓ . . . . . . ↓ . . . . . ↓ . . . ↓ . . . . . . ↓ . .
+---
+| lv Berkeley {▲} | . ↓ . . . ↓ . . . . . . ↓ . . . . . ↓ . . . ↓ . . . . . . . . .
+| lv East Portal | 626 ↓ 656 726 756 ↓ 856 856 . 926 946 956 ↓ 1026 1056 1126 1156 . ↓ 1256p 126p 156p ↓ 226p 226p . 256p 326p 356p ♟330p 426p .
+| lv Orinda Corners | 631 ↓ 701 731 801 ↓ 901 901 . 931 951 1001 ↓ 1031 1101 1131 1201p ↷ ↓ 101p 131p 201p ↓ 231p 231p ↷ 301p 331p 401p ↓ 431p .
+| lv Lafayette {▲} | 639 ↓ 709 739 809 ↓ 909 909 . 939 959 1009 ↓ 1039 1109 1139 1209p 1215p ↓ 109p 139p 209p ↓ 239p 239p 245p 309p 339p 409p ↓ 439p .
+| lv Acalanes Jct. | 642 ↓ 712 742 812 ↓ 912 912 . 942 1002 1012 ↓ 1042 1112 1142 1212p 1217p ↓ 112p 142p 212p ↓ 242p 242p 247p 312p 342p 412p ↓ 442p .
+| lv Saranap | . ↓ . . . ↓ ↓ . . . . . ↓ . . . OC ↓ ↓ . . . ↓ . . ↓ . . . ↓ . .
+| ar Walnut Creek {▲} | 646 ↓ 716 746 816 ↓ ↓ 916 ↷ 946 1006 1016 ↓ 1046 1116 1146 1216p ↓ ↓ 116p 146p 216p ↓ 246p 246p ↓ 316p 346p 416p ↓ 446p .
+---
+| lv Walnut Creek {▲} | 648 ↓ 718 748 818 ↓ ↓ 918 918 948 1008 1018 ↓ 1048 1118 1148 1218p ↓ ↓ 118p 148p 218p ↓ 248p 248p ↓ 318p 348p 418p ↓ 448p .
+---
+| lv Alamo | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 935 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ .
+| ar Danville {▲} | ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 940 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ .
+---
+| lv Monument | 654 ↓ 724 754 824 ↓ ↓ 924 . 954 1014 1024 ↓ 1054 1124 1154 1224p ↓ ↓ 124p 154p 224p ↓ 254p 254p ↓ 324p 354p 424p ↓ 454p .
+| ar Concord {▲} | 700 ↓ 730 800 830 ↓ ↓ 930 . 1000 #1020 1030 ↓ 1100 1130 1200p 1230p ↓ ↓ 130p 200p 230p ↓ 300p 300p ↓ 330p 400p 430p ↓ 500p .
+---
+| lv Concord {▲} | 703 ↓ 733 803 833 ↓ ↓ 933 . 1003 1030 1033 ↓ 1103 1133 1203p 1233p ↓ ↓ 133p 203p 233p ↓ 303p 303p ↓ 333p 403p 433p ↓ 503p .
+| lv Clyde | 709 ↓ 739 809 839 ↓ ↓ 939 . ↓ ↓ 1039 ↓ 1109 ↓ 1209p 1239p ↓ ↓ 139p ↓ 239p ↓ ↓ ↓ ↓ 339p ↓ 439p ↓ 509p .
+| ar Pt. Chicago {▲} | 714 ↓ 744 814 844 ↓ ↓ 944 . ↓ ↓ 1044 ↓ 1114 ↓ 1214p 1244p ↓ ↓ 144p ↓ 244p ↓ ↓ ↓ ↓ 344p ↓ 444p ↓ 514p .
+---
+| lv West Berkeley | ↓ 600 ↓ ↓ ↓ ♟730 ↓ ↓ . ↓ ↓ ↓ ♟930 ↓ ↓ ↓ ↓ ↓ ♟1130 ↓ ↓ ↓ ♟130p ↓ ↓ ↓ ↓ ↓ ↓ ♟335p ↓ .
+| lv Albany {▲} | ↓ 604 ↓ ↓ ↓ ♟734 ↓ ↓ . ↓ ↓ ↓ ♟934 ↓ ↓ ↓ ↓ ↓ ♟1134 ↓ ↓ ↓ ♟134p ↓ ↓ ↓ ↓ ↓ ↓ ♟339p ↓ .
+| lv El Cerrito {▲} | ↓ f ↓ ↓ ↓ ♟f ↓ ↓ . ↓ ↓ ↓ ♟f ↓ ↓ ↓ ↓ ↓ ♟f ↓ ↓ ↓ ♟f ↓ ↓ ↓ ↓ ↓ ↓ ♟f ↓ .
+| lv Richmond (23rd & McD.) {▲} | ↓ 620 ↓ ↓ ↓ 810 ↓ ↓ . ↓ ↓ ↓ 1010 ↓ ↓ ↓ ↓ ↓ 1210p ↓ ↓ ↓ 210p ↓ ↓ ↓ ↓ ↓ ↓ 405p ↓ .
+| lv Pinole {▲} | ↓ 631 ↓ ↓ ↓ 827 ↓ ↓ . ↓ ↓ ↓ 1027 ↓ ↓ ↓ ↓ ↓ 1227p ↓ ↓ ↓ 227p ↓ ↓ ↓ ↓ ↓ ↓ 425p ↓ .
+| ar Martinez {▲} | ↓ 656 ↓ ↓ ↓ 852 935 ↓ . ↓ ↓ ↓ 1052 ↓ ↓ ↓ ↓ 1240p 1252p ↓ ↓ ↓ 252p ↓ ↓ 310p ↓ ↓ ↓ 450p ↓ .
+| lv Martinez {▲} | ↓ 700 ↓ ↓ ↓ 855 . ↓ . ↓ ↓ ↓ 1055 ↓ ↓ ↓ ↓ . 1255p ↓ ↓ ↓ 255p ↓ ↓ . ↓ ↓ ↓ 453p ↓ .
+| lv Shell Refinery | ↓ f ↓ ↓ ↓ f . ↓ . ↓ ↓ ↓ f ↓ ↓ ↓ ↓ . f ↓ ↓ ↓ f ↓ ↓ . ↓ ↓ ↓ f ↓ .
+| lv Avon | ↓ 710 ↓ ↓ ↓ 905 . ↓ . ↓ ↓ ↓ 1105 ↓ ↓ ↓ ↓ . 105p ↓ ↓ ↓ 305p ↓ ↓ . ↓ ↓ ↓ 503p ↓ .
+| ar Pt. Chicago {▲} | ↓ 720 ↓ ↓ ↓ 915 . ↓ . ↓ ↓ ↓ 1115 ↓ ↓ ↓ ↓ . 115p ↓ ↓ ↓ 315p ↓ ↓ . ↓ ↓ ↓ 513p ↓ .
+---
+| lv Pt. Chicago {▲} | 715 721 745 815 845 915 . 945 . ↓ ↓ 1045 1115 1115 ↓ 1215p 1245p . 115p 145p ↓ 245p 315p ↓ ↓ . 345p ↓ 445p 513p 515p .
+| lv Nichols | 720 726 750 820 850 920 . 950 . ↓ ↓ 1050 1120 1120 ↓ 1220p 1250p . 120p 150p ↓ 250p 320p ↓ ↓ . 350p ↓ 450p 518p 520p .
+| lv Bella Vista {▲} | 725 731 755 825 855 925 . 955 . 1020 ↓ 1055 1125 1125 1150 1225p 1255p . 125p 155p 220p 255p 325p 320p ↓ . 355p 420p 455p 523p 526p .
+| ar Pittsburg {▲} | 730 736 800 830 900 930 . 1000 . 1025 ↓ 1101 1130 1130 #1155 1230p 100p . 130p 200p 225p 300p 330p 328p 325p . 400p 425p 500p 528p 530p ↷
+---
+| lv Pittsburg {▲} | . 740 . 835 905 935 . 1005 . 1030 ↓ 1105 1135 1135 1200p 1235p 105p . 135p 205p 230p 305p 335p 335p . . 405p 430p 505p 533p . 540p
+---
+| ar Camp Stoneman {▲} | . . . . 915 . . 1015 . . ↓ 1115 . 1145 . . 115p . . 215p . 315p . . . . 415p . 515p . . .
+---
+| ar Antioch {▲} | . 750 . 845 . 945 . . . 1040 ↓ . 1145 . 1210p 1245p . . 145p . 240p . 345p #345p . . . 440p . 543p . 550p
+| lv Antioch {▲} | . 755 . . . 956 . . . . ↓ . . . 1220p . . . . . . . . 356p . . . . . . . 551p
+| lv Oakley {▲} | . 809 . . . 1010 . . . . ↓ . . . 1236p . . . . . . . . 410p . . . . . . . 605p
+| lv Brentwood {▲} | . 819 . . . 1020 . . . . ↓ . . . 1246p . . . . . . . . 420p . . . . . . . 615p
+---
+| lv Clayton | . . . . . ↓ . . . . 1038 . . . ↓ . . . . . . . . ↓ . . . . . . . ↓
+| lv Marsh Creek Park | . . . . . ↓ . . . . 1046 . . . ↓ . . . . . . . . ↓ . . . . . . . ↓
+| lv Byron | . . . . . 1035 . . . . 1104 . . . 1259p . . . . . . . . 435p . . . . . . . 630p
+---
+| lv Borden Jct. | . . . . . 1039 . . . . 1108 . . . 103p . . . . . . . . 439p . . . . . . . 634p
+| lv Holt Jct. | . . . . . 1056 . . . . 1125 . . . 121p . . . . . . . . 456p . . . . . . . 651p
+| ar Stockton {▲} | . . . . . 1110 . . . . 1140 . . . 135p . . . . . . . . 510p . . . . . . . 705p
+| ar Lodi {▲} | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+---
+| Run Numbers | . . . . . [190] . . . . [341] . . . [315] . . . . . . . . [118] . . . . . . . [319]
+---
+| lv Stockton {▲} | . . . . . 1140 . . . . 1205p . . . 225p . . . . . . . . 520p . . . . . . . 740p
+| ar Fresno {▲} | . . . . . 350p . . . . 415p . . . 625p . . . . . . . . 930p . . . . . . . 1200
+| ar Bakersfield {▲} | . . . . . 715p . . . . 745p . . . 1005p . . . . . . . . 1255 . . . . . . . 325
+| ar Los Angeles | . . . . . . . . . . 1201p . . . 155 . . . . . . . . 445 . . . . . . . 7?
+
+[table 345] Santa Cruz-Felton-Boulder Creek
+at: 0.03 0.57 0.59 0.85
+date: 6-15-48
+reads: down, up on the right
+cols: - - - - - - - - - - | - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM PM PM PM AM AM | ^ | AM AM AM AM PM PM PM PM PM PM
+1100p . 730p 600p 430p 245p 320p 100p 945 800 | lv Santa Cruz, Cal. ar | 740 930 1002 1140 235p 420p 600p 720p . 1035p
+↓ . ↓ f ↓ ↓ f ↓ ↓ f | Rincon | ↑ ↑ f ↑ ↑ f ↑ f . ↑
+↓ . ↓ f ↓ ↓ f ↓ ↓ f | Toll House | ↑ ↑ f ↑ ↑ f ↑ f . ↑
+↓ . ↓ f ↓ ↓ f ↓ ↓ f | Big Trees Entrance | ↑ ↑ f ↑ ↑ f ↑ f . ↑
+↓ . ↓ 615p ↓ ↓ 342p ↓ ↓ 822 | Big Trees Co. Grove | ↑ ↑ 947 ↑ ↑ 358p ↑ 700p . ↑
+↓ . ↓ f ↓ ↓ f ↓ ↓ f | Big Trees Entrance | ↑ ↑ f ↑ ↑ f ↑ f . ↑
+↓ . ↓ 626p ↓ ↓ 346p ↓ ↓ 826 | Felton | ↑ ↑ 943 ↑ ↑ 354p ↑ 656p . ↑
+↓ . ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Mt. Hermon | ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ . ↑
+1114p . 744p ↓ 444p 259p ↓ 114p 1000 ↓ | Camp Evers lv | 725 915 ↑ 1125 220p ↑ 545p ↑ . 1020p
+---
+1115p 900p 745p ↓ 445p 300p ↓ 115p 1005 ↓ | lv Camp Evers ar | 724 914 ↑ 1124 219p ↑ 544p ↑ 834p 1019p
+1121p 905p 750p ↓ 451p 306p ↓ 121p 1011 ↓ | Mt. Hermon | 718 908 ↑ 1118 213p ↑ 538p ↑ 829p 1013p
+1125p 908p 753p 620p 455p 310p ↓ 125p 1015 826 | Felton | 714 904 ↑ 1114 209p 354p 534p 656p 826p 1009p
+1131p 913p 758p 625p 501p 316p 352p 131p 1021 832 | Ben Lomond | 708 858 938 1108 203p 348p 528p 651p 821p 1003p
+1137p 918p 803p 630p 507p 322p 358p 137p 1027 838 | Brookdale | 702 852 933 1102 157p 342p 522p 646p 816p 957p
+1145p 925p 810p 640p 515p 330p 405p 145p 1035 845 | ar Boulder Creek lv | 655 845 927 1055 150p 335p 515p 640p 810p 950p
+
+[table 347] Santa Barbara-Santa Paula-Los Angeles
+at: 0.60 0.58 0.95 0.83
+date: 6-15-48
+reads: down, up on the right
+cols: 8 3422 3410 3400 | 3405 9 3421 3433
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ | PM PM PM PM
+530p 130p 1030 645 | 0 lv Santa Barbara ar | 1212p 217p 547p 948p
+542p 142p 1042 657 | 6 Summerland | 1158 203p 533p 936p
+549p 149p 1049 704 | 11 Carpinteria | 1151 156p 526p 929p
+614p 214p 1114 729 | 26 ar Ventura lv | 1126 131p 501p 904p
+---
+630p 215p 1115 730 | 0 lv Ventura ar | 1100 110p 455p 855p
+648p ↓ ↓ ↓ | 17 Saticoy | 1042 ↑ ↑ ↑
+651p 230p 1230p 745 | 18 ar Saticoy Jct. lv | 1039 1255p 439p 839p
+---
+651p 230p 1130 745 | 34 lv Saticoy Jct. ar | 1039 1255p 439p 839p
+704p 243p 1143 758 | 40 Santa Paula P.G.D. | 1028 1244p 428p 828p
+722p 301p 1201p 816 | 50 Fillmore | 1008 1224p 408p 808p
+736p 315p 1215p 830 | 57 Piru | 954 1210p 354p 754p
+755p #335p #1235p #849 | 68 ar Newhall Ranch lv | 935 1151 335p 735p
+805p 345p 1250p 859 | 68 lv Newhall Ranch {#} ar | 922 1141 322p 722p
+812p 352p 1257p 906 | 73 ar Saugus lv | 915 1134 315p 715p
+812p 352p 1257p 906 | 73 lv Saugus ar | 915 1134 315p 715p
+815p . . . | 73 Saugus S.P. Sta. | 912 . . .
+822p 357p 102p 911 | 75 Newhall | 905 1129 310p 710p
+839p 416p 121p 928 | 85 San Fernando | 848 1112 253p 653p
+854p . 147p ↓ | 95 Burbank | 822 . 227p 627p
+910p . 200p ↓ | 99 Glendale | 810 . 215p 615p
+↓ 435p ↓ 947 | 94 North Hollywood | ↑ 1053 ↑ ↑
+↓ 453p ↓ 1005 | 100 ar Hollywood lv | ↑ 1035 ↑ ↑
+↓ 455p ↓ 1010 | 100 lv Hollywood ar | ↑ 1030 ↑ ↑
+940p 525p 230p 1040 | 108 ar Los Angeles (6 St.) lv | 740 1000 145p 545p
+
+[note] MISPRINT? Table 344, No. 572 (341) at Los Angeles: 12 01 is printed bold (PM) after Bakersfield 745 PM; meant 1201 AM.
+[note] Table 344, column 3698 at Los Angeles: the figure is cut off at the edge of the page, only 7 is printed.
+[note] MISPRINT? Table 347, No. 3410 at Saticoy Jct.: arrival printed 1230 PM, departure 1130 AM, after Ventura 1115 AM; the arrival is surely meant 1130 AM.

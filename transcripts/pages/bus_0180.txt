@@ -1,0 +1,151 @@
+format: 2
+page: bus_0180
+printed: 176
+kind: timetable
+company: Southeastern Greyhound Lines
+text: Tables 259-260
+
+[signs]
+SM = Sundays and Mondays only.
+ExS = Daily except Sunday.
+(27) = Dixie Greyhound Lines.
+(92) = Southern Limited, Inc.
+(94) = Teche Greyhound Lines.
+● = Change buses.
+A = For complete service between Nashville and Columbia see table 242.
+▲ = Agency stations to which baggage may be checked.
+‖ = Meal stop.
+# = Rest stop.
+f = ? not explained
+277 = ? not explained (beside the brace Springfield to Nashville, presumably table 277)
+▬ (heavy bar across a column) = ? not explained
+
+[note] MISPRINT? table 259, last column read upwards: St. Louis printed 7 35 bold (PM), after Evansville 2 30 AM; surely 7 35 AM.
+[note] MISPRINT? table 260, fourth column read upwards: Brentwood printed 3 14 PM between Franklin 3 58 and Nashville 4 30; surely 4 14.
+
+[table 259] Evansville-Henderson-Hopkinsville-Springfield-Clarksville-Nashville
+at: 0.06 0.06 0.96 0.355
+date: 1948-05-26
+clock: Central to Chattanooga; Eastern from Atlanta
+cols: - - - - - - - - - - - | - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #13 = Heavy bar beside Nortonville, then "Dly AM" printed above the Hopkinsville departure.
+note #14 = Heavy bars beside Madisonville and Nortonville, then "ExS AM" printed above the Hopkinsville departure.
+AM PM PM AM AM PM PM PM AM PM PM | ^ SOUTHBOUND-READ DOWN] [NORTHBOUND-READ UP | PM AM AM PM PM PM PM PM AM AM AM
+845 . . . . 1110p 810p 810p . 110p 110p | lv Chicago, Ill. (CT) (92) ar | 600p . . 1015p 1015p . . . 600 . 1150
+635p . . . . 840 545 545 . 1050p 1050p | ar Evansville, Ind. (92) lv | 830 . . 100p 100p . . . 900p . 230
+---
+1210p . . 700 . . 1245 1245 . 630p 630p | lv St. Louis, Mo. (CT) (27) ar | 1210p . . 640p 640p . 1100p . . 535 735p
+555p . . 1235p . . 615 615 . 1159p 1159p | ar Evansville, Ind. (27) lv | 630 . . 100p 100p . 530p . . 1230 230
+---
+700p 415p 415p 200p 1130 930 630 630 345 1230 1230 | 0 lv Evansville, Ind. {▲} (CT) ar | 535 . 658 1038 1240p 218p 415p 719p 847p 1105p 211
+722p f 439p 224p 1154 954 654 654 406 1251 1251 | 11 lv Henderson, Ky. {▲} lv | 511 . 634 1013 1214p 154p 351p 654p 824p 1042p 146
+748p f 508p 252p 1222p 1022 720 720 431 116 116 | 27 lv Poole {▲} lv | 446 . 606 945 1146 126p 323p 626p 756p 1017p 121
+805p f 526p 310p 1240p 1040 737 737 446 131 131 | 37 lv Dixon {▲} lv | 430 . 548 927 1128 108p 305p 608p 738p 1001p 106
+822p f 544p 328p 1258p 1058 754 754 501 146 146 | 47 lv Providence {▲} lv | 413 . 530 909 1110 1250p 247p 550p 720p 945p 1250
+#852p 610p 614p #358p #130p #1130 824 824 530 215 215 | 65 ar Madisonville {▲} lv | 345 . 500 839 1040 1220p 215p 520p 650p 915p 1220
+905p 630p . 410p 145p 1150 839 839 545 . 230 | 65 lv Madisonville {▲} ar | 332 . ▬ 823 1026 1200p 200p 510p 630p 900p 1206
+914p 640p . 420p 154p 1159 849 849 555 . 238 | 69 lv Earlington {▲} lv | 323 . . 813 1016 1150 150p 500p 620p 850p 1158p
+924p 651p . 431p 205p 1210p 900 900 606 . 249 | 76 lv Nortonville {▲} lv | 312 . ▬ 802 1005 1138 138p 448p 608p 838p 1147p
+942p 710p . 450p 224p 1229p 918 918 624 . 306 | 87 lv Crofton {▲} lv | 254 . . 744 945 1118 118p 428p 548p 818p 1130p
+1003p 733p . #513p 247p #1252p 939 939 645 . 325 | 100 ar Hopkinsville {▲} lv | 235 225 . 722 922 1055 1255p 405p 525p 755p 1107p
+1003p 735p . 515p 253p 100p 940 940 647 . 325 | 100 lv Hopkinsville {▲} ar | 233 205 714 722 920 1050 1250p 350p 520p #750p 1107p
+↓ ↓ . 540p ↓ ↓ ↓ 1005 ↓ . ↓ | lv Camp Campbell, Ky. {▲} lv | ↑ 131 644 656 ↑ ↑ ↑ ↑ ↑ ↑ 1037p
+↓ ↓ . 600p ↓ ↓ ↓ 1025 ↓ . ↓ | lv Clarksville, Tenn. {▲} lv | ↑ ↑ 619 635 ↑ ↑ ↑ ↑ ↑ ↑ 1015p
+↓ ↓ . 633p ↓ ↓ ↓ f ↓ . ↓ | lv Pleasant View {▲} lv | ↑ 1255 545 601 ↑ ↑ ↑ ↑ ↑ ↑ 943p
+↓ ↓ . ↓ ↓ ↓ ↓ ↓ ↓ . ↓ | lv Germantown lv | ↑ f 520 ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ . f ↓ ↓ ↓ f ↓ . ↓ | lv Bordeaux, Tenn. lv | ↑ ↑ f f ↑ ↑ ↑ ↑ ↑ ↑ f
+1018p 751p . ↓ 311p 118p 957 ↓ 704 . 341 | 110 lv Pembroke, Ky. {▲} lv | 214 ↑ ↑ ↑ 902 1032 1232p 332p 502p 732p ↑
+1027p 800p . ↓ 321p 128p 1007 ↓ 714 . 350 | 116 lv Trenton {▲} lv | 205 ↑ ↑ ↑ 851 1021 1221p 321p 451p 721p ↑
+1039p 813p . ↓ 334p 141p 1020 ↓ 727 . 403 | 124 lv Guthrie, Ky. {▲} lv | 152 ↑ ↑ ↑ 837 1007 1207p 307p 437p 707p ↑
+1051p 826p . ↓ 347p 154p 1033 ↓ 740 . 416 | 132 lv Adams, Tenn. {▲} lv | 140 ↑ ↑ ↑ 823 953 1153 253p 423p 653p ↑
+1112p 848p . ↓ 410p 217p 1056 ↓ 803 . 437 | 145 lv Springfield {▲} {277} lv | 120 ↑ ↑ ↑ 800 930 1130 230p 400p 630p ↑
+1122p 858p . ↓ 423p 230p 1108 ↓ 816 . 450 | 153 lv Green Brier {▲} {277} lv | 107 ↑ ↑ ↑ 745 915 1115 215p 345p 615p ↑
+1126p 903p . ↓ 428p 235p 1113 ↓ 821 . 455 | 156 lv Ridgetop {▲} {277} lv | 102 ↑ ↑ ↑ 740 910 1110 210p 340p 610p ↑
+1134p 913p . ↓ 438p 245p 1122 ↓ 835 . 510 | 162 lv Goodlettsville {▲} {277} lv | 1252 1245 ↑ ↑ 730 900 1100 200p 330p 600p ↑
+1159p 938p . 718p 508p 312p 1147 1140 858 . 535 | 175 ar Nashville, Tenn. {▲} (CT) {277} lv | 1230 . 500 515 700 830 1030 130p 300p 530p 900p
+---
+1215 1000p . 800p 530p . 215p 1215p 930 . 600 | lv Nashville, Tenn. {▲} (CT) ar | 1218 . . 245 612 . 930 1205p 230p 443p 845p
+445 230 . 1230 1000p . 645p 445p 215p . 1030 | ar Chattanooga, Tenn. {▲} (CT) lv | 800p . . 1030p 145 . 500 730 1000 1215p 415p
+500 230 . 1245 1030p . 700p 500p 300p . 1045 | lv Chattanooga, Tenn. {▲} (CT) ar | 752p . . 933p 140 . 440 518 933 1137 348p
+1022 727 . 610 359 . 1225 1044p 825p . 429p | ar Atlanta, Ga. {▲} (ET) lv | 430p . . 630p 1015p . 115 215 630 845 1245p
+142p 1127 . 928 800 . 345 201 1157p . 745p | ar Macon, Ga. {▲} (ET) lv | 100p . . 300p 700p . 1000p 1100p 300 530 915
+1000p 819p . 530p 434p . 1219p 1015 838 . 415 | ar Jacksonville, Fla. {▲} (ET) lv | 300 . . 700 1030 . 100p 300p 730p 900p 1245
+
+[table 260] Nashville-Columbia-Florence-Tuscaloosa-Mobile-Pensacola-New Orleans
+at: 0.06 0.36 0.96 0.82
+date: 1948-05-26
+clock: Central
+cols: - - - - - - - - - - - - - - - | - - - - - - - - - - - - - -
+days: Dly ExS Dly Dly Dly Dly Dly Dly Dly - Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS -
+note #2 = Changes of days inside the column: heavy bars beside Columbia and Happy Hollow, then "Dly PM" from Florence; heavy bars beside Hackleburg and Demopolis, then "ExS AM" above the Thomasville time.
+note #3 = Heavy bars beside Columbia and Happy Hollow, then "ExS PM" from Florence; lower down "Dly AM" above the Thomasville time.
+note #4,#6 = Lower down "Dly" printed above the Thomasville time (column 4 AM, column 6 PM).
+note #7 = "Dly PM" printed above the Tuscaloosa departure.
+note #8,#9,#10,#14 = "Dly PM" printed above the Thomasville time (column 9: no new heading).
+note #11 = "Dly PM" printed above the Tuscaloosa departure.
+note #20 = Heavy bars beside Florence and St. Florian and "ExS AM" above the Florence time (read upwards); "Dly PM" above the Tuscaloosa time.
+note #19 = "Dly AM" printed above the Tuscaloosa arrival side.
+note #16 = "ExS PM" printed above the Thomasville time, below a heavy bar (this is the first column read upwards).
+note #28 = Heavy bars beside Columbia, Happy Hollow and Demopolis, "Dly AM" above the Florence time and "Dly PM" above the Thomasville time.
+note #29 = "Dly AM" printed above the Thomasville time.
+PM PM PM PM PM AM PM PM AM . AM AM AM AM AM | ^ READ DOWN] [READ UP | AM AM PM PM PM PM PM PM PM PM PM PM AM .
+530p 430p 345p 230p 1230p 930 . . 700 . . . . . . | 0 lv Nashville, Tenn. {▲} (CT) ar | 1045 . 213p 430p 620p 750p . 1015p . . . . 640 .
+546p 445p 400p 246p 1246p 946 . . 716 . . . . . . | 9 lv Brentwood {▲} {A} lv | 1029 . 157p 314p 605p 734p . 1000p . . . . 625 .
+602p 500p 415p 302p 102p 1002 . . 732 . . . . . . | 18 lv Franklin {▲} {A} lv | 1013 . 141p 358p 550p 718p . 945p . . . . 610 .
+626p 520p 435p 326p 126p 1026 . . 756 . . . . . . | 31 lv Spring Hill {▲} {A} lv | 949 . 117p 334p 530p 654p . 923p . . . . 550 .
+633p 527p 442p 333p 133p 1033 . . 803 . . . . . . | 35 lv Neapolis {A} lv | 942 . 110p 327p 523p 647p . 917p . . . . 543 .
+645p 540p 455p 345p 145p 1045 . . 815 . . . . . . | 42 ar Columbia {▲} {A} lv | 930 . 1258p 315p 510p 635p . 905p . . . . 530 .
+648p ▬ ▬ 348p 148p 1050 . . 818 . . . . . . | 42 lv Columbia {▲} ar | 927 . 1255p 312p ▬ 630p . 904p . . . . ▬ .
+701p . . 401p 201p 1103 . . 831 . . . . . . | 49 lv Ashwood Lane lv | 914 . 1242p 259p . 617p . 853p . . . . . .
+709p . . 409p 209p 1111 . . 839 . . . . . . | 53 lv Mt. Pleasant {▲} lv | 906 . 1234p 251p . 609p . 846p . . . . . .
+740p . . 440p 240p 1142 . . 910 . . . . . . | 70 lv Etheridge Lane lv | 835 . 1203p 220p . 538p . 818p . . . . . .
+#751p . . #451p #251p ‖1151 . . #921 . . . . . . | 76 ar Lawrenceburg {▲} lv | 824 . 1152 209p . 527p . 807p . . . . . .
+803p . . 503p 303p 1210p . . 935 . . . . . . | 76 lv Lawrenceburg {▲} ar | #812 . ‖1127 #157p . 513p . #755p . . . . . .
+826p . . 526p 326p 1233p . . 958 . . . . . . | 89 lv Loretto {▲} lv | 749 . 1104 134p . 450p . 732p . . . . . .
+835p . . 535p 335p 1242p . . 1007 . . . . . . | 94 lv St. Joseph, Tenn. {▲} lv | 740 . 1055 125p . 441p . 723p . . . . . .
+844p . . 544p 344p 1251p . . 1016 . . . . . . | 99 lv Greenhill, Ala. {▲} lv | 731 . 1046 116p . 432p . 714p . . . . . .
+854p ▬ ▬ 554p 354p 101p . . 1026 . . . . . . | 105 lv Happy Hollow lv | 721 . 1036 106p ▬ 422p . 703p . . . . ▬ .
+901p . . 601p 401p 108p . . 1033 . . . . . . | 109 lv St. Florian lv | 714 . 1029 1259p . 415p . 656p . . . . . .
+915p . . 615p 415p 122p . . 1047 . . . . . . | 115 ar Florence {▲} lv | 700 . 1015 1245p . 400p . 645p . . . . . .
+. 700p 415p ▬ 430p 330p 1201 . 1100 . 1000 715 630 500 . | 115 lv Florence {▲} ar | . 939 1000 ▬ 800 239p 539p 614p 739p 1014p 939p . 109 .
+. 710p 425p . 437p 340p 1211 . 1107 . 1010 725 637 510 . | 119 lv Sheffield {▲} lv | . 929 948 . 748 229p 529p 607p 729p 1007p 929p . 1259 .
+. 715p 430p . 444p 345p 1216 . 1114 . 1015 730 644 515 . | 121 lv Tuscumbia {▲} lv | . 924 943 . 743 224p 524p 600p 724p 1000p 924p . 1254 .
+. 745p 500p . 514p 415p 1246 . 1146 . 1045 800 714 545 . | 139 lv Russellville {▲} lv | . 854 913 . 708 154p 454p 530p 654p 930p 854p . 1224 .
+. 808p 523p . 534p 438p 109 . 1210p . 1108 823 734 608 . | 151 lv Phil Campbell {▲} lv | . 831 849 . 653 131p 431p 510p 631p 910p 831p . 1201 .
+. ▬ ▬ . 551p ▬ ▬ . 1225p . ▬ ▬ 751 ▬ . | 161 lv Hackleburg {▲} lv | . ▬ 832 . ▬ ▬ ▬ 453p ▬ 853p ▬ . ▬ .
+. . . . 612p . . . 1246p . . . 812 . . | 175 lv Hamilton {▲} lv | . . 809 . . . . 432p . 832p . . . .
+. . . . 632p . . . 106p . . . 832 . . | 189 lv Guin {▲} lv | . . 746 . . . . 412p . 812p . . . .
+. . . . 642p . . . 127p . . . 842 . . | 195 ar Winfield {▲} lv | . . 735 . . . . 400p . 800p . . . .
+. . . . 657p . . . 147p . . . 857 . . | 195 lv Winfield {▲} ar | . . 718 . . . . 348p . 748p . . . .
+. . . . 726p . . . 213p . . . 926 . . | 213 lv Fayette {▲} lv | . . 648 . . . . 319p . 719p . . . .
+. . . . 745p . . . 230p . . . 945 . . | lv Bankston lv | . . 630 . . . . 300p . 700p . . . .
+. . . . 840p . . . 325p . ▬ . 1040 . . | 258 lv Northport lv | . . 535 ▬ ▬ . . 205p . 605p . . . .
+. . . . 845p . ▬ . #330p . . . 1045 . . | 259 ar Tuscaloosa {▲} lv | . . 530 . . . . 200p . 600p . . . .
+. . . . 900p . 545p . 400p . 100p . 1100 . 700 | 259 lv Tuscaloosa {▲} ar | . . ‖455 915 1202p . . ‖126p . ‖526p . 1015p . .
+. . . . 928p . 615p . 430p . 130p . 1130 . 730 | 276 lv Moundville {▲} lv | . . 425 845 1133 . . 1256p . 456p . 945p . .
+. . . . 1000p . 650p . 505p . 205p . 1205p . 805 | 298 lv Greensboro {▲} lv | . . 353 810 1058 . . 1221p . 421p . 913p . .
+. . . . 1015p . 702p . 518p . ↓ . 1218p . 818 | 307 lv Newbern {▲} lv | . . 341 755 ↑ . . 1208p . 408p . 858p . .
+. . . . ↓ . ↓ . ↓ . 223p . ↓ . ↓ | lv Faunsdale lv | . . ↑ ↑ 1035 . . ↑ . ↑ . ↑ . .
+. . . . 1030p . 715p . 532p . 235p . 1232p . 832 | 317 lv Uniontown {▲} lv | . . 327 738 1028 . . 1153 . 353p . 843p . .
+. . . . 1037p . 721p . 539p . 242p . 1239p . 839 | 322 lv Faunsdale {▲} lv | . . 320 731 1021 . . 1146 . 346p . 836p . .
+. . . . ↓ . ↓ . ↓ . 259p . ↓ . ↓ | lv Dayton lv | . . ↑ ↑ 1004 . . ↑ . ↑ . ↑ . .
+. . . . ↓ . ↓ . ↓ . 308p . ↓ . ↓ | lv Thomaston {▲} lv | . . ↑ ↑ 955 . . ↑ . ↑ . ↑ . .
+. . . . ↓ . ↓ . ↓ . 348p . ↓ . ↓ | lv Sunnysouth lv | . . ↑ ↑ 915 . . ↑ . ↑ . ↑ . .
+. . . . f . f . f . ↓ . f . f | 329 lv Prairieville lv | . . f f ↑ . . f . f . f . .
+. ▬ ▬ ▬ 1100p ▬ 741p ▬ #600p ▬ ↓ . 100p ▬ 900 | 338 ar Demopolis {▲} lv | ▬ . 300 710 ↑ ▬ ▬ 1125 ▬ 325p ▬ 820p ▬ .
+. . . . 1111p . 741p . 615p . ↓ . 115p . 915 | 338 lv Demopolis {▲} ar | . . 255 710 ↑ . . #1110 . #310p . 805p . .
+. . . . 1131p . 804p . 640p . ↓ . 140p . 940 | 355 lv Linden {▲} lv | . . 230 645 ↑ . . 1045 . 245p . 745p . .
+. 700 458 911 1216 1148p 847p 847p 725p 408p 405p . 225p 1228p 1025 | 384 lv Thomasville {▲} lv | 745p . 146 600 900 513 854 1000 1120 200p 500p 700p 930p 1205
+. 727 518 931 1236 1208 . 907p 745p 428p . . 245p 1248p 1045 | 402 lv Grove Hill {▲} lv | 725p . 125 . ▬ 453 834 940 1100 140p 440p 640p 910p 1145p
+. 734 523 936 1241 1213 . 912p 750p 433p . . 250p 1253p 1050 | 405 ar Adell's lv | 720p . 120 . . 448 829 935 1055 135p 435p 635p 905p 1140p
+. 734 538 951 101 1228 . 927p 805p 448p . . 305p 108p 1105 | 405 lv Adell's ar | 720p . 105 . . #433 #814 #920 1040 #120p 420p 620p 850p 1125p
+. 756 558 1011 120 1246 . 945p 825p 508p . . 325p 128p 1125 | 418 lv Jackson {▲} lv | 700p . 1245 . . 413 754 900 1020 100p 400p 600p 830p 1105p
+. 858 653 1110 210 138 . 1038p 925p 605p . . 425p 225p 1225p | 456 lv Mt. Vernon {▲} lv | 600p . 1150p . . 320 655 800 925 1200p 300p 500p 730p 1010p
+. 1000 756 1210p 300 230 . 1130p 1025p 705p . . 525p 325p 125p | 484 ar Mobile {▲} lv | 500p . 1100p . . 230 600 700 830 1100 200p 400p 630p 915p
+---
+. 1040 845 100p 420 . . 125 . 915p . . 530p 530p 235p | lv Mobile, Ala. {▲} (94) ar | 410p . . . . 1159p 335 335 740 1000 200p 355p . 810p
+. 1230p 1050 240p 555 . . 305 . 1100p . . 710p 710p 425p | ar Pensacola, Fla. (94) lv | 230p . . . . 1015p 150 150 550 800 1210p 205p . 620p
+---
+. 1015 800 1220p 340 340 . 1215 1215 740p . . . 350p 215p | lv Mobile, Ala. (94) ar | 500p . 900p . . 110 450 645 835 1025 1220p 400p 630p 725p
+. 330p 115p 535p 845 845 . 500 500 1250 . . . 905p 730p | ar New Orleans, La. (94) lv | 1145 . 345p . . 800p 1159p 200 340 520 705 1045 115p 210p

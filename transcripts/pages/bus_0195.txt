@@ -1,0 +1,155 @@
+format: 2
+page: bus_0195
+printed: 191
+kind: timetable
+company: Pacific Greyhound Lines
+text: SAN FRANCISCO-OAKLAND-SAN JOSE-SALINAS-SANTA BARBARA-LOS ANGELES-SAN DIEGO (Continued)
+text: Schedule Numbers
+
+[signs]
+Dly = Daily
+‖ = Meal stop.
+# = Rest stop.
+f = Flag stop.
+‡ = Via Direct route between El Rio and Camarillo.
+A = Via Bayshore Highway between San Francisco and San Jose.
+E = Bayshore Highway, Brewster Ave. and Redwood City Depot.
+X = Peerless Stages.
+☗ = Via connecting schedules.
+R = Via El Rio cut-off.
+S = Via Solomon Canyon Cut-off not serving Orcutt and Harrison
+■ = Schedules operate via Camp Rosseau.
+○ = Saturday and Sunday only.
+● = Limited service. Reservations required.
+▲ = ? not explained
+L = ? not explained (stands in place of a time)
+↪ = arrow turning into the next column on the right (3426 into 3428)
+↓ = arrow printed down the column
+
+[table 308] San Francisco-Oakland-San Jose-Salinas-Santa Barbara-Los Angeles-San Diego (Continued)
+at: 0.04 0.09 0.97 0.81
+date: 1948-06-15
+reads: down
+cols: | 212 24 34 26 3400 28 3402 3404 3406 30 2 3408 3410 3414 3416 3418 3420 4 3422 3424 3426 3428
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 26 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 28 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 3404 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 30 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 3408 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 3414 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 3416 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 3420 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 4 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 3424 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 3428 rows Camarillo to Studio City = Via Santa Monica (printed sideways across these rows)
+note 212 rows Greenfield to Camp Roberts = To Pacific Grove (printed sideways in this column)
+| ^ | . . ● . . . . . . . . . . . . . . . . . . .
+| ^ | PM PM PM PM AM PM AM AM AM PM AM AM AM AM AM PM PM AM PM PM PM PM
+| lv San Francisco, 5th St. {▲} | . 605p 715p 725p . 855p . . . 1100p 1225 . . . . . . 225 . . . .
+| lv San Francisco, 7th St. {▲} | 615p 615p - 735p . 905p . . . 1110p 1235 . . . . . . 235 . . . .
+| lv So. San Francisco {▲} | 640p 638p L 758p . 928p . . . 1123p 1258 . . . . . . 258 . . . .
+| lv San Mateo {▲} | A A L A . A . . . A A . . . . . . A . . . .
+| lv Redwood City {▲} | A A L A . A . . . A A . . . . . . A . . . .
+| lv Menlo Park {▲} | A A L A . A . . . A A . . . . . . A . . . .
+| lv Palo Alto {▲} | A A L A . A . . . A A . . . . . . A . . . .
+| lv Moffett Field | 720p 720p L A . 1010p . . . 1215 140 . . . . . . 340 . . . .
+| lv Santa Clara {▲} | A A L 840p . A . . . A A . . . . . . A . . . .
+| ar San Jose {▲} | 740p #740p #840p #900p . #1030p . . . #1235 #200 . . . . . . #400 . . . .
+---
+| lv Oakland {Peerless Stages} | 600p 600p 650p 730p . 900p . . . 1030p 1230 . . . . . . 100 . . . .
+| ar San Jose {Peerless Stages} | 740p 740p 830p 910p . 1030p . . . 1200 200 . . . . . . 230 . . . .
+---
+| lv San Jose {▲} | 750p 750p 850p 915p . 1040p . . . 1245 210 . . . . . . 410 . . . .
+| lv Coyote | 812p 812p L 937p . 1102p . . . 107 232 . . . . . . 432 . . . .
+| lv Madrone | 820p 820p L 945p . 1110p . . . 115 240 . . . . . . 440 . . . .
+| lv Morgan Hill {▲} | 823p 823p L 948p . 1113p . . . 118 243 . . . . . . 443 . . . .
+| lv San Martin {▲} | 829p 829p L 954p . 1119p . . . 124 249 . . . . . . 449 . . . .
+| ar Gilroy {▲} | 839p 838p L 1003p . 1128p . . . 133 258 . . . . . . 458 . . . .
+| lv Gilroy {▲} | 840p 840p L 1005p . 1130p . . . 135 300 . . . . . . 500 . . . .
+| ar Chittenden Rd. Jct. {▲} | 854p 854p L 1019p . 1144p . . . 149 314 . . . . . . 514 . . . .
+---
+| lv Chittenden Rd. Jct. {▲} | 854p 855p L 1020p . 1145p . . . 150 315 . . . . . . 515 . . . .
+| ar Salinas {▲} | . #925p #1010p #1050p . #1215 . . . #220 #345 . . . . . . #545 . . . .
+---
+| lv Salinas {▲} | . 940p 1020p 1105p . 1230 . . . 235 400 . . . . . . 600 . . . .
+| lv Chualar | . 957p L 1122p . 1246 . . . 250 415 . . . . . . 615 . . . .
+| lv Gonzales {▲} | . 1005p L 1130p . 1254 . . . 258 422 . . . . . . 622 . . . .
+| lv Soledad {▲} | . 1016p L 1141p . 105 . . . 308 432 . . . . . . 632 . . . .
+| lv Greenfield {▲} | . 1021p L 1153p . 116 . . . 320 443 . . . . . . 643 . . . .
+| ar King City {▲} | . 1045p L 1210 . 132 . . . 336 459 . . . . . . ‖659 . . . .
+| lv King City {▲} | . 1047p L 1212 . 134 . . . 338 501 . . . . . . 730 . . . .
+| lv San Lucas | . 1058p L 1223 . 145 . . . 349 516 . . . . . . 741 . . . .
+| ar San Ardo {▲} | . #1111p L #1236 . #158 . . . #403 829 . . . . . . 754 . . . .
+| lv San Ardo {▲} | . 1121p L 1246 . 208 . . . 413 516 . . . . . . 754 . . . .
+| lv Bradley | . 1139p L 104 . 226 . . . 431 559 . . . . . . 813 . . . .
+| lv Camp Roberts M. G. {▲} | . 1152p L 117 . 238 . . . 443 612 . . . . . . 823 . . . .
+| lv San Miguel {▲} | . 1158p L 123 . 244 . . . 449 619 . . . . . . 829 . . . .
+| lv Paso Robles {▲} | . 1216 1230 140 . 301 . . . 506 628 . . . . . . 845 . . . .
+| lv Templeton {▲} | . 1224 L 148 . 309 . . . 514 635 . . . . . . 853 . . . .
+| lv Atascadero {▲} | . 1231 L 155 . 316 . . . 521 641 . . . . . . 900 . . . .
+| lv Santa Margarita {▲} | . 1243 L 207 . 328 . . . 533 653 . . . . . . 912 . . . .
+| ar San Luis Obispo {▲} | . #105 #115 #230 . #350 . . . ‖555 ‖716 . . . . . . #935 . . . .
+---
+| lv San Luis Obispo {▲} | . 125 130 250 . 410 . . . 625 755 . . . . . . 955 . . . .
+| lv Pismo {▲} | . 145 L 310 . 430 . . . 647 817 . . . . . . 1017 . . . .
+| lv Arroyo Grande {▲} | . 151 L 316 . 436 . . . 653 823 . . . . . . 1023 . . . .
+| lv Nipomo {▲} | . 203 L 328 . 448 . . . 795 835 . . . . . . 1035 . . . .
+| lv Santa Maria {▲} | . 214 215 339 . 459 . . . 717 847 . . . . . . 1047 . . . .
+| lv Orcutt | . S S S . S . . . S S . . . . . . 1057 . . . .
+| lv Los Alamos {▲} | . 239 L 404 . 524 . . . 742 912 . . . . . . - . . . .
+---
+| ar Lompoc {▲} | . - - - . - . . . - ☗805 . . . . . . 1137 . . . .
+| lv Lompoc {▲} | . - - - . - . . . - - . . . . . . 1140 . . . .
+---
+| lv Zaca | . 249 L 414 . 534 . . . 752 922 . . . . . . ↓ . . . .
+| ar Buellton | . #259 L #424 . #544 . . . #802 932 . . . . . . ↓ . . . .
+| lv Buellton | . 310 L 435 . 555 . . . 813 943 . . . . . . ↓ . . . .
+| ar Las Cruces {▲} | . 324 L 449 . 609 . . . 827 957 . . . . . . 1215p . . . .
+| lv Las Cruces {▲} | . 324 L 449 . 609 . . . 827 957 . . . . . . 1226p . . . .
+| lv Gaviota | . 328 L 453 . 613 . . . 831 1001 . . . . . . 1230p . . . .
+| lv Goleta {▲} | . 358 L 523 . 643 . . . 901 1031 . . . . . . 100p . . . .
+| ar Santa Barbara {▲} | . #413 #400 ‖538 . ‖657 . . . 919 1049 . . . . . . #118p . . . .
+---
+| lv Santa Barbara {▲} | . 425 410 615 645 730 800 830 900 930 1100 1000 1030 1130 1201p 1230p 100p 200p 130p 230p 300p 330p
+| lv Summerland | . 437 L 627 657 742 812 842 912 942 1112 1012 1042 1142 1213p 1242p 112p 212p 142p 242p 312p 342p
+| lv Carpinteria {▲} | . 441 L 634 704 749 819 849 919 949 1119 1019 1049 1149 1220p 1249p 119p 219p 149p 249p 319p 349p
+| ar Ventura {▲} | . 509 L 649 729 814 844 914 944 1014 1144 1044 1114 1214p 1245p 114p 144p 244p 214p 314p 344p 414p
+| lv Ventura {▲} | . 511 L 651 731 816 846 916 946 1016 1146 1046 1116 1216p 1247p 116p 146p 246p 216p 316p 346p 416p
+| lv El Rio | . R L R R R R R R R R R R R R R R R R R R R
+| ar Oxnard {▲} | . #531 ‡ #711 #756 #841 #911 #941 #1011 #1041 1211p #1111 #1141 #1241p #112p #141p #211p #311p #241p #341p #411p #441p
+---
+| lv Oxnard {▲} | . 542 ‡ 722 807 852 922 952 1022 1052 1232p 1122 1152 1252p 122p 152p 222p 322p 252p 352p 422p 452p
+| ar Camarillo {▲} | . 557 L - 822 - 937 - 1037 - 1247p - 1207p - - 207p - - 307p - 437p -
+| lv Camarillo {▲} | . 557 L - 822 - 937 - 1037 - 1247p - 1207p - - 207p - - 307p - 437p -
+| lv Thousand Oaks | . 620 L - 845 - 1000 - 1100 - 110p - 1230p - - 230p - - 330p - 500p -
+| lv Calabasas | . 639 L - 904 - 1019 - 1119 - 129p - 1249p - - 249p - - 349p - 519p -
+| lv Tarzana | . 648 L - 913 - 1028 - 1128 - 138p - 1258p - - 258p - - 358p - 528p -
+| lv Sherman Oaks | . f L - f - f - f - f - f - - f - - f - f -
+| lv Van Nuys | . - - - 928 - - - - - - - - - - - - - - - - -
+| lv Studio City {▲} | . f L ↓ f ↓ f ↓ f ↓ f ↓ f ↓ ↓ f ↓ ↓ f ↓ f ↓
+---
+| lv Malibu Beach | . ↓ ↓ 802 ↓ 932 ↓ 1032 ↓ 1132 ↓ 1202p ↓ 132p 202p ↓ 302p 402p ↓ 432p ↓ 532p
+| ar Santa Monica {▲} | . ↓ ↓ 826 ↓ 956 ↓ 1056 ↓ 1156 ↓ 1226p ↓ 156p 226p ↓ 326p 426p ↓ 456p ↓ 556p
+---
+| lv Santa Monica {▲} | . ↓ ↓ 828 ↓ 958 ↓ 1058 ↓ 1158 ↓ 1228p ↓ 158p 228p ↓ 328p 428p ↓ 458p ↓ 558p
+| lv West Los Angeles | . ↓ ↓ 838 ↓ 1008 ↓ 1108 ↓ 1208p ↓ 1238p ↓ 208p 238p ↓ 338p 438p ↓ 508p ↓ 608p
+| lv Beverly Hills {▲} | . ↓ ↓ 848 ↓ 1018 ↓ 1118 ↓ 1218p ↓ 1248p ↓ 218p 248p ↓ 348p 448p ↓ 518p ↓ 618p
+| ar Hollywood {▲} | . 718 610 902 953 1032 1058 1132 1158 1232p 208p 102p 128p 232p 302p 328p 402p 502p 428p 532p 558p 632p
+---
+| lv Hollywood {▲} | . 720 610 905 955 1035 1100 1135 1200p 1235p 210p 105p 130p 235p 305p 330p 405p 505p 430p 535p 600p 635p
+| ar Los Angeles (6th) {▲} | . 745 635 935 1025 1105 1130 1205p 1230p 105p 240p 135p 200p 305p 335p 400p 435p 535p 500p 605p 630p 705p
+---
+| lv Los Angeles (6th) {▲} | . 800 700 1000 1030 1130 1201p 1230p 100p 130p 300p 200p 230p 330p 400p 430p 500p 600p 530p 630p ↪ 730p
+| ar Long Beach {▲} | . 906 806 1101 1131 1231p - 131p 201p 231p 401p 301p 331p 431p 506p 536p - 706p 636p 731p . 831p
+| ar San Diego {▲} | . 1207p 1107 207p 237p 352p 348p 432p 502p 547p 702p 602p 637p 747p 807p 837p 849p 1007p 952p 1032p . 1132p
+---
+| lv Santa Monica | . . . 909 . . . 1109 . 1209p . 109p . . 309p . . . . 509p . 709p
+| ar San Pedro | . . . ☗1036 . . . ☗1236p . ☗122p . ☗236p . . ☗435p . . . . ☗636p . ☗836p
+| lv Wilmington | . . . 1030 . . . 1230p . ☗130p . 230p . . 430p . . . . 630p . 830p
+| ar Long Beach | . . . 1048 . . . 1248p . ☗148p . 248p . . 448p . . . . 648p . 848p
+---
+| lv Long Beach {▲} | . . . 1106 . . . 136p . 206p . 306p . . 511p . . . . 711p . 906p
+| ar San Diego, Cal. {▲} | . . . 207p . . . 432p . 502p . 602p . . 807p . . . . 1007p . 1202
+[note] MISPRINT? Table 308, schedule 30 at Nipomo: printed 7 95 between 6 53 at Arroyo Grande and 7 17 at Santa Maria; probably 7 05.
+[note] MISPRINT? Table 308, schedule 2 at San Ardo (Ar): printed 8 29 between 5 16 at San Lucas and 5 16 leaving San Ardo.

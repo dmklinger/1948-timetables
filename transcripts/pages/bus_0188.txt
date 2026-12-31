@@ -1,0 +1,139 @@
+format: 2
+page: bus_0188
+printed: 184
+kind: timetable
+company: Pacific Greyhound Lines
+
+[note] Page heading: Table 300b.
+
+[signs]
+A = No passengers, baggage or express handled locally between Redlands and Los Angeles and intermediate points via either the Pasadena or Riverside Routes except in accordance with the General Southern California restrictions.
+E = Express Schedule.
+# = Rest stop.
+‖ = Meal stop.
+f = Flag stop.
+(27) = Via Southwestern Greyhound Lines.
+♟ (small drop-like figure) = Reservations required from stations between Los Angeles and Redlands.
+(PDST) = Pacific Daylight Saving Time.
+(MST) = ? not explained
+L = ? not explained
+▲ = ? not explained (agency station)
+
+[table 300B] Los Angeles-Wickenburg-Phoenix-Globe-Lordsburg-El Paso
+at: 0.04 0.10 0.96 0.80
+date: 1948-06-15
+clock: ? (PDST west of Blythe, MST from Blythe east, as marked at Blythe)
+cols: 710 1436 1440 1438 1434 1420 1414 1444 1450 1428 1426 698 712 1422 | 713 1421 1439 701 1425 1417 711 1451 1429 1427 1431 1437 1435 1413
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: The numbers above the columns are Run Numbers. See Table 370 for additional service Phoenix to El Paso (printed sideways beside the stations Phoenix to El Paso).
+text: A, printed beside a brace, holds the stations Los Angeles to Riverside.
+note 1440,1438,1434,1420,1414,1444,1450,1428,1426,1422 = ♟ (printed at the head of the column)
+note 1450 rows South Alhambra to Redlands = Via Pasadena
+note 1417 rows South Alhambra to Redlands = Via Pasadena
+note 1431 rows South Alhambra to Redlands = Via Pasadena
+note 1436 = At Phoenix an arrow runs from this column into column 710.
+note 698 = Below Globe an arrow runs from this column into column 1426.
+note 1428 = At El Paso an arrow runs from this column into column 1426.
+note 701 = At Phoenix an arrow runs from this column into column 1439; at El Paso (Ar) a line runs from column 1439 across this column into column 1425.
+note 711 = At Phoenix an arrow runs from this column into column 1417.
+note 1431 = At El Paso an arrow runs from column 1427 into this column.
+note 1413 = At El Paso an arrow runs from column 1435 into this column.
+note 1431 rows Glendora to Glendora = MISPRINT? printed 11 59, out of order between 11 40 and 10 55
+AM PM PM PM PM PM PM AM AM AM AM PM PM AM | ^ | AM AM AM PM AM AM PM AM AM AM PM PM PM PM
+. 1030p 1030p 830p 630p 400p 200p 1130 900 800 600 . . 100 | lv Los Angeles, 6th st. {▲} ar | . 1225 250 . 455 645 . 800 1030 1030 1250p 440p 615p 825p
+. . . 854p 655p 425p - 1155 ↓ - 622 . . 122 | lv South Alhambra {▲} lv | . 1201 - . 433 ↑ . - 1000 - ↑ 412p - 758p
+. . . 906p 708p 438p - 1208p ↓ - 634 . . 134 | lv El Monte {▲} lv | . 1148p - . 421 ↑ . - 947 - ↑ 359p - 745p
+. E E - - - E - ↓ E - . . - | lv Monterey Park {▲} lv | . - E . - ↑ . E - E ↑ - E -
+. E E f f f E f ↓ E f . . f | lv West Covina lv | . f E . f ↑ . E f E ↑ f E f
+. E E 932p 735p 505p E 1235p ↓ E 700 . . 159 | lv Pomona Depot {▲} lv | . 1122p E . 356 ↑ . E 922 E ↑ 334p E 719p
+. E E f f f E f ↓ E f . . f | lv Pomona (Holt&Garey) {▲} lv | . f E . f ↑ . E f E ↑ f E f
+. E E 945p 748p 518p E 1248p ↓ E 712 . . 210 | lv Ontario {▲} lv | . 1109p E . 345 ↑ . E 909 E ↑ 321p E 706p
+. . 1155p 1012p 815p 545p 325p 115p ↓ ↓ 739 . . 235 | ar Riverside {▲} lv | . 1043p ↑ . 320 ↑ . ↑ 843 ↑ ↑ 255p - 640p
+---
+. . 1156p 1015p 818p 550p 326p 120p ↓ ↓ 742 . . 235 | lv Riverside {▲} ar | . 1042p ↑ . 319 ↑ . ↑ 842 ↑ ↑ 253p - 639p
+. 1158p #1208 #1028p #831p #603p ↓ ‖133p ↓ #930 #755 . . #248 | ar Colton {▲} lv | . 1029p 121 . 307 ↑ . 630 829 901 ↑ 240p 446p 626p
+. 1208 1218 1040p 845p 613p ↓ 203p ↓ 940 805 . . 300 | lv Colton {▲} ar | . #1018p #110 . #256 ↑ . #620 #818 #850 ↑ #228p #435p #613p
+. L L 1055p 900p 628p ↓ 218p ↓ E 820 . . 315 | ar Redlands {▲} lv | . 1003p E . 241 ↑ . E 803 E ↑ 203p E 558p
+---
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ 916 ↓ ↓ . . ↓ | lv Highland Park {▲} lv | . ↑ ↑ . ↑ 629 . ↑ ↑ ↑ 1220p ↑ ↑ ↑
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ 930 ↓ ↓ . . ↓ | lv Pasadena {▲} lv | . ↑ ↑ . ↑ 615 . ↑ ↑ ↑ 1158 ↑ ↑ ↑
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ 944 ↓ ↓ . . ↓ | lv Arcadia {▲} lv | . ↑ ↑ . ↑ 553 . ↑ ↑ ↑ 1155 ↑ ↑ ↑
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ 955 ↓ ↓ . . ↓ | lv Monrovia {▲} lv | . ↑ ↑ . ↑ 550 . ↑ ↑ ↑ 1145 ↑ ↑ ↑
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ 1005 ↓ ↓ . . ↓ | lv Azusa lv | . ↑ ↑ . ↑ 540 . ↑ ↑ ↑ 1140 ↑ ↑ ↑
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ 1010 ↓ ↓ . . ↓ | lv Glendora lv | . ↑ ↑ . ↑ 535 . ↑ ↑ ↑ 1159 ↑ ↑ ↑
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ . . ↓ | lv Fontana lv | . ↑ ↑ . ↑ f . ↑ ↑ ↑ f ↑ ↑ ↑
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ #1055 ↓ ↓ . . ↓ | ar San Bernardino {▲} lv | . ↑ ↑ . ↑ 450 . ↑ ↑ ↑ 1055 ↑ ↑ ↑
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ 1110 ↓ ↓ . . ↓ | lv San Bernardino {▲} ar | . ↑ ↑ . ↑ #438 . ↑ ↑ ↑ #1045 ↑ ↑ ↑
+. ↓ ↓ ↓ ↓ ↓ ↓ ↓ 1127 ↓ ↓ . . ↓ | ar Redlands {▲} lv | . ↑ ↑ . ↑ 421 . ↑ ↑ ↑ 1018 ↑ ↑ ↑
+---
+. E E 1055p 900p 628p ↓ 218p 1127 E 820 . . 315 | lv Redlands {▲} ar | . 1003p E . 241 421 . E 803 E 1018 203p E 558p
+. - - - - - E - - - - . . - | lv Box Springs lv | . f E . f f . E f E f f E f
+. E E 1121p 926p 654p E 244p 1154 E 845 . . 340 | lv Beaumont {▲} lv | . 940p E . 218 358 . E 740 E 955 150p E 535p
+. E E 1136p 941p 709p E 259p 1208p E 859 . . 355 | lv Banning lv | . 927p E . 206 346 . E 727 E 942 137p E 522p
+. E E f f f E f f E f . . f | lv Cabazon lv | . f E . f f . E f E f f E f
+. E E f f f E f - E f . . f | lv Whitewater lv | . f E . f f . E f E ↑ ↑ E f
+. E E f f f E f - E f . . f | lv Edom lv | . f E . f f . E f E ↑ ↑ E f
+---
+. - - ↓ ↓ ↓ ↓ ↓ 1241p ↓ ↓ . . ↓ | lv Palm Springs {▲} lv | . ↑ ↑ . ↑ ↑ . ↑ ↑ ↑ 905 100p ↑ ↑
+. - - ↓ ↓ ↓ ↓ ↓ 1254p ↓ ↓ . . ↓ | lv Cathedral City {▲} lv | . ↑ ↑ . ↑ ↑ . ↑ ↑ ↑ 850 1245p ↑ ↑
+---
+. #155 #205 #1230 #1035p ‖805p ‖530p #354p #119p ‖1130 #955 . . #448 | ar Indio {▲} lv | . 825p 1120p . 105 245 . 430 625 700 825 1220p 245p 420p
+---
+. 210 220 1245 1050p 835p 605p 410p 150p 1201p 1010 . . 503 | lv Indio {▲} ar | . #810p #1105p . #1248 #228 . #415 ‖553 ‖630 #810 ‖1147 #230p #405p
+. L L 143 1148p 933p E 508p 248p E 1108 . . 601 | lv Desert Center {▲} lv | . 713p E . 1151p 130 . E 455 E f 1049 E 307p
+. #405 #415 #240 #1245 #1030p #800p ‖605p #345p #155p ‖1205p . . ‖658 | ar Blythe, Cal. {▲} {(PDST)} lv | . 615p 910p . 1053p 1233 . 220 358 435 615 952 1235p 210p
+. 415 430 250 100 1040p 810p 635p 400p 205p 1235p . . 730 | lv Blythe, Cal. {▲} {(MST)} ar | . ‖543p #855p . #1043p #1223 . #205 #348 #425 ‖543 #937 ‖1205p ‖138p
+. E E f f f L f f E f . . f | lv Quarantine Station lv | . 537p E . 1037p 1217 . E 342 E 537 926 E 132p
+. E E f f f L f f E f . . f | lv Quartzsite, Ariz. lv | . f E . f f . E f E f f E f
+. E E 414 224 1204 L 759p 524p E 159p . . 854 | lv Salome lv | . 414p E . 914p 1054p . E 219 E 414 808 E 1209p
+. E E f f f L f f E f . . f | lv Wenden lv | . f E . f f . E f E f f E f
+. E E 447 257 1237 L 832p 557p E 232p . . 927 | lv Aquila lv | . 341p E . 841p 1021p . E 146 E 341 f E 1136
+. #635 ‖650 #520 #330 #110 #1030p #905p ‖630p #425p #305p . . #1000 | ar Wickenburg {▲} lv | . 306p 635p . 806p 946p . 1145p 111 205 306 700 945 1101
+. 645 725 530 340 120 1040p 920p 700p 435p 315p . . 1015 | lv Wickenburg {▲} ar | . #256p ‖605p . #756p #936p . 1135p #101 #155 #256 ‖626 #935 #1051
+. E E 543 353 133 E 933p 713p L 328p . . 1028 | lv Morristown {▲} lv | . 243p E . 743p 923p . E 1248 E 243 613 E 1038
+. E E 613 423 203 E 1003p 743p L 358p . . 1058 | lv Surprise lv | . 213p E . 713p 853p . E 1218 E 213 543 E 1008
+. E E 619 429 209 E 1009p 749p L 404p . . 1104 | lv Marinette lv | . 207p E . 707p 847p . E 1212 E 207 537 E 1002
+. E E 624 434 214 E 1014p 754p L 409p . . 1109 | lv Peoria {▲} lv | . 202p E . 702p 842p . E 1207 E 202 532 E 957
+. E E 631 441 221 E 1021p 801p L 416p . . 1116 | lv Glendale lv | . 155p E . 655p 835p . E 1200 E 155 525 E 950
+. 805 #845 ‖656 ‖506 #246 ‖1159p #1046p #826p ‖555p ‖441p . . ‖1141 | ar Phoenix, Ariz. {▲} lv | . 130p 445p . 630p 810p . 1015p 1135p 1235 130 500 815 925
+---
+810 . 905 730 545 305 1220 1115p 850p 625p 530p 500p 130p 1215p | lv Phoenix, Ariz. {▲} ar | 1055 ‖1255p #429p 325p ‖600p ‖740p 750p . #1112p 1214 #107 #437 ‖744 #905
+830 . E 750 605 322 E 1135p 910p E 550p 520p 150p 1235p | lv Tempe {▲} lv | 1035 1235p E 305p 540p 720p 730p . 1055p E 1250 420 E 845
+843 . E 803 618 335 E 1148p 923p E 603p 533p 203p 1248p | lv Mesa {▲} lv | 1022 #1222p E 252p #527p 707p 717p . #1042p E 1237 407 E #832
+---
+. . ‖1144 ↓ ↓ ↓ #259 ↓ ↓ #912p ↓ ↓ ↓ ↓ | ar Tucson {▲} lv | ↑ ↑ ‖150p ↑ ↑ ↑ ↑ . ↑ #945p ↑ ↑ #505 ↑
+. . 130p ↓ ↓ ↓ 430 ↓ ↓ 930p ↓ ↓ ↓ ↓ | lv Benson {▲} lv | ↑ ↑ 1210p ↑ ↑ ↑ ↑ . ↑ 815p ↑ ↑ 335 ↑
+---
+#928 . ↓ ‖848 #703 420 ↓ #1233 #1008p ↓ #648p #618p #248p #133p | ar Florence Jct. {▲} lv | 937 1127 ↑ 207p 432p 622p 632p . 947p ↑ 1152p 322 ↑ 737
+943 . ↓ 858 713 420 ↓ 1243 1018p ↓ 658p 633p 258p 143p | lv Florence Jct. {▲} ar | #922 1127 ↑ #152p 432p #607p #617p . 947p ↑ 1152p 322 ↑ 737
+1008 . ↓ 923 738 445 ↓ 108 1043p ↓ 723p 658p 323p 208p | lv Superior {▲} lv | 902 1107 ↑ 132p 412p 547p 557p . 927p ↑ 1132p 302 ↑ 717
+1058 . ↓ 1013 828 535 ↓ 158 1133p ↓ 813p 748p 413p 258p | lv Miami {▲} lv | 817 1022 ↑ 1247p 327p 502p 512p . 842p ↑ 1047p 217 ↑ 632
+1115 . ↓ #1030 #845 ‖552 ↓ #215 #1150p ↓ ‖830p 805p 430p #315p | ar Globe {▲} lv | 800 1005 ↑ 1230p 310p 445p 455p . 825p ↑ #1030p 200 ↑ 615
+---
+. . ↓ 1045 855 630 ↓ 225 1201 ↓ 845p . . 330p | lv Globe {▲} ar | . #950 ↑ . #255p #425p . . #810p ↑ #1020p #150 ↑ ‖545
+. . ↓ 1125 935 710 ↓ 305 1240 ↓ 925p . . 410p | lv Coolidge Dam lv | . 910 ↑ . 215p 345p . . 730p ↑ 940p 110 ↑ 505
+. . ↓ 1204p 1014 749 ↓ 344 119 ↓ 1004p . . 449p | lv Bylas {▲} lv | . 831 ↑ . 136p 306p . . 651p ↑ 901p 1231 ↑ 426
+. . ↓ 1212p 1022 757 ↓ 352 127 ↓ 1012p . . 457p | lv Georonimo lv | . 823 ↑ . 128p 258p . . 643p ↑ 853p 1223 ↑ 418
+. . ↓ 1219p 1029 804 ↓ 359 134 ↓ 1019p . . 504p | lv Ft. Thomas {▲} lv | . 816 ↑ . 121p 251p . . 636p ↑ 846p 1216 ↑ 411
+. . ↓ 1237p 1047 822 ↓ 417 152 ↓ 1037p . . 522p | lv Pima lv | . 758 ↑ . 103p 233p . . 618p ↑ 828p 1158p ↑ 353
+. . ↓ 1245p 1055 830 ↓ 425 200 ↓ 1045p . . 530p | lv Thatcher lv | . 750 ↑ . 1255p 225p . . 610p ↑ 820p 1150p ↑ 345
+. . ↓ ‖1250p #1100 #835 ↓ #430 #205 ↓ #1050p . . ‖535p | ar Safford {▲} lv | . 745 ↑ . 1250p 220p . . 605p ↑ 815p 1145p ↑ 340
+. . ↓ 120p 1115 850 ↓ 440 215 ↓ 1100p . . 605p | lv Safford {▲} ar | . ‖715 ↑ . ‖1220p #205p . . #535p ↑ #800p #1135p ↑ #330
+. . ↓ 128p 1123 858 ↓ 448 223 ↓ 1108p . . 613p | lv Solomonsville lv | . 708 ↑ . 1213p 158p . . 528p ↑ 753p 1128p ↑ 323
+. . ↓ 215p 1210p 945 ↓ 535 310 ↓ 1155p . . 700p | lv Duncan, Ariz. {▲} lv | . 620 ↑ . 1125 110p . . 440p ↑ 705p 1040p ↑ 235
+. . #350p #305p ‖100p #1035 ‖650 ‖625 #400 #105 #1245 . . #750p | ar Lordsburg, N.M. {▲} lv | . 530 947 . 1035 1220p . . 350p 552p 615p 950p 107 145
+---
+. . 400p 320p 130p 1050 720 645 410 115 1255 . . 805p | lv Lordsburg, N.M. {▲} ar | . #515 #937 . #1020 ‖1150 . . #335p #522p ‖545p #935p #1252 #130
+. . 512p #432p #242p ‖1202p 832 ‖757 #522 227 207 . . #917p | ar Deming lv | . 403 825 . 908 1038 . . 223p 410p 433p 823p 1140p 1218
+. . 517p 442p 252p 1235p 837 827 532 232 212 . . 932p | lv Deming ar | . #353 #810 . #853 #1023 . . 208p #355p #418p #808p #1125p #1203
+. . E f - f E f f E f . . f | lv Cambray lv | . f E . f f . . f E f f E f
+. . E f - f E f f E f . . f | lv Fairacres lv | . f E . f f . . f E f f E f
+. . E 557p 407p #150p E #942 #647 347 327 . . #1047p | ar Las Cruces {▲} lv | . 238 655 . 738 908 . . 1253p 240p 303p 653p 1010p 1048p
+. . E 607p 407p 205p E 955 700 347 327 . . 1102p | lv Las Cruces, N.M. {▲} ar | . #228 655 . #728 858 . . #1243p 235p #253p 643p #1005p #1038p
+. . 735p 720p 512p 320p 1057 1100 815 450 440 . . 1215 | ar El Paso, Tex. {▲} lv | . 115 550 . 615 745 . . 1130 130p 140p 530p 900p 925p
+---
+. . 815p . 600p 400p . 1130 915 . 530 . . 100 | lv El Paso, Tex. {(27)} ar | . 1159p 502 . . 705 . . 1051 100p . 431p 829p .
+. . 1122 . 1127 922 . 247 247 . 902p . . 713p | ar Fort Worth lv | . 730 315p . . 355p . . 715p 1130p . 1159p 645 .
+. . 1227p . 1232p 1028 . 352 402 . 1007p . . 828p | ar Dallas, Tex. lv | . 615 200p . . 240p . . 600p 1015p . 1045p 530 .
+. . 100p . 100p 1002 . 540 540 . 1222 . . 1222 | ar St. Louis, Mo. lv | . 500 130p . . 130p . . 600p 945p . 945p 500 .
+. . 1159p . 1159p 935p . 320p 320p . 930 . . 930 | ar Chicago, Ill. {(27)} lv | . 445p 1215 . . 1215 . . 645 1030 . 1030 445p .

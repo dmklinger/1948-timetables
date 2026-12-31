@@ -1,0 +1,134 @@
+format: 2
+page: bus_0174
+printed: 170
+kind: timetable
+company: Southeastern Greyhound Lines
+text: (Return Table on Previous Pages)
+text: Tables 242-243 & 244
+
+[signs]
+⁑ (two knobs, like a dumbbell) = Through coach between Jacksonville and Louisville.
+♟ (one knob at the foot of a stem) = Through coach between Tallahassee and Louisville.
+# = Rest stop (explained on page 171)
+‖ = Meal stop (explained on page 171)
+f = Flag stop (explained on page 171)
+▲ = Agency station (explained on page 171)
+▬ (heavy bar across a column) = ? not explained
+
+[note] Line numbers in brackets after stations (explained on page 171): (37) Florida Grey.; (92) Tamiami Trlwys.; (94) Teche Grey.
+[note] MISPRINT? table 242, seventh column: headed Dly AM, but its only time, Montgomery 5 30, is printed bold (PM).
+
+[table 243] Birmingham-Meridian-New Orleans
+at: 0.12 0.03 0.48 0.145
+date: 1948-05-26
+reads: down
+cols: | - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ READ DOWN | AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM AM
+| Birmingham, Ala. (94) lv | 315 600 700 845 1045 1100 1245p 200p 200p 315p 430p 540p 615p 930p 1015p 1230
+| Tuscaloosa, Ala. ar | 451 750 840 1035 1235p 1240p 235p 350p 340p 505p 620p 730p 755p 1120p 1155p 215
+| Meridian, Miss. ar | 730 . 1125 . . 325p . . 625p . . . 1040p . 230 .
+| Hattiesburg, Miss. ar | 1025 . 220p . . 605p . . 920p . . . 110 . 500 .
+| New Orleans, La. (94) ar | 210p . 605p . . 1005p . . 1255 . . . 445 . 900 .
+
+[table 244] Birmingham-Mobile-New Orleans
+at: 0.48 0.03 0.84 0.145
+date: 1948-05-26
+reads: down
+cols: | - - - - - -
+days: | Dly Dly Dly Dly Dly Dly
+| ^ READ DOWN | AM AM AM PM PM AM
+| Birmingham, Ala. {▲} lv | 400 730 1100 300p 715p 1215
+| Selma {▲} ar | 700 1037 217p 635p 1003p 313
+| Mobile, Ala. {▲} ar | 1210p 325p 705p 1130p 230 756
+| Mobile, Ala. (94) lv | 1220p 350p 740p 1215 340 800
+| New Orleans, La. (94) ar | 535p 905p 1250 500 845 115p
+
+[table 242] St. Petersburg-Miami-Jacksonville-Dothan-Montgomery-Birmingham-Nashville-Louisville-Indianapolis-Chicago
+at: 0.12 0.15 0.83 0.94
+date: 1948-05-26
+reads: down
+clock: Eastern to Chattahoochee; Central from Chattahoochee
+cols: | - - - - - - - - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Dly ExS ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly ExS Dly Dly Dly Dly
+name 10 = Suwanee Limited
+name 23 = Bayou Limited
+note 2 = Below a heavy bar beside Pine Level, "Dly PM" printed again above the Montgomery departure.
+note 8 = Below a heavy bar beside Pine Level, "Dly PM" printed again above the Montgomery departure.
+note 10 = Below a heavy bar beside Pine Level, "ExS PM" printed above the Montgomery departure.
+note 25 = Below a heavy bar beside Pine Level, "Dly AM" printed above the Montgomery departure.
+note 20 = A heavy bar stands in the column beside Prattmont.
+| ^ NORTHBOUND-READ DOWN | ⁑AM AM ♟PM PM PM ⁑AM AM PM ♟PM PM ⁑AM ♟AM PM ⁑PM PM ♟AM AM ⁑AM AM AM ♟AM AM AM ⁑PM AM ♟AM
+| 0 Miami, Fla. (ET) (92) (37) lv | 930 . 1201p . . . . . 130p . . . . 1145p . 100 . . . . 100 . 830 . . 1000
+| 277 Tampa, Fla. (92) (37) ar | 714p . 934p . . . . . 945p . . . . 730 . 959 . . . . 959 . 435p . . 744p
+---
+| 0 St. Petersburg, Fla. (37) lv | 700p . 945p . . 1201 . . 945p . . . . 700 . 1100 . 1130 . . 1000 . 500p 245p . .
+| 22 Tampa lv | 800p . 1035p . . 100 . . 1035p . . . . 800 . 1201p . 1230p . . 1100 . 600p 345p . .
+| 169 Gainesville lv | 105 . 155 . . 520 . . 155 . 850 . . 110p . ↓ . 525p . . 330p . ↓ 900p . .
+| Lake City ar | 245 . ↓ . . 650 . . ↓ . 1030 . . 245p . 410p . 700p . . ↓ . 1010p 1035p . .
+| 222 Baldwin ar | ↓ . 255 . . ↓ . . 255 . . . . ↓ . ↓ . ↓ . . 458p . ↓ ↓ . .
+| 241 Jacksonville, Fla. (37) ar | ↓ . 330 . . ↓ . . 330 . . . . ↓ . ↓ . ↓ . . 530p . ↓ ↓ . .
+---
+| 0 Miami, Fla. (37) lv | 200p . 400p . . 600p . . 800p 1100p 1000p 1201 . 200 . 400 . 600 . . 800 . 1000 1000 . 1201p
+| 69 W. Palm Beach lv | 430p . 630p . . 830p . . 1045p 105 1220 220 . 420 . 620 . 830 . . 1030 . 1250p 1250p . 230p
+| 263 Daytona Beach lv | 1015p . 1215 . . 155 . . 400 600 535 745 . 955 . 1155 . 155p . . 420p . 610p 610p . 810p
+| 359 Jacksonville, Fla. (37) ar | 1230 . 230 . . 415 . . 615 815 805 1010 . 1210p . 210p . 415p . . 630p . 825p 825p . 1030p
+---
+| 0 Jacksonville, Fla. {▲} lv | 100 . 300 . . 500 . . 700 845 845 1030 . 100p . 245p . 500p . . 715p . 900p 900p . 1100p
+| 6 Marietta {▲} | 114 . 314 . . 514 . . 714 - 859 1044 . 114p . 259p . 514p . . 729p . - 914p . 1114p
+| 19 Baldwin {▲} | 132 . 332 . . 532 . . 732 - 917 1102 . 132p . 317p . 532p . . 747p . - 932p . 1132p
+| 28 Macclenny {▲} | 147 . 347 . . 547 . . 747 - 932 1117 . 147p . 332p . 547p . . 802p . - 947p . 1147p
+| 33 Glen St. Mary | 152 . 352 . . 552 . . 752 - 937 ↓ . 152p . 337p . ↓ . . 807p . - 952p . 1152p
+| 38 Sanderson {▲} | 202 . 402 . . 602 . . 802 - 947 ↓ . 202p . 347p . ↓ . . 817p . - 1002p . 1202
+| 48 Olustee {▲} | 218 . 418 . . 618 . . 818 - 1003 ↓ . 218p . 403p . ↓ . . 833p . - 1018p . 1218
+| Lake Butler {▲} | ↓ . ↓ . . ↓ . . ↓ - ↓ 1156 . ↓ . ↓ . 626p . . ↓ . - ↓ . ↓
+| Lula {▲} | ↓ . ↓ . . ↓ . . ↓ - ↓ 1214p . ↓ . ↓ . 644p . . ↓ . - ↓ . ↓
+| 58 Watertown | 233 . 433 . . 633 . . 833 - 1018 1225p . 233p . 418p . 655p . . 848p . - 1033p . 1233
+| 60 Lake City {▲} ar | #240 . 440 . . ‖640 . . 840 1012 #1025 ‖1232p . #240p . #425p . ‖702p . . 855p . 1027p #1040p . 1240
+| 60 Lake City {▲} lv | 255 . 440 . . 710 . . 840 1017 1040 100p . 255p . 440p . 730p . . 855p . 1032p 1055p . 1240
+| 73 Welborn {▲} | 317 . 502 . . 732 . . 902 - 1102 122p . 317p . 502p . 752p . . 917p . - 1117p . 102
+| 84 Live Oak {▲} | 335 . 520 . . 750 . . 920 - 1120 140p . 335p . 520p . 810p . . 935p . - 1135p . 120
+| 94 Falmouth {▲} | 352 . 537 . . 807 . . 937 - 1137 157p . 352p . 537p . 827p . . 952p . - 1152p . 137
+| 97 Ellaville | 357 . 542 . . 812 . . 942 - 1142 202p . 357p . 542p . 832p . . 957p . - 1157p . 142
+| 113 Madison {▲} ar | 423 . #608 . . 838 . . #1008 - ‖1208p #228p . 423p . ‖608p . 858p . . #1023p . - 1223 . #208
+| 113 Madison {▲} lv | 423 . 623 . . 838 . . 1023 - 1238p 243p . 423p . 638p . 858p . . 1038p . - 1223 . 223
+| 127 Greenville {▲} | 447 . 647 . . 902 . . 1047 - 102p 307p . 447p . 702p . 922p . . 1102p . - 1247 . 247
+| 133 Riverside | 457 . 657 . . 912 . . 1057 - 112p 317p . 457p . 712p . 932p . . 1112p . - 1257 . 257
+| 142 Monticello {▲} | 512 . 712 . . 927 . . 1112 - 127p 332p . 512p . 727p . 947p . . 1127p . - 112 . 312
+| 151 Lloyds X Roads | 527 . 727 . . 942 . . 1127 - 142p 347p . 527p . 742p . 1002p . . 1142p . - 127 . 327
+| 168 Tallahassee {▲} ar | ‖555 . ‖755 . . #1010 . . ‖1155 - #210p #415p . ‖555p . #810p . #1030p . . #1210 . - #155 . #355
+| 168 Tallahassee {▲} lv | 630 830 830 . . 1030 . 1245p 1245p ‖1252p 230p 430p 430p 630p 830p 830p . 1045p . 1230 1230 . 107 215 415 415
+| 184 Havana {▲} | 657 857 857 . . 1057 . 112p 112p 122p 257p 457p 457p 657p 857p 857p . 1112p . 1257 1257 . 107 242 442 442
+| 185 West Havana | 658 858 858 . . 1058 . 113p 113p - 258p 458p 458p 658p 858p 858p . 1113p . 1258 1258 . - 243 443 443
+| 195 Quincy {▲} | 715 915 915 . . 1115 . 130p 130p - 315p 515p 515p 715p 915p 915p . 1130p . 115 115 . - 300 500 500
+| 201 Gretna {▲} | 725 925 925 . . 1127 . 140p 140p - 325p 525p 525p 725p 925p 925p . 1140p . 125 125 . - 310 510 510
+| 205 Mt. Pleasant {▲} | 732 932 932 . . 1132 . 147p 147p - 332p 532p 532p 732p 932p 932p . 1147p . 132 132 . - 317 517 517
+| 215 Chattahoochee {▲} (ET) ar | 748 948 948 . . 1148 . 203p 203p - 348p 548p 548p 748p 948p 948p . 1203 . 148 148 . - 333 533 533
+| 215 Chattahoochee {▲} (CT) lv | 648 848 848 . . 1048 . 103p 103p - 248p 448p 448p 648p 848p 848p . 1103p . 1248 1248 . - 233 433 433
+| 220 Sneads {▲} | 656 856 856 . . 1056 . 111p 111p - 256p 456p 456p 656p 856p 856p . 1111p . 1256 1256 . - 241 441 441
+| 226 Grand Ridge {▲} | 706 906 906 . . 1106 . 121p 121p - 306p 506p 506p 706p 906p 906p . 1121p . 106 106 . - 251 451 451
+| 240 Marianna {▲} ar | #730 930 930 . . ‖1130 . 145p #145p 205p #330p ‖530p 530p #730p 930p #930p . #1145p . 130 #130 . 150 #315 515 ‖515
+| 240 Marianna {▲} lv | 745 . 945 . . 1201p . . 200p . 345p 600p . 745p . 945p . 1159p . . 145 . . 330 . 545
+| 257 Campbellton | ↓ . ↓ . . 1229p . . ↓ . 414p ↓ . ↓ . 1014p . ↓ . . ↓ . . 359 . ↓
+| Greenwood | 800 . 1000 . . ↓ . . 215p . ↓ 615p . 800p . ↓ . 1215 . . 200 . . ↓ . 600
+| Malone {▲} | 810 . 1010 . . ↓ . . 225p . ↓ 625p . 810p . ↓ . 1225 . . 210 . . ↓ . 610
+| Cottonwood, Fla. {▲} | 829 . 1029 . . ↓ . . 244p . ↓ 644p . 829p . ↓ . 1244 . . 229 . . ↓ . 629
+| 278 Dothan, Ala. {▲} ar | #852 . ‖1052 . . #103p . . #305p . ‖448p #707p . #852p . #1048p . #107 . . 252 . . ‖433 . #652
+---
+| 278 Dothan, Ala. {▲} lv | 900 . 1115 . . 115p . . 315p . 515p 715p . 915p . 1100p . 115 . . 315 . . 500 . 715
+| 288 Midland City | f . f . . f . . f . f f . f . f . f . . f . . f . f
+| 296 Newton {▲} | 926 . 1142 . . 141p . . 343p . 543p 743p . 940p . 1125p . 140 . . 340 . . 525 . 741
+| 306 Ozark {▲} | 942 . 1157 . . 157p . . 400p . 600p 759p . 955p . 1139p . 154 . . 354 . . 541 . 757
+| 318 Ariton {▲} | 1000 . 1216p . . 216p . . 419p . 619p 817p . 1012p . 1156p . 211 . . 411 . . 559 . 816
+| 322 Rocky Head | ↓ . f . . ↓ . . f . f ↓ . ↓ . ↓ . ↓ . . ↓ . . f . f
+| 334 Brundidge {▲} | 1020 . 1241p . . 237p . . 445p . 643p 837p . 1030p . 1214 . 229 . . 429 . . 624 . 840
+| Solomon's Place | ↓ . ↓ . . f . . ↓ . f ↓ . f . f . f . . f . . ↓ . ↓
+| 341 Banks {▲} | 1030 . 1251p . . ↓ . . 456p . ↓ 847p . ↓ . ↓ . ↓ . . ↓ . . 634 . 850
+| 351 Troy {▲} ar | 1045 . 106p . . 257p . . 512p . 701p 902p . 1047p . 1230 . 245 . . 445 . . 650 . 906
+| 351 Troy {▲} lv | 1100 . 121p . . 312p . . 527p . 720p 920p . 1105p . 1245 . 300 . . 500 . . 720 . 921
+| 364 Orion | f . f . . f . . f . f f . f . f . f . . f . . f . f
+| 373 Pine Level {▲} | 1132 ▬ 150p . . 344p . ▬ 559p ▬ 750p 950p . 1135p . 115 . 330 . . 532 . . 752 ▬ 953
+| 400 Montgomery, Ala. {▲} ar | 1220p . 243p . . 432p . . 645p . 830p 1030p . 1215 . 155 . 410 . . 620 . . 840 . 1040
+---
+| 400 Montgomery, Ala. {▲} lv | 100p 105p 300p 315p 515p 500p 530p 530p 715p 630p 845p 1045p . 1230 . 215 . 430 630 . 700 . . 905 1100 1100
+| 412 Prattmont {▲} | 121p ↓ 320p ↓ ↓ ↓ ↓ ↓ 735p ↓ ↓ ↓ . 1250 . 235 . 450 ↓ . 720 . . 925 ↓ 1120
