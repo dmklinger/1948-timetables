@@ -1,0 +1,183 @@
+format: 2
+page: bus_0606
+printed: 602
+kind: timetable
+company: Cap Rock Bus Line; Winter Garden Bus Line
+text: Tables 4023-4024
+text: Cap Rock Bus Line, Juanita Stevenson, Owner, Shamrock, Texas
+text: Winter Garden Bus Line, Hollis Ward, Owner, P. O. Box 612, Eagle Pass, Tex. El Paso-Rio Grande Valley Short Route
+
+[signs]
+(2) = Oklahoma Transp. Co.
+(5) = Panhandle Trailways
+(6) = Santa Fe Trailways
+(1) = Baygent Coaches
+f = ? not explained
+↓ = arrow printed down a column
+↑ = arrow printed up a column
+
+[table 4023] Oklahoma City-Mangum-Sayre-Amarillo
+at: 0.04 0.095 0.50 0.28
+company: Cap Rock Bus Line
+date: 1948-06-25
+cols: - - | - -
+days: Dly Dly | Dly Dly
+(3) = Southwestern Greyhound Lines Inc.
+(4) = Panhandle Stages Inc.
+AM AM | ^ | PM PM
+1030 700 | Lv Oklahoma City, Okla. (2) Ar | 625p 950p
+1140 830 | Chickasha (2) | 508p 815p
+1215p 925 | Anadarko (2) | 425p 733p
+157p 1057 | Hobart (2) | 255p 600p
+259p 1159 | Ar Mangum, Okla. (2) Lv | 200p 505p
+== Via Cap Rock Bus Line
+300p 1201p | Lv Mangum, Okla. Ar | 200p 500p
+318p 1218p | Brickman Jct. | 145p 442p
+323p 1223p | Willow Jct. | 140p 437p
+343p ↓ | Delhi Jct. | ↑ 417p
+↓ 1243p | Carter | 120p ↑
+↓ 1251p | Jct. Hwys. 34 & 41 | 114p ↑
+400p 100p | Ar Sayre, Okla. Lv | 100p 400p
+---
+425p 114p | Lv Sayre, Okla. (3) Ar | 1122 156p
+747p 436p | Ar Amarillo, Texas (3) Lv | 800 1015
+---
+510p 110p | Lv Sayre, Okla. (4) Ar | 1135 300p
+710p 310p | Ar Pampa, Tex. (4) Lv | 930 100p
+830p 440p | Ar Borger, Tex. (4) Lv | 810 1155
+840p 440p | Ar Amarillo, Tex. (4) Lv | 800 1135
+
+[table 4024] Dallas-Childress-Oklahoma City-Pampa-Wichita
+at: 0.04 0.30 0.50 0.545
+company: Cap Rock Bus Line
+date: 1948-06-25
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+(3) = Continental Trailways
+(4) = Southwestern Greyhound Lines
+PM AM AM | ^ | PM PM AM
+230p 900 . | Lv Abilene, Texas (2) Ar {OW_fare_3.00/4.50/5.50} | 625p 1000p .
+630p 130p . | Ar Childress (2) Lv {OW_fare_.00/1.50/2.50} | 220p 540p .
+---
+1130 745 200 | Lv Dallas, Tex. (3) Ar {OW_fare_4.85/6.00/6.00} | 650p 1210 435
+1145 800 215 | Ft. Worth (3) {OW_fare_4.30/5.50/5.50} | 631p 1150p 420
+320p 1145 550 | Wichita Falls (3) {OW_fare_2.05/3.55/4.55} | 300p 820p 100
+607p 230p 838 | Ar Childress (3) Lv {OW_fare_.00/1.50/2.50} | 1215p 530p 1028p
+---
+635p 250p 840 | Lv Childress Ar {OW_fare_.00/1.50/2.50} | 1201p 450p 1005p
+f f f | Midway {OW_fare_.50/-/-} | f f f
+725p 340p 925 | Wellington {OW_fare_.75/.75/2.15} | 1115 400p 915p
+f f f | Lutie {OW_fare_1.25/.35/1.75} | f f f
+810p 425p 1005 | Ar Shamrock Lv {OW_fare_1.50/.00/1.40} | 1030 315p 835p
+---
+1053p 712p 1023 | Lv Shamrock (4) Ar {OW_fare_1.50/-/1.40} | 1017 213p 813p
+325 1206 340p | Ar Oklahoma City (4) Lv {OW_fare_4.40/-/4.40} | 530 900 300p
+---
+830p 445p 1010 | Lv Shamrock Ar {OW_fare_1.50/.00/1.40} | 1020 255 820p
+f f f | Twitty {OW_fare_1.75/.25/1.25} | f f f
+855p 510p 1035 | Wheeler {OW_fare_1.90/.40/1.00} | 955 230p 755p
+915p 525p 1050 | Mobeetie {OW_fare_2.25/.75/.75} | 940 215p 740p
+f f f | Laketon {OW_fare_2.45/1.15/.40} | f f f
+1005p 620p 1135 | Ar Pampa Lv {OW_fare_2.50/1.40/.00} | 855 130 655p
+---
+1155p 745p 1135 | Lv Pampa (5) Ar | . 1245p 635
+120 830p 100p | Borger (5) | . 1155 550p
+. 1010p 240p | Spearman (5) | . 1020 420p
+. . 430p | Guyman (5) | . . .
+. 1055p . | Perryton (5) | . 935 345p
+. 1159p . | Ar Liberal (5) Lv | . 830 240p
+---
+. 545 . | Ar Wichita, Kan. (6) Lv | . 1245 830
+[note] Printed sideways beside table 4024: (2)-Abilene Northern Coach. (3)-Continental Trailways. (4)-Southwestern Greyhound Lines. (5)-Panhandle Trailways. (6)-Santa Fe Trailways.
+[note] MISPRINT? 4024, second column read up: 2 55 arriving Shamrock and 1 30 leaving Pampa are printed light (AM), surely PM between 1 30 and 2 30 PM. Third column read up: 6 35 arriving Pampa is printed light, surely PM (between 5 50 PM and 6 55 PM).
+
+[table 4025] Oklahoma City-Mangum-Wellington-Hedley-Amarillo
+at: 0.04 0.545 0.50 0.745
+company: Cap Rock Bus Line
+date: 1948-06-10
+cols: - - | -
+days: Dly Dly | Dly
+(3) = Continental Trailways
+PM AM | ^ | PM
+130p . | Lv Oklahoma City, Okla. (2) Ar | 625p
+240p . | Chickasha (2) | 508p
+320p . | Anadarko (2) | 425p
+502p . | Hobart (2) | 255p
+605p . | Ar Mangum, Okla. (2) Lv | 200p
+---
+610p . | Lv Mangum, Okla. Ar | 1135
+630p . | Reed | 1105
+650p . | Vinson, Okla. | 1050
+725p . | Ar Wellington, Tex. Lv | 1020
+---
+725p . | Lv Wellington Ar | .
+810p . | Shamrock | .
+1005p . | Ar Pampa Lv | .
+---
+915p . | Lv Wellington Ar | 925
+1005p . | Ar Childress Lv | 840
+---
+. 830 | Lv Wellington Ar | 1010
+. 850 | Quail | 950
+. 920 | Ar Hedley Lv | 920
+---
+. 953 | Lv Hedley (3) Ar | 803
+. 1135 | Ar Amarillo, Tex. (3) Lv | 600
+
+[table 4030] Del Rio-Eagle Pass-Laredo
+at: 0.505 0.255 0.955 0.44
+company: Winter Garden Bus Line
+date: 1948-06-21
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ | PM PM PM
+400p 930 . | Lv San Angelo, Texas Ar {OW_fare_.00/-/3.85/5.35/7.30} | 125p 815p .
+430p 1000 . | Christoval {OW_fare_.45/-/3.50/5.00/7.30} | 1255p 745p .
+515p 1045 . | Eldorado {OW_fare_1.00/-/2.95/4.45/7.30} | 1210p 700p .
+545p 1115 . | Ar Sonora Lv {OW_fare_1.35/-/2.50/4.00/7.00} | 1140 630p .
+630p 1140 . | Lv Sonora Ar {OW_fare_1.35/.00/2.50/4.00/7.00} | 1130 615p .
+850p 200p . | Ar Del Rio Lv {OW_fare_3.85/2.50/.00/1.50/4.50} | 900 400p .
+855p 200p 700 | Lv Del Rio Ar {OW_fare_3.85/2.50/.00/1.50/4.50} | 855 115p 715p
+945p 250p 750 | Quemado {OW_fare_4.85/3.50/1.00/1.00/3.50} | 800 1215p 600p
+950p 255p 755 | Normandy {OW_fare_4.85/3.50/1.00/1.00/3.50} | 755 1210p 555p
+1025p 325p 825 | Ar Eagle Pass Lv {OW_fare_5.35/4.00/1.50/.00/3.00} | 730 1140 530p
+. 330p 830 | Lv Eagle Pass Ar {OW_fare_5.35/4.00/1.50/.00/3.00} | . 1130 525p
+. 430p 1025 | Ar Carrizo Springs Lv {OW_fare_6.20/4.85/2.35/.85/2.15} | . 1015 425p
+. 440p 1030 | Lv Carrizo Springs Ar {OW_fare_6.20/4.85/2.35/.85/2.15} | . 1015 410p
+. 455p 1000? | Crystal City {OW_fare_6.45/5.10/2.60/1.10/2.40} | . . 455p
+. 455p 1050 | Asherton {OW_fare_6.60/5.25/2.75/1.25/1.85} | . 1000 345p
+. 510p 1130 | Catarina {OW_fare_6.85/5.50/3.00/1.50/1.55} | . 945 330p
+. 635p 100p | Ar Laredo Lv {OW_fare_7.30/6.60/4.50/3.00/.00} | . 815 200p
+---
+. 700p 200p | Lv Laredo (1) Ar | . . 100p
+. 1055p 555p | McAllen | . . 855
+. 120 620p | Ar Brownsville, Tex. (1) Lv | . . 630
+[note] MISPRINT? 4030, third column read down, Crystal City: the figure looks like 1000 (blotted), light; it stands between 10 30 and 10 50.
+[note] MISPRINT? 4030, third column read up, Crystal City: printed 4 55 PM between 3 45 PM at Asherton and 4 10 PM at Carrizo Springs; surely 3 55.
+
+[table 4031] Eagle Pass-Brackettville-Spofford
+at: 0.505 0.445 0.955 0.60
+company: Winter Garden Bus Line
+date: 1948-06-21
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM PM
+430p 930 | Lv Eagle Pass, Tex. Ar {OW_fare_.00/1.10} | 145p 810p
+530p 1030 | Ar Spofford {OW_fare_.25/.25} | 1245p 710p
+530p 1045 | Lv Spofford {OW_fare_.25/.25} | 1245p 655p
+545p 1100 | Ar Brackettville Lv {OW_fare_1.10/.00} | 1230p 640p
+545p . | Lv Brackettville Ar {OW_fare_1.10/.00} | 1220p 620p
+615p . | Cline {OW_fare_-/-} | 1150 550p
+645p . | Ar Uvalde Lv {OW_fare_-/-} | 1120 525p
+710p . | Lv Uvalde Ar {OW_fare_-/-} | 1055 500p
+725p . | Knippa {OW_fare_-/-} | 1045 440p
+740p . | Sabinal {OW_fare_-/-} | 1020 420p
+800p . | D'Hanis {OW_fare_-/-} | 1000 400p
+815p . | Ar Hondo Lv {OW_fare_-/-} | 945 345p
+815p . | Lv Hondo Ar {OW_fare_-/-} | 945 345p
+830p . | Dunlay {OW_fare_-/-} | 930 325p
+845p . | Castroville {OW_fare_-/-} | 920 315p
+935p . | Ar San Antonio, Tex. Lv {OW_fare_3.05/-} | 830 230p
+[note] At the foot of table 4023: (2)-Oklahoma Transp. Co. (3)-Southwestern Greyhound Lines Inc. (4)-Panhandle Stages Inc. At the foot of table 4025: (2)-Oklahoma Transp. Co. (3)-Continental Trailways.
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[skipped] map of Winter Garden Bus Line and connecting carriers (Del Rio, Eagle Pass, La Pryor, Crystal Springs, Carrizo Springs, Laredo; to El Paso, Dallas, Houston, Corpus Christi, Brownsville)
