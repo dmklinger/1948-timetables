@@ -324,7 +324,7 @@ def table(P,t,i,far):
             if x is None: 
                 if r['type'] in('rule','block') and cur is not None: cur['soft']=True
                 continue
-            if r['type']=='stop' and (w_:=inside(x)):      # the bus guide: a heavy bar ends one bus, and another begins below it, on days of its own ('Dly AM', 'ExS PM')
+            if (w_:=inside(x)) and (r['type']=='stop' or w_=='bar'):      # the bus guide: a heavy bar ends one bus, and another begins below it, on days of its own ('Dly AM', 'ExS PM')
                 if w_=='bar' or w_[0]: cur=None; gap=barred=True
                 if w_=='bar': cut_=len(pieces); over=None if not up else over
                 elif w_[0] and up:      # upwards the heading is met after its times
