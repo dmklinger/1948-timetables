@@ -1,0 +1,100 @@
+format: 2
+page: bus_0512
+printed: 508
+kind: timetable
+company: The Canada Coach Lines, Limited
+text: International Baggage Regulations: refer to page 30 for important customs regulations
+text: Francis Farwell, President and Managing Director. Terminal Bldg., Hamilton, Ontario
+text: Eastern Daylight Saving Time
+
+[signs]
+□ = Saturdays, Sundays and Holidays only.
+○ = Daily except Sundays and Holidays.
+† = Except Sundays.
+♦ (small pear-shaped sign) = Sundays and Holidays only.
+Dly = Daily.
+* = Daily.
+▲ = Interline ticket office.
+
+[table 2742E] Buffalo-Niagara Falls-St. Catharines-Hamilton-Galt-Kitchener-Guelph-Brantford-Simcoe-Tillsonburg-St. Thomas
+at: 0.04 0.14 0.95 0.33
+date: 1948-04-25
+clock: Eastern Daylight
+cols: - - - - - - - - - - - - - - - | - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly □
+PM PM PM PM PM PM PM PM PM PM PM AM AM AM AM | ^ READ DOWN / READ UP | AM PM PM PM PM PM PM PM AM AM PM AM AM
+. . . . . 1100p 900p 700p 500p 300p 100p 1100 900 . . | lv Buffalo, N.Y. {▲} ar | 1000 1220p 350p 450p 650p 850p . 1120p . . . . .
+. . . . . 1145p 945p 745p 545p 345p 145p 1145 945 . . | lv Niagara Falls, N.Y. {▲} lv | 900 1115 145p 345p 545p 745p 845p 1015p 1215 . . . .
+. . . . . 1155p 955p 755p 555p 355p 155p 1155 955 740 650 | lv Niagara Falls, Ont. lv | 855 1105 135p 335p 535p 735p 835p 1005p 1205 □105 . . .
+. . . . . 1235 1035p 835p 635p 435p 235p 1235p 1035 820 720 | ar St. Catharines, Ont. lv | 820 1030 100p 300p 500p 700p 800p 930p 1130p □1230 . . .
+---
+. . . . . . 1035p 835p 635p 435p 235p 1235p 1035 820 720 | lv St. Catharines, Ont. ar | 820 1030 100p 300p 500p 700p 800p 930p 1130p □1230 . . .
+. . . . . . 1150p 1000p 800p 600p 400p 200p 1200p 945 845 | ar Hamilton, Ont. lv | 700 900 1130 130p 330p 530p 630p 800p 1000p □1115p . . .
+---
+. . . . . . . 1030p □805p 610p 410p . 1230p 1015 715 | lv Hamilton, Ont. ar | ○835 ♦915 1120 . 220p 520p . 730p . □1115p 1020p . .
+. . . . . . . 1130p □900p 715p 510p . 130p 1120 820 | ar Galt, Ont. ar | ○735 ♦815 1015 . 115p 415p . 630p . □1015p 915p . .
+. . . . . . . 1205 □935p 750p 550p . 205p 1150 850 | ar Kitchener, Ont. lv | ○700 ♦740 940 . 1240p 340p . 550p . □940p 840p . .
+---
+. . . . . . . 1030p □805p 610p 430p . 1230p 1010 720 | lv Hamilton, Ont. ar | †820 . 1120 120p . 520p . 725p □930p □1245 . . .
+. . . . . . . 1140p □910p 720p 540p . 140p 1120 830 | ar Guelph, Ont. lv | †710 . 1010 1210p . 410p . 615p □820p □1140p . . .
+---
+1115p 1000p 900p 800p 700p 600p 500p 400p 300p 200p 100p 1200p 1100 1000 900 | lv Hamilton, Ont. ar | . ○830 1105 105p 305p 505p 605p 705p 805p 1005p 1105p 1205 □105
+1210 1055p 955p 855p 755p 655p 555p 455p 355p 255p 155p 1255p 1155 1055 955 | ar Brantford, Ont. lv | . ○725 1010 1210p 210p 410p 510p 610p 710p 910p 1010p 1110p □1210
+---
+. . . . . . . 1030p . 530p 430p . 140p 1100 900 | lv Hamilton, Ont. ar | 1010 . . 1220p 320p . 610p 735p . □1020p 200p . .
+. . . . . . . 1215 . 720p 600p . 330p 1235p 1050 | ar Simcoe, Ont. lv | 825 . . 1050 135p . 425p 605p . □835p 1215p . .
+---
+. . . . . . . . . . . . 335p . 1055 | lv Simcoe, Ont. ar | 820 . . . . . 420p . . . . . .
+. . . . . . . . . . . . 445p . 1150 | ar Tillsonburg, Ont. ar | 725 . . . . . 325p . . . . . .
+. . . . . . . . . . . . 535p . 1240p | ar St. Thomas, Ont. lv | 625 . . . . . 235p . . . . . .
+
+[table 2742F] Summer Bus and Boat Service, Buffalo to Toronto
+at: 0.04 0.35 0.95 0.485
+clock: Eastern Daylight
+company: The Canada Coach Lines, Limited; C. S. Lines
+cols: - - - -
+days: Dly SSH_only Dly_ExSSH SSH_only
+text: Summer Bus and Boat Service - Buffalo-Niagara Falls, N.Y.-Niagara Falls, Ont.-Queenston-Toronto. Fare columns of the tariffs are blank.
+text: Columns 1 to 3: May 15th to Sept. 26th. Column 4: June 12th to Sept. 11th. SSH only = Sat., Sun., Hol. only; Dly ExSSH = Dly Except Sat., Sun., Hol.
+note #1,#2,#3 = May 15th to Sept. 26th.
+note #4 = June 12th to Sept. 11th.
+AM PM PM PM | ^
+900 500p 700p 1000p | lv Buffalo, N.Y. (C. C. Lines) {▲}
+915 515p 715p 1015p | lv Fort Erie (C. C. Lines) {▲}
+945 545p 745p 1045p | lv Chippewa (C. C. Lines) {▲}
+1020 545p 745p 1050p | lv Niagara Falls, N.Y. (N.Y.C. Depot) (C. C. Lines) {▲}
+1025 550p 750p 1100p | lv Niagara Falls, N.Y. (Term.) (C. C. Lines) {▲}
+1030 605p 805p 1130p | lv Niagara Falls, Ont. (U. Br.) (C. C. Lines) {▲}
+1035 610p 810p 1135p | lv Niagara Falls, Ont. (L. Br.) (C. C. Lines) {▲}
+1055 630p 830p 1155p | ar Queenston (C. C. Lines)
+---
+1105 630p 840p 1215 | lv Queenston (C. S. Lines)
+1140 705p 920p - | lv Niagara-on-the-Lake (C. S. Lines)
+140p 905p 1120p 250 | ar Toronto, Ont. (C. S. Lines) {▲}
+
+[table 2742F] Summer Bus and Boat Service, Toronto to Buffalo
+at: 0.04 0.50 0.95 0.63
+clock: Eastern Daylight
+company: The Canada Coach Lines, Limited; C. S. Lines
+cols: - - - -
+days: Dly SSH_only Dly_ExSSH SSH_only
+text: Summer Bus and Boat Service - Buffalo-Niagara Falls, N.Y.-Niagara Falls, Ont.-Queenston-Toronto. Fare columns of the tariffs are blank.
+text: Columns 1 to 3: May 15th to Sept. 26th. Column 4: June 12th to Sept. 11th. SSH only = Sat., Sun., Hol. only; Dly ExSSH = Dly Except Sat., Sun., Hol.
+note #1,#2,#3 = May 15th to Sept. 26th.
+note #4 = June 12th to Sept. 11th.
+AM PM PM PM | ^
+815 200p 600p 930p | lv Toronto, Ont. (C. S. Lines) {▲}
+1020 415p 800p 1130p | ar Niagara-on-the-Lake (C. S. Lines)
+1055 450p 835p 1205 | ar Queenston (C. S. Lines)
+---
+1100 455p 845p 1210 | lv Queenston (C. C. Lines)
+1120 515p 905p 1230 | ar Niagara Falls, Ont. (L. Br.) (C. C. Lines) {▲}
+1135 535p 910p 1235 | ar Niagara Falls, Ont. (U. Br.) (C. C. Lines) {▲}
+1140 530p 915p 1245 | ar Niagara Falls, N.Y. (Term.) (C. C. Lines) {▲}
+1145 535p 920p 1250 | ar Niagara Falls, N.Y. (N. Y. C. Depot) (C. C. Lines) {▲}
+1145 545p 920p 1245 | ar Chippewa (C. C. Lines) {▲}
+1210p 610p 945p 110 | ar Fort Erie (C. C. Lines) {▲}
+1250p 650p 1025p 150 | ar Buffalo, N.Y. (C. C. Lines) {▲}
+
+[note] Queenston: The Canada Coach Lines Limited makes connections with Canada Steamship Lines for Toronto. Niagara Falls: Direct connections to all points on the Canada Coach Lines System. Toronto: Connections to all points via Railway, Steamship or Motor Coach. Buffalo: Connections to points in U.S., via Motor Coach, Rail or Steamship. ♦ (as printed) = Limited space available on Saturdays-Holidays. Schedules subject to change without notice. No baggage checked.
+[note] Gray Line Tours: The Canada Coach Lines Limited, Union Bus Depot, Niagara Falls, Ont.; Niagara Scenic Bus Lines, Inc., Foot of Falls Street, Niagara Falls, N. Y.
