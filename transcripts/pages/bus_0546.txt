@@ -1,0 +1,180 @@
+format: 2
+page: bus_0546
+printed: 542
+kind: timetable
+company: Blue Ribbon Lines Corporation
+
+[signs]
+Dly = Daily
+ExS = Daily except Sunday
+⊙ (small circled dot) = Bus change
+▲ = Agency stations to which baggage may be checked
+‖ = Meal stop
+
+[note] C. E. Fannin, President, Ashland, Kentucky.
+[note] Connections: At Maysville, Ky. for Flemingsburg, Morehead, Lexington, Frankfort, Cannal City, Ky. At Portsmouth, Ohio for Columbus and northern points. At Ashland, Ky. for Louisa, Paintsville, Prestonsburg and Pikeville, Ky. and Huntington, W. Va. and Charleston, W. Va. and all points east and southeast.
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 midnight) is shown in bold face type.
+
+[table 3437] ASHLAND-RUSSELL-GREENUP-PORTSMOUTH (Westbound, read down)
+at: 0.05 0.09 0.72 0.17
+date: 1948-06-14
+clock: Eastern Standard
+cols: - - - - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM | ^ |
+500 515 615 715 815 915 1015 1115 1215p 115p 215p 315p 415p 515p 615p 715p 815p 915p 1015p 1145p | lv Ashland, Ky. {▲}
+520 530 630 730 830 930 1030 1130 1230p 130p 230p 330p 430p 530p 630p 730p 830p 930p 1030p 1200 | Russell, Ky.
+525 540 635 735 835 935 1035 1135 1235p 135p 235p 335p 435p 535p 635p 735p 835p 935p 1035p 1205 | Raceland
+540 600 650 750 850 950 1050 1150 1250p 150p 250p 350p 450p 550p 650p 750p 850p 950p 1050p 1225 | Greenup {▲}
+620 . 735 835 935 1035 1135 1235p 135p 235p 335p 435p 535p 635p 735p 835p 935p 1035p 1135p . | ar Portsmouth, Ohio {▲}
+
+[table 3437] PORTSMOUTH-GREENUP-RUSSELL-ASHLAND (Eastbound, read down)
+at: 0.05 0.17 0.72 0.245
+date: 1948-06-14
+clock: Eastern Standard
+cols: - - - - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM AM | ^ |
+. 545 645 745 845 945 1045 1145 1245p 145p 245p 345p 445p 545p 645p 745p 845p 945p 1045p . | lv Portsmouth, Ohio {▲}
+600 630 730 830 930 1030 1130 1230p 130p 230p 330p 430p 530p 630p 730p 830p 930p 1030p 1130p 1225 | Greenup, Ky. {▲}
+615 645 745 845 945 1045 1145 1245p 145p 245p 345p 445p 545p 645p 745p 845p 945p 1045p 1145p 1240 | Raceland
+620 650 750 850 950 1050 1150 1250p 150p 250p 350p 450p 550p 650p 750p 850p 950p 1050p 1150p 1245 | Russell
+645 705 805 905 1005 1105 1205p 105p 205p 305p 405p 505p 605p 705p 805p 905p 1005p 1105p 1205 1255 | ar Ashland, Ky. {▲}
+
+[table 3437A] ASHLAND-PORTSMOUTH-MAYSVILLE-CINCINNATI
+at: 0.04 0.248 0.50 0.58
+date: 1948-06-14
+clock: Eastern Standard
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ READ DOWN] [READ UP | PM PM PM AM
+415p 1215p 815 500 | lv Ashland, Ky. {▲} ar | 105p 405p 805p 1205
+450p 1250p 850 540 | Greenup, Ky. {▲} | 1230p 330p 730p 1130p
+535p 135p 935 620 | ar Portsmouth, O. {▲ ⊙} lv | 1145 245p 645p 1045p
+---
+545p 145p 945 645 | lv Portsmouth, O. {▲ ⊙} ar | 1130 230p 615p 1020p
+558p 158p 958 658 | Firebrick, Ky. | 1115 215p 600p 1010p
+604p 204p 1004 704 | St. Paul | 1110 210p 555p 1002p
+610p 210p 1010 710 | Quincy | 1100 200p 545p 956p
+616p 216p 1016 716 | Garrison | 1055 155p 540p 951p
+627p 227p 1027 727 | Black Oak | 1045 145p 530p 943p
+635p 235p 1035 735 | Vanceburg {▲} | 1035 135p 520p 935p
+650p 250p 1050 750 | Clarksburg | 1027 127p 512p 927p
+655p 255p 1055 755 | Charters | 1020 120p 505p 920p
+705p 305p 1105 805 | Ribolt | 1010 110p 455p 910p
+712p 312p 1112 812 | Tollesboro {▲} | 1000 100p 445p 900p
+720p 320p 1120 820 | Rectorville | 953 1253p 438p 853p
+726p 326p 1126 826 | Plumville | 945 1245p 430p 845p
+‖740p 340p 1140 840 | ar Maysville, Ky. {▲} lv | 930 1230p 415p ‖830p
+---
+‖755p 355p 1155 855 | lv Maysville, Ky. {▲} ar | 915 1215p 405p ‖815p
+810p 410p 1210p 910 | Moranburg | 905 1205p 355p 805p
+822p 422p 1222p 922 | Fernleaf | 852 1152 342p 752p
+830p 430p 1230p 930 | Germantown {▲} | 845 1145 335p 745p
+845p 445p 1245p 945 | Brooksville {▲} | 830 1130 320p 730p
+851p 451p 1251p 951 | Powersville | 822 1125 315p 725p
+900p 500p 100p 1000 | Willow | 818 1121 311p 721p
+905p 505p 105p 1005 | Berlin | 812 1115 305p 715p
+910p 510p 110p 1010 | Western Hill | 806 1109 259p 709p
+915p 515p 115p 1015 | Lenoxburg | 800 1103 252p 703p
+918p 518p 118p 1018 | Caddo | 753 1058 248p 658p
+925p 525p 125p 1025 | Mt. Auburn | 746 1051 241p 651p
+931p 531p 131p 1031 | Peach Grove | 740 1045 235p 645p
+936p 536p 136p 1036 | Wesley Chapel | 735 1040 230p 640p
+943p 543p 143p 1043 | Flag Springs | 730 1035 223p 635p
+947p 547p 147p 1047 | Calif. X Rds. | 725 1030 218p 630p
+1000p 605p 205p 1105 | Alexandria | 715 1012 157p 612p
+1010p 613p 213p 1113 | Cold Springs | 707 1002 148p 602p
+1015p 620p 220p 1120 | Ft. Thomas | 702 955 140p 555p
+1020p 628p 228p 1128 | Newport | 655 947 132p 547p
+1025p 635p 235p 1135 | Covington, Ky. {▲} | 650 940 125p 540p
+1030p 645p 245p 1145 | ar Cincinnati, O. {▲} lv | 645 930 115p 530p
+
+[table 3437B] PORTSMOUTH-VANCEBURG
+at: 0.04 0.585 0.50 0.68
+date: 1948-06-14
+clock: Eastern Standard
+cols: - - - - - | - - - - -
+days: Dly ExS Dly ExS ExS | ExS ExS ExS Dly Dly
+PM PM PM AM AM | ^ READ DOWN] [READ UP | AM AM PM PM AM
+1135p 645p 415p 1145 735 | lv Portsmouth, O. ar | 555 905 130p 545p 110
+1143p 658p 425p 1158 745 | Firebrick, Ky. | 545 855 115p 535p 100
+1149p 704p 430p 1204p 750 | St. Paul | 535 850 110p 530p 1255
+1155p 710p 440p 1210p 755 | Quincy | 525 845 100p 520p 1245
+1205 716p 445p 1216p 800 | Garrison | 520 840 1255p 515p 1240
+1215 727p 455p 1227p 810 | Black Oak | 510 830 1245p 505p 1230
+1225 735p 500p 1235p 820 | ar Vanceburg, Ky. lv | 500 820 1235p 500p 1225
+
+[table 3437C] LEXINGTON-NICHOLASVILLE-WILMORE
+at: 0.04 0.68 0.49 0.81
+date: 1948-04-01
+clock: Eastern Standard
+company: Phillips Coach Line
+text: Otis Phillips, Owner, Nicholasville, Ky.
+♟ = No Sunday service to points indicated
+○ = Saturday and Sunday only
+* = Daily
+cols: - - - - - - - - - - -
+days: ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM PM PM PM PM PM PM PM | ^ READ DOWN |
+. ♟700 . 945 . ♟100p . ♟330p . 600p . | lv Wilmore, Ky.
+600 ♟720 830 1000 1201p 125p 300p 345p 530p 615p 700p | Nicholasville
+625 ♟750 900 1030 1230p 155p 330p 415p 600p . 730p | ar Lexington, Ky.
+---
+745 900 1000 1130 100p 230p ♟415p 515p 630p 630p 1000p | lv Lexington, Ky.
+*815 930 1030 1200p 130p 300p ♟445p 545p 700p 700p 1030p | Nicholasville
+. 945 . ♟1215p . ♟315p . 600p . . ○1045p | ar Wilmore, Ky.
+
+[table 3437D] PHILADELPHIA-DE KALB-LOUISVILLE-MERIDIAN
+at: 0.50 0.305 0.96 0.43
+date: 1947-10-22
+clock: Central Standard (CST)
+company: De Kalb & Western Transportation Company
+text: De Kalb, Miss.
+cols: 1 7 3 5 | 2 6 4 8
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+text: the numbers are headed Run Numbers
+PM PM AM AM | ^ Mls READ DOWN] [READ UP | AM AM PM PM
+300p . 710 . | 29 lv Philadelphia, Miss. ar | 935 . 535p .
+320p . 730 . | 19 Cross Roads | 904 . 504p .
+339p . 746 . | 11 Dr. Clarks | 846 . 446p .
+405p . 810 . | 0 ar De Kalb lv | 820 . 420p .
+---
+. 230p ↓ 630 | 71 lv Louisville ar | . 1005 ↑ 605p
+. 312p ↓ 712 | 54 Kirk's | . 923 ↑ 523p
+. 330p ↓ 729 | 47 Preston | . 905 ↑ 506p
+. 415p ↓ 810 | 32 ar DeKalb lv | . 820 ↑ 420p
+---
+. 420p 820 . | 32 lv DeKalb ar | . 800 415p .
+. 452p 852 . | 17 Daleville | . 728 342p .
+. 535p 935 . | 0 ar Meridian, Miss. lv | . 645 300p .
+
+[table 3437E] BUCKINGHAM-RICHMOND
+at: 0.50 0.44 0.96 0.63
+date: 1948-06-16
+clock: ? not stated
+company: James River Bus Lines
+text: W. J. Shepherd, Owner, Buckingham, Virginia
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+[note] Printed sideways beside the table: Connections at Richmond for all points. At Buckingham for Lexington and points west.
+PM AM AM | ^ Mls READ DOWN] [READ UP | AM PM PM
+450p 730 600 | 0 lv Buckingham, Va. ar | 1110 630p 1030p
+457p 737 606 | 4 Sprouses Cor. | 1105 625p 1025p
+502p 742 612 | 7 Dillwyn | 1100 618p 1018p
+508p 748 617 | 12 Alpha | 1055 610p 1010p
+515p 755 622 | 14 Gold Hill | 1050 605p 1005p
+520p 805 630 | 17 Arvonia | 1042 555p 955p
+525p 810 635 | 19 Bremo Bluff | 1032 548p 948p
+538p 818 645 | 24 Fork Union | 1025 540p 940p
+545p 823 749 | 27 Dixie | 1020 534p 934p
+550p 830 700 | 32 Columbia | 1010 525p 925p
+600p 840 710 | 37 Fife | 1000 515p 915p
+607p 847 717 | 42 Chapel Hill | 955 510p 910p
+615p 855 725 | 47 Goochland | 945 500p 900p
+620p 900 730 | 54 State Farm | 938 455p 855p
+625p 905 735 | 57 Crozier | 935 450p 850p
+637p 915 745 | 64 Manakin | 925 440p 840p
+647p 928 755 | 67 Ridge Road | 915 428p 828p
+715p 955 820 | 79 ar Richmond, Va. lv | 845 400p 800p
+[note] MISPRINT? Table 3437E, third column read down, at Dixie: printed 7 49, between 6 45 at Fork Union and 7 00 at Columbia; 6 49 is surely meant.

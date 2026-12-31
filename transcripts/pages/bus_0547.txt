@@ -1,0 +1,110 @@
+format: 2
+page: bus_0547
+printed: 543
+kind: timetable, map
+company: Service Coach Lines, Inc.
+text: We Serve Georgia's Coastal Playgrounds. Visit The Golden Isles. "Service Our Name - Service Our Aim". Service Bus Lines, Inc. Service Coach Line, Inc.
+
+[signs]
+★ = Intrastate passengers only, to or from these points until further notice.
+▵ = Change buses for Hinesville or Statesboro.
+▪ = Via Southern Stages.
+♟ (drop shape) = Via Southeastern Greyhound Lines.
+▲ = Agency stations to which baggage may be checked.
+= = Service discontinued due to road conditions until further notice.
+✤ = Via Service Bus Lines, Inc.
+# = Rest Stop.
+f = flag stop.
+⊙ or x = Modern Coach.
+ExS = Except Sunday.
+SS = Saturday and Sunday only.
+Sat. = Saturday only.
+⁑ = Atlantic Greyhound Lines.
+* = Daily.
+● = This service will not operate on Tuesday, Wednesday and Thursday.
+Dly = Daily
+♦ = ? not explained (small pointed mark beside stations of table 3444A; the nearest explained sign is the drop shape, Via Southeastern Greyhound Lines)
+
+[note] George T. Morris, President; J. M. Fincher, Vice Pres. and General Mgr.; Dublin, Ga.
+[note] Additional Service Coach Lines, Inc. Schedules on Following Page.
+[skipped] map of the lines of Service Coach Lines and Service Bus Lines with connecting carriers and routes not in operation
+
+[table 3443] SYLVANIA-STATESBORO-HINESVILLE-GLENNVILLE-JESUP-BRUNSWICK, GA.
+at: 0.05 0.60 0.29 0.775
+date: 1948-01-10
+clock: Eastern Standard
+cols: - | -
+days: ● | ●
+[note] The mark at the head of both columns and beside the stations Sylvania to Ludowici is read as the round dot (will not operate Tuesday, Wednesday and Thursday).
+PM | ^ DOWN] [UP | PM
+545p | lv Sylvania, Ga. {●} ar | 315p
+608p | Dover {●} | 250p
+620p | Clito {●} | 237p
+#630p | ar Statesboro {●} lv | 230p
+---
+635p | lv Statesboro {●} ar | 222p
+705p | Claxton {●} | 152p
+735p | Glennville {●} | 122p
+#810p | ar Ludowici {●} lv | 1250p
+★815p | lv Ludowici {●} ar | #1245p
+★837p | Jesup {✤} | ★1220p
+★843p | Gardi {✤} | ★1208p
+★859p | Mt. Pleasant {✤} | ★1152
+★906p | Everett City {✤} | ★1145
+★940p | ar Brunswick, Ga. {✤} lv | ★1115
+
+[table 3444] BAXLEY-SAVANNAH
+at: 0.31 0.60 0.55 0.775
+date: 1948-04-01
+clock: Eastern Standard
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ DOWN] [UP | AM PM
+340p 715 | lv Baxley, Ga. {✤} ar | 1115 825p
+356p 731 | Surrency {✤} | 1103 813p
+404p 739 | Brentwood {✤} | 1055 805p
+414p 749 | Odum {✤} | 1045 755p
+422p 757 | Redland {✤} | 1038 748p
+430p 805 | ar Jesup {✤} lv | 1030 740p
+440p 810 | lv Jesup ar | 1022 722p
+508p 830 | Ludowici | 1000 700p
+517p 835 | Aimar | 951 651p
+520p 840 | Walthourville | 948 648p
+530p 852 | Hinesville | 938 638p
+533p 855 | Flemington | 935 635p
+538p 901 | McIntosh | 930 630p
+549p 912 | Midway | 920 620p
+608p 930 | Richmond Hill | 902 602p
+619p 936 | Brinson | 851 551p
+621p 938 | Fawcett | 849 549p
+635p 1000 | ar Savannah, Ga. lv | 830 530p
+
+[table 3444A] DOTHAN-COLUMBUS-WAYCROSS-BRUNSWICK
+at: 0.57 0.575 0.96 0.775
+date: 1948-04-15
+clock: Eastern Standard
+company: Service Bus Lines, Inc.
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+AM AM AM AM | ^ READ DOWN] [READ UP | PM PM PM PM
+1035 600 . . | lv Dothan, Ala. {♦} ar | 435p 830p . .
+118p 840 . . | lv Bainbridge, Ga. {♦} ar | 353p 753p . .
+145p 900 615 . | lv Tallahassee, Fla. {♦} ar | 310p 715p . 1100p
+245p 1125 710 . | lv Thomasville, Ga. {♦} ar | 207p 617p . 1008p
+410p 1248p 833 . | lv Valdosta {♦} ar | 1242p 452p . 844p
+552p 230p 1015 . | ar Waycross {♦} lv | 1100 310p . 705p
+---
+1235p 700 ↓ . | lv Columbus {♦} ar | 700p ↑ . 120
+315p 935 ↓ . | lv Albany {♦} ar | 425p ↑ . 1022p
+435p 1055 ↓ . | lv Tifton {♦} ar | 305p ↑ . 900p
+630p 1250p ↓ . | ar Waycross {♦} lv | 110p ↑ . 705p
+---
+630p 315p 1100 830 | lv Waycross, Ga. {▲} ar | 950p 155p 520p 703p
+655p 338p 1123 855 | Hoboken {▲} | 938p 130p 458p 639p
+712p 355p 1140 913 | ar Nahunta lv | 910p 112p 440p 622p
+715p 400p 1145 918 | lv Nahunta ar | 905p 107p 435p 617p
+723p 407p 1152 925 | Lulaton | 853p 100p 423p 610p
+730p 415p 1159 933 | Atkinson | 845p 1253p 415p 603p
+738p 422p 1206p 940 | Waynesville | 838p 1246p 408p 557p
+830p 502p 1246p 1025 | Arco | 750p 1206p 320p 520p
+835p 507p 1252p 1030 | ar Brunswick, Ga. {▲} lv | 745p 1201p 315p 515p

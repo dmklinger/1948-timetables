@@ -1,0 +1,207 @@
+format: 2
+page: bus_0589
+printed: 585
+kind: timetable
+company: Wallen Bus Line
+text: Tables 3790-3797
+text: Willie Wallen, Owner, Bismarck, Mo. No Interline Tickets Accepted
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+ExS = Daily except Sundays.
+Sat = Saturday only.
+Dly = Daily.
+Sun = Sunday only.
+H = Via Hillsboro.
+# = Rest stop.
+Fri = Friday only.
+♦ (drop or bulb shaped sign) = Friday only.
+‡ (two drops) = Except Fri.
+
+[table 3790] St. Louis-Ironton-Ellington-Van Buren
+at: 0.04 0.09 0.50 0.31
+date: 6-10-48
+cols: - - - - - | - - - - - -
+days: Dly ExS Dly Dly Dly | Dly Dly Dly Dly Dly ExS
+PM PM PM PM AM | ^ | AM PM PM PM AM PM
+600p . 300p 1200p 800 | 0 lv St. Louis, Mo. {▲} ar | 800 1210p 425p 825p . .
+635p . 335p 1235p 905 | 12 Mehlville | 725 1135 355p 755p . .
+655p . H 1255p H | 25 Barnhart | H 1115 H 735p . .
+705p . H 105p H | 30 Herculaneum Jct. | H 1110 H 725p . .
+710p 330p H 110p 910 | 35 Festus Jct. | 700 1100 H 715p 700 320p
+710p 330p H 110p 910 | 35 Crystal City Jct. | 700 1100 H 715p 700 320p
+725p 350p H 125p 930 | 45 Jct. 21-61-67 | 645 1045 H 700p 645 300p
+#735p 400p 430p #135p #1000 | 50 De Soto | 630 1030 #245p #645p 630 245p
+745p . 440p 145p 1010 | 51 Oil Station | 625 1025 240p 640p . .
+810p . 505p 215p 1035 | 67 Old Mines | 610 1000 215p 610p . .
+825p . 520p 230p 1050 | 73 Potosi {▲} | 555 945 155p 555p . .
+850p . 545p 250p 1115 | 85 Caledonia | 530 925 130p 535p . .
+900p . 555p 300p 1125 | 90 Belleview | 520 915 120p 520p . .
+905p . 600p 305p 1130 | 93 Graniteville | 510 910 115p 515p . .
+910p . 605p 310p 1135 | 96 Pilot Knob | 505 905 105p 505p . .
+#915p . 615p 315p #1145 | 98 ar Ironton {▲} lv | 500 900 100p 500p . .
+♦930p . ‡630p . 1205p | 98 lv Ironton {▲} ar | . 850 . #455p . .
+♦935p . ‡635p . 1210p | 100 Arcadia | . 845 . 450p . .
+♦950p . ‡650p . 1225p | 110 Hogan | . 830 . 435p . .
+♦1005p . ‡700p . 1245p | 120 Lesterville | . 815 . 415p . .
+♦1020p . ‡725p . 100p | 130 Centerville | . 800 . 400p . .
+♦1050p . ‡755p . 130p | 150 Ellington {▲} | . 730 . 305p . .
+♦1105p . ‡805p . 150p | 159 Filling Station | . 720 . 245p . .
+♦1120p . ‡820p . 205p | 167 Jct. 60-21 | . 700 . 230p . .
+♦1130p . ‡835p . . | 175 ar Van Buren, Mo. lv | . 650 . . . .
+
+[table 3791] Ironton-Farmington
+at: 0.04 0.31 0.50 0.37
+date: 6-10-48
+cols: - - | - - -
+days: ExS ExS | ExS ExS Sat
+PM AM | ^ | AM PM PM
+330p 650 | 0 lv Ironton, Mo. ar | 840 530p 500p
+340p 700 | 8 Iron Mountain | 825 520p 450p
+355p 715 | 13 Hog Eye | 820 505p 445p
+410p 730 | 15 Doe Run | 810 450p 430p
+420p 750 | 20 ar Farmington, Mo. lv | 800 440p 420p
+
+[table 3792] Ironton-Bismarck-Flat River
+at: 0.04 0.37 0.50 0.44
+date: 6-10-48
+cols: - - - | - - -
+days: Dly Fri ExS | Fri Dly ExS
+PM PM AM | ^ | PM AM PM
+530p . 650 | 0 lv Ironton, Mo. ar | . 550 430p
+540p . 700 | 8 Iron Mountain | . 540 410p
+550p 710p 710 | 14 Bismarck | 430p 530 220p
+. 725p 720 | 21 Elvins | 415p . 205p
+. 730p 725 | 23 ar Flat River, Mo. lv | 410p . 200p
+
+[table 3793] Ironton-Piedmont-Jct. 60-21
+at: 0.50 0.09 0.95 0.27
+date: 6-10-48
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM PM
+330p 900 | 0 lv Ironton, Mo. ar | 1240p 615p
+335p 905 | 2 Arcadia | 1235p 610p
+345p 915 | 10 Hogan | 1220p 557p
+347p 917 | 11 Glover | 1217p 555p
+351p 921 | 13 Chloride | 1215p 553p
+400p 930 | 18 Sabula | 1206p 543p
+404p 934 | 20 Annapolis | 1202p 539p
+414p 944 | 25 Vulcan | 1154 529p
+418p 948 | 27 Des Arc | 1150 525p
+428p 958 | 33 Gads Hill | 1140 515p
+445p 1015 | 40 Piedmont | 1126 500p
+. 1025 | 46 Junction J.-34 | 1116 .
+. 1026 | 47 Leeper | 1114 .
+. 1028 | 48 Black River Bridge | 1112 .
+. 1031 | 50 Wayne & Reynolds Line | 1108 .
+. 1034 | 52 Clear Water Dam Jct. | 1105 .
+. 1044 | 59 Garwood | 1055 .
+. 1049 | 62 ar Jct. 60-21, Mo. lv | 1050 .
+
+[table 3794] St. Louis-Hillsboro-De Soto
+at: 0.50 0.27 0.95 0.37
+date: 6-10-48
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ | AM PM PM
+1200p 300p 830 | 0 lv St. Louis, Mo. ar | 800 425p 1210p
+1235p 335p 905 | 12 Mehlville | 730 355p 1130
+1240p 340p 910 | 14 South Afton | 725 350p 1125
+1245p 345p 915 | 17 West Mattese | 720 345p 1120
+1250p 350p 920 | 20 Meramec River | 715 340p 1115
+105p 400p 930 | 28 Antonia Jct. | 700 325p 1100
+120p 415p 945 | 36 Hillsboro | 645 305p 1045
+135p 430p 1000 | 44 ar De Soto, Mo. lv | 630 250p 1030
+
+[table 3795] Ironton-Fredericktown
+at: 0.50 0.37 0.73 0.44
+date: 6-10-48
+cols: - - | - -
+days: Dly Sat | Sat Dly
+PM AM | ^ | AM PM
+100p 930 | 0 lv Ironton, Mo. ar | 1110 330p
+110p 940 | 4 Lake Killarney | 1100 320p
+120p 950 | 10 Roselle | 1050 310p
+130p 1000 | 15 Oak Grove | 1040 300p
+140p 1010 | 20 ar Fredericktown lv | 1030 250p
+
+[note] Printed under the station names: Kansas City, Mo., 917 McGee; Kansas City, Kans., 730 State Ave.; Lawrence, Kans., 1008 Massachusetts.
+[table 3796] Kansas City-Bonner Springs-Lawrence
+at: 0.04 0.45 0.71 0.61
+company: Kaw Valley Stages
+date: 6-23-48
+reads: down
+clock: Central Standard
+text: W. R. Taylor, General Manager, 1709 Minnesota Avenue, Kansas City, Kansas
+ExS = Daily except Sunday.
+cols: | - - - - - - - - - - - - - - - - - - - -
+days: | ExS Dly Dly ExS Dly Dly Dly Dly ExS Dly Dly ExS Dly ExS Dly Dly ExS Dly Dly Dly
+| ^ | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM AM
+| lv Kansas City, Mo. {fare .00} | . 645 725 750 900 1000 1100 1245p 200p 310p 410p . 510p . 610p 710p 810p 930p 1115p 1215
+| lv Kansas City, Kans. {fare .00} | 605 700 740 805 915 1015 1115 100p 215p 325p 425p 426p 525p 530p 625p 725p 825p 945p 1130p 1230
+| Turner {fare .20} | 625 720 800 825 935 1035 1135 120p 235p 345p 445p 446p 545p 550p 645p 745p 845p 1005p 1150p 1250
+| Muncie {fare .25} | 632 726 806 830 941 1041 1141 126p 241p 351p 451p 452p 551p 556p 651p 751p 851p 1011p 1156p 1256
+| Edwardsville {fare .30} | 640 735 815 839 950 1050 1150 135p 250p 400p 500p 501p 600p 605p 700p 800p 900p 1020p 1205 105
+| Lake Forest {fare .35} | 648 737 819 843 953 1053 1153 137p 253p 403p 503p 504p 603p 608p 703p 803p 903p 1023p 1208 108
+| Bonner Springs {fare .35} | 650 745 825 850 958 1100 1200p 145p 300p 408p 510p 510p 610p 615p 710p 810p 910p 1030p 1215 115
+| Linwood {fare .50} | 715 . . . 1025 . . . . 435p . . . . . . . . . .
+| ar Lawrence, Kans. {fare .75} | 740 . . . 1050 . . . . 500p . . . . . . . . . .
+
+[note] Printed with the station names: Lawrence, Kans., 1008 Massachusetts; Kansas City, Kan., 7th and Minnesota Ave.; Kansas City, Mo., 917 McGee St.
+[table 3796] Lawrence-Bonner Springs-Kansas City
+at: 0.04 0.61 0.71 0.74
+company: Kaw Valley Stages
+date: 6-23-48
+reads: down
+clock: Central Standard
+ExS = Daily except Sunday.
+B = Bluff Road.
+cols: | - - - - - - - - - - - - - - - - - - - -
+days: | ExS Dly Dly ExS Dly ExS Dly Dly ExS Dly Dly ExS Dly ExS Dly Dly ExS Dly Dly Dly
+| ^ | AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Lawrence, Kans. {fare .00} | . . . . . 810 . 1100 . . . . . . . 510p . . . .
+| Lindwood {fare .25} | . . . . . 835 . 1125 . . . . . . . 535p . . . .
+| Bonner Springs {fare .45} | 520 540 615 645 750 900 1000 1146 1245p 200p 300p 330p 400p 430p 500p 600p 700p 815p 1000p 1100p
+| Lake Forest {fare .45} | 528 548 623 652 757 905 1007 1152 1252p 207p 307p 337p 407p 437p 507p 607p 707p 822p 1007p 1107p
+| Edwardsville {fare .50} | 530 550 625 654 800 908 1009 1155 1255p 209p 309p 340p 409p 440p 509p 609p 709p 824p 1009p 1109p
+| Muncie {fare .60} | 537 559 634 702 809 914 1018 1203p 103p 218p 318p 349p 418p 449p 518p 618p 718p 833p 1018p 1118p
+| Turner {fare .65} | B 605 640 707 815 919 1023 1208p 109p 223p 323p B 423p B 523p 623p 723p 839p 1023p 1123p
+| Kansas City, Kan. {fare .75} | 555 625 700 720 835 939 1043 1225p 125p 240p 340p 415p 440p 515p 540p 640p 740p 855p 1040p 1140p
+| ar Kansas City, Mo. | . 635 715 740 850 955 1055 1240p 140p 255p 355p . 455p . 555p 655p 755p 910p 1055p 1155p
+
+[table 3797] St. Louis, Mo.-Vienna, Mo.
+at: 0.73 0.45 0.95 0.71
+company: V-K Bus Lines
+date: 12-1-47
+text: John J. Morrison, Owner, Lemay, Mo.
+f = Flag stop.
+Dly = Daily.
+SH = Sundays and Holidays only.
+♦ (drop or bulb shaped sign) = No local passengers transported between St. Louis and Jct. 50 and 28.
+cols: - - | - -
+days: Dly SH | Dly SH
+PM AM | ^ | AM PM
+430p 900 | 0 lv St. Louis, Mo. {♦} ar | 1000 800p
+f f | 15 Kirkwood Jct. {♦} | f f
+f f | 22 Valley Park Jct. {♦} | f f
+f f | 27 Eureka {♦} | f f
+f f | 29 Allenton {♦} | f f
+f f | 35 Pacific {♦} | f f
+f f | 41 Gray Summit {♦} | f f
+540p 1000 | 44 ar The Diamonds {♦} lv | 850 650p
+555p 1025 | 44 lv The Diamonds {♦} ar | 835 635p
+f f | 54 Union {♦} | f f
+f f | 65 Beaufort {♦} | f f
+f f | 68 Leslie {♦} | f f
+f f | 74 Gerald {♦} | f f
+645p 1115 | 79 Rosebud {♦} | 745 545p
+647p 1117 | 80 Jct. 50 & 28 {♦} | 743 543p
+655p 1125 | 85 Owensville | 735 535p
+701p 1131 | 89 Canaan | 729 529p
+706p 1136 | 92 Bland | 724 524p
+714p 1144 | 97 Belle | 716 516p
+724p 1154 | 104 Lanes Prairie | 706 506p
+737p 1207p | 112 Vichy Jct. | 653 453p
+753p 1223p | 123 Jct. 28 & 63 | 637 437p
+800p 1230p | 127 ar Vienna, Mo. lv | 630 430p

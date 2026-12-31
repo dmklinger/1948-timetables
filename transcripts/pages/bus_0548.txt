@@ -1,0 +1,316 @@
+format: 2
+page: bus_0548
+printed: 544
+kind: timetable
+company: Service Coach Lines, Inc.
+
+[signs]
+# = explained on page 543 (Rest Stop)
+f = explained on page 543 (flag stop)
+▪ = explained on page 543 (Via Southern Stages)
+♟ (drop shape) = explained on page 543 (Via Southeastern Greyhound Lines)
+✤ = explained on page 543 (Via Service Bus Lines, Inc.)
+X = explained on page 543 (Modern Coach)
+= = explained on page 543 (Service discontinued due to road conditions until further notice)
+● = explained on page 543 (This service will not operate on Tuesday, Wednesday and Thursday)
+‖ = ? not explained
+↳ = arrow from this column into the column to its right
+Dly = Daily
+
+[table 3445] COLUMBUS-MACON-DUBLIN-LUDOWICI-BRUNSWICK-SAVANNAH
+at: 0.05 0.085 0.64 0.48
+date: 1948-06-01
+clock: Eastern Standard
+cols: - - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+[note] Printed sideways in the second column read down, rows Lyons to Richmond Hill: Lyons to Savannah via Atlantic Trailways. In the first column read up, rows Reidsville to Richmond Hill: Savannah to Lyons via Atlantic Trailways.
+[note] At Macon an arrow leads from the first column read down (arriving from Atlanta 901p) into the second column.
+[note] In the sixth column read up an arrow runs from Brunswick rows up to Ludowici and hooks left into the fifth column.
+[note] MISPRINT? Table 3445, seventh column read up, at Rock Ledge Rd.: printed bold 12 24 between 10 32 at Minter and 10 21 at Orland Rd.; 10 24 is surely meant.
+PM PM PM AM AM AM AM AM | ^ READ DOWN] [READ UP | PM PM PM PM PM PM AM
+. 520p 400p 1100 830 515 . . | lv Columbus, Ga. {▪} ar | 1250p 335p 620p 820p 1105p . 300
+. ↓ 524p ↓ 954 ↓ . . | lv Butler {▪} ar | 1126 ↑ 456p ↑ 945p . ↑
+. ↓ 541p ↓ 1013 ↓ . . | lv Reynolds {▪} ar | 1107 ↑ 437p ↑ 927p . ↑
+. 622p ↓ 1202p ↓ 610 . . | lv Talbotton {▪} ar | ↑ 233p ↑ 718p ↑ . 200
+. 725p 605p 105p 1035 715 . . | lv Roberta {▪} ar | 1045 130p 415p 615p 905p . 100
+. 810p 650p 150p 1120 805 . . | ar Macon {▪} lv | 1000 1245p 330p 530p 815p . 1215
+---
+615p 600p 300p 100p 1000 645 200 . | lv Atlanta {♟} ar | 1212p 157p ‖557p 827p #1159p . #416
+↓ 635p ↓ ↓ 1035 ↓ ↓ . | Jonesboro {♟} | ↑ ↑ ↑ ↑ 1125p . ↑
+↓ 728p ↓ ↓ 1117 ↓ ↓ . | Griffin {♟} | ↑ ↑ ↑ ↑ 1043p . ↑
+↓ 754p ↓ ↓ 1143 ↓ ↓ . | Barnesville {♟} | ↑ ↑ ↑ ↑ 1006p . ↑
+650p ↓ 335p 135p ↓ 720 235 . | Stockbridge {♟} | 1137 122p 522p 752p ↑ . 341
+706p ↓ 351p 151p ↓ 736 251 . | Mc Donough {♟} | 1121 106p 506p 736p ↑ . 325
+738p ↓ 434p 234p ↓ 819 323 . | Jackson {♟} | 1049 1234p 434p 653p ↑ . 253
+817p 816p 513p 302p 1205p 858 402 . | Forsyth {♟} | 959 1144 344p 614p 944p . 214
+901p 900p 557p #345p 1249p 942 446 . | ar Macon {♟} lv | 915 1100 300p 530p 900p . 130
+---
+↳ 945p 700p 400p 100p 1000 630 . | lv Macon, Ga. ar | 850 1055 235p 510p 810p . 1215
+. 1015p 730p 432p 132p 1032 . . | Gordon | 820 1025 159p 437p 737p . .
+. 1030p 746p 450p 150p 1046 715 . | Irwinton | 803 1008 142p 422p 722p . 1129p
+. 1045p 803p 508p 208p 1100 732 . | Nichollsville | 741 951 125p 406p 705p . .
+. #1110p #827p #530p #230p #1125 #755 . | ar Dublin lv | 715 925 100p 340p 640p . 1050p
+. 1115p 830p 535p 235p 1130 800 . | lv Dublin ar | #710 #910 #1245p #325p #635p . #1047p
+. 1130p 846p 550p 250p 1145 815 . | Minter | 653 856 1228p 311p 620p . 1032p
+. 1138p 854p 558p 258p 1152 823 . | Rock Ledge Rd. | 646 847 1221p 303p 612p . 1224p
+. 1140p 857p 601p 301p 1154 826 . | Orland Rd. | 643 844 1218p 300p 609p . 1021p
+. 1145p 906p 608p 308p 1201p 835 . | Soperton | 634 835 1207p 249p 558p . 1012p
+. 1152p ↓ 615p 315p 1208p 843 . | Tarrytown | 628 ↑ 1201p 242p 551p . 1006p
+. ↓ 928p ↓ ↓ ↓ ↓ . | Mt. Vernon | ↑ 811 ↑ ↑ ↑ . ↑
+. ↓ 931p ↓ ↓ ↓ ↓ . | Ailey | ↑ 808 ↑ ↑ ↑ . ↑
+. 1201 942p 630p 330p 1220p 854 . | Higgston | 614 757 1147 232p 537p . 952p
+. 1205 #948p 635p #335p 1225p 900 . | ar Vidalia lv | 608 750 1140 225p 530p . 946p
+. 1210 950p 635p 340p 1225p 905 . | lv Vidalia ar | 608 745 1140 #221p #524p . 946p
+. 1225 958p 643p 348p 1233p 915 . | Lyons | 600 735 1130 213p 516p . 936p
+. ↓ 1022p #706p 412p #1255p 938 . | ar Reidsville lv | - 715 1105 150p 453p . 918p
+. - 1022p 715p 412p 100p 938 . | lv Reidsville ar | - 715 #1054 #145p 453p . 918p
+. - 1035p 739p 436p 125p 1005 . | ar Glennville lv | - 653 1030 122p 430p . 855p
+. - 1115p 812p 508p 200p 1040 . | ar Ludowici lv | - 624 1000 1250p 400p . 824p
+---
+. - ↓ 825p 508p 200p 1045 . | lv Ludowici ar | - ↑ 1000 1245p 400p ↑ 800p
+. - ↓ 847p 527p 222p 1107 . | Jesup | - ↑ 937 1225p 337p ↑ 737p
+. - ↓ 855p 538p 232p 1117 . | Gardi | - ↑ 927 1206p 327p ↑ 727p
+. - ↓ 909p 554p 248p 1133 . | Mt. Pleasant | - ↑ 911 1152 311p ↑ 711p
+. - ↓ 915p 602p 255p 1140 . | Everett City | - ↑ 904 1145 304p ↑ 704p
+. - 225 945p 630p 325p 1210p . | ar Brunswick lv | - 321 830 1115 230p ↑ 630p
+---
+. - 1115p 812p 508p 200p 1040 830 | lv Ludowici ar | - 624 1000 1250p 400p 700p 824p
+. - f 825p 520p 213p 1053 840 | Walthourville | - f 948 1235p 345p 648p f
+. - 1136p 834p 530p 222p 1102 852 | Hinesville | - 602 938 1225p 338p 638p 802p
+. - 1154p 853p 549p 240p 1120 912 | Midway | - 544 920 1206p 320p 620p 744p
+. - 1210 912p 608p 300p 1138 930 | Richmond Hill | - 527 902 1146 300p 602p 726p
+. 245 1235 940p 635p 330p 1205p 1000 | ar Savannah, Ga. lv | 300 500 830 1115 230p 530p 700p
+
+[table 3446] MILLEDGEVILLE-BRUNSWICK-SAVANNAH
+at: 0.645 0.085 0.955 0.48
+date: 1948-06-01
+clock: Eastern Standard
+s = Sunday only.
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+[note] Printed sideways in the first column of each side, rows Ludowici to Brunswick: Via AGL & Midway. Arrows at Ludowici (both Ludowici rows) show that the service passes from the Ludowici arrival to the Ludowici departure for Savannah, round the Brunswick block.
+[note] The raised marks at Milledgeville (second column read down and read up) are blots, read as the s (Sunday only) of this table; the minutes of the up time are unclear (30 or 38).
+PM PM PM | ^ DOWN] [READ UP | AM PM PM
+#700p s355p 100p | lv Milledgeville, Ga. ar | 1055 s230p? 525p
+720p 417p 120p | Clem Johns | 1033 208p 503p
+736p 430p 136p | McIntyre | 1017 152p 447p
+745p 440p 144p | ar Irwinton lv | 1010 145p 440p
+746p 450p 150p | lv Irwinton ar | 1008 142p 422p
+803p 508p 208p | Nichollsville | 951 125p 406p
+#827p #530p #230p | ar Dublin lv | 925 100p 340p
+830p 535p 235p | lv Dublin ar | 910 #1245p #325p
+846p 550p 250p | Minter | 856 1228p 311p
+906p 608p 308p | Soperton | 835 1207p 249p
+928p ↓ ↓ | Mt. Vernon | 811 ↑ ↑
+931p ↓ ↓ | Ailey | 808 ↑ ↑
+↓ 615p 315p | Tarrytown | ↑ 1201p 242p
+942p 630p 330p | Higgston | 757 1147 232p
+948p 635p #335p | ar Vidalia lv | 750 1140 225p
+950p 635p 340p | lv Vidalia ar | 745 1140 221p
+958p 643p 348p | Lyons | 735 1130 213p
+1022p #706p 412p | ar Reidsville lv | 715 1105 150p
+1022p 715p 412p | lv Reidsville ar | 715 #1054 #145p
+1045p 739p 436p | Glennville | 653 1030 122p
+1115p 812p 508p | ar Ludowici, Ga. lv | 624 1000 1250p
+---
+- 825p 508p | lv Ludowici, Ga. ar | - 1000 1245p
+- 847p 527p | Jesup | - 937 1225p
+- 855p 538p | Gardi | - 927 1206p
+- 909p 554p | Mt. Pleasant | - 911 1152
+- 915p 602p | Everett City | - 904 1145
+225 945p 630p | ar Brunswick lv | 321 830 1115
+---
+1115p 812p 508p | lv Ludowici ar | 624 1000 1250p
+1136p 834p 530p | ar Hinesville lv | 602 938 1225p
+1136p 834p 530p | lv Hinesville ar | 602 938 1225p
+1154p 853p 549p | Midway | 544 920 1206p
+1210 912p 608p | Richmond Hill | 527 902 1146
+1235 940p 635p | ar Savannah, Ga. lv | 500 830 1115
+
+[table 3447] ORANGEBURG-SYLVANIA-GLENNVILLE-BRUNSWICK
+at: 0.04 0.485 0.25 0.82
+date: 1948-04-20
+clock: Eastern Standard
+cols: - | -
+days: Dly | Dly
+PM | ^ DOWN] [UP | PM
+345p | lv Orangeburg, SC ar | 220p
+415p | Bamberg | 150p
+440p | Olar | 125p
+450p | Ulmers | 115p
+456p | Sycamore | 109p
+505p | Allendale, S.C. | 100p
+524p | State Line Ga.-SC | 1241p
+550p | ar Sylvania, Ga. lv | 1215p
+555p | lv Sylvania, Ga. ar | 1210p
+617p | Dover | 1147
+628p | Clito | 1136
+635p | ar Statesboro lv | 1130
+640p | lv Statesboro ar | 1125
+706p | Claxton | 1100
+730p | ar Glennville lv | 1035
+739p | lv Glennville ar | 1030
+815p | Ludowici | 1000
+837p | Jesup | 937
+845p | Gardi | 927
+851p | Grangerville | 919
+859p | Mt. Pleasant | 911
+906p | Everett City | 904
+940p | ar Brunswick, Ga. lv | 830
+
+[table 3448] DUBLIN-HAWKINSVILLE-CORDELE-ALBANY
+at: 0.26 0.48 0.48 0.65
+date: 1948-02-02
+clock: Eastern Standard
+cols: - | -
+days: ● | ●
+AM | ^ DOWN] [UP | PM
+945 | lv Dublin, Ga. {=} ar | 810p
+1002 | Dudley | 754p
+1030 | Goldsboro | 732p
+1049 | Cochran | 714p
+#1106 | ar Hawkinsville lv | 657p
+1111 | lv Hawkinsville ar | #652p
+1122 | Fountains Mill | 642p
+1139 | Scarborough's | 626p
+1154 | Noble Burtons | 612p
+1207p | Vienna | 600p
+#1222p | ar Cordele lv | 545p
+1229p | lv Cordele ar | #540p
+1243p | Raines Rd. | 524p
+1255p | Warwick | 512p
+107p | Oakfield | 500p
+127p | Mercer Mill | 440p
+153p | ar Albany, Ga. {=} lv | 415p
+
+[table 3449] SYLVANIA-SWAINSBORO-MACON
+at: 0.26 0.65 0.48 0.82
+date: 1948-06-01
+clock: Eastern Standard
+cols: - | -
+days: Dly | Dly
+AM | ^ DOWN] [UP | PM
+630 | lv Sylvania, Ga. ar | 830p
+701 | Millen | 759p
+= | Midville | =
+= | Summertown | =
+= | Blun | =
+730 | Garfield | 729p
+740 | Graymont | 719p
+#759 | ar Swainsboro lv | 700p
+805 | lv Swainsboro ar | 654p
+830 | Kite | 631p
+855 | Wrightsville | 606p
+925 | ar Dublin lv | 535p
+925 | lv Dublin ar | 530p
+1008 | Irwinton | 450p
+1025 | Gordon | 432p
+1055 | ar Macon, Ga. lv | 400p
+
+[table 3453] SAVANNAH-WAYCROSS-JACKSONVILLE-DOTHAN
+at: 0.49 0.485 0.72 0.805
+date: 1948-01-10
+clock: Eastern Standard
+cols: - | -
+days: Dly | Dly
+AM | ^ DOWN] [UP | PM
+830 | lv Savannah, Ga. ar | 635p
+849 | Fawcett | 621p
+851 | Brinson | 619p
+902 | Richmond Hill | 608p
+920 | Midway | 549p
+930 | McIntosh | 538p
+935 | Flemington | 533p
+938 | Hinesville | 530p
+948 | Wathourville | 520p
+951 | Aimar | 517p
+1000 | ar Ludowici lv | 508p
+1000 | lv Ludowici ar | 502p
+#1022 | ar Jesup lv | #440p
+1030 | lv Jesup ar | 430p
+1047 | Broadhurst | 413p
+1052 | McKinnon | 408p
+1104 | Hortense | 356p
+1121 | Nahunta {✤} | 339p
+1138 | Hoboken {✤} | 322p
+1159 | ar Waycross {✤} lv | 300p
+---
+337p | lv Waycross {♟} ar | 1238p
+435p | Folkston, Ga. {♟} | 1140
+↓ | Hilliard, Fla. {♟} | ↑
+511p | Callahan {♟} | 1104
+528p | Dinsmore {♟} | ↑
+545p | ar Jacksonville, Fla. {♟} lv | 1030
+---
+100p | lv Waycross, Ga. {X} ar | 1250p
+256p | ar Tifton {X} lv | 1055
+420p | ar Albany {X} lv | 935
+700p | ar Columbus {X} lv | 700
+---
+1100 | lv Waycross {X} ar | 1015
+1243p | ar Valdosta {X} lv | 833
+209p | ar Thomasville, Ga. {X} lv | 710
+315p | ar Tallahassee, Fla. {X} lv | 615
+350p | ar Bainbridge, Ga. {X} lv | .
+430p | ar Dothan, Ala. {X} lv | .
+
+[table 3454] SAVANNAH-JESUP-FOLKSTON-ST. MARYS
+at: 0.73 0.385 0.95 0.585
+date: 1948-05-14
+clock: Eastern Standard
+cols: - | -
+days: Dly | Dly
+PM | ^ DOWN] [UP | PM
+230p | lv Savannah, Ga. ar | 1205p
+300p | Richmond Hill | 1138
+320p | Midway | 1120
+338p | Hinesville | 1102
+345p | Walthoursville | 1053
+400p | ar Ludowici lv | 1040
+405p | lv Ludowici ar | 1040
+427p | Jesup | 1020
+444p | Broadhurst | 1008
+449p | McKennon | 1003
+459p | Hortense | 951
+516p | ar Nahunta lv | 934
+521p | lv Nahunta ar | 934
+527p | Hickox | 924
+537p | Winokur | 912
+549p | Newell | 901
+608p | ar Folkston lv | 850
+615p | lv Folkston ar | 850
+649p | Kingsland | 816
+715p | ar St. Marys, Ga. lv | 800
+
+[table 3456] AUGUSTA, GA.-BRUNSWICK, GA.
+at: 0.73 0.59 0.95 0.805
+date: 1948-02-02
+clock: Eastern Standard
+cols: - | -
+days: ● | ●
+PM | ^ DOWN] [UP | PM
+330p | lv Augusta, Ga. {=} ar | 1215p
+↓ | County Home | ↑
+↓ | Gracewood | ↑
+↓ | Hepzibah | ↑
+409p | Blythe | 1141
+418p | Keysville | 1132
+433p | St. Clair | 1117
+435p | Palmer's X | 1115
+441p | Gough | 1109
+450p | Vidette | 1100
+501p | Rosier | 1049
+510p | Magruder | 1040
+514p | Lawson's X | 1036
+523p | Midville | 1027
+532p | Summertown | 1018
+537p | Blun | 1013
+543p | Modoc | 1007
+549p | ar Swainsboro lv | 1000
+549p | lv Swainsboro ar | #950
+615p | Stillmore | 922
+637p | Metter | 858
+652p | Cobbtown | 841
+704p | Collins | 829
+715p | ar Reidsville {=} lv | 815
+

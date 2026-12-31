@@ -1,0 +1,192 @@
+format: 2
+page: bus_0590
+printed: 586
+kind: timetable
+company: Harrison Motor Coaches
+text: Tables 3802-3809a
+text: James Akers, Owner, Harrison, Arkansas. Central Standard Time
+
+[signs]
+Dly = Daily
+ExS = Daily except Sunday.
+Sat = Saturday only.
+
+[skipped] map of the route of Harrison Motor Coaches and connecting carriers
+
+[table 3802] Harrison-Yellville-Mountain Home
+at: 0.04 0.28 0.50 0.43
+date: 4-12-48
+clock: Central Standard
+X = Sunnyland Stages.
+S = Santa Fe Trailways. (printed "Santa Fe Trailwasy.")
+cols: - - - | - - -
+days: ExS Dly Dly | ExS Dly Dly
+PM AM PM | ^ | AM PM PM
+. 840 905p | lv Springfield, Mo. {X} ar | 1115 455p 1035p
+---
+. 800 300 | lv Little Rock, Ark. {S} ar | . 504p 1138p
+---
+. 750 1235 | lv Joplin, Mo. {S} ar | 1159 455p 1148p
+---
+. 1245p 509 | ar Harrison, Ark. lv | 742 1241p 735p
+---
+515p 1245p 750 | 0 lv Harrison, Ark. ar {fare .00} | 740 1159 430p
+525p 1255p 800 | 4 Bellefonte lv | 730 1150 420p
+530p 100p 805 | 10 Olvey Road | 720 1140 410p
+535p 105p 810 | 13 Harmon | 715 1135 405p
+550p 115p 820 | 19 Pyatt | 705 1125 355p
+605p 130p 835 | 23 Snow | 650 1110 340p
+610p 135p 840 | 26 Geo. Creek {fare .50} | 645 1105 335p
+620p 145p 855 | 31 Yellville {fare .75} | 635 1055 325p
+635p 155p 910 | 39 Flippin {fare .95} | 620 1040 310p
+645p 205p 920 | 43 Cotter {fare 1.10} | 615 1035 300p
+655p 215p 930 | 46 Gassville | 605 1025 250p
+710p 230p 935 | 52 ar Mountain Home, Ark. lv {fare 1.40} | 555 1015 240p
+
+[table 3803A] Clinton, Ark.-Brinkley, Ark.
+at: 0.04 0.47 0.50 0.65
+company: R. K. Adams Bus Line
+date: 6-16-48
+text: R. K. Adams, Owner, Searcy, Arkansas
+Dly = Daily.
+ExS = Daily except Sunday.
+cols: - - - - - | - - - - - -
+days: ExS Dly ExS Dly Dly | Dly Dly ExS Dly ExS ExS
+[note] No Interline Tickets accepted. (also printed down the station column, beside a brace over all stations)
+PM PM AM AM AM | ^ | PM PM PM AM PM AM
+. 255p . . 720 | 0 lv Clinton, Ark. ar | 610p . . 1110 . .
+. 320p . . 750 | 11 lv Shirley lv | 535p . . 1040 . .
+. 405p . . 835 | 25 lv Edgemont lv | 450p . . 950 . .
+. 430p . . 900 | 33 lv Miller lv | 425p . . 925 . .
+. 455p . . 925 | 40 ar Heber Springs lv | 400p . . 900 . .
+220p 500p 715 . 930 | 40 lv Heber Springs ar | 355p . 1200p 840 615p .
+305p 540p 755 . 1010 | 56 lv Pangburn lv | 315p . 1120 800 535p .
+335p 610p 825 . 1040 | 72 ar Searcy lv | 244p . 1050 730 505p .
+340p 615p 830 630 1100 | 72 lv Searcy ar | 230p 525p 1045 715 500p 840
+355p 625p 845 640 1110 | 77 ar Kensett lv | 215p 510p 1030 700 445p 825
+400p . . 645 1115 | 77 lv Kensett ar | 210p 510p . . . 825
+415p . . 655 1130 | 82 lv Higginson lv | 200p 455p . . . 810
+445p . . 725 1200p | 89 lv Griffithville lv | 130p 425p . . . 740
+525p . . 805 1240p | 110 ar Des Arc lv | 1250p 345p . . . 700
+. . . 810 1250p | 110 lv Des Arc ar | 1245p 340p . . . .
+. . . 900 135p | 124 lv Cotton Plant lv | 1200p 255p . . . .
+. . . 930 205p | 136 ar Brinkley, Ark. lv | 1130 225p . . . .
+
+[table 3804] Little Rock-Batesville-Mtn. View-Oil Trough
+at: 0.04 0.66 0.50 0.82
+company: Stewart-Gray Bus Line
+date: 1-18-48
+clock: Central Standard
+text: W. A. Stewart and C. E. Gray, Mgrs., Batesville, Ark. Intrastate Operations Only.
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ | AM PM
+330p 700 | lv Little Rock, Ark. ar {fare .00} {fare 2.05} | 1100 600p
+420p 750 | Conway {fare .00} {fare 1.70} | 1010 510p
+440p 810 | Greenbrier {fare .85} {fare 1.45} | 920 450p
+520p 850 | Quitman {fare 1.10} {fare 1.10} | 900 400p
+600p 900 | Heber Springs {fare 1.45} {fare .85} | 830 330p
+730p 1100 | ar Batesville lv {fare 2.05} {fare .00} | 700 200p
+---
+230p 700 | lv Batesville ar {fare .00} {fare .85} | 1130 600p
+415p 845 | ar Mountain View lv {fare .85} {fare .00} | 945 420p
+---
+345p 1100 | lv Batesville ar {fare .00} {fare .35} | 825 120p
+430p 1145 | ar Oil Trough, Ark. lv {fare .35} {fare .00} | 730 1230p
+[note] Connections at Little Rock with Southwestern Greyhound Lines, Arkansas Motor Coaches and Crown Coach.
+
+[note] Table 3805, Dardanelle Transfer Co. A. P. Rudowsky, Vice President; E. D. Callan, Auditor; C. E. Hall, General Manager; General Office, Dardanelle, Ark. RUSSELLVILLE-DARDANELLE, 6-15-47.
+[note] Leaves Russellville 7 00, 8 45, 9 30 and 11 45 a.m.; 1 15, 2 30, 3 55 and 6 25 p.m.
+
+[table said] Russellville-Dardanelle
+from: note
+cols: - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+700 845 930 1145 115p 230p 355p 625p | lv Russellville
+
+[note] Leaves Dardanelle 7 30, 9 10, and 10 00 a.m.; 12 08, 2 00, 3 00, 3 43 and 9 28 p.m.
+
+[table said] Dardanelle-Russellville
+from: note
+cols: - - - - - - - -
+kind #1,#2,#3,#4,#5,#6,#7,#8 = Bus
+730 910 1000 1208p 200p 300p 343p 928p | lv Dardanelle
+
+[note] Table 3805: Running Time 15 minutes.
+
+[table 3806] Harrison-Russellville
+at: 0.62 0.20 0.85 0.31
+company: Hughes Bus Line
+date: 6-20-48
+text: Russellville, Arkansas. George O. Hughes, Owner
+cols: - | -
+days: Dly | Dly
+PM | ^ | AM
+200p | lv Harrison, Ark. ar {fare .00} {fare 2.50} | 1130
+215p | Crooked Creek {fare .20} {fare 2.40} | 1110
+230p | Marble Falls {fare .25} {fare 2.25} | 1100
+245p | Pruitt {fare .35} {fare 2.15} | 1045
+300p | Jasper {fare .50} {fare 2.00} | 1030
+400p | Deere {fare .90} {fare 1.65} | 940
+410p | Cowell {fare 1.00} {fare 1.45} | 925
+430p | Lurton {fare 1.25} {fare 1.25} | 900
+445p | Sand Gap {fare 1.35} {fare 1.15} | 845
+600p | Dover {fare 2.25} {fare .20} | 720
+630p | ar Russellville, Ark. lv {fare 2.50} {fare .00} | 700
+
+[table 3808] Shelbyville-Mexico
+at: 0.51 0.32 0.96 0.43
+company: Finley Bus Line
+date: 3-6-48
+clock: Central Standard
+text: Robert H. Finley, Owner, Mexico, Missouri
+▲ = ? not explained
+ExS = Daily except Sundays.
+cols: - - | - - -
+days: Dly Dly | ExS Dly Dly
+PM AM | ^ | AM PM PM
+405p 850 | 0 lv Shelbyville, Mo. {▲} ar | . 345p 855p
+420p 905 | 8 Shelbina {▲} | . 330p 840p
+455p 945 | 26 Paris {▲} | 945 255p 805p
+545p 1030 | 52 ar Mexico, Mo. {▲} lv | 855 215p 715p
+
+[table 3809] Mountain Home-West Plains
+at: 0.51 0.45 0.96 0.61
+company: Finley Bus Service
+date: 6-1-48
+clock: CST
+text: D. L. Finley, Manager, 512 Seventh St., Mountain Home, Ark.
+♦ (drop or bulb shaped sign) = ? not explained
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM PM
+240p 720 | lv Mountain Home, Ark. ar | 110p 710p
+310p 750 | Norfolk Lake | 1240p 640p
+330p 810 | Gamaliel | 1225p 625p
+340p 820 | State Line | 1215p 615p
+400p 830 | Bakersfield, Mo. | 1205p 600p
+430p 900 | Caulfield {♦} | 1145 545p
+435p 905 | Arditti | 1125 535p
+440p 910 | Hocomo | 1120 530p
+445p 915 | Southfork | 1115 525p
+450p 925 | Triangle | 1105 520p
+500p 930 | ar West Plains, Mo. lv | 1100 515p
+[note] Connections at Caulfield for Tecumseh, Hardinville, Gainesville and Bull Shoals Dam. No Delay.
+
+[table 3809A] Warren-Camden
+at: 0.51 0.62 0.96 0.75
+company: Smith Coach Line
+date: 5-11-48
+clock: Central Standard
+text: Cecil Randolph and V. B. McCann, Owners, Warren, Ark.
+▲ = Interline ticket office.
+cols: - - - - | - - - -
+days: Sat Dly Dly Sat | Sat Dly Dly Sat
+PM PM AM AM | ^ | AM AM PM PM
+730p 220p 800 640 | lv Warren {▲} ar | 1030 1150 705p 1120p
+757p 247p 827 707 | Banks | 1003 1123 633p 1047p
+814p 304p 844 724 | Harrell | 946 1106 616p 1030p
+825p 315p 855 735 | Hampton | 935 1055 605p 1020p
+845p 335p 924 804 | Locust Bayou | 907 1027 542p 1000p
+915p 405p 950 830 | ar Camden {▲} lv | 840 1000 515p 930p
+[note] Connections from Hot Springs, Little Rock, Arkadelphia, El Dorado, and Texarkana through Camden. (printed "Litt'e Rock")
