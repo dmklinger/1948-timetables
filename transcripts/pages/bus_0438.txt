@@ -1,0 +1,131 @@
+format: 2
+page: bus_0438
+printed: 434
+kind: timetable, map
+company: Public Service Interstate Transportation Co.
+text: New York-Lakewood-Atlantic City. Table 2060
+text: Baggage will not be carried unless accompanied by passengers
+
+[signs]
+T = Lakewood rest stop at Taylor's Pharmacy.
+B = Lakewood rest stop at The Bite Shoppe.
+Z = Via Perth Amboy.
+X = Via Englishtown.
+■ = Pick up and discharge on advance reservations only.
+f = Flag stop.
+Sun = Sundays only.
+SS = Saturday and Sunday only.
+FSS = Friday, Saturday and Sunday.
+Dly = Daily
+
+[table 2060] New York-Lakewood-Atlantic City
+at: 0.05 0.11 0.52 0.46
+date: 1948-06-24
+cols: 1 2 3 20 4 21 5 8 6 7 9 10 11 12 24
+days: Dly Dly Dly SS Dly SS Dly Dly Dly Dly Dly Dly Dly Dly FSS
+note #3,#4,#9,#11 rows Woodbridge to Freewood Acres = Express
+T B T B B T T B T B T B T B B | Rest Stop
+. . . . . . . . . . . . . . . | New York, N.Y. {heading}
+635 735 835 905 935 1005 1035 1135 1235p 135p 235p 335p 535p 705p 935p | lv Times Square Term.
+645 745 845 915 945 1015 1045 1145 1245p 145p 245p 345p 545p 715p 945p | lv Capitol Grey. Term.
+700 800 900 930 1000 1030 1100 1200p 100p 200p 300p 400p 600p 730p 1000p | lv Penn. Grey. Term.
+■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ | Weehawken, N.J.
+■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ | Union City
+720 ↓ ↓ 950 1020 ↓ ↓ 1220p ↓ ↓ ↓ 420p ↓ 750p 1020p | Jersey City
+↓ 830 930 ↓ ↓ 1100 1130 ↓ 130p 230p 330p ↓ 630p ↓ 1040p | Newark
+745 845 945 1015 1045 1115 1145 1245p 145p 245p 345p 445p 645p 815p 1055p | Elizabeth
+801 ↓ - - 1101 ↓ ↓ 101p - ↓ - 501p ↓ 831p ↓ | Woodbridge
+805 ↓ - - 1105 ↓ ↓ 105p - ↓ - 505p ↓ 835p ↓ | Perth Amboy
+812 ↓ - - 1112 X X 112p - X - 512p X 842p X | South Amboy
+↓ X - - 1116 ↓ ↓ ↓ - ↓ - ↓ ↓ ↓ ↓ | Morgan
+828 ↓ - - 1128 ↓ ↓ 128p - ↓ - 528p ↓ 858p ↓ | Matawan
+839 ↓ - - 1139 ↓ ↓ 139p - ↓ - 539p ↓ 909p ↓ | Marlboro
+Z 928 - - Z 1158 1228p Z - 328p - Z 728p Z 1138p | Old Bridge
+↓ 942 - - ↓ 1212p 1242p ↓ - 342p - ↓ 742p ↓ 1152p | Englishtown
+847 952 - - 1147 1222p 1252p 147p - 352p - 547p 752p 917p 1202 | Freehold
+f f - - f f f f - f - f f f f | Freewood Acres
+909 1014 1050 1120 1209p 1244p 114p 209p 250p 414p 450p 609p 814p 939p 1224 | ar Lakewood
+---
+<< Connecting Bus
+↓ 1022 ↓ ↓ 1222p ↓ ↓ 222p ↓ 422p ↓ 622p ↓ 942p ↓ | lv Lakewood
+↓ 1102 ↓ ↓ 102p ↓ ↓ 302p ↓ 502p ↓ 702p ↓ 1022p ↓ | ar Fort Dix, N.J.
+↓ 1240p ↓ ↓ 240p ↓ ↓ 440p ↓ 640p ↓ 840p ↓ 1200 ↓ | ar Philadelphia
+>>
+---
+925 1030 1105 1135 1225p 100p 130p 225p 305p 430p 505p 625p 830p 950p 1235 | lv Lakewood, N.J.
+935 1040 1115 1145 1235p 110p 140p 235p 315p 440p 515p 635p 840p 1000p 1245 | Pleasant Plains
+942 1047 1122 1152 1242p 117p 147p 242p 322p 447p 522p 642p 847p 1007p 1252 | Toms River
+944 1049 1124 1154 1244p 119p 149p 244p 324p 449p 524p 644p 849p 1009p 1254 | Beachwood
+951 1056 1131 1201p 1251p 126p 156p 251p 331p 456p 531p 651p 856p 1016p 101 | Pinewald
+954 1059 1134 1204p 1254p 129p 159p 254p 334p 459p 534p 654p 859p 1019p 104 | Lanoka Harbor
+957 1102 1137 1207p 1257p 132p 202p 257p 337p 502p 537p 657p 902p 1022p 107 | Forked River
+1004 1109 1144 1214p 105p 139p 209p 304p 344p 509p 544p 704p 909p 1029p 114 | Waretown
+1009 1114 1149 1219p 109p 144p 214p 309p 349p 514p 549p 709p 914p 1034p 119 | Barnegat
+1015 1120 1155 1225p 115p 150p 220p 315p 355p 520p 555p 715p 920p 1040p 125 | Manahawkin
+1023 1128 1203p 1233p 123p 158p 228p 323p 403p 528p 603p 723p 928p 1048p 133 | West Creek
+1028 1133 1208p 1238p 128p 203p 233p 328p 408p 533p 608p 728p 933p 1053p 138 | Tuckerton
+1038 1143 1218p 1248p 138p 213p 243p 338p 418p 543p 618p 738p 943p 1103p 148 | New Gretna
+1055 1200p 1235p 105p 155p 230p 300p 355p 435p 600p 635p 755p 1000p 1120p 155 | Absecon Heights
+1059 1204p 1239p 109p 159p 234p 304p 359p 439p 604p 639p 759p 1004p 1124p 159 | Absecon
+↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 1128p ↓ | Pleasantville
+. . . . . . . . . . . . . . . | Atlantic City, N.J. {heading}
+■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ | ar Penn. Reading R.R.
+1109 1214p 1249p 119p 209p 244p 314p 409p 449p 614p 649p 809p 1014p 1138p 209 | ar Tenn. & Atlantic Ave.
+
+[table 2060] Atlantic City-Lakewood-New York
+at: 0.05 0.46 0.52 0.81
+date: 1948-06-24
+cols: 8 9 10 11 1 12 2 3 4 5 6 7 22 23
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Sun Sun
+note #1,#8 rows Freewood Acres to Woodbridge = Express
+note #5 rows Freehold to Woodbridge = Express
+B T T B T B T B T B T B B B | Rest Stop
+. . . . . . . . . . . . . . | Atlantic City, N.J. {heading}
+630 730 900 1100 100p 130p 230p 330p 430p 530p 630p 730p 800p 900p | lv Tenn. & Atlantic Ave.
+■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ | lv Penn. Reading R.R.
+↓ ↓ 910 ↓ ↓ ↓ ↓ ↓ ↓ ↓ 640p ↓ ↓ ↓ | Pleasantville
+640 740 914 1110 110p 140p 240p 340p 440p 540p 644p 740p 810p 910p | Absecon
+644 744 918 1114 114p 144p 244p 344p 444p 544p 648p 744p 814p 914p | Absecon Heights
+701 801 935 1131 131p 201p 301p 401p 501p 601p 705p 801p 831p 931p | New Gretna
+711 811 945 1141 141p 211p 311p 411p 511p 611p 715p 811p 841p 941p | Tuckerton
+716 816 950 1146 146p 216p 316p 416p 516p 616p 720p 816p 846p 946p | West Creek
+724 824 958 1154 154p 224p 324p 424p 524p 624p 728p 824p 854p 954p | Manahawkin
+730 830 1004 1200p 200p 230p 330p 430p 530p 630p 734p 830p 900p 1000p | Barnegat
+735 835 1009 1205p 205p 235p 335p 435p 535p 635p 739p 835p 905p 1005p | Waretown
+742 842 1016 1212p 212p 242p 342p 442p 542p 642p 746p 842p 912p 1012p | Forked River
+745 845 1019 1215p 215p 245p 345p 445p 545p 645p 749p 845p 915p 1015p | Lanoka Harbor
+748 848 1022 1218p 218p 248p 348p 448p 548p 648p 752p 848p 918p 1018p | Pinewald
+755 855 1029 1225p 225p 255p 355p 455p 555p 655p 759p 855p 925p 1025p | Beachwood
+757 857 1031 1227p 227p 257p 357p 457p 557p 657p 801p 857p 927p 1027p | Tom's River
+804 904 1038 1234p 234p 304p 404p 504p 604p 704p 808p 904p 934p 1034p | Pleasant Plains
+814 914 1048 1244p 244p 314p 414p 514p 614p 714p 818p 914p 944p 1044p | ar Lakewood, N.J.
+---
+<< Connecting Bus
+↓ ↓ 800 ↓ ↓ 100p 130p 300p ↓ 500p ↓ 715p ↓ ↓ | lv Philadelphia
+↓ ↓ 938 ↓ ↓ 238p 308p 438p ↓ 638p ↓ 853p ↓ ↓ | lv Fort Dix, N.J.
+↓ ↓ 1018 ↓ ↓ 318p 348p 518p ↓ 718p ↓ 933p ↓ ↓ | ar Lakewood
+>>
+---
+830 930 1100 100p 300p 330p 430p 530p 630p 730p 830p 935p 1000p 1100p | lv Lakewood
+- f f f f f f - f f f f f f | Freewood Acres
+- 952 1122 122p - 352p 452p - 652p 752p 852p 957p 1022p 1122p | Freehold
+- 1002 Z 132p - Z 502p - 702p Z 902p Z 1032p 1132p | Englishtown
+- 1016 ↓ 146p - ↓ 516p - 716p ↓ 916p ↓ 1046p 1146p | Old Bridge
+- ↓ 1130 ↓ - 400p ↓ - ↓ 800p ↓ 1005p ↓ ↓ | Marlboro
+- ↓ 1141 ↓ - 411p ↓ - ↓ 811p ↓ 1016p ↓ ↓ | Matawan
+- X ↓ ↓ - 423p X - X ↓ X ↓ X X | Morgan
+- ↓ 1157 ↓ - 427p ↓ - ↓ 827p ↓ 1032p ↓ ↓ | South Amboy
+- ↓ 1204p ↓ - 434p ↓ - ↓ 834p ↓ 1039p ↓ ↓ | Perth Amboy
+- ↓ 1208p ↓ - 438p ↓ - ↓ 838p ↓ 1043p ↓ ↓ | Woodbridge
+935 1059 1224p 229p 405p 454p 559p 635p 759p 854p 959p 1059p 1129p 1229 | Elizabeth
+950 1114 ↓ 244p 420p ↓ 614p 650p 814p ↓ 1014p 1114p 1144p 1244 | Newark
+↓ ↓ 1249p ↓ ↓ 519p ↓ ↓ ↓ 919p ↓ 1134p 1204 ↓ | Jersey City
+↓ ■ ↓ ■ ↓ ↓ ■ ↓ ■ ↓ ■ ↓ ↓ ■ | Union City
+↓ ■ ↓ ■ ↓ ↓ ■ ↓ ■ ↓ ■ ↓ ↓ ■ | Weehawken, N.J.
+. . . . . . . . . . . . . . | New York, N.Y. {heading}
+1020 1144 109p 314p 450p 539p 644p 720p 844p 939p 1044p 1154p 1224 114 | ar Penn. Terminal
+1030 1154 119p 324p 500p 549p 654p 730p 854p 949p 1054p 1204 1234 124 | ar Times Square Term.
+1035 1159 124p 329p 505p 554p 659p 735p 859p 954p 1059p 1209 1239 129 | ar Capitol Grey. Term.
+
+[note] Map (New York-Atlantic City route, 294a-1-42, Russell's Guide Co.): Bus Connections to Fort Dix, Camden and Philadelphia (at Lakewood); To Seaside Park (from Toms River); To Beach Haven (from Manahawken); To Ocean City and Cape May (from Pleasantville); Frequent Bus Service from Atlantic City to Philadelphia.
+[skipped] drawing of the route map
