@@ -1,0 +1,231 @@
+format: 2
+page: bus_0309
+printed: 305
+kind: timetable
+company: Jefferson Transportation Co.
+text: Jefferson Lines
+text: Tables 777-789
+text: Additional Jefferson Transportation Co. Schedules Shown on Following Page
+
+[signs]
+X = Signal Light System installed at this station. Please notify agent if boarding bus at any of these stations.
+f = Stops on signal.
+• = No passengers carried locally between these points.
+★ = Via Burlington Trailways.
+■ = La Crosse-Prosper X Rd., operated by La Crosse & Western.
+▲ = ? not explained (small mark before station names)
+(1) = Via W. C. F. & N. Ry.
+(2) = Via Cedar Rapids and Iowa City Ry.
+(3) = Via Iowa Coaches.
+(4) = Via Northland Greyhound Lines.
+(5) = Via Overland Greyhound Lines.
+↶ = curved arrow: passengers change from column 903 to column 905
+↷ = curved arrow: passengers change from column 904 to column 906
+A = part of the printed arrow
+
+[table 777] Minneapolis-St. Paul-Rochester-Decorah-Waukon-Dubuque-Cedar Rapids-St. Louis
+at: 0.05 0.11 0.49 0.76
+date: 1948-05-05
+text: SOUTHBOUND-READ DOWN; NORTHBOUND-READ UP
+cols: 907 905 903 911 901 913 | 914 908 902 912 904 906
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+PM PM PM AM AM AM | ^ | AM AM PM PM PM PM
+830p 500p 100p 800 800 1225 | 0 lv Minneapolis {▲} ar | 750 1130 435p 435p 720p 1110p
+905p 540p 135p 835 835 1255 | 11 lv St. Paul {▲} ar | 715 1055 400p 400p 650p 1035p
+920p 555p 150p 850 850 110 | 12 lv Westcott {X} lv | 651 1030 337p 337p 620p 1010p
+935p 610p 205p 905 905 125 | 28 lv Rosemount {X ▲} lv | 643 1025 332p 332p 620p 1005p
+948p 620p 215p 915 915 137 | 36 lv Farmington {▲} lv | 635 1015 322p 322p 610p 955p
+1000p 632p 227p 927 927 147 | 44 lv Hampton {X ▲} lv | 622 1000 310p 310p 600p 942p
+1015p 650p 239p 939 939 202 | 53 ar Cannon Falls {▲} lv | 610 945 258p 258p 545p 930p
+---
+1025p 700p 249p 949 949 212 | 53 lv Cannon Falls {▲} ar | 600 935 248p 248p 535p 920p
+1043p 713p 300p 1000 1000 222 | 65 lv Hader {X ▲} lv | 545 915 230p 230p 515p 905p
+1050p 730p 317p 1014 1014 237 | 74 lv Zumbrota {▲} lv | 535 905 220p 220p 505p 855p
+1059p 740p 327p 1023 1023 246 | 81 lv Pine Island {▲} lv | 525 858 210p 210p 458p 845p
+f f f f f f | 87 lv Oronoco {▲} lv | f f f f 445p f
+1125p 810p 400p 1055 1055 310 | 99 ar Rochester {▲} lv | 510 830 140p 140p 430p 815p
+---
+1125p . 415p 1105 1105 310 | 99 lv Rochester {▲} ar | 450 815 125p 125p . 755p
+1135p . 425p 1115 1115 322 | 107 lv Marion X (½ mi.) lv | 432 757 103p 103p . 733p
+1159p . 450p 1140 1140 340 | 119 lv Chatfield {▲} lv | 420 745 1251p 1251p . 721p
+. . 505p 1155 1155 352 | 128 lv Fountain {▲} lv | 407 . 1236p 1236p . 706p
+. . 515p 1205p 1205p 402 | 134 ar Preston {▲} lv | 357 . 1225p 1225p . 655p
+---
+. . ↓ 1230p ↓ ↓ | 134 lv Preston {▲} ar | ↑ . ↑ 1155 . ↑
+. . ↓ 1250p ↓ ↓ | 142 ar Lanesboro {▲} lv | ↑ . ↑ 1135 . ↑
+---
+. . ↓ 1135 ↓ ↓ | 142 lv Lanesboro {▲} ar | ↑ . ↑ 1250p . ↑
+. . ↓ 1155 ↓ ↓ | 134 ar Preston {▲} lv | ↑ . ↑ 1230p . ↑
+---
+. . 515p 1205p 1205p 402 | 134 lv Preston {▲} ar | 357 . 1225p 1225p . 655p
+. . 533p 1223p 1223p 419 | 144 lv Harmony {▲} lv | 341 . 1211p 1211p . 641p
+. ↶ 543p 1233p 1233p 426 | 149 ar Canton {▲} lv | 334 . 1201p 1201p ↷ 631p
+---
+. 610p ↓ 1240p ↓ ↓ | 149 lv Canton {▲} ar | ↑ . ↑ 1140 605p ↑
+. 614p ↓ 1244p ↓ ↓ | 153 lv Prosper X (½ mi.) lv | ↑ . ↑ 1130 548p ↑
+. 625p ↓ 1256p ↓ ↓ | 159 lv Mabel {▲ ■} lv | ↑ . ↑ 1124 542p ↑
+. 638p ↓ 110p ↓ ↓ | 167 lv Spring Grove {▲ ■} lv | ↑ . ↑ 1109 527p ↑
+. 655p ↓ 128p ↓ ↓ | 178 lv Caledonia {▲ ■} lv | ↑ . ↑ 1049 404p ↑
+. 714p ↓ 147p ↓ ↓ | 191 lv Hokah {▲ ■} lv | ↑ . ↑ 1023 438p ↑
+. 723p ↓ 156p ↓ ↓ | 197 lv La Crescent, Minn. {■} lv | ↑ . ↑ 1011 426p ↑
+. 735p ↓ 205p ↓ ↓ | 200 ar La Crosse, Wisc. {▲ ■} lv | ↑ . ↑ 1005 420p ↑
+---
+. . 610p 103p 103p 426 | 149 lv Canton, Minn. {▲} ar | 334 . 1129 1129 . 559p
+. . 614p 107p 107p 430 | 153 lv Prosper, Minn. ½mi {▲} lv | 329 . 1124 1124 . 554p
+. . 618p 111p 111p 434 | 157 lv Burr Oak, Ia. {▲} lv | 325 . 1120 1120 . 550p
+. . 642p 135p 135p 455 | 170 ar Decorah, Ia. {▲} lv | 310 . 1105 1105 . 535p
+. . . [911] [901] . | ^ Run Numbers | . . [902] [912] . [906]
+. . 652p 135p 140p 510 | 170 lv Decorah, Ia. {▲} ar | 250 . 1100 1100 . 525p
+. . ↓ 205p ↓ 540 | 191 lv Waukon {▲} lv | 220 . ↑ 1025 . ↑
+. . 712p ↓ 200p ↓ | 181 lv Calmar {▲} lv | ↑ . 1032 ↑ . 507p
+. . 722p ↓ 210p ↓ | 187 lv Ossian {X ▲} lv | ↑ . 1025 ↑ . 459p
+. . 727p ↓ 215p ↓ | 192 lv Castalia {▲} lv | ↑ . 1012 ↑ . 447p
+. . 742p 235p 230p 607 | 199 ar Postville {▲} lv | 150 . 1005 955 . 440p
+. . . [911] . . | ^ Run Numbers | . . [902] [912] . .
+. . ↓ 235p ↓ ↓ | 199 lv Postville {▲} ar | ↑ . ↑ 955 . ↑
+. . ↓ 245p ↓ ↓ | 206 lv Luana lv | ↑ . ↑ 939 . ↑
+. . ↓ 259p ↓ ↓ | 210 lv Monona lv | ↑ . ↑ 934 . ↑
+. . ↓ 304p ↓ ↓ | 215 lv Frelick lv | ↑ . ↑ 921 . ↑
+. . ↓ 309p ↓ ↓ | 219 lv National lv | ↑ . ↑ 917 . ↑
+. . ↓ 324p ↓ ↓ | 226 ar Garnavillo {▲} lv | ↑ . ↑ 910 . ↑
+---
+. . ↓ 329p ↓ ↓ | 226 lv Garnavillo {▲} ar | ↑ . ↑ 905 . ↑
+. . ↓ 347p ↓ ↓ | 237 lv Guttenberg {▲} lv | ↑ . ↑ 850 . ↑
+. . ↓ 353p ↓ ↓ | 243 lv Millville lv | ↑ . ↑ 822 . ↑
+. . ↓ f ↓ ↓ | 250 lv Luxemberg lv | ↑ . ↑ f . ↑
+. . ↓ 416p ↓ ↓ | 254 lv Holy Cross X (1 mi.) lv | ↑ . ↑ 801 . ↑
+. . ↓ 422p ↓ ↓ | 260 lv Rickardsville lv | ↑ . ↑ 755 . ↑
+. . ↓ 429p ↓ ↓ | 267 lv Durango lv | ↑ . ↑ 750 . ↑
+. . ↓ 505p ↓ ↓ | 277 ar Dubuque {▲} lv | ↑ . ↑ 740 . ↑
+. . . . [901] . | ^ Run Numbers | . . . . . .
+. . 752p . 240p 607 | 199 lv Postville, Ia. {▲} ar | 150 . 955 . . 430p
+. . 807p . 255p 621 | 208 lv Clermont (Elgin X) {X ▲} lv | 138 . 940 . . 416p
+. . 822p . 310p 635 | 217 lv West Union {▲} lv | 126 . 926 . . 401p
+. . 837p . 325p 649 | 226 lv Fayette {▲} lv | 114 . 911 . . 346p
+. . 852p . 340p 701 | 235 lv Maynard {X ▲} lv | 102 . 856 . . 331p
+. . 912p . 400p 715 | 243 lv Oelwein {▲} lv | 1250 . 841 . . 316p
+. . 922p . 410p 722 | 247 lv Hazleton {▲} lv | 1237 . 831 . . 302p
+. . 945p . 435p 740 | 258 ar Independence {▲} lv | 1220 . 816 . . 246p
+---
+. . 950p . 446p 750 | 258 lv Independence {▲} ar | 1210 . 805 . . 235p
+. . f . f f | lv Rowley X (4 mi) lv | f . f . . f
+. . 1010p . 516p 810 | 277 lv Walker {▲} lv | 1140p . 735 . . 205p
+. . f . f f | 285 lv Center Point {•} lv | f . 720 . . 150p
+. . 1100p . 555p 900 | 303 ar Cedar Rapids {▲ •} lv | 1100p . 700 . . 130p
+== Via Burlington Transportation Co.
+. . . . 745p 930 | lv Cedar Rapids {▲ ★} ar | 959p . . . . 1125
+. . . . 830p 1009 | ar Iowa City {★} lv | 912p . . . . 1042
+. . . . 1135p 1234p | ar Burlington, Ia. {★} lv | 630p . . . . 800
+. . . . 310 443p | ar Hannibal, Mo. {★} lv | 135p . . . . 355
+. . . . 650 900p | ar St. Louis, Mo. {★} lv | 905 . . . . 1205
+[note] MISPRINT? Table 777, run 904 at Caledonia printed 4 04, between Hokah 4 38 and Spring Grove 5 27 (read up); 5 04 is likely meant.
+note 911 = Connections to Chicago (printed with an arrow down the column, rows Postville to Independence)
+note 912 = Connections from Chicago (printed with an arrow up the column, rows Postville to Independence)
+[note] f = Stops on signal. Please notify agent if boarding bus at any of these stations (X).
+
+[table 779] Twin Cities-Austin-Charles City-Waterloo
+at: 0.50 0.11 0.96 0.34
+date: 1948-05-05
+text: READ DOWN; READ UP
+cols: 815 807 809 409 813 801 | 816 816@2 808 404 408 814 410
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+AM PM PM PM AM AM | ^ | AM AM AM PM PM PM PM
+100 900p 500p 235p 930 700 | 0 lv Minneapolis, Min. {▲} ar | 750 755 1135 250p 555p 935p .
+135 940p 540p 315p 1005 740 | 11 lv St. Paul, Minn. {▲} ar | 715 715 1100 215p 515p 900p .
+350 1135p 745p 520p 1205p 945 | 81 ar Owatonna, Minn. {▲} lv | 520 520 850 1215p 315p 650p .
+. . . . [403] [407] | ^ Run Numbers | . . [402] . . . .
+350 1145p 750p 530p 1210p 950 | 81 lv Owatonna, Minn. {▲} ar | 510 510 845 1206p 300p 647p .
+↓ 1152p 757p 537p 1217p 957 | 87 lv Pratt, Minn. lv | 458 ↑ 833 1153 248p 635p .
+↓ 1157p 803p 542p 1222p 1005 | 93 lv Bixby, Minn. {▲ X} lv | 452 ↑ 827 1146 242p 629p .
+↓ 1209 815p 555p 1235p 1015 | 100 lv Blooming Prairie {▲ X} lv | 445 ↑ 820 1140 235p 622p .
+↓ 1219 825p 605p 1245p 1025 | 109 lv Lansing X (1 Mi.) {X} lv | 431 ↑ 806 1126 221p 606p .
+↓ 1230 835p 615p 1255p 1035 | 115 ar Austin, Minn. {▲} lv | 425 ↑ 800 1120 215p 600p .
+↓ ↓ ↓ 620p . 1040 | 115 lv Austin, Minn. {▲} ar | . ↑ . . 210p . 950p
+↓ ↓ ↓ 634p . 1059 | 127 lv Lyle, Minn. {▲ X} lv | . ↑ . . 145p . 930p
+↓ ↓ ↓ 652p . 1112 | 137 lv St. Ansgar, Ia. {▲} lv | . ↑ . . 130p . 917p
+↓ ↓ ↓ 715p . 1130 | 149 lv Osage, Ia. {▲} lv | . ↑ . . 113p . 900p
+↓ ↓ ↓ 723p . 1140 | 157 lv Orchard X, Ia. (2Mi.) lv | . ↑ . . 1254p . 842p
+726 ↓ ↓ 735p . 1150 | 164 lv Floyd, Ia. {▲} lv | . A . . 1245p . 835p
+736 ↓ ↓ 750p . 1205p | 170 ar Charles City, Ia. {▲} lv | . 1158p . . 1235p . 825p
+[201] . . [205] [207] [203] | ^ Run Numbers | . [202] . . [206] [204] [208]
+740 . . 815p 443p 1258p | 170 lv Charles City, Ia. {▲} ar | . 1153p . . 1100 545p 825p
+759 . . 834p 503p 118p | 182 lv Nashua, Ia. {▲} lv | . 1131p . . 1045 522p 805p
+811 . . 847p 515p 130p | 189 lv Plainfield, Ia. {▲ X} lv | . 1119p . . 1033 509p 753p
+830 . . 908p 535p 150p | 201 lv Waverly, Ia. {▲} lv | . 1101p . . 1015 449p 734p
+842 . . 921p 547p 202p | 208 lv Janesville, Ia. {▲} lv | . 1038p . . 1001 435p 720p
+859 . . 937p 559p 214p | 216 lv Cedar Falls, Ia. {▲ •} lv | . 1033p . . 949 420p 705p
+915 . . 955p 615p 230p | 224 ar Waterloo, Ia. {▲ •} lv | . 1015p . . 930 400p 645p
+= Terminal Building
+note 815 = Via Mason City. See Table 770 (printed sideways with arrows, rows Pratt to Orchard X)
+note 807,809 = To Albert Lea. See Table 772 (printed sideways with arrows pointing down, from Austin to Waterloo)
+note 813 = To Albert Lea. See Table 772 (printed sideways below Austin)
+note 816 = From Albert Lea. See Table 772 (printed sideways with an arrow pointing up, rows Austin to Waterloo)
+note 816@2 = Via Mason City (printed sideways with an arrow pointing up, Charles City to Owatonna)
+note 404 = From Albert Lea. See Table 772 (printed sideways with an arrow pointing up, rows Austin to Waterloo)
+note 814 = From Albert Lea. See Table 772 (printed sideways, rows Austin to Charles City)
+[note] For additional service and detailed time schedules between Minneapolis and Owatonna see table 770.
+[note] f = Indicates flag stop on highway. X = Signal Light System installed at this station. Please notify agent if boarding bus at any of these stations.
+
+[table 780] Spencer-Mason City-Charles City-Waterloo-Cedar Rapids-Dubuque-Chicago
+at: 0.50 0.37 0.96 0.80
+date: 1948-05-05
+text: READ DOWN; READ UP
+cols: - - 304 - | - 303 - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ | PM PM PM AM
+. . 830 . | 0 lv Spencer, Ia. {▲} ar | . 1025p . .
+. . 840 . | 7 Dickens, Ia. | . 1007p . .
+. . 849 . | 14 Ruthven, Ia. | . 1000p . .
+. . 911 . | 27 Emmetsburg, Ia. {▲} | . 945p . .
+. . 923 . | 35 Cylinder, Ia. {X} | . 933p . .
+. . 936 . | 43 Whittemore, Ia. {▲} | . 920p . .
+. . 1000 . | 55 Algona, Ia. {▲} | . 900p . .
+. . 1014 . | 64 Sexton, Ia. | . 840p . .
+. . 1023 . | 69 Wesley, Ia. {▲ X} | . 832p . .
+. . 1028 . | 74 Hutchins, Ia. | . 825p . .
+. . 1038 . | 78 Britt {▲} | . 817p . .
+. . 1045 . | 83 Duncan, Ia. | . 810p . .
+. . 1100 . | 89 ar Garner, Ia. {▲} lv | . 800p . .
+. . 1100 . | 89 lv Garner, Ia. {▲} ar | . 755p . .
+. . 1113 . | 97 Ventura, Ia. {X} | . 741p . .
+. . 1123 . | 103 Clear Lake, Ia. {▲} | . 730p . .
+. . 1145 . | 113 ar Mason City, Ia. {▲} lv | . 710p . .
+[205] [207] [203] [201] | ^ Run Numbers | [206] [204] [208] [202]
+715p 350p 1201p 645 | 113 lv Mason City, Ia. {▲} ar | 1201p 640p 925p 1240
+735p 409p 1220p 704 | 124 Nora Springs, Ia. {▲} | 1141 617p 902p 1220
+746p 418p 1230p 714 | 130 Rudd, Ia. {▲ X} | 1130 607p 852p 1210
+757p 430p 1244p 726 | 138 Floyd, Ia. {▲} | 1116 554p 839p A
+809p 438p 1251p 736 | 144 ar Charles City, Ia. {▲} lv | 1105 545p 830p 1152p
+815p 443p 1258p 740 | 144 lv Charles City, Ia. {▲} ar | 1100 540p 825p 1148p
+834p 503p 118p 759 | 156 Nashua, Ia. {▲} | 1045 520p 805p 1128p
+847p 515p 130p 811 | 163 Plainfield, Ia. {▲} | 1033 508p 753p 1118p
+908p 535p 150p 830 | 175 Waverly, Ia. {▲} | 1015 449p 734p 1058p
+921p 547p 202p 842 | 182 Janesville, Ia. {▲} | 1001 435p 720p 1038p
+937p 559p 214p 859 | 190 Cedar Falls, Ia. {▲} | 949 420p 705p 1033p
+955p 615p 230p 915 | 198 ar Waterloo, Ia. {▲} lv | 930 400p 645p 1015p
+= Terminal Building
+---
+. 640p 355p 945 | lv Waterloo, Ia. (1) ar | . 320p 615p 825p
+. 840p 555p 1145 | ar Cedar Rapids, Ia. (1) lv | . 120p 355p 625p
+. 1000p 620p 1205p | lv Cedar Rapids, Ia. (2) ar | . 1259p 209p 614p
+. 1059p 719p 104p | ar Iowa City, Ia. (2) lv | . 1200p 110p 515p
+---
+. 640p 400p 1240p | lv Waterloo, Ia. (3) ar | . 335p 535p 935p
+. 725p 445p 125p | lv Independence, Ia. (3) lv | . 250p 450p 850p
+. 930p . 335p | ar Dubuque, Ia. (3) lv | . 1245p . 645p
+---
+. 1000p . 545p | lv Dubuque, Ia. (4) ar | . 1220p . 355p
+. 1115p . 700p | ar Stockton, Ill. (4) lv | . 1105 . 240p
+. 1150p . 735p | ar Freeport, Ill. (4) lv | . 1030 . 205p
+. 1240 . 845p | ar Rockford, Ill. (4) lv | . 930 . 110p
+. 220 . 1035p | ar Elgin, Ill. (4) lv | . 730 . 1110
+. 345 . 1155p | ar Chicago, Ill. (4) lv | . 600 . 930
+---
+. 1116p 848p 458p | lv Iowa City, Ia. (5) ar | . . 120p 428p
+. 1251 1023p 632p | ar Davenport, Ia. (5) lv | . . 1145 256p
+. 615 410 1225 | ar Chicago, Ill. (5) lv | . . 430 800
+---
+. 1120p 900 135p | lv Cedar Rapids, Ia. (5) ar | . 633 251p 821p
+. 125 1115 350p | ar Clinton, Ia. (5) lv | . 417 1202p 640p
+. 245 1234p 510p | ar Dixon, Ill. (5) lv | . 247 1038 404p
+. 610 430p 910p | ar Chicago, Ill. (5) lv | . 1100p 630 1201p
