@@ -1,0 +1,146 @@
+format: 2
+page: bus_0514
+printed: 510
+kind: timetable
+company: Royal Blue Coaches, Incorporated
+text: Charles W. Eick, President. Whitehouse Station, N. J.
+text: Direct Connections at Clinton for Flemington, Trenton, Philadelphia and Atlantic City; Also for High Bridge, Glen Gardener and Hampton.
+
+[signs]
+(3) = Operated by Trenton-Philadelphia Coach Co.
+Dly = Daily.
+ExS = Daily except Sundays.
+Sun = Sunday only. (also printed as a diamond sign)
+† = Daily except Sundays.
+○ = Saturday only.
+a = Main St. Somerville
+s = South St. Somerville.
+FS = Friday and Saturday only.
+FSS = Friday, Saturday and Sunday only.
+f = ? not explained
+↓ = arrow: runs through without the stop being shown
+
+[table 2760] New York-Somerville-Allentown
+at: 0.04 0.06 0.70 0.475
+reads: down
+cols: | 1 3 5A 5 7A 7 9 11 13A 13 15 17A 17 19 19A 21A 21 23 25 27
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS FS Dly Dly ExS FSS Dly Sun Sun Dly
+note 1 rows Somerville (Som. Hotel) to Annandale = Express
+note 1,23,25 rows Brick Tavern to Phillipsburg, Pa. = Highway
+note 17A,21A rows Brick Tavern to Phillipsburg, Pa. = Highway
+note 5,7,13,19 rows Somerville (Bus Term.) to Annandale = Highway Express
+note 17A,21A,23,25 rows Somerville (Bus Term.) to Annandale = Express
+| ^ | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| New York, N.Y., Dixie Hotel Bus Ctr. lv | 1230 445 . 645 . 845 1030 1201p . 145p . 400p 400p 545p . 730p 730p 900p 1030p 1045p
+| Jersey City, N.J. (P.S.) | 1245 500 . 705 . 905 1050 1220p . 205p . ↓ 420p 605p . ↓ 750p ↓ ↓ 1105p
+| Jersey City, N.J. (Grey.) | 1247 502 . 707 . 907 1052 1222p . 207p . ↓ 422p 607p . ↓ 752p ↓ ↓ 1107p
+| Newark (P.S.) | 100 515 . 725 . 925 1110 1240p . 225p . 430p 440p 625p . 800p 810p 930p 1100p 1125p
+| Hillside | ↓ 521 . 732 . 932 1117 1247p . 232p . ↓ 447p 632p . ↓ 817p ↓ ↓ 1132p
+| Union | ↓ 527 . 739 . 939 1124 1254p . 239p . ↓ 454p 639p . ↓ 824p ↓ ↓ 1139p
+| Mountainside | ↓ 534 . 747 . 947 1132 102p . 247p . ↓ 502p 647p . ↓ 832p ↓ ↓ 1147p
+| Scotch Plains | ↓ 539 . 753 . 953 1138 108p . 253p . ↓ 508p 653p . ↓ 838p ↓ ↓ 1153p
+| N. Plainfield | 130 543 . 757 . 957 1142 112p . 257p . 500p 512p 657p . 830p 842p 1000p 1130p 1157p
+| Bound Brook (Rt. 29) | ↓ 553 . 808 . 1008 1153 123p . 308p . ↓ 523p 708p . ↓ 853p ↓ ↓ 1208
+| ar Somerville | 145 600 . 815 . 1015 1200p 130p . 315p . 515p 530p 715p . 845p 900p 1015p 1145p 1215
+---
+| lv Somerville | ↓ 725 . ↓ . 1015 1215p ↓ . 315p . 530p 530p 715p . 915p 915p ↓ ↓ ↓
+| ar Flemington | ↓ 755 . ↓ . 1045 1245p ↓ . 345p . 600p 600p 745p . 945p 945p ↓ ↓ ↓
+---
+| lv Flemington | ↓ . . ↓ . 1110 110p ↓ . 410p . 605p 605p . . 1010p 1010p ↓ ↓ ↓
+| ar Trenton, N.J. | ↓ . . ↓ . 1200p 200p ↓ . 500p . 700p 700p . . 1100p 1100p ↓ ↓ ↓
+| ar Philadelphia, Pa. | ↓ . . ↓ . 115p 315p ↓ . 615p . 815p 815p . . 1215 1215 ↓ ↓ ↓
+---
+| lv Flemington | ↓ . . ↓ . 1045 1245p ↓ . 345p . 600p 600p . . 945p 945p ↓ ↓ ↓
+| ar Frenchtown | ↓ . . ↓ . 1110 110p ↓ . 410p . 625p 625p . . 1010p 1010p ↓ ↓ ↓
+| ar Milford | ↓ . . ↓ . 1120 120p ↓ . 420p . 635p 635p . . 1020p 1020p ↓ ↓ ↓
+---
+| Somerville (Som. Hotel) | 145 s600 s800 a815 s1000 a1015 s1200p s130p s300p a315p a516p a515p a530p a715p s715p a845p s900p a1015p a1145p a1215
+| Somerville (Bus Term.) | ↓ s601 s801 ↓ s1001 ↓ s1201p s131p s301p ↓ a515p ↓ ↓ ↓ s716p ↓ s901p ↓ ↓ ↓
+| North Branch | ↓ 610 810 ↓ 1001 ↓ 1210p 140p 310p ↓ 525p ↓ 540p ↓ 725p ↓ 910p ↓ ↓ 1225
+| Whitehouse | ↓ 620 818 ↓ 1018 ↓ 1220p 148p 318p ↓ 535p ↓ 545p ↓ 733p ↓ 920p ↓ ↓ 1235
+| Whitehouse Station | ↓ 625 820 ↓ 1020 ↓ 1225p 150p 320p ↓ 540p ↓ ↓ ↓ 735p ↓ 925p ↓ ↓ 1236
+| Potterstown | ↓ 631 825 ↓ 1025 ↓ 1231p 155p 325p ↓ 545p ↓ 550p ↓ 740p ↓ 931p ↓ ↓ 1241
+| Lebanon | ↓ 635 830 ↓ 1030 ↓ 1235p 200p 330p ↓ 550p ↓ 555p ↓ 745p ↓ 935p ↓ ↓ 1244
+| Annandale | ↓ 640 835 ↓ 1035 ↓ 1240p 207p 335p ↓ 555p ↓ 600p ↓ 750p ↓ 940p ↓ ↓ 1248
+| ar Clinton | 215 645 840 845 1040 1045 1245p 210p 340p 345p 600p 545p 605p 750p 755p 915p 945p 1045p 1215 1250
+---
+| ar High Bridge | ↓ . . 910 . 1110 110p 220p . 410p . 630p 630p . . 1010p 1010p ↓ ↓ ↓
+| ar Washington | ↓ . . 945 . 1145 140p 255p . 440p . 700p 700p . . 1040p 1040p ↓ ↓ ↓
+| ar Belvidere | ↓ . . 1010 . 1210p 205p 320p . 505p . 725p 725p . . 1105p 1115p ↓ ↓ ↓
+---
+| ar Flemington | ↓ 710 . 905 . 1110 110p 235p . 410p . . . 810p . 1010p 1010p ↓ ↓ ↓
+| ar Trenton | ↓ 800 . 955 . 1200p 200p 325p . 500p . . . 900p . 1100p 1100p ↓ ↓ ↓
+| ar Philadelphia | ↓ 915 . 1115 . 115p 315p 515p . 615p . . . 1015p . 1215 1215 ↓ ↓ ↓
+| ar Atlantic City | ↓ . . 1215p . . . 545p . . . . . . . . . ↓ ↓ ↓
+---
+| ar Pittstown | ↓ . . . . 1059 . . . †419p . 624p 624p 819p . . . ↓ ↓ ↓
+| ar Quakertown | ↓ . . . . 1101 . . . †422p . 627p 627p 822p . . . ↓ ↓ ↓
+---
+| lv Clinton | 215 700 . 900 . 1100 100p 220p . 400p . 555p 615p 800p . 930p 1000p 1050p 1230 100
+| Brick Tavern | ↓ f . f . f f f . f . ↓ f f . ↓ f ↓ ↓ f
+| Pattenberg Rd. | ↓ f . f . f f f . f . ↓ f f . ↓ f ↓ ↓ f
+| West Portal | ↓ f . f . f f f . f . ↓ f f . ↓ f ↓ ↓ f
+| Bloomsbury | ↓ 720 . 920 . 1120 120p 240p . 420p . ↓ 635p 820p . ↓ 1020p ↓ ↓ 120
+| Green's Church | ↓ f . f . f f f . f . ↓ f f . ↓ f ↓ ↓ f
+| Still Valley | ↓ f . f . f f f . f . ↓ f f . ↓ f ↓ ↓ f
+| Phillipsburg, Pa. | ↓ f . f . f f f . f . ↓ f f . ↓ f ↓ ↓ f
+| ar Easton | 245 735 . 935 . 1135 135p 255p . 435p . 625p 650p 835p . 1000p 1035p 1120p 100 135
+| ar Bethlehem | 305 805 . 1005 . 1205p 205p 325p . 505p . 645p 720p 905p . 1020p 1105p . 120 205
+| ar Allentown, Pa. | 320 820 . 1020 . 1220p 220p 340p . 520p . 700p 735p 920p . 1035p 1120p . 135 220
+
+[table 2760 return] Allentown-Somerville-New York
+at: 0.04 0.48 0.70 0.81
+reads: down
+cols: | 2 4 6A 6 8A 8 10 12A 12 12B 14 16A 16B 16 18A 18B 18 20A 20 22
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly FS Dly FSS Dly Dly ExS Sun Dly Sun Dly Dly
+note 4,12B,14,16A,16,18,20A rows Phillipsburg, N.J. to Brick Tavern = Express
+note 2 rows Flemington to Quakertown = Express
+note 2,4,12B,14,16A,16,18,20A rows Annandale to North Branch = Highway
+note 6,8,12,18B rows Annandale to North Branch = Highway Express
+| ^ | AM AM AM AM AM AM AM PM AM PM PM PM PM PM PM PM PM PM PM PM
+| lv Allentown, Pa. | 1201 230 . 530 . 730 930 . 1130 1215p 100p 215p . 230p . . 430p 615p 630p 830p
+| Bethlehem | 1215 245 . 545 . 745 945 . 1145 1230p 115p 230p . 245p . . 445p 630p 645p 845p
+| Easton, Pa. | 1235 305 . 615 . 815 1015 . 1215p 1250p 135p 250p 305p 315p 505p . 515p 650p 715p 915p
+| Phillipsburg, N.J. | f ↓ . f . f f . ↓ ↓ ↓ ↓ f ↓ f . ↓ ↓ f f
+| Still Valley | f ↓ . f . f f . f ↓ ↓ ↓ f ↓ f . ↓ ↓ f f
+| Green's Church | f ↓ . f . f f . f ↓ ↓ ↓ f ↓ f . ↓ ↓ f f
+| Bloomsbury | 1245 ↓ . 630 . 830 1030 . 1230p ↓ ↓ ↓ 325p ↓ 525p . ↓ ↓ 730p 930p
+| West Portal | f ↓ . f . f f . f ↓ ↓ ↓ f ↓ f . ↓ ↓ f f
+| Pattenburg Rd. | f ↓ . f . f f . f ↓ ↓ ↓ f ↓ f . ↓ ↓ f f
+| Brick Tavern | f ↓ . f . f f . f ↓ ↓ ↓ f ↓ f . ↓ ↓ f f
+| ar Clinton | 105 330 . 650 . 850 1050 . 1250p 120p 210p 320p 350p 350p 550p . 550p 720p 750p 950p
+---
+| ar Flemington | ↓ ↓ . 710 . 905 1110 . 110p ↓ 235p 410p 410p 410p 610p . 610p 810p 810p 1010p
+| ar Trenton, N.J. | ↓ ↓ . 800 . 955 1200p . 200p ↓ 325p 500p 500p 500p 700p . 700p 900p 900p 1100p
+| ar Philadelphia, Pa. | ↓ ↓ . 915 . 1115 115p . 315p ↓ 515p 615p 615p 615p 815p . 815p 1015p 1015p 1215
+| ar Atlantic City, N.J. | ↓ ↓ . . . 1215p . . . ↓ 545p . . . . . . . . .
+---
+| ar High Bridge | ↓ ↓ . . . 910 1110 . 110p ↓ 220p 410p 410p 410p 630p . 630p . . 1010p
+| ar Glen Gardener | ↓ ↓ . . . 925 1125 . 125p ↓ 235p 425p 425p 425p 645p . 645p . . 1025p
+| ar Hampton | ↓ ↓ . . . 930 1130 . 130p ↓ 240p 430p 430p 430p 650p . 650p . . 1030p
+---
+| ar Pittstown | ↓ ↓ . . . . 1059 . . ↓ . . 419p 419p 624p . 624p . 819p .
+| ar Quakertown | ↓ ↓ . . . . 1101 . . ↓ . . 422p 422p 627p . 627p . 822p .
+---
+| lv Clinton | 105 330 650 700 850 900 1100 1250p 100p 120p 220p 330p 350p 400p 550p 600p 600p 730p 800p 1000p
+| Annandale | ↓ ↓ 653 ↓ 853 ↓ 1102 1253p ↓ ↓ ↓ ↓ 353p ↓ 553p ↓ ↓ ↓ 802p 1002p
+| Lebanon | ↓ ↓ 700 ↓ 900 ↓ 1106 100p ↓ ↓ ↓ ↓ 400p ↓ 600p ↓ ↓ ↓ 806p 1006p
+| Potterstown | ↓ ↓ 704 ↓ 904 ↓ 1109 104p ↓ ↓ ↓ ↓ 404p ↓ 604p ↓ ↓ ↓ 809p 1009p
+| Whitehouse Station | ↓ ↓ 710 ↓ 910 ↓ 1114 110p ↓ ↓ ↓ ↓ 410p ↓ 610p ↓ ↓ ↓ 814p 1014p
+| Whitehouse | ↓ ↓ 712 ↓ 912 ↓ 1115 112p ↓ ↓ ↓ ↓ 412p ↓ 612p ↓ ↓ ↓ 815p 1015p
+| North Branch | ↓ ↓ 720 ↓ 920 ↓ 1125 120p ↓ ↓ ↓ ↓ 420p ↓ 620p ↓ ↓ ↓ 825p 1025p
+| Somerville (Bus Terminal) | ↓ ↓ 728 ↓ 928 ↓ 1135 128p ↓ ↓ ↓ ↓ 428p ↓ 628p ↓ ↓ ↓ ↓ ↓
+| Somerville (Somerset Hotel) | 135 400 730 730 930 930 1136 130p 130p 155p 250p 400p 430p 430p 630p 630p 630p 800p 835p 1031p
+---
+| Bound Brook (Rt. 29) | ↓ ↓ . ↓ . ↓ 1142 . ↓ ↓ ↓ ↓ . ↓ . ↓ ↓ ↓ 842p 1042p
+| North Plainfield | 153 415 . 753 . 953 1153 . 153p 213p 305p 415p . 453p . 645p 653p 815p 853p 1053p
+| Scotch Plains | ↓ ↓ . ↓ . ↓ 1157 . ↓ ↓ ↓ ↓ . ↓ . ↓ ↓ ↓ 857p 1057p
+| Mountainside | ↓ ↓ . ↓ . ↓ 1203p . ↓ ↓ ↓ ↓ . ↓ . ↓ ↓ ↓ 903p 1103p
+| Union | ↓ ↓ . ↓ . ↓ 1211p . ↓ ↓ ↓ ↓ . ↓ . ↓ ↓ ↓ 911p 1111p
+| Hillside | ↓ ↓ . ↓ . ↓ 1218p . ↓ ↓ ↓ ↓ . ↓ . ↓ ↓ ↓ 918p 1118p
+| Newark (P.S.) | 225 445 . 825 . 1025 1225p . 225p 245p 335p 445p . 525p . 715p 725p 845p 925p 1125p
+| Jersey City (Journal Square) | 240 ↓ . 845 . 1045 1245p . 245p ↓ ↓ ↓ . 545p . ↓ 745p ↓ 945p 1145p
+| ar New York, N.Y., Dixie Hotel Bus Center | 300 515 . 905 . 1105 105p . 305p 315p 405p 515p . 605p . 745p 805p 915p 1005p 1205
+
+[note] MISPRINT? No. 7A at North Branch: printed 10 01 between 10 01 (Somerville Bus Terminal, s) and 10 18 (Whitehouse); perhaps 10 10 is meant.
+[note] MISPRINT? No. 15: Somerville (Som. Hotel) 5 16 PM, Somerville (Bus Term.) 5 15 PM.
