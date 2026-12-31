@@ -47,6 +47,7 @@ def load(p):
             elif here=='skipped' and rest: P['skipped'].append(rest)
             elif here=='signs' and h[2].strip(): P['errors'].append((no,'[signs] takes no name'))
             continue
+        if here in('note','signs') and tab and fits(tab,l): here='table'      # a note among the rows of a table: the rows go on under it
         if here=='head':
             k,_,v=l.partition(':')
             if _ and k in KEYS: P[k]=(P[k]+' / '+v.strip()) if k in P else v.strip()
@@ -78,6 +79,9 @@ def heads(tab):
     c=tab.get('cols')
     if c is None: return ([],[])
     a,s,b=c.partition('|'); return a.split(),b.split()
+def fits(tab,l):
+    if tab['across'] or l.count('|') not in(1,2): return False
+    L,Q=heads(tab); x=l.split('|'); left,right=(x[0],x[2]) if len(x)==3 else ('',x[1]) if not L and Q else (x[0],''); return bool(L or Q) and len(left.split())==len(L) and len(right.split())==len(Q)
 def row(tab,l,no,P):
     if tab['across']:
         c=[x.strip() for x in l.split('|')]; n=len([x for x in tab.get('cols','').split('|')])
