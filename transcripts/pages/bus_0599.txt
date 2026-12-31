@@ -1,0 +1,130 @@
+format: 2
+page: bus_0599
+printed: 595
+kind: timetable
+company: Union Transportation Co.
+text: Route your passengers thru Ada - Seven daily thru schedules between Tulsa and Ada
+text: Direct Connections with Denco Bus Lines and Jordan Bus Lines
+text: Tables 4006-4007
+
+[table 4006] Tulsa-Ada-Atoka-Durant-Dallas-Hugo-Idabel
+at: 0.07 0.11 0.93 0.345
+date: 7-1-48
+(1) = Denco Bus Lines.
+(2) = Jordan Bus Lines.
+(6) = Santa Fe Trail Transportation Co.
+(8) = Southwestern Greyhound Lines.
+↓ (arrow) = passes without stop
+cols: - - - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM AM AM AM AM | ^ READ DOWN, READ UP | AM PM PM PM PM PM PM PM
+715p 500p 315p 1210p 1030 . 745 600 | lv Tulsa, Okla. ar | 1055 1230p 215p 405p 630p 755p 755p 1100p
+745p 530p 345p 1245p 1100 . 815 625 | Sapulpa | 1025 1200p 145p 335p 600p 725p 725p 1030p
+755p 540p 355p 1255p 1110 . 825 635 | Kiefer | 1015 1150 135p 325p 550p 715p 715p 1020p
+815p 605p 420p 120p 1135 . 845 655 | Beggs | 950 1125 110p 300p 525p 650p 650p 955p
+845p 640p 455p 155p 1210p . 915 725 | Okmulgee | 920 1055 1240p 230p 450p 625p 625p 925p
+910p 710p 530p 225p 1245p 945 945 750 | Henryetta | 855 1030 1215p 205p 420p 555p 555p 855p
+925p ↓ 555p ↓ 110p ↓ 1010 815 | Weleetka | 830 ↑ 1150 ↑ 355p 530p ↑ 830p
+935p ↓ 610p ↓ 130p ↓ 1025 830 | Wetumka | 815 ↑ 1130 ↑ 335p 515p ↑ 810p
+1025p ↓ 645p ↓ 210p ↓ 1055 915 | Holdenville | 745 ↑ 1100 ↑ 300p 445p ↑ 730p
+1055p ↓ 715p ↓ 245p ↓ 1130 945 | Allen | 715 ↑ 1030 ↑ 230p 415p ↑ 700p
+↓ 745p ↓ 300p ↓ 1020 ↓ ↓ | Okemah | ↑ 955 ↑ 130p ↑ ↑ 525p ↑
+↓ 805p ↓ 320p ↓ 1040 ↓ ↓ | Cromwell | ↑ 930 ↑ 105p ↑ ↑ 505p ↑
+↓ 830p ↓ 345p ↓ 1105 ↓ ↓ | Wewoka | ↑ 905 ↑ 1245p ↑ ↑ 445p ↑
+↓ 855p ↓ 410p ↓ 1130 ↓ ↓ | Sasakwa | ↑ 830 ↑ 1210p ↑ ↑ 410p ↑
+1125p 930p 745p 445p 315p 1205p 1205p 1015 | ar Ada lv | 645 800 1000 1140 200p 345p 345p 630p
+---
+825 . 835p 455p 455p 110p 110p 1040 | lv Ada {(1)} ar | . 715 715 1140 150p ↑ ↑ .
+915 . 925p 545p 545p 200p 200p 1130 | ar Coalgate {(1)} lv | . 615 615 1035 1245p ↑ ↑ .
+940 . 1000p 610p 610p 235p 235p 1150 | ar Atoka {(1)} lv | . 600 600 1020 1230p ↑ ↑ .
+---
+935 . ↓ 550p 330p ↓ 1250p ↓ | lv Ada {(2)} ar | . ↑ ↑ ↑ 1215p 325p 325p .
+1050 . ↓ 700p 435p ↓ 205p ↓ | ar Tishomingo {(2)} lv | . ↑ ↑ ↑ 1105 215p 215p .
+1120 . ↓ 720p 500p ↓ ↓ ↓ | ar Madill {(2)} lv | . ↑ ↑ ↑ 1020 150p 150p .
+1155 . ↓ 755p 530p ↓ 305p ↓ | ar Durant, Okla. {(2)} lv | . ↑ ↑ ↑ 1015 120p 120p .
+200p . 200 ↓ 1000p 645p ↓ ↓ | ar Dallas, Tex. {(6) (8)} lv | . 1159p 1159p 500 730 1100 1100 .
+---
+↓ . . ↓ 640p . 310p 357p | lv Atoka, Okla. {(2)} ar | . . . 925 ↑ 130p 130p .
+1210p . . 800p 545p . 310p . | ar Durant {(2)} lv | . . . ↑ 935 110p 110p .
+135p . . 930p 710p . 440p . | ar Hugo {(2)} lv | . . . 740 740 1145 1145 .
+255p . . 1045p 835p . 555p . | ar Idabel, Okla. {(2)} lv | . . . 615 615 1030 1030 .
+[note] The times in the Durant row of the lower block are later than those of the Durant row above (departures from Durant toward Hugo); in the fifth column it prints 545p below Atoka 640p.
+[note] Two empty columns on each side of the table.
+
+[table 4006A] Tulsa-Ada-Sulphur-Davis-Ardmore-Dallas-Ft. Worth
+at: 0.07 0.365 0.93 0.63
+date: 7-1-48
+● (drop-shaped sign) = Thru bus between Tulsa and Sulphur and Davis.
+(1) = Denco Bus Lines.
+(2) = Jordan Bus Lines.
+(3) = Southern Oklahoma Coaches.
+(4) = Dixie Trailways.
+(5) = Oklahoma Transportation Co.
+(6) = Santa Fe Trail Transportation Co.
+(8) = Southwestern Greyhound Lines.
+text: NEW... NEW... Thru service - No change of buses - between Tulsa-Ada-Sulphur-Davis. Direct Connections at Davis with Oklahoma Transportation Co. for Ardmore-Dallas-Ft. Worth
+cols: - - - - - - - - - | - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM PM PM PM PM AM AM AM AM | ^ READ DOWN, READ UP | AM PM PM PM PM PM PM PM PM
+. 715p 500p 315p 1210p 1030 . ●745 600 | lv Tulsa, Okla. ar | 1055 1230p 215p 405p 630p 755p 755p 1100p .
+. 745p 530p 345p 1245p 1100 . ●815 625 | Sapulpa | 1025 1200p 145p 335p 600p 725p 725p 1030p .
+. 755p 540p 355p 1255p 1110 . ●825 635 | Kiefer | 1015 1150 135p 325p 550p 715p 715p 1020p .
+. 802p 550p 405p 105p 1120 . ●832 642 | Mounds | 1005 1140 125p 315p 540p 705p 705p 1010p .
+. 815p 605p 420p 120p 1135 . ●845 655 | Beggs | 950 1125 110p 300p 525p 650p 650p 955p .
+. 825p 615p 430p 130p 1145 . ●855 705 | Preston | 940 1115 100p 250p 515p 640p 640p 945p .
+. 845p 640p 455p 155p 1210p . ●915 725 | Okmulgee | 920 1055 1240p 230p 450p 625p 625p 925p .
+. 857p 655p 510p 210p 1225p . 927 737 | Schulter | 907 1042 1227p 217p 435p 610p 610p 912p .
+. 910p 710p 530p 225p 1245p 945 945 750 | Henryetta | 855 1030 1215p 205p 420p 555p 555p 855p .
+. 925p 725p 545p 240p 100p 1000 1000 805 | Pharoah | 840 1015 1200p 150p 405p 540p 540p 840p .
+. 935p ↓ 555p ↓ 110p ↓ 1010 815 | Weleetka | 830 ↑ 1150 ↑ 355p 530p ↑ 830p .
+. 950p ↓ 610p ↓ 130p ↓ 1025 830 | Wetumka | 815 ↑ 1130 ↑ 335p 515p ↑ 810p .
+. 1025p ↓ 645p ↓ 210p ↓ 1055 915 | Holdenville | 745 ↑ 1100 ↑ 300p 445p ↑ 730p .
+. 1040p ↓ 700p ↓ 230p ↓ 1115 930 | Atwood | 725 ↑ 1040 ↑ 240p 425p ↑ 710p .
+. 1055p ↓ 715p ↓ 245p ↓ 1130 945 | Allen | 715 ↑ 1030 ↑ 230p 415p ↑ 700p .
+. ↓ 745p ↓ 300p ↓ 1020 ↓ ↓ | Okemah | ↑ 955 ↑ 130p ↑ ↑ 525p ↑ .
+. ↓ 805p ↓ 320p ↓ 1040 ↓ ↓ | Cromwell | ↑ 930 ↑ 105p ↑ ↑ 505p ↑ .
+. ↓ 830p ↓ 345p ↓ 1105 ↓ ↓ | Wewoka | ↑ 900 ↑ 1245p ↑ ↑ 445p ↑ .
+. ↓ 855p ↓ 410p ↓ 1130 ↓ ↓ | Sasakwa | ↑ 830 ↑ 1210p ↑ ↑ 410p ↑ .
+. 1125p 930p 745p 445p 315p 1205p 1205p 1015 | ar Ada lv | 645 800 1000 1140 200p 345p 345p 630p .
+---
+800 . . . 545p 330p 1245p 1245p . | lv Ada {(1)} ar | . . . 1035 1215p 345p 345p 545p 820p
+845 . . . 645p ↓ 140p 140p . | ar Sulphur {(1)} lv | . . . 950 ↑ 255p 255p ↑ 730p
+910 . . . 655p ↓ 200p 200p . | ar Davis {(1)} lv | . . . 935 ↑ 240p 240p ↑ 710p
+---
+↓ . . . 700p 435p 205p 205p . | ar Tishomingo {(2)} lv | . . . ↑ 1105 215p 215p 435p ↑
+↓ . . . 720p 500p ↓ ↓ . | ar Madill {(2)} lv | . . . ↑ 1020 150p 150p 410p ↑
+1010 . . . 740p 535p 335p 335p . | ar Ardmore {(5) (1) (2)} lv | . . . 850 1015 135p 135p 345p 630p
+---
+↓ . . . 900p ↓ ↓ 630p . | ar Duncan, Okla. {(3)} lv | . . . 745 ↑ 1000 ↑ ↑ ↑
+1135 . . . 1015p 740p 505p 505p . | ar Gainesville, Tex. {(4)} lv | . . . 625 850 1205p 1205p 220p 455p
+1225p . . . 1110p 835p 600p 600p . | ar Denton {(4)} lv | . . . . 755 1110 1110 125p 400p
+---
+140p . . . 1220 945p 710p 710p . | ar Dallas {(4)} lv | . . . . 645 1000 1000 1215p 245p
+135p . . . 130 950p 715p 715p . | ar Ft. Worth, Tex. {(4)} lv | . . . . 640 900 900 1215p 220p
+[note] Two empty columns at the left of the table.
+
+[table 4007] Fort Smith-Holdenville-Wewoka-Ada
+at: 0.07 0.645 0.93 0.79
+date: 7-1-48
+(5) = Oklahoma Transportation Co.
+text: Between Arkansas and Southern Oklahoma ride the Union Transportation Company - "Friendly Service". Connecting with Oklahoma Transportation Company
+cols: - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM AM AM AM | ^ READ DOWN | PM PM PM PM PM PM AM
+215p 215p . . . . . | lv Ft. Smith, Ark. {(5)} ar | 215p 520p 520p 830p . . 1250
+248p 248p . . . . . | lv Spiro, Okla. {(5)} ar | 140p 445p 445p 758p . . 1217
+313p 313p . . . . . | lv Poteau {(5)} ar | 112p 417p 417p 734p . . 1152p
+333p 333p . . . . . | lv Wister {(5)} ar | 1255p 353p 353p 715p . . 1132p
+426p 426p . . . . . | lv Wilburton {(5)} ar | 1154 300p 300p 626p . . 1039p
+530p 530p 1245p 1245p 755 755 755 | lv McAlester {(5)} ar | 1100 150p 150p 529p 659p 659p 928p
+619p 618p 133p 133p 843 843 843 | lv Calvin {(5)} ar | 958 105p 105p 441p 611p 611p 840p
+645p 645p 201p 201p 911 911 911 | ar Holdenville {(5)} lv | 930 1237p 1237p 413p 543p 543p 812p
+---
+645p 645p 210p 210p 915 1055 915 | lv Holdenville ar | 745 ↑ 1100 300p 445p ↑ 730p
+↓ 700p ↓ 230p ↓ 1115 930 | Atwood | 725 ↑ 1040 240p 425p ↑ 710p
+↓ 715p ↓ 245p ↓ 1130 945 | Allen | 715 ↑ 1030 230p 415p ↑ 700p
+708p ↓ 228p ↓ 933 ↓ ↓ | ar Wewoka lv | ↑ 1219p ↑ ↑ ↑ 525p ↑
+830p ↓ 345p ↓ 1105 ↓ ↓ | lv Wewoka ar | ↑ 905 ↑ ↑ ↑ 445p ↑
+855p ↓ 410p ↓ 1130 ↓ ↓ | Sasakwa | ↑ 830 ↑ ↑ ↑ 410p ↑
+930p 745p 445p 315p 1205p 1205p 1015 | ar Ada, Okla. lv | 645 800 1000 200p 345p 345p 630p
+[note] Empty columns at both sides of the table.
