@@ -1,0 +1,190 @@
+format: 2
+page: bus_0258
+printed: 254
+kind: timetable
+company: Atlantic Greyhound Lines
+text: BOSTON-NEW YORK-WASHINGTON-NORFOLK-RICHMOND-BRISTOL-KNOXVILLE-NASHVILLE-MEMPHIS-NEW ORLEANS
+
+[signs]
+Dly = Daily
+▲ = ? not explained (before names of stations)
+■ = Service discontinued after September 30, 1948.
+# = Rest stop (table 522A)
+‖ = Meal stop (table 522A)
+x = Denotes local trips.
+* = ? not explained (table 522A, 10*54)
+↓ = arrow in the column: the bus runs through these rows (reading down)
+↑ = arrow in the column: the bus runs through these rows (reading up)
+
+[table 522] Boston-New York-Washington-Norfolk-Richmond-Bristol-Knoxville-Nashville-Memphis-New Orleans
+at: 0.04 0.10 0.96 0.56
+date: 1948-06-15
+clock: ST (standard time)
+text: READ DOWN (left columns), READ UP (right columns); numbers in brackets beside stations are other tables
+cols: - - - - - - - - - | - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+name #2,#7 = Express
+name #13,#17 = Express
+text: Restrictions (bracket beside the rows Washington to Roanoke): 8 20 p.m. Express from Washington, no passengers will be handled whose origin is Washington and whose destination is Staunton or an intermediate point. No passenger will be handled whose origin or destination is intermediate to Washington and New Market. 7 45 p.m. Express from Bristol: No passengers will be handled whose origin is Staunton or a point intermediate to the Va.-D.C. line except passengers originating at Staunton destined to points north of Washington.
+[note] MISPRINT? #12 (third column of the right side): New York (21) 7 00 is printed light after arrival at New York 7 35 (reading up); the two do not fit.
+[note] MISPRINT? #11: Birmingham 12 30 is printed bold (noon) after leaving Birmingham 10 25 PM (reading up); surely 12 30 AM.
+AM AM PM PM PM PM PM AM AM | ^ | AM PM PM PM PM PM AM AM AM
+130 130 1059p 800p 400p 100p 100p 1105 800 | lv Boston, Mass. (21) ar | 1059 335p 450p 330p 700p 830p 135 135 615
+930 930 605 405 1159p 905p 905p ‖710p 425p | ar New York, N.Y. (21) lv | 300 630 ‖700 700 1000 1059 500p 500p 1000p
+125p 1115 625 435 1245 1045p 930p 815p 425p | lv New York, N.Y. (3) ar | 152 434 735 642 940 1035 447p 335p 905p
+530p 255p 1030 830 430 235 135 1150p 805p | lv Philadelphia, Pa. ar | 946p 1246 405 238 605 725 115p 1205p 535p
+920p 625p 220p 1220p 820 605 505 310 1145p | lv Baltimore, Md. ar | 555p 855p 1245 1055p 245 355 844 845 215p
+1045p 740p 345p 145p #945 ‖730 ‖630 425 110 | ar Washington, D.C. (3) lv | 430p 730p 1130p 930p 130 235 730 730 100p
+---
+1050p 820p 500p 200p 1000 800 700 425 230 | lv Washington, D.C. {▲} ar | 400p ‖655p 1005p 850p 1245 230 ‖700 ‖620 1210p
+#105 ■ ‖735p 430p ‖1225p #1030 #900 ‖632 #437 | ar Winchester, Va. {▲} lv | 130p 427p 735p 650p 1030p 1225 440 ■ 940
+120 ↓ 815p 445p 1250p 1045 910 700 450 | lv Winchester {▲} ar | ‖100p #417p #705p #640p #1015p #1210 #425 ↑ #925
+#305 #1135p #1015p #645p #250p ‖1245p #1050 #855 ‖640 | ar Harrisonburg {▲} lv | 1100 220p 505p 440p 820p 1015p 235 305 725
+320 1150p 1030p 720p 305p 115p 1100 905 710 | lv Harrisonburg {▲} ar | #1047 ‖152p #450p #425p ‖800p #1000p #220 #250 ‖652
+402 ↓ 1115p 812p 357p 207p 1138 957 755 | lv Staunton {▲} lv | 1000 105p 405p 347p 715p 915p 135 ↑ 605
+500 ↓ #1215 #917p #502p #312p 1230p #1102 #900 | ar Lexington {▲ ■} lv | 850 1155 255p 255p 605p 810p 1235 ↑ 505
+505 ↓ 1230 930p 520p 425p 1230p 1115 910 | lv Lexington {▲} ar | #830 #1145 #236p 255p #551p #756p #1220 ↑ 505
+630 235 200 1100p 655p 500p 225p 1250p 1043 | ar Roanoke {▲} lv | 700 1015 100p 115p 415p 620p 1050p 1205 334
+---
+730p ↓ 300p 130p 930 700 ↓ ↓ 1159p | lv Norfolk, Va. (4) ar | 415p 750p 1215 ↑ 205 432 1015 ↑ ↑
+1115p ↓ 620p 515p 115p 1020 ↓ ↓ 330 | ar Richmond, Va. (4) lv | 1230p 430p 830p ↑ 1030p 100 630 ↑ ↑
+---
+1130p ↓ 622p 540p 200p 1100 ↓ 730 500 | lv Richmond {▲} ar | 1230p 402p 710p ↑ 1022p 1240 525 ↑ ↑
+135 ↓ 1046p #745p #405p #100p ↓ #930 #654 | ar Farmville {▲} lv | ↑ 150p 505p ↑ 810p 1050p 330 ↑ ↑
+135 ↓ 1046p 758p 415p 115p ↓ 940 705 | lv Farmville {▲} ar | ↑ #140p #445p ↑ ‖740p #1040p 330 ↑ ↑
+#305 ↓ #1216 #920p #550p #245p ↓ ‖1115 #840 | ar Lynchburg {▲} lv | 930 1208p 315p ↑ 605p 910p 200 ↑ ↑
+325 ↓ 1226 930p 600p 300p ↓ 1140 850 | lv Lynchburg {▲} ar | ↑ ‖1130 #258p ↑ #555p #856p #137 ↑ ↑
+501 ↓ 200 1104p 740p 455p ↓ 125p 1043 | ar Roanoke {▲} lv | 800 945 115p ↑ 410p 715p 1201 ↑ ↑
+---
+↓ ↓ 530p ↓ 1015 ↓ ↓ ↓ ↓ | lv Norfolk {▲} ar | 402p ↑ 1030p ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ 934p ↓ 301p ↓ ↓ ↓ ↓ | ar Blackstone {▲} lv | 1145 ↑ 615p ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ 934p ↓ 301p ↓ ↓ ↓ ↓ | lv Blackstone {▲} ar | 1145 ↑ 615p ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ #1004p ↓ #330p ↓ ↓ ↓ ↓ | ar Burkeville {▲} lv | 1115 ↑ 545p ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ 1018p ↓ 345p ↓ ↓ ↓ ↓ | lv Burkeville {▲} ar | #1043 ↑ ‖513p ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ #1216 ↓ #550p ↓ ↓ ↓ ↓ | ar Lynchburg {▲} lv | 840 ↑ 315p ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ 1226 ↓ 600p ↓ ↓ ↓ ↓ | lv Lynchburg {▲} ar | #828 ↑ #258p ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ 300 ↓ 740p ↓ ↓ ↓ ↓ | ar Roanoke {▲} lv | 645 ↑ 115p ↑ ↑ ↑ ↑ ↑ ↑
+---
+700 250 220 1130p 815p 530p 240p 130p 1105 | lv Roanoke {▲} ar | 600 940 1225p 1245p 350p 550p 1035p 1150p 318
+807 ↓ 317 1232 919p 635p ↓ 237p 1209p | lv Christiansburg {▲} lv | 502 834 1122 ↑ 243p 442p 933p ↑ 222
+#940 #500 #439 #200 1046p #815p #450p #410p ‖136p | ar Wytheville {▲} lv | 340 705 945 1032 110p 310p 750p 940p 100
+950 515 454 215 1100p 830p 500p 425p 205p | lv Wytheville {▲} ar | #327 ‖636 #929 ‖1017 ‖1240p #256p ‖720p #930p #1247
+1140 ↓ 631 342 1237 1004p ↓ 615p 345p | lv Abingdon, Va. {▲} lv | 155 505 745 ↑ 1058 110p 530p ↑ 1115p
+‖1210p ‖700 700 405 100 1030p 647p 645p 415p | ar Bristol, Va.-Tenn. {▲} lv | 130 440 715 830 1030 1240p 500p 745p 1050p
+---
+100p 745 745 500 245 1115p 715p 715p 630p | lv Bristol, Va.-Tenn. (9) ar | 100 250 700 700 1025 1205p 335p 700p 1045p
+↓ ↓ ↓ ↓ ↓ ↓ 753p 759p ↓ | ar Johnson City, Tenn. lv | 1215 ↑ 616 616 935 1119 257p ↑ 1000p
+150p 825 825 540 325 1201 ↓ ↓ 720p | ar Kingsport lv | ↑ 210 ↑ ↑ ↑ ↑ ↑ 615p ↑
+445p 1055 1055 840 615 235 1055p 1055p 1005p | ar Knoxville, Tenn. (9) lv | 900p 1130p 330 330 615 800 1130 345p 645p
+---
+500p 1130 1130 845 . 315 1230 1230 . | lv Knoxville, Tenn. (8) (9) ar | 859p 1110p 310 310 510 740 950 225p 550p
+1030p 505p 505p 250p . 920 540 540 . | ar Nashville (8) (9) lv | 100p 400p 800p 800p 1000p 1230 230 615 1015
+1215 545p 545p 300p . 1000 700 700 . | lv Nashville (7) ar | 1155 310p 630p 630p 955p 1155p . . .
+635 1159p 1159p 1020p . 445p 225p 225p . | ar Memphis (7) lv | 500 730 100p 100p 300p 530p . . .
+---
+530p 1115 1115 900 . 330 1100p 1100p . | lv Knoxville (9) ar | 900p 1030p 305 305 ‖545 545 1050 220p 640p
+810p 110p 110p 1150 . 630 130 130 . | ar Chattanooga (9) lv | 415p 545p 1040p 1040p 115 115 600 930 145p
+---
+↓ 130p 130p ↓ . 715 ↓ ↓ . | lv Chattanooga (7) ar | ↑ 430p 1030p 1030p . . 415 ↑ ↑
+↓ 1100p 1100p ↓ . 445p ↓ ↓ . | ar Memphis (7) lv | ↑ 700 100p 100p . . 730p ↑ ↑
+---
+915p 115p 115p 1201p . 745 500 500 . | lv Chattanooga, Tenn. (8) ar | 400p 530p 1024p 1024p . . 305 655 1141
+209 610p 610p 510p . 1243p 1009 1009 . | ar Birmingham, Ala. (8) lv | 1100 1230p 530p 530p . . 1035p 230 645
+315 615p 615p 615p . 200p 1100 1100 . | lv Birmingham, Ala. (11) ar | 1045 1025p 255p 255p . . 1025p 210 630
+451 755p 755p 755p . 340p 1240p 1240p . | ar Tuscaloosa, Ala. lv | 905 848p 115p 115p . . 848p 1235 450
+730 1040p 1040p 1040p . 625p 325p 325p . | ar Meridian, Miss. lv | 620 605p 1030 1030 . . 605p 955p 215
+1025 110 110 110 . 920p 605p 605p . | ar Hattiesburs, Miss. lv | 335 315p 750 750 . . 315p 715p 1145p
+210p 445 445 445 . 1255 1005p 1005p . | ar New Orleans, La. (11) lv | 1159p 1130 400 400 . . 1130 315p 800p
+
+[table 522A] Toronto-Cleveland-Columbus-Charleston-Jacksonville-Miami
+at: 0.04 0.56 0.62 0.81
+date: 1948-06-15
+clock: Eastern (EST)
+text: READ DOWN (left columns), READ UP (right columns); printed sideways
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+name #1,#5 = The Southland
+name #3,#4 = The Sun Cruiser
+AM AM AM | ^ | PM PM PM
+. . 910 | lv Toronto, Ont. (17) ar | 755p . 455p
+. . 1225p | ar Buffalo, N.Y. (17) lv | 450p . 150p
+. x1159 1230p | lv Buffalo, N.Y. (18) ar | 305p . 110p
+. 1015p 730p | ar Pittsburgh, Pa. (18) lv | 800 . x605
+---
+750 x1145p 800p | lv Pittsburgh, Pa. (1) ar | 720 . x500
+#955 #135 945p | ar Wheeling, W. Va. lv | 535 . 300
+1010 145 945p | lv Wheeling ar | 535 . #245
+‖125p #435 1230 | ar Parkersburg lv | 250 . 1155p
+200p 500 1247 | lv Parkersburg ar | #233 . #1136p
+431p #721 #300 | ar Charleston, W.Va. (1) lv | 1220 . x915p
+---
+800 x915p - | lv Cleveland, O. (16) ar | - 1159p ↑
+910 1035p - | Akron, O. | - 1055p ↑
+1000 1135p - | Canton, O. (16) | - 1005p ↑
+---
+#220p #440 - | ar Parkersburg, W.Va. (1) lv | - 550p ↑
+235p 500 - | lv Parkersburg ar | - ‖525p ↑
+‖450p 721 - | ar Charleston, W.Va. (1) lv | - 310p ↑
+---
+- x500p - | lv Detroit, Mich. (6) ar | - - *1054
+- #1128p - | ar Columbus, O. (6) lv | - - 420
+---
+- x1215 - | lv Columbus, O. (1) ar | - - #355
+- #310 - | ar Portsmouth lv | - - 110
+- 330 - | lv Portsmouth, O. ar | - - #1254
+- 439 - | Ashland, Ky. | - - 1145p
+- 519 - | Huntington, W. Va. ar | - - 1055p
+- #715 - | ar Charleston, W. Va. lv | - - x915p
+---
+530p 800 315 | lv Charleston ar | #1145p #250p 745p
+↓ ↓ ↓ | ar Edgewater Steak House lv | ↑ 135p 630p
+↓ ↓ ↓ | lv Edgewater Steak House ar | ↑ ‖105p ‖600p
+740p #1025 525 | ar Beckley lv | 935p 1210p 450p
+740p 1035 525 | lv Beckley ar | 930p 1210p 440p
+#915p ‖1215p ‖700 | ar Bluefield lv | 755p 1035 300p
+925p 1245p 730 | lv Bluefield, W. Va. ar | #739p #1024 #249p
+#1054p #214p #859 | ar Wytheville, Va. lv | 610p 855 120p
+1104p 225p 910 | lv Wytheville, Va. ar | #534p #844 ‖1249p
+#138 ‖459p ‖1144 | ar Winston-Salem, N.C. lv | 300p 610 1015
+148 530p 1215p | lv Winston-Salem ar | #245p ‖525 #955
+#403 #745p #230p | ar Charlotte lv | 1230p 310 740
+413 755p 240p | lv Charlotte, N.C. ar | ‖1115 #300 ‖710
+633 #1015p #500p | ar Columbia, S.C. lv | 935 1240 450
+703 1030p 530p | lv Columbia, S.C. ar | #917 #1227 #440
+#1030 #210 #857p | ar Savannah, Ga. lv | 550 900p 100
+1040 225 910p | lv Savannah ar | ‖520 #850p #1250
+‖1230p #415 #1100p | ar Brunswick lv | 330 700p 1100p
+1255p 425 1110p | lv Brunswick, Ga. ar | #320 ‖630p #1050p
+‖245p ‖615 1255 | ar Jacksonville, Fla. (1) lv | 130 445p 900p
+---
+300p 700 130 | lv Jacksonville, Fla. (5) ar | #100 #415p 825p
+1215 530p 1045 | ar Miami, Fla. (5) lv | 345p 600 1000
+[note] x-Denotes local trips. #-Rest stop. ‖-Meal stop.
+
+[table 522B] Richmond-Atlanta
+at: 0.64 0.57 0.95 0.76
+date: 1948-06-15
+text: DOWN (left columns), UP (right columns)
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM AM
+400p 730 | lv Richmond, Va. ar | 623p 613
+↓ ↓ | ar Burkeville lv | 459p ↑
+↓ ↓ | lv Burkeville ar | #449p ↑
+‖651p #1021 | ar South Boston lv | ↑ ↑
+730p 1031 | lv South Boston ar | ↑ ↑
+822p 1123 | ar Danville lv | 230p 230
+830p 1123 | lv Danville, Va. ar | #219p #219
+942p ‖1235p | ar Greensboro, N.C. lv | 107p 107
+945p 105p | lv Greensboro ar | 107p 107
+1037p #157p | ar Winston-Salem lv | 1215p 1215
+#1055p 207p | lv Winston-Salem ar | #1145 #1200
+#110 #422p | ar Charlotte, S.C. lv | 930 945p
+120 432p | lv Charlotte, S.C. ar | #920 #935p
+310 ‖622p | ar Spartanburg lv | 720 735p
+310 652p | lv Spartanburg ar | ‖650 ‖700p
+#355 #737p | ar Greenville, S.C. lv | 605 615p
+405 747p | lv Greenville, S.C. ar | 605 610p
+#645 #1027p | ar Gainesville, Ga. lv | 325 330p
+655 1037p | lv Gainesville ar | #315 #320p
+815 1152p | ar Atlanta, Ga. lv | 200 200p

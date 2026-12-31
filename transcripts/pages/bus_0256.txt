@@ -1,0 +1,149 @@
+format: 2
+page: bus_0256
+printed: 252
+kind: timetable
+company: Atlantic Greyhound Lines
+text: CHICAGO-DETROIT-CLEVELAND-COLUMBUS-CINCINNATI-TORONTO-PITTSBURGH-CHARLESTON-WINSTON-SALEM-COLUMBIA-SAVANNAH-JACKSONVILLE-MIAMI-TAMPA-ST. PETERSBURG
+
+[signs]
+Dly = Daily
+▲ = ? not explained (before names of stations)
+# = ? not explained (between hour and minutes)
+‖ = ? not explained (between hour and minutes)
+⊙ (small circled mark between hour and minutes) = ? not explained
+g = ? not explained (small letter between hour and minutes, 12g28)
+R = Discharge passengers whose origin is West of Ashland.
+↓ = arrow in the column: the bus runs through these rows (reading down)
+↑ = arrow in the column: the bus runs through these rows (reading up)
+↪ = curved arrow leading to or from the column on the right or left, see notes
+↩ = curved arrow leading to or from the column on the left or right, see notes
+
+[table 520] Chicago-Detroit-Cleveland-Columbus-Cincinnati-Toronto-Pittsburgh-Charleston-Winston-Salem-Columbia-Savannah-Jacksonville-Miami-Tampa-St. Petersburg
+at: 0.12 0.08 0.89 0.96
+date: 1948-06-15
+text: READ DOWN (left columns), READ UP (right columns); numbers in brackets beside stations are other tables
+cols: - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+name #3 = Southland Express Reservations
+name #11 = Seminole Express Reservations
+name #12 = Sun Cruiser Express Reservations
+name #16 = Sun Cruiser Express Reservations
+name #25 = Southland Express Reservations
+name #29 = Seminole Express Reservations
+note #30 rows Columbia, S.C. to St. Petersburg, Fla. = printed sideways: R-Discharge passengers whose origin is West of Ashland.
+note #18 rows Chillicothe to Portsmouth = dashed line at Gallipolis between 9 45 and 8 20
+[note] MISPRINT? #10 and #11: Cleveland 6 30 PM, then Akron 6 00 PM (going down, Cleveland to Akron); one of the two is wrong.
+[note] MISPRINT? #20: Akron 8 10 PM stands between Columbus 3 15 PM and Cleveland 7 20 PM (reading up); probably 6 10 PM.
+[note] MISPRINT? #18: Parkersburg 7 05 PM (departure for Canton 12 20 PM, after arriving from Charleston 6 36 AM) is surely 7 05 AM.
+[note] MISPRINT? #6: Portsmouth 7 00 is printed bold (PM) after Cincinnati 4 00 AM; surely 7 00 AM.
+[note] MISPRINT? #10: Portsmouth 3 15 is printed bold (PM) after Cincinnati 12 15 AM; surely 3 15 AM (as #11 has it).
+[note] MISPRINT? #28: Camden 5 04 is printed bold (PM) below Charlotte 7 48 AM (reading up); surely 5 04 AM.
+note #1 = Curved arrows: at Charleston into the column on the right (Charleston-Winston-Salem); at Charlotte back from that column into this one.
+note #4 = Curved arrows: at Charleston into the column on the right; at Wytheville back from that column into this one.
+note #6,#9,#14 = Curved arrow at Charleston into the column on the right.
+note #13 = Curved arrows: at Charleston into the column on the left; at Sumter back from the column on the right into this one.
+note #14 = Curved arrow at Charlotte back from the column on the right.
+note #17 = Reading up: curved arrow at Columbia into the column on the right (#18).
+note #19,#21,#22 = Reading up: curved arrows at Charleston from the column on the right of #19 (#20) into #19 and #21, and from #23 into #22 and #24.
+note #21 = Reading up: curved arrow at Charlotte into the column on the right (#22).
+note #22,#24 = Reading up: curved arrow at Winston-Salem into #23 from both sides.
+note #24 = Reading up: curved arrow at Savannah from the column on the left (#23).
+note #27 = Reading up: curved arrow at Charleston from the column on the left (#26).
+note #31,#32 = Reading up: curved arrows at Charleston from the column on the left (#30).
+AM PM PM PM AM PM AM PM AM AM AM AM AM AM PM | ^ | PM AM PM AM PM AM AM AM PM AM PM AM AM AM PM PM AM
+. 1145p . 920p . 315p . . . 1115 1115 700 . 545 . | lv Chicago, Ill. (3) ar | . . 1115p 320 . . 720 . . 1115 340p . . . . 720p .
+. 700 . 350 . 1100p . . . 700p 700p 300p . 100p . | lv Indianapolis, Ind. ar | . . 355p 810p . . 1155p . . 355 755 . . . . 1155 .
+. ‖1155 . ‖750 . 355 . . . #1155p #1155p #755p . #555p . | ar Cincinnati, O. (3) lv | . . 100p 515p . . 900p . . 100 500 . . . . 900 .
+---
+. 100p . 840 . 400 . . . 1215 1215 ⊙830p . 615p . | lv Cincinnati, O. {▲} (1) ar | . . ‖1150 #340p . . #815p . . ‖1135p #305 . . . . 735 .
+. #420p . 1200p . ‖700p . . . #315p #315 ⊙1150p . #930p . | ar Portsmouth, O. {▲} (1) lv | . . 830 1220p . . 510p . . ⊙815p 1205 . . . . 435 .
+---
+. . . ↓ 400 ↓ 1215 845p . 500p 500p 125p . 1130 125p | lv Detroit, Mich. (6) ar | . . 546p ↑ 902p . ↑ 204 . ↑ 643 643 1054 1054 133p 351p .
+. 810 . ↓ 553 ↓ 208 1038p . 653p 653p 318p . 123p 318p | lv Toledo, O. | . . 353p ↑ 710p . ↑ 1211 . ↑ 450 450 901 901 1140 141p .
+. #1254p . ↓ 1016 ↓ ‖638 #308 . #1128p #1128p #819p . ‖558p #819p | ar Columbus, O. (6) lv | . . 1125 ↑ 235p . ↑ 720p . ↑ 1220 1220 420 420 700 845 .
+---
+845 730 . ↓ 515 ↓ ↓ 915p . 630p 630p 300p . 115p 300p | lv Cleveland, O. (3) ar | . . 505p ↑ 720p . ↑ 1215 . ↑ 535 535 850 1054 1150 215p .
+915 800 . ↓ 545 ↓ ↓ 1000p . 600p 600p 330p . ↓ 330p | lv Akron (3) ar | . . 430p ↑ 810p . ↑ 1145p . ↑ 455 455 ↑ ↑ 1105 145p .
+‖150p ‖1235p . ↓ 1020 ↓ ↓ #220 . #1110p #1110p #805p . #620p #805p | ar Columbus, O. (3) lv | . . 1155 ↑ 315p . ↑ 710p . ↑ 1230 1230 400 420 645 910 .
+---
+215p 115p . ↓ 1025 ↓ 700 325 . 1215 1215 845p . 630p 840p | lv Columbus, O. {▲} (1) ar | . . ‖1116 ↑ #211p . ↑ ‖634p . ↑ #1159p #1136p 355 355 641 ‖736 .
+#341p 241p . ↓ #1151 ↓ 826 449 . #139 #139 1009p . 756p 955p | ar Chillicothe {▲} (1) lv | . . 950 ↑ 1245p . ↑ 508p . ↑ 1035p 1012p 235 235 515 610 .
+---
+100p . . ↓ 930 ↓ 600 ↓ . 1100p 1100p 730p . 500p 730p | lv Dayton, O. (13) ar | . . 1230p ↑ 400p . ↑ 725p . ↑ 110 110 . . 900 900 .
+#330p . . ↓ 1200p ↓ 830 ↓ . #130 #130 #957p . #730p 957p | ar Chillicothe, O. (13) lv | . . 1000 ↑ 130p . ↑ 500p . ↑ 1045p 1045p . . 630 630 .
+---
+345p 250p . ↓ 1201p ↓ 835 450 . 150 150 1015p . 805p 1000p | lv Chillicothe {▲} (1) ar | . . 945 ↑ #1232p . ↑ #458p . ↑ 1035p #1002p 230 230 #506 #600 .
+540p ↓ . ↓ 201p ↓ 1035 ↓ . ↓ ↓ ↓ . ↓ 1154p | lv Gallipolis {▲} ar | . . - ↑ 1032 . ↑ 258p . ↑ ↑ 802p ↑ ↑ 256 ↑ .
+↓ #415p . ↓ ↓ ↓ ↓ ‖615 . #310 #310 #1135p . #930p ↓ | ar Portsmouth {▲} (1) lv | . . 820 ↑ ↑ . ↑ ↑ . ↑ 915p ↑ 110 110 ↑ 440 .
+---
+↓ 430p . 1230p ↓ 900 ↓ 645 . 330 330 1155p . 945p ↓ | lv Portsmouth, O. {▲} (1) ar | . . ‖754 ‖1151 ↑ . ‖444p ↑ . ‖716p #901p ↑ #1254 #1254 ↑ #424 .
+↓ 544p . 144p ↓ 1014 ↓ 759 . 439 439 100 . 1054p ↓ | Ashland, Ky. {▲} | . . 640 1037 ↑ . 320p ↑ . 600p 752p ↑ 1145p 1145p ↑ 315 .
+↓ 645p R300p 240p ↓ 1105 ↓ 855 R545 526 526 140 R1200 1145p ↓ | lv Huntington, W. Va. {▲} ar | . . 550 950 ↑ R950 220p ↑ R230p 505p 705p ↑ 1055p 1055p ↑ 225 R225
+826p #835p R425p 430p 434p 1255p 103p #1045 R710 ‖705 ‖705 315 R125 #130 #215 | ar Charleston, W. Va. {▲} (1) lv | . . 415 800 800 R825 1230p 1230p R105p 315p 515p 530p 915p 915p 1245 1245 R100
+---
+. . 510p ↓ 510p ↓ 510p . ↓ . . 910 ↓ ↓ . | lv Toronto, Ont. (17) ar | 755p . . ↑ . ↑ ↑ . ↑ . . . 810p 455p . ↑ ↑
+. . 825p ↓ 825p ↓ 825p . ↓ . . 1225p ↓ ↓ . | ar Buffalo, N.Y. (17) lv | 450p . . ↑ . ↑ ↑ . ↑ . . . 450p 150p . ↑ ↑
+. . 1000p ↓ 1000p ↓ 1000p . ↓ 1159 1159 1230p ↓ ↓ 800 | lv Buffalo, N.Y. (18) ar | 305p . 1110p ↑ 455 ↑ ↑ . ↑ . . . 310p 110p . ↑ ↑
+. . ‖500 ↓ ‖500 ↓ #500 . ↓ #1015p #1015p ‖730p ↓ ↓ 600p | ar Pittsburgh, Pa. (18) lv | 800 . 135p ↑ 505p ↑ ↑ . ↑ . . . 545 605 . ↑ ↑
+---
+. 1200p 750 ↓ 800 ↓ 515 . ↓ 1145p 1145p 800p ↓ ↓ 600p | lv Pittsburgh, Pa. {▲} (1) ar | #720 . ‖1230p ↑ #445p ↑ ↑ 910p ↑ . 100 . #510 ‖500 . ↑ ↑
+. 215p 1010 ↓ 1015 ↓ 715 . ↓ 145 145 954p ↓ ↓ 815p | lv Wheeling, W. Va. {▲} ar | 535 . 1020 ↑ 245p ↑ ↑ ‖640p ↑ . 1100p . 255 245 . ↑ ↑
+. ‖525p ‖125p ↓ ‖125p ↓ #1015 . ↓ #435 #435 #1230 ↓ ↓ #1120p | ar Parkersburg, W. Va. {▲} (1) lv | 250 . 710 ↑ 1115 ↑ ↑ 320p ↑ . 800p . 1205 1155p . ↑ ↑
+---
+915 ↓ 800 ↓ 545 ↓ ↓ 1130p ↓ 915p 915p ↓ ↓ ↓ 345p | lv Cleveland, O. (16) ar | ↑ . 310p ↑ 635p ↑ ↑ 1055p ↑ 1159p ↑ 340 ↑ ↑ 1045 ↑ ↑
+1035 ↓ 910 ↓ 700 ↓ ↓ 1250 ↓ 1035p 1035p ↓ ↓ ↓ 505p | Akron | ↑ . 145p ↑ 500p ↑ ↑ 930p ↑ 1055p ↑ 225 ↑ ↑ 910 ↑ ↑
+1135 ↓ 1000 ↓ 800 ↓ ↓ 155 ↓ 1135p 1135p ↓ ↓ ↓ 605p | Canton (16) | ↑ . 1220p ↑ ↑ ↑ ↑ 830p ↑ 1005p ↑ 125 ↑ ↑ 805 ↑ ↑
+510p ↓ #220p ↓ ‖120p ↓ ↓ ‖655 ↓ 420 #420 ↓ ↓ ↓ #1130p | ar Parkersburg, W. Va. lv | ↑ . 705p ↑ 1115 ↑ ↑ 315p ↑ 550p ↑ 810p ↑ ↑ 315 ↑ ↑
+---
+540p 600p 235p ↓ 200p ↓ 1030 800 ↓ 500 500 1247 ↓ ↓ 1145p | lv Parkersburg, W. Va. {▲} (1) ar | #233 . ‖636 ↑ ‖1046 ↑ ↑ #301p ↑ ‖525p #746p #751p #1151p #1136p #306 ↑ ↑
+811p 831p ‖450p ↓ ‖431p ↓ #101p #1031 ↓ #721 #721 #300 ↓ ↓ #206 | ar Charleston, W. Va. {▲} lv | 1220 . 415 ↑ 815 ↑ ↑ 1230p ↑ 310p 515p 520p 930p 915p 1245 ↑ ↑
+---
+↪ 915p 530p ↪ 515p ↪ 130p 1100 ↪ 800 800 315 ↩ ↪ 230 | lv Charleston, W. Va. {▲} ar | #1145p . #340 ↩ ‖730 ↪ ↩ ‖1200p ↪ #250p #450p ↩ #910p #745p 1211 ↪ ↪
+. 1155p 740p . 800p . 420p 200p . 1050 1035 525 . . 505 | lv Beckley {▲} ar | 930p . 104 . 450 . . 910 . 1210p 158p . 620p 440p 933p . .
+. #140 #915p . #953p . ‖613p #353p . ‖1243p ‖1215p ‖700 . . ‖653 | ar Bluefield, W. Va. {▲} lv | 755p . 1119p . 305 . . 717 . 1035 1205p . 430p 300p 740p . .
+. 155 925p . 1005p . 643p 405p . 113p 1245p 730 . . 730 | lv Bluefield, W. Va. {▲} ar | #739p . #1104p . #254 . . ‖644 . #1024 ‖1134 . #414p #249p #729p . .
+. #339 #1054p . #1149p . 827p ‖549p . #257p #214p #859 . . #914 | ar Wytheville, Va. {▲} lv | 610p . 920p . 110 . . 500 . 855 950 . 230p 120p 549p . .
+. 354 1104p ↩ 1200 . 840p 620p . 310p 225p 910 . . 930 | lv Wytheville, Va. {▲} ar | #534p . #907p . #1256 . . #446 . #844 #937 . 152p ‖1249p ‖521p . .
+. ‖640 #138 ↓ #243 . ‖1126p #909p . ‖600p ‖459p ‖1144 . . ‖1215p | ar Winston-Salem, N.C. {▲} lv | 300p . 615p . 1010p . ↪ 200 ↩ 610 645 . 1100 1015 230p . .
+---
+. 710 148 415 255 . 1210 945p . 630p 530p 1215p . . 205p | lv Winston-Salem {▲} ar | #245p . #508p ‖545 #948p . #1259 #145 #1259 ‖525 ‖544 . #1030 #955 #200p . .
+. 833 ↓ ‖528 408 . 123 1058p . 753p ↓ ↓ . . 328p | ar Statesville {▲} lv | ↑ . 345p 422 827p . 1146p ↑ 1146p ↑ 431 . 910 ↑ 1237p . .
+. 838 ↓ 555 410 . 124 1058p . 753p ↓ ↓ . . 330p | lv Statesville {▲} ar | ↑ . 342p 422 827p . 1146p ↑ 1146p ↑ 431 . 910 ↑ 1237p . .
+↩ #950 #403 #707 #516 . #230 #1204 . #905p 745p #230p . ↩ #442p | ar Charlotte {▲} lv | 1230p . 230p 310 715p ↪ 1040p 1140p 1040p 310 325 . 800 740 1125 . .
+---
+↓ 1120 ↓ 715 715 . 240 1215 . 1035p ↓ 245p . ↓ 500p | lv Charlotte, N.C. {▲} ar | 1153 . ↑ ↑ 714p ↑ 1030p 1030p ↑ ↑ #315 . 753 ↑ 920 . .
+↓ 900p ↓ 500p 500p . 1150 905 . 705 ↓ 1158p . ↓ 231 | ar Atlanta, Ga. {▲} lv | 230 . ↑ ↑ 1015 ↑ 100p 100p ↑ ↑ 700p . 1130p ↑ 200 . .
+---
+1130 1000 413 730 526 . . 1215 . 910p 755p 240p . 515p 500p | lv Charlotte, N.C. {▲} ar | ‖1155 . #219p #254p ‖644p 1039p 1039p #1129p 1039p #300 . . #748 ‖710 1124 . .
+↓ ↓ ↓ ↓ 647 . . ↓ . ↓ ↓ ↓ . ↓ 625p | Chester, S.C. {▲} | ↑ . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ . . ↑ ↑ ↑ . .
+144p 1216p ↓ 944 ↓ . . 214 . 1111p ↓ ↓ . 809p ↓ | Camden {▲} | ↑ . 1205p 1236p 434p 840p 838p 921p 840p ↑ . . 504p ↑ 910 . .
+239p ↓ ‖633 ↓ #834 . . ↓ . ↓ #1015p #500p . ↓ ‖810p | ar Columbia {▲} lv | 935 ↪ 1110 ↑ ↑ 745p ↑ ↑ 745p 1240 . . ↑ 450 815 . .
+---
+245p ↓ 730 ↓ 900 . . ↓ . ↓ 1115p ↓ . ↓ 845p | lv Columbia, S.C. {▲} ar | ‖805 #1020 #1022 ↑ ↑ 742p ↑ ↑ ↑ ↑ . . ↑ ↑ #805 . .
+552p ↓ 1037 ↓ 1131 . . ↓ . ↓ 120 ↓ . ↓ 1135p | ar Augusta, Ga. {▲} lv | 600 ↑ 715 ↑ ↑ 435p ↑ ↑ ↑ ↑ . . ↑ ↑ 600 . .
+---
+330p ↓ 703 ↓ 900 . . ↓ . ↓ 1030p 530p . ↓ . | lv Columbia, S.C. {▲} ar | #917 ↑ #1018 ↑ ↑ #724p ↑ ↑ 743p #1227 . . ↑ #440 . . .
+↓ ↓ - ↓ 1115 . . ↓ . ↓ - - . ↓ . | Fairfax {▲} | - ↑ 752 ↑ ↑ ↑ ↑ ↑ 523p - . . ↑ - . . .
+450p ↓ - ↓ ↓ . . ↓ . ↓ - - . ↓ . | Orangeburg {▲} | - ↑ ↑ ↑ ↑ 601p ↑ ↑ ↑ - . . ↑ - . . .
+↓ #111p - 1045 ↓ . . 316 . 1216 - - ↩ 911p . | ar Sumter {▲} lv | - ↑ ↑ 1145 348p ↑ 747p 830p ↑ - . . 415 - . . .
+---
+↓ 140p - 1050 ↓ . . 316 . 1216 - - 1004p 911p . | lv Sumter {▲} ar | - ↑ ↑ ‖1112 #335p ↑ ‖717p ‖817p ↑ - . . 412 - . . .
+538p 311p - ↓ ↓ . . 431 . 131 - - 1131p ↓ . | Rosinville {▲} | - ↑ ↑ ↑ 204p 513p ↑ 646p ↑ - . . 241 - . . .
+↓ 352p - ↓ ↓ . . 512 . #212 - - 1213 ↓ . | ar Walterboro {▲} lv | - ↑ ↑ ↑ 125p ↑ ↑ 605p ↑ - . . 200 - . . .
+---
+722p ↓ - 145p g1228p . . ↓ . ↓ - - ↓ 1154p . | ar Charleston {▲} lv | - 630 ↑ 830 ↑ 330p 415p ↑ ↑ - . . ↑ - . . .
+---
+. 405p - . ↓ . . 600 . 225 - - 1225 . . | lv Walterboro {▲} ar | - . ↑ . #100p . . ‖536p ↑ - . . 152 - . . .
+. 437p - . ↓ . . 632 . 254 - - 1254 . . | Yemassee, S.C. {▲} | - . ↑ . 1230p . . 504p ↑ - . . 122 - . . .
+. ‖605p #1030 . #123p . . #801 . #416 #210 #857p #216 . . | ar Savannah, Ga. {▲} lv | 550 . 600 . 1105 . . 335p 325p 900p . . 1200 100 . . .
+. 635p 1040 . 155p . . 815 . 430 225 910p 230 . . | lv Savannah, Ga. {▲} ar | ‖520 . #535 . #1053 . . #320p ↩ #850p . . #1143p 1250 . . .
+. 845p 1230p . 405p . . 1025 . 629 415 1100p 425 . . | ar Brunswick, Ga. {▲} lv | 320 . 340 . ↑ . . 110p . 630p . . ↑ 1050p . . .
+. #1050p ‖245p . ‖627p . . #1247p . #847 ‖615 #1255 ‖630 . . | ar Jacksonville, Fla. {▲} lv | 130 . 130 . 630 . . 1030 . 445p . . 700p 900p . . .
+---
+. 1100p 300p . 700p . . 100p . 900 700 100 700 . . | lv Jacksonville, Fla. (5) ar | 1230 . #1230 . #615 . . #1010 . #415p . . ‖630p #825p . . .
+. 628 1059p . 232 . . 909p . 504p 256p 828 256p . . | ar West Palm Beach lv | 430p . 430p . 1045p . . 220 . 830 . . 1030 1250p . . .
+. 910 130 . 505 . . 1140p . 735p 530p 1110 530p . . | ar Miami lv | 200p . 200p . 800p . . 1201 . 600 . . 800 1000 . . .
+---
+. 1100p 300p . 700p . . 100p . 900 700 100 700 . . | lv Jacksonville (5) ar | #1200 . #1200 . ‖520 . . . . #420p . . ‖600p #805p . . .
+. 700 935p . 300 . . 740p . 345p 325p 730 325p . . | ar Tampa lv | 530p . 530p . 930p . . . . 1000 . . 1130 130p . . .
+. 745 1020p . 345 . . 825p . 430p 410p 815 410p . . | ar St. Petersburg, Fla. lv | 430p . 430p . 830p . . . . 900 . . 1030 1230p . . .
