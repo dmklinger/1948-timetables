@@ -1,0 +1,127 @@
+format: 2
+page: bus_0441
+printed: 437
+kind: timetable
+company: Public Service Interstate Transportation Company
+text: 2073. Direct buses via Lincoln Tunnel from New York City to Hoboken, Union City, West New York, Guttenberg, North Bergen, Ridgefield, Hackensack, Westwood, Englewood, Tenafly, Teaneck, Bergenfield, Dumont, and other Jersey points.
+
+[note] Table 2073: Buses leave from Public Service Times Square Bus Terminal, 260 West 42nd Street, (between 7th and 8th Aves.,) New York City. Phone Longacre 5-2440. Frequent Service until late at night.
+
+[note] Table 2073A, Bus service between Fort Dix and New York City, 12-15-47: Buses leave Times Square Bus Terminal for Fort Dix at 7 35, 9 35, 11 35 a.m., 3 35 and 7 05 p.m. daily. Buses leave Fort Dix for New York at 9 38 a.m. 2◊38, 3k08, 4 38, 6 38, 8 53 p.m. daily. ◊ = Daily except Saturday. k = Saturday only.
+
+[table said] New York-Fort Dix
+from: note
+date: 1947-12-15
+cols: - - - - -
+735 935 1135 335p 705p | lv New York, Times Square Bus Terminal
+
+[table said] Fort Dix-New York
+from: note
+date: 1947-12-15
+◊ = Daily except Saturday.
+k = Saturday only.
+cols: - - - - - -
+938 ◊238p k308p 438p 638p 853p | lv Fort Dix
+
+[table 2075] Ocean City-Philadelphia
+at: 0.04 0.27 0.96 0.385
+date: 1948-06-24
+reads: down
+■ = Via Mays Landing.
+X = Direct from Ocean City Terminal.
+ExS = Daily except Sundays.
+Sun = Sunday only.
+Dly = ? not explained
+note #4 rows Northfield to Camden, N.J. = Express (printed sideways in the column)
+cols: | - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+days: | ExS ExS Sun ExS Sun ExS ExS ExS Sun ExS Sun ExS ExS Sun Dly Sun ExS Sun Sun Sun Sun ExS Sun Sun ExS Sun Sun Sun Sun ExS Sun
+| ^ | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| ^ | . ■ . X ■ . . X . ■ . X . X . X ■ ■ X X X X X X . X . X X . X
+| lv Ocean City, N.J. | 600 630 630 700 830 845 945 1045 1045 1245p 115p 145p 245p 245p 415p 515p 545p 600p 630p 700p 715p 715p 730p 800p 815p 815p 830p 900p 930p 945p 1000p
+| Somers Point | 615 645 645 708 845 900 1000 1100 1100 100p 130p 200p 300p 300p 430p 530p 600p 615p 645p 715p 730p 730p 745p 815p 830p 830p 845p 915p 945p 1000p 1015p
+| Linwood | 619 649 649 712 849 904 1004 1104 1104 104p 134p 204p 304p 304p 434p 534p 604p 619p 649p 719p 734p 734p 749p 819p 834p 834p 849p 919p 949p 1004p 1019p
+| Northfield | 625 655 655 ↓ 855 910 1010 1110 1110 110p 140p 210p 310p 310p 440p 540p 610p 625p 655p 725p 740p 740p 755p 825p 840p 840p 855p 925p 955p 1010p 1025p
+| Pleasantville | 630 700 700 ↓ 900 915 1015 1115 1115 115p 145p 215p 315p 315p 445p 545p 615p 630p 700p 730p 745p 745p 800p 830p 845p 845p 900p 930p 1000p 1015p 1030p
+| Hammonton | ↓ ↓ ↓ ↓ ↓ ↓ 1057 ↓ ↓ ↓ ↓ ↓ 357p 357p ↓ 627p ↓ ↓ 742p ↓ ↓ 827p 842p ↓ ↓ ↓ 942p ↓ ↓ 1057p 1112p
+| Berlin | ↓ ↓ ↓ ↓ ↓ ↓ 1120 ↓ ↓ ↓ ↓ ↓ 420p 420p ↓ 650p ↓ ↓ 805p ↓ ↓ 850p 905p ↓ ↓ ↓ 1005p ↓ ↓ 1120p 1135p
+| Cecil | 703 743 738 ↓ 943 953 ↓ 1153 1153 158p 223p 253p ↓ ↓ 523p ↓ 658p 713p ↓ 808p 823p ↓ ↓ 908p 923p 923p ↓ 1008p 1038p ↓ ↓
+| Williamstown | 715 750 745 ↓ 950 1000 ↓ 1200p 1200p 205p 230p 300p ↓ ↓ 530p ↓ 705p 720p ↓ 815p 830p ↓ ↓ 915p 930p 930p ↓ 1015p 1045p ↓ ↓
+| Camden, N.J. | 755 830 825 ↓ 1030 1040 1155 1240p 1240p 245p 310p 340p 455p 455p 610p 725p 745p 800p 840p 855p 910p 925p 940p 955p 1010p 1010p 1040p 1055p 1125p 1155p 1210
+| ar Philadelphia, Pa. | 805 840 835 850 1040 1050 1205p 1250p 1250p 255p 320p 350p 505p 505p 620p 735p 755p 810p 850p 905p 920p 935p 950p 1005p 1020p 1020p 1050p 1105p 1135p 1205 1220
+
+[table 2075] Philadelphia-Ocean City
+at: 0.04 0.385 0.96 0.51
+date: 1948-06-24
+reads: down
+■ = Via Mays Landing.
+X = Direct from Ocean City Terminal.
+ExS = Daily except Sundays.
+Sun = Sunday only.
+Dly = ? not explained
+note #15 rows Camden, N.J. to Northfield = Express (printed sideways in the column)
+cols: | - - - - - - - - - - - - - - - - - - - -
+days: | Dly Dly Sun Dly Sun Dly Dly ExS Sun Dly Sun ExS Sun ExS ExS Dly ExS Sun Dly Dly
+| ^ | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| ^ | ■ . . . . . . ■ ■ . . . . . X ■ . . . .
+| lv Philadelphia, Pa. | 815 845 900 915 930 1015 1115 1245p 100p 145p 245p 315p 345p 415p 515p 530p 700p 730p 830p 1030p
+| Camden, N.J. | 825 855 910 925 940 1025 1125 1255p 110p 155p 255p 325p 355p 425p ↓ 540p 710p 740p 840p 1040p
+| Williamstown | 905 ↓ 950 1005 1020 1105 ↓ 135p 150p 235p ↓ ↓ 435p 505p ↓ 620p ↓ ↓ 920p 1120p
+| Cecil | 912 ↓ 957 1012 1027 1112 ↓ 142p 157p 242p ↓ ↓ 442p 512p ↓ 627p ↓ ↓ 927p 1127p
+| Berlin | ↓ 930 ↓ ↓ ↓ ↓ 1200p ↓ ↓ ↓ 330p 400p ↓ ↓ ↓ ↓ 745p 815p ↓ ↓
+| Hammonton | ↓ 953 ↓ ↓ ↓ ↓ 1223p ↓ ↓ ↓ 353p 423p ↓ ↓ ↓ ↓ 808p 838p ↓ ↓
+| Pleasantville | 955 1035 1035 1050 1105 1150 105p 225p 240p 320p 435p 505p 520p 550p ↓ 710p 850p 920p 1005p 1205
+| Northfield | 1000 1040 1040 1055 1110 1155 110p 230p 245p 325p 440p 510p 525p 555p ↓ 715p 855p 925p 1010p 1210
+| Linwood | 1006 1046 1046 1101 1116 1201p 116p 236p 251p 331p 446p 516p 531p 601p 653p 721p 901p 931p 1016p 1216
+| Somers Point | 1010 1050 1050 1105 1120 1205p 120p 240p 255p 335p 450p 520p 535p 605p 657p 725p 905p 935p 1020p 1220
+| ar Ocean City, N.J. | 1025 1105 1105 1120 1135 1220p 135p 255p 310p 350p 505p 535p 550p 620p 705p 740p 920p 950p 1035p 1235
+
+[table 2076] Asbury Park-Philadelphia
+at: 0.04 0.515 0.96 0.685
+date: 1948-06-24
+‡ = Daily except Sat.
+♟ = Friday only.
+ExS = Daily except Sun.
+Sun = Sun. only.
+Dly = ? not explained
+note #3,#5 rows Cassville-Rova Farms to Moorestown = Express
+note #21,#25 rows Cassville-Rova Farms to Moorestown = Express
+cols: - - - - - - - - - - - - - | - - - - - - - - - - - - - - - -
+days: Sun Dly Sun Dly Sun Dly Dly Dly Dly ExS Dly ExS Dly | ExS ExS Dly Dly ExS Dly ‡ Sat. Sat. Dly Dly ♟ Dly Dly Dly Sun
+AM PM PM PM PM PM PM PM AM AM AM AM AM | ^ | AM AM AM PM PM PM PM PM PM PM PM PM PM AM AM AM
+1200 1100p 1000p 900p 740p 540p 340p 140p 1140 1042 940 900 800 | lv Asbury Park ar | 857 1042 1100 1230p 142p 230p 400p 320p 430p 600p 800p 835p 1015p 1242 . 300
+1205 1105p 1005p 905p 745p 545p 345p 145p 1145 1047 945 905 805 | Bradley Beach | 850 1035 1053 1223p 135p 223p 353p 313p 423p 553p 753p 828p 1008p 1235 . 253
+1210 1110p 1010p 910p 750p 550p 350p 150p 1150 1052 950 910 810 | Belmar | 845 1030 1048 1218p 130p 218p 348p 308p 418p 548p 748p 823p 1003p 1230 . 248
+1220 1120p 1020p 920p 800p 600p 400p 200p 1200p 1102 1000 920 820 | Manasquan | 835 1020 1038 1208p 120p 208p 338p 258p 408p 538p 738p 813p 953p 1220 . 238
+1225 1125p 1025p 925p 805p 605p 405p 205p 1205p 1107 1005 925 825 | Point Pleasant | 832 1017 1035 1205p 117p 205p 335p 255p 405p 535p 735p 810p 950p 1217 . 235
+1242 1142p 1042p 942p 822p 622p 422p 222p 1222p 1124 1022 942 842 | lv Lakewood lv | 815 1000 1018 1148 100p 148p 318p 238p 348p 518p 718p 753p 933p 1200 . 218
+1242 . 1042p 942p 822p 622p 422p 222p 1222p . 1022 . 842 | ar Lakewood ar | . . 1018 1148 . 148p 318p 238p 348p 518p 718p 753p 933p . . 218
+1259 . ↓ 959p ↓ 639p 439p 239p 1239p . 1039 . 859 | Cassville-Rova Farms | . . 1001 1131 . 131p 301p ↑ 331p 501p 701p ↑ 916p . . 201
+112 . ↓ 1012p ↓ 652p 452p 252p 1252p . 1052 . 912 | New Egypt | . . 948 1118 . 118p 248p ↑ 318p 448p 648p ↑ 903p . . 148
+122 . ↓ 1022p ↓ 702p 502p 302p 102p . 1102 . 922 | Fort Dix-Wrightstown | . . 938 1108 . 108p 238p ↑ 308p 438p 638p ↑ 853p . 1238 138
+130 . ↓ 1030p ↓ 710p 510p 310p 110p . 1110 . 930 | Pointville | . . 930 1100 . 100p 230p ↑ 300p 430p 630p ↑ 845p . 1230 130
+143 . ↓ 1043p ↓ 723p 523p 323p 123p . 1123 . 943 | Browns Mills | . . 922 1052 . 1252p 222p ↑ 252p 422p 622p ↑ 837p . 1222 122
+148 . ↓ 1048p ↓ 728p 528p 328p 128p . 1128 . 948 | New Lisbon | . . 912 1042 . 1242p 212p ↑ 242p 412p 612p ↑ 827p . 1212 112
+153 . ↓ 1053p ↓ 733p 533p 333p 133p . 1133 . 953 | Pemberton | . . 907 1037 . 1237p 207p ↑ 237p 407p 607p ↑ 822p . 1207 107
+205 . ↓ 1105p ↓ 745p 545p 345p 145p . 1145 . 1005 | Mt. Holly | . . 855 1025 . 1225p 155p ↑ 225p 355p 555p ↑ 810p . 1155p 1255
+220 . ↓ 1120p ↓ 800p 600p 400p 200p . 1200 . 1020 | Moorestown | . . 840 1010 . 1210p 140p ↑ 210p 340p 540p ↑ 755p . 1140p 1240
+245 . 1205 1145p 945p 825p 625p 425p 225p . 1225p . 1045 | Camden | . . 815 945 . 1145 115p 115p 145p 315p 515p 630p 730p . 1115p 1215
+= Philadelphia
+255 . 1215 1155p 955p 835p 635p 435p 235p . 1235p . 1055 | ar Union Bus Terminal | . . 800 930 . 1130 100p 100p 130p 300p 500p 615p 715p . 1100p 1200
+300 . 1220 1200 1000p 840p 640p 440p 240p . 1240p . 1100 | ar Broad St. Station lv | . . 805 935 . 1135 105p 105p 135p 305p 505p 620p 720p . 1105p 1205
+
+[note] Table 2077, New York-Jersey City-Newark, 12-15-47: Direct service every 15 minutes via Holland Tunnel to Journal Square, Jersey City and Newark. One Way Fare from New York to Jersey City $.25; Newark $.35.
+[note] New York Terminals: Times Square Bus Terminal, 260 West 42nd Street; Phone Longacre 5-2440. Capitol Greyhound Terminal, 50th Street between Broadway and 8th Avenue, phone Columbus 5-3000. Newark Terminal: Public Service Terminal, 80 Park Place, phone Market 2-7000.
+
+[table 2077A] Paterson-Greenwood Lake
+at: 0.42 0.69 0.96 0.81
+date: 1947-12-15
+cols: - | -
+note #1,#2 = DISCONTINUED UNTIL SUMMER SEASON OF 1948
+= New York, N.Y.
+. | Times Sq. Term. | .
+= Paterson, N.J.
+. | Broadway Term. | .
+. | Pompton Lake | .
+. | Lake Erskine | .
+. | Browns Hotel, N.J. | .
+. | ar Greenwood Lake, N.Y. lv | .
