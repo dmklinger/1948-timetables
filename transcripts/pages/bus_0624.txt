@@ -1,0 +1,47 @@
+format: 2
+page: bus_0624
+printed: 620
+kind: timetable
+company: Union Bus Lines
+text: PAN-AMERICAN ROUTE
+text: ONE STOP ONLY. Fast Thru Service Between San Antonio-Laredo
+text: The Short Route. The Rio Grande Route (on the map)
+
+[signs]
+Dly = Daily
+f = ? not explained on this page (stands for a flag stop without a time)
+▲ = ? not explained on this page
+‖ = ? not explained
+# = ? not explained
+
+[skipped] map of the Union Bus Lines system and connecting carriers
+
+[table 4125] San Antonio-Laredo
+at: 0.04 0.62 0.96 0.815
+date: 2-16-48
+cols: - - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM AM AM AM AM | ^ READ DOWN READ UP (TARIFF O.W. fare, O.W. fare) | PM PM PM PM PM AM AM
+815p 545p 415p 200p 1130 830 530 1230 | lv San Antonio, Tex. {▲} ar | 115p 450p 655p 945p 955p 200 530
+f f f f f f f f | Leming | f f f f f f f
+905p 635p 505p 250p 1220p 920 620 120 | Pleasanton {▲} | 1225p 355p 600p 855p 910p 110 440
+932p 702p 532p 317p 1247p 947 647 147 | Campbellton {▲} | 1208p 325p 530p 825p 845p 1250 413
+f f f f f f f f | Whitsett | f f f f f f f
+f f f f f f f f | Suniland | f f f f f f f
+1005p 735p 605p 350p 120p 1020 720 220 | ar Three Rivers {▲} lv | 1130 ‖255p 500p 755p 820p 1220 340
+1010p 740p 610p 355p 125p 1025 725 225 | lv Three Rivers {▲} ar | 1130 250p 455p 750p 820p 1220 340
+1030p 755p 630p 415p 145p 1040 745 245 | ar Geo West lv | 1115 230p 435p 735p 805p 1205 320
+1030p 755p 630p 415p 145p 1040 745 245 | lv Geo West ar | ‖1055 230p 435p 735p 805p 1205 320
+‖1125p 850p ‖725p 510p 240p 1135 ‖840 340 | ar Alice {▲} lv | 1000 140p 345p 645p 715p 1115p 230
+1135p . 745p . . . 955 400 | lv Alice {▲} ar | 1000 130p . #505p #705p . 210
+1155p . 805p . . . 1015 415 | San Diego {▲} | 940 110p . 445p 645p . 150
+1220 . 830p . . . 1040 445 | Benavides {▲} | 915 1245p . 420p 620p . 125
+f . f . . . f f | Realitos | f f . f f . f
+100 . 910p . . . 1120 515 | ar Hebbronville {▲} lv | 835 1205p . 340p 540p . 1235
+115 . 920p . . . 1135 530 | lv Hebbronville {▲} ar | 825 1150 . 325p 525p . 1235
+135 . 940p . . . 1155 550 | Bruni {▲} | 805 1130 . 305p 505p . 1220
+150 . 955p . . . 1210p 605 | Oilton {▲} | 752 1117 . 252p 452p . 1205
+155 . 1002p . . . 1217p 615 | Mirando City {▲} | 745 1110 . 245p 445p . 1200
+205 . 1012p . . . 1227p 625 | Aguilares | 735 1100 . 235p 435p . 1150p
+245 . 1045p . . . 105p 700 | ar Laredo, Tex. {▲} lv | 700 1030 . 200p 400p . 1115p
+[note] Table 4125: the places where a column does not run are printed as dashed lines. The TARIFF columns (O.W. fare, O.W. fare) are empty. The empty columns at the sides are not transcribed.

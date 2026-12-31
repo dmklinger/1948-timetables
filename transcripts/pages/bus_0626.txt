@@ -1,0 +1,144 @@
+format: 2
+page: bus_0626
+printed: 622
+kind: timetable
+company: Union Bus Lines
+text: Tables 4127-4128a
+text: Be Sure To Tag Your LUGGAGE
+
+[signs]
+Dly = Daily
+f = ? not explained on this page (stands for a flag stop without a time)
+▲ = ? not explained on this page
+(2) = Continental Trailways.
+a = Rio Motor Coaches.
+
+[note] A. M. time (12 00 midnight to 11 59 noon) is shown in light face type. P. M. time (12 00 noon to 11 59 night) is shown in bold face type.
+
+[table 4127] Roma-Rio Grande City-Hebbronville-Freer
+at: 0.03 0.08 0.49 0.248
+date: 5-20-47
+cols: - | -
+days: Dly | Dly
+PM | ^ READ DOWN READ UP | PM
+1215p | lv Rio Grande City, Tex. ar | 900p
+1230p | ar Garceno lv | 845p
+1230p | lv Garceno ar | 845p
+1245p | Las Rojas-Ranch | 830p
+100p | El Sauz | 815p
+115p | San Carlos | 810p
+130p | Viboras | 755p
+135p | San Roman | 750p
+155p | Cuevitas | 730p
+205p | ar Guerra lv | 720p
+210p | lv Guerra ar | 715p
+225p | Humble Camp | 700p
+245p | Randado | 640p
+325p | ar Hebbronville lv | 600p
+330p | lv Hebbronville ar | 555p
+350p | Realitos | 535p
+410p | Benavides | 515p
+440p | ar Freer, Tex. lv | 445p
+
+[table 4128A] Corpus Christi-Kingsville-Falfurrias-Hebronville-Freer
+at: 0.56 0.08 0.89 0.248
+date: 5-20-47
+cols: - | -
+days: Dly | Dly
+AM | ^ DOWN UP (TARIFF OW fare, OW fare, OW fare) | AM
+1145 | lv Corpus Christi, Tex. ar | 1030
+1205p | London | 1015
+1221p | Petronilla | 955
+1234p | Driscoll | 946
+1247p | Bishop | 933
+100p | ar Kingsville lv | 920
+---
+110p | lv Kingsville ar | 920
+130p | T-Head | 905
+200p | Premont | 840
+210p | La Gloria | 830
+220p | ar Falfurrias lv | 820
+---
+230p | lv Falfurrias ar | 815
+330p | ar Hebbronville lv | 730
+330p | lv Hebbronville ar | 555p
+410p | Benavides | 515p
+440p | ar Freer, Tex. lv | 445p
+
+[fares] Table 4128A one way fares, three columns headed OW fare
+Corpus Christi | .00 | .75 | 1.50
+London | .20 | .55 | 1.30
+Petronilla | .35 | .45 | 1.20
+Driscoll | .45 | .30 | 1.05
+Bishop | .65 | .15 | .90
+Kingsville (ar) | .75 | .00 | .75
+Kingsville (lv) | .75 | .00 | .75
+Premont | 1.35 | .50 | .25
+La Gloria | 1.45 | .60 | .10
+Falfurrias (ar) | 1.50 | .75 | .00
+Falfurrias (lv) | 1.50 | .75 | .00
+Hebbronville | 1.90 | 1.50 | .75
+
+[table 4128] Houston-Corpus Christi-Kingsville-Raymondville-McAllen-Harlingen-Brownsville
+at: 0.03 0.255 0.655 0.655
+date: 3-1-48
+cols: - - - - - - - - | - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM AM AM AM PM AM AM AM | ^ READ DOWN READ UP | PM PM PM PM PM AM AM AM AM
+315p 1130 830 830 . 500 . 200 | lv Houston, Tex. {(2)} ar | 840p 525p 950p . . 420 . 1045 .
+950p 550p 315p 315p . 1135 . 758 | ar Corpus Christi {(2)} lv | 145p 1045 330p ↑ ↑ 1015p . 415 .
+---
+1000p 600p 345p 330p 1215p 1145 1030 800 | lv Corpus Christi {▲} ar | 1130 1030 255p 225p 845p 855p 1240 330 330
+↓ ↓ ↓ 352p ↓ 1205p ↓ 822 | London | ↑ 1010 ↑ 203p ↑ 833p ↑ ↑ ↑
+↓ ↓ ↓ 409p ↓ 1221p ↓ 839 | Petronilla | ↑ 950 ↑ 146p ↑ 816p ↑ ↑ ↑
+↓ ↓ ↓ 420p ↓ 1234p ↓ 850 | Driscoll | ↑ 941 ↑ 135p ↑ 805p ↑ ↑ ↑
+↓ ↓ ↓ 433p ↓ 1247p ↓ 903 | Bishop {▲} | ↑ 928 ↑ 122p ↑ 752p ↑ ↑ ↑
+↓ ↓ ↓ 450p ↓ 100p ↓ 920 | ar Kingsville {▲} lv | ↑ 915 ↑ 105p ↑ 745p ↑ ↑ 135
+↓ ↓ ↓ 455p ↓ 110p ↓ 920 | lv Kingsville {▲} ar | ↑ 900 ↑ 1245p ↑ 745p ↑ ↑ 130
+↓ ↓ ↓ 520p ↓ 135p ↓ 945 | Riviera {▲} | ↑ 835 ↑ 1220p ↑ 713p ↑ ↑ 105
+↓ ↓ ↓ 528p ↓ 143p ↓ 953 | Sarita | ↑ 825 ↑ 1212p ↑ 705p ↑ ↑ 1255
+↓ ↓ ↓ 548p ↓ 203p ↓ 1013 | Armstrong | ↑ 805 ↑ 1155 ↑ 645p ↑ ↑ 1235
+↓ ↓ ↓ 620p ↓ 243p ↓ 1048 | ar Raymondville {▲} lv | ↑ 715 ↑ 1110 ↑ 605p ↑ ↑ 1145p
+↓ ↓ ↓ 625p ↓ a243p ↓ a1050 | lv Raymondville {▲} ar | ↑ 715 ↑ 1055 ↑ 605p ↑ ↑ 1145p
+↓ ↓ ↓ 635p ↓ 258p ↓ 1100 | Lyford {▲} | ↑ 655 ↑ 1040 ↑ 555p ↑ ↑ 1125p
+↓ ↓ ↓ 647p ↓ 308p ↓ 1112 | Sebastian {▲} | ↑ 645 ↑ 1030 ↑ 545p ↑ ↑ 1115p
+↓ ↓ ↓ 700p ↓ 320p ↓ 1125 | Combes | ↑ 635 ↑ 1020 ↑ 535p ↑ ↑ 1105p
+↓ ↓ ↓ 715p ↓ 330p ↓ 1140 | ar Harlingen {▲} lv | ↑ 625 ↑ 1010 ↑ 525p ↑ ↑ 1055p
+---
+↓ ↓ ↓ 730p ↓ 330p ↓ 1200p | lv Harlingen {▲} ar | ↑ ↑ ↑ 945 ↑ 515p ↑ ↑ ↑
+↓ ↓ ↓ 745p ↓ 345p ↓ 1215p | La Feria {▲} | ↑ ↑ ↑ 925 ↑ 455p ↑ ↑ ↑
+↓ ↓ ↓ 755p ↓ 355p ↓ 1225p | Mercedes {▲} | ↑ ↑ ↑ 915 ↑ 445p ↑ ↑ ↑
+↓ ↓ ↓ 810p ↓ 410p ↓ 1240p | Weslaco {▲} | ↑ ↑ ↑ 900 ↑ 430p ↑ ↑ ↑
+↓ ↓ ↓ 825p ↓ 425p ↓ 1255p | Donna {▲} | ↑ ↑ ↑ 845 ↑ 415p ↑ ↑ ↑
+↓ ↓ ↓ 835p ↓ 435p ↓ 105p | Alamo {▲} | ↑ ↑ ↑ 835 ↑ 405p ↑ ↑ ↑
+↓ ↓ ↓ 840p ↓ 440p ↓ 110p | San Juan {▲} | ↑ ↑ ↑ 830 ↑ 400p ↑ ↑ ↑
+↓ ↓ ↓ 850p ↓ 450p ↓ 120p | Pharr {▲} | ↑ ↑ ↑ 825 ↑ 355p ↑ ↑ ↑
+↓ ↓ ↓ 900p ↓ 500p ↓ 130p | McAllen {▲} | ↑ ↑ ↑ 815 ↑ 345p ↑ ↑ ↑
+↓ ↓ ↓ 915p ↓ 515p ↓ 145p | Mission {▲} | ↑ ↑ ↑ 755 ↑ 325p ↑ ↑ ↑
+↓ ↓ ↓ . ↓ a500p ↓ a1230p | ar Edinburg {▲} lv | ↑ ↑ ↑ . ↑ . ↑ ↑ ↑
+---
+1035p 635p 415p . 1250p . 1100 . | ar Robstown {▲} ar | 1050 ↑ 220p . 810p . 1207 257 ↑
+1115p 715p 500p . 130p . 1145 . | ar Alice {▲} ar | 955 ↑ 125p . 630p . 1100p 215 ↑
+1235 845p 615p . 345p . 1245p . | Falfurrias {▲} | 900 ↑ 1205p . 535p . 950p 110 ↑
+200 1010p 735p . 505p . 220p . | Edinburg {▲} | 740 ↑ 1040 . 415p . 820p 1140p ↑
+225 1030p 800p . 525p . 250p . | McAllen {▲} | 720 ↑ 1020 . 350p . 755p 1115p ↑
+↓ 1100p 815p . 545p . 315p . | ar Mission {▲} lv | 645 ↑ 955 . 325p . 725p 1040p ↑
+240 1040p 810p . 540p . 310p . | Pharr {▲} | 705 ↑ 1005 . 335p . 735p 1105p ↑
+245 1047p 815p . 545p . 315p . | San Juan {▲} | 658 ↑ 959 . 329p . 729p 1059p ↑
+250 1054p 820p . 550p . 320p . | Alamo {▲} | 651 ↑ 952 . 322p . 722p 1052p ↑
+259 1106p 829p . 559p . 329p . | Donna {▲} | 639 ↑ 942 . 312p . 712p 1042p ↑
+304 1118p 834p . 605p . 334p . | Weslaco {▲} | 627 ↑ 933 . 303p . 703p 1033p ↑
+314 1130p 844p . 614p . 344p . | Mercedes {▲} | 615 ↑ 923 . 253p . 653p 1023p ↑
+324 1140p 854p . 624p . 354p . | La Feria {▲} | 605 ↑ 913 . 243p . 643p 1013p ↑
+345 1200 915p . 645p . 415p . | ar Harlingen {▲} lv | 545 ↑ 855 . 225p . 625p 955p ↑
+---
+350 1200 920p 720p 650p 330p 420p 1145 | lv Harlingen {▲} ar | . 620 850 1005 220p 520p 620p 950p 1050p
+408 1218 938p 738p 708p 350p 438p 1203p | San Benito {▲} | . 602 830 947 200p 502p 600p 930p 1030p
+f f f f f f f f | Barreda | . f f f f f f f f
+f f f f f f f f | Olmito | . f f f f f f f f
+440 1250 1010p 810p 750p 420p 515p 1240p | ar Brownsville, Tex. {▲} lv | . 530 800 915 130p 430p 530p 900p 1000p
+note #4,#6,#8 rows Harlingen to Harlingen = a bracket leads from ar Harlingen past the Edinburg and Robstown blocks to lv Harlingen for Brownsville
+note #12,#14 rows Harlingen to Harlingen = a bracket leads from lv Harlingen (from Brownsville) to ar Harlingen (north)
+note #17 rows London to Bishop = Via Alice (printed sideways under the arrow)
+[note] Table 4128: a curved arrow in the fourth column up (lv Corpus Christi 2 25) leads into the third column (to Houston 3 30), and one in the fifth column up (8 45) into the sixth (10 15).
+[note] Table 4128: (2) = Continental Trailways. a = Rio Motor Coaches (printed between hour and minutes).

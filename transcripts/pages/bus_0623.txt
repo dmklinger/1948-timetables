@@ -1,0 +1,196 @@
+format: 2
+page: bus_0623
+printed: 619
+kind: timetable
+company: Transportes del Norte
+text: Juan Payan, Jr., President. General Office: Calle Juan Mendez 1355, Monterrey, N. L., Mexico
+text: Tables 4122-4124a
+
+[signs]
+Dly = Daily
+(CT) = Central Time.
+Q = Southwestern Greyhound Lines.
+f = Flag stop.
+ExS = Daily except Sunday.
+X = No local passengers carried between Safford and Duncan.
+▲ = Agency stations to which baggage may be checked.
+
+[skipped] map of Transportes del Norte and connecting carriers
+
+[table 4122] San Antonio-Laredo-Monterrey-Victoria-Mexico City
+at: 0.45 0.10 0.97 0.27
+date: 3-8-47
+clock: Central
+reads: down
+cols: - - - - - - - - |
+days: Dly Dly Dly Dly Dly Dly Dly Dly |
+PM AM AM AM AM AM AM PM | ^ READ DOWN (TARIFF O.W. fare, R.T. fare)
+730p 130 130 700 700 700 830 200p | lv San Antonio, Texas (CT) {Q}
+1159p 600 600 1130 1130 1130 100p 630p | ar Laredo, Texas (CT) {Q}
+---
+100 800 1000 1200p 200p 200p 430p 700p | lv Laredo, Texas (CT)
+200 900 1100 100p 300p 300p 530p 800p | ar Nuevo Laredo, Tamps (CT)
+200 900 1100 100p 300p 300p 530p 800p | lv Nuevo Laredo, Tamps (CT)
+400 1125 125p 325p 500p 525p 755p 1025p | ar Sabinas Hidalgo, N.L.
+410 1140 140p 340p 510p 540p 810p 1040p | lv Sabinas Hidalgo, N.L.
+620 130p 330p 530p 700p 730p 1000p 1230 | ar Monterrey
+710 - - - 740p - - - | lv Monterrey
+940 - - - 1010p - - - | ar Linares, N.L.
+1000 - - - 1030p - - - | lv Linares, N.L.
+1230p - - - 100 - - - | ar C. Victoria, Tamps
+100p - - - 120 - - - | lv C. Victoria, Tamps
+520p - - - 540 - - - | ar C. Valles, S. L. P.
+550p - - - 630 - - - | lv C. Valles, S. L. P.
+530 - - - 630p - - - | ar Mexico City, D.F. (CT)
+[note] Table 4122: the empty places below Monterrey are printed as dashed lines.
+
+[fares] Tariff, table 4122 San Antonio-Laredo-Monterrey-Victoria-Mexico City
+lv Laredo, Texas (CT) | .00 | round trip .00
+ar Nuevo Laredo, Tamps (CT) | .35
+lv Nuevo Laredo, Tamps (CT) | .35
+ar Sabinas Hidalgo, N.L. | 1.10 | round trip 2.00
+lv Sabinas Hidalgo, N.L. | 1.10 | round trip 2.00
+ar Monterrey | 2.00 | round trip 3.70
+lv Monterrey | 2.00 | round trip 3.70
+ar Linares, N.L. | 2.95 | round trip 5.35
+lv Linares, N.L. | 2.95 | round trip 5.35
+ar C. Victoria, Tamps | 4.25 | round trip 7.65
+lv C. Victoria, Tamps | 4.25 | round trip 7.65
+ar C. Valles, S. L. P. | 6.10 | round trip 11.00
+lv C. Valles, S. L. P. | 6.10 | round trip 11.00
+ar Mexico City, D.F. (CT) | 11.25 | round trip 20.25
+[table 4122] Mexico City-Victoria-Monetrrey-Laredo-San Antonio
+at: 0.45 0.29 0.97 0.47
+date: 3-8-47
+clock: Central
+reads: down
+cols: - - - - - - - - |
+days: Dly Dly Dly Dly Dly Dly Dly Dly |
+AM AM AM AM PM PM PM PM | ^ READ DOWN (TARIFF O.W. fare, R.T. fare)
+. 800 . . . . 800p . | lv Mexico City, D.F. (CT)
+. 710p . . . . 710 . | ar C. Valles, S. L. P.
+. 800p . . . . 800 . | lv C. Valles, S. L. P.
+. 1220 . . . . 1220p . | ar C. Victoria, Tamps
+. 1240 . . . . 1250p . | lv C. Victoria, Tamps
+. 300 . . . . 310p . | ar Linares, N.L.
+. 315 . . . . 325p . | lv Linares, N.L.
+. 540 . . . . 545p . | ar Monterrey
+515 610 830 1030 130p 430p 610p 830p | lv Monterrey
+700 750 1015 1215p 315p 615p 750p 1015p | ar Sabinas Hidalgo, N.L.
+715 800 1030 1230p 330p 630p 800p 1030p | lv Sabinas Hidalgo, N.L.
+915 1000 1230p 230p 530p 830p 1000p 1230 | ar Nuevo Laredo, Tamps (CT)
+930 1015 1245p 245p 545p 845p 1015p 1245 | lv Nuevo Laredo, Tamps (CT)
+1030 1115 145p 345p 645p 945p 1115p 145 | ar Laredo, Texas (CT)
+---
+1201p 1201p 200p 530p 730p 200 200 200 | lv Laredo, Texas (CT) {Q}
+431p 431p 630p 959p 1159p 630 630 630 | ar San Antonio, Texas (CT) {Q}
+[note] (CT) = Central Time. Q = Southwestern Greyhound Lines. Make advance seat reservations. Baggage Agents: Check baggage to Laredo only.
+[note] Table 4122: the empty places are printed as dashed lines; the columns with them do not run there. The heading prints MONETRREY.
+
+[fares] Tariff, table 4122 Mexico City-Victoria-Monetrrey-Laredo-San Antonio
+lv Mexico City, D.F. (CT) | .00 | round trip .00
+ar C. Valles, S. L. P. | 5.15 | round trip 9.25
+lv C. Valles, S. L. P. | 5.15 | round trip 9.25
+ar C. Victoria, Tamps | 7.00 | round trip 12.60
+lv C. Victoria, Tamps | 7.00 | round trip 12.60
+ar Linares, N.L. | 8.30 | round trip 14.90
+lv Linares, N.L. | 8.30 | round trip 14.90
+ar Monterrey | 9.25 | round trip 16.55
+lv Monterrey | 9.25 | round trip 16.55
+ar Sabinas Hidalgo, N.L. | 10.15 | round trip 18.25
+lv Sabinas Hidalgo, N.L. | 10.15 | round trip 18.25
+ar Nuevo Laredo, Tamps (CT) | 10.90
+lv Nuevo Laredo, Tamps (CT) | 10.90
+ar Laredo, Texas (CT) | 11.25 | round trip 20.25
+[table 4123] San Antonio-Laredo-Monterrey-Torreon
+at: 0.03 0.47 0.49 0.62
+date: 3-25-48
+cols: - | -
+days: Dly | Dly
+AM | ^ READ DOWN UP (TARIFF O.W. fare, O.W. fare, R.T. fare, R.T. fare) | PM
+700 | lv San Antonio, Texas {Q} ar | 630p
+1130 | ar Laredo {Q} lv | 200p
+---
+100p | lv Laredo, Texas ar | 945
+200p | ar Nuevo Laredo, Tamps, Mex. lv | 835
+200p | lv Nuevo Laredo, Tamps, Mex. ar | 820
+435p | ar Sabinas Hidalgo, N.L. lv | 620
+445p | lv Sabinas Hidalgo, N.L. ar | 605
+600p | ar Monterrey lv | 420
+630p | lv Monterrey ar | 400
+845p | ar Saltillo lv | 240
+900p | lv Saltillo ar | 225
+1240 | ar San Pedro lv | 1020p
+1250 | lv San Pedro ar | 1010p
+210 | ar Torreon, C.L., Mex. lv | 900p
+
+[fares] Tariff, table 4123 San Antonio-Laredo-Monterrey-Torreon
+lv Laredo, Texas  | .00 | 5.05 | round trip .00 | 9.10
+ar Nuevo Laredo, Tamps, Mex.  | .35 | 4.70
+lv Nuevo Laredo, Tamps, Mex.  | .35 | 4.70
+ar Sabinas Hidalgo, N.L.  | 1.10 | round trip 2.00
+lv Sabinas Hidalgo, N.L.  | 1.10 | round trip 2.00
+ar Monterrey  | 2.00 | round trip 3.70
+lv Monterrey  | 2.00 | round trip 3.70
+ar Saltillo  | 2.65 | 2.40 | round trip 4.80 | 4.30
+lv Saltillo  | 2.65 | 2.40 | round trip 4.80 | 4.30
+ar San Pedro  | 4.50 | .55 | round trip 8.10 | 1.00
+lv San Pedro  | 4.50 | .55 | round trip 8.10 | 1.00
+ar Torreon, C.L., Mex.  | 5.05 | .00 | round trip 9.10 | .00
+[table 4123A] Torreon-Monterrey-Mexico City
+at: 0.49 0.48 0.97 0.625
+date: 3-25-48
+cols: - - | - -
+days: Dly Dly | Dly Dly
+AM PM | ^ READ DOWN READ UP | PM PM
+700 200p | lv Torreon, C. L. ar | 530p 930p
+810 310p | ar San Pedro lv | 420p 820p
+820 320p | lv San Pedro ar | 410p 810p
+1225p 710p | ar Saltillo lv | 1205p 405p
+1240p 725p | lv Saltillo ar | 1150 350p
+200p 910p | ar Monterrey lv | 1010 210p
+300p 945p | lv Monterrey ar | 940 140p
+530p 1205 | ar Linares, N.L. lv | 715 1115
+550p 1225 | lv Linares, N.L. ar | 700 1100
+810p 315 | ar C. Victoria, Tamps lv | 440 840
+840p 325 | lv C. Victoria, Tamps ar | 420 820
+105 750 | ar C. Valles, S. L. P. lv | 1200 400
+140 850 | lv C. Valles, S. L. P. ar | 1115p 310
+130p 845p | ar Mexico City, D. F. lv | 1200p 400p
+
+[table 4124] Albuquerque, N.M.-Santa Fe, N.M.
+at: 0.02 0.625 0.49 0.80
+date: 6-15-48
+company: Inter-City Transit Lines
+text: Frank McCutchen, Pres. & Gen. Mgr. 800 North 2nd, Albuquerque, N. Mex.
+cols: - - - - - - - | - - - - - - -
+days: Dly Dly ExS Dly Dly Dly Dly | ExS Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM AM AM | ^ READ DOWN READ UP | AM AM PM PM PM PM AM
+930p 600p 600p 330p 100p 1030 745 | lv Albuquerque ar | 855 1110 230p 500p 700p 915p 1245
+f f f f f f f | Alameda | f f f f f f f
+f f f f f f f | Sandia | f f f f f f f
+1000p 630p 630p 400p 130p 1100 815 | Bernalillo | 825 1040 200p 430p 630p 845p 1215
+f f . f f f f | Llanito | . f f f f f f
+f f . f f f f | Algodones | . f f f f f f
+f f . f f f f | Hagan Road | . f f f f f f
+f f . f f f f | Domingo Jct. | . f f f f f f
+f f . f f f f | Cienega | . f f f f f f
+1110p 740p . 510p 240p 1210p 925 | ar Santa Fe lv | . 940 100p 330p 530p 745p 1115p
+note #3 rows Llanito to Santa Fe = Daily Except Sunday (printed sideways in the empty column)
+note #8 rows Llanito to Santa Fe = Daily Except Sunday (printed sideways in the empty column)
+[note] 1 00 p.m. schedule, Taos, New Mexico and Alamosa, Colorado connection. f = Flag stop. ExS = Daily except Sunday.
+
+[table 4124A] Morenci-Safford
+at: 0.49 0.625 0.97 0.80
+date: 6-16-48
+company: Spoon Bros. Stage Line
+text: Ira L. Spoon, Owner, Clifton 4, Ariz.
+cols: 3 1 2 | 2 1 3
+days: Dly Dly Dly | Dly Dly Dly
+text: the numbers above the columns are Run Numbers
+PM AM AM | ^ READ DOWN READ UP | AM PM PM
+500p 900 400 | lv Morenci, Ariz. {▲} ar | 800 345p 840p
+530p 930 430 | lv Clifton {▲} lv | 700 315p 810p
+630p 1030 530 | lv Duncan {▲ X} lv | 630 215p 710p
+. 1145 . | ar Safford, Ariz. {▲ X} lv | . 1245p .
+[note] X = No local passengers carried between Safford and Duncan. ▲ = Agency stations to which baggage may be checked. (1) = Connects to all Main Line points East and West. Direct connections with east and west bound Pacific Greyhound schedules through Duncan, Ariz. {the mark (1) is not seen in the table}

@@ -1,0 +1,214 @@
+format: 2
+page: bus_0625
+printed: 621
+kind: timetable
+company: Union Bus Lines
+text: 7½ HOURS Between Dallas, Ft. Worth and San Antonio
+text: Shortest Fastest Route
+text: 16 HOURS Between Dallas, Ft. Worth and Brownsville
+text: Also 4 Hrs. & 50 Min. Between Brownwood and San Antonio
+
+[signs]
+Dly = Daily
+f = ? not explained on this page (stands for a flag stop without a time)
+▲ = ? not explained on this page
+‖ = ? not explained
+# = ? not explained
+(2) = Continental Trailways.
+(3) = Arrow Coach Lines.
+■ = Missouri Pacific Trailways.
+♟ (a drop or pin shaped mark) = Via Waxahachie.
+
+[table 4126] Dallas-Fort Worth-Hamilton-Austin-San Antonio-Alice-Edinburg-McAllen-Harlingen-Brownville
+at: 0.22 0.095 0.955 0.797
+date: 2-16-48
+clock: Central
+cols: - - - - - - - - - | - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM PM AM PM PM PM AM | ^ READ DOWN (CST) READ UP | AM PM AM PM AM PM PM PM PM
+1030 . 630 . . . . . . | lv Dallas, Texas {▲ (2)} ar | . 1045p . . . . . 345p .
+1145 . 735 . . . . . . | ar Fort Worth {▲ (2)} lv | . 930p . . . . . 230p .
+---
+1150 . 740 . . . . . . | lv Fort Worth {▲ (2)} ar | . 913p . . . . . 203p .
+134p . #924 . . . . . . | ar Stephenville {▲ (2)} lv | . 730p . . . . . 1220p .
+140p . 930 . . . . . . | lv Stephenville {▲ (2)} ar | . ‖700p . . . . . 1150 .
+209p . 959 . . . . . . | Hico {▲ (2)} | . 633p . . . . . 1123 .
+240p . 1035 . . . . . . | ar Hamilton {▲ (2)} lv | . 600p . . . . . 1050 .
+---
+240p . 1045 . . . . . . | lv Hamilton {▲} ar | . 555p . . . . . 1040 .
+305p . 1115 . . . . . . | Evant {▲} | . 525p . . . . . 1010 .
+320p . 1130 . . . . . . | Adamsville {▲} | . 510p . . . . . 955 .
+345p . 1155 . . . . . . | ar Lampasas {▲} lv | . 445p . . . . . 930 .
+---
+1140 . 850 . . . . . . | lv Abilene {(3)} ar | . 830p . . . . . 1250p .
+150p . 1045 . . . . . . | lv Brownwood {(3)} ar | . 630p . . . . . 1105 .
+340p . 1220p . . . . . . | ar Lampasas {(3)} lv | . 445p . . . . . 915 .
+---
+400p . 1230p . . . . . . | lv Lampasas {▲} ar | . #435p . . . . . 915 .
+435p . 105p . . . . . . | Burnet {▲} | . 400p . . . . . 845 .
+500p . 130p . . . . . . | Marble Falls {▲} | . 340p . . . . . 825 .
+f . f . . . . . . | Round Mountain | . f . . . . . f .
+535p . 205p . . . . . . | Johnson City {▲} | . 310p . . . . . 750 .
+600p . 230p . . . . . . | Blanco {▲} | . 240p . . . . . 725 .
+715p . 350p . . . . . . | ar San Antonio {▲} lv | . 130p . . . . . 615 .
+---
+1150 650 740 . 1230 . 830p 715p 130p | lv Ft. Worth {▲ (2)} ar | . 1103p . 535 835 . 1238p 208p 743p
+♟ ♟ ♟ . 135 . 945p ♟ ♟ | ar Dallas {▲ (2)} lv | . ♟ . 430 ♟ . ♟ . ♟
+1030 800 630 . 200 . 1030p 800p 200p | lv Dallas {▲ (2)} ar | . 1025p 125 423 645 . 1145 335p 705p
+↓ 930 ↓ . 327 . 1158p 930p 330p | ar Corsicana {▲ (2)} lv | . 900p 1201 300 515 . 1015 205p 537p
+↓ 940 ↓ . 335 . 1208 940p 340p | lv Corsicana {▲ (2)} ar | . 851p 1150p 255 510 . 1005 155p 529p
+↓ 1023 ↓ . 417 . 1250 1023p 423p | Mexia {▲ (2)} | . 810p 1122p 215 430 . 924 114p 448p
+↓ 1220p ↓ . 551 . 218 1203 620p | Hearne {▲ (2)} | . 618p 948p 1240 255 . 725 1115 309p
+↓ 142p ↓ . 730 . 336 121 742p | Taylor {▲ (2)} | . 455p 820p 1122p 137 . 603 953 123p
+↓ 240p ↓ . 828 . 433 218 840p | ar Austin {▲ (2)} lv | . 358p 723p 1025p 1240 . 505 855 1225p
+↓ 250p ↓ . 838 . 445 230 855p | lv Austin {▲ (2)} ar | . 348p 713p 1013p 1228 . 455 843 1213p
+715p 515p 350p . 1105 . ‖710 450 1120p | ar San Antonio {▲ (2)} lv | . 120p 445p 745p 1000p ↑ 230 615 945
+---
+815p 545p 415p 200p 1130 . 830 530 1230 | lv San Antonio {▲} ar | . 115p 435p 655p 945p 955p 200 530 545
+f f f f f . f f f | Leming | . f f f f f f f f
+905p 635p 505p 250p 1220p . 920 620 120 | Pleasanton {▲} | . 1225p 355p 600p 855p 910p 110 440 445
+932p 702p 532p 317p 1247p . 947 647 147 | Campbellton {▲} | . 1200p 325p 530p 825p 845p 1250 413 428
+f f f f f . f f f | Whitsett | . f f f f f f f f
+f f f f f . f f f | Suniland | . f f f f f f f f
+1005p 735p 605p 350p 120p . 1020 720 220 | ar Three Rivers {▲} lv | . 1130 255p 500p 755p 820p 1220 340 350
+1010p 740p 610p 355p 125p . 1025 725 225 | lv Three Rivers {▲} ar | . 1130 250p 455p 750p 820p 1220 340 350
+1030p 755p 630p 415p 145p . 1040 745 245 | ar George West lv | . 1115 230p 435p 735p 805p 1205 320 330
+1030p 755p 630p 415p 145p . 1040 745 245 | lv George West ar | . 1055 230p 435p 735p 805p 1205 320 330
+1125p 850p 725p 510p 240p ↓ 1135 840 340 | ar Alice {▲} lv | ↑ 1000 140p 345p 645p 715p 1115p 230 240
+---
+↓ ↓ 725p ↓ ↓ ↓ 1145 ↓ ↓ | lv Alice {▲} ar | ↑ 840 ↑ 325p ↑ ↑ ↑ ↑ ↑
+↓ ↓ 745p ↓ ↓ ↓ 1205p ↓ ↓ | ar San Diego {▲} lv | ↑ 820 ↑ 310p ↑ ↑ ↑ ↑ ↑
+↓ ↓ 830p ↓ ↓ ↓ 1255p ↓ ↓ | ar Freer {▲} lv | ↑ 745 ↑ 230p ↑ ↑ ↑ ↑ ↑
+---
+1130p 220 730p 515p ↓ ↓ 140p 845 345 | lv Alice {▲} ar | ↑ 945 130p . ↑ 715p 1115p ↑ 240
+1207 257 810p 555p ↓ ↓ 220p 940 425 | ar Robstown {▲} lv | ↑ 905 1250p . ↑ 635p 1035p ↑ 205
+1240 330 845p 630p ↓ ↓ 255p 1000 500 | ar Corpus Christi {▲} lv | ↑ 830 1215p . ↑ 600p 1000p ↑ 130
+---
+1135p . 745p . ↓ ↓ 140p 955 400 | lv Alice {▲} ar | ↑ 1000 130p . 505p 705p . 210 .
+100 . 910p . ↓ ↓ 305p 1120 515 | ar Hebbronville {▲} ar | ↑ 825 1205p . 340p 525p . 1235 .
+245 . 1045p . ↓ ↓ 450p 105p 700 | ar Laredo {▲} lv | ↑ 700 1030 . 200p 400p . 1115p .
+---
+. 855p . . ↓ 1220p . . . | lv Alice {▲} ar | ↑ 950 . . . 700p . . 230
+. 915p . . ↓ 1240p . . . | T-Head | ↑ 930 . . . 640p . . 210
+. 935p . . ↓ 105p . . . | ar Kingsville {▲} lv | ↑ 905 . . . 620p . . 135
+. 935p . . ↓ 110p . . . | lv Kingsville {▲} ar | ↑ 900 . . . 615p . . 130
+. 957p . . ↓ 135p . . . | Riviera | ↑ 835 . . . 550p . . 105
+. 1005p . . ↓ 143p . . . | Sarita | ↑ 825 . . . 540p . . 1255
+. 1024p . . ↓ 203p . . . | Armstrong | ↑ 805 . . . 515p . . 1235
+. 1113p . . ↓ 243p . . . | Raymondville {▲} | ↑ 715 . . . 435p . . 1145p
+. 1123p . . ↓ 258p . . . | Lyford {▲} | ↑ 655 . . . 415p . . 1125p
+. 1133p . . ↓ 308p . . . | Sebastian {▲} | ↑ 645 . . . 405p . . 1115p
+. 1145p . . ↓ 320p . . . | Combes | ↑ 635 . . . 353p . . 1105p
+. 1159p . . ↓ 330p . . . | ar Harlingen {▲} lv | ↑ 625 . . . 345p . . 1055p
+---
+1135p 855p 745p 520p 250p 1220p 1155 845 350 | lv Alice {▲} ar | 950 955 125p 335p 630p 700p 1100p 215 230
+1155p ↓ 805p 540p 310p ↓ 1215p 905 410 | T-Head | ↑ 935 105p 315p 610p ↑ 1035p 155 ↑
+1220 ↓ 830p 600p 330p ↓ 1230p 925 430 | Premont | ↑ 915 1240p 250p 550p ↑ 1010p 130 ↑
+1235 ↓ 845p 615p 345p ↓ 1245p 940 445 | ar Falfurrias {▲} lv | ↑ 900 1225p 235p 535p ↑ 955p 115 ↑
+1240 ↓ 850p 615p 345p ↓ 1250p 945 450 | lv Falfurrias {▲} ar | ↑ 900 1205p 235p 535p ↑ 950p 110 ↑
+135 ↓ 945p 710p 440p ↓ 150p 1040 545 | San Manuel | ↑ 805 1110 140p 440p ↑ 850p 1205 ↑
+f ↓ f f f ↓ f f f | ar Faysville ar | ↑ f f f f ↑ f f ↑
+200 ↓ 1010p 735p 505p ↓ 220p 1105 610 | ar Edinburg {▲} lv | ↑ 740 1045 115p 415p ↑ 820p 1140p ↑
+205 ↓ 1010p 740p 505p ↓ 230p 1105 610 | lv Edinburg {▲} ar | ↑ 740 1040 110p 410p ↑ 815p 1135p ↑
+225 ↓ 1030p 800p 525p ↓ 250p 1125 630 | ar McAllen {▲} lv | ↑ 720 1020 1250p 350p ↑ 755p 1115p ↑
+↓ ↓ 1100p 815p 545p ↓ 315p 1145 645 | ar Mission {▲} lv | ↑ 645 955 1225p 325p ↑ 725p 1025p ↑
+---
+230 ↓ 1030p 800p 530p ↓ 300p 1130 630 | lv McAllen {▲} ar | ↑ 715 1015 1245p 345p ↑ 745p 1115p ↑
+240 ↓ 1040p 810p 540p ↓ 310p 1140 640 | ar Pharr {▲} lv | ↑ 705 1005 1235p 335p ↑ 735p 1105p ↑
+240 ↓ 1040p 810p 540p ↓ 310p 1140 640 | lv Pharr {▲} ar | ↑ 705 1005 1235p 335p ↑ 735p 1105p ↑
+245 ↓ 1047p 815p 545p ↓ 315p 1145 645 | San Juan {▲} | ↑ 658 959 1229p 329p ↑ 729p 1059p ↑
+250 ↓ 1054p 820p 550p ↓ 320p 1150 650 | Alamo {▲} | ↑ 651 952 1222p 322p ↑ 722p 1052p ↑
+259 ↓ 1106p 829p 559p ↓ 329p 1159 659 | Donna {▲} | ↑ 639 942 1212p 312p ↑ 712p 1042p ↑
+304 ↓ 1118p 834p 605p ↓ 334p 1204p 704 | Weslaco {▲} | ↑ 627 933 1203p 303p ↑ 703p 1033p ↑
+314 ↓ 1130p 844p 614p ↓ 344p 1214p 714 | Mercedes {▲} | ↑ 615 923 1153 253p ↑ 653p 1023p ↑
+324 ↓ 1140p 854p 624p ↓ 354p 1224p 724 | La Feria {▲} | ↑ 605 913 1143 243p ↑ 643p 1013p ↑
+345 1159p 1200 915p 645p 330p 415p 1245p 745 | ar Harlingen {▲} lv | 625 545 855 1125 225p 340p 625p 955p 1055p
+350 . 1200 920p 650p 330p 420p 1250p 750 | lv Harlingen {▲} ar | 620 . 850 1120 220p 335p 620p 955p 1055p
+408 . 1220 938p 708p 350p 438p 108p 808 | ar San Benito {▲} lv | 602 . 830 1100 200p 315p 600p 930p 1032p
+f . f f f f f f f | Barreda | f . f f f f f f f
+f . f f f f f f f | Olmito | f . f f f f f f f
+440 . 1250 1010p 750p 420p 515p 140p 840 | ar Brownsville, Texas {▲} lv | 530 . 800 1030 130p 245p 530p 900p 1000p
+note #2 rows T-Head to La Feria = Via Kingsville (printed sideways across the arrow)
+note #6 rows T-Head to La Feria = Via Kingsville (printed sideways across the arrow)
+note #10 rows T-Head to La Feria = Via Kingsville (printed sideways across the arrow)
+note #15 rows T-Head to La Feria = Via Kingsville (printed sideways across the arrow)
+note #18 rows T-Head to La Feria = Via Kingsville (printed sideways across the arrow)
+[note] (2) = Continental Trailways. (3) = Arrow Coach Lines. ■ = Missouri Pacific Trailways (the mark is not seen beside any station or time). The drop shaped mark = Via Waxahachie.
+[note] Table 4126, curved arrows: beside ar Lampasas (from Hamilton) and lv Lampasas (to Burnet) an arrow leads round the Abilene-Brownwood-Lampasas block, which is bracketed by a line. In the sixth column down an arrow at ar Alice turns from the seventh column's side into the sixth, whose line runs down to lv Alice 1220p (the Kingsville block). In the first column up the line from the Kingsville block turns at Alice into the second column (10 00). At ar San Antonio an arrow in the sixth column up (9 55 from the south) turns into the fifth column up (10 00 p.m. north).
+[note] Table 4126: in the ninth column up a bracket joins 5 45 at San Antonio (from the south) with 9 45 at San Antonio (to Austin).
+[note] Table 4126: arrows also stand beside the Alice stations that head the blocks for Freer, Corpus Christi, Laredo and Harlingen, and beside McAllen.
+
+[fares] Table 4126 one way fares, six columns headed OW fare (arrows in the first three mark the Abilene-Lampasas rows)
+Dallas, Texas | | 4.95 | | | |
+Fort Worth (ar) | | 4.95 | | | |
+Fort Worth (lv) | | 4.95 | | | |
+Stephenville (ar) | | 4.00 | | | |
+Stephenville (lv) | .80 | 4.00 | 1.75 | | |
+Hico | .50 | 4.00 | 1.45 | | |
+Hamilton (ar) | .00 | 3.65 | .95 | | |
+Hamilton (lv) | .00 | 3.65 | .95 | | |
+Evant | .35 | 3.30 | .60 | | |
+Adamsville | .60 | 3.05 | .35 | | |
+Lampasas (ar) | .95 | 2.70 | .00 | | |
+Lampasas (lv) | .95 | 2.60 | .00 | | |
+Burnet | 1.45 | 2.20 | .50 | | |
+Marble Falls | 1.75 | 1.90 | .80 | | |
+Round Mountain | 1.95 | 1.70 | 1.00 | | |
+Johnson City | 2.20 | 1.45 | 1.25 | | |
+Blanco | 2.50 | 1.15 | 1.55 | | |
+San Antonio | 3.65 | .00 | 2.70 | | |
+San Antonio (lv south) | | .00 | 1.50 | 2.50 | 4.45 | 4.95
+Leming | | .50 | 1.00 | 2.05 | 3.95 | 4.45
+Pleasanton | | .65 | .85 | 1.90 | 3.80 | 4.30
+Campbellton | | 1.05 | .45 | 1.45 | 3.59 | 4.00
+Whitsett | | 1.20 | .30 | 1.30 | 3.50 | 4.00
+Suniland | | 1.30 | .25 | 1.20 | 3.50 | 4.00
+Three Rivers (ar) | | 1.50 | .00 | 1.05 | 3.40 | 3.90
+Three Rivers (lv) | | 1.50 | .00 | 1.05 | 3.40 | 3.90
+George West (ar) | | 1.70 | .25 | .85 | 3.10 | 3.60
+George West (lv) | | 1.70 | .25 | .85 | 3.10 | 3.60
+Alice | | 2.50 | 1.05 | .00 | 2.35 | 2.85
+Alice (Freer block) | | 2.50 | 1.05 | .00 | 2.35 | 2.85
+San Diego | | 2.75 | 1.30 | .25 | 2.60 | 3.10
+Freer | | 2.75 | 1.80 | .75 | 3.10 | 3.60
+Alice (Corpus Christi block) | | 2.50 | 1.05 | .00 | 2.35 | 2.85
+Robstown | | 2.90 | 1.40 | .50 | 2.35 | 2.85
+Corpus Christi | | 2.90 | 1.40 | .80 | 2.65 | 3.15
+Alice (Laredo block) | | 2.50 | 1.05 | .00 | 2.35 | 2.85
+Hebbronville | | 2.95 | 2.25 | 1.20 | 3.55 | 4.05
+Laredo | | 2.95 | 2.95 | 2.40 | 3.45 | 3.95
+Alice (Kingsville block) | | 2.50 | 1.05 | .00 | 2.35 | 2.85
+Kingsville (ar) | | 3.00 | 1.85 | .75 | 1.90 | 2.35
+Kingsville (lv) | | 3.00 | 1.85 | .75 | 1.80 | 2.35
+Riviera | | 3.30 | 2.15 | 1.05 | 1.55 | 2.05
+Sarita | | 3.40 | 2.25 | 1.15 | 1.45 | 1.95
+Armstrong | | 3.80 | 2.70 | 1.60 | 1.05 | 1.55
+Raymondville | | 4.00 | 3.10 | 2.10 | .45 | .95
+Lyford | | 4.10 | 3.20 | 2.20 | .35 | .85
+Sebastian | | 4.20 | 3.20 | 2.30 | .25 | .75
+Combes | | 4.35 | 3.20 | 2.35 | .10 | .60
+Harlingen (Kingsville block) | | 4.45 | 3.40 | 2.35 | .00 | .50
+Alice (McAllen block) | | 2.50 | 1.05 | .00 | 2.35 | 2.85
+Premont | | 3.00 | 1.60 | .55 | 1.80 | 2.30
+Falfurrias (ar) | | 3.00 | 1.85 | .80 | 1.55 | 2.05
+Falfurrias (lv) | | 3.00 | 1.85 | .80 | 1.55 | 2.05
+San Manuel | | 3.60 | 2.70 | 1.75 | 1.05 | 1.55
+Edinburg (ar) | | 4.00 | 3.00 | 2.05 | .65 | 1.15
+Edinburg (lv) | | 4.00 | 3.00 | 2.05 | .65 | 1.15
+McAllen (ar) | | 4.15 | 3.10 | 2.20 | .65 | 1.15
+Mission | | 4.15 | 3.10 | 2.15 | .65 | 1.15
+McAllen (lv) | | 4.15 | 3.10 | 2.20 | .65 | 1.15
+Pharr (ar) | | 4.15 | 3.15 | 2.20 | .60 | 1.10
+Pharr (lv) | | 4.15 | 3.15 | 2.20 | .60 | 1.10
+San Juan | | 4.15 | 3.15 | 2.20 | .55 | 1.05
+Alamo | | 4.20 | 3.20 | 2.25 | .50 | 1.00
+Donna | | 4.30 | 3.30 | 2.35 | .45 | .95
+Weslaco | | 4.40 | 3.30 | 2.35 | .35 | .85
+Mercedes | | 4.45 | 3.30 | 2.35 | .25 | .75
+La Feria | | 4.45 | 3.30 | 2.35 | .15 | .65
+Harlingen (ar) | | 4.45 | 3.40 | 2.35 | .00 | .50
+Harlingen (lv) | | 4.45 | 3.40 | 2.35 | .00 | .50
+San Benito | | 4.55 | 3.50 | 2.45 | .10 | .40
+Barreda | | 4.65 | 3.60 | 2.55 | .20 | .30
+Olmito | | 4.75 | 3.70 | 2.65 | .30 | .20
+Brownsville | | 4.95 | 3.90 | 2.85 | .50 | .00
