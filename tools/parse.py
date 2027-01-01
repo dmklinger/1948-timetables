@@ -51,14 +51,14 @@ def feeders(rows):
 TRAIN=re.compile(r'(?i)\bby connecting train')
 def aside_rows(L,info,means=lambda s:{}):
     """a town by itself between two lines, off the way of the train: Excelsior Springs 6:45 | St. Joseph 10:15 | Kansas City 7:50. The train runs on from the row above it to the row below it, and the time between does not fit there: it is a connection. A town that stands in the column twice is where a branch begins (Navajas 4:30 | Cardenas 6:00 | Navajas 4:38 | Jaguey 6:00)"""
-    def out_of(signed):
-        T=[(r['line'],info[r['line']]['stretch'],x['min'],r['stop']['name']) for r,x in L if x and x['t']=='time' and r['type']=='stop' and not x.get('split') and (signed or not any(m.get('change') or m.get('connection') for m in map(means,x.get('signs',[]))))]; out={}
+    def out_of(signed,halves):
+        T=[(r['line'],info[r['line']]['stretch'],x['min'],r['stop']['name'],bool(x.get('split'))) for r,x in L if x and x['t']=='time' and r['type']=='stop' and not(x.get('split') and (not halves or 'dots' in x['split'])) and (signed or not any(m.get('change') or m.get('connection') for m in map(means,x.get('signs',[]))))]; out={}
         a=T[0] if T else None
         for b,c in zip(T[1:],T[2:]):
-            if a[1]!=b[1]!=c[1] and sum(plain_town(z[3])==plain_town(b[3]) for z in T)==1 and 0<(c[2]-a[2])%1440<=180 and (b[2]-a[2])%1440>(c[2]-a[2])%1440: out[b[0]]=(c[2]-a[2])%1440
+            if a[1]!=b[1]!=c[1] and not any(plain_town(z[3])==plain_town(b[3]) for z in T if z is not b and not z[4]) and 0<(c[2]-a[2])%1440<=180 and (b[2]-a[2])%1440>(c[2]-a[2])%1440: out[b[0]]=(c[2]-a[2])%1440
             else: a=b
         return out
-    every,own=out_of(True),out_of(False)      # a time whose sign says 'change at Elizabethport' is none of the train's own, and says nothing of the stops beside it
+    every,own=({**out_of(k,True),**out_of(k,False)} for k in(True,False))      # a time whose sign says 'change at Elizabethport' is none of the train's own, and says nothing of the stops beside it
     return {l for l,gap in own.items() if l in every or gap>20}      # within a few minutes of New York it may as well be the other time that is not the train's: New York 9:40 | Jersey City 9:53 | Newark 9:51
 def date(s):
     if m:=re.search(r'(19\d\d)-(\d\d)(?:-(\d\d))?',s): return m[0]
