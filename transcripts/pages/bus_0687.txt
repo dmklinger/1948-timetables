@@ -1,0 +1,231 @@
+format: 2
+page: bus_0687
+printed: 683
+kind: timetable
+company: American Buslines (Burlington Trailways)
+text: Friendly Bus Service EVERYWHERE. New Air-Conditioned Buses. LOW FARES. Burlington Trailways
+text: Through Buses Lincoln-Grand Island-Alliance. Now! Fast convenient schedules Lincoln-York-Grand Island
+
+[signs]
+# = Rest stop
+‖ = Meal stop
+f = Flag stop
+h.s. = Highway stop
+CT = Central Time
+MT = Mountain Time
+FS = Fridays and Saturdays only
+SS = Saturdays and Sundays only
+FSS = Fridays, Saturdays and Sundays
+p = Operates into town of Bennet, Neb.
+Dly = Daily
+▬ = heavy black bar
+[note] Jct. = Junction. Number or fraction indicates distance in miles from corner or junction to town.
+[note] (X) = Operates into Phillips when there are passengers for that point.
+[note] Buy round trip tickets, save 10%. 6 month limit.
+
+[table 6685] Muscatine-Davenport-Clinton
+at: 0.05 0.15 0.68 0.31
+date: 1948-03-10
+clock: ?
+company: The Muscatine, Davenport and Clinton Bus Co.
+cols: - - - - - - - - - - - | - - - - - - - - - -
+days: Dly Dly Dly Dly ° Dly Dly Dly Dly Dly ° | Dly ° Dly Dly Dly Dly ° Dly Dly Dly
+° = Daily except Sundays and Holidays.
+• = Operates one hour later on Sundays and Holidays.
+(1) = Muscatine, Davenport and Clinton Bus Co.
+(2) = River Trails Transit Lines.
+(3) = Northland Greyhound Lines.
+* = Operates to Le Claire, arrives 11 49 p.m.
+# = Operates from Le Claire at 11 50 p.m.
+. 800p 515p . . 215p . 1110 930 •625 . | lv Muscatine, Ia. (1) ar | 915 . 1100 204p 500p •640p . . 1030p .
+. 816p 531p . . 231p . 1126 946 •641 . | Fairport | 859 . 1044 149p 434p •624p . . 1014p .
+. 826p 541p . . 241p . 1136 956 •651 . | Montpelier | 849 . 1034 139p 424p •614p . . 1004p .
+. 835p 550p . . 250p . 1145 1005 •700 . | Buffalo | 840 . 1025 130p 415p •605p . . 955p .
+. 900p 615p . . 315p . 1210p 1030 •725 . | ar Davenport lv | 815 . 1000 105p 350p •540p . . 930p .
+---
+*1115p 915p . 515p 420p 330p 150p 1215p 1030 830 620 | lv Davenport ar | °725 820 910 105p 250p 455p 520p 635p 920p 1224
+1126p 926p . 526p 430p 341p 201p 1226p 1041 841 631 | Bettendorf | °712 808 859 1254p 239p 439p 504p 624p 909p #1213
+. 958p . 559p . 414p 234p 1258p 1113 914 704 | Princeton | °636 . 826 1222p 207p 406p . 551p 836p .
+. 1030p . 635p . 450p 310p 130p 1145 950 740 | ar Clinton (1) lv | °605 . 750 1150 135p 330p . 515p 800p .
+---
+. . . . . 755p . 400p . . 1015 | ar Dubuque, Ia. (2) lv | . . . 915 1100 . . . 510p .
+. . . . . 1225 . 750p . . 350p | ar Madison, Wis. (3) lv | . . . . . . . . 1240p .
+
+[table 6687] Lincoln-Nebraska City-Peru
+at: 0.05 0.31 0.45 0.47
+date: 1948-06-13
+clock: Central Standard
+cols: 62B 82B 64B-82 | 81A 81-65B 63B
+days: Dly - Dly | - Dly Dly
+[note] Header AM/PM: 62B PM, 64B-82 PM, 81-65B AM, 63B PM; columns 82B and 81A begin below a heavy bar with "Bus 82B FSS Dly PM" and "Bus 81A FSS Dly PM".
+1220p . 540p | lv Lincoln, Nebr. (Bus Depot) ar | . 954 828p
+f . f | College View | . f f
+f . f | Cheney | . f f
+p1247p ▬ 607p | Bennet | ▬ p905 802p
+1259p . 619p | Palmyra | . 845 749p
+f . f | Unadilla | . f f
+122p . 642p | Syracuse | . 825 724p
+134p . 654p | Dunbar | . 815 709p
+149p [Bus_82B_FSS_Dly_PM] 709p | ar Nebraska City lv | [Bus_81A_FSS_Dly_PM] 805 654p
+▬ 305p 820p | lv Nebraska City ar | 615p 800 ▬
+. f f | Minersville Jct. | f f .
+. f f | Midway Garage | f f .
+. f f | Junction 67 | f f .
+. 335p 850p | ar Peru, Nebr. lv | 545p 735 .
+
+[table 6688] Grand Island-Broken Bow-Alliance
+at: 0.05 0.47 0.45 0.81
+date: 1948-05-01
+clock: Central to Mullen; Mountain from Mullen west
+cols: 119B 93 119A 119 | 120 120A 92 120B
+days: Dly Dly - Dly | Dly - Dly Dly
+[note] Header AM/PM: 119B AM, 93 AM, 119 PM, 120 PM, 92 PM, 120B AM; columns 119A and 120A stand between heavy bars with "119A FS PM" and "120A SS AM".
+. 745 . 200p | lv Omaha, Nebr. (CT) ar | 400p . 1100p 1159
+. 945 . 405p | lv Lincoln, Nebr. ar | 155p . 830p 959
+---
+300 1230p . 650p | lv Grand Island, Nebr. ar | 1100 . 545p 645
+f f . f | ar Cairo lv | f . f f
+340 110p . 730p | lv Ravenna ar | 1015 . 500p 602
+f f . f | Sweetwater | f . f f
+355 125p . 745p | Hazard | 1000 . 444p 546
+403 133p ▬ 753p | Litchfield | 950 ▬ 435p 547
+415 145p . 805p | Mason City | 935 . 418p 520
+428 158p . 818p | Ansley | 924 . 407p 509
+‖500 230p [119A_FS_PM] 850p | ar Broken Bow, Nebr. lv | 900 [120A_SS_AM] 343p 445
+---
+530 230p 900p ▬ | lv Broken Bow, Nebr. ar | ▬ 900 343p 345
+540 240p 910p . | Merna | . 845 333p 333
+600 300p 930p . | Anselmo | . 830 316p 316
+f f f . | Linscott | . f f f
+628 328p 953p . | Dunning | . 800 245p 245
+643 343p 1013p . | Halsey | . 746 231p 231
+f f f . | Natick | . f f f
+708 408p 1038p . | Thedford | . 722 207p 207
+f f f . | Norway | . f f f
+730 430p 1100p . | Seneca | . 700 145p 145
+#750 #450p 1120p . | ar Mullen (CT) lv | . 645 130p 130
+701 401p ▬ . | lv Mullen (MT) ar | . ▬ ‖1208p #1208
+f f . . | Hecla | . . f f
+f f . . | Weir | . . f f
+735 435p . . | Whitman | . . 1133 1133p
+f f . . | Duluth | . . f f
+755 455p . . | lv Hyannis lv | . . 1113 1113p
+808 508p . . | Ashby | . . 1100 1100p
+f f . . | Sand Cut | . . f f
+820 520p . . | Bingham | . . 1048 1048p
+f 535p . . | Ellsworth | . . f f
+807 547p . . | Lakeside | . . 1020 1020p
+900 600p . . | Antioch | . . 1007 1007p
+f f . . | Hoffland | . . f f
+f f . . | Birdsell | . . f f
+925 625p . . | ar Alliance, Nebr. lv | . . 945 945p
+---
+1135 840p . . | ar Scottsbluff, Nebr. lv | . . 806 450p
+. 955p . . | ar Chadron lv | . . 810 .
+815p 234 . . | ar Cheyenne lv | . . . 145p
+530p 605 . . | ar Denver lv | . . . 115p
+[note] MISPRINT? Table 6688: 119B at Lakeside is printed 8 07, between Bingham 8 20 and Antioch 9 00; 8 47 is perhaps meant.
+
+[table 6691] Kearney-Hastings-Lincoln
+at: 0.68 0.15 0.96 0.42
+date: 1947-04-01
+clock: Central Standard
+cols: 98 | 89
+days: Dly | Dly
+(T) = See tables 6670-6678 for connections at Lincoln
+730 | lv Kearney, Neb. ar | 920p
+746 | Newark | 900p
+801 | Minden | 840p
+815 | Heartwell | 822p
+830 | Kenesaw | 805p
+845 | Juniata | 750p
+#900 | ar Hastings lv | 735p
+905 | lv Hastings ar | #720p
+930 | Harvard | 650p
+955 | Sutton | 621p
+f | Grafton | f
+#1015 | ar Fairmont lv | 600p
+1020 | lv Fairmont ar | #555p
+1030 | Exeter | 545p
+1042 | Friend | 533p
+1055 | Dorchester | 521p
+1110 | Crete | 506p
+1150 | ar Lincoln, Nebr. lv | 430p
+
+[table 6693] Sheridan-Cody
+at: 0.45 0.55 0.67 0.69
+clock: ?
+cols: - | -
+[note] Table 6693 Sheridan-Cody: "Suspended for season 1948" printed sideways in both time columns; no times.
+. | lv Sheridan, Wyo. ar | .
+. | Dietz | .
+. | Acme | .
+. | Kleenburn | .
+. | Ranchester | .
+. | Dayton | .
+. | Bondi's Camp | .
+. | Shell | .
+. | Greybull | .
+. | ar Cody, Wyo. lv | .
+
+[table 6695] Grand Island-Burwell-Taylor
+at: 0.67 0.43 0.96 0.69
+date: 1948-05-17
+clock: ?
+company: Pop Corn Trail Stages
+cols: - - - - | - - -
+days: Dly Dly Dly Dly | Dly Dly Dly
+s = Sunday only (also printed Sun).
+† = Daily except Sunday (also printed ExS).
+835p 440p 1230p 900 | lv Grand Island ar | 1045 240p 636p
+f 505p f f | St. Libory | f f f
+915p 530p 110p 935 | St. Paul | 1000 155p 600p
+f 550p f 945 | Midway | 945 f 550p
+935p 600p 130p 955 | Elba | 935 135p 535p
+945p 610p 140p 1005 | Cotesfield | 925 125p 525p
+1005p 630p 200p 1025 | Scotia | 905 105p 505p
+1015p 640p 210p 1035 | North Loup | 855 1255p 455p
+1035p 700p 230p 1055 | Ord | 835 1235p 435p
+f 720p f f | Elyria | f f f
+1105p 740p 300p 1130 | ar Burwell, Neb. lv | 800 1200p 400p
+---
+. . 440p . | lv Grand Island ar | †1045 s1215p .
+. . 530p . | Dannebrog | †1000 s1135 .
+. . 550p . | Midway | †945 s1125 .
+. . - . | Farwell | - - .
+. . - . | Ashton | - - .
+. . 645p . | ar Loup City lv | †905 s1045 .
+. . 655p . | lv Loup City ar | †855 s1040 .
+. . 725p . | Arcadia | †825 s1010 .
+. . 800p . | Comstock | †750 s940 .
+. . 830p . | Sargent | †720 s910 .
+. . 850p . | ar Taylor, Nebr. lv | †700 s850 .
+
+[table 6696] Lincoln-York-Grand Island
+at: 0.45 0.69 0.96 0.92
+date: 1948-05-01
+clock: Central Standard
+cols: 83 79 77 87 85 | 76 78 80 86 84
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+X = Operates into Phillips when there are passengers for that point.
+. 1250p 700 . . | lv Kansas City, Mo. (See Table 6650) ar | 800p . 100 . .
+---
+. 600p 200p 1000 745 | lv Omaha, Nebr. (See Table 6620) ar | 1159 400p 800p . 1232
+---
+1115p 845p 405p 145p 945 | lv Lincoln, Nebr. (Bus Depot) ar | 959 155p 525p 830p 1101p
+f f f f f | Woodlawn | f f f f f
+1158p 928p 443p 228p 1023 | Seward | 917 112p 442p 748p 1019p
+f f f f f | Tamora Jct. (h.s.)½ | f f f f f
+1219 949p 504p 249p 1044 | Utica | 856 1251p 421p 728p 959p
+1229 959p 514p 259p 1054 | Waco Jct. (h.s.)¼ | 846 1241p 411p 706p f
+1244 1014p 529p 314p 1109 | ar York lv | 831 1226p 356p 706p 937p
+1244 1014p 529p 314p 1109 | lv York ar | 821 1226p 356p 652p 937p
+1258 1028p 543p 328p 1123 | Bradshaw (h.s.)¼ | 817 1212p 342p 641p 923p
+111 1041p 556p 341p 1136 | Hampton | 804 1159 329p 631p 912p
+122 1052p 607p 352p 1147 | Aurora | 753 1148 318p f 902p
+f f f f f | Murphy (h.s.)½ | f f f f f
+f X f f f | Phillips Jct. (h.s.)2 | f f f 600p f
+200 1130p 645p 430p 1225p | ar Grand Island lv | 715 1110 240p ▬ 831p
+▬ 1155p . . 1235p | lv Grand Island ar | 714 . 207p . 830p
+. 315 . . 350p | ar North Platte, Nebr. lv | 357 . 1023 . 452p
+[note] See tables 6600, 6605, 6615, 6616, 6619 and 6620 for schedules between Grand Island, Colorado and California.

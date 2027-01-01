@@ -1,0 +1,201 @@
+format: 2
+page: bus_0686
+printed: 682
+kind: timetable
+company: American Buslines (Burlington Trailways)
+text: Friendly Bus Service EVERYWHERE. New Air-Conditioned Buses. LOW FARES. Burlington Trailways
+text: Frequent Local Service Omaha-Lincoln. Local Service Shenandoah-Clarinda-Des Moines
+
+[signs]
+# = Rest stop
+‖ = Meal stop
+f = Flag stop
+hs = Highway stop
+{hs} = highway stop (printed f(hs))
+† = Daily except Sunday
+ExS = Daily except Sunday
+Sun = Sunday only
+Dly = Daily
+b = Connects with Bus 34 for Canton
+c = Stops Sundays on signal to receive or discharge passengers
+d = Via Santa Fe Trailways
+K = Connects with Burlington to or from Los Angeles, see table 6616
+L = See table 6605 for additional service between Des Moines and Winterset
+N = No local service between Des Moines and Indianola and intermediate points
+r = Connects with Bus 15 for Creston and West
+s = Connects with Burlington Trailways Buses to Los Angeles and/or San Francisco, see tables 6616 and 6619
+t = Connects with Bus 16 from West
+w = Connection with Burlington Trailways Buses from Los Angeles and/or San Francisco, see tables 6616 and 6619
+▬ = heavy black bar
+↷ (curved arrow) = ? not explained; printed from one column toward the neighbouring one
+[note] Jct. = Junction.
+[note] Ship small express packages via Burlington American Buslines. Fast economical service.
+
+[table 6670] Omaha and Lincoln
+at: 0.03 0.15 0.48 0.34
+date: 1948-05-01
+clock: Central Standard
+cols: 1B X 69 X@2 71 X@3 73 5B X@4 75 7
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+X = Overland Greyhound Lines.
+(1) = American-Burlington Bus Depot, 16th at Jackson.
+(2) = Greyhound Bus Depot, 18th at Farnam.
+745 745 1000 1145 200p 345p 600p 630p 715p 900p 1255 | lv Omaha (1) Amer-Burl. Dpt.
+. 800 945 1201p 145p 400p 545p . 730p 845p . | Omaha (2) O. G. L. B. D.
+f 832 1032 1232p 232p 432p 632p f 802p 932p f | Millard
+f 848 1048 1248p 248p 448p 648p f{hs} 818p 948p f | Gretna (hs)½
+f 904 1104 104p 304p 504p 704p f 844p 1004p f | Ashland
+f 915 1115 115p 315p 515p 715p f 855p 1015p f | Greenwood
+f 924 1124 124p 324p 524p 724p f 904p 1024p f | Waverly
+f 936 1136 136p 336p 536p 736p f 916p 1036p f | Havelock
+f f f f f f f f f f f | University Place
+930 1000 1159 200p 400p 600p 800p 815p 930p 1100p 230 | ar Lincoln, Nebr.
+
+[table 6670] Lincoln and Omaha
+at: 0.03 0.33 0.48 0.45
+date: 1945-10-01
+clock: Central Standard
+cols: 8 X 68 X@2 70 X@3 4B 72 74 X@4 6B
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+X = Overland Greyhound Lines.
+554 800 1000 1201p 200p 400p 410p 600p 900p 1000p 1102p | lv Lincoln, Nebr.
+f f f f f f f f f f f | University Place
+f 820 1020 1220p 220p 420p f 620p 920p 1020p f | Havelock
+f 832 1032 1232p 232p 432p f 632p 932p 1032p f | Waverly
+f 841 1041 1241p 241p 441p f 641p 941p 1041p f | Greenwood
+f 852 1052 1252p 252p 452p f{hs} 652p 952p 1052p f | Ashland
+f 908 1108 108p 308p 508p f 708p 1008p 1108p f | Gretna (hs)½
+f 924 1124 124p 324p 524p f 724p 1024p 1124p f | Millard
+725 1000 1159 200p 400p 600p 550p 800p 1100p 1159p 1232 | ar Omaha, Nebr.
+
+[table 6674] Denver-Salt Lake & Pacific Trailways
+at: 0.03 0.47 0.48 0.62
+date: 1948-05-25
+clock: ?
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+company: Denver-Salt Lake & Pacific Trailways
+1201 445p 845 | lv Denver, Colo. ar | 1130p 625 1250p
+115 625p 1000 | lv Idaho Springs ar | 1015p 530 1135
+311 821p 1156 | lv Granby ar | 819p 334 939
+356 916p 111p | lv Kremmling ar | 704p 249 844
+531 1050p 250p | lv Steamboat Springs ar | 524p 119 644
+705 1215 415p | lv Craig, Colo. ar | 400p 1155p 517
+1000 310 730p | lv Vernal, Utah ar | 1247p 907p 227
+1044 352 815p | lv Roosevelt ar | 1203p 823p 145
+1137 432 902p | lv Duchesne ar | 1110 710p 105
+150p 630 1050p | lv Heber City ar | 920 520p 1120p
+s310p s750 s1210 | ar Salt Lake City, Utah lv | w800 w400p w1000p
+
+[table 6675] Rio Grande Trailways
+at: 0.03 0.62 0.48 0.78
+date: 1948-05-25
+clock: ?
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+company: Rio Grande Trailways
+. 300p 815 | lv Denver, Colo. ar | 1205 . 230p
+. #410p #925 | ar Idaho Springs lv | 1055p . 120p
+. f f | ar Loveland Pass lv | f . f
+. 617p 1127 | ar Dillon lv | 918p . 1118
+. - - | ar Leadville lv | - . -
+. #840p #150p | ar Glenwood Springs lv | 655p . 855
+. 927p 236p | ar Rifle lv | 609p . 809
+. #1110p #415p | ar Grand Jct., Colo. lv | 430p . 630
+1100 1130p 500p | lv Grand Jct., Colo. ar | #355p 1225 #540
+#252p #322 #852p | ar Price, Utah lv | 1203p 833p 148
+457p s527 1057p | ar Spanish Fork lv | 928 558p w1143p
+s515p #545 #1115p | ar Provo lv | w610 540p 1125p
+s640p 710 s1240 | ar Salt Lake City, Utah lv | 730 w400p w1000p
+[note] MISPRINT? Table 6675, first column read up: Salt Lake City 7 30, then Provo w6 10 (both light): the time goes back; 6 10 is perhaps meant for 8 10.
+
+[table 6679] Des Moines-Osceola-Creston-Clarinda-Shenandoah
+at: 0.49 0.15 0.96 0.60
+date: 1948-05-01
+clock: ?
+cols: 57 35 46 57B | 58 36 45 58B
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+text: Run Numbers
+note 35 rows Arispe to New Market = To Creston, See table 6600
+note 36 rows Arispe to New Market = From Creston, See table 6600
+500p 435p 100p 930 | lv Des Moines, Ia. {N L} ar | 1145 1200p 429p 955p
+- f{hs} f{hs} f{hs} | Summerset Jct. {N} | - f{hs} f{hs} f{hs}
+- 505p 130p 959 | Indianola {N} | - 1130 358p 925p
+- f{hs} f{hs} f{hs} | Cool Jct. | - f{hs} f{hs} f{hs}
+- f{hs} f f | Medora Jct. | - f f f
+- f{hs} f{hs} f{hs} | Liberty Jct. | - f{hs} f{hs} f{hs}
+- #545p r220p 1044 | ar Osceola lv | - 1050 t315p 840p
+- 550p ▬ 1045 | lv Osceola ar | - 1050 ▬ 839p
+- - . f{hs} | Leslie Jct. | - - . f{hs}
+- - . 1109 | Weldon | - - . 819p
+- - . #1127 | ar Leon lv | - - . 800p
+- - . 1138 | lv Leon ar | - - . #749p
+- - . f | Decatur City | - - . f
+- - . 1204p | Kellerton | - - . 724p
+509p - . - | Fort Des Moines | 1136 - . -
+527p - . - | Norwalk | 1123 - . -
+f - . - | Martensdale | f - . -
+f - . - | Bevington | f - . -
+f - . - | Patterson | f - . -
+555p - . - | Winterset | 1050 - . -
+619p - . - | Lorimor | 1026 - . -
+- 608p . - | Murray | - 1032 . -
+634p 634p . - | Afton | 1006 1006 . -
+643p . . - | Arispe | 957 . . -
+656p . . - | Tingley | 943 . . -
+710p . . 1216p | Mt. Ayr | 925 . . 709p
+f{hs} . . f{hs} | Benton Jct. | f{hs} . . f{hs}
+755p . . 100p | Bedford | 840 . . 625p
+820p . . 120p | New Market | 815 . . 605p
+#834p . . #138p | ar Clarinda lv | 800 . . 550p
+845p . . 143p | lv Clarinda ar | #749 . . 549p
+f . . f | Yorktown Jct. | f . . f
+f . . f | Norwich | f . . f
+915p . . 213p | ar Shenandoah, Ia. lv | 720 . . 520p
+
+[table 6681] Dubuque, Iowa-East Dubuque, Ill. (Eastbound)
+at: 0.49 0.60 0.96 0.67
+date: 1948-05-01
+clock: ?
+cols: 226 206 210 224 208 212 214 222
+days: Dly Dly Dly Dly Dly Dly Dly Dly
+230 330 430 1035 1135 340p 630p 705p | lv Dubuque, Iowa
+240 340 440 1045 1145 350p 640p 715p | ar East Dubuque, Ill.
+
+[table 6681] East Dubuque, Ill.-Dubuque, Iowa (Westbound)
+at: 0.49 0.68 0.96 0.76
+date: 1948-05-01
+clock: ?
+cols: 205 225 207 223 217 209 219 221
+days: Dly Dly Dly Dly Dly Dly Dly Dly
+315 400 505 1100 1155 355p 655p 725p | lv East Dubuque, Ill.
+325 410 515 1110 1205p 405p 705p 735p | ar Dubuque, Iowa
+
+[table 6682] Preston-Logan-Ogden
+at: 0.49 0.76 0.96 0.97
+date: 1948-03-10
+clock: Mountain Standard
+cols: 208 206 230 - 202 | 201 - 203 227 207 229
+days: Dly Dly Dly Dly ExS | Dly Dly Dly ExS ExS Sun
+b = Via Bamberger train.
+510p 1100 930 . 640 | lv Preston, Ida. ar | 1025 . 455p 650p 830p 940p
+518p 1108 938 . 648 | Fairview | 1017 . 447p 642p 822p 932p
+520p 1110 940 . 650 | Idaline, Ida. | 1015 . 445p 640p 820p 930p
+523p 1113 943 . 653 | Lewiston, Utah | 1012 . 442p 637p 817p 927p
+f f f . f | Merrills | f . f f f f
+533p 1123 953 . 703 | Richmond | 1002 . 432p 627p 807p 917p
+543p 1133 1003 . 713 | Smithfield | 952 . 422p 617p 757p 907p
+600p 1145 1015 . 725 | ar Logan lv | 940 . 410p 605p 745p 855p
+605p 1150 1020 . 730 | lv Logan ar | 937 . 405p #557p 737p 850p
+616p 1203p 1032 . 742 | Hyrum | 927 . 355p 547p 727p 840p
+625p 1211p 1040 . 750 | Wellsville | 917 . 345p 537p 717p 830p
+f f f . f | Mantua | f . f f f f
+700p 1245p 1115 . 825 | Brigham | 840 . 310p 505p 640p 755p
+705p 1251p 1121 . 831 | Perry | 835 . 305p 500p 635p 750p
+710p 1258p 1128 . 838 | Willard | 830 . 300p 455p 630p 745p
+f f f . f | Hot Springs | f . f f f f
+725p 125p Via ↷ 855 | ar Ogden lv | 815 ↷ 245p Via 615p Via
+. . Cut b . | ^ | . . . Cut . Cut
+730p 130p Off 900 915 | lv Ogden ar | 810 750 242p Off 610p Off
+845p 245p 1240p 1025 1025 | ar Salt Lake City, Utah lv | 715 b640 145p 340p 500p 630p
+[note] Column 230 goes Via Cut Off (printed in the Ogden rows) and does not call at Ogden.

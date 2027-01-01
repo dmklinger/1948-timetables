@@ -1,0 +1,155 @@
+format: 2
+page: bus_0726
+printed: 722
+kind: timetable
+company: Central Trailways
+text: National Trailways System; Central Bus Lines, Inc., Nashville, Tenn.; Don D. Utter, Vice Pres.-Gen. Mgr.; Paul L. Utter, Traffic Manager
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+♦ = Interstate passengers only.
+ExS = Daily except Sunday.
+† = Daily except Sunday.
+Sun = Sunday only.
+■ = Daily except Saturday.
+
+[table 6811] Nashville-Cookeville-Crossville-Oak Ridge-Knoxville
+at: 0.04 0.14 0.50 0.35
+date: 6-16-48
+clock: Central Daylight (CDST); Eastern from Rockwood to Knoxville (ET)
+cols: 123 119 109 107 103 101 | 112 114 116 120 122 124
+days: Dly Dly Dly Dly Dly Dly | ExS Dly Dly Dly Dly Dly
+text: Run Numbers
+AM PM PM PM AM AM | ^ | AM AM PM PM PM PM
+1215 540p 330p 1230p 950 645 | lv Nashville, Tenn. {▲} ar | 855 1030 120p 410p 650p 1045p
+1227 ↓ 345p ↓ 1003 658 | Donelson | 837 1017 102p 352p 633p 1033p
+1234 - 355p - 1012 707 | Old Hickory Jct. | 828 1008 1253p 343p 625p 1026p
+1245 - 410p - 1025 720 | Mt. Juliet Rd. | 815 955 1240p 330p 613p 1015p
+105 630p 430p 120p 1050 745 | ar Lebanon {▲} lv | 755 930 1220p 310p 555p 955p
+---
+128 657p 458p 148p 1118 815 | lv Rock City ar | 731 902 1155 246p 531p 930p
+135 705p 510p 200p 1130 825 | Carthage {▲} | 720 850 1145 235p 520p 920p
+143 714p 520p 210p 1140 835 | Elmwood | 708 839 1134 224p 509p 909p
+152 723p 530p 220p 1150 845 | Chestnut ,Md. {▲} | 700 831 1125 215p 500p 900p
+↓ 747p 559p 249p 1219p 914 | Baxter | 632 802 ↑ 150p 440p ↑
+220 753p 605p 255p 1225p 920 | Double Spgs. | 625 755 1057 142p 427p 835p
+230 805p 615p 305p 1235p 930 | ar Cookeville {▲} lv | 615 745 1045 130p 415p 825p
+---
+. 840p 650p 345p 110p 1005 | lv Monterey {▲} ar | . 710 1010 1255p 340p 755p
+. 856p 706p 402p 127p 1022 | Mayland | . 652 952 1237p 322p 737p
+. 915p 725p 425p 150p 1045 | ar Crossville {▲} lv | . 630 930 1215p 300p 715p
+---
+. . . 445p . . | lv Crab Orchard {▲} ar | . . . . . 655p
+. . . 505p . . | ar Rockwood {♦} (CDST) lv | . . . . . 635p
+---
+. . . 515p . . | lv Rockwood {♦} (ET) ar | . . . . . 625p
+. . . 540p . . | Harriman {♦ ▲} | . . . . . 600p
+. . . 602p . . | Oliver Spring {♦} | . . . . . 532p
+. . . 615p . . | Oak Ridge {♦} | . . . . . 520p
+. . . 700p . . | ar Knoxville, Tenn. {▲} (ET) lv | . . . . . 435p
+
+[table 6812] Jamestown-Crossville-Pikeville-Dunlap-Chattanooga
+at: 0.50 0.13 0.96 0.28
+date: 6-16-48
+clock: Central Daylight (CDST)
+cols: 305 303 301 | 302 304 306
+days: Dly Dly Dly | Dly Dly Dly
+text: Run Numbers
+PM AM AM | ^ | AM PM PM
+145p 610 . | lv Jamestown {▲} ar | 1155 630p .
+207p 635 . | Grimsley | 1135 608p .
+219p 647 . | Clarkrange | 1121 556p .
+255p 725 . | ar Crossville {▲} lv | 1045 520p .
+---
+300p 730 . | lv Crossville {▲} ar | 1040 520p .
+338p 808 . | Melvine | 1000 439p .
+352p 822 . | Cold Springs | 945 425p .
+---
+402p 832 630 | Pikeville {▲} | 935 415p 630p
+420p 850 649 | College Sta. | 917 355p 610p
+445p 915 715 | lv Dunlap {▲} ar | 850 330p 545p
+455p 925 726 | Taft Hwy. Jct. | 840 317p 532p
+519p 949 751 | Lone Oak | 815 253p 508p
+540p 1007 810 | Signal Mt. | 755 235p 450p
+600p 1025 830 | ar Chattanooga {▲} lv | 730 215p 430p
+
+[table 6812A] Lebanon-Murfreesboro
+at: 0.50 0.28 0.96 0.37
+date: 2-5-48
+clock: Central Daylight Saving Time
+cols: - - - | - - -
+days: Dly Dly ExS | ExS Dly Dly
+PM AM AM | ^ | AM PM PM
+330p 1045 645 | lv Lebanon, Tenn. {▲} ar | 905 220p 540p
+350p 1105 705 | Baird's Mill | 850 205p 520p
+400p 1115 715 | Vine | 840 155p 510p
+415p 1130 730 | Walter Hill | 830 145p 455p
+420p 1135 735 | Veteran's Hospital | 825 140p 450p
+430p 1145 745 | ar Murfreesboro, Tenn. {▲} lv | 815 130p 440p
+
+[table 6813] Celina-Livingston-Cookeville-McMinnville-Tullahoma
+at: 0.04 0.38 0.97 0.60
+date: 6-16-48
+clock: Central Daylight Saving Time
+cols: 607 605 205 603 505 601 601@2 | 602 226 604 606 510
+days: Sun Dly Dly Dly Dly Sun ExS | Dly Dly Dly Dly Dly
+text: Run Numbers
+PM PM AM AM AM AM AM | ^ | AM PM PM PM PM
+. . 1040 600 . . . | lv Celina, Tenn. {▲} ar | . 215p 605p . .
+. . 1055 620 . . . | Timothy | . 155p 545p . .
+. . 1110 632 . . . | Allons | . 145p 535p . .
+. . 1125 645 . . . | ar Livingston {▲} lv | . 135p 525p . .
+---
+. 1225p . 645 . . . | lv Livingston {▲} ar | 1130 . 525p . .
+. 1238p . 708 . . . | Rickman | 1110 . 500p . .
+. 105p . 725 . . . | Algood | 1057 . 445p . .
+. 115p . 735 . . . | ar Cookeville {▲} lv | 1045 . 435p . .
+---
+. 200p . 850 620 . . | lv Cookeville {▲} ar | 1040 . 435p . 720p
+. 230p . 920 650 . . | Sparta {▲} | 1010 . 405p . 650p
+. 246p . 936 658 . . | Doyle | 955 . 348p . 639p
+. 253p . 943 705 . . | Quebec | 947 . 340p . 632p
+. 300p . 950 712 . . | Rock Island | 938 . 332p . 625p
+. 307p . 957 722 . . | Campaign | 930 . 325p . 617p
+. 325p . 1015 745 . . | ar McMinnville {▲} lv | 910 . 305p . 600p
+---
+910p 330p . 1020 750 . . | lv McMinnville {▲} ar | 905 . 255p †600p 600p
+---
+930p 350p . 1040 ↓ 650 550 | Morrison | 845 . 235p 540p ↑
+. 405p . 1055 ↓ 705 605 | Sumitville | 828 . 220p 525p ↑
+. 417p . 1107 ↓ 725 625 | Manchester | 810 . 208p 505p ↑
+. 440p . 1130 ↓ 745 645 | ar Tullahoma {▲} lv | 750 . 145p 445p ↑
+---
+. . . . 1030 . . | ar Chattanooga, Tenn. {▲} lv | . . . . 315p
+
+[table 6814] Nashville-Lebanon
+at: 0.04 0.61 0.97 0.71
+date: 6-16-48
+clock: Central Daylight Saving Time
+cols: 123 121 119 117 115 113 113@2 513 111 109 511 509 107 105 103 507 101 | 102 104 106 108 110 502 106@2 112 114 504 506 116 118 120 508 122 12
+days: Dly Dly Dly ExS ExS Sun ExS ExS ExS Dly Dly Dly Dly Dly Dly Dly Dly | ExS ExS ExS ExS ExS ExS Sun ExS Dly Dly Dly Dly ExS Dly Dly Dly Dly
+text: Run Numbers
+note 119 = Express (printed sideways in the column)
+note 107 = Express (printed sideways in the column)
+AM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM | ^ | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM
+1215 800p 540p 530p 530p 530p 520p 445p 430p 330p 315p 130p 1230p 1215p 950 730 645 | lv Nashville, Tenn. {▲} ar | 635 645 730 730 740 820 900 855 1030 1100 100p 120p 300p 410p 555p 650p 1045p
+1227 815p ↓ 545p 545p 545p 535p 500p 445p 345p 330p 145p ↓ 1230p 1005 745 700 | Donelson | 620 630 715 715 725 805 845 840 1015 1040 1245p 105p 245p 355p 540p 633p 1033p
+1234 824p - ↓ 555p 554p 544p 510p 455p 355p 340p 155p - 1240p 1015 755 710 | Old Hickory Jct. | 611 ↑ 705 705 715 756 835 830 1005 1032 1235p 1255p 235p 345p 532p 625p 1026p
+1246 836p - ↓ 608p 606p 558p 523p 508p 408p 353p 208p - 1253p 1028 808 723 | Mt. Juliet Rd. | 600 ↑ 650 650 702 745 824 817 952 1020 1220p 1242p 220p 332p 520p 613p 1015p
+↓ ↓ - 630p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ - ↓ ↓ ↓ ↓ | Gladeville | ↑ 545 ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ - . ↓ 611p 601p ↓ ↓ ↓ ↓ ↓ - ↓ ↓ ↓ ↓ | Mt. Juliet | ↑ . 645 ↑ ↑ ↑ 820 ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑
+105 855p 630p . 630p 640p 630p 545p 530p 430p 415p 230p 120p 115p 1050 830 745 | ar Lebanon, Tenn. {▲} lv | 540 . 620 630 640 725 755 755 930 1000 1200p 1220p 200p 310p 500p 555p 955p
+
+[table 6814A] Nashville-Gallatin
+at: 0.04 0.71 0.97 0.80
+date: 6-16-48
+clock: Central Daylight Saving Time
+cols: 229 229@2 227 225 223 217 221 219 217@2 215 213 211 209 207 205 203 201 | 202 204 206 208 210 212 208@2 214 212@2 216 218 220 206@2 222 224 226 228 230
+days: Sun ■ Dly Dly ExS Sun ExS Dly ExS Dly ExS Dly ExS Dly ExS Dly ExS | ExS Dly ExS ExS ExS ExS Sun ExS Sun Dly Dly ExS Sun ExS Dly Dly Dly ExS
+text: Run Numbers
+AM PM PM PM PM PM PM PM PM PM PM PM AM AM AM AM AM | ^ | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM
+1201 800p 545p 520p 445p 430p 430p 405p 315p 245p 145p 1230p 1130 1000 830 715 550 | lv Nashville, Tenn. {▲} ar | 640 720 735 740 815 900 930 1025 1025 1105 1215p 240p 240p 350p 500p 530p 600p 700p
+1220 820p 605p 540p 505p 450p 450p 425p 335p 305p 205p 1250p 1150 1020 850 735 610 | Madison | 620 700 715 720 755 840 910 1005 1005 1045 1155 220p 220p 330p 440p 510p 540p 640p
+1234 832p 620p 555p 520p 505p 505p 440p 350p 320p 219p 105p 1204p 1035 905 750 625 | Hendersonville | 605 645 700 705 740 825 855 950 950 1030 1140 205p 205p 315p 425p 455p 525p 630p
+1242 840p 630p 605p 530p 515p 515p 450p 400p 329p 227p 114p 1212p 1044 914 759 634 | Saundersville | 555 635 650 655 730 815 845 940 940 1020 1130 155p 155p 305p 415p 445p 515p 615p
+1255 855p 645p 620p 545p 530p 530p 505p 415p 345p 240p 130p 1225p 1100 930 815 650 | ar Gallatin, Tenn. {▲} lv | 540 620 635 640 715 800 830 925 925 1005 1115 140p 140p 250p 400p 430p 500p 600p
