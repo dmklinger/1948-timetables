@@ -160,8 +160,8 @@ def resolve(names,mode,no,pr=None,sure=None):
 BIG={key(x) for x in 'Chicago,New York,Los Angeles,Denver,Philadelphia,Pittsburgh,Detroit,St. Louis,Cleveland,Boston,San Francisco,Baltimore,Cincinnati,Minneapolis,Milwaukee,New Orleans,Seattle,Dallas,Houston,San Antonio,Fort Worth,Omaha,Indianapolis,Los Angeles,Memphis,Atlanta,Buffalo,Toronto,Montreal,Kansas City,Salt Lake City,Oklahoma City,Tulsa,Oakland,Sacramento,Spokane,Tacoma,Birmingham,Chattanooga,Knoxville'.split(',')}
 PRIOR={}
 OPW=re.compile(r'(?i)coach|\blines?\b|stages?\b|trailways|greyhound|\bbus|transit|transport|\binc\b|\bltd|system|railway|company|\bco\b')
-STATE=r'(?:N\. ?[YJHCD]\.?|S\. ?[CD]\.?|W\. ?Va\.?|R\. ?I\.?|New (?:York|Jersey)|West Virginia|Pa\.?|Mass\.?|Ont\.?|Ill\.?|Ia\.?|Iowa|Mo\.?|Ark\.?|Wis(?:\.|consin)?|Oregon|Kansas|Ohio|Kans?\.?|Tex(?:\.|as)?)'
-ADDRESS=[re.compile(r) for r in (r'\s*\([^()]*(?:\d{2,}[^()]*,|Owner|Prop\.|President|Mgr)[^()]*\)',r'[,;.]\s+(?:R\. ?F\. ?D\.|\d{2,}½? (?!Bus|Island)).*$',r'[,;.]\s+[^,;()]+, (?:Owner|President|Pres\.|Prop\.|(?:Gen\. |Traffic )?(?:Mgr\.|Manager))(?!\w).*$',r', [A-Z][\w .]+, '+STATE+r'$')]
+STATE=r'(?:N\. ?[YJHCD]\.?|S\. ?[CD]\.?|W\. ?Va\.?|R\. ?I\.?|New (?:York|Jersey)|West Virginia|Pa\.?|Mass\.?|Ont\.?|Ill\.?|Ia\.?|Iowa|Mo\.?|Ark\.?|Wis(?:\.|consin)?|Oregon|Kansas|Ohio|Kans?\.?|Tex(?:\.|as)?|Missouri|Nebr\.?|[NS]\. ?Dak\.?)'
+ADDRESS=[re.compile(r) for r in (r'\s*\([^()]*(?:\d{2,}[^()]*,|Owner|Prop\.|President|Mgr|Manager)[^()]*\)',r"\s*\((?:[^()]+, )?[A-Z][\w .']+, "+STATE+r'\)',r'[,;.]\s+(?:R\. ?F\. ?D\.|\d{2,}½? (?!Bus|Island)).*$',r'[,;.]\s+[^,;()]+, (?:Owner|President|Pres\.|Prop\.|(?:Gen\. |Traffic )?(?:Mgr\.|Manager))(?!\w).*$',r', [A-Z][\w .]+, '+STATE+r'$')]
 def no_address(c):
     "'Cayuga Omnibus Corporation, 41 Osborne Street, Auburn, N.Y.', 'Route 80 Short Way; G. W. Horrell, Owner, Saltsburg, Pa.': the name alone"
     for _ in 1,2:
