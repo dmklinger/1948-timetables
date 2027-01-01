@@ -42,8 +42,8 @@ function links(x, a, b, leaves = []) {
   const v = net.tripOn(x, a, b); if (!v) return ''; const kind = kindOf(x).toLowerCase(), ends = [...new Set(leaves.filter(o => o.trip !== x).map(o => net.stopName(net.destination(o.trip))))].filter(l => l !== net.stopName(net.destination(x))), branches = net.branches(v);
   return `<div class="acts">${b && net.tripsOn(x, a, b).length > 1 ? '' : tripLink(v, `Page of ${v.title ? 'the ' + esc(v.title) : 'this ' + kind}`)}${branches ? `<span class="opt">${branches} branch${branches > 1 ? 'es' : ''}</span>` : ''}${sources(x)}</div>${ends.length ? `<p class="sub">Leaves together with ${net.isTrain(x) ? 'cars' : 'buses'} to ${ends.slice(0, 8).map(esc).join(', ')}</p>` : ''}`;
 }
-/** One departure: the train from here on. */
-export function openDeparture(el, { trip, call, also }) { el.innerHTML = links(trip, call, undefined, also) + canvas(net.drawRun(trip, call), { from: call, to: net.start[trip + 1] }); draw(el); }
+/** One departure: the train from here on; where a bus goes to it, the bus before it. */
+export function openDeparture(el, { trip, call, also, feed }) { el.innerHTML = (feed ? `<h2>${about({ trip: feed.bus, from: feed.from, to: feed.to })}</h2>${links(feed.bus, feed.from, feed.to)}${canvas(net.drawRun(feed.bus, feed.from, feed.to), { from: feed.from, to: feed.to })}<h2>${kindOf(trip, call)} ${net.numberAt(trip, call)} from ${townLink(net.P[call])}, ${clock(net.T[call])}</h2>` : '') + links(trip, call, undefined, also) + canvas(net.drawRun(trip, call), { from: call, to: net.start[trip + 1] }); draw(el); }
 /** One journey: every ride, and the changes between them. */
 export function openJourney(el, j) {
   const at = (a, b) => { const p = station(a), q = station(b); return !p && !q ? '' : net.stn[a] === net.stn[b] ? ` Both use ${p}.` : `${p ? ` Arrives at ${p}.` : ''}${q ? ` Leaves from ${q}.` : ''}`; };

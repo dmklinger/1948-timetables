@@ -81,7 +81,7 @@ export const nameLink = (x, a, b) => { const v = net.tripOn(x, a, b); return v?.
 /** What one rides between two lines of a run: its number, name and company; where its cars go on in other trains each of those in turn, by its own number and with its own page, those of one name together. */
 export const ridden = (x, a, b) => {
   const l = net.tripsOn(x, a, b); if (l.length < 2) return [numbered(x, net.numberAt(x, a), a), nameLink(x, a, b), tables.firmsBetween(a, b).slice(0, 3).map(company).join(', ')].filter(Boolean).join(', ');
-  const by = []; for (const { v } of l) { const f = net.ownerOf(v), no = net.numberOf(v), one = swatch(f) + tripLink(v, esc([f ? brief(f) : 'Unknown operator', no].filter(Boolean).join(' '))); if (by.length && by.at(-1).title === v.title) by.at(-1).l.push(one); else by.push({ title: v.title, l: [one] }); }
+  const by = []; for (const v of new Set(l.map(o => o.v))) { const f = net.ownerOf(v), no = net.numberOf(v), one = swatch(f) + tripLink(v, esc([f ? brief(f) : 'Unknown operator', no].filter(Boolean).join(' '))); if (by.length && by.at(-1).title === v.title) by.at(-1).l.push(one); else by.push({ title: v.title, l: [one] }); }
   return `${numbered(x, '', a)} ${by.map(o => `${o.title ? esc(o.title) + ' ' : ''}${o.l.join(', ')}`).join(', ')}`;
 };
 /** The short name of a company, for wherever it stands beside a train or a timetable: Milw, Burl, IGL. The key of the page (firmKey) says what it means. */

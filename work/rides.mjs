@@ -1,0 +1,4 @@
+// how often the trains of one run change, and change back: DATA=work/data_u1 node work/rides.mjs
+import fs from 'fs'; const root = new URL('../', import.meta.url), dir = (process.env.DATA || 'docs/data') + '/', D = f => JSON.parse(fs.readFileSync(new URL(dir + f + '.json', root), 'utf8')), { Network } = await import(new URL('docs/network.js', root)), n = new Network(D('places'), D('network'), D('runs'));
+let back = 0, parts = 0, all = 0; const see = []; for (const v of n.services) for (const x of v.runs) { const l = n.tripsOn(x, n.start[x], n.start[x + 1] - 1), k = l.length - new Set(l.map(o => o.v)).size; all++; parts += l.length; if (k) { back++; see.push([k, `${n.address(v)}: ${l.map(o => n.address(o.v)).join(' > ')}`]); } }
+console.log(all, 'runs', parts, 'parts', back, 'that change back'); for (const [k, s] of see.sort((a, b) => b[0] - a[0]).slice(0, 12)) console.log(k, s.slice(0, 260));
