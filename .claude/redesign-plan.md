@@ -12,6 +12,9 @@ The user's rules, word for word, are in the memory note timetables-trip-redesign
 
 Old site data of the last good build stays in docs/data in git until a build with the new trips passes.
 
+7. **One file with all the words of the site** (user, 2027-01-01): "building the site so that there is a localization file that lets me customize all the text, fix up odd wordings, etc. this should also include the abbreviations, so I can tweak them, commit, and see my changes reflected". So: one plain file in docs/, read by the page itself, with every sentence, label, heading, button and note, and the short and full names of the companies; no rebuild needed after an edit, and no rebuild may overwrite it. Sentences with gaps use named ones ({town}, {train}), singular and plural apart. What the build writes as finished text today (notes, guesses, misprints, abbreviations in sections.json) must come from it too, or be stored as key and values. A check: every key used exists, none is unused, every gap is filled; a broken or missing entry falls back to the built-in wording and never breaks the page. Best after points 1-4, whose wording still changes; new text from now on is written so that it is easy to move there.
+   And on returns (point 3): where a pair goes by different lines, say so: "Goes out by Milwaukee and comes back by Janesville and Beloit" (Capitol 400, Nos. 155 and 500, C&NW), instead of a list of towns. A lopsided pair is a question to check against the page, not a fault.
+
 ## State
 
 **2027-01-01, 9:50 (written for whoever goes on):**
