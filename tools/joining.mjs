@@ -188,6 +188,22 @@ export class Joiner extends Network {
     }
     // a few miles at an end where two companies run side by side belong to the one that goes on: Miami, Hollywood, Fort Lauderdale, then the Seaboard inland. So does the way into a city over the tracks of another one: St. Louis, Tower Grove, then the Frisco
     for (const e of [0, 1]) { const n = v.length, z = e ? own.findLastIndex(o => o !== own[n - 1]) : own.findIndex(o => o !== own[0]); if (z < 0) continue; const [a, b] = e ? [z, n - 1] : [0, z - 1], o = own[z]; if (this.miles(v[a].p, v[b].p) < 60 && hops.slice(a, e ? b : b + 1).every(m => m.get(o) > 0) || train && printers.has(o) && this.miles(v[a + e].p, v[b].p) < 15 && b - a < 4) for (let i = a; i <= b; i++) own[i] = o; }
+    // One train, one company (the user's rule): over the tracks of another one that has the train in none of its tables it is still a train of the company beside it that prints it there, in a full table: the National Limited of the Baltimore & Ohio over the Jersey Central and the Reading, the Santa Fe over the hill to Bakersfield
+    if (train && !this.by_tracks && new Set(own).size > 1) {
+      const index = this.minuteIndex(v[0].x).printed, cols = v.map(q => new Set([q.arr, q.dep].filter(t => t !== undefined).flatMap(t => index.get(q.p * DAY + mod(t)) || []).map(c => this.tripOf[c]))), says = v.map((q, i) => { const out = new Map(); if (i) for (const x of cols[i]) if (cols[i - 1].has(x)) { const o = this.operator(x), full = !(this.tables[this.tableOf[x]][5] & 3) && this.conf[x] < 2; out.set(o, out.get(o) || full); } return out; });
+      for (let k = 0; k < 20; k++) {
+        const runs = []; own.forEach((o, i) => runs.length && runs.at(-1).o === o ? runs.at(-1).z = i : runs.push({ o, a: i, z: i })); let done = true; for (const [j, r] of runs.entries()) {
+          // the hops from its first stop to the first of the next company
+          const hops = Array.from({ length: Math.min(r.z + 1, v.length - 1) - r.a }, (_, i) => r.a + i + 1), mi = i => (this.miles(v[i - 1].p, v[i].p) || 0) + .1, way = l => l.reduce((m, i) => m + mi(i), 0), all = way(hops); if (!hops.length || all > 250 || way(hops.filter(i => says[i].has(r.o))) > .1 * all) continue;
+          // it has it under the same number or name, be it some minutes beside it: the Miamian of the Coast Line is a train of the Richmond, Fredericksburg & Potomac north of Richmond
+          const near = q => [q.arr, q.dep].filter(t => t !== undefined).flatMap(t => Array.from({ length: 25 }, (_, d) => index.get(q.p * DAY + mod(t + d - 12)) || []).flat()).map(c => this.tripOf[c]).filter(x => this.operator(x) === r.o), known = new Set([...cols[r.a], ...hops.flatMap(i => [...cols[i]])].flatMap(x => [...this.figures(x).map(String), this.title(x)]).filter(Boolean)), on = new Map(); for (const i of [r.a, ...hops]) for (const x of new Set(near(v[i]))) on.set(x, (on.get(x) || 0) + 1);
+          if ([...on].some(([x, k]) => k > 1 && [...this.figures(x).map(String), this.title(x)].some(f => f && known.has(f)))) continue;
+          if (/^(Richmond, Fred|Nashville, Chatt)/.test(r.o) && all > 50) continue;      // a railroad between two others, which print its trains as far as they go: nobody runs over it but with its engines
+          const to = [runs[j - 1], runs[j + 1]].filter(Boolean).map(b => [way(hops.filter(i => says[i].get(b.o))), b.o]).sort((a, b) => b[0] - a[0])[0]; if (to && to[0] >= .6 * all) { for (let i = r.a; i <= r.z; i++) own[i] = to[1]; done = false; break; }
+        }
+        if (done) break;
+      }
+    }
     return own;
   }
   /**

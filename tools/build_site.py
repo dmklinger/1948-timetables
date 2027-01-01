@@ -1226,6 +1226,7 @@ def main():
     for x in keep: x['op']=firm_of[x['t']]['firm']
     for x in keep: x['aside']=x['op']==firms.TUBES or bool(A[x['t']][0].get('aside')); x['line']=x['aside'] or A[x['t']][0]['id'].endswith('l')      # what only meets the train in whose column it stands (mend.tubes); the railroad is printed over these columns
     firm_of.update({t:dict(firm=o) for t,o in coaches.apart(keep,A,key,kk,miles,R/'tools/crossings.txt').items()}); cnt=Counter(k for x in keep for k in {kk(c[1]) for c in x['q'] if isinstance(c[1],tuple)}); pid={k:i for i,k in enumerate(k for k in pid if k in cnt)}; lap('buses of the trains'); agree.forked(keep); agree.beside(keep); agree.fetched(keep); SEEN=agree.look(keep,{t:int(a[1]) for t,a in (A.items() if isinstance(A,dict) else enumerate(A))}); lap('tables compared')
+    if os.environ.get('SAVE3'): pickle.dump((keep,grp),open(os.environ['SAVE3'],'wb'),5); sys.exit()      # work/name_try.py tries the naming by itself
     trains.name(keep,kk,miles,R/'work/names.json'); agree.number(SEEN,keep)
     for x in keep:      # the kind of a train that is a part of the column
         if (k:=A[x['t']][0].get('kinds')) and x['m']=='train':

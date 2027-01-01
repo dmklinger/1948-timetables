@@ -1,6 +1,6 @@
 """From the read pages to the finished site, and then every check:  python tools/rebuild.py            (about twelve minutes)
 With PROFILE=1 it also writes down where the joining spends its time (work/log/join.cpuprofile).
-Only the later steps:  python tools/rebuild.py --from build      steps: finalize, baseline (transcripts/pages to tokens), parse (tokens to trips), publish, build, cars, join, trips, sections, stamp, check
+Only the later steps:  python tools/rebuild.py --from build      steps: finalize, baseline (transcripts/pages to tokens), parse (tokens to trips), names (the railroads' lists of named trains), publish, build, cars, join, trips, sections, stamp, check
 The step before these, reading the scans (run_all, hlines, bold, marks, centre, readcells, names, headnums), takes hours and is needed only for new scans."""
 import os,subprocess,sys,time
 from pathlib import Path
@@ -13,7 +13,7 @@ def limited(c,most,**kw):
         subprocess.run(['taskkill','/T','/F','/PID',str(p.pid)],capture_output=True) if os.name=='nt' else p.kill()      # with what it has started itself
         out,_=p.communicate(); out+=f'\nSTOPPED after {most//60} minutes: it seems to be caught in a loop (node work/where.mjs PID tells where, while it runs)\n'.encode()
     return subprocess.CompletedProcess(c,p.returncode,out)
-STEPS=[('finalize',[PY,'tools/finalize.py']),('baseline',[PY,'tools/baseline.py']),('parse',[PY,'tools/parse.py']),('publish',[PY,'tools/publish.py']),('build',[PY,'tools/build_site.py']),('cars',[PY,'tools/cars.py']),('join',['node','--max-semi-space-size=128',*(['--cpu-prof','--cpu-prof-dir=work/log','--cpu-prof-name=join.cpuprofile'] if os.environ.get('PROFILE') else []),'tools/join_runs.mjs']),('trips',['node','--max-semi-space-size=128','tools/share_runs.mjs']),('sections',['node','tools/sections.mjs']),('stamp',['node','tools/stamp.mjs']),('check',['node','tools/check.mjs'])]
+STEPS=[('finalize',[PY,'tools/finalize.py']),('baseline',[PY,'tools/baseline.py']),('parse',[PY,'tools/parse.py']),('names',[PY,'tools/train_list.py']),('publish',[PY,'tools/publish.py']),('build',[PY,'tools/build_site.py']),('cars',[PY,'tools/cars.py']),('join',['node','--max-semi-space-size=128',*(['--cpu-prof','--cpu-prof-dir=work/log','--cpu-prof-name=join.cpuprofile'] if os.environ.get('PROFILE') else []),'tools/join_runs.mjs']),('trips',['node','--max-semi-space-size=128','tools/share_runs.mjs']),('sections',['node','tools/sections.mjs']),('stamp',['node','tools/stamp.mjs']),('check',['node','tools/check.mjs'])]
 if __name__=='__main__':
     names=[n for n,_ in STEPS]
     if len(sys.argv)>1 and '--from' not in sys.argv: sys.exit('usage: python tools/rebuild.py [--from '+'|'.join(names)+']')      # anything else must not start a rebuild

@@ -865,17 +865,21 @@ class Trains:
 
 FORKS=defaultdict(list)      # railroad -> [(the towns of its one line to a junction, those of the other)]
 for l in open(Path(__file__).with_name('forks.txt'),encoding='utf8'):
-    if '=' in l and l[0]!='#': o,r=l.strip().split(' = '); FORKS[o].append(tuple({tuple(t.rsplit(', ',1)) for t in w.split('; ')} for w in r.split(' | ')))
+    if '=' in l and l[0]!='#': o,r=re.split(' =+ ',l.strip()); FORKS[o].append((*({tuple(t.rsplit(', ',1)) for t in w.split('; ')} for w in r.split(' | ')),' == ' in l))
 def two_lines(keep):
     "A column with the towns of both lines to a junction (forks.txt) is two: that of the train, with more of them, and one from the junction to the other terminal, or from there"
     town=lambda c:c[1][:2] if isinstance(c[1],tuple) else c[1]; own=max(x['i'] for x in keep); n=0
     for x in list(keep):
-        for sides in FORKS.get(x['op'],()) if x['m']=='train' else ():
+        for *sides,first in FORKS.get(x['op'],()) if x['m']=='train' else ():
             q=x['q']; on=[[k for k,c in enumerate(q) if town(c) in w] for w in sides]
             if not all(on): continue
-            on.sort(key=len); off=set(on[0]); lo,hi=min(on[0]+on[1]),max(on[0]+on[1]); at=hi+1 if len(q)-1-hi>lo else lo-1      # the junction: on the side where the train has more of its way
+            if first: on.reverse()      # == in forks.txt: the train always has the first of the two
+            else: on.sort(key=len)
+            off=set(on[0]); lo,hi=min(on[0]+on[1]),max(on[0]+on[1]); at=hi+1 if len(q)-1-hi>lo else lo-1      # the junction: on the side where the train has more of its way
             if at<0: continue
-            way=sorted(off|{at}); own+=1; n+=1; keep.append({**x,'i':own,'q':[list(q[i]) for i in way]}); x['q']=[c for i,c in enumerate(q) if i not in off]
+            way=sorted(off|{at}); own+=1; n+=1; keep.append({**x,'i':own,'q':[list(q[i]) for i in way]})
+            if first and at in range(len(q)) and 0<=(k:=at+(1 if at>lo else -1))<len(q) and k not in off and town(q[k])==town(q[at]): off.add(at)      # when the other train comes to the junction is not when this one does
+            x['q']=[c for i,c in enumerate(q) if i not in off]
     print('columns with two lines to one junction',n)
 def forked(keep):
     """Two ways under one number, printed one below the other: from Jersey City Terminal at 12:12 by Bayonne, and from Jackson Avenue at 11:56 by Newark, to Elizabethport at 12:30. Where a column goes back in time, in a state with one clock, the lines on both sides that it cannot reach in turn are

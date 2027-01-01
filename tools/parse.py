@@ -47,6 +47,11 @@ def feeders(rows):
             k=j+1 if end else i-1
             if j>i and 0<=k<len(B) and not any(map(road,B[k][0])) and town(B[k][0][0 if end else -1])==town(B[i][0][end]): of|={r['line']:(n,B[n][1]) for n in range(i,j+1) for r in B[n][0]}
             i=j+1
+    # 'Princeton Junc. 6:13, Princeton 6:19, Princeton 5:59, Princeton Junc. 6:05' between two lines, and the train from Princeton Jn. 6:11 to Trenton 6:22: the shuttle to the town beside its junction
+    short=lambda r:re.sub(r'(junction|junct?|jn|jc|jct)$','',town(r)); at_jn=lambda r:short(r)!=town(r)
+    for n in range(1,len(B)-1):
+        b=B[n][0]; own={short(r) for r in b}
+        if len(own)==1 and not B[n][1] and sum(not at_jn(r) for r in b)>1 and at_jn(B[n-1][0][-1] if short(B[n-1][0][-1]) in own else B[n+1][0][0]) and {short(B[n-1][0][-1]),short(B[n+1][0][0])}&own: of|={r['line']:(n,None,next(o['line'] for o in (B[n-1][0][-1],B[n+1][0][0]) if short(o) in own)) for r in b if r['line'] not in of}
     return of
 TRAIN=re.compile(r'(?i)\bby connecting train')
 def aside_rows(L,info,means=lambda s:{}):
@@ -347,7 +352,19 @@ def table(P,t,i,far):
         return [a for key in ('all',f'#{c+1}',h if n==1 else None,f'{h}@{n}') if key and key!='-' for a in about.get(key,()) if a['what']==k]
     if t['layout']=='across': return base|dict(trips=across(t,means,of),stops=[c['head'] for c in t['columns'][1:]])
     if t['layout']=='departures': base['departures']=True
+    coach=False      # 'Motor Coach (see Note ◆)' on a line of its own, without a time: the street corners below it, down to the next rule or to the station, are where the bus stops
+    for r in t['rows']:
+        if r['type']!='stop':
+            own_=r['type']=='marks' and bool(re.search(r'(?i)motor coach\W*$',r.get('text') or r.get('middle') or '')); coach=own_ or coach and r['type'] not in('rule','head')
+            if own_: r['another']=True
+            continue
+        n_=r['stop']['name'].lstrip('^ ')
+        if re.match(r'(?i)motor coach(es)?\b',n_) and not any(x['t']=='time' for x in r.get('cells',[])): coach=True
+        elif coach and re.search(r'(?i)ferry|^Jersey City',n_): coach=False
+        elif coach and not busrow(r): r['stop']['name']+=' {Motor Coach}'
     rows=t['rows']=depots(t['rows'],P['page']); city=cities(rows); by=None; info={}; stack=[]; words=[]; route=stretch=0; block=None; zone=before=None
+    two_=len(set(re.findall(r'\b([ECMPA])(?:entral|astern|ountain|acific|tlantic|\.?T\b)',H.get('clock') or '')))>1      # 'Eastern (ET); Central (CT) where marked': Wartburg (ET) 9:49, Sunbright 9:12
+    turns=[r['line'] for r in rows if r.get('stop') and (w:=re.sub(r'^\W+|\W+$','',re.split(r'[,({▲]',r['stop']['name'].lstrip('▲ '))[0])) and re.search(rf"(?i)(?<!\w){re.escape(w)}(?!\w)",H['clock'])] if len(set(re.findall(r'Eastern|Central|Mountain|Pacific|Atlantic',H.get('clock') or '')))>1 else []      # 'Eastern to Edgerton; Central from Butler': the towns where the clock is turned
     for r in rows:      # what holds for each row: the brace it is in, the block it belongs to, the clock
         stretch+=r['type'] in('rule','block','close')
         if r['type']=='open': by=group(r['text'],P,t); stack.append(by); words.append(r['text']); route+=not re.match(r'(?i)\W*(?:narrow gauge|through|main) ',r['text'] or '')
@@ -355,7 +372,7 @@ def table(P,t,i,far):
         elif r['type']=='block': block=re.sub(r'(?i)^via ','',r['text'])
         if r['type'] in('text','marks','block') and (z:=zone_line(r.get('text'))): zone=z
         if r.get('stop'): zone=zone_after(zone,r,before); before=(plain_town(r['stop']['name']),clocks.of(r['stop']['name']))
-        if r['type']=='text' and re.search(r'(?i)\broute \d',r['text']): route+=1      # 'Route 2.': another coach than the one of Route 1 above it
+        if r.get('another') or r['type']=='text' and re.search(r'(?i)\broute \d',r['text']): route+=1      # 'Route 2.': another coach than the one of Route 1 above it
         info[r['line']]=dict(said=words[-1] if words else None,route=route,by=by,block=block,zone=zone,stretch=stretch,group=city.get(r['line']))
     sea=over_sea(rows); feed=feeders(rows)
     other=apart(rows,means,{c for c,x in enumerate(t['columns']) if x.get('side')=='right'})
@@ -383,6 +400,7 @@ def table(P,t,i,far):
         whole=lambda n:number if number and '-' in number and n!=number and set(n.split('-'))<=set(number.split('@')[0].split('-')) else n      # a column headed 55-53, and [53] where the train takes its second number: one train, not two
         ahead=[whole(x['text']) for r,x in L if x and x['t']=='head' and not(r['type']=='stop' and inside(x))] if up else []
         if up and ahead: num=ahead.pop(0)
+        lines_=[(r['line'],x['min']) for r,x in L if x and x['t']=='time' and r['type']=='stop']; runs_=lambda k:(z:=[i for i,(l,_) in enumerate(lines_) if len(feed.get(l,()))>2 and feed[l][0]==k]) and all((b[1]-a_[1])%1440<=900 for a_,b in zip(lines_[max(0,z[0]-1):z[-1]+1],lines_[max(0,z[0]-1)+1:z[-1]+2])); through_={v[0] for v in feed.values() if len(v)>2 and runs_(v[0])}      # Beckley Junction 3:33, Beckley 3:45 and 4:10, Mabscott 4:18: the train itself goes into the town and out again
         off_way=aside_rows(L,info,means) if t['layout']!='departures' and not col_by and not('rail_0'<=P['page']<'rail_0080') else set()      # not in the timetables of the air
         first_=beyond(L,col['side']=='right',means,kind,number__(col['head'])[0]) if t['layout']!='departures' and not col_by else None; parts_=(number__(col['head'])[0] or '').split('-'); parts_=parts_ if len(parts_)==2 and all(map(str.isdigit,parts_)) and abs(int(parts_[0])-int(parts_[1]))>1 else []      # 351-352 is one train with two numbers
         for r,x in L:
@@ -439,14 +457,14 @@ def table(P,t,i,far):
             if way: q['by']=way
             if halves and x.get('split') and x['split'][0]=='dots': spare.append((q,next(iter(ms),{}))); continue
             own_=next((m['days'] for m in ms if m.get('days')),None); start=cur is None
-            fd=None if way else feed.get(r['line']); k_=link or ('bus' if way in('bus','ship','air') else None) or fd; last=lasts.get(k_)      # the bus from Lowell to Worcester stands between Lowell and Boston, and its times say nothing of the train
+            fd=None if way or feed.get(r['line'],(None,))[0] in through_ else feed.get(r['line']); k_=link or ('bus' if way in('bus','ship','air') else None) or fd; last=lasts.get(k_)      # the bus from Lowell to Worcester stands between Lowell and Boston, and its times say nothing of the train
             back=last is not None and (x['min']-last)%1440>900 and t['layout']!='departures'
-            here=(plain_town(r['stop']['name']),clocks.of(r['stop']['name']) or clocks.of(f"({info[r['line']]['zone'] or ''} time)"))
-            if back and (last-x['min'])%1440<=125 and prior and (prior[0]==here[0] or here[1] and prior[1]!=here[1] and (prior[1] or not over_road)): back=False      # North Platte (C. T.) 7:01, North Platte (M. T.) 6:02, or a line '(Central time.)' between Lima 4:24 and Decatur 4:15: the clock is set back, not the train
+            here=(plain_town(r['stop']['name']),clocks.of(r['stop']['name']) or next((z for m in r['stop'].get('marks') or () if re.fullmatch(r'[ECMPA]\.?[SD]?\.?T\.?',m) and (z:=clocks.of(f'({m})'))),None) or clocks.of(f"({info[r['line']]['zone'] or ''} time)"),r['line'])
+            if back and (last-x['min'])%1440<=125 and prior and (prior[0]==here[0] or here[1] and prior[1]!=here[1] and (prior[1] or not over_road) or (last-x['min'])%1440<60 and (any(min(prior[2],r['line'])<=l<=max(prior[2],r['line']) for l in turns) or two_ and prior[1]!=here[1])): back=False      # North Platte (C. T.) 7:01, North Platte (M. T.) 6:02, or a line '(Central time.)' between Lima 4:24 and Decatur 4:15: the clock is set back, not the train
             # Denver 9:25 | (D. & R. G. W. R.R.) Denver 2:00: who waits three hours for what stands behind a line has another train before them
             if cur is not None and ruled and way=='bus'==cur['by'] and any(cur['segs']) and here[0]==plain_town(cur['segs'][0][0]['stop']) and len({plain_town(q_['stop']) for g_ in cur['segs'] for q_ in g_})>1: fresh=True      # Salinas 5:50, Pacific Grove 6:50 | Salinas 7:00, Santa Cruz 8:50: two buses
-            waits=cur is not None and ruled and (road or own_) and num and not(way or link or cur['by'] or cur['link']) and prior and prior[0]==here[0] and 180<=(x['min']-last)%1440<=900 and t['layout']!='departures'
-            if fd: back=False      # New York 7:30 PM, St. Louis 3:55 PM: twenty hours, and one train
+            waits=cur is not None and last is not None and ruled and (road or own_) and num and not(way or link or cur['by'] or cur['link']) and prior and prior[0]==here[0] and 180<=(x['min']-last)%1440<=900 and t['layout']!='departures'
+            if fd: back=len(fd)>2 and last is not None and (x['min']-last)%1440>900      # New York 7:30 PM, St. Louis 3:55 PM: twenty hours, and one train
             prior=here; road=over_road=False
             same=cur is not None and cur['by'] in(way,None if way=='ferry' else way) and cur['link']==link and cur['number']==num and cur['feed']==fd and (cur['mark']==mark or way=='ferry') and not back and not fresh and not waits and not(way=='bus' and cur['route']!=info[r['line']]['route'])
             # a block between two lines is over, and the train goes on from the town where it had come in: Bethlehem 9:58 | Philadelphia 8:05, Jenkintown 8:25 | Bethlehem 10:07
@@ -481,6 +499,24 @@ def table(P,t,i,far):
                 elif L_ and first_[0] in L_:
                     p['back']=False
                     if len(parts_)==2: p['number']=parts_[1]
+        for p in pieces:      # Flemington Junction 9:05 | Flemington 9:12, Flemington 8:55 |: two shuttles, each from or to the junction, whose hour stands in the row of the train
+            if not(p['feed'] and len(p['feed'])>2) or sum(map(len,p['segs']))!=1: continue
+            q=next(q for g in p['segs'] for q in g); k=next((dict(k) for o in pieces if o is not p for g in o['segs'] for k in g if k['line']==p['feed'][2]),None)
+            if k: k['joint']=True; k.pop('type',None); m_=lambda c:int(c['time'][:2])*60+int(c['time'][3:]); p['segs']=[[q,k] if (m_(k)-m_(q))%1440<=(m_(q)-m_(k))%1440 else [k,q]]
+        for i_,p in enumerate(pieces):      # Duluth 8:20, Wilpen 11:18, and from Wilpen the rows are a bus: the one time at Wilpen is that of the train too
+            if not P['book'].startswith('Official Guide') or len([o for o in pieces if o['number']==p['number']])!=2 or not p['number'] or p['by'] or p['link'] or p['feed'] or sum(map(len,p['segs']))!=1: continue
+            for o,e in((pieces[i_+1] if i_+1<len(pieces) else None,0),(pieces[i_-1] if i_ else None,-1)):
+                if o and o['by']=='bus' and col_by!='bus' and not o['feed'] and o['number']==p['number'] and sum(map(len,o['segs']))>1:
+                    q=next(q for g in p['segs'] for q in g); k=dict([q_ for g in o['segs'] for q_ in g][e]); k['joint']=True; k.pop('type',None); k.pop('by',None); p['segs']=[[q,k] if e==0 else [k,q]]; break
+        for p in pieces:      # '◆ = Motor coach between New York (Times Square Bus Term.) and Susquehanna Transfer.', beside both of them: the one time at Times Square is that of a bus to the train, not of the train
+            if p['by'] or sum(map(len,p['segs']))!=1: continue
+            q=next(q for g in p['segs'] for q in g); r_=next((r for r in rows if r['line']==q['line']),None)
+            for z in (r_ and r_.get('stop') or {}).get('marks') or ():
+                if not any(x['sign']==z and re.match(r'(?i)(?:motor ?)?(?:coach|bus)\b[^.;]* between .+ and ',x['text']) for x in P['signs']+t['signs']): continue
+                far=[o for o in rows if o['line']!=q['line'] and z in ((o.get('stop') or {}).get('marks') or ())]; to=[dict(k) for o in pieces if o is not p for g in o['segs'] for k in g if any(k['line']==f['line'] for f in far)]
+                if len(far)==1 and to:
+                    for k in to[:1]: k['joint']=True; k.pop('type',None); p['segs']=[[q,k] if (k['line']>q['line'])!=bool(up) else [k,q]]; p['by']='bus'; p['number']=None
+                    break
         aside(pieces,info,t['title'])
         guest=lambda p:p['by'] in('bus','ship','air') and p['by']!=col_by      # what stands in the column of a train for its passengers
         main=[p for p in pieces if not p['by'] or p['by']==col_by]; first=None if headed_ else next((p for p in main if p['days']),None)
@@ -625,7 +661,7 @@ def page(name,far=Far()):
         if any(re.search(r'(?i)\bdaily,? (?:except|unless)(?: as| where)?(?: otherwise)? (?:noted|shown|indicated|specified)',v or '') for v in [t.get('title'),*(h['text'] for h in t['head']),*(a['text'] for a in t['about']),*(h['text'] for h in P['head'])]):
             for x in b['trips']:
                 if x['days'] is None: x['days']='daily'; x['days_from']='table'
-    doc=dict(mode='train' if book=='rail' else 'bus',guide='Official Guide of the Railways' if book=='rail' else 'Official Motor Coach Guide',issue='1948-04' if book=='rail' else '1948-07',pdf_page=int(name.split('_')[1]),sideways=False,masthead=' / '.join(headed(P,'company')),source='baseline',kinds=headed(P,'kind'),**said_of_clock(P),tables=[t for t in T if t['trips']])
+    doc=dict(mode='train' if book=='rail' else 'bus',guide='Official Guide of the Railways' if book=='rail' else 'Official Motor Coach Guide',issue='1948-04' if book=='rail' else '1948-07',pdf_page=int(name.split('_')[1]),**({'later':True} if any(re.search(r'(?i)for prior schedules?,? see page',h['text']) for h in P['head']) else {}),sideways=False,masthead=' / '.join(headed(P,'company')),source='baseline',kinds=headed(P,'kind'),**said_of_clock(P),tables=[t for t in T if t['trips']])
     have=Counter((t['line'],r['line'],c['raw']) for t in P['tables'] for r in t['rows'] if r['type'] in('stop','trip') for j,c in enumerate(r.get('cells',[])) if c['t']=='time' and not(r['type']=='trip' and j==0) for _ in range(1+len(c.get('also',())))); got=Counter((P['tables'][int(t['id'].rsplit('_',1)[1])]['line'],q['line'],q['printed']) for t in T for x in t['trips'] if not x.get('every') for s in x['segments'] for q in s if not q.get('again') and not q.get('joint'))
     return doc,have-got,got-have
 if __name__=='__main__':

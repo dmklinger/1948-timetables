@@ -12,7 +12,7 @@ from pathlib import Path
 import clocks,misprint; from printed_names import taken
 R=Path(__file__).resolve().parent.parent; IN=R/'data/parsed'
 def has(n): return (IN/f'{n}.json').exists() and not (n.startswith('rail') and int(n[5:9])<80)      # the pages of the airlines come with Step 2
-def names(): return {p.stem for p in IN.glob('*.json') if has(p.stem)}
+def names(): return {p.stem for p in IN.glob('*.json') if has(p.stem) and b'"later":true' not in p.read_bytes()[:400]}      # 'Schedules this page effective April 25; for prior schedules, see page 568.': the same trains at a later date, twice otherwise
 def large(P): return lambda n:P.key(n) in P.MAJ or P.key(n) in LARGE
 LARGE=set('richmond washington newark baltimore dallas houston cleveland cincinnati detroit indianapolis louisville memphis denver'.split())
 def known(P,b): return lambda n:(k:=P.key(P.split_state(P.wide(n))[0])) in P.BY[2]['bus' if b=='bus_' else 'rail'] or k in P.BY[2]['bus'] or k in P.BY[2]['rail']

@@ -191,368 +191,99 @@ def terminals(keep,kk,LIST={}):
             beyond+=[(x,tn) for x,c in l if id(x) not in have and (x['t'],x['no']) in gone and not {q for q,_ in c}&(near|core)]
     print(*[(x['tn'],x['no'],x['op'][:14],x['q'][0][1][0],x['q'][-1][1][0]) for x,_ in beyond],sep='\n') if os.environ.get('SHOW') else None; print('cut at the terminal',len(out),'and the other train itself',len(beyond),show.most_common(60)); return out,beyond,apart
 
+NAMES_={}
+def names_():
+    if not NAMES_: NAMES_.update((a.strip(),b.strip()) for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'train_names.txt'),encoding='utf8') if l.strip() and l[0]!='#' for a,b in [l.split(': ',1)])
+    return NAMES_
 def settle(keep,kk,miles,path):
-    LIST=json.load(open(path,encoding='utf8')) if path.exists() else {}; NN=LIST.get('numbers',{}); CARS=LIST.get('runs',{}); ELSE=LIST.get('other',{}); T=[x for x in keep if x['m']=='train']; vote=defaultdict(Counter)
+    """The pages are read by eye: a name that is printed over a column is the name of that train. Only what stands in the column of a train it meets, on another number or on none, does not have it.
+    A train without a name gets it from another table, where the same number of the same railroad is at the same towns at the same minutes, or from the railroad's own list (train_list.py), where the cars of that number run as this train does."""
+    LIST=json.load(open(path,encoding='utf8')) if path.exists() else {}; T=[x for x in keep if x['m']=='train']; FIX=names_()
+    nos=lambda x:frozenset(re.findall(NUM1,x['no'] or '')); flat=lru_cache(None)(lambda k:re.sub('^saint','st',k[0] if isinstance(k,tuple) else k))
+    for x in T: x['c']=[(kk(c[1]),c[0],c[1][2]) for c in x['q'] if isinstance(c[1],tuple)]; x['tn']=FIX.get(x['tn'],x['tn']); x['tn']=None if x['tn']=='-' else x['tn']
+    # two names over one column
+    plain_=Counter(x['tn'] for x in T if x['tn']); low={re.sub('[^a-z0-9]','',n.lower()):n for n in plain_}; two={}
+    def parts(n):
+        w=re.findall(r"[^\s;,/-]+",n); out=[]
+        def go(i,got):
+            if i==len(w): out.append(got); return
+            for j in range(len(w),i,-1):
+                v=w[i:j]; k=re.sub('[^a-z0-9]','',''.join(v[1:] if v[0]=='The' and len(v)>1 else v).lower())
+                if k in low and low[k]!=n: go(j,got+[low[k]])
+        go(0,[]); return max((o for o in out if len(o)>1),key=lambda o:-len(o),default=None)
+    for n in plain_:
+        if z:=parts(n): two[n]=z
+    at=defaultdict(list)      # (town, minute) -> trains with one name
     for x in T:
-        x['c']=[(kk(c[1]),c[0],c[1][2]) for c in x['q'] if isinstance(c[1],tuple)]
-        if x['no']=='17' and x['op'].startswith('Atchison') and x['tn'] in(None,'Chief'): x['tn']='Super Chief'      # only the second of its two printed lines was read; its twin 18 is whole
-        if x['tn']=='Washingtonian' and re.match('Chesapeake|Southern',x['op'] or ''): x['tn']='George Washington' if x['op'][0]=='C' else None      # only the word Washington was read
-        if x['tn']=='Kansas Cityan' and not (x['op'] or '').startswith('Atchison'): x['tn']='Kansas City-Florida Special' if re.fullmatch('10[56]',x['no'] or '') else None      # the city's name over a column
-        if x['tn']=='Illini' and not (x['op'] or '').startswith('Illinois') or (x['tn'] or '').endswith(' 400') and not (x['op'] or '').startswith('Chicago and North'): x['tn']=None      # only the word Illinois was read; the 400s are the North Western's
-        if x['tn'] and re.fullmatch(r'0+',x['no'] or ''): x['tn']=None      # a local printed lower down in the column
-    plain_names={x['tn'] for x in T if x['tn']}|set(NN.values())
-    for x in T:
-        if x['tn'] and x['tn'].startswith('New ') and x['tn'][4:] in plain_names: x['tn']=x['tn'][4:]      # the New Empire Builder, when it was new
-    # the list also says where the cars of a number run, Cincinnati to Boston for No. 16: a train of that number that calls at two such towns in that order is the one, the local No. 16 of another division is not
-    flat=lru_cache(None)(lambda k:re.sub('^saint','st',k[0] if isinstance(k,tuple) else k))
-    all_=lambda x:[v for v in re.findall(NUM,x['no'] or '') if v[0]!='0']; num=lambda n:'-'.join(str(int(v)) for v in str(n).split('-'))      # 304-400 is a number too: cars that go on with another train
-    def cars(x,n): return CARS.get(f"{x['op']}|{num(n)}",[])
-    spot=defaultdict(set); [spot[flat(k)].add((round(g[0],1),round(g[1],1))) for x in T for k,_,g in x['c'] if g]
-    def there_(x,l): w=[flat(k) for k,_,_ in x['c']]; return any(a in w and b in w and w.index(a)<len(w)-1-w[::-1].index(b) for a,b in l)
-    def listed_(x,n): return there_(x,cars(x,n))
-    def on_way(x,n):      # it lies between two such towns: from its first to its last town is no great detour
-        c=[g for _,_,g in x['c'] if g]; return bool(c) and any(miles(a,c[0])+miles(c[0],c[-1])+miles(c[-1],b)<=1.3*miles(a,b)+20 for p,q in cars(x,n) for a in spot.get(p,()) for b in spot.get(q,()) if miles(a,b)>30)
-    def strange(x,n):      # it runs somewhere else than those cars, or as another train of that number does, one without a name
-        return bool(cars(x,n)) and not listed_(x,n) and (there_(x,else_(x['op'],num(n))) or not on_way(x,n))
-    far_=lambda p,q:min((miles(a,b) for a in spot.get(p,()) for b in spot.get(q,())),default=None); els={}
-    def else_(op,n):      # San Antonio to Houston, listed under No. 6 without a name, lies on the way of its cars from El Paso to New Orleans: the same train
-        if (op,n) not in els: els[op,n]=[(a,b) for a,b in ELSE.get(f'{op}|{n}',[]) if not any((d:=far_(p,q)) and None not in (e:=(far_(p,a),far_(a,b),far_(b,q))) and sum(e)<=1.1*d+10 for p,q in CARS.get(f'{op}|{n}',[]))]
-        return els[op,n]
-    # 48 and 49 on the Pennsylvania, 25 and 26 on the New York Central: which of the two numbers is the higher, as the railroad's own list has it
-    odd_=defaultdict(Counter); [odd_[k.rsplit('|',1)[0]].update([(int(k.rsplit('|',1)[1])+1)%2]) for k,v in NN.items() if '-' not in k.rsplit('|',1)[1] and NN.get(f"{k.rsplit('|',1)[0]}|{int(k.rsplit('|',1)[1])+1}")==v]
-    even_=defaultdict(int,{o:c.most_common(1)[0][0] for o,c in odd_.items() if sum(c.values())>2})
-    by_name=defaultdict(list); [by_name[k.rsplit('|',1)[0],v].append(k) for k,v in NN.items()]
-    def mate(x,n):
-        """No. 22 is the Manhattan Limited from Chicago to New York: No. 23 from New York to Chicago has the name too. Not when the list has another name for it, or has it without one, or has another number for this way; not from New York to
-        Washington, where the numbers do not go in pairs; and a train called after the town it goes to, the Montrealer, is not the one that leaves from there"""
-        k=f"{x['op']}|"; n=int(n); u=k+str(n+1 if n%2!=even_[x['op']] else n-1); z=NN.get(u)
-        if not z or k+str(n) in NN or k+str(n) in ELSE: return None
-        at={flat(k):g for k,_,g in x['c'] if g}; back=[(b,a) for a,b in CARS.get(u,[]) if b[:6] not in re.sub('[^a-z]','',z.lower()) and a in at and b in at and miles(at[a],at[b])>220]
-        return z if there_(x,back) and not any(there_(x,CARS.get(o,[])) for o in by_name[x['op'],z]) else None
-    # a train of two railroads stands in the list of one of them: No. 193 of the Reading, New York to Harrisburg, in that of the Jersey Central
-    shared=defaultdict(list); [shared[k.rsplit('|',1)[1]].append((v,CARS.get(k,[]))) for k,v in NN.items() if '-' not in k.rsplit('|',1)[1] and int(k.rsplit('|',1)[1])>=100]
-    def says_(x,n):
-        k=f"{x['op']}|{num(n)}"
-        if '-' in n: return NN.get(k) if listed_(x,n) else None
-        if k in NN: return NN[k] if listed_(x,n) else None
-        z={v for v,l in shared[str(int(n))] if (flat(x['c'][0][0]),flat(x['c'][-1][0])) in map(tuple,l)} if k not in ELSE and not x['tn'] else (); return z.pop() if len(z)==1 else None if x['tn'] else mate(x,n)      # what the numbers would say against what is printed: No. 5 of the Lackawanna is the Chicagoan, but No. 6 the Lackawanna Limited
-    # a name printed over the column that the list gives to other numbers, not to this one: over No. 23 stand the Manhattan Limited and the Akronite, which takes its cars along; Rocket over No. 8 is short for the Rocky Mountain Rocket
-    def along_(x,with_):      # how much of its way it is with the other: a table of six towns may meet one of two only at both ends
-        c=[(k,g) for k,_,g in x['c'] if g]; m=[miles(a[1],b[1]) for a,b in zip(c,c[1:])]; i=[j for j,(k,_) in enumerate(c) if k in with_]; return sum(m[i[0]:i[-1]])/max(1,sum(m)) if i else 0
-    # Cleveland over a column is the town, not the Clevelander of another railroad, and Florida Special over No. 106 of the Frisco is what is left of Kansas City-Florida Special, two numbers that go together: a name that some list knows is believed
-    # over the numbers of that list, and where the train meets one of those; made from the name of a town, only there; else only until the railroad's own list has another name for the number
-    towns_in={re.sub('[^a-z]','',flat(k)) for x in T for k,_,_ in x['c']}; small=lambda v:re.sub('[^a-z]','',v.lower()); of_town=lambda v:any(small(v)[:-i] in towns_in and small(v)[-i:] in('n','r','er','an','ian','ite','itan') for i in (1,2,3,4))
-    tail=Counter(); short=defaultdict(Counter); [short[x['op'],int(x['no'])].update([x['tn']]) for x in T if x['tn'] and re.fullmatch('0*[1-9][0-9]*',x['no'] or '')]
-    for x in T:
-        if x['tn'] and not by_name[x['op'],x['tn']] and re.fullmatch('0*[1-9][0-9]*',x['no'] or ''):
-            z={v for d in (-1,0,1) for v in short[x['op'],int(x['no'])+d] if re.search('[ -]'+re.escape(x['tn'])+'$',v)}
-            if len(z)==1: tail[x['tn'],x['no']]+=1; x['tn']=z.pop()
-    any_=set(NN.values()); anywhere={(v,k.rsplit('|',1)[1]) for k,v in NN.items()}
-    def own_(x):      # its number in the list, or the one next to it, the way back; or in that of another railroad: the Vermonter keeps 303 and 304, the Tennessean 45 and 46
-        near={int(q)+d for k in by_name[x['op'],x['tn']] for q in k.rsplit('|',1)[1].split('-') for d in (-1,0,1)}; return any(int(n) in near or (x['tn'],n) in anywhere and (not of_town(x['tn']) or int(n)>=100 and len(all_(x))==1) for n in all_(x))
-    groups_=defaultdict(list); doubt=Counter()
-    for x in T:
-        if x['tn'] in any_ and x['c']: groups_[x['tn']].append(x)
-    for tn,g in groups_.items():
-        ok=[x for x in g if own_(x)]; rest=[x for x in g if not own_(x)]; seen_={(k,(m+d)%1440) for x in ok for k,m,_ in x['c'] for d in range(-W,W+1)}
-        while (new:=[x for x in rest if any((k,m%1440) in seen_ for k,m,_ in x['c'])]):
-            seen_|={(k,(m+d)%1440) for x in new for k,m,_ in x['c'] for d in range(-W,W+1)}; rest=[x for x in rest if not any(x is y for y in new)]
-        for x in rest:
-            z={v for n in all_(x) if (v:=NN.get(f"{x['op']}|{n}")) and (listed_(x,n) or not strange(x,n) and (v.split()[0]==tn.split()[0] or fuzz.ratio(v.lower(),tn.lower())>=80))}      # Capitol 400 over No. 6 is the Capitol Limited
-            if of_town(tn): doubt[tn,x['op'][:12],x['no']]+=1; x['tn']=None
-            elif not by_name[x['op'],tn] and len(z)==1 and not any(y['op']==x['op'] for y in g if not any(y is v for v in rest)): doubt[tn,x['op'][:12],x['no']]+=1; x['tn']=None
-    print('short for a longer name',tail.most_common(9),'a town, or the train of another railroad',sum(doubt.values()),doubt.most_common(99))
-    better=Counter(); chg=defaultdict(list); printed={id(x) for x in T if x['tn']}
-    for x in T:
-        n='-'.join(all_(x))
-        if not x['tn'] or not n or not x['c']: continue
-        z=says_(x,n) or (NN.get(f"{x['op']}|{n}") if not cars(x,n) and by_name[x['op'],x['tn']] and f"{x['op']}|{n}" not in ELSE and not any(n in k.rsplit('|',1)[1] for k in by_name[x['op'],x['tn']]) else None)      # 23 and 24, the Grand Canyon, beside the Golden Gate, 60 to 63: a list without the cars
-        if not z and '-' in n and not own_(x):      # 21-1 from Denver to Dallas is the Texas Zephyr, No. 1, all the way; the Twin Star Rocket stands farther down in its column
-            y={v for m in all_(x) if (v:=NN.get(f"{x['op']}|{m}")) and listed_(x,m) and along_(x,{k for k,_,_ in x['c'] if flat(k) in {t for r_ in cars(x,m) for t in r_}})>=.8}
-            if len(y)==1 and (z:=y.pop())!=x['tn']: better[x['tn'],z,n]+=1; x['tn']=z
-            continue
-        if z and z!=x['tn'] and (by_name[x['op'],x['tn']] or z.endswith(' '+x['tn']) or fuzz.ratio(z.lower(),x['tn'].lower())>=80): better[x['tn'],z,n]+=1; chg[x['op'],n,x['tn']].append((z,x)); x['tn']=z
-    more_=0      # and so in the other tables where the same number is at the same towns at the same minutes: Manhattan Limited from New York to Harrisburg too
-    for x in T:
-        for z,y in chg.get((x['op'],'-'.join(all_(x)),x['tn']),()):
-            if len({(k,m%1440) for k,m,_ in x['c']}&{(k,m%1440) for k,m,_ in y['c']})>0: x['tn']=z; more_+=1; break
-    print('the list knows better',sum(better.values()),'and in other tables',more_,better.most_common(60))
-    # San Diego to Los Angeles, No. 71, in the column of the Chief: a train that meets it. The name belongs to 19 and 20, which never see San Diego
-    plain=lambda x:int(x['no']) if x['no'] and re.fullmatch(r'[0-9]+',x['no']) else 0; usual=defaultdict(Counter); calls=defaultdict(set); lost=Counter()
-    for x in T:
-        if x['tn'] and plain(x): usual[x['op'],x['tn']][plain(x)]+=1; calls[x['op'],x['tn'],plain(x)]|={k for k,_,_ in x['c']}
-    twins=defaultdict(list); meets=defaultdict(set)      # the same number at the same minutes elsewhere; the minutes of the named train itself
-    for x in T:
-        if not plain(x): continue
-        at={(k,m%1440) for k,m,_ in x['c']}; twins[x['op'],plain(x)].append((x['tn'],at))
-        if x['tn']: meets[x['op'],x['tn'],plain(x)]|=at
-    same=defaultdict(list); [same[x['op'],x['tn']].append(x) for x in T if x['tn']]
-    for x in T:
-        if not x['tn'] or not plain(x) or not x['c']: continue
-        u=usual[x['op'],x['tn']]; main=[n for n,v in u.items() if v>=max(3,3*u[plain(x)])]
-        road=set().union(*(calls[x['op'],x['tn'],n] for n in main)); mine={k for k,_,_ in x['c']}&road; longest=max((y['c'] for y in same[x['op'],x['tn']] if y['tn']==x['tn'] and y['op']==x['op'] and plain(y) in main and y['c']),key=len,default=[]); along=len(mine)>1 or bool(mine-{longest[0][0],longest[-1][0]}) if longest else False      # Boston to Albany and on to Buffalo, No. 49, leaves the Knickerbocker in the middle of its way and keeps the name; San Diego lies beyond the end of the Chief
-        if main and not along and all(abs(n-plain(x))>1 for n in main) and not {x['c'][0][0],x['c'][-1][0]}<=road and any(tn!=x['tn'] and len(m&{(k,t%1440) for k,t,_ in x['c']})>1 for tn,m in twins[x['op'],plain(x)]) and not {(k,t%1440) for k,t,_ in x['c']}&set().union(*(meets[x['op'],x['tn'],n] for n in main)): lost[x['tn'],x['no']]+=1; x['tn']=None
-    titles={x['tn'] for x in T if x['tn']}|set(NN.values()); family={a for a in titles if ' ' not in a and sum(b.endswith(' '+a) for b in titles)>1}
-    # the Daylight, No. 98, in a column headed with the Golden State it meets in Los Angeles: the railroad's own list of names knows the number, or it leaves the named train's way at one town, hours from it
-    routes_={}
-    for x in T:
-        if not x['tn'] or not plain(x) or not x['c']: continue
-        u=usual[x['op'],x['tn']]; main=[n for n,v in u.items() if v>=max(3,2*u[plain(x)])]; z=NN.get(f"{x['op']}|{plain(x)}")
-        if x['tn'] in family: continue      # Rocket is the name of many trains
-        if not main or plain(x) in main or any(abs(n-plain(x))<=1 for n in main): continue
-        road=routes_.get((x['op'],x['tn'])) or routes_.setdefault((x['op'],x['tn']),[y['c'] for y in T if y['tn']==x['tn'] and y['op']==x['op'] and plain(y) in main and y['c']])
-        bare=routes_.get((x['op'],x['tn'],0)) or routes_.setdefault((x['op'],x['tn'],0),[y['c'] for y in T if y['tn']==x['tn'] and y['op']==x['op'] and not plain(y) and y['c']])
-        mine={k for k,_,_ in x['c']}&{k for c in road for k,_,_ in c}; e0,e1=x['c'][0],x['c'][-1]
-        # cars of its own go on after the train comes in, or come in before it leaves
-        close=any(k==e0[0] and i and (e0[1]-m)%1440<=180 or k==e1[0] and i<len(c)-1 and (m-e1[1])%1440<=180 for c in road+bare for i,(k,m,_) in enumerate(c))
-        # or, for a long run, another table of the train takes over farther on as soon as a train can be there: New York to Buffalo 11:50 PM, Galion 4:44 AM
-        if not close and e0[2] and e1[2] and miles(e0[2],e1[2])>250:
-            on=lambda a,b:a[2] and b[2] and 30<(d:=miles(a[2],b[2]))<300 and 25<=d*60/max(1,(b[1]-a[1])%1440)<=65
-            close=any(on(e1,y['c'][0]) or on(y['c'][-1],e0) for y in T if y['tn']==x['tn'] and y['op']==x['op'] and y['c'] and any(abs(plain(y)-n)<=1 for n in main))
-        if len(mine)<2 and z!=x['tn'] and (z or mine and not close): lost[x['tn'],x['no']]+=1; x['tn']=None
-    print('name of the train it meets',sum(lost.values()),lost.most_common(90))
-    for x in T:
-        if x['tn'] and plain(x): vote[x['op'],plain(x)][x['tn']]+=1
-    # Denver to Dallas, 21-1, under the name of the Twin Star Rocket that stands further down the column: the Texas Zephyr of the same number has these minutes, on more than one page, and no other table of the Rocket does
-    call=defaultdict(list); other=0; show_=[]
-    for x in T:
-        if x['tn']:
-            for k,m,_ in x['c']: call[k,m%1440].append(x)
-    for x in T:
-        if not x['tn'] or not x['no'] or not x['c']: continue
-        mine={(k,m%1440) for k,m,_ in x['c']}; seen=defaultdict(Counter)
-        for v in mine:
-            for y in {id(y):y for y in call[v] if y is not x}.values(): seen[y['tn']][y['t'],y['no'],y['op']]+=1
-        own=max((n for (t,no,op),n in seen[x['tn']].items() if (t,no)!=(x['t'],x['no'])),default=0)
-        z=[tn for tn,c in seen.items() if tn!=x['tn'] and any(no==x['no'] and op==x['op'] and n>=4 for (t,no,op),n in c.items()) and sum(n>=4 for n in c.values())>1]
-        if own<2 and len(z)==1 and not any(y is not x and y['tn']==x['tn'] and y['op']==x['op'] and y['no']==x['no'] and y['t']!=x['t'] for y in T): other+=1; show_.append((x['tn'],z[0],x['no'])); x['tn']=z[0]
-    print('the name of another part of its column',other,show_[:30])
-    there=defaultdict(lambda:defaultdict(set)); named=defaultdict(list); who=defaultdict(set); runs=[]      # (place, minute) -> named tables that call there then
-    towns_=defaultdict(lambda:defaultdict(set)); [towns_[x['tn']][k].add(m%1440) for x in T if x['tn'] and '-' not in (x['no'] or '') for k,m,_ in x['c']]
-    def seed(x):
-        for k,a,_ in x['c']: who[k,a%1440].add(len(runs)); there[k][a%1440].add(len(runs))
-        named[x['tn'],x['op']].append(x)
-        if '-' not in (x['no'] or ''): [towns_[x['tn']][k].add(m%1440) for k,m,_ in x['c']]
-        runs.append(x)
+        if x['tn'] and x['tn'] not in two:
+            for k,m,_ in x['c']: at[k,m%1440].append(x)
     def met(x):
-        """named table -> its calls that agree: (index in x, minute there)"""
-        h=defaultdict(list)
-        for i,(k,a,_) in enumerate(x['c']):
+        """trains with a name that are where this one is: [train, the calls of x they share]"""
+        h=defaultdict(set); who={}
+        for i,(k,m,_) in enumerate(x['c']):
             for d in range(-W,W+1):
-                for r in who.get((k,(a+d)%1440),()): h[r].append((i,a+d))
-        return h
-    edge=Counter((x['tn'],k) for x in T if x['tn'] and x['c'] and '-' not in(x['no'] or '') for k in{x['c'][0][0],x['c'][-1][0]}); left=[]      # how many tables that have the name in print begin or end in a town
-    away=defaultdict(list); [away[x['tn'],e[0]].append((e[2],f[2])) for x in T if x['tn'] and x['c'] and '-' not in(x['no'] or '') for e,f in((x['c'][0],x['c'][-1]),(x['c'][-1],x['c'][0])) if e[2] and f[2]]
-    num_={}; sure_=0
-    for k,l in away.items():      # San Antonio, where one table of the Sunset Limited goes off to El Paso and another to New Orleans, is where its timetable is divided, not its terminal
-        if edge[k]>1 and any((a_:=miles(e,p))>30 and (b_:=miles(e,q))>30 and miles(p,q)**2>=a_*a_+b_*b_+a_*b_ for e,p in l for _,q in l): edge[k]=1      # more than 120 degrees apart
-    over={id(x) for x in T if x['tn']}      # the name stands over the column
+                for y in at.get((k,(m+d)%1440),()):
+                    if y is not x: h[id(y)].add(i); who[id(y)]=y
+        return [(who[i],s_) for i,s_ in h.items()]
     for x in T:
-        if x['tn']: seed(x); continue
-        if x.get('not'): continue
-        one_='-'.join(all_(x))
-        if one_ and x['c'] and (z:=says_(x,one_)): x['tn']=z; seed(x); sure_+=1; continue
-        for n in [*([one_] if '-' in one_ and f"{x['op']}|{one_}" in NN else []),*all_(x)[:3]]:
-            z=(not strange(x,n) or None) and NN.get(f"{x['op']}|{num(n)}") or (vote[x['op'],int(n)].most_common(1)[0][0] if '-' not in n and (x['op'],int(n)) in vote else None)
-            if z and num(n)!='0': left.append((x,z)); num_[id(x)]=n; break
-    print('number and route as in the list',sure_,end=' | '); known={x['tn'] for x in runs}
-    def rides(x,z):      # 5-13 from New Orleans to Denver, 14-6 from Dallas to New Orleans: cars that are with the train for a part of their way only. It has the name when that is two thirds of the way, at the minutes of the train where those are known
-        if len(set(all_(x)))<2 or {NN.get(f"{x['op']}|{n}") for n in all_(x)}=={z}: return True
-        own={t for n in [*all_(x)[:3],'-'.join(all_(x))] if NN.get(f"{x['op']}|{n}")==z for r_ in cars(x,n) for t in r_}; return along_(x,{k for k,m,_ in x['c'] if (any(min(d:=(m-v)%1440,1440-d)<=W for v in towns_[z][k]) if k in towns_[z] else flat(k) in own)})>=2/3
-    at=defaultdict(set)      # the first table to get the name is the one that most others of the number agree with; the longest of them, when there is a choice
-    for i,(x,z) in enumerate(left):
-        for k,m,_ in x['c']: at[z,k,m%1440].add(i)
-    agree={id(x):len(set().union(*(at[z,k,m%1440] for k,m,_ in x['c']))) for x,z in left if x['c']}
-    road=defaultdict(lambda:defaultdict(set))      # San Diegan, 71 to 79: not the 73 of another division, but the road where most of its numbers run
-    for x,z in left:
-        if x['c']: road[z,x['op']][frozenset((x['c'][0][0],x['c'][-1][0]))].add(num_[id(x)])
-    for (z,op),e in road.items():
-        ends_,n=max(e.items(),key=lambda a:len(a[1]))
-        if z in known or len(by_name[op,z])<4 or len(n)<3 or len(ends_)<2 or any(CARS.get(k) for k in by_name[op,z]): continue
-        towns=set().union(*({k for k,_,_ in x['c']} for x,v in left if v==z and x['op']==op and x['c'] and {x['c'][0][0],x['c'][-1][0]}==ends_))
-        for x,v in left:
-            if v==z and x['op']==op and x['c'] and not x['tn'] and {x['c'][0][0],x['c'][-1][0]}<=towns: x['tn']=z; seed(x)
-        known.add(z)
-    for x,z in sorted(left,key=lambda a:(-agree[id(a[0])],a[0]['c'][0][1]-a[0]['c'][-1][1]) if a[0]['c'] else (0,0)):
-        if not x['tn'] and z not in known and x['c'] and not strange(x,num_[id(x)]) and rides(x,z): known.add(z); x['tn']=z; seed(x)
-    tip={}; [tip.setdefault(e[0],e[2]) for x in T if x['c'] for e in (x['c'][0],x['c'][-1]) if e[2]]; next_to={}
-    def beside(e):
-        if e[0] not in next_to: next_to[e[0]]=[e[0],*(k for k,g in tip.items() if k!=e[0] and e[2] and abs(g[0]-e[2][0])<.05 and abs(g[1]-e[2][1])<.06 and miles(g,e[2])<=3)]
-        return next_to[e[0]]
-    def spread():      # to every table of that number that meets one already named
-        n=0
-        while True:
-            got=[]
-            for x,z in left:
-                if x['tn'] or not x['c'] or not rides(x,z): continue
-                ends={x['c'][0][0],x['c'][-1][0]}      # one meeting on the way may be chance: it takes two, or one where this table begins or ends
-                road_={flat(k) for y in named[z,x['op']] for k,_,_ in y['c']}|{t for r_ in cars(x,num_[id(x)]) for t in r_}
-                if strange(x,num_[id(x)]) and len({flat(k) for k,_,_ in x['c']}&road_)<2: continue
-                if any(runs[r]['tn']==z and ((p:={x['c'][i][0] for i,_ in h})&ends or len(p)>1 or set(re.findall(NUM,x['no'] or ''))&set(re.findall('[0-9]+',runs[r]['no'] or ''))&{str(k) for k in range(1,9999)} and p&{runs[r]['c'][0][0],runs[r]['c'][-1][0]}) for r,h in met(x).items()): got.append((x,z))
-            if not got:      # or it goes on with its number where the named part stops, within three hours: El Paso 7:35, El Paso 8:05
-                for x,z in left:
-                    if x['tn'] or not x['c'] or len({k for k,_,_ in x['c']})<3 or not rides(x,z): continue
-                    mine=[k for k,_,_ in x['c']]; way=lambda r:len(v:=[mine.index(k) for k,_,_ in r['c'] if k in mine])>1 and v[-1]>v[0]
-                    if any(r['tn']==z and r['op']==x['op'] and plain(r) and way(r) for r in named[z,x['op']]): continue      # its own tables show this stretch already
-                    for e,sign,k_ in((e_,s_,k_) for e_,s_ in((x['c'][0],1),(x['c'][-1],-1)) for k_ in beside(e_)):      # Phenix City and Columbus are the two banks of a river
-                        if edge[z,e[0]]>1 and not all(NN.get(f"{x['op']}|{int(n)}")==z for n in re.findall(NUM,x['no'] or '')): continue      # its terminal: what goes on from there is another train of the number
-                        for r in {r for m_,l_ in there.get(k_,{}).items() if 5<=sign*(e[1]-m_)%1440<=180 for r in l_}:
-                            y=runs[r]; far=y['c'][0 if sign>0 else -1]; end=x['c'][-1 if sign>0 else 0]
-                            if y['tn']!=z or y['op']!=x['op'] or not far[2] or not e[2] or not end[2]: continue
-                            if y['no'] and not set(re.findall('[0-9]+',y['no']))&set(re.findall(NUM,x['no'] or '')): continue
-                            m,q=miles(far[2],e[2]),miles(e[2],end[2])
-                            if m>30 and miles(far[2],end[2])>=.75*(m+q): got.append((x,z)); break
-                        else: continue
-                        break
-            for x,z in got: x['tn']=z; seed(x)
-            n+=len(got)
-            if not got: return n
-    a=spread(); lent=[]; nos=defaultdict(set)
-    for y in runs: nos[y['tn']]|=set(re.findall(NUM,y['no'] or ''))
-    # the other direction: the same printed table has a named train over the same places, as fast, that does not yet run this way
-    byt=defaultdict(list)
-    for x in T: byt[x['t']].append(x)
-    says=lambda x:NN.get(f"{x['op']}|{int(x['no'])}") if re.fullmatch('0*[1-9][0-9]*',x['no'] or '') else None
-    line=lambda x:list(dict.fromkeys(k for k,_,_ in x['c']))
-    def other(n,x,a,b):      # another table has the train of that name go from a to b at an hour of its own: the Portland Rose goes on to Seattle as 457, so 459 is not the return of 458
-        at=lambda z:{k:m for k,m,_ in z['c'][::-1]}; u=at(x)
-        for z in runs:
-            if z['tn']!=n or z is x: continue
-            v=at(z)
-            if a in v and b in v and line(z).index(a)<line(z).index(b) and all(30<(v[k]-u[k])%1440<1410 for k in(a,b)): return True
-        return False
-    def turned(x,g):
-                a_=line(x); fit={}
-                if len(a_)<4: return []
-                nr=lambda z:{int(v) for v in all_(z)}; own_name=says(x); fit_=lambda n:own_name in(None,n)      # the two ways have neighbouring numbers: 17 and 18
-                for y in g:
-                    if nr(x) and nr(y) and not any(abs(u-v)==1 for u in nr(x) for v in nr(y)) or x['no'] and not nr(x) or not fit_(y['tn']): continue
-                    b_=line(y); both=[k for k in b_ if k in a_]
-                    if not y['tn'] or len(both)<max(.85*len(a_),.6*len(b_)) or len(both)<4 or [k for k in a_ if k in b_]!=both[::-1]: continue
-                    if not(nr(x) and nr(y)) and any(z is not x and not z['tn'] and [k for k in line(z) if k in(both[0],both[-1])]==[both[-1],both[0]] for z in g): continue      # one of forty without a number from New York to Philadelphia
-                    far=lambda z:(lambda t:abs(t[both[-1]]-t[both[0]]))({k:m for k,m,_ in z['c']})
-                    p,q=far(x),far(y)
-                    if max(p,q)<=1.1*min(p,q) and not any(z['tn']==y['tn'] and z is not y and [k for k in line(z) if k in(both[0],both[-1])]==[both[-1],both[0]] for z in g) and not other(y['tn'],x,both[-1],both[0]): fit[y['tn']]=1
-                return list(fit)
-    heads=defaultdict(set); [heads[x['t'],x['no'],x['op'],x['c'][0][0]].add((x['c'][0][1]//30,x['tn'] or '')) for x in T if x['c'] and re.fullmatch('[0-9]+',x['no'] or '')]
-    # one number over two trains from the same town, '68' over the Commodore Vanderbilt (16:00) and the Lake Shore Limited (18:30), is no number of the second
-    vague=lambda x:any(n and m!=x['c'][0][1]//30 for m,n in heads.get((x['t'],x['no'],x['op'],x['c'][0][0]),()))
-    # New Orleans to San Antonio 0:45, without a name, and the Sunset Limited goes on from there at 1:00: it is that train, when the railroad runs it back over the whole of this stretch and shows it nowhere else on the way out. Before any name is lent: the cars of the Piedmont Limited go on with it
-    leads=0; back_=defaultdict(list); [back_[y['op'],y['tn']].append([k for k,_,_ in y['c']]) for y in runs if y['c']]
+        if x['tn'] in two:
+            n=Counter()
+            for y,s_ in met(x):
+                if y['tn'] in two[x['tn']]: n[y['tn']]=max(n[y['tn']],len(s_))
+            x['tn']=max(two[x['tn']],key=lambda v:n[v])      # the first one, if none is known elsewhere
+    # a train in the column of another that it meets: Boston to New York under the Silver Comet; San Diego to Los Angeles, No. 71, under the Chief, 19 and 20
+    usual=defaultdict(Counter); [usual[x['op'],x['tn']].update([n]) for x in T if x['tn'] for n in nos(x)]; by_table=defaultdict(list); [by_table[x['t'],x['tn']].append(x) for x in T if x['tn'] and x['c']]; lost=Counter(); listed=defaultdict(set); [listed[n].add((op,k)) for op,k,n,_ in LIST.get('entries',()) if n]
+    def joins(x,y): a,b=x['c'][0],x['c'][-1]; return any(k==a[0] and 0<=(a[1]-m)%1440<=720 or k==b[0] and 0<=(m-b[1])%1440<=720 for k,m,_ in y['c'])
+    for g in by_table.values():
+        for x in g:
+            n=nos(x); u=usual[x['op'],x['tn']]; top=max(u.values(),default=0)
+            own=lambda v:u[v]*3>=top or any((o,v) in listed[x['tn']] for o in {x['op']}) or any(str(int(v)+d) in u and u[str(int(v)+d)]*3>=top for d in(-1,1))
+            if any(own(v) for v in n): continue
+            main=[y for y in g if y is not x and y['tn'] and any(own(v) for v in nos(y))]
+            if any(joins(x,y) and not (len(c:={k for k,_,_ in x['c']}&{k for k,_,_ in y['c']})>2 and any((k,m%1440) in {(k_,m_%1440) for k_,m_,_ in y['c']} for k,m,_ in x['c'][1:-1])) for y in main): lost[x['tn'],x['no']]+=1; x['tn']=None
+    def own_(x):
+        u=usual[x['op'],x['tn']]; top=max(u.values(),default=0); n=nos(x); return any(u[v]*3>=top or (x['op'],v) in listed[x['tn']] for v in n) if n else not u
+    alone=defaultdict(Counter); [alone[x['op'],x['tn']].update(nos(x)) for x in T if x['tn'] and len(nos(x))==1]; [alone[op,n].update({k:3}) for op,k,n,_ in LIST.get('entries',()) if n and '-' not in k]
+    good=lambda y,v:(a:=alone[y['op'],y['tn']])[v]*3>=max(a.values()) if alone[y['op'],y['tn']] else False      # 31-43 is the General Pershing Zephyr, No. 31, and No. 43 is not
+    foreign={id(x) for x in T if x['tn'] and not own_(x)}; at.clear(); [at[k,m%1440].append(x) for x in T if x['tn'] for k,m,_ in x['c']]; print('name of the train it meets',sum(lost.values()),lost.most_common(40))
+    lists=defaultdict(list); [lists[op,k].append((n,[tuple(e) for e in r])) for op,k,n,r in LIST.get('entries',())]; how=Counter(); ends_=defaultdict(list)
+    def span(x,s_):      # how much of its way
+        g=[c[2] for c in x['c']]; m=[miles(a,b) if a and b else 0 for a,b in zip(g,g[1:])]; return sum(m[min(s_):max(s_)])/max(1,sum(m))
+    def goes(x,pairs,part=0): w=[flat(k) for k,_,_ in x['c']]; return any(a in w and b in w and (i:=w.index(a))<(j:=len(w)-1-w[::-1].index(b)) and (not part or span(x,(i,j))>=part) for a,b in pairs)
+    def give(x,n,why): x['tn']=n; how[why]+=1; [at[k,m%1440].append(x) for k,m,_ in x['c']]
+    def by_list(x):      # the cars that the railroad lists under a number and a name run between two towns of this train, in this order
+        z=set()
+        for v in {*nos(x),'-'.join(re.findall(NUM1,x['no'] or ''))}:
+            for n,r in lists.get((x['op'],v),()):
+                if goes(x,r,2/3*(len(nos(x))>1 and '-' not in v)): z.add(n)
+        return next(iter(z)) if len(z)==1 else None      # also None when it is listed without a name there
+    left=[x for x in T if not x['tn'] and not x.get('not') and len(x['c'])>1]
+    src={}; why_=os.environ.get('WHY_NAME','').split('|')      # WHY_NAME='Rocket|19-213' shows where a train got its name
     while True:
         got=[]
-        for x in T:
-            if x['tn'] or x.get('not') or len({k for k,_,_ in x['c']})<3: continue
-            own=set(re.findall(NUM1,x['no'] or '')); fits=set(); e0,e1=x['c'][0],x['c'][-1]; mine=[k for k,_,_ in x['c']]
-            if not e0[2] or not e1[2] or miles(e0[2],e1[2])<100: continue
-            shown=lambda c:len(v:=[mine.index(k) for k in c if k in mine])>1 and v[-1]>v[0]      # the named train runs this way here already, in a table of its own
-            for e,far,sign in((e1,e0,1),(e0,e1,-1)):
-                for m_,l_ in there[e[0]].items():
-                    if not 0<=sign*(m_-e[1])%1440<=30: continue
-                    for r in l_:
-                        y=runs[r]; end=y['c'][-1 if sign>0 else 0]; two=set(re.findall(NUM1,y['no'] or ''))
-                        if y['op']!=x['op'] or edge[y['tn'],e[0]]>1 or y['c'][0 if sign>0 else -1][0]!=e[0] or own and not own&two or not end[2]: continue
-                        if miles(far[2],end[2])<.75*(miles(far[2],e[2])+miles(e[2],end[2])): continue
-                        if any(e0[0] in c and e1[0] in c and c.index(e0[0])>c.index(e1[0]) for c in back_[y['op'],y['tn']]) and not any(shown(c) for c in back_[y['op'],y['tn']]): fits.add(y['tn'])
-            if len(fits)==1: got.append((x,fits.pop()))
-        for x,n in got: x['tn']=n; seed(x); back_[x['op'],n].append([k for k,_,_ in x['c']])
-        leads+=len(got)
+        for x in left:
+            if x['tn']: continue
+            n=nos(x); best=Counter()
+            for y,s_ in met(x):
+                same=n&nos(y); all_way=span(x,s_)>=2/3; sure=any(good(y,v) for v in same); full=len(s_)==len(x['c'])
+                if x['op']==y['op'] and n and nos(y) and not same: continue      # another number of this railroad: a train it runs beside
+                if id(y) in foreign: continue
+                if same and x['op']==y['op'] and (len(s_)>1 or not y['c'][0][0]!=y['c'][-1][0]) and (sure or not alone[y['op'],y['tn']]) and (len(n)==1 or all_way) or not same and (len(s_)>3 or full and len(s_)>2) and span(x,s_)>=.9: best[y['tn']]=max(best[y['tn']],len(s_)+100*bool(same)); src[id(x),y['tn']]=(y['no'],y['op'][:9],y['t'],y['q'][0][1][0],y['q'][-1][1][0],len(s_))
+            b=best.most_common(2)
+            if os.environ.get('WHY_NOT')==f"{x['no']}|{x['q'][0][1][0]}|{x['q'][-1][1][0]}": print('WHYNOT',x['t'],b,[(y['tn'],y['no'],y['op'][:9],len(s_),id(y) in foreign) for y,s_ in met(x)][:12])
+            if b and (len(b)<2 or b[0][1]>b[1][1]): got.append((x,b[0][0],'same minutes'))
+        if not got: got=[(x,n,'list') for x in left if not x['tn'] and (n:=by_list(x))]
+        if not got:      # it goes on with its number where the named part stops: Spokane 11:45, Spokane 11:59
+            tips=defaultdict(list)
+            for y in T:
+                if y['tn'] and y['c']: tips[y['op'],y['c'][-1][0],1].append((y['c'][-1][1],y)); tips[y['op'],y['c'][0][0],-1].append((y['c'][0][1],y))
+            for x in left:
+                if x['tn'] or len(nos(x))!=1 or any(not m or goes(x,r) for v in nos(x) for m,r in lists.get((x['op'],v),())): continue
+                z={y['tn'] for e,far,s_ in((x['c'][0],x['c'][-1],1),(x['c'][-1],x['c'][0],-1)) for m,y in tips[x['op'],e[0],s_] if 0<=s_*(e[1]-m)%1440<=60 and nos(x)==nos(y) and e[2] and far[2] and (o:=y['c'][0 if s_>0 else -1][2]) and miles(o,far[2])>=.75*(miles(o,e[2])+miles(e[2],far[2]))}
+                if len(z)==1: got.append((x,z.pop(),'goes on'))
         if not got: break
-    # the number next to that of a named train, over the same road the other way: No. 400 from Minneapolis to Chicago is the return of the Twin Cities 400, No. 401, before the cars it takes along from Ashland lend it the name of their own train
-    byno=defaultdict(list); [byno[y['op'],plain(y)].append(y) for y in runs if y['c'] and plain(y)]; next_=0
-    for x in T:
-        n=plain(x)
-        if x['tn'] or x.get('not') or not n or not x['c'] or f"{x['op']}|{n}" in NN or f"{x['op']}|{n}" in ELSE: continue
-        e0,e1=x['c'][0],x['c'][-1]; z=set()
-        if not e0[2] or not e1[2] or miles(e0[2],e1[2])<100: continue
-        for y in byno[x['op'],n+1 if n%2!=even_[x['op']] else n-1]:
-            w=[k for k,_,_ in y['c']]
-            if id(y) in printed and not by_name[x['op'],y['tn']] and e0[0] in w and e1[0] in w and w.index(e0[0])>w.index(e1[0]) and flat(e0[0])[:6] not in re.sub('[^a-z]','',y['tn'].lower()): z.add(y['tn'])
-        z={v for v in z if not any(e0[0] in w and e1[0] in w and w.index(e0[0])<w.index(e1[0]) for y in named[v,x['op']] if id(y) in printed for w in [[k for k,_,_ in y['c']]])}      # that way has its train of this name already
-        if len(z)==1: x['tn']=z.pop(); seed(x); next_+=1
-    print('the next number over the same road the other way',next_,end=' | ')
-    lone={}; beside_=Counter(); firms=defaultdict(set); [firms[y['tn']].add(y['op']) for y in runs]
-    for x in T:
-        if x['tn'] or x.get('not') or len(x['c'])<3: continue
-        C=x['c']; cov=defaultdict(set)
-        for r,h in met(x).items():
-            if len(h)<2: continue
-            at={k:[b for q,b,_ in runs[r]['c'] if q==k] for k in {C[i][0] for i,_ in h}}; calls_={k for k,_,_ in runs[r]['c']}
-            # the calls that fit one and the same journey: same time between them in both tables, and really apart
-            best=set()
-            for i,_ in h:
-                for b in at[C[i][0]]:
-                    if abs((C[i][1]-b+720)%1440-720)>W: continue
-                    s={j for j,_ in h if any(abs((C[j][1]-C[i][1])-(u-b))<=2*W for u in at[C[j][0]])}
-                    if len(s)>len(best): best=s
-            # a train of another railroad that calls at the same towns, and leaves and arrives at other hours, runs on a line beside it: the North Shore at 7:00 and the Commuter 400 of the North Western at 7:30 are together only from Waukegan to Racine
-            if x['op']!=runs[r]['op'] and best and {C[0][0],C[-1][0]}<=calls_ and (not {0,len(C)-1}<=best or sum(C[i][0] in calls_ for i in range(len(C)))>=2*len(best)): beside_[runs[r]['tn'],x['op'][:14],x['no']]+=1; continue
-            if any(C[i][2] and C[j][2] and miles(C[i][2],C[j][2])>20 for i in best for j in best): cov[runs[r]['tn']]|={C[i][0] for i in best}
-        if not cov: continue
-        o=sorted(cov,key=lambda n:-len(cov[n])); own=cov[o[0]]-set().union(*(cov[n] for n in o[1:])) if o[1:] else cov[o[0]]; pos={k:g for k,_,g in C}
-        far=max((miles(pos[p],pos[q]) for p in own for q in own if pos[p] and pos[q]),default=0)
-        if os.environ.get('SHOW') and x['q'][0][1][0]=='Miami' and 'Eastern Ill' in x['op']: print('SHOW',C[0][1]%1440,{n:sorted(k[0] for k in v) for n,v in cov.items()})
-        back=turned(x,byt[x['t']])      # running along with another train for a part of the way says less than its own twin beside it
-        if len(back)==1 and back[0]!=o[0] and back[0] in cov: lent.append((x,back[0])); continue
-        if (own_:=set(re.findall(NUM,x['no'] or ''))) and not own_&nos[o[0]] and not vague(x) and len(cov[o[0]])<.8*len(pos): lone[id(x)]=along_(x,cov[o[0]])
-        ends_={C[0][0],C[-1][0]}<=cov[o[0]] and len(cov[o[0]])>3 and far>300      # a summary with few stops names the whole of it: Chicago, Reno, Sacramento, San Francisco for the San Francisco Overland, No. 27
-        if far>40 and (len(cov[o[0]])>=.3*len({k for k,_,_ in C}) or ends_) and all(len(cov[n]-cov[o[0]])*2<=len(cov[o[0]]-cov[n]) for n in o[1:]): lent.append((x,o[0]))
-    # A number of its own says that it is a train of its own: Atlanta to San Francisco, No. 47, meets the Argonaut in New Orleans, and the cars go on with that. Not when such cars run both ways (Cincinnati to
-    # New Orleans, No. 11, and No. 12 back, with the City of New Orleans), nor when another railroad has it nearly all the way: each gives its own number (Mount Royal, City of Denver)
-    tips=lambda x:(x['c'][0][0],x['c'][-1][0]); way_=defaultdict(list); [way_[x['op'],*tips(x)].append(x) for x in T if x['c']]
-    back_=defaultdict(list); [back_[n].append([k for k,_,_ in x['c']]) for x,n in [*lent,*((y,y['tn']) for y in runs)] if x['c']]
-    def runs_back(x,n): p,q=tips(x); return any(p in c and q in c and c.index(p)-c.index(q)+1>=.8*len(c) for c in back_[n])
-    # the number next to one that has the name, on the same railroad and the other way: No. 52 is the return of No. 51, the Mount Royal
-    nums_=defaultdict(list); [nums_[y['op'],y['tn']].append((int(v),[k for k,_,_ in y['c']])) for y in runs if y['c'] for v in re.findall(NUM,y['no'] or '')[:3] if int(v)]
-    def pair_(x,n,own_name=False):
-        w=[k for k,_,_ in x['c']]; own=[int(v) for v in re.findall(NUM,x['no'] or '')[:3]]
-        return any(abs(v-u)==1 and (own_name or max(u,v)%2==even_[x['op']]) and len(z:=[c.index(k) for k in w if k in c])>1 and z[0]>z[-1] for v,c in nums_[x['op'],n] for u in own)
-    comes=lambda x,n:runs_back(x,n) or pair_(x,n) or any(not y['tn'] and plain(x) and plain(y) and abs(plain(y)-plain(x))==1 and any(runs[r]['tn']==n and len({y['c'][i][0] for i,_ in h})>1 for r,h in met(y).items()) for y in way_[x['op'],*tips(x)[::-1]])
-    # and a railroad knows its own trains: No. 18 of the Southern is the Birmingham Special in its list, and No. 17 has that name, though its cars meet the Pocahontas
-    b_=len(lent); lent=[(x,n) for x,n in lent if says(x) in(None,n) or not pair_(x,says(x),True)]; print('the list says otherwise',b_-len(lent),end=' | ')
-    b_=len(lent); lent=[(x,n) for x,n in lent if x['op'] not in firms[n] or not set(all_(x))&nos[n] or rides(x,n)]; print('with the train for less than two thirds of the way',b_-len(lent),end=' | ')
-    kept_=[(x,n) for x,n in lent if id(x) not in lone or comes(x,n) or x['op'] not in firms[n] and lone[id(x)]>=.8]
-    print('beside it on another line',sum(beside_.values()),beside_.most_common(8),end=' | '); print('a number of its own',len(lone),'without the name',len(lent)-len(kept_)); lent=kept_
-    for x,n in lent: x['tn']=n; seed(x)
-    listed=0      # the railroad's own list gives the number that name, and the train of the number next to it has it the other way
-    for x in T:
-        if x['tn'] or x.get('not') or len(x['c'])<2: continue
-        z={NN.get(f"{x['op']}|{v}") for v in all_(x)[:3]}-{None}
-        if len(z)==1 and not any(strange(x,v) for v in re.findall(NUM1,x['no'] or '')[:3]) and pair_(x,(z:=z.pop()),True) and rides(x,z): x['tn']=z; seed(x); listed+=1
-    print('named by the list, as the return of the next number',listed,end=' | ')
-    print('leads up to a named train that comes back the same way',leads,end=' | '); turn=0
-    # where nearly every other train that way has its name in print, the one without has none: No. 24 from Pittsburgh ends at Broad Street, and is not the Metropolitan
-    def blank(x,g):
-        w={k:i for i,(k,_,_) in enumerate(x['c'])}; l=[y for y in g if y is not x and len(z:=[w[k] for k,_,_ in y['c'] if k in w])>1 and z[0]<z[-1]]; return sum(id(y) in over for y in l)>=max(4,.7*len(l))
-    for g in byt.values():
-        for x in g:
-            if x['tn'] or x.get('not'): continue
-            fit=turned(x,g)
-            if len(fit)==1: x['tn']=fit[0]; seed(x); turn+=1
-    a+=spread(); print('the other way',turn,end=' | '); print('trains with a name',len(runs),'names',len({x['tn'] for x in runs}),'| by number',a,'by running along',len(lent),'| same number, another train',sum(not x['tn'] for x,_ in left))
-    print_=defaultdict(set); [print_[x['tn']].update(int(v) for v in all_(x)) for x in T if id(x) in over]; bare_={(x['op'],plain(x),x['tn']) for g in byt.values() for x in g if x['tn'] and x['c'] and id(x) not in over and plain(x) and plain(x) not in print_[x['tn']] and says(x)!=x['tn'] and blank(x,g)}
-    for x in T:
-        if x['tn'] and id(x) not in over and plain(x) and (x['op'],plain(x),x['tn']) in bare_: x['tn']=None
-    print('no name, where the others have theirs',len(bare_),sorted(f'{n} {t} {o[:12]}' for o,n,t in bare_)[:80])
-    # A railroad with several divisions uses a number in each of them: No. 26 of the West Shore leaves Albany at 5:55, and the Twentieth Century Limited, which is No. 26 too, at 6:38. Where the columns that have the name in print are in its towns at other hours all the way, or
-    # in the one town that it shares with them go on by themselves an hour before, it is no train of that name
-    others=defaultdict(list); [others[x['op'],x['tn'],plain(x)].append({k:[m for v,m,_ in x['c'] if v==k] for k,_,_ in x['c']}) for x in T if id(x) in over and x['tn'] and plain(x) and x['c']]; shed=[]
-    for x in T:
-        if not x['tn'] or not plain(x) or not x['c'] or id(x) in over: continue
-        l=others[x['op'],x['tn'],plain(x)]; off={}; inner=set()
-        for at in l:
-            for k,m,_ in x['c']:
-                for t in at.get(k,()): d=(t-m)%1440; off[k]=min(off.get(k,1440),d,1440-d)
-            inner|=set(list(at)[1:-1])
-        if off and (min(off.values())>45 if len(off)>1 else min(off.values())>60 and inner&set(off)): shed.append((x['tn'],x['no'],x['c'][0][0][0] if isinstance(x['c'][0][0],tuple) else x['c'][0][0])); x['tn']=None
-    print('the number, but at other hours',len(shed),shed[:60])
-    # No. 34 is the Northwest Special to Salt Lake City; its column goes on to Chicago with the trains that leave there half an hour later or more: cut where the cars of the list end, or begin
-    for x in T:
-        n=plain(x); z=NN.get(f"{x['op']}|{n}")
-        if x['tn'] or x.get('not') or not n or not z: continue
-        q=x['q']; at_=lambda c:kk(c[1]) if isinstance(c[1],tuple) else None; piece=lambda l:dict(x,c=[(kk(c[1]),c[0],c[1][2]) for c in l if isinstance(c[1],tuple)])
-        for i in range(2,len(q)-1):
-            if at_(q[i]) is None or at_(q[i])!=at_(q[i-1]) or q[i][0]-q[i-1][0]<30: continue
-            for first,towns,l in((True,{b for _,b in cars(x,n)},q[:i]),(False,{a for a,_ in cars(x,n)},q[i:])):
-                if flat(at_(q[i])) in towns and len(l)>2 and 'cut_' not in x and not strange(y:=piece(l),n) and on_way(y,n): x['cut_']=(i,first,z)
-    for x in T: del x['c']
+        for x,n,why in got:
+            if n==why_[0] and (len(why_)<2 or why_[1]==x['no']): print('WHY',n,x['no'],x['op'][:12],x['q'][0][1][0],x['q'][-1][1][0],why,src.get((id(x),n)))
+            give(x,n,why)
+    print('names given',dict(how),'trains with a name',sum(bool(x['tn']) for x in T),'without',sum(not x['tn'] for x in T))
+    for x in T: x.pop('c')

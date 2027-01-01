@@ -174,8 +174,9 @@ def apart(keep,A,key,kk,miles,path):
         if x['m']=='train':
             for c in stops(x): meet[(x['op'],*at(c))].append(x)
     for y in keep:
-        if y['m']!='bus' or not y.get('worded') or y['op'] not in rail: continue
+        if y['m']!='bus' or y['op'] not in rail: continue
         b=stops(y)
+        if len(b)<2 or not y.get('worded') and (not b[0][1][2] or not b[-1][1][2] or miles(b[0][1][2],b[-1][1][2])>40): continue      # also one that stands in the table itself: from the ferry station into the city
         for c in (b[0],b[-1]):
             for x in meet.get((y['op'],*at(c)),()) or (next((l for d in range(5,181,5) if (l:=meet.get((y['op'],at(c)[0],(at(c)[1]-d)%D)))),()) if c is b[0] and c[2]&4096 else ()):      # a time that is not printed: the last train before it
                 if town(b[0]) in {town(z) for z in stops(x)} and town(b[-1]) in {town(z) for z in stops(x)} and not any(z is y for z in x.get('coaches',())): x.setdefault('coaches',[]).append(y); st['printed beside its train']+=1
