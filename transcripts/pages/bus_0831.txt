@@ -1,0 +1,237 @@
+format: 2
+page: bus_0831
+printed: 827
+kind: timetable
+company: Santa Fe Trailways
+
+[signs]
+▲ = Agency stations.
+♦ = Via Denver-Colorado Springs-Pueblo Trailways.
+③ = Via Denver-Colorado Springs-Pueblo Trailways.
+OC = On call.
+L = Limited. (before a time, or alone in a column: Meal stop.)
+* = Car operates through to Albuquerque.
+• = Car operates through to Denver.
+★ = Refer to tables 7693 and 7701 for local service Wichita to Denver.
+① = Refer to table 7624 for local service Chicago to Kansas City.
+② = Refer to table 7632 for local service Kansas City to Wichita.
+‡ = Run 195.
+▬ = Through service between Los Angeles and Dallas.
+④ = Continental Trailways.
+x = Through car Phoenix to Los Angeles.
+↓ = Through car Los Angeles to Phoenix. (the sign beside this wording is a small arrow-like mark; in the columns the long arrows mean that the bus passes)
+f = Flag stop.
+R = Rest stop.
+▪ = Highway stop.
+(CT) = Central Time.
+(MT) = Mountain Time.
+(PT) = Pacific Time.
+(CDT) = California Daylight Saving Time.
+a = Run 634.
+O = See table No. 7623 for additional service, Flagstaff to Phoenix.
+c = Connection made at Oakland.
+⑤ = West Coast Trailways. (the small figure in the circle is hard to read)
+h = Run 629.
+Sun = Sunday (example day)
+Mon = Monday (example day)
+Tue = Tuesday (example day)
+Wed = Wednesday (example day)
+Thu = Thursday (example day)
+Fri = Friday (example day)
+
+[table 7612] Chicago-Kansas City-Wichita-Albuquerque-Los Angeles-San Francisco (Las Vegas to San Francisco and Seattle; continued from page 826)
+at: 0.11 0.035 0.64 0.855
+clock: Mountain from Las Vegas; Pacific and California Daylight as marked beside the towns
+text: continued from page 826
+text: This page prints no numbers above the columns; those given here are of the same columns on page 826
+cols: 623 627 601 609 615 603 193 611 | 604 612 602 614 610-04 622 - 624
+name 601,602 = The Warrior
+name 609,610-04 = The Santa Fe Trail Limited
+name 603,604 = The Westerner
+note #5 = A further column of dashes stands between 609 and 615 on the page (run 169 of page 826, which ended before Las Vegas); not copied.
+note 193 = Below Albuquerque side a curved arrow points from *1125 left into column 603 at Lv Albuquerque.
+note #15 = "Thru Coach Albuquerque Denver" printed sideways in the column between Lv Albuquerque and Flagstaff; at Flagstaff 1123 with a curved arrow pointing right into column 624.
+note 612 = At the foot, beside Los Angeles-Hollywood, a curved arrow in the column points from the Bakersfield part up to the San Diego part.
+↓ ↓ ↓ 420 ↓ ↓ 757p 423p | 1378 lv Las Vegas {▲} ar | ↑ R341 ↑ ↑ R1020p ↑ L1140 ↑
+↓ ↓ ↓ f ↓ ↓ f f | 1418 lv Rowe {▲} ar | ↑ f ↑ ↑ f ↑ f ↑
+↓ ↓ ↓ f ↓ ↓ f f | 1424 lv Pecos {▲} ar | ↑ f ↑ ↑ f ↑ f ↑
+↓ ↓ ↓ R600 ↓ ↓ R944p R603p | 1449 ar Santa Fe {▲} lv | ↑ 155 ↑ ↑ 840p ↑ 1005 ↑
+↓ ↓ ↓ 610 ↓ ↓ 1000p 610p | 1449 lv Santa Fe {▲} ar | ↑ R150 ↑ ↑ R830p ↑ R955 ↑
+↓ ↓ ↓ f ↓ ↓ f f | 1487 lv Algodones {▲} lv | ↑ f ↑ ↑ f ↑ f ↑
+↓ ↓ ↓ f ↓ ↓ f f | 1494 lv Bernalillo {▲} lv | ↑ f ↑ ↑ f ↑ f ↑
+R310 L1250p R345p L738 R1150p R1155p *1125p L735p | 1384 ar Albuquerque {▲} lv | 1159p •1225 1230p 1100 700p 430p 830 800
+400 135p 415p 845 1245 100 . 800p | 1511 lv Albuquerque {▲} ar | R1050p R1045p L1058 1000 L620p 330p . L700
+500 f 517p R947 145 202 . 902p | 1430 lv Laguna lv | 947p 944p 955 857 518p f . 559
+f f 533p f f 218 . f | 1442 lv San Fidel lv | 930p 927p 938 f 500p f . 543
+R540 R318p 558p R1029 R225 R243 . R944p | 1462 ar Grants {▲} lv | 905p 902p 914 816 434p 144p . 519
+545 323p 628p 1039 230 253 . 954p | 1462 lv Grants {▲} ar | R855p R852p R904 L751 R424p R134p . R509
+f f 638p 1054 f 308 . 1009p | 1473 lv Bluewater lv | 839p 836p 848 f 408p f . 454
+f f 726p 1144 f 356 . 1059p | 1511 lv Wingate lv | 749p 746p 752 f 312p f . 406
+L704 R442p R742p L1201p R349 R412 . R1116p | 1521 ar Gallup, N.M. {▲} lv | 733p 730p 735 632 255p 1212p . 350
+734 452p 747p 1231p 359 422 . 1126p | 1521 lv Gallup, N.M. {▲} ar | 703p L700p L705 R622 R245p L1142 . R340
+830 548p 843p 130p 455 520 . 1225 | 1563 lv Sanders, Ariz. {▲} lv | 607p 603p 609 526 148p 1045 . 244
+f f 902p 150p f 539 . 1245 | 1577 lv Navajo lv | 547p 544p 549 f 129p f . f
+909 627p 922p 210p 531 559 . 106 | 1592 lv Painted Desert lv | 527p 524p 529 447 109p 1005 . 205
+942 700p 955p 245p 603 633 . 140 | 1617 lv Holbrook {▲} lv | 453p 450p 455 413 1235p 932 . 132
+R1026 L744p R1036p R330p L643 717 . R224 | 1650 ar Winslow {▲} lv | 409p 405p 410 328 1150 848 . 1248
+1036 814p 1045p 340p 713 747 . 234 | 1650 lv Winslow {▲} ar | 358p R355p R355 R318 L1120 R838 . R1238
+L1156 R934p R1205 L500p R833 R907 . R354 | 1709 ar Flagstaff {▲} lv | 243p 240p 240 203 1005 723 . 1123p
+1226p 954p 1215 530p 853 927 . 414 | 1709 lv Flagstaff {▲, O} ar | R223p R220p R217 R143 R945 L653 1123p R1103p
+106p 1034p 1258 613p 933 1017 . ↓ | 1743 ar Williams {▲} lv | 138p 135p ↑ 101 ↑ 611 ↑ 1021p
+106p 1034p 1258 613p 933 1017 . ↓ | 1743 lv Williams {▲} ar | 138p 135p ↑ 101 ↑ 611 ↑ 1021p
+136p 1104p 131 646p 1003 1052 . ↓ | 1762 lv Ashfork {▲} ar | 105p 102p ↑ 1231 ↑ 541 ↑ ↑
+↓ ↓ ↓ ↓ ↓ ↓ . 605 | 1768 lv Jerome {▲} lv | ↑ ↑ 1228 ↑ 754 ↑ 938p ↑
+↓ ↓ R241 R756p ↓ L1202p . L715 | 1802 ar Prescott {▲} lv | 1150 ↑ 1120p ↑ 619 ↑ 830p ↑
+↓ ↓ 251 806p ↓ 1232p . 745 | 1802 lv Prescott {▲} ar | L1120 ↑ R1110p ↑ 614 ↑ R820p ↑
+↓ ↓ R421 R936p ↓ R202p . R915 | 1861 ar Wickenburg {▲} lv | 940 ↑ 930p ↑ 434 ↑ 640p ↑
+---
+↓ ↓ 431 953p ↓ 256p . 935 | 0 lv Wickenburg {▲} ar | 920 ↑ 930p ↑ 235 ↑ 635p ↑
+↓ ↓ 555 1115p ↓ 430p . 1055 | 54 ar Phoenix {▲, O} lv | 800 ↑ 800p ↑ 115 ↑ 515p ↑
+---
+↓ ↓ ↓ 800p ↓ 1245p . 800 | 0 lv Phoenix {▲} ar | 1055 ↑ 1115p ↑ 555 ↑ . ↑
+↓ ↓ ↓ 930p ↓ 210p . 920 | 54 ar Wickenburg {▲} lv | 935 ↑ 953p ↑ 431 ↑ . ↑
+---
+↓ ↓ ↓ 946p ↓ 212p . 925 | 1861 lv Wickenburg {▲} ar | R930 ↑ R920p ↑ R424 ↑ . ↑
+↓ ↓ ↓ 1051p ↓ 317p . 1030 | 1915 lv Salome, Ariz. lv | 830 ↑ 820p ↑ 324 ↑ . ↑
+↓ ↓ ↓ R1211 ↓ R437p . L1150 | 1977 ar Blythe, Cal. {▲} (MT) lv | 720 ↑ 710p ↑ 214 ↑ . ↑
+↓ ↓ ↓ 1221 ↓ 447p . 1220p | 1977 lv Blythe, Cal. {▲} (CDT) ar | L650 ↑ L640p ↑ R204 ↑ . ↑
+↓ ↓ ↓ R211 ↓ L537p . R210p | 2014 ar Indio, Cal. {▲} lv | 500 ↑ 450p ↑ 1214 ↑ . ↑
+↓ ↓ ↓ 221 ↓ 707p . 220p | 2014 lv Indio, Cal. {▲} ar | R450 ↑ R440p ↑ R1204 ↑ . ↑
+136p 1104p 141 ↓ 1003 ↓ . ↓ | 1762 lv Ashfork, Ariz. {▲} (MT) ar | ↑ 102p ↑ 1231 ↑ 541 . 951p
+R208p R1136p R213 ↓ R1035 ↓ . ↓ | 1787 ar Seligman {▲} (MT) lv | ↑ 1230p ↑ 1159p ↑ 509 . 919p
+118p 1046p 123 ↓ 945 ↓ . ↓ | 1787 lv Seligman {▲} (PT) ar | ↑ L1100 ↑ R1049p ↑ 359 . R809p
+R308p R1236 R313 ↓ L1135 ↓ . ↓ | 1874 ar Kingman {▲} lv | ↑ 910 ↑ 859p ↑ 209 . 619p
+318p 1246 323 ↓ 1205p ↓ . ↓ | 1874 lv Kingman {▲} ar | ↑ R901 ↑ R849p ↑ 159 . L549p
+406p 134 411 ↓ 1253p ↓ . ↓ | 1904 lv Oatman lv | ↑ 813 ↑ 801p ↑ 111 . 501p
+L506p R234 L511 ↓ R153p ↓ . ↓ | 1944 ar Needles, Calif. {▲} (PT) lv | ↑ 713 ↑ 701p ↑ 1211 . 401p
+636p 344 641 ↓ 303p ↓ . ↓ | 1944 lv Needles, Calif. {▲} (CDT) ar | ↑ L743 ↑ R751p ↑ R101 . R451p
+806p 509 811 ↓ 433p ↓ . ↓ | 2020 lv Amboy lv | ↑ 613 ↑ 626p ↑ 1136p . 326p
+815p R518 820 ↓ 442p ↓ . ↓ | 2028 ar Bagdad {▲} lv | ↑ 604 ↑ 617p ↑ 1127p . 317p
+815p 518 820 ↓ 442p ↓ . ↓ | 2028 lv Bagdad {▲} ar | ↑ 604 ↑ 617p ↑ 1127p . 317p
+840p 543 848 ↓ 510p ↓ . ↓ | 2049 lv Ludlow lv | ↑ 536 ↑ 552p ↑ 1102p . 252p
+906p L609 R916 ↓ L538p ↓ . ↓ | 2070 ar Poe lv | ↑ 508 ↑ 526p ↑ 1036p . 226p
+916p 639 926 ↓ 608p ↓ . ↓ | 2070 lv Poe ar | ↑ R458 ↑ L456p ↑ R1026p . R216p
+942p 705 954 ↓ 634p ↓ . ↓ | 2070 lv Daggett lv | ↑ 430 ↑ 430p ↑ 1000p . 150p
+954p 717 1002 ↓ 646p ↓ . ↓ | 2099 ar Barstow {▲} lv | ↑ 418 ↑ 418p ↑ 948p . 138p
+954p 717 1002 ↓ 646p ↓ . ↓ | 2099 lv Barstow {▲} ar | ↑ 418 ↑ 418p ↑ 948p . 138p
+1039p 802 1056 ↓ 731p ↓ . ↓ | 2168 lv Victorville {▲} lv | ↑ 328 ↑ 333p ↑ 903p . 1253p
+R1151p R914 R1231p 351 R842p R847p . R400p | 2176 lv San Bernardino {▲} lv | R320 R228 R310p R234p R1034p 804p . 1154
+1159p 922 ↓ 411 850p ↓ . 410p | 2179 ar Colton {▲} lv | ↑ 210 ↑ 216p 1016p 746p . 1116
+1159p 922 ↓ 411 850p ↓ . 410p | 2179 lv Colton {▲} ar | ↑ 210 ↑ 216p 1016p 746p . 1116
+1209 932 ↓ 421 900p ↓ . 421p | 2186 lv Riverside {▲} lv | ↑ 200 ↑ 206p 1006p 736p . 1106
+1234 957 ↓ 446 925p ↓ . 448p | 2203 lv Ontario {▲} lv | ↑ 135 ↑ 141p 941p 711p . 1041
+1244 1007 ↓ 456 935p ↓ . 458p | 2209 lv Pomona {▲} lv | ↑ 125 ↑ 131p 931p 701p . 1031
+109 1032 ↓ 521 1000p ↓ . 526p | 2227 lv El Monte {▲} lv | ↑ 100 ↑ 105p 905p 635p . 1005
+↓ ↓ 107p ↓ ↓ 919p . ↓ | 2196 lv Upland lv | 238 ↑ 228p ↑ ↑ ↑ . ↑
+↓ ↓ 146p ↓ ↓ 958p . ↓ | 2218 lv Arcadia lv | 159 ↑ 149p ↑ ↑ ↑ . ↑
+↓ ↓ 200p ↓ ↓ 1012p . ↓ | 2229 ar Pasadena {▲} lv | 145 ↑ 135p ↑ ↑ ↑ . ↑
+140 1105 235p 555 1030p 1045p . 600p | 2240 ar Los Angeles {▲} (CDT) lv | 110 1230 100p 1230p 830p 600p . 930
+---
+200 1145 245p 600 1145p 1145p . 645p | 2240 lv Los Angeles {▲} ar | 105 1120p 1250p 1150 805p 505p . 925
+300 1251p 351p 706 1251 1251 . 751p | 2263 lv Long Beach {▲} lv | 1204 1019p 1149 1049 738p 404p . 824
+435 338p 538p 853 233 233 . 938p | 2327 lv Oceanside {▲} lv | 1014p 829p 959 859 514p 214p . 639
+530 335p 635p 1005 330 330 . 1035p | 2365 ar San Diego {▲} lv | 915p 715p 900 745 415p 115p . 540
+---
+145 1215p 315p 800 . 1145p . 630p | 2240 lv Los Angeles {▲} ar | 1201 . 1115 1115 805p 530p . 840
+210 1242p 345p 830 . 1215 . 700p | 2249 lv Hollywood {▲} lv | 1134p ↑ ↑ ↑ 740p 456p . 815
+R452 R327p R645p R1130 . 310 . 959p | 2362 ar Bakersfield {▲} lv | 849p ↑ 745 745 440p 201p . 534
+502 337p 715p 1158 . 320 . 1011p | 2362 lv Bakersfield {▲} ar | L819p . L715 L715 L438p 159p . R524
+814 632p 1016p 304p . L634 . 105 | 2458 lv Fresno {▲} lv | 556p . 437 433 144p 1045 . 303
+952 753p 1154p 442p . 812 . 238 | 2514 lv Merced {▲} lv | 430p . 305 305 1146 905 . 141
+1058 903p 109 617p . 927 . 345 | 2552 lv Modesto {▲} lv | 325p . 153 153 1031 750 . 1230
+1126 L 136 650p . 956 . 412 | 2569 lv Manteca {▲} lv | L . 118 118 951 655 . L
+204p 1102p 336 852p . 1158 . 612 | 2639 ar Oakland {▲} lv | 115p . 1116p 1116p 746 501 . 1030p
+230p 1132p 405 925p . 1230p . 645 | 2544 ar San Francisco, Cal. {▲} lv | 1245p . 1045p 1045p 715 430 . 1000p
+---
+330p c1045p c315 1045p . 330p . 930 | lv San Francisco {⑤} ar | c110p 410p 1025p 1025p 630 . . 1025p
+405p 1120p 350 1120p . 405p . 1005 | lv Oakland ar | 1240p 340p 955p 955p 640 . . 955p
+657p 129 605 129 . 657p . 102p | ar Sacramento, Cal. (CDT) lv | 1018 1250p 700p 700p 348 . . 700p
+215 916 227p 916 . 215 . 845p | ar Medford, Ore. (PT) lv | 1235 315 910 910 615p . . 910
+1230p 700p 1159p 700p . 1230p . 605 | ar Portland, Ore. lv | 300p 630p 1145p 1145p 730 . . 1145p
+700p 100 600 100 . 700p . 1220p | ar Seattle, Wash. {⑤} (PT) lv | 830 1201p 545p 545p 1259 . . 545p
+
+[table 7612 condensed] Condensed schedule, San Francisco-Los Angeles-Phoenix-Albuquerque-Wichita-Salina-Kansas City-Chicago
+at: 0.65 0.04 0.885 0.55
+text: Read down. The head "Eastbound Run 604 Run 602 Run 610" stands below the Seattle-San Francisco part
+reads: down
+cols: | 604 Ex 602 Ex@2 610 Ex@3
+kind Ex,Ex@2,Ex@3 = example day
+| ^ | AM . PM . AM .
+| lv Seattle, Wash. {⑤} (PT) | 830 Sun 545p Sun 1259 Sun
+| lv Portland, Ore. | 300p Sun 1145p Sun 730 Sun
+| lv Medford, Ore. (PT) | 1235 Mon 910 Mon 615p Sun
+| lv Sacramento, Cal. (CDT) | 1018 Mon 700p Mon 348 Mon
+| ar Oakland, Cal. | 1240p Mon 955p Mon 600 Mon
+| ar San Francisco, Cal. {⑤} | 110p Mon 1025p Mon c630 Mon
+---
+| lv San Francisco, Calif. {▲} | 1245p Mon 1045p Mon 715 Mon
+| ar Los Angeles, Calif. {▲} | 1201 Tue 1115 Tue 805p Mon
+---
+| lv Los Angeles, Cal. {▲} (CDT) | 110 Tue 100p Tue 830p Mon
+| lv Wickenburg, Ariz. {▲} (MT) | 935 Tue 953p Tue 431 Tue
+| ar Phoenix, Ariz. {▲} | 1055 Tue 1115p Wed 555 Tue
+---
+| lv Phoenix, Ariz. {▲} | 800 Tue 800p Tue 115 Tue
+| lv Wickenburg, Ariz. {▲} | 940 Tue 930p Tue 434 Tue
+---
+| lv Ashfork, Ariz. {▲} | 105p Tue ↓ . ↓ .
+| lv Flagstaff, Ariz. {▲} | 243p Tue 240 Wed 1005 Tue
+| ar Albuquerque, N.M. {▲} | 1050p Tue 1058 Wed 620p Tue
+---
+| lv Albuquerque, N.M. {▲} | 1159p Tue 1230p Wed 700p Tue
+| lv Trinidad, Colo. {▲} (MT) | ↓ . ↓ . 200 Wed
+| lv Dalhart, Tex. {▲} (CT) | 815 Wed 845p Wed ↓ .
+| ar Wichita, Kans. {▲} | 535p Wed 545 Thu ↓ .
+---
+| lv Wichita, Kans. {▲} | 645p Wed 730 Thu ↓ .
+| lv Emporia, Kans. {▲} | 933p Wed 1023 Thu ↓ .
+| lv Salina, Kans. {▲} | ↓ . ↓ . 502p Wed
+| ar Kansas City, Mo. {▲} | 1245 Thu 215p Thu 1115p Wed
+---
+| lv Kansas City, Mo. {▲} | 130 Thu 230p Thu 130 Thu
+| lv Quincy, Ill. {▲} | 845 Thu 1023p Thu 845 Thu
+| lv Peoria, Ill. {▲} | 115p Thu 220 Fri 115p Thu
+| ar Chicago, Ill. {▲} | 545p Thu 655 Fri 545p Thu
+[note] c-Connection via Oakland.
+
+[table 7612A] Phoenix-Los Angeles
+at: 0.64 0.56 0.88 0.95
+clock: Mountain Standard to Blythe; California Daylight from Blythe
+text: printed sideways. The first and last column of the page hold only dashes
+cols: 629 609 603,615 | 604,612 602,614 610
+note 603,615 = Both run numbers 603 and 615 stand over the one column.
+note 604,612 = Both run numbers 604 and 612 stand over the one column.
+note 602,614 = Both run numbers 602 and 614 stand over the one column.
+AM PM . | ^ | . . AM
+800 800p 1245p | 0 lv Phoenix, Ariz. {▲} (MST) ar | 1055 1115p 555
+f 822p 105p | 9 lv Glendale {▲} lv | f 1055p 536
+f 832p 115p | 13 lv Peoria lv | f 1048p 526
+R920 930p 210p | 53 ar Wickenburg {▲} lv | 935 953p 431
+925 946p 212p | 53 lv Wickenburg {▲} ar | R930 R920p R424
+R1025 1046p 312p | 107 ar Salome, Ariz. {▲} lv | 830 820p 324
+1030 1051p 317p | 107 lv Salome, Ariz. {▲} ar | R825 R815p R319
+1141 1202 428p | 165 ar Quarantine Sta. Cal. lv | f . f
+1146 1207 433p | 165 lv Quarantine Sta. Cal. ar | f f f
+L1150 1211 R437p | 167 ar Blythe {▲} (MT) lv | 720 710p 214
+1220p 1221 447p | 167 lv Blythe {▲} (CDT) ar | L650 L640p R204
+f f f | 216 ar Desert Center lv | f f f
+f f f | 216 lv Desert Center ar | f f f
+R210p R211 637p | 264 ar Indio {▲} lv | 500 450p 1214
+220p 221 707p | 264 lv Indio {▲} ar | R450 R440p R1204
+f f f | 307 lv Banning lv | f f f
+f f f | 313 ar Beaumont lv | f f f
+f f f | 313 lv Beaumont ar | f f f
+f f f | 329 lv Redlands {▲} lv | f f f
+350p R351 837p | 340 ar San Bernardino {▲} lv | 320 310p 1034p
+400p 405 842p | 340 lv San Bernardino {▲} ar | R310 R300p R1024p
+410p 411 850p | 346 ar Colton {▲} lv | 210 216p 1016p
+421p 421 900p | 351 lv Riverside {▲} lv | 200 206p 1006p
+448p 446 925p | 368 lv Ontario {▲} lv | 135 141p 941p
+458p 456 935p | 374 lv Pomona {▲} lv | 125 131p 931p
+526p 521 1000p | 392 lv El Monte {▲} lv | 100 105p 905p
+600p 555 1045p | 405 ar Los Angeles, Cal. {▲} lv | 110 100p 830p
+PM AM PM | ^ | AM PM PM
+
+[note] MISPRINT? Table 7612, run 610-04 reading up: Oakland 640 printed after San Francisco 630 in the order of the run; the condensed schedule has Oakland 6 00.
+[note] MISPRINT? Table 7612A, columns 604,612: Lv Los Angeles 1 10 stands above Lv El Monte 1 00 (run 604 leaves Los Angeles 1 10, run 612 12 30).
+[note] MISPRINT? Table 7612, run 627: Lv Oceanside 3 38, Ar San Diego 3 35.
