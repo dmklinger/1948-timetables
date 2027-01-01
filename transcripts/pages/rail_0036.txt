@@ -1,0 +1,125 @@
+format: 2
+page: rail_0036
+printed: 26
+kind: air
+company: Braniff International Airways
+text: Love Field, Dallas 9, Texas
+text: Airport to Airport
+
+[signs]
+● = DC-4 equipment. All other flites are DC-3 equipment.
+♮ = Operates with DC-3 equipment.
+c = Connects with C. M. A.
+p = Pan-American Airways.
+▲ = Moline Airport also serves Davenport, Ia., and Rock Island, Ill.
+♯ = Flights 15 and 50 operate daily, except Sunday, between Laredo and Nuevo Laredo.
+↓ = arrow line down the column: the flight passes these rows without stopping there.
+
+[note] Meals-Complimentary meals will be served aloft on all flights at regular meal hours. In addition, light refreshments are available between meal hours.
+[note] (C. T.)-Central time.
+
+[table] Southbound
+at: 0.09 0.16 0.96 0.535
+clock: Central
+text: All flights daily, except as noted.
+cols: | - - - 21 - - 31 - - 53 51 - 61 69 - - 41 821
+kind 4,7,11,13,17 = DC-4
+note 821 = Cargo only. Operates daily, except Sunday and Monday. (printed sideways in the column, below flight 821)
+note #1,#2,#3,#4,#5,#6,#7,#8,#9,#11,#12,#13,#14,#15,#16 = AM and PM are printed beside figures or as marks in the column.
+| ^ | . . . . . . . . . AM . . . . . . . .
+| lv Chicago | . . . 1205 . . 800 . . 840 1030 . 340p . . . 615p 230
+| ar Moline {▲} | . . . ↓ . . ↓ . . 941 ↓ . ↓ . . . ↓ ↓
+| lv Moline {▲} | . . . ↓ . . ↓ . . 951 ↓ . ↓ . . . ↓ ↓
+| ar Burlington | . . . ↓ . . ↓ . . 1021 ↓ . ↓ . . . ↓ ↓
+| lv Burlington | . . . ↓ . . ↓ . . 1031 ↓ . ↓ . . . ↓ ↓
+| ar Kansas City | . . . 220 . . 1015 . . 1156 1245p . ↓ . . . 830p 510
+| lv Kansas City | . . . 240 . . 1035 . . 1210p 105p . ↓ . . . 850p 540
+| ar Topeka | . . . ↓ . . ↓ . . 1238p ↓ . ↓ . . . ↓ ↓
+| lv Topeka | . . . ↓ . . ↓ . . 1248p ↓ . ↓ . . . ↓ ↓
+| ar Wichita | . . . 345 . . ↓ . . 145p 210p . ↓ . . . 955p ↓
+| lv Wichita | . . . 400 . . ↓ . . 155p 225p . ↓ . . . 1010p ↓
+| ar Ponca City | . . . ↓ . . ↓ . . 225p ↓ . ↓ . . . ↓ ↓
+| lv Ponca City | . . . ↓ . . ↓ . . 230p ↓ . ↓ . . . ↓ ↓
+| ar Oklahoma City | . . . 500 . . ↓ . . 310p 325p . ↓ PM . . 1110p ↓
+| lv Oklahoma City | . . . 515 . . ↓ . . PM 340p . ↓ 645p . . 1125p ↓
+| ar Fort Worth | . . . 620 . . ↓ . . . ↓ . ↓ ↓ . . ↓ 830
+| lv Fort Worth | . . . 635 . . ↓ . . . ↓ . ↓ ↓ . . ↓ 900
+| ar Dallas | . . . 655 . . 100p . . . 445p . 800p 757p . . 1230 920
+---
+| ^ | [14] [19] [●25] [●21] [15] [●33] [●31] [35] [59] . [●51] [●55] [●61] PM [●65] [17] . .
+| ^ | . . AM . AM PM . PM PM . . PM . . . . . .
+| lv Dallas | . . 750 730 1000 135p 130p 215p 505p . 510p 520p 830p . 825p . . .
+| ar Fort Worth | . . ↓ ↓ ↓ 155p ↓ ↓ 525p . ↓ ↓ ↓ . ↓ . . .
+| lv Fort Worth | . . ↓ ↓ ↓ 210p ↓ ↓ 535p . ↓ ↓ ↓ . ↓ . . .
+| ar Waco | . . ↓ ↓ 1039 ↓ ↓ 254p 614p . ↓ ↓ ↓ . ↓ . . .
+| lv Waco | . . ↓ ↓ 1049 ↓ ↓ 304p 624p . ↓ ↓ ↓ . ↓ . . .
+| ar Houston | AM AM 913 ↓ ↓ ↓ 253p 415p ↓ . ↓ 655p ↓ . 948p PM . .
+| lv Houston | 610 745 ♮945 ↓ ↓ ↓ . 430p ↓ . ↓ 710p ↓ . 1005p 740p . .
+| ar Galveston | 633 ↓ ♮1008 ↓ ↓ ↓ . ↓ ↓ . ↓ 733p ↓ . ↓ ↓ . .
+| lv Galveston | AM ↓ AM ↓ ↓ ↓ . ↓ ↓ . ↓ PM ↓ . ↓ ↓ . .
+| ar Austin | . 850 . 835 1129 315p . ↓ 704p . 615p . 935p . ↓ 845p . .
+| lv Austin | . 900 . 850 1139 330p . ↓ 714p . 630p . 950p . ↓ 855p . .
+| ar San Antonio | . 935 . 925 1214p 405p . ↓ 749p . 705p . 1025p . ↓ 930p . .
+| lv San Antonio | . AM . ♮950 1230p PM . ↓ 800p . . . ♮1040p . ↓ PM . .
+| ar Corpus Christi | . . . ♮1050 ↓ . . 550p 900p . . . ♮1140p . 1113p . . .
+| lv Corpus Christi | . . . ♮1100 ↓ . . 600p PM . . . . . . . . .
+| ar Brownsville | . . . ♮1200{Noon} ↓ . . 700p . . . . . . . . . .
+| ar Laredo | . . . . 133p . . PM . . . . . . . . . .
+| lv Laredo | . . . . ♯158p . . . . . . . . . . . . .
+| ar Nuevo Laredo | . . . . ♯210p . . . . . . . . . . . . .
+---
+| ar Mexico City | . . . . c640p . . . . . . . . . . . . .
+| ^ | . . . . PM . . . . . . . . . . . . .
+
+[table] Northbound
+at: 0.09 0.535 0.96 0.915
+clock: Central
+text: All flights daily, except as noted.
+cols: | 19 10 24 20 - 32 34 40 44 50 54 52 12 18 64 60 -
+kind 24,20,32,40,50,54,60 = DC-4
+note 840 = Cargo only. Operates daily, except Saturday and Sunday. (printed sideways above flight 840)
+| ^ | . . . . . . . . . . . AM . . . . .
+| lv Mexico City | . . . . . . . . . c930 . p700 . . . . .
+---
+| lv Nuevo Laredo | . . . . . . . . . ♯♮225p . ↓ . . . . .
+| ar Laredo | . . . . . . . . . ♯♮237p . ↓ . . . . .
+| lv Laredo | . . . . . . . . . ♮320p . ↓ . . . . .
+| lv Brownsville | . . . . . . . . . ↓ . 115p . . . ♮815p .
+| ar Corpus Christi | . . . . . . AM . . ↓ . 215p . . PM ♮915p .
+| lv Corpus Christi | . . 610 . . . 805 . . ↓ . 225p . . 930p ♮925p .
+| ar San Antonio | . AM ↓ . . . 905 . . ♮423p . 325p PM . ↓ ♮1025p .
+| lv San Antonio | . 730 ↓ 700 . . 920 145p . 445p . 340p 510p . ↓ 1055p .
+| ar Austin | . 803 ↓ 730 . . 953 215p . 515p . 413p 543p . ↓ 1125p .
+| lv Austin | . 813 ↓ 745 . . 1003 230p . 530p . 423p 553p . ↓ 1140p .
+| ar Galveston | AM ↓ ↓ ↓ . . ↓ ↓ PM ↓ . ↓ ↓ PM ↓ ↓ .
+| lv Galveston | 650 ↓ ↓ ↓ . . ↓ ↓ 1250p ↓ . ↓ ↓ 1015p ↓ ↓ .
+| ar Houston | 713 918 715 ↓ . . ↓ ↓ 113p ↓ . ↓ 658p 1038p 1045p ↓ .
+| lv Houston | AM AM 730 ↓ . 1040 ↓ ↓ 130p ↓ 510p ↓ PM PM 1055p ↓ .
+| ar Waco | . . ↓ ↓ . ↓ 1042 ↓ 240p ↓ ↓ 502p . . 1205 ↓ .
+| lv Waco | . . ↓ ↓ . ↓ 1052 ↓ 250p ↓ ↓ 512p . . 1215 ↓ .
+| ar Fort Worth | . . ↓ ↓ . ↓ 1130 ↓ ↓ ↓ ↓ 550p . . ↓ ↓ .
+| lv Fort Worth | . . ↓ ↓ . ↓ 1140 ↓ ↓ ↓ ↓ 600p . . ↓ ↓ .
+| ar Dallas | . . 848 845 . 1158 1200 330p 328p 630p 628p 620p . . 1253 1240 .
+| ^ | . . . . . . Noon . PM . . PM . . AM . .
+---
+| ^ | . . . [●20] [22] [●32] . [●40] . [●50] . . . . . [●60] [840]
+| ^ | . . . . AM . . . . . . . . . . . .
+| lv Dallas | . . . 920 955 1230p . 400p . 650p . . . . . 110 610p
+| ar Fort Worth | . . . ↓ ↓ ↓ . ↓ . ↓ . . . . . ↓ ↓
+| lv Fort Worth | . . . ↓ ↓ ↓ . ↓ . ↓ . . . . . ↓ ↓
+| ar Oklahoma City | . . . ↓ 1105 130p . 500p . ↓ . . . . . 210 720p
+| lv Oklahoma City | . . . ↓ 1115 145p . 515p . ↓ . . . . . 225 730p
+| ar Ponca City | . . . ↓ 1155 ↓ . ↓ . ↓ . . . . . ↓ ↓
+| lv Ponca City | . . . ↓ 1200 ↓ . ↓ . ↓ . . . . . ↓ ↓
+| ar Wichita | . . . ↓ 1230p 240p . 610p . ↓ . . . . . 320 833p
+| lv Wichita | . . . ↓ 1240p 255p . 625p . ↓ . . . . . 335 843p
+| ar Topeka | . . . ↓ 133p ↓ . ↓ . ↓ . . . . . ↓ ↓
+| lv Topeka | . . . ↓ 143p ↓ . ↓ . ↓ . . . . . ↓ ↓
+| ar Kansas City | . . . 1145 210p 355p . 725p . ↓ . . . . . 435 951p
+| lv Kansas City | . . . 1205p 225p 415p . 745p . ↓ . . . . . 455 1010p
+| ar Burlington | . . . ↓ 345p ↓ . ↓ . ↓ . . . . . ↓ ↓
+| lv Burlington | . . . ↓ 355p ↓ . ↓ . ↓ . . . . . ↓ ↓
+| ar Moline {▲} | . . . ↓ 425p ↓ . ↓ . ↓ . . . . . ↓ ↓
+| lv Moline {▲} | . . . ↓ 435p ↓ . ↓ . ↓ . . . . . ↓ ↓
+| ar Chicago | . . . 210p 534p 620p . 950p . 1050p . . . . . 700 1230
+| ^ | . . . . PM . . . . . . . . . . . .

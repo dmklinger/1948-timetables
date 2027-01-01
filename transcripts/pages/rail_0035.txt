@@ -1,0 +1,133 @@
+format: 2
+page: rail_0035
+printed: 25
+kind: air
+company: American Airlines
+text: Transatlantic Service. American Overseas Airlines, Inc.
+
+[signs]
+† = Daily, except Sunday
+‡ = daily, except Saturday
+a (a small raised a before the hour) = meal served to thru passengers only
+c (a small raised c) = arriving Fort Worth, via Dallas
+f = flag stop to pick up or discharge revenue passengers
+o (a small italic o) = daily, except Saturday, Sunday and holidays
+r (a small raised r) = arrival time
+s (a small raised s) = stops Sunday only
+v (a sign like an italic v) = via connecting flight
+y (a small italic y) = advance reservations to or from Tulsa will not be accepted
+z (a small italic z) = meal served to Buffalo and Rochester passengers deplaning at Syracuse
+⊡ = Local passengers will not be carried between Monterrey and Mexico City; International passengers may stop-over at Monterrey provided through tickets are purchased in advance
+★ = Complimentary meal served aloft after departure from station
+▲ = Operated with Constellation equipment
+# (printed like a sharp sign or double dagger) = Daily, except Sunday; via connecting flight
+√ (a sign like a check mark or slanted v) = Daily, except Sunday, Monday and days after holidays
+■ = Complimentary meals served at the Airport Terminal indicated
+Ψ (trident or fork) = Meal served to boarding passengers only
+: (like two dots) = Leaving time
+♣ (a small sign like a tree or arrowhead) = Time shown is for Newark
+⊙ = This flight, or indicated portion, operated with 4-Engine Flagship DC-4 equipment
+◗ (half moon) = This flight, or indicated portion, operated with DC-3 equipment
+○ = In terms of Local Daylight Time, all flights will operate one hour later than shown
+△ = Effective April 18, Shannon will observe Local Daylight Time and all flights will operate one hour later than shown
+□ = Effective April 25, "Daylight Saving" time will be observed and all flights will operate one hour later than shown
+↓ = arrow line down the column: the flight passes these rows without stopping there.
+
+[note] EXPLANATION OF SIGNS.-Pages 20-25. C.T.-Central time. E.T.-Eastern time. L.S.T.-Local Standard time. M.T.-Mountain time. P.T.-Pacific time. a.m. times in light face, p.m. times in bold face.
+
+[table 17] THE UNITED STATES, NEWFOUNDLAND, ICELAND, IRELAND, SCOTLAND, THE UNITED KINGDOM, NORWAY, DENMARK, SWEDEN, FINLAND, HOLLAND and GERMANY
+at: 0.10 0.19 0.96 0.505
+date: 1948-03-25
+clock: Local Standard time (LST at the head of every column)
+cols: | 150 150 152 156 154 160 158 132 134 142 140
+days: | Sunday Thursday Tuesday Friday Saturday Monday_Wedn'sday Sunday_Wedn'sday_Saturday Monday Thursday Tuesday_Thursday Sunday
+kind 150,150@2,152,156,154,160,158 = Constellation
+kind 132,134,142,140 = DC-4
+name 150 = The London Mercury.
+name 150@2 = The Irish Mercury.
+name 152,156,154,160 = The London Mercury.
+note 152 rows London to Frankfurt-am-Main = ⊙ (on a brace beside this portion)
+note 156 rows London to Berlin = ⊙ (on a brace beside this portion)
+note 142,140 rows Stockholm to Helsinki = ◗ beside the times at Stockholm (leaving) and Helsinki (arriving)
+| ^ | ▲ ▲ ▲ ▲ ▲ ▲ ▲ ⊙ ⊙ ⊙ ⊙
+| ^ Washington, D.C. | . . . AM . . . . . . .
+| lv Washington, D.C. (National Airport) | . . . 1000 . . . . . . .
+| ar Philadelphia, Pa. (Southwest Airport) {□} | . . . f1050 . . . . . . .
+| lv Philadelphia, Pa. (Southwest Airport) {□} | . . . f1105 . . . . . . .
+| ar New York, N.Y. (La Guardia Field) {□} | PM PM PM 1150 PM PM PM Noon AM Noon Noon
+| lv New York, N.Y. (La Guardia Field) {□} | ★100p ★100p ★100p ★100p ★100p 100p ★700p ★1200 1000 ★1200 1200
+| ar Boston, Mass. (Logan International Airport) {□} | - - - - - 155p - - 1115 - f115p
+| lv Boston, Mass. (Logan International Airport) {□} | - - - - - ★225p - - ★1145 - ★f145p
+| ar Gander, Newfoundland (Newfoundland Airport) | - - 645p - f645p - - 650p 540p 650p 740p
+| lv Gander, Newfoundland (Newfoundland Airport) | - - ★745p - ★f745p - - ★750p ★640p ★750p ★840p
+| ar Reykjavik, Iceland (Keflavik Airport) | - - - - - - - - - 615 705
+| lv Reykjavik, Iceland (Keflavik Airport) | - - - - - - - - - ★700 ★750
+| ar Shannon Airport (Ireland) {△} | ■545 ■545 ■650 ■545 ■650 ■620 ■1145 - - ↓ ↓
+| lv Shannon Airport (Ireland) {△} | 630 630 735 630 735 705 ★1230p - - ↓ ↓
+| ar Glasgow, Scotland (Prestwick Airport) | - - - - - - ↓ 920 810 ↓ ↓
+| lv Glasgow, Scotland (Prestwick Airport) | - - - - - - ↓ ★950 ★840 ↓ ↓
+| ar London, England (London Airport) {○} | 820 820 925 820 925 855 ↓ ↓ ↓ ↓ ↓
+| lv London, England (London Airport) {○} | AM AM ★230p ★230p AM AM ↓ ↓ ↓ ↓ ↓
+| ar Oslo, Norway (Gardermoen Airport) | . . ↓ ↓ . . ↓ ↓ ↓ ↓ 350p
+| lv Oslo, Norway (Gardermoen Airport) | . . ↓ ↓ . . ↓ ↓ ↓ ↓ ★420p
+| ar Copenhagen, Denmark (Kastrup Airport) | . . ↓ ↓ . . ↓ ↓ ↓ 410p -
+| lv Copenhagen, Denmark (Kastrup Airport) | . . ↓ ↓ . . ↓ ↓ ↓ ★440p -
+| ar Stockholm, Sweden (Bromma Airport) | . . ↓ ↓ . . ↓ ↓ ↓ 640p 600p
+| lv Stockholm, Sweden (Bromma Airport) | . . ↓ ↓ . . ↓ ↓ ↓ ◗830 ◗830
+| ar Helsinki, Finland (Malmi Airport) | . . ↓ ↓ . . ↓ ↓ ↓ ◗1125 ◗1125
+| lv Helsinki, Finland (Malmi Airport) | . . ↓ ↓ . . ↓ ↓ ↓ AM AM
+| ar Amsterdam, Holland (Schiphol Airfield) {□} | . . ↓ ↓ . . 415p ↓ ↓ . .
+| lv Amsterdam, Holland (Schiphol Airfield) {□} | . . ↓ ↓ . . 445p ↓ ↓ . .
+| ar Frankfurt-am-Main, Germany (Rhein Main Airfield) | . . 555p 555p . . 600p 225p 115p . .
+| lv Frankfurt-am-Main, Germany (Rhein Main Airfield) | . . PM 630p . . PM 255p PM . .
+| ar Berlin, Germany (Tempelhof Airdrome) | . . . 810p . . . 435p . . .
+| ^ (Tempelhof Airdrome) | . . . PM . . . PM . . .
+
+[table 17] GERMANY, HOLLAND, FINLAND, SWEDEN, DENMARK, NORWAY, THE UNITED KINGDOM, SCOTLAND, IRELAND, ICELAND, NEWFOUNDLAND and THE UNITED STATES
+at: 0.10 0.53 0.96 0.85
+date: 1948-03-25
+clock: Local Standard time (LST at the head of every column)
+cols: | 151 151 155 157 161 159 153 133 135 143 141
+days: | Tuesday_Friday_Sunday Thursday Saturday Wedn'sday Monday Monday_Friday Tuesday Thursday Sunday Thursday_Saturday Tuesday
+kind 151,151@2,155,157,161,159,153 = Constellation
+kind 133,135,143,141 = DC-4
+name 151 = The New York Mercury.
+name 151@2 = The Irish Mercury.
+name 155,157,161 = The New York Mercury.
+note 155,157 rows Frankfurt-am-Main to London = ⊙ (on a brace beside this portion)
+note 143,141 rows Helsinki to Stockholm = ◗ beside the times at Helsinki (leaving) and Stockholm (arriving)
+| ^ | ▲ ▲ ▲ ▲ ▲ ▲ ▲ ⊙ ⊙ ⊙ ⊙
+| ^ Berlin, Germany | . . . AM . . . . AM . .
+| lv Berlin, Germany (Templehof Airdrome) | . . . 945 . . . . 1130 . .
+| ar Frankfurt-am-Main, Germany (Rhein Main Airfield) | . . Noon 1130 . PM PM AM 115p . .
+| lv Frankfurt-am-Main, Germany (Rhein Main Airfield) | . . ★1200 ★1200 . 300p 300p ★145p ★145p . .
+| ar Amsterdam, Holland (Schiphol Airfield) {□} | . . ↓ ↓ . 420p 420p ↓ ↓ . .
+| lv Amsterdam, Holland (Schiphol Airfield) {□} | . . ↓ ↓ . ★450p ★450p ↓ ↓ . .
+| ar Helsinki, Finland (Malmi Airport) | . . ↓ ↓ . ↓ ↓ ↓ ↓ PM PM
+| lv Helsinki, Finland (Malmi Airport) | . . ↓ ↓ . ↓ ↓ ↓ ↓ ◗1225p ◗1225p
+| ar Stockholm, Sweden (Bromma Airport) | . . ↓ ↓ . ↓ ↓ ↓ ↓ ◗130p ◗130p
+| lv Stockholm, Sweden (Bromma Airport) | . . ↓ ↓ . ↓ ↓ ↓ ↓ 200p 200p
+| ar Copenhagen, Denmark (Kastrup Airport) | . . ↓ ↓ . ↓ ↓ ↓ ↓ 410p -
+| lv Copenhagen, Denmark (Kastrup Airport) | . . ↓ ↓ . ↓ ↓ ↓ ↓ ★440p -
+| ar Oslo, Norway (Gardermoen Airport) | . . ↓ ↓ . ↓ ↓ ↓ ↓ ↓ 345p
+| lv Oslo, Norway (Gardermoen Airport) | . . ↓ ↓ . ↓ ↓ ↓ ↓ ↓ ★415p
+| ar London, England (London Airport) {○} | PM PM 135p 135p PM ↓ ↓ ↓ ↓ ↓ ↓
+| lv London, England (London Airport) {○} | 330p 330p 330p 330p 330p ↓ ↓ ↓ ↓ ↓ ↓
+| ar Glasgow, Scotland (Prestwick Airport) | - - - - - ↓ ↓ 430p 430p ↓ ↓
+| lv Glasgow, Scotland (Prestwick Airport) | - - - - - ↓ ↓ ★530p ★530p ↓ ↓
+| ar Shannon Airport (Ireland) {△} | ■525p ■525p ■525p ■525p ■525p ■640p ■640p - - ↓ ↓
+| lv Shannon Airport (Ireland) {△} | ★625p ★625p ★625p ★625p ★625p ★740p ★740p - - ↓ ↓
+| ar Reykjavik, Iceland (Keflavik Airport) | - - - - - - - 915p 915p 1015p 930p
+| lv Reykjavik, Iceland (Keflavik Airport) | - - - - - - - ★1000p ★1000p ★1100p ★1015p
+| ar Gander, Newfoundland (Newfoundland Airport) | 1240 1240 1240 1240 1240 155 155 420 420 520 425
+| lv Gander, Newfoundland (Newfoundland Airport) | ★125 ★125 ★125 ★125 ★125 ★240 ★240 ★505 ★505 ★605 ★520
+| ar Boston, Mass (Logan International Airport) {□} | - - - - 420 - 535 - 855 - f910
+| lv Boston, Mass (Logan International Airport) {□} | - - - - 450 - 605 - 925 - f940
+| ar New York, N.Y. (La Guardia Field) {□} | 510 510 510 510 600 625 715 1000 1045 1100 1100
+| lv New York, N.Y. (La Guardia Field) {□} | AM AM AM 555 AM AM AM AM AM AM AM
+| ar Philadelphia, Pa. (Southwest Airport) {□} | . . . f645 . . . . . . .
+| lv Philadelphia, Pa. (Southwest Airport) {□} | . . . f700 . . . . . . .
+| ar Washington, D.C. (National Airport) | . . . 755 . . . . . . .
+| ^ (National Airport) | . . . AM . . . . . . .
+
+[note] MISPRINT? Table 17, flight 133: AM is printed at Frankfurt above the bold 1 45 leaving time; 1 45 P M is meant (leaves Glasgow 5 30 P M).
