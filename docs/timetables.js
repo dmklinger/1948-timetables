@@ -186,6 +186,19 @@ export class Timetables {
    * there only as many must go as come back, and the timetable shows that. One that ends where it began has come back by itself.
    */
   returns(v) { const { net } = this, { first, last } = net.headOf(v); if (net.P[first] === net.P[last] && net.P[first] >= 0) return false; return !!v.title || net.forks(v) || (net.miles(net.P[first], net.P[last]) ?? 0) > FAR || Math.max(0, ...this.of(v).map(s => Math.min(...this.count(s, 'weekday')))) <= FEW; }
+  /**
+   * Is the return of a train or bus one of its own? That of one with a name is, and of one that has few beside it, or whose number is the next one: No. 155 and No. 156. In a big group of the same company between the same towns any other would do as well, and the timetable shows how often they go.
+   */
+  specific(v) {
+    const { net } = this, w = net.returnOf(v); if (!w || v.title || w.title) return !!w; const ends = v => { const l = net.mine(v)[0].nodes; return `${net.modeOf(v.runs[0])}|${net.ownerOf(v)}|${l[0].p}|${l.at(-1).p}`; };
+    if (!this.groups) { this.groups = new Map(); for (const o of net.trips) if (!o.title && net.mine(o)[0]?.nodes.length) { const k = ends(o); this.groups.set(k, (this.groups.get(k) || 0) + 1); } }
+    return Math.max(this.groups.get(ends(v)) || 0, this.groups.get(ends(w)) || 0) <= FEW || w.turn === v.id && net.miles(...net.mine(v)[0].nodes.filter((_, i, l) => !i || i === l.length - 1).map(q => q.p)) > FAR && Math.abs(parseInt(net.numberOf(v)) - parseInt(net.numberOf(w))) === 1;
+  }
+  /** Where a train and its return go by different lines: [the towns of the one, those of the other], the biggest one or two of each, in the order of the ride. null: they go the same way, or one has no town that would tell. */
+  lines(v, w) {
+    const { net } = this, [a, b] = [v, w].map(v => net.mine(v)[0].nodes.map(q => q.p)), off = (l, o) => l.filter((p, i) => { if (!i || i === l.length - 1 || o.includes(p)) return false; const k = l.slice(0, i).findLast(p => o.includes(p)), m = l.slice(i + 1).find(p => o.includes(p)); if (k === undefined || m === undefined) return false; const s = [o.indexOf(k), o.indexOf(m)].sort((a, b) => a - b), on = o.slice(s[0], s[1] + 1); return on.length > 1 && on.slice(1).every((q, j) => { const d = net.miles(on[j], q); return net.miles(on[j], p) + net.miles(p, q) - d > Math.max(12, .15 * d); }); });
+    const two = [off(a, b), off(b, a)]; return two.every(l => l.length) ? two.map(l => { const big = l.slice().sort((p, q) => net.places[q].pop - net.places[p].pop || net.places[q].count - net.places[p].count).slice(0, 2); return l.filter((p, i) => big.includes(p) && l.indexOf(p) === i); }) : null;
+  }
   /** The towns where one of two trains begins or ends that the other does not call at: [those of v, those of w]. Two mirrors have none. */
   unlike(v, w) {
     const { net } = this, ends = o => [...new Set(net.mine(o).flatMap(l => [!l.from && l.nodes[0].p, !l.to && l.nodes.at(-1).p]).filter(p => p >= 0 && p !== false))], only = (o, q) => { const on = net.mine(q).flatMap(l => l.nodes.map(q => q.p)); return ends(o).filter(p => !on.some(r => r === p || (net.miles(p, r) ?? 99) < 8)); };
