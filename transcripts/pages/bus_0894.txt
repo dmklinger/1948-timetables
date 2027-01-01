@@ -1,0 +1,138 @@
+format: 2
+page: bus_0894
+printed: 890
+kind: timetable
+company: Virginia Trailways
+text: Table 8007
+
+[signs]
+▲ = ? not explained on this page
+f = ? not explained (flag stop)
+↓ = bus passes (arrow)
+↑ = bus passes (arrow)
+X = Will operate via Manassas and Vint Hill Farms.
+T = Through trips Charlotte, N.C. to New York or reverse direction.
+■ = Rebel Limited will stop at those points to discharge passengers originating at Washington, D.C. or North of Washington, D.C.
+‡ (printed like two dots with a stroke) = Run 126.
+a = Run 122.
+TC = Through bus Washington, D.C. to Charlotte, N.C. or reverse direction.
+(1) = Carolina Trailways.
+▬ = heavy black bar in a column: one bus ends, another begins
+
+[table 8007] Washington, D.C.-Culpeper-Charlottesville-Lynchburg-Yanceyville, N.C.-Burlington-Charlotte, N.C.
+at: 0.04 0.05 0.97 0.805
+date: 1948-05-01
+clock: Eastern Standard Time
+cols: 121 151 119 117 115 113 111 109 107 105 103 101 160 | 104 106 152 108 110 112 114 116 118 120 122 102 124
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: Down; Up. Run Numbers
+name 121 = The Rebel Limited
+name 105 = Yankee Express
+name 108 = The Rebel
+name 102 = Yankee Limited
+note 151 = Below the bar another bus begins at Charlottesville, printed "Run 121".
+note 110 rows Charlottesville to Hickory Hill = Printed 7 35 in the "Ar Charlottesville" line and 8‡15 in the line "Lv Charlottesville Ar" below it (‡ = Run 126): read upward, 8 15 stands before 7 35.
+note 110 = Below (read upward: at Lynchburg) another bus runs to Piney River, printed "Run 160", above the bar.
+TC . . T . . TC . . T . . . | ^ | . TC . T . . . . . TC . T .
+PM PM PM PM PM PM PM AM AM AM AM AM AM | ^ (EST) | AM PM AM AM AM PM PM PM PM PM PM AM PM
+1145p 1130p 830p 630p 515p 245p 1245p 1015 800 730 530 345 . | lv Washington, D.C. {▲} ar | 350 620 630 1015 1125 210p 410p 555p 735p 900p 1130p 1210 .
+↓ 1150p 855p 655p 540p 310p 112p 1042 825 ↓ 550 405 . | lv Falls Church, Va. {▲} lv | 330 550 605 951 1100 138p 338p 520p 713p 830p 1100p ↑ .
+↓ f f f f f f f f ↓ f f . | lv Camp Comfort {▲} lv | f f f f f f f f f f f ↑ .
+↓ f 910p ↓ 555p ↓ ↓ ↓ ↓ ↓ ↓ ↓ . | lv Fairfax Court House lv | ↑ ↑ 600 ↑ 1045 ↑ ↑ ↑ 653p ↑ ↑ ↑ .
+↓ f 915p 710p 600p 325p 127p 1057 840 ↓ 600 415 . | lv Kamp Washington {▲} lv | 316 538 555 936 1040 123p 323p 508p f 818p 1048p ↑ .
+↓ f f f f f f f f ↓ f f . | lv Manuels lv | f f f f f f f f f f f ↑ .
+↓ 1215 925p 720p 610p 335p 137p 1107 850 ↓ 610 425 . | lv Centerville {▲} lv | 306 528 545 926 1030 113p 313p 458p 640p 808p 1038p ↑ .
+↓ X X f ↓ f f f f ↓ f f . | lv Stone House lv | f f f f f f f f X f f ↑ .
+↓ X X 735p ↓ 350p 152p 1123 905 ↓ f 438 . | lv Gainesville {▲} lv | 254 515 ↑ 915 ↑ 100p 300p 445p X 755p 1025p ↑ .
+↓ f X f ↓ f f f f ↓ f f . | lv Buckland {▲} lv | f f ↑ f ↑ f f f X f f ↑ .
+↓ f f f ↓ f f f f ↓ f f . | lv New Baltimore {▲} lv | f f ↑ f ↑ f f f X f f ↑ .
+↓ 115 1015p 750p ↓ 405p 208p 1138 921 ↓ 638 453 . | ar Warrenton {▲} lv | 240 500 ↑ 900 ↑ 1245p 245p 430p 540p 740p 1010p ↑ .
+↓ 115 1015p 750p ↓ 405p 208p 1138 921 ↓ 638 453 . | lv Warrenton {▲} ar | 240 500 ↑ 900 ↑ 1245p 245p 430p 540p 740p 1010p ↑ .
+↓ 127 f 802p ↓ 417p 220p 1150 933 ↓ 650 505 . | lv Opal {▲} lv | 225 453 ↑ 844 ↑ 1230p 230p 418p 528p 728p 958p ↑ .
+↓ 1230 935p ↓ 625p ↓ ↓ ↓ ↓ ↓ ↓ ↓ . | lv Manassas {▲} lv | ↑ ↑ 533 ↑ 1018 ↑ ↑ ↑ 628p ↑ ↑ ↑ .
+↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ . | lv Bristow Road lv | ↑ ↑ f ↑ f ↑ ↑ ↑ ↑ ↑ ↑ ↑ .
+↓ ↓ ↓ ↓ 638p ↓ ↓ ↓ ↓ ↓ ↓ ↓ . | lv Nokesville {▲} lv | ↑ ↑ 521 ↑ 1006 ↑ ↑ ↑ ↑ ↑ ↑ ↑ .
+↓ ↓ ↓ ↓ 647p ↓ ↓ ↓ ↓ ↓ ↓ ↓ . | lv Catlett {▲} lv | ↑ ↑ 512 ↑ 957 ↑ ↑ ↑ ↑ ↑ ↑ ↑ .
+↓ ↓ ↓ ↓ 652p ↓ ↓ ↓ ↓ ↓ ↓ ↓ . | lv Calverton {▲} lv | ↑ ↑ 507 ↑ 952 ↑ ↑ ↑ ↑ ↑ ↑ ↑ .
+↓ ↓ ↓ ↓ 656p ↓ ↓ ↓ ↓ ↓ ↓ ↓ . | lv Eustaces Corner lv | ↑ ↑ 504 ↑ 948 ↑ ↑ ↑ ↑ ↑ ↑ ↑ .
+↓ ↓ ↓ ↓ 708p ↓ ↓ ↓ ↓ ↓ ↓ ↓ . | lv Midland lv | ↑ ↑ 454 ↑ 936 ↑ ↑ ↑ ↑ ↑ ↑ ↑ .
+↓ ↓ ↓ ↓ 715p ↓ ↓ ↓ ↓ ↓ ↓ ↓ . | lv Jct. 28-17 lv | ↑ ↑ 450 ↑ 931 ↑ ↑ ↑ ↑ ↑ ↑ ↑ .
+↓ f f f f f f f f ↓ f f . | lv Jct. 28-29 {▲} lv | f f f f f f f f f f f ↑ .
+↓ 135 1040p 810p 719p 426p 229p 1159 942 ↓ 700 515 . | lv Remington {▲} lv | 217 f 446 836 927 1222p 224p 408p 520p 717p 947p ↑ .
+↓ 143 1043p 818p 727p 434p 237p 1207p 950 ↓ 709 524 . | lv Brandy {▲} lv | 209 f 438 828 919 1214p 214p f 513p 709p 939p ↑ .
+↓ 155 1055p 827p 735p 445p 248p 1218p 1000 ↓ 720 535 . | ar Culpeper {▲} lv | 200 430 430 820 910 1205p 205p 350p 500p 700p 930p 1030p .
+↓ . 1055p 835p 740p 450p 255p 1220p 1005 ↓ 725 540 . | lv Culpeper {▲} ar | 154 430 . 815 905 1201p 200p 345p 455p 655p 925p 1029p .
+↓ . f ↓ f ↓ f f ↓ ↓ f f . | lv Cedar Run {▲} lv | f ↑ . ↑ f f f ↑ f f f ↑ .
+↓ . f ↓ f ↓ f f ↓ ↓ f f . | lv Crooked Run lv | f ↑ . ↑ f f f ↑ f f f ↑ .
+↓ . 1116p ↓ 758p ↓ 312p 1241p ↓ ↓ 743 558 . | lv Locust Dale {▲} lv | 134 ↑ . ↑ 842 1142 137p ↑ 432p 635p 905p ↑ .
+↓ . 1121p ↓ 803p ↓ 317p 1246p ↓ ↓ 748 603 . | lv Madison Mills lv | f ↑ . ↑ 837 1137 132p ↑ 427p 630p 900p ↑ .
+↓ . 1126p ↓ 810p ↓ 323p 1253p ↓ ↓ 755 610 . | lv Orange {▲} lv | 127 ↑ . ↑ 829 1129 124p ↑ 419p 622p 852p ↑ .
+↓ . f ↓ f ↓ f f ↓ ↓ f f . | lv Madison Run Road lv | f ↑ . ↑ f f f ↑ f f f ↑ .
+↓ . 1140p ↓ 824p ↓ 337p 107p ↓ ↓ 809 624 . | lv Gordonsville {▲} lv | 113 ↑ . ↑ 813 1113 108p ↑ 403p 608p 838p ↑ .
+↓ . 1150p ↓ 832p ↓ 345p 115p ↓ ↓ 817 632 . | ar Boswell Tavern Junction {▲} lv | 105 ↑ . ↑ 805 1105 100p ↑ 355p 600p 830p ↑ .
+↓ . 1150p ↓ 832p ↓ 345p 115p ↓ ↓ 817 632 . | lv Boswell Tavern Junction {▲} ar | 105 ↑ . ↑ 805 1105 100p ↑ 355p 600p 830p ↑ .
+↓ . f ↓ f ↓ f f ↓ ↓ f f . | lv Cobham lv | f ↑ . ↑ f f f ↑ f f f ↑ .
+↓ . f ↓ f ↓ f f ↓ ↓ f f . | lv Cismont lv | f ↑ . ↑ f f f ↑ f f f ↑ .
+↓ . f ↓ f ↓ f f ↓ ↓ f f . | lv Tyler's lv | f ↑ . ↑ f f f ↑ f f f ↑ .
+↓ . 1205 ↓ 854p ↓ 407p 137p ↓ ↓ 840 658 . | lv Keswick {▲} lv | f ↑ . ↑ 748 1048 1243p ↑ 338p 543p 813p ↑ .
+↓ . f ↓ 858p ↓ 411p 141p ↓ ↓ 845 704 . | lv Shadwell {▲} lv | 1244 ↑ . ↑ 744 1044 1239p ↑ 334p 539p 809p ↑ .
+↓ . ↓ 848p ↓ 505p ↓ ↓ 1020 ↓ ↓ ↓ . | lv Leon {▲} lv | ↑ f . 805 ↑ ↑ ↑ 330p ↑ ↑ ↑ f .
+↓ . ↓ 852p ↓ 510p ↓ ↓ 1025 ↓ ↓ ↓ . | lv Brightwood {▲} lv | ↑ f . 757 ↑ ↑ ↑ 324p ↑ ↑ ↑ 1010p .
+↓ . ↓ 859p ↓ 517p ↓ ↓ 1032 ↓ ↓ ↓ . | lv Madison {▲} lv | ↑ 410 . 750 ↑ ↑ ↑ 318p ↑ ↑ ↑ 1003p .
+↓ . ↓ 906p ↓ 524p ↓ ↓ 1039 ↓ ↓ ↓ . | lv Shelby {▲} lv | ↑ f . 740 ↑ ↑ ↑ 310p ↑ ↑ ↑ 955p .
+↓ . ↓ 915p ↓ 535p ↓ ↓ 1050 ↓ ↓ ↓ . | lv Ruckersville {▲} lv | ↑ f . 736 ↑ ↑ ↑ 259p ↑ ↑ ↑ 949p .
+↓ . ↓ 921p ↓ 541p ↓ ↓ 1056 ↓ ↓ ↓ . | lv Burnley Road lv | ↑ f . 730 ↑ ↑ ↑ 253p ↑ ↑ ↑ 943p .
+↓ . ↓ 927p ↓ 547p ↓ ↓ 1102 ↓ ↓ ↓ . | lv Proffit Road {▲} lv | ↑ f . 725 ↑ ↑ ↑ 247p ↑ ↑ ↑ 937p .
+↓ . ↓ f ↓ f ↓ ↓ f ↓ ↓ ↓ . | lv Rivanna Bridge lv | ↑ f . f ↑ ↑ ↑ f ↑ ↑ ↑ 932p .
+↓ ▬ ↓ f ↓ f ↓ ↓ f ↓ ↓ ↓ . | lv Rio Road lv | ↑ f . f ↑ ↑ ↑ f ↑ ↑ ↑ 929p .
+↓ [Run_121] ↓ f ↓ f ↓ ↓ f ↓ ↓ ↓ . | lv Deane's S.S. lv | ↑ f . f ↑ ↑ ↑ f ↑ ↑ ↑ 926p .
+230 [Dly_PM] 1215 945p 905p 605p 420p 150p 1120 1020 855 715 . | ar Charlottesville {▲} lv | 1235 330 . 710 735 1035 1230p 230p 325p 530p 800p 920p .
+245 500p 1230 1005p . 630p 435p 205p 1135 1030 . 735 . | lv Charlottesville {▲} ar | 1210 325 . 700 ‡815 1020 1205p 215p . 500p 745p 910p .
+↓ 514p 1240 1015p . 641p 447p 216p 1145 ↓ . 745 . | lv Hickory Hill {▲} lv | f ↑ . f 757 f f f . 446p 731p ↑ .
+↓ 522p 1244 1020p . 648p 454p 223p 1150 ↓ . 750 . | lv Red Hill Road {▲} lv | f ↑ . f 746 f f f . 439p 724p ↑ .
+↓ 525p 1248 1025p . 653p 500p 228p 1155 ↓ . 755 . | lv North Garden Road {▲} lv | f ↑ . 630 742 f f f . 434p 719p ↑ .
+↓ 537p 1255 1033p . 701p 509p 236p 1203p ↓ . 803 . | lv Covesville {▲} lv | 1145p ↑ . 620 730 950 1135 144p . 426p 711p ↑ .
+↓ 544p 102 1039p . 708p 516p 243p 1209p ↓ . 809 . | lv Hickory Creek {▲} lv | 1135p ↑ . 610 720 943 1128 137p . 419p 704p ↑ .
+↓ . 108 1046p . 715p 523p 250p 1216p ↓ . 816 . | lv Wood's Hole {▲} lv | 1128p ↑ . 603 . 930 1115 130p . 412p 657p ↑ .
+■↓ . 118 1102p . 727p 535p 302p 1225p ↓ . 825 . | lv Lovingston {▲} lv | 1121p ↑ . 556 . 918 1103 118p . 400p 645p ↑ .
+■↓ . 118 1102p . 727p 535p 302p 1225p ↓ . 825 . | ar Lovingston {▲} ar | 1121p ↑ . 556 ▬ 918 1103 118p . 400p 645p ↑ .
+↓ . f f . f f f f ↓ . f . | lv Colleen Road {▲} lv | f ↑ . f [Run_160] f f f . f f ↑ .
+↓ . f f . f f f f ↓ . f . | lv Shady Lane lv | f ↑ . f [Dly_AM] f f f . f f ↑ .
+↓ . 136 1118p . 745p 553p 320p 1249p ↓ . 844 540 | lv Piney River {▲} lv | 1103p ↑ . ↑ 550 901 1046 100p . 342p 627p ↑ .
+↓ . f f . f f f f ↓ . f f | lv Canady Store {▲} lv | f ↑ . ↑ f f f f . f f ↑ .
+↓ . 144 1127p . 755p 603p 330p 1258p ↓ . 856 555 | lv Clifford {▲} lv | 1053p ↑ . ↑ f 852 1037 1250p . 332p 617p ↑ .
+↓ . 151 1134p . 803p 611p 338p 106p ↓ . 906 605 | lv Amherst {▲} lv | 1045p ↑ . 531 525 844 1029 1242p . 324p 609p ↑ .
+↓ . f f . f f f f ↓ . f f | lv Sweet Briar Junction lv | f ↑ . f f f f f . f f ↑ .
+↓ . f f . f f f f ↓ . f f | lv Faulconer's Store lv | f ↑ . f 520 f f f . f f ↑ .
+↓ . f f . f f f f ↓ . f 622 | lv Monroe Road lv | f ↑ . f 515 f f f . f f ↑ .
+↓ . f f . f f f f ↓ . f 628 | lv Martin's Store lv | f ↑ . f 510 f f f . f f ↑ .
+425 . 220 1155p . 830p 635p 405p 135p 1205p . 935 635 | ar Lynchburg {▲} lv | 1015p 150 . 505 500 820 1005 1215p . 300p 545p 730p .
+---
+430 . 230 1201 . 845p 655p 420p 145p 1235p . 950 a645 | lv Lynchburg {▲} ar | 1005p 150 . 430 . 815 955 1159 . 250p 530p 655p 730p
+↓ . f f . f f f f f . f f | lv Foster's Store lv | f ↑ . f . f f f . f f ↑ f
+↓ . f f . f f f f f . f f | lv Jct. 29-24 {▲} lv | f ↑ . f . f f f . f f ↑ f
+↓ . ↓ ↓ . 907p 720p 445p 210p ↓ . 1014 710 | lv Flat Top S.S. lv | f ↑ . ↑ . 743 928 1133 . 230p 509p ↑ 709p
+↓ . 256 1225 . 911p 724p 449p 217p ↓ . 1021 717 | lv Kingston {▲} lv | f ↑ . f . 738 923 1128 . 225p 505p ↑ 705p
+↓ . f f . f f f f ↓ . f f | lv Castle Craig lv | f ↑ . f . 734 919 1124 . 222p 500p ↑ 700p
+■↓ . 311 1237 . 924p 742p 507p 230p ↓ . 1037 730 | lv Altavista {▲} lv | 914p 115 . 354 . 720 906 1110 . 208p 446p ↑ 646p
+↓ . f 1244 . 932p 751p 516p 239p ↓ . 1046 739 | lv Motley {▲} lv | f f . f . 712 859 1102 . 159p 437p ↑ 637p
+↓ . f 1251 . 940p 800p 521p 244p ↓ . 1051 744 | lv Sycamore {▲} lv | f f . f . 707 854 1057 . 154p 432p ↑ 632p
+■↓ . 330 1256 . 945p 805p 530p 254p ↓ . 1100 754 | lv Gretna {▲} lv | 855p 1252 . 336 . 658 846 1048 . 143p 423p ↑ 623p
+■↓ . 346 113 . 1003p 823p 548p 313p ↓ . 1118 813 | ar Chatham {▲} lv | 840p 1240 . 320 . 643 832 1030 . 125p 403p ↑ 603p
+↓ . 346 115 . 1005p 825p 550p 313p ↓ . 1120 813 | lv Chatham {▲} ar | 840p 1240 . 320 . 643 832 1030 . 125p 403p ↑ 603p
+↓ . f f . f f f f ↓ . f f | lv Dry Fork lv | f f . f . f f f . f f ↑ f
+↓ . f 130 . 1023p 843p 608p 333p ↓ . 1138 833 | lv Blairs lv | f f . f . 627 813 1013 . 103p 340p ↑ 543p
+605 . 415 140 . 1035p 855p 620p 345p 210p . 1150 845 | ar Danville {▲} lv | 810p 1215 . 255 . 615 800 1000 . 1250p 330p 515p 530p
+615 . 430 145 . 1045p 900p 635p 400p 215p . 1215p . | lv Danville, Va. {▲} ar | 755p 1155p . 245 . 545 745 950 . 1220p 320p 505p .
+f . 447 202 . 1102p 917p 652p 417p ↓ . 1232p . | lv Purley, N.C. {▲} lv | 735p 1138p . 228 . 528 728 930 . 1201p 306p ↑ .
+642 . 457 212 . 1112p 927p 702p 427p ↓ . 1242p . | ar Yanceyville, N.C. {▲} lv | 723p 1128p . 218 . 518 718 918 . 1148 252p ↑ .
+---
+642 . 457 212 . 1112p 927p 702p 427p ↓ . 1242p . | lv Yanceyville, N.C. {▲} ar | 723p 1128p . 218 . 518 718 918 . 1148 252p ↑ .
+650 . 505 220 . 1120p 935p 710p 435p ↓ . 1250p . | lv Fitch School lv | 716p 1120p . 210 . 510 710 911 . 1141 245p ↑ .
+f . f f . f f f f ↓ . f . | lv Anderson's School {▲} lv | f f . f . f f f . f f ↑ .
+f . f f . f f f f ↓ . f . | lv Pleasant Grove lv | f f . f . f f f . f f ↑ .
+723 . 538 253 . 1158p 1013p 743p 513p ↓ . 128p . | lv Haw River, N.C. lv | 642p 1047p . 137 . 437 637 837 . 1107 212p ↑ .
+730 . 545 300 . 1205 1020p 755p 520p 330p . 135p . | ar Burlington, N.C. {▲} lv | 635p 1040p . 130 . 430 630 830 . 1100 205p 350p .
+---
+820 . 750 340 . 1245 1110p 855p 600p 420p . 250p . | lv Greensboro, N.C. lv | 515p 925p . 1225 . 315 515 730 . 1005 105p 300p .
+1135 . 1135 715 . 425 225 1240 940p 710p . 635p . | ar Charlotte, N.C. (1) lv | 130p 630p . 930p . 1201 200 . . 630 930 1215p .
