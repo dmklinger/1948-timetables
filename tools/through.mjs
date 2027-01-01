@@ -2,6 +2,9 @@
 const plain = s => s.toLowerCase().replace(/^saint /, 'st. ').replace(/[^a-z]/g, ''), NEAR = 14, SHORT = 30, CITY = 100;      // pages, for the lists of a company stand before or behind its tables; minutes; thousands of people
 const initials = o => ((o.match(/\((.+)\)/)?.[1] || o).match(/\b[A-Z](?=[a-z])(?!ail|ines|ompany|ystem)/g) || []);      // C B Q
 const theirs = (line, no, o) => { const m = line.match(new RegExp(`((?:[A-Z]\\W{1,4}){2,}|Santa Fe )No\\W{0,3}${no}\\b`)); return !!m && !m[1].replace(/\W/g, '').endsWith(initials(o).join('')); };      // "from C. B. & Q. No. 40", in the list of another company
+// "from So. Ry. No. 4 at Cincinnati", "in N. Y. C. No. 306 from Toledo", "on Penna. No. 79 to Chicago": another train has the same cars, before or after
+const SAY = /\b(from|in|on|to|by)\s+((?:[A-Z][\w.&' ]{0,40}?(?:-[A-Z][\w.&' ]{0,24})? )?)(?:[Tt]rains? )?(?:Nos?\.?|Trains?|#) ?(\d{1,4}(?:-\d{1,4})*),?\s+(at|from|to|beyond)\s+([A-Z][A-Za-z.' ]+?)(?=\W*(?:[,;|()[\]]|$|\band\b|\bthence\b|\. [A-Z]|arriv|leav|open|daily|No\.))/gi;
+const SHORTS = { so: /^Southern R/, southern: /^Southern R/, penna: /^Pennsylvania R/, pennsylvania: /^Pennsylvania R/, erie: /^Erie/, rutland: /^Rutland/, newhaven: /^New York, New H/, frisco: /^St. Louis-San/, ri: /^Chicago, Rock/, rockisland: /^Chicago, Rock/, mopac: /^Missouri Pac/, santafe: /^Atchison/, milwaukee: /^Chicago, Milw/, burlington: /^Chicago, Burl/, alton: /^(Alton|Gulf, M)/, mkt: /^Missouri-K/, lv: /^Lehigh V/, bm: /^Boston and M/, cv: /^Central V/, cn: /^Canadian N/, cp: /^Canadian P/, rfp: /^Richmond, F/, lackawanna: /^Delaware, L/, wabash: /^Wabash/, cofga: /^Central of G/, cngw: /^Chicago Great/, ple: /^(Pittsburgh (&|and) L|New York C)/ };
 const push = (m, k, v) => (m.get(k) || m.set(k, []).get(k)).push(v);
 
 export class Cars {
@@ -12,13 +15,27 @@ export class Cars {
     for (const v of trains) for (const no of this.numbers(v)) { const k = `${n.ownerOf(v)}|${no}`, s = calls.get(k) || calls.set(k, new Set()).get(k); for (const q of n.stopsOf(v)) s.add(this.town(q.p)); }
     n.places.forEach((q, p) => push(this.named, this.town(p), p)); for (const v of trains) { const o = n.ownerOf(v), m = this.served.get(o) || this.served.set(o, new Map()).get(o); for (const p of new Set(n.stopsOf(v).map(q => q.p))) m.set(p, (m.get(p) || 0) + 1); }
     const pages = [...firms.keys()].sort((a, b) => a - b), near = page => { const l = new Set(firms.get(page) || []); for (const p of [pages.findLast(p => p < page), pages.find(p => p > page)]) if (p && Math.abs(p - page) <= NEAR) for (const o of firms.get(p)) l.add(o); return [...l]; };
-    const all = list.map(([page, nos, names, from, to, kind, also, line]) => ({ page, from: plain(from), to: plain(to), kind, line: line.replace(/(?<=\d)o\b/g, '0'), names, joined: nos.some(k => k.includes('-')), block: [page, ...nos, ...names].join(), nos: [...new Set(nos.flatMap(k => k.split('-')))], also: also.flatMap(k => k.split('-')) })), by = new Map(); for (const e of all) push(by, e.page, e);
+    const all = this.all = list.map(([page, nos, names, from, to, kind, also, line]) => ({ page, from: plain(from), to: plain(to), kind, line: line.replace(/(?<=\d)o\b/g, '0'), names, joined: nos.some(k => k.includes('-')), block: [page, ...nos, ...names].join(), nos: [...new Set(nos.flatMap(k => k.split('-')))], also: also.flatMap(k => k.split('-')) })), by = new Map(); for (const e of all) push(by, e.page, e);
     // whose list it is: the company whose trains with these numbers are in these towns
     for (const [page, l] of by) {
       const worth = near(page).map(o => [o, l.reduce((k, e) => k + (e.nos.some(no => { const s = calls.get(`${o}|${no}`); return s && s.has(e.from) + s.has(e.to); }) ? 1 : 0), 0)]), most = Math.max(...worth.map(w => w[1]), 0), own = worth.filter(w => w[1] >= .6 * most).map(w => w[0]);
       for (const e of l) { const pull = (p, q) => ((n.places[p]?.pop || 0) + 1) * ((n.places[q]?.pop || 0) + 1) / ((n.miles(p, q) ?? 1e4) + 1) ** 1.5, [p, q] = this.meant(e.from, own).flatMap(p => this.meant(e.to, own).map(q => [p, q])).reduce((x, y) => pull(...y) > pull(...x) ? y : x); e.firms = own; e.at = { [e.from]: p, [e.to]: q };      // big and near: Rocky Mount to Wilmington is in North Carolina, New York to Portland in Maine
         for (const t of e.names) push(this.lists, t, e); for (const o of own) { for (const no of new Set([...e.nos, ...e.also.filter(no => !theirs(e.line, no, o))])) push(this.lists, `${o}|${no}`, e); if (!e.nos.length && !e.names.length && (e.kind === 'sleep' || /through (car|pullman|sleep|coach)/i.test(e.line))) push(this.lists, `${o}|`, e); } }
     }
+  }
+  /** Is a company meant by these letters in a list: "S. P.-C. R. I. & P.", "New Haven", "Adk. Div." (then it is the one whose list it is)? */
+  meansIt(s, o, firms) {
+    if (!s.trim() || /\bdiv/i.test(s)) return firms.includes(o); const own = initials(o).join('').toLowerCase();
+    return s.split(/-(?=[A-Z])|\bto\b/).some(t => { const k = t.replace(/\b(Ry|R\. ?R|Rwy|Lines?|train)\b\.?/gi, '').toLowerCase().replace(/\band\b|[^a-z]/g, ''); return !!k && (k.length > 1 && k === own || !!SHORTS[k]?.test(o)); });
+  }
+  /** What the lists say in so many words of two trains: [{ one: the trains that bring the cars, two: those that take them on, towns: the places that are meant, from, to: where the cars go, e }] */
+  spoken() {
+    const { n } = this, by = new Map(), out = []; for (const v of n.trips) if (n.isTrain(v.runs[0])) for (const no of this.numbers(v)) push(by, no, v); const of_ = (nos, ok) => [...new Set(nos.flatMap(no => by.get(no) || []))].filter(v => ok(n.ownerOf(v)));
+    for (const e of this.all) if (e.nos.length && e.firms) for (const m of e.line.matchAll(SAY)) {
+      const t = plain(m[5].trim()), towns = this.named.get(t) || this.named.get(t.replace(/^ft\. ?/, 'fort')) || this.named.get(t.replace(/^fort/, 'ft')); if (!towns) continue;
+      const own = of_(e.nos, o => e.firms.includes(o)), other = of_(m[3].split('-'), o => this.meansIt(m[2], o, e.firms)).filter(v => !own.includes(v)), before = m[1].toLowerCase() === 'from' || m[4].toLowerCase() === 'to'; if (!own.length || !other.length) continue;
+      out.push({ one: before ? other : own, two: before ? own : other, its: own, towns, from: e.at[e.from], to: e.at[e.to], e });
+    } return out;
   }
   numbers(v) { return this.n.numberOf(v).split(/\W+/).filter(Boolean); }
   /** The places that companies may mean by a name: those that their trains come to often, and a city that is much bigger. The Miami of the Frisco is the one in Florida, though it has a station in that in Oklahoma. */
@@ -59,6 +76,7 @@ export class Cars {
     const best = new Map(), out = [], sure = all.map(() => new Set()), known = new Map(); for (const l of found) for (const r of l) for (const v of r.by) { const k = `${v.id} ${r.key}`; best.set(k, Math.max(best.get(k) ?? -9, r.worth)); }
     const joint = (x, y) => `${x.id}>${y.id}`, set = (k, s) => known.set(k, Math.max(known.get(k) || 0, s)), apart = ({ vs, ws }, i) => this.across(vs[i - 1], vs[i], ws[i][0].p), back = ({ ws }, i) => ws[i - 1].slice(0, -1).some(q => q.p === ws[i].at(-1).p) || ws[i].slice(1).some(q => q.p === ws[i - 1][0].p);      // known: 2 by a list, 1 by its name, its number or the time, 0 they only meet
     const put = ({ vs, ws }, had, [i, k], [j, m], go) => { const key = [i, k, j, m, ...go].join(); if (had.has(key)) return; had.add(key); const w = ws.slice(i, j + 1); w[0] = w[0].slice(k); w[w.length - 1] = ws[j].slice(j === i ? k : 0, m + 1); out.push({ vs: vs.slice(i, j + 1), ws: w, go }); };
+    for (const c of all) if (c.told) { const [f, t] = c.told, a = Math.max(0, c.ws[0].findIndex(q => q.p === f)), k = c.ws.at(-1).findLastIndex(q => q.p === t), z = k > 0 ? k : c.ws.at(-1).length - 1; set(joint(...c.vs), 2); put(c, new Set(), [0, a < c.ws[0].length - 1 ? a : 0], [1, z], [c.ws[0][a].p, c.ws[1][z].p, true]); out.at(-1).told = true; }      // a list names the other train by its number
     all.forEach((c, h) => {
       // what the tables print as one train, with a branch or under two numbers (units.mjs), is one all the way, though the lists have its sleeping cars only for a part: No. 703 of the Will Rogers goes to Paris, and the sleeper to Fort Smith
       if (c.vs.length > 1 && c.vs.every((v, i) => !i || this.kin(c.vs[i - 1], v) && !back(c, i))) put(c, new Set(), [0, 0], [c.vs.length - 1, c.ws.at(-1).length - 1], [c.ws[0][0].p, c.ws.at(-1).at(-1).p, false]);

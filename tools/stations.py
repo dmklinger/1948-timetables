@@ -96,6 +96,13 @@ def station(city,printed,op,others):
     if printed and (s:=told(city,printed,op)): return s,0
     for r,n,t in U.get(city,()):
         if op and r.search(op) and (t is None or any(t.match(o) for o in others)): return n,1
+# where the coaches of the Erie and the Baltimore & Ohio stop in New York, between Jersey City and Midtown
+STOPS=[(re.compile('(?i)'+a),b) for a,b in ((r'rockefeller c',"Rockefeller Center"),(r'columbus c',"Columbus Circle"),(r'taft',"Hotels Taft & Victoria"),(r'vanderbilt',"Vanderbilt Hotel"),(r'wanamaker',"Wanamaker's"),(r'hotel lincoln',"Hotel Lincoln"),(r'new yorker',"Hotel New Yorker"),(r'mcalpin',"McAlpin Hotel"),(r'pennsylvania hotel',"Pennsylvania Hotel"),(r'governor clinton',"Hotel Governor Clinton"),(r'8th ave.*\b4\d\w* st',"8th Avenue & West 41st Street"),(r'8th ave.*\b3\d\w* st',"8th Avenue & West 34th Street"),(r'42n?d st',"42nd Street Station"))]
+def corner(city,printed,op):
+    """The stop of a railroad's own coach: what is printed, or at the other end the station where its trains are"""
+    if city==NY: return next(((b,0) for r,b in STOPS if r.search(printed or '')),None)
+    if city==('Brooklyn','NY'): return ("Washington & Johnson Streets",0) if re.search('(?i)washington',printed or '') else ("Eagle Building",0) if 'Eagle' in (printed or '') else None
+    return (s_,1) if (s_:=usual(city,op,True)) else None
 # a station printed without its city: (its name, the railroads whose table it is, a state or '', a town that must be near or '', the city)
 NY=('New York','NY'); ALONE=[(re.compile(r'(?i)^\W*(?:(?:n[eo]w|arr?|lv)\W+(?:\w{1,5}\W+)?)?(?:'+a+')'),re.compile(b),c,re.compile('(?i)'+d) if d else None,e) for a,b,c,d,e in [
 (r'gr(?:an)?d?\W*c[eo]nt','New York Central|New Haven|Delaware and Hudson','NY','',NY),(r'gr(?:an)?d?\W*c[eo]nt','New York Central|New Haven|Delaware and Hudson','','',NY),(r'penn\w*\W*stat','.','NY','',NY),

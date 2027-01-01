@@ -11,7 +11,7 @@ from concurrent.futures import ProcessPoolExecutor
 from rapidfuzz import fuzz,process
 from mend import halves
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from stations import station,alone
+from stations import station,alone,corner
 R=Path(__file__).resolve().parent.parent; OUT=R/'docs/data'
 LANDS=('US','CA','MX','CU')
 CA={'01':'AB','02':'BC','03':'MB','04':'NB','07':'NS','08':'ON','09':'PE','10':'QC','11':'SK','05':'NL','12':'YT','13':'NT'}
@@ -809,7 +809,7 @@ def one_(f):
                     far=i in brk
                     st['calls']+=1; st['given']+='state' in c; st['placed']+=p is not None; st['located']+=bool(p and p[2]); st['dropped']+='state' in c and p is None; st['moved']+=bool(p and c.get('state') and p[1]!=c['state']); st['gained']+='state' not in c and p is not None
                     fl=(1 if c.get('type')=='arrive' else 2 if c.get('type')=='depart' else 0)+4*(c.get('stop_type')=='flag')+8*bool(c.get('uncertain'))+16*bool(c.get('rest_or_meal_stop'))+32*far+64*(i in guess)+256*(c.get('stop_type')=='receive_only')+512*(c.get('stop_type')=='discharge_only')+BY(c,t['mode'])+(clocks.code(signof(i,c,p))<<12)+128*(i in inner or i in spot and any(P[j]==P[i] and j not in spot for j in(i-1,i+1,i-2,i+2,i-3,i+3) if 0<=j<len(P)))
-                    q.append([a,p or spaced(clean(c['stop'] if t['mode']=='bus' and 'Québec' in str(t['title']) else plain(c['stop']))),fl,(spot[i][1],0) if i in spot else ('Union Bus Depot',0) if p and t['mode']=='bus' and re.search(r'(?i)\bu\W?b\W?d\b',c.get('printed_stop') or c['stop']) else station(p[:2],c.get('printed_stop') or c['stop'],t['operator'],[o[0] for o in P if o]) if p and t['mode']=='train' else None,c.get('printed_stop') or c['stop'],read[i]])
+                    q.append([a,p or spaced(clean(c['stop'] if t['mode']=='bus' and 'Québec' in str(t['title']) else plain(c['stop']))),fl,(spot[i][1],0) if i in spot else ('Union Bus Depot',0) if p and t['mode']=='bus' and re.search(r'(?i)\bu\W?b\W?d\b',c.get('printed_stop') or c['stop']) else station(p[:2],c.get('printed_stop') or c['stop'],t['operator'],[o[0] for o in P if o]) if p and t['mode']=='train' else corner(p[:2],c.get('printed_stop') or c['stop'],t['operator']) if p and re.match(r'(?:Erie|Baltimore (?:&|and) Ohio) R',t['operator'] or '') else None,c.get('printed_stop') or c['stop'],read[i]])
                 segs.append(q); part.append(sum(k<=si for k in x['cut'])); num.append(x['nos'][si] if si<len(x['nos']) else x['number'])
             # a leg that starts where the last one ended, within two hours, is the same journey carrying on
             if t['mode']=='train':      # a rule stands between the stops inside a great city and the rest of the way: the piece in the city belongs to the run

@@ -249,8 +249,9 @@ def to_the_train(trips,rows):
             if not T and not first and len(kinds)==1 and None not in kinds: T=[q for q in near if 4<=(at(q)-at(c[0]) if kinds=={'depart'} else at(c[0])-at(q))%1440<=45]      # lv New Castle (Wash. Street) (Bus) 9:06, beside New Castle 9:21 three miles away: the bus between the town and its station
             on=min(T,key=lambda q:(at(q)-at(c[0]))%1440,default=None) if kinds!={'arrive'} else None; off=min(T,key=lambda q:(at(c[0])-at(q))%1440,default=None) if kinds!={'depart'} else None
             if on and off and (at(on)-at(c[0]))%1440>(at(c[0])-at(off))%1440: on=None
-            if on and (at(on)-at(c[0]))%1440<=120: x['segments']=[[c[0],dict(keep(on),type='arrive',joint=True)]]
-            elif off and (at(c[0])-at(off))%1440<=120: x['segments']=[[dict(keep(off),type='depart',joint=True),c[0]]]
+            most=190 if 'trainside' in said else 120      # one sleeps in the train before it leaves
+            if on and (at(on)-at(c[0]))%1440<=most: x['segments']=[[c[0],dict(keep(on),type='arrive',joint=True)]]
+            elif off and (at(c[0])-at(off))%1440<=most: x['segments']=[[dict(keep(off),type='depart',joint=True),c[0]]]
             return
         after=sorted((q for q in T if (q['line']-c[-1]['line'])*way>0),key=lambda q:(q['line']-c[-1]['line'])*way); before=sorted((q for q in T if (q['line']-c[0]['line'])*way<0),key=lambda q:-(q['line']-c[0]['line'])*way)
         named=lambda l:next((q for q in l if told(q,said)),l[0] if l and not sure else None); on,off=named(after),named(before)
@@ -261,6 +262,9 @@ def to_the_train(trips,rows):
     kin=lambda n:{w for w in re.sub(r'[^a-z]+',' ',re.sub(r'\([^)]*\)|\{[^}]*\}','',n.lower())).split() if len(w)>4 and w not in('junction','north','south','springs','center','station')}
     for x in trips:
         w=x.get('meets'); c=[q for s in x['segments'] for q in s]; said=x.pop('said',None) or ''
+        if x.get('mode')=='bus':
+            for q in c:      # the corners in New York are in one town, though no line over them says so
+                if not q.get('group') and re.search(r'(?i)rockefeller cent|^\W*8th ave.{0,16}\b(?:3[24]|4[12])\w* st',q['stop']): q['group']='New York'
         if x.get('mode')!='bus' or type(w) is not int: continue
         kinds={q.get('type') for q in c}
         if len({town(q) for q in c})>1:      # arrive Long Beach 9:35, arrive San Pedro 10:05, 'motor bus connections with main line trains at East Los Angeles': only where the town is named, and only for a coach that is all coming or all going
@@ -364,6 +368,15 @@ def table(P,t,i,far):
         return [a for key in ('all',f'#{c+1}',h if n==1 else None,f'{h}@{n}') if key and key!='-' for a in about.get(key,()) if a['what']==k]
     if t['layout']=='across': return base|dict(trips=across(t,means,of),stops=[c['head'] for c in t['columns'][1:]])
     if t['layout']=='departures': base['departures']=True
+    beside_note=next((z for n in [*t.get('notes',[]),*P['notes']] for z in [n if isinstance(n,str) else ' '.join(n['text']) if isinstance(n.get('text'),list) else n.get('text') or ''] if re.search(r'(?i)motor coach service direct (to|from) trainside',z)),None)      # printed upwards beside the rows of New York: 'Baltimore & Ohio Motor Coach Service direct to trainside, Jersey City': all that has no miles there, but the ferry's own station
+    midtown=re.compile(r'(?i)42d St\w*\W*Sta|Eagle B\w*dg')      # the same coaches in the other tables of the Baltimore & Ohio, which say nothing of them: 42d Street Station, Brooklyn (Eagle Bldg)
+    if not beside_note and sum(bool(r['type']=='stop' and midtown.search(r['stop']['name'])) for r in t['rows'])>1 and any(r['type']=='stop' and 'Liberty St' in r['stop']['name'] for r in t['rows']): beside_note='trainside, Jersey City'; only_=midtown
+    else: only_=None
+    for r in t['rows'] if beside_note else ():
+        if r['type']=='stop' and (only_.search(r['stop']['name']) if only_ else not miles(r) and not re.search(r'(?i)ferry|^\W*Liberty St',r['stop']['name'])):
+            if not busrow(r): r['stop']['name']+=' {Motor Coach}'
+            if only_: r['another']=True      # the one to Brooklyn is another one
+            r['coach_to']=re.sub(r'(?i)^.*?(?=(?:to |from )?trainside)','',beside_note)
     coach=False      # 'Motor Coach (see Note ◆)' on a line of its own, without a time: the street corners below it, down to the next rule or to the station, are where the bus stops
     for r in t['rows']:
         if r['type']!='stop':
@@ -385,7 +398,7 @@ def table(P,t,i,far):
         if r['type'] in('text','marks','block') and (z:=zone_line(r.get('text'))): zone=z
         if r.get('stop'): zone=zone_after(zone,r,before); before=(plain_town(r['stop']['name']),clocks.of(r['stop']['name']))
         if r.get('another') or r['type']=='text' and re.search(r'(?i)\broute \d',r['text']): route+=1      # 'Route 2.': another coach than the one of Route 1 above it
-        info[r['line']]=dict(said=words[-1] if words else None,route=route,by=by,block=block,zone=zone,stretch=stretch,group=city.get(r['line']))
+        info[r['line']]=dict(said=r.get('coach_to') or (words[-1] if words else None),route=route,by=by,block=block,zone=zone,stretch=stretch,group=city.get(r['line']))
     sea=over_sea(rows); feed=feeders(rows)
     other=apart(rows,means,{c for c,x in enumerate(t['columns']) if x.get('side')=='right'})
     n=len(t['columns']) or 1+max((c['c'] for r in rows for c in r.get('cells',[])),default=-1)

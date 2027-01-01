@@ -63,7 +63,7 @@ def main():
         for b in [*d['equipment'],*more]:
             t=(b.get('title') or '').replace('F. F. V.','F.F.V.'); ns=[g for m in NOS.finditer(t) for g in groups(m[1] or m[2])]
             if not ns: continue
-            n=title(t); both=bool(re.search(r'\d\s*(and|&)\s*\d',t)); e=set()
+            n=title(re.sub(r'\band (?:(?!\band\b)[^()])*\((?i:via) [^)]*\)','',t)) or title(t); n='' if n=='New York' else n; both=bool(re.search(r'\d\s*(and|&)\s*\d',t)); e=set()
             if not n and (z:=re.sub(r'(?i)\b(daily|except|saturday|sunday|only|westward|eastward|northbound|southbound|table|no|nos|train|trains|and)\b|\W|\d','',NOS.sub('',t))): none[f.stem[5:],t[:90]]+=1
             for r in b.get('rows') or []:
                 for c in r.get('cells') or []:
