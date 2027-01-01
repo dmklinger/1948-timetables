@@ -1,0 +1,157 @@
+format: 2
+page: bus_0664
+printed: 660
+kind: timetable
+company: Twin Falls-Wells, Nevada Stage Line
+text: J. L. Personius, Owner. 156 2nd. Ave. North, Twin Falls, Idaho
+text: The only direct route between California and Idaho points with oiled-surfaced roads
+text: Travel this route for better buses - better roads - better connections
+
+[signs]
+(1) = Via Pacific Greyhound Lines.
+(2) = Via Twin Falls-Wells Stages.
+(3) = Via Overland Greyhound Lines.
+a = Via Overland Greyhound Lines.
+(4) = Via Intermountain Transportation Co.
+♦ = Direct via Little Rock District.
+◊ = Daily except Sundays and Holidays.
+SH = Sundays and Holidays.
+
+[skipped] map of the route and connecting lines (Spokane, Boise, Butte, Salt Lake City, Reno, San Francisco, Los Angeles)
+[note] P.M. time shown in bold figures. A.M. time shown in light figures.
+
+[table 6330] San Francisco-Sacramento-Reno-Wells-Twin Falls-Boise
+at: 0.045 0.565 0.50 0.81
+date: 1948-03-10
+cols: - - | - - -
+days: Dly Dly | Dly Dly Dly
+PM PM | ^ | AM PM PM
+1035p 1230p | lv San Francisco, Calif. {(1)} ar | 715 655p .
+1105p 100p | lv Oakland ar | 645 625p .
+145 350p | ar Sacramento, Calif. lv | 410 340p .
+200 405p | lv Sacramento, Calif. ar | 350 330p .
+650 953p | ar Reno, Nev. lv | 1120p 1005 .
+730 1008p | lv Reno, Nev. ar | 1100p 950 .
+305p 526p | lv Elko ar | 324p 234 .
+407p 627 | ar Wells {(1)} lv | 223p 123 .
+---
+415p 635 | lv Wells (PT) {(2)} ar | 215p 100 .
+530p 750 | lv Contact, Nev. (MT) lv | 100p 1130p .
+700p 915 | ar Twin Falls, Ida. {(2)} lv | 1115 1000p .
+---
+905p 940 | lv Twin Falls {(3)} ar | 1110 950p 655p
+↓ 1013 | lv Buhl lv | ↑ 917p ↑
+928p ↓ | lv Jerome lv | 1047 ↑ 632p
+950p ↓ | lv Wendell lv | 1025 ↑ 610p
+1010p ↓ | lv Gooding lv | 1005 ↑ 550p
+1032p 1107 | lv Bliss lv | 943 823p 528p
+1053p 1128 | lv King Hill lv | 915 755p 500p
+1102p 1137 | lv Glenns Ferry lv | 905 745p 450p
+1126p 1221p | lv Hammett lv | 839 654p 424p
+1155p 1250p | lv Mountain Home lv | 815 630p 400p
+1255 150p | ar Boise, Ida. (MT) {(3)} lv | 715 530p 300p
+[note] Direct connections at Twin Falls for Idaho Falls, Butte and all points north and northeast.
+[note] MISPRINT? Down, second column, at Elko: printed bold 5 26 (PM), between Reno 10 08 PM and Wells 6 27 AM; 5 26 AM is meant.
+
+[table 6331] Twin Falls-Pocatello-Idaho Falls-Butte-Bismarck-Minneapolis
+at: 0.515 0.09 0.965 0.21
+date: 1948-03-10
+cols: - - | -
+days: Dly Dly | Dly
+PM AM | ^ | PM
+715p 1120 | lv Twin Falls, Ida. {(3) (2)} ar | 855p
+830p 1240p | lv Burley lv | 750p
+845p 1255p | lv Rupert {(2)} lv | 720p
+948p 203p | lv American Falls lv | 612p
+1030p 245p | ar Pocatello lv | 530p
+1040p 300p | lv Pocatello ar | 315p
+1210 430p | ar Idaho Falls, Ida. {(3)} lv | 256p
+---
+1230 445p | lv Idaho Falls, Ida. {(4)} ar | 130p
+550 1030p | ar Butte, Mont. {(4)} lv | 755
+
+[table 6332] Rupert-Burley-Twin Falls-Wells
+at: 0.515 0.215 0.965 0.345
+date: 1948-03-10
+cols: - - | - -
+days: Dly Dly | Dly Dly
+AM AM | ^ | PM PM
+a720p 900 | lv Rupert, Idaho (MT) ar | a1255p 845p
+a750p 920 | lv Burley ar | a1220p 830p
+↓ 940 | lv Paul ar | ↑ 815p
+↓ 1000 | lv Hazelton lv | ↑ 750p
+↓ 1010 | lv Eden lv | ↑ 740p
+a855p 1030 | ar Twin Falls lv | a1120 715p
+1000p 1115 | lv Twin Falls ar | 915 700p
+1030p 1140 | lv Hollister ar | 847 630p
+1045p 1200p | lv Rogerson, Idaho ar | 830 615p
+1125p 100p | ar Contact lv | 750 530p
+1130p 100p | lv Contact (MT) ar | 750 530p
+100 215p | ar Wells, Nev. (PT) lv | 635 415p
+
+[table 6333] Los Angeles-Mojave-Trona
+at: 0.515 0.39 0.965 0.59
+company: Los Angeles-Trona Stages
+text: James R. Proper. 3996 So. Hoover St., Los Angeles, 37, Calif.
+date: 1948-07-01
+clock: Pacific Standard Time
+text: Run Numbers
+cols: 5 3 1 | 2 4
+days: SH ◊ Dly | Dly Dly
+PM PM ♦AM | ^ | PM ♦PM
+615p 400p 900 | 0 lv Los Angeles, Cal. ar | 405p 720p
+648p 433p 933 | 22 San Fernando | 320p 640p
+730p 515p 1015 | 38 ar Halfway House lv | 251p 605p
+750p 535p 1025 | 38 lv Halfway House ar | 231p 555p
+830p 615p - | 67 Palmdale | 141p -
+841p 626p - | 75 Lancaster | 130p -
+908p 643p - | 86 Rosamond | 110p -
+913p 702p - | 100 ar Mojave lv | 1251p -
+918p 707p - | 100 lv Mojave ar | 1246p -
+938p 727p - | 110 Muroc Jct. | 1236p -
+948p 737p 1148 | 116 Muroc Army Air Field | 1225p 442p
+1017p 806p 1217p | 139 Amargo | 1156 413p
+1023p 812p 1223p | 142 Kramer | 1150 407p
+- - 1230p | 146 ar Beecher's Corners lv | 1143 400p
+1030p 819p 1245p | 146 lv Beecher's Corners ar | 1143 345p
+1100p 849p 113p | 168 Atolia | 1115 319p
+1103p 852p 119p | 171 Red Mountain | 1109 313p
+1108p 857p - | 173 Randsburg | 1105 -
+1112p 901p 125p | 175 Johannesburg | 1101 305p
+1140p 929p 156p | 198 Ridgecrest | 1022 234p
+1206 955p 224p | 215 West End | 951 206p
+1214 1003p 230p | 219 ar Trona, Cal. lv | 945 200p
+
+[table 6334] Los Angeles-San Bernardino-Randsburg-Trona
+at: 0.515 0.595 0.755 0.805
+company: Los Angeles-Trona Stages
+date: 1947-02-01
+text: Run Numbers
+cols: 9 7 | 8
+days: SH ◊ | Dly
+AM PM | ^ | PM
+615p 400p | 0 lv Los Angeles, Cal. ar | 1056p
+645p 430p | 17 Arcadia | 1031p
+651p 436p | 21 Azusa | 1026p
+715p 500p | 37 Upland | 956p
+745p 530p | 60 ar Wilson's lv | 947p
+805p 550p | 60 lv Wilson's ar | 947p
+815p 605p | 64 ar San Bernardino lv | 932p
+820p 610p | 64 lv San Bernardino ar | 922p
+830p 620p | 66 Verdemont | 913p
+835p 625p | 74 Devore | 908p
+849p 639p | 84 Cajon | 846p
+925p 715p | 105 Adelanto | 805p
+1010p 800p | 137 ar Beecher's Corners lv | 720p
+1025p 815p | 137 lv Beecher's Corners ar | 705p
+1055p 845p | 159 Atolia | 635p
+1058p 848p | 161 Red Mountain | 632p
+1102p 852p | 163 ar Randsburg lv | 628p
+1107p 857p | 163 lv Randsburg ar | 623p
+1110p 900p | 165 Johannesburg | 620p
+1141p 931p | 188 Ridgecrest | 549p
+1206 956p | 205 West End | 524p
+1212 1002p | 209 ar Trona, Cal. lv | 520p
+[note] MISPRINT? Run 9 is headed AM, but its times are printed bold (PM) down to 11 41, then light 12 06 and 12 12: by the weight of the print it leaves Los Angeles 6 15 PM.
+
+[note] Table 6335, Los Angeles-Muroc Army Air Field: Direct service between Los Angeles and Muroc Army Air Field will be operated "on call" for 8 or more passengers.
