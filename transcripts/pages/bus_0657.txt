@@ -1,0 +1,170 @@
+format: 2
+page: bus_0657
+printed: 653
+kind: timetable, map
+company: Las Vegas-Tonopah-Reno Stage Line, Inc.
+text: Tables 6202-6206
+text: Sebastian Mikulich, Owner and Operator, Las Vegas, Nevada. F. S. Mikulich, Asst. Gen. Mgr.
+
+[skipped] map of the Las Vegas-Tonopah-Reno Stage Line and connecting lines; picture of a bus
+
+[table 6202] Las Vegas-Rose Wells-Tonopah-Winnemucca-Reno
+at: 0.04 0.10 0.49 0.60
+date: 1948-04-01
+clock: Pacific Daylight Saving
+text: Run Numbers
+# = Rest stop.
+‖ = Mealstop.
+f = Flag stop.
+X = Change cars.
+▲ = Interline ticket office.
+● = Indicates places to check baggage.
+† = Interstate basing fare.
+Dly = Daily.
+cols: 1-32 3-35 2-34 1-30 | 1-31 2-35 3-37 1-33
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM AM PM AM | ^ READ DOWN / READ UP | PM PM AM AM
+800p . 415p 830 | lv Las Vegas, Nev. {▲} ar {fare .00} {upfare 11.00} | 815p 1115p . 800
+f . f f | lv Sky Haven lv {fare .50} {upfare 11.00} | f f . f
+#855p . #510p #920 | lv Indian Springs lv {fare 1.00} {upfare 9.90} | 720p 1055p . 705
+900p . 515p 925 | lv Indian Springs ar {fare 1.00} {upfare 9.90} | #715p #1050p . #700
+f . f f | lv Cactus Springs lv {fare 1.15} {upfare 9.90} | f f . f
+f . f f | lv Pahrump Jct. lv {fare 1.70} {upfare 9.45} | f f . f
+952p . 610p 1015 | ar Rose Wells, Nev. lv {fare 2.15} {upfare 9.00} | 620p 955p . 610
+---
+- . 620p - | lv Rose Wells, Nev. ar {fare 2.15} {upfare 9.00} | - 955p . -
+- . #655p - | ar Death Valley Jct., Cal. lv {fare 3.30} {upfare 10.10} | - 920p . -
+- . 705p - | lv Death Valley Jct., Cal. ar {fare 3.30} {upfare 10.10} | - #915p . -
+- . 745p - | ar Furnace Creek Inn lv {fare 4.95} {upfare 11.75} | - 835p . -
+- . 750p - | ar Furnace Creek Camp lv {fare 4.95} {upfare 11.75} | - 830p . -
+---
+- . 830p - | lv Furnace Creek Camp ar {fare 4.95} {upfare 11.75} | - 750p . -
+- . 835p - | lv Furnace Creek Camp Inn lv {fare 4.95} {upfare 11.75} | - 745p . -
+- . #915p - | ar Death Valley Jct., Cal. lv {fare 3.30} {upfare 10.10} | - 705p . -
+- . 920p - | lv Death Valley Jct., Cal. ar {fare 3.30} {upfare 10.10} | - #655p . -
+- . 955p - | ar Rose Wells, Nev. lv {fare 2.15} {upfare 9.00} | - 629p . -
+---
+955p . . 1015 | lv Rose Wells, Nev. ar {fare 2.15} {upfare 9.00} | 620p . . 610
+#1030p . . #1100 | ar Beatty {▲} lv {fare 2.75} {upfare 8.25} | 535p . . 530
+1040p . . 1110 | lv Beatty {▲} ar {fare 2.75} {upfare 8.25} | #525p . . #520
+f . . f | lv Hot Springs lv {fare 2.90} {upfare 8.15} | f . . f
+f . . f | lv Springdale lv {fare 3.05} {upfare 8.00} | f . . f
+f . . f | lv Sacrobatus Jct. lv {fare 3.75} {upfare 7.45} | f . . f
+f . . f | lv Gold Point Jct. lv {fare 4.20} {upfare 6.95} | f . . f
+1205 . . #1240p | ar Goldfield {●} lv {fare 4.00} {upfare 6.60} | 355p . . 355
+1205 . . 1245p | lv Golfdield {●} lv {fare 4.00} {upfare 6.60} | #350p . . 355
+‖1245 . . ‖125p | ar Tonopah {●} lv {fare 5.00} {upfare 5.50} | 305p . . 315
+---
+- 200 . - | lv Tonopah {●} {X} ar {fare .00} | - . 145 -
+- 250 . - | ar Austin lv {fare 4.25} {rtfare 7.65} | - . 930p -
+- 605 . - | lv Austin ar {fare 4.25} {rtfare 7.65} | - . #915p -
+- ‖755 . - | ar Battle Mountain lv {fare 7.00} {rtfare 12.60} | - . 720p -
+- 825 . - | lv Battle Mountain ar {fare 7.00} {rtfare 12.60} | - . #705p -
+- 940 . - | ar Winnemucca lv {fare 7.00} {rtfare 12.60} | - . 600p -
+---
+101 . . 140p | lv Tonopah {●} ar {fare 5.50} {upfare 5.50} | #250p . . #305
+f . . f | lv Columbia Jct. lv {fare 5.55} {upfare 5.50} | f . . f
+f . . f | lv Millers lv {fare 5.55} {upfare 5.50} | f . . f
+f . . f | lv Blair Jct. lv {fare 6.10} {upfare 4.90} | f . . f
+157 . . 230p | lv Coaldale lv {fare 6.35} {upfare 4.70} | 155p . . 209
+f . . f | lv Tonopah Jct. lv {fare 7.00} {upfare 4.20} | f . . f
+f . . f | lv Rhodes lv {fare 7.05} {upfare 4.10} | f . . f
+f . . f | lv Sodarville lv {fare 7.15} {upfare 3.95} | f . . f
+236 . . #310p | ar Mina {●} lv {fare 7.15} {upfare 3.85} | 115p . . 129
+236 . . 315p | lv Mina {●} ar {fare 7.15} {upfare 3.85} | #105p . . 129
+248 . . 325p | lv Luning lv {fare 7.45} {upfare 3.60} | 1250p . . 117
+f . . f | lv Gabbs Jct. lv {fare 7.50} {upfare 3.60} | f . . f
+f . . f | lv Acme lv {fare 8.05} {upfare 3.20} | f . . f
+f . . f | lv Kinkhead lv {fare 8.15} {upfare 3.05} | f . . f
+#323 . . ‖405p | ar Hawthorne {●} lv {fare 8.25} {upfare 2.75} | 1215p . . 1242
+338 . . 420p | lv Hawthorne {●} ar {fare 8.25} {upfare 2.75} | #1200p . . #1232
+f . . 425p | lv Babbitt lv {fare 8.35} {upfare 2.75} | 1150 . . 1222
+425 . . 455p | lv Schurz lv {fare 8.80} {upfare 2.20} | 1110 . . 1145p
+#518 . . #550p | ar Fallon {▲} {●} lv {fare 9.00} {upfare 1.65} {†} | 1015 . . 1052p
+528 . . 600p | lv Fallon {▲} {●} ar {fare 9.00} {upfare 1.65} {†} | #1005 . . #1042p
+555 . . 625p | lv Hazen {●} lv {fare 10.30} {upfare 1.05} {†} | 945 . . 1015p
+613 . . 640p | lv Fernley {▲} {●} lv {fare 10.65} {upfare .94} {†} | 925 . . 955p
+618 . . 645p | lv Wadsworth lv {fare 10.75} {upfare .80} {†} | 920 . . 950p
+f . . 735p | lv Sparks lv {fare 9.75} {upfare .00} | f . . f
+710 . . 740p | ar Reno, Nev. {▲} {●} lv {fare 9.75} {upfare .00} | 830 . . 900p
+[note] TARIFF: first column O.W. fare (fare), second column O.W. fare (upfare). Between Tonopah and Winnemucca the second column is headed R.T. (rtfare) and the first is counted from Tonopah; the brace beside 5.50 at Tonopah holds that part.
+[note] Arrows printed in the columns 1-32, 1-30, 1-31 and 1-33 run through the Furnace Creek rows and through the Winnemucca rows (written as dashes).
+[note] No local service between Fallon and Reno. Round Trip fare 180% of one-way fare.
+[note] "Golfdield" is so printed.
+
+[table 6203] Luning-Gabbs Valley
+at: 0.04 0.64 0.49 0.72
+date: 1948-01-15
+clock: Pacific Daylight Saving
+text: Run Numbers
+ExS = Daily except Sunday.
+cols: 3-1 | 3-2
+days: ExS | ExS
+AM | ^ READ DOWN / READ UP | AM
+815 | 0 lv Luning, Nev. ar {fare .00} {rtfare .00} | 1130
+945 | 33 ar Gabbs Valley, Nev. lv {fare 1.00} {rtfare 1.80} | 1015
+
+[table 6204] Connections at Las Vegas
+at: 0.04 0.72 0.49 0.85
+Dly = Daily.
+cols: - - - | - - -
+days: - Dly Dly | Dly Dly -
+. AM PM | ^ READ DOWN / READ UP | AM PM .
+. 800 1000p | lv Las Vegas, Nev. (ST) (4) ar | 650 650p .
+. 525p 720 | ar Phoenix, Ariz. (4) lv | 1115p 1115 .
+---
+. 520 853p | ar El Paso, Texas (ST) (3) lv | 1035 1050p .
+---
+900 230 1012p | lv Las Vegas, Nev. (PDST) (2) ar | 825 805p .
+515p 1045 545 | ar Los Angeles, Cal. (PDST) (2) lv | 1230 1130 .
+---
+205p 530 1050p | lv Las Vegas, Nev. (PDST) (1) ar | 630 730p .
+940p 130p 635 | ar Los Angeles, Cal. (PDST) (1) lv | 1100p 1200p .
+---
+900 1152p 850p | lv Las Vegas (PDST) (2) ar | 801 131p 600p
+950p 1145 830 | ar Salt Lake City (MST) (2) lv | 830p 130 600
+---
+700 120 800p | lv Las Vegas (PDST) (1) ar | 515 135p 1040p
+815p 100p 640 | ar Salt Lake City (MST) (1) lv | 600p 1255 1045
+[note] The second column read down and the third column read up have no heading.
+[note] (1) = Burlington Transportation Co. (2) = Overland Greyhound Lines. (3) = Pacific Greyhound Lines. (4) = Sun Valley Bus Line. (5) = Boise-Winnemucca Stages. (8) = North & Coast Transportation Co.
+
+[table 6205] Connections at Reno, Nevada
+at: 0.50 0.46 0.96 0.65
+Dly = Daily.
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+AM AM AM PM | ^ READ DOWN / READ UP | AM PM AM AM
+. . 1230 1230p | lv Reno, Nev. (PDST) (3) ar | 250 250p . .
+. . 542 542p | ar Alturas, Cal. (PDST) (3) lv | 940p 940 . .
+. . 745 730p | ar Klamath Falls, Ore. (PST) (3) lv | 600p 600 . .
+---
+. . 800 800p | lv Klamath Falls, Ore. (PST) (3) ar | 519p 519 . .
+. . 430p 440 | ar Portland, Ore. (PST) (3) lv | 800 900p . .
+---
+. . 1035p 1240p | ar Seattle, Wash. (PST) (8) lv | 1215 200p . .
+---
+. . . 1150 | ar Spokane, Wash. (PST) (2) lv | 800p . . .
+---
+745 810 145 845p | lv Reno, Nev. (PDST) (3) ar | 710p 830p 250 720
+440p 1205 - 455 | ar San Francisco, Cal. (PDST) (3) lv | 1030 - - 1110p
+. . 545p . | ar Portland, Ore. (PST) (3) lv | . 145 900 .
+---
+. 215p 1240 745 | lv Reno, Nev. (PDST) (1) ar | 545p 605 1230 .
+. 900p 720 235p | ar San Francisco, Cal. (PDST) (1) lv | 1030 1100p 445p .
+---
+. 620 1245 600p | lv Reno, Nev. (PDST) (1) ar | 1230 700 130p .
+. 700p 1245p 600 | ar Salt Lake City, Utah (MST) (1) lv | 1100 645p 1245 .
+[note] Arrows printed at San Francisco in the third column read down and in the second and third columns read up (written as dashes).
+
+[table 6206] Connections at Winnemucca, Nevada
+at: 0.50 0.65 0.96 0.72
+Dly = Daily.
+cols: - - | - -
+days: Dly Dly | Dly Dly
+AM AM | ^ READ DOWN / READ UP | AM PM
+1135 155 | lv Winnemucca, Nev. (PDST) (5) ar | 520 430p
+530p 715 | ar Caldwell, Ida. (MT) (5) lv | 1137p 1030
+535p 720 | lv Caldwell, Ida. (MT) (5) ar | 1130p 1040
+630p 814 | ar Boise, Ida. (MT) (5) lv | 1030p 945
+[note] MISPRINT? Table 6206, second column read up at Caldwell: printed arrive 10 40 (row Lv Caldwell Ar) and leave 10 30 (row Ar Caldwell Lv); surely the two are exchanged.
