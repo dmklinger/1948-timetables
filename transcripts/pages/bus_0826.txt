@@ -1,0 +1,133 @@
+format: 2
+page: bus_0826
+printed: 822
+kind: timetable
+company: Safeway Trailways
+text: America's Finest Bus Service. National Trailways Bus System. Office Address: 1201 New York Ave., N. W., Washington, 5, D. C
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+♟ (a small bell or pawn shape) = Daily except Saturdays, Sundays and Holidays.
+◇ = Daily except Sundays and Holidays.
+□ = Saturday, Sunday, and Holidays only.
+Mon = Mondays only.
+SH = Sunday and Holidays only.
+Dly = Daily.
+B = Coach from Baltimore.
+L = Coach from Lancaster.
+N = Coach from New York.
+R = Coach from Reading.
+
+[table 7502] Baltimore-Washington-Ft. Geo. G. Meade-Washington
+at: 0.04 0.10 0.97 0.37
+date: 1948-05-01
+clock: Eastern Standard
+text: Eastern Standard Time—Add One Hour for Daylight Saving Time. (EST)
+reads: down
+cols: | - - - - - - - - - - - - - - - - - - - - - - - -
+days: | Mon Dly Mon Dly Dly Dly ◇ ◇ Dly Dly ◇ Dly Dly SH Dly Dly Dly Dly Dly Dly Dly ♟ ♟ Dly
+| ^ READ DOWN | L N R N N B B . B N . B B B B B N B N B B . . N
+| ^ | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM
+| lv Baltimore, Md. {▲} | 1215 1215 130 205 400 430 450 . 530 545 . 700 800 830 900 1000 1100 1201p 100p 130p 200p . . 300p
+| Oak Park | 1229 1229 144 219 414 444 504 . 544 559 . 714 814 844 914 1014 1114 1214p 114p 144p 214p . . 314p
+| Halethorpe | 1230 1230 145 220 415 445 505 . 545 600 . 715 815 845 915 1015 1115 1215p 115p 145p 215p . . 315p
+| St. Dennis-Calvert City | 1232 1232 147 222 417 447 507 . 547 602 . 717 817 847 917 1017 1117 1217p 117p 147p 217p . . 317p
+| Elkridge | 1233 1233 148 223 418 448 508 . 548 603 . 718 818 848 918 1018 1118 1218p 118p 148p 218p . . 318p
+| Harwood | 1236 1236 151 226 421 451 511 . 551 606 . 721 821 851 921 1021 1121 1221p 121p 151p 221p . . 321p
+| Dorsey Road | 1238 1238 153 228 423 453 513 . 553 608 . 723 823 853 923 1023 1123 1223p 123p 153p 223p . . 323p
+| Waterloo-Jessup Rd. | 1241 1241 156 231 426 456 516 . 556 611 . 726 826 856 926 1026 1126 1226p 126p 156p 226p . . 326p
+| Savage Road | 1245 1245 200 235 430 500 520 . 600 615 . 730 830 900 930 1030 1130 1230p 130p 200p 230p . . 330p
+---
+| Ft. Geo. G. Meade | ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ ↓ . ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . . ↓
+| District Training School | ↓ ↓ ↓ ↓ ↓ ↓ ↓ . ↓ ↓ . ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . . ↓
+---
+| Laurel {▲} | 1250 1250 205 240 435 505 525 600 605 620 700 735 835 905 935 1035 1135 1235p 135p 205p 235p . . 335p
+| West Laurel | ↓ ↓ ↓ ↓ ↓ ↓ ↓ 602 ↓ ↓ 702 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . . ↓
+| Burtonsville | ↓ ↓ ↓ ↓ ↓ ↓ ↓ 612 ↓ ↓ 712 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . . ↓
+| Fairland | ↓ ↓ ↓ ↓ ↓ ↓ ↓ 616 ↓ ↓ 716 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . . ↓
+| White Oak | ↓ ↓ ↓ ↓ ↓ ↓ ↓ 622 ↓ ↓ 722 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ . . ↓
+| Naval Ordnance Lab. | ↓ ↓ ↓ ↓ ↓ ↓ ↓ 623 ↓ ↓ 723 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 340p . ↓
+| Hillandale | ↓ ↓ ↓ ↓ ↓ ↓ ↓ 625 ↓ ↓ 725 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 350p . ↓
+| University Lane | ↓ ↓ ↓ ↓ ↓ ↓ ↓ 630 ↓ ↓ 730 ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ 355p . ↓
+---
+| Muirkirk | 1254 1254 209 244 439 509 529 ↓ 611 624 ↓ 741 841 911 941 1041 1141 1241p 141p 211p 241p ↓ . 339p
+| Beltsville | 1257 1257 212 246 442 512 532 ↓ 614 627 ↓ 744 844 914 944 1044 1144 1244p 144p 214p 244p ↓ . 342p
+| Plant Industry Station | 1259 1259 214 248 444 514 534 ↓ 616 629 ↓ 746 846 916 946 1046 1146 1246p 146p 216p 246p ↓ 340p 344p
+| Berwyn | 101 101 216 250 446 516 536 ↓ 618 631 ↓ 748 848 918 948 1048 1148 1248p 148p 218p 248p ↓ 342p 346p
+| College Park {▲} | 103 103 218 252 448 518 538 ↓ 621 633 ↓ 751 851 921 951 1051 1151 1251p 151p 221p 250p ↓ 345p 348p
+| Riverdale | 105 105 220 254 450 520 540 ↓ 624 635 ↓ 754 854 924 954 1054 1154 1254p 154p 224p 254p ↓ 348p 350p
+| Hyattsville | 107 107 222 255 452 522 542 ↓ 627 637 ↓ 757 857 927 957 1057 1157 1257p 157p 227p 257p ↓ 351p 352p
+| Mt. Rainier, Md. | 110 110 225 257 455 525 545 ↓ 630 640 ↓ 800 900 930 1000 1100 1159 100p 200p 230p 300p ↓ 354p 355p
+| ar Washington, D.C. {▲} | 130 130 245 315 515 545 605 645 650 700 745 820 920 950 1020 1120 1220p 120p 220p 250p 320p 410p 415p 415p
+
+[table 7502] Baltimore-Washington-Ft. Geo. G. Meade-Washington
+at: 0.04 0.37 0.62 0.65
+date: 1948-05-01
+clock: Eastern Standard
+text: Eastern Standard Time—Add One Hour for Daylight Saving Time. (EST)
+reads: down
+cols: | - - - - - - - - - - - -
+days: | Dly Dly Dly □ Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ READ DOWN | B N . B B N B N L N B B
+| ^ | PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Baltimore, Md. {▲} | 350p 500p . 530p 600p 700p 800p 900p 930p 1015p 1030p 1130p
+| Oak Park | 404p 514p . 544p 614p 714p 814p 914p 944p 1029p 1044p 1144p
+| Halethorpe | 405p 515p . 545p 615p 715p 815p 915p 945p 1030p 1045p 1145p
+| St. Dennis-Calvert City | 407p 517p . 547p 617p 717p 817p 917p 947p 1032p 1047p 1147p
+| Elkridge | 408p 518p . 548p 618p 718p 818p 918p 948p 1033p 1048p 1148p
+| Harwood | 411p 521p . 551p 621p 721p 821p 921p 951p 1036p 1051p 1151p
+| Dorsey Road | 413p 523p . 553p 623p 723p 823p 923p 953p 1038p 1053p 1153p
+| Waterloo-Jessup Rd. | 416p 526p . 556p 626p 726p 826p 926p 956p 1041p 1056p 1156p
+| Savage Road | 420p 530p . 600p 630p 730p 830p 930p 1000p 1044p 1059p 1159p
+---
+| Ft. Geo. G. Meade {▲} | ↓ ↓ . ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| District Training School | ↓ ↓ . ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+---
+| Laurel {▲} | 425p 535p 535p 605p 635p 735p 835p 935p 1005p 1050p 1105p 1205
+| West Laurel | ↓ ↓ 537p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Burtonsville | ↓ ↓ 547p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Fairland | ↓ ↓ 551p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| White Oak | ↓ ↓ 557p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Naval Ordnance Lab. | ↓ ↓ 558p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| Hillandale | ↓ ↓ 600p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+| University Lane | ↓ ↓ 605p ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+---
+| Muirkirk | 431p 539p ↓ 611p 641p 739p 839p 939p 1009p 1054p 1109p 1209
+| Beltsville | 434p 542p ↓ 614p 644p 742p 842p 932p 1012p 1057p 1112p 1212
+| Plant Industry Sta. | 436p 544p ↓ 616p 646p 744p 844p 944p 1014p 1059p 1114p 1214
+| Berwyn | 438p 546p ↓ 618p 648p 746p 846p 946p 1016p 1101p 1116p 1216
+| College Park {▲} | 440p 548p ↓ 621p 650p 748p 848p 948p 1018p 1103p 1118p 1218
+| Riverdale | 444p 550p ↓ 624p 654p 750p 850p 950p 1020p 1105p 1120p 1220
+| Hyattsville | 447p 552p ↓ 627p 657p 752p 852p 952p 1022p 1107p 1122p 1222
+| Mt. Rainier, Md. | 450p 555p ↓ 630p 700p 755p 855p 955p 1025p 1110p 1125p 1225
+| ar Washington, D.C. {▲} | 510p 615p 620p 650p 720p 815p 915p 1015p 1045p 1130p 1145p 1245
+
+[table 7502A] New York, N.Y.-Carteret, N.J.
+at: 0.17 0.65 0.84 0.73
+date: 1948-05-01
+reads: down
+cols: | - - - - - - - - -
+days: | SH SH ◇ SH ◇ SH ◇ SH SH
+| ^ READ DOWN | AM AM PM PM PM PM PM PM AM
+| lv New York, N.Y. {▲} | 730 1030 1201p 200p 300p 400p 600p 800p 1201
+| Newark Airport, N.J. | 800 1100 1230p 230p 330p 430p 630p 830p 1230
+| Elizabeth, N.J. {▲} | 810 1110 1240p 240p 340p 440p 640p 840p 1240
+| Linden | 819 1119 1249p 249p 349p 449p 649p 849p 1249
+| Rahway Jct. | 825 1125 1255p 255p 355p 455p 655p 855p 1255
+| ar Carteret, N.J. {▲} | 840 1140 110p 310p 410p 510p 710p 910p 110
+
+[table 7502A] Carteret, N.J.-New York, N.Y.
+at: 0.17 0.73 0.84 0.79
+date: 1948-05-01
+reads: down
+cols: | - - - - - - -
+days: | SH Dly SH SH ◇ SH SH
+| ^ READ DOWN | AM PM PM PM PM PM AM
+| lv Carteret, N.J. {▲} | 900 1201p 400p 600p 900p 1000p 100
+| Rahway Jct. | 915 1215p 415p 615p 915p 1015p 115
+| Linden | 921 1220p 420p 621p 920p 1020p 121
+| Elizabeth {▲} | 930 1230p 430p 630p 930p 1030p 130
+| Newark Airport, N.J. | 940 1240p 440p 640p 940p 1040p 140
+| ar New York, N.Y. {▲} | 1010 110p 510p 710p 1010p 1110p 210
+
+[note] MISPRINT? 7502, 9 00 PM bus (coach from New York) at Beltsville: printed 9 32, between Muirkirk 9 39 and Plant Industry Sta. 9 44; surely 9 42 is meant.
