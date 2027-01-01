@@ -125,6 +125,10 @@ def cities(rows):
         elif r['type']=='stop': o[r['line']]=now or (last if CORNER.match(re.sub(r'\{[^}]*\}','',r['stop']['name']).strip()) else None); brace and brace[-1][1].append(r['line'])
     return o
 plain_town=lambda n:re.sub(r'[^a-z]','',re.sub(r'\([^)]*\)|\{[^}]*\}','',n.lower()))
+def over_train(s):
+    """'The Lake Cities | No. 6 | Daily | Chicago-Akron-Cleveland-Jamestown-New York | Diesel Powered', over the one column of a train: its number, its name and what draws it"""
+    l=[z.strip(' "') for z in s.split('|')]; no=next((m[1] for z in l if (m:=re.fullmatch(r'(?:Trains?\b)? ?(?:Nos?\b\.?)? ?(\d+(?:-\d+)*)',z))),None); rest=[z for z in l[:2] if not re.match(r'(?i)(?:trains? |no\b|daily|runs|via|\(|★|(?:east|west|north|south)bound)',z) and not re.search(r'(?i) (?:to|and) |-[A-Z].*-| service\b',re.sub(r' - .*','',z))]
+    name=re.sub(r' ?--? ?(?:streamlined|north woods.*)$','',rest[0],flags=re.I) if rest else None; return no,name,[w for w,r_ in (('diesel',r'(?i)\bdiesel'),('streamliner',r'(?i)\bstreamline')) if re.search(r_,s)]
 def in_title(s):
     m=re.search(r"(?i)\b(daily(?!\w)|(?:sundays?|saturdays?|mondays?|holidays?|week-?days?)(?:(?:,? (?:and|except|only)|,)? *(?:sundays?|saturdays?|holidays?|only))*)",s or ''); return days_in(re.sub(r'(?i)week-?day\b','week-days',m[0])) if m and not re.search(r'(?i)\b(sunday|saturday|week-?day|holiday)s?\b',s[m.end():]) else None      # 'week-days and (continued) Sunday': the columns say which
 def beside(P,said):
@@ -598,6 +602,13 @@ def table(P,t,i,far):
     if (said:=in_title(t['title'])):      # 'Week-days, except Holidays. Bus Service.' stands over the whole table
         for x in trips:
             if x['days'] is None: x['days']=said; x['days_from']='title'
+    if t['type']=='train' and t['title']:
+        no_,nm_,tr_=over_train(t['title']); bare=not any(x['number'] and not x.get('mode') for x in trips)
+        for x in trips:
+            if x.get('mode') or x.get('change') or not bare and x['number']!=no_: continue
+            if no_: x['number']=no_
+            if nm_ and not x.get('train_name'): x.update({k:v for k,v in zip(('train_name','about'),train(nm_)) if v})
+            if tr_ and not x.get('traction'): x['traction']=tr_
     relay(trips,rows); to_the_train(trips,[r for r in rows if r['type']=='stop']); trips+=between(trips,of)
     return base|dict(stops=list(dict.fromkeys(r['stop']['name'] for r in rows if r['type']=='stop')),trips=trips)
 def across(t,means,of):

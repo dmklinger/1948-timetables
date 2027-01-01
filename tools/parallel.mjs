@@ -198,8 +198,9 @@ function met(n, trains, lines) {
   for (const v of trains) {
     const printed = new Set(said(v)), w = n.returnOf(v), all = [...printed, ...v.title && own.get(n.ownerOf(v)) || [], ...w?.turn === v.id ? said(w).flatMap(o => ends.get(`${o.z.p} ${o.a.p}`) || []) : []]; if (!all.length) continue;
     const at = new Map(lines.get(v).flatMap(l => l.nodes).reverse().map(q => [q.p, q])), best = new Map(), main = lines.get(v)[0]?.nodes || [], drawn = new Set(n.diagram(v).lanes.flatMap(l => l.nodes).map(q => q.p));
+    const boats = new Set(n.afoot(n.diagram(v)).flat().filter(([o, a, b]) => o.by === 'ferry' && a && b).flatMap(([, a, b]) => [`${a.p} ${b.p}`, `${b.p} ${a.p}`]));      // from Jersey City to New York there is the ferry, and beside it the coach of the Erie to Rockefeller Center
     for (const o of all) for (const [p, far, wait, goes] of [[o.a.p, o.z.p, q => Math.min(mod(o.a.dep - q.arr), mod(o.a.dep - q.dep)), true], [o.z.p, o.a.p, q => Math.min(mod(q.dep - o.z.arr), mod(q.arr - o.z.arr)), false]]) {
-      const q = at.get(p), sure = printed.has(o); if (!q || drawn.has(far) || !sure && (p === main[0]?.p || p === main.at(-1)?.p)) continue; const w = wait(q), k = `${p} ${far} ${goes}`; const e = best.get(k); if (w <= TOLD && !(e && (e.sure > sure || e.sure === sure && e.w <= w))) best.set(k, { w, q, way: o.way, out: goes, v: o.v, sure });
+      const q = at.get(p), sure = printed.has(o); if (!q || drawn.has(far) && !(sure && boats.has(`${p} ${far}`)) || !sure && (p === main[0]?.p || p === main.at(-1)?.p)) continue; const w = wait(q), k = `${p} ${far} ${goes}`; const e = best.get(k); if (w <= TOLD && !(e && (e.sure > sure || e.sure === sure && e.w <= w))) best.set(k, { w, q, way: o.way, out: goes, v: o.v, sure });
     }
     if (best.size) out.set(v, best);
   }

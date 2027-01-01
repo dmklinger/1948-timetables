@@ -1,0 +1,4 @@
+// the printed columns that a trip has: DATA=dir node work/tabs.mjs id
+import fs from 'fs'; const root = new URL('../', import.meta.url), D = f => JSON.parse(fs.readFileSync(new URL(`${process.env.DATA || 'docs/data'}/${f}.json`, root), 'utf8')), { Network } = await import(new URL('docs/network.js', root)), n = new Network(D('places'), D('network'), D('runs'), D('connections'));
+const ck = m => `${Math.floor((((m % 1440) + 1440) % 1440) / 60)}:${String(((m % 60) + 60) % 60).padStart(2, '0')}`;
+for (const a of process.argv.slice(2)) { const v = n.trips.find(v => v.id === +a) || n.services[+a]; console.log('##', a, n.numberOf(v), v.title, 'web', v.web); for (const x of v.tables) { const c = n.start[x], z = n.start[x + 1] - 1; console.log('  ', 'no', n.no[x] || '-', n.title(x) || '-', n.source(x).guide || '', n.source(x).page, n.operator(x), `${n.stopName(c)} ${ck(n.T[c])} > ${n.stopName(z)} ${ck(n.T[z])}`); } }

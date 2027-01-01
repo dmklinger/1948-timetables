@@ -1296,8 +1296,8 @@ def main():
     # the station is that of the railroad whose train it is there, whoever prints it: in the Santa Fe's table of the Chief the cars from New York come with the New York Central, from Grand Central
     n_=0
     for i,g in zip(order,T_['legs']):
-        x=keep[i]; on=[c[1][0] for c in x['q'] if isinstance(c[1],tuple)] if g else []
-        for a,b,z in zip(*[iter(g)]*3):
+        x=keep[i]; g=g if x['m']=='train' else None; on=[c[1][0] for c in x['q'] if isinstance(c[1],tuple)] if g else []      # the coach of the Erie goes to Rockefeller Center and not to the ferry of its trains
+        for a,b,z in zip(*[iter(g or ())]*3):
             for c in x['q'][a:b+1]:
                 if isinstance(c[1],tuple) and not (c[3] and not c[3][1]) and (s_:=next((s for o in [x['op']]*(not T_['of'][z])+[o for o,_ in T_['of'][z]] if (s:=stations.station((PL[pid[kk(c[1])]][0],c[1][1]),None,o,on))),None)) and s_!=c[3]: c[3]=s_; n_+=1
     print('stations by the railroad that runs the train there',n_); n_=0
