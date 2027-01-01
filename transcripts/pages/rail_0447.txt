@@ -1,20 +1,12 @@
+format: 2
 page: rail_0447
 printed: 437
 kind: timetable
 company: Erie Railroad
-text: STANDARD - Eastern time New York to Ohio City. Central time west of Ohio City.
-
-[note] For Through New York-Chicago Schedules, see Table 1.
+text: STANDARD—Eastern time New York to Ohio City. Central time west of Ohio City.
+text: For Through New York-Chicago Schedules, see Table 1.
 
 [signs]
-♮ = Stops to discharge passengers from Youngstown and west and to receive passengers for New York
-■ = Stops on signal to leave passengers from Jamestown and east and to take passengers for Youngstown and west
-♯ = Stops to discharge passengers from Binghamton and east and to receive passengers for Marion and west
-● = Stops to discharge passengers from Marion and west and to receive passengers for Binghamton and east
-√ = Stops to discharge passengers from Hammond and Chicago
-+ = Coupon stations
-♁ (circle with a cross on top) = Telegraph stations
-rail-auto (picture of an automobile) = Rail-Auto Service available at this point
 * = Daily
 † = daily, except Sunday
 ‡ = daily, except Saturday
@@ -25,193 +17,197 @@ f = stops on signal to receive and discharge passengers
 k = Saturday only
 n = stops to leave passengers from Youngstown and east and to receive passengers for Mansfield and west
 o = stops to receive passengers for Jamestown and east and discharge from Cleveland
-t = stops to leave from Chicago and to receive for Binghamton and east
+ŧ = stops to leave from Chicago and to receive for Binghamton and east
 u = stops to leave passengers from Meadville and east and to receive for Akron and west
 z = stops to discharge passengers from east of Hammond
-◆ = Note: Westbound motor coaches leave from Rockefeller Center Terminal, 11 Rockefeller Plaza; 8th Avenue and West 41st Street, northwest corner; and 8th Avenue and West 34th Street, Hotel New Yorker; eastbound motor coaches arrive at 8th Avenue at West 32d Street, 8th Avenue at West 42d Street, and Rockefeller Center Terminal, 11 Rockefeller Plaza.
+♮ = Stops to discharge passengers from Youngstown and west and to receive passengers for New York.
+■ = Stops on signal to leave passengers from Jamestown and east and to take passengers for Youngstown and west.
+# = Stops to discharge passengers from Binghamton and east and to receive passengers for Marion and west.
+● = Stops to discharge passengers from Marion and west and to receive passengers for Binghamton and east.
+√ = Stops to discharge passengers from Hammond and Chicago.
++ = Coupon stations
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point.
+
+[note] Note ◆ (♦)—Westbound motor coaches leave from Rockefeller Center Terminal, 11 Rockefeller Plaza; 8th Avenue and West 41st Street, northwest corner; and 8th Avenue and West 34th Street, Hotel New Yorker; eastbound motor coaches arrive at 8th Avenue at West 32d Street, 8th Avenue at West 42d Street, and Rockefeller Center Terminal, 11 Rockefeller Plaza.
 
 [table 8] Salamanca-Chicago
+at: 0.09 0.18 0.655 0.855
 date: 1948-03-14
-clock: Eastern to Ohio City; Central west of Ohio City
+clock: Eastern New York to Ohio City; Central west of Ohio City
 cols: 5 5@2 1 7 | 2 8 6 6@2 620
-name 5 = The Lake Cities
-kind 5 = Diesel-Powered
-note 5@2 = The Lake Cities. Diesel-Powered. (A second column under Nos. 5/1, Pittsburgh to Cleveland.)
-name 1 = The Erie Limited
-kind 1 = Diesel-Powered
-name 7 = Pacific Express
-kind 7 = Diesel-Powered
-name 2 = The Erie Limited
-kind 2 = Diesel-Powered
-name 8 = Atlantic Express
-kind 8 = Diesel-Powered
+name 5,5@2 = The Lake Cities. Diesel-Powered.
+name 1 = The Erie Limited. Diesel-Powered.
+name 7 = Pacific Express. Diesel-Powered.
+name 2 = The Erie Limited. Diesel-Powered.
+name 8 = Atlantic Express. Diesel-Powered.
+name 6,6@2 = The Lake Cities. Diesel-Powered.
 note 8 = No baggage carried on this train east of Hornell. Baggage will be handled on following train.
-name 6@2 = The Lake Cities
-kind 6@2 = Diesel-Powered
-note 6 = The Lake Cities. (The first of two columns under No. 6, Cleveland to Youngstown.)
 note 620 = No baggage carried on this train.
-
-= lv. New York (E. T.) {rail-auto} ar.
-<< Motor Coach (see Note ◆)
-*750p - *830 *1130p | Rockefeller Center Term. | 730p 1140p - 830 -
-755p - 835 1138p | 8th Ave. and W. 41st St. | 723p 1133p - 823 -
-757p - 837 1141p | 8th Ave. and W. 34th St. | 721p 1131p - 821 -
->>
+note 5@2 = The Lake Cities. Second half of the column of No. 5, which is split in two from Pittsburgh on: to Cleveland.
+note 6 = First half of the column of No. 6, which is split in two up to Pittsburgh: from Cleveland. The second half (6@2) comes from Chicago.
+. . . . | lv New York (E.T.) {rail-auto, ar} | . . . . .
+PM . AM PM | ^ Motor Coach (see Note ◆) | PM PM . AM .
+*750p . *830 *1130p | Rockefeller Center Term. {Motor Coach} | 730p 1140p . 830 .
+755p . 835 1138p | 8th Ave. and W. 41st St. {Motor Coach} | 723p 1133p . 823 .
+757p . 837 1141p | 8th Ave. and W. 34th St. {Motor Coach} | 721p 1131p . 821 .
 ---
-= New York {rail-auto}
-*815p - *850 *1155p | 0 lv {+} Chambers St. F'ry ar | 714p 1124p - 811 -
-830p - 915 1230 | Jersey City {♁} | 700p 1110p - 755 -
+PM . AM PM | ^ New York {rail-auto} | PM PM . AM .
+*815p . *850 *1155p | 0 lv Chambers St. F'ry {+} ar | 714p 1124p . 811 .
+830p . 915 1230 | Jersey City {♁} | 700p 1110p . 755 .
 ---
-= (Eastern time.)
-*615 - *724p *1123 | 413.6 lve Salamanca arr {+ ♁} | 901 1258p - 1027p -
-636 - - - | 431.1 Randolph {+} | - 1216p - - -
-- - - - | 444.2 Falconer | - - - - -
-654 - 803p 1200p | 447.3 ar Jamestown (Chaut. L.) lv | 824 1155 - 951p -
+AM . PM AM | ^ (Eastern time.) | AM PM . PM .
+*615 . *724p *1123 | 413.6 lve Salamanca {+ ♁} arr. | 901 1258p . 1027p .
+636 . - - | 431.1 Randolph {+} | - 1216p . - .
+- . - - | 444.2 Falconer | - - . - .
+654 . 803p 1200 | 447.3 ar Jamestown (Chaut. L.) lv | 824 1155 . 951p .
 ---
-- - *510p - | lve Buffalo (Lehigh Valley Term.) arr {rail-auto} | 1115 - - - -
+. . PM . | ^ | AM . . . .
+. . *510p . | lve Buffalo {rail-auto, arr} (Lehigh Valley Term.) | 1115 . . . .
 ---
-701 - 813p 1211p | 447.3 lve Jamestown (Chautauqua Lake) arr {+ ♁} | 817 1144 - 946p -
-734 - 850p 1250p | 474.2 Corry {+ ♁} | 744 1100 - 913p -
-748 - ■902p - | 485.6 Union City {+} | t726 1041 - ♮857p -
-807 - ■920p 122p | 501.2 Cambridge Springs {+ ♁} | t707 1020 - 839p -
-- - - ♯131p | 509.5 Saegertown | - ●1008 - - -
-824 - 938p 139p | 515.9 arr Meadville lve {+ ♁} | 651 1001 - 822p -
+701 . 813p 1211p | 447.3 lve Jamestown (Chautauqua Lake) {+ ♁} arr. | 817 1144 . 946p .
+734 . 850p 1250p | 474.2 Corry {+ ♁} | 744 1100 . 913p .
+748 . ■902p - | 485.6 Union City {+} | ŧ726 1041 . ♮857p .
+807 . ■920p 122p | 501.2 Cambridge Springs {+ ♁} | ŧ707 1020 . 839p .
+- . - #131p | 509.5 Saegertown | - ●1008 . - .
+824 . 938p 139p | 515.9 arr. Meadville {+ ♁} lve. | 651 1001 . 822p .
 ---
-829 - 943p 144p | 515.9 lve Meadville arr | 645 956 - 817p -
-- - - - | 539.3 Amasa | - - - - -
-904 - 1018p 218p | 542.1 Greenville {+} | 559 915 - 733p -
-- - - - | 544.3 Shenango | - - - - -
-- - - - | 548.3 Transfer | - - - - -
-- - - - | 554.9 Sharpsville | - - - - -
-927 - 1044p 242p | 558.2 Sharon {+} | 528 853 - 708p 1211
-- - - - | 564.2 Hubbard {♁} | - - - - 1157p
-946 - 1104p 303p | 571.8 arr Youngstown lve {+ ♁} | 457 828 - *645p 1146p
+829 . 943p 144p | 515.9 lve Meadville arr. | 645 956 . 817p .
+- . - - | 539.3 Amasa | - - . - .
+904 . 1018p 218p | 542.1 Greenville {+} | 559 915 . 733p .
+- . - - | 544.3 Shenango | - - . - .
+- . - - | 548.3 Transfer | - - . - .
+- . - - | 554.9 Sharpsville | - - . - AM
+927 . 1044p 242p | 558.2 Sharon {+} | 528 853 . 708p 1211
+- . - - | 564.2 Hubbard {♁} | - - . - 1157p
+946 . 1104p 303p | 571.8 arr. Youngstown {+ ♁} lve. | 457 828 . *645p 1146p
 ---
-*815 *815 *900p *1215p | leave Pittsburgh (P. & L. E. R.R.) arrive | 750 1115 - 905p -
+AM . PM PM | ^ LEAVE] [ARRIVE | AM AM . PM .
+*815 *815 *900p *1215p | Pittsburgh (P. & L. E. R.R.) | 750 1115 . 905p .
 ---
-1010 1004 1115p 318p | 571.8 lve Youngstown arr {rail-auto} | 440 819 626p 633p 1143p
-- - - - | 576.4 Girard {+} | - - - - f1134p
-- f u1125p - | 580.6 Niles {+ ♁} | - √809 o613p - 1127p
+1010 1004 1115p 318p | 571.8 lve Youngstown {rail-auto, arr} | 440 819 626p 633p 1143p
+- . - - | 576.4 Girard {+} | - - . - f1134p
+f- . u1125p - | 580.6 Niles {+ ♁} | - √809 o613p - 1127p
 1031 1025 1136p 340p | 585.7 Warren {+ ♁} | 422 802 605p 615p 1118p
-- - - - | 588.9 Leavittsburg | - - - - -
+- . - - | 588.9 Leavittsburg | - - . - -
 ---
-- 1132 - - | 638.3 Cleveland {+ ♁} | - - *500p - §1000p
-= arrive (Cleveland, left side) leave (right side)
+. 1132 . . | 638.3 Cleveland {+ ♁} | . . *500p . §1000p
+AM . . . | ^ ARRIVE] [LEAVE | . . . PM PM
 ---
-- - - - | 593.0 Braceville | - - - - -
-a1057 - - 409p | 609.6 Ravenna {+ ♁} | - 735 - - -
-1112 - 1216 423p | 615.9 Kent {+ ♁} | 344 723 - 540p -
-1127 - 1241 444p | 626.0 Akron {+ ♁ rail-auto} | 324 703 - 522p -
-- - - n452p | 633.3 Barberton {+} | - 645 - - -
-- - - - | 639.9 Wadsworth {+} | - 634 - - -
-- - - 510p | 644.3 Rittman {+} | - 624 - - -
-- - - - | 647.9 Sterling | - - - - -
-- - - - | 650.7 Creston | - - - - -
-1218p - 147 550p | 676.5 Ashland {+ ♁} | 214 545 - 430p -
-1238p - 215 615p | 693.2 Mansfield {+ ♁} | 146 520 - 410p -
-1257p - 243 649p | 708.6 Galion {+ ♁} | 119 454 - 351p -
-- - - - | 715.8 Martel | - - - - -
-118p - 307 711p | 729.6 arr Marion lve {+ ♁} | 1247 426 - 329p -
-125p - 317 726p | 729.6 lve Marion arr | 1239 411 - 324p -
-- - 348 - | 754.5 Kenton {+ ♁} | - 343 - - -
-216p - 424 826p | 781.5 Lima {+ ♁} | 1143p 311 - 232p -
-- - - - | 794.3 Spencerville {+ ♁} | - - - - -
-- - - 856p | 808.8 Ohio City {+ ♁} | 1109p - - - -
-= (Eastern time.)
-= (Central time.)
-- - 415 817p | 825.3 Decatur {+ ♁} | 949p - - - -
-- - - - | 838.7 Kingsland | - - - - -
-225p - 448 848p | 856.1 arr Huntington lve {+ ♁} | 914p 1251 - 1225p -
-235p - 505 858p | 856.1 lve Huntington arr | 904p 1244 - 1215p -
-- - - - | 873.8 Bolivar | - - - - -
-- - - - | 887.4 Akron, Ind {+} | - - - - -
-316p - 556 946p | 897.8 Rochester {+ ♁} | 821p f1201 - 1137 -
-- - f630 - | 928.9 North Judson | f745p - - - -
-- - - - | 935.8 Wilders | - - - - -
-- - 708 - | 962.4 Crown Point {+ ♁} | 709p - - - -
-- - - - | 969.8 Griffith | - - - - -
-433p - 728 1113p | 978.1 Hammond {+ ♁} | 650p 1036p - 1023 -
-455p - 750 z1135p | 992.4 Englewood (63d St.) {+} | 624p 1009p - 959 -
-510p - 805 1150p | 998.7 ar Chicago (Dearborn Station) (C.T.) lv {+ rail-auto} | *610p *955p - *945 -
-
-[table 7] Salamanca-Dunkirk
-= Freight Service only.
-| 0 Salamanca
-| 8.3 Little Valley
-| 15.7 Cattaraugus
-| 25.0 Dayton
-| 28.0 Perrysburg
-| 34.9 Smith's Mills
-| 38.8 Forestville
-| 42.6 Sheridan
-| 46.9 Dunkirk
-
-[table 9] Corning-Avon
-= Freight Service only.
-| 0 Corning
-| 1.9 Painted Post
-| 5.2 Cooper's
-| 9.5 Campbell
-| 14.1 Savona
-| 20.3 Bath
-| 24.0 Kanona
-| 27.7 Avoca
-| 30.6 Wallace
-| 35.4 Cohocton
-| 39.8 Atlanta
-| 45.8 Wayland
-| 50.5 Springwater
-| 53.3 Websters
-| 57.1 Conesus
-| 60.9 South Livonia
-| 64.5 Livonia
-| 67.1 South Lima
-| 68.8 Conesus Lake Junc.
-| 76.1 Avon
-
-[table 10] Lackawaxen-Honesdale-Avoca
-= Freight Service only.
-| 0 Lackawaxen
-| 15.8 Hawley
----
-| 19.5 White Mills
-| 24.8 Honesdale
----
-| 15.8 Hawley
-| 24.6 Clemo
-| 29.0 Gravity
-| 31.5 Lake Ariel
----
-| 29.0 Gravity
-| 36.8 Saco
-| 37.8 Wimmers
-| 42.7 Elmhurst
-| 47.6 Rock Junction
-| 48.1 Haines Junction
----
-| 49.9 Dunmore
-| 51.7 Scranton
----
-| 48.1 Haines Junction
-| 57.9 Avoca
+- . - - | 593.0 Braceville | - - . - .
+a1057 . - 409p | 609.6 Ravenna {+ ♁} | - 735 . - .
+1112 . 1216 423p | 615.9 Kent {+ ♁} | 344 723 . 540p .
+1127 . 1241 444p | 626.0 Akron {+ ♁ rail-auto} | 324 703 . 522p .
+- . - n452p | 633.3 Barberton {+} | - 645 . - .
+- . - - | 639.9 Wadsworth {+} | - 634 . - .
+- . - 510p | 644.3 Rittman {+} | - 624 . - .
+- . - - | 647.9 Sterling | - - . - .
+- . - - | 650.7 Creston | - - . - .
+1218p . 147 550p | 676.5 Ashland {+ ♁} | 214 545 . 430p .
+1238p . 215 615p | 693.2 Mansfield {+ ♁} | 146 520 . 410p .
+1257p . 243 649p | 708.6 Galion {+ ♁} | 119 454 . 351p .
+- . - - | 715.8 Martel | - - . - .
+118p . 307 711p | 729.6 arr. Marion {+ ♁} lve. | 1247 426 . 329p .
+125p . 317 726p | 729.6 lve Marion arr. | 1239 411 . 324p .
+- . 348 - | 754.5 Kenton {+ ♁} | - 343 . - .
+216p . 424 826p | 781.5 Lima {+ ♁} | 1143p 311 . 232p .
+- . - - | 794.3 Spencerville {+ ♁} | - - . - .
+- . - 856p | 808.8 Ohio City {+ ♁} | 1109p - . - .
+= (Eastern time.) (Central time.)
+- . 415 817p | 825.3 Decatur {+ ♁} | 949p - . - .
+- . - - | 838.7 Kingsland | - - . - .
+225p . 448 848p | 856.1 arr. Huntington {+ ♁} lve. | 914p 1251 . 1225p .
+235p . 505 858p | 856.1 lve Huntington arr. | 904p 1244 . 1215p .
+- . - - | 873.8 Bolivar | - - . - .
+- . - - | 887.4 Akron, Ind {+} | - - . - .
+316p . 556 946p | 897.8 Rochester {+ ♁} | 821p f1201 . 1137 .
+- . f630 - | 928.9 North Judson | f745p - . - .
+- . - - | 935.8 Wilders | - - . - .
+- . 708 - | 962.4 Crown Point {+ ♁} | 709p - . - .
+- . - - | 969.8 Griffith | - - . - .
+433p . 728 1113p | 978.1 Hammond {+ ♁} | 650p 1036p . 1023 .
+455p . 750 z1135p | 992.4 Englewood (63d St.) {+} | 624p 1009p . 959 .
+510p . 805 1150p | 998.7 ar. Chicago (C.T.) {+ rail-auto} lv (Dearborn Station.) | *610p *955p . *945 .
+PM . AM PM | ^ | PM PM . AM .
 
 [table 12] Salamanca-Bradford
+at: 0.09 0.855 0.655 0.965
 date: 1948-03-14
 clock: Eastern
-cols: - - - - - 557 | 560 - - - -
-kind #1 = bus
-kind #2 = bus
-kind #3 = bus
-kind #4 = bus
-kind #5 = bus
-kind #8 = bus
-kind #9 = bus
-kind #10 = bus
-kind #11 = bus
-*1033p *728p *230p *130p *1050 *635 | 0 lve Salamanca arr {+} | 1005p 845 145p 505p 945p
-- - - - - - | 5.4 Carrollton | - - - - -
-- - - - - 700 | 11.9 Limestone | - - - - -
-- - - - - - | 15.5 East Bradford | - - - - -
+cols: Bus Bus@2 Bus@3 Bus@4 Bus@5 557 | 560 Bus@6 Bus@7 Bus@8 Bus@9
+kind Bus,Bus@2,Bus@3,Bus@4,Bus@5,Bus@6,Bus@7,Bus@8,Bus@9 = Bus
+PM PM PM PM AM AM | ^ (Eastern time.) | PM AM PM PM PM
+*1033p *728p *230p *130p *1050 *635 | 0 lve. Salamanca {+} arr. | 1005p 845 145p 505p 945p
+. . . . . - | 5.4 Carrollton | - . . . .
+. . . . . 700 | 11.9 Limestone | - . . . .
+. . . . . - | 15.5 East Bradford | - . . . .
 1118p 813p 315p 215p 1135 715 | 16.6 Bradford {+ ♁} | *925p *800 *100p *420p *900p
+PM PM PM PM AM AM | ^ ARRIVE] [LEAVE | PM AM PM PM PM
 
-[skipped] Erie emblem; empty columns
+[table 7] Salamanca-Dunkirk
+at: 0.65 0.18 0.96 0.30
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Salamanca | .
+. | 8.3 Little Valley | .
+. | 15.7 Cattaraugus | .
+. | 25.0 Dayton | .
+. | 28.0 Perrysburg | .
+. | 34.9 Smith's Mills | .
+. | 38.8 Forestville | .
+. | 42.6 Sheridan | .
+. | 46.9 Dunkirk | .
+
+[table 9] Corning-Avon
+at: 0.65 0.30 0.96 0.52
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Corning | .
+. | 1.9 Painted Post | .
+. | 5.2 Cooper's | .
+. | 9.5 Campbell | .
+. | 14.1 Savona | .
+. | 20.3 Bath | .
+. | 24.0 Kanona | .
+. | 27.7 Avoca | .
+. | 30.6 Wallace | .
+. | 35.4 Cohocton | .
+. | 39.8 Atlanta | .
+. | 45.8 Wayland | .
+. | 50.5 Springwater | .
+. | 53.3 Websters | .
+. | 57.1 Conesus | .
+. | 60.9 South Livonia | .
+. | 64.5 Livonia | .
+. | 67.1 South Lima | .
+. | 68.8 Conesus Lake Junc. | .
+. | 76.1 Avon | .
+
+[table 10] Lackawaxen-Honesdale-Avoca
+at: 0.65 0.53 0.96 0.735
+cols: | -
+note #1 = Freight Service only.
+| 0 Lackawaxen | .
+| 15.8 Hawley | .
+---
+| 19.5 White Mills | .
+| 24.8 Honesdale | .
+---
+| 15.8 Hawley | .
+| 24.6 Clemo | .
+| 29.0 Gravity | .
+---
+| 31.5 Lake Ariel | .
+---
+| 29.0 Gravity | .
+| 36.8 Saco | .
+| 37.8 Wimmers | .
+| 42.7 Elmhurst | .
+| 47.6 Rock Junction | .
+| 48.1 Haines Junction | .
+---
+| 49.9 Dunmore | .
+| 51.7 Scranton | .
+---
+| 48.1 Haines Junction | .
+| 57.9 Avoca | .

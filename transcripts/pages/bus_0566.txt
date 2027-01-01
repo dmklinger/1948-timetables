@@ -1,104 +1,108 @@
+format: 2
 page: bus_0566
 printed: 562
 kind: timetable
 company: Consolidated Bus Lines, Inc.
-text: Tables 3576-3577 / J. E. Craft, General Manager, 2004 Princeton Ave. Bluefield W. Va. / "Serving West Virginia's Billion Dollar Coal Fields"
+text: J. E. Craft, General Manager. 2004 Princeton Ave. Bluefield W. Va.
+text: Tables 3576-3577
+text: NOW MORE THAN EVER! "Serving West Virginia's Billion Dollar Coal Fields"
 
-[note] Eastern Standard Time. See following page for additional Consolidated Bus Lines, Inc. service.
+[note] See following page for additional Consolidated Bus Lines, Inc. service.
 
-[signs]
+[table 3576] CHARLESTON-MADISON-LOGAN-WILLIAMSON-PIKEVILLE
+at: 0.04 0.11 0.67 0.50
+date: 1948-05-22
+clock: Eastern
+cols: 52 107 54 108 51 106 49 105 - - | 107 51 108 50 105 52 106 53 -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
 T = ? not explained
 # = ? not explained
 ‖ = ? not explained
-⊕ (small circle with a cross) = ? not explained
-▲ = ? not explained
-
-[table 3576] Charleston-Madison-Logan-Williamson-Pikeville (Charleston to Mt. View)
-date: 1948-05-22
-clock: Eastern Standard Time
-cols: 52 107 54 108 51 106 49 105 - - | 107 51 108 50 105 52 106 53 -
-days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
-note 108 = T (printed over the column, read down and read up)
-note 106 = T (printed over the column, read down and read up)
-note 105 = T (printed over the column, read down and read up)
-900p 630p 500p 300p 100p 1100 900 700 - - | lv Charleston, W. Va. ar | 845 1030 1159 200p 400p 600p 800p 1100p -
-920p 650p 520p 320p 120p 1120 920 720 - - | lv Marmet lv | 823 1008 1138 138p 338p 538p 738p 1038p -
-925p 655p 525p 325p 125p 1125 925 725 - - | lv Hernshaw lv | 819 1002 1132 132p 332p 532p 732p 1032p -
-931p 701p 531p 331p 131p 1131 931 731 - - | lv Lick Creek Rd. lv | 810 955 1125 125p 325p 525p 725p 1025p -
-945p 715p 545p 345p 145p 1145 945 745 - - | lv Racine lv | 758 943 1113 113p 313p 513p 713p 1013p -
-950p 720p 550p 350p 150p 1150 950 750 - - | lv Peytona lv | 755 940 1110 110p 310p 510p 710p 1010p -
-955p 725p 555p 355p 155p 1155 955 755 - - | lv Andrew lv | 750 935 1105 105p 305p 505p 705p 1005p -
-1000p 730p 600p 400p 200p 1159 1000 800 - - | lv Foster lv | 742 927 1057 1257p 257p 457p 657p 957p -
-1010p 740p 610p 410p 210p 1210p 1010 810 - - | lv Danville lv | 735 920 1050 1250p 250p 450p 650p 950p -
-1015p #745p #616p #415p #215p 1215p #1015 #815 - - | ar Madison {#} lv | 730 915 1045 1245p 245p 445p 654p 945p -
-1020p 750p 620p 420p 220p 1220p 1020 820 - - | lv Madison {#} ar | #725 #910 1040 #1240p #240p #440p #640p #940p -
-1026p 756p 626p 426p 226p 1226p 1026 826 - - | lv Greenview lv | 719 904 1034 1234p 234p 434p 634p 934p -
-1030p 800p 630p 430p 230p 1230p 1030 830 - - | lv Ramage lv | 715 900 1030 1230p 230p 430p 630p 930p -
-1035p 805p 635p 435p 235p 1235p 1035 835 - - | lv Jeffrey lv | 710 855 1025 1225p 225p 425p 625p 925p -
-1040p 810p 640p 440p 240p 1240p 1040 840 - - | lv Clothier lv | 705 850 1020 1220p 220p 420p 620p 920p -
-1050p 820p 650p 450p 250p 1250p 1050 850 - - | lv Sharples lv | 655 840 1010 1210p 210p 410p 610p 910p -
-1055p 825p 655p 455p 255p 1255p 1055 855 - - | lv Blair lv | 650 835 1005 1205p 205p 405p 605p 905p -
-1105p 835p 705p 505p 305p 105p 1105 905 - - | lv Hetzel lv | 640 825 955 1155 155p 355p 555p 855p -
-1110p 840p 710p 510p 310p 110p 1110 910 - - | lv Ethel lv | 635 820 950 1150 150p 350p 550p 850p -
-1130p 900p #730p #530p #330p ‖130p ‖1130 #930 - - | ar Logan lv | 615 800 930 1130 130p 330p 530p 830p -
+⊕ = ? not explained
+note 52,107,54,108,51,106,49,105,50,53 = Numbers over the columns are Run Numbers.
+PM PM PM PM PM AM AM AM AM AM | ^ | AM AM AM PM PM PM PM PM PM
+. . . T . T . T . . | ^ | . . T . T . T . .
+900p 630p 500p 300p 100p 1100 900 700 . . | lv Charleston, W. Va. ar | 845 1030 1159 200p 400p 600p 800p 1100p .
+920p 650p 520p 320p 120p 1120 920 720 . . | lv Marmet lv | 823 1008 1138 138p 338p 538p 738p 1038p .
+925p 655p 525p 325p 125p 1125 925 725 . . | lv Hernshaw lv | 819 1002 1132 132p 332p 532p 732p 1032p .
+931p 701p 531p 331p 131p 1131 931 731 . . | lv Lick Creek Rd. lv | 810 955 1125 125p 325p 525p 725p 1025p .
+945p 715p 545p 345p 145p 1145 945 745 . . | lv Racine lv | 758 943 1113 113p 313p 513p 713p 1013p .
+950p 720p 550p 350p 150p 1150 950 750 . . | lv Peytona lv | 755 940 1110 110p 310p 510p 710p 1010p .
+955p 725p 555p 355p 155p 1155 955 755 . . | lv Andrew lv | 750 935 1105 105p 305p 505p 705p 1005p .
+1000p 730p 600p 400p 200p 1159 1000 800 . . | lv Foster lv | 742 927 1057 1257p 257p 457p 657p 957p .
+1010p 740p 610p 410p 210p 1210p 1010 810 . . | lv Danville lv | 735 920 1050 1250p 250p 450p 650p 950p .
+1015p #745p #616p #415p #215p 1215p #1015 #815 . . | ar Madison {#} lv | 730 915 1045 1245p 245p 445p 654p 945p .
+1020p 750p 620p 420p 220p 1220p 1020 820 . . | lv Madison {#} ar | #725 #910 1040 #1240p #240p #440p #640p #940p .
+1026p 756p 626p 426p 226p 1226p 1026 826 . . | lv Greenview lv | 719 904 1034 1234p 234p 434p 634p 934p .
+1030p 800p 630p 430p 230p 1230p 1030 830 . . | lv Ramage lv | 715 900 1030 1230p 230p 430p 630p 930p .
+1035p 805p 635p 435p 235p 1235p 1035 835 . . | lv Jeffrey lv | 710 855 1025 1225p 225p 425p 625p 925p .
+1040p 810p 640p 440p 240p 1240p 1040 840 . . | lv Clothier lv | 705 850 1020 1220p 220p 420p 620p 920p .
+1050p 820p 650p 450p 250p 1250p 1050 850 . . | lv Sharples lv | 655 840 1010 1210p 210p 410p 610p 910p .
+1055p 825p 655p 455p 255p 1255p 1055 855 . . | lv Blair lv | 650 835 1005 1205p 205p 405p 605p 905p .
+1105p 835p 705p 505p 305p 105p 1105 905 . . | lv Hetzel lv | 640 825 955 1155 155p 355p 555p 855p .
+1110p 840p 710p 510p 310p 110p 1110 910 . . | lv Ethel lv | 635 820 950 1150 150p 350p 550p 850p .
+1130p 900p #730p #530p #330p ‖130p ‖1130 #930 . . | ar Logan lv | 615 800 930 1130 130p 330p 530p 830p .
 ---
-- - 740p 550p 350p 150p 1150 940 - - | lv Logan ar | - - #900 ‖1100 ‖110p #310p ‖510p #810p -
-- - 747p 557p 357p 157p 1157 947 - - | lv Rossmore lv | - - 853 1053 103p 303p 503p 803p -
-- - 756p 606p 406p 206p 1206p 956 - - | lv Omar lv | - - 844 1044 1254p 254p 454p 754p -
-- - 805p 615p 415p 215p 1215p 1005 - - | lv Stirrat lv | - - 835 1035 1245p 245p 445p 745p -
-- - 810p 620p 420p 220p 1220p 1010 - - | lv Crystal Block lv | - - 830 1030 1240p 240p 440p 740p -
-- - ⊕820p 630p ⊕430p 230p ⊕1230p 1020 - - | ar Mt. View lv | - - 820 1020 1230p 230p 430p 730p -
+. . 740p 550p 350p 150p 1150 940 . . | lv Logan ar | . . #900 ‖1100 ‖110p #310p ‖510p #810p .
+. . 747p 557p 357p 157p 1157 947 . . | lv Rossmore lv | . . 853 1053 103p 303p 503p 803p .
+. . 756p 606p 406p 206p 1206p 956 . . | lv Omar lv | . . 844 1044 1254p 254p 454p 754p .
+. . 805p 615p 415p 215p 1215p 1005 . . | lv Stirrat lv | . . 835 1035 1245p 245p 445p 745p .
+. . 810p 620p 420p 220p 1220p 1010 . . | lv Crystal Block lv | . . 830 1030 1240p 240p 440p 740p .
+. . ⊕820p 630p ⊕430p 230p ⊕1230p 1020 . . | ar Mt. View lv | . . 820 1020 1230p 230p 430p 730p .
+---
+. . [110] [108] [47] [106] [45] [105] . . | <- Run Numbers -> | . . [108] [48] [105] [46] [106] [110] .
+---
+. . 820p 630p 430p 230p 1230p 1020 . . | lv Mt. View ar | . . 820 ⊕1020 1230p ⊕230p 430p ⊕730p .
+. . 828p 638p 438p 238p 1238p 1028 . . | lv Pie lv | . . 812 1012 1222p 222p 422p 722p .
+. . 835p 645p 445p 245p 1245p 1035 . . | lv Musick lv | . . 805 1005 1215p 215p 415p 715p .
+. . 840p 650p 450p 250p 1250p 1040 . . | lv Varney lv | . . 800 1000 1210p 210p 410p 710p .
+. . 850p 700p 500p 300p 100p 1050 . . | lv Mary Taylor lv | . . 750 950 1201p 200p 400p 700p .
+. . 855p 705p 505p 305p 105p 1055 . . | lv Lincoln City lv | . . 745 945 1155 155p 355p 655p .
+. . 902p 712p 512p 312p 112p 1102 . . | lv Cinderella lv | . . 738 938 1148 148p 348p 648p .
+. . 910p 720p ⊕520p ⊕320p ⊕120p ⊕1110 . . | ar Williamson lv | . . 730 930 1140 140p 340p 640p .
+---
+. . . . [113] [112] [113] [112] [113] [112] | <- Run Numbers -> | . . . [113] [112] [113] [112] [113] [112]
+---
+. . . . 615p 330p 130p 1130 945 615 | lv Williamson ar | . . . ⊕915 ⊕1115 ⊕115p ⊕315p ⊕515p 715p
+. . . . 632p 347p 147p 1147 1002 632 | lv Belfry, Ky. lv | . . . 858 1058 1258p 258p 458p 658p
+. . . . 640p 355p 155p 1155 1010 640 | lv Stone Jct. lv | . . . 850 1050 1250p 250p 450p 650p
+. . . . 650p 405p 205p 1205p 1020 650 | lv Canada lv | . . . 840 1040 1240p 240p 440p 640p
+. . . . 700p 415p 215p 1215p 1030 700 | lv Bent Mt. lv | . . . 830 1030 1230p 230p 430p 630p
+. . . . 711p 426p 226p 1226p 1041 711 | lv Johns Creek lv | . . . 819 1019 1219p 219p 419p 619p
+. . . . 720p 435p 235p 1235p 1050 720 | lv Zebulon lv | . . . 810 1010 1210p 210p 410p 610p
+. . . . 730p 445p 245p 1245p 1100 730 | ar Pikeville, Ky. lv | . . . 800 1000 1201p 200p 400p 600p
+PM PM PM PM PM PM PM PM AM AM | ^ | AM AM AM AM AM PM PM PM PM
 
-[table 3576] Charleston-Madison-Logan-Williamson-Pikeville (Mt. View to Williamson)
-date: 1948-05-22
-clock: Eastern Standard Time
-cols: - - 110 108 47 106 45 105 - - | - - 108 48 105 46 106 110 -
-days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
-- - 820p 630p 430p 230p 1230p 1020 - - | lv Mt. View ar | - - 820 ⊕1020 1230p ⊕230p 430p ⊕730p -
-- - 828p 638p 438p 238p 1238p 1028 - - | lv Pie lv | - - 812 1012 1222p 222p 422p 722p -
-- - 835p 645p 445p 245p 1245p 1035 - - | lv Musick lv | - - 805 1005 1215p 215p 415p 715p -
-- - 840p 650p 450p 250p 1250p 1040 - - | lv Varney lv | - - 800 1000 1210p 210p 410p 710p -
-- - 850p 700p 500p 300p 100p 1050 - - | lv Mary Taylor lv | - - 750 950 1201p 200p 400p 700p -
-- - 855p 705p 505p 305p 105p 1055 - - | lv Lincoln City lv | - - 745 945 1155 155p 355p 655p -
-- - 902p 712p 512p 312p 112p 1102 - - | lv Cinderella lv | - - 738 938 1148 148p 348p 648p -
-- - 910p 720p ⊕520p ⊕320p ⊕120p ⊕1110 - - | ar Williamson lv | - - 730 930 1140 140p 340p 640p -
-
-[table 3576] Charleston-Madison-Logan-Williamson-Pikeville (Williamson to Pikeville)
-date: 1948-05-22
-clock: Eastern Standard Time
-cols: - - - - 113 112 113 112 113 112 | - - - 113 112 113 112 113 112
-days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
-- - - - 615p 330p 130p 1130 945 615 | lv Williamson ar | - - - ⊕915 ⊕1115 ⊕115p ⊕315p ⊕515p 715p
-- - - - 632p 347p 147p 1147 1002 632 | lv Belfry, Ky. lv | - - - 858 1058 1258p 258p 458p 658p
-- - - - 640p 355p 155p 1155 1010 640 | lv Stone Jct. lv | - - - 850 1050 1250p 250p 450p 650p
-- - - - 650p 405p 205p 1205p 1020 650 | lv Canada lv | - - - 840 1040 1240p 240p 440p 640p
-- - - - 700p 415p 215p 1215p 1030 700 | lv Bent Mt. lv | - - - 830 1030 1230p 230p 430p 630p
-- - - - 711p 426p 226p 1226p 1041 711 | lv Johns Creek lv | - - - 819 1019 1219p 219p 419p 619p
-- - - - 720p 435p 235p 1235p 1050 720 | lv Zebulon lv | - - - 810 1010 1210p 210p 410p 610p
-- - - - 730p 445p 245p 1245p 1100 730 | ar Pikeville, Ky. lv | - - - 800 1000 1201p 200p 400p 600p
-[note] MISPRINT? Run 106 read up leaves Madison 654p after arriving 640p (the other columns leave 5 minutes after arriving); kept as printed.
-
-[table 3576A] Grundy-Bradshaw-War
+[table 3576A] GRUNDY-BRADSHAW-WAR
+at: 0.06 0.50 0.31 0.66
 date: 1947-11-03
-clock: Eastern Standard Time
+clock: Eastern
 cols: 98 98 98 | 98 98 98
 days: Dly Dly Dly | Dly Dly Dly
+▲ = ? not explained
+note 98 = Numbers over the columns are Run Numbers.
+PM PM AM | ^ | AM PM PM
 430p 1215p 715 | lv Grundy, Va. {▲} ar | 1130 345p 830p
-442p 1227p 727 | lv Stacy, Va. ar | 1118 333p 818p
+442p 1227p 727 | lv Stacy ar | 1118 333p 818p
 505p 1250p 750 | lv Paynesville, Va. ar | 1100 315p 800p
 515p 100p 800 | lv Jolo, W. Va. ar | 1045 300p 745p
-520p 105p 805 | lv Bradshaw, W. Va. {▲} ar | 1040 255p 740p
+520p 105p 805 | lv Bradshaw {▲} ar | 1040 255p 740p
 526p 111p 811 | lv Raysal ar | 1034 249p 734p
-534p 119p 819 | lv Bartley No. 3 ar | 1026 241p 726p
+534p 119p 819 | lv Bartley No.3 ar | 1026 241p 726p
 543p 128p 828 | lv English ar | 1017 232p 717p
 552p 137p 837 | lv Yukon ar | 1008 223p 708p
 600p 145p 845 | ar War, W. Va. {▲} lv | 1000 215p 700p
+PM PM AM | ^ | AM PM PM
 
-[table 3576B] Beckley-Hinton
+[table 3576B] BECKLEY-HINTON
+at: 0.35 0.51 0.66 0.66
 date: 1947-05-01
-clock: Eastern Standard Time
+clock: Eastern
 cols: 10 10 10 | 10 10 10
 days: Dly Dly Dly | Dly Dly Dly
+▲ = ? not explained
+note 10 = Numbers over the columns are Run Numbers.
+PM PM AM | ^ | AM PM PM
 600p 200p 900 | lv Beckley, W. Va. {▲} ar | 1055 410p 900p
 610p 210p 910 | lv Glen Hedrick ar | 1045 400p 850p
 615p 215p 915 | lv Pine Grove ar | 1041 356p 846p
@@ -110,13 +114,17 @@ days: Dly Dly Dly | Dly Dly Dly
 645p 245p 945 | lv Bush Run ar | 1010 325p 815p
 655p ↓ ↓ | lv Hinton (Sta.) ar | ↑ ↑ 810p
 700p 255p 955 | ar Hinton, W. Va. {▲} lv | 1000 315p 800p
+PM PM AM | ^ | AM PM PM
 
-[table 3577] Welch-Keystone-Bluefield
+[table 3577] WELCH-KEYSTONE-BLUEFIELD
+at: 0.70 0.08 0.95 0.80
 date: 1948-06-01
-clock: Eastern Standard Time
-cols: 54 58 49 59 51 60 48 46 58 59 49 60 53 48 58 47 50 60 84 45 | 50 59 47 45 84 53 52 60 59 47 58 48 60 53 59 49 58 60 46 58
+clock: Eastern
+cols: 54 58 49 59 51 60 48 46 58@2 59@2 49@2 60@2 53 48@2 58@3 47 50 60@3 84 45 | 50@2 59@3 47@2 45@2 84@2 53@2 52 60@4 59@4 47@3 58@4 48@3 60@5 53@3 59@5 49@3 58@5 60@6 46@2 58@6
 days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
 E = Express buses. Stops will be made only at points at which time is shown.
+note #1 = Numbers over the columns are Run Numbers. The table is printed sideways.
+PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM AM AM | ^ | AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
 1030p 915p 800p 700p 615p 600p 500p 415p 400p 300p 215p 200p 100p 1215p 1201p 1100 1000 900 800 700 | lv Welch, W. Va. ar | 830 930 1030 1045 1130 1230p 1245p 130p 230p 245p 330p 430p 530p 545p 630p 730p 830p 930p 1100p 1230
 1035p 920p 805p 705p E 605p 505p E 405p 305p E 205p 105p E 1205p 1105 1005 905 805 705 | lv Maitland lv | 825 925 1025 E 1125 1225p E 125p 225p E 325p 425p 525p E 625p 725p 825p 925p 1055p 1225
 1037p 922p 807p 707p E 607p 507p E 407p 307p E 207p 107p E 1207p 1107 1007 907 807 707 | lv Superior lv | 823 923 1023 E 1123 1223p E 123p 223p E 323p 423p 523p E 623p 723p 823p 923p 1053p 1223
@@ -134,6 +142,6 @@ E = Express buses. Stops will be made only at points at which time is shown.
 1140p 1025p 910p 810p 710p 710p 610p 510p 510p 410p 310p 310p 210p 110p 110p 1210p 1110 1010 910 810 | lv Simmons lv | 720 820 920 950 1020 1120 1150 1220p 120p 150p 220p 320p 420p 450p 520p 620p 720p 820p 950p 1120
 1147p 1032p 917p 817p E 717p 617p E 517p 417p E 317p 217p E 117p 1217p 1117 1017 917 817 | lv Bluewell lv | 713 813 913 E 1013 1113 E 1213p 113p E 213p 313p 413p E 513p 613p 713p 813p 943p 1113
 1159p 1045p 930p 830p 730p 730p 630p 530p 530p 430p 330p 330p 230p 130p 130p 1230p 1130 1030 930 830 | ar Bluefield, W. Va. lv | 700 800 900 930 1000 1100 1130 1201p 100p 130p 200p 300p 400p 430p 500p 600p 700p 800p 930p 1100
-[note] MISPRINT? The last column on the right (run 58) is printed wholly in light face, with PM over it and AM under it (lv Bluefield 1100, ar Welch 1230). By its place after the 930 p.m. departure of run 46, and run 58 reaching Bluefield at 1045 p.m., it evidently leaves at 11 00 p.m.; kept as printed.
-
-[skipped] advertisement "Now more than ever!"
+PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM AM AM AM | ^ | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM AM
+[note] MISPRINT? Table 3577, last column read up (run 58): Bluefield 11 00 to Welch 12 30 is printed light throughout, with PM above the column and AM below it. Run 58 comes in at Bluefield at 10 45 p.m., so 11 00 p.m. to 12 30 a.m. is surely meant.
+[note] MISPRINT? Table 3576, run 106 read up: Madison is printed 6 54 (lv upper row) where 6 45 is surely meant, between Madison 6 40 and Danville 6 50.

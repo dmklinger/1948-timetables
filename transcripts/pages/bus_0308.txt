@@ -1,179 +1,177 @@
+format: 2
 page: bus_0308
 printed: 304
 kind: timetable
 company: Jefferson Transportation Co.
-text: Tables 770-772 / Minneapolis, Minn.
+text: Minneapolis, Minn. Minneapolis-St. Paul-Owatonna-Albert Lea-Mason City-Ames-Des Moines-Excelsior Springs-St. Joseph-Kansas City
 
 [signs]
+Dly = Daily
 ● = No local passengers carried between these points.
 f = Flag stop on highway.
-X = Signal Light System installed at this station. Please notify agent if boarding bus at stations.
+X = Signal Light System installed at this station. Please notify agent if boarding bus at any of these stations.
 ✤ = Runs via Austin.
 A = Does not go into town except to discharge passengers.
+B = Goes in town with passengers or on signal to pick up passengers.
 ▲ = Points to which baggage may be checked.
 Z = Via Overland Greyhound.
-B = Goes in town with passengers or on signal to pick up passengers.
+▬ = Heavy black bar in the column: another bus begins below.
 
-[table 770] Minneapolis-St. Paul-Owatonna-Albert Lea-Mason City-Ames-Des Moines
-date: 1948-05-05
-clock: Central
+[note] Table 772: "X" after a station name = Cross Road.
+[note] For Through Service between Winnipeg-Minneapolis-Kansas City-Fort Smith-Shreveport-Houston-Galveston - See Table 750 of Russell's National Guide.
+[note] Additional Jefferson Transportation Co. Schedules Shown on Following Page.
+[note] MISPRINT? Table 770, run 802 at Kansas City (read up): 11th & McGee St. printed 12 45, 917 McGee St. 12 30, which runs backwards; the other runs leave 11th & McGee 15 minutes before 917 McGee.
+[note] MISPRINT? Table 772, runs 703 and 704 at Wykoff: arrive printed 3 50, leave 3 00, Spring Valley 3 15, which runs backwards (704 read up: Spring Valley 3 35, Wykoff 3 50, 3 00, Spring Valley 3 15).
+[skipped] route map of Jefferson Transportation Lines; emblem
+
+[table 770] Minneapolis-St. Paul-Owatonna-Albert Lea-Mason City-Ames-Des Moines-Excelsior Springs-St. Joseph-Kansas City
+at: 0.03 0.11 0.52 0.74
+date: 5-5-48
 cols: 815 807 809 409 805 813 801 | 816 808 404 802 408 814 806
 days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
-note 409 rows Owatonna to Iowa Falls = To Austin-Waterloo
-100 900p 500p 235p 100p 930 700 | 0 Lv Minneapolis, Minn {▲} Ar | 750 1135 250p 515p 555p 935p 1220
-135 940p 540p 315p 140p 1005 740 | 11 Lv St. Paul {▲} Lv | 715 1100 215p 435p 515p 900p 1145p
-147 1000p 552p 327p 155p 1017 800 | 22 Lv Westcott {X} Lv | 651 1034 151p 411p 451p 838p 1122p
-205 1007p 608p 345p 210p 1035 812 | 28 Lv Rosemount {▲ X} Lv | 643 1028 140p 400p 440p 832p 1116p
-217 1017p 620p 357p 225p 1047 825 | 36 Lv Farmington {▲} Lv | 635 1015 130p 350p 430p 818p 1103p
-222 1027p 627p 405p 234p 1054 834 | 43 Lv Castle Rock Xrd. (1 mi) Lv | 622 957 117p 337p 417p 802p 1047p
-240 1039p 645p 420p 250p 1109 845 | 50 Lv Northfield {▲} Lv | 615 950 110p 330p 410p 755p 1040p
-242 1046p 650p 425p 256p 1115 850 | 53 Lv Dundas {▲ X} Lv | 603 939 100p 320p 400p 743p 1031p
-310 1105p 715p 450p 320p 1140 915 | 65 Lv Faribault {▲} Lv | 545 917 1240p 300p 340p 720p 1010p
-315 1115p 727p 502p 334p 1152 927 | 74 Lv Medford {▲ X} Lv | 530 900 1225p 245p 325p 659p 956p
-317 1118p 739p 505p 336p 1155 931 | 77 Lv Clinton Falls Lv | 525 855 1220p 240p 320p 655p 950p
-340 1135p 745p 520p 350p 1205p 943 | 81 Ar Owatonna {▲} Lv | 520 850 1215p 235p 315p 650p 945p
+note 409 = To Austin-Waterloo (printed sideways with an arrow in the column, from Owatonna down; the bus leaves this table at Owatonna)
+note 806 rows Des Moines to Bethany = Run 606A (printed sideways in the column of run 814) with a curved arrow into run 606 at Bethany: run 606A from St. Joseph leads into run 606 there.
+note 809 rows Eagleville to Bethany = A curved mark beside the column of run 611a (from run 611 at Bethany).
+note 814 rows Des Moines to Bethany = Run 606A (printed sideways), arrow curving into run 606.
+AM PM PM PM PM AM AM | ^ Run Numbers | AM AM PM PM PM PM AM
+100 900p 500p 235p 100p 930 700 | 0 lv Minneapolis, Minn {▲} ar | 750 1135 250p 515p 555p 935p 1220
+135 940p 540p 315p 140p 1005 740 | 11 lv St. Paul {▲} lv | 715 1100 215p 435p 515p 900p 1145p
+147 1000p 552p 327p 155p 1017 800 | 22 lv Westcott {X} lv | 651 1034 151p 411p 451p 838p 1122p
+205 1007p 608p 345p 210p 1035 812 | 28 lv Rosemount {▲ X} lv | 643 1028 140p 400p 440p 832p 1116p
+217 1017p 620p 357p 225p 1047 825 | 36 lv Farmington {▲} lv | 635 1015 130p 350p 430p 818p 1103p
+222 1027p 627p 405p 234p 1054 834 | 43 lv CastleRock Xrd. (1mi) lv | 622 957 117p 337p 417p 802p 1047p
+240 1039p 645p 420p 250p 1109 845 | 50 lv Northfield {▲} lv | 615 950 110p 330p 410p 755p 1040p
+242 1046p 650p 425p 256p 1115 850 | 53 lv Dundas {▲ X} lv | 603 939 100p 320p 400p 743p 1031p
+310 1105p 715p 450p 320p 1140 915 | 65 lv Faribault {▲} lv | 545 917 1240p 300p 340p 720p 1010p
+315 1115p 727p 502p 334p 1152 927 | 74 lv Medford {▲ X} lv | 530 900 1225p 245p 325p 659p 956p
+317 1118p 739p 505p 336p 1155 931 | 77 lv Clinton Falls lv | 525 855 1220p 240p 320p 655p 950p
+340 1135p 745p 520p 350p 1205p 943 | 81 ar Owatonna {▲} lv | 520 850 1215p 235p 315p 650p 945p
 ---
-350 1145p 750p ↓ 405p 1210p 955 | 81 Lv Owatonna {▲} Ar | 510 840 1206p 230p - 647p 940p
-407 ↓ ↓ ↓ B ↓ B | 98 Lv Ellendale Xrd. (2 mi.) Lv | ↑ B ↑ 201p - ↑ B
-410 ✤ ✤ ↓ 435p ✤ 1025 | 101 Lv Geneva {▲} Ar | ✤ 800 ✤ 158p - ✤ 903p
-f ↓ ↓ ↓ 445p ↓ 1033 | 106 Lv Clarks Grove {▲ X} Lv | ↑ 750 ↑ 150p - ↑ A
-437 100 910p ↓ 505p 130p 1050 | 116 Ar Albert Lea {▲} Lv | 400 740 1045 135p - 525p 840p
+350 1145p 750p . 405p 1210p 955 | 81 lv Owatonna {▲} ar | 510 840 1206p 230p . 647p 940p
+407 ↓ ↓ . B ↓ B | 98 lv Ellendale Xrd. (2mi.) lv | ↑ B ↑ 201p . ↑ B
+410 ✤ ✤ . 435p ✤ 1025 | 101 lv Geneva {▲} ar | ✤ 800 ✤ 158p . ✤ 903p
+f ↓ ↓ . 445p ↓ 1033 | 106 lv Clarks Grove {▲ X} lv | ↑ 750 ↑ 150p . ↑ A
+437 100 910p . 505p 130p 1050 | 116 ar Albert Lea {▲} lv | 400 740 1045 135p . 525p 840p
 ---
-440 100 - ↓ 510p - 1055 | 116 Lv Albert Lea {▲} Ar | 400 735 - 135p - - 840p
-447 107 - ↓ 522p - 1105 | 123 Lv Glenville {▲ X} Lv | 342 720 - 115p - - 826p
-452 114 - ↓ 527p - 1112 | 128 Lv Gordonsville, Minn. Lv | 333 715 - 105p - - 816p
-505 125 - ↓ 537p - 1120 | 133 Lv Northwood, Iowa {▲} Lv | 329 705 - 100p - - 811p
-513 132 - ↓ 546p - 1129 | 139 Lv Kensett {▲ X} Lv | 320 655 - 1250p - - 801p
-A A - ↓ 555p - 1139 | 145 Lv Manly {▲} Lv | A 650 - 1240p - - 752p
-540 200 - ↓ 620p - 1159 | 155 Ar Mason City {▲} Lv | 305 635 - 1225p - - 735p
+440 100 . . 510p . 1055 | 116 lv Albert Lea {▲} ar | 400 735 . 135p . . 840p
+447 107 . . 522p . 1105 | 123 lv Glenville {▲ X} lv | 342 720 . 115p . . 826p
+452 114 . . 527p . 1112 | 128 lv Gordonsville, Minn. lv | 333 715 . 105p . . 816p
+505 125 . . 537p . 1120 | 133 lv Northwood, Iowa {▲} lv | 329 705 . 100p . . 811p
+513 132 . . 546p . 1129 | 139 lv Kensett {▲ X} lv | 320 655 . 1250p . . 801p
+A A . . 555p . 1139 | 145 lv Manly {▲} lv | A 650 . 1240p . . 752p
+540 200 . . 620p . 1159 | 155 ar Mason City {▲} lv | 305 635 . 1225p . . 735p
 ---
-630 220 - ↓ 700p - 1240p | 155 Lv Mason City {▲} Ar | 240 605 - 1140 - - 705p
-649 A - - 723p - 100p | 167 Lv Rockwell {▲} Lv | A 540 - 1117 - - 637p
-702 A - - 735p - 110p | 174 Lv Sheffield {▲ X} Lv | A 525 - 1103 - - 625p
-707 f - - 740p - 117p | 179 Lv Chapin Xrd. (1 mi.) Lv | f 516 - f - - 615p
-723 305 - - 758p - 130p | 186 Lv Hampton {▲} Lv | 155 510 - 1048 - - 608p
-753 330 - - 828p - 204p | 205 Ar Iowa Falls {▲} Lv | 127 442 - 1020 - - 535p
+630 220 . . 700p . 1240p | 155 lv Mason City {▲} ar | 240 605 . 1140 . . 705p
+649 A . . 723p . 100p | 167 lv Rockwell {▲} lv | A 540 . 1117 . . 637p
+702 A . . 735p . 110p | 174 lv Sheffield {▲ X} lv | A 525 . 1103 . . 625p
+707 f . . 740p . 117p | 179 lv Chapin Xrd. (1 mi.) lv | f 516 . f . . 615p
+723 305 . . 758p . 130p | 186 lv Hampton {▲} lv | 155 510 . 1048 . . 608p
+753 330 . . 828p . 204p | 205 ar Iowa Falls {▲} lv | 127 442 . 1020 . . 535p
 ---
-808 335 - - 840p - 215p | 205 Lv Iowa Falls {▲} Ar | 122 437 - 1010 - - 530p
-822 350 - - 852p - 230p | 216 Lv Eldora Xrd. (8 mi.) {X} Lv | 107 415 - 947 - - 504p
-835 A - - 910p - 244p | 223 Lv Hubbard {▲} Lv | 1255 A - 940 - - 457p
-853 412 - - 925p - 301p | 234 Lv Zearing Xrd. (½ mi.) {▲ X} Lv | 1243 355 - 925 - - 440p
-908 426 - - 940p - 318p | 244 Lv Colo {▲ X} Lv | 1230 340 - 915 - - 425p
-921 438 - - 952p - 330p | 251 Lv Nevada {▲} Lv | 1218 328 - 905 - - 411p
-940 455 - - 1010p - 355p | 260 Lv Ames {▲} Lv | 1205 315 - 850 - - 355p
-952 508 - - 1029p - 415p | 270 Lv Huxley Lv | 1135p 255 - 818 - - 333p
-1010 524 - - 1044p - 430p | 281 Lv Ankeny Lv | 1125p 240 - 805 - - 317p
-1040 545 - - 1110p - 455p | 292 Ar Des Moines {▲} Lv | 1100p 215 - 740 - - 245p
-
-[table 770] Des Moines-St. Joseph-Excelsior Springs-Kansas City
-date: 1948-05-05
-clock: Central
-cols: 615 611 - 611a 605 - 601 | 616 612 - 602 - 606A 606
-days: Dly Dly - Dly Dly - Dly | Dly Dly - Dly - Dly Dly
-note 611a = Run 611a, Dly AM, branches from 611 at Bethany
-note 606A = Run 606A, printed in the column of 814; joins 606 at Bethany
-1201p 700 - - 1201 - 535p | 292 Lv Des Moines {▲ ●} Ar | 1020p 155 - 645 - - 210p
-1237p 733 - - 1231 - 612p | 311 Lv Indianola {▲ ●} Lv | 940p 125 - 605 - - 130p
-115p 815 - - 116 - 652p | 340 Lv Osceola {▲ ●} Lv | 855p 1245 - 520 - - 1250p
-122p 822 - - 123 - 659p | 347 Lv Leslie Xrd. (2 mi.) Lv | 835p 1225 - 455 - - 1225p
-125p 825 - - 125 - 702p | 349 Lv Weldon Xrd. (2 mi.) Lv | 833p 1223 - 453 - - 1223p
-f 830 - - f - 707p | Van Wert Xrd., Ia. | f f - f - - 1220p
-145p 850 - - 146 - 730p | 361 Ar Leon {▲} Lv | 825p 1215 - 445 - - 1210p
+808 335 . . 840p . 215p | 205 lv Iowa Falls {▲} ar | 122 437 . 1010 . . 530p
+822 350 . . 852p . 230p | 216 lv Eldora Xrd. (8 mi.) {X} lv | 107 415 . 947 . . 504p
+835 A . . 910p . 244p | 223 lv Hubbard {▲} lv | 1255 A . 940 . . 457p
+853 412 . . 925p . 301p | 234 lv Zearing Xrd. (½mi. {▲ X} lv | 1243 355 . 925 . . 440p
+908 426 . . 940p . 318p | 244 lv Colo {▲ X} lv | 1230 340 . 915 . . 425p
+921 438 . . 952p . 330p | 251 lv Nevada {▲} lv | 1218 328 . 905 . . 411p
+940 455 . . 1010p . 355p | 260 lv Ames {▲} lv | 1205 315 . 850 . . 355p
+952 508 . . 1029p . 415p | 270 lv Huxley lv | 1135p 255 . 818 . . 333p
+1010 524 . . 1044p . 430p | 281 lv Ankeny lv | 1125p 240 . 805 . . 317p
+1040 545 . . 1110p . 455p | 292 ar Des Moines {▲} lv | 1100p 215 . 740 . . 245p
 ---
-155p 900 - - 156 - 740p | 361 Lv Leon {▲} Ar | 815p 1205 - 433 - - 1140
-208p 913 - - 209 - 753p | 370 Lv Davis City {▲ X} Lv | 800p 1150p - 419 - - 1125
-220p 925 - - 221 - 805p | 377 Lv Lamoni, Ia. {▲} Lv | 750p 1140p - 408 - - 1115
-240p 945 - - 241 - 823p | 390 Lv Eagleville, Mo. {▲ X} Lv | 730p 1120p - 350 - - 1055
-305p 1005 - - 301 - 845p | 405 Ar Bethany {▲} Lv | 710p 1100p - 330 - - 1030
+[615] [611] . . [605] . [601] | Run Numbers | [616] [612] . [602] . . [606]
 ---
-305p ↓ - 1030 ↓ - ↓ | 405 Lv Bethany {▲} Ar | 640p 1100p - ↑ - 1000 ↑
-320p ↓ - 1050 ↓ - ↓ | 416 Lv New Hampton {▲ X} Lv | 622p 1040p - ↑ - 945 ↑
-335p ↓ - 1102 ↓ - ↓ | 424 Lv Albany {▲} Lv | 610p 1029p - ↑ - 929 ↑
-355p ↓ - 1121 ↓ - ↓ | 437 Ar Stanberry {▲} Lv | 550p 1010p - ↑ - 910 ↑
-405p ↓ - 1121 ↓ - ↓ | 437 Lv Stanberry {▲} Ar | 550p 1000p - ↑ - 910 ↑
-425p ↓ - 1140 ↓ - ↓ | 449 Lv King City {▲} Lv | 530p 940p - ↑ - 852 ↑
-437p ↓ - 1159 ↓ - ↓ | 458 Lv Union Star {X} Lv | 515p 925p - ↑ - 838 ↑
-447p ↓ - 1211p ↓ - ↓ | 466 Lv Rochester {X} Lv | 500p 910p - ↑ - 825 ↑
-453p ↓ - 1217p ↓ - ↓ | 471 Lv Avenue City Lv | 440p 850p - ↑ - 810 ↑
-515p ↓ - 1240p ↓ - ↓ | 481 Ar St. Joseph {▲} Lv | 430p 840p - ↑ - 800 ↑
+1201p 700 . . 1201 . 535p | 292 lv Des Moines {▲ ●} ar | 1020p 155 . 645 . . 210p
+1237p 733 . . 1231 . 612p | 311 lv Indianola {▲ ●} lv | 940p 125 . 605 . . 130p
+115p 815 . . 116 . 652p | 340 lv Osceola {▲ ●} lv | 855p 1245 . 520 . . 1250p
+122p 822 . . 123 . 659p | 347 lv Leslie Xrd. (2 mi.) lv | 835p 1225 . 455 . . 1225p
+125p 825 . . 125 . 702p | 349 lv Weldon Xrd. (2 mi.) lv | 833p 1223 . 453 . . 1223p
+f 830 . . f . 707p | Van Wert Xrd., Ia. | f f . f . . 1220p
+145p 850 . . 146 . 730p | 361 ar Leon {▲} lv | 825p 1215 . 445 . . 1210p
 ---
-515p ↓ - 1245p ↓ - ↓ | 481 Lv St. Joseph {▲ ●} Ar | 420p 830p - ↑ - - ↑
-f ↓ - Z ↓ - ↓ | 502 Lv New Market {●} Lv | f f - ↑ - - ↑
-f ↓ - ↓ ↓ - ↓ | 513 Lv Platte City {●} Lv | f f - ↑ - - ↑
-f ↓ - ↓ ↓ - ↓ | 525 Lv Parkville {X ●} Lv | f f - ↑ - - ↑
+155p 900 . . 156 . 740p | 361 lv Leon {▲} ar | 815p 1205 . 433 . . 1140
+208p 913 . ▬ 209 . 753p | 370 lv Davis City {▲ X} lv | 800p 1150p . 419 . . 1125
+220p 925 . [611a] 221 . 805p | 377 lv Lamoni, Ia. {▲} lv | 750p 1140p . 408 . . 1115
+240p 945 . . 241 . 823p | 390 lv Eagleville, Mo. {▲ X} lv | 730p 1120p . 350 . . 1055
+305p 1005 . [Dly_AM] 301 . 845p | 405 ar Bethany {▲} lv | 710p 1100p . 330 . [606A] 1030
 ---
-↓ 1005 - ↓ 301 - 845p | 405 Lv Bethany {▲} Ar | ↑ ↑ - 330 - - 1030
-↓ 1030 - Z 326 - 910p | 428 Ar Pattonsburg {▲ X} Lv | ↑ ↑ - 305 - - 1005
-↓ 1040 - ↓ 326 - 920p | 428 Lv Pattonsburg {X} Ar | ↑ ↑ - 305 - - 955
-↓ 1055 - ↓ 341 - 936p | 437 Lv Winston {▲} Lv | ↑ ↑ - 243 - - 935
-↓ 1115 - ↓ 401 - 952p | 448 Ar Cameron {▲} Lv | ↑ ↑ - 225 - - 920
-↓ 1115 - ↓ 411 - 952p | 448 Lv Cameron {▲} Ar | ↑ ↑ - 215 - - 920
-↓ 1201p - ↓ 451 - 1033p | 477 Ar Excelsior Springs {▲ ●} Lv | ↑ ↑ - 130 - - 840
-↓ f - ↓ f - f | 495 Ar Liberty Xrd. (3 mi.) {●} Lv | ↑ ↑ - f - - f
-635p 1245p - 225p 540 - 1115p | 507 Ar Kansas City, Mo. {●} Lv | ↑ ↑ - - - - -
-- - - - - - - | 917 McGee St. {▲} Lv | 250p 700p - 1230 - - 800
-- - - - - - - | 11th & McGee St. {▲} Lv | 235p 645p - 1245 - - 745
-
-[note] MISPRINT? Table 770, column 602 (read up): 1245 at 11th & McGee St. stands before 1230 at 917 McGee St.; kept as printed.
-[note] For Through Service between Winnipeg-Minneapolis-Kansas City-Fort Smith-Shreveport-Houston-Galveston—See Table 750 of Russell's National Guide.
-[note] Additional Jefferson Transportation Co. Schedules Shown on Following Page.
+305p ↓ . 1030 ↓ . ↓ | 405 lv Bethany {▲} ar | 640p 1100p . ↑ . 1000 ↑
+320p ↓ . 1050 ↓ . ↓ | 416 lv New Hampton {▲ X} lv | 622p 1040p . ↑ . 945 ↑
+335p ↓ . 1102 ↓ . ↓ | 424 lv Albany {▲} lv | 610p 1029p . ↑ . 929 ↑
+355p ↓ . 1121 ↓ . ↓ | 437 ar Stanberry {▲} lv | 550p 1010p . ↑ . 910 ↑
+405p ↓ . 1121 ↓ . ↓ | 437 lv Stanberry {▲} ar | 550p 1000p . ↑ . 910 ↑
+425p ↓ . 1140 ↓ . ↓ | 449 lv King City {▲} lv | 530p 940p . ↑ . 852 ↑
+437p ↓ . 1159 ↓ . ↓ | 458 lv Union Star {X} lv | 515p 925p . ↑ . 838 ↑
+447p ↓ . 1211p ↓ . ↓ | 466 lv Rochester {X} lv | 500p 910p . ↑ . 825 ↑
+453p ↓ . 1217p ↓ . ↓ | 471 lv Avenue City lv | 440p 850p . ↑ . 810 ↑
+515p ↓ . 1240p ↓ . ↓ | 481 ar St. Joseph {▲} lv | 430p 840p . ↑ . 800 ↑
+---
+515p ↓ . 1245p ↓ . ↓ | 481 lv St. Joseph {▲ ●} ar | 420p 830p . ↑ . . ↑
+f ↓ . ↓ ↓ . ↓ | 502 lv New Market {●} lv | f f . ↑ . . ↑
+f ↓ . ↓ ↓ . ↓ | 513 lv Platte City {●} lv | f f . ↑ . . ↑
+f ↓ . ↓ ↓ . ↓ | 525 lv Parkville {X ●} lv | f f . ↑ . . ↑
+---
+↓ 1005 . ↓ 301 . 845p | 405 lv Bethany {▲} ar | ↑ ↑ . 330 . . 1030
+↓ 1030 . ↓ 326 . 910p | 428 ar Pattonsburg {▲ X} lv | ↑ ↑ . 305 . . 1005
+↓ 1040 . Z 326 . 920p | 428 lv Pattonsburg {X} ar | ↑ ↑ . 305 . . 955
+↓ 1055 . ↓ 341 . 936p | 437 lv Winston {▲} lv | ↑ ↑ . 243 . . 935
+↓ 1115 . ↓ 401 . 952p | 448 ar Cameron {▲} lv | ↑ ↑ . 225 . . 920
+↓ 1115 . ↓ 411 . 952p | 448 lv Cameron {▲} ar | ↑ ↑ . 215 . . 920
+↓ 1201p . ↓ 451 . 1033p | 477 ar Excelsior Springs {▲ ●} lv | ↑ ↑ . 130 . . 840
+↓ f . ↓ f . f | 495 ar Liberty Xrd. (3mi.) {●} lv | ↑ ↑ . f . . f
+635p 1245p . 225p 540 . 1115p | 507 ar Kansas City, Mo. {●} lv | ↑ ↑ . - . . -
+. . . . . . . | 917 McGee St. {▲} lv | 250p 700p . 1230 . . 800
+. . . . . . . | 11th & McGee St. {▲} lv | 235p 645p . 1245 . . 745
 
 [table 772] Rochester-Stewartville-Spring Valley-Austin-Albert Lea-Garner-Ames and Connections
-date: 1948-05-05
-clock: Central
+at: 0.51 0.44 0.95 0.80
+date: -5-48
 cols: 807 705 809 703 813 701 707 | 816 706 404 704 814 702 708
 days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
-● = No passengers carried locally between these points.
-X = Signal Light System installed at this station. Please notify agent if boarding bus at any of these stations.
-X (in the station name) = Cross Road.
-note 807 rows Albert Lea to Ames = Via Mason City
-note 705 rows Albert Lea to Ames = Via Mason City
-note 816 rows Albert Lea to Ames = Via Mason City
-note 706 rows Albert Lea to Ames = Via Mason City
-- 830p - 235p - 830 - | 0 Lv Rochester, Minn. Ar | - 1005 - 405p - 1050p -
-- 845p - 257p - 850 - | 12 Lv Stewartville, Minn. Lv | - 944 - 345p - 1030p -
-- 850p - 303p - 900 - | 18 Lv Racine, Minn. Lv | - 935 - 335p - 1020p -
-- 915p - 325p - 920 - | 28 Ar Spring Valley Lv | - 920 - 320p - 1005p -
+text: Southbound - read down. Northbound - read up.
+note 807,705,816,706 rows Twin Lakes to Story City = Via Mason City (printed sideways in the columns, with an arrow)
+AM PM PM PM PM AM AM | ^ Run Numbers | AM AM AM PM PM PM PM
+. 830p . 235p . 830 . | 0 lv Rochester, Minn. ar | . 1005 . 405p . 1050p .
+. 845p . 257p . 850 . | 12 lv Stewartville, Minn. lv | . 944 . 345p . 1030p .
+. 850p . 303p . 900 . | 18 lv Racine, Minn. lv | . 935 . 335p . 1020p .
+. 915p . 325p . 920 . | 28 ar Spring Valley lv | . 920 . 320p . 1005p .
 ---
-- ↓ - 335p - ↓ - | 28 Lv Spring Valley Ar | - ↑ - 315p - ↑ -
-- ↓ - 350p - ↓ - | 36 Ar Wykoff, Minn. Lv | - ↑ - 300p - ↑ -
-- ↓ - 300p - ↓ - | 36 Lv Wykoff, Minn. Lv | - ↑ - 350p - ↑ -
-- ↓ - 315p - ↓ - | 28 Ar Spring Valley Lv | - ↑ - 335p - ↑ -
+. ↓ . 335p . ↓ . | 28 lv Spring Valley ar | . ↑ . 315p . ↑ .
+. ↓ . 350p . ↓ . | 36 ar Wykoff, Minn. lv | . ↑ . 300p . ↑ .
+. ↓ . 300p . ↓ . | 36 lv Wykoff, Minn. lv | . ↑ . 350p . ↑ .
+. ↓ . 315p . ↓ . | 28 ar Spring Valley lv | . ↑ . 335p . ↑ .
 ---
-- 915p - 325p - 920 - | 28 Lv Spring Valley Ar | - 920 - 316p - 1005p -
-- 930p - 345p - 937 - | 38 Lv Grand Meadow Lv | - 905 - 300p - 945p -
-- 937p - 352p - 946 - | 45 Lv Dexter X Rd. (1 mi.) Lv | - 846 - 240p - 926p -
-- 1005p - 420p - 1015 - | 61 Ar Austin, Minn. Lv | - 830 - 220p - 910p -
+. 915p . 325p . 920 . | 28 lv Spring Valley ar | . 920 . 316p . 1005p .
+. 930p . 345p . 937 . | 38 lv Grand Meadow lv | . 905 . 300p . 945p .
+. 937p . 352p . 946 . | 45 lv Dexter X Rd. (1 mi.) lv | . 846 . 240p . 926p .
+. 1005p . 420p . 1015 . | 61 ar Austin, Minn. lv | . 830 . 220p . 910p .
 ---
-1230 1005p 840p 420p 100p 1015 800 | 61 Lv Austin, Minn. Ar | 425 830 1115 215p 555p 910p 1030p
-1236 1010p 846p 426p 106p 1023 806 | 67 Lv Oakland X (½ Mi.) Lv | 412 814 1059 200p 539p 854p 1014p
-1244 1020p 854p 434p 114p 1034 814 | 75 Lv Hayward X (1 Mi.) Lv | 405 806 1051 148p 531p 846p 1006p
-100 1035p 910p 450p 130p 1050 830 | 81 Ar Albert Lea, Minn. Lv | 400 800 1045 140p 525p 840p 1000p
+1230 1005p 840p 420p 100p 1015 800 | 61 lv Austin, Minn. ar | 425 830 1115 215p 555p 910p 1030p
+1236 1010p 846p 426p 106p 1023 806 | 67 lv Oakland X (½ Mi.) lv | 412 814 1059 200p 539p 854p 1014p
+1244 1020p 854p 434p 114p 1034 814 | 75 lv Hayward X (1 Mi.) lv | 405 806 1051 148p 531p 846p 1006p
+100 1035p 910p 450p 130p 1050 830 | 81 ar Albert Lea, Minn. lv | 400 800 1045 140p 525p 840p 1000p
 ---
-100 100 - 620p - 1201p - | 81 Lv Albert Lea, Minn. Ar | 400 740 - 1230p - 830p -
-↓ ↓ - 630p - 1212p - | 89 Lv Twin Lakes, Minn. Lv | ↑ ↑ - 1213p - 810p -
-↓ ↓ - 640p - 1225p - | 95 Lv Emmons, Minn. Lv | ↑ ↑ - 1204p - 805p -
-↓ ↓ - 655p - 1237p - | 102 Lv Lake Mills, Ia. Lv | ↑ ↑ - 1153 - 755p -
-↓ ↓ - 705p - 1255p - | 112 Lv Leland, Ia. Lv | ↑ ↑ - 1136 - 735p -
-↓ ↓ - 720p - 105p - | 117 Lv Forest City, Ia. Lv | ↑ ↑ - 1128 - 725p -
-↓ ↓ - 745p - 130p - | 130 Ar Garner, Ia. Lv | ↑ ↑ - 1105 - 700p -
+100 100 . 620p . 1201p . | 81 lv Albert Lea, Minn. ar | 400 740 . 1230p . 830p .
+↓ ↓ . 630p . 1212p . | 89 lv Twin Lakes, Minn. lv | ↑ ↑ . 1213p . 810p .
+↓ ↓ . 640p . 1225p . | 95 lv Emmons, Minn. lv | ↑ ↑ . 1204p . 805p .
+↓ ↓ . 655p . 1237p . | 102 lv Lake Mills, Ia. lv | ↑ ↑ . 1153 . 755p .
+↓ ↓ . 705p . 1255p . | 112 lv Leland, Ia. lv | ↑ ↑ . 1136 . 735p .
+↓ ↓ . 720p . 105p . | 117 lv Forest City, Ia. lv | ↑ ↑ . 1128 . 725p .
+↓ ↓ . 745p . 130p . | 130 ar Garner, Ia. lv | ↑ ↑ . 1105 . 700p .
 ---
-↓ ↓ - 800p - 135p - | 130 Lv Garner, Ia. Ar | ↑ ↑ - 1100 - 650p -
-↓ ↓ - 811p - 146p - | 138 Lv Klemme X (½ Mi.) Lv | ↑ ↑ - 1047 - 635p -
-↓ ↓ - 815p - 156p - | 143 Lv Goodell, Ia. Lv | ↑ ↑ - 1040 - 623p -
-↓ ↓ - 825p - 206p - | 149 Lv Belmond, Ia. Lv | ↑ ↑ - 1031 - 615p -
-↓ ↓ - 845p - 223p - | 158 Lv Clarion X Rd. (5 Mi) Lv | ↑ ↑ - 1017 - 600p -
-↓ ↓ - 849p - 227p - | 161 Lv Galt X Rd. (1½ Mi.) | ↑ ↑ - 1013 - 558p -
-↓ ↓ - 910p - 253p - | 177 Lv Blairsburg X (1 Mi.) Lv | ↑ ↑ - 950 - 535p -
-↓ ↓ - 925p - 310p - | 188 Lv Jewell, Ia. {●} Lv | ↑ ↑ - 930 - 514p -
-↓ ↓ - 935p - 326p - | 197 Lv Story City X 1 Mi. {●} Lv | ↑ ↑ - 915 - 500p -
-455 455 - 1000p - 345p - | 209 Ar Ames, Ia. {●} Lv | 1205 315 - 855 - 440p -
+↓ ↓ . 800p . 135p . | 130 lv Garner, Ia. ar | ↑ ↑ . 1100 . 650p .
+↓ ↓ . 811p . 146p . | 138 lv Klemme X (½ Mi.) lv | ↑ ↑ . 1047 . 635p .
+↓ ↓ . 815p . 156p . | 143 lv Goodell, Ia. lv | ↑ ↑ . 1040 . 623p .
+↓ ↓ . 825p . 206p . | 149 lv Belmond, Ia. lv | ↑ ↑ . 1031 . 615p .
+↓ ↓ . 845p . 223p . | 158 lv Clarion X Rd. (5 Mi) lv | ↑ ↑ . 1017 . 600p .
+↓ ↓ . 849p . 227p . | 161 lv Galt X Rd. (1½ Mi.) | ↑ ↑ . 1013 . 558p .
+↓ ↓ . 910p . 253p . | 177 lv Blairsburg X (1 Mi. lv | ↑ ↑ . 950 . 535p .
+↓ ↓ . 925p . 310p . | 188 lv Jewell, Ia. {●} lv | ↑ ↑ . 930 . 514p .
+↓ ↓ . 935p . 326p . | 197 lv Story City X 1Mi. {●} lv | ↑ ↑ . 915 . 500p .
+455 455 . 1000p . 345p . | 209 ar Ames, Ia. {●} lv | 1205 315 . 855 . 440p .
 ---
-455 455 - 1010p - 355p - | 209 Lv Ames, Ia. Ar | 1205 315 - 850 - 355p -
-545 545 - 1110p - 455p - | 241 Ar Des Moines, Ia. Lv | 1100p 215 - 740 - 245p -
-1201p 1201p - 451 - 1033p - | Ar Excelsior Spgs. Lv | ↑ ↑ - 130 - 840 -
-1240p 1240p - ↓ - ↓ - | Ar St. Joseph, Mo. Lv | 430p 840p - ↑ - 800 -
-1245p 1245p - 540 - 1115p - | Ar Kansas City, Mo. Lv | 250p 640p - 1245 - 745 -
-[note] MISPRINT? Table 772, Wykoff: column 703 reads Spring Valley 335p, Wykoff 350p, 300p, Spring Valley 315p (and leaves it at 325p); column 704 reads upward 335p, 350p, 300p, 315p (after 316p). The order of these times does not run; kept as printed.
-
-[skipped] system map of Jefferson Transportation Lines
+455 455 . 1010p . 355p . | 209 lv Ames, Ia. ar | 1205 315 . 850 . 355p .
+545 545 . 1110p . 455p . | 241 ar Des Moines, Ia. lv | 1100p 215 . 740 . 245p .
+1201p 1201p . 451 . 1033p . | ar Excelsior Spgs. lv | ↑ ↑ . 130 . 840 .
+1240p 1240p . ↓ . ↓ . | ar St. Joseph, Mo. lv | 430p 840p . ↑ . 800 .
+1245p 1245p . 540 . 1115p . | ar Kansas City, Mo. lv | 250p 640p . 1245 . 745 .

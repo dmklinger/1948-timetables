@@ -1,132 +1,151 @@
+format: 2
 page: rail_0412
 printed: 402
 kind: timetable
 company: Baltimore & Ohio Railroad
-text: Linking 13 Great States with the Nation
+text: Linking 13 great states with the Nation
+text: Table 1—Through Express Trains between New York, Philadelphia, Baltimore and Washington. Daily Service, except as noted.
 
 [signs]
-* = Daily
-† = Daily, except Sunday
-§ = Sunday only
-c = Stops on notice to ticket agent to receive passengers for Wayne Junction and west
-f = Stops on signal to receive or discharge passengers
-n = Stops to discharge passengers from Wayne Junc. and points west
-v = Stops to receive passengers for Philadelphia and east, and to discharge passengers from Baltimore and west
-x = Stops daily, except Sunday
-z = Stops to discharge passengers from Philadelphia and east and to receive passengers for Baltimore and west
-⊙ = Diesel-electric power
+* = Daily.
+† = Daily, except Sunday.
+§ = Sunday only.
+c = Stops on notice to ticket agent to receive passengers for Wayne Junction and west.
+f = Stops on signal to receive or discharge passengers.
+n = Stops to discharge passengers from Wayne Junc. and points west.
+v = Stops to receive passengers for Philadelphia and east, and to discharge passengers from Baltimore and west.
+x = Stops daily, except Sunday.
+z = Stops to discharge passengers from Philadelphia and east and to receive passengers for Baltimore and west.
+⊙ = Diesel-electric power.
 Ψ = Motor Coaches leave Jersey City Terminal (trainside) at 6 40 a.m., 7 30 a.m. and 7 58 a.m.
-rail-auto (picture of an automobile) = Rail-Auto Service available at this point
+{rail-auto} = Rail-Auto Service available at this point.
 
-[table 1] Through express trains between New York, Philadelphia, Baltimore and Washington - Westward
+[note] For Pullman, Coach and Dining Car Service, see pages 394-396.
+[note] Note 1. — For the convenience of travelers not using motor coach train connections frequent ferry service is operated between Liberty Street Station and Jersey City (C. of N.J.).
+[note] Note 2. — Private automobiles may drive to trainside at Jersey City (C. of N.J.) on payment of ferry charges. Passengers desiring to exercise this privilege may do so by telephoning MUrray Hill 3-4400. Extension 21, or by notifying the ferry collector when tendering ferry vehicle ticket.
+[note] Note 3. — Taxi service available between Aikin and U.S. Naval Training Station, Bainbridge. Consult Ticket Agent at Aikin upon arrival.
+[note] Note 4. — For connecting service between Annapolis, Md. and Baltimore, Md., see Baltimore & Annapolis R.R. For connecting service between Baltimore and Fort George G. Meade, ask ticket agent or secure local time-table.
+
+[table 1] Through Express Trains — Westward
+at: 0.10 0.19 0.78 0.565
 clock: Eastern
 reads: down
 cols: | 511 511@2 511@3 35 509 27 45 5 1 3 523 7
-name 511 = Washington Night Express
+name 511,511@2,511@3 = Washington Night Express
 name 27 = Royal Blue
 name 5 = Capitol Limited
 name 1 = National Limited
 name 3 = Diplomat
 name 523 = The Marylander
 name 7 = Shenandoah
-note 511 = ⊙ (also 509, 27, 5, 1, 3, 523, 7). No. 511 has three motor coach columns at New York and one train column.
-= NEW YORK {rail-auto}
-<< Baltimore & Ohio Motor Coach Service direct to trainside, Jersey City
+kind 511,511@2,511@3,509,27,5,1,3,523,7 = Diesel-electric
+note 511,511@2,511@3 = No. 511. Three columns of motor coach departures from New York lead to this one train; from Jersey City on its times are printed once for all three.
+[note] Beside the New York rows, printed sideways: Baltimore & Ohio Motor Coach Service direct to trainside, Jersey City.
 = Route 1.
-| Lve. 42d Street Station (122 E. 42d St.) (Opp. Grand Cent. Term. and Commodore Hotel) | 1005p 1105p 1220 - 705 845 - 1215p 115p 255p 410p 620p
-| Lve. Vanderbilt Hotel (Park Ave. and 34th St.) | 1009p 1110p 1225 - 710 850 - 1219p 119p 259p 414p 624p
-| Lve. Wanamaker's (4th Ave. and 9th St.) | 1013p - - - 714 856 - 1223p 123p 303p 418p 628p
+| ^ {New York} | PM PM AM . AM AM . PM PM PM PM PM
+| lv New York, 42d Street Station (122 E. 42d St.) (Opp. Grand Cent. Term. and Commodore Hotel) {rail-auto} | 1005p 1105p 1220 . 705 845 . 1215p 115p 255p 410p 620p
+| lv Vanderbilt Hotel (Park Ave. and 34th St.) | 1009p 1110p 1225 . 710 850 . 1219p 119p 259p 414p 624p
+| lv Wanamaker's (4th Ave. and 9th St.) | 1013p . . . 714 856 . 1223p 123p 303p 418p 628p
 ---
 = Route 2.
-| Lve. Columbus Circle Sta. (Broadway and 59th St.) | 1005p 1130p - - 700 840 - 1210p 110p 250p 410p 615p
-| Lve. Hotel Lincoln (8th Ave. and 44th St.) | 1010p 1135p - - 705 845 - 1215p 115p 255p 415p 620p
-| Lve. Hotel New Yorker (8th Ave. and 34th St.) | 1015p 1140p - - 710 850 - 1220p 120p 300p 420p 625p
+| ^ | PM PM . . AM AM . PM PM PM PM PM
+| lv Columbus Circle Sta. (Broadway and 59th St.) | 1005p 1130p . . 700 840 . 1210p 110p 250p 410p 615p
+| lv Hotel Lincoln (8th Ave and 44th St.) | 1010p 1135p . . 705 845 . 1215p 115p 255p 415p 620p
+| lv Hotel New Yorker (8th Ave. and 34th St.) | 1015p 1140p . . 710 850 . 1220p 120p 300p 420p 625p
 ---
 = Route 3
-| Lve. Rockefeller Center Station (49th Street and Rockefeller Plaza) | - 1130p - - 700 840 - 1210p 105p 250p 405p 615p
-| Lve. Hotels Taft and Victoria (7th Avenue and 51st Street) | - 1135p - - 705 845 - 1215p 110p 255p 410p 620p
+| ^ | . PM . . AM AM . PM PM PM PM PM
+| lv Rockefeller Center Station (49th Street and Rockefeller Plaza) | . 1130p . . 700 840 . 1210p 105p 250p 405p 615p
+| lv Hotels Taft and Victoria (7th Avenue and 51st Street.) | . 1135p . . 705 845 . 1215p 110p 255p 410p 620p
 ---
 = Route 4.
-| Lve. McAlpin Hotel (Broadway and 33d St.) | - - - - 705 850 - 1215p 115p 300p 415p 620p
-| Lve. Pennsylvania Hotel (7th Ave. and 33d St.) | - - - - 707 852 - 1217p 117p 302p 417p 622p
-| Lve. Hotel Governor Clinton (7th Ave. and 31st St.) | - - - - 709 854 - 1219p 119p 304p 419p 624p
+| ^ | . . . . AM AM . PM PM PM PM PM
+| lv McAlpin Hotel (Broadway and 33d St.) | . . . . 705 850 . 1215p 115p 300p 415p 620p
+| lv Pennsylvania Hotel (7th Ave. and 33d St.) | . . . . 707 852 . 1217p 117p 302p 417p 622p
+| lv Hotel Governor Clinton (7th Ave. and 31st St.) | . . . . 709 854 . 1219p 119p 304p 419p 624p
 ---
 = Route 5
-| Lve. Brooklyn Sta. (Washington and Johnson Sts.) | 1000p 1130p - - 700 845 - 1215p 115p 300p 415p 620p
->>
+| ^ | PM PM . . AM AM . PM PM PM PM PM
+| lv Brooklyn Sta. (Washington and Johnson Sts.) | 1000p 1130p . . 700 845 . 1215p 115p 300p 415p 620p
 ---
-| Lve. Liberty St. Station (C. of N.J.) (Note 1.) | 1030p 1201 1245 - 730 915 - 1245p 145p 330p 445p 650p
+| lv Liberty St. Station (C. of N.J.) (Note 1.) | 1030p 1201 1245 . 730 915 . 1245p 145p 330p 445p 650p
 ---
-| 0 Lve. Jersey City Term. (C. of N.J.) (Note 2) | 102 - - - 745 930 - 100p 200p 345p 500p 705p
-| 11.5 Lve. Elizabeth, N.J. (C. of N.J.) | c120 - - - c801 c946 - c116p c216p c401p c516p c721p
-| 23.0 Lve. Plainfield, N.J. (C. of N.J.) | c139 - - - c814 c959 - c129p c229p c414p c529p c734p
-| 83.1 Lve. Wayne Junction, Pa. (Rdg. Co.) | 306 - - 745 909 1054 - 224p 324p 509p 624p 829p
-| 90.9 Arr. Philadelphia, Pa. (24th and Chestnut Sts.) {rail-auto} | 323 - - 801 925 1110 - 239p 339p 524p 639p 844p
-| 90.9 Lve. Philadelphia, Pa. (24th and Chestnut Sts.) | 330 - - 801 925 1110 215p 241p 342p 526p 641p 847p
-| 102.8 Lve. Chester, Pa. | - - - 815 - - - 254p - - - -
-| 115.9 Lve. Wilmington, Del. {rail-auto} | 400 - - 830 950 1135 240p 309p 407p 551p 706p 912p
-| 128.1 Lve. Newark, Del. | x420 - - 843 1003 - 254p - - z604p - f925p
-| 147.1 Lve. Aikin (Bainbridge), Md. (Note 3.) | - - - f906 - - f313p - - - - -
-| 154.3 Lve. Aberdeen, Md. | f503 - - 915 - - 323p - - f631p - f950p
-| 185.3 Arr. Baltimore, Md. (Mt. Royal Station) {rail-auto} | 550 - - 947 1058 1238p 354p 418p 516p 707p 811p 1022p
-| 186.8 Arr. Baltimore, Md. (Camden Sta.) (Note 4.) | 558 - - 952 1103 1243p 359p 423p 521p 712p 816p 1027p
-| 186.8 Lve. Baltimore, Md. (Camden Sta.) (Note 4.) | 610 - - 955 1105 1245p 400p 425p 525p 715p 818p 1030p
-| 223.6 Arr. Washington, D.C. (Union Station) {rail-auto} | 700 - - 1035 1150 130p 440p 510p 610p 800p 855p 1115p
+| ^ | . . . . AM AM . PM PM PM PM PM
+| 0 lv Jersey City Term. (C. of N.J.) (Note 2) | 102{AM} 102{AM} 102{AM} . 745 930 . 100p 200p 345p 500p 705p
+| 11.5 lv Elizabeth, N.J. (C. of N.J.) | c120{AM} c120{AM} c120{AM} . c801 c946 . c116p c216p c401p c516p c721p
+| 23.0 lv Plainfield, N.J. (C. of N.J.) | c139{AM} c139{AM} c139{AM} AM c814 c959 . c129p c229p c414p c529p c734p
+| 83.1 lv Wayne Junction, Pa. (Rdg. Co.) | 306{AM} 306{AM} 306{AM} 745 909 1054 . 224p 324p 509p 624p 829p
+| 90.9 ar Philadelphia, Pa. (24th and Chestnut Sts.) {rail-auto} | 323{AM} 323{AM} 323{AM} 801 925 1110 PM 239p 339p 524p 639p 844p
+| 90.9 lv Philadelphia, Pa. (24th and Chestnut Sts.) | 330{AM} 330{AM} 330{AM} 801 925 1110 215p 241p 342p 526p 641p 847p
+| 102.8 lv Chester, Pa. | - - - 815 - - - 254p - - - -
+| 115.9 lv Wilmington, Del. {rail-auto} | 400{AM} 400{AM} 400{AM} 830 950 1135 240p 309p 407p 551p 706p 912p
+| 128.1 lv Newark, Del. | x420{AM} x420{AM} x420{AM} 843 1003 - 254p - - z604p - f925p
+| 147.1 lv Aikin (Bainbridge), Md. (Note 3.) | - - - f906 - - f313p - - - - -
+| 154.3 lv Aberdeen, Md. | f503{AM} f503{AM} f503{AM} 915 - - 323p - - f631p - f950p
+| 185.3 ar Baltimore, Md. (Mt. Royal Station) {rail-auto} | 550{AM} 550{AM} 550{AM} 947 1058 1238p 354p 418p 516p 707p 811p 1022p
+| 186.8 ar Baltimore, Md. (Camden Sta.) (Note 4.) | 558{AM} 558{AM} 558{AM} 952 1103 1243p 359p 423p 521p 712p 816p 1027p
+| 186.8 lv Baltimore, Md. (Camden Sta.) (Note 4.) | 610{AM} 610{AM} 610{AM} 955 1105 1245p 400p 425p 525p 715p 818p 1030p
+| 223.6 ar Washington, D.C. (Union Station) {rail-auto} | 700{AM} 700{AM} 700{AM} 1035 1150 130p 440p 510p 610p 800p 855p 1115p
+| ^ | . . . AM AM PM PM PM PM PM PM PM
 
-[table 1] Through express trains between Washington, Baltimore, Philadelphia and New York - Eastward
+[table 1] Through Express Trains — Eastward
+at: 0.10 0.57 0.78 0.955
 clock: Eastern
 reads: down
 cols: | 528 528@2 528@3 510 2 6 44 4 504 28 8 36
-name 528 = New York Night Express
+name 528,528@2,528@3 = New York Night Express
 name 2 = National Limited
 name 6 = Capitol Limited
 name 4 = Diplomat
 name 504 = Marylander
 name 28 = Royal Blue
 name 8 = Shenandoah
-note 528 = ⊙ (also 510, 2, 6, 4, 504, 28, 8). No. 528 has one train column and three motor coach columns to New York.
-| 0 Lve. Washington, D.C. (Union Station) | 100 - - 700 800 915 1030 1140 125p 345p 500p 630p
-| 36.8 Arr. Baltimore, Md. (Camden Sta.) (Note 4.) | 145 - - 738 838 953 1118 1218p 201p 421p 538p 708p
-| 36.8 Lve. Baltimore, Md. (Camden Sta.) (Note 4.) | 148 - - 740 840 955 1120 1220p 203p 423p 540p 712p
-| 38.3 Lve. Baltimore, Md. (Mt. Royal Station) | 203 - - 746 846 1001 1126 1226p 209p 429p 546p 718p
-| 69.3 Lve. Aberdeen, Md. | f241 - - f817 - - 1156 f1256p - - - 750p
-| 76.5 Lve. Aikin (Bainbridge), Md. (Note 3.) | - - - f827 - - f1205p - - - - f800p
-| 95.5 Lve. Newark, Del. | - - - 846 - - 1224p v123p - - 639p 819p
-| 107.7 Lve. Wilmington, Del. | f328 - - 900 952 1106 1240p 138p 310p 530p 653p 833p
-| 120.8 Lve. Chester, Pa. | - - - - - 1121 1256p 152p - - - 850p
-| 132.7 Arr. Philadelphia, Pa. (24th and Chestnut Sts.) | 403 - - 928 1023 1137 115p 207p 338p 559p 721p 910p
-| 132.7 Lve. Philadelphia, Pa. (24th and Chestnut Sts.) | 417 - - 930 1025 1140 - 210p 340p 601p 725p -
-| 140.5 Arr. Wayne Junction, Pa. (Rdg. Co.) | 434 - - 946 1041 1156 - 226p 356p 616p 741p -
-| 200.6 Arr. Plainfield (C. of N.J.) | n553 - - n1041 n1136 n1251p - n321p n451p n711p n836p -
-| 212.1 Arr. Elizabeth (C. of N.J.) | n611 - - n1054 n1149 n104p - n334p n504p n724p n849p -
-| 223.6 Arr. Jersey City Term. (C. of N.J.) (Note 2.) | Ψ630 - - 1110 1205p 120p - 350p 520p 740p 905p -
+kind 528,528@2,528@3,510,2,6,4,504,28,8 = Diesel-electric
+note 528,528@2,528@3 = No. 528. Down to Jersey City its times are printed once; the three columns below are the motor coaches that take its passengers into New York.
+[note] Beside the New York rows, printed sideways: Baltimore & Ohio Motor Coach Service direct from trainside, Jersey City.
+| ^ | AM AM AM AM AM AM AM AM PM PM PM PM
+| 0 lv Washington, D.C. (Union Station) | 100 100 100 700 800 915 1030 1140 125p 345p 500p 630p
+| 36.8 ar Baltimore, Md. (Camden Sta.) (Note 4.) | 145 145 145 738 838 953 1118 1218p 201p 421p 538p 708p
+| 36.8 lv Baltimore, Md. (Camden Sta.) (Note 4.) | 148 148 148 740 840 955 1120 1220p 203p 423p 540p 712p
+| 38.3 lv Baltimore, Md. (Mt. Royal Station) | 203 203 203 746 846 1001 1126 1226p 209p 429p 546p 718p
+| 69.3 lv Aberdeen, Md. | f241 f241 f241 f817 - - 1156 f1256p - - - 750p
+| 76.5 lv Aikin (Bainbridge), Md. (Note 3.) | - - - f827 - - f1205p - - - - f800p
+| 95.5 lv Newark, Del. | - - - 846 - - 1224p v123p - - 639p 819p
+| 107.7 lv Wilmington, Del. | f328 f328 f328 900 952 1106 1240p 138p 310p 530p 653p 833p
+| 120.8 lv Chester, Pa. | - - - - - 1121 1256p 152p - - - 850p
+| 132.7 ar Philadelphia, Pa. (24th and Chestnut Sts.) | 403 403 403 928 1023 1137 115p 207p 338p 559p 721p 910p
+| 132.7 lv Philadelphia, Pa. (24th and Chestnut Sts.) | 417 417 417 930 1025 1140 PM 210p 340p 601p 725p PM
+| 140.5 ar Wayne Junction, Pa. (Rdg. Co.) | 434 434 434 946 1041 1156 . 226p 356p 616p 741p .
+| 200.6 ar Plainfield (C. of N.J.) | n553 n553 n553 n1041 n1136 n1251p . n321p n451p n711p n836p .
+| 212.1 ar Elizabeth (C. of N.J.) | n611 n611 n611 n1054 n1149 n104p . n334p n504p n724p n849p .
+| 223.6 ar Jersey City Term. (C. of N.J.) (Note 2.) | Ψ630 Ψ630 Ψ630 1110 1205p 120p . 350p 520p 740p 905p .
 ---
-| Arr. Liberty St. Sta. (C. of N.J.) (Note 1.) | 650 740 810 1124 1220p 134p - 404p 533p 754p 920p -
+| ^ | AM AM AM AM PM PM . PM PM PM PM .
+| ar Liberty St. Sta. (C. of N.J.) (Note 1.) | 650 740 810 1124 1220p 134p . 404p 533p 754p 920p .
 ---
-<< Baltimore & Ohio Motor Coach Service direct from trainside, Jersey City.
-| Arr. Brooklyn Sta. (Washington and Johnson Sts.) | 720 - - 1200p 1250p 210p - 440p 605p 825p 950p -
+| ar Brooklyn Sta. (Washington and Johnson Sts.) | 720 . . 1200 1250p 210p . 440p 605p 825p 950p .
+| ^ | AM . . Noon PM PM . PM PM PM PM .
 = Route 5.
-| Arr. Hotel Governor Clinton (7th Ave. and 31st St.) | 705 756 - 1144 1240p 154p - 425p 548p 808p 935p -
-| Arr. Pennsylvania Hotel (7th Ave. and 33d St.) | 707 758 - 1146 1242p 156p - 427p 550p 810p 937p -
-| Arr. McAlpin Hotel (Broadway and 34th St.) | 709 801 - 1149 1245p 159p - 430p 553p 813p 940p -
-| Arr. Vanderbilt Hotel (Park Ave. and 34th St.) | 712 805 - 1153 1250p 203p - 434p 557p 817p 943p -
+---
+| ar Hotel Governor Clinton (7th Ave. and 31st St.) | 705 756 . 1144 1240p 154p . 425p 548p 808p 935p .
+| ar Pennsylvania Hotel (7th Ave. and 33d St.) | 707 758 . 1146 1242p 156p . 427p 550p 810p 937p .
+| ar McAlpin Hotel (Broadway and 34th St.) | 709 801 . 1149 1245p 159p . 430p 553p 813p 940p .
+| ar Vanderbilt Hotel (Park Ave. and 34th St.) | 712 805 . 1153 1250p 203p . 434p 557p 817p 943p .
+| ^ | AM AM . AM PM PM . PM PM PM PM .
 = Route 4.
-| Arr. Hotels Taft and Victoria (7th Avenue and 51st Street) | - 810 - 1155 1250p 205p - 434p 559p 818p 945p -
-| Arr. Rockefeller Center Station (49th Street and Rockefeller Plaza) | - 815 - 1200p 1255p 213p - 440p 604p 825p 950p -
+---
+| ar Hotels Taft and Victoria (7th Avenue and 51st Street) | . 810 . 1155 1250p 205p . 434p 559p 818p 945p .
+| ar Rockefeller Center Station (49th Street and Rockefeller Plaza) | . 815 . 1200 1255p 213p . 440p 604p 825p 950p .
+| ^ | . AM . Noon PM PM . PM PM PM PM .
 = Route 3.
-| Arr. Hotel New Yorker (8th Ave. and 34th St.) | 705 800 - 1150 1240p 157p - 428p 551p 810p 940p -
-| Arr. Hotel Lincoln (8th Ave. and 44th St.) | 709 804 - 1154 1242p 202p - 433p 555p 815p 945p -
-| Arr. Columbus Circle Sta. (Broadway and 59th St.) | 714 - - 1200p 1250p 208p - 440p 600p 820p 950p -
+---
+| ar Hotel New Yorker (8th Ave. and 34th St.) | 705 800 . 1150 1240p 157p . 428p 551p 810p 940p .
+| ar Hotel Lincoln (8th Ave. and 44th St.) | 709 804 . 1154 1242p 202p . 433p 555p 815p 945p .
+| ar Columbus Circle Sta. (Broadway and 59th St.) | 714 AM . 1200 1250p 208p . 440p 600p 820p 950p .
+| ^ | AM . . Noon PM PM . PM PM PM PM .
 = Route 2.
-| Arr. Wanamaker's (4th Ave. and 9th St.) | 704 - 825 1141 1240p 153p - 423p 550p 805p 935p -
-| Arr. 42d Street Station (122 E. 42d St.) (Opp. Grand Cent. Term. and Commodore Hotel) | 710 810 830 1150 1250p 200p - 430p 600p 815p 940p -
-= NEW YORK. Route 1.
->>
-
-[note] Daily Service, except as noted.
-[note] For Pullman, Coach and Dining Car Service, see pages 394-396.
-[note] Note 1. For the convenience of travelers not using motor coach train connections frequent ferry service is operated between Liberty Street Station and Jersey City (C. of N.J.).
-[note] Note 2. Private automobiles may drive to trainside at Jersey City (C. of N.J.) on payment of ferry charges. Passengers desiring to exercise this privilege may do so by telephoning MUrray Hill 3-4400, Extension 21, or by notifying the ferry collector when tendering ferry vehicle ticket.
-[note] Note 3. Taxi service available between Aikin and U.S. Naval Training Station, Bainbridge. Consult Ticket Agent at Aikin upon arrival.
-[note] Note 4. For connecting service between Annapolis, Md., and Baltimore, Md., see Baltimore & Annapolis R.R. For connecting service between Baltimore and Fort George G. Meade, ask ticket agent or secure local timetable.
-[skipped] B&O emblems
+---
+| ar Wanamaker's (4th Ave. and 9th St.) | 704 . 825 1141 1240p 153p . 423p 550p 805p 935p .
+| ar New York, 42d Street Station (122 E. 42d St.) (Opp. Grand Cent. Term. and Commodore Hotel) | 710 810 830 1150 1250p 200p . 430p 600p 815p 940p .
+| ^ | AM AM AM AM PM PM . PM PM PM PM .
+= New York. Route 1.

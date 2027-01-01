@@ -1,115 +1,125 @@
+format: 2
 page: bus_0783
 printed: 779
 kind: timetable
 company: Metropolitan Trailways (Emery's Motor Coach Lines, Inc.)
-text: Tables 7200-7206 / National Trailways Bus System, America's Finest Bus Service
+text: National Trailways Bus System. America's Finest Bus Service
+text: R. L. Emery, Jr., President. 113 W. King Street, Martinsburg, W. Va.
+text: Tables 7200-7206
 
-[note] R. L. Emery, Jr., President. 113 W. King Street, Martinsburg, W. Va.
 [signs]
 a = Direct B. & O. connection for Cincinnatian.
 b = Direct B. & O. connections for Diplomat.
 c = Direct train connection from Cincinnatian to Cumberland.
 d = Direct train connections for Diplomat.
-♠ (spade) = Operates over Maryland Route.
-⁑ (double mark) = Operates over Maryland Route to McCoole.
+h = Direct connection for eastbound Diplomat
+♦ = Operates over Maryland Route.
+‡ (printed like two drops) = Operates over Maryland Route to McCoole.
 ExS = Daily except Sunday.
 † = Daily except Sunday.
-h = Direct connection for eastbound Diplomat
-¶ = Eastbound connection with Cincinnatian.
+♟ (printed like a drop head up) = Eastbound connection with Cincinnatian.
 ■ = Westbound National Limited.
-‡ = Via Winchester Avenue.
-◇ = Daily except Sundays and Legal Holidays.
+⁑ (printed like a double dagger) = Via Winchester Avenue.
+◇ = Daily except Sundays and Holidays.
 
-[table 7200] Washington-Martinsburg-Berkeley Springs-Paw Paw-Cumberland-Westernport
+[note] See Preceding Page for Additional Metropolitan Trailways Service.
+
+[table 7200] WASHINGTON-MARTINSBURG-BERKELEY SPRINGS-PAW PAW-CUMBERLAND-WESTERNPORT
+at: 0.03 0.12 0.48 0.44
 date: 1948-02-25
-clock: Eastern
 cols: - - - - | - - - - -
-days: Dly Dly ExS Dly | Dly ◇ Dly Dly Sat.
-(1) = Via Capitol Greyhound Lines.
-700p 130p - - | lv Washington, D.C. {(1)} ar | 330p - 915p - 105
-807p 240p 930 - | Leesburg, Va. {(1)} | 215p - 800p - 1153p
-915p 330p 1030 830 | Charles Town, W. Va. | 105p - 710p - 1050p
-950p 420p 1115 905 | ar Martinsburg lv | 1230p - 630p - 1015p
+days: Dly Dly ExS Dly | Dly ◇ Dly Dly Sat
+◇ = Daily except Sundays and Legal Holidays.
+(1) = ? not explained under this table
+PM PM AM AM | ^ | PM PM PM PM AM
+700p 130p . . | lv Washington, D.C. (1) ar | 330p . 915p . 105
+807p 240p 930 . | Leesburg, Va. (1) | 215p . 800p . 1153p
+915p 330p 1030 830 | Charles Town, W. Va. | 105p . 710p . 1050p
+950p 420p 1115 905 | ar Martinsburg lv | 1230p . 630p . 1015p
 ---
-1010p 520p 1145 905 | lv Martinsburg lv | 1210p 205p 555p 930p -
-1015p 525p 1150 910 | Pleasant View | 1205p 158p 550p 925p -
-- - - - | Cumbo Yards | - - - - -
-1025p 540p 1205p 925 | Hedgesville | 1154 145p 530p 916p -
-1030p 543p - - | North Mountain | - - - - -
-1035p 550p 1210p 930 | Tomahawk Road | 1152 140p 527p 912p -
-1040p 555p 1215p 935 | Johnsontown | 1148 135p 525p 910p -
-1045p 600p 1220p 940 | Pine Crest | 1144 132p 522p 905p -
-1047p 602p 1222p 942 | Spruce Pine Hollow | 1140 129p 519p 903p -
-1050p 608p 1228p 948 | Spohr's Cross Roads | 1135 124p 514p 858p -
-1052p 610p 1230p 950 | Shady Grove | 1133 121p 511p 855p -
-1057p 613p 1233p 953 | Ridersville | 1128 118p 508p 850p -
-1100p 618p 1238p 958 | ar Berkeley Springs lv | 1125 115p 505p 845p -
-1102p 620p 1240p 1000 | lv Berkeley Springs ar | 1122 112p 502p 845p -
-1110p 627p 1247p 1007 | Cacapon Mt. Top | 1115 105p 458p 840p -
-1115p 632p 1252p 1012 | Great Cacapon | 1105 1255p 448p 835p -
-1118p 635p - 1015 | Orleans Road Jct. | 1100 - 445p 832p -
-1123p 640p - 1020 | Reeder's Store | 1052 - 440p 828p -
-1125p 645p - 1025 | Cacapon Club | 1050 - 438p 825p -
-1138p 658p - 1038 | Largent | 1035 - 428p 815p -
-1145p 703p - 1045 | Sidling Mt. Top | 1030 - 425p 810p -
-1147p 705p - 1047 | Woodrow (Jct. Rts. 9 & 51) | 1028 - 423p 807p -
-1149p 707p - 1049 | Magnolia Road | 1025 - 421p 805p -
-1151p 710p - 1050 | ar Paw Paw, W. Va. lv | 1022 - 418p 802p -
-1152p 710p - 1055 | lv Paw Paw, W. Va. ar | 1020 - 415p 800p -
-1155p 713p - 1058 | Keifer, Md. | 1018 - 413p 755p -
-1202 720p - 1105 | Picardy | 1015 - 410p 750p -
-1209 727p - 1112 | Old Town | 1010 - 400p 740p -
-1217 735p - 1120 | Spring Gap | 1000 - 350p 730p -
-1225 743p - 1128 | North Branch Jct. | 950 - 340p 725p -
-1230 755p - 1140 | ar Cumberland, Md. lv | 940 - 320p 715p -
-- 845p - 1245p | lv Cumberland, Md. ar | 920 - 305p 715p -
-- 935p - 135p | Keyser, W. Va. | 830 - 215p 625p -
-- 950p - 150p | Piedmont | 813 - 158p 615p -
-- 955p - 155p | ar Westernport, Md. lv | 810 - 155p 615p -
+1010p 520p 1145 905 | lv Martinsburg lv | 1210p 205p 555p 930p .
+1015p 525p 1150 910 | Pleasant View | 1205p 158p 550p 925p .
+- - - - | Cumbo Yards | - - - - .
+1025p 540p 1205p 925 | Hedgesville | 1154 145p 530p 916p .
+1030p 543p - - | North Mountain | - - - - .
+1035p 550p 1210p 930 | Tomahawk Road | 1152 140p 527p 912p .
+1040p 555p 1215p 935 | Johnsontown | 1148 135p 525p 910p .
+1045p 600p 1220p 940 | Pine Crest | 1144 132p 522p 905p .
+1047p 602p 1222p 942 | Spruce Pine Hollow | 1140 129p 519p 903p .
+1050p 608p 1228p 948 | Spohr's Cross Roads | 1135 124p 514p 858p .
+1052p 610p 1230p 950 | Shady Grove | 1133 121p 511p 855p .
+1057p 613p 1233p 953 | Ridersville | 1128 118p 508p 850p .
+1100p 618p 1238p 958 | ar Berkeley Springs lv | 1125 115p 505p 845p .
+1102p 620p 1240p 1000 | lv Berkeley Springs ar | 1122 112p 502p 845p .
+1110p 627p 1247p 1007 | Cacapon Mt. Top | 1115 105p 458p 840p .
+1115p 632p 1252p 1012 | Great Cacapon | 1105 1255p 448p 835p .
+1118p 635p . 1015 | Orleans Road Jct. | 1100 . 445p 832p .
+1123p 640p . 1020 | Reeder's Store | 1052 . 440p 828p .
+1125p 645p . 1025 | Cacapon Club | 1050 . 438p 825p .
+1138p 658p . 1038 | Largent | 1035 . 428p 815p .
+1145p 703p . 1045 | Sidling Mt. Top | 1030 . 425p 810p .
+1147p 705p . 1047 | Woodrow (Jct. Rts. 9 &51) | 1028 . 423p 807p .
+1149p 707p . 1049 | Magnolia Road | 1025 . 421p 805p .
+1151p 710p . 1050 | ar Paw Paw, W. Va. lv | 1022 . 418p 802p .
+1152p 710p . 1055 | lv Paw Paw, W. Va. ar | 1020 . 415p 800p .
+1155p 713p . 1058 | Keifer, Md. | 1018 . 413p 755p .
+1202 720p . 1105 | Picardy | 1015 . 410p 750p .
+1209 727p . 1112 | Old Town | 1010 . 400p 740p .
+1217 735p . 1120 | Spring Gap | 1000 . 350p 730p .
+1225 743p . 1128 | North Branch Jct. | 950 . 340p 725p .
+1230 755p . 1140 | ar Cumberland, Md. lv | 940 . 320p 715p .
+. 845p . 1245p | lv Cumberland, Md. ar | 920 . 305p 715p .
+. 935p . 135p | Keyser, W. Va. | 830 . 215p 625p .
+. 950p . 150p | Piedmont | 813 . 158p 615p .
+. 955p . 155p | ar Westernport, Md. lv | 810 . 155p 615p .
+[note] Table 7200: "◇—Daily except Sundays and Legal Holidays." is printed sideways in an empty column at the left.
 
-[table 7201] Celanese-Cumberland-Oldtown-Paw Paw
+[table 7201] CELANESE-CUMBERLAND-OLDTOWN-PAW PAW
+at: 0.50 0.11 0.96 0.35
 date: 1947-10-25
-clock: Eastern
 cols: - - - - - - - - - -
 days: Dly Dly Dly ExS Sun Dly Dly Dly Dly Dly
-705 - - 305p 305p 305p - - - 1110p | Celanese, Md. lv
-720 940 105p 320p 320p 320p 500p 735p 905p 1120p | Cumberland lv
+AM AM PM PM PM PM PM PM PM PM | ^
+705 . . 305p 305p 305p . . . 1110p | lv Celanese, Md.
+720 940 105p 320p 320p 320p 500p 735p 905p 1120p | lv Cumberland
 735 955 120p 335p 330p 330p 515p 745p 920p 1135p | North Branch
 - - - - - - 520p - - - | North Branch Jct.
 745 1005 130p 345p 340p 340p 530p 755p 930p 1145p | Spring Gap
 755 1015 140p 355p 350p 350p 540p 805p 955p 1155p | Oldtown
-800 1025 - - 400p 400p 550p 810p - 1205 | Picardy
-805 1028 - - 410p 410p 555p 815p - 1210 | Keifer, Md.
-810 1030 - - 415p 415p 600p 825p - 1215 | ar Paw Paw, W. Va.
+800 1025 . . 400p 400p 550p 810p . 1205 | Picardy
+805 1028 . . 410p 410p 555p 815p . 1210 | Keifer, Md.
+810 1030 . . 415p 415p 600p 825p . 1215 | ar Paw Paw, W. Va.
 ---
-- 1210p - - 550p - - 1005p - - | ar Martinsburg, W. Va.
+. 1210p . . 550p . . 1005p . . | ar Martinsburg, W. Va.
 ---
-- 330p - - 915p - - - - - | ar Washington, D.C.
+. 330p . . 915p . . . . . | ar Washington, D.C.
 
-[table 7201] Paw Paw-Oldtown-Cumberland-Celanese
+[table 7201] PAW PAW-OLDTOWN-CUMBERLAND-CELANESE
+at: 0.50 0.35 0.96 0.55
 date: 1947-10-25
-clock: Eastern
 cols: - - - - - - - -
 days: Dly Dly Dly Dly Dly Sun Dly Dly
-- - - - - - - - | lv Washington, D.C.
+AM AM AM PM PM PM PM PM | ^
+. . . . . . . . | lv Washington, D.C.
 ---
-- - 905 - - - 520p - | lv Martinsburg, W. Va.
+. . 905 . . . 520p . | lv Martinsburg, W. Va.
 ---
-- 810 1055 - - 420p 710p - | lv Paw Paw, W. Va.
-- 815 1100 - - 425p 715p - | Keifer, Md.
-- 825 1105 - - 435p 720p - | Picardy
+. 810 1055 . . 420p 710p . | lv Paw Paw, W. Va.
+. 815 1100 . . 425p 715p . | Keifer, Md.
+. 825 1105 . . 435p 720p . | Picardy
 545 835 1115 145p 355p 445p 727p 945p | Oldtown
 600 845 1125 200p 405p 455p 735p 1000p | Spring Gap
 - 850 - - - - - - | North Branch
 610 855 1130 215p 415p 505p 743p 1015p | North Branch Jct.
 630 910 1145 230p 430p 515p 800p 1030p | ar Cumberland
-645 - - 245p - - - 1045p | ar Celanese, Md.
+645 . . 245p . . . 1045p | ar Celanese, Md.
 
-[table 7202] Cumberland-Keyser, W. Va.-Oakland
+[table 7202] CUMBERLAND-KEYSER, W. VA.-OAKLAND
+at: 0.50 0.55 0.96 0.65
 date: 1948-02-25
-clock: Eastern
 cols: - - | - -
 days: Dly Dly | Dly Dly
+PM AM | ^ | PM PM
 250p 730 | lv Cumberland, Md. ar | 1245p 715p
 315p 755 | Rawlings | 1220p 650p
 335p 815 | McCoole, Md. | 1200p 630p
@@ -120,116 +130,125 @@ days: Dly Dly | Dly Dly
 445p 925 | Deer Park | 1045 530p
 500p 940 | ar Oakland, Md. lv | 1030 515p
 
-[table 7203] Shepherdstown-Martinsburg
+[table 7203] SHEPHERDSTOWN-MARTINSBURG
+at: 0.03 0.65 0.48 0.76
 date: 1947-10-25
-clock: Eastern
 cols: - - - - - - - - -
-days: X X Dly Dly Dly X Dly Dly Sat.
+days: X X Dly Dly Dly X Dly Dly Sat
 X = Daily except Saturday and Sunday.
-Sat. = Saturday only.
-615 720 820 1235p 200p 430p 540p 1030p 1100p | Shepherdstown, W. Va. lv
+Sat = Saturday only.
+AM AM AM PM PM PM PM PM PM | ^
+615 720 820 1235p 200p 430p 540p 1030p 1100p | lv Shepherdstown, W. Va.
 ↓ 735 ↓ ↓ ↓ ↓ ↓ ↓ ↓ | N.D. Baker Vets Hosp.
 627 ↓ 832 1247p 212p 442p 552p 1042p 1112p | Blairton
-633 745 838 1253p 218p 448p 558p 1048p 1118p | Martinsburg, W. Va. ar
+633 745 838 1253p 218p 448p 558p 1048p 1118p | ar Martinsburg, W. Va.
 
-[table 7203] Martinsburg-Shepherdstown
+[table 7203] MARTINSBURG-SHEPHERDSTOWN
+at: 0.50 0.65 0.96 0.76
 date: 1947-10-25
-clock: Eastern
 cols: - - - - - - - - -
-days: X Dly Dly Dly ExS X Dly A Sat.
+days: X Dly Dly Dly ExS X Dly A Sat
 X = Daily except Saturday and Sunday.
+Sat = Saturday only.
 A = Daily except Saturday.
-Sat. = Saturday only.
-700 745 1200p 130p 405p 445p 510p 1010p 1030p | Martinsburg, W. Va. lv
+AM AM PM PM PM PM PM PM PM | ^
+700 745 1200p 130p 405p 445p 510p 1010p 1030p | lv Martinsburg, W. Va.
 706 751 1206p 136p 411p ↓ 516p 1016p 1036p | Blairton
 ↓ ↓ ↓ ↓ ↓ 500p ↓ ↓ ↓ | N.D. Baker Vets. Hosp.
-718 803 1218p 148p 423p 515p 528p 1028p 1048p | Shepherdstown, W. Va. ar
+718 803 1218p 148p 423p 515p 528p 1028p 1048p | ar Shepherdstown, W. Va.
 
-[table 7204] Washington, D.C.-Leesburg-Martinsburg
+[table 7204] WASHINGTON, D.C.-LEESBURG-MARTINSBURG
+at: 0.03 0.76 0.44 0.94
 date: 1948-02-25
-clock: Eastern
 cols: - - - - - - - - - - - -
-days: Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly Dly Sat.
+days: Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly Dly Sat
 (1) = Via Capitol Greyhound Lines.
-Sat. = Saturday nights only.
-♠ (spade) = Direct connections for Baltimore & O. Cincinnatian west.
-- - - - 830 - 130p - - 700p - 1130p | Washington, D.C. {(1)} lv
-- - - - 938 - 237p - - 807p - 1234 | Leesburg, Va. {(1)} ar
+Sat = Saturday nights only.
+■ = Saturday only.
+* = Direct Norfolk and Western railroad connections for Roanoke, Va. and the south.
+♦ = Direct connections for Baltimore & O. Cincinnatian west.
+AM AM AM AM AM PM PM PM PM PM PM PM | ^
+. . . . 830 . 130p . . 700p . 1130p | lv Washington, D.C. (1)
+. . . . 938 . 237p . . 807p . 1234 | ar Leesburg, Va. (1)
 ---
-- - - - 940 - 240p - - 815p - 1235 | Leesburg, Va.
-- - - - 950 - 250p - - 820p - 1245 | Peonian Springs
-- - - - 1000 - 255p - - 825p - 100 | Hillsboro, Va.
-- - - - 1010 - 300p - - 830p - 105 | Va.-W. Va. State Line
-- - - - 1015 - 302p - - 832p - 107 | Ott's Store, W. Va.
-- - - - 1017 - 310p - - 840p - 115 | St. Andrew's Mission
-- - - - 1022 - 315p - - 845p - 120 | Bloomery
+. . . . 940 . 240p . . 815p . 1235 | Leesburg, Va.
+. . . . 950 . 250p . . 820p . 1245 | Peonian Springs
+. . . . 1000 . 255p . . 825p . 100 | Hillsboro, Va.
+. . . . 1010 . 300p . . 830p . 105 | Va.-W. Va. State Line
+. . . . 1015 . 302p . . 832p . 107 | Ott's Store, W. Va.
+. . . . 1017 . 310p . . 840p . 115 | St. Andrew's Mission
+. . . . 1022 . 315p . . 845p . 120 | Bloomery
 1210 550 830 935 1030 100p 325p 500p 700p 915p 1050p 125 | Charles Town
 1225 607 ↓ 945 1045 ↓ ↓ 512p ↓ 930p 1105p ↓ | Shenandoah Jct.
 1235 618 845 952 1055 115p 340p 530p 715p 940p 1120p 135 | Kearneysville
 ↓ 623 850 957 1100 120p ↓ ↓ ↓ 945p 1125p 140 | N.D. Baker Gen. Hosp.
-1255 634 905 ♠1015 1115 135p 400p 545p 730p 1000p 1135p 155 | Martinsburg, W. Va. ar
+1255 634 905 ♦1015 1115 135p 400p 545p 730p 1000p 1135p 155 | ar Martinsburg, W. Va.
 
-[table 7204] Martinsburg-Leesburg-Washington, D.C.
+[table 7204] MARTINSBURG-LEESBURG-WASHINGTON, D.C.
+at: 0.44 0.76 0.96 0.94
 date: 1948-02-25
-clock: Eastern
 cols: - - - - - - - - - - -
-days: Dly ◇ Dly Dly Dly Dly Dly Dly Dly Dly Sat.
+days: Dly ◇ Dly Dly Dly Dly Dly Dly Dly Dly Sat
 (1) = Via Capitol Greyhound Lines.
-Sat. = Saturday nights only.
-500 640 730 905 1200p 1230p 400p 600p 630p 1130p 1015p | Martinsburg, W. Va. lv
+Sat = Saturday nights only.
+■ = Saturday only.
+* = Direct Norfolk and Western railroad connections for Roanoke, Va. and the south.
+♦ = Direct connections for Baltimore & O. Cincinnatian west.
+AM AM AM AM PM PM PM PM PM PM PM | ^
+500 640 730 905 1200p 1230p 400p 600p 630p 1130p 1015p | lv Martinsburg, W. Va.
 515 655 755 915 1215p 1240p 415p 615p 640p 1145p 1030p | N.D. Baker Gen. Hosp.
 520 700 800 920 1220p 1245p 420p 620p 645p 1150p 1035p | Kearneysville
 ↓ 710 808 ↓ ↓ 1255p 425p 632p ↓ ↓ ↓ | Shenandoah Jct.
 535 730 825 930 1235p 110p 450p 655p 705p 1205 1050p | Charles Town
-- 735 - - - 115p - - 715p - 1100p | Bloomery
-- 738 - - - 118p - - 718p - 1105p | St. Andrew's Mission
-- 740 - - - 120p - - 720p - 1110p | Ott's Store, W. Va.
-- 745 - - - 124p - - 724p - 1115p | W. Va.-Va. State Line
-- 755 - - - 135p - - 730p - 1125p | Hillsboro
-- 805 - - - 150p - - 745p - 1145p | Peonian Springs
-- 815 - - - 200p - - 755p - 1150p | Leesburg, Va. ar
+. 735 . . . 115p . . 715p . 1100p | Bloomery
+. 738 . . . 118p . . 718p . 1105p | St. Andrew's Mission
+. 740 . . . 120p . . 720p . 1110p | Ott's Store, W. Va.
+. 745 . . . 124p . . 724p . 1115p | W. Va.-Va. State Line
+. 755 . . . 135p . . 730p . 1125p | Hillsboro
+. 805 . . . 150p . . 745p . 1145p | Peonian Springs
+. 815 . . . 200p . . 755p . 1150p | ar Leesburg, Va.
 ---
-- 840 - - - 215p - - 800p - 1153p | Leesburg, Va. {(1)} lv
-- 950 - - - 330p - - 915p - 105 | Washington, D.C. {(1)} ar
-[note] Also explained beside table 7204: ■ = Saturday only. * = Direct Norfolk and Western railroad connections for Roanoke, Va. and the south.
+. 840 . . . 215p . . 800p . 1153p | lv Leesburg, Va. (1)
+. 950 . . . 330p . . 915p . 105 | ar Washington, D.C. (1)
 
-[table 7205] Cumberland-Keyser-Piedmont-Westernport
+[table 7205] CUMBERLAND-KEYSER-PIEDMONT-WESTERNPORT
+at: 0.03 0.64 0.48 0.69
 date: 1947-10-25
-clock: Eastern
 cols: - - - - - - - - - - - - - - -
 days: Dly Dly ExS ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
-note #14 = Express
-540 650 730 915 1050 1245p 250p 350p - - 515p 715p 845p 1000p 1115p | Cumberland lv
-552 702 742 927 1102 1257p 302p 402p - - 527p 727p 857p - 1127p | Bowling Green
+note #14 rows Bowling Green to Dawson = Express
+AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM | ^
+540 650 730 915 1050 1245p 250p 350p . . 515p 715p 845p 1000p 1115p | lv Cumberland
+552 702 742 927 1102 1257p 302p 402p . . 527p 727p 857p - 1127p | Bowling Green
 555 705 745 930 1105 100p 310p 410p 410p 505p 530p 730p 900p - 1130p | Celanese
 600 710 750 935 1110 105p 315p 415p 412p 510p 535p 735p 905p - 1135p | Cresaptown
 605 715 755 940 1115 110p 320p 420p 420p 515p 540p 740p 910p - 1140p | Rawlings
 615 725 805 950 1125 120p 330p 430p 430p 525p 550p 750p 920p - 1147p | Dawson
-630 h740 820 1005 a1140 ♠135p 345p ¶445p 445p 535p 605p ♠805p ■♠930p b1042p 1155p | Keyser
-643 753 - 1018 - - 403p 458p 500p 550p 618p - - 1057p 1208 | Piedmont
-645 755 - 1020 1152 148p 405p 500p 503p 553p 620p 818p 948p 1100p 1210 | Westernport ar
+630 h740 820 1005 a1140 ♦135p 345p ♟445p 445p 535p 605p ♦805p ■♦930p b1042p 1155p | Keyser
+643 753 . 1018 - - 403p 458p 500p 550p 618p - - 1057p 1208 | Piedmont
+645 755 . 1020 1152 148p 405p 500p 503p 553p 620p 818p 948p 1100p 1210 | ar Westernport
 
-[table 7205] Westernport-Piedmont-Keyser-Cumberland
+[table 7205] WESTERNPORT-PIEDMONT-KEYSER-CUMBERLAND
+at: 0.50 0.64 0.96 0.69
 date: 1947-10-25
-clock: Eastern
 cols: - - - - - - - - - - - - - -
 days: Dly ExS Dly Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly
-⁑550 615 655 810 ♠1025 1200p 155p ⁑405p 510p ♠625p 825p 955p ⁑1100p 1210 | Westernport, Md. lv
+AM AM AM AM AM PM PM PM PM PM PM PM PM AM | ^
+‡550 615 655 810 ♦1025 1200p 155p ‡405p 510p ♦625p 825p 955p ‡1100p 1210 | lv Westernport, Md.
 - 617 657 812 1027 1202p 157p 407p 512p 627p 827p 957p 1102p 1212 | Piedmont
 550 635 715 830 1045 1220p 210p 425p c530p 645p 845p 1010p d1118p 1225 | Keyser
 610 648 720 840 1055 1230p 220p 435p - 655p 855p 1020p 1128p 1235 | Dawson
 620 655 730 850 1105 1240p 230p 445p 600p 705p 905p 1030p 1135p 1245 | Rawlings
 630 705 735 900 1115 1250p 240p 455p 610p 715p 915p 1040p 1145p 1255 | Cresaptown
 632 715 740 902 1117 1252p 242p 457p 612p 715p 917p 1042p 1147p 1257 | Celanese
-642 - - 905 1120 1255p 245p 500p 618p 720p 920p 1045p 1155p 100 | Bowling Green
-645 - 755 920 1135 110p 300p 515p 620p 735p 935p 1100p 1200 115 | Cumberland, Md. ar
+642 . - 905 1120 1255p 245p 500p 618p 720p 920p 1045p 1155p 100 | Bowling Green
+645 . 755 920 1135 110p 300p 515p 620p 735p 935p 1100p 1200 115 | ar Cumberland, Md.
 
-[table 7206] Martinsburg-Newton D. Baker Veterans Hospital
+[table 7206] MARTINSBURG-NEWTON D. BAKER VETERANS HOSPITAL
+at: 0.03 0.69 0.96 0.73
 date: 1947-10-25
-clock: Eastern
 cols: - - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - -
 days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM PM PM PM PM PM PM AM AM AM AM AM | ^ | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM
 1130p 1015p 800p 630p 600p 445p 430p 400p 200p 1230p 1200p 1030 845 730 645 550 | lv Martinsburg ar | 1255 634 745 905 1012 1030 1115 135p 410p 515p 535p 735p 830p 955p 1130p
-1140p 1025p 810p 640p 610p 455p 445p 410p ‡215p 1240p 1210p 1045 855 ‡745 655 600 | ar Newton D. Baker Veterans Hospital lv | 1240 623 ‡735 850 957 1015 1100 120p 350p 500p 520p 720p 815p 940p 1120p
-
-[note] See Preceding Page for Additional Metropolitan Trailways Service.
+1140p 1025p 810p 640p 610p 455p 445p 410p ⁑215p 1240p 1210p 1045 855 ⁑745 655 600 | ar Newton D. Baker Veterans Hospital lv | 1240 623 ⁑735 850 957 1015 1100 120p 350p 500p 520p 720p 815p 940p 1120p

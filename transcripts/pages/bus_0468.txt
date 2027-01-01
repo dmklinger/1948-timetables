@@ -1,299 +1,528 @@
+format: 2
 page: bus_0468
 printed: 464
 kind: timetable
 company: International Railway Co.
-company: DeCamp Bus Lines
-text: Tables 2420-2423 / Buffalo-Niagara Falls / Buffalo-Fort Niagara Via Niagara Falls
+text: BUFFALO-NIAGARA FALLS. Buffalo-Fort Niagara Via Niagara Falls
+text: John W. Van Allen, Trustee; Henry W. Keitzel, Trustee. Acting Passenger Traffic Mgr.: Herbert L. Du Bois, 43 Court St., Buffalo 2, N.Y.
+text: Tables 2420-2423
 
-[note] International Railway Co., heading of tables 2420 and 2421: 2-3-48, Eastern Daylight Saving Time.
-[note] DeCamp Bus Lines, heading of tables 2422 and 2423: 5-11-48, Eastern Standard Time.
-[note] In all tables of this page every figure is the departure of another bus; no running times and no arrivals are printed. The lists of departures stand in the order of the print, from the top of each column; the empty lines between figures have no meaning and are left out.
+[note] Table 2420 Buffalo-Niagara Falls: Two routes from foot of Main Street, Buffalo to New York State Niagara Reservation. Buffalo terminus at B. & O.-D. L. & W. Terminal and lake boat docks, passing L. V. R.R.-Erie Depot, Greyhound Terminal, downtown business and hotel district. Close to N. Y. C. Terrace Station with convenient connections to Central Terminal. Delaware-River Road Route (R) through Kenmore, Tonawanda and North Tonawanda to Niagara Falls, passing N.Y.C. Station and hotel and business district to I. R. C. Terminal, Riverway, a few steps from the Falls. Boulevard route (B-N) serves University of Buffalo, Wurlitzer and Bell Aircraft plants.
+[note] Fare 60c one way — 85c round trip. Free transfers to and from local bus and streetcar routes in Buffalo and Niagara Falls.
+[note] The same description is printed again below table 2421 under the head BUFFALO—NIAGARA FALLS, there with "Boulevard route (B-M)".
 
-[table 2420] Buffalo-Niagara Falls: To Buffalo
+[table 2420 departures] To Buffalo: All buses leave foot of Main Street
+at: 0.04 0.28 0.27 0.75
 date: 1948-02-03
-clock: Eastern Daylight Saving Time
-company: International Railway Co.
-cols: R B-N R B-N R B-N |
-days: Weekdays_except_Saturdays Weekdays_except_Saturdays Saturdays Saturdays Sundays_and_Holidays Sundays_and_Holidays
-R = Delaware-River Road Route, through Kenmore, Tonawanda and North Tonawanda to Niagara Falls, passing N.Y.C. Station and hotel and business district to I.R.C. Terminal, Riverway, a few steps from the Falls
-B-N = Boulevard route, serves University of Buffalo, Wurlitzer and Bell Aircraft plants
-♠ (drop-shaped blob with a stem on top) = From Bell-Niagara Falls Plant
-⁑ (two blobs one above the other, joined) = From Wurlitzer
-= All buses leave foot of Main Street
-550 650 550 650 600 830 | lv foot of Main Street
-615 ⁑710 630 725 730 1030 | lv foot of Main Street
-635 725 710 830 900 1230p | lv foot of Main Street
-710 830 740 930 930 130p | lv foot of Main Street
-740 930 755 1245p 1000 330p | lv foot of Main Street
-755 1130 815 145p 1100 430p | lv foot of Main Street
-815 1230p 900 345p 1130 530p | lv foot of Main Street
-900 230p 1000 425p 1200p 630p | lv foot of Main Street
-1000 ⁑410p 1030 500p 1220p 730p | lv foot of Main Street
-1030 435p 1100 645p 1240p 950p | lv foot of Main Street
-1100 ♠445p 1130 945p 100p 1240 | lv foot of Main Street
-1200 ♠510p 1200p 100 120p - | lv foot of Main Street
-100p 530p 1230p - 140p - | lv foot of Main Street
-130p 630p 100p - 200p - | lv foot of Main Street
-200p 1130p 130p - 220p - | lv foot of Main Street
-300p ♠110 200p - 240p - | lv foot of Main Street
-330p - 230p - 300p - | lv foot of Main Street
-345p - 300p - 320p - | lv foot of Main Street
-400p - 330p - 340p - | lv foot of Main Street
-415p - 400p - 400p - | lv foot of Main Street
-440p - 430p - 420p - | lv foot of Main Street
-500p - 445p - 440p - | lv foot of Main Street
-515p - 500p - 500p - | lv foot of Main Street
-545p - 530p - 520p - | lv foot of Main Street
-615p - 605p - 540p - | lv foot of Main Street
-645p - 630p - 600p - | lv foot of Main Street
-700p - 700p - 620p - | lv foot of Main Street
-735p - 730p - 640p - | lv foot of Main Street
-800p - 800p - 700p - | lv foot of Main Street
-830p - 830p - 720p - | lv foot of Main Street
-900p - 900p - 740p - | lv foot of Main Street
-930p - 930p - 800p - | lv foot of Main Street
-1000p - 1000p - 820p - | lv foot of Main Street
-1030p - 1030p - 840p - | lv foot of Main Street
-1100p - 1100p - 900p - | lv foot of Main Street
-1200 - 1130p - 920p - | lv foot of Main Street
-1230 - 1200 - 940p - | lv foot of Main Street
-100 - 1230 - 1000p - | lv foot of Main Street
-- - 130 - 1030p - | lv foot of Main Street
-- - - - 1100p - | lv foot of Main Street
-- - - - 1130p - | lv foot of Main Street
-- - - - 1200 - | lv foot of Main Street
-- - - - 100 - | lv foot of Main Street
+clock: Eastern Daylight Saving
+note #1,#3,#5 = R (Delaware-River Road Route)
+note #2,#4,#6 = B-N (Boulevard route)
+cols: R B-N R@2 B-N@2 R@3 B-N@3
+days: ExSat ExSat Sat Sat SuHol SuHol
+note #1,#2 = Weekdays except Saturdays
+note #3,#4 = Saturdays
+note #5,#6 = Sundays and Holidays
+note #1,#2,#3,#4,#5,#6 = The heading of the direction is "To Buffalo. All buses leave foot of Main Street" as printed.
+♦ = From Bell-Niagara Falls Plant.
+‡ = From Wurlitzer.
+[note] Table 2420 headings are as printed: "To Buffalo, All buses leave foot of Main Street" and "To Niagara Falls, All buses leave I.R.C. Term., Riverway". The description puts the foot of Main Street in Buffalo and the I.R.C. Terminal in Niagara Falls, so the words "To ..." may be exchanged.
+AM AM AM AM AM AM | lv foot of Main Street
+550 . 550 . 600 . | lv foot of Main Street
+615 . . . 730 . | lv foot of Main Street
+635 650 630 650 . 830 | lv foot of Main Street
+710 ‡710 710 . 900 . | lv foot of Main Street
+740 725 740 725 930 . | lv foot of Main Street
+755 . 755 . 1000 . | lv foot of Main Street
+815 830 815 830 . 1030 | lv foot of Main Street
+900 930 900 . 1100 . | lv foot of Main Street
+1000 . 1000 930 1130 . | lv foot of Main Street
+1030 . 1030 . 1200p . | lv foot of Main Street
+1100 1130 1100 . . . | lv foot of Main Street
+1200 . 1130 . PM PM | lv foot of Main Street
+. . 1200p . 1220p . | lv foot of Main Street
+PM PM PM PM . 1230p | lv foot of Main Street
+. 1230p 1230p . 1240p . | lv foot of Main Street
+. . . 1245p 100p . | lv foot of Main Street
+100p . 100p . 120p . | lv foot of Main Street
+130p . 130p . . 130p | lv foot of Main Street
+. . . 145p 140p . | lv foot of Main Street
+200p . 200p . 200p . | lv foot of Main Street
+. 230p 230p . 220p . | lv foot of Main Street
+300p . . . 240p . | lv foot of Main Street
+330p . 300p . 300p . | lv foot of Main Street
+345p . 330p . 320p . | lv foot of Main Street
+400p ‡410p . 345p . 330p | lv foot of Main Street
+415p . 400p . 340p . | lv foot of Main Street
+. 435p 430p 425p 400p . | lv foot of Main Street
+440p ♦445p 445p . 420p . | lv foot of Main Street
+. . 500p 500p . 430p | lv foot of Main Street
+500p . 530p . 440p . | lv foot of Main Street
+515p ♦510p . . 500p . | lv foot of Main Street
+545p 530p 605p . 520p . | lv foot of Main Street
+615p . 630p . . 530p | lv foot of Main Street
+645p 630p . 645p 540p . | lv foot of Main Street
+700p . 700p . 600p . | lv foot of Main Street
+735p . 730p . 620p . | lv foot of Main Street
+. . . . . 630p | lv foot of Main Street
+800p . 800p . 640p . | lv foot of Main Street
+830p . 830p . 700p . | lv foot of Main Street
+. . . . 720p 730p | lv foot of Main Street
+900p . 900p . 740p . | lv foot of Main Street
+930p . 930p . 800p . | lv foot of Main Street
+. . . 945p 820p . | lv foot of Main Street
+1000p . 1000p . 840p . | lv foot of Main Street
+1030p . 1030p . 900p . | lv foot of Main Street
+1100p . 1100p . 920p . | lv foot of Main Street
+. 1130p 1130p . 940p 950p | lv foot of Main Street
+1200 . 1200 . 1000p . | lv foot of Main Street
+AM AM AM AM 1030p . | lv foot of Main Street
+1230 . 1230 . 1100p . | lv foot of Main Street
+100 ♦110 . 100 1130p . | lv foot of Main Street
+. . 130 . AM . | lv foot of Main Street
+. . . . 1200 AM | lv foot of Main Street
+. . . . 100 1240 | lv foot of Main Street
 
-[note] MISPRINT? Table 2420, To Buffalo, weekdays except Saturdays, route R: the 12 00 at the foot of the AM block (between 11 00 AM and 1 00 PM) is printed in light type; noon is meant (the Saturday and Sunday columns have it bold).
-[note] MISPRINT? Table 2420: under "To Buffalo" is printed "All buses leave foot of Main Street", under "To Niagara Falls" "All buses leave I.R.C. Term., Riverway"; but foot of Main Street is the terminus in Buffalo and the I.R.C. Terminal, Riverway that in Niagara Falls (text above the table). Either the two headings or the two lines below them are exchanged. The signs (to Buffalo: from Wurlitzer, from Bell plant; to Niagara Falls: to Wurlitzer, to Bell plant) agree with the headings.
-[note] Table 2420: the dark bars in the middle of 4 30 PM (To Buffalo, Sundays B-N) and of 10 00, 10 30, 10 50 AM (To Niagara Falls, Sundays R) are printed spacing material, not a sign.
-
-[table 2420] Buffalo-Niagara Falls: To Niagara Falls
+[table 2420 departures] To Niagara Falls: All buses leave I.R.C. Term., Riverway
+at: 0.27 0.28 0.50 0.75
 date: 1948-02-03
-clock: Eastern Daylight Saving Time
-company: International Railway Co.
-cols: R B-N R B-N R B-N |
-days: Weekdays_except_Saturdays Weekdays_except_Saturdays Saturdays Saturdays Sundays_and_Holidays Sundays_and_Holidays
-R = Delaware-River Road Route, through Kenmore, Tonawanda and North Tonawanda
-B-N = Boulevard route, serves University of Buffalo, Wurlitzer and Bell Aircraft plants
-x = Express Route
-♠ (drop-shaped blob with a stem on top) = To Bell-Niagara Falls Plant
-⁑ (two blobs one above the other, joined) = To Wurlitzer
-= All buses leave I.R.C. Term., Riverway
-540 ⁑625 540 645 600 900 | lv I.R.C. Terminal, Riverway
-600 645 610 830 730 1100 | lv I.R.C. Terminal, Riverway
-615 745 630 1115 830 1200p | lv I.R.C. Terminal, Riverway
-630 830 655 1215p 930 200p | lv I.R.C. Terminal, Riverway
-655 1100 720 215p 1000 300p | lv I.R.C. Terminal, Riverway
-720 100p 800 315p 1030 500p | lv I.R.C. Terminal, Riverway
-800 215p x840 515p 1050 600p | lv I.R.C. Terminal, Riverway
-x840 315p 900 605p 1110 815p | lv I.R.C. Terminal, Riverway
-900 410p 930 815p 1130 1115p | lv I.R.C. Terminal, Riverway
-930 505p 1000 1130p 1150 - | lv I.R.C. Terminal, Riverway
-1030 605p 1030 - 1210p - | lv I.R.C. Terminal, Riverway
-1130 800p 1100 - 1230p - | lv I.R.C. Terminal, Riverway
-1200p 1100p 1130 - 1250p - | lv I.R.C. Terminal, Riverway
-1230p ♠1200 1200p - 110p - | lv I.R.C. Terminal, Riverway
-130p - 1230p - 130p - | lv I.R.C. Terminal, Riverway
-200p - 100p - 150p - | lv I.R.C. Terminal, Riverway
-230p - 130p - 210p - | lv I.R.C. Terminal, Riverway
-300p - 200p - 230p - | lv I.R.C. Terminal, Riverway
-330p - 230p - 250p - | lv I.R.C. Terminal, Riverway
-345p - 300p - 310p - | lv I.R.C. Terminal, Riverway
-400p - 330p - 330p - | lv I.R.C. Terminal, Riverway
-415p - 400p - 350p - | lv I.R.C. Terminal, Riverway
-430p - 420p - 410p - | lv I.R.C. Terminal, Riverway
-445p - 440p - 430p - | lv I.R.C. Terminal, Riverway
-455p - 500p - 450p - | lv I.R.C. Terminal, Riverway
-515p - 530p - 510p - | lv I.R.C. Terminal, Riverway
-530p - 600p - 530p - | lv I.R.C. Terminal, Riverway
-550p - 630p - 550p - | lv I.R.C. Terminal, Riverway
-625p - 700p - 610p - | lv I.R.C. Terminal, Riverway
-700p - 730p - 630p - | lv I.R.C. Terminal, Riverway
-730p - 800p - 650p - | lv I.R.C. Terminal, Riverway
-830p - 830p - 710p - | lv I.R.C. Terminal, Riverway
-900p - 900p - 730p - | lv I.R.C. Terminal, Riverway
-930p - 930p - 745p - | lv I.R.C. Terminal, Riverway
-1000p - 1000p - 800p - | lv I.R.C. Terminal, Riverway
-1030p - 1030p - 830p - | lv I.R.C. Terminal, Riverway
-1130p - 1100p - 900p - | lv I.R.C. Terminal, Riverway
-1230 - 1130p - 930p - | lv I.R.C. Terminal, Riverway
-- - 1200 - 1000p - | lv I.R.C. Terminal, Riverway
-- - 1230 - 1030p - | lv I.R.C. Terminal, Riverway
-- - 130 - 1100p - | lv I.R.C. Terminal, Riverway
-- - - - 1130p - | lv I.R.C. Terminal, Riverway
-- - - - 1230 - | lv I.R.C. Terminal, Riverway
-- - - - 100 - | lv I.R.C. Terminal, Riverway
-- - - - 130 - | lv I.R.C. Terminal, Riverway
+clock: Eastern Daylight Saving
+note #1,#3,#5 = R (Delaware-River Road Route)
+note #2,#4,#6 = B-N (Boulevard route)
+cols: R B-N R@2 B-N@2 R@3 B-N@3
+days: ExSat ExSat Sat Sat SuHol SuHol
+note #1,#2 = Weekdays except Saturdays
+note #3,#4 = Saturdays
+note #5,#6 = Sundays and Holidays
+note #1,#2,#3,#4,#5,#6 = The heading of the direction is "To Niagara Falls. All buses leave I.R.C. Term., Riverway" as printed.
+x = Express Route.
+♦ = To Bell-Niagara Falls Plant.
+‡ = To Wurlitzer
+AM AM AM AM AM AM | lv I.R.C. Term., Riverway
+540 . 540 . 600 . | lv I.R.C. Term., Riverway
+600 ‡625 . . 730 . | lv I.R.C. Term., Riverway
+615 . 610 . 830 . | lv I.R.C. Term., Riverway
+630 645 630 . . 900 | lv I.R.C. Term., Riverway
+655 . 655 645 930 . | lv I.R.C. Term., Riverway
+720 745 720 . 1000 . | lv I.R.C. Term., Riverway
+. . . . 1030 . | lv I.R.C. Term., Riverway
+800 . 800 . 1050 . | lv I.R.C. Term., Riverway
+x840 830 x840 830 . 1100 | lv I.R.C. Term., Riverway
+900 . 900 . 1110 . | lv I.R.C. Term., Riverway
+930 . 930 . 1130 . | lv I.R.C. Term., Riverway
+1030 . 1000 . 1150 PM | lv I.R.C. Term., Riverway
+1130 1100 1030 . . 1200p | lv I.R.C. Term., Riverway
+1200p . 1100 1115 . . | lv I.R.C. Term., Riverway
+. . . . PM . | lv I.R.C. Term., Riverway
+. . 1130 . 1210p . | lv I.R.C. Term., Riverway
+. . 1200p . 1230p . | lv I.R.C. Term., Riverway
+PM PM PM PM 1250p . | lv I.R.C. Term., Riverway
+1230p . . 1215p 110p . | lv I.R.C. Term., Riverway
+. 100p 1230p . 130p . | lv I.R.C. Term., Riverway
+130p . 100p . 150p . | lv I.R.C. Term., Riverway
+200p . . . . 200p | lv I.R.C. Term., Riverway
+. 215p 130p . 210p . | lv I.R.C. Term., Riverway
+230p . 200p . 230p . | lv I.R.C. Term., Riverway
+300p . . 215p 250p . | lv I.R.C. Term., Riverway
+. 315p 230p . . 300p | lv I.R.C. Term., Riverway
+330p . 300p . 310p . | lv I.R.C. Term., Riverway
+345p . . 315p 330p . | lv I.R.C. Term., Riverway
+400p . 330p . 350p . | lv I.R.C. Term., Riverway
+. 410p 400p . 410p . | lv I.R.C. Term., Riverway
+415p . 420p . 430p . | lv I.R.C. Term., Riverway
+430p . 440p . 450p . | lv I.R.C. Term., Riverway
+445p . 500p . 510p 500p | lv I.R.C. Term., Riverway
+455p 505p . 515p 530p . | lv I.R.C. Term., Riverway
+515p . 530p . 550p . | lv I.R.C. Term., Riverway
+530p . 600p . . 600p | lv I.R.C. Term., Riverway
+550p . . 605p 610p . | lv I.R.C. Term., Riverway
+. 605p 630p . 630p . | lv I.R.C. Term., Riverway
+625p . 700p . 650p . | lv I.R.C. Term., Riverway
+700p . . . 710p . | lv I.R.C. Term., Riverway
+. . . . 730p . | lv I.R.C. Term., Riverway
+730p . 730p . 745p 815p | lv I.R.C. Term., Riverway
+. 800p 800p 815p 800p . | lv I.R.C. Term., Riverway
+830p . 830p . 830p . | lv I.R.C. Term., Riverway
+900p . 900p . 900p . | lv I.R.C. Term., Riverway
+930p . 930p . 930p . | lv I.R.C. Term., Riverway
+1000p . 1000p . 1000p . | lv I.R.C. Term., Riverway
+1030p . 1030p . 1030p . | lv I.R.C. Term., Riverway
+. 1100p 1100p . 1100p 1115p | lv I.R.C. Term., Riverway
+1130p AM 1130p 1130p 1130p . | lv I.R.C. Term., Riverway
+AM ♦1200 1200 . AM . | lv I.R.C. Term., Riverway
+1230 . AM . 1230 . | lv I.R.C. Term., Riverway
+. . 1230 . 100 . | lv I.R.C. Term., Riverway
+. . 130 . 130 . | lv I.R.C. Term., Riverway
 
-[note] Table 2420, Buffalo-Niagara Falls: Two routes from foot of Main Street, Buffalo to New York State Niagara Reservation. Buffalo terminus at B. & O.-D. L. & W. Terminal and lake boat docks, passing L. V. R.R.-Erie Depot, Greyhound Terminal, downtown business and hotel district. Close to N. Y. C. Terrace Station with convenient connections to Central Terminal. Delaware-River Road Route (R) through Kenmore, Tonawanda and North Tonawanda to Niagara Falls, passing N.Y.C. Station and hotel and business district to I. R. C. Terminal, Riverway, a few steps from the Falls. Boulevard route (B-N) serves University of Buffalo, Wurlitzer and Bell Aircraft plants. Fare 60c one way - 85c round trip. Free transfers to and from local bus and streetcar routes in Buffalo and Niagara Falls.
-[note] The same text is printed a second time below table 2421, there with "Boulevard route (B-M)" - MISPRINT? for B-N.
-[fares] Buffalo-Niagara Falls (table 2420)
-one way | 60c
-round trip | 85c
+[note] Table 2421 Niagara Falls-Fort Niagara Bus Service via Lewiston, Youngstown. Buses leave I R C Terminal, Niagara Falls and operate along top of Niagara Gorge, past Devil's Hole, Niagara University, Lewiston Heights, Lewiston, Stella Niagara, Youngstown to Fort Niagara— Distance 14 miles. Beautiful ride to Historic Old Fort Niagara.
 
-[table 2421] Niagara Falls-Fort Niagara Bus Service, Via Lewiston, Youngstown: To Ft. Niagara
+[table 2421 departures] Niagara Falls-Fort Niagara Bus Service: To Ft. Niagara
+at: 0.51 0.43 0.72 0.65
 date: 1948-02-03
-clock: Eastern Daylight Saving Time
-company: International Railway Co.
-cols: - - - - |
-days: Weekdays_&_Sat. Weekdays_&_Sat. Sunday_&_Hol. Sunday_&_Hol.
-note #2 = continues column 1 (one list printed in two columns)
-note #4 = continues column 3 (one list printed in two columns)
-k = ? not explained (table 2422 on the same page, another company, has k = Saturday only)
-♠ (drop-shaped blob with a stem on top) = ? not explained (table 2422 has it = Daily except Saturday and Sunday; table 2420 = To/From Bell-Niagara Falls Plant)
-550 440p 900 815p | lv I.R.C. Terminal, Niagara Falls
-650 530p 1100 1000p | lv I.R.C. Terminal, Niagara Falls
-830 630p 1215p 1150p | lv I.R.C. Terminal, Niagara Falls
-1015 815p 215p - | lv I.R.C. Terminal, Niagara Falls
-1215p 1000p 415p - | lv I.R.C. Terminal, Niagara Falls
-k115p 1150p 515p - | lv I.R.C. Terminal, Niagara Falls
-♠200p - 630p - | lv I.R.C. Terminal, Niagara Falls
-k230p - - - | lv I.R.C. Terminal, Niagara Falls
-♠305p - - - | lv I.R.C. Terminal, Niagara Falls
-345p - - - | lv I.R.C. Terminal, Niagara Falls
+clock: Eastern Daylight Saving
+cols: - - - -
+days: ExSu ExSu SuHol SuHol
+note #1,#2 = Weekdays & Sat.
+note #3,#4 = Sunday & Hol.
+k = ? not explained
+♦ = ? not explained
+AM PM AM PM | lv I.R.C. Term.
+550 440p 900 815p | lv I.R.C. Term.
+650 530p 1100 1000p | lv I.R.C. Term.
+830 630p PM 1150p | lv I.R.C. Term.
+1015 815p 1215p . | lv I.R.C. Term.
+PM 1000p 215p . | lv I.R.C. Term.
+1215p 1150p 415p . | lv I.R.C. Term.
+k115p . 515p . | lv I.R.C. Term.
+♦200p . 630p . | lv I.R.C. Term.
+k230p . . . | lv I.R.C. Term.
+♦305p . . . | lv I.R.C. Term.
+345p . . . | lv I.R.C. Term.
 
-[table 2421] Niagara Falls-Fort Niagara Bus Service, Via Lewiston, Youngstown: To Niagara Falls
+[table 2421 departures] Niagara Falls-Fort Niagara Bus Service: To Niagara Falls
+at: 0.73 0.43 0.95 0.65
 date: 1948-02-03
-clock: Eastern Daylight Saving Time
-company: International Railway Co.
-cols: - - - - |
-days: Weekdays_&_Sat. Weekdays_&_Sat. Sunday_&_Hol. Sunday_&_Hol.
-note #2 = continues column 1 (one list printed in two columns)
-note #4 = continues column 3 (one list printed in two columns)
-k = ? not explained (as above)
-♠ (drop-shaped blob with a stem on top) = ? not explained (as above)
+clock: Eastern Daylight Saving
+cols: - - - -
+days: ExSu ExSu SuHol SuHol
+note #1,#2 = Weekdays & Sat.
+note #3,#4 = Sunday & Hol.
+k = ? not explained
+♦ = ? not explained
+AM PM AM PM | lv Ft. Niagara
 635 530p 1000 1050p | lv Ft. Niagara
-740 620p 1200p 1235 | lv Ft. Niagara
-915 720p 110p - | lv Ft. Niagara
-1105 905p 310p - | lv Ft. Niagara
-105p 1050p 510p - | lv Ft. Niagara
-k205p 1235 610p - | lv Ft. Niagara
-♠250p - 720p - | lv Ft. Niagara
-k320p - 905p - | lv Ft. Niagara
-♠350p - - - | lv Ft. Niagara
-440p - - - | lv Ft. Niagara
+740 620p PM AM | lv Ft. Niagara
+915 720p 1200p 1235 | lv Ft. Niagara
+1105 905p 110p . | lv Ft. Niagara
+PM 1050p 310p . | lv Ft. Niagara
+105p AM 510p . | lv Ft. Niagara
+k205p 1235 610p . | lv Ft. Niagara
+♦250p . 720p . | lv Ft. Niagara
+k320p . 905p . | lv Ft. Niagara
+♦350p . . . | lv Ft. Niagara
+440p . . . | lv Ft. Niagara
 
-[note] Table 2421: Buses leave I R C Terminal, Niagara Falls and operate along top of Niagara Gorge, past Devil's Hole, Niagara University, Lewiston Heights, Lewiston, Stella Niagara, Youngstown to Fort Niagara-Distance 14 miles. Beautiful ride to Historic Old Fort Niagara.
+[note] DeCamp Bus Lines, Stuart DeCamp, Traffic Manager, Livingston, N.J. 5-11-48. Eastern Standard Time. Table 2422: ‡New York-Arlington-North Newark-Belleville-Bloomfield-Montclair-Upper Montclair-Verona-Caldwell-Lake Hiawatha.
+[note] Table 2422 is printed as sentences "Buses leave ‡New York for ... a.m.; ... p.m.; ... a.m."; each sentence is given below as a list of departures.
+[note] Phone Bryant 9-3800 (Midtown Bus Terminal).
 
-[table 2422] New York-Arlington-North Newark-Belleville-Bloomfield-Montclair-Upper Montclair-Verona-Caldwell-Lake Hiawatha
+[table 2422 departures] New York to Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+at: 0.51 0.61 0.96 0.90
 date: 1948-05-11
-clock: Eastern Standard Time
 company: DeCamp Bus Lines
-cols: - - - - - |
-note #1 = Buses leave New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
-note #2 = Buses leave New York for Upper Montclair, Soho Hospital and Montclair
-note #3 = Buses leave New York for North Newark
-note #4 = Buses leave New York for Caldwell and Verona
-note #5 = Buses leave New York for Lake Hiawatha
-† = Daily except Sunday
-k = Saturday only
-* = Daily
-○ = Saturday and Sunday
-♠ (drop-shaped blob with a stem on top) = Daily except Saturday and Sunday
-■ = Daily except Saturday
-§ = Sunday only
+clock: Eastern
+cols: -
+† = Daily except Sunday.
+k = Saturday only.
+* = Daily.
+○ = Saturday and Sunday.
+♦ = Daily except Saturday and Sunday.
+■ = Daily except Saturday.
+§ = Sunday only.
 □ = To Normal Ave.
-⁑ (two blobs one above the other, joined; stands before New York) = Midtown Bus Terminal, 143 West 43rd St., New York City
-= Printed as running text, five lists of departures; each column here is one list
-♠710 ♠□730 ♠710 ♠710 §905 | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠730 ♠755 ♠740 ♠740 k105p | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠740 k800 k745 k745 ♠455p | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k745 k825 ♠805 ♠805 k500p | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠755 ■845 k815 k815 ♠522p | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k800 k905 ♠825 ♠825 ♠555p | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠805 *945 k845 k845 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k815 *1045 ■905 ■905 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-†825 *1145 k915 k915 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*845 *1245p *925 *1005 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*905 *145p *1005 *1105 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k915 *245p *1025 *1205p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*925 *345p *1105 *105p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*945 k415p *1125 *205p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1005 ♠□420p *1205p *305p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1025 ♠□440p *1225p k400p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1045 ○445p *105p ■405p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1105 ♠□500p *125p †430p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1125 k515p *205p ♠450p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1145 ♠□515p *225p ♠455p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1205p ♠○530p *305p k500p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1225p ♠□540p *325p ■505p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1245p ○545p k400p ♠520p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*105p ♠□605p ■405p ♠522p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*125p k615p §425p ♠535p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*145p ○645p †430p ♠550p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*205p ♠□645p ♠450p ♠555p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*225p *745p k500p k600p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*245p *845p ■505p §605p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*305p *945p ♠520p ♠615p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*325p *1045p §525p k630p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*345p ■□1125p k530p *705p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k400p k□1145p ♠535p *805p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-■405p ■□1205 ♠550p *905p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k415p k□1225 k600p *1005p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠420p ■□1245 §605p *1105p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-§425p k□105 ♠615p ■1145p - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-†430p - §625p k1205 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠440p - k630p ■1225 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-○445p - *705p k1245 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠450p - *725p ■105 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-†500p - *805p k125 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-■505p - *825p k145 - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-†515p - ♠845p - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠520p - *905p - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-§525p - *925p - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-†530p - *1005p - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠535p - *1025p - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠540p - *1105p - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-○545p - k1125p - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠550p - ■1145p - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-♠555p - k1205 - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k600p - ■1225 - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-■605p - k1245 - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-†615p - ■105 - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-■625p - k125 - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k630p - k145 - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*645p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*705p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*725p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*745p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*805p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*825p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*845p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*905p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*925p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*945p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1005p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1025p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1045p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-*1105p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k1125p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-■□1125p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k□1145p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-■1145p - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k1205 - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-■□1205 - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k□1225 - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-■1225 - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k1245 - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-■□1245 - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-■105 - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k□105 - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k125 - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
-k145 - - - - | lv New York (Midtown Bus Terminal, 143 West 43rd St.) {⁑}
+‡ = Midtown Bus Terminal, 143 West 43rd St., New York City.
+♦710 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦730 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦740 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k745 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦755 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k800 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦805 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k815 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+†825 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*845 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*905 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k915 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*925 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*945 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1005 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1025 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1045 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1105 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1125 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1145 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1205p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1225p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1245p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*105p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*125p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*145p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*205p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*225p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*245p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*305p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*325p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*345p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k400p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+■405p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k415p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦420p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+§425p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+†430p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦440p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+○445p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦450p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+†500p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+■505p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+†515p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦520p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+§525p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+†530p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦535p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦540p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+○545p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦550p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+♦555p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k600p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+■605p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+†615p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+■625p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k630p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*645p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*705p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*725p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*745p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*805p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*825p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*845p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*905p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*925p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*945p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1005p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1025p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1045p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+*1105p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k1125p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+■□1125p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k□1145p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+■1145p | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k1205 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+■□1205 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k□1225 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+■1225 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k1245 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+■□1245 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+■105 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k□105 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k125 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
+k145 | lv ‡New York for Arlington, Belleville, Bloomfield, Glen Ridge and Montclair Center
 
-[note] MISPRINT? Table 2422, list for Upper Montclair, Soho Hospital and Montclair: 5 30 p.m. is printed with a small circle between the figures (♠5○30) where the figures beside it have the open square (□ = To Normal Ave.); the square is probably meant. After *11 45 a.m. of the same list stands a second *, without meaning.
-[note] Table 2422: only the departures from New York are printed; nothing for the return to New York.
-
-[table 2423] New York-Newark-East Orange-Orange-West Orange-Livingston-Whippany-Morristown
+[table 2422 departures] New York to Upper Montclair, Soho Hospital and Montclair
+at: 0.51 0.61 0.96 0.90
 date: 1948-05-11
-clock: Eastern Standard Time
 company: DeCamp Bus Lines
-cols: - |
-days: Dly
-note #1 = Buses leave New York (Midtown Terminal) for Newark, East Orange, Orange, West Orange, Livingston, Whippany and Morristown daily at the following times
-† = Daily except Sunday
-♦ (small pointed blob) = Terminates at Livingston
+clock: Eastern
+cols: -
+† = Daily except Sunday.
+k = Saturday only.
+* = Daily.
+○ = Saturday and Sunday.
+♦ = Daily except Saturday and Sunday.
+■ = Daily except Saturday.
+§ = Sunday only.
+□ = To Normal Ave.
+‡ = Midtown Bus Terminal, 143 West 43rd St., New York City.
+♦□730 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+♦755 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+k800 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+k825 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+■845 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+k905 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*945 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*1045 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*1145 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*1245p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*145p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*245p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*345p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+k415p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+♦□420p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+♦□440p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+○445p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+♦□500p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+k515p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+♦□515p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+♦○530p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+♦□540p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+○545p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+♦□605p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+k615p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+○645p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+♦□645p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*745p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*845p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*945p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+*1045p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+■□1125p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+k□1145p | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+■□1205 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+k□1225 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+■□1245 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+k□105 | lv ‡New York for Upper Montclair, Soho Hospital and Montclair
+
+[table 2422 departures] New York to North Newark
+at: 0.51 0.61 0.96 0.90
+date: 1948-05-11
+company: DeCamp Bus Lines
+clock: Eastern
+cols: -
+† = Daily except Sunday.
+k = Saturday only.
+* = Daily.
+○ = Saturday and Sunday.
+♦ = Daily except Saturday and Sunday.
+■ = Daily except Saturday.
+§ = Sunday only.
+□ = To Normal Ave.
+‡ = Midtown Bus Terminal, 143 West 43rd St., New York City.
+♦710 | lv ‡New York for North Newark
+♦740 | lv ‡New York for North Newark
+k745 | lv ‡New York for North Newark
+♦805 | lv ‡New York for North Newark
+k815 | lv ‡New York for North Newark
+♦825 | lv ‡New York for North Newark
+k845 | lv ‡New York for North Newark
+■905 | lv ‡New York for North Newark
+k915 | lv ‡New York for North Newark
+*925 | lv ‡New York for North Newark
+*1005 | lv ‡New York for North Newark
+*1025 | lv ‡New York for North Newark
+*1105 | lv ‡New York for North Newark
+*1125 | lv ‡New York for North Newark
+*1205p | lv ‡New York for North Newark
+*1225p | lv ‡New York for North Newark
+*105p | lv ‡New York for North Newark
+*125p | lv ‡New York for North Newark
+*205p | lv ‡New York for North Newark
+*225p | lv ‡New York for North Newark
+*305p | lv ‡New York for North Newark
+*325p | lv ‡New York for North Newark
+k400p | lv ‡New York for North Newark
+■405p | lv ‡New York for North Newark
+§425p | lv ‡New York for North Newark
+†430p | lv ‡New York for North Newark
+♦450p | lv ‡New York for North Newark
+k500p | lv ‡New York for North Newark
+■505p | lv ‡New York for North Newark
+♦520p | lv ‡New York for North Newark
+§525p | lv ‡New York for North Newark
+k530p | lv ‡New York for North Newark
+♦535p | lv ‡New York for North Newark
+♦550p | lv ‡New York for North Newark
+k600p | lv ‡New York for North Newark
+§605p | lv ‡New York for North Newark
+♦615p | lv ‡New York for North Newark
+§625p | lv ‡New York for North Newark
+k630p | lv ‡New York for North Newark
+*705p | lv ‡New York for North Newark
+*725p | lv ‡New York for North Newark
+*805p | lv ‡New York for North Newark
+*825p | lv ‡New York for North Newark
+♦845p | lv ‡New York for North Newark
+*905p | lv ‡New York for North Newark
+*925p | lv ‡New York for North Newark
+*1005p | lv ‡New York for North Newark
+*1025p | lv ‡New York for North Newark
+*1105p | lv ‡New York for North Newark
+k1125p | lv ‡New York for North Newark
+■1145p | lv ‡New York for North Newark
+k1205 | lv ‡New York for North Newark
+■1225 | lv ‡New York for North Newark
+k1245 | lv ‡New York for North Newark
+■105 | lv ‡New York for North Newark
+k125 | lv ‡New York for North Newark
+k145 | lv ‡New York for North Newark
+
+[table 2422 departures] New York to Caldwell and Verona
+at: 0.51 0.61 0.96 0.90
+date: 1948-05-11
+company: DeCamp Bus Lines
+clock: Eastern
+cols: -
+† = Daily except Sunday.
+k = Saturday only.
+* = Daily.
+○ = Saturday and Sunday.
+♦ = Daily except Saturday and Sunday.
+■ = Daily except Saturday.
+§ = Sunday only.
+□ = To Normal Ave.
+‡ = Midtown Bus Terminal, 143 West 43rd St., New York City.
+♦710 | lv ‡New York for Caldwell and Verona
+♦740 | lv ‡New York for Caldwell and Verona
+k745 | lv ‡New York for Caldwell and Verona
+♦805 | lv ‡New York for Caldwell and Verona
+k815 | lv ‡New York for Caldwell and Verona
+♦825 | lv ‡New York for Caldwell and Verona
+k845 | lv ‡New York for Caldwell and Verona
+■905 | lv ‡New York for Caldwell and Verona
+k915 | lv ‡New York for Caldwell and Verona
+*1005 | lv ‡New York for Caldwell and Verona
+*1105 | lv ‡New York for Caldwell and Verona
+*1205p | lv ‡New York for Caldwell and Verona
+*105p | lv ‡New York for Caldwell and Verona
+*205p | lv ‡New York for Caldwell and Verona
+*305p | lv ‡New York for Caldwell and Verona
+k400p | lv ‡New York for Caldwell and Verona
+■405p | lv ‡New York for Caldwell and Verona
+†430p | lv ‡New York for Caldwell and Verona
+♦450p | lv ‡New York for Caldwell and Verona
+♦455p | lv ‡New York for Caldwell and Verona
+k500p | lv ‡New York for Caldwell and Verona
+■505p | lv ‡New York for Caldwell and Verona
+♦520p | lv ‡New York for Caldwell and Verona
+♦522p | lv ‡New York for Caldwell and Verona
+♦535p | lv ‡New York for Caldwell and Verona
+♦550p | lv ‡New York for Caldwell and Verona
+♦555p | lv ‡New York for Caldwell and Verona
+k600p | lv ‡New York for Caldwell and Verona
+§605p | lv ‡New York for Caldwell and Verona
+♦615p | lv ‡New York for Caldwell and Verona
+k630p | lv ‡New York for Caldwell and Verona
+*705p | lv ‡New York for Caldwell and Verona
+*805p | lv ‡New York for Caldwell and Verona
+*905p | lv ‡New York for Caldwell and Verona
+*1005p | lv ‡New York for Caldwell and Verona
+*1105p | lv ‡New York for Caldwell and Verona
+■1145p | lv ‡New York for Caldwell and Verona
+k1205 | lv ‡New York for Caldwell and Verona
+■1225 | lv ‡New York for Caldwell and Verona
+k1245 | lv ‡New York for Caldwell and Verona
+■105 | lv ‡New York for Caldwell and Verona
+k125 | lv ‡New York for Caldwell and Verona
+k145 | lv ‡New York for Caldwell and Verona
+
+[table 2422 departures] New York to Lake Hiawatha
+at: 0.51 0.61 0.96 0.90
+date: 1948-05-11
+company: DeCamp Bus Lines
+clock: Eastern
+cols: -
+† = Daily except Sunday.
+k = Saturday only.
+* = Daily.
+○ = Saturday and Sunday.
+♦ = Daily except Saturday and Sunday.
+■ = Daily except Saturday.
+§ = Sunday only.
+□ = To Normal Ave.
+‡ = Midtown Bus Terminal, 143 West 43rd St., New York City.
+§905 | lv ‡New York for Lake Hiawatha
+k105p | lv ‡New York for Lake Hiawatha
+♦455p | lv ‡New York for Lake Hiawatha
+k500p | lv ‡New York for Lake Hiawatha
+♦522p | lv ‡New York for Lake Hiawatha
+♦555p | lv ‡New York for Lake Hiawatha
+
+[note] Table 2423 New York-Newark-East Orange-Orange-West Orange-Livingston-Whippany-Morristown, 5-11-48. Buses leave New York (Midtown Terminal) for Newark, East Orange, Orange, West Orange, Livingston, Whippany and Morristown daily at 9†25, 10 25, 11 25 a.m., 12 25, 1 25, 2 25, 3 25, 4 25, 5 25, 6 25, 7 25, 8 25, 9 25, 10 25, 11●25 p.m., 12●25 a.m.
+
+[table 2423 departures] New York to Newark, East Orange, Orange, West Orange, Livingston, Whippany and Morristown
+at: 0.51 0.61 0.96 0.90
+date: 1948-05-11
+company: DeCamp Bus Lines
+clock: Eastern
+cols: -
+† = Daily except Sunday.
+● = Terminates at Livingston.
 †925 | lv New York (Midtown Terminal)
 1025 | lv New York (Midtown Terminal)
 1125 | lv New York (Midtown Terminal)
@@ -308,8 +537,5 @@ note #1 = Buses leave New York (Midtown Terminal) for Newark, East Orange, Orang
 825p | lv New York (Midtown Terminal)
 925p | lv New York (Midtown Terminal)
 1025p | lv New York (Midtown Terminal)
-♦1125p | lv New York (Midtown Terminal)
-♦1225 | lv New York (Midtown Terminal)
-
-[note] Table 2423: only the departures from New York are printed; nothing for the return to New York.
-[skipped] trustees and traffic managers with their addresses and telephone
+●1125p | lv New York (Midtown Terminal)
+●1225 | lv New York (Midtown Terminal)

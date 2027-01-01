@@ -1,11 +1,10 @@
+format: 2
 page: rail_0381
 printed: 371
 kind: timetable, equipment
 company: Reading Railway System
 text: Reading Lines
 
-[note] For explanation of signs, see following page (page 372).
-[note] See following page for local train service and bus connections between Shamokin and Williamsport.
 [signs]
 * = Daily
 † = daily, except Sunday
@@ -17,14 +16,11 @@ d = will not stop on Sunday
 f = stops only on signal or notice to conductor
 g = stops on notice to conductor to let off passengers from New York, Philadelphia and Main Line points
 h = Reading Transportation bus to or from Hamburg
-i = arrives 9 55 p.m.
-k = Saturday only
 l = Schuylkill Transit bus from or to Pottsville
 n = Schuylkill Transit bus from or to Pottsville, via Shenandoah
 o = Reading bus from or to Pottsville
 p = Reading bus from or to Tamaqua
 q = Monday morning and mornings following holidays only
-r = arrives 7 23 p.m.
 s = stops Sunday only
 t = stops on notice to agent to take passengers for Reading, Philadelphia and New York
 u = Reading bus from or to Mt. Carmel Junction
@@ -32,123 +28,115 @@ v = Reading Transportation Co. bus
 w = stops only to discharge passengers
 x = stops Sunday and holidays only
 y = Sunday and holidays leaves one hour later
-z = Monday only
-■ = On Sunday and holidays runs six minutes earlier
+■ = On Sunday and holidays runs six minutes earlier.
 √ = On Sunday and holidays arrives 8 19 p.m.
-□ = Stops Saturday only
-● = For explanation see above under Table 13 continued (Edwards Motor Transit Co. bus to or from Reading Co. station, Shamokin; stops en route made at Edwards Line Stations only)
-▲ = Capitol-Greyhound Terminal, 51st Street at 8th Avenue; buses leave Penn Greyhound Terminal, 242 West 34th Street, 15 minutes later and arrive 15 minutes earlier
-: = Time shown is at Union Bus Terminal, 6th and Hamilton Streets
-♮ = Holidays only
-☾ = Schuylkill Transit bus to Mahanoy City
-◆ = Jersey Central Transportation Co. bus between New York and Bethlehem
-Ψ = Daily, except Monday; no connection available holidays
-+ = Coupon stations
-{rail-auto} = Rail Auto-Service available at this point
+□ = Stops Saturday only.
+● = For explanation see page 372 under Table 13 continued (Edwards Motor Transit Co. bus to or from Reading Co. station, Shamokin; stops en route made at Edwards Line stations only).
+▲ = Capitol-Greyhound Terminal, 51st Street at 8th Avenue; buses leave Penn Greyhound Terminal, 242 West 34th Street, 15 minutes later and arrive 15 minutes earlier.
+‡ (printed like two dots over each other) = Time shown is at Union Bus Terminal, 6th and Hamilton Streets.
+♮ = Holidays only.
+◖ = Schuylkill Transit bus to Mahanoy City.
+◆ = Jersey Central Transportation Co. bus between New York and Bethlehem.
+Ψ = Daily, except Monday; no connection available holidays.
++ = Coupon stations.
+{rail-auto} = Rail Auto-Service available at this point.
+
+[note] The explanation of signs for this page is printed on page 372. Holidays: New Year's Day, Memorial, Independence, Labor, Thanksgiving and Christmas Days or days celebrated as such.
+[note] See following page for local train service and bus connections between Shamokin and Williamsport.
+
+[note] MISPRINT? Table 13, No. 92 (read upwards): Newark 12 50 p.m., New York Liberty-Cortlandt Street 12 47 p.m., so the New York time is earlier than Newark. Printed as here.
 
 [table 13] Philadelphia-Shamokin-Williamsport
+at: 0.13 0.10 0.89 0.93
 date: 1948-01-14
-clock: Eastern
+clock: Eastern Standard
 cols: 2003 2091 11 Bus 9-2109 9 Bus 97 7 5 Bus 3003 23 91 1 | 114-14 2 92 Bus 6 8 Bus 10 Bus 12 98 2002 2006 2010 2012
-kind Bus = bus
-kind Bus@2 = bus
-kind Bus@3 = bus
-kind Bus@4 = bus
-kind Bus@5 = bus
-kind Bus@6 = bus
-note Bus = ◆ (at the New York rows)
-note Bus@2 = ◆ (at the New York rows)
-note Bus@3 = ◆ (at the New York rows)
-note Bus@4 = ◆ (at the New York rows)
-note Bus@5 = ◆ (at the New York rows)
-note Bus@6 = ◆ (at the New York rows)
+kind #4,#7,#11,#19,#22,#24 = Bus
 note 3003 = Runs holidays only.
 note 114-14 = Runs Mon. a.m. and a.m. following hol.
-= lve. (East. time) arr. ; Connections via Phila.
-- - - - - - - - - - - - - - - | New York {rail-auto} | - - - - - - - - - - - - - - -
-- - y800p - b400p a515p - b100p *1000 a650 - - - - - | New York (Liberty-Cortlandt Street) | 931 - - - 354p √709p - - - Ψ346 Ψ346 1159 356p - -
+= Via Phila. {printed sideways beside the next two rows}
+. . [*_PM] . PM PM . PM AM AM . . . . . | New York {rail-auto, lve (East. time.) arr} | AM . . . PM PM . . . AM AM AM PM . .
+. . y800p . b400p a515p . b100p *1000 a650 . . . . . | Liberty-Cortlandt Street | 931 . . . 354p √709p . . . Ψ346 Ψ346 1159 356p . .
 ---
-- - - - - - - - - - - - - - - | lve. New York, arr. {rail-auto} | - - - - - - - - - - - - - - -
-- - - - b500p a500p - a110p - a852 - - - - - | New York (Liberty-Cortlandt Street) | - - 1247p - - - - 950p - - - - - 940p -
-- - - *800p - - *400p - - - *810 - - - - | New York (▲ Capitol-Greyhound Term.) | - - - 345p - - 750p - 1115p - - - - - -
-- - - 847p 510p 513p 447p □120p - 858 857 - - - - | Newark | - - d1250p w258p - - w703p - w1028p - - - - s934p -
-- - - 1110p 718p 718p 710p 410p - 1103 1120 - - - - | Bethlehem | - - 1040 1235p - - 440p 733p 805p - - - - 729p -
-- - - :1150p 740p 740p :750p a430p - 1126 :1205p - - - a530 | Allentown {rail-auto} | - - 1015 :1220p - - :400p 704p :750p - - - - 704p -
+= Connections. {printed sideways beside these rows}
+. . . ◆ PM PM ◆ PM . AM ◆ . . . . | lve New York {rail-auto} arr | . . PM ◆ . . ◆ PM ◆ . . . . PM .
+. . . PM b500p a500p PM a110p . a852 AM . . . . | Liberty-Cortlandt Street | . . 1247p PM . . PM 950p PM . . . . 940p .
+. . . *800p . . *400p . . . *810 . . . . | Capitol-Greyhound Term. {▲} | . . . 345p . . 750p . 1115p . . . . . .
+. . . 847p 510p 513p 447p □120p . 858 857 . . . . | Newark | . . d1250p w258p . . w703p - w1028p . . . . s934p .
+. . . 1110p 718p 718p 710p 410p . 1103 1120 . . . AM | Bethlehem | . . 1040 1235p . . 440p 733p 805p . . . . 729p .
+. . . ‡1150p 740p 740p ‡750p a430p . 1126 ‡1205p . . . a530 | Allentown {rail-auto} | . . 1015 ‡1220p . . ‡400p 704p ‡750p . . . . 704p .
 ---
-- - - - 828p 828p - a542p - 1216p - - - - 640 | arr. Reading, lve. {rail-auto} (Via Allentown) | - - *931 - - - - a612p - - - - - b612p -
+. . . . 828p 828p . a542p . 1216p . . . . 640 | arr Reading {rail-auto} lve | . . *931 . . . . a612p . . . . . b612p .
+. . . . PM PM . PM . PM . . . . AM | (Via Allentown) | . . AM . . . . PM . . . . . PM .
 ---
-= lve. Philadelphia, arr. {rail-auto}
+AM AM AM *PM PM PM *PM PM PM AM *AM AM AM AM AM | lve Philadelphia {rail-auto} arr | AM AM AM PM PM PM PM PM PM PM AM AM PM PM PM
 §830 §700 *1215 v915p b705p a705p v515p *505p *130p a1040 v920 ♮830 a830 †700 a400 | 0 Reading Terminal {+} | 748 933 1055 v230p 200p 427p v625p 751p v1000p †1018p *1235 937 156p 745p 1020p
 838 707 1222 v929p 711p 711p v529p 511p 137p 1047 v934 838 838 707 407 | 2.9 North Broad Street {+} | 741 924 1046 v212p 152p 419p v607p 743p v942p 1010p 1227 929 148p 737p 1011p
-903 733 1246 - 735p 735p - x533p 200p 1111 - 903 900 733 451 | 17.2 Norristown (DeKalb St.) {+ rail-auto} | 717 902 1025 - 129p 356p - 720p - 947p 1202 904 126p 715p 949p
-917 748 101 - 749p 749p - 545p 214p 1126 - 917 915 748 512 | 27.7 Phoenixville {+} | 657 845 1011 - 113p 340p - 704p - 929p 1146p 846 110p 659p 933p
-924 755 108 - 756p 756p - 552p 222p 1134 - 924 922 755 522 | 32.0 Royersford (Spring City) {+} | 649 838 1004 - 105p 332p - 654p - 921p 1137p 839 103p 650p 925p
-935 808 120 - 809p 809p - 604p 236p 1148 - 935 933 808 547 | 40.5 Pottstown {+} | 633 826 951 - 1252p 321p - 642p - 908p 1126p 826 1251p 639p 912p
-1000 834 147 - 833p 833p - 627p 302p 1215p - 1000 v1005 834 629 | 58.1 Franklin Street {+} | 603 803 931 - 1228p 258p - 615p - 845p 1103p 803 1228p 615p 846p
-1003 837 150 - 836p 836p - 630p 305p 1218p - 1003 - 837 632 | 58.8 arr. Reading {rail-auto} | 600 800 928 - 1225p 255p - 612p - 842p 1100p 800 1225p 612p 843p
-1008 842 204 - 845p 845p - 636p 313p 1230p - 1008 - 847 655 | 58.8 lve. Reading | 553 755 923 - 1217p 250p - 558p - 835p 1054p 755 1217p 604p 838p
-1030 905 229 - 909p 909p - x658p 337p 1254p - 1030 v1055 910 735 | 75.3 Hamburg {+} | 529 732 902 - 1151 226p - 531p - 810p 1031p 731 1151 536p 812p
-1035 910 - - 915p 915p - 703p 343p 100p - 1035 v1103 915 742 | 78.3 arr. Port Clinton, lve. | - 724 857 - 1146 220p - 525p - 804p □1027p 725 §1146 530p 806p
-1110 940 306 - 945p 945p - 731p 413p 130p - 1104 v1135 951 816 | 93.6 arr. Pottsville, lve. {+} | q455 a655 *823 - †1110 *150p - a455p - †725p *1000p b655 - b500p §725p
+903 733 1246 . 735p 735p . x533p 200p 1111 . 903 900 733 451 | 17.2 Norristown (DeKalb St.) {+ rail-auto} | 717 902 1025 . 129p 356p . 720p . 947p 1202 904 126p 715p 949p
+917 748 101 . 749p 749p . 545p 214p 1126 . 917 915 748 512 | 27.7 Phoenixville {+} | 657 845 1011 . 113p 340p . 704p . 929p 1146p 846 110p 659p 933p
+924 755 108 . 756p 756p . 552p 222p 1134 . 924 922 755 522 | 32.0 Royersford (Spring City.) {+} | 649 838 1004 . 105p 332p . 654p . 921p 1137p 839 103p 650p 925p
+935 808 120 . 809p 809p . 604p 236p 1148 . 935 933 808 547 | 40.5 Pottstown {+} | 633 826 951 . 1252p 321p . 642p . 908p 1126p 826 1251p 639p 912p
+1000 834 147 . 833p 833p . 627p 302p 1215p . 1000 v1005 834 629 | 58.1 Franklin Street {+} | 603 803 931 . 1228p 258p . 615p . 845p 1103p 803 1228p 615p 846p
+1003 837 150 . 836p 836p . 630p 305p 1218p . 1003 - 837 632 | 58.8 arr Reading {rail-auto} lve | 600 800 928 . 1225p 255p . 612p . 842p 1100p 800 1225p 612p 843p
+1008 842 204 . 845p 845p . 636p 313p 1230p . 1008 - 847 655 | 58.8 lve Reading arr | 553 755 923 . 1217p 250p . 558p . 835p 1054p 755 1217p 604p 838p
+1030 905 229 . 909p 909p . x658p 337p 1254p . 1030 v1055 910 735 | 75.3 Hamburg {+} | 529 732 902 . 1151 226p . 531p . 810p 1031p 731 1151 536p 812p
+1035 910 - . 915p 915p . 703p 343p 100p . 1035 v1103 915 742 | 78.3 arr Port Clinton lve | - 724 857 . 1146 220p . 525p . 804p □1027p 725 §1146 530p 806p
+1110 940 306 . 945p 945p . 731p 413p 130p . 1104 v1135 951 816 | 93.6 arr Pottsville {+} lve | q455 a655 *823 . †1110 *150p . a455p . †725p *1000p b655 AM b500p §725p
 ---
-= LEAVE / ARRIVE
-§1036 - - - - - - ■*710p - - - - - †917 - | 78.3 Port Clinton {+} | - - 852 - 1137 - - - - 750p - - 1146 - 757p
-h1120 - - - h930p h930p - - h358p - - h1120 h1120 - - | 83.3 Drehersville | - - - - - h201p - h501p - - - - f1137 h501p -
-1054 - - - h940p h940p - - h408p - - h1130 h1130 933 - | 88.0 New Ringgold {+} | - - - - 1122 h151p - h451p - 735p - - 1130 h451p 742p
-h1141 - - - h951p h951p - - h419p - - h1141 h1141 942 - | 93.2 Reynolds | - - - - 1113 h140p - h440p - f725p - - 1121 h440p -
-1112 - - v105 - h1001p v905p ■742p h429p - v120p h1151 h1151 952 - | 98.4 arr. Tamaqua, lve. {+} | - - *820 v1041 1103 h130p v241p h430p v611p 715p - - 1111 h430p 725p
+AM . . . . . . [*_PM] . . . . . AM . | LEAVE] [ARRIVE | . . AM . AM . . . . PM . . AM . PM
+§1036 . . . [b_PM] [a_PM] . ■710p [*_PM] . . [♮_AM] [a_AM] †917 . | 78.3 Port Clinton {+} | . . 852 . 1137 PM . PM . 750p . . 1146 PM 757p
+h1120 . . . h930p h930p . - h358p . . h1120 h1120 - . | 83.3 Drehersville | . . - . - h201p . h501p . - . . f1137 h501p -
+1054 . . . h940p h940p . - h408p . . h1130 h1130 933 . | 88.0 New Ringgold {+} | . . - . 1122 h151p . h451p . 735p . . 1130 h451p 742p
+h1141 . . . h951p h951p . - h419p . . h1141 h1141 942 . | 93.2 Reynolds | . . - . 1113 h140p . h440p . f725p . . 1121 h440p -
+1112 . . v105 . h1001p v905p ■742p h429p . v120p h1151 h1151 952 . | 98.4 arr Tamaqua {+} lve | . . *820 v1041 1103 h130p v241p h430p v611p 715p . . 1111 h430p 725p
 ---
-- - 320 - 950p - - - - - - - - - - | 0 lve. Pottsville, arr. {+} | q450 - - - - - - - - - - - - - -
-- - - - g1002p - - - - - - - - - - | 5.9 New Philadelphia | - - - - - - - - - - - - - - -
-- - 355 - 1020p - - - - - - - - - - | 15.9 arr. Tamaqua, lve. | q415 - - - - - - - - - - - - - -
+. . 320 . 950p PM . . PM . . . AM . . | 0 lve Pottsville arr | q450 . . . . [*_PM] . [a_PM] . . . . . [b_PM] .
+. . - . g1002p . . . . . . . . . . | 5.9 New Philadelphia | - . . . . . . . . . . . . . .
+. . 355 . 1020p . . . . . . . . . . | 15.9 arr Tamaqua lve | q415 . . . . . . . . . . . . . .
 ---
-1115 - p400 v105 1028p - v905p ■745p - - v120p - - 957 - | 98.4 lve. Tamaqua, arr. | q405 - p805 v1041 1100 - v241p - v611p 708p - - 1108 - 722p
-- - - - - - - - - - - - - - - | 103.0 Barnesville | - - - - 1050 - - - - - - - - - -
-f1127 - p420 v118 - - v918p - - - v133p - - 1009 - | 103.7 East Mahanoy Junc. | - - p745 v1027 1049 - v227p - v547p f657p - - f1057 - f711p
-- - - - - - - - - - - - - 1018 - | 107.0 Buck Mountain | - - - - - - - - - - - - - - -
-1141 n1130 p435 v130 1052p n1130p v930p ■810p n530p n300p v145p n1230p n130p 1027 n1030 | 109.2 Mahanoy City {+} | q341 - p730 v1015 1037 n1230p v215p n230p v545p 644p n830p - 1045 n330p 659p
-- - - - - - - - - - - - - 1036 - | 113.0 Gilberton | - - - - t1026 - - - - - - - t1034 - -
-1150 l1040 - - - l1040p - ■819p l447p l240p - l1140 l1240p 1039 l940 | 113.9 Maizeville | - l615 l710 - 1024 l115p - l315p - 632p l915p l615 1032 l415p 648p
+1115 . p400 v105 1028p . v905p ■745p . . v120p . . 957 . | 98.4 lve Tamaqua arr | q405 . p805 v1041 1100 . v241p . v611p 708p . . 1108 . 722p
+- . . . - . . - . . . . . - . | 103.0 Barnesville | . . . . 1050 . . . . - . . - . -
+f1127 . p420 v118 - . v918p - . . v133p . . 1009 . | 103.7 East Mahanoy Junc. | . . p745 v1027 1049 . v227p . v547p f657p . . f1057 . f711p
+- . . . - . . - . . . . . 1018 . | 107.0 Buck Mountain | . . . . - . . . . - . . - . -
+1141 n1130 p435 v130 1052p n1130p v930p ■810p n530p n300p v145p n1230p n130p 1027 n1030 | 109.2 Mahanoy City {+} | q341 . p730 v1015 1037 n1230p v215p n230p v545p 644p n830p . 1045 n330p 659p
+- . . . - . . - . . . . . 1036 . | 113.0 Gilberton | . . . . t1026 . . . . - . . t1034 . -
+1150 l1040 . . - l1040p . ■819p l447p l240p . l1140 l1240p 1039 l940 | 113.9 Maizeville | . l615 l710 . 1024 l115p . l315p . 632p l915p l615 1032 l415p 648p
 ---
-l1200p l1100 p450 v145 l1100p l1100p v935p c900p l500p l300p v200p l1200p l100p c1100 l1000 | ar. Shenandoah, lv. {+} | q100 l600 p717 v1000 c1000 l100p v200p l300p v530p c600p l900p l600 c1000 l400p c600p
-c1100 - p450 v145 - - v945p c800p - - v200p - - c1000 - | lv. Shenandoah, ar. (Bus Connection) | ☾ - - v1000 c1100 - v200p - v530p c700p - - c1100 - c800p
+l1200 l1100 p450 v145 l1100p l1100p v935p c900p l500p l300p v200p l1200 l100p c1100 l1000 | ar Shenandoah {+} lv | q100 l600 p717 v1000 c1000 l100p v200p l300p v530p c600p l900p l600 c1000 l400p c600p
+c1100 AM p450 v145 PM PM v945p c800p PM PM v200p Noon PM c1000 AM | lv (Bus Connection) ar | ◖ [a_AM] AM v1000 c1100 PM v200p PM v530p c700p PM [b_AM] c1100 PM c800p
 ---
-1154 - - - 1104p - - ■823p - - - - - 1045 - | 114.7 Mahanoy Plane {+} | q325 - - - 1020 - - - - 629p - - 1028 - 644p
-1159 n1130 p505 v200 1110p n1130p v1000p ■828p n530p n330p v215p n1230p n130p 1050 n1030 | 116.8 Girardville {+} | q319 - p702 v940 1014 n1220p v140p n220p v510p 622p n820p - 1022 n320p 638p
+1154 . . . 1104p . . ■823p . . . . . 1045 . | 114.7 Mahanoy Plane {+} | q325 . . . 1020 . . . . 629p . . 1028 . 644p
+1159 n1130 p505 v200 1110p n1130p v1000p ■828p n530p n330p v215p n1230p n130p 1050 n1030 | 116.8 Girardville {+} | q319 . p702 v940 1014 n1220p v140p n220p v510p 622p n820p . 1022 n320p 638p
 1204p n1140 o352 v205 1115p o1032p v1005p ■833p o517p o218p v220p o1157 o1222p 1058 o902 | 119.5 Ashland {+} | q314 o557 o727 v936 1008 o1253p v136p o350p v506p 616p o857p o557 1016 o350p 633p
-1209p - - - 1120p - - ■838p - - - - - 1103 - | 121.9 Gordon | q308 - - - 1002 - - - - 610p - - 1010 - 627p
-- - - - - - - - - - - - - - - | 125.9 Locust Dale | - - - - - - - - - 601p - - - - -
-- - - - f1134p - - ■f853p - - - - - f1118 - | 127.7 Locust Summit | - - - - f949 - - - - f557p - - - - -
-- - - - g1137p - - ■f855p - - - - - 1122 - | 129.3 Locust Gap | - - - - f945 - - - - t554p - - 955 - -
-1230p - - - 1140p - - ■858p - - - - - 1128 - | 130.4 arr. Mt. Carmel Junc., lve. | q250 - - - 941 - - - - 551p - - 951 - 610p
+1209p AM . . 1120p . . ■838p . . . . . 1103 . | 121.9 Gordon | q308 . . . 1002 . . . . 610p . . 1010 . 627p
+- . . . - . . - . . . . . - . | 125.9 Locust Dale | . . . . - . . . . 601p . . - . -
+- . . . f1134p . . ■f853p . . . . . f1118 . | 127.7 Locust Summit | . . . . f949 . . . . f557p . . - . -
+- . . . g1137p . . ■f855p . . . . . 1122 . | 129.3 Locust Gap | . . . . f945 . . . . t554p . . 955 . -
+1230p . . . 1140p . . ■858p . . . . . 1128 . | 130.4 arr Mt. Carmel Junc. lve | q250 . . . 941 . . . . 551p . . 951 . 610p
 ---
-u1244p - o409 v226 u1154p o1049p v1026p u■912p o534p o235p v241p o1214p o1239p u1142 o919 | ar. Mt. Carmel, lv. {+} | u235 o540 o710 v920 u919 o1236p v120p o333p v450p u529p o840p o540 u933 o333p u552p
-u1213p - - - u1123p - - u■839p - - - - - u1100 - | lv. Mt. Carmel, ar. (Bus Connection) | u307 - - - u955 - - - - u605p - - u1005 - u624p
+u1244p . o409 v226 u1154p o1049p v1026p u■912p o534p o235p v241p o1214p o1239p u1142 o919 | ar Mt. Carmel {+} lv | u235 o540 o710 v920 u919 o1236p v120p o333p v450p u529p o840p o540 u933 o333p u552p
+u1213p . AM AM u1123p PM PM u■839p PM PM PM PM PM u1100 AM | lv (Bus Connection) ar | u307 AM AM AM u955 PM PM PM PM u605p PM [b_AM] u1005 PM u624p
 ---
-- - - - - - - - - - - - - f1135 - | 134.2 Excelsior | - - - - - - v100p - - - - - f944 - -
-1243p - o435 v250 1155p o1115p v1050p ■913p o600p o300p v305p o1240p o105p 1145 o945 | 138.2 arr. Shamokin, lve. {+} | q235 o515 o645 v900 †925 o1211p - o308p v430p 533p o815p o515 §935 o308p §555p
-- - ●542 - ●1251 - - - ●639p ●309p ●309p - - 1155 ●1017 | 138.2 lve. Shamokin, arr. | - - - ●847 - ●1142 - - - 520p ●742p - - - ●459p
-- - ●615 - ●127 - - - ●715p ●340p ●340p - - 1230p ●1050 | 156.5 Sunbury {+} | - - - ●815 - ●1108 - - - 448p ●710p - - - ●422p
-- - ●635 - ●158 - - - ●740p ●400p ●400p - - 1246p ●1115 | 165.9 Lewisburg | - - - ●753 - ●1043 - - - 431p ●630p - - - ●400p
-- - - - - - - - - - - - - 1255p - | 170.2 West Milton {+} | - - - - - - - - - 420p - - - - -
-- - ●713 - - - - - ●820p ●441p ●441p - - 129p ●1155 | 186.4 Muncy {+} | - - - ●715 - ●1005 - - - 349p ●550p - - - ●320p
-- - ●735 - ●245 - - - ●840p ●500p ●500p - - 154p ●1215p | 198.8 Williamsport {+} | - - - ●655 - ●945 - - - 324p ●530p - - - ●300p
-- - - - - - - - - - - - - 207p - | 201.5 Newberry {+} | - - - - - - - - - †308p - - - - -
-= ARRIVE / LEAVE
+- . . . - . . - . . . . . f1135 . | 134.2 Excelsior | - . . . - . v100p . . - . . f944 . -
+1243p . o435 v250 1155p o1115p v1050p ■913p o600p o300p v305p o1240p o105p 1145 o945 | 138.2 arr Shamokin {+} lve | q235 o515 o645 v900 †925 o1211p [*_PM] o308p v430p 533p o815p o515 §935 o308p §555p
+PM . ●542 AM ●1251 PM PM PM ●639p ●309p ●309p PM PM 1155 ●1017 | 138.2 lve Shamokin arr | AM [a_AM] [*_AM] ●847 AM ●1142 . [a_PM] [*_PM] 520p ●742p [b_AM] AM [b_PM] ●459p
+. . ●615 . ●127 . . . ●715p ●340p ●340p . . 1230p ●1050 | 156.5 Sunbury {+} | . . . ●815 . ●1108 . . . 448p ●710p . . . ●422p
+. . ●635 . ●158 . . . ●740p ●400p ●400p . . 1246p ●1115 | 165.9 Lewisburg | . . . ●753 . ●1043 . . . 431p ●630p . . . ●400p
+. . . . . . . . . . . . . 1255p . | 170.2 West Milton {+} | . . . . . . . . . 420p . . . . .
+. . ●713 . . . . . ●820p ●441p ●441p . . 129p ●1155 | 186.4 Muncy {+} | . . . ●715 . ●1005 . . . 349p ●550p . . . ●320p
+. . ●735 . ●245 . . . ●840p ●500p ●500p . . 154p ●1215p | 198.8 Williamsport {+} | . . . ●655 . ●945 . . . 324p ●530p . . . ●300p
+. . AM . AM . . . PM PM PM . . 207p PM | 201.5 Newberry {+} | . . . [*_AM] . [*_AM] . . . †308p [*_PM] . . . [§_PM]
+. . . . . . . . . . . . . PM . | ARRIVE] [LEAVE | . . . . . . . . . PM . . . . .
 
-[note] Clocks that go back in this table are printed so: they are bus connections standing in a train column (h, n, o, p, l, u, c signs), and in column 92 Newark d12 50 stands between Bethlehem 10 40 a.m. and New York 12 47 p.m.
-
-[equipment] Through car equipment, Table 13. Reclining chair car service without additional cost.
-No. 6 | from Shamokin | Reclining Chair Car, Parlor-Diner and Coach
-No. 11 | to Tamaqua | Reclining Chair Car and Coach
-No. 12 | from Williamsport | Reclining Chair Car and Coach
-No. 91 | to Williamsport | Reclining Chair Car and Coach
-No. 92 | from Tamaqua | Reclining Chair Car and Coach
-Nos. 97, 2007 | to Shamokin | Parlor-Diner, Recl. Chair Car and Coach
-No. 114-14 | from Shamokin | Reclining Chair Car and Coach
-No. 2003 | to Shamokin | Reclining Chair Car and Coach
-No. 2006 | from Shamokin | Reclining Chair Car, Parlor-Diner and Coach
-No. 2012 | from Shamokin | Reclining Chair Car and Coach
-No. 2109 | to Shamokin | Reclining Chair Car and Coach
-
-[skipped] Reading Lines emblem; two empty columns
+[equipment] Through Car Equipment, Table 13. Reclining chair car service without additional cost.
+No. 6 | Reclining Chair Car, Parlor-Diner and Coach | from Shamokin
+No. 11 | Reclining Chair Car and Coach | to Tamaqua
+No. 12 | Reclining Chair Car and Coach | from Williamsport
+No. 91 | Reclining Chair Car and Coach | to Williamsport
+No. 92 | Reclining Chair Car and Coach | from Tamaqua
+Nos. 97, 2007 | Parlor-Diner, Recl. Chair Car and Coach | to Shamokin
+No. 114-14 | Reclining Chair Car and Coach | from Shamokin
+No. 2003 | Reclining Chair Car and Coach | to Shamokin
+No. 2006 | Reclining Chair Car, Parlor-Diner and Coach | from Shamokin
+No. 2012 | Reclining Chair Car and Coach | from Shamokin
+No. 2109 | Reclining Chair Car and Coach | to Shamokin

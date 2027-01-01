@@ -1,8 +1,10 @@
+format: 2
 page: rail_0411
 printed: 401
-kind: through
+kind: timetable
 company: Baltimore & Ohio Railroad
-text: Linking 13 Great States with the Nation. Condensed Schedules of Through Trains
+text: Linking 13 great states with the Nation
+text: Condensed Schedules of Through Trains
 
 [signs]
 * = Daily
@@ -10,208 +12,217 @@ a = time shown is for P. & L. E. Station
 b = time shown is for Erie R.R. Station
 c = stops to receive passengers
 d = stops to leave passengers
-e = stops to discharge passengers from Cumberland and east; time shown is for B & O station
+e = stops to discharge passengers from Cumberland and east — time shown is for B & O station
 f = stops on signal to receive or discharge passengers
 n = daily, connecting service via Pittsburgh and P. & L. E. R.R.-Erie R.R.
-o = daily; train No. 70 via Grafton
+o = daily—train No. 70 via Grafton
 r = stops to leave passengers from Washington and east and to receive for Cincinnati and west
 t = time shown is for Howard Street Station
 u = time shown is for Union Terminal
 v = time shown is for B & O station
 x = stops to take passengers for east of McKeesport
 y = stops to leave passengers from New Castle and stations west and to receive passengers for stations east of McKeesport
-z = stops on notice to ticket agent to receive revenue passengers for South Chicago, 63d Street and Chicago
-■ = Stops to leave passengers from east of McKeesport and to take for New Castle and west
-♮ = Train 17 makes direct connection at Cleveland with N.Y.C. "Mercury" departing 7 45 a.m. for Toledo and Detroit
-□ = Train No. 69 via Grafton
-● = Stops only to leave passengers from Chicago, 63d Street, South Chicago
-♯ = Connecting service via Deshler
-: (two dots) = Week-day connection at Union Terminal; Sunday connection at Erie Station, via Pittsburgh
-√ = Stops to leave from stations east of McKeesport
-Ψ = Week-day connection from Union Terminal; Sunday connection leaves 6 00 p.m. from Erie Station, via Pittsburgh
-◆ = Note: The Capitol Limited, All Pullman Train
-(C. T.) = Central time
-(E. T.) = Eastern time
+z = stops on notice to ticket agent to receive revenue passengers for South Chicago, 63d Street and Chicago.
+■ = Stops to leave passengers from east of McKeesport and to take for New Castle and west.
+♮ = Train 17 makes direct connection at Cleveland with N.Y.C. "Mercury" departing 7 45 a.m. for Toledo and Detroit.
+□ = Train No. 69 via Grafton.
+• = Stops only to leave passengers from Chicago, 63d Street, South Chicago.
+♯ = Connecting service via Deshler.
+: = Week-day connection at Union Terminal; Sunday connection at Erie Station, via Pittsburgh.
+√ = Stops to leave from stations east of McKeesport.
+Ψ = Week-day connection from Union Terminal; Sunday connection leaves 6 00 p.m. from Erie Station, via Pittsburgh.
+♦ = The Capitol Limited, All Pullman Train.
 
-[table] New York, Philadelphia, Baltimore, Washington, Pittsburgh, Cleveland, Detroit, Chicago - Westward
-clock: Eastern; Chicago Central
+[note] (C. T.) Central time. (E. T.) Eastern time.
+
+[table] Westward: New York, Philadelphia, Baltimore, Washington, Pittsburgh, Cleveland, Detroit, Chicago
+at: 0.09 0.19 0.55 0.50
+clock: Eastern; Central at Chicago
 reads: down
-cols: 21 27-9 5 5-25 5-19 1-15 3-17 7 7-79
-name 7 = Shenandoah
+cols: | 21 27-9 5 5-25 5-19 1-15 3-17 7 7-79
+note 5 = Note ♦. The Capitol Limited, All Pullman Train.
+note 3-17 = ♮ (printed at the number 17)
 name 21 = Washingtonian
-note 3-17 = ♮ (at the number 17)
-name 3-17 = Cleveland Night Express
 name 5-25 = Columbian
 name 5-19 = Ambassador
-note 5 = ◆ The Capitol Limited, All Pullman Train.
-- *845 *1215p *1215p *1215p *115p *255p *620p *620p | Lve. New York (42d Street Station)
-- 845 1215p 1215p 1215p 115p 300p 620p 620p | Lve. Brooklyn (Eagle Bldg.)
-- 915 1245p 1245p 1245p 145p 330p 650p 650p | Lve. Liberty St. Sta. (C. of N.J.)
-- 930 100p 100p 100p 200p 345p 705p 705p | Lve. Jersey City (C. of N.J.)
-- 1054 224p 224p 224p 324p 509p 829p 829p | Lve. Wayne Jn. (Rdg. Co.)
-- 1110 241p 241p 241p 342p 526p 847p 847p | Lve. Philadelphia (Chestnut St.)
-- 1135 309p 309p 309p 407p 551p 912p 912p | Lve. Wilmington
-*900 1238p 418p 418p 418p 516p 707p 1022p 1022p | Lve. Baltimore (Mt. Royal)
-905 1243p 423p 423p 423p 521p 712p 1027p 1027p | Arr. Baltimore (Camden)
+name 3-17 = Cleveland Night Express
+name 7 = Shenandoah
+| ^ LEAVE | . AM PM PM *PM PM PM PM PM
+| lv New York, 42d Street Station | . *845 *1215p *1215p 1215p *115p *255p *620p *620p
+| lv Brooklyn (Eagle Bldg) | . 845 1215p 1215p 1215p 115p 300p 620p 620p
+| lv Liberty St. Sta. (C. of N.J.) | . 915 1245p 1245p 1245p 145p 330p 650p 650p
+| lv Jersey City (C. of N.J.) | . 930 100p 100p 100p 200p 345p 705p 705p
+| lv Wayne Jn. (Rdg. Co.) | . 1054 224p 224p 224p 324p 509p 829p 829p
+| lv Philadelphia (Chestnut St.) | . 1110 241p 241p 241p 342p 526p 847p 847p
+| lv Wilmington | AM 1135 309p 309p 309p 407p 551p 912p 912p
+| lv Baltimore (Mt. Royal) | *900 1238p 418p 418p 418p 516p 707p 1022p 1022p
+| ar Baltimore (Camden) | 905 1243p 423p 423p 423p 521p 712p 1027p 1027p
+| lv Baltimore (Camden) | 905 1245p 425p 425p 445p 525p 730p 1030p 1030p
 ---
-905 1245p 425p 425p 445p 525p 730p 1030p 1030p | Lve. Baltimore (Camden)
-950 130p 510p 510p 535p 610p 815p 1115p 1115p | Arr. Washington (Union Sta.)
+| ar Washington (Union Sta.) | 950 130p 510p 510p 535p 610p 815p 1115p 1115p
+| lv Washington (Union Sta.) | 1005 200p 530p 540p 550p 710p 830p 1140p 1150p
 ---
-1005 200p 530p 540p 550p 710p 830p 1140p 1150p | Lve. Washington (Union Sta.)
-1136 343p z700p z710p 724p 851p 1007p 115 127 | Lve. Martinsburg
-115p 531p z836p z847p 903p 1038p 1145p 257 310 | Lve. Cumberland
-409p 757p z1052p z1104p 1123p 100 206 526 535 | Arr. Connellsville
-√522p ■910p - - - - - ■639 e655 | Lve. Braddock (P. & L. E. Sta.)
-540p 930p 1210 1225 1251 228 335 700 v720 | Arr. Pittsburgh (P. & L. E. Sta.)
-600p 950p 1220 1235 1254 242 345 730 - | Lve. Pittsburgh (P. & L. E. Sta.)
-a740p 1125p - - 213 412 510 905 - | Lve. Youngstown
-- 1240 - - 310 535 t622 1005 - | Arr. Akron (Union Station)
+| lv Martinsburg | 1136 343p z700p z710p 724p 851p 1007p 115 127
+| lv Cumberland | 115p 531p z836p z847p 903p 1038p 1145p 257 310
+| ar Connellsville | 409p 757p z1052p z1104p 1123p 100 206 526 535
+| lv Braddock (P.&L.E.Sta.) | √522p ■910p - - - - - ■639 e655
+| ar Pittsburgh (P.&L.E.Sta.) | 540p 930p 1210 1225 1251 228 335 700 v720
+| lv Pittsburgh (P.&L.E.Sta.) | 600p 950p 1220 1235 1254 242 345 730 AM
+| lv Youngstown | a740p 1125p - - 213 412 510 905 .
+| ar Akron (Union Station) | . 1240 - - 310 535 t622 1005 .
+| ar Cleveland | b925p . n323 n323 . . u735 :1132 .
 ---
-b925p - n323 n323 - - u735 :1132 - | Arr. Cleveland
+| lv Akron (Union Station) | PM 1240 . - 310 535 AM 1005 .
 ---
-- 1240 - - 310 535 - 1005 - | Lve. Akron (Union Station)
-- 205 - - 430 703 - 1123 - | Arr. Willard
-- 332 - 521 - 826 - 1241p - | Arr. Deshler (Eastern time)
+| ar Willard | . 205 . - 430 703 . 1123 .
+| ar Deshler (Eastern time) | . 332 . 521 . 826 . 1241p .
+| ar Toledo (Eastern time) | . d530 . . d630 . . ♯305p .
 ---
-- d530 - - d630 - - ♯305p - | Arr. Toledo (Eastern time)
-- 720 - - 750 - - ♯710p - | Arr. Detroit (Mich. Cent. Sta.)
+| ar Detroit (Mich. Cent. Sta.) | . 720 . . 750 . . ♯710p .
+| ar Garrett (Eastern time) | . 445 605 623 . 942 . 147p .
 ---
-- 445 605 623 - 942 - 147p - | Arr. Garrett (Eastern time)
-- 635 749 802 - 1205p - 320p - | Arr. Chicago (63d St.) (C. T.)
-- 700 815 825 - 1230p - 345p - | Arr. Chicago (Grand Cent. Sta.) (Central time)
+| ar Chicago (63d St.) (C.T.) | . 635 749 802 . 1205p . 320p .
+| ar Chicago (Grand Cent. Sta.) (Central time) | . 700 815 825 . 1230p . 345p .
+| ^ | . AM AM AM . PM . PM .
 
-[table] New York, Philadelphia, Baltimore, Washington, Pittsburgh, Cleveland, Detroit, Chicago - Eastward
-clock: Eastern; Chicago Central
+[table] Eastward: Chicago, Detroit, Cleveland, Pittsburgh, Washington, Baltimore, Philadelphia, New York
+at: 0.55 0.19 0.955 0.50
+clock: Central at Chicago; Eastern from Garrett
 reads: down
-cols: 10-510 80-18-2 18-2 20-6 26-6 6 8 22
-name 8 = Shenandoah
-name 22 = Washingtonian
+cols: | 10-510 80-18-2 18-2 20-6 26-6 6 8 22
+note 6 = Note ♦. The Capitol Limited, All Pullman Train.
 name 18-2 = Cleveland Night Express
 name 20-6 = Ambassador
 name 26-6 = Columbian
-note 6 = ◆ The Capitol Limited, All Pullman Train.
-*1040 - - - *400p *430p *1100p - | Lv. Chicago (Gd. Cent. Sta.)
-1103 - - - 423p 453p 1123p - | Lv. Chicago (63d St.) (C. T.)
-255p - - - 748p 820p 246 - | Lv. Garrett (Eastern time)
-417p - - - - - 353 - | Ar. Deshler
+name 8 = Shenandoah
+name 22 = Washingtonian
+[note] "Ar. New York—" stands as a heading under "42d St. Station".
+| ^ LEAVE | AM . . . PM . . .
+| lv Chicago (Gd. Cent. Sta.) (C.T.) | *1040 . . . *400p *430p *1100p .
+| lv Chicago (63d St.) (C.T.) | 1103 . . . 423p 453p 1123p .
+| lv Garrett (Eastern time) | 255p . . . 748p 820p 246 .
+| ar Deshler | 417p . . PM - . 353 .
 ---
-- - - *545p - - ♯1150p - | Lv. Detroit (Mich. Central Sta.)
-- - - c705p - - c125 - | Lv. Toledo (Eastern time)
+| lv Detroit (Mich. Central Sta.) | . . . *545p . . ♯1150p .
+| lv Toledo (Eastern time) | . . . c705p . . c125 .
 ---
-417p - - - - - 353 - | Lv. Deshler (Eastern time)
-555p - - 904p 1007p 1028p 510 - | Lv. Willard
-725p - - 1020p 1120p 1140p 625 - | Ar. Akron (Union Station)
+| lv Deshler (Eastern time) | 417p . . . - . 353 .
+| lv Willard | 555p . . 904p 1007p 1028p 510 .
+| ar Akron (Union Station) | 725p . *PM 1020p 1120p 1140p 625 *AM
+| lv Cleveland | Ψ540p . u815p . . . n420 b800
 ---
-Ψ540p - u815p - - - n420 b800 | Lv. Cleveland
+| lv Akron (Union Station) | 725p . t920p 1020p 1120p 1140p 625 .
 ---
-725p - t920p 1020p 1120p 1140p 625 - | Lv. Akron (Union Station)
-840p - 1025p 1120p 1220 1235 725 a940 | Lv. Youngstown
-1025p - 1155p 100 149 203 900 1115 | Ar. Pittsburgh (P. & L. E. Sta.)
-1055p v1150p 1208 112 154 206 920 1140 | Lv. Pittsburgh (P. & L. E. Sta.)
-y1113p v1208 - - - - y936 1158 | Lv. Braddock (P. & L. E. Sta.)
-1228 125 138 237 318 - 1052 113p | Lv. Connellsville
-305 350 403 500 531 544 112p 342p | Ar. Cumberland
-446 538 550 645 706 ●720 250p 526p | Lv. Martinsburg
-630 720 730 825 840 855 430p 710p | Ar. Washington (Un. Sta.)
+| lv Youngstown | 840p . 1025p 1120p 1220 1235 725 a940
+| ar Pittsburgh (P.&L.E.Sta.) | 1025p *PM 1155p 100 149 203 900 1115
+| lv Pittsburgh (P.&L.E.Sta.) | 1055p v1150p 1208 112 154 206 920 1140
+| lv Braddock (P.&L.E.Sta.) | y1113p v1208 - - - - y936 1158
+| lv Connellsville | 1228 125 138 237 318 - 1052 113p
+| ar Cumberland | 305 350 403 500 531 544 112p 342p
+| lv Martinsburg | 446 538 550 645 706 •720 250p 526p
+| ar Washington (Un. Sta.) | 630 720 730 825 840 855 430p 710p
+| lv Washington (Un. Sta.) | 700 745 745 840 915 915 500p 730p
 ---
-700 745 745 840 915 915 500p 730p | Lv. Washington (Un. Sta.)
-738 825 825 925 953 953 538p 815p | Ar. Baltimore (Camden)
+| ar Baltimore (Camden) | 738 825 825 925 953 953 538p 815p
+| lv Baltimore (Camden) | 740 840 840 955 955 955 540p PM
 ---
-740 840 840 955 955 955 540p - | Lv. Baltimore (Camden)
-746 846 846 1001 1001 1001 546p - | Lv. Baltimore (Mt. Royal)
-900 952 952 1106 1106 1106 653p - | Lv. Wilmington
-928 1023 1023 1137 1137 1137 721p - | Ar. Philadelphia (Chest. St.)
-946 1041 1041 1156 1156 1156 741p - | Ar. Wayne Jn. (Rdg. Co.)
-1110 1205p 1205p 120p 120p 120p 905p - | Ar. Jersey City (C. of N.J.)
-1124 1220p 1220p 134p 134p 134p 920p - | Ar. Liberty St. Sta. (C. of N.J.)
-1200p 1250p 1250p 210p 210p 210p 950p - | Ar. Brooklyn (Eagle Bldg.)
-1150 1250p 1250p 200p 200p 200p 940p - | Ar. New York (42d St. Station)
+| lv Baltimore (Mt. Royal) | 746 846 846 1001 1001 1001 546p .
+| lv Wilmington | 900 952 952 1106 1106 1106 653p .
+| ar Philadelphia (Chest. St.) | 928 1023 1023 1137 1137 1137 721p .
+| ar Wayne Jn. (Rdg. Co.) | 946 1041 1041 1156 1156 1156 741p .
+| ar Jersey City (C. of N.J.) | 1110 1205p 1205p 120p 120p 120p 905p .
+| ar Liberty St. Sta. (C. of N.J.) | 1124 1220p 1220p 134p 134p 134p 920p .
+| ar Brooklyn (Eagle Bldg) | 1200 1250p 1250p 210p 210p 210p 950p .
+| ar New York, 42d St. Station | 1150 1250p 1250p 200p 200p 200p 940p .
+| ^ | AM PM PM PM PM PM PM .
 
-[table] New York, Philadelphia, Baltimore, Washington, Cincinnati, Louisville, St. Louis - Westward
-clock: Eastern; Louisville, North Vernon, Vincennes and St. Louis Central
+[table] New York, Philadelphia, Baltimore, Washington, Cincinnati, Louisville, St. Louis — Westward
+at: 0.09 0.515 0.515 0.815
+clock: Eastern; Central where said
 reads: down
-cols: 511-11 511-75 1 3 523-167-23
-name 511-11 = The Cincinnatian. All-Coach Streamliner.
-name 511-75 = The Cincinnatian. All-Coach Streamliner.
+cols: | 511-11 511-75 1 No.3 523-167-23
+name 511-11,511-75 = The Cincinnatian. All-Coach Streamliner. (printed sideways between the two columns)
 name 1 = National Limited
-name 3 = The Diplomat
-*1220 *1220 *115p *255p *410p | Lve. New York (42d St. Sta.)
-1130p 1130p 115p 300p 415p | Lve. Brooklyn (Eagle Bldg.)
-1245 1245 145p 330p 445p | Lve. Liberty St. Sta. (C. of N.J.)
-102 102 200p 345p 500p | Lve. Jersey City (C. of N.J.)
-306 306 324p 509p 624p | Lve. Wayne Junc. (Rdg. Co.)
-330 330 342p 526p 641p | Lve. Philadelphia (Chestnut St.)
-400 400 407p 551p 706p | Lve. Wilmington
+name No.3 = The Diplomat
+| ^ LEAVE | AM AM PM . PM
+| lv New York (42d St. Sta.) | *1220 *1220 *115p *255p{PM} *410p
+| lv Brooklyn (Eagle Bldg) | 1130p 1130p 115p 300p{PM} 415p
+| lv Liberty St. Sta. (C. of N.J.) | 1245 1245 145p 330p{PM} 445p
+| lv Jersey City (C. of N.J.) | 102 102 200p 345p{PM} 500p
+| lv Wayne Junc. (Rdg. Co.) | 306 306 324p 509p{PM} 624p
+| lv Philadelphia (Chestnut St.) | 330 330 342p 526p{PM} 641p
+| lv Wilmington | 400 400 407p 551p{PM} 706p
 ---
-*640 *800 516p 707p 811p | Lve. Baltimore (Mt. Royal Sta.)
-645 805 521p 712p 816p | Arr. Baltimore (Camden Sta.)
+| lv Baltimore (Mt. Royal Sta.) | *640 *800 516p 707p{PM} 811p
+| ar Baltimore (Camden Sta.) | 645 805 521p 712p{PM} 816p
 ---
-645 805 525p 715p 900p | Lve. Baltimore (Camden Sta.)
-735 850 610p 800p 1005p | Arr. Washington (Union Sta.)
+| lv Baltimore (Camden Sta.) | 645 805 525p 715p{PM} 900p
+| ar Washington (Union Sta.) | 735 850 610p 800p{PM} 1005p
 ---
-*800 *900 630p 820p *1030p | Lve. Washington (Union Sta.)
-1002 1023 804p 952p 1230 | Lve. Martinsburg
-1153 - - - 210 | Arr. Cumberland
-320p 213p 1223 203 600 | Arr. Grafton
-410p 253p r105 247 703 | Lve. Clarksburg
-- - - - □945 | Arr. Connellsville
-637p 442p 312 453 925 | Arr. Parkersburg (Sixth St. Sta.)
-913p 633p 512 700 - | Lve. Chillicothe
-1135p 830p 715 910 - | Arr. Cincinnati (Union Term.)
+| lv Washington (Union Sta.) | *800 *900 630p 820p{PM} *1030p
+| lv Martinsburg | 1002 1023 804p 952p{PM} 1230
+| ar Cumberland | 1153 - . . 210
+| ar Grafton | 320p 213p 1223 203{AM} 600
+| lv Clarksburg | 410p 253p r105 247{AM} 703
+| ar Connellsville | . . . . □945
+| ar Parkersburg (Sixth St. Sta.) | 637p 442p 312 453{AM} 925
+| lv Chillicothe | 913p 633p 512 700{AM} AM
+| ar Cincinnati (Union Term.) | 1135p 830p 715 910{AM} .
 ---
-145 *1205 915 - - | Arr. Indianapolis (N. Y. Central)
+| ar Indianapolis (N.Y. Central) | 145 *1205 915 . .
 ---
-- - *730 *925 - | Lve. Cincinnati (Eastern time)
-- - 1005 1125 - | Arr. Louisville (Central time)
+| lv Cincinnati (Eastern time) | AM AM *730 *925{AM} .
+| ar Louisville (Central time) | PM . 1005 1125{AM} .
 ---
-*1135p - - *825 - | Lve. Louisville (Central time)
-1247 - - 933 - | Arr. North Vernon (Cent. time)
+| lv Louisville (Central time) | *1135p . . *825{AM} .
+| ar North Vernon (Cent. time) | 1247 . . 933{AM} .
 ---
-*1210 - *730 *925 - | Lve. Cincinnati (Eastern time)
-405 - 1011 1217p - | Lve. Vincennes (Central time)
-740 - 100p 330p - | Arr. St. Louis (Central time)
+| lv Cincinnati (Eastern time) | *1210 . *730 *925{AM} .
+| lv Vincennes (Central time) | 405 . 1011 1217p{PM} .
+| ar St. Louis (Central time) | 740 . 100p 330p{PM} .
+| ^ | AM . PM . .
 
-[table] New York, Philadelphia, Baltimore, Washington, Cincinnati, Louisville, St. Louis - Eastward
-clock: Eastern; St. Louis, Vincennes, North Vernon and Louisville Central
+[table] St. Louis, Louisville, Cincinnati, Washington, Baltimore, Philadelphia, New York — Eastward
+at: 0.515 0.515 0.955 0.815
+clock: Central; Eastern from Cincinnati
 reads: down
-cols: 24-10-510 2 4 76 12-528
+cols: | 24-10-510 2 No.4 76 12-528
 name 2 = National Limited
-name 4 = The Diplomat
+name No.4 = The Diplomat
 name 76 = The Cincinnatian. All-Coach Streamliner.
-- *955 *130p - *1120p | Lve. St. Louis (Central time)
-- 1244p 426p - 158 | Lve. Vincennes (Central time)
-- 600p 940p - 750 | Arr. Cincinnati (Eastern time)
+| ^ LEAVE | . AM . . PM
+| lv St. Louis (Central time) | . *955 *130p{PM} . *1120p
+| lv Vincennes (Central time) | . 1244p 426p{PM} . 158
+| ar Cincinnati (Eastern time) | . 600p 940p{PM} . 750
 ---
-- *330p *723p - *555 | Lve. North Vernon (Cent. time)
-- 445p 850p - 740 | Arr. Louisville (Central time)
+| lv North Vernon (Cent. time) | . *330p *723p{PM} . *555
+| ar Louisville (Central time) | . 445p 850p{PM} . 740
 ---
-- *140p *515p - - | Lve. Louisville (Central time)
-- 600p 940p - - | Arr. Cincinnati (Eastern time)
+| lv Louisville (Central time) | . *140p *515p{PM} . .
+| ar Cincinnati (Eastern time) | . 600p 940p{PM} AM .
 ---
-- *145p *520p *420 - | Lve. Indianapolis (N. Y. Central)
+| lv Indianapolis (N.Y. Central) | . *145p *520p{PM} *420 .
 ---
-- *620p *1010p *845 *905 | Lve. Cincinnati (Union Term.)
-- 825p 1224 1035 1155 | Lve. Chillicothe
-*800p 1024p 227 1230p 215p | Lve. Parkersburg (Sixth St. Sta.)
-o735p - - - - | Lve. Connellsville
-1027p 1228 431 217p 441p | Lve. Clarksburg
-1110p 122 520 258p 525p | Lve. Grafton
-240 - - - 836p | Arr. Cumberland
+| lv Cincinnati (Union Term.) | . *620p *1010p{PM} *845 *905
+| lv Chillicothe | PM 825p 1224{AM} 1035 1155
+| lv Parkersburg (Sixth St. Sta.) | *800p 1024p 227{AM} 1230p 215p
+| lv Connellsville | o735p . . . .
+| lv Clarksburg | 1027p 1228 431{AM} 217p 441p
+| lv Grafton | 1110p 122 520{AM} 258p 525p
+| ar Cumberland | 240 . . . 836p
+| lv Martinsburg | 446 600 940{AM} 651p 1025p
 ---
-446 600 940 651p 1025p | Lve. Martinsburg
-630 740 1120 815p 1159p | Arr. Washington (Union Sta.)
+| ar Washington (Union Sta.) | 630 740 1120{AM} 815p 1159p
+| lv Washington (Union Sta.) | 700 800 1140{AM} 830p 100
 ---
-700 800 1140 830p 100 | Lve. Washington (Union Sta.)
-738 838 1218p 908p 145 | Arr. Baltimore (Camden Sta.)
----
-740 840 1220p 910p 148 | Lve. Baltimore (Camden Sta.)
-746 846 1226p 915p 203 | Lve. Baltimore (Mt. Royal Sta.)
-900 952 138p - f328 | Lve. Wilmington
-928 1023 207p - 403 | Arr. Philadelphia (Chestnut St.)
-946 1041 226p - 434 | Arr. Wayne Junc. (Rdg. Co.)
-1110 1205p 350p - 630 | Arr. Jersey City (C. of N.J.)
-1124 1220p 404p - 650 | Arr. Liberty St. Sta. (C. of N.J.)
-1200p 1250p 440p - 720 | Arr. Brooklyn (Eagle Bldg.)
-1150 1250p 430p - 710 | Arr. New York (42d St. Sta.)
-
-[skipped] B&O emblems
+| ar Baltimore (Camden Sta.) | 738 838 1218p{PM} 908p 145
+| lv Baltimore (Camden Sta.) | 740 840 1220p{PM} 910p 148
+| lv Baltimore (Mt. Royal Sta.) | 746 846 1226p{PM} 915p 203
+| lv Wilmington | 900 952 138p{PM} PM f328
+| ar Philadelphia (Chestnut St.) | 928 1023 207p{PM} . 403
+| ar Wayne Junc. (Rdg. Co.) | 946 1041 226p{PM} . 434
+| ar Jersey City (C. of N.J.) | 1110 1205p 350p{PM} . 630
+| ar Liberty St. Sta. (C. of N.J.) | 1124 1220p 404p{PM} . 650
+| ar Brooklyn (Eagle Bldg) | 1200 1250p 440p{PM} . 720
+| ar New York (42d St. Sta.) | 1150 1250p 430p{PM} . 710
+| ^ | AM PM . . AM

@@ -1,51 +1,60 @@
+format: 2
 page: rail_0454
 printed: 444
 kind: timetable
 company: Erie Railroad
+text: Eastern Standard time.
 
 [signs]
-† = Daily, except Sunday
-§ = Sunday only
-c = Stops on signal to discharge passengers
-f = Stops on signal to receive and discharge passengers
-h = Runs holidays only
-k = Saturday only
-v = Daily, except Saturday and Sunday
-♯ = Bus will run only on holidays, February 12 and November 2
-● = No baggage carried
-◆ = Motor coach between New York (Times Square Bus Terminal) and Susquehanna Transfer
-+ = Coupon stations
+† = Daily, except Sunday.
+§ = Sunday only.
+c = Stops on signal to discharge passengers.
+f = Stops on signal to receive and discharge passengers.
+h = Runs holidays only.
+k = Saturday only.
+v = Daily, except Saturday and Sunday.
+# = Bus will run only on holidays, February 12 and November 2.
+● = No baggage carried.
+◆ = Motor coach between New York (Times Square Bus Terminal) and Susquehanna Transfer.
++ = Coupon stations.
 
-[table 36] New York & Greenwood Lake Ry. - New York-Essex Fells-Wanaque-Midvale, Sunday schedules
+[note] Holidays—The term "holidays" in timetables refers to New Year's Day, Lincoln's Birthday, Washington's Birthday, Memorial Day, Independence Day, Labor Day, Columbus Day, Election Day (November 2), Thanksgiving Day and Christmas Day.
+
+[table 36] New York & Greenwood Lake Ry. New York-Essex Fells-Wanaque-Midvale
+at: 0.11 0.135 0.96 0.445
 date: 1947-09-28
-clock: Eastern Standard
+clock: Eastern
 cols: 543 539 535 517 513 509 505 501 | 580 550 524 484 530 552 534 536
-days: ● ● ● - - - - ● | ● ● - - - ● ● ●
-§1015p §815p §650p §430p §310p §1110 §830 §1230 | 0 leave New York, Chambers Street, arrive {+} | 744 1024 239p 439p 639p 754p 954p 1124p
+text: Sunday Schedules. For schedules of week-day trains, see Table 35.
+text: For Schedules New York, Forest Hill and West Orange, see Table 34.
+● ● ● . . . . ● | ^ LEAVE] [ARRIVE | ● ● . . . ● ● ●
+PM PM PM PM PM AM AM AM | 0 New York {+} | AM AM PM PM PM PM PM PM
+§1015p §815p §650p §430p §310p §1110 §830 §1230 | Chambers Street | 744 1024 239p 439p 639p 754p 954p 1124p
 1035p 835p 703p 446p 325p 1130 858 1250 | Jersey City {+} | 730 1010 227p 427p 616p 732p 942p 1112p
 1048p 848p 716p 458p 338p 1142 910 104 | 7.8 Arlington | 717 958 215p 415p 603p 720p 923p 1059p
-c 850p 718p - - f1144 f912 c | 8.5 West Arlington | 714 f956 - c 600p f718p - -
+c- 850p 718p - - f1144 f912 c- | 8.5 West Arlington | 714 f956 - c- 600p f718p - -
 1052p 852p 720p 501p 341p 1146 914 108 | 8.9 North Newark | 712 954 212p 413p 558p 716p 918p 1055p
-c 854p 722p 503p 343p 1148 916 110 | 9.5 Forest Hill | 710 952 210p 411p 554p 714p c -
-c 856p 724p 505p - f1150 f918 112 | 10.4 Belwood Park | 707 - - - - f712p - -
+c- 854p 722p 503p 343p 1148 916 110 | 9.5 Forest Hill | 710 952 210p 411p 554p 714p c- -
+c- 856p 724p 505p - f1150 f918 112 | 10.4 Belwood Park | 707 - - - - f712p - -
 1057p 858p 726p 507p 346p 1152 f920 114 | 10.9 Orchard Street | 705 949 208p 409p 549p 710p 916p 1047p
-c 900p 728p 509p 348p c 922 116 | 11.2 Bloomfield (Walnut St.) | 703 947 206p 407p 547p 708p 914p 1045p
+c- 900p 728p 509p 348p c- 922 116 | 11.2 Bloomfield (Walnut St.) | 703 947 206p 407p 547p 708p 914p 1045p
 1101p 902p 730p 512p 350p - 924 118 | 11.9 Glen Ridge | 701 945 204p 405p 545p 706p 912p 1043p
 1104p 905p 733p 515p 354p 1159 926 121 | 12.9 Montclair {+} | 659 943 202p 403p 542p 704p 910p 1041p
 1106p 907p 736p 518p 357p 1202p 928 123 | 13.8 Watchung Ave. (Montclair) | 657 941 200p 401p 539p 702p 908p 1039p
 1109p 909p 739p 521p 400p 1205p 930 126 | 14.7 Upper Montclair | 655 939 158p 359p 536p 700p 906p 1037p
-c 911p 741p 523p 402p f1207p 932 128 | 15.2 Mountain Avenue | 653 937 156p 357p 533p 658p - c
-c 913p 743p 525p 404p f1209p f934 130 | 15.8 Montclair Heights | 651 f935 154p 355p 531p 656p - 1034p
+c- 911p 741p 523p 402p f1207p 932 128 | 15.2 Mountain Avenue | 653 937 156p 357p 533p 658p - c-
+c- 913p 743p 525p 404p f1209p f934 130 | 15.8 Montclair Heights | 651 f935 154p 355p 531p 656p - 1034p
 1117p 918p 747p 530p 408p 1211p f938 134 | 17.4 arr. Great Notch lve. | 647 930 150p 351p 526p 652p 902p 1032p
 ---
-~ | 17.4 lve. Great Notch arr. | ~
-~ | 19.4 Cedar Grove | ~
-~ | 21.1 Verona | ~
-~ | 22.2 Caldwell | ~
-~ | 23.2 arrive Essex Fells leave | ~
+. . . . . . . . | 17.4 lve. Great Notch arr. | . . . . . . . .
+. . . . . . . . | 19.4 Cedar Grove | . . . . . . . .
+. . . . . . . . | 21.1 Verona | . . . . . . . .
+. . . . . . . . | 22.2 Caldwell | . . . . . . . .
+. . . . . . . . | 23.2 Essex Fells | . . . . . . . .
+. . . . . . . . | ^ ARRIVE] [LEAVE | . . . . . . . .
 ---
 1122p 923p 752p 535p 412p 1216p 943 139 | 19.6 lve. Little Falls arr. | 642 925 145p 347p 521p 647p 857p 1028p
-c 925p c f537p - - f945 c | 20.1 Singac | 640 f923 142p f344p - f645p - -
+c- 925p c- f537p - - f945 c- | 20.1 Singac | 640 f923 142p f344p - f645p - -
 1126p 928p 756p 540p 417p 1221p 948 143 | 22.5 Mountain View | 637 920 139p 342p 515p 642p 853p 1024p
 1129p 931p 759p 543p 420p 1224p 951 146 | 23.4 Wayne | 634 917 136p 339p 512p 639p 849p 1023p
 1132p 934p 802p 546p 423p 1227p 954 149 | 24.9 Pequannock | 631 914 133p 336p 509p 636p 846p 1021p
@@ -54,31 +63,30 @@ c 925p c f537p - - f945 c | 20.1 Singac | 640 f923 142p f344p - f645p - -
 1138p 941p 809p 553p 431p 1236p 1001 156 | 28.6 Pompton | 624 907 126p 329p 502p 629p 841p 1016p
 - - - - - - - - | 29.2 Pompton Junction | - - - - - - - -
 1143p 946p 813p 557p 435p 1241p 1005 200 | 30.8 Haskell | 619 903 123p 325p 458p 624p 838p 1013p
-1146p 949p 816p 600p 439p 1245p 1009 203 | 32.3 arrive Wanaque-Midvale leave | §616 §900 §120p §322p §455p §621p §835p §1010p
+1146p 949p 816p 600p 439p 1245p 1009 203 | 32.3 Wanaque-Midvale | §616 §900 §120p §322p §455p §621p §835p §1010p
+PM PM PM PM PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM PM PM PM PM
 
-[note] Sunday Schedules. For schedules of week-day trains, see Table 35.
-[note] For Schedules New York, Forest Hill and West Orange, see Table 34.
-
-[table 37] Northern Railroad of New Jersey - New York and Nyack
+[table 37] Northern Railroad of New Jersey. New York and Nyack
+at: 0.11 0.555 0.66 0.89
 date: 1947-09-28
-clock: Eastern Standard
+clock: Eastern
 cols: 1105 1103 1103@2 1101 1101@2 1183 | 1100 1102 1104
-days: - ● ● - - ● | - ● ●
 note 1105 = Will not run holidays. Will run holidays, February 12 and November 2.
 note 1103 = Will run holidays only.
 note 1103@2 = Will not run holidays.
 note 1101@2 = Will not run holidays.
 note 1102 = Will not run holidays. Will run holidays, February 12 and November 2.
 note 1104 = Will not run holidays.
-= New York
-<< Motor Coach (see ◆)
-● ♯525p v525p ● ● k115p | 0 Times Square Bus Term., 260 W. 42d St., bet. 7th and 8th Avenues {◆} | ● 832 853
->>
+. ● ● . . ● | ^ LEAVE] [ARRIVE | . ● ●
+. PM PM . . PM | ^ New York | . AM AM
+● #525p v525p ● ● k115p | 0 Times Square Bus Term., 260 W. 42d St. {◆} {bet. 7th and 8th Avenues} | ● 832 853
 ---
-v620p 528p v528p k500p v500p k110p | 0 lve. New York (Chambers Street) arr. {+} | 727 834 857
+PM PM PM PM PM PM | ^ LVE.] New York [ARR. | AM AM AM
+v620p 528p v528p k500p v500p k110p | 0 Chambers Street {+} | 727 834 857
+---
 635p 540p 540p 515p 515p 127p | Jersey City {+} | 712 822 844
 ---
-- ♯549p 549p - - 137p | Susquehanna Transfer | - 813 835
+. #549p 549p . . 137p | Susquehanna Transfer | . 813 835
 ---
 - - - - - - | 6.1 North Bergen | - - -
 - - - - - - | 6.9 New Durham | - - -
@@ -101,24 +109,26 @@ v620p 528p v528p k500p v500p k110p | 0 lve. New York (Chambers Street) arr. {+} 
 731p 638p 638p 606p 606p 220p | 25.8 Piermont | 617 725 752
 - 642p 642p 610p 610p f224p | 27.1 Grand View | - 722 749
 737p 646p 646p 614p 614p 228p | 28.5 South Nyack | 612 719 746
-739p 648p 648p 621p 616p 230p | 29.0 arrive Nyack leave {+} | †610 †717 v744
+739p 648p 648p 621p 616p 230p | 29.0 Nyack {+} | †610 †717 v744
+PM PM PM PM PM PM | ^ ARRIVE] [LEAVE | AM AM AM
 
 [table 38] Suffern-Spring Valley-Sparkill
-= Freight Service only.
-| 0 Suffern
-| 2.9 Tallmans
-| 5.3 Monsey
-| 6.6 Spring Valley
-| 9.1 Nanuet
-| 13.5 Blauvelt
-| 14.5 Orangeburg
-| 16.1 Sparkill
+at: 0.67 0.565 0.96 0.70
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Suffern | .
+. | 2.9 Tallmans | .
+. | 5.3 Monsey | .
+. | 6.6 Spring Valley | .
+. | 9.1 Nanuet | .
+. | 13.5 Blauvelt | .
+. | 14.5 Orangeburg | .
+. | 16.1 Sparkill | .
 
 [table 39] Plains to Suscon
-= Freight Service only.
-| 0 Plains
-| 3.4 Yatesville
-| 8.0 Suscon
-
-[note] Holidays: The term "holidays" in time-tables refers to New Year's Day, Lincoln's Birthday, Washington's Birthday, Memorial Day, Independence Day, Labor Day, Columbus Day, Election Day (November 2), Thanksgiving Day and Christmas Day.
-[skipped] Erie emblem; empty columns
+at: 0.67 0.72 0.96 0.825
+cols: - | -
+note #1,#2 = Freight Service only.
+. | 0 Plains | .
+. | 3.4 Yatesville | .
+. | 8.0 Suscon | .

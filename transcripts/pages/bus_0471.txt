@@ -1,21 +1,23 @@
+format: 2
 page: bus_0471
 printed: 467
-kind: timetable, ship
-company: Interstate Busses Corporation / Massachusetts Steamship Lines, Inc.
+kind: timetable
+company: Interstate Busses Corporation
+text: 172 Memorial Avenue, West Springfield, Mass.
 text: Tables 2439-2441
 
 [note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
 
-[table 2439] Providence - Springfield - Pittsfield - Albany - Schenectady
-company: Interstate Busses Corporation, 172 Memorial Avenue, West Springfield, Mass.
+[table 2439] PROVIDENCE-SPRINGFIELD-PITTSFIELD-ALBANY-SCHENECTADY
+at: 0.03 0.09 0.73 0.43
 date: 1948-04-08
-clock: Eastern Daylight Saving Time
+clock: Eastern Daylight Saving
 cols: - - - - - - - - - - - | - - - - - - - - -
 days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly - | Dly Dly Dly Dly Dly Dly Dly Dly Sun
-ø (small diamond crossed by a stroke) = Sundays and Holidays only.
-x (hourglass) = By connection.
-✤ (four-leaved cross) = Via Jacobs Ladder.
-▲ (small triangle) = Agency stations to which baggage may be checked.
+♦ = Sundays and Holidays only.
+⧗ (printed like a capital I with broad ends) = By connection.
+✤ = Via Jacobs Ladder.
+△ = Agency stations to which baggage may be checked.
 ■ = Saturdays, Sundays and Holidays.
 (1) = Greyhound Lines.
 (2) = New England Transp. Co.
@@ -23,157 +25,154 @@ x (hourglass) = By connection.
 (4) = Peter Pan Bus Lines.
 (5) = Rhode Island Bus Co.
 b = Via B. & W. Lines.
-⁑ (upright bar with a knob at both ends) = Sunday only.
-♀ (upright bar with a knob at the top) = Monday only.
+‡ (printed like two drops) = Sunday only.
+♟ (printed like a drop head up) = Monday only.
 ● = Friday, Saturday, Sunday and Holidays only.
 ◇ = Daily except Sundays and Holidays.
-note #2 rows Springfield to Pittsfield = Via Greyhound Lines
-note #10 rows Springfield to Holyoke = Via North'ton (Northampton)
-note #11 rows Springfield to Pittsfield = Via Greyhound Lines
-note #11 rows Springfield to Buffalo = Dly (printed above the A M in this column, beside the Boston rows; the rows above it stand under P M without a day)
-note #14 rows Springfield to Holyoke = Via North'ton (Northampton)
-note #17 rows Springfield to Holyoke = Via North'ton (Northampton)
-== (2) New England Transp. Co.
-- 740p 440p 140p - 1110 910 ◇640 - - 1040p | lv New Bedford, Mass. {(2)} | 1205p 235p 435p 735p 1025p - 1235 - -
-- 815p 515p 215p - 1145 945 ◇725 - - 1115p | lv Fall River, Mass. {(2)} | 1100 200p 400p 700p 945p - 1200 - -
-- 855p 555p 255p - 1225p 1025 ◇805 - - 1155p | ar Providence, R.I. {(2)} | 1045 115p 315p 615p 910p - 1115p - -
+note #11 rows Westfield to Dalton = Via Greyhound Lines
+note #2 rows Westfield to Dalton = Via Greyhound Lines
+note #10 rows Westfield to Lenox = Via North'ton
+note #14 rows Westfield to Lenox = Via North'ton
+note #17 rows Westfield to Lenox = Via North'ton
+AM PM PM PM PM AM AM AM AM AM PM | ^ | PM PM PM PM PM PM AM AM AM
+. 740p 440p 140p? . 1110 910 ◇640 . . 1040p | lv New Bedford, Mass. (2) ar | 1205p 235p 435p 735p 1025p . 1235 . .
+. 815p 515p 215p . 1145 945 ◇725 . . 1115p | lv Fall River, Mass. (2) ar | 1100 200p 400p 700p 945p . 1200 . .
+. 855p 555p 255p . 1225p 1025 ◇805 . . 1155p | ar Providence, R.I. (2) lv | 1045 115p 315p 615p 910p . 1115p . .
 ---
-== (3) Short Line
-- 730p 500p 200p - 1030 830 630 - - 1030p | lv Newport {(3)} | 1215p 215p 415p 745p 1025p - 125 - -
-- 840p 610p 310p - 1140 940 740 - - 1140p | ar Providence {(3)} | 1105 105p 305p 635p 915p - 1215 - -
+. 730p 500p 200p . 1030 830 630 . . 1030p | lv Newport (3) ar | 1215p 215p 415p 745p 1025p . 125 . .
+. 840p 610p 310p . 1140 940 740 . . 1140p | ar Providence (3) lv | 1105 105p 305p 635p 915p . 1215 . .
 ---
-== (5) Rhode Island Bus Co.
-- 655p 355p 1201p - 925 - ø705 - - 800p | lv Narragansett {▲ (5)} | 1230p 355p 545p - 1030p - - - -
-- 830p 535p 230p - 1040 830 740 - - 920p | lv Quonset Naval Base {▲ (5)} | 1200p ↑ 430p 800p 1000p - - - 715
-- 915p 615p 315p - 1125 915 815 - - 1005p | ar Providence {(5)} | 1115 245p 340p 715p 915p - - - 630
+. 655p 355p 1201p . 925 . ♦705 . . 800p | lv Narragansett {△} (5) ar | 1230p 355p 545p . 1030p . . . .
+. 830p 535p 230p . 1040 830 740 . . 920p | lv Quonset Naval Base {△} (5) ar | 1200p ↑ 430p 800p 1000p . . . 715
+. 915p 615p 315p . 1125 915 815 . . 1005p | ar Providence (5) lv | 1115 245p 340p 715p 915p . . . 630
 ---
-== Interstate Busses Corporation
-- 915p 615p 315p - 1230p 1030 815 - - ♀1215 | lv Providence {▲} | 1045 100p 300p 615p 900p - 1150p - ♀310
-- 945p 645p 345p - 100p 1100 845 - - ↓ | Chepachet, R.I. | 1010 1230p 230p 545p 830p - 1120p - -
-- 1005p 710p 410p - 125p 1125 910 - - ♀105 | Putnam, Conn. | 950 1205p 205p 520p 805p - 1100p - ♀220
-- 1035p 745p 445p - 155p 1155 940 - - ♀135 | Southbridge, Mass. | 915 1125 125p 440p 730p - 1025p - ♀150
-- 1125p 825p 525p - 240p 1240p 1025 - - ♀215 | Palmer | 840 1045 1245p 400p 645p - 945p - ♀115
-- 1150p 855p 555p - 310p 110p 1055 - - ♀245 | ar Springfield {▲} | 805 1015 1215p 330p 615p - 915p - ♀1245
+. 915p 615p 315p . 1230p 1030 815 . . ♟1215 | lv Providence {△} ar | 1045 100p 300p 615p 900p . 1150p . ♟310
+. 945p 645p 345p . 100p 1100 845 . . ↓ | Chepachet, R.I. | 1010 1230p 230p 545p 830p . 1120p . .
+. 1005p 710p 410p . 125p 1125 910 . . ♟105 | Putnam, Conn. | 950 1205p 205p 520p 805p . 1100p . ♟220
+. 1035p 745p 445p . 155p 1155 940 . . ♟135 | Southbridge, Mass. | 915 1125 125p 440p 730p . 1025p . ♟150
+. 1125p 825p 525p . 240p 1240p 1025 . . ♟215 | Palmer | 840 1045 1245p 400p 645p . 945p . ♟115
+. 1150p 855p 555p . 310p 110p 1055 . . ♟245 | ar Springfield {△} lv | 805 1015 1215p 330p 615p . 915p . ♟1245
 ---
-== (3) Short Line
-- 1000p 700p 400p 300p 100p 1100 900 - - - | lv Worcester {(3)} | - 1215p 115p 515p 815p 915p 1100p 215 -
-- 1200 900p 600p 500p 300p 100p 1100 - - - | ar Springfield {(3)} | - 1015 1115 315p 615p 715p 900p 1215 -
+. 1000p 700p 400p 300p 100p 1100 900 . . . | lv Worcester (3) ar | . 1215p 115p 515p 815p 915p 1100p 215 .
+. 1200 900p 600p 500p 300p 100p 1100 . . . | ar Springfield (3) lv | . 1015 1115 315p 615p 715p 900p 1215 .
 ---
-== (4) Peter Pan Bus Lines
-- 815p 615p 315p 1215p 1215p 1015 815 - - - | lv Boston {DST (4)} | - 115p 245p 715p 915p ↑ b1215 245 -
-- 1055p 910p 615p 315p 315p 1255p 1115 - - - | ar Springfield {DST (4)} | - 1015 1205p 415p 615p ↑ b815p 1210 -
+. 815p 615p 315p 1215p 1215p 1015 815 . . . | lv Boston (DST) (4) ar | . 115p 245p 715p 915p ↑ b1215 245 .
+. 1055p 910p 615p 315p 315p 1255p 1115 . . [Dly_AM] | ar Springfield (DST) (4) lv | . 1015 1205p 415p 615p ↑ b815p 1210 .
 ---
-== Interstate Busses Corporation
-- 335 915p 620p 505p 320p 130p 1120 ø915 845 335 | lv Springfield {▲} | - 955 1145 300p 545p 710p 805p 1205 ⁑1230
-- - 935p 640p 525p 340p 150p 1140 ø935 - - | Westfield | - 935 - 240p 525p - 745p 1150p ↑
-- - 955p 700p 550p 400p 210p 1200p ø955 - - | Huntington | - 910 - 215p 500p - 720p 1130p ↑
-- - 1005p 710p 600p 410p 220p 1210p ø1005 - - | Chester | - 900 - 205p 450p - 710p 1120p ↑
-- - 1035p 740p ø630p 440p 250p 1240p ø1035 - - | Lee | - 830 - 135p 420p - 640p 1055p ↑
-- - 1045p 750p ø640p 450p 300p 1250p ø1045 - - | Lenox | - 820 - 125p 410p - 630p 1045p 1100p
+. 335 915p 620p 505p 320p 130p 1120 ♦915 845 335 | lv Springfield {△} ar | . 955 1145 300p 545p 710p 805p 1205 ‡1230
+. - 935p 640p 525p 340p 150p 1140 ♦935 - - | Westfield | . 935 - 240p 525p - 745p 1150p ↑
+. - 955p 700p 550p 400p 210p 1200p ♦955 - - | Huntington | . 910 - 215p 500p - 720p 1130p ↑
+. - 1005p 710p 600p 410p 220p 1210p ♦1005 - - | Chester | . 900 - 205p 450p - 710p 1120p ↑
+. - 1035p 740p ♦630p 440p 250p 1240p ♦1035 - - | Lee | . 830 - 135p 420p - 640p 1055p ↑
+. - 1045p 750p ♦640p 450p 300p 1250p ♦1045 - - | Lenox | . 820 - 125p 410p - 630p 1045p 1100p
 ---
-- - - - 525p - - - - 905 - | Holyoke | 725 - 1125 - - 650p - - -
-- - ✤ ✤ 545p ✤ ✤ ✤ ✤ 925 - | Northampton | ø705 ✤ 1105 ✤ ✤ 635p ✤ ✤ ✤
-- - - - 650p - - - - 1035 - | ar Dalton | - - 955 - - 525p - - -
+. - - - 525p - - - - 905 - | Holyoke | 725p - 1125 - - 650p - - -
+. - ✤ ✤ 545p ✤ ✤ ✤ ✤ 925 - | Northampton | ♦705p ✤ 1105 ✤ ✤ 635p ✤ ✤ ✤
+. - - - 650p - - - - 1035 - | ar Dalton lv | . - 955 - - 525p - - -
 ---
-735 525 1005p 805p ø655p 500p 320p 100p ø1055 1050 525 | ar Pittsfield, Mass. {▲} | - 810 940 115p 400p 510p 620p 1035p ⁑1050p
-840 630 1205 915p ø820p 615p 425p 215p 1210p 1210p 630 | lv Albany, N.Y. (G.B. Terminal) {▲} | - 705 835 1210p 250p 405p 515p 935p ⁑950p
-840 630 1205 915p ø820p 615p 425p 215p 1210p 1210p 630 | lv Albany, N.Y. (I.B. Terminal) {▲} | - 700 830 1205p 245p 400p 510p 930p ⁑945p
-x945 720 - ●1005p ø845p 705p x505p x240p 1230p 1230p 720 | Troy | - - - 1125 215p x325p - ø845p -
-935 755 x240 x1045p - x735p x550p x305p ⁑150p x250p 755 | lv Schenectady {▲} | - x620 x645 1045 x150p x255p x425p x820p -
+735 525 1005p 805p ♦655p 500p 320p 100p ♦1055 1050 525 | ar Pittsfield, Mass. {△} lv | . 810 940 115p 400p 510p 620p 1035p ‡1050p
+840 630 1205 915p ♦820p 615p 425p 215p 1210p 1210p 630 | lv Albany, N.Y. G.B.Ter. {△} ar | . 705 835 1210p 250p 405p 515p 935p ‡950p
+840 630 1205 915p ♦820p 615p 425p 215p 1210p 1210p 630 | lv Albany, N.Y. I.B.Ter. {△} ar | . 700 830 1205p 245p 400p 510p 930p ‡945p
+⧗945 720 . ●1005p ♦845p 705p ⧗505p ⧗240p 1230p 1230p 720 | Troy | . . . 1125 215p ⧗325p . ◇845p .
+935 755 ⧗240 ⧗1045p . ⧗735p ⧗550p ⧗305p ‡150p ⧗250p 755 | lv Schenectady {△} ar | . ⧗620 ⧗645 1045 ⧗150p ⧗255p ⧗425p ⧗820p .
 ---
-== (1) Greyhound Lines
-1159 900 615 1210 - 915p - 500p - - 900 | ar Syracuse {(1)} | - 230 230 725 725 115p 325p 640p -
-630p 330p 1150 620 - 330 - 1130p - - 330p | ar Buffalo, N.Y. {(1)} | - 800p 800p 115 115 645 845 1154 -
+1159 900 615 1210 . 915p . 500p . . 900 | ar Syracuse (1) lv | . 230 230 725 725 115p 325p 640p .
+630p 330p 1150 620 . 330 . 1130p . . 330p | ar Buffalo, N.Y. (1) lv | . 800p 800p 115 115 645 845 1154 .
+[note] Table 2439 has a further empty column of dashes at the left edge.
+[note] In table 2439 the New Bedford time of the fourth column read down is badly printed (140 or 149).
+[skipped] map of southern New England showing the lines of the Massachusetts Steamship Lines
 
-[note] Table 2439: the print has one more column at the far left, without head and quite empty; it is left out here. The sign ■ is explained but used nowhere in the table. Lv. stands beside Albany and Schenectady also on the side that is read down.
-[note] MISPRINT? Table 2439, third column: Pittsfield 1005 PM stands after Lenox 1045 PM (probably 1055). First column: Troy 9 45 AM (by connection) stands after Albany 8 40 and before Schenectady 9 35. Column read up, first: Fall River 11 00 AM stands only 15 minutes after Providence 10 45 and 65 before New Bedford 12 05 PM (11 30?).
+[note] Massachusetts Steamship Lines, Inc. Traffic Office: Pier 9, New Bedford, Massachusetts. The New Bedford, Martha's Vineyard and Nantucket Line. Train and Bus connections from Boston, New York and Providence. Terminals: New Bedford, Mass.; Woods Hole (Falmouth), Mass. Through tickets at Grand Central Station, New York and South Station, Boston, Mass.
 
 [table 2441 across] To Nantucket
-company: Massachusetts Steamship Lines, Inc., The New Bedford, Martha's Vineyard and Nantucket Line
-date: Summer Schedule - Effective June 11 to September 11, inclusive
-clock: Daylight Saving Time
-kind all = ship (steamer; to and from Vineyard Haven marked "Ferry")
+at: 0.51 0.54 0.74 0.62
+date: 1948-06-11
+clock: Eastern Daylight Saving
+company: Massachusetts Steamship Lines, Inc.
+text: Summer Schedule - Effective June 11 to September 11, inclusive
+kind #2,#3,#4,#5 = ship
 ‡ = Connecting Bus Edgartown-Vineyard Haven.
-⁑ (upright bar with a knob at both ends) = Connecting Bus Oak Bluffs-Edgartown.
+⁑ (printed like two drops) = Connecting Bus Oak Bluffs-Edgartown.
 ■ = Friday, Saturday, Sunday and Monday only during July and August.
-♟ (small black bell) = Bus via N. E. Transportation Co.
+♦ = Bus via N. E. Transportation Co.
 △ = Daily except Fridays and Sundays.
 § = Sundays only and July 5th and September 6th.
 ¶ = Fridays only.
-cols: Trip No. | lv New Bedford | lv Woods Hole | ar Martha's Vineyard, Oak Bluffs {‡} | ar Nantucket
+cols: Trip | lv New Bedford | lv Woods Hole | due Martha's Vineyard Oak Bluffs ‡ | due Nantucket
 1 | 845 | 1000 | 1045 | 115p
-3 | - | 1115 | 1200p | 230p
-5 | ♟355p | 530p | 615p | 845p
+3 | . | 1115 | 1200p | 230p
+5 | ♦355p | 530p | 615p | 845p
 
 [table 2441 across] From Nantucket
-company: Massachusetts Steamship Lines, Inc., The New Bedford, Martha's Vineyard and Nantucket Line
-date: Summer Schedule - Effective June 11 to September 11, inclusive
-clock: Daylight Saving Time
-kind all = ship (steamer; to and from Vineyard Haven marked "Ferry")
+at: 0.74 0.54 0.96 0.62
+date: 1948-06-11
+clock: Eastern Daylight Saving
+company: Massachusetts Steamship Lines, Inc.
+text: Summer Schedule - Effective June 11 to September 11, inclusive
+kind #2,#3,#4,#5 = ship
 ‡ = Connecting Bus Edgartown-Vineyard Haven.
-⁑ (upright bar with a knob at both ends) = Connecting Bus Oak Bluffs-Edgartown.
+⁑ (printed like two drops) = Connecting Bus Oak Bluffs-Edgartown.
 ■ = Friday, Saturday, Sunday and Monday only during July and August.
-♟ (small black bell) = Bus via N. E. Transportation Co.
+♦ = Bus via N. E. Transportation Co.
 △ = Daily except Fridays and Sundays.
 § = Sundays only and July 5th and September 6th.
 ¶ = Fridays only.
-cols: Trip No. | lv Nantucket | ar Martha's Vineyard, Oak Bluffs {‡} | ar Woods Hole | ar New Bedford
-2 | 715 | 915 | 1015 | ♟1145
-4 | 200p | 415p | 515p | ♟700p
+cols: Trip | lv Nantucket | due Martha's Vineyard Oak Bluffs ‡ | due Woods Hole | due New Bedford
+2 | 715 | 915 | 1015 | ♦1145
+4 | 200p | 415p | 515p | ♦700p
 6 | 330p | 545p | 645p | 815p
 
 [table 2441 across] To Martha's Vineyard
-company: Massachusetts Steamship Lines, Inc., The New Bedford, Martha's Vineyard and Nantucket Line
-date: Summer Schedule - Effective June 11 to September 11, inclusive
-clock: Daylight Saving Time
-kind all = ship (steamer; to and from Vineyard Haven marked "Ferry")
+at: 0.51 0.62 0.74 0.76
+date: 1948-06-11
+clock: Eastern Daylight Saving
+company: Massachusetts Steamship Lines, Inc.
+text: Summer Schedule - Effective June 11 to September 11, inclusive
+kind #2,#3,#4,#5 = ship
 ‡ = Connecting Bus Edgartown-Vineyard Haven.
-⁑ (upright bar with a knob at both ends) = Connecting Bus Oak Bluffs-Edgartown.
+⁑ (printed like two drops) = Connecting Bus Oak Bluffs-Edgartown.
 ■ = Friday, Saturday, Sunday and Monday only during July and August.
-♟ (small black bell) = Bus via N. E. Transportation Co.
+♦ = Bus via N. E. Transportation Co.
 △ = Daily except Fridays and Sundays.
 § = Sundays only and July 5th and September 6th.
 ¶ = Fridays only.
-cols: Trip No. | lv New Bedford | lv Woods Hole | ar Vineyard Haven (Ferry) | ar Oak Bluffs (Steamer)
-7△ | - | △715 | △800 | -
-9 | - | 830 | 1015 | -
-1 | 845 | 1000 | - | 1045
-3 | - | 1115 | - | 1200p
-11 | - | 1215p | 100p | -
-13■ | - | ■245p | ■330p | -
-15 | - | 500p | 545p | -
-5 | ♟355p | 530p | - | 615p
-17 | ♟525p | 745p | 830p | -
-19§ | - | §1005p | §1045p | -
-21§ | - | ¶1030p | ¶1115p | -
+cols: Trip | lv New Bedford | lv Woods Hole | due Vineyard Haven Ferry | due Oak Bluffs Steamer
+7△ | . | △715 | △800 | .
+9 | . | 830 | 1015 | .
+1 | 845 | 1000 | . | 1045
+3 | . | 1115 | . | 1200p
+11 | . | 1215p | 100p | .
+13■ | . | ■245p | ■330p | .
+15 | . | 500p | 545p | .
+5 | ♦355p | 530p | . | 615p
+17 | ♦525p | 745p | 830p | .
+19§ | . | §1005p | §1045p | .
+21§ | . | ¶1030p | ¶1115p | .
 
 [table 2441 across] From Martha's Vineyard
-company: Massachusetts Steamship Lines, Inc., The New Bedford, Martha's Vineyard and Nantucket Line
-date: Summer Schedule - Effective June 11 to September 11, inclusive
-clock: Daylight Saving Time
-kind all = ship (steamer; to and from Vineyard Haven marked "Ferry")
+at: 0.74 0.62 0.96 0.76
+date: 1948-06-11
+clock: Eastern Daylight Saving
+company: Massachusetts Steamship Lines, Inc.
+text: Summer Schedule - Effective June 11 to September 11, inclusive
+kind #2,#3,#4,#5 = ship
 ‡ = Connecting Bus Edgartown-Vineyard Haven.
-⁑ (upright bar with a knob at both ends) = Connecting Bus Oak Bluffs-Edgartown.
+⁑ (printed like two drops) = Connecting Bus Oak Bluffs-Edgartown.
 ■ = Friday, Saturday, Sunday and Monday only during July and August.
-♟ (small black bell) = Bus via N. E. Transportation Co.
+♦ = Bus via N. E. Transportation Co.
 △ = Daily except Fridays and Sundays.
 § = Sundays only and July 5th and September 6th.
 ¶ = Fridays only.
-cols: Trip No. | lv Vineyard Haven (Ferry) | lv Oak Bluffs (Steamer) | ar Woods Hole | ar New Bedford
-8△ | △615 | - | △700 | ♟840
-10 | 815 | - | 900 | -
-2 | - | 930 | 1015 | ♟1145
-12 | 1045 | - | 1130 | -
-14■ | ■145p | - | ■230p | -
-16 | 400p | - | 445p | -
-4 | - | 430p | 515p | ♟700p
-6 | - | 600p | 645p | 845p
-18 | 645p | - | 730p | -
-20§ | §915p | - | §1000p | -
-22¶ | ¶930p | - | ¶1015p | -
-
-[note] Massachusetts Steamship Lines: Train and Bus connections from Boston, New York and Providence.
-[note] Massachusetts Steamship Lines, Terminals: New Bedford, Mass.; Woods Hole (Falmouth), Mass. Through tickets at Grand Central Station, New York and South Station, Boston, Mass. Traffic Office: Pier 9, New Bedford, Massachusetts.
-[note] MISPRINT? Table 2441: trip 21 has § beside its number but ¶ (Fridays only) beside its times. Trip 9 leaves Woods Hole 8 30 AM and is due at Vineyard Haven 10 15 AM, where all other trips take 40 to 45 minutes (9 15?). Trip 6 is due at New Bedford 8 15 PM in "From Nantucket" and 8 45 PM in "From Martha's Vineyard". Trip 14 has no PM printed at Vineyard Haven, but the figures are bold. The heads of Oak Bluffs bear ‡, which the reference marks explain as the bus Edgartown-Vineyard Haven; the mark for the bus Oak Bluffs-Edgartown (⁑) stands nowhere in the tables.
-
-[skipped] map of the line and of its rail and bus connections (Boston, Providence, Taunton, Middleboro, Woods Hole, Hyannis, Provincetown)
+cols: Trip | lv Vineyard Haven Ferry | lv Oak Bluffs Steamer | due Woods Hole | due New Bedford
+8△ | △615 | . | △700 | ♦840
+10 | 815 | . | 900 | .
+2 | . | 930 | 1015 | ♦1145
+12 | 1045 | . | 1130 | .
+14■ | ■145p | . | ■230p | .
+16 | 400p | . | 445p | .
+4 | . | 430p | 515p | ♦700p
+6 | . | 600p | 645p | 845p
+18 | 645p | . | 730p | .
+20§ | §915p | . | §1000p | .
+22¶ | ¶930p | . | ¶1015p | .
+[note] MISPRINT? Table 2441, Trip 21: the trip number carries § (Sundays only) but its times carry ¶ (Fridays only), like Trip 22 in the other direction.

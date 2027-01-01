@@ -1,6 +1,7 @@
+format: 2
 page: rail_0390
 printed: 380
-kind: timetable, notes
+kind: timetable
 company: Jersey Central Lines
 
 [signs]
@@ -21,136 +22,271 @@ t = change at Elizabeth and Somerville
 u = Stops on notice to agent or conductor; change at Red Bank
 v = on holidays arrives 18 minutes later
 x = Friday only
-y = Public Service motor coach service to and from Lakewood—passengers must pay cash fare as Central R.R. of N. J. tickets are not accepted on motor coaches; passengers to or from stations north of Red Bank change at Red Bank and Lakewood, passengers to or from stations Red Bank to Lakewood change at Lakewood
+y = Public Service motor coach service to and from Lakewood—passengers must pay cash fare as Central R.R. of N.J. tickets are not accepted on motor coaches; passengers to or from stations north of Red Bank change at Red Bank and Lakewood, passengers to or from stations Red Bank to Lakewood change at Lakewood
 z = change at Red Bank
-■ = Change at Elizabethport
-: = Change at Somerville
-♮ = Stops on notice to agent or conductor; change at Somerville
-Ψ = On holidays arrives 8 33 a.m.; change at Plainfield
-♯ = Will not run holidays
-√ = Also runs holidays
-● = Runs holidays only
-♭ (sign like a flat) = Daily, except Sunday; change at Elizabethport
+■ = Change at Elizabethport.
+‡ (printed like two dots over each other) = Change at Somerville.
+♮ = Stops on notice to agent or conductor; change at Somerville.
+Ψ = On holidays arrives 8 33 a.m.; change at Plainfield.
+♯ = Will not run holidays.
+√ = Also runs holidays.
+● = Runs holidays only.
+ɔ = Daily, except Sunday; change at Elizabethport.
 □ = Daily, except Sunday and holidays; change at Elizabethport; on Saturday arrives 5 44 p.m.
-+ = Coupon stations
++ = Coupon stations.
 
-[note] Holidays. Days celebrated as New Year's Day, Washington's Birthday, Memorial, Independence, Labor, Election, Thanksgiving and Christmas Days are considered holidays.
+[note] Holidays: Days celebrated as New Year's Day, Washington's Birthday, Memorial, Independence, Labor, Election, Thanksgiving and Christmas Days are considered holidays.
+[skipped] emblem of the Jersey Central Lines
 
 [table 3] New York, Lakewood, Lakehurst and Barnegat
+at: 0.11 0.14 0.62 0.42
 date: 1947-09-28
-clock: Eastern
+clock: Eastern Standard
 cols: 4251 3325-4625 3323-4623 3309-4509 3305-4505 | 4606-3306 4516-3316 4522-3322 4268
-note 3325-4625 = ♯
-note 3323-4623 = √
-note 4606-3306 = † (printed at the foot of the column)
-note 4522-3322 = † (printed at the foot of the column)
-= LEAVE / ARRIVE New York
-§815 b510p k440p k1230p †825 | 0 Liberty-Cortlandt St. {+} | 850 124p 611p 940p
-830 522p 452p 1242p 838 | 1.0 lve. Jersey City Term., arr. {+} | 837 111p 559p 924p
+. ♯ √ . . | ^ | . . . .
+AM PM PM PM AM | ^ LEAVE] [ARRIVE | AM PM PM PM
+§815 b510p k440p k1230p †825 | 0 New York (Liberty-Cortlandt St.) {+} | 850 124p 611p 940p
 ---
-■826 ■509p ■444p ■1210p ■838 | lve. Newark, arr. {+} | ■845 ■117p ■601p ■934p
+830 522p 452p 1242p 838 | 1.0 lve Jersey City Term. {+} arr | 837 111p 559p 924p
 ---
-■815 ■521p ■458p ■1251p ■833 | lve. Elizabeth, arr. {+} | ■849 ■107p ■603p ■934p
+■826 ■509p ■444p ■1210p ■838 | lve Newark {+} arr | ■845 ■117p ■601p ■934p
 ---
-846 539p c509p c1258p 858 | 10.6 lve. Elizabethport, arr. {+} | a822 1254p 544p 907p
+■815 ■521p ■458p ■1251p ■833 | lve Elizabeth {+} arr | ■849 ■107p ■603p ■934p
+---
+846 539p c509p c1258p 858 | 10.6 lve Elizabethport {+} arr | a822 1254p 544p 907p
 903 - - - 915 | 22.1 Perth Amboy {+} | - 1239p 523p -
 914 - d534p - 931 | 29.3 Matawan {+} | - 1225p 507p -
-926 625p 555p 139p 955 | 39.1 lve. Red Bank, arr. {+} | 740 1202p 438p 828p
+926 625p 555p 139p 955 | 39.1 lve Red Bank {+} arr | 740 1202p 438p 828p
 - - - - z1001 | 40.9 Shrewsbury | u734 - - -
 - z632p z603p z146p z1008 | 42.4 Eatontown {+} | z731 z1154 z432p -
 f943 u643p u614p u156p u1018 | 49.1 Earle | u721 - u421p f812p
 949 z648p z619p z201p z1025 | 51.8 Farmingdale | z717 z1139 z417p 806p
 f953 u652p u623p - u1029 | 54.5 Maxim | u712 - u411p f801p
-1003 z703p z634p z216p z1035 | 59.0 arr. Lakewood, lve. {+} | z706 z1129 z405p 755p
-1003 z703p z634p z216p z1045 | 59.0 lve. Lakewood, arr. | z706 z1129 z405p 755p
+1003 z703p z634p z216p z1035 | 59.0 arr Lakewood {+} lve | z706 z1129 z405p 755p
+1003 z703p z634p z216p z1045 | 59.0 lve Lakewood arr | z706 z1129 z405p 755p
 f1009 u710p u641p u222p u1051 | 62.3 South Lakewood | u659 - u355p f747p
-1016 z716p z647p z228p z1057 | 66.9 arr. Lakehurst, lve. {+} | †652 z1117 †347p §740p
+1016 z716p z647p z228p z1057 | 66.9 arr Lakehurst {+} lve | †652 z1117 †347p §740p
 ---
-1022 720p 651p - - | 66.9 lve. Lakehurst, arr. | 648 - - 736p
-1041 z735p z706p y242p y1052 | 74.3 Toms River | z633 - y257p 722p
-1044 z737p z708p y244p y1054 | 75.2 Beachwood | z631 - y255p 719p
-1051 z743p z714p y251p y1101 | 78.4 Pinewald | z625 - y248p 712p
-1056 u748p u719p y254p y1104 | 80.4 Lanoka Harbor | u620 - y245p 707p
-1102 z753p z724p y257p y1107 | 82.6 Forked River | z615 - y242p 701p
-1110 z759p z730p y304p y1114 | 86.0 Waretown | z609 - y235p 653p
-1119 z806p z737p y309p y1119 | 89.0 arr. Barnegat, lve. | z602 - y230p §646p
+1022 720p 651p . . | 66.9 lve Lakehurst arr | 648 [k_AM] . 736p
+1041 z735p z706p y242p y1052 | 74.3 Toms River | z633 . y257p 722p
+1044 z737p z708p y244p y1054 | 75.2 Beachwood | z631 . y255p 719p
+1051 z743p z714p y251p y1101 | 78.4 Pinewald | z625 . y248p 712p
+1056 u748p u719p y254p y1104 | 80.4 Lanoka Harbor | u620 . y245p 707p
+1102 z753p z724p y257p y1107 | 82.6 Forked River | z615 . y242p 701p
+1110 z759p z730p y304p y1114 | 86.0 Waretown | z609 . y235p 653p
+1119 z806p z737p y309p y1119 | 89.0 Barnegat | z602 . y230p §646p
+AM PM PM PM AM | ^ ARRIVE] [LEAVE | [†_AM] . [†_PM] PM
 
-[note] Under column 4516-3316 at Lakehurst (lve./arr. row) is printed "k A M" and no time.
-[note] Lakehurst 66.9 to Bowentown: Freight Service only. Stations: Lakehurst 66.9, Whitings 72.7, Pasadena 77.4, Chatsworth 85.3, Pine Crest 88.1, Carranza 90.7, Riders 94.1, Atsion 96.5, Parkdale 98.9, Chew Road 100.5, Elm 103.5, Winslow Junction 105.0, Winslow 105.9, Hayville 107.4, Collins Siding 109.6, Cedar Lake 111.0, Landisville 116.0, Minotola 116.5, Wheat Road 118.0, Main Avenue 119.2, Vineland 121.1, Norma 124.6, Rosenhayn 126.9, Woodruffs 130.0, Bridgeton Junction 131.6, Bridgeton 133.5; Seabrook Branch: Seabrook 135.4, Deerfield 137.4; Shiloh Crossing 134.4, Bowentown 134.9.
+[table 3] Lakehurst to Bridgeton, Seabrook and Bowentown (Freight Service only)
+at: 0.28 0.41 0.62 0.67
+date: 1947-09-28
+cols: -
+note - = Freight Service only.
+. | 66.9 Lakehurst
+. | 72.7 Whitings
+. | 77.4 Pasadena
+. | 85.3 Chatsworth
+. | 88.1 Pine Crest
+. | 90.7 Carranza
+. | 94.1 Riders
+. | 96.5 Atsion
+. | 98.9 Parkdale
+. | 100.5 Chew Road
+. | 103.5 Elm
+. | 105.0 Winslow Junction
+. | 105.9 Winslow
+. | 107.4 Hayville
+. | 109.6 Collins Siding
+. | 111.0 Cedar Lake
+. | 116.0 Landisville
+. | 116.5 Minotola
+. | 118.0 Wheat Road
+. | 119.2 Main Avenue
+. | 121.1 Vineland
+. | 124.6 Norma
+. | 126.9 Rosenhayn
+. | 130.0 Woodruffs
+. | 131.6 Bridgeton Junction
+. | 133.5 Bridgeton
+---
+. | 135.4 Seabrook {Seabrook Branch}
+. | 137.4 Deerfield {Seabrook Branch}
+---
+. | 134.4 Shiloh Crossing
+. | 134.9 Bowentown
 
-[note] Table 4, New York-West Side Ave., September 28, 1947. New York (Liberty-Cortlandt Street) 0, Jersey City Terminal 1.0, Communipaw 2.3, Pacific Avenue 2.7, Arlington Avenue 3.0, Jackson Avenue 3.3, West Side Avenue 3.8.
-Leave Liberty-Cortlandt Street for West Side Avenue week-days—6 12, 7 00, 7 47, 8 25, 10 00, 11 25 a.m., 12 00 noon, 12 30, 1 10, k2 10, 3 30, 4 20, 5 10, 5 50, 7 10, 8 45, 9 40, 10 50, 11 00 p.m. Sundays—7 00, 8 45, 11 30 a.m., 12 35, 1 30, 3 30, 4 20, 5 30, 6 45, 8 32, 10 00, 11 00 p.m.
-Returning, leave West Side Avenue week-days—12 32, 6 52, 7 41, 8 19, 9 05, 10 44, 11 54 a.m., 12 30, 1 12, k1 55, 2 58, 4 13, 5 05, 5 37, 6 22, 8 24, 9 28, 10 20, 11 00 p.m. Sundays—12 32, 8 12, 9 14 a.m., 12 17, 1 04, 3 24, 4 01, 4 50, 6 04, 7 29, 9 45, 11 07 p.m.
-[note] Newark-Kearny, September 28, 1947. Newark: Broad Street 0, Ferry Street .6, East Ferry Street 1.3, Newark Transfer 2.5; Kearny 3.3.
-Leave Newark, Broad St., Ferry St. 2 minutes later and East Ferry St. 4 minutes later, Mondays to Fridays, inclusive—6 29, 7 02, 7 30, 7 58, 8 25 a.m. Returning, leave Kearny Mondays to Fridays, inclusive—3 56, 4 50, 5 27 p.m. No service Saturday, Sunday or Nov. 27, Dec. 25, Jan. 1 or Feb. 23.
-[note] Table 5, High Bridge Branch. Freight Service only between High Bridge, Rockaway and Lake Junction. Stations: New York 0, High Bridge 53.2, Hoffman's 57.1, Califon 58.5, Crestmoor 60.9, Middle Valley 61.8, Long Valley 64.6, Bartley 68.8, Flanders 70.8, Cary's 72.0, Ledgewood 74.1, Kenvil 75.1, Hopatcong Junction 77.0, Wharton 78.3, Dover 80.1, Rockaway 83.4, Lake Junction 77.6.
+[table 4] New York-West Side Ave. (stations and miles; times in the sentences below)
+at: 0.71 0.14 0.95 0.24
+date: 1947-09-28
+clock: Eastern Standard
+cols: -
+. | New York
+. | 0 (Liberty-Cortlandt Street.)
+---
+. | 1.0 Jersey City Terminal
+. | 2.3 Communipaw
+. | 2.7 Pacific Avenue
+. | 3.0 Arlington Avenue
+. | 3.3 Jackson Avenue
+. | 3.8 West Side Avenue
+
+[note] Leave Liberty-Cortlandt Street for West Side Avenue week-days: 6 12, 7 00, 7 47, 8 25, 10 00, 11 25 a.m., 12 00 noon, 12 30, 1 10, k2 10, 3 30, 4 20, 5 10, 5 50, 7 10, 8 45, 9 40, 10 50, 11 00 p.m.
+[table said] New York-West Side Avenue, week-days
+from: note
+cols: - - - - - - - - - - - - - - - - - - -
+612 700 747 825 1000 1125 1200p 1230p 110p k210p 330p 420p 510p 550p 710p 845p 940p 1050p 1100p | lv New York (Liberty-Cortlandt Street)
+
+[note] Sundays: 7 00, 8 45, 11 30 a.m., 12 35, 1 30, 3 30, 4 20, 5 30, 6 45, 8 32, 10 00, 11 00 p.m.
+[table said] New York-West Side Avenue, Sundays
+from: note
+cols: - - - - - - - - - - - -
+700 845 1130 1235p 130p 330p 420p 530p 645p 832p 1000p 1100p | lv New York (Liberty-Cortlandt Street)
+
+[note] Returning, leave West Side Avenue week-days: 12 32, 6 52, 7 41, 8 19, 9 05, 10 44, 11 54 a.m., 12 30, 1 12, k1 55, 2 58, 4 13, 5 05, 5 37, 6 22, 8 24, 9 28, 10 20, 11 00 p.m.
+[table said] West Side Avenue-New York, week-days
+from: note
+cols: - - - - - - - - - - - - - - - - - - -
+1232 652 741 819 905 1044 1154 1230p 112p k155p 258p 413p 505p 537p 622p 824p 928p 1020p 1100p | lv West Side Avenue
+
+[note] Sundays: 12 32, 8 12, 9 14 a.m., 12 17, 1 04, 3 24, 4 01, 4 50, 6 04, 7 29, 9 45, 11 07 p.m.
+[table said] West Side Avenue-New York, Sundays
+from: note
+cols: - - - - - - - - - - - -
+1232 812 914 1217p 104p 324p 401p 450p 604p 729p 945p 1107p | lv West Side Avenue
+
+[table] Newark-Kearny (stations and miles; times in the sentences below)
+at: 0.71 0.35 0.95 0.42
+date: 1947-09-28
+clock: Eastern Standard
+cols: -
+. | 0 Newark, Broad Street
+. | .6 Newark, Ferry Street
+. | 1.3 Newark, East Ferry Street
+. | 2.5 Newark, Newark Transfer
+---
+. | 3.3 Kearny
+
+[note] Leave Newark, Broad St., Ferry St. 2 minutes later and East Ferry St. 4 minutes later, Mondays to Fridays, inclusive: 6 29, 7 02, 7 30, 7 58, 8 25 a.m.
+[table said] Newark-Kearny, Mondays to Fridays
+from: note
+cols: - - - - -
+629 702 730 758 825 | lv Newark, Broad Street
+
+[note] Returning, leave Kearny Mondays to Fridays, inclusive: 3 56, 4 50, 5 27 p.m.
+[table said] Kearny-Newark, Mondays to Fridays
+from: note
+cols: - - -
+356p 450p 527p | lv Kearny
+
+[note] Newark-Kearny: No service Saturday, Sunday or Nov. 27, Dec. 25, Jan. 1 or Feb. 23.
+
+[table 5] High Bridge Branch. Freight Service only between High Bridge, Rockaway and Lake Junction
+at: 0.71 0.49 0.95 0.68
+cols: -
+note - = Freight Service only between High Bridge, Rockaway and Lake Junction.
+. | 0 New York
+. | 53.2 High Bridge
+. | 57.1 Hoffman's
+. | 58.5 Califon
+. | 60.9 Crestmoor
+. | 61.8 Middle Valley
+. | 64.6 Long Valley
+. | 68.8 Bartley
+. | 70.8 Flanders
+. | 72.0 Cary's
+. | 74.1 Ledgewood
+. | 75.1 Kenvil
+. | 77.0 Hopatcong Junction
+. | 78.3 Wharton
+. | 80.1 Dover
+. | 83.4 Rockaway
+---
+. | 77.6 Lake Junction
 
 [table 6] Sound Shore Branch
+at: 0.11 0.68 0.62 0.81
 date: 1947-09-28
-clock: Eastern
+clock: Eastern Standard
 cols: 7309 1205 1203 1201 | 1200 1202 1402 7312
-note 1205 = ♯
-note 1402 = ♯
-= lve. New York, arr.
-♭300p b230p †650 †545 | 0 Liberty-Cortlandt St. {+} | †822 †948 ■524p ♭611p
+PM ♯PM AM AM | ^ lve New York arr | AM AM ♯PM PM
+ɔ300p b230p †650 †545 | 0 Liberty-Cortlandt St. {+} | †822 †948 ■524p ɔ611p
 ---
-†312p - ♭713 - | lve. Newark (Broad St.), arr. {+} | ♭808 ■924 ■449p †601p
+†312p . ɔ713 . | lve Newark (Broad St.) {+} arr | ɔ808 ■924 ■449p †601p
 ---
-- - h704 h602 | lve. Elizabeth, arr. {+} | - h940 ■514p □603p
+. . h704 h602 | lve Elizabeth {+} arr | . h940 ■514p □603p
 ---
-334p 307p †736 †626 | 10.6 lve. Elizabethport, arr. {+} | †740 †904 433p †527p
+334p 307p †736 †626 | 10.6 lve Elizabethport {+} arr | †740 †904 433p †527p
 344p 317p 755 641 | 14.2 Grasselli | 728 853 421p 516p
 348p 321p 759 646 | 15.4 Warners | 724 848 417p 510p
 353p 326p 806 653 | 16.7 Carteret | 718 842 412p 505p
 f358p - f816 f658 | 17.2 Liebigs Lane | f714 f838 f409p f501p
-400p 336p †818 †700 | 17.7 arr. Chrome, lve. | †713 †837 b408p †500p
+400p 336p †818 †700 | 17.7 Chrome | †713 †837 b408p †500p
+PM PM AM AM | ^ ARRIVE] [LEAVE | AM AM PM PM
 
 [table 7] South Branch
+at: 0.62 0.68 0.95 0.82
 date: 1947-09-28
-clock: Eastern
+clock: Eastern Standard
 cols: 2709 2709 2705 | 2700 2706
-note 2709 = ♯
-note 2709@2 = √
-note 2700 = † (printed at the foot of the column)
-note 2706 = k (printed at the foot of the column)
-= lve. New York, arr. {+}
+♯PM √PM PM | ^ lve New York {+} arr | AM PM
 b510p k500p k110p | 0 Liberty-Cortlandt St. | v829 636p
 ---
-t513p r509p r120p | lve. Newark, arr. {+} | p843 r631p
+t513p r509p r120p | lve Newark {+} arr | p843 r631p
 ---
-c532p c532p 144p | 12.5 lve. Elizabeth, arr. {+} | Ψ815 549p
+c532p c532p 144p | 12.5 lve Elizabeth {+} arr | Ψ815 549p
 557p 558p 208p | 24.0 Plainfield {+} | 742 514p
-611p 613p 220p | 31.2 Bound Brook, arr. {+} | 729 457p
+611p 613p 220p | 31.2 Bound Brook {+ arr} | 729 457p
 626p 626p 233p | 35.6 Somerville {+} | 720 440p
-♮632p ♮632p :239p | 38.2 Royce | ♮709 ♮431p
-:637p :637p :244p | 41.0 Flagtown | :704 ♮426p
-:642p :642p :249p | 43.3 Neshanic | :659 :421p
-:651p :651p :259p | 47.5 Three Bridges | :649 :411p
-:658p :658p :306p | 51.1 arr. Flemington, lve. | :642 :404p
+♮632p ♮632p ‡239p | 38.2 Royce | ♮709 ♮431p
+‡637p ‡637p ‡244p | 41.0 Flagtown | ‡704 ♮426p
+‡642p ‡642p ‡249p | 43.3 Neshanic | ‡659 ‡421p
+‡651p ‡651p ‡259p | 47.5 Three Bridges | ‡649 ‡411p
+‡658p ‡658p ‡306p | 51.1 Flemington | ‡642 ‡404p
+PM PM PM | ^ ARRIVE] [LEAVE | [†_AM] [k_PM]
 
 [table 8] New York and Freehold
+at: 0.11 0.82 0.52 0.94
 date: 1947-09-28
-clock: Eastern
+clock: Eastern Standard
 cols: 4919 4927 | 4902 4902 4950
-note 4902 = ♯
-note 4902@2 = ♯
-= lve. New York, arr.
+PM PM | ^ lve New York arr | ♯AM ♯AM AM
 k530p b530p | 0 Liberty-Cortlandt St. {+} | 822 850 856
 ---
-■542p ■542p | Newark (Broad St.) {+} | - ■845 ■841
+■542p ■542p | Newark (Broad St.) {+} | . ■845 ■841
 ---
-■549p ■549p | Elizabeth {+} | - ■826 ■826
+■549p ■549p | Elizabeth {+} | . ■826 ■826
 615p 614p | 22.1 Perth Amboy {+} | - 748 748
-631p 628p | 29.3 lve. Matawan, arr. {+} | 725 725 725
+631p 628p | 29.3 lve Matawan {+} arr | 725 725 725
 634p 631p | 30.9 Freneau | 721 721 721
 638p 635p | 32.5 Morganville | f717 f717 f717
 f642p f639p | 34.6 Wickatunk | f714 f714 f714
 f645p f642p | 35.8 Bradevelt | f711 f711 f711
 649p 646p | 37.3 Marlboro | f707 f707 f707
-658p 655p | 41.4 arr. Freehold, lve. | b659 †659 ●659
+658p 655p | 41.4 Freehold | b659 †659 ●659
+PM PM | ^ ARRIVE] [LEAVE | AM AM AM
 
-[note] Table 9, Cumberland and Maurice River Branch. Freight Service only. Stations: Bridgeton Junction 0, Fairton 5.23, Cedarville 8.92, Moores 9.09, Newport 11.42, Dividing Creek 14.45, Whitehead 16.14, Mauricetown 17.83, Port Norris 21.10, Bivalve 21.96.
-[note] Table 10, Nesquehoning Valley Branch. Freight Service only. Stations: Mauch Chunk 0, Nesquehoning 4.8, Hauto 8.9.
+[table 9] Cumberland and Maurice River Branch. Freight Service only.
+at: 0.54 0.83 0.73 0.95
+cols: -
+note - = Freight Service only.
+. | 0 Bridgeton Junction
+. | 5.23 Fairton
+. | 8.92 Cedarville
+. | 9.09 Moores
+. | 11.42 Newport
+. | 14.45 Dividing Creek
+. | 16.14 Whitehead
+. | 17.83 Mauricetown
+. | 21.10 Port Norris
+. | 21.96 Bivalve
+
+[table 10] Nesquehoning Valley Branch. Freight Service only.
+at: 0.75 0.82 0.95 0.88
+cols: -
+note - = Freight Service only.
+. | 0 Mauch Chunk
+. | 4.8 Nesquehoning
+. | 8.9 Hauto
+
 [note] Table 11, Nanticoke Branch. Ashley to Lee (13 miles). Operated for freight traffic.
 [note] Table 12, Upper Lehigh Branch. White Haven to Pond Creek Jn. and Upper Lehigh (10 miles). Operated for freight traffic.
-[skipped] Jersey Central Lines emblem; empty columns

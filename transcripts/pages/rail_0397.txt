@@ -1,11 +1,11 @@
+format: 2
 page: rail_0397
 printed: 387
 kind: timetable
 company: The New York and Long Branch Railroad Company
-text: Northbound Week-day Trains, continued / Northbound Sunday Trains
 
 [signs]
-† = Daily, except Sunday
+† = Daily, except Sunday.
 § = Sunday only.
 a = Change at Jersey City; this connecting train stops at all stations Jersey City to West Side Avenue.
 d = Change at Newark.
@@ -17,156 +17,168 @@ v = Saturday and holidays arrives 10 minutes later.
 z = Daily, except Saturday and Sunday.
 ⊡ = No baggage handled.
 ▽ = Also runs holidays.
-◗ (half moon) = Will not run holidays.
-+ = Coupon stations
+☽ (a crescent) = Will not run holidays.
+▬ = heavy bar inside a column (ends the train above).
 
-[table] New York and Long Branch, northbound week-day trains (continued)
+[note] Holidays — Days celebrated as New Years' Day, Washington's Birthday, Memorial Day, Independence Day, Labor Day, Thanksgiving Day and Christmas Day are considered holidays.
+[note] Additional Trains—Via Pennsylvania R.R.—Leave South Amboy ⊡k12 17, ⊡§2 44, ⊡§4 15, ☽⊡z4 48, ⊡▽§6 54, ⊡§9 40, ⊡§11 14 p.m., arrive New York (Hudson Terminal) 1 17, d3 41, d5 11, 5 52, d7 51, d10 41 p.m., dz12 25 a.m. (Pennsylvania Station) d1 20, 3 34, 5 05, d5 55, 7 42, 10 30 p.m., 12 05 a.m.
+
+[table said] Additional Trains via Pennsylvania R.R.
+from: note
+cols: - - - - - - -
+⊡k1217p ⊡§244p ⊡§415p ☽⊡z448p ⊡▽§654p ⊡§940p ⊡§1114p | lv South Amboy
+117p d341p d511p 552p d751p d1041p dz1225 | ar New York (Hudson Terminal)
+d120p 334p 505p d555p 742p 1030p 1205 | ar New York (Pennsylvania Station)
+
+[table] Northbound—Week-Day Trains—Continued
+at: 0.07 0.12 0.577 0.86
 date: 1948-02-16
-clock: Eastern
 reads: down
-cols: | 3316 744 746 718 822 3728 720 3106 3322 3734 722 812 3736 3324 3204 726 3326 3330 728
-company: New York and Long Branch Railroad (trains of the Jersey Central Lines, JCL, and the Pennsylvania, Penn.)
-note 822 = No baggage handled. Ends at Long Branch; a double rule below, and the column goes on with Penn. 3728.
-note 3728 = Printed in the column of train 822, below a double rule, headed Penn. 3728 (PM). No baggage handled.
-note 720 = No baggage handled.
+clock: Eastern Standard
+cols: | 3316 744 746 718 822 720 3106 3322 3734 722 812 3324 3204 726 3326 3330 728
+note 744,746,718,822,720,3734,722,812,726,728 = Penn.
+note 3316,3106,3322,3324,3204,3326,3330 = J C L
+note 822,720,728 = No baggage handled.
+note 812 = Will not run holidays. No baggage handled.
 note 3734 = Will not run holidays.
-note 812 = Ends at Red Bank; a double rule below, and the column goes on with Penn. 3736.
-note 3736 = Printed in the column of train 812, below a double rule, headed Penn. 3736 (PM). Will not run holidays. No baggage handled.
-note 728 = No baggage handled.
-| lv Bay Head Junction | †1121 z1216p k1224p †110p - - †249p - †356p - †504p - - †638p - †727p - †847p †954p
-| Point Pleasant {+} | 1124 1219p 1227p 113p - - 252p - 400p - 507p - - 641p - 731p - 850p 957p
-| Brielle | - - - - - - - - - - - - - - - - - - -
-| Manasquan | 1128 1223p 1231p 117p - - 256p - 404p - 511p - - 645p - 735p - 854p 1001p
-| Sea Girt | 1131 1226p 1234p - k252p - 259p - 407p - 514p z627p - - - 738p - - 1004p
-| Spring Lake-Spring Lake Heights | 1134 1230p 1238p 121p 255p - 302p - 410p - 517p 630p - 650p - 741p - 858p 1007p
-| Belmar | 1138 1234p 1242p 125p 300p - 306p - 414p - 522p 634p - 654p - 745p - 902p 1011p
-| Avon-by-the-Sea (Neptune City) | - - - - - - 309p - - - t524p - - - - - - - -
-| Bradley Beach | 1142 - - 129p 304p - 312p - 418p - 527p 639p - 658p - 749p - 905p 1016p
-| Asbury Park and Ocean Grove | 1147 1239p 1248p 132p 308p - 315p - 423p - 530p 642p - 701p - 753p - 908p 1019p
-| North Asbury Park-Wanamassa | - - - 135p 310p - 318p - - - 533p 645p - - - - - - 1022p
-| Allenhurst | 1151 - - 138p 314p - 321p - 428p - 536p 648p - 705p - 757p - 911p 1025p
-| Deal | - - - - - - - - - - - - - - - - - - -
-| Elberon-Oakhurst | 1155 - - 142p - - 325p - 432p - 540p - - 709p - 801p - 915p 1029p
-| W. End-W. Long Branch | - - - - - - - - - - - - - - - - - - -
-| Long Branch | 1201p 1250p 1259p 147p 321p - 329p - 438p - 544p 656p - 713p - 805p - 919p 1033p
-| Branchport (Long Branch) | - - - - - - - - - - - - - - - - - - -
-| Little Silver-Oceanport | 1207p 1256p 105p 153p - - 335p - 445p - 550p - - 719p - - - - -
-| Red Bank | 1213p 101p 111p 158p - - 341p - 452p - 556p 705p - 723p †735p 816p †831p 929p 1043p
-| Middletown | - - - - - - - - - - - - - - f741p - 839p - -
-| Hazlet | - - - - - - - - - - - - - - f747p - 846p - -
-| Matawan | 1225p 114p 125p 211p - - 353p †418p 507p - 610p - - 735p 751p 828p 853p 942p 1055p
-| Cliffwood | - - - - - - - - - - - - - - f755p - - - -
-| Laurence Harbor (Morgan) | - - - - - - - - - - - - - - f759p - - - -
-| South Amboy | 1234p - - 225p - †230p 406p 431p 518p z528p 619p - †628p - 803p - 902p 951p 1108p
-| Perth Amboy | 1239p 130p 141p - - 235p 409p 438p 523p 532p - - 632p - 808p 844p 916p 956p 1111p
+note 822 rows Little Silver-Oceanport to New York, Pennsylvania Station = A heavy bar ends 822 below Branchport; lower down the column is headed "Penn. 3728".
+note 812 rows Middletown to New York, Pennsylvania Station = A heavy bar ends 812 below Middletown; lower down the column is headed "Penn. 3736".
+| ^ LEAVE | AM PM PM PM . PM . PM . PM . PM . PM . PM PM
+== N.Y. & L. B. R.R.
+| Bay Head Junction | †1121 z1216p k1224p †110p . †249p . †356p . †504p . †638p . †727p . †847p †954p
+| Point Pleasant | 1124 1219p 1227p 113p . 252p . 400p . 507p . 641p . 731p . 850p 957p
+| Brielle | - - - - . - . - . - . - . - . - -
+| Manasquan | 1128 1223p 1231p 117p PM 256p . 404p . 511p PM 645p . 735p . 854p 1001p
+| Sea Girt | 1131 1226p 1234p - k252p 259p . 407p . 514p z627p - . 738p . - 1004p
+| Spring Lake-Spring Lake Heights | 1134 1230p 1238p 121p 255p 302p . 410p . 517p 630p 650p . 741p . 858p 1007p
+| Belmar | 1138 1234p 1242p 125p 300p 306p . 414p . 522p 634p 654p . 745p . 902p 1011p
+| Avon-by-the-Sea (Neptune City) | - - - - - 309p . - . t524p - - . - . - -
+| Bradley Beach | 1142 - - 129p 304p 312p . 418p . 527p 639p 658p . 749p . 905p 1016p
+| Asbury Park and Ocean Grove | 1147 1239p 1248p 132p 308p 315p . 423p . 530p 642p 701p . 753p . 908p 1019p
+| North Asbury Park-Wanamassa | - - - 135p 310p 318p . - . 533p 645p - . - . - 1022p
+| Allenhurst | 1151 - - 138p 314p 321p . 428p . 536p 648p 705p . 757p . 911p 1025p
+| Deal | - - - - - - . - . - - - . - . - -
+| Elberon-Oakhurst {Long Branch} | 1155 - - 142p - 325p . 432p . 540p - 709p . 801p . 915p 1029p
+| W. End-W. Long Branch {Long Branch} | - - - - - - . - . - - - . - . - -
+| Long Branch {Long Branch} | 1201p 1250p 1259p 147p 321p 329p . 438p . 544p 656p 713p . 805p . 919p 1033p
+| Branchport {Long Branch} | - - - - PM - . - . - - - . - . - -
+| Little Silver-Oceanport | 1207p 1256p 105p 153p ▬ 335p . 445p . 550p - 719p PM - PM - -
+| Red Bank | 1213p 101p 111p 158p . 341p . 452p . 556p 705p 723p †735p 816p †831p 929p 1043p
+| Middletown | - - - - . - . - . - PM - f741p - 839p - -
+| Hazlet | - - - - . - PM - . - ▬ - f747p - 846p - -
+| Matawan | 1225p 114p 125p 211p [Penn.] 353p †418p 507p . 610p [Penn.] 735p 751p 828p 853p 942p 1055p
+| Cliffwood | - - - - [3728] - - - . - [3736] - f755p - - - -
+| Laurence Harbor (Morgan) | - - - - PM - - - PM - PM - f759p - - - -
+| South Amboy | 1234p - - 225p †230p 406p 431p 518p z528p 619p †628p - 803p - 902p 951p 1108p
+| Perth Amboy | 1239p 130p 141p - 235p 409p 438p 523p 532p - 632p - 808p 844p 916p 956p 1111p
 ---
-| Woodbridge | - - - - - 242p - - - 540p - - 639p - - - - - 1117p
-| Rahway | - - - - - 249p 420p - - 549p - - 646p - - - - - 1124p
-| Elizabeth | - - - - - 256p 427p - - 601p - - 655p - - 901p - - 1131p
+== Penna. R.R.
+| Woodbridge | . - - - 242p - . . 540p - 639p . . - . . 1117p
+| Rahway | . - - - 249p 420p . . 549p - 646p . . - . . 1124p
+| Elizabeth | . - - - 256p 427p . . 601p - 655p . . 901p . . 1131p
 ---
-| Newark (South Street) | - - - - - - - - - 608p - - - - - - - - -
-| Newark | - 154p 204p 253p - 304p 434p - - 611p 654p - 703p - - 909p - - 1139p
+| Newark (South Street) | . - - - - - . . 608p - - . . - . . -
+| Newark | . 154p 204p 253p 304p 434p . . 611p 654p 703p . . 909p . . 1139p
 ---
-| Journal Square | - d212p d222p d312p - d322p j446p - - - d712p - d722p - - d922p - - d1156p
-| Jersey City (Exchange Place) (H. & M. R.R.) | - d218p d228p d318p - d328p j452p - - - d718p - d728p - - d928p - - d1202
-| Jersey City (Exchange Place) (Pa. R.R.) | - - - - - - - - - 624p - - - - - - - - -
+| Jersey City, Journal Square | . d212p d222p d312p d322p j446p . . . d712p d722p . . d922p . . d1156p
+| Jersey City, Exchange Pl. (H. & M. R.R.) | . d218p d228p d318p d328p j452p . . . d718p d728p . . d928p . . d1202
+| Jersey City, Exchange Pl. (Pa. R.R.) | . . . . . . . . 624p . . . . . . . .
 ---
-| New York (Hudson Terminal) (H. & M. R.R.) | - d221p d231p d321p - d331p j455p - - 631p d721p - d731p - - d931p - - d1205
-| ar New York (Pennsylvania Station) | - 210p 220p 310p - 320p 450p - - d640p 710p - 720p - - 925p - - 1155p
+| New York, Hudson Term. (H. & M. R.R.) | . d221p d231p d321p d331p j455p . . 631p d721p d731p . . d931p . . d1205
+| New York, Pennsylvania Station {arr.} | . 210p 220p 310p 320p 450p . . d640p 710p 720p . . 925p . . 1155p
 ---
-| Barber | - - - - - - - 443p 529p - - - - - - - - - -
-| Sewaren | - - - - - - - 446p - - - - - - 815p - f922p - -
-| Port Reading | - - - - - - - 449p - - - - - - 819p - - - -
-| West Carteret | - - - - - - - f452p - - - - - - - - - - -
-| Tremley | - - - - - - - f455p - - - - - - - - - - -
-| Bayway | - - - - - - - 500p - - - - - - - - - - -
-| Elizabeth Avenue | - - - - - - - 503p - - - - - - 827p - - - -
-| Elizabethport | 1254p - - - - - - 506p 544p - - - - 801p 830p - 934p 1012p -
-| Elizabeth | 107p - - - - - - v514p 603p - - - - 809p - - 1002p 1033p -
+== Jersey Central Lines
+| Barber | - PM PM PM PM PM 443p 529p PM PM PM - - PM - - PM
+| Sewaren | - . . . . . 446p - . . . - 815p . f922p - .
+| Port Reading | - . . . . . 449p - . . . - 819p . - - .
+| West Carteret | - . . . . . f452p - . . . - - . - - .
+| Tremley | - . . . . . f455p - . . . - - . - - .
+| Bayway | - . . . . . 500p - . . . - - . - - .
+| Elizabeth Avenue | - . . . . . 503p - . . . - 827p . - - .
+| Elizabethport | 1254p . . . . . 506p 544p . . . 801p 830p . 934p 1012p .
+| Elizabeth | 107p . . . . . v514p 603p . . . 809p - . 1002p 1033p .
 ---
-| Newark (East Ferry Street) | 111p - - - - - - 524p 556p - - - - 825p - - - 1027p -
-| Newark (Ferry Street) | 113p - - - - - - 526p 558p - - - - 827p - - - 1029p -
-| Newark (Broad Street) | 117p - - - - - - 529p 601p - - - - 830p - - - 1032p -
+| Newark, East Ferry Street | 111p . . . . . 524p 556p . . . 825p . . . 1027p .
+| Newark, Ferry Street | 113p . . . . . 526p 558p . . . 827p . . . 1029p .
+| Newark, Broad Street | 117p . . . . . 529p 601p . . . 830p . . . 1032p .
 ---
-| Jersey City (Jackson Avenue) | a136p - - - - - - - a611p - - - - - a905p - a1005p a1050p -
-| Jersey City (Central R.R. of N.J.) | 111p - - - - - - 535p 559p - - - - 817p 849p - 953p 1029p -
+| Jersey City, Jackson Avenue | a136p . . . . . - a611p . . . - a905p . a1005p a1050p .
+| Jersey City, Central R.R. of N.J. | 111p . . . . . 535p 559p . . . 817p 849p . 953p 1029p .
 ---
-| ar New York (Liberty Street) | 124p - - - - - - 548p 611p - - - - 830p 901p - 1008p 1042p -
+| New York (Liberty Street) | 124p . . . . . 548p 611p . . . 830p 901p . 1008p 1042p .
+| ^ ARRIVE | PM . . . . . PM PM . . . PM PM . PM PM .
 
-[table] New York and Long Branch, northbound Sunday trains
+[table] Northbound—Sunday Trains
+at: 0.575 0.12 0.93 0.86
 date: 1948-02-16
-clock: Eastern
 reads: down
-cols: | 3270 3376 714 832 3724 752 782 4050 3380 784 3176 3384 762 788 4268 4060 3386 780
-company: New York and Long Branch Railroad (trains of the Jersey Central Lines, JCL, and the Pennsylvania, Penn.)
-note 714 = No baggage handled.
-note 832 = No baggage handled. Ends at Long Branch; a double rule below, and the column goes on with Penn. 3724.
-note 3724 = Printed in the column of train 832, below a double rule, headed Penn. 3724 (AM). No baggage handled.
-note 752 = No baggage handled.
-note 784 = No baggage handled.
-note 762 = No baggage handled.
-note 788 = No baggage handled.
-note 780 = No baggage handled.
-| lv Bay Head Junction | - §813 §855 - - §1215p §124p - §350p §449p - §638p §719p §730p - - §820p §954p
-| Point Pleasant {+} | - 816 859 - - 1218p 127p - 354p 452p - 641p 722p 733p - - 823p 957p
-| Brielle | - - - - - - - - - - - - - - - - - -
-| Manasquan | - 820 903 - - 1222p 131p - 359p 456p - 645p - 737p - - 827p 1001p
-| Sea Girt | - 823 906 §1002 - 1225p 134p - 402p 459p - 648p 727p - - - 830p 1004p
-| Spring Lake-Spring Lake Heights | - 826 909 1005 - 1228p 137p - 405p 502p - 651p - 741p - - 833p 1007p
-| Belmar | - 830 913 1009 - 1232p 141p - 409p 506p - 655p 734p 745p - - 837p 1011p
-| Avon-by-the-Sea (Neptune City) | - 833 916 1011 - - - - 412p - - 658p - 748p - - 840p 1013p
-| Bradley Beach | - 836 919 1014 - - 145p - 415p 510p - 701p 739p - - - 843p 1016p
-| Asbury Park and Ocean Grove | - 839 923 1017 - 1237p 149p - 419p 513p - 705p 742p 753p - - 847p 1019p
-| North Asbury Park-Wanamassa | - 842 926 - - 1240p 152p - 422p 516p - 708p - - - - - 1022p
-| Allenhurst | - 845 929 - - - 155p - 425p 519p - 711p - 757p - - - 1025p
-| Deal | - - - - - - - - - - - - - - - - - -
-| Elberon-Oakhurst | - 849 933 - - - 159p - 429p 523p - 715p - 801p - - - 1029p
-| W. End-W. Long Branch | - - - - - - - - - - - - - - - - - -
-| Long Branch | - 854 937 1026 - 1250p 204p - 434p 527p - 720p 753p 805p - - 859p 1033p
-| Branchport (Long Branch) | - - - - - - - - - - - - - - - - - -
-| Little Silver-Oceanport | - 900 - - - - - - - - - - - - - - - -
-| Red Bank | §635 905 950 - - 101p 214p - 444p 539p - 732p - 814p §829p - 909p 1043p
-| Middletown | 641 - - - - - - - - - - - - - - - - -
-| Hazlet | 647 - - - - - - - - - - - - - - - - -
-| Matawan | 652 919 1003 - - 114p 226p §430p - - §633p 745p - 826p - §915p - 1055p
-| Cliffwood | f656 - - - - - - - - - f636p - - - - - - -
-| Laurence Harbor (Morgan) | f700 - - - - - - - - - f640p - - - - - - -
-| South Amboy | 704 929 1017 - §1021 127p - 441p - - 644p - - - - - - 1108p
-| Perth Amboy | 709 934 - - 1025 130p 243p 446p - - 649p - - - - - 932p -
+clock: Eastern Standard
+cols: | 3270 3376 714 832 752 782 4050 3380 784 3176 3384 762 788 4268 4060 3386 780
+note 714,832,752,782,784,762,788,780 = Penn.
+note 3270,3376,4050,3380,3176,3384,4268,4060,3386 = J C L
+note 714,832,752,784,762,788,780 = No baggage handled.
+note 832 rows Little Silver-Oceanport to New York, Pennsylvania Station = A heavy bar ends 832 below Branchport; lower down the column is headed "Penn. 3724".
+| ^ LEAVE | . AM AM . PM PM . PM PM . PM PM PM . . PM PM
+== N.Y. & L. B. R.R.
+| Bay Head Junction | . §813 §855 . §1215p §124p . §350p §449p . §638p §719p §730p . . §820p §954p
+| Point Pleasant | . 816 859 . 1218p 127p . 354p 452p . 641p 722p 733p . . 823p 957p
+| Brielle | . - - . - - . - - . - - - . . - -
+| Manasquan | . 820 903 AM 1222p 131p . 359p 456p . 645p - 737p . . 827p 1001p
+| Sea Girt | . 823 906 §1002 1225p 134p . 402p 459p . 648p 727p - . . 830p 1004p
+| Spring Lake-Spring Lake Heights | . 826 909 1005 1228p 137p . 405p 502p . 651p - 741p . . 833p 1007p
+| Belmar | . 830 913 1009 1232p 141p . 409p 506p . 655p 734p 745p . . 837p 1011p
+| Avon-by-the-Sea (Neptune City) | . 833 916 1011 - - . 412p - . 658p - 748p . . 840p 1013p
+| Bradley Beach | . 836 919 1014 - 145p . 415p 510p . 701p 739p - . . 843p 1016p
+| Asbury Park and Ocean Grove | . 839 923 1017 1237p 149p . 419p 513p . 705p 742p 753p . . 847p 1019p
+| North Asbury Park-Wanamassa | . 842 926 - 1240p 152p . 422p 516p . 708p - - . . - 1022p
+| Allenhurst | . 845 929 - - 155p . 425p 519p . 711p - 757p . . - 1025p
+| Deal | . - - - - - . - - . - - - . . - -
+| Elberon-Oakhurst {Long Branch} | . 849 933 - - 159p . 429p 523p . 715p - 801p . . - 1029p
+| W. End-W. Long Branch {Long Branch} | . - - - - - . - - . - - - . . - -
+| Long Branch {Long Branch} | . 854 937 1026 1250p 204p . 434p 527p . 720p 753p 805p . . 859p 1033p
+| Branchport {Long Branch} | . - - AM - - . - - . - - - . . - -
+| Little Silver-Oceanport | AM 900 - ▬ - - . - - . - - - PM . - -
+| Red Bank | §635 905 950 . 101p 214p . 444p 539p . 732p - 814p §829p . 909p 1043p
+| Middletown | 641 - - . - - . - - . - - - - . - -
+| Hazlet | 647 - - . - - PM - - PM - - - - PM - -
+| Matawan | 652 919 1003 [Penn.] 114p 226p §430p - - §633p 745p - 826p - §915p - 1055p
+| Cliffwood | f656 - - [3724] - - - - - f636p - - - - - - -
+| Laurence Harbor (Morgan) | f700 - - AM - - - - - f640p - - - - - - -
+| South Amboy | 704 929 1017 §1021 127p - 441p - - 644p - - - - - - 1108p
+| Perth Amboy | 709 934 - 1025 130p 243p 446p - - 649p - - - - - 932p -
 ---
-| Woodbridge | - - - - 1032 - - - - - - - - - - - - -
-| Rahway | - - - - 1038 - - - - - - - - - - - - -
-| Elizabeth | - - - - 1045 - - - - 626p - - - 900p - - - -
+== Penna. R.R.
+| Woodbridge | . . - 1032 - - . . - . . - - . . . -
+| Rahway | . . - 1038 - - . . - . . - - . . . -
+| Elizabeth | . . - 1045 - - . . 626p . . - 900p . . . -
 ---
-| Newark (South Street) | - - - - 1051 - - - - - - - - - - - - -
-| Newark | - - 1046 - 1054 154p 305p - - 634p - - 849p 909p - - - 1139p
+| Newark (South Street) | . . - 1051 - - . . - . . - - . . . -
+| Newark | . . 1046 1054 154p 305p . . 634p . . 849p 909p . . . 1139p
 ---
-| Journal Square | - - d1102 - d1112 d212p d322p - - d654p - - d902p d922p - - - d1156p
-| Jersey City (Exchange Place) (H. & M. R.R.) | - - d1108 - d1118 d218p d328p - - d658p - - d908p d928p - - - d1202
-| Jersey City (Exchange Place) (Pa. R.R.) | - - - - - - - - - - - - - - - - - -
+| Jersey City, Journal Square | . . d1102 d1112 d212p d322p . . d654p . . d902p d922p . . . d1156p
+| Jersey City, Exchange Pl. (H. & M. R.R.) | . . d1108 d1118 d218p d328p . . d658p . . d908p d928p . . . d1202
+| Jersey City, Exchange Pl. (Pa. R.R.) | . . . . . . . . . . . . . . . . .
 ---
-| New York (Hudson Terminal) (H. & M. R.R.) | - - d1111 - d1121 d221p d331p - - d701p - - d911p d931p - - - d1205
-| ar New York (Pennsylvania Station) | - - 1105 - 1110 210p 320p - - 650p - - 905p 925p - - - 1155p
+| New York, Hudson Term. (H. & M. R.R.) | . . d1111 d1121 d221p d331p . . d701p . . d911p d931p . . . d1205
+| New York, Pennsylvania Station {arr.} | . . 1105 1110 210p 320p . . 650p . . 905p 925p . . . 1155p
 ---
-| Barber | - - - - - - - - - - 654p - - - - - - -
-| Sewaren | 715 - - - - - - - - - 657p - - - - - - -
-| Port Reading | 718 - - - - - - - - - 700p - - - - - - -
-| West Carteret | - - - - - - - - - - f703p - - - - - - -
-| Tremley | - - - - - - - - - - f706p - - - - - - -
-| Bayway | - - - - - - - - - - f709p - - - - - - -
-| Elizabeth Avenue | - - - - - - - - - - 713p - - - - - - -
-| Elizabethport | 728 951 - - - - - 503p 521p - 716p 812p - - 907p 941p 948p -
-| Elizabeth | 741 1004 - - - - - 532p 532p - - 824p - - 934p 1011p 1011p -
+== Jersey Central Lines
+| Barber | - - AM AM PM PM - - PM 654p - PM PM - - - PM
+| Sewaren | 715 - . . . . - - . 657p - . . - - - .
+| Port Reading | 718 - . . . . - - . 700p - . . - - - .
+| West Carteret | - - . . . . - - . f703p - . . - - - .
+| Tremley | - - . . . . - - . f706p - . . - - - .
+| Bayway | - - . . . . - - . f709p - . . - - - .
+| Elizabeth Avenue | - - . . . . - - . 713p - . . - - - .
+| Elizabethport | 728 951 . . . . 503p 521p . 716p 812p . . 907p 941p 948p .
+| Elizabeth | 741 1004 . . . . 532p 532p . . 824p . . 934p 1011p 1011p .
 ---
-| Newark (East Ferry Street) | - 1003 - - - - - 538p 538p - - 827p - - - - - -
-| Newark (Ferry Street) | - 1005 - - - - - 540p 540p - - 829p - - 931p - - -
-| Newark (Broad Street) | - 1008 - - - - - 543p 543p - - 832p - - 934p 1007p 1007p -
+| Newark, East Ferry Street | . 1003 . . . . 538p 538p . . 827p . . - - - .
+| Newark, Ferry Street | . 1005 . . . . 540p 540p . . 829p . . 931p - - .
+| Newark, Broad Street | . 1008 . . . . 543p 543p . . 832p . . 934p 1007p 1007p .
 ---
-| Jersey City (Jackson Avenue) | - - - - - - - a555p a555p - - a852p - - - a1020p a1020p -
-| Jersey City (Central R.R. of N.J.) | 748 1007 - - - - - 521p 538p - 740p 829p - - 924p 958p 1004p -
+| Jersey City, Jackson Avenue | - - . . . . a555p a555p . - a852p . . - a1020p a1020p .
+| Jersey City, Central R.R. of N.J. | 748 1007 . . . . 521p 538p . 740p 829p . . 924p 958p 1004p .
 ---
-| ar New York (Liberty Street) | 800 1020 - - - - - 533p 550p - 754p 841p - - 940p 1010p 1016p -
-
-[note] Column heads: 744, 746, 718, 822, 720, 3734, 722, 812, 726, 728, 714, 832, 752, 782, 784, 762, 788, 780 (and 3728, 3736, 3724) are Pennsylvania (Penn.); the others Jersey Central Lines (JCL). Station names are braced: N.Y. & L.B. R.R., Penna. R.R., Jersey Central Lines.
-[note] Additional Trains, via Pennsylvania R.R. Leave South Amboy ⊡ k 12 17, ⊡ §2 44, ⊡ §4 15, ◗ ⊡ z 4 48, ⊡ ▽ §6 54, ⊡ §9 40, ⊡ §11 14 p.m., arrive New York (Hudson Terminal) 1 17, d 3 41, d 5 11, 5 52, d 7 51, d 10 41 p.m., d 12 25 a.m. (Pennsylvania Station) d 1 20, 3 34, 5 05, d 5 55, 7 42, 10 30 p.m., 12 05 a.m.
-[note] Holidays: Days celebrated as New Years' Day, Washington's Birthday, Memorial Day, Independence Day, Labor Day, Thanksgiving Day and Christmas Day are considered holidays.
+| New York (Liberty Street) | 800 1020 . . . . 533p 550p . 754p 841p . . 940p 1010p 1016p .
+| ^ ARRIVE | AM AM . . . . PM PM . PM PM . . PM PM PM .
