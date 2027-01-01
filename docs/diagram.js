@@ -131,10 +131,10 @@ function paint(d3, el, web, part) {
     }
     const one = list.length === 1 && !list[0].href, took = brackets(parts.node(), one ? [] : list, { lit, low: table.node().offsetHeight, narrow: small, most: small ? 80 : Math.max(112, el.clientWidth - used - room - TABLE) }); says.style('display', took > 50 || took && !small ? null : 'none'); return took && Math.max(took, small ? 0 : 58);
   }
-  /** A stretch of what it runs as: what stands at its bracket, and what the box beside that says. Its own has the company and the number it has there; one of another trip has the name of that, and leads to its page, as that of a bus does. */
+  /** A stretch of what it runs as: what stands at its bracket, and what the box beside that says. It has the name of the train, the company and the number it has there; one of another trip leads to its page, as that of a bus does. */
   function called({ nodes, no, firm, train, coach }) {
     const bus_ = web.nodes[0] === nodes[0] && !net.isTrain(net.tripOf[nodes[0].c]), way = `${esc(name(nodes[0]))} to ${esc(name(nodes.at(-1)))}`, bus = coach && coachName(coach); if (coach) return { names: [bus], less: [bus], firm, sep: ', ', href: href({ trip: net.address(coach) }), ink: ink(firm), dotted: true, words: `${esc(bus)}, ${way}`, say: `<b>${esc(bus)}</b><br>${swatch(firm)}${esc(fullName(firm))}<br>${way}` }; if (train) { firm = net.ownerOf(train); no = net.numberOf(train); }
-    const own = [firm ? brief(firm) : 'Unknown operator', no].filter(Boolean).join(' '), names = [train?.title, own].filter(Boolean), said = names.map(esc).join(', ');
+    const own = [firm ? brief(firm) : 'Unknown operator', no].filter(Boolean).join(' '), names = [(train || web.of)?.title, own].filter(Boolean), said = names.map(esc).join(', ');
     return { names, less: [own], firm, sep: ', ', href: train ? href({ trip: net.address(train) }) : '', ink: ink(firm), dotted: false, own: !train, words: `${said}, ${way}`, say: `<b>${said}</b><br>${firm ? `${swatch(firm)}${esc(fullName(firm))}<br>` : ''}${way}<br>${train ? 'To its page' : `This ${bus_ ? 'bus' : 'train'}`}` };
   }
   /** Below the drawing: what found no room beside it. */
