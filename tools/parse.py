@@ -125,7 +125,10 @@ def beside(P,said):
 ASSOCIATION=re.compile(r'(?i)^national trailways(?: bus)?(?: system)?$')
 SAME={'American Buslines':{'Burlington Trailways'},'Adirondack Trailways':{'Adirondack Transit Lines, Inc.'}}      # a sign in the heading, the full name of the same firm: not a second carrier
 MISPRINTED={'Colorado Sprinigs-Limon Transportaton Co.':'Colorado Springs-Limon Transportation Co.'}      # so in the guide's own heading
-def carrier(P,H): return MISPRINTED.get(c:=carrier_printed(P,H),c)
+def member(c):
+    """'National Trailways System - Dixie Trailways', 'National Trailways Bus System, Smoky Mountain Trailways', 'Pacific Trailways (National Trailways System)': the association printed with its member, whose table it is"""
+    return re.sub(r'(?i)^national trailways(?: bus)? system(?: - |, )(?=\S)|\s*\(national trailways(?: bus)? system\)|(?<=trailways) and connections$','',c) if c else c
+def carrier(P,H): return MISPRINTED.get(c:=member(carrier_printed(P,H)),c)
 def carrier_printed(P,H):
     """Whose table it is. The heading of a bus page may name several: 'Swanson Bus Lines; The Black Hills Lines'. Those whose own tables name them are not meant where a table names none; National Trailways is the association of many, no carrier. What is left over stands for both: 'Hines Coach Lines; Muncie-Kokomo Coach Lines'"""
     page=next(iter(headed(P,'company')),None); own=H.get('company'); split=lambda c: [x.strip() for x in re.split(r';(?![^()]*\))| / ',c or '') if x.strip()]
