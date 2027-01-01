@@ -1,0 +1,3 @@
+// what the assembler calls the trains of a company and number: DATA=dir TRAINS=file node work/title_of.mjs "^Firm" no
+import fs from 'fs'; import { Joiner } from '../tools/joining.mjs'; import { Assembly } from '../tools/assemble.mjs'; const J = f => JSON.parse(fs.readFileSync(f, 'utf8')), D = process.env.DATA, a = new Assembly(new Joiner(J(D + '/places.json'), J(D + '/network.json')), J(process.env.TRAINS)), n = a.n;
+for (let i = 2; i < process.argv.length; i += 2) a.of.forEach((o, z) => { if (o.some(([f, k]) => new RegExp(process.argv[i]).test(f) && String(k) === process.argv[i + 1])) console.log(z, JSON.stringify(o), '|', a.titles[z], '|', a.titleOf(z), '| cols', a.cols[z].map(g => `${n.source(g.x).page}:${n.title(g.x)}`).join(' ').slice(0, 160)); });

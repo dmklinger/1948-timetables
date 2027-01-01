@@ -85,11 +85,32 @@ def clock_heading(t,book):
     if not m: return
     z=clocks.ZONES[m[1][0].lower()]
     if all(k is None or k==(z,False) for k in {clocks.of(c['stop']) for c in C}) and all(clocks.ZONES.get(c['zone'][0].lower())==z for c in C if c.get('zone','?')!='?'): t['heading_zone']=z
+# tables that stand in blocks, one below the other, of which not each goes on from the one above it: page, words of the title -> the blocks (by a town in each) that are trains of their own, and the others that branch off: a town in each, and where it joins
+BLOCKS={('rail_0680','THE FLAMINGO'):(['Savannah'],{'Louisville':'Atlanta','St. Petersburg':'Jacksonville','Miami':'Jacksonville'})}
+def blocks_(trips,own,ends):
+    """The Flamingo: Atlanta 9:00, Macon 11:25 | Atlanta 6:00 PM, Savannah 11:40 PM | Albany 2:25, Jacksonville 9:40 PM | Tampa | St. Petersburg 7:50 | West Palm Beach 5:47, Miami 8:00. The block of Savannah is the Nancy Hanks II, the last two go on from Jacksonville, as does Tampa, and the cars from Louisville join those from Cincinnati before Atlanta -> the trips of each column, each whole"""
+    bare=lambda c:re.split(r' \(| \{|,',c['stop'])[0].strip(); m=lambda c:int(c['time'][:2])*60+int(c['time'][3:]); out=[]; group={}
+    for x in trips: group.setdefault((x.get('column'),x['direction']),[]).append(x)
+    def whole(x,l):      # the days counted anew
+        day=0; r=[]; was=None
+        for c in l: c={k:v for k,v in c.items() if k!='day_offset'}; day+=was is not None and m(c)<was-60; was=m(c); r.append({**c,**({'day_offset':day} if day else {})})
+        return dict({k:v for k,v in x.items() if k not in('meets','branch')},segments=[r])
+    for (_,way),l in group.items():
+        C=sorted((c for x in l for g in x['segments'] for c in g),key=lambda c:c['line'],reverse=way=='up'); B=[]
+        for c in C:
+            if B and abs(c['line']-B[-1][-1]['line'])==1: B[-1].append(c)
+            else: B.append([c])
+        has=lambda b,names:any(bare(c) in names for c in b); side=[b for b in B if has(b,own)]; tail=[b for b in B if b not in side and has(b,ends)]; main=[c for b in B if b not in side and b not in tail for c in b]
+        out+=[whole(l[0],main)]+[whole(dict(l[0],train_name=None),b) for b in side if len(b)>1]
+        for b in tail:
+            at=[i for i,c in enumerate(main) if bare(c)==next(ends[bare(c)] for c in b if bare(c) in ends)]; first=(b[0]['line']<main[at[0]]['line'])!=(way=='up'); out.append(whole(l[0],b+main[at[0]:] if first else main[:at[-1]+1]+b))
+    return out
 def load(n,P=None):
     d=json.loads((IN/f'{n}.json').read_text(encoding='utf8')); st=Counter()
     F={x['operator'] for t in d['tables'] for x in t['trips'] if x.get('operator')}; full={f:max((g for g in F if g.startswith(f)),key=len) for f in F}      # 'Reading Transportation' and 'Reading Transportation Co.' on one page
     st['freight trains that take passengers']=len(list(ridden(d['tables'])))
     for t in d['tables']:
+        if b:=next((v for (p,w),v in BLOCKS.items() if p==n and w in (t.get('title') or '')),None): t['trips']=blocks_(t['trips'],*b)
         clock_heading(t,n[:4]); out=[]; new={}
         for i,x in enumerate(t['trips']):
             if freight(x): st['freight']+=1; continue
