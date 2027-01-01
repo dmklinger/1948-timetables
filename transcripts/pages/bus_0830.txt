@@ -1,0 +1,174 @@
+format: 2
+page: bus_0830
+printed: 826
+kind: timetable
+company: Santa Fe Trailways
+text: Travel the Trail. Detailed Transcontinental Schedule. All times shown are standard time
+text: Route picture in the heading: San Francisco, Los Angeles, Barstow, Wickenburg, Phoenix, Ashfork, Williams, Grand Canyon, Flagstaff, Albuquerque, Santa Fe, Taos, Raton, Tucumcari, Wichita, Kansas City, Hannibal, Peoria, Chicago, Springfield, St. Louis (Mo. Pacific Trailways), Joplin (M.K.& O. Trailways)
+
+[signs]
+▲ = Agency stations.
+♦ = Via Denver-Colorado Springs-Pueblo Trailways. (explained on page 827)
+③ = Via Denver-Colorado Springs-Pueblo Trailways. (explained on page 827)
+• = Car operates through to Denver. (explained on page 827)
+* = Car operates through to Albuquerque. (explained on page 827)
+★ = Refer to tables 7693 and 7701 for local service Wichita to Denver. (explained on page 827)
+① = Refer to table 7624 for local service Chicago to Kansas City. (explained on page 827)
+② = Refer to table 7632 for local service Kansas City to Wichita. (explained on page 827)
+④ = Continental Trailways. (explained on page 827)
+▬ = Through service between Los Angeles and Dallas. (explained on page 827)
+▪ = Highway stop. (explained on page 827)
+f = Flag stop. (explained on page 827)
+R = Rest stop. (explained on page 827)
+L = Meal stop. (explained on page 827)
+c = Connection made at Oakland.
+Mon = Monday (example day)
+Tue = Tuesday (example day)
+Wed = Wednesday (example day)
+Thu = Thursday (example day)
+Fri = Friday (example day)
+Sat = Saturday (example day)
+
+[table 7612] Chicago-Kansas City-Wichita-Albuquerque-Los Angeles-San Francisco (Chicago to Las Vegas)
+at: 0.13 0.27 0.65 0.975
+clock: Central (CST); Mountain west of Tucumcari (MT) and west of Syracuse, Kans.
+text: continued on page 827
+cols: - 127 601 609 - - 603 193 611 | 604 612 602 - 610-04 - - 624
+name 601,602 = The Warrior
+name 609,610-04 = The Santa Fe Trail Limited
+name 603,604 = The Westerner
+note #1 = Number 623 printed in the column below a black bar, beginning at Dallas.
+note 127 = Number 627 printed in the column below a black bar, beginning at Dallas.
+note #5 = Number 169 printed in the column, beginning at Wichita. Below Lv Trinidad, Colo. a curved arrow points left into column 609.
+note #6 = Number 615 printed in the column below a black bar, beginning at Dallas.
+note 603 = At Trinidad, Colo. the long arrow is broken for "Run 611" with an arrow pointing right into the next column (193) at Lv Trinidad, Colo.
+note #13 = Number 614 printed in the column below a black bar, ending at Dallas.
+note #15 = Numbers PM 200 printed in the column at Wichita with a curved arrow pointing left into column 610-04; number 622 below a black bar, ending at Dallas.
+note #16 = Column with PM at its head and no run number (a crease in the paper there).
+note 624 = Number 624 printed again below a black bar, ending at Dallas.
+note 610-04 = A curved line at the left of the column runs from Lv Timpas down to Ar Trinidad, Colo.: the times below (Denver) and above (La Junta) are joined past the arrow from Rocky Ford to Denver.
+. PM AM PM . . AM AM PM | ^ | PM PM AM . PM . PM PM
+= Chicago, Ill. (CST)
+. . 1245 145p . . 800 . 800p | 0 lv 20 E. Randolph St. {▲, ①} ar | 545p 1059p 655 . 545p . 1145 .
+. . 1255 155p . . 810 . 810p | 1 lv 24 E. Roosevelt Rd. {▲} ar | ↑ ↑ ↑ . ↑ . ↑ .
+. . R452 L617p . . L1225p . R1227 | 158 ar Peoria {▲} lv | 115p 647p 220 . 115p . 710 .
+. . 504 647p . . 1250p . 1237 | 158 lv Peoria {▲} ar | L1243p L617p R205 . L1243p . L640 .
+. . R845 R1043p . . R455p . R420 | 298 ar Quincy {▲} lv | 845 230p 1023p . 845 . 300 .
+. . 915 1053p . . 505p . 430 | 298 lv Quincy, Ill. {▲} ar | L815 R220p R1013p . R815 . R245 .
+. . 1003 1140p . . ↓ . 517 | 328 lv Hannibal, Mo. {▲} lv | 725 135p 925p . 725 . 155 .
+. . 1151 125 . . ↓ . 700 | 383 lv Macon {▲} lv | 543 ↑ 735p . 543 . 1217 .
+. . 315p 405 . . ↓ . 1020 | 485 lv Cameron {▲} lv | 255 ↑ 420p . 255 . 950p .
+. . ↓ ▪f . . 1111p . ↓ | 530 lv Excelsior Springs {▲} lv | ▪f 803 ↑ . ▪f . ↑ .
+. . 440p 530 . . 1159p . 1159 | 559 ar Kansas City, Mo. {▲, ①} lv | 130 715 230p . 130 . 800p .
+. . 530p 605 . . 1230 . 100p | 559 lv Kansas City, Mo. {▲, ①} ar | 1245 645 215p . 1125p . 730p .
+. 710p ↓ 808 . . ↓ . ↓ | 631 ar Topeka, Kans. {▲} lv | ↑ ↑ ↑ . 922p . ↑ .
+. ↓ ↓ 818 . . ↓ . ↓ | 631 lv Topeka, Kans. {▲} ar | ↑ ↑ ↑ . R911p . ↑ .
+. ↓ ↓ 953 . . ↓ . ↓ | 687 lv Manhattan {▲} lv | ↑ ↑ ↑ . 740p . ↑ .
+. ↓ ↓ 1038 . . ↓ . ↓ | 709 lv Junction City {▲} lv | ↑ ↑ ↑ . 620p . ↑ .
+. ↓ ↓ L1158 . . ↓ . ↓ | 755 ar Salina {▲} lv | ↑ ↑ ↑ . 502p . ↑ .
+. ↓ ↓ 1228p . . ↓ . ↓ | 755 lv Salina {▲} ar | ↑ ↑ ↑ . L447p . ↑ .
+. ↓ ↓ 125p . . ↓ . ↓ | 790 lv McPherson {▲} lv | ↑ ↑ ↑ . 354p . ↑ .
+. ↓ ↓ R223p . . ↓ . ↓ | 826 ar Hutchinson {▲} lv | ↑ ↑ ↑ . 257p . ↑ .
+. ↓ ↓ 233p . . ↓ . ↓ | 826 lv Hutchinson {▲} ar | ↑ ↑ ↑ . R247p . ↑ .
+. ↓ 735p ↓ . . 224 . 252p | 624 lv Ottawa {▲} lv | 1056p 455 1225p . ↑ . 534p .
+. 910p 917p ↓ . . 402 . 429p | 682 lv Emporia {▲} lv | 933p 330 1023 . ↑ . 404p .
+. . 1120p ↓ . . 605 . 632p | 757 lv Newton {▲} lv | 725p 125 816 . ↑ . 159p .
+. . 1159p ↓ [169_AM] . 645 . 715p | 782 ar Wichita {▲, ★, ②} lv | 645p 1245 730 . ↑ [200_PM] 115p .
+. . 1245 ↓ 745 . 830 130 815p | 782 lv Wichita {▲} ar | 535p 1159p 545 . ↑ . 115p .
+. . 159 ↓ 900 . 945 248 931p | 825 lv Kingman {▲} lv | 424p 1048p 434 . ↑ . 1159 .
+. . 252 ↓ 1003 . 1048 338 1020p | 859 lv Pratt {▲} lv | 331p 959p 340 . ↑ . 1038 .
+. . 351 ↓ 1051 . 1135 437 1119p | 893 lv Greensburg {▲} lv | 236p 856p 249 . ↑ . 950 .
+. . 633 ↓ ↓ . 243p ↓ ↓ | 998 lv Liberal, Kans. {▲} lv | 1141 ↑ 1209 . ↑ . 853 .
+▬ ▬ R951 ↓ ↓ ▬ L541p ↓ ↓ | 1110 ar Dalhart, Texas {▲} lv | 815 ↑ 845p ▬ ↑ ▬ ↑ ▬
+. . 1000 ↓ ↓ . 611p ↓ ↓ | 1110 lv Dalhart, Texas {▲} ar | L745 ↑ R835p . ↑ . ↑ .
+. . 1100 ↓ ↓ . 716p ↓ ↓ | 1156 lv Nara Visa, N.M. lv | 640 ↑ 730p . ↑ . ↑ .
+[623_PM] [627_AM] 1201p ↓ ↓ [615_PM] R821p ↓ ↓ | 1206 ar Tucumcari {▲} (CT) lv | 535 ↑ 625p [614_PM] ↑ [622_PM] ↑ [624_PM]
+---
+1220p 1030p ↓ ↓ ↓ 830 ↓ ↓ ↓ | lv Dallas {④} ar | ↑ ↑ ↑ 435 ↑ 1015 ↑ 135
+925p 705 ↓ ↓ ↓ 545p ↓ ↓ ↓ | lv Amarillo lv | ↑ ↑ ↑ 700p ↑ 110 ↑ 410p
+1150p 930 ↓ ↓ ↓ 815p ↓ ↓ ↓ | ar Tucumcari {④} lv | ↑ ↑ ↑ 430p ↑ 1043p ↑ 140p
+---
+1105p 845 1130 ↓ ↓ 735p 731p ↓ ↓ | 1206 lv Tucumcari {▲} (MT) ar | R425 ↑ L455p 315p ↑ 905p ↑ 1215p
+↓ ↓ ↓ L542p L1205p ↓ ↓ L549 1230 | 940 ar Dodge City, Kans. {▲} (CT lv | ↑ 750p ↑ ↑ 1143 ↑ 745 ↑
+↓ ↓ ↓ 612p 100p ↓ ↓ 620 1235 | 940 lv Dodge City, Kans. {▲} ar | ↑ L720p ↑ ↑ L1113 ↑ L615 ↑
+↓ ↓ ↓ R724p R216p ↓ ↓ R740 R150 | 992 ar Garden City {▲} lv | ↑ 557p ↑ ↑ 957 ↑ 459 ↑
+↓ ↓ ↓ 734p 226p ↓ ↓ 750 200 | 992 lv Garden City {▲} ar | ↑ R546p ↑ ↑ R947 ↑ R449 ↑
+↓ ↓ ↓ 746p 242p ↓ ↓ 809 210 | 1046 ar Syracuse, Kans. {▲} (MT) lv | ↑ 328p ↑ ↑ 730 ↑ 335 ↑
+↓ ↓ ↓ 748p 242p ↓ ↓ 809 214 | 1046 lv Syracuse, Kans. {▲} ar | ↑ 328p ↑ ↑ 730 ↑ 335 ↑
+↓ ↓ ↓ 817p 313p ↓ ↓ 841 233 | 1068 lv Holly, Colo. {▲} lv | ↑ 258p ↑ ↑ 700 ↑ 304 ↑
+↓ ↓ ↓ R855p R355p ↓ ↓ R926 322 | 1094 ar Lamar {▲} lv | ↑ 215p ↑ ↑ 620 ↑ 225 ↑
+↓ ↓ ↓ 905p 405p ↓ ↓ 937 322 | 1094 lv Lamar {▲} ar | ↑ 215p ↑ ↑ L537 ↑ R210 ↑
+↓ ↓ ↓ 1002p 459p ↓ ↓ 1036 413 | 1131 lv Las Animas {▲} lv | ↑ 121p ↑ ↑ 442 ↑ 116 ↑
+↓ ↓ ↓ R1035p L530p ↓ ↓ L1109 441 | 1151 ar La Junta {▲} lv | ↑ 1250p ↑ ↑ 412 ↑ 1245 ↑
+↓ ↓ ↓ 1055p 600p ↓ ↓ ♦1139 ♦455 | 1151 lv La Junta {▲} ar | ↑ ♦1220p ↑ ↑ R352 ↑ 1240 ↑
+↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ | 1168 lv Timpas lv | ↑ ↑ ↑ ↑ f ↑ ↑ ↑
+↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ | 1210 lv Model lv | ↑ ↑ ↑ ↑ f ↑ ↑ ↑
+↓ ↓ ↓ ↓ 620p ↓ ↓ 1159 512 | 1161 lv Rocky Ford {▲} lv | ↑ 1201p ↑ ↑ ↑ ↑ 1223 ↑
+↓ ↓ ↓ ↓ 635p ↓ ↓ 1215p 525 | 1170 lv Manzanola {▲} lv | ↑ 1147 ↑ ↑ ↑ ↑ 1211 ↑
+↓ ↓ ↓ ↓ 650p ↓ ↓ 1229p 538 | 1179 lv Fowler {▲} lv | ↑ 1133 ↑ ↑ ↑ ↑ 1159p ↑
+↓ ↓ ↓ ↓ R745p ↓ ↓ ♦125p 625 | 1215 ar Pueblo {▲, ③} lv | ↑ ♦1035 ↑ ↑ ↑ ↑ 1110p ↑
+↓ ↓ ↓ ↓ 800p ↓ ↓ 130p 650 | 1215 lv Pueblo {▲} ar | ↑ 1010 ↑ ↑ ↑ ↑ R1055p ↑
+↓ ↓ ↓ ↓ 910p ↓ ↓ 230p 750 | 1259 lv Colorado Springs {▲} lv | ↑ 910 ↑ ↑ ↑ ↑ 1000p ↑
+↓ ↓ ↓ ↓ 1110p ↓ ↓ 430p ♦955 | 1329 ar Denver {▲, ★, ③} lv | ↑ 700 ↑ ↑ ↑ ↑ 800p ↑
+---
+↓ ↓ ↓ ↓ 615p ↓ ↓ *1000 700 | 0 lv Denver {▲, ③} ar | ↑ •115p ↑ ↑ 755 ↑ 930p ↑
+↓ ↓ ↓ ↓ 840p ↓ ↓ 1201p 910 | 70 lv Colorado Springs lv | ↑ 1115 ↑ ↑ 600 ↑ 730p ↑
+↓ ↓ ↓ ↓ 940p ↓ ↓ 100p 1010 | 114 ar Pueblo {▲, ③} lv | ↑ 1005 ↑ ↑ 500 ↑ 630p ↑
+↓ ↓ ↓ ↓ 1000p ↓ ↓ 130p 1020 | 1215 lv Pueblo {▲} ar | ↑ 955 ↑ ↑ 430 ↑ 600p ↑
+↓ ↓ ↓ ↓ 1120p ↓ ↓ 245p 1135 | 1256 lv Walsenburg lv | ↑ 845 ↑ ↑ 315 ↑ 445p ↑
+↓ ↓ ↓ 1245 1220 ↓ ↓ 345p 1235p | 1231 ar Trinidad, Colo. {▲, ③} lv | ↑ 740 ↑ ↑ 155 ↑ 335p ↑
+↓ ↓ ↓ 1255 . ↓ [Run_611] 355p R100p | 1231 lv Trinidad, Colo. {▲} ar | ↑ L710 ↑ ↑ R140 ↑ 330p ↑
+↓ ↓ ↓ 140 . ↓ ↓ 440p 145p | 1255 ar Raton, N.M. {▲} lv | ↑ 625 ↑ ↑ 1255 ↑ 245p ↑
+↓ ↓ ↓ 140 . ↓ ↓ 445p 145p | 1255 lv Raton, N.M. {▲} ar | ↑ 622 ↑ ↑ 1255 ↑ 240p ↑
+↓ ↓ ↓ f . ↓ ↓ f f | 1296 lv Maxwell {▲} lv | ↑ f ↑ ↑ f ↑ f ↑
+↓ ↓ ↓ 237 . ↓ ↓ 542p 240p | 1310 lv Springer lv | ↑ 526 ↑ ↑ 1201 ↑ 145p ↑
+↓ ↓ ↓ f . ↓ ↓ f f | 1321 lv Colmer {▲} lv | ↑ f ↑ ↑ f ↑ f ↑
+↓ ↓ ↓ f . ↓ ↓ f f | 1336 lv Wagon Mound lv | ↑ f ↑ ↑ f ↑ f ↑
+↓ ↓ ↓ R410 . ↓ ↓ L722p R413p | 1378 ar Las Vegas {▲} lv | ↑ 351 ↑ ↑ 1030p ↑ 1210p ↑
+
+[table 7612 condensed] Condensed Transcontinental Schedule, Chicago-Kansas City-Salina-Wichita-Albuquerque-Phoenix-Los Angeles-San Francisco
+at: 0.65 0.22 0.885 0.76
+text: Westbound, read down
+reads: down
+cols: | 603 Ex 609 Ex@2 601 Ex@3
+kind Ex,Ex@2,Ex@3 = example day
+| ^ | AM . PM . AM .
+| lv Chicago, Ill. (CT) {▲} | 800 Mon 145p Mon 1245 Mon
+| lv Peoria, Ill. | 1250p Mon 647p Mon 504 Mon
+| lv Quincy, Ill. {▲} | 505p Mon 1053p Mon 915 Mon
+| ar Kansas City, Mo. {▲} | 1159p Mon 530 Tue 440p Mon
+---
+| lv Kansas City, Mo. {▲} | 1230 Tue 605 Tue 530p Mon
+| lv Salina, Kans. {▲} | ↓ . 1228p Tue ↓ .
+| lv Emporia, Kans. {▲} | 402 Tue ↓ . 917p Mon
+| ar Wichita, Kans. {▲} | 645 Tue ↓ . 1159p Mon
+---
+| lv Wichita, Kans. {▲} | 830 Tue ↓ . 1245 Tue
+| lv Dalhart, Tex. (CT) {▲} | 611p Tue ↓ . 1000 Tue
+| lv Trinidad, Colo. (MT) {▲} | ↓ . 1255 Wed ↓ .
+| ar Albuquerque, N.M. {▲} | 1155p Tue 738 Wed 345p Tue
+---
+| lv Albuquerque, N.M. {▲} | 100 Wed 845 Wed 415p Tue
+| lv Flagstaff, Ariz. {▲} | 927 Wed 530p Wed 1225 Wed
+| lv Ashfork, Ariz. {▲} | 1052 Wed 646p Wed 141 Wed
+---
+| lv Wickenburg, Ariz. {▲} | 256p Wed 953p Wed ↓ .
+| ar Phoenix, Ariz. {▲} | 430p Wed 1115p Wed ↓ .
+---
+| lv Phoenix, Ariz. {▲} | 1245p . 800p Wed ↓ .
+| lv Wickenburg, Ariz. (MT) {▲} | 212p . 946p Wed ↓ .
+| ar Los Angeles, Cal. (CDT) {▲} | 1045p Wed 555 Thu 235p Wed
+---
+| lv Los Angeles, Calif. {▲} | 1145p Wed 800 Thu 315p Wed
+| ar San Francisco, Calif. {▲} | 1230p Thu 925p Thu 405 Thu
+---
+| lv San Francisco, Calif. {①} | 330p Thu 1045p Thu c315 Thu
+| lv Oakland, Calif. | 405p Thu 1120p Thu 350 Thu
+| ar Sacramento, Calif. (CDT) | 657p Thu 129 Fri 615 Thu
+| ar Medford, Ore. (PT) | 215 Fri 916 Fri 227p Thu
+| ar Portland, Ore. | 1230p Fri 700p Fri 1159p Thu
+| ar Seattle, Wash. (PT) {①} | 700p Fri 100 Sat 600 Fri
+
+[note] c-Connection made at Oakland.
+[note] Advertisement under the condensed table: Be sure your ticket reads via Santa Fe.
+[note] (transcriber) Run 612: Las Vegas 3 51, like the whole bottom line of the page, is printed heavier than the rest; by the times above it, it is 3 51 AM.
