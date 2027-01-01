@@ -1,8 +1,9 @@
+format: 2
 page: rail_0203
 printed: 193
 kind: timetable
 company: New York Central System
-text: The Water Level Route - You Can Sleep
+text: The Water Level Route—You Can Sleep
 
 [signs]
 * = Daily.
@@ -31,96 +32,101 @@ y = Stops on signal to receive revenue passengers for St. Louis.
 ♮ = Stops on signal to receive or discharge passengers for or from beyond St. Louis.
 ■ = This train does not carry baggage.
 ● = Stops on signal to discharge revenue passengers from points east of Indianapolis.
-√ (a y-like tick) = Stops to discharge passengers from Mattoon and beyond.
+√ = Stops to discharge passengers from Mattoon and beyond.
 + = Coupon stations.
-rail-auto (small motor car) = Rail-Auto Service available at this point.
+{rail-auto} = Rail-Auto Service available at this point.
 
-[note] For Local Service between St. Louis and Indianapolis, see Table 13. For additional service between Galion and Cleveland, see Table 18.
+[note] For Local Service between St. Louis and Indianapolis, see Table 13.
+[note] For additional service between Galion and Cleveland, see Table 18.
 [note] For Pullman, Coach and Dining Car Service, see pages 164-172.
 
 [table 15] Indianapolis and Cleveland
+at: 0.09 0.125 0.755 0.585
 date: 1948-02-29
-clock: Central; from Ansonia Eastern
+clock: Central to Union City; Eastern from Ansonia
 cols: 420 38 304 418 24 212 12 430 434 446 | 307 41 423 111 11 407 431 427
-name 420 = Cleveland Express
-name 38 = The Missourian
+name 420 = Cleveland Express (printed sideways)
+name 38 = The Missourian (printed sideways)
 note 38 = Does not stop at Cleveland. Thru St. Louis-Cleveland cars handled in No. 420 from Indianapolis.
-name 304 = Toledo-Detroit Express
-name 24 = The Knickerbocker
-name 212 = Southwestern Limited
+name 304 = Toledo-Detroit Express (printed sideways below Bellefontaine, where the train leaves this line)
+name 24 = The Knickerbocker (printed sideways)
+name 212 = Southwestern Limited (printed sideways)
 note 212 = Mexico-Texas-Oklahoma Section.
-note 212 = ■ This train does not carry baggage. (sign stands beside the A M at the head of the column)
-name 12 = Southwestern Limited
+name 12 = Southwestern Limited (printed sideways)
 note 12 = New York-Boston Section.
-name 446 = Cleveland and Cincinnati Special
-name 307 = Indianapolis Express
-name 41 = The Knickerbocker
-name 423 = St. Louis Express
-name 111 = Southwestern Limited
+name 446 = Cleveland and Cincinnati Special (printed sideways)
+name 307 = Indianapolis Express (printed sideways below Bellefontaine)
+name 41 = The Knickerbocker (printed sideways)
+name 423 = St. Louis Express (printed sideways)
+name 111 = South western Limited (printed sideways)
 note 111 = Oklahoma-Texas-Mexico Section.
-name 11 = Southwestern Limited
+name 11 = Southwestern Limited (printed sideways)
 note 11 = Indianapolis-St. Louis Section.
-name 407 = Cleveland-St. Louis Special
-name 431 = St. Louis Special
-name 427 = The Gateway
-= Central time
-- *600p - *1140 *100p ■*945 *910 - *900p *1132p | 0 lv St. Louis {+ rail-auto} | - 1130 432p 355p 425p 1045p 710 725
+name 407 = Cleveland-St. Louis Special (printed sideways)
+name 431 = St. Louis Special (printed sideways)
+name 427 = The Gateway (printed sideways)
+. PM . AM PM ■AM AM . PM PM | ^ (Central time.) | . AM PM PM PM PM AM AM
+. *600p . *1140 *100p *945 *910 . *900p *1132p | 0 lv St. Louis {+ rail-auto} ar | . 1130 432p 355p 425p 1045p 710 725
+PM PM PM PM PM PM PM AM AM AM | ^ LEAVE] [ARRIVE | AM AM AM AM AM PM AM AM
 *1100p *1040p *950p *530p *513p *230p *145p §715 †615 *435 | 252.2 Indianapolis {+ rail-auto} | 620 640 1010 1035 1115 515p 1205 220
-~ | 261.5 Lawrence | ~
-~ | 263.4 Fort Benjamin Harrison | ~
-~ | 266.3 Oaklandon | ~
-~ | 268.1 McCordsville | ~
-~ | 273.0 Fortville | ~
-~ | 280.6 Pendleton | ~
+- - - - - - - - - - | 261.5 Lawrence | - - - - - - - -
+- - - - - - - - - - | 263.4 Ft. Benj. Harrison | - - - - - - - -
+- - - - - - - - - - | 266.3 Oaklandon | - - - - - - - -
+- - - - - - - - - - | 268.1 McCordsville | - - - - - - - -
+- - - - - - - - - - | 273.0 Fortville | - - - - - - - -
+- - - - - - - - - - | 280.6 Pendleton | - - - - - - - -
 1159p 1135p 1040p 617p 554p ♮315p 227p 802 715 525 | 288.7 Anderson {+} | 455 553 910 ♮952 1023 423p 1110p 126
-~ | 296.0 Daleville | ~
-~ | 300.7 Yorktown | ~
+- - - - - - - - - - | 296.0 Daleville | - - - - - - - -
+- - - - - - - - - - | 300.7 Yorktown | - - - - - - - -
 1230 1159p 1112p 648p 615p ♮342p 249p 830 747 555 | 306.5 Muncie {+} | 425 531 828 931 1000 355p 1037p 103
-- - - - - - - - 757 - | 312.7 Selma | ~
-- - - - - - - - 804 - | 316.2 Parker City | ~
-- - - - - - - - 811 - | 320.2 Farmland | ~
+- - - - - - - - 757 - | 312.7 Selma | - - - - - - - -
+- - - - - - - - 804 - | 316.2 Parker City | - - - - - - - -
+- - - - - - - - 811 - | 320.2 Farmland | - - - - - - - -
 b1255 - 1136p 712p - - - 855 825 - | 328.2 Winchester {+} | i350 - 753 - - 327p 1006p -
 108 - 1151p 730p - - - 910 840 628 | 337.3 Union City {+} | 335 - 733 - - 313p 951p -
-= Eastern time
+= (Eastern time.)
 - - - - - - - - 955 - | 346.3 Ansonia {+} | - - 815 - - - - -
-- - - - - - - - f1000 - | 349.6 Dawn | ~
+- - - - - - - - f1000 - | 349.6 Dawn | - - - - - - - -
 - - - - - - - 1030 1007 - | 354.6 Versailles {+} | - - 800 - - - - -
-- - - - - - - - f1012 - | 358.7 Russia | ~
-- - - - - - - - 1019 - | 362.6 Houston | ~
+- - - - - - - - f1012 - | 358.7 Russia | - - - - - - - -
+- - - - - - - - 1019 - | 362.6 Houston | - - - - - - - -
 b247 - 135 915p - - 447p 1050 1038 810 | 372.3 Sidney {+} | 356 - 740 - 957 336p 1011p -
-- - - - - - - - 1045 - | 379.3 Pemberton | ~
-- - - - - - - - 1054 - | 382.7 Quincy | ~
-- - - - - - - - 1101 - | 385.7 DeGraff | ~
-315 220 205 945p 835p ♮615p 510p 1120 1120 840 | 395.3 ar Bellefontaine {+} | *330 500 710 900 925 310p 945p 1230
-320 220 - 955p 835p - 510p 1130 1130 845 | 395.3 lv Bellefontaine {+} | - 500 705 900 925 300p 940p 1230
-- - - - - - - f1142 1143 - | 404.3 Rushsylvania | ~
-~ | 407.3 Big Springs | ~
-- - - - - - - - 1153 - | 410.8 Ridgeway | ~
-- - - - - - - f1155 1202p - | 413.9 Mt. Victory | ~
-- - - - - - - 1202p 1212p - | 421.6 La Rue | ~
-- - - - - - - - f1217p - | 425.3 Agosta | ~
-405 - - 1050p - ♮713p 605p 1215p 1232p 930 | 434.6 Marion {+} | - - 605 ♮820 l842 215p 850p 1145p
-- - - - - - - f1224p 1242p - | 444.3 Caledonia | ~
-- - - - - - - - f1248p - | 448.4 Martel | ~
-- - - - - ♮745p e630p 1245p †100p - | 456.2 ar Galion {+} | - 343 532 ♮800 l821 145p 815p 1120p
-438 - - 1125p - - - - - 1005 | 456.2 lv Galion | - 343 527 - l821 - 805p -
-445 - - 1139p - - - - - - | 460.4 Crestline {+} | - - 509 - - - 756p -
-f500 - - 1154p - - - - - - | 468.9 Shelby {+} | - - 447 - - - 741p -
-~ | 481.1 Greenwich {+} | - - - - - - 726p -
-525 - - - - - - - - - | 488.6 New London {+} | - - - - - - 715p -
-~ | 499.6 Wellington {+} | - - - - - 1255p 702p -
-~ | 506.5 La Grange | ~
-~ | 510.7 Grafton {+} | - - - - - - 650p -
-632 - - 1257 i1052p - i747p - - 1127 | 529.4 Linndale {+} | - 230 340 - 700 1215p 620p 1000p
-650 - - 115 1107p 920p 802p - - 1145 | 535.6 ar Cleveland (Union Terminal) {+ rail-auto} | - *220 *330 *♮637 *650 *1205p *610p *950p
-= Eastern time
+- - - - - - - - 1045 - | 379.3 Pemberton | - - - - - - - -
+- - - - - - - - 1054 - | 382.7 Quincy | - - - - - - - -
+- - - - - - - - 1101 - | 385.7 DeGraff | - - - - - - - -
+315 220 205 945p 835p ♮615p 510p 1120 1120 840 | 395.3 arr Belle-fontaine {+} lve | *330 500 710 900 925 310p 945p 1230
+320 220 . 955p 835p - 510p 1130 1130 845 | 395.3 lve Belle-fontaine {ditto} arr | . 500 705 900 925 300p 940p 1230
+. . AM . . . . . . . | ^ | AM . . . . . . .
+- - . - - - - f1142 1143 - | 404.3 Rushsylvania | . - - - - - - -
+- - . - - - - - - - | 407.3 Big Springs | . - - - - - - -
+- - . - - - - - 1153 - | 410.8 Ridgeway | . - - - - - - -
+- - . - - - - f1155 1202p - | 413.9 Mt. Victory | . - - - - - - -
+- - . - - - - 1202p 1212p - | 421.6 La Rue | . - - - - - - -
+- - . - - - - - f1217p - | 425.3 Agosta | . - - - - - - -
+405 - . 1050p - ♮713p 605p 1215p 1232p 930 | 434.6 Marion {+} | . - 605 ♮820 l842 215p 850p 1145p
+- - . - - - - f1224p 1242p - | 444.3 Caledonia | . - - - - - - -
+- - . - - - - - f1248p - | 448.4 Martel | . - - - - - - -
+- - . - - ♮745p e630p 1245p †100p - | 456.2 arr Galion {+} lve | . 343 532 ♮800 l821 145p 815p 1120p
+438 - . 1125p - - - . . 1005 | 456.2 lve Galion arr | . 343 527 - l821 - 805p -
+. . . . . . . PM PM . | ^ | . . . . . . . .
+445 - . 1139p - - - . . - | 460.4 Crestline {+} | . - 509 - - - 756p -
+f500 - . 1154p - - - . . - | 468.9 Shelby {+} | . - 447 - - - 741p -
+- - . - - - - . . - | 481.1 Greenwich {+} | . - - - - - 726p -
+525 - . - - - - . . - | 488.6 New London {+} | . - - - - - 715p -
+- - . - - - - . . - | 499.6 Wellington {+} | . - - - - 1255p 702p -
+- - . - - - - . . - | 506.5 La Grange | . - - - - - - -
+- - . - - - - . . - | 510.7 Grafton {+} | . - - - - - 650p -
+632 - . 1257 i1052p - i747p . . 1127 | 529.4 Linndale {+} | . 230 340 - 700 1215p 620p 1000p
+650 - . 115 1107p 920p 802p . . 1145 | 535.6 ar Cleveland {+ rail-auto} (Union Terminal) lv | . *220 *330 ♮637 *650 *1205p *610p *950p
+AM AM . AM PM PM PM . . AM | ^ (Eastern time.) | . AM AM *AM AM PM PM PM
 
 [table 16] St. Louis and Cincinnati
+at: 0.09 0.58 0.50 0.955
 date: 1948-02-29
-clock: Central; Cincinnati Eastern
+clock: Central to Lawrenceburg Jn.; Eastern at Cincinnati
 cols: 446-410 434-410 24-406 12-416 | 415-423 405-407 443-431 437-427
-= Central time
-*1132p *900p *100p *910 | 0 lv St. Louis (Union Station) {+ rail-auto} | 432p 1045p 710 725
+PM PM PM AM | ^ LVE.] (Cent. time.) [ARR. | PM PM AM AM
+*1132p *900p *100p *910 | 0 St. Louis (Un. Sta.) {+ rail-auto} | 432p 1045p 710 725
 - - - - | Washington Avenue | - - 659 714
 - - - - | 9.0 Granite City {+} | √355p - 635 -
 - - - - | 11.6 Nameoki | - - - -
@@ -134,7 +140,7 @@ cols: 446-410 434-410 24-406 12-416 | 415-423 405-407 443-431 437-427
 - - - - | 80.8 Rosamond | - - - -
 - 1057p - - | 85.2 Pana {+} | 208p o854p 443 -
 - - - - | 91.6 Tower Hill | - - - -
-- 1114p - - | 100.9 Shelbyville, Ill. {+} | f135p - - p515
+- 1114p - - | 100.9 Shelbyville, Ill {+} | f135p - - p515
 - - - - | 105.2 Middlesworth | - - - -
 - r1128p - - | 111.8 Windsor | - - u409 -
 155 1210 303p 1120 | 124.0 Mattoon {+} | 115p 815p 350 450
@@ -146,28 +152,30 @@ cols: 446-410 434-410 24-406 12-416 | 415-423 405-407 443-431 437-427
 - - - - | 176.5 St. Mary of the Woods {+} | ●1151 - - -
 255 205 356p 1217p | 180.6 Terre Haute {+ rail-auto} | 1147 650p 200 340
 - 250 - t1245p | 213.2 Greencastle {+} | 1115 610p 115 -
-- - - - | 232.9 Danville, Ind. {+} | - - - -
-415 400 505p 135p | 252.2 ar Indianapolis {+} | 1030 530p 1230 220
-420 420 520p 145p | 252.2 lv Indianapolis {rail-auto} | 1010 430p 1205 145
+- - - - | 232.9 Danville, Ind {+} | - - - -
+415 400 505p 135p | 252.2 arr Indianapolis {+} lve | 1030 530p 1230 220
+420 420 520p 145p | 252.2 lv Indianapolis {ditto} {rail-auto} ar | 1010 430p 1205 145
 - - - - | 258.1 Beech Grove | - - - -
 - - - - | 265.2 Acton | - - - -
-- - 558p 220p | 279.0 Shelbyville, Ind. {+} | 933 352p 1114p ♯101
+- - 558p 220p | 279.0 Shelbyville, Ind {+} | 933 352p 1114p ♯101
 - - - - | 289.1 St. Paul | - - - -
 526 526 626p 248p | 299.0 Greensburg {+} | 913 332p 1048p 1230
 - - v645p 308p | 314.0 Batesville {+} | s854 313p 1020p -
 - - - - | 321.9 Sunman | - - - -
-j615 j615 j715p 337p | 339.5 Lawrenceburg Junction | - - g941p -
-= Eastern time
-750 750 905p 510p | 361.1 ar Cincinnati (Union Terminal) {+ rail-auto} | *900 *320p *1010p *1155p
+j615 j615 j715p 337p | 339.5 Lawrenceburg Jn. (C. T.) | - - g941p -
+= (Eastern time.)
+750 750 905p 510p | 361.1 ar Cincinnati {+ rail-auto} (Union Terminal) lv | *900 *320p *1010p *1155p
+AM AM PM PM | ^ | AM PM PM PM
 
 [table 17] Indianapolis and Springfield
+at: 0.50 0.59 0.755 0.915
 date: 1948-02-29
-clock: Central; from Glen Karn Eastern
+clock: Central to Crete; Eastern from Glen Karn
 cols: 222 | 223
-kind 222 = □ Motor train between Indianapolis and Springfield
-kind 223 = □ Motor train between Indianapolis and Springfield
-= Central time
-†815 | 0 lv Indianapolis {+ rail-auto} | 700p
+note 222 = □ Motor train between Indianapolis and Springfield.
+note 223 = □ Motor train between Indianapolis and Springfield.
+AM | ^ LVE.] (Cent. time.) [ARR. | PM
+†815 | 0 Indianapolis {+ rail-auto} | 700p
 848 | 14.5 Mt. Comfort | f614p
 f855 | 18.6 Mohawk | f607p
 f902 | 21.4 Maxwell | f601p
@@ -183,9 +191,9 @@ f908 | 27.0 Willow Branch | f553p
 1024 | 65.7 Carlos City | f447p
 1034 | 70.5 Lynn | 439p
 f1043 | 75.3 Crete | f430p
-= Eastern time
+= (Eastern time.)
 1150 | 79.7 Glen Karn | 523p
-f | 84.2 Clark | f
+f- | 84.2 Clark | f-
 1205p | 88.1 Savona | 509p
 1215p | 93.9 Arcanum {+} | 459p
 1221p | 97.4 Pitsburg | 448p
@@ -193,8 +201,8 @@ f | 84.2 Clark | f
 1235p | 105.6 Ludlow Falls | 432p
 f1240p | 108.9 Kessler | f426p
 1250p | 115.0 Troy {+} | 415p
-f | 119.1 Grayson | f
+f- | 119.1 Grayson | f-
 - | 124.6 Brown | -
 110p | 126.5 New Carlisle {+} | 352p
-145p | 139.0 ar Springfield {+ rail-auto} | †330p
-= Eastern time
+145p | 139.0 Springfield {+ rail-auto} | †330p
+PM | ^ ARR.] (East. time.) [LVE. | PM

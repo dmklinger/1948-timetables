@@ -1,8 +1,10 @@
+format: 2
 page: rail_0320
 printed: 310
 kind: timetable
 company: Pennsylvania Railroad
-text: Serving the Nation; Maryland Division; Eastern Region
+text: Serving the Nation
+text: Maryland Division. Eastern Region
 
 [signs]
 * = Daily.
@@ -18,95 +20,102 @@ v = Stops only to discharge passengers daily, except Sunday.
 x = Monday only.
 y = Daily, except Saturday and Sunday.
 z = Stops only to receive passengers daily, except Sunday.
-‡ = No checked baggage handled on this train.
+♯ = No checked baggage handled on this train.
 ♮ = Regular stop daily, except Saturday and Sunday.
 + = Coupon stations.
 {rail-auto} = Rail-Auto Service available at this point.
 
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
 [table 76] Trains between Baltimore and Washington
+at: 0.11 0.16 0.96 0.32
 date: 1948-02-29
 clock: Eastern Standard
 reads: down
 cols: | 135 145 161 449 431 101 407 107 411 538 504 119 413 568 574 401 530 131 109 502 111 169
-name 538 = Manhattan Limited. The Sunshine Special. The Clevelander.
-name 504 = The American
-name 568 = The Red Arrow
-name 530 = Spirit of St. Louis
-name 131 = The Legion
-name 109 = The Speaker
-name 502 = Pennsylvania Limited
-name 111 = The Legislator
-name 169 = The Washingtonian
+name 538 = Manhattan Limited. The Sunshine Special. The Clevelander. (printed sideways)
+name 504 = The American (printed sideways)
 note 504 = Dining Car.
+name 568 = The Red Arrow (printed sideways)
 note 568 = Dining Car.
 note 574 = Dining Car.
 note 401 = Dining Car.
+name 530 = "Spirit of St. Louis." (printed sideways)
 note 530 = Dining Car.
+name 131 = The Legion (printed sideways)
 note 131 = Dining Car.
+name 109 = The Speaker (printed sideways)
 note 109 = Dining Car.
-note 111 = Dining Car.
-note 169 = Dining Car.
+name 502 = Pennsylvania Limited (printed sideways)
 note 502 = Cafe Coach.
-| 0 lv Baltimore (Pennsylvania Station) {+ rail-auto} | *130 ‡x213 ‡x259 ‡x400 ¶407 *430 ‡†530 *630 †637 *650 ‡*705 ‡*712 ‡†720 *747 *855 ‡†908 *928 ‡*1002 ‡*1048 *1135 ‡*1148 *1225p
+name 111 = The Legislator (printed sideways)
+note 111 = Dining Car.
+name 169 = The Washingtonian (printed sideways)
+note 169 = Dining Car.
+| ^ Baltimore {rail-auto} lve. | AM ♯AM ♯AM ♯AM AM AM ♯AM AM AM AM ♯AM ♯AM ♯AM AM AM ♯AM AM ♯AM ♯AM AM ♯AM PM
+| 0 Pennsylvania Sta. {+} | *130 x213 x259 x400 ¶407 *430 †530 *630 †637 *650 *705 *712 †720 *747 *855 †908 *928 *1002 *1048 *1135 *1148 *1225p
 | 2.7 Edmondson {+} | - - - - - - 536 637 644 - ♮712 - 726 z754 - - - - - - - -
 | 4.1 Frederick Road | - - - - - - 539 641 - - - - 729 - - - - - - - - -
 | 7.2 Halethorpe | - - - - - - f543 645 - - - - 734 - - - - - - - - -
 | 12.9 Harman | - - - - - - f550 - 657 - - - - - - - - - - - - -
 | 17.8 Odenton {+} | - 234 - - - - f558 655 706 - - - 745 - - - 948 - - - - 1246p
 ---
-| ar Ft. George G. Meade (Bus) | - 250 - - - - 621 715 725 - - - 802 - - - 1005 - - - - 105p
-| lv Ft. George G. Meade (Bus) | - - - - - - - - †645 - - - †725 - - - *920 - - - - *1220p
+| Ft. Geo. G. Meade (Bus) arr | . 250 . . . . 621 715 725 . . . 802 . . . 1005 . . . . 105p
+| Ft. Geo. G. Meade (Bus) lve | . . . . . . . . †645 . . . †725 . . . *920 . . . . *1220p
 ---
 | 20.6 Patuxent | - - - - - - f602 - f710 - - - - - - - - - - - - -
-| 24.8 Bowie {+} | - - - - - - 610 703 718 - - - 752 - - 935 - s1027 - 1200p - -
+| 24.8 Bowie {+} | - - - - - - 610 703 718 - - - 752 - - 935 - s1027 - 1200 - -
 | 27.3 Glenndale | - - - - - - 614 f705 723 - - - - - - - - - - - - -
 | 28.9 Seabrook | - - - - - - 617 708 726 - - - - - - - - s1030 - - - -
 | 30.3 Lanham {+} | - - - - - - 620 - 729 - - - - - - - - - - - - -
 | 33.0 Landover | - - - - - - 624 - 733 - - - - - - - - - - - - -
 | 34.5 Cheverly | - - - - - - f626 - 736 - - - - - - - - - - - - -
-| 40.1 ar Washington {+ rail-auto} | 210 300 340 450 500 515 635 730 745 735 755 800 810 830 935 955 1010 1045 1130 1220p 1230p 110p
+| 40.1 Washington {+ rail-auto} | 210 300 340 450 500 515 635 730 745 735 755 800 810 830 935 955 1010 1045 1130 1220p 1230p 110p
+| ^ [ARRIVE | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM
 
-[table 76] Trains between Baltimore and Washington, continued
+[table 76] Trains between Baltimore and Washington (continued)
+at: 0.11 0.32 0.75 0.49
 date: 1948-02-29
 clock: Eastern Standard
 reads: down
 cols: | 115 121 123 125 554 129 419 175 155 153 562 177 137 544 143 171 147
-name 115 = The President
-name 121 = The Representative
-name 123 = The Judiciary
-name 125 = The Executive
-name 554 = The Juniata
-name 129 = The Potomac
-name 175 = The Colonial
-name 155 = The Embassy
-name 153 = The Congressional
-name 177 = The Senator
-name 137 = The Mount Vernon
-name 544 = The Duquesne
-name 143 = The Arlington
-name 171 = The Patriot
-name 147 = The Constitution
+name 115 = The President (printed sideways)
 note 115 = Dining Car.
+name 121 = The Representative (printed sideways)
 note 121 = Dining Car.
+name 123 = The Judiciary (printed sideways)
 note 123 = Dining Car.
+name 125 = The Executive (printed sideways)
 note 125 = Dining Car.
+name 554 = The Juniata (printed sideways)
+name 129 = The Potomac (printed sideways)
 note 129 = Dining Car.
+name 175 = The Colonial (printed sideways)
 note 175 = Dining Car.
+name 155 = The Embassy (printed sideways)
 note 155 = Dining Car.
+name 153 = The Congressional (printed sideways)
 note 153 = Dining Car.
-note 177 = Dining Car.
-note 137 = Dining Car.
 note 562 = Cafe Car.
+name 177 = The Senator (printed sideways)
+note 177 = Dining Car.
+name 137 = The Mount Vernon (printed sideways)
+note 137 = Dining Car.
+name 544 = The Duquesne (printed sideways)
 note 544 = Dining Car, Sunday only.
-| 0 lv Baltimore (Pennsylvania Station) {+ rail-auto} | ‡*1243p ‡*142p *253p ‡*341p *420p ‡*452p ‡†525p *557p ‡*646p ‡*724p *759p *842p ‡*942p *947p ‡*1040p *1105p ‡*1135p
+name 143 = The Arlington (printed sideways)
+name 171 = The Patriot (printed sideways)
+name 147 = The Constitution (printed sideways)
+| ^ Baltimore lve. | ♯PM ♯PM PM ♯PM PM ♯PM ♯PM PM ♯PM ♯PM PM PM ♯PM PM ♯PM PM ♯PM
+| 0 Pennsylvania Sta. {+} | *1243p *142p *253p *341p *420p *452p †525p *557p *646p *724p *759p *842p *942p *947p *1040p *1105p *1135p
 | 2.7 Edmondson {+} | - - - - - - 532p - - - - - - - - - -
 | 4.1 Frederick Road | - - - - - - 536p - - - - - - - - - -
 | 7.2 Halethorpe | - - - - - - 538p - - - - - - - - - -
 | 12.9 Harman | - - - - - - 549p - - - - - - - - - -
 | 17.8 Odenton {+} | - - - - - - 557p - - - - - - 1006p - - -
 ---
-| ar Ft. George G. Meade (Bus) | - - - - - - 615p - - - - - - 1025p - - -
-| lv Ft. George G. Meade (Bus) | - - - - - - †525p - - - - - - *945p - - -
+| Ft. Geo. G. Meade (Bus) arr | . . . . . . 615p . . . . . . 1025p . . .
+| Ft. Geo. G. Meade (Bus) lve | . . . . . . †525p . . . . . . *945p . . .
 ---
 | 20.6 Patuxent | - - - - - - f601p - - - - - - - - - -
 | 24.8 Bowie {+} | - - - 407p - - 610p - - - 824p - - - - - -
@@ -115,103 +124,107 @@ note 544 = Dining Car, Sunday only.
 | 30.3 Lanham {+} | - - - - - - f619p - - - - - - - - - -
 | 33.0 Landover | - - - - - - f623p - - - - - - - - - -
 | 34.5 Cheverly | - - - - - - - - - - - - - - - - -
-| 40.1 ar Washington {+ rail-auto} | 125p 225p 335p 425p 500p 535p 635p 640p 730p 805p 840p 925p 1025p 1030p 1120p 1145p 1215
+| 40.1 Washington {+ rail-auto} | 125p 225p 335p 425p 500p 535p 635p 640p 730p 805p 840p 925p 1025p 1030p 1120p 1145p 1215
+| ^ [ARRIVE | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM
 
 [table 76] Trains between Washington and Baltimore
+at: 0.11 0.50 0.96 0.66
 date: 1948-02-29
 clock: Eastern Standard
 reads: down
-cols: | 440 102 400 Adv.118 404 120 124 571 126 174 130 132 176 412 533 142 170 152 168 420 154 422 569
-name 102 = The Edison
-name 120 = The Speaker
-name 124 = The President
-name 126 = The Legislator
-name 174 = The Colonial
-name 130 = The Judiciary
-name 132 = The Representative
-name 176 = The Senator
-name 533 = The St. Louisan
-name 142 = The Executive
-name 170 = The Patriot
-name 152 = The Congressional
-name 168 = The Montrealer
-name 154 = The Embassy
-name 569 = The Red Arrow
+cols: | 440 102 400 118 404 120 124 571 126 174 130 132 176 412 533 142 170 152 168 420 154 422 569
+note 118 = Adv. 118 (printed above the number)
+name 102 = The Edison (printed sideways)
+name 120 = The Speaker (printed sideways)
 note 120 = Dining Car.
+name 124 = The President (printed sideways)
 note 124 = Dining Car.
-note 126 = Dining Car.
-note 174 = Dining Car.
-note 130 = Dining Car.
-note 132 = Dining Car.
-note 176 = Dining Car.
-note 533 = Dining Car.
-note 142 = Dining Car.
-note 170 = Dining Car.
-note 152 = Dining Car.
-note 168 = Dining Car.
-note 154 = Dining Car.
-note 569 = Dining Car.
 note 571 = Cafe Car.
-| lv Washington | x1235 *100 ¶130 *445 †648 ‡*700 ‡*800 *810 ‡*900 *1000 ‡*1100 *1200p *100p †105p *130p ‡*200p *300p ‡*400p *410p ‡*430p *500p †512p *520p
-| Cheverly | - - - - - - - - - - - - - - - - - - - - - 521p -
-| Landover | - - - - f658 - - - - - - - - 116p - - - - - - - 523p -
-| Lanham | - - - - 701 - - - - - - - - f120p - - - - - - - 527p -
-| Seabrook | - - - - 704 - - - - - - - - f124p - - - - - - - 530p -
-| Glenndale | - - - - 707 - - - - - - - - f127p - - - - - - - 533p -
-| Bowie | f1253 - f148 - 712 - - 827 - - - - - 132p - - - - - s446p - 539p -
-| Patuxent | - - - - 719 - - - - - - - - - - - - - - - - f546p -
-| Odenton | 101 - 155 - 725 - - 836 - - - - - 142p - - - - - 454p - 552p -
+name 126 = The Legislator (printed sideways)
+note 126 = Dining Car.
+name 174 = The Colonial (printed sideways)
+note 174 = Dining Car.
+name 130 = The Judiciary (printed sideways)
+note 130 = Dining Car.
+name 132 = The Representative (printed sideways)
+note 132 = Dining Car.
+name 176 = The Senator (printed sideways)
+note 176 = Dining Car.
+name 533 = The St. Louisan (printed sideways)
+note 533 = Dining Car.
+name 142 = The Executive (printed sideways)
+note 142 = Dining Car.
+name 170 = The Patriot (printed sideways)
+note 170 = Dining Car.
+name 152 = The Congressional (printed sideways)
+note 152 = Dining Car.
+name 168 = The Montrealer (printed sideways)
+note 168 = Dining Car.
+name 154 = The Embassy (printed sideways)
+note 154 = Dining Car.
+name 569 = The Red Arrow (printed sideways)
+note 569 = Dining Car.
+| ^ [LEAVE | AM AM AM AM AM ♯AM ♯AM AM ♯AM AM ♯AM Noon PM PM PM ♯PM PM ♯PM PM ♯PM PM PM PM
+| 40.1 Washington {+ rail-auto} | x1235 *100 ¶130 *445 †648 *700 *800 *810 *900 *1000 *1100 *1200 *100p †105p *130p *200p *300p *400p *410p *430p *500p †512p *520p
+| 34.5 Cheverly | - - - - - - - - - - - - - - - - - - - - - 521p -
+| 33.0 Landover | - - - - f658 - - - - - - - - 116p - - - - - - - 523p -
+| 30.3 Lanham {+} | - - - - 701 - - - - - - - - f120p - - - - - - - 527p -
+| 28.9 Seabrook | - - - - 704 - - - - - - - - f124p - - - - - - - 530p -
+| 27.3 Glenndale | - - - - 707 - - - - - - - - f127p - - - - - - - 533p -
+| 24.8 Bowie {+} | f1253 - f148 - 712 - - 827 - - - - - 132p - - - - - s446p - 539p -
+| 20.6 Patuxent | - - - - 719 - - - - - - - - - - - - - - - - f546p -
+| 17.8 Odenton {+} | 101 - 155 - 725 - - 836 - - - - - 142p - - - - - 454p - 552p -
 ---
-| ar Ft. George G. Meade (Bus) | 130 - 215 - 745 - - 900 - - - - - 205p - - - - - 515p - 615p -
-| lv Ft. George G. Meade (Bus) | x1240 - - - †705 - - *805 - - - - - †115p - - - - - *425p - †525p -
+| Ft. Geo. G. Meade (Bus) arr | 130 . 215 . 745 . . 900 . . . . . 205p . . . . . 515p . 615p .
+| Ft. Geo. G. Meade (Bus) lve | x1240 . . . †705 . . *805 . . . . . †115p . . . . . *425p . †525p .
 ---
-| Harman | - - - - 731 - - - - - - - - f149p - - - - - - - 559p -
-| Halethorpe | - - - - 742 - - - - - - - - - - - - - - - - 610p -
-| Frederick Road | - - - - 748 - - - - - - - - - - - - - - v508p - 615p -
-| Edmondson | - - - - 752 - - - - - - - - - - - - - - 511p v536p 618p -
-| ar Baltimore (Pennsylvania Station) | 121 145 215 530 759 743 845 856 942 1042 1143 1243p 142p 205p 210p 242p 342p 441p 450p 518p 546p 625p 600p
+| 12.9 Harman | - - - - 731 - - - - - - - - f149p - - - - - - - 559p -
+| 7.2 Halethorpe | - - - - 742 - - - - - - - - - - - - - - - - 610p -
+| 4.1 Frederick Road | - - - - 748 - - - - - - - - - - - - - - v508p - 615p -
+| 2.7 Edmondson {+} | - - - - 752 - - - - - - - - - - - - - - 511p v536p 618p -
+| 0 Pennsylvania Sta. {+} | 121 145 215 530 759 743 845 856 942 1042 1143 1243p 142p 205p 210p 242p 342p 441p 450p 518p 546p 625p 600p
+| ^ Baltimore arr. | AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM
 
-[table 76] Trains between Washington and Baltimore, continued
+[table 76] Trains between Washington and Baltimore (continued)
+at: 0.11 0.66 0.76 0.83
 date: 1948-02-29
 clock: Eastern Standard
 reads: down
 cols: | 428 156 424 531 523 100 158 160 198 575 162 539 150 172 51
-name 156 = The Mount Vernon
-name 531 = Spirit of St. Louis
-name 523 = The Admiral
-name 100 = The Arlington
-name 158 = The Arlington
-name 160 = The Constitution
-name 198 = The Constitution
-name 575 = Manhattan Limited. Dominion Express. The American.
-name 539 = The Sunshine Special. The Clevelander.
-name 150 = The Potomac
-name 172 = The Federal
-name 51 = The Statesman. The Pennsylvania.
+name 156 = The Mount Vernon (printed sideways)
 note 156 = Dining Car.
+name 531 = "Spirit of St. Louis." (printed sideways)
 note 531 = Dining Car.
-note 100 = Dining Car.
-note 158 = Dining Car.
+name 523 = The Admiral (printed sideways)
 note 523 = Cafe Coach.
-| lv Washington | ‡y548p ‡*600p ‡†615p *625p *650p ‡§700p ‡†700p †800p ‡§800p *805p *830p *850p *900p *1100p *1125p
-| Cheverly | - - f623p - - - - - - - - - - - -
-| Landover | - - f626p - - - - - - - - - - - -
-| Lanham | - - 630p - - - - - - - f843p - - - -
-| Seabrook | - - 633p - - - - - - - f847p - - - -
-| Glenndale | - - 635p - - - - - - - f851p - - - -
-| Bowie | - - 640p - - - - - - - 856p - - - -
-| Patuxent | - - f647p - - - - - - - - - - - -
-| Odenton | - - 651p - - - - - - - 904p - - - -
+name 100 = The Arlington (printed sideways)
+note 100 = Dining Car.
+name 158 = The Arlington (printed sideways)
+note 158 = Dining Car.
+name 160 = The Constitution (printed sideways)
+name 198 = The Constitution (printed sideways)
+name 575 = Manhattan Limited. Dominion Express. The American. (printed sideways)
+name 539 = The Sunshine Special. The Clevelander. (printed sideways)
+name 150 = The Potomac (printed sideways)
+name 172 = The Federal (printed sideways)
+name 51 = The Statesman. The Pennsylvania. (printed sideways)
+| ^ [LEAVE | ♯PM ♯PM ♯PM PM PM ♯PM ♯PM PM ♯PM PM PM PM PM PM PM
+| 40.1 Washington {+ rail-auto} | y548p *600p †615p *625p *650p §700p †700p †800p §800p *805p *830p *850p *900p *1100p *1125p
+| 34.5 Cheverly | - - f623p - - - - - - - - - - - -
+| 33.0 Landover | - - f626p - - - - - - - - - - - -
+| 30.3 Lanham {+} | - - 630p - - - - - - - f843p - - - -
+| 28.9 Seabrook | - - 633p - - - - - - - f847p - - - -
+| 27.3 Glenndale | - - 635p - - - - - - - f851p - - - -
+| 24.8 Bowie {+} | - - 640p - - - - - - - 856p - - - -
+| 20.6 Patuxent | - - f647p - - - - - - - - - - - -
+| 17.8 Odenton {+} | - - 651p - - - - - - - 904p - - - -
 ---
-| ar Ft. George G. Meade (Bus) | - - 715p - - - - - - - 930p - - - -
-| lv Ft. George G. Meade (Bus) | - - †625p - - - - - - - *845p - - - -
+| Ft. Geo. G. Meade (Bus) arr | . . 715p . . . . . . . 930p . . . .
+| Ft. Geo. G. Meade (Bus) lve | . . †625p . . . . . . . *845p . . . .
 ---
-| Harman | - - f658p - - - - - - - - - - - -
-| Halethorpe | - - f705p - - - - - - - - - - - -
-| Frederick Road | - - 709p - - - - - - - - - - - -
-| Edmondson | 625p - 712p - - - - - - - - - - - -
-| ar Baltimore (Pennsylvania Station) | 633p 643p 719p 705p 733p 742p 743p 840p 841p 845p 925p 930p 941p 1143p 1207
-
-[note] The Ft. George G. Meade lines are bus: the departure (lve.) line is printed below the arrival line.
-[note] Washington and Baltimore (Pennsylvania Station) are the ends of the table. For number of table upon which each station is located, see General Index of Stations in back part of Guide.
-[skipped] PRR keystone emblems; empty dotted columns
+| 12.9 Harman | - - f658p - - - - - - - - - - - -
+| 7.2 Halethorpe | - - f705p - - - - - - - - - - - -
+| 4.1 Frederick Road | - - 709p - - - - - - - - - - - -
+| 2.7 Edmondson {+} | 625p - 712p - - - - - - - - - - - -
+| 0 Pennsylvania Sta. {+} | 633p 643p 719p 705p 733p 742p 743p 840p 841p 845p 925p 930p 941p 1143p 1207
+| ^ Baltimore arr. | PM PM PM PM PM PM PM PM PM PM PM PM PM PM AM
