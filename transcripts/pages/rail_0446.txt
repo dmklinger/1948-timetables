@@ -1,8 +1,9 @@
+format: 2
 page: rail_0446
 printed: 436
 kind: timetable
 company: Erie Railroad
-text: Read Down (left side) / Read Up (right side)
+text: For Through New York-Chicago Schedules, see Table 1.
 
 [signs]
 * = Daily
@@ -18,61 +19,60 @@ f = stops on signal to receive and discharge passengers
 g = stops to receive passengers
 k = Saturday only
 u = stops to receive passengers for Paterson and east
-○ (large open circle) = Stops to discharge passengers from Ridgewood and east
+○ = Stops to discharge passengers from Ridgewood and east
 ♮ = Sunday leaves Binghamton 2 25 p.m.
-Ψ (trident) = Stops to discharge passengers from Elmira and east and to receive for Jamestown and west
+Ψ = Stops to discharge passengers from Elmira and east and to receive for Jamestown and west
 ♯ = Via bus to and from Salamanca
 ■ = Stops to discharge passengers from Jamestown and west and to receive for Elmira and east
 + = Coupon stations
-♁ (circle with a cross on top) = Telegraph stations
-rail-auto (picture of an automobile) = Rail-Auto Service available at this point
-◆ = Note: Westbound motor coaches leave from Rockefeller Center Terminal, 11 Rockefeller Plaza; 8th Avenue and West 41st Street, northwest corner; and 8th Avenue and West 34th Street, Hotel New Yorker; eastbound motor coaches arrive at 8th Avenue at West 32d Street, 8th Avenue at West 42d Street and Rockefeller Center Terminal, 11 Rockefeller Plaza.
+♁ = Telegraph stations
+{rail-auto} = Rail-Auto Service available at this point
+◆ = Note ◆ (motor coaches)
 
-[table 4] Port Jervis-Salamanca
+[note] Note ◆—Westbound motor coaches leave from Rockefeller Center Terminal, 11 Rockefeller Plaza; 8th Avenue and West 41st Street, northwest corner; and 8th Avenue and West 34th Street, Hotel New Yorker; eastbound motor coaches arrive at 8th Avenue at West 32d Street, 8th Avenue at West 42d Street and Rockefeller Center Terminal, 11 Rockefeller Plaza.
+[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
+
+[table 4] PORT JERVIS-SALAMANCA
+at: 0.10 0.16 0.96 0.825
 date: 1948-03-14
 clock: Eastern; Chicago Central
+text: Read Down. Read Up.
 cols: 5 27 9 1 7 | 28 2 8 10 6
-name 5 = The Lake Cities
-kind 5 = Diesel Powered
-name 27 = The Mountain Express
-name 1 = The Erie Limited
-kind 1 = Diesel Powered
-name 7 = Pacific Express
-kind 7 = Diesel Powered
-name 2 = The Erie Limited
-kind 2 = Diesel Powered
-name 8 = Atlantic Express
-kind 8 = Diesel Powered
+name 5 rows Hancock to Waverly = The Lake Cities. Diesel Powered.
+name 1 rows Lordville to Waverly = The Erie Limited. Diesel Powered.
+name 7 rows Hancock to Waverly = Pacific Express. Diesel Powered.
+name 27 rows Buffalo to Bradford = The Mountain Express. (printed sideways below Hornell)
+name 10 rows Sparrowbush to Tusten = Southern Tier Express.
+name 2 rows Lordville to Tioga Centre = The Erie Limited. Diesel Powered.
+name 8 rows Hancock to Painted Post = Atlantic Express. Diesel Powered.
+name 6 rows Hancock to Waverly = The Lake Cities. Diesel Powered.
 note 8 = No baggage carried on this train east of Hornell. Baggage will be handled on following train.
-name 10 = Southern Tier Express
-name 6 = The Lake Cities
-kind 6 = Diesel Powered
-== New York (East. time) {rail-auto}, lve. (down), arr. (up)
-<< Motor Coach (see Note ◆)
-*750p *350p - *830 *1130p | New York, Rockefeller Center Terminal | - 730p 1140p 755 830
-*755p *358p - *835 *1138p | New York, 8th Ave. and West 41st Street | - 723p 1133p 748 823
-*757p *402p - *837 *1141p | New York, 8th Avenue and W. 34th Street | - 721p 1131p 746 821
->>
+kind 5,1,7,2,8,6 = Diesel
+. . . . . | lve New York (East. time) {rail-auto} arr | . . . . .
+PM PM . AM PM | Motor Coach (see Note ◆) | . PM PM AM AM
+*750p *350p . *830 *1130p | Rockefeller Center Terminal | . 730p 1140p 755 830
+*755p *358p . *835 *1138p | 8th Ave. and West 41st Street | . 723p 1133p 748 823
+*757p *402p . *837 *1141p | 8th Avenue and W. 34th Street | . 721p 1131p 746 821
 ---
-*815p *420p *1250p *850 *1155p | 0 lv New York (Chambers St. Ferry) {+ rail-auto} | 714p 714p 1124p 554 811
-830p 435p 110p 915 1230 | lv Jersey City {+ ♁} | 652p 700p 1110p 530 755
+PM PM PM AM PM | lve New York arr {rail-auto} | PM PM PM AM AM
+*815p *420p *1250p *850 *1155p | 0 New York, Chambers St. Ferry {+} | 714p 714p 1124p 554 811
+830p 435p 110p 915 1230 | lve Jersey City arr {+ ♁} | 652p 700p 1110p 530 755
 ---
-*1043p *650p *404p *1126 *230 | 88.2 lv Port Jervis {+ ♁} | 420p 448p 858p 315 547
+PM PM PM AM AM | ^ LEAVE] [ARRIVE | PM PM PM AM AM
+*1043p *650p *404p *1126 *230 | 88.2 Port Jervis {+ ♁} | 420p 448p 858p 315 547
 - - 411p - - | 90.8 Sparrowbush {♁} | 415p - - - -
 - - 416p - - | 92.2 Mill Rift | u409p - - - -
 - - 427p - - | 99.5 Pond Eddy | 358p - - - -
 - - d434p - - | 103.3 Parker's Glen | u351p - - - -
 - 719p 441p - - | 107.1 Shohola | 345p - - - -
-- ○ 453p - - | 111.1 Lackawaxen {♁} | 336p - - - -
+- ○- 453p - - | 111.1 Lackawaxen {♁} | 336p - - - -
 - - d458p - - | 114.1 Westcolang Park | - - - - -
 - - - - - | 118.9 Tusten | g310p - - - -
 1127p 743p 513p 1213p 320 | 122.4 Narrowsburg | 306p 404p - 226 -
 ---
-<< Bus
-- - - 103p - | ar Honesdale, Pa. (Bus) | - 314p - - -
->>
+. . . 103p . | ar Honesdale, Pa. (Bus) lv | . 314p . . .
 ---
-- - d - - | 128.2 Skinners | 250p - - - -
+- - d- - - | 128.2 Skinners | 250p - - - -
 - 756p 526p - - | 131.0 Cochecton | 244p - - - -
 1145p 807p 553p 1233p 341 | 136.2 Callicoon {+} | 224p 342p - 204 -
 - - 606p - - | 143.0 Hankins | 206p - - - -
@@ -84,14 +84,14 @@ kind 6 = Diesel Powered
 - - - - - | 184.2 Gulf Summit {♁} | 1233p - - - -
 102 929p 734p 154p 503 | 192.6 Susquehanna {+ ♁} | 1215p 218p 639p 1240 328
 - - 757p - - | 200.8 Great Bend {♁} | 1146 - - - -
-133 1002p 815p 226p 535 | 215.1 ar Binghamton {+ ♁} | 1100 139p 551p 1159p 251
+133 1002p 815p 226p 535 | 215.1 ar Binghamton lv {+ ♁} | 1100 139p 551p 1159p 251
 ---
-== via D. & H.
-- *415p - †705 - | lv Albany | - 630p - - -
-- 840p - †1200p - | ar Binghamton | - ♮*215p - - -
+. PM . AM . | ^ | . PM . . .
+. *415p . †705 . | lv Albany (D. & H.) ar | . 630p . . .
+. 840p . †1200 . | ar Binghamton (D. & H.) lv | . ♮215p . . .
+. PM . Noon . | ^ | . *PM . . .
 ---
-== Erie Railroad
-148 *1012p 835p *238p 556 | 215.1 lv Binghamton {♁} | 1045 127p 549p 1135p 241
+148 *1012p 835p *238p 556 | 215.1 lv Binghamton ar {♁} | 1045 127p 549p 1135p 241
 - - - - - | 217.8 Johnson City | - - - - -
 158 1029p 852p 250p 608 | 223.7 Endicott {+ ♁} | 1032 118p 540p 1123p e233
 - 1049p 922p 307p 625 | 237.1 Owego {+ ♁} | 1015 101p - 1104p -
@@ -100,38 +100,35 @@ kind 6 = Diesel Powered
 - - - - - | 249.4 Barton | - - - - -
 - 1114p 948p 330p 651 | 256.2 Waverly {+ ♁} | 930 1239p b504p 1041p -
 - - - - - | 261.0 Chemung | - - - - -
-258 a1200 1015p 358p 733 | 273.8 Elmira {+ ♁ rail-auto} | *900 1217p 444p 1017p 141
-- - - - - | 278.4 Horseheads | - - - - -
-- - - - - | 283.6 Big Flats | - - - - -
-322 c1230 - 426p 805 | 201.2 Corning {+ ♁} | - 1153 416p 944p 117
-- - - - - | 293.1 Painted Post | - - - - -
-- 103 - 441p 822 | 302.3 Addison {+ ♁} | - 1138 354p 920p -
-- - - - - | 307.4 Rathbone | - - - - -
-- - - - - | 312.5 Cameron Mills | - - - - -
-- - - - - | 315.1 Cameron {♁} | - - - - -
-- - - - - | 328.1 Canisteo {+} | - - - - -
-410 140 - *521p *903 | 332.3 ar Hornell {+ ♁} | - 1104 321p *845p 1232
+258 a1200p 1015p 358p 733 | 273.8 Elmira {+ ♁ rail-auto} | *900 1217p 444p 1017p 141
+- - PM - - | 278.4 Horseheads | AM - - - -
+- - . - - | 283.6 Big Flats | . - - - -
+322 c1230 . 426p 805 | 291.2 Corning {+ ♁} | . 1153 416p 944p 117
+- - . - - | 293.1 Painted Post | . - - - -
+- 103 . 441p 822 | 302.3 Addison {+ ♁} | . 1138 354p 920p -
+- - . - - | 307.4 Rathbone | . - - - -
+- - . - - | 312.5 Cameron Mills | . - - - -
+- - . - - | 315.1 Cameron {♁} | . - - - -
+- - . - - | 328.1 Canisteo {+} | . - - - -
+410 140 . *521p *903 | 332.3 ar Hornell lv {+ ♁} | . 1104 321p *845p 1232
 ---
-755 - - *805p †1220p | 425.2 ar Buffalo (Lehigh Valley Terminal) {+ ♁ rail-auto} | - *745 - †535p *915p
+755 . . *805p †1220p | 425.2 ar Buffalo lv {+ ♁ rail-auto} | . *745 . †535p *915p
+AM AM . PM PM | ^ (Lehigh Valley Terminal.) | . AM . PM PM
 ---
-419 - - *531p *915 | 332.3 lv Hornell {+ ♁} | - 1054 306p - 1222
-- - - - - | 341.5 Alfred {+ ♁} | - - - - -
-- - - - d939 | 349.9 Andover {+ ♁} | - - - - -
-455 - - 607p 956 | 358.5 Wellsville {+ ♁} | - 1021 229p - 1148p
-- - - - d1008 | 366.9 Belmont {+} | - - - - -
-- - - - d1019 | 374.4 Friendship {+ ♁} | - - - - -
-Ψ525 - - Ψ635p d1030 | 383.3 Cuba {+} | - ■949 - - -
-545 - - 654p 1052 | 395.7 Olean {+ ♁} | - 936 135p - 1102p
-- - - - - | 399.1 Allegany {+} | - - - - -
-605 - - *714p *1113 | 413.6 ar Salamanca {+ ♁} | - *911 *108p - *1037p
+419 . . *531p *915 | 332.3 lv Hornell ar {+ ♁} | . 1054 306p . 1222
+- . . - - | 341.5 Alfred {+ ♁} | . - - . -
+- . . - d939 | 349.9 Andover {+ ♁} | . - - . -
+455 . . 607p 956 | 358.5 Wellsville {+ ♁} | . 1021 229p . 1148p
+- . . - d1008 | 366.9 Belmont {+} | . - - . -
+- . . - d1019 | 374.4 Friendship {+ ♁} | . - - . -
+Ψ525 . . Ψ635p d1030 | 383.3 Cuba {+} | . ■949 - . -
+545 . . 654p 1052 | 395.7 Olean {+ ♁} | . 936 135p . 1102p
+- . . - - | 399.1 Allegany {+} | . - - . -
+605 . . *714p *1113 | 413.6 Salamanca {+ ♁} | . *911 *108p . *1037p
+AM . . PM AM | ^ ARRIVE] [LEAVE | . AM PM . PM
 ---
-715 - - ♯813p ♯315p | 430.2 ar Bradford (Eastern time) {+ ♁} | - ♯*800 - - *925p
+715 . . ♯813p ♯315p | 430.2 Bradford {+ ♁} | . ♯800 . . *925p
+AM . . PM PM | ^ ARR.] (Eastern time.) [LVE. | . *AM . . PM
 ---
-510p - - *805 *1150p | 998.7 ar Chicago (Dearborn Station) (C. T.) {+ ♁ rail-auto} | - *610p *955p - *945
-
-[note] For Through New York-Chicago Schedules, see Table 1.
-[note] For number of table upon which each station is located, see General Index of Stations in back part of Guide.
-[note] Train 27 at Elmira is printed 12 00 in the bold (PM) type although it is midnight (arrives 11 35 p.m.); the next figure, Corning 12 30, is in the light (AM) type.
-[note] Train 2: the * printed below "♮2 15" (Binghamton, D. & H.) and below "♯8 00" (Bradford), beside the letters A M / P M, belongs to these figures: daily.
-[note] MISPRINT? Corning is printed 201.2 miles; it stands between 283.6 and 293.1, so 291.2 is meant.
-[skipped] Erie emblem; nine empty columns
+510p . . *805 *1150p | 998.7 ar Chicago (C. T.) lv (Dearborn Station.) {+ ♁ rail-auto} | . *610p *955p . *945
+PM . . AM PM | ^ | . PM PM . AM

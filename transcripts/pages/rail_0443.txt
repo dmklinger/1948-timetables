@@ -1,31 +1,30 @@
+format: 2
 page: rail_0443
 printed: 433
-kind: through, equipment, officers
+kind: timetable, equipment, officers
 company: Erie Railroad
-text: Table 1. Condensed Table of Through Trains - Continued
+text: Condensed Table of Through Trains—Continued (Table 1)
 
 [signs]
 * = Daily
-† = daily, except Sunday
+† = daily, except Sunday.
 
-[train] Pacific Express | Train No. 7 | Daily | New York-Jamestown-Chicago | Diesel Powered | Westbound
+[train] Pacific Express | No. 7 | Daily | New York-Jamestown-Chicago | Diesel Powered
+at: 0.09 0.145 0.52 0.38
+text: WESTBOUND
 clock: Eastern; Chicago Central
-cols: 7 |
-name 7 = Pacific Express
-kind 7 = Diesel Powered
-= Eastern time
 << Motor Coach
-1130p | lv New York, Rockefeller Center Terminal, 11 Rockefeller Plaza
+1130p | lv New York (Eastern time), Rockefeller Center Term., 11 Rockefeller Plaza
 1138p | lv New York, 8th Ave. & W. 41st St. (Northwest Corner)
 1141p | lv New York, 8th Ave. & W. 34th St. (Hotel New Yorker)
 >>
 ---
 1155p | lv New York, Chambers St. Ferry
 ---
-1230 | lv Jersey City
+1230 | lv Jersey City (E. T.)
 733 | lv Elmira
 ---
-†1220p | ar Buffalo (Lehigh Valley Terminal)
+†1220p | ar Buffalo (Lehigh Val. Term.)
 ---
 1052 | lv Olean
 1113 | ar Salamanca
@@ -33,23 +32,52 @@ kind 7 = Diesel Powered
 144p | lv Meadville
 318p | lv Youngstown
 340p | lv Warren
-444p | lv Akron
-= Central time
-1150p | ar Chicago (Dearborn Station)
+444p | lv Akron (E. T.)
+1150p | ar Chicago (Dearborn Sta.) (Central time)
+[note] As printed the line "(Dearborn Sta.) 11 50 PM" stands above the line "Arr. Chicago—(Central time.)".
+[equipment] Pacific Express, Train No. 7, Daily
+Air-Conditioned Sleeping Car | New York to Salamanca | 10 Section, 2 Compartment, 1 Drawing-room | Sleeper open Jersey City at 9 30 p.m.
+Air-Conditioned Erie Parlor-Dining Car | Elmira to Marion
+Air-Conditioned Individual Seat Coaches | New York to Chicago
 
-[note] MISPRINT? In the list of No. 7 the line "(Dearborn Sta.) 1150 PM" stands above "Arr. Chicago - (Central time.)"; the two lines are evidently exchanged.
-[equipment] Pacific Express, No. 7, Daily
-Air-conditioned sleeping car | New York to Salamanca | 10 section, 2 compartment, 1 drawing-room | Sleeper open Jersey City at 9 30 p.m.
-Air-conditioned Erie parlor-dining car | Elmira to Marion
-Air-conditioned individual seat coaches | New York to Chicago
-
-[train] The Mountain Express | Train No. 27 | Daily | New York-Binghamton-Elmira-Hornell | Westbound
-clock: Eastern
-cols: 27 |
-name 27 = The Mountain Express
-= Eastern time
+[train] Atlantic Express | No. 8 | Daily | Chicago-Jamestown-Elmira-Binghamton-New York | Diesel Powered
+at: 0.52 0.145 0.95 0.39
+text: EASTBOUND
+clock: Central at Chicago; Eastern from Akron
+955p | lv Chicago (Dearborn Sta.) (Central time)
+703 | lv Akron (E. T.)
+802 | lv Warren
+828 | lv Youngstown
+1001 | lv Meadville
+1155 | lv Jamestown
+108p | lv Salamanca
+135p | lv Olean
+321p | lv Hornell
+444p | ar Elmira
+549p | ar Binghamton
+1110p | ar Jersey City (E. T.)
+---
+1124p | ar New York (Eastern time), Chambers St. Ferry
+---
 << Motor Coach
-350p | lv New York, Rockefeller Center Terminal, 11 Rockefeller Plaza
+1131p | ar New York, 8th Avenue at W. 32d St.
+1133p | ar New York, 8th Avenue at W. 42d St.
+1140p | ar New York, Rockefeller Center Term., 11 Rockefeller Plaza
+>>
+[equipment] Atlantic Express, Train No. 8, Daily
+Air-Conditioned Sleeping Car | Chicago to Salamanca | 6 Roomette, 6 Section, 4 Double Bedroom
+Air-Conditioned Sleeping Car | Chicago to Akron | 10-Sec., 2 Double Bedroom, D.R. | Sleepers open Chicago 9 15 p.m. Sleeper may be occupied at Akron until 8 00 a.m.
+Air-Conditioned Erie Parlor-Dining Car | Akron to New York
+Air-Conditioned Individual Seat Coaches | Chicago to New York
+Air-Conditioned Coach | Hornell to New York
+[note] No. 8: No baggage handled on this train east of Hornell; baggage will be handled on following train.
+
+[train] The Mountain Express | No. 27 | Daily | New York-Binghamton-Elmira-Hornell
+at: 0.09 0.38 0.52 0.53
+text: WESTBOUND
+clock: Eastern
+<< Motor Coach
+350p | lv New York (Eastern time), Rockefeller Center Term., 11 Rockefeller Plaza
 358p | lv New York, 8th Ave. & W. 41st St. (Northwest Corner)
 402p | lv New York, 8th Ave. & W. 34th St. (Hotel New Yorker)
 >>
@@ -61,71 +89,32 @@ name 27 = The Mountain Express
 1135p | ar Elmira
 1221 | ar Corning
 140 | ar Hornell
-
-[equipment] The Mountain Express, No. 27, Daily
-Air-conditioned Erie parlor-dining car | New York to Elmira
-Air-conditioned coach | New York to Hornell
+[equipment] The Mountain Express, Train No. 27, Daily
+Air-Conditioned Erie Parlor-Dining Car | New York to Elmira
+Air-Conditioned Coach | New York to Hornell
 Coaches | New York to Susquehanna
 
-[train] Atlantic Express | Train No. 8 | Daily | Chicago-Jamestown-Elmira-Binghamton-New York | Diesel Powered | Eastbound
-clock: Chicago Central; from Akron Eastern
-cols: 8 |
-name 8 = Atlantic Express
-kind 8 = Diesel Powered
-note 8 = No baggage handled on this train east of Hornell; baggage will be handled on following train.
-= Central time
-955p | lv Chicago (Dearborn Station)
-= Eastern time
-703 | lv Akron
-802 | lv Warren
-828 | lv Youngstown
-1001 | lv Meadville
-1155 | lv Jamestown
-108p | lv Salamanca
-135p | lv Olean
-321p | lv Hornell
-444p | ar Elmira
-549p | ar Binghamton
-1110p | ar Jersey City
----
-1124p | ar New York, Chambers St. Ferry
----
-<< Motor Coach
-1131p | ar New York, 8th Avenue at W. 32d St.
-1133p | ar New York, 8th Avenue at W. 42d St.
-1140p | ar New York, Rockefeller Center Terminal, 11 Rockefeller Plaza
->>
-
-[equipment] Atlantic Express, No. 8, Daily
-Air-conditioned sleeping car | Chicago to Salamanca | 6 roomette, 6 section, 4 double bedroom | Sleepers open Chicago 9 15 p.m.
-Air-conditioned sleeping car | Chicago to Akron | 10 section, 2 double bedroom, drawing-room | Sleepers open Chicago 9 15 p.m. Sleeper may be occupied at Akron until 8 00 a.m.
-Air-conditioned Erie parlor-dining car | Akron to New York
-Air-conditioned individual seat coaches | Chicago to New York
-Air-conditioned coach | Hornell to New York
-
-[train] Southern Tier Express | Train No. 10 | Daily | Buffalo-Hornell-Elmira-Binghamton-New York | Eastbound
+[train] Southern Tier Express | No. 10 | Daily | Buffalo-Hornell-Elmira-Binghamton-New York
+at: 0.52 0.40 0.95 0.53
+text: EASTBOUND
 clock: Eastern
-cols: 10 |
-name 10 = Southern Tier Express
-= Eastern time
-†535p | lv Buffalo
+†535p | lv Buffalo (E. T.)
 *845p | lv Hornell
 944p | lv Corning
 1017p | lv Elmira
 1159p | lv Binghamton
-*530 | ar Jersey City
+*530 | ar Jersey City (E. T.)
 ---
 554 | ar New York, Chambers St. Ferry
 ---
 << Motor Coach
 746 | ar New York, 8th Avenue at W. 32d St.
 748 | ar New York, 8th Avenue at W. 42d St.
-755 | ar New York, Rockefeller Center Terminal, 11 Rockefeller Plaza
+755 | ar New York, Rockefeller Center Term., 11 Rockefeller Plaza
 >>
+[equipment] Southern Tier Express, Train No. 10, Daily
+Air-Conditioned Sleeping Car | Hornell to New York | 10 Section, 2 Compartment, 1 Drawing-room | Sleeper may be occupied at Jersey City until 7 30 a.m.
+Air-Conditioned Coach | Buffalo to Hornell (Daily, except Sunday.)
+Air-Conditioned Coach | Hornell to New York (Sunday only.)
 
-[equipment] Southern Tier Express, No. 10, Daily
-Air-conditioned sleeping car | Hornell to New York | 10 section, 2 compartment, 1 drawing-room | Sleeper may be occupied at Jersey City until 7 30 a.m.
-Air-conditioned coach | Buffalo to Hornell | Daily, except Sunday
-Air-conditioned coach | Hornell to New York | Sunday only
-
-[skipped] Traffic department representatives (agents and telephones), continued from page 431
+[skipped] Traffic Department Representatives, continued from page 431: agents with addresses and telephones

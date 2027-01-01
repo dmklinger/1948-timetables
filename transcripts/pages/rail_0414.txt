@@ -1,195 +1,205 @@
+format: 2
 page: rail_0414
 printed: 404
 kind: timetable
 company: Baltimore & Ohio Railroad
 text: Linking 13 Great States with the Nation
+text: Eastern Standard time.
 
 [signs]
 * = Daily
 † = daily, except Sunday
 § = Sunday only
 f = stops on signal to receive or discharge passengers
-h = daily, except Saturday, Sunday and holidays
+ℏ = daily, except Saturday, Sunday and holidays
 k = Saturday only
-s = stops Sunday only.
-♮ = Arrives Brunswick 2 45 p.m.
-● = Stops Sunday only to receive passengers for Washington.
-■ = Stops to discharge passengers from Washington.
+s = stops Sunday only
+♮ = Arrives Brunswick 245 p.m.
+● = Stops Sunday only to receive passengers for Washington
+■ = Stops to discharge passengers from Washington
 + = Coupon stations
 ♁ = Telegraph stations
-◈ (diamond in a diamond) = Fort George G. Meade Service, see note
+◈ = Note ◈ Fort George G. Meade Service (see note)
 
-[table 3] Baltimore, Washington, Cumberland and local stations, continued (westward)
-date: March, 1948
-clock: Eastern Standard
-reads: down
-cols: | 1 1-15 47 159 3 17 523 167 167-23 7 7-79
-name 1 = The National Limited
-name 1-15 = Blue Ridge Limited
-name 3 = The Diplomat
-name 17 = Cleveland Night Express
-name 523 = The Marylander
-name 167-23 = The West Virginian
-name 7 = The Shenandoah
-| lv Baltimore (Mt. Royal) | *516p *516p - - *707p - *811p - - *1022p *1022p
-| Baltimore (Camden) | 525p 525p †530p †550p 715p *730p 818p *900p *900p 1030p 1030p
-| Mt. Winans | - - - f555p - - - - - - -
-| Lansdowne | - - - f600p - - - - - - -
-| Relay | - - 543p 608p - - - - - - -
-| Dorsey | - - - f618p - - - f922p f922p - -
-| Jessup (Fort Meade Bus) | - - - 624p - - - 925p 925p - -
----
-<< See Note ◈
-| ar Fort Meade | - - - - - - - 1010p 1010p - -
-| lv Fort Meade | - - - †540p - - - *855p *855p - -
->>
----
-| Bridewell | - - - f626p - - - - - - -
-| Ft. George G. Meade Junction | - - - 630p - - - ●930p ●930p - -
-| Laurel (Fort Meade Bus) | - - - 637p - - - 936p 936p - -
-| Muirkirk | - - - f644p - - - - - - -
-| Beltsville | - - - f648p - - - - - - -
-| Berwyn | - - - f652p - - - - - - -
-| Riverdale | - - - f657p - - - - - - -
-| Hyattsville | - - - 701p - - - - - - -
-| ar Washington (Union Station) | 610p 610p - 715p 800p 815p 855p 1005p 1005p 1115p 1115p
-| lv Washington (Union Station) | 630p 710p - - 820p 830p - - 1030p 1140p 1150p
-| Silver Spring | 644p 724p - - 834p 844p - - 1044p 1154p 1204
-| Rockville | - - - - - - - - - - -
-| Gaithersburg | - - - - - - - - - - -
-| Point of Rocks | - - - - - - - - - - -
-| Brunswick | - 815p - - - 930p - - 1134p - -
-| Weverton | - - - - - - - - - - -
-| Harper's Ferry | - - - - - - - - - - -
-| Shenandoah Junction | - - - - - - - - 1207 1257 107
-| Martinsburg | 804p 851p - - 952p 1007p - - 1230 115 127
-| North Mountain | - - - - - - - - - - -
-| Cherry Run | - - - - - - - - - - -
-| Hancock | - - - - - - - - - - -
-| Sir John's Run | - - - - - - - - - - -
-| Great Cacapon | - - - - - - - - - - -
-| Green Ridge | - - - - - - - - - - -
-| Magnolia | - - - - - - - - - - -
-| Paw Paw | - - - - - - - - - - -
-| Okonoko | - - - - - - - - - - -
-| Green Spring | - - - - - - - - - - -
-| ar Cumberland {+} | - 1033p - - - 1140p - - 210 252 305
+[note] NOTE ◈ — FORT GEORGE G. MEADE SERVICE — In addition to connecting motor coach service via Laurel and Jessup shown herein, direct motor coach service is operated between Camden Station, Baltimore, and Fort Meade; twenty-five round trips daily; one hour running time. Co-ordinated service via Baltimore and Annapolis R.R. and West Virginia Transportation Company.
+[note] NOTE.—Through Freight Service east of Keyser, W.Va., or Cumberland, Md., moves via Old Main Line (Table 6) and not via Washington, D.C. Freight Service only Keyser to Cumbo (80 miles), Cherry Run (72 miles), Martinsburg (85 miles); also Cumberland to Cumbo (67 miles), Cherry Run (59 miles) and Martinsburg (73 miles). Mileage from Chicago to points east of Cumberland should be computed via Pittsburgh and P. & L. E. Distance New Castle on B. & O. via P. & L. E. to McKeesport on B. & O. is 61.6 miles, hence B. & O. distance should be figured from New Castle, west, and McKeesport east, plus 61.6 miles. Through Freights deduct passenger terminals passing Cincinnati 2.5; Washington, D.C., 2.5.
 
-[table 3] Cumberland, Washington, Baltimore and local stations, continued (eastward)
-date: March, 1948
+[table 3] BALTIMORE, WASHINGTON, CUMBERLAND AND LOCAL STATIONS—Continued
+at: 0.09 0.14 0.66 0.53
+date: 1948-03
 clock: Eastern
-reads: down
-cols: | 660 154 8 156 158 160 74 36 162 22 54 76 166 12-528
-name 8 = The Shenandoah
-name 22 = The Washingtonian
-name 76 = The Cincinnatian
-kind 74 = Motor
-note 74 rows Cumberland to Shenandoah Junction = From Hagerstown. Motor.
-| lv Cumberland | - - *117p - - - - - - *347p - - - *843p
-| Green Spring | - - - - - - - - - - - * - -
-| Okonoko | - - - - - - - - - - - - - -
-| Paw Paw | - - - - - - - - - f418p - - - f914p
-| Magnolia | - - - - - - - - - - - - - -
-| Green Ridge | - - - - - - - - - - - - - -
-| Great Cacapon | - - - - - - - - - - - - - -
-| Sir John's Run | - - - - - - - - - - - - - -
-| Hancock | - - - - - - - - - 455p - - - 951p
-| Cherry Run | - - - - - - - - - - - - - -
-| North Mountain | - - - - - - - - - - - - - -
-| Martinsburg | - - 250p - - - - - - 526p - 651p - 1025p
-| Shenandoah Junction | - - 307p - - - - - - - - - - -
-| Harper's Ferry | - - 320p - - - † - - 552p †644p - - 1051p
-| Weverton | - - - - - - f235p - - - f649p - - -
-| Brunswick | - - - - - - ♮310p - - 603p 654p - - 1102p
-| Point of Rocks | - - - - - - 320p - - - - - - -
-| Gaithersburg | - - - - - - - - - - - - - -
-| Rockville | - - - - - - - - - - - - - -
-| Silver Spring | - - 412p - - - - - - 650p - 757p - 1146p
-| ar Washington (Union Station) | - - 430p - - - - - - 710p - 815p - 1159p
-| lv Washington (Union Station) | k440p h445p 500p †503p †532p h600p - *630p †635p 730p - 830p *1100p 100
-| Hyattsville | - - - 515p - - - - 645p - - - 1110p -
-| Riverdale | - - - 518p? - - - - f648p? - - - - -
-| Berwyn | - - - 525p - - - - f652p - - - - -
-| Beltsville | - - - 533p - - - - f658p - - - - -
-| Muirkirk | - - - f553p - - - - f702p - - - - -
-| Laurel (Fort Meade Bus) | 459p 505p - 602p 552p 623p - - 708p 750p - - 1122p -
-| Ft. George G. Meade Junction | - - - 609p - - - - f713p - - - - -
-| Bridewell | - - - - - - - - - - - - - -
-| Jessup (Fort Meade Bus) | 505p - - 613p - 630p - - 718p - - - 1131p -
+cols: 1 1-15 47 159 3 17 523 167 167-23 7 7-79
+name 1 rows Lansdowne to Riverdale = The National Limited.
+name 1-15 rows Hancock to Okonoko = Blue Ridge Limited.
+name 3 rows Dorsey to Muirkirk = The Diplomat.
+name 17 rows Mt. Winans to Berwyn = Cleveland Night Express.
+name 523 rows Relay to Beltsville = The Marylander.
+name 7 rows Relay to Beltsville = The Shenandoah.
+name 167-23 rows North Mountain to Green Spring = The West Virginian.
+PM PM . . PM . PM . . PM PM | ^ [LEAVE |
+*516p *516p PM PM *707p PM *811p PM PM *1022p *1022p | Baltimore (Mt. Royal)
+525p 525p †530p †550p 715p *730p 818p *900p *900p 1030p 1030p | Baltimore (Camden)
+- - - f555p - - - - - - - | Mt. Winans
+- - - f600p - - - - - - - | Lansdowne
+- - 543p 608p - - - - - - - | Relay
+- - PM f618p - - - f922p f922p - - | Dorsey
+- - . 624p - - - 925p 925p - - | Jessup (Fort Meade Bus)
 ---
-<< See Note ◈
-| ar Fort Meade | 535p 535p - - - 655p - - - 825p - - 1155p -
-| lv Fort Meade | - h430p - - - h540p - - - *705p - - *1030p -
->>
+. . . . . . . 1010p 1010p . . | ar FORT MEADE {See Note ◈}
+. . . †540p . . . *855p *855p . . | lv FORT MEADE {See Note ◈}
 ---
-| Dorsey | - - - 617p - - - - f723p - - - ■1134p -
-| Relay | f514p ■518p - 628p f604p f640p - - f732p - - - f1139p -
-| Lansdowne | - - - f637p - - - - f739p - - - - -
-| Mt. Winans | - - - - - - - - - - - - - -
-| Baltimore (Camden) | 528p 528p 538p 645p 614p 655p - 708p 748p 815p - 908p 1150p 145
-| ar Baltimore (Mt. Royal) | 535p 535p 546p - 621p - - 718p - - - 915p - 203
-[note] The scan is torn or folded between Riverdale and Berwyn; the lower halves of the Riverdale figures are lost.
+- - . f626p - - - - - - - | Bridewell
+- - . 630p - - - ●930p ●930p - - | Ft. George G. Meade Jn.
+- - . 637p - - - 936p 936p - - | Laurel (Fort Meade Bus)
+- - . f644p - - - - - - - | Muirkirk
+- - . f648p - - - - - - - | Beltsville
+- - . f652p - - - - - - - | Berwyn
+- - . f657p - - - - - - - | Riverdale
+- - . 701p - - - - - - - | Hyattsville
+610p 610p . 715p 800p 815p 855p 1005p 1005p 1115p 1115p | ar Washington (Union Station)
+630p 710p . PM 820p 830p PM PM 1030p 1140p 1150p | lv Washington (Union Station)
+644p 724p . . 834p 844p . . 1044p 1154p 1204 | Silver Spring
+- - . . - - . . - - - | Rockville
+- - . . - - . . - - - | Gaithersburg
+- - . . - - . . - - - | Point of Rocks
+- 815p . . - 930p . . 1134p - - | Brunswick
+- - . . - - . . - - - | Weverton
+- - . . - - . . - - - | Harper's Ferry
+- - . . - - . . 1207 1257 107 | Shenandoah Junction
+804p 851p . . 952p 1007p . . 1230 115 127 | Martinsburg
+- - . . - - . . - - - | North Mountain
+- - . . - - . . - - - | Cherry Run
+- - . . - - . . - - - | Hancock
+- - . . - - . . - - - | Sir John's Run
+- - . . - - . . - - - | Great Cacapon
+- - . . - - . . - - - | Green Ridge
+- - . . - - . . - - - | Magnolia
+- - . . - - . . - - - | Paw Paw
+- - . . - - . . - - - | Okonoko
+- - . . - - . . - - - | Green Spring
+PM 1033p . . PM 1140p . . 210 252 305 | Cumberland {+}
+. PM . . . PM . . AM AM AM | ^ [ARRIVE |
 
-[table 6] Baltimore, Frederick and Point of Rocks, via Old Main Line
+[table 3 eastward] BALTIMORE, WASHINGTON, CUMBERLAND AND LOCAL STATIONS (lower half)
+at: 0.09 0.535 0.66 0.92
+date: 1948-03
+clock: Eastern
+cols: 660 154 8 156 158 160 74 36 162 22 54 76 166 12-528
+name 8 rows Green Spring to North Mountain = The Shenandoah.
+name 22 rows Green Spring to Sir John's Run = The Washingtonian.
+name 76 rows Berwyn to Mt. Winans = "The Cincinnatian."
+note 74 = From Hagerstown. Motor.
+kind 74 = Motor
+. . PM . . . . . . PM . . . PM | ^ [LEAVE |
+. . *117p . . . . . . *347p . PM . *843p | Cumberland
+. . - . . . . . . - . *- . - | Green Spring
+. . - . . . . . . - . - . - | Okonoko
+. . - . . . . . . f418p . - . f914p | Paw Paw
+. . - . . . . . . - . - . - | Magnolia
+. . - . . . . . . - . - . - | Green Ridge
+. . - . . . . . . - . - . - | Great Cacapon
+. . - . . . . . . - . - . - | Sir John's Run
+. . - . . . . . . 455p . - . 951p | Hancock
+. . - . . . . . . - . - . - | Cherry Run
+. . - . . . . . . - . - . - | North Mountain
+. . 250p . . . . . . 526p . 651p . 1025p | Martinsburg
+. . 307p . . . . . . - PM - . - | Shenandoah Junction
+. . 320p . . . †PM . . 552p †644p - . 1051p | Harper's Ferry
+. . - . . . f235p . . - f649p - . - | Weverton
+. . - . . . ♮310p . . 603p 654p - . 1102p | Brunswick
+. . - . . . 320p . . - PM - . - | Point of Rocks
+. . - . . . PM . . - . - . - | Gaithersburg
+. . - . . . . . . - . - . - | Rockville
+. . 412p . . . . . . 650p . 757p . 1146p | Silver Spring
+PM PM 430p PM PM PM . PM PM 710p . 815p PM 1159p | ar Washington (Union Station)
+k440p ℏ445p 500p †503p †532p ℏ600p . *630p †635p 730p . 830p *1100p 100 | lv Washington (Union Station)
+- - - 515p - - . - 645p - . - 1110p - | Hyattsville
+- - - 518p - - . - f648p - . - - - | Riverdale
+- - - 525p - - . - f652p - . - - - | Berwyn
+- - - 533p - - . - f658p - . - - - | Beltsville
+- - - f553p - - . - f702p - . - - - | Muirkirk
+459p 505p - 602p 552p 623p . - 708p 750p . - 1122p - | Laurel (Fort Meade Bus)
+- - - 609p - - . - f713p - . - - - | Ft. George G. Meade Jn.
+- - - - - - . - - - . - - - | Bridewell
+505p - - 613p - 630p . - 718p - . - 1131p - | Jessup (Fort Meade Bus)
+---
+535p 535p . . . 655p . . . 825p . - 1155p . | ar FORT MEADE {See Note ◈}
+. ℏ430p . . . ℏ540p . . . *705p . - *1030p . | lv FORT MEADE {See Note ◈}
+---
+- - - 617p - - . - f723p - . - ■1134p - | Dorsey
+f514p ■518p - 628p f604p f640p . - f732p - . - f1139p - | Relay
+- - - f637p - - . - f739p - . - - - | Lansdowne
+- - - - - - . - - - . - - - | Mt. Winans
+528p 528p 538p 645p 614p 655p . 708p 748p 815p . 908p 1150p 145 | Baltimore (Camden)
+535p 535p 546p PM 621p PM . 718p PM PM . 915p PM 203 | Baltimore (Mt. Royal)
+PM PM PM . PM . . PM . . . PM . AM | ^ [ARRIVE |
+
+[table 6] BALTIMORE, FREDERICK AND POINT OF ROCKS, VIA OLD MAIN LINE
+at: 0.66 0.155 0.95 0.56
 date: 1947-09-28
-clock: Eastern Standard
+clock: Eastern
 cols: 47 71 | 48 74
-kind 71 = Motor
-kind 74 = Motor
-note 47 rows Frederick to Point of Rocks = Motor. (printed in the column from the Frederick rows downward)
-note 48 rows Frederick to Point of Rocks = Motor. (printed in the column from the Frederick rows downward)
-†530p - | 0 lv Baltimore (Camden Station) {+ ♁} | 820 -
-- - | 2.1 Mt. Winans | - -
-- - | 4.1 Landsdowne | 807 -
-- - | 5.4 Halethorpe | f804 -
-541p - | 6.7 St. Denis | 756 -
-543p - | 7.2 Relay | 752 -
-f545p - | 7.8 Avalon | f750 -
-f547p - | 8.2 Glenartney | f748 -
-f549p - | 8.6 Vineyard | f746 -
-f551p - | 9.6 Orange Grove | f744 -
-553p - | 10.7 Ilchester | 742 -
-f556p - | 11.8 Gray | f740 -
-602p - | 12.8 Ellicott City | 737 -
-f604p - | 13.4 Oella | f735 -
-f612p - | 16.6 Hollofield | f729 -
-615p - | 17.9 Daniels | 726 -
-623p - | 21.8 Woodstock | 719 -
-f629p - | 24.4 Marriottsville | f713 -
-f632p - | 25.2 Henryton | f711 -
-f635p - | 26.9 Gorsuch | f708 -
-640p - | 28.8 Sykesville | 704 -
-f646p - | 30.1 Gaither | f700 -
-f650p - | 31.3 Hood's Mill | 656 -
-f654p - | 33.3 Morgan | f652 -
-657p - | 34.2 Woodbine {♁} | 650 -
-f703p - | 36.6 Watersville | f644 -
-720p - | 39.6 Mount Airy | †630 -
-- - | 54.6 ar Frederick Junction {♁} | - -
+note 47 rows Frederick to Frederick Jn. = Motor. (printed sideways below the column's last time)
+note 71 rows Woodbine to Frederick Jn. = Motor. (printed sideways above the column's first time)
+note 48 rows Frederick to Frederick Jn. = Motor. (printed sideways)
+note 74 rows Woodbine to Frederick Jn. = Motor. (printed sideways)
+kind 47,71,48,74 = Motor
+PM . | ^ LVE.] (Camden Sta.) [ARR. | AM .
+†530p . | 0 Baltimore {+ ♁} | 820 .
+- . | 2.1 Mt. Winans | - .
+- . | 4.1 Landsdowne | 807 .
+- . | 5.4 Halethorpe | f804 .
+541p . | 6.7 St. Denis | 756 .
+543p . | 7.2 Relay | 752 .
+f545p . | 7.8 Avalon | f750 .
+f547p . | 8.2 Glenartney | f748 .
+f549p . | 8.6 Vineyard | f746 .
+f551p . | 9.6 Orange Grove | f744 .
+553p . | 10.7 Ilchester | 742 .
+f556p . | 11.8 Gray | f740 .
+602p . | 12.8 Ellicott City | 737 .
+f604p . | 13.4 Oella | f735 .
+f612p . | 16.6 Hollofield | f729 .
+615p . | 17.9 Daniels | 726 .
+623p . | 21.8 Woodstock | 719 .
+f629p . | 24.4 Marriottsville | f713 .
+f632p . | 25.2 Henryton | f711 .
+f635p . | 26.9 Gorsuch | f708 .
+640p . | 28.8 Sykesville | 704 .
+f646p . | 30.1 Gaither | f700 .
+f650p . | 31.3 Hood's Mill | 656 .
+f654p . | 33.3 Morgan | f652 .
+657p . | 34.2 Woodbine {♁} | 650 .
+f703p . | 36.6 Watersville | f644 .
+720p . | 39.6 Mount Airy | †630 .
+PM . | 54.6 ar Frederick Jn. lv {♁} | AM .
 ---
-- - | 58.2 ar Frederick {+ ♁} | - -
-- †455p | 58.2 lv Frederick | - 355p
+. PM | 58.2 ar Frederick lv {+ ♁} | . PM
+. †455p | 58.2 lv Frederick ar | . 355p
 ---
-- 507p | 54.6 lv Frederick Junction | - 340p
-- f511p | 57.2 Lime Kiln | - f336p
-- f515p | 58.9 Buckeystown | - f332p
-- f520p | 60.9 Adamstown | - f328p
-- f523p | 61.8 Doub | - f325p
-- 531p | 65.2 ar Point of Rocks {+ ♁} | - †320p
+. 507p | 54.6 lv Frederick Jn. ar | . 340p
+. f511p | 57.2 Lime Kiln | . f336p
+. f515p | 58.9 Buckeystown | . f332p
+. f520p | 60.9 Adamstown | . f328p
+. f523p | 61.8 Doub | . f325p
+. 531p | 65.2 Point of Rocks {+ ♁} | . †320p
+. PM | ^ ARRIVE] [LEAVE | . PM
 
-[table 7] Harper's Ferry and Strasburg
+[table 7] HARPER'S FERRY AND STRASBURG
+at: 0.66 0.56 0.95 0.81
 date: 1947-09-28
-clock: Eastern Standard
+clock: Eastern
 cols: 109-11-55 | 54
-†640 | 0 lv Baltimore (Mt. Royal) {+} | -
-645 | 1.5 lv Baltimore (Camden) {+} | -
-800 | 38.3 lv Washington {+} | -
-945 | 93.4 ar Harper's Ferry | -
+AM | ^ LEAVE] ARRIVE | .
+†640 | 0 Baltimore (Mt. Royal) {+} | .
+645 | 1.5 lv Baltimore (Camden) ar {+} | .
+800 | 38.3 lv Washington ar {+} | .
+945 | 93.4 ar Harper's Ferry lv | PM
 ---
-†948 | 0 lv Harper's Ferry {+ ♁} | 642p
+†948 | 0 lv Harper's Ferry ar {+ ♁} | 642p
 955 | 4.1 Millville | 634p
 959 | 6.1 Halltown | 629p
-1007 | 10.3 Charles Town {+ ♁} | 621p
+1007 | 10.3 Charles-Town {+ ♁} | 621p
 f1012 | 13.5 Aldridge | f610p
 1020 | 18.0 Summit Point {♁} | 604p
 f1027 | 22.4 Wadesville | f553p
@@ -198,14 +208,10 @@ f1034 | 26.8 Stephenson | 546p
 f1058 | 35.7 Kernstown | f526p
 f1102 | 37.6 Bartonville | f522p
 1106 | 39.3 Stephens City | f519p
-1113? | 44.? Middletown? {♁} | 511p?
+1113? | 44.? Middletown {♁} | 511p?
 f1119 | 46.0 Cedar Creek | f507p
 f1127 | 49.3 Capon Road | f502p
-1130 | 50.4 Strasburg Junction {♁} | 500p
-1135 | 51.4 ar Strasburg {+} | †450p
-[note] The row between Stephens City and Cedar Creek is mostly lost in a tear of the scan.
-
-[note] NOTE ◈ FORT GEORGE G. MEADE SERVICE. In addition to connecting motor coach service via Laurel and Jessup shown herein, direct motor coach service is operated between Camden Station, Baltimore, and Fort Meade; twenty-five round trips daily; one hour running time. Co-ordinated service via Baltimore and Annapolis R.R. and West Virginia Transportation Company.
-[note] Fort Meade rows: the arrival line is printed above the departure line; the departure is from Fort Meade to the railroad station, the arrival is at Fort Meade from the station.
-[note] NOTE.-Through Freight Service east of Keyser, W.Va., or Cumberland, Md., moves via Old Main Line (Table 6) and not via Washington, D.C. Freight Service only Keyser to Cumbo (80 miles), Cherry Run (72 miles), Martinsburg (85 miles); also Cumberland to Cumbo (67 miles), Cherry Run (59 miles) and Martinsburg (73 miles). Mileage from Chicago to points east of Cumberland should be computed via Pittsburgh and P. & L. E. Distance New Castle on B. & O. via P & L. E. to McKeesport on B. & O. is 61.6 miles, hence B. & O. distance should be figured from New Castle, west, and McKeesport east, plus 61.6 miles. Through Freights deduct passenger terminals passing Cincinnati 2.5; Washington, D.C., 2.5.
-[skipped] B&O emblems
+1130 | 50.4 Strasburg Jn. {♁} | 500p
+1135 | 51.4 Strasburg {+} | †450p
+AM | ^ ARRIVE] [LEAVE | PM
+[note] Table 7: a white strip across the scan cuts the Middletown row; its figures and miles are only half visible.
