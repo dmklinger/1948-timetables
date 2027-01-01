@@ -1,0 +1,147 @@
+format: 2
+page: bus_0741
+printed: 737
+kind: timetable
+company: National Trailways System
+text: Cannon Ball Trailways
+text: 678 Second Avenue, Durango, Colo.
+text: Mountain Standard Time
+text: Tables 6865-6866
+
+[signs]
+▲ = Ticket sales, checked baggage.
+# = Meal stop.
+‖ (printed like # with two upright strokes) = Rest stop.
+f = Flag stop.
+↷ = curved arrow pointing into the next column (see note)
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[skipped] map of Cannon Ball Trailways and connecting carriers
+
+[table 6865] Albuquerque-Cuba-Farmington-Aztec-Shiprock-Dolores
+at: 0.04 0.14 0.50 0.515
+date: 1948-05-25
+clock: Mountain
+cols: 8 - 6 | 5 - 7
+days: Dly - Dly | Dly - Dly
+note #2 = The column between 8 and 6 and the column between 5 and 7 hold runs 12 and 10 lower down. Brackets beside columns 8, 6 and 5 join times at Farmington: in column 8 from Farmington 10#25 to the Aztec time 10 00 of run 2; in column 6 from Farmington 12‖45 (run 6) to Farmington 1 15 (run 1); in column 5 from Farmington 12 20 (run 5) to Farmington 12#10 (run 4).
+note #5 = A curved arrow at Durango points from the column of run 4 (10 30) to 4 40 of run 7. A long arrow goes from Cortez 1#30 of run 10 up to the Cortez times of run 10 in the block Durango-Cortez.
+= Albuquerque, N. M.
+530p . 800 | Lv Trailways Depot {▲} Ar | ‖500p . ‖1100p
+520p . 750 | Lv Greyhound Depot {▲} Ar | ‖510p . ‖1110p
+600p . 830 | Ar Bernalillo {▲} Lv | 430p . 1030p
+605p . 835 | Lv Bernalillo {▲} Ar | 425p . 1030p
+640p . 905 | San Ysidro | 345p . 1000p
+720p . 945 | La Ventura | 305p . 920p
+#740p . #1010 | Ar Cuba {▲} Lv | 245p . 900p
+755p . 1025 | Lv Cuba {▲} Ar | #230p . #850p
+835p . 1105 | Counselors Post | 145p . 815p
+900p . 1130 | Nageezi | 125p . 750p
+910p . 1140 | Blanco Post | 115p . 740p
+915p . 1145 | Huerfano | 110p . 735p
+945p . 1220p | Bloomfield | 1240p . 705p
+955p . . | Aztec | . . 650p
+#1025p . ‖1245p | Ar Farmington {▲} Lv | 1220p . 630p
+---
+[2] . [4] | Run Numbers | [4] . [3]
+---
+940p . 100p | Lv Farmington {▲} Ar | ‖1145 . ‖600p
+f . 115p | Flora Vista | f . f
+1000p . 125p | Ar Aztec {▲} Lv | 1125 . 540p
+1005p . 135p | Lv Aztec {▲} Ar | 1120 . 530p
+f . 150p | Cedarhill, N.M. | f . f
+f . f | Bondad, Colo. | f . f
+#1100p . #230p | Ar Durango, Colo. {▲} Lv | 1030 ↷ 440p
+---
+[6A] . [9] | Run Numbers | [4] [10] [7]
+---
+120p . 500p | Lv Durango {▲} Ar | #1010 #310p #430p
+150p . 530p | Hesperus | 940 240p 405p
+220p . 600p | Mancos | 910 205p 335p
+235p . 610p | Hallarville | 855 155p 325p
+#250p . #630p | Ar Cortez, Colo. {▲} Lv | 840 140p 310p
+---
+[1] . . | Run Numbers | [4] . [2]
+---
+900 . 115p | Lv Farmington, N.M. {▲} Ar | #1210p ↑ #930p
+920 . f | Kirtland | 1150 ↑ f
+930 . f | Fruitland | 1140 ↑ f
+940 . f | Waterflow | 1130 ↑ f
+#1000 . 155p | Ar Shiprock {▲} Lv | 1100 ↑ 840p
+---
+[10] [12] . | Run Numbers | [9] . [11]
+---
+1100 840p 200p | Lv Shiprock, N.M. {▲} Ar | #1000 ↑ #740p
+1140 f f | Towaoc, Colo. | 910 ↑ f
+‖1210p #945p #300p | Ar Cortez {▲} Lv | 840 ↑ 640p
+---
+. . [11] | Run Numbers | [10] . .
+---
+1220p . 330p | Lv Cortez, Colo. {▲} Ar | #130p ↑ ‖500p
+1250p . 400p | Ar Dolores, Colo. Lv | 110p . 430p
+
+[table 6865-A] Gallup-Shiprock-Farmington-Durango
+at: 0.04 0.515 0.50 0.70
+date: 1948-05-25
+clock: Mountain
+cols: 2 4 | - -
+days: Dly Dly | Dly Dly
+= Gallup, N. Mex.
+620p 815 | Trailways Depot {▲} | ‖1230p ‖1000p
+f 900 | Tohatchi | 1150 f
+715p 925 | Drolet | 1125 900p
+f 935 | Sheepsprings | 1115 850p
+740p 950 | Newcombs | 1100 835p
+#830p #1040 | Ar Shiprock, N. Mex. {▲} Lv | 1015 745p
+---
+840p 1100 | Lv Shiprock, N. Mex. {▲} Ar | #1000 #730p
+f 1130 | Waterflow | 940 f
+f 1140 | Fruitland | 930 f
+f 1150 | Kirtland | 920 f
+#930p ‖1210p | Ar Farmington {▲} Lv | 900 640p
+---
+940p 100p | Lv Farmington {▲} Ar | #820 ‖600p
+f 115p | Flora Vista | f f
+1000p 125p | Aztec {▲} | 800 540p
+1005p 135p | Aztec, N. Mex. {▲} | 750 530p
+f 150p | Cedar Hill, Colo. | 735 515p
+f f | Bondad, Colo. | f f
+1100p 230p | Ar Durango, Colo. {▲} | 700 440p
+
+[note] MISPRINT? Table 6865-A, the first column read up (7 00 Durango to 12‖30 Gallup) is headed Dly PM, but its figures are printed light (AM) up to 11 50 and only 12‖30 bold: the head is surely meant to be AM.
+
+[table 6865-B] Durango-Farmington
+at: 0.04 0.70 0.50 0.815
+date: 1948-05-25
+clock: Mountain
+cols: 13 | 14
+days: Dly | Dly
+420p | Lv Durango, Colo. {▲} Ar | 1100
+450p | Hesperus | 1030
+455p | Fort Lewis | 1025
+505p | Breen | 1020
+515p | Kline | 1010
+520p | Marvel | 1000
+525p | Red Mesa, Colo. | 950
+550p | La Plata, N. Mex. | 915
+620p | Ar Farmington, N. Mex. {▲} Lv | 830
+
+[table 6866] Cuba-Chama
+at: 0.51 0.30 0.97 0.47
+date: 1947-09-27
+clock: Mountain
+cols: 15 | 16
+days: M | T
+M = Going to Chama Mondays, Wednesdays and Fridays.
+T = Going to Cuba Tuesdays, Thursdays and Saturdays.
+[note] Table 6866: (Three Days Service Only)
+1100 | Lv Cuba, N.M. {▲} Ar | 200p
+1115 | La Jara | 140p
+1205p | Regina | 115p
+1230p | Gallinas | 1250p
+120p | Coyote | 1210p
+140p | Youngville | f
+240p | Cebolla | 1125
+300p | Tierra-Amarillo | 1100
+310p | Park View | 1055
+330p | Ar Chama, N.M. {▲} Lv | 1030

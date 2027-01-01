@@ -1,0 +1,118 @@
+format: 2
+page: bus_0744
+printed: 740
+kind: timetable, map
+company: Crescent Stages, Inc.
+text: Tables 6882-6886
+text: National Trailways System
+
+[signs]
+▲ (small triangle before a station) = Interline ticket office.
+E = Express.
+
+[table 6882] Birmingham-Childersburg-Talladega
+at: 0.04 0.275 0.61 0.355
+date: 1947-02-08
+clock: CST
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ | AM AM PM PM
+530p 200p 1000 700 | lv Birmingham, Ala. {▲} ar | 855 1155 415p 655p
+620p 250p 1050 750 | Chelsea | 805 1105 325p 605p
+625p 255p 1055 755 | Westover {▲} | 800 1100 320p 600p
+637p 307p 1107 807 | Harpersville {▲} | 758 1048 308p 548p
+649p 320p 1120 820 | Childersburg {▲} | 745 1030 255p 535p
+715p 345p 1145 845 | Winterboro | 720 1010 230p 510p
+735p 405p 1205p 905 | ar Talladega, Ala. {▲} lv | 700 950 210p 450p
+
+[table 6883] Gadsden-Centre-Gaylesville-Cave Springs-Rome
+at: 0.04 0.355 0.61 0.46
+date: 1948-06-14
+clock: Central (CT) Gadsden to Gaylesville; Eastern (ET) from Early, Ga.
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+PM PM PM AM AM AM | ^ | AM AM PM PM PM PM
+630p 430p 200p 1100 830 . | lv Gadsden, Ala. {▲} (CT) ar | 730 1030 1250p 400p 620p .
+705p 505p 235p 1135 905 . | Leesburg | 655 955 1215p 325p 545p .
+715p 515p 245p 1145 915 645 | Centre {▲} | 645 945 1205p 315p 535p 815p
+. ↓ 300p ↓ 930 ↓ | Cedar Bluff {▲} | . ↑ 1150 ↑ 520p ↑
+. ↓ 310p ↓ 940 ↓ | Gaylesville {▲} (CT) | . ↑ 1140 ↑ 510p ↑
+. ↓ 438p ↓ 1108 ↓ | Early, Ga. (ET) | . ↑ 1212p ↑ 542p ↑
+. ↓ 440p ↓ 1110 ↓ | Coosa | . ↑ 1210p ↑ 540p ↑
+. 655p ↓ 125p ↓ 825 | Cave Springs {▲} | . 1005 ↑ 335p ↑ 835p
+. 730p 500p 200p 1130 900 | ar Rome, Ga. {▲} (ET) lv | . 930 1150 300p 520p 800p
+
+[table 6884] Gadsen-Jacksonville
+at: 0.04 0.46 0.33 0.565
+date: 1946-12-10
+cols: - - | - -
+days: Dly Dly | Dly Dly
+AM AM | ^ | AM PM
+245p 730 | lv Gadsen, Ala. {▲} ar | 915 430p
+250p 735 | Goodyear | 910 425p
+255p 740 | Glencoe | 905 420p
+300p 745 | Rock Springs | 900 415p
+305p 750 | Oak Grove | 855 410p
+308p 753 | Read's Mill | 852 407p
+317p 802 | Angel Station | 843 358p
+325p 810 | Boozer Lake Jct. | 835 350p
+330p 815 | ar Jacksonville, Ala. {▲} lv | 830 345p
+[note] MISPRINT? Table 6884: the first column on the left is headed AM but its figures (2 45 to 3 30) are printed bold, as PM.
+
+[table 6885] Anniston-Birmingham
+at: 0.33 0.46 0.61 0.565
+date: 1947-09-01
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ | AM PM PM
+230p 730 730 | lv Anniston, Ala. {▲} ar | 1159 715p 730p
+245p 745 E | lv Eastaboga ar | 1145 E 715p
+300p 800 E | lv Lincoln Jct. {▲} ar | 1130 E 700p
+306p 806 E | lv Riverside Jct. ar | 1124 E 654p
+315p 815 810 | lv Pell City {▲} ar | 1115 635p 645p
+323p 823 E | lv Cooks Springs Jct. ar | 1107 E 637p
+345p 845 835 | lv Leeds {▲} ar | 1045 E 615p
+420p 920 E | lv Irondale ar | 1010 E 540p
+430p 930 915 | ar Birmingham, Ala. {▲} lv | 1000 530p 530p
+
+[table 6886] Huntsville-Guntersville-Boaz-Gadsden-Albertville-Oneonta-Birmingham
+at: 0.04 0.565 0.61 0.805
+date: 1948-02-25
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+AM PM PM AM AM AM | ^ | AM PM PM PM AM PM
+. . 230p 1030 600 500 | lv Huntsville, Ala. {▲} ar | 1040 140p 610p 840p . .
+. . 310p 1110 640 540 | lv New Hope {▲} ar | 1000 100p 530p 800p . .
+. . 340p 1135 710 610 | lv Guntersville {▲} ar | 925 1225p 455p 725p . .
+. . 405p 1200p 735 635 | ar Albertville {▲} lv | 903 1203p 433p 703p . .
+---
+. . 420p 1250p 640 640 | lv Boaz {▲} ar | 848 1250p 648p 648p . .
+. . 433p 103p 653 653 | ar Albertville {▲} lv | 835 1200p 635p 635p . .
+---
+. . 440p 115p 820 700 | lv Albertville {▲} ar | 815 1155 430p 635p . .
+. . 450p 125p 830 710 | Horton {▲} | 805 1145 420p 625p . .
+. . 500p 135p 840 720 | Douglas {▲} | 755 1135 410p 615p . .
+. . 510p 145p 850 730 | ar Sneads X Roads {▲} lv | 745 1125 400p 605p . .
+---
+. . 900p 100p 850 500 | lv Sneads X Roads {▲} ar | 845 ↑ 400p 445p 1245 .
+. . 912p 112p 910 512 | Walnut Grove {▲} | 833 ↑ 340p 433p 1233 .
+. . 925p 125p 915 525 | Altoona {▲} | 820 ↑ 335p 420p 1220 .
+. . 1005p 205p 950 605 | Attalla {▲} | 740 ↑ 300p 340p 1140p .
+. . 1015p 215p 955 615 | Alabama City {▲} | 730 ↑ 255p 330p 1130p .
+. . 1030p 230p 1000 630 | ar Gadsden, Ala. {▲} lv | 715 ↑ 250p 315p 1115p .
+---
+1245 445p 510p 145p 845 730 | lv Sneads X Roads {▲} ar | 745 1125 500p 605p 100p 900p
+1253 453p 520p 155p 853 740 | Clarence Jct. | 735 1115 452p 555p 1252p 852p
+105 505p 535p 210p 905 755 | ar Oneonta {▲} lv | 720 1100 440p 540p 1240p 840p
+. . 540p 210p . 755 | lv Oneonta {▲} ar | 720 1100 . 540p . .
+. . 555p 225p . 810 | Inland | 706 1045 . 525p . .
+. . 601p 231p . 816 | Remlap | 700 1039 . 519p . .
+. . 609p 239p . 824 | Village Springs | 652 1031 . 511p . .
+. . 613p 243p . 828 | Palmerdale | 648 1027 . 507p . .
+. . 621p 251p . 836 | Mt. Pinson | 640 1019 . 459p . .
+. . 633p 303p . 848 | Huffman | 627 1007 . 447p . .
+. . 652p 312p . 857 | East Lake | 618 958 . 438p . .
+. . 700p 330p . 915 | ar Birmingham, Ala. {▲} lv | 600 940 . 420p . .
+
+[note] Map "Route of Crescent Stages", with connecting lines: Crescent Stages routes Nashville-Huntsville-Gadsden-Anniston-Birmingham-Rome-Montgomery-Columbus.
+[skipped] picture of a bus (Clipper)

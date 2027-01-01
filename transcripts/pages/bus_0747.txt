@@ -1,0 +1,90 @@
+format: 2
+page: bus_0747
+printed: 743
+kind: timetable, map
+company: Denver-Salt Lake-Pacific Trailways
+text: Tables 6920-6921
+text: National Trailways Bus System. America's Finest Bus Service
+
+[signs]
+# = Rest stop.
+‖ = Meal stop.
+f = Flag stop.
+▲ = Agency station.
+■ = Service operated by Unitah Stage Line.
+
+[table 6920] Denver-Craig-Salt Lake City
+at: 0.03 0.12 0.48 0.535
+date: 1948-05-25
+text: Schedule No. 50. READ DOWN, READ UP
+cols: 5 3 1 | 2 4 6
+days: Dly Dly Dly | Dly Dly Dly
+AM PM AM | ^ Run Numbers | PM AM PM
+1201 445p 845 | lv Denver, Colo. {▲} {fareslc 9.90} {faredenver .00} ar | 1130p 635 1250p
+#105 ‖555p #955 | ar Idaho Springs {▲} {fareslc 9.90} {faredenver .78} lv | 1020p 530 1140
+115 625p 1000 | lv Idaho Springs {▲} {fareslc 9.90} {faredenver .78} ar | 1015p 530 1135
+134 644p 1019 | Empire {fareslc 9.90} {faredenver 1.02} | 956p 511 1116
+148 658p 1033 | Berthoud Falls {fareslc 9.90} {faredenver 1.18} | 942p 457 1102
+f f f | Berthoud Pass {fareslc 9.90} {faredenver 1.32} | f f f
+233 743p 1118 | West Portal {fareslc 9.90} {faredenver 1.45} | 857p 412 1017
+f f f | Winter Park {fareslc 9.90} {faredenver 1.60} | f f f
+f f f | Hideaway Park {fareslc 9.90} {faredenver 1.60} | f f f
+246 756p 1131 | Fraser {▲} {fareslc 9.90} {faredenver 1.60} | 844p 359 1004
+254 804p 1139 | Tabernash {fareslc 9.90} {faredenver 1.69} | 836p 351 956
+311 821p 1156 | Granby {▲} {fareslc 9.83} {faredenver 1.94} | 819p 334 939
+f f f | Drowsy Water {fareslc 9.83} {faredenver 2.15} | f f f
+327 837p 1212p | Hot Sulphur Spgs. {▲} {fareslc 9.62} {faredenver 2.15} | 803p 318 923
+336 846p 1221p | Parshall {fareslc 9.50} {faredenver 2.27} | 754p 309 914
+356 906p ‖1241p | ar Kremmling {▲} {fareslc 9.22} {faredenver 2.55} lv | 734p 249 854
+356 916p 111p | lv Kremmling {▲} {fareslc 9.22} {faredenver 2.55} ar | ‖704p 249 844
+f f f | Columbine Lodge {fareslc 8.58} {faredenver 3.19} | f f f
+f f f | Rabbit Ears Pass {fareslc 8.53} {faredenver 3.24} | f f f
+#526 1045p 241p | ar Steamboat Springs {▲} {fareslc 8.12} {faredenver 3.25} lv | 534p 119 714
+531 1050p 250p | lv Steamboat Springs {▲} {fareslc 8.12} {faredenver 3.75} ar | #524p 119 #644
+549 1108p 308p | Milner {fareslc 7.74} {faredenver 4.03} | 506p 101 626
+600 1119p 319p | Mt. Harris {fareslc 7.57} {faredenver 4.20} | 455p 1250 615
+611 1130p 330p | Hayden {fareslc 7.40} {faredenver 4.36} | 444p 1239 604
+‖635 1154p 354p | ar Craig {▲} {fareslc 7.01} {faredenver 4.76} lv | 420p 1215 540
+705 1215 415p | lv Craig {▲} {fareslc 7.01} {faredenver 4.76} ar | #400p 1155p 517
+731 1241 441p | Lay {fareslc 6.55} {faredenver 5.21} | 335p 1130p 452
+747 1257 457p | Maybell {fareslc 6.30} {faredenver 5.49} | 320p 1115p 437
+817 127 527p | Elk Springs {fareslc 5.72} {faredenver 6.06} | 250p 1045p 407
+836 146 546p | Massadona {fareslc 5.41} {faredenver 6.36} | 232p 1029p 349
+849 159 600p | Blue Mountain | 220p 1015p 336
+854 204 604p | Pop's Place {fareslc 5.08} {faredenver 6.69} | 215p 1012p 332
+f f f | Baxter Springs | f f f
+f f f | Artesia | f f f
+905 215 615p | Wiley's Resort, Colo. {fareslc 4.93} {faredenver 6.85} | 205p 1002p 322
+930 240 640p | Jensen, Utah {fareslc 4.47} {faredenver 7.30} | 140p 937p 257
+950 300 #700p | ar Vernal {▲} {fareslc 4.14} {faredenver 7.63} lv | 120p 917p 237
+1000 310 730p | lv Vernal {▲} {fareslc 4.14} {faredenver 7.63} ar | #1247p 907p 227
+1029 338 759p | Gusher {fareslc 3.65} {faredenver 8.12} | 1218p 838p 159
+1033 341 803p | Ft. Duchesne {fareslc 3.60} {faredenver 8.17} | 1214p 834p 156
+1044 352 815p | Roosevelt {▲} {fareslc 3.44} {faredenver 8.34} | 1203p 823p 145
+1058 405 829p | Myton {fareslc 3.22} {faredenver 8.55} | 1149 809p 132
+1112 418 842p | Bridgeland {fareslc 2.99} {faredenver 8.78} | 1135 755p 120
+1127 432 857p | ar Duchesne {▲} {fareslc 2.75} {faredenver 9.02} lv | 1120 740p 105
+1137 432 902p | lv Duchesne {▲} {fareslc 2.75} {faredenver 9.02} ar | 1110 #710p 105
+1213p 506 938p | Fruitland {fareslc 2.17} {faredenver 9.60} | 1034 634p 1231
+1233p 526 958p | Soldier Springs {fareslc 1.88} {faredenver 9.89} | 1014 614p 1211
+#117p #607 1042p | ar Heber City {▲} {fareslc 1.11} {faredenver 9.90} lv | 930 530p 1130p
+150p 630 1050p | lv Heber City {▲} {fareslc 1.11} {faredenver 9.90} ar | 920 520p 1120p
+f f f | Keatley {fareslc .90} {faredenver 9.90} | f f f
+f f f | Park City Jct. {fareslc .71} {faredenver 9.90} | f f f
+310p 750 1210 | ar Salt Lake City, Utah {▲} {fareslc .00} {faredenver 9.90} lv | 800 400p 1000p
+
+[note] Table 6920, TARIFF: two columns headed OW fare, given beside each station as fareslc (one-way fare to Salt Lake City) and faredenver (from Denver).
+[note] Gilbert Neill, General Manager, 501-17th St., Denver 2, Colo.
+
+[table 6921] Rangley, Colo.-Wiley's Resort, Colo.
+at: 0.03 0.535 0.48 0.585
+date: 1948-05-25
+text: READ DOWN, READ UP
+cols: - | -
+days: Dly | Dly
+PM | ^ | AM
+400p | lv Rangley, Colo. {■} ar | 925
+440p | ar Wiley's Resort, Colo. {■} lv | 845
+
+[note] The Short, Direct Scenic Route. U. S. Highway 40 is the magic new DSLP roadway over which New Trailways buses carry passengers between Denver and Salt Lake City. Millions of Dollars have been expended to provide this direct, wide, hard-surfaced boulevard linking the capital cities of Colorado and Utah. Berthoud pass cuts thru the Continental Divide in a setting of remarkable beauty, studded with peaks towering 14,000 feet or more. Magnificent canyons, verdant valleys, sparkling trout streams, rushing mountain rivers -- all these blend into a scenic panorama unrivalled anywhere in the Rocky Mountain region.
+[skipped] map of the route; pictures (U. S. 40 Highway, Denver Mt. Parks; Berthoud Pass; Hieroglyphics Rock, Vernal, Utah; Daniels Canyon)

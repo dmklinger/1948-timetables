@@ -1,0 +1,241 @@
+format: 2
+page: bus_0714
+printed: 710
+kind: timetable
+company: Carolina Trailways
+text: All schedules shown Eastern Standard Time
+
+[signs]
+f = ? not explained
+▲ (small triangle before a station) = ? not explained
+⊕ (small ringed mark between hour and minutes, or beside a station) = ? not explained
+↓ = arrow, passes without a time (columns read down)
+↑ = arrow, passes without a time (columns read up)
+→ (hooked arrow) = the column goes on in the column to the right
+← (hooked arrow) = the column goes on in the column to the left
+CCC = Carolina Coach Co.
+VSL = Virginia Stage Lines.
+AGL = Atlantic Greyhound Lines.
+
+[note] Dashed lines mean the bus does not run in that place.
+
+[table 6730] Greensboro-Leaksville-Danville
+at: 0.04 0.075 0.51 0.23
+date: 1948-06-21
+clock: Eastern Standard
+cols: 899 895 883 881 893 879 877 889 891 | 896 890 878 880 894 882 893
+days: Dly Dly Dly Dly ExS Dly Dly Dly ExS | Dly Dly Dly Dly ExS Dly Dly
+. . 615p 415p . 1215p 815 . . | lv Greensboro {▲} ar | . 1040 200p 610p . 945p .
+. . 643p 443p . 1243p 843 . . | Summerfield | . 1025 145p 555p . 930p .
+. . 715p 515p . 115p 915 . . | ar Madison {▲} lv | . 945 105p 515p . 850p .
+. . 720p 515p . 122p 915 . . | lv Madison {▲} ar | . 945 105p 515p . 845p .
+. . 726p 520p . 126p 920 . . | Mayodan {▲} | . 940 100p 510p . 841p .
+. . 738p 532p . 138p 932 . . | Stoneville {▲} | . 928 1248p 458p . 830p .
+. . 755p 550p . 155p 950 . . | ar Leaksville {▲} lv | . 910 1230p 440p . 815p .
+1040p 1030p 800p . 230p 200p 955 655 630 | lv Leaksville {▲} ar | 120 910 . 440p 520p 815p 1040p
+1045p 1035p 805p . 235p 205p 957 700 637 | Spray | 115 905 . 438p 515p 810p 1035p
+1055p 1040p 812p . 245p 212p 1004 710 650 | ar Draper {▲} lv | 110 900 . 430p 510p 805p 1030p
+1055p 1040p 812p . 245p 212p 1004 710 650 | lv Draper {▲} ar | 110 900 . 430p 510p 805p 1030p
+1115p 1100p 830p . 305p 230p 1021 730 710 | Mayfield, N.C. | 1250 841 . 411p 450p 745p 1011p
+1135p 1130p 850p . 330p 250p 1040 750 740 | Schoolfield, Va. | 1220 820 . 350p 420p 725p 950p
+1145p 1140p 900p . 340p 300p 1050 800 750 | ar Danville, Va. {▲} lv | 1210 810 . 340p 410p 715p 940p
+
+[table 6731] Raleigh-Martinsville-Roanoke
+at: 0.51 0.075 0.965 0.27
+date: 1948-06-21
+clock: Eastern Standard
+cols: 37 31/855 19 21/853 9/851 | 32/852 14 42/854 26 40/856
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+[note] MISPRINT? No. 40/856 (read up) at Raleigh: 12 01 printed light (AM) after Try Me Station 11 35 AM, meant 12 01 PM.
+415p 400p 1015 1000 430 | lv Raleigh, N.C. (CCC) {▲} ar | 200p 220p 705p 645p 1201
+430p ↓ 1030 ↓ ↓ | Cary {▲} | ↑ 205p ↑ 625p ↑
+↓ 417p ↓ 1017 447 | Try Me Station | 143p ↑ 648p ↑ 1135
+↓ 445p ↓ 1045 510 | Durham {▲} | 115p ↑ 620p ↑ 1120
+505p ↓ 1105 ↓ 530 | Chapel Hill {▲} | ↑ 130p ↑ 550p ↑
+↓ 513p ↓ 1113 600 | Hillsboro {▲} | 1243p 103p 548p ↑ 1048
+↓ 533p ↓ 1133 623 | Mebane {▲} | 1222p 1242p 527p ↑ 1027
+545p 550p 1145 1150 645 | Graham {▲} | 1205p 1225p 510p 510p 1010
+555p 600p 1155 1201p 655 | ar Burlington {▲} lv | 1201p 1220p 505p 505p ⊕1005
+→ 600p → 1201p ⊕655 | lv Burlington {▲} ar | 1145 ← 500p ← 1000
+. 615p . 1215p 710 | Ossipee | 1130 . 445p . 945
+. 630p . ↓ 725 | Brincefield Store | 1115 . ↑ . 930
+. 655p . 1255p 750 | Reidsville {▲} | 1050 . 405p . 905
+. 725p . 125p 815 | ar Leaksville, N.C. {▲} lv | 1020 . 335p . 835
+. 725p . 125p 815 | lv Leaksville, N.C. {▲} ar | 1020 . 335p . 835
+. 743p . 143p 833 | Ridgeway, Va. | 1002 . 317p . 817
+. 800p . 200p 850 | ar Martinsville (CCC) {▲} lv | ⊕945 . ⊕300p . ⊕800
+. ⊕820p . ⊕220p ⊕900 | lv Martinsville (AGL) {▲} ar | 932 . 252p . 742
+. 907p . 307p 947 | Rocky Mount {▲} | 845 . 205p . 650
+. 957p . 357p 1037 | ar Roanoke, Va. (AGL) lv | 755 . 115p . 600
+
+[table 6732] Burlington-Leaksville-Danville
+at: 0.04 0.23 0.28 0.37
+date: 1948-01-15
+clock: Eastern Standard
+cols: - - - | - -
+days: Dly Dly Dly | Dly Dly
+600p 1201p 655 | lv Burlington {▲} ar | 1145 1030p
+615p 1215p 710 | Ossipee | 1130 1015p
+655p 1255p 750 | Reidsville {▲} | 1050 935p
+⊕725p ⊕125p ⊕815 | ar Leaksville {▲} lv | 1020 905p
+800p 200p 955 | lv Leaksville {▲} ar | ⊕910 ⊕815p
+812p 212p 1004 | Draper, N.C. {▲} | 900 805p
+850p 250p 1040 | Schoolfield, Va. | 820 725p
+900p 300p 1050 | ar Danville, Va. {▲} lv | 810 715p
+
+[table 6732A] Greensboro-Martinsville-Roanoke
+at: 0.275 0.23 0.51 0.37
+date: 1948-06-21
+clock: Eastern Standard
+cols: - - | - -
+days: Dly Dly | Dly Dly
+615p 1215p | lv Greensboro CCC {▲} ar | 610p 950p
+643p 1243p | Summerfield | 555p 935p
+720p 115p | ar Madison {▲} {⊕} (CCC) lv | 515p 855p
+⊕722p ⊕122p | lv Madison {▲} (AGL) ar | 341p 846p
+726p 126p | Mayodan {▲} | 337p 842p
+736p 136p | Stoneville {▲} | 327p 832p
+753p 153p | Ridgeway, Va. | 310p 815p
+808p 208p | ar Martinsville, Va. {▲} lv | 255p 800p
+820p 220p | lv Martinsville, Va. {▲} ar | 245p 750p
+910p 310p | Rocky Mount {▲} | 155p 655p
+1005p 405p | ar Roanoke, Va. {▲} lv | 100p 600p
+
+[table 6733] Danville-Roxboro-Oxford-Henderson
+at: 0.04 0.37 0.51 0.515
+date: 1948-01-15
+clock: Eastern Standard
+cols: 872/861 870 868 | 864 871 873/869
+days: Dly Dly Dly | Dly Dly Dly
+315p 1120 . | lv Danville, Va. {▲} (CCC) ar | 1150 330p 710p
+335p 1140 . | Milton {▲} | 1123 310p 650p
+346p 1151 . | Semora {▲} | 1116 259p 640p
+358p 1203p . | Concord Church | f 247p 630p
+410p 1215p . | ar Roxboro {▲} lv | ⊕1055 235p ⊕620p
+⊕420p . 730 | lv Roxboro {▲} ar | 925 . 610p
+435p . 745 | Surl {▲} | 910 . 556p
+455p . 805 | Berea {▲} | 850 . 538p
+515p . 825 | ar Oxford {▲} {⊕} (CCC) lv | 830 . 520p
+557p . 830 | lv Oxford {▲} {⊕} (AGL) ar | 752 . 452p
+619p . 852 | ar Henderson, N.C. {▲} (AGL) lv | 730 . 430p
+
+[table 6734] Burlington-Roxboro-Oxford-Virgilina (With Connections to and from Henderson, N.C.)
+at: 0.51 0.27 0.965 0.50
+date: 1948-01-15
+clock: Eastern Standard
+cols: 861/863 868 | 864/860 869
+days: Dly Dly | Dly Dly
+note 861/863,864/860 = Numbers 861 and 863 (down), 864 and 860 (up) head one column.
+1030 . | lv Charlotte, N.C. {▲} (CCC) ar | 210p .
+1210p . | Salisbury {▲} | 100p .
+215p . | Greensboro {▲} | 1115 .
+305p . | ar Burlington {▲} {⊕} lv | 1035 .
+310p . | lv Burlington {▲} {⊕} ar | 1035 .
+315p . | Graham {▲} | 1027 .
+320p . | Haw River | 1022 .
+327p . | Longs Chapel | 1015 .
+344p . | Carr | 958 .
+350p . | Prospect Hill {▲} | 952 .
+402p . | Bushy Fork | 940 .
+420p . | ar Roxboro {▲} lv | 925 .
+420p 730 | lv Roxboro {▲} (CCC) ar | 925 610p
+435p 745 | Surl {▲} | 910 556p
+455p 805 | Berea {▲} | 850 538p
+515p 825 | ar Oxford {▲} {⊕} (CCC) lv | 830 520p
+557p 830 | lv Oxford {▲} {⊕} (AGL) ar | 752 452p
+619p 852 | ar Henderson, N.C. {▲} (AGL) lv | 730 430p
+⊕640p . | lv Roxboro {▲} {Z} (CCC) ar | ⊕725 .
+650p . | Ramsey's Station {Z} | 716 .
+700p . | Gentry's Store {Z} | 708 .
+710p . | ar Virgilina, N.C. {▲} {Z} (CCC) lv | 700 .
+[signs]
+Z = Intrastate only.
+
+[table 6735B] Oxford-Roxboro-Lynchburg
+at: 0.51 0.495 0.965 0.665
+date: 1948-01-15
+clock: Eastern Standard
+cols: - - | - -
+days: Dly Dly | Dly Dly
+520p 830 | lv Oxford, N.C. (CCC) ar | 825 515p
+538p 850 | Berea | 805 455p
+556p 910 | Surl | 745 435p
+610p 925 | ar Roxboro {⊕} (CCC) lv | 730 420p
+610p 935 | lv Roxboro {⊕} (VSL) ar | 725 410p
+f 948 | Gentry's Store, N.C. | 714 357p
+f 1000 | Woody's Store, Va. | 703 346p
+f 1010 | Cluster Springs School | 654 335p
+649p 1020 | ar South Boston lv | 645 325p
+649p 1023 | lv South Boston ar | 645 322p
+657p 1032 | Halifax | 635 313p
+f 1049 | Rosa | 621 255p
+f 1058 | Volens | 611 245p
+738p 1113 | Brookneal | 555 229p
+f 1123 | Naruna | 545 219p
+f 1133 | Gladys | 535 209p
+f 1141 | Winfall | 529 201p
+f 1150 | Rustburg | 521 152p
+830p 1210p | ar Lynchburg, Va. (VSL) lv | 500 130p
+
+[table 6734A] Raleigh-Durham-Lynchburg
+at: 0.04 0.51 0.51 0.66
+date: 1948-05-15
+clock: Eastern Standard
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+. . T . . | ^ | . . . T .
+515p 315p 1230p 800 430 | lv Raleigh, N.C. {▲} (CCC) ar | 930 200p 520p 1000p 150
+525p ↓ 1250p ↓ ↓ | Cary {▲} | 910 ↑ ↑ 940p ↑
+545p ↓ 100p ↓ ↓ | Morrisville {▲} | 900 ↑ ↑ 930p ↑
+615p 350p 130p 835 510 | ar Durham {▲} (CCC) lv | ⊕830 ⊕120p ⊕445p 900p ⊕115
+⊕615p ⊕400p 130p 845 ⊕600 | lv Durham {▲} (VSL) ar | 815 115p 430p 850p 1150p
+f f f f f | Bahama Road | f f f f f
+647p 422p 155p 910 622 | Rougemont Road {▲} | 748 1250p 405p 758p 1128p
+656p 430p 204p 919 630 | Helena Road {▲} | 740 1241p 356p 752p 1122p
+715p 445p 220p 935 645 | ar Roxboro, N.C. {▲} lv | 725 1225p 340p 747p 1107p
+715p 445p 220p 935 645 | lv Roxboro, N.C. {▲} ar | 725 1225p 340p 747p 1107p
+754p 535p 308p 1020 735 | South Boston, Va. {▲} | 645 1137 255p 710p 1030p
+802p 545p 317p 1032 745 | Halifax {▲} | 635 1128 243p 658p 1018p
+843p 625p 348p 1113 855 | Brookneal {▲} | 555 1044 159p 613p 933p
+940p 720p 500p 1210p 925 | ar Lynchburg, Va (VSL) {▲} lv | 500 945 100p 515p 835p
+[signs]
+T = Thru bus. No change.
+
+[table 6735] Danville-Roxboro-Durham-Raleigh
+at: 0.04 0.67 0.755 0.815
+date: 1948-05-01
+clock: Eastern Standard
+cols: - - - - - - - - - | - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #4,#12 = Via Hillsboro (printed down the column; #4 read down, #12 read up)
+. . 545p 400p 315p 1120 915 805 . | lv Danville, Va. (CCC) (VSL) ar | 740 1150 1155 . 330p 500p 710p . 1145p
+. . 608p - 335p 1140 ↓ 828 . | Milton, N.C. | 718 1123 - . 310p ↑ 648p . 1118p
+. . 616p - 346p 1151 ↓ 836 . | Semora | 711 1116 - . 259p ↑ 641p . 1111p
+. . 640p - 410p 1215p 1030 855 . | ar Roxboro (CCC) (VSL) lv | 650 ⊕1055 - . ⊕235p 345p ⊕620p . 1050p
+1105p 747p 640p - ⊕410p ⊕1225p 1030 855 725 | lv Roxboro ar | 615 935 - 220p 235p 345p 610p 720p 1050p
+1120p 752p 656p - 426p 1241p 1045 910 740 | Helena Road | 600 919 - 204p 219p 330p 551p 704p 1034p
+1127p 758p 705p - 435p 1250p 1053 918 748 | Rougemont Road | 552 910 - 155p 210p 322p 542p 655p 1025p
+f f f - f f f f f | Bahama Road | f f - f f f f f f
+1150p 850p 730p 605p 500p 115p 1120 945 815 | ar Durham (VSL) lv | ⊕530 ⊕845 ⊕1000 130p ⊕145p ⊕300p ⊕510p ⊕630p ⊕1000p
+⊕1155p 900p ⊕830p ⊕615p ⊕520p ⊕130p ⊕1220p ⊕1020 ⊕830 | lv Durham (CCC) ar | 510 830 945 130p 135p 300p 500p 615p 920p
+↓ 930p ↓ ↓ ↓ 200p ↓ ↓ 900 | Morrisville | ↑ 800 ↑ 100p ↑ 230p 430p 545p ↑
+↓ 940p ↓ ↓ ↓ 210p ↓ ↓ 910 | Cary | ↑ 750 ↑ 1250p ↑ 220p 420p 535p ↑
+1235 1000p 915p 700p 600p 230p 105p 1105 930 | ar Raleigh, N.C. (CCC) lv | 430 730 900 1230p 100p 200p 400p 515p 845p
+
+[table 6735C] Burlington-Thomasville
+at: 0.755 0.665 0.965 0.815
+date: 1948-01-01
+clock: Eastern Standard
+cols: 83 | 82
+days: Sat. | Sat.
+200p | lv Burlington, N.C. {▲} ar | 1045
+210p | Alamance | 1035
+227p | Holt Station | 1018
+240p | Julian | 1005
+247p | Climax | 958
+313p | Fairfield | 932
+317p | Allen Jay | 928
+325p | High Point {▲} | 920
+332p | Archdale | 913
+335p | Trinity | 910
+345p | ar Thomasville, N.C. {▲} lv | 900
