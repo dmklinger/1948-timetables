@@ -92,6 +92,7 @@ def load(n,P=None):
                         if m[2]: c['housed']=f"{m[1].split(',')[0]} ({m[2]})"
                 if x.get('mode') in('bus','ferry') and not c.get('by'): c['by']=x['mode']
                 if x.get('mode')=='ship': c['by']='ferry'      # the site has one word for what goes on water, till the ships get their own (Step 2)
+            if x.get('mode')=='bus' and host is not None and host.get('mode') not in('bus','ship') and host.get('number'): x['beside']=host['number']      # the train in whose column it is printed: coaches.py ties it to that one
             x['_i']=i; x['_host']=w if type(w) is int and w!=i else None; new[i]=x; out.append(x)
         keep=[]
         for x in out:

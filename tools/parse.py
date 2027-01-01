@@ -661,6 +661,14 @@ def page(name,far=Far()):
         if any(re.search(r'(?i)\bdaily,? (?:except|unless)(?: as| where)?(?: otherwise)? (?:noted|shown|indicated|specified)',v or '') for v in [t.get('title'),*(h['text'] for h in t['head']),*(a['text'] for a in t['about']),*(h['text'] for h in P['head'])]):
             for x in b['trips']:
                 if x['days'] is None: x['days']='daily'; x['days_from']='table'
+    for t in T:      # Williams 7:05 PM, Grand Canyon 9:05 | Grand Canyon 8:00 AM, Williams 10:00: in the column of a train that is the bus it leaves with and the one it waits for, and not one that turns round
+        for x in t['trips'][:]:
+            if x.get('mode')!='bus' or 'meets' not in x: continue
+            out=[]
+            for g in x['segments']:
+                w=[plain_town(q['stop']) for q in g]; cut=next((i for i in range(1,len(w)) if w[i]==w[i-1] and i+1<len(w) and w[i+1] in w[:i-1]),None)
+                out.append(g[:cut]); cut and t['trips'].append(dict(x,segments=[g[cut:]]))
+            x['segments']=out
     doc=dict(mode='train' if book=='rail' else 'bus',guide='Official Guide of the Railways' if book=='rail' else 'Official Motor Coach Guide',issue='1948-04' if book=='rail' else '1948-07',pdf_page=int(name.split('_')[1]),**({'later':True} if any(re.search(r'(?i)for prior schedules?,? see page',h['text']) for h in P['head']) else {}),sideways=False,masthead=' / '.join(headed(P,'company')),source='baseline',kinds=headed(P,'kind'),**said_of_clock(P),tables=[t for t in T if t['trips']])
     have=Counter((t['line'],r['line'],c['raw']) for t in P['tables'] for r in t['rows'] if r['type'] in('stop','trip') for j,c in enumerate(r.get('cells',[])) if c['t']=='time' and not(r['type']=='trip' and j==0) for _ in range(1+len(c.get('also',())))); got=Counter((P['tables'][int(t['id'].rsplit('_',1)[1])]['line'],q['line'],q['printed']) for t in T for x in t['trips'] if not x.get('every') for s in x['segments'] for q in s if not q.get('again') and not q.get('joint'))
     return doc,have-got,got-have

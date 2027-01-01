@@ -178,6 +178,20 @@ def apart(keep,A,key,kk,miles,path):
         b=stops(y)
         if len(b)<2 or not y.get('worded') and (not b[0][1][2] or not b[-1][1][2] or miles(b[0][1][2],b[-1][1][2])>40): continue      # also one that stands in the table itself: from the ferry station into the city
         for c in (b[0],b[-1]):
-            for x in meet.get((y['op'],*at(c)),()) or (next((l for d in range(5,181,5) if (l:=meet.get((y['op'],at(c)[0],(at(c)[1]-d)%D)))),()) if c is b[0] and c[2]&4096 else ()):      # a time that is not printed: the last train before it
+            way_=lambda x:y.get('worded') or (lambda s_:len(s_)>1 and s_[0]==town(b[0]) and s_[1]==town(b[-1]))([t for t in dict.fromkeys(town(z) for z in stops(x)) if t in(town(b[0]),town(b[-1]))])      # it goes the same way: not the local that comes in as the bus does
+            for x in [x for x in meet.get((y['op'],*at(c)),()) if way_(x)] or (next((l for d in range(5,181,5) if (l:=meet.get((y['op'],at(c)[0],(at(c)[1]-d)%D)))),()) if c is b[0] and c[2]&4096 else ()):      # a time that is not printed: the last train before it
                 if town(b[0]) in {town(z) for z in stops(x)} and town(b[-1]) in {town(z) for z in stops(x)} and not any(z is y for z in x.get('coaches',())): x.setdefault('coaches',[]).append(y); st['printed beside its train']+=1
+    # printed in the column of a train, with its number over it: that train, in every table it has, when it is where the bus sets out, or where the bus comes in, within four hours
+    by_no=defaultdict(list); digits=lambda n:set(re.findall(r'\d+',re.sub('@.*','',n or '')))
+    for x in trains:
+        if x['m']=='train':
+            for n in digits(x['no']): by_no[x['op'],n].append(x)
+    for y in keep:
+        if y['m']!='bus' or not isinstance(y.get('col'),tuple) or len(y['col'])<3: continue
+        b=stops(y); hit=0
+        if len(b)<2: continue
+        for x in {id(x):x for n in digits(y['col'][2]) for x in by_no.get((y['op'],n),())}.values():
+            if any(z is y for z in x.get('coaches',())): hit=1; continue
+            if any(town(c)==town(b[0]) and -5<=(b[0][0]-c[0]+D//2)%D-D//2<=240 or town(c)==town(b[-1]) and -5<=(c[0]-b[-1][0]+D//2)%D-D//2<=240 for c in stops(x)): x.setdefault('coaches',[]).append(y); hit=1; st['printed in the column of its train']+=1
+        st['its train found' if hit else 'its train not found']+=1
     print('buses in the tables of trains',dict(st),'tables',len(firms)); return firms

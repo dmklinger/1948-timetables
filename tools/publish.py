@@ -522,7 +522,7 @@ def one(p):
             if conf=='high' and un>.25*n: conf='medium'
             if mode=='air' and conf=='high': conf='medium'
             if x['days'] is None and conf=='high' and mode=='bus': conf='medium'
-            y=dict(number=x['number'],days=x['days'],days_printed=x['days_printed'],direction=x['direction'],confidence=conf,column=x.get('column'),**{k:x[k] for k in('train_name','twice','line') if x.get(k)},segments=seg)
+            y=dict(number=x['number'],days=x['days'],days_printed=x['days_printed'],direction=x['direction'],confidence=conf,column=x.get('column'),**{k:x[k] for k in('train_name','twice','line','beside') if x.get(k)},segments=seg)
             f=[c for c in x.get('flag_stops_untimed',[]) if c['stop'] in res]
             if f: y['flag_stops_untimed']=[dict(stop=res[c['stop']][0],state=res[c['stop']][1]) for c in f]
             T.append(y); st[conf]+=1; st['stops']+=n; st['stops_resolved']+=n-un

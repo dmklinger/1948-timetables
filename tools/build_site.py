@@ -937,7 +937,7 @@ def one_(f):
             if t['mode']=='train': st['a city above or below the rest']+=cities(J,at,segs); st['past a side trip']+=sidetrips(J)
             for j_,q in enumerate(J):
                 if len({c[1][:2] if isinstance(c[1],tuple) else c[1] for c in q})<2: st['single']+=1; continue
-                no=JN[j_] if t['mode']=='bus' else x['number']; no=re.sub(r'\b(\w+)-\1\b',r'\1',no) if no else None; T.extend([no if no and len(no)<16 and re.search(r'\w',no) else None,x['days'],x['confidence'],o_,x.get('train_name'),x.get('column') and (x['column'],x['direction'])] for o_ in(aside(q,t['operator']) if t['mode']=='train' else [q]))
+                no=JN[j_] if t['mode']=='bus' else x['number']; no=re.sub(r'\b(\w+)-\1\b',r'\1',no) if no else None; T.extend([no if no and len(no)<16 and re.search(r'\w',no) else None,x['days'],x['confidence'],o_,x.get('train_name'),(x['column'],x['direction'],x['beside']) if x.get('beside') and x.get('column') is not None else x.get('column') and (x['column'],x['direction'])] for o_ in(aside(q,t['operator']) if t['mode']=='train' else [q]))
         if t['mode']=='train':      # the same where the column was read as two trips of one number
             by=defaultdict(list)
             for r in T: by[r[0]].append(r)
