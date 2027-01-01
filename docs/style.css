@@ -293,6 +293,8 @@ h1 .mode{font-size:13px;line-height:20px;border-radius:10px;padding:0 8px;vertic
 .index .down i::after{bottom:-5px;border-bottom:0;border-top:7px solid var(--ink)}
 .index a[href]:hover span{text-decoration:underline;text-underline-offset:2px}
 .index a:hover i{border-left-width:5px}
+.index .own{cursor:default}.index.right .own span{left:11px;right:-4px}.index .own span{font-weight:700}.index .own i,.index .own:hover i{border-left-width:6px}
+.strokes{list-style:none;margin:6px 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px}.strokes svg{vertical-align:middle}
 /* the lines of an operator, one system from top to bottom, with the timetables as brackets beside them */
 .plan{margin:14px 0 22px;overflow-x:auto}
 .plan>div{position:relative}

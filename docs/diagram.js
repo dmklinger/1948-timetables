@@ -7,6 +7,7 @@ import { lettered } from './letters.js?v=54dc5309';
 
 const STOPS = 184, TABLE = 510;      // the room that the list of stops needs on a phone, and on a wide screen
 const GAP = 20, LEFT = 9;      // between two columns of the lines, and before the first
+const FERRY = '#5bb4e5';        // light blue, for a ferry is no railroad's
 const FEW = 24;                // a drawing with more stops than this shows the main ones first
 const UNLISTED = ' <abbr title="The guide has no list of the cars of this train">?</abbr>';
 
@@ -42,7 +43,7 @@ function paint(d3, el, web, part) {
     if (aside(l)) return `${{ bus: 'Bus', ferry: 'Ferry', steamer: 'Steamer', connection: 'Connection' }[aside(l)]} from ${l.from ? name(l.from) : label(l.nodes[0])} to ${l.to ? name(l.to) : label(l.nodes.at(-1))}`; const [a, b] = ends(l); if (!bus && theirs(l) && (l.from || l.to)) return l.from ? `On from ${name(l.from)} to ${label(b)}` : `From ${label(a)} to ${name(l.to)}`;
     return l.from && l.to ? `${name(l.from)} to ${name(l.to)} by way of ${name(l.nodes[l.nodes.length >> 1])}` : l.from ? bus ? `Change at ${name(l.from)} for ${label(b)}` : `Splits off at ${name(l.from)} for ${label(b)}` : l.to ? `From ${label(a)}, ${bus ? 'connects' : 'joins'} at ${name(l.to)}` : `${label(a)} to ${label(b)}`;
   };
-  const whose = ([a, b]) => a.lane === b.lane || b.lane.from !== a ? a.firm : b.firm, tone = e => ink(whose(e)), main_ = new Set(bus ? lanes[0].nodes : web.stem), thick = (a, b) => main_.has(a) && main_.has(b) && !b.by;
+  const whose = ([a, b]) => a.lane === b.lane || b.lane.from !== a ? a.firm : b.firm, wet = by => by === 'ferry' || by === 'steamer', tone = e => wet(e[2]) ? FERRY : ink(whose(e)), thick = ([a, b, off]) => !off && !other(a, b) && !(bus && hop(a, b).lane.beyond), mine = new Set(lanes.flatMap(l => d3.pairs(strip(l)).filter(([a, b]) => thick([a, b, b.lane === l ? b.by : l.by])).flat()));
 
   /* the frame: what to follow, how much to show, and the companies, the one with the longest way first */
   const root = d3.select(el).html(''), bar = root.append('div').attr('class', 'bar'); let way = -1, again = false, full = main.size === own.length, whole = !part || own.length === nodes.length;
@@ -56,8 +57,11 @@ function paint(d3, el, web, part) {
   if (firms.length > 1) keyLight(root.append('div').html(firmKey(firms)).node(), only);
   const box = root.append('div').attr('class', 'sheet'), index = box.append('nav').attr('class', 'index').attr('aria-label', 'Timetables of this train'), svg = box.append('svg').attr('aria-hidden', 'true'), table = box.append('table'), says = box.append('b').attr('class', 'as').attr('aria-hidden', 'true').text('Runs as'), parts = box.append('nav').attr('class', 'index right').attr('aria-label', 'What it runs as'), rest = root.append('div');
   table.append('thead').html('<tr><th scope="col">Stop</th><th scope="col" class="tm">Arrives</th><th scope="col" class="tm">Departs</th><th scope="col" class="el">Elapsed</th></tr>'); const body = table.append('tbody');
-  const dotted = ([a, b, off]) => bus ? hop(a, b).lane.beyond : off || !!other(a, b);
-  const says_ = [lanes.some(l => l.others?.length) && 'its cars run in another train, named beside the line', (web.nodes.some(q => q.by) || lanes.some(l => l.by)) && 'passengers went by ferry, bus or another train'].filter(Boolean); if (!bus && says_.length) root.append('p').attr('class', 'sub').text(`Dotted where ${says_.join(', or ')}.`);
+  const way_ = ([, , off]) => off, dotted = e => !!way_(e) || bus && hop(e[0], e[1]).lane.beyond && !net.isTrain(net.tripOf[e[1].c]);      // what is not the train or the bus itself: a ferry, a bus from a train, the way to another bus
+  // the key: only what goes by ferry or bus is dotted, every train is a full line, that of this page the thick one
+  const kinds = new Set(lanes.flatMap(l => [...l.nodes.map(q => q.by), l.by]).filter(Boolean)), more_ = lanes.some(l => l.others?.length), stroke = (w, ink, dots) => `<svg width="34" height="10" aria-hidden="true"><path d="M3 5H31" fill="none" stroke="${ink}" stroke-width="${w}"${dots ? ' stroke-dasharray=".1 7" stroke-linecap="round"' : ''}/></svg>`;
+  const key = [more_ && [stroke(6, '#000'), bus ? 'This bus' : 'This train'], more_ && [stroke(2.5, '#000'), bus ? 'The train it meets' : 'Goes on as, or has through cars of'], kinds.has('ferry') && [stroke(4, FERRY, true), 'Ferry'], kinds.has('steamer') && [stroke(4, FERRY, true), 'Steamer'], kinds.has('bus') && [stroke(4, '#000', true), bus ? 'Change here' : 'Connecting bus'], kinds.has('connection') && [stroke(4, '#000', true), 'Another train or the subway']].filter(Boolean);
+  if (key.length) root.insert('ul', '.sheet').attr('class', 'strokes').attr('aria-label', 'Key').html(key.map(([a, b]) => `<li>${a} ${b}</li>`).join(''));
   if (lanes.some(l => l.go?.some(g => !g[2]))) root.append('p').attr('class', 'sub').html(`${UNLISTED} The guide has no list of the cars of this train: only its timetable shows that they go through.`);
   if (bus && forked) root.append('p').attr('class', 'sub').text('A dashed line is a timed transfer to another bus. The guide does not say whether the bus waited for it.');
 
@@ -81,9 +85,9 @@ function paint(d3, el, web, part) {
     const at = new Map(); rows.each(function (r) { if (r.q && !r.more) at.set(r.q, middle(r, this)); });
     const edges = [], put = (a, b, off) => { if (at.has(a) && at.has(b)) edges.push([a, b, off]); }, free = [];
     for (const l of lanes) {
-      const v = l.nodes.filter(q => shown.has(q)), ys = [...v, l.from, l.to].filter(q => at.has(q)).map(q => at.get(q)); if (!v.length) { if (!l.nodes.length) put(l.from, l.to, true); continue; }
+      const v = l.nodes.filter(q => shown.has(q)), ys = [...v, l.from, l.to].filter(q => at.has(q)).map(q => at.get(q)); if (!v.length) { if (!l.nodes.length) put(l.from, l.to, l.by || 'bus'); continue; }
       const top = Math.min(...ys), foot = Math.max(...ys); l.col = l === lanes[0] ? 0 : 1; while ((free[l.col] || []).some(([a, b]) => top < b && foot > a)) l.col++; (free[l.col] ||= []).push([top, foot]);
-      if (l.from) put(l.from, v[0], !!v[0].by); d3.pairs(v).forEach(([a, b]) => put(a, b, !!b.by)); if (l.to) put(v.at(-1), l.to, !!l.by);
+      if (l.from) put(l.from, v[0], v[0].by); d3.pairs(v).forEach(([a, b]) => put(a, b, b.by)); if (l.to) put(v.at(-1), l.to, l.by);
     }
     const cols = Math.max(0, ...lanes.map(l => l.col || 0)), wide = LEFT * 2 + cols * GAP, x = q => LEFT + q.lane.col * GAP; const put_ = () => { table.style('margin-left', room + wide + more + 8 + 'px'); svg.style('left', room + 'px'); for (const s of [says, parts]) s.style('left', room + wide + 4 + 'px'); };
     room = more = 0; put_(); for (let k = 0; k < 9; k++) { const m = Math.max(more, as(wide + 8)), r = Math.max(room, beside(wide + 8 + m)); if (m === more && r === room) break; more = m; room = r; put_(); }      // names wrap in the room that is left and move the stops, so that the brackets are drawn anew until nothing moves: the room only grows, or it would go back and forth
@@ -95,8 +99,8 @@ function paint(d3, el, web, part) {
       return xb > xa ? `M${xa},${ya}${bend(xa, ya, xb, ya + h)}V${yb}` : `M${xa},${ya}V${yb - h}${bend(xa, yb - h, xb, yb)}`;      // the branch keeps to its own column
     };
     const stub = ({ lane: { nodes: [a, b], to, by } }) => !bus && (b ? dotted([a, b, b.by]) : !!to && dotted([a, to, by])), heads = []; rows.each(function (r) { if (r.head && !r.again && r.lane.nodes.some(q => shown.has(q))) this.querySelectorAll('div:not(.on) > .tag:first-child').forEach((t, i) => { const o = t.getBoundingClientRect(); heads.push({ lane: r.lane, first: !i, name: t.textContent, ink: t.style.backgroundColor, y: o.top + o.height / 2 - table.node().getBoundingClientRect().top }); }); });
-    svg.selectAll('line').data(heads.filter(h => h.first && !h.lane.from)).join('line').attr('x1', x).attr('x2', x).attr('y1', h => h.y).attr('y2', h => y.get(h.lane.nodes.find(q => shown.has(q)))[0]).attr('stroke', h => ink(h.lane.nodes[0].firm)).attr('stroke-width', h => main_.has(h.lane.nodes[0]) ? 5 : 3).attr('stroke-dasharray', h => stub(h) ? '.1 7' : null).attr('stroke-linecap', h => stub(h) ? 'round' : null);
-    const line = svg.selectAll('path').data(edges).join('path').attr('d', path).attr('fill', 'none').attr('stroke-dasharray', e => bus && e[0].lane !== e[1].lane ? '5 4' : dotted(e) ? '.1 7' : null).attr('stroke-linecap', e => !(bus && e[0].lane !== e[1].lane) && dotted(e) ? 'round' : null).attr('stroke', tone).attr('stroke-width', ([a, b]) => thick(a, b) ? 5 : 3);
+    svg.selectAll('line').data(heads.filter(h => h.first && !h.lane.from)).join('line').attr('x1', x).attr('x2', x).attr('y1', h => h.y).attr('y2', h => y.get(h.lane.nodes.find(q => shown.has(q)))[0]).attr('stroke', h => ink(h.lane.nodes[0].firm)).attr('stroke-width', h => mine.has(h.lane.nodes[0]) ? 6 : 2.5).attr('stroke-dasharray', h => stub(h) ? '.1 7' : null).attr('stroke-linecap', h => stub(h) ? 'round' : null);
+    const line = svg.selectAll('path').data(edges).join('path').attr('d', path).attr('fill', 'none').attr('stroke-dasharray', e => bus && e[0].lane !== e[1].lane ? '5 4' : dotted(e) ? '.1 7' : null).attr('stroke-linecap', e => !(bus && e[0].lane !== e[1].lane) && dotted(e) ? 'round' : null).attr('stroke', tone).attr('stroke-width', e => thick(e) ? 6 : dotted(e) ? 4 : 2.5);
     const meets = r => !r.more && joint.has(r.q), dot = svg.selectAll('circle.stop').data(dots).join('circle').attr('class', 'stop').attr('cx', r => x(r.q)).attr('cy', r => y.get(r).at(0)).attr('r', r => meets(r) ? 5.5 : 4).attr('fill', r => meets(r) ? '#fff' : ink(r.q.firm)).attr('stroke', '#000').attr('stroke-width', r => meets(r) ? 2 : 0).raise();
     svg.selectAll('g').data(heads).join(e => { const g = e.append('g'); g.append('circle').attr('class', 'letter').attr('r', 8); g.append('text').attr('text-anchor', 'middle').attr('dy', '.36em').attr('fill', '#fff').attr('font-size', 11).attr('font-weight', 700); return g; }).attr('transform', h => `translate(${x(h)},${h.y})`).raise().each(function (h) { const g = d3.select(this); g.select('circle').attr('fill', h.ink); g.select('text').text(h.name); });
     // pointing at a stop shows what runs through it, pointing at a bracket the stops it stands for: the others fade. on: one or more groups of stops, each a test; own: which of the lines between two stops keep their colour, where that is not all those between two such stops
@@ -123,13 +127,13 @@ function paint(d3, el, web, part) {
       const top = Math.min(...high) + (cut[0] ? -9 : end.has(a) ? 3 : -4), foot = Math.max(...low) + (cut[1] ? 9 : begin.has(z) ? -3 : 4), key = o.train || o.coach ? 'trip ' + (o.train || o.coach).id : [o.no, o.firm].join(), had = list.find(s => s.key === key && top <= s.foot + 6 && foot >= s.top - 6), ends = { before: cut[0] ? o.nodes[0].p : -1, after: cut[1] ? o.nodes.at(-1).p : -1 };
       if (had) { for (const q of o.nodes) had.on.add(q); if (top < had.top) Object.assign(had, { top, before: ends.before }); if (foot > had.foot) Object.assign(had, { foot, after: ends.after }); } else list.push({ ...called(o), ...ends, key, top, foot, on: new Set(o.nodes) });
     }
-    const one = list.length === 1 && !list[0].dotted, took = brackets(parts.node(), one ? [] : list, { lit, low: table.node().offsetHeight, narrow: small, most: small ? 80 : Math.max(112, el.clientWidth - used - room - TABLE) }); says.style('display', took > 50 || took && !small ? null : 'none'); return took && Math.max(took, small ? 0 : 58);
+    const one = list.length === 1 && !list[0].href, took = brackets(parts.node(), one ? [] : list, { lit, low: table.node().offsetHeight, narrow: small, most: small ? 80 : Math.max(112, el.clientWidth - used - room - TABLE) }); says.style('display', took > 50 || took && !small ? null : 'none'); return took && Math.max(took, small ? 0 : 58);
   }
   /** A stretch of what it runs as: what stands at its bracket, and what the box beside that says. Its own has the company and the number it has there; one of another trip has the name of that, and leads to its page, as that of a bus does. */
   function called({ nodes, no, firm, train, coach }) {
-    const way = `${esc(name(nodes[0]))} to ${esc(name(nodes.at(-1)))}`, bus = coach && coachName(coach); if (coach) return { names: [bus], less: [bus], firm, sep: ', ', href: href({ trip: net.address(coach) }), ink: ink(firm), dotted: true, words: `${esc(bus)}, ${way}`, say: `<b>${esc(bus)}</b><br>${swatch(firm)}${esc(fullName(firm))}<br>${way}` }; if (train) { firm = net.ownerOf(train); no = net.numberOf(train); }
+    const bus_ = web.nodes[0] === nodes[0] && !net.isTrain(net.tripOf[nodes[0].c]), way = `${esc(name(nodes[0]))} to ${esc(name(nodes.at(-1)))}`, bus = coach && coachName(coach); if (coach) return { names: [bus], less: [bus], firm, sep: ', ', href: href({ trip: net.address(coach) }), ink: ink(firm), dotted: true, words: `${esc(bus)}, ${way}`, say: `<b>${esc(bus)}</b><br>${swatch(firm)}${esc(fullName(firm))}<br>${way}` }; if (train) { firm = net.ownerOf(train); no = net.numberOf(train); }
     const own = [firm ? brief(firm) : 'Unknown operator', no].filter(Boolean).join(' '), names = [train?.title, own].filter(Boolean), said = names.map(esc).join(', ');
-    return { names, less: [own], firm, sep: ', ', href: train ? href({ trip: net.address(train) }) : '', ink: ink(firm), dotted: !!train, words: `${said}, ${way}`, say: `<b>${said}</b><br>${firm ? `${swatch(firm)}${esc(fullName(firm))}<br>` : ''}${way}${train ? `<br>Its cars run there in ${train.title ? 'the ' + esc(train.title) : `the train of ${esc(callName(train))}`}` : ''}` };
+    return { names, less: [own], firm, sep: ', ', href: train ? href({ trip: net.address(train) }) : '', ink: ink(firm), dotted: false, own: !train, words: `${said}, ${way}`, say: `<b>${said}</b><br>${firm ? `${swatch(firm)}${esc(fullName(firm))}<br>` : ''}${way}<br>${train ? 'To its page' : `This ${bus_ ? 'bus' : 'train'}`}` };
   }
   /** Below the drawing: what found no room beside it. */
   function left() {
