@@ -1,0 +1,154 @@
+format: 2
+page: bus_0858
+printed: 854
+kind: timetable
+company: Smoky Mountain Trailways
+text: America's Finest Bus Service. National Trailways Bus System. Tables 7825-7827
+
+[signs]
+Dly = Daily
+ExS = Daily except Sunday.
+† = Daily except Sunday.
+Sun = Sunday
+C = Operates between Asheville and Chattanooga.
+A = Operates between Asheville and Atlanta.
+W = Operates between Asheville and Waynesville via Clyde.
+BW = Operates between Asheville and Byron City via Woodrow.
+WW = Operates between Asheville and Waynesville via Woodrow.
+K = Operates between Asheville and Knoxville.
+MW = Operates between Asheville, Waynesville and Maggie.
+CA = Operates between Asheville and Canton.
+F = Operates between Asheville and Franklin.
+EXP = Rhododendron Express between Memphis and Asheville.
+M = ? not explained
+f = ? not explained (flag stop)
+J = ? not explained (junction)
+▲ = ? not explained
+
+[table 7825] Waynesville-Canton-Asheville
+at: 0.04 0.11 0.96 0.295
+date: 1948-06-24
+clock: Eastern
+reads: down
+cols: | 509 511 900 904 426 225 901 900 707 515 501 904 715 503 201 901 900 904 513 703 901 505 705 205 709 507
+days: | Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly
+note 515 = Express
+| ^ READ DOWN] Run Numbers | C C W W BW F MW WW K EXP C MW K C A W W WW C K CA C K A K C
+| ^ | AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv C. C. Road, N.C. {▲} (ET) | . . . . 745 . 905 . . . . †1205p . . . . . . . . . . . . 1115p .
+| Maggie | . . . . f . f . . . . f . . . . . . . . . . . . f .
+| Delwood | . . . . f . f . . . . f . . . . . . . . . . . . f .
+| ar Waynesville {▲} | . . . . 810 . 930 . . . . †1225p . . . . . . . . . . . . 1130p .
+| lv Waynesville {▲} | 455 520 630 730 810 835 935 1030 1040 1055 1125 1230p 140p 210p 240p 340p 430p 530p 535p 550p . 715p 740p 940p 1130p 1150p
+| Lake Junaluska {▲} | f f f f ↓ f f ↓ f - f f f f f f f ↓ f f . f f f f f
+| Medford Farm | f f f f ↓ f f ↓ f - f f f f f f f ↓ f f . f f f f f
+| Clyde {▲} | 210 535 645 745 ↓ 855 945 ↓ 1055 - 1140 1245p 155p 225p 255p 355p 445p ↓ 550p 605p . 730p 755p 955p 1145p 1205
+| Black's Orchard | ↓ ↓ ↓ ↓ f ↓ ↓ f ↓ - ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ . ↓ ↓ ↓ ↓ ↓
+| Bethel | ↓ ↓ ↓ ↓ 825 ↓ ↓ 1045 ↓ - ↓ ↓ ↓ ↓ ↓ ↓ ↓ 545p ↓ ↓ . ↓ ↓ ↓ ↓ ↓
+| Woodrow | ↓ ↓ ↓ ↓ f ↓ ↓ f ↓ - ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ . ↓ ↓ ↓ ↓ ↓
+| Osborne Farm | ↓ ↓ ↓ ↓ f ↓ ↓ f ↓ - ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ . ↓ ↓ ↓ ↓ ↓
+| Canton {▲} | 220 545 655 755 840 905 955 1100 1105 1115 1150 1255p 205p 235p 305p 405p 455p 600p 600p 615p 610p 740p 805p 1005p 1155p 1215
+| Luther | f f f f f f f f f - f f f f f f f f f f f f f f f f
+| Candler Heights {▲} | f f f f f f f f f - f f f f f f f f f f f f f f f f
+| Enka Junction {▲} | 235 605 720 820 905 930 1020 1125 1125 - 1210p 120p 225p 255p 325p 425p 520p 620p 620p 635p 630p 800p 825p 1025p 1210 1235
+| Enka Village | - - 725 - 910 - - - - - - 125p - - - - 525p 625p - - - - - - - -
+| W. Asheville | 245 615 735 830 920 940 1030 1135 1135 - 1220p 135p 235p 305p 335p 435p 535p 635p 630p 645p 640p 810p 835p 1030p 1220 1245
+| ar Asheville, N.C. {▲ J} (ET) | 255 625 745 845 930 950 1040 1145 1150 1150 1235p 145p 245p 315p 345p 445p 545p 645p 645p 655p 650p 820p 845p 1040p 1230 1255
+[note] MISPRINT? No. 509 at Waynesville: printed 4 55, then Clyde 2 10, Canton 2 20, Asheville 2 55; surely 1 55.
+
+[table 7825] Asheville-Canton-Waynesville
+at: 0.04 0.31 0.96 0.485
+date: 1948-06-24
+clock: Eastern
+reads: down
+cols: | 508 500 910 900 900 700 502 904 202 712 510 226 901 702 504 800 204 904 710 514 425 901 506 900 904 704 526
+days: | Dly Dly ExS ExS Sun Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly Dly Dly
+note 514 = Express
+| ^ READ DOWN] Run Numbers | C C WW W WW K C MW A K C F WW K C W A W K EXP BW CA C W W K M
+| ^ | AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Asheville, N.C. {▲ J} (ET) | 1230 600 700 800 800 830 830 1000 1115 1145 1201p 100p 200p 200p 230p 315p 330p 415p 430p 440p 500p 530p 600p 600p 700p 830p 1030p
+| W. Asheville | 1235 610 705 810 810 840 840 1005 1125 1155 1210p 105p 210p 210p 240p 320p 340p 425p 440p - 510p 535p 610p 610p 710p 840p 1040p
+| Enka Village | - - 715 - 815 - - 1015 - - - 115p - - - 330p - - - - - 545p - - - - -
+| Enka Junction {▲} | 1245 620 720 820 820 850 850 1020 1135 1205p 1220p 120p 220p 220p 250p 335p 350p 435p 450p - 520p 550p 620p 620p 720p 850p 1050p
+| Candler Heights {▲} | f f f f f f f f f f f f f f f f f f f - f f f f f f f
+| Luther | f f f f f f f f f f f f f f f f f f f - f f f f f f f
+| Canton {▲} | 105 640 745 845 845 910 910 1045 1155 1225p 1245p 145p 240p 240p 310p 400p 410p 500p 515p 515p 545p 610p 640p 645p 745p 910p 1110p
+| Osborne Farm | ↓ ↓ f ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ - f . ↓ ↓ ↓ ↓ ↓
+| Woodrow | ↓ ↓ f ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ - f . ↓ ↓ ↓ ↓ ↓
+| Bethel | ↓ ↓ 800 ↓ 900 ↓ ↓ ↓ ↓ ↓ ↓ ↓ 255p ↓ ↓ ↓ ↓ ↓ ↓ - 600p . ↓ ↓ ↓ ↓ ↓
+| Black's Orchard | ↓ ↓ f ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓ - f . ↓ ↓ ↓ ↓ ↓
+| Clyde {▲} | 115 650 ↓ 855 ↓ 920 920 1055 1205p 1235p 1255p 155p ↓ 250p 320p 410p 420p 510p 525p - ↓ . 650p 655p 755p 920p 1120p
+| Medford Farm | f f ↓ f ↓ f f f f f f f ↓ f f f f f f - ↓ . f f f f f
+| Lake Junaluska {▲} | f f ↓ f ↓ f f f f f f f ↓ f f f f f f - ↓ . f f f f f
+| ar Waynesville {▲} | 130 705 820 910 915 935 935 1110 1220p 1250p 110p 215p 315p 305p 345p 425p 440p 525p 540p 535p 615p . 705p 710p 810p 935p 1135p
+| lv Waynesville {▲} | . . 840 . . 935 . †1145 . . 110p . . 305p . . . . . . 615p . . . . . .
+| Delwood | . . f . . f . f . . f . . f . . . . . . f . . . . . .
+| Maggie | . . f . . f . f . . f . . f . . . . . . f . . . . . .
+| ar C. C. Road, N.C. {▲} (ET) | . . 905 . . 950 . †1205p . . 125p . . 320p . . . . . . 640p . . . . . .
+
+[table 7826] Knoxville-Sevierville-Gatlinburg
+at: 0.04 0.535 0.64 0.665
+date: 1948-06-05
+clock: Eastern
+reads: down
+cols: | 7009 707 7001 7102 715 7009 7003 703 7001 705 7009 7104 7006 7001 7009 709 7008
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly ExS Dly Dly Dly Dly
+| ^ READ DOWN] Run Numbers | AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Knoxville, Tenn. {▲} (ET) | . 730 815 845 1000 1201p 130p 215p 315p 400p 415p 430p 515p 545p 630p 830p 1130p
+| Shook's Gap, Tenn. | . f f f f f f f f f f f f f f f f
+| Chilhowee Road | . f ↓ f f f f f f f ↓ f f f f f f
+| Deloziers Junction | . f ↓ f f f f f f f ↓ f f f f f f
+| Pitner's Store | . f ↓ f f f f f f f ↓ f f f f f f
+| Conner's Store | . ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓
+| Boyd's Creek | . ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓
+| Luretta Church | . ↓ f ↓ ↓ ↓ ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ ↓
+| ar Sevierville, Tenn. {▲} | . 810 910 930 1040 1245p 215p 255p 400p 440p 515p 515p 600p 630p 715p 910p 1215
+| lv Sevierville, Tenn. {▲} | 715 810 910 . 1040 1245p 215p 255p . 440p . . . 630p . 910p .
+| ar Pigeon Forge, Tenn. {▲} | f f f . f f f f . f . . . f . f .
+| ar Gatlinburg, Tenn. {▲} (ET) | 745 840 940 . 1110 115p 245p 325p . 510p . . . 700p . 935p .
+| lv Gatlinburg, Tenn. {▲} | . . . . . . 245p . . . . . . . . . .
+| ar Elkmont, Tenn. | . . . . . . 305p . . . . . . . . . .
+
+[table 7826] Gatlinburg-Sevierville-Knoxville
+at: 0.04 0.67 0.64 0.80
+date: 1948-06-05
+clock: Eastern
+reads: down
+cols: | 7002 7004 7001 7101 7009 7001 700 7009 7103 712 7003 7001 7009 702 710 704
+days: | ExS ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ READ DOWN] Run Numbers | AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM
+| lv Elkmont, Tenn. | . . . . . . . . . . 305p . . . . .
+| ar Gatlinburg, Tenn. {▲} | . . . . . . . . . . 320p . . . . .
+| lv Gatlinburg, Tenn. {▲} (ET) | . . 600 . 830 945 1140 130p . 305p . . . 505p 805p 1145p
+| lv Pigeon Forge, Tenn. {▲} | . . f . f f f f . f . . . f f f
+| ar Sevierville, Tenn. {▲} | . . 630 . 900 1015 1210p 200p . 335p . . . 535p 830p 1210
+| lv Sevierville, Tenn. {▲} | 500 600 630 720 900 1015 1210p 200p 250p 335p . 415p 515p 535p 830p 1210
+| Luretta Church | f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ . ↓ f ↓ ↓ ↓
+| Boyd's Creek | f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ . ↓ f ↓ ↓ ↓
+| Conner's Store | f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ . ↓ f ↓ ↓ ↓
+| Pitner's Store | ↓ f f f f ↓ f f f f . f ↓ f f f
+| Deloziers Junction | ↓ f f f f ↓ f f f f . f ↓ f f f
+| Chilhowee Road | ↓ f f f f ↓ f f f f . f ↓ f f f
+| Shook's Gap | f f f f f f f f f f . f f f f f
+| ar Knoxville, Tenn. {▲} (ET) | 600 645 715 805 945 1115 1255p 245p 335p 415p . 500p 615p 615p 910p 1250
+
+[table 7827] Knoxville-Newport-Guntertown
+at: 0.76 0.54 0.97 0.80
+date: 1948-03-28
+clock: Central
+cols: 7104 7102 7105 | 7101 7102 7103 7104
+days: Dly Dly Dly | Dly Dly Dly Dly
+═ (a short double bar) = Service temporarily discontinued.
+PM AM AM | ^ DOWN] Run Numbers [UP | AM AM PM PM
+430p 845 . | lv Knoxville, Tenn. {▲ J} (CT) ar | 805 . 335p .
+515p 930 . | Sevierville {▲} | 720 . 250p .
+f f . | Chestnut Hill | f . f .
+605p 1020 . | ar Newport {▲ J} lv | 630 . 200p .
+. 1020 515 | lv Newport {▲ J} ar | . 1135 . 710p
+. f f | Denton's Store | . f . f
+. f f | Cosby Academy | . f . f
+. f f | Cosby Post Office | . f . f
+. f f | Cosby | . f . f
+. f f | Valentine's Store | . f . f
+. 1055 555 | ar Park Boundry | . 1100 . 640p
+. ═ ═ | ar Guntertown (CT) lv | . ═ . f

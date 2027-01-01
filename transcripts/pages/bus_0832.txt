@@ -1,0 +1,146 @@
+format: 2
+page: bus_0832
+printed: 828
+kind: timetable
+company: Santa Fe Trailways
+
+[signs]
+▲ = Agency stations.
+d = No passengers or baggage may be transported locally between San Francisco and Hayward and intermediate points; to which baggage may be checked.
+g = No passengers or baggage may be transported locally between Los Angeles and San Fernando and intermediate points; to which baggage may be checked.
+R = Rest stop.
+L = Meal stop. (alone down a column: Limited Service)
+f = Flag stop.
+D = To discharge passengers only.
+OC = On Call.
+R.R. = Rail station.
+▬ = the bus above ends; another run begins below in the same column (a black rule)
+Spl. = No. 65 leaves Hollywood 1 15 p.m., arrives Bakersfield 4 20 p.m., Daylight Saving Time.
+
+[note] Dark figures P.M., light figures A.M. California times are shown in Daylight Saving Time.
+[note] Restrictions: No passengers or baggage may be transported locally between (d) San Francisco and Hayward and intermediate points; (g) Los Angeles and San Fernando and intermediate points. Printed after it: "to which baggage may be checked."
+[note] Spl.-No. 65 leaves Hollywood 1 15 p.m., arrives Bakersfield 4 20 p.m., Daylight Saving Time.
+
+[table 7613] San Francisco-Oakland-Manteca-Fresno-Los Angeles
+at: 0.12 0.04 0.88 0.80
+clock: California Daylight Saving
+cols: 90 88 96 86 - 82 80 78 104 76 94 72 70 134 98 68 64 | 67 71 67@2 73 75 105 101 77 131 81 83 87 85 89 97 91 93 95
+note #5 = Number 100 AM printed in the column above Lv Bakersfield.
+note 94 = Number 66 AM printed in the column above Lv Bakersfield, below the rule; run 94 ends at Plaza.
+note 134 = Number 58 PM printed in the column above Lv Bakersfield, below the rule; run 134 ends at Stockton.
+note 67 = Number 57 PM printed in the lower part of the column, read up to Bakersfield.
+note 67@2 = Number 61 PM printed in the lower part of the column, read up to Bakersfield.
+note 131 = Number 63 PM printed in the lower part of the column, read up to Bakersfield.
+note 87 = Number 87 PM printed in the column, read up to Bakersfield.
+AM PM PM PM . PM PM PM PM AM AM AM AM PM AM AM AM | ^ | PM PM PM PM PM PM PM AM AM AM AM . AM AM AM AM PM PM
+1230 1045p 1000p 700p . 515p 315p 100p 1215p 1130 1000 900 715 200p 600 430 . | 0 lv San Francisco {▲, d} ar | 500p 620p . 925p 1120p 1132p . 210 1000 405 515 . 645 840 740 1030 1230p 230p
+1255 1110p 1025p 725p . 540p 340p 125p 110p 1155 1025 925 740 225p 625 455 . | 5 ar Oakland {▲, d} lv | 435p 554p . 858p 1055p 1107p . 145 934 340 450 . 620 815 719 1005 1204p 204p
+100 1116p 1030p 731p . 546p 345p 131p 115p 1201p 1030 931 746 231p 630 501 . | 5 lv Oakland {▲, d} ar | 429p 548p . 852p 1048p 1102p . 139 928 336 443 . 612 809 713 1000 1158 158p
+109 1131p L 746p . 601p 355p 146p L 1216p 1045 946 801 246p 640 510 . | 10 lv Fruitvale {▲, d} lv | 414p 533p . 837p 1033p L . 124 913 321 428 . 557 754 L 945 1143 143p
+124 1146p L 801p . 616p 410p 201p L 1231p 1100 1001 816 301p 655 525 . | 14 lv San Leandro {▲, d} lv | 358p 518p . 822p 1018p L . 109 D 306 413 . 542 739 L 930 1128 128p
+135 1157p L 812p . 627p 421p 212p L 1242p 1111 1012 827 312p 706 536 . | 20 lv Hayward {▲, d} lv | 348p 507p . 811p 1007p L . 1258 D 255 402 . 531 728 L 919 1117 117p
+148 1211 L 826p . 641p 434p 226p L 1256p 1125 1026 841 326p 719 549 . | 29 lv Dublin lv | 334p 453p . 757p 953p L . 1244 839 241 348 . 517 714 L 905 1103 103p
+153 1216 L 831p . 646p 439p 231p L 101p 1130 1031 846 330p 724 554 . | 31 lv Woods Cor. (Cp.Pks. {▲} lv | 330p 448p . 752p 948p L . 1239 835 236 343 . 512 709 L 900 1058 1258p
+154 1217 L 832p . 647p 440p 232p L 102p 1132 1032 847 332p 725 555 . | 32 lv Camp Shoemaker lv | 327p 446p . 751p 947p L . 1238 832 235 342 . 511 708 L 859 1057 1257p
+204 1227 L 842p . 657p 450p 242p L 112p 1143 1042 857 342p 735 605 . | 44 lv W. Livermore Jct. {▲} lv | 316p 437p . 741p 937p L . 1228 817 225 332 . 501 658 L 849 1047 1247p
+f f L f . f f f L f f f f f f f . | 45 lv Ulmer lv | f f . f f L . f f f f . f f L f f f
+f f L f . f f f L f f f f f f f . | 52 lv Mt. House lv | f f . f f L . f f f f . f f L f f f
+244 1259 L R924p . R739p 521p 315p L 145p 1216p 1115 930 415p 806 636 . | 62 lv Tracy {▲} lv | 244p R405p . 709p 905p L . 1156p 745 155 302 . 431 626 L 819 1015 1215p
+f f L f . f f f L f f f f f f f . | 65 lv Banta Jct. lv | f f . f f L . f f f f . f f L f f f
+f f L f . f f f L f f f f f f f . | 70 lv San Joaquin Bridge lv | f f . f f L . f f f f . f f L f f f
+310 ↓ L ↓ . ↓ ↓ ↓ L ↓ 115p ↓ ↓ 445p ↓ ↓ . | 82 lv Stockton {▲} lv | 214p ↑ . ↑ ↑ L . ↑ 715 ↑ ↑ . ↑ ↑ ↑ ↑ ↑ ↑
+345 116 L 944p . 758p 540p R334p L 204p 144p 1135 949 ▬ 823 653 . | 75 ar Manteca {▲} lv | 134p 345p . 650p 845p L . 1136p ▬ 136 242 . 412 606 L 800 956 1126
+345 118 L 950p . 800p 542p 345p L 206p 146p 1138 951 . 825 655 . | 75 lv Manteca {▲} ar | 132p R333p . 647p 843p L . 1134p . 134 240 . 410 604 L 758 954 1124
+f f L f . f f f L f f f f . f f . | 79 lv Weston lv | f f . f f L . f . f f . f f L f f f
+f f L f . f f f L f f f f . f f . | 82 lv Ripon {▲} lv | f f . f f L . f . f f . f f L f f f
+f f L f . f f f L f f f f . f f . | 85 lv Salida {▲} ar | f f . f f L . f . f f . f f L f f f
+410 R143 R1226 1016p . R825p L612p 414p R315p R236p R219p 1211p 1021 . R850 L720 . | 92 ar Modesto {▲} lv | 105p 305p . 617p 813p 903p . 1104p . 109 215 . 345 534 517 733 927 1058
+410 153 1236 1016p . 827p 642p 416p 325p 246p 229p 1241p 1031 . 900 750 . | 92 lv Modesto {▲} ar | 1235p 305p . L547p L803p R853p . R1054p . R1259 R200 . R335 R524 R507 708 R917 1057
+419 202 L 1028p . 839p 654p 428p L 258p 240p 1253p 1043 . 912 802 . | 96 lv Ceres {▲} lv | 1223p 253p . 535p 751p L . 1042p . 1247 150 . 326 513 L 659 905 1045
+423 206 L 1033p . 844p 659p 433p L 303p 246p 1258p 1048 . 917 807 . | 99 lv Keyes {▲} lv | 1218p 248p . 530p 746p L . 1037p . 1242 145 . 322 508 L 655 900 1040
+431 214 L 1042p . 853p 708p 442p L 312p 255p 108p 1057 . 926 816 . | 105 lv Turlock {▲} lv | 1209p 239p . 521p 737p L . 1029p . 1233 136 . 314 459 L 647 851 1031
+440 223 L 1051p . 902p 717p 451p L 321p 304p 118p 1106 . 935 825 . | 111 lv Delhi lv | 1201p 230p . 512p 728p L . 1021p . 1224 127 . 305 450 L 638 842 1022
+446 228 L 1057p . 908p 724p 457p L 327p 310p 124p 1112 . 941 831 . | 115 lv Livingston {▲} lv | 1154 224p . 506p 722p L . 1016p . 1218 122 . 300 444 L 632 836 1016
+456 238 L 1107p . 918p 734p 507p L 337p 320p 134p 1122 . 951 841 . | 122 lv Atwater {▲} lv | 1144 214p . 456p 712p L . 1007p . 1208 112 . 250 434 L 620 826 1006
+f f L f . f f f L f f f f . f f . | 126 lv Buhach lv | f f . f f L . f . f f . f f L f f f
+R508 R250 R131 R1121p . R932p R747p R521p 425p R351p R331p R149p 1136 . R1005 R855 . | 130 ar Merced {▲} lv | 1130 200p . 442p 658p 753p . 953p . 1154p 100 . 238 421 413 610 812 952
+518 305 141 1131p . 942p 757p 531p 430p 401p 333p 202p 1146 . 1015 905 700 | 130 lv Merced {▲} ar | 1128 R150p . R432p R648p 748p 734p R943p . R1144p R1245 . R228 R411 408 600 R802 R942
+OC OC L OC . OC OC OC L OC OC OC OC . OC OC OC | lv Merced R.R. {▲} lv | OC OC . OC OC L OC OC . OC OC . OC OC L OC OC OC
+545 331 L 1158p . 1009p 824p 558p L 428p 400p 230p 1215p . 1042 932 727 | 148 lv Chowchilla {▲} lv | 1101 123p . 405p 620p L 708p 917p . 1117p 1221 . 201 344 L 535 735 915
+f f L f . f f f L f f f f . f f f | 152 lv Califa lv | f f . f f L f f . f f . f f L f f f
+f f L f . f f f L f f f f . f f f | 156 lv Berenda lv | f f . f f L f f . f f . f f L f f f
+610 352 L 1221 . 1034p 849p 623p L 453p 425p 256p 1238p . 1105 958 752 | 164 lv Madera {▲} lv | 1036 1258p . 340p 550p L 643p 852p . 1052p 1158p . 138 321 L 510 710 850
+f f L f . f f f L f 429p f f . f f f | 167 lv Borden lv | f f . f f L f f . f f . f f L f f f
+f f L f . f f f L f 441p f f . f f f | 176 lv Herndon {▲} lv | f f . f f L f f . f f . f f L f f f
+f f L f . f f f L f 445p f f . f f f | 179 lv Highway City lv | f f . f f L f f . f f . f f L f f f
+L645 R423 R253 R1254 . 1119p R925p L659p R546p L529p L500p R332p L114p . L1140 1033 R828 | 186 ar Fresno {▲} lv | 1000 1222p . 304p 520p 632p 607p 816p . 1016p 1125p . 105 248 251 438 634 814
+715 437 303 108 . 1120p 935p 733p 556p 604p 514p 346p 144p . 1214p 1045 842 | 186 lv Fresno {▲} ar | R940 L1148 . R250p L450p L602p L557p R802p . R1002p R1111p . 1251 R234 R241 R428 L600 L740
+OC OC L OC . OC OC OC L OC OC OC OC . OC OC OC | lv Fresno R.R. {▲} lv | OC OC . OC OC OC OC OC . OC OC . OC OC OC OC OC OC
+f f L f . f f f L f f f f . f f f | 191 lv Malaga lv | f f . f f L f f . f f . f f L f f f
+733 454 L 125 . 1138p 953p 751p L 622p 532p 406p 202p . 1232p 1103 900 | 195 lv Fowler lv | 920 1129 . 230p 432p L 539p 744p . 944p 1053p . 1234 217 L 411 542 722
+742 503 L 133 . 1146p 1002p 800p L 631p 541p 415p 211p . 1241p 1112 909 | 204 lv Selma {▲} lv | 911 1120 . 219p 423p L 530p 735p . 935p 1044p . 1226 208 L 402 534 713
+749 510 L 140 . 1153p 1009p 807p L 638p 548p 423p 218p . 1248p 1119 916 | 206 lv Kingsburg lv | 904 1113 . 212p 416p L 523p 728p . 928p 1037p . 1219 201 L 355 527 706
+f f L f . f f f L f f f f . f f f | 215 lv Goshen Jct. lv | f f . f f L f f . f f . f f L f f f
+811 531 L 200 . 1213 1030p 828p L 659p 609p 445p 239p . 109p 1140 937 | 221 ar Plaza (Visalia Aport) {▲} lv | 843 1052 . 150p 355p 512p 502p 707p . 907p 1016p . 1159p 141 L 335 507 645
+f f L f . 1215 f f L f ▬ f f . f f f | lv Tagus Ranch {▲} lv | ▬ f . f f L f f . f f . f f L f f f
+f f L f . 1227 f f L f . f f . f f f | 228 ar North Tulare lv | . f . f f L f f . f f . f f L 324 f f
+f f L f . 1237 f f L f . f f . f f f | 228 lv North Tulare ar | . f . f f L f f . f f . f f L 314 f f
+f f L f . f f f L f . f 251p . f f f | 230 lv Tulare R.R. lv | . f . f f L f f . f f . f f L f f f
+825 543 L 212 . 1239 1044p 842p L 713p . 509p 253p . 122p 1154 951 | 230 lv Tulare lv | . 1038 . 132p 339p L 449p 654p . 852p 1001p . 1146p 128 L 312 453 632
+839 557 L 226 . 1252 1058p 856p L 717p . 523p 307p . 136p 1208p 1005 | 240 lv Tipton lv | . 1024 . 118p 325p L 435p 640p . 837p 947p . 1132p 114 L 252 439 617
+848 606 L 234 . 101 1107p 905p L 736p . 532p 316p . 145p 1219p 1014 | 246 lv Pixley {▲} lv | . 1015 . 108p 316p L 426p 631p . 828p 938p . 1123p 105 L 249 430 608
+857 615 L 243 . 109 1116p 914p L 745p . 541p 325p . 154p 1228p 1023 | 252 lv Earlimart {▲} lv | . 1006 . 1259p 307p L 417p 622p . 819p 929p . 1114p 1256 L 241 421 550
+909 627 L 254 . 121 1128p 926p L R757p . 553p R337p . 206p 1240p 1035 | 260 ar Delano {▲} lv | . 954 . 1247p 255p L 403p 608p . 807p 917p . 1102p 1245 L 230 409 548
+909 627 L 254 . 121 1128p 926p L 807p . 553p 347p . 206p 110p 1035 | 260 lv Delano {▲} ar | . 954 . 1247p R245p L 403p L538p . 807p 917p . 1102p 1245 L 230 409 548
+918 636 L 303 . 129 1137p 935p L 816p . 602p 356p . 215p 119p 1044 | 266 lv McFarland {▲} lv | . 945 . 1238p 236p L 354p 529p . 758p 908p . 1053p 1236 L 221 359 539
+926 644 L 311 . 137 1146p 944p L 825p . 611p 405p . 224p 128p 1053 | 272 lv Famosa {▲} lv | . 936 . 1229p 227p L 345p 520p . 748p 859p . 1044p 1227 L 212 350 530
+f f L f . f f f L f . f f . f f f | 279 lv Lerdo lv | . f . f f L f f . f f . f f L f f f
+R958 L715 R524 R342 [100_AM] 207 R1218 R1017p L819p 858p [66_AM] L642p 438p [58_PM] R255p L159p L1126 | 292 ar Bakersfield {▲} lv | [57_PM] 903 [61_PM] 1158 154p 337p 312p 447p [63_PM] 715p 826p [87_PM] 1011p 1157p 1220 142 320 502
+1008 745 534 348 800 210 1228 1030p 849p 900p 115 712p 440p 310p 305p 201p 1159 | 292 lv Bakersfield {▲} ar | 1201p R841 1215p 1130 149p R327p R300p 445p 435p L645p R814p 1030p 959p R1145p 1210 140 R315 R452
+f f L f f f f f L f f f f f f f f | 300 lv Greenfield Corner {▲} lv | f f f f f L f f f f f f f f L f f f
+f f L f f f f f L f f f f f f f f | 317 lv Wheeler Ridge lv | f f f f f L f f f f f f f f L f f f
+f f L f f f f f L f f f f f f f f | 323 lv Grapevine lv | f f f f f L f f f f f f f f L f f f
+R1108 R845 R631 R448 R915 R310 R128 R1130p L 1000p R215 R812p R540p 410p R405p R301p R1259p | 333 ar Lebec {▲} lv | 1100 741 1115 1025 1249p 227p 200p 345p 335p 545p 714p 917p 859p 1044p 1112p 1242 212 357
+1118 855 635 458 925 320 138 1140p L 1010p 225 822p 550p 420p 412p 306p 109p | 333 lv Lebec {▲} ar | 1045 R731 1105 1017 L1219p 222p R150p R335p R325p R535p L649p 907p R849p R1034p 1107p 1232 212 R352
+f f L f f f f f L f f f f f f f f | 336 lv Gormans lv | f f f f f L f f f f f f f f L f f f
+f f L f f f f f L f f f f f f f f | 344 lv Maintenance Camp lv | f f f f f L f f f f f f f f L f f f
+1210p 946 L 549 1016 411 229 1231 L 1101p 316 913p 641p 511p 503p 357p 200p | 363 lv Castaic P.O. lv | 952 643 1013 927 1128 L 1257p 242p 233p 443p 558p 816p 758p 943p L 1142p 112 304
+1215p 951 L 554 1021 416 234 1236 L 1106p 321 918p 646p 516p 508p 402p 205p | 360 lv Newhall Rch (Cas.Jct lv | 947 638 1008 922 1123 L 1252p 237p 228p 438p 553p 811p 753p 938p L 1138p 108 259
+f f L f f f f f L f f f f f f f f | 370 lv Pico Canyon Rd. lv | f f f f f L f f f f f f f f L f f f
+f f L f f f f f L f f f f f f f f | 377 lv Sylmar {▲} lv | f f f f f L f f f f f f f f L f f f
+1238p 1013 L 617 1044 439 257 1259 L 1129p 344 941p 709p 539p 530p 425p 228p | 380 lv San Fernando {▲, g} lv | 924 615 945 859 1100 L 1229p 214p 205p 415p 530p 748p 730p 915p L 1115p 1245 237
+↓ ↓ L 634 1101 456 314 116 L 1146p 401 ↓ 726p 556p 547p 442p 245p | 390 lv No. Hollywood {▲, g} lv | 907 557 ↑ 842 ↑ L 1212p 157p 127p 357p ↑ 728p 712p 857p L ↑ 1227 222
+↓ ↓ 815 646 1113 507 326 128 1134p 1150p 413 ↓ 738p 608p 559p 454p 257p | 395 ar Hollywood {▲, g} lv | 855 545 ↑ 830 ↑ 1242p 1201p 145p 115p 345p ↑ 715p 700p 845p 927p ↑ 1215 210
+↓ ↓ 815 648 1115 510 328 130 1134p 1201 415 ↓ 740p 610p 601p 456p 257p | 395 lv Hollywood {▲, g} ar | . 543 ↑ 828 ↑ 1242p 1158 143p Spl. 343p ↑ 712p 658p 843p 927p ↑ 1213 208
+140p 1115 840 715 1145 525 355 155 1201 1225 440 1040p 805p 635p 630p 530p 330p | 404 ar Los Angeles, Cal. {▲, g} lv | . 515 845 800 1000 1215p 1130 115p 115p 315p 430p 640p 630p 815p 900p 1015p 1145p 145
+PM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM | ^ | AM AM AM AM AM PM AM PM PM PM PM PM PM PM PM PM PM AM
+
+[table said] Hollywood-Bakersfield, No. 65
+from: note
+cols: 65
+115p | lv Hollywood
+420p | ar Bakersfield
+
+[table 7614] Manteca-Stockton
+at: 0.12 0.84 0.68 0.92
+clock: California Daylight Saving
+cols: 128 138 126 124 122 120 136 118 116 114 112 130 | 129 111 113 115 117 135 119 121 123 125 137 127
+AM PM PM PM PM PM PM PM AM AM AM AM | ^ | AM AM AM AM PM PM PM PM PM PM PM AM
+135 1140p 955p 845p 650p 540p 350p 205p 1135 955 825 655 | 0 lv Manteca, Calif. {▲} ar | 650 800 950 1125 200p 345p 530p 640p 835p 950p 1125p 110
+↓ 1157p 1012p ↓ 707p 557p ↓ ↓ 1152 1012 ↓ 712 | 9 lv Stockton Field lv | 633 743 933 1108 ↑ ↑ 513p 628p ↑ 933p 1108p 1253
+205 1210 1025p 915p 720p 610p 420p 235p 1205p 1025 855 725 | 13 ar Stockton, Calif. {▲} lv | 620 730 920 1055 130p 315p 500p 615p 805p 920p 1055p 1240
+AM AM PM PM PM PM PM PM PM AM AM AM | ^ | AM AM AM AM PM PM PM PM PM PM PM AM
+
+[table 7614A] Plaza-Porterville
+at: 0.69 0.79 0.89 0.93
+clock: California Daylight Saving
+cols: 94 | 67
+PM | ^ | AM
+610p | 0 lv Plaza, Cal. (Visalia Airport) ar | 840
+624p | 7 lv Visalia lv | 823
+636p | 13 lv Farmersville lv | 810
+641p | 17 lv Exeter lv | 805
+658p | 27 lv Lindsay lv | 748
+708p | 32 lv Strathmore lv | 739
+718p | 38 ar Porterville, Cal. lv | 730
+PM | ^ | AM

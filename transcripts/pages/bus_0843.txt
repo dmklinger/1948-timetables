@@ -1,0 +1,129 @@
+format: 2
+page: bus_0843
+printed: 839
+kind: timetable
+company: Santa Fe Trailways
+
+[signs]
+f = Flag stop.
+L = Meal stop.
+R = Rest stop.
+▲ = Agency stations to which baggage may be checked.
+♦ = These cars operate through between Wichita and Little Rock.
+W = This run operates Wednesday only.
+c = Run 142.
+● = Highway stop.
+a = This service expires Sept. 15, 1948.
+D = Goes into town to discharge passengers only.
+■ = ? not explained
+▬ = heavy black bar in a column: one bus ends, another begins.
+↶ = curved arrow: the bus goes on in the neighbouring column (see note).
+↷ = curved arrow: the bus goes on in the neighbouring column (see note).
+
+[table 7692] Wichita-Augusta-El Dorado-Iola-Fort Scott-Joplin-Monett-Fayetteville-Eureka Springs-Harrison-Little Rock
+at: 0.12 0.11 0.86 0.93
+reads: down; right columns up
+cols: 294 276 286 153 164 292 280 145 296 374 377 278 304 141 287 282 147 | 146 281 285 293 289 275 161 291 142 277 377 288 279 357 148 273
+note 276,280,281,275,277 = Via Arkansas City (printed sideways along the arrow)
+note 374,282,377@2 = Via Independence (printed sideways along the arrow)
+[note] Runs 145, 154, 287, 304, 301, 302, 358, 374, 387, 388 and 148 are printed inside their columns; the column listed as 145 (left), 161/304, 291/301, 357/374 and 148 (right) carry them below or above bars. Curved arrows at State Line lead the bus of column 374 into 278, 287 into 282 (left), 146 into 281 and 142 into 277 (right).
+[note] MISPRINT? Bus 146 at Joplin: printed 9 10 before 4 32 at Asbury; Table 7686 (page 838) prints 4 10 for this bus.
+[note] MISPRINT? Bus 278: Yates Center 10 49 before Piqua 10 30, and Moran 11 40 before Bronson 11 15, as printed.
+[note] MISPRINT? Bus 285 (up): Bronson 10 52 followed by Moran 10 03 (above it 11 24 at Iola); 11 03 is probably meant.
+. . . . . . . . . . . ♦ . . . ♦ . | ^ | . . . . . . . . . ♦ . . ♦ . . .
+. . . . . . . . . . . . . . . . . | ^ | . . . . . . . . . . . . . W . .
+PM PM PM PM PM PM PM . AM AM PM AM AM AM AM AM AM | ^ | AM AM PM AM PM PM PM PM PM PM PM PM AM PM . AM
+645p 600p 400p . 145p 1245p 1215p . 915 910 . 700 . . . 1245 . | Lv 0 ▲Wichita, Kans. Ar | . 650 325p 825 1210p 105p 440p 620p . 635p 810p . 1230 . . .
+f f f . ↓ f f . f ↓ . f . . . f . | Lv 7 Beechcraft Lv | . f f f f f ↑ f . f ↑ . f . . .
+f f f . ↓ f f . f ↓ . f . . . f . | Lv 12 Andover Cor. ½ Lv | . f f f f f ↑ f . f ↑ . f . . .
+725p 638p 440p . ↓ 125p 1255p . 955 ↓ . 740 . . . 125 . | Lv 22 ▲Augusta Lv | . 610 245p 740 1130 1224p ↑ 540p . 555p ↑ . 1155p . . .
+↓ ↓ ↓ . 205p ↓ ↓ . ↓ ↓ . ↓ . . . ↓ . | Lv 11 Kechi Lv | . ↑ ↑ ↑ ↑ ↑ 420p ↑ . ↑ ↑ . ↑ . . .
+↓ ↓ ↓ . f ↓ ↓ . ↓ ↓ . ↓ . . . ↓ . | Lv 21 Benton Cor. ¼ Lv | . ↑ ↑ ↑ ↑ ↑ f ↑ . ↑ ↑ . ↑ . . .
+↓ ↓ ↓ . 231p ↓ ↓ . ↓ ↓ . ↓ . . . ↓ . | Lv 27 Towanda Lv | . ↑ ↑ ↑ ↑ ↑ 354p ↑ . ↑ ↑ . ↑ . . .
+755p ↓ 508p . 247p 155p ↓ . 1025 ↓ . 807 . . . ↓ . | Ar 37 ▲El Dorado Lv | . ↑ 217p 710 1105 ↑ 338p 510p . ↑ ↑ . 1127p . . .
+▬ ↓ 510p . ▬ ▬ ↓ . ▬ ↓ . 808 . . . ↓ . | Lv 39 ▲El Dorado Ar | . ↑ 213p ▬ ▬ ↑ ▬ ▬ . ↑ ↑ . 1127p . . .
+. ↓ f . . . ↓ . . ↓ . f . . . ↓ . | Lv 52 Rosalia Cor. ¼ Lv | . ↑ f . . ↑ . . . ↑ ↑ . f . . .
+. ↓ f . . . ↓ . . ↓ . f . . . ↓ . | Lv 62 ▲Reece Cor. ¼ Lv | . ↑ f . . ↑ . . . ↑ ↑ . f . . .
+. ↓ 556p . . . ↓ . . ↓ . 855 . . . ↓ . | Ar 71 ▲Eureka Lv | . ↑ 125p . . ↑ . . . ↑ ↑ . 1041p . . .
+. ↓ 632p . . . ↓ . . ↓ . 855 . . . ↓ . | Lv 71 ▲Eureka Ar | . ↑ 123p . . ↑ . . . ↑ ↑ . 1041p . . .
+. ↓ f . . . ↓ . . ↓ . f . . . ↓ . | Lv 85 ▲Neal Cor. Lv | . ↑ f . . ↑ . . . ↑ ↑ . f . . .
+. ↓ 705p . . . ↓ . . ↓ . 930 . . . ↓ . | Lv 94 ▲Toronto Lv | . ↑ 1248p . . ↑ . . . ↑ ↑ . 1007p . . .
+. ↓ 733p . . . ↓ . . ↓ . 1049 . . . ↓ . | Lv 112 ▲Yates Center Lv | . ↑ 1220p . . ↑ . . . ↑ ↑ . 940p . . .
+. ↓ 755p . . . ↓ . . ↓ . 1030 . . . ↓ . | Lv 126 ▲Piqua Lv | . ↑ 1146 . . ↑ . . . ↑ ↑ . 907p . . .
+. ↓ R806p . . . ↓ . . ↓ . 1042 . . . ↓ . | Ar 133 ▲Iola Lv | . ↑ 1129 . . ↑ . . . ↑ ↑ . 859p . . .
+. ↓ 810p . . . ↓ . . ↓ . 1043 . . . ↓ . | Lv 133 ▲Iola Ar | . ↑ 1124 . . ↑ . . . ↑ ↑ . 857p . . .
+. ↓ 832p . . ▬ ↓ . . ↓ . 1140 . . . ↓ . | Lv 147 ▲Moran Lv | . ↑ 1003 . . ↑ . . . ↑ ↑ . 836p . . .
+. ↓ 843p . . . ↓ ▬ . ↓ . 1115 . . . ↓ . | Lv 154 ▲Bronson Lv | . ↑ 1052 ▬ . ↑ . . . ↑ ↑ . 825p . ▬ .
+. ↓ 855p . . . ↓ . . ↓ . 1127 . . . ↓ . | Lv 162 Uniontown, Kans. Lv | . ↑ 1040 . . ↑ . . . ↑ ↑ . 813p . . .
+. ↓ 920p ▬ . [358_W_PM] ↓ [145_PM] . ↓ . L1151 . ▬ ▬ ↓ ▬ | Ar 178 ▲Fort Scott, Kans. Lv | ▬ ↑ 1015 [154_AM] . ↑ . . ▬ ↑ ↑ ▬ 750p ▬ [148_PM] ▬
+. ↓ 930p 820p . 625p ↓ 320p . ↓ . 1221p . 1020 625 ↓ 409 | Lv 178 ▲Fort Scott, Kans. Ar | 547 ↑ ▬ 937 . ↑ . . 301p ↑ ↑ 625p R740p 737p 1012p 115
+. ↓ ↓ ↓ ▬ 657p ↓ ↓ . ↓ . ↓ . ↓ ↓ ↓ ↓ | Lv 198 ▲Nevada, Mo. Lv | ↑ ↑ . ↑ ▬ ↑ . ▬ ↑ ↑ ↑ ↑ ↑ 705p ↑ ↑
+. ↓ 1000p 851p . ▬ ↓ 351p . ↓ . 1251p . 1051 728 ↓ 440 | Lv 199 ▲Arma Lv | 515 ↑ . 905 . ↑ . . 229p ↑ ↑ 523p 707p ▬ 940p 1245
+. ↓ f f [302_PM] . ↓ f . ↓ . f ▬ f f ↓ f | Lv 201 Franklin Cor. Lv | f ↑ . f [287_AM] ↑ . [301_PM] f ↑ ↑ f f . f f
+. ↓ ↓ ↓ 745p ▬ ↓ ↓ . ↓ . ↓ 925 ↓ ↓ ↓ ↓ | Lv ▲Parsons Lv | ↑ ↑ . ↑ 910 ↑ ▬ 610p ↑ ↑ ↑ ↑ ↑ ▬ ↑ ↑
+. ↓ ↓ ↓ 810p . ↓ ↓ . ↓ . ↓ 950 ↓ ↓ ↓ ↓ | Lv ▲McCune Lv | ↑ ↑ . ↑ 846 ↑ . 545p ↑ ↑ ↑ ↑ ↑ [374_PM] ↑ ↑
+. ↓ 1016p 909p 845p [301_PM] ↓ 410p . 355p . 109p 1025 1109 750 ↓ 454 | Ar 208 ▲Pittsburg Lv | 458 ↑ . 848 812 ↑ [304_AM] 510p 212p ↑ 210p 505p 653p . 923p 1230
+. ↓ 1018p 911p ▬ 510p ↓ 415p . 415p 210p 110p ▬ 1111 812 ↓ 454 | Lv 208 ▲Pittsburg Ar | 456 ↑ . 846 ▬ ↑ 1025 ▬ 207p ↑ c207p ▬ 651p 355p 920p 1229
+. ↓ ↓ ↓ . 545p ↓ ↓ . ↓ 243p ↓ . ↓ 846 ↓ ↓ | Lv McCune Lv | ↑ ↑ . ↑ . ↑ 950 . ↑ ↑ ↑ . ↑ 320p ↑ ↑
+. ↓ ↓ ↓ . 610p ↓ ↓ . ↓ 308p ↓ . ↓ 910 ↓ ↓ | Ar ▲Parsons Lv | ↑ ↑ . ↑ . ↑ 825 . ↑ ↑ ↑ . ↑ 255p ↑ ↑
+. ↓ ↓ f . ▬ ↓ f . f . f . f ▬ ↓ f | Lv 218 Opolis Cor., Kans. ¼ Lv | f ↑ . f . ↑ ▬ . f ↑ f . f ▬ f f
+. ↓ ↓ 935p . . ↓ 439p . 439p . 132p . 1135 . ↓ 518 | Lv 223 ▲Asbury, Mo. Lv | 432 ↑ . 822 . ↑ . . 143p ↑ 143p . 627p . 856p 1206
+. ↓ ↓ f . . ↓ f . f . f . f . ↓ f | Lv 227 Burgess Cor. Lv | f ↑ . f . ↑ . . f ↑ f . f . f f
+. ↓ ↓ f . . ↓ f . f . f . f . ↓ f | Lv 230 Carl Junction Cor. Lv | f ↑ . f . ↑ . . f ↑ f . f . f f
+. ↓ ↓ f . . ↓ f . f . f . f . ↓ f | Lv 234 Stone Cor., Mo. Lv | f ↑ . f . ↑ . . f ↑ f . f . f f
+. ↓ 1041p ↓ . . ↓ ↓ . ↓ . ↓ . ↓ . ↓ ↓ | Lv Crestline, Kans. Lv | ↑ ↑ . ↑ . ↑ . . ↑ ↑ ↑ . ↑ . ↑ ↑
+. f f ↓ . . f ↓ . ↓ . ↓ . ↓ . f ↓ | Lv 219 Riverton Lv | ↑ f . ↑ . f . . ↑ f ↑ . ↑ . ↑ ↑
+. 1202 1048p ↓ . . 636p ↓ . ↓ . ↓ . ↓ . 700 ↓ | Lv 223 ▲Galena, Kans. Lv | ↑ 1225 . ↑ . 647 . . ↑ 1228p ↑ . ↑ . ↑ ↑
+. 1220 1115p 959p . . 655p 505p . 505p . 155p . 1159 . 715 540 | Ar 237 ▲Joplin, Mo. Lv | 910 1210 . 800 . 630 . . 120p 1210p c120p . 605p . 833p 1145p
+---
+. [384] . . . [524] . . . [522] . [386] . . [520] [380] . | <-Run Numbers-> | [525] [385] [523] . . . . . [521] [383] . . [381] . . .
+---
+. 1255 . . . . . . . . . 230p . . . 750 . | Lv 0 ▲Joplin, Mo. Ar | . 1133p . . . . . . . 1135 . . 530p . . .
+. f . . . . . . . . . f . . . f . | Lv 6 Duenweg Lv | . f . . . . . . . f . . f . . .
+. f . . . . . . . . . f . . . f . | Lv 12 Fidelity Lv | . f . . . . . . . f . . f . . .
+. 130 . . . . . . . . . 305p . . . 825 . | Lv 23 ▲Sarcoxie Lv | . 1057p . . . . . . . 1059 . . 455p . . .
+. 140 . . . . . . . . . 315p . . . 835 . | Lv 30 ▲Wentworth Lv | . 1046p . . . . . . . 1048 . . 444p . . .
+. 149 . . . . . . . . . 324p . . . 844 . | Lv 36 ▲Pierce City Lv | . 1037p . . . . . . . 1039 . . 435p . . .
+. 158 . . . . . . . . . 333p . . . 853 . | Ar 42 ▲Monett Lv | . 1028p . . . . . . . 1030 . . 426p . . .
+. 158 . . . . . . . . . 337p . . . 900 . | Lv 42 ▲Monett Ar | . 1028p . . . . . . . 1029 . . 425p . . .
+. 210 . . . . . . . . . 349p . . . 912 . | Lv 50 ▲Purdy Lv | . 1016p . . . . . . . 1017 . . 413p . . .
+. f . . . . . . . . . f . . . f . | Lv 55 Butterfield Lv | . f . . . . . . . f . . f . . .
+. 226 . . . . . . . . . 405p . . . 929 . | Lv 61 ▲Cassville Lv | . 1000p . . . . . . . 1000 . . 356p . . .
+. f . . . . . . . . . f . . . f . | Lv 70 Washburn Cor. Lv | . f . . . . . . . f . . f . . .
+. 238 . . . . . . . . . 427p . . . 951 . | Lv 76 ▲Seligman, Mo. Lv | . 938p . . . . . . . 938 . . 334p . . .
+. R241 . . . . . . . ↶ . R430p . . ↶ R954 . | Ar 78 ▲State Line, Mo.-Ark. Lv | ↷ 935p . . . . . . ↷ 935 . . 331p . . .
+---
+. 248 . . . 935p . . . 441p . 440p . . 1005 1005 . | Lv 0 ▲State Line, Mo.-Ark. Ar | 934p R926p 425p . . . . . 930 R928 . . R323p . . .
+. f . . . f . . . f . f . . f f . | Lv 1 Gateway, Ark. Lv | f f f . . . . . f f . . f . . .
+. ↓ . . . 944p . . . 451p . ↓ . . 1015 ↓ . | Lv 6 Garfield Lv | 925p ↑ 415p . . . . . 920 ↑ . . ↑ . . .
+. ↓ . . . f . . . f . ↓ . . f ↓ . | Lv 12 Avoca Cor. Lv | f ↑ f . . . . . f ↑ . . ↑ . . .
+. ↓ . . . 1004p . . . 513p . ↓ . . 1037 ↓ . | Lv 18 ▲Rogers Lv | 906p ↑ 355p . . . . . 901 ↑ . . ↑ . . .
+. ↓ . . . f . . . f . ↓ . . f ↓ . | Lv 24 Lowell Cor. Lv | f ↑ f . . . . . f ↑ . . ↑ . . .
+. ↓ . . . 1022p . . . 532p . ↓ . . 1056 ↓ . | Lv 29 ▲Springdale Lv | 847p ↑ 334p . . . . . 839 ↑ . . ↑ . . .
+. ↓ . . . 1040p . . . 550p . ↓ . . 1115 ↓ . | Ar 39 ▲Fayetteville Lv | 830p ↑ 315p . . . . . 820 ↑ . . ↑ . . .
+---
+. f . . . . . . . . . f . . . f . | Lv 88 Busch Lv | . f . . . . . . . f . . f . . .
+. 328 . . . . . . . . . 521p . . . 1050 . | Ar 100 ▲Eureka Springs Lv | . 845p . . . . . . . 847 . . 242p . . .
+. 328 . . . . . . . . . 525p . . . 1055 . | Lv 100 ▲Eureka Springs Ar | . 843p . . . . . . . 846 . . 240p . . .
+▬ 349 . . . . . . . . . 550p . . . 1120 . | Lv 113 ▲Berryville Lv | . 821p ▬ . . . . . . 824 . . 217p . . .
+. 403 . . . . . . . . . 606p . . . 1136 . | Lv 122 ▲Green Forest Lv | . 806p . . . . . . . 809 . . 202p . . .
+[388_AM] 416 . . . . . . . . . 621p . . . 1150 . | Lv 131 ▲Alpena Lv | . 751p [387_PM] . . . . . . 753 . . 147p . . .
+a R437 . . . . . . . . . L645p . . . L1213p . | Ar 144 ▲Harrison Lv | . 730p a . . . . . . 731 . . 125p . . .
+815 450 . . . . . . . . . 730p . . . 1248p . | Lv 144 ▲Harrison Ar | . L700p 1115p . . . . . . L701 . . L1255p . . .
+f f . . . . . . . . . f . . . f . | Lv 149 Bellefonte Lv | . f f . . . . . . f . . f . . .
+829 504 . . . . . . . . . 745p . . . 104p . | Lv 155 ▲Valley Springs Lv | . 645p 1058p . . . . . . 646 . . 1240p . . .
+837 512 . . . . . . . . . 753p . . . 112p . | Lv 158 ▲Western Grove Lv | . 637p 1050p . . . . . . 635 . . 1232p . . .
+847 522 . . . . . . . . . 803p . . . 123p . | Lv 164 ▲Pindall Lv | . 627p 1038p . . . . . . 628 . . 1222p . . .
+857 532 . . . . . . . . . 813p . . . 134p . | Lv 170 ▲St. Joe Lv | . 617p 1028p . . . . . . 618 . . 1212p . . .
+f f . . . . . . . . . f . . . f . | Lv 175 Buffalo River Lv | . f f . . . . . . f . . f . . .
+923 557 . . . . . . . . . 839p . . . 200p . | Lv 186 ▲Marshall Lv | . 552p 1002p . . . . . . 553 . . 1147 . . .
+938 611 . . . . . . . . . 854p . . . 216p . | Lv 194 ▲Leslie Lv | . 536p 946p . . . . . . 537 . . 1131 . . .
+R1013 L649 . . . . . . . . . R929p . . . R253p . | Ar 215 ▲Clinton Lv | . 500p 910p . . . . . . 501 . . 1055 . . .
+1025 720 . . . . . . . . . ●940p . . . 305p . | Lv 215 ▲Clinton Ar | . R445p R900p . . . . . . R451 . . R1045 . . .
+1042 737 . . . . . . . . . 957p . . . 324p . | Lv 226 ▲Bee Branch Lv | . 426p 841p . . . . . . 434 . . 1026 . . .
+1053 748 . . . . . . . . . 1008p . . . 335p . | Lv 233 ▲Damascus Lv | . 415p 830p . . . . . . 423 . . 1015 . . .
+1110 805 . . . . . . . . . 1024p . . . 352p . | Lv 244 ▲Greenbrier Lv | . 358p 813p . . . . . . 407 . . 958 . . .
+1128 823 . . . . . . . . . 1041p . . . 409p . | Lv 236 ▲Conway Lv | . 340p 755p . . . . . . 350 . . 940 . . .
+D D . . . . . . . . . D . . . D . | Lv 285 ▲Levy Lv | . f f . . . . . . ■ . . f . . .
+1220p 915 . . . . . . . . . 1130p . . . 500p . | Ar 288 ▲Little Rock, Ark. Lv | . 245p 700p . . . . . . 300 . . 845 . . .
+PM AM PM PM PM PM PM PM AM PM PM PM AM AM AM PM AM | ^ | PM PM PM AM AM AM PM PM AM AM PM PM AM PM PM PM
