@@ -34,7 +34,7 @@ export function brackets(index, list, { low, most = Infinity, narrow = false, li
   return shown.length ? sum(room) + 6 : 0;
 }
 const colour = line => { const l = tables.firmsAll(line.ways || [line]); return !l.length || l[0][1] < .6 * l.reduce((k, [, n]) => k + n, 0) ? '#000' : tables.ink(l[0][0]); };
-const aloud = ({ line, names }) => !line ? names.join(', ') : names.length < 2 ? names[0] : `Timetable ${lineName(line)}`;
+const aloud = ({ line, names }) => !line ? names.join(' ') : names.length < 2 ? names[0] : `Timetable ${lineName(line)}`;
 /** What the box beside a bracket says. */
 function about({ line, before, after, more, names, say }) {
   if (say) return say;

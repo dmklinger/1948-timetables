@@ -134,8 +134,8 @@ function paint(d3, el, web, part) {
   /** A stretch of what it runs as: what stands at its bracket, and what the box beside that says. It has the name of the train, the company and the number it has there; one of another trip leads to its page, as that of a bus does. */
   function called({ nodes, no, firm, train, coach }) {
     const bus_ = web.nodes[0] === nodes[0] && !net.isTrain(net.tripOf[nodes[0].c]), way = `${esc(name(nodes[0]))} to ${esc(name(nodes.at(-1)))}`, bus = coach && coachName(coach); if (coach) return { names: [bus], less: [bus], firm, sep: ', ', href: href({ trip: net.address(coach) }), ink: ink(firm), dotted: true, words: `${esc(bus)}, ${way}`, say: `<b>${esc(bus)}</b><br>${swatch(firm)}${esc(fullName(firm))}<br>${way}` }; if (train) { firm = net.ownerOf(train); no = net.numberOf(train); }
-    const own = [firm ? brief(firm) : 'Unknown operator', no].filter(Boolean).join(' '), names = [(train || web.of)?.title, own].filter(Boolean), said = names.map(esc).join(', ');
-    return { names, less: [own], firm, sep: ', ', href: train ? href({ trip: net.address(train) }) : '', ink: ink(firm), dotted: false, own: !train, words: `${said}, ${way}`, say: `<b>${said}</b><br>${firm ? `${swatch(firm)}${esc(fullName(firm))}<br>` : ''}${way}<br>${train ? 'To its page' : `This ${bus_ ? 'bus' : 'train'}`}` };
+    const own = [firm ? brief(firm) : 'Unknown operator', no].filter(Boolean).join(' '), title = (train || web.of)?.title, names = title ? [title, `(${own})`] : [own], said = names.map(esc).join(' ');
+    return { names, less: [own], firm, sep: ' ', href: train ? href({ trip: net.address(train) }) : '', ink: ink(firm), dotted: false, own: !train, words: `${said}, ${way}`, say: `<b>${said}</b><br>${firm ? `${swatch(firm)}${esc(fullName(firm))}<br>` : ''}${way}<br>${train ? 'To its page' : `This ${bus_ ? 'bus' : 'train'}`}` };
   }
   /** Below the drawing: what found no room beside it. */
   function left() {
