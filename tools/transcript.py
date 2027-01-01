@@ -37,13 +37,13 @@ def load(p):
         l=raw.strip()
         if not l: continue
         h=re.match(r'^\[([a-z]+)([^\]]*)\]\s*(.*)$',l)
-        if h and h[1] in('signs','table','train','note','equipment','fares','skipped'):
+        if h and h[1] in('signs','table','train','note','equipment','fares','index','skipped'):
             here=h[1]; rest=h[3]
             if here in('table','train'):
                 tab=dict(id=h[2].strip(),kind=here,title=rest,signs={},notes={},names={},kinds={},rows=[],line=no,across=h[2].strip().endswith('across'),each=h[2].strip().endswith('departures')); P['tables'].append(tab)
             elif here=='note': P['notes'].append(dict(text=rest,table=len(P['tables'])-1))
             elif here=='equipment': P['equipment'].append(dict(title=rest,rows=[],table=len(P['tables'])-1))
-            elif here=='fares': P['fares'].append(dict(title=rest,rows=[]))
+            elif here in('fares','index'): P.setdefault(here,[]).append(dict(title=rest,rows=[]))
             elif here=='skipped' and rest: P['skipped'].append(rest)
             elif here=='signs' and h[2].strip(): P['errors'].append((no,'[signs] takes no name'))
             continue
@@ -57,7 +57,7 @@ def load(p):
             if e: P['signs'][k.split(' (')[0].strip()]=v.strip()
             elif P['signs']: x=list(P['signs'])[-1]; P['signs'][x]+=' '+l
         elif here=='note': P['notes'][-1]['text']+='\n'+l
-        elif here in('equipment','fares'): P[here][-1]['rows'].append([x.strip() for x in l.split('|')])
+        elif here in('equipment','fares','index'): P[here][-1]['rows'].append([x.strip() for x in l.split('|')])
         elif here=='skipped': P['skipped'].append(l)
         else:
             m=re.match(r'^(note|name|kind)\s+(\S+(?:,\s*\S+)*)(\s+rows\s+.*?)?\s*=\s*(.*)$',l)

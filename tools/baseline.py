@@ -11,7 +11,7 @@ R=Path(__file__).resolve().parent.parent; T=Path(os.environ.get('TRANSCRIPTS') o
 TIME=re.compile(r'^(?P<sign>.*?)(?P<h>1[0-2]|0?[1-9])(?P<m>[0-5]\d)(?P<p>p?)(?P<after>[^\d\s?]*)(?P<q>\??)$')
 WORD=re.compile(r'^[A-Za-z][A-Za-z_.,&\'’/-]{2,}.*$'); MARKS={'AM','PM','Noon','Night','Midnight','A.M.','P.M.','NOON','NIGHT'}
 HEAD={'format','page','printed','kind','company','text'}; TABLE={'from','at','date','clock','company','reads','cols','days','text','kind'}
-BLOCKS={'signs','table','train','note','equipment','fares','skipped'}
+BLOCKS={'signs','table','train','note','equipment','fares','index','skipped'}
 norm=lambda s:re.sub(r'\s+',' ',s).strip()
 
 def split(s,known):
@@ -74,7 +74,7 @@ def read(text,name):
             if here in('table','train'):
                 how=next((w for w in('across','departures') if q.split()[-1:]==[w]),None); tab=last=dict(line=n,type=here,id=q[:-len(how)].strip() if how else q,layout=how or 'columns',title=rest,head=[],signs=[],columns=[],about=[],rows=[]); P['tables'].append(tab)
             elif here=='note': last=dict(line=n,text=[rest],table=len(P['tables'])-1); P['notes'].append(last)
-            elif here in('equipment','fares'): last=dict(line=n,title=rest,rows=[],table=len(P['tables'])-1); P[here].append(last)
+            elif here in('equipment','fares','index'): last=dict(line=n,title=rest,rows=[],table=len(P['tables'])-1); P.setdefault(here,[]).append(last)
             elif here=='skipped': last=dict(line=n,text=[rest] if rest else []); P['skipped'].append(last)
             elif here=='signs': P.setdefault('signs_at',[]).append(n)
             if here!='signs' and h[2] and here not in('table','train'): bad.append((n,f'[{here}] takes no name'))
@@ -89,7 +89,7 @@ def read(text,name):
             elif P['signs']: P['signs'][-1].setdefault('more',[]).append(l)
             else: bad.append((n,'not understood: '+l[:70]))
         elif here in('note','skipped'): last['text'].append(l)
-        elif here in('equipment','fares'): last['rows'].append(dict(line=n,cells=[x.strip() for x in l.split('|')]))
+        elif here in('equipment','fares','index'): last['rows'].append(dict(line=n,cells=[x.strip() for x in l.split('|')]))
         else: line(tab,n,l,bad,sign)
     for t in P['tables']:
         if not t['rows'] and t['columns'] and any(c['head']!='-' for c in t['columns']): bad.append((t['line'],'a table with columns and no rows: '+(t['title'] or t['id'])[:60]))
@@ -164,8 +164,8 @@ def write(P):
     for k in('notes','skipped'):
         for x in P[k]:
             t=x['text']; put(x['line'],f"[{k.rstrip('s') if k=='notes' else k}] "+(t[0] if t else '')); more+=t[1:]
-    for k in('equipment','fares'):
-        for x in P[k]:
+    for k in('equipment','fares','index'):
+        for x in P.get(k,[]):
             put(x['line'],f"[{k}] {x['title']}")
             for r in x['rows']: put(r['line'],' | '.join(r['cells']))
     for t in P['tables']:
