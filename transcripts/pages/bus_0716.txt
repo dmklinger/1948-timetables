@@ -1,0 +1,135 @@
+format: 2
+page: bus_0716
+printed: 712
+kind: timetable
+company: Carolina Trailways
+text: Ride the Trailmaster for added travel pleasure. Wider larger seats. Better visibility. More baggage room.
+text: All schedules shown Eastern Standard Time
+
+[signs]
+● = Denotes change of bus.
+Sun = Sunday only.
+■ = Daily except Saturday and Sunday.
+A = Charlotte buses enter Durham on U.S. 15-501, NC 751 and NC 55.
+B = Hope Valley buses enter Durham through Hope Valley cut off and NC 55.
+C = All other local buses enter Durham on Chapel Hill Road by Five Points.
+ExS = Except Sunday
+▲ = ? not explained (printed before station names)
+→ = ? not explained (curved arrow in column 109 at Durham, pointing into column 27)
+f = ? not explained (flag stop)
+
+[table 6739] Raleigh-Durham-Chapel Hill
+at: 0.05 0.09 0.74 0.27
+date: 1948-05-25
+reads: down
+clock: Eastern Standard
+cols: | 1 5 9 11/100 100 141 13 100@2 147/100 187 153 107/100 17/100 21/100 149 19 189/100 23/100 25/100 127/100 109 27 157
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ | A A A C C . . B . . . C C C . . C C B A . A .
+| ^ | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM
+| lv Raleigh, N.C. {▲} | 100 300 430 600 . 630 720 . 730 800 800 900 900 1000 1000 1015 1100 1100 1201p 1230p 100p 100p 200p
+| Bon Air | - - - - . - - . - - - - - - - - - - - - - - -
+| Nat Beals | - - - - . - - . - - - - - - - - - - - - - - -
+| Westover | - - - - . 639 729 . 739 - 812 - - - 1012 1024 - - - 1239p - - 212p
+| Jones Esso Sta. | - - - - . 640 730 . 740 - 813 - - - 1013 1025 - - - 1240p - - 213p
+| Cary (Jct. 1-70) {▲} | - - - - . 645 733 . 745 - 818 - - - 1018 1028 - - - 1245p - - 218p
+| Cary Drug Store {▲} | - - - - . 650 735 . 750 - 820 - - - 1020 1030 - - - 1250p - - 220p
+| Morrisville {▲} | - - - - . 700 742 . 800 - . - - - 1030 1037 - - - 100p - - .
+| Nelson | - - - - . 710 750 . 810 - . - - - 1040 1045 - - - 110p - - .
+| Lowe's Grove | - - - - . - 754 . - - . - - - - 1049 - - - - - - .
+| Try Me Station | 115 317 445 617 . - - . - - . - 917 1017 - - - 1117 1217p - - 117p .
+| Ral.-Dur. Airport | - - - - . - - . - - . - - - - - - - - - - - .
+| Wilson's Station | 128 331 458 631 . - - . - - . - 931 1031 - - - 1131 1231p - - 131p .
+| ar Durham {▲} | 140 345 510 645 . 730 - . 830 835 . 935 945 1045 1100 - 1135 1145 1245p 130p 135p 145p .
+| lv Durham {▲} | 140 345 510 ●645 715 . - 745 ●830 . . ●945 ●945 ●1045 . - ●1145 ●1145 ●1245p ●145p → 145p .
+| Hope Valley | - - - - - . - 800 - . . - - - . - - - 100p - . - .
+| ar Chapel Hill {▲} | 205 410 530 715 745 . 810 815 900 . . 1015 1015 1115 . 1105 1215p 1215p 115p 215p . 210p .
+| ar Carrboro, N.C. | 208 413 533 . . . 813 . . . . . . . . 1108 . . . . . 213p .
+
+[table 6739] Raleigh-Durham-Chapel Hill (afternoon)
+at: 0.05 0.27 0.74 0.45
+date: 1948-05-25
+reads: down
+clock: Eastern Standard
+cols: | 29/100 131 35/100 133/100 191 31/100 135/100 37 39 111 137/100 159 139 43 100 161 193 33 143/100 49/100 151 195/100
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ | C C C C . C C . A . B . . C . . . . C C . C
+| ^ | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Raleigh, N.C. {▲} | 200p 200p 300p 300p 315p 400p 400p 415p 500p 515p 515p 525p 550p 600p . 715p 730p 845p 1000p 1030p 1030p 1130p
+| Bon Air | - - - - - - - - - - - - - - . - - - 1008p - - -
+| Nat Beals | - - - - - - - - - - - - - - . - - - 1014p - - -
+| Westover | - 209p - - - - 409p 424p - - 524p 537p 559p - . 727p - - - - 1039p -
+| Jones Esso Sta. | - 210p - - - - 410p 425p - - 525p 538p 600p - . 728p - - 1015p - 1040p -
+| Cary (Jct. 1-70) {▲} | - 215p - - - - 415p 428p - - 530p 545p 605p - . 733p - - 1018p - f -
+| Cary (Drug Store) {▲} | - 220p - - - - 420p 430p - - 535p 550p 610p - . 735p - - 1020p - 1045p -
+| Morrisville {▲} | - 230p - - - - 430p 437p - - 545p . 620p - . . - - 1030p - . -
+| Nelson | - 240p - - - - 440p 445p - - 555p . 630p - . . - - 1040p - . -
+| Lowe's Grove | - - - - - - - 449p - - - . - - . . 747p - - - . -
+| Try Me Station | 217p - 317p 320p - 417p - - 517p - - . - 617p . . - 902p - 1045p . -
+| Ral.-Dur. Airport | - - - 333p - - - - - - - . - - . . - - - - . -
+| Wilson's Station | 231p - 331p 346p - 431p - - 531p - - . - 631p . . 801p 916p - 1058p . -
+| ar Durham {▲} | 245p 300p 345p 400p 350p 445p 500p - 545p 550p 615p . 650p 645p . . 815p 920p 1100p 1110p . 1205
+| lv Durham {▲} | ●245p . ●345p . . ●445p ●515p - 545p . ●615p . . . 745p . . 920p ●1130p ●1130p . .
+| Hope Valley | - . - . . - - - - . 630p . . . - . . - - - . .
+| ar Chapel Hill {▲} | 315p . 415p . . 515p 545p 505p 610p . 645p . . . 815p . . 945p 1201 1201 . .
+| ar Carrboro, N.C. | . . . . . . . 508p 613p . . . . . . . . 947p . . . .
+
+[table 6739] Chapel Hill-Durham-Raleigh
+at: 0.05 0.46 0.75 0.64
+date: 1948-05-25
+reads: down
+clock: Eastern Standard
+cols: | 196 46/100 46 50 186 148 100 126 4 128/100 164 188/100 8/100 140 100@2 10 154 12/100 106 32/100 132 14 134/100 190
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Sun Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ | . C A . . . C . . C . B C . C . . C . C . . C .
+| ^ | AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM
+| lv Carrboro, N.C. | . . 1247 . . . . . 732 . . . . . . 1052 . . . . . 127p . .
+| lv Chapel Hill {▲} | . 1201 1250 . . . 715 . 735 800 . 900 945 . 1055 1055 . 1145 . 1245p . 130p 145p .
+| Hope Valley | . - - . . . - . - - . 915 - . - - . - . - . - - .
+| ar Durham {▲} | . 1230 115 . . . 745 . - 830 . 930 1015 . 1125 - . 1215p . 115p . - 215p .
+| lv Durham {▲} | 115 ●115 115 355 515 630 . 730 - ●830 . ●935 ●1020 1100 . - . ●1220p 120p ●115p 130p - ●215p 245p
+| Wilson's Station | - 125 125 405 529 - . - - - . 949 1034 - . - . 1234p - 129p - - 229p -
+| Ral-Durham Airport | - - - - - - . - - - . - - - . - . - - - - - - -
+| Try Me Station | - 135 135 415 543 - . - - - . 1003 1048 - . - . 1248p - 143p - - 243p -
+| Lowe's Grove | - - - - - - . - 754 - . - - - . 1111 . - - - - 146p - -
+| Nelson | - - - - - 650 . 750 756 850 . - - 1120 . 1116 . - - - 150p 151p - -
+| Morrisville {▲} | - - - - - 700 [ExS_AM] 800 804 900 . - - 1130 . 1124 . - - - 200p 159p - -
+| Cary (Drug Store) {▲} | - - - - - 710 730 810 810 910 935 - - 1140 . 1130 1140 - - - 210p 205p - -
+| Cary (Jct. 1-70) {▲} | - - - - - 715 735 815 812 915 935 - - 1145 . 1132 1142 - - - 215p 207p - -
+| Jones Esso Sta. | - - - - - 720 740 820 815 920 942 - - 1150 . 1135 1147 - - - 220p 210p - -
+| Westover | - - - - - 721 741 821 816 921 943 - - 1151 . 1136 1148 - - - 221p 211p - -
+| Nat Beals | - - - - - - - - - - - - - - . - - - - - - - - -
+| Bon Air | - - - - - - - - - - - - - - . - - - - - - - - -
+| ar Raleigh, N.C. {▲} | 150 150 150 430 600 730 800 830 825 930 955 1020 1105 1201p . 1145 1201p 105p 200p 200p 230p 220p 300p 320p
+note 100@2 = Printed in the column below Durham: "Run No. 164 ExS AM". The times from Cary (Drug Store) on are those of run 164 except Sunday.
+
+[table 6739] Chapel Hill-Durham-Raleigh (afternoon)
+at: 0.05 0.64 0.75 0.81
+date: 1948-05-25
+reads: down
+clock: Eastern Standard
+cols: | 182 18/100 136/100 20 108 24/100 158 138/100 192 42/100 26 28 100 30 142 160 36/100 110 194 38 162 40
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+| ^ | . B C A . C . C . C . . B A . . C . . . . .
+| ^ | PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Carrboro, N.C. | . . . 352p . . . . . . 547p . . 752p . . . . . . . 1127p
+| lv Chapel Hill {▲} | . 245p 345p 355p . 430p . 515p . 545p 550p . 715p 755p . . 845p 910p . . . 1130p
+| Hope Valley | . 300p - - . - . - . - - . 730p - . . - - . . . -
+| ar Durham {▲} | . 315p 415p 420p . 500p . 545p . 615p - . 745p 820p . . 915p - . . . 1155p
+| lv Durham {▲ ●} | 300p ●320p ●415p 420p 445p ●520p . ●600p 605p ●620p - 720p . 830p 900p . ●920p - 930p 1020p . 1155p
+| Wilson's Station | - 332p - 432p - 532p . - - 630p - 734p . 844p - . 932p - - 1034p . 1207
+| Ral-Durham Airport | - - - - - - . - - - - - . - - . - - - - . -
+| Try Me Station | - 345p - 445p - 545p . - - 648p - 748p . 858p - . 945p - - 1048p . 1220
+| Lowe's Grove | - - - - - - . - - - 606p - . - - . - - - - . -
+| Nelson | 320p - 435p - - - . 620p - - 616p - . - 920p . - - - - . -
+| Morrisville {▲} | 330p - 445p - - - . 630p - - 618p - . - 930p . - - - - . -
+| Cary (Drug Store) {▲} | 340p - 455p - - - 605p 640p - - 625p - . - 940p 905p - - - - f -
+| Cary (Jct. 1-70) {▲} | 345p - 500p - - - 607p 645p - - 627p - . - 945p 907p - - - - f -
+| Jones Esso Sta. | 350p - 505p - - - 612p 650p - - 630p - . - 950p 912p - - - - f -
+| Westover | 351p - 506p - - - 613p 651p - - 631p - . - 951p 913p - - - - f -
+| Nat Beals | - - - - - - - - - - - - . - - - - - - - - -
+| Bon Air | - - - - - - - - - - - - . - - - - - - - - -
+| ar Raleigh, N.C. {▲} | 400p 400p 515p 500p 520p 600p 625p 700p 640p 705p 640p 805p . 915p 1000p 925p 1000p 955p 1005p 1105p 1115p 1235
+
+[note] MISPRINT? Table 6739, run 42 at Raleigh: the last figure is broken in print and looks like "7 0F"; read as 7 05 PM.
+[skipped] advertisement drawings beside the tables (seats, window, baggage rack)

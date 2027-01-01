@@ -1,0 +1,179 @@
+format: 2
+page: bus_0718
+printed: 714
+kind: timetable
+company: Carolina Trailways
+text: All schedules shown Eastern Standard Time
+
+[signs]
+‖ = Meal stop.
+TNY = Through buses, no change between Charlotte, N.C. and New York City.
+TW = Through buses, no change between Charlotte, N.C. and Washington, D.C.
+● = Change buses.
+(CCC) = Carolina Coach Co.
+(VSL) = Virginia Stage Lines.
+(STS) = Safeway Trailways System.
+(CSS) = Carolina Scenic Stages.
+X = Express run.
+f = Flag stop.
+▲ = Agency Stations.
+
+[table 6744] Augusta-Charlotte-Washington-New York
+at: 0.03 0.09 0.64 0.54
+date: 1948-06-10
+clock: Eastern Standard
+cols: - - - 124 122 - 120 - 116 | - 117 115 - 119 - - 123
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+. . . TNY TW . TNY . TW | ^ | . TNY TW . TNY . . TW
+. . . . . . X . . | ^ | . X X . X . . .
+AM PM AM PM PM PM AM AM PM | ^ | AM PM PM PM AM PM AM AM
+. 910p . 410p 110p . 655 . 910p | lv Augusta, Ga. {▲} (CSS) ar | . 1225p 445p . 1255 . . 745
+. 945p . 445p 145p . 730 . 945p | Trenton, S.C. | . 1155 410p . 1220 . . -
+. 1000p . 500p 200p . 745 . 1000p | Johnston | . 1140 355p . 1205 . . 650
+. 1020p . 520p 220p . 805 . 1020p | Saluda | . 1120 335p . 1145p . . -
+. 1100p . 600p 300p . 845 . 1055p | Newberry | . 1010 255p . 1040p . . -
+. 1125p . 625p 325p . 910 . 1125p | Whitmire | . 940 230p . 1015p . . -
+. 1150p . 650p 350p . 935 . 1150p | Union | . 915 200p . 945p . . -
+. 1212 . 712p 412p . 952 . 1212 | Adamsburg | . 858 143p . 928p . . -
+. 1220 . 720p 420p . 1000 . 1220 | Lockhart | . 850 135p . 920p . . -
+. 1250 . 750p 450p . 1030 . 1250 | Sharon | . 820 105p . 850p . . -
+. 100 . 800p 500p . 1040 . 100 | York, S.C. {▲} | . 810 1255p . 840p . . -
+. 155 . 855p 555p . 1135 . 155 | ar Charlotte, N.C. {▲} (CSS) lv | . 715 1201p . 745p . . 240
+. 215 1201 930p 630p 130p 1205p 930 630 | lv Charlotte, N.C. {▲} (CCC) ar | 425 635 1135 635p 710p 955p 1240 220
+. 230 1215 - - 145p - 945 - | Newell | 410 - - 620p - 940p - -
+. - - 945p 645p - - - 645 | Meckbg Co. Home | - - - - - - 1225 200
+. 255 1240 1010p 710p 210p 1240p 1010 710 | Concord {▲} | 345 - 1100 550p - 910p 1155p 145
+. 310 1255 1025p 725p 230p 1255p 1030 730 | Kannapolis {▲} | 325 - 1045 530p - 850p 1135p 130
+. 318 103 1032p 732p 240p - 1040 737 | Landis {▲} | 318 - - 523p - 843p 1128p 123
+. 323 108 1037p 737p 245p - 1045 745 | China Grove {▲} | 313 - - 518p - 838p 1123p 118
+. 340 125 1055p 755p 305p 125p 1105 805 | ar Salisbury {▲} lv | 255 525 1015 500p 555p 820p 1105p 100
+525 345 ●130 1055p 805p 310p 130p 1110 805 | lv Salisbury {▲} ar | 255 525 1015 455p 555p 815p 1100p 100
+555 415 200 1125p 835p 340p 155p 1140 835 | Lexington {▲} | 225 457 950 425p 530p 745p 1030p 1230
+620 435 220 1145p 855p 405p - 1205p 900 | Thomasville {▲} | 205 - - 400p - 720p 1005p 1210
+640 455 240 1159p 910p 425p 225p 1225p 920 | High Point {▲} | 150 425 915 340p 500p 700p 945p 1155p
+720 530 315 1240 950p 505p 300p 105p 1000 | ar Greensboro {▲} lv | 115 350 840 300p 420p 620p 905p 1120p
+730 540 325 1250 1000p 515p 310p 115p 1015 | lv Greensboro {▲} ar | 100 340 810 250p 410p 610p 855p 1100p
+753 603 348 f f 538p f 138p f | Sedalia {▲} | 1240 f f 227p f 547p 832p f
+- - 406 f f - f - f | Correct Time Inn | - f f - f - - f
+806 616 - - - 551p - 151p - | Gibsonville | 1228 - - 214p - 534p 819p -
+820 630 415 130 1040p 605p 350p 205p 1055 | ar Burlington, N.C. {▲} (CCC) lv | ●1215 300 730 ●200p 330p ●520p ●805p 1020p
+●830 ●630 ●445 130 1040p ●635p 350p ●205p 1100 | lv Burlington, N.C. {▲} (VSL) ar | 1205 300 730 135p 330p 520p 755p 1020p
+950 745 600 245 1155p 755p 505p 320p 1220p | ar Danville, Va. {▲} lv | 1045p 145 615 1215p 215p 400p 635p 900p
+1000 800 615 255 1215 810p 515p 330p 1250p | lv Danville, Va. {▲} ar | 1035p 140 605 1150 210p 345p 620p 855p
+1030 832 643 320 1240 840p - 403p 125p | Chatham | 1005p 115 - 1120 - 313p 550p 825p
+1159 955 815 440 150 1005p 655p 530p 250p | ar Lynchburg {▲} lv | 845p 1201 430 950 1230p 145p 420p 655p
+1215p 1005 820 450 150 1015p 730p 545p 300p | lv Lynchburg {▲} ar | 830p 1155p 425 935 1201p 135p 405p 635p
+1242p 1029 844 520 - 1045p - 609p 324p | Amherst | 803p 1134p - 906 - 106p 338p 611p
+118p 1103 918 556 - 1121p - 645p 400p | Lovington | 727p 1102p - 825 - 1225p 302p 535p
+215p 1205p 1020 645 325 1210 910p 745p 500p | ar Charlottesville {▲} lv | 630p 1005p 245 735 1020 1135 205p 435p
+230p 1230p 1035 705 330 1235 920p 800p 530p | lv Charlottesville {▲} ar | 605p 945p 230 715 1010 1120 150p 420p
+345p 200p 1201p 815 430 154 1029p 930p 700p | Culpeper | 450p 835p - 540 - 1005 1220p 255p
+430p 245p 1245p 900 500 240 - 1010p 740p | Warrenton | 405p 750p - 453 - 921 1138 208p
+458p 313p 113p 926 528 306 - 1038p 808p | Centerville | 335p 720p - 425 - 850 1107 137p
+555p 410p 210p 1015 620 350 1210 1130p 900p | ar Washington, D.C. {▲} (VSL) lv | ●245p 630p ●1145p ●345 730 ●800 ●1015 ●1245p
+●630p ●430p ●230p 1030 ●640 ●430 1230 ●1230 ●930p | lv Washington, D.C. {▲} (STS) ar | 215p 615p 1130p 315 700 700 . 1220p
+750p 550p 350p 1150 755 540 135 135 1045p | Baltimore, Md. {▲} | 100p 500p 1015p 205 545 545 . 1100
+- - - - - - 318 318 - | Wilmington, Del. {▲} | - - 820p - - - . -
+933p 733p 539p 133p 938 723 - - 1228 | Oxford, Pa. {▲} | 1105 312p - 1227 418 418 . 917
+1123p 923p 725p 330p 1130 915 425 425 213 | ar Philadelphia, Pa. {▲} lv | 905 115p 700p 1040p 235 235 . 715
+1234 1034p 834p 450p 1250p 1035 530 530 324 | Trenton, N.J. {▲} | 747 1152 550p 927p 134 134 . 603
+200 1201 1000p 619p 229p 1214p 715 715 448 | Elizabeth {▲} | 615 1015 - 755p 1215 1215 . 435
+215 1215 1015p 629p 244p 1229p 730 730 503 | Newark, N.J. {▲} | 600 1000 400p 740p 1159p 1159p . 425
+245 1245 1045p 715p 315p 100p 800 800 530 | ar New York, N.Y. {▲} (STS) lv | 530 930 330p 700p 1130p 1130p . 400
+note 123 rows Saluda to York, S.C. = Via Columbia
+
+[table 6744A] Raleigh-Jacksonville
+at: 0.64 0.09 0.95 0.56
+date: 1948-06-25
+clock: Eastern Standard
+cols: 322 408/324 320/472 384 316/318 388 382 312/406 310/410 308 392 | 375 377 303/475 307 309/405 381 311/415 313 385 319 305/413
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+. T . . . . . . . . . | ^ | . . T . . . . . . . .
+PM PM PM PM PM PM PM PM AM AM AM | ^ | AM AM AM AM PM PM PM PM PM PM AM
+1015p 715p 545p 515p 400p 400p 130p 130p 1030 830 700 | lv Raleigh, N.C. {▲} ar | 815 900 1025 1150 155p 300p 620p 800p 845p 1000p 1240
+- - 605p - - - - - - - - | Knightdale | 755 - - - - - - - - - -
+1047p 747p 620p - 500p 432p - 202p 1102 902 - | Wendell {▲} | 742 - 953 1118 123p - 547p 727p - 927p 1208
+1055p 755p 630p - 508p 440p - 220p 1110 910 - | Zebulon {▲} | 733 - 945 1110 115p - 538p 718p - 918p 1159p
+1108p 808p 643p - 520p 453p - 233p 1123 923 - | Middlesex {▲} | 719 - 932 1057 102p - 524p 704p - 904p 1147p
+1118p 817p 653p - 530p 502p - 243p 1133 932 - | Bailey {▲} | 709 - 923 1048 1253p - 514p 654p - 854p 1138p
+1145p 840p 720p 645p 550p 525p 300p 310p 1201p 955 830 | ar Wilson {▲} lv | 645 730 900 1025 1230p 130p 450p 630p 720p 830p 1115p
+1145p 845p 720p . 550p ← . 315p 1201p 1000 . | lv Wilson {▲} ar | . . 855 1025 1230p . 445p 630p . 830p 1110p
+f f f . f . . f f f . | Evansville | . . f f f . f f . f f
+f 905p 734p . 605p . . 335p 1220p 1020 . | Stantonsburg {▲} | . . 835 1005 1215p . 430p 610p . 815p 1053p
+1220 930p 757p . 625p . . 400p 1245p 1045 . | Snow Hill {▲} | . . 815 945 1145 . 400p 545p . 749p 1028p
+f 945p 811p . 640p . . 415p 1257p 1100 . | Wootens X Roads | . . 803 930 1135 . 345p 530p . 735p 1015p
+1245 1000p 825p . 700p . . 430p 110p 1115 . | ar Kinston {▲} lv | . . ●745 915 ●1120 . ●330p 515p . 720p ●1000p
+1245 ●1015p . . ●715p . . ●525p ●115p 1115 . | lv Kinston {▲} ar | . . 730 915 1115 . 310p 515p . 715p 955p
+110 1046p . . 740p . . 556p 146p 1140 . | Hargetts | . . 700 844 1044 . 239p 444p . 644p 924p
+125 1058p . . 755p . . 608p 158p 1155 . | Jarmans | . . 649 832 1032 . 227p 432p . 632p 912p
+135 1103p . . 805p . . 613p 203p 1205p . | Richlands {▲} | . . 644 827 1027 . 222p 427p . 627p 907p
+200 1130p . . 830p . . 640p 230p 1230p . | ar Jacksonville {▲} lv | . . 620 800 1000 . 155p 400p . 600p 840p
+T = Through Coach—No changes between Kinston and Charlotte via Durham, Burlington, Greensboro, High Point and Salisbury.
+← = ? not explained (curved arrow in column 388 at Wilson, pointing into column 316/318)
+
+[table 6745] Raleigh-Wilson-Greenville-Washington
+at: 0.03 0.57 0.71 0.82
+date: 1948-06-25
+clock: Eastern Standard
+cols: 378 322 324 320 384 316/386 388 312 382 310/380 308 392 376 | 375 377 303/389 307 309 381 311/391 313 385 319/395 305 379
+days: SS Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly SS
+PM PM PM PM PM PM PM PM PM AM AM AM AM | ^ | AM AM AM AM PM PM PM PM PM PM AM PM
+. 1015p 715p 545p 515p 430p 400p 130p 130p 1030 830 700 . | lv Raleigh, N.C. {▲} ar | 815 900 1025 1150 155p 300p 620p 800p 845p 1000p 1240 .
+. - - 605p - - - - - - - - . | Knightdale | 755 - - - - - - - - - - .
+. 1047p 747p 620p - 500p 432p 202p - 1102 902 - . | Wendell {▲} | 742 - 953 1118 123p - 547p 727p - 927p - .
+. 1055p 755p 630p - 508p 440p 220p - 1110 910 - . | Zebulon {▲} | 733 - 945 1110 115p - 538p 718p - 918p 1159p .
+. 1108p 808p 643p - 520p 453p 233p - 1123 923 - . | Middlesex {▲} | 719 - 932 1057 102p - 524p 704p - 904p 1147p .
+. 1118p 817p 653p - 530p 502p 243p - 1133 932 - . | Baily {▲} | 709 - 923 1048 1253p - 514p 654p - 854p 1138p .
+. - - - 526p - - - 141p - - 709 . | Garner | - 846 - - - 246p - - 831p - - .
+. - - - 532p - - - 147p - - 715 . | Auburn | - 839 - - - 239p - - 824p - - .
+. - - - 545p - - - 200p - - 725 . | Clayton {▲} | - 825 - - - 225p - - 810p - - .
+. - - - 557p - - - 212p - - 736 . | Flowers Store | - 813 - - - 213p - - 800p - - .
+. - - - 612p - - - 227p - - 743 . | Stancils Chapel | - 800 - - - 200p - - 749p - - .
+. - - - 616p - - - 231p - - 751 . | Moore's School | - 756 - - - 156p - - 746p - - .
+. - - - 624p - - - 239p - - 757 . | Buckhorn X Rds. | - 749 - - - 149p - - 740p - - .
+. - - - 630p - - - 245p - - 803 . | Rock Ridge | - 743 - - - 143p - - 735p - - .
+↶ 1145p 840p 720p 645p 550p 525p 310p 300p 1201p 955 820 . | ar Wilson {▲} lv | 645 730 ●900 1025 1230p 130p ●450p 630p 720p ●830p 1115p ↶
+1145p . . . 720p 555p ← → 310p ●1230p . 820 720 | lv Wilson {▲} ar | . 730 900 . . 125p 440p . 720p 825p . 1115p
+1201 . . . 735p 610p . . 325p 1245p . 835 735 | Saratoga {▲} | . 711 845 . . 105p 420p . 705p 810p . 1056p
+1215 . . . 750p - . . - 1255p . - 750 | Walstonburg | . 701 - . . 1255p 410p . - - . 1046p
+1230 . . . 805p 640p . . - 115p . - 805 | Farmville {▲} | . 650 - . . 1240p 355p . - 750p . 1035p
+- . . . - - . . 345p - . 850 - | Fountain | . - 830 . . - - . 650p - . -
+- . . . - - . . 400p - . 905 - | Falkland | . - 815 . . - - . 635p - . -
+- . . . - - . . 405p - . 910 - | Bruce | . - 810 . . - - . 630p - . -
+100 . . . 835p 710p . . 420p 145p . 925 835 | ar Greenville {▲} lv | . 625 755 . . 1210p 325p . 615p 725p . 1010p
+100 . . . 835p 710p . . 420p 145p . 925 835 | lv Greenville {▲} ar | . 625 755 . . 1205p 325p . 615p 725p . 1010p
+122 . . . 857p 732p . . 442p 207p . 947 857 | Grimesland {▲} | . 603 733 . . 1143 303p . 553p 703p . 951p
+133 . . . 908p 743p . . 454p 219p . 959 908 | Chocowinity | . 551 721 . . 1131 251p . 541p 651p . 940p
+140 . . . 915p 750p . . 500p 225p . 1005 915 | ar Washington {▲} lv | . 545 715 . . 1125 245p . 535p 645p . 935p
+● = Change coaches.
+SS = Sat. and Sun.
+← = ? not explained (curved arrow in column 388 at Wilson, pointing into column 316/386)
+→ = ? not explained (curved arrow in column 312 at Wilson, pointing into column 382)
+↶ = ? not explained (curved arrow at Wilson joining column 322 with column 378, and column 379 with column 305)
+[note] Table 6745, column 322: "Change coaches. SS-Sat. and Sun." is printed sideways below Wilson as a footnote.
+
+[table 6745A] Fayetteville, N.C.-Greenville-Washington, N.C.
+at: 0.70 0.59 0.96 0.82
+date: 1948-05-01
+clock: Eastern Standard
+cols: - - - | - - -
+days: ○ Dly Dly | Dly Dly Dly
+PM PM AM | ^ | AM PM PM
+900p 255p 1010 | lv Fayetteville {▲} ar | 945 530p 945p
+945p 337p 1055 | Dunn {▲} | 905 450p 902p
+958p 348p 1108 | Benson {▲} | 852 437p 850p
+1027p 415p 1135 | Smithfield {▲} | 825 410p 821p
+1035p 423p 1143 | Selma {▲} | 817 402p 813p
+1053p 440p 1201p | Kenley {▲} | 759 344p 754p
+1107p 455p 1215p | Lucama {▲} | 745 330p 740p
+1125p 510p 1230p | ar Wilson {▲ ●} lv | 730 315p 725p
+1145p 540p 1230p | lv Wilson {▲ ●} ar | 730 125p 720p
+1201 555p 1245p | Saratoga {▲} | 711 105p 705p
+1215 - 1255p | Walstonburg | 701 1255p -
+1230 625p 115p | Farmville {▲} | 650 1240p -
+- - - | Fountain | - - 650p
+100 655p 145p | Greenville {▲} | 625 1205p 615p
+122 717p 207p | Grimesland {▲} | 603 1143 553p
+140 735p 225p | ar Washington {▲} lv | 545 1125 535p
+● = Change buses.
+○ = Saturday and Sunday only.

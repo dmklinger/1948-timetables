@@ -1,0 +1,128 @@
+format: 2
+page: bus_0732
+printed: 728
+kind: timetable
+company: Continental Trailways
+text: National Trailways Bus System. America's Finest Bus Service
+text: All Times Shown Are Standard Time
+
+[signs]
+f = Flag stop.
+(1) = Santa Fe Trailways.
+(2) = Denver-Colorado Springs-Pueblo Trailways.
+♦ (a drop-like highway sign) = Highway stop only. Bus will not go into Grapevine.
+(CT) = Central Time.
+(MT) = Mountain Time.
+(PT) = Pacific Time.
+D = New 37 passenger A. C. F's all the way. Through bus between Los Angeles and Dallas. No changes.
+C = New 37 passenger A. C. F.'s all the way. Through bus between Denver and Dallas.
+▲ (small triangle before a station) = ? not explained
+
+[table 6828] Los Angeles-Albuquerque-Denver-Amarillo-Wichita Falls-Ft. Worth-Dallas
+at: 0.04 0.14 0.965 0.81
+date: 1948-06-01
+clock: Standard time: Pacific (PT) California; Mountain (MT) to Tucumcari; Central (CT) from Tucumcari
+text: READ DOWN
+cols: - - - - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+. D . . . C C . . . . . C . . D . D C . | Type of Service
+PM AM AM AM AM PM PM PM PM PM AM PM PM PM PM PM PM PM AM AM | ^
+. 430 . 715 . . . . 1245p . . . . . . 1000p . 1045p . . | lv San Francisco, Calif. {(1)}
+---
+. 600p . 830p . . . . 1230 . . . . . . 930 . 1230p . . | lv Los Angeles, Calif. (PT) {(1)}
+. 330p . 620p . . . . 1045p . . . . . . 700 . 1000 . . | ar Albuquerque, N.M. {(1)}
+. 430p . 650p . . . . 1115p . . . . . . 800 . 1100 . . | lv Albuquerque {(1)}
+. 905p . 1105p . . . . 330 . . . . . . 1215p . 315p . . | ar Tucumcari, N.M. (MT) {(1)}
+. [1110] . [1100] . . . . [1102] . . . . . . [1104] . [1106] . . | Run Numbers
+---
+. 1043p . 1215 . . . . 457 . . . . . . 140p . 430p . . | lv Tucumcari, N.M. (CT)
+. 110 . 245 . . . . 725 . . . . . . 410p . 700p . . | ar Amarillo, Tex. {▲}
+---
+. . . . . 230p 515p . . . . . 1100p . . . . . 800 . | lv Denver, Colo. {(2)}
+. . . . . 440p 725p . . . . . 1255 . . . . . 1010 . | lv Colorado Springs {(2)}
+. . . . . 540p 825p . . . . . 145 . . . . . 1110 . | ar Pueblo {(2)}
+. . . . . 615p 835p . . . . . 155 . . . . . 1140 . | lv Pueblo {(1)}
+. . . . . 935p 1145p . . . . . 450 . . . . . 300p . | ar Lamar, Colo. {▲ (1)}
+. . . . . [1007] [1001] . . . . . [1003] . . . . . [1005] . | Run Numbers
+---
+. . . . . 945p 1155p . . . . . 500 . . . . . 315p . | lv Lamar, Colo. {▲}
+. . . . . 340 550 . . . . . 1125 . . . . . 935p . | ar Amarillo, Tex. {▲}
+---
+. [1222] [1250] [1200] . [1202] [1204] . [1224] [1252] [1206] [1254] [1208] . [1210] [1220] . [1212] [1216] . | Run Numbers
+. 130 . 300 . 400 620 . 745 . 900 . 1150 . 220p 430p . 720p 1005p . | lv Amarillo, Tex. {▲}
+. - . 325 . 425 646 . - . 926 . 1216p . 246p 456p . 748p 1031p . | Washburn
+. - . 341 . 441 703 . - . 942 . 1233p . 303p 513p . 802p 1048p . | Claude {▲}
+. - . 357 . 456 719 . - . 957 . 1249p . 319p 528p . 818p 1104p . | Goodnight {▲}
+. - . f . f f . - . f . f . f f . f f . | Ashtola
+. - . 420 . 519 743 . - . 1021 . 113p . 342p 551p . 843p 1128p . | Clarendon {▲}
+. - . 430 . 529 753 . - . 1031 . 123p . 353p 602p . 854p 1138p . | Lelia Lake {▲}
+. - . 440 . 538 803 . - . 1040 . 132p . 402p 611p . 903p 1147p . | Hedley {▲}
+. - . f . f f . - . f . f . f f . f f . | Giles Corner
+. - . 459 . 557 822 . - . 1059 . 151p . 422p 630p . 922p 1205 . | Memphis {▲}
+. - . 513 . 611 836 . - . 1113 . 205p . 436p 644p . 936p 1219 . | Newlin
+. - . 519 . 617 842 . - . 1119 . 211p . 442p 650p . 942p 1224 . | Estelline {▲}
+. - . 529 . 627 852 . - . 1129 . 221p . 452p 700p . 952p 1234 . | Carey
+. 355 . 542 . 640 907 . 1012 . 1143 . 232p . 505p 711p . 1005p 1247 . | ar Childress {▲}
+---
+. 405 . 555 . 710 917 . 1022 . 1215p . 250p . 530p 735p . 1020p 1257 . | lv Childress {▲}
+. - . 607 . 722 929 . - . 1227p . 302p . 542p - . 1032p 109 . | Kirkland
+. - . 620 . 733 941 . - . 1240p . 315p . 554p - . 1044p 121 . | Goodlett
+. - . 626 . 740 947 . - . 1246p . 321p . 600p - . 1050p 127 . | Acme
+. - . 635 . 749 956 . - . 1255p . 330p . 609p - . 1059p 134 . | Quanah {▲}
+. - . 655 . 810 1017 . - . 116p . 351p . 630p - . 1120p 153 . | Chillicothe {▲}
+. - . 706 . 821 1028 . - . 127p . 402p . 641p - . 1131p 204 . | Tolbert
+. 524 . 720 . 835 1042 . 1143 . 140p . 415p . 655p 855p . 1142p 217 . | ar Vernon {▲}
+---
+. 529 630 750 . 845 1050 . 1148 110p 145p . 425p . 705p 900p . 1150p 222 . | lv Vernon {▲}
+. - f f . f f . - f f . f . f - . f f . | Bourland
+. - 642 802 . 857 1102 . - 122p 156p . 436p . 716p - . 1201 233 . | Oklaunion
+. - 653 811 . 906 1111 . - 132p 205p . 445p . 725p - . 1210 242 . | Harrold {▲}
+. - f f . f f . - f f . f . f - . f f . | Waggoner
+. - 706 822 . 917 1122 . - 143p 216p . 456p . 736p - . 1221 253 . | ar Electra {▲}
+. - 708 824 . 919 1124 . - 145p 218p 458p 458p . 738p - . 1222 253 . | lv Electra {▲}
+. - f f . f f . - f f f f . f - . f f . | Faulk Station
+. - 729 847 . 942 1146 . - 208p 242p 520p 520p . 802p - . 1244 314 . | Iowa Park {▲}
+. 635 752 905 . 1000 1205p . 1255p 227p 300p 535p 535p . 820p 1005p . 100 330 . | ar Wichita Falls {▲}
+[1402] [1322] [1506] [1300] [1406] [1302] [1304] [1502] [1324] [1408] [1306] [1504] [1308] [1410] [1310] [1320] [1400] [1312] [1316] [1404] | Run Numbers
+---
+645 700 800 920 1015 1015 1235p 100p 120p 320p 320p 540p 605p 840p 840p 1020p 115 115 340 350 | lv Wichita Falls {▲}
+- - 825 - - - - 125p - - - 605p - - - - - - - - | Scotland
+- - 834 - - - - 134p - - - 614p - - - - - - - - | Windthorst
+- - 849 - - - - 149p - - - 629p - - - - - - - - | Antelope
+- - 917 - - - - 217p - - - 657p - - - - - - - - | ar Jacksboro {▲}
+- - 927 - - - - 227p - - - 707p - - - - - - - - | lv Jacksboro {▲}
+- - 1002 - - - - 302p - - - 742p - - - - - - - - | Agnes
+- - 1012 - - - - 312p - - - 752p - - - - - - - - | Springtown
+- - 1018 - - - - 318p - - - 758p - - - - - - - - | Midway
+- - 1024 - - - - 324p - - - 804p - - - - - - - - | Azle
+- - 1034 - - - - 334p - - - 814p - - - - - - - - | Lake Worth
+f - - f f f f - - f f - f f f - f f f f | Jolly
+715 - - 950 1046 1046 106p - - 350p 350p - 636p 910p 910p - 143 143 408 418 | Henrietta {▲}
+737 - - 1016 1109 1109 131p - - 412p 412p - 702p 932p 932p - 206 206 430 440 | Bellevue {▲}
+753 805 - 1032 1125 1125 147p - 225p 428p 428p - 718p 948p 948p 1125p 222 222 446 455 | ar Bowie {▲}
+---
+805 815 - 1042 1140 1140 200p - 235p 440p 440p - 730p 1000p 1000p 1135p 232 232 455 505 | lv Bowie {▲}
+814 - - 1048 1149 1149 209p - - 449p 449p - 739p 1009p 1009p - 241 241 504 514 | Fruitland
+819 - - 1053 1154 1154 214p - - 454p 454p - 744p 1014p 1014p - 246 246 509 519 | Sunset {▲}
+830 - - 1105 1205p 1205p 226p - - 505p 505p - 755p 1025p 1025p - 256 256 519 529 | Alvord {▲}
+846 - - 1121 1221p 1221p 242p - - 521p 521p - 811p 1041p 1041p - 310 310 524 543 | ar Decatur {▲}
+906 - - 1141 1240p 1240p 302p - - 541p 541p - 831p 1102p 1102p - 330 330 554 603 | lv Rhome {▲}
+908 - - 1143 1242p 1242p 304p - - 543p 543p - 833p 1104p 1104p - 331 331 555 605 | Rhome {▲}
+- - - - - - - - - - - - - - - - - - - - | Roanoke Jct.
+- - - - - - - - - - - - - - - - - - - - | Grapevine
+924 - - - 1259p - - - - 559p - - - 1120p - - 347 - - 620 | Hicks
+929 - - - 104p - - 355p - 604p - - - 1125p - - 352 - - 626 | Saginaw
+955 - 1058 1202p 130p 101p 323p . - 631p 602p 836p 852p 1150p 1124p - 420 350 614 650 | ar Ft. Worth {▲}
+. - . 1216p . 114p 337p . - . 616p . 905p . 1138p - . ♦402 627 . | lv Ft. Worth {▲}
+---
+. 1015 . 1250p . 150p 410p . 435p . 650p . 935p . 1210 135 . 435 700 . | ar Dallas, Tex. {▲}
+note #2,#16,#18 rows Denver to Amarillo = Thru Bus from Los Angeles
+note #6,#13,#19 rows Los Angeles to Amarillo = Thru Bus from Denver
+note #2 rows Amarillo to Dallas = Gulf Coast Limited
+note #9 rows Amarillo to Ft. Worth = Limited
+note #16 rows Childress to Ft. Worth = Texas Limited
+note #4,#5,#6,#7,#10,#11,#13,#14,#15,#17,#18,#19,#20 rows Scotland to Lake Worth = Via Bowie
+note #3,#8,#12 rows Jolly to Saginaw = Via Jacksboro
+[note] Curved arrows at Wichita Falls in #1, #5, #8, #14, #17 and #20 point down to the run that begins at Wichita Falls.
+[note] MISPRINT? #1 (run 1402) and #17 (run 1400) are headed PM, but all their figures are printed light (AM).
+[note] MISPRINT? #8 (run 1502): the arrival 3 55 PM stands in the Saginaw row, with dashes at Ft. Worth; surely the arrival at Ft. Worth.

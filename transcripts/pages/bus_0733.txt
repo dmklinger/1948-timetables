@@ -1,0 +1,129 @@
+format: 2
+page: bus_0733
+printed: 729
+kind: timetable
+company: Continental Trailways
+text: National Trailways System
+text: All Times Shown Are Standard Time
+
+[signs]
+f = Flag stop.
+(1) = Santa Fe Trailways.
+(2) = Denver-Colorado Springs-Pueblo Trailways.
+♦ (a drop-like highway sign) = Highway stop only, bus will not go into Grapevine.
+(CT) = Central Time.
+(MT) = Mountain Time.
+(PT) = Pacific Time.
+C = New 37 passenger A. C. F.'s all the way. Through bus between Dallas and Denver.
+D = New 37 passenger A. C. F.'s all the way. Through bus between Dallas and Los Angeles. No changes.
+▲ (small triangle before a station) = ? not explained
+□ (small square beside Tucumcari) = ? not explained
+
+[table 6828] Dallas-Ft. Worth-Wichita Falls-Amarillo-Denver-Albuquerque-Los Angeles
+at: 0.03 0.14 0.965 0.78
+date: 1948-06-01
+clock: Standard time: Central (CT) to Tucumcari; Mountain (MT) from Tucumcari; Pacific (PT) California
+text: READ DOWN
+cols: - - - - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+C . . . C . . D . . D . . . C . . C . D | Type of Service
+[1303] [1301] . [1305] [1307] . . [1309] [1311] . [1325] . . [1313] [1323] . . [1317] . [1321] | Run Numbers
+AM AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM | ^
+---
+200 200 . 500 745 . . 830 1130 . 1220p . . 400p 500p . . 745p . 1030p | lv Dallas, Texas {▲}
+- - . - - . . - - . - . . - - . . - . - | ar Fort Worth {▲}
+---
+- - [1401] - - [1403] [1501] - - [1405] - [1503] [1407] - - [1409] [1505] - [1413] - | Run Numbers
+---
+- - 215 - - 800 835 - - 1145 - 215p 400p - - 515p 745p - 1015p - | lv Fort Worth {▲}
+- - 240 - - 830 - - - 1215p - - 430p - - 545p - - 1045p - | Saginaw
+- - 245 - - 835 - - - 1220p - - 435p - - 550p - - 1050p - | Hicks
+♦231 ♦231 - ♦531 820 - - - 1205p - - - - 435p - - - 820p - - | Grapevine
+243 243 - 543 832 - - - 1217p - - - - 447p - - - 832p - - | Roanoke Junction
+302 302 302 602 852 852 - - 1237p 1237p - - 452p 506p - 607p - 852p 1107p - | ar Rhome {▲}
+302 302 302 602 854 854 - - 1239p 1239p - - 454p 508p - 609p - 854p 1109p - | lv Rhome {▲}
+322 322 322 624 917 917 - - 102p 102p - - 516p 530p - 631p - 916p 1131p - | Decatur {▲}
+336 336 336 639 932 932 - - 117p 117p - - 531p 545p - 646p - 931p 1146p - | Alvord {▲}
+346 346 346 649 942 942 - - 127p 127p - - 541p 555p - 656p - 941p 1156p - | Sunset {▲}
+351 351 351 654 947 947 - - 132p 132p - - 546p 600p - 701p - 946p 1201 - | Fruitland
+359 359 359 703 956 956 - 1030 142p 142p 220p - 555p 610p 700p 710p - 955p 1210 1226 | ar Bowie {▲}
+409 409 409 715 1006 1006 - 1040 152p 152p 230p - 605p 620p 715p 720p - 1005p 1220 1235 | lv Bowie {▲}
+424 424 424 732 1023 1023 - - 209p 209p - - 622p 636p - 737p - 1022p 1237 - | Bellevue {▲}
+446 446 446 757 1048 1048 - - 234p 234p - - 646p 701p - 801p - 1047p 102 - | Henrietta {▲}
+f f f f f f - - f f - - f f - f - f f - | Jolly
+- - - - - - 902 - - - - 242p - - - - 812p - - - | Lake Worth
+- - - - - - 912 - - - - 252p - - - - 822p - - - | Azle
+- - - - - - 918 - - - - f - - - - f - - - | Midway
+- - - - - - 925 - - - - 305p - - - - 835p - - - | Springtown
+- - - - - - 935 - - - - 315p - - - - 845p - - - | Agnes
+- - - - - - 1011 - - - - 351p - - - - 921p - - - | ar Jacksboro {▲}
+- - - - - - 1021 - - - - 405p - - - - 935p - - - | lv Jacksboro {▲}
+- - - - - - 1051 - - - - 435p - - - - 1005p - - - | Antelope
+- - - - - - 1107 - - - - 450p - - - - 1020p - - - | Windthorst
+- - - - - - 1116 - - - - 500p - - - - 1029p - - - | Scotland
+514 514 514 825 1115 1115 1140 1145 302p 302p 333p 525p 715p 730p 820p 830p 1055p 1115p 130 140 | ar Wichita Falls {▲}
+---
+[1203] [1201] . [1205] [1207] [1251] . [1209] [1211] [1253] [1225] [1255] . [1213] [1223] . . [1217] . [1221] | Run Numbers
+---
+550 550 . 855 1145 1145 . 1215p 320p 320p 345p 615p . 800p 835p . . 1130p . 150 | lv Wichita Falls {▲}
+607 607 . 914 1205p 1205p . - 338p 338p - 638p . 817p - . . 1147p . - | Iowa Park {▲}
+f f . f f f . - f f - f . f - . . f . - | Faulk Station
+628 628 . 935 1226p 1226p . - 359p 359p - 659p . 838p - . . 1208 . - | ar Electra {▲}
+629 629 . 937 1228p 1228p . - 401p . - 701p . 840p - . . 1209 . - | lv Electra {▲}
+f f . f f f . - f . - f . f - . . f . - | Waggoner
+640 640 . 948 1239p 1239p . - 412p . - 714p . 851p - . . 1220 . - | Harrold {▲}
+649 649 . 957 1248p 1248p . - 421p . - 725p . 901p - . . 1229 . - | Oklaunion
+f f . f f f . - f . - f . f - . . f . - | Bourland
+700 700 . 1008 1259p 1259p . 123p 432p . 452p 737p . 913p 940p . . 1240 . 257 | ar Vernon {▲}
+---
+710 710 . 1020 104p . . 128p 442p . 455p . . 920p 945p . . 1243 . 259 | lv Vernon {▲}
+724 724 . 1034 118p . . - 456p . - . . 934p - . . 1256 . - | Tolbert
+737 737 . 1047 131p . . - 509p . - . . 947p - . . 108 . - | Chillicothe {▲}
+750 756 . 1106 150p . . - 528p . - . . 1006p - . . 127 . - | Quanah {▲}
+805 805 . 1115 159p . . - 537p . - . . 1015p - . . 135 . - | Acme
+811 811 . 1121 205p . . - 543p . - . . 1021p - . . 141 . - | Goodlett
+823 823 . 1133 218p . . - 555p . - . . 1034p - . . 153 . - | Kirkland
+835 835 . 1145 230p . . 246p 607p . 613p . . 1046p 1105p . . 205 . 417 | ar Childress {▲}
+---
+850 850 . 1215p 240p . . 255p 637p . 640p . . 1056p 1115p . . 215 . 421 | lv Childress {▲}
+903 903 . 1229p 254p . . - 650p . - . . 1109p - . . 228 . - | Carey
+914 914 . 1240p 305p . . - 700p . - . . 1120p - . . 238 . - | Estelline {▲}
+919 919 . 1245p 310p . . - 705p . - . . 1125p - . . 243 . - | Newlin
+936 936 . 102p 327p . . - 721p . - . . 1142p - . . 258 . - | Memphis {▲}
+f f . f f . . - f . - . . f - . . f . - | Giles Corner
+953 953 . 119p 344p . . - 738p . - . . 1159p - . . 315 . - | Hedley {▲}
+1003 1003 . 128p 354p . . - 747p . - . . 1208 - . . 324 . - | Lelia Lake {▲}
+1015 1015 . 141p 406p . . - 759p . - . . 1219 - . . 334 . - | Clarendon {▲}
+f f . f f . . - f . - . . f - . . f . - | Ashtola
+1040 1040 . 205p 430p . . - 822p . - . . 1242 - . . 357 . - | Goodnight {▲}
+1056 1056 . 221p 446p . . - 837p . - . . 1258 - . . 414 . - | Claude {▲}
+1112 1112 . 237p 502p . . - 853p . - . . 114 - . . 430 . - | Washburn
+1135 1135 . 300p 525p . . 525p 915p . 909p . . 135 145 . . 450 . 650 | ar Amarillo, Texas {▲}
+---
+[1004] . . . [1006] . . . . . . . . . [1000] . . [1002] . . | Run Numbers
+---
+1210p . . . 550p . . . . . . . . . 205 . . 510 . . | lv Amarillo, Texas {▲}
+410p . . . 947p . . . . . . . . . 605 . . 925 . . | ar Lamar, Colo. {▲}
+425p . . . 1000p . . . . . . . . . 635 . . 940 . . | lv Lamar, Colo. {▲ (1)}
+815p . . . 115 . . . . . . . . . 955 . . 100p . . | ar Pueblo {(1)}
+835p . . . 135 . . . . . . . . . 1005 . . 130p . . | lv Pueblo {(2)}
+935p . . . 230 . . . . . . . . . 1105 . . 225p . . | ar Colorado Springs {(2)}
+1145p . . . 430 . . . . . . . . . 115p . . 425p . . | ar Denver, Colo. {(2)}
+---
+. [1105] . . . . . [1107] . . [1111] . . [1101] . . . . . [1109] | Run Numbers
+---
+. 1230p . . . . . 545p . . 925p . . 200 . . . . . 705 | lv Amarillo, Texas
+. 306p . . . . . 815p . . 1150p . . 427 . . . . . 930 | ar Tucumcari, N.M. {□}
+. 215p . . . . . 735p . . 1105p . . 330 . . . . . 845 | lv Tucumcari, N.M. (MT)
+. 640p . . . . . 1150p . . 310 . . 755 . . . . . 1250p | ar Albuquerque, N.M. {(1)}
+. 800p . . . . . 1245 . . 400 . . 845 . . . . . 135p | lv Albuquerque, N.M. {(1)}
+. 600p . . . . . 1030p . . 140 . . 555 . . . . . 1105 | ar Los Angeles, Cal. (PT)
+---
+. 645 . . . . . 1230p . . 230p . . 925p . . . . . 1132p | ar San Francisco, Cal. {(1)}
+note #8,#15 rows Dallas to Amarillo = Limited
+note #11 rows Dallas to Amarillo = Golden Gate Limited
+note #20 rows Dallas to Amarillo = Pacific Coast Limited
+note #1,#2,#3,#4,#5,#6,#9,#10,#13,#14,#16,#18,#19 rows Lake Worth to Scotland = Via Bowie
+note #7,#12,#17 rows Saginaw to Jolly = Via Jacksboro
+[note] Arrows in #2, #8, #11, #14 and #20 run from Amarillo past the Denver rows down to the Amarillo, Texas departure for Tucumcari and the west.
+[note] Curved arrows at the Wichita Falls departure: #3 points left (on to #2, run 1201), #7 left (on toward #6, run 1251), #13 right (on to #14, run 1213), #16 left (on to #15, run 1223), #17 right (on to #18, run 1217), #19 right (on to #20, run 1221).

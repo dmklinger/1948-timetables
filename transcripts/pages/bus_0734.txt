@@ -1,0 +1,105 @@
+format: 2
+page: bus_0734
+printed: 730
+kind: timetable
+company: Continental Trailways
+text: National Trailways Bus System. America's Finest Bus Service
+text: All Times Shown Are Standard Time
+
+[signs]
+f = Flag stop.
+(1) = Union Bus Lines.
+(2) = Missouri Pacific Trailways.
+♦ (a drop-like sign) = Through bus between Brownsville and Dallas. No changes.
+‡ = Through bus between Corpus Christi and Dallas. No changes.
+■ = Account detour, passengers destined to Hutchins will transfer to local car at Corsicana.
+▲ (small triangle before a station) = ? not explained
+
+[table 6829] Dallas-Fort Worth-Austin-San Antonio-Corpus Christi-Brownsville
+at: 0.03 0.14 0.96 0.68
+date: 1948-06-01
+clock: Standard time
+text: READ DOWN (left), READ UP (right)
+cols: - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM PM PM AM AM AM AM AM AM AM AM | ^ | AM PM PM PM PM PM PM PM PM PM PM AM AM AM AM
+♦ ♦ . . . . ♦ . . ♦ . . ♦ . ♦ | Type of Service | ♦ . ♦ . ♦ . . . . . ♦ ♦ . ♦ .
+1030p 800p . 500p . . 200p 1030 . 1030 . 800 630 . 200 | lv Dallas, Tex. {▲} ar | 1145 . 335p . 345p 705p . 1025p . . 1045p 125 423 645 .
+- - . - . . - - . 1145 . - 735 . - | ar Ft. Worth {▲} lv | - . - . 230p - . - . . 930p - - - .
+- - 715p - 425p 130p - - 900 1150 650 - 740 . - | ar Ft. Worth {▲} ar | - 1238p - 508p 208p - 743p - 1103p . 913p - - - 835
+■- ■- - - - - ■- ■- - - - ■- - . ■- | Hutchins {▲} | ■- - ■- - - ■- - ■- - . - - ■- ■- -
+1103p 834p - - - - 234p 1104 - - - 834 - . 234 | Wilmer {▲} | 1111 - 301p - - 632p - 952p - . - - 352 612 -
+1108p 840p - - - - 240p 1110 - - - 840 - . 239 | Ferris {▲} | 1106 - 256p - - 627p - 947p - . - - 347 607 -
+1118p 849p - - - - 250p 1119 - - - 850 - . 248 | Palmer {▲} | 1056 - 246p - - 617p - 938p - . - - 338 557 -
+1131p 900p 849p - 559p 304p 302p 1132 1034 - 832 903 - . 300 | Ennis {▲} | 1044 1109 234p 339p - 606p 614p 927p 934p . - - 327 545 703
+1139p 910p f - f f 310p 1140 f - f 911 - . 308 | Alma {▲} | 1034 f 224p f - 556p f 919p f . - - 319 535 655
+1144p 916p 902p - 612p 317p 316p 1145 1047 - 835 916 - . 313 | Rice {▲} | 1029 1051 219p 321p - 551p 556p 914p 916p . - - 314 529 650
+1158p 930p 918p 629p 628p 333p 330p 1159 1103 - 850 930 - . 327 | ar Corsicana {▲} lv | 1015 1035 205p 305p - 537p 540p 900p 900p . - 1201 300 515 635
+1208 940p . 635p . . 340p 1225p . - . 940 - . 335 | lv Corsicana {▲} ar | 1005 . 155p . - 529p . 851p . . - 1150p 255 510 .
+1224 956p . 651p . . 356p 1241p . - . 956 - . 351 | Richland {▲} | 949 . 139p . - 513p . 835p . . - 1135p 239 454 .
+1237 1010p . 704p . . 410p 1255p . - . 1010 - . 404 | Wortham {▲} | 936 . 126p . - 500p . 822p . . - 1123p 226 441 .
+1250 1023p . 717p . . 423p 108p . - . 1023 - . 417 | Mexia {▲} | 924 . 114p . - 448p . 810p . . - 1112p 215 430 .
+107 1041p . 735p . . 441p 126p . - . 1041 - . 434 | Grosebeck {▲} | 905 . 1255p . - 429p . 751p . . - 1053p 156 411 .
+120 1054p . 749p . . 454p 139p . - . 1054 - . 447 | Thornton {▲} | 852 . 1242p . - 416p . 738p . . - 1041p 143 359 .
+132 1106p . 801p . . 506p 151p . - . 1106 - . 459 | Kosse | 839 . 1229p . - 403p . 725p . . - 1029p 131 347 .
+144 1119p . 814p . . 519p 204p . - . 1119 - . 512 | Bremond {▲} | 826 . 1217p . - 351p . 712p . . - 1017p 119 335 .
+151 1127p . 822p . . 527p 212p . - . 1127 - . 519 | Hammond | 818 . 1208p . - 342p . 703p . . - 1010p 112 327 .
+202 1138p . 833p . . 539p 224p . - . 1139 - . 530 | Calvert {▲} | 807 . 1157 . - 331p . 652p . . - 959p 101 316 .
+213 1149p . 844p . . 550p 235p . - . 1150 - . 541 | ar Hearne {▲} lv | 755 . 1145 . - 319p . 640p . . - 948p 1250 305 .
+218 1203 . 854p . . 620p 245p . - . 1220p - 929 551 | lv Hearne {▲} ar | 725 . 1115 . - 309p . 618p . 757p - 938p 1240 255 .
+233 1218 . 909p . . 635p 300p . - . 1235p - 946 606 | Gause {▲} | 710 . 1059 . - 254p . 603p . 740p - 923p 1225 240 .
+245 1230 . 922p . . 648p 313p . - . 1248p - 959 619 | Milano {▲} | 657 . 1046 . - 241p . 550p . 727p - 911p 1213 227 .
+259 1244 . 936p . . 703p 328p . - . 103p - 1014 634 | Rockdale {▲} | 644 . 1034 . - 228p . 537p . 714p - 858p 1201 215 .
+316 101 . 954p . . 721p 347p . - . 121p - 1030 652 | Thorndale {▲} | 625 . 1015 . - 209p . 518p . 655p - 840p 1142p 158 .
+324 109 . 1002p . . 729p 355p . - . 129p - 1038 700 | Thrall {▲} | 616 . 1005 . - 200p . 509p . 646p - 832p 1134p 149 .
+334 119 . 1013p . . 739p 405p . - . 139p - 1049 710 | ar Taylor {▲} lv | 606 . 955 . - 150p . 458p . 635p - 822p 1124p 139 .
+336 121 . 1014p . . 742p 408p . - . 142p - 1051 730 | lv Taylor {▲} ar | 603 . 953 . - 123p . 455p . 633p - 820p 1122p 137 .
+349 134 . 1027p . . 755p 420p . - . 155p - 1104 743 | Hutto {▲} | 550 . 940 . - 110p . 443p . 620p - 807p 1109p 124 .
+400 145 . 1039p . . 807p 432p . - . 207p - 1116 755 | Round Rock {▲} | 539 . 929 . - 1259p . 432p . 609p - 756p 1058p 113 .
+433 218 . 1112p . . 840p 505p . - . 240p - 1149 828 | ar Austin {▲} lv | 505 . 855 . - 1225p . 358p . 535p - 723p 1025p 1240 .
+445 230 . 1122p . . 855p 515p . - . 250p - 1204p 838 | lv Austin {▲} ar | 455 . 843 . - 1213p . 348p . 524p - 713p 1013p 1228 .
+513 257 . 1150p . . 923p 544p . - . 319p - 1232p 906 | Buda Jct. | 428 . 816 . - 1146 . 321p . 457p - 646p 946p 1201 .
+518 302 . 1155p . . 928p 549p . - . 324p - 1237p 911 | Kyle {▲} | 423 . 811 . - 1141 . 316p . 452p - 641p 941p 1156p .
+539 316 . 1208 . . 943p 603p . - . 338p - 1253p 925 | San Marcos {▲} | 410 . 758 . - 1128 . 303p . 439p - 628p 928p 1143p .
+548 331 . 1223 . . 958p 618p . - . 353p - 107p 940 | Zorn | 354 . 741 . - 1111 . 246p . 422p - 611p 911p 1126p .
+557 340 . 1232 . . 1007p 627p . - . 402p - 116p 949 | Geronimo | 345 . 732 . - 1102 . 237p . 413p - 602p 902p 1117p .
+608 349 . 1241 . . 1018p 638p . - . 413p - 129p 1000 | Seguin {▲} | 336 . 723 . - 1053 . 228p . 404p - 553p 853p 1108p .
+618 359 . 1251 . . 1028p 647p . - . 423p - 137p 1010 | McQueeney | 325 . 711 . - 1041 . 216p . 352p - 541p 841p 1056p .
+626 407 . 1259 . . 1036p 655p . - . 431p - 145p 1018 | Marion | 317 . 703 . - 1033 . 208p . 344p - 533p 833p 1048p .
+634 415 . 107 . . 1044p 703p . - . 439p - 153p? 1026 | Cibolo | 309 . 655 . - 1025 . 200p . 337p - 531p 825p 1040p .
+638 419 . 111 . . 1048p 708p . - . 443p - 157p 1031 | Schertz | 305 . 651 . - 1021 . 156p . 333p - 521p 821p 1036p .
+640 421 . 113 . . 1050p 710p . - . 445p - 159p 1033 | Randolph Field | 303 . 649 . - 1019 . 154p . 331p - 519p 819p 1034p .
+710 450 . 145 . . 1120p 740p . 715p . 515p 350p 230p 1105 | ar San Antonio {▲} lv | 230 . 615 . 615 945 . 120p . 300p 130p 445p 745p 1000p .
+---
+830 530 . . . . 1230 815p . 815p . 545p 415p . 1130 | lv San Antonio {(1)} ar | 200 . 545 . 530 . . 115p . . 115p 430p 655p 945p .
+415p 1245p . . . . 745 345 . 345 . 1159p 1200 . 645p | ar Harlingen {(1)} lv | 625p . 1055p . 955p . . 545 . . 545 855 1125 225p .
+515p 140p . . . . 840 440 . 440 . 1250 1250 . 750p | ar Brownsville {(1)} lv | 530p . 1000p . 900p . . . . . . 800 1030 130p .
+---
+815 . . . . . . 800p . . . 530p . . 1130 | lv San Antonio {▲} ar | . . . . . . . 1232p . . . 430p 650p 921p .
+853 . . . . . . 838p . . . 608p . . 1208p | Leming | . . . . . . . 1154 . . . 349p 611p 843p .
+906 . . . . . . 851p . . . 621p . . 1221p | Pleasanton {▲} | . . . . . . . 1144 . . . 339p 601p 833p .
+931 . . . . . . 915p . . . 646p . . 1246p | Campbellton {▲} | . . . . . . . 1118 . . . 313p 535p 807p .
+941 . . . . . . 925p . . . 656p . . 1256p | Whitsett | . . . . . . . 1106 . . . 301p 523p 756p .
+947 . . . . . . 931p . . . 702p . . 102p | Suniland | . . . . . . . 1100 . . . 255p 517p 750p .
+959 . . . . . . 943p . . . 714p . . 114p | ar Three Rivers {▲} lv | . . . . . . . 1048 . . . 243p 505p 738p .
+1009 . . . . . . 953p . . . 725p . . 130p | lv Three Rivers {▲} ar | . . . . . . . 1038 . . . 233p 455p 728p .
+- . . . . . . - . . . 735p . . 140p | Oakville | . . . . . . . - . . . 224p - 719p .
+1015 . . . . . . 959p . . . - . . - | Kittie | . . . . . . . 1032 . . . - 449p - .
+1026 . . . . . . 1010p . . . - . . - | George West {▲} | . . . . . . . 1023 . . . - 440p - .
+1034 . . . . . . 1018p . . . 746p . . 151p | Jct. 9 & 202 | . . . . . . . 1014 . . . 213p 429p 708p .
+1105 . . . . . . 1047p . . . 817p . . 221p | Mathis {▲} | . . . . . . . 945 . . . 144p 400p 644p .
+1122 . . . . . . 1104p . . . 834p . . 238p | Elroy {▲} | . . . . . . . 925 . . . 125p 340p 625p .
+1132 . . . . . . 1114p . . . 844p . . 248p | Calallen {▲} | . . . . . . . 915 . . . 115p 330p 615p .
+1202p . . . . . . 1144p . . . 914p . . 318p | ar Corpus Christi {▲} lv | . . . . . . . 845 . . . 1245p 300p 545p .
+---
+1245p . . . . . . 115 . . . 1015p . . 330p | lv Corpus Christi {(1) (2)} ar | . . . . . . . . . . . 1030 255p 520p .
+655p . . . . . . 637 . . . 345 . . 905p | ar Harlingen {(1) (2)} lv | . . . . . . . . . . . 625 855 135p .
+800p . . . . . . 745 . . . 440 . . 1000p | ar Brownsville, Tex. {(1) (2)} lv | . . . . . . . . . . . 530 800 1230p .
+note #4 rows Ft. Worth to Rice = Non Stop
+note #27 rows Ft. Worth to Rice = Non Stop
+note #10,#13 rows Hutchins to Randolph Field = Via Stephenville and Hamilton
+note #20,#26 rows Hutchins to Randolph Field = Via Stephenville and Hamilton
+note #14 rows Corsicana to Bremond = From Shreveport
+note #25 rows Corsicana to Bremond = To Shreveport
+[note] Curved arrows at Corsicana join the Ft. Worth buses with the Dallas buses: read down #3 points to #2, #5 to #4, #6 to #7, #9 to #8, #11 to #12; read up #17 from #16, #19 from #18, #22 from #21, #24 from #23, #30 from #29.
+[note] The sign ‡ is explained at the foot, but the marks at the head of the columns all look like ♦.

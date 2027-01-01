@@ -1,0 +1,65 @@
+format: 2
+page: bus_0717
+printed: 713
+kind: timetable, map
+company: Carolina Trailways
+text: National Trailways Bus System. Faithfully serving our nation in peace
+text: All schedules shown Eastern Standard Time
+
+[signs]
+ExS = Daily except Sunday.
+(NSB) = Norfolk-Southern Bus Co.
+(VDT) = Virginia Dare Transp.
+f = Flag stop.
+▲ = Agency stations to which baggage may be checked.
+● = Change Buses (printed sideways beside the table, with an arrow)
+
+[skipped] map of the Carolina Trailways System and connecting carriers
+
+[table 6743] Raleigh-Rocky Mount-Williamston
+at: 0.03 0.48 0.97 0.81
+date: 1948-05-01
+clock: Eastern Standard
+cols: 358 508 514 512 510 356 506 504 354 502 352 | 363 515 513 501 503 363@2 511 505 359 355 509
+days: Dly Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly | Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM PM PM AM AM AM AM | ^ | AM AM AM AM PM PM PM PM PM PM PM
+1015p 645p 545p 530p 400p 230p 130p 1130 1030 745 445 | lv Raleigh, N.C. {▲} ar | 350 815 845 1025 155p 455p 515p 830p 945p 1025p 1159p
+- - - 555p - - - - - - - | Rolesville {▲} | - - 820 - - - - - - - -
+- - - 608p - - - - - - - | New Hope | - - 807 - - - - - - - -
+- - - 620p - - - - - - - | Bunn {▲} | - - 755 - - - - - - - -
+- - 610p - - - - 1150 - - - | Lake Myra | - 755 - - 138p - - 810p - - -
+1045p 715p 625p - 430p - 200p 1201p - 815 511 | Wendell {▲} | 323 745 - 955 130p - 445p 800p 915p - 1130p
+1055p 725p 640p - 439p - 210p 1210p - 825 520 | Zebulon {▲} | 317 735 - 945 120p - 435p 750p 905p - 1120p
+- - . - - f - - f - - | Stanhope | f . - - - f - - - f -
+1105p 735p . - 448p - 220p 1220p - 835 531 | Pilot | - . - 935 110p - 425p 740p 855p - 1110p
+1125p 753p . 638p 505p - 238p 1238p - 855 549 | Spring Hope {▲} | - . 737 917 1252p - 407p 720p 835p - 1050p
+1145p 810p . 655p 522p - 255p 1255p - 915 605 | Nashville {▲} | - . 720 900 1235p - 350p 703p 815p - 1030p
+1155p 820p . 705p 531p - 305p - - 925 615 | Eason's Store | - . 710 850 1225p - 340p - 805p - 1020p
+- - . - - - - 105p - - - | Sandy Cross | - . - - - - - 653p - - -
+- - . - - - - 115p - - - | Easonburg | - . - - - - - 644p - - -
+1205 830p . 715p 540p 355p 315p 125p 1155 935 625 | ar Rocky Mount {▲} lv | 225 . 700 840 1215p 325p 330p 635p 755p 855p 1010p
+●1215 835p . . 550p . 315p 125p . 935 625 | lv Rocky Mount {▲} ar | 220 . . 830 1215p . 330p 630p 750p . 1010p
+1233 853p . . - . 333p - . - 643 | Heartsease | 207 . . - 1157 . - 612p 732p . -
+- - . . 609p . - 140p . 950 - | Killebrew | - . . 815 - . 315p - - . 955p
+1245 905p . . 625p . 345p 155p . 1005 655 | ar Tarboro {▲} lv | 155 . . 800 1145 . 300p 600p 720p . 940p
+. 905p . . 625p . 345p 208p . 1005 . | lv Tarboro {▲} ar | . . . 800 1145 . 300p 600p . . 940p
+. 929p . . 649p . 409p 224p . 1029 . | Bethel {▲} | . . . 735 1120 . 235p 535p . . 920p
+. 936p . . 656p . 416p 231p . 1036 . | Parmele | . . . 728 1113 . 228p 528p . . 914p
+. 942p . . 702p . 422p 237p . 1042 . | Robersonville {▲} | . . . 722 1107 . 222p 522p . . 909p
+. 951p . . 711p . 431p 246p . 1051 . | Everetts {▲} | . . . 713 1058 . 213p 513p . . 901p
+. 1005p . . 725p . 445p 300p . 1105 . | ar Williamston, N.C. {▲} lv | . . . 700 1045 . 200p 500p . . 850p
+---
+. 1025p . . 740p . 455p 310p . 1115 . | lv Williamston, N.C. {▲} (NSB) ar | . . . . 1035 . 155p 455p . . 850p
+. 1050p . . 805p . 520p 335p . 1140 . | Windsor {▲} | . . . . 1010 . 130p 430p . . 825p
+. 1125p . . 840p . 600p 410p . 1215p . | Edenton {▲} | . . . . 935 . 1255p 355p . . 750p
+. 1153p . . 913p . 623p 443p . 1248p . | Hertford {▲} | . . . . 902 . 1222p 322p . . 717p
+. 1225 . . 945p . 655p 515p . 120p . | ar Elizabeth City {▲} (NSB) lv | . . . . 830 . 1150 250p . . 645p
+. . . . . . 705p 520p . 125p . | lv Elizabeth City {▲} (VDT) (NSB) ar | . . . . 815 . 1140 . . . 640p
+. . . . . . 730p 545p . 150p . | Sligo {▲} (NSB) | . . . . 750 . - . . . 615p
+. . . . . . 920p . . . . | ar Manteo, N.C. {▲} (VDT) lv | . . . . 600 . 940 . . . .
+---
+. . . . . . 515p . . 1110 . | lv Williamston {▲} (NSB) ar | . . . . . . 105p . . . 830p
+. . . . . . 600p . . 1155 . | Plymouth {▲} | . . . . . . 1220p . . . 745p
+. . . . . . f . . f . | Roper | . . . . . . f . . . f
+. . . . . . 630p . . 1230p . | Pea Ridge | . . . . . . 1145 . . . 715p
+. . . . . . 700p . . 100p . | ar Columbia, N.C. {▲} (NSB) lv | . . . . . . 1115 . . . 645p
