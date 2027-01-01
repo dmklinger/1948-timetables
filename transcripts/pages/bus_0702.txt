@@ -1,0 +1,147 @@
+format: 2
+page: bus_0702
+printed: 698
+kind: timetable
+company: Capitol Bus Company
+text: America's Finest Bus Service; National Trailways Bus System
+text: Tables 6707-6708
+text: Joseph L. Maguire, President; 4th and Chestnut Streets, Harrisburg, Pa.; John T. Maguire, Secretary-Treasurer
+
+[signs]
+Dly = Daily.
+▲ = Agency stations.
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+
+[table 6707] Scranton-Avoca-Pittston-Wilkes-Barre-Hazleton
+at: 0.04 0.12 0.73 0.245
+date: 1948-07-01
+clock: Eastern Standard Time
+ExS = Daily except Sundays.
+Sun = Sundays and Holidays.
+▲ = Agency stations to which baggage may be checked.
+‡ = Interstate passengers only. No local service.
+cols: - - - - - - - - - - - - - -
+days: Dly Dly ExS Dly ExS Dly Dly Dly ExS ExS Sun Dly Dly Dly
+AM AM AM AM AM AM PM PM PM PM PM PM PM PM | ^
+215 530 . 815 . 1025 . 140p . . 420p . 615p 900p | Lv Scranton, Pa. {▲ ‡}
+230 545 . 830 . 1040 . 155p . . 435p . 630p 915p | Avoca {▲ ‡}
+240 555 . 840 . 1050 . 205p . . 445p . 640p 925p | Pittston {▲ ‡}
+300 615 . 900 . 1110 . 225p . . 505p . 700p 945p | Ar Wilkes-Barre {▲ ‡}
+305 620 720 905 1101 1115 130p 230p 315p 430p 510p 510p 705p 950p | Lv Wilkes-Barre {▲}
+335 650 750 935 1130 1145 200p 300p 345p 510p 540p 540p 735p 1020p | Konn's Corner
+340 655 755 940 1135 1150 205p 305p 350p 515p 545p 545p 740p 1025p | Nescopeck Pass
+343 658 758 943 1138 1153 208p 308p 353p 518p 548p 548p 743p 1028p | Edgewood
+348 703 800 948 1143 1158 213p 313p 358p 523p 553p 553p 748p 1033p | Drums
+405 720 815 1005 1200p 1215p 230p 330p 415p 530p 610p 605p 805p 1050p | Ar Hazleton, Pa. {▲}
+
+[table 6707 north] Hazleton-Wilkes-Barre-Pittston-Avoca-Scranton
+at: 0.04 0.255 0.73 0.39
+date: 1948-07-01
+clock: Eastern Standard Time
+ExS = Daily except Sundays.
+Sun = Sundays and Holidays.
+▲ = Agency stations to which baggage may be checked.
+‡ = Interstate passengers only. No local service.
+cols: - - - - - - - - - - - - -
+days: ExS ExS Dly Dly Dly Dly Dly ExS Sun Dly Dly Dly Dly
+AM AM AM AM AM PM PM PM PM PM PM PM AM | ^
+625 725 805 1010 1110 130p 320p 415p 545p 605p 735p 1035p 140 | Lv Hazleton, Pa. {▲}
+637 737 817 1022 1122 142p 332p 427p 551p 617p 747p 1047p 152 | Drums
+640 740 823 1028 1128 148p 338p 430p 603p 623p 753p 1053p 158 | Edgewood
+645 745 828 1033 1133 153p 343p 435p 608p 628p 758p 1058p 203 | Nescopeck Pass
+651 751 834 1039 1139 159p 349p 441p 614p 634p 804p 1104p 209 | Konn's Corner
+720 820 905 1110 1210p 230p 420p 515p 645p 705p 835p 1135p 240 | Ar Wilkes-Barre {▲}
+. . . . . . . . . . . . . | Lv Wilkes-Barre {▲ ‡}
+. . 925 . 1230p . 440p . . 725p 855p 1155p 300 | Pittston {▲ ‡}
+. . 933 . 1238p . 448p . . 733p 903p 1203 308 | Avoca {▲ ‡}
+. . 950 . 1255p . 505p . . 750p 920p 1220 325 | Ar Scranton, Pa. {▲ ‡}
+
+[table 6707a] Scranton-Pittston-Wilkes-Barre-Hazleton-Shenandoah-Pottsville-Pine Grove-Indiantown Gap Military Reservation-Harrisburg
+at: 0.04 0.39 0.73 0.636
+date: 1948-07-01
+clock: Eastern Standard Time
+‡ = Interstate passengers only-No local service.
+♦ = No local service.
+Fri = Friday only.
+▲ = Agency stations.
+cols: - - - - - - - - - | - - - - - - - -
+days: Dly Dly Sun Sun Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Fri Dly Dly
+note #4 = Express (printed down the column with an arrow from below Hazleton to Harrisburg)
+note #15 = Express (printed up the column with arrows from Harrisburg to Scranton)
+PM PM PM PM PM AM AM AM AM | ^ | AM PM PM PM PM PM AM AM
+900p 615p 420p 420p 140p 1025 815 530 215 | Lv Scranton, Pa. {▲ ‡} Ar | 950 1255p 505p 750p 920p 800p 1220 325
+915p 630p 435p 430p 155p 1040 830 545 230 | Avoca {▲ ‡} | 933 1238p 448p 733p 903p - 1203 308
+925p 640p 445p 440p 205p 1050 840 555 240 | Pittston {▲ ‡} | 925 1230p 440p 725p 855p - 1155p 300
+945p 700p 505p 455p 225p 1110 900 615 300 | Ar Wilkes-Barre {▲ ‡} Lv | . . . . . - . .
+950p 705p 510p 500p 230p 1115 905 620 305 | Lv Wilkes-Barre {▲} Ar | 905 1210p 420p 705p 835p 720p 1135p 240
+1050p 805p 610p 550p 330p 1215p 1005 720 405 | Hazleton {▲} | 805 1110 320p 605p 735p 625p 1035p 140
+1054p 809p 614p - 334p 1219p 1009 724 409 | West Hazleton {▲} | 802 1107 317p 602p 732p - 1032p 137
+1112p 827p 632p - 352p 1237p 1027 742 427 | Sheppton | 745 1050 300p 545p 715p - 1015p 120
+1119p 834p 639p - 359p 1244p 1034 749 434 | Brandonville | 735 1040 250p 535p 705p - 1005p 110
+1130p 845p 650p - 410p 1255p 1045 800 445 | Shenandoah {▲ ♦} | 725 1030 240p 525p 655p 600p 955p 100
+1138p 853p 658p - 418p 103p 1053 808 453 | Maizeville {♦} | 715 1020 230p 515p 645p - 945p 1250
+1144p 859p 704p - 424p 109p 1059 814 459 | Frackville {▲ ♦} | 710 1015 225p 510p 640p - 940p 1245
+1155p 910p 715p - 435p 120p 1110 825 510 | St. Clair {▲ ♦} | 700 1005 215p 500p 630p - 930p 1235
+1205 920p 725p - 445p 130p 1120 835 520 | Ar Pottsville {▲ ♦} Lv | 650 955 205p 450p 620p - 920p 1225
+1215 930p 735p - 455p 140p 1130 845 530 | Lv Pottsville {▲ ♦} Ar | 640 945 155p 440p 610p - 910p 1215
+1225 940p 745p - 505p 150p 1140 855 540 | Cressona {♦} | 630 935 145p 430p 600p - 900p 1205
+1233 948p 753p - 513p 158p 1148 903 548 | Friedensburg | 622 927 137p 422p 552p - 852p 1157p
+1242 957p 802p - 522p 207p 1157 912 557 | Deturksville | 614 919 129p 414p 544p - 844p 1149p
+1245 1000p 805p - 525p 210p 1200p 915 600 | Pine Grove {▲} | 605 910 120p 405p 535p - 835p 1140p
+1259 1014p 819p - 539p 224p 1214p 929 614 | Suedburg | 557 902 112p 357p 527p - 827p 1132p
+104 1019p 824p - 544p 229p 1219p 934 619 | Twin Grove | 552 857 107p 352p 522p - 822p 1127p
+112 1027p 832p - 552p 237p 1227p 942 627 | Lickdale | 540 845 1255p 340p 510p - 810p 1115p
+115 1030p 835p - 555p 240p 1230p 945 630 | Indiantown Gap Military Reservation | 535 840 1250p 335p 505p - 805p 1110p
+155 1105p 915p 845p 635p 320p 110p 1025 710 | Ar Harrisburg, Pa. {▲} Lv | 500 805 1215p 300p 430p 400p 730p 1035p
+
+[table 6707b] Hanover-Harrisburg
+at: 0.74 0.11 0.96 0.595
+date: 1948-07-01
+clock: Eastern Standard Time
+text: printed sideways on the page
+○ = Saturday, Sunday and Holidays only (January 1, May 30, July 4, Labor Day, Thanksgiving and Christmas).
+◇ = Daily except Sundays and Holidays.
+SH = Sunday and Holidays only.
+♦ = Monday through Friday (except Holidays).
+Sat = Saturday only.
+(1) = Capitol Bus Company.
+cols: - - - - - - - - - - | - - - - - - - -
+days: ○ Dly Dly Dly Dly Sat SH ◇ Dly ♦ | Dly Dly Sat Dly ♦ Dly ○ Dly
+PM PM PM PM AM AM AM AM AM AM | ^ | AM AM PM PM PM PM PM PM
+700p . 245p . . 1000 700 600 . . | Lv Hanover, Pa. Ar | . 945 1245p . . 545p 1000p .
+715p . 300p . . 1015 715 615 . . | Abbottstown | . 930 1230p . . 530p 945p .
+720p . 305p . . 1020 720 620 . . | East Berlin | . 925 1225p . . 525p 940p .
+735p (1) 320p (1) (1) 1035 735 635 (1) (1) | Franklintown | (1) 905 1205p (1) (1) 505p 920p (1)
+740p 740p 325p 225p 1110 1040 740 640 635 610 | Dillsburg | 800 900 1200p 1245p 430p 500p 915p 915p
+745p 745p 330p 230p 1115 1045 745 645 640 615 | Rosegarden | 753 853 1153 1238p 423p 453p 908p 908p
+746p 746p 331p 231p 1116 1046 746 646 641 616 | Grantham Road | 752 852 1152 1237p 422p 452p 907p 907p
+750p 750p 335p 235p 1120 1050 750 650 645 620 | Shepherdstown | 749 849 1149 1234p 419p 449p 904p 904p
+815p ? 400p 300p 1145 1115 815 715 710 645 | Ar Harrisburg, Pa. Lv | 730 830 1130 1215p 400p 430p 845p 845p
+
+[table 6708] Gettysburg-Harrisburg
+at: 0.04 0.64 0.73 0.81
+date: 1948-07-01
+clock: Eastern Standard Time
+company: Gettysburg-Harrisburg Transportation Co.
+text: Fourth and Chestnut Streets, Harrisburg, Pa.
+Sat = Saturday only.
+Sun = Sundays and Holidays.
+ExS = Daily except Sundays and Holidays.
+♦ = Monday through Friday except State and Federal Holidays.
+(1) = Capitol Bus Company.
+cols: - - - - - - - - - | - - - - - - -
+days: Dly Dly Dly Dly Sat Sun ExS Dly ♦ | Dly Dly Sat Dly ♦ Dly Dly
+PM PM PM AM AM AM AM AM AM | ^ | AM AM PM PM PM PM PM
+700p . 145p 1030 . . . 555 530 | Lv Gettysburg, Pa. Ar | 845 . . 130p 515p 545p 1000p
+710p . 155p 1040 . . . 605 540 | Schrivers | 830 . . 115p 500p 530p 945p
+720p . 205p 1050 . . . 615 550 | Heidlersburg | 820 . . 105p 450p 520p 935p
+725p (1) 210p 1055 (1) (1) (1) 620 555 | York Springs | 815 (1) (1) 100p 445p 515p 930p
+730p . 215p 1100p . . . 625 600 | Clear Springs | 805 . . 1250p 435p 505p 920p
+740p 325p 225p 1110p 1040 740 640 635 610 | Dillsburg | 800 900 1200p 1245p 430p 500p 915p
+745p 330p 230p 1115p 1045 745 645 640 615 | Rosegarden | 753 853 1153 1238p 423p 453p 908p
+746p 331p 231p 1116p 1046 746 646 641 616 | Grantham Road | 752 852 1152 1237p 422p 452p 907p
+750p 335p 235p 1120p 1050 750 650 645 620 | Shepherdstown | 749 849 1149 1234p 419p 449p 904p
+815p 400p 300p 1145p 1115p 815 715 710 645 | Ar Harrisburg, Pa. Lv | 730 830 1130 1215p 400p 430p 845p
+[note] MISPRINT? Table 6708, fourth column read down (Dly AM): 11 00, 11 10, 11 15, 11 16, 11 20 and 11 45 at Clear Springs to Harrisburg are printed in bold face (P.M.), meant A.M. (after 10 55 A.M. at York Springs). Likewise 11 15 at Harrisburg in the Sat. AM column, after 10 50 A.M. at Shepherdstown.
+[note] Table 6707b, second column read down: the time at Harrisburg is broken in the print and cannot be read.

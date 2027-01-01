@@ -1,0 +1,167 @@
+format: 2
+page: bus_0700
+printed: 696
+kind: timetable
+company: Capital Motor Lines
+text: America's Finest Bus Service; National Trailways Bus System
+text: Tables 6706-6706a
+
+[signs]
+(a) = Capitol Motor Lines. Hold bus for connection.
+(2) = Continental Trailways.
+(3) = Atlantic Greyhound Lines.
+(4) = Modern Trailways
+(5) = Atlantic Trailways
+(7) = Santa Fe Trailways.
+(8) = Coastal Stages.
+(22) = Virginia Trailways.
+(28) = Smoky Mountain Trailways.
+(36) = Queen City Trailways.
+(37) = Florida Greyhound Lines.
+(38) = Carolina Trailways.
+(70) = (70) or b: Pacific Greyhound Lines.
+(73) = Pennsylvania Greyhound Lines.
+(83) = Richmond Greyhound Lines.
+(86) = (86) or S: Southwestern Greyhound Lines
+S = (86) or S: Southwestern Greyhound Lines
+(88) = Southwestern Greyhound Lines.
+(89) = Dixie Trailways.
+(94) = Teche Greyhound Lines.
+(95) = Tennessee Coach Co.
+(98) = Southern Trailways.
+(100) = Tamiami Trailways.
+♦ (pointed sign) = New Mexico Transportation Co.
+■ = Missouri Pacific Trailways.
+c = (c) Dixie Greyhound Lines.
+d = (d) American-Burlington Buslines.
+(105) = Safeway Trailways.
+(g) = Glades Motor Lines.
+○ = Saturday and Sunday only.
+⊙ = Ticket tear. Change buses.
+▲ = Agency stations to which baggage may be checked.
+(ET) = Eastern Standard Time.
+(CT) = Central Standard Time.
+# = Rest stop.
+‖ = Meal stop.
+T = Through coach, Memphis to Chattanooga.
+L = Limited Ashville to Memphis.
+
+[note] All Times Shown Are Standard Time
+[note] SEE PRECEDING PAGE FOR ADDITIONAL SERVICE
+[note] The time from 12 00 midnight to 11 59 noon is shown in light face type. The time from 12 00 noon to 11 59 midnight is shown in bold face type.
+
+[table 6706] Little Rock-Memphis-Florence-Decatur-Athens-Huntsville-Scottsboro-Chattanooga-Charlotte-Washington, D.C.-Knoxville-Bristol-Atlanta-Jacksonville
+at: 0.05 0.10 0.70 0.49
+date: 1948-05-26
+cols: 78 76 74 72 70 120 | 91 71 73 75 77 121 79 -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+note 78 = T
+note 72 = T
+note 70 = L
+note 71 = T
+note 75 = T
+note 79 = L
+note #1,#2,#3,#4,#5,#6 = Read down. Three more columns at the left (Dly PM, Dly PM, Dly AM) are empty in this section.
+note 74 = A curved arrow at the row Memphis Lv points from this column to column 72.
+note 91 = A curved arrow at the rows Memphis, Tenn. (cd) and Tuscumbia points up into this column from column 71.
+note 121 = A curved arrow at the rows Memphis, Tenn. (cd) and Tuscumbia, pointing up into this column.
+AM PM AM PM PM PM | ^ | AM PM PM PM PM AM PM PM
+715 . . 700p . 1230p | Lv Little Rock, Ark. {■} Ar | . 945p . . . 1010 345p 420p
+↓ 315p 720 ↓ 1145p ↓ | Lv Dallas, Texas {S} Ar | 1056 ↑ . 610p 957p ↑ ↑ ↑
+1130 823 1222 1115p 438p 400p | Ar Memphis, Tenn. {■ S} Lv | 530p 530p . 100 430 610 1130 1230p
+1215p 900 → 1230 500p 410p | Lv Memphis, Tenn. {cd} Ar | ↑ 510p 825p 1115p 345 ↑ 1105 1215p
+510p 135p . 540 925p 858p | Tuscumbia, Ala. {cd} | ↑ 1215p 330p 615p 1100p ↑ 635 715
+525p 150p . 600 940p 915p | Ar Florence, Ala. {cd} Lv | . 1135 315p 535p 1045p . 620 700
+---
+535p 205p 830 615 1201 . | Lv Florence, Ala. {▲} Ar | 810 1125 140p 525p 1035p . 235 .
+612p 244p 909 652 L . | Rogersville {▲} | 725 1046 1258p 446p 954p . L .
+643p #316p #942 723 100 . | Ar Athens {▲} Lv | 650 1015 1226p 415p 921p . 135 .
+643p 321p 947 723 100 . | Lv Athens {▲} Ar | #645 1015 #1221p 415p 921p . 135 .
+#722p #401p #1030 #802 132 . | Ar Huntsville {▲} Lv | 600 936 1141 336p 841p . 103 .
+727p 412p 1045 807 132 . | Lv Huntsville {▲} Ar | . #931 #1130 #331p #830p . 103 .
+751p 437p 1110 831 L . | Gurley {▲} | . 907 1105 307p 807p . L .
+757p 444p 1117 837 L . | Paint Rock {▲} | . 901 1058 301p 800p . L .
+802p 449p 1127 842 L . | Woodville {▲} | . 856 1053 254p 750p . L .
+812p 459p 1137 852 L . | Lim Rock | . 846 1043 246p 740p . L .
+818p 506p 1144 858 L . | Larkinsville | . 840 1036 240p 733p . L .
+#826p #514p #1153 #906 #225 . | Ar Scottsboro {▲} Lv | . 832 1028 232p 725p . 1212 .
+837p 519p 1158 921 235 745 | Lv Scottsboro {▲} Ar | . #817 #1023 #217p #720p 730p #1201 .
+908p 550p 1231p 952 L 821 | Stevenson {▲} | . 746 952 146p 648p 653p L .
+923p 605p 1246p 1007 L 837 | Bridgeport, Ala. {▲} | . 731 937 131p 633p 637p L .
+931p 613p 1255p 1015 L 847 | So. Pittsburg, Tenn. {▲} | . 723 929 123p 625p 627p L .
+942p 625p 107p 1026 L 858 | Jasper {▲} | . 712 917 112p 613p 616p L .
+1025p 710p 150p 1110 415 945 | Ar Chattanooga, Tenn. {▲} Lv | . 630 835 1230p 530p 530p 1020p .
+---
+1040p 715p 500p 1215p 420 1030 | Lv Chattanooga, Tenn. (28) Ar | . 540 540 1201p 235p . 845p 950p
+625 255 1255 820p 1235p 645p | Ar Asheville, N.C. (28) Lv | . 1230 1230 600 830 . 230p 440p
+700 400 120 915p 100p 700p | Lv Asheville, N.C. (36) Ar | . 1230 1130p 535 415 . 215p 430p
+1055 745 500 105 500p 1105p | Ar Charlotte (36) Lv | . 845p 615p 145 1230 . 1015 1230p
+1130 745 530 215 500p 1201 | Lv Charlotte (38) Ar | . 840p 605p 1245 1040p . 935 1135
+305p 1120 905 530 745p 315 | Ar Greensboro (38) Lv | . 500p 325p 905p 755p . 555 800
+315p 1130 915 540 750p 325 | Lv Greensboro (38) Ar | . 450p 315p 855p 745p . 550 750
+600p 220p 1145 815 955p 600 | Ar Raleigh, N.C. (38) Lv | . 200p 100p 600p 500p . 300 430
+615p 330p 1230p 815 1145p 700 | Lv Raleigh, N.C. (3) Ar | . 1136 1008 541p 353p . 115 332
+1107p 837p 522p 107p 428 1143 | Ar Richmond, Va. (3) Lv | . 645 445 1250p 1045 . 830p 1030p
+215 1250 835p 450p 750 250p | Ar Washington, D.C. (83)(22) Lv | . 345 130 900 730 . 530p 645p
+---
+1040p 830p 245p 1130 500 1115 | Lv Chattanooga, Tenn. (95) Ar | . 630 820 1150 505p . 835p .
+305 115 740p 410p 955 325p | Ar Knoxville, Tenn. (95) Lv | . 330 530 900 215p . 545p .
+1025 . 250 840p 320p 700p | Ar Bristol, Tenn.-Va. (95) Lv | . 1115p 1115p 500 800 . 100p .
+1030 . 445 1050p 500p 745p | Lv Bristol, Tenn.-Va. (3) Ar | . 1030p 1030p 405 700 . 1210p .
+110 . 720p 1210p 700 620 | Ar Washington, D.C. (3) Lv | . 800 800 200p 500p . 1040p .
+---
+1145p 830p 345p 1230p 500 1045 | Lv Chattanooga, Tenn. (86) Ar | . 518 814 1137 348p . 933p .
+427 152 907p 533p 1022 429p | Ar Atlanta, Ga. (86) Ar | . 215 416 827 1212p . 557p .
+434p 1218p 838 446 1003p 423 | Ar Jacksonville, Fla. (86) Lv | . 300p 500p 900p 1245 . 700 .
+
+[table 6706 Nashville] Decatur-Athens-Nashville-Birmingham
+at: 0.05 0.486 0.70 0.543
+date: 1948-05-26
+cols: - 78 76 74 72 70 | 91 71 73 75 77 121 79 -
+note #1,#2,#3,#4,#5,#6 = Read down. Two columns at the left and the column under 120 are empty in this section.
+1030 530p 130p 715 500 100 | Lv Nashville, Tenn. (86) Ar | 915 1225p 315p 730p 1115p 950p . 115
+309p 909p 504p 1044 834 428 | Lv Athens, Ala. (86) Lv | 540 852 1140 355p 740p 615p . 940p
+---
+334p 934p 529p 1109 859 453 | Ar Decatur, Ala. (86) Lv | 515 827 1115 330p 715p 550p . 915p
+---
+349p 950p 550p 1124 915 508 | Lv Decatur, Ala. (86) Ar | 457 812 1057 312p 657p 527p . 857p
+---
+620p 1213 815p 200p 1146 730 | Ar Birmingham, Ala. (86) Lv | 230 545 830 1245p 430p 300p . 630p
+
+[table 6706 Florence] Florence-Decatur-Huntsville
+at: 0.05 0.543 0.70 0.665
+date: 1948-05-26
+cols: - - - 78 76 74 72 70 120 | 91 71 73 75 77 121 79 -
+note #1,#2,#3,#4,#5,#6,#7,#8,#9 = Read down.
+. 715p 420p 315p 110p 1030 730 645 530 | Lv Florence, Ala. {▲} Ar | 920 1135 1220p 210p 635p 705p . 1115p
+. 723p 428p 323p 118p 1038 738 653 537 | Sheffield {▲} | 912 1127 1212p 200p 627p 657p . 1108p
+. 728p 433p 328p 123p 1043 743 658 542 | Tuscumbia {▲} | 907 1122 1207p 154p 622p 652p . 1059p
+. 748p 454p 349p 144p 1104 804 719 601 | Leighton {▲} | 846 1101 1146 131p 601p 631p . 1039p
+. 801p 507p 402p 158p 1117 817 732 614 | Town Creek {▲} | 833 1048 1133 118p 548p 618p . 1026p
+. 809p 515p 410p 205p 1125 825 740 622 | Courtland Air Base | 825 1040 1125 110p 540p 610p . 1019p
+. 813p 519p 414p 209p 1129 829 744 626 | Courtland {▲} | 821 1026 1121 106p 536p 606p . 1015p
+. #850p 555p #450p #245p #1205p #905 820 #700 | Ar Decatur {▲} Lv | #745 1000 #1045 #100p #500p #530p . 940p
+615p 900p 605p 615p 255p 1215p 915 . 705 | Lv Decatur {▲} Ar | 735 . 1035 1245p . 520p 540p 930p
+654p 935p 644p 654p 334p 1254p 954 . 742 | Madison | 700 . 956 1206p . 441p 501p 855p
+709p 950p 659p 709p 349p 109p 1009 . 757 | Huntsville Arsenal | 645 . 941 1151 . 426p 446p 840p
+715p 955p 705p 755p 355p 115p 1015 . 803 | Ar Huntsville {▲} Lv | 640 . 935 1145 . 420p 440p 835p
+---
+. . 727p . 412p . 1045 . 807 | Lv Huntsville {▲} Ar | . . 931 1130 . 331p . 820p
+. . 826p . 514p . 1153 . 906 | Scottsboro {▲} | . . 832 1028 . 232p . 710p
+. . 1025p . 710p . 150p . 1110 | Ar Chattanooga, Tenn. {▲} Lv | . . 630 835 . 1230p . 510p
+
+[table 6706a] Brewton, Ala.-Jay-Whiting Field-Pensacola, Fla. Division
+at: 0.05 0.665 0.70 0.775
+date: 1948-05-26
+cols: 273 305 333 303 271 301 331 334 | 302 272 274 304 332 306 334@2
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly
+PM PM PM AM AM AM AM AM | ^ | AM AM PM PM PM PM AM
+. 430p . 1150 . 745 . . | Lv Brewton, Ala. {▲} Ar | 910 . . 235p . 725p .
+. 443p . 1203p . 758 . . | Dixonville, Ala. | 856 . . 221p . 711p .
+811p 456p . 1216p 1158 811 . 1231 | Berrydale, Fla. {▲} | 843 848 1228p 208p . 658p 1231
+↓ 511p . 1229p ↓ ↓ 515 1245 | Jay {▲} | 830 ↑ ↑ ↑ . 645p ↑
+↓ 536p . 1254p ↓ ↓ 540 . | Baker's Store | 805 ↑ ↑ ↑ . 620p ↑
+834p ↓ 405p ↓ 1221p 838 ↓ . | Whiting Field {▲} | ↑ 825 1205p 141p 405p ↑ 1205
+847p 558p 420p 116p 1235p 851 602 . | Milton {▲} | 743 812 1152 128p 350p 558p 1152p
+900p 611p 435p 129p 1249p 904 615 . | Pace {▲} | 730 759 1139 115p 335p 545p 1139p
+930p 640p 505p 200p 120p 935 645 . | Ar Pensacola, Fla. {▲} Lv | 700 730 1110 1245p 305p 515p 1110p
