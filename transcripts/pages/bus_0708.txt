@@ -1,0 +1,134 @@
+format: 2
+page: bus_0708
+printed: 704
+kind: timetable
+company: Carolina Scenic Stages
+text: America's Finest Bus Service
+text: National Trailways Bus System
+text: Tables 6717-6717a
+
+[signs]
+Dly = Daily
+S = S or s: Safeway Trailways.
+V = V or v: Virginia Trailways.
+C = C or c: Carolina Trailways.
+A = A or a: Atlantic Greyhound Corporation.
+s = Safeway Trailways (S or s)
+a = Atlantic Greyhound Corporation (A or a)
+c = Carolina Trailways (C or c)
+n = ? not explained
+(2) = Via Hwy. 49 to Jct. Hwy. 160.
+(3) = Via Salem Xrds. Hwy. 215.
+(4) = Via York, S.C.
+e = Jct. with Asheville-Spartanburg Union schedule.
+▲ = Interline ticket office.
+f = ? not explained (flag stop)
+NS = ? not explained (printed as "N S" at the foot of an arrow)
+
+[table 6717] New York-Raleigh-Burlington-Charlotte-Rock Hill-Great Falls-Columbia-Savannah
+at: 0.125 0.045 0.815 0.775
+date: 6-17-48
+cols: - - - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM PM PM AM AM AM AM AM AM PM PM AM AM AM AM AM | ^ READ DOWN / READ UP | AM PM AM PM PM AM AM PM AM AM PM AM PM PM PM PM AM
+400 . 1130p 700p . . . . . . 330p 330p . . . 930 530 | lv New York, N.Y. {▲ S} ar | 530 . 800 . 100p 800 . . . . 315p . 1045p . 715p . 1245
+603 . 134 927p . . . . . . 550p 550p . . . 1152 747 | Trenton, N.J. {▲} | 324 . 530 . 1035 530 . . . . 1250p . 834p . 450p . 1034p
+740 . 255 1100p . . . . . . 720p 720p . . . 140p 925 | Philadelphia, Pa. {▲} | 220 . 430 . 920 430 . . . . 1135 . 730p . 335p . 930p
+1100 . 545 205 . . . . . . 1015p 1015p . . . 500p 100p | Baltimore, Md. {▲} | 1050p . 135 . 545 135 . . . . 800 . 355p . 1155 . 555p
+1220p . 700 315 . . . . . . 1130p 1130p . . . 615p 215p | ar Washington, D.C. {▲ S} lv | 930p . 1230 . 430 1230 . . . . 640 . 230p . 1030 . 430p
+---
+1245p 1015 730 345 . . . . . . 1145p 1145p . . . 630p 245p | lv Washington, D.C. {▲ V} ar | 900p . 1130p . 350 1210 . . . . 620 . 210p . 1015 . 410p
+435p 205p 1020 735 . . . . . . 245 245 . . . 1005p 630p | Charlottesville, Va. {▲} | 530p . 800p . 1235 920p . . . . 330 . 1035 . 705 . 1230p
+1020p 805p 330p 200p . . . . . . 730 730 . . . 300 1215 | Burlington, N.C. {▲ C} | 1100 . 205p . 535p 350p . . . . 1040p . 445 . 130 . 630
+155 945p 500p 340p . . . . . . 915 915 . . . 425 150 | High Point, N.C. {▲} | 930 . 1225p . 425p 225p . . . . 910p . 240 . 1159p . 455
+220 1240 710p 635p . . . . . . 1135 1135 . . . 635 425 | ar Charlotte, N.C. {▲ C} lv | 630 . 930 . 130p 1205p . . . . 630p . 1201 . 930p . 215
+---
+410p 220p 1100 . . 630 . . . 315 . 100p . . . 930p 730p | lv Richmond, Va. {▲ A} ar | 523p 523p 623p . . 1033p 1230 . 310 . . 545 613 . 753 . 1100
+1040p 929p 550p . . 136p . . . 954 . 741p . . . 402 207 | ar Winston-Salem {▲ A} lv | 1045 1045 1215p . . 300p 600p . 830p . . 1115p 1215 . 115 . 400
+---
+1055p 945p 630p 330p . 207p . 1145 1140 1010 . 830 710 . . 415 255 | lv Winston-Salem {▲ A} ar | 955 1030 1200p 200p . 240p 508p . 716p . 915p 1100p 1200 . 1259 145 339
+110 1204 905p 612p . 422p . 222p 211p 1247p . 1107 950 . . 707 516 | ar Charlotte, N.C. {▲ A} lv | 740 800 925 1125 . 1205p 230p . 445p . 610p 835p 945p . 1040p 1140p 120
+---
+. 600p 200p 1201p 1100 1015 900 900 900 600 430 430 . . . 100 . | lv Raleigh, N.C. {▲ C} ar | 105p 229p 400p 605p 645p . 915p 1100p 955p 1201 . 150 . . 430 . 815
+. 645p 245p 1245p 1145 ↓ 945 935 935 645 510 510 . . . 140 . | Durham {▲} | 1220p ↑ 320p 520p ↑ . 830p 920p ↑ 1120p . 115 . . 355 . ↑
+1030p 800p 400p 200p 100p 1155 1100 1035 1035 800 655 655 . . 310 250 . | Burlington {▲} | 1105 1220p 205p 410p 505p . 705p 805p 830p 1005p 1040p 1205 . . 300 . 635
+1120p 900p 500p 300p 200p 100p 1201p 1125 1125 900 800 800 700 500 400 345 . | Greensboro {▲} | 1010 1130 115p 315p 415p . 615p 715p 750p 915p 1000p 1115p . . 210 . 540
+100 1100p 700p 500p 400p 300p 200p 100p 100p 1100 1000 1000 900 700 535 525 . | Salisbury {▲} | 805 925 1110 110p 210p . 410p 510p 610p 700p 805p 910p . . 1210 . 345
+225 1235 840p 635p 535p 435p 335p 210p 210p 1235p 1135 1135 1035 835 705 650 . | ar Charlotte, N.C. {▲ C} lv | 630 745 930 1130 1230p . 230p 330p 500p 530p 630p 730p . . 1030p . 215
+---
+1030p 715p 200p . . 1045 . . . 800 . . . . . . . | lv Raleigh, N.C. {▲ C} ar | 1201p . 315p . 652p . . . 955p 1100p 1100p . . . . . .
+1140p 835p 325p . . 1220p . . . 920 . . . . . . . | Sanford {▲} | 1040 . 155p . 505p . . . 805p 950p 950p . . . . . .
+1240 1000p 445p . . 130p . . . 1045 . . . . . . . | Biscoe {▲} | 930 . 1245p . 355p . . . 655p 820p 850p . . . . . .
+125 1100p 450p . . 225p . . . 1145 . . . . . . . | Albemarle {▲} | 815 . 1130 . 240p . . . 540p 745p 745p . . . . . .
+230 1205 700p . . 445p . . . 100p . . . . . . . | ar Charlotte, N.C. {▲ C} lv | 700 . 1015 . 130p . . . 430p 630p 630p . . . . . .
+---
+n240 110 905p 645p 545p 435p s400p 235p a215p 130p a1225p 1215p s1045 900 715 a715 s630 | lv Charlotte, N.C. {▲} ar | 630 745 905 1100 1135 s1205p 130p 315p s425p 520p a610p 730p a920p s920p 930p 1100p a100
+247 116 912p 652p 551p 441p ↓ 243p ↓ 138p 1235p ↓ 1053 908 ↓ 723 636 | Wilmont | 622 737 858 1052 ↑ 1155 ↑ 307p 417p 512p ↑ 720p ↑ ↑ 922p ↑ ↑
+251 120 916p 656p 555p 445p ↓ 247p ↓ 142p 1239p ↓ 1057 912 ↓ 727 640 | Brow Hill | 618 733 854 1048 ↑ 1152 ↑ 303p 413p 508p ↑ 716p ↑ ↑ 918p ↑ ↑
+252 122 918p 658p 557p 447p ↓ 249p ↓ 144p 1241p ↓ 1059 914 ↓ 729 642 | Dixie | 616 731 852 1046 ↑ 1150 ↑ 301p 411p 506p ↑ 714p ↑ ↑ 916p ↑ ↑
+255 123 921p 701p 600p 448p ↓ 252p ↓ 147p 1242p ↓ 1102 917 ↓ 732 643 | Big Steel Creek | 613 728 849 1043 ↑ 1147 ↑ 258p 408p 503p ↑ 713p ↑ ↑ 913p ↑ ↑
+256 124 922p 702p 601p 449p ↓ 253p ↓ 148p 1243p ↓ 1143 918 ↓ 733 644 | Shopton, N.C. | 612 727 847 1042 ↑ 1145 ↑ 257p 407p 502p ↑ 712p ↑ ↑ 912p ↑ ↑
+305 132 931p 711p 610p 507p ↓ 306p 236p 201p 1251p 1246p 1116 931 741 736 652 | N.C.-S.C. State Line (Hwy. No. 160) | 559 714 834 1029 1109 1135 106p 244p 354p 449p 544p 704p 849p 854p 859p 1039p 1239
+314 145 940p 720p 619p 520p 435p 315p 245p 210p 100p 1255p 1125 940 750 757 705 | Fort Mill {▲} | 550 705 825 1020 1100 1120 1257p 235p 345p 440p 535p 655p 840p 845p 859p 1030p 1230
+330 200 955p 735p 635p 535p 450p 430p 300p 225p 115p 110p 1140 955 805 815 720 | ar Rock Hill {▲} lv | 535 645 810 1005 1045 1105 1243p 220p 330p 425p 520p 640p 825p 830p 835p 1015p 1215
+---
+330 200 955p 735p . 535p 450p 330p 300p 225p 115p 110p 1142 955 805 820 725 | lv Rock Hill {▲} ar | . 640 810 1005 1040 1100 1241p 220p 330p 425p 516p 640p 825p 830p 835p 1010p 1215
+347 217 1012p 752p . 557p 507p 347p 316p 242p 131p 127p 1210p 1012 f 840 745 | Edgmoor | . 618 753 945 1023 1143 1224p 205p 313p 410p 459p 625p 809p 813p 820p 953p 1158p
+351 221 1015p 756p . 601p 511p 351p 321p 246p 136p 131p 1216p 1016 f 845 749 | Lando | . 614 750 940 1019 1039 1220p 202p 309p 405p 454p 620p 804p 809p 815p 949p 1154p
+355 225 1020p 800p . 605p 515p 355p 325p 250p 140p 135p 1223p 1020 830 850 755 | ar Richburg Jct. {▲} lv | . 610 745 935 1015 1035 1216p 157p 305p 400p 450p 615p 800p 805p 810p 945p 1150p
+---
+355 225 1020p 800p . 605p 515p 355p 325p 250p 140p 135p 1230p 1020 830 850 755 | lv Richburg Jct. {▲} ar | . 610 740 935 1015 1035 1216p 157p 305p 400p 450p 615p 800p 805p 810p 945p 1150p
+359 ↓ ↓ 804p . ↓ ↓ 359p ↓ 254p ↓ 139p ↓ ↓ ↓ 854 ↓ | Richburg | . ↑ ↑ 931 ↑ ↑ 1212p 153p ↑ 356p ↑ ↑ ↑ ↑ 806p ↑ ↑
+405 ↓ ↓ 809p . ↓ ↓ 405p ↓ 259p ↓ 145p ↓ ↓ ↓ 859 ↓ | Bascomville | . ↑ ↑ 926 ↑ ↑ 1207p 148p ↑ 351p ↑ ↑ ↑ ↑ 801p ↑ ↑
+↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ 308p ↓ ↓ ↓ ↓ ↓ 908 ↓ | ar Fort Lawn lv | . ↑ ↑ 917 ↑ ↑ ↑ ↑ ↑ 342p ↑ ↑ ↑ ↑ ↑ ↑ ↑
+---
+↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ 308p ↓ ↓ ↓ ↓ ↓ 908 ↓ | lv Fort Lawn ar | . ↑ ↑ 917 ↑ ↑ ↑ ↑ ↑ 342p ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ 320p ↓ ↓ ↓ ↓ ↓ ↓ ↓ | ar Lancaster {▲} lv | . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ 330p ↑ ↑ ↑ ↑ ↑ ↑ ↑
+---
+↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ ↓ ↓ ↓ | lv Lancaster {▲} ar | . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ . ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ ↓ ↓ ↓ | ar Fort Lawn lv | . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ . ↑ ↑ ↑ ↑ ↑ ↑ ↑
+---
+↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ ↓ ↓ ↓ | lv Fort Lawn ar | . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ . ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ . ↓ ↓ ↓ ↓ ↓ ↓ ↓ | Great Falls {▲} | . ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↑ . ↑ ↑ ↑ ↑ ↑ ↑ ↑
+↓ 225 1020p ↓ . 605p 515p ↓ 325p . 140p ↓ 1230p 1020 830 ↓ 755 | Richburg Jct. {▲} | . 610 740 ↑ 1015 1035 ↑ ↑ 305p . 450p 615p 800p 805p ↑ 945p 1150p
+↓ e245 1045p ↓ . 635p 545p ↓ 345p . 200p ↓ 1250p 1040 850 ↓ 815 | Chester {▲} | . 545 720 ↑ 955 1015 ↑ ↑ 245p . 430p 555p 740p 745p ↑ 925p 1130p
+↓ ↓ ↓ ↓ . . . ↓ 410p . 221p ↓ . ↓ 920 ↓ . | ar Carlisle {▲} lv | . . ↑ ↑ 930 . ↑ ↑ . . 405p ↑ 715p . ↑ . ↑
+---
+↓ ↓ ↓ ↓ . . . ↓ c426p . c221p ↓ . ↓ c941 ↓ . | lv Carlisle {▲} ar | . . ↑ ↑ c915 . ↑ ↑ . . c329p ↑ c703p . ↑ . ↑
+425 320 1100p 831p . . . 427p ↓ . ↓ 207p . 1125 ↓ 929 . | ar Great Falls {▲} lv | . . 635 855 ↑ . 1145 126p . . ↑ 515p ↑ . 739p . 1020p
+---
+425 320 1120p 831p . . . 427p ↓ . ↓ 207p . 1125 ↓ 929 . | lv Great Falls {▲} ar | . . 635 855 ↑ . 1145 126p . . ↑ 515p ↑ . 739p . 1020p
+450 350 1150p 900p . . . 457p ↓ . 310p 235p . 1155 ↓ 959 700 | Winnsboro {▲} | . . 610 825 828 . 1115 1256p . . ↑ 445p ↑ 650p 714p . 956p
+530 430 1235 940p . . . 542p 555p . 359p 323p . 1240p 1116 1045 750 | ar Columbia, S.C. {▲} lv | . . 530 740 745 . 1030 1215p . . 205p 400p 530p 600p 630p . 915p
+---
+730 430 . 940p . . . . . . 530p 330p . . 1130 1130 900 | lv Columbia, S.C. {A} ar | . . . . . . 1020 1143 . . 150p . 520p . . . 916p
+1117 805 . 100 . . . . . . 855p 722p . . 325p 325p 1228p | ar Charleston, S.C. {A} lv | . . . . . . 630 815 . . 1000 . 200p . . . 530p
+---
+. . . . . . . 630p 630p . . . . . . . 900 | lv Columbia, S.C. {A} ar | . . . . . . 1018 . . . . . . . . . 743p
+. . . . . . . 1047p 1047p . . . . . . . 123p | ar Savannah, Ga. {A} lv | . . . . . . 600 . . . . . . . . . 325p
+[note] Arrows (up or down a column) stand over the rows where that bus has no times; every arrow between Wilmont and Shopton has (2) printed inside it (Via Hwy. 49 to Jct. Hwy. 160); the arrows at Great Falls-Winnsboro that are short of a time have (3) (Via Salem Xrds. Hwy. 215).
+[note] MISPRINT? Table 6717, column 13 from the left, Shopton: printed 11 43 between 11 02 and 11 16, surely meant 11 03.
+[note] MISPRINT? Table 6717, column 23 (6th of the read-up side), Edgmoor: printed 11 43 between 11 00 and 10 39, surely meant 10 43.
+[note] MISPRINT? Table 6717, column 8 from the left: arrives Rock Hill 4 30 PM, leaves Rock Hill 3 30 PM; surely meant arrival 3 30.
+
+[table 6717a] Lancaster-Ft. Lawn-Richburg Jct.-Chester-Columbia
+at: 0.15 0.775 0.815 0.965
+date: 6-16-48
+cols: - - - - - - - - - - | - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM PM AM AM AM AM | ^ READ DOWN / READ UP | AM AM AM AM PM PM PM PM PM PM PM
+730p 420p 330p 330p 235p 125p 1145 935 855 715 | lv Lancaster, S.C. {▲} ar | 825 930 1105 1105 1253p 210p 355p 545p 645p 840p 840p
+742p 432p 342p 342p 247p 137p 1157 947 908 732 | ar Ft. Lawn lv | 813 917 1053 1053 1241p 156p 343p 533p 633p 828p 828p
+742p 432p 342p 342p 247p 137p 1157 947 908 732 | lv Ft. Lawn ar | 813 917 1053 1053 1241p 156p 343p 533p 633p 828p 828p
+751p f 351p 351p f 145p f f ↓ f | ar Bascomville lv | f ↑ f f 1233p 148p f f f f 818p
+809p f 405p 405p f 145p f f ↓ f | lv Bascomville ar | f ↑ f f 1207p 148p f f f f 801p
+831p ↓ 427p 427p ↓ 207p ↓ ↓ 929 ↓ | ar Great Falls {▲} lv | ↑ 855 ↑ ↑ 1145 126p ↑ ↑ ↑ ↑ 739p
+↓ 450p ↓ ↓ 305p ↓ 1215p 1005 ↓ 745 | ar Richburg Jct. {▲} lv | 755 ↑ 1035 1035 ↑ ↑ 325p 515p 615p 810p ↑
+---
+↓ 515p ↓ ↓ 325p ↓ 1230p 1020 ↓ 755 | lv Richburg Jct. {▲} ar | 740 ↑ 1015 1035 ↑ ↑ 305p 450p 615p 805p ↑
+↓ 545p ↓ ↓ 345p ↓ 1250p 1040 ↓ 815 | Chester {▲} | 720 ↑ 955 1015 ↑ ↑ 245p 430p 555p 745p ↑
+831p . 427p 427p ↓ 207p . 1125 929 . | ar Great Falls {▲} lv | 635 855 ↑ . 1145 126p . ↑ 515p . 739p
+---
+831p . 427p 427p ↓ 207p . 1125 929 . | lv Great Falls {▲} ar | 635 855 ↑ . 1145 126p . ↑ 515p . 739p
+900p . 457p 457p ↓ 235p . 1155 959 . | Winnsboro {▲} | 610 825 828 . 1115 1256p . ↑ 445p . 714p
+940p . 542p 542p 555p 323p . 1240p 1045 . | ar Columbia, S.C. {▲} lv | 530 740 745 . 1030 1215p . 204p 400p . 630p
