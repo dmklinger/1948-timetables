@@ -291,7 +291,7 @@ h1 .mode{font-size:13px;line-height:20px;border-radius:10px;padding:0 8px;vertic
 .index .up i::before,.index .down i::after{left:-6px;width:0;height:0;background:none;border:4.5px solid transparent}
 .index .up i::before{top:-5px;border-top:0;border-bottom:7px solid var(--ink)}
 .index .down i::after{bottom:-5px;border-bottom:0;border-top:7px solid var(--ink)}
-.index a[href]:hover span,.index.right a[href] span{text-decoration:underline;text-underline-offset:2px}
+.index a[href]:hover span,.index a[href]:focus-visible span{text-decoration:underline;text-underline-offset:2px}
 .index a:hover i{border-left-width:5px}
 .index .own{cursor:default}.index.right .own span{left:11px}.index .own span{font-weight:700}.index .own i,.index .own:hover i{border-left-width:6px}
 .strokes{list-style:none;margin:6px 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px}.strokes svg{vertical-align:middle}
