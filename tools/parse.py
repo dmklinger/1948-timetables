@@ -49,14 +49,17 @@ def feeders(rows):
             i=j+1
     return of
 TRAIN=re.compile(r'(?i)\bby connecting train')
-def aside_rows(L,info):
+def aside_rows(L,info,means=lambda s:{}):
     """a town by itself between two lines, off the way of the train: Excelsior Springs 6:45 | St. Joseph 10:15 | Kansas City 7:50. The train runs on from the row above it to the row below it, and the time between does not fit there: it is a connection. A town that stands in the column twice is where a branch begins (Navajas 4:30 | Cardenas 6:00 | Navajas 4:38 | Jaguey 6:00)"""
-    T=[(r['line'],info[r['line']]['stretch'],x['min'],r['stop']['name'],bool(x.get('signs'))) for r,x in L if x and x['t']=='time' and r['type']=='stop' and not x.get('split')]; out=set()
-    a=T[0] if T else None
-    for b,c in zip(T[1:],T[2:]):
-        if a[1]!=b[1]!=c[1] and sum(plain_town(z[3])==plain_town(b[3]) for z in T)==1 and 0<(c[2]-a[2])%1440<=180 and (b[2]-a[2])%1440>(c[2]-a[2])%1440: out.add(b[0])
-        else: a=b
-    return out
+    def out_of(signed):
+        T=[(r['line'],info[r['line']]['stretch'],x['min'],r['stop']['name']) for r,x in L if x and x['t']=='time' and r['type']=='stop' and not x.get('split') and (signed or not any(m.get('change') or m.get('connection') for m in map(means,x.get('signs',[]))))]; out={}
+        a=T[0] if T else None
+        for b,c in zip(T[1:],T[2:]):
+            if a[1]!=b[1]!=c[1] and sum(plain_town(z[3])==plain_town(b[3]) for z in T)==1 and 0<(c[2]-a[2])%1440<=180 and (b[2]-a[2])%1440>(c[2]-a[2])%1440: out[b[0]]=(c[2]-a[2])%1440
+            else: a=b
+        return out
+    every,own=out_of(True),out_of(False)      # a time whose sign says 'change at Elizabethport' is none of the train's own, and says nothing of the stops beside it
+    return {l for l,gap in own.items() if l in every or gap>20}      # within a few minutes of New York it may as well be the other time that is not the train's: New York 9:40 | Jersey City 9:53 | Newark 9:51
 def date(s):
     if m:=re.search(r'(19\d\d)-(\d\d)(?:-(\d\d))?',s): return m[0]
     if m:=re.search(r'(?i)\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*(\d{1,2})?\s*,?\s*(19[34]\d)',s): return f'{m[3]}-{MON[m[1].lower()]:02}'+(f'-{int(m[2]):02}' if m[2] else '')
@@ -349,7 +352,7 @@ def table(P,t,i,far):
         whole=lambda n:number if number and '-' in number and n!=number and set(n.split('-'))<=set(number.split('@')[0].split('-')) else n      # a column headed 55-53, and [53] where the train takes its second number: one train, not two
         ahead=[whole(x['text']) for r,x in L if x and x['t']=='head' and not(r['type']=='stop' and inside(x))] if up else []
         if up and ahead: num=ahead.pop(0)
-        off_way=aside_rows(L,info) if t['layout']!='departures' and not col_by and not('rail_0'<=P['page']<'rail_0080') else set()      # not in the timetables of the air
+        off_way=aside_rows(L,info,means) if t['layout']!='departures' and not col_by and not('rail_0'<=P['page']<'rail_0080') else set()      # not in the timetables of the air
         first_=beyond(L,col['side']=='right',means,kind,number__(col['head'])[0]) if t['layout']!='departures' and not col_by else None; parts_=(number__(col['head'])[0] or '').split('-'); parts_=parts_ if len(parts_)==2 and all(map(str.isdigit,parts_)) and abs(int(parts_[0])-int(parts_[1]))>1 else []      # 351-352 is one train with two numbers
         for r,x in L:
             if r['line'] in other or first_ and (r['line']==first_[0] or r['type']=='rule' and any(l in first_[1] for l in(q['line'] for z in pieces for g in z['segs'] for q in g)) and not any(q['line']==first_[0] for z in pieces for g in z['segs'] for q in g)): fresh=True

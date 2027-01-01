@@ -47,7 +47,7 @@ def train(text):
     global KNOWN
     if KNOWN is None:
         import json; from pathlib import Path; f=Path(__file__).resolve().parents[1]/'work/names.json'; KNOWN={letters(n):n for n in json.load(open(f,encoding='utf8'))['lexicon']} if f.exists() else {}; KNOWN.update(sanfranciscooverland='San Francisco Overland',fortysecondstexpress='Forty-Second Street Express',greenmountain=KNOWN.get('greenmountainflyer','Green Mountain Flyer'))
-    s=re.sub(r'\(printed(?:[^()]|\([^()]*\))*\)','',text or ''); s=re.sub(r'\s*—\s*(?=(?:Coach|Stream|Diesel|All[- ]|Pullman|Motor))','. ',s); s=re.sub(r'\s*—\s*','-',s); s=re.sub(r'[^\w\s.,;:\'’&()/-]','',s); s=re.sub(r'\s+',' ',s).strip(' .,-'); whole=s; more=[]
+    s=re.sub(r'\(printed(?:[^()]|\([^()]*\))*\)','',text or ''); s=re.sub(r'\s*—\s*(?=(?:Coach|Stream|Diesel|All[- ]|Pullman|Motor))','. ',s); s=re.sub(r'(?<=[a-z])(?<!\bNo)(?<!\bNon)(?<!\bSeat)[\s—–-]+(?=(?:(?:Non?[ -])?Extra[ -]Fare|(?:Seat )?Reservations?(?! [a-z])|Reserved Seats)\b)','. ',s); s=re.sub(r'\s*—\s*','-',s); s=re.sub(r'[^\w\s.,;:\'’&()/-]','',s); s=re.sub(r'\s+',' ',s).strip(' .,-'); whole=s; more=[]
     for a,b in SHORTS.items(): s=re.sub(a,b,s)
     s=re.sub(r'\b(St|Ste|Mt|Ft)\.',r'\1~',s); s=re.sub(r'\b([A-Z])\. ?(?=[A-Z]\b)',r'\1~',s); s=re.sub(r'(?<=~[A-Z])\.','~',s); s=re.sub(r'\bE\. (?=Lee)','E~ ',s)
     if (m:=re.match(r'(?i)(?:the )?(stream ?liner?s?)\b[.,]?\s+(?!from|train)(?=\S)',s)): more.append(m[1]); s=s[m.end():]
@@ -58,7 +58,7 @@ def train(text):
     if (m:=re.search(r'\s+(?:No\.?\s*)?\d{1,3}$|\s+Nos?$',a)) and not re.search(r'\b400$',a): more.append(m[0].strip()); a=a[:m.start()]
     a=a.replace('~','.').strip(' ,-;'); a=re.sub(r'(?i)^the\s+(?=[a-z]{3})','',a)
     if (m:=re.match(r'(.+?)(?:,| from| to) ',a)) and letters(m[1]) in KNOWN: more.append(a[m.end():]); a=m[1]      # 'The Ambassador to Washington, D.C., and Baltimore'
-    if re.search(r'\w to [A-Z]',a) or NOTRAIN.match(a) or len(letters(a))<3: return None,whole
+    if re.search(r'\w to [A-Z]',a) or NOTRAIN.match(a) or re.match(r'(?i)(?:coach |reserved )?seats? (?:reserved|coaches)|reserved seat|no coaches|pool train|extra fare|reservations',a) or len(letters(a))<3: return None,whole
     if a.isupper() and not re.match(r'(?:[A-Z]\.){2}',a): a=' '.join(w[:1]+w[1:].lower() for w in a.split()); a=re.sub(r'(?<=.)\b(Of|The|De|And)\b',lambda m:m[0].lower(),a)
     if re.fullmatch(r'(?:[A-Z]\.? ?){2,}',a): a=' '.join(c+'.' for c in re.findall('[A-Z]',a))
     return KNOWN.get(letters(a),a),'. '.join(more).replace('~','.')

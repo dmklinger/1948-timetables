@@ -27,3 +27,4 @@ bus_0049, rail_1198, rail_0385, rail_0303, bus_0238
 rail_0412: Nos. 511 and 528 are split in three coach columns; 511@2 and 511@3 hold only one ferry time each and must hang on No. 511.
 rail_0962, 0948: connection blocks under the through trains (San Francisco - Los Angeles are two different branches, not one train).
 Two trains in one cell ("1010/1004", 359 cells on 42 pages): looked at 2027-01-01, both times are kept and reach the trips as two connections.
+rail_0138: the sign ◆ (motor coach Times Square - Susquehanna Transfer) is kept, but the site does not show that piece as a bus yet. Seen from Chambers Street the same trains start with the ferry.
