@@ -1,4 +1,4 @@
-"""What the railroads say of the cars of their trains: "No. 19-The Chief. Sleeping Cars, Chicago to Phoenix". Reads the lists of equipment out of the lines of small print (work/raw) and writes work/cars.json:
+"""What the railroads say of the cars of their trains: "No. 19-The Chief. Sleeping Cars, Chicago to Phoenix". Reads the transcribed lists of equipment (baseline/pages) and writes work/cars.json:
 [page, the numbers over the list, the names over it, from, to, the kind of car, the numbers in the line itself, the line]. Towns stand as they are called there; join_runs.mjs finds the ones on the way of the train (tools/through.mjs)."""
 import json,re,sys
 from bisect import bisect
@@ -96,8 +96,33 @@ def read(page,T,names):
                 for a_,b_ in [(p,q),(q,p)][:1+back]:
                     if q!=p: out.append([page,h[2][0] if h else [],h[2][1] if h else [],a_,b_,kind,nos,line])
     return out
+# --- the transcribed lists (baseline/pages, [equipment] and the notes that speak of cars): since 2027-01-01 instead of read() above, which goes by the software's reading of the scans
+TOP=re.compile(r"(?:\b(?:Nos?|Trains?|Pool)\b\.?|#)\s*((?:\d{1,4}[A-Z]?)(?:\s*[-–—/]\s*\d{1,4}[A-Z]?(?![\d%]))*(?:\s*(?:,|and|&)\s*(?:(?:Nos?|Trains?)\b\.?\s*)?\d{1,4}[A-Z]?(?:\s*[-–—/]\s*\d{1,4}[A-Z]?)*(?!\s*(?:a|p)\.? ?m\b))*)",re.I)
+def top(title,names):
+    """The numbers and the names over a list: 'Florida Special (New York Section), No. 87, Daily. Last trip May 6', 'Morning Star - Trains 5 and 6'"""
+    nos=[re.sub(r'\W+','-',k) for m in TOP.finditer(title) for k in re.findall(r'\d{1,4}[A-Z]?(?:\s*[-–—/]\s*\d{1,4}[A-Z]?)*',m[1])]; k=bare(title)
+    return list(dict.fromkeys(nos)),[t for b,t in names.items() if len(b)>5 and b in k][:4]
+def inside(line): return [re.sub(r'\W+','-',n) for m in re.finditer(r'(?<!car)(?<!car )(?<!cars )(?:Nos?|Trains?|from|in|to|with)\W{0,3}(?=\d)((?:[\d\-–—]+(?:\W{0,3}(?:and|,|&)\W{0,2})?)+)',line,re.I) for n in NUM.findall(m[1])]
+def typed(f,T,names):
+    d=json.loads(f.read_text(encoding='utf8')); page=int(f.stem[-4:]); out=[]; over=([],[]); loose=False
+    kind_=lambda s:next((k for k,r in KINDS if re.search(r,s,re.I)),'')
+    def put(h,text,kind,both):
+        for a,z,p,to,back in pairs(text,T,both):
+            for q in to:
+                for a_,b_ in [(p,q),(q,p)][:1+back]:
+                    if q!=p: out.append([page,*h,a_,b_,kind,inside(text),text[:300]])
+    for e in d['equipment']:
+        h=top(e['title'] or '',names); ways=[r for r in e['rows'] if any(pairs(c,T,True) for c in r['cells'])]
+        if loose and h[0]: h=([*over[0],*[n for n in h[0] if n not in over[0]]],list(dict.fromkeys([*over[1],*h[1]])))      # No. 19, Chicago to Ash Fork; No. 47, Ash Fork to Phoenix; and then the cars from Chicago to Phoenix, in both
+        over=h; loose=not e['rows']; last=''
+        for r in e['rows']:
+            text=' | '.join(r['cells']); kind=last=kind_(r['cells'][0]) or kind_(text) or last; m=re.match(r'[^\w]*(?:(?:Nos?|Trains?)\b\.?\s*)?((?:\d{1,4}[A-Z]?(?:\s*(?:,|and|&|-|–)\s*)?)+)(?=\s|\||$)(?!\s*[-–]?\s*(?i:sec|bed|comp|room|double|a\.? ?m|p\.? ?m))',text) if not h[0] else None; put((top('No. '+m[1],{})[0],h[1]) if m else h,text,kind,True)      # '41 and 42 | Jackson-Shreveport | Cafe-Lounge car': the number stands in the row
+    for t in [*d['notes'],*(n for t in d['tables'] for n in t.get('notes',[]))]:
+        t=t if isinstance(t,str) else ' '.join(t['text']) if isinstance(t.get('text'),list) else t.get('text') or ''
+        if re.search(r'(?i)\b(?:sleep|coach|pullman|parlor|through car|cars?\b)',t) and not re.search(r'(?i)motor ?coach|\bbus',t) and (h:=top(t,names))!=([],[]): put(h,t,kind_(t),False)
+    return out
 if __name__=='__main__':
     T,names=Towns(towns()),titles(); out=[]
-    for f in sorted((R/'work/raw').glob('rail_????.json')):
-        if int(f.stem[-4:])>95: out+=read(int(f.stem[-4:]),T,names)      # the pages before are fares to airports and the lines of small railroads: "New York City; to Newark and vicinity" is no car
+    for f in sorted((R/'baseline/pages').glob('rail_????.json')):
+        if int(f.stem[-4:])>95: out+=typed(f,T,names)      # the pages before are fares to airports and the lines of small railroads: "New York City; to Newark and vicinity" is no car
     (R/'work/cars.json').write_text('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False) for o in out)+'\n]\n',encoding='utf8'); print(len(out),'ways of cars on',len({o[0] for o in out}),'pages,',sum(not o[1] and not o[2] for o in out),'without a train over them')

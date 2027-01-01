@@ -4,7 +4,7 @@ Order: the railroads, airlines and ships of the Official Guide, then the Motor C
 import os,re,sys
 from pathlib import Path
 R=Path(__file__).resolve().parent.parent; T=R/'transcripts/pages'; C=R/'transcripts/claims'; OLD=R/'transcripts/format1'
-RANGE=[('rail',40,1262),('bus',35,928)]      # before and after: title pages, indexes of stations, advertisements
+RANGE=[('rail',27,1262),('bus',35,928)]      # before and after: title pages, indexes of stations, advertisements (until 2027-01-01 it began at 40, and the airlines on 27-39 were missing)
 def version(n): f=T/f'{n}.txt'; return 0 if not f.exists() else int(m[1]) if (m:=re.search(r'^format:\s*(\d)',f.read_text(encoding='utf8')[:400],re.M)) else 1
 def pages():
     L=[f'{b}_{i:04}' for b,x,y in RANGE for i in range(x,y+1) if (R/f'work/pages/{b}_{i:04}.jpeg').exists()]; V={n:version(n) for n in L}; return [n for n in L if V[n]==0]+[n for n in L if V[n]==1],V
