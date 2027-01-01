@@ -72,7 +72,7 @@ def meaning(text):
     if not l or IGNORE.match(l): return {'ignore':True}
     if re.search(r'temporarily suspended|discontinued',l): o['suspended']=True      # only recorded: the site shows the normal schedule, no trip is dropped or marked for it (a strike, an airport closed for a while)
     if re.search(r'\bferry\b(?! (?:st|terminal|station))',l) and not re.search(r'no ferry|see ferry',l): o['by']='ferry'
-    if re.search(r'\b(motor ?coach(?:es)?|bus(?:es)?|motor stage|greyhound|trailways|transit)\b',l) and not re.search(r'no (bus|motor)|buses? leave|coaches leave|from bus|change buses|express buses|time shown|(?<!york \(times square )bus (term|depot|stat)',l): o['by']='bus'
+    if re.search(r'\b(motor ?coach(?:es)?|bus(?:es)?|motor stage|greyhound|trailways|transit)\b',l) and not re.search(r'no (bus|motor)|\bbus (and taxi )?(service )?(is )?available|buses? leave|coaches leave|from bus|change buses|express buses|time shown|(?<!york \(times square )bus (term|depot|stat)',l): o['by']='bus'      # 'Flag stop; bus available Nahunta to Brunswick': the time is the train's, and the bus goes on from it
     if re.search(r'\bmixed\b',l): o['kind']='mixed'
     elif re.search(r'\b(motor (?:car|train)|rail ?(?:motor|car)|gas.?electric|rail diesel)\b',l): o['kind']='motor'
     elif re.search(r'\bfreight\b',l) and not o.get('by'): o['kind']='local freight' if re.search(r'\bloc(al|\.) (freight|fht)',l) else 'freight'      # not of a bus whose 'checked baggage is handled by local freight train' (Tyler, p. 754)

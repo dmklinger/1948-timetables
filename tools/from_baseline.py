@@ -27,9 +27,19 @@ def one(x,trips):
     lines=[c['line'] for y in trips if y is not x and y.get('column')==x.get('column') for g in y['segments'] for c in g]
     for g in x['segments'][1:]:
         a,b=out[-1][-1],g[0]; lo,hi=sorted((a['line'],b['line'])); before={town(c) for c in out[-1] if town(c)!=town(a)}; again=before&{town(c) for c in g} or town(a) in {town(c) for c in g if town(c)!=town(b)}
-        if again or any(lo<l<hi for l in lines) or (m(b)-m(a))%1440>900: out.append(list(g)); continue
+        stands=town(a)==town(b) and (m(b)-m(a))%1440<=60      # 'ar Menomonie Junction 10:09 | the bus to Menomonie and back | lv Menomonie Junction 10:09': the Viking stands there, whatever is printed between
+        if again or any(lo<l<hi for l in lines) and not stands or (m(b)-m(a))%1440>900: out.append(list(g)); continue
         off=a.get('day_offset',0)+(m(b)<m(a)); g=[dict(c,**({'day_offset':c.get('day_offset',0)+off} if off else {})) for c in g]; out[-1]+=g
     return out
+def ride_(c,h):
+    """a bus of which only the far end is printed, in the column of the train: 'ar Menomonie Junction 10:09 | ar Menomonie 10:30 | lv Menomonie 9:50 | lv Menomonie Junction 10:09' -> the two stops of it, from the train or to it, or None"""
+    m=lambda c:int(c['time'][:2])*60+int(c['time'][3:]); C=sorted((q for g in h['segments'] for q in g if q.get('time') and not q.get('by')),key=lambda q:q['line']); up=h['direction']=='up'; out=c.get('type')=='arrive'
+    if not c.get('time') or c.get('type') not in('arrive','depart'): return None
+    near=[q for q in C if (q['line']<c['line'])==(out!=up)]
+    if not near: return None
+    q=near[-1] if out!=up else near[0]; wait=(m(c)-m(q) if out else m(q)-m(c))%1440
+    if not 0<wait<=90 or abs(q['line']-c['line'])>4: return None      # Petrolia 1:47 is not reached from London at 11:00: the train has no time at Wyoming there
+    q={k:v for k,v in q.items() if k not in('stop_type','signs','kind')}; q.update(by='bus',type='depart' if out else 'arrive'); return [q,c] if out else [c,q]
 @lru_cache(None)
 def local_roads():
     """the railroads that have a local freight which stops on signal"""
@@ -86,6 +96,7 @@ def load(n,P=None):
         keep=[]
         for x in out:
             h=new.get(x['_host']); size=sum(map(len,x['segments']))
+            if h is not None and size==1 and x.get('mode')=='bus' and 'branch' not in x and (leg:=ride_(x['segments'][0][0],h)): x['segments']=[leg]; size=2; st['buses with the town where they meet the train']+=1
             if h is not None and 'branch' in x and not x.get('feeder') and any(y.get('feeder') and y['_host']==x['_host'] for y in out): keep.append(x); st['branches beside feeders']+=1; continue      # 'New York 7:50, St. Louis 3:40 | St. Louis 5:30 ... San Antonio | lv Denison 7:25, ar Fort Worth 9:55': the cars from New York do not go to Denison without the train
             if h is not None and ('branch' in x or size<2):
                 h['segments']=h['segments']+x['segments']; h['_more']=True; st['branches' if 'branch' in x else 'singles']+=1

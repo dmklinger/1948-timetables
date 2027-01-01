@@ -12,7 +12,7 @@ const same = (q, t) => mod(q.arr) === t || mod(q.dep) === t, sum = l => { const 
  */
 export function parallel(site, n, lists) {
   const tally = { chains: 0, further: 0, pages: 0, lanes: 0, no_way: 0, coaches: 0 }, trains = n.trips.filter(v => n.isTrain(v.runs[0])), pages = new Map(trains.map(v => [v, n.diagram(v)])); for (const web of pages.values()) n.afoot(web);
-  for (const web of pages.values()) for (const l of web.lanes) { let no = ''; for (const q of l.nodes) { if (q.no || q.op) no = q.no; q.said = no; } }
+  for (const web of pages.values()) for (const l of web.lanes) { let no = '', by = null; const s = strip(l), nos = v => String(n.numberOf(v)).match(/\d+/g) || []; for (const q of l.nodes) { const v = l.whose[s.indexOf(q) + 1] || by; if (q.no || q.op) { no = q.no; by = v; } else if (v && by && v !== by && nos(v).length && !(String(no).match(/\d+/g) || []).some(k => nos(v).includes(k))) { no = n.numberOf(v); by = v; } q.said = no; } }      // where another train begins and no number stands, it has its own, and not that of the one before it
   const print = web => web.lanes.map(l => [l.nodes.map(q => `${q.c} ${q.arr} ${q.dep}`), l.whose.map(o => o?.id)].join()).join(';'), was = new Map(trains.map(v => [v, print(pages.get(v))]));
   const grown = new Set(trains.filter(v => whole(pages.get(v), v, n)));
   const owner = (web, l, h) => l.beyond && !n.whose.has(web.of.web) && l.whose[h] === web.of ? null : l.whose[h] || null;      // null: cars, and nobody knows in which train
