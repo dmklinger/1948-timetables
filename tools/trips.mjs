@@ -301,7 +301,7 @@ function level(n, at, of, lines_) {
     // or at the end of its way, where it alone prints the train: the National Limited from Philadelphia to Jersey City over the Jersey Central, which has no No. 2 there
     for (const l of all) for (const f of main) for (const [i0, d] of l.flatMap((e, i) => [...(l[i - 1]?.l !== e.l ? [[i, 1]] : []), ...(l[i + 1]?.l !== e.l ? [[i, -1]] : [])])) {
       const lane = l[i0]?.l; if (!lane) continue; let i = i0; while (l[i]?.l === lane && now.get(l[i]) !== f) i += d; if (i === i0 || l[i]?.l !== lane) continue;
-      for (let k = i - d; k !== i0 - d; k -= d) { const e = l[k], its_ = runs(e); if (!its_.some(([c]) => c === f) || n.miles(e.a.p, e.b.p) > 5 && (its_.some(([c]) => c !== f && prints(e, c)) || now.get(e) && its_.some(([c, no]) => c !== f && /\d/.test(no || '')))) break; now.set(e, f); }
+      for (let k = i - d; k !== i0 - d; k -= d) { const e = l[k], its_ = runs(e); if (!its_.some(([c]) => c === f) || now.get(e) && n.miles(e.a.p, e.b.p) > 5) break; now.set(e, f); }
     }
     // where one of the two has more stops on the way it is the fuller table that knows: the Florida Sunbeam is the Southern's from Cincinnati to Hampton, and back from there
     for (const [i, l] of all.entries()) for (const e of l) { const o = back(e, i), g = now.get(o[0]); if (o.length > 1 && g && g !== now.get(e) && n.miles(e.a.p, e.b.p) >= 15 && o.every(o => now.get(o) === g) && claims(e).get(g) > 0 && akin(e, o[0])) now.set(e, g); }
