@@ -1,0 +1,232 @@
+format: 2
+page: bus_0867
+printed: 863
+kind: timetable
+company: Mid-Continent Coaches, Inc.
+text: Tables 7852-7862a
+
+[signs]
+Dly = Daily
+f = ? not explained
+▲ = ? not explained (printed before the names of some stations)
+↓ = arrow printed in a column: ? not explained
+↑ = arrow printed in a column: ? not explained
+
+[table 7852] Enid-Seiling-Higgins-Pampa-Amarillo
+at: 0.07 0.09 0.445 0.32
+date: 1948-03-22
+text: Tariff: four columns headed OW fare, given in braces after each station, in the order printed
+text: (11) = Panhandle Trailways
+cols: 45 81 | 80 46
+days: Dly Dly | Dly Dly
+PM PM | ^ DOWN UP | PM PM
+655p 1201p | lv Enid, Okla. ar {▲} {fare OW_.00/4.95/1.50/4.25} | 110p 540p
+715p 1212p | Lahoma {▲} {fare OW_.25/4.95/1.25/4.00} | 1254p 523p
+721p 1220p | Meno {▲} {fare OW_.35/4.95/1.15/3.90} | 1246p 515p
+728p 1227p | Ringwood {▲} {fare OW_.45/4.90/1.05/3.80} | 1239p 508p
+745p . | Cleo Springs Jct. {fare OW_.67/4.75/.90/3.65} | f f
+↓ 1244p | Cleo Springs {fare OW_.75/4.65/.80/3.55} | 1222p 451p
+f f | Orienta {fare OW_.85/4.50/.65/3.40} | f f
+800p 105p | Fairview {▲} {fare OW_1.50/3.85/.00/2.75} | 1201p 430p
+845p 155p | ar Seiling lv {▲} {fare OW_1.50/3.85/.00/2.25} | 1110 340p
+. 205p | lv Seiling ar {▲} {fare OW_1.95/3.45/.45/2.35} | 1055 .
+. 250p | Vici {▲} {fare OW_2.25/3.15/.75/2.05} | 1005 .
+. 318p | Harmon {fare OW_2.45/2.90/.95/1.80} | 937 .
+. 338p | Arnett, Okla. {▲} {fare OW_2.85/2.50/1.35/1.40} | 917 .
+. 400p | ar Higgins, Tex. lv {▲} {fare OW_2.85/2.50/1.35/1.40} | 855 .
+. 405p | lv Higgins, Tex. ar {▲} {fare OW_2.85/2.50/1.35/1.40} | 850 .
+. f | Glazier {fare OW_3.20/2.20/1.70/1.10} | f .
+. 443p | Canadian {▲} {fare OW_3.40/2.00/1.90/.90} | 817 .
+. 522p | Miami {▲} {fare OW_3.85/1.55/2.35/.45} | 738 .
+. 600p | ar Pampa, Texas lv {▲} {fare OW_4.25/1.10/2.75/.00} | 700 .
+---
+. 710p | lv Pampa (11) ar {fare OW_4.25/↑/2.75} | 530 .
+. 755p | Panhandle (11) {fare OW_4.80/↑/3.30} | 445 .
+. 830p | Borger (11) {fare OW_5.35/.00/3.85} | 345 .
+. 940p | ar Amarillo, Tex. (11) lv {fare OW_4.95/.00/3.85} | 400 .
+[note] MISPRINT? No. 80 at Amarillo: printed 400 light, later than Borger 345 which follows it in the reading up; an earlier time is surely meant.
+
+[table 7853] Oklahoma City-Woodward-Buffalo-Guymon
+at: 0.07 0.345 0.45 0.595
+date: 1948-03-22
+text: Tariff: two columns headed OW fare, given in braces after each station
+text: (1) = Via Santa Fe Trailways
+s = Via Santa Fe Minneola (printed: s or S)
+S = Via Santa Fe Minneola
+cols: 76 70 74 | 77 73 77
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ DOWN UP | PM PM AM
+940p 1020 600 | lv Oklahoma City, Okla. ar {▲} {fare OW_4.20/6.80} | 230p 140 1010
+1050p 1135 ↓ | lv El Reno ar {fare OW_3.75/6.25} | 125p 1254 900
+↓ ↓ 800 | lv Enid ar | 110p ↑ ↑
+129 143p ↓ | lv Seiling ar {▲} {fare OW_1.45/4.05} | 1105 1100p 645
+215 245p ↓ | lv Woodward ar {▲} {fare OW_.70/3.30} | 1015 1005p 530
+310 340p 1050 | ar Buffalo, Okla. lv {▲} {fare OW_.00/2.60} | 930 920p 430
+---
+[76] [51] [74] | Run Numbers | [52] [73] [77]
+310 350p 1055 | lv Buffalo, Okla. ar {fare OW_.00/2.60} | 820 920p 420
+↓ 419p ↓ | Rosston {▲} {fare OW_.40/2.25} | 854 ↑ ↑
+↓ 432p ↓ | Gate {▲} {fare OW_.55/2.10} | 843 ↑ S
+S 444p S | Knowles {▲} {fare OW_.75/1.85} | 832 S ↑
+↓ 516p ↓ | Forgan, Okla. {▲} {fare OW_1.15/1.50} | 818 ↑ ↑
+623 600p 227p | ar Liberal, Kans. lv {fare OW_1.85/.85} | 730 ↑ s1209
+653 600p 227p | lv Liberal, Kans. ar {fare OW_1.85/.85} | 730 1141 s1209
+f f f | Tyrone, Okla. {▲} {fare OW_2.00/.60} | f f f
+729 636p 315p | Hooker {▲} {fare OW_2.25/.40} | 700 1052 s1121p
+f f f | Optima {fare OW_2.40/.20} | f f f
+858 710p 343p | ar Guymon, Okla. lv {▲} {fare OW_2.60/.00} | 630 1024 s1052p
+---
+858 . 343p | lv Guymon, Okla. (1) ar | 1052p 1024 1052p
+830 . 415p | ar Texhoma (1) lv | 1020p 952 1020p
+1201p . 821p | ar Tucumcari, N. M. (1) lv | 625p 535 125p
+345p . 1155p | ar Albuquerque, N.M. (1) lv | 1230p 1159p 1230p
+235p . 1045p | ar Los Angeles, Calif. (1) lv | 100p 110 100p
+925p . 1230p | ar San Francisco, Calif. (1) lv | 1045p 1245p 1045p
+[note] MISPRINT? No. 76 at Texhoma: printed 830 light after Guymon 858; a later time is surely meant.
+[note] Column 73 (up) is headed PM, but its first figure in reading order from the top, 140 at Oklahoma City, is printed light.
+[note] MISPRINT? No. 52 at Buffalo: printed 820 after Rosston 854 in the reading up; a time about an hour later is surely meant.
+
+[table 7854] Enid-Seiling-Woodward
+at: 0.07 0.62 0.455 0.815
+date: 1948-05-22
+text: Wed = Wednesday only
+cols: 45 81 43 | 80 44 46
+days: Dly Dly Wed | Dly Wed Dly
+PM PM AM | ^ READ DOWN READ UP | PM PM PM
+655p 1201p 820 | lv Enid, Okla. ar | 110p 400p 540p
+715p 1212p 840 | Lahoma | 1254p 346p 523p
+721p 1220p 850 | Meno | 1246p 338p 515p
+728p 1227p 858 | Ringwood | 1239p 332p 508p
+745p 1244p 917 | Cleo Springs | 1222p 313p 451p
+↓ ↓ 930 | Aline | ↑ 300p ↑
+↓ ↓ 940 | Carmen | ↑ 250p ↑
+↓ ↓ f | Greenville Jct. | ↑ f ↑
+↓ ↓ 1020 | Waynoka | ↑ 210p ↑
+↓ ↓ 1110 | Mooreland | ↑ 120p ↑
+f f ↓ | Orienta | f ↑ f
+800p 105p ↓ | Fairview | 1201p ↑ 430p
+845p 155p ↓ | ar Seiling lv | 1110 ↑ 340p
+---
+[76] [70] ↓ | Run Numbers | [71] ↑ [79]
+845p 200p ↓ | lv Seiling ar | 1105 ↑ 330p
+f f ↓ | Mutual Jct. | f ↑ f
+f f ↓ | Sharon Jct. | f ↑ f
+930p 245p 1130 | ar Woodward, Okla. lv | 1020 100p 245p
+
+[table 7861] St. Louis-Tulsa-Oklahoma City-Wichita Falls-Brownwood-Austin-San Antonio-Brownsville
+at: 0.49 0.09 0.965 0.545
+date: 1948-03-22
+company: Rainbow Coaches
+text: Kenneth T. Wilson, Gen. Mgr. 113 S. Santa Fe, Oklahoma City, Okla.
+text: (2) = Southwestern Greyhound Lines; (4) = Kerrville Bus Lines; (5) = Union Bus Lines; (6) = M. K. & O. Trailways; (7) = Southern Kansas Greyhound Lines; (15) = Mid-Continent Coaches, Inc.; (19) = Continental Trailways; (21) = Arrow Coach Lines; (23) = Rainbow Coaches
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM AM AM AM | ^ READ DOWN READ UP | PM PM AM AM
+220p 1150 900 400 | lv Amarillo, Tex. (19) ar | 300p 525p 135 450
+705p 425p 145p 845 | Vernon, Tex. (19) | 1008 1229p 915p 1240
+820p 535p 300p 1000 | ar Wichita Falls, Tex. (19) lv | 855 1145 800p 1130p
+---
+. 600p 130p 930 | lv St. Louis, Mo. (2)(6) ar | 1002 100p 645p 1015p
+110 ↓ 800p 350p | lv Kansas City, Mo. (7) | 500 825 105p 340p
+610 330 1137p 744p | Joplin, Mo. (2)(6) | 1244 327 859 1230p
+1000 800 445 100 | Tulsa, Okla. (2)(7)(6) | 755p 1030p 404 745
+159p 1155 840 445 | ar Oklahoma City (2)(6) lv | 400p 635p 1220 400
+255p 1230p 845 615 | lv Oklahoma City (15) ar | 145p 545p 1105p 400
+425p 200p 1010 740 | Chickasha | 1220p 415p 940p 240
+620p 335p 1201p 915 | Lawton, Okla. (15) | 1050 235p 800p 105
+810p 525p 150p 1115 | ar Wichita Falls, Tex. (15) lv | 850 1240p 610p 1115p
+---
+= Run Numbers
+830p 540p 400p 1120 | lv Wichita Falls, Tex. (23) ar | 840 1140 525p 1110p
+f f f f | Lake Wichita | f f f f
+910p 620p 440p 1155 | Archer City | 800 1055 450p 1025p
+f f f f | Anarene | f f f f
+945p 700p 520p 1230p | ar Olney lv | 725 1020 415p 950p
+950p 705p . 1230p | lv Olney ar | 725 . 410p 950p
+1010p 730p . 1250p | Newcastle | 705 . 350p 930p
+1030p 750p . 110p | ar Graham lv | 645 . 330p 910p
+1040p 800p . 110p | lv Graham ar | 640 . 320p 910p
+f f . f | South Bend | f . f f
+1110p 845p . 150p | ar Breckenridge lv | 600 . 240p 835p
+. 850p . 200p | lv Breckenridge ar | . . 235p 835p
+. 930p . 240p | ar Eastland lv | . . 155p 800p
+. 935p . 240p | lv Eastland ar | . . 145p 755p
+. 950p . 255p | Cisco | . . 130p 740p
+. 1020p . 330p | Rising Star | . . 100p 710p
+. f . f | May | . . f f
+. 1100p . 405p | ar Brownwood (23) lv | . . 1225p 635p
+---
+. 1225 . 410p | lv Brownwood (21) ar | . . 1100 630p
+. 115 . 505p | Goldthwaite (21) | . . 1010 540p
+. 210 . 600p | ar Lampasas (21) lv | . . 915 445p
+---
+. 215 . 610p | lv Lampasas (21) ar | . . 910 440p
+. 355 . 820p | Austin (21) | . . 700 235p
+. 1215p . 125 | ar Houston (19) lv | . . 1230 1005
+---
+. . . . | lv Lampasas (5) ar | . . 915 435p
+. . . . | Marble Falls (5) | . . 825 340p
+. . . 900p | Brady (4) | . . 1115 245p
+. 720 . 1120p | ar San Antonio (2)(4)(5) lv | . . 615 130p
+---
+. 830 . 1230 | lv San Antonio (5) ar | . . 545 115p
+. 1135 . 340 | Alice (5) | . . 240 1000
+. 255p . 500 | ar Corpus Christi (5) lv | . . 130 830
+. 420p . 840 | ar Brownsville, Tex. (5) lv | . . 1000p 530
+[note] In the first and third columns, which hold only dashed lines here, bent arrows are printed beside the second and fourth columns: they run from the Austin row round to the San Antonio row. The bus of the second column (and of the fourth) goes from Austin to San Antonio.
+[note] MISPRINT? Third column read up, at Marble Falls: printed 825 light between Brady 1115 light and Lampasas 915 light; PM is probably meant.
+
+[table 7862] Wichita Falls-Olney-Albany
+at: 0.49 0.555 0.72 0.725
+date: 1948-03-22
+company: Mid-Continent Coaches, Inc.
+cols: 3 | 2
+days: Dly | Dly
+PM | ^ DN UP | AM
+400p | lv Wichita Falls, Tex. ar | 1140
+f | Lake Wichita | f
+440p | Archer City | 1055
+f | Anarene | f
+520p | ar Olney lv | 1020
+---
+= Run Numbers
+525p | lv Olney ar | 1015
+f | Elbert | f
+600p | Throckmorton | 940
+f | Fort Griffin | f
+650p | ar Albany, Tex. lv | 850
+[note] Reference Marks for Southwest Coaches: (4) = Kerrville Coaches; (21) = Arrow Coaches; (19) = Continental Trailways.
+
+[table 7862A] Quanah-Haskell
+at: 0.73 0.545 0.965 0.82
+date: 1948-04-15
+company: Southwest Coaches, Inc.
+text: Moss Patterson, President; Kenneth T. Wilson, General Manager; 113 S. Santa Fe, Oklahoma City, Okla.
+cols: 11 | 12
+days: Dly | Dly
+AM | ^ DN UP | PM
+710 | lv Quanah ar | 900p
+745 | ar Crowell lv | 820p
+750 | lv Crowell ar | 815p
+805 | Foard City | 800p
+818 | Truscott | 747p
+840 | Benjamin | 725p
+859 | Knox City | 706p
+905 | O'Brien | 700p
+912 | Rochester | 653p
+930 | Rule | 635p
+950 | ar Haskell lv | 615p
+---
+[13] | Run Numbers | [8]
+1000 | lv Haskell, Tex. ar | 555p
+1024 | Stamford | 535p
+1046 | Anson | 510p
+1100 | Hawley | 450p
+1120 | ar Abilene, Tex. lv | 430p
+---
+210p | lv Abilene, Tex. (21) ar | 420p
+400p | Brownwood (21) | 230p
+820p | ar Austin (21) lv | 1000
+---
+. | lv Abilene, Tex. (4) ar | 135p
+. | ar San Antonio, Tex. (4) lv | 700p

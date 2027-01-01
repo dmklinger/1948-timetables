@@ -1,0 +1,124 @@
+format: 2
+page: bus_0879
+printed: 875
+kind: timetable
+company: Trailways of New England Inc.
+text: National Trailways Bus System. America's Finest Bus Service
+text: 218 Memorial Ave., West Springfield, Mass.
+text: Tables 7981-7981a
+
+[signs]
+DR = Buses will go through to pick up or discharge on reservations only.
+● = Fridays, Saturdays, Sundays and Holidays.
+# = Rest stop.
+f = Flag stop.
+■ = Runs from June 24 to Sept. 12, 1948, inclusive.
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in Bold Face Type.
+
+[table 7981] New York-New Haven-Hartford-Worcester-Boston
+at: 0.04 0.105 0.975 0.44
+date: 1948-04-25
+clock: DST
+cols: 12 18 22 24 16 4 2 14 8 6 20 | 1 15 3 17 5 21 7 25 23 19 11
+days: Dly Dly Dly ● Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly ● Dly Dly Dly
+name 6 = Boston Clipper
+name 7 = Hartford Clipper
+note 25 = To Hartford, Conn.
+note 18,16,14,20 = To Newburyport, Mass.
+note 15,17,21,19 = From Newburyport, Mass.
+note 4,2,8,6 rows Thompsonville, Conn. to Palmer = Express
+= New York, N.Y.
+1230 945p 620p . 200p 1230p 1000 920 800 . 430 | lv Dixie Bus Depot ar | 504p 645p 836p 1049p 1107p 223 . . 625 725 810
+1255 1010p 645p . 225p 1255p 1025 945 825 . 455 | lv 170th St. & Jerome Ave. ar | 439p 620p 811p 1024p 1042p 158 . . 600 700 745
+102 1017p 652p . 232p 102p 1032 952 832 . 502 | lv Fordham Rd. & Webster ar | 432p 613p 804p 1017p 1035p 151 . . 553 653 738
+f 1032p 707p . 247p 117p 1047 1007 847 . 517 | lv New Rochelle ar | 417p 558p 749p 1002p 1020p 136 . . 538 638 f
+f 1047p 722p . 302p 132p 1102 1022 902 . 532 | lv Port Chester, N.Y. ar | 402p 543p 734p 947p 1005p 121 . . 523 623 f
+130 1050p 725p . 305p 135p 1105 1025 905 . 535 | lv N.Y.-Conn. State Line ar | 359p 540p 731p 944p 1002p 118 . . 520 620 710
+f 1054p 729p . 309p 139p 1109 1029 909 . 539 | lv Greenwich, Conn. ar | 355p 536p 727p 940p 958p 114 . . 516 616 f
+f 1107p 742p . 322p 152p 1122 1042 922 . 552 | lv Stamford ar | 342p 523p 714p 927p 945p 101 . . 503 603 f
+f 1117p 752p . 332p 202p 1132 1052 932 . 602 | lv Darien ar | 332p 513p 704p 917p 935p 1251 . . 453 553 f
+f 1126p 801p . 341p 211p 1141 1101 941 . 611 | lv Norwalk ar | 323p 504p 655p 908p 926p 1242 . . 444 544 f
+f #1133p #808p . #348p #218p #1148 #1108 948 . 618 | ar Westport lv | 316p 457p 648p 901p 919p 1235 . . 437 537 f
+f 1148p 823p . 403p 233p 1203p 1123 1003 . 618 | lv Westport ar | #301p #442p #633p #846p #904p #1220 . . #422 #522 f
+f 1159p 834p . 414p 244p 1214p 1134 1014 . 629 | lv Fairfield ar | 250p 431p 622p 835p 853p 1209 . . 411 511 f
+f 1212 850p . 430p 300p 1230p 1150 1030 . 645 | lv Bridgeport ar | 237p 418p 609p 822p 840p 1156p . . 358 458 f
+f 1249 930p . 510p 340p 110p 1230p 1110 . 725 | lv New Haven ar | 157p 338p 529p 742p 800p 1119p . . 321 421 f
+f 140 1024p . 604p 434p 204p 124p 1204p . 819 | lv Middletown ar | 103p 244p 435p 648p 706p 1025p . . 230 330 ↑
+429 212 1056p . 636p 527p 257p 156p 1257p . 851 | ar Hartford lv | 1219p 209p 349p 613p 619p 950p . . 158 258 408
+430 215 1100p 830p 639p 530p 300p 159p 100p 900 854 | lv Hartford ar | 1216p 206p 346p 610p 616p 937p 943p 1113p 155 255 408
+DR DR DR ↓ DR - - DR - - DR | lv Thompsonville, Conn. ar | ↑ DR ↑ DR ↑ DR ↑ ↑ DR DR DR
+512 257 1142p ↓ 721p - - 241p - - 936 | lv Conn.-Mass. St. Line (Union) ar | ↑ 124p ↑ 528p ↑ 855p ↑ ↑ 113 213 326
+525 310 #1155p ↓ 734p - - 254p - - 949 | ar Springfield, Mass. lv | ↑ 111p ↑ 515p ↑ 842p ↑ ↑ 100 200 313
+540 . 1210 ↓ . - - . - - . | lv Springfield, Mass. ar | ↑ . ↑ . ↑ . ↑ ↑ 1242 . #300
+f . f ↓ . - - . - - . | lv Palmer lv | ↑ . ↑ . ↑ . ↑ ↑ f . f
+↓ . ↓ 840p . 540p 310p . 110p 910 . | lv East Hartford ar | 1206p . 336p . 606p . 933p 1103p ↑ . ↑
+↓ . ↓ 854p . 554p 324p . 124p 924 . | lv Manchester ar | 1152 . 322p . 552p . 919p 1049p ↑ . ↑
+↓ . ↓ 911p . 611p 341p . 141p 941 . | lv Rockville ar | 1135 . 305p . 535p . 902p 1032p ↑ . ↑
+↓ . ↓ ↓ . ↓ 406p . 206p ↓ . | lv Stafford Springs ar | 1110 . 240p . 510p . ↑ ↑ ↑ . ↑
+↓ . ↓ f . f ↓ . ↓ f . | lv Tolland ar | ↑ . ↑ . ↑ . f f ↑ . ↑
+↓ . ↓ 954p . 654p 427p . 227p 1024 . | lv Conn.-Mass. State Line (Union) ar | 1049 . 219p . 449p . 819p 949p ↑ . ↑
+f . f f . f f . f f . | ar Sturbridge Jct., Mass. lv | f . f . f . f f f . f
+f . f f . f f . f f . | ar Charlton City lv | f . f . f . f f f . f
+f . f f . f f . f f . | ar Auburn lv | f . f . f . f f f . f
+700 . 140 1031p . 731p 504p . 304p 1101 . | ar Worcester lv | 1012 . 142p . 412p . 742p 912p 1112p . 155
+↓ . ↓ ↓ . ↓ ↓ . ↓ ↓ . | ar Marlboro lv | ↑ . ↑ . ↑ . ↑ ↑ ↑ . ↑
+↓ . ↓ ↓ . ↓ ↓ . ↓ ↓ . | ar Waltham lv | ↑ . ↑ . ↑ . ↑ ↑ ↑ . ↑
+↓ . ↓ ↓ . ↓ ↓ . ↓ ↓ . | ar Watertown lv | ↑ . ↑ . ↑ . ↑ ↑ ↑ . ↑
+f . f f . f f . f f . | ar Framingham Ctr. lv | f . f . f . f f f . f
+f . f f . f f . f f . | ar Wellesley Hills lv | f . f . f . f f f . f
+f . f f . f f . f f . | ar Brookline Village lv | f . f . f . f f f . f
+810 . 250 1043p . 843p 616p . 416p 1213p . | ar Boston, Mass. lv | 900 . 1230p . 300p . 630p 800p 1000p . 1245
+
+[table 7981a] New York-Hartford-Springfield-Haverhill-Newburyport
+at: 0.04 0.44 0.74 0.815
+date: 1948-04-25
+clock: DST
+cols: 18 16 14 20 | 15 17 21 19
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+= New York, N.Y.
+945p 200p 920 430 | lv Dixie Bus Depot ar | 645p 1049p 223 725
+1010p 225p 945 455 | lv 170th St. & Jerome ar | 620p 1024p 158 700
+1017p 232p 952 502 | lv Fordham Rd. & Webster ar | 613p 1017p 151 653
+1032p 247p 1007 517 | lv New Rochelle ar | 558p 1002p 136 638
+1047p 302p 1022 532 | lv Port Chester, N.Y. ar | 543p 947p 121 623
+1050p 305p 1025 535 | lv N.Y.-Conn. State Line ar | 540p 944p 118 620
+1054p 309p 1029 539 | lv Greenwich, Conn. ar | 536p 940p 114 616
+1107p 322p 1042 552 | lv Stamford ar | 523p 927p 101 603
+1117p 332p 1052 602 | lv Darien ar | 513p 917p 1251 553
+1126p 341p 1101 611 | lv Norwalk ar | 504p 908p 1242 544
+#1133p #348p #1108 618 | ar Westport lv | 457p 901p 1235 537
+1148p 403p 1123 618 | lv Westport ar | #442p #846p #1220 #522
+1159p 414p 1134 629 | lv Fairfield ar | 431p 835p 1209 511
+1212 430p 1150 645 | lv Bridgeport ar | 418p 822p 1156p 458
+1249 510p 1230p 725 | lv New Haven ar | 338p 742p 1119p 421
+140 604p 124p 819 | lv Middletown ar | 244p 648p 1025p 330
+212 636p 156p 851 | ar Hartford lv | 209p 613p 950p 258
+215 639p 159p 854 | lv Hartford ar | 206p 610p 937p 255
+DR DR DR DR | lv Thompsonville, Conn. ar | DR DR DR DR
+257 721p 241p 936 | lv Conn.-Mass. State Line (Union) lv | 124p 528p 855p 213
+#310 #734p #254p #949 | ar Springfield, Mass. lv | 111p 515p 842p 200
+325 755p 315p 1005 | lv Springfield, Mass. ar | #1252p #502p #822p #137
+↓ ↓ ↓ DR | ar Chicopee lv | ↑ ↑ DR ↑
+↓ ↓ ↓ DR | ar Willimansett lv | ↑ ↑ DR ↑
+340 815p 335p 1025 | ar Holyoke lv | 1235p 435p 805p 120
+f f f f | ar Easthampton, Rte. 5 lv | f f f ↑
+400 835p 355p 1045 | ar Northampton lv | 1212p 412p 742p 100
+405 845p 405p 1055 | ar Hadley lv | 1202p 402p 732p 1250
+410 854p 414p 1104 | ar Amherst lv | 1153 353p 723p 1241
+420 909p 429p 1119 | ar Pelham lv | 1143 343p 713p 1231
+430 924p 444p 1134 | ar New Salem lv | 1128 328p 658p 1216
+↓ 934p 454p 1144 | ar Orange lv | 1118 318p 648p ↑
+445 947p 507p 1157 | ar Athol lv | 1108 308p 638p 1206
+452 1000p 520p 1210p | ar Templeton lv | 1052 252p 622p 1150p
+500 1012p 532p 1222p | ar Gardner lv | 1043 243p 613p 1141p
+522 1021p 541p 1231p | ar Westminster lv | 1029 229p 559p 1129p
+531 1039p 559p 1249p | ar Fitchburg lv | 1014 214p 544p 1114p
+541 1049p 609p 1259p | ar Lunenberg lv | 1001 201p 531p 1101p
+558 1102p 622p 112p | ar Ayer lv | 948 148p 518p 1048p
+623 1137p 657p 147p | ar Lowell lv | 913 113p 443p 1013p
+646 1200 720p 210p | ar Lawrence lv | 850 1250p 420p 950p
+706 1220 740p 230p | ar Haverhill lv | 830 1230p 400p 930p
+■716 1230 ■750p ■240p | ar Groveland lv | ■820 1220p ■350p ■920p
+■724 1238 ■758p ■248p | ar West Newbury lv | ■812 1212p ■342p ■912p
+■736 1250 ■810p ■300p | ar Newburyport, Mass. lv | ■800 1200p ■330p ■900p

@@ -1,0 +1,126 @@
+format: 2
+page: bus_0871
+printed: 867
+kind: timetable
+company: Southern Trailways
+text: Shreveport-New Orleans. San Francisco-Los Angeles-Denver-Amarillo-Dallas-Shreveport-Alexandria-Baton Rouge-New Orleans-Tallahassee-Jacksonville (6 Thru Buses-No Changes Enroute)
+
+[signs]
+▲ = Agency station.
+X = No local passengers handled between these points.
+A = Additional service Shreveport-Loggy Bayou on Table 7907.
+B = Additional Krotz Springs-Baton Rouge Service on Table 7979.
+g = Teche Greyhound Lines (also TGL)
+# = ? not explained (stands between hour and minutes)
+
+[table 7915] Shreveport-New Orleans
+at: 0.04 0.11 0.96 0.775
+date: 1948-06-01
+cols: 509 507 3903 505 - 511 503 3901 - 501 | 504 3902 - 506 512 508 3904 510 - 502
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 3903,3901 = Southbound runs by way of Lucas, Caspiana, Grand Bayou, Harmon, Hanna and Powhattan (mileage of the inner column).
+note 3902,3904 = Northbound runs by way of Powhattan, Hanna, Harmon, Grand Bayou, Caspiana and Lucas.
+[note] The second mileage column: where both are printed in a row the table gives the main one; the other is Coushatta 47 (by way of Lucas), Clarence 77 (by way of Natchitoches), Alexandria 135 (by way of Natchez), Erwinville 104, Istrouma 121, Baton Rouge 125 (by way of Marksville).
+[note] (SoB)-Southern Trailways. (CBS)-Continental Trailways. (SFe)-Santa Fe Trailways. (DCS)-Denver-Colorado Springs-Pueblo Trailways. (DMC)-Dixie Trailways. (TGL) or g-Teche Greyhound Lines. (MTr)-Modern Trailways.
+[note] All Natchitoches trips will be Run No. 575.
+[note] The rows Clarence-Natchitoches and Natchitoches-Clarence stand between the through times; some times there are earlier than the row above, as printed.
+[note] Curved arrows at Alexandria (reading down): run 3903 (arrival 825p) goes over into the column of run 4109 (leaving 835p); run 505 (arrival 335p) into run 7503 (leaving 345p); run 501 (arrival 545) into run 4103 (leaving 635).
+[note] Curved arrows at Baton Rouge: southbound run 7503 goes into run 4107, run 7505 into run 4105, run 4103 into run 7501. Northbound (reading up) run 7502 into run 4104, run 4106 into run 7508, run 4108 into run 7504.
+[note] The table has two more columns at the right that are empty.
+[note] MISPRINT? run 501/7501 column: Echo printed 7 47 before Marksville 7 05, surely 6 47.
+[note] MISPRINT? run 3903 at Hanna: printed 6 46 PM between Coushatta 5 36 and Powhattan 6 07, surely 5 46.
+AM AM AM PM PM PM PM AM AM AM | ^ READ DOWN] [READ UP | PM AM AM PM AM AM PM PM PM PM
+600 1230 . 1000p . . . . . 1130 | lv San Francisco, Cal. (SFe) ar | 925p . . 1132p . 840 . 230p . 230p
+---
+700p 130p . 930 . . . . . 110 | lv Los Angeles, Cal. (SFe) ar | 735 . . 1205p . 705p . 1201 . 130
+940 358 . 1220 . . . . . 400p | lv Flagstaff, Ariz. (SFe) ar | 515p . . 933p . 415 . 905 . 1116
+715p 130p . 915 . . . . . 1230 | lv Albuquerque, N.M. (SFe) ar | 801 . . 1245p . 646p . 1150p . 255
+1146p 546p . 150p . . . . . 446 | ar Tucumcari, N.M. (MT) (SFe) lv | 330 . . 845 . 215p . 735p . 1055p
+100 930p . 300p . . . . . 556 | lv Tucumcari, N.M. (CT) (CBS) ar | 417 . . 939 . 306p . 825p . 1151p
+328 1157p . 531p . . . . . 826 | ar Amarillo, Tex. (CBS) lv | 150 . . 710 . 1230p . 555p . 925p
+---
+230p 800 . . . . . 1201 . . | lv Denver, Colo. (DCS) ar | 1255p . . 630p . . . 420 . .
+540p 1100 . . . . . 255 . . | lv Pueblo, Colo. (SFe) ar | 935 . . 310p . . . 115 . .
+945p 310p . . . . . 620 . . | lv Lamar, Colo. (CBS) ar | 529 . . 1120 . . . 945p . .
+340 925p . . . . . 1220p . . | ar Amarillo, Tex. (CBS) lv | 135 . . 720 . . . 550p . .
+---
+400 1215 1215 635p . 220p 220p 1250p . 900 | lv Amarillo, Tex. (CBS) ar | 120 . . 649 . 1140 . 525p . 904p
+1015 555 555 1230 . 840p 840p 710p . 320p | lv Wichita Falls (CBS) ar | 715p . . 115 . 514 . 1115 . 333p
+150p 915 915 350 . 1210 1210 1040p . 650p | ar Dallas, Tex. (CBS) lv | 345p . . 945p . 200 . 745 . 1220p
+---
+200p 925 925 445 . 145 145 1100p . 800p | lv Dallas, Tex. (DMC) ar | 330p . . 935p 1225 138 . 730 . 1130
+450p 1250p 1250p 815 . ↓ ↓ 155 . 1105p | lv Tyler, Tex. (DMC) lv | 1210p . . 630p 810p 1056p . 410 . ↑
+740p 400p 400p 1125 . 720 720 450 . 200 | ar Shreveport, La. (DMC) lv | 910 . . 315p 610p 810p . 120 . 600
+[509] [507] [3903] [505] . [511] [503] [3901] . [501] | ^ Run Numbers | [504] [3902] . [506] [512] [508] [3904] [510] . [502]
+800p 415p 400p 1140 . 930 735 615 . 225 | 0 lv Shreveport, La. {▲ A} ar | 900 1125 . 240p 505p 805p 835p 1145p . 445
+808p 423p ↓ 1148 . 937 743 ↓ . 230 | 2 Bossier City {▲ A} | 852 ↑ . 232p 457p 757p ↑ 1140p . 440
+825p 440p ↓ 1205p . 954 800 ↓ . 246 | 14 Taylortown {A} | 835 ↑ . 215p 440p 740p ↑ 1124p . 424
+846p 501p ↓ 1226p . 1015 821 ↓ . 307 | 29 Loggy Bayou {▲ A} | 813 ↑ . 153p 418p 718p ↑ 1103p . 403
+↓ ↓ 422p ↓ . ↓ ↓ 637 . ↓ | 10 Lucas | ↑ 1103 . ↑ ↑ ↑ 813p ↑ . ↑
+↓ ↓ 443p ↓ . ↓ ↓ 656 . ↓ | 21 Caspiana | ↑ 1042 . ↑ ↑ ↑ 752p ↑ . ↑
+↓ ↓ 515p ↓ . ↓ ↓ 725 . ↓ | 38 Grand Bayou {▲} | ↑ 1010 . ↑ ↑ ↑ 720p ↑ . ↑
+↓ ↓ 521p ↓ . ↓ ↓ 730 . ↓ | 41 Harmon {▲} | ↑ 1004 . ↑ ↑ ↑ 714p ↑ . ↑
+913p 531p 536p 1256p . 1043 851 744 . 330 | 46 Coushatta {▲} | 743 949 . 123p 348p 648p 659p 1040p . 340
+↓ ↓ 646p ↓ . ↓ ↓ 751 . ↓ | 53 Hanna | ↑ 939 . ↑ ↑ ↑ 649p ↑ . ↑
+↓ ↓ 607p ↓ . ↓ ↓ 810 . ↓ | 64 Powhattan {▲} | ↑ 918 . ↑ ↑ ↑ 628p ↑ . ↑
+942p 602p ↓ 127p . 1114 922 ↓ . 355 | 64 Campti {▲} | 712 ↑ . 1252p 317p 617p ↑ 1015p . 315
+#953p #613p ↓ #138p . 1125 #933 ↓ . #405 | 71 ar Clarence {▲} lv | 700 ↑ . 1240p 305p 605p ↑ 1005p . 305
+---
+1000p 620p ↓ 145p . 1125 940 ↓ . ↓ | 0 lv Clarence {▲} ar | 655 ↑ . 1230p 255p 600p ↑ 950p . ↑
+1015p 635p #630p 200p . #1140 955 #830 . ↓ | 8 ar Natchitoches {▲} lv | 640 855 . 1215p 240p 545p 605p 935p . ↑
+---
+935p 545p 645p 125p . 1155 920 840 . ↓ | lv Natchitoches {▲} ar | 715 #840 . 1250p 315p 635p #550p 1015p . ↑
+950p 600p ↓ 140p . ↓ 935 ↓ . ↓ | 77 ar Clarence {▲} lv | 700 ↑ . 1235p 300p 620p ↑ 1000p . ↑
+---
+1005p 625p ↓ 150p . ↓ 945 ↓ . 415 | 71 lv Clarence {▲} ar | #648 ↑ . #1228p #253p #553p ↑ #953p . #255
+1027p 648p ↓ 213p . ↓ 1008 ↓ . 436 | 85 Montgomery {▲} | 625 ↑ . 1205p 230p 530p ↑ 931p . 235
+1053p 716p ↓ 241p . ↓ 1036 ↓ . 501 | 102 Colfax {▲} | 557 ↑ . 1137 202p 502p ↑ 904p . 209
+1125p 751p ↓ 316p . ↓ 1111 ↓ . 532 | 123 Tioga | 523 ↑ . 1102 127p 427p ↑ 831p . 138
+↓ ↓ 657p ↓ . 1207p ↓ 852 . ↓ | 84 Natchez | ↑ 828 . ↑ ↑ ↑ 538p ↑ . ↑
+↓ ↓ 720p ↓ . 1230p ↓ 915 . ↓ | 97 Cloutierville | ↑ 805 . ↑ ↑ ↑ 515p ↑ . ↑
+↓ ↓ 753p ↓ . 103p ↓ 948 . ↓ | 117 Zimmerman | ↑ 732 . ↑ ↑ ↑ 442p ↑ . ↑
+↓ ↓ 758p ↓ . 108p ↓ 953 . ↓ | 120 Boyce {▲} | ↑ 727 . ↑ ↑ ↑ 437p ↑ . ↑
+1140p 810p 825p 335p . 135p 1130 1020 . 545 | 129 ar Alexandria {▲} lv | 510 700 . 1045 110p 410p 410p 815p . 125
+---
+. . ↓ 410p ↓ . 1255p . ↓ 720 | lv Alexandria, La. (SoB) ar | . . . 1025 . 305p . 742p . .
+. . ↓ 715p ↓ . 400p . ↓ 1025 | ar Natchez, Miss. (SoB) lv | . . . 720 . 1201p . 440p . .
+. . ↓ . ↓ . 828p . ↓ 348p | ar Hattiesburg, Miss. (SoB) lv | . . . . . 620 . 1110 . .
+. . ↓ . ↓ . 1023p . ↓ 608p | ar Gulfport, Miss. (SoB) lv | . . . . . 225 . 900 . .
+. . ↓ . ↓ . 1058p . ↓ 643p | ar Biloxi, Miss. (SoB) lv | . . . . . 200 . 825 . .
+[4101] [4109] ↓ [4107] [7503] [4111] [4105] [7505] [4103] [7501] | ^ Run Numbers | [4102] . [4104] [7502] [4110] [4106] [7508] [4108] [7504] [7506]
+1205 835p . 400p 345p 200p 1155 1140 635 615 | 0 lv Alexandria {▲} ar | 450 . 1025 1020 1245p 345p 400p 742p 750p 100
+1235 905p . 437p ↓ 237p 1232p ↓ 712 ↓ | 17 Lecompte {▲} | 420 . 948 ↑ 1208p 308p ↑ 740p ↑ ↑
+1250 920p . 454p ↓ 254p 1249p ↓ 729 ↓ | 26 Cheneyville | 405 . 931 ↑ 1151 251p ↑ 651p ↑ ↑
+103 933p . 509p ↓ 309p 104p ↓ 744 ↓ | 34 Bunkie {▲} | 352 . 916 ↑ 1136 236p ↑ 636p ↑ ↑
+135 1005p . #545p ↓ 345p #140p ↓ #820 ↓ | 54 ar Le Beau {▲} lv | 320 . 840 ↑ 1100 200p ↑ 600p ↑ ↑
+135 1005p . 555p ↓ 345p 150p ↓ 835 ↓ | 54 lv Le Beau {▲} ar | 320 . #830 ↑ 1100 #150p ↑ #545p ↑ ↑
+200 #1030p . 622p ↓ #412p 217p ↓ 902 ↓ | 73 ar Krotz Springs {▲} lv | 255 . 803 ↑ 1033 123p ↑ 518p ↑ ↑
+200 1040p . 622p ↓ 422p 217p ↓ 902 ↓ | 73 lv Krotz Springs {▲ B} ar | 255 . 803 ↑ #1023 123p ↑ 518p ↑ ↑
+218 1058p . 640p ↓ 440p 235p ↓ 920 ↓ | 86 Livonia {B} | 237 . 745 ↑ 1005 105p ↑ 500p ↑ ↑
+↓ ↓ . ↓ 427p ↓ ↓ 1212p ↓ 747 | 19 Echo {▲} | ↑ . ↑ 948 ↑ ↑ 328p ↑ 718p 1231
+↓ ↓ . ↓ 445p ↓ ↓ 1230p ↓ 705 | 21 ar Marksville {▲} lv | ↑ . ↑ 930 ↑ ↑ 310p ↑ 700p 1214
+↓ ↓ . ↓ 445p ↓ ↓ 1230p ↓ 705 | 31 lv Marksville {▲} ar | ↑ . ↑ #920 ↑ ↑ #300p ↑ #650p #1204
+↓ ↓ . ↓ 455p ↓ ↓ 1240p ↓ 715 | 37 Mansura {▲} | ↑ . ↑ 910 ↑ ↑ 250p ↑ 640p 1154p
+↓ ↓ . ↓ 506p ↓ ↓ 1251p ↓ 726 | 43 Moreauville {▲} | ↑ . ↑ 859 ↑ ↑ 239p ↑ 629p 1144p
+↓ ↓ . ↓ 512p ↓ ↓ 1257p ↓ 732 | 46 Hamburg {▲} | ↑ . ↑ 853 ↑ ↑ 233p ↑ 623p 1139p
+↓ ↓ . ↓ #529p ↓ ↓ #114p ↓ #749 | 55 ar Simmesport {▲} lv | ↑ . ↑ 836 ↑ ↑ 216p ↑ 606p 1122p
+↓ ↓ . ↓ 540p ↓ ↓ 125p ↓ 800 | 55 lv Simmesport {▲} ar | ↑ . ↑ 836 ↑ ↑ 216p ↑ 606p 1122p
+↓ ↓ . ↓ 550p ↓ ↓ 145p ↓ 820 | 66 Innes {▲} | ↑ . ↑ 815 ↑ ↑ 155p ↑ 545p 1101p
+↓ ↓ . ↓ 613p ↓ ↓ 208p ↓ 843 | 78 Morganza {▲} | ↑ . ↑ 752 ↑ ↑ 132p ↑ 522p 1038p
+↓ ↓ . ↓ 634p ↓ ↓ 229p ↓ 904 | 89 New Roads {▲} | ↑ . ↑ 731 ↑ ↑ 111p ↑ 501p 1017p
+↓ ↓ . ↓ 642p ↓ ↓ 237p ↓ 912 | 93 Mix | ↑ . ↑ 723 ↑ ↑ 103p ↑ 453p 1009p
+231 1111p . 653p 703p 453p 248p 258p 933 933 | 95 Erwinville {▲ B} | 224 . 732 702 952 1252p 1242p 447p 432p 948p
+254 1135p . 717p 727p 517p 312p 322p 957 957 | 112 Istrouma {▲ B} | 201 . 708 638 928 1228p 1218p 423p 408p 924p
+#305 #1155p . #735p 745p #535p 330p 340p 1015 1015 | 116 ar Baton Rouge {▲ B} lv | 150 . 650 620 910 1210p 1159 405p 350p 910p
+315 1210 . 755p . 555p 350p . . 1040 | 116 lv Baton Rouge {▲ X} ar | #140 . . #600 #850 #1150 . #340p . #850p
+318 1213 . 758p . 558p 353p . . 1043 | 118 Duchien | 132 . . 552 842 1142 . 332p . 842p
+346 1241 . 826p . 626p 421p . . 1111 | 140 Gonzales {▲ X} | 104 . . 524 814 1114 . 304p . 814p
+409 104 . 849p . 649p 444p . . 1134 | 158 Lutcher Jct. {▲ X} | 1241 . . 501 751 1051 . 241p . 751p
+427 122 . 907p . 707p 502p . . 1152 | 172 La Place Jct. {▲ X} | 1223 . . 443 733 1033 . 223p . 733p
+505 200 . 945p . 745p 540p . . 1230p | 198 ar New Orleans, La. {▲ X} lv | 1150p . . 410 700 1000 . 150p . 700p
+---
+520 340 . 1100p . 810p 800p . . 115p | lv New Orleans, La. (TGL) ar | 925p . . 100 520 855 . 115p . 535p
+1025 835 . 405 . 110 110 . . 630p | ar Mobile, Ala. (TGL) lv | 410p . . 825p 1235 350 . 800 . 1220p
+1230p 1050 . 555 . 305 305 . . 845p | ar Pensacola, Fla. (TGL) lv | 205p . . 620p 1015p 150 . 550 . 1015
+. . . . . . . . . . | ar Panama City, Fla. (MTr) lv | . . . . . . . . . .
+g900p g900p . g130p . g1030 g1030 . . g615 | ar Tallahassee, Fla. (MTr) lv | g830 . . g1245p g430p g830p . g1220 . g415

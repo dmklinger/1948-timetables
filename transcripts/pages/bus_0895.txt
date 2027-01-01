@@ -1,0 +1,127 @@
+format: 2
+page: bus_0895
+printed: 891
+kind: timetable
+company: Virginia Trailways
+text: America's Finest Bus Service. National Trailways Bus System
+text: Tables 8009-8017
+
+[signs]
+ExS = Daily except Sunday.
+SS = Saturday and Sunday only.
+f = ? not explained
+▲ = ? not explained
+↓ = arrow in the column: the bus passes
+
+[note] Eastern Standard Time (heading of the page).
+
+[table 8009] LYNCHBURG-SWEET BRIAR-AMHERST-PINEY RIVER, VA.
+at: 0.03 0.13 0.97 0.235
+date: 1948-05-01
+clock: Eastern Standard
+reads: down
+cols: | 180 182 180 182 180 182 180 182 180 182 181 182 181 183 181 183 181 183 181 183 183 - 183
+days: | ExS Dly ExS ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly SS Dly Dly Dly Dly
+| ^ | AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Lynchburg, Va. {▲} | 450 600 700 730 830 915 1000 1045 1130 1215p 100p 145p 230p 315p 400p 500p 530p 630p 715p 800p 930p 1015p 1125p
+| lv Martin's Store | 500 612 712 742 842 927 1012 1057 1142 1227p 112p 157p 242p 327p 412p 512p 542p 642p 727p 812p 942p f 1137p
+| lv Monroe | 505 619 719 749 849 934 1019 1104 1149 1234p 119p 204p 249p 334p 419p 519p 549p 649p 734p 819p 949p f 1144p
+| lv Faulconer's Store | 510 624 724 754 854 939 1024 1109 1154 1239p 124p 209p 254p 339p 424p 524p 554p 654p 739p 824p 954p f 1149p
+| lv Sweet Briar College | ↓ 633 733 803 903 948 1033 1118 1203p 1248p 133p 218p 303p 348p 433p 533p 603p 703p 748p 833p 1003p ↓ 1158p
+| lv Amherst {▲} | 515 640 740 810 910 955 1040 1125 1210p 1255p 140p 225p 310p 355p 440p 540p 610p 710p 755p 840p 1010p 1045p 1205
+| lv Clifford {▲} | f . . . . . . . . . . . . . . . . . . . . . .
+| lv Canady's Store {▲} | f . . . . . . . . . . . . . . . . . . . . . .
+| ar Piney River, Va. {▲} | 540 . . . . . . . . . . . . . . . . . . . . . .
+
+[table 8009] PINEY RIVER-AMHERST-SWEET BRIAR-LYNCHBURG, VA.
+at: 0.03 0.25 0.97 0.365
+date: 1948-05-01
+clock: Eastern Standard
+reads: down
+cols: | 180 182 180 182 180 182 180 182 180 182 181 182 181 183 181 183 181 183 181 183 183 183
+days: | ExS ExS Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly SS Dly Dly Dly
+| ^ | AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM AM
+| lv Piney River, Va {▲} | 540 . . . . . . . . . . . . . . . . . . . . .
+| lv Canody's Store {▲} | f . . . . . . . . . . . . . . . . . . . . .
+| lv Clifford {▲} | 555 . . . . . . . . . . . . . . . . . . . . .
+| lv Amherst {▲} | 605 645 745 810 915 1000 1045 1130 1215p 100p 145p 230p 315p 415p 445p 545p 615p 715p 800p 845p 1050p 1205
+| lv Sweet Briar College | ↓ 652 752 817 922 1007 1052 1137 1222p 107p 152p 237p 322p 422p 452p 552p 622p 722p 807p 852p 1027p ↓
+| lv Faulconer's Store | 617 701 801 826 931 1016 1101 1146 1231p 116p 201p 246p 331p 431p 501p 601p 631p 731p 816p 901p 1106p 1215
+| lv Monroe | 622 706 806 831 936 1021 1106 1151 1236p 121p 206p 251p 336p 436p 506p 606p 636p 736p 821p 906p 1111p 1220
+| lv Martin's Store | 628 713 813 838 943 1028 1113 1158 1243p 128p 213p 258p 343p 443p 513p 613p 643p 743p 828p 913p 1118p 1225
+| ar Lynchburg, Va {▲} | 635 725 825 850 955 1040 1125 1210p 1255p 140p 225p 310p 355p 455p 525p 625p 655p 755p 840p 925p 1125p 1235
+[note] MISPRINT? 8009, bus 183 (10 50 PM from Amherst): printed 10 27 PM at Sweet Briar College, surely meant 10 57 PM, between 10 50 at Amherst and 11 06 at Faulconer's Store.
+
+[table 8016] WASHINGTON, D.C.-MANASSAS-FREDERICKSBURG-BOWLING GREEN-RICHMOND, VA.
+at: 0.03 0.37 0.97 0.655
+date: 1948-07-01
+clock: Eastern Standard
+R = Thru Bus Washington, D.C. to Raleigh or in reverse direction.
+ER = Thru Express Washington, D.C. to Raleigh or in reverse direction.
+ERN = Thru Express New York to Raleigh or in reverse direction.
+F = Thru bus Fayetteville, N.C. to Washington, D.C. or in reverse direction.
+CJ = Thru bus Camp Le Jeune, N.C. to Washington, D.C. or in reverse direction.
+NY = Thru Bus Richmond, Va. to New York or in reverse direction.
+NP = Thru Bus Norfolk to Pittsburg or in reverse direction.
+cols: 221 219 217 215 159 223 213 211 209 153 207 205 203 | 222 202 206 208 210 156 212 214 224 216 162 218 220
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 221,215,217,213,211,209,207,205,203,202,206,208,210,212,214,216,218,220 = Express (printed sideways along the arrow)
+note 219,222 = "The Hornet" Express
+note 223,224 = "The Wasp" Express
+name 219,222 = The Hornet
+name 223,224 = The Wasp
+ERN NP R . . NP ERN CJ R . F NY CJ | ^ | NP ER CJ ERN . . NY ERN NP F . ER CJ
+PM PM PM PM PM PM PM PM AM AM AM AM AM | ^ | AM AM AM AM AM PM PM PM PM PM PM PM PM
+1145p 900p 645p 430p 400p 230p 230p 1245p 1045 735 730 530 345 | lv Washington, D.C. {▲} ar | 1215 1225 350 625 1015 1225p 1225p 225p 315p 500p 820p 835p 900p
+↓ ↓ ↓ ↓ 420p ↓ ↓ ↓ ↓ 755 ↓ ↓ ↓ | lv Falls Church, Va. {▲} lv | ↑ ↑ ↑ ↑ ↑ 1154 ↑ ↑ ↑ ↑ 754p ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ | lv Merrifield lv | ↑ ↑ ↑ ↑ ↑ f ↑ ↑ ↑ ↑ f ↑ ↑
+↓ ↓ ↓ ↓ 441p ↓ ↓ ↓ ↓ 816 ↓ ↓ ↓ | lv Fairfax lv | ↑ ↑ ↑ ↑ ↑ 1133 ↑ ↑ ↑ ↑ 733p ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ | lv Kamp Washington {▲} lv | ↑ ↑ ↑ ↑ ↑ f ↑ ↑ ↑ ↑ f ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ | lv Manuels lv | ↑ ↑ ↑ ↑ ↑ f ↑ ↑ ↑ ↑ f ↑ ↑
+↓ ↓ ↓ ↓ 453p ↓ ↓ ↓ ↓ 828 ↓ ↓ ↓ | lv Centerville {▲} lv | ↑ ↑ ↑ ↑ ↑ 1121 ↑ ↑ ↑ ↑ 721p ↑ ↑
+↓ ↓ ↓ ↓ 508p ↓ ↓ ↓ ↓ 843 ↓ ↓ ↓ | lv Manassas {▲} lv | ↑ ↑ ↑ ↑ ↑ 1106 ↑ ↑ ↑ ↑ 706p ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ | lv Bristow Road lv | ↑ ↑ ↑ ↑ ↑ f ↑ ↑ ↑ ↑ f ↑ ↑
+↓ ↓ ↓ ↓ 521p ↓ ↓ ↓ ↓ 856 ↓ ↓ ↓ | lv Nokesville {▲} lv | ↑ ↑ ↑ ↑ ↑ 1053 ↑ ↑ ↑ ↑ 653p ↑ ↑
+↓ ↓ ↓ ↓ 530p ↓ ↓ ↓ ↓ 905 ↓ ↓ ↓ | lv Catlett {▲} lv | ↑ ↑ ↑ ↑ ↑ 1044 ↑ ↑ ↑ ↑ 644p ↑ ↑
+↓ ↓ ↓ ↓ 541p ↓ ↓ ↓ ↓ 916 ↓ ↓ ↓ | lv Bristersburg {▲} lv | ↑ ↑ ↑ ↑ ↑ 1033 ↑ ↑ ↑ ↑ 633p ↑ ↑
+↓ ↓ ↓ ↓ 552p ↓ ↓ ↓ ↓ 927 ↓ ↓ ↓ | lv Elk Run {▲} lv | ↑ ↑ ↑ ↑ ↑ 1022 ↑ ↑ ↑ ↑ 622p ↑ ↑
+↓ ↓ ↓ ↓ 556p ↓ ↓ ↓ ↓ 931 ↓ ↓ ↓ | lv Morrisville {▲} lv | ↑ ↑ ↑ ↑ ↑ 1015 ↑ ↑ ↑ ↑ 615p ↑ ↑
+↓ ↓ ↓ ↓ 605p ↓ ↓ ↓ ↓ 939 ↓ ↓ ↓ | lv Goldvein {▲} lv | ↑ ↑ ↑ ↑ ↑ 1007 ↑ ↑ ↑ ↑ 607p ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ | lv Hemp lv | ↑ ↑ ↑ ↑ ↑ f ↑ ↑ ↑ ↑ f ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ | lv Berea lv | ↑ ↑ ↑ ↑ ↑ f ↑ ↑ ↑ ↑ f ↑ ↑
+↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ f ↓ ↓ ↓ | lv Falmouth lv | ↑ ↑ ↑ ↑ ↑ f ↑ ↑ ↑ ↑ f ↑ ↑
+105 1025p 810p 555p 635p 355p 355p 210p 1210p 1005 855 655 510 | ar Fredericksburg {▲} lv | 1050p 1105p 225 500 850 940 1100 100p 150p 335p 540p 710p 735p
+---
+105 1030p 815p 600p 640p 400p 355p 215p 1215p 1015 900 700 515 | lv Fredericksburg {▲} ar | 1045p 1105p 225 455 845 935 1100 100p 145p 330p 535p 710p 730p
+↓ 1040p 825p 610p 650p 410p ↓ 225p 1225p 1027 910 710 525 | lv Port Royal Forks {▲} lv | 1035p ↑ f ↑ 835 923 1050 ↑ 135p 320p 528p ↑ 720p
+↓ 1044p 829p 614p 654p 414p ↓ 229p 1229p 1032 914 714 528 | lv Corbin {▲} lv | 1031p ↑ f ↑ 831 918 1046 ↑ 131p 316p 520p ↑ 716p
+↓ 1051p 836p 621p 701p 421p ↓ 236p 1236p 1040 921 721 536 | lv Villsboro {▲} lv | 1024p ↑ f ↑ 824 910 1039 ↑ 124p 309p 513p ↑ 709p
+↓ f f f f f ↓ f f f f f f | lv Farmers Store lv | f ↑ f ↑ f f f ↑ f f f ↑ f
+↓ 1101p 846p 631p 711p 431p ↓ 246p 1246p 1050 931 731 546 | lv Bowling Green {▲} lv | 1014p ↑ 155 ↑ 814 900 1029 ↑ 114p 259p 503p ↑ 659p
+↓ f f f f f ↓ f f f f f f | lv Smith's Garage {▲} lv | f ↑ f ↑ f f f ↑ f f f ↑ f
+↓ f f f f f ↓ f f f f f f | lv Trailway's Inn {▲} lv | f ↑ f ↑ f f f ↑ f f f ↑ f
+↓ 1123p 908p 653p 733p 453p ↓ 308p 108p 1115 953 753 608 | lv Baylor's Inn lv | 952p ↑ f ↑ 752 840 1007 ↑ 1252p 237p 438p ↑ 637p
+↓ 1132p 917p 702p 742p 502p ↓ 317p 117p 1125 1002 802 617 | lv Hanover {▲} lv | 943p ↑ f ↑ 743 830 958 ↑ 1243p 228p 428p ↑ 628p
+↓ f f f f f ↓ f f f f f f | lv Peak's Road {▲} lv | f ↑ f ↑ f f f ↑ f f f ↑ f
+230 1155p 945p 730p 810p 530p 520p 345p 145p 1150 1030 830 645 | ar Richmond, Va. {▲} lv | 915p 940p 100 330 715 800 930 1130 1215p 200p 400p 545p 600p
+
+[table 8017] CROZET-FARMINGTON-CHARLOTTESVILLE, VA.
+at: 0.03 0.675 0.97 0.815
+date: 1948-05-01
+clock: Eastern Standard
+text: ExS-Daily except Sundays & Holidays.
+ExS = Daily except Sundays & Holidays.
+cols: 313 311 309 370 370 307 305 370 370 303 370 301 370 | 370 302 304 370 370 370 306 370 308 370 310 312 314
+days: Dly Dly Dly ExS ExS Dly Dly ExS ExS Dly Dly Dly ExS | ExS Dly Dly ExS ExS ExS Dly ExS Dly ExS Dly Dly Dly
+PM PM PM PM PM PM PM PM PM AM AM AM AM | ^ | AM AM PM PM PM PM PM PM PM PM PM PM AM
+1154p 718p 522p . . 248p 1247p . . 1045 . 752 . | lv Fox's S.S., Va. ar | . 853 1207p . . . 300p . 513p . 823p 1052p 1254
+f f f . 255p f f . . f 1050 f . | lv Yancey Mills {▲} lv | 850 f f . . 150p f . f . f f f
+f f 532p 442p 257p f f . . f 1052 f . | lv Miller School Rd. lv | 848 f f . . 148p f 442p f . f f f
+1203 728p f 445p 300p ↓ 1257p . . ↓ 1055 802 705 | lv Crozet {▲} lv | 845 ↑ 1158 . . 145p 250p ↑ 503p 620p 813p 1042p 1245
+f f f 451p 306p f f . . f 1103 f 716 | lv Mechums River lv | 838 f f . . 143p f 438p f 614p f f f
+f f f 457p 312p f f . . ↓ 1107 f 722 | lv Ivy {▲} lv | 833 f f . . 138p f 433p f 608p f f f
+f f f 500p 315p f f . . f 1110 f 725 | lv Adams Bridge lv | 830 f f . . 135p f 430p f 605p f f f
+f f f 504p 319p f f . . f 1114 f 729 | lv Farmington {▲} lv | 826 f f . . 131p f 426p f 601p f f f
+f f f 505p 320p f f 100p 1205p f 1115 f 730 | lv Institute {▲} lv | 825 f f 1201p 1256p 130p f 425p f 600p f f f
+f f f 514p 329p f f 109p 1214p f 1124 f 739 | lv University, Va. {▲} lv | 816 f f 1151 1246p 121p f 416p f 551p f f f
+1230 750p 600p 525p 335p 325p 125p 115p 1220p 1120 1130 830 745 | ar Charlottesville, Va. {▲} lv | 810 825 1130 1145 1240p 115p 220p 410p 435p 545p 745p 1015p 1220
