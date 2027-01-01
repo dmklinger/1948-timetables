@@ -1,8 +1,9 @@
+format: 2
 page: rail_0393
 printed: 383
 kind: timetable
 company: Jersey Central Lines
-text: Eastern Standard Time
+text: New York to Keansburg-Atlantic Highlands-Highlands via Matawan.
 
 [signs]
 a = Stops on notice to take passengers.
@@ -28,104 +29,188 @@ z = Leaves Elizabethport 6 30 a.m.
 ♮ = Runs holidays only.
 ♯ = Change at Elizabethport; on Saturday arrives 10 minutes later.
 + = Coupon stations.
+[note] Holidays - Days celebrated as New Year's Day, Washington's Birthday, Memorial, Independence, Labor, Election, Thanksgiving and Christmas Days are considered holidays.
+[note] INTER-LINE TICKETS. - One coupon to read "Jersey Central Lines," except to points South Amboy, N. J., to Point Pleasant, inclusive, via New York, which should read "Central Railroad of New Jersey or Pennsylvania System." One coupon to read "Jersey Central Lines" may also be used from New York to stations on Reading Company; such coupons to show route.
+[note] Emblem of the heading: Jersey Central Lines.
 
-[table 14] New York to Keansburg-Atlantic Highlands-Highlands, via Matawan. Southbound
+[table 14] New York to Keansburg-Atlantic Highlands-Highlands via Matawan (Week-days, Southbound)
+at: 0.09 0.17 0.79 0.47
 date: 1947-09-28
-clock: Eastern
+clock: Eastern Standard
 reads: down
-cols: | 3305 3307 4005 4017 4009 4309 3323 4011 4313 4019 4015 3331 3333 4051 4053 3381
-days: | Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Sundays Sundays Sundays
-note 4005 = ◆ Through train to or from Jersey City.
-note 4017 = ◆ Through train to or from Jersey City.
-note 4009 = ◆. Except Saturday. Will not run holidays.
-note 4309 = ⊡ Through train to or from Newark. Except Saturday. Will not run holidays. Stops at Newark Airport 4 54 p.m.
-note 4011 = ◆. Except Saturday. Will not run holidays.
-note 4313 = ⊡. Except Saturday. Will not run holidays.
-note 4019 = ◆.
-note 4015 = ◆. Except Saturday. Will not run holidays.
-note 4051 = ◆.
-note 4053 = ◆.
-| 0 lv New York (Liberty-Cortlandt St.) {+} | 825 1200p k120p k310p 420p - ♮440p 445p c510p k530p 538p 630p 930p 940 1220p 945p
-| 1.0 Jersey City Terminal {+} | 838 1212p 133p 322p 433p - 452p 457p c523p 542p 551p 642p 942p 953 1233p 958p
-| 7.6 Bayonne (West 8th St.) {+} | 850 a1223p c134p 333p c428p - a502p c457p c531p c534p c551p n640p a953p a1003 c1239p a1009p
+text: Week-days-Southbound.
+note 4009 = Except Saturday. Will not run holidays.
+note 4309 = Except Saturday. Will not run holidays. Stops at Newark Airport 4 54 p.m.
+note 4011 = Except Saturday. Will not run holidays.
+note 4313 = Except Saturday. Will not run holidays.
+note 4015 = Except Saturday. Will not run holidays.
+cols: | 3305 3307 4005 4017 4009 4309 3323 4011 4313 4019 4015 3331 3333
+| ^ [LEAVE | . . ◆ ◆ ◆ . . ◆ ⊡ ◆ ◆ . .
+| New York | AM Noon PM PM PM . PM PM PM PM PM PM PM
+| 0 New York, Liberty-Cortlandt St. {+} | 825 1200 k120p k310p 420p . ♮440p 445p c510p k530p 538p 630p 930p
+| 1.0 Jersey City Terminal {+} | 838 1212p 133p 322p 433p . 452p 457p c523p 542p 551p 642p 942p
+| 7.6 Bayonne (West 8th St.) {+} | 850 a1223p c134p 333p c428p ⊡ a502p c457p c531p c534p c551p n640p a953p
 ---
-| lv Jackson Avenue | ●821 ●1156 ●114p ●300p ●415p - ●415p ●415p ●507p ●507p ●539p ●624p ●930p ●916 ●1219p ●947p
+| lv Jackson Avenue | ●821 ●1156 ●114p ●300p ●415p PM ●415p ●415p ●507p ●507p ●539p ●624p ●930p
 ---
-| lv Newark (Broad St.) {+} | c838 c1210p c120p c312p c430p 444p c444p c444p 537p c542p c542p c642p c940p c951 c1228p c956p
-| Newark (Ferry Street) | c840 c1212p c122p c314p - 446p c446p c446p - c544p c544p c644p c942p c953 c1230p c958p
-| Newark (East Ferry St.) | c842 c1214p c124p c316p c433p 448p c448p c448p 541p c546p c546p c646p c944p c955 c1232p c1000p
+| lv Newark, Broad St. {+} | c838 c1210p c120p c312p c430p 444p c444p c444p 537p c542p c542p c642p c940p
+| Newark, Ferry Street | c840 c1212p c122p c314p - 446p c446p c446p - c544p c544p c644p c942p
+| Newark, East Ferry St. | c842 c1214p c124p c316p c433p 448p c448p c448p 541p c546p c546p c646p c944p
 ---
-| lv Kearny | - - - - c400p y444p v444p o444p u527p - - - - - - -
+| lv Kearny | . . . . c400p y444p v444p o444p u527p . . . .
 ---
-| lv Elizabeth {+} | c833 c1217p - - c436p c436p c458p c458p c521p c549p c549p c649p c917p c933 c1224p c948p
+| lv Elizabeth {+} | c833 c1217p . . c436p c436p c458p c458p c521p c549p c549p c649p c917p
 ---
-| 10.6 lv Elizabethport {+} | 858 1230p 150p 339p a451p 500p a509p a513p 552p 558p 610p a658p 959p 1009 1249p 1015p
-| 22.1 lv Perth Amboy {+} | 915 1246p - 355p e500p 518p - 532p e602p 615p e614p e651p 1016p - 108p 1016p
-| 24.1 lv South Amboy | 920 - - - e445p e445p - 537p e606p 620p - e657p 1020p - 113p 1022p
-| 29.3 ar Matawan {+} | 931 100p 216p 407p 516p 530p 534p 546p 619p 629p 634p 723p 1029p 1036 122p 1041p
+| 10.6 lv Elizabethport {+} | 858 1230p 150p 339p a451p 500p a509p a513p 552p 558p 610p a658p 959p
+| 22.1 lv Perth Amboy {+} | 915 1246p - 355p e500p 518p - 532p e602p 615p e614p e651p 1016p
+| 24.1 lv South Amboy | 920 - - - e445p e445p - 537p e606p 620p - e657p 1020p
+| 29.3 ar Matawan {+} | 931 100p 216p 407p 516p 530p 534p 546p 619p 629p 634p 723p 1029p
 ---
-| train number | [5005] [5007] - - - - [5023] - - - - [5031] [5033] - - [4055]
+| (train numbers) | [5005] [5007] . . . . [5023] . . . . [5031] [5033]
 ---
-| 29.3 lv Matawan | 935 103p 217p 409p 517p 531p 536p 547p 620p 630p 635p 726p 1032p 1038 123p 1043p
-| 30.9 Keyport | e941 e108p 222p 413p 521p 535p e540p 551p 624p 634p 639p e731p e1037p 1042 127p e1047p
-| 32.6 Union Beach | e945 e112p 225p 417p 525p 539p e544p 555p 628p 638p 642p e734p e1040p 1045 130p e1050p
-| 34.7 Keansburg | e953 e117p 230p 423p 530p 545p e550p 601p 634p 644p 647p e739p e1045p 1049 135p e1054p
-| 36.6 Port Monmouth | e957 e121p 233p 427p - 549p e554p 605p 637p 648p 650p e742p e1048p 1052 138p e1058p
-| 37.4 Belford | e1000 e124p 236p 430p - 552p e557p 608p 639p 651p 653p e744p e1051p 1055 141p e1100p
-| 39.1 Leonardo | e1004 e128p 241p 437p 538p 556p e601p 611p 643p 655p 656p e748p e1054p 1059 145p e1104p
-| 40.2 Atlantic Highlands {+} | e1012 e133p 245p 441p 542p 559p e604p 616p 647p 700p 701p e752p e1058p 1103 150p e1108p
-| 41.6 Hiltons | t1016 t137p f249p f445p f546p - - f619p f650p f704p f705p t756p t1102p - - -
-| 42.8 Water Witch | e1019 e140p 252p 448p 548p - - 622p 653p 707p 708p e759p e1105p 1110 157p e1115p
-| 43.7 ar Highlands {+} | e1022 e142p 254p 450p 550p - - 625p 655p 710p 710p e801p e1107p 1113 200p e1118p
+| 29.3 lv Matawan | 935 103p 217p 409p 517p 531p 536p 547p 620p 630p 635p 726p 1032p
+| 30.9 Keyport | e941 e108p 222p 413p 521p 535p e540p 551p 624p 634p 639p e731p e1037p
+| 32.6 Union Beach | e945 e112p 225p 417p 525p 539p e544p 555p 628p 638p 642p e734p e1040p
+| 34.7 Keansburg | e953 e117p 230p 423p 530p 545p e550p 601p 634p 644p 647p e739p e1045p
+| 36.6 Port Monmouth | e957 e121p 233p 427p - 549p e554p 605p 637p 648p 650p e742p e1048p
+| 37.4 Belford | e1000 e124p 236p 430p - 552p e557p 608p 639p 651p 653p e744p e1051p
+| 39.1 Leonardo | e1004 e128p 241p 437p 538p 556p e601p 611p 643p 655p 656p e748p e1054p
+| 40.2 Atlantic Highlands {+} | e1012 e133p 245p 441p 542p 559p e604p 616p 647p 700p 701p e752p e1058p
+| 41.6 Hiltons | t1016 t137p f249p f445p f546p PM PM f619p f650p f704p f705p t756p t1102p
+| 42.8 Water Witch | e1019 e140p 252p 448p 548p . . 622p 653p 707p 708p e759p e1105p
+| 43.7 Highlands {+} | e1022 e142p 254p 450p 550p . . 625p 655p 710p 710p e801p e1107p
+| ^ ARRIVE | AM PM PM PM PM . . PM PM PM PM PM PM
 
-[table 14] Highlands-Atlantic Highlands-Keansburg to New York, via Matawan. Northbound
+[table 14] New York to Keansburg-Atlantic Highlands-Highlands via Matawan (Sundays, Southbound)
+at: 0.79 0.17 0.95 0.47
 date: 1947-09-28
-clock: Eastern
+clock: Eastern Standard
 reads: down
-cols: | 4012 4000 4300 4002 4004 4008 5016 5022 5030 5076 4050 4052 4060
-days: | Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Week-days Sundays Sundays Sundays Sundays
-note 4012 = ▲ Through train to Kearny. Will not run February 23.
-note 4000 = ◆. Will not run holidays.
-note 4300 = ⊡ Through train to or from Newark.
-note 4002 = ◆. Except Saturday. Will not run holidays.
-note 4004 = ◆. Will not run holidays.
-note 4008 = ◆. Except Saturday. Will not run holidays.
-note 4050 = ◆.
-note 4052 = ◆.
-note 4060 = ◆.
-| lv Highlands | - 531 551 637 720 754 e1137 e415p e900p e836 351p 654p 823p
-| Water Witch | - 534 554 640 723 757 e1140 e418p e903p e839 354p 658p 827p
-| Hiltons | - - - - f726 f800 t1142 t420p - - - - -
-| Atlantic Highlands | 513 540 600 647 730 805 e1149 e425p e910p e848 402p 706p 835p
-| Leonardo | 516 543 604 651 733 808 e1152 e428p e913p e851 405p 709p 838p
-| Belford | 520 548 608 655 737 - e1156 e432p e917p e855 410p 713p 844p
-| Port Monmouth | 522 551 610 658 740 - e1158 e435p e919p e858 413p 716p 848p
-| Keansburg | 526 556 616 703 746 816 e1204p e441p e923p e903 417p 723p 856p
-| Union Beach | 531 601 621 708 751 821 e1209p e447p e928p e907 421p 728p 904p
-| Keyport | 535 605 625 713 756 825 e1213p e453p e932p e911 425p - 910p
-| arr Matawan | 539 610 631 718 800 829 1220p 502p 939p 915 429p - 914p
+text: Sundays.
+cols: | 4051 4053 3381
+| ^ [LEAVE | ◆ ◆ .
+| New York | AM PM PM
+| 0 New York, Liberty-Cortlandt St. {+} | 940 1220p 945p
+| 1.0 Jersey City Terminal {+} | 953 1233p 958p
+| 7.6 Bayonne (West 8th St.) {+} | a1003 c1239p a1009p
 ---
-| train number | - - - - - - [3316] [3322] [3330] [3376] - - -
+| lv Jackson Avenue | ●916 ●1219p ●947p
 ---
-| lv Matawan | 540 611 633 719 801 830 1225p 507p 942p 919 430p - 915p
-| arr South Amboy | 550 621 - e743 810 - 1234p 518p 951p 929 441p - -
-| arr Perth Amboy | 555 626 - e748 d836 843 1239p 523p 956p 934 446p - -
-| arr Elizabethport | z619 648 705 748 828 901 1254p 544p 1012p 951 503p 802p 941p
+| lv Newark, Broad St. {+} | c951 c1228p c956p
+| Newark, Ferry Street | c953 c1230p c958p
+| Newark, East Ferry St. | c955 c1232p c1000p
 ---
-| arr Elizabeth | c645 c711 c741 c826 c849 c940 c107p c603p c1033p c1004 c532p c824p c1011p
+| lv Kearny | . . .
 ---
-| arr Kearny | 641 - r726 o808 - - - - - - - - -
+| lv Elizabeth {+} | c933 c1224p c948p
 ---
-| Newark (East Ferry St.) | - - 716 c803 c842 c919 c111p c556p c1027p c1003 c538p c827p -
-| Newark (Ferry Street) | - - 718 c805 - c921 c113p c558p c1029p c1005 c540p c829p -
-| arr Newark (Broad St.) | - - 721 c808 c845 c924 c117p c601p c1032p c1008 c543p c832p c1007p
+| 10.6 lv Elizabethport {+} | 1009 1249p 1015p
+| 22.1 lv Perth Amboy {+} | - 108p 1016p
+| 24.1 lv South Amboy | - 113p 1022p
+| 29.3 ar Matawan {+} | 1036 122p 1041p
 ---
-| arr Jackson Avenue | - ●725 - - - - ●136p ●611p ●1050p - ●555p ●852p ●1020p
+| (train numbers) | . . [4055]
 ---
-| Bayonne (West 8th St.) | c632 c658 i716 - c844 c910 100p c602p x1018p x957 x510p x808p x947p
-| arr Jersey City Terminal | ♯643 704 i735 806 844 918 111p 559p 1029p 1007 521p 818p 958p
-| arr New York (Liberty-Cortlandt St.) | ♯655 716 i747 822 856 930 124p 611p 1042p 1020 533p 830p 1010p
+| 29.3 lv Matawan | 1038 123p 1043p
+| 30.9 Keyport | 1042 127p e1047p
+| 32.6 Union Beach | 1045 130p e1050p
+| 34.7 Keansburg | 1049 135p e1054p
+| 36.6 Port Monmouth | 1052 138p e1058p
+| 37.4 Belford | 1055 141p e1100p
+| 39.1 Leonardo | 1059 145p e1104p
+| 40.2 Atlantic Highlands {+} | 1103 150p e1108p
+| 41.6 Hiltons | - - -
+| 42.8 Water Witch | 1110 157p e1115p
+| 43.7 Highlands {+} | 1113 200p e1118p
+| ^ ARRIVE | AM PM PM
 
-[note] Holidays: Days celebrated as New Year's Day, Washington's Birthday, Memorial, Independence, Labor, Election, Thanksgiving and Christmas Days are considered holidays.
-[note] Inter-line tickets. One coupon to read "Jersey Central Lines," except to points South Amboy, N. J., to Point Pleasant, inclusive, via New York, which should read "Central Railroad of New Jersey or Pennsylvania System." One coupon to read "Jersey Central Lines" may also be used from New York to stations on Reading Company; such coupons to show route.
-[skipped] Jersey Central emblem
+[table 14] Highlands-Atlantic Highlands-Keansburg to New York via Matawan (Week-days, Northbound)
+at: 0.09 0.47 0.68 0.79
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+text: Week-days-Northbound.
+note 4012 = Will not run February 23.
+note 4000 = Will not run holidays.
+note 4002 = Except Saturday. Will not run holidays.
+note 4004 = Will not run holidays.
+note 4008 = Except Saturday. Will not run holidays.
+cols: | 4012 4000 4300 4002 4004 4008 5016 5022 5030
+| ^ | . ◆ ⊡ ◆ ◆ ◆ . . .
+| ^ [LEAVE | . AM AM AM AM AM AM PM PM
+| Highlands | . 531 551 637 720 754 e1137 e415p e900p
+| Water Witch | ▲ 534 554 640 723 757 e1140 e418p e903p
+| Hiltons | AM - - - f726 f800 t1142 t420p -
+| Atlantic Highlands | 513 540 600 647 730 805 e1149 e425p e910p
+| Leonardo | 516 543 604 651 733 808 e1152 e428p e913p
+| Belford | 520 548 608 655 737 - e1156 e432p e917p
+| Port Monmouth | 522 551 610 658 740 - e1158 e435p e919p
+| Keansburg | 526 556 616 703 746 816 e1204p e441p e923p
+| Union Beach | 531 601 621 708 751 821 e1209p e447p e928p
+| Keyport | 535 605 625 713 756 825 e1213p e453p e932p
+| ar Matawan | 539 610 631 718 800 829 1220p 502p 939p
+---
+| (train numbers) | . . . . . . [3316] [3322] [3330]
+---
+| lv Matawan | 540 611 633 719 801 830 1225p 507p 942p
+| ar South Amboy | 550 621 - e743 810 - 1234p 518p 951p
+| ar Perth Amboy | 555 626 - e748 d836 843 1239p 523p 956p
+| ar Elizabethport | z619 648 705 748 828 901 1254p 544p 1012p
+---
+| ar Elizabeth | c645 c711 c741 c826 c849 c940 c107p c603p c1033p
+---
+| ar Kearny | 641 . r726 o808 . . . . .
+---
+| Newark, East Ferry St. | . . 716 c803 c842 c919 c111p c556p c1027p
+| Newark, Ferry Street | . . 718 c805 - c921 c113p c558p c1029p
+| ar Newark, Broad St. | . . 721 c808 c845 c924 c117p c601p c1032p
+---
+| ar Jackson Avenue | . ●725 . . . . ●136p ●611p ●1050p
+---
+| Bayonne (West 8th St.) | c632 c658 i716 - c844 c910 100p c602p x1018p
+| ar Jersey City Term. | ♯643 704 i735 806 844 918 111p 559p 1029p
+| Liberty-Cortlandt St. New York | ♯655 716 i747 822 856 930 124p 611p 1042p
+| ^ ARRIVE | AM AM AM AM AM AM PM PM PM
+
+[table 14] Highlands-Atlantic Highlands-Keansburg to New York via Matawan (Sundays, Northbound)
+at: 0.68 0.47 0.95 0.79
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+text: Sundays.
+cols: | 5076 4050 4052 4060
+| ^ | . ◆ ◆ ◆
+| ^ [LEAVE | AM PM PM PM
+| Highlands | e836 351p 654p 823p
+| Water Witch | e839 354p 658p 827p
+| Hiltons | - - - -
+| Atlantic Highlands | e848 402p 706p 835p
+| Leonardo | e851 405p 709p 838p
+| Belford | e855 410p 713p 844p
+| Port Monmouth | e858 413p 716p 848p
+| Keansburg | e903 417p 723p 856p
+| Union Beach | e907 421p 728p 904p
+| Keyport | e911 425p - 910p
+| ar Matawan | 915 429p - 914p
+---
+| (train numbers) | [3376] . . .
+---
+| lv Matawan | 919 430p - 915p
+| ar South Amboy | 929 441p - -
+| ar Perth Amboy | 934 446p - -
+| ar Elizabethport | 951 503p 802p 941p
+---
+| ar Elizabeth | c1004 c532p c824p c1011p
+---
+| ar Kearny | . . . .
+---
+| Newark, East Ferry St. | c1003 c538p c827p -
+| Newark, Ferry Street | c1005 c540p c829p -
+| ar Newark, Broad St. | c1008 c543p c832p c1007p
+---
+| ar Jackson Avenue | . ●555p ●852p ●1020p
+---
+| Bayonne (West 8th St.) | x957 x510p x808p x947p
+| ar Jersey City Term. | 1007 521p 818p 958p
+| Liberty-Cortlandt St. New York | 1020 533p 830p 1010p
+| ^ ARRIVE | AM PM PM PM
