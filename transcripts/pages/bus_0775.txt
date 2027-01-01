@@ -1,0 +1,205 @@
+format: 2
+page: bus_0775
+printed: 771
+kind: timetable, map
+company: National Trailways System
+text: Kansas Trails System
+text: Chicago-St. Louis-Kansas City-Lawrence-Denver-Salina-Manhattan-Topeka-Yates Center-Fredonia-Neodesha-Independence-Coffeyville-Claremore-Tulsa-Oklahoma City-Albuquerque-Los Angeles-Iola-Chanute-Erie-Parsons
+text: Tables 7150-7154
+
+[signs]
+K = Kansas Trails, Inc.
+U = Union Electric Railway Co.
+• = M. K. & O. Trailways.
+g = Greyhound Lines.
+a = Midcap Bus Line.
+X = No local passengers, via Union Electric or Kansas Trails between these points.
+# = Rest stop.
+ø (circle with a stroke through it) = Southern Kansas Greyhound Lines.
+s = Santa Fe Trailways.
+♦ (drop) = Sat. only.
+§ = Sunday only.
+Sun = Sunday only.
+ExS = Except Sunday.
+SS = Saturday and Sunday only.
+f = Flag stop.
+▬ = heavy black bar across the column: the bus goes no farther in this column
+
+[skipped] map of the Kansas Trails System and connecting carriers
+[note] The map marks the road from Garnett by Greeley and Lane as "Suspended road condition".
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+
+[table 7150] Chicago-Kansas City-Topeka-Parsons-Coffeyville-Tulsa-Los Angeles
+at: 0.04 0.16 0.49 0.69
+date: 1948-06-20
+company: Kansas Trails System
+cols: - - - - - | - - - - -
+days: Dly Dly Sat. Dly Dly | Dly Dly Dly Dly Sun
+text: READ DOWN at left, READ UP at right
+note #1 rows Yates Center = A curved arrow leads from the second column into the first: connection at Yates Center.
+note #4 rows Yates Center = A curved arrow leads from the fifth column into the fourth: connection at Yates Center.
+note #4 rows Coffeyville = A curved arrow leads from the fifth column into the fourth: connection at Coffeyville.
+note #6 rows Yates Center = A curved arrow leads from the first up column into the second: connection at Yates Center.
+note #9 rows Yates Center = A curved arrow leads from the fourth up column into the third: connection at Yates Center.
+PM PM PM AM PM | ^ | AM AM PM PM PM
+. s800p g445p . s145p | lv Chicago, Ill. ar | . g915 g545p . s545p
+---
+. g500 g140 . g1000p | lv St. Louis, Mo. ar | . g1138p g915 . g915
+---
+. g130p g1015 . s605 | lv Kansas City ar | . g317p g1044p . g103
+. g255p g1140 . s727 | lv Lawrence ar | . g150p g918p . g1138p
+. g350p g1232p . s808 | ar Topeka, Kans. lv | . g100p g830p . g1046p
+---
+. s1205 . . . | lv Denver, Colo. ar | . g311 . . g218p
+. s150p s800 . g337 | lv Salina, Kan. ar | . g438p s1121p . g257
+. s408p s1005 . g606 | lv Manhattan ar | . g229p s914p . g100
+. s525p s1129 . g733 | ar Topeka lv | . g102p s749p . g1136p
+---
+. 525p ♦130p . 820 | lv Topeka, Kans. {K} ar | . 1232p 735p . §1030p
+. f f . f | Pauline | . f f . f
+. f f . f | Wakarusa Cor. | . f f . f
+. f f . f | Carbondale | . f f . f
+. f f . f | Four Corners | . f f . f
+. 615p ♦220p . 910 | Lyndon | . 1142 645p . §940p
+. 624p ♦230p . 922 | Melvern Cor. | . 1130 636p . §931p
+. 633p ♦242p . 935 | ar Beto Jct.-Cen. Val. | . 1120 625p . §920p
+---
+. 648p ♦300p . ↓ | ar Waverly lv | . 1105 610p . ↑
+. 610p ♦225p . ↓ | lv Wavery ar | . 1133 648p . ↑
+---
+. 633p ♦245p . 935 | lv Beto Jct.-Cent. Val. ar | . 1118 624p . §919p
+. f f . f | Halls Summit Cor. | . f f . f
+. 700p ♦310p . 959 | Burlington | . 1054 559p . §854p
+. f f . f | Gridley Cor. | . f f . f
+. f f . f | LeRoy Cor. | . f f . f
+. 732p ♦345p . 1033 | ar Yates Center lv | . 1020 525p . §820p
+---
+735p 732p ♦355p 1035 1035 | lv Yates Center ar | #1005 #1010 516p 515p §815p
+↓ f f f ↓ | Piqua | ↑ f ↑ f f
+↓ 807p ♦430p #1110 ↓ | ar Iola lv | ↑ 940 ↑ 440p §740p
+↓ 817p ♦430p 1125 ↓ | lv Iola ar | ↑ 940 ↑ 440p §740p
+↓ 837p ♦450p 1145 ↓ | Humboldt | ↑ 920 ↑ 420p §720p
+↓ 857p ♦510p 1205p ↓ | Chanute | ↑ 900 ↑ 400p §700p
+↓ f f f ↓ | Shaw | ↑ f ↑ f f
+↓ 932p ♦545p 1240p ↓ | Erie | ↑ 825 ↑ 325p §625p
+↓ f f f ↓ | Galesburg Cor. | ↑ f ↑ f f
+↓ 959p ♦610p 105p ↓ | ar Parsons lv | ↑ 800 ↑ 300p §600p
+---
+756p . . . 1056 | Buffalo | 944 . 456p . .
+f . . . f | 99 Station | f . f . .
+821p . . . 1122 | ar Altoona lv | 918 . 430p . .
+---
+ø843p . . . ↓ | ar Fredonia lv | a845 . 410p . .
+ø804p . . . ↓ | lv Fredonia {X} ar | . . 450p . .
+---
+821p . . . 1122 | lv Altoona ar | 918 . 428p . .
+840p . . . 1140 | Neodesha {X} | 900 . 410p . .
+f . . . f | Sycamore {X} | f . f . .
+#905p . . . #1205p | ar Independence {K X} lv | 835 . 345p . .
+915p . . . 1215p | lv Independence {U} ar | 830 . 340p . .
+935p . . . 1235p | Dearing | 808 . 320p . .
+955p . . . 1255p | ar Coffeyville lv | 750 . 300p . .
+---
+ø128 . . ø144 120p | lv Coffeyville, Kans. ar | 740 . •245p . .
+↓ . . ↓ 129p | So. Coffeyville, Okla. | 720 . •238p . .
+↓ . . ↓ 147p | Lenapah | 700 . •221p . .
+↓ . . ↓ 157p | Delaware | 650 . •211p . .
+↓ . . ↓ 207p | Nowata {X} | 640 . •200p . .
+↓ . . ↓ 219p | Watova {X} | ▬ . •143p . .
+↓ . . ↓ 229p | Talala {X} | . . •133p . .
+↓ . . ↓ 239p | Oologah {X} | . . •123p . .
+↓ . . ↓ 251p | Sageeyah | . . ↑ . .
+↓ . . ↓ 302p | ar Claremore {U} lv | . . ↑ . .
+---
+↓ . . ↓ g312p | lv Claremore ar | . . ↑ . .
+ø240 . . ø300p ↓ | ar Bartlesville lv | . . ↑ . .
+ø334 . . . ↓ | ar Collinsville lv | . . •105p . .
+ø415 . . . g407p | ar Tulsa lv | . . •1215p . .
+---
+g133p . . . g210 | ar Dallas, Tex. lv | . . g110 . .
+---
+g840 . . . g855p | ar Oklahoma City lv | . . g730 . .
+g436p . . . g413 | ar Amarillo, Tex. lv | . . g1205 . .
+g1205 . . . g1125 | ar Albuquerque, N.M. lv | . . g230p . .
+g1110p . . . g840 | ar Los Angeles, Calif. lv | . . g400p . .
+
+[table 7153] Kansas City-Lawrence-Topeka-Council Grove
+at: 0.49 0.545 0.70 0.69
+date: 1948-04-01
+company: Kansas Trails, Inc.
+cols: - | - -
+days: Dly | ◊ SH
+text: DN at left, UP at right
+◊ = ? not explained
+SH = ? not explained
+C = ? not explained
+f = Flag stop.
+PM | ^ | PM PM
+330p | lv Kansas City, Mo. {C} ar | 205p 903p
+500p | lv Lawrence, Kan. {C} ar | 1240p 738p
+550p | ar Topeka, Kan. {C} lv | 1155 646p
+---
+600p | lv Topeka, Kan. ar | 950 555p
+f | Dover | f f
+f | Keene | f f
+705p | Eskridge | 845 450p
+f | Harveyville Rd. | f f
+f | Elm Springs | f f
+726p | Admire | 815 420p
+741p | Allen | 805 410p
+751p | Bushong Cor. | 755 400p
+820p | ar Council Grove, Kan. lv | 730 335p
+
+[table 7154] Kansas City-Lawrence-Topeka-Junction City
+at: 0.71 0.545 0.91 0.69
+date: 1948-04-01
+company: Kansas Trails, Inc.
+cols: - | - -
+days: Dly | ◊ SH
+text: DN at left, UP at right
+◊ = ? not explained
+SH = ? not explained
+C = ? not explained
+f = Flag stop.
+PM | ^ | PM PM
+330p | lv Kansas City, Mo. {C} ar | 317p 750p
+500p | lv Lawrence, Kan. {C} ar | 150p 630p
+550p | ar Topeka, Kan. {C} lv | 100p 540p
+---
+615p | lv Topeka ar | 1205p 515p
+f | Maple Hill Cor. | f f
+705p | Paxico | 1115 425p
+715p | McFarland | 1105 415p
+f | Jct. Hy. 10 & 99 | f f
+725p | Alma | 1055 405p
+f | Volland | f f
+800p | Alta Vista | 1020 330p
+810p | Dwight | 1010 320p
+850p | ar Junction City, Kan. lv | 930 240p
+
+[table 7151] Kansas City-Olathe-Ottawa-Paola-Osawatomie, Kan.
+at: 0.04 0.69 0.68 0.81
+date: 1948-06-20
+company: Bradley Transportation Co., Inc.
+cols: - - - - - - - - | - - - - - - - - - -
+days: Sun ExS ExS Sun SS Dly Dly Dly | Dly ExS SS Sun Dly ExS Sun ExS ExS Sun
+text: READ DOWN at left, READ UP at right
+f = Flag stop.
+SS = Saturday and Sunday only.
+ExS = Except Sunday.
+Sun = Sunday only.
+note #5 rows Paola = A curved arrow leads from this column into the sixth: connection at Paola.
+note #11 rows Paola = Curved marks join this column with its neighbour at Paola: connection.
+PM PM PM PM PM PM AM AM | ^ | AM PM PM PM PM PM PM PM PM PM
+800p 630p 420p 345p . . 1030 . | lv Kansas City, 917 McGee St. ar | 1010 220p . 315p . 600p 735p . . .
+850p 720p 515p 440p . . 1124 . | Olathe, Kan. | 920 130p . 225p . 510p 638p . . .
+f f f f . . f . | Bonita | f f . f . f f . . .
+908p 736p 533p 458p . . 1143 . | Spring Hill | 902 112p . 207p . 452p 620p . . .
+916p 744p 540p 500p . . 1152 . | Hillsdale | 853 103p . 158p . 443p 612p . . .
+---
+↓ ↓ ↓ ↓ 315p . ↓ . | lv Ottawa ar | ↑ ↑ 225p ↑ . ↑ ↑ . . .
+925p 755p 550p 515p 355p . 1205p . | ar Paola lv | 843 1253p 145p 148p . 433p 603p . . .
+---
+925p 755p 550p 515p . 355p 1205p 800 | lv Paola ar | 843 1253p . 145p 433p 433p 603p 625p 825p 1000p
+940p 810p 608p 533p . 410p 1223p 815 | ar Osawatomie lv | 825 1235p . 130p 415p 415p 545p 610p 810p 945p
+[note] MISPRINT? Table 7150 at Waverly ("Wavery" in the second row): the times go back between the ar and lv rows, in the down columns (6 48, then 6 10; 3 00, then 2 25) and in the up columns; kept as printed.

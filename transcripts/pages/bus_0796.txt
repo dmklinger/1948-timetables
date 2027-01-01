@@ -1,0 +1,262 @@
+format: 2
+page: bus_0796
+printed: 792
+kind: timetable
+company: Missouri Pacific Trailways
+text: Tables 7277-7284a
+
+[signs]
+x = Also handles mail.
+✤ = Operates Monday through Friday.
+⚓ (small mark, printed before the footnote of table 7277) = Bus arrives at Velasco at 12 00 A. M.
+f = Flag stop.
+▲ = Agency stations to which baggage may be checked.
+# = Rest stop or meal stop where time is ample.
+Dly = Operates daily.
+SS = Operates Saturday and Sunday only.
+ExS = ? not explained
+▬ = heavy black bar in a column: one bus ends, another begins below it
+
+[note] Time Noon to Midnight in Dark Face Type. Time Midnight to Noon in Light Face Type.
+[note] The mark of the footnote "Bus arrives at Velasco at 12 00 A. M." was not found beside any figure of table 7277.
+
+[table 7277] Houston - Angleton - Oyster Creek - Clute - Velasco - West Columbia - Freeport
+at: 0.04 0.095 0.50 0.375
+date: 1948-05-02
+text: Division 50
+reads: down
+cols: | 5020 5002 5004 5006 5008 5010 5012 5018 5014 5016
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 5020,5002,5004,5006,5008,5010,5012,5018,5014,5016 = Run Numbers
+note 5008 = x (also handles mail)
+note 5010 rows Pierce Jct. to Anchor = Limited
+| lv Houston, Texas, R. R. Depot | . . . . . . . . . .
+| 0.0 lv Houston, Texas, Bus Terminal {▲} | . 615 800 1045 100p 315p 430p . 530p 815p
+| 6.4 Pierce Jct. | . f 818 1103 118p ↓ 448p . 548p f
+| 11.2 Almeda {▲} | . f 823 1108 123p ↓ 453p . 553p f
+| 16.2 Fresno | . f 831 1116 131p ↓ 501p . 601p f
+| 19.2 Arcola | . f 837 1122 137p ↓ 506p . 606p f
+| 20.4 Hawdon | . f 839 1124 139p ↓ 508p . 608p f
+| 21.9 Juliff | . f 843 1128 143p ↓ 512p . 612p f
+| 26.7 Sandy Point {▲} | . f 851 1135 151p ↓ 520p . 620p f
+| 29.3 Rosharon | . f 859 1141 157p ↓ 526p . 626p f
+| 31.8 Bonney | . f 903 1146 203p ↓ 532p . 632p f
+| 36.5 Chenango | . f ↓ ↓ 211p ↓ ↓ . 638p ↓
+| 39.5 Anchor | . f ↓ ↓ 215p ↓ ↓ . 644p ↓
+| 42.3 Angleton {▲} | . 720 918 1205p 222p 415p 548p . 650p 930p
+| 42.3 Angleton {▲} | . 720 918 1205p 222p 415p 548p . 650p 930p
+| 48.0 Bastrop Shores | . 730 ↓ ↓ ↓ ↓ ↓ . ↓ ↓
+| 56.7 Oyster Creek | . 740 ↓ ↓ ↓ ↓ ↓ . ↓ ↓
+| 53.7 ar Clute {▲} | . ↓ ↓ 1220p 240p 430p 603p . 705p 945p
+| 53.5 lv Clute {▲} | . ↓ ↓ 1220p 240p 430p 603p . 705p 945p
+| 58.2 ar Lake Jackson | . ↓ ↓ 1230p 305p ↓ 615p . ↓ ↓
+| 58.2 lv Lake Jackson | . ↓ ↓ 1230p 305p ↓ 615p . ↓ ↓
+| 55.8 Dow Magnesium | . ↓ ↓ 1230p 250p 445p 615p . 715p 950p
+| 58.7 Velasco {▲} | . 800 ↓ 1240p 255p 450p 625p . 725p 955p
+| 60.0 Freeport | . 805 ↓ 1245p 300p 500p 630p . 730p 1000p
+---
+| 42.3 lv Angleton {▲} | . . 918 . . . . 655p . .
+| 47.6 Baileys Prairie | . . 928 . . . . f . .
+| 54.3 East Columbia | . . f . . . . f . .
+| 56.1 West Columbia {▲} | . . 948 . . . . 725p . .
+| 63.8 Brazoria {▲} | 625 . 1005 . . . . 743p . .
+| 68.7 Clemmons State Farm | f . 1012 . . . . f . .
+| 73.8 Bumpers Store | f . f . . . . f . .
+| 79.8 ar Freeport {▲} | 655 . 1030 . . . . 805p . .
+
+[table 7277] Freeport - West Columbia - Velasco - Clute - Angleton - Houston
+at: 0.50 0.095 0.96 0.375
+date: 1948-05-02
+text: Division 50
+reads: down
+cols: | 5019 5001 5003 5005 5007 5009 5011 5017 5015
+days: | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 5019,5001,5003,5005,5007,5009,5011,5017,5015 = Run Numbers
+note 5007,5015 = x (also handles mail)
+note 5005 rows Anchor to Pierce Jct. = Limited
+[note] The heading of run 5015 is badly printed (looks like 5815).
+| 0.0 lv Freeport {▲} | 600 . 730 . . . . 525p .
+| 6.0 Bumpers Store | f . f . . . . f .
+| 11.1 Clemmons State Farm | f . f . . . . f .
+| 16.0 Brazoria {▲} | 625 . 754 . . . . 550p .
+| 23.9 West Columbia {▲} | . . 811 . . . . 607p .
+| 25.5 East Columbia | . . f . . . . f .
+| 32.2 Baileys Prairie | . . f . . . . f .
+| ar Angleton {▲} | . . 840 . . . . 635p .
+---
+| 0.0 Freeport | . 520 ↓ 845 1045 115p 310p 600p 735p
+| 1.3 Velasco {▲} | . 525 ↓ 850 1050 120p 315p 610p 740p
+| 4.2 Dow Magnesium | . 531 ↓ 855 1055 ↓ 319p 620p 745p
+| ar Lake Jackson | . ↓ ↓ 845 ↓ 115p 310p 615p ↓
+| 11.2 lv Lake Jackson | . ↓ ↓ 845 ↓ 115p 310p 615p ↓
+| 6.3 ar Clute {▲} | . 538 ↓ 900 1105 ↓ 344p 630p 752p
+| 6.3 lv Clute {▲} | . 538 ↓ 900 1105 ↓ 344p 630p 752p
+| 4.6 Oyster Creek | . ↓ ↓ ↓ ↓ 135p ↓ ↓ ↓
+| 13.3 Bastrop Shores | . ↓ ↓ ↓ ↓ 140p ↓ ↓ ↓
+| 37.5 ar Angleton {▲} | . 553 840 920 1125 150p 400p 645p 807p
+| 17.7 lv Angleton {▲} | . 553 840 920 1125 150p 400p 645p 807p
+| 20.5 Anchor | . ↓ f ↓ f ↓ ↓ f ↓
+| 23.5 Chenango | . ↓ 850 ↓ 1132 ↓ ↓ 655p ↓
+| 28.2 Bonney | . 613 858 ↓ 1140 205p 415p f f
+| 30.7 Rosharon | . 619 904 ↓ 1146 211p 421p 709p 827p
+| 33.3 Sandy Point {▲} | . 625 910 ↓ 1150 215p 425p f f
+| 38.1 Juliff | . 633 918 ↓ 1158 223p 433p f f
+| 39.6 Hawdon | . 637 922 ↓ 1202p 224p 437p f f
+| 40.8 Arcola | . 639 924 ↓ 1204p 226p 439p f f
+| 43.8 Fresno | . 645 930 ↓ 1208p 228p 445p f f
+| 48.8 Almeda {▲} | . 653 935 ↓ 1216p 236p 451p f f
+| 53.6 Pierce Jct. | . 658 939 ↓ 1222p 242p 456p f f
+| 60.0 ar Houston, Texas, Bus Terminal {▲} | . 720 1000 1030 1245p 315p 520p 800p 915p
+| ar Houston, Texas, R. R. Depot | . . . . . . . . .
+
+[table 7278] Freeport - Dow Chemical
+at: 0.04 0.40 0.36 0.47
+date: 1948-05-02
+reads: down
+cols: | 5021 5023 5025 5027
+days: | ✤ ✤ ✤ ✤
+note 5021,5023,5025,5027 = Run Numbers
+| 0.0 lv Freeport, Texas | 700 705 415p 415p
+| 3.3 Velasco | ↓ 715 420p ↓
+| 5.8 ar Dow Chemical, Tex. | 715 730 430p 430p
+
+[table 7278] Dow Chemical - Freeport
+at: 0.04 0.48 0.36 0.555
+date: 1948-05-02
+reads: down
+cols: | 5022 5024 5026 5028 5030
+days: | ✤ ✤ ✤ ✤ ✤
+note 5022,5024,5026,5028,5030 = Run Numbers
+| 0.0 lv Dow Chemical, Tex. | 715 735 740 450p 450p
+| 2.5 Velasco | 720 740 750 ↓ 500p
+| 5.8 ar Freeport, Texas | 728 750 755 505p 515p
+
+[table 7284A] Freeport - Lake Jackson
+at: 0.04 0.58 0.36 0.68
+date: 1948-05-02
+reads: down
+cols: | 5031 5033 5035 5037 5039 5041
+days: | ✤ Dly Dly Dly ✤ Dly
+note 5031,5033,5035,5037,5039,5041 = Run Numbers
+| .0 lv Freeport, Tex. | 610 800 1155 230p 415p 540p
+| Dow Chemical | ↓ ↓ ↓ ↓ 445p ↓
+| 1.0 Velasco | f 810 1202p 237p 455p 545p
+| 3.8 Dow Magnesium | f 815 1208p 242p 500p 550p
+| 6.9 Clute | 630 825 1220p 250p 515p 605p
+| 11.6 ar Lake Jackson, Tex. | 640 835 1230p 305p 525p 615p
+
+[table 7284A] Lake Jackson - Freeport
+at: 0.04 0.69 0.36 0.79
+date: 1948-05-02
+reads: down
+cols: | 5032 5034 5036 5038 5040 5042
+days: | ✤ Dly Dly Dly ✤ Dly
+note 5032,5034,5036,5038,5040,5042 = Run Numbers
+| .0 lv Lake Jackson, Tex. | 650 845 115p 310p 530p 615p
+| 4.7 Clute | 700 900 125p 325p 540p 625p
+| 7.8 Dow Magnesium | 710 908 140p 332p f 640p
+| 10.6 Velasco | 720 915 145p 338p f 645p
+| Dow Chemical | 730 ↓ ↓ ↓ ↓ ↓
+| 11.6 ar Freeport, Tex. | . 920 150p 345p 600p 650p
+
+[table 7284] New Orleans (Algiers) - Belle Chasse - Port Sulphur - Buras - Venice
+at: 0.36 0.44 0.66 0.775
+date: 1948-06-01
+text: Division 60
+reads: down
+cols: | 6001 6003 6005 6009
+days: | Dly ExS Dly Dly
+note 6001,6003,6005,6009 = Run Numbers
+| New Orleans, La., Algiers Landing | . . . .
+| Canal St. Ferry | . . . .
+---
+| 0.0 lv Algiers | 750 1150 450p 750p
+| 3.2 Gretna | 805 1205p 505p 805p
+| 7.2 Ft. St. Leon | 808 1208p 508p 808p
+| 9.7 Belle Chasse | 811 1211p 511p 811p
+| 11.1 Seatrain Inn | 813 1213p 513p 813p
+| 13.2 Oakpoint | 817 1217p 517p 817p
+| 15.5 Oakville | 822 1222p 522p 822p
+| 17.2 Jesuits Bend | 826 1226p 526p 826p
+| 18.6 Ollie | 829 1229p 529p 829p
+| 19.5 Becnel's Store | 831 1231p 531p 831p
+| 24.9 St. Rosalie Road | 840 1240p 540p 840p
+| 26.3 Ironton Rd. | 843 1243p 543p 843p
+| 27.4 Myrtle Grove {#} | 850 1250p 550p 850p
+| 29.2 Wood Park Road | 852 1252p 552p 852p
+| 31.3 Deer Range | 855 1255p 555p 855p
+| 33.5 Junior | 858 1258p 558p 858p
+| 36.0 Woodland Road | 901 101p 601p 901p
+| 38.2 West Pte.-A-La-Hache | 904 104p 604p 904p
+| 40.2 Magnolia Plantation | 907 107p 607p 907p
+| 40.7 Diamond | 908 108p 608p 908p
+| 42.3 Foster Canal | 910 110p 610p 910p
+| 43.9 Encalade | 912 112p 612p 912p
+| 45.3 Happy Jack | 914 114p 614p 914p
+| 47.1 Potash | 918 118p 618p 918p
+| 47.5 Port Sulphur | 923 123p 623p 923p
+| 49.0 St. Patrick (Church) | 925 125p 625p 925p
+| 49.8 Bremond | 926 126p 626p 926p
+| 51.0 Orange Farm | 927 127p 627p 927p
+| 52.9 Nairn | 931 131p 631p 931p
+| 54.1 Illyria | 932 132p 632p 932p
+| 54.5 Zibilich | 933 133p 633p 933p
+| 57.4 Empire | 940 140p 640p 940p
+| 59.9 Sunrise Farm | 943 143p 643p 943p
+| 61.8 ar Buras (North End) | 945 145p 645p 945p
+| 62.0 lv Buras (Rex Club) | 950 150p 650p 950p
+| 64.7 Triumph (Gulftown) | 955 155p 655p ▬
+| 66.9 Fort Jackson | 1000 200p 700p .
+| 71.1 Boothville | 1015 215p 715p .
+| 76.7 ar Venice, La. | 1030 230p 730p .
+
+[table 7284] Venice - Buras - Port Sulphur - Belle Chasse - New Orleans (Algiers)
+at: 0.66 0.44 0.96 0.775
+date: 1948-06-01
+text: Division 60
+reads: down
+cols: | 6002 6004 6006 6010
+days: | Dly ExS Dly Dly
+note 6002,6004,6006,6010 = Run Numbers
+| 0.0 lv Venice, La. | 635 1250p 450p .
+| 5.6 Boothville | 650 105p 505p .
+| 9.8 Fort Jackson | 705 120p 520p .
+| 12.0 Triumph-Gulftown | 710 125p 525p ▬
+| 14.0 ar Buras (Rex Club) | 715 130p 530p 615p
+| 14.9 lv Buras (North End) | 720 135p 535p 620p
+| 16.8 Sunrise Farm | 723 138p 538p 623p
+| 19.3 Empire | 730 143p 543p 628p
+| 22.2 Zibilich | 734 147p 547p 632p
+| 22.6 Illyria | 735 148p 548p 633p
+| 22.8 Nairn | 736 149p 549p 634p
+| 25.7 Orange Farm | 740 153p 553p 638p
+| 26.9 Bremond | 742 155p 555p 640p
+| 27.7 St. Patrick (Church) | 743 156p 556p 641p
+| 29.2 Port Sulphur | 746 201p 600p 645p
+| 29.6 Potash | 748 202p 601p 646p
+| 31.4 Happy Jack | 752 206p 605p 650p
+| 32.8 Encalade | 754 208p 607p 652p
+| 34.4 Foster Canal | 756 210p 609p 654p
+| 36.0 Diamond | 757 211p 611p 656p
+| 36.5 Magnolia Plantation | 800 212p 612p 657p
+| 38.5 West Pte.-A-La-Hache | 803 214p 614p 659p
+| 40.7 Woodland Road | 806 217p 617p 702p
+| 43.2 Junior | 809 220p 620p 705p
+| 45.4 Deer Range | 812 223p 623p 708p
+| 47.5 Wood Park Road | 815 226p 626p 711p
+| 49.3 Myrtle Grove {#} | 820 233p 633p 718p
+| 50.4 Ironton Road | 822 235p 635p 720p
+| 51.8 St. Rosalie Rd. | 825 238p 638p 723p
+| 57.2 Becnel's Store | 834 247p 647p 732p
+| 58.1 Ollie | 836 249p 649p 734p
+| 59.5 Jesuits Bend | 839 252p 652p 737p
+| 61.2 Oakville | 844 256p 656p 741p
+| 63.5 Oakpoint | 848 301p 701p 746p
+| 65.6 Seatrain Inn | 850 303p 703p 750p
+| 67.0 Belle Chasse | 853 305p 705p 751p
+| 69.5 Ft. St. Leon | 856 308p 708p 753p
+| 73.5 Gretna | 900 310p 710p 755p
+| 76.7 ar Algiers, La. | 915 325p 725p 810p
+---
+| Canal St. Ferry | . . . .
+| Algiers Landing, New Orleans, La. | . . . .
