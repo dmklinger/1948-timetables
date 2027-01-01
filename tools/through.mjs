@@ -89,6 +89,7 @@ export class Cars {
   }
   /** Whether a train goes on as the next one though no list has its cars: under its name or its number, unless the lists of one of them have cars only as far as the town where they meet. The City of Portland goes to Portland, whatever its table says of Seattle. */
   same(x, y, p, wait) {
+    const kin = v => this.n.kin?.get(v.id); if (kin(x) !== undefined && kin(x) === kin(y)) return true;      // one train that was cut where its number changes, or where a branch leaves it (units.mjs)
     const { n } = this, l = [x, y].map(v => this.of(v).listed), only = (v, a, k) => {      // a: the end of its cars that is there, k: the stop at the other end of its line
       const ways = [...this.of(v).ways.values()].filter(e => !e.any).map(e => e.at[e[a]]), { own } = this.of(v), far = own[0].at(k); return ways.includes(p) && !ways.some(q => !own.some(o => o.includes(q)) && (n.miles(q, p) ?? 1e4) < (n.miles(q, far) ?? 1e4));
     }; if (only(x, 'to', 0) || only(y, 'from', -1)) return false;
