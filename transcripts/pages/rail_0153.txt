@@ -1,8 +1,9 @@
+format: 2
 page: rail_0153
 printed: 148
 kind: timetable, equipment
 company: Delaware, Lackawanna & Western Railroad
-text: For additional service between New York and Dover, via Paterson, see following page; via Morristown Branch, see second page following.
+text: Lackawanna Railroad
 
 [signs]
 * = Daily.
@@ -16,32 +17,42 @@ o = Stops on notice to agent to receive passengers for New York.
 q = Stops on notice to agent to receive passengers for Dover and east, also for points on Pennsylvania R.R. and on notice to conductor to discharge passengers from Binghamton and points beyond.
 u = Stops on notice to conductor to let off passengers from points west of Dover.
 v = Daily, on Sunday leaves Dover 6 51 a.m.
-♯ = Stops Sunday and Monday mornings only at Cresco 5 01 a.m. on notice to agent to receive passengers for Dover and east and on notice to conductor to let off passengers from Buffalo and west.
+# = Stops Sunday and Monday mornings only at Cresco 501 a.m. on notice to agent to receive passengers for Dover and east and on notice to conductor to let off passengers from Buffalo and west.
 ● = Stops Sunday, holidays and February 22 only.
 ♮ = Stops daily, except Sunday, holidays and February 22.
 ⊡ = Sleeper may be occupied at Buffalo at 11 00 p.m.
 
-[table 1] Main Line, Buffalo to New York
+[note] For additional service between New York and Dover, via Paterson, see following page; via Morristown Branch, see second page following.
+[note] For number of table upon which each station is located, see General Index of stations in back part of Guide.
+[note] Holidays: The term holidays applies to New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas Days.
+[note] THE POCONO EXPRESS. Through daily Sleeping Car from DETROIT to ELMIRA, BINGHAMTON, SCRANTON, POCONO MOUNTAIN POINTS and NEW YORK: Lv. Detroit *4:45 p.m. (Via N.Y.C. No. 44.); Lv. Buffalo ⊡4:20 a.m.; Ar. Elmira 7:20 a.m.; Ar. Binghamton 8:56 a.m.; Ar. Scranton 10:18 a.m.; Ar. Cresco 11:39 a.m.; Ar. East Stroudsburg and Stroudsburg 11:56 a.m.; Ar. New York 2:25 p.m.
+[note] A return service is provided on The Chicagoan.
+
+[equipment] The Pocono Express, Daily
+Sleeping car | Detroit to New York (for Elmira, Binghamton, Scranton, Pocono Mountain points) | via N.Y.C. No. 44 to Buffalo
+
+[table 1] MAIN LINE. BUFFALO TO NEW YORK.
+at: 0.08 0.13 0.80 0.96
 date: 1948-01-11
-clock: Eastern Standard
+clock: Eastern
 reads: down
 cols: | 26 1028 614 2 1036 6 1054 632 928 24 934 1128 10 600-904 1306 8 1010 604-906 586
-name 26 = Merchants Express
-name 2 = Pocono Express
-name 6 = Lackawanna Limited
-name 24 = Mountain Special
-name 10 = New York Mail
-name 1306 = Interstate Express
-name 8 = The New Yorker
-kind 2 = Diesel-Powered
-kind 6 = Diesel-Powered
+name 26 = Merchants Express.
+name 2 = Pocono Express.
+name 6 = Lackawanna Limited.
+name 24 = Mountain Special.
+name 10 = New York Mail.
+name 1306 = Interstate Express.
+name 8 = The New Yorker.
+kind 2 = Diesel Powered
+kind 6 = Diesel Powered
 kind 10 = Diesel-Powered
 kind 8 = Diesel-Powered
 note 26 = Will not run major holidays. (See holiday note.)
 note 1028 = Receives passengers daily, except Sunday and holidays, from Merchants Express, No. 26, at Dover.
 note 614 = Receives passengers daily, except Sunday and holidays from Merchants Express, No. 26, at Dover.
 note 1036 = Receives passengers from Pocono Express, No. 2, at Dover. Time shown is week-days, except holidays. On Sunday, holidays and February 22 leaves Dover 1 30 p.m.
-note 1054 = Receives passsengers from Lackawanna Limited, No. 6, at Dover. Time shown is week-days, except holidays. On Sunday, holidays and February 22 leaves Dover 5 35 p.m.
+note 1054 = Receives passengers from Lackawanna Limited, No. 6, at Dover. Time shown is week-days, except holidays. On Sunday, holidays and February 22 leaves Dover 5 35 p.m.
 note 632 = Receives passengers from The Lackawanna Limited at Dover, except Sunday and holidays.
 note 928 = Receives passengers from the Lackawanna Limited, No. 6, at Dover. Sunday and following holidays, January 1, February 22, May 30, July 4, September 6, November 25 and December 25.
 note 24 = Will run Monday, September 6, instead of Sunday, September 5.
@@ -51,130 +62,113 @@ note 600-904 = Receives passengers from New York Mail, No. 10, at Dover. Time sh
 note 1306 = See Table 9.
 note 1010 = Receives passengers from The New Yorker, No. 8, at Dover. Time shown is week-days, except holidays. On Sundays, holidays and February 22 leaves Dover 6 47 a.m.
 note 604-906 = Receives passengers from The New Yorker at Dover, daily.
-== Nickel Plate
-| lv Chicago (Central time) | - - - - - - - - - - - - *1120p - - *1000 - - -
-| lv Cleveland (Eastern time) | - - - - - - - - - - - - 850 - - 635p - - -
-| ar Buffalo (Eastern time) | - - - - - - - - - - - - 155p - - 1035p - - -
+| ^ (Nickel Plate.) | . . . . . . . . . . . . PM . . AM . . .
+| lve Chicago (Cent. time) | . . . . . . . . . . . . *1120p . . *1000 . . .
+| lve Cleveland (East. time) | . . . . . . . . . . . . 850 . . 635p . . .
+| arr Buffalo {ditto} (East. time) | . . . . . . . . . . . . 155p . . 1035p . . .
 ---
-== New York Central
-= Central time
-| lv Chicago (Central Station) | - - - *845 - *750p - - - - - - - - - *845 - - -
-| lv Detroit (Eastern time) | - - - 445p - 245 - - - - - - - - - 445p - - -
-| ar Buffalo (Eastern time) | - - - 940p - 830 - - - - - - - - - 940p - - -
+| ^ (New York Central.) (Central time.) | . . . AM . PM . . . . . . . . . AM . . .
+| lve Chicago (Central Station.) | . . . *845 . *750p . . . . . . . . . *845 . . .
+| lve Detroit (East. time.) | . . . 445p . 245 . . . . . . . . . 445p . . .
+| arr Buffalo {ditto} (East. time) | . . . 940p . 830 . . . . . . . . . 940p . . .
 ---
-== Lackawanna
-= Eastern time
-| lv Buffalo | - - - *420 - *945 - - - - - - *540p - - *1100p - - -
-| East Buffalo | - - - - - - - - - - - - - - - - - - -
-| Lancaster | - - - - - - - - - - - - f559p - - - - - -
-| East Bethany | - - - - - - - - - - - - f628p - - - - - -
-| B. & O. Junction | - - - - - - - - - - - - 635p - - - - - -
-| Greigsville | - - - - - - - - - - - - - - - - - - -
-| Leicester | - - - - - - - - - - - - - - - - - - -
-| Mount Morris | - - - 528 - 1050 - - - - - - 703p - - f1203 - - -
-| Groveland | - - - - - - - - - - - - 713p - - - - - -
-| Dansville | - - - 549 - 1110 - - - - - - 735p - - f1220 - - -
-| Wayland | - - - - - - - - - - - - 753p - - - - - -
-| Atlanta | - - - - - - - - - - - - 803p - - - - - -
-| Cohocton | - - - - - - - - - - - - 813p - - - - - -
-| Avoca | - - - - - - - - - - - - 824p - - - - - -
-| Bath | - - - 636 - 1146 - - - - - - 844p - - 1256 - - -
-| Savona | - - - - - - - - - - - - - - - - - - -
-| Campbell | - - - - - - - - - - - - - - - - - - -
-| Corning | - - - 701 - 1207p - - - - - - 912p - - 115 - - -
-| Elmira | - - - 730 - 1229p - - - - - - 950p - - 138 - - -
-| Waverly | - - - 750 - 1248p - - - - - - 1013p - - 158 - - -
-| Nichols | - - - 802 - - - - - - - - 1025p - - - - - -
+| ^ (Eastern time.) | . . . AM . AM . . . . . . PM . . PM . . .
+| lve Buffalo | . . . *420 . *945 . . . . . . *540p . . *1100p . . .
+| East Buffalo | . . . - . - . . . . . . - . . - . . .
+| Lancaster | . . . - . - . . . . . . f559p . . - . . .
+| East Bethany | . . . - . - . . . . . . f628p . . - . . .
+| B. & O. Junction | . . . - . - . . . . . . 635p . . - . . .
+| Greigsville | . . . - . - . . . . . . - . . - . . .
+| Leicester | . . . - . - . . . . . . - . . - . . .
+| Mount Morris | . . . 528 . 1050 . . . . . . 703p . . f1203 . . .
+| Groveland | . . . - . - . . . . . . 713p . . - . . .
+| Dansville | . . . 549 . 1110 . . . . . . 735p . . f1220 . . .
+| Wayland | . . . - . - . . . . . . 753p . . - . . .
+| Atlanta | . . . - . - . . . . . . 803p . . - . . .
+| Cohocton | . . . - . - . . . . . . 813p . . - . . .
+| Avoca | . . . - . - . . . . . . 824p . . - . . .
+| Bath | . . . 636 . 1146 . . . . . . 844p . . 1256 . . .
+| Savona | . . . - . - . . . . . . - . . - . . .
+| Campbell | . . . - . - . . . . . . - . . - . . .
+| Corning | . . . 701 . 1207p . . . . . . 912p . . 115 . . .
+| Elmira | . . . 730 . 1229p . . . . . . 950p . . 138 . . .
+| Waverly | . . . 750 . 1248p . . . . . . 1013p . . 158 . . .
+| Nichols | . . . 802 . - . . . . . . 1025p . . - . . .
 ---
-| lv Ithaca (Via Bus) | - - - - - *1125 - - - - - - - - - - - - -
+| lve Ithaca (Via Bus) | . . . . . *1125 . . . . . . . . . . . . .
 ---
-| Owego | - - - 821 - 110p - - - - - - 1040p - - - - - -
-| Apalachin | - - - 832 - - - - - - - - - - - - - - -
-| Vestal (Endicott) | - - - 843 - 126p - - - - - - 1103p - - - - - -
-| Johnson City | - - - - - - - - - - - - - - - - - - -
-| ar Binghamton | - - - 856 - 136p - - - - - - 1118p - - 238 - - -
+| Owego | . . . 821 . 110p . . . . . . 1040p . . - . . .
+| Apalachin | . . . 832 . - . . . . . . - . . - . . .
+| Vestal (Endicott) | . . . 843 . 126p . . . . . . 1103p . . - . . .
+| Johnson City | . . . - . - . . . . . . - . . - . . .
+| ^  | . . . . . . . . . . . . . . PM . . . .
+| arr Binghamton | . . . 856 . 136p . . . . . . 1118p . . 238 . . .
 ---
-| lv Utica | - - - - - *1025 - - - - - - *540p - *540p - - - -
-| lv Syracuse | - - - - - *1120 - - - - - - *920p - *920p - - - -
+| lve Utica | . . . . . *1025 . . . . . . *540p . *540p . . . .
+| lve Syracuse | . . . . . *1120 . . . . . . *920p . *920p . . . .
 ---
-| lv Binghamton | - - - 906 - 148p - - - - - - 1159p - *1220 245 - - -
-| Hallstead | - - - 921 - - - - - - - - - - - - - - -
-| New Milford | - - - 932 - - - - - - - - - - - - - - -
-| Alford | - - - - - - - - - - - - - - - - - - -
-| Kingsley | - - - - - - - - - - - - - - - - - - -
-| Foster | - - - - - - - - - - - - - - - - - - -
-| Nicholson | - - - - - - - - - - - - - - - - - - -
-| Dalton | - - - - - - - - - - - - - - - - - - -
-| Clark's Summit | - - - 1005 - - - - - - - - - - - - - - -
-| ar Scranton | - - - 1018 - 250p - - - - - - 115 - - 352 - - -
-| lv Scranton | d715 - - 1028 - 300p - - - §620p - - 130 - - 402 - - -
-| Moscow | o737 - - 1051 - - - - - - - - - - - - - - -
-| Gouldsboro | o749 - - 1105 - - - - - 657p - - - - - - - - -
-| Tobyhanna | 756 - - 1113 - - - - - 705p - - - - - - - - -
-| Pocono Summit | 805 - - 1121 - q344p - - - 712p - - - - - - - - -
-| Mount Pocono | 810 - - 1127 - - - - - 717p - - - - - - - - -
-| Cresco | 821 - - 1139 - 356p - - - 727p - - - - - ♯ - - -
-| Henryville | 829 - - - - - - - - f736p - - - - - - - - -
-| lv East Stroudsburg and Stroudsburg | 842 - - 1205p - *419p - - - 753p - - 325 - - 520 - - §430p
+| ^  | . . . AM . PM . . . . . . PM . AM AM . . .
+| lve Binghamton | . . . 906 . 148p . . . . . . 1159p . *1220 245 . . .
+| Hallstead | . . . 921 . - . . . . . . - . - - . . .
+| New Milford | . . . 932 . - . . . . . . - . - - . . .
+| Alford | . . . - . - . . . . . . - . - - . . .
+| Kingsley | . . . - . - . . . . . . - . - - . . .
+| Foster | . . . - . - . . . . . . - . - - . . .
+| Nicholson | . . . - . - . . . . . . - . - - . . .
+| Dalton | . . . - . - . . . . . . - . - - . . .
+| Clark's Summit | . . . 1005 . - . . . . . . - . - - . . .
+| ^  | AM . . . . . . . . PM . . . . . . . . .
+| arr Scranton | . . . 1018 . 250p . . . . . . 115 . - 352 . . .
+| lve Scranton | d715 . . 1028 . 300p . . . §620p . . 130 . - 402 . . .
+| Moscow | o737 . . 1051 . - . . . - . . - . . - . . .
+| Gouldsboro | o749 . . 1105 . - . . . 657p . . - . . - . . .
+| Tobyhanna | 756 . . 1113 . - . . . 705p . . - . . - . . .
+| Pocono Summit | 805 . . 1121 . q344p . . . 712p . . - . . - . . .
+| Mount Pocono | 810 . . 1127 . - . . . 717p . . - . . - . . .
+| Cresco | 821 . . 1139 . 356p . . . 727p . . - . . #- . . .
+| ^  | . . . . . . . . . . . . . . . . . . PM
+| Henryville | 829 . . - . - . . . f736p . . - . . - . . .
+| lve East Stroudsburg and Stroudsburg {one line of times} | 842 . . 1205p . *419p . . . 753p . . 325 . . 520 . . §430p
 ---
-| ar Trenton | - - - - - §650p - - - - - - - - - - - - 650p
-| ar Philadelphia (Pennsylvania Station, 30th St.) | - - - - - §745p - - - - - - - - - - - - 745p
-| ar Philadelphia (Broad St.) | - - - - - §749p - - - - - - - - - - - - 749p
-| ar Philadelphia (Reading Terminal) | - - - - - - - - - - - - - - 745 - - - -
+| arr Trenton | . . . . . §650p . . . . . . . . . . . . 650p
+| Phila. Pa. Sta. (30th St.) | . . . . . §745p . . . . . . . . . . . . 745p
+| arr Phila. {ditto} (Broad St.) | . . . . . §749p . . . . . . . . . . . . 749p
+| ^  | . . . . . PM . . . . . . . . . . . . PM
+| arr Phila. (Reading Terminal) | . . . . . . . . . . . . . . 745 . . . .
 ---
-| Delaware Water Gap | - - - 1212p - - - - - 803p - - - - - - - - §438p
-| Blairstown | f904 - - 1228p - f443p - - - 820p - - - - - 545 - - -
-| Johnsonburg | f911 - - - - - - - - f826p - - - - - - - - -
-| Greendell | - - - - - - - - - - - - - - - - - - -
+| ^  | . . . . . . . . . . . . . . AM . . . .
+| Delaware Water Gap | - . . 1212p . - . . . 803p . . - . . - . . §438p
+| Blairstown | f904 . . 1228p . f443p . . . 820p . . - . . 545 . . .
+| Johnsonburg | f911 . . - . - . . . f826p . . - . . - . . .
+| Greendell | - . . - . - . . . - . . - . . - . . .
 ---
-| Portland | - - - - - - - - - - - - - - - - - - 446p
-| Delaware | - - - - - - - - - - - - - - - - - - f450p
-| Oxford Furnace | - - - - - - - - - - - - - - - - - - -
-| Washington | - - - - - - - - - - - - - - - - - - -
-| Hackettstown | - - - - - - - - - - - - - - - - - - -
-| Netcong | - - - - - - - - - - - - - - - - - - -
+| Portland | . . . . . . . . . . . . . . . . . . 446p
+| Delaware | . . . . . . . . . . . . . . . . . . f450p
+| ^  | . . . . . . . . . . . . . . . . . . PM
+| Oxford Furnace | . . . . . . . . . . . . . . . . . . .
+| Washington | . . . . . . . . . . . . . . . . . . .
+| Hackettstown | . . . . . . . . . . . . . . . . . . .
+| ^  | . AM AM . PM . PM PM PM . PM PM . AM . . AM AM .
+| Netcong | . . . . . . . . . . . . . . . . . . .
 ---
-| Dover | 937 d953 d956 a1258p *135p a514p *522p d525p 538p a856p 858p 900p 425 *506 - a619 *630 v700 -
+| Dover | 937 d953 d956 a1258p *135p a514p *522p d525p 538p a856p 858p 900p 425 *506 . a619 *630 v700 .
 ---
-| Rockaway | - 1000 - - ♮141p - ●542p - - - - - - - - - 638 - -
-| Boonton | - 1020 - - 203p - 539p - - - - 916p - - - - 657 - -
-| Paterson | - 1044 - - 228p - 603p - - - - 941p 503 - - - 722 - -
-| Passaic | - 1052 - - 237p - 611p - - - - 951p - - - - 731 - -
-| Kingsland | - 1100 - - 247p - 622p - - - - 1000p - - - - 740 - -
+| Rockaway | . 1000 . . ♮141p . ●542p . . . . - - . . . 638 . .
+| Boonton | . 1020 . . 203p . 539p . . . . 916p - . . . 657 . .
+| Paterson | . 1044 . . 228p . 603p . . . . 941p 503 . . . 722 . .
+| Passaic | . 1052 . . 237p . 611p . . . . 951p - . . . 731 . .
+| Kingsland | . 1100 . . 247p . 622p . . . . 1000p - . . . 740 . .
 ---
-| Morristown | - - 1014 u112p - - - 542p 555p - 915p - - 523 - - - 718 -
-| Summit | - - 1030 u125p - a539p - 558p 611p a922p 931p - - 540 - a650 - - -
-| Brick Church | - - 1050 a138p - a552p - - 631p a934p 951p - - 600 - a707 - - -
-| Newark | a1020 - 1058 a146p - a601p - 619p 639p a940p 1000p - - 608 - a716 - - -
-| Hoboken | 1035 - - 200p - 615p - - - 955p - - 535 - - 730 - - -
-<< D.L.&W. Ferries
-| ar New York (Christopher St.) | 1058 - - 215p - 634p - - - 1028p - - 555 - - 752 - - -
-| ar New York (Barclay Street) | 1055 - - 225p - 640p - - - 1010p - - 555 - - 755 - - -
->>
-<< Hudson Tubes
-| ar New York (33d St. & 6th Ave.) | 1056 - - 220p - 635p - - - 1016p - - 559 - - 751 - - -
-| ar New York (Cortlandt St.) | 1054 - - 218p - *632p - - - 1012p - - 555 - - 750 - - -
->>
-
-[note] For additional service between New York and Dover, via Paterson, see following page; via Morristown Branch, see second page following.
-[note] For number of table upon which each station is located, see General Index of stations in back part of Guide.
-[note] Holidays. The term holidays applies to New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas Days.
-
-[note] THE POCONO EXPRESS. Through daily Sleeping Car from DETROIT to ELMIRA, BINGHAMTON, SCRANTON, POCONO MOUNTAIN POINTS and NEW YORK. A return service is provided on The Chicagoan.
-
-[train] The Pocono Express | through sleeping car | daily
-*445p | Lv. Detroit (Via N.Y.C. No. 44.)
-⊡420 | Lv. Buffalo
-720 | Ar. Elmira
-856 | Ar. Binghamton
-1018 | Ar. Scranton
-1139 | Ar. Cresco
-1156 | Ar. East Stroudsburg and Stroudsburg
-225p | Ar. New York
-
-[equipment] The Pocono Express, daily
-Sleeping car | Detroit to Elmira, Binghamton, Scranton, Pocono Mountain points and New York
-
-[note] MISPRINT? Train 1054 is printed Rockaway ●5 42 before Boonton 5 39.
-[note] Columns 604-906 and 586 are printed short, inside the explanation of signs; they begin at about Mount Pocono.
-[skipped] Lackawanna emblem
+| ^  | . AM . . PM . PM . . . . PM . . . . AM . .
+| Morristown | - . 1014 u112p . - . 542p 555p - 915p . . 523 . - . 718 .
+| ^  | . . . . . . . . . . . . . . . . . AM .
+| Summit | - . 1030 u125p . a539p . 558p 611p a922p 931p . . 540 . a650 . . .
+| Brick Church | - . 1050 a138p . a552p . - 631p a934p 951p . . 600 . a707 . . .
+| Newark | a1020 . 1058 a146p . a601p . 619p 639p a940p 1000p . . 608 . a716 . . .
+| ^  | . . AM . . . . PM PM . PM . . AM . . . . .
+| Hoboken | 1035 . . 200p . 615p . . . 955p . . 535 . . 730 . . .
+| D.L.&W. Ferries Christopher St. | 1058 . . 215p . 634p . . . 1028p . . 555 . . 752 . . .
+| D.L.&W. Ferries {ditto} Barclay Street. | 1055 . . 225p . 640p . . . 1010p . . 555 . . 755 . . .
+| Hudson Tubes 33d St. & 6th Ave. | 1056 . . 220p . 635p . . . 1016p . . 559 . . 751 . . .
+| Hudson Tubes {ditto} Cortlandt St. | 1054 . . 218p . *632p . . . 1012p . . 555 . . 750 . . .
+| ^ New York. [ARRIVE | AM . . PM . PM . . . PM . . AM . . AM . . .

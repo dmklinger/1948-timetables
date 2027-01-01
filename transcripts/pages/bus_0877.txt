@@ -1,0 +1,218 @@
+format: 2
+page: bus_0877
+printed: 873
+kind: timetable
+company: Southern Trailways (National Trailways Bus System)
+text: America's Finest Bus Service
+text: Tables 7975-7976a
+
+[signs]
+▲ = Agency station.
+
+[table 7975] St. Louis-Jackson
+at: 0.045 0.125 0.495 0.65
+date: 7-6-48
+text: Thru Buses St. Louis-Jackson, Miss.
+text: READ DOWN | READ UP
+(DeL) = DeLuxe Trailways.
+(SFe) = Santa Fe Trailways.
+g = Gulf Transport Co.
+(MoP) = Missouri Pacific Trailways.
+(SoB) = Southern Trailways.
+(BT) = Burlington Trailways.
+(JTC) = Jefferson Transportation Co.
+W = No interstate passengers handled between or via these points except those originating at or destined to points South of Chester.
+X = No local passengers handled between these points.
+s = ? not explained
+# = ? not explained
+f = ? not explained (flag stop)
+cols: 2309 2307 2301 2305 2375 | 2302 2304 2376 2308 2310
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+[note] Run numbers head the columns between (MoP) and lv St. Louis.
+AM AM AM PM AM | ^ | PM PM PM AM AM
+910 . . . . | lv Minneapolis, Minn. (JTC) ar | . 1110p . . 750
+1059 . . . . | lv Cedar Rapids, Ia. (BT) ar | . 1125 . . 959p
+105p . . . . | lv Burlington, Ia. (BT) ar | . 705 . . 540p
+505p . 730 . . | lv Hannibal, Mo. (BT) ar | 800p 347 . . 100p
+840p . 1120 . . | ar St. Louis, Mo. (BT) lv | 420p 1240 . . 915
+---
+1230p 700 130 930p . | lv Chicago, Ill. {▲} (DeL) (SFe) ar | 330 630 . 1159 505p
+950p 430p 1040 645 . | ar St. Louis, Mo. (DeL) (SFe) lv | 630p 930p . 240 745
+---
+1230p 730 145 s1000p . | lv Kansas City, Mo. (MoP) ar | s1219 540 . 1140 s617p
+859p 359p 925 s535 . | ar St. Louis, Mo. (MoP) lv | s515p 1000p . 230 1000
+---
+1130p 540p 1159 645 . | 0 lv St. Louis, Mo. ar {▲} W | 405p 830p . 220 741
+1135p 545p 1205p 650 . | 2 E. St. Louis, Ill. {▲} W X | 400p 825p . 215 736
+f f f f . | 4 Monsanto W X | f f . f f
+1150p 600p 1220p 705 . | 11 Dupo {▲} W X | 345p 810p . 200 721
+1159p 609p 1229p 714 . | 17 Columbia W X | 336p 801p . 151 712
+1211 621p 1241p 726 . | 25 Waterloo {▲} W X | 324p 749p . 139 700
+1222 633p 1253p 738 . | 33 Midway Inn W X | 312p 737p . 128 649
+1231 642p 102p 747 . | 39 Red Bud {▲} W X | 303p 728p . 119 640
+1240 651p 111p 756 . | 45 Ruma {▲} W X | 254p 719p . 110 631
+1247 658p 118p 803 . | 50 Evansville Jct. {▲} W X | 247p 712p . 103 624
+1256 707p 127p 812 . | 56 Ellis Gr. {▲} W X | 238p 703p . 1254 615
+111 722p 142p 827 . | 66 Chester {▲} W X | 223p 648p . 1240 600
+158 811p 231p 916 . | 99 Grand Tower Jct. | 134p 549p . 1153p 513
+211 824p 244p 929 . | 108 Wolf Lake, Ill. {▲} | 121p 546p . 1140p 500
+241 855p 315p 1000 . | 129 ar Cape Girardeau, Mo. lv {▲} | 1250p 515p . 1110p 430
+245 900p 320p 1005 . | 129 lv Cape Girardeau, Mo. ar {▲} | 1245p 510p . 1105p 425
+313 928p 350p 1035 . | 146 Olive Branch, Ill. | 1215p 440p . 1037p 357
+340 #955p #420p #1105 . | 163 ar Cairo, Ill. lv {▲} | 1145 410p . 1010p 330
+400 1015p 440p 1120 . | 163 lv Cairo, Ill. ar {▲} | #1130 #350p . #955p #317
+410 1025p 450p 1130 . | 170 Wickliffe, Ky. {▲} | 1120 340p . 945p 307
+422 1037p 504p 1144 . | 178 ar Bardwell lv {▲} | 1105 325p . 933p 255
+---
+↓ ↓ ↓ ↓ 625 | 0 lv Paducah ar {▲} | ↑ ↑ 804p ↑ ↑
+↓ ↓ ↓ ↓ 651 | 16 Lovelaceville | ↑ ↑ 735p ↑ ↑
+↓ ↓ ↓ ↓ 702 | 23 Cunningham | ↑ ↑ 722p ↑ ↑
+↓ ↓ ↓ ↓ 715 | 31 ar Bardwell lv {▲} | ↑ ↑ 707p ↑ ↑
+---
+422 1037p 504p 1144 715 | 178 lv Bardwell ar {▲} | 1105 325p 707p 933p 255
+432 1047p 514p 1154 725 | 185 Arlington {▲} | 1055 315p 657p 923p 245
+444 1100p 529p 1208p 739 | 194 Clinton {▲} | 1040 300p 642p 909p 232
+504 1120p 556p 1233p 804 | 208 Fulton, Ky. {▲} | 1015 235p 617p 847p 212
+521 1140p 617p 1253p 824 | 220 ar Martin, Tenn. lv {▲} | 953 213p 555p 828p 155
+521 1140p 618p 1253p 824 | 220 lv Martin, Tenn. ar {▲} | 952 212p #542p 828p 154
+532 1151p 633p 108p 838 | 228 Sharon {▲} | 937 157p 527p 816p 143
+541 1159p 644p 119p 848 | 234 Greenfield {▲} | 926 146p 516p 806p 134
+550 1209 654p 129p 858 | 240 Bradford {▲} | 916 136p 506p 757p 125
+607 1226 716p 151p 917 | 252 Milan {▲} | 854 114p 444p 739p 108
+620 1239 733p 208p 934 | 261 Medina {▲} | 837 1257p 427p 725p 1255
+645 105 800p 235p 1000 | 277 ar Jackson, Tenn. lv {▲} | 810 1230p 400p 700p 1230
+---
+715 135 915p 245p 1010 | lv Jackson, Tenn. (SoB) ar | 750 1150 335p 645p 1205
+950 405 1145p 520p 1245p | ar Memphis, Tenn. (SoB) lv | 450 845 100p 411p 935p
+615p 1235p 620 1205 753p | ar Jackson, Miss. (SoB) lv | 715p 135 540 920 230p
+1152p 402p 1017 340 1152p | ar Hattiesburg, Miss. (SoB) lv | 308p 843p . 455 1108
+. 643p 110p 555 . | ar Biloxi, Miss. (SoB) lv | 1230p 555p . 200 825
+---
+700 . . 300p 1125 | lv Jackson, Tenn. (SoB) ar | . 1142 . 632p 1217
+---
+1230p . . 825p 520p | ar Columbus, Miss. (SoB) lv | . 620 . 1240p 655p
+725p . . . 120 | ar Mobile, Ala. (SoB) lv | . . . 500 1201p
+
+[table 7976] St. Louis-Jackson, Tenn.-Aberdeen-Columbus-Mobile
+at: 0.51 0.125 0.965 0.65
+date: 7-6-48
+text: READ DOWN | READ UP
+h = Highway stop.
+t = Goes into town.
+✤ = Add 17 miles for runs operating thru Aberdeen.
+● = Add 4 miles for runs operating thru Town of Prairie which do not operate thru Aberdeen.
+♦ = Add 2 miles for runs operating thru Town of Brooksville.
+‡ = Add 3 miles for runs operating thru Town of State Line.
+Ⅰ = Add 4 miles for runs operating thru Town of Rienzi.
+g = Via Greyhound.
+c = Connection to or from Mobile.
+X = No local passengers handled.
+(MTr) = Modern Trailways.
+(TGL) = Teche Greyhound Lines.
+k = This run discharges passengers for T.G.L. at Greyhound Station.
+(SoB) = ? not explained
+A = ? not explained
+# = ? not explained
+cols: 5905 5957 5903 2513 | 5902 5954 5906 2516
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+[note] The run numbers head the columns between Jackson, Tenn. (SoB) and lv Jackson, Tenn. Between Columbus (arrival) and lv Columbus a second row of run numbers is printed: 2517, 2515, 2513 under columns 2, 3, 4 and 2512, 2514, 2516 under columns 6, 7, 8; the first and fifth columns are dashed below it.
+[note] MISPRINT? Table 7976, run 2517 at Macon: the figure is printed broken (hour and first minute digit cannot be read, last digit 7).
+AM AM PM AM | ^ | PM AM AM PM
+645 . 1130p . | lv St. Louis, Mo. (SoB) ar | 830p 220 741 .
+1005 . 245 . | lv Cape Girardeau (SoB) ar | 510p 1105p 425 .
+1120 . 400 . | lv Cairo, Ill. (SoB) ar | 350p 955p 317 .
+235p . 645 . | ar Jackson, Tenn. (SoB) lv | 1230p 700p 1230 .
+---
+300p 1125 700 . | 0 lv Jackson, Tenn. ar {▲} A | 1142 632p 1217 .
+320p 1145 720 . | 11 Pinson {▲} A | 1122 612p 1157p .
+332p 1157 732 . | 18 Henderson {▲} A | 1110 600p 1145p .
+404p 1229p 804 . | 37 Selmer, Tenn. {▲} | 1038 528p 1113p .
+432p 1257p 832 . | 54 ar Corinth, Miss. lv {▲} | 1010 500p 1045p .
+432p 1257p 832 . | 54 lv Corinth, Miss. ar {▲} | 1010 500p 1045p .
+t500p t125p t900 . | 67 Rienzi Jct. {Ⅰ} | t942 t432p t1017p .
+517p 142p 917 . | 74 Booneville {▲} | 925 415p 1000p .
+535p 200p 935 . | 85 Baldwyn {▲} | 907 357p 942p .
+#607p #232p #1007 . | 104 ar Tupelo lv {▲} | 835 325p 910p .
+620p 245p 1020 . | 104 lv Tupelo ar {▲} | #820 #314p #900p .
+639p 303p 1038 . | 114 Shannon {▲} | 804 256p 842p .
+653p 317p 1053 . | 122 Okolona {▲} | 751 242p 828p .
+707p 331p 1107 . | 130 Egypt {▲} | 738 228p 814p .
+712p 336p 1112 . | 133 Gibson {▲} | 733 223p 809p .
+↓ 356p ↓ . | 142 Aberdeen {▲} {✤} | ↑ 203p ↑ .
+722p 415p 1122 . | 152 Prairie {▲} {●} | 723 144p 759p .
+726p 419p 1126 . | 137 Prairie Jct. | 720 140p 755p .
+750p 442p 1150 . | 151 West Point {▲} | 657 117p 732p .
+805p 456p 1205p . | 160 Mayhew Jct. {▲} | 643 103p 718p .
+830p 520p 1230p . | 174 ar Columbus, Miss. lv {▲} | 620 1240p 655p .
+. [2517] [2515] [2513] | ^ Run Numbers | . [2512] [2514] [2516]
+. 645p 1245p 615 | 0 lv Columbus, Miss. ar {▲} | . 1145 640p 928p
+. t720p t120p t650 | 21 Brooksville {▲} {♦} | . t1110 t605p h853p
+. ? 137p 707 | 30 Macon {▲} | . 1053 548p 836p
+. 753p 153p 723 | 40 Shuqualak {▲} | . 1037 532p 820p
+. 814p 214p 744 | 53 Scooba {▲} | . 1016 511p 759p
+. #822p #222p 752 | 58 ar Electric Mills lv {▲} | . 1008 503p 751p
+. 832p 232p 757 | 58 lv Electric Mills ar {▲} | . #958 #453p #741p
+. 902p 302p 827 | 76 Lauderdale {▲} | . 928 423p 711p
+. 928p 328p 853 | 92 ar Meridian lv {▲} | . 902 357p 645p
+. 933p 333p 858 | 92 lv Meridian ar {▲} | . 857 352p 642p
+. 1014p 414p 939 | 117 Quitman {▲} | . 816 311p 601p
+. 1022p 422p 947 | 122 De Soto Jct. {▲} | . 808 303p 553p
+. 1035p 435p 1000 | 130 Shubuta {▲} | . 755 250p 540p
+. c1100p c500p c1025 | 145 ar Waynesboro lv {▲} | . 730 225p 525p
+. 1125p 510p 1035 | 145 lv Waynesboro ar {▲} | . c715 c215p .
+. 1141p t528p 1053 | 157 Bucatunna {▲} | . 657 157p .
+. 1152p 542p t1107 | 165 State Line, Miss. {▲} {‡} | . t643 t143p .
+. 1203 557p 1122 | 173 Fruitdale, Ala. {▲} | . 628 128p .
+. 1217 613p 1138 | 184 Deer Park Jct. X | . 612 112p .
+. 1231 630p 1155 | 195 Citronelle {▲} X | . 555 1255p .
+. 1248 650p 1215p | 208 Chunchula {▲} X | . 535 1235p .
+. k120 725p 1250p | 229 ar Mobile, Ala. lv {▲} X | . 500 1201p .
+---
+. 130 915p 100p | lv Mobile, Ala. (TGL) ar | . 325 1150 .
+. 300 1100p 240p | ar Pensacola, Fla. (TGL) lv | . 150 1015 .
+. 1041 g620 1029p | ar Panama City (MTr) lv | . 825p 445 .
+
+[table 7975A] Louisville-Columbus
+at: 0.05 0.655 0.49 0.775
+date: 1-20-48
+text: READ DOWN | READ UP
+▲ = Agency station.
+◊ = Intrastate only.
+cols: 2101 | 2104
+days: Dly | Dly
+AM | ^ Run Numbers | PM
+700 | 0 lv Louisville, Miss. ar {▲} ◊ | 600p
+731 | 19 Mashulaville ◊ | 529p
+750 | 31 ar Macon lv {▲} ◊ | 510p
+750 | 31 lv Macon ar {▲} | 510p
+805 | 41 Brooksville {▲} | 455p
+829 | 56 Artesia {▲} | 431p
+837 | 61 Mayhew Jct. {▲} | 423p
+900 | 75 ar Columbus, Miss. lv {▲} | 400p
+
+[table 7976A] Jackson-Oxford
+at: 0.51 0.655 0.965 0.815
+date: 4-23-48
+text: READ DOWN | READ UP
+▲ = Agency station.
+cols: 2601 | 2602
+days: Dly | Dly
+AM | ^ Run Numbers | PM
+555 | 0 lv Jackson, Tenn. ar {▲} | 615p
+613 | 11 Pinson {▲} | 557p
+625 | 18 Henderson {▲} | 545p
+705 | 41 Shandy | 505p
+710 | 44 ar Bolivar lv {▲} | 500p
+---
+803 | lv Bolivar ar | 452p
+955 | ar Memphis lv | 300p
+---
+710 | 44 lv Bolivar ar {▲} | 455p
+747 | 65 Grand Jct., Tenn. {▲} | 418p
+832 | 91 Holly Springs, Miss. {▲} | 333p
+907 | 111 Abbeville {▲} | 258p
+925 | 121 ar Oxford, Miss. lv {▲} | 240p
+---
+945 | lv Oxford, Miss. ar | 1245p
+1110 | ar Grenada lv | 1120
+315p | ar Jackson, Miss. lv | 715
