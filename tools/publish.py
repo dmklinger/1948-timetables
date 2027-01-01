@@ -585,7 +585,7 @@ if __name__=='__main__':
         for t in list(o):
             by={}; [by.setdefault(r.pop('line',None) or t['operator'],[]).append(r) for r in t['trips']]
             if len(by)==1 and (w:=next(iter(by)))!=t['operator']: t['operator'],t['operator_from']=w,'heading'
-            elif len(by)>1 and (t['mode']=='bus' or all(len(l)>1 for l in by.values())): t['trips']=by.pop(t['operator'],[]); o+=[{**t,'id':t['id']+(str(i) if i else '')+'l','operator':w,'operator_from':'heading','trips':l} for i,(w,l) in enumerate(by.items())]
+            elif len(by)>1 and (t['mode']=='bus' or all(len(l)>1 or w.startswith('Baltimore & Ohio') for w,l in by.items())): t['trips']=by.pop(t['operator'],[]); o+=[{**t,'id':t['id']+(str(i) if i else '')+'l','operator':w,'operator_from':'heading','trips':l} for i,(w,l) in enumerate(by.items())]
         o[:]=[t for t in o if t['trips']]
     # a column headed 'Bus' among those of the trains is no train: it stands in a table of its own
     split=0

@@ -538,6 +538,7 @@ def table(P,t,i,far):
             if p['link']: x['change']=p['link']
             for a in of(c,'note'):
                 x.setdefault('notes',[]).append(a['text'])
+                if ro_:=re.match(r'(B\. ?& ?O\.|[A-Z][\w.& ]+?) Route \d+\. Through Train',a['text']): x['line']={'B. & O.':'Baltimore & Ohio Railroad'}.get(ro_[1],ro_[1])      # the Reading prints the National Limited in its own table, and says whose it is
                 if x['days'] is None and not p['by'] and re.match(r'(?i)(?:runs|operates|(?:will|does) not (?:run|operate)|daily|week.?days?|holidays?|(?:sun|mon|tues|wednes|thurs|fri|satur)days?)\b',a['text']) and not re.search(r'(?i)\b(between|car|sleeper|coach|diner)\b',a['text'].split('.')[0]) and (v:=meaning(a['text']).get('days')): x['days']=v; x['days_from']='note'
             if said.get('traction'): x['traction']=said['traction']
             if (p['back'] or p['feed']) and not p['by'] and not p['link']: x['branch']=True      # the same number again from an earlier town: the other branch of the train, or its connection
@@ -595,6 +596,7 @@ def across(t,means,of):
         way=next(filter(None,map(turn,rest)),None) if not side else None; head=len(out); order=[id(z[0]) for z in C]
         for x in trips_of(rest):
             if words: x['about']=' · '.join(words)
+            if re.match(r'B ?& ?O\b',x.get('about') or ''): x['line']='Baltimore & Ohio Railroad'      # the Jersey Central's list of all trains to Philadelphia says whose each is
             if way: x['by_change']=way
             out.append(x)
         for Z,link in((side,side and turn(side[0])),(tube,'?')):

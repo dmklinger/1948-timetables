@@ -5,7 +5,7 @@
 import { readFileSync } from 'fs'; import { DAY, mod, zone, sameClock, railed } from '../docs/network.js'; import { TERMINALS } from './mirrors.mjs'; import { POOLS } from './trips.mjs';
 
 /** Two lines of a railroad to one junction, and no train goes by both (forks.txt): [the railroad, the towns of the one, those of the other]. */
-const FORKS = readFileSync(new URL('forks.txt', import.meta.url), 'utf8').split('\n').filter(l => l.includes('=') && l[0] !== '#').map(l => { const [firm, rest] = l.trim().split(' = '); return [firm, ...rest.split(' | ').map(t => t.split('; '))]; });
+const FORKS = readFileSync(new URL('forks.txt', import.meta.url), 'utf8').split('\n').filter(l => l.includes('=') && l[0] !== '#').map(l => { const [firm, rest] = l.trim().split(/ =+ /); return Object.assign([firm, ...rest.split(' | ').map(t => t.split('; '))], { first: l.includes(' == ') }); });
 const THROUGH = new Set([184, 185, 275, 408]);      // the pages of the railway guide that list through cars
 
 export class Assembly {
@@ -225,6 +225,7 @@ export class Assembly {
    * The stops of one train, [{ c, t, x }], from the parts of columns that print it: first the way between its terminals, or the part that goes farthest, be it a summary, then those of the tables that print more. -> { L, rest: [[column, its first stops or its last ones that lie on another way]] }
    */
   weave(parts, gates, whole, like) {
+    const lone = this.feeders(parts); if (lone) { const { L, rest } = this.weave(lone.parts, gates, whole, like); return { L, rest: rest.concat(lone.rest) }; }
     const n = this.n, far = ({ x, cs }) => (n.miles(n.P[cs[0]], n.P[cs.at(-1)]) || 0) * [1, .95, .8, .8][this.rank(x) & 3] * (this.rank(x) & 4 ? .5 : 1), base = parts.reduce((p, q) => far(q) > far(p) * 1.02 || far(q) > far(p) * .98 && q.cs.length > p.cs.length ? q : p), all = this.way(parts, gates, like), full = all && this.way(parts.filter(g => !(this.rank(g.x) & 3)), gates, like), rest = [];
     const lacks = full && all.filter(k => this.rank(k.x) & 3 && !full.some(o => n.P[o.c] === n.P[k.c])).length, way = full && lacks <= 1 && [0, -1].every(i => n.P[full.at(i).c] === n.P[all.at(i).c]) ? full : all, L = way || [];      // the full tables know the way better than a summary, which has Great Falls in the middle of the Empire Builder; but where they lack more of its stops they lack a part of the way
     const shut = way && whole ? [way[0], way.at(-1)].map(k => way.ends.find(e => this.near(n.P[k.c], e))) : [];      // the Midnight Limited begins in Kansas City, though a summary prints its cars from Los Angeles in one column
@@ -334,9 +335,20 @@ export class Assembly {
   }
   /** Is the one town only on the one of two lines to a junction, and the other only on the other? New York is a few miles from Brooklyn, but the trains of the Long Island to these meet in Jamaica. */
   other_line(p, q) { this.ids ??= new Map(this.n.places.map(q => [q.label, q.id])); this.forks ??= FORKS.map(([, ...l]) => l.map(t => new Set(t.map(t => this.ids.get(t))))); return this.forks.some(([a, b]) => a.has(p) && b.has(q) || b.has(p) && a.has(q)); }
+  /** Of two lines to one junction, where the train always has the first (FORKS with ==), the other is taken out of its columns before they are put together: the train from Portsmouth meets the Camellia at Norlina. -> null, or { parts: the columns without it, rest: what is beside them } */
+  feeders(parts) {
+    const n = this.n; this.ids ??= new Map(n.places.map(q => [q.label, q.id])); for (const fork of FORKS) {
+      if (!fork.first || !parts.some(g => n.operator(g.x) === fork[0])) continue; const [a, b] = fork.slice(1).map(l => new Set(l.map(t => this.ids.get(t)))), on = s => parts.some(g => g.cs.some(c => s.has(n.P[c]))); const both = on(a), amid = g => { const at = g.cs.map(c => b.has(n.P[c])); return at.includes(true) && !at[0] && !at.at(-1); }; if (!on(b) || !both && !parts.some(amid)) continue;      // Norfolk is the end of its line: between Raleigh and Wilmington a list has it for those who change
+      const rest = [], left = []; for (const g of parts) {
+        const at = g.cs.map(c => b.has(n.P[c])), i = at.indexOf(true), j = at.lastIndexOf(true), cs = g.cs; if (i < 0 || !both && !amid(g)) { left.push(g); continue; } const first = amid(g) ? n.miles(n.P[cs[j]], n.P[cs[j + 1]]) < n.miles(n.P[cs[i - 1]], n.P[cs[i]]) : i < cs.length - 1 - j; let l = first ? cs.slice(0, j + 2) : cs.slice(i && i - 1);      // with the junction; what is not on either line before it stays where it is
+        const own = first ? cs.slice(0, i) : cs.slice(j + 1), main = first ? cs.slice(n.P[cs[j + 1]] === n.P[cs[j + 2]] ? j + 2 : j + 1) : cs.slice(0, i > 1 && n.P[cs[i - 1]] === n.P[cs[i - 2]] ? i - 1 : i), stay = both && own.length < 2 ? main : first ? own.concat(main) : main.concat(own); l = first ? l.slice(i) : l.slice(0, j - (i && i - 1) + 1);
+        if (stay.length > 1) left.push({ ...g, cs: stay }); if (new Set(l.map(c => n.P[c])).size > 1) rest.push([g, l, stay.length > 1 ? first ? 'from' : 'to' : undefined]);
+      } return left.length ? { parts: left, rest } : null;
+    } return null;
+  }
   /** Of two lines to one junction (FORKS) the train keeps the one where it has more stops; the other is a branch that comes in there, or leaves. */
   forked(L, put) {
-    const n = this.n, own = n.operator(L[0]?.x ?? put[0][0].x); for (const [firm, ...sides] of FORKS) if (firm === own) {
+    const n = this.n, own = new Set([...L.map(k => k.x), put[0]?.[0].x].filter(x => x !== undefined).map(x => n.operator(x))); for (const fork of FORKS) { const [firm, ...sides] = fork; if (fork.first || !own.has(firm)) continue;
       const [a, b] = sides.map(l => { const at = new Set(l.map(t => this.ids.get(t))); return L.filter(k => at.has(n.P[k.c])); }); if (!a.length || !b.length) continue; const out = new Set(b.length > a.length ? a : b), towns = new Set([...out].map(k => n.P[k.c])), i = L.findIndex(k => out.has(k)), first = i < L.length - 1 - L.findLastIndex(k => out.has(k));
       L.splice(0, L.length, ...L.filter(k => !out.has(k))); for (const [g, ok] of put) g.cs.forEach((c, j) => { if (ok[j] && towns.has(n.P[c])) ok[j] = first ? undefined : null; });
     }
