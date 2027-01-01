@@ -26,4 +26,4 @@ bus_0049, rail_1198, rail_0385, rail_0303, bus_0238
 ## How tables are read, not single times
 rail_0412: Nos. 511 and 528 are split in three coach columns; 511@2 and 511@3 hold only one ferry time each and must hang on No. 511.
 rail_0962, 0948: connection blocks under the through trains (San Francisco - Los Angeles are two different branches, not one train).
-Two trains in one cell ("1010/1004"): rail_1115, 0492, 0196, 0753, 0581, 0579, 0517, 0367, 1151, 0218, 0822 and some with 4 or less: see whether both are parsed.
+Two trains in one cell ("1010/1004", 359 cells on 42 pages): looked at 2027-01-01, both times are kept and reach the trips as two connections.
