@@ -61,9 +61,10 @@ def date(s):
     if m:=re.search(r'(19\d\d)-(\d\d)(?:-(\d\d))?',s): return m[0]
     if m:=re.search(r'(?i)\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*(\d{1,2})?\s*,?\s*(19[34]\d)',s): return f'{m[3]}-{MON[m[1].lower()]:02}'+(f'-{int(m[2]):02}' if m[2] else '')
     if m:=re.search(r'\b(\d{1,2})-(\d{1,2})-(4\d)\b',s): return f'19{m[3]}-{int(m[1]):02}-{int(m[2]):02}'
+def busrow(r): return BUSROW.search(r['stop']['name']) or BUSROW.search(r.get('middle') or '')      # 'Rockefeller Center Term. {Motor Coach}': what stands in braces behind the name is kept with the signs of the stop
 def clock(s): return (m[1].title()+(' '+m[2].title() if m[2] else '')) if (m:=CLOCK.search(s or '')) else None
 ZLINE=re.compile(r'(?i)\b(east|cent|mount|pac|atl)[a-z]*\b\.?\W*((?:stand|std|day)\w*\.?\W*(?:sav\w*\.?\W*)?)?time\b')
-def zone_line(s): return next((dict(e='Eastern',c='Central',m='Mountain',p='Pacific',a='Atlantic')[m[1][0].lower()]+(' Daylight' if re.match('(?i)day',m[2] or '') else '') for m in ZLINE.finditer(s or '')),None)      # '(Mountain time.)', but not '(Central Station.)' or '(Central Vermont.)'
+def zone_line(s): return next(iter([dict(e='Eastern',c='Central',m='Mountain',p='Pacific',a='Atlantic')[m[1][0].lower()]+(' Daylight' if re.match('(?i)day',m[2] or '') else '') for m in ZLINE.finditer(s or '') if not re.search('[—–-]',s[:m.start()][-3:])][::-1]),None)      # '(Mountain time.)', but not '(Central Station.)' or '(Central Vermont.)'; '(Eastern time.) (Central time.)' on one line: the last one is that of the rows below
 def zone_after(zone,r,before):
     """the zone below a stop that names its own: 'North Platte (C. T.)' and under it 'North Platte (M. T.)' turn the clock for what follows, against the line '(Central time.)' far above; a town that says it once may stand alone with it, and then nothing is known ('?')"""
     k=clocks.of(r['stop']['name']); w=k and not k[1] and next((n for n in('Eastern','Central','Mountain','Pacific','Atlantic') if clocks.ZONES[n[0].lower()]==k[0]),None)
@@ -256,7 +257,7 @@ def aside(pieces,info,title=''):
 def apart(rows,means,right=()):
     """The printed lines that stand between two trains: "lve Toronto *9:15 | lve Ottawa *4:30 | lve Montreal *8:40". Where the town changes at the line, both are leaving times, so that nobody is said to arrive from the one in the other, and the second is given its days anew, three hours later or more,
     another train begins there, in every column of the table. A bus between the two does not count: Boston is reached from Lowell, whatever is printed between them."""
-    out=set(); at=lambda r,c:next((x for x in r.get('cells',[]) if x['c']==c and x['t']=='time'),None); signed=lambda x:any(means(s).get('days') for s in x.get('signs',[])); bus=lambda r,x:BUSROW.search(r['stop']['name']) or any(means(s).get('by') for s in x.get('signs',[]))
+    out=set(); at=lambda r,c:next((x for x in r.get('cells',[]) if x['c']==c and x['t']=='time'),None); signed=lambda x:any(means(s).get('days') for s in x.get('signs',[])); bus=lambda r,x:busrow(r) or any(means(s).get('by') for s in x.get('signs',[]))
     for i in range(1,len(rows)-1):
         r,a,b=rows[i],rows[i-1],rows[i+1]
         if r['type']!='rule' or a['type']!='stop' or b['type']!='stop' or plain_town(a['stop']['name'])==plain_town(b['stop']['name']) or not(a['stop'].get('at')==b['stop'].get('at')=='lv'): continue
@@ -378,7 +379,7 @@ def table(P,t,i,far):
             ms=[means(s) for s in x.get('signs',[])]; ib=info[r['line']]['by']; firm=None; way=None; mark=None
             if ib and ib[0]: way,firm=ib
             elif w:=next((m for m in ms if m.get('by')),None): way,firm=w['by'],w.get('firm'); mark=next(z for z,m in zip(x['signs'],ms) if m is w)      # another sign is another bus
-            elif BUSROW.search(r['stop']['name']) : way='bus'
+            elif busrow(r): way='bus'
             elif r['line'] in sea: way,firm=sea[r['line']]
             elif col_by=='bus' and any(m.get('connection') and not m.get('by') for m in ms) and any(TRAIN.search(t['uses'].get(z) or (own.get(z) or {}).get('text') or '') for z in x['signs']): pass      # 'By connecting train': the way to the bus is no part of it
             elif col_by: way=col_by
