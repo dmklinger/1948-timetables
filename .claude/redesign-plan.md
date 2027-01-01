@@ -19,6 +19,12 @@ Old site data of the last good build stays in docs/data in git until a build wit
 
 ## State
 
+**2027-01-01, 15:40 (newest first):**
+- **Buses of the trains.** The Erie's midtown coaches were lost from its trains (the user saw it): `coaches.py` took only the buses of the old hand list (`worded`). Now a bus is tied to the train (a) that is at the junction at its minute, going the same way, and (b) whose number stands over its column: parse.py `meets` -> from_baseline.py `beside` -> publish -> `col[2]` in build_site -> coaches.py. Look with work/erie.mjs (built data) and work/tied.py (trips before the naming, SAVE3=work/keep3.pkl). Shuttles out and back in one column are two buses (Bisbee, Grand Canyon).
+- **Names of trains** come from the transcripts: tools/train_list.py (step `names`, the railroads' own lists) and a new, short `settle()` in trains.py: a printed name stays; an unnamed train gets one from the same number at the same minutes, or from the list. Spellings: tools/train_names.txt. Try it alone with work/name_try.py, compare with work/nt_gone.py; WHY_NAME / WHY_NOT explain one train.
+- Trial 35 (work/data_t35): 103 reported checks wrong (work/fails_t35.txt), from 112. Trial 36 has the buses and the names.
+- Small: "Lloydminster, SK" of p. 1176 is shown as "East Lloydminster" (the map's name; printed.txt 435/436 fail on it).
+
 **2027-01-01, 14:00 (newest first):**
 - **Points 1 to 4 are built and committed.** Point 1: a bus page shows the one train it meets (`site.m`, Network.shown), ferry and bus dotted, fewer letters, phone width looked at. Point 3: `tables.specific(v)` decides whether a trip has a return of its own, `tables.lines(v, w)` the sentence "Goes out by ... and comes back by ...". Point 4: `Network.finals(v, p, min)` finds all ends of the cars that go through a town, from the drawing of the page; `fed(p)` adds the trains that a bus from here goes to (Santa Fe); a row whose train ends here and where only the ferry goes on is left out (Jersey City: 636 -> 436 rows). Tools: work/board_try.mjs, all_boards.mjs (156,473 rows, 470 without an answer), null_try.mjs, rides.mjs.
 - Trial 32 (from parse) has the clock fix and the feeder fix; trial 33 (from parse) is to bring the trains that stand in a town (Viking), buses with one printed end, "bus available" and the rest.
