@@ -11,7 +11,7 @@ for i in range(a - 1, b):
     k = 0 if side == 'l' else 2
     cells = parts[k].split(' ')
     c = cells[col]
-    m = re.fullmatch(r'(\D*)(\d{3,4})(p?)(\D*)', c)
+    m = re.fullmatch(r'([^\d\[]*)(\d{3,4})(p?)(\D*)', c)
     if not m: continue
     cells[col] = m[1] + m[2] + ('' if m[3] else 'p') + m[4]
     parts[k] = ' '.join(cells); L[i] = ' | '.join(parts); n += 1; seen.append(cells[col])
