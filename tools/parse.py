@@ -130,7 +130,7 @@ def carrier_printed(P,H):
     """Whose table it is. The heading of a bus page may name several: 'Swanson Bus Lines; The Black Hills Lines'. Those whose own tables name them are not meant where a table names none; National Trailways is the association of many, no carrier. What is left over stands for both: 'Hines Coach Lines; Muncie-Kokomo Coach Lines'"""
     page=next(iter(headed(P,'company')),None); own=H.get('company'); split=lambda c: [x.strip() for x in re.split(r';(?![^()]*\))| / ',c or '') if x.strip()]
     if P['book'].startswith('Official Guide'): return own or page
-    if own and (m:=re.match(r'\(\d+\)\s*-\s*Via (.+?)(?:, unless .*|\.?\s*\(\d+\).*)?\.?$',own)): return m[1]      # '(14)-Via West Ridge Transportation Co. (10)-Via Harmony Short Line': the first has the table, the others the towns with their number
+    if own and (m:=re.match(r'\(\d+\)\s*-?\s*Via (.+?)(?:, unless .*|\.?\s*\(\d+\).*)?\.?$',own)): return m[1]      # '(14)-Via West Ridge Transportation Co. (10)-Via Harmony Short Line': the first has the table, the others the towns with their number
     if re.fullmatch(r'American Buslines \(Burlington Trailways\)',own or page or ''): return 'American Buslines'
     if not split(own or page)[1:]: return own or page
     if own: return split(own)[0]
