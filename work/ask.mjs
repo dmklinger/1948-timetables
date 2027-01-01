@@ -1,5 +1,5 @@
 // trips of the built site by number or by part of the name: node work/ask.mjs 4268 "Florida Special" [RAILROAD-START after a slash: "Florida Special/Atlantic"]
-import fs from 'fs'; const root = new URL('../', import.meta.url), { Network } = await import(new URL('docs/network.js', root)), D = f => JSON.parse(fs.readFileSync(new URL('docs/data/' + f + '.json', root), 'utf8')), n = new Network(D('places'), D('network'), D('runs'));
+import fs from 'fs'; const root = new URL('../', import.meta.url), { Network } = await import(new URL('docs/network.js', root)), D = f => JSON.parse(fs.readFileSync(new URL((process.env.DATA || "docs/data") + "/" + f + '.json', root), 'utf8')), n = new Network(D('places'), D('network'), D('runs'));
 const ck = m => { m = ((m % 1440) + 1440) % 1440; return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'); }, lab = q => n.places[q.place ?? q.p]?.label || '?';
 for (const a of process.argv.slice(2)) { const [k, firm] = a.split('/'); console.log('##', a);
   for (const v of n.trips) { const no = String(n.numberOf(v) ?? ''); if (!(no === k || v.title && v.title.includes(k) && !/^\d+$/.test(k)) || firm && !n.ownerOf(v)?.startsWith(firm)) continue;

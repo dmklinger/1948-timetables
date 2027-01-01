@@ -16,6 +16,15 @@ export function lettered(net, web) {
     const p = end ? o.b : o.a, has = t => t.nodes.some(q => q.p === p), way = t => { const l_ = []; for (let n = 9; t && t !== l && t !== main; t = next(t)) { if (!n-- || !(end ? t.from && !t.to : t.to && !t.from)) return []; l_.push(t); } return t ? l_ : []; };
     if (!lanes.some(t => has(t) && ways.get(t).some(e => e.a === o.a && e.b === o.b))) for (const t of lanes.filter(t => t !== l && has(t) && !aside(t)).map(way).find(w => w.length) || []) if (!ways.get(t).some(e => e.a === o.a && e.b === o.b)) ways.get(t).push(o);
   }
+  // cars that go only a part of the way of others, over the same lines, have no letter: those to Pasco are in the train to Portland with the ones that go there. short: these, [from, to, whether a list says so]
+  const all_ = new Map(), short = []; for (const [l, r] of ways) for (const o of r) { const k = `${o.a} ${o.b}`, e = all_.get(k) || all_.set(k, { o, k, on: new Set() }).get(k); e.on.add(l); }
+  // the towns that the cars of one way go by, in their order: on the main line only from where they come to it, and as far as where they leave it
+  const path = e => e.path ??= (() => { const ins = [...e.on].filter(l => l !== main && l.to?.lane === main && !l.from), outs = [...e.on].filter(l => l !== main && l.from?.lane === main && !l.to), at = (p, d) => d > 0 ? main.nodes.findIndex(q => q.p === p) : main.nodes.findLastIndex(q => q.p === p), a = ins.length ? main.nodes.indexOf(ins[0].to) : Math.max(0, at(e.o.a, 1)), z = outs.length ? main.nodes.indexOf(outs[0].from) : (k => k < 0 ? main.nodes.length - 1 : k)(at(e.o.b, -1));
+    return [...[...e.on].filter(l => l !== main && !outs.includes(l)).flatMap(l => l.nodes), ...main.nodes.slice(a, z + 1), ...outs.flatMap(l => l.nodes)].map(q => q.p); })();
+  const part_of = (o, w) => { const t = path(w), i = t.indexOf(o.a); return i >= 0 && t.indexOf(o.b, i + 1) > i; };
+  for (const e of [...all_.values()].sort((a, b) => a.o.far - b.o.far)) {
+    if (![...all_.values()].some(w => w !== e && w.o.far >= e.o.far && part_of(e.o, w))) continue; all_.delete(e.k); short.push([e.o.a, e.o.b, e.o.sure]); for (const [l, r] of ways) ways.set(l, r.filter(o => `${o.a} ${o.b}` !== e.k));
+  }
   for (const [l, r] of ways) for (const o of r) { const k = `${o.a} ${o.b}`; (sides.get(k) || sides.set(k, [[], [], []]).get(k))[side(l)].push(l); }
   // a line that another one of the cars runs into on the same side, that from Sarasota for those of Fort Myers, is no way of its own, unless they begin there too: only the outermost lines tell cars apart
   const outer = (own, o) => own.filter(l => !own.some(k => k !== l && next(k) === l) || l.nodes.some(q => q.p === (l.to ? o.a : o.b))), leads = (t, l, own) => { for (let n = 9; n-- && own.includes(t); t = next(t)) if (t === l) return true; };
@@ -50,5 +59,5 @@ export function lettered(net, web) {
     return { keys: all, to: all.every(k => on(k, 'end').includes(l.nodes.length - 1)) ? l.nodes.at(-1) : null };
   };
   const passing = l => { const keys = further(l).map(o => o.key), z = l.nodes.at(-1); return { keys, to: keys.every(k => marks.get(z)?.some(e => e.key === k && e.does === 'end')) ? z : null }; };
-  return { bus, theirs, aside, ends, parts, told, passing, names, holds, marks, still };
+  return { short, bus, theirs, aside, ends, parts, told, passing, names, holds, marks, still };
 }

@@ -86,7 +86,7 @@ export class Network {
     for (let i = m0; i < m; i++) { this.stn[i] = this.stn[from[i - m0]]; this.usual[i] = this.usual[from[i - m0]]; }
     this.breaks();
     // what is searched: the runs of the services. A printed table is only what a run was read from, unless it is a run by itself
-    this.services = (runs?.s || []).map(([t, way, own, tables, back = -1, meets = [], links = []], id) => ({ id, web: id, title: this.titles[t] || '', way, runs: own, tables, back: back < -1 ? -2 - back : back, mutual: back >= 0, turn: back < -1 ? -2 - back : back, links, meets })); this.drawings = new Map(runs?.w || []); this.pages = new Map((runs?.pages || []).map(([id, ...page]) => [id, page])); this.firsts = new Set(runs?.f || []); this.divide(runs?.p || []); this.legs = new Map(runs?.g || []); this.serviceOf = new Int32Array(n).fill(-1);
+    this.services = (runs?.s || []).map(([t, way, own, tables, back = -1, meets = [], links = []], id) => ({ id, web: id, title: this.titles[t] || '', way, runs: own, tables, back: back < -1 ? -2 - back : back, mutual: back >= 0, turn: back < -1 ? -2 - back : back, links, meets })); this.drawings = new Map(runs?.w || []); this.pages = new Map((runs?.pages || []).map(([id, ...page]) => [id, page])); this.firsts = new Set(runs?.f || []); this.divide(runs?.p || [], runs?.b); this.legs = new Map(runs?.g || []); this.serviceOf = new Int32Array(n).fill(-1);
     this.services.forEach((v, k) => { for (const x of v.tables) this.serviceOf[x] = k; }); this.services.forEach((v, k) => { for (const x of v.runs) this.serviceOf[x] = k; });
     this.isRun = new Uint8Array(n).fill(this.services.length ? 0 : 1); for (const v of this.services) for (const x of v.runs) this.isRun[x] = 1;
     // a place can be boarded at the latest of its consecutive lines (arrive / leave, or two stations), unless the trip ends there
@@ -140,7 +140,8 @@ export class Network {
    * drawings are of one trip: a service. Of the others p says whose each stretch is, and which trips have their own there: the first is the service itself, and the others look like one, with its runs. web: the service whose drawing it is, part: the lane and
    * the first and last hop of its main line, turn: the trip that comes back. all: by their numbers; trips: all of them, each a page.
    */
-  divide(p) {
+  divide(p, met = []) {
+    this.met = new Map(met);
     this.all = this.services.slice(); this.whose = new Map(); for (const [web, hops, own] of p) { this.whose.set(web, hops); for (const [id, title, way, turn, tables, ...part] of own) this.all[id] = Object.assign(id === web ? this.services[web] : { ...this.services[web], links: [] }, { id, web, title: this.titles[title] || '', way, turn, tables, part }); } this.trips = this.all.filter(Boolean);
   }
   /** The trip that comes back, or null. */
@@ -290,6 +291,20 @@ export class Network {
   diagram(v) {
     const page = !v.drawing && this.pages.get(v.id); if (!page) return v.drawing ??= this.sheet(v); const [raw, hops, stem] = page, web = this.drawn(raw, v, web => web.stem = stem.flatMap(([a, z]) => web.nodes.slice(a, z + 1))); v.drawing = web;
     return this.shared(web, (i, h) => { const o = hops.find(([l, a, z]) => l === i && h >= a && h <= z); return o ? this.all[o[3]] : v; });
+  }
+  /**
+   * The drawing for the page of a trip. That of a bus has the trains it meets as well, each only as the one trip that it is, from the town where they meet on, or as far as that: met, { bus: [[train, the town, whether the bus leaves from it]] }, which share_runs.mjs
+   * has found out: those on whose page the bus is.
+   */
+  shown(v) {
+    const l = (this.met.get(v.id) || []).map(([id, p, out]) => ({ t: this.all[id], p, out })).filter(o => o.t), base = this.diagram(v); if (!l.length || v.shown) return v.shown ??= base;
+    const copy = new Map(base.nodes.map(q => [q, { ...q }])), lanes = base.lanes.map(l => ({ ...l, nodes: l.nodes.map(q => copy.get(q)) })); base.lanes.forEach((l, i) => { for (const q of lanes[i].nodes) q.lane = lanes[i]; lanes[i].from = copy.get(l.from) || null; lanes[i].to = copy.get(l.to) || null; });
+    const stem = base.stem.map(q => copy.get(q)); for (const { t, p, out } of l) {
+      const q = stem.find(q => q.p === p), s = this.mine(t).find(l => l.nodes.some(k => k.p === p))?.nodes, i = s ? s.findIndex(k => k.p === p) : -1, part = i < 0 ? [] : out ? s.slice(0, i + 1) : s.slice(i); if (!q || part.length < 2) continue;
+      const at = part[out ? part.length - 1 : 0], off = out ? DAY * Math.floor((q.v + 15 - at.u) / DAY) : DAY * Math.ceil((q.u - 15 - at.v) / DAY), lane = { from: out ? null : q, to: out ? q : null, beyond: true, cars: false, train: t, days: '', nodes: [] };
+      lane.nodes = part.map((k, j) => ({ ...k, lane, by: '', coach: null, arr: k.arr + off, dep: k.dep + off, u: k.u + off, v: k.v + off, ...(!j && { op: k.firm }) })); lane.whose = [null, ...lane.nodes.map(() => t)].slice(0, strip(lane).length); lane.others = [{ a: 1, z: strip(lane).length - 1, v: t }]; lanes.push(lane);
+    }
+    return v.shown = this.waysIn({ ...base, at: undefined, stem, lanes, nodes: lanes.flatMap(l => l.nodes) });
   }
   /** Finds the ways through a drawing: each lane from the start of the main line, or of its own, to an end. */
   waysIn(web) {

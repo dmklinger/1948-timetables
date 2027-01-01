@@ -1,0 +1,4 @@
+import fs from 'fs'; const root = new URL('../', import.meta.url), { Network } = await import(new URL('docs/network.js', root)), D = f => JSON.parse(fs.readFileSync(new URL((process.env.DATA || 'docs/data') + '/' + f + '.json', root), 'utf8')), n = new Network(D('places'), D('network'), D('runs')), m = new Map();
+for (const v of n.trips) if (v.title && n.isTrain(v.runs[0])) for (const l of n.diagram(v).lanes) for (const q of [...l.nodes, l]) if (q.by && q.by !== 'bus') { const k = q.by + ' ' + n.ownerOf(v).slice(0, 22); (m.get(k) || m.set(k, new Set()).get(k)).add(n.address(v)); }
+for (const [k, s] of m) console.log(k, s.size, [...s].slice(0, 4).join(' ')); 
+for (const a of ['erie-limited', 'cascade', 'san-francisco-overland']) { const v = n.find(a); if (v) console.log(a, n.diagram(v).lanes.map(l => l.nodes.filter((_, i, a) => i < 2 || i > a.length - 3).map(q => n.stopName(q.c) + (q.by ? ' [' + q.by + ']' : '')).join(', ')).slice(0, 3)); }

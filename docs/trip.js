@@ -12,8 +12,8 @@ function sources(x, l = net.tablesOf(x)) {
 
 /** One way of a train: what it is, where else it stands, and its drawing. top: the company that stands at the top of the page already. */
 function section(v, head, top) {
-  const web = net.diagram(v), x = v.runs[0], [a, b] = [0, -1].map(i => proper(web).at(i)), way = net.wayOf(v), took = a && b && a.p >= 0 && b.p >= 0 ? elapsed(a)(b) : 0, firm = net.ownerOf(v), facts = [way && way + 'bound', firm !== top && companyFull(firm), took > 0 && span(took), esc(limits(net.dayName(x)))].filter(Boolean).join(', ');
-  return `<section class="consist">${head}<p class="sub">${numbered(x, '')} ${facts}</p>${[kindNote(x), net.guess(x), net.worded(x), net.shiftedBy(x)].filter(Boolean).map(w => `<p class="flag">${esc(w)}</p>`).join('')}<div class="acts">${sources(x, v.tables.length ? v.tables : undefined)}</div>${canvas(web)}</section>`;
+  const web = net.shown(v), x = v.runs[0], [a, b] = [0, -1].map(i => proper(web).at(i)), way = net.wayOf(v), took = a && b && a.p >= 0 && b.p >= 0 ? elapsed(a)(b) : 0, firm = net.ownerOf(v), facts = [way && way + 'bound', firm !== top && companyFull(firm), took > 0 && span(took), esc(limits(net.dayName(x)))].filter(Boolean).join(', ');
+  return `<section class="consist">${head}<p class="sub">${numbered(x, '')} ${facts}</p>${[kindNote(x), net.guess(x), net.worded(x), net.misprint(x), net.shiftedBy(x)].filter(Boolean).map(w => `<p class="flag">${esc(w)}</p>`).join('')}<div class="acts">${sources(x, v.tables.length ? v.tables : undefined)}</div>${canvas(web)}</section>`;
 }
 const route = v => { const h = net.headOf(v); return `${clock(h.dep)}, ${esc(net.stopName(h.first))} to ${esc(net.stopName(h.last))}`; }, full = v => { const n = runName(v); return `${n ? `${esc(n)}: ` : ''}${route(v)}`; }, whose = v => `${numbered(v.runs[0], net.numberOf(v))}, ${company(net.ownerOf(v))}`;
 
