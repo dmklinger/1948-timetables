@@ -542,6 +542,26 @@ export class Assembly {
       if (apart.length) { const [{ back, part, p, j }] = apart; cars(root(o), back, part, p, s); cars(s, !back, (back ? l.slice(j) : l.slice(0, j + 1)).filter(k => this.known(k.c) && n.P[k.c] !== p), p, o); s.main = back ? this.behind(part, l.slice(j, j + 1)) : this.behind(l.slice(j, j + 1), part); continue; }
       s.same = o; o.title ||= s.title; for (const { back, part, p, j } of ends) out.push({ o, run: { calls: back ? this.behind(part, l.slice(j)) : this.behind(l.slice(0, j + 1), part), meet: { place: p, end: !back } } });
     }
+    // one that leaps: the Southern Pacific prints the Overland with Chicago 8:00 PM and then Ogden; what lies between is in the tables of the North Western and the Union Pacific, a train of the same name and number
+    // Nor is the Gold Coast by Denver, as the overview of the Southern Pacific has it with no other town between Chicago and Ogden: the line of its own tables goes by Cheyenne, and what comes from Denver is a part of it that meets it in Ogden
+    for (const o of list) if (o.title && !o.same) {
+      const l = main(o), no = nos(o), is = (k, q, most = 10) => this.known(k.c) && n.P[k.c] === n.P[q.c] && Math.abs(off(k.t, q.t)) <= most;
+      const fill = (i, j) => {
+        const [u, v] = [l[i], l[j]]; if (!this.known(u.c) || !this.known(v.c) || !(n.miles(n.P[u.c], n.P[v.c]) > 300)) return false; const between = l.slice(i + 1, j);
+        for (const s of list) {
+          const its = root(s) === root(o); if (s === o && !out.some(e => root(e.o) === o) || s !== o && its && !s.into && s !== root(o) || o.into && !its || !its && (between.length || root(s) !== s || s.title !== o.title || !(days(o) & days(s)) || ![...nos(s)].some(k => no.has(k)))) continue;
+          for (const t of s === o ? out.filter(e => root(e.o) === o) : its ? [s] : [s, ...list.filter(t => t !== s && root(t) === s)]) {
+            const m = t.run ? t.run.calls : full(t); let [a, b] = [m.findLastIndex(k => is(k, u)), m.findIndex(k => is(k, v))]; if (a < 0 && b > 0 && is(m[0], u, 60)) a = 0; if (b < 0 && a >= 0 && is(m.at(-1), v, 60)) b = m.length - 1;      // and the one table may have an end at another minute than the other
+            if (a < 0 || b < a + 4 + 3 * between.length || between.some(k => m.slice(a, b).some(q => n.P[q.c] === n.P[k.c])) || !its && (m.slice(0, a).some(k => this.known(k.c) && n.P[k.c] !== n.P[u.c]) || m.slice(b + 1).some(k => this.known(k.c) && n.P[k.c] !== n.P[v.c]))) continue;
+            const move = Math.round((u.t - m[a].t) / DAY) * DAY; if (Math.abs(m[b].t + move - v.t) > 60) continue; const way = m.slice(a + 1, b).map(k => ({ ...k, t: k.t + move }));
+            if (process.env.WHY) console.log('LEAP', o.title, [...no].join(), n.stopName(u.c), '>', n.stopName(v.c), between.length, '->', way.length, its ? 'its own' : '');
+            for (const c of between.length ? list : []) if (c.into?.o === o && between.some(k => n.P[k.c] === c.into.p)) { const q = between.findIndex(k => n.P[k.c] === c.into.p); main(c); if (c.into.back) { c.main = this.behind(c.main, l.slice(i + 1 + q, j + 1)); c.into.p = n.P[v.c]; } else { c.main = this.behind(l.slice(i, i + 2 + q), c.main); c.into.p = n.P[u.c]; } }
+            l.splice(i + 1, j - i - 1, ...way); if (!its) s.same = o; if (t.run && t.run.calls.every(k => l.some(q => n.P[q.c] === n.P[k.c] && Math.abs(off(q.t, k.t)) <= 10))) out.splice(out.indexOf(t), 1); return true;
+          }
+        }
+      };
+      for (let i = 0; i + 1 < l.length; i++) fill(i, i + 1) || i + 2 < l.length && n.miles(n.P[l[i].c], n.P[l[i + 1].c]) > 300 && n.miles(n.P[l[i + 1].c], n.P[l[i + 2].c]) > 300 && fill(i, i + 2);
+    }
     return out;
   }
   /**

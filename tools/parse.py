@@ -192,6 +192,37 @@ def between(trips,of):
             new.append(z)
     return new
 FERRY=re.compile(r"(?i)\bf(?:erry|'?ry)\b|\bchambers st")
+def relay(trips,rows):
+    """A table of one train whose column is a list of journeys between two lines each: 'lv Chicago, ar Omaha | lv St. Louis, ar Omaha | lv Omaha, ar Ogden | lv Kansas City (No. 37), ar Ogden | lv Ogden, ar San Francisco', the Gold Coast of the Southern
+    Pacific. The train is the chain from the first journey on, each going on where the one before came in; the others bring its cars, and are trains of their own, with the number that stands beside the town"""
+    if not trips or len({x['number'] for x in trips})!=1 or len({x['column'] for x in trips})!=1 or any(x.get('mode') or x.get('meets') for x in trips): return
+    B=[[]]
+    for r in rows:
+        if r['type']=='stop': B[-1].append(r)
+        elif r['type']=='rule': B.append([])
+    B=[b for b in B if b]; at={q['line']:q for x in trips for s in x['segments'] for q in s}; times=lambda r:[z for z in r['cells'] if z['t']=='time']
+    if len(B)<3 or not all(len(b)>1 and b[0]['stop'].get('at')=='lv' and b[-1]['stop'].get('at')=='ar' and all(len(times(r))==1 and r['line'] in at for r in b) for b in B): return
+    a,z=(lambda b:plain_town(b[0]['stop']['name'])),(lambda b:plain_town(b[-1]['stop']['name'])); left=list(B)
+    def chain():
+        l=[left.pop(0)]
+        while len(n:=[b for b in left if a(b)==z(l[-1])])==1: left.remove(n[0]); l.append(n[0])      # where more than one goes on from a town, as from Ogden to Denver and to Omaha, no one can tell here which is the train itself
+        return l
+    up=next((i for i,b in enumerate(B) if i and a(b)!=z(B[i-1])),None)
+    if up is None: return
+    main=chain(); own=[main]
+    while left: own.append(chain())
+    head=trips[0]; out=[]
+    for l in own:
+        calls=[at[r['line']] for b in l for r in b]; off=0; prev=None
+        for q in calls:
+            v=int(q['time'][:2])*60+int(q['time'][3:]); off+=prev is not None and v<prev; prev=v; q.pop('day_offset',None)
+            if off: q['day_offset']=off
+        x={k:v for k,v in head.items() if k!='branch'}; x['segments']=[calls]; x['at']=dict(head['at'],lines=[calls[0]['line'],calls[-1]['line']])
+        if l is not main:
+            m=re.search(r'\bNo\. (\d+)',calls[0]['stop']); x['number']=m[1] if m else None; x['branch']=0
+            for k in('train_name','about'): x.pop(k,None)
+        out.append(x)
+    trips[:]=out
 def to_the_train(trips,stops):
     """Rockefeller Center 8:30, 8th Avenue 8:35 and 8:37: a coach whose stops all lie in one town is printed without its other end, for that is the train in whose column it stands. It gets the town that the words over it name ("direct to trainside, Jersey City"), or else the first town of the train after it, or the last one before it, with the time printed there ('joint'), if that is within an hour and a half, or three hours where one sleeps in the train before it leaves. Never the ferry: the coach is the other way to the train.
     Fort Meade, arrive 7:45, leave 6:30: that is a coach that comes and another that goes, each with its one time."""
@@ -522,7 +553,7 @@ def table(P,t,i,far):
     if (said:=in_title(t['title'])):      # 'Week-days, except Holidays. Bus Service.' stands over the whole table
         for x in trips:
             if x['days'] is None: x['days']=said; x['days_from']='title'
-    to_the_train(trips,[r['stop']['name'] for r in rows if r['type']=='stop']); trips+=between(trips,of)
+    relay(trips,rows); to_the_train(trips,[r['stop']['name'] for r in rows if r['type']=='stop']); trips+=between(trips,of)
     return base|dict(stops=list(dict.fromkeys(r['stop']['name'] for r in rows if r['type']=='stop')),trips=trips)
 def across(t,means,of):
     """one trip per line, the towns on top. 'Trip' counts the lines and is no number of a train; 'Trip No.' is one.
