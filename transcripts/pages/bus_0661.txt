@@ -1,0 +1,267 @@
+format: 2
+page: bus_0661
+printed: 657
+kind: timetable
+company: Intermountain Transportation Company
+text: Tables 6313-6318
+
+[signs]
+Dly = Daily.
+ExS = Daily except Sundays.
+Sun = Sundays only.
+# = Rest stop.
+‖ = Lunch stop.
+† = Daily except Sundays.
+§ = Sundays only.
+f = Flag stop.
+C = Customs stop.
+* = Intrastate passengers only.
+X = No local passenger service.
+T = Overnight stop.
+🌢 = Service temporarily suspended.
+▲ = Agency stations to which baggage may be checked.
+(1) = Burlington Trailways.
+(2) = Saskatchewan Transportation Company.
+(3) = Interstate Transportation Company.
+(4) = Triangle Transportation Co.
+(5) = Salmon River Stages.
+(6) = Western Canadian Greyhound Lines, Ltd.
+(7) = Alberta-Montana Bus Lines.
+(8) = Overland Greyhound Lines.
+(9) = Pacific Greyhound Lines.
+(10) = Northwest Greyhound Lines.
+(12) = Santa Fe Trailways.
+(13) = NG, Northland Greyhound Lines.
+(14) = Central Greyhound Lines.
+(15) = Jefferson Transportation Company.
+(16) = Pennsylvania Greyhound Lines.
+(17) = New England Greyhound Lines.
+(18) = North Coast Transportation Co.
+(19) = Hot Springs Transportation Co.
+
+[note] EXPLANATION OF REFERENCE MARKS. (CT) Central Time. (MT) Mountain Time. (PT) Pacific Time. (ET) Eastern Time. Leaving time is given at all stations unless otherwise stated. Where double time is given, one is arriving time and the other leaving time. Where time is given on both sides of the station READ DOWN ON THE LEFT AND UP ON THE RIGHT. Time shown in light face figures denotes A.M. time and time shown in bold face figures denotes P.M. time.
+
+[table 6313] Chicago-Minneapolis-Bismarck-Duluth-Grand Forks-Minot-Williston-Regina-Wolf Point-Glasgow-Havre-Great Falls-Shelby-Glacier Park-Kalispell-Bonners Ferry-Spokane-Seattle-Portland, Etc.
+at: 0.035 0.06 0.49 0.815
+date: 1948-05-01
+clock: Central at Williston; Mountain in Montana; Pacific from State Line west
+cols: - - - - | - - - -
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM AM | ^ READ DOWN READ UP | PM PM AM AM
+130p . . 115 | lv Williston, N.D. (CT) {▲} ar | 725p . . 610
+112p . . 1257 | Bainville, Mont. {▲} | 543p . . 428
+#135p . . #120 | ar Culbertson {▲} lv | 520p . . 405
+140p . . 125 | lv Culbertson {▲} ar | #515p . . 405
+f . . f | Brockton {▲} | f . . f
+230p . . 215 | Poplar {▲} | 425p . . 315
+#300p . . #245 | ar Wolf Point, Mont. {▲} lv | 355p . . 245
+---
+1115 . . ↓ | lv Plentywood, Mont. ar | ↑ . . 1035
+1135 . . ↓ | Archer | ↑ . . 1015
+1147 . . ↓ | Redstone | ↑ . . 1003
+f . . ↓ | Navajo Jct. | ↑ . . f
+f . . ↓ | Flaxville | ↑ . . f
+#1215p . . ↓ | ar Whitetail {C} lv | ↑ . . 935
+1220p . . ↓ | lv Whitetail, Mont. {▲} {C} ar | ↑ . . #925
+1235p . . ↓ | Flaxville {▲} | ↑ . . 910
+f . . ↓ | Madoc | ↑ . . f
+#1255p . . ↓ | ar Scobey {▲} lv | ↑ . . 850
+120p . . ↓ | lv Scobey {▲} ar | ↑ . . #830
+#250p . . ↓ | ar Wolf Point {▲} lv | ↑ . . 700
+---
+305p . . 250 | lv Wolf Point {▲} ar | #345p . . #240
+f . . f | Oswego | f . . f
+f . . f | Frazer | f . . f
+358p . . 343 | Nashua {▲} | 255p . . 150
+‖420p . . #405 | ar Glasgow {▲} lv | 230p . . 125
+450p . . 410 | lv Glasgow {▲} ar | ‖200p . . #120
+f . . f | Hinsdale {▲} | f . . f
+555p . . 515 | Saco {▲} | 100p . . 1215
+#640p . . #600 | ar Malta {▲} lv | 1215p . . 1135p
+645p . . 605 | lv Malta {▲} ar | #1210p . . #1130p
+710p . . f | Dodson {▲} | f . . f
+755p . . 712 | Harlem {▲} | 1103 . . 1026p
+813p . . 728 | Zurich {▲} | 1045 . . 1010p
+825p . . 740 | Chinook {▲} | 1030 . . 955p
+f . . f | Lohman | f . . f
+f . . f | Toledo | f . . f
+#855p . . #810 | ar Havre {▲} lv | 1000 . . 925p
+---
+920p . . 1045 | lv Havre {▲} ar | #935 . . #850p
+f . . f | Laredo | f . . f
+956p . . 1121 | Box Elder {▲} | 859 . . 814p
+1010p . . 1135 | Big Sandy {▲} | 845 . . 800p
+1050p . . 1215p | Loma {▲} | 805 . . 720p
+#1105p . . #1235p | ar Fort Benton {▲} lv | 750 . . 705p
+1110p . . 1240p | lv Fort Benton {▲} ar | #745 . . #700p
+1130p . . 100p | Carter {▲} | 725 . . 640p
+1210 . . 140p | ar Great Falls {▲} lv | 645 . . 600p
+---
+. . . 840 | lv Havre {▲} ar | . . . 910p
+. . . f | Fresno | . . . f
+. . . f | Kremlin | . . . f
+. . . 924 | Gildford | . . . 827p
+. . . 932 | Hingham | . . . 819p
+. . . 940 | Rudyard | . . . 811p
+. . . 948 | Inverness | . . . 803p
+. . . 954 | Joplin {▲} | . . . 757p
+. . . #1010 | ar Chester {▲} lv | . . . 745p
+. . . 1015 | lv Chester {▲} ar | . . . #740p
+. . . f | Tiber | . . . f
+. . . f | Lothair | . . . f
+. . . f | Galata | . . . f
+. . . f | Devon | . . . f
+. . . f | Dunkirk | . . . f
+. . . #1110 | ar Shelby, Mont. {▲} lv | . . . 645p
+---
+. . . 105p | lv Shelby, Mont. {▲} ar | . . . 325p
+. . . 430p | ar Lethbridge, Alta. {(7)} lv | . . . 1201p
+. . . 920p | ar Calgary, Alta. {(6)} lv | . . . 730
+. . . 610 | ar Edmonton, Alta. {(6)} lv | . . . 1201
+---
+600p 215p 1045 830 | lv Great Falls, Mont. {▲} ar | 925 145p 600p 915p
+815p 435p 100p 1050 | ar Shelby, Mont. {▲} lv | 705 1130 340p 655p
+---
+. 445p . 1115 | lv Shelby {▲} ar | . 1110 . ‖625p
+. f . f | Ethridge | . f . f
+. 520p . ‖1150 | ar Cut Bank {▲} lv | . 1035 . 550p
+. 520p . 1215p | lv Cut Bank {▲} ar | . 1035 . 550p
+. f . f | Blackfoot | . f . f
+. 610p . 105p | Browning {▲} | . 945 . 505p
+. ‖635p . #130p | ar Glacier Park {▲} {East Entrance} lv | . 920 . 440p
+. 700p . 135p | lv Glacier Park {▲} {East Entrance} ar | . #915 . #435p
+. #835p . #310p | ar Belton {▲} {West Entrance to Glacier National Park} lv | . 740 . 300p
+. 840p . 315p | lv Belton {▲} {West Entrance to Glacier National Park} ar | . #735 . #255p
+. 852p . 327p | Coram {▲} | . 723 . 243p
+. 855p . 330p | Martin City {▲} | . 720 . 240p
+. 910p . 345p | Columbia Falls {▲} | . 705 . 225p
+. 945p . #420p | ar Kalispell {▲} lv | . 630 . 155p
+---
+. . . 505p | lv Kalispell {▲} ar | . . . #1115
+. . . f | Kila Junction | . . . f
+. . . f | Marion Junction | . . . f
+. . . #600p | ar Boisvert Camp lv | . . . 1020
+. . . 605p | lv Boisvert Camp ar | . . . #1015
+. . . #725p | ar Libby {▲} lv | . . . 855
+. . . 730p | lv Libby {▲} ar | . . . #850
+. . . 800p | Troy, Mont. (MT) {▲} | . . . 820
+. . . 740p | State Line, Ida.-Mont. (PT) | . . . 640
+. . . f | Moyie Springs, Ida. | . . . f
+. . . 815p | ar Bonners Ferry, Ida. (PT) {▲} lv | . . . 605
+[note] Note: For connections at Williston, N. D. to & from Chicago, Minneapolis, Bismarck, Duluth, Grand Forks and Minot and at Bonners Ferry, Ida. to and from Eastport, Spokane, Seattle and Portland, see timetable No. 6314.
+
+[table 6314] Butte-Anaconda-Deer Lodge
+at: 0.49 0.095 0.955 0.20
+date: 1948-05-01
+clock: Mountain
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM AM AM | ^ READ DOWN READ UP | AM PM PM
+500p 1140 800 | lv Butte, Mont. (MT) {▲} ar | 1130 440p 945p
+545p 1220p 840 | ar Anaconda {▲} lv | 1045 400p 900p
+630p 145p 845 | lv Anaconda {▲} ar | 1040 340p 830p
+647p 202p 902 | Warm Springs | 1023 323p 813p
+658p 213p 913 | Galen {▲} | 1012 312p 802p
+707p 222p 922 | Race Track {▲} | 1003 303p 753p
+725p 240p 940 | ar Deer Lodge {▲} (MT) lv | 945 245p 735p
+
+[table 6315] Plentywood-Culbertson-Glendive
+at: 0.49 0.20 0.675 0.44
+date: 1948-05-01
+company: Neville Transit Company
+cols: - | -
+days: Dly | Dly
+PM | ^ DN UP | AM
+500p | lv Plentywood {▲} ar | 800
+512p | Antelope | 745
+522p | Reserve Jct. | 738
+534p | Medicine Lake | 728
+543p | Homestead Jct. | 720
+552p | Froid | 713
+‡615p | ar Culbertson {▲} lv | 650
+640p | lv Culbertson {▲} ar | #615
+710p | Sioux Pass | 540
+715p | Fairview Jct. | 535
+#735p | ar Sidney lv | 520
+740p | lv Sidney ar | #515
+755p | Crane | 500
+810p | Savage | 445
+840p | Intake | 425
+900p | ar Glendive, Mont. {▲} lv | 400
+[signs]
+‡ = See table No. 6310 for connections from Culbertson to points East and points west via Havre and Bonners Ferry, Ida.
+
+[table 6316] Missoula-Hamilton-Salmon-Mackay-Blackfoot-Pocatello
+at: 0.675 0.20 0.955 0.445
+date: 1947-12-01
+clock: Mountain
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM PM | ^ DOWN UP | AM PM
+915p 1201p | lv Missoula, Mont. {▲} ar | 1005 645p
+935p 1220p | Lolo | 945 625p
+f f | Carlton | f f
+950p 1235p | Florence | 930 610p
+1005p 1250p | Stevensville {▲} | 915 555p
+1020p 105p | Victor {▲} | 900 540p
+f f | Woodside | f f
+1035p 120p | Corvallis {▲} | 845 525p
+#1045p #130p | ar Hamilton {▲} lv | 835 515p
+1050p 135p | lv Hamilton {▲} ar | #830 #510p
+1115p 200p | ar Darby {▲} lv | 805 445p
+1115p . | lv Darby {▲} ar | 805 .
+f . | Conner | f .
+f . | Sula, Mont. | f .
+f . | Gibbonsville, Idaho | f .
+135 . | ar Salmon, Ida. {▲} lv | 545 .
+---
+800 . | lv Salmon, Ida. {▲} {(5)} ar | 340p .
+1130 . | Mackay | 1220p .
+230p . | Blackfoot | 900 .
+330p . | ar Pocatello, Ida. {▲} {(5)} lv | 815 .
+
+[table 6317] Plains-Hot Springs-Elmo-Kalispell
+at: 0.49 0.46 0.755 0.65
+date: 1948-05-01
+company: Hot Springs Transportation Service
+text: Intrastate only
+cols: - - - | - - -
+days: Sun ExS Dly | Dly ExS Sun
+PM AM AM | ^ DOWN UP | PM PM PM
+§500p 1000 1130 | lv Hot Springs {▲} ar | 205p 730p §730p
+§510p 1015 1145 | Lone Pine | 150p 715p §720p
+§520p 1030 1201p | Niarada | 135p 700p §710p
+§600p 1100 1230p | ar Elmo lv | 105p 630p §630p
+---
+. 1100 . | lv Elmo | . 615p .
+. 1109 . | Dayton | . 605p .
+. 1118 . | Rollins | . 557p .
+. f . | Stoner | . f .
+. 1142 . | Somers | . 533p .
+. 1201p . | ar Kalispell {▲} lv | . 515p .
+[signs]
+§ = Indicates Sunday service only.
+
+[table 6318] Thompson Falls-Plains-Missoula
+at: 0.755 0.46 0.955 0.65
+date: 1948-05-01
+company: Clark's Fork Valley Lines, Inc.
+clock: Mountain
+text: Intrastate Operation
+cols: - | -
+days: Dly | Dly
+AM | ^ DN UP | PM
+730 | lv Thompson Falls ar | 730p
+744 | Eddy | 711p
+805 | Plains | 650p
+820 | Paradise | 635p
+843 | Perma | 612p
+900 | McDonald | 600p
+912 | Dixon | 548p
+924 | Ravalli {X} | 536p
+942 | Arlee {▲} | 518p
+1001 | Evaro | 459p
+1015 | Junction | 445p
+1030 | ar Missoula {X} lv | 430p
+[signs]
+X = No local passenger service.

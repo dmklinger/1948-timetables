@@ -1,0 +1,259 @@
+format: 2
+page: bus_0660
+printed: 656
+kind: timetable
+company: Intermountain Transportation Company
+text: Tables 6308-6312
+
+[signs]
+▲ = Agency stations to which baggage may be checked (explained on page 657)
+# = Rest stop (explained on page 657)
+‖ = Lunch stop (explained on page 657)
+§ = Sundays only (explained on page 657)
+C = Customs stop (explained on page 657)
+f = Flag stop (explained on page 657)
+(6) = Western Canadian Greyhound Lines, Ltd. (explained on page 657)
+(7) = Alberta-Montana Bus Lines (explained on page 657)
+(8) = Overland Greyhound Lines (explained on page 657)
+(9) = Pacific Greyhound Lines (explained on page 657)
+(12) = Santa Fe Trailways (explained on page 657)
+(19) = Hot Springs Transportation Co. (explained on page 657)
+IMT = column heading, Intermountain Transportation (not explained in words)
+NG = Northland Greyhound Lines (explained on page 657)
+
+[note] General Offices 7-19 Main St., Anaconda, Montana
+
+[table 6308] Edmonton-Calgary-Shelby-Great Falls-Butte-Idaho Falls-Salt Lake City-San Francisco-Los Angeles-Phoenix-Chicago
+at: 0.035 0.09 0.52 0.815
+date: 1948-05-01
+clock: Mountain; Pacific from Las Vegas and Reno; Central from Omaha
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+IMT . NG IMT NG | ^ | IMT NG . IMT NG
+PM AM AM AM AM | ^ READ DOWN READ UP | AM AM AM PM PM
+345p . 1201 730 1201 | lv Edmonton, Alta. (MT) {(6)} ar | 225p 610 . 1030p 740p
+945p . 600 130p 600 | ar Calgary, Alta. {(6)} lv | 815 1215 . 430p 140p
+1145p . 730 240p 800 | lv Calgary, Alta. {(6)} ar | 630 920p . 215p 1159
+945 . 1150 720p 105p | ar Lethbridge, Alta. {(6)} lv | 150 445p . 945 730
+---
+. . 1201p . 515p | lv Lethbridge, Alta. {(7)} ar | . 430p . 930 .
+. . 200p . 715p | ar Coutts, Alta. {(7)} {C} lv | . 230p . 730 .
+. . 200p . 715p | ar Sweet Grass, Mont. {(7)} {C} ar | . 230p . 730 .
+---
+. . 230p . 600 | lv Sweet Grass, Mont. {▲} {C} ar | . 200p . 920p .
+. . 245p . 615 | Sunburst, Mont. {▲} | . 145p . 905p .
+. . f . f | Four Corners | . f . f .
+. . #325p . #655 | ar Shelby {▲} lv | . 105p . 820p .
+---
+. . 645p . ↓ | lv Shelby, Mont. (MT) {▲} ar | . #1110 . ↑ .
+. . 610 . ↓ | ar Williston, N.D. (CT) {▲} lv | . 1115 . ↑ .
+---
+155p . . 630 ↓ | lv Kalispell, Mont. {▲} ar | 420p . . ↑ 945p
+#625p . . #1110 ↓ | ar Shelby {▲} lv | 1115 . . ↑ 445p
+---
+655p . 340p 1130 705 | lv Shelby {▲} ar | #1050 #100p . #815p #435p
+735p . 420p 1210p 745 | Conrad {▲} | 1010 1225p . 740p 355p
+755p . 440p 1230p 805 | Brady | 950 1205p . 720p 335p
+820p . 505p 1255p 830 | Dutton {▲} | 925 1140 . 655p 310p
+f . f f f | Power Junction | f f . f f
+f . f f f | Vaughn Junction | f f . f f
+915p . 600p 145p #925 | ar Great Falls {▲} lv | 830 1045 . 600p 215p
+---
+1250 . 640p 215p 945 | lv Great Falls (Int. Depot) {▲} ar | 550 1040 . 450p 1115p
+1250 . 630p 225p 940 | lv Great Falls, N.G.L. Depot {▲} ar | 600 1030 . 500p 1105p
+f . f f f | Ulm | f f . f f
+130 . 725p 310p 1030 | Cascade {▲} | 505 950 . 410p 1020p
+f . f f f | Craig Junction | f f . f f
+220 . #820p #405p #1125 | Wolf Creek {▲} | 410 905 . 320p 925p
+220 . 825p 410p 1130 | Wolf Creek {▲} | 410 #900 . #315p #920p
+f . f f f | Sieben | f f . f f
+#310 . #915p #500p #1220p | ar Helena {▲} lv | 320 810 . 225p 830p
+---
+. . . . . | lv Helena {▲} ar | . . . . .
+. . . . . | ar Missoula {▲} lv | . . . . .
+---
+325 1000 930p 515p 100p | lv Helena {▲} ar | #305 #800 950 #210p #815p
+f f f f f | Clancy Road | f f f f f
+346 1025 955p 536p 125p | Alhambra | 240 740 925 145p 750p
+354 1033 1003p 544p 133p | Jefferson City | 232 732 917 137p 742p
+419 1058 1028p 609p 158p | Boulder {▲} | 207 710 855 112p 717p
+436 1115 1045p 626p 215p | Basin {▲} | 150 655 840 1255p 700p
+f f f f f | Elk Park | f f f f f
+520 1201p 1130p 710p 300p | ar Butte (N.G.L. Depot) {▲} lv | 105 615 800 1210p 605p
+530 1210p 1140p 720p 310p | ar Butte (Int. Depot) {▲} lv | 1255 605 750 1201p 615p
+---
+. . 445p 1145 700 | lv Kalispell {▲} ar | . 145p . 700p 1150p
+. . 835p 335p 1045 | lv Missoula {▲} ar | . 1005 . 310p 805p
+. . 1210 710p 220p | ar Butte {▲} lv | . 630 . 1140 430p
+---
+755 . 1250 745p 325p | lv Butte {▲} ar | 1030p 540 . 1120 245p
+f . f f f | Nissler | f f . f f
+833 . 126 821p 403p | Divide | 952p 507 . 1042 207p
+848 . 141 836p 418p | Melrose {▲} | 937p 452 . 1027 152p
+f . f f f | Glen | f f . f f
+#930 . #220 #915p #500p | ar Dillon {▲} lv | 855p 410 . 945 110p
+935 . 225 920p 505p | lv Dillon {▲} ar | #850p #405 . #940 #105p
+f . f f f | Barrett's | f f . f f
+1008 . 258 953p 538p | Armstead {▲} | 815p 335 . 905 1230p
+f . f f f | Dell | f f . f f
+‖1043 . #333 #1028p ‖613p | ar Lima {▲} lv | 740p 305 . 830 1155
+1105 . 340 1033p 635p | lv Lima {▲} ar | ‖710p #255 . #825 ‖1125
+1130 . 405 1055p 700p | Monida, Montana | 645p 230 . 800 1100
+f . f f f | Humphrey, Idaho | f f . f f
+f . f f f | Beaver | f f . f f
+1154 . 429 1119p 724p | Spencer {▲} | 621p 206 . 736 1036
+1218p . 453 1143p 748p | Dubois {▲} | 557p 142 . 712 1012
+f . f f f | Camas | f f . f f
+1244p . 519 1219 814p | Hamer | 531p 116 . 646 946
+105p . 540 1230 835p | Roberts {▲} | 510p 1255 . 625 925
+130p . 605 1255 900p | ar Idaho Falls {▲} lv | 445p 1230 . 600 900
+---
+200p . 630 115 920p | lv Idaho Falls {▲} {(8)} ar | 430p 1210 . 530 835
+330p . ‖800 245 1050p | ar Pocatello {▲} lv | 300p 1040p . 400 700
+---
+530p . 1030 . 1159p | lv Pocatello {▲} {(8)} ar | 245p 1030p . . 805
+1255 . 605p . 814 | ar Boise {▲} lv | 715 300p . . 1240
+---
+400p . 845 300 1115p | lv Pocatello {▲} {(8)} ar | 230p 1015p . 340 620
+845p . 1242p 655 325 | ar Ogden {▲} lv | 1010 620p . 1140p 210
+1000p . 200p 825 440 | ar Salt Lake City, Utah {▲} {(8)} lv | 900 500p . 1030p 100
+---
+1050p . 135p 805 335 | lv Ogden, Utah {▲} {(8)} ar | 730 620p . 855p 1245
+1120 . 150 830p 435p | ar Cheyenne, Wyo. {▲} {(8)} lv | 715p 545 . 800 1140
+245p . 515 1155p 755p | ar Denver, Colo. (MT) {▲} {(8)} lv | 300p 1030p . 400 800
+315 . 445p 1135 725 | ar Omaha, Neb. (CT) {▲} {(8)} lv | 600 515p . 515p 1000p
+830p . 925 410 1225 | ar Chicago, Ill. {▲} {(8)} lv | 1230p 1230 . 1230 500
+---
+130 . 530p 930 600 | lv Salt Lake City, Utah {▲} {(8)} ar | 830 440p . 950p 950p
+1231p . 415 852p 500p | ar Las Vegas, Nev. (PT) {▲} {(8)} lv | 750p 251 . 800 800
+933p . 1252p 445 115 | ar Los Angeles, Calif. {▲} {(8)} lv | 1030 600p . 1130p 1130p
+232 . 547p 932 632 | ar San Diego, Calif. {▲} {(9)} lv | 530 130p . 630p 630p
+---
+215 . 530p 935 730 | lv Salt Lake City, Utah {▲} {(9)} ar | 615 415p . 850p 1203
+158p . 437 942p 703p | ar Reno, Nev. (PT) {▲} {(9)} lv | 442p 215 . 703 1028
+830p . 1100 340 125 | ar Sacramento, Calif. {▲} {(9)} lv | 1220p 1015p . 245 605
+1215 . 210p 710 450 | ar San Francisco, Calif. {▲} {(9)} lv | 845 630p . 1110p 230
+---
+1140p . 410p . . | lv Salt Lake City, Utah {▲} {(12)} ar | . 233p . 934p .
+150p . 615 . . | ar Flagstaff, Ariz. {▲} {(12)} lv | . 1205 . 645 .
+815p . 100p . . | ar Phoenix, Ariz. {▲} {(12)} lv | . 445p . 1201 .
+[note] MISPRINT? No. NG read up (last column): Great Falls departure 2 15 and the times above it (3 10 to 4 35 Shelby, 4 45, 9 45) are printed bold, although they follow 11 15 P M at Great Falls and should be A M.
+[note] No. NG read up (last column): Butte N.G.L. Depot 6 05 is printed above Int. Depot 6 15, so the time goes back; other columns print the two depots the other way round in time.
+
+[table 6311] Kalispell-Missoula-Anaconda-Butte
+at: 0.525 0.105 0.965 0.60
+date: 1948-05-01
+clock: Mountain
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+PM PM AM AM AM | ^ READ DOWN READ UP | PM PM PM PM PM
+445p 430p 1145 700 645 | lv Kalispell, Mont. {▲} ar | 1201p 145p 700p 815p 1150p
+459p - 1159 714 - | Somers {▲} | - 132p 647p - 1137p
+f - f f - | Stoner | - f f - f
+523p - 1223p 738 - | Rollins | - 108p 623p - 1113p
+532p - 1232p 747 - | Dayton | - 1259p 614p - 1104p
+540p - 1240p 755 - | ar Elmo lv | - 1250p 605p - 1055p
+---
+630p - 105p . - | lv Elmo {(19)} ar | - 1230p §600p - .
+730p - 205p . - | ar Hot Springs {(19)} | - 1130 §500p - .
+---
+540p - 1240p 755 - | lv Elmo | - 1250p 605p - 1055p
+548p - 1248p 803 - | Big Arm | - 1244p 559p - 1049p
+---
+- f - - f | Montford | f - - f -
+- 450p - - 705 | Creston | 1140 - - 755p -
+- 508p - - 723 | Big Fork {▲} | 1122 - - 737p -
+- f - - f | Wood Bay Lodge | f - - f -
+- 525p - - 740 | North Wings | 1105 - - 720p -
+- f - - f | Wilders' | f - - f -
+- f - - f | Mission Top | f - - f -
+- f - - f | Blue Bay Trail | f - - f -
+- f - - f | K. C. State Grounds | f - - f -
+- f - - f | Hamilton's | f - - f -
+- f - - f | I. O. O. F. | f - - f -
+- f - - f | Newman Trail | f - - f -
+#609p 610p #109p #824 825 | ar Polson {▲} lv | 1015 1225p 540p 630p 1030p
+---
+615p . 115p 830 . | lv Polson {▲} ar | . #1220p #530p . #1025p
+629p . 129p 844 . | Pablo {▲} | . 1208p 517p . 1012p
+637p . 137p 851 . | Ronan {▲} | . 1201p 509p . 1004p
+f . f f . | Nine Pipe | . f f . f
+f . f f . | Post Creek | . f f . f
+701p . 201p 915 . | St. Ignatius {▲} | . 1138 445p . 940p
+710p . 210p 923 . | Ravalli | . 1129 435p . 930p
+f . f f . | Flathead | . f f . f
+726p . 226p 938 . | Arlee {▲} | . 1115 420p . 915p
+743p . 243p 953 . | Evaro | . 1100 405p . 900p
+f . f f . | De Smet | . f f . f
+#805p . #305p #1015 . | ar Missoula {▲} lv | . 1035 340p . 835p
+---
+915p . . 1201p . | lv Missoula {▲} ar | . 1005 . . 645p
+1045p . . 135p . | lv Hamilton {▲} lv | . 835 . . 515p
+1115p . . 200p . | ar Darby, Mont. lv | . 805 . . 445p
+135 . . . . | ar Salmon, Idaho {▲} lv | . 545 . . .
+---
+835p . 335p 1045 . | lv Missoula {▲} ar | . #1005 #310p . #805p
+845p . 345p 1055 . | Milltown | . 955 300p . 755p
+f . f f . | Turah | . f f . f
+f . f f . | Clinton | . f f . f
+f . f f . | Bonita | . f f . f
+f . f f . | Nimrod | . f f . f
+f . f f . | Little Bear | . f f . f
+f . f f . | Bearmouth | . f f . f
+#945p . #445p #1155 . | ar Drummond {▲} lv | . 855 200p . 655p
+950p . 450p 1201p . | lv Drummond {▲} ar | . #850 #155p . #650p
+959p . 459p 1209p . | Hall | . 841 146p . 641p
+f . f f . | Stone | . f f . f
+f . f f . | Maxville Road | . f f . f
+1030p . 530p 1240p . | ar Phillipsburg {▲} lv | . 810 115p . 610p
+f . f f . | Porter's Corner | . f f . f
+f . f f . | Power House Road | . f f . f
+f . f f . | Robert's Dam | . f f . f
+f . f f . | Georgetown Lake | . f f . f
+f . f f . | Silver Lake | . f f . f
+f . f f . | Brown's Quarry | . f f . f
+#1120p . #620p #130p . | ar Anaconda {▲} lv | . 720 1225p . 520p
+1130p . 630p 140p . | lv Anaconda {▲} ar | . #710 #1220p . #510p
+1210 . 710p 220p . | ar Butte, Mont. {▲} lv | . 630 1140 . 430p
+note #2,#5 rows Somers to Big Arm = Via East Shore
+note #6,#9 rows Somers to Big Arm = Via East Shore
+note #1,#3,#4 rows Montford to Newman Trail = Via West Shore
+note #7,#8,#10 rows Montford to Newman Trail = Via West Shore
+
+[table 6312] Anaconda-Butte (Local)
+at: 0.525 0.60 0.965 0.71
+date: 1948-05-01
+clock: Mountain
+cols: - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM PM PM PM PM PM | ^ READ DOWN
+645 850 1045 140p 400p 630p 900p 1130p | Anaconda, Mont. (M.T.) {▲} lv
+f f f f f f f f | Warm Springs Road
+f 900 1055 f f f 910p f | Opportunity
+f f f f f f f f | Evan's Corner
+f 905 1100 f f f 915p f | Crackerville
+f f f f f f f f | Dawson
+f 920 1115 f f f 930p f | Ramsay
+f f f f f f f f | Silver Bow Jct.
+f 923 1118 f f f 933p f | Nissler
+f 926 1121 f f f 936p f | Rocker
+725 935 1130 220p 440p 710p 945p 1210 | Butte, Mont. (M.T.) {▲} ar
+
+[table 6312] Butte-Anaconda (Local)
+at: 0.525 0.71 0.965 0.815
+date: 1948-05-01
+clock: Mountain
+cols: - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+AM AM AM AM PM PM PM PM PM AM | ^ READ DOWN
+630 800 945 1140 300p 450p 500p 745p 1045p 1245 | Butte, Mont. (M.T.) {▲} lv
+f f 954 f 309p f 509p 754p 1054p f | Rocker
+f f 957 f 312p f 512p 757p 1057p f | Nissler
+f f f f f f f f f f | Silver Bow Jct.
+f f 1000 f 315p f 515p 800p 1100p f | Ramsey
+f f f f f f f f f f | Dawson
+f f 1015 f 330p f 530p 815p 1115p f | Crackerville
+f f f f f f f f f f | Evan's Corner
+f f 1020 f 335p f 535p 820p 1120p f | Opportunity
+f f f f f f f f f f | Warm Springs Road
+710 840 1030 1220p 345p 510p 545p 830p 1130p 125 | Anaconda, Mont. (M.T.) {▲} ar
