@@ -1,117 +1,154 @@
+format: 2
 page: rail_0138
 printed: 128
 kind: timetable
 company: New York, Susquehanna and Western Railroad Company
 
 [signs]
-† = Daily, except Sunday
-§ = Sunday only
-d = Daily, except Saturday, Sunday and holidays
-f = Denotes train stops only on signal
+† = Daily, except Sunday.
+§ = Sunday only.
+d = Daily, except Saturday, Sunday and holidays.
+f = Denotes train stops only on signal.
 g = Stops to discharge passengers
-k = Saturday only
-t = Daily except Sunday and holidays
-z = Stops to discharge New York passengers only
-◆ = Motor coach between New York (Times Square Bus Term.) and Susquehanna Transfer
-● = Does not carry baggage
-: (two dots, like a colon) = Stops Saturday and holidays only
-♮ = Stops holidays only
-+ = Coupon stations
+k = Saturday only.
+t = Daily except Sunday and holidays.
+z = Stops to discharge New York passengers only.
+◆ = Motor coach between New York (Times Square Bus Term.) and Susquehanna Transfer.
+● = Does not carry baggage.
+‡ (printed like a colon) = Stops Saturday and holidays only.
+♮ = Stops holidays only.
++ = Coupon stations.
 
-[note] Holidays: The term "holidays," in this time-table applies to Thanksgiving Day, November 27, Christmas Day, December 25, New Year's Day, January 1, Washington's Birthday, February 23.
+[note] Holidays - The term "holidays," in this time-table applies to Thanksgiving Day, November 27, Christmas Day, December 25, New Year's Day, January 1, Washington's Birthday, February 23.
+[skipped] empty columns
 
-[table] New York to Butler
+[table 1] NEW YORK TO BUTLER. Week-days and Sunday
+at: 0.09 0.135 0.96 0.49
 date: 1947-09-28
 clock: Eastern Standard
 reads: down
-cols: 907 915 951 953 919 923 927 957 929 931 933 909 937
-days: Wk Wk Wk Wk Wk Wk Wk Wk Wk Wk Wk Su Su
-note 953 = ● over the bus departure: does not carry baggage (also 923, 927, 957, 929, 931, 933, 937).
-= New York - leave
-- - k1245p ●k130p t440p ●d520p ●d525p ●k545p ●d555p ●†645p ●t915p - ●§1015p | 0 Times Square Bus Term., 260 W. 42d St., bet. 7th and 8th Avenues {◆}
-= New York - leave
-†615 d1140 k1230p k120p t430p d515p d520p k538p d548p †630p t940p §910 §1015p | Chambers Street {+}
-638 1155 1250p 135p 450p 530p 535p 550p 605p 650p 1000p 930 1030p | 1.0 Jersey City {+}
+cols: | 907 915 951 953 919 923 927 957 929 931 933 909 937
+kind 951,953,919,923,927,957,929,931,933,937 rows Times Square to Susquehanna = Motor coach
+text: For additional service New York to Paterson and North Hawthorne, see below.
+note 907,915,951,953,919,923,927,957,929,931,933 = WEEK-DAYS.
+note 909,937 = SUNDAY.
+[note] MISSING: the print is damaged (white patch) over Passaic Junction and East Paterson in the columns 907 to 957; those cells are ?
+| ^ New York— [LEAVE | . . PM ●PM PM ●PM ●PM ●PM ●PM ●PM ●PM . ●PM
+| 0 New York, Times Square Bus Term., 260 W. 42d St. bet. 7th and 8th Avenues {◆} | . . k1245p k130p t440p d520p d525p k545p d555p †645p t915p . §1015p
 ---
-- - 100p 145p 500p 540p 545p 600p 615p 700p 1010p - 1040p | Susquehanna Transfer {◆}
+| ^ New York— [LEAVE | AM AM PM PM PM PM PM PM PM PM PM AM PM
+| New York, Chambers Street {+} | †615 d1140 k1230p k120p t430p d515p d520p k538p d548p †630p t940p §910 §1015p
+| 1.0 Jersey City {+} | 638 1155 1250p 135p 450p 530p 535p 550p 605p 650p 1000p 930 1030p
 ---
-- f1205p - - - - - - - - - - - | 6.1 North Bergen
-f651 1208p f105p - f504p - 549p 604p - f704p - - - | 8.5 Babbitt
-656 1213p 109p - 508p - 552p 607p - 708p 1018p 948 1048p | 11.1 Little Ferry
-659 1215p 112p - 510p - 554p 609p 625p 710p 1020p f950 1050p | 11.8 Ridgefield Park
-- 1218p 115p - 513p - 558p 612p 628p 712p 1022p f953 1052p | 13.2 Bogota
-704 1221p 118p 156p 517p - 600p 614p 632p 714p 1024p 957 1055p | 13.9 Hackensack
-- f1229p 126p 158p 519p - 602p f616p 634p 716p g - g | 14.6 Prospect Avenue
-718 1231p 128p 200p 522p 555p 605p 619p 636p 718p 1028p f1000 1059p | 15.4 Maywood
-722 1233p 130p 203p 524p - 607p 622p 638p 720p 1030p f1002 1101p | 16.1 Rochelle Park
-? ? ? ? ? ? ? 625p? 641p f722p f1032p - f1104p | Passaic Junction
-? ? ? ? ? ? ? 628p? 644p 724p 1035p - 1107p | East Paterson
-731 1241p 139p 210p 532p - 615p 630p 646p 726p 1037p - 1109p | 19.3 Vreeland Avenue
-735 1244p 143p 213p 535p 605p 618p 633p 649p 729p 1040p 1009 1112p | 20.5 Paterson (Broadway)
-f743 f1248p 147p - 538p - 621p 645p 653p 743p 1043p - 1115p | 21.9 Riverside
-746 1250p 150p 218p 540p 612p 623p 647p 655p 745p 1045p 1014 1117p | 22.8 Hawthorne
-758 1253p 152p 220p 542p 615p 625p 649p 659p 747p 1047p 1016 1119p | 23.4 North Hawthorne
-805 1257p 157p 224p 546p 620p - - 703p 750p 1050p 1019 1122p | 25.2 Midland Park
-811 101p 200p 228p 550p 625p - - 707p 753p 1053p 1022 1125p | 26.4 Wortendyke
-818 104p 203p 231p 554p 629p - - 711p 756p 1056p 1025 1128p | 27.9 Wyckoff
-823 107p 206p 234p 558p 634p - - 715p 759p 1059p 1028 1131p | 29.6 Campgaw
-f826 f110p f209p 236p f600p 637p - - f718p g g f1030 g | 30.7 Crystal Lake
-830 113p 212p 239p 603p 640p - - 722p 806p 1104p 1032 1136p | 32.0 Oakland
-f831 f114p f213p f240p f606p f642p - - f723p f807p f1106p f1033 f1137p | 33.0 West Oakland
-840 119p 219p 246p 611p 647p - - 728p 811p 1110p 1040 1142p | 35.0 Pompton Lakes
-- g - - - - - - - - - - - | 35.5 Pompton Junction
-- - - - - - - - g g - - - | 36.7 Bloomingdale
-848 125p 225p 251p 618p 655p - - 735p 818p 1116p 1046 1148p | 37.9 arrive Butler
+| Susquehanna Transfer {◆} | . . 100p 145p 500p 540p 545p 600p 615p 700p 1010p . 1040p
+---
+| 6.1 North Bergen | - f1205p - - - - - - - - - - -
+| 8.5 Babbitt | f651 1208p f105p - f504p - 549p 604p - f704p - - -
+| 11.1 Little Ferry | 656 1213p 109p - 508p - 552p 607p - 708p 1018p 948 1048p
+| 11.8 Ridgefield Park | 659 1215p 112p - 510p - 554p 609p 625p 710p 1020p f950 1050p
+| 13.2 Bogota | - 1218p 115p - 513p - 558p 612p 628p 712p 1022p f953 1052p
+| 13.9 Hackensack | 704 1221p 118p 156p 517p - 600p 614p 632p 714p 1024p 957 1055p
+| 14.6 Prospect Avenue | - f1229p 126p 158p 519p - 602p f616p 634p 716p g- - g-
+| 15.4 Maywood | 718 1231p 128p 200p 522p 555p 605p 619p 636p 718p 1028p f1000 1059p
+| 16.1 Rochelle Park | 722 1233p 130p 203p 524p - 607p 622p 638p 720p 1030p f1002 1101p
+| Passaic Junction | ? ? ? ? ? ? ? 625p? 641p f722p f1032p - f1104p
+| East Paterson | ? ? ? ? ? ? ? 628p? 644p 724p 1035p - 1107p
+| 19.3 Vreeland Avenue | 731 1241p 139p 210p 532p - 615p 630p 646p 726p 1037p - 1109p
+| 20.5 Paterson (Broadway) | 735 1244p 143p 213p 535p 605p 618p 633p 649p 729p 1040p 1009 1112p
+| 21.9 Riverside | f743 f1248p 147p - 538p - 621p 645p 653p 743p 1043p - 1115p
+| 22.8 Hawthorne | 746 1250p 150p 218p 540p 612p 623p 647p 655p 745p 1045p 1014 1117p
+| 23.4 North Hawthorne | 758 1253p 152p 220p 542p 615p 625p 649p 659p 747p 1047p 1016 1119p
+| 25.2 Midland Park | 805 1257p 157p 224p 546p 620p PM PM 703p 750p 1050p 1019 1122p
+| 26.4 Wortendyke | 811 101p 200p 228p 550p 625p . . 707p 753p 1053p 1022 1125p
+| 27.9 Wyckoff | 818 104p 203p 231p 554p 629p . . 711p 756p 1056p 1025 1128p
+| 29.6 Campgaw | 823 107p 206p 234p 558p 634p . . 715p 759p 1059p 1028 1131p
+| 30.7 Crystal Lake | f826 f110p f209p 236p f600p 637p . . f718p g- g- f1030 g-
+| 32.0 Oakland | 830 113p 212p 239p 603p 640p . . 722p 806p 1104p 1032 1136p
+| 33.0 West Oakland | f831 f114p f213p f240p f606p f642p . . f723p f807p f1106p f1033 f1137p
+| 35.0 Pompton Lakes | 840 119p 219p 246p 611p 647p . . 728p 811p 1110p 1040 1142p
+| 35.5 Pompton Junction | - g- - - - - . . - - - - -
+| 36.7 Bloomingdale | - - - - - - . . g- g- - - -
+| 37.9 Butler | 848 125p 225p 251p 618p 655p . . 735p 818p 1116p 1046 1148p
+| {ARRIVE} | AM PM PM PM PM PM . . PM PM PM AM PM
 
-[note] For additional service New York to Paterson and North Hawthorne, see below.
-[note] A white blot on the scan hides most of the Passaic Junction and East Paterson rows (trains 907-957) and their miles.
-
-[table] Additional service - New York to Paterson and North Hawthorne, week-days
+[table 2] ADDITIONAL SERVICE - NEW YORK TO PATERSON AND NORTH HAWTHORNE. WEEK-DAYS.
+at: 0.09 0.49 0.96 0.665
 date: 1947-09-28
 clock: Eastern Standard
 reads: down
-cols: 851 805 807 809 811 813 815 819 821 823 825 827 829 831 833 835 957 837 931 841 843 845
-note 829 = Will not operate west of Paterson on Saturday and holidays.
-= New York - leave
-●†1230 ●t645 ●†715 ●t745 ●†815 ●t845 ●†915 ●†1015 ●†1115 ●†1215p ●†115p ●†215p ●†315p ●†415p ●†510p ●d540p ●k545p ●†610p ●†645p ●†715p ●†815p ●†915p | 0 Times Square Bus Term., 260 W. 42d St., bet. 7th and 8th Avenues {◆}
+cols: | 851 805 807 809 811 813 815 819 821 823 825 827 829 831 833 835 957 837 931 841 843 845
+kind 851,805,807,809,811,813,815,819,821,823,825,827,829,831,833,835,957,837,931,841,843,845 rows Times Square to Susquehanna = Motor coach
+note 829 = Will not operate west of Paterson on Saturday and holidays. (printed sideways in a column between 827 and 829)
+| ^ New York— [LEAVE | ●AM ●AM ●AM ●AM ●AM ●AM ●AM ●AM ●AM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM
+| 0 New York, Times Square Bus Term., 260 W. 42d St. bet. 7th and 8th Avenues {◆} | †1230 t645 †715 t745 †815 t845 †915 †1015 †1115 †1215p †115p †215p †315p †415p †510p d540p k545p †610p †645p †715p †815p †915p
 ---
-1245 700 730 800 830 900 930 1030 1130 1230p 130p 230p 330p 430p 530p 600p 600p 630p 700p 730p 830p 930p | Susquehanna Transfer {◆}
+| Susquehanna Transfer {◆} | 1245 700 730 800 830 900 930 1030 1130 1230p 130p 230p 330p 430p 530p 600p 600p 630p 700p 730p 830p 930p
 ---
-1255 710 740 810 840 910 940 1040 1140 1240p 140p 240p 340p 440p : 610p 614p 640p 714p 740p 840p 940p | 13.9 Hackensack
-1257 712 742 - f842 - f942 f1042 - f1242p - f242p z f442p - - 619p 642p 718p 742p 842p z | 15.4 Maywood
-1259 714 - 814 - f914 ♮ - f1144 - f144p - f344p f444p : - 622p 644p 720p ♮ 844p 944p | 16.1 Rochelle Park
-g - - - - - - - - - - - - - - - 625p - f722p - - - | 17.4 Passaic Junction
-103 718 748 f818 - f918 - f1048 - f1248p - 248p 348p - - 618p 628p - 724p - - 948p | 18.7 East Paterson
-105 720 750 820 850 920 950 1050 1150 1250p 150p 250p 350p 450p 547p 620p 630p 650p 726p 750p 850p 950p | 19.3 Vreeland Avenue
-108 723 753 823 853 923 953 1053 1153 1253p 153p 253p 354p 453p : 623p 633p 653p 729p 753p 853p 953p | 20.5 Paterson (Broadway)
+| 13.9 Hackensack | 1255 710 740 810 840 910 940 1040 1140 1240p 140p 240p 340p 440p ‡- 610p 614p 640p 714p 740p 840p 940p
+| 15.4 Maywood | 1257 712 742 - f842 - f942 f1042 - f1242p - f242p z- f442p - - 619p 642p 718p 742p 842p z-
+| 16.1 Rochelle Park | 1259 714 - 814 - f914 ♮- - f1144 - f144p - f344p f444p ‡- - 622p 644p 720p ♮- 844p 944p
+| 17.4 Passaic Junction | g- - - - - - - - - - - - - - - - 625p - f722p - - -
+| 18.7 East Paterson | 103 718 748 f818 - f918 - f1048 - f1248p - 248p 348p - - 618p 628p - 724p - - 948p
+| 19.3 Vreeland Avenue | 105 720 750 820 850 920 950 1050 1150 1250p 150p 250p 350p 450p 547p 620p 630p 650p 726p 750p 850p 950p
+| 20.5 Paterson (Broadway) | 108 723 753 823 853 923 953 1053 1153 1253p 153p 253p 354p 453p ‡- 623p 633p 653p 729p 753p 853p 953p
 ---
-111 726 756 826 856 926 956 1056 1156 1256p 156p 256p 357p 456p 553p 626p 636p 656p 732p 756p 856p 956p | 21.3 arr Paterson City (Straight St.)
+| 21.3 Paterson City (Straight St.) {arr} | 111 726 756 826 856 926 956 1056 1156 1256p 156p 256p 357p 456p 553p 626p 636p 656p 732p 756p 856p 956p
 ---
-g - - - - - - - - - - - - - - - 645p - 743p - 910p - | 21.9 Riverside
-g - - - - - - - - - - - 412p - - - 647p - 745p - 912p - | 22.8 Hawthorne
-125 - - - - - - - - - - - - - - - 649p - 747p - - - | 23.4 arrive North Hawthorne
+| 21.9 Riverside | g- AM AM AM AM AM AM AM AM PM PM PM - PM PM PM 645p PM 743p PM 910p PM
+| 22.8 Hawthorne | g- . . . . . . . . . . . 412p . . . 647p . 745p . 912p .
+| 23.4 North Hawthorne | 125 . . . . . . . . . . . PM . . . 649p . 747p . PM .
+| {ARRIVE} | AM . . . . . . . . . . . . . . . PM . PM . . .
 
-[table] New York to Paterson and North Hawthorne, week-days (continued) and Sunday
+[table 3] Additional service New York to Paterson, WEEK-DAYS.
+at: 0.09 0.665 0.40 0.835
 date: 1947-09-28
 clock: Eastern Standard
 reads: down
-cols: 847 849 851 807 811 815 819 821 823 825 827 829 831 833 837 841 843 845 847 849
-days: Wk Wk Su Su Su Su Su Su Su Su Su Su Su Su Su Su Su Su Su Su
-= New York - leave
-●†1015p ●†1130p ●§1230 ●§715 ●§815 ●§915 ●§1015 ●§1115 ●§1215p ●§115p ●§215p ●§315p ●§415p ●§515p ●§615p ●§715p ●§815p ●§915p ●§1015p ●§1130p | Times Square Bus Term., 260 W. 42d St., bet. 7th and 8th Avenues {◆}
+cols: | 847 849
+kind 847,849 rows Times Square to Susquehanna = Motor coach
+| ^ New York— [LEAVE | ●PM ●PM
+| 0 New York, Times Square Bus Term., 260 W. 42d St. bet. 7th and 8th Avenues {◆} | †1015p †1130p
 ---
-1030p 1145p 1245 730 830 930 1030 1130 1230p 130p 230p 330p 430p 530p 630p 730p 830p 930p 1030p 1145p | Susquehanna Transfer {◆}
+| Susquehanna Transfer {◆} | 1030p 1145p
 ---
-1040p 1155p 1255 740 840 940 1040 1140 1240p 140p 240p 340p 440p 540p 640p 740p 840p 940p 1040p 1155p | Hackensack
-1042p 1157p 1257 742 f842 f942 f1042 - f1242p - f242p z f442p - 642p 742p 842p z 1042p 1157p | Maywood
-1044p 1159p 1259 - - - - f1144 - f144p - f344p f444p 544p 644p - 844p 944p 1044p 1159p | Rochelle Park
-- - g - - - - - - - - - - - - - - - - - | Passaic Junction
-z 1203 103 748 - - f1048 - f1248p - 248p 348p - 548p - - - 948p z 1203 | East Paterson
-1050p 1205 105 750 850 950 1050 1150 1250p 150p 250p 350p 450p 550p 650p 750p 850p 950p 1050p 1205 | Vreeland Avenue
-1053p 1208 108 753 853 953 1053 1153 1253p 153p 253p 354p 453p 553p 653p 753p 853p 953p 1053p 1208 | Paterson (Broadway)
+| 13.9 Hackensack | 1040p 1155p
+| 15.4 Maywood | 1042p 1157p
+| 16.1 Rochelle Park | 1044p 1159p
+| 17.4 Passaic Junction | - -
+| 18.7 East Paterson | z- 1203
+| 19.3 Vreeland Avenue | 1050p 1205
+| 20.5 Paterson (Broadway) | 1053p 1208
 ---
-1056p 1211 111 756 856 956 1056 1156 1256p 156p 256p 357p 456p 556p 656p 756p 856p 956p 1056p 1211 | arr Paterson City (Straight St.)
+| 21.3 Paterson City (Straight St.) {arr} | 1056p 1211
 ---
-- - g - - - - - - - - - - - - - 910p - - - | Riverside
-- - g - - - - - - - - - - - - - 912p - - - | Hawthorne
-- - 125 - - - - - - - - - - - - - - - - - | arrive North Hawthorne
+| 21.9 Riverside | PM AM
+| 22.8 Hawthorne | . .
+| 23.4 North Hawthorne | . .
+| {ARRIVE} | . .
+
+[table 4] Additional service New York to Paterson and North Hawthorne, SUNDAY.
+at: 0.39 0.665 0.96 0.835
+date: 1947-09-28
+clock: Eastern Standard
+reads: down
+cols: | 851 807 811 815 819 821 823 825 827 829 831 833 837 841 843 845 847 849
+kind 851,807,811,815,819,821,823,825,827,829,831,833,837,841,843,845,847,849 rows Times Square to Susquehanna = Motor coach
+| ^ New York— [LEAVE | ●AM ●AM ●AM ●AM ●AM ●AM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM ●PM
+| 0 New York, Times Square Bus Term., 260 W. 42d St. bet. 7th and 8th Avenues {◆} | §1230 §715 §815 §915 §1015 §1115 §1215p §115p §215p §315p §415p §515p §615p §715p §815p §915p §1015p §1130p
+---
+| Susquehanna Transfer {◆} | 1245 730 830 930 1030 1130 1230p 130p 230p 330p 430p 530p 630p 730p 830p 930p 1030p 1145p
+---
+| 13.9 Hackensack | 1255 740 840 940 1040 1140 1240p 140p 240p 340p 440p 540p 640p 740p 840p 940p 1040p 1155p
+| 15.4 Maywood | 1257 742 f842 f942 f1042 - f1242p - f242p z- f442p - 642p 742p 842p z- 1042p 1157p
+| 16.1 Rochelle Park | 1259 - - - - f1144 - f144p - f344p f444p 544p 644p - 844p 944p 1044p 1159p
+| 17.4 Passaic Junction | g- - - - - - - - - - - - - - - - - -
+| 18.7 East Paterson | 103 748 - - f1048 - f1248p - 248p 348p - 548p - - - 948p z- 1203
+| 19.3 Vreeland Avenue | 105 750 850 950 1050 1150 1250p 150p 250p 350p 450p 550p 650p 750p 850p 950p 1050p 1205
+| 20.5 Paterson (Broadway) | 108 753 853 953 1053 1153 1253p 153p 253p 354p 453p 553p 653p 753p 853p 953p 1053p 1208
+---
+| 21.3 Paterson City (Straight St.) {arr} | 111 756 856 956 1056 1156 1256p 156p 256p 357p 456p 556p 656p 756p 856p 956p 1056p 1211
+---
+| 21.9 Riverside | g- AM AM AM AM AM PM PM PM PM PM PM PM PM 910p PM PM AM
+| 22.8 Hawthorne | g- . . . . . . . . . . . . . 912p . . .
+| 23.4 North Hawthorne | 125 . . . . . . . . . . . . . PM . . .
+| {ARRIVE} | AM . . . . . . . . . . . . . . . . .

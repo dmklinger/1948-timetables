@@ -1,124 +1,106 @@
+format: 2
 page: rail_0061
 printed: 51
-kind: air
+kind: timetable, air
 company: Trans World Airline (TWA)
-text: International Service - United States-Europe-Africa-Asia
+text: Trans World Airline. International Service - United States-Europe-Africa-Asia
+text: SCHEDULES ARE SUBJECT TO CHANGE WITHOUT NOTICE.
 
 [signs]
-▲ = Local passengers not carried between domestic co-terminals or between Algiers and Tunis.
-⊙ = Fuel stop may be made.
-⊡ (dot in a square) = Service temporarily suspended due to airport conditions.
 ★ = Complimentary meals served.
 ■ = Traffic originating in the Azores carried to Lisbon, Portugal, only. Traffic destined to the Azores carried from Lisbon, Portugal, only.
 ◗ (half moon) = Douglas Skymaster (DC-4) (40 passengers).
 ◆ = Lockheed Constellation (L-49) (41 passengers).
-C.T. = Central time.
-E.T. = Eastern time.
-G.T. = Greenwich time.
-L.T. = Local time. Day indicated in flight column applies to local time.
+⊡ = Service temporarily suspended due to airport conditions.
+▲ = Local passengers not carried between domestic co-terminals or between Algiers and Tunis.
+⊙ = Fuel stop may be made.
 
-[note] Schedules are subject to change without notice.
+[note] C.T. = Central time. E.T. = Eastern time. G.T. = Greenwich time. L.T. = Local time. Day indicated in flight column applies to local time.
+[note] Each flight column is headed LT (local time).
+[skipped] route map; heading picture; empty columns
 
-[table eastbound] International Service, Eastbound (Cities, Airports). Flight numbers
+[table Eastbound] International Service - United States-Europe-Africa-Asia
+at: 0.09 0.34 0.84 0.643
 date: 1948-04-01
-clock: Local time at every airport; Chicago Central; other United States cities Eastern
+reads: down
+clock: local time; domestic stations Central (Chicago) or Eastern
 cols: | 982 976 902 984 922 908 972 924 974 904 906 986 920 928
-days: | Su-We Sunday Sunday Monday Monday Tuesday Tu-Th-Sa Tuesday Wednesday Wednesday Thursday Friday Friday Saturday
-kind 982 = ◆ Lockheed Constellation (L-49) (41 passengers)
-kind 976 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 902 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 984 = ◆ Lockheed Constellation (L-49) (41 passengers)
-kind 922 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 908 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 972 = ◆ Lockheed Constellation (L-49) (41 passengers)
-kind 924 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 974 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 904 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 906 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 986 = ◆ Lockheed Constellation (L-49) (41 passengers)
-kind 920 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 928 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-| lv Chicago, Ill. {▲} | - - - - - - - - - - - - - ★700p
-| lv Detroit, Mich. {▲} | - - - - - - - - - - - - - 1000p
-| lv Washington, D.C. {▲} | - - - - 800p - - - 930 - - - - -
-| lv Philadelphia, Pa. {▲} | - - - - 940p - - - 1110 - - - - -
-| lv New York, N.Y. {▲} | ★1000 100p 1130p ★1000 1130p ★1000 ★100p 1130p ★100p 1130p 1130p 1000 500p -
-| lv Boston, Mass. {▲} | - ★300p - - ★130 - - - - - - ★1155 ★705p -
-| ar Gander, Newfoundland | ⊙ 850p 615 ⊙ 720 445p ⊙ 615 745p 615 615 ⊙ 1255 600
-| lv Gander, Newfoundland | - ★950p ★715 - ★820 ★545p - ★715 ★845p ★715 ★715 - ★150 ★700
-| ar Villa de Porta, Azores | 1205 - - 1205 - 255 - - - - - 120 - -
-| lv Villa de Porta, Azores | ■105 - - ■105 - ■★355 - - - - - ■★220 - -
-| ar Shannon, Ireland | - 1015 740p - 845p - 605 740p 910 740p 740p - 215p 725p
-| lv Shannon, Ireland | - ★1115 ★840p - 945p - ★705 ★840p ★1010 ★840p ★840p - ★315p ★825p
-| ar Paris, France | - 310p 1235 - 140 - 1040 1235 205p 1235 1235 - 710p 1220
-| lv Paris, France | - - 205 - 310 - - 205 - 205 205 - 840p 150
-| ar Geneva, Switzerland | - - 410 - 515 - - 410 - 410 410 - 1045p 355
-| lv Geneva, Switzerland | - - ★455 - ★600 - - ★455 - ★455 ★455 - 1130p ★440
-| ar Lisbon, Portugal | 655 - - 655 - 1015 - - - - - 810 - -
-| ar Madrid, Spain | 1020 - - 1020 - 150p - - - - - 1135 - -
-| ar Rome, Italy | 255p - 810 255p 915 - - 810 - 810 810 410p 245 755
-| lv Rome, Italy | - - ★855 ★340p ★1000 - - ★855 - ★855 ★855 ★455p ★330 ★840
-| ar Athens, Greece | - - 135p 755p 240p - - 135p - - - 910p 810 120p
-| ar Algiers, Algeria {▲} | - - - - - 410p - - - - - - - -
-| lv Algiers, Algeria {▲} | - - - - - ★455p - - - - - - - -
-| ar Tunis, Tunisia {▲} | - - - - - 755p - - - - - - - -
-| ar Tripoli, Libya {⊡} | - - - - - - - - - - - - - -
-| ar Cairo, Egypt | - - 550p 1145p - ★420 - - - 425p 425p 100 - -
-| ar Jerusalem, Palestine | - - 815p - 805p - - 700p - - - - 135p 645p
-| ar Cairo, Egypt | - - - - 1025p - - 920p - - - - 355p 905p
-| ar Basra, Iraq | - - - - - 545p - - - - - - - -
-| ar Dhahran, Saudi Arabia | - - 430 - - 920p - - - 155 155 - - -
-| ar Bombay, India | - - 235p - - 725 - - - 1200p 1200p - - -
+days: | Su-We Sunday Sunday Monday Monday Tuesday Tu-Th-Sa Tuesday Wed. Wed. Thurs. Friday Friday Sat.
+kind 982,984,972,986 = Lockheed Constellation (L-49)
+kind 976,902,922,908,924,974,904,906,920,928 = Douglas Skymaster (DC-4)
+| ^ | ◆ ◗ ◗ ◆ ◗ ◗ ◆ ◗ ◗ ◗ ◗ ◆ ◗ ◗
+| lve Chicago, Ill. (C.T.) {▲} | . . . . . . . . . . . . . ★700p
+| lve Detroit, Mich. (E.T.) {▲} | . . . . PM . . . AM . . . . 1000p
+| lve Washington, D.C. {▲} | . . . . 800p . . . 930 . . . . .
+| lve Philadelphia, Pa. {▲} | AM PM PM AM 940p AM PM PM 1110 PM PM AM PM .
+| lve New York, N.Y. {▲} | ★1000 100p 1130p ★1000 1130p ★1000 ★100p 1130p ★100p 1130p 1130p 1000 500p .
+| lve Boston, Mass. (E.T.) {▲} | . ★300p . . ★130 . . . . . . ★1155 ★705p .
+| arr Gander, Nfld. (L.T.) | ⊙ 850p 615 ⊙ 720 445p ⊙ 615 745p 615 615 ⊙ 1255 600
+| lve Gander, Newfoundland | . ★950p ★715 . ★820 ★545p . ★715 ★845p ★715 ★715 . ★150 ★700
+| arr Villa de Porta, Azores | 1205 . . 1205 . 255 . . . . . 120 . .
+| lve Villa de Porta, Azores | ■105 . . ■105 . ■★355 . . . . . ■★220 . .
+| arr Shannon, Ireland | . 1015 740p . 845p . 605 740p 910 740p 740p . 215p 725p
+| lve Shannon, Ireland | . ★1115 ★840p . 945p . ★705 ★840p ★1010 ★840p ★840p . ★315p ★825p
+| arr Paris, France | . 310p 1235 . 140 . 1040 1235 205p 1235 1235 . 710p 1220
+| lve Paris, France | . PM 205 . 310 . AM 205 PM 205 205 . 840p 150
+| arr Geneva, Switzerland | . . 410 . 515 . . 410 . 410 410 . 1045p 355
+| lve Geneva, Switzerland | . . ★455 . ★600 . . ★455 . ★455 ★455 . 1130p ★440
+| arr Lisbon, Portugal | 655 . . 655 . 1015 . . . . . 810 . .
+| arr Madrid, Spain | 1020 . . 1020 . 150p . . . . . 1135 . .
+| arr Rome, Italy | 255p . 810 255p 915 . . 810 . 810 810 410p 245 755
+| lve Rome, Italy | PM . ★855 ★340p ★1000 . . ★855 . ★855 ★855 ★455p ★330 ★840
+| arr Athens, Greece | . . 135p 755p 240p . . 135p . . . 910p 810 120p
+| arr Algiers, Algeria {▲} | . . . . . 410p . . . . . . . .
+| lve Algiers, Algeria {▲} | . . . . . ★455p . . . . . . . .
+| arr Tunis, Tunisia {▲} | . . . . . 755p . . . . . . . .
+| arr Tripoli, Libya {⊡} | . . . . . . . . . . . . . .
+| arr Cairo, Egypt | . . 550p 1145p . ★420 . . . 425p 425p 100 . .
+| arr Jerusalem, Palestine | . . 815p PM 805p . . 700p . . . AM 135p 645p
+| arr Cairo, Egypt | . . . . 1025p . . 920p . . . . 355p 905p
+| arr Basra, Iraq | . . . . PM 545p . PM . . . . PM PM
+| arr Dhahran, Saudi Arabia | . . 430 . . 920p . . . 155 155 . . .
+| arr Bombay, India (L.T.) | . . 235p . . 725 . . . 1200p 1200p . . .
+| {row of dots} | . . PM . . AM . . . Noon Noon . . .
 
-[table westbound] International Service, Westbound (Cities, Airports). Flight numbers
+[table Westbound] International Service - United States-Europe-Africa-Asia
+at: 0.09 0.642 0.86 0.935
 date: 1948-04-01
-clock: Local time at every airport; Chicago Central; other United States cities Eastern
+reads: down
+clock: local time; domestic stations Central (Chicago) or Eastern
 cols: | 905 921 973 987 977 907 983 929 985 923 903 975 925 909
-days: | Sunday Sunday Su-We-Fr Sunday Monday Monday Tu-Fr Tuesday Wednesday Thursday Thursday Thursday Friday Saturday
-kind 905 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 921 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 973 = ◆ Lockheed Constellation (L-49) (41 passengers)
-kind 987 = ◆ Lockheed Constellation (L-49) (41 passengers)
-kind 977 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 907 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 983 = ◆ Lockheed Constellation (L-49) (41 passengers)
-kind 929 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 985 = ◆ Lockheed Constellation (L-49) (41 passengers)
-kind 923 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 903 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 975 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 925 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-kind 909 = ◗ Douglas Skymaster (DC-4) (40 passengers)
-| lv Bombay, India | ★1000 - - - - ★1000 - - - - ★1000 - - ★1000
-| lv Dhahran, Saudi Arabia | ★610p - - - - ★610p - - - - ★610p - - 610p
-| lv Basra, Iraq | - - - - - - - - - - - - - ★755p
-| lv Cairo, Egypt | - 1000 - - - - - 1000 - 1000 - - ★730p -
-| lv Jerusalem, Palestine | - ★1210p - - - - - ★1210p - ★1210p 1105p - 940p -
-| lv Cairo, Egypt | ★1230 - - ★845p - 1230 - - ★845p - 140 - - ★205
-| lv Tripoli, Libya {⊡} | - - - - - - - - - - - - - -
-| lv Tunis, Tunisia {▲} | - - - - - - - - - - - - - 910
-| ar Algiers, Algeria {▲} | - - - - - - - - - - - - - 1015
-| lv Algiers, Algeria {▲} | - - - - - - - - - - - - - ★1100
-| lv Athens, Greece | - ★610p - 105 - - - ★610p 105 ★610p ★620 - 340 -
-| ar Rome, Italy | 640 845p - 320 - 640 - 845p 320 845p 855 - 615 -
-| lv Rome, Italy | ★725 930p - ★405 - ★725 ★450 930p ★405 930p ★940 - ★700 -
-| lv Madrid, Spain | - - - 915 - - 1000 - 915 - - - - 330p
-| lv Lisbon, Portugal | - - - ★1050 - - ★1135 - ★1050 - - - - ★520p
-| ar Geneva, Switzerland | 1120 125 - - - 1120 - 125 - 125 135p - 1055 -
-| lv Geneva, Switzerland | ★1205p 210 - - - ★1205p - 210 - 210 220p - ★1140 -
-| ar Paris, France | 200p 405 - - - 200p - 405 - 405 415p - 135p -
-| lv Paris, France | 300p ★505 ★800p - ★800p 300p - ★505 - ★505 ★515p ★800p 235p -
-| ar Shannon, Ireland | 520p 725 955p - 1020p 520p - 725 - 725 735p 1020p 455p -
-| lv Shannon, Ireland | ★650p ★855 1125p - 1150p ★650p - ★855 - ★855 905p 1150p ★625p -
-| ar Villa de Porta, Azores | - - - ■110p - - 155p - ■110p - - - - 810p
-| lv Villa de Porta, Azores | - - - ★240p - - ★325p - ★240p - - - - 940p
-| ar Gander, Newfoundland | 245 450p 555 1000p 745 245 1045p 450p 1000p 450p 500 745 220 610
-| lv Gander, Newfoundland | ★345 ★550p ★655 1100p ★845 ★345 1145p ★550p 1100p ★550p ★600 ★845 ★320 ★710
-| ar Boston, Mass. {▲} | - 950p - 220 1245p - - - - 950p - - - -
-| ar New York, N.Y. {▲} | 855 1145p 1105 405 240p 855 355 - 310 1145p 1110 155p 830 1220p
-| ar Philadelphia, Pa. {▲} | - - - - - - - - - 135 - 345p - -
-| ar Washington, D.C. {▲} | - - - - - - - - - 320 - 530p - -
-| ar Detroit, Mich. {▲} | - - - - - - - 1235 - - - - - -
-| ar Chicago, Ill. {▲} | - - - - - - - 235 - - - - - -
-
-[skipped] map of the air routes (dotted lines beyond Shanghai to Tokyo and by Anchorage; no text on service)
+days: | Sunday Sun. Su-We-Fr Sunday Monday Monday Tu-Fr Tuesday Wed. Thurs. Thurs. Thurs. Friday Sat.
+kind 973,987,983,985 = Lockheed Constellation (L-49)
+kind 905,921,977,907,929,923,903,975,925,909 = Douglas Skymaster (DC-4)
+| ^ | ◗ ◗ ◆ ◆ ◗ ◗ ◆ ◗ ◆ ◗ ◗ ◗ ◗ ◗
+| {row of dots} | AM . . . . AM . . . . AM . . AM
+| lve Bombay, India (L.T.) | ★1000 . . . . ★1000 . . . . ★1000 . . ★1000
+| lve Dhahran, Saudi Arabia | ★610p . . . . ★610p . . . . ★610p . . 610p
+| lve Basra, Iraq | . AM . . . . . AM . AM . . PM ★755p
+| lve Cairo, Egypt | . 1000 . . . . . 1000 . 1000 . . ★730p .
+| lve Jerusalem, Palestine | . ★1210p . PM . . . ★1210p PM ★1210p 1105p . 940p .
+| lve Cairo, Egypt | ★1230 . . ★845p . 1230 . . ★845p . 140 . . ★205
+| lve Tripoli, Libya {⊡} | . . . . . . . . . . . . . .
+| lve Tunis, Tunisia {▲} | . . . . . . . . . . . . . 910
+| arr Algiers, Algeria {▲} | . . . . . . . . . . . . . 1015
+| lve Algiers, Algeria {▲} | . . . . . . . . . . . . . ★1100
+| lve Athens, Greece | . ★610p . 105 . . . ★610p 105 ★610p ★620 . 340 .
+| arr Rome, Italy | 640 845p . 320 . 640 AM 845p 320 845p 855 . 615 .
+| lve Rome, Italy | ★725 930p . ★405 . ★725 ★450 930p ★405 930p ★940 . ★700 .
+| lve Madrid, Spain | . . . 915 . . 1000 . 915 . . . . 330p
+| lve Lisbon, Portugal | . . . ★1050 . . ★1135 . ★1050 . . . . ★520p
+| arr Geneva, Switzerland | 1120 125 . . . 1120 . 125 . 125 135p . 1055 .
+| lve Geneva, Switzerland | ★1205p 210 . . . ★1205p . 210 . 210 220p . ★1140 .
+| arr Paris, France | 200p 405 PM . PM 200p . 405 . 405 415p PM 135p .
+| lve Paris, France | 300p ★505 ★800p . ★800p 300p . ★505 . ★505 ★515p ★800p 235p .
+| arr Shannon, Ireland | 520p 725 955p . 1020p 520p . 725 . 725 735p 1020p 455p .
+| lve Shannon, Ireland | ★650p ★855 1125p . 1150p ★650p . ★855 . ★855 905p 1150p ★625p .
+| arr Villa de Porta, Azores | . . . ■110p . . 155p . ■110p . . . . 810p
+| lve Villa de Porta, Azores | . . . ★240p . . ★325p . ★240p . . . . 940p
+| arr Gander, Newfoundland | 245 450p 555 1000p 745 245 1045p 450p 1000p 450p 500 745 220 610
+| lve Gander, Nfld. (L.T.) | ★345 ★550p ★655 1100p ★845 ★345 1145p ★550p 1100p ★550p ★600 ★845 ★320 ★710
+| arr Boston, Mass. (E.T.) {▲} | . 950p . 220 1245p . . . . 950p . . . .
+| arr New York, N.Y. {▲} | 855 1145p 1105 405 240p 855 355 . 310 1145p 1110 155p 830 1220p
+| arr Philadelphia, Pa. {▲} | AM PM AM AM PM AM AM . AM 135 AM 345p AM PM
+| arr Washington, D.C. {▲} | . . . . . . . . . 320 . 530p . .
+| arr Detroit, Mich. (E.T.) {▲} | . . . . . . . 1235 . AM . PM . .
+| arr Chicago, Ill. (C.T.) {▲} | . . . . . . . 235 . . . . . .
