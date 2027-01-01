@@ -234,9 +234,9 @@ def to_the_train(trips,stops):
     at=lambda q:int(q['time'][:2])*60+int(q['time'][3:]); town=lambda q:q.get('group') or plain_town(q['stop']); more=[]
     base=lambda y:str(y['number'] or '').split('@')[0]; words=lambda n:re.sub(r'[^a-z]+',' ',re.sub(r'\([^)]*\)|\{[^}]*\}','',n.lower())).strip(); short=lambda n:re.sub(r' (?:term|terminal|sta|station|n j|n y|pa|conn|mass|md|ill|cal|calif|tex)$','',words(n))
     def told(q,said):      # how far into the words the town is named, as whole words: Miami is not in 'Tamiami Trail'
-        z=short(q['stop']); m=re.search(rf'\b{z}\b',re.sub(r'[^a-z]+',' ',said.lower())) if len(z)>3 else None; return m and m.start()+1
+        z=re.sub(r'^([ewns]) (?=\w{3})',lambda k:dict(e='east ',w='west ',n='north ',s='south ')[k[1]],short(q['stop'])); m=re.search(rf'(?<!east )(?<!west )(?<!north )(?<!south )\b{z}\b',re.sub(r'[^a-z]+',' ',said.lower())) if len(z)>3 else None; return m and m.start()+1
     keep=lambda q:{k:v for k,v in q.items() if k in('stop','printed','time','line','group','zone')}
-    def ends(x,c,said):
+    def ends(x,c,said,sure=False):
         kinds={q.get('type') for q in c}; way=-1 if x['direction']=='up' else 1; here={plain_town(q['stop']) for q in c}; h=trips[x['meets']]
         T=[q for y in trips if y.get('mode')!='bus' and not y.get('change') and (y['column']==x['column'] or base(y) and base(y)==base(h) and y['direction']==x['direction']) for s in y['segments'] for q in s if plain_town(q['stop']) not in here and not q.get('by') and not FERRY.search(q['stop'])]
         if len(c)==1:      # one time alone gets its other end only where a sign or the words over it name the town: 'by connecting bus to or from Meriden'
@@ -247,13 +247,16 @@ def to_the_train(trips,stops):
             elif off and (at(c[0])-at(off))%1440<=120: x['segments']=[[dict(keep(off),type='depart',joint=True),c[0]]]
             return
         after=sorted((q for q in T if (q['line']-c[-1]['line'])*way>0),key=lambda q:(q['line']-c[-1]['line'])*way); before=sorted((q for q in T if (q['line']-c[0]['line'])*way<0),key=lambda q:-(q['line']-c[0]['line'])*way)
-        named=lambda l:next((q for q in l if told(q,said)),l[0] if l else None); on,off=named(after),named(before)
+        named=lambda l:next((q for q in l if told(q,said)),l[0] if l and not sure else None); on,off=named(after),named(before)
         if on and (kinds!={'arrive'} or not off) and (at(on)-at(c[-1]))%1440<=180: x['segments'][-1].append(dict(keep(on),type='arrive',joint=True))
         elif off and (at(c[0])-at(off))%1440<=180: x['segments'][0].insert(0,dict(keep(off),type='depart',joint=True))
     for x in trips:
         w=x.get('meets'); c=[q for s in x['segments'] for q in s]; said=x.pop('said',None) or ''
-        if x.get('mode')!='bus' or type(w) is not int or len({town(q) for q in c})>1: continue
+        if x.get('mode')!='bus' or type(w) is not int: continue
         kinds={q.get('type') for q in c}
+        if len({town(q) for q in c})>1:      # arrive Long Beach 9:35, arrive San Pedro 10:05, 'motor bus connections with main line trains at East Los Angeles': only where the town is named, and only for a coach that is all coming or all going
+            if kinds in({'arrive'},{'depart'}) and len(x['segments'])==1 and said and len({q['time'] for q in c})==len(c): ends(x,c,said,True)
+            continue
         if len({plain_town(q['stop']) for q in c})==1 and len(c)==2:
             if kinds=={'arrive','depart'}: x['segments']=[[c[0]]]; y=dict(x,segments=[[c[1]]]); more.append(y); ends(y,[c[1]],said)
             else: continue
