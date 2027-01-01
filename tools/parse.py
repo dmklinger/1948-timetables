@@ -14,7 +14,7 @@ from collections import Counter,defaultdict
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent)); import clocks,misprint; from meaning import meaning,train,firm as firm_of,days as days_in,SHORT,STAR
 R=Path(__file__).resolve().parent.parent; IN=Path(os.environ.get('BASELINE') or R/'baseline/pages'); OUT=Path(os.environ.get('PARSED') or R/'data/parsed')
-MON={m:i+1 for i,m in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split())}; CLOCK=re.compile(r'(?i)\b(eastern|central|mountain|pacific|atlantic)\b\.?\s*(standard|daylight)?'); BUSROW=re.compile(r'(?i)[({](?:motor )?(?:bus|coach|motor coach|via bus|by bus)[)};]')      # 'Laurel (Fort Meade Bus)' is a station of the train
+MON={m:i+1 for i,m in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split())}; CLOCK=re.compile(r'(?i)\b(eastern|central|mountain|pacific|atlantic)\b\.?\s*(standard|daylight)?'); BUSROW=re.compile(r'(?i)[({](?:\+ ditto )?(?:motor )?(?:[A-Z]\. ?[A-Z]\. ?[A-Z]\. )?(?:bus|coach|motor coach|via bus|by bus)\.?(?: only| connection| service|,? \{?ditto\}?)?[)};]|\(by bus from ')      # 'Laurel (Fort Meade Bus)' is a station of the train
 ROAD=re.compile(r'(?i)\bR\. ?R\b|\bR(?:ail)?wa?ys?\b|\bRy\b|\bRail(?:road|way)\b|\bLines?\b|\b[A-Z]\. ?(?:& ?)?[A-Z]\. ?&? ?[A-Z]\.')
 KIND={'local freight':'local freight','loc. fht':'local freight','mixed':'mixed','motor car':'motor','motor train':'motor','motor':'motor','rail car':'motor','freight':'freight','mix':'mixed','mixed train':'mixed'}
 OVER=re.compile(r'\(([^()]*(?:\bS\. ?S\.|\bSteamships?\b|\bAirways\b|\bAir ?lines\b)[^()]*)\)',re.I)      # 'Miami (P. & O. S.S. Co.)', 'Havana (Pan-Am. Airways)'; the Seaboard Air Line is a railroad
