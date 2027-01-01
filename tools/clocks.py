@@ -5,6 +5,7 @@ A clock is a number: the hours it is behind Eastern standard time (Central 1, Mo
 import re
 from collections import Counter
 ZONES=dict(a=-1,e=0,c=1,m=2,p=3)
+CANADA=set('AB BC MB NB NL NS ON PE QC SK'.split())
 DAY=r'day\W{0,2}li[gq]?[hn]?[tl]?\W*(?:stand\w*\W*)?(?:s\w{0,3}[ai]v\w*|time)'
 DL=re.compile(r'(?i)'+DAY+r'|\bdaylight\b.{0,30}\btim')
 ADD=re.compile(r'(?i)\badd\b.{0,12}\bhour|hour\s*(later|earlier)|hour ?for ?day|when observed|to agree on')      # "standard time - add one hour for daylight saving time"
@@ -104,8 +105,13 @@ def printed(tables):
                 if u is None and h and (h[0] is None or abs(h[0]-z)<2) and not(h[0] is None and not h[1] and c['state'] in LAW and any(o['state'] not in LAW for o in q)): u=tuple(h); over=True      # 'Standard Time' over Cleveland to San Francisco: at the far end stand the minutes that the tables of California print, by their own clock
                 if u is None and (v:=t.get('heading_zone')) is not None and abs(v-z)==1: u=(v,False); over=True      # '(Pacific time.)' over Jasper, Geikie and Decoigne in Alberta
                 if u is None and pg in('daylight','standard'): u=(None,pg=='daylight')
-                if u: c['told']=[*u,1] if over and u[0] is not None else list(u); w=said.setdefault((rail,t['operator'],c['state']),{}); w[u[1]]=w.get(u[1],0)+1
+                if u: c['told']=[*u,1] if over and u[0] is not None else list(u); w=said.setdefault((rail,t['operator'],c['state']),{}); w[u[1]]=w.get(u[1],0)+(not u[1] or u[0] in(None,z))      # Central daylight time over a connection in Florida does not say that Florida Greyhound prints daylight time
                 else: left.setdefault(id(t),(t,[]))[1].append(c)
+    had={}      # how many tables of buses say standard and daylight time of a state itself: a state where none or next to none says daylight is not put on it because buses of every hour stand in two tables an hour apart
+    for t in tables:
+        if t['mode']!='train':
+            for s,d in {(c['state'],bool(c['told'][1])) for q in trips_(t) for c in q if c.get('told') and c['told'][0] in(None,HOME[c['state']])}: had.setdefault(s,[0,0])[d]+=1
+    kept=lambda s:s not in CANADA and 20*had.get(s,(0,0))[1]<=had.get(s,(0,0))[0]
     n=[0,0]
     def most(t,c):
         w=said.get((t['mode']=='train',t['operator'],c['state']),{}); return next((d for d in(True,False) if w.get(d,0)>=3*w.get(not d,0)+1),None)
@@ -116,7 +122,7 @@ def printed(tables):
             for c in l:
                 d=most(t,c); d=d if d is not None else False if c['state'] not in LAW else alike.get((id(t),c['state']),None if home_ else False)      # and so do the lines from the East: No. 28 leaves San Francisco at 11:00 there, and at noon by the Southern Pacific
                 if d is not None: c['told']=[None,d]; n[1]+=1
-    alike=twins(tables,[t for t,l in left.values() if t['mode']!='train'])
+    alike={k:d for k,d in twins(tables,[t for t,l in left.values() if t['mode']!='train']).items() if not d or not kept(k[1])}
     for t,l in left.values():
         if t['mode']!='train':
             for c in l:
