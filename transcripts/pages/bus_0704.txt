@@ -1,0 +1,127 @@
+format: 2
+page: bus_0704
+printed: 700
+kind: timetable
+company: Carolina Scenic Stages (Carolina Scenic Coach Lines - Carolina Stages); National Trailways Bus System
+text: America's Finest Bus Service
+
+[signs]
+▲ = Interline ticket office.
+⊙ = Denotes change of bus.
+f = Flag stop.
+a = Denotes Union-Greenville schedule.
+UN = Denotes to or from Union, S.C.
+c = Jct. Greenwood schedule.
+b = Anderson-Charlotte schedule.
+j = Jct. Anderson-Columbia schedule.
+h = Thru schedules from Columbia. Lv 7 25 p.m.
+x = Greenville-Greenwood schedule.
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[skipped] map of Carolina Scenic Coach Lines and Carolina Stages with connecting carriers; empty columns of the tables
+
+[table 6709] Chimney Rock-Lake Lure-Mills Springs-Spartanburg-Columbia-Augusta-Greenville-Anderson
+at: 0.51 0.11 0.97 0.315
+date: 1948-06-16
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ READ DOWN READ UP | PM PM
+420p 700 | lv Chimney Rock, N.C. {▲} ar | 1215p 720p
+423p 703 | Lake Lure | 1212p 717p
+430p 710 | Jct. Hwy. 74 and 9 | 1205p 710p
+435p 715 | McGwinn Store | 1200p 705p
+445p 725 | Mills Springs | 1150 655p
+504p 744 | State Line, N.C.-S.C. | 1131 636p
+513p 753 | New Prospect | 1122 627p
+526p 806 | Boiling Springs | 1109 614p
+540p 820 | ar Spartanburg, S.C. {▲} lv | 1055 600p
+---
+540p 840 | lv Spartanburg, S.C. {▲} ar | 1050 445p
+630p 930 | Union {▲} | 1000 400p
+746p ↓ | Winnsboro {▲} | 843 ↑
+835p 1130 | ar Columbia, S.C. {▲} lv | 800 205p
+---
+630p 830 | lv Spartanburg, S.C. {▲} ar | 1030 445p
+↓ 915 | Union {▲} | 940 400p
+↓ 1035 | Newberry {▲} | 835 310p
+845p 1120 | Saluda {▲} | 755 230p
+1010p 1225p | ar Augusta, Ga. {▲} lv | 645 120p
+---
+605p 845 | lv Spartanburg, S.C. {▲} ar | 825 300p
+720p 1010 | Greenville {▲} | 710 145p
+835p 1125 | ar Anderson, S.C. {▲} lv | 545 1215p
+
+[table 6709a] Charlotte-York-Lockhart-Union-Enoree-Woodruff-Greenville
+at: 0.52 0.31 0.97 0.50
+date: 1948-06-16
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ READ DOWN READ UP | AM PM PM
+445p 1200p 715 | lv Charlotte, N.C. {▲} ar | 1135 350p 910p
+545p 1255p 810 | York, S.C. {▲} | 1040 300p 820p
+555p 105p 820 | Sharon {▲} | 1030 250p 810p
+625p 135p 850 | Lockhart {▲} | 1000 220p 749p
+⊙650p ⊙200p ⊙915 | ar Union {▲} lv | 935 155p 715p
+---
+705p 200p 935 | lv Union {▲} ar | ⊙915 ⊙150p ⊙650p
+720p 215p 950 | Cross Keys | 900 135p 635p
+730p 225p 1000 | Cross Anchor {▲} | 850 125p 625p
+↓ 240p ↓ | Enoree {▲} | ↑ 110p 610p
+735p ↓ 1005 | Hobbyville | 845 ↑ ↑
+740p ↓ 1010 | Stribbles Store | 840 ↑ ↑
+750p 255p 1020 | Woodruff {▲} | 830 1255p 555p
+↓ 320p ↓ | Pelham | ↑ 1230p ↑
+f ↓ f | Jct. 101 & City Hwy. | f ↑ f
+f ↓ f | Five Points | f ↑ f
+f ↓ f | Greer Rd. Jct. | f ↑ f
+f ↓ f | Jct. City Hwy.-U.S. 276 | f ↑ f
+840p 350p 1110 | ar Greenville, S.C. {▲} lv | 745 1201p 500p
+
+[table 6710] Charlotte-York-Sharon-Lockhart-Union-Spartanburg
+at: 0.52 0.50 0.97 0.635
+date: 1948-06-16
+cols: - - - | - - - -
+days: Dly Dly Dly | Dly Dly Dly Dly
+PM PM AM | ^ READ DOWN READ UP | AM PM PM PM
+445p 1200p 715 | lv Charlotte, N.C. {▲} ar | 1135 350p 555p 910p
+545p 1255p 810 | York, S.C. {▲} | 1040 300p 505p 825p
+555p 105p 820 | Sharon {▲} | 1030 250p 455p 815p
+625p 135p 850 | Lockhart {▲} | 1000 220p 425p 745p
+⊙650p ⊙200p ⊙915 | ar Union {▲} lv | 935 155p 400p 720p
+---
+650p 200p 915 | lv Union {▲} ar | ⊙915 ⊙155p ⊙355p ⊙630p
+658p ↓ 923 | Buffalo | 909 147p 348p 622p
+f ↓ f | West Springs | f f f f
+708p ↓ 936 | Glenn Springs | 856 134p 333p 609p
+716p ↓ 945 | Pauline | 848 125p 325p 600p
+725p ↓ 955 | Cedar Springs | 840 115p 315p 550p
+729p ↓ 1000 | E. Spartanburg | 835 110p 310p 545p
+733p 250p 1005 | ar Spartanburg, S.C. {▲} lv | 830 105p 305p 540p
+
+[table 6710a] Spartanburg-Greenville-Belton-Anderson
+at: 0.05 0.63 0.97 0.79
+date: 1948-06-16
+cols: - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note #3 rows Spartanburg to Pelham = Fr. Union Lv 6 50 p.m.
+note #17 rows Spartanburg to Pelham = To Union Ar 9 15 a.m.
+note #26 rows Spartanburg to Pelham = To Union Ar 6 50 p.m.
+AM PM PM PM PM PM PM PM PM PM AM AM AM AM AM | ^ READ DOWN READ UP | AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM
+. . - 605p . 345p UN 120p . . UN 845 655 . . | lv Spartanburg, S.C. {▲} ar | 815 - . . 1230p UN . 300p . . - . 720p 855p . .
+. . - 630p . 405p ↓ 150p . . ↓ 915 715 . . | Reidville | 750 - . . 1207p ↑ . 230p . . - . 650p 832p . .
+. . - 633p . f a310p 153p . . a1045 918 718 . . | Sugar Tit | 747 - . . 1204p a1240p . 227p . . - . 647p 829p . .
+. . - 637p . f 312p 157p . . 1047 922 722 . . | Jct. Pelham Rd. & 101 | 743 - . . 1202p 1238p . 223p . . - . 643p 827p . .
+. . - 643p . f 318p 203p . . 1053 928 728 . . | Fulton Church | 737 - . . 1157 1232p . 217p . . - . 637p 822p . .
+. . - 645p . 415p 320p 205p . . 1055 930 730 . . | Pelham | 735 - . . 1155 1230p . 215p . . - . 635p 820p . .
+. . f ↓ . ↓ ↓ ↓ . . ↓ ↓ ↓ . . | Jct. 101 & Co. Hwy. | ↑ f . . ↑ ↑ . ↑ . . f . ↑ ↑ . .
+. . f ↓ . ↓ ↓ ↓ . . ↓ ↓ ↓ . . | Five Points | ↑ f . . ↑ ↑ . ↑ . . f . ↑ ↑ . .
+. . f ↓ . ↓ ↓ ↓ . . ↓ ↓ ↓ . . | Greer Rd. Jct. | ↑ f . . ↑ ↑ . ↑ . . f . ↑ ↑ . .
+. . f ↓ . ↓ ↓ ↓ . . ↓ ↓ ↓ . . | Jct. Co. Hy. & U.S.276 | ↑ f . . ↑ ↑ . ↑ . . f . ↑ ↑ . .
+. . 825p 715p . 445p 350p 235p . . 1125 1000 757 . . | ar Greenville, S.C. {▲} lv | 705 745 . . 1130 1201p . 145p . . 500p . 605p 755p . .
+---
+1210 . 910p 720p 615p 515p 425p 245p 130p 1250p 1125 1010 815 x710 640 | lv Greenville, S.C. {▲} ar | 700 745 900 945 1125 . x115p 130p . 318p 420p 540p 540p 750p 903p 1140p
+1230 . 930p f 635p f 450p 315p f 115p 1145 1035 835 f 700 | Piedmont | 635 725 840 920 1100 . f 105p . 255p 400p 520p f 730p f 1120p
+1240 . 945p f 645p f 500p 325p f 130p 1155 1050 845 f 710 | Pelzer | 620 710 ↑ 905 1045 . f 1250p . 240p 345p 505p f 715p f 1110p
+1250 . 950p 803p 655p 545p 510p 335p 213p 140p 1205p 1100 855 753 715 | Williamston | 610 705 817 855 1035 . 1231p 1240p . 230p 335p 500p 505p 705p 830p 1105p
+105 1050p ↓ c815p ↓ ↓ j525p 350p j225p ↓ j1220p ↓ j910 c805 ↓ | Belton | ↑ 650 c805 ↑ j1020 . c1220p ↑ 225p ↑ ↑ j445p ↑ j650p j815p j1050p
+125 1110p 1010p 835p 715p 605p 545p 410p 245p 205p 1240p 1125 930 825 740 | ar Anderson, S.C. {▲} lv | 545 630 x745 830 1000 . 1200p 1215p 205p 205p 310p 425p 440p 625p 730p h1030p

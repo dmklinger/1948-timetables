@@ -1,0 +1,140 @@
+format: 2
+page: bus_0679
+printed: 675
+kind: timetable
+company: American Buslines (Burlington Trailways)
+text: Table 6605. Friendly Bus Service EVERYWHERE. New Air-Conditioned Buses. LOW FARES
+text: THROUGH SERVICE Chicago-Davenport-Omaha. Gateway to Middle West and Rocky Mountains
+
+[signs]
+# = Rest stop.
+‖ = Meal stop.
+* = Daily except Sunday.
+a = No local service between Chicago and Congress Park and intermediate points. No local service between Cicero and La Grange and intermediate points.
+b = No local service between Chicago and Westchester and intermediate points or between Oak Park and La Grange and intermediate points. Buses stop at points between Chicago and La Grange to receive or discharge passengers.
+c = No local service between Silvis and Rock Island and intermediate points.
+d = No local service between Davenport and Muscatine and intermediate points.
+e = Passengers not carried locally between these points on this bus.
+f = Flag stop.
+(hs) = Highway stop.
+h.s. = Highway stop.
+Jct. = Junction.
+Note 2 = Passengers originating at Lewis Jct., Oakland and Council Bluffs or intermediate points destined Oskaloosa not carried. Passengers not carried locally between Lewis Jct., Oakland and Council Bluffs or intermediate points.
+Note 3 = Passengers originating at Oskaloosa, destined Lewis Jct., Oakland, Council Bluffs or intermediate points or Des Moines not carried.
+Note 4 = Passengers originating at Des Moines destined Oskaloosa not carried.
+Note 5 = See table 6657 for connecting service to and from Des Moines.
+◊ = See table 6648 for connecting service at these points for Burlington, Keokuk, Quincy, Hannibal and St. Louis.
+▲ = Direct connections to or from Bus Nos. 57 and 58-see table 6679.
+k = See table 6650 for additional service between these points.
+▬ = heavy black bar in a column: the bus ends or another begins
+q = ? not explained
+↺ = ? hooked arrow, not explained
+
+[note] Number or fraction indicates distance in miles from corner or junction to town.
+[note] The explanation is headed EXPLANATION OF REFERENCE MARKS FOR TABLES 658 & 659.
+[note] MISPRINT? The head of column No. 3 says AM, but b9 45 and the following evening times are printed bold (PM; PM also in table 6600).
+[note] MISPRINT? The head of column No. 7 says PM, but b8 15 to 11 38 are printed light (AM; AM also in table 6600).
+[note] MISPRINT? No. 4 at Maywood: printed q f, meant b f.
+
+[table 6605] Chicago-Davenport-Des Moines-Council Bluffs-Omaha
+at: 0.04 0.17 0.835 0.815
+date: 1948-05-28
+clock: Central
+cols: - 3 - 1 1C - 7 - 5 | - 8 - 2 4 6 - 6C -
+days: - Dly - Dly Dly - Dly - Dly | - Dly - Dly Dly Dly - Dly -
+name 1C = CALIFORNIA EAGLE EXPRESS
+name 7 = PACIFIC EAGLE EXPRESS
+name 5 = LOS ANGELES EAGLE EXPRESS
+name 2 = CHICAGO EAGLE EXPRESS
+name 4 = NEW YORK EAGLE EXPRESS
+name 6 = MANHATTAN EAGLE EXPRESS
+note 1,1C,7,5,8,2,6,6C rows Van Orin Jct. to Joslin = Via Princeton Table 6600
+note 1,6 rows Mineral to Lewis Jct. = Via Galesburg and Creston see Table 6600
+note 5,2 rows Mineral to Tracy = Via Galesburg see table 6600
+note #8 rows Stanzel to Omaha = To Clarinda see Table 6679
+note #10 rows Stanzel to Omaha = From Clarinda see Table 6679
+. AM . PM PM . PM . AM | ^ 6605 | . AM . AM AM PM . PM .
+. b945p . b300p b130p . b815 . a1215 | lv Chicago, Ill., 20 E. Randolph ar | . a1225 . b605 b1115 b530p . b550p .
+. ↓ . ↓ ↓ . ↓ . af | Cicero | . af . - - - . - .
+. - . - - . - . af | Berwyn (Ogden & Ridgeland) | . af . - - - . - .
+. - . - - . - . af | Lyons | . af . - - - . - .
+. - . - - . - . af | Brookfield | . af . - - - . - .
+. - . - - . - . af | Congress Park | . af . ↑ ↑ ↑ . ↑ .
+. b1020p . b335p b205p . b845 . ↓ | Oak Park (266 Lake St.) | . - . b535 b1045 b459p . b519p .
+. bf . bf bf . bf . - | Maywood (Hines Hosp. & Vaughan Gen. Hosp.) | . - . bf qf bf . bf .
+. bf . bf bf . bf . - | Westchester (Rapid Transit) | . ↑ . bf bf bf . bf .
+. b1045p . b400p b230p . b908 . a1254 | La Grange (202 No. Waiola) | . a1141p . b514 b1013 b434p . b454p .
+. 1105p . 425p 255p . 927 . 114 | Naperville (224 So. Washington) | . 1116p . 454 958 409p . 429p .
+. 1120p . 445p 315p . 947 . 129 | Aurora (56 No. Broadway) | . 1056p . 439 938 349p . 409p .
+. #1207 . #533p #403p . #1032 . #228 | ar Somonauk (Hotel Somonauk) lv | . 1008p . 357 850 301p . 321p .
+. 1218 . 544p 414p . 1043 . 240 | lv Somonauk ar | . #957p . #346 #840 #250p . #310p .
+. 1258 . 626p 456p . 1125 . 315 | Mendota (Hotel Faber) | . 915p . 304 803 208p . 228p .
+. 111 . 639p 509p . 1138 . f | La Moille (Rambo Cafe) | . 902p . f 751 155p . 215p .
+. f . - - . - . - | Van Orin Jct. | . - . - 745 - . - .
+. f . - - . - . - | Ohio | . - . - 738 - . - .
+. 134 . - - . - . - | ar Walnut lv | . - . - 730 - . - .
+. 134 . - - . - . - | lv Walnut ar | . - . - ‖657 - . - .
+. f . - - . - . - | Normandy | . - . - f - . - .
+. f . - - . - . - | Yorktown | . - . - f - . - .
+. f . - - . - . - | Joslin | . - . - 606 - . - .
+. ↓ . ‖723p ‖553p . ‖1223p . 407 | ar Sheffield (Village Cafe) lv | . 818p . 210 - 110p . 130p .
+. - . 805p 623p . 103p . 407 | lv Sheffield (Village Cafe) ar | . #805p . 210 - ‖1225p . ‖100p .
+. - . ↓ 629p . 110p . ↓ | Mineral (Conoco Oil Station) ¼ | . f . - - - . 1255p .
+. - . - f . 116p . - | Annawan (Cities Service Station) | . 754p . - - - . 1249p .
+. - . - f . 126p . - | Atkinson (City Cafe) | . 745p . - - - . 1244p .
+. - . - 652p . 136p . - | Geneseo (Blue & White Store) | . 733p . - - - . 1234p .
+▬ - . - f . f . - | Green River (h.s.) ½ | . f . - - - . f ▬
+. - . - 707p . 151p . - | Colona (h.s.) ½ | . 717p . - - - . 1217p .
+. - . - f . f . - | Carbon Cliff (h.s.) ¼ | . f . - ↑ - . f .
+[F6] f . - f . f . - | Silvis (h.s.) {c} | . f . - f - . f [F3]
+[Dly_AM] 243 . - 724p . 208p . - | East Moline (Clarke's Ser. Sta.) {c} | . 705p . - 545 - . 1204p [Dly_AM]
+640 253 . - 734p . 215p . - | Moline (1401 5th Ave.) {c} | . 655p . - 535 - . 1155 525
+650 303 . - 748p . 230p . - | Rock Island, Ill. (1824 2nd Ave.) {c} | . 645p . - 525 - . 1145 515
+700 #313 . - #805p . #247p . - | ar Davenport, Iowa (2nd & Perry) lv | . 635p . - 515 - . 1135 505
+710 324 . - 815p . 308p . - | lv Davenport, Iowa {d} ar | . ‖605p . - #500 - . #1123 #500
+f f . - f . f . - | Buffalo (Clearman Store) {d} | . f . - f - . f f
+f f . - f . f . - | Montpelier {d} | . f . - f - . f f
+755 404 . - 900p . 345p . - | ar Muscatine (Union Bus Depot) {d ◊} lv | . 520p . - 411 - . 1033 411
+▬ 404 . - 900p . 345p . - | lv Muscatine ar | . 520p . - 411 - . 1033 ▬
+. 424 . - 926p . 407p . - | Grandview Jct. (Phillips 66 Sta.) {◊} | . 500p . - 351 - . 1007 .
+. f . - f . f . - | Fredonia | . f . - f - . f .
+. 436 . - 938p . 419p . - | Columbus Jct. (Commercial Hotel) | . 448p . - 340 - . 955 .
+. f . - f . f . - | Cotter | . f . - f - . f .
+. 451 . - 953p . 434p . - | Ainsworth | . f . - f - . f .
+. 504 . - 1006p . 447p . - | lv Washington lv | . 420p . - 310 - . 926 .
+. f . - f . f . - | West Chester | . f . - f - . f .
+. f(hs) . - 1032p . f(hs) . - | Keota (Sandwich Shop) 2 | . f(hs) . - f(hs) - . 859 .
+. ‖549 . - #1059p . ‖532p . - | ar Sigourney (Parkhill Lunch) lv | . 333p . - 225 - . 832 .
+. 619 . - 1107p . 602p . - | lv Sigourney (Parkhill Lunch) ar | . #325p . - #217 - . #821 .
+. 622 . - 1110p . 604p . - | lv Sigourney (Hotel Sigourney) ar | . 322p . - 214 - . 816 .
+▬ f(hs) ▬ - 1120p ▬ f(hs) . - | Delta 2 | . f(hs) ▬ - f(hs) - ▬ 801 ▬
+. f . - f . f . - | Rose Hill (Standard Oil Sta.) | . f . - f - . f .
+. 700 . - 1150p . 635p . - | lv Oskaloosa (212 So. 1st Ave.) (Note 3) lv | . 244p . - #136 - . 733 .
+[11B] f(hs) [23] - 1210 [19] f(hs) . - | Tracy (Shell Service) ¾ | . f(hs) [22] ↑ f(hs) - [26] 711 [12A]
+[Dly_PM] 736 [Dly_PM] - 1230 [Dly_PM] 710p . #1134 | ar Knoxville (Union Bus Depot) lv | . 205p [Dly_PM] 740p 100 - [Dly_AM] 651 [Dly_PM]
+142p 736 600p - 1230 1035p 710p ▬ 1139 | lv Knoxville (Union Bus Depot) ar | ▬ 205p 200p 740p 100 - 825 651 540p
+202p 756 615p - 1248 1053p 730p . 1159 | Pleasantville (Amer & Burl. Bus Dpt.) | . 145p 145p 720p 1245 - 805 633 520p
+f f f - f f f . f | Hartford Jct. (Phillips Oil Sta.) ¼ | . f f f f - f f f
+f f f - f f f [57] f | Carlisle (Thomas Oil Sta.) | [58] f f f f - f f f
+250p #845 710p - #135 1135p #819p [Dly_PM] ‖1245p | ar Des Moines (6th & Mulberry) lv | [Dly_AM] 1255p 1255p 630p 1205 - 715 548 430p
+▬ 915 ▬ - 145 ▬ 830p 500p 115p | lv Des Moines (Note 4) ar | 1145 ‖1205p ↺ ‖530p #1150p - ▬ ‖518 ▬
+. 925 . - 155 . 839p 509p 125p | Ft. Des Moines (Parker Drugs) | 1136 1155 . 520p 1140p - . f .
+. 939 . - 209 . 853p 527p 139p | Norwalk (Crows General Store) | 1123 1141 ▬ 506p 1126p - . f .
+. 947 . - 217 . 901p f 147p | Martensdale (Miller Serv. Sta.) | f 1133 . 458p 1118p - . f .
+. 952 . - 222 . 906p f 152p | Bevington | f 1128 . 453p 1113p - . f .
+. 1000 . - 230 . 914p f 200p | Patterson | f 1120 . 445p 1105p - . f .
+. 1013 . - 243 . 927p 555p 213p | ar Winterset (Arcade Hotel) lv | 1050 1107 . 432p 1052p - . 424 .
+. 1013 . - 243 . 927p 555p 213p | lv Winterset (Arcade Hotel) ar | ↑ 1107 . 432p 1052p - . 424 .
+. f . - f . f ↓ f | Stanzel | . f . f f - . f .
+. #1052 . - #321 . #1005p . #252p | ar Greenfield (Hotel Greenfield) lv | . 1028 . 353p 1013p - . 346 .
+. 1105 . - 332 . 1011p . 300p | lv Greenfield (Hotel Greenfield) ar | . #1020 . #345p #1003p - . #340 .
+. 1113 . - 340 . 1019p . 308p | Fontanelle (Stolls Drug Store) | . 1012 . 337p 955p - . 323 .
+. f(hs) . - f(hs) . f(hs) . 323p | Bridgewater (Rexall Drug Store) 1 | . f(hs) . 322p f(hs) - . f(hs) .
+. f(hs) . - f(hs) . f(hs) . 333p | Massena (Central Cafe) 1 | . f(hs) . 312p f(hs) - . f(hs) .
+. f(hs) . - f(hs) . f(hs) . 344p | Cumberland (East Side Cafe) 1 | . f(hs) . 301p f(hs) - . f(hs) .
+. 1204p . - 430 . 1120p . 409p | Lewis (Richards Serv. Sta.) | . 921 . 236p 859p - . 238 .
+. f(hs) . - f(hs) . f(hs) . f(hs) | Lewis Jct. (Note 2) | . f(hs) . f(hs) f(hs) - . f(hs) .
+. 1228p . - 454 . 1134p . 433p | Oakland (Note 2) | . 857 . 212p 831p ↑ . 215 .
+. 109p . 645 535 . 1210 . 514p | Council Bluffs, Ia. (Note 2) | . 816 . 131p 746p 114 . 135 .
+. ‖125p . ‖705 ‖550 . #1225 . ‖530p | ar Omaha, Nebr. (16th at Jackson) lv | . 800 . 115p 730p 1259 . 120 .
+[note] Column of No. 22 below Des Moines: a hooked arrow is printed under 1255.

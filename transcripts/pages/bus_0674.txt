@@ -1,0 +1,193 @@
+format: 2
+page: bus_0674
+printed: 670
+kind: timetable
+company: American Buslines (Burlington Trailways)
+text: Friendly Bus Service Everywhere. New Air-Conditioned Buses. Low Fares
+text: Limited Service New York-St. Louis, New York-Chicago. Local Service in Missouri and Texas
+
+[signs]
+● = Limited service. Deluxe Equipment. See page 668 for additional information.
+# = Rest stop. (explained on page 671)
+‖ = Meal stop. (explained on page 671)
+♦ = Interstate only. (explained on page 671)
+♟ (a diamond on a foot) = No passengers carried locally between Dallas and Ft. Worth and intermediate points. (explained on page 671)
+⊙ = Change buses. (explained on page 671)
+■ = Interstate only; nor to or from New York City. (explained on page 671)
+J = Enters Jersey City to discharge passengers only. (explained on page 671)
+D = Limited Service-extra fare (run numbers D2, D3). (explained on page 671)
+f = ? not explained
+(ET) = Eastern Standard Time. (explained on page 671)
+(CT) = Central Standard Time. (explained on page 671)
+(MT) = Mountain Standard Time. (explained on page 671)
+(1) = Carolina Trailways. (explained on page 671)
+(2) = Virginia Trailways. (explained on page 671)
+
+[table 6570] New York-Pittsburgh-Marshall (New York-Pittsburgh-St. Louis-Dallas-El Paso-Los Angeles-San Francisco)
+at: 0.12 0.18 0.49 0.97
+date: 7-1-48
+clock: Eastern; Central from Richmond, Ind.
+cols: 43 5 D3 | D2 6 46
+days: Dly Dly Dly | Dly Dly Dly
+name 5 = Los Angeles Eagle
+name D3 = California Eagle Limited
+name D2 = Manhattan Eagle Limited
+name 6 = New York Eagle
+note 43,46 rows New York, N.Y. to Pittsburgh, Pa. = Via Philadelphia (See Table No. 7)
+note D3 rows Englewood to Terre Haute = ● beside the name
+note D2 rows Englewood to Marshall = ● beside the name
+[note] The column heads are Run Numbers; each is headed Dly PM. Bold and light print in the cells says AM or PM.
+[note] Beside the rows Norfolk to Pittsburgh in the station column, sideways: Thru Bus.
+[note] Columns of dashes only, without run number, stand at both edges of the table and between the up columns; they are not transcribed.
+600p 800p 100p | lv New York, N.Y. {♦ (ET)} ar | 1100p 600p 755p
+615p 820p ↓ | Jersey City, N.J. | ↑ J J
+630p 840p 140p | Newark | 1041p 515p 720p
+732p 940p ↓ | New Brunswick | ↑ 415p 620p
+↓ 952p ↓ | Bound Brook {■} | ↑ 403p ↑
+↓ ↓ ↓ | North Plainfield | ↑ ↑ ↑
+↓ 1000p 230p | Somerville | 927p 355p ↑
+↓ 1031p ↓ | Clinton | ↑ 324p ↑
+↓ 1058p ↓ | Phillipsburg, N.J. | ↑ 257p ↑
+↓ #1103p 330p | ar Easton, Pa. lv | 840p 252p ↑
+↓ 1118p 330p | lv Easton, Pa. ar | 840p #237p ↑
+↓ 1145p ↓ | Bethlehem | ↑ 210p ↑
+↓ 1203 420p | ar Allentown lv | 752p 152p ↑
+↓ 1252 ↓ | Hamburg | ↑ 1257p ↑
+↓ 115 ↓ | Straustown | ↑ 1240p ↑
+↓ 137 ↓ | Fredericksburg | ↑ 1218p ↑
+↓ 150 ↓ | Indian Gap Jct. | ↑ 1205p ↑
+↓ 215 637p | ar Harrisburg lv | 535p 1140 ↑
+↓ 225 645p | lv Harrisburg ar | 528p 1135 ↑
+↓ #233 ‖653p | ar Camp Hill lv | 520p 1127 ↑
+↓ 248 723p | lv Camp Hill ar | ‖448p ‖1057 ↑
+↓ 307 ↓ | New Kingston | ↑ 1038 ↑
+↓ 315 ↓ | Carlisle Inter. | ↑ 1030 ↑
+↓ 414 ↓ | Breezewood Inter. | ↑ 931 ↑
+↓ #440 ↓ | ar Midway lv | ↑ 905 ↑
+↓ 505 ↓ | lv Midway ar | ↑ #850 ↑
+↓ 620 ↓ | Irwin Inter. | ↑ 720 ↑
+↓ 645 ↓ | Wilkinsburg | ↑ 658 ↑
+↓ 653 ↓ | East Liberty | ↑ 650 ↑
+755p ‖710 1140p | ar Pittsburgh, Pa. {(ET)} lv | 1230p 630 600
+---
+. 515p 800 | lv Norfolk, Va. {(1)} ar | 400 955p .
+. 915p 1215p | lv Richmond, Va. {(2)} ar | 1155p 530p .
+. 1215 315p | ar Washington, D.C. {(2)} lv | 900p 230p .
+. 1230 340p | lv Washington, D.C. ar | 845p 155p .
+. 145 500p | lv Baltimore, Md. ar | 720p 1234p .
+. 755 1145p | ar Pittsburgh, Pa. {(ET)} lv | 1230p 600 .
+---
+. 815 1230 | lv Pittsburgh, Pa. {⊙ ♦ (ET)} ar | ‖1140 ‖450 .
+. 923 ↓ | Weirton, W. Va. | ↑ 342 .
+. 933 145 | Steubenville, Ohio | 1020 332 .
+. #959 ↓ | Point Breeze | ↑ 306 .
+. 1011 ↓ | Point Breeze | ↑ #251 .
+. 1030 ↓ | Cadiz | ↑ 232 .
+. 1128 ↓ | Cambridge | ↑ 134 .
+. 1142 ↓ | New Concord | ↑ 120 .
+. 1208p ↓ | Zanesville | 756 1254 .
+. ‖1244p ↓ | ar Hebron lv | 720 1218 .
+. 112p ↓ | lv Hebron ar | ‖650 #1158p .
+. 155p 555 | ar Columbus lv | 610 1115p .
+. 200p 605 | lv Columbus ar | 600 1110p .
+. 229p ↓ | West Jefferson | ↑ 1041p .
+. 310p 710 | Springfield | 455 956p .
+. 347p ↓ | Vandalia | ↑ 917p .
+. #357p ‖750 | ar Englewood, O. {(ET)} lv | 415 907p .
+. 417p 820 | lv Englewood, O. {(ET)} ar | 355 #852p .
+. 402p 810 | Richmond, Ind. {(CT)} | 205 702p .
+. 424p ↓ | Cambridge City | ↑ 638p .
+. 450p ↓ | Knightstown | ↑ 610p .
+. ‖510p ↓ | Cozy Hotel | ↑ 550p .
+. 535p ↓ | Cozy Hotel | ↑ ‖521p .
+. 540p ↓ | Greenfield | ↑ 516p .
+. 615p 1000 | ar Indianapolis lv | 1220 441p .
+. 620p 1010 | lv Indianapolis ar | 1213 436p .
+. 645p ↓ | Plainfield | ↑ 411p .
+. 700p ↓ | Stilesville | ↑ 353p .
+. 735p ↓ | Brazil | ↑ 316p .
+. 800p 1150 | Terre Haute, Ind. | 1033p 250p .
+. #826p ‖1215p | ar Marshall, Ill. {♦} lv | 1008p 224p .
+
+[table 6570] St. Louis-Dallas-El Paso-Los Angeles (Dallas to Tucson)
+at: 0.50 0.18 0.89 0.97
+date: 7-1-48
+clock: Central; Mountain from McNary
+cols: 7 5 3 1 | 2 4 6 8
+days: Dly Dly Dly Dly | Dly Dly Dly Dly
+name 5 = Los Angeles Eagle
+name 3 = California Eagle
+name 2 = Manhattan Eagle
+name 6 = New York Eagle
+[note] The column heads are Run Numbers. Down: 7 A (Dly AM), 7 (AM), 5A (PM), 5 (PM), 3 (PM), 1 (PM); up: 2 (AM), 4 (AM), 4A (AM), 6 (AM), 6 A (AM), 8 (PM). Columns 7 A, 5A, 4A and 6 A hold only dashes and are not transcribed. At the foot, in the Tucson row, curved arrows stand in the columns 7 A and 5A and beside column 4 (the table goes on).
+[note] Sideways in the station column beside Mineral Wells (lv) to Big Spring: Intrastate and Interstate.
+745 1130p 545p 200p | lv Dallas, Texas {♟ (CT)} ar | #755p #220 #1006 ‖301p
+847 1226 647p 302p | Ft. Worth {♟} | 653p 124 904 159p
+935 111 735p 350p | Weatherford | 605p 1239 816 111p
+↓ 135 ↓ 416p | New Salem | ↑ 1213 ↑ ↑
+↓ #154 ↓ #433p | ar Gordon Jct. lv | ↑ 1154p ↑ ↑
+↓ 209 ↓ 443p | lv Gordon Jct. ar | ↑ #1138p ↑ ↑
+↓ 216 ↓ 452p | Thurber | ↑ 1131p ↑ ↑
+↓ 236 ↓ 513p | Ranger | ↑ 1110p ↑ ↑
+↓ 246 ↓ 523p | Olden | ↑ 1100p ↑ ↑
+↓ 253 ↓ 530p | ar Eastland lv | ↑ 1053p ↑ ↑
+↓ 253 ↓ 530p | lv Eastland ar | ↑ 1053p ↑ ↑
+↓ 309 ↓ 548p | Cisco | ↑ 1035p ↑ ↑
+↓ 328 ↓ 608p | Putnam | ↑ 1015p ↑ ↑
+↓ 348 ↓ 630p | Baird | ↑ 953p ↑ ↑
+↓ 359 ↓ 741p | Clyde | ↑ 943p ↑ ↑
+#1001 ↓ #801p ↓ | ar Mineral Wells lv | 539p ↑ 750 1245p
+1016 ↓ 821p ↓ | lv Mineral Wells ar | #508p ↑ ‖725 209p
+f ↓ f ↓ | Palo Pinto | f ↑ f f
+1126 ↓ 931p ↓ | Breckenridge | 408p ↑ 610 1059
+1157 ↓ 1002p ↓ | Albany | 327p ↑ 540 1028
+‖1245p #424 #1050p ‖709p | ar Abilene lv | 239p 914p 454 940
+130p 444 1110p 745p | lv Abilene ar | #224p #843p #439 #924
+152p 505 1131p 806p | Merkel | 202p 827p 418 902
+159p 511 1137p 814p | Trent | 155p 820p 412 855
+224p 534 1159p 839p | Sweetwater | 130p 755p 349 830
+234p 543 1209 849p | Roscoe | 120p 745p 340 820
+249p 557 1223 904p | Loraine | 105p 730p 326 805
+302p 609 1235 917p | Colorado City | 1252p 717p 314 752
+337p 642 108 952p | Coahoma | 1217p 642p 241 715
+#354p ‖658 #125 #1009p | ar Big Spring lv | 1159 625p 225 700
+428p 745 150 1035p | lv Big Spring ar | ‖1130 ‖545p #200 ‖631
+455p 812 214 1059p | Stanton | 1103 518p 136 557
+522p 838 237 1122p | Midland | 1037 452p 113 534
+548p 905 300 1146p | Odessa | 1010 425p 1250 510
+‖629p #949 #326 #1227 | ar Monahans lv | 926 341p 1209 429
+719p 1009 341 1242 | lv Monahans ar | #911 #328p 1209 #415
+734p 1025 356 1257 | Pyote | 855 312p 1154p 400
+752p 1044 414 115 | Barstow | 836 253p 1136p 342
+800p 1053 422 123 | Pecos | 827 244p 1128p 334
+825p 1117 #444 145 | ar Toyah lv | 803 220p 1106p 312
+825p 1117 459 145 | lv Toyah ar | 803 220p #1044p 312
+851p 1143 524 210 | Davis Mt. Jct. | 737 154p 1019p 247
+903p 1155 536 222 | Kent | 725 142p 1007p 235
+#943p ‖1236p ‖616 #302 | ar Van Horn lv | 643 100p 927p 155
+1010p 120p 700 317 | lv Van Horn ar | ‖603 ‖1229p #907p #136
+1022p 133p 713 329 | Allamore | 541 1216p 855p 122
+1047p 159p 739 354 | Sierra Blanca {(CT)} | 526 1150 830p 1257
+1018p 130p 710 325 | McNary {(MT)} | 352 1016 656p 1123p
+1024p 137p 717 331 | Ft. Hancock | 346 1009 649p 1117p
+1044p 159p 739 351 | Tornillo | 326 947 627p 1057p
+1051p 207p 747 358 | Fabens | 319 939 619p 1049p
+f f f f | Clint | f f f f
+1112p 231p 811 419 | Ysleta | 258 915 555p 1025p
+#1135p #300p #836 #442 | ar El Paso, Tex. {(MT)} lv | 235 ‖850 530p 1000p
+1210 340p 915 510 | lv El Paso, Tex. {♦ (MT)} ar | #159 808 ‖404p #920p
+1244 414p 949 540 | Anthony, N.Mex.-Tex. | 131 740 330p 845p
+114 444p 1019 607 | ar Las Cruces, N.M. lv | 104 713 300p 815p
+114 444p 1019 607 | lv Las Cruces, N.M. ar | 104 713 300p 815p
+#223 ‖553p #1128 ‖714 | ar Deming lv | 1157p 606 151p 706p
+238 630p 1143 800 | lv Deming ar | #1142p #551 #128p #651p
+#344 #736p ‖1249p #906 | ar Lordsburg, N.M. lv | 1036p 445 1222p 545p
+404 756p 124p 926 | lv Lordsburg, N.M. ar | #1016p #425 ‖1137 ‖507p
+500 852p 220p 1022 | Bowie, Ariz. | 923p 332 1041 411p
+528 920p 248p 1050 | ar Wilcox ar | 856p 305 1013 343p
+528 920p 248p 1050 | lv Wilcox lv | 856p 305 1013 343p
+‖608 958p 328p ‖1130 | ar Benson lv | 817p 220 932 302p
+648 958p 328p 1159 | lv Benson {■} ar | 817p 220 932 302p
+#750 #1054p #430p #100p | ar Tucson {♦} lv | 715p 130 830 200p
+
+[note] MISPRINT? Table 6570, run 8 up: Mineral Wells printed 2 09 bold, between 10 59 AM at Breckenridge (f at Palo Pinto) and 12 45 PM at the other Mineral Wells line: surely 12 09 PM.

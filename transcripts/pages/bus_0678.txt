@@ -1,0 +1,123 @@
+format: 2
+page: bus_0678
+printed: 674
+kind: timetable
+company: American Buslines (Burlington Trailways)
+text: Table 6600. Friendly Bus Service EVERYWHERE. New Air-Conditioned Buses. LOW FARES
+text: DIRECT SERVICE Chicago-Burlington-Omaha. Gateway to the National Parks
+
+[signs]
+a = No local service between Chicago and Congress Park and intermediate points. No local service between Cicero and La Grange and intermediate points. (explained on page 675)
+b = No local service between Chicago and Westchester and intermediate points or between Oak Park and La Grange and intermediate points. Buses stop at points between Chicago and La Grange to receive or discharge passengers. (explained on page 675)
+k = See table 6650 for additional service between these points. (explained on page 675)
+# = Rest stop. (explained on page 675)
+‖ = Meal stop. (explained on page 675)
+f = Flag stop. (explained on page 675)
+(hs) = Highway stop. (explained on page 675)
+h.s. = Highway stop. (explained on page 675)
+† = ? not explained
+Note 5 = See table 6657 for connecting service to and from Des Moines. (explained on page 675)
+▬ = heavy black bar in a column: the bus ends or another begins
+
+[table 6600] Chicago-Galesburg-Burlington-Ottumwa-Des Moines-Creston-Council Bluffs-Omaha
+at: 0.045 0.19 0.975 0.805
+date: 1948-06-08
+clock: Central
+cols: 3 1 1c - 9f 9d 7 9b - 5 | 8 9a 9c 2 9e - 4 6 6c -
+days: Dly Dly Dly - Dly ExS Dly ExS - Dly | Dly ExS Dly Dly Dly - Dly Dly Dly -
+name 1c = CALIFORNIA EAGLE EXPRESS
+name 7 = PACIFIC EAGLE EXPRESS
+name 5 = LOS ANGELES EAGLE EXPRESS
+name 2 = CHICAGO EAGLE EXPRESS
+name 4 = NEW YORK EAGLE EXPRESS
+name 6 = MANHATTAN EAGLE EXPRESS
+note 3,1c,7,8,4,6c rows Sheffield to Des Moines = Via Davenport, see table 6605
+note 3,1c,7,5,8,2,4,6c rows Albia to Glenwood = Via Greenfield, see table 6605
+note 5,8 rows Oak Park to Westchester = Via Cicero
+note #4 rows Albia to Lucas = See table 6679
+note #9 rows Agency to Des Moines = From Centerville see table 6665
+note 9a rows Albia to Lucas = See table 6679
+note 9e rows Agency to Des Moines = To Centerville see table 6665
+PM PM PM . PM AM AM AM . AM | ^ 6600 | AM AM PM AM PM . AM PM PM .
+b945p b300p b130p . . . b815 . . a1215 | lv Chicago, Ill., 20 E. Randolph ar | a1225 . . b605 . . b1115 b530p b550p .
+b1020p b335p b205p . . . b845 . . - | Oak Park (266 West Lake St.) | ↑ . . b535 . . b1045 b459p b519p .
+bf bf bf . . . bf . . - | Maywood (2nd & Roosevelt) (Hines Hosp. & Vaughan Gen. Hosp) | - . . bf . . bf bf bf .
+bf bf bf . . . bf . . - | Westchester (Rapid Transit) | - . . bf . . bf bf bf .
+b1045p b400p b230p . . . b908 . . a1254 | La Grange (202 No. Waiola) | a1141p . . b514 . . b1013 b434p b454p .
+f f f . . . f . . f | Western Springs (h.s. ¼) | f . . f . . f f f .
+f f f . . . f . . f | Hinsdale (Shady Rest Serv. Sta.) | f . . f . . f f f .
+f f f . . . f . . f | Westmont (h.s. ¼) | f . . f . . f f f .
+f f f . . . f . . f | Downers Grove (1001 Ogden) | f . . f . . f f f .
+f f f . . . f . . f | Lisle (Ogden & Lisle Rds.) | f . . f . . f f 429p .
+1105p 425p 255p . ▬ ▬ 927 ▬ . 114 | Naperville (224 So. Washington) | 1116p ▬ ▬ 454 ▬ . 958 409p 409p .
+1120p 445p 315p . 610p 425 947 700 . 129 | lv Aurora (56 No. Broadway) lv | 1056p 613 1235p 439 608p . 938 349p 354p .
+1135p f(hs) 330p . 625p 440 f(hs) 715 . f(hs) | Oswego (Shuler Drug Store) | f(hs) 558 1220p f(hs) 553p . 923 334p f(hs) .
+1145p 510p 340p . 635p 450 1010 725 . f(hs) | Yorkville (Friedberg Store) | 1031p 548 1210p f(hs) 543p . 913 324p f(hs) .
+1154p 520p 350p . 645p 500 1019 735 . 215 | Plano (Snack Shop) | 1021p 538 1200p 410 533p . 903 314p 334p .
+1202 528p 358p . 653p 508 1027 743 . f | Sandwich (Strode's Restaurant) | 1013p 530 1152 f 525p . 855 306p 326p .
+#1207 #533p #403p . 658p 513 #1032 748 . #228 | ar Somonauk (Hotel Somonauk) lv | 1008p 525 1147 357 520p . 850 301p 321p .
+1218 544p 414p . ▬ ▬ 1043 ▬ . 240 | lv Somonauk (Hotel Somonauk) ar | #957p ▬ ▬ #346 ▬ . #840 #250p #310p .
+1228 555p 425p . . . 1054 . . f | Leland (Standard Oil Station) | 946p . . f . . 831 239p 259p .
+1240 607p 439p . . . 1106 . . f | Earlville (Motor Inn Garage) | 934p . . f . . 821 227p 247p .
+1249 f f . . . f . . 306 | ar Meriden lv | 924p . . 313 . . 811 217p 237p .
+1249 f f . . . f . . 306 | lv Meriden ar | 924p . . 313 . . 811 217p 237p .
+1258 626p 456p . . . 1125 . . 315 | Mendota (Hotel Faber) | 915p ▬ . 304 . . 803 208p 228p .
+111 639p 509p . ▬ . 1138 . . f | La Moille (Rambo Cafe) | 902p . . f . . 751 155p 215p .
+↓ f f . . . f . . f | Dover (Tunis Oil Station) | f . . f . . - 142p 202p .
+- 701p 531p . . . 1201p . . 348 | Princeton (Hotel Clark) | 840p [8C] . 229 . . - 133p 153p .
+- 712p 542p . [7B-19] . 1212p . . f | Wyanet (Amer. & Burl. Bus Depot) | 829p [Dly_PM] . f . . - 122p 142p .
+- ‖723p ‖553p . [Dly_PM] . ‖1223p . . 407 | ar Sheffield (Village Cafe) lv | 818p . . 210 . . - 110p 130p .
+- 805p 623p . 1245p . 103p . . 407 | lv Sheffield (Village Cafe) ar | #805p 800p . 210 . . - ‖1225p ‖100p .
+- 828p ↓ . 108p . ↓ ▬ . 430 | Kewanee (Union Bus Depot) | - 730p . 150 . . - 1205p - .
+- 847p - . 128p ▬ - . . 448 | Galva (Standard Service) | - 710p ▬ 130 ▬ . - 1145 - ▬
+- f - . f . - . . f | Altona (Altona Cafe) | - f . f . . - f - .
+- f - . f . - . . f | Oneida (Oneida Cafe) | - f . f . . - f - .
+- f - . f [23] - [17_11B] . f | Wataga (h.s.) | - f [22] f [20-6] . - f - [26]
+- 930p - . 218p [Dly_AM] - [Dly_AM] . #530 | ar Galesburg (67 So. Prairie) lv | - 620p [Dly_PM] 1250 [Dly_PM] . - 1100 - [Dly_PM]
+- 935p - . 445p 1230 - 815 . 545 | lv Galesburg (67 So. Prairie) ar | - ▬ 755p #1239 1100p . - 1055 - #215p
+- f - . f f - f . f | Coldbrook | - . f f f ▬ - f - f
+- 1010p - . 520p 100 - 850 . 620 | Monmouth (Union Bus Depot) | - . 725p 1209 1025p . - 1025 - 145p
+- f - . f f - f ▬ f | Kirkwood (Phillips "66" Sta.) (h.s. ¼) | - . f f f . - f - f
+- f - . f f - f . f | Biggsville, Ill. (h.s.) | - . f f f [12A] - f - f
+- #1054p - . ‖600p #144 - #930 . ‖705 | ar Burlington, Iowa lv | - . 635p 1130p 945p [Dly_PM] - 945 - 1255p
+- 1105p - . 630p 155 - 945 . 745 | lv Burlington, Ia. (C. B. & Q. Depot) ar | - . ‖615p #1115p ▬ 930p - #920 - ‖1224p
+- f - . f f - f . f | Middletown (Bailey's Tri-Ser. Sta.) | - . f f . f - f - f
+- f - . f f - f . f | Danville (Phillips "66" Oil Station) | - . f f . f - f - f
+- f - . f f - f . f | New London (117 Main St.) | - . 535p f [16-30] f - f - f
+- 1150p - . 720p 245 - 1025 . 833 | Mt. Pleasant (Brazelton Hotel) | - . 518p 1030p [Dly_PM] 840p - 835 - 1125
+- f - . f f - f . f | Lockridge (Berg Store) | - . 449p f . f - f - f
+- 1223 - . 800p 325 - 1115 . 911 | Fairfield (Leggett Hotel) | - . 430p 955p . 800p - 800 - 1045
+- f - ▬ f f - f . f | Agency | - ▬ f f . f - f - f
+- #1259 - . #844p #414 - #1159 . #954 | ar Ottumwa (Bus Depot) lv | - . 340p 920p . 720p - 725 - 1010
+- 110 - . 900p 430 - 1215p . 1005 | lv Ottumwa (115 W. Main St.) ar | - . #329p #908p . #710p - ‖645 - #959
+- 146 - [35] 940p 510 - 1255p . 1050 | ar Albia (Brawdy's Drug Store) lv | ↑ [36] 250p 825p . 630p ↑ 605 ↑ 920
+#845 ↓ #135 [Dly_PM] 1135p 710 #815p 250p [25_15] ‖1245p | ar Des Moines (6th & Milberry) lv | 1255p [Dly_PM] 1255p 630p . 430p 1205 ↑ 548 715
+915 ↓ 145 435p ▬ ▬ 830p ▬ [Dly_PM] 115p | lv Des Moines ar | ‖1205p 1200p ▬ ‖530p . ▬ #1150p ↑ ‖518 ▬
+↓ 146 ↓ . . . ↓ . 100p ↓ | lv Albia (Brawdy's Drug Store) ar | - . . - 515p . - 605 - .
+- f(hs) - . . . - . 125p - | Melrose | - . . - 448p . - f - .
+- f(hs) - . . . - . 142p - | Russell (Wright's Cafe) | - . . - 433p . - f - .
+- 228 - . . . - . 157p - | Chariton (Hotel Charitone) lv | - . . - 419p . - 525 - .
+- f(hs) - . . . - . 211p - | Lucas (Service Station) | - . . - 406p . - f - .
+- 303 - 546p . . - ▬ #235p - | ar Osceola, Bus Depot (Note 5) lv | - 1050 . - 340p ▬ - 452 - .
+- 303 - 550p . . - . 248p - | lv Osceola, 319 So. Main (Note 5) ar | - 1050 . - #313p . - 452 - .
+- f(hs) - 608p . . - . 310p - | Murray (Coleman Drug Store) | - 1032 . - 256p . - f - .
+- f(hs) - 634p . . - [37] 336p - | Afton (Rexall Drug Store) | - 1006 . - 230p [38] - f - .
+- #349 - 654p . . - [Dly_AM] #358p - | ar Creston, Bus Depot lv | - 945 . - 212p [Dly_PM] - 410 - .
+- 404 - ▬ . . - 800 406p - | lv Creston, 204 No. Elm ar | - ▬ . - ‖142p 910p - #350 - .
+- 438 - . . . - 834 446p - | lv Corning (Bacon Hotel) lv | - . . - 110p 843p - 316 - .
+- 458 - . . . - 854 518p - | ar Tenville Jct. (h.s.) lv | - . . - 1244p 817p - 256 - .
+---
+- . - . . . - 945 †550p - | ar Clarinda (See Table No. 6654) lv | - . . - †1155 . - . - .
+- . - . . . - 810 †415p - | lv Clarinda (See Table No. 6654) ar | - . . - †125p . - ↑ - .
+---
+- 458 - . . . - 859 513p - | lv Tenville Jct. (h.s.) (Case Serv. Sta.) ar | - . . - 1239p 812p - 256 - .
+- f(hs) - . . . - 912 f(hs) - | Stanton | - . . - f(hs) 757p - f(hs) - .
+- 518 - . . . - 932 536p - | Red Oak (116 Coolbaugh) lv | - . . - 1215p 737p - 237 - .
+- 543 - . . . - 950 553p - | Emerson (Shoop's Coffee Shop) lv | - . . - 1157 714p - 217 - .
+- f - . . . - 1001 f - | Hastings Jct. | - . . - f 703p - f - .
+- 601 - . . . - 1015 617p - | Malvern (Randerson's Store) | - . . - 1137 650p - 159 - .
+- 615 - . . . - 1038 634p - | ar Glenwood (Burlington Bus Depot) | ↑ . . ↑ 1120 629p ↑ 144 ↑ .
+109p 645 535 . . . 1210 1112 706p 514p | Council Bluffs, Iowa {k} | 816 . . 131p 1045 554p 746p 114 135 .
+125p ‖705 ‖550 . . . #1225 1129 725p ‖530p | ar Omaha, Nebr. (16th at Jackson) {k} lv | 800 . . 115p 1025 530p 730p 1259 120 .
+[note] Column 9d at Sheffield: a curved arrow leads from the column of No. 7 to No. 9f (No. 7B-19, 12 45 PM from Sheffield); at the foot of 9d another curved arrow leads on.
+[note] Column 9a at Sheffield: a curved arrow leads from No. 8C (No9a column) to No. 8.

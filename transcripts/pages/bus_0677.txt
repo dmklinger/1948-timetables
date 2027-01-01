@@ -1,0 +1,198 @@
+format: 2
+page: bus_0677
+printed: 673
+kind: timetable
+company: American Buslines (Burlington Trailways)
+text: Tables 6583-6585. Friendly Bus Service EVERYWHERE. New Air-Conditioned Buses. LOW FARES
+text: SHORTEST ROUTE Kansas City-Memphis. THRU THE HEART OF THE OZARKS
+
+[signs]
+X = No local service between Hoxie and Walnut Ridge and vice versa.
+Z = No local service between Kansas City and Warrensburg or vice versa.
+ø = Service temporarily suspended to Black Rock, Powhatan and Portia on Run 14 and 17.
+★ = No change of buses on all trips between Omaha and Springfield. In table 6585: Through express service. Memphis-Asheville. No change of bus.
+* = No local service between Corinth and Ala.-Miss. State Line and vice versa, on Runs 61A, 63A and 66A.
+• = No local service between Corinth and Ala.-Miss. State Line and vice versa on run 64.
+‡ = Through coaches Memphis-Chattanooga.
+(1) = Capital Trailways.
+(2) = Smoky Mountain Trailways.
+f = Flag stop.
+# = Rest stop.
+‖ = Meal stop.
+(CST) = Central Standard Time.
+(ET) = Eastern Standard Time.
+▬ = heavy black bar in a column: the bus ends here
+
+[table 6583] Kansas City-Springfield
+at: 0.035 0.14 0.50 0.465
+date: 1948-06-04
+clock: Central (CST)
+cols: 10 6 8 4 2 | 1 3 9 7 5
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+note 6 rows Lee's Summit to Shawnee Mound = Via Hwys. 71 & 35
+note 5 rows Lee's Summit to Shawnee Mound = Via Hwys. 35 & 71
+AM PM PM PM PM | ^ Run Numbers | PM PM AM AM PM
+. 1240p . . 810p | lv Sioux City, Ia. ar | 1050p . 435 1050 520p
+815 615p 100p . 100 | lv Omaha, Nebr. {★} ar | 725p . 1159p 700 140p
+944 744p 229p . 224 | Sidney, Ia. | 558p . 1032p 539 1214p
+1048 850p 331p . 326 | Clarinda, Ia. | 452p . 925p 449 1109
+1218p 953p 429p . 424 | Maryville, Mo. | 401p . 821p 338 1008
+134p 1115p 615p . 546 | St. Joseph, Mo. | 236p . 701p 230 846
+320p 100 800p . 730 | ar Kansas City, Mo. lv | 1250p . 515p 1245 700
+---
+515p 145 805p 115p 750 | lv Kansas City {Z} ar | ‖1225p 720p 445p #1220 ‖615
+f ↓ f f f | Lee's Summit {Z} | f f f f ↑
+f - f f f | Cockrel {Z} | f f f f -
+f - f f f | Lone Jack {Z} | f f f f -
+f - f f f | Elm {Z} | f f f f -
+f - f f f | Pittsville {Z} | f f f f -
+#655p - #930p #250p #920 | ar Warrensburg {Z} lv | 1052 545p 312p 1052p -
+710p - 945p 305p 935 | lv Warrensburg ar | #1037 #527p #255p #1037p -
+f - f f f | Warnick Sta. | f f f f -
+f - f f f | Post Oak | f f f f -
+f ↓ f f f | Shawnee Mound | f f f f ↑
+752p #340 1033p 355p 1015 | ar Clinton lv | 955 447p 215p 957p 420
+752p 355 1033p 355p 1015 | lv Clinton ar | 955 447p 215p 957p #405
+805p 407 1045p 407p 1027 | Deepwater | 942 433p 203p 945p 353
+f f f f f | Chloe | f f f f f
+819p 423 1058p 421p 1041 | Lowry City | 927 419p 149p 931p 338
+830p 432 1110p 433p 1053 | Osceola | 914 408p 138p 920p 328
+f f f f f | Vista | f f f f f
+#850p 451 #1130p #452p #1111 | ar Collins lv | 854 350p 120p 902p 309
+900p 451 1140p 507p 1126 | lv Collins ar | #844 #332p #102p #847p 309
+912p 501 1151p 519p 1138 | Humansville | 832 320p 1250p 835p 259
+f f f f f | Dunnegan | f f f f f
+928p 518 1206 535p 1153 | Fair Play | 815 305p 1235p 820p 242
+945p 532 1219 550p 1208p | Bolivar | 800 250p 1220p 805p 228
+f f f f f | Slagle | f f f f f
+f f f f f | Brighton | f f f f f
+f f f f f | Greene Polk Co. Line | f f f f f
+f f f f f | Long's Store | f f f f f
+f f f f f | Ourway | f f f f f
+f f f f f | Glidewell | f f f f f
+1030p ‖615 #105 ‖635p ‖100p | ar Springfield {★} lv | 715 200p 1130 715p 145
+
+[table 6583A] Springfield-Memphis
+at: 0.50 0.14 0.96 0.486
+date: 1948-06-04
+clock: Central (CST)
+cols: 14A 16 18 14 12 | 15 17 13 11 19
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+PM AM AM PM PM | ^ Run Numbers | AM PM AM PM PM
+515p 730 130 800p 135p | lv Springfield, Mo. ar | 530 1225p 1005 630p 1125p
+545p 805 200 830p 205p | Rogersville | 500 1150 932 550p 1050p
+600p 815 215 840p 215p | Fordland | 445 1135 917 535p 1040p
+610p f f f f | Diggins | f f 905 f f
+620p 832 235 900p 235p | Seymour | 427 1115 857 520p 1020p
+f f f f f | Cedar Gap | f f f f f
+640p 850 255 920p 255p | Mansfield | 407 1055 837 505p 1000p
+657p 904 310 932p 310p | Norwood | 352 1040 822 450p 945p
+712p 925 325 935p 325p | Mountain Grove | 337 1025 807 435p 930p
+f f f f f | Dunn | f f f f f
+#729p #945 #340 1000p #340p | ar Cabool lv | 320 1010 750 420p 915p
+745p 955 350 1000p 355p | lv Cabool ar | #300 1010 #740 #410p #900p
+805p 1020 410 #1030p 415p | Willow Springs | 240 #950 720 350p 840p
+f 1035 f f f | Pomona | f f 705 f f
+840p 1105 440 1110p 450p | West Plains | 210 845 645 310p 800p
+▬ f f f f | Brandsville | f f ▬ f f
+. 1140 505 1135p 525p | Koshkonong | 135 805 . 230p 725p
+. ‖1155 ‖520 #1150p ‖540p | ar Thayer lv | 120 750 . 215p 710p
+. 1215p 540 1210 605p | lv Thayer ar | #100 #720 . ‖155p ‖640p
+. #1225p 545 1220 610p | ar Mammoth Spg., Ark. lv | 1255 710 . 150p 635p
+. 1235p 545 1220 615p | lv Mammoth Spg., Ark. ar | 1255 #700 . 145p 630p
+. 120p 625 100 700p | Hardy | 1210 610 . 1255p 545p
+. 135p 645 120 720p | Williford | 1150p 550 . 1230p 525p
+. 155p 705 140 740p | Ravenden | 1130p 530 . 1205p 505p
+. 215p 720 155 755p | Imboden | 1115p 515 . 1150 450p
+▬ 235p 740 ø 810p | Black Rock | f ø ▬ 1135 435p
+[20] f f ø f | Powhatan | f ø [21] f f
+. 255p 800 ø 835p | Portia | f ø . 1115 415p
+[Dly_AM] #310p #820 #235 #855p | ar Walnut Ridge {X} lv | 1025p 425 [Dly_PM] 1100 400p
+1030 325p 835 250 910p | lv Walnut Ridge {X} ar | #1005p #357 720p #1040 #330p
+1035 330p 840 255 915p | ar Hoxie {X} lv | 1000p 352 715p 1035 325p
+f f f f f | Sedgwick | f f f f f
+1100 355p 910 320 940p | Bono | 935p 330 650p 1010 300p
+1120 415p 930 340 1000p | Jonesboro | 920p 315 635p 955 245p
+1150 445p 1005 405 1030p | Truman | 850p 245 605p 920 215p
+1225p 505p 1030 425 1055p | Marked Tree | 825p 225 540p 855 150p
+1235p 515p 1040 435 1105p | Tyronza | 815p 215 530p 845 140p
+f f f f f | Turrell Jct. | f f f f f
+105p 550p 1110 510 1135p | Marion | 745p 140 455p 815 110p
+120p 605p 1125 520 1145p | W. Memphis, Ark. | 730p 125 445p 805 1255p
+150p 630p 1155 545 1215 | ar Memphis, Tenn. lv | 700p 100 420p 740 1230p
+
+[table 6584] Jefferson City-Rolla-Salem-Cabool
+at: 0.04 0.47 0.375 0.655
+date: 1948-06-04
+clock: Central (CST)
+cols: 32 42 | 31 41
+days: Dly Dly | Dly Dly
+text: A brace in the empty columns at both sides holds the rows Rolla to Yancy Mills.
+PM AM | ^ Run Numbers | AM PM
+600p 930 | lv Jefferson City, Mo. ar | 1100 915p
+625p 955 | Westphalia | f 849p
+645p 1010 | Freeburg | 1020 832p
+700p 1025 | Vienna | 1005 815p
+f 1050 | Vichy | f 755p
+#730p #1105 | ar Rolla lv | 930 735p
+735p 1110 | lv Rolla ar | #925 #725p
+f f | Elk Prairie | f f
+f f | Lake Springs | f f
+815p 1155 | Salem | 845 645p
+f ↓ | Yancy Mills | f ↑
+803p ↓ | Edgar Springs | 856 ↑
+823p 1237p | Licking | 836 515p
+f f | Oscar | f f
+840p 1254p | Raymondville | 820 458p
+850p 104p | Houston | 810 445p
+f 117p | Simmons | f f
+915p 128p | ar Cabool, Mo. lv | 745 420p
+
+[table 6585] Memphis-Corinth-Florence-Chattanooga-Asheville
+at: 0.37 0.486 0.96 0.80
+date: 1948-05-26
+clock: Central (CST); Eastern from Cleveland east
+cols: 68A 72 66A 66 64A 64 62A 60A 60 | 75 61 65 61A 63 63A 65A 59A 67A
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly
+name 68A = ★ The Rhododendron Express
+name 67A = ★ The Dixie Belle Express
+PM PM PM PM PM AM AM AM AM | ^ Run Numbers | AM AM AM PM PM PM AM PM AM
+720p 510p 410p 410p ‡1215p 900 555 ‡1230 805 | lv Memphis, Tenn. ar | 825 1040 1159 1215p 825p ‡510p 345 ‡1115p 710
+↓ 550p 440p 440p 1240p 930 625 1255 835 | Germantown | 750 1015 1125 1140 750p 440p f 1045p ↑
+↓ 600p 450p 450p f 935 f f 845 | Forest Hill | 740 1005 1115 1132 740p 430p f f ↑
+↓ f f f f f f f 850 | Bailey | f f 1110 f f f f f ↑
+800p 620p 505p 505p 105p 950 640 120 905 | Collierville | 725 950 1100 1120 725p 420p 300 1025p 630
+↓ 635p 515p ↓ 115p ↓ 650 f ▬ | Rossville | 705 ↑ . f ↑ 405p 245 1010p ↑
+- 650p 530p - 125p - 705 147 . | Moscow | 650 - . 1050 - 350p 230 955p -
+- 715p 545p - 140p - 718 f . | La Grange | 630 - . 1035 - 335p 215 940p -
+- f f - f - f f . | Midway | f - . f - f f f -
+- 725p 555p - 145p - 723 208 . | Grand Jct. | 620 - . 1030 - 330p 210 935p -
+- ▬ 605p - 155p - 730 f . | Saulsbury | ▬ - . 1020 - 320p 200 925p -
+- . f - f - f f . | Rogers Spg. | . - . f - 310p f f -
+- . #630p - #220p - 748 #245 . | ar Middleton lv | . - . 955 - 253p 137 900p -
+- . 635p - 235p - 753 300 . | lv Middleton ar | . - . #945 - #245p #127 #845p -
+- . 645p - 245p - 806 f . | Pocahontas | . - . 935 - 230p 115 830p -
+- . 705p ↓ 305p ↓ 824 f . | Ramer | . ↑ . 915 ↑ 210p 1255 810p -
+- . ↓ 520p ↓ f ↓ ↓ . | Three Way, Miss. | . 930 . ↑ f ↑ ↑ ↑ -
+- . - 530p - 1010 - - . | Mt. Pleasant | . 920 . - 705p - - - -
+- . - 540p - 1020 - - . | Slayden | . 910 . - 655p - - - -
+- . - 630p - 1115 - - . | ar Walnut lv | . 820 . - 605p - - - -
+↓ . ↓ 630p ↓ 1125 ↓ ↓ . | lv Walnut ar | . 815 . ↑ #550p ↑ ↑ ↑ ↑
+#958p . 730p 710p 330p 1210p 850 350 . | ar Corinth lv | . 730 . 850 510p 145p 1230 745p 433
+1008p . *730p ▬ 330p •1210p 850 350 . | lv Corinth ar | . ▬ . *850 505p *145p 1230 745p #422
+↓ . *750p . 350p •1230p 910 f . | Burnsville | . . . *825 445p *120p 1205 720p ↑
+1040p . *805p . 405p •1245p 923 428 . | Iuka | . . . *810 420p *105p 1150p 705p 350
+↓ . 820p . f 100p 937 f . | Margerum, Ala. | . . . 750 405p 1250p 1135p 650p ↑
+↓ . 830p . 430p 110p 945 448 . | Cherokee | . . . 740 355p 1240p 1125p 640p ↑
+#1145p . 858p . #510p 135p 1010 ‖540 . | Tuscumbia | . . . 715 330p ‖1215p 1100p #615p #310
+↓ . 905p . 515p 142p 1015 550 . | Sheffield | . . . 710 323p 1145 1055p 545p ↑
+1155p . 915p ▬ ‡525p 150p 1025 ‡600 . | ar Florence, Ala. lv | . . . 700 315p ‡1135 1045p ‡535p 240
+1201 . ▬ 830 ‡535p 205p ▬ ‡615 . | lv Florence ar | . . . ▬ 140p ‡1125 1025p ‡525p 235
+100 . . 947 643p 321p . 723 . | Athens | . . . . 1226p 1015 918p 415p 135
+132 . . 1045 727p 412p . 807 . | Huntsville | . . . . 1141 936 835p 336p 103
+#235 . . 1158 #837p 519p . #921 . | Scottsboro, Ala. | . . . . 1028 #832 710p #232p #1212
+‖415 . . 159p? ‡1025p 710p . ‡1110 . | ar Chattanooga (1) lv | . . . . 835 ‡630 510p ‡1230p 1020p
+445 . . 445p 1040p 715p . 1215p . | lv Chattanooga (2) ar | . . . . ▬ 555 . 1215p ‖950p
+635 . . 635p 1230 905p . 205p . | Cleveland (ET) (2) | . . . . . 610 . 1225p 1000p
+1115 . . 1215 605 235 . 605p . | Canton, N.C. (2) | . . . . . 105 . 640 515p
+1150 . . 1255 640 310 . 645p . | ar Asheville, N.C. (2) lv | . . . . . 1230? . 600 440p

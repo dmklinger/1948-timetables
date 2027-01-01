@@ -1,0 +1,186 @@
+format: 2
+page: bus_0672
+printed: 668
+kind: timetable
+company: American Buslines (Burlington Trailways)
+text: Tables 6550-6554. Friendly Bus Service Everywhere. New Air-Conditioned Buses. Low Fares. Only Transcontinental Lines Under One Ownership
+text: General Offices 616 So. Michigan Ave., Chicago 5, Ill.
+
+[signs]
+# = Rest stop.
+‖ = Meal stop.
+(ET) = Eastern Standard Time.
+(CT) = Central Standard Time.
+(MT) = Mountain Standard Time.
+(PT) = Pacific Standard Time.
+♟ (a diamond on a foot) = DeLuxe Trailways.
+♦ (a plain diamond beside New York and Chicago in table 6552) = ? not explained
+‡ (two dots joined) = Santa Fe Trailways.
+⊙ = Change buses.
+a = Delivers connection to Santa Fe-St. Louis bus at 6270 Stony Island.
+t = Pacific Time.
+(1) = Carolina Trailways.
+Mon = Monday (example day)
+Tue = Tuesday (example day)
+Wed = Wednesday (example day)
+Thu = Thursday (example day)
+Fri = Friday (example day)
+Sat. = Saturday (example day)
+Sun = Sunday (example day)
+
+[note] Daylight Saving Time one hour later than times shown herein.
+[note] Box beside table 6550: California Eagle Limited, New York to Pittsburgh to Chicago and Pittsburgh to St. Louis. Manhattan Eagle Limited, Chicago to Pittsburgh to New York and St. Louis to Pittsburgh. Featuring: Fast Limited Service; Snack Bar; Steward Service; Rest Room Facilities; Free Pillows. All seats reserved - Extra Fare. Consult Local Agent For Additional Information.
+
+[table 6550] Condensed Schedule: New York-Chicago-St. Louis-Los Angeles-San Francisco
+at: 0.03 0.15 0.67 0.47
+date: 7-1-48
+clock: Standard; Eastern, Central, Mountain, Pacific as marked at the stations
+cols: - - - - - - - - | - - - - - - - -
+days: Dly Ex Dly Ex Dly Ex Dly Ex | Dly Ex Dly Ex Dly Ex Dly Ex
+kind Ex,Ex@2,Ex@3,Ex@4,Ex@5,Ex@6,Ex@7,Ex@8 = example day
+[note] All Times Shown Are Standard Time. Above the columns: Dly and the half of the day (PM PM AM PM down, AM PM AM PM up); bold and light print in the cells says AM or PM. Each time column has a column of days of an example journey beside it.
+[note] Brackets beside columns 2 and 4 (New York to Pittsburgh, both sides) and a line beside column 2 (Pittsburgh to St. Louis) join the figures of one bus. Sideways in column 4 rows Pittsburgh to St. Louis: "● Limited" (the same in the fourth column up).
+name #3 rows Springfield to Los Angeles = Los Angeles Eagle
+name #7 rows Springfield to Los Angeles = California Eagle
+name #11 rows Springfield to Los Angeles = New York Eagle
+name #15 rows Springfield to Los Angeles = Manhattan Eagle
+PM . PM . AM . PM . | ^ | AM . PM . AM . PM .
+. . 800p Mon . . 100p Mon | lv New York, N.Y. {(ET)} ar | . . 600p Fri . . 1100p Thu
+. . 1118p Mon . . 330p Mon | lv Easton, Pa. ar | . . 237p Fri . . 840p Thu
+. . 225 Tue . . 645p Mon | lv Harrisburg, Pa. ar | . . 1135 Fri . . 528p Thu
+. . 710 Tue . . 1140p Mon | ar Pittsburgh, Pa. {⊙} lv | . . 630 Fri . . 1230p Thu
+---
+. . 1015p Mon . . ↓ . | lv Philadelphia, Pa. ar | . . 333p Fri . . ↑ .
+. . 515p Mon . . 800 Mon | lv Norfolk, Va. {(1)} ar | . . 955p Fri . . 400 Fri
+. . 1230 Tue . . 340p Mon | lv Washington, D.C. ar | . . 155p Fri . . 845p Thu
+. . 145 Tue . . 500p Mon | lv Baltimore, Md. ar | . . 1234p Fri . . 720p Thu
+. . 755 Tue . . 1145p Mon | ar Pittsburgh, Pa. lv | . . 600 Fri . . 1230p Thu
+---
+. . 815 Tue . . 1230 Tue | lv Pittsburgh, Pa. {⊙ (ET)} ar | . . 450 Fri . . 1140 Thu
+. . 200p Tue . . 605 Tue | lv Columbus, Ohio {(ET)} ar | . . 1110p Thu . . 600 Thu
+. . 402p Tue . . 810 Tue | lv Richmond, Ind. {(CT)} ar | . . 702p Thu . . 205 Thu
+. . 620p Tue . . 1010 Tue | lv Indianapolis ar | . . 436p Thu . . 1213 Thu
+. . 800p Tue . . 1150 Tue | lv Terre Haute, Ind. ar | . . 250p Thu . . 1033p Wed
+. . 1230 Wed . . 415p Tue | ar St. Louis, Mo. {⊙} lv | . . 1000 Thu . . 640p Wed
+---
+♟930p Tue ♟400p Tue ‡130 Tue ♟700 Tue | lv Chicago, Ill. ar | ‡1225p Thu ♟705p Thu ♟330 Thu ♟330 Thu
+♟645 Wed ♟1245 Wed ‡1040 Tue ♟430p Tue | ar St. Louis, Mo. lv | ‡300 Thu ♟945 Thu ♟630p Wed ♟630p Wed
+---
+750 Wed 1255 Wed 1250p Tue 630p Tue | lv St. Louis, Mo. {⊙} ar | 1240 Thu 845 Thu 155p Thu 611p Wed
+240p Wed 730 Wed 810p Tue 125 Wed | lv Springfield, Mo. lv | 635p Wed 200 Thu 715 Thu 1132 Wed
+535p Wed 940 Wed 1030p Tue 330 Wed | lv Joplin, Mo. lv | 405p Wed 1153p Wed 450 Thu 920 Wed
+920p Wed 145p Wed 220 Wed 725 Wed | lv Tulsa, Okla. lv | 1230p Wed 827p Wed 125 Thu 545 Wed
+100 Thu 530p Wed 545 Wed 1055 Wed | lv Oklahoma City, Okla. lv | 845 Wed 445p Wed 1002p Wed 205 Wed
+745 Thu 1130p Wed 200p Wed 545p Wed | lv Dallas, Texas {⊙} lv | 250 Wed 1040 Wed 400p Wed 835p Tue
+847 Thu 1226 Thu 302p Wed 647p Wed | lv Ft. Worth, Texas lv | 124 Wed 904 Wed 159p Wed 653p Tue
+130p Thu 444 Thu 745p Wed 1110p Wed | lv Abilene, Texas lv | 914p Tue 454 Wed 940 Wed 239p Tue
+428p Thu 745 Thu 1035p Wed 150 Thu | lv Big Spring, Tex. {(CT)} lv | 625p Tue 225 Wed 700 Wed 1159 Tue
+1210 Fri 340p Thu 510 Thu 915 Thu | lv El Paso, Tex. {(MT)} lv | 850 Tue 530p Tue 1000p Tue 235 Tue
+404 Fri 756p Thu 926 Thu 124p Thu | lv Lordsburg, N.M. lv | 445 Tue 1222p Tue 545p Tue 1036p Mon
+800 Fri 1110p Thu 110p Thu 450p Thu | lv Tucson, Ariz. lv | 130 Mon 830 Tue 200p Tue 715p Mon
+1051 Fri 200 Fri 403p Thu 820p Thu | ar Phoenix, Ariz. {(MT)} lv | 1005p Mon 435 Tue 1030 Tue ↑ .
+218p Fri 457 Fri 717p Thu ↓ . | ar Blythe, Cal. {t (PT)} lv | 500p Mon 1140p Mon 510 Tue ↑ .
+215p Fri 550 Fri ↓ . 145 Fri | ar El Centro, Calif. {t} lv | 545p Mon 1030p Mon ↑ . 1056 Mon
+510p Fri 940 Fri ↓ . 505 Fri | ar San Diego, Calif. {t} lv | 230p Mon 700p Mon ↑ . 800 Mon
+750p Fri 1110 Fri 1235 Fri 1035 Fri | ar Los Angeles, Calif. {t ⊙} lv | 1100 Mon 600p Mon 1130p Mon 415 Mon
+930 Fri 1130 Fri . . . . | lv Los Angeles, Calif. {t ⊙} ar | 945 Mon . . 1110p Mon . .
+845 Sat. 1045p Fri . . . . | ar San Francisco, Cal. {t (PT} lv | 1000p Sun . . 1230p Mon . .
+
+[note] MISPRINT? Table 6550, first column, lv Los Angeles 9 30 in light print (AM), after arriving 7 50 PM Friday and before San Francisco 8 45 AM Saturday: surely 9 30 PM.
+
+[table 6552] New York-Pittsburgh-Chicago
+at: 0.03 0.47 0.38 0.80
+date: 6-14-48
+clock: Standard; Eastern to Toledo, Central from Angola
+cols: - - | - -
+days: Dly Dly | Dly Dly
+name #1 = Los Angeles Eagle
+name #2 = California Eagle Limited
+name #3 = New York Eagle
+name #4 = Manhattan Eagle Limited
+[note] DOWN: columns headed Dly PM, Dly PM; UP: Dly PM, Dly PM. Bold and light print in the cells says AM or PM. Brackets beside every column join New York to the Chicago street addresses.
+PM PM | ^ | PM PM
+800p 100p | lv New York, N.Y. {♦ (ET)} ar | 600p 1100p
+840p 140p | Newark, N.J. | 515p 1041p
+1000p 230p | Somerville, N.J. | 355p 927p
+1118p 330p | Easton, Pa. | 252p 840p
+1145p ↓ | Bethlehem | 210p ↑
+1203 420p | Allentown | 152p 752p
+1252 ↓ | Hamburg | 105p ↑
+225 645p | lv Harrisburg lv | 1140 535p
+#233 ‖653p | ar Camp Hill lv | 1127 520p
+248 723p | lv Camp Hill ar | ‖1057 ‖448p
+#440 ↓ | ar Midway lv | 905 ↑
+505 ↓ | lv Midway ar | #850 ↑
+‖710 1140p | ar Pittsburgh, Pa. lv | 630 1230p
+825 1230 | lv Pittsburgh, Pa. ar | ‖455 ‖1125
+#959 149 | ar East Liverpool, O. lv | 336 1005
+1025 150 | lv East Liverpool, O. ar | #321 1001
+1137 ↓ | Akron | 143 823
+1250p 406 | ar Cleveland lv | 1230 710
+1255p 410 | lv Cleveland ar | 1225 657
+150p 505 | Lorain | 1135p 607
+‖155p ‖510 | ar The Sea Gull lv | 1130p 602
+230p 540 | lv The Sea Gull ar | #1112p ‖532
+315p 615 | Sandusky | 1027p 447
+#437p 732 | ar Toledo, O. lv | 905p 325
+445p 745 | lv Toledo, O. {(ET)} ar | #859p 310
+539p 830 | ar Angola, Ind. {(CT)} lv | 605p 1220
+#615p ↓ | lv Angola (Silver Spg.) ar | #530p ↑
+722p 941 | Elkhart | 423p 1105p
+752p 1004 | South Bend | 353p 1040p
+#847p ↓ | ar Michigan City lv | 258p ↑
+858p ↓ | lv Michigan City ar | #243p ↑
+936p ↓ | Gary | 205p 915p
+1006p ↓ | ar Hammond, Ind. lv | 135p ↑
+1045p a1215p | Chicago, Ill. 6270 Stony Island {♦ (CT)} | 100p 820p
+1115p 1245p | ar Chicago, Ill. 20 E. Randolph lv | 1230p 745p
+. . | ar Chicago, Ill. 514 S. Wabash Ave. lv | 1150 705p
+
+[table 6554] Chicago-St. Louis-Dallas-El Paso-Los Angeles-San Francisco
+at: 0.38 0.48 0.96 0.80
+date: 6-20-48
+clock: Standard; Central, Mountain, Pacific as marked at the stations
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+[note] Heading of the station column: Chicago, Ill. (CT). READ DOWN columns headed PM PM PM PM AM AM; READ UP PM PM PM AM PM AM. Bold and light print in the cells says AM or PM.
+[note] Braces in the station column with the sideways words "Interstate Intrastate": one beside St. Louis (lv) to Joplin, its words running down to Oklahoma City; one beside Dallas (lv) to El Paso (ar), its words running down to El Paso (lv).
+PM PM PM PM AM AM | ^ | PM PM PM AM PM AM
+‡135 ♟935p ♟405p ‡1225p ♟935 ♟705 | lv Chicago, Ill. 514 S. Wabash Ave. ar | . . . . . .
+‡130 ♟930p ♟400p ‡1230p ♟930 ♟700 | lv Chicago, Ill. 20 E. Randolph St. ar | ‡1225p ♟505p ♟705p ♟330 ‡1105p ♟330
+‡156 ♟1000p ♟430p ‡100p ♟1000 ♟730 | lv Chicago, Ill. 6270 Stony Island ar | ‡1155 ♟445p ♟645p ♟307 ‡1035p ♟307
+‡221 ♟1030p ♟500p ‡130p ♟1030 ♟800 | lv Hammond, Ind. ar | ‡1125 ♟415p ♟615p ♟237 ‡1005p ♟237
+‡650 ♟255 ♟920p ‡555p ♟305p ♟1235p | lv Decatur, Ill. ar | ‡650 ♟1140 ♟140p ♟1025p ‡530p ♟1025
+‡1040 ♟645 ♟1245 ‡950p ♟700p ♟430p | ar St. Louis, Mo. {⊙ (CT)} lv | ‡300 ♟745 ♟945 ♟630p ‡140p ♟630p
+1250p 750 1250 . . 630p | lv St. Louis, Mo. {⊙} ar | 1240 . 845 155p . 611p
+618p 100p 557 . . 1143p | lv Lebanon lv | 815p . 335 857 . 130p
+810p 240p 730 . . 125 | lv Springfield lv | 635p . 200 715 . 1132
+1030p 535p 940 . . 330 | lv Joplin, Mo. lv | 405p . 1153p 450 . 920
+220 920p 145p . . 725 | lv Tulsa, Okla. lv | 1230p . 827p 125 . 545
+545 100 530p . . 1055 | lv Oklahoma City lv | 845 . 445p 1002p . 205
+920 350 828p . . 208p | lv Ardmore, Okla. lv | 535 . 148p 709p . 1120p
+‖1201p ‖620 #1050p . . 450p | ar Dallas, Texas {⊙} lv | 250 . 1040 400p . 835p
+200p 745 1130p . . 545p | lv Dallas, Texas {⊙} ar | 220 . 1006 301p . 755p
+745p 130p 444 . . 1110p | lv Abilene lv | 914p . 454 940 . 239p
+1035p 428p 745 . . 150 | lv Big Spring {(CT)} lv | 625p . 225 700 . 1159
+#442 1135p #300p . . 836 | ar El Paso, Tex. {(MT)} lv | 850 . 530p 1000p . 235
+510 1210 340p . . 915 | lv El Paso, Texas ar | ‖808 . #404p #920p . #159
+607 114 444p . . 1019 | lv Las Cruces, N.M. lv | 713 . 300p 815p . 104
+110p 800 1110p . . 450p | lv Tucson, Ariz. lv | 130 . 830 200p . 715p
+413p 1105 210 . . 840p | lv Phoenix lv | 1005p . 435 1030 . ↑
+↓ 153p 450 . . 119 | lv Yuma, Ariz. {(MT)} lv | 830p . 1252 ↑ . 138p
+↓ 226p 550 . . 200 | lv El Centro, Calif. {t (PT)} lv | 545p . 1030p ↑ . 1056
+↓ 530p 940 . . 700 | lv San Diego {t} lv | 230p . 700p ↑ . 800
+↓ ↓ 150p . . ↓ | lv Santa Ana, Calif. {t} lv | ↑ . ↑ ↑ . 535
+525p 1221p 320 . . ↓ | lv Wickenburg, Ariz. lv | 843p . 315 904 . ↑
+732p 223p 457 . . ↓ | lv Blythe, Calif {t} lv | 500p . 1140p 510 . ↑
+930p 425p 700 . . ↓ | lv Indio {t} lv | 247p . 925p 259 . ↑
+1115p 618p 927 . . ↓ | lv Colton {t} lv | 1228p . 728p 1258 . ↑
+1235 ‖750p 1110 . . ‖1035 | ar Los Angeles {⊙ t} lv | 1100 . 600p 1130p . 415
+. 930p . . . 1125 | lv Los Angeles {⊙ t} ar | ‖945 . . #1110p . .
+. 1249 . . . 249p | lv Bakersfield {t} lv | 553 . . 805p . .
+. 316 . . . 520p | lv Fresno {t} lv | 321 . . 525p . .
+. 845 . . . 1045p | ar San Francisco, Cal. {t (PT)} lv | 1000p . . 1230p . .
+
+[note] MISPRINT? Table 6554, first column down: headed Dly PM but the first time, 1 35 at Chicago, is in light print (AM) and fits the times after it.
+[note] MISPRINT? Table 6554, sixth column up: Decatur 10 25 in light print (AM), between St. Louis 6 30 PM and Hammond 2 37 AM: surely 10 25 PM (the fourth column up prints it bold).

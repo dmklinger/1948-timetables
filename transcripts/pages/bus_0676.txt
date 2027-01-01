@@ -1,0 +1,257 @@
+format: 2
+page: bus_0676
+printed: 672
+kind: timetable
+company: American Buslines (Burlington Trailways)
+text: Tables 6574-6582. Friendly Bus Service EVERYWHERE. New Air-Conditioned Buses. LOW FARES
+text: THROUGH COACHES Chicago-New York. THE TURNPIKE ROUTE
+
+[signs]
+(ET) = Eastern Standard Time.
+(CT) = Central Standard Time.
+# = Rest stop.
+‖ = Meal stop.
+f = Flag stop.
+• = Change buses.
+● = Limited service. Extra fare. Deluxe equipment.
+a = Connects with Santa Fe bus for St. Louis at 6270 Stony Island.
+■ = Interstate only-Nor to or from New York City.
+‡ (printed like a double dot) = Via Holland Tunnel.
+(hs) = Highway stop.
+◊ = Interstate only.
+J = Enters Jersey City only to discharge passengers.
+(1) = Virginia Trailways.
+(2) = Carolina Trailways.
+▬ = heavy black bar in a column: the bus ends here
+
+[note] MISPRINT? 6574: the head of column 6 says AM, but its first time (6 00, ar New York) is printed bold, PM.
+
+[table 6574] New York-Pittsburgh-Akron-Cleveland-Toledo-Chicago
+at: 0.04 0.14 0.415 0.80
+date: 1948-07-01
+clock: Eastern; Central from Angola, Ind. west
+cols: 43 - D-3 | 6 D-8 46
+days: Dly Dly Dly | Dly Dly Dly
+name - = LOS ANGELES EAGLE
+name D-3 = ●CALIFORNIA EAGLE LIMITED
+name 6 = NEW YORK EAGLE
+name D-8 = ●MANHATTAN EAGLE LIMITED
+note 43 = Via Philadelphia (See Table No. 7)
+note 46 = Via Philadelphia (See Table No. 7)
+PM PM PM | ^ Run Numbers | AM PM PM
+600p 800p 100p | lv New York, N.Y. (ET) ar | 600p 1100p 755p
+615p 820p ↓ | Jersey City, N.J. | J J J
+630p 840p 140p | Newark | 515p 1041p 720p
+732p 940p - | New Brunswick | 415p ↑ 628p
+↓ 952p - | Bound Brook {■} | 403p - ↑
+- ↓ - | North Plainfield {◊} | ↑ - -
+- 1000p 230p | Somerville | 355p 927p -
+- 1031p - | Clinton | 324p - -
+- 1058p - | Phillipsburg, N.J. | 257p - -
+- #1103p 320p? | ar Easton, Pa. lv | 252p 840p -
+- 1118p 330p | lv Easton, Pa. ar | #237p 840p -
+- 1145p - | Bethlehem | 210p - -
+- 1203 420p | ar Allentown lv | 152p 752p -
+- 1252 - | Hamburg | 1257p - -
+- 115 - | Straustown | 1240p - -
+- 137 - | Fredericksburg | 1218p - -
+- 150 - | Indian Gap Jct. | 1205p - -
+- 215 637p | ar Harrisburg lv | 1140 535p -
+- 225 645p | lv Harrisburg ar | 1135 528p -
+- #233 ‖653p | ar Camp Hill lv | 1127 520p -
+- 248 723p | lv Camp Hill ar | ‖1057 448p -
+- 307 - | New Kingston | 1038 - -
+- 315 - | Carlisle Inter. | 1030 - -
+- 414 - | Breezewood Inter. | 931 - -
+- #440 - | ar Midway lv | 905 - -
+- 505 - | lv Midway ar | #850 - -
+- 620 - | Irwin Inter. | 720 - -
+- 645 - | Wilkinsburg | 658 - -
+↓ 653 - | East Liberty | 650 - ↑
+755 ‖710 1140p | ar Pittsburgh, Pa. {◊} (ET) lv | 630 1230p 600
+---
+. 515p 800 | lv Norfolk, Va. (2) ar {Thru Bus} | 955p 400 .
+. 915p 1215p | lv Richmond, Va. (1) ar {Thru Bus} | 530p 1155p .
+. 1215 315p | ar Washington, D.C. (1) lv {Thru Bus} | 230p 900p .
+. 1230 340p | lv Washington, D.C. ar {Thru Bus} | 155p 845p .
+. 145 500p | lv Baltimore, Md. ar {Thru Bus} | 1234p 720p .
+. 755 1145p | ar Pittsburgh, Pa. lv {Thru Bus} | 600 1230p .
+---
+. [5B] [D3B] | Run Numbers | [6B] [D2B] .
+. 825 1230 | lv Pittsburgh, Pa. {◊} (ET) ar | ‖455 ‖1125 .
+. 843 - | Crafton | 436 - .
+. 901 - | Imperial | 418 - .
+. 909 - | Clinton, Pa. | 410 - .
+. 938 - | Chester, W. Va. | 341 - .
+. #944 149 | ar East Liverpool, Ohio lv | 336 1005 .
+. 959 150 | lv East Liverpool, Ohio ar | #321 1001 .
+. 1025 - | Lisbon | 255 - .
+. 1040 - | Salem | 240 - .
+. 1058 - | Deerfield | 222 - .
+. 1107 - | Edinburg | 213 - .
+. 1137 - | Akron | 143 823 .
+. ↓ - | Ravenna | ↑ - .
+. 1215p - | Bedford | 105 - .
+. 1250p 406 | ar Cleveland lv | 1230 710 .
+. 1255p 410 | lv Cleveland ar | 1225 652 .
+. 150p 505 | Lorain | 1135p 607 .
+. 155p ‖510 | ar The Sea Gull lv | 1130p 602 .
+. 230p 540 | lv The Sea Gull ar | #1112p #532 .
+. 243p - | Vermillion | 1059p - .
+. 259p - | Huron | 1043p - .
+. 315p 615 | Sandusky | 1027p 447 .
+. 335p - | Gypsum {(hs)} | 1007p - .
+. 342p - | Port Clinton | 1000p - .
+. #437p 732 | ar Toledo lv | 905p 325 .
+. 445p 745 | lv Toledo ar | #859p 310 .
+. 550p - | Fayette | 754p - .
+. 624p - | Columbia, Ohio (ET) | 720p 140 .
+. 539p 830 | Angola, Ind. (CT) | 605p 1220 .
+. ‖544p - | ar Silver Springs lv | 600p - .
+. 615p - | lv Silver Springs ar | ‖530p - .
+. 642p - | La Grange | 503p - .
+. 722p 941 | Elkhart | 423p 1105p .
+. 742p - | Mishawaka | 403p - .
+. 752p 1004 | South Bend | 353p 1040p .
+. ‖847p - | ar Michigan City lv | 258p - .
+. 858p - | lv Michigan City ar | #243p - .
+. 936p? - | Gary | 205p 915p .
+. 951p - | E. Chicago | 150p - .
+. 1006p ↓ | Hammond, Ind. | 135p ↑ .
+= Chicago, Ill. ◊ (CT)
+. 1045p a1215p | ar 6270 Stony Island Ave. lv | 100p 820p .
+. 1115p 1245p | ar 20 E. Randolph St. lv | 1230p 745p .
+. . . | ar 24 E. Roosevelt Rd. lv | 1155 710p .
+. . . | ar 514 S. Wabash Ave. lv | 1150 705p .
+
+[table 6580] New York-Philadelphia-Pittsburgh
+at: 0.42 0.14 0.625 0.47
+date: 1948-07-01
+clock: Eastern
+cols: 43 | 46
+days: Dly | Dly
+text: Heading printed PITTHSBURGH
+PM | ^ Run Numbers | ‡PM
+600p | lv New York City (ET) ar | 755p
+615p | Jersey City, N.J. | J
+630p | Newark | 720p
+645p | Elizabeth | 705p
+732p | New Brunswick | 620p
+804p | Princeton | 548p
+825p | Trenton | 530p
+950p | Camden, N.J. | 405p
+#1000p | ar Philadelphia lv | 355p
+1015p | lv Philadelphia {◊} ar | #333p
+1040p | 69th St. Term. (Upper Darby) | 305p
+1100p | Paoli | 233p
+1121p | Downingtown | 216p
+1133p | Coatesville | 203p
+#1218 | ar Lancaster ar | 123p
+1243 | lv Lancaster ar | #113p
+102 | Columbia | 1253p
+125 | York | 1233p
+149 | Abbottstown | 1203p
+155 | New Oxford | 1155
+211 | Gettysburg, Pa. | 1142
+230 | Emmitsburg, Md. | 1128
+#250 | ar Rouzerville, Pa. lv | 1105
+335 | lv Rouzerville, Pa. ar | ‖1035
+339 | Waynesboro | 1031
+351 | Greencastle | 1019
+409 | Mercersburg | 1001
+426 | McConnellsburg | 944
+459 | Breezewood | 911
+513 | Everett | 857
+#524 | ar Bedford, Pa. lv | 846
+529 | lv Bedford, Pa. ar | #831
+710 | Irwin Inter. | 650
+732 | Wilkinsburg | 628
+740 | East Liberty | 620
+755 | ar Pittsburgh, Pa. {◊} ET lv | 600
+
+[table 6580A] Pittsburgh-Baltimore-Washington-Norfolk
+at: 0.625 0.14 0.97 0.47
+date: 1948-07-01
+clock: Eastern
+cols: 58 56 | 53 55
+days: Dly Dly | Dly Dly
+name 58,53 = THE HORNET
+name 56,55 = THE WASP
+text: EXPRESS SERVICE... THROUGH BUSES PITTSBURGH-NORFOLK
+PM AM | ^ Run Numbers | AM PM
+1230p 600 | lv Pittsburgh, Pa. {◊} (ET) ar | ‖755 #1145p
+1250p 620 | East Liberty | 740 1130p
+1258p 628 | Wilkinsburg | 732 1122p
+125p 650 | Irwin Inter. | 710 1055p
+#306p #831 | ar Bedford lv | 529 914p
+317p 846 | lv Bedford ar | #524 #857p
+328p 857 | Everett | 513 846p
+342p 911 | Breezewood | 459 832p
+415p 944 | McConnellsburg | 426 759p
+432p 1001 | Mercersburg | 409 742p
+450p 1019 | Greencastle | 351 724p
+502p 1031 | Waynesboro | 339 716p
+‖506p #1035 | ar Rouzerville lv | 335 712p
+536p 1050 | lv Rouzerville ar | #327 #642p
+553p 1107 | Emmitsburg, Md. | 312 627p
+607p 1121 | Taneytown | 258 613p
+625p 1139 | Westminster | 240 555p
+720p 1234p | ar Baltimore lv | 145 500p
+720p 1234p | lv Baltimore ar | 145 455p
+732p 1246p | Halethorpe | 138 448p
+818p 127p | College Park | 1257 407p
+822p 131p | Hyattsville, Md. | 1253 403p
+#845p ‖155p | ar Washington, D.C. {◊} lv | 1230 340p
+900p 230p | lv Washington, D.C. (1) ar | #1215 #315p
+#1155p ‖530p | ar Richmond, Va. (1) lv | #915p ‖1215p
+400 955p | ar Norfolk, Va. (2) lv | 515p 800
+---
+230 605p | ar Charlottesville, Va. (1) lv | 920p 1035
+700 1020p | ar Raleigh, N.C. (2) lv | 500p 630
+
+[table 6581] St. Louis-Fenton-Salem-Cabool
+at: 0.44 0.47 0.97 0.805
+date: 1948-06-15
+clock: Central (CST)
+cols: 48 3 52 1 50 46 7 5 | 6 49 51 8 47 2 45 4
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+PM PM PM PM PM AM AM AM | ^ Run Numbers | AM AM PM PM PM PM PM AM
+800p 630p 410p 1250p 100p 800 750 1255 | lv St. Louis, Mo., American Dpt, 617 Broadway ar | 845 1105 1250p 155p 440p 611p 955p 1240
+f ↓ f ↓ f f ↓ f | Gardenville | f f f ↑ f ↑ f ↑
+f - f - f f - f | Afton | f f f - f - f -
+f - f - f f - f | Sappington | f f f - f - f -
+f - f - f f - f | Jct. 30 & 61 | f f f - f - f -
+840p - 450p - 140p 840 - 144 | Fenton | 754 1027 1210p - 400p - 912p -
+850p - 500p - 150p 850 - 155 | High Ridge | 743 1015 1159 - 345p - 900p -
+858p - 507p - 158p 858 - 202 | House Springs | 736 1005 1151 - 335p - 850p -
+908p - 517p - 208p 908 - 209 | Cedar Hill | 729 955 1140 - 325p - 840p -
+913p - f - 213p 913 - f | Dittmar | f 949 f - 319p - 834p -
+f - f - f f - f | Oermann | f f f - f - f -
+920p - 530p - 220p 920 - 220 | Grubville | 718 941 1127 - 311p - 826p -
+928p - 540p - 228p 928 - 227 | Lonedell | 711 933 1111 - 303p - 818p -
+f - f - f f - - | Jct. 30 & 13 | f f f - f - f -
+f ↓ f ↓ f f ↓ - | Jct. 30 & K | f f f ↑ f ↑ f ↑
+945p 808p 555p 230p 245p 945 928 240 | St. Clair | 658 918 1105 1218p 248p 433p 803p 1104p
+f 823p f 245p f f 943 254 | Stanton | 643 f f 1203p f 418p f 1058p
+1007p 831p 620p 253p 307p 1007 951 302 | ar Sullivan {#} lv | 635 855 1040 1155 225p 1050 740p 1050p
+1017p 851p 630p 313p 317p 1017 1005 312 | lv Sullivan {#} ar | 555 844 1030 1124 214p 1036 729p 1036p
+1027p 902p 640p 324p 327p 1027 1016 321 | Bourbon | 544 834 1020 1113 204p 1026 719p 1026p
+1044p 918p 655p 340p 344p 1044 1032 335 | ar Cuba | 529 817 1003 1057 147p 1011 702p 1011p
+1044p 918p 655p 340p 344p 1044 1032 335 | lv Cuba | 529 817 1003 1057 147p 1011 702p 1011p
+↓ 951p 735p 413p ↓ ↓ 1105 405 | Rolla | 458 ↑ 930 1024 ↑ 940 ↑ 940p
+1055p ▬ ↓ ▬ 355p 1055 ▬ ▬ | Steelville | ▬ 805 ↑ ▬ 135p ▬ 650p ▬
+1110p . - . 410p 1110 . . | Cherryville | . 750 - . 120p . 635p .
+f . - . f f . . | Sligo | . f - . f . f .
+f . - . f f . . | Howes | . f - . f . f .
+1145p . - . 445p 1145 . . | ar Salem lv | . 715 - . 1245p . 600p .
+1205 . - . ▬ 1205p . . | lv Salem {#} ar | . ▬ - . 1234p . 550p .
+f . ↓ . . f . . | Rhyse | . . ↑ . f . f .
+1237 . 823p . . 1237p . . | ar Licking lv | . . 836 . 1201p . 515p .
+1237 . 823p . . 1237p . . | lv Licking ar | . . 835 . 1202p . 515p .
+f . f . . f . . | Oscar | . . f . f . f .
+1254 . 840p . . 1254p . . | Raymondville | . . 820 . 1145 . 458p .
+104 . 850p . . 104p . . | Houston | . . 810 . 1138 . 445p .
+117 . f . . 117p . . | Simmons | . . f . 1128 . f .
+128 . 915p . . 128p . . | ar Cabool, Mo. lv | . . 745 . 1115 . 420p .
+note 5 = Rows Jct. 30 & 13 and Jct. 30 & K are printed with dashes in column 5.
+[note] MISPRINT? 6581 run 47 at Licking: printed 1201 on the ar ... lv row (upper) and 1202 on the lv ... ar row (lower); reading up the bus arrives 1201 and leaves 1202 as the times stand.
