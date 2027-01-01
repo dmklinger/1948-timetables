@@ -60,6 +60,8 @@ export class Cars {
     const joint = (x, y) => `${x.id}>${y.id}`, set = (k, s) => known.set(k, Math.max(known.get(k) || 0, s)), apart = ({ vs, ws }, i) => this.across(vs[i - 1], vs[i], ws[i][0].p), back = ({ ws }, i) => ws[i - 1].slice(0, -1).some(q => q.p === ws[i].at(-1).p) || ws[i].slice(1).some(q => q.p === ws[i - 1][0].p);      // known: 2 by a list, 1 by its name, its number or the time, 0 they only meet
     const put = ({ vs, ws }, had, [i, k], [j, m], go) => { const key = [i, k, j, m, ...go].join(); if (had.has(key)) return; had.add(key); const w = ws.slice(i, j + 1); w[0] = w[0].slice(k); w[w.length - 1] = ws[j].slice(j === i ? k : 0, m + 1); out.push({ vs: vs.slice(i, j + 1), ws: w, go }); };
     all.forEach((c, h) => {
+      // what the tables print as one train, with a branch or under two numbers (units.mjs), is one all the way, though the lists have its sleeping cars only for a part: No. 703 of the Will Rogers goes to Paris, and the sleeper to Fort Smith
+      if (c.vs.length > 1 && c.vs.every((v, i) => !i || this.kin(c.vs[i - 1], v) && !back(c, i))) put(c, new Set(), [0, 0], [c.vs.length - 1, c.ws.at(-1).length - 1], [c.ws[0][0].p, c.ws.at(-1).at(-1).p, false]);
       const had = new Set(), cut = c.vs.map((v, i) => i > 0 && apart(c, i)); found[h] = found[h].filter(r => !(r.worth < 1 && r.by.every(v => this.of(v).ways.get(r.key).else_)) && !cut.some((k, i) => k && i > r.a[0] && i <= r.z[0])); for (const r of found[h]) if (r.by[r.worth < 1 ? 'every' : 'some'](v => best.get(`${v.id} ${r.key}`) === r.worth)) { for (let i = r.a[0] + 1; i <= r.z[0]; i++) { sure[h].add(i); set(joint(c.vs[i - 1], c.vs[i]), 2); } put(c, had, r.a, r.z, [r.from, r.to, true]); }
       for (let i = 1; i < c.vs.length; i++) set(joint(c.vs[i - 1], c.vs[i]), !cut[i] && !back(c, i) && this.same(c.vs[i - 1], c.vs[i], c.ws[i][0].p, ((c.ws[i][0].dep - c.ws[i - 1].at(-1).arr) % 1440 + 1440) % 1440) ? 1 : 0);
     });
@@ -69,6 +71,10 @@ export class Cars {
       const a = i - 1; while (i < vs.length - 1 && on(i + 1)) i++; if (vs.slice(a + 1, i + 1).some((v, k) => known.get(joint(vs[a + k], v)) < 2)) put(c, had, [a, 0], [i, ws[i].length - 1], [ws[a][0].p, ws[i].at(-1).p, false]);      // else the lists have where its cars go, and it is not here
     } }); return out;
   }
+  /** Were two trips one until units.mjs cut them? */
+  kin(x, y) { const k = this.n.kin?.get(x.id); return k !== undefined && k === this.n.kin.get(y.id); }
+  /** Are two trains each other's way back? An odd number beside an even one does not say so: the cars from Louisville to New York come with No. 327 of the St. Louisan and go on with No. 32. */
+  home(x, y) { return this.n.returnOf(x) === y && this.n.returnOf(y) === x; }
   /** Do two trains use stations in a town that no cars go between (stations.txt)? Those of the New Haven that come to Grand Central hand nothing over to the Pennsylvania. */
   across(x, y, p) {
     const { n } = this, only = n.split.get(p); if (!only) return false; const [a, b] = [x, y].map(v => new Set(n.mine(v).flatMap(l => l.nodes).filter(q => q.p === p).flatMap(q => n.halts(q)).map(q => n.stn[q.c]).filter(s => s >= 0)));
@@ -85,11 +91,14 @@ export class Cars {
       if (!a && !e.any && z?.[0] > h) { const p = at[0], k = nearest(p); if (k < last[h] && beyond(p, ws[h][k], ws[h].at(-1), to, vs.slice(h + 1))) { a = [h, k]; from = p; } } else if (!z && !e.any && a?.[0] < h) { const p = at[1], k = nearest(p); if (k && beyond(p, ws[h][k], ws[h][0], from, vs.slice(0, h))) { z = [h, k]; to = p; } }
       if (!a || !z || a[0] >= z[0] || h < a[0] || h > z[0]) continue; const on = vs.slice(a[0], z[0] + 1), by = on.filter(v => this.of(v).ways.has(key)), firms = new Set(by.map(v => n.ownerOf(v))), without = on.filter(v => !by.includes(v) && this.of(v).full && !by.some(w => (g => g.joined && this.numbers(v).some(k => g.nos.includes(k)) || this.told(g, v, n.ownerOf(w)))(this.of(w).ways.get(key)))); if (without.some(v => firms.has(n.ownerOf(v))) || without.length && by.every(v => this.of(v).ways.get(key).any)) continue;      // a company says of each of its trains the same, and a list without a train nothing against one that has a list, nor does that of a train that the other list has by its number, or names: from C. B. & Q. No. 40
       const loose = by.filter(v => this.of(v).full && this.of(v).ways.get(key).any), sure = by.filter(v => !loose.includes(v)), worth = by.length - loose.length / 2 - without.length, o = out.get(key); if (worth >= 0 && !(o && o.z[0] - o.a[0] >= z[0] - a[0])) out.set(key, { key, from, to, a, z, by: sure.length ? sure : by, begins: from === at[0] && on_(a[0], from), ends: to === at[1] && on_(z[0], to), worth: worth - (ws[a[0]][a[1]].p !== from) - (ws[z[0]][z[1]].p !== to) });      // the whole way rather than a part of it
-    } }); return [...out.values()];
+    } });
+    // no car goes back over the towns where it has been: one from Dallas to St. Louis does not go south to Waco with No. 1, to come by Dallas again with No. 2. One town twice may be a station where the train turns. Nor does any train hand its cars to the one that is its own way back
+    const again = ({ a, z }) => { if (vs.slice(a[0] + 1, z[0] + 1).some((v, i) => this.home(vs[a[0] + i], v))) return true; const l = ws.slice(a[0], z[0] + 1).map((w, i, m) => w.slice(i ? 1 : a[1], i === m.length - 1 ? z[1] + 1 : undefined).map(q => q.p)), been = new Set(), twice = new Set(); for (const w of l) { for (const p of w) if (been.has(p)) twice.add(p); for (const p of w) been.add(p); } return twice.size > 1 || twice.has(l[0][0]) || twice.has(l.at(-1).at(-1)); };
+    return [...out.values()].filter(r => { if (!again(r)) return true; if (process.env.SAY) console.log('BACK', vs.slice(r.a[0], r.z[0] + 1).map((v, i) => `${v.title || '-'} ${n.numberOf(v)} from ${n.places[(i ? ws[r.a[0] + i][0] : ws[r.a[0]][r.a[1]]).p].label}`).join(' | '), '>', n.places[r.to].label); return false; });
   }
   /** Whether a train goes on as the next one though no list has its cars: under its name or its number, unless the lists of one of them have cars only as far as the town where they meet. The City of Portland goes to Portland, whatever its table says of Seattle. */
   same(x, y, p, wait) {
-    const kin = v => this.n.kin?.get(v.id); if (kin(x) !== undefined && kin(x) === kin(y)) return true;      // one train that was cut where its number changes, or where a branch leaves it (units.mjs)
+    if (this.kin(x, y)) return true;      // one train that was cut where its number changes, or where a branch leaves it (units.mjs)
     const { n } = this, l = [x, y].map(v => this.of(v).listed), only = (v, a, k) => {      // a: the end of its cars that is there, k: the stop at the other end of its line
       const ways = [...this.of(v).ways.values()].filter(e => !e.any).map(e => e.at[e[a]]), { own } = this.of(v), far = own[0].at(k); return ways.includes(p) && !ways.some(q => !own.some(o => o.includes(q)) && (n.miles(q, p) ?? 1e4) < (n.miles(q, far) ?? 1e4));
     }; if (only(x, 'to', 0) || only(y, 'from', -1)) return false;

@@ -86,6 +86,7 @@ def load(n,P=None):
         keep=[]
         for x in out:
             h=new.get(x['_host']); size=sum(map(len,x['segments']))
+            if h is not None and 'branch' in x and not x.get('feeder') and any(y.get('feeder') and y['_host']==x['_host'] for y in out): keep.append(x); st['branches beside feeders']+=1; continue      # 'New York 7:50, St. Louis 3:40 | St. Louis 5:30 ... San Antonio | lv Denison 7:25, ar Fort Worth 9:55': the cars from New York do not go to Denison without the train
             if h is not None and ('branch' in x or size<2):
                 h['segments']=h['segments']+x['segments']; h['_more']=True; st['branches' if 'branch' in x else 'singles']+=1
             else: keep.append(x)

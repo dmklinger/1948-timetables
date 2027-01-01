@@ -582,13 +582,17 @@ class Far:
                 Q=json.loads(f.read_text(encoding='utf8'))
                 for n in headed(Q,'printed'): s.by[f.stem.split('_')[0],n]=Q
         Q=s.by.get((P['page'].split('_')[0],page)); return next((x['text'] for x in (Q['signs']+[y for t in Q['tables'] for y in t['signs']] if Q else []) if x['sign']==sign),None)
+def said_of_clock(P):
+    """'Train times in California are "California Daylight Saving" time', over the page or in a note on it -> {'clock': 'CA'} (clocks.page)"""
+    L=[h['text'] for h in P['head'] if h['key']=='text']+[s for n in P['notes'] for s in n['text'] if not s.startswith('MISPRINT')]
+    return {'clock':k} if (k:=clocks.page(L)) else {}
 def page(name,far=Far()):
     P=json.loads((IN/f'{name}.json').read_text(encoding='utf8')); book=name.split('_')[0]; T=[table(P,t,i,far) for i,t in enumerate(P['tables'])]
     for t,b in zip(P['tables'],T):      # 'All Trains Daily except as otherwise noted' over a table, or over the page: what has no sign runs daily
         if any(re.search(r'(?i)\bdaily,? (?:except|unless)(?: as| where)?(?: otherwise)? (?:noted|shown|indicated|specified)',v or '') for v in [t.get('title'),*(h['text'] for h in t['head']),*(a['text'] for a in t['about']),*(h['text'] for h in P['head'])]):
             for x in b['trips']:
                 if x['days'] is None: x['days']='daily'; x['days_from']='table'
-    doc=dict(mode='train' if book=='rail' else 'bus',guide='Official Guide of the Railways' if book=='rail' else 'Official Motor Coach Guide',issue='1948-04' if book=='rail' else '1948-07',pdf_page=int(name.split('_')[1]),sideways=False,masthead=' / '.join(headed(P,'company')),source='baseline',kinds=headed(P,'kind'),tables=[t for t in T if t['trips']])
+    doc=dict(mode='train' if book=='rail' else 'bus',guide='Official Guide of the Railways' if book=='rail' else 'Official Motor Coach Guide',issue='1948-04' if book=='rail' else '1948-07',pdf_page=int(name.split('_')[1]),sideways=False,masthead=' / '.join(headed(P,'company')),source='baseline',kinds=headed(P,'kind'),**said_of_clock(P),tables=[t for t in T if t['trips']])
     have=Counter((t['line'],r['line'],c['raw']) for t in P['tables'] for r in t['rows'] if r['type'] in('stop','trip') for j,c in enumerate(r.get('cells',[])) if c['t']=='time' and not(r['type']=='trip' and j==0) for _ in range(1+len(c.get('also',())))); got=Counter((P['tables'][int(t['id'].rsplit('_',1)[1])]['line'],q['line'],q['printed']) for t in T for x in t['trips'] if not x.get('every') for s in x['segments'] for q in s if not q.get('again') and not q.get('joint'))
     return doc,have-got,got-have
 if __name__=='__main__':

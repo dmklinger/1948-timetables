@@ -8,7 +8,7 @@ const digits = v => String(v || '').match(/\d+/g)?.filter(v => +v) || [], steps 
 
 /** site: what share() has made; n: a Network of it, plain. Changes site.p, site.w -> how many there were of each kind */
 export function units(site, n) {
-  const tally = { cut_by_number: 0, branches: 0, units: 0, without_return: 0 }, mi = e => (n.miles(e.a.p, e.b.p) || 0) + .1, way = l => l.reduce((m, e) => m + mi(e), 0), per = Map.groupBy(n.trips.filter(v => n.isTrain(v.runs[0])), v => v.web), made = new Map(), all = [];
+  const tally = { cut_by_number: 0, branches: 0, units: 0, without_return: 0 }, mi = e => (n.miles(e.a.p, e.b.p) || 0) + .1, way = l => l.reduce((m, e) => m + mi(e), 0), per = Map.groupBy(n.trips.filter(v => n.isTrain(v.runs[0])), v => v.web), made = new Map(), all = [], gone = new Map();
   for (const [web, trips] of per) {
     const s = n.services[web], raw = n.drawings.get(web), w = raw ? n.drawn(raw, s, web => web.stem = web.lanes[0].nodes) : n.sheet(s), usual = new Map(trips.map(v => [v, n.numberOf(v)])), given = n.whose.get(web) || [], of = (i, h) => { const o = given.find(([l, a, z]) => l === i && h >= a && h <= z); return n.all[o ? o[3] : web]; }, parts = new Map(); n.afoot(w);
     // every hop with its trip and its number, and these in pieces along each line, of one number each
@@ -29,6 +29,10 @@ export function units(site, n) {
       const stem = new Set(n.pieces(v).flatMap(([i, a, z]) => l.filter(p => p.li === i && (a === undefined || p.l.some(e => e.h >= a && e.h <= z))))), up = new Map(), down = new Map(), able = []; for (const p of l) for (const q of l) if (p !== q && p.l.at(-1).b === q.l[0].a && same(p, q)) able.push([(stem.has(p) && stem.has(q)) * 1e5 + way(p.l) + way(q.l), p, q]);
       for (const [, p, q] of able.sort((a, b) => b[0] - a[0])) { let z = q; while (down.has(z)) z = down.get(z); if (up.has(q) || down.has(p) || z === p) continue; down.set(p, q); up.set(q, p); }
       const list = l.filter(p => !up.has(p)).map(p => { const ps = [p]; while (down.has(ps.at(-1))) ps.push(down.get(ps.at(-1))); const hops = ps.flatMap(p => p.l), on = new Map(); for (const e of hops) for (const k of digits(e.no)) on.set(k, (on.get(k) || 0) + mi(e)); return { v, web, w, ps, hops, main: way(ps.filter(p => stem.has(p)).flatMap(p => p.l)), nos: [...on].sort((a, b) => b[1] - a[1]).map(([k]) => k), stem: ps.some(p => stem.has(p)) }; }).sort((a, b) => b.main - a.main || way(b.hops) - way(a.hops));
+      // a branch without a town of its own, at the minutes of the line or an hour beside them, is the same train out of a short table, or by the clock of the next zone: No. 11 of the Colorado Eagle leaves Hoisington at 2:07 and at 1:15
+      for (const u of list.slice(1)) { if (u.stem || !u.ps.every(p => p.li && p.l.length === strip(w.lanes[p.li]).length - 1 && !w.lanes.some(l => [l.from, l.to].some(q => q?.lane === w.lanes[p.li])))) continue; const o = list[0], at = new Map(o.hops.flatMap(e => [[e.a.p, e.a], [e.b.p, e.b]])), q = [u.hops[0].a, ...u.hops.map(e => e.b)], off = (t, s) => { const d = mod(t - s + DAY / 2) - DAY / 2; return Math.abs(d) < 16 || Math.abs(Math.abs(d) - 60) < 16; };
+        if (same({ nos: u.nos }, { nos: o.nos }) && q.every(q => at.has(q.p) && (e => off(q.arr, e.arr) || off(q.dep, e.dep))(at.get(q.p)))) { u.again = true; for (const p of u.ps) (gone.get(web) || gone.set(web, []).get(web)).push(p.li); tally.again = (tally.again || 0) + 1; } }
+      for (let i = list.length; i--;) if (list[i].again) list.splice(i, 1);
       tally.branches += list.filter(u => !u.stem).length; made.set(v, list); all.push(...list);
     }
   }
@@ -46,7 +50,7 @@ export function units(site, n) {
   // written down as trips.mjs does it: the first of a trip keeps its number in the list, the others come behind all
   let next_ = n.all.length; for (const u of all) u.id = u.first ? u.v.id : next_++; const drawn = new Map(site.w), had = new Map(site.p.map(p => [p[0], p])), names = new Map(n.titles.map((t, i) => [t, i])); tally.units = all.length; tally.without_return = all.filter(u => !u.turn).length;
   for (const [web, trips] of per) {
-    const l = trips.flatMap(v => made.get(v) || []), p = had.get(web); if (l.length === trips.length && !p && l.every(u => u.turn?.id === u.v.turn || !u.turn && u.v.turn < 0)) continue;
+    const l = trips.flatMap(v => made.get(v) || []), p = had.get(web); if (!gone.has(web) && l.length === trips.length && !p && l.every(u => u.turn?.id === u.v.turn || !u.turn && u.v.turn < 0)) continue;
     if (!drawn.has(web)) { const q = l[0].w.lanes[0].nodes, out = [[0, -1, -1, steps(q.map(q => q.c)), steps(q.map(q => q.arr)), q.map(q => q.dep - q.arr), q.flatMap((o, j) => !j || o.op ? [j, n.ops.indexOf(o.firm), o.no || (j ? '' : n.numberOf(n.services[web]))] : []), -1]]; site.w.push([web, out]); }
     const hops = []; for (const [i, a, z, id] of n.whose.get(web) || []) if (n.all[id].web !== web) hops.push([i, a, z, id]); for (const u of l) if (u.id !== web) for (const q of u.ps) hops.push([q.li, q.l[0].h, q.l.at(-1).h, u.id]);
     const tables = new Map(); for (const v of trips) for (const x of v.tables) { const s = new Set(); for (let c = n.start[x]; c < n.start[x + 1]; c++) s.add(n.P[c] * DAY + mod(n.T[c])); const on = u => u.hops.reduce((k, e) => k + [e.a, e.b].some(q => [q.arr, q.dep].some(t => s.has(q.p * DAY + mod(t)))), 0), u = made.get(v)?.reduce((a, b) => on(b) > on(a) ? b : a); if (u) (tables.get(u) || tables.set(u, []).get(u)).push(x); }
@@ -57,5 +61,8 @@ export function units(site, n) {
   const when = u => u.when ??= new Set(u.hops.flatMap(e => [e.a, e.b]).flatMap(q => [q.arr, q.dep].map(t => q.p * DAY + mod(t)))), by = new Map(made), lanes = new Map();
   for (const p of site.p) { const out = []; for (const o of p[1]) { const v = n.all[o[3]], l = v && by.get(v); if (!l || l.length < 2 || v.web === p[0]) { out.push(o); continue; } const s = n.services[p[0]], w = lanes.get(p[0]) || lanes.set(p[0], n.drawings.get(p[0]) ? n.drawn(n.drawings.get(p[0]), s, web => web.stem = web.lanes[0].nodes) : n.sheet(s)).get(p[0]), q = strip(w.lanes[o[0]]); let last = null;
     for (let h = o[1]; h <= o[2]; h++) { const fit = u => [q[h - 1], q[h]].reduce((k, q) => k + 2 * [q.arr, q.dep].some(t => when(u).has(q.p * DAY + mod(t))) + u.towns.has(q.p), 0) + .5 * (last?.[3] === u.id) + .1 * u.first, u = l.reduce((a, b) => fit(b) > fit(a) ? b : a); if (last?.[3] === u.id) last[2] = h; else out.push(last = [o[0], h, h, u.id]); } } p[1] = out; }
+  // and the lines that only said again what another one says go off the drawing
+  for (const [web, out] of gone) { const d = site.w.find(d => d[0] === web), p = site.p.find(p => p[0] === web); if (!d || !p) continue; const lanes = d[1], from = []; let k = 0; for (const l of lanes) { from.push(k); k += l[3].length; } const keep = lanes.map((_, i) => !out.includes(i)), at = i => keep.slice(0, i).filter(Boolean).length, node = q => q < 0 ? q : q - lanes.reduce((m, l, i) => m + (!keep[i] && from[i] + l[3].length <= q ? l[3].length : 0), 0);
+    d[1] = lanes.filter((_, i) => keep[i]).map(([f, a, z, ...l]) => [f, node(a), node(z), ...l]); p[1] = p[1].filter(h => keep[h[0]]).map(([i, ...h]) => [at(i), ...h]); for (const o of p[2]) for (let i = 5; i < o.length; i += i === 5 ? 4 : 3) o[i] = at(o[i]); }
   tally.kin = new Map(all.map(u => [u.id, u.v.id])); return tally;      // kin: the trip that each was a part of, for what was one train goes on as the next one (through.mjs)
 }
