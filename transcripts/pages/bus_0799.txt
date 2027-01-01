@@ -1,0 +1,198 @@
+format: 2
+page: bus_0799
+printed: 795
+kind: timetable
+company: Missouri Pacific Trailways
+text: Condensed Schedules
+text: Tables 7292-7294
+
+[signs]
+▲ = Passengers to or from Detroit make connections at Stony Island Station.
+a = Connection made at Hammond, Ind.
+(1) = Missouri Pacific Trailways.
+(19) = DeLuxe Trailways.
+(21) = DeLuxe Motor Stages.
+(28) = Dixie-Sunshine Trailways.
+(91) = Southern Trailways.
+» = ditto (the day above)
+Sun = Sunday (example day)
+Mon = Monday (example day)
+Tue = Tuesday (example day)
+
+[note] Time Noon to Midnight in Dark Face Type. Time Midnight to Noon in Light Face Type.
+
+[table 7292] Missouri-Louisiana-Arkansas-Texas Via St. Louis and De Luxe Trailways
+at: 0.04 0.17 0.50 0.34
+cols: - Ex - Ex - Ex - Ex
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+[note] READ DOWN. Service Daily (Day for Example).
+245 Sun 915 Sun 315p Sun 915p Sun | lv Houston, Tex. {(1)}
+700 » 150p » 800p » 145 Mon | lv Palestine
+1010 » 425p » 1110p » 420 » | lv Marshall, Tex.
+130p » 715p » 135 Mon 700 » | lv Texarkana, Ark.
+445p » 945p » 500 » 1020 » | lv Hot Springs
+---
+200p » 530p » . . 700 » | lv El Dorado
+300p » 630p » . . 800 » | Camden
+---
+1045 » 500p » . . . . | lv Monroe, La.
+400p » 1005p » 600 . 1025 » | Pine Bluff, Ark.
+---
+715p » 1230 Mon 730 » 1245p » | lv Little Rock
+---
+115 Mon 600 » 200p » 715p » | lv Poplar Bluff, Mo.
+710 » 1210p » 810p » 115 Tue | ar St. Louis, Mo. {(1)}
+---
+745 » 140p » 930p » 300 » | lv St. Louis, Mo. {(19)}
+505p » 1105p » 630 » 1225p » | ar Chicago, Ill. {(19)}
+800p » ▲1135p » 900 » ▲1235p » | lv Chicago, Ill. {(CT) (21)}
+530 Tue 830 Tue 630p » 930p » | ar Detroit, Mich. {(EST) (21)}
+
+[table 7292] Texas-Arkansas-Louisiana-Missouri Via St. Louis and De Luxe Trailways
+at: 0.50 0.17 0.96 0.34
+cols: - Ex - Ex - Ex - Ex
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+[note] READ DOWN. Service Daily (Day for Example).
+1159 Sun 1100p Sun 900 Sun 1159 Sun | lv Detroit, Mich. {(EST) (21)}
+730p » 630 Mon ▲355p » 730p Sun | ar Chicago, Ill. {(CT) (21)}
+930p Sun 930 » 400p Sun 130 Mon | lv Chicago, Ill. {(19)}
+645 Mon 700p » 1245 Mon 1040 » | ar St. Louis, Mo. {(19)}
+---
+730 » 730p Mon 115 » 1230p » | lv St. Louis, Mo. {(1)}
+130p » 130 Tue 620 » 630p Mon | ar Poplar Bluff, Mo.
+---
+735p Mon 655 » 1235p » 1210 Tue | ar Little Rock
+---
+925p Mon 855 » 215p » 230 » | Pine Bluff, Ark.
+. . 240p » 800p » 725 » | ar Monroe, La.
+---
+. . 1230p » 420p » . . | Camden
+. . 130p » 520p » . . | ar El Dorado
+---
+935p Mon 920 » 320p » 220 . | ar Hot Springs
+1215 Tue 1155 » 545p » 530 » | ar Texarkana, Ark.
+230 » 220p » 820p » 820 » | ar Marshall, Tex.
+455 » 500p » 1050p » 1100 » | ar Palestine
+900 Tue 910p Tue 245 Mon 340p Tue | ar Houston, Tex. {(1)}
+
+[table 7293] St. Louis, Mo.-Memphis, Tenn.-Missouri-Arkansas, Western Louisiana via Texarkana and Southern Trailways
+at: 0.04 0.39 0.50 0.59
+cols: - Ex - Ex - Ex - Ex
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+[note] READ DOWN. Service Daily (Day for Example).
+730p Sun 115 Mon 1230p Sun . . | lv St. Louis, Mo. {(1)}
+130 Mon 620 » 630p » . . | lv Poplar Bluff, Mo.
+420 Mon 945 » 925p » . . | ar Newport, Ark.
+---
+. . 840 » 730p » . . | lv Memphis, Tenn.
+. . 1010 » 900p » . . | Forrest City, Ark.
+. . 1105 » 955p » . . | lv Brinkley, Ark.
+---
+. . 1025 » 955p » . . | lv Pine Bluff, Ark.
+---
+715 » 100p » 100 Mon . . | lv Little Rock, Ark.
+---
+710 » 100p » 235 » . . | lv Hot Springs, Ark.
+957 » 347p » 353 » . . | lv Gurdon, Ark.
+1058 » 448p » 440 » . . | Hope
+1155 » 545p » 530 » . . | ar Texarkana, Ark. {(1)}
+---
+1210p » 550p » 630 » . . | lv Texarkana, Ark. {(91)}
+↓ . ↓ . ↓ . . . | ar Atlanta, Tex.
+↓ . ↓ . ↓ . . . | Rodessa, La.
+↓ . ↓ . ↓ . . . | Vivian
+215p » 750p » 835 » . . | ar Shreveport
+530p » 910p Tue 1015 » . . | Mansfield
+646p » 1016p » 1131 » . . | Many
+751p » 1117p » 1236p » . . | Leesville
+844p » 1208 » 129p » . . | De Ridder
+1000p Mon 1244 » 205p » . . | ar Lake Charles, La. {(91)}
+
+[table 7293] Western Louisiana via Texarkana and Southern Trailways-Arkansas-Missouri-Memphis, Tenn.-St. Louis, Mo.
+at: 0.50 0.39 0.96 0.59
+cols: - Ex - Ex - Ex - Ex
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+[note] READ DOWN. Service Daily (Day for Example).
+330p Sun 340 Mon 1125 Sun . . | lv Lake Charles, La. {(91)}
+451p » 451 » 1241p Sun . . | De Ridder
+550p » 545 » 130p Sun . . | Leesville
+655p » 645 » 235p » . . | Many
+805p » 800 Mon 348p » . . | Mansfield
+1050p » 930 » 515p » . . | lv Shreveport
+1142p » ↓ » ↓ » . . | Vivian
+1154p Sun ↓ » ↓ » . . | Rodessa, La.
+1220 Mon ↓ » ↓ » . . | lv Atlanta, Tex.
+110 » 1130 » 715p » . . | ar Texarkana, Ark. {(91)}
+---
+135 » 130p » 715p » . . | lv Texarkana, Ark. {(1)}
+232 » 227p » 813p » . . | Hope
+333 » 328p » 913p Sun . . | ar Gurdon
+---
+500 » 620p » 1220 Mon . . | ar Hot Springs, Ark.
+---
+655 » 615p » 1150p Sun . . | ar Little Rock, Ark.
+---
+855 » 925p » 230 Mon . . | ar Pine Bluff, Ark.
+905 » 850p » 220 » . . | ar Brinkley, Ark.
+1000 » 945p » 313 » . . | Forrest City, Ark.
+1130 » 1115p » 445 » . . | ar Memphis, Tenn.
+---
+1015 » 1005p Mon 300 » . . | lv Newport, Ark.
+200p » 115 Tue 600 » . . | lv Poplar Bluff, Mo.
+810p Mon 710 Tue 1210p Mon . . | ar St. Louis, Mo. {(1)}
+
+[table 7294] St. Louis, Mo.-Memphis, Tenn.-Missouri-Arkansas, North Texas
+at: 0.04 0.64 0.50 0.79
+cols: - Ex - Ex - Ex - Ex
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+[note] READ DOWN. Service Daily (Day for Example).
+115 Sun 730 Sun 1230p Sun 730p Sun | lv St. Louis, Mo. {(1)}
+620 » 130p » 630p » 130 Mon | lv Poplar Bluff
+945 » 425p » 925p » 420 » | ar Newport, Ark.
+---
+840 » 300p » 730p » . . | lv Memphis, Tenn.
+1010 » 420p » 900p » . . | lv Forrest City, Ark.
+1105 » 510p » 955p » . . | lv Brinkley
+---
+1025 » 610p » 955p » . . | lv Pine Bluff, Ark.
+---
+100p » 745p » 100 Mon 715 » | lv Little Rock
+---
+100p » 645p » 235 » 710 » | lv Hot Springs, Ark.
+---
+347p » 1026p » 353 » 957 » | lv Gurdon
+448p » 1119p » 440 » 1058 » | lv Hope
+545p » 1215 Mon 530 » 1155 » | ar Texarkana {(1)}
+---
+630p Sun 300 » 535 » 1215p » | lv Texarkana {(28)}
+910p » 530 » 815 » 305p » | ar Paris, Tex.
+1057p » 738 » 1013 » 448p » | ar Greenville
+1235 Mon 920 » 1150 » 630p » | ar Dallas, Tex. {(28)}
+
+[table 7294] North Texas-Arkansas-Missouri-Memphis, Tenn.-St. Louis, Mo.
+at: 0.50 0.64 0.96 0.79
+cols: - Ex - Ex - Ex - Ex
+kind Ex,Ex@2,Ex@3,Ex@4 = example day
+[note] READ DOWN. Service Daily (Day for Example).
+545 Sun 1245p Sun 720p Sun 1100p Sun | lv Dallas, Tex. {(28)}
+720 » 230p » 905p » 1240 Mon | lv Greenville
+905 » 430p » 1055p Sun 230 » | lv Paris, Tex.
+1145 Sun 700p » 115 Mon 500 » | ar Texarkana {(28)}
+---
+130p Sun 715p » 135 » 700 » | lv Texarkana {(1)}
+227p » 813p » 232 » 757 » | ar Hope
+328p » 913p Sun 333 » 858 » | ar Gurdon
+---
+620p » 1220 Mon 500 » 1205p » | ar Hot Springs
+---
+615p » 1150p Sun 655 » 1145 » | ar Little Rock
+---
+925p » 230 Mon 855 » 215p » | ar Pine Bluff, Ark.
+---
+850p » 220 » 905 » 200p » | ar Brinkley
+945p » 313 » 1000 » 245p » | ar Forrest City, Ark.
+1115p » 445 » 1130 » 400p » | ar Memphis, Tenn.
+---
+1005p » 300 » 1015 » 330p » | lv Newport, Ark.
+115 Mon 600 » 200p Mon 715p Mon | lv Poplar Bluff
+710 Mon 1210p Mon 810p Mon 115 Tue | ar St. Louis, Mo. {(1)}
