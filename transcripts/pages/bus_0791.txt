@@ -1,0 +1,261 @@
+format: 2
+page: bus_0791
+printed: 787
+kind: timetable
+company: Missouri Pacific Trailways
+text: Tables 7246a-7251a
+
+[signs]
+▲ = Agency station (explained on page 786 of the book: agency stations to which baggage may be checked)
+f = Flag stop (explained on page 786)
+# = Rest Stop or Meal Stop where time is ample.
+X = Also handles mail.
+★ = Interstate passengers not handled to or from these points.
+■ = Intrastate only.
+Dly = ? not explained on this page (heads the columns)
+↓ = arrow printed in the column: the bus runs past the stops beside it
+
+[note] A.M. time (12 00 midnight to 11 59 noon) is shown in light face type. P.M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[note] No. 1122 hold at Poplar Bluff until 7 30 a.m. for train No. 26.
+[note] No. 1128 hold at Popular Bluff until 7 30 p.m. for train No. 8.
+[note] Cairo-Poplar Bluff. Through Coaches (No Change of Buses). Division 11
+[note] Batesville-Newport-Bald Knob-Searcy-Little Rock. Through Coaches - No Change of Buses. Division 15
+
+[table 7246A] Cairo-Poplar Bluff (read down, westbound)
+at: 0.04 0.08 0.49 0.22
+date: 1948-05-01
+cols: 1121 1123 1125 1127
+days: Dly Dly Dly Dly
+note 1121,1125 = X (printed below Dly at the head of the column)
+700 1015 230p 655p | 0 lv Cairo, Ill. {▲}
+f f f f | 6 Birds Pt. Jct., Mo.
+720 1025 250p 715p | 11 Wyatt, Mo. {▲}
+740 1055 310p 730p | 19 Charleston {▲}
+755 1110 325p 745p | 25 Bertrand {▲}
+810 1125 340p 800p | 33 ar Sikeston {▲ #}
+815 1135 345p 810p | 33 lv Sikeston {▲}
+825 1145 355p 820p | 39 Morehouse {▲}
+833 1153 403p 828p | 44 Grays Ridge {▲}
+841 1201p 411p 836p | 49 Essex {▲}
+900 1220p 430p 855p | 56 Dexter {▲}
+918 1238p 448p 913p | 65 Dudley {▲}
+927 1247p 457p 922p | 71 Fisk {▲}
+945 105p 520p 945p | 82 ar Poplar Bluff, Mo. {▲}
+
+[table 7246A] Poplar Bluff-Cairo (read down, eastbound)
+at: 0.49 0.08 0.96 0.22
+date: 1948-04-01
+cols: 1122 1124 1126 1128
+days: Dly Dly Dly PM
+note 1124,1126 = X (printed below Dly at the head of the column)
+note 1128 = PM is printed below the number in place of Dly
+700 1100 345p 715p | 0 lv Poplar Bluff, Mo. {▲}
+718 1118 405p 733p | 11 Fisk {▲}
+727 1127 414p 742p | 17 Dudley {▲}
+745 1145 435p 800p | 26 Dexter {▲}
+805 1205p 455p 820p | 33 Essex {▲}
+813 1213p 503p 828p | 38 Grays Ridge {▲}
+820 1220p 511p 836p | 43 Morehouse {▲}
+831 1230p 521p 845p | 49 ar Sikeston {▲ #}
+836 1235p 526p 850p | 49 lv Sikeston {▲}
+850 1250p 540p 905p | 57 Bertrand {▲}
+910 105p 600p 925p | 63 Charleston {▲}
+925 125p 615p 940p | 71 Wyatt, Mo. {▲}
+f f f f | 76 Birds Pt. Jct., Mo.
+950 155p 645p 1000p | 82 ar Cairo, Ill. {▲}
+
+[table 7247] Batesville-Newport-Little Rock (read down, southbound)
+at: 0.04 0.26 0.49 0.45
+date: 1948-04-01
+cols: 1543 1531 1541 1573 1545 1515 1539 1551
+days: Dly Dly Dly Dly Dly Dly Dly Dly
+note 1573 rows Newport to Searcy = From Wynne
+note 1543,1531,1541,1573,1545,1515,1539,1551 rows Newport to Bus Terminal = For additional service see table 22
+. 750 . . . . 200p . | lv Batesville, Ark. {▲}
+---
+630 ↓ 855 . 1230p 215p ↓ 615p | 0.0 lv Newport {▲}
+657 ↓ 922 . 1257p 242p ↓ 642p | 18.3 Bradford {▲}
+705 ↓ 930 . 105p 250p ↓ 650p | 23.6 Russell {▲}
+714 855 939 . 114p 259p 259p 659p | 28.6 ar Bald Knob {▲}
+714 900 939 . 114p 259p 259p 659p | 28.6 lv Bald Knob {▲}
+723 909 948 . 122p 308p 308p 708p | 33.8 Judsonia {▲}
+737 922 1002 . 137p 322p 322p 722p | 40.7 ar Searcy {▲ #}
+742 927 1007 1100 142p 327p 327p 727p | 40.7 lv Searcy {▲}
+759 944 1024 1117 159p 344p 344p 744p | 50.1 Garner {▲}
+804 949 1029 1122 204p 349p 349p 749p | 52.8 McRae {▲}
+811 956 1036 1129 211p 356p 356p 806p | 56.3 Beebe {▲}
+826 1011 1051 1143 226p 411p 411p 811p | 63.8 Ward {▲}
+f f f f f f f f | 66.6 Austin
+835 1020 1100 1151 235p 420p 420p 820p | 69.1 Cabot {▲}
+852 1037 1117 1208p 252p 437p 437p 837p | 78.7 Jacksonville {▲}
+f f f f f f f f | 85.1 McAlmont
+f f f f f f f f | 89.0 Rose City {▲}
+= 93.5 ar Little Rock, Ark. {▲}
+925 1110 1150 1240p 325p 510p 510p 910p | Union Station
+920 1105 1145 1235p 320p 505p 505p 905p | Bus Terminal
+
+[table 7247] Little Rock-Newport-Batesville (read down, northbound)
+at: 0.49 0.26 0.96 0.45
+date: 1948-04-01
+cols: 1548 1538 1540 1542 1510 1572 1544 1530
+days: Dly Dly Dly Dly Dly Dly Dly Dly
+note 1572 rows Searcy to Newport = To Wynne
+note 1548,1538,1540,1542,1510,1572,1544,1530 rows Bus Terminal to Newport = For additional service see table 22
+= 0.0 lv Little Rock, Ark. {▲}
+730 830 1030 1245p 300p 300p 530p 630p | Bus Terminal
+705 810 1005 1220p 235p 235p 510p 610p | Union Station
+f 840 1040 f 310p 310p 540p 640p | 4.5 Rose City {▲}
+f f f f f f f f | 8.4 McAlmont
+755 858 1058 110p 328p 328p 558p 658p | 14.8 Jacksonville {▲}
+811 915 1115 126p 345p 345p 615p 715p | 24.4 Cabot {▲}
+f f f f f f f f | 26.9 Austin
+819 924 1124 134p 354p 354p 624p 724p | 29.7 Ward {▲}
+832 939 1139 147p 409p 409p 639p 739p | 37.2 Beebe {▲}
+839 946 1146 154p 416p 416p 646p 746p | 40.7 McRae {▲}
+844 951 1151 159p 421p 421p 651p 751p | 43.4 Garner {▲}
+900 1008 1208p 215p 438p 438p 708p 808p | 52.8 ar Searcy {▲ #}
+905 1013 1213p 220p 443p . 713p 813p | 52.8 lv Searcy {▲}
+917 1026 1227p 232p 457p . 727p 827p | 59.7 Judsonia {▲}
+925 1035 1236p 240p 506p . 736p 836p | 64.9 ar Bald Knob {▲}
+925 1040 1236p 240p 506p . 736p 840p | 64.9 lv Bald Knob {▲}
+933 ↓ 1245p 248p 515p . 745p ↓ | 69.9 Russell {▲}
+943 ↓ 1253p 258p 523p . 753p ↓ | 75.2 Bradford {▲}
+1010 ↓ 120p 325p 550p . 820p ↓ | 93.5 ar Newport {▲}
+---
+. 1145 . . . . . 945p | lv Batesville, Ark. {▲}
+
+[table 7250] Batesville-Newark (via Pruitt Bus Lines, read down)
+at: 0.04 0.47 0.27 0.54
+date: 1947-08-25
+company: Pruitt Bus Lines
+cols: - - -
+days: Dly Dly Dly
+700 1145 330p | 0.0 lv Batesville, Ark.
+715 1159 345p | 4.8 Mtn. Gap
+730 1208p 400p | 9.2 Sulphur Rock
+745 1214p 415p | 13.0 Mt. Carmel
+800 1220p 430p | 15.2 ar Newark, Ark.
+
+[table 7250] Newark-Batesville (via Pruitt Bus Lines, read down)
+at: 0.27 0.47 0.49 0.54
+date: 1947-08-25
+company: Pruitt Bus Lines
+cols: - - -
+days: Dly Dly Dly
+935 1225p 605p | 0.0 lv Newark, Ark.
+950 1231p 620p | 2.2 Mt. Carmel
+1005 1237p 635p | 6.0 Sulphur Rock
+1020 1246p 650p | 10.4 Mtn. Gap
+1035 100p 705p | 15.2 ar Batesville, Ark.
+
+[table 7250A] Batesville-Bald Knob-Little Rock (read down)
+at: 0.04 0.55 0.27 0.66
+date: 1948-04-01
+cols: 1531 1539
+days: Dly Dly
+750 200p | 0.0 lv Batesville {▲}
+f f | 12.3 ar Huff {★}
+825 232p | 17.9 Pleasant Plains {▲ ★}
+835 241p | 23.3 Denmark {★}
+f f | 28.5 Velvet Ridge {★}
+855 259p | 36.3 ar Bald Knob {▲}
+---
+900 259p | lv Bald Knob {▲}
+1105 505p | ar Little Rock, Ark. {▲}
+
+[table 7250A] Little Rock-Bald Knob-Batesville (read down)
+at: 0.27 0.55 0.49 0.66
+date: 1948-04-01
+cols: 1538 1530
+days: Dly Dly
+830 630p | lv Little Rock, Ark. {▲}
+1035 836p | ar Bald Knob {▲}
+---
+1040 840p | 0.0 lv Bald Knob {▲}
+f f | 7.8 Velvet Ridge {★}
+1100 900p | 13.0 Denmark {★}
+1110 910p | 18.4 Pleasant Plains {▲ ★}
+f f | 24.0 Huff {★}
+1145 945p | 36.3 ar Batesville {▲}
+
+[table 7250B] Batesville-Newport (read down)
+at: 0.50 0.47 0.70 0.56
+date: 1948-04-01
+cols: 1529
+days: Dly
+105p | 0.0 lv Batesville, Ark. {▲}
+f | 6.5 Jct. 14-11
+146p | 18.2 Oil Trough
+f | 22.7 Elmo
+f | 24.5 Mack
+215p | 30.2 ar Newport, Ark. {▲}
+
+[table 7250B] Newport-Batesville (read down)
+at: 0.73 0.47 0.95 0.56
+date: 1948-04-01
+cols: 1534
+days: Dly
+600p | 0.0 lv Newport, Ark. {▲}
+f | 5.7 Mack
+f | 7.5 Elmo
+629p | 12.0 Oil Trough
+f | 23.7 Jct. 14-11
+710p | 30.2 ar Batesville, Ark. {▲}
+
+[table 7251] Hope-Nashville (read down)
+at: 0.50 0.58 0.72 0.67
+date: 1947-01-13
+cols: 1858 1856
+days: Dly Dly
+800 230p | 0.0 lv Hope, Ark. {▲}
+f f | 3.0 Jct. Columbus & Nash. Hwy.
+825 255p | 9.9 Washington {▲}
+840 310p | 15.9 Ozan {▲}
+858 328p | 20.8 Ingrams
+910 340p | 28.1 ar Nashville, Ark. {▲}
+
+[table 7251] Nashville-Hope (read down)
+at: 0.73 0.58 0.95 0.67
+date: 1947-01-13
+cols: 1857 1855
+days: Dly Dly
+915 500p | 0.0 lv Nashville, Ark. {▲}
+927 512p | 7.3 Ingrams
+945 530p | 12.2 Ozan {▲}
+1000 545p | 18.3 Washington {▲}
+f f | 25.1 Jct. Columbus & Nash. Hwy.
+1025 610p | 28.1 ar Hope, Ark. {▲}
+
+[table 7251A] Old Ocean-Sweeney-Brazoria-Freeport (read down)
+at: 0.35 0.68 0.65 0.80
+date: 1948-05-15
+cols: 5058
+days: Dly
+600 | lv Old Ocean {■}
+606 | Sweeney {■}
+612 | Four Forks {■}
+615 | Midway Store {■}
+619 | Bernard River Bridge {■}
+622 | Jct. Highway 36 {■}
+625 | Brazoria
+f | Clemons State Farm
+f | Bumper's Store
+f | Haggerman's Store
+655 | ar Freeport
+
+[table 7251A] Freeport-Brazoria-Sweeney-Old Ocean (read down)
+at: 0.65 0.68 0.95 0.80
+date: 1948-05-15
+cols: 5059
+days: Dly
+515p | lv Freeport
+f | Haggerman's Store
+f | Bumper's Store
+f | Clemon's State Farm
+545p | Brazoria
+548p | Jct. Highway 36 {■}
+551p | Bernard River Bridge {■}
+555p | Midway Store {■}
+558p | Four Forks {■}
+604p | Sweeney {■}
+610p | ar Old Ocean {■}

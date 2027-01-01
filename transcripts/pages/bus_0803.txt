@@ -1,0 +1,95 @@
+format: 2
+page: bus_0803
+printed: 799
+kind: timetable
+company: Lincolnton Bus Company; Kansas Motor Coaches
+text: Tables 7325-7330
+
+[note] Lincolnton Bus Company, 22 Melrose Ave., Asheville, N.C.
+[note] Kansas Motor Coaches (Formerly Danford Bus Line), 500 Military St., Dodge City, Kansas.
+[note] Boxed notice of the guide: The time from 12 00 midnight to 11 59 noon is shown in light face type. From 12 00 noon to 11 59 midnight is shown in black face type. Where time is given on both sides of stations, READ DOWN ON THE LEFT and UP ON THE RIGHT.
+[skipped] Map of Kansas Motor Coaches (Ulysses, Hickok, Ryus, Moscow, Hugoton, Satanta, Sublette, Liberal, Garden City, Copeland, Montezuma, Dodge City, Kinsley, Larned, Great Bend); names of the manager and owner
+
+[table 7325] Lincolnton-High Shoals-Hardin-Dallas-Gastonia
+at: 0.04 0.09 0.485 0.165
+date: 1948-04-08
+company: Lincolnton Bus Company
+cols: - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly
+▲ = Interline ticket office.
+AM AM PM PM PM PM PM PM AM | ^ READ DOWN
+855 1120 1230p 200p 400p 515p 755p 920p . | lv Lincolnton, N.C. {▲}
+910 1130 1245p 210p 410p 525p 805p 930p 1201 | High Shoals
+915 1135 1255p ↓ 420p 530p ↓ ↓ ↓ | Hardin
+935 1145 110p 220p 435p 545p 815p 940p 1215 | Dallas
+945 1155 120p 230p 445p 555p 825p 955p 1225 | ar Gastonia, N.C. {▲}
+
+[table 7325] Gastonia-Dallas-Hardin-High Shoals-Lincolnton
+at: 0.04 0.165 0.485 0.25
+date: 1948-04-08
+company: Lincolnton Bus Company
+cols: - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly
+▲ = Interline ticket office.
+AM AM AM PM PM PM PM PM PM | ^ READ DOWN
+715 1015 1130 130p 300p 445p 615p 840p 1130p | lv Gastonia, N.C. {▲}
+725 1025 1140 140p 310p 455p 625p 850p 1140p | Dallas
+↓ ↓ 1155 ↓ 320p ↓ 635p 905p 1155p | Hardin
+735 1040 1205p 150p 325p 505p 650p 910p 1201 | High Shoals
+750 1055 1225p 200p 340p 515p 700p 920p . | ar Lincolnton, N.C. {▲}
+[note] Table 7325: Additional Hourly Service is operated between Gastonia, N.C. and Dallas, N.C.
+
+[table 7330] Wichita-Great Bend-Dodge City-Sublette-Hugoton-Garden City-Sublette-Ulysses-Liberal-Borger-Pampa-Amarillo
+at: 0.505 0.31 0.96 0.62
+date: 1948-05-25
+company: Kansas Motor Coaches
+cols: - - | - -
+days: Dly Dly | Dly Dly
+(1) = Santa Fe Trailways.
+(2) = Panhandle Trailways.
+text: Tariff: two O.W. fare columns, given after each station
+note #1,#2,#3,#4 = Brackets join the two Wichita-Dodge City lines to Dodge City, the Sublette lines of the Hugoton and Ulysses branches, and Garden City to Sublette.
+AM PM | ^ READ DOWN / READ UP | AM AM
+115 500p | lv Wichita, Kans. {(1)} ar | 1233 1040
+311 707p | lv Hutchinson {(1)} ar | 1041p 910
+451 845p | ar Great Bend, Kans. lv | 859p 718
+---
+900 900p | lv Great Bend, Kans. ar {fare 1.90} | 840p 715
+915 915p | Dundee {fare 1.65} | 824p 659
+926 926p | Pawnee Rock {fare 1.55} | 812p 647
+942 942p | Larned {fare 1.40} | 755p 630
+959 . | Garfield {fare 1.10} | 734p .
+1025 . | Kingsley {fare .80} | 705p .
+1040 . | Offerle {fare .65} | 650p .
+1100 . | Spearville {fare .40} | 630p .
+1130 . | ar Dodge City lv {fare .00} | 600p .
+---
+745 130p | lv Wichita, Kans. ar | 1159p 435p
+1205p 540p | ar Dodge City, Kans. lv | 750p 1225p
+---
+1215p 615p | lv Dodge City, Kans. ar {fare .00} {fare 1.95} | 545p 1140
+1236p 640p | Ensign {fare .35} {fare 1.65} | 521p 1116
+1245p 650p | Haggard {fare .45} {fare 1.55} | 511p 1106
+1254p 700p | Montezuma {fare .65} {fare 1.40} | 500p 1055
+111p 720p | Copeland {fare .85} {fare 1.10} | 440p 1035
+131p 740p | Sublette {fare 1.10} {fare .85} | 420p 1015
+131p . | Sublette {fare 1.10} {fare .85} | 415p .
+146p . | Satanta {fare 1.35} {fare .70} | 355p .
+211p . | Moscow {fare 1.65} {fare .35} | 330p .
+235p . | ar Hugoton lv {fare 1.95} {fare .00} | 300p .
+---
+131p 740p | lv Sublette ar {fare 1.10} {fare .00} | 415p 1010
+146p 755p | Satanta {fare .85} {fare .25} | 400p 950
+201p 810p | Ryus {fare .60} {fare .50} | 345p 935
+216p 825p | Hickok {fare .30} {fare .80} | 324p 914
+230p 845p | ar Ulysses lv {fare .00} {fare 1.10} | 310p 900
+---
+1230p . | lv Garden City ar {fare .00} {fare 2.20} | 520p .
+131p . | Sublette {fare 1.10} {fare 1.10} | 420p .
+230p . | ar Liberal, Kans. lv {fare 2.20} {fare .00} | 315p .
+---
+240p . | lv Liberal, Kans. {(2)} ar | 105 .
+530p . | ar Borger, Tex. {(2)} | 1000 .
+610p . | ar Pampa, Tex. {(2)} | 830 .
+700p . | ar Amarillo, Tex. {(2)} lv | 830 .
+[note] MISPRINT? Table 7330, first column read up: Liberal (Panhandle, ar) printed 1 05 light, surely 1 05 PM (Borger lv 10 00 AM before, Liberal lv 3 15 PM after).

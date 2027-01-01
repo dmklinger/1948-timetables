@@ -1,0 +1,198 @@
+format: 2
+page: bus_0802
+printed: 798
+kind: timetable
+company: Panhandle Trailways
+text: National Trailways System. 1307 West 5th Street, P. O. Box 726, Amarillo, Texas. Tables 7315-7320
+
+[signs]
+▲ = Agency station to which baggage maybe checked.
+f = Flag stop.
+♟ = Interstate basing fare.
+‡ = Interstate.
+M = Missouri Pacific Trailways.
+I = Santa Fe. (printed "I or S")
+S = Santa Fe.
+K = M.K.O. Trailways.
+c = Southwestern Grey. (printed "c or X")
+X = Southwestern Grey.
+B = Continental Trailways.
+W = West Coast Trailways.
+C = Dixie Sunshine Trailways.
+D = Danford Bus Line.
+H = Mid Continent Coaches. (printed "H or g")
+g = Mid Continent Coaches.
+a = Panhandle Trailways to Oklahoma City.
+d = American Buslines, Inc.
+E = Kansas Motor Coaches.
+
+[note] Round Trip Fares: Double one way fares, less 10 per cent.
+[note] Direct connections in Borger for Pampa, Childress, Dallas, all points South. Direct connections in Borger for Oklahoma City and all points East.
+[skipped] Map of Panhandle Trailways; names of the president and general manager
+
+[table 7315] Amarillo-Borger-Pampa
+at: 0.04 0.29 0.50 0.45
+date: 1948-05-21
+cols: - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: Tariff: O.W. fare; the second O.W. fare column is empty
+AM AM AM AM PM PM PM PM PM | ^ READ DOWN
+400 800 830 1135 300p 525p 720p 945p 1155p | lv Amarillo, Tex. {▲} {fare .00}
+↓ ↓ . ↓ ↓ ↓ 810p ↓ ↓ | Fritch
+↓ ↓ . ↓ ↓ ↓ f ↓ ↓ | Sanford Junction
+↓ ↓ . ↓ ↓ ↓ f ↓ ↓ | Buna Vista
+f f f f f f ↓ f f | St. Francis {fare .30}
+445 845 915 1220p 345p 605p ↓ 1030p 1240 | ar Panhandle {▲} {fare .55}
+---
+445 ↓ 915 1220p 345p ↓ ↓ ↓ 1240 | lv Panhandle {▲} {fare .55}
+520 ↓ 950 100p 425p ↓ 840p ↓ 125 | ar Borger {▲} {fare 1.10}
+---
+445 845 . 1220p 345p 605p . 1030p . | lv Panhandle {▲} {fare .55}
+f f . f f f . f . | White Deer {fare .85}
+f f . f f f . f . | Kings Mills {fare 1.00}
+530 930 . 100p 430p 650p . 1110p . | ar Pampa {▲} {fare 1.10}
+---
+a530 a1145 . a100p . a650p . a1110p . | lv Pampa, Tex. {H}
+↓ 545p . ↓ . ↓ . ↓ . | ar Enid, Okla. {H}
+545p 850p . 1230 . 656 . 100p . | ar Wichita, Kan. {I}
+514p 859p . 1154p . c500 . 1011 . | ar Tulsa, Okla. {K}
+
+[table 7315] Pampa-Borger-Amarillo
+at: 0.04 0.455 0.50 0.615
+date: 1948-05-31
+cols: - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: Tariff: O.W. fare; the second O.W. fare column is empty
+PM AM PM PM AM AM PM PM PM | ^ READ DOWN
+c530p . c845p c845p 100 c815 . c1250p . | lv Tulsa, Okla. {K}
+1215p . 800p 800p 130 130 . 1215p . | lv Wichita, Kan. {I}
+↓ . ↓ ↓ ↓ 1201p ↓ ↓ . | lv Enid, Okla. {H}
+a340 . a830 a830 a310p g600p a710p a1155p . | ar Pampa, Tex. {H}
+---
+340 . 830 1135 300p 710p . 1155p . | lv Pampa, Tex. {▲} {fare .00}
+f . f f f f . f . | Kings Mills {fare .25}
+f . f f f f . f . | White Deer {fare .30}
+420 . 915 1220p 345p 755p . 1240 . | ar Panhandle {▲} {fare .55}
+---
+345 810 ↓ 1140 306p ↓ 600p ↓ 945p | lv Borger {▲} {fare 1.10}
+420 845 ↓ ↓ 345p ↓ 640p ↓ 1030p | ar Panhandle {▲} {fare .55}
+---
+420 845 915 ↓ 345p 755p 640p 1240 1030p | lv Panhandle {▲} {fare .55}
+f f f ↓ f f f f f | St. Francis {fare .80}
+↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ | Buna Vista
+↓ ↓ ↓ f ↓ ↓ ↓ ↓ ↓ | Sanford Junction
+↓ ↓ ↓ 1201p ↓ ↓ ↓ ↓ ↓ | Fritch
+500 930 1000 100p 430p 840p 720p 125p 1115p | ar Amarillo, Tex. {▲} {fare 1.10}
+
+[table 7318] Liberal-Pampa-Amarillo
+at: 0.04 0.62 0.50 0.80
+date: 1948-05-31
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+text: Tariff: two O.W. fare columns, given after each station
+PM AM AM | ^ READ DOWN / READ UP | PM PM PM
+. 900 . | lv Great Bend, Kan. {E} ar | 840p . .
+. 230p . | ar Liberal, Kan. {E} lv | 315p . .
+---
+. 830 1245 | lv Wichita, Kan. {S} ar | 1233 545 .
+. 227p 623 | ar Liberal, Kan. {S} lv | 315p 1209 .
+---
+. 240p 830 | lv Liberal, Kan. {▲} ar {fare 3.35} {fare .00} | 105p 1159p .
+. 345p 935 | Perryton, Tex. {▲} {fare 2.40} {fare 1.00} | 1155 1055p .
+600p ↓ ↓ | Guymon {fare 2.05} {fare 1.40} | ↑ ↑ 430p
+f ↓ ↓ | Gruver {fare 2.15} | ↑ ↑ f
+750p 430p 1020 | Spearman {▲} {fare 1.85} {fare 1.55} | 1110 1010p 240p
+f f f | Stinnett {▲} {fare 1.35} {fare 2.15} | f f f
+900p 540p 1130 | ar Borger, Tex. {▲} lv {fare 1.10} {fare 2.40} | 1000 900p 130p
+---
+945p 550p 1155 | lv Borger, Tex. {▲} ar {fare 1.10} {fare 2.40} | 930 830p 100p
+f f f | Skellytown {fare .55} {fare 2.95} | f f f
+1110p 635p 1245p | ar Pampa {▲} lv {fare .00} {fare 3.50} | 840 745p 1135
+---
+945p 600p 1140 | lv Borger {▲} ar {fare 1.10} {fare .00} | 950 840p 100p
+↓ ↓ f | Buena Vista | ↑ f ↑
+↓ ↓ f | Fritch | ↑ f ↑
+1030p 640p f | Panhandle {▲} | 915 f 1220p
+1115p 720p 100p | ar Amarillo, Tex. {▲} lv {fare .00} {fare 1.10} | 830 720p 1135
+
+[table 7320] West Coast Schedule-Memphis
+at: 0.51 0.165 0.965 0.80
+date: 1948-05-31
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+text: Via Los Angeles-Albuquerque-Amarillo-Oklahoma City. All Times Shown Are Standard Time
+text: Tariff: two O.W. fare columns, given after each station
+PM AM AM AM AM | ^ READ DOWN / READ UP | PM PM AM AM PM
+545p 830 . 1259 1259 | lv Seattle, Wash. (PT) {W} ar | 1220p 700p . 100 1220p
+1145p 300p . 730 730 | lv Portland, Ore. (PT) {W} ar | 605 1230p . 700p 605
+1045p 100p . 1215p 730 | lv San Francisco, Cal. {S} ar | 645 1230p . 925p 405
+437 733p . 556p 203p | lv Fresno, Cal. {S} ar | 1251 600 . 250p 1002p
+745 335 . 715p 415p | lv San Diego {S} ar | 1035p 330 530 1005 635p
+1230p 930 . 1230 830p | lv Los Angeles, Cal. (CDT) {S} ar | 600p 1030p 140 555 235p
+800p 515p . 800 115 | lv Phoenix, Ariz. ar | 1055 430p 740p 1115p 555
+203 1123p . 240p 1005 | lv Flagstaff, Ariz. {S} ar | 354 833 1156 500p 934p
+1000 700 . 1045p 620p | ar Albuquerque, N.M. {S} lv | 800p 1245 400 845 135p
+1100 800 . 1115p 650p | lv Albuquerque, N.M. {S} ar | 640p 1150p 310 755 1250p
+315p 1215p . 330 1105p | ar Tucumcari, N.M. (MT) {S} lv | 215p 735p 1105p 330 845
+430p 140p . 457 1215 | lv Tucumcari, N.M. (CT) {B} ar | 306p 815p 1150p 427 930
+700p 410p . 725 245 | ar Amarillo, Tex. {B} lv | 1230p 545p 925p 200 705
+---
+945p 525p 1135 800 400 | lv Amarillo, Tex. {▲} ar {fare 5.10} {fare .00} | 1000 430p 840p 125 500
+f f f f f | St. Francis {fare 5.10} {fare .30} | f f f f f
+1030p 605p 1220p 845 445 | lv Panhandle {▲} lv {fare 4.75} {fare .55} | 915 345p 755p 1240 420
+---
+945p ↓ ↓ 810 345 | lv Borger {▲} ar {fare 4.95} {fare 1.10} | ↑ 425p ↑ 125 520
+1030p ↓ ↓ 845 420 | ar Panhandle {▲} lv {fare 4.75} {fare .55} | ↑ 345p ↑ 1240 445
+---
+1030p 605p 1220p 845 445 | lv Panhandle {▲} ar {fare 4.75} {fare .55} | 915 345p 755p 1240 420
+f f f f f | White Deer {▲} {fare 4.70} {fare .85} | f f f f f
+f f f f f | Kings Mill {fare 4.65} {fare 1.00} | f f f f f
+1110p 650p 100p 930 530 | ar Pampa {▲} lv {fare 4.40} {fare 1.10} | 830 300p 710p 1155p 340
+---
+f 550p 1155 . . | lv Borger {▲} ar {fare 4.95} {fare 1.10} | 930 . 830p . .
+f 635p 1245p . . | ar Pampa {▲} lv {fare 4.40} {fare 1.10} | 840 . 745p . .
+---
+1110p 650p 100p 930 530 | lv Pampa {▲} ar {fare 4.40} {fare 1.10} | 830 300p 710p 1155p 340
+f f f f f | Laketon {fare 4.00} {fare 1.60} | f f f f f
+f f f f f | Mobeetie {fare 3.80} {fare 1.85} | f f f f f
+1201 740p 155p 1030 630 | Wheeler {fare 3.50} {fare 2.10} | 740 205p 615p 1105p 250
+f f f f f | Sweetwater {fare 3.00} {fare 2.60} | f f f f f
+110 850p 300p 1135 735 | ar Sayre {▲} lv {fare 2.55} {fare 2.60} | 630 105p 510p 1000p 145
+130 915p 300p 1159 800 | lv Sayre {▲} ar {fare 2.55} {fare 2.60} | 605 105p 440p 1000p 125
+f f f f f | Carter Junction {fare 2.40} {fare 2.75} | f f f f f
+f f f f f | Elk City Junction {fare 2.30} {fare 2.90} | f f f f f
+f f f f f | Forty-One Gin {fare 2.20} {fare 3.00} | f f f f f
+f f f f f | Sentinel Junction {fare 2.10} {fare 3.05} | f f f f f
+f f f f f | Dill City Junction {▲} {fare 2.00} {fare 3.20} | f f f f f
+220 1005p 410p 1250p 850 | ar Cordell {▲} lv {fare 1.80} {fare 3.35} | 515 1205p 350p 910p 1235
+220 1005p 410p 1250p 850 | lv Cordell {▲} ar {fare 1.80} {fare 3.35} | 515 1130 350p 845p 1235
+f f f f f | Corn Junction {fare 1.50} {fare 3.70} | f f f f f
+f f f f f | Cowden | f f f f f
+f f f f f | Eakley Junction {fare 1.35} {fare 3.85} | f f f f f
+f f f f f | Oakdale {fare 1.25} {fare 3.95} | f f f f f
+f f f f f | Cherrydale | f f f f f
+f f f f f | Three Way | f f f f f
+315 1100p 500p 145p 945 | lv Binger {▲} lv {fare 1.10} {fare 4.10} | 420 1035 250p 740p 1140p
+f f f f f | Catlin Store {fare .90} {fare 4.30} | f f f f f
+f f f f f | Cogar {fare .85} {fare 4.35} | f f f f f
+f f f f f | Bassett Station {fare .85} {fare 4.35} | f f f f f
+405 1150p 550p 240p 1035 | lv Minco lv {fare .55} {fare 4.60} | 330 940 200p 650p 1050p
+f f f f f | Mustang {fare .30} | f f f f f
+f f f f f | Wheatland {fare .25} | f f f f f
+500 1240 635p 335p 1130 | ar Oklahoma City, Okla. {▲} lv {fare .00} {fare 5.10} | 235 845 110p 600p 1000p
+---
+615 115 830p 450p 130p | lv Oklahoma City {KX} ar | 145 . 1211p 446p 926p
+1115 600 130 930p 645p | ar Tulsa, Okla. {KX} lv | 920p . 709 1157 430p
+358p 1029 604 149 1119p | ar Joplin, Mo. {KX} lv | 435p . 300 704 1123
+212 857p 429p 1159 932 | ar St. Louis, Mo. {KX} lv | 700 . 530p 900p 140
+---
+600 115 645p 345p 1245p | lv Oklahoma City {S} ar | 120 825 1225p 512p 924p
+1245p 750 1218 1107p 630p | ar Ft. Smith, Ark. {S} lv | 745p 130 645 1000 150p
+---
+340p 800 100 . 715p | lv Ft. Smith, Ark. {MS} ar | 730p 1235 . . 145p
+745p 1159 920 . 220 | ar Hot Springs, Ark. {MS} lv | 335p 445p . . 930
+---
+135p 955 100 100 715p | lv Ft. Smith, Ark. {M} ar | 620p 1235 550 . 1220p
+615p 245p 555 555 1205 | ar Little Rock, Ark. {M} lv | 130p 745p 100 . 730
+1115p 715p 1130 1130 445 | ar Memphis, Tenn. {M} lv | 840 300p 730p . .
+[note] MISPRINT? Table 7315 Pampa-Borger-Amarillo, eighth column: Amarillo printed 1 25 in bold (PM) after Panhandle 12 40 light; surely 1 25 AM.

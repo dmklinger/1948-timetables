@@ -1,0 +1,228 @@
+format: 2
+page: bus_0773
+printed: 769
+kind: timetable
+company: National Trailways Bus System
+text: America's Finest Bus Service. Jacksonville Trailways, 340 West State Street, Jacksonville, Ill.
+text: Tables 7144-7148a
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+♦ (drop) = Stations open 24 hours daily.
+‡ (two dots joined) = Santa Fe Trlwys. tickets honored locally between these points.
+(C) = Illinois Grey. tickets honored locally between these points.
+(J) = Via Jacksonville Trlwys.
+(A) = No local passengers handled between these points.
+(1) = Via Santa Fe Trlwys.
+(2) = Via Illinois Grey. Lines.
+(3) = Via Illinois Transit Lines.
+(4) = Via Pennsylvania Grey. Lines.
+(5) = Via Peoria Rockford Bus Co.
+✤ = Connection at Peoria for Davenport.
+x = Friday, Saturday and Sunday only.
+FSS = Friday, Saturday and Sunday only.
+f = Flag stop (no time).
+▬ = heavy black bar across the column: one bus ends here, another begins below it
+
+[table 7144] Peoria-Jacksonville-Jerseyville-Alton-Granite City-St. Louis
+at: 0.04 0.11 0.67 0.545
+date: 1948-06-20
+cols: 64 44 206 204 42 62 202 210 200 40 60 | 201 61 41 203 63 43 205 207 65 45 209
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+text: Run Numbers. DOWN at left, UP at right
+PM PM PM PM PM AM AM AM AM AM AM | ^ | PM AM AM PM PM PM PM PM AM AM AM
+. . 400p 1245p . . 830 . . . . | lv Peoria, Ill. (A) {▲ ♦ ‡} ar | 1220p . . 600p . . . . . . 640
+. . f f . . f . . . . | East Peoria | f . . f . . . . . . f
+. . 421p 106p . . 851 . . . . | Pekin (A) {▲} | 1155 . . 530p . . . . . . 620
+. . f f . . f . . . . | Orchard Mines {‡} | f . . f . . . . . . f
+. . f f . . f . . . . | Mapleton {‡} | f . . f . . . . . . f
+. . f f . . f . . . . | Kings Mines {‡} | f . . f . . . . . . f
+. . f f . . f . . . . | Banner {‡} | f . . f . . . . . . f
+. . 515p ↓ . . 945 . . . . | Lewistown (C) {▲ ‡} | 1105 . . ↑ . . . . . . 531
+. . 540p 205p . . 1010 . . . . | ar Havana, Ill. (C) {▲} lv | 1040 . . 435p . . . . . . 511
+---
+. . 1130 . . . 500 . . . . | lv Davenport, Ia. (2) ar | 600p . . 835p . . . . . . 1020
+. . 110p . . . 635 . . . . | Galesburg, Ill. (2) | 430p . . 710p . . . . . . ✤
+. . 213p . . . 743 . . . . | Canton (2) | 315p . . 556p . . . . . . ↑
+. . 259p . . . 829 . . . . | ar Havana (2) lv | 225p . . 455p . . . . . . ↑
+---
+. . 540p 205p . . 1010 . . . . | lv Havana, Ill. {▲} ar | 1040 . . 435p . . . . . . 511
+. . 555p 220p . . 1025 . . . . | Bath {▲} | 1025 . . 411p . . . . . . 457
+. . 612p 235p . . 1042 . . . . | Chandlerville {▲} | 1008 . . 354p . . . . . . 441
+. . 627p 252p . . 1057 . . . . | ar Virginia, Ill. {▲} lv | 952 . . 338p . . . . . . 428
+---
+. . 140p . . . 645 . . . . | lv Davenport, Ia. (3) ar | 205p . . 845p . . . . . . .
+. . 359p . . . 859 . . . . | Macomb, Ill. (3) | 1139 . . 617p . . . . . . .
+. . 547p . . . 1052 . . . . | ar Virginia (3) lv | 959 . . 441p . . . . . . .
+---
+. . 627p 252p . . 1057 . . . . | lv Virginia {▲} ar | 952 . . 338p . . . . . . 428
+. ▬ 655p 315p ▬ ▬ 1125 ▬ ▬ ▬ . | ar Jacksonville {▲} lv | 925 ▬ ▬ 315p . ▬ ▬ ▬ . ▬ 405
+. 810p 710p 330p 1210p 1140 1145 920 630 410 . | lv Jacksonville {▲ ♦} ar | 910 945 910 300p . 510p 645p 1030p . 110 345
+. 824p 724p 344p 1224p ↓ 1159 934 644 424 . | Woodson | 858 ↑ 858 248p . 458p 631p 1016p . 1258 332
+. 831p 731p 351p 1231p ↓ 1206p 941 651 431 . | Murrayville | 851 ↑ 851 241p . 451p 624p 1009p . 1251 326
+. 839p 739p 359p 1239p ↓ 1214p 949 659 439 . | Manchester | 842 ↑ 842 232p . 442p 615p 1000p . 1242 318
+. 848p 748p 408p 1248p ↓ 1223p 958 708 448 . | Roodhouse {▲} | 834 ↑ 834 224p . 434p 609p 952p . 1234 310
+. 855p 755p 415p 1255p ↓ 1230p 1005 715 455 . | White Hall {▲} | 827 ↑ 827 217p . 427p 559p 942p . 1227 303
+. 912p 812p 432p 112p ↓ 1247p 1022 732 512 . | Carrollton {▲} | 810 ↑ 810 200p . 410p 541p 925p . 1210 247
+. f f f f ↓ f f f f . | Old Kane | f ↑ 755 f . 355p f f . 1155p f
+. 935p 835p 455p 135p ↓ 110p 1045 755 535 . | Jerseyville {▲} | 745 ↑ 745 135p . 345p 517p 900p . 1145p 224
+. 943p f f 143p ↓ f f f 543 . | Delhi Road | f ↑ 735 f . 335p f f . 1135p f
+. ↓ ↓ ↓ ↓ f ↓ ↓ ↓ ↓ . | Pisgah | ↑ f ↑ ↑ . ↑ ↑ ↑ . ↑ ↑
+. ↓ ↓ ↓ ↓ 1202p ↓ ↓ ↓ ↓ . | Franklin | ↑ 922 ↑ ↑ . ↑ ↑ ↑ . ↑ ↑
+. ↓ ↓ ↓ ↓ 1211p ↓ ↓ ↓ ↓ . | Waverly | ↑ 913 ↑ ↑ . ↑ ↑ ↑ . ↑ ↑
+▬ ↓ ↓ ↓ ↓ 1225p ↓ ↓ ↓ ↓ ▬ | Modesto | ↑ 900 ↑ ↑ ▬ ↑ ↑ ↑ ▬ ↑ ↑
+830p ↓ ↓ ↓ ↓ 1230p ↓ ↓ ↓ ↓ 430 | Palmyra | ↑ 855 ↑ ↑ 455p ↑ ↑ ↑ 1255 ↑ ↑
+843p ↓ ↓ ↓ ↓ 1243p ↓ ↓ ↓ ↓ 443 | Hettick | ↑ 841 ↑ ↑ 441p ↑ ↑ ↑ 1241 ↑ ↑
+855p ↓ ↓ ↓ ↓ 1255p ↓ ↓ ↓ ↓ 455 | Chesterfield | ↑ 823 ↑ ↑ 423p ↑ ↑ ↑ 1223 ↑ ↑
+910p ↓ ↓ ↓ ↓ 110p ↓ ↓ ↓ ↓ 510 | Medora | ↑ 806 ↑ ↑ 406p ↑ ↑ ↑ 1206 ↑ ↑
+925p ↓ ↓ ↓ ↓ 125p ↓ ↓ ↓ ↓ 525 | Brighton | ↑ 746 ↑ ↑ 346p ↑ ↑ ↑ 1146p ↑ ↑
+937p 952p f f 152p 137p f f f 552 537 | Godfrey {▲} | f 730 725 f 330p 325p f f 1130p 1125p f
+950p 1005p 905p 525p 205p 150p 140p 1115 825 605 550 | Alton {▲} | 718 719 715 105p 319p 315p 445p 830p 1119p 1115p 155
+1010p 1015p 910p 530p 215p 210p 145p ↓ 830 615 610 | East Alton {▲} | 706 705 705 1255p 305p 305p 435p 820p 1105p 1105p ↑
+▬ ▬ 918p 538p ▬ ▬ 153p ↓ 838 ▬ ▬ | Woodriver {▲} | 657 ▬ ▬ 1247p ▬ ▬ 427p 812p ▬ ▬ ↑
+. . f f . . f ↓ f . . | Hartford | f . . f . . f f . . ↑
+. . 940p 600p . . 215p ↓ 900 . . | Granite City {▲} | 636 . . 1226p . . 406p 751p . . ↑
+. . 1000p 620p . . 235p ↓ 920 . . | E. St. Louis, Ill. | 620 . . 1210p . . 350p 735p . . ↑
+= St. Louis, Mo. ▲
+. . . . . . . . . . . | ar Greyhound Term., Broadway & Delmar {St. Louis ♦} lv | 615 . . 1205p . . 345p 730p . . 115
+. . . . . . . . . . . | ar Trailways Depot, 706 N. Broadway {St. Louis ♦} lv | 605 . . 1155 . . 335p 720p . . 105
+. . 1005p 625p . . 240p 1155 925 . . | ar Union Bus Depot, 617 N. Broadway {St. Louis ♦} lv | 555 . . 1145 . . 325p 710p . . 1255
+
+[table 7145] Milwaukee-Peoria-St. Louis
+at: 0.665 0.10 0.97 0.31
+date: 1948-02-09
+cols: - - - | - -
+days: Dly Dly Dly | Dly Dly
+PM AM AM | ^ | AM PM
+515p . . | lv Milwaukee, Wis. (5) ar | x1250 335p
+900p 950 600 | Rockford, Ill. (5) | 725p 1115p
+945p 1035 645 | Rochelle, Ill. (5) | 640p 1030p
+1148p 1228p 845 | Wenona (5) | 435p 827p
+115 205p 1025 | ar Peoria (5) lv | 220p 700p
+830 400p 1245p | lv Peoria (J) ar | 1220p 640p
+1125 655p 315p | Jacksonville (J) | 925 345p
+140p 905p 525p | Alton, Ill. (J) | 715 155p
+240p 1005p 625p | ar St. Louis, Mo. (J) lv | 615 115p
+[note] MISPRINT? Table 7145, second UP column at Milwaukee: printed bold 3 35 (PM), surely 3 35 AM (after Rockford 11 15 PM).
+
+[table 7146] Davenport-Virginia-St. Louis
+at: 0.665 0.31 0.97 0.43
+date: 1948-02-09
+cols: - - | - -
+days: Dly Dly | Dly Dly
+PM AM | ^ | PM PM
+140p 645 | lv Davenport, Ia. (3) ar | 205p 845p
+147p 652 | Rock Island, Ill. (3) | 158p 838p
+304p 803 | Monmouth (3) | 1245p 722p
+359p 859 | Macomb (3) | 1139 617p
+458p 1000 | Rushville (3) | 1052 530p
+547p 1052 | ar Virginia (3) lv | 959 441p
+627p 1057 | lv Virginia (J) ar | 952 338p
+655p 1125 | Jacksonville (J) | 925 300p
+905p 140p | Alton, Ill. (J) | 715 105p
+1005p 240p | ar St. Louis, Mo. (J) lv | 615 1205p
+
+[table 7147] Chicago-Peoria-St. Louis
+at: 0.665 0.43 0.97 0.555
+date: 1948-02-09
+cols: - - - | - - -
+days: - Dly Dly | Dly Dly Dly
+. AM AM | ^ | PM PM AM
+. 800 1245 | lv Chicago, Ill. (1) ar | 545p 1059p 1145
+. 917 152 | Joliet (1) | 435p 950p 1035
+. 1050 315 | Pontiac (1) | 301p 825p 842
+. ↓ ↓ | Streator (1) | ↑ ↑ ↑
+. 1225p 452 | ar Peoria (1) lv | 115p 647p 710
+. 1245p 830 | lv Peoria (J) ar | 1220p 600p 640
+. 205p 1010 | Havana (J) | 1040 435p 511
+. 330p 1145 | Jacksonville (J) | 925 315p 405
+. 455p 110p | Jerseyville (J) | 745 135p 224
+. 525p 140p | Alton, Ill. (J) | 715 105p 155
+. 625p 240p | ar St. Louis, Mo. (J) lv | 615 1205p 115
+
+[table 7144A] Springfield-Jacksonville-Hannibal-Quincy
+at: 0.04 0.55 0.50 0.81
+date: 1948-02-09
+cols: 311 309 307 305 303 301 | 300 302 304 306 308 310
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+text: READ DOWN at left, READ UP at right. Run Numbers
+PM PM PM PM AM AM | ^ | AM PM PM PM PM PM
+. 1255p . . . . | lv Champaign (2) ar | 1159 . . 845p . .
+. 330p . . . . | ar Springfield (2) lv | 930 . . 615p . .
+---
+830p 545p 315p 1215p 1015 800 | 0 lv Springfield {▲ ♦} ar | 750 1030 135p 420p 605p 820p
+f f f f f f | 10 Curran | f f f f f f
+f f f f f f | 15 Bates | f f f f f f
+905p 620p 350p 1250p 1050 835 | 18 New Berlin {▲} | 715 955 100p 345p 530p 745p
+f f f f f f | 22 Island Grove | f f f f f f
+914p 629p 359p 1259p 1059 844 | 25 Alexander | 707 947 1251p 336p 521p 736p
+f f f f f f | 28 Orleans | f f f f f f
+f f f f f f | 31 Arnold | f f f f f f
+935p 650p 420p 120p 1120 905 | 37 ar Jacksonville {▲ ♦} lv | 645 925 1230p 315p 500p 715p
+. 700p . 130p . 915 | 37 lv Jacksonville {▲ ♦} ar | . 915 . 300p . 700p
+. f . f . f | 44 Lynnville | . f . f . f
+. f . f . f | 48 Riggston | . f . f . f
+. 729p . 159p . 944 | 55 Winchester {▲} | . 847 . 232p . 632p
+. f . f . f | 64 Florence | . f . f . f
+. f . f . f | 68 Detroit {▲} | . f . f . f
+. 802p . 232p . 1017 | 75 Pittsfield {▲} | . 816 . 201p . 601p
+. 828p . 258p . 1043 | 91 Barry {▲} | . 751 . 136p . 536p
+. 839p . 309p . 1054 | 98 ar Kinderhook {▲} lv | . 740 . 125p . 525p
+---
+. 840p . 310p . 1055 | 98 lv Kinderhook {▲} ar | . 735 . 120p . 520p
+. 848p . 318p . 1103 | 102 Hull, Ill. | . 727 . 112p . 512p
+. 905p . 335p . 1120 | 111 ar Hannibal, Mo. {▲} lv | . 710 . 1255p . 455p
+---
+. 839p . 309p . 1054 | 98 lv Kinderhook, Ill. {▲} ar | . 740 . 125p . 525p
+. f . f . f | 105 Plainville | . f . f . f
+. f . f . f | 109 Payson | . f . f . f
+. 920p . 350p . 1135 | 124 ar Quincy, Ill. {▲ ♦} lv | . 700 . 1245p . 445p
+[note] MISPRINT? Table 7144A, No. 302 is headed PM, but its times are printed in light face (AM), 7 00 at Quincy to 10 30 at Springfield.
+
+[table 7147A] Chicago-Springfield-Jacksonville
+at: 0.51 0.545 0.97 0.65
+date: 1948-02-09
+cols: - - - - - | - - - - - -
+days: - Dly Dly Dly Dly | Dly Dly Dly Dly Dly -
+text: DOWN at left, UP at right
+. PM AM AM AM | ^ | PM PM PM PM AM .
+. 135p 905 620 1205 | lv Chicago, Ill. (2) ar | 130p 700p 935p 1159p 450 .
+. 310p 1040 ↓ 140 | Joliet (2) | 1220p 550p 803p 1050p ↑ .
+. 445p 1240p 915 309 | Pontiac (2) | 1048 418p 631p 916p 207 .
+. 617p 140p ↓ 418 | Bloomington (2) | 931 310p 509p 803p 1254 .
+. 800p 324p 1145 552 | ar Springfield (2) lv | 751 125p 326p 630p 1121p .
+. 830p 545p 1215p 800 | lv Springfield (J) ar | 750 1030 135p 605p 820p .
+. 935p 650p 120p 905 | ar Jacksonville, Ill. (J) lv | 645 925 1230p 500p 715p .
+
+[table 7148] Peoria-Galesburg-Kewanee-Davenport
+at: 0.51 0.65 0.97 0.72
+date: 1948-06-20
+cols: - - - - - - | - - - - - -
+days: - Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly -
+text: READ DOWN at left, READ UP at right
+. PM PM PM PM AM | ^ | AM PM PM PM PM .
+. 830p 600p 335p 1201p 700 | lv Peoria, Ill. (2) ar | 1030 1240p 420p 810p 1025p .
+. 956p 720p 520p 145p 845 | Kewanee (2) | 855 1107 245p 635p ↑ .
+. ↓ ↓ ↓ ↓ ↓ | Galesburg (2) | ↑ ↑ ↑ ↑ 905p .
+. 1103p 845p 635p 300p 1000 | Moline (2) | 735 940 130p 520p 750p .
+. 1115p 900p 650p 315p 1015 | Rock Island, Ill. (2) | 720 920 115p 505p 735p .
+. 1120p 905p 655p 320p 1020 | ar Davenport, Ia. (2) lv | 713 915 110p 500p 730p .
+
+[table 7148A] Springfield-Mattoon-Indianapolis
+at: 0.51 0.715 0.97 0.81
+date: 1948-02-09
+cols: - - - - - - | - - - - - -
+days: Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly
+text: READ DOWN at left, READ UP at right
+PM PM PM PM AM AM | ^ | AM AM AM PM PM PM
+845p 525p 425p 1230p 915 800 | lv Springfield, Ill. (3) ar | 715 940 1120 325p 640p 830p
+1000p 640p 540p 145p 1030 915 | Decatur (3) | 600 830 1005 210p 525p 715p
+. ↓ ↓ ↓ . 1130 | Tuscola (3) | . ↑ ↑ ↑ 425p ↑
+. ↓ ↓ ↓ . 120p | Danville (3) | . ↑ ↑ ↑ 230p ↑
+. 830p 710p 315p . 1050 | Mattoon (3) | . 650 835 1245p . 543p
+. . 840p 445p . 1220p | Paris, Ill. (3) | . . 705 1115 . 415p
+. . 925p 530p . 105p | ar Terre Haute, Ind. (3) lv | . . 620 1030 . 330p
+. . 950p 618p . 115p | lv Terre Haute, Ind. (4) ar | . . 555 1012 . 257p
+. . 1140p 830p . 305p | ar Indianapolis, Ind. (4) lv | . . 405 800 . 1245p
+[note] Additional Jacksonville Trailways Schedule on Following Page.
+[note] Empty places are printed as dashed lines; written here as not running.

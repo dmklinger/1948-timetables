@@ -1,0 +1,384 @@
+format: 2
+page: bus_0795
+printed: 791
+kind: timetable
+company: Missouri Pacific Trailways
+text: Tables 7273-7276
+
+[signs]
+x = Also handles mail.
+(94) = Teche Greyhound Lines.
+# = Rest stop or meal stop where time is ample
+f = Flag stop.
+▲ = Agency stations to which baggage may be checked.
+Z = See table 7275 for additional service between McGehee-Lake Village and Greenville.
+H.S. = Highway stop, number or fraction shown indicates distance in miles from highway stop to town.
+
+[note] Time Shown Noon to Midnight in Dark Face Type. Time Midnight to Noon in Light Face Type
+
+[table 7273] McGehee - Tallulah - Ferriday - Natchez
+at: 0.04 0.135 0.295 0.74
+date: 1948-01-05
+text: Through Coaches (No Change of Buses). Division 42
+reads: down
+cols: | 4245 4243 4201 4205
+days: | Dly Dly Dly Dly
+note 4245,4243,4201,4205 = Run Numbers
+note 4245 = x (also handles mail)
+| lv St. Louis, Mo. {▲} | . 1230p 730p 115
+---
+| lv Fort Smith, Ark. {▲} | . 715p 100 700
+---
+| lv Memphis, Tenn. {▲} | . 730p . 840
+---
+| lv Hot Springs, Ark {▲} | . 945p 505 1040
+---
+| lv Little Rock, Ark. {▲} | . 1230 630 100p
+---
+| 0.0 lv McGehee {▲ Z} | . 615 1130 440p
+| 3.4 Masonville Jct. (1m) | . f f ↓
+| 5.7 Jct. Hwy. 165-65 | . f f ↓
+| 7.2 ar Jct. Hwy. 35-65 | . 630 1145 ↓
+---
+| 6.3 Trippe Jct. | . ↓ ↓ f
+| 11.5 Halley | . ↓ ↓ 500p
+| 14.9 ar Jct. Hwy. 35-65 | . ↓ ↓ 510p
+---
+| 7.2 lv Jct. Hwy. 35.65 | . 630 1145 510p
+| 15.1 Macon Lake Jct. | . 642 1157 522p
+| 18.2 McMillan Store | . 647 1202p 527p
+| 22.8 ar Lake Village {▲ Z} | . 655 1215p 535p
+---
+| 22.8 lv Lake Village, Ark {▲} | . 655 150p .
+| 44.9 ar Greenville, Miss. {▲} | . 740 230p .
+---
+| lv Greenville, Miss. {▲} | . . 1100 415p
+| ar Lake Village, Ark {▲} | . . 1210p 505p
+---
+| 22.8 lv Lake Village {▲ Z} | . 655 1215p 535p
+| 27.6 Jennie Jct. | . f f f
+| 31.3 Chicot Jct. {▲} | . f f f
+| 33.9 Gum Corner | . f f f
+| 38.5 Eudora {▲} | . 725 1245p 610p
+| 44.2 Readland, Ark. | . f f f
+| 49.6 Ark.-La. Line | . 755 115p 640p
+| 53.6 Millikin, La. | . f f f
+| 58.0 Wainwright | . f f f
+| 60.4 Shelburn {▲} | . 810 130p 700p
+| 63.1 Baxter Bayou | . f f f
+| 66.4 Little Tensas | . f f f
+| 67.8 ar Lake Providence {▲ #} | . 825 145p 715p
+| 67.8 lv Lake Providence {▲} | 630 830 200p 720p
+| 70.8 Wilman Spur | f f f f
+| 76.3 Transylvania | 644 846 216p 736p
+| 77.3 Wilton | f f f f
+| 80.3 Alsatia | 651 853 223p 743p
+| 81.3 Romer | f f f f
+| 83.2 Roosevelt | f f f f
+| 85.1 Sondheimer {▲} | 658 902 232p 752p
+| 86.4 Enoka | f f f f
+| 89.3 Talla Bena | 705 910 240p 800p
+| 91.0 Mansford | f f f f
+| 96.1 ar Tallulah, La. {▲ #} | 715 920 250p 810p
+---
+| 96.1 lv Tallulah, La. {▲} | 720 930 300p .
+| 99.3 Laclede | f f f .
+| 101.6 Turntable | f f f .
+| 102.4 Erie Spur | f f f .
+| 106.2 Alligator Bayou | 740 950 320p .
+| 109.0 Cottonwood | f f f .
+| 111.4 Hapaka | f f f .
+| 116.0 Somerset | 804 1014 344p .
+| 121.0 Balmoral | f f f .
+| 123.9 Newellton {▲} | 820 1030 400p .
+| 125.7 Wimberly | f f f .
+| 126.7 Johnson Bend | f f f .
+| 131.8 Lake Bruin | 835 1045 415p .
+| 137.6 St. Joseph {▲} | 845 1055 425p .
+| 143.3 Wilsonia | 855 1105 435p .
+| 145.6 Locust Ridge | f f f .
+| 154.0 Goldman | f f f .
+| 156.6 Waterproof {▲} | 920 1130 500p .
+| 160.8 Azucena | f f f .
+| 165.4 Coosa Beach | 945 1155 525p .
+| 169.7 Windemere | f f f .
+| 171.8 Clayton Road | f f f .
+| 175.2 Ferriday {▲} | 1007 1217p 547p .
+| 185.5 Vidalia, La. | 1027 1237p 607p .
+| 187.9 ar Natchez, Miss. {▲} | 1035 1245p 615p .
+---
+| lv Natchez, Miss. (94) | 1100 145p 815p .
+| lv Woodville, Miss. | 1202p 247p 906p .
+| lv Baton Rouge, La. | 200p 500p 1130p .
+| ar New Orleans (94) | 425p 725p 145 .
+
+[table 7273] Natchez - Ferriday - Tallulah - McGehee
+at: 0.29 0.135 0.54 0.74
+date: 1948-01-05
+text: Through Coaches (No Change of Buses). Division 42
+reads: down
+cols: | 4218 4208 4248 4246
+days: | Dly Dly Dly Dly
+note 4218,4208,4248,4246 = Run Numbers
+note 4208,4246 = x (also handles mail)
+| lv New Orleans (94) | . . 735 1100
+| lv Baton Rouge, La. | . . 1015 200p
+| lv Woodville, Miss. | . . 1209p 354p
+| ar Natchez, Miss. (94) | . . 100p 445p
+---
+| 0.0 lv Natchez, Miss. {▲} | . 700 120p 445p
+| 2.4 Vidalia, La. | . 708 128p 453p
+| 12.7 Ferriday {▲} | . 728 148p 513p
+| 16.1 Clayton Road | . f f f
+| 18.2 Windemere | . f f f
+| 22.5 Coosa Beach | . 750 210p 535p
+| 27.1 Azucena | . f f f
+| 31.3 Waterproof {▲} | . 815 235p 600p
+| 33.9 Goldman | . f f f
+| 42.3 Locust Ridge | . f f f
+| 44.6 Wilsonia | . 840 300p 625p
+| 50.3 St. Joseph {▲} | . 850 310p 635p
+| 56.1 Lake Bruin | . 900 320p 645p
+| 61.2 Johnson Bend | . f f f
+| 62.2 Wimberly | . f f f
+| 64.0 Newellton {▲} | . 915 335p 700p
+| 66.9 Balmoral | . f f f
+| 71.9 Somerset | . 930 351p 716p
+| 76.5 Hapaka | . f f f
+| 78.9 Cottonwood | . f f f
+| 81.7 Alligator Bayou | . 955 415p 740p
+| 85.5 Erie Spur | . f f f
+| 86.3 Turntable | . f f f
+| 88.6 Laclede | . f f f
+| 91.8 ar Tallulah, La. {▲ #} | . 1015 435p 800p
+---
+| 91.8 lv Tallulah, La. {▲} | 715 1030 445p 820p
+| 96.9 Mansford | f f f f
+| 98.6 Talla Bena | 725 1040 455p 830p
+| 101.5 Enoka | f f f f
+| 102.8 Sondheimer {▲} | 733 1048 503p 837p
+| 104.7 Roosevelt | f f f f
+| 106.6 Romer | f f f f
+| 107.6 Alsatia | 742 1057 512p 845p
+| 110.6 Wilton | f f f f
+| 111.6 Transylvania | 749 1104 519p 853p
+| 117.1 Wilman Spur | f f f f
+| 120.1 ar Lake Providence {▲ #} | 805 1120 535p 905p
+| 120.1 lv Lake Providence {▲} | 810 1130 540p .
+| 121.5 Little Tensas | f f f .
+| 124.8 Baxter Bayou | f f f .
+| 127.5 Shelburn {▲} | 825 1145 555p .
+| 129.9 Wainwright | f f f .
+| 134.3 Millikin, La. | f f f .
+| 138.3 Ark.-La. Line | 840 1200p 610p .
+| 143.7 Readland, 'Ark. | f f f .
+| 149.4 Eudora {▲} | 910 1230p 640p .
+| 154.0 Gum Corner | f f f .
+| 156.6 Chicot Jct. {▲} | f f f .
+| 160.3 Jennie Jct. | f f f .
+| 165.1 ar Lake Village {▲ Z} | 945 105p 715p .
+---
+| lv Lake Village, Ark {▲} | 950 150p . .
+| 187.2 ar Greenville, Miss. {▲} | 1030 230p . .
+---
+| lv Greenville, Miss. {▲} | 900 . 415p .
+| ar Lake Village, Ark {▲} | 940 . 505p .
+---
+| 165.1 lv Lake Village {▲ Z} | 945 105p 715p .
+| 169.7 McMillan Store | 953 113p 723p .
+| 172.8 Macon Lake Jct. | 958 118p 728p .
+| 180.7 ar Jct. Hwy. 35-65 | 1010 130p 740p .
+---
+| 180.7 lv Jct. Hwy. 35-65 | 1010 ↓ ↓ .
+| 184.1 Halley | 1020 ↓ ↓ .
+| 189.3 ar Trippe Jct. | f ↓ ↓ .
+---
+| 180.7 lv Jct. Hwy. 35-65 | ↓ 130p 740p .
+| 182.2 Jct. Hwy. 165-65 | ↓ f f .
+| 184.5 Masonville Jct. (1m) | ↓ f f .
+| 187.9 ar McGehee {▲ Z} | 1040 145p 755p .
+---
+| ar Little Rock, Ark. {▲} | 220p 540p 1135p .
+---
+| ar Hot Springs, Ark {▲} | 450p 735p . .
+---
+| ar Memphis, Tenn. {▲} | 715p 1000p 445 .
+---
+| ar Fort Smith, Ark. {▲} | 900p 1255 700 .
+---
+| ar St. Louis, Mo. {▲} | . 710 1210p .
+
+[table 7274] Little Rock - Pine Bluff - Warren - Monticello - McGehee
+at: 0.545 0.14 0.755 0.39
+date: 1947-11-20
+text: Through Coaches (No Change of Buses). Division 43
+reads: down
+cols: | 4315 4309
+days: | Dly Dly
+note 4315,4309 = Run Numbers
+note 4309 = x (also handles mail)
+| lv Little Rock, Ark. {▲} | 630 230p
+| ar Pine Bluff {▲} | 755 355p
+---
+| 0.0 lv Pine Bluff {▲ #} | 800 415p
+| 8.7 Dixon's Store | f f
+| 9.7 Barnes Store | 828 435p
+| 14.0 Cleveland Co. Line | f f
+| 20.9 Woodlawn | 851 500p
+| 26.7 Boyd's Store | f f
+| 31.5 Pansy | 906 516p
+| 31.9 Rye | 915 526p
+| 47.4 ar Warren {▲ #} | 933 546p
+| 47.4 lv Warren {▲} | 940 550p
+| 51.5 Saline River | f f
+| 59.3 Wilmar {▲} | 1007 617p
+| 68.2 Monticello {▲} | 1023 637p
+| 72.2 Bridge 671 | f f
+| 76.2 Enon Church | 1040 654p
+| 80.3 Cominto | 1047 704p
+| 84.2 Collins | 1054 711p
+| 88.1 Baxter | 1100 716p
+| 92.1 ar Dermott {▲} | 1110 727p
+| 92.1 lv Dermott {▲} | 1110 727p
+| 95.8 Jct. Hwy. 65-165 | f f
+| 102.6 ar McGehee {▲} | 1125 745p
+---
+| lv Dermott | 1150 .
+| Montrose, Ark. {▲} | 1235p .
+| Bastrop, La. {▲} | 222p .
+| ar Monroe, La. {▲} | 310p .
+
+[table 7274] McGehee - Monticello - Warren - Pine Bluff - Little Rock
+at: 0.75 0.14 0.965 0.39
+date: 1947-11-20
+reads: down
+cols: | 4310 4312
+days: | Dly Dly
+note 4310,4312 = Run Numbers
+note 4310 = x (also handles mail)
+| lv Monroe, La. {▲} | . 1040
+| Bastrop, La. {▲} | . 1125
+| Montrose, Ark. {▲} | . 115p
+| ar Dermott | . 150p
+---
+| 0.0 lv McGehee {▲} | 600 230p
+| 6.8 Jct. Hwy. 65-165 | f f
+| 10.5 ar Dermott {▲} | 618 248p
+| 10.5 lv Dermott {▲} | 618 248p
+| 14.5 Baxter | 627 255p
+| 18.4 Collins | 634 302p
+| 22.3 Cominto | 641 309p
+| 26.4 Enon Church | 651 319p
+| 30.4 Bridge 671 | f f
+| 34.4 Monticello {▲} | 708 336p
+| 43.3 Wilmar {▲} | 728 356p
+| 51.1 Saline River | f f
+| 55.2 ar Warren {▲ #} | 802 423p
+| 55.2 lv Warren {▲} | 805 430p
+| 70.7 Rye | 826 449p
+| 71.1 Pansy | 836 459p
+| 75.9 Boyd's Store | f f
+| 81.7 Woodlawn | 852 515p
+| 88.6 Cleveland Co. Line | f f
+| 92.9 Barnes Store | 917 550p
+| 93.9 Dixon's Store | f f
+| 102.6 ar Pine Bluff {▲ #} | 935 600p
+---
+| lv Pine Bluff {▲} | 940 610p
+| ar Little Rock, Ark. {▲} | 1105 740p
+
+[table 7275] McGehee - Montrose - Lake Village - Greenville
+at: 0.545 0.42 0.755 0.615
+date: 1948-01-15
+text: Division 45
+reads: down
+cols: | - - -
+days: | Dly Dly Dly
+| lv St. Louis, Mo. {▲} | 1230p . 730p
+---
+| lv Fort Smith, Ark. {▲} | 715p . 100
+---
+| lv Hot Springs {▲} | 945p . 505
+---
+| lv Little Rock {▲} | 1205 . 730
+| Pine Bluff {▲} | 230 . 855
+| ar McGehee {▲} | 410 . 1045
+---
+| Run Numbers | [4123] . [4101]
+---
+| lv McGehee {▲} | 420 . 1130
+| Masonville Jct. | f . f
+| Dermott {▲} | 440 . 1150
+| Hudspeth | f . f
+| Jerome {▲} | 457 . 1207p
+| Boydell | f . f
+| ar Montrose {▲} | 510 . 1220p
+---
+| Run Numbers | [4541] [4543] [4551]
+---
+| lv Montrose {▲} | 630 . 120p
+| ar Lake Village {▲} | 655 . 150p
+| lv Lake Village {▲} | 655 950 150p
+| Lakewood | 703 958 158p
+| Rocconi Store, Ark. | 710 1005 205p
+| ar Greenville, Miss. {▲} | 740 1030 230p
+
+[table 7275] Greenville - Lake Village - Montrose - McGehee
+at: 0.75 0.42 0.965 0.615
+date: 1948-01-15
+reads: down
+cols: | 4546 4542 4544
+days: | Dly Dly Dly
+note 4546,4542,4544 = Run Numbers
+| lv Greenville, Miss. {▲} | 900 1100 415p
+| Rocconi Store, Ark. | 925 1125 450p
+| Lakewood | 932 1132 458p
+| ar Lake Village {▲} | 940 1140 505p
+| lv Lake Village {▲} | . 1140 505p
+| ar Montrose {▲} | . 1210p 535p
+---
+| Run Numbers | . [4108] [4126]
+---
+| lv Montrose {▲} | . 115p 715p
+| Boydell | . f f
+| Jerome {▲} | . 128p 728p
+| Hudspeth | . f f
+| Dermott {▲} | . 145p 745p
+| Masonville Jct. | . ↓ f
+| ar McGehee {▲} | . 205p 805p
+---
+| lv McGehee {▲} | . 220p 820p
+| Pine Bluff {▲} | . 400p 1005p
+| ar Little Rock {▲} | . 525p 1135p
+---
+| ar Hot Springs {▲} | . 735p 220
+---
+| ar Fort Smith, Ark. {▲} | . 1255 700
+---
+| ar St. Louis, Mo. {▲} | . 710 1210p
+
+[table 7276] Condensed Schedule, Greenville, Miss. - Monroe, La.
+at: 0.545 0.625 0.755 0.74
+date: 1946-06-02
+reads: down
+cols: | - -
+days: | Dly Dly
+| lv Greenville, Miss. {▲} | 1100 415p
+| lv Lake Village, Ark. {▲} | 1140 505p
+| ar Montrose, Ark. {▲} | 1220p 530p
+| lv Montrose, Ark. {▲} | 1220p 535p
+| ar Bastrop, La. {▲} | 150p 710p
+| ar Monroe, La. {▲} | 240p 800p
+
+[table 7276] Condensed Schedule, Monroe, La. - Greenville, Miss.
+at: 0.75 0.625 0.965 0.74
+date: 1946-06-02
+reads: down
+cols: | -
+days: | Dly
+| lv Monroe, La. {▲} | 1045
+| lv Bastrop, La. {▲} | 1140
+| ar Montrose, Ark. {▲} | 115p
+| lv Montrose, Ark. {▲} | 120p
+| ar Lake Village, Ark. {▲} | 150p
+| ar Greenville, Miss. {▲} | 230p
