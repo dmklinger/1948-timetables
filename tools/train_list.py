@@ -52,7 +52,7 @@ def main():
             way=re.search(r'[A-Za-z.]\s?[-–—]\s?[A-Z]| to ',g)
             if bare(g) in full and not way: return full[bare(g)]
             if not way and 4<len(g)<40 and not DULL.search(g) and (re.match(r'The [A-Z][a-z]{3}',g) or (' ' in g or not parts[i-1]) and re.fullmatch(r"[A-Z][\w'’.&-]*(?:\s(?:[A-Z][\w'’.&-]*|of|the|and))*",g)): g=re.sub('(?i)^the ','',g); g=g.title() if g.isupper() else g; fresh[g]+=1; return g
-    vote=defaultdict(Counter); rows=[]; none=Counter(); fresh=Counter()
+    vote=defaultdict(Counter); maybe=defaultdict(Counter); rows=[]; none=Counter(); fresh=Counter()
     for f in sorted((R/'baseline/pages').glob('rail_*.json')):
         d=json.loads(f.read_text(encoding='utf8')); p=int(f.stem[5:9]); o=next((n for q,n in roads[::-1] if q<=p),'-'); o=o if o!='-' else firm.get(p)
         if not o: continue
@@ -69,7 +69,11 @@ def main():
                 for c in r.get('cells') or []:
                     if isinstance(c,str) and not re.match(r'(?i)(from|to|for)\b',c): e|={q for a,z in ends(c) for q in ([(a,z),(z,a)] if both else [(a,z)])}
             rows.append((o,ns,n,e))
-            if n: [vote[f'{o}|{g}'].update([n]) for g in ns]
+            # "No. 42--Phoenix to Ash Fork. No. 20--Ash Fork to Chicago (The Chief)": the name is that of one of them, and of both only where no list says anything else
+            parts_=set(re.findall(r'\bNo\.? ?(\d+)\s?[-–—]{1,2}\s?[A-Z][\w. ]+? to [A-Z]',t))
+            if n: [(maybe if len(parts_)>1 and g in parts_ else vote)[f'{o}|{g}'].update([n]) for g in ns]
+    for k,c in maybe.items():
+        if k not in vote and len(c)==1: vote[k]=c
     N={k:c.most_common(1)[0][0] for k,c in vote.items()}; alone=defaultdict(set); with_=defaultdict(set); soft=defaultdict(Counter)
     for o,ns,n,e in rows:
         for g in ns:

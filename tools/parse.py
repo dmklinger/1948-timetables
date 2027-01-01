@@ -100,6 +100,7 @@ def depots(rows,page=''):
         elif r['type']!='marks': now=None
         out.append(r)
     return out
+STREET_STA=re.compile(r'(?i)^(?:[A-Z][a-z]+|\d+\w*) (?:street|st\.?) sta(?:tion|\.)?(?= *(?:\(|$))')
 def cities(rows):
     """the town whose stations these rows are: 'NEW YORK' heads the hotels and stations of Route 1 to Route 5. Within a brace it holds for all of it, wherever it stands; elsewhere for what follows, up to the next line across"""
     name=lambda s:(m[0].strip(' .').title() if (m:=re.match(r'(?:[A-Z][A-Za-z]+[. ]*){1,3}$',re.sub(r'(?i)\{[^}]*\}|\([^)]*\)|\broute \d+|^\W*(?:lve?|arr?)\b\.?|\b(?:lve?|arr?|arrive|leave)\b\W*$','',s).strip(' .').replace('  ',' '))) and not re.search(r'(?i)\b(arrive|leave|via|service|only|daily|line|branch|time|route|division|rail|bus)\b',s.replace('rail-auto','')) or m and 'oute' in s else None)
@@ -111,7 +112,9 @@ def cities(rows):
         if soft and not(r['type']=='stop' and re.match(r'\W*\(',re.sub(r'\{[^}]*\}','',r['stop']['name']))): soft=False; now=None      # only for the stations in brackets right below it
         if r['type']=='stop':
             w=re.sub(r'\{[^}]*\}','',r['stop']['name']).strip(); m=re.match(r'([A-Z][a-z]+(?: [A-Z][a-z]+)?) \([^()]*(?:\b(?:ferry|sta|station|term|terminal)\b)[^()]*\)',w,re.I)
-            if (c:=CORNER.match(w)): last=c[1] or last
+            if (h:=re.fullmatch(r'([A-Z][A-Za-z. ]+?) ?[-–—]+',w)) and not any(x['t']=='time' for x in r.get('cells',[])): last=h[1]
+            elif (c:=CORNER.match(w)): last=c[1] or last
+            elif last and STREET_STA.match(w): pass      # 'Richmond-- LEAVE', and under it Main St. Sta. and Broad Street Station
             else: last=m[1] if m else None      # 'New York (Chambers St. Ferry)', and under it the corners where the coach stops
         elif r['type'] in('block','text') and (h:=name(re.sub(r'[—–-]+',' ',r['text']))): last=h
         if r['type']=='open': brace.append([None,[]])
@@ -122,7 +125,7 @@ def cities(rows):
             n=name(r['text'])
             if brace: brace[-1][0]=brace[-1][0] or n
             elif n or r['type']=='block': now=n
-        elif r['type']=='stop': o[r['line']]=now or (last if CORNER.match(re.sub(r'\{[^}]*\}','',r['stop']['name']).strip()) else None); brace and brace[-1][1].append(r['line'])
+        elif r['type']=='stop': o[r['line']]=now or (last if (z:=re.sub(r'\{[^}]*\}','',r['stop']['name']).strip()) and (CORNER.match(z) or STREET_STA.match(z)) else None); brace and brace[-1][1].append(r['line'])
     return o
 plain_town=lambda n:re.sub(r'[^a-z]','',re.sub(r'\([^)]*\)|\{[^}]*\}','',n.lower()))
 def over_train(s):
@@ -264,7 +267,7 @@ def to_the_train(trips,rows):
         w=x.get('meets'); c=[q for s in x['segments'] for q in s]; said=x.pop('said',None) or ''
         if x.get('mode')=='bus':
             for q in c:      # the corners in New York are in one town, though no line over them says so
-                if not q.get('group') and re.search(r'(?i)rockefeller cent|^\W*8th ave.{0,16}\b(?:3[24]|4[12])\w* st',q['stop']): q['group']='New York'
+                if not q.get('group') and re.search(r'(?i)rockefeller cent|^\W*8th ave.{0,16}\b(?:3[24]|4[12])\w* st|^wanamaker.?s|^columbus circle sta|^hotels? (?:governor clinton|lincoln|new yorker|taft)|^(?:mcalpin|pennsylvania|vanderbilt) hotel \(',q['stop']): q['group']='New York'
         if x.get('mode')!='bus' or type(w) is not int: continue
         kinds={q.get('type') for q in c}
         if len({town(q) for q in c})>1:      # arrive Long Beach 9:35, arrive San Pedro 10:05, 'motor bus connections with main line trains at East Los Angeles': only where the town is named, and only for a coach that is all coming or all going
