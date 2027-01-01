@@ -1,6 +1,8 @@
-# 1948 Timetables
+# 1948 Timetables: working notes on the site
 
-A static site: plain JavaScript, no server code. Everything it needs is in this folder.
+(Internal notes, until 2027-01-01 `docs/README.md`. "This folder" and file names without a folder mean `docs/`.)
+
+A static site: plain JavaScript, no server code. Everything it needs is in `docs/`.
 
 | File | What it does |
 |---|---|
