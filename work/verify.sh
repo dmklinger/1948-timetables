@@ -7,3 +7,4 @@ work/venv/Scripts/python work/names_lost.py "$@" | awk '$2>7' | cut -c1-230 & wo
 work/venv/Scripts/python work/town_rows.py "$@" | cut -c1-260
 # does every time stand in the row it is printed in? (stretches of a column one row off, above all after long arrows)
 work/venv/Scripts/python work/cell_rows.py "$@" | cut -c1-230
+work/venv/Scripts/python work/flips.py "$@" | cut -c1-200
