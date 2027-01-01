@@ -1,0 +1,81 @@
+format: 2
+page: bus_0770
+printed: 766
+kind: timetable, map
+company: National Trailways System - Indianapolis and Southeastern Trailways
+text: America's Finest Bus Service
+
+[signs]
+Dly = Daily
+◊ = explained on page 767
+◊◊ = explained on page 767
+▬ = heavy black bar in the column
+f = flag stop (not explained on the page)
+
+[note] See Following Page For Cincinnati-Indianapolis Service
+[skipped] map of Indianapolis and Southeastern Trailways and connecting lines
+
+[note] MISPRINT? Run 74 (begins in the column of run 8) is headed AM, but its times (Cleves 420, Mack 438, Cheviot 443, Cincinnati 510) are printed bold, that is PM.
+
+[table 7101] INDIANAPOLIS-SHELBYVILLE-GREENSBURG-OSGOOD-MADISON-BATESVILLE-AURORA-CINCINNATI
+at: 0.03 0.405 0.95 0.80
+date: 1948-04-25
+clock: CDST; EST at Aurora
+reads: down
+cols: | 32 62 64 80 2 34 52 4 36 22 6 68 38 8 12 72 10 14 16 42 18 90 44 20
+days: | Dly Dly Dly ◊ ◊ Dly Dly ◊ Dly Dly ◊ ◊ Dly ◊ Dly ◊ ◊ ◊◊ ◊ Dly ◊ Dly Dly Dly
+| ^ Run Numbers | AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Indianapolis, Ind. (CDST) | 145 . . . 630 730 . 845 1015 . 1230p . 145p 300p 330p . 400p 445p 500p 515p 600p 645p 800p 1030p
+| Emerson Ave. | 205 . . . 641 740 . 900 1026 . 1241p . 201p 311p 346p . 416p 501p 516p 531p 611p 701p 810p 1040p
+| Five Points | 210 . . . 648 745 . 905 1033 . 1248p . 208p 318p 353p . 423p 508p 523p 538p 618p 708p 815p 1045p
+| New Bethel | 215 . . . 655 750 . 910 1040 . 1255p . 215p 325p 400p . 430p 515p 530p 545p 625p 715p 820p 1050p
+| Swail's Corner | 220 . . . 700 755 . 915 1045 . 100p . 220p 330p 405p . 435p 520p 535p 550p 630p 720p 825p 1055p
+| Pleasant View | 225 . . . 705 800 . 920 1050 . 105p . 225p 335p 410p . 440p 525p 540p 555p 635p 725p 830p 1100p
+| Huffmans Station | 230 . . . 710 805 . 925 1059 . 110p . 230p 340p 415p . 445p 530p 545p 600p 640p 730p 835p 1105p
+| Shelbyville | 245 . . . 725 820 . 940 1110 . 125p . 245p 355p 430p . 500p 545p 600p 615p 655p 745p 850p 1120p
+---
+| Middletown | 259 . . . ▬ 832 . ▬ 1122 . ▬ . 259p ▬ 444p . ▬ ▬ ▬ 629p ▬ . 902p ▬
+| Waldron | ↓ . . . . ↓ . . ↓ . . . ↓ . 448p . . . . 633p . . 906p .
+| St. Paul | ↓ . . . . ↓ . . ↓ . . . ↓ . 456p . . . . 641p . . 914p .
+| St. Omer | 305 . . . . 837 . . 1127 . . . 305p . 501p . . . . 646p . . 919p .
+| ar Greensburg | 320 . . . . 852 . . 1142 . . . 320p . 515p . . . . 700p ▬ . 933p .
+---
+| lv Greensburg | 335 . . . . 852 . . 1200p . . . 330p . 515p . . . . 710p . . 940p .
+| Knarr's Corner | ↓ . . . . ↓ . . 1205p . . . ↓ . ↓ . . . . 715p . . ↓ .
+| Napoleon | ↓ . . ▬ . ↓ . . 1217p ▬ . . ↓ . ↓ . . . . 727p [24_Dly_PM] . ↓ .
+| Osgood | ↓ . . 730 . ↓ . . 1225p 1230p . . ↓ . ↓ . . . . 735p 735p . ↓ .
+| Versailles | ↓ . . ↓ . ↓ . . ↓ 1240p . . ↓ . ↓ . . . . ↓ 745p . ↓ .
+| Rexville | ↓ . . ↓ . ↓ . . ↓ 1252p . . ↓ . ↓ . . . . ↓ 757p . ↓ .
+| Bryantsburg | ↓ . . ↓ . ↓ . . ↓ 102p . . ↓ . ↓ . . . . ↓ 807p . ↓ .
+| Madison | ↓ . . ↓ . ↓ . . ↓ 125p . . ↓ . ↓ . . . . ↓ 830p . ↓ .
+---
+| New Point | 347 . . ↓ . 904 . . ↓ ▬ . . 342p . 527p . . . . ↓ ▬ . 952p .
+| Batesville | 400 . . ↓ . 917 . . ↓ . . . 355p . 540p . . . . ↓ . . 1005p .
+| ar Morris | 408 . . ↓ . 922 ▬ . ↓ . . . 400p . ▬ . . . . ↓ . . 1010p .
+| lv Morris | 408 . . ↓ . 930 935 . ↓ . . . 400p . . . . . . ↓ . . 1010p .
+| Penntown Jct. | 415 . . ↓ . f 944 . ↓ . . . f . . . . . . ↓ . . f .
+| Penntown | f . . ↓ . ↓ f . ↓ . . . ↓ . . . . . . ↓ . . ↓ .
+| Lawrenceville | ↓ . . ↓ . 940 ↓ . ↓ . . . 410p . . . . . . ↓ . . 1020p .
+| St. Leon Jct. | ↓ . . ↓ . 947 ↓ . ↓ . . . 417p . . . . . . ↓ . . 1027p .
+| Sunman | 420 . . ↓ . ↓ 949 . ↓ . . . ↓ . . . . . . ↓ . . ↓ .
+| Negengard's Cor. | 426 . . ↓ . ↓ 955 . ↓ . . . ↓ . . . . . . ↓ . . ↓ .
+| Manchester | ↓ . . ↓ . ↓ 1005 . ↓ . . . ↓ . . . . . . ↓ . . ↓ .
+---
+| Delaware | ↓ . . 741 . ↓ ↓ . 1236p . . . ↓ . . . . . . 746p . . ↓ .
+| Pierceville | ↓ . . 746 . ↓ ↓ . 1241p . . . ↓ . ▬ . . . . 751p . . ↓ .
+| Milan | 438 . . 753 . ↓ ↓ . 1248p . . . ↓ . . . . . . 758p . . ↓ .
+| Moores Hill | 444 . . 759 . ↓ ↓ . 1254p . . . ↓ . . . . . . 804p . . ↓ .
+| ar Aurora (EST) | 510 ▬ ▬ 825 . ↓ 1035 . 120p . . ▬ ↓ . [70_Dly_PM] . . . . 830p . . ↓ .
+---
+| lv Aurora (EST) | 510 610 715 825 . ↓ 1035 . 120p . . 245p ↓ . 500p . . . . 830p . . ↓ .
+| Lawrenceburg | 523 620 725 838 . ↓ 1048 . 133p . . 258p ↓ . 510p . . . . 843p . . ↓ .
+| Greendale | 528 625 730 843 . ↓ 1053 . 138p . . 303p ↓ . 515p . . . . 848p . . ↓ .
+| W. Harrison, Ind. | ↓ ↓ ↓ ↓ . 1000 ↓ . ↓ . . ↓ 430p ▬ ↓ . . . . ↓ . . 1040p .
+| Harrison, Ohio | ↓ ↓ ↓ ↓ . 1000 ↓ . ↓ . . ↓ 430p . ↓ . . . . ↓ . . 1040p .
+| Miami | ↓ ↓ ↓ ↓ . ↓ ↓ . ↓ . . ↓ 443p . ↓ . . . . ↓ . . ↓ .
+---
+| Elizabethtown | 535 631 736 850 . ↓ 1100 . 145p . . 310p ↓ [74_◊_AM] 520p ▬ . . . 855p . . ↓ .
+| Cleves | 545 640 745 900 . 1017 1110 . 155p . . 320p ↓ 420p 530p 700p . . . 905p . . 1057p .
+| Mack | 603 700 805 918 . 1035 1128 . 213p . . 338p ↓ 438p 548p 718p . . . 923p . . 1115p .
+| Cheviot | 608 706 811 923 . 1040 1133 . 218p . . 343p f 443p 553p 723p . . . 928p . . 1120p .
+| ar Cincinnati, Ohio | 630 735 840 950 . 1105 1200p . 245p . . 410p 515p 510p 620p 750p . . . 950p . . 1145p .

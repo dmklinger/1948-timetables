@@ -1,0 +1,101 @@
+format: 2
+page: bus_0771
+printed: 767
+kind: timetable
+company: National Trailways System - Indianapolis and Southeastern Trailways
+text: America's Finest Bus Service
+
+[signs]
+Dly = Daily
+◊ = Daily except Sundays Holidays. Holidays referred to: Thanksgiving Day, Christmas Day, New Year's Day, Decoration Day, July 4th and Labor Day.
+◊◊ = Daily except Saturdays, Sundays and Holidays.
+▬ = heavy black bar in the column
+f = flag stop (not explained on the page)
+
+[note] Ticket Offices: Indianapolis-Terminal Station, Illinois & Market. Cincinnati-Trailways Bus Depot, 310 E. Fifth Street.
+[note] General Offices: 1318 N. Capitol Ave., Indianapolis, 2, Ind.
+[note] See Following Page For Through Service Between Chicago-Indianapolis-Cincinnati
+[note] MISPRINT? Run 21 (Madison to Osgood) is headed PM, but its times (1015 to 1110) are printed light, that is AM.
+
+[table 7102] BENTON HARBOR-MICHIGAN CITY-VALPARAISO-INDIANAPOLIS-CINCINNATI
+at: 0.50 0.19 0.96 0.31
+date: 1948-04-25
+clock: EST at Benton Harbor; CDT from Michigan City to Indianapolis; EST at Cincinnati
+(7) = Via Chicago, South Shore & South Bend RR
+* = Via Indian Trails.
+cols: - - - | - - -
+days: Dly Dly Dly | Dly Dly Dly
+PM PM AM | ^ READ DOWN] [READ UP | PM PM AM
+545p 1245p 645 | lv Benton Harbor, Mich. (EST) {(7)} ar | 155p 655p *235
+705p 205p 805 | ar Michigan City, Ind. (CDT) {(7)} lv | 1235p 535p *130
+750p 220p 825 | lv Michigan City, Ind. ar | 1207p 522p 1217
+812p 242p 847 | Dunes State Park | 1144 459p 1154p
+825p 255p 900 | Chesterton | 1130 445p 1140p
+845p 316p 920 | ar Valparaiso lv | 1110 425p 1120p
+904p 320p 920 | lv Valparaiso ar | 1100 421p 916p
+1140p 555p 1155 | ar Lafayette lv | 835 150p 645p
+115 730p 130p | ar Indianapolis, Ind. (CDT) lv | 700 1215p 500p
+630 1145p 515p | ar Cincinnati, O. (EST) lv | . 800 100p
+
+[table 7101] CINCINNATI-AURORA-BATESVILLE-MADISON-OSGOOD-GREENSBURG-SHELBYVILLE-INDIANAPOLIS
+at: 0.04 0.38 0.96 0.79
+date: 1948-04-25
+clock: EST at Cincinnati and Aurora; CDST at Indianapolis
+reads: down
+cols: | 1 3 5 7 17 9 51 31 33 21 65 35 13 37 63 73 81 39 67 69 43 71
+days: | ◊ Dly ◊ ◊ Dly ◊ Dly Dly Dly Dly ◊ Dly ◊ Dly Dly ◊ ◊ Dly ◊ Dly Dly Dly
+| ^ Run Numbers | AM AM AM AM AM AM AM AM AM PM PM PM PM PM PM PM PM PM PM PM PM PM
+| lv Cincinnati, Ohio (EST) | . . . . . . 645 800 900 . 1215p 100p . 200p 300p 330p 415p 515p 515p 630p 730p 1030p
+| Cheviot | . . . . . . 710 820 922 . 1240p 125p . 225p 325p 355p 440p 540p 540p 655p 755p 1055p
+| Mack | . . . . . . 715 825 927 . 1245p 130p . 230p 330p 400p 445p 545p 545p 700p 800p 1100p
+| Cleves | . . . . . . 733 843 945 . 103p 148p . 248p 348p 418p 503p 603p 603p 718p 818p 1118p
+| Elizabethtown | . . . . . . 743 ↓ 955 . 113p ↓ . 258p 358p ▬ 513p 613p ▬ 728p ↓ 1128p
+---
+| Miami | . . . . . . ↓ ↓ ↓ . ↓ ↓ . ↓ ↓ . ↓ ↓ . ↓ ↓ ↓
+| Harrison, Ohio | . . . . . . ↓ 900 ↓ . ↓ 205p . ↓ ↓ . ↓ ↓ . ↓ 835p ↓
+| W. Harrison, Ind. | . . . . . . ↓ 900 ↓ . ↓ 205p . ↓ ↓ . ↓ ↓ . ↓ 835p ↓
+| Greendale | . . . . . . 754 ↓ 1002 . 124p ↓ . 309p 409p . 524p 624p . 739p ↓ 1139p
+| Lawrenceburg | . . . . . . 759 ↓ 1007 . 129p ↓ . 314p 414p . 529p 629p . 744p ↓ 1144p
+| ar Aurora (EST) | . . . . . . 810 ↓ 1020 . 140p ↓ . 325p 425p . 540p 640p . 755p ↓ 1155p
+---
+| lv Aurora (EST) | . . . . . . 810 ↓ 1020 . ▬ ↓ . 325p ▬ . 540p 640p . . ↓ .
+| Moores Hill | . . . . . . 836 ↓ 1046 . . ↓ . ↓ . . 603p 706p . . ↓ .
+| Milan | . . . . . . 842 ↓ 1052 . . ↓ . ↓ . . 608p 712p . . ↓ .
+| Pierceville | . . . . . . ↓ ↓ 1059 . . ↓ . ↓ . . 615p 719p . . ↓ .
+| Delaware | . . . . . . ↓ ↓ 1104 . . ↓ . ↓ . . 620p 724p . . ↓ .
+---
+| Manchester | . . . . . . ↓ ↓ ↓ . . ↓ . 354p . . ↓ ↓ . . ↓ .
+| Negengard's Cor. | . . . . . . 854 ↓ ↓ . . ↓ . 404p . . ↓ ↓ . . ↓ .
+| Sunman | . . . . . . 900 ↓ ↓ . . ↓ . 410p . . ↓ ↓ . . ↓ .
+| St. Leon Jct. | . . . . . . ↓ 913 ↓ . . 218p . ↓ . . ↓ ↓ . . 848p .
+| Lawrenceville | . . . . . . ↓ 920 ↓ . . 225p . ↓ . . ↓ ↓ . . 855p .
+| Penntown | . . . . . . f ↓ ↓ . . ↓ . f . . ↓ ↓ . . ↓ .
+| Penntown Jct. | . . . . . . 905 f ↓ . . f . 415p . . ↓ ↓ . . f .
+| ar Morris | . . . . . . 915 930 ↓ . . 235p . 420p . . ↓ ↓ ▬ . 905p .
+| lv Morris | . . . . ▬ . ▬ 938 ↓ . . 235p . 420p . . ↓ ↓ . . 905p .
+| Batesville | . . . . 700 . . 945 ↓ . . 242p . 425p . . ↓ ↓ . . 912p .
+| New Point | . . . . 711 . . 958 ↓ . . 255p . 438p . . ↓ ↓ [23_Dly_PM] . 925p .
+---
+| Madison | . . . . ↓ . . ↓ ↓ 1015 . ↓ . ↓ . . ↓ ↓ 630p . ↓ .
+| Bryantsburg | . . . . ↓ . . ↓ ↓ 1035 . ↓ . ↓ . . ↓ ↓ 650p . ↓ .
+| Rexville | . . . . ↓ . . ↓ ↓ 1045 . ↓ . ↓ . . ↓ ↓ 700p . ↓ .
+| Versailles | . . . . ↓ . . ↓ ↓ 1057 . ↓ . ↓ . . ↓ ↓ 712p . ↓ .
+| Osgood | . . . . ↓ . . ↓ 1115 1110 . ↓ . ↓ . . 630p 735p 725p . ↓ .
+| Napoleon | . . . . ↓ . . ↓ 1123 ▬ . ↓ . ↓ . . ▬ 745p ▬ . ↓ .
+| Knarr's Cor. | . . . . ↓ . . ↓ 1135 . . ↓ . ↓ . . . 800p . . ↓ .
+| ar Greensburg | . . . . 725 . . 1010 1140 . . 307p . 450p . . . 805p . . 937p .
+---
+| lv Greensburg | . . . . 725 . . 1010 1200p . . 315p . 500p . . . 815p . . 945p .
+| St. Omer | . . . . 740 . . 1025 1215p ▬ . 330p . 515p . ▬ . 830p . . 1000p .
+| St. Paul | . . . . 745 . . ↓ 1220p . . ↓ . ↓ . . . ↓ . . ↓ .
+| Waldron | . . . . 753 . . ↓ 1228p . . ↓ . ↓ . . . ↓ . . ↓ .
+| Middletown | . . . . 757 . . 1031 1232p [11_Dly_PM] . 336p . 521p . [15_◊_PM] . 836p . . 1006p .
+---
+| Shelbyville | 530 600 645 745 815 945 . 1045 1245p 200p . 350p 355p 535p . 500p . 850p . . 1020p .
+| Huffman's Station | 545 610 700 800 830 1000 . 1100 100p 215p . 405p 405p 550p . 515p . 900p . . 1030p .
+| Pleasant View | 550 615 705 805 835 1005 . 1105 105p 220p . 410p 410p 555p . 520p . 905p . . 1035p .
+| Swail's Cor. | 555 620 710 810 840 1010 . 1110 110p 225p [19_◊_PM] 415p 415p 600p . 525p . 910p . . 1040p .
+| New Bethel | 600 625 715 815 845 1015 . 1115 115p 230p 400p 420p 420p 605p . 530p . 915p . . 1045p .
+| Five Points | 605 630 720 820 850 1020 . 1120 120p 235p 405p 425p 425p 610p . 535p . 920p . . 1050p .
+| Emerson Ave. | 610 635 725 825 855 1025 . 1125 125p 240p 410p 430p 430p 615p . 540p . 925p . . 1055p .
+| ar Indianapolis, Ind. (CDST) | 625 650 745 845 915 1045 . 1145 140p 255p 425p 445p 445p 630p . 555p . 940p . . 1110p .
