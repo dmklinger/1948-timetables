@@ -1,0 +1,186 @@
+format: 2
+page: bus_0836
+printed: 832
+kind: timetable
+company: Santa Fe Trailways
+text: Tables 7627, 7628A, 7629, 7631
+
+[signs]
+R = ? not explained on this page (printed before the time, or between hour and minutes)
+L = ? not explained on this page (printed before the time)
+f = ? not explained on this page (flag stop elsewhere in the guide)
+▲ = Agency stations to which baggage may be checked
+▬ = heavy black bar in a column (one bus ends, another begins)
+↶ = ? not explained (curved arrow drawn from one column into the next; see the note)
+↷ = ? not explained (curved arrow drawn from one column into the next; see the note)
+↰ = ? not explained (curved arrow; see the note)
+
+[note] A. M. time (12 00 midnight to 11 59 noon) is shown in light face type. P. M. time (12 00 noon to 11 59 night) is shown in bold face type.
+[note] Column numbers of table 7627 are printed with a bold D before the number (D7, D3) or a bold S after it (69S, 71S); neither letter is explained on the page.
+[note] Table 7627: the dashed column at the far left and the two dashed columns at the far right have no number and no times and are left out. A dashed line is written . where the bus does not run there (before it starts or after it ends).
+[note] Curved arrows of table 7627: in down columns D19 and D15, above the first time at Lv Decatur, from the column to the right; in up columns 90S, D20 and 92S, above the first time at Decatur (read upwards, the end of the column), pointing to the column to the right (D2, 72S, D8).
+[note] MISPRINT? D15 at Edwardsville: printed 10 39, after 10 38 at Hamel and before 11 14 at Granite City; 10 49 is likely (D1, D19 and D3 take 11 minutes there).
+
+[table 7627] Chicago-Decatur-Pana-Taylorville-Litchfield-St. Louis
+at: 0.045 0.085 0.965 0.565
+cols: D7 D21 D19 69S D3 93S D1 D15 91S 71S | 70S 90S D2 D4 D20 72S D16 92S D8 D10
+PM PM PM PM AM PM AM AM AM AM | ^ | AM AM PM PM PM PM PM PM AM AM
+= Chicago, Ill.
+900p 400p . 1230p 930 . 700 . . 130 | 0 lv 20 E. Randolph {▲ = Chicago, Ill., 20 E. Randolph} ar | 1159 . 500p 700p . 1105p . . 345 640
+910p 410p . 1240p 940 . 710 . . 138 | 1 lv 24 E. Roosevelt Rd. {▲ = Chicago, Ill., 24 E. Roosevelt Rd.} lv | ↑ . ↑ ↑ . ↑ . . ↑ ↑
+930p 430p . 100p 1000 . 730 . . 156 | 9 lv 6270 Stony Island Ave. {▲ = Chicago, Ill., 6270 Stony Island Ave.} lv | 1129 . 440p 640p . 1035p . . 322 617
+1000p 500p . 130p 1030 . 800 . . 221 | 22 lv Hammond, Ind. {▲} lv | 1059 . 410p 610p . 1005p . . 252 547
+1014p 514p . 144p 1044 . 814 . . 232 | 30 lv Harvey, Ill. {▲} lv | 1048 . 353p 553p . 954p . . 237 532
+f f . f 1105 . 835 . . f | 46 lv Monee lv | f . 334p 534p . f . . 216 511
+f f . f 1115 . 845 . . f | 53 lv Peotone lv | f . 324p 524p . f . . 206 501
+1054p 554p . 224p 1124 . 854 . . 312 | 59 lv Manteno {▲} lv | 1007 . 315p 515p . 912p . . 157 452
+R1108p R608p . R238p L1140 . R910 . . R325 | 69 ar Kankakee {▲} lv | 953 . 300p 500p . 858p . . 143 438
+1118p 618p . 248p 1205p . 920 . . 335 | 69 lv Kankakee {▲} ar | R943 . R250p R450p . R848p . . R133 R428
+f f . f 1221p . 936 . . f | 80 lv Chebanse lv | f . 234p 434p . f . . 115 410
+1137p 637p . 306p 1228p . 943 . . f | 85 lv Clifton {▲} lv | 921 . 227p 427p . 826p . . 108 403
+f f . f 1234p . 949 . . f | 89 lv Askum lv | f . 221p 421p . f . . 102 357
+1148p 648p . 316p 1240p . 955 . . f | 93 lv Danforth lv | 909 . 215p 415p . f . . 1256 351
+1156p 656p . 324p 1247p . 1002 . . 414 | 98 lv Gilman {▲} lv | 902 . 208p 408p . 808p . . 1249 344
+1203 703p . 329p 1253p . 1008 . . 419 | 102 lv Onarga {▲} lv | 856 . 202p 402p . 802p . . 1243 338
+1208 708p . 335p 1259p . 1014 . . f | 105 lv Ridgeville lv | f . 156p 356p . 756p . . 1237 332
+1211 711p . 338p 103p . 1018 . . 429 | 108 lv Thawville {▲} lv | 847 . 152p 352p . 752p . . 1233 328
+1217 717p . 344p 111p . 1026 . . 436 | 114 lv Roberts lv | 839 . 144p 344p . 744p . . 1225 320
+1223 723p . 350p 117p . 1032 . . f | 118 lv Melvin lv | 833 . 138p 338p . 738p . . 1219 314
+f f . f 125p . 1040 . . f | 124 lv Guthrie lv | 828 . 133p 333p . f . . 1211 306
+1237 737p . 404p 132p . 1047 . . 456 | 129 lv Gibson City {▲} lv | 818 . 123p 323p . 723p . . 1204 259
+1254 754p . 421p 149p . 1102 . . 513 | 142 lv Belleflower {▲} lv | 800 . 108p 308p . 705p . . 1148p 243
+f f . 427p 155p . f . . f | 147 lv Weedman lv | f . f f . f . . f f
+106 806p . 433p 200p . 1115 . . L525 | 151 ar Farmer City {▲} lv | 747 . 1255p 255p . 652p . . 1135p 230
+106 806p . 433p 200p . 1115 . . 555 | 151 lv Farmer City {▲} ar | 747 . 1255p 255p . 652p . . 1135p 230
+123 823p ▬ 449p 217p . 1132 ▬ . 611 | 163 lv Weldon {▲} lv | 730 . 1238p 238p . 637p . . 1118p 213
+139 839p . 505p 234p . 1149 . . 627 | 175 lv Argenta {▲} lv | 713 ▬ 1221p 221p ▬ 620p . ▬ 1111p 206
+f f [D19_PM] f 237p ▬ 1155 [D15_AM] ▬ f | 179 lv Oreana lv | 708 [90S_AM] 1215p 215p [D20_PM] f ▬ [92S_PM] 1105p 200
+200 R900p ↶ L525p L255p [93S_PM] L1210p ↶ [91S_AM] 645 | 188 ar Decatur {▲} lv | 655 ↷ 1201p 201p ↷ 600p [D16_PM] ↷ 1050p 145
+210 910p 535p 555p 305p 150p 1235p 750 650 650 | 188 lv Decatur {▲} ar | L623 1115 L1135 L135p 435p L530p 825p 935p R1035p R135
+f f 540p ↓ 311p ↓ 1241p 755 ↓ ↓ | 192 lv Elwin lv | ↑ ↑ 1129 129p 429p ↑ 819p ↑ f f
+f f 547p ↓ 319p ↓ 1249p 802 ↓ ↓ | 197 lv Macon lv | ↑ ↑ 1121 121p 421p ↑ 811p ↑ 1021p 121
+230 930p 556p ↓ 329p ↓ 1259p 811 ↓ ↓ | 203 lv Moweaqua lv | ↑ ↑ 1111 111p 411p ↑ 801p ↑ 1011p 111
+239 939p 616p ↓ 340p ↓ 110p 821 ↓ ↓ | 210 lv Assumption lv | ↑ ↑ 1100 100p 400p ↑ 750p ↑ 1000p 100
+300 1000p 630p ↓ 400p ↓ 130p 845 ↓ ↓ | 221 ar Pana lv | ↑ ↑ 1040 1240p 342p ↑ 732p ↑ 940p 1240
+305 1005p 630p ↓ 405p ↓ 135p 845 ↓ ↓ | 221 lv Pana ar | ↑ ↑ 1035 1235p 342p ↑ 732p ↑ 935p 1235
+f f 637p ↓ 412p ↓ 142p 851 ↓ ↓ | 225 lv Rosamond lv | ↑ ↑ 1028 1228p 337p ↑ 727p ↑ 929p 1228
+f f 644p ↓ 419p ↓ 149p 857 ↓ ↓ | 229 lv Ohlman lv | ↑ ↑ 1021 1221p 331p ↑ 721p ↑ 925p 1221
+323 1023p 653p ↓ 428p ↓ 158p 905 ↓ ↓ | 234 lv Nokomis lv | ↑ ↑ 1012 1212p 323p ↑ 713p ↑ 919p 1212
+329 1029p 700p ↓ 435p ↓ 205p 912 ↓ ↓ | 238 lv Witt lv | ↑ ↑ 1005 1205p 316p ↑ 706p ↑ 911p 1204
+f f 705p ↓ 440p ↓ 214p 917 ↓ ↓ | 243 lv Irving lv | ↑ ↑ 956 1156 308p ↑ 655p ↑ 903p 1156p
+f f f ↓ f ↓ f f ↓ ↓ | 247 lv Schram City lv | ↑ ↑ f f f ↑ f ↑ f f
+348 1047p 720p ↓ 453p ↓ 223p 930 ↓ ↓ | 250 lv Hillsboro {▲} lv | ↑ ↑ 945 1145 255p ↑ 645p ↑ 852p 1145p
+↓ ↓ ↓ 607p ↓ 201p ↓ ↓ 700 700 | 195 lv Boody {▲} lv | 609 1104 ↑ ↑ ↑ 516p ↑ 925p ↑ ↑
+↓ ↓ ↓ 618p ↓ 212p ↓ ↓ 710 710 | 202 lv Blue Mound {▲} lv | 600 1054 ↑ ↑ ↑ 507p ↑ 913p ↑ ↑
+↓ ↓ ↓ 626p ↓ 220p ↓ ↓ 717 717 | 207 lv Stonington {▲} lv | 552 1046 ↑ ↑ ↑ 459p ↑ 905p ↑ ↑
+↓ ↓ ↓ f ↓ f ↓ ↓ f f | 211 lv Willey's lv | f f ↑ ↑ ↑ f ↑ f ↑ ↑
+↓ ↓ ↓ 645p ↓ 234p ↓ ↓ 735 735 | 216 lv Taylorville {▲} lv | 538 1032 ↑ ↑ ↑ 445p ↑ 851p ↑ ↑
+↓ ↓ ↓ 655p ↓ 244p ↓ ↓ 745 745 | 222 lv Clarkdale lv | 528 1022 ↑ ↑ ↑ 435p ↑ 841p ↑ ↑
+↓ ↓ ↓ 701p ↓ 250p ↓ ↓ 751 751 | 227 lv Palmer lv | 522 1015 ↑ ↑ ↑ 429p ↑ 835p ↑ ↑
+↓ ↓ ↓ 707p ↓ 256p ↓ ↓ 757 757 | 231 lv Morrisonville {▲} lv | 516 1009 ↑ ↑ ↑ 423p ↑ 829p ↑ ↑
+↓ ↓ ↓ 716p ↓ 305p ↓ ↓ 806 806 | 237 lv Harvel {▲} lv | 507 959 ↑ ↑ ↑ 414p ↑ 819p ↑ ↑
+↓ ↓ ↓ 720p ↓ 310p ↓ ↓ 810 810 | 240 lv Raymond {▲} lv | 503 955 ↑ ↑ ↑ 410p ↑ 815p ↑ ↑
+407 1107p R740p R740p R510p R330p R240p R950 R830 R830 | 254 ar Litchfield {▲} lv | 443 935 930 1130 235p 350p 625p 755p 835p 1130p
+420 1117p 750p 750p 520p 340p 250p 1000 840 840 | 254 lv Litchfield {▲} ar | R433 R925 R920 R1120 R225p R340p R615p R745p R825p R1120p
+435 ↓ 805p 807p 535p 355p 305p 1015 855 855 | 264 lv Mt. Olive {▲} lv | 418 909 904 1104 209p 325p 600p 731p 807p 1104p
+↓ ↓ ↓ 816p ↓ 405p ↓ ↓ 904 904 | 270 lv Staunton {▲} lv | 409 859 ↑ ↑ ↑ 316p ↑ 722p ↑ ↑
+447 f 817p ↓ 547p ↓ 317p 1027 ↓ ↓ | 276 lv Livingston lv | ↑ ↑ 852 1052 157p ↑ 548p ↑ 754p 1052p
+458 f 828p 830p 558p 419p 328p 1038 917 917 | 279 lv Hamel lv | 355 846 841 1041 146p 302p 535p 708p 742p 1041p
+↓ ↓ ↓ 835p ↓ 424p ↓ ↓ 922 922 | 282 lv Carpenter lv | 351 841 ↑ ↑ ↑ 257p ↑ 703p ↑ ↑
+↓ ↓ ↓ 838p ↓ 432p ↓ ↓ 930 930 | 284 lv Meadowbrook lv | 340 831 ↑ ↑ ↑ 246p ↑ 652p ↑ ↑
+↓ ↓ ↓ 848p ↓ 437p ↓ ↓ 936 936 | 291 lv Bethalto Jct. {▲} lv | 337 828 ↑ ↑ ↑ 243p ↑ 648p ↑ ↑
+↓ ↓ ↓ 852p ↓ 442p ↓ ↓ 941 941 | 294 lv Cottage Hills {▲} lv | 332 822 ↑ ↑ ↑ 238p ↑ 643p ↑ ↑
+↓ ↓ ↓ 858p ↓ 448p ↓ ↓ 947 947 | 297 lv Upper Alton lv | 326 816 ↑ ↑ ↑ 232p ↑ 637p ↑ ↑
+↓ ↓ ↓ 905p ↓ 455p ↓ ↓ 954 954 | 300 lv Alton, Ill. {▲} lv | 320 808 ↑ ↑ ↑ 225p ↑ 630p ↑ ↑
+↓ ↓ ↓ f ↓ f ↓ ↓ f f | 304 lv W. Alton, Mo. lv | f f ↑ ↑ ↑ f ↑ f ↑ ↑
+↓ ↓ ↓ f ↓ f ↓ ↓ f f | 314 lv Badin lv | f f ↑ ↑ ↑ f ↑ f ↑ ↑
+510 1201 839p ↓ 609p ↓ 339p 1039 ↓ ↓ | 292 lv Edwardsville lv | ↑ ↑ 830 1030 135p ↑ 520p ↑ 730p 1030p
+535 1220 904p ↓ 634p ↓ 404p 1114 ↓ ↓ | 307 lv Granite City lv | ↑ ↑ 805 1005 110p ↑ 455p ↑ 705p 1005p
+555 1240 925p ↓ 655p ↓ 425p 1135 ↓ ↓ | 315 lv East St. Louis lv | ↑ ↑ 745 945 1250p ↑ 435p ↑ 645p 945p
+600 1245 930p 950p 700p 540p 430p 1140 1040 1040 | 321 ar St. Louis (Brdw'y & Lucas Sts.) {▲} lv | 240 725 730 930 1245p 140p 430p 545p 630p 930p
+AM AM PM PM PM PM PM AM AM AM | ^ | AM AM AM AM PM PM PM PM PM PM
+
+[table 7628A] Phoenix-Prescott
+at: 0.045 0.575 0.48 0.70
+cols: 184 | 183
+PM | ^ | PM
+400p | 0 lv Phoenix {▲} ar | 120p
+415p | 7 lv Jct. Hwy. 69 lv | 105p
+450p | 36 lv New River lv | 1230p
+R510p | 47 ar Rock Springs {▲} lv | 1210p
+520p | 47 lv Rock Springs {▲} ar | 1210p
+525p | 50 lv Harlan's Corner lv | 1205p
+550p | 61 lv Bumble Bee lv | 1140
+610p | 70 lv Cordes lv | 1110
+625p | 78 lv Mayer lv | 1055
+645p | 87 lv Humboldt lv | 1040
+650p | 90 lv Dewey lv | 1035
+715p | 105 lv Whipple Jct. lv | 1010
+725p | 107 ar Prescott {▲} lv | 1000
+PM | ^ | AM
+
+[table 7629] Wichita-Wellington-Anthony
+at: 0.49 0.575 0.98 0.70
+♦ = Via DeLuxe Trailways (printed "♦ or DL"; no column or row of the table carries it)
+cols: 327 313 | 334 314
+PM PM | ^ | AM PM
+600p 1215p | 0 lv Wichita, Kans. {▲} ar | 1115 630p
+653p 114p | 33 ar Wellington {▲} lv | 1020 529p
+---
+[c343] [c341] | Run Numbers | [c342] [c344]
+---
+655p 130p | 33 lv Wellington {▲} ar | 1015 520p
+727p 202p | 49 lv Milan lv | 947 449p
+740p 215p | 55 lv Argonia {▲} lv | 936 438p
+754p 229p | 62 lv Danville lv | 922 424p
+813p 248p | 70 lv Harper {▲} lv | 907 409p
+f f | 74 lv Attica Jct. 10 lv | f f
+835p 310p | 81 ar Anthony, Kans. {▲} lv | 845 345p
+PM PM | ^ | AM PM
+
+[table 7631] Omaha-Hiawatha-Holton-Kansas City-Topeka-Emporia
+at: 0.50 0.59 0.97 0.86
+SH = Sundays and Holidays only
+* = Daily except Sundays and Holidays
+O = Overland Greyhound Lines
+M = Missouri Pacific Trailways
+▲ = Agency stations to which baggage may be checked
+cols: - - - - - | - - - -
+days: SH * O M O | O M O -
+PM AM PM AM AM | ^ | PM PM AM PM
+. . 1245p 740 100 | 0 lv Omaha, Neb. {▲} ar | 353p 755p 1223 .
+. . 422p 1135 432 | 119 ar Hiawatha, Kans. {▲} lv | 1156 410p 846p .
+---
+. . [129] [133] [131] | Run Numbers | [132] [134] [136] .
+---
+. . 500p 1150 550 | 0 lv Hiawatha, Kans. {▲} ar | 1040 405p 840p .
+. . 524p 1214p 613 | 14 lv Horton {▲} lv | 1016 340p 818p .
+. . 541p 1230p 629 | 24 lv Whiting {▲} lv | 958 323p 801p .
+. . 551p 1240p 639 | 30 lv Netawaka {▲} lv | 948 312p 751p .
+. . 610p 1258p 657 | 41 ar Holton, Kans. {▲} lv | 930 253p 733p ↰
+---
+[116] [112] . . . | Run Numbers | . . . [111]
+---
+145p 730 ↓ ↓ ↓ | 0 lv Holton, Kans. {▲} ar | ↑ ↑ ↑ 725p
+201p 746 ↓ ↓ ↓ | 10 lv Denison lv | ↑ ↑ ↑ 709p
+220p 805 ↓ ↓ ↓ | 22 lv Valley Falls {▲} lv | ↑ ↑ ↑ 650p
+230p 815 ↓ ↓ ↓ | 28 lv Boyle lv | ↑ ↑ ↑ 640p
+236p 821 ↓ ↓ ↓ | 32 lv Dunavant lv | ↑ ↑ ↑ 633p
+247p 832 ↓ ↓ ↓ | 39 lv Oskaloosa {▲} lv | ↑ ↑ ↑ 621p
+258p 843 ↓ ↓ ↓ | 46 lv McLouth lv | ↑ ↑ ↑ 609p
+315p 900 ↓ ↓ ↓ | 57 lv Tonganoxie {▲} lv | ↑ ↑ ↑ 550p
+336p 921 ↓ ↓ ↓ | 69 lv Victory Junction {▲} lv | ↑ ↑ ↑ 529p
+402p 947 ↓ ↓ ↓ | 85 lv Kansas City, Kans. {▲} lv | ↑ ↑ ↑ 500p
+415p 1000 ↓ ↓ ↓ | 88 ar Kansas City, Mo. {▲} lv | ↑ ↑ ↑ 445p
+---
+. . 611p 1259p 657 | 41 lv Holton, Kans. {▲} ar | 928 252p 731p .
+. . 626p 114p 711 | 50 lv Mayetta {▲} lv | 913 237p 716p .
+. . 637p 126p 722 | 57 lv Hoyt {▲} lv | 900 225p 702p .
+. . 705p 155p 750 | 74 ar Topeka, Kans. {▲} lv | 830 155p 630p .
+---
+. . [127] . [125] | Run Numbers | . [126] [128] .
+---
+. . 710p . 715 | 0 lv Topeka, Kans. {▲} ar | . 1235p 620p .
+. . 910p . 920 | 76 ar Emporia, Kans. {▲} lv | . 1030 420p .
+
+[note] Table 7631: the column heads SH, *, O, M, O (down) and O, M, O, none (up) give days or operator; the run numbers stand between the blocks. The column without a head (run 111, up only, Kansas City to Holton, PM) ends in a curved arrow at the Holton row pointing left into the third up column (run 136).
