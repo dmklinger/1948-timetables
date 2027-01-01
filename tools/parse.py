@@ -122,6 +122,22 @@ def beside(P,said):
     """'See explanation on following page'"""
     b,n=P['page'].split('_'); d=1 if re.search(r'(?i)(following|next) page',said) else -1 if re.search(r'(?i)(preceding|previous) page',said) else 0; f=IN/f'{b}_{int(n)+d:04}.json'
     return [json.loads(f.read_text(encoding='utf8'))] if d and f.exists() else []
+ASSOCIATION=re.compile(r'(?i)^national trailways(?: bus)?(?: system)?$')
+SAME={'American Buslines':{'Burlington Trailways'},'Adirondack Trailways':{'Adirondack Transit Lines, Inc.'}}      # a sign in the heading, the full name of the same firm: not a second carrier
+MISPRINTED={'Colorado Sprinigs-Limon Transportaton Co.':'Colorado Springs-Limon Transportation Co.'}      # so in the guide's own heading
+def carrier(P,H): return MISPRINTED.get(c:=carrier_printed(P,H),c)
+def carrier_printed(P,H):
+    """Whose table it is. The heading of a bus page may name several: 'Swanson Bus Lines; The Black Hills Lines'. Those whose own tables name them are not meant where a table names none; National Trailways is the association of many, no carrier. What is left over stands for both: 'Hines Coach Lines; Muncie-Kokomo Coach Lines'"""
+    page=next(iter(headed(P,'company')),None); own=H.get('company'); split=lambda c: [x.strip() for x in re.split(r';(?![^()]*\))| / ',c or '') if x.strip()]
+    if P['book'].startswith('Official Guide'): return own or page
+    if own and (m:=re.match(r'\(\d+\)\s*-\s*Via (.+?)(?:, unless .*|\.?\s*\(\d+\).*)?\.?$',own)): return m[1]      # '(14)-Via West Ridge Transportation Co. (10)-Via Harmony Short Line': the first has the table, the others the towns with their number
+    if re.fullmatch(r'American Buslines \(Burlington Trailways\)',own or page or ''): return 'American Buslines'
+    if not split(own or page)[1:]: return own or page
+    if own: return split(own)[0]
+    same=lambda a,b: re.sub(r'(?i)\bthe\b|\W','',a).lower()[:14]==re.sub(r'(?i)\bthe\b|\W','',b).lower()[:14]
+    named=[h['text'] for t in P['tables'] for h in t['head'] if h['key']=='company']; L=split(page); K=[x for x in L if not ASSOCIATION.match(x)] or L
+    K=[x for x in K if not any(same(x,n) for n in named)] or K; K=[x for x in K if not any(x in SAME.get(y,()) for y in K)]
+    return '; '.join(K)
 def headed(P,k): return [h['text'] for h in P['head'] if h['key']==k]
 
 def beside_rows(rows,text,tight=False):
@@ -283,7 +299,7 @@ def table(P,t,i,far):
         if not l or len(l_)>1: return None
         if not l_: return (None,)
         d=SHORT.get(re.sub(r'[^a-z]','',l_[0].lower())) or (means(l_[0]).get('days') if x['t']=='head' and len(l)>1 else None); return (d,) if d else None
-    base=dict(id=f"{P['page']}_{i}",table=t['id'] or None,title=t['title'] or None,effective=date(H.get('date','')),timezone=clock(H.get('clock')),timezone_from='table' if clock(H.get('clock')) else None,clock_text=H.get('clock'),operator=H.get('company') or next(iter(headed(P,'company')),None),operator_from='table' if 'company' in H else 'masthead',local_heading=None,box=H.get('at'))
+    base=dict(id=f"{P['page']}_{i}",table=t['id'] or None,title=t['title'] or None,effective=date(H.get('date','')),timezone=clock(H.get('clock')),timezone_from='table' if clock(H.get('clock')) else None,clock_text=H.get('clock'),operator=carrier(P,H),operator_from='table' if 'company' in H else 'masthead',local_heading=None,box=H.get('at'))
     trips=[]; names={}; turned=[]
     about=defaultdict(list)
     for a in t['about']:
