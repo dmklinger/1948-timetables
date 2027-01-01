@@ -185,13 +185,15 @@ def apart(keep,A,key,kk,miles,path):
     by_no=defaultdict(list); digits=lambda n:set(re.findall(r'\d+',re.sub('@.*','',n or '')))
     for x in trains:
         if x['m']=='train':
-            for n in digits(x['no']): by_no[x['op'],n].append(x)
+            for n in digits(x['no']): by_no[x['op'],n].append(x); by_no[None,n].append(x)
     for y in keep:
         if y['m']!='bus' or not isinstance(y.get('col'),tuple) or len(y['col'])<3: continue
         b=stops(y); hit=0
-        if len(b)<2: continue
-        for x in {id(x):x for n in digits(y['col'][2]) for x in by_no.get((y['op'],n),())}.values():
+        if len(b)<2 or not index[y['t']][0]['id'].startswith('rail'): continue
+        near=lambda c,e:town(c)==town(e) or bool(c[1][2] and e[1][2]) and miles(c[1][2],e[1][2])<=3      # Bisbee Jct. and Bisbee Junction
+        own={id(x):x for n in digits(y['col'][2]) for x in by_no.get((y['op'],n),())}; all_={id(x):x for n in digits(y['col'][2]) for x in by_no.get((None,n),())}
+        for x,wait in [*((x,240) for x in own.values()),*((x,75) for i,x in all_.items() if i not in own)]:      # the bus may be that of another company than the train: then the hour is to fit better
             if any(z is y for z in x.get('coaches',())): hit=1; continue
-            if any(town(c)==town(b[0]) and -5<=(b[0][0]-c[0]+D//2)%D-D//2<=240 or town(c)==town(b[-1]) and -5<=(c[0]-b[-1][0]+D//2)%D-D//2<=240 for c in stops(x)): x.setdefault('coaches',[]).append(y); hit=1; st['printed in the column of its train']+=1
+            if any(near(c,b[0]) and -5<=(b[0][0]-c[0]+D//2)%D-D//2<=wait or near(c,b[-1]) and -5<=(c[0]-b[-1][0]+D//2)%D-D//2<=wait for c in stops(x)): x.setdefault('coaches',[]).append(y); hit=1; st['printed in the column of its train']+=1
         st['its train found' if hit else 'its train not found']+=1
     print('buses in the tables of trains',dict(st),'tables',len(firms)); return firms
