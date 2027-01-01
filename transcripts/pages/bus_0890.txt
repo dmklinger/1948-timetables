@@ -1,0 +1,139 @@
+format: 2
+page: bus_0890
+printed: 886
+kind: timetable
+company: Virginia Trailways (National Trailways Bus System)
+text: America's Finest Bus Service
+text: All Times Shown Are Standard Time
+text: Through Service Operated by Virginia Trailways in Conjunction with Carolina Trailways
+
+[signs]
+NR = Through Coach between New York and Raleigh.
+WR = Through Coach between Washington and Raleigh.
+YR = Through Coach between New York and Richmond.
+WF = Through Coach between Washington and Fayetteville.
+NC = Thru coach between Charlotte and New York.
+WC = Thru coach between Charlotte and Washington.
+▲ = ? not explained
+● (small circle with a mark, printed between hour and minutes) = ? not explained
+f = ? not explained
+(1) = ? not explained
+(VSL) = ? not explained
+(CCC) = ? not explained
+(SWT) = ? not explained
+↷ = curved arrow: ? not explained (the column is continued in the column beside it)
+
+[table 7999] New York-Washington, D.C.-Richmond-Raleigh
+at: 0.04 0.17 0.955 0.41
+date: 1948-05-01
+cols: - - - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+. . NR WR . NR . WR | ^ | YR NR . WR . WR . NR
+PM PM PM AM AM AM AM AM | ^ READ DOWN] [READ UP | PM PM AM AM PM AM PM PM
+1130p 700p 330p 930 730 530 400 . | Lv New York, N.Y. (1) {▲} Ar | 915p 1045p 245 530 . 800 100p 315p
+↓ 720p ↓ ↓ 750 ↓ ↓ . | Jersey City, N.J. {▲} | f f f f . f f f
+1159p 740p 400p 1000 805 600 425 . | Newark {▲} | 844p 1015p 215 503 . 730 1229p 244p
+1246 832p 450p 1052 857 652 510 . | New Brunswick {▲} | 750p 927p 127 415 . 630 1135 150p
+134 927p 550p 1152 952 747 603 . | Trenton, N.J. {▲} | 650p 834p 1234 324 . 530 1035 1250p
+235 1040p 700p 115p 1110 905 715 . | Philadelphia, Pa. {▲} | 530p 725p 1123p 213 . 425 915 1130
+↓ ↓ 820p ↓ ↓ ↓ ↓ . | Wilmington, Del. {▲} | ↑ ↑ ↑ ↑ . 318 ↑ ↑
+---
+↓ ↓ 530p ↓ 1115 ↓ 720 . | Reading, Pa. {▲} | 525p 930p ↑ ↑ . 705 ↑ 130p
+---
+↓ ↓ 645p ↓ 1225p ↓ 830 . | Lancaster, Pa. {▲} | ↑ 635p 900p ↑ . . ↑ 1040
+---
+545 205 1015p 500p 300p 100p 1100 900 | Baltimore, Md. {▲} | 155p 355p 755p 1050p . 135 545 800
+700 315 1130p 615p 415p 220p 1220p 1020 | Ar Washington, D.C. (1) {▲} Lv | 1230p 230p ●630p ●930p ↷ ●1230 ●430 640
+---
+●730 ●345 1145p ●645p ●430p 230p ●1245p ●1045 | Lv Washington, D.C. (VSL) {▲} Ar | 1225p 225p 500p 835p 1215 1225 350 625
+900 515 105 815p 600p 355p 215p 1215p | Fredericksburg, Va. {▲} | 1100 100p 330p 710p 1050p 1105p 225 500
+1030 645 230 945p 730p 520p 345p 145p | Ar Richmond, Va. (VSL) {▲} Lv | ●930 1130 200p 545p ●915p 940p 100 330
+---
+1040 700 240 1000p ●800p 530p 400p 200p | Lv Richmond, Va. (CCC) {▲} Ar | 930 1110 145p 515p 815p 930p 1245 320
+1125 745 325 1045p 845p 615p 445p 245p | Petersburg {▲} | 845 1025 100p 430p 730p 845p 1159p 235
+1205p 826 ↓ 1122p 921p ↓ 522p 322p | Stony Creek {▲} | 803 ↑ 1224p ↑ 650p ↑ 1120p ↑
+1237p 857 421 1152p 955p 715p 555p 355p | Emporia, Va. {▲} | 727 922 1150 330p 620p 745p 1050p 139
+110p 935 450 1230 1030p 750p 630p 430p | Ar Roanoke Rapids, N.C. {▲} Lv | ●645 850 ●1110 300p ●545p ●715p ●1015p 110
+●140p ●1005 500 1240 ●1035p 815p ●640p 445p | Lv Roanoke Rapids, N.C. {▲} Ar | 635 835 1100 245p 545p 710p 1000p 100
+205p 1030 520 101 1056p 837p 703p 508p | Littleton {▲} | 613 813 1037 222p 522p 649p 937p 1240
+230p 1055 543 126 1121p 900p 728p 533p | Warrenton {▲} | 550 750 1012 157p 457p 624p 912p 1217
+309p 1134 617 203 1158p 935p 805p 610p | Louisburg | 514 715 935 120p 420p 547p 835p 1143p
+400p 1225p 700 250 1245 1020p 855p 700p | Ar Raleigh, N.C. (CCC) {▲} Lv | 430 630 845 1230p 330p 500p 745p 1100p
+
+[table 8000] New York-Washington-Richmond-Fayetteville
+at: 0.09 0.41 0.48 0.80
+date: 1948-05-01
+cols: - - - - - | - - - - -
+days: Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly
+text: WF = Through Coach between Washington and Fayetteville.
+WF . . . . | ^ | WF . . . .
+PM PM PM AM AM | ^ READ DOWN] [READ UP | AM AM AM PM PM
+1130p 700p 330p 930 530 | Lv New York, N.Y. (1) {▲} Ar | 245 530 800 100p 315p
+↓ 720p ↓ ↓ ↓ | Jersey City, N.J. {▲} | f f f f f
+1159p 740p 400p 1000 600 | Newark {▲} | 215 503 730 1229p 244p
+1246 832p 450p 1052 652 | New Brunswick {▲} | 127 415 630 1135 150p
+134 927p 550p 1152 747 | Trenton, N.J. {▲} | 1234 324 530 1035 1250p
+235 1040p 700p 115p 905 | Philadelphia, Pa. {▲} | 1123p 213 425 915 1130
+↓ ↓ 820p ↓ ↓ | Wilmington, Del. {▲} | ↑ ↑ 318 ↑ ↑
+---
+↓ ↓ 530p 1115 720 | Reading, Pa. {▲} | ↑ ↑ 705 ↑ 130p
+---
+↓ ↓ 645p 1225p 830 | Lancaster, Pa. {▲} | 900p ↑ ↑ ↑ 1140
+---
+545 205 1015p 500p 100p | Baltimore, Md. {▲} | 755p 1050p 135 545 800
+700 315 1130p 615p 220p | Ar Washington, D.C. (1) {▲} Lv | ●630p ●930p ●1230 ●430 640
+---
+●730 ●345 1145p 645p 230p | Lv Washington, D.C. (VSL) {▲} Ar | 500p 900p 1225 350 625
+900 515 105 815p 355p | Fredericksburg, Va. {▲} | 335p 735p 1105p 225 500
+1030 645 230 945p 520p | Ar Richmond, Va. {▲} Lv | 200p 600p 940p 100 330
+---
+1040 700 240 1000p 530p | Lv Richmond, Va. {▲} Ar | 145p 535p 930p 1245 320
+1125 745 325 1045p 615p | Petersburg {▲} | 100p 450p 845p 1159p 235
+1237p 857 421 1152p 730p | Emporia, Va. {▲} | 1150 340p 745p 1050p 139
+110p 935 450 1230 805p | Ar Roanoke Rapids, N.C. {▲} Lv | 1110 300p ●715p 1015p ●110
+130p 950 ●515 1240 ●815p | Lv Roanoke Rapids, N.C. {▲} Ar | 1100 240p 700p 955p 110
+140p 1000 525 ↓ 825p | Weldon {▲} | 1050 230p 650p 945p 103
+245p 1105 635 ↓ 935p | Ar Rocky Mount {▲} Lv | 945 ●125p ●540p ●840p ●1201
+245p ●1215p ●700 ↓ ●1010p | Lv Rocky Mount {▲} Ar | 935 125p 540p 830p 1201
+315p 1245p 730 ↓ 1040p | Ar Wilson {▲} Lv | 905 1245p 510p 755p 1130p
+315p 1245p 730 ↓ 1040p | Lv Wilson {▲} Ar | 900 1230p 510p 755p 1125p
+↓ ↓ ↓ 250 ↓ | Ar Raleigh {▲} Lv | ↑ ↑ ↑ ↑ ↑
+↓ ↓ ↓ ●300 ↓ | Lv Raleigh {▲} Ar | ↑ ↑ ↑ ↑ ↑
+445p 222p 905 ↓ 1206 | Dunn | 725 1055 337p 616p 941p
+530p 305p 945 440 1245 | Ar Fayetteville, N.C. (CCC) {▲} Lv | 640 1010 255p 530p 900p
+
+[table 8001] New York-Washington-Charlotte
+at: 0.48 0.41 0.86 0.815
+date: 1948-05-01
+cols: - - - - - - - | - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly | Dly Dly Dly Dly Dly Dly Dly Dly
+text: NC = Thru coach between Charlotte and New York.
+text: WC = Thru coach between Charlotte and Washington.
+NC . WC . NC . WC | ^ | . . . WC NC . WC NC
+PM PM PM AM AM AM AM | ^ READ DOWN] [READ UP | PM AM AM AM AM PM PM PM
+1130p 700p 330p 1130 930 530 400 | Lv New York, N.Y. (SWT) {▲} Ar | 1045p 1245 245 530 800 100p 315p 715p
+. 720p ↓ 1150 ↓ ↓ ↓ | Jersey City, N.J. {▲} | f f f f f f f f
+1159p 740p 400p 1205p 1000 600 425 | Newark {▲} | 1015p 1215 215 503 730 1229p 244p 644p
+1246 832p 450p 1257p 1052 652 510 | New Brunswick {▲} | 927p 1127p 127 415 630 1135 150p 550p
+134 927p 550p 152p 1152 747 603 | Trenton, N.J. {▲} | 834p 1034p 1234 324 530 1035 1250p 450p
+235 1040p 700p 315p 115p 905 715 | Philadelphia, Pa. {▲} | 725p 923p 1123p 213 425 915 1130 330p
+---
+↓ ↓ 530p 300p 1115 ↓ 720 | Reading {▲} | ↑ 930p ↑ ↑ 705 ↑ 130p 525p
+---
+↓ ↓ 645p 425p 1225p ↓ 830 | Lancaster, Pa. {▲} | 635p 900p ↑ ↑ ↑ ↑ 1040 235p
+---
+545 205 1015p 700p 500p 100p 1100 | Baltimore, Md. {▲} | 355p 555p 755p 1050p 135 545 800 1155
+700 315 1130p 815p 615p 220p 1220p | Ar Washington, D.C. (SWT) {▲} Lv | ●230p ●430p ●630p ●930p 1230 430 ●640 1030
+---
+730 ●345 ●1145p ●830p 630p ●245p ●1245p | Lv Washington, D.C. (VSL) {▲} Ar | 210p 410p 555p 900p 1210 350 620 1015
+1030 735 245 1230 1005p 630p 435p | Charlottesville, Va. {▲} | 1035 1230p 230p 530p 920p 1235 330 710
+1235p 950 430 230 1201 845p 655p | Lynchburg {▲} | 820 1005 1215p 300p 730p 1015p 150 505
+215p 1215p 615 430 145 1045p 900p | Danville {▲} | 615 800 1000 1250p 515p 810p 1215 255
+330p 135p 730 545 300 1205 1020p | Ar Burlington, N.C. (VSL) {▲} Lv | ●430 ●630 ●830 1100 350p ●635p 1040p 130
+---
+330p ●200p 730 ●655 300 ●1215 1020p | Lv Burlington, N.C. (CCC) {▲} Ar | 415 630 820 1055 350p 605p 1040p 130
+410p 250p 810 750 340 100 1100p | Ar Greensboro {▲} Lv | 325 540 730 1015 310p 515p 1000p 1250
+500p 340p 915 840 425 150 1155p | Ar High Point {▲} Lv | 240 455 640 920 225p 425p 910p 1159p
+530p 425p 950 925 457 225 1230 | Ar Lexington {▲} Lv | 200 415 555 835 155p 340p 835p 1125p
+555p 455p 1015 955 525 255 100 | Ar Salisbury {▲} Lv | ●130 345 525 805 125p 310p 805p 1055p
+710p 635p 1135 1135 635 425 225 | Ar Charlotte, N.C. (CCC) {▲} Lv | 1201 215 . 630 1205p 130p 630p 930p
