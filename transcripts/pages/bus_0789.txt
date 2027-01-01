@@ -1,0 +1,179 @@
+format: 2
+page: bus_0789
+printed: 785
+kind: timetable
+company: Missouri Pacific Trailways (National Trailways System)
+text: Tables 7238-7239
+
+[signs]
+# = Rest stop or Meal stop where time is ample.
+f = Flag stop.
+X = Also handles mail.
+Dly = Daily.
+* = Daily.
+ExS = Daily except Sunday.
+▲ = Agency stations to which baggage may be checked.
+H.S. = Highway stop, number or fraction indicates distance in miles from Jct. to town
+
+[note] Time Noon to Midnight in Dark Face Type. Time Midnight to Noon in Light Face Type.
+[note] Memphis-Forrest City-Brinkley-Little Rock. Through Coaches (No Change of Buses) Memphis-Little Rock and Little Rock-Houston (Division 30)
+[note] Little Rock-Hot Springs. Through Coaches (No Change of Buses) Memphis-Little Rock-Hot Springs (Division 16)
+
+[table 7238] Memphis-Forrest City-Brinkley-Little Rock-Houston (read down, westbound)
+at: 0.03 0.14 0.50 0.49
+date: 1948-07-01
+cols: 3043 3045 3047 3049 3063 3053 3057 3059 3061
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 3063 = Limited
+= Memphis, Tenn. {▲}
+610 730 840 1130 1250p 300p 530p 730p 1159p | 0.0 lv Bus Terminal
+615 735 845 1135 - - - - - | 0.0 lv Union R. R. Station
+630 755 905 1155 115p 320p 555p 755p 1220 | 9.1 W. Memphis, Ark. {▲}
+f f 915 f - f 605p 805p f | 15.6 Lehi
+f f f f - f f f f | 19.7 Proctor Jct.
+655 820 930 1220p - f 620p 820p f | 25.2 Blackfish
+f f f f - f f f f | 34.4 Hick's Station
+f f f f - f f f f | 39.8 Widner Jct.
+720 850 1000 1250p - 410p 650p 850p f | 43.0 Madison Jct. {▲}
+730 900 1010 100p 205p 420p 700p 900p 125 | 46.6 Forrest City {▲}
+742 912 1022 112p - f 712p 912p f | 54.4 Palestine Jct. {▲}
+752 924 1034 124p - f 724p 924p f | 61.2 Goodwin {▲}
+800 930 1040 130p - 450p 730p 930p f | 66.6 Wheatley {▲}
+810 940 1050 140p 240p 500p 740p 940p 205 | 71.8 ar Brinkley {▲ #}
+820 950 1105 155p 250p 510p 755p 955p 215 | 71.8 lv Brinkley {▲}
+f f f f - f f f f | 84.0 Brasfield {▲}
+840 1010 1125 215p - 530p 815p 1015p f | 85.8 Biscoe {▲}
+845 1015 1130 220p - 535p 820p 1020p 240 | 89.8 De Valls Bluff {▲}
+857 1028 1142 232p 320p 547p 832p 1032p 250 | 97.1 Hazen {▲}
+f f f f ↓ f f f f | 102.0 Screeton
+910 1040 1155 245p ↓ 600p 845p 1045p 300 | 106.5 Carlisle {▲}
+925 1055 1210p 300p ↓ 615p 900p 1100p 315 | 115.3 Lonoke {▲}
+f f f f ↓ f f f f | 122.4 Union Valley {▲}
+f f f f ↓ f f f f | 129.0 Galloway {▲}
+1000 1130 1245p 335p ↓ 650p 935p 1135p f | 135.5 Rose City {▲}
+= Little Rock, Ark. {▲}
+1015 1145 100p 350p ↓ 705p 950p 1150p 405 | ar Union Station
+1010 1140 1255p 345p 420p 700p 945p 1145p 355 | 139.4 ar Bus Terminal
+---
+= Little Rock, Ark. {▲}
+1030 . 100p 430p 430p 745p . 100 . | lv Bus Terminal
+1121 . 150p 535p 535p 835p . 140 . | ar Benton {▲}
+1156 . 228p 613p 613p 912p . ↓ . | Malvern {▲}
+1243p . 315p 700p 700p 957p . 320 . | Arkadelphia {▲}
+113p . 347p 748p 748p 1026p . 353 . | Gurdon {▲}
+139p . 416p 817p 817p 1053p . 417 . | Prescott {▲}
+206p . 443p 845p 845p 1119p . 440 . | Hope {▲}
+300p . 545p 945p 945p 1215 . 530 . | ar Texarkana, Ark.-Tex. {▲}
+520p . 820p . . 310 . 820 . | Marshall
+805p . 1050p . . 535 . 1100 . | Palestine
+1155p . 245 . . 950 . 340p . | ar Houston, Tex. {▲}
+
+[table 7238] Houston-Little Rock-Brinkley-Memphis (read down, eastbound)
+at: 0.49 0.14 0.96 0.49
+date: 1948-07-01
+cols: 3040 1258 3044 3046 3048 3050 3052 3054 3058 3060
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 3048 = Limited
+note 1258 = From Helena
+[note] MISPRINT? Table 7238 column 3060 Lv Union Station Little Rock printed 6 45 (dark), between Bus Terminal 10 10 and Rose City 10 20 PM; the true time is not certain (column 3058 beside it has 6 45 there).
+915 . 315p . 915p . . . 245 700 | lv Houston, Tex. {▲}
+140p . 800p . 145 . . . 700 1055 | Palestine {▲}
+415p . 1110p . 420 . . . 1010 150p | Marshall {▲}
+715p . 135 . 700 . 930 . 130p 415p | lv Texarkana, Ark.-Tex. {▲}
+817p . 237 . 802 . 1032 . 232p 517p | Hope {▲}
+844p . 304 . 829 . 1059 . 259p 544p | Prescott {▲}
+913p . 333 . 858 . 1128 . 328p 613p | Gurdon {▲}
+940p . 410 . 930 805 1200p . 400p 645p | Arkadelphia {▲}
+1021p . ↓ . 1017 850 1247p . 447p 732p | Malvern {▲}
+1100p . 605 . 1055 925 125p . 525p 810p | Benton {▲}
+= Little Rock, Ark. {▲}
+1150p . 655 . 1145 1020 215p . 615p 900p | ar Bus Terminal
+---
+= Little Rock, Ark. {▲}
+1230 . 715 930 1230p 1230p 300p 545p 700p 1010p | 0.0 lv Bus Terminal
+1205 . 705 845 1205p 1205p 235p 510p 645p 645p | lv Union Station
+1240 . 725 940 ↓ 1240p 310p 555p 710p 1020p | 3.9 Rose City {▲}
+f . f f ↓ f f f f f | 10.4 Galloway {▲}
+f . f f ↓ f f f f f | 17.0 Union Valley {▲}
+115 . 800 1015 ↓ 115p 345p 630p 745p 1050p | 24.1 Lonoke {▲}
+130 . 815 1030 ↓ 130p 400p 645p 800p 1100p | 32.9 Carlisle {▲}
+f . f f ↓ f f f f - | 37.4 Screeton
+143 . 828 1043 130p 145p 413p 658p 813p 1115p | 42.3 Hazen {▲}
+155 . 840 1055 - 155p 425p 715p 825p 1125p | 49.6 De Valls Bluff {▲}
+200 . 845 1100 - 200p 430p 720p 830p f | 53.6 Biscoe {▲}
+f . f f - f f f f f | 55.4 Brasfield {▲}
+220 . 905 1120 200p 220p 450p 735p 850p 1150p | 67.6 ar Brinkley {▲ #}
+235 . 920 1135 210p 235p 505p 750p 905p 1159p | 67.6 lv Brinkley {▲}
+f . 930 1145 - 245p 515p 800p 915p f | 72.8 Wheatley {▲}
+f . 936 1151 - 251p 521p 806p 921p f | 78.2 Goodwin {▲}
+f . 948 1203p - 303p 533p 818p 933p f | 85.0 Palestine Jct. {▲}
+313 855 1000 1215p 245p 315p 545p 830p 945p 1240 | 92.8 Forrest City {▲}
+325 905 1010 1225p - 325p 555p 840p 955p f | 96.4 Madison Jct. {▲}
+f f f f - f f f f f | 99.6 Widner Jct.
+f f f f - f f f f f | 105.0 Hick's Station
+355 935 1040 1255p - 355p 625p 910p 1025p f | 114.2 Blackfish
+f f f f - f f f f f | 119.7 Proctor Jct.
+410 950 1055 110p - 410p 640p 925p 1040p f | 123.8 Lehi
+420 1000 1105 120p 335p 420p 650p 935p 1050p 140 | 130.3 W. Memphis, Ark. {▲}
+= 139.4 Memphis, Tenn. {▲}
+440 1020 1125 140p - 440p 710p 955p 1110p 155 | ar Union R. R. Station
+445 1025 1130 145p 400p 445p 715p 1000p 1115p 200 | ar Bus Terminal
+
+[table 7239] Memphis-Little Rock-Hot Springs (read down, westbound)
+at: 0.03 0.53 0.50 0.74
+date: 1948-07-01
+cols: - - - - - - - - -
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly
+= Memphis, Tenn. {▲}
+. 610 840 . 1250p . 300p 530p 730p | lv Bus Terminal
+. 630 905 . 115p . 320p 555p 755p | West Memphis, Ark. {▲}
+. 730 1010 . 205p . 420p 700p 900p | Forrest City {▲}
+. 820 1105 . 250p . 510p 755p 955p | Brinkley {▲}
+. 845 1130 . - . 535p 820p 1020p | Des Valls Bluff {▲}
+. 857 1142 . 320p . 547p 832p 1032p | Hazen {▲}
+. 910 1155 . - . 600p 845p 1045p | Carlisle {▲}
+. 925 1210p . - . 615p 900p 1100p | Lonoke {▲}
+. 1010 1255p . 420p . 700p 945p 1145p | ar Little Rock, Ark. {▲}
+---
+[1617] [1619] [1621] [1631] [1623] [1625] [1627] [1629] [1759] | Run Numbers
+= Little Rock, Ark. {▲}
+730 1015 130p 300p 430p 545p 745p 1030p 1230 | 0.0 lv Bus Terminal
+705 1005 105p 235p 405p 510p 720p 1035p 1205 | 0.0 lv Union Station
+747 1032 147p 317p 449p 602p 802p 1047p - | 6.9 Marigold
+f f f f f f f f - | 11.8 Terrytown
+800 1045 200p 330p 503p 615p 815p 1100p - | 13.6 Red Gates
+f f f f f f f f - | 15.5 Collegeville
+820 1105 220p 350p 525p 635p 835p 1120p 120 | 24.0 Benton {▲}
+844 1129 244p 414p f 659p 859p 1144p - | 37.3 The Crows
+849 1134 249p 419p f 704p 904p 1149p - | 40.6 Owensville
+920 1205p 320p 450p 620p 735p 935p 1220 220 | 57.6 ar Hot Springs, Ark. {▲}
+
+[table 7239] Hot Springs-Little Rock-Memphis (read down, eastbound)
+at: 0.49 0.53 0.96 0.74
+date: 1948-07-01
+cols: 1758 1616 1618 1638 1620 1632 1622 1634 1626
+days: Dly Dly Dly Dly Dly Dly Dly Dly Dly
+note 1638 = LIMITED
+note 1626 = X (printed below Dly at the head of the column)
+500 710 1020 1040 100p 230p 445p 645p 945p | 0.0 lv Hot Springs, Ark. {▲}
+536 741 1051 - 131p 301p 516p f f | 17.0 Owensville
+541 746 1056 - 136p 306p 521p f f | 20.3 The Crows
+605 810 1120 - 200p 330p 545p 740p 1040p | 23.6 Benton {▲}
+f f f - f f f f f | 42.1 Collegeville
+625 830 1140 - 220p 350p 605p 800p 1100p | 44.0 Red Gates
+f f f - f f f f f | 45.8 Terrytown
+639 843 1153 - 233p 403p 618p 813p 1113p | 50.7 Marigold
+= 57.6 Little Rock, Ark. {▲}
+700 905 1220p 1220p 300p 430p 640p 835p 1135p | ar Union Station
+655 900 1210p 1210p 250p 420p 635p 830p 1130p | ar Bus Terminal
+---
+715 930 1230p 1230p 300p 545p 700p . 1230 | lv Little Rock, Ark. {▲}
+800 1015 115p - 345p 630p 745p . 115 | Lonoke {▲}
+815 1030 130p - 400p 645p 800p . 130 | Carlisle {▲}
+828 1043 140p 130p 413p 658p 813p . 143 | Hazen {▲}
+840 1055 155p - 425p 715p 825p . 155 | De Valls Bluff {▲}
+905 1120 220p 200p 450p 735p 850p . 220 | Brinkley {▲}
+1000 1215p 315p 245p 545p 830p 945p . 315 | Forrest City {▲}
+1105 120p 420p 335p 650p 935p 1050p . 420 | West Memphis, Ark. {▲}
+= Memphis, Tenn. {▲}
+1130 145p 445p 400p 715p 1000p 1115p . 445 | ar Bus Terminal

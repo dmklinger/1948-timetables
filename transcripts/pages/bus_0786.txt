@@ -1,0 +1,325 @@
+format: 2
+page: bus_0786
+printed: 782
+kind: timetable
+company: Missouri Pacific Trailways
+text: Tables 7213-7214 / National Trailways System
+
+[signs]
+▲ = Agency stations to which baggage may be checked.
+f = Flag stop.
+H.S. = Highway stop, number or fraction shown indicates distance in miles from highway stop to town.
+R = For additional local service between these points see local Suburban Time table.
+x = Also handles mail.
+# = Rest stop or meal stop where time is ample.
+(CT) = Central Time.
+(MT) = Mountain Time.
+◇ = Daily except Sundays and Holidays.
+SH = Sundays and Holidays only.
+N = Operates over new highway 40 west of Kansas City, Kans.
+S = Operates over old highway 40 via White Church and Maywood.
+▬ = heavy black bar: one bus ends, another begins below it
+
+[note] Time noon to Midnight in Dark Face Type. Time Midnight to Noon in Light Face Type.
+
+[table 7213] Kansas City-Leavenworth-Atchison-Omaha. Through Coaches No Change of Buses. Division 4
+at: 0.12 0.09 0.32 0.61
+date: 1948-05-15
+reads: down
+cols: | 411 417 403 405 423 421
+days: | ◇ Dly Dly ◇ Dly ◇
+| lv St. Louis, Mo. {▲} | 1000p . 230 . 700 .
+| Jefferson City | 150 . 615 . 1100 .
+| Sedalia | 320 . 800 . 1245p .
+| Warrensburg | 410 . 855 . 140p .
+| ar Kansas City | 540 . 1040 . 325p .
+---
+| 0 lv Kansas City, Mo. {▲} Greyhound Depot | . . 1245p . . .
+| 11th McGee | 745 900 1230p 230p 445p 545p
+| 4 lv Kansas City, Kan. {▲} | 800 915 100p 245p 500p 600p
+| 8 Queens Garden | 808 923 N 253p 508p 608p
+| 13 White Church | 815 930 N 300p 515p 615p
+| 17 Maywood | 825 940 N 310p 525p 625p
+| 10 Diester Rd. (H.S.) | S S 110p S S S
+| 11 Stoney Point | S S 112p S S S
+| 13 County Home | S S 115p S S S
+| 19 Victory Jct. {▲} | 830 945 125p 315p 530p 636p
+| 24 Wallula | 840 955 135p 325p 540p 645p
+| 29 Lansing {▲} | 848 1003 143p 333p 548p 653p
+| 30 Wadsworth {▲} | 851 1006 146p 336p 551p 656p
+| 33 ar Leavenworth {▲} | 900 1015 200p 345p 605p 705p
+| 35 Ft. Leavenworth {▲} | . ↓ ↓ 350p ↓ .
+| 35 Federal Prison | . f f . f .
+| 43 Lowemont | . 1030 215p . 620p .
+| 59 ar Atchison {▲ #} | . 1055 245p . 655p .
+---
+| Atchison, Kan. | . . 325p . 705p .
+| St. Joseph, Mo. | . . 410p . 750p .
+---
+| 59 lv Atchison, Kan. {▲} | . . 255p . . .
+| 66 Shannon | . . f . . .
+| 70 Lancaster {▲} | . . 310p . . .
+| 76 Huron {▲} | . . 319p . . .
+| 83 Everest {▲} | . . 330p . . .
+| 90 Horton {▲} | . . 345p . . .
+| 104 Hiawatha {▲} | . . 410p . . .
+| 115 Reserve, Kans. {▲} | . . 427p . . .
+| 122 Falls City, Neb. {▲ #} | . . 440p . . .
+| 122 Falls City, Neb. {▲} | . . 500p . . .
+| 139 Shubert | . . 530p . . .
+| 144 Stella | . . 539p . . .
+| 159 Auburn {▲} | . . 602p . . .
+| 180 Nebraska City {▲ #} | . . 640p . . .
+| 192 Union Jct. (H.S. 1) | . . f . . .
+| 207 Plattsmouth {▲} | . . 715p . . .
+| 226 ar Omaha, Neb. {▲} O.G.L. Station | . . 750p . . .
+
+[table 7213] Omaha-Atchison-Leavenworth-Kansas City. Through Coaches No Change of Buses. Division 4
+at: 0.32 0.09 0.525 0.61
+date: 1948-05-15
+reads: down
+cols: | 404 424 412 416 406 418
+days: | ◇ ◇ Dly Dly ◇ Dly
+| 0 lv Omaha, Neb. {▲} O.G.L. Station | . . . 800 . .
+| 19 Plattsmouth {▲} | . . . 835 . .
+| 34 Union Jct. (H.S. 1) | . . . f . .
+| 46 Nebraska City {▲ #} | . . . 920 . .
+| 67 Auburn {▲} | . . . 948 . .
+| 82 Stella | . . . 1011 . .
+| 87 Shubert | . . . 1018 . .
+| 104 ar Falls City, Neb. {▲ #} | . . . 1045 . .
+| 104 lv Falls City, Neb. {▲} | . . . 1055 . .
+| 111 Reserve, Kans. {▲} | . . . 1115 . .
+| 122 Hiawatha {▲} | . . . 1135 . .
+| 136 Horton {▲} | . . . 1200p . .
+| 143 Everest {▲} | . . . 1215p . .
+| 150 Huron {▲} | . . . 1227p . .
+| 156 Lancaster {▲} | . . . 1236p . .
+| 160 Shannon | . . . f . .
+| 167 ar Atchison, Kans. {▲ #} | . . . 1255p . .
+---
+| St. Joseph, Mo. | . . 935 . . 415p
+| Atchison, Kans. {#} | . . 1015 . . 500p
+---
+| 167 lv Atchison, Kans. {▲ #} | . . 1025 105p . 505p
+| 183 Lowemont | . . 1050 130p . 530p
+| 191 Federal Prison | . . f f . f
+| 191 lv Ft. Leavenworth {▲} | . . ↓ ↓ 350p ↓
+| 193 lv Leavenworth {▲} | 615 925 1115 200p 405p 600p
+| 196 Wadsworth {▲} | 624 934 1124 209p 414p 609p
+| 198 Lansing {▲} | 627 937 1127 212p 417p 612p
+| 202 Wallula | 635 945 1135 220p 425p 620p
+| 207 Victory Jct. {▲} | 650 955 1145 230p 435p 630p
+| 209 County Home | S S S 240p S 640p
+| 213 Stoney Point | S S S 243p S 643p
+| 215 Diester Rd. (H.S.) | S S S 245p S 645p
+| 216 Maywood | 700 1005 1155 N 445p N
+| 213 White Church | 710 1010 1200p N 450p N
+| 218 Queens Garden | 717 1017 1207p N 457p N
+| 222 ar Kansas City, Kan {▲} | 727 1025 1215p 255p 505p 655p
+| 226 ar Kansas City, Mo. {▲} 11th McGee | 740 1040 1230p 310p 530p 710p
+| Greyhound Depot | . . . 305p . .
+---
+| lv Kansas City, Mo. | . . 1230p . 615p .
+| Warrensburg | . . 210p . 755p .
+| Sedalia | . . 300p . 845p .
+| Jefferson City | . . 445p . 1020p .
+| ar St. Louis, Mo. {▲} | . . 859p . 159 .
+
+[table 7214] St. Joseph-Atchison-Perry-Topeka. Through Coaches (No Change of Buses). Division 6
+at: 0.12 0.67 0.32 0.93
+date: 1948-05-15
+reads: down
+cols: | 633 643 635 641
+days: | Dly Dly Dly Dly
+| 0 lv St. Joseph, Mo. {▲} Overland Grey. Station | 700 935 200p 415p
+| South St. Joseph | 710 945 210p 425p
+| 11 Kenmoor | f f f f
+| 12 Halls {▲} | 722 957 222p 437p
+| 17 Rushville Jct. (H.S. 1) | 728 1003 228p 443p
+| 19 Armour Jct. (H.S.) | f f f f
+| 24 ar Atchison, Kan. (R.R. Dpt) | ↓ 1013 237p ↓
+| 24 ar Atchison (Bus Depot) {▲ #} | 745 1015 245p 500p
+| 24 lv Atchison (Bus Depot) {▲} | 755 . . 505p
+| 36 Cummings | 820 . . 530p
+| 44 Nortonville {▲} | 834 . . 544p
+| 52 Dunavant | 850 . . 600p
+| 59 Oskaloosa {▲} | 902 . . 612p
+| 71 Williamstown Jct. (H.S. 1) | 920 . . 630p
+| 74 Perry {▲} | 925 . . 635p
+| 78 Newman | f . . f
+| 84 Grantville Jct. (H.S. 1) | f . . f
+| 92 ar Topeka, Kan. {▲} (Union Bus) | 1000 . . 710p
+[note] Trip Numbers 643, 634, 635 and 636 make connection at Atchison Union-Rail-Depot with Missouri River Eagle to and from Omaha, Kansas City, St. Louis and intermediate points. Trip 641 makes connection at Atchison with train 110 leaving Atchison 7 57 p.m. for Kansas City.
+
+[table 7214] Topeka-Perry-Atchison-St. Joseph. Through Coaches (No Change of Buses). Division 6
+at: 0.32 0.67 0.525 0.93
+date: 1948-05-15
+reads: down
+cols: | 644 634 636 638
+days: | Dly Dly Dly Dly
+| 0 lv Topeka, Kan. {▲} (Union Bus) | . 845 . 445p
+| 8 Grantville Jct. (H.S. 1) | . f . f
+| 14 Newman | . f . f
+| 18 Perry {▲} | . 920 . 520p
+| 21 Williamstown Jct. (H.S. 1) | . 925 . 525p
+| 33 Oskaloosa {▲} | . 945 . 545p
+| 40 Dunavant | . 957 . 557p
+| 48 Nortonville {▲} | . 1012 . 612p
+| 56 Cummings | . 1027 . 627p
+| 68 ar Atchison (Bus Depot) {▲ #} | . 1052 . 655p
+| 68 lv Atchison (Bus Depot) {▲} | 845 1057 325p 705p
+| 68 lv Atchison (R.R. Depot) | ↓ 1100 330p ↓
+| 73 Armour Jct. (H.S.) | f f f f
+| 75 Rushville Jct. (H.S. 1) | 859 1109 339p 719p
+| 80 Halls {▲} | 905 1115 345p 725p
+| 81 Kenmoor | f f f f
+| South St. Joseph | 917 1127 357p 737p
+| 92 ar St. Joseph, Mo. {▲} Overland Grey. Station | 930 1140 410p 750p
+
+[table 7213A] Kansas City-Salina-Pueblo. Division 5
+at: 0.53 0.09 0.68 0.85
+date: 1948-02-02
+reads: down
+clock: Central to Scott City; Mountain west of Scott City
+cols: | 901
+days: | Dly
+[note] Table 7213A is headed DN. A brace with R stands beside the stations from 11th & McGee to Olathe.
+| 0 lv Kansas City, Mo. {▲} (CT) 11th & McGee {R} | 800
+| Union Station {R} | 805
+| C. C. Plaza, Mo. {R} | 820
+| Fairway, Kans. {R} | 825
+| 9 Mission {▲ R} | 830
+| 12 Overland Park {▲ R} | 845
+| 17 Lenexa {▲ R} | 855
+| 24 Olathe {▲ R} | 910
+| 35 Springhill {▲} | 927
+| 42 Hillsdale (H.S. ½) | 935
+| 48 Paola {▲} | 945
+| 73 Ottawa {▲ #} | 1045
+| 84 Pomona | 1105
+| 90 Quenemo {▲} | 1117
+| 101 Lyndon | 1135
+| 111 Osage City {▲ #} | 1210p
+| 128 Admire {▲} | 1240p
+| 133 Allen | 1249p
+| 152 ar Council Grove {▲ #} | 120p
+| 152 lv Council Grove {▲} | 120p
+| 163 Wilsey Rd. (H.S. 1) | f
+| 170 Delavan | 143p
+| 177 ar Herington {▲} | 155p
+| 187 Hope | 215p
+| 208 Gypsum {▲} | 250p
+| 229 ar Salina {▲ #} | 325p
+| 229 lv Salina {▲} | 340p
+| 249 Lindsborg {▲} | 412p
+| 260 Marquette {▲} | 430p
+| 281 Geneseo | 510p
+| 296 Bushton | 532p
+| 304 Claflin | 550p
+| 318 ar Hoisington {▲ #} | 610p
+| 318 lv Hoisington {▲} | 625p
+| 334 Otis | f
+| 349 La Crosse {▲} | 715p
+| 353 Rush Center | 723p
+| 367 Alexander | 745p
+| 386 Ness City | 815p
+| 419 Dighton {▲} | 900p
+| 443 ar Scott City {▲} (CT) | 930p
+| | ▬
+| | [903_Dly]
+| 443 lv Scott City (MT) | 630
+| 468 Leoti | 710
+| 489 Tribune {▲} | 740
+| 492 Horace, Kans. | 800
+| 509 Towner, Colo. {▲} | 825
+| 521 Sheridan Lake {▲} | 843
+| 529 Brandon {▲} | 855
+| 535 Chivington {▲} | 905
+| 549 Eads {▲} | 930
+| 563 Galatea {▲} | 950
+| 571 Haswell {▲} | 1001
+| 585 Arlington {▲} | 1021
+| 606 Sugar City {▲} | 1050
+| 611 Ordway {▲} | 1100
+| 616 Crowley {▲} | 1115
+| 622 Olney Springs {▲} | 1126
+| 641 Boone {▲} | 1200p
+| 646 Avondale {▲} | 1209p
+| 653 Devine {▲} | f
+| 655 Baxter | f
+| 661 ar Pueblo {▲} (UBS) (MT) | 1245p
+| ar Pueblo {▲} (URRS) | 1255p
+
+[table 7213A] Pueblo-Salina-Kansas City. Division 5
+at: 0.68 0.09 0.83 0.85
+date: 1948-02-02
+reads: down
+clock: Mountain to Scott City; Central east of Scott City
+cols: | 904
+days: | Dly
+| 0 lv Pueblo, Colo. {▲} (URRS) MT | 125p
+| 1 lv Pueblo {▲} (UBS) | 140p
+| 7 Baxter | f
+| 9 Devine {▲} | f
+| 16 Avondale {▲} | 210p
+| 21 Boone {▲} | 219p
+| 40 Olney Springs {▲} | 254p
+| 41 Crowley {▲} | 305p
+| 51 Ordway {▲} | 320p
+| 56 Sugar City {▲} | 330p
+| 77 Arlington {▲} | 400p
+| 91 Haswell {▲} | 420p
+| 99 Galatea {▲} | 431p
+| 113 Eads {▲} | 500p
+| 127 Chivington {▲} | 530p
+| 133 Brandon {▲} | 540p
+| 141 Sheridan Lake {▲} | 555p
+| 153 Towner, Colo. {▲} | 613p
+| 170 Horace, Kan. | 640p
+| 173 Tribune {▲} | 650p
+| 194 Leoti | 720p
+| 219 ar Scott (MT) | 800p
+| | ▬
+| | [902_Dly]
+| 219 lv Scott City {▲} (CT) | 600
+| 243 Dighton {▲} | 635
+| 276 Ness City | 720
+| 295 Alexander | 750
+| 309 Rush Center | 812
+| 313 La Crosse {▲} | 825
+| 328 Otis | 850
+| 344 ar Hoisington {▲ #} | 915
+| 344 lv Hoisington {▲} | 930
+| 358 Claflin | 950
+| 366 Bushton | 1010
+| 381 Geneseo | 1032
+| 402 Marquette {▲} | 1112
+| 413 Lindsborg {▲} | 1130
+| 433 ar Salina {▲ #} | 1205p
+| 433 lv Salina {▲} | 1225p
+| 454 Gypsum {▲} | 100p
+| 475 Hope | 135p
+| 485 lv Herington {▲} | 155p
+| 492 Delavan | 207p
+| 499 Wilsey Rd. (H.S. 1) | f
+| 510 ar Council Grove {▲ #} | 230p
+| 510 lv Council Grove {▲} | 250p
+| 529 Allen | 320p
+| 534 Admire {▲} | 329p
+| 551 Osage City {▲} | 400p
+| 561 Lyndon | 420p
+| 572 Quenemo {▲} | 440p
+| 578 Pomona | 453p
+| 589 Ottawa {▲ #} | 530p
+| 614 Paola {▲} | 615p
+| 620 Hillsdale (H.S. ½) | 627p
+| 627 Springhill {▲} | 637p
+| 638 Olathe {▲} | 655p
+| 645 Lenexa {▲} | 710p
+| 650 Overland Park {▲} | 720p
+| 653 Mission {▲} | 730p
+| Fairway, Kans. | 735p
+| C. C. Plaza, Mo. | 740p
+| Union Station | 755p
+| 662 ar 11th & McGee Kansas City, Mo. {▲} (CT) | 800p

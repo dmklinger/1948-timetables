@@ -1,0 +1,180 @@
+format: 2
+page: bus_0793
+printed: 789
+kind: timetable
+company: Missouri Pacific Trailways
+text: National Trailways System
+text: Table 7252
+text: All Bus Schedules of Missouri Pacific Bus Lines will arrive at and leave from New Greyhound Bus Terminal HOUSTON, TEXAS (Texas and La Branch)
+
+[signs]
+▬ = heavy black bar in a column: one bus ends, another begins below it
+▲ = Agency stations to which baggage may be checked.
+✤ = Trailways Bus Depot, 706 North Broadway.
+# = Rest stop or meal stop where time is ample.
+f = Flag stop.
+(7) = Texas Bus Line.
+H.S. = Highway stop. Number or fraction shown indicates distance in miles from highway stop to town.
+Z = Operates through on concrete highway, highway stop only.
+x = Also handles mail.
+
+[table 7252] Little Rock - Texarkana - Houston - Galveston
+at: 0.125 0.04 0.481 0.775
+reads: down
+cols: | 1751/5071 1761 1781 1757/5077 - 1759/5079 1753/5073 1755/5075 -
+days: | Dly Dly Dly Dly - Dly Dly Dly -
+note 1751/5071,1761,1781,1757/5077,1759/5079,1753/5073,1755/5075 = Run Numbers
+note 1757/5077 = x (also handles mail)
+note #5 = heading 5081 Dly, printed in the column below a heavy bar
+note #9 = heading 5083 Dly, printed in the column below a heavy bar
+| 0.0 lv Little Rock, Ark. (Bus Term.) {▲} | 100p 430p 445p 745p . 100 715 1030 .
+| Union Station | 1235p 405p 405p 720p . 1210 705 1005 .
+| 24.0 ar Benton, Ark. {▲} | 150p . 535p 835p . 140 810 1121 .
+---
+| 57.6 ar Hot Springs {▲} | ↓ 600p ↓ ↓ . 230 . . .
+| 57.6 lv Hot Springs {▲} | ↓ 615p ↓ ↓ . 235 710 1020 .
+| Lake Hamilton | ↓ f ↓ ↓ . f ↓ ↓ .
+| Bismarck | ↓ f ↓ ↓ . f ↓ ↓ .
+---
+| 24.0 lv Benton {▲} | 150p ↓ 535p 835p . ↓ 810 1121 .
+| 29.0 State Hospital {▲} | 159p ↓ 544p 844p . ↓ 818 1130 .
+| 36.6 Glen Rose School | f ↓ f f . ↓ f f .
+| 46.0 Malvern {▲} | 228p ↓ 613p 912p . ↓ 845 1156 .
+| 51.7 Central High School | f ↓ f f . ↓ f f .
+| 57.7 Donaldson {▲} | 248p ↓ 633p 931p . ↓ 902 1216p .
+| 62.6 Friendship {▲} | 257p ↓ 642p 940p . ↓ 910 1225p .
+| 67.6 Caddo Valley | f f f f . f f f .
+| 72.8 ar Arkadelphia {▲ #} | 315p 715p 700p 957p . 320 927 1243p .
+| 72.8 lv Arkadelphia {▲} | 320p 720p ▬ 1000p . 330 930 1248p .
+| 82.4 Curtis Junction {▲} | f f . f . f f f .
+| 88.2 Gurdon {▲} | 347p 748p . 1026p . 353 957 113p .
+| 105.0 Prescott {▲} | 416p 817p . 1053p . 417 1026 139p .
+| 112.7 Emmett {▲} | 429p 830p . 1105p . f 1039 152p .
+| 121.1 ar Hope {▲ #} | 443p 845p . 1119p . 440 1053 206p .
+| 121.1 lv Hope {▲} | 448p 850p . 1119p . 440 1058 206p .
+| 126.7 Guernsey | f f . f . f f f .
+| 129.7 Sheppard | f f . f . f f f .
+| 134.9 Fulton Jct. {▲} | 511p 912p . 1142p . 500 1121 229p .
+| 141.9 Homan | f f . f . f f f .
+| 148.8 Mandeville, Ark. {▲} | 534p 934p . f . f 1144 249p .
+| 154.7 ar Texarkana, Ark.-Tex. {▲ #} | 545p 945p . 1215 . 530 1155 300p .
+---
+| 0.0 lv Texarkana, Ark.-Tex. {▲} | 615p . . 110 . 615 1215p 310p .
+| 19.9 Maud, Tex. {▲} | 655p . . 150 . 655 1255p 340p .
+| 30.1 Douglassville {▲} | 710p . . 205 . 705 110p 355p .
+| 43.0 Linden {▲} | 726p . . 220 . 725 130p 415p .
+| 48.4 Lanier | 734p . . 227 . 738 138p 423p .
+| 61.4 Jefferson {▲} | 755p . . 245 . 750 200p 450p .
+| 77.9 ar Marshall {▲ #} | 820p . . 310 . 820 230p 520p .
+| 77.9 lv Marshall {▲} | 830p . . 315 . 830 240p 525p .
+| 89.3 Darco | 847p . . 330 . 848 255p 543p .
+| 97.5 Tatum {▲} | 900p . . 340 . 855 305p 550p .
+| 118.0 ar Henderson {▲ #} | 930p . . 410 . 925 340p 620p .
+| 118.0 lv Henderson {▲} | 940p . . 410 . 930 343p 620p .
+| 132.9 Brady's Station | 957p . . 430 . 948 402p 638p .
+| 140.0 Summerfield | 1006p . . 442 . 1000 417p 648p .
+| 150.7 ar Jacksonville {▲ #} | 1020p . . 455 . 1015 435p 703p .
+| 150.7 lv Jacksonville {▲} | 1020p . . 455 . 1020 435p 725p .
+| 158.0 Ironton | 1028p . . 510 ▬ 1030 447p 735p ▬
+| 166.2 Neches {▲} | 1038p . . 520 [5081] 1040 500p 745p [5083]
+| 177.5 ar Palestine {▲ #} | 1050p . . 535 [Dly] 1100 520p 805p [Dly]
+| 177.6 lv Palestine {▲} | 1110p . . 555 210p 1130 545p 810p 830
+| 188.1 Elkhart {▲} | 1125p . . 610 225p 1146 555p 825p 845
+| 194.4 Salmon | 1133p . . 619 233p 1155 605p 832p 855
+| 200.3 Grapeland {▲} | 1140p . . 630 243p 1205p 615p 840p 905
+| 207.6 Latexo {▲} | 1150p . . 641 253p 1215p 628p 847p 917
+| 213.0 Crockett {▲} | 1201 . . 650 305p 1230p 640p 855p 925
+| 227.0 Lovelady {▲} | 1218 . . 708 320p 1250p 658p 912p 943
+| 240.8 Trinity {▲} | 1235 . . 725 335p 115p 715p 930p 1000
+| 247.9 Riverside {▲} | ↓ . . 735 345p 125p 725p 940p 1010
+| 260.8 ar Huntsville {▲ #} | 105 . . 755 405p 145p 745p 1000p 1030
+| 260.8 lv Huntsville {▲} | 110 . . 805 415p 155p 755p 1010p 1040
+| 274.9 New Waverly | 130 . . 825 434p 215p 815p 1030p 1100
+| 283.1 Willis | 140 . . 838 445p 227p 825p 1042p 1113
+| 291.4 Conroe {▲} | 150 . . 850 500p 240p 835p 1055p 1125
+| 330.6 ar Houston {▲} | 245 . . 950 600p 340p 930p 1155p 1225p
+---
+| ar Galveston, Tex. (7) | 730 . . . 815p 430p 1100p 730 .
+
+[table 7252] Little Rock - Poplar Bluff - St. Louis
+at: 0.48 0.04 0.835 0.865
+reads: down
+cols: | 1506/1006 1504/1004 1010 1508/1008 1018 1502/1002 1016
+days: | Dly Dly Dly Dly Dly Dly Dly
+note 1506/1006,1504/1004,1010,1508/1008,1018,1502/1002,1016 = Run Numbers
+note 1502/1002 = x (also handles mail)
+[note] Beside Little Rock to Newport, sideways in a brace: For additional service see table 7247
+| 0.0 lv Little Rock, Ark. Bus Terminal {▲} | 715p 1230 . 730 . 1245p .
+| Union Station | 610p 1210 . 705 . 1220p .
+| 4.5 Rose City {▲} | f f . f . f .
+| 8.4 McAlmont | f f . f . f .
+| 14.8 Jacksonville {▲} | 742p 1253 . 755 . 110p .
+| 24.4 Cabot {▲} | 759p 106 . 811 . 126p .
+| 26.9 Austin | f f . f . f .
+| 29.7 Ward {▲} | 807p f . 819 . 134p .
+| 37.2 Beebe {▲} | 821p 125 . 832 . 147p .
+| 40.7 McRae {▲} | 828p f . 839 . 154p .
+| 43.4 Garner {▲} | 833p f . 844 . 159p .
+| 52.8 ar Searcy {▲} | 850p 150 . 900 . 215p .
+| 52.8 lv Searcy {▲} | 900p 150 . 905 . 220p .
+| 59.5 Judsonia {▲} | 912p 202 . 917 . 232p .
+| 64.9 ar Bald Knob {▲} | 920p 210 . 925 . 240p .
+| 64.9 lv Bald Knob {▲} | 920p 215 . 925 . 240p .
+| 69.9 Russell {▲} | f f . 933 . 248p .
+| 75.2 Bradford {▲} | f f . 943 . 258p .
+| 93.5 ar Newport {▲ #} | 1000p 255 . 1010 . 325p .
+---
+| 93.5 lv Newport {▲ #} | 1005p 300 . 1015 . 330p .
+| 99.7 Campbell | f f . f . f .
+| 104.7 Tuckerman {▲} | f f . 1031 . 348p .
+| 112.3 Swifton {▲} | f f . 1042 . 400p .
+| 117.7 Alicia {▲} | f f . 1050 . 410p .
+| 124.3 Minturn | f f . f . f .
+| 130.4 Hoxie {▲} | 1057p 352 . 1107 . 428p .
+| 131.9 ar Walnut Ridge {▲ #} | 1100p 355 . 1110 . 433p .
+| 131.9 lv Walnut Ridge {▲} | 1110p 400 . 1110 . 433p .
+| 146.3 Pocahontas {▲ #} | 1133p 421 . 1134 . 500p .
+| 146.3 Pocahontas {▲} | 1133p 421 . 1159 . 530p .
+| 157.9 Biggers {▲} | f f . f . f .
+| 161.7 Reyno {▲} | f f . 1222p . 553p .
+| 163.9 Datto | f f . f . f .
+| 173.7 Corning, Ark. {▲} | 1213 500 . 1240p . 610p .
+| 181.2 Moark Jct., Ark. | 1224 510 . 1252p . 621p .
+| 186.8 Neelyville Jct., Mo. {▲} | f f . f . f .
+| 191.3 Oakdale School | f f . f . f .
+| 200.3 Butler Co. Farm | f f . f . f .
+| 205.3 ar Poplar Bluff {▲ #} | 100 545 . 130p . 700p .
+---
+| 0 lv Poplar Bluff {▲} | 115 600 . 200p . 715p .
+| 14 Hendrickson Rd. (H.S.) | . . . . . . .
+| 22 Taskee Rd. (H.S. 2) | . . . . . . .
+| 32 Greenville {▲} | . . . . . . .
+= No service to points between Silva Jct. and Poplar Bluff a/c road construction. See Agt. Poplar Bluff for shuttle service to Greenville.
+| 38 Silvia Jct.)H.S. 1) | 321 806 . 406p . 921p .
+| 44 Lodi | 327 812 . 412p . 927p .
+| 49 Coldwater | 335 820 . 420p . 935p .
+| 59 Mississippi Station | 350 835 . 435p . 950p .
+| 70 Fredericktown {▲} | 405 850 1130 450p . 1005p .
+| 75 Mine La Motte | f f f f . f .
+| 89 ar Farmington {▲ #} | 430 920 1200p 520p . 1030p .
+| 89 lv Farmington {▲} | 430 935 1200p 540p 445p 1045p 730
+| Flat River Post House | 455 947 1212p 552p 457p 1057p 742
+| 97 Flat River {▲} | 457 950 1215p 555p 500p 1100p 745
+| 98 Desloge {▲} | 502 955 1220p 600p 505p 1105p 750
+| 103 Bonne Terre {▲} | 515 1010 1235p 615p 520p 1120p 805
+| 120 De Soto Rd. (H.S. 5) | f f f f f f f
+| 122 Summitt Park | f f f f f f f
+| 130 Crystal City Jct.; Festus Jct. {▲ one line of times} | 600 1055 120p 700p 605p 1205 850
+| 134 Herculaneum Rd. (H.S.½) | f f f f f f f
+| 136 Pevely Rd. (H.S. 1) {▲} | 610 1105 130p 710p 615p 1215 900
+| 140 Barnhart {▲} | 616 1111 136p 716p 621p 1221 906
+| 142 Imperial {▲} | 619 1114 139p 719p 624p 1224 909
+| 143 Montebello Rd. (H.S. 1) | f f f f f f f
+| 145 Beck | 624 1119 144p 724p 629p 1229 914
+| 147 Arnold | 627 1122 147p 727p 632p 1232 917
+| 149 Meramec River | 630 1125 150p 730p 635p 1235 920
+| 152 Mattese | f f f f f f f
+| 153 Mehlville | 637 1132 157p 737p 642p 1242 927
+| 157 Luxemburg | f f f f f f f
+| 158 ar Broadway Sta. (M.P.), 8000 South Broadway {▲} | 645 1140 205p 745p 650p 1250 935
+| 165 ar St. Louis, Mo. {▲ ✤} | 710 1210p 230p 810p 720p 115 1000
