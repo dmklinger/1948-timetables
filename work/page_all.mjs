@@ -1,0 +1,5 @@
+// which pages of trips are slow: each opened in the same process, those that take longest. DATA=dir node work/page_all.mjs [every nth]
+import fs from 'fs'; const D = process.env.DATA || 'docs/data', j = f => JSON.parse(fs.readFileSync(`${D}/${f}.json`, 'utf8')), { Network } = await import('../docs/network.js'), { Timetables } = await import('../docs/timetables.js');
+const n = new Network(j('places'), j('network'), j('runs')), T = new Timetables(n, j('sections')), N = +process.argv[2] || 97, out = []; n.find('x'); n.diagram(n.trips[0]);
+n.trips.forEach((v, i) => { if (i % N) return; const t = performance.now(); n.shown(v); n.wayOf(v); const w = T.wayBack(v), s = T.specific(v); T.returns(v); if (w?.trip && s) { n.shown(w.trip); T.unlike(v, w.trip); T.lines(v, w.trip); } n.tablesOf?.(v.runs[0]); out.push([performance.now() - t, n.address(v)]); });
+out.sort((a, b) => b[0] - a[0]); console.log(out.length, 'pages, mean', (out.reduce((s, o) => s + o[0], 0) / out.length).toFixed(1), 'ms'); for (const o of out.slice(0, 8)) console.log(Math.round(o[0]), o[1]);

@@ -62,7 +62,7 @@ export class Network {
     this.places = places.map(([name, state, count, lat, lon, pop = 0], id) => ({ id, name, state, count, lat, lon, pop, label: `${name}, ${state}` }));
     this.lats = Float64Array.from(this.places, p => p.lat ?? NaN); this.lons = Float64Array.from(this.places, p => p.lon ?? NaN); this.cos_ = this.lats.map(v => Math.cos(v / 2 * RAD)); this.sin_ = this.lats.map(v => Math.sin(v / 2 * RAD));      // the cosine of the mean of two latitudes, without working it out each time: miles() is called a billion times in a rebuild
     this.tables = raw.tables; this.ops = raw.ops; this.names = raw.names; if (runs) raw = { ...raw, nt: raw.nt.concat(runs.nt), no: raw.no.concat(runs.no), dy: raw.dy.concat(runs.dy), cf: raw.cf.concat(runs.cf), tb: raw.tb.concat(runs.tb) }; this.titles = raw.nm; this.titleOf = raw.nt; for (const x of runs?.nn || []) this.titleOf[x] = 0; this.unsaid = new Map(); this.no = raw.no.map((v, x) => String(v).startsWith('~') ? (this.unsaid.set(x, v), 0) : v); this.days = raw.dy; this.dayList = raw.days; this.conf = raw.cf; this.tableOf = raw.tb;
-    this.hung = new Map(); this.apart_ = new Set(runs?.o || []); for (const [x, y, to, days] of raw.tl || []) { (this.hung.get(y) || this.hung.set(y, []).get(y)).push({ x, to: !!to, days }); this.apart_.add(x); }      // connections printed above or below a bus in its column: lines of their own, not part of its way
+    this.crowd = runs?.crowd; this.hung = new Map(); this.apart_ = new Set(runs?.o || []); for (const [x, y, to, days] of raw.tl || []) { (this.hung.get(y) || this.hung.set(y, []).get(y)).push({ x, to: !!to, days }); this.apart_.add(x); }      // connections printed above or below a bus in its column: lines of their own, not part of its way
     this.made = new Map(raw.made || []); this.shifted = new Map(); for (const [t, ...s] of raw.moved || []) (this.shifted.get(t) || this.shifted.set(t, []).get(t)).push(s); this.wrong = raw.wrong || []; this.meets = raw.bus || []; this.crossings = new Map(); for (const [a, b, kind, firms, not, most = DAY] of raw.x || []) for (const k of [`${a},${b}`, `${b},${a}`]) (this.crossings.get(k) || this.crossings.set(k, []).get(k)).push({ kind, firms: new Set(firms), not: !!not, most });
     const n0 = raw.n.length, m0 = raw.p.length, n = n0 + (runs ? runs.c.length : 0), m = m0 + (runs ? runs.c.reduce((k, l) => k + l.length, 0) : 0);
     this.start = new Int32Array(n + 1); this.P = new Int32Array(m); this.P.set(raw.p); this.T = new Int32Array(m); this.F = new Uint16Array(m); this.tripOf = new Int32Array(m); this.board = new Uint8Array(m);
@@ -401,8 +401,22 @@ export class Network {
   }
   /** The name of the station at a printed line, '' where the table gives none, or says only that it is one near some town. */
   stationOf(c) { const s = this.stn[c] < 0 ? '' : this.stations[this.stn[c]]; return /^(station|bus stop)( near |$)/.test(s) ? '' : s; }
-  /** The stations of a stop of a drawing in the order in which the train is there, mostly one: [{ c, arr, dep }], null where it only leaves or only arrives. The Daylight leaves Central Station at 11:00 and 63rd Street at 11:10. */
+  /**
+   * The stations of a stop of a drawing in the order in which the train is there, mostly one: [{ c, arr, dep }], null where it only leaves or only arrives. The Daylight leaves Central Station at 11:00 and 63rd Street at 11:10. With those between the first
+   * and the last: the coach of the Erie is at Rockefeller Center at 8:30, at 41st Street at 8:35 and at 34th Street at 8:37.
+   */
   halts(q) {
+    if (q.lane?.coach && q.p >= 0) {      // the coach on the page of its train: all the corners at which it stops in the town
+      let a = q.c, b = q.c; const x = this.tripOf[q.c], had = new Set([this.stationOf(q.c)]); while (a > this.start[x] && this.P[a - 1] === q.p) a--; while (b + 1 < this.start[x + 1] && this.P[b + 1] === q.p) b++; const l = [];
+      for (let c = a; c <= b; c++) { const name = this.stationOf(c), t = q.arr + (c < q.c ? -mod(this.T[q.c] - this.T[c]) : mod(this.T[c] - this.T[q.c])); if (c === q.c) l.push({ c, arr: q.arr, dep: q.dep }); else if (name && !had.has(name)) { had.add(name); l.push({ c, arr: t, dep: t }); } }
+      return l;
+    }
+    const l = this.twoHalts(q), [a, b] = l; if (!b || this.tripOf[a.c] !== this.tripOf[b.c] || b.c - a.c < 2) return l; const from = a.arr ?? a.dep, to = b.dep ?? b.arr, had = new Set([a, b].map(o => this.stationOf(o.c))), more = []; let was = from;
+    for (let c = a.c + 1; c < b.c; c++) { const name = this.stationOf(c), t = from + mod(this.T[c] - this.T[a.c]); if (!name || had.has(name) || this.P[c] !== q.p || t < was || t > to) continue; had.add(name); more.push({ c, arr: t, dep: t }); was = t; }
+    return [a, ...more, b];
+  }
+  /** The first and the last of them. */
+  twoHalts(q) {
     const own = { c: q.c, arr: q.arr, dep: q.dep }, name = c => this.stationOf(c); if (q.also !== undefined) { if (!name(q.also) || name(q.also) === name(q.c)) return [own]; const by = mod(this.T[q.also] - q.dep + DAY / 2) - DAY / 2, o = { c: q.also, arr: q.dep + by, dep: q.dep + by }; return by < 0 ? [o, own] : [own, o]; }
     const z = q.dep > q.arr ? this.leaving(q) : q.c; return z !== q.c && name(z) && name(q.c) && name(z) !== name(q.c) ? [{ ...own, dep: null }, { c: z, arr: null, dep: q.dep }] : [own];
   }

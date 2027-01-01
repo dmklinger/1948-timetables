@@ -1,0 +1,7 @@
+// how long the page of a trip calculates: node --cpu-prof work/page_time.mjs <address> ; DATA=dir
+import fs from 'fs'; const D = process.env.DATA || 'docs/data', j = f => JSON.parse(fs.readFileSync(`${D}/${f}.json`, 'utf8')); const { Network } = await import('../docs/network.js'), { Timetables } = await import('../docs/timetables.js');
+let t = performance.now(); const lap = w => { const u = performance.now(); console.log(w.padEnd(22), Math.round(u - t), 'ms'); t = u; };
+const [p, n_, r, s] = ['places', 'network', 'runs', 'sections'].map(j); lap('read'); const n = new Network(p, n_, r); lap('Network'); const T = new Timetables(n, s); lap('Timetables');
+for (const a of process.argv.slice(2)) { const v = n.trips.find(v => n.address(v) === a); lap('address ' + a.slice(0, 12)); if (!v) { console.log('no', a); continue; }
+  n.diagram(v); lap('diagram'); n.shown(v); lap('shown'); n.alone(v); lap('alone'); n.returnOf?.(v); lap('returnOf'); n.wayOf(v); lap('wayOf'); n.numbersOf(v); lap('numbersOf'); n.ownerOf(v); n.branches?.(v); lap('branches'); }
+for (const a of process.argv.slice(2)) { const v = n.trips.find(v => n.address(v) === a); if (!v) continue; console.log('--', a); t = performance.now(); const w = T.wayBack(v); lap('wayBack'); T.specific(v); lap('specific'); T.returns(v); lap('returns'); T.checked(v); lap('checked'); if (w?.trip) { T.unlike(v, w.trip); lap('unlike'); T.lines(v, w.trip); lap('lines'); n.shown(w.trip); lap('shown back'); } }

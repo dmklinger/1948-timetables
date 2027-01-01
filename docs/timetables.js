@@ -25,6 +25,11 @@ export const MANY = { train: 'trains', bus: 'buses', boat: 'boats', plane: 'plan
 /** Does one of these trains stand five minutes or more at station k? Then both of its times are given there. */
 const waits = (trips, k) => trips.some(t => t.cells[k] && t.cells[k].dep - t.cells[k].arr >= 5);
 
+/** The trips without a name that have more than a few beside them: of the same company, by train or by bus, between the same two towns. The build writes them down (tools/share_runs.mjs), for it takes a drawing of every trip to know: four seconds, each time a page was opened. */
+export function crowded(net) {
+  const groups = new Map(); for (const v of net.trips) if (!v.title) { const l = net.mine(v)[0]?.nodes; if (!l?.length) continue; const k = `${net.modeOf(v.runs[0])}|${net.ownerOf(v)}|${l[0].p}|${l.at(-1).p}`; (groups.get(k) || groups.set(k, []).get(k)).push(v.id); }
+  return [...groups.values()].filter(l => l.length > FEW).flat().sort((a, b) => a - b);
+}
 export class Timetables {
   /** net: Network; data: sections.json, { sections: [[company, train?, places, services, trains each way on any day, a weekday, a Saturday, a Sunday], inner: a part of a longer one, for the trains that turn back there], colours: [[company, colour]], shorts: [the short name of every company], called: { company: [other names it goes by] }, via: { section: [the towns by which it is known from others with the same two ends] }, checked: { address: what the scan shows } } */
   constructor(net, data) {
@@ -190,9 +195,8 @@ export class Timetables {
    * Is the return of a train or bus one of its own? That of one with a name is, and of one that has few beside it, or whose number is the next one: No. 155 and No. 156. In a big group of the same company between the same towns any other would do as well, and the timetable shows how often they go.
    */
   specific(v) {
-    const { net } = this, w = net.returnOf(v); if (!w || v.title || w.title) return !!w; const ends = v => { const l = net.mine(v)[0].nodes; return `${net.modeOf(v.runs[0])}|${net.ownerOf(v)}|${l[0].p}|${l.at(-1).p}`; };
-    if (!this.groups) { this.groups = new Map(); for (const o of net.trips) if (!o.title && net.mine(o)[0]?.nodes.length) { const k = ends(o); this.groups.set(k, (this.groups.get(k) || 0) + 1); } }
-    return Math.max(this.groups.get(ends(v)) || 0, this.groups.get(ends(w)) || 0) <= FEW || w.turn === v.id && net.miles(...net.mine(v)[0].nodes.filter((_, i, l) => !i || i === l.length - 1).map(q => q.p)) > FAR && Math.abs(parseInt(net.numberOf(v)) - parseInt(net.numberOf(w))) === 1;
+    const { net } = this, w = net.returnOf(v); if (!w || v.title || w.title) return !!w; this.crowd ??= new Set(net.crowd || crowded(net));
+    return !this.crowd.has(v.id) && !this.crowd.has(w.id) || w.turn === v.id && net.miles(...net.mine(v)[0].nodes.filter((_, i, l) => !i || i === l.length - 1).map(q => q.p)) > FAR && Math.abs(parseInt(net.numberOf(v)) - parseInt(net.numberOf(w))) === 1;
   }
   /** Where a train and its return go by different lines: [the towns of the one, those of the other], the biggest one or two of each, in the order of the ride. null: they go the same way, or one has no town that would tell. */
   lines(v, w) {

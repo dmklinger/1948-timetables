@@ -1,0 +1,5 @@
+// what the stops between the first and the last in a city add on the pages of trips: DATA=dir node work/halts_diff.mjs
+import fs from 'fs'; const D = process.env.DATA || 'docs/data', j = f => JSON.parse(fs.readFileSync(`${D}/${f}.json`, 'utf8')), { Network } = await import('../docs/network.js'), n = new Network(j('places'), j('network'), j('runs')), by = new Map(); let k = 0;
+const ck = t => { const m = ((t % 1440) + 1440) % 1440; return `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`; };
+for (const v of n.trips) for (const q of n.diagram(v).nodes) { if (q.p < 0) continue; const l = n.halts(q); if (l.length < 3) continue; k++; const w = `${n.isTrain(v.runs[0]) ? 'rail' : 'bus '} ${n.places[q.p].label}: ${l.map(h => n.stationOf(h.c)).join(' > ')}`; const o = by.get(w) || by.set(w, { n: 0, e: '' }).get(w); o.n++; o.e ||= `${n.address(v)} ${l.map(h => ck(h.dep ?? h.arr)).join(' ')}`; }
+console.log(k, 'stops,', by.size, 'kinds'); for (const [w, o] of [...by].sort((a, b) => b[1].n - a[1].n).slice(0, 40)) console.log(o.n, w, '|', o.e);
