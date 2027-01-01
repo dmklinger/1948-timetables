@@ -1,0 +1,99 @@
+format: 2
+page: bus_0752
+printed: 748
+kind: timetable, fares
+company: National Trailways Bus System - Dixie Trailways
+text: 9 Daily Schedules between Dallas - Paris - Texarkana
+text: Connecting Service to Brownsville - Corpus-Christi - San Antonio - Houston and Hot Springs, Little Rock - Memphis
+
+[signs]
+h = Connections made at San Antonio. (explained on page 749)
+c = Connection made at Continental depot at Houston. (explained on page 749)
+g = Connection made at Greyhound depot at Houston. (explained on page 749)
+s = Daily except Sunday. (explained on page 749)
+⊕ = Does not go by E. T. S. T. C. (explained on page 749)
+(1) = Union Bus Lines. (explained on page 749)
+(3) = Continental Trailways. (explained on page 749)
+(4) = Texas Bus Lines. (explained on page 749)
+(5) = Missouri Pacific Trailways. (explained on page 749)
+f = ? not explained
+▲ = ? not explained
+Dly = Daily
+ExS = Daily except Sunday
+
+[note] All Times Shown Are Standard Time.
+[skipped] two columns without run number and without times (ExS PM and Dly PM on the right side) and one on the left; emblem of Trailways
+
+[table 6952] Dallas - Greenville - Commerce - Paris - Clarksville - Texarkana - Hot Springs
+at: 0.12 0.515 0.815 0.97
+date: 5-25-48
+cols: 119 115 113 147 111 109 107 105 103 121 101 | 100 102 104 106 108 110 112 114 116 118
+days: Dly Dly ExS ExS Dly Dly Dly Dly Dly Dly Dly | Dly ExS Dly Dly Dly Dly Dly Dly Dly Dly
+note 147 = Daily except Sunday (printed sideways in the column below Rockwall)
+530 h1000p . . h1000p . h530p h130p . 1030 h800 | lv Brownsville, Tex. (1) (3) ar | h1250 1250 h440 . h840 . h140p . h140p 1000p
+845 ↓ . . ↓ . ↓ 545p . 300p 1245p | Corpus Christi (3) | 914p 914p 1144p . ↑ . ↑ . 1202p 318p
+120p 945 . . 615 . 230 1000p . 745p 445p | San Antonio (3) | 350p 515p 740p . 1120p 145 450 . 710 1105
+358p 1225p . . ↓ . 505 1240 . 1025p 723p | Austin (3) | ↑ 240p 505p . 840p 1112p 218 . 433 828
+1025p 705p . . 345p . 1145 645 . 423 125 | ar Dallas (3) lv | 630 800 1030 . 200p 500p 800p . 1030p 200
+---
+. . . . . 730p 300p 1245p 1230p 645 500 | lv Brownsville (5) ar | 1235 . 745 745 . 1115 530p . 640p 825p
+800 630 . . . 1230 1015p 720p 530p 330p 1040 | Corpus Christi (3) ar | 550p . 1140p 110 . 527 758 . 1135 112p
+340p 1250p . . 950 740 550 145 1230 1000p 610p | Houston (3) ar | 1059 . 440p 634p 833p 1122p 155 . 410 658
+1015p 710p . . 440p 224p 1206p 800 645 400 1230 | ar Dallas (3) lv | 445 . 1000 1150 200p 500p 740p . 1000p 1250
+---
+g200p c1100 . . g800 g545 . 1145p c1015p c730p g415p | lv Galveston (4) ar | c1245p . c605p c915p c1100p c130 . . c730 c945
+340p 1250p . . 950 740 550 145 1230 1000p 610p | lv Houston (3) ar | 1059 . 440p 634p 833p 1122p 155 . 410 658
+1015p 710p . . 440p 224p 1206p 800 645 400 1230 | ar Dallas (3) lv | 445 . 940 1150 200p 500p 740p . 1000p 1250
+---
+254p 254p 1250p . 956 . 800 . . 1208 700p | lv Brownwood (3) ar | 1119 . 225p 619p . 918p 1210 . 411 .
+930p 630p 430p . 130p . 1130 . . 330 1030p | Ft. Worth (3) ar | 745 . 1045 245p . 535p 845p . 1245 .
+1045p 735p 535p . 235p . 1245p . . 435 1145p | ar Dallas, Tex. (3) lv | 630 . 1030 130p . 430p 730p . 1130p .
+= Run Numbers
+1100p 800p 610p 515p 500p 245p 1245p 930 715 545 245 | lv Dallas, Texas {▲} ar | 355 s720 920 1150 150p 405p 630p 810p 955p 1235
+1125p 825p 635p 540p 525p 310p 110p 955 740 610 310 | Reinhardt | 336 650 855 1125 125p 340p 605p 745p 935p 1214
+1135p 838p 648p 553p 538p 323p 123p 1008 753 620 320 | Garland {▲} | 324 635 842 1112 112p 327p 552p 732p 922p 1201
+f 845p 655p 600p 545p 330p 130p 1015 800 625 f | Rowlett {▲} | 315 625 835 1105 105p 320p 545p 725p 915p 1154p
+f 848p 658p 603p 548p 333p 133p 1018 803 628 f | Dalrock | 312 618 832 1102 102p 317p 542p 722p 912p 1151p
+1150p 854p 702p 610p 554p 339p 139p 1024 809 634 334 | Rockwall {▲} | 306 s610 826 1056 1256p 311p 536p 716p 906p 1145p
+1157p 901p 709p . 601p 346p 146p 1031 816 641 341 | Fate {▲} | 258 559 819 1049 1249p 304p 529p 709p 859p 1138p
+1205 907p 715p . 607p 352p 152p 1037 822 647 347 | Royce City {▲} | 252 550 813 1043 1243p 258p 523p 703p 853p 1132p
+f 911p 718p . 611p 356p 156p 1041 825 650 f | Burrows | 248 545 809 1039 1239p 254p 519p 659p 849p 1128p
+1218 920p 726p . 620p 405p 205p 1050 835 700 400 | Caddo Mills {▲} | 240 535 800 1030 1230p 245p 510p 650p 840p 1119p
+1233 935p 735p . 635p 420p 220p 1105 850 715 415 | ar Greenville {▲} lv | 225 s520 745 1015 1215p 230p 455p 635p 825p 1105p
+---
+1240 945p . . 645p 430p 230p 1115 905 720 420 | lv Greenville {▲} ar | 221 . 738 1013 1203p 220p 448p 628p 820p 1057p
+f f . . f f f f f f f | Neyland | f . f f f f f f f f
+⊕ ⊕ . . ⊕ 458p 258p 1143 933 745 ⊕ | E. T. S. T. C. {▲} | ⊕ . 710 945 1135 155p 423p 600p ⊕ ⊕
+108 1012p . . 715p 503p 303p 1148 938 750 445 | ar Commerce {▲} lv | 156 . 705 940 1130 150p 418p 555p 752p 1030p
+---
+110 1015p . . 720p 505p 305p 1150 940 750 445 | lv Commerce {▲} ar | 156 . 700 935 1125 145p 418p 549p 749p 1026p
+f 1033p . . 739p 524p 324p 1209p 959 807 503 | Klondike Jct. | 141 . 643 916 1106 129p 400p 530p 730p 1028p
+135 1041p . . 748p 533p 333p 1218p 1008 816 512 | Cooper {▲} | 133 . 635 907 1057 120p 351p 521p 721p 959p
+f 1051p . . 758p 543p 343p 1228p 1018 826 521 | Enloe Junction | 124 . f 857 1047 112p 342p 512p 712p 950p
+f 1053p . . 800p 545p 345p 1230p 1020 827 522 | Lake Creek Junction | 123 . 624 855 1045 110p 340p 510p 710p 949p
+210 1115p . . 825p 610p 410p 1255p 1045 850 540 | ar Paris, Texas {▲} lv | 100 . 600 830 1020 1245p 315p 445p 645p 925p
+[note] MISPRINT? No. 118 at Klondike Jct.: printed 10 28 PM, surely 10 08 PM (between Cooper 9 59 PM and Commerce 10 26 PM).
+
+[fares] Table 6952, Tariff: eight columns of one-way fares (OW fare), each counted from the town where it shows .00
+station | OW fare 1 | OW fare 2 | OW fare 3 | OW fare 4 | OW fare 5 | OW fare 6 | OW fare 7 | OW fare 8
+Dallas, Texas | .00 | 1.10 | 2.25 | 3.60 | 6.10 | 2.85 | 4.80 | 4.05
+Reinhardt | .20 | .95 | 2.10 | 3.45 | 6.05 | 2.70 | 4.65 | 3.90
+Garland | .30 | .80 | 1.95 | 3.30 | 5.90 | 2.55 | 4.50 | 3.75
+Rowlett | .40 | .70 | 1.85 | 3.20 | 5.80 | 2.45 | 4.40 | 3.65
+Dalrock | .50 | .60 | 1.75 | 3.10 | 5.70 | 2.35 | 4.30 | 3.55
+Rockwall | .55 | .55 | 1.70 | 3.05 | 5.65 | 2.30 | 4.25 | 3.50
+Fate | .65 | .45 | 1.60 | 2.95 | 5.55 | 2.20 | 4.15 | 3.40
+Royce City | .75 | .35 | 1.50 | 2.85 | 5.45 | 2.10 | 4.05 | 3.30
+Burrows | .80 | .30 | 1.45 | 2.80 | 5.40 | 2.05 | 4.00 | 3.25
+Caddo Mills | .90 | .20 | 1.35 | 2.70 | 5.30 | 1.95 | 3.90 | 3.15
+Greenville (ar) | 1.10 | .00 | 1.15 | 2.50 | 5.10 | 1.75 | 3.70 | 2.95
+Greenville (lv) | 1.10 | .00 | 1.15 | 2.50 | 5.10 | 1.75 | 3.70 | 2.95
+Neyland | 1.30 | .20 | .95 | 2.50 | 5.10 | 1.55 | 3.70 | 2.95
+E. T. S. T. C. | 1.40 | .30 | .85 | 2.50 | 5.10 | 1.45 | 3.70 | 2.95
+Commerce (ar) | 1.40 | .30 | .85 | 2.50 | 5.10 | 1.45 | 3.70 | 2.95
+Commerce (lv) | 1.40 | .30 | .85 | 2.50 | 5.10 | 1.45 | 3.70 | 2.95
+Klondike Jct. | 1.60 | .50 | .65 | 2.40 | 5.00 | 1.25 | 3.60 | 2.85
+Cooper | 1.70 | .60 | .55 | 2.30 | 4.90 | 1.15 | 3.50 | 2.75
+Enloe Junction | 1.95 | .85 | .35 | 2.10 | 4.70 | .95 | 3.50 | 2.55
+Lake Creek Junction | 1.95 | .85 | .35 | 2.10 | 4.70 | .95 | 3.50 | 2.55
+Paris, Texas | 2.25 | 1.15 | .00 | 1.75 | 4.35 | .60 | 2.95 | 2.20
