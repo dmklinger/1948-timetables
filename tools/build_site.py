@@ -455,7 +455,7 @@ def samestation(cities):
     return out
 SEEN=Counter()
 COACH=re.compile(r'(?i)^\W*(grand be|new buf|union p|lakes|sawy|bridgm|steven|st\W*\s*jos|[br]?[eo]nton)')
-INSIDE={('Englewood','IL'):('Chicago','IL'),('North Philadelphia','PA'):('Philadelphia','PA')}      # a stop of the trains inside a city, not a town beside it
+INSIDE={('Englewood','IL'):('Chicago','IL'),('North Philadelphia','PA'):('Philadelphia','PA'),('Wayne Junction','PA'):('Philadelphia','PA'),('Kemper St. Sta.','VA'):('Lynchburg','VA'),('Main St. Sta.','VA'):('Richmond','VA'),('Hotels Taft and Victoria','NY'):('New York','NY'),('Seventh Street Station','DC'):('Washington','DC')}      # a stop of the trains inside a city, not a town beside it
 CITYSTOPS=[(r'(?i)randol','Randolph Street'),(r'(?i)van ?bur','Van Buren Street'),(r'(?i)roose?v','Roosevelt Road'),(r'(?i)hyde ?p','Hyde Park – 53rd Street'),(r'(?i)woodl','63rd Street – Woodlawn'),(r'(?i)kensin','Kensington')]
 def shore(page):
     """The South Shore Line prints its motor coaches, Michigan City to Benton Harbor, in the middle of the columns of its trains, and a rule between the stops in Chicago and the rest: the train is one run, the coach another."""
@@ -1253,7 +1253,7 @@ def main():
     for x in keep:
         for c in x['q']:
             if not isinstance(c[1],tuple): continue
-            n_=PL[pid[kk(c[1])]][0]; m_=re.fullmatch(r'(.+) \((Chicago)\)',n_); to=INSIDE.get((n_,c[1][1])) or m_ and (m_[2],c[1][1])
+            n_=PL[pid[kk(c[1])]][0]; m_=re.fullmatch(r'(.+) \((Chicago|Richmond|Montreal|Toronto|Kansas City|Dallas|Jersey City|Elizabeth)\)',n_); to=INSIDE.get((n_,c[1][1])) or m_ and (m_[2],c[1][1])
             if to in towns_: PL[pid[kk(c[1])]][2]-=1; c[1]=towns_[to]; PL[pid[kk(c[1])]][2]+=1; c[3]=(m_[1] if m_ else n_,0)
     cities={}
     for x in keep:

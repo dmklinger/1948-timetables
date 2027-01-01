@@ -1,0 +1,3 @@
+// what speaks for each company between two towns: node work/claims.mjs "West Palm Beach, FL|Lake Worth, FL"
+import fs from 'fs'; const root = new URL('../', import.meta.url), D = f => JSON.parse(fs.readFileSync(new URL(`${process.env.DATA || 'docs/data'}/${f}.json`, root), 'utf8')), { Joiner } = await import(new URL('tools/joining.mjs', root)); const n = new Joiner(D('places'), D('network'));
+for (const a of process.argv.slice(2)) { const [p, q] = a.split('|').map(l => n.places.findIndex(o => o.label === l)); const s = m => [...m || []].map(([o, k]) => `${o.slice(0, 22)} ${(+k).toFixed(1)}`).join(', '); console.log('##', a, n.miles(p, q)?.toFixed(0), 'mi\n  owners', [...n.owners(p, q)].join(', '), '\n  served', s(n.served(p, true)), ' | ', s(n.served(q, true))); }

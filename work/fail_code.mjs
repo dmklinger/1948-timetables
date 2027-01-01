@@ -1,0 +1,4 @@
+// the code of the checks that fail: node work/fail_code.mjs work/fails_t32.txt [from] [to]
+import fs from 'fs'; const C = fs.readFileSync('D:/timetables/tools/check.mjs', 'utf8').split('\n'), F = fs.readFileSync(process.argv[2], 'utf8').split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('reported:')), seen = new Set(); let out = [];
+for (const f of F) { let k = -1; for (const len of [60, 40, 28, 18]) { k = C.findIndex(l => l.includes('ok(') && l.replace(/\\'/g, "'").includes(f.slice(0, len))); if (k >= 0) break; } if (k < 0) { const p = f.split(':')[0]; k = C.findIndex(l => l.includes(p + ':')); } if (k < 0) { out.push(`?? ${f.slice(0, 150)}`); continue; } if (seen.has(k)) { out.push(`   same ${k + 1}: ${f.slice(0, 110)}`); continue; } seen.add(k); out.push(`${k + 1}: ${C[k].trim()}`); }
+console.log(out.slice(+process.argv[3] || 0, +process.argv[4] || 999).join('\n'));

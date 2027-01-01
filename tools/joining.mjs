@@ -183,7 +183,7 @@ export class Joiner extends Network {
     // a train does not leave a company for another one and come back to it where the first has a line all the way: of two that take turns the one stays that is the likelier over the whole of it
     if (train) for (let k = 0; k < 40; k++) {
       let best = null; const worth = (o, i, j) => { let s = 0; for (let z = i; z < j; z++) s += hops[z].get(o) || 0; return s; };
-      for (let i = 1; i < own.length; i++) { if (own[i] === own[i - 1]) continue; const o = own[i - 1], j = own.indexOf(o, i); if (j < 0) continue; let can = true, loss = -worth(o, i, j); for (let z = i; z < j; z++) { can &&= hops[z].able.has(o); loss += hops[z].get(own[z]) || 0; } if (can && (!best || loss < best.loss)) best = { i, j, o, loss }; }
+      for (let i = 1; i < own.length; i++) { if (own[i] === own[i - 1]) continue; const o = own[i - 1], j = own.indexOf(o, i); if (j < 0) continue; let can = true, loss = -worth(o, i, j); const short = v.slice(i, j + 1).reduce((m, q, z, l) => m + (z && this.miles(l[z - 1].p, q.p) || 0), 0) < 80; for (let z = i; z < j; z++) { can &&= hops[z].able.has(o) || short && hops[z].get(o) > 0; loss += hops[z].get(own[z]) || 0; } if (can && (!best || loss < best.loss)) best = { i, j, o, loss }; }
       if (!best) break; own.fill(best.o, best.i, best.j);
     }
     // a few miles at an end where two companies run side by side belong to the one that goes on: Miami, Hollywood, Fort Lauderdale, then the Seaboard inland. So does the way into a city over the tracks of another one: St. Louis, Tower Grove, then the Frisco
