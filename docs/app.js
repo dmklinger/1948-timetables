@@ -1,6 +1,7 @@
 // The frame of the site: the search form, the address in the browser, and which page it stands for. The pages are in files of their own; what they share is in ui.js.
-import { $, esc, href, placesReady, ready, bySlug, net, tables, callName, lineName, fullName, hideTip } from './ui.js?v=54dc5309';
+import { $, esc, href, placesReady, headReady, ready, townBoard, bySlug, net, tables, callName, lineName, fullName, hideTip } from './ui.js?v=54dc5309';
 import { field, match, stationsOf } from './search.js?v=54dc5309';
+import { word } from './network.js?v=54dc5309';
 import { boardPage } from './board.js?v=54dc5309';
 import { routesPage } from './routes.js?v=54dc5309';
 import { tripPage } from './trip.js?v=54dc5309';
@@ -20,14 +21,14 @@ document.addEventListener('click', e => {
 
 /* ---------- the form ---------- */
 $('#search').addEventListener('submit', async e => {
-  e.preventDefault(); const err = $('#form-error'), no = (text, field) => { err.textContent = text; $(field).focus(); }; try { await placesReady; } catch { err.textContent = LATE; return; }
+  e.preventDefault(); const err = $('#form-error'), no = (text, field) => { err.textContent = text; $(field).focus(); }; try { await placesReady(); if (/\S/.test($('#from').value) && !from.resolve()) await ready(); } catch { err.textContent = LATE; return; }
   const a = from.resolve(), b = to.resolve(), said = f => $(f).value.trim(); err.textContent = '';
   if (!a) return no(said('#from') ? `Nothing matches “${said('#from')}”.` : 'Enter a town, train or bus, timetable, or operator.', '#from');
   if (a.go) return go(a.go); if (!b && said('#to')) return no(`No place matches “${said('#to')}”.`, '#to'); if (b && a.id === b.id) return no('The place and the destination are the same.', '#to');
   go(href({ from: a.slug, station: a.sslug, to: b?.slug, tostation: b?.sslug }));
 });
 $('#swap').addEventListener('click', async () => {
-  try { await placesReady; } catch { return; } const a = from.resolve(), b = to.resolve(), q = new URLSearchParams(location.search); if (a?.go) return; from.set(b || null); to.set(a || null); $('#form-error').textContent = '';
+  try { await placesReady(); } catch { return; } const a = from.resolve(), b = to.resolve(), q = new URLSearchParams(location.search); if (a?.go) return; from.set(b || null); to.set(a || null); $('#form-error').textContent = '';
   if (a && b) { q.set('from', b.slug); q.set('to', a.slug); for (const [k, v] of [['station', b.sslug], ['tostation', a.sslug]]) if (v) q.set(k, v); else q.delete(k); q.delete('after'); go('?' + q); } else (b ? $('#to') : $('#from')).focus();
 });
 
@@ -46,12 +47,18 @@ async function places(o, out) {
   const a = placeOf(o.from), b = placeOf(o.to), halt = (p, slug) => p && slug && stationsOf().find(h => h.id === p.id && h.sslug === slug) || null, sa = halt(a, o.station), sb = halt(b, o.tostation); from.set(sa || a); to.set(sb || b);
   if (!a || o.to && !b) { out.innerHTML = `<p class="msg">There is no place called “${esc((!a ? o.from : o.to).replace(/-/g, ' '))}” in the timetables. Search for another above.</p>`; return; }
   const key = location.search; out.innerHTML = `<p class="msg">${b ? 'Searching for routes…' : 'Loading departures…'}</p>`; await new Promise(r => setTimeout(r)); if (key !== location.search) return;      // never leave the last search on screen
-  if (b) routesPage(a, b, { ...o, from: sa, to: sb }); else boardPage(a, { ...o, halt: sa });
+  if (b) routesPage(a, b, { ...o, from: sa, to: sb }); else { const t = await townBoard(a.slug); if (key === location.search) boardPage(t || { ...a, rows: [], ways: [] }, o); }
+}
+/** The departures of a town by its address alone, from its own small file; false where no town with departures has that address. */
+async function departures(o) {
+  const key = location.search, board = await townBoard(o.from); if (key !== location.search) return true; if (!board) return false;
+  boardPage(board, o); const halt = o.station && o.station !== 'none' && board.rows.find(r => word(r.halt) === o.station)?.halt; from.set({ ...board, label: halt ? `${halt}, ${board.label}` : board.label, sslug: halt ? o.station : undefined }); to.set(null); return true;
 }
 async function show() {
   const o = Object.fromEntries(new URLSearchParams(location.search)), out = $('#results'), kind = Object.keys(PAGES).find(k => o[k]), key = location.search, broken = '<p class="msg">Something went wrong with this page, which is a fault in this site. Search for something else above.</p>'; hideTip();
   document.body.classList.toggle('start', !kind && !o.from); if (!kind && !o.from) { out.innerHTML = ''; from.set(null); to.set(null); document.title = '1948 Timetables'; return; }
-  if (!net) out.innerHTML = `<p class="msg">Loading${kind === 'about' ? '' : ' timetables'}…</p>`; try { if (kind !== 'about') await ready; } catch { out.innerHTML = `<p class="msg">${LATE}</p>`; return; } if (key !== location.search) return;
+  const small = kind === 'about' || !kind && !o.to; if (!net) out.innerHTML = `<p class="msg">Loading${kind === 'about' ? '' : small ? ' departures' : ' timetables'}…</p>`;
+  try { if (small && !kind && await departures(o)) return; if (kind !== 'about') await ready(); } catch { out.innerHTML = `<p class="msg">${LATE}</p>`; return; } if (key !== location.search) return;
   try {
     if (!kind) { await places(o, out); return; } const said = await PAGES[kind](o[kind], o); if (key !== location.search) return; if (typeof said === 'string') out.innerHTML = `<p class="msg">${said}</p>`; from.set(said?.label ? said : null); to.set(null);
   } catch (e) { console.error(e); out.innerHTML = broken; }

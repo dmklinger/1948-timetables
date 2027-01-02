@@ -2,21 +2,30 @@
 // A page has no version of its own of any of these. What is true of the trains themselves is in network.js and timetables.js.
 import { Network, COMPASS, DAY, mod, word, FLAG, UNSURE, MEAL, BREAK, GUESS, BOARD, LEAVE } from './network.js?v=54dc5309';
 import { Timetables, DAYS, MANY } from './timetables.js?v=54dc5309';
+import { Companies } from './companies.js?v=54dc5309';
+import { shelf, filled, SHELVES } from './rows.js?v=54dc5309';
 
 export const $ = s => document.querySelector(s);
 export const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 /* ---------- data ---------- */
-export let places = [], net = null, tables = null, joins = {};      // joins: name of a train -> [[way, name of the train it connects with, place]]
+export let places = [], net = null, tables = null, who = null, joins = {};      // joins: name of a train -> [[way, name of the train it connects with, place]]
 export const bySlug = new Map();
 const edition = new URL(import.meta.url).search;      // '?v=…', set by tools/stamp.mjs, so that a browser never mixes files of two editions
 const json = async f => { const r = await fetch(`data/${f}.json${edition}`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json(); };
-export const placesReady = json('places').then(raw => {
+const once = f => { let p = null; return () => p ??= f().catch(e => { p = null; throw e; }); };      // asked for by the first page that needs it; what failed is asked for again
+/** The companies, and which towns have a file of their own: every page needs these. */
+export const headReady = once(() => json('head').then(h => { who = new Companies(h.ops, h); who.large = new Set(h.large); }));
+/** The names of all towns. */
+export const placesReady = once(() => json('places').then(raw => {
   places = raw.map(([name, state, count, lat], id) => ({ id, name, state, count, known: lat !== undefined, label: `${name}, ${state}`, slug: word(`${name} ${state}`) }));
   for (const p of places) if (!bySlug.has(p.slug)) bySlug.set(p.slug, p); return raw;
-});
-export const ready = Promise.all([placesReady, ...['network', 'runs', 'sections', 'connections'].map(json)]).then(([p, n, r, s, c]) => { net = new Network(p, n, r); tables = new Timetables(net, s); joins = c; });
-ready.catch(() => {});      // reported by the page that waits for it
+}));
+/** All trains and timetables: 5 MB. What only shows the departures of a town does without. */
+export const ready = once(() => Promise.all([placesReady(), headReady(), ...['network', 'runs', 'sections', 'connections'].map(json)]).then(([p, , n, r, s, c]) => { net = new Network(p, n, r); tables = new Timetables(net, s); joins = c; }));
+/** The departures of a town by its address (rows.js); null where nothing leaves there, or the address is of no town. */
+export const townBoard = async slug => { await headReady(); const own = who.large.has(slug), f = await json(`towns/${own ? slug : shelf(slug, SHELVES)}`), b = own ? f : f[slug]; return b ? filled(b) : null; };
+headReady().catch(() => {});      // reported by the page that waits for it
 const libraries = {};
 /** A library of others, fetched by the first page that needs it: D3 for the drawings, marked for the text about the site. */
 export const library = name => libraries[name] ??= new Promise((ok, no) => { const s = document.createElement('script'); s.src = `lib/${name}.min.js${edition}`; s.onload = () => ok(window[name]); s.onerror = () => { delete libraries[name]; no(new Error(name)); }; document.head.append(s); }), drawing = () => library('d3');
@@ -34,7 +43,8 @@ export const limits = d => d === 'Daily' || d === 'Not given' ? '' : d;
 const HARD = UNSURE | BREAK | GUESS;
 export const doubt = '<abbr title="Hard to read on the 1948 scan">?</abbr>';
 /** The word beside a train that the guide does not print. */
-export const guess = x => { const w = net.worded(x); return net.guess(x) ? ' <abbr class="opt" title="The 1948 guide does not print this train: its times are our guess">guess</abbr>' : w ? ` <abbr class="opt" title="${w}">est.</abbr>` : ''; };
+export const guess = x => guessed(net.guess(x), net.worded(x));
+export const guessed = (made, w) => { return made ? ' <abbr class="opt" title="The 1948 guide does not print this train: its times are our guess">guess</abbr>' : w ? ` <abbr class="opt" title="${w}">est.</abbr>` : ''; };
 export const doubtAt = (c, odd = false) => odd || net.F[c] & HARD ? ' ' + doubt : '';
 /** What is printed beside a time: the bit, the letter it has in a timetable, and what it means. */
 export const MARKS = [[BOARD, 'r', 'only to take passengers on'], [LEAVE, 'd', 'only to let passengers off'], [FLAG, 'f', 'stops on signal']];
@@ -48,7 +58,8 @@ export const town = p => places[p]?.label ?? '';
 export const townLink = p => a({ from: places[p].slug }, esc(town(p)));
 export const stopLink = c => net.P[c] >= 0 ? townLink(net.P[c]) : esc(net.stopName(c));
 const inferred = '<abbr title="The table does not name the station. This is the one the railroad normally used.">*</abbr>';
-export const station = c => net.stn[c] < 0 ? '' : `<span class="opt">${esc(net.stations[net.stn[c]])}</span>${net.usual[c] ? inferred : ''}`;
+export const stationName = (name, usual) => name ? `<span class="opt">${esc(name)}</span>${usual ? inferred : ''}` : '';
+export const station = c => net.stn[c] < 0 ? '' : stationName(net.stations[net.stn[c]], net.usual[c]);
 /** What the guide says of a stop, in words. */
 export const stopNotes = f => [f & FLAG && 'flag stop', f & BOARD && 'boarding only', f & LEAVE && 'leaving only', f & MEAL && 'meal stop'].filter(Boolean).map(w => ` <span class="opt">${w}</span>`).join('');
 /** By what the passengers of a train go on where that is not the train: the words, or the bus with a page of its own: SantaFe Bus. */
@@ -59,6 +70,8 @@ export const byNote = o => !o.by ? '' : o.coach ? tripLink(o.coach, esc(coachNam
 const KIND = { mixed: ['Mixed train', 'freight cars with a coach for passengers behind them, slow and without comforts'], motor: ['Motor car', 'a rail car that runs under its own power, without an engine'], freight: ['Freight train', 'takes passengers too'], taxi: ['Taxi', 'runs in place of the bus'], pool: ['Pool train', 'run together by Canadian National and Canadian Pacific'], plane: ['Plane', 'flown in connection with the bus'], boat: ['Boat', 'a ship whose times the Guide prints among those of the trains'] };
 /** What it is: at line c, or along most of its way. */
 export const kindOf = (x, c) => KIND[c === undefined ? net.kindOf(x) : net.kindAt(c)]?.[0] || (net.isTrain(x) ? 'Train' : 'Bus');
+/** The same of a row whose train is not loaded: what, as Network.kindAt has it. */
+export const kindWord = (what, train) => KIND[what]?.[0] || (train ? 'Train' : 'Bus');
 /** What the page of a train says of its kind: the word explained, and where it is only one for a part of the way. */
 export const kindNote = x => { const all = net.kindsOf(x); return all.filter((o, i) => o.kind && all.findIndex(q => q.kind === o.kind) === i).map(o => { const l = all.filter(q => q.kind === o.kind), [name, words] = KIND[o.kind]; return `${name}${all.length > 1 ? ` ${l.map(q => `${net.stopName(q.from)} to ${net.stopName(q.to)}`).join(' and ')}` : ''}: ${words}.`; }).join(' '); };
 /** The mark of rail or bus: the same two colours on every page. Without words it says which of the two. kind: 'train', 'bus', 'boat' or 'plane' (Network.modeOf, Timetables.modeOf), or whether it is a train; the ships have the colour of the trains, among which they stand, the planes that of the buses. */
@@ -79,21 +92,21 @@ export const tripLink = (v, words = esc(callName(v))) => a({ trip: net.address(v
 export const nameLink = (x, a, b) => { const v = net.tripOn(x, a, b); return v?.title ? tripLink(v, esc(v.title)) : ''; };
 /** What one rides between two lines of a run, the colour of its company first: its name, company and number; where its cars go on in other trains each of those in turn, by its own number and with its own page, those of one name together. */
 export const ridden = (x, a, b) => {
-  const l = net.tripsOn(x, a, b); if (l.length < 2) { const no = net.numberAt(x, a), named = nameLink(x, a, b), all = tables.firmsBetween(a, b).slice(0, 3), firms = all.map(f => linked(f, esc(brief(f)), same(f) ? '' : ` title="${esc(fullName(f))}"`, false)).join(', '), sign = all.filter(Boolean).map(f => swatch(f)).join(''); who = [firms, esc(no || '')].filter(Boolean).join(' '); return `${numbered(x, '', a)} ${sign}${named ? `${named} (${who})` : who}`; }
+  const l = net.tripsOn(x, a, b); if (l.length < 2) { const no = net.numberAt(x, a), named = nameLink(x, a, b), all = tables.firmsBetween(a, b).slice(0, 3), firms = all.map(f => linked(f, esc(brief(f)), same(f) ? '' : ` title="${esc(fullName(f))}"`, false)).join(', '), sign = all.filter(Boolean).map(f => swatch(f)).join(''), whose = [firms, esc(no || '')].filter(Boolean).join(' '); return `${numbered(x, '', a)} ${sign}${named ? `${named} (${whose})` : whose}`; }
   const by = []; for (const v of new Set(l.map(o => o.v))) { const f = net.ownerOf(v), no = net.numberOf(v), sign = swatch(f), one = tripLink(v, esc([f ? brief(f) : 'Unknown operator', no].filter(Boolean).join(' '))); if (by.length && by.at(-1).title === v.title) { const o = by.at(-1); o.l.push(one); if (!o.signs.includes(sign)) o.signs.push(sign); } else by.push({ title: v.title, l: [one], signs: [sign] }); }
   return `${numbered(x, '', a)} ${by.map(o => o.signs.join('') + (o.title ? `${esc(o.title)} (${o.l.join(', ')})` : o.l.join(', '))).join(', ')}`;
 };
 /** The short name of a company, for wherever it stands beside a train or a timetable: Milw, Burl, IGL. The key of the page (firmKey) says what it means. */
-export const brief = o => tables.short(o);
+export const brief = o => who.short(o);
 /** Its name in full: in the keys, on its own page, and in the boxes that tell more. */
-export const fullName = o => tables.fullName(o);
+export const fullName = o => who.fullName(o);
 /** A square in the colour of a company. Several companies share one square, up to four of them, so that the names behind it always stand in line. */
 export const swatch = (...firms) => {
-  const l = [...new Set(firms.map(o => tables.ink(o)))].slice(0, 4), n = l.length, share = i => `${Math.round(100 * i / n)}%`; if (n < 2) return `<span class="ink" style="background:${l[0]}"></span>`;
+  const l = [...new Set(firms.map(o => who.ink(o)))].slice(0, 4), n = l.length, share = i => `${Math.round(100 * i / n)}%`; if (n < 2) return `<span class="ink" style="background:${l[0]}"></span>`;
   return `<span class="ink" style="background:${n === 4 ? `conic-gradient(${l.map((c, i) => `${c} ${25 * i}% ${25 * i + 25}%`).join(',')})` : `linear-gradient(90deg,${l.map((c, i) => `${c} ${share(i)} ${share(i + 1)}`).join(',')})`}"></span>`;
 };
 /** A company with its colour, linked to its page: by its short name, by its full name alone or with the short one behind it, or, in a key, the short one first. */
-const linked = (firm, words, more = '', sign = true) => firm ? a({ operator: tables.firmSlug(firm) }, (sign ? swatch(firm) : '') + words, ` class="co"${more}`) : 'Unknown operator', same = firm => brief(firm) === fullName(firm);
+const linked = (firm, words, more = '', sign = true) => firm ? a({ operator: who.slug(firm) }, (sign ? swatch(firm) : '') + words, ` class="co"${more}`) : 'Unknown operator', same = firm => brief(firm) === fullName(firm);
 /** How many letters of the full name spell the short one, spaces aside: the first nine of Gold Star Line are GoldStar. 0: it does not begin with it. */
 const spelt = firm => { const s = brief(firm), f = fullName(firm); let i = 0, k = 0; for (; k < s.length && i < f.length; i++) if (f[i] === s[k]) k++; else if (f[i] !== ' ') return 0; return k === s.length ? i : 0; };
 /** Whether the full name begins with the short one, so that it need not be said twice: Erie Railroad, Reading Company, Gold Star Line. */
@@ -103,12 +116,12 @@ export const companyName = firm => linked(firm, esc(fullName(firm)));
 export const companyFull = firm => linked(firm, esc(fullName(firm)) + (plainly(firm) ? '' : ` <span class="opt">(${esc(brief(firm))})</span>`));
 /** The key of a page: the companies on it with their short names, those first that stand most often in the list; where the short one is how the full one begins, only that is bold. more: what to say behind each. Closed where there are many. */
 export const firmKey = (firms, more = null) => {
-  const n = new Map(); for (const f of firms) if (f) n.set(f, (n.get(f) || 0) + 1); const l = [...n].sort((x, y) => y[1] - x[1]).map(([f]) => f), list = `<ul class="key" aria-label="Operators">${l.map(f => `<li data-firm="${net.ops.indexOf(f)}">${linked(f, (i => i ? `<b>${esc(fullName(f).slice(0, i))}</b>${esc(fullName(f).slice(i))}` : `<b>${esc(brief(f))}</b> ${esc(fullName(f))}`)(spelt(f)))}${more ? ` <span class="opt">${more(f)}</span>` : ''}</li>`).join('')}</ul>`;
+  const n = new Map(); for (const f of firms) if (f) n.set(f, (n.get(f) || 0) + 1); const l = [...n].sort((x, y) => y[1] - x[1]).map(([f]) => f), list = `<ul class="key" aria-label="Operators">${l.map(f => `<li data-firm="${who.ops.indexOf(f)}">${linked(f, (i => i ? `<b>${esc(fullName(f).slice(0, i))}</b>${esc(fullName(f).slice(i))}` : `<b>${esc(brief(f))}</b> ${esc(fullName(f))}`)(spelt(f)))}${more ? ` <span class="opt">${more(f)}</span>` : ''}</li>`).join('')}</ul>`;
   return !l.length ? '' : l.length <= 8 ? list : `<details class="names_"><summary>Short names of the ${l.length} operators</summary>${list}</details>`;
 };
 /** Pointing at a company in the key that stands in el: lit is called with it, and with null when none is pointed at any more, so that the page can fade all that is not its own. */
 export const keyLight = (el, lit) => {
-  const key = el.querySelector('.key'); if (!key) return; let now = null; const point = e => { const li = e.target.closest('[data-firm]'), f = li ? net.ops[li.dataset.firm] : null; if (f !== now) lit(now = f); }, none = () => { if (now) lit(now = null); };
+  const key = el.querySelector('.key'); if (!key) return; let now = null; const point = e => { const li = e.target.closest('[data-firm]'), f = li ? who.ops[li.dataset.firm] : null; if (f !== now) lit(now = f); }, none = () => { if (now) lit(now = null); };
   for (const [kind, f] of [['pointerover', point], ['focusin', point], ['pointerleave', none], ['focusout', none]]) key.addEventListener(kind, f);
 };
 /** The company whose line it leaves on. */

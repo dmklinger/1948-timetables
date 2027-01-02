@@ -43,14 +43,14 @@ function links(x, a, b, leaves = []) {
   return `<div class="acts">${b && net.tripsOn(x, a, b).length > 1 ? '' : tripLink(v, `Page of ${v.title ? 'the ' + esc(v.title) : 'this ' + kind}`)}${branches ? `<span class="opt">${branches} branch${branches > 1 ? 'es' : ''}</span>` : ''}${sources(x)}</div>${ends.length ? `<p class="sub">Leaves together with ${net.isTrain(x) ? 'cars' : 'buses'} to ${ends.slice(0, 8).map(esc).join(', ')}</p>` : ''}`;
 }
 /** The drawings of a departure: all ways of its train that lead through the town, and where several trains leave as one those of the others too, until every place that the row names is in one of them. */
-function departing({ trip, call, runs, ends }) {
-  const p = net.P[call], out = [], has = e => out.some(({ web }) => web.nodes.some(q => q.c === e || q.p >= 0 && q.p === net.P[e]));
+function departing({ trip, call, runs, ends }) {      // ends: what the row names
+  const p = net.P[call], out = [], has = e => out.some(({ web }) => web.nodes.some(q => net.stopName(q.c) === e));
   for (const o of [{ trip, call }, ...runs.filter(o => o.trip !== trip)]) { if (out.length && ends.every(has)) break; const seen = new Set(out.map(d => d.web.of)); for (const v of [net.tripOn(o.trip, o.call), net.service(o.trip)]) { const d = v && !seen.has(v) && net.passing(v, p, net.T[o.call]); if (d && d.part.on.size > 1) { out.push(d); break; } } }
   return out;
 }
 /** One departure: the train from here on with all that its cars go on to; where a bus goes to it, the bus before it. What it runs as leads to the pages of the trains. */
-export function openDeparture(el, r) {
-  const { trip, call, also, feed } = r, all = departing(r), far = [...new Set(also.filter(o => o.trip !== trip).map(o => net.stopName(net.destination(o.trip))))].filter(l => !all.some(({ web }) => web.nodes.some(q => net.stopName(q.c) === l)));
+export function openDeparture(el, { to, open: [trip, call, others = [], bus] }) {
+  const also = others.flatMap((t, i) => i % 2 ? [] : [{ trip: t, call: others[i + 1] }]), feed = bus && { bus: bus[0], from: bus[1], to: bus[2] }, all = departing({ trip, call, runs: [{ trip, call }, ...also], ends: to.map(([l]) => l) }), far = [...new Set(also.filter(o => o.trip !== trip).map(o => net.stopName(net.destination(o.trip))))].filter(l => !all.some(({ web }) => web.nodes.some(q => net.stopName(q.c) === l)));
   el.innerHTML = (feed ? `<h2>${about({ trip: feed.bus, from: feed.from, to: feed.to })}</h2>${links(feed.bus, feed.from, feed.to)}${canvas(net.drawRun(feed.bus, feed.from, feed.to), { from: feed.from, to: feed.to })}<h2>${kindOf(trip, call)} ${net.numberAt(trip, call)} from ${townLink(net.P[call])}, ${clock(net.T[call])}</h2>` : '')
     + (all.length ? `<div class="acts">${sources(trip)}</div>${far.length ? `<p class="sub">Leaves together with ${net.isTrain(trip) ? 'cars' : 'buses'} to ${far.slice(0, 8).map(esc).join(', ')}</p>` : ''}${all.map(({ web, part }) => canvas(web, part)).join('')}` : links(trip, call, undefined, also) + canvas(net.drawRun(trip, call), { from: call, to: net.start[trip + 1] - 1 })); draw(el);
 }

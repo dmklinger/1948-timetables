@@ -81,3 +81,9 @@ An opened departure shows the connected trips too, not only the run itself: all 
 - The link "Page of the ..." at the top goes away; the column "Runs as" of the trip page takes its place.
 
 Number changes (user, 2027-01-02): where a train switches its number, like the Texas Zephyr (p. 1040: 21-1), each number gets its own trip page, linked to the other. It was most likely an operational change and is worth showing. 21 is the Colorado & Southern from Denver to Texline, 1 the Fort Worth & Denver from there to Dallas.
+
+## Loading less (2027-01-02)
+
+- **Stage 1, built:** a departure page loads only `data/head.json` (companies, colours, short names) and the file of its town in `data/towns/` (docs/rows.js makes the rows, tools/split.mjs writes them, step `split` after `sections`; towns with more than 150 departures have a file of their own, the others share 1,024 shelf files). Chicago: 0.1 s with 37 KB packed instead of 5 MB. An opened row, the search field (on focus) and every other page load the big files as before.
+- `docs/data/towns/` (102 MB) is not in git; every build makes it. It belongs to the deploy branch later (point 8).
+- **Stage 2, open:** names.json for the search, trip and timetable pages from parts, a check that compares pages from parts with pages from the whole.

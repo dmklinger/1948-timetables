@@ -57,7 +57,8 @@ function known() {
 }
 // made ready while nobody waits, so that the first letter has its list at once
 const idle = f => (window.requestIdleCallback || setTimeout)(f);
-placesReady.then(() => idle(() => match('a'))).catch(() => {}); ready.then(() => { idle(() => known()); idle(() => stationsOf()); idle(() => offers('chicago', true)); }).catch(() => {});
+/** Fetches what the search needs: the towns at once, and then the rest. */
+let asked = false; export const wanted = () => { if (asked) return; asked = true; placesReady().then(() => idle(() => match('a'))).catch(() => { asked = false; }); ready().then(() => { idle(() => known()); idle(() => stationsOf()); idle(() => offers('chicago', true)); }).catch(() => { asked = false; }); };
 /** A timetable, of a section or of one way between two towns: which way it goes where there are several, and who runs it. rail: of trains, not of buses */
 /** Whether a company goes by just this name: Burl, Burlington, CB&Q. */
 const goesBy = (o, q) => !!o.names?.some(s => s.replace(/ /g, '') === q.replace(/ /g, ''));
@@ -102,13 +103,13 @@ export function field(input, list, any) {
   function close() { list.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); at = -1; }
   function move(i) { at = i; [...list.children].forEach((li, j) => li.setAttribute('aria-selected', j === i)); if (i >= 0) { input.setAttribute('aria-activedescendant', `${list.id}-${i}`); list.children[i].scrollIntoView({ block: 'nearest' }); } }
   async function open() {
-    await placesReady; if (document.activeElement !== input) return; if (!plain(input.value)) return close(); items = offers(input.value, any);
+    await placesReady(); if (document.activeElement !== input) return; if (!plain(input.value)) return close(); items = offers(input.value, any);
     const whose = p => { const o = p.by || p.v && net.ownerOf(p.v); return o ? ` <span class="whose_">${swatch(o)}${esc(brief(o))}</span>` : ''; };
     list.innerHTML = items.length ? items.map((p, i) => `<li role="option" id="${list.id}-${i}" aria-selected="false"${p.station !== undefined && i && items[i - 1].id === p.id ? ' class="in"' : ''}>${p.firms ? swatch(...p.firms) : ''}${esc(p.label)}${p.rail === undefined ? '' : ` ${mode(p.rail)}`}${whose(p)}${p.kind ? ` <span class="opt">${esc(p.kind)}</span>` : ''}</li>`).join('') : `<li class="none">${any ? 'Nothing' : 'No place'} has that name</li>`;
     list.hidden = false; input.setAttribute('aria-expanded', 'true'); if (items.length) move(0); else at = -1;
   }
   input.addEventListener('input', () => { state.place = null; $('#form-error').textContent = ''; open().catch(() => {}); });
-  input.addEventListener('focus', () => input.select());
+  input.addEventListener('focus', () => { input.select(); wanted(); });
   input.addEventListener('keydown', e => {
     if (list.hidden) { if (e.key === 'ArrowDown') { e.preventDefault(); open(); } return; }
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (items.length) move((at + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length); }
