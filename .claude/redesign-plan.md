@@ -98,3 +98,12 @@ Number changes (user, 2027-01-02): where a train switches its number, like the T
 - The towns added to tools/places_on_page.txt (Atlanta Terminal Station, Baltimore Pennsylvania Station, Victoria and others) may need one more rebuild from `publish`.
 - The preview :8948 shows work/data_u1 (build 47) until 49 is whole: then take "work/data_u1" out of .claude/launch.json for "site" and start it again.
 - Loading less, stage 2 (trip and timetable pages from parts) waits for point 8 (going live): the browser now keeps the large files until the next edition, and a route search takes 0.1 to 0.3 s once they are loaded.
+
+### State, 2027-01-02 03:00
+
+- Build 50 (80 wrong) is on :8948. Build 51 was stopped. Build 52 has all that follows but perhaps the last point.
+- **Parser:** a train that is more than 15 hours between two printed stops is one train if the towns are as far apart as that (`days_ride`, tools/big_towns.txt); one that leaves its first town again is another one; a connection that stands between two lines of a train (Galveston in the Alamo's column) does not take the rest of it.
+- **Baseline:** "ar"/"lv" in the middle of a printed line (Houston arr. (Grand Central Sta.), Ar▲Akron, Canton lv {▲} A) is a sign and no part of the town: 259 lines on 106 pages.
+- **Numbers of parts** (units.mjs, `number_`): what the company's full tables print over most of the way. No. 5 from Minneapolis to Marmarth, Florida Special 187. `work/numbers.mjs` lists what is left (about 200 stretches, many of them one hop).
+- `tools/number_of.py`: branches in a train's column get the number of their own table.
+- **Checks rewritten** because a trip has one number and one name: Florida Special. Still to look at: Alamo, Morning Hiawatha (No. 5 beyond Minneapolis), Texan/T&P 15 and 21-11, Colorado Eagle 11.
