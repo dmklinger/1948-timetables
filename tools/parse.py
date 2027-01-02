@@ -491,6 +491,10 @@ def table(P,t,i,far):
             own_=next((m['days'] for m in ms if m.get('days')),None); start=cur is None
             fd=None if way or feed.get(r['line'],(None,))[0] in through_ else feed.get(r['line']); k_=link or ('bus' if way in('bus','ship','air') else None) or fd; last=lasts.get(k_)      # the bus from Lowell to Worcester stands between Lowell and Boston, and its times say nothing of the train
             back=last is not None and (x['min']-last)%1440>900 and t['layout']!='departures'
+            # a block of its own, lv Ogden 10:15, arr San Francisco 8:50: nearly a day on the way, and one train. So are Atlanta 1:15 PM and Washington 4:30 AM, which are as far apart as a train goes in that time
+            if back and way is None and not(link or fd) and P['page'].startswith('rail') and cur and not cur['by'] and not cur['link'] and cur['number']==num and cur['segs'] and cur['segs'][-1] and prior and prior[0]==plain_town((z_:=cur['segs'][-1][-1])['stop'])!=plain_town(q['stop']) and (q.get('type')=='arrive' and z_.get('type')=='depart' and not ruled and len(cur['segs'][-1])==1 or q.get('type')!='depart' and not P['page']<'rail_0080' and days_ride(z_['stop'],q['stop'],(x['min']-last)%1440,[q_['stop'] for g_ in cur['segs'] for q_ in g_])): back=False
+            # lv New Orleans 10:45, ar Jacksonville 6:00 PM | lv New Orleans 10:45, ar Washington 8:00: no train leaves again where it began
+            if cur is not None and ruled and not back and way is None and not(link or fd) and P['page'].startswith('rail') and q.get('type')=='depart' and prior and prior[0]!=here[0] and t['layout']!='departures' and any(p['number']==num and not(p['by'] or p['link'] or p['feed']) and p['segs'][0] and plain_town(p['segs'][0][0]['stop'])==here[0] for p in pieces): fresh=again=True
             here=(plain_town(r['stop']['name']),clocks.of(r['stop']['name']) or next((z for m in r['stop'].get('marks') or () if re.fullmatch(r'[ECMPA]\.?[SD]?\.?T\.?',m) and (z:=clocks.of(f'({m})'))),None) or clocks.of(f"({info[r['line']]['zone'] or ''} time)"),r['line'])
             if back and (last-x['min'])%1440<=125 and prior and (prior[0]==here[0] or here[1] and prior[1]!=here[1] and (prior[1] or not over_road) or (last-x['min'])%1440<60 and (any(min(prior[2],r['line'])<=l<=max(prior[2],r['line']) for l in turns) or two_ and prior[1]!=here[1])): back=False      # North Platte (C. T.) 7:01, North Platte (M. T.) 6:02, or a line '(Central time.)' between Lima 4:24 and Decatur 4:15: the clock is set back, not the train
             # Denver 9:25 | (D. & R. G. W. R.R.) Denver 2:00: who waits three hours for what stands behind a line has another train before them
@@ -734,6 +738,20 @@ def out_and_back(cur,town,last,now):
     if i is None or last is None: return False
     out=sum((b-a)%1440 for (_,a),(_,b) in zip(l[i:],l[i+1:]))      # San Diego at 9:32 is a day and two minutes after Salt Lake City at 9:30
     return 0<out<=90 and .6*out<=(now-last)%1440<=out+45
+TOWNS={}
+def days_ride(a,b,gap,way_=()):
+    """are two towns as far apart as a train goes in these minutes, 20 to 75 miles an hour? Only large towns are known (big_towns.txt), by their state where it is printed, or else whichever two of the names are nearest (Springfield and New London are not Missouri and Connecticut)"""
+    if not TOWNS:
+        for l in open(Path(__file__).resolve().parent/'big_towns.txt',encoding='utf8'):
+            if l[0]!='#': n,st,*v=l.split(); TOWNS.setdefault(n,[]).append((int(v[0]),st,float(v[1]),float(v[2])))
+    def at(n):
+        k=re.sub('^st(?=louis|paul|joseph|petersburg)','saint',plain_town(n.split(',')[0])); l=TOWNS.get(k) or TOWNS.get(re.sub('^saint','st',k)) or (); m=re.search(r',\s*([A-Z])[a-z]*\.? ?([A-Z]?)',n); z=[v for v in l if m and m[2] and v[1]==m[1]+m[2]]; return z or l
+    P,Q=at(a),at(b)
+    if not P or not Q or min(max(P),max(Q))[0]<50000: return False
+    far=lambda P,Q:min(1.2*69*((p[2]-q[2])**2+(.78*(p[3]-q[3]))**2)**.5 for p in P for q in Q); way=far(P,Q)
+    # Buffalo 12:59, New York 9:05, Boston 11:20, Cleveland 7:15: these are towns in two directions, and who is in Boston does not go on to Cleveland
+    if (S:=next((l for n in way_ if (l:=at(n)) and max(l)[0]>=50000),None)) and far(S,Q)<far(S,P)+.5*way: return False
+    return 20*(gap-60)/60<=way<=75*(gap+60)/60
 def steady(f):
     "Windows at times refuses a file for a moment (Errno 22): again, and not a page less"
     for i in range(8):

@@ -1,0 +1,3 @@
+// the printed columns with all their stops: DATA=dir node work/cols_full.mjs 72369 72586
+import fs from 'fs'; const D = f => JSON.parse(fs.readFileSync(`${process.env.DATA || 'docs/data'}/${f}.json`, 'utf8')), { Network } = await import('../docs/network.js'), n = new Network(D('places'), D('network'), D('runs'), D('connections')); const h = t => `${Math.floor(((t % 1440) + 1440) % 1440 / 60)}:${String(((t % 60) + 60) % 60).padStart(2, '0')}`;
+for (const x of process.argv.slice(2).map(Number)) { const s = []; for (let c = n.start[x]; c < n.start[x + 1]; c++) s.push(`${n.places[n.P[c]]?.label} ${Math.floor(n.T[c] / 1440)}d${h(n.T[c])}`); console.log(x, n.source(x)?.page, n.no[x], n.title(x), s.join(', ')); }
