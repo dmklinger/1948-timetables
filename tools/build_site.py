@@ -1309,12 +1309,29 @@ def main():
             for j in range(a,min(b+1,len(l))): of_[j]+=[o for o,_ in T_['of'][z] if o not in of_[j]]
         for j in at:
             c=l[j]; t_=(PL[pid[kk(c[1])]][0],c[1][1])
+            if not c[3] and len(c)>4 and (s_:=stations.station(t_,c[4],None,())) and not s_[1]: c[3]=s_; n_+=1; continue      # its name has the station: The Bronx (138th St.)
             beside=next((o[3][0] for o in (l[k] for k in (j-1,j+1) if k in at and set(of_[k])&set(of_[j])) if o[1]==c[1] and o[3] and not o[3][1] and any(o[3][0]==s[0] and {stations.NICK.get(f,f) for f in of_[j]}&set(s[1]) for s in stations.LABEL.get(t_,()))),None) if stations.APART.get(t_)==[] and (not c[3] or c[3][1]) else None      # no train goes from Main Street in Richmond to Broad Street: the line without a station is of the same one as that beside it
             if beside:
                 if beside!=(c[3] or ('',))[0]: n_+=1
                 c[3]=(beside,1); continue
             if (not c[3] or c[3][1] or c[3][0].startswith('station')) and not c[2]&2048 and (s_:=stations.theirs((PL[pid[kk(c[1])]][0],c[1][1]),of_[j] or [x['op']],c[1]==l[at[0]][1] or c[1]==l[at[-1]][1],c[3] and c[3][0],x['op'])) and s_!=(c[3] or ('',))[0]: c[3]=(s_,1); n_+=1
     print('stations by stations.txt',n_)
+    # where a railroad is only a guest in the town, the station is that of the train, as the other tables have it under its number at that minute: the Overland leaves Chicago from the North Western Station, and not, like the Golden State of the Southern Pacific, from LaSalle Street
+    told_={}; own_=lambda k,L:{s[0] for s in L if k in s[1]} or {s[0] for s in L if '*' in s[1]}; home_=lambda x,c:c[3][0] in own_(stations.NICK.get(x['op'],x['op']),stations.LABEL.get((PL[pid[kk(c[1])]][0],c[1][1]),())); met_=lambda x:{(pid[kk(c[1])],c[0]%1440) for c in x['q'] if isinstance(c[1],tuple)}; ids_=lambda x:set(re.findall(r'\d+',str(x['no'] or ''))); n_=Counter()
+    for x in keep:
+        for c in x['q'] if x['m']=='train' else ():
+            if isinstance(c[1],tuple) and c[3] and (not c[3][1] or home_(x,c)):
+                for no in ids_(x): told_.setdefault((pid[kk(c[1])],c[0]%1440,no),[]).append((c[3][0],1+2*(not c[3][1]),x))
+    for x in keep:
+        for c in x['q'] if x['m']=='train' else ():
+            if not(isinstance(c[1],tuple) and c[3] and c[3][1] and (PL[pid[kk(c[1])]][0],c[1][1]) in stations.LABEL) or home_(x,c): continue
+            p_=pid[kk(c[1])]; its=met_(x); v=Counter()
+            for no in ids_(x):
+                for z_,w_,y in told_.get((p_,c[0]%1440,no),()):
+                    if any(q_!=p_ for q_,_ in its&met_(y)): v[z_]+=w_      # the two are one train only if they have another town in common
+            v=v.most_common(2)
+            if v and v[0][0]!=c[3][0] and (len(v)<2 or v[0][1]>v[1][1]): n_[f"{PL[pid[kk(c[1])]][0]}, {x['op'][:16]}: {c[3][0]} > {v[0][0]}"]+=1; c[3]=(v[0][0],1)
+    print('guests at the station of their train',n_.total(),n_.most_common(40))
     if none:=[(A[x['t']][1],x['op'],x['no'],x['tn']) for x in keep if not x['q']]: raise SystemExit(f'trips that lost all their stops: {none}')
     for x in (keep[i] for i in order):
         if x['t'] not in tab: t,pg,_=A[x['t']]; k_=SEEN['kinds'][x['t']]; tab[x['t']]=len(TB); TB.append([int(t['mode']=='train'),ops.setdefault(firm_of[x['t']]['firm'],len(ops)),t['table'],t['effective'],pg,int(k_['kind']=='summary')+2*bool(k_['foreign'])])

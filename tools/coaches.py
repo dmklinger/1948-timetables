@@ -63,13 +63,14 @@ def apart(keep,A,key,kk,miles,path):
             else: i+=1
     trains+=keep[n:]
     F={}; far=lambda a,b:not a[1][2] or not b[1][2] or miles(a[1][2],b[1][2])>250      # the last or first towns of a train that one table says are served by a bus are that in all others with the same minutes: Miami, Key West
+    within=lambda a,b:town(a)==town(b) and tuple(c[3] and c[3][0] for c in(a,b))      # from one station of a town to another: the coach of the Erie leaves Rockefeller Center at 8:30, and that says nothing of a train from Grand Central
     for mark in(False,True):
         for x in trains:
             for d,l in enumerate((stops(x),stops(x)[::-1])):
                 i=0
-                while i<len(l)-1 and ((k:=(d,*at(l[i]),kk(l[i+1][1]))) in F if mark else l[i][2]&1024 and not far(l[i],l[i+1])):
+                while i<len(l)-1 and ((k:=(d,*at(l[i]),kk(l[i+1][1]),within(l[i],l[i+1]))) in F if mark else l[i][2]&1024 and not far(l[i],l[i+1])):
                     if mark: st['at the end of a train, as another table says']+=not l[i][2]&1024; l[i][2]|=1024; l[i+1][2]|=F[k]
-                    else: F[(d,*at(l[i]),kk(l[i+1][1]))]=l[i+1][2]&1024
+                    else: F[(d,*at(l[i]),kk(l[i+1][1]),within(l[i],l[i+1]))]=l[i+1][2]&1024
                     i+=1
     def rides(x):      # [(first, last)] of the stops that are one ride on a bus
         l,w=ways(x); out=[]; i=0

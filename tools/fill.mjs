@@ -16,11 +16,24 @@ export function fill(site, n) {
     } memo.set(key, best); }
     if (!best) return null; const l = []; for (let c = best.c; c <= best.z; c++) if (n.P[c] >= 0) l.push({ c, p: n.P[c], t: n.T[c] + best.t0 }); const mid = l.filter(q => q.p !== a.p && q.p !== b.p); if (!mid.length || mid.some(q => not.has(q.p)) || l.some((q, i) => i && q.t < l[i - 1].t)) return null; return l;
   };
+  // the terminal behind the first or the last station of a town: No. 116 of the Pennsylvania leaves Chicago from Union Station at 9:30 and calls at Englewood at 9:45, and what was made of it began at Englewood
+  const tips = [new Map(), new Map()], min = t => mod(t), TOWN = 60; for (let x = 0; x < n.printed; x++) if (n.isTrain(x) && n.figures(x).length) for (const e of [0, 1]) {
+    const a = n.start[x], z = n.start[x + 1] - 1, [s, v] = e ? [z, -1] : [a, 1]; for (let c = s + v; c >= a && c <= z && n.P[c] >= 0 && n.P[c] === n.P[s]; c += v) for (const no of n.figures(x)) { const k = `${no}|${n.P[c]}|${min(n.T[c])}`; (tips[e].get(k) || tips[e].set(k, []).get(k)).push(c); }
+  }
+  /** The lines of a printed column of this train beyond line q, with which the run begins or ends, [{ c, p, t }]: l: the stops of the run, e: 1 at its end. Only to a station where the trains of the railroad begin and end, and of a column that has another town of the run at the same minute. */
+  const beyond = (l, e, x) => {
+    const q = l.at(-e), day = days(x), met = new Set(l.filter(o => o.p !== q.p).map(o => o.p + '|' + min(o.t))), had = new Set(l.filter(o => o.p === q.p).map(o => n.stationOf(o.c))), here = n.stationOf(q.c); if (q.p < 0 || !here) return []; let best = [];
+    for (const no of n.figures(x)) for (const c of tips[e].get(`${no}|${q.p}|${min(q.t)}`) || []) {
+      const y = n.tripOf[c], s = e ? n.start[y + 1] - 1 : n.start[y], v = e ? 1 : -1, m = []; if ((days(y) & day) !== day || n.stationOf(c) !== here || n.isEnd(s, n.operator(y)) !== true || had.has(n.stationOf(s))) continue; let other = false; for (let k = n.start[y]; k < n.start[y + 1] && !other; k++) other = n.P[k] !== q.p && met.has(n.P[k] + '|' + min(n.T[k])); if (!other) continue;
+      for (let k = c + v; e ? k <= s : k >= s; k += v) { const t = q.t + n.T[k] - n.T[c]; if (v * (t - q.t) < 0 || Math.abs(t - q.t) > TOWN) { m.length = 0; break; } if (n.stationOf(k)) m.push({ c: k, p: q.p, t }); } if (m.length > best.length) best = m;
+    } return best;
+  };
   const m0 = n.start[n.printed], to = new Int32Array(n.start.at(-1) - m0); let base = m0;      // where the lines of the runs are afterwards: the drawings refer to them
   for (let i = 0; i < site.c.length; i++) {      // the runs
     const x = n.printed + i, size = n.start[x + 1] - n.start[x], stays = () => { for (let k = 0; k < size; k++) to[n.start[x] - m0 + k] = base + k; base += size; }; if (!n.isTrain(x)) { stays(); continue; } const l = []; for (let c = n.start[x]; c < n.start[x + 1]; c++) l.push({ c: n.from[c - n.start[n.printed]], p: n.P[c], t: n.T[c], x: n.source_(c), old: c - n.start[x] }); const has = new Set(l.map(q => q.p)), out = []; let more = 0;
     for (const [j, q] of l.entries()) { out.push(q); const b = l[j + 1]; if (!b || b.p === q.p) continue; const first = l[j - 1]?.p === q.p ? l[j - 1] : q, last = l[j + 2]?.p === b.p ? l[j + 2] : b;
       for (const s of new Set([b.x, q.x])) { if (s >= n.printed) continue; const m = between({ p: q.p, arr: first.t, dep: q.t }, { p: b.p, arr: b.t, dep: last.t }, n.operator(s), n.figures(s).map(String), days(x), has); if (!m) continue; for (const k of m) { if (k.p === q.p ? k.t <= q.t : k.p === b.p && k.t >= b.t) continue; out.push({ ...k, x: n.tripOf[k.c] }); has.add(k.p); more++; } tally.filled++; break; } }
+    for (const e of [0, 1]) { const m = l.length > 1 ? beyond(l, e, x) : []; if (!m.length) continue; for (const k of m) { const o = { ...k, x: n.tripOf[k.c] }; if (e) out.push(o); else out.unshift(o); more++; } tally.terminals = (tally.terminals || 0) + 1; if (process.env.LOOK) console.log('TERMINAL', e, n.operator(x).slice(0, 20), n.figures(x).join('-'), m.map(k => n.stationOf(k.c)).join(', ')); }
     if (!more) { stays(); continue; } tally.filled_stops += more; out.forEach((q, j) => { if (q.old !== undefined) to[n.start[x] - m0 + q.old] = base + j; }); base += out.length; site.c[i] = out.map((q, j) => j ? q.c - out[j - 1].c : q.c); site.d[i] = out.map(q => Math.round((q.t - n.T[q.c]) / DAY)); site.of[i] = [...new Set([...site.of[i], ...out.filter(q => q.old === undefined).map(q => q.x)])];
     const now = new Map(out.flatMap((q, j) => q.old === undefined ? [] : [[q.old, j]])), g = site.g?.find(g => g[0] === x); if (g) g[1] = g[1].map((v, j) => j % 3 === 2 ? v : now.get(v) ?? v);
   }

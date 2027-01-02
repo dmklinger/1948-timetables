@@ -30,7 +30,7 @@ export function board(net, tables, p) {
 /** The same with all its fields, as the page takes it. */
 export function filled(b) {
   b.rows = b.rows.map((r, i) => ({ i, no: '', title: '', from: '', via: [], way: 0, firm: 0, station: '', halt: '', ...r, kind: r.kind || (r.train ? 'train' : 'bus'), here: r.here || b.label, days: r.days || 'Daily', mask: r.mask || 127, late: (r.late || 0) - 1, dir: (r.dir || 0) - 1, train: !!r.train }));
-  b.ways = b.ways.map(d => ({ via: [], on: [], ...d, train: !!d.train })); return b;
+  b.ways = b.ways.map(d => ({ via: [], on: [], angle: 0, ...d, train: !!d.train })); return b;
 }
 /** The address of a town. */
 export const slugOf = (net, p) => word(net.places[p].label);
