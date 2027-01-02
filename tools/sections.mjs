@@ -291,7 +291,7 @@ export function listed(n, trains = false) {
   return { list, tables, file };
 }
 if (process.argv[1]?.endsWith('sections.mjs')) {
-  const data = new URL('../docs/data/', import.meta.url), read = f => JSON.parse(fs.readFileSync(new URL(f, data), 'utf8')), n = new Network(read('places.json'), read('network.json'), read('runs.json')), started = Date.now(), label = p => n.places[p].label;
+  const data = new URL(`../${process.env.DATA || 'docs/data'}/`, import.meta.url), read = f => JSON.parse(fs.readFileSync(new URL(f, data), 'utf8')), n = new Network(read('places.json'), read('network.json'), read('runs.json')), started = Date.now(), label = p => n.places[p].label;
   const towns = process.argv.slice(2), { list, tables, file } = listed(n), ops = new Map(n.ops.map((o, i) => [o, i]));
   const title = s => `${s.train ? 'train' : 'bus'} ${label(s.stops[0])} - ${label(s.stops.at(-1))}, ${s.stops.length} stations, ${s.firm}`, days = s => ['weekday', 'saturday', 'sunday'].map(d => tables.count(s, d));
   for (const t of towns) { console.log('##', t); for (const s of tables.sections) if (s.stops.some(p => label(p) === t)) console.log('  ', title(s), days(s).map(v => v.join('/')).join(' ')); }

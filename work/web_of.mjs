@@ -1,0 +1,3 @@
+// the trips of a whole train and their ends: DATA=dir node work/web_of.mjs id
+import fs from 'fs'; const J=f=>JSON.parse(fs.readFileSync(f,'utf8')),d=process.env.DATA||'docs/data',{Network}=await import('../docs/network.js?v=x'),n=new Network(J(d+'/places.json'),J(d+'/network.json'),J(d+'/runs.json')),l=c=>n.places[n.P[c]]?.label,hm=m=>m<0||m==null?'-':String(m/60%24|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+for(const a of process.argv.slice(2)){const w=n.trips.find(v=>v.id==a)?.web;for(const v of n.trips)if(v.web===w&&n.isTrain(v.runs[0]))console.log(v.id,n.ownerOf(v).slice(0,14),n.numberOf?.(v),v.title,'|',v.runs.map(x=>{const s=n.start[x],e=n.start[x+1]-1;return `${l(s)} ${hm(n.T[s])} > ${l(e)} ${hm(n.T[e])} (${e-s+1})`}).join(' ; ').slice(0,330))}

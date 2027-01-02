@@ -49,7 +49,7 @@ export function write(sections, ops, towns) {
 export const unused = names => [...given.keys()].filter(o => !names.includes(o));
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const read = f => JSON.parse(fs.readFileSync(file(`docs/data/${f}.json`), 'utf8')), { ops } = read('network'), towns = read('places').map(p => p[0]), s = read('sections'), of = write(s, ops, towns);
+  const read = f => JSON.parse(fs.readFileSync(file(`${process.env.DATA || 'docs/data'}/${f}.json`), 'utf8')), { ops } = read('network'), towns = read('places').map(p => p[0]), s = read('sections'), of = write(s, ops, towns);
   if (process.argv.includes('--list')) { for (const [o, s] of of) console.log(`${s.padEnd(18)}${given.has(o) ? '  ' : ' *'} ${o}`); console.log('not used:', unused(ops).join('; ')); }
-  else { fs.writeFileSync(file('docs/data/sections.json'), JSON.stringify(s)); console.log(`${of.size} companies, ${[...of.values()].filter(v => v.length > LONG).length} names longer than ${LONG} letters`); }
+  else { fs.writeFileSync(file(`${process.env.DATA || 'docs/data'}/sections.json`), JSON.stringify(s)); console.log(`${of.size} companies, ${[...of.values()].filter(v => v.length > LONG).length} names longer than ${LONG} letters`); }
 }

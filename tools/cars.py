@@ -1,6 +1,6 @@
 """What the railroads say of the cars of their trains: "No. 19-The Chief. Sleeping Cars, Chicago to Phoenix". Reads the transcribed lists of equipment (baseline/pages) and writes work/cars.json:
 [page, the numbers over the list, the names over it, from, to, the kind of car, the numbers in the line itself, the line]. Towns stand as they are called there; join_runs.mjs finds the ones on the way of the train (tools/through.mjs)."""
-import json,re,sys
+import json,os,re,sys
 from bisect import bisect
 from pathlib import Path
 R=Path(__file__).resolve().parent.parent
@@ -15,7 +15,7 @@ STATION=re.compile(r'\([^()]{2,22}\)(?=\W{0,2}(?:to|and)\b)')      # New York (G
 KINDS=[('sleep',r'sleep|section|bedroom|roomette|compartment|drawing|\bsec\b|d\. ?r\.|pullman|berth|cpt'),('coach',r'coach|chair|reclining|seats'),('parlor',r'parlor'),('dining',r'din(ing|er)|caf|grill|buffet|meal'),('lounge',r'lounge|club|observation|tavern')]
 HEAD=re.compile(r"^\W*(?:(?:the )?[A-Z][A-Za-z .'’&-]{3,40}?\W{0,4})?(?:Train|TRAIN|No|NO)s?\b[.,:\s]*(?=[\dIlO])"); NUM=re.compile(r'(?<![\d.:$])(\d{1,4}[A-Z]?(?: ?[-–—] ?\d{1,4}[A-Z]?)*)(?![\d%/:])')
 def towns():
-    P=json.loads((R/'docs/data/places.json').read_text(encoding='utf8')); out={}
+    P=json.loads((R/os.environ.get('DATA','docs/data')/'places.json').read_text(encoding='utf8')); out={}
     for q in P:
         for a,b in (('',''),('Fort ','Ft. '),('Ft. ','Fort ')):
             k=bare(b+q[0][len(a):]) if q[0].startswith(a) else ''
@@ -23,7 +23,7 @@ def towns():
         if q[0].endswith(' Junction') and len(q[0])>12: out.setdefault(bare(q[0][:-8]+'Jx'),q[0])
     for a,b in SHORT.items(): out[bare(a)]=b
     return out
-def titles(): return {bare(re.sub(r'^the ','',t,flags=re.I)):t for t in json.loads((R/'docs/data/network.json').read_text(encoding='utf8'))['nm'] if t and len(t)>4}
+def titles(): return {bare(re.sub(r'^the ','',t,flags=re.I)):t for t in json.loads((R/os.environ.get('DATA','docs/data')/'network.json').read_text(encoding='utf8'))['nm'] if t and len(t)>4}
 CAR=re.compile(r'\W*(Standard |Through |Tourist |Observation |Club |Buffet )?(Sleep|Coach|Dining|Diner|Parlor|Chair|Lounge|Cafe|Tavern)')
 class Towns:
     def __init__(s,names): s.at=names; s.long=max(map(len,names))

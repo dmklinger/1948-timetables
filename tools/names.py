@@ -31,9 +31,9 @@ def collect():
     for f in glob.glob(str(R/'site-data/t/rail_*.json')):
         for t in json.load(open(f,encoding='utf8')):
             if t['mode']=='train': op[t['source']['pdf_page']][t['operator']]+=len(t['trips'])
-    op={p:c.most_common(1)[0][0] for p,c in op.items()}; towns={key(p[0]):p[2] for p in json.load(open(R/'docs/data/places.json',encoding='utf8'))[:900]}
+    op={p:c.most_common(1)[0][0] for p,c in op.items()}; towns={key(p[0]):p[2] for p in json.load(open(R/os.environ.get('DATA','docs/data')/'places.json',encoding='utf8'))[:900]}
     roads=[(int(l.split(' ',1)[0]),l.split(' ',1)[1].strip()) for l in open(R/'tools/rail_operators.txt',encoding='utf8') if l[0].isdigit()]
-    spots={key(p[0]) for p in json.load(open(R/'docs/data/places.json',encoding='utf8')) if len(key(p[0]))>3}; lists=[]
+    spots={key(p[0]) for p in json.load(open(R/os.environ.get('DATA','docs/data')/'places.json',encoding='utf8')) if len(key(p[0]))>3}; lists=[]
     HEADLINE=re.compile(rf'(?i)^\W*(?:(?:Trains?[\s.]*)?No[s5]?[.,]?|Trains?)\s*({NUM})(?!\w)(?!\s*[.,)]?\s*(?:at|from|to|for|and|in|via|with|on)\b)')
     def ends(s):
         """where the cars of a train run: 'Sleeping Cars..New York toSt.Louis-r2-Section' -> newyork, stlouis; also 'New York-Atlanta-Two' and 'between Cincinnati and New Orleans', which goes both ways"""

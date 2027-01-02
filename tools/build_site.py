@@ -12,7 +12,7 @@ from rapidfuzz import fuzz,process
 from mend import halves
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from stations import station,alone,corner
-R=Path(__file__).resolve().parent.parent; OUT=R/'docs/data'
+R=Path(__file__).resolve().parent.parent; OUT=R/os.environ.get('DATA','docs/data')
 LANDS=('US','CA','MX','CU')
 CA={'01':'AB','02':'BC','03':'MB','04':'NB','07':'NS','08':'ON','09':'PE','10':'QC','11':'SK','05':'NL','12':'YT','13':'NT'}
 @lru_cache(None)      # asked for 13 million times, for some 100,000 names
@@ -762,7 +762,7 @@ def one_(f):
                                 if nx is None or m[nx]+add>=a+120 and miles(p[2],P[nx][2])<=w0+cap(t['mode'],miles(p[2],P[nx][2]))*(m[nx]+add-a-120+60*abs(ZONE.get(p[1],1)-ZONE.get(P[nx][1],1)))/60: a+=120; st['a letter read as the first figure']+=1
                             if d>w0+v*(max(0,a-la)+z)/60:
                                 # the wrong half of the day, or a lost night: whichever gives the more ordinary speed
-                                typ=20 if p[1]==lp[1]=='BC' else 40 if t['mode']=='train' else 28; o=[(abs(math.log(d/((a-la+u)/60)/typ))+c_,u) for u,c_ in((720,.25),(1440,0)) if a-la+u>0 and d<=w0+v*(a-la+u+z)/60]
+                                typ=20 if p[1]==lp[1]=='BC' else 40 if t['mode']=='train' else 28; o=[(abs(math.log(d/((a-la+u)/60)/typ))+c_,u) for u,c_ in((720,.25 if d<400 else .6),(1440,0)) if a-la+u>0 and d<=w0+v*(a-la+u+z)/60]
                                 o=min(o,key=lambda o:o[0]+(o[1]==720)*.12*min(6,len(P)-i-1)) if o and d>=60 else (9,0)      # half a day more turns AM and PM of all that follows, too: from Vancouver to Field it is eighteen hours over the mountains, and twenty from there to Vancouver, and the ten lines below were not all misread
                                 if o[0]<1.1: a+=o[1]; add+=o[1]; st['half day restored' if o[1]==720 else 'overnight restored']+=1; guess.add(i) if o[1]==720 else None
                                 else: brk.add(i); st['too fast']+=1

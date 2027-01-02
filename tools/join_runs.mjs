@@ -5,7 +5,7 @@ globalThis.SHOWCUT = !!process.env.SHOWCUT; import fs from 'fs'; import { Joiner
 import { Timetables } from '../docs/timetables.js'; import { Network, BUS } from '../docs/network.js';
 import { Mirrors, TERMINALS } from './mirrors.mjs';
 import { Assembly } from './assemble.mjs'; import { sound_ } from './variants.mjs';
-const data = new URL('../docs/data/', import.meta.url), read = f => JSON.parse(fs.readFileSync(new URL(f, data), 'utf8')), n = new Joiner(read('places.json'), read('network.json')), DAY = 1440, t_ = Date.now();
+const data = new URL(`../${process.env.DATA || 'docs/data'}/`, import.meta.url), read = f => JSON.parse(fs.readFileSync(new URL(f, data), 'utf8')), n = new Joiner(read('places.json'), read('network.json')), DAY = 1440, t_ = Date.now();
 const out = { no: [], tb: [], dy: [], nt: [], cf: [], c: [], d: [], of: [], s: [] }, figures = x => n.figures(x), count = (l, f) => { const m = new Map(); for (const x of l) { const k = f(x); if (k !== null) m.set(k, (m.get(k) || 0) + 1); } return [...m].sort((a, b) => b[1] - a[1])[0]?.[0]; };
 const mod = t => ((t % DAY) + DAY) % DAY, key = (p, t) => p * DAY + mod(t), lines = x => Array.from({ length: n.start[x + 1] - n.start[x] }, (_, i) => n.start[x] + i), placed = x => lines(x).filter(c => n.P[c] >= 0), mask = x => n.dayList[n.days[x]][1];
 const marks = new Map(), at_ = x => { if (!marks.has(x)) marks.set(x, new Set(placed(x).map(c => key(n.P[c], n.T[c])))); return marks.get(x); }, loose = (x, y) => x !== y && n.operator(x) !== n.operator(y) && ![...at_(x)].some(k => at_(y).has(k));
