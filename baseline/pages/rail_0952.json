@@ -56,7 +56,7 @@
 {"line":65,"what":"kind","columns":["Ex"],"text":"example day"}],"rows":[
 {"line":66,"type":"stop","stop":{"miles":"1399","at":"ar","name":"Albuquerque (A.T.&S.F.)"},"middle":"1399 ar Albuquerque (A.T.&S.F.)","bars":2,"cells":[{"c":0,"raw":"855","t":"time","h":8,"m":55,"pm":false,"min":535},{"c":1,"raw":"TueWedThuFriSatSunMon","t":"sign","signs":["TueWedThuFriSatSunMon"]}]},
 {"line":67,"type":"rule"},
-{"line":68,"type":"stop","stop":{"name":"..... lv Albuquerque (A.T.&S.F.)"},"middle":"..... lv Albuquerque (A.T.&S.F.)","bars":2,"cells":[{"c":0,"raw":"630","t":"time","h":6,"m":30,"pm":false,"min":390},{"c":1,"raw":"TueWedThuFriSatSunMon","t":"sign","signs":["TueWedThuFriSatSunMon"]}]}],"sides":2,"cols_line":62,"days_line":64,"days_bar":1,"uses":{"TueWedThuFriSatSunMon":"example day column \"By Days\", two days later"}},
+{"line":68,"type":"stop","stop":{"at":"lv","name":"Albuquerque (A.T.&S.F.)"},"middle":"..... lv Albuquerque (A.T.&S.F.)","bars":2,"cells":[{"c":0,"raw":"630","t":"time","h":6,"m":30,"pm":false,"min":390},{"c":1,"raw":"TueWedThuFriSatSunMon","t":"sign","signs":["TueWedThuFriSatSunMon"]}]}],"sides":2,"cols_line":62,"days_line":64,"days_bar":1,"uses":{"TueWedThuFriSatSunMon":"example day column \"By Days\", two days later"}},
 {"line":70,"type":"table","id":"E-GC-W","layout":"columns","title":"Williams and Grand Canyon motor coach (printed within the Westbound table)","head":[
 {"line":71,"key":"at","text":"0.12 0.39 0.55 0.43"},
 {"line":72,"key":"clock","text":"Mountain"},
@@ -137,7 +137,7 @@
 {"line":160,"what":"kind","columns":["Ex"],"text":"example day"}],"rows":[
 {"line":161,"type":"stop","stop":{"miles":"903","at":"ar","name":"Albuquerque (A.T.&S.F.)"},"middle":"903 ar Albuquerque (A.T.&S.F.)","bars":2,"cells":[{"c":0,"raw":"750p","t":"time","h":7,"m":50,"pm":true,"min":1190},{"c":1,"raw":"MonTueWedThuFriSatSun","t":"sign","signs":["MonTueWedThuFriSatSun"]}]},
 {"line":162,"type":"rule"},
-{"line":163,"type":"stop","stop":{"name":"..... lv Albuquerque (A.T.&S.F.)"},"middle":"..... lv Albuquerque (A.T.&S.F.)","bars":2,"cells":[{"c":0,"raw":"540p","t":"time","h":5,"m":40,"pm":true,"min":1060},{"c":1,"raw":"MonTueWedThuFriSatSun","t":"sign","signs":["MonTueWedThuFriSatSun"]}]}],"sides":2,"cols_line":157,"days_line":159,"days_bar":1,"uses":{"MonTueWedThuFriSatSun":"example day column \"By Days\", one day later"}},
+{"line":163,"type":"stop","stop":{"at":"lv","name":"Albuquerque (A.T.&S.F.)"},"middle":"..... lv Albuquerque (A.T.&S.F.)","bars":2,"cells":[{"c":0,"raw":"540p","t":"time","h":5,"m":40,"pm":true,"min":1060},{"c":1,"raw":"MonTueWedThuFriSatSun","t":"sign","signs":["MonTueWedThuFriSatSun"]}]}],"sides":2,"cols_line":157,"days_line":159,"days_bar":1,"uses":{"MonTueWedThuFriSatSun":"example day column \"By Days\", one day later"}},
 {"line":165,"type":"table","id":"E-GC-E","layout":"columns","title":"Williams and Grand Canyon motor coach (printed within the Eastbound table)","head":[
 {"line":166,"key":"at","text":"0.55 0.26 0.97 0.31"},
 {"line":167,"key":"clock","text":"Mountain"},

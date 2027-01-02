@@ -42,6 +42,12 @@ def cell(raw,known,fmt):
     if raw not in known and (WORD.match(raw) or re.search(r'\d',raw) or ' ' in raw): return c|dict(t='text',text=raw.replace('_',' '),**({'doubt':'looks like a time'} if re.fullmatch(r'\D{0,3}\d{3,4}\D{0,2}',raw) else {}))
     return c|dict(t='sign',signs=split(raw.rstrip('?'),known),**({'sure':False} if raw.endswith('?') else {}))
 def stop(s):
+    s=re.sub(r'^(?:\.(\d+)|(\d+)\.|\.{2,}|[↓↑])\s+(?=(?:lve?|arr?)\b)',lambda m:(m[1] or m[2] or '')+(' ' if m[1] or m[2] else ''),s,flags=re.I)      # '.0 lv Denver', '1024. Lv. Cheyenne'
+    s=re.sub(r'^(Lv|Ar)(▲)\s*(.*)$',r'\1 \3 {\2}',s)      # 'Ar▲Akron, Ohio'
+    # 'Houston arr. (Grand Central Sta.)', 'Canton lv {▲} A': what stands behind the sign belongs to the town. Not 'Fayetteville, Ar. (CCo)'
+    if z:=re.match(r'^(.*?[a-z.)}]),?:? (lve?|arr?)\.? ((?:\{[^}]*\}|\([^)]*\)|[A-Z★◊‡](?= |$)|[EW]S|[A-Z][\w.]+| )+)$',s,re.I) if not re.search(r', Ar\. \(',s) else None:
+        rest=z[3]; marks=''.join(' '+b for b in re.findall(r'\{[^}]*\}',rest)+[f'{{{x}}}' for x in re.findall(r'(?<![^ ])[A-Z★◊‡](?![^ ])',re.sub(r'\{[^}]*\}|\([^)]*\)','',rest))]); in_=' '.join(re.findall(r'\([^)]*\)',rest)); name_=' '.join(w for w in re.sub(r'\{[^}]*\}|\([^)]*\)','',rest).split() if len(w)>1)
+        if len(re.sub(r'\{[^}]*\}','',z[1]).strip())>2 and not re.fullmatch(r'(?i)[\d. ]*(?:lve?|arr?)',z[1]): s=' '.join(x for x in (re.sub(r'\s*\{[^}]*\}','',z[1]),in_,f'({name_})' if name_ else '',z[2]) if x)+''.join(' '+b for b in re.findall(r'\{[^}]*\}',z[1]))+marks
     m=re.match(r'^(?:(?P<miles>\d+(?:\.\d+)?)\s+)?(?:(?P<at>lv|ar|arr|lve|Lv|Ar|Lve|Arr|LV|AR|LVE|ARR|leave|arrive|Leave|Arrive|due|arrives)\.?\]?\s+(?:(?P<miles_>\d+(?:\.\d+)?)\s+(?=[A-Z]))?)?(?P<name>.*?)(?P<braces>(?:\s*\{[^}]*\})*)$',s); o={}
     if z:=m['miles'] or m['miles_']: o['miles']=z      # 'arr 237.6 Sparta' too
     if m['at']: o['at']='ar' if m['at'].lower()[0] in 'ad' else 'lv'      # 'due Oak Bluffs due'
