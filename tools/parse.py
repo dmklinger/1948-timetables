@@ -545,6 +545,15 @@ def table(P,t,i,far):
                 if len(far)==1 and to:
                     for k in to[:1]: k['joint']=True; k.pop('type',None); p['segs']=[[q,k] if (k['line']>q['line'])!=bool(up) else [k,q]]; p['by']='bus'; p['number']=None
                     break
+        for i_,p in enumerate(pieces):      # Hoboken 4:40, Newark 4:54 | k4:25 Passaic, k4:34, k5:03, k5:23 Rockaway | 5:43 Dover: on Saturdays a train from Passaic meets the Chicagoan at Dover, and that is no Saturday train itself
+            if p['by'] or p['link'] or p['feed'] or not p['back'] or not p['number']: continue
+            l_=[(g,q) for g in p['segs'] for q in g]; day_=lambda q:means(q['mark']).get('days') if q.get('mark') else None; n_=next((i for i,(_,q) in enumerate(l_) if not day_(q) or day_(q)!=p['days']),len(l_)); m_=lambda q:int(q['time'][:2])*60+int(q['time'][3:])
+            if 2<n_<=len(l_) and plain_town(l_[n_-1][1]['stop'])==plain_town(l_[n_-2][1]['stop']): n_-=1      # in Portland at 6:32, and out of it at 7:20: that is the train already
+            if n_<2 or n_==len(l_) or any(day_(q)==p['days'] for _,q in l_[n_+1:]): continue
+            o=next((o for o in reversed(pieces[:i_]) if o['number']==p['number'] and not(o['by'] or o['link'] or o['feed']) and o['segs'] and o['segs'][-1] and (m_(l_[n_][1])-m_(o['segs'][-1][-1]))%1440<=180 and o['days']!=p['days']),None)
+            if not o: continue
+            k=dict(l_[n_][1],joint=True); k.pop('type',None); ids={id(q) for _,q in l_[:n_]}; rest=[g for g in ([q for q in g if id(q) not in ids] for g in p['segs']) if g]
+            pieces.insert(i_+1,dict(p,segs=rest,back=False,went_back=False,waits=None,days=o['days'],dp=None)); p['segs']=[g for g in ([q for q in g if id(q) in ids] for g in p['segs']) if g]; p['link']='?'; plain_town(k['stop'])==plain_town(p['segs'][-1][-1]['stop']) or p['segs'][-1].append(k)
         aside(pieces,info,t['title'])
         guest=lambda p:p['by'] in('bus','ship','air') and p['by']!=col_by      # what stands in the column of a train for its passengers
         main=[p for p in pieces if not p['by'] or p['by']==col_by]; first=None if headed_ else next((p for p in main if p['days']),None)

@@ -1,0 +1,3 @@
+// the through cars of a name: DATA=dir node work/poc.mjs Pocahontas
+import fs from 'fs'; const root = new URL('../', import.meta.url), D = f => JSON.parse(fs.readFileSync(new URL(`${process.env.DATA || 'docs/data'}/${f}.json`, root), 'utf8')), { Network } = await import(new URL('docs/network.js', root)), n = new Network(D('places'), D('network'), D('runs'), D('connections'));
+for (const v of n.trips.filter(v => v.title === process.argv[2])) { const s = new Set(n.diagram(v).lanes.flatMap(l => (l.go || []).map(g => JSON.stringify(g).slice(0, 90)))); console.log(v.id, n.numberOf(v), n.ownerOf(v), n.diagram(v).lanes.length, [...s].slice(0, 12).join(' ')); }

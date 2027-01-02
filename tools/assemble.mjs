@@ -6,6 +6,8 @@ import { readFileSync } from 'fs'; import { DAY, mod, zone, sameClock, railed } 
 
 /** Two lines of a railroad to one junction, and no train goes by both (forks.txt): [the railroad, the towns of the one, those of the other]. */
 const FORKS = readFileSync(new URL('forks.txt', import.meta.url), 'utf8').split('\n').filter(l => l.includes('=') && l[0] !== '#').map(l => { const [firm, rest] = l.trim().split(/ =+ /); return Object.assign([firm, ...rest.split(' | ').map(t => t.split('; '))], { first: l.includes(' == ') }); });
+/** What the railroads call their trains in the lists of their cars (tools/train_list.py): 'Pennsylvania Railroad|173' is the Federal. */
+const LISTED = (() => { try { return JSON.parse(readFileSync(new URL('../work/names.json', import.meta.url), 'utf8')).numbers || {}; } catch { return {}; } })();
 const THROUGH = new Set([184, 185, 275, 408]);      // the pages of the railway guide that list through cars
 
 export class Assembly {
@@ -111,7 +113,10 @@ export class Assembly {
    */
   titleOf(z) {      // not one that only columns with other numbers give it, where its own table prints it alone and without: 364-512 is the Duluth-Superior Limited, and No. 514 brings the cars from Rapid City as well
     const nos = this.numbers(z).map(String), says = x => { const l = nos.length ? this.n.figures(x) : [], k = l.filter(f => nos.includes(f)).length; return k === l.length ? 1 : k ? .5 : .2; }, all = this.line(z).length || 1, votes = new Map(); let plain = 0; for (const { x, a, b } of this.cols[z]) { const t = this.n.title(x), w = (b - a + 1) / (this.n.start[x + 1] - this.n.start[x]); if (!t) { if (nos.length && !this.rank(x) && (l => l.length === 1 && nos.includes(l[0]))(this.n.figures(x))) plain++; continue; } const v = votes.get(t) || votes.set(t, [0, 0, 0]).get(t); v[2] = Math.max(v[2], says(x)); v[0] += w * says(x) * (.4 + .6 * Math.min(1, (b - a + 1) / all)); v[1] = Math.max(v[1], w); }
-    const l = [...votes].filter(([t, v]) => { this.along_ = 1; const s = v[1] >= .5 && !(plain && v[2] < .5) && this.suits(t, z); v[0] *= .5 + .5 * this.along_; return s; }).sort((p, q) => (this.suits(q[0], z) === 2 && q[1][0] > .4 * p[1][0]) - (this.suits(p[0], z) === 2 && p[1][0] > .4 * q[1][0]) || q[1][0] - p[1][0]); return l[0]?.[0] || '';
+    const l = [...votes].filter(([t, v]) => { this.along_ = 1; const s = v[1] >= .5 && !(plain && v[2] < .5) && this.suits(t, z); v[0] *= .5 + .5 * this.along_; return s; }).sort((p, q) => (this.suits(q[0], z) === 2 && q[1][0] > .4 * p[1][0]) - (this.suits(p[0], z) === 2 && p[1][0] > .4 * q[1][0]) || q[1][0] - p[1][0]); 
+    // the company's own list of its trains decides between them: No. 173 of the Pennsylvania is the Federal, though it has the Everglades' cars from Boston and a column of hers. Not in Florida, where the lists are by the road and a train has the number of two: No. 7 of the Seaboard is the Camellia, and the Cross Florida Day Service as well; nor Nos. 302 and 325 of the Boston & Maine, which are the Red Wing and the New Englander, by two ways to Montreal
+    const own = new Set(this.of[z].filter(([f]) => !/^(Seaboard|Florida East|Boston and M)/.test(f)).map(([f, no]) => LISTED[f + '|' + no]).filter(Boolean)), two = l.length > 1 && own.size === 1 && !own.has(l[0][0]) && l.find(([t]) => own.has(t)); if (two) { if (process.env.LOOK) console.log('LISTED', JSON.stringify(this.of[z]).slice(0, 60), two[0], 'not', l[0][0]); return two[0]; }
+    return l[0]?.[0] || '';
   }
   /** Under one name another company goes on with the same number: No. 39 of the Burlington is the Exposition Flyer, and so is No. 39 of the Western Pacific from Salt Lake City, though its own table does not say so. And what lies between two parts of the Montrealer is the Montrealer: No. 733 of the Boston & Maine. */
   handOn() {

@@ -220,6 +220,7 @@ def load(n,P=None):
                     if to:=placed(n[5:],t.get('table'),full_,part['town']):
                         m=re.fullmatch(r'(.*?, [A-Z]{2})(?: \((.*)\))?',to); c['stop']=m[1]; st['placed']+=1
                         if m[2]: c['housed']=f"{m[1].split(',')[0]} ({m[2]})"
+                if not x.get('mode') and not c.get('by') and re.match(r'(?:New York\W*(?:foot )?)?Liberty St',full_ if P else c['stop']): c['by']='ferry'      # foot of Liberty Street: the landing of the Central of New Jersey's ferries, for the trains of the Baltimore & Ohio and the Reading too
                 if x.get('mode') in('bus','ferry') and not c.get('by'): c['by']=x['mode']
                 if x.get('mode')=='ship': c['by']='ferry'      # the site has one word for what goes on water, till the ships get their own (Step 2)
             if x.get('mode')=='bus' and host is not None and host.get('mode') not in('bus','ship') and host.get('number'): x['beside']=host['number']      # the train in whose column it is printed: coaches.py ties it to that one
