@@ -11,6 +11,7 @@ def spell(t):
     for a,b in LONG: t=a.sub(b,t)
     return t
 def days(s):
+    if re.match(r'(?i)\W*example\b',s or ''): return None      # 'Example Monday': a sample trip told by its days, and no train of Mondays: the Texas Special
     s=spell(s)
     """'Daily, except Saturday and Sunday' -> 'mon_tue_wed_thu_fri'"""
     s=re.sub(r'\s+',' ',re.sub(r'(?i)\(except as (?:noted|shown)\.?\)\.?','',s)).strip(' .').lower(); hol='holiday' in s

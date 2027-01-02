@@ -1,0 +1,3 @@
+// the days of printed columns: DATA=dir node work/days_of.mjs 73495 73647      services with w<id>
+import fs from 'fs'; const J = f => JSON.parse(fs.readFileSync(f, 'utf8')), d = process.env.DATA || 'docs/data', { Network } = await import('../docs/network.js'), n = new Network(J(`${d}/places.json`), J(`${d}/network.json`), J(process.env.RUNS || `${d}/runs.json`), J(`${d}/connections.json`));
+for (const a of process.argv.slice(2)) if (a[0] === 'w') { const v = n.services[a.slice(1)]; console.log(a, n.numberOf(v), v.title, v.runs.slice(0, 8).map(x => x + ' ' + n.dayName(x) + ' ' + n.stopName(n.start[x]) + '>' + n.stopName(n.start[x + 1] - 1)).join(' | ')); } else console.log(a, n.dayName(+a), n.figures(+a).join());
