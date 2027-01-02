@@ -107,3 +107,12 @@ Number changes (user, 2027-01-02): where a train switches its number, like the T
 - **Numbers of parts** (units.mjs, `number_`): what the company's full tables print over most of the way. No. 5 from Minneapolis to Marmarth, Florida Special 187. `work/numbers.mjs` lists what is left (about 200 stretches, many of them one hop).
 - `tools/number_of.py`: branches in a train's column get the number of their own table.
 - **Checks rewritten** because a trip has one number and one name: Florida Special. Still to look at: Alamo, Morning Hiawatha (No. 5 beyond Minneapolis), Texan/T&P 15 and 21-11, Colorado Eagle 11.
+
+### State, 2027-01-02 05:20
+
+- Checks that fail: build 52: 71, 53: 67, 54: 65 (saved as t52, t53, t54: work/data_t54, runs0/trains/cars_t54.json, work/fails_t54.txt). 55 = 54 with the trips step again (pieces merged, see below).
+- **tools/restore.mjs** (first thing of the trips step, `LOOK=1 node work/try_restore.mjs runs0 dir` tries it in 8 s): `restore` puts back stops that a full table prints and no drawing shows, a last stop too (Mountaineer, Minneapolis 9:20 PM); `onward` lets a train go on where the same number of the same company leaves the town within the hour, or within five hours if any printed column runs through (Alamo in Houston); `fold` takes away a second line with the same stops.
+- **tools/units.mjs**: a piece on another train's drawing that goes with a trip of the same number all the way is that trip (`same`). tools/trips.mjs `ghosts` does it before the cutting by number.
+- **tools/join_runs.mjs** `sworn`: a name that a train's own columns give on three pages and more stays (Sunshine Special No. 1).
+- **Measures** (DATA=dir node work/X.mjs 0): `cuts` one train cut in two (134 in t52, 127 now; many of them rightly: other days, loops, trains that turn back), `twins` ghosts (76 to 58), `lost` stops on no page (105 to 84 trains with three or more).
+- Next: what is left of cuts and twins; the failures that came with 53: Scout cars from San Francisco drawn twice, Sunshine Special name on Nos. 101, 125, 821, 822, Water Level/Paul Revere leftover Syracuse to Rochester, No. 514 Clinton to Chicago (a leftover has the last hop), San Francisco Overland name on UP 28 and 36 from West Yellowstone, Champion 105/2507.
