@@ -44,3 +44,11 @@ Old site data of the last good build stays in docs/data in git until a build wit
 - Done and pushed: last/first far hops of overviews go to the train that makes them (assemble.mjs "LAST HOP", trips.mjs "OVER"); links take the whole joined train (Royal Gorge at Hoisington); Princeton/Flemington shuttles (from_baseline STUBS); names in shared headings only when undisputed (train_list: Chief is no longer No. 42); B&O keeps its last miles to New York; hotel stops of its coach lie in New York; Erie coaches checked on the page (good).
 - Base for comparing: work/data_t38, work/fails_t38.txt (113 wrong). Trial of the trips step alone: `sh work/try_share.sh`, then sections in the copy, result in work/data_s (111 wrong).
 - Real faults found, still open: Sportsman 46 ends at Kenova and lacks Portsmouth/Norfolk (47 has it); Royal Palm 3 lacks the Detroit cars; Mexico City printed straight after Galveston (MP 21); T&P 11 still has "Texarkana 5:30 > Marshall 8:40"; Cuba No. 1 cut at San Luis; Newport on p. 1180 (Quebec Central) is Newport, VT; C&O 42 from St. Louis; Paul Revere 97 in three pieces (Boston-Albany, 63 between, Toledo-Chicago); SF Overland 28 begins at Idaho Falls.
+
+## Jan 1, evening (rebuilds 40 and 41)
+
+- Erie coach: all corners, its train on its page, page quick again (rebuild 40, checked on :8948).
+- Lackawanna (asked Jan 1): the Hudson Tubes (33rd St. & 6th Ave., Cortlandt St.) are a local line and no ferry; the way into New York is the railroad's own ferry, Barclay St. and Christopher St. (`untubed()` in tools/from_baseline.py). In rebuild 41; to check after it: Nos. 2, 5, 8, 24, 26 (`node work/piers.mjs "^Delaware, Lack"`).
+- By the notes of their pages: UP 11/12 west of Green River (`STRETCH`), T&P 11 from Marshall and UP 53 from North Platte (`THENCE`). Cuba by the lines of its way (`WAYS`). Columbine, Cuba and the Sunday Crusader come with rebuild 42.
+- Names: a train gets the name over its column only if it or the one that comes back has it elsewhere.
+- Open: the Paul Revere's stretch west of Toledo is also a trip "97 Water Level" (trace with work/trace.py).
