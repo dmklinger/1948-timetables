@@ -1,0 +1,3 @@
+// one trip with its stops, kinds and sources: DATA=dir node work/trip_of.mjs id,id
+import fs from 'fs'; const J=f=>JSON.parse(fs.readFileSync(f,'utf8')),d=process.env.DATA||'docs/data',{Network}=await import('../docs/network.js?v=x'),n=new Network(J(d+'/places.json'),J(d+'/network.json'),J(d+'/runs.json')),hm=m=>`${m/60%24|0}:${String(m%60).padStart(2,'0')}`;
+for(const a of process.argv[2].split(',')){const v=n.trips.find(v=>v.id==a);console.log(a,n.address(v),n.numberOf?.(v));for(const x of v.runs){const s=n.source(x);console.log('  run',x,x<n.printed?'printed':'made',s.page,s.table,n.no[x]);let o=[];for(let c=n.start[x];c<n.start[x+1];c++)o.push(`${n.stopName(c)} ${hm(n.T[c])}/${n.F[c]}`);console.log('   ',o.join(', ').slice(0,700));}}

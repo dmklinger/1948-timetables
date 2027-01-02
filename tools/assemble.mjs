@@ -289,6 +289,9 @@ export class Assembly {
         if (out) { (this.dry ??= []).push([L[0].x, out.map(k => k.c)]); take(out); more = true; }
       }
     }
+    // and a boat that no table has is none: the Lark stands in Oakland at 8:42 with the cars of the one column, and leaves San Francisco at 9:00 with those of the other
+    { const K = L.filter(k => this.known(k.c)), near = (a, b) => mod(a - b) === 0, sails = (p, q) => this.having(town(q)).some(x => { for (let c = n.start[x] + 1; c < n.start[x + 1]; c++) if (n.P[c] === town(q) && n.P[c - 1] === town(p) && (near(n.T[c], q.t) || near(n.T[c - 1], p.t))) return true; return false; });
+      for (let i = 1; i < K.length; i++) if (town(K[i]) !== town(K[i - 1]) && n.by(K[i - 1].c, K[i].c) === 'ferry' && !sails(K[i - 1], K[i])) { take(2 * i <= K.length ? K.slice(0, i) : K.slice(i)); break; } }
   }
   /** The end of a branch is no stop on the way: from Louisville the trains go back by North Vernon to Cincinnati, and that is where the cars for Louisville left this one. Such stops are taken out, or the next ones if they are fewer: Montreal 11:15 below Quebec 9:30. from: the same for a branch that comes in, Fairmont above Grafton. Where every train there is turns back it need not be far off the way: the cars from Pacific Grove meet the Daylight in Salinas. tips: the terminals of its name, which are no branch */
   spurs(L, put, from, tips) {

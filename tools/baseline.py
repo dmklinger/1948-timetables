@@ -42,11 +42,11 @@ def cell(raw,known,fmt):
     if raw not in known and (WORD.match(raw) or re.search(r'\d',raw) or ' ' in raw): return c|dict(t='text',text=raw.replace('_',' '),**({'doubt':'looks like a time'} if re.fullmatch(r'\D{0,3}\d{3,4}\D{0,2}',raw) else {}))
     return c|dict(t='sign',signs=split(raw.rstrip('?'),known),**({'sure':False} if raw.endswith('?') else {}))
 def stop(s):
-    m=re.match(r'^(?:(?P<miles>\d+(?:\.\d+)?)\s+)?(?:(?P<at>lv|ar|arr|lve|Lv|Ar|Lve|Arr|LV|AR|LVE|ARR|leave|arrive|Leave|Arrive)\.?\]?\s+(?:(?P<miles_>\d+(?:\.\d+)?)\s+(?=[A-Z]))?)?(?P<name>.*?)(?P<braces>(?:\s*\{[^}]*\})*)$',s); o={}
+    m=re.match(r'^(?:(?P<miles>\d+(?:\.\d+)?)\s+)?(?:(?P<at>lv|ar|arr|lve|Lv|Ar|Lve|Arr|LV|AR|LVE|ARR|leave|arrive|Leave|Arrive|due|arrives)\.?\]?\s+(?:(?P<miles_>\d+(?:\.\d+)?)\s+(?=[A-Z]))?)?(?P<name>.*?)(?P<braces>(?:\s*\{[^}]*\})*)$',s); o={}
     if z:=m['miles'] or m['miles_']: o['miles']=z      # 'arr 237.6 Sparta' too
-    if m['at']: o['at']='ar' if m['at'].lower().startswith('a') else 'lv'
-    o['name']=m['name'].strip()
-    if z:=re.match(r'^(.+?),? \[?(lv|ar|lve|arr|leave|arrive)\.?$',o['name'],re.I): o['name']=z[1]; o['at_right']='ar' if z[2].lower().startswith('a') else 'lv'      # 'arr. Trinidad lve.': the second is for the columns on the right
+    if m['at']: o['at']='ar' if m['at'].lower()[0] in 'ad' else 'lv'      # 'due Oak Bluffs due'
+    o['name']=re.sub(r'^bay (?=City)','Bay ',m['name'].strip())
+    if z:=re.match(r'^(.+?),? \[?(lv|ar|lve|arr|leave|arrive|(?-i:due))\.?$',o['name'],re.I): o['name']=z[1]; o['at_right']='ar' if z[2].lower()[0] in 'ad' else 'lv'      # 'arr. Trinidad lve.': the second is for the columns on the right
     for b in re.findall(r'\{([^}]*)\}',m['braces']):
         if b.startswith('='): o['means']=b[1:].strip()
         elif b=='ditto': o['ditto']=True
