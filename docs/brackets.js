@@ -1,7 +1,7 @@
 // Timetables as brackets along a line, each from its first station to its last, with the name written upward: beside the stops of a train (diagram.js), the stations of a timetable (timetable.js) and the lines of an operator (operator.js).
 // On the other side of the line of a train stand, drawn the same way, the numbers and companies it runs by.
-import { MANY } from './timetables.js?v=54dc5309';
-import { net, tables, places, esc, swatch, numbered, tripLink, lineName, lineHref, firmsIn, town, tips, fullName } from './ui.js?v=54dc5309';
+import { MANY } from './timetables.js?v=9e45d37f';
+import { net, tables, places, esc, swatch, numbered, tripLink, lineName, lineHref, firmsIn, town, tips, fullName } from './ui.js?v=9e45d37f';
 
 const pen = document.createElement('canvas').getContext('2d'), LINE = 22, TWO = 35, THREE = 49;      // the room of a bracket whose name stands on one line, on two, and on three
 const wide = t => { pen.font = `12px ${getComputedStyle(document.body).fontFamily}`; return pen.measureText(t).width; };

@@ -1,9 +1,9 @@
 // The departures of a place: which ways it can be left, and every train and bus. All of it stands ready in the file of the town (rows.js); the trains themselves are loaded when a row is opened.
-import { $, esc, who, ready, clock, early, limits, doubt, guessed, heading, href, kindWord, mode, company, stationName, sortBy, heads, bar, fill, dayChoice, modeChoice, afterChoice, orderChoice, NOTE, firmKey } from './ui.js?v=54dc5309';
-import { word, COMPASS } from './network.js?v=54dc5309';
-import { runsOn } from './timetables.js?v=54dc5309';
-import { directions } from './directions.js?v=54dc5309';
-import { openDeparture } from './trip.js?v=54dc5309';
+import { $, esc, who, ready, clock, early, limits, doubt, guessed, heading, href, kindWord, mode, company, stationName, sortBy, heads, bar, fill, dayChoice, modeChoice, afterChoice, orderChoice, NOTE, firmKey } from './ui.js?v=9e45d37f';
+import { word, COMPASS } from './network.js?v=9e45d37f';
+import { runsOn } from './timetables.js?v=9e45d37f';
+import { directions } from './directions.js?v=9e45d37f';
+import { openDeparture } from './trip.js?v=9e45d37f';
 
 const firmOf = r => who.ops[r.firm - 1], endsOf = r => r.to.map(([l]) => l).join(' / ');
 /** The same with the ferry or bus that the last way goes by, or the first one from here: said once for all that stand before it. */

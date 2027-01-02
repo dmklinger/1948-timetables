@@ -1,14 +1,14 @@
 // The frame of the site: the search form, the address in the browser, and which page it stands for. The pages are in files of their own; what they share is in ui.js.
-import { $, esc, href, placesReady, headReady, ready, townBoard, bySlug, net, tables, callName, lineName, fullName, hideTip } from './ui.js?v=54dc5309';
-import { field, match, stationsOf } from './search.js?v=54dc5309';
-import { word } from './network.js?v=54dc5309';
-import { boardPage } from './board.js?v=54dc5309';
-import { routesPage } from './routes.js?v=54dc5309';
-import { tripPage } from './trip.js?v=54dc5309';
-import { timetablePage } from './timetable.js?v=54dc5309';
-import { operatorPage } from './operator.js?v=54dc5309';
-import { aboutPage } from './about.js?v=54dc5309';
-import { trainsPage, operatorsPage, timetablesPage } from './lists.js?v=54dc5309';
+import { $, esc, href, placesReady, headReady, ready, townBoard, bySlug, net, tables, callName, lineName, fullName, hideTip } from './ui.js?v=9e45d37f';
+import { field, match, stationsOf } from './search.js?v=9e45d37f';
+import { word } from './network.js?v=9e45d37f';
+import { boardPage } from './board.js?v=9e45d37f';
+import { routesPage } from './routes.js?v=9e45d37f';
+import { tripPage } from './trip.js?v=9e45d37f';
+import { timetablePage } from './timetable.js?v=9e45d37f';
+import { operatorPage } from './operator.js?v=9e45d37f';
+import { aboutPage } from './about.js?v=9e45d37f';
+import { trainsPage, operatorsPage, timetablesPage } from './lists.js?v=9e45d37f';
 
 const from = field($('#from'), $('#from-list'), true), to = field($('#to'), $('#to-list'), false), LATE = 'The timetable data could not be loaded. Check your connection and reload the page.';
 /** To another page, from its top. again: where the same thing is on the next page, a choice in a drawing that stays where it is. */

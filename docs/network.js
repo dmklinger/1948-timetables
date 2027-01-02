@@ -193,10 +193,10 @@ export class Network {
     const v = this.service(x), l = []; if (!v || !this.whose.has(v.web)) return v; if (b < 0) { b = a + 1; while (b < this.start[x + 1] - 1 && (this.P[b] < 0 || this.P[b] === this.P[a])) b++; } if (b >= this.start[x + 1]) { b = this.start[x + 1] - 1; a = Math.max(this.start[x], b - 1); }
     for (let c = a; c <= b; c++) l.push([this.P[c], this.T[c]]); return this.tripAlong(v, l);
   }
-  /** The trips that a run is between two of its lines, one after the other, as its through cars go from train to train: [{ v, from, to: the lines }]. A hop that is on no page counts to the one before. */
+  /** The trips that a run is between two of its lines, one after the other, as its through cars go from train to train: [{ v, from, to: the lines }]. A hop that is on no page counts to the one before, and so does a ferry: the boat of 8:30 from Oakland Pier took the passengers of two trains, and is neither's. */
   tripsOn(x, a, b) {
     const v = this.service(x), out = []; if (!v) return out; if (!this.whose.has(v.web)) return [{ v, from: a, to: b }]; const web = this.sheet(v); let was = a, first = a;
-    for (let c = a + 1; c <= b; c++) { if (this.P[c] < 0) continue; if (this.P[was] >= 0 && this.P[was] !== this.P[c]) { const o = this.ownerAt(web, this.P[was], this.T[was], this.P[c], this.T[c], out.at(-1)?.v); if (o && o !== out.at(-1)?.v) { out.push({ v: o, from: first, to: c }); } else if (out.length) out.at(-1).to = c; if (out.length) first = c; } was = c; }
+    for (let c = a + 1; c <= b; c++) { if (this.P[c] < 0) continue; if (this.P[was] >= 0 && this.P[was] !== this.P[c]) { const o = out.length && this.by(was, c) === 'ferry' ? null : this.ownerAt(web, this.P[was], this.T[was], this.P[c], this.T[c], out.at(-1)?.v); if (o && o !== out.at(-1)?.v) { out.push({ v: o, from: first, to: c }); } else if (out.length) out.at(-1).to = c; if (out.length) first = c; } was = c; }
     return out.length ? out : [{ v, from: a, to: b }];
   }
   /** Whether cars go over between two trips: the page of one has the other. */

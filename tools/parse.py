@@ -304,7 +304,7 @@ def aside(pieces,info,title=''):
                 cut=j+1 if wait<wait_ else e+1
                 if wait+10<wait_ or wait<=wait_+10 and len(B)>len(A)-cut or len(A)-cut==1 and len(B)>1 and rank(B[-1])<=rank(A[-1]): S=out=A[cut:]
             if S: pass
-            elif before and 1<len(out)<=len(B) and town(out[0])==town(before[-1]) and (at(out[0])-at(before[-1]))%1440<=180 and (at(B[0])-at(before[-1]))%1440<=180: S=out
+            elif before and not(before[-1].get('type')=='arrive' and B[0].get('type')=='depart' and town(B[0])!=town(before[-1])) and 1<len(out)<=len(B) and town(out[0])==town(before[-1]) and (at(out[0])-at(before[-1]))%1440<=180 and (at(B[0])-at(before[-1]))%1440<=180: S=out
             elif after and 1<len(into)<=len(A) and town(into[-1])==town(after[0]) and (at(after[0])-at(into[-1]))%1440<=180 and (at(after[0])-at(A[-1]))%1440<=180: S=into
         if S is None: alive.append(b); continue
         ids={id(q) for q in S}; keep=lambda p,yes:[z for s in p['segs'] if (z:=[q for q in s if (id(q) in ids)==yes])]
@@ -369,7 +369,10 @@ def table(P,t,i,far):
     def of(c,k):
         h=t['columns'][c]['head'] if c<len(t['columns']) else '-'; n=[j for j,x in enumerate(t['columns']) if x['head']==h].index(c)+1 if c<len(t['columns']) else 1
         return [a for key in ('all',f'#{c+1}',h if n==1 else None,f'{h}@{n}') if key and key!='-' for a in about.get(key,()) if a['what']==k]
-    if t['layout']=='across': return base|dict(trips=across(t,means,of),stops=[c['head'] for c in t['columns'][1:]])
+    def liner(q):
+        "the star before the first time of a train: '★ = Electroliners'"
+        return next((m[1].title() for z in q.get('mark') or '' if (m:=LINER.match(t['uses'].get(z) or (own.get(z) or {}).get('text') or ''))),None)
+    if t['layout']=='across': return base|dict(trips=[x|({'train_name':w} if not x.get('train_name') and (w:=liner(x['segments'][0][0])) else {}) for x in across(t,means,of)],stops=[c['head'] for c in t['columns'][1:]])
     if t['layout']=='departures': base['departures']=True
     beside_note=next((z for n in [*t.get('notes',[]),*P['notes']] for z in [n if isinstance(n,str) else ' '.join(n['text']) if isinstance(n.get('text'),list) else n.get('text') or ''] if re.search(r'(?i)motor coach service direct (to|from) trainside',z)),None)      # printed upwards beside the rows of New York: 'Baltimore & Ohio Motor Coach Service direct to trainside, Jersey City': all that has no miles there, but the ferry's own station
     midtown=re.compile(r'(?i)42d St\w*\W*Sta|Eagle B\w*dg')      # the same coaches in the other tables of the Baltimore & Ohio, which say nothing of them: 42d Street Station, Brooklyn (Eagle Bldg)
@@ -421,7 +424,7 @@ def table(P,t,i,far):
             if x and x['t']=='head': w_=None
             elif x and x['t']=='text' and re.fullmatch(r'(?i)\W*(bus|motor coach|mix(ed)?|train|rail|motor|loc|fht|freight)\W*',x['text']): w_='bus' if re.search(r'(?i)bus|coach',x['text']) else None
             worded[r['line']]=w_
-        pieces=[]; cur=None; over=None; number=None if col['head']=='-' else re.sub(r'(?i)-?bus\.?-?','',col['head']) if both else col['head']; num=number; gap=True; last=prior=None; lasts={}; fresh=ruled=road=over_road=False; flags=[]; spare=[]; barred=headed_=False; cut_=0
+        pieces=[]; cur=None; again=False; over=None; number=None if col['head']=='-' else re.sub(r'(?i)-?bus\.?-?','',col['head']) if both else col['head']; num=number; gap=True; last=prior=None; lasts={}; fresh=ruled=road=over_road=False; flags=[]; spare=[]; barred=headed_=False; cut_=0
         halves=sum('dots' in x['split'] for r,x in L if x and x['t']=='time' and x.get('split'))>=3; pair=re.match(r'([^\W_]+)/([^\W_]+)(-.*)?$',num or '') if halves else None      # '119/173-375-3': two trains side by side in one column, New York 3:20 in its left half and Boston 11:00 PM in its right half, till both come together
         if pair: number=num=pair[1]+(pair[3] or '')
         # upwards the number of a lower train stands above its times: it is met after them
@@ -491,15 +494,19 @@ def table(P,t,i,far):
             if back and (last-x['min'])%1440<=125 and prior and (prior[0]==here[0] or here[1] and prior[1]!=here[1] and (prior[1] or not over_road) or (last-x['min'])%1440<60 and (any(min(prior[2],r['line'])<=l<=max(prior[2],r['line']) for l in turns) or two_ and prior[1]!=here[1])): back=False      # North Platte (C. T.) 7:01, North Platte (M. T.) 6:02, or a line '(Central time.)' between Lima 4:24 and Decatur 4:15: the clock is set back, not the train
             # Denver 9:25 | (D. & R. G. W. R.R.) Denver 2:00: who waits three hours for what stands behind a line has another train before them
             if cur is not None and ruled and way=='bus'==cur['by'] and any(cur['segs']) and here[0]==plain_town(cur['segs'][0][0]['stop']) and len({plain_town(q_['stop']) for g_ in cur['segs'] for q_ in g_})>1: fresh=True      # Salinas 5:50, Pacific Grove 6:50 | Salinas 7:00, Santa Cruz 8:50: two buses
+            # Birmingham 2:15, Atlanta 7:45, Jacksonville 8:19 | Birmingham 2:15 PM, Montgomery 5:15: the block begins again in a town that the bus has passed, and the one that came to Jacksonville does not go on from there, though the clock would allow it
+            if cur is not None and ruled and not back and (way=='bus' or way is None and P['page'].startswith('bus')) and cur['by']==way and q.get('type')=='depart' and prior and prior[0]!=here[0] and any(plain_town(q_['stop'])==here[0] for o_ in pieces if o_['by']==way and o_['number']==num for g_ in o_['segs'] for q_ in g_): fresh=again=True
+            # ar St. Louis 8:30 | lv Chicago 9:35, lv Indianapolis 1:45 PM: the table says that the one comes in and that the other leaves, in another town, and has 'lv St. Louis 9:10' further on. Great Notch 11:17 | Little Falls 11:22 is one train
+            if cur is not None and ruled and not back and not(link or fd) and cur['by']==way and cur['link']==link and q.get('type')=='depart' and prior and prior[0]!=here[0] and cur['segs'] and cur['segs'][-1] and (z_:=cur['segs'][-1][-1]).get('type')=='arrive' and not('rail_0026'<P['page']<'rail_0040') and t['layout']!='departures' and goes_on(L,r,prior[0],int(z_['time'][:2])*60+int(z_['time'][3:]),col['side']=='right'): fresh=again=True
             waits=cur is not None and last is not None and ruled and (road or own_) and num and not(way or link or cur['by'] or cur['link']) and prior and prior[0]==here[0] and 180<=(x['min']-last)%1440<=900 and t['layout']!='departures'
             if fd: back=len(fd)>2 and last is not None and (x['min']-last)%1440>900      # New York 7:30 PM, St. Louis 3:55 PM: twenty hours, and one train
             prior=here; road=over_road=False
             same=cur is not None and cur['by'] in(way,None if way=='ferry' else way) and cur['link']==link and cur['number']==num and cur['feed']==fd and (cur['mark']==mark or way=='ferry') and not back and not fresh and not waits and not(way=='bus' and cur['route']!=info[r['line']]['route'])
             # a block between two lines is over, and the train goes on from the town where it had come in: Bethlehem 9:58 | Philadelphia 8:05, Jenkintown 8:25 | Bethlehem 10:07
             old=next((p for p in reversed(pieces) if p is not cur and p['number']==num and p['by']==way and not p['link'] and not p['feed'] and p['segs'][-1] and p['end'][0]==here[0] and 0<=x['min']-p['end'][1]<=180),None) if ruled and cur and way in(None,'bus') and not(link or fd) and cur.get('end',('',0))[0]!=here[0] and t['layout']!='departures' else None; ruled=False
-            if old: cur=old; gap=True; fresh=False; same=True
+            if old: cur=old; gap=True; fresh=again=False; same=True
             if not same or t['layout']=='departures':
-                cur=dict(number=num,by=None if way=='ferry' else way,firm=firm,link=link,mark=None if way=='ferry' else mark,days=over,segs=[],back=back or fresh or waits,went_back=back and not fresh and not waits,waits=cur if waits else None,dp=None,feed=fd,barred=barred); barred=False; pieces.append(cur); cur['route']=info[r['line']]['route']; cur['said']=' '.join([info[r['line']]['said'] or '',*(t['uses'].get(z) or (own.get(z) or {}).get('text') or '' for z in [*x.get('signs',[]),*r['stop'].get('marks',[])])]).strip(); gap=True; fresh=False
+                cur=dict(number=num,by=None if way=='ferry' else way,firm=firm,link=link,mark=None if way=='ferry' else mark,days=over,segs=[],back=back or fresh or waits,went_back=again or back and not fresh and not waits,waits=cur if waits else None,dp=None,feed=fd,barred=barred,again=again); barred=again=False; pieces.append(cur); cur['route']=info[r['line']]['route']; cur['said']=' '.join([info[r['line']]['said'] or '',*(t['uses'].get(z) or (own.get(z) or {}).get('text') or '' for z in [*x.get('signs',[]),*r['stop'].get('marks',[])])]).strip(); gap=True; fresh=False
             if gap: cur['segs'].append([]); gap=False
             if own_ and (cur['days'] in(None,over)): cur['days']=own_; cur['dp']=''.join(x['signs'])
             elif own_ and own_!=cur['days'] and cur['segs'][-1]: q['days_here']=own_
@@ -554,6 +561,8 @@ def table(P,t,i,far):
             if not o: continue
             k=dict(l_[n_][1],joint=True); k.pop('type',None); ids={id(q) for _,q in l_[:n_]}; rest=[g for g in ([q for q in g if id(q) not in ids] for g in p['segs']) if g]
             pieces.insert(i_+1,dict(p,segs=rest,back=False,went_back=False,waits=None,days=o['days'],dp=None)); p['segs']=[g for g in ([q for q in g if id(q) in ids] for g in p['segs']) if g]; p['link']='?'; plain_town(k['stop'])==plain_town(p['segs'][-1][-1]['stop']) or p['segs'][-1].append(k)
+        for i_ in range(len(pieces)-1,0,-1):      # a block with one time in this column is no bus of its own: it stays with what stands above it
+            if pieces[i_].get('again') and sum(map(len,pieces[i_]['segs']))==1: pieces[i_-1]['segs']+=pieces[i_]['segs']; del pieces[i_]
         aside(pieces,info,t['title'])
         guest=lambda p:p['by'] in('bus','ship','air') and p['by']!=col_by      # what stands in the column of a train for its passengers
         main=[p for p in pieces if not p['by'] or p['by']==col_by]; first=None if headed_ else next((p for p in main if p['days']),None)
@@ -600,7 +609,7 @@ def table(P,t,i,far):
             if (kd_:=kd_ or next((m['kind'] for m in mg_ if m.get('kind')),None)) and not p['by']:
                 for q in p['calls']: q.setdefault('kind',kd_)
             if (tr_:=next((m['traction'] for m in mg_ if m.get('traction')),None)) and not p['by']: x['traction']=tr_
-            name=name or nm_
+            name=name or nm_ or (None if p['by'] else liner(p['calls'][0]))
             if name and not guest(p): x.update({k:v for k,v in zip(('train_name','about'),train(name)) if v})
             if over_it: x['name_of_column']=over_it
             if p['by']: x['mode']=p['by']
@@ -702,6 +711,11 @@ def across(t,means,of):
             joint=(True,on) if Z[0][0]['kind']=='depart' and on else (False,off) if off else None
             for x in trips_of(Z,link,joint): x['meets']=head; x['days']=x['days'] or out[head]['days']; out.append(x)
     return out
+def goes_on(L,row,town,t,right):
+    "does the column say further on, below another town, when the train leaves the town it came to? Within twelve hours"
+    i=next(i for i,(r,_) in enumerate(L) if r is row)
+    return any(x and x['t']=='time' and r['type']=='stop' and plain_town(r['stop']['name'])==town and (r['stop'].get('at_right') if right and 'at_right' in r['stop'] else r['stop'].get('at'))=='lv' and (x['min']-t)%1440<=720 for r,x in L[i+1:])
+LINER=re.compile(r'(?i)(?:the )?(electroliner)s?\b')
 class Far:
     """signs that another page of the guide explains"""
     def __init__(s): s.by=None

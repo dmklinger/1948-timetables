@@ -1,5 +1,5 @@
 // The companies: their colours and what each of them is called. All pages need this, and only this small part of the data. No page code in here.
-import { word } from './network.js?v=54dc5309';
+import { word } from './network.js?v=9e45d37f';
 
 export class Companies {
   /** ops: the name of every company, as the tables have it; data: { colours: [[company, colour]], shorts: [the short name of every company], called: { company: [other names it goes by] } } */
