@@ -105,14 +105,73 @@ def blocks_(trips,own,ends):
         for b in tail:
             at=[i for i,c in enumerate(main) if bare(c)==next(ends[bare(c)] for c in b if bare(c) in ends)]; first=(b[0]['line']<main[at[0]]['line'])!=(way=='up'); out.append(whole(l[0],b+main[at[0]:] if first else main[:at[-1]+1]+b))
     return out
+# 'No. 1 connection to Marshall Dallas or Fort Worth, thence No. 11': over the column stands 1-11, and no train is both. Above that town it is the one, from there on the other: the cars change trains, and the column goes on
+THENCE={('rail_0769','1-11'):('Marshall','1','11')}
+def thence(n,trips):      # the first part goes to the end: others name the trips they meet by their place
+    more=[]
+    for x in trips:
+        if not (v:=THENCE.get((n,x.get('number')))): yield x; continue
+        C=[c for s in x['segments'] for c in s]; i=next(i for i,c in enumerate(C) if c['stop'].startswith(v[0])); day=C[i].get('day_offset') or 0
+        more.append(dict(x,number=v[1],segments=[C[:i]]))
+        yield dict(x,number=v[2],segments=[[{**{k:w for k,w in c.items() if k!='day_offset'},**({'day_offset':d} if (d:=(c.get('day_offset') or 0)-day) else {})} for c in C[i:]]])
+    yield from more
+TUBES_=re.compile(r'(?i)^Hudson Tubes'); FERRIES_=re.compile(r'(?:D\.L\.&W\. Ferries|^)\W*(?:\{ditto\} )?(Barclay|Christopher) St(?:reet|\.)')
+def untubed(trips):
+    """New York: Hudson Tubes 33d St. 10:00, Cortlandt St. 10:07 | D.L.&W. Ferries Barclay St. 10:00, Christopher St. 10:10 | Hoboken 10:30: the tubes are a local line to the same train and the ferries are the railroad's own. Where a column prints both, the way into the city is the ferry; the tubes stay in data/parsed.
+    What hung on a part that had only the tubes has its place -> how many times"""
+    by={}; n=0
+    for x in trips: by.setdefault((x.get('column'),x['direction']),[]).append(x)
+    boats={k for k,l in by.items() if any(FERRIES_.search(c['stop']) for x in l for s in x['segments'] for c in s)}
+    for i,x in enumerate(trips):
+        if (x.get('column'),x['direction']) not in boats: continue
+        l=[[c for c in s if not TUBES_.match(c['stop'])] for s in x['segments']]; m=sum(map(len,x['segments']))-sum(map(len,l))
+        if m: n+=m; x['segments']=[s for s in l if s]
+        for c in (c for s in x['segments'] for c in s):
+            if w:=FERRIES_.search(c['stop']): c['stop']=f'New York ({w[1]} Street Ferry)'; c['by']='ferry'
+    for i,x in enumerate(trips):
+        if x['segments']: continue
+        L=[j for j,y in enumerate(trips) if j!=i and y['segments'] and i in(y.get('branch'),y.get('meets'))]
+        if not L: continue
+        j=max(L,key=lambda j:sum(map(len,trips[j]['segments']))); y={k:v for k,v in trips[j].items() if k not in('branch','meets')}; trips[j]=dict(trips[j],segments=[]); trips[i]=y
+    return n
+# 'Train No. 11 between Green River and Portland', 'Train No. 12 between Portland and Green River': over the columns stand 9-3-11, 1-3-11 and 12-4-28, and No. 3 goes on from Green River to Ogden -> [pages, number, the town where it begins or ends, towns that only it has]
+STRETCH=[(('rail_0833','rail_0846','rail_0850'),n,'Green River',re.compile('(?:Pocatello|American Falls|Minidoka|Shoshone|Twin Falls|Boise|Nampa|Gooding|Glenn|Mountain Home|Buhl|Huntington|Baker|La Grande|Pendleton|The Dalles|Portland|Tacoma|Seattle|Spokane|West Yellowstone)\\b')) for n in('11','12')]
+def stretch(n,trips):
+    """The stretch of a column where its train has a number of its own, by a note of the page, is a train of its own in the same column. What branches off it there goes with it -> how many there were"""
+    k=0
+    for pages,no,town,its in STRETCH:
+        if n not in pages: continue
+        L=[i for i,x in enumerate(trips) if no in str(x.get('number') or '').split('-') and len(str(x['number']).split('-'))>1]
+        cells=lambda x:[c for s in x['segments'] for c in s]; has=lambda x:any(its.match(c['stop']) for c in cells(x)); place={}
+        for i in L:
+            x=trips[i]; C=cells(x); rest='-'.join(v for v in x['number'].split('-') if v!=no)
+            if not has(x): x['number']=rest; continue
+            at=[j for j,c in enumerate(C) if c['stop'].startswith(town)]; first=next(j for j,c in enumerate(C) if its.match(c['stop'])); down=not at or at[-1]<first
+            a,b=(at[-1] if down else 0) if at else 0,(len(C) if down else at[0]+1) if at else len(C); mine=C[a:b]; other=C[:a+(1 if C[a]['type']=='arrive' else 0)] if down else C[b:]; day=mine[0].get('day_offset') or 0
+            own=dict({k:v for k,v in x.items() if k not in('branch','meets')},number=no,segments=[[{**{k:v for k,v in c.items() if k!='day_offset'},**({'day_offset':d} if (d:=(c.get('day_offset') or 0)-day) else {})} for c in mine]]); k+=1
+            if at and len(other)>1:
+                d0=other[0].get('day_offset') or 0; x['number']=rest; x['segments']=[[{**{k:v for k,v in c.items() if k!='day_offset'},**({'day_offset':d} if (d:=(c.get('day_offset') or 0)-d0) else {})} for c in other]]; place[i]=len(trips); trips.append(own)
+            elif at: trips[i]=own
+            else: x['number']=no      # a part that lies beyond: it stays with what it branches off
+        for col in {(trips[i]['at']['column'],trips[i]['direction']) for i in L}:      # the two sides of Green River: what hung on the column hangs on the one where it is
+            M=[i for i in (*L,*place.values()) if (trips[i]['at']['column'],trips[i]['direction'])==col]; both=[max((i for i in M if (trips[i]['number']==no)==w and len(cells(trips[i]))>3),key=lambda i:(any(c['stop'].startswith(town) for c in cells(trips[i])),len(cells(trips[i]))),default=None) for w in(False,True)]
+            for i in [i for i,x in enumerate(trips) if i in M or x.get('branch',x.get('meets')) in M]:
+                side=has(trips[i]); to=both[side]
+                if i in both: trips[i]={k:v for k,v in trips[i].items() if k not in('branch','meets')}
+                elif to is not None and (w:=next((w for w in('branch','meets') if w in trips[i]),None)): trips[i][w]=to; trips[i]['number']=trips[to]['number'] if i in M else trips[i].get('number')
+    return k
 def load(n,P=None):
     d=json.loads((IN/f'{n}.json').read_text(encoding='utf8')); st=Counter()
     F={x['operator'] for t in d['tables'] for x in t['trips'] if x.get('operator')}; full={f:max((g for g in F if g.startswith(f)),key=len) for f in F}      # 'Reading Transportation' and 'Reading Transportation Co.' on one page
     st['freight trains that take passengers']=len(list(ridden(d['tables'])))
     for t in d['tables']:
         if b:=next((v for (p,w),v in BLOCKS.items() if p==n and w in (t.get('title') or '')),None): t['trips']=blocks_(t['trips'],*b)
+        t['trips']=list(thence(n,t['trips']))
+        st['times of the Hudson Tubes beside a ferry']+=untubed(t['trips'])
+        st['stretches with a number of their own, by a note']+=stretch(n,t['trips'])
         clock_heading(t,n[:4]); out=[]; new={}
         for i,x in enumerate(t['trips']):
+            if not x['segments']: continue
             if freight(x): st['freight']+=1; continue
             if x.get('mode')=='air': st['air']+=1; continue      # 'Havana (Pan-Am. Airways) 2:00 PM' in the column of a train: it stays in data/parsed, and comes with the timetables of the air (Step 2)
             n_=len(x['segments']); x=dict(x,segments=one(x,t['trips'])); st['pieces of a train in one']+=n_-len(x['segments']); calls=[c for s in x['segments'] for c in s]
