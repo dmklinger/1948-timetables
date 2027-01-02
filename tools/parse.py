@@ -376,8 +376,8 @@ def table(P,t,i,far):
     if t['layout']=='across': return base|dict(trips=[x|({'train_name':w} if not x.get('train_name') and (w:=liner(x['segments'][0][0])) else {}) for x in across(t,means,of)],stops=[c['head'] for c in t['columns'][1:]])
     if t['layout']=='departures': base['departures']=True
     beside_note=next((z for n in [*t.get('notes',[]),*P['notes']] for z in [n if isinstance(n,str) else ' '.join(n['text']) if isinstance(n.get('text'),list) else n.get('text') or ''] if re.search(r'(?i)motor coach service direct (to|from) trainside',z)),None)      # printed upwards beside the rows of New York: 'Baltimore & Ohio Motor Coach Service direct to trainside, Jersey City': all that has no miles there, but the ferry's own station
-    midtown=re.compile(r'(?i)42d St\w*\W*Sta|Eagle B\w*dg')      # the same coaches in the other tables of the Baltimore & Ohio, which say nothing of them: 42d Street Station, Brooklyn (Eagle Bldg)
-    if not beside_note and sum(bool(r['type']=='stop' and midtown.search(r['stop']['name'])) for r in t['rows'])>1 and any(r['type']=='stop' and 'Liberty St' in r['stop']['name'] for r in t['rows']): beside_note='trainside, Jersey City'; only_=midtown
+    midtown=re.compile(r'(?i)42n?d St\w*\W*(?:Sta\b|Station)|Eagle B\w*dg|^New York \(\?\)')      # the same coaches in the other tables of the Baltimore & Ohio, which say nothing of them: 42d Street Station, Brooklyn (Eagle Bldg)
+    if not beside_note and sum(bool(r['type']=='stop' and midtown.search(r['stop']['name'])) for r in t['rows'])>0 and any(r['type']=='stop' and 'Liberty St' in r['stop']['name'] for r in t['rows']): beside_note='trainside, Jersey City'; only_=midtown
     else: only_=None
     for r in t['rows'] if beside_note else ():
         if r['type']=='stop' and (only_.search(r['stop']['name']) if only_ else not miles(r) and not re.search(r'(?i)ferry|^\W*Liberty St',r['stop']['name'])):
