@@ -496,7 +496,7 @@ def table(P,t,i,far):
             # Denver 9:25 | (D. & R. G. W. R.R.) Denver 2:00: who waits three hours for what stands behind a line has another train before them
             if cur is not None and ruled and way=='bus'==cur['by'] and any(cur['segs']) and here[0]==plain_town(cur['segs'][0][0]['stop']) and len({plain_town(q_['stop']) for g_ in cur['segs'] for q_ in g_})>1: fresh=True      # Salinas 5:50, Pacific Grove 6:50 | Salinas 7:00, Santa Cruz 8:50: two buses
             # Birmingham 2:15, Atlanta 7:45, Jacksonville 8:19 | Birmingham 2:15 PM, Montgomery 5:15: the block begins again in a town that the bus has passed, and the one that came to Jacksonville does not go on from there, though the clock would allow it
-            if cur is not None and ruled and not back and (way=='bus' or way is None and P['page'].startswith('bus')) and cur['by']==way and q.get('type')=='depart' and prior and prior[0]!=here[0] and any(plain_town(q_['stop'])==here[0] for o_ in pieces if o_['by']==way and o_['number']==num for g_ in o_['segs'] for q_ in g_): fresh=again=True
+            if cur is not None and ruled and not back and (way=='bus' or way is None and P['page'].startswith('bus')) and cur['by']==way and q.get('type')=='depart' and prior and prior[0]!=here[0] and any(plain_town(q_['stop'])==here[0] for o_ in pieces if o_['by']==way and o_['number']==num for g_ in o_['segs'] for q_ in g_) and not out_and_back(cur,here[0],last,x['min']): fresh=again=True
             # ar St. Louis 8:30 | lv Chicago 9:35, lv Indianapolis 1:45 PM: the table says that the one comes in and that the other leaves, in another town, and has 'lv St. Louis 9:10' further on. Great Notch 11:17 | Little Falls 11:22 is one train
             if cur is not None and ruled and not back and not(link or fd) and cur['by']==way and cur['link']==link and q.get('type')=='depart' and prior and prior[0]!=here[0] and cur['segs'] and cur['segs'][-1] and (z_:=cur['segs'][-1][-1]).get('type')=='arrive' and not('rail_0026'<P['page']<'rail_0040') and t['layout']!='departures' and goes_on(L,r,prior[0],int(z_['time'][:2])*60+int(z_['time'][3:]),col['side']=='right'): fresh=again=comes=True
             waits=cur is not None and last is not None and ruled and (road or own_) and num and not(way or link or cur['by'] or cur['link']) and prior and prior[0]==here[0] and 180<=(x['min']-last)%1440<=900 and t['layout']!='departures'
@@ -727,6 +727,12 @@ def till_line(L,row):
         if r['type']=='stop' and x and x['t']=='time': out.add(plain_town(r['stop']['name']))
         elif r['type']!='stop' and len(out)>1: break
     return out
+def out_and_back(cur,town,last,now):
+    "Rockland 6:30, Ontonagon 6:55 | Rockland 7:15, Ironwood: the bus goes to Ontonagon and comes back, and the time is right for it"
+    l=[(plain_town(q['stop']),int(q['time'][:2])*60+int(q['time'][3:])) for g in cur['segs'] for q in g if q.get('time')]; i=max((i for i,(p,_) in enumerate(l) if p==town),default=None)
+    if i is None or last is None: return False
+    out=sum((b-a)%1440 for (_,a),(_,b) in zip(l[i:],l[i+1:]))      # San Diego at 9:32 is a day and two minutes after Salt Lake City at 9:30
+    return 0<out<=90 and .6*out<=(now-last)%1440<=out+45
 def steady(f):
     "Windows at times refuses a file for a moment (Errno 22): again, and not a page less"
     for i in range(8):
