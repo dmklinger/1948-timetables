@@ -26,7 +26,7 @@ export function unseam(site, n) {
     for (const l of lanes) {
       if (l.was.coach) { out.push(l); continue; } let run = { ...l, nodes: [] }; const all = [l.from, ...l.nodes, l.to];
       for (let i = 0; i < all.length - 1; i++) { const [a, b] = [all[i], all[i + 1]]; if (b && i < l.nodes.length) run.nodes.push(b); if (!a || !b || a.by || b.by) continue; const no = wrong(a, b); if (!no) continue;
-        if (no !== 'cut') { waits++; if (no.dep !== undefined) { a.dep = no.dep; } else b.arr = no.arr; continue; }
+        if (no !== 'cut') { if (no.dep !== undefined ? a === l.from : b === l.to) continue; waits++; if (no.dep !== undefined) a.dep = no.dep; else b.arr = no.arr; continue; }      // at a junction the stop is that of another line, with its times: hours.mjs
         cuts++; if (!i) { run.from = null; continue; } if (i === l.nodes.length) { run.to = null; continue; } run.nodes.pop(); const rest = { ...run, from: null, to: l.to, nodes: [b], go: undefined }, k = l.nodes.indexOf(b); if (!b.op) { b.op = b.firm; b.no ||= l.nodes.slice(0, k).findLast(q => q.op)?.no || ''; } run.to = null; if (run.nodes.length + !!run.from > 1) out.push(run); run = rest; }
       if (run.nodes.length + !!run.from + !!run.to > 1) out.push(run);
     }

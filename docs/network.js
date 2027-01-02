@@ -905,11 +905,12 @@ export class Network {
    * or takes far longer than the quickest (more than double, and over six hours more).
    */
   routes(a, b, options = {}) {
-    let l = this.journeys(a, b, options); if (options.changes !== undefined) return l;
+    // a train that only takes passengers on where they want to get off, or lets them off where they want to get on, is no way between the two: No. 3 of the Pennsylvania from Pittsburgh to Indianapolis
+    const find = o => this.journeys(a, b, o).filter(j => !j.legs.some(l => this.barred(l.from, l.to))); let l = find(options); if (options.changes !== undefined) return l;
     // a third change where there is little choice, or the quickest way takes over a day at less than 35 miles an hour. A fourth where there is no other way, or none better than 15 miles an hour
     const slow = speed => { const q = Math.min(...l.map(j => j.duration)); return q > DAY && this.miles(a, b) < speed * q / 60; };
-    if (l.length < 10 || slow(35)) l = this.journeys(a, b, { ...options, changes: 3 });
-    return l.length && !slow(15) ? l : this.journeys(a, b, { ...options, changes: 4 });
+    if (l.length < 10 || slow(35)) l = find({ ...options, changes: 3 });
+    return l.length && !slow(15) ? l : find({ ...options, changes: 4 });
   }
   journeys(a, b, { mode = '', dow = null, changes = 2, minChange = 15, limit = 2000 } = {}) {
     const { P, T, F, start, tripOf } = this, C = this.clockwise(), at = this.node, spot = this.spot, multi = this.multi, min = this.min, INF = 1e9, m = P.length, X = this.no.length, NP = at.length - 1;

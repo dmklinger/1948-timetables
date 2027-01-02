@@ -39,7 +39,6 @@ export const doubtAt = (c, odd = false) => odd || net.F[c] & HARD ? ' ' + doubt 
 /** What is printed beside a time: the bit, the letter it has in a timetable, and what it means. */
 export const MARKS = [[BOARD, 'r', 'only to take passengers on'], [LEAVE, 'd', 'only to let passengers off'], [FLAG, 'f', 'stops on signal']];
 export const letters = f => MARKS.filter(([b]) => f & b), hard = f => !!(f & HARD), meal = f => !!(f & MEAL);
-export const BARRED = { leave: 'Not for this trip: it stops at the first place only to let passengers off', board: 'Not for this trip: it stops at the last place only to take passengers on' };
 
 /* ---------- names and links ---------- */
 /** An address of this site: the fields that have a value. */
@@ -78,11 +77,11 @@ export const runName = v => { const l = net.numbersOf(v).filter(([, n]) => n.len
 export const tripLink = (v, words = esc(callName(v))) => a({ trip: net.address(v) }, words);
 /** The name of the train that a run is from its line a to b, or on the hop from a, as a link; nothing where it has none. */
 export const nameLink = (x, a, b) => { const v = net.tripOn(x, a, b); return v?.title ? tripLink(v, esc(v.title)) : ''; };
-/** What one rides between two lines of a run: its number, name and company; where its cars go on in other trains each of those in turn, by its own number and with its own page, those of one name together. */
+/** What one rides between two lines of a run, the colour of its company first: its name, company and number; where its cars go on in other trains each of those in turn, by its own number and with its own page, those of one name together. */
 export const ridden = (x, a, b) => {
-  const l = net.tripsOn(x, a, b); if (l.length < 2) { const no = net.numberAt(x, a), named = nameLink(x, a, b), firms = tables.firmsBetween(a, b).slice(0, 3).map(company).join(', '); return named ? `${numbered(x, '', a)} ${named} (${[firms, esc(no || '')].filter(Boolean).join(' ')})` : [numbered(x, no, a), firms].filter(Boolean).join(', '); }
-  const by = []; for (const v of new Set(l.map(o => o.v))) { const f = net.ownerOf(v), no = net.numberOf(v), one = swatch(f) + tripLink(v, esc([f ? brief(f) : 'Unknown operator', no].filter(Boolean).join(' '))); if (by.length && by.at(-1).title === v.title) by.at(-1).l.push(one); else by.push({ title: v.title, l: [one] }); }
-  return `${numbered(x, '', a)} ${by.map(o => o.title ? `${esc(o.title)} (${o.l.join(', ')})` : o.l.join(', ')).join(', ')}`;
+  const l = net.tripsOn(x, a, b); if (l.length < 2) { const no = net.numberAt(x, a), named = nameLink(x, a, b), all = tables.firmsBetween(a, b).slice(0, 3), firms = all.map(f => linked(f, esc(brief(f)), same(f) ? '' : ` title="${esc(fullName(f))}"`, false)).join(', '), sign = all.filter(Boolean).map(f => swatch(f)).join(''); who = [firms, esc(no || '')].filter(Boolean).join(' '); return `${numbered(x, '', a)} ${sign}${named ? `${named} (${who})` : who}`; }
+  const by = []; for (const v of new Set(l.map(o => o.v))) { const f = net.ownerOf(v), no = net.numberOf(v), sign = swatch(f), one = tripLink(v, esc([f ? brief(f) : 'Unknown operator', no].filter(Boolean).join(' '))); if (by.length && by.at(-1).title === v.title) { const o = by.at(-1); o.l.push(one); if (!o.signs.includes(sign)) o.signs.push(sign); } else by.push({ title: v.title, l: [one], signs: [sign] }); }
+  return `${numbered(x, '', a)} ${by.map(o => o.signs.join('') + (o.title ? `${esc(o.title)} (${o.l.join(', ')})` : o.l.join(', '))).join(', ')}`;
 };
 /** The short name of a company, for wherever it stands beside a train or a timetable: Milw, Burl, IGL. The key of the page (firmKey) says what it means. */
 export const brief = o => tables.short(o);
@@ -94,7 +93,7 @@ export const swatch = (...firms) => {
   return `<span class="ink" style="background:${n === 4 ? `conic-gradient(${l.map((c, i) => `${c} ${25 * i}% ${25 * i + 25}%`).join(',')})` : `linear-gradient(90deg,${l.map((c, i) => `${c} ${share(i)} ${share(i + 1)}`).join(',')})`}"></span>`;
 };
 /** A company with its colour, linked to its page: by its short name, by its full name alone or with the short one behind it, or, in a key, the short one first. */
-const linked = (firm, words, more = '') => firm ? a({ operator: tables.firmSlug(firm) }, swatch(firm) + words, ` class="co"${more}`) : 'Unknown operator', same = firm => brief(firm) === fullName(firm);
+const linked = (firm, words, more = '', sign = true) => firm ? a({ operator: tables.firmSlug(firm) }, (sign ? swatch(firm) : '') + words, ` class="co"${more}`) : 'Unknown operator', same = firm => brief(firm) === fullName(firm);
 /** How many letters of the full name spell the short one, spaces aside: the first nine of Gold Star Line are GoldStar. 0: it does not begin with it. */
 const spelt = firm => { const s = brief(firm), f = fullName(firm); let i = 0, k = 0; for (; k < s.length && i < f.length; i++) if (f[i] === s[k]) k++; else if (f[i] !== ' ') return 0; return k === s.length ? i : 0; };
 /** Whether the full name begins with the short one, so that it need not be said twice: Erie Railroad, Reading Company, Gold Star Line. */
