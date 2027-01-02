@@ -1,5 +1,5 @@
 // The departures of a town as its page shows them, worked out in the build (tools/split.mjs) and put into a small file for each town, so that the page need not load and read all trains for it. No page code in here.
-import { mod, word, UNSURE, BREAK, GUESS, COMPASS, DAY } from './network.js?v=54dc5309';
+import { mod, word, UNSURE, BREAK, GUESS, COMPASS, DAY } from './network.js?v=9e45d37f';
 
 const HARD = UNSURE | BREAK | GUESS;
 /** An object without what is empty in it: nothing, '', 0, no list. */

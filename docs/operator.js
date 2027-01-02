@@ -1,8 +1,8 @@
 // The page of a company: its lines as one system, each stretch leading to its timetable or to the one train that runs there, and what joins them.
-import { net, $, tables, esc, swatch, brief, mode, townLink, tripLink, viaText, many, sortBy, bar, modeChoice, listTable, fillList, drawing, fullName, companyFull, plainly } from './ui.js?v=54dc5309';
-import { MANY } from './timetables.js?v=54dc5309';
-import { brackets, least } from './brackets.js?v=54dc5309';
-import { LINES } from './lists.js?v=54dc5309';
+import { net, $, tables, esc, swatch, brief, mode, townLink, tripLink, viaText, many, sortBy, bar, modeChoice, listTable, fillList, drawing, fullName, companyFull, plainly } from './ui.js?v=9e45d37f';
+import { MANY } from './timetables.js?v=9e45d37f';
+import { brackets, least } from './brackets.js?v=9e45d37f';
+import { LINES } from './lists.js?v=9e45d37f';
 
 const OWN = LINES.filter(c => c[0] !== 'op'), MOST = 45, HIGH = 32, GAP = 22, OFF = 16, TURN = 8, BEND = OFF + TURN;      // towns that are drawn at first; the least height of a town, the room between a line and the next, how far below a town a line leaves for another column, and how wide it turns
 

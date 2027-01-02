@@ -1,7 +1,7 @@
 // The ways from one place to another.
-import { net, $, tables, places, esc, clock, span, early, dayMark, doubt, guess, href, ridden, swatch, mode, firmsIn, brief, lineHref, viaText, byNote, sortBy, heads, bar, fill, dayChoice, modeChoice, afterChoice, orderChoice, NOTE, firmKey } from './ui.js?v=54dc5309';
-import { dayOf, MANY } from './timetables.js?v=54dc5309';
-import { openJourney } from './trip.js?v=54dc5309';
+import { net, $, tables, places, esc, clock, span, early, dayMark, doubt, guess, href, ridden, swatch, mode, firmsIn, brief, lineHref, viaText, byNote, sortBy, heads, bar, fill, dayChoice, modeChoice, afterChoice, orderChoice, NOTE, firmKey } from './ui.js?v=9e45d37f';
+import { dayOf, MANY } from './timetables.js?v=9e45d37f';
+import { openJourney } from './trip.js?v=9e45d37f';
 
 const COLUMNS = [['dep', 'Departs', j => early(j.dep)], ['arr', 'Arrives', j => early(j.arr)], ['time', 'Time', j => j.duration], ['chg', 'Changes', j => j.legs.length], ['route', 'Route', j => net.journeyVia(j).map(p => places[p].name).join() || '\uffff']];
 /** The towns where one changes, and what is not the train itself: 'by ferry Oakland to San Francisco' */

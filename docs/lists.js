@@ -1,5 +1,5 @@
 // Lists to browse: the operators, the timetables, and the trains that join and split.
-import { net, $, tables, esc, many, clock, early, company, brief, mode, swatch, firmsIn, lineName, lineLink, viaText, tripLink, numbered, sortBy, bar, listTable, fillList, fullName, companyFull, firmKey } from './ui.js?v=54dc5309';
+import { net, $, tables, esc, many, clock, early, company, brief, mode, swatch, firmsIn, lineName, lineLink, viaText, tripLink, numbered, sortBy, bar, listTable, fillList, fullName, companyFull, firmKey } from './ui.js?v=9e45d37f';
 
 const kind = o => ['mode', 'Show', [['', 'Trains'], ['bus', 'Buses']]], bus = o => o.mode === 'bus';
 /** One list: its title, what it holds, its columns (listTable), how it is sorted at first, and what stands above it. */

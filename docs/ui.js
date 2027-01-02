@@ -1,9 +1,9 @@
 // What all pages share: the data once it is loaded, how a time, a town, a train, a company and a timetable are written and linked, tables that sort, fill and open, and the notes.
 // A page has no version of its own of any of these. What is true of the trains themselves is in network.js and timetables.js.
-import { Network, COMPASS, DAY, mod, word, FLAG, UNSURE, MEAL, BREAK, GUESS, BOARD, LEAVE } from './network.js?v=54dc5309';
-import { Timetables, DAYS, MANY } from './timetables.js?v=54dc5309';
-import { Companies } from './companies.js?v=54dc5309';
-import { shelf, filled, SHELVES } from './rows.js?v=54dc5309';
+import { Network, COMPASS, DAY, mod, word, FLAG, UNSURE, MEAL, BREAK, GUESS, BOARD, LEAVE } from './network.js?v=9e45d37f';
+import { Timetables, DAYS, MANY } from './timetables.js?v=9e45d37f';
+import { Companies } from './companies.js?v=9e45d37f';
+import { shelf, filled, SHELVES } from './rows.js?v=9e45d37f';
 
 export const $ = s => document.querySelector(s);
 export const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -13,16 +13,22 @@ export let places = [], net = null, tables = null, who = null, joins = {};      
 export const bySlug = new Map();
 const edition = new URL(import.meta.url).search;      // '?v=…', set by tools/stamp.mjs, so that a browser never mixes files of two editions
 const json = async f => { const r = await fetch(`data/${f}.json${edition}`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json(); };
+/** The same of a large file, which the browser keeps in its store until there is a new edition, so that it is fetched once and not at every visit. Not on localhost, where the data may change within an edition. A browser without a store, or a full one, fetches it every time. */
+const kept = async f => {
+  const store = 'timetables' + edition, url = `data/${f}.json${edition}`; if (!self.caches || location.hostname === 'localhost') return json(f); let box;
+  try { for (const k of await caches.keys()) if (k.startsWith('timetables') && k !== store) caches.delete(k); box = await caches.open(store); const hit = await box.match(url); if (hit) return await hit.json(); } catch { return json(f); }
+  const r = await fetch(url); if (!r.ok) throw new Error(`${f}: ${r.status}`); const copy = r.clone(), o = await r.json(); box.put(url, copy).catch(() => {}); return o;
+};
 const once = f => { let p = null; return () => p ??= f().catch(e => { p = null; throw e; }); };      // asked for by the first page that needs it; what failed is asked for again
 /** The companies, and which towns have a file of their own: every page needs these. */
 export const headReady = once(() => json('head').then(h => { who = new Companies(h.ops, h); who.large = new Set(h.large); }));
 /** The names of all towns. */
-export const placesReady = once(() => json('places').then(raw => {
+export const placesReady = once(() => kept('places').then(raw => {
   places = raw.map(([name, state, count, lat], id) => ({ id, name, state, count, known: lat !== undefined, label: `${name}, ${state}`, slug: word(`${name} ${state}`) }));
   for (const p of places) if (!bySlug.has(p.slug)) bySlug.set(p.slug, p); return raw;
 }));
-/** All trains and timetables: 5 MB. What only shows the departures of a town does without. */
-export const ready = once(() => Promise.all([placesReady(), headReady(), ...['network', 'runs', 'sections', 'connections'].map(json)]).then(([p, , n, r, s, c]) => { net = new Network(p, n, r); tables = new Timetables(net, s); joins = c; }));
+/** All trains and timetables: 5 MB at the first visit. What only shows the departures of a town does without. */
+export const ready = once(() => Promise.all([placesReady(), headReady(), ...['network', 'runs', 'sections', 'connections'].map(kept)]).then(([p, , n, r, s, c]) => { net = new Network(p, n, r); tables = new Timetables(net, s); joins = c; }));
 /** The departures of a town by its address (rows.js); null where nothing leaves there, or the address is of no town. */
 export const townBoard = async slug => { await headReady(); const own = who.large.has(slug), f = await json(`towns/${own ? slug : shelf(slug, SHELVES)}`), b = own ? f : f[slug]; return b ? filled(b) : null; };
 headReady().catch(() => {});      // reported by the page that waits for it

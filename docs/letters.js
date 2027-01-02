@@ -1,6 +1,6 @@
 // The letters on the page of a train: one for the train itself, one for each of its branches, and one for each way that through cars go, the same wherever they are.
 // Every letter begins at one stop and ends at another, and never both in the branch: what does so is a train of its own. No letter goes on by ferry or bus: that is a connection, with a line but no letter, and a train or a car ends at the stop before it.
-import { order, proper, railed } from './network.js?v=54dc5309';
+import { order, proper, railed } from './network.js?v=9e45d37f';
 
 /** -> { theirs, aside, ends, parts, told, passing, names, holds, marks, still }; ends: the first and the last stop of a line where the train is */
 export function lettered(net, web) {

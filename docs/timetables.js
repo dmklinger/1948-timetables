@@ -1,7 +1,7 @@
 // The timetables: sections of line (tools/sections.mjs), all ways between two towns, who runs over them, what joins them, the ways out of a town, and the companies with their lines. No page code in here; the build uses it for its counts too.
-import { DAY, mod, word, over, strip } from './network.js?v=54dc5309';
-import { Companies } from './companies.js?v=54dc5309';
-import { apart, compass } from './compass.js?v=54dc5309';
+import { DAY, mod, word, over, strip } from './network.js?v=9e45d37f';
+import { Companies } from './companies.js?v=9e45d37f';
+import { apart, compass } from './compass.js?v=9e45d37f';
 
 const LEAST = 3;      // a section with fewer trains than this in both directions together has no timetable: whoever wants to go there is sent to the train itself
 const FAR = 100, FEW = 4;      // miles, and trains each way on a weekday: a train that goes farther, or has no more than so many beside it, is shown with its return

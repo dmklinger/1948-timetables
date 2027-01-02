@@ -1,8 +1,8 @@
 // The ways out of a place, one drawing for the trains, one for the buses, and one for the boats or planes if there are any: the place in the middle, and a line for each way going out to its name in the direction it really takes, north on top, as thick as it has departures, in the colours of the companies.
 // Each leads to the timetable of the two towns, with that way chosen where there are several; to the train itself where only one goes there.
-import { MANY } from './timetables.js?v=54dc5309';
-import { who, esc, href, swatch, brief, mode, many, drawing, onWidth } from './ui.js?v=54dc5309';
-import { compass } from './compass.js?v=54dc5309';
+import { MANY } from './timetables.js?v=9e45d37f';
+import { who, esc, href, swatch, brief, mode, many, drawing, onWidth } from './ui.js?v=9e45d37f';
+import { compass } from './compass.js?v=9e45d37f';
 
 const SHOWN = 12, FEW = 6;      // ways at first, on a wide page and on a phone
 

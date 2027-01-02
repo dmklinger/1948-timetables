@@ -1,7 +1,7 @@
 // The page of a train or bus, and what an opened row of a board or a route shows of it.
-import { net, $, tables, joins, esc, clock, span, limits, callName, runName, tripLink, ridden, townLink, town, company, numbered, kindOf, kindNote, station, NOTE, fullName, companyName, companyFull } from './ui.js?v=54dc5309';
-import { canvas, draw } from './diagram.js?v=54dc5309';
-import { proper, elapsed } from './network.js?v=54dc5309';
+import { net, $, tables, joins, esc, clock, span, limits, callName, runName, tripLink, ridden, townLink, town, company, numbered, kindOf, kindNote, station, NOTE, fullName, companyName, companyFull } from './ui.js?v=9e45d37f';
+import { canvas, draw } from './diagram.js?v=9e45d37f';
+import { proper, elapsed } from './network.js?v=9e45d37f';
 
 /** Where in the two guides it was read. Several tables stand in a list that is closed at first, each a button that draws it. */
 const pageOf = x => { const s = net.source(x); return `scan page ${s.page}${s.table ? `, table ${esc(s.table)}` : ''}`; };

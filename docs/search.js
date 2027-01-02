@@ -1,6 +1,6 @@
 // The two search fields: places, stations, trains, timetables and operators.
-import { word, stateName } from './network.js?v=54dc5309';
-import { places, $, net, tables, placesReady, ready, esc, href, brief, callName, lineName, lineHref, wayHref, viaText, firmsIn, mode, swatch, fullName, plainly } from './ui.js?v=54dc5309';
+import { word, stateName } from './network.js?v=9e45d37f';
+import { places, $, net, tables, placesReady, ready, esc, href, brief, callName, lineName, lineHref, wayHref, viaText, firmsIn, mode, swatch, fullName, plainly } from './ui.js?v=9e45d37f';
 
 const plain = s => s.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f'’.]/g, '').replace(/\bsaint\b/g, 'st').replace(/\bmount\b/g, 'mt').replace(/\bfort\b/g, 'ft').replace(/[^a-z0-9]+/g, ' ').trim();
 const STATES = Object.fromEntries(Object.entries(stateName).map(([k, v]) => [k, plain(v)]));

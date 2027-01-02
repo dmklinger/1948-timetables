@@ -1,9 +1,9 @@
 // Draws a train or bus with D3 as a line with its stops: the lines on the left, one timetable for all of it on the right, each branch under a heading of its own. One that does not branch is one line.
 // Left of the line stand the timetables it is in, as brackets, and right of it, before the names of the stops, what it runs as: its own numbers, the other trips its cars are a part of, and the buses that take its passengers on. The same drawing is used everywhere: on the page of a train, in an opened row of a board, for a leg of a route, and for a printed table.
-import { order, hop, other, elapsed, strip, proper, railed } from './network.js?v=54dc5309';
-import { net, tables, places, esc, href, clock, dayMark, doubtAt, stopLink, station, stopNotes, brief, swatch, byNote, coachName, lineHref, callName, span, drawing, onWidth, firmKey, keyLight, fullName } from './ui.js?v=54dc5309';
-import { brackets } from './brackets.js?v=54dc5309';
-import { lettered } from './letters.js?v=54dc5309';
+import { order, hop, other, elapsed, strip, proper, railed } from './network.js?v=9e45d37f';
+import { net, tables, places, esc, href, clock, dayMark, doubtAt, stopLink, station, stopNotes, brief, swatch, byNote, coachName, lineHref, callName, span, drawing, onWidth, firmKey, keyLight, fullName } from './ui.js?v=9e45d37f';
+import { brackets } from './brackets.js?v=9e45d37f';
+import { lettered } from './letters.js?v=9e45d37f';
 
 const STOPS = 184, TABLE = 510;      // the room that the list of stops needs on a phone, and on a wide screen
 const GAP = 20, LEFT = 9;      // between two columns of the lines, and before the first

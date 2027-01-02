@@ -1,9 +1,9 @@
 // The timetable of two towns by one way: on top all the ways between them, by rail and by bus, to choose from; then each direction as a table with the stations down the side and a column for every train. Left of the stations brackets for the
 // timetables of a part of the way that have more trains there. Brackets and stations stay where they are, only the times scroll.
-import { DAY } from './network.js?v=54dc5309';
-import { DAYS, MANY, runsOn } from './timetables.js?v=54dc5309';
-import { net, tables, places, $, esc, href, clock, span, limits, town, townLink, guess, tripLink, numbered, kindOf, swatch, brief, mode, lineName, lineLink, wayHref, lineHref, viaText, firmsIn, many, bar, dayChoice, firmChoice, letters, hard, meal, tips, drawing, NOTE, onWidth, fullName, firmKey, keyLight, bothWays, MARKS } from './ui.js?v=54dc5309';
-import { brackets } from './brackets.js?v=54dc5309';
+import { DAY } from './network.js?v=9e45d37f';
+import { DAYS, MANY, runsOn } from './timetables.js?v=9e45d37f';
+import { net, tables, places, $, esc, href, clock, span, limits, town, townLink, guess, tripLink, numbered, kindOf, swatch, brief, mode, lineName, lineLink, wayHref, lineHref, viaText, firmsIn, many, bar, dayChoice, firmChoice, letters, hard, meal, tips, drawing, NOTE, onWidth, fullName, firmKey, keyLight, bothWays, MARKS } from './ui.js?v=9e45d37f';
+import { brackets } from './brackets.js?v=9e45d37f';
 
 let shown = [];      // the grids on the page, for the box beside the pointer
 
