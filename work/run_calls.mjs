@@ -1,0 +1,4 @@
+// the lines of a run or a printed trip: DATA=dir RUNS=file node work/run_calls.mjs 113078 [from] [to]
+import fs from 'fs'; const root = new URL('../', import.meta.url), J = f => JSON.parse(fs.readFileSync(new URL(f, root), 'utf8')), d = process.env.DATA || 'docs/data', { Network } = await import(new URL('docs/network.js', root)), n = new Network(J(`${d}/places.json`), J(`${d}/network.json`), J(process.env.RUNS || `${d}/runs.json`), J(`${d}/connections.json`));
+const h = t => `${Math.floor(((t % 1440) + 1440) % 1440 / 60)}:${String(((t % 60) + 60) % 60).padStart(2, '0')}`, [x, a = 0, z = 1e9] = process.argv.slice(2).map(Number); console.log(n.operator(x), n.no[x], n.title(x), 'days', n.dayList[n.days[x]]);
+console.log(Array.from({ length: n.start[x + 1] - n.start[x] }, (_, i) => n.start[x] + i).slice(a, z).map(c => `${n.stopName(c).split(',')[0]} ${h(n.T[c])}${x >= n.printed ? ' [' + n.source_(c) + ']' : ''}${n.P[c] < 0 ? '?' : ''}`).join(', '));

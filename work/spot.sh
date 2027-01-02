@@ -1,0 +1,3 @@
+# which statement of the trips step takes a stretch away: sh work/spot.sh t41 "Tacoma, WA 9:35|Winston-Salem, NC 14:45"
+S=C:/Users/DMKli/AppData/Local/Temp/claude/s/250229575205/scratchpad/u; mkdir -p $S/docs/data $S/work $S/tools; cp work/data_$1/*.json $S/docs/data/; cp work/runs0_$1.json $S/work/runs0.json; cp work/trains_$1.json $S/work/trains.json; cp work/cars_$1.json $S/work/cars.json; cp work/names.json $S/work/; cp tools/*.mjs tools/*.txt $S/tools/; cp docs/*.js $S/docs/
+work/venv/Scripts/python work/spot.py $S "$2"; (cd $S; timeout 400 node --max-semi-space-size=128 tools/share_runs.mjs > spot.txt 2>&1; echo exit $?; grep "SPOT\|Error" spot.txt | cut -c1-${3:-230})
