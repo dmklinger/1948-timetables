@@ -5,7 +5,7 @@
 import { readFileSync } from 'fs'; import { DAY, mod, zone, sameClock, railed } from '../docs/network.js'; import { TERMINALS } from './mirrors.mjs'; import { POOLS } from './trips.mjs';
 
 /** Two lines of a railroad to one junction, and no train goes by both (forks.txt): [the railroad, the towns of the one, those of the other]. */
-const FORKS = readFileSync(new URL('forks.txt', import.meta.url), 'utf8').split('\n').filter(l => l.includes('=') && l[0] !== '#').map(l => { const [firm, rest] = l.trim().split(/ =+ /); return Object.assign([firm, ...rest.split(' | ').map(t => t.split('; '))], { first: l.includes(' == ') }); });
+const FORKS = readFileSync(new URL('forks.txt', import.meta.url), 'utf8').split('\n').filter(l => l.includes('=') && l[0] !== '#' && !l.includes(' [')).map(l => { const [firm, rest] = l.trim().split(/ =+ /); return Object.assign([firm, ...rest.split(' | ').map(t => t.split('; '))], { first: l.includes(' == ') }); });
 /** What the railroads call their trains in the lists of their cars (tools/names.py): 'Pennsylvania Railroad|173' is the Federal. */
 const LISTED = (() => { try { return JSON.parse(readFileSync(new URL('../work/names.json', import.meta.url), 'utf8')).numbers || {}; } catch { return {}; } })();
 const THROUGH = new Set([184, 185, 275, 408]);      // the pages of the railway guide that list through cars

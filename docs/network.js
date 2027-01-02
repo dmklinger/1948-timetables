@@ -61,7 +61,7 @@ export class Network {
     this.printed = raw.n.length; this.parts = runs ? runs.of : [];
     this.places = places.map(([name, state, count, lat, lon, pop = 0], id) => ({ id, name, state, count, lat, lon, pop, label: `${name}, ${state}` }));
     this.lats = Float64Array.from(this.places, p => p.lat ?? NaN); this.lons = Float64Array.from(this.places, p => p.lon ?? NaN); this.cos_ = this.lats.map(v => Math.cos(v / 2 * RAD)); this.sin_ = this.lats.map(v => Math.sin(v / 2 * RAD));      // the cosine of the mean of two latitudes, without working it out each time: miles() is called a billion times in a rebuild
-    this.tables = raw.tables; this.ops = raw.ops; this.names = raw.names; if (runs) raw = { ...raw, nt: raw.nt.concat(runs.nt), no: raw.no.concat(runs.no), dy: raw.dy.concat(runs.dy), cf: raw.cf.concat(runs.cf), tb: raw.tb.concat(runs.tb) }; this.titles = raw.nm; this.titleOf = raw.nt; for (const x of runs?.nn || []) this.titleOf[x] = 0; this.unsaid = new Map(); this.no = raw.no.map((v, x) => String(v).startsWith('~') ? (this.unsaid.set(x, v), 0) : v); this.days = raw.dy; this.dayList = raw.days; this.conf = raw.cf; this.tableOf = raw.tb;
+    this.tables = raw.tables; this.ops = raw.ops; this.names = raw.names; if (runs) raw = { ...raw, nt: raw.nt.concat(runs.nt), no: raw.no.concat(runs.no), dy: raw.dy.concat(runs.dy), cf: raw.cf.concat(runs.cf), tb: raw.tb.concat(runs.tb) }; this.titles = runs?.nm ? raw.nm.concat(runs.nm) : raw.nm; this.titleOf = raw.nt; for (const x of runs?.nn || []) this.titleOf[x] = 0; this.unsaid = new Map(); this.no = raw.no.map((v, x) => String(v).startsWith('~') ? (this.unsaid.set(x, v), 0) : v); this.days = raw.dy; this.dayList = raw.days; this.conf = raw.cf; this.tableOf = raw.tb;
     this.crowd = runs?.crowd; this.hung = new Map(); this.apart_ = new Set(runs?.o || []); for (const [x, y, to, days] of raw.tl || []) { (this.hung.get(y) || this.hung.set(y, []).get(y)).push({ x, to: !!to, days }); this.apart_.add(x); }      // connections printed above or below a bus in its column: lines of their own, not part of its way
     this.made = new Map(raw.made || []); this.shifted = new Map(); for (const [t, ...s] of raw.moved || []) (this.shifted.get(t) || this.shifted.set(t, []).get(t)).push(s); this.wrong = raw.wrong || []; this.meets = raw.bus || []; this.crossings = new Map(); for (const [a, b, kind, firms, not, most = DAY] of raw.x || []) for (const k of [`${a},${b}`, `${b},${a}`]) (this.crossings.get(k) || this.crossings.set(k, []).get(k)).push({ kind, firms: new Set(firms), not: !!not, most });
     const n0 = raw.n.length, m0 = raw.p.length, n = n0 + (runs ? runs.c.length : 0), m = m0 + (runs ? runs.c.reduce((k, l) => k + l.length, 0) : 0);
@@ -86,7 +86,7 @@ export class Network {
     for (let i = m0; i < m; i++) { this.stn[i] = this.stn[from[i - m0]]; this.usual[i] = this.usual[from[i - m0]]; }
     this.breaks();
     // what is searched: the runs of the services. A printed table is only what a run was read from, unless it is a run by itself
-    this.services = (runs?.s || []).map(([t, way, own, tables, back = -1, meets = [], links = []], id) => ({ id, web: id, title: this.titles[t] || '', way, runs: own, tables, back: back < -1 ? -2 - back : back, mutual: back >= 0, turn: back < -1 ? -2 - back : back, links, meets })); this.drawings = new Map(runs?.w || []); this.pages = new Map((runs?.pages || []).map(([id, ...page]) => [id, page])); this.firsts = new Set(runs?.f || []); this.divide(runs?.p || [], runs?.m); this.legs = new Map(runs?.g || []); this.serviceOf = new Int32Array(n).fill(-1);
+    this.services = (runs?.s || []).map(([t, way, own, tables, back = -1, meets = [], links = []], id) => ({ id, web: id, title: this.titles[t] || '', way, runs: own, tables, back: back < -1 ? -2 - back : back, mutual: back >= 0, turn: back < -1 ? -2 - back : back, links, meets })); this.drawings = new Map(runs?.w || []); this.pages = new Map((runs?.pages || []).map(([id, ...page]) => [id, page])); this.firsts = new Set(runs?.f || []); this.divide(runs?.p || [], runs?.m); this.hours = new Map(); for (const [id, ...h] of runs?.hr || []) (this.hours.get(id) || this.hours.set(id, []).get(id)).push(h); this.legs = new Map(runs?.g || []); this.serviceOf = new Int32Array(n).fill(-1);
     this.services.forEach((v, k) => { for (const x of v.tables) this.serviceOf[x] = k; }); this.services.forEach((v, k) => { for (const x of v.runs) this.serviceOf[x] = k; });
     this.isRun = new Uint8Array(n).fill(this.services.length ? 0 : 1); for (const v of this.services) for (const x of v.runs) this.isRun[x] = 1;
     // a place can be boarded at the latest of its consecutive lines (arrive / leave, or two stations), unless the trip ends there
@@ -290,9 +290,11 @@ export class Network {
    * A stop where another company's line begins has that company (op) and the number the train has there (no). ways: the stops of each way through the drawing. The build finds out all of this (tools/mirrors.mjs).
    */
   diagram(v) {
-    const page = !v.drawing && this.pages.get(v.id); if (!page) return v.drawing ??= this.sheet(v); const [raw, hops, stem] = page, web = this.drawn(raw, v, web => web.stem = stem.flatMap(([a, z]) => web.nodes.slice(a, z + 1))); v.drawing = web;
-    return this.shared(web, (i, h) => { const o = hops.find(([l, a, z]) => l === i && h >= a && h <= z); return o ? this.all[o[3]] : v; });
+    const page = !v.drawing && this.pages.get(v.id); if (!page) return v.drawing ??= this.hours.has(v.id) ? this.timed(v, this.sheet(v, true)) : this.sheet(v); const [raw, hops, stem] = page, web = this.drawn(raw, v, web => web.stem = stem.flatMap(([a, z]) => web.nodes.slice(a, z + 1))); v.drawing = web;
+    return this.timed(v, this.shared(web, (i, h) => { const o = hops.find(([l, a, z]) => l === i && h >= a && h <= z); return o ? this.all[o[3]] : v; }));
   }
+  /** Where a trip leaves another one or joins it, its own drawing has the times of its own column: No. 155 leaves Pittsburgh at 18:05, and not with No. 45 (tools/hours.mjs). */
+  timed(v, web) { for (const [e, c, arr, dep] of this.hours.get(v.id) || []) { const q = web.stem.at(-e); q.c = c; q.arr += arr; q.u += arr; q.dep += dep; q.v += dep; } return web; }
   /**
    * The drawing for the page of a trip. That of a bus has the trains it meets as well, each only as the one trip that it is, from the town where they meet on, or as far as that: met, { bus: [[train, the town, whether the bus leaves from it]] }, which share_runs.mjs
    * has found out: those on whose page the bus is.
@@ -325,8 +327,8 @@ export class Network {
     return [...by];
   }
   /** The drawing that a trip was found in, with every trip that has a stretch of it. Its page is this one, or was made of it by tools/parallel.mjs. */
-  sheet(v) {
-    if (v.sheet) return v.sheet; const raw = this.drawings.get(v.web); return this.allot(v.sheet = raw ? this.drawn(raw, v, web => this.straighten(web, v)) : { of: v, ...this.single(this.line(this.sections(v)[0].calls), false) }, v);
+  sheet(v, anew) {
+    if (v.sheet && !anew) return v.sheet; const raw = this.drawings.get(v.web), web = this.allot(raw ? this.drawn(raw, v, web => this.straighten(web, v)) : { of: v, ...this.single(this.line(this.sections(v)[0].calls), false) }, v); if (!anew) v.sheet = web; return web;
   }
   /** Lanes as the data has them, as a drawing. line: finds the main line in it. */
   drawn(raw, v, line) {
@@ -516,10 +518,10 @@ export class Network {
   numberIn(x, lines) { const by = new Map(); for (const c of lines) { const no = this.numberAt(x, c); by.set(no, (by.get(no) || 0) + 1); } return [...by].sort((a, b) => b[1] - a[1])[0]?.[0] || ''; }
   /** Where and when a trip sets out and ends: the printed lines, and the minute. As its page has it, where that is not the start or the end of what is printed as one. */
   headOf(v) {
-    const x = v.runs[0], own = this.pages.get(v.id), page = own && (own[3] || this.pieces(v)[0][1] > 1), l = itself(page ? this.diagram(v).stem : v.part || this.drawings.has(v.web) || this.ferried(x) ? this.stem(v).map(q => ({ ...q, p: this.P[q.c] })) : this.stopsAt(x), (a, b) => !!(b.by || this.by(this.leaving(a), b.c))), [a, z] = [l[0], l.at(-1)].map(q => ({ ...q, p: this.P[q.c] }));
+    const x = v.runs[0], own = this.pages.get(v.id), page = own && (own[3] || this.pieces(v)[0][1] > 1), l = itself(page ? this.diagram(v).stem : v.part || this.drawings.has(v.web) || this.ferried(x) ? this.stem(v).map(q => ({ ...q, p: this.P[q.c] })) : this.stopsAt(x), (a, b) => !!(b.by || this.by(this.leaving(a), b.c))), [a, z] = [l[0], l.at(-1)].map(q => ({ ...q, p: this.P[q.c] })), at = this.hours.get(v.id) || [], own_ = at.find(h => !h[0]), its = at.find(h => h[0]); if (own_) Object.assign(a, { c: own_[1], dep: page ? a.dep : a.dep + own_[3] }); if (its) z.c = its[1];
     const raw = this.drawings.get(v.web), [i, one] = this.pieces(v)[0], [j, , end] = this.pieces(v).at(-1), sets = !raw || (one ?? 1) === 1 && raw[i][1] < 0, ends = !raw || raw[j][2] < 0 && (end ?? 1e9) >= raw[j][3].length - (raw[j][1] < 0);      // whether its line begins and ends there, too, and does not only go over to another train
     const free = (q, lane, last) => c => { let k = 0; for (let g = 0; g < lane; g++) k += raw[g][3].length; if (last) k += raw[lane][3].length - 1; return !raw || !raw.some(l => l[1] === k || l[2] === k) || this.elsewhere(q.c, c); };      // where cars of another train come in, it leaves at the second of the two times
-    const from = a.p < 0 || page || !sets ? null : this.tip(a, true, a.firm, raw && free(a, i)), to = z.p < 0 || page ? null : ends ? this.tip(z, false, l.at(-2)?.firm, raw && free(z, j, true)) : this.handed(z, l.at(-2)?.firm); return { first: from?.c ?? a.c, last: to?.c ?? z.c, dep: mod(from?.t ?? a.dep) };
+    const from = own_ || a.p < 0 || page || !sets ? null : this.tip(a, true, a.firm, raw && free(a, i)), to = its || z.p < 0 || page ? null : ends ? this.tip(z, false, l.at(-2)?.firm, raw && free(z, j, true)) : this.handed(z, l.at(-2)?.firm); return { first: from?.c ?? a.c, last: to?.c ?? z.c, dep: mod(from?.t ?? a.dep) };
   }
   /** Whether a run begins or ends with a way by ferry or bus. */
   ferried(x) { const a = this.start[x], z = this.start[x + 1] - 1; let i = a, j = z; while (i < z && this.P[i + 1] === this.P[a]) i++; while (j > a && this.P[j - 1] === this.P[z]) j--; return i < j && !!(this.by(i, i + 1) || this.by(j - 1, j)); }

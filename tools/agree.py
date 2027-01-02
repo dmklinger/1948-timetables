@@ -865,14 +865,14 @@ class Trains:
 
 FORKS=defaultdict(list)      # railroad -> [(the towns of its one line to a junction, those of the other)]
 for l in open(Path(__file__).with_name('forks.txt'),encoding='utf8'):
-    if '=' in l and l[0]!='#': o,r=re.split(' =+ ',l.strip()); FORKS[o].append((*({tuple(t.rsplit(', ',1)) for t in w.split('; ')} for w in r.split(' | ')),' == ' in l))
+    if '=' in l and l[0]!='#': o,r=re.split(' =+ ',l.strip()); o,_,by=o.partition(' ['); FORKS[o].append((*({tuple(t.rsplit(', ',1)) for t in w.split('; ')} for w in r.split(' | ')),tuple(by[:-1].rsplit(', ',1)) if by else None,' == ' in l))      # [town]: only in a column that has this one too
 def two_lines(keep):
     "A column with the towns of both lines to a junction (forks.txt) is two: that of the train, with more of them, and one from the junction to the other terminal, or from there"
     town=lambda c:c[1][:2] if isinstance(c[1],tuple) else c[1]; own=max(x['i'] for x in keep); n=0
     for x in list(keep):
-        for *sides,first in FORKS.get(x['op'],()) if x['m']=='train' else ():
+        for *sides,by,first in FORKS.get(x['op'],()) if x['m']=='train' else ():
             q=x['q']; on=[[k for k,c in enumerate(q) if town(c) in w] for w in sides]
-            if not all(on): continue
+            if not all(on) or by and by not in [town(c) for c in q]: continue
             if first: on.reverse()      # == in forks.txt: the train always has the first of the two
             else: on.sort(key=len)
             off=set(on[0]); lo,hi=min(on[0]+on[1]),max(on[0]+on[1]); at=hi+1 if len(q)-1-hi>lo else lo-1      # the junction: on the side where the train has more of its way

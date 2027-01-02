@@ -1,0 +1,3 @@
+// what unloop() makes of a joined run: RUNS= DATA= node work/unloop_try.mjs 112890
+import fs from 'fs'; const J = f => JSON.parse(fs.readFileSync(f, 'utf8')), d = process.env.DATA || 'docs/data', { Network } = await import('../docs/network.js'), J2 = await import('../tools/joining.mjs'), K = Object.values(J2).find(k => typeof k === 'function' && k.prototype?.unloop), n = new (K || Network)(J(`${d}/places.json`), J(`${d}/network.json`), J(process.env.RUNS), J(`${d}/connections.json`));
+const x = +process.argv[2], l = []; for (let c = n.start[x]; c < n.start[x + 1]; c++) l.push({ c, t: n.T[c], x }); const r = n.unloop(l); console.log(l.length, '->', r.l.length, r.gone.map(([k]) => n.stopName(k.c) + ' ' + n.T[k.c] % 1440));
