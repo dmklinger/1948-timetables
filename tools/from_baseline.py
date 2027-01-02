@@ -106,12 +106,12 @@ def blocks_(trips,own,ends):
             at=[i for i,c in enumerate(main) if bare(c)==next(ends[bare(c)] for c in b if bare(c) in ends)]; first=(b[0]['line']<main[at[0]]['line'])!=(way=='up'); out.append(whole(l[0],b+main[at[0]:] if first else main[:at[-1]+1]+b))
     return out
 # 'No. 1 connection to Marshall Dallas or Fort Worth, thence No. 11': over the column stands 1-11, and no train is both. Above that town it is the one, from there on the other: the cars change trains, and the column goes on
-THENCE={('rail_0769','1-11'):('Marshall','1','11')}
+THENCE={('rail_0769','1-11'):('Marshall','1','11'),('rail_0845','1-53'):('North Platte','1','53')}      # the Omaha-Denver sleeping car 'is carried to North Platte in No. 1, thence in No. 53'
 def thence(n,trips):      # the first part goes to the end: others name the trips they meet by their place
     more=[]
     for x in trips:
         if not (v:=THENCE.get((n,x.get('number')))): yield x; continue
-        C=[c for s in x['segments'] for c in s]; i=next(i for i,c in enumerate(C) if c['stop'].startswith(v[0])); day=C[i].get('day_offset') or 0
+        C=[c for s in x['segments'] for c in s]; i=next(i for i,c in enumerate(C) if c['stop'].startswith(v[0]) and c['type']!='arrive'); day=C[i].get('day_offset') or 0
         more.append(dict(x,number=v[1],segments=[C[:i]]))
         yield dict(x,number=v[2],segments=[[{**{k:w for k,w in c.items() if k!='day_offset'},**({'day_offset':d} if (d:=(c.get('day_offset') or 0)-day) else {})} for c in C[i:]]])
     yield from more
@@ -160,6 +160,37 @@ def stretch(n,trips):
                 if i in both: trips[i]={k:v for k,v in trips[i].items() if k not in('branch','meets')}
                 elif to is not None and (w:=next((w for w in('branch','meets') if w in trips[i]),None)): trips[i][w]=to; trips[i]['number']=trips[to]['number'] if i in M else trips[i].get('number')
     return k
+# Cuba: one column has the main line, then the lines that leave it, one below the other, each with a headline: "Trains 1 and 2 between Havana and Santiago De Cuba, Thru Sleepers via Alto Cedro". No. 3 and No. 4 end in Camaguey -> the printed lines of the page that are the train's own way
+MAIN_=[(27,28),(37,38),(46,49),(57,60),(68,71),(75,75)]; EAST_=[(111,113),(118,119),(124,125),(127,127),(131,132)]      # Santa Clara to Camaguey; Marti by Las Tunas and Alto Cedro to Santiago
+WAYS={('rail_0081',0,'1'):[('1',MAIN_+[(91,92)]+EAST_)],('rail_0081',0,'2'):[('2',MAIN_+[(91,92)]+EAST_)],('rail_0081',0,'3'):[('3',MAIN_),('5',EAST_)],('rail_0081',0,'4'):[('4',MAIN_),('6',EAST_)]}
+def ways(n,i,trips):
+    """What a column has of the way of its train is one trip, in the order of the lines; what it has besides are trains of their own by that number, each block by itself -> how many there were"""
+    k=0
+    for (p,t,no),L in WAYS.items():
+        if (p,t)!=(n,i): continue
+        col=next(((x['at']['column'],x['direction']) for x in trips if x.get('number')==no),None); I=sorted((j for j,x in enumerate(trips) if (x['at']['column'],x['direction'])==col),key=lambda j:trips[j].get('number')!=no); m=lambda c:int(c['time'][:2])*60+int(c['time'][3:])
+        if not I: continue
+        up=trips[I[0]]['direction']=='up'; C=sorted((c for j in I for s in trips[j]['segments'] for c in s),key=lambda c:c['line'],reverse=up); on=lambda c,L=[v for _,l in L for v in l]:any(a<=c['line']<=b for a,b in L); host=I[0]; base={k:v for k,v in trips[host].items() if k not in('branch','meets','segments')}; B=[]
+        for c in C:
+            if on(c): continue
+            if B and abs(c['line']-B[-1][-1]['line'])==1: B[-1].append(c)
+            else: B.append([c])
+        def whole(l):      # the days counted anew
+            day=0; r=[]; was=None
+            for c in l: c={k:v for k,v in c.items() if k!='day_offset'}; day+=was is not None and m(c)<was-60; was=m(c); r.append({**c,**({'day_offset':day} if day else {})})
+            return [r]
+        nos={c['line']:trips[j].get('number') for j in I for s in trips[j]['segments'] for c in s}
+        for j in I: trips[j]=dict(trips[j],segments=[])
+        said=set(); B.sort(key=lambda b:min(c['line'] for c in b)); mine=[dict(base,number=v,segments=whole([c for c in C if on(c,l)])) for v,l in L]; said={v for v,_ in L}
+        for b in B:      # a number in brackets stands over one block, and says nothing of those below
+            if len(b)==2 and {c['type'] for c in b}=={'arrive','depart'} and b[0]['stop'].split(',')[0]==b[1]['stop'].split(',')[0]:      # ar Holguin 4:45, lv Holguin 3:25 between ar Cacocum 4:02 and lv Cacocum 4:10: one train goes there from Cacocum, and another comes from there
+                way=[c for _,l in L for c in C if on(c,l)]; lo=min(c['line'] for c in b); hi=max(c['line'] for c in b); A=[c for c in way if c['line']<lo and c['line']>=lo-3]; D=[c for c in way if c['line']>hi and c['line']<=hi+3]
+                if A and D:
+                    x,y=(max(A,key=lambda c:c['line']),min(D,key=lambda c:c['line'])); x,y=(y,x) if up else (x,y); far={c['type']:c for c in b}
+                    mine+=[dict(base,number=None,segments=whole([x,far['arrive']])),dict(base,number=None,segments=whole([far['depart'],y]))]; continue
+            v=nos[b[0]['line']]; mine+=[dict(base,number=None if v in said else v,segments=whole(b))]*(len(b)>1); said.add(v)
+        trips[host]=mine[0]; trips+=mine[1:]; k+=1
+    return k
 def load(n,P=None):
     d=json.loads((IN/f'{n}.json').read_text(encoding='utf8')); st=Counter()
     F={x['operator'] for t in d['tables'] for x in t['trips'] if x.get('operator')}; full={f:max((g for g in F if g.startswith(f)),key=len) for f in F}      # 'Reading Transportation' and 'Reading Transportation Co.' on one page
@@ -169,6 +200,7 @@ def load(n,P=None):
         t['trips']=list(thence(n,t['trips']))
         st['times of the Hudson Tubes beside a ferry']+=untubed(t['trips'])
         st['stretches with a number of their own, by a note']+=stretch(n,t['trips'])
+        st['trains put together by the lines of their way']+=ways(n,d['tables'].index(t),t['trips'])
         clock_heading(t,n[:4]); out=[]; new={}
         for i,x in enumerate(t['trips']):
             if not x['segments']: continue
