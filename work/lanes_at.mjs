@@ -1,0 +1,4 @@
+// the lanes of a trip's page by its address, first stops and last: DATA=dir node work/lanes_at.mjs address [stops]
+import fs from 'fs'; const J=f=>JSON.parse(fs.readFileSync(f,'utf8')),d=process.env.DATA||'docs/data',{Network}=await import('../docs/network.js?v=x'),n=new Network(J(d+'/places.json'),J(d+'/network.json'),J(d+'/runs.json')),hm=m=>`${((m%1440+1440)%1440)/60|0}:${String((m%60+60)%60).padStart(2,'0')}`,k=+process.argv[3]||4;
+const v=n.trips.find(v=>n.address(v)===process.argv[2]); console.log(v.id,'web',v.web,n.ownerOf(v),n.numberOf?.(v),v.title); const show=q=>`${n.places[q.p]?.label.replace(/, ..$/,'')} ${hm(q.arr)}${q.by?'~'+q.by:''}`;
+for(const[w,D]of[['ALONE',n.alone(v)],['PAGE',n.diagram(v)]]){console.log(w);for(const l of D.lanes){const s=l.nodes.map(show);console.log('  ',l.beyond?'b':' ',l.from?'['+show(l.from)+']':'',(s.length>2*k?[...s.slice(0,k),'…',...s.slice(-k)]:s).join(' > '),l.to?'['+show(l.to)+']':'');}}

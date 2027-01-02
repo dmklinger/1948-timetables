@@ -5,11 +5,11 @@ They were read by eye, so nothing that repairs a scan is let near them: no junk 
   - a bus or a connecting train with two times or more is a trip of its own
   - one with a single time (Jackson Avenue 8:21, change at Jersey City) says when its passengers leave or arrive: it stays in the column of the train that it meets, in the place where it is printed
 SINGLES keeps count of these, so that nothing goes unseen."""
-import json,re
+import json,os,re
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
-import clocks,misprint; from printed_names import taken
+import clocks,misprint; from printed_names import taken; from number_of import number_of
 R=Path(__file__).resolve().parent.parent; IN=R/'data/parsed'
 def has(n): return (IN/f'{n}.json').exists() and not (n.startswith('rail') and int(n[5:9])<80)      # the pages of the airlines come with Step 2
 def names(): return {p.stem for p in IN.glob('*.json') if has(p.stem) and b'"later":true' not in p.read_bytes()[:400]}      # 'Schedules this page effective April 25; for prior schedules, see page 568.': the same trains at a later date, twice otherwise
@@ -195,6 +195,10 @@ def load(n,P=None):
     d=json.loads((IN/f'{n}.json').read_text(encoding='utf8')); st=Counter()
     F={x['operator'] for t in d['tables'] for x in t['trips'] if x.get('operator')}; full={f:max((g for g in F if g.startswith(f)),key=len) for f in F}      # 'Reading Transportation' and 'Reading Transportation Co.' on one page
     st['freight trains that take passengers']=len(list(ridden(d['tables'])))
+    if n.startswith('rail') and not os.environ.get('NO_NUMBER_OF'):      # before the stops are touched: number_of looks for them as they are printed
+        for t in d['tables']:
+            for x in t['trips']:
+                if 'branch' in x and not x.get('mode') and (z:=number_of(dict(x,_table=t['id']),n)) is not None: x['number']=z or None; x['_its']=True; st['branches with the number of their own table']+=1
     for t in d['tables']:
         if b:=next((v for (p,w),v in BLOCKS.items() if p==n and w in (t.get('title') or '')),None): t['trips']=blocks_(t['trips'],*b)
         t['trips']=list(thence(n,t['trips']))
@@ -233,7 +237,7 @@ def load(n,P=None):
             if h is not None and size==1 and x.get('mode')=='bus' and 'branch' not in x and (leg:=ride_(x['segments'][0][0],h)): x['segments']=[leg]; size=2; st['buses with the town where they meet the train']+=1
             if h is not None and 'branch' in x and not x.get('feeder') and any(y.get('feeder') and y['_host']==x['_host'] for y in out): keep.append(x); st['branches beside feeders']+=1; continue      # 'New York 7:50, St. Louis 3:40 | St. Louis 5:30 ... San Antonio | lv Denison 7:25, ar Fort Worth 9:55': the cars from New York do not go to Denison without the train
             if h is not None and size==1 and x.get('mode') is None and 'branch' not in x and (leg:=fork_(x['segments'][0][0],h)): x['segments']=[leg]; x.pop('change',None); size=2; st['single towns on a fork']+=1
-            if h is not None and 'branch' in x and size>3 and x.get('mode') is None and h.get('mode') is None and (a_:=set(re.findall(r'\d+',re.sub(r'@\d+','',str(x.get('number') or ''))))) and (b_:=set(re.findall(r'\d+',re.sub(r'@\d+','',str(h.get('number') or ''))))) and not a_&b_: keep.append(x); st['trains below another one']+=1; continue      # '57 ... Cleveland 7:40 | [643] | Toledo 7:05 ... Elkhart 10:05': a number that stands in the column begins a train of its own
+            if h is not None and 'branch' in x and (size>3 or x.get('_its')) and x.get('mode') is None and h.get('mode') is None and (x.get('_its') or (a_:=set(re.findall(r'\d+',re.sub(r'@\d+','',str(x.get('number') or ''))))) and (b_:=set(re.findall(r'\d+',re.sub(r'@\d+','',str(h.get('number') or ''))))) and not a_&b_): keep.append(x); st['trains below another one']+=1; continue      # '57 ... Cleveland 7:40 | [643] | Toledo 7:05 ... Elkhart 10:05': a number that stands in the column begins a train of its own
             if h is not None and ('branch' in x or size<2):
                 h['segments']=h['segments']+x['segments']; h['_more']=True; st['branches' if 'branch' in x else 'singles']+=1
             else: keep.append(x)
