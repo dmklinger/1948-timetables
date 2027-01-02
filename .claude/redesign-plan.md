@@ -89,3 +89,12 @@ Number changes (user, 2027-01-02): where a train switches its number, like the T
 - **Stage 2, open:** names.json for the search, trip and timetable pages from parts, a check that compares pages from parts with pages from the whole.
 - **Rebuilds no longer touch the site until they are whole:** the steps read and write `work/building/` (setting `DATA`), and after `split` everything goes to docs/data at once. Before that the site was broken for half an hour during every rebuild (the user saw it: routing did not work).
 - Routes: a train that itself runs from the one town to the other is always listed, even if it takes a day longer (Exposition Flyer, 69 h: it waits in Denver for the daylight). A hop of 400 miles and more that looks too quick gets a day more before AM and PM are swapped (Salt Lake City 8:30 to San Francisco 8:50).
+
+## State, 2027-01-02 00:35 (rebuild 49 under way, log work/rebuild49.txt)
+
+- Base to compare with: work/data_t48, runs0_t48.json, trains_t48.json, cars_t48.json, work/fails_t48.txt (77 lines). Save 49 as t49 and run `sh work/checks.sh work/data_t49 work/fails_t48.txt 230 60`.
+- New in 49 (tools/parse.py): after a ruled line a bus block that leaves a town already passed is a branch; a train block that leaves another town is one if the column has the departure from the town of arrival further on (`goes_on`). Before, 1,500 bus blocks and 180 trains were glued together (Sunshine Special + George Washington, PRR 3 + B&O 3 + Texas Special, a bus "Chicago to Chicago"). Also: the star names the Electroliners; pieces that only return to their own start join their trip (units.mjs); hops over 400 miles get a day before AM/PM are swapped.
+- To look at in 49: Nos. 3/539 and the Sunshine Special (`node work/pieces_of.mjs "Sunshine Special"`), George Washington 41/42, Electroliners on the pages of the North Shore, RioGrande 5-1 named Exposition Flyer, "Southern Scenic 232" (a trip whose lane is not drawn), `node work/too_fast.mjs 75 train` and `70 bus` (53 and 82 impossible hops in 48).
+- The towns added to tools/places_on_page.txt (Atlanta Terminal Station, Baltimore Pennsylvania Station, Victoria and others) may need one more rebuild from `publish`.
+- The preview :8948 shows work/data_u1 (build 47) until 49 is whole: then take "work/data_u1" out of .claude/launch.json for "site" and start it again.
+- Loading less, stage 2 (trip and timetable pages from parts) waits for point 8 (going live): the browser now keeps the large files until the next edition, and a route search takes 0.1 to 0.3 s once they are loaded.
