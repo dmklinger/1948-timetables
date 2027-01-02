@@ -13,7 +13,7 @@ from mend import halves
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from stations import station,alone,corner
 R=Path(__file__).resolve().parent.parent; OUT=R/os.environ.get('DATA','docs/data')
-LANDS=('US','CA','MX','CU')
+LANDS=('US','CA','MX','CU','PR')
 CA={'01':'AB','02':'BC','03':'MB','04':'NB','07':'NS','08':'ON','09':'PE','10':'QC','11':'SK','05':'NL','12':'YT','13':'NT'}
 @lru_cache(None)      # asked for 13 million times, for some 100,000 names
 def key(s):
@@ -23,7 +23,7 @@ def key(s):
     import unicodedata; s=unicodedata.normalize('NFKD',s); return re.sub(r'[^a-z0-9]','',s)
 # stops the maps lack
 EXTRA=[('Cantic','QC',45.066,-73.349),('Lloydminster','SK',53.28,-109.99,1),('Porquis','ON',48.7,-80.783),('Suspension Bridge','NY',43.108,-79.056),('Macleod','AB',49.717,-113.419,1),('Hanmer','ON',46.65,-80.933),('Rouyn','QC',48.237,-79.023),('Noranda','QC',48.253,-79.03),('Aldermac','QC',48.21,-79.23),('Fort William','ON',48.382,-89.246,1),('Port Arthur','ON',48.434,-89.219,1),('Waterways','AB',56.692,-111.356),('Lac Remi','QC',46.017,-74.767),('Metis Beach','QC',48.669,-68.004),('Bagotville','QC',48.349,-70.888),('Port Alfred','QC',48.333,-70.883),('Isle Maligne','QC',48.58,-71.633),('Montague Junction','PE',46.225,-62.68),('Peakes','PE',46.3,-62.74),('Luzon','NY',41.735,-74.674),('Larrabees Point','VT',43.853,-73.376),('Edmondson','MD',39.294,-76.656),('Frederick Road','MD',39.28,-76.665),('Tennessee Pass','CO',39.364,-106.311),('Balsas','MX',17.998,-99.775,1),('Zitacuaro','MX',19.437,-100.357),('Maravatio','MX',19.892,-100.444),('San Antonio la Junta','MX',19.62,-100.36),('High Bridge','MD',38.988,-76.773),('Angusville','MB',50.736,-101.021),('Jimenez','MX',27.131,-104.924),('Rodriguez Clara','MX',17.993,-95.401),('San Lorenzo','MX',19.47,-98.45),('San Martin','MX',19.284,-98.438),('Los Reyes','MX',19.36,-98.98),('Ozumba','MX',19.039,-98.794),('Cananea','MX',30.982,-110.30),('Del Rio','MX',31.10,-110.17),('Santa Rosalia','MX',27.68,-105.17),('Los Arcos','MX',19.073,-98.256),('San Bartolo','MX',22.304,-100.044),('Valles','MX',21.99,-99.01),('Monterrey','MX',25.67,-100.31),('Tapachula','MX',14.90,-92.27),('Durango','MX',24.02,-104.67),('San Blas','MX',26.08,-108.77),('Moctezuma','MX',30.198,-106.436,'too'),('Mason','KY',38.585,-84.578),('Croton Lake','NY',41.234,-73.802),('Wright Field','OH',39.779,-84.104),('Patterson Field','OH',39.822,-84.040),('White City','NM',32.176,-104.376),('East Paterson','NJ',40.904,-74.119),('Kamp Washington','VA',38.854,-77.324),('Atlantic','MA',42.2755,-71.0300),('Norfolk Downs','MA',42.2703,-71.0245),('Quincy Adams','MA',42.2333,-71.0072),('California Avenue','CA',37.429,-122.142),('Gibson','NY',40.649,-73.701),('North Cairo','IL',37.03,-89.19),('Queen Lane','PA',40.023,-75.178),('Chelten Ave','PA',40.030,-75.181),('125th Street','NY',40.805,-73.939),('138th Street','NY',40.813,-73.930),('52d Street','PA',39.977,-75.226),('49th Street','PA',39.944,-75.217),('North Broad Street','PA',39.992,-75.154),('Columbia Avenue','PA',39.979,-75.150),('Spring Garden Street','PA',39.962,-75.155),('Chestnut Hill','PA',40.081,-75.207),('Van Buren Street','IL',41.877,-87.623),('Roosevelt Road','IL',41.867,-87.619),('Kensington','IL',41.685,-87.612),('Stony Island','IL',41.766,-87.586),('Bridge Junction','LA',29.947,-90.170),('Cameron Junction','MO',39.74,-94.24),('Sandy Point','MD',39.01,-76.40),('Queretaro','MX',20.59,-100.39),('San Antonio','CA',37.41,-122.11)]
-land=lambda st:'CA' if st in CA.values() else st if st in('MX','CU') else 'US'
+land=lambda st:'CA' if st in CA.values() else st if st in('MX','CU','PR') else 'US'
 def gaz():
     G=defaultdict(lambda:defaultdict(list)); N={}; old={}; real=defaultdict(dict)
     for c in LANDS:
@@ -197,7 +197,7 @@ def place_(calls,mode,more=()):
             if v and k not in ANY: n=v; k=key(v)
         ad=mode=='bus' and bool(CORNERS.search(n)) and not RURAL.search(n)      # 'Chester Ave' is not a misread Chesterland
         def add(nm,s,cost,kk=None):
-            if (s=='CU')!=(ONLY=='CU'): return
+            if s!=ONLY and(s in('CU','PR') or ONLY in('CU','PR')): return
             q=G.get(s,{}).get(kk or key(nm),())
             for i,g in enumerate(q): L.append((nm,s,g[:2],cost+(0 if not i else .7 if q[0][2]>8000 else .15)+(.1 if g[2]<0 else 0)))
         if k.endswith('boro'):      # Jonesboro, Tenn. is Jonesborough on the map
@@ -367,8 +367,8 @@ def init(served=None):
     except(OSError,EOFError,pickle.UnpicklingError,ValueError): pass
     G,N=gaz(); N.update({(k,v[1]):v[0] for k,v in BIG.items() if (k,v[1]) in N and key(N[k,v[1]])!=k and key(v[0])==k}); KEYS,ANY,HUB,HB,LK=index(G,N); t=f.with_suffix(f'.{os.getpid()}'); t.write_bytes(pickle.dumps((sig,(G,N,KEYS,ANY,HUB,HB,LK)),5)); os.replace(t,f)
 def index(G,N):
-    KEYS={s:list(g) for s,g in G.items()}; ANY=defaultdict(list); [ANY[k].append(s) for s,g in G.items() if s!='CU' for k in g if len(k)>3]      # Cuba only for the tables of Cuba
-    HUB=defaultdict(list); [HUB[k].append((N[k,s],s)) for s,g in G.items() if s!='CU' for k,v in g.items() if v[0][2]>=40000 and len(k)>5]
+    KEYS={s:list(g) for s,g in G.items()}; ANY=defaultdict(list); [ANY[k].append(s) for s,g in G.items() if s not in('CU','PR') for k in g if len(k)>3]      # Cuba only for the tables of Cuba
+    HUB=defaultdict(list); [HUB[k].append((N[k,s],s)) for s,g in G.items() if s not in('CU','PR') for k,v in g.items() if v[0][2]>=40000 and len(k)>5]
     HB={k:G[s][k][0][:2] for k,(n,s) in BIG.items() if k in G.get(s,())}
     LK={}      # state -> spelling with lookalike letters levelled -> the one town it can be
     for s,g in G.items():
@@ -664,7 +664,7 @@ def one_(f):
                 if len(p&q)>=.8*min(len(p),len(q))>=3: lose['trips']=[x for x in lose['trips'] if (x.get('column'),x['direction'])!=(c,w)]; st['column of the table beside']+=1
     for t in page:
         if t['mode']=='air': continue
-        T=[]; ONLY='PR' if {'arecibo','ponce'}<={key(c['stop']) for x in t['trips'] for g in x['segments'] for c in g} else 'CU' if cuba else None; FIRM=(t['mode'],t['operator'])      # Puerto Rico is on no map here
+        T=[]; ONLY='PR' if {'arecibo','ponce'}<={key(c['stop']) for x in t['trips'] for g in x['segments'] for c in g} else 'CU' if cuba else None; FIRM=(t['mode'],t['operator'])      # the one railroad of Puerto Rico
         TITLE=tuple(dict.fromkeys(BIG[k] for z in re.split(r'(?i)\W+(?:and|to|via)\W+|[,;/()–—-]',str(t['title'] or '')) if (k:=key(z)) in BIG)) if t['mode']=='train' else ()
         # one printed column cut in two because its list of towns starts over: offer the pieces for joining again
         X=[]

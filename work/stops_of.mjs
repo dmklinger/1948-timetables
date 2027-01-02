@@ -1,0 +1,3 @@
+// every stop of some runs, with the kinds: DATA=dir [RUNS=runs0.json] node work/stops_of.mjs run ...
+import fs from 'fs'; const J=f=>JSON.parse(fs.readFileSync(f,'utf8')),d=process.env.DATA||'docs/data',{Network}=await import('../docs/network.js'),n=new Network(J(d+'/places.json'),J(d+'/network.json'),J(process.env.RUNS||d+'/runs.json'),J(d+'/connections.json')),h=t=>`${Math.floor((((t%1440)+1440)%1440)/60)}:${String(((t%60)+60)%60).padStart(2,'0')}`;
+for(const x of process.argv.slice(2).map(Number)){const c=[];for(let i=n.start[x];i<n.start[x+1];i++)c.push(n.stopName(i).split(',')[0]+' '+h(n.T[i])+(n.F[i]?'/'+n.F[i]:''));console.log(x,'p.'+n.source(x).page,n.operator(x).slice(0,12),n.figures(x).join('-'),n.dayName?.(x)||'','|',c.join(', '));}
