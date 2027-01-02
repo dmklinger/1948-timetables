@@ -455,7 +455,7 @@ def samestation(cities):
     return out
 SEEN=Counter()
 COACH=re.compile(r'(?i)^\W*(grand be|new buf|union p|lakes|sawy|bridgm|steven|st\W*\s*jos|[br]?[eo]nton)')
-INSIDE={('Englewood','IL'):('Chicago','IL'),('North Philadelphia','PA'):('Philadelphia','PA'),('Wayne Junction','PA'):('Philadelphia','PA'),('Kemper St. Sta.','VA'):('Lynchburg','VA'),('Main St. Sta.','VA'):('Richmond','VA'),('Hotels Taft and Victoria','NY'):('New York','NY'),('Seventh Street Station','DC'):('Washington','DC')}      # a stop of the trains inside a city, not a town beside it
+INSIDE={('Englewood','IL'):('Chicago','IL'),('Chicago Loop','IL'):('Chicago','IL'),('North Philadelphia','PA'):('Philadelphia','PA'),('Wayne Junction','PA'):('Philadelphia','PA'),('Kemper St. Sta.','VA'):('Lynchburg','VA'),('Main St. Sta.','VA'):('Richmond','VA'),('Hotels Taft and Victoria','NY'):('New York','NY'),('Seventh Street Station','DC'):('Washington','DC')}      # a stop of the trains inside a city, not a town beside it
 CITYSTOPS=[(r'(?i)randol','Randolph Street'),(r'(?i)van ?bur','Van Buren Street'),(r'(?i)roose?v','Roosevelt Road'),(r'(?i)hyde ?p','Hyde Park – 53rd Street'),(r'(?i)woodl','63rd Street – Woodlawn'),(r'(?i)kensin','Kensington')]
 def shore(page):
     """The South Shore Line prints its motor coaches, Michigan City to Benton Harbor, in the middle of the columns of its trains, and a rule between the stops in Chicago and the rest: the train is one run, the coach another."""
@@ -1162,7 +1162,7 @@ def settled(lap):
     mend.upended(keep,miles,ZONE)
     for more in (mend.eitheror,mend.nearstarts,mend.restarts): new=more(keep,len(L),miles,ZONE); L+=new; keep+=new
     mend.surer(keep,miles,ZONE); L+=mend.dawdling(keep,len(L),miles,ZONE); mend.halfrow(keep,miles,ZONE); mend.otherhalf(keep)
-    CALLS_=mend.suburban(keep,key,miles); MADE_,TOLD=mend.guessed(keep,A,len(L)); L+=MADE_; keep+=MADE_; W_=mend.worded(keep,A,len(L),key,clocks.daybits,G,miles); L+=W_; keep+=W_; TOLD={**mend.alsoat(keep,A,key,G,miles),**CALLS_,**TOLD}
+    CALLS_=mend.suburban(keep,key,miles); mend.within(keep,A,key); MADE_,TOLD=mend.guessed(keep,A,len(L)); L+=MADE_; keep+=MADE_; W_=mend.worded(keep,A,len(L),key,clocks.daybits,G,miles); L+=W_; keep+=W_; TOLD={**mend.alsoat(keep,A,key,G,miles),**CALLS_,**TOLD}
     mend.alone(keep); import located; TOLD_=located.locate(keep,R,sys.modules[__name__],miles); mend.halfrow(keep,miles,ZONE); mend.inorder(keep,miles,ZONE); lap('stops located')
     for old,new in MOVED:      # a town that was on the wrong place of the map is still the same town
         k=(key(old[0]),old[1]); i=grp.get((k,old[2]))

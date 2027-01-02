@@ -291,7 +291,7 @@ export class Network {
    */
   diagram(v) {
     const page = !v.drawing && this.pages.get(v.id); if (!page) return v.drawing ??= this.hours.has(v.id) ? this.timed(v, this.sheet(v, true)) : this.sheet(v); const [raw, hops, stem] = page, web = this.drawn(raw, v, web => web.stem = stem.flatMap(([a, z]) => web.nodes.slice(a, z + 1))); v.drawing = web;
-    return this.timed(v, this.shared(web, (i, h) => { const o = hops.find(([l, a, z]) => l === i && h >= a && h <= z); return o ? this.all[o[3]] : v; }));
+    return this.shared(web, (i, h) => { const o = hops.find(([l, a, z]) => l === i && h >= a && h <= z); return o ? this.all[o[3]] : v; });      // it was written with the hours of its own column already
   }
   /** Where a trip leaves another one or joins it, its own drawing has the times of its own column: No. 155 leaves Pittsburgh at 18:05, and not with No. 45 (tools/hours.mjs). */
   timed(v, web) { for (const [e, c, arr, dep] of this.hours.get(v.id) || []) { const q = web.stem.at(-e); q.c = c; q.arr += arr; q.u += arr; q.dep += dep; q.v += dep; } return web; }

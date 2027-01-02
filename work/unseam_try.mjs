@@ -1,0 +1,3 @@
+// what tools/unseam.mjs does to a saved join: RUNS= DATA= node work/unseam_try.mjs [out.json]
+import fs from 'fs'; import { unseam } from '../tools/unseam.mjs'; import { Network } from '../docs/network.js'; const J = f => JSON.parse(fs.readFileSync(f, 'utf8')), d = process.env.DATA, site = J(process.env.RUNS), t = Date.now(); process.env.LOOK = '1';
+const net = () => Object.assign(new Network(J(`${d}/places.json`), J(`${d}/network.json`), site), { plain: true }); console.log(unseam(site, net()), Date.now() - t, 'ms'); const n = net(); for (const v of n.services) n.sheet(v); fs.writeFileSync(process.argv[2] || 'work/runs_u.json', JSON.stringify(site));

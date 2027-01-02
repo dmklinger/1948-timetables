@@ -1,0 +1,2 @@
+// the trips of parsed pages in short: node work/pq.mjs rail_1199 [max]
+import fs from 'fs'; for (const p of process.argv[2].split(',')) for (const t of JSON.parse(fs.readFileSync(`data/parsed/${p}.json`, 'utf8')).tables) { console.log('#', p, t.table, t.title?.slice(0, 50), t.trips.length); for (const q of t.trips.slice(0, +process.argv[3] || 4)) console.log('  ', q.number, q.days, q.segments.flat().map(s => `${s.stop} ${s.time}`).join(', ').slice(0, 200)); }

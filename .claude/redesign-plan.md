@@ -52,3 +52,22 @@ Old site data of the last good build stays in docs/data in git until a build wit
 - By the notes of their pages: UP 11/12 west of Green River (`STRETCH`), T&P 11 from Marshall and UP 53 from North Platte (`THENCE`). Cuba by the lines of its way (`WAYS`). Columbine, Cuba and the Sunday Crusader come with rebuild 42.
 - Names: a train gets the name over its column only if it or the one that comes back has it elsewhere.
 - Open: the Paul Revere's stretch west of Toledo is also a trip "97 Water Level" (trace with work/trace.py).
+
+## State, 2027-01-01 about 23:00 (rebuilds 41–47)
+
+- Names come from the companies' lists in the transcripts (tools/names.py); every trip has one name and one number; A-B-C = B leaves A, runs by itself, and joins C (tools/parallel.mjs joins them by the column's own heading).
+- tools/hours.mjs: a trip that leaves or joins another one has the hour of its own column there (`runs.hr`; a page that parallel.mjs has written has it in its own times already).
+- tools/unseam.mjs: trains that were put together between two towns that no column has one after the other are cut there (26 trains), and the waiting of cars at a junction has both times (446).
+- tools/parse.py: in tables with one trip per line the first column may be the town where it begins (the North Shore Line), or the days (buses 425, 238, 239). It was read as the train's number before, and the departure from Chicago was lost.
+- tools/city_stops.txt: the rapid transit stations of the North Shore Line in Chicago, by the printed running times; the missing southbound locals are guessed in mend.guessed() (tools/guessed.txt), as exact mirrors.
+- Still to do: a train that only changes its number on the way is split in two trips, after looking in the transcript whether the change is real.
+
+## Loading only what a page needs (asked by the user 2027-01-01)
+
+Now every page loads places, network, runs, sections (24 MB, 5.4 MB packed) and builds the whole Network. Measured with work/perf.mjs: Chicago 1.45 s on this computer, of it parse .4, Network .1, departures .33, addresses .26.
+Plan: the ids stay as they are, the Network is filled in parts.
+1. tools/split.mjs after `stamp`'s input is ready: `head.json` (tables, companies, names, stations, the lengths of all runs so that line numbers hold), and parts of the runs and of the services by ranges of their numbers, some 60 KB each.
+2. What a page looks up over all trains is worked out in the build: the address of each trip (and small files address -> trip), the trains and buses that call at a town (one small file per group of towns), for a departure page its rows with their last stops (finals, by, once) and the directions.
+3. ui.js: `need(page)` fetches head + the parts of this page, and only then draws; the search for journeys between two towns is the one page that needs everything.
+4. A check draws pages from the parts and from the whole and compares the two; a line that is not loaded throws, and is never read as 0.
+Places that look at all lines: addresses(), named(), minuteIndex(), filled(), steady(), coach() (calls at a place), departures(), fed(), formerly(), routes; in timetables.js directions(), pairs.

@@ -1,0 +1,7 @@
+# Stations inside a town at which the trains of a page call though it has no line for them, with the running time that the page prints: "Running Time from Chicago Loop: Belmont Avenue 14 minutes, Wilson Avenue 19 minutes, Howard St. 28 minutes."
+# rail PAGE train = TOWN | the station where the printed time is | STATION MINUTES | STATION MINUTES ...      A train that begins in the town calls at them that many minutes later, one that ends there that many minutes earlier. Marked as not printed.
+# After a second = the town has another name on the page, that is a station of it.
+# The North Shore Line ran into Chicago over the tracks of the rapid transit, and called at its stations: they are stations of Chicago, and no towns.
+rail 1198 train = Chicago, IL = Chicago Loop | 223 South Wabash Avenue | Belmont Avenue 14 | Wilson Avenue 19 | Howard Street 28
+rail 1199 train = Chicago, IL = Chicago Loop | 223 South Wabash Avenue | Belmont Avenue 14 | Wilson Avenue 19 | Howard Street 28
+rail 1198 train = Milwaukee, WI | 6th & Michigan Streets | Harrison Street 12

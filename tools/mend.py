@@ -2530,6 +2530,22 @@ def suburban(keep,key,miles):
             u,v=q[j-1][0],q[j][0]; q[j:j]=[[round(v-(v-u)*share[t][len(share[t])//2]),t,MADE,None] for t in sorted(towns,key=lambda t:-share[t][len(share[t])//2])]; n+=1
             told[x['t']]=f"The Guide prints the call{'s'*(len(towns)>1)} at {' and '.join(t[0] for t in towns)} only for the trains the other way, and says that as many run this way. That this train calls there too, and when, is our guess."
     print('calls of a train printed on another page',len(gone),show.most_common(12),'and guessed for those the other way',n); return told
+def within(keep,A,key):
+    """The stations inside a town that only a sentence of the page has, with the minutes that a train takes to them (tools/city_stops.txt): Belmont Avenue, 14 minutes from the Loop."""
+    from pathlib import Path
+    of=defaultdict(list); n=0
+    for l in Path(__file__).with_name('city_stops.txt').read_text(encoding='utf8').splitlines():
+        if not l.strip() or l[0]=='#': continue
+        head,rest=l.split(' = ',1); book,page,kind=head.split(); town,here,*on=rest.split(' | '); town,_,also=town.partition(' = '); t,st=town.rsplit(', ',1); of[book,int(page),kind].append((key(t),st,also,here,[(w.rsplit(' ',1)[0],int(w.rsplit(' ',1)[1])) for w in on]))
+    its={(key(c[1][0]),c[1][1]):c[1] for x in keep for c in x['q'] if isinstance(c[1],tuple)}
+    for x in keep:
+        t,pg,_=A[x['t']]
+        for name,st,also,here,on in of.get((t['id'].split('_')[0],pg,x['m']),()):
+            q=x['q']; is_=lambda c:isinstance(c[1],tuple) and (key(c[1][0])==name or also and key(c[1][0])==key(also)) and c[1][1]==st; made=lambda c,s,k:[c[0]+k,c[1],MADE,(s,0),*c[4:]]
+            if len(q)<2 or is_(q[0])==is_(q[-1]): continue
+            c=q[0] if is_(q[0]) else q[-1]; c[3]=(here if key(c[1][0])==name else also,0); c[1]=its[name,st]; next_=abs(q[1][0]-q[0][0]) if c is q[0] else abs(q[-1][0]-q[-2][0]); fits=[(s,k) for s,k in on if k<next_]; n+=1
+            x['q']=[c,*[made(c,s,k) for s,k in fits],*q[1:]] if c is q[0] else [*q[:-1],*[made(c,s,-k) for s,k in fits[::-1]],c]
+    print('stations inside a town by a sentence, trips',n)
 def guessed(keep,A,first):
     """Trains that the Guide only says to run (tools/guessed.txt). -> [trips to add, numbered from first], {table: what the site says of them}"""
     from pathlib import Path

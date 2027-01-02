@@ -15,7 +15,7 @@ export function hours(n) {
       }
       const [o] = [...by.values()].sort((a, b) => b.worth - a.worth || b.n - a.n); if (!o || o.worth < 2) continue;
       // the train stands there from the time of arrival in its column; where that has none the two times are one
-      let arr = near(n.T[e ? o.k : o.far], e ? a.arr : a.dep), dep = near(n.T[e ? o.far : o.k], e ? a.arr : a.dep); if (e) { arr += a.arr; dep += a.arr; } else { arr += a.dep; dep += a.dep; } if (arr > dep) arr = dep; out.push([v.id, e, o.k, arr - a.arr, dep - a.dep]);
+      let arr = near(n.T[e ? o.k : o.far], e ? a.arr : a.dep), dep = near(n.T[e ? o.far : o.k], e ? a.arr : a.dep); if (e) { arr += a.arr; dep += a.arr; } else { arr += a.dep; dep += a.dep; } if (arr > dep) arr = dep; out.push([v.id, e, n.F[o.k] & (e ? 260 : 516) ? a.c : o.k, arr - a.arr, dep - a.dep]);      // not by a line that says it only stops there on signal
     }
   } return out;
 }

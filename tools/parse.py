@@ -636,6 +636,9 @@ def table(P,t,i,far):
             if tr_ and not x.get('traction'): x['traction']=tr_
     relay(trips,rows); to_the_train(trips,[r for r in rows if r['type']=='stop']); trips+=between(trips,of)
     return base|dict(stops=list(dict.fromkeys(r['stop']['name'] for r in rows if r['type']=='stop')),trips=trips)
+def begins_(t):
+    """the first column of a table with one trip per line is no number, but the town where it begins: the trains of the North Shore Line leave 223 South Wabash at 5:30"""
+    l=[r for r in t['rows'] if r['type']=='trip']; return t['layout']=='across' and not re.match(r'(?i)(trip|run|days|steamer|no\b|train|bus|code)',t['columns'][0]['head'].strip()) and sum(r['cells'][0]['t']=='time' for r in l)>.5*len(l)
 def across(t,means,of):
     """one trip per line, the towns on top. 'Trip' counts the lines and is no number of a train; 'Trip No.' is one.
     LEAVE NEW YORK Penn. Sta. 3:20 | Hudson Term. 3:00 | Jersey City, H.&M. Sta. 3:03 | Newark 3:36: the tubes are another way to the train, that meets it in Newark; so is what has the sign 'change at Haddonfield' where the train itself leaves from another station of the town. Each is a connection of its own ('change'), with the time of the train where they meet ('joint').
@@ -646,10 +649,11 @@ def across(t,means,of):
         if g:
             group=g[1].strip().title(); n=group if not g[2] else f"{group} ({re.sub(r' *[()]+ *',', ',g[2]).strip(', ')})" if re.search(r'(?i)\b(sta|term|street|st|wharf|broadway)\b',g[2]) and not re.match(r'(?:North|South|East|West) [A-Z]',g[2]) else re.sub(r'\.? Sta\.?$','',g[2]).replace('Phila.','Philadelphia').replace('Phila','Philadelphia').replace('Philadelphiadelphia','Philadelphia')
         H.append(dict(kind=m[1] and ('arrive' if m[1].lower()[0]=='a' else 'depart'),stop=n,group=group if g and g[2] else None,tube=bool(re.search(r'H\. ?& ?M\b|Hudson Term',c['head'])),head=c['head']))
-    counted=bool(re.fullmatch(r'(?i)trip',H[0]['head'].strip()))
+    counted=bool(re.fullmatch(r'(?i)trip',H[0]['head'].strip())); by_days=bool(re.fullmatch(r'(?i)days',H[0]['head'].strip()))      # its first column says on which days
+    begins=begins_(t)
     for r in t['rows']:
         if r['type']!='trip': continue
-        C=[(h,c,[means(s) for s in c.get('signs',[])]) for h,c in zip(H,r['cells'])][1:]; times=[z for z in C if z[1]['t']=='time']; words=[c.get('text') or c['raw'] for h,c,_ in C if c['t'] not in('time','dash','dots','nothing')]
+        C=[(h,c,[means(s) for s in c.get('signs',[])]) for h,c in zip(H,r['cells'])][0 if begins else 1:]; runs_=next((m['days'] for g in r['cells'][0].get('signs',[]) if (m:=means(g)).get('days')),None) or days_in(r['cells'][0].get('text') or r['cells'][0]['raw']) if by_days else None; times=[z for z in C if z[1]['t']=='time']; words=[c.get('text') or c['raw'] for h,c,_ in C if c['t'] not in('time','dash','dots','nothing')]
         if not times: continue
         turn=lambda z:next((m['change'] for m in z[2] if m.get('change')),None); side=[z for z in times if turn(z)]; rest=[z for z in times if not turn(z)]
         if side and not any(z[0]['kind']==side[0][0]['kind'] and (z[0]['kind']=='depart' or times.index(z)>=min(map(times.index,side))-1) for z in rest): side,rest=[],times      # the whole trip is by way of that change
@@ -672,7 +676,7 @@ def across(t,means,of):
                 for q in calls:
                     v=int(q['time'][:2])*60+int(q['time'][3:]); off+=prev is not None and v<prev; prev=v
                     if off: q['day_offset']=off
-                yield dict(number=None if link or counted else r['cells'][0]['raw'],days=d,days_printed=None,direction='down',confidence='high',segments=[calls],column=0,at=dict(table=None,column=None,lines=[r['line']]*2),**({'change':link} if link else {}))
+                yield dict(number=None if link or counted or begins or by_days else r['cells'][0]['raw'],days=d or runs_,days_printed=None,direction='down',confidence='high',segments=[calls],column=0,at=dict(table=None,column=None,lines=[r['line']]*2),**({'change':link} if link else {}))
         way=next(filter(None,map(turn,rest)),None) if not side else None; head=len(out); order=[id(z[0]) for z in C]
         for x in trips_of(rest):
             if words: x['about']=' · '.join(words)
@@ -714,7 +718,7 @@ def page(name,far=Far()):
                 out.append(g[:cut]); cut and t['trips'].append(dict(x,segments=[g[cut:]]))
             x['segments']=out
     doc=dict(mode='train' if book=='rail' else 'bus',guide='Official Guide of the Railways' if book=='rail' else 'Official Motor Coach Guide',issue='1948-04' if book=='rail' else '1948-07',pdf_page=int(name.split('_')[1]),**({'later':True} if any(re.search(r'(?i)for prior schedules?,? see page',h['text']) for h in P['head']) else {}),sideways=False,masthead=' / '.join(headed(P,'company')),source='baseline',kinds=headed(P,'kind'),**said_of_clock(P),tables=[t for t in T if t['trips']])
-    have=Counter((t['line'],r['line'],c['raw']) for t in P['tables'] for r in t['rows'] if r['type'] in('stop','trip') for j,c in enumerate(r.get('cells',[])) if c['t']=='time' and not(r['type']=='trip' and j==0) for _ in range(1+len(c.get('also',())))); got=Counter((P['tables'][int(t['id'].rsplit('_',1)[1])]['line'],q['line'],q['printed']) for t in T for x in t['trips'] if not x.get('every') for s in x['segments'] for q in s if not q.get('again') and not q.get('joint'))
+    have=Counter((t['line'],r['line'],c['raw']) for t in P['tables'] for r in t['rows'] if r['type'] in('stop','trip') for j,c in enumerate(r.get('cells',[])) if c['t']=='time' and not(r['type']=='trip' and j==0 and not begins_(t)) for _ in range(1+len(c.get('also',())))); got=Counter((P['tables'][int(t['id'].rsplit('_',1)[1])]['line'],q['line'],q['printed']) for t in T for x in t['trips'] if not x.get('every') for s in x['segments'] for q in s if not q.get('again') and not q.get('joint'))
     return doc,have-got,got-have
 if __name__=='__main__':
     sys.stdout.reconfigure(encoding='utf8'); N=sys.argv[1:] or sorted(p.stem for p in IN.glob('*.json')); OUT.mkdir(parents=True,exist_ok=True); C=Counter()
