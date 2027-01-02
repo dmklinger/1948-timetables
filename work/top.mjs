@@ -1,0 +1,4 @@
+// the functions that take the time in a cpu profile: node work/top.mjs work/log/v.cpuprofile [how many]
+import fs from 'fs'; const p=JSON.parse(fs.readFileSync(process.argv[2],'utf8')),by=new Map(p.nodes.map(n=>[n.id,n])),self=new Map(),name=n=>`${n.callFrame.functionName||'(anon)'} ${n.callFrame.url.split('/').pop()}:${n.callFrame.lineNumber+1}`;
+p.samples.forEach((s,i)=>self.set(s,(self.get(s)||0)+p.timeDeltas[i])); const own=new Map(),all=new Map(),walk=(n,up)=>{const k=name(n),t=self.get(n.id)||0;own.set(k,(own.get(k)||0)+t);let sum=t;const nx=up.has(k)?up:new Set([...up,k]);for(const c of n.children||[])sum+=walk(by.get(c),nx);if(!up.has(k))all.set(k,(all.get(k)||0)+sum);return sum;}; walk(p.nodes[0],new Set());
+const say=(t,m)=>{console.log(t);for(const[k,v]of[...m].sort((a,b)=>b[1]-a[1]).slice(0,+process.argv[3]||14))console.log('  ',Math.round(v/1000),'ms',k);}; say('own',own); say('with all below',all);

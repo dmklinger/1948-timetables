@@ -635,7 +635,20 @@ def table(P,t,i,far):
             if nm_ and not x.get('train_name'): x.update({k:v for k,v in zip(('train_name','about'),train(nm_)) if v})
             if tr_ and not x.get('traction'): x['traction']=tr_
     relay(trips,rows); to_the_train(trips,[r for r in rows if r['type']=='stop']); trips+=between(trips,of)
+    counted(trips,rows)
     return base|dict(stops=list(dict.fromkeys(r['stop']['name'] for r in rows if r['type']=='stop')),trips=trips)
+def counted(trips,rows):
+    """every call with the miles printed beside its town, and by which count: where they begin again with 0, or with less than the first line had, that is another count (forks.py)"""
+    at={}; k=0; first=last=None
+    for r in rows:
+        if r['type']!='stop' or not re.fullmatch(r'\d+(\.\d+)?',m:=str(r['stop'].get('miles') or '')): continue
+        m=float(m)
+        if first is None: first=m
+        elif m<last and m<=first: k+=1; first=m
+        at[r['line']]=[k,m]; last=m
+    if sum(b[0]==a[0] and b[1]<a[1] for a,b in zip(list(at.values()),list(at.values())[1:])):      # only where they go back is there anything to find out
+        for c in (c for x in trips for s in x['segments'] for c in s):
+            if c.get('line') in at: c['mi']=at[c['line']]
 def begins_(t):
     """the first column of a table with one trip per line is no number, but the town where it begins: the trains of the North Shore Line leave 223 South Wabash at 5:30"""
     l=[r for r in t['rows'] if r['type']=='trip']; return t['layout']=='across' and not re.match(r'(?i)(trip|run|days|steamer|no\b|train|bus|code)',t['columns'][0]['head'].strip()) and sum(r['cells'][0]['t']=='time' for r in l)>.5*len(l)

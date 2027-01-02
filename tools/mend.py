@@ -2552,10 +2552,10 @@ def guessed(keep,A,first):
     new=[]; told={}
     for l in (Path(__file__).with_name('guessed.txt')).read_text(encoding='utf8').splitlines():
         if not l.strip() or l[0]=='#': continue
-        head,text=l.split(': ',1); place,ends=head.split(' = '); book,page,*how=place.split(); ends=set(ends.split(' | '))      # how: 'at once', the bus goes back as soon as it has come
+        head,text=l.split(': ',1); place,ends=head.split(' = '); place,_,by=place.partition(' by '); book,page,*how=place.split(); ends=set(ends.split(' | '))      # how: 'at once', the bus goes back as soon as it has come; by: only the trains that call at this town
         for x in keep:
             t,pg,_=A[x['t']]; q=x['q']
-            if pg!=int(page) or (t['mode']=='bus')!=(book=='bus') or not isinstance(q[-1][1],tuple) or ', '.join(q[-1][1][:2]) not in ends: continue
+            if pg!=int(page) or (t['mode']=='bus')!=(book=='bus') or not isinstance(q[-1][1],tuple) or ', '.join(q[-1][1][:2]) not in ends or by and not any(isinstance(c[1],tuple) and ', '.join(c[1][:2])==by for c in q): continue
             at=(q[-1][0]-q[0][0])*bool(how); back=[[at+q[0][0]+q[-1][0]-c[0],c[1],(2 if i==len(q)-1 else 1 if i==0 else 0)|MADE,*c[3:]] for i,c in enumerate(q)][::-1]
             new.append({**x,'q':back,'no':None,'tn':None,'hung':None,'i':first+len(new)}); told[x['t']]=text.strip()
     print('guessed from the other way',len(new)); return new,told

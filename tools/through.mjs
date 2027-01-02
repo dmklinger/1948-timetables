@@ -2,8 +2,8 @@
 const plain = s => s.toLowerCase().replace(/^saint /, 'st. ').replace(/[^a-z]/g, ''), NEAR = 14, SHORT = 30, CITY = 100;      // pages, for the lists of a company stand before or behind its tables; minutes; thousands of people
 const initials = o => ((o.match(/\((.+)\)/)?.[1] || o).match(/\b[A-Z](?=[a-z])(?!ail|ines|ompany|ystem)/g) || []);      // C B Q
 const theirs = (line, no, o) => { const m = line.match(new RegExp(`((?:[A-Z]\\W{1,4}){2,}|Santa Fe )No\\W{0,3}${no}\\b`)); return !!m && !m[1].replace(/\W/g, '').endsWith(initials(o).join('')); };      // "from C. B. & Q. No. 40", in the list of another company
-// "from So. Ry. No. 4 at Cincinnati", "in N. Y. C. No. 306 from Toledo", "on Penna. No. 79 to Chicago": another train has the same cars, before or after
-const SAY = /\b(from|in|on|to|by)\s+((?:[A-Z][\w.&' ]{0,40}?(?:-[A-Z][\w.&' ]{0,24})? )?)(?:[Tt]rains? )?(?:Nos?\.?|Trains?|#) ?(\d{1,4}(?:-\d{1,4})*),?\s+(at|from|to|beyond)\s+([A-Z][A-Za-z.' ]+?)(?=\W*(?:[,;|()[\]]|$|\band\b|\bthence\b|\. [A-Z]|arriv|leav|open|daily|No\.))/gi;
+// "from So. Ry. No. 4 at Cincinnati", "in N. Y. C. No. 306 from Toledo", "on Penna. No. 79 to Chicago", "(No. 31 from Little Rock.)": another train has the same cars, before or after
+const SAY = /(?:\b(from|in|on|to|by)\s+|\()((?:[A-Z][\w.&' ]{0,40}?(?:-[A-Z][\w.&' ]{0,24})? )?)(?:[Tt]rains? )?(?:Nos?\.?|Trains?|#) ?(\d{1,4}(?:-\d{1,4})*),?\s+(at|from|to|beyond)\s+([A-Z][A-Za-z.' ]+?)(?=\W*(?:[,;|()[\]]|$|\band\b|\bthence\b|\. [A-Z]|arriv|leav|open|daily|No\.))/gi;
 const SHORTS = { so: /^Southern R/, southern: /^Southern R/, penna: /^Pennsylvania R/, pennsylvania: /^Pennsylvania R/, erie: /^Erie/, rutland: /^Rutland/, newhaven: /^New York, New H/, frisco: /^St. Louis-San/, ri: /^Chicago, Rock/, rockisland: /^Chicago, Rock/, mopac: /^Missouri Pac/, santafe: /^Atchison/, milwaukee: /^Chicago, Milw/, burlington: /^Chicago, Burl/, alton: /^(Alton|Gulf, M)/, mkt: /^Missouri-K/, lv: /^Lehigh V/, bm: /^Boston and M/, cv: /^Central V/, cn: /^Canadian N/, cp: /^Canadian P/, rfp: /^Richmond, F/, lackawanna: /^Delaware, L/, wabash: /^Wabash/, cofga: /^Central of G/, cngw: /^Chicago Great/, ple: /^(Pittsburgh (&|and) L|New York C)/ };
 const push = (m, k, v) => (m.get(k) || m.set(k, []).get(k)).push(v);
 
@@ -33,9 +33,13 @@ export class Cars {
     const { n } = this, by = new Map(), out = []; for (const v of n.trips) if (n.isTrain(v.runs[0])) for (const no of this.numbers(v)) push(by, no, v); const of_ = (nos, ok) => [...new Set(nos.flatMap(no => by.get(no) || []))].filter(v => ok(n.ownerOf(v)));
     for (const e of this.all) if (e.nos.length && e.firms) for (const m of e.line.matchAll(SAY)) {
       const t = plain(m[5].trim()), towns = this.named.get(t) || this.named.get(t.replace(/^ft\. ?/, 'fort')) || this.named.get(t.replace(/^fort/, 'ft')); if (!towns) continue;
-      const own = of_(e.nos, o => e.firms.includes(o)), other = of_(m[3].split('-'), o => this.meansIt(m[2], o, e.firms)).filter(v => !own.includes(v)), before = m[1].toLowerCase() === 'from' || m[4].toLowerCase() === 'to'; if (!own.length || !other.length) continue;
+      const own = of_(e.nos, o => e.firms.includes(o)), other = of_(m[3].split('-'), o => this.meansIt(m[2], o, e.firms)).filter(v => !own.includes(v)), before = m[1]?.toLowerCase() === 'from' || m[4].toLowerCase() === 'to'; if (!own.length || !other.length) continue;
       out.push({ one: before ? other : own, two: before ? own : other, its: own, towns, from: e.at[e.from], to: e.at[e.to], e });
     } return out;
+  }
+  /** The sleepers, parlor cars and coaches that stand in the list over the number of a train: [{ v, e }]. */
+  carried() {
+    const { n } = this, out = [], seen = new Set(); for (const v of n.trips) if (n.isTrain(v.runs[0])) { const o = n.ownerOf(v), nos = this.numbers(v); for (const e of this.all) if (/sleep|coach|parlor/.test(e.kind) && e.firms?.includes(o) && e.nos.some(k => nos.includes(k))) { const k = `${v.id} ${e.from} ${e.to}`; if (!seen.has(k)) { seen.add(k); out.push({ v, e }); } } } return out;
   }
   numbers(v) { return this.n.numberOf(v).split(/\W+/).filter(Boolean); }
   /** The places that companies may mean by a name: those that their trains come to often, and a city that is much bigger. The Miami of the Frisco is the one in Florida, though it has a station in that in Oklahoma. */

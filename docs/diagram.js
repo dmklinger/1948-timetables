@@ -12,7 +12,7 @@ const FEW = 24;                // a drawing with more stops than this shows the 
 const UNLISTED = ' <abbr title="The guide has no list of the cars of this train">?</abbr>';
 
 const waiting = new Map(); let count = 0;
-/** A place in the page for a drawing; draw() fills it. web: Network.diagram or drawRun. part: { from, to } shows only the stops between two lines of a run, and the days count from there. */
+/** A place in the page for a drawing; draw() fills it. web: Network.diagram, passing or drawRun. part: { from, to } shows only the stops between two lines of a run, { on } only those stops, and the days count from there. That of a board (web.board) has headings without letters, and what it runs as leads to the page of the train too. */
 export const canvas = (web, part = null) => { const k = String(++count); waiting.set(k, [web, part]); return `<div class="web" data-web="${k}"></div>`; };
 export function draw(root) {
   for (const el of root.querySelectorAll('[data-web]:empty')) { const [web, part] = waiting.get(el.dataset.web) || []; waiting.delete(el.dataset.web); if (web) drawing().then(d3 => paint(d3, el, web, part)).catch(e => { console.error(e); el.innerHTML = '<p class="sub">The diagram could not be loaded. Reload the page to try again.</p>'; }); }
@@ -20,7 +20,7 @@ export function draw(root) {
 
 function paint(d3, el, web, part) {
   const { lanes, ways, nodes } = web, forked = lanes.length > 1, bare_ = lanes.filter(l => !l.nodes.length), { short, bus, theirs, aside, ends, parts: parts_, told: begun, passing, names: letters, holds, marks, still } = lettered(net, web), name = q => q.p >= 0 ? places[q.p].name : net.stopName(q.c), label = q => net.stopName(q.c), all = order(web).filter(r => forked || !r.head || r.lane.go && !bus).flatMap(r => r.q ? net.halts(r.q).map(h => ({ ...r, h, more: h.c !== r.q.c })) : [r]).flatMap((r, i, l) => { if (!r.q || l[i + 1]?.q === r.q) return [r]; const s = r.lane.nodes, b = s[s.indexOf(r.q) + 1]; return b && !b.by ? [r, ...net.unplaced(r.q, b).map(v => ({ lane: r.lane, off: v, a: r.q, b }))] : [r]; }), ink = o => tables.ink(o);
-  const inside = q => !part || q.e >= part.from && q.i <= part.to, itself = proper(web), base = (part ? nodes.find(inside) : itself[0]).arr, joint = new Set(lanes.flatMap(l => [l.from, l.to]).filter(Boolean));
+  const simple = !!web.board, inside = q => !part || (part.on ? part.on.has(q) : q.e >= part.from && q.i <= part.to), itself = proper(web), base = (part ? nodes.find(inside) : itself[0]).arr, joint = new Set(lanes.flatMap(l => [l.from, l.to]).filter(Boolean));
   const has = ways.map(w => { const s = new Set(w), m = new Map(); for (const q of w) { const v = m.get(q.lane) || [q.u, q.v]; m.set(q.lane, [Math.min(v[0], q.u), Math.max(v[1], q.v)]); } return q => s.has(q) || m.has(q.lane) && q.u >= m.get(q.lane)[0] && q.v <= m.get(q.lane)[1]; });
   // the timetables along each line, and the stops where one begins or ends
   const spans = lanes.flatMap(l => { const s = strip(l), all = l.others || [], own = s.filter((q, h) => [h, h + 1].some(h => h > 0 && h < s.length && !all.some(o => h >= o.a && h <= o.z))); return tables.largest([...(!all.length || own.length > 1 ? tables.beside(web.of, l, q => inside(q) && (!all.length || own.includes(q))) : []), ...all.flatMap(o => tables.beside(o.v, l, q => inside(q) && s.slice(o.a - 1, o.z + 1).includes(q)))], l, inside); }), starts = new Set(spans.flatMap(o => [o.nodes[Math.floor(o.from)], o.nodes[Math.ceil(o.to)]]));
@@ -38,8 +38,9 @@ function paint(d3, el, web, part) {
   const own = nodes.filter(inside), main = own.length <= FEW ? new Set(own) : new Set(lanes.flatMap(l => net.mainStops(l.nodes.filter(inside), q => joint.has(q) || q.op || starts.has(q), ...(!forked ? [14, 8] : theirs(l) ? [4, 0] : web.stem.some(q => q.lane === l) ? [12, 7] : [4, 2]))));
   // a bus cannot be split: where lines meet, passengers change
   const also = q => bare_.flatMap(l => l.from === q ? [`${l.to.lane === lanes[0] ? 'also joins' : 'goes on'} at ${esc(name(l.to))}${l.by ? ', ' + byNote(l) : ''}`] : l.to === q ? [`${l.from.lane === lanes[0] ? 'also splits off' : 'comes'} at ${esc(name(l.from))}${l.by ? ', ' + byNote(l) : ''}`] : []), full_ = lanes.filter(l => l.nodes.length);
-  const events = q => bus ? [...full_.filter(l => l.to === q).map(l => `${tag(l)} connects here`), ...full_.filter(l => l.from === q).map(l => `change here for ${tag(l)}`)] : [...told([...full_.filter(l => l.to === q && !l.by).map(l => [tags(l, still(l, l.nodes.at(-1)).keys), 'join']), ...full_.filter(l => l.from === q && !l.nodes[0].by).map(l => [tags(l), theirs(l) ? 'on' : 'split'])]), ...also(q), ...told(noted(q))];
+  const events = q => simple ? also(q) : bus ? [...full_.filter(l => l.to === q).map(l => `${tag(l)} connects here`), ...full_.filter(l => l.from === q).map(l => `change here for ${tag(l)}`)] : [...told([...full_.filter(l => l.to === q && !l.by).map(l => [tags(l, still(l, l.nodes.at(-1)).keys), 'join']), ...full_.filter(l => l.from === q && !l.nodes[0].by).map(l => [tags(l), theirs(l) ? 'on' : 'split'])]), ...also(q), ...told(noted(q))];
   const title = l => {
+    if (simple && l === lanes[0]) return `${label(whole ? l.nodes[0] : l.nodes.find(inside))} to ${label(l.nodes.at(-1))}`;
     if (aside(l)) return `${{ bus: 'Bus', ferry: 'Ferry', steamer: 'Steamer', connection: 'Connection' }[aside(l)]} from ${l.from ? name(l.from) : label(l.nodes[0])} to ${l.to ? name(l.to) : label(l.nodes.at(-1))}`; const [a, b] = ends(l); if (!bus && theirs(l) && (l.from || l.to)) return l.from ? `On from ${name(l.from)} to ${label(b)}` : `From ${label(a)} to ${name(l.to)}`;
     return l.from && l.to ? `${name(l.from)} to ${name(l.to)} by way of ${name(l.nodes[l.nodes.length >> 1])}` : l.from ? bus ? `Change at ${name(l.from)} for ${label(b)}` : `Splits off at ${name(l.from)} for ${label(b)}` : l.to ? `From ${label(a)}, ${bus ? 'connects' : 'joins'} at ${name(l.to)}` : `${label(a)} to ${label(b)}`;
   };
@@ -47,7 +48,7 @@ function paint(d3, el, web, part) {
 
   /* the frame: what to follow, how much to show, and the companies, the one with the longest way first */
   const root = d3.select(el).html(''), bar = root.append('div').attr('class', 'bar'); let way = -1, again = false, full = main.size === own.length, whole = !part || own.length === nodes.length;
-  const rides = ways.flatMap((w, i) => { const r = bus ? w : railed(w); return !bus && w.some(q => aside(q.lane)) ? [] : [[i, `${label(r[0])} to ${label(r.at(-1))}`]]; }); if (forked && rides.length > 1) { const sel = bar.append('label').text('Follow ').append('select').on('change', e => { way = +e.target.value; show(); }); sel.selectAll('option').data([['-1', bus ? 'All buses' : 'The whole train'], ...rides]).join('option').attr('value', d => d[0]).text(d => d[1]); }
+  const rides = ways.flatMap((w, i) => { const r = bus ? w : railed(w); return !bus && w.some(q => aside(q.lane)) ? [] : [[i, `${label(r[0])} to ${label(r.at(-1))}`]]; }); if (forked && !simple && rides.length > 1) { const sel = bar.append('label').text('Follow ').append('select').on('change', e => { way = +e.target.value; show(); }); sel.selectAll('option').data([['-1', bus ? 'All buses' : 'The whole train'], ...rides]).join('option').attr('value', d => d[0]).text(d => d[1]); }
   const button = (words, flip) => { const b = bar.append('button').attr('type', 'button').attr('class', 'more').text(words()).on('click', () => { flip(); if (again) return; b.text(words()); show(); }); };
   if (!full) button(() => full ? 'Show the main stops' : `Show all ${own.length} stops`, () => { full = !full; }); if (!whole) button(() => whole ? 'Show only this part' : 'Show the whole trip', () => { whole = !whole; });
   // the trip by itself is another drawing, with main stops of its own
@@ -71,6 +72,7 @@ function paint(d3, el, web, part) {
   const extra = r => full && r.q && !r.more && way < 0 && bare.get(r.q) || 0, middle = (r, el) => el.offsetTop + extra(r) + (el.offsetHeight - extra(r)) / 2;      // the room above a stop is none of its line: whatever stands beside a stop, a dot or a bracket, is measured by this
   let since = null; const cells = r => {
     if (r.off) return `<td>${esc(net.stopName(r.off.c))}${stopNotes(net.F[r.off.c])}</td><td class="tm"></td><td class="tm">${clock(r.off.t)}${dayMark(r.off.t, base)}</td><td class="el"></td>`;      // a stop on no map, between two towns: without a dot of its own
+    if (r.head && simple) return `<td colspan="4"><span class="opt">${esc(r.again ? `On to ${label(r.lane.nodes.at(-1))}` : title(r.lane))}</span></td>`;
     if (r.head) return `<td colspan="4">${r.again ? onward(r.lane, still(r.lane, r.again)) : aside(r.lane) ? `<span class="opt">${esc(title(r.lane))}</span>` : d3.groups(begun.get(r.lane), o => o.key === r.lane || `${o.a} ${o.b}`).map(([, [o, ...more]]) => `<div>${tag(r.lane, [o, ...more].map(o => o.key))} ${o.key === r.lane ? esc(title(r.lane)) : `${esc(places[o.a].label)} to ${esc(places[o.b].label)}${o.sure ? '' : UNLISTED} <span class="opt">through cars</span>`}</div>`).join('') + (p => p.keys.length ? `<div class="on">${onward(r.lane, p)}</div>` : '')(passing(r.lane))}</td>`;
     const { q, h, more } = r, last = q === q.lane.nodes.at(-1) && !q.lane.to && !(more && h.dep > q.dep), where = station(h.c), here = way < 0 && !more ? events(q) : [], took = more ? 0 : since(q), odd = q.odd && !more;
     const comes = h.arr !== null && (last || h.dep !== h.arr), goes = h.dep !== null && !last, time = (t, shown) => `<td class="tm${last || h.dep === null ? ' end' : ''}">${shown ? clock(t) + dayMark(t, base) + (last || goes && t === h.dep ? doubtAt(h.c, odd) : '') : ''}</td>`;      // a station of its own in the same town has a line of its own
@@ -79,7 +81,7 @@ function paint(d3, el, web, part) {
 
   function show() {
     since = elapsed(part && !whole ? nodes.find(inside) : itself[0]);
-    const see = q => (whole || inside(q)) && (full || main.has(q) || !inside(q)) && (way < 0 || has[way](q)), list = all.filter(r => r.q ? see(r.q) : r.off ? full && see(r.a) && see(r.b) : way < 0), shown = new Set(list.filter(r => r.q).map(r => r.q));
+    const see = q => (whole || inside(q)) && (full || main.has(q) || !inside(q)) && (way < 0 || has[way](q)), list = all.filter(r => r.q ? see(r.q) : r.off ? full && see(r.a) && see(r.b) : way < 0 && (whole || (r.again ? inside(r.again) : r.lane.nodes.some(inside)))), shown = new Set(list.filter(r => r.q).map(r => r.q));
     const rows = body.selectAll('tr').data(list).join('tr').attr('class', r => r.off ? 'small_' : r.head ? r.again ? 'again' : 'head' : [joint.has(r.q) && 'joint_', !inside(r.q) && 'off'].filter(Boolean).join(' ') || null).html(cells);
     // each lane goes into the first column that is free beside its rows
     rows.each(function (r) { const e = extra(r); for (const td of this.cells) td.style.paddingTop = e ? e + 1 + 'px' : ''; });
@@ -136,7 +138,7 @@ function paint(d3, el, web, part) {
   function called({ nodes, no, firm, train, coach }) {
     const bus_ = web.nodes[0] === nodes[0] && !net.isTrain(net.tripOf[nodes[0].c]), way = `${esc(name(nodes[0]))} to ${esc(name(nodes.at(-1)))}`, bus = coach && coachName(coach); if (coach) return { names: [bus], less: [bus], firm, sep: ', ', href: href({ trip: net.address(coach) }), ink: ink(firm), dotted: true, words: `${esc(bus)}, ${way}`, say: `<b>${esc(bus)}</b><br>${swatch(firm)}${esc(fullName(firm))}<br>${way}` }; if (train) { firm = net.ownerOf(train); no = net.numberOf(train); }
     const own = [firm ? brief(firm) : 'Unknown operator', no].filter(Boolean).join(' '), title = (train || web.of)?.title, names = title ? [title, `(${own})`] : [own], said = names.map(esc).join(' ');
-    return { names, less: [own], firm, sep: ' ', href: train ? href({ trip: net.address(train) }) : '', ink: ink(firm), dotted: false, own: !train, words: `${said}, ${way}`, say: `<b>${said}</b><br>${firm ? `${swatch(firm)}${esc(fullName(firm))}<br>` : ''}${way}<br>${train ? 'To its page' : `This ${bus_ ? 'bus' : 'train'}`}` };
+    return { names, less: [own], firm, sep: ' ', href: train || simple ? href({ trip: net.address(train || web.of) }) : '', ink: ink(firm), dotted: false, own: !train, words: `${said}, ${way}`, say: `<b>${said}</b><br>${firm ? `${swatch(firm)}${esc(fullName(firm))}<br>` : ''}${way}<br>${train || simple ? 'To its page' : `This ${bus_ ? 'bus' : 'train'}`}` };
   }
   /** Below the drawing: what found no room beside it. */
   function left() {

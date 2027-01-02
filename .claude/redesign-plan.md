@@ -71,3 +71,13 @@ Plan: the ids stay as they are, the Network is filled in parts.
 3. ui.js: `need(page)` fetches head + the parts of this page, and only then draws; the search for journeys between two towns is the one page that needs everything.
 4. A check draws pages from the parts and from the whole and compares the two; a line that is not loaded throws, and is never read as 0.
 Places that look at all lines: addresses(), named(), minuteIndex(), filled(), steady(), coach() (calls at a place), departures(), fed(), formerly(), routes; in timetables.js directions(), pairs.
+
+## Opened rows of the departure board (asked by the user 2027-01-02)
+
+An opened departure shows the connected trips too, not only the run itself: all stations on paths that lead through the station of the board.
+- From the station on: every branch to its end (Sunshine Special at Pittsburgh: on to Houston and Fort Worth; Clevelander at Pittsburgh: to Cleveland and to Akron).
+- "Show the whole trip" adds what comes before the station on those paths (New York and Washington to Pittsburgh). What never reaches the station is left out (the branch Lancaster - Columbia).
+- Stations and times are enough, no branching letters.
+- The link "Page of the ..." at the top goes away; the column "Runs as" of the trip page takes its place.
+
+Number changes (user, 2027-01-02): where a train switches its number, like the Texas Zephyr (p. 1040: 21-1), each number gets its own trip page, linked to the other. It was most likely an operational change and is worth showing. 21 is the Colorado & Southern from Denver to Texline, 1 the Fort Worth & Denver from there to Dallas.

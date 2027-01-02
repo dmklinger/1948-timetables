@@ -259,6 +259,7 @@ def settle(keep,kk,miles,path):
         return next(iter(z)) if len(z)==1 else None      # also None when it is listed without a name there
     left=[x for x in T if not x['tn'] and not x.get('not') and len(x['c'])>1]
     src={}; why_=os.environ.get('WHY_NAME','').split('|')      # WHY_NAME='Rocket|19-213' shows where a train got its name
+    numbered={x['op'] for x in T if nos(x)}
     while True:
         got=[]
         for x in left:
@@ -268,6 +269,7 @@ def settle(keep,kk,miles,path):
                 same=n&nos(y); all_way=span(x,s_)>=2/3; sure=any(good(y,v) for v in same); full=len(s_)==len(x['c'])
                 if x['op']==y['op'] and n and nos(y) and not same: continue      # another number of this railroad: a train it runs beside
                 if id(y) in foreign: continue
+                if x['op']!=y['op'] and x['op'] not in numbered: continue      # the North Shore Line prints no numbers at all: its train that is in Racine with the Commuter 400 is not that of the North Western
                 if same and x['op']==y['op'] and (len(s_)>1 or not y['c'][0][0]!=y['c'][-1][0]) and (sure or not alone[y['op'],y['tn']]) and (len(n)==1 or all_way) or not same and (len(s_)>3 or full and len(s_)>2) and span(x,s_)>=.9: best[y['tn']]=max(best[y['tn']],len(s_)+100*bool(same)); src[id(x),y['tn']]=(y['no'],y['op'][:9],y['t'],y['q'][0][1][0],y['q'][-1][1][0],len(s_))
             b=best.most_common(2)
             if os.environ.get('WHY_NOT')==f"{x['no']}|{x['q'][0][1][0]}|{x['q'][-1][1][0]}": print('WHYNOT',x['t'],b,[(y['tn'],y['no'],y['op'][:9],len(s_),id(y) in foreign) for y,s_ in met(x)][:12])

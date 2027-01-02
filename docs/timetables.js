@@ -1,5 +1,7 @@
 // The timetables: sections of line (tools/sections.mjs), all ways between two towns, who runs over them, what joins them, the ways out of a town, and the companies with their lines. No page code in here; the build uses it for its counts too.
 import { DAY, mod, word, over, strip } from './network.js?v=54dc5309';
+import { Companies } from './companies.js?v=54dc5309';
+import { apart, compass } from './compass.js?v=54dc5309';
 
 const LEAST = 3;      // a section with fewer trains than this in both directions together has no timetable: whoever wants to go there is sent to the train itself
 const FAR = 100, FEW = 4;      // miles, and trains each way on a weekday: a train that goes farther, or has no more than so many beside it, is shown with its return
@@ -12,13 +14,6 @@ const kind = day => DAYS.find(d => d[0] === day) || DAYS[0];
 export const runsOn = (mask, day) => !day || (mask & kind(day)[3]) > 0;
 /** The day of the week, 0-6, to search on; null for any. */
 export const dayOf = day => kind(day)[2];
-
-/** Numbers in their order, each moved as little as can be (those of more weight the least) until number i is gap(i) beyond the one before it. */
-const apart = (list, gap, weight = []) => {
-  let sum = 0; const off = list.map((_, i) => sum += i ? gap(i) : 0), blocks = [], mean = b => b.s / b.w;
-  list.forEach((x, i) => { const w = weight[i] || 1; let b = { s: w * (x - off[i]), w, n: 1 }; while (blocks.length && mean(blocks.at(-1)) >= mean(b)) { const a = blocks.pop(); b = { s: a.s + b.s, w: a.w + b.w, n: a.n + b.n }; } blocks.push(b); });
-  return blocks.flatMap(b => Array(b.n).fill(mean(b))).map((x, i) => x + off[i]);
-};
 
 /** What several of a kind are called (Network.modeOf). */
 export const MANY = { train: 'trains', bus: 'buses', boat: 'boats', plane: 'planes' };
@@ -35,7 +30,7 @@ export class Timetables {
   constructor(net, data) {
     this.net = net; const sum = l => { let k = 0; return l.map(d => k += d); };
     this.sections = data.sections.map(([firm, train, stops, services, counts, inner], id) => ({ id, inner: !!inner, firm: net.ops[firm], train: !!train, stops, services: sum(services), counts, at: placed(stops) }));
-    this.inks = new Map(data.colours.map(([firm, ink]) => [net.ops[firm], ink])); this.shorts = new Map((data.shorts || []).map((s, i) => [net.ops[i], s])); this.called = data.called || {}; this.told = data.via; this.notes = data.checked || {};
+    this.who = new Companies(net.ops, data); this.told = data.via; this.notes = data.checked || {};
     this.byService = new Map(); for (const s of this.sections) for (const v of s.services) into(this.byService, v, () => []).push(s);
     this.byPlace = new Map(); for (const s of this.sections) for (const p of s.stops) into(this.byPlace, p, () => []).push(s);
     const known = new Map(); net.track = (a, b, firm) => { const key = `${a},${b},${firm}`; if (!known.has(key)) known.set(key, this.track(a, b, firm)); return known.get(key); };
@@ -70,14 +65,11 @@ export class Timetables {
     const { net } = this, v = net.service(net.tripOf[c]), p = net.P[c], t = mod(net.T[c]), firm = v ? net.firmOn(v, p, t) : undefined; if (firm !== undefined) return firm;
     const own = net.operator(net.source_(c)), q = this.nextStop(c); return q < 0 || p < 0 || !net.isTrain(net.tripOf[c]) ? own : net.track(p, q, own);
   }
-  /** The colour of a company, the same everywhere on the site. */
-  ink(firm) { return this.inks.get(firm) || '#6b6b6b'; }
-  /** What a company is called on the pages: Milw, Burl, IGL (tools/companies.txt). */
-  short(firm) { return this.shorts.get(firm) || this.fullName(firm); }
-  /** All that a company goes by beside its full name, the short name first: Burl, Burlington, CB&Q. */
-  names(firm) { return [this.short(firm), ...this.called[this.net.ops.indexOf(firm)] || []]; }
-  /** Its name in full, as the keys give it: Milwaukee Road, New York Central System; of a name with another in brackets the one that says more than the short one, or is not as long. */
-  fullName(firm) { const m = /^(.*?) \((.*)\)$/.exec(firm), s = !m ? firm : m[2] === this.shorts.get(firm) || m[1].length < m[2].length || /^[A-Z][a-z]+$/.test(m[2]) && /Railway Company/.test(m[1]) ? m[1] : m[2]; return s.replace(/,? (Co\., )?(Inc|Ltd)\.?$/, ''); }
+  /** What is known of a company, whatever the train: companies.js. */
+  ink(firm) { return this.who.ink(firm); }
+  short(firm) { return this.who.short(firm); }
+  names(firm) { return this.who.names(firm); }
+  fullName(firm) { return this.who.fullName(firm); }
   /** Has it a timetable? */
   has(s) { const [a, b] = this.count(s); return a + b >= LEAST; }
   /** Where there is none: the train that runs there, the one with most of its stations. */
@@ -256,38 +248,8 @@ export class Timetables {
       const on = new Map(); d.rows.forEach((r, i) => { const e = net.P[r.ends[0]], z = d.paths[i].indexOf(d.to); if (z >= 0 && d.paths[i].indexOf(e) > z) more(on, e); }); d.on = most(on); d.angle = this.heading(place, d); d.trip = net.tripOn(d.rows[0].trip, d.rows[0].call); d.firms = most(d.firms); d.ends = most(d.ends);
     } return all.sort((a, b) => b.count - a.count);
   }
-  /**
-   * The ways out of a town as a compass: the town in the middle, and each way going out to its name in the direction it really takes, moved only as far as the ways beside it need room. The names stand in a circle around the town, those
-   * east of it on the right and those west of it on the left; a way that goes almost straight up or down may have its name on the other side when that side has more room, all ways to one town together.
-   * list: the ways; wide: width of the page; name: the least width of a name; tall, low: height of a name in full and on one line; thick: how wide a way is drawn.
-   * -> { high: height of it all, middle: how far down the town stands in it, line: height of a name, brief: names on one line, ways: [{ d, east: name on the right, x, y: the name, from the middle, curve: the way from the town to its name, four points of a curve }] }
-   */
-  compass(list, { wide, name, tall, low, thick }) {
-    const rad = Math.PI / 180, gap = 8, turn = a => (a % 360 + 360) % 360, north = d => Math.cos(d.angle * rad), sides = [[], []]; for (const d of list) sides[+(turn(d.angle) < 180)].push(d);
-    for (const v of [1, -1]) for (let again = true; again;) {      // above and below the town each side by side
-      const room = l => l.filter(d => v * north(d) > .7).length, a = +(room(sides[1]) > room(sides[0])), b = 1 - a, steep = sides[a].filter(d => v * north(d) > .95).sort((p, q) => v * (north(q) - north(p))); again = false;
-      for (const { to } of steep) { const l = steep.filter(d => d.to === to); if (room(sides[b]) + l.length < room(sides[a])) { sides[a] = sides[a].filter(d => !l.includes(d)); sides[b].push(...l); again = true; break; } }
-    }
-    const rows = Math.max(...sides.map(l => l.length)), large = name => Math.max(44, wide / 2 - name - gap), brief = rows * tall > Math.max(420, 2 * (large(name) + gap + tall)), high = brief ? low : tall, most = large(brief ? 1.35 * name : name), r = Math.min(most, Math.max(64 + 3 * list.length, (rows - 2) * high / 2)), out = r + gap, edge = out + high / 2 - 6;
-    // around the town: in the order of the compass, begun after the widest gap
-    const l = list.slice().sort((p, q) => turn(p.angle) - turn(q.angle) || p.to - q.to || q.count - p.count), n = l.length, step = l.map((d, i) => turn(d.angle - l[(i || n) - 1].angle) || (n > 1 ? 0 : 360)), first = step.indexOf(Math.max(...step)), round = [...l.slice(first), ...l.slice(0, first)];
-    const at = []; round.forEach((d, i) => at.push(i ? at[i - 1] + turn(d.angle - round[i - 1].angle) : turn(d.angle))); const room = round.map((d, i) => ((thick(d) + thick(round[(i || n) - 1])) / 2 + 5) / r / rad), full = room.reduce((a, b) => a + b, 0), tight = Math.min(1, 330 / full);
-    const rim = apart(at, i => room[i] * tight, round.map(d => d.count)), ways = round.map((d, i) => ({ d, rim: rim[i], east: sides[1].includes(d) }));
-    const from = w => { const a = turn(w.east ? w.rim : -w.rim); return a > 270 ? a - 360 : a; }, halves = [false, true].map(east => ways.filter(w => w.east === east).sort((p, q) => from(p) - from(q)));
-    for (const side of halves) {      // the names, each at the end of its way, or as near to that as the others let it be
-      const k = side.length, end = Math.max(edge + high, (k - 1) * high / 2), y = apart(side.map(w => -edge * Math.cos(from(w) * rad)), () => high);
-      for (let i = 0; i < k; i++) y[i] = Math.max(y[i], -end + i * high); for (let i = k; i--;) y[i] = Math.min(y[i], end - (k - 1 - i) * high); side.forEach((w, i) => { w.y = y[i]; });
-    }
-    const [a, b] = halves; if (a.length && b.length) for (const [p, q, v] of [[a[0], b[0], -1], [a.at(-1), b.at(-1), 1]]) for (const [w, o] of [[p, q], [q, p]]) if (-v * Math.cos(from(w) * rad) > .92 && v * o.y > v * w.y) w.y = o.y;      // what goes straight up or down has its name as high or low as the one across
-    for (const side of halves) {
-      const k = side.length;
-      const beside = (k - 1) * high <= 2 * edge; side.forEach(w => {
-        const a = from(w) * rad; w.x = beside ? Math.max(16, .7 * out * Math.sin(a), Math.sqrt(Math.max(0, out ** 2 - Math.max(0, Math.abs(w.y) - high / 2) ** 2))) : out; const [ux, uy] = [Math.sin(a), -Math.cos(a)], [x, z] = [w.x - 5, w.y], far = Math.hypot(x, z);
-        const off = Math.min(1, Math.abs(Math.atan2(x, -z) - a) / rad / 30), back = .4 * far, [hx, hy] = [x - Math.min(back, .6 * x) * (ux + (1 - ux) * off), z - back * uy * (1 - .7 * off)]; w.curve = [[0, 0], [ux * .55 * far, uy * .55 * far], [hx, hy], [x, z]].map(([x, y]) => [w.east ? x : -x, y]);      // straight where the name lies in its direction, else it bends and comes to the name from the side
-      });
-    }
-    const over = Math.max(8, ...ways.map(w => high / 2 - w.y)), under = Math.max(8, ...ways.map(w => high / 2 + w.y)); return { brief, line: high, middle: over, high: over + under, ways };
-  }
+  /** The ways out of a town as a compass: compass.js. */
+  compass(list, room) { return compass(list, room); }
   /** The towns a departure goes on to, in their order; where none of them is known, the town where it ends. Empty where it leads nowhere that is known. */
   path({ trip, call, ends }, place) { const { net } = this, l = []; for (let c = call + 1; c < net.start[trip + 1]; c++) { const p = net.P[c]; if (p >= 0 && p !== place && net.places[p].lat !== undefined && !l.includes(p)) l.push(p); } if (l.length) return l; const end = net.P[ends[0]]; return end >= 0 && end !== place ? [end] : []; }
   /**
@@ -543,8 +505,7 @@ export class Timetables {
   modeOf(o) { if (o.mode) return o.mode; const l = new Set((o.services || o.ways?.flatMap(w => w.services) || []).map(id => { const v = this.net.services[id] || id; return this.net.modeOf(v.runs[0]); })); return o.mode = l.size === 1 ? [...l][0] : o.train ? 'train' : 'bus'; }
   /** The companies in a section, the one with the most trains first: [[company, trains]] */
   firmsOf(s) { if (s.who) return s.who; const m = new Map(); for (const id of s.services) { const o = this.firmIn(this.net.services[id], s); if (o) m.set(o, (m.get(o) || 0) + 1); } return s.who = [...m].sort((a, b) => b[1] - a[1]); }
-  /** The address of a company. */
-  firmSlug(name) { if (!this.firmSlugs) { this.firmSlugs = new Map(); const used = new Set(); for (const o of this.net.ops) if (o) { const own = word(o); let slug = own; for (let k = 2; used.has(slug); k++) slug = `${own}-${k}`; used.add(slug); this.firmSlugs.set(o, slug); } } return this.firmSlugs.get(name) || ''; }
+  firmSlug(firm) { return this.who.slug(firm); }
   /** All companies by address, the biggest first: { name, slug, trains, buses, boats, planes: how many run, lines: [{ section, count }], partners: [[company, trains they run together]], named: [trip] }. A train is that of one company, whose trip it is; a bus can be that of several. */
   companies() {
     if (this.firms) return this.firms; const { net } = this, all = new Map(), get = name => into(all, name, () => ({ name, slug: this.firmSlug(name), trains: 0, buses: 0, boats: 0, planes: 0, sections: new Map(), partners: new Map(), named: [] }));

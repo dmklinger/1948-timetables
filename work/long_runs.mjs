@@ -1,0 +1,3 @@
+// the runs with the most calls: DATA=dir node work/long_runs.mjs
+import fs from 'fs'; const J=f=>JSON.parse(fs.readFileSync(f,'utf8')),d=process.env.DATA||'docs/data',{Network}=await import('../docs/network.js?v=x'),n=new Network(J(d+'/places.json'),J(d+'/network.json'),J(d+'/runs.json'),J(d+'/connections.json'));
+const l=[];for(let r=0;r<n.start.length-1;r++)l.push([n.start[r+1]-n.start[r],r]);l.sort((a,b)=>b[0]-a[0]);console.log(n.printed,n.start.length-1,l.slice(0,6).map(([k,r])=>`${r}:${k} ${n.ops[n.op?.[r]]||''} no ${n.no[r]} ${n.places[n.P[n.start[r]]]?.label} days ${n.days[r]}`).join('\n'));

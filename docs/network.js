@@ -379,7 +379,7 @@ export class Network {
     const lines = [], e = this.leaving(q), at = c => q.arr + mod(this.T[c] - this.T[q.c] + DAY / 2) - DAY / 2, near = (g, a, b) => Math.abs(g) <= (this.stn[a] === this.stn[b] ? 20 : 90), two = (a, b) => this.stn[a] !== this.stn[b] ? b : undefined; for (let c = q.c; this.P[c] === q.p && this.tripOf[c] === this.tripOf[q.c]; c++) lines.push(c); for (let c = e; !lines.includes(c) && this.P[c] === q.p; c--) lines.splice(lines.findLastIndex(b => this.tripOf[b] === this.tripOf[q.c]) + 1, 0, c);
     const real = lines.filter(c => this.isEnd(c, firm)), c = first ? real[0] : real.at(-1); if (first) {
       if (c !== undefined && at(c) < q.dep - 90) return { c: e, t: q.dep };      // cars from elsewhere come in at that station, long before
-      if (c !== undefined && this.isEnd(q.c, firm) === false) return { c, t: at(c), also: two(c, e) }; return q.dep !== q.arr && near(q.dep - q.arr, q.c, e) && !(this.F[q.c] & ARR) && !(this.stn[q.c] === this.stn[e] && (this.stn[e] >= 0 || !this.ends.has(q.p))) && free(e) ? { c: q.c, t: q.arr, also: two(q.c, e) } : null;      // twice at one station: another train comes there at the first of the two times, and this one leaves at the second
+      if (c !== undefined && this.isEnd(q.c, firm) === false) return { c, t: at(c), also: two(c, e) }; const begun = this.P[this.start[this.tripOf[q.c]]] === q.p || this.start[this.tripOf[q.c]] === q.c - 1 || this.by(this.start[this.tripOf[q.c]], q.c); return q.dep !== q.arr && begun && near(q.dep - q.arr, q.c, e) && !(this.F[q.c] & ARR) && !(this.stn[q.c] === this.stn[e] && (this.stn[e] >= 0 || !this.ends.has(q.p))) && free(e) ? { c: q.c, t: q.arr, also: two(q.c, e) } : null;      // twice at one station: another train comes there at the first of the two times, and this one leaves at the second. So where the column comes from another town
     }
     if (c !== undefined && c !== e && this.isEnd(e, firm) === false) return { c, t: at(c), also: two(c, c === q.c ? e : q.c) }; if (c !== undefined && this.isEnd(q.c, firm) === false) return { c, t: at(c), also: two(c, q.c) };
     if (!(q.dep > q.arr && near(q.dep - q.arr, q.c, e) && !(this.F[e] & DEP) && free(e))) return null; return /ferry|Hudson Terminal/.test(this.stations[this.stn[e]] || '') ? { c: q.c, t: q.arr, also: e, stays: true } : { c: e, t: q.dep, also: two(e, q.c) };      // from Newark on by another train, or by one of two ferries
@@ -755,8 +755,8 @@ export class Network {
       const x = this.tripOf[c], v = this.isTrain(x) ? null : this.service(x), l = v && this.isRun[x] && this.met.get(v.id); if (!l || dow !== null && !this.runs(x, dow - Math.floor(this.T[c] / DAY))) continue; const min = mod(this.T[c]);
       for (const [id, q, leaves] of l) {
         const t = this.all[id]; let e = -1; for (let i = c + 1; i < this.start[x + 1]; i++) if (this.P[i] === q) e = i; if (leaves || !t || q === p || e < 0) continue; const k = this.mine(t).flatMap(l => l.nodes).find(k => k.p === q); if (!k) continue;
-        const f = this.finals(t, q, mod(k.dep)); if (!f?.ends.length || f.ends.every(e => this.P[e.c] === p) || out.some(r => r.min === min && r.feed.v === t)) continue; const run = t.runs.find(y => y === this.tripOf[k.c]) ?? t.runs[0];
-        out.push({ min, trip: run, call: k.c, runs: [{ trip: run, call: k.c }], also: [], again: [], later: new Set(), x: run, days: this.together([x]), starts: [c], ends: f.ends.map(e => e.c), by: f.ends.map(() => 'bus'), way: f.ends[0].way, feed: { v: t, bus: x, from: c, to: e } });
+        const f = this.finals(t, q, mod(k.dep)); if (!f?.ends.length || f.ends.every(e => this.P[e.c] === p) || out.some(r => r.min === min && r.feed.v === t)) continue; let run = this.tripOf[k.c], call = k.c; if (!t.runs.includes(run)) { let off = Infinity; for (const y of t.runs) for (let i = this.start[y]; i < this.start[y + 1]; i++) { const d = Math.abs(mod(this.T[i] - k.dep + DAY / 2) - DAY / 2); if (this.P[i] === q && d < off) { off = d; run = y; call = i; } } if (off === Infinity) continue; }      // the stop of its own run, not of the table it was read from
+        out.push({ min, trip: run, call, runs: [{ trip: run, call }], also: [], again: [], later: new Set(), x: run, days: this.together([x]), starts: [c], ends: f.ends.map(e => e.c), by: f.ends.map(() => 'bus'), way: f.ends[0].way, feed: { v: t, bus: x, from: c, to: e } });
       }
     }
     return out;
@@ -766,6 +766,23 @@ export class Network {
    * Buses that only meet it count nowhere, and cars that come to it farther on do not go from here. Where the train goes on under another number, its end is where that one ends.
    */
   finals(v, p, min) {
+    const g = this.reach(v, p, min); if (!g) return null; const { here, mine, lanes, before, after, ok } = g;
+    const tips = back => {
+      const m = back ? before : after, far = back ? 'from' : 'to', near = back ? 'to' : 'from', l = [...m.keys()].filter(ok(back));
+      const goes = q => l.some(o => o[near] === q && o.nodes.length && !mine.has(o) && (w => w && this.onward(v, w, q, o, back))(back ? o.whose?.at(-1) : o.whose?.[1]));      // the same train under its next number
+      return l.filter(o => o.nodes.length && !o[far]).sort((a, b) => mine.has(b) - mine.has(a)).map(o => o.nodes.at(back ? 0 : -1)).filter(q => q.p !== p && !goes(q));
+    };
+    const rest = [...after].flatMap(([l, i]) => [...l.nodes.slice(i + 1), ...(l.from && after.has(l.from.lane) && !i ? [l.nodes[0]] : [])]).filter(q => q && q.p !== p), over = rest.length > 0 && rest.every(q => q.by), next = here.lane.nodes.slice(here.lane.nodes.indexOf(here) + 1).find(q => q.p !== p)?.by || '';
+    const by = q => { const l = q.lane.nodes; let i = l.indexOf(q); while (i > 0 && l[i - 1].p === q.p && !l[i].by) i--; return l[i].by || ''; };
+    const way = q => { const out = []; for (let l = q.lane, i = l.nodes.indexOf(q); ;) { const a = after.get(l) ?? 0; out.unshift(...l.nodes.slice(a, i + 1).map(q => q.p)); if (l === here.lane || a || !l.from) return out.slice(1, -1); i = l.from.lane.nodes.indexOf(l.from); l = l.from.lane; } };
+    const once = l => { const m = new Map(); for (const o of l) { const k = this.P[o.c] >= 0 ? this.P[o.c] : 'c' + o.c, had = m.get(k); if (!had) m.set(k, o); else if (!o.by) had.by = ''; } return [...m.values()]; };
+    return { over, ends: over ? [] : once(tips(false).map(q => ({ c: q.c, by: next || by(q), way: () => way(q) }))), starts: once(tips(true).map(q => ({ c: q.c }))) };
+  }
+  /**
+   * What of the drawing of train v its cars can come from and go on to that are in town p at that minute: { here: the stop, mine: its own lanes, lanes: all but the buses that only meet it, before: Map of lane -> up to which of its stops, after: Map of lane ->
+   * from which of its stops on, ok(back): whether the cars of a lane are in the train at that town }; null where it does not call there.
+   */
+  reach(v, p, min) {
     const web = this.diagram(v), here_ = q => q.p === p && [q.arr, q.dep].some(t => Math.abs(mod(t - min + DAY / 2) - DAY / 2) < 6), own = this.mine(v), lines = own.map(l => l.nodes), line = lines.find(l => l.some((q, i) => here_(q) && i < l.length - 1)) || lines.find(l => l.some(here_)) || web.lanes.filter(l => !l.coach).map(l => l.nodes).find(l => l.some(here_)); if (!line) return null;
     const here = line.filter(here_).at(-1), lanes = web.lanes.filter(l => !l.coach), mine = new Set([...own.map(l => l.lane), ...web.stem.map(q => q.lane)]);
     // the lanes that can be reached from here, each from which of its stops on; or back from here, each up to which
@@ -775,16 +792,23 @@ export class Network {
         for (const o of lanes) if (o !== lane && part.includes(back ? o.to : o.from)) { if (o.nodes.length) go(o, back ? o.nodes.length - 1 : 0); else { const q = back ? o.from : o.to; if (q) go(q.lane, q.lane.nodes.indexOf(q)); } }
       }; go(here.lane, here.lane.nodes.indexOf(here)); return seen;
     }, before = walk(true), after = walk(false), towns = (m, back) => new Set([...m].flatMap(([l, i]) => back ? l.nodes.slice(0, i + 1) : l.nodes.slice(i)).map(q => q.p)), up = towns(before, true), down = towns(after, false);
-    const tips = back => {
-      const m = back ? before : after, ok = l => mine.has(l) || !l.go || l.go.some(([a, z]) => back ? down.has(z) : up.has(a)), far = back ? 'from' : 'to', near = back ? 'to' : 'from', l = [...m.keys()].filter(ok);
-      const goes = q => l.some(o => o[near] === q && o.nodes.length && !mine.has(o) && (w => w && this.onward(v, w, q, o, back))(back ? o.whose?.at(-1) : o.whose?.[1]));      // the same train under its next number
-      return l.filter(o => o.nodes.length && !o[far]).sort((a, b) => mine.has(b) - mine.has(a)).map(o => o.nodes.at(back ? 0 : -1)).filter(q => q.p !== p && !goes(q));
-    };
-    const rest = [...after].flatMap(([l, i]) => [...l.nodes.slice(i + 1), ...(l.from && after.has(l.from.lane) && !i ? [l.nodes[0]] : [])]).filter(q => q && q.p !== p), over = rest.length > 0 && rest.every(q => q.by), next = here.lane.nodes.slice(here.lane.nodes.indexOf(here) + 1).find(q => q.p !== p)?.by || '';
-    const by = q => { const l = q.lane.nodes; let i = l.indexOf(q); while (i > 0 && l[i - 1].p === q.p && !l[i].by) i--; return l[i].by || ''; };
-    const way = q => { const out = []; for (let l = q.lane, i = l.nodes.indexOf(q); ;) { const a = after.get(l) ?? 0; out.unshift(...l.nodes.slice(a, i + 1).map(q => q.p)); if (l === here.lane || a || !l.from) return out.slice(1, -1); i = l.from.lane.nodes.indexOf(l.from); l = l.from.lane; } };
-    const once = l => { const m = new Map(); for (const o of l) { const k = this.P[o.c] >= 0 ? this.P[o.c] : 'c' + o.c, had = m.get(k); if (!had) m.set(k, o); else if (!o.by) had.by = ''; } return [...m.values()]; };
-    return { over, ends: over ? [] : once(tips(false).map(q => ({ c: q.c, by: next || by(q), way: () => way(q) }))), starts: once(tips(true).map(q => ({ c: q.c }))) };
+    return { here, mine, lanes, before, after, ok: back => l => mine.has(l) || !l.go || l.go.some(([a, z]) => back ? down.has(z) : up.has(a)) };
+  }
+  /**
+   * The drawing of train v for the board of town p, where it is at that minute: only the ways that lead through that town, those of other trains that its cars go on in or come from as well. What never comes to the town is left out: of the Clevelander at Pittsburgh the cars
+   * from Lancaster to Columbia. -> { web, part: { on: the stops from the town on, start: the stop there } }, or null where it does not call there. The stops before the town are in the web, but not in the part.
+   */
+  passing(v, p, min) {
+    const g = this.reach(v, p, min); if (!g) return null; const { here, before, after, ok } = g, whole = this.diagram(v), copy = new Map(), now = new Set(), range = new Map(), web = { of: v, lanes: [], board: true };
+    for (const l of [here.lane, ...g.lanes.filter(l => l !== here.lane)]) { const back = before.has(l) && ok(true)(l), on = after.has(l) && ok(false)(l); if (back || on) range.set(l, [back ? 0 : after.get(l), on ? l.nodes.length - 1 : before.get(l), on ? after.get(l) : Infinity]); }
+    const held = q => q && range.has(q.lane) && (([a, z], i) => i >= a && i <= z)(range.get(q.lane), q.lane.nodes.indexOf(q)) ? q : null;
+    for (const [l, [a, z, first]] of range) {
+      const lane = { ...l, from: a ? null : held(l.from), to: z < l.nodes.length - 1 ? null : held(l.to) }, cut = a + (l.from && !lane.from ? 1 : 0), size = !!lane.from + z - a + 1 + !!lane.to; if (size < 2) continue;      // cut: so many of its stops are left out before it
+      lane.nodes = l.nodes.slice(a, z + 1).map(q => { const k = { ...q, lane }; copy.set(q, k); return k; }); l.nodes.forEach((q, i) => { if (i >= first) now.add(q); }); if (a) { const o = l.nodes.slice(0, a + 1).findLast(q => q.op); if (o) Object.assign(lane.nodes[0], { op: o.op, no: o.no }); }
+      lane.whose = (l.whose || []).slice(cut, cut + size); if (cut && lane.whose.length) lane.whose[0] = null; lane.others = (l.others || []).map(o => ({ ...o, a: Math.max(1, o.a - cut), z: Math.min(size - 1, o.z - cut) })).filter(o => o.z >= o.a); web.lanes.push(lane);
+    }
+    for (const l of web.lanes) for (const k of ['from', 'to']) l[k] = copy.get(l[k]) || null; web.nodes = web.lanes.flatMap(l => l.nodes);
+    const stem = whole.stem.filter(q => copy.has(q)).map(q => copy.get(q)); web.stem = stem.includes(copy.get(here)) ? stem : web.lanes[0].nodes; this.waysIn(web); return { web, part: { on: new Set([...now].map(q => copy.get(q))), start: copy.get(here) } };
   }
   /** Is w, whose lane begins where v ends, v itself under another number? The Empire Builder of the Burlington goes on as that of the Great Northern. */
   onward(v, w, q, lane, back) { return v.title ? v.title === w.title : !w.title && this.ownerOf(v) === this.ownerOf(w) && (this.numberOf(v) === this.numberOf(w)); }

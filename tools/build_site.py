@@ -2,7 +2,7 @@
 Each trip's stops are checked against real coordinates (GeoNames dumps in work/geo): a stop no vehicle could have reached in the printed
 time is moved to a same-named town that fits, or left as plain text. Then through segments are joined and repeated printings merged."""
 import json,re,sys,math,os
-import firms,clocks,misprint,coaches
+import firms,clocks,misprint,coaches,forks
 from functools import lru_cache
 from pathlib import Path
 from difflib import SequenceMatcher
@@ -695,6 +695,7 @@ def one_(f):
                 z=re.sub(r'(?i)^\W*(v?arr?t?|lve?|ar)\W+(?=[a-z]{3})','',c['stop']); o=[re.sub(p,'',z).strip(' .,)-') for p in(r'$',r'(?i)[\W\d_]*(lye|lve|.?ive|zar|arr|ar|lv)\W*$')]
                 w=next((w for w in o if w!=c['stop'] and len(key(w))>3 and key(w) in ANY),None)
                 if w: c['printed_stop']=c.get('printed_stop') or c['stop']; c['stop']=w; st['arrive/leave taken off a name']+=1; SEEN['OFF '+c['printed_stop'],w,'']+=1
+        TREE=t['mode']=='train' and forks.tree([c for x in X for s in x['segments'] for c in s],lambda c:(g:=G.get(c.get('state'),{}).get(key(c['stop']))) and g[0][:2],miles)
         for x in X:
             if t['mode']=='train':      # Kansas City 9:00 ... Minneapolis, Kansas City 1:20, St. Louis: a part that comes back to where it began is two
                 S_=[]; cut=set()
@@ -704,6 +705,7 @@ def one_(f):
                     j=next((j for j in range(3,len(s)-1) if s[0]['stop'][:4]!='' and s[j].get('state')==s[0].get('state') and key(s[j]['stop'])==key(s[0]['stop']) and len({key(c['stop']) for c in s[:j]})>2),None)
                     S_+=[z for w in ([s] if j is None else [s[:j],s[j:]]) for z in feeders(w,st)]; st['came back']+=j is not None
                 x['segments']=S_; x['cut']=cut
+                if TREE: forks.cut(x,TREE,miles,st,mins)
             segs=[]; part=[]
             # a town bracketed over an "arr." and a "lve." row is printed once: the other row holds only scraps ("T S lve")
             flat=[(i,c) for i,s in enumerate(x['segments']) for c in s if c['time']]
@@ -850,7 +852,7 @@ def one_(f):
                     ji=next((i for i,k_ in enumerate(at) if k_==qi-1),None); b=None if ji is None else J[ji]; ok=False      # only the part printed right before
                     if b and ((one_:=part[qi]==part[at[ji]]) or t['mode']=='train' and num[qi] and num[qi]==num[at[ji]]) and (t['mode']!='bus' or onebus(num[qi],JN[ji])) and (len(b)>1 or len(q)>1 or lone and num[qi]) and nm(q[0]) and nm(b[-1]) and q[0][1][2] and b[-1][1][2] and not {nm(c) for c in q if nm(c)}&{nm(c) for c in b}:
                         dt=gap_(b[-1],q[0]); D=miles(b[-1][1][2],q[0][1][2]); z_=60*(ZONE.get(q[0][1][1],1)-ZONE.get(b[-1][1][1],1)); lo,hi=(24 if D>100 else 20 if lone or (D<=60 and dt<=110 or dt<=240) and len(q)>1 and len(b)>1 and part[qi]==part[at[ji]] else 28,72) if t['mode']=='train' else (24,46); o=next((c[1][2] for c in b if nm(c) and c[1][2]),None)
-                        ok=D>=(3 if lone else 25) and dt>-60 and dt+z_>0 and (dt>0 and lo<=D/(dt/60)<=hi or lo<=D/((dt+z_)/60)<=hi) and (len(b)<2 or miles(o,q[0][1][2])>miles(o,b[-1][1][2])+.5*D) and (one_ or D>=100 and 0<dt+z_<=900 and 32<=D/((dt+z_)/60)<=62)      # the Cleveland Limited, No. 58: East Cleveland 8:39 PM, and further down the page Harmon 6:52 AM
+                        ok=D>=(3 if lone else 25) and dt>-60 and dt+z_>0 and (dt>0 and lo<=D/(dt/60)<=hi or lo<=D/((dt+z_)/60)<=hi) and (len(b)<2 or miles(o,q[0][1][2])>miles(o,b[-1][1][2])+.5*D) and (one_ or qi not in x.get('forks',()) and D>=100 and 0<dt+z_<=900 and 32<=D/((dt+z_)/60)<=62)      # the Cleveland Limited, No. 58: East Cleveland 8:39 PM, and further down the page Harmon 6:52 AM
                         st['a night without a stop']+=ok and not one_
                         if ok and t['mode']=='train' and not two(b) and two(q) and qi>1 and part[qi-2]==part[qi]:      # New York 1:30, Trenton 2:33, (Atlantic City 1:40), Philadelphia 3:12: one small city between them, off the line. The train goes on from the line above, and the city feeds it. A big city has cars of its own, Norfolk for Florida. Not a town on the way with a wrong minute: Savanna 1:13, Dubuque 1:55, La Crosse 4:26
                             for i_,o_ in enumerate(J):
@@ -1019,7 +1021,7 @@ def placed_():
     """what the placing of the trips depends on, but for the pages: the maps, and the code from here up and in mend.py down to its first later step"""
     import hashlib; h=hashlib.md5(); mine=(R/'tools/build_site.py').read_text(encoding='utf8').split('\ndef settled(')[0]; its=(R/'tools/mend.py').read_text(encoding='utf8').split('\n# --- after the towns are settled')
     assert len(its)==2
-    for x in(mine,its[0],(R/'tools/stations.py').read_text(encoding='utf8'),repr(clocks.HOME),repr([os.stat(R/f'work/geo/{c}.txt')[6:9:2] for c in LANDS])): h.update(x.encode())
+    for x in(mine,its[0],(R/'tools/stations.py').read_text(encoding='utf8'),(R/'tools/forks.py').read_text(encoding='utf8'),repr(clocks.HOME),repr([os.stat(R/f'work/geo/{c}.txt')[6:9:2] for c in LANDS])): h.update(x.encode())
     return h.hexdigest()
 def pages(F):
     """the trips of every page with their towns, and what was counted. A page is done again only when it, the great cities of its companies, the maps or the code are not the same as the last time (FRESH=1: all of them)"""
