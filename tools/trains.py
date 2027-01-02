@@ -197,7 +197,7 @@ def names_():
     return NAMES_
 def settle(keep,kk,miles,path):
     """The pages are read by eye: a name that is printed over a column is the name of that train. Only what stands in the column of a train it meets, on another number or on none, does not have it.
-    A train without a name gets it from another table, where the same number of the same railroad is at the same towns at the same minutes, or from the railroad's own list (train_list.py), where the cars of that number run as this train does."""
+    A train without a name gets it from another table, where the same number of the same railroad is at the same towns at the same minutes, or from the railroad's own list (names.py), where the cars of that number run as this train does."""
     LIST=json.load(open(path,encoding='utf8')) if path.exists() else {}; T=[x for x in keep if x['m']=='train']; FIX=names_()
     nos=lambda x:frozenset(re.findall(NUM1,x['no'] or '')); flat=lru_cache(None)(lambda k:re.sub('^saint','st',k[0] if isinstance(k,tuple) else k))
     for x in T: x['c']=[(kk(c[1]),c[0],c[1][2]) for c in x['q'] if isinstance(c[1],tuple)]; x['tn']=FIX.get(x['tn'],x['tn']); x['tn']=None if x['tn']=='-' else x['tn']

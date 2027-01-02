@@ -6,7 +6,7 @@ import { readFileSync } from 'fs'; import { DAY, mod, zone, sameClock, railed } 
 
 /** Two lines of a railroad to one junction, and no train goes by both (forks.txt): [the railroad, the towns of the one, those of the other]. */
 const FORKS = readFileSync(new URL('forks.txt', import.meta.url), 'utf8').split('\n').filter(l => l.includes('=') && l[0] !== '#').map(l => { const [firm, rest] = l.trim().split(/ =+ /); return Object.assign([firm, ...rest.split(' | ').map(t => t.split('; '))], { first: l.includes(' == ') }); });
-/** What the railroads call their trains in the lists of their cars (tools/train_list.py): 'Pennsylvania Railroad|173' is the Federal. */
+/** What the railroads call their trains in the lists of their cars (tools/names.py): 'Pennsylvania Railroad|173' is the Federal. */
 const LISTED = (() => { try { return JSON.parse(readFileSync(new URL('../work/names.json', import.meta.url), 'utf8')).numbers || {}; } catch { return {}; } })();
 const THROUGH = new Set([184, 185, 275, 408]);      // the pages of the railway guide that list through cars
 
@@ -419,7 +419,8 @@ export class Assembly {
   split() {
     const n = this.n, trains = this.cols.length; for (let z = 0; z < this.cols.length; z++) {
       if (!this.cols[z].length) continue; const { by, side, parts, gates } = this.partsOf(z); if (!parts) { this.lines.set(z, this.cols[z].flatMap(g => { const l = []; for (let c = g.a; c <= g.b; c++) l.push({ c, t: n.T[c], x: g.x }); return l; })); continue; }
-      const { L, rest } = this.weave(parts, gates, z < trains, this.along(z, parts, gates)); this.lines.set(z, this.stations(L, z)); const more = this.bundles(rest.concat(side)); if (!more.length) continue; const first = this.of.length;
+      let { L, rest } = this.weave(parts, gates, z < trains, this.along(z, parts, gates)); if (L.length < 2 && z >= trains && parts.length < 2) { L = parts[0].cs.map(c => ({ c, t: n.T[c], x: parts[0].x })); rest = []; }      // one column by itself, that was taken apart already, is its own line, or it would be split off as itself without end: 146-46 from Lexington to Cincinnati
+      this.lines.set(z, this.stations(L, z)); const more = this.bundles(rest.concat(side)); if (!more.length) continue; const first = this.of.length;
       for (const bundle of more) {
         const y = this.of.length; this.of.push(this.of[z]); this.cols.push([]);      // it is taken apart in its turn, if it goes several ways itself
         for (const [{ x }, cs] of bundle) {
