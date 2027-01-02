@@ -38,7 +38,7 @@ def ride_(c,h):
     near=[q for q in C if (q['line']<c['line'])==(out!=up)]
     if not near: return None
     q=near[-1] if out!=up else near[0]; wait=(m(c)-m(q) if out else m(q)-m(c))%1440
-    if not 0<wait<=90 or abs(q['line']-c['line'])>4: return None      # Petrolia 1:47 is not reached from London at 11:00: the train has no time at Wyoming there
+    if not 0<wait<=(200 if abs(q['line']-c['line'])<3 and q.get('type') in('arrive','depart') else 90) or abs(q['line']-c['line'])>4: return None      # Petrolia 1:47 is not reached from London at 11:00: the train has no time at Wyoming there
     q={k:v for k,v in q.items() if k not in('stop_type','signs','kind')}; q.update(by='bus',type='depart' if out else 'arrive'); return [q,c] if out else [c,q]
 def fork_(c,h):
     """Coquitlam 7:55, New Westminster 8:45 | Port Moody 8:11, Vancouver 8:45: one town that the train reaches at the very minute when it is in another one beyond it. Its cars leave the train at the stop before, and the train does not end there -> [the stop before, the town], or None"""
@@ -47,6 +47,15 @@ def fork_(c,h):
     w=-1 if h['direction']=='up' else 1; on=[q for q in C if (q['line']-c['line'])*w>0]; was=[q for q in C if (q['line']-c['line'])*w<0]
     if not on or not was or not any(m(q)==m(c) and q['stop']!=c['stop'] for q in on[:3]) or any(q['stop']==c['stop'] for q in C): return None
     l=next((q for q in was[::-1] if 0<(m(c)-m(q))%1440<=90 and abs(q['line']-c['line'])<=8),None); return l and [{k:v for k,v in l.items() if k not in('stop_type','signs','kind')},c]
+def meets_(c,h):
+    """East Dubuque 2:47 | lv Dubuque 1:55 | Prairie du Chien 3:50: what leaves the one town, before the train has come to the other, brings its passengers to the train, which has not been there. And what comes to a town when the train is in the next one has taken them from it -> [the two stops], or None"""
+    m=lambda q:int(q['time'][:2])*60+int(q['time'][3:]); C=sorted((q for g in h['segments'] for q in g if q.get('time') and not q.get('by')),key=lambda q:q['line'],reverse=h['direction']=='up')
+    if not c.get('time') or c.get('type') not in('depart','arrive') or any(q['stop']==c['stop'] for q in C): return None
+    w=-1 if h['direction']=='up' else 1; on=[q for q in C if (q['line']-c['line'])*w>0]; was=[q for q in C if (q['line']-c['line'])*w<0]
+    if not on or not was: return None
+    a,b=was[-1],on[0]; cut=lambda q:{k:v for k,v in q.items() if k not in('stop_type','signs','kind')}
+    if c['type']=='depart' and 5<(m(a)-m(c))%1440<=180: return [c,cut(a)]
+    if c['type']=='arrive' and 0<(m(c)-m(a))%1440<=180 and 5<(m(c)-m(b))%1440<=180: return [cut(a),c]
 STUBS={'Princeton':'Princeton Junction','Flemington':'Flemington Junction'}
 def stub_(x):
     """Princeton Junction 8:11, Princeton 8:20, Trenton 8:22; Flemington 9:52, Flemington Junction 10:01, Easton: the small town is at the end of a short line of its own, from where a shuttle meets the train. Takes it out of the train -> the leg of the shuttle, or None"""
@@ -237,6 +246,7 @@ def load(n,P=None):
             if h is not None and size==1 and x.get('mode')=='bus' and 'branch' not in x and (leg:=ride_(x['segments'][0][0],h)): x['segments']=[leg]; size=2; st['buses with the town where they meet the train']+=1
             if h is not None and 'branch' in x and not x.get('feeder') and any(y.get('feeder') and y['_host']==x['_host'] for y in out): keep.append(x); st['branches beside feeders']+=1; continue      # 'New York 7:50, St. Louis 3:40 | St. Louis 5:30 ... San Antonio | lv Denison 7:25, ar Fort Worth 9:55': the cars from New York do not go to Denison without the train
             if h is not None and size==1 and x.get('mode') is None and 'branch' not in x and (leg:=fork_(x['segments'][0][0],h)): x['segments']=[leg]; x.pop('change',None); size=2; st['single towns on a fork']+=1
+            if h is not None and size==1 and x.get('mode') is None and 'branch' not in x and n.startswith('rail') and h.get('mode') is None and (leg:=meets_(x['segments'][0][0],h)): x['segments']=[leg]; x.pop('change',None); size=2; st['single towns from where one comes to the train']+=1
             if h is not None and 'branch' in x and (size>3 or x.get('_its')) and x.get('mode') is None and h.get('mode') is None and (x.get('_its') or (a_:=set(re.findall(r'\d+',re.sub(r'@\d+','',str(x.get('number') or ''))))) and (b_:=set(re.findall(r'\d+',re.sub(r'@\d+','',str(h.get('number') or ''))))) and not a_&b_): keep.append(x); st['trains below another one']+=1; continue      # '57 ... Cleveland 7:40 | [643] | Toledo 7:05 ... Elkhart 10:05': a number that stands in the column begins a train of its own
             if h is not None and ('branch' in x or size<2):
                 h['segments']=h['segments']+x['segments']; h['_more']=True; st['branches' if 'branch' in x else 'singles']+=1

@@ -588,7 +588,8 @@ def table(P,t,i,far):
             p['calls']=[q for s in p['segs'] for q in s]
             start=int(p['calls'][0]['time'][:2])*60+int(p['calls'][0]['time'][3:]) if p['calls'] else 0; gap_=lambda o:(start-int(o['calls'][-1]['time'][:2])*60-int(o['calls'][-1]['time'][3:]))%1440
             l=[o for o in reversed(done) if o['number']==p['number'] and o['by']==p['by'] and o['mark']==p['mark'] and (p['by']!='bus' or o['route']==p['route'] and not carried(o,p)) and not o['link'] and not p['link'] and not o['feed'] and not p['feed'] and not p['back'] and not p.get('barred') and o['calls'] and gap_(o)<900] if t['layout']!='departures' and p['calls'] else []
-            o=min(l,key=gap_,default=None)      # of several, the one that came in last: No. 25 goes on from Slatington 10:52, not from Jenkintown 8:25, where its passengers from Philadelphia were
+            far_off={id(o) for o in l if P['page']>='rail_0080' and flies(o['calls'],p['calls'],gap_(o))}; o=min(l,key=lambda o:(id(o) in far_off,gap_(o)),default=None)      # of several, the one that came in last: No. 25 goes on from Slatington 10:52, not from Jenkintown 8:25, where its passengers from Philadelphia were
+            if o and id(o) in far_off and any(v['calls'] and v not in l and v['number']==p['number'] and v['by']==p['by'] and not v['link'] and not v['feed'] and not flies(v['calls'],p['calls'],gap_(v)) for v in done): o=None      # 'Atlanta 7:15 PM, Providence 7:56 PM' is the next day at best, and the cars from New York 4:00 PM are there before
             if o: o['segs']+=p['segs']; o['calls']+=p['calls']; o['days']=o['days'] or p['days']
             else: done.append(p)
         head=None
@@ -740,19 +741,40 @@ def out_and_back(cur,town,last,now):
     out=sum((b-a)%1440 for (_,a),(_,b) in zip(l[i:],l[i+1:]))      # San Diego at 9:32 is a day and two minutes after Salt Lake City at 9:30
     return 0<out<=90 and .6*out<=(now-last)%1440<=out+45
 TOWNS={}
-def days_ride(a,b,gap,way_=()):
-    """are two towns as far apart as a train goes in these minutes, 20 to 75 miles an hour? Only large towns are known (big_towns.txt), by their state where it is printed, or else whichever two of the names are nearest (Springfield and New London are not Missouri and Connecticut)"""
+def places_(n):
+    "the large towns of that name (big_towns.txt), of the printed state if there is one"
     if not TOWNS:
         for l in open(Path(__file__).resolve().parent/'big_towns.txt',encoding='utf8'):
-            if l[0]!='#': n,st,*v=l.split(); TOWNS.setdefault(n,[]).append((int(v[0]),st,float(v[1]),float(v[2])))
-    def at(n):
-        k=re.sub('^st(?=louis|paul|joseph|petersburg)','saint',plain_town(n.split(',')[0])); l=TOWNS.get(k) or TOWNS.get(re.sub('^saint','st',k)) or (); m=re.search(r',\s*([A-Z])[a-z]*\.? ?([A-Z]?)',n); z=[v for v in l if m and m[2] and v[1]==m[1]+m[2]]; return z or l
-    P,Q=at(a),at(b)
+            if l[0]!='#': n_,st,*v=l.split(); TOWNS.setdefault(n_,[]).append((int(v[0]),st,float(v[1]),float(v[2])))
+    k=re.sub('^st(?=louis|paul|joseph|petersburg)','saint',plain_town(n.split(',')[0])); l=TOWNS.get(k) or TOWNS.get(re.sub('^saint','st',k)) or (); m=re.search(r',\s*([A-Z])[a-z]*\.? ?([A-Z]?)',n); z=[v for v in l if m and m[2] and v[1]==m[1]+m[2]]; return z or l
+far_=lambda P,Q:min(1.2*69*((p[2]-q[2])**2+(.78*(p[3]-q[3]))**2)**.5 for p in P for q in Q)
+ALIKE={}
+def alike_(n):
+    "the other towns of that name, small ones (namesakes.txt): Trenton in Missouri, Salamanca in New York"
+    if not ALIKE:
+        for l in open(Path(__file__).resolve().parent/'namesakes.txt',encoding='utf8'):
+            if l[0]!='#' and l.strip(): n_,st,*v=l.split(); ALIKE.setdefault(n_,[]).append((int(v[0]),st,float(v[1]),float(v[2])))
+    return ALIKE.get(plain_town(n.split(',')[0])) or []
+def which_(l,i):
+    "which town of that name the i-th stop of a piece is: the one nearest to its neighbours; of a stop that stands alone the large city, or else any"
+    c=[*places_(n:=l[i]['stop']),*(() if re.search(r',\s*[A-Z][a-z]*\.? ?[A-Z]?',n) else alike_(n))]
+    if len(c)<2: return c
+    k=[w for q in l[max(0,i-3):i+4] if plain_town(q['stop'])!=plain_town(n) for w in [[*places_(q['stop']),*alike_(q['stop'])]] if w]
+    if k: return [min(c,key=lambda v:sum(far_([v],w) for w in k))]
+    return [max(c)] if max(c)[0]>=300000 else c
+def flies(l,m,gap):
+    "Longview 7:35, Brownsville 8:30: no train gets there in that time, whatever the clocks of the two towns are. Of the stops that one piece ends with and the other begins with"
+    a,b=l[-1]['stop'],m[0]['stop']; P,Q=places_(a),places_(b)
+    if plain_town(a)==plain_town(b) or not P or not Q or min(max(P),max(Q))[0]<50000: return False
+    return all((way:=far_(*w)/1.2)>250 and way>80*(gap+90)/60 for w in ((P,Q),(which_(l,len(l)-1),which_(m,0))))
+def days_ride(a,b,gap,way_=()):
+    """are two towns as far apart as a train goes in these minutes, 20 or 22 to 75 miles an hour? Only large towns are known (big_towns.txt), by their state where it is printed, or else whichever two of the names are nearest (Springfield and New London are not Missouri and Connecticut)"""
+    P,Q=places_(a),places_(b)
     if not P or not Q or min(max(P),max(Q))[0]<50000: return False
-    far=lambda P,Q:min(1.2*69*((p[2]-q[2])**2+(.78*(p[3]-q[3]))**2)**.5 for p in P for q in Q); way=far(P,Q)
+    way=far_(P,Q)
     # Buffalo 12:59, New York 9:05, Boston 11:20, Cleveland 7:15: these are towns in two directions, and who is in Boston does not go on to Cleveland
-    if (S:=next((l for n in way_ if (l:=at(n)) and max(l)[0]>=50000),None)) and far(S,Q)<far(S,P)+.5*way: return False
-    return 20*(gap-60)/60<=way<=75*(gap+60)/60
+    if (S:=next((l for n in way_ if (l:=places_(n)) and max(l)[0]>=50000),None)) and far_(S,Q)<far_(S,P)+.5*way: return False
+    return (20 if way>400 else 22)*(gap-60)/60<=way<=75*(gap+60)/60      # Denver - Salt Lake City is a day with a long wait; from Galveston nobody rides back through Houston to Brownsville
 def steady(f):
     "Windows at times refuses a file for a moment (Errno 22): again, and not a page less"
     for i in range(8):
